@@ -1,0 +1,350 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/credito-was-ultimo-2026-12-26/LEIA.md",
+ "itens": [
+  {
+   "id": "6b08f258d77963cbf4c77155",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "o-mar-e-minha-terra",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "89d3551b904db2e9107dd069ffaf69c765deb4a6dcd5dacd6463f22ca7bdcef6"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Grão. Fotos: Igor Bely / Rota Polar / WAS (uso autorizado); Liam Quinn from Canada (CC BY-SA 2.0); W. Bulach (CC BY-SA 4.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77155",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "o-mar-e-minha-terra",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "7ee0cfe8155bbda1501084125cb428a4d040c7f93966deae32bbcd23973117d5"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Grão. Photos: Igor Bely / Rota Polar / WAS (used with permission); Liam Quinn from Canada (CC BY-SA 2.0); W. Bulach (CC BY-SA 4.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77155",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "o-mar-e-minha-terra",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "8be3328d2738460e9b5b1b9eee5cb3e8f89dce9a2c6794e2043afd9d03366ef3"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Grão. Fotos: Igor Bely / Rota Polar / WAS (uso autorizado); Liam Quinn from Canada (CC BY-SA 2.0); W. Bulach (CC BY-SA 4.0). Vía Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77155",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "o-mar-e-minha-terra",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "6041de66ba01a7c5af0816a5190eff1e24bfaa1a7e38291238472ce0979cbba3"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Grão. Photos : Igor Bely / Rota Polar / WAS (utilisation autorisée) ; Liam Quinn from Canada (CC BY-SA 2.0) ; W. Bulach (CC BY-SA 4.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77159",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77159)",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "3708fe629fdba76e141b9c9940aa2645c5b62f321c3766d6c5b7f3bc059733d0"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77159",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77159)",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "2defc32b8583676e833c305211af30a64c124046a7efa615ce133ff09502aae6"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77159",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77159)",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "389cec7bb6bb7d60bd9ccb287bd1fe438888b57f74b9cf241caca0b1525d7315"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77159",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77159)",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "19cf77e0a6f15690d21cbae4cd1caadf480f950eae1976a50145f92eaa9f0689"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7715d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "travessia-do-pacifico",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "45eedb5b76c310cc445f176c1b5e2e05578e6ca08cd0afc715f5a394de5b7a33"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Alexandre Socci / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7715d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "travessia-do-pacifico",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "70e215490d3a95fe0f43adbc1e947e6efb74023ce7494d65ded89677397ab29f"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Alexandre Socci / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7715d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "travessia-do-pacifico",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "a9e460d9a902a23a3e95f06df159ad1b190c550eb627a3f385454b6763fad5a4"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Alexandre Socci / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7715d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "travessia-do-pacifico",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "7d87b512fa407c628eb3970e5de37fe32a9fd2ac57902bdf77b869c5cdeb4392"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Alexandre Socci / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77161",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "nas-terras-do-vento",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "ccf547dec95b7e452eb9559f370436a0d5b30f940233ab1a17460f7141437aa9",
+    "creditos-do-mosaico": "f07e16ca4f7862f9225d403bb709debd2165a576f58012412f3c7b26f481a457"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Belugas no Ártico, vistas na Rota Polar em 2022. Foto: Igor Bely / Rota Polar / WAS.",
+    "creditos-do-mosaico": "Capa: Terra Virgem. Fotos: Alexandre Socci / Rota Polar / WAS (uso autorizado); JJ Harrison (CC BY-SA 3.0); Jerzy Strzelecki (CC BY 3.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77161",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "nas-terras-do-vento",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "87c50972dc8130b1b0b7d29386b6fb80bcfda745864e4738390a3f7e650a6fe7",
+    "creditos-do-mosaico": "420d3fd84571e0a07a55a6f6ba32b3dc4681a12362cbc74dd15b3c64ecea00a2"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Belugas in the Arctic, seen on the Rota Polar expedition in 2022. Photo: Igor Bely / Rota Polar / WAS.",
+    "creditos-do-mosaico": "Cover: Terra Virgem. Photos: Alexandre Socci / Rota Polar / WAS (used with permission); JJ Harrison (CC BY-SA 3.0); Jerzy Strzelecki (CC BY 3.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77161",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "nas-terras-do-vento",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "e4a080c827d98d81d0f128220b5185419630f3a323a1813a21715f39b9be8bf2",
+    "creditos-do-mosaico": "cccd36da5aed2a33098bf81d64cedcd43cde2c429cb4f0c7cc3ba958772b3ccf"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Belugas en el Ártico, vistas en la Rota Polar en 2022. Foto: Igor Bely / Rota Polar / WAS.",
+    "creditos-do-mosaico": "Portada: Terra Virgem. Fotos: Alexandre Socci / Rota Polar / WAS (uso autorizado); JJ Harrison (CC BY-SA 3.0); Jerzy Strzelecki (CC BY 3.0). Vía Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77161",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "nas-terras-do-vento",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "8ceded63b853b7749f9fdba0d00997b0590004610e1e5ecb74f6110e990581cd",
+    "creditos-do-mosaico": "6c5f5b86dc14e751bfb09bb0b5f253e379182049aec2a8c0deddccc309978191"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Bélugas dans l’Arctique, observés pendant la Rota Polar en 2022. Photo : Igor Bely / Rota Polar / WAS.",
+    "creditos-do-mosaico": "Couverture : Terra Virgem. Photos : Alexandre Socci / Rota Polar / WAS (utilisation autorisée) ; JJ Harrison (CC BY-SA 3.0) ; Jerzy Strzelecki (CC BY 3.0). Via Wikimedia Commons."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7716d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (7716d)",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "3708fe629fdba76e141b9c9940aa2645c5b62f321c3766d6c5b7f3bc059733d0"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7716d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (7716d)",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "2defc32b8583676e833c305211af30a64c124046a7efa615ce133ff09502aae6"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7716d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (7716d)",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "389cec7bb6bb7d60bd9ccb287bd1fe438888b57f74b9cf241caca0b1525d7315"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c7716d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (7716d)",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "19cf77e0a6f15690d21cbae4cd1caadf480f950eae1976a50145f92eaa9f0689"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77175",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77175)",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "3708fe629fdba76e141b9c9940aa2645c5b62f321c3766d6c5b7f3bc059733d0"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77175",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77175)",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "2defc32b8583676e833c305211af30a64c124046a7efa615ce133ff09502aae6"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77175",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77175)",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "389cec7bb6bb7d60bd9ccb287bd1fe438888b57f74b9cf241caca0b1525d7315"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77175",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "um de rota-austral, rota-boreal, travessia-do-drake (77175)",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "19cf77e0a6f15690d21cbae4cd1caadf480f950eae1976a50145f92eaa9f0689"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b094a85ca36de6a16e09a76",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rota-polar",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "f224288fe625c70b7bd4004a2e63611008b1bade34ddb9ce2b2895fa6445df6b"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Terra Virgem. Fotos: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b094a85ca36de6a16e09a76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rota-polar",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "2c76f33e1b4577972aadeab3de948dc1981a3ed711c48291a99445593c4d2e0e"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Terra Virgem. Photos: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b094a85ca36de6a16e09a76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rota-polar",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "75a4a52a1fe83ba94acff2f13d8194fc5c6d9fd78e95c59b93a3b2cb86ee336b"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Terra Virgem. Fotos: Igor Bely / Rota Polar / WAS."
+   }
+  },
+  {
+   "id": "6b094a85ca36de6a16e09a76",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rota-polar",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "5d9f9e37f742cc61d7a00593ad6f7527232dfc2b03eb6cdcc2d73cc0ea4ddd96"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Terra Virgem. Photos : Igor Bely / Rota Polar / WAS."
+   }
+  }
+ ]
+}

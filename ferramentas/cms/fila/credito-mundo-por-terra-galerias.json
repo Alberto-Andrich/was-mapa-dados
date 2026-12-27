@@ -1,0 +1,150 @@
+{
+ "colecao": "64deae254b5dc28b318043cd",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/credito-was-ultimo-2026-12-26/LEIA.md",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "pt",
+   "antes_sha256": {
+    "copyright": "c2ffcdb80bd4e52c09829e37cfe4617f976baeb39ae86805191b7b5bbbe1b2ec"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "en",
+   "antes_sha256": {
+    "copyright": "69f9dd3200fe7ae3f81f1a02b07c67feb7855587976aa7a17a6bb75c01b83652"
+   },
+   "fieldData": {
+    "copyright": "Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "es",
+   "antes_sha256": {
+    "copyright": "3308f0da12993262bcd86534a3589cf072b36731e235863c311d712f26a340fe"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "fr",
+   "antes_sha256": {
+    "copyright": "daaafe9f60177579684b827feac2625ac55a0b9bd71a0ab84c6c5609668632c3"
+   },
+   "fieldData": {
+    "copyright": "Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "pt",
+   "antes_sha256": {
+    "copyright": "c2ffcdb80bd4e52c09829e37cfe4617f976baeb39ae86805191b7b5bbbe1b2ec"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "en",
+   "antes_sha256": {
+    "copyright": "69f9dd3200fe7ae3f81f1a02b07c67feb7855587976aa7a17a6bb75c01b83652"
+   },
+   "fieldData": {
+    "copyright": "Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "es",
+   "antes_sha256": {
+    "copyright": "3308f0da12993262bcd86534a3589cf072b36731e235863c311d712f26a340fe"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "fr",
+   "antes_sha256": {
+    "copyright": "daaafe9f60177579684b827feac2625ac55a0b9bd71a0ab84c6c5609668632c3"
+   },
+   "fieldData": {
+    "copyright": "Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "pt",
+   "antes_sha256": {
+    "copyright": "c2ffcdb80bd4e52c09829e37cfe4617f976baeb39ae86805191b7b5bbbe1b2ec"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "en",
+   "antes_sha256": {
+    "copyright": "69f9dd3200fe7ae3f81f1a02b07c67feb7855587976aa7a17a6bb75c01b83652"
+   },
+   "fieldData": {
+    "copyright": "Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "es",
+   "antes_sha256": {
+    "copyright": "3308f0da12993262bcd86534a3589cf072b36731e235863c311d712f26a340fe"
+   },
+   "fieldData": {
+    "copyright": "Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "fr",
+   "antes_sha256": {
+    "copyright": "daaafe9f60177579684b827feac2625ac55a0b9bd71a0ab84c6c5609668632c3"
+   },
+   "fieldData": {
+    "copyright": "Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+   }
+  }
+ ]
+}

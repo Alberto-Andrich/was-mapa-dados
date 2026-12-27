@@ -1,0 +1,134 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/credito-was-ultimo-2026-12-26/LEIA.md",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b3fc3087afb48847020b0349aa862b8ae8b876b815d3c01c705ca3bfb726a210"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "fevereiro de 2016. Foto: Roy Rudnick e Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "fevereiro de 2016. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "março de 2016. Foto: Roy Rudnick e Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "março de 2016. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "do Frio. Foto: Roy Rudnick e Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "do Frio. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "em 2007. Foto: Roy Rudnick e Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "em 2007. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "vídeos: acervo de Roy Rudnick e Michelle Weiss / Mundo por Terra",
+     "depois": "vídeos: acervo de Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "efda890cbcaf854b324352c9fec5b1f865b4c9559ffa98a1aa38e7028c617865"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "February 2016. Photo: Roy Rudnick and Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "February 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "March 2016. Photo: Roy Rudnick and Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "of Cold. Photo: Roy Rudnick and Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "of Cold. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "in 2007. Photo: Roy Rudnick and Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "in 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "videos: archive of Roy Rudnick and Michelle Weiss / Mundo por Terra",
+     "depois": "videos: archive of Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6aac45fe194d65909eb1cf59bdf2c043788690916d2b066b6e38948060d05901"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "febrero de 2016. Foto: Roy Rudnick y Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "febrero de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "del Frío. Foto: Roy Rudnick y Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "del Frío. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "en 2007. Foto: Roy Rudnick y Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "en 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "vídeos: archivo de Roy Rudnick y Michelle Weiss / Mundo por Terra",
+     "depois": "vídeos: archivo de Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7be008cc37498ac4e920d0b19b22952f1b096b51381a62e3584880eb1ce5e05a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "février 2016. Photo : Roy Rudnick et Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "février 2016. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "mars 2016. Photo : Roy Rudnick et Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "mars 2016. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "froid. Photo : Roy Rudnick et Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "froid. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": "2007. Photo : Roy Rudnick et Michelle Weiss / WAS / Mundo por Terra",
+     "depois": "2007. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    },
+    {
+     "antes": ": archives de Roy Rudnick et Michelle Weiss / Mundo por Terra",
+     "depois": ": archives de Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    }
+   ]
+  }
+ ]
+}

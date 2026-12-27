@@ -1,0 +1,566 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/credito-was-ultimo-2026-12-26/LEIA.md",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "karina-oliani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "489a65725300e3564857e1f78291dd9eb0b5ee1459a79175fa0e2c1baf981e23"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "2016. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "2016. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Tubarão-martelo nas Bahamas. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "Tubarão-martelo nas Bahamas. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "naufrágio nas Bahamas. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "naufrágio nas Bahamas. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Fotos: Alexandre Socci / WAS / Green Pixel",
+     "depois": "Fotos: Alexandre Socci / Green Pixel / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "karina-oliani",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "7610fe8199c3175190f0fb4ae37def2358b6cc8b095788b30e39a4c3560286b4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "2016. Photo: Alexandre Socci / WAS / Green Pixel",
+     "depois": "2016. Photo: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "shark in the Bahamas. Photo: Alexandre Socci / WAS / Green Pixel",
+     "depois": "shark in the Bahamas. Photo: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "wreck in the Bahamas. Photo: Alexandre Socci / WAS / Green Pixel",
+     "depois": "wreck in the Bahamas. Photo: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Photos: Alexandre Socci / WAS / Green Pixel",
+     "depois": "Photos: Alexandre Socci / Green Pixel / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "karina-oliani",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "2a7f881118feb44c681f4351a95198288c09b367e58371daf28db941fce97bc7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "2016. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "2016. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "martillo en las Bahamas. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "martillo en las Bahamas. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "naufragio en las Bahamas. Foto: Alexandre Socci / WAS / Green Pixel",
+     "depois": "naufragio en las Bahamas. Foto: Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Fotos: Alexandre Socci / WAS / Green Pixel",
+     "depois": "Fotos: Alexandre Socci / Green Pixel / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "karina-oliani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "3605f3fee7b18864b00a07e2d47010467b008f62192acb2c80469a25584eb50e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "2016. Photo : Alexandre Socci / WAS / Green Pixel",
+     "depois": "2016. Photo : Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Requin-marteau aux Bahamas. Photo : Alexandre Socci / WAS / Green Pixel",
+     "depois": "Requin-marteau aux Bahamas. Photo : Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "épave aux Bahamas. Photo : Alexandre Socci / WAS / Green Pixel",
+     "depois": "épave aux Bahamas. Photo : Alexandre Socci / Green Pixel / WAS"
+    },
+    {
+     "antes": "Photos : Alexandre Socci / WAS / Green Pixel",
+     "depois": "Photos : Alexandre Socci / Green Pixel / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "ae69175a7abad807413795099e8f60c3795e03755b750a54cf205d7de60c779f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "julho de 2022. Foto: Alexandre Socci / WAS / Rota Polar",
+     "depois": "julho de 2022. Foto: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar",
+     "depois": "junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "Polar, Alexandre Socci / WAS / Rota Polar",
+     "depois": "Polar, Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "reportagem: Igor Bely / WAS / Rota Polar",
+     "depois": "reportagem: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "34d4714aca7d3c22a38f068fb1618cc9fe6efb4d06dd51d47a9553afd5fb8310"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "July 2022. Photo: Alexandre Socci / WAS / Rota Polar",
+     "depois": "July 2022. Photo: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "June 2022. Photo: Alexandre Socci / WAS / Rota Polar",
+     "depois": "June 2022. Photo: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "Route, Alexandre Socci / WAS / Rota Polar",
+     "depois": "Route, Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "card: Igor Bely / WAS / Rota Polar",
+     "depois": "card: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6ecc62077a97a630cb688dfe3c7bb6c44e97abddfd5a9377a21fb7e293f0dfb4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "julio de 2022. Foto: Alexandre Socci / WAS / Rota Polar",
+     "depois": "julio de 2022. Foto: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar",
+     "depois": "junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "Polar, Alexandre Socci / WAS / Rota Polar",
+     "depois": "Polar, Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "reportaje: Igor Bely / WAS / Rota Polar",
+     "depois": "reportaje: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "aff8d1778af8504b594d3d59da194dc572567a5b5db8a7070de604245729e678"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "juillet 2022. Photo : Alexandre Socci / WAS / Rota Polar",
+     "depois": "juillet 2022. Photo : Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "juin 2022. Photo : Alexandre Socci / WAS / Rota Polar",
+     "depois": "juin 2022. Photo : Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "Polar, Alexandre Socci / WAS / Rota Polar",
+     "depois": "Polar, Alexandre Socci / Rota Polar / WAS"
+    },
+    {
+     "antes": "reportage : Igor Bely / WAS / Rota Polar",
+     "depois": "reportage : Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beto-pandiani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "f7824d74d5e6a2e78c67df42a17bfdf613b3b53f1eb127e86ab1f5ca94e305cf"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "em agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "em agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "setembro de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "setembro de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Fotos: Igor Bely / WAS / Rota Polar",
+     "depois": "Fotos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beto-pandiani",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "065db06bf022f3062e6b1fc9f0cf840d8294b5bce5872a6fa18e0a1c3d13dc4e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "27 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "27 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "in August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "in August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "31 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "31 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "September 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "September 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Photos: Igor Bely / WAS / Rota Polar",
+     "depois": "Photos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beto-pandiani",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "ec6fd6653832f045450c31b87f0cc7b03f2cc29787454e9b5c4830decad7a6ad"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "en agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "en agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "septiembre de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Fotos: Igor Bely / WAS / Rota Polar",
+     "depois": "Fotos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beto-pandiani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "add0f0f3a445c59e554edddbefbdb2b98f336960872b4bfc682899ca09b1d8e5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "27 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "27 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "en août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "en août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "31 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "31 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "septembre 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "septembre 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Photos : Igor Bely / WAS / Rota Polar",
+     "depois": "Photos : Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "igor-bely",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "3efd50076cb4a5c90aa54fe67ed164c228c8a26fe946b75b90120a25b5c89701"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "verde, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "verde, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "calmas, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "calmas, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Fotos: Igor Bely / WAS / Rota Polar",
+     "depois": "Fotos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "igor-bely",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "758a0f4b58d9ee8357831c4449eb106f039eac5471bea9e4b09191c1cfa2933f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "31 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "31 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "27 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "27 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "green water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "green water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "calm water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "calm water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Photos: Igor Bely / WAS / Rota Polar",
+     "depois": "Photos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "igor-bely",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "8c4bfe01fc49e618574cfe49d4d6b43b0bc43834e7018afd75872af2daf1a4f7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "verde, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "verde, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Fotos: Igor Bely / WAS / Rota Polar",
+     "depois": "Fotos: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "igor-bely",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "c81053d279235231f1dc615498f54954a05575011fc5d3e3d1a1530eee480b27"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "31 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "31 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "27 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "27 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "verte, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "verte, le 29 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "calmes, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "calmes, le 29 août 2022. Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Photos : Igor Bely / WAS / Rota Polar",
+     "depois": "Photos : Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "leonardo-papini",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "4f748240e661c12d94c7fc70029cc87e3f9adef3fe8fbfdbf5b827803af69c12"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Bay: Igor Bely / WAS / Rota Polar",
+     "depois": "Bay: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "leonardo-papini",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "2b3461a586dad8a38fe311bebb91e30fb9efc00d265a2541cc3b354cc09c4ea8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Photo: Igor Bely / WAS / Rota Polar",
+     "depois": "Photo: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Bay: Igor Bely / WAS / Rota Polar",
+     "depois": "Bay: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "leonardo-papini",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "3b238d1229e4b4fe022b7e922aaeaccc55813d173af1e100ae44ffb8044fa2c6"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Foto: Igor Bely / WAS / Rota Polar",
+     "depois": "Foto: Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Bay: Igor Bely / WAS / Rota Polar",
+     "depois": "Bay: Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "leonardo-papini",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "a5fc4d2a365d58a1a1689ed6502d0a369a52089c8578600b8076e815f8e4a350"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Photo : Igor Bely / WAS / Rota Polar",
+     "depois": "Photo : Igor Bely / Rota Polar / WAS"
+    },
+    {
+     "antes": "Bay : Igor Bely / WAS / Rota Polar",
+     "depois": "Bay : Igor Bely / Rota Polar / WAS"
+    }
+   ]
+  }
+ ]
+}

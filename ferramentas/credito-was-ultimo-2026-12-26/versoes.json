@@ -1,0 +1,130 @@
+[
+ {
+  "novo": "legendas/wascredcards-14.json",
+  "sai": "legendas/wascredcards-13.json",
+  "onde": "waslegendas",
+  "muda": "ordem do crédito da Rota Polar",
+  "bytes": 299173,
+  "sha384": "sha384-7obSfWZZgVkGlHiJ/o7lV7irqp8TrrCswyYLVj2PGbwmpYXEFgmKdnHSY9qkYQqt"
+ },
+ {
+  "novo": "legendas/waslegendas-1.0.27.js",
+  "sai": "legendas/waslegendas-1.0.26.js",
+  "onde": "script registrado waslegendas (site)",
+  "muda": "crédito dos cartões (texto pronto \"mpt\") e tradução das legendas fixas",
+  "bytes": 32710,
+  "sha384": "sha384-V+DyIY2Dj9RRx/EDqOERtWIdwE55POeJXLmS1iDcgWAK0IVv/KX15roYwJPsMLT7"
+ },
+ {
+  "novo": "livros/wasmos50.json",
+  "sai": "livros/wasmos49.json",
+  "onde": "wasmosaicolivros-1.2.51.js",
+  "muda": "créditos",
+  "bytes": 333075,
+  "sha384": "sha384-q+AQqTnBDW/8TegQVV7+OICQjkdrrSZU6eP9zdGm8EIIEBWkGTa+pLaLJzy3Nmjo"
+ },
+ {
+  "novo": "livros/wasmosaicolivros-1.2.51.js",
+  "sai": "livros/wasmosaicolivros-1.2.50.js",
+  "onde": "script registrado wasmosaicolivros (Biblioteca, Grandes exploradores, Destinos, Rota Polar)",
+  "muda": "dados novos; \"e\" vira and, y, et",
+  "bytes": 3443,
+  "sha384": "sha384-hKhB796UmiJTtOqj4zew6nAQcWV2UTxBoYCnQxxm43eLDS4FjavDl81Dzm3TRmEU"
+ },
+ {
+  "novo": "livros/wasmos6-2.json",
+  "sai": "livros/wasmos6.json",
+  "onde": "wasmosaicolivros-1.2.5.js",
+  "muda": "créditos",
+  "bytes": 109748,
+  "sha384": "sha384-ITXW44PKY+/Q+8zZBdiYJivhwm6cMBoOe2fCBL3DmFt9wpNxgmMjM/UVIpIrj4qD"
+ },
+ {
+  "novo": "livros/wasmosaicolivros-1.2.5.js",
+  "sai": "livros/wasmosaicolivros-1.2.4.js",
+  "onde": "livros-home (home)",
+  "muda": "dados novos; \"e\" vira and, y, et; créditos em francês, que saíam em português",
+  "bytes": 2857,
+  "sha384": "sha384-okASSsFpOww9AI+/U7Wr39ciVyBan5jfnsGBklau4tb6SyZzWZQT3DGLZ5HwXdTn"
+ },
+ {
+  "novo": "home/livros-home-1.0.4.js",
+  "sai": "home/livros-home-1.0.3.js",
+  "onde": "home, rodapé, <script id=\"was-livros-home-js\">",
+  "muda": "chama o mosaico novo",
+  "bytes": 8007,
+  "sha384": "sha384-7zDq+WpYLr8tT0bos9PNn+2wpWhnNWMJ+5KQq1nzXd/w/7TfJ4k3ZFRRu/C8vrva"
+ },
+ {
+  "novo": "livros/perfil-livros-1.0.7.js",
+  "sai": "livros/perfil-livros-1.0.6.js",
+  "onde": "modelo Aventureiros, rodapé",
+  "muda": "chamava wasmosaicolivros-1.2.49.js; passa ao mosaico novo",
+  "bytes": 10633,
+  "sha384": "sha384-8DVU9H+e/+CjdBA3hyw2KBQOT+2MU6hfwl6Mg+PSogLcL1wd24GRIgEBihhSHCR7"
+ },
+ {
+  "novo": "livros/perfil-livros-explorador-1.0.5.js",
+  "sai": "livros/perfil-livros-explorador-1.0.4.js",
+  "onde": "modelo Grandes exploradores, rodapé",
+  "muda": "chamava wasmosaicolivros-1.2.49.js; passa ao mosaico novo",
+  "bytes": 11373,
+  "sha384": "sha384-yVmnEZzI+0QkQMnYMSOpKTwX/fbIqdFH3PQd/tvAFc2gilLURSJJNHEIjcZY74Mt"
+ },
+ {
+  "novo": "livros/reportagem-livros-1.0.4.js",
+  "sai": "livros/reportagem-livros-1.0.3.js",
+  "onde": "script registrado reportagemlivros (Rota Polar)",
+  "muda": "chamava wasmosaicolivros-1.2.49.js; passa ao mosaico novo",
+  "bytes": 7259,
+  "sha384": "sha384-3HdkB/Y0J4wIwWDP2qaOw0BO3R683gfT1ctvvXHTdn22OtrW/9ErxYka4qJyT5H5"
+ },
+ {
+  "novo": "biblioteca/bib-complemento-1.0.4.js",
+  "sai": "biblioteca/bib-complemento-1.0.3.js",
+  "onde": "script registrado bibcomplemento (Biblioteca)",
+  "muda": "chamava wasmosaicolivros-1.2.49.js; passa ao mosaico novo",
+  "bytes": 4806,
+  "sha384": "sha384-zPlsNcN0yz0ewNa+Bf4od3lQg1utpsSlwq5Lte9xCOzs6zEMCk9bSb2tcY++spdT"
+ },
+ {
+  "novo": "site/wasmosaico-1.0.9.js",
+  "sai": "site/wasmosaico-1.0.8.js",
+  "onde": "home, elemento 33052793-ae7c-236c-2a26-1f9da0f724f6",
+  "muda": "11 créditos de Roy e Michelle e a Rota Polar",
+  "bytes": 49316,
+  "sha384": "sha384-ODmKwM/dWZ9R9wsY/4U8FSQkn5kcuDfjaR1Nvfyr0XgpHwSU0w/lwGXQkaL80Ar4"
+ },
+ {
+  "novo": "home/wasreportagenshome-1.1.11.js",
+  "sai": "home/wasreportagenshome-1.1.10.js",
+  "onde": "home, script registrado wasreportagenshome (faixa hoje oculta atrás do rodízio)",
+  "muda": "crédito de Mundo por Terra e da Rota Polar (Igor Bely), 4 línguas",
+  "bytes": 36107,
+  "sha384": "sha384-YKolXJSBwIr3rAAKLcLD5gQc92ygutBQW367KyKQbKMX7WRXVGuKiZ0/jBRmZ8zB"
+ },
+ {
+  "novo": "linha-do-tempo/linha-do-tempo-1.10.2.js",
+  "sai": "linha-do-tempo/linha-do-tempo-1.10.1.js",
+  "onde": "home, embed 5dc554ad-87d5-9c37-ce6e-cb8e1a700152 (F='linha-do-tempo-...js')",
+  "muda": "2 fatos de Mundo por Terra e 1 da Rota Polar (Igor Bely)",
+  "bytes": 146471,
+  "sha384": "sha384-jEkcbSUcYNS3MHEy8Sr+kxC9rYjxP/OobyNRL1o9JaHJEtvOVCAPjEfxFH1q9cH+"
+ },
+ {
+  "novo": "infograficos/infograficos-1.0.1.js",
+  "sai": "infograficos/infograficos-1.0.0.js",
+  "onde": "script registrado wasinfograficos (Rota Polar e World by Land)",
+  "muda": "80 imagens novas (Três barcos não muda)",
+  "bytes": 6939,
+  "sha384": "sha384-t6oKujgo7S7ieJ1XTdVzD5ZniYSyyTjxskUF0mz6bikbYmKdS+6Fle5ySkSMHfkZ"
+ },
+ {
+  "novo": "teaser/teaser-3.1.20.js",
+  "sai": "teaser/teaser-3.1.19.js",
+  "onde": "OPCIONAL: teaser, sai do ar em 31/12",
+  "muda": "10 fotos do mosaico e 2 reportagens",
+  "bytes": 128067,
+  "sha384": "sha384-wdKcnhP/UDq5AmZVkut2Yuq1Bh74+PcVzPvTxDvIlmHF5guHat0W9eR5hXwMhFoJ"
+ }
+]

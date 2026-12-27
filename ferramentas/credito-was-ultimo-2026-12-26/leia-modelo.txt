@@ -1,0 +1,60 @@
+# Crédito com a WAS sempre por último (Alberto, 26/12/2026, 21h20 e 21h23)
+**Nada foi gravado nem publicado. Segunda leitura feita: ver SEGUNDA-LEITURA.md.**
+Regra (`regra.py`): "Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS" (aqui a WAS entra onde faltava) e todo "X / WAS / Projeto" vira "X / Projeto / WAS". "Igor Bely / Rota Polar" sem WAS também ganha a WAS (decisão das 19h44, "em todas"). Fora isso, a WAS não é acrescentada: "Alexandre Socci / Rota Polar" sem WAS fica como está, até ele responder. Só crédito com barra: texto corrido, títulos e autoria de livro não mudam.
+
+## Ordem de aplicação
+1. Copiar `v1-novos/` para `v1/` **e `i18n-novos/legendas/` para `i18n/legendas/`** (arquivo novo `world_polar-route-2.json`) e esperar 200 nos `.json`, `.js` e `.webp`.
+2. Trocar as linhas de script (tabela abaixo), com `waslegendas` primeiro: é ela que mantém a tradução das legendas fixas.
+3. Gravar as 5 filas. Cada uma: `gravar.py` em teste, `../uma-foto/confere_trava.py`, gravar só com PODE GRAVAR. Nenhuma depende da outra.
+4. Trocar os textos fixos de `paginas-estaticas.json`.
+5. Publicar o espelho, olhar no claro, no escuro e no celular; depois o oficial. Por fim, refazer o índice da busca.
+
+## Versões novas de `v1/`
+| Novo | Sai | Onde | O que muda | sha384 |
+|---|---|---|---|---|
+{{VERSOES}}
+- "Sai" é a versão mais alta do repositório: conferir a que está no ar. Só `waslegendas`, `wasmosaicolivros`, `wasmosaico` e `infograficos` foram conferidas com o registro da 16ª rodada.
+- **`perfil-livros`, `perfil-livros-explorador`, `reportagem-livros` e `bib-complemento` ainda chamavam o mosaico 1.2.49**, com "Igor Belly / Rota Polar". Trocar só o script registrado não bastava.
+- Home: `wasmos6-2` também corrige "Igor Belly" para "Igor Bely" e põe em francês os créditos dos livros, que saíam em português em /fr.
+- Linha do tempo: o crédito é acertado no carregamento; o arquivo de 6,8 MB não foi copiado.
+- Infográficos: 80 imagens novas, nome com "-2". "Três barcos" não tem crédito com barra e fica igual. Só o crédito muda na imagem.
+- Legendas traduzidas da Rota Polar: `i18n-novos/legendas/world_polar-route-2.json` (46 créditos do Igor Bely com WAS, en e es). A `waslegendas` 1.0.27 já chama esse arquivo; se ele faltar, volta sozinha ao antigo.
+- **Rodapé do modelo Aventureiros:** trocar só `perfil-livros-1.0.6.js` por `perfil-livros-1.0.7.js` e o `integrity`. A linha `<style>.av2-sub{...padding-inline:20px}` e o mini-mapa ficam.
+- Teaser: opcional, sai do ar em 31/12. A entrada do domínio oficial é `worker/teaser-html.js`, que chama a 3.1.19: para trocar, é preciso gerar esse arquivo de novo com `ferramentas/teaser/porteiro_html.mjs`.
+- `worker/`, mini-mapas, Mapa da aventura e globo: nenhum crédito destes. Nada foi tocado neles.
+
+## CMS, item a item
+"Trocas" soma as 4 línguas. A última coluna é o português de hoje.
+| Fila | Item | Campo | Trocas | Hoje |
+|---|---|---|---|---|
+{{CMS}}
+- **O projeto Green Pixel também estava com a WAS no meio** (perfil da Karina Oliani). Não há outro projeto nas cópias.
+- Partida: cópias do CMS de 22 a 27/12 (UTC) com as filas gravadas por cima, inclusive as `respostas-1944-*`. Em 12 dos 13 livros não há cópia depois da troca de 24/12, 23h45: o texto foi refeito com o mesmo programa e bate com o relatório daquela gravação (85 de 85 créditos). A trava decide.
+- Perfil de Roy e Michelle: a linha final "Fotos e vídeos: acervo de Roy Rudnick e Michelle Weiss / Mundo por Terra" também ganha a WAS. É a única que diz "acervo": se não for para mudar, tirar a última troca de cada língua na fila.
+
+## Textos fixos do Webflow (`paginas-estaticas.json`)
+| Página | Nós | Situação |
+|---|---|---|
+| Rota Polar | 17 | id, atual e novo nas 4 línguas. "Atual" = cópia de antes da 16ª rodada mais a troca que ela registrou |
+| Home | 1 | id, atual e novo nas 4 línguas (cópias de 24 e 25/12) |
+| World by Land | 48 legendas | **Não há cópia da página:** faltam os ids e os textos em português e francês. Vai o par a trocar por língua e as legendas em inglês e espanhol. Olhar também se há linha de créditos no fim |
+
+## Onde o projeto aparece SEM a WAS (não mudei)
+| Lugar | O que tem |
+|---|---|
+| `livros/wasmos6-2.json` (home) | Alexandre Socci / Rota Polar: 5 (4 nas 3 línguas de antes e 1 no francês novo) |
+| `i18n/legendas/world_polar-route-2.json` | Alexandre Socci / Rota Polar: 12 (en e es). Na página, o crédito acompanha o português, que já tem a WAS |
+| `legendas/wascredcards-14.json` | Alexandre Socci / Green Pixel: 1 |
+
+**Perguntar ao Alberto:** pôr a WAS também nestes do Alexandre Socci? Nos outros lugares (Biblioteca, perfis, galeria da home, legendas da Rota Polar) o crédito dele já tem a WAS; nos livros da home, não.
+
+## Refazer
+`npm i @fontsource/playfair-display @fontsource/lato @fontsource/montserrat` numa pasta fora do repositório; `python3 -B infografico.py <pasta>/node_modules/@fontsource` (1 minuto; as imagens soltas não ficam guardadas aqui; sem elas, `monta_v1.py` usa as de `v1-novos/`); `monta_v1.py`; `monta_filas.py`; `estaticas.py`; `leia.py`. Testes: `testes_filas.py` e `testes_v1.py`. Depois de publicar, `monta_v1.py` parte sozinho das versões mais altas, mas `wasmos6-2.json` tem nome fixo: mudar no programa.
+
+## Conferido
+- Filas: `gravar.py` e a trava de verdade contra um CMS de mentira. Passam, gravam igual, recusam repetir e recusam texto mexido. Fora o crédito, nada muda; nenhum "/ WAS /" no meio sobra.
+- Scripts: `node --check`, comparação com a versão que sai e, num navegador local, legendas, cartões, livros, home e infográficos nas 4 línguas. Na linha do tempo, só a função do crédito com os dados reais.
+- Imagens: comparação com as publicadas (só o crédito muda) e leitura dos créditos. Nada cortado.
+
+## Não conferido
+O CMS e o site de hoje, a tela nos dois temas e o teaser na tela (só sintaxe e comparação).

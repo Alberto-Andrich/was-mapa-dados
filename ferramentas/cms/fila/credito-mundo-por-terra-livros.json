@@ -1,0 +1,302 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/credito-was-ultimo-2026-12-26/LEIA.md",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046e5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mundo-por-terra",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "9b604f64c48a5df095370fbb920d808ccee01c501635d3a55a72d1479819093a",
+    "creditos-do-mosaico": "07bd8dcf08989762a8e72dbf932a7a81c413cb9f1f08fb4bb0fcc4a477342b57"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS, uso autorizado.",
+    "creditos-do-mosaico": "Capa e fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mundo-por-terra",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "11a0a1ab4db9ab6d48f2d890d6017f348e1909ff49a792840d8c1394be19c06b",
+    "creditos-do-mosaico": "cdd09873232909b93042c56e095000f4ce453694577176e898e8c825b3ca08c2"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission.",
+    "creditos-do-mosaico": "Cover and photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mundo-por-terra",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "2102be3730bfdd00fc4c40cb4d8a20b64f5c9021b1f28cb18509a9e054f0e1bb",
+    "creditos-do-mosaico": "3e584f4c6ddf605974bf484040f50430ef2e11e102aa21f331647e3730eb3df3"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado.",
+    "creditos-do-mosaico": "Portada y fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mundo-por-terra",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "2fdf4364a878c57dba2bb0b01f8701ee3a9f21a2eeff6a74648c4cb7b0d18cee",
+    "creditos-do-mosaico": "cb02f65a296d56b5100936b376e3dd7152cc261d9c1806404544ed403d91f8b2"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS, utilisation autorisée.",
+    "creditos-do-mosaico": "Couverture et photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS, utilisation autorisée."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77141",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mundo-por-terra-onde-terminam-as-estradas",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "16458f89e25deef17cb01fd4a5d37565f289a949e1935807777ccbc318e3098f"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Mundo por Terra. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77141",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mundo-por-terra-onde-terminam-as-estradas",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "1c8c5947c3a266e7ad753890941bce6726bf91415b265923e93992d2cb1e0ddf"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Mundo por Terra. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS (used with permission)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77141",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mundo-por-terra-onde-terminam-as-estradas",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "062c8c7528305fa4375b02b0bbab8c8eb3e7ad5cae734b17f95caf25e98402cd"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Mundo por Terra. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77141",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mundo-por-terra-onde-terminam-as-estradas",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "82f3c06ba13af6ad28b0255aed13e89a8dbd2cb1e29ff87a85505b97c41554f7"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Mundo por Terra. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS (utilisation autorisée)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77145",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mundo-por-terra-cada-canto-do-mundo",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "16458f89e25deef17cb01fd4a5d37565f289a949e1935807777ccbc318e3098f"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Mundo por Terra. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77145",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mundo-por-terra-cada-canto-do-mundo",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "1c8c5947c3a266e7ad753890941bce6726bf91415b265923e93992d2cb1e0ddf"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Mundo por Terra. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS (used with permission)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77145",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mundo-por-terra-cada-canto-do-mundo",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "062c8c7528305fa4375b02b0bbab8c8eb3e7ad5cae734b17f95caf25e98402cd"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Mundo por Terra. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b08f258d77963cbf4c77145",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mundo-por-terra-cada-canto-do-mundo",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "82f3c06ba13af6ad28b0255aed13e89a8dbd2cb1e29ff87a85505b97c41554f7"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Mundo por Terra. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS (utilisation autorisée)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lusage-du-monde",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "c687ef59c699b61380a0206608cd094effc702555721f79ac7c930058f846fc5"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Droz. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lusage-du-monde",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "fd02a4016d17405e342c092b4e8e62b857f74bca79bfb5b88605a4220d0a0191"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Droz. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS (used with permission)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lusage-du-monde",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "93159fbf8999c3e068ec84270df091342a18a5c855fad6d3b83bca5970215bd8"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Droz. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lusage-du-monde",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "26300552d29febb33da756a498cc171a4cb0ac025d567be986dc506ce6d0d10f"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Droz. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS (usage autorisé)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "in-siberia",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "e293876762f51bd3f50654d411f3f10ad7a2420d04ba4aa3cd7916f0c5fc956c"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Penguin. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "in-siberia",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "b4021b1e417de70ba2c457a85244b947ab127e219c353f66f601ee0a9fed1f35"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Penguin. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS (used with permission)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "in-siberia",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "4ef07a6aedd5989f4c793f8f1bce459ba5d5f5018fde123252c846ff712e6823"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Penguin. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "in-siberia",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "9ab96aaec7647d56c73dfac1c209a27b58ecdf962ba183a23fce250d19fb6b04"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Penguin. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS (usage autorisé)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jupiters-travels",
+   "lingua": "pt",
+   "antes_sha256": {
+    "creditos-do-mosaico": "09b60e710e0d435ca7fe6714403ce2c2152ec3dcfac5718add95346f955b284d"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Capa: Penguin Books. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jupiters-travels",
+   "lingua": "en",
+   "antes_sha256": {
+    "creditos-do-mosaico": "2476af34b8b832ca1e5b3b582a05606da41e40330061028e0d9d5f8815720b26"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Cover: Penguin Books. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS (used with permission)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jupiters-travels",
+   "lingua": "es",
+   "antes_sha256": {
+    "creditos-do-mosaico": "8449bebd70e125b055d2ee1145765507cd23940cc3d6fdcfe8a64adfeec80502"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Portada: Penguin Books. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS (uso autorizado)."
+   }
+  },
+  {
+   "id": "6b12d4c055e3acd92fe173e8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jupiters-travels",
+   "lingua": "fr",
+   "antes_sha256": {
+    "creditos-do-mosaico": "78a87577964c4f7bafdc5aace30b5583248a566508dc0de2714616fe76971cae"
+   },
+   "fieldData": {
+    "creditos-do-mosaico": "Couverture : Penguin Books. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS (usage autorisé)."
+   }
+  }
+ ]
+}

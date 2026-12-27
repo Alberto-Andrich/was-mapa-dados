@@ -1,0 +1,42 @@
+{
+ "rota-polar-igloo": [
+  1920,
+  1416
+ ],
+ "rota-polar-numeros": [
+  1920,
+  1740
+ ],
+ "mundo-por-terra-numeros": [
+  1920,
+  1608
+ ],
+ "rota-polar-quatro": [
+  1920,
+  1200
+ ],
+ "rota-polar-numeros-celular": [
+  1080,
+  2720
+ ],
+ "rota-polar-dia-a-dia": [
+  1920,
+  856
+ ],
+ "mundo-por-terra-numeros-celular": [
+  1080,
+  2400
+ ],
+ "rota-polar-igloo-celular": [
+  1080,
+  2950
+ ],
+ "rota-polar-dia-a-dia-celular": [
+  1080,
+  2392
+ ],
+ "rota-polar-quatro-celular": [
+  1080,
+  1780
+ ]
+}

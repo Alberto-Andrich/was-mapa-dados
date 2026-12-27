@@ -1,0 +1,1095 @@
+{
+ "aviso": "Reler cada nó no Webflow antes de trocar: \"atual\" é a cópia mais a troca feita na 16ª rodada. Nada aqui foi gravado.",
+ "paginas": [
+  {
+   "pagina": "6b08111f9e65b4d1cf73b288",
+   "endereco": "/world/polar-route",
+   "legendas": 17,
+   "nos": [
+    {
+     "no": "53a2fb5c-e6d4-effd-e8b6-e42b0f093233",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo sob os paredões da Enseada Admiralty, na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "O Igloo sob os paredões da Enseada Admiralty, na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo sob os paredões da Enseada Admiralty, na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo sob os paredões da Enseada Admiralty, na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo beneath the cliffs of Admiralty Inlet, arriving at Arctic Bay on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The Igloo beneath the cliffs of Admiralty Inlet, arriving at Arctic Bay on 3 September 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo beneath the cliffs of Admiralty Inlet, arriving at Arctic Bay on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo beneath the cliffs of Admiralty Inlet, arriving at Arctic Bay on 3 September 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo bajo los acantilados de la ensenada Admiralty, a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "El Igloo bajo los acantilados de la ensenada Admiralty, a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo bajo los acantilados de la ensenada Admiralty, a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo bajo los acantilados de la ensenada Admiralty, a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo sous les falaises de l’inlet de l’Amirauté, à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "L’Igloo sous les falaises de l’inlet de l’Amirauté, à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo sous les falaises de l’inlet de l’Amirauté, à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo sous les falaises de l’inlet de l’Amirauté, à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "9d9786c1-7fa9-ebe4-1321-4f3f52c7c92d",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo junto a un témpano a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "El Igloo junto a un témpano a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo junto a un témpano a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo junto a un témpano a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "a361691e-106a-3671-08e8-19463c48e18f",
+     "textos": {
+      "pt": {
+       "atual": "O motorhome e o reboque com o Igloo desmontado, a caminho do Ártico, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "O motorhome e o reboque com o Igloo desmontado, a caminho do Ártico, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O motorhome e o reboque com o Igloo desmontado, a caminho do Ártico, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O motorhome e o reboque com o Igloo desmontado, a caminho do Ártico, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The motorhome and the trailer carrying the dismantled Igloo, on the way to the Arctic, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "The motorhome and the trailer carrying the dismantled Igloo, on the way to the Arctic, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The motorhome and the trailer carrying the dismantled Igloo, on the way to the Arctic, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The motorhome and the trailer carrying the dismantled Igloo, on the way to the Arctic, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "La autocaravana y el remolque con el Igloo desmontado, camino del Ártico, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "La autocaravana y el remolque con el Igloo desmontado, camino del Ártico, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">La autocaravana y el remolque con el Igloo desmontado, camino del Ártico, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">La autocaravana y el remolque con el Igloo desmontado, camino del Ártico, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Le camping-car et la remorque avec l’Igloo démonté, en route vers l’Arctique, en juin 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "Le camping-car et la remorque avec l’Igloo démonté, en route vers l’Arctique, en juin 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Le camping-car et la remorque avec l’Igloo démonté, en route vers l’Arctique, en juin 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Le camping-car et la remorque avec l’Igloo démonté, en route vers l’Arctique, en juin 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "f429957f-7881-0bb8-13cc-5a98ed4abd4d",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo no cais de Tuktoyaktuk durante os preparativos, em julho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "O Igloo no cais de Tuktoyaktuk durante os preparativos, em julho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo no cais de Tuktoyaktuk durante os preparativos, em julho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo no cais de Tuktoyaktuk durante os preparativos, em julho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo at the Tuktoyaktuk dock during preparations, in July 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "The Igloo at the Tuktoyaktuk dock during preparations, in July 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo at the Tuktoyaktuk dock during preparations, in July 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo at the Tuktoyaktuk dock during preparations, in July 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo en el muelle de Tuktoyaktuk durante los preparativos, en julio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "El Igloo en el muelle de Tuktoyaktuk durante los preparativos, en julio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo en el muelle de Tuktoyaktuk durante los preparativos, en julio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo en el muelle de Tuktoyaktuk durante los preparativos, en julio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo au quai de Tuktoyaktuk pendant les préparatifs, en juillet 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "L’Igloo au quai de Tuktoyaktuk pendant les préparatifs, en juillet 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo au quai de Tuktoyaktuk pendant les préparatifs, en juillet 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo au quai de Tuktoyaktuk pendant les préparatifs, en juillet 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "d20278d6-4257-3900-f1ee-952fcaa43eb8",
+     "textos": {
+      "pt": {
+       "atual": "Placas de gelo espalhadas até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Placas de gelo espalhadas até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Placas de gelo espalhadas até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Placas de gelo espalhadas até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "Ice floes scattered to the horizon, seen by the drone in August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "Ice floes scattered to the horizon, seen by the drone in August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Ice floes scattered to the horizon, seen by the drone in August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Ice floes scattered to the horizon, seen by the drone in August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Témpanos esparcidos hasta el horizonte, vistos por el dron en agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Témpanos esparcidos hasta el horizonte, vistos por el dron en agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Témpanos esparcidos hasta el horizonte, vistos por el dron en agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Témpanos esparcidos hasta el horizonte, vistos por el dron en agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "f108b376-1a91-6222-358e-19475653e957",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo sur une eau calme, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "L’Igloo sur une eau calme, le 29 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo sur une eau calme, le 29 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo sur une eau calme, le 29 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "80d4a00b-2de8-36b2-63a8-398494a2e1d4",
+     "textos": {
+      "pt": {
+       "atual": "Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "Belugas seen by the drone in shallow water, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "Belugas seen by the drone in shallow water, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Belugas seen by the drone in shallow water, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Belugas seen by the drone in shallow water, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Des bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Des bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Des bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Des bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "f2adf7cf-cb0e-87a4-264e-56b35b8211a5",
+     "textos": {
+      "pt": {
+       "atual": "Os paredões de rocha na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Os paredões de rocha na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Os paredões de rocha na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Os paredões de rocha na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The rock cliffs on arrival at Arctic Bay, on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The rock cliffs on arrival at Arctic Bay, on 3 September 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The rock cliffs on arrival at Arctic Bay, on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The rock cliffs on arrival at Arctic Bay, on 3 September 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Los acantilados de roca a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Los acantilados de roca a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Los acantilados de roca a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Los acantilados de roca a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Les falaises rocheuses à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Les falaises rocheuses à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Les falaises rocheuses à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Les falaises rocheuses à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "96b8e950-b315-3bbd-f5f3-2c5ccb199b89",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo no Rio Pinheiros, em São Paulo, em março de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "O Igloo no Rio Pinheiros, em São Paulo, em março de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo no Rio Pinheiros, em São Paulo, em março de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo no Rio Pinheiros, em São Paulo, em março de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo on the Pinheiros River, in São Paulo, in March 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "The Igloo on the Pinheiros River, in São Paulo, in March 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo on the Pinheiros River, in São Paulo, in March 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo on the Pinheiros River, in São Paulo, in March 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo en el río Pinheiros, en São Paulo, en marzo de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "El Igloo en el río Pinheiros, en São Paulo, en marzo de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo en el río Pinheiros, en São Paulo, en marzo de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo en el río Pinheiros, en São Paulo, en marzo de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo sur le fleuve Pinheiros, à São Paulo, en mars 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "L’Igloo sur le fleuve Pinheiros, à São Paulo, en mars 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo sur le fleuve Pinheiros, à São Paulo, en mars 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo sur le fleuve Pinheiros, à São Paulo, en mars 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "ca794375-cb86-f48d-ddb8-56cffc06eaab",
+     "textos": {
+      "pt": {
+       "atual": "O motorhome à beira de um lago, a caminho do norte, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "O motorhome à beira de um lago, a caminho do norte, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O motorhome à beira de um lago, a caminho do norte, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O motorhome à beira de um lago, a caminho do norte, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The motorhome beside a lake, heading north, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "The motorhome beside a lake, heading north, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The motorhome beside a lake, heading north, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The motorhome beside a lake, heading north, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "La autocaravana a orillas de un lago, camino del norte, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "La autocaravana a orillas de un lago, camino del norte, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">La autocaravana a orillas de un lago, camino del norte, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">La autocaravana a orillas de un lago, camino del norte, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Le camping-car au bord d’un lac, en route vers le nord, en juin 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "Le camping-car au bord d’un lac, en route vers le nord, en juin 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Le camping-car au bord d’un lac, en route vers le nord, en juin 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Le camping-car au bord d’un lac, en route vers le nord, en juin 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "928231bb-b83e-61fa-921d-77f7a29bb3a6",
+     "textos": {
+      "pt": {
+       "atual": "As montanhas ao longo da estrada para o norte, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "As montanhas ao longo da estrada para o norte, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">As montanhas ao longo da estrada para o norte, em junho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">As montanhas ao longo da estrada para o norte, em junho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "Mountains along the road north, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "Mountains along the road north, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Mountains along the road north, in June 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Mountains along the road north, in June 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Las montañas a lo largo de la carretera hacia el norte, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "Las montañas a lo largo de la carretera hacia el norte, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Las montañas a lo largo de la carretera hacia el norte, en junio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Las montañas a lo largo de la carretera hacia el norte, en junio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Les montagnes le long de la route vers le nord, en juin 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "Les montagnes le long de la route vers le nord, en juin 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Les montagnes le long de la route vers le nord, en juin 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Les montagnes le long de la route vers le nord, en juin 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "88e95e3b-900e-0695-74a1-97640eff9ce4",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo navegando em Tuktoyaktuk, na véspera da partida, em 18 de julho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "O Igloo navegando em Tuktoyaktuk, na véspera da partida, em 18 de julho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo navegando em Tuktoyaktuk, na véspera da partida, em 18 de julho de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo navegando em Tuktoyaktuk, na véspera da partida, em 18 de julho de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo sailing at Tuktoyaktuk, the day before departure, on 18 July 2022. Photo: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "The Igloo sailing at Tuktoyaktuk, the day before departure, on 18 July 2022. Photo: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo sailing at Tuktoyaktuk, the day before departure, on 18 July 2022. Photo: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo sailing at Tuktoyaktuk, the day before departure, on 18 July 2022. Photo: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo navegando en Tuktoyaktuk, la víspera de la partida, el 18 de julio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.",
+       "novo": "El Igloo navegando en Tuktoyaktuk, la víspera de la partida, el 18 de julio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo navegando en Tuktoyaktuk, la víspera de la partida, el 18 de julio de 2022. Foto: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo navegando en Tuktoyaktuk, la víspera de la partida, el 18 de julio de 2022. Foto: Alexandre Socci / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo naviguant à Tuktoyaktuk, la veille du départ, le 18 juillet 2022. Photo : Alexandre Socci / WAS / Rota Polar.",
+       "novo": "L’Igloo naviguant à Tuktoyaktuk, la veille du départ, le 18 juillet 2022. Photo : Alexandre Socci / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo naviguant à Tuktoyaktuk, la veille du départ, le 18 juillet 2022. Photo&nbsp;: Alexandre Socci / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo naviguant à Tuktoyaktuk, la veille du départ, le 18 juillet 2022. Photo&nbsp;: Alexandre Socci / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "0d2d5e30-7907-aea9-edd7-c78aee835140",
+     "textos": {
+      "pt": {
+       "atual": "A placa de gelo vista de cima, com o Igloo ao lado, em 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "A placa de gelo vista de cima, com o Igloo ao lado, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">A placa de gelo vista de cima, com o Igloo ao lado, em 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">A placa de gelo vista de cima, com o Igloo ao lado, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The ice floe seen from above, with the Igloo alongside, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The ice floe seen from above, with the Igloo alongside, on 27 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The ice floe seen from above, with the Igloo alongside, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The ice floe seen from above, with the Igloo alongside, on 27 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El témpano visto desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "El témpano visto desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El témpano visto desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El témpano visto desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "5c9569dc-c5cc-89e3-7b66-6fa80a6cecbf",
+     "textos": {
+      "pt": {
+       "atual": "Baleias vistas pelo drone, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Baleias vistas pelo drone, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Baleias vistas pelo drone, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Baleias vistas pelo drone, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "Whales seen by the drone, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "Whales seen by the drone, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Whales seen by the drone, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Whales seen by the drone, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Ballenas vistas por el dron, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Ballenas vistas por el dron, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Ballenas vistas por el dron, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Ballenas vistas por el dron, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Des baleines vues par le drone, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Des baleines vues par le drone, le 29 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Des baleines vues par le drone, le 29 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Des baleines vues par le drone, le 29 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "52efa339-b811-6b7f-a5ae-324d528105c4",
+     "textos": {
+      "pt": {
+       "atual": "Uma ilhota de cascalho cercada de água verde, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Uma ilhota de cascalho cercada de água verde, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Uma ilhota de cascalho cercada de água verde, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Uma ilhota de cascalho cercada de água verde, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Un îlot de graviers entouré d’eau verte, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Un îlot de graviers entouré d’eau verte, le 29 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Un îlot de graviers entouré d’eau verte, le 29 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Un îlot de graviers entouré d’eau verte, le 29 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "93889917-6f1f-ecee-62b0-ec8452c0cbc9",
+     "textos": {
+      "pt": {
+       "atual": "Um urso-polar numa praia de cascalho, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Um urso-polar numa praia de cascalho, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Um urso-polar numa praia de cascalho, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Um urso-polar numa praia de cascalho, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "A polar bear on a gravel beach, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "A polar bear on a gravel beach, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">A polar bear on a gravel beach, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">A polar bear on a gravel beach, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "Un oso polar en una playa de grava, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "Un oso polar en una playa de grava, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Un oso polar en una playa de grava, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Un oso polar en una playa de grava, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "Un ours polaire sur une plage de graviers, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "Un ours polaire sur une plage de graviers, le 31 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">Un ours polaire sur une plage de graviers, le 31 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">Un ours polaire sur une plage de graviers, le 31 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    },
+    {
+     "no": "b30894ca-df98-e614-4e9d-93f9c71438c5",
+     "textos": {
+      "pt": {
+       "atual": "O Igloo no meio de um grupo de belugas, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "O Igloo no meio de um grupo de belugas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">O Igloo no meio de um grupo de belugas, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">O Igloo no meio de um grupo de belugas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "en": {
+       "atual": "The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+       "novo": "The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "es": {
+       "atual": "El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+       "novo": "El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar / WAS.</p>"
+      },
+      "fr": {
+       "atual": "L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar.",
+       "novo": "L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo : Igor Bely / Rota Polar / WAS.",
+       "html_atual": "<p class=\"dw-cap-txt\">L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo&nbsp;: Igor Bely / WAS / Rota Polar.</p>",
+       "html_novo": "<p class=\"dw-cap-txt\">L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo&nbsp;: Igor Bely / Rota Polar / WAS.</p>"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "pagina": "64deae254b5dc28b31804160",
+   "endereco": "/",
+   "nota": "cópia de 24 e 25/12",
+   "nos": [
+    {
+     "no": "187e9813-a57e-9f17-3567-72562efa7043",
+     "textos": {
+      "pt": {
+       "atual": "Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.",
+       "novo": "Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS, uso autorizado.",
+       "html_atual": "<div class=\"capa-cred capa-unica\">Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.</div>",
+       "html_novo": "<div class=\"capa-cred capa-unica\">Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS, uso autorizado.</div>"
+      },
+      "en": {
+       "atual": "Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+       "novo": "Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission.",
+       "html_atual": "<div class=\"capa-cred capa-unica\">Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.</div>",
+       "html_novo": "<div class=\"capa-cred capa-unica\">Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission.</div>"
+      },
+      "es": {
+       "atual": "Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+       "novo": "Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado.",
+       "html_atual": "<div class=\"capa-cred capa-unica\">Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.</div>",
+       "html_novo": "<div class=\"capa-cred capa-unica\">Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado.</div>"
+      },
+      "fr": {
+       "atual": "Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.",
+       "novo": "Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS, utilisation autorisée.",
+       "html_atual": "<div class=\"capa-cred capa-unica\">Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.</div>",
+       "html_novo": "<div class=\"capa-cred capa-unica\">Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS, utilisation autorisée.</div>"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "pagina": "6b079f60d5a645e8c1acc3ea",
+   "endereco": "/world/world-by-land",
+   "legendas": 48,
+   "nota": "Não há cópia desta página no repositório: faltam os ids e os textos em português e em francês. Ler os nós e, em cada legenda, trocar só o par abaixo. Os textos em inglês e espanhol vêm de i18n/legendas/world_world-by-land.json. Com waslegendas 1.0.27 no ar antes, a tradução em inglês e espanhol continua funcionando; com a 1.0.26 a legenda apareceria em português.",
+   "trocar": {
+    "pt": [
+     "Roy Rudnick e Michelle Weiss / Mundo por Terra",
+     "Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"
+    ],
+    "en": [
+     "Roy Rudnick and Michelle Weiss / Mundo por Terra",
+     "Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS"
+    ],
+    "es": [
+     "Roy Rudnick y Michelle Weiss / Mundo por Terra",
+     "Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS"
+    ],
+    "fr": [
+     "Roy Rudnick et Michelle Weiss / Mundo por Terra",
+     "Roy Rudnick et Michelle Weiss / Mundo por Terra / WAS"
+    ]
+   },
+   "legendas_en_es": [
+    {
+     "chave": "dpdltn",
+     "en": {
+      "atual": "Roy and Michelle at the entrance to the Sakha Republic (Yakutia), in February 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Roy and Michelle at the entrance to the Sakha Republic (Yakutia), in February 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Roy y Michelle a la entrada de la República de Sajá (Yakutia), en febrero de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Roy y Michelle a la entrada de la República de Sajá (Yakutia), en febrero de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "ojd4qf",
+     "en": {
+      "atual": "Bonnet open in the Siberian winter. In extreme cold, looking after the engine is a matter of survival. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Bonnet open in the Siberian winter. In extreme cold, looking after the engine is a matter of survival. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Capó abierto en el invierno siberiano. Con frío extremo, cuidar el motor es cuestión de supervivencia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Capó abierto en el invierno siberiano. Con frío extremo, cuidar el motor es cuestión de supervivencia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1bun6vw",
+     "en": {
+      "atual": "Atacama Desert, Chile, March 2007, in the first weeks of the journey. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Atacama Desert, Chile, March 2007, in the first weeks of the journey. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Desierto de Atacama, Chile, marzo de 2007, en las primeras semanas del viaje. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Desierto de Atacama, Chile, marzo de 2007, en las primeras semanas del viaje. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "f8pvug",
+     "en": {
+      "atual": "Bolivian women at a street market, Bolivia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Bolivian women at a street market, Bolivia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Señoras bolivianas en un mercado callejero, Bolivia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Señoras bolivianas en un mercado callejero, Bolivia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "ogdt6d",
+     "en": {
+      "atual": "Mount Roraima, Venezuela, in October 2009, already on the way home. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Mount Roraima, Venezuela, in October 2009, already on the way home. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "El monte Roraima, en Venezuela, en octubre de 2009, ya de camino a casa. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "El monte Roraima, en Venezuela, en octubre de 2009, ya de camino a casa. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "c5fc1b",
+     "en": {
+      "atual": "Uluru (Ayers Rock), in central Australia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Uluru (Ayers Rock), in central Australia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Uluru (Ayers Rock), en el centro de Australia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Uluru (Ayers Rock), en el centro de Australia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1bos9z3",
+     "en": {
+      "atual": "The Lobo da Estrada on Eighty Mile Beach, northwest Australia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The Lobo da Estrada on Eighty Mile Beach, northwest Australia, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "El Lobo da Estrada en Eighty Mile Beach, en el noroeste de Australia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "El Lobo da Estrada en Eighty Mile Beach, en el noroeste de Australia, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1invkco",
+     "en": {
+      "atual": "Moeraki Boulders, on New Zealand's South Island, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Moeraki Boulders, on New Zealand's South Island, 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Moeraki Boulders, en la Isla Sur de Nueva Zelanda, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Moeraki Boulders, en la Isla Sur de Nueva Zelanda, 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1sjnsz8",
+     "en": {
+      "atual": "A H’mong mother with her son, in Sa Pa, northern Vietnam, December 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "A H’mong mother with her son, in Sa Pa, northern Vietnam, December 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Madre del pueblo H’mong con su hijo, en Sa Pa, en el norte de Vietnam, diciembre de 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Madre del pueblo H’mong con su hijo, en Sa Pa, en el norte de Vietnam, diciembre de 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1iz1u3q",
+     "en": {
+      "atual": "The bath of faith in the Ganges, in Varanasi, India, March 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The bath of faith in the Ganges, in Varanasi, India, March 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "El baño de fe en el río Ganges, en Varanasi, India, marzo de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "El baño de fe en el río Ganges, en Varanasi, India, marzo de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "2ttwxl",
+     "en": {
+      "atual": "On the Annapurna Circuit, Nepal, March 2008: 220 kilometres on foot in 15 days. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "On the Annapurna Circuit, Nepal, March 2008: 220 kilometres on foot in 15 days. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "En el Circuito del Annapurna, Nepal, marzo de 2008: 220 kilómetros a pie en 15 días. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "En el Circuito del Annapurna, Nepal, marzo de 2008: 220 kilómetros a pie en 15 días. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "15cc3x4",
+     "en": {
+      "atual": "A decorated, overloaded truck in Pakistan, May 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "A decorated, overloaded truck in Pakistan, May 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Camión decorado y sobrecargado en Pakistán, mayo de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Camión decorado y sobrecargado en Pakistán, mayo de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1nz25ce",
+     "en": {
+      "atual": "Naqsh-e Jahan Square, in Isfahan, Iran, June 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Naqsh-e Jahan Square, in Isfahan, Iran, June 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "La plaza Naqsh-e Jahan, en Isfahán, Irán, junio de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "La plaza Naqsh-e Jahan, en Isfahán, Irán, junio de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "12qyc92",
+     "en": {
+      "atual": "Wadi Rum desert, Jordan, July 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Wadi Rum desert, Jordan, July 2008. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Desierto de Wadi Rum, Jordania, julio de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Desierto de Wadi Rum, Jordania, julio de 2008. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1q82uo1",
+     "en": {
+      "atual": "Elephants on the Kenyan savanna. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Elephants on the Kenyan savanna. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Elefantes en la sabana de Kenia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Elefantes en la sabana de Kenia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1a5dwd3",
+     "en": {
+      "atual": "The pyramids of Karima, in northern Sudan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The pyramids of Karima, in northern Sudan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Las pirámides de Karima, en el norte de Sudán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Las pirámides de Karima, en el norte de Sudán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "15eqjwa",
+     "en": {
+      "atual": "Four (and a baby) on a motorbike, in Cameroon. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Four (and a baby) on a motorbike, in Cameroon. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Cuatro (y un bebé) en una moto, en Camerún. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Cuatro (y un bebé) en una moto, en Camerún. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "vkie86",
+     "en": {
+      "atual": "Mud mosque in Mali, in the Sahel. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Mud mosque in Mali, in the Sahel. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Mezquita de barro en Malí, en el Sahel. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Mezquita de barro en Malí, en el Sahel. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1yyyt6v",
+     "en": {
+      "atual": "Deadvlei, the Dead Valley, in the Namib desert. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Deadvlei, the Dead Valley, in the Namib desert. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Deadvlei, el Valle Muerto, en el desierto de Namibia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Deadvlei, el Valle Muerto, en el desierto de Namibia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "12u5hwf",
+     "en": {
+      "atual": "Winter road through the taiga, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Winter road through the taiga, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Carretera de invierno por la taiga, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Carretera de invierno por la taiga, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1m3ob6n",
+     "en": {
+      "atual": "On the winter road, in March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "On the winter road, in March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "En la carretera de invierno, en marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "En la carretera de invierno, en marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "pmz2on",
+     "en": {
+      "atual": "In Oymyakon, Yakutia, the village known as the Pole of Cold. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "In Oymyakon, Yakutia, the village known as the Pole of Cold. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "En Oymyakon, en Yakutia, el poblado conocido como Polo del Frío. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "En Oymyakon, en Yakutia, el poblado conocido como Polo del Frío. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "189kybq",
+     "en": {
+      "atual": "Northern lights over the camp, in the eastern Russian winter. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Northern lights over the camp, in the eastern Russian winter. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Aurora boreal sobre el campamento, en el invierno del este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Aurora boreal sobre el campamento, en el invierno del este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "10011fn",
+     "en": {
+      "atual": "With local people, in a heated tent along the way. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "With local people, in a heated tent along the way. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Con habitantes de la región, en una tienda caldeada en el camino. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Con habitantes de la región, en una tienda caldeada en el camino. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1bscn25",
+     "en": {
+      "atual": "The trek to Lake Chaqmaqtin, in the Afghan Pamir, in October 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The trek to Lake Chaqmaqtin, in the Afghan Pamir, in October 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "La caminata hasta el lago Chaqmaqtin, en el Pamir afgano, en octubre de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "La caminata hasta el lago Chaqmaqtin, en el Pamir afgano, en octubre de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "14vwq1",
+     "en": {
+      "atual": "Roy and Michelle facing the Wakhan valley. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Roy and Michelle facing the Wakhan valley. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Roy y Michelle frente al valle de Wakhan. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Roy y Michelle frente al valle de Wakhan. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "b2ugui",
+     "en": {
+      "atual": "Inside a yurt, with a Kyrgyz family of the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Inside a yurt, with a Kyrgyz family of the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Dentro de una yurta, con una familia kirguís del Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Dentro de una yurta, con una familia kirguís del Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1t90qqb",
+     "en": {
+      "atual": "Kyrgyz camp with yaks, at more than 4,000 metres. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Kyrgyz camp with yaks, at more than 4,000 metres. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Campamento kirguís con yaks, a más de 4.000 metros. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Campamento kirguís con yaks, a más de 4.000 metros. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1vc6i63",
+     "en": {
+      "atual": "Roy prepares the paramotor beside the Defender, in Mangystau, on November 13, 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Roy prepares the paramotor beside the Defender, in Mangystau, on November 13, 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Roy prepara el paramotor junto al Defender, en Mangystau, el 13 de noviembre de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Roy prepara el paramotor junto al Defender, en Mangystau, el 13 de noviembre de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "8teezs",
+     "en": {
+      "atual": "Limestone mesas seen from the paramotor. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Limestone mesas seen from the paramotor. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Mesetas de caliza vistas desde el paramotor. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Mesetas de caliza vistas desde el paramotor. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1l6jv1d",
+     "en": {
+      "atual": "Erosion carves grooves into the slopes, seen from above. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Erosion carves grooves into the slopes, seen from above. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "La erosión dibuja surcos en las laderas, vista desde arriba. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "La erosión dibuja surcos en las laderas, vista desde arriba. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "q9egqo",
+     "en": {
+      "atual": "The cliffs of Mangystau, in western Kazakhstan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The cliffs of Mangystau, in western Kazakhstan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Los paredones de Mangystau, en el oeste de Kazajistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Los paredones de Mangystau, en el oeste de Kazajistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "vi9env",
+     "en": {
+      "atual": "On the blue ice, in the Siberian winter, in March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "On the blue ice, in the Siberian winter, in March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Sobre el hielo azul, en el invierno de Siberia, en marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Sobre el hielo azul, en el invierno de Siberia, en marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "yeew98",
+     "en": {
+      "atual": "The Lobo da Estrada on a frozen river in eastern Russia, in the winter of 2016, during the Latitude 70 project. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The Lobo da Estrada on a frozen river in eastern Russia, in the winter of 2016, during the Latitude 70 project. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "El Lobo da Estrada sobre un río congelado en el este de Rusia, en el invierno de 2016, durante el proyecto Latitude 70. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "El Lobo da Estrada sobre un río congelado en el este de Rusia, en el invierno de 2016, durante el proyecto Latitude 70. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "tzitld",
+     "en": {
+      "atual": "The low winter sun over the ice road, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The low winter sun over the ice road, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "El sol bajo del invierno sobre la carretera de hielo, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "El sol bajo del invierno sobre la carretera de hielo, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1y4fs1e",
+     "en": {
+      "atual": "Winter road in the forest, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Winter road in the forest, in eastern Russia. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Carretera de invierno en el bosque, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Carretera de invierno en el bosque, en el este de Rusia. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1d929ne",
+     "en": {
+      "atual": "A break in the deep snow, in the winter of 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "A break in the deep snow, in the winter of 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Una pausa en la nieve profunda, en el invierno de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Una pausa en la nieve profunda, en el invierno de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1m6xob8",
+     "en": {
+      "atual": "Children in the Wakhan Corridor, Afghanistan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Children in the Wakhan Corridor, Afghanistan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Niños en el Corredor de Wakhan, Afganistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Niños en el Corredor de Wakhan, Afganistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "710324",
+     "en": {
+      "atual": "Caravan on a slope of the Afghan Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Caravan on a slope of the Afghan Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Caravana en una ladera del Pamir afgano. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Caravana en una ladera del Pamir afgano. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1c6bkg7",
+     "en": {
+      "atual": "Michelle with Bactrian camels, with two humps, in the high Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Michelle with Bactrian camels, with two humps, in the high Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Michelle con camellos bactrianos, de dos jorobas, en el alto Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Michelle con camellos bactrianos, de dos jorobas, en el alto Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1gkxngj",
+     "en": {
+      "atual": "Roy greets a Kyrgyz horseman in the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Roy greets a Kyrgyz horseman in the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Roy saluda a un jinete kirguís en el Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Roy saluda a un jinete kirguís en el Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1yy74hj",
+     "en": {
+      "atual": "Kyrgyz woman and child in a Pamir yurt. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Kyrgyz woman and child in a Pamir yurt. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Mujer y niño kirguises en una yurta del Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Mujer y niño kirguises en una yurta del Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "7ponco",
+     "en": {
+      "atual": "Skull of an argali, the Marco Polo sheep, in the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Skull of an argali, the Marco Polo sheep, in the Pamir. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Cráneo de argali, el carnero de Marco Polo, en el Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Cráneo de argali, el carnero de Marco Polo, en el Pamir. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1myoru",
+     "en": {
+      "atual": "Mangystau, seen from the paramotor. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Mangystau, seen from the paramotor. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Mangystau, visto desde el paramotor. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Mangystau, visto desde el paramotor. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1dbuccl",
+     "en": {
+      "atual": "A lone mesa in the Mangystau desert. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "A lone mesa in the Mangystau desert. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Una meseta aislada en el desierto de Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Una meseta aislada en el desierto de Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "4h12vk",
+     "en": {
+      "atual": "Cliffs of Mangystau, in western Kazakhstan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Cliffs of Mangystau, in western Kazakhstan. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Paredones de Mangystau, en el oeste de Kazajistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Paredones de Mangystau, en el oeste de Kazajistán. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1kehrhy",
+     "en": {
+      "atual": "Erosion valleys in Mangystau. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "Erosion valleys in Mangystau. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "Valles de erosión en Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "Valles de erosión en Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    },
+    {
+     "chave": "1x3dt2x",
+     "en": {
+      "atual": "The moon over the mesas of Mangystau. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.",
+      "novo": "The moon over the mesas of Mangystau. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra / WAS, used with permission."
+     },
+     "es": {
+      "atual": "La luna sobre las mesetas de Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.",
+      "novo": "La luna sobre las mesetas de Mangystau. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra / WAS, uso autorizado."
+     }
+    }
+   ]
+  }
+ ]
+}
