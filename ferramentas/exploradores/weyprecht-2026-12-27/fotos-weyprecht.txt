@@ -2,8 +2,8 @@
 # 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
 # Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
 
-# karl-weyprecht, principal | Karl_Weyprecht-29208eae | Karl Weyprecht. Foto de autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Karl_Weyprecht.jpg | NÃO vista. Commons: 1.216 x 1.800, domínio público, sem autor nem data (trecho da busca). Conferir se é ele e o corte do rosto em todos os aparelhos
+# karl-weyprecht, principal | Karl_Weyprecht-29208eae | Karl Weyprecht. Foto de autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Karl_Weyprecht.jpg | Vista em 27/12/2026. Commons: 1.216 x 1.800, domínio público, autor desconhecido, sem data. Rosto entre 12% e 62% da altura
 Karl Weyprecht.jpg
 
-# karl-weyprecht, segunda | Julius_Payer_Nie_zur_ck-667ef281 | Nie zurück!. Pintura de Julius Payer, 1892, Museu de História Militar de Viena. Domínio público. | https://commons.wikimedia.org/wiki/File:Julius_Payer_Nie_zur%C3%BCck.jpg | NÃO vista nesta sessão. Commons: 1.209 x 876, domínio público. Já usada no perfil de Payer
-Julius Payer Nie zurück.jpg
+# karl-weyprecht, segunda | Franz_Chalaupka_Das_Verlassen_der_Tegethoff_am_20_Mai_1874-ffadc23 | Das Verlassen des Tegetthoff. Pintura de Franz Chalaupka, 1899. Domínio público. | https://commons.wikimedia.org/wiki/File:Franz_Chalaupka_Das_Verlassen_der_Tegethoff_am_20_Mai_1874.jpg | Vista em 27/12/2026. Commons: 5.000 x 3.284, domínio público, Franz Chalaupka; assinada em 1899. Trocada no lugar de Nie zurück, que já está no perfil de Payer
+Franz Chalaupka Das Verlassen der Tegethoff am 20 Mai 1874.jpg

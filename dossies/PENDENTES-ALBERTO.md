@@ -44,11 +44,12 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 108 | **Alta** (segunda, 28/12, 9h) | 26/12 22h10 | Eduardo Nery: mandar a autorização de uso de fotos e textos, para leitura jurídica (documento e mensagem prontos, no chat 80) | Mandar na segunda e trazer a resposta |
 | 111 | **Alta** | 26/12 22h45 | Baffin: título e ícone aprovados. Faltam a revisão do texto e mandar a mensagem de fotos a Caleb e Henry | Avisar quando terminar de revisar |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
-| 112 | Baixa | 27/12 04h48 | Manpupuner é sagrado para os mansi: mantém o ponto arredondado no mapa? | Dizer sim ou não |
-| 113 | Baixa | 27/12 04h48 | Ícone dos guias de lugares gelados: hoje sai o de expedição (camelos na areia). Trocar por um de frio? | Dizer sim ou não |
-| 114 | Média | 27/12 04h48 | Capa parada do Mapa da aventura na home ainda mostra o norte da Rússia vazio. Refazer a imagem? | Dizer sim ou não |
-| 115 | Baixa | 27/12 09h50 | Criar o perfil de Karl Weyprecht em Grandes exploradores? | Dizer sim ou não |
 | 116 | **Alta** (hoje) | 27/12 09h38 | Lista dos perfis: quem mais sai; e quem estiver pela metade em 30/12 fica escondido no lançamento? | Mandar os nomes e sim ou não |
+| 117 | **Alta** (até 28/12, 9h) | 27/12 11h41 | Limpeza do histórico do GitHub, segunda 28/12 de manhã: exige a Conta 2 PARADA, e ela agora trabalha nos casos do Tribunal | Escolher: parar a outra conta na segunda de manhã, ou deixar a limpeza para depois de 2/1 |
+| 118 | Média | 27/12 11h35 | Reportagens (Heinz, deficiência, comida, ilhas), lista dos perfis e fotos de Marrakech em DNG: ele revisa no computador | LEMBRAR quando ele avisar que está no computador |
+| 119 | Média | 27/12 11h45 | Crédito de quem revisar guia: "Revisado por Fulano de Tal, do Conselho Editorial da WAS" serve? (melhor que "humanizado", que sugere texto de máquina) | Sim ou outra frase |
+| 120 | Média | 27/12 11h45 | Galeria do Thistlegorm: tirar as outras fotos com cara de IA e trocar a capa da galeria? | Sim ou não |
+| 121 | Média | 27/12 11h45 | Radar: aprovar os 2 temas (corais 2027; reserva marinha Rei Dom Carlos)? | Sim ou não |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 

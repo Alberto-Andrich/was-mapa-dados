@@ -13,7 +13,10 @@ def modulo(n,c):
     s=importlib.util.spec_from_file_location(n,c); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 SER=modulo('series_monta',R+'/ferramentas/series/monta.py')   # línguas, endereços e assinatura iguais aos das duas séries
 L,LOC,PRE,W,esc=SER.L,SER.LOC,SER.PRE,SER.W,SER.esc
-PUB='2026-12-24'   # data de publicação; caso revisto depois: ATUAL[caso]='2027-..'
+PUB='2026-12-24'   # data dos 6 primeiros casos; os novos vão em PUBS
+PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti')}
+def pub(n): return PUBS.get(n,PUB)
+# data de publicação; caso revisto depois: ATUAL[caso]='2027-..'
 ATUAL={}   # os minutos de atualizado-em seguem a ordem de CASOS: a entrada mostra o mais novo primeiro e, no mesmo dia, essa ordem (Brasil abre)
 def le(c): return json.load(open(c,encoding='utf8'))
 def grava(c,o): open(c,'w',encoding='utf8').write(json.dumps(o,ensure_ascii=False,indent=1)); print('gravado',os.path.relpath(c,R))
@@ -45,10 +48,10 @@ def corpo(n,o,l):
     velho=f'<p class="dw-small" data-selo="1"><strong>{monta.BL[l]}</strong> {monta.BAL[b][l]}</p>'
     assert c.count(velho)==1,(n,l,'etiqueta não achada')
     c=c.replace(velho,f'<p class="dw-small sr-linha" data-selo="1"><strong>{monta.BL[l]}</strong> <span class="sr-bal sr-b-{est2}">{monta.BAL[b][l]}</span></p>')
-    d={'publicado':PUB}
+    d={'publicado':pub(n)}
     c+=f'<p class="dw-small">World Adventure Society · {SER.assina(d,l)}</p>'
     org={'@type':'Organization','name':'World Adventure Society'}
-    ld={'@context':'https://schema.org','@type':'Article','headline':x['name'],'description':x['descricao-seo'],'image':u+'-1600.webp','datePublished':PUB,**({'dateModified':ATUAL[n]} if n in ATUAL else {}),'inLanguage':{'pt':'pt-BR'}.get(l,l),
+    ld={'@context':'https://schema.org','@type':'Article','headline':x['name'],'description':x['descricao-seo'],'image':u+'-1600.webp','datePublished':pub(n),**({'dateModified':ATUAL[n]} if n in ATUAL else {}),'inLanguage':{'pt':'pt-BR'}.get(l,l),
         'mainEntityOfPage':f'https://www.worldadventuresociety.org{PRE[l]}/court-of-history/{o["slug"]}','isPartOf':{'@type':'CollectionPage','name':monta.SERIE[l],'url':f'https://www.worldadventuresociety.org{PRE[l]}/court-of-history'},'author':org,'publisher':org}
     return ('<div data-rt-embed-type="true"><section id="inicio" class="dw-section"><div class="dw-wrap">'+fig+c+'</div></section>'
             '<script type="application/ld+json">'+json.dumps(ld,ensure_ascii=False).replace('</','<\\/')+'</script></div>')
@@ -56,7 +59,7 @@ def campos(n,o,l):
     x=o['linguas'][l]; u=W+kfoto(n)+'-1600.webp'
     for k,m in (('titulo-seo',65),('descricao-seo',160),('resumo',300),('frase-do-card',70)): assert 0<len(x[k])<=m,(n,l,k,len(x[k]))
     return {'name':x['name'],'slug':o['slug'],**{k:x[k] for k in ('chapeu','resumo','titulo-seo','descricao-seo','quando','onde','balanca','frase-do-card')},
-            'corpo':corpo(n,o,l),'foto-do-worker':u,'foto-de-compartilhamento-worker':u,'atualizado-em':ATUAL.get(n,PUB)+f'T12:{59-monta.CASOS.index(n):02d}:00.000Z'}
+            'corpo':corpo(n,o,l),'foto-do-worker':u,'foto-de-compartilhamento-worker':u,'atualizado-em':ATUAL.get(n,pub(n))+f'T12:{59-monta.CASOS.index(n):02d}:00.000Z'}
 def casos():
     """lê saida/ e avisa se ela ficou velha em relação a casos/*.py"""
     o={}

@@ -46,7 +46,7 @@ A comida não dava para mais um ano, e o maquinista Otto Krisch tinha morrido em
 
 Vários quiseram voltar para bordo. Weyprecht falou com eles e os convenceu a seguir. Conta-se que tinha uma Bíblia na mão. Por dentro, ele também duvidava: segundo a Biblioteca Nacional da Áustria, fazia planos em segredo de voltar ao navio, se até o fim de agosto não tivessem avançado o bastante. Não foi preciso. Em meados de agosto, acharam mar aberto. No dia 24, depois de 96 dias, os pescadores russos da escuna Nikolai os recolheram em Nova Zembla. Em setembro, estavam em Vardø, na Noruega.
 
-*Nie zurück! (Nunca voltar!). Weyprecht pede à tripulação que siga para o sul, em 1874. Pintura de Julius Payer, 1892, Museu de História Militar de Viena, domínio público, via Wikimedia Commons.*
+*A tripulação deixa o Tegetthoff, preso no gelo, em 20 de maio de 1874. O quadro foi feito 25 anos depois. Pintura de Franz Chalaupka, 1899, domínio público, via Wikimedia Commons.*
 
 ## Dois chefes e uma briga
 
@@ -135,7 +135,7 @@ Porque cuidou da tripulação quando tudo parecia perdido e, depois, pediu aos p
 As imagens vêm do Wikimedia Commons. Os fatos foram conferidos em 27 de dezembro de 2026 em trechos da Deutsche Biographie (os dicionários NDB, de 2024, e ADB, de 1897), do dicionário biográfico da Academia de Ciências da Áustria, da Hessische Biografie e das enciclopédias das cidades de Darmstadt e de Viena; do diário de Weyprecht traduzido por William Barr (Polar Record, 2011); do Instituto Alfred Wegener e da revista Polarforschung; da Biblioteca Nacional da Áustria; da NOAA, para o Ano Polar; do livro de Julius Payer (1876); e do Wiener Zeitung. A Wikipédia serviu só de apoio.
 
 - Karl Weyprecht. Foto de autor desconhecido. Domínio público.
-- Nie zurück!. Pintura de Julius Payer, 1892, Museu de História Militar de Viena. Domínio público.
+- Das Verlassen des Tegetthoff. Pintura de Franz Chalaupka, 1899. Domínio público.
 
 ---
 
@@ -181,7 +181,7 @@ There was not enough food for another year, and the engineer Otto Krisch had die
 
 Several wanted to go back on board. Weyprecht spoke to them and persuaded them to go on. The story goes that he had a Bible in his hand. Inside, he had doubts too: according to the Austrian National Library, he was secretly planning to return to the ship if they had not got far enough by the end of August. There was no need. In mid-August they found open sea. On the 24th, after 96 days, the Russian fishermen of the schooner Nikolai picked them up off Novaya Zemlya. In September they were in Vardø, Norway.
 
-*Nie zurück! (Never back!). Weyprecht urges the crew to keep going south, in 1874. Painting by Julius Payer, 1892, Museum of Military History, Vienna, public domain, via Wikimedia Commons.*
+*The crew leaves the Tegetthoff, trapped in the ice, on 20 May 1874. The picture was painted 25 years later. Painting by Franz Chalaupka, 1899, public domain, via Wikimedia Commons.*
 
 ## Two leaders and a quarrel
 
@@ -270,7 +270,7 @@ Because he looked after his crew when all seemed lost and then asked countries t
 Images come from Wikimedia Commons. Facts were checked on 27 December 2026 in extracts from the Deutsche Biographie (the dictionaries NDB, 2024, and ADB, 1897), the biographical dictionary of the Austrian Academy of Sciences, the Hessische Biografie and the city encyclopedias of Darmstadt and Vienna; Weyprecht’s diary translated by William Barr (Polar Record, 2011); the Alfred Wegener Institute and the journal Polarforschung; the Austrian National Library; NOAA, for the Polar Year; Julius Payer’s book (1876); and the Wiener Zeitung. Wikipedia was used only as support.
 
 - Karl Weyprecht. Photo by an unknown author. Public domain.
-- Nie zurück!. Painting by Julius Payer, 1892, Museum of Military History, Vienna. Public domain.
+- Das Verlassen des Tegetthoff. Painting by Franz Chalaupka, 1899. Public domain.
 
 ---
 
@@ -316,7 +316,7 @@ La comida no alcanzaba para otro año, y el maquinista Otto Krisch había muerto
 
 Varios quisieron volver a bordo. Weyprecht les habló y los convenció de seguir. Se cuenta que tenía una Biblia en la mano. Por dentro, él también dudaba: según la Biblioteca Nacional de Austria, planeaba en secreto volver al barco si a finales de agosto no habían avanzado lo suficiente. No hizo falta. A mediados de agosto hallaron mar abierto. El día 24, después de 96 días, los pescadores rusos de la goleta Nikolai los recogieron en Nueva Zembla. En septiembre estaban en Vardø, Noruega.
 
-*Nie zurück! (¡Nunca atrás!). Weyprecht pide a la tripulación que siga hacia el sur, en 1874. Pintura de Julius Payer, 1892, Museo de Historia Militar de Viena, dominio público, vía Wikimedia Commons.*
+*La tripulación deja el Tegetthoff, atrapado en el hielo, el 20 de mayo de 1874. El cuadro se pintó 25 años después. Pintura de Franz Chalaupka, 1899, dominio público, vía Wikimedia Commons.*
 
 ## Dos jefes y una disputa
 
@@ -405,7 +405,7 @@ Porque cuidó de la tripulación cuando todo parecía perdido y, después, pidi�
 Las imágenes vienen de Wikimedia Commons. Los hechos se verificaron el 27 de diciembre de 2026 en fragmentos de la Deutsche Biographie (los diccionarios NDB, de 2024, y ADB, de 1897), del diccionario biográfico de la Academia de Ciencias de Austria, de la Hessische Biografie y de las enciclopedias de las ciudades de Darmstadt y Viena; del diario de Weyprecht traducido por William Barr (Polar Record, 2011); del Instituto Alfred Wegener y de la revista Polarforschung; de la Biblioteca Nacional de Austria; de la NOAA, para el Año Polar; del libro de Julius Payer (1876); y del Wiener Zeitung. La Wikipedia sirvió solo de apoyo.
 
 - Karl Weyprecht. Foto de autor desconocido. Dominio público.
-- Nie zurück!. Pintura de Julius Payer, 1892, Museo de Historia Militar de Viena. Dominio público.
+- Das Verlassen des Tegetthoff. Pintura de Franz Chalaupka, 1899. Dominio público.
 
 ---
 
@@ -451,7 +451,7 @@ Les vivres ne suffisaient pas pour une année de plus, et le mécanicien Otto Kr
 
 Plusieurs voulurent remonter à bord. Weyprecht leur parla et les convainquit de continuer. On raconte qu’il tenait une Bible à la main. Au fond, il doutait lui aussi : selon la Bibliothèque nationale d’Autriche, il projetait en secret de retourner au navire si, à la fin août, ils n’avaient pas assez avancé. Ce ne fut pas nécessaire. À la mi-août, ils trouvèrent la mer libre. Le 24, après 96 jours, les pêcheurs russes de la goélette Nikolaï les recueillirent en Nouvelle-Zemble. En septembre, ils étaient à Vardø, en Norvège.
 
-*Nie zurück! (Jamais en arrière !). Weyprecht demande à l’équipage de continuer vers le sud, en 1874. Tableau de Julius Payer, 1892, musée d’Histoire militaire de Vienne, domaine public, via Wikimedia Commons.*
+*L’équipage quitte le Tegetthoff, pris dans les glaces, le 20 mai 1874. Le tableau fut peint 25 ans plus tard. Tableau de Franz Chalaupka, 1899, domaine public, via Wikimedia Commons.*
 
 ## Deux chefs et une querelle
 
@@ -540,4 +540,4 @@ Parce qu’il prit soin de son équipage quand tout semblait perdu, puis demanda
 Les images viennent de Wikimedia Commons. Les faits ont été vérifiés le 27 décembre 2026 dans des extraits de la Deutsche Biographie (les dictionnaires NDB, 2024, et ADB, 1897), du dictionnaire biographique de l’Académie autrichienne des sciences, de la Hessische Biografie et des encyclopédies des villes de Darmstadt et de Vienne ; du journal de Weyprecht traduit par William Barr (Polar Record, 2011) ; de l’Institut Alfred Wegener et de la revue Polarforschung ; de la Bibliothèque nationale d’Autriche ; de la NOAA, pour l’Année polaire ; du livre de Julius Payer (1876) ; et de la Wiener Zeitung. Wikipédia n’a servi que d’appui.
 
 - Karl Weyprecht. Photo d’un auteur inconnu. Domaine public.
-- Nie zurück!. Tableau de Julius Payer, 1892, musée d’Histoire militaire de Vienne. Domaine public.
+- Das Verlassen des Tegetthoff. Tableau de Franz Chalaupka, 1899. Domaine public.

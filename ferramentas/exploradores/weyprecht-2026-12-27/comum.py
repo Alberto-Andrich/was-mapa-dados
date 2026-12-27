@@ -1,5 +1,5 @@
 """Peças comuns do perfil de Karl Weyprecht (27/12/2026), copiadas do lote W78. Muda: fotos, texto das fontes e legenda de pintura ou de autor desconhecido.
-As fotos NÃO foram vistas (o Commons não abre daqui): conferir imagem, autor e licença antes de publicar."""
+As 2 fotos foram vistas em 27/12/2026. Autor e licença: resultado da busca no Commons (commit 7ad660cdd). O ano da pintura, 1899, está na assinatura, no canto de baixo à esquerda."""
 def L(pt, en, es, fr): return {'pt': pt, 'en': en, 'es': es, 'fr': fr}
 def I(x): return L(x, x, x, x)  # igual nas 4 línguas
 CAT = {'Sertão e povos indígenas': ('15070314f0a48a72124e97c2578ab42', L('Sertão e povos indígenas', 'Brazil’s interior and Indigenous peoples', 'Interior de Brasil y pueblos indígenas', 'Sertão et peuples autochtones')),
@@ -18,9 +18,9 @@ PD = L('domínio público', 'public domain', 'dominio público', 'domaine public
 # chave: (arquivo no Commons, crédito nas 4 línguas, licença, alt nas 4 línguas)
 FOT = {
  'retrato': ('Karl Weyprecht.jpg', L('Foto de autor desconhecido', 'Photo by an unknown author', 'Foto de autor desconocido', 'Photo d’un auteur inconnu'), PD,
-   L('Retrato antigo de Karl Weyprecht', 'Old portrait of Karl Weyprecht', 'Retrato antiguo de Karl Weyprecht', 'Portrait ancien de Karl Weyprecht')),
- 'nie': ('Julius Payer Nie zurück.jpg', L('Pintura de Julius Payer, 1892, Museu de História Militar de Viena', 'Painting by Julius Payer, 1892, Museum of Military History, Vienna', 'Pintura de Julius Payer, 1892, Museo de Historia Militar de Viena', 'Tableau de Julius Payer, 1892, musée d’Histoire militaire de Vienne'), PD,
-   L('Pintura de um grupo de homens exaustos no gelo do Ártico, com Weyprecht de pé diante deles', 'Painting of a group of exhausted men on the Arctic ice, with Weyprecht standing before them', 'Pintura de un grupo de hombres agotados en el hielo del Ártico, con Weyprecht de pie ante ellos', 'Tableau d’un groupe d’hommes épuisés sur la glace de l’Arctique, avec Weyprecht debout devant eux')),
+   L('Retrato antigo de Karl Weyprecht, de barba cheia e casaco de oficial da marinha, olhando para o lado', 'Old portrait of Karl Weyprecht, with a full beard and a naval officer’s coat, looking to the side', 'Retrato antiguo de Karl Weyprecht, con barba poblada y abrigo de oficial de marina, mirando hacia un lado', 'Portrait ancien de Karl Weyprecht, barbe fournie et manteau d’officier de marine, le regard de côté')),
+ 'saida': ('Franz Chalaupka Das Verlassen der Tegethoff am 20 Mai 1874.jpg', L('Pintura de Franz Chalaupka, 1899', 'Painting by Franz Chalaupka, 1899', 'Pintura de Franz Chalaupka, 1899', 'Tableau de Franz Chalaupka, 1899'), PD,
+   L('Pintura de um navio de três mastros preso no gelo, com homens e um cachorro na neve, sob nuvens escuras e um céu vermelho', 'Painting of a three-masted ship trapped in the ice, with men and a dog on the snow, under dark clouds and a red sky', 'Pintura de un barco de tres mástiles atrapado en el hielo, con hombres y un perro en la nieve, bajo nubes oscuras y un cielo rojo', 'Tableau d’un trois-mâts pris dans les glaces, avec des hommes et un chien sur la neige, sous des nuages sombres et un ciel rouge')),
 }
 def _uma(k, nome, legenda):
     f, por, li, alt = FOT[k]; via = L('via', 'via', 'vía', 'via')

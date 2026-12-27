@@ -86,9 +86,9 @@ def lugares(ids):
             it.append({'id': i, 'cmsLocaleId': c, 'fieldData': {CAMPO_D: list(dict.fromkeys((x['fieldData'].get(CAMPO_D) or []) + novos))}})
     lote.grava(SOMA, {'colecao': lote.DEST, 'itens': it})
 
-BASE0 = os.path.join(lote.A, 'categorias/base-2026-12-25-w78.json'); BASE1 = os.path.join(lote.A, f"categorias/base-{cfg['data']}-weyprecht.json")
+BASE0 = os.path.join(lote.R, 'ferramentas/perfis-anos-2026-12-26/saida/base-2026-12-26-anos.json'); BASE1 = os.path.join(lote.A, f"categorias/base-{cfg['data']}-weyprecht.json")
 def categorias(ids):
-    "BASE0 (já tem todos os lotes até o W78) + este lote = BASE1; pasta nova v1/exploradores/cat-6 (as anteriores não mudam)"
+    "BASE0 (a do W78 com o ano de Beto Pandiani no cartão) + este lote = BASE1; pasta nova v1/exploradores/cat-6 (as anteriores não mudam)"
     X = lote.le(BASE0); novos = {ids[P['slug']]['id']: {'s': P['slug'], 'f': lote.W + f'leves-h/{lote.chaves(cfg, n, P)[0]}-800.webp', 'c': [x.strip() for x in P['categorias'].split(',')],
             'L': {l: {'n': lote.nome(cfg, n, P, l), 'k': P['kicker'][l], 'r': P['resumo'][l], 'a': P['foto']['alt'][l], 'o': P['ordem'][l], 'cr': P['foto']['cap'][l]} for l in lote.LG}} for n, P in Ps.items()}
     rep = {v['s'] for v in X.values()} & {v['s'] for v in novos.values()}
