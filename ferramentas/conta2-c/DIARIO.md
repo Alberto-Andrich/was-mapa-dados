@@ -7,8 +7,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | scott | 1 | em conferência |
 | nilo | 1 | em conferência |
 | machupicchu | 1 | em conferência |
-| evolucao | 1 | em conferência |
-| voltaaomundo | 2 | na fila |
+| evolucao | 1 | pronto |
+| voltaaomundo | 2 | escrevendo |
 | pirireis | 2 | na fila |
 | gusmao | 2 | na fila |
 | cerrotorre | 2 | na fila |
@@ -21,6 +21,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 2. Cada caso novo traz `NOMES` (nomes de fontes nas 4 línguas) dentro do próprio arquivo. Juntar em nomes_fontes.py na hora de publicar.
 
 3. O perfil de Speke (v1/mapa-aventura/exploradores/exploradores-1-pt.json, -2-pt.json e busca) diz que ele "descobriu" o lago Vitória. Sugestão: "o primeiro europeu a ver".
+
+4. O perfil de Wallace e o "Neste dia" dizem que a ideia veio em Ternate. As fontes deixam a dúvida entre Ternate e Gilolo (Halmahera): vale acrescentar. O perfil de Ali data o retrato dele de fev. 1862; o Commons diz 1872.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -36,3 +38,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h20: leitores: F = scott, G = nilo, H = machupicchu. Nenhum escreveu o caso que confere.
 - 27/12 12h20: recusaram ou falharam: Gutenberg (diário de Scott e livro de Speke, permissão sem resposta a tempo), OpenEdition (verificação contra robôs, não contornada), Commons (excesso de pedidos por alguns minutos).
 - 27/12 12h20: achado: os perfis de Speke em v1/mapa-aventura/exploradores (1-pt e 2-pt) e na busca dizem que ele "descobriu" o lago. Destoa do caso. Virou pedido 3 à Conta 1.
+- 27/12 12h26: evolucao: segunda leitura feita por E, veredito PODE. Dois erros de fato corrigidos: Hooker leu o texto de 1844 só em 1847; a citação de Wallace é "strictly just to both parties". Foto da estátua de Singapura trocada pela página impressa de 1858 (direito da escultura em dúvida). Detalhes em leituras/evolucao.md.
+- 27/12 12h26: o leitor G (nilo) parou à espera de permissão do Alberto para abrir uma página. Avisado.
+- 27/12 12h26: Lote 2 começou: voltaaomundo, escreve I.
+- 27/12 12h26: decisão: foto só com licença clara. Ficam fora "sem restrições conhecidas", foto de obra recente e foto de foto alheia.
