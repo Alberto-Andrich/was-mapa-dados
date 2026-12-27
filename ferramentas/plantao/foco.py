@@ -3,8 +3,11 @@
 # Para cada nota com foto mais alta que 16:10 e sem "foco", acha o rosto (YuNet, OpenCV Zoo, licença MIT) e grava em notas.json
 # "foco": 0 a 100 = object-position vertical usado por plantao-1.0.25.js e home-plantao-1.0.7.js.
 # Sem rosto achado: nota de História em foto de pé = 12 (retratos têm a cabeça no alto); as outras = 50 (meio).
+# 27/12/2026, pedido do Alberto (astronauta com a cabeça cortada): se tiver de cortar, corta os pés, nunca a cabeça. Capacete não tem rosto:
+# foto alta sem rosto achado, com palavra de pessoa no alt, no título ou no nome do arquivo = 4 (alto da foto); as outras altas = 35.
 # Foco posto à mão nunca é trocado. Uso: python3 ferramentas/plantao/foco.py
-import json, os
+import json, os, re
+GENTE = re.compile(r'astronaut|cosmonaut|apollo|moonwalk|spacewalk|homem|mulher|pessoa|escalador|alpinist|mergulhador|explorador|piloto|pescador|climber|diver|hiker|sailor|portrait|retrato|scoops', re.I)
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = os.path.join(RAIZ, 'v1/plantao/notas.json'); IMG = os.path.join(RAIZ, 'v1/plantao/img')
 MODELO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'face_detection_yunet_2023mar.onnx')
@@ -23,13 +26,15 @@ def rosto(caminho):
     m = max(r, key=lambda f: f[2] * f[3])
     return [(float(f[1]) / H, float(f[1] + f[3]) / H) for f in [m] + [x for x in r if x is not m and x[3] > m[3] * 0.4]]
 
-def foco(caminho, cat):
+def foco(caminho, cat, texto=''):
     from PIL import Image
     w, h = Image.open(caminho).size
     if w / h >= 1.6: return None
     try: r = rosto(caminho)
     except Exception as e: print('sem detector:', repr(e)[:120]); return None
-    if not r: return 12 if cat == 'historia' and w / h < 1 else 50
+    if not r:
+        if w / h < 1.35 and GENTE.search(texto): return 4
+        return 12 if cat == 'historia' and w / h < 1 else 35 if w / h < 1.35 else 50
     jan = min(1, (w / 1.78) / h); t, b = r[0]; alt = b - t
     T, B = min(x[0] for x in r), max(x[1] for x in r)
     if B - T < jan * 0.8: t, b = T, B  # grupo que cabe na janela: mostra todos
@@ -42,7 +47,7 @@ if __name__ == '__main__':
     for n in d['notas']:
         c = os.path.join(IMG, '%s-960.webp' % n.get('img'))
         if not n.get('img') or 'foco' in n or not os.path.exists(c): continue
-        f = foco(c, n.get('cat'))
+        f = foco(c, n.get('cat'), ' '.join([n['t']['pt'].get('alt') or '', n['t']['pt'].get('titulo') or '', n.get('img_src') or '']))
         if f is None: continue
         n['foco'] = f; n0 += 1; print(n['id'], f)
     if n0: json.dump(d, open(P, 'w'), ensure_ascii=False, indent=1)

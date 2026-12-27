@@ -275,7 +275,7 @@
      "arquivo": "File:View of Apollo 17 lunar rock sample no 72255 (S73-16007).jpg"
     }
    ],
-   "foco": 50
+   "foco": 3
   },
   {
    "id": "h-astrup-1895",
@@ -841,7 +841,8 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg/1920px-Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg"
+     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg",
+     "foco": 15
     }
    ]
   },
@@ -1460,7 +1461,8 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Barren_Ground_Caribou_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "bottomdollar, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Barren Ground Caribou - panoramio.jpg"
+     "arquivo": "File:Barren Ground Caribou - panoramio.jpg",
+     "foco": 10
     },
     {
      "img": "7908311827-3",
@@ -2232,7 +2234,7 @@
      "alt": "Selfie du rover Curiosity sur Mars"
     }
    },
-   "foco": 50
+   "foco": 25
   },
   {
    "id": "bb5585a6d3",
@@ -2851,7 +2853,7 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "NASA / Harrison H. Schmitt, Wikimedia Commons, Public domain",
-   "foco": 50
+   "foco": 38
   },
   {
    "id": "h-hayden-1887",
@@ -3978,7 +3980,7 @@
    },
    "img": "ha-2026-12-21-1933",
    "img_credito": "Public domain · Wikimedia Commons",
-   "foco": 47
+   "foco": 10
   },
   {
    "id": "h-apollo8-1968",
