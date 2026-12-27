@@ -126,7 +126,7 @@ D={
 'Os livros de Baker, Speke e Grant são a visão dos europeus sobre os africanos da caravana e do lugar. O texto usa deles só fatos, com o nome de quem conta.',
 'Fala de Bombay, dos carregadores ou dos bari sobre o encontro: não achei. Uma tese da Michigan State sobre a região está com acesso fechado. Seria bom ouvir um historiador bari ou sul-sudanês.',
 'O papel de Bombay naquele dia não está descrito em nenhuma página aberta. Só está a presença dele na caravana, antes e depois: o texto não inventa.',
-'Morte de Speke: Princeton fala em acidente com arma e diz que alguns pensaram em suicídio. O texto diz só “com um tiro da própria arma”.',
+'Morte de Speke: Princeton fala em acidente com arma. O texto diz só “com um tiro da própria arma”.',
 'Tamanho do encontro: a escolta de Mahamed era de centenas de pessoas; não achei número seguro para o dia 15.',
 'Segunda leitura: reabertas em 27/12/2026 todas as fontes, com os capítulos de Gondokoro em Baker, Speke, Grant e Petherick. Conferem data, falas, 100 jardas, 600 homens, argolas, cinco moças, sessenta mulheres, 20 e 26 de fevereiro, 14 de março e a idade de Saat. Mudou: Ibrahim era o chefe da caravana, e o mercador era Koorshid Aga; o algodão veio do depósito de Petherick (Grant e Speke), o que é justo dizer; Baker buscava as nascentes e também Speke; os doze dólares eram promessa, a pagar em Zanzibar. Ajustes de língua em inglês, espanhol e francês. Segue em dúvida: 98 pessoas é de Princeton, e Baker escreve 96, talvez sem contar o casal; Florence na chegada; a voz de Bombay e dos bari. Veredito: PODE.'],
 }
