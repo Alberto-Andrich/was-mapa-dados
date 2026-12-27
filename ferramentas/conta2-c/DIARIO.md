@@ -111,3 +111,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h09: RETORNO-4 gravado: é o prompt único, no lugar do 1, 2 e 3.
 - 27/12 14h25: PROMPT-2 lido (reportagem "Onde é o fim do mundo?"). Parar hoje até as 22h, com o último push feito. Tribunal e Sobreviventes: não mexer mais.
 - 27/12 14h25: criada a pasta fim-do-mundo/ com cópia do texto e dos dados e as instruções. Conferem: A = capítulos 1 e 2 e fecho; B = 3 e 4; C = 5 e 7; D = 6, 8, 9 e linha do tempo.
+- 27/12 14h49: fim-do-mundo: partes A, B e D entregues (fontes abertas, correções e números). Falta a C. A conversa principal refez as contas de distância: batem com as da Conta 1.

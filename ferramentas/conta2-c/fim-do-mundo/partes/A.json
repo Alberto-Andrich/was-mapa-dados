@@ -1,0 +1,363 @@
+{
+ "dados": [
+  {
+   "infografico": "01-vizinho",
+   "id": null,
+   "campo": "unidade",
+   "antes": "km em linha reta até o lugar habitado (ou base ocupada) mais próximo",
+   "agora": "km em linha reta até o lugar com moradores mais próximo; na Antártica, até a base ocupada",
+   "fonte": "SANAP: a ilha Gough tem base com 8 a 10 pessoas",
+   "url": "https://www.sanap.ac.za/stations/"
+  },
+  {
+   "infografico": "02-navios",
+   "id": "tristao",
+   "campo": "moradores.valor",
+   "antes": 221,
+   "agora": 220,
+   "fonte": "Site da ilha, 21/12/2026",
+   "url": "https://www.tristandc.com/population.php"
+  },
+  {
+   "infografico": "02-navios",
+   "id": "tristao",
+   "campo": "viagem.valor",
+   "antes": [
+    5,
+    10
+   ],
+   "agora": [
+    5,
+    8
+   ],
+   "fonte": "Governo de Tristão, tabela de 2026",
+   "url": "https://www.tristandc.com/shipping.php"
+  },
+  {
+   "infografico": "02-navios",
+   "id": "havai",
+   "campo": "viagem.valor",
+   "antes": 5.58,
+   "agora": 5.83,
+   "fonte": "Airport Overview (não oficial)",
+   "url": "https://www.airportoverview.com/routes/SFO/HNL"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "tristao",
+   "campo": "valor",
+   "antes": [
+    5,
+    10
+   ],
+   "agora": [
+    5,
+    8
+   ],
+   "fonte": "Governo de Tristão, tabela de 2026",
+   "url": "https://www.tristandc.com/shipping.php"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "havai",
+   "campo": "valor",
+   "antes": 5.58,
+   "agora": 5.83,
+   "fonte": "Airport Overview (não oficial)",
+   "url": "https://www.airportoverview.com/routes/SFO/HNL"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "kerguelen",
+   "campo": "valor",
+   "antes": 10,
+   "agora": 7,
+   "fonte": "TAAF, guia de 2023: 5 dias até Crozet mais 2, sem as paradas",
+   "url": "https://taaf.fr//content/uploads/2022/07/Guide-hivernant-2023.pdf"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "tristao",
+   "campo": "gente",
+   "antes": 221,
+   "agora": 220,
+   "fonte": "Site da ilha, 21/12/2026",
+   "url": "https://www.tristandc.com/population.php"
+  },
+  {
+   "infografico": "07-moradores",
+   "id": "tristao",
+   "campo": "valor",
+   "antes": 221,
+   "agora": 220,
+   "fonte": "Site da ilha, 21/12/2026",
+   "url": "https://www.tristandc.com/population.php"
+  }
+ ],
+ "fontes": [
+  {
+   "codigo": "R1",
+   "titulo": "Governo britânico, salto de paraquedas",
+   "url": "https://www.gov.uk/government/news/military-conducts-daring-parachute-drop-to-deliver-critical-medical-support-to-tristan-da-cunha",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R2",
+   "titulo": "Governo britânico, médicos militares",
+   "url": "https://www.gov.uk/government/news/defence-medics-parachute-into-tristan-da-cunha-to-treat-hantavirus-patient",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R3",
+   "titulo": "Guinness World Records, Most remote inhabited island",
+   "url": "https://www.guinnessworldrecords.com/world-records/66683-most-remote-inhabited-island",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R4",
+   "titulo": "Governo britânico, segurança em Tristão",
+   "url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/safety-and-security",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R5",
+   "titulo": "Governo de Tristão da Cunha, tabela de navios",
+   "url": "https://www.tristandc.com/shipping.php",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R6",
+   "titulo": "Museu Britânico, papéis de Glass (Thayer)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Journals/BrMusQ/9/4/Tristan_da_Cunha_Records*.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R7",
+   "titulo": "NASA, A Thousand Miles from Nowhere",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-thousand-miles-from-nowhere-83203/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R9",
+   "titulo": "Mike Dash, An abandoned lifeboat",
+   "url": "https://mikedashhistory.com/2011/02/13/an-abandoned-lifeboat-at-worlds-end/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R10",
+   "titulo": "NOAA, Point Nemo",
+   "url": "https://oceanservice.noaa.gov/facts/nemo.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R12",
+   "titulo": "Governo do Havaí, visitantes de 2025 (preliminar)",
+   "url": "https://governor.hawaii.gov/?p=10433",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R13",
+   "titulo": "Governo do Havaí, estimativa de população de 2025",
+   "url": "https://census.hawaii.gov/?p=11686",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R14",
+   "titulo": "Maui Now, 50 anos da Hōkūleʻa",
+   "url": "https://mauinow.com/?p=524179",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R15",
+   "titulo": "Ministério de Obras Públicas do Chile",
+   "url": "https://dop.mop.gob.cl/uploads/sites/7/2025/04/Presentacion-Reunion-Entrega-de-Informacion-completa.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R16",
+   "titulo": "Biblioteca do Congresso do Chile, Censo de 2024",
+   "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=5201",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R17",
+   "titulo": "Força Aérea do Chile, boletim 8",
+   "url": "https://ns.fach.mil.cl/images/boletin/historico_enero17.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R81",
+   "titulo": "Time, Paradise Enow (14/12/1962)",
+   "url": "https://time.com/archive/6810589/tristan-da-cunha-paradise-enow/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R82",
+   "titulo": "History Today, The Evacuation of Tristan da Cunha",
+   "url": "https://www.historytoday.com/archive/evacuation-tristan-da-cunha",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R83",
+   "titulo": "Hawaii Business",
+   "url": "https://www.hawaiibusiness.com/hawaii-shipping-air-transportation-industry-continues-to-grow-pasha-matson-young-brothers/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R84",
+   "titulo": "24 Horas, a reabertura de Rapa Nui",
+   "url": "https://www.24horas.cl/regiones/zona-centro/valparaiso/el-emotivo-regreso-de-los-vuelos-turisticos-a-rapa-nui-tras-dos-ano-pandemia",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R94",
+   "titulo": "Young Pioneer Tours, internet rápida",
+   "url": "https://www.youngpioneertours.com/fast-internet-changing-tristan-da-cunha/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R96",
+   "titulo": "Airport Overview, São Francisco a Honolulu",
+   "url": "https://www.airportoverview.com/routes/SFO/HNL",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "A-novo-1",
+   "titulo": "UKHSA, atualização do surto de hantavírus",
+   "url": "https://www.gov.uk/government/news/ukhsa-update-on-the-hantavirus-cruise-ship-outbreak",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-2",
+   "titulo": "OMS, boletim DON611",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-3",
+   "titulo": "MercoPress, o salto em Tristão",
+   "url": "https://en.mercopress.com/2026/05/10/british-paratroopers-drop-onto-tristan-da-cunha-to-treat-suspected-hantavirus-case",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-4",
+   "titulo": "Bernama, o campo de golfe",
+   "url": "https://www.bernama.com/tv/news.php?id=2555479",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-5",
+   "titulo": "Site de Tristão, população",
+   "url": "https://www.tristandc.com/population.php",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-6",
+   "titulo": "SANAP, estações (ilha Gough)",
+   "url": "https://www.sanap.ac.za/stations/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-7",
+   "titulo": "Geographical, o mistério de Bouvet",
+   "url": "https://geographical.co.uk/news/phenomena-the-mystery-of-bouvet-island",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-8",
+   "titulo": "Serviço do Patrimônio do Chile, El avión en Rapa Nui",
+   "url": "https://www.investigacion.patrimoniocultural.gob.cl/sites/www.investigacion.patrimoniocultural.gob.cl/files/2022-05/El_avion_en_rapa_nui_ctapa_baja.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-9",
+   "titulo": "Governo britânico, entrada em Tristão",
+   "url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/entry-requirements",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-10",
+   "titulo": "Instituto Polar Norueguês, regras de Bouvet",
+   "url": "https://npolar.no/en/?p=16055",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-11",
+   "titulo": "LATAM, documentos para Rapa Nui",
+   "url": "https://www.latamairlines.com/cl/es/centro-ayuda/preguntas/documentacion/documentos-viaje/isla-de-pascua",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "A-novo-12",
+   "titulo": "Discurso do administrador de Tristão (internet)",
+   "url": "https://southatlanticnews.com/?p=2666",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  }
+ ]
+}

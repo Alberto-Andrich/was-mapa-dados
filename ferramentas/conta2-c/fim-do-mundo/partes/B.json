@@ -1,0 +1,436 @@
+{
+ "dados": [
+  {
+   "infografico": "04-frio",
+   "id": "concordia",
+   "campo": "valor",
+   "antes": -84.6,
+   "agora": -84.7,
+   "fonte": "Live Science, citando o observatório meteorológico italiano na Antártica",
+   "url": "https://livescience.com/planet-earth/antarctica/antarctica-just-experienced-minus-119-f-earths-coldest-temperature-since-2012-heres-why"
+  },
+  {
+   "infografico": "04-frio",
+   "id": "fjl",
+   "campo": "valor",
+   "antes": -44,
+   "agora": null,
+   "fonte": "sem fonte aberta; só guia da casa",
+   "url": ""
+  },
+  {
+   "infografico": "03-dias",
+   "id": "ittoq (horas)",
+   "campo": "valor",
+   "antes": 2,
+   "agora": 2.25,
+   "fonte": "Norlandair: Akureyri, só o avião; o helicóptero vem depois",
+   "url": "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "ittoq",
+   "campo": "viagem_dias",
+   "antes": 0.08,
+   "agora": 0.1,
+   "fonte": "Norlandair, avião mais helicóptero; a nota não muda",
+   "url": "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "ittoq",
+   "campo": "espera",
+   "antes": "2 voos por semana",
+   "agora": "2 voos por semana, um de Akureyri e um de Reykjavík",
+   "fonte": "Norlandair",
+   "url": "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "neblina",
+   "campo": "valor",
+   "antes": 15,
+   "agora": [
+    11,
+    15
+   ],
+   "fonte": "ICMBio, edital (11) e operadora (15); ida e volta",
+   "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "concordia",
+   "campo": "valor",
+   "antes": 10,
+   "agora": [
+    10,
+    15
+   ],
+   "fonte": "Instituto Polar Francês (10) e blog da ESA (12 a 15)",
+   "url": "https://institut-polaire.fr/antarctica/concordia-station/"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "concordia",
+   "campo": "espera",
+   "antes": "fechada de fevereiro a novembro",
+   "agora": "fechada no inverno",
+   "fonte": "ESA; os meses e os 270 dias ficaram sem fonte",
+   "url": "https://www.esa.int/media/earth-s-most-remote-laboratory"
+  },
+  {
+   "infografico": "07-moradores",
+   "id": "medog",
+   "campo": "valor",
+   "antes": 14889,
+   "agora": 15300,
+   "fonte": "Academia Chinesa de Ciências Sociais; ano 2024",
+   "url": "https://www.cssn.cn/skgz/bwyc/202512/t20251202_5953436.shtml"
+  },
+  {
+   "infografico": "08-servicos",
+   "id": "oymyakon",
+   "campo": "medico",
+   "antes": null,
+   "agora": [
+    "hospital"
+   ],
+   "fonte": "EastRussia, 17/06/2020: médica no hospital da vila desde 2017; situação de hoje não conferida",
+   "url": "https://www.eastrussia.ru/material/vrach-iz-polyusa-kholoda-zdes-ya-spokoyna-i-schastliva/"
+  },
+  {
+   "infografico": "08-servicos",
+   "id": "ittoq",
+   "campo": "comida (texto)",
+   "antes": "navio só no verão; caça",
+   "agora": "dois navios por ano; caça",
+   "fonte": "Turismo do leste da Groenlândia",
+   "url": "https://eastgreenland.com/destinations/ittoqqortoormiit/"
+  },
+  {
+   "infografico": "08-servicos",
+   "id": "ittoq",
+   "campo": "correio (texto)",
+   "antes": "de avião; já parou mais de 30 dias",
+   "agora": "de avião; em 2026, queixa de mais de 30 dias",
+   "fonte": "Parlamento da Groenlândia, 049/2026",
+   "url": "https://www.inatsisartut.gl/media/e4llxixj/049_2026_post_ittoqqortoormiit_jnapp_da.pdf"
+  },
+  {
+   "infografico": "08-servicos",
+   "id": "ittoq",
+   "campo": "medico (texto)",
+   "antes": "hospital pequeno; em 2025, sem médico fixo",
+   "agora": "hospital; em 2025, pedido de médico fixo",
+   "fonte": "Parlamento da Groenlândia, 238/2025",
+   "url": "https://www.ina.gl/media/0irhggv2/238_2025_ittoqqortoormiini_peqqinnissaq_mettah_da.pdf"
+  },
+  {
+   "infografico": "03-dias",
+   "id": "tibete",
+   "campo": "meio (texto)",
+   "antes": "um dia de carro e 20 a pé, em modelo de 2009",
+   "agora": "um dia de carro e 20 a pé, em modelo de 2008",
+   "fonte": "CORDIS e Universe Today",
+   "url": "https://cordis.europa.eu/article/id/30257-new-world-map-highlights-urbanisation-trends/en"
+  }
+ ],
+ "fontes": [
+  {
+   "codigo": "R18",
+   "titulo": "Smithsonian, Mules still deliver mail in the Grand Canyon",
+   "url": "https://www.si.edu/stories/mules-still-deliver-mail-grand-canyon",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R19",
+   "titulo": "Marketplace, com ficha dos Correios dos EUA",
+   "url": "https://www.marketplace.org/story/2026/03/27/how-does-mail-get-to-the-grand-canyon",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R20",
+   "titulo": "Serviço de Parques dos EUA, Havasupai",
+   "url": "https://nps.gov/grca/planyourvisit/havasupai.htm",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R21",
+   "titulo": "Escritório de Assuntos Indígenas dos EUA",
+   "url": "https://www.bia.gov/as-ia/opa/online-press-release/land-near-grand-canyon-restored-havasupai-indians",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R23",
+   "titulo": "KOLD, enchente em Supai",
+   "url": "https://www.kold.com/2024/08/29/tribe-releases-when-havasupai-falls-will-reopen-after-flash-flood/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R23b",
+   "titulo": "Serviço de Parques dos EUA, nota sobre a morte",
+   "url": "https://www.nps.gov/grca/learn/news/recovery-of-chenoa-nickerson.htm",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R24",
+   "titulo": "Academia Chinesa de Ciências Sociais",
+   "url": "https://www.cssn.cn/skgz/bwyc/202512/t20251202_5953436.shtml",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R24b",
+   "titulo": "South China Morning Post",
+   "url": "https://www.scmp.com/news/china/article/1344532/chinas-last-county-finally-linked-road",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R26",
+   "titulo": "China News Service, no Tencent News",
+   "url": "https://news.qq.com/rain/a/20260519A034P800",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R27",
+   "titulo": "Tibet Vista (agência)",
+   "url": "https://www.tibettravel.org/tibet-travel-guide/motuo-tibet.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R27b",
+   "titulo": "Administração Nacional de Imigração da China, permissão de viagem",
+   "url": "https://s.nia.gov.cn/mps/bszy/wgrcrjEn/e-sqwgrlxz/202201/index.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R28",
+   "titulo": "ICMBio, edital de credenciamento 023144826",
+   "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R28b",
+   "titulo": "ICMBio, anexo III do edital",
+   "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_022546164_Anexo_III.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R28c",
+   "titulo": "ICMBio, plano de negócios do Yaripo",
+   "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy4_of_Entrega_Plano_de_Negocios.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R28d",
+   "titulo": "Ministério da Saúde, informe 9",
+   "url": "https://www.gov.br/saude/pt-br/composicao/svsa/coes/coe-yanomami/informes/missao-yanomami-informe-09.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R29",
+   "titulo": "IBGE, altitudes de sete pontos culminantes",
+   "url": "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/15744-geosciences-ibge-revises-altitudes-of-seven-highest-peaks.html?lang=en-GB",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R30",
+   "titulo": "Catraca Livre, com a Vivalá",
+   "url": "https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R31",
+   "titulo": "Portal Amazônia",
+   "url": "https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R31b",
+   "titulo": "Leon Terci Goulart, Anuário Antropológico, 2020",
+   "url": "https://www.redalyc.org/journal/5998/599863767021/599863767021.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R32",
+   "titulo": "Departamento de Estado dos EUA, Rússia",
+   "url": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R32b",
+   "titulo": "Governo britânico, Rússia",
+   "url": "https://www.gov.uk/foreign-travel-advice/russia",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R33",
+   "titulo": "Instituto polar russo (AARI), n. 34",
+   "url": "https://data.aari.ru/publicat/rpr/sources/34/RPR-34el_l_54-54.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R33b",
+   "titulo": "Instituto polar russo (AARI), n. 14",
+   "url": "https://data.aari.ru/publicat/rpr/sources/14/RPI-14-2013-04-54-55.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R34",
+   "titulo": "Organização Meteorológica Mundial",
+   "url": "https://wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R34b",
+   "titulo": "Organização Meteorológica Mundial, mapa de extremos",
+   "url": "https://wmo.int/ru/asu-map?map=Temp_020",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R35",
+   "titulo": "Estatística da Groenlândia",
+   "url": "https://bank.stat.gl/sq/93488866-2aeb-449c-bf80-a1e9dc640b0e",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R36",
+   "titulo": "Turismo do leste da Groenlândia",
+   "url": "https://eastgreenland.com/destinations/ittoqqortoormiit/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R37",
+   "titulo": "Parlamento da Groenlândia, pergunta 049/2026",
+   "url": "https://www.inatsisartut.gl/media/e4llxixj/049_2026_post_ittoqqortoormiit_jnapp_da.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R38",
+   "titulo": "Parlamento da Groenlândia, pergunta 238/2025",
+   "url": "https://www.ina.gl/media/0irhggv2/238_2025_ittoqqortoormiini_peqqinnissaq_mettah_da.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R39",
+   "titulo": "ESA, Earth’s most remote laboratory",
+   "url": "https://www.esa.int/media/earth-s-most-remote-laboratory",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R40",
+   "titulo": "Live Science, com dado do Instituto Polar Francês",
+   "url": "https://livescience.com/planet-earth/antarctica/antarctica-just-experienced-minus-119-f-earths-coldest-temperature-since-2012-heres-why",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R41",
+   "titulo": "Blog da ESA em Concordia",
+   "url": "https://blogs.esa.int/concordia/?p=2297",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R51",
+   "titulo": "Comissão Europeia (CORDIS)",
+   "url": "https://cordis.europa.eu/article/id/30257-new-world-map-highlights-urbanisation-trends/en",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R51b",
+   "titulo": "Universe Today, citando a New Scientist",
+   "url": "https://www.universetoday.com/29469/where-is-the-most-remote-location-on-earth",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R85",
+   "titulo": "Russian Journal of Theriology, 2026 (museus russos)",
+   "url": "https://zmmu.msu.ru/rjt/articles/ther25_1_083-093.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R85b",
+   "titulo": "Atlas Obscura",
+   "url": "https://atlasobscura.com/articles/terrible-mammoth-drawing-naturalists",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R95",
+   "titulo": "Norlandair, tabela de voos",
+   "url": "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  }
+ ]
+}

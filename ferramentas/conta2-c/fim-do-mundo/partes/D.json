@@ -1,0 +1,477 @@
+{
+ "dados": [
+  {
+   "infografico": "07-moradores",
+   "id": "trindade",
+   "campo": "valor",
+   "antes": 32,
+   "agora": 36,
+   "fonte": "Marinha, SECIRM, atualizada em 22/5/2026",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/592"
+  },
+  {
+   "infografico": "01-vizinho",
+   "id": "kilda",
+   "campo": "fonte",
+   "antes": [
+    "R89"
+   ],
+   "agora": [
+    "R88b"
+   ],
+   "fonte": "Mary Harman, tese, 1993",
+   "url": "https://core.ac.uk/download/429736273.pdf"
+  },
+  {
+   "infografico": "09-linha-do-tempo",
+   "id": "t6",
+   "campo": "texto",
+   "antes": "Gil Eanes falha em 1433 e passa no ano seguinte. Um estudo conta quinze tentativas.",
+   "agora": "Gil Eanes falha em 1433 e passa no ano seguinte. Um documento real conta quinze tentativas.",
+   "fonte": "Rumeu de Armas",
+   "url": "https://mdc.ulpgc.es/files/original/20bc9f4bf3e1d5f80af80ea5a0d4cd505ded4983.pdf"
+  }
+ ],
+ "fontes": [
+  {
+   "codigo": "R52",
+   "titulo": "MPF, o acusado de ser o mandante vai a júri",
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R52b",
+   "titulo": "MPF, TRF1 leva o júri dos dois acusados de executar para Manaus",
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R52c",
+   "titulo": "Portal Terra Digital, pedido para levar o júri do acusado de mandar a Manaus",
+   "url": "https://www.portalterradigital.com.br/2026/08/19/caso-bruno-e-dom-justica-federal-de-tabatinga-defende-que-julgamento-de-mandante-das-mortes-seja-transferido-para-manaus/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R52d",
+   "titulo": "Acessa, STJ revoga medidas contra o terceiro denunciado",
+   "url": "https://www.acessa.com/noticias/2026/06/amp/331977-stj-revoga-prisao-apos-acusado-ser-tirado-de-acao-por-morte-de-bruno-e-dom.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R54",
+   "titulo": "Instituto Socioambiental, Matis",
+   "url": "https://pib.socioambiental.org/en/povo/Matis",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R55",
+   "titulo": "Governo da Índia, Sentineleses",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1562728",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R55b",
+   "titulo": "Ministério do Interior da Índia, resposta de 2017",
+   "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2017-pdfs/rs-27122017/1029.pdf",
+   "aberta": false,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R56",
+   "titulo": "National Geographic, Madhumala Chattopadhyay",
+   "url": "https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R56b",
+   "titulo": "National Geographic, a ilha e seus moradores (só para a redação: não pôr no ar)",
+   "url": "https://www.nationalgeographic.com/culture/article/north-sentinel-islanders-live-in-isolation",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R56c",
+   "titulo": "Quartz, quando a Índia parou (só para a redação)",
+   "url": "https://qz.com/india/1473128/andamans-sentinelese-who-killed-john-chau-werent-always-hostile",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R57",
+   "titulo": "UFRJ, Arte & Ensaios, Julie Brasil",
+   "url": "https://revistas.ufrj.br/index.php/ae/article/download/72902/47202",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R57b",
+   "titulo": "Agência Pública, homenagem dos Kanamari",
+   "url": "https://apublica.org/?p=102269",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R67",
+   "titulo": "Arquivo Nacional da Escócia, a carta",
+   "url": "https://nrscotland.gov.uk/files/research/StKildaFeature-AF57-26-3Transcription.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R68",
+   "titulo": "National Trust for Scotland, a saída",
+   "url": "https://nts.org.uk/stories/st-kilda-the-evacuation-of-a-community",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R68b",
+   "titulo": "West Highland Museum, a saída",
+   "url": "https://www.westhighlandmuseum.org.uk/2020/08/29/st-kilda-the-evacuation/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R69",
+   "titulo": "Scotland's People, as últimas casas",
+   "url": "https://www.scotlandspeople.gov.uk/article/last-households-st-kilda",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R70",
+   "titulo": "National Trust for Scotland, os barquinhos",
+   "url": "https://nts.org.uk/stories/st-kilda-mailboats-epic-journey",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R71",
+   "titulo": "Arquivo Nacional da Escócia, histórias",
+   "url": "https://www.nrscotland.gov.uk/learning-and-events/all-features-and-articles/stories-from-st-kilda",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R72",
+   "titulo": "Governo da Escócia, censo de 1764",
+   "url": "https://gov.scot/news/st-kilda-census-discovery",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R73",
+   "titulo": "Marinha, SECIRM, Trindade",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/592",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R74",
+   "titulo": "Marinha, O lado pitoresco da Marinha",
+   "url": "https://www.marinha.mil.br/node/5859",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R75",
+   "titulo": "InfoCIRM, tartarugas",
+   "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/3853/3772/14341",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R76",
+   "titulo": "InfoCIRM, São Pedro e São Paulo",
+   "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1779/1754/6474",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R76b",
+   "titulo": "CNPq, anexo II, Proarquipélago",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R77",
+   "titulo": "InfoCIRM, a onda",
+   "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1962/1926/7115",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R78",
+   "titulo": "Marinha, 28 anos da estação",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/861",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R78b",
+   "titulo": "Marinha, início da nova estação",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/assuntos/noticias/noticias-psrm/2025/12/marinha-e-ufes-dao-inicio-construcao-da-nova-estacao",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R80",
+   "titulo": "NASA, Voyager 1 volta a mandar dados",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R87",
+   "titulo": "Museu Goeldi, Aparicio e outros",
+   "url": "https://boletimch.museu-goeldi.br/wp-content/uploads/2026/02/povosaparicio.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R88",
+   "titulo": "Plano de manejo de St. Kilda, Unesco",
+   "url": "https://whc.unesco.org/document/208913",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R88b",
+   "titulo": "Mary Harman, tese sobre St. Kilda, 1993",
+   "url": "https://core.ac.uk/download/429736273.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R89",
+   "titulo": "BBC, a morte de Rachel Johnson",
+   "url": "https://www.bbc.com/news/uk-scotland-highlands-islands-35985243",
+   "aberta": false,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R89b",
+   "titulo": "Press and Journal, a morte de Rachel Johnson",
+   "url": "https://www.pressandjournal.co.uk/fp/news/islands/881844/last-native-st-kildan-passes-away/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R90",
+   "titulo": "Daily Record, pela Inkl, visitantes",
+   "url": "https://www.inkl.com/news/tiny-scottish-islands-risk-damage-from-over-tourism-as-thousands-add-to-bucket-list",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R93",
+   "titulo": "Convenção do Mar, texto na ONU",
+   "url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+   "aberta": false,
+   "data": "2026-12-27",
+   "sustenta": "nao"
+  },
+  {
+   "codigo": "R93b",
+   "titulo": "ONU, estudo sobre o regime das ilhas",
+   "url": "https://www.un.org/Depts/los/doalos_publications/publicationstexts/E_87_V_11_e.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X1",
+   "titulo": "CTI, Programa Javari (só para a redação)",
+   "url": "https://trabalhoindigenista.org.br/?p=12835",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X2",
+   "titulo": "MPF, Bruno e Dom, os fatos (só para a redação)",
+   "url": "https://www.mpf.mp.br/atuacao/defesa-dos-direitos-do-cidadao/comissoes-e-grupos/mecanismo-nacional-de-monitoramento-do-cumprimento-das-obrigacoes-internacionais/grupos-de-atuacao-conjunta/bruno-e-dom/o-vale-do-javari-e-os-fatos",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X3",
+   "titulo": "Marinha, PROTRINDADE",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/582",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X4",
+   "titulo": "Marinha, PROILHAS",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/22",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X5",
+   "titulo": "National Trust for Scotland, visita",
+   "url": "https://www.nts.org.uk/visit/places/st-kilda/planning-your-visit",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X6",
+   "titulo": "CNPq, anexo IV, Protrindade",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIVChamada392012PROTRINDADE.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "X7",
+   "titulo": "Governo federal, ingresso em terra indígena",
+   "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "X8",
+   "titulo": "InfoCIRM, Trindade",
+   "url": "https://portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/5100/4975/19071",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T1",
+   "titulo": "Centro de Estudos Helênicos, Harvard",
+   "url": "https://www-current.chs.harvard.edu/?p=228021",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T2",
+   "titulo": "Encyclopedia.com, Píteas",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/pytheas-massalia",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T3",
+   "titulo": "Turismo da Galiza, cabo Touriñán",
+   "url": "https://www.turismo.gal/recurso/-/detalle/19751/cabo-tourinan?langId=en_US",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "T4",
+   "titulo": "Nunatsiaq, o casamento de Hvalsey",
+   "url": "https://nunatsiaq.com/stories/article/a-wedding-at-hvalsey-church/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T5",
+   "titulo": "Universidade de Oxford, mapa de Hereford",
+   "url": "https://www.cabinet.ox.ac.uk/node/7669",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T6",
+   "titulo": "Rumeu de Armas, sobre o Atlântico no século 14",
+   "url": "https://mdc.ulpgc.es/files/original/20bc9f4bf3e1d5f80af80ea5a0d4cd505ded4983.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "T7",
+   "titulo": "Biblioteca Pública de Nova York, globo Hunt-Lenox",
+   "url": "https://gopher.nypl.org/events/exhibitions/galleries/explorations/item/4095",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "T8",
+   "titulo": "Museu Marítimo da Austrália, Schouten",
+   "url": "https://collections.sea.museum/objects/16918/journal-ou-relation-exacte-du-voyage-de-guill-schouten-dans",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "T10",
+   "titulo": "Arquivo Nacional dos EUA, Polo Norte",
+   "url": "https://prologue.blogs.archives.gov/2022/04/06/mystery-of-the-arctic-ice-who-was-first-to-the-north-pole/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "T11",
+   "titulo": "Guinness, Ponto Nemo",
+   "url": "https://www.guinnessworldrecords.com/world-records/66641-remotest-spot-from-land",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "T12",
+   "titulo": "NASA, um dia-luz",
+   "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  }
+ ]
+}
