@@ -1,0 +1,646 @@
+{
+ "colecao": "6b317b7c33d0dd7ce56afd3e",
+ "aviso": "Encontros 1.2.0: 10 histórias novas.",
+ "itens": [
+  {
+   "id": "6b3195749306f0b0f40829b9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rondon-nambikwara-juruena",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "A flecha ficou presa no couro",
+    "chapeu": "Encontros · Rio Juruena, Mato Grosso, Brasil",
+    "resumo": "Rondon levou uma flechada e proibiu a perseguição. Os Nambikwara contam a chegada dele, e o que veio depois: sarampo, gripe e trabalho forçado.",
+    "titulo-seo": "Rondon e os Nambikwara no rio Juruena, 1907 | WAS",
+    "descricao-seo": "Em outubro de 1907, os Nambikwara atacaram a expedição de Rondon no Juruena. O relato dele, a memória deles e as epidemias depois da linha do telégrafo.",
+    "quando": "22 de outubro de 1907",
+    "onde": "Rio Juruena, Mato Grosso, Brasil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rondon-nambikwara-juruena",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The arrow stuck in the leather",
+    "chapeu": "Encounters · Juruena River, Mato Grosso, Brazil",
+    "resumo": "Rondon was shot with an arrow and forbade any pursuit. The Nambikwara tell of his coming, and of what followed: measles, flu and forced labour.",
+    "titulo-seo": "Rondon and the Nambikwara on the Juruena, 1907 | WAS",
+    "descricao-seo": "In October 1907 the Nambikwara attacked Rondon’s expedition on the Juruena. His account, their memory, and the epidemics that followed the telegraph line.",
+    "quando": "22 October 1907",
+    "onde": "Juruena River, Mato Grosso, Brazil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rondon-nambikwara-juruena",
+   "lingua": "es",
+   "fieldData": {
+    "name": "La flecha se quedó clavada en el cuero",
+    "chapeu": "Encuentros · Río Juruena, Mato Grosso, Brasil",
+    "resumo": "A Rondon le dieron un flechazo y prohibió la persecución. Los nambikwara cuentan su llegada y lo que vino después: sarampión, gripe y trabajo forzado.",
+    "titulo-seo": "Rondon y los nambikwara en el río Juruena, 1907 | WAS",
+    "descricao-seo": "En octubre de 1907, los nambikwara atacaron la expedición de Rondon en el Juruena. Su relato, la memoria de ellos y las epidemias que siguieron.",
+    "quando": "22 de octubre de 1907",
+    "onde": "Río Juruena, Mato Grosso, Brasil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829b9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rondon-nambikwara-juruena",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "La flèche resta plantée dans le cuir",
+    "chapeu": "Rencontres · Rivière Juruena, Mato Grosso, Brésil",
+    "resumo": "Touché par une flèche, Rondon interdit la poursuite. Les Nambikwara racontent son arrivée et la suite : rougeole, grippe et travail forcé.",
+    "titulo-seo": "Rondon et les Nambikwara au bord du Juruena, 1907 | WAS",
+    "descricao-seo": "En octobre 1907, les Nambikwara attaquèrent l’expédition de Rondon au bord du Juruena. Son récit, leur mémoire et les épidémies qui suivirent.",
+    "quando": "22 octobre 1907",
+    "onde": "Rivière Juruena, Mato Grosso, Brésil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829be",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mackenzie-vancouver-dean-channel",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias",
+    "chapeu": "Encontros · Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
+    "resumo": "Vancouver e Mackenzie passaram pelo mesmo braço de mar no mesmo verão, sem se ver. Quem viu os dois foi quem morava ali.",
+    "titulo-seo": "Mackenzie e Vancouver: o quase encontro de 1793 | WAS",
+    "descricao-seo": "Em 1793, Vancouver e Mackenzie passaram pelo canal Dean com 48 dias de diferença. Os Nuxalk e os Heiltsuk viram os dois. O que cada lado contou.",
+    "quando": "Junho e julho de 1793",
+    "onde": "Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829be",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mackenzie-vancouver-dean-channel",
+   "lingua": "en",
+   "fieldData": {
+    "name": "One came by sea, the other by land. They missed each other by 48 days",
+    "chapeu": "Encounters · Dean Channel, near Bella Coola, British Columbia, Canada",
+    "resumo": "Vancouver and Mackenzie came to the same arm of the sea in the same summer and never met. The people who lived there saw them both.",
+    "titulo-seo": "Mackenzie and Vancouver: the near miss of 1793 | WAS",
+    "descricao-seo": "In 1793 Vancouver and Mackenzie reached Dean Channel 48 days apart. The Nuxalk and the Heiltsuk met them both. What each side said about it.",
+    "quando": "June and July 1793",
+    "onde": "Dean Channel, near Bella Coola, British Columbia, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829be",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mackenzie-vancouver-dean-channel",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Uno llegó por mar, el otro por tierra. Pasaron con 48 días de diferencia",
+    "chapeu": "Encuentros · Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
+    "resumo": "Vancouver y Mackenzie pasaron por el mismo brazo de mar el mismo verano, sin verse. Quienes vivían allí vieron a los dos.",
+    "titulo-seo": "Mackenzie y Vancouver: el casi encuentro de 1793 | WAS",
+    "descricao-seo": "En 1793, Vancouver y Mackenzie pasaron por el canal Dean con 48 días de diferencia. Los nuxalk y los heiltsuk vieron a ambos. Qué contó cada parte.",
+    "quando": "Junio y julio de 1793",
+    "onde": "Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829be",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mackenzie-vancouver-dean-channel",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "L’un vint par la mer, l’autre par la terre. Ils se manquèrent de 48 jours",
+    "chapeu": "Rencontres · Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
+    "resumo": "Vancouver et Mackenzie passèrent par le même bras de mer, le même été, sans se voir. Les gens du lieu, eux, virent les deux.",
+    "titulo-seo": "Mackenzie et Vancouver : la rencontre manquée de 1793 | WAS",
+    "descricao-seo": "En 1793, Vancouver et Mackenzie passèrent par le chenal Dean à 48 jours d’écart. Nuxalk et Heiltsuk virent les deux. Ce que chacun en a dit.",
+    "quando": "Juin et juillet 1793",
+    "onde": "Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "la-perouse-first-fleet-kamay",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Dois impérios chegaram à mesma baía na mesma semana",
+    "chapeu": "Encontros · Kamay (Botany Bay), Austrália",
+    "resumo": "Os ingleses se achavam sozinhos em Botany Bay quando surgiram dois navios franceses. Mas a baía já tinha moradores, e eles também viram tudo.",
+    "titulo-seo": "La Pérouse e a Primeira Frota em Botany Bay, 1788 | WAS",
+    "descricao-seo": "Em janeiro de 1788, ingleses e franceses se cruzaram em Kamay, a Botany Bay. As visitas, os tiros, as últimas cartas e a voz dos povos da baía.",
+    "quando": "24 de janeiro a 10 de março de 1788",
+    "onde": "Kamay (Botany Bay), Austrália",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "la-perouse-first-fleet-kamay",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Two empires reached the same bay in the same week",
+    "chapeu": "Encounters · Kamay (Botany Bay), Australia",
+    "resumo": "The British thought they were alone in Botany Bay when two French ships appeared. But people already lived there, and they saw it all too.",
+    "titulo-seo": "La Pérouse and the First Fleet at Botany Bay, 1788 | WAS",
+    "descricao-seo": "In January 1788 the British and the French met in Kamay, or Botany Bay. The visits, the shots, the last letters and the voice of the peoples of the bay.",
+    "quando": "24 January to 10 March 1788",
+    "onde": "Kamay (Botany Bay), Australia",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "la-perouse-first-fleet-kamay",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Dos imperios llegaron a la misma bahía en la misma semana",
+    "chapeu": "Encuentros · Kamay (Botany Bay), Australia",
+    "resumo": "Los ingleses se creían solos en Botany Bay cuando aparecieron dos barcos franceses. Pero la bahía ya tenía habitantes, y ellos también lo vieron.",
+    "titulo-seo": "La Pérouse y la Primera Flota en Botany Bay, 1788 | WAS",
+    "descricao-seo": "En enero de 1788, ingleses y franceses se cruzaron en Kamay, la Botany Bay. Las visitas, los disparos, las últimas cartas y la voz de los pueblos.",
+    "quando": "del 24 de enero al 10 de marzo de 1788",
+    "onde": "Kamay (Botany Bay), Australia",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "la-perouse-first-fleet-kamay",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Deux empires arrivèrent dans la même baie la même semaine",
+    "chapeu": "Rencontres · Kamay (Botany Bay), Australie",
+    "resumo": "Les Anglais se croyaient seuls à Botany Bay quand parurent deux navires français. Mais la baie avait ses habitants, qui virent tout eux aussi.",
+    "titulo-seo": "La Pérouse et la Première Flotte à Botany Bay, 1788 | WAS",
+    "descricao-seo": "En janvier 1788, Anglais et Français se croisent à Kamay, ou Botany Bay. Les visites, les tirs, les dernières lettres et la voix des peuples de la baie.",
+    "quando": "du 24 janvier au 10 mars 1788",
+    "onde": "Kamay (Botany Bay), Australie",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "orundellico-fitzroy-darwin-wulaia",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "O navio voltou. Orundellico ficou",
+    "chapeu": "Encontros · Wulaia, ilha Navarino, Chile",
+    "resumo": "FitzRoy levou Orundellico, um menino yagán, para a Inglaterra. Quando voltou a vê-lo, em 1834, ele disse que estava bem onde estava.",
+    "titulo-seo": "Orundellico, FitzRoy e Darwin em Wulaia, 1834 | WAS",
+    "descricao-seo": "Orundellico, que os ingleses apelidaram de Jemmy Button, foi tomado como refém em 1830. Em 1834, reencontrou FitzRoy e Darwin em Wulaia. O que veio depois.",
+    "quando": "5 e 6 de março de 1834",
+    "onde": "Wulaia, ilha Navarino, Chile",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "orundellico-fitzroy-darwin-wulaia",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The ship came back. Orundellico stayed",
+    "chapeu": "Encounters · Wulaia, Navarino Island, Chile",
+    "resumo": "FitzRoy took Orundellico, a Yagán boy, to England. When he saw him again in 1834, Orundellico said he was well where he was.",
+    "titulo-seo": "Orundellico, FitzRoy and Darwin at Wulaia, 1834 | WAS",
+    "descricao-seo": "Orundellico, nicknamed Jemmy Button by the English, was taken hostage in 1830. In 1834 he met FitzRoy and Darwin again at Wulaia. What came later.",
+    "quando": "5 and 6 March 1834",
+    "onde": "Wulaia, Navarino Island, Chile",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "orundellico-fitzroy-darwin-wulaia",
+   "lingua": "es",
+   "fieldData": {
+    "name": "El barco volvió. Orundellico se quedó",
+    "chapeu": "Encuentros · Wulaia, isla Navarino, Chile",
+    "resumo": "FitzRoy se llevó a Orundellico, un niño yagán, a Inglaterra. Cuando volvió a verlo, en 1834, él dijo que estaba bien donde estaba.",
+    "titulo-seo": "Orundellico, FitzRoy y Darwin en Wulaia, 1834 | WAS",
+    "descricao-seo": "Orundellico, a quien los ingleses apodaron Jemmy Button, fue tomado como rehén en 1830. En 1834 volvió a ver a FitzRoy y Darwin en Wulaia. Qué pasó después.",
+    "quando": "5 y 6 de marzo de 1834",
+    "onde": "Wulaia, isla Navarino, Chile",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829c8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "orundellico-fitzroy-darwin-wulaia",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Le navire revint. Orundellico resta",
+    "chapeu": "Rencontres · Wulaia, île Navarino, Chili",
+    "resumo": "FitzRoy emmena Orundellico, un garçon yagán, en Angleterre. Quand il le revit en 1834, celui-ci dit qu’il était bien où il était.",
+    "titulo-seo": "Orundellico, FitzRoy et Darwin à Wulaia, 1834 | WAS",
+    "descricao-seo": "Orundellico, que les Anglais surnommèrent Jemmy Button, fut pris en otage en 1830. En 1834, il revit FitzRoy et Darwin à Wulaia. Et ensuite.",
+    "quando": "5 et 6 mars 1834",
+    "onde": "Wulaia, île Navarino, Chili",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829cd",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "panara-villas-boas-1973",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Os velhos diziam que os brancos matavam",
+    "chapeu": "Encontros · Rio Peixoto de Azevedo, Mato Grosso, Brasil",
+    "resumo": "Em 1973, um abraço selou o contato entre os Panará e os Villas-Bôas. Dois anos depois, restavam 79 pessoas. Em 1997, elas estavam de volta à floresta.",
+    "titulo-seo": "Os Panará e os irmãos Villas-Bôas, 1973 | WAS",
+    "descricao-seo": "O contato de 4/2/1973 contado a partir dos Panará: o jovem Sokriti, a estrada, as mortes por doença, a ida para o Xingu e a volta para casa em 1997.",
+    "quando": "4 de fevereiro de 1973",
+    "onde": "Rio Peixoto de Azevedo, Mato Grosso, Brasil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829cd",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "panara-villas-boas-1973",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The elders said that white men killed",
+    "chapeu": "Encounters · Peixoto de Azevedo River, Mato Grosso, Brazil",
+    "resumo": "In 1973 a hug sealed contact between the Panará and the Villas-Bôas brothers. Two years later 79 people were left. By 1997 they were back in the forest.",
+    "titulo-seo": "The Panará and the Villas-Bôas brothers, 1973 | WAS",
+    "descricao-seo": "The contact of 4 February 1973 from the Panará side: young Sokriti, the road, the deaths from disease, the move to the Xingu and the return home in 1997.",
+    "quando": "4 February 1973",
+    "onde": "Peixoto de Azevedo River, Mato Grosso, Brazil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829cd",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "panara-villas-boas-1973",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Los viejos decían que los blancos mataban",
+    "chapeu": "Encuentros · Río Peixoto de Azevedo, Mato Grosso, Brasil",
+    "resumo": "En 1973, un abrazo selló el contacto entre los panará y los Villas-Bôas. Dos años después quedaban 79 personas. En 1997 ya estaban de vuelta en la selva.",
+    "titulo-seo": "Los panará y los hermanos Villas-Bôas, 1973 | WAS",
+    "descricao-seo": "El contacto del 4/2/1973 desde el lado de los panará: el joven Sokriti, la carretera, las muertes por enfermedad, el traslado al Xingu y la vuelta en 1997.",
+    "quando": "4 de febrero de 1973",
+    "onde": "Río Peixoto de Azevedo, Mato Grosso, Brasil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829cd",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "panara-villas-boas-1973",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Les anciens disaient que les Blancs tuaient",
+    "chapeu": "Rencontres · Rivière Peixoto de Azevedo, Mato Grosso, Brésil",
+    "resumo": "En 1973, une accolade scella le contact entre les Panará et les Villas-Bôas. Deux ans après, ils étaient 79. En 1997, ils avaient retrouvé la forêt.",
+    "titulo-seo": "Les Panará et les frères Villas-Bôas, 1973 | WAS",
+    "descricao-seo": "Le contact du 4 février 1973 vu par les Panará : le jeune Sokriti, la route, les morts de maladie, le départ pour le Xingu et le retour en 1997.",
+    "quando": "4 février 1973",
+    "onde": "Rivière Peixoto de Azevedo, Mato Grosso, Brésil",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "taqulittuq-ipiirvik-hall-baffin-1861",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Na casa de neve, o novato era Hall",
+    "chapeu": "Encontros · Sudeste da ilha de Baffin, Nunavut, Canadá",
+    "resumo": "Taqulittuq e Ipiirvik tinham sido exibidos em Londres. Em 1861, na neve, foi a vez de um americano depender deles para comer e se aquecer.",
+    "titulo-seo": "Taqulittuq, Ipiirvik e Charles Francis Hall, 1861 | WAS",
+    "descricao-seo": "A primeira viagem de trenó de Hall com Taqulittuq e Ipiirvik, em 1861: a exibição em Londres, o almoço em Windsor e o preço que o casal pagou.",
+    "quando": "Janeiro de 1861",
+    "onde": "Sudeste da ilha de Baffin, Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "taqulittuq-ipiirvik-hall-baffin-1861",
+   "lingua": "en",
+   "fieldData": {
+    "name": "In the snow house, Hall was the beginner",
+    "chapeu": "Encounters · South-east Baffin Island, Nunavut, Canada",
+    "resumo": "Taqulittuq and Ipiirvik had been put on show in London. In 1861, in the snow, an American depended on them for food and warmth.",
+    "titulo-seo": "Taqulittuq, Ipiirvik and Charles Francis Hall, 1861 | WAS",
+    "descricao-seo": "Hall’s first sledge journey with Taqulittuq and Ipiirvik, in 1861: the London show, the lunch at Windsor and the price the couple paid.",
+    "quando": "January 1861",
+    "onde": "South-east Baffin Island, Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "taqulittuq-ipiirvik-hall-baffin-1861",
+   "lingua": "es",
+   "fieldData": {
+    "name": "En la casa de nieve, el novato era Hall",
+    "chapeu": "Encuentros · Sureste de la isla de Baffin, Nunavut, Canadá",
+    "resumo": "Taqulittuq e Ipiirvik habían sido exhibidos en Londres. En 1861, en la nieve, un estadounidense dependió de ellos para comer y calentarse.",
+    "titulo-seo": "Taqulittuq, Ipiirvik y Charles Francis Hall, 1861 | WAS",
+    "descricao-seo": "El primer viaje en trineo de Hall con Taqulittuq e Ipiirvik, en 1861: la exhibición en Londres, el almuerzo en Windsor y el precio que pagó la pareja.",
+    "quando": "Enero de 1861",
+    "onde": "Sureste de la isla de Baffin, Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "taqulittuq-ipiirvik-hall-baffin-1861",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Dans la maison de neige, le débutant, c’était Hall",
+    "chapeu": "Rencontres · Sud-est de l’île de Baffin, Nunavut, Canada",
+    "resumo": "Taqulittuq et Ipiirvik avaient été exhibés à Londres. En 1861, dans la neige, un Américain dépendit d’eux pour manger et se réchauffer.",
+    "titulo-seo": "Taqulittuq, Ipiirvik et Charles Francis Hall, 1861 | WAS",
+    "descricao-seo": "Le premier voyage en traîneau de Hall avec Taqulittuq et Ipiirvik, en 1861 : l’exhibition à Londres, le déjeuner à Windsor et le prix payé par le couple.",
+    "quando": "Janvier 1861",
+    "onde": "Sud-est de l’île de Baffin, Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jules-honorine-verne-nellie-bly-amiens",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Verne duvidou. Honorine, não",
+    "chapeu": "Encontros · Amiens, França",
+    "resumo": "Nellie Bly queria ganhar dos 80 dias de Phileas Fogg. Em Amiens, o autor do livro duvidou. A mulher dele, não.",
+    "titulo-seo": "Júlio Verne, Honorine e Nellie Bly em Amiens, 1889 | WAS",
+    "descricao-seo": "A visita de Nellie Bly a Júlio e Honorine Verne vista de Amiens: a perna ferida, o mapa no corredor, o que disseram à imprensa e o telegrama do fim.",
+    "quando": "22 de novembro de 1889",
+    "onde": "Amiens, França",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jules-honorine-verne-nellie-bly-amiens",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Verne had his doubts. Honorine had none",
+    "chapeu": "Encounters · Amiens, France",
+    "resumo": "Nellie Bly wanted to beat Phileas Fogg’s 80 days. In Amiens the author of the book was not so sure. His wife was.",
+    "titulo-seo": "Jules Verne, Honorine and Nellie Bly in Amiens, 1889 | WAS",
+    "descricao-seo": "Nellie Bly’s visit to Jules and Honorine Verne, seen from Amiens: his wounded leg, the map in the hall, what they told the press and the final cable.",
+    "quando": "22 November 1889",
+    "onde": "Amiens, France",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jules-honorine-verne-nellie-bly-amiens",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Verne dudó. Honorine, no",
+    "chapeu": "Encuentros · Amiens, Francia",
+    "resumo": "Nellie Bly quería superar los 80 días de Phileas Fogg. En Amiens, el autor del libro dudó. Su mujer, no.",
+    "titulo-seo": "Julio Verne, Honorine y Nellie Bly en Amiens, 1889 | WAS",
+    "descricao-seo": "La visita de Nellie Bly a Julio y Honorine Verne vista desde Amiens: la pierna herida, el mapa del pasillo, lo que dijeron a la prensa y el telegrama.",
+    "quando": "22 de noviembre de 1889",
+    "onde": "Amiens, Francia",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829d7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jules-honorine-verne-nellie-bly-amiens",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Verne doutait. Honorine, non",
+    "chapeu": "Rencontres · Amiens, France",
+    "resumo": "Nellie Bly voulait battre les 80 jours de Phileas Fogg. À Amiens, l’auteur du livre en doutait. Sa femme, non.",
+    "titulo-seo": "Jules Verne, Honorine et Nellie Bly à Amiens, 1889 | WAS",
+    "descricao-seo": "La visite de Nellie Bly à Jules et Honorine Verne, vue d’Amiens : la jambe blessée, la carte du couloir, leurs mots à la presse et le télégramme final.",
+    "quando": "22 novembre 1889",
+    "onde": "Amiens, France",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "david-neel-dalai-lama-kalimpong-1912",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "No segundo exílio, ele recebeu uma francesa",
+    "chapeu": "Encontros · Bhutan House, Kalimpong, Índia",
+    "resumo": "Em 1912, o Dalai Lama exilado recebeu Alexandra David-Néel na Índia. Ela contou a cena de um jeito. A biografia tibetana dele conta de outro.",
+    "titulo-seo": "David-Néel e o 13º Dalai Lama, Kalimpong, 1912 | WAS",
+    "descricao-seo": "Em 15/4/1912, Alexandra David-Néel foi recebida pelo 13º Dalai Lama em Kalimpong. A carta dela, a biografia tibetana e o policial que sumiu do livro.",
+    "quando": "15 de abril de 1912",
+    "onde": "Bhutan House, Kalimpong, Índia",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "david-neel-dalai-lama-kalimpong-1912",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Twice an exile, he received a Frenchwoman",
+    "chapeu": "Encounters · Bhutan House, Kalimpong, India",
+    "resumo": "In 1912 the exiled Dalai Lama received Alexandra David-Néel in India. She told the scene one way. His Tibetan biography tells it another.",
+    "titulo-seo": "David-Néel and the 13th Dalai Lama, Kalimpong, 1912 | WAS",
+    "descricao-seo": "On 15 April 1912 the 13th Dalai Lama received Alexandra David-Néel in Kalimpong. Her letter, his Tibetan biography and the officer her book left out.",
+    "quando": "15 April 1912",
+    "onde": "Bhutan House, Kalimpong, India",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "david-neel-dalai-lama-kalimpong-1912",
+   "lingua": "es",
+   "fieldData": {
+    "name": "En su segundo exilio, recibió a una francesa",
+    "chapeu": "Encuentros · Bhutan House, Kalimpong, India",
+    "resumo": "En 1912, el Dalái Lama exiliado recibió a Alexandra David-Néel en la India. Ella contó la escena de un modo. La biografía tibetana, de otro.",
+    "titulo-seo": "David-Néel y el 13.º Dalái Lama, Kalimpong, 1912 | WAS",
+    "descricao-seo": "El 15 de abril de 1912, el 13.º Dalái Lama recibió a Alexandra David-Néel en Kalimpong. La carta de ella, la biografía tibetana y el policía omitido.",
+    "quando": "15 de abril de 1912",
+    "onde": "Bhutan House, Kalimpong, India",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "david-neel-dalai-lama-kalimpong-1912",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Deux fois exilé, il reçut une Française",
+    "chapeu": "Rencontres · Bhutan House, Kalimpong, Inde",
+    "resumo": "En 1912, le dalaï-lama en exil reçut Alexandra David-Néel en Inde. Elle raconta la scène à sa façon. La biographie tibétaine en donne une autre.",
+    "titulo-seo": "David-Néel et le 13e dalaï-lama, Kalimpong, 1912 | WAS",
+    "descricao-seo": "Le 15 avril 1912, le 13e dalaï-lama reçut Alexandra David-Néel à Kalimpong. Sa lettre, la biographie tibétaine et le policier absent du livre.",
+    "quando": "15 avril 1912",
+    "onde": "Bhutan House, Kalimpong, Inde",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mary-kingsley-mary-slessor-okoyong-1895",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Duas Marys conversaram até tarde em Okoyong",
+    "chapeu": "Encontros · Ekenge, Okoyong, atual Nigéria",
+    "resumo": "Uma criticava as missões. A outra era missionária. No dia em que se conheceram, chegou à casa Iye, com a filha recém-nascida.",
+    "titulo-seo": "Mary Kingsley e Mary Slessor em Okoyong, 1895 | WAS",
+    "descricao-seo": "Em abril de 1895, Mary Kingsley visitou Mary Slessor em Okoyong, na atual Nigéria. A amizade, o império, Iye e o que dizem historiadores nigerianos.",
+    "quando": "Abril de 1895",
+    "onde": "Ekenge, Okoyong, atual Nigéria",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mary-kingsley-mary-slessor-okoyong-1895",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Two Marys sat up late in Okoyong",
+    "chapeu": "Encounters · Ekenge, Okoyong, in present-day Nigeria",
+    "resumo": "One criticised missions. The other was a missionary. On the day they met, Iye came to the house with her newborn daughter.",
+    "titulo-seo": "Mary Kingsley and Mary Slessor in Okoyong, 1895 | WAS",
+    "descricao-seo": "In April 1895 Mary Kingsley visited Mary Slessor in Okoyong, in today’s Nigeria. Their friendship, the empire, Iye, and what Nigerian historians say.",
+    "quando": "April 1895",
+    "onde": "Ekenge, Okoyong, in present-day Nigeria",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mary-kingsley-mary-slessor-okoyong-1895",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Dos Marys conversaron hasta tarde en Okoyong",
+    "chapeu": "Encuentros · Ekenge, Okoyong, actual Nigeria",
+    "resumo": "Una criticaba las misiones. La otra era misionera. El día en que se conocieron llegó a la casa Iye, con su hija recién nacida.",
+    "titulo-seo": "Mary Kingsley y Mary Slessor en Okoyong, 1895 | WAS",
+    "descricao-seo": "En abril de 1895, Mary Kingsley visitó a Mary Slessor en Okoyong, en la actual Nigeria. La amistad, el imperio, Iye y qué dicen historiadores nigerianos.",
+    "quando": "Abril de 1895",
+    "onde": "Ekenge, Okoyong, actual Nigeria",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mary-kingsley-mary-slessor-okoyong-1895",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Deux Mary veillèrent tard à Okoyong",
+    "chapeu": "Rencontres · Ekenge, Okoyong, actuel Nigeria",
+    "resumo": "L’une critiquait les missions. L’autre était missionnaire. Le jour de leur rencontre, Iye arriva à la maison avec sa fille nouveau-née.",
+    "titulo-seo": "Mary Kingsley et Mary Slessor à Okoyong, 1895 | WAS",
+    "descricao-seo": "En avril 1895, Mary Kingsley rendit visite à Mary Slessor à Okoyong. Leur amitié, l’empire, Iye, et ce que disent des historiens nigérians.",
+    "quando": "Avril 1895",
+    "onde": "Ekenge, Okoyong, actuel Nigeria",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "newby-carless-thesiger-panjshir-1956",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Dois amadores, um explorador e dois colchões de ar",
+    "chapeu": "Encontros · Alto vale do Panjshir, Afeganistão",
+    "resumo": "Newby e Carless voltavam de uma montanha que não conseguiram subir. No caminho estava Wilfred Thesiger, que dormia no chão.",
+    "titulo-seo": "Newby, Carless e Thesiger no Panjshir, 1956 | WAS",
+    "descricao-seo": "Em 1956, Eric Newby e Hugh Carless acamparam com Wilfred Thesiger no Afeganistão. O que cada um contou, e quem eram os afegãos da viagem.",
+    "quando": "Verão de 1956",
+    "onde": "Alto vale do Panjshir, Afeganistão",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "newby-carless-thesiger-panjshir-1956",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Two amateurs, one explorer and a pair of airbeds",
+    "chapeu": "Encounters · Upper Panjshir valley, Afghanistan",
+    "resumo": "Newby and Carless were coming back from a mountain they had failed to climb. In their path was Wilfred Thesiger, who slept on the ground.",
+    "titulo-seo": "Newby, Carless and Thesiger in the Panjshir, 1956 | WAS",
+    "descricao-seo": "In 1956 Eric Newby and Hugh Carless camped with Wilfred Thesiger in Afghanistan. What each man told, and who the Afghans on the journey were.",
+    "quando": "Summer 1956",
+    "onde": "Upper Panjshir valley, Afghanistan",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "newby-carless-thesiger-panjshir-1956",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Dos aficionados, un explorador y dos colchones de aire",
+    "chapeu": "Encuentros · Alto valle del Panjshir, Afganistán",
+    "resumo": "Newby y Carless volvían de una montaña que no lograron subir. En el camino estaba Wilfred Thesiger, que dormía en el suelo.",
+    "titulo-seo": "Newby, Carless y Thesiger en el Panjshir, 1956 | WAS",
+    "descricao-seo": "En 1956, Eric Newby y Hugh Carless acamparon con Wilfred Thesiger en Afganistán. Qué contó cada uno y quiénes eran los afganos del viaje.",
+    "quando": "Verano de 1956",
+    "onde": "Alto valle del Panjshir, Afganistán",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b3195749306f0b0f40829e6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "newby-carless-thesiger-panjshir-1956",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Deux amateurs, un explorateur et deux matelas pneumatiques",
+    "chapeu": "Rencontres · Haute vallée du Panjshir, Afghanistan",
+    "resumo": "Newby et Carless revenaient d’une montagne qu’ils n’avaient pas pu gravir. Sur leur chemin, Wilfred Thesiger, qui dormait par terre.",
+    "titulo-seo": "Newby, Carless et Thesiger au Panjshir, 1956 | WAS",
+    "descricao-seo": "En 1956, Eric Newby et Hugh Carless campèrent avec Wilfred Thesiger en Afghanistan. Ce que chacun raconta, et qui étaient les Afghans du voyage.",
+    "quando": "Été 1956",
+    "onde": "Haute vallée du Panjshir, Afghanistan",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+   }
+  }
+ ]
+}
