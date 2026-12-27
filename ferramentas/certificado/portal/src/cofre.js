@@ -124,7 +124,9 @@ export class Cofre extends DurableObject {
     this.ctx.storage.transactionSync(() => { for (const p of v) {
       const a = this.um('SELECT nome,lingua,apelido,mem FROM pessoa WHERE n=?', p.n);
       if (!a) { this.sql.exec('INSERT INTO pessoa(n,nome,lingua,apelido,mem,lista,porque,codigo,avisado,canal,email) VALUES(?,?,?,?,?,?,?,?,?,?,?)', p.n, p.nome, p.lingua, p.apelido, p.mem, p.lista, p.porque, codigo(), p.avisado, p.avisado ? 'WhatsApp' : null, p.email); novos++; }
-      else if (a.nome !== p.nome || a.lingua !== p.lingua || a.apelido !== p.apelido || a.mem !== p.mem) { this.sql.exec('UPDATE pessoa SET nome=?,lingua=?,apelido=?,mem=? WHERE n=?', p.nome, p.lingua, p.apelido, p.mem, p.n); if (a.nome !== p.nome) this.conta(p.n, 'nome mudou', a.nome + ' → ' + p.nome); mudou++; }
+      // o que o Alberto mudou no painel vale mais: apelido vazio no arquivo não apaga o dele; língua só muda se o arquivo trouxer outra que não o padrão
+      if (a) { p.apelido = p.apelido || a.apelido; if (p.lingua === 'pt' && a.lingua !== 'pt') p.lingua = a.lingua; }
+      if (a && (a.nome !== p.nome || a.lingua !== p.lingua || a.apelido !== p.apelido || a.mem !== p.mem)) { this.sql.exec('UPDATE pessoa SET nome=?,lingua=?,apelido=?,mem=? WHERE n=?', p.nome, p.lingua, p.apelido, p.mem, p.n); if (a.nome !== p.nome) this.conta(p.n, 'nome mudou', a.nome + ' → ' + p.nome); mudou++; }
     } }); return { novos, mudou };
   }
   guardaPdf(n, b) {
