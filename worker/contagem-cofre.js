@@ -2,7 +2,7 @@
    Não tem endereço na internet: só o Worker fala com ele. Guia: ferramentas/painel-visitas-2026-12-26/LEIA.md */
 const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
 const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60;
-const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, aparelho: 5, lingua: 5, total: 20 }; // nomes diferentes por hora; o resto vira "outras"
+const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20 }; // nomes diferentes por hora; o resto vira "outras"
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
 const aleatorio = n => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
@@ -84,6 +84,6 @@ export class ContagemWAS {
     const h1 = Date.parse(hoje + 'T00:00:00Z') / 3600000 + BRT, dias = new Map(Array.from({ length: 14 }, (_, i) => [diaDe(h1 - 24 * (13 - i)), { visitas: 0, paginas: 0, inscritos: 0 }]));
     for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=?", h1 - 24 * 13)) { const o = dias.get(diaDe(r.hora)); if (!o) continue; if (r.chave === 'visitas' || r.chave === 'paginas') o[r.chave] += r.n; else if (r.chave.startsWith('inscrito')) o.inscritos += r.n; }
     return this.guardado = { v: 1, agora, dia, hoje, desde: +this.cfg('desde') || null, total: totais(ini, fim), vespera: totais(ini - 24, ini), tudo: totais(0, 9e9), horas, minutos,
-      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { pagina: topo('pagina', 12), pais: topo('pais', 10), lingua: topo('lingua', 4), origem: topo('origem', 10), aparelho: topo('aparelho', 3), robo: topo('robo', 8) } };
+      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { pagina: topo('pagina', 12), pais: topo('pais', 10), cidade: topo('cidade', 12), lingua: topo('lingua', 4), origem: topo('origem', 10), aparelho: topo('aparelho', 3), robo: topo('robo', 8) } };
   }
 }

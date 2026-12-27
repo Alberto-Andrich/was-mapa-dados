@@ -7,7 +7,7 @@ R=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,R)
 from nomes_fontes import tr,T
 from casos._base import fr,L
 N='\u00a0'
-CASOS=['brasil','colombo','polo','everest','marcopolo','voo']
+CASOS=['brasil','colombo','polo','everest','marcopolo','voo','vinland','cabral','antartica1820','bonatti']
 SERIE={'pt':'O Tribunal da História','en':'The Court of History','es':'El Tribunal de la Historia','fr':'Le Tribunal de l’Histoire'}
 SUB={'pt':'Quem tem razão?','en':'Who’s Right?','es':'¿Quién tiene razón?','fr':'Qui a raison'+N+'?'}
 PARTES={'pt':['O caso','As versões','As provas','Onde a balança está hoje','O julgamento continua'],'en':['The case','The versions','The evidence','Where the scales stand today','The trial goes on'],
@@ -23,7 +23,12 @@ FIM={'pt':'O Tribunal da História não dá sentença. Mostra os argumentos e di
  'fr':'Le Tribunal de l’Histoire ne rend pas de verdict. Il expose les arguments et dit où en sont les recherches. Si vous connaissez une meilleure source, écrivez à la WAS.'}
 VEJA={'pt':'Para ir mais longe','en':'Read on','es':'Para seguir leyendo','fr':'Pour aller plus loin'}
 FON={'pt':'Fontes','en':'Sources','es':'Fuentes','fr':'Sources'}
-CON={'pt':'Fontes consultadas em 24 dez. 2026.','en':'Sources consulted on 24 Dec 2026.','es':'Fuentes consultadas el 24 dic. 2026.','fr':'Sources consultées le 24 déc. 2026.'}
+CON={'pt':'Fontes consultadas em {}.','en':'Sources consulted on {}.','es':'Fuentes consultadas el {}.','fr':'Sources consultées le {}.'}
+MES={'pt':'jan. fev. mar. abr. maio jun. jul. ago. set. out. nov. dez.','en':'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec','es':'ene. feb. mar. abr. may. jun. jul. ago. sep. oct. nov. dic.','fr':'janv. févr. mars avr. mai juin juill. août sept. oct. nov. déc.'}
+def consulta(d,l):
+    """data das fontes: campo 'consulta' do caso (dd/mm/aaaa); sem ele, 24/12/2026, a dos 6 primeiros casos"""
+    a,m,y=d.get('consulta','24/12/2026').split('/')
+    return CON[l].format(f'{int(a)} {MES[l].split()[int(m)-1]} {y}')
 PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}
 IDX={i['p']:i for i in json.load(open(R+'/../../v1/busca/indice.json'))['itens']}
 def titulo(p,l):
@@ -45,7 +50,7 @@ def corpo(d,l):
     dp=N+':' if l=='fr' else ':'
     for z in lados:
         h+=f'<p class="dw-small"><strong>{FON[l]} ({tr(z,l)}){dp}</strong> '+' · '.join(f'<a href="{b}" class="dw-link" target="_blank" rel="noopener">{fr(tr(a,l)) if l=="fr" else tr(a,l)}</a>' for a,b,y in d['fontes'] if y==z)+'</p>'
-    return h+f'<p class="dw-small">{CON[l]}</p></div>'
+    return h+f'<p class="dw-small">{consulta(d,l)}</p></div>'
 def confere(n,d):
     e=[]
     for l in L:

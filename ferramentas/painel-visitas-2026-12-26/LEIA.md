@@ -22,7 +22,7 @@
 ## Como funciona
 - `worker/index.js` pega a resposta pronta do porteiro e chama `contaVisita`, que não espera nada. Os pedidos de 1 segundo viram um envio só, por trás (`waitUntil`, que [não atrasa a resposta](https://developers.cloudflare.com/workers/runtime-apis/context/)).
 - **Visita** = chegada de fora do site. **Página** = cada página aberta. Não há contagem de pessoas únicas: exigiria identificar alguém.
-- **Conta:** página (sem parâmetros), língua, país, origem, aparelho, hora. Minuto a minuto só guarda 2 dias, e só dois totais.
+- **Conta:** página (sem parâmetros), língua, país, cidade aproximada (desde 27/12), origem, aparelho, hora. Minuto a minuto só guarda 2 dias, e só dois totais.
 - **Fora da conta de gente:** robô declarado; "parece robô" (sem língua no pedido, Chrome sem os sinais normais, ou rede de servidor alugado); equipe (cookie do link secreto); script lendo página; prévia do navegador; erro 404.
 - **Inscrições:** o formulário vai direto ao Webflow, sem passar pelo porteiro. A página avisa `/porta/inscrito` depois do "Pronto!", só com a palavra teaser ou portal. A lista do Webflow é a que vale.
 - **Se a contagem falhar:** o erro é engolido; após 3 falhas seguidas descansa 1 minuto. As contas perdidas aparecem no fim do painel, quando ele volta.
@@ -64,3 +64,12 @@ Telas em `telas/`: exemplo (computador, tablet, celular; claro e escuro), entrad
 - Aceita o link inteiro, só o código, ou o link no meio de um texto.
 - Atalho de um toque: `/porta/painel/entrar/<chave>` reconhece o aparelho e abre o painel já sem o campo do link. A chave nunca vai para o repositório.
 - Testes: `atalho.mjs` (7) e `teste.mjs` (28) certos. O `aplicar.mjs` já foi usado: não rodar de novo.
+
+## 27/12/2026: cidades (pedido do Alberto)
+- Bloco "Cidades" ao lado de "Países": as 12 mais frequentes do dia. Só visita de gente; robô, "parece robô" e equipe ficam fora.
+- Vem do lugar aproximado que a Cloudflare já informa ao Worker (`req.cf`). Guarda só a soma por hora de "Belo Horizonte|MG|BR". Nunca IP, latitude, longitude ou CEP, nem a ligação da cidade com página ou aparelho.
+- Até 400 cidades diferentes por hora; o resto soma em "Outras cidades". Visita sem cidade não inventa nome: aparece em "Sem cidade conhecida".
+- Os nomes chegam como a Cloudflare manda; os de fora podem vir em inglês ("Lisbon"). O país sai em português.
+- O cofre é o mesmo: nenhuma tabela, senha ou número antigo mudou. Dias antes de 27/12 não têm cidade (data fixa em `DIA_CIDADE`, no `painel.html`).
+- **Mudar o painel:** editar `painel.html` e rodar `node testes/gera-painel.mjs`. A pasta `proposta/` ficou como estava em 26/12; o código que vale é o de `worker/`.
+- **Testes:** `sh testes/monta.sh` (não usa mais o `aplicar.mjs`), depois `teste.mjs` (28), `atalho.mjs` (7) e `cidades.mjs` (19).

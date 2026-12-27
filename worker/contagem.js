@@ -49,6 +49,15 @@ export function lugar(url, teaser) {
   return [m ? m[1] : 'pt', teaser ? 'teaser' : /^\/[a-z0-9\-_.\/]*$/.test(p) && p.length <= 120 ? p : 'outras'];
 }
 
+// 27/12/2026: cidade aproximada que a Cloudflare informa, só para somar: "Belo Horizonte|MG|BR". Nunca IP, latitude, longitude ou CEP. Sem cidade: '' e nada é contado
+const limpo = (s, max) => [...String(s || '').normalize('NFC').replace(/[\p{C}\s|]+/gu, ' ').trim()].slice(0, max).join('').trim();
+const paisDe = cf => { const p = String((cf && cf.country) || 'XX').toUpperCase(); return /^[A-Z][A-Z0-9]$/.test(p) ? p : 'XX'; };
+export function cidadeDe(cf) {
+  const nome = limpo(cf && cf.city, 50); if (!nome) return '';
+  const pais = paisDe(cf), sigla = /^(BR|US|CA|AU)$/.test(pais) && /^[A-Z]{2,3}$/.test(cf.regionCode || ''); // nesses países a sigla do estado é conhecida; nos outros, o nome da região
+  return nome + '|' + (sigla ? cf.regionCode : limpo(cf.region, 40)) + '|' + pais;
+}
+
 /* ---- fila na memória: os pedidos de cada segundo viram um envio só ---- */
 let fila = null, falhas = 0, parada = 0, perdidas = 0;
 const nova = () => ({ desde: 0, h: new Map(), m: new Map(), n: 0 });
@@ -95,7 +104,7 @@ export function contaVisita(req, url, resp, env, ctx, abertura, agora = Date.now
     else if (tipoDe === 'suspeito') poe(agora, [['total', 'suspeito']]);
     else {
       const [lingua, pagina] = lugar(url, agora < abertura), de = deOnde(req, url), dims = [['total', 'paginas'], ['pagina', pagina], ['lingua', lingua]];
-      if (de) { const pais = String((req.cf && req.cf.country) || 'XX').toUpperCase(); dims.push(['total', 'visitas'], ['origem', de], ['pais', /^[A-Z][A-Z0-9]$/.test(pais) ? pais : 'XX'], ['aparelho', aparelho(h('user-agent'))]); }
+      if (de) { dims.push(['total', 'visitas'], ['origem', de], ['pais', paisDe(req.cf)], ['aparelho', aparelho(h('user-agent'))]); const cidade = cidadeDe(req.cf); if (cidade) dims.push(['cidade', cidade]); }
       poe(agora, dims, de ? 2 : 1);
     }
     agenda(env, ctx, agora);
