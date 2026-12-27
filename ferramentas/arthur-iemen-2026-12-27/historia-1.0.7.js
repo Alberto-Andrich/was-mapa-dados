@@ -1,5 +1,5 @@
 /* Uma foto, uma história: página de cada história (/historias/...). v1.0.7, 27/12/2026.
-   1.0.7 = lê a lista de 12 histórias (entrada-1.0.4.json) e, onde outra pessoa apertou o botão, a ficha diz "Foto: acervo", não "Fotógrafo". Desfazer: 1.0.6.
+   1.0.7 = lê a lista de 12 histórias (entrada-1.0.4.json) e, na foto de arquivo pessoal, a ficha diz "Foto: arquivo pessoal", não "Fotógrafo". Desfazer: 1.0.6.
    1.0.6 = 1.0.4 + a caixa do fim, em português, não fala mais de tradução. Desfazer: 1.0.4.
    1.0.4 = lê a lista de 11 histórias (entrada-1.0.3.json). Desfazer: 1.0.3.
    1.0.3 = lê a lista de 10 histórias (entrada-1.0.2.json). Desfazer: 1.0.2.
@@ -25,8 +25,8 @@
     '© World Adventure Society. All rights reserved. No reproduction without written permission.',
     '© World Adventure Society. Todos los derechos reservados. Prohibida la reproducción sin autorización por escrito.',
     '© World Adventure Society. Tous droits réservés. Reproduction interdite sans autorisation écrite.'];
-  /* histórias em que a foto é do acervo do autor, mas outra pessoa apertou o botão */
-  var ACERVO = ["escoltado-no-iemen"], CR = ["acervo Arthur Simões / WAS", "Arthur Simões archive / WAS", "archivo Arthur Simões / WAS", "archives Arthur Simões / WAS"][L];
+  /* histórias com foto do arquivo pessoal do autor */
+  var ACERVO = ["escoltado-no-iemen"], CR = ["arquivo pessoal de Arthur Simões / WAS", "Arthur Simões personal archive / WAS", "archivo personal de Arthur Simões / WAS", "archives personnelles d’Arthur Simões / WAS"][L];
   function acervo(sec) {
     if (ACERVO.indexOf((location.pathname.match(/historias\/([a-z0-9-]+)/) || [])[1]) < 0) return;
     var f = [].slice.call(sec.querySelectorAll('.cpg-umafoto-ficha-pergunta,.cpg-umafoto-ficha-resposta'));

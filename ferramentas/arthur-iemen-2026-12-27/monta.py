@@ -26,7 +26,7 @@ RESUMO = {
  'es': 'En marzo de 2008, unos soldados escoltaron a Arthur Simões unos 200 km en Yemen. Bastó con apuntar la cámara para que sonrieran. Hoy hay conflicto armado en el país y los gobiernos desaconsejan viajar.',
  'fr': f'En mars 2008, des soldats ont escorté Arthur Simões sur environ 200 km au Yémen. Il a suffi de pointer l’appareil pour les faire sourire. Aujourd’hui, le pays est en conflit armé et les gouvernements déconseillent le voyage.'}
 # "acervo" na língua da página; no cartão e na ficha entra depois de "Foto: "
-CR = {'pt': 'acervo Arthur Simões / WAS', 'en': 'Arthur Simões archive / WAS', 'es': 'archivo Arthur Simões / WAS', 'fr': 'archives Arthur Simões / WAS'}
+CR = {'pt': 'arquivo pessoal de Arthur Simões / WAS', 'en': 'Arthur Simões personal archive / WAS', 'es': 'archivo personal de Arthur Simões / WAS', 'fr': 'archives personnelles d’Arthur Simões / WAS'}
 FOTO = {'pt': 'Foto: ', 'en': 'Photo: ', 'es': 'Foto: ', 'fr': f'Photo{N}: '}; DIR = {'pt': 'Todos os direitos reservados.', 'en': 'All rights reserved.', 'es': 'Todos los derechos reservados.', 'fr': 'Tous droits réservés.'}
 def sha(v): return hashlib.sha256(json.dumps(v or None, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 def uma(t, x, y): assert t.count(x) == 1, (x[:80], t.count(x)); return t.replace(x, y)
@@ -81,13 +81,13 @@ for x in lista: dict_cr(x, x['s'])
 assert len(lista) == 12 and all(p['c'] != q['c'] for p, q in zip(lista, lista[1:]))
 js = js[:ini] + '[\n' + ',\n'.join('    ' + json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in lista) + '\n  ]' + js[fim:]
 js = uma(js, "T.c + x.c", "T.c + (d.c || x.c)")
-grava('entrada-1.1.8.js', '/* uma-foto/entrada 1.1.8 (27/12/2026) = 1.1.7 + As Aparências Enganam (12 histórias) e crédito "acervo Arthur Simões" quando outra pessoa apertou o botão. Gerador e guia: ferramentas/arthur-iemen-2026-12-27/. Desfazer: 1.1.7. */\n' + js)
+grava('entrada-1.1.8.js', '/* uma-foto/entrada 1.1.8 (27/12/2026) = 1.1.7 + As Aparências Enganam (12 histórias) e crédito "arquivo pessoal de Arthur Simões". Gerador e guia: ferramentas/arthur-iemen-2026-12-27/. Desfazer: 1.1.7. */\n' + js)
 e = json.loads(le('v1/uma-foto/entrada-1.0.3.json')); e['itens'].insert([x['s'] for x in e['itens']].index('sol-sob-a-agua'), o); e['v'] = '1.0.4'; assert len(e['itens']) == 12
 for x in e['itens']: dict_cr(x, x['s'])
 grava('entrada-1.0.4.json', json.dumps(e, ensure_ascii=False, separators=(',', ':')))
 h = uma(le('v1/uma-foto/historia-1.0.6.js'), "W + 'uma-foto/entrada-1.0.3.json'", "W + 'uma-foto/entrada-1.0.4.json'")
-h = uma(h, 'v1.0.6, 26/12/2026.\n', 'v1.0.7, 27/12/2026.\n   1.0.7 = lê a lista de 12 histórias (entrada-1.0.4.json) e, onde outra pessoa apertou o botão, a ficha diz "Foto: acervo", não "Fotógrafo". Desfazer: 1.0.6.\n')
-h = uma(h, "  function anda() {\n    var sec = document.querySelector('.cpg-umafoto-section'); if (!sec) return;\n", '''  /* histórias em que a foto é do acervo do autor, mas outra pessoa apertou o botão */
+h = uma(h, 'v1.0.6, 26/12/2026.\n', 'v1.0.7, 27/12/2026.\n   1.0.7 = lê a lista de 12 histórias (entrada-1.0.4.json) e, na foto de arquivo pessoal, a ficha diz "Foto: arquivo pessoal", não "Fotógrafo". Desfazer: 1.0.6.\n')
+h = uma(h, "  function anda() {\n    var sec = document.querySelector('.cpg-umafoto-section'); if (!sec) return;\n", '''  /* histórias com foto do arquivo pessoal do autor */
   var ACERVO = @A@, CR = @C@[L];
   function acervo(sec) {
     if (ACERVO.indexOf((location.pathname.match(/historias\\/([a-z0-9-]+)/) || [])[1]) < 0) return;

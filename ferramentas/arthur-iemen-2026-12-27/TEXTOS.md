@@ -11,10 +11,10 @@ Gerado por `monta.py`. "Antes" é o texto revisado em 25/12, que não chegou a s
 
 | | Crédito antes | Crédito depois |
 |---|---|---|
-| pt | Copyright © Arthur Simões / WAS. Todos os direitos reservados. | Foto: acervo Arthur Simões / WAS. Todos os direitos reservados. |
-| en | Copyright © Arthur Simões / WAS. All rights reserved. | Photo: Arthur Simões archive / WAS. All rights reserved. |
-| es | Copyright © Arthur Simões / WAS. Todos los derechos reservados. | Foto: archivo Arthur Simões / WAS. Todos los derechos reservados. |
-| fr | Copyright © Arthur Simões / WAS. Tous droits réservés. | Photo : archives Arthur Simões / WAS. Tous droits réservés. |
+| pt | Copyright © Arthur Simões / WAS. Todos os direitos reservados. | Foto: arquivo pessoal de Arthur Simões / WAS. Todos os direitos reservados. |
+| en | Copyright © Arthur Simões / WAS. All rights reserved. | Photo: Arthur Simões personal archive / WAS. All rights reserved. |
+| es | Copyright © Arthur Simões / WAS. Todos los derechos reservados. | Foto: archivo personal de Arthur Simões / WAS. Todos los derechos reservados. |
+| fr | Copyright © Arthur Simões / WAS. Tous droits réservés. | Photo : archives personnelles d’Arthur Simões / WAS. Tous droits réservés. |
 
 ## Nota no fim (nova)
 - **pt:** **Nota da WAS:** este relato é de março de 2008. O atentado contra os turistas espanhóis foi em Marib, em 2 de julho de 2007; em 18 de janeiro de 2008, outro ataque matou duas turistas belgas em Hadramaut. Nos dois também morreram iemenitas. Hoje há conflito armado no Iêmen, e os governos do [Brasil](https://www.gov.br/mre/pt-br/assuntos/portal-consular/alertas%20e%20noticias/alertas/alerta-consular-oriente-medio), do [Reino Unido](https://www.gov.uk/foreign-travel-advice/yemen) e dos [Estados Unidos](https://travel.state.gov/en/international-travel/travel-advisories/yemen.html) recomendam não viajar ao país (consulta em dezembro de 2026).
