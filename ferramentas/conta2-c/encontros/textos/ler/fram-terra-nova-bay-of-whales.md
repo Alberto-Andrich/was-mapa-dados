@@ -16,15 +16,15 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 **Descrição:** Em 4/2/1911, os homens de Scott acharam o navio de Amundsen na Baía das Baleias. O que cada lado contou, quem almoçou com quem e o que se discute.
 
-Era por volta da meia-noite quando o Terra Nova entrou na Baía das Baleias, na borda do gelo da Antártica. Havia outro navio ali. O geólogo Raymond Priestley foi acordado à uma da manhã com a notícia. Quem tinha lido os livros de Nansen olhou para o casco e reconheceu o Fram.
+Era por volta da meia-noite quando o Terra Nova entrou na Baía das Baleias, na borda do gelo da Antártica. Havia outro navio ali. O geólogo Raymond Priestley foi acordado à uma da manhã com a notícia. Quem tinha lido os livros de Nansen reconheceu o Fram.
 
 ### Um vigia com um livro de inglês
 
 Era 4 de fevereiro de 1911. No Fram, o vigia se chamava Beck. Chamou o comandante, Thorvald Nilsen, que adivinhou qual era o navio e não teve vontade de sair da cama. Mandou içar a bandeira.
 
-Segundo o diário do oficial H. F. Gjertsen, Beck carregou uma arma velha com nove balas. Depois procurou num livro como se diz bom-dia em inglês.
+Segundo o diário do oficial H. F. Gjertsen, Beck carregou uma arma velha com nove balas. Depois procurou numa gramática velha a frase certa em inglês: “How are you this morning”.
 
-Do outro lado, o clima era ruim. O oficial Wilfred Bruce escreveu a Kathleen, mulher de Scott: “Ouviam-se pragas, altas e fundas, por toda parte.”
+Do outro lado, o clima era ruim. Três semanas depois, o oficial Wilfred Bruce escreveu à irmã, Kathleen, mulher de Scott: “Ouviam-se pragas altas e profundas por toda parte.”
 
 Às três da manhã, dois ingleses subiram a bordo: Victor Campbell, chefe do grupo que ia desembarcar, e Harry Pennell, comandante do Terra Nova. Nilsen conta que eles custaram a acreditar que aquele era mesmo o Fram.
 
@@ -34,25 +34,25 @@ O grupo de Campbell procurava outro lugar. Queria desembarcar na Terra do Rei Ed
 
 ### Quem já estava no gelo
 
-[Roald Amundsen](/explorers/roald-amundsen) tinha [anunciado uma viagem ao Ártico](/mishaps/amundsen-south-pole) e mudado de polo no caminho. Agora nove homens montavam uma cabana na baía. Tinham mais de cem cachorros.
+[Roald Amundsen](/explorers/roald-amundsen) tinha [anunciado uma viagem ao Ártico](/mishaps/amundsen-south-pole) e mudado de polo no caminho. Desde 28 de janeiro, nove homens moravam numa cabana perto da baía. Tinham mais de cem cachorros.
 
 Às seis e meia da manhã, eles desceram com os trenós vazios para buscar carga. O primeiro a chegar ao alto da encosta começou a agitar os braços. Amundsen só entendeu quando chegou a vez dele: havia dois navios lá embaixo. Gjertsen escreveu que os ingleses gritaram e acenaram com os gorros. Nunca tinham imaginado que cachorros corressem assim com um trenó.
 
-Às nove, Campbell, Pennell e o médico Murray Levick foram à cabana. Eram as primeiras visitas da casa nova. O cozinheiro, Lindstrøm, serviu panquecas quentes. Mais tarde, os noruegueses almoçaram no Terra Nova.
+Às nove, Campbell, Pennell e o médico Murray Levick foram à cabana e tomaram café com os noruegueses. Eram as primeiras visitas da casa nova. Mais tarde, Amundsen, Nilsen e o tenente Prestrud almoçaram no Terra Nova.
 
-Segundo Priestley, Amundsen convidou Campbell a montar a base ali mesmo. Campbell não quis fazer isso sem falar com Scott. Browning, do grupo de Campbell, conta que Amundsen pediu jornais, porque não lia nenhum desde setembro.
+Apsley Cherry-Garrard, que estava com Scott, escreveu que Amundsen convidou Campbell a montar a base ali mesmo. Campbell não quis aceitar sem falar com Scott. Browning, do grupo de Campbell, conta que Amundsen pediu jornais, porque não lia nenhum desde setembro.
 
 Naquele dia, Priestley anotou no diário que os noruegueses eram “rivais muito perigosos”. Também os achou simpáticos e bem-humorados.
 
 ### A carta no saco do correio
 
-O Terra Nova partiu à tarde, com a notícia para Scott. Ele a recebeu perto do fim de fevereiro, numa carta de Campbell. Apsley Cherry-Garrard, que estava lá, contou que por cerca de uma hora todos ficaram furiosos. Scott decidiu seguir “exatamente como se isso não tivesse acontecido”.
+O Terra Nova partiu à tarde, com a notícia para Scott. Ele a recebeu em 22 de fevereiro, numa carta de Campbell. Cherry-Garrard contou que por cerca de uma hora todos ficaram furiosos. Scott decidiu seguir “exatamente como se isso não tivesse acontecido”.
 
 Amundsen [chegou ao Polo Sul](/historic-expeditions/amundsen-south-pole) em 14 de dezembro de 1911. Scott chegou em 17 de janeiro de 1912, 34 dias depois. Morreu na volta, com Edgar Evans, Lawrence Oates, Edward Wilson e Henry Bowers.
 
-A Baía das Baleias também acabou. Em 1987, um iceberg de 154 quilômetros se soltou da plataforma de gelo e levou o que restava dela.
+A Baía das Baleias já não existe. Em 1987, um iceberg de 154 quilômetros se soltou da plataforma de gelo e levou o que restava dela.
 
-> **O que ainda se discute.** Roland Huntford escreveu, em 1979, que Campbell blefou: teria dito que um trenó a motor já estava “em terra firme”, quando ele estava no fundo do mar. Karen May, em 2015, chamou a história de mito. Björn Lantz, em 2020, achou o caso num livro de 1961 de Tryggve Gran, da equipe de Scott, e concluiu que o blefe existiu, mas dificilmente mudou os planos de Amundsen. Nem o almoço é certo: Amundsen fala em três convidados, Bruce em dez. A partida foi às duas horas para os noruegueses e às três para Priestley.
+> **O que ainda se discute.** Roland Huntford escreveu, em 1979, que Campbell blefou: teria dito que um trenó a motor já estava “em terra firme”, quando ele tinha afundado sob o gelo em janeiro. Karen May, em 2015, chamou a história de mito. Björn Lantz, em 2020, achou o caso num livro de 1961 de Tryggve Gran, da equipe de Scott, e concluiu que o blefe existiu, mas dificilmente mudou os planos de Amundsen. Nem o almoço é certo: Amundsen fala em três convidados, Bruce em dez. A partida foi às duas horas para os noruegueses e às três para Priestley.
 
 ---
 
@@ -64,15 +64,15 @@ A Baía das Baleias também acabou. Em 1987, um iceberg de 154 quilômetros se s
 
 **Descrição:** On 4 February 1911 Scott’s men found Amundsen’s ship in the Bay of Whales. What each side wrote, who had lunch with whom, and what is still argued over.
 
-It was around midnight when the Terra Nova came into the Bay of Whales, on the edge of the Antarctic ice. Another ship was there. The geologist Raymond Priestley was woken at one in the morning with the news. The men who had read Nansen’s books looked across and knew her for the Fram.
+It was around midnight when the Terra Nova came into the Bay of Whales, on the edge of the Antarctic ice. Another ship was there. The geologist Raymond Priestley was woken at one in the morning with the news. The men who had read Nansen’s books knew her for the Fram.
 
-### A watchman with an English phrase book
+### A watchman with an English grammar
 
 It was 4 February 1911. The watchman on the Fram was called Beck. He went to wake the captain, Thorvald Nilsen, who guessed which ship it was and did not feel like getting up. Nilsen had the flag hoisted.
 
-According to the diary of one of the officers, H. F. Gjertsen, Beck loaded an old gun with nine bullets. Then he looked up how to say good morning in English.
+According to the diary of one of the officers, H. F. Gjertsen, Beck loaded an old gun with nine bullets. Then he turned to an old English grammar for the right words: “How are you this morning”.
 
-The mood on the other ship was foul. Wilfred Bruce, an officer, wrote to Kathleen, Scott’s wife: “Curses loud & deep were heard everywhere.”
+The mood on the other ship was foul. Three weeks later Wilfred Bruce, an officer, wrote to his sister Kathleen, Scott’s wife: “Curses loud & deep were heard everywhere.”
 
 At three in the morning two Englishmen came aboard. Victor Campbell led the party that was due to land, and Harry Pennell commanded the Terra Nova. Nilsen says they had trouble believing that this really was the Fram.
 
@@ -82,25 +82,25 @@ Campbell’s party had been looking for somewhere else. They wanted to land on K
 
 ### The men already on the ice
 
-[Roald Amundsen](/explorers/roald-amundsen) had [announced a voyage to the Arctic](/mishaps/amundsen-south-pole) and switched poles on the way. Now nine men were setting up a hut by the bay. They had more than a hundred dogs.
+[Roald Amundsen](/explorers/roald-amundsen) had [announced a voyage to the Arctic](/mishaps/amundsen-south-pole) and switched poles on the way. Since 28 January nine men had been living in a hut near the bay. They had more than a hundred dogs.
 
 At half past six that morning they drove their empty sledges down to fetch supplies. The first man over the ridge began waving his arms. Amundsen understood only when his own turn came: there were two ships below. Gjertsen wrote that the English cheered and waved their caps. They had never imagined that dogs could pull a sledge at such a run.
 
-At nine Campbell, Pennell and the surgeon, Murray Levick, went up to the hut, the first guests in the new house. Lindstrøm, the cook, gave them hotcakes. Later the Norwegians had lunch on the Terra Nova.
+At nine Campbell, Pennell and the surgeon, Murray Levick, went up to the hut and had breakfast with the Norwegians. They were the first guests in the new house. Later Amundsen, Nilsen and Lieutenant Prestrud had lunch on the Terra Nova.
 
-Priestley says Amundsen invited Campbell to set up his base right there. Campbell would not do it without asking Scott. Browning, one of Campbell’s party, recalled that Amundsen asked for newspapers. He had not read one since September.
+Apsley Cherry-Garrard, who was with Scott, wrote that Amundsen invited Campbell to set up his base right there. Campbell would not accept without asking Scott. Browning, one of Campbell’s party, recalled that Amundsen asked for newspapers. He had not read one since September.
 
 In his diary that day Priestley called the Norwegians “very dangerous rivals”. He also found them pleasant and good-humoured.
 
 ### A letter in the mailbag
 
-The Terra Nova left that afternoon with the news for Scott. It reached him towards the end of February, in a letter from Campbell. Apsley Cherry-Garrard, who was there, said they were all furious for an hour or so. Scott decided to “proceed exactly as though this had not happened”.
+The Terra Nova left that afternoon with the news for Scott. It reached him on 22 February, in a letter from Campbell. Cherry-Garrard said they were all furious for an hour or so. Scott decided to “proceed exactly as though this had not happened”.
 
 Amundsen [reached the South Pole](/historic-expeditions/amundsen-south-pole) on 14 December 1911. Scott got there on 17 January 1912, 34 days later. He died on the way back, as did Edgar Evans, Lawrence Oates, Edward Wilson and Henry Bowers.
 
-The Bay of Whales has gone too. In 1987 an iceberg 154 kilometres long broke away from the ice shelf and took what was left of it.
+The Bay of Whales no longer exists. In 1987 an iceberg 154 kilometres long broke away from the ice shelf and took what was left of it.
 
-> **What is still debated.** In 1979 Roland Huntford wrote that Campbell had bluffed, saying a motor sledge was already “on terra firma” when it was at the bottom of the sea. Karen May called the story a myth in 2015. In 2020 Björn Lantz found the episode in a 1961 book by Tryggve Gran, one of Scott’s men. He concluded that the bluff was real but unlikely to have changed Amundsen’s plans. Even the lunch is uncertain: Amundsen has three guests, Bruce has ten. The ship left at two o’clock by the Norwegian accounts and at three by Priestley’s.
+> **What is still debated.** In 1979 Roland Huntford wrote that Campbell had bluffed, saying a motor sledge was already “on terra firma” when it had sunk through the sea ice in January. Karen May called the story a myth in 2015. In 2020 Björn Lantz found the episode in a 1961 book by Tryggve Gran, one of Scott’s men. He concluded that the bluff was real but unlikely to have changed Amundsen’s plans. Even the lunch is uncertain: Amundsen has three guests, Bruce has ten. The ship left at two o’clock by the Norwegian accounts and at three by Priestley’s.
 
 ---
 
@@ -112,15 +112,15 @@ The Bay of Whales has gone too. In 1987 an iceberg 154 kilometres long broke awa
 
 **Descrição:** El 4/2/1911, los hombres de Scott encontraron el barco de Amundsen en la Bahía de las Ballenas. Qué contó cada lado y qué se discute todavía.
 
-Era cerca de medianoche cuando el Terra Nova entró en la Bahía de las Ballenas, al borde del hielo antártico. Allí había otro barco. Al geólogo Raymond Priestley lo despertaron a la una con la noticia. Quienes habían leído los libros de Nansen miraron el casco y reconocieron el Fram.
+Era cerca de medianoche cuando el Terra Nova entró en la Bahía de las Ballenas, al borde del hielo antártico. Allí había otro barco. Al geólogo Raymond Priestley lo despertaron a la una con la noticia. Quienes habían leído los libros de Nansen reconocieron el Fram.
 
 ### Un vigía con un libro de inglés
 
 Era el 4 de febrero de 1911. El vigía del Fram se llamaba Beck. Avisó al comandante, Thorvald Nilsen, que adivinó qué barco era y no tuvo ganas de levantarse. Mandó izar la bandera.
 
-Según el diario del oficial H. F. Gjertsen, Beck cargó un arma vieja con nueve balas. Luego buscó en un libro cómo se dan los buenos días en inglés.
+Según el diario del oficial H. F. Gjertsen, Beck cargó un arma vieja con nueve balas. Luego buscó en una vieja gramática la frase adecuada en inglés: “How are you this morning”.
 
-En el otro barco había mal ambiente. El oficial Wilfred Bruce escribió a Kathleen, la mujer de Scott: “Se oían maldiciones fuertes y hondas por todas partes”.
+En el otro barco había mal ambiente. Tres semanas después, el oficial Wilfred Bruce escribió a su hermana Kathleen, la mujer de Scott: “Se oían maldiciones fuertes y profundas por todas partes”.
 
 A las tres de la madrugada subieron a bordo dos ingleses: Victor Campbell, jefe del grupo que iba a desembarcar, y Harry Pennell, comandante del Terra Nova. Nilsen cuenta que les costó creer que aquel fuera de verdad el Fram.
 
@@ -130,25 +130,25 @@ El grupo de Campbell buscaba otro sitio. Quería desembarcar en la Tierra del Re
 
 ### Los que ya estaban en el hielo
 
-[Roald Amundsen](/explorers/roald-amundsen) había [anunciado un viaje al Ártico](/mishaps/amundsen-south-pole) y había cambiado de polo por el camino. Ahora nueve hombres montaban una cabaña junto a la bahía. Tenían más de cien perros.
+[Roald Amundsen](/explorers/roald-amundsen) había [anunciado un viaje al Ártico](/mishaps/amundsen-south-pole) y había cambiado de polo por el camino. Desde el 28 de enero, nueve hombres vivían en una cabaña cerca de la bahía. Tenían más de cien perros.
 
 A las seis y media de la mañana bajaron con los trineos vacíos a buscar carga. El primero que llegó a lo alto de la cuesta empezó a agitar los brazos. Amundsen lo entendió cuando le tocó a él: abajo había dos barcos. Gjertsen escribió que los ingleses gritaron y saludaron con los gorros. Nunca habían imaginado que unos perros corrieran así con un trineo.
 
-A las nueve, Campbell, Pennell y el médico Murray Levick fueron a la cabaña. Eran las primeras visitas de la casa nueva. El cocinero, Lindstrøm, les sirvió tortitas calientes. Más tarde, los noruegos almorzaron en el Terra Nova.
+A las nueve, Campbell, Pennell y el médico Murray Levick fueron a la cabaña y desayunaron con los noruegos. Eran las primeras visitas de la casa nueva. Más tarde, Amundsen, Nilsen y el teniente Prestrud almorzaron en el Terra Nova.
 
-Según Priestley, Amundsen invitó a Campbell a poner su base allí mismo. Campbell no quiso hacerlo sin consultar a Scott. Browning, del grupo de Campbell, cuenta que Amundsen pidió periódicos, porque no leía ninguno desde septiembre.
+Apsley Cherry-Garrard, que estaba con Scott, escribió que Amundsen invitó a Campbell a poner su base allí mismo. Campbell no quiso aceptar sin consultar a Scott. Browning, del grupo de Campbell, cuenta que Amundsen pidió periódicos, porque no leía ninguno desde septiembre.
 
 Ese día, Priestley anotó en su diario que los noruegos eran “rivales muy peligrosos”. También le parecieron simpáticos y de buen humor.
 
 ### La carta en la saca del correo
 
-El Terra Nova zarpó por la tarde con la noticia para Scott. Él la recibió hacia finales de febrero, en una carta de Campbell. Apsley Cherry-Garrard, que estaba allí, contó que durante una hora más o menos todos estuvieron furiosos. Scott decidió seguir “exactamente como si esto no hubiera ocurrido”.
+El Terra Nova zarpó por la tarde con la noticia para Scott. Él la recibió el 22 de febrero, en una carta de Campbell. Cherry-Garrard contó que durante una hora más o menos todos estuvieron furiosos. Scott decidió seguir “exactamente como si esto no hubiera ocurrido”.
 
 Amundsen [llegó al Polo Sur](/historic-expeditions/amundsen-south-pole) el 14 de diciembre de 1911. Scott llegó el 17 de enero de 1912, 34 días después. Murió en el regreso, igual que Edgar Evans, Lawrence Oates, Edward Wilson y Henry Bowers.
 
-La Bahía de las Ballenas tampoco existe ya. En 1987, un iceberg de 154 kilómetros se desprendió de la plataforma de hielo y se llevó lo que quedaba de ella.
+La Bahía de las Ballenas ya no existe. En 1987, un iceberg de 154 kilómetros se desprendió de la plataforma de hielo y se llevó lo que quedaba de ella.
 
-> **Lo que aún se discute.** Roland Huntford escribió en 1979 que Campbell se marcó un farol: habría dicho que un trineo a motor ya estaba “en tierra firme”, cuando estaba en el fondo del mar. Karen May, en 2015, llamó mito a esa historia. Björn Lantz, en 2020, la encontró en un libro de 1961 de Tryggve Gran, del equipo de Scott. Concluyó que el farol existió, pero que difícilmente cambió los planes de Amundsen. Ni el almuerzo está claro: Amundsen habla de tres invitados, y Bruce, de diez. El barco zarpó a las dos según los noruegos y a las tres según Priestley.
+> **Lo que aún se discute.** Roland Huntford escribió en 1979 que Campbell se marcó un farol: habría dicho que un trineo a motor ya estaba “en tierra firme”, cuando se había hundido bajo el hielo en enero. Karen May, en 2015, llamó mito a esa historia. Björn Lantz, en 2020, la encontró en un libro de 1961 de Tryggve Gran, del equipo de Scott. Concluyó que el farol existió, pero que difícilmente cambió los planes de Amundsen. Ni el almuerzo está claro: Amundsen habla de tres invitados, y Bruce, de diez. El barco zarpó a las dos según los noruegos y a las tres según Priestley.
 
 ---
 
@@ -166,9 +166,9 @@ Il était environ minuit quand le Terra Nova entra dans la baie des Baleines, au
 
 C’était le 4 février 1911. Sur le Fram, l’homme de garde s’appelait Beck. Il alla prévenir le commandant, Thorvald Nilsen, qui devina de quel navire il s’agissait et n’eut pas envie de se lever. Nilsen fit hisser le pavillon.
 
-D’après le journal de l’officier H. F. Gjertsen, Beck chargea une vieille arme de neuf balles. Puis il chercha dans un livre comment dire bonjour en anglais.
+D’après le journal de l’officier H. F. Gjertsen, Beck chargea une vieille arme de neuf balles. Puis il chercha dans une vieille grammaire la bonne formule en anglais : « How are you this morning ».
 
-Sur l’autre navire, l’humeur était mauvaise. L’officier Wilfred Bruce écrivit à Kathleen, la femme de Scott : « On entendait partout des jurons sonores et bien sentis. »
+Sur l’autre navire, l’humeur était mauvaise. Trois semaines plus tard, l’officier Wilfred Bruce écrivit à sa sœur Kathleen, la femme de Scott : « On entendait partout des jurons sonores et bien sentis. »
 
 À trois heures du matin, deux Anglais montèrent à bord : Victor Campbell, chef du groupe qui devait débarquer, et Harry Pennell, commandant du Terra Nova. Nilsen raconte qu’ils eurent du mal à croire que c’était bien le Fram.
 
@@ -178,25 +178,25 @@ Le groupe de Campbell cherchait un autre endroit. Il voulait débarquer sur la T
 
 ### Ceux qui étaient déjà sur la glace
 
-[Roald Amundsen](/explorers/roald-amundsen) avait [annoncé un voyage dans l’Arctique](/mishaps/amundsen-south-pole) et changé de pôle en route. À présent, neuf hommes montaient une cabane près de la baie. Ils avaient plus de cent chiens.
+[Roald Amundsen](/explorers/roald-amundsen) avait [annoncé un voyage dans l’Arctique](/mishaps/amundsen-south-pole) et changé de pôle en route. Depuis le 28 janvier, neuf hommes vivaient dans une cabane près de la baie. Ils avaient plus de cent chiens.
 
 À six heures et demie du matin, ils descendirent avec leurs traîneaux vides pour chercher du matériel. Le premier arrivé en haut de la pente se mit à agiter les bras. Amundsen ne comprit que lorsque son tour vint : il y avait deux navires en bas. Gjertsen écrit que les Anglais poussèrent des cris et agitèrent leurs bonnets. Jamais ils n’avaient imaginé que des chiens puissent courir ainsi avec un traîneau.
 
-À neuf heures, Campbell, Pennell et le médecin Murray Levick se rendirent à la cabane. C’étaient les premiers visiteurs de la nouvelle maison. Le cuisinier, Lindstrøm, leur servit des crêpes chaudes. Plus tard, les Norvégiens déjeunèrent sur le Terra Nova.
+À neuf heures, Campbell, Pennell et le médecin Murray Levick se rendirent à la cabane et prirent le petit déjeuner avec les Norvégiens. C’étaient les premiers visiteurs de la nouvelle maison. Plus tard, Amundsen, Nilsen et le lieutenant Prestrud déjeunèrent sur le Terra Nova.
 
-D’après Priestley, Amundsen proposa à Campbell d’installer sa base sur place. Campbell ne voulut pas le faire sans consulter Scott. Browning, du groupe de Campbell, raconte qu’Amundsen demanda des journaux : il n’en avait pas lu depuis septembre.
+Apsley Cherry-Garrard, qui était avec Scott, écrivit qu’Amundsen avait proposé à Campbell d’installer sa base sur place. Campbell ne voulut pas accepter sans consulter Scott. Browning, du groupe de Campbell, raconte qu’Amundsen demanda des journaux : il n’en avait pas lu depuis septembre.
 
 Ce jour-là, Priestley nota dans son journal que les Norvégiens étaient des « rivaux très dangereux ». Il les trouva aussi sympathiques et de bonne humeur.
 
 ### La lettre dans le sac postal
 
-Le Terra Nova repartit l’après-midi avec la nouvelle pour Scott. Celui-ci la reçut vers la fin février, dans une lettre de Campbell. Apsley Cherry-Garrard, qui était là, raconta que tous furent furieux pendant une heure environ. Scott décida de continuer « exactement comme si cela n’était pas arrivé ».
+Le Terra Nova repartit l’après-midi avec la nouvelle pour Scott. Celui-ci la reçut le 22 février, dans une lettre de Campbell. Cherry-Garrard raconta que tous furent furieux pendant une heure environ. Scott décida de continuer « exactement comme si cela n’était pas arrivé ».
 
 Amundsen [atteignit le pôle Sud](/historic-expeditions/amundsen-south-pole) le 14 décembre 1911. Scott y parvint le 17 janvier 1912, 34 jours plus tard. Il mourut au retour, comme Edgar Evans, Lawrence Oates, Edward Wilson et Henry Bowers.
 
-La baie des Baleines a disparu elle aussi. En 1987, un iceberg de 154 kilomètres se détacha de la plateforme de glace et emporta ce qu’il en restait.
+La baie des Baleines n’existe plus. En 1987, un iceberg de 154 kilomètres se détacha de la plateforme de glace et emporta ce qu’il en restait.
 
-> **Ce qui fait encore débat.** Roland Huntford écrivit en 1979 que Campbell avait bluffé : il aurait dit qu’un traîneau à moteur était déjà « sur la terre ferme », alors qu’il gisait au fond de la mer. Karen May, en 2015, qualifia l’histoire de mythe. Björn Lantz, en 2020, la retrouva dans un livre de 1961 de Tryggve Gran, de l’équipe de Scott. Il en conclut que le bluff avait bien eu lieu, mais qu’il n’avait sans doute pas changé les plans d’Amundsen. Même le déjeuner reste flou : Amundsen parle de trois invités, Bruce de dix. Le navire repartit à deux heures selon les Norvégiens, à trois heures selon Priestley.
+> **Ce qui fait encore débat.** Roland Huntford écrivit en 1979 que Campbell avait bluffé : il aurait dit qu’un traîneau à moteur était déjà « sur la terre ferme », alors qu’il avait coulé sous la glace en janvier. Karen May, en 2015, qualifia l’histoire de mythe. Björn Lantz, en 2020, la retrouva dans un livre de 1961 de Tryggve Gran, de l’équipe de Scott. Il en conclut que le bluff avait bien eu lieu, mais qu’il n’avait sans doute pas changé les plans d’Amundsen. Même le déjeuner reste flou : Amundsen parle de trois invités, Bruce de dix. Le navire repartit à deux heures selon les Norvégiens, à trois heures selon Priestley.
 
 ---
 
@@ -206,8 +206,10 @@ La baie des Baleines a disparu elle aussi. En 1987, un iceberg de 154 kilomètre
 |---|---|
 | [Roald Amundsen, The South Pole, vol. 1 (Projeto Gutenberg)](https://www.gutenberg.org/cache/epub/3414/pg3414.html) | 6h30, trenós vazios, braços agitados, visita às nove, primeiras visitas, três no almoço, saída às duas, nove homens |
 | [Thorvald Nilsen, em The South Pole, vol. 2 (Projeto Gutenberg)](https://www.gutenberg.org/cache/epub/3415/pg3415.html) | Beck, a bandeira, Campbell e Pennell às três da manhã, dúvida deles, almoço, saída às duas |
-| [Apsley Cherry-Garrard, The Worst Journey in the World, cap. 5, com o diário de Priestley (Standard Ebooks)](https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/text/chapter-5) | Lillie acorda Priestley, livros de Nansen, 116 cães, rivais perigosos, convite a Campbell, saída às três, reação de Scott |
-| [Scott vs Amundsen, 4/2/1911 (blog, com trechos de Gjertsen, Bruce, Nilsen e Dickason)](https://scottvsamundsen.blogspot.com/2011/02/saturday-4-february-1911.html) | a arma e a frase em inglês, as pragas, os gorros, Levick, as panquecas, o blefe |
+| [Apsley Cherry-Garrard, The Worst Journey in the World, cap. 5, com o diário de Priestley (Standard Ebooks)](https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/text/chapter-5) | Lillie acorda Priestley, livros de Nansen, café com Campbell, Pennell e Levick, 116 cães, rivais perigosos, convite a Campbell (narração de Cherry-Garrard), saída às três, carta em 22/2, reação de Scott |
+| [Cherry-Garrard, mesmo livro, cap. 4 (Standard Ebooks)](https://standardebooks.org/ebooks/apsley-cherry-garrard/the-worst-journey-in-the-world/text/chapter-4) | trenó a motor afundado sob o gelo do mar em 8/1/1911 |
+| [Archives Hub: Wilfred Montagu Bruce collection](https://archiveshub.ac.uk/search/archives/73bc18d0-e85d-3145-868b-1cbba52a912f) | Bruce, irmão de Kathleen Scott e oficial do Terra Nova |
+| [Scott vs Amundsen, 4/2/1911 (blog, com trechos de Gjertsen, Bruce, Nilsen e Dickason)](https://scottvsamundsen.blogspot.com/2011/02/saturday-4-february-1911.html) | só ele: a arma e a frase em inglês (Gjertsen), as pragas (Bruce), os gorros e a surpresa com os cachorros (Gjertsen) |
 | [Mystic Seaport, Polar Reading](https://polar-reading.mysticseaport.org/?p=1560) | jornais pedidos por Amundsen (Browning, 1911); dez no almoço (Bruce, 1911) |
 | [Polar Record: “One cannot help liking them”, resumo](https://www.cambridge.org/core/journals/polar-record/article/abs/one-cannot-help-liking-them-terra-nova-meets-fram/623417F7A9A48C5F9F8D371527806187) | 0h05 de 4/2; cerca de 14 horas; o que Scott sabia |
 | [Karen May, Polar Record: “Terra firma”, resumo (online em 10/2015)](https://www.cambridge.org/core/journals/polar-record/article/abs/terra-firma-a-myth-in-secondary-accounts-of-the-meeting-between-the-fram-and-terra-nova-expeditions-4-february-1911/F9CCB79A914427712EE380168A0C9FC1) | o blefe como mito |
@@ -233,12 +235,13 @@ La baie des Baleines a disparu elle aussi. En 1987, un iceberg de 154 kilomètre
 ## Notas para a redação
 
 - As frases de Gjertsen e de Bruce vêm do blog Scott vs Amundsen, que cita as fontes em notas. O artigo da Polar Record que usa os diários originais é pago: só o resumo foi lido. Vale conferir as duas frases nele.
-- A carta de Bruce a Kathleen Scott é de 27/2/1911, três semanas depois. Bruce seria irmão dela, mas nenhuma página aberta confirmou, e o parentesco ficou fora.
+- A carta de Bruce a Kathleen Scott é de 27/2/1911, três semanas depois. O Archives Hub confirma que eram irmãos.
 - O anúncio do Ártico e a troca de polo vêm da nossa própria página, ligada no texto. Não abri outra fonte para isso.
-- O livro diz que Lindstrøm serviu “hotcakes”; Amundsen não fala do café da manhã, só de duas horas agradáveis. Nilsen confirma o café na cabana.
+- As panquecas de Lindstrøm só estão no blog, sem nota de origem: saíram. O café na cabana está em Priestley e em Nilsen.
 - O item da LISTA falava em café num navio e almoço no outro. Caiu: o café foi na cabana Framheim.
-- O trenó a motor no fundo do mar: o blog diz que ele se perdeu no Estreito de McMurdo.
-- Os três do almoço, segundo Nilsen: ele mesmo, Prestrud e “the Chief”, provavelmente Amundsen.
+- O trenó a motor afundou sob o gelo do mar em 8/1/1911 (Cherry-Garrard, cap. 4).
+- Os três do almoço, segundo Nilsen: ele mesmo, Prestrud e “the Chief”, que é Amundsen. Priestley espera os mesmos nomes; Bruce fala em dez, com Amundsen entre eles.
 - “Terra firme” aparece na forma inglesa “on terra firma” no resumo de Lantz (“already on terra firma”).
 - Número de cães: Priestley anota 116; Amundsen fala em cerca de cem adultos e depois em 120. O texto diz “mais de cem”.
 - A página do core-reader da Cambridge, citada na LISTA, foi recusada pela ferramenta. Usei o resumo do mesmo artigo no site da Universidade Chalmers.
+- Segunda leitura: a cabana estava pronta desde 28/1 (Amundsen), e não em montagem; o convite a Campbell é de Cherry-Garrard, não de Priestley; os três do almoço ganharam nome; a carta chegou em 22/2; saíram as panquecas e o “olhou para o casco”. Seguem só no blog, que cita Huntford: a arma com nove balas, a frase em inglês, os gorros e as pragas de Bruce. A Wikipédia (expedição de Amundsen) põe a visita em 3/2 e o café no Fram: contrariada por Nilsen, Priestley e Hooper. Hora: 0h05 em Hooper, meia-noite em Amundsen, cerca de uma quando Beck chamou Nilsen. Veredito: PODE.
