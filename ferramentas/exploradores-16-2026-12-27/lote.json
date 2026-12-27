@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-28",
+ "hora": 12,
+ "lotes": {
+  "A": ["pardo", "sobral", "barth", "dorugu", "north", "cruls", "roquette", "evliya"],
+  "B": ["faxian", "ibnfadlan", "ibnjubayr", "enrique", "barreto", "shirase", "uemura", "therese"]
+ },
+ "lugares": {
+  "pardo": {"ushuaia": "6b097457ed0b64a00f2de85d"},
+  "sobral": {"antarctic-peninsula": "6b09550ed6b092df4b98e011"},
+  "barth": {"niger": "6b27058a53e2280fba0d3e7d", "mali": "6b2703cbbcbcb516b9427b94", "nigeria": "6b272fb4a6c2e421bb97096f"},
+  "dorugu": {"niger": "6b27058a53e2280fba0d3e7d", "mali": "6b2703cbbcbcb516b9427b94", "nigeria": "6b272fb4a6c2e421bb97096f"},
+  "north": {"ouro-preto-estrada-real": "6b2c747a0d3638f58a994f05", "serra-dos-orgaos-national-park": "6b164c8b6af4789ce71d98a0", "mount-teide": "6b08657cb212b4f6a934c20e", "sri-lanka": "6b09a7ea7c49f3e171b5d53f"},
+  "evliya": {"istanbul": "6b2c747b9ad66f8944a3ae49", "knossos-minoan-crete": "6b2ce5128252e34827017d49", "pyramids-of-giza": "6b2c4dae8539b8d1e1763fdd"},
+  "faxian": {"varanasi": "6b2ce5128252e34827017d9e", "sri-lanka": "6b09a7ea7c49f3e171b5d53f"},
+  "ibnfadlan": {"samarkand-bukhara-khiva": "6b2c747b9ad66f8944a3ae62"},
+  "ibnjubayr": {"alhambra-granada": "6b2c747b9ad66f8944a3ae35"},
+  "barreto": {"marquesas-islands": "6b09845c80209a0a35f3dee2"},
+  "uemura": {"mount-everest": "6b098113de100dd4fdedcf01", "denali-national-park-and-preserve": "6b08543ef3f3bb23434f37cc", "mont-blanc-chamonix": "6b2c08911bcdac593d27a6e3", "kilimanjaro-national-park": "6b08544c45fad900fca8ff6e", "aconcagua": "6b08534b6a462c6b86fb4629"},
+  "therese": {"manaus-meeting-of-waters": "6b2ce5128252e34827017d67", "salvador": "6b0965223dd0ed999433caf4", "tijuca-national-park": "6b16679458273d45b9576a80", "ouro-preto-estrada-real": "6b2c747a0d3638f58a994f05", "serra-dos-orgaos-national-park": "6b164c8b6af4789ce71d98a0", "chimborazo": "6b2415df01d2a8f29e33651a"}
+ },
+ "chaves": {}
+}

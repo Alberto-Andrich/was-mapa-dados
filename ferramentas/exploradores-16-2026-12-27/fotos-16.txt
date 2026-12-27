@@ -1,0 +1,70 @@
+# Fotos dos 16 perfis. Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt: 1 nome de arquivo do Commons por linha.
+# Comentário: perfil, posição | chave | crédito com autor e licença (lidos no Commons pela Conta 2) | página | o que olhar.
+
+# ===== LOTE A =====
+# luis-pardo, principal | Pardo_y_los_brit_nicos_rescatados-5bec2248 | Luis Pardo e os homens resgatados em Punta Arenas, 1916. Autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Pardo_y_los_brit%C3%A1nicos_rescatados.jpg | cerca de vinte homens; Pardo de quepe e casaco naval, no centro. Ver se ele aparece no cartão quadrado
+Pardo y los británicos rescatados.jpg
+# luis-pardo, segunda | Shackleton-Pardo-Yelcho-8a6d1ea4 | Shackleton, Pardo e o Yelcho, imagem da época, acervo da Memoria Chilena. Autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Shackleton-Pardo-Yelcho.JPG | cartão antigo de 1.020 px: a página limita a largura sozinha
+Shackleton-Pardo-Yelcho.JPG
+# jose-maria-sobral, principal | Jose_Maria_Sobral_1905-d4d6a560 | José María Sobral, Uppsala, 1905. Foto de Alfred Dahlgren, Biblioteca da Universidade de Uppsala. Domínio público. | https://commons.wikimedia.org/wiki/File:Jose_Maria_Sobral_1905.jpg | retrato de estúdio, braços cruzados: ver o corte do rosto no cartão
+Jose Maria Sobral 1905.jpg
+# jose-maria-sobral, segunda | F_rsta_svenska_Antarktisexpeditionen_1901-1904-__vervintrarn-5128938 | Os seis invernantes de Snow Hill, entre 1901 e 1904. Autor desconhecido, Tekniska museet, Estocolmo. Domínio público. | https://commons.wikimedia.org/wiki/File:F%C3%B6rsta_svenska_Antarktisexpeditionen_1901-1904-_%C3%96vervintrarna_p%C3%A5_Snow_Hill-_DIG131019.tif | original em TIFF: o Commons entrega JPEG
+Första svenska Antarktisexpeditionen 1901-1904- Övervintrarna på Snow Hill- DIG131019.tif
+# heinrich-barth, principal | H__Barth_-_Otto_Speckter_lith__-_btv1b105015633-408db55d | Heinrich Barth, litografia de Otto Speckter (1807–1871), 1853. Bibliothèque nationale de France. Domínio público. | https://commons.wikimedia.org/wiki/File:H._Barth_-_Otto_Speckter_lith._-_btv1b105015633.jpg | litografia com carimbo da biblioteca na margem: se aparecer, recortar em commons-recortes.txt; se a assinatura sair no corte, tirar do alt
+H. Barth - Otto Speckter lith. - btv1b105015633.jpg
+# heinrich-barth, segunda | Barth_1858_Timbuktu_from_terrace-d97dca92 | Tombuctu do terraço da casa do viajante, litografia de M. & N. Hanhart, desenho de J. M. Bernatz a partir de Barth, 1858. Domínio público. | https://commons.wikimedia.org/wiki/File:Barth_1858_Timbuktu_from_terrace.jpg | vista de Tombuctu; sem margem esperada
+Barth 1858 Timbuktu from terrace.jpg
+# dorugu, principal | Travels_and_discoveries_in_North_and_Central_Africa__From_th-aa451bab | Abbega e Dorugu, gravura de autor não identificado, em Travels and Discoveries, de Heinrich Barth, edição de 1859. Domínio público. | https://commons.wikimedia.org/wiki/File:Travels_and_discoveries_in_North_and_Central_Africa._From_the_journal_of_an_expedition_undertaken_under_the_auspices_of_H.B.M.%27s_government%2C_in_the_years_1849-1855_(1859)_(14594469038).jpg | página de livro digitalizada: ver margem de papel
+Travels and discoveries in North and Central Africa. From the journal of an expedition undertaken under the auspices of H.B.M.'s government, in the years 1849-1855 (1859) (14594469038).jpg
+# dorugu, segunda | Frederick_Buxton_Abbega_and_James_Henry_Dorugu-4650f3e0 | Abbega e Dorugu, gravura em Anecdotes of Aborigines, de Thomas Frederick Ball, 1868. Domínio público. | https://commons.wikimedia.org/wiki/File:Frederick_Buxton_Abbega_and_James_Henry_Dorugu.jpg | digitalização do Google: cortar a margem e a marca
+Frederick Buxton Abbega and James Henry Dorugu.jpg
+# marianne-north, principal | Marianne_North_in_Mrs_Cameron_s_house_in_Ceylon__by_Julia_Ma-fcf58e4c | Marianne North na casa de Julia Margaret Cameron, no Ceilão, janeiro de 1877. Foto de Julia Margaret Cameron. Domínio público. | https://commons.wikimedia.org/wiki/File:Marianne_North_in_Mrs_Cameron%27s_house_in_Ceylon%2C_by_Julia_Margaret_Cameron.jpg | varanda, com Marianne ao cavalete à esquerda e um menino à direita: ver o corte
+Marianne North in Mrs Cameron's house in Ceylon, by Julia Margaret Cameron.jpg
+# marianne-north, segunda | Marianne_North__1830-1890__-_View_of_the_Old_Gold_Works_at_M-73c6e22d | View of the Old Gold Works at Morro Velho, Brazil, óleo de Marianne North, c. 1873. Marianne North Gallery, Kew. Domínio público. | https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_View_of_the_Old_Gold_Works_at_Morro_Velho%2C_Brazil_-_MN79_-_Marianne_North_Gallery.jpg | óleo de Morro Velho; sem moldura esperada
+Marianne North (1830-1890) - View of the Old Gold Works at Morro Velho, Brazil - MN79 - Marianne North Gallery.jpg
+# luiz-cruls, principal | Crules__i_e__Cruls__-_btv1b53100783s-1a30a718 | Retrato de Luiz Cruls, Atelier Nadar, Paris. Bibliothèque nationale de France. Domínio público. | https://commons.wikimedia.org/wiki/File:Crules_(i.e._Cruls)_-_btv1b53100783s.jpg | retrato de Nadar: pode ter moldura de papel; recortar se preciso
+Crules (i.e. Cruls) - btv1b53100783s.jpg
+# luiz-cruls, segunda | Morize_-_Comiss_o_Cruls-ac855cbd | Membros da Comissão Cruls, foto de Henrique Morize, heliogravura Dujardin, no relatório de 1894. Domínio público. | https://commons.wikimedia.org/wiki/File:Morize_-_Comiss%C3%A3o_Cruls.jpg | grupo da comissão; ele é o de terno branco
+Morize - Comissão Cruls.jpg
+# edgard-roquette-pinto, principal | Albert_Einstein_no_Museu_Nacional__1925-12367f32 | Albert Einstein e Roquette-Pinto no Museu Nacional, Rio de Janeiro, maio de 1925, autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Albert_Einstein_no_Museu_Nacional%2C_1925.jpg | escadaria com Einstein; Roquette-Pinto é o de gravata-borboleta, à esquerda de Einstein: não pode sair no corte do cartão
+Albert Einstein no Museu Nacional, 1925.jpg
+# edgard-roquette-pinto, segunda | Fon_grafo_-_Cole__o_Roquette-Pinto_MN_01-51105c79 | Fonógrafo da coleção Roquette-Pinto, Museu Nacional/UFRJ. Foto de Dornicke, 2015. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Fon%C3%B3grafo_-_Cole%C3%A7%C3%A3o_Roquette-Pinto_MN_01.jpg | fonógrafo do Museu Nacional, 2015
+Fonógrafo - Coleção Roquette-Pinto MN 01.jpg
+# evliya-celebi, principal | Seyahatname_C1_Evliya__elebi-37c98ac1 | Folha de rosto do volume 1 do Seyahatname, edição de Ahmed Cevdet, İkdam, 1314 (1896). Exemplar da Atatürk Kitaplığı. Domínio público. | https://commons.wikimedia.org/wiki/File:Seyahatname_C1_Evliya_%C3%87elebi.jpg | folha de rosto em letras árabes; não há retrato
+Seyahatname C1 Evliya Çelebi.jpg
+# evliya-celebi, segunda | Qasr_Ibrim_02-7877c5f8 | Ruínas de Qasr Ibrim, no lago Nasser, 24 de outubro de 2019. Foto de Olaf Tausch. Licença CC BY 3.0. | https://commons.wikimedia.org/wiki/File:Qasr_Ibrim_02.jpg | ruínas de Qasr Ibrim, no lago Nasser
+Qasr Ibrim 02.jpg
+
+# ===== LOTE B =====
+# faxian, principal | Fa_Hsien_at_the_ruins_of_Asoka_s_palace-8bd33ad8 | Faxian nas ruínas do palácio de Ashoka. Desenho de Allan Stewart (1865–1951), em Hutchinson’s Story of the Nations, anos 1920. Domínio público. | https://commons.wikimedia.org/wiki/File:Fa_Hsien_at_the_ruins_of_Asoka%27s_palace.jpg | desenho britânico dos anos 1920, cena imaginada
+Fa Hsien at the ruins of Asoka's palace.jpg
+# faxian, segunda | Abhayagiri_Dagoba_in_Anuradhapura__Sri_Lanka-a767ca18 | Estupa de Abhayagiri, Anuradhapura, 11 de outubro de 2016. Foto de Nicolas Chadeville. Licença CC BY 4.0. | https://commons.wikimedia.org/wiki/File:Abhayagiri_Dagoba_in_Anuradhapura%2C_Sri_Lanka.jpg | estupa de Abhayagiri
+Abhayagiri Dagoba in Anuradhapura, Sri Lanka.jpg
+# ibn-fadlan, principal | Ibn_fadlan__Bnf_ms_arabe_6600-29426861 | Página do dicionário geográfico de Yaqut, com o verbete “Bulghar”. Cópia dos anos 1800, Bibliothèque nationale de France, ms. arabe 6600. Reprodução de Michel Bakni. Domínio público. | https://commons.wikimedia.org/wiki/File:Ibn_fadlan%2C_Bnf_ms_arabe_6600.jpg | página de manuscrito com 25 linhas
+Ibn fadlan, Bnf ms arabe 6600.jpg
+# ibn-fadlan, segunda | Bolghar_Cathedral_Mosque_2024-07-12_1056-7afe1c59 | Ruínas da mesquita principal de Bolgar, 12 de julho de 2024. Foto de Mike1979 Russia. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Bolghar_Cathedral_Mosque_2024-07-12_1056.jpg | ruínas de Bolgar com minarete e igreja
+Bolghar Cathedral Mosque 2024-07-12 1056.jpg
+# ibn-jubayr, principal | Martorana_Palermo_msu2017-0166-486d6044 | Rogério II coroado por Cristo, mosaico da Martorana, Palermo, 9 de setembro de 2017. Foto de Matthias Süßen. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Martorana_Palermo_msu2017-0166.jpg | mosaico de fundo dourado: Rogério II à esquerda, Cristo à direita
+Martorana Palermo msu2017-0166.jpg
+# ibn-jubayr, segunda | Messina_Strait-1d4d2e | Estreito de Messina visto de Messina, 16 de julho de 2012. Foto de Jeroen P. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Messina_Strait.jpg | panorâmica de Messina: ver o corte
+Messina Strait.jpg
+# enrique-of-malacca, principal | 2016_Malakka__A_Famosa__02_-8efb01aa | A Famosa, Porta de Santiago, Malaca, Malásia, 13 de fevereiro de 2016. Foto de Marcin Konsek. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:2016_Malakka%2C_A_Famosa_(02).jpg | A Famosa, em Malaca
+2016 Malakka, A Famosa (02).jpg
+# enrique-of-malacca, segunda | Plaza_Sugbu_and_the_Magellan_s_Cross_Pavilion_in_Cebu_City-2229afdb | Praça Sugbu e pavilhão da Cruz de Magalhães, Cebu, Filipinas, 9 de junho de 2017. Foto de Alvin Casitas. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Plaza_Sugbu_and_the_Magellan%27s_Cross_Pavilion_in_Cebu_City.jpg | praça Sugbu ao anoitecer, com o pavilhão iluminado
+Plaza Sugbu and the Magellan's Cross Pavilion in Cebu City.jpg
+# isabel-barreto, principal | Tahuata_CoteHapatoni_20061113-1151c2d5 | Costa oeste de Tahuata vista da baía de Hapatoni, ilhas Marquesas, 13 de novembro de 2006. Foto de Sémhur. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Tahuata_CoteHapatoni_20061113.jpg | panorâmica de Tahuata: ver o corte
+Tahuata CoteHapatoni 20061113.jpg
+# isabel-barreto, segunda | ESC_large_ISS006_ISS006-E-40027-cfcad9d5 | Nendö, ilhas Santa Cruz, Ilhas Salomão, 20 de março de 2003. Foto da NASA, ISS006-E-40027. Domínio público. | https://commons.wikimedia.org/wiki/File:ESC_large_ISS006_ISS006-E-40027.JPG | Nendö vista do espaço
+ESC large ISS006 ISS006-E-40027.JPG
+# nobu-shirase, principal | Shirase_Antaractic_Expedition_Memorial_Museum_20180401-3-686dec89 | Interior do museu da expedição de Shirase, em Nikaho, 1º de abril de 2018. Foto de Totti. CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Shirase_Antaractic_Expedition_Memorial_Museum_20180401-3.jpg | sala de museu com manequim: é a mais fraca do lote; trocar se a busca 2 achar retrato livre
+Shirase Antaractic Expedition Memorial Museum 20180401-3.jpg
+# nobu-shirase, segunda | Le_Temple_Shint__Semon-jinja_-_Le_tombeau_de_capitaine_Shira-d82ce2f3 | Túmulo de Shirase no santuário Semon, 15 de junho de 2014. Foto de Yanajin33. CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Le_Temple_Shint%C3%B4_Semon-jinja_-_Le_tombeau_de_capitaine_Shirase.jpg | túmulo em Nishio
+Le Temple Shintô Semon-jinja - Le tombeau de capitaine Shirase.jpg
+# naomi-uemura, principal | Dog_sled_1974_of_Naomi_Uemura-4596966 | Trenó de Uemura em exposição, julho de 2008. Foto de hashi photo. CC BY 3.0. | https://commons.wikimedia.org/wiki/File:Dog_sled_1974_of_Naomi_Uemura.jpg | trenó exposto num museu: trocar se a busca 2 achar coisa melhor
+Dog sled 1974 of Naomi Uemura.jpg
+# naomi-uemura, segunda | 1978_with_Naomi_Uemura_a_Japanese_explorer_who_went_solo_to_-4fb7255b | Trenó Aurora, Alert, Canadá, 1978. Foto de RobertTheRed. CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:1978_with_Naomi_Uemura_a_Japanese_explorer_who_went_solo_to_the_pole_(7).jpg | trenó Aurora em Alert, com o nome dele escrito
+1978 with Naomi Uemura a Japanese explorer who went solo to the pole (7).jpg
+# therese-of-bavaria, principal | Rio_Doce__Itapina-ES___4613101780_-69c612ad | Rio Doce em Itapina, Espírito Santo, 16 de maio de 2010. Foto de Daniel Filgueiras. CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Rio_Doce%2C_Itapina-ES._(4613101780).jpg | rio Doce ao anoitecer: trocar se a busca 2 achar retrato dela com licença livre
+Rio Doce, Itapina-ES. (4613101780).jpg
+# therese-of-bavaria, segunda | 321_of__Meine_Reise_in_den_brasilianischen_Tropen_____Mit_zw-c0e0470e | Mapa do sudeste da província do Espírito Santo, em Meine Reise in den brasilianischen Tropen, 1897. Sem autor assinado, impresso por Dietrich Reimer, Berlim. Domínio público. Exemplar da British Library. | https://commons.wikimedia.org/wiki/File:321_of_%27Meine_Reise_in_den_brasilianischen_Tropen_..._Mit_zwei_Karten%2C_4_Tafeln%2C_etc%27_(11242011156).jpg | mapa do livro de 1897; a British Library marca sem restrição conhecida, não domínio público
+321 of 'Meine Reise in den brasilianischen Tropen ... Mit zwei Karten, 4 Tafeln, etc' (11242011156).jpg

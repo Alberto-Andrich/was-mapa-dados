@@ -1,0 +1,2768 @@
+{
+ "nasc": [
+  {
+   "slug": "luis-pardo",
+   "precisao": "cidade",
+   "pais": "cl",
+   "lon": -70.65,
+   "lat": -33.45,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Santiago, Chile",
+    "en": "Santiago, Chile",
+    "es": "Santiago, Chile",
+    "fr": "Santiago, Chili"
+   },
+   "frase": {
+    "pt": "Nasceu em Santiago, Chile.",
+    "en": "Born in Santiago, Chile.",
+    "es": "Nació en Santiago, Chile.",
+    "fr": "Né à Santiago, au Chili."
+   },
+   "fonte": [
+    {
+     "titulo": "Revista de Marina (Carlos Tromben, 2016), trecho da busca",
+     "url": "https://revistamarina.cl/revistas/2016/4/ctrombenc.pdf",
+     "diz": "Nació en Santiago el 20 de septiembre de 1882"
+    },
+    {
+     "titulo": "Revista de Marina (Guillermo Barros, 1998), trecho da busca",
+     "url": "https://revistamarina.cl/revistas/1998/6/gbarrosg.pdf",
+     "diz": "Santiago; dá 20 de novembro, isolado"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "jose-maria-sobral",
+   "precisao": "cidade",
+   "pais": "ar",
+   "lon": -58.52,
+   "lat": -33.01,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Gualeguaychú, Entre Ríos, Argentina",
+    "en": "Gualeguaychú, Entre Ríos, Argentina",
+    "es": "Gualeguaychú, Entre Ríos, Argentina",
+    "fr": "Gualeguaychú, Entre Ríos, Argentine"
+   },
+   "frase": {
+    "pt": "Nasceu em Gualeguaychú, Argentina.",
+    "en": "Born in Gualeguaychú, Argentina.",
+    "es": "Nació en Gualeguaychú, Argentina.",
+    "fr": "Né à Gualeguaychú, en Argentine."
+   },
+   "fonte": [
+    {
+     "titulo": "Sergio Marenssi, Revista de la Asociación Geológica Argentina, 2007",
+     "url": "https://revista.geologica.org.ar/raga/article/download/1072/1020/3633",
+     "diz": "nació el 14 de abril de 1880 en Gualeguaychú"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "heinrich-barth",
+   "precisao": "cidade",
+   "pais": "de",
+   "lon": 9.99,
+   "lat": 53.55,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Hamburgo, Alemanha",
+    "en": "Hamburg, Germany",
+    "es": "Hamburgo, Alemania",
+    "fr": "Hambourg, Allemagne"
+   },
+   "frase": {
+    "pt": "Nasceu em Hamburgo, Alemanha.",
+    "en": "Born in Hamburg, Germany.",
+    "es": "Nació en Hamburgo, Alemania.",
+    "fr": "Né à Hambourg, en Allemagne."
+   },
+   "fonte": [
+    {
+     "titulo": "Neue Deutsche Biographie",
+     "url": "https://www.deutsche-biographie.de/ppn119076950.html",
+     "diz": "* 16.2.1821 Hamburg"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "dorugu",
+   "precisao": "cidade",
+   "pais": "ne",
+   "lon": 8.47,
+   "lat": 13.5,
+   "ponto": "aproximado",
+   "lugar": {
+    "pt": "Dambanas, perto de Kantché, Níger",
+    "en": "Dambanas, near Kantché, Niger",
+    "es": "Dambanas, cerca de Kantché, Níger",
+    "fr": "Dambanas, près de Kantché, Niger"
+   },
+   "frase": {
+    "pt": "Nasceu em Dambanas, uma aldeia hauçá perto de Kantché, no atual Níger.",
+    "en": "Born in Dambanas, a Hausa village near Kantché, in present-day Niger.",
+    "es": "Nació en Dambanas, una aldea hausa cerca de Kantché, en el actual Níger.",
+    "fr": "Né à Dambanas, un village haoussa près de Kantché, dans l’actuel Niger."
+   },
+   "nota": {
+    "pt": "Não se acha a aldeia nos mapas de hoje. O ponto é aproximado.",
+    "en": "The village is not on today’s maps. The point is approximate.",
+    "es": "La aldea no aparece en los mapas de hoy. El punto es aproximado.",
+    "fr": "Le village ne figure pas sur les cartes actuelles. Le point est approximatif."
+   },
+   "fonte": [
+    {
+     "titulo": "Relato de Dorugu em Magana Hausa (edição de 1906), lido pela Conta 2",
+     "url": "",
+     "diz": "Dambanas, a um dia de caminhada de Kantché"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "marianne-north",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": 0.57,
+   "lat": 50.86,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Hastings, Inglaterra",
+    "en": "Hastings, England",
+    "es": "Hastings, Inglaterra",
+    "fr": "Hastings, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Hastings, Inglaterra.",
+    "en": "Born in Hastings, England.",
+    "es": "Nació en Hastings, Inglaterra.",
+    "fr": "Née à Hastings, en Angleterre."
+   },
+   "fonte": [
+    {
+     "titulo": "Art UK",
+     "url": "https://www.artuk.org/discover/stories/marianne-north-a-trailblazing-artist",
+     "diz": "born on 24th October 1830 in Hastings"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "luiz-cruls",
+   "precisao": "cidade",
+   "pais": "be",
+   "lon": 5.05,
+   "lat": 50.99,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Diest, Bélgica",
+    "en": "Diest, Belgium",
+    "es": "Diest, Bélgica",
+    "fr": "Diest, Belgique"
+   },
+   "frase": {
+    "pt": "Nasceu em Diest, Bélgica.",
+    "en": "Born in Diest, Belgium.",
+    "es": "Nació en Diest, Bélgica.",
+    "fr": "Né à Diest, en Belgique."
+   },
+   "fonte": [
+    {
+     "titulo": "Museu de Astronomia (MAST), catálogo de 2010, lido pela Conta 2",
+     "url": "https://www.gov.br/mast/pt-br/imagens/publicacoes/2010/catalogo_exposicao_luiz_cruls.pdf",
+     "diz": "Diest, 21 de janeiro de 1848"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "edgard-roquette-pinto",
+   "precisao": "cidade",
+   "pais": "br",
+   "lon": -43.2,
+   "lat": -22.91,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Rio de Janeiro, Brasil",
+    "en": "Rio de Janeiro, Brazil",
+    "es": "Río de Janeiro, Brasil",
+    "fr": "Rio de Janeiro, Brésil"
+   },
+   "frase": {
+    "pt": "Nasceu no Rio de Janeiro, Brasil.",
+    "en": "Born in Rio de Janeiro, Brazil.",
+    "es": "Nació en Río de Janeiro, Brasil.",
+    "fr": "Né à Rio de Janeiro, au Brésil."
+   },
+   "fonte": [
+    {
+     "titulo": "Luís de Castro Faria (FGV, 1985), trecho da busca",
+     "url": "https://periodicos.fgv.br/fe/article/download/87598/82411/192232",
+     "diz": "nascido a 25 de setembro de 1884, na cidade do Rio de Janeiro"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "evliya-celebi",
+   "precisao": "cidade",
+   "pais": "tr",
+   "lon": 28.96,
+   "lat": 41.01,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Istambul, Turquia",
+    "en": "Istanbul, Türkiye",
+    "es": "Estambul, Turquía",
+    "fr": "Istanbul, Turquie"
+   },
+   "frase": {
+    "pt": "Nasceu em Istambul, segundo o próprio livro.",
+    "en": "Born in Istanbul, according to his own book.",
+    "es": "Nació en Estambul, según su propio libro.",
+    "fr": "Né à Istanbul, selon son propre livre."
+   },
+   "fonte": [
+    {
+     "titulo": "TDV İslâm Ansiklopedisi",
+     "url": "https://islamansiklopedisi.org.tr/evliya-celebi",
+     "diz": "10 Muharrem 1020’de (25 Mart 1611) İstanbul’da"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "faxian",
+   "precisao": "regiao",
+   "pais": "cn",
+   "lon": 112.0,
+   "lat": 36.5,
+   "ponto": "regiao",
+   "lugar": {
+    "pt": "Wuyang, Shanxi, China",
+    "en": "Wuyang, Shanxi, China",
+    "es": "Wuyang, Shanxi, China",
+    "fr": "Wuyang, Shanxi, Chine"
+   },
+   "frase": {
+    "pt": "Nasceu em Wuyang, no atual Shanxi, China.",
+    "en": "Born in Wuyang, in present-day Shanxi, China.",
+    "es": "Nació en Wuyang, en el actual Shanxi, China.",
+    "fr": "Né à Wuyang, dans l’actuel Shanxi, en Chine."
+   },
+   "nota": {
+    "pt": "Só se conhece a região: o ponto fica no centro da província.",
+    "en": "Only the region is known: the point is in the centre of the province.",
+    "es": "Solo se conoce la región: el punto está en el centro de la provincia.",
+    "fr": "On ne connaît que la région : le point est au centre de la province."
+   },
+   "fonte": [
+    {
+     "titulo": "Encyclopedia of Religion (Jan Yün-hua)",
+     "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/faxian",
+     "diz": "born in Wuyang in Pingyang Prefecture (in Shanxi province)"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "ibn-fadlan",
+   "precisao": "desconhecido",
+   "lon": null,
+   "lat": null,
+   "lugar": {
+    "pt": "Lugar de nascimento desconhecido",
+    "en": "Birthplace unknown",
+    "es": "Lugar de nacimiento desconocido",
+    "fr": "Lieu de naissance inconnu"
+   },
+   "frase": {
+    "pt": "Lugar de nascimento desconhecido.",
+    "en": "Birthplace unknown.",
+    "es": "Lugar de nacimiento desconocido.",
+    "fr": "Lieu de naissance inconnu."
+   },
+   "nota": {
+    "pt": "Só se sabe que partiu de Bagdá em 921.",
+    "en": "All that is known is that he left Baghdad in 921.",
+    "es": "Solo se sabe que partió de Bagdad en 921.",
+    "fr": "On sait seulement qu’il partit de Bagdad en 921."
+   },
+   "fonte": [
+    {
+     "titulo": "Encyclopedia.com (Science and Its Times)",
+     "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ahmad-ibn-fadlan",
+     "diz": "circunstâncias da vida antes de 921 quase inteiramente desconhecidas"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "ibn-jubayr",
+   "precisao": "disputado",
+   "pais": "es",
+   "lon": -0.38,
+   "lat": 39.47,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Valência, Espanha",
+    "en": "Valencia, Spain",
+    "es": "Valencia, España",
+    "fr": "Valence, Espagne"
+   },
+   "frase": {
+    "pt": "Nasceu em Valência ou em Xàtiva, na atual Espanha.",
+    "en": "Born in Valencia or in Xàtiva, in present-day Spain.",
+    "es": "Nació en Valencia o en Játiva, en la actual España.",
+    "fr": "Né à Valence ou à Xàtiva, dans l’actuelle Espagne."
+   },
+   "nota": {
+    "pt": "As fontes divergem. Xàtiva fica a uns 55 km ao sul do ponto.",
+    "en": "Sources disagree. Xàtiva is some 55 km south of the point.",
+    "es": "Las fuentes difieren. Játiva está a unos 55 km al sur del punto.",
+    "fr": "Les sources divergent. Xàtiva est à environ 55 km au sud du point."
+   },
+   "fonte": [
+    {
+     "titulo": "Eurasia Review",
+     "url": "https://www.eurasiareview.com/14112021-ibn-jubayr-an-andalusian-traveller-for-penance-analysis/",
+     "diz": "Valência, 1145"
+    },
+    {
+     "titulo": "Perfil novo da WAS, com a TDV İslâm Ansiklopedisi",
+     "url": "",
+     "diz": "as fontes divergem entre Valência e Xàtiva"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "enrique-of-malacca",
+   "precisao": "desconhecido",
+   "lon": null,
+   "lat": null,
+   "lugar": {
+    "pt": "Malaca, Sumatra ou Molucas",
+    "en": "Malacca, Sumatra or the Moluccas",
+    "es": "Malaca, Sumatra o las Molucas",
+    "fr": "Malacca, Sumatra ou les Moluques"
+   },
+   "frase": {
+    "pt": "Origem em disputa: Malaca, Sumatra ou Molucas.",
+    "en": "Origin disputed: Malacca, Sumatra or the Moluccas.",
+    "es": "Origen en disputa: Malaca, Sumatra o las Molucas.",
+    "fr": "Origine disputée : Malacca, Sumatra ou les Moluques."
+   },
+   "nota": {
+    "pt": "O testamento de Magalhães diz Malaca; Pigafetta, Sumatra; Transilvano, Molucas. Por isso não há ponto.",
+    "en": "Magellan’s will says Malacca; Pigafetta, Sumatra; Transylvanus, the Moluccas. That is why there is no point.",
+    "es": "El testamento de Magallanes dice Malaca; Pigafetta, Sumatra; Transilvano, las Molucas. Por eso no hay punto.",
+    "fr": "Le testament de Magellan dit Malacca ; Pigafetta, Sumatra ; Transylvanus, les Moluques. C’est pourquoi il n’y a pas de point."
+   },
+   "fonte": [
+    {
+     "titulo": "Inquirer (Ambeth Ocampo)",
+     "url": "https://opinion.inquirer.net/134991/enrique-magellans-elusive-slave",
+     "diz": "Magalhães: Malaca; Pigafetta: Sumatra"
+    },
+    {
+     "titulo": "Carta de Transilvano, 1522, lida pela Conta 2",
+     "url": "",
+     "diz": "Molucas, comprado em Malaca"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "isabel-barreto",
+   "precisao": "disputado",
+   "pais": "pe",
+   "lon": -77.03,
+   "lat": -12.05,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Lima, Peru",
+    "en": "Lima, Peru",
+    "es": "Lima, Perú",
+    "fr": "Lima, Pérou"
+   },
+   "frase": {
+    "pt": "Nasceu em Lima, no Peru, ou em Pontevedra, na Espanha.",
+    "en": "Born in Lima, Peru, or in Pontevedra, Spain.",
+    "es": "Nació en Lima, Perú, o en Pontevedra, España.",
+    "fr": "Née à Lima, au Pérou, ou à Pontevedra, en Espagne."
+   },
+   "nota": {
+    "pt": "A Real Academia de la Historia diz Lima, e é o que o mapa mostra. Outra tradição diz Pontevedra, na Galícia.",
+    "en": "The Real Academia de la Historia says Lima, which is what the map shows. Another tradition says Pontevedra, in Galicia.",
+    "es": "La Real Academia de la Historia dice Lima, y es lo que muestra el mapa. Otra tradición dice Pontevedra, en Galicia.",
+    "fr": "La Real Academia de la Historia dit Lima, et c’est ce que montre la carte. Une autre tradition dit Pontevedra, en Galice."
+   },
+   "fonte": [
+    {
+     "titulo": "Real Academia de la Historia, lida pela Conta 2",
+     "url": "",
+     "diz": "Lima, c. 1567"
+    },
+    {
+     "titulo": "Hispanopedia",
+     "url": "https://es.hispanopedia.com/wiki/Isabel_Barreto",
+     "diz": "Pontevedra, 1567"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "nobu-shirase",
+   "precisao": "cidade",
+   "pais": "jp",
+   "lon": 139.91,
+   "lat": 39.26,
+   "ponto": "aproximado",
+   "lugar": {
+    "pt": "Konoura, hoje Nikaho, Akita, Japão",
+    "en": "Konoura, now Nikaho, Akita, Japan",
+    "es": "Konoura, hoy Nikaho, Akita, Japón",
+    "fr": "Konoura, aujourd’hui Nikaho, Akita, Japon"
+   },
+   "frase": {
+    "pt": "Nasceu em Konoura, hoje parte de Nikaho, no Japão.",
+    "en": "Born in Konoura, now part of Nikaho, Japan.",
+    "es": "Nació en Konoura, hoy parte de Nikaho, Japón.",
+    "fr": "Né à Konoura, aujourd’hui dans Nikaho, au Japon."
+   },
+   "fonte": [
+    {
+     "titulo": "Biblioteca Nacional da Dieta, Japão",
+     "url": "https://www.ndl.go.jp/portrait/e/datas/281.html",
+     "diz": "July 20, 1861; Akita"
+    },
+    {
+     "titulo": "Wikipédia (en)",
+     "url": "https://en.wikipedia.org/wiki/Nobu_Shirase",
+     "diz": "Konoura; 13 June 1861, a mesma data no calendário antigo"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "naomi-uemura",
+   "precisao": "cidade",
+   "pais": "jp",
+   "lon": 134.79,
+   "lat": 35.49,
+   "ponto": "aproximado",
+   "lugar": {
+    "pt": "Kokufu, hoje Toyooka, Hyōgo, Japão",
+    "en": "Kokufu, now Toyooka, Hyōgo, Japan",
+    "es": "Kokufu, hoy Toyooka, Hyōgo, Japón",
+    "fr": "Kokufu, aujourd’hui Toyooka, Hyōgo, Japon"
+   },
+   "frase": {
+    "pt": "Nasceu em Kokufu, hoje parte de Toyooka, no Japão.",
+    "en": "Born in Kokufu, now part of Toyooka, Japan.",
+    "es": "Nació en Kokufu, hoy parte de Toyooka, Japón.",
+    "fr": "Né à Kokufu, aujourd’hui dans Toyooka, au Japon."
+   },
+   "fonte": [
+    {
+     "titulo": "nippon.com",
+     "url": "https://www.nippon.com/es/japan-topics/b07215/",
+     "diz": "12 de febrero de 1941 en la aldea de Kokufu, hoy Toyooka"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "therese-of-bavaria",
+   "precisao": "cidade",
+   "pais": "de",
+   "lon": 11.58,
+   "lat": 48.14,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Munique, Alemanha",
+    "en": "Munich, Germany",
+    "es": "Múnich, Alemania",
+    "fr": "Munich, Allemagne"
+   },
+   "frase": {
+    "pt": "Nasceu em Munique, Alemanha.",
+    "en": "Born in Munich, Germany.",
+    "es": "Nació en Múnich, Alemania.",
+    "fr": "Née à Munich, en Allemagne."
+   },
+   "fonte": [
+    {
+     "titulo": "Coleções de História Natural da Baviera (SNSB)",
+     "url": "https://bsm.snsb.de/therese-prinzessin-von-bayern/",
+     "diz": "November 12th 1850 in Munich"
+    },
+    {
+     "titulo": "Deutsche Biographie",
+     "url": "https://www.deutsche-biographie.de/gnd117767697.html",
+     "diz": "Geburtsort München"
+    }
+   ],
+   "consulta": "2026-12-27",
+   "confirmacao": "forte"
+  }
+ ],
+ "fichas": {
+  "luis-pardo": {
+   "nasc_ano": 1882,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1935,
+    "aprox": false,
+    "lugar": {
+     "pt": "Santiago",
+     "en": "Santiago",
+     "es": "Santiago",
+     "fr": "Santiago"
+    },
+    "pais": {
+     "pt": "Chile",
+     "en": "Chile",
+     "es": "Chile",
+     "fr": "Chili"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Comandou o Yelcho no resgate dos 22 homens de Shackleton, em 1916",
+    "en": "Commanded the Yelcho in the rescue of Shackleton’s 22 men, in 1916",
+    "es": "Comandó la Yelcho en el rescate de los 22 hombres de Shackleton, en 1916",
+    "fr": "Commanda le Yelcho lors du sauvetage des 22 hommes de Shackleton, en 1916"
+   }
+  },
+  "jose-maria-sobral": {
+   "nasc_ano": 1880,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1961,
+    "aprox": false,
+    "lugar": {
+     "pt": "Buenos Aires",
+     "en": "Buenos Aires",
+     "es": "Buenos Aires",
+     "fr": "Buenos Aires"
+    },
+    "pais": {
+     "pt": "Argentina",
+     "en": "Argentina",
+     "es": "Argentina",
+     "fr": "Argentine"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Primeiro argentino a invernar na Antártida, de 1902 a 1903",
+    "en": "First Argentine to winter in Antarctica, from 1902 to 1903",
+    "es": "Primer argentino en invernar en la Antártida, de 1902 a 1903",
+    "fr": "Premier Argentin à hiverner en Antarctique, de 1902 à 1903"
+   }
+  },
+  "heinrich-barth": {
+   "nasc_ano": 1821,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1865,
+    "aprox": false,
+    "lugar": {
+     "pt": "Berlim",
+     "en": "Berlin",
+     "es": "Berlín",
+     "fr": "Berlin"
+    },
+    "pais": {
+     "pt": "Alemanha",
+     "en": "Germany",
+     "es": "Alemania",
+     "fr": "Allemagne"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Percorreu o Saara e o Sudão central, de Trípoli a Tombuctu, de 1850 a 1855",
+    "en": "Crossed the Sahara and the central Sudan, from Tripoli to Timbuktu, 1850 to 1855",
+    "es": "Recorrió el Sahara y el Sudán central, de Trípoli a Tombuctú, de 1850 a 1855",
+    "fr": "Parcourut le Sahara et le Soudan central, de Tripoli à Tombouctou, de 1850 à 1855"
+   }
+  },
+  "dorugu": {
+   "nasc_ano": 1840,
+   "nasc_aprox": true,
+   "morte": {
+    "ano": 1912,
+    "aprox": true,
+    "lugar": {
+     "pt": "Kano",
+     "en": "Kano",
+     "es": "Kano",
+     "fr": "Kano"
+    },
+    "pais": {
+     "pt": "Nigéria",
+     "en": "Nigeria",
+     "es": "Nigeria",
+     "fr": "Nigéria"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Ditou em hauçá, em 1856, o relato da própria vida e das suas viagens",
+    "en": "Dictated in Hausa, in 1856, the account of his own life and travels",
+    "es": "Dictó en hausa, en 1856, el relato de su propia vida y de sus viajes",
+    "fr": "Dicta en haoussa, en 1856, le récit de sa vie et de ses voyages"
+   }
+  },
+  "marianne-north": {
+   "nasc_ano": 1830,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1890,
+    "aprox": false,
+    "lugar": {
+     "pt": "Alderley, Gloucestershire",
+     "en": "Alderley, Gloucestershire",
+     "es": "Alderley, Gloucestershire",
+     "fr": "Alderley, Gloucestershire"
+    },
+    "pais": {
+     "pt": "Reino Unido",
+     "en": "United Kingdom",
+     "es": "Reino Unido",
+     "fr": "Royaume-Uni"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Pintou plantas pelo mundo e deu a Kew uma galeria com mais de 800 quadros",
+    "en": "Painted plants around the world and gave Kew a gallery with over 800 pictures",
+    "es": "Pintó plantas por el mundo y dio a Kew una galería con más de 800 cuadros",
+    "fr": "Peignit des plantes dans le monde entier et offrit à Kew une galerie de plus de 800 tableaux"
+   }
+  },
+  "luiz-cruls": {
+   "nasc_ano": 1848,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1908,
+    "aprox": false,
+    "lugar": {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    "pais": {
+     "pt": "França",
+     "en": "France",
+     "es": "Francia",
+     "fr": "France"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Chefiou a comissão que demarcou a área do futuro Distrito Federal, de 1892 a 1893",
+    "en": "Led the commission that marked out the area of the future Federal District, 1892 to 1893",
+    "es": "Dirigió la comisión que demarcó el área del futuro Distrito Federal, de 1892 a 1893",
+    "fr": "Dirigea la commission qui délimita la zone du futur District fédéral, de 1892 à 1893"
+   }
+  },
+  "edgard-roquette-pinto": {
+   "nasc_ano": 1884,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1954,
+    "aprox": false,
+    "lugar": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "pais": {
+     "pt": "Brasil",
+     "en": "Brazil",
+     "es": "Brasil",
+     "fr": "Brésil"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Gravou cantos na Serra do Norte em 1912, escreveu Rondônia e ajudou a criar o rádio no Brasil",
+    "en": "Recorded songs in the Serra do Norte in 1912, wrote Rondônia and helped start radio in Brazil",
+    "es": "Grabó cantos en la Serra do Norte en 1912, escribió Rondônia y ayudó a crear la radio en Brasil",
+    "fr": "Enregistra des chants dans la Serra do Norte en 1912, écrivit Rondônia et aida à créer la radio au Brésil"
+   }
+  },
+  "evliya-celebi": {
+   "nasc_ano": 1611,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "depois de 1683",
+     "en": "after 1683",
+     "es": "después de 1683",
+     "fr": "après 1683"
+    },
+    "aprox": false,
+    "lugar": {
+     "pt": "Provavelmente no Cairo",
+     "en": "Probably in Cairo",
+     "es": "Probablemente en El Cairo",
+     "fr": "Probablement au Caire"
+    },
+    "pais": {
+     "pt": "Egito",
+     "en": "Egypt",
+     "es": "Egipto",
+     "fr": "Égypte"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Viajou por mais de 40 anos e escreveu os dez volumes do Seyahatname",
+    "en": "Travelled for over 40 years and wrote the ten volumes of the Seyahatname",
+    "es": "Viajó durante más de 40 años y escribió los diez volúmenes del Seyahatname",
+    "fr": "Voyagea plus de 40 ans et écrivit les dix volumes du Seyahatname"
+   }
+  },
+  "faxian": {
+   "nasc_ano": {
+    "pt": "em disputa: c. 337 ou anos 370",
+    "en": "disputed: c. 337 or the 370s",
+    "es": "en disputa: c. 337 o años 370",
+    "fr": "débattue : v. 337 ou années 370"
+   },
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 422,
+    "aprox": true,
+    "lugar": {
+     "pt": "Jingzhou, Hubei",
+     "en": "Jingzhou, Hubei",
+     "es": "Jingzhou, Hubei",
+     "fr": "Jingzhou, Hubei"
+    },
+    "pais": {
+     "pt": "China",
+     "en": "China",
+     "es": "China",
+     "fr": "Chine"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Foi a pé da China à Índia e voltou por mar com os livros de regras, de 399 a 412",
+    "en": "Walked from China to India and came back by sea with the books of rules, 399 to 412",
+    "es": "Fue a pie de China a la India y volvió por mar con los libros de reglas, de 399 a 412",
+    "fr": "Alla à pied de Chine en Inde et revint par mer avec les livres de règles, de 399 à 412"
+   }
+  },
+  "ibn-fadlan": {
+   "nasc_ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "desconhecida",
+     "en": "unknown",
+     "es": "desconocida",
+     "fr": "inconnue"
+    },
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Relatou a embaixada de Bagdá ao Volga, em 921 e 922, e um funeral dos rus",
+    "en": "Told of the embassy from Baghdad to the Volga, in 921 and 922, and of a Rus funeral",
+    "es": "Relató la embajada de Bagdad al Volga, en 921 y 922, y un funeral de los rus",
+    "fr": "Raconta l’ambassade de Bagdad à la Volga, en 921 et 922, et des funérailles des Rus"
+   }
+  },
+  "ibn-jubayr": {
+   "nasc_ano": 1145,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1217,
+    "aprox": false,
+    "lugar": {
+     "pt": "Alexandria",
+     "en": "Alexandria",
+     "es": "Alejandría",
+     "fr": "Alexandrie"
+    },
+    "pais": {
+     "pt": "Egito",
+     "en": "Egypt",
+     "es": "Egipto",
+     "fr": "Égypte"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Foi de Granada a Meca, de 1183 a 1185, e anotou a viagem dia a dia",
+    "en": "Went from Granada to Mecca, 1183 to 1185, and wrote down the journey day by day",
+    "es": "Fue de Granada a La Meca, de 1183 a 1185, y anotó el viaje día a día",
+    "fr": "Alla de Grenade à La Mecque, de 1183 à 1185, et nota le voyage jour après jour"
+   }
+  },
+  "enrique-of-malacca": {
+   "nasc_ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "desconhecida",
+     "en": "unknown",
+     "es": "desconocida",
+     "fr": "inconnue"
+    },
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Escravizado por Magalhães, foi o intérprete da frota nas Filipinas, em 1521",
+    "en": "Enslaved by Magellan, he was the fleet’s interpreter in the Philippines, in 1521",
+    "es": "Esclavizado por Magallanes, fue el intérprete de la flota en Filipinas, en 1521",
+    "fr": "Asservi par Magellan, il fut l’interprète de la flotte aux Philippines, en 1521"
+   }
+  },
+  "isabel-barreto": {
+   "nasc_ano": 1567,
+   "nasc_aprox": true,
+   "morte": {
+    "ano": 1612,
+    "aprox": false,
+    "lugar": {
+     "pt": "Castrovirreyna",
+     "en": "Castrovirreyna",
+     "es": "Castrovirreyna",
+     "fr": "Castrovirreyna"
+    },
+    "pais": {
+     "pt": "Peru",
+     "en": "Peru",
+     "es": "Perú",
+     "fr": "Pérou"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Governou a expedição de Mendaña, de Santa Cruz a Manila, em 1595 e 1596",
+    "en": "Governed Mendaña’s expedition from Santa Cruz to Manila, in 1595 and 1596",
+    "es": "Gobernó la expedición de Mendaña, de Santa Cruz a Manila, en 1595 y 1596",
+    "fr": "Gouverna l’expédition de Mendaña, de Santa Cruz à Manille, en 1595 et 1596"
+   }
+  },
+  "nobu-shirase": {
+   "nasc_ano": 1861,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1946,
+    "aprox": false,
+    "lugar": {
+     "pt": "Koromo, hoje Toyota",
+     "en": "Koromo, now Toyota",
+     "es": "Koromo, hoy Toyota",
+     "fr": "Koromo, aujourd’hui Toyota"
+    },
+    "pais": {
+     "pt": "Japão",
+     "en": "Japan",
+     "es": "Japón",
+     "fr": "Japon"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Chefiou a primeira expedição japonesa à Antártida, de 1910 a 1912",
+    "en": "Led the first Japanese expedition to Antarctica, from 1910 to 1912",
+    "es": "Dirigió la primera expedición japonesa a la Antártida, de 1910 a 1912",
+    "fr": "Dirigea la première expédition japonaise en Antarctique, de 1910 à 1912"
+   }
+  },
+  "naomi-uemura": {
+   "nasc_ano": 1941,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1984,
+    "aprox": false,
+    "lugar": {
+     "pt": "Desaparecido no Denali, Alasca",
+     "en": "Disappeared on Denali, Alaska",
+     "es": "Desaparecido en el Denali, Alaska",
+     "fr": "Disparu sur le Denali, Alaska"
+    },
+    "pais": {
+     "pt": "Estados Unidos",
+     "en": "United States",
+     "es": "Estados Unidos",
+     "fr": "États-Unis"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Foi sozinho, com cães, ao Polo Norte, em 1978, e subiu o Denali no inverno",
+    "en": "Went alone, with dogs, to the North Pole in 1978 and climbed Denali in winter",
+    "es": "Fue solo, con perros, al Polo Norte en 1978 y subió el Denali en invierno",
+    "fr": "Alla seul, avec des chiens, au pôle Nord en 1978 et gravit le Denali en hiver"
+   }
+  },
+  "therese-of-bavaria": {
+   "nasc_ano": 1850,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1925,
+    "aprox": false,
+    "lugar": {
+     "pt": "Lindau",
+     "en": "Lindau",
+     "es": "Lindau",
+     "fr": "Lindau"
+    },
+    "pais": {
+     "pt": "Alemanha",
+     "en": "Germany",
+     "es": "Alemania",
+     "fr": "Allemagne"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Percorreu o Brasil em 1888 e escreveu sobre a viagem um livro de ciência e etnografia",
+    "en": "Travelled through Brazil in 1888 and wrote a book of science and ethnography about it",
+    "es": "Recorrió Brasil en 1888 y escribió sobre el viaje un libro de ciencia y etnografía",
+    "fr": "Parcourut le Brésil en 1888 et en tira un livre de science et d’ethnographie"
+   }
+  }
+ },
+ "vida": {
+  "luis-pardo": [
+   {
+    "lon": -57.85,
+    "lat": -51.7,
+    "nome": {
+     "pt": "Port Stanley",
+     "en": "Port Stanley",
+     "es": "Puerto Stanley",
+     "fr": "Port Stanley"
+    },
+    "data": {
+     "pt": "Agosto de 1916",
+     "en": "August 1916",
+     "es": "Agosto de 1916",
+     "fr": "Août 1916"
+    },
+    "texto": {
+     "pt": "Pardo saiu em 7 de agosto para buscar a escuna Emma, que tinha tentado o resgate antes.",
+     "en": "Pardo left on 7 August to fetch the schooner Emma, which had tried the rescue before.",
+     "es": "Pardo salió el 7 de agosto a buscar la goleta Emma, que había intentado antes el rescate.",
+     "fr": "Pardo partit le 7 août chercher la goélette Emma, qui avait tenté le sauvetage auparavant."
+    }
+   },
+   {
+    "lon": -70.9,
+    "lat": -53.15,
+    "nome": {
+     "pt": "Punta Arenas",
+     "en": "Punta Arenas",
+     "es": "Punta Arenas",
+     "fr": "Punta Arenas"
+    },
+    "data": {
+     "pt": "25 de agosto e 3 de setembro de 1916",
+     "en": "25 August and 3 September 1916",
+     "es": "25 de agosto y 3 de septiembre de 1916",
+     "fr": "25 août et 3 septembre 1916"
+    },
+    "texto": {
+     "pt": "O Yelcho saiu daqui pouco depois da meia-noite. Nove dias depois, voltou com os 22 homens, diante de uma multidão.",
+     "en": "The Yelcho left here shortly after midnight. Nine days later it came back with the 22 men, before a crowd.",
+     "es": "La Yelcho salió de aquí poco después de medianoche. Nueve días después volvió con los 22 hombres, ante una multitud.",
+     "fr": "Le Yelcho partit d’ici peu après minuit. Neuf jours plus tard, il revint avec les 22 hommes, devant une foule."
+    }
+   },
+   {
+    "lon": -68.3,
+    "lat": -54.81,
+    "nome": {
+     "pt": "Ushuaia",
+     "en": "Ushuaia",
+     "es": "Ushuaia",
+     "fr": "Ushuaia"
+    },
+    "data": {
+     "pt": "26 de agosto de 1916",
+     "en": "26 August 1916",
+     "es": "26 de agosto de 1916",
+     "fr": "26 août 1916"
+    },
+    "texto": {
+     "pt": "Iam a bordo Shackleton, Frank Worsley e Tom Crean.",
+     "en": "Shackleton, Frank Worsley and Tom Crean were on board.",
+     "es": "Iban a bordo Shackleton, Frank Worsley y Tom Crean.",
+     "fr": "Shackleton, Frank Worsley et Tom Crean étaient à bord."
+    }
+   },
+   {
+    "lon": -66.95,
+    "lat": -55.05,
+    "nome": {
+     "pt": "Ilha Picton",
+     "en": "Picton Island",
+     "es": "Isla Picton",
+     "fr": "Île Picton"
+    },
+    "data": {
+     "pt": "27 e 28 de agosto de 1916",
+     "en": "27 and 28 August 1916",
+     "es": "27 y 28 de agosto de 1916",
+     "fr": "27 et 28 août 1916"
+    },
+    "texto": {
+     "pt": "O navio carregou carvão e, no dia seguinte, saiu para o mar aberto.",
+     "en": "The ship took on coal and, the next day, headed for the open sea.",
+     "es": "El barco cargó carbón y, al día siguiente, salió a mar abierto.",
+     "fr": "Le navire chargea du charbon et, le lendemain, gagna la haute mer."
+    }
+   },
+   {
+    "lon": -54.85,
+    "lat": -61.07,
+    "nome": {
+     "pt": "Ilha Elefante",
+     "en": "Elephant Island",
+     "es": "Isla Elefante",
+     "fr": "Île de l’Éléphant"
+    },
+    "data": {
+     "pt": "30 de agosto de 1916",
+     "en": "30 August 1916",
+     "es": "30 de agosto de 1916",
+     "fr": "30 août 1916"
+    },
+    "texto": {
+     "pt": "Um bote fez duas viagens e recolheu os 22 homens. Todos estavam vivos. Hoje há um busto de Pardo na ponta Wild.",
+     "en": "A boat made two trips and picked up the 22 men. All were alive. A bust of Pardo now stands at Point Wild.",
+     "es": "Un bote hizo dos viajes y recogió a los 22 hombres. Todos estaban vivos. Hoy hay un busto de Pardo en punta Wild.",
+     "fr": "Un canot fit deux trajets et recueillit les 22 hommes. Tous étaient vivants. Un buste de Pardo se dresse aujourd’hui à la pointe Wild."
+    }
+   }
+  ],
+  "jose-maria-sobral": [
+   {
+    "lon": -58.4,
+    "lat": -34.6,
+    "nome": {
+     "pt": "Buenos Aires",
+     "en": "Buenos Aires",
+     "es": "Buenos Aires",
+     "fr": "Buenos Aires"
+    },
+    "data": {
+     "pt": "1901 e 1903",
+     "en": "1901 and 1903",
+     "es": "1901 y 1903",
+     "fr": "1901 et 1903"
+    },
+    "texto": {
+     "pt": "Embarcou no Antarctic em 17 de dezembro de 1901. Voltou na corveta Uruguay em 2 de dezembro de 1903.",
+     "en": "He sailed on the Antarctic on 17 December 1901. He came back on the corvette Uruguay on 2 December 1903.",
+     "es": "Embarcó en el Antarctic el 17 de diciembre de 1901. Volvió en la corbeta Uruguay el 2 de diciembre de 1903.",
+     "fr": "Il embarqua sur l’Antarctic le 17 décembre 1901. Il revint sur la corvette Uruguay le 2 décembre 1903."
+    }
+   },
+   {
+    "lon": -57.0,
+    "lat": -64.37,
+    "nome": {
+     "pt": "Snow Hill",
+     "en": "Snow Hill",
+     "es": "Cerro Nevado (Snow Hill)",
+     "fr": "Snow Hill"
+    },
+    "data": {
+     "pt": "Fevereiro de 1902 a novembro de 1903",
+     "en": "February 1902 to November 1903",
+     "es": "Febrero de 1902 a noviembre de 1903",
+     "fr": "Février 1902 à novembre 1903"
+    },
+    "texto": {
+     "pt": "Seis homens passaram dois invernos numa casa de madeira. Sobral media o tempo e o magnetismo todos os dias.",
+     "en": "Six men spent two winters in a wooden house. Sobral measured weather and magnetism every day.",
+     "es": "Seis hombres pasaron dos inviernos en una casa de madera. Sobral medía el tiempo y el magnetismo todos los días.",
+     "fr": "Six hommes passèrent deux hivers dans une maison en bois. Sobral mesurait chaque jour le temps et le magnétisme."
+    }
+   },
+   {
+    "lon": -61.8,
+    "lat": -65.95,
+    "nome": {
+     "pt": "Fim da viagem de trenó",
+     "en": "End of the sledge journey",
+     "es": "Fin del viaje en trineo",
+     "fr": "Fin du voyage en traîneau"
+    },
+    "data": {
+     "pt": "Primavera de 1902",
+     "en": "Spring 1902",
+     "es": "Primavera de 1902",
+     "fr": "Printemps 1902"
+    },
+    "texto": {
+     "pt": "Chegaram perto de 66 graus sul. A viagem durou 33 ou 34 dias. Ponto aproximado.",
+     "en": "They came close to 66 degrees south. The journey took 33 or 34 days. Approximate point.",
+     "es": "Llegaron cerca de los 66 grados sur. El viaje duró 33 o 34 días. Punto aproximado.",
+     "fr": "Ils approchèrent du 66e degré sud. Le voyage dura 33 ou 34 jours. Point approximatif."
+    }
+   },
+   {
+    "lon": 17.64,
+    "lat": 59.86,
+    "nome": {
+     "pt": "Uppsala",
+     "en": "Uppsala",
+     "es": "Upsala",
+     "fr": "Uppsala"
+    },
+    "data": {
+     "pt": "1905 a 1913",
+     "en": "1905 to 1913",
+     "es": "1905 a 1913",
+     "fr": "1905 à 1913"
+    },
+    "texto": {
+     "pt": "Deixou a Marinha e veio estudar geologia. Publicou a tese em 1913.",
+     "en": "He left the navy and came to study geology. He published his thesis in 1913.",
+     "es": "Dejó la Marina y vino a estudiar geología. Publicó la tesis en 1913.",
+     "fr": "Il quitta la marine et vint étudier la géologie. Il publia sa thèse en 1913."
+    }
+   }
+  ],
+  "heinrich-barth": [
+   {
+    "lon": 13.18,
+    "lat": 32.89,
+    "nome": {
+     "pt": "Trípoli",
+     "en": "Tripoli",
+     "es": "Trípoli",
+     "fr": "Tripoli"
+    },
+    "data": {
+     "pt": "24 de março de 1850",
+     "en": "24 March 1850",
+     "es": "24 de marzo de 1850",
+     "fr": "24 mars 1850"
+    },
+    "texto": {
+     "pt": "Partiu daqui com Adolf Overweg. Voltou em 1855, sem ele e sem o chefe, James Richardson.",
+     "en": "He left here with Adolf Overweg. He came back in 1855 without him and without the leader, James Richardson.",
+     "es": "Partió de aquí con Adolf Overweg. Volvió en 1855, sin él y sin el jefe, James Richardson.",
+     "fr": "Il partit d’ici avec Adolf Overweg. Il revint en 1855, sans lui et sans le chef, James Richardson."
+    }
+   },
+   {
+    "lon": 7.99,
+    "lat": 16.97,
+    "nome": {
+     "pt": "Agadez",
+     "en": "Agadez",
+     "es": "Agadez",
+     "fr": "Agadez"
+    },
+    "data": {
+     "pt": "Outubro de 1850",
+     "en": "October 1850",
+     "es": "Octubre de 1850",
+     "fr": "Octobre 1850"
+    },
+    "texto": {
+     "pt": "Encontrou o sultão Abd al-Qadir e saiu com três cartas de recomendação.",
+     "en": "He met Sultan Abd al-Qadir and left with three letters of recommendation.",
+     "es": "Se reunió con el sultán Abd al-Qadir y salió con tres cartas de recomendación.",
+     "fr": "Il rencontra le sultan Abd al-Qadir et repartit avec trois lettres de recommandation."
+    }
+   },
+   {
+    "lon": 13.57,
+    "lat": 12.92,
+    "nome": {
+     "pt": "Kukawa",
+     "en": "Kukawa",
+     "es": "Kukawa",
+     "fr": "Kukawa"
+    },
+    "data": {
+     "pt": "1851–1855",
+     "en": "1851–1855",
+     "es": "1851–1855",
+     "fr": "1851–1855"
+    },
+    "texto": {
+     "pt": "A capital de Bornu foi a base dele, com o apoio do xeque Omar e do vizir al-Hajj Bashir.",
+     "en": "The capital of Bornu was his base, with the support of Sheikh Omar and the vizier al-Hajj Bashir.",
+     "es": "La capital de Bornu fue su base, con el apoyo del jeque Omar y del visir al-Hajj Bashir.",
+     "fr": "La capitale du Bornou fut sa base, avec l’appui du cheikh Omar et du vizir al-Hajj Bachir."
+    }
+   },
+   {
+    "lon": 12.46,
+    "lat": 9.2,
+    "nome": {
+     "pt": "Yola",
+     "en": "Yola",
+     "es": "Yola",
+     "fr": "Yola"
+    },
+    "data": {
+     "pt": "Junho de 1851",
+     "en": "June 1851",
+     "es": "Junio de 1851",
+     "fr": "Juin 1851"
+    },
+    "texto": {
+     "pt": "O governador o mandou embora em quatro dias. Desconfiava de quem vinha com a proteção de Bornu.",
+     "en": "The governor sent him away within four days. He mistrusted anyone who came under Bornu’s protection.",
+     "es": "El gobernador lo despidió a los cuatro días. Desconfiaba de quien venía con la protección de Bornu.",
+     "fr": "Le gouverneur le renvoya au bout de quatre jours. Il se méfiait de qui venait sous la protection du Bornou."
+    }
+   },
+   {
+    "lon": -3.0,
+    "lat": 16.77,
+    "nome": {
+     "pt": "Tombuctu",
+     "en": "Timbuktu",
+     "es": "Tombuctú",
+     "fr": "Tombouctou"
+    },
+    "data": {
+     "pt": "7 de setembro de 1853",
+     "en": "7 September 1853",
+     "es": "7 de septiembre de 1853",
+     "fr": "7 septembre 1853"
+    },
+    "texto": {
+     "pt": "Viveu meses aqui sob a proteção do xeque Ahmad al-Bakkai, que o defendeu de quem queria expulsá-lo.",
+     "en": "He lived here for months under the protection of Sheikh Ahmad al-Bakkai, who defended him from those who wanted him gone.",
+     "es": "Vivió meses aquí bajo la protección del jeque Ahmad al-Bakkai, que lo defendió de quienes querían expulsarlo.",
+     "fr": "Il vécut ici des mois sous la protection du cheikh Ahmad al-Bakkaï, qui le défendit contre ceux qui voulaient l’expulser."
+    }
+   },
+   {
+    "lon": -0.05,
+    "lat": 16.27,
+    "nome": {
+     "pt": "Gao",
+     "en": "Gao",
+     "es": "Gao",
+     "fr": "Gao"
+    },
+    "data": {
+     "pt": "1854",
+     "en": "1854",
+     "es": "1854",
+     "fr": "1854"
+    },
+    "texto": {
+     "pt": "Al-Bakkai o acompanhou por semanas ao longo do Níger, até além daqui.",
+     "en": "Al-Bakkai went with him for weeks along the Niger, beyond this point.",
+     "es": "Al-Bakkai lo acompañó durante semanas a lo largo del Níger, hasta más allá de aquí.",
+     "fr": "Al-Bakkaï l’accompagna pendant des semaines le long du Niger, au-delà d’ici."
+    }
+   }
+  ],
+  "dorugu": [
+   {
+    "lon": 8.99,
+    "lat": 13.8,
+    "nome": {
+     "pt": "Zinder",
+     "en": "Zinder",
+     "es": "Zinder",
+     "fr": "Zinder"
+    },
+    "data": {
+     "pt": "c. 1850",
+     "en": "c. 1850",
+     "es": "c. 1850",
+     "fr": "c. 1850"
+    },
+    "texto": {
+     "pt": "O pai tocava tambor para que o filho o reconhecesse. Dorugu ouviu, mas não podia sair da casa.",
+     "en": "His father played a drum so that his son would know him. Dorugu heard it but could not leave the house.",
+     "es": "Su padre tocaba el tambor para que el hijo lo reconociera. Dorugu lo oyó, pero no podía salir de la casa.",
+     "fr": "Son père jouait du tambour pour que son fils le reconnaisse. Dorugu l’entendit, mais ne pouvait quitter la maison."
+    }
+   },
+   {
+    "lon": 13.57,
+    "lat": 12.92,
+    "nome": {
+     "pt": "Kukawa",
+     "en": "Kukawa",
+     "es": "Kukawa",
+     "fr": "Kukawa"
+    },
+    "data": {
+     "pt": "1851 e 1852",
+     "en": "1851 and 1852",
+     "es": "1851 y 1852",
+     "fr": "1851 et 1852"
+    },
+    "texto": {
+     "pt": "Overweg mandou comprá-lo por 15 moedas de prata e o libertou. “Não acreditei”, contou Dorugu.",
+     "en": "Overweg had him bought for 15 silver coins and freed him. “I did not believe it,” said Dorugu.",
+     "es": "Overweg mandó comprarlo por 15 monedas de plata y lo liberó. “No lo creí”, contó Dorugu.",
+     "fr": "Overweg le fit acheter pour 15 pièces d’argent et l’affranchit. « Je ne l’ai pas cru », raconta Dorugu."
+    }
+   },
+   {
+    "lon": -3.0,
+    "lat": 16.77,
+    "nome": {
+     "pt": "Tombuctu",
+     "en": "Timbuktu",
+     "es": "Tombuctú",
+     "fr": "Tombouctou"
+    },
+    "data": {
+     "pt": "1853–1854",
+     "en": "1853–1854",
+     "es": "1853–1854",
+     "fr": "1853–1854"
+    },
+    "texto": {
+     "pt": "Serviu na casa de Barth, falou árabe e brincou com os filhos do xeque al-Bakkai.",
+     "en": "He served in Barth’s house, spoke Arabic and played with the children of Sheikh al-Bakkai.",
+     "es": "Sirvió en la casa de Barth, habló árabe y jugó con los hijos del jeque al-Bakkai.",
+     "fr": "Il servit chez Barth, parla arabe et joua avec les enfants du cheikh al-Bakkaï."
+    }
+   },
+   {
+    "lon": -0.12,
+    "lat": 51.5,
+    "nome": {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    "data": {
+     "pt": "Setembro de 1855",
+     "en": "September 1855",
+     "es": "Septiembre de 1855",
+     "fr": "Septembre 1855"
+    },
+    "texto": {
+     "pt": "Chegou com Barth e Abbega. No trem noturno, tentaram adivinhar que cavalos eram aqueles.",
+     "en": "He arrived with Barth and Abbega. On the night train they tried to guess what horses those were.",
+     "es": "Llegó con Barth y Abbega. En el tren nocturno intentaron adivinar qué caballos eran aquellos.",
+     "fr": "Il arriva avec Barth et Abbega. Dans le train de nuit, ils essayèrent de deviner quels chevaux c’étaient."
+    }
+   },
+   {
+    "lon": 0.55,
+    "lat": 51.35,
+    "nome": {
+     "pt": "Kent, na Inglaterra",
+     "en": "Kent, England",
+     "es": "Kent, en Inglaterra",
+     "fr": "Kent, en Angleterre"
+    },
+    "data": {
+     "pt": "1856",
+     "en": "1856",
+     "es": "1856",
+     "fr": "1856"
+    },
+    "texto": {
+     "pt": "Ditou em hauçá a história da própria vida ao missionário James Frederick Schön. Ponto aproximado.",
+     "en": "He dictated the story of his own life in Hausa to the missionary James Frederick Schön. Approximate point.",
+     "es": "Dictó en hausa la historia de su propia vida al misionero James Frederick Schön. Punto aproximado.",
+     "fr": "Il dicta en haoussa l’histoire de sa vie au missionnaire James Frederick Schön. Point approximatif."
+    }
+   },
+   {
+    "lon": 8.52,
+    "lat": 12.0,
+    "nome": {
+     "pt": "Kano",
+     "en": "Kano",
+     "es": "Kano",
+     "fr": "Kano"
+    },
+    "data": {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    "texto": {
+     "pt": "Foi professor de hauçá nos últimos anos. Em 29 de novembro, Isabelle Vischer o visitou; morreu, ao que parece, dias depois.",
+     "en": "He taught Hausa in his last years. On 29 November Isabelle Vischer visited him; he died, it seems, days later.",
+     "es": "Fue profesor de hausa en sus últimos años. El 29 de noviembre lo visitó Isabelle Vischer; murió, al parecer, días después.",
+     "fr": "Il enseigna le haoussa dans ses dernières années. Le 29 novembre, Isabelle Vischer lui rendit visite ; il mourut, semble-t-il, quelques jours plus tard."
+    }
+   }
+  ],
+  "marianne-north": [
+   {
+    "lon": -76.8,
+    "lat": 18.0,
+    "nome": {
+     "pt": "Jamaica",
+     "en": "Jamaica",
+     "es": "Jamaica",
+     "fr": "Jamaïque"
+    },
+    "data": {
+     "pt": "Dezembro de 1871",
+     "en": "December 1871",
+     "es": "Diciembre de 1871",
+     "fr": "Décembre 1871"
+    },
+    "texto": {
+     "pt": "Chegou na véspera do Natal e passou a pintar quase todos os dias.",
+     "en": "She arrived on Christmas Eve and began to paint almost every day.",
+     "es": "Llegó en Nochebuena y empezó a pintar casi todos los días.",
+     "fr": "Elle arriva la veille de Noël et se mit à peindre presque chaque jour."
+    }
+   },
+   {
+    "lon": -43.85,
+    "lat": -19.98,
+    "nome": {
+     "pt": "Morro Velho, Minas Gerais",
+     "en": "Morro Velho, Minas Gerais",
+     "es": "Morro Velho, Minas Gerais",
+     "fr": "Morro Velho, Minas Gerais"
+    },
+    "data": {
+     "pt": "1872–1873",
+     "en": "1872–1873",
+     "es": "1872–1873",
+     "fr": "1872–1873"
+    },
+    "texto": {
+     "pt": "Ficou oito meses, hóspede de uma mina inglesa que explorava cerca de mil pessoas escravizadas.",
+     "en": "She stayed eight months, the guest of an English mine that held about a thousand enslaved people.",
+     "es": "Se quedó ocho meses, huésped de una mina inglesa que explotaba a unas mil personas esclavizadas.",
+     "fr": "Elle resta huit mois, invitée d’une mine anglaise qui exploitait un millier de personnes réduites en esclavage."
+    }
+   },
+   {
+    "lon": 110.35,
+    "lat": 1.55,
+    "nome": {
+     "pt": "Sarawak",
+     "en": "Sarawak",
+     "es": "Sarawak",
+     "fr": "Sarawak"
+    },
+    "data": {
+     "pt": "1876",
+     "en": "1876",
+     "es": "1876",
+     "fr": "1876"
+    },
+    "texto": {
+     "pt": "Pintou aqui uma planta carnívora de jarros enormes, que recebeu o nome de Nepenthes northiana.",
+     "en": "Here she painted a carnivorous plant with huge pitchers, later named Nepenthes northiana.",
+     "es": "Aquí pintó una planta carnívora de jarras enormes, que recibió el nombre de Nepenthes northiana.",
+     "fr": "Elle peignit ici une plante carnivore aux urnes énormes, nommée ensuite Nepenthes northiana."
+    }
+   },
+   {
+    "lon": 79.96,
+    "lat": 6.58,
+    "nome": {
+     "pt": "Ceilão (Sri Lanka)",
+     "en": "Ceylon (Sri Lanka)",
+     "es": "Ceilán (Sri Lanka)",
+     "fr": "Ceylan (Sri Lanka)"
+    },
+    "data": {
+     "pt": "Janeiro de 1877",
+     "en": "January 1877",
+     "es": "Enero de 1877",
+     "fr": "Janvier 1877"
+    },
+    "texto": {
+     "pt": "Foi fotografada por Julia Margaret Cameron, pintando na varanda.",
+     "en": "She was photographed by Julia Margaret Cameron, painting on the veranda.",
+     "es": "La fotografió Julia Margaret Cameron, pintando en la galería.",
+     "fr": "Julia Margaret Cameron la photographia en train de peindre sur la véranda."
+    }
+   },
+   {
+    "lon": 117.9,
+    "lat": -35.0,
+    "nome": {
+     "pt": "Austrália",
+     "en": "Australia",
+     "es": "Australia",
+     "fr": "Australie"
+    },
+    "data": {
+     "pt": "1880",
+     "en": "1880",
+     "es": "1880",
+     "fr": "1880"
+    },
+    "texto": {
+     "pt": "Foi por conselho de Charles Darwin.",
+     "en": "She went on Charles Darwin’s advice.",
+     "es": "Fue por consejo de Charles Darwin.",
+     "fr": "Elle y alla sur le conseil de Charles Darwin."
+    }
+   },
+   {
+    "lon": -72.7,
+    "lat": -37.8,
+    "nome": {
+     "pt": "Chile",
+     "en": "Chile",
+     "es": "Chile",
+     "fr": "Chili"
+    },
+    "data": {
+     "pt": "1884",
+     "en": "1884",
+     "es": "1884",
+     "fr": "1884"
+    },
+    "texto": {
+     "pt": "Já doente, veio pintar as araucárias. Foi a última grande viagem.",
+     "en": "Already ill, she came to paint the araucarias. It was her last great journey.",
+     "es": "Ya enferma, vino a pintar las araucarias. Fue su último gran viaje.",
+     "fr": "Déjà malade, elle vint peindre les araucarias. Ce fut son dernier grand voyage."
+    }
+   }
+  ],
+  "luiz-cruls": [
+   {
+    "lon": -70.9,
+    "lat": -53.16,
+    "nome": {
+     "pt": "Punta Arenas",
+     "en": "Punta Arenas",
+     "es": "Punta Arenas",
+     "fr": "Punta Arenas"
+    },
+    "data": {
+     "pt": "6 de dezembro de 1882",
+     "en": "6 December 1882",
+     "es": "6 de diciembre de 1882",
+     "fr": "6 décembre 1882"
+    },
+    "texto": {
+     "pt": "Cronometrou daqui a passagem de Vênus diante do Sol, para calcular a distância da Terra ao Sol.",
+     "en": "From here he timed the passage of Venus across the Sun, to work out the distance from the Earth to the Sun.",
+     "es": "Cronometró desde aquí el paso de Venus por delante del Sol, para calcular la distancia de la Tierra al Sol.",
+     "fr": "D’ici, il chronométra le passage de Vénus devant le Soleil, pour calculer la distance de la Terre au Soleil."
+    }
+   },
+   {
+    "lon": -47.93,
+    "lat": -19.75,
+    "nome": {
+     "pt": "Uberaba",
+     "en": "Uberaba",
+     "es": "Uberaba",
+     "fr": "Uberaba"
+    },
+    "data": {
+     "pt": "Junho de 1892",
+     "en": "June 1892",
+     "es": "Junio de 1892",
+     "fr": "Juin 1892"
+    },
+    "texto": {
+     "pt": "O trem acabava aqui. Dali em diante, a comissão seguiu com animais de carga.",
+     "en": "The railway ended here. From here on the commission went with pack animals.",
+     "es": "El tren acababa aquí. En adelante, la comisión siguió con animales de carga.",
+     "fr": "Le train s’arrêtait ici. Ensuite, la commission continua avec des bêtes de somme."
+    }
+   },
+   {
+    "lon": -47.9,
+    "lat": -15.7,
+    "nome": {
+     "pt": "Quadrilátero do Distrito Federal",
+     "en": "The Federal District quadrilateral",
+     "es": "Cuadrilátero del Distrito Federal",
+     "fr": "Quadrilatère du District fédéral"
+    },
+    "data": {
+     "pt": "1892–1893",
+     "en": "1892–1893",
+     "es": "1892–1893",
+     "fr": "1892–1893"
+    },
+    "texto": {
+     "pt": "Quatro turmas marcaram os cantos de uma área de 14.400 km². Já viviam ali fazendeiros, quilombolas e povos indígenas.",
+     "en": "Four parties marked the corners of an area of 14,400 km². Farmers, quilombo communities and Indigenous peoples already lived there.",
+     "es": "Cuatro grupos marcaron las esquinas de un área de 14.400 km². Ya vivían allí hacendados, quilombolas y pueblos indígenas.",
+     "fr": "Quatre équipes marquèrent les angles d’une zone de 14 400 km². Des fermiers, des quilombolas et des peuples autochtones y vivaient déjà."
+    }
+   },
+   {
+    "lon": -73.8,
+    "lat": -7.1,
+    "nome": {
+     "pt": "Fronteira do Javari",
+     "en": "Javari border",
+     "es": "Frontera del Javari",
+     "fr": "Frontière du Javari"
+    },
+    "data": {
+     "pt": "1901",
+     "en": "1901",
+     "es": "1901",
+     "fr": "1901"
+    },
+    "texto": {
+     "pt": "Chefiou a comissão da fronteira com a Bolívia. A febre e o beribéri mataram cerca de vinte homens. Ponto só aproximado.",
+     "en": "He led the commission on the border with Bolivia. Fever and beriberi killed about twenty men. Approximate point only.",
+     "es": "Dirigió la comisión de la frontera con Bolivia. La fiebre y el beriberi mataron a unos veinte hombres. Punto solo aproximado.",
+     "fr": "Il dirigea la commission de la frontière bolivienne. La fièvre et le béribéri tuèrent une vingtaine d’hommes. Point seulement approximatif."
+    }
+   }
+  ],
+  "edgard-roquette-pinto": [
+   {
+    "lon": -57.68,
+    "lat": -16.07,
+    "nome": {
+     "pt": "Cáceres",
+     "en": "Cáceres",
+     "es": "Cáceres",
+     "fr": "Cáceres"
+    },
+    "data": {
+     "pt": "Agosto de 1912",
+     "en": "August 1912",
+     "es": "Agosto de 1912",
+     "fr": "Août 1912"
+    },
+    "texto": {
+     "pt": "Daqui em diante, a viagem foi por terra.",
+     "en": "From here on, the journey was overland.",
+     "es": "De aquí en adelante, el viaje fue por tierra.",
+     "fr": "À partir d’ici, le voyage se fit par terre."
+    }
+   },
+   {
+    "lon": -58.28,
+    "lat": -13.03,
+    "nome": {
+     "pt": "Utiariti",
+     "en": "Utiariti",
+     "es": "Utiariti",
+     "fr": "Utiariti"
+    },
+    "data": {
+     "pt": "Setembro e outubro de 1912",
+     "en": "September and October 1912",
+     "es": "Septiembre y octubre de 1912",
+     "fr": "Septembre et octobre 1912"
+    },
+    "texto": {
+     "pt": "Nas terras dos Haliti-Paresi, gravou em cera os cantos de uma festa que o chefe Luiz Cintra organizou a pedido dele.",
+     "en": "In the lands of the Haliti-Paresi he recorded on wax the songs of a feast that the chief Luiz Cintra organised at his request.",
+     "es": "En tierras de los Haliti-Paresi grabó en cera los cantos de una fiesta que el jefe Luiz Cintra organizó a petición suya.",
+     "fr": "Sur les terres des Haliti-Paresi, il enregistra sur cire les chants d’une fête que le chef Luiz Cintra organisa à sa demande."
+    }
+   },
+   {
+    "lon": -60.0,
+    "lat": -12.4,
+    "nome": {
+     "pt": "Serra do Norte (região)",
+     "en": "Serra do Norte (region)",
+     "es": "Serra do Norte (región)",
+     "fr": "Serra do Norte (région)"
+    },
+    "data": {
+     "pt": "Setembro e outubro de 1912",
+     "en": "September and October 1912",
+     "es": "Septiembre y octubre de 1912",
+     "fr": "Septembre et octobre 1912"
+    },
+    "texto": {
+     "pt": "Conviveu com povos chamados Nambikwara, gravou cantos e mediu corpos. O ponto marca uma região, não um lugar exato.",
+     "en": "He stayed among peoples called Nambikwara, recorded songs and measured bodies. The marker shows a region, not an exact place.",
+     "es": "Convivió con pueblos llamados Nambikwara, grabó cantos y midió cuerpos. El punto marca una región, no un lugar exacto.",
+     "fr": "Il vécut parmi des peuples appelés Nambikwara, enregistra des chants et mesura des corps. Le point indique une région, non un lieu exact."
+    }
+   }
+  ],
+  "evliya-celebi": [
+   {
+    "lon": 16.99,
+    "lat": 46.45,
+    "nome": {
+     "pt": "Kanizsa",
+     "en": "Kanizsa",
+     "es": "Kanizsa",
+     "fr": "Kanizsa"
+    },
+    "data": {
+     "pt": "1663–1664",
+     "en": "1663–1664",
+     "es": "1663–1664",
+     "fr": "1663–1664"
+    },
+    "texto": {
+     "pt": "Conta que os cativos dos ataques na fronteira foram vendidos aqui por sete dias. Ele recebeu alguns e os vendeu.",
+     "en": "He tells that captives from the border raids were sold here for seven days. He was given some and sold them.",
+     "es": "Cuenta que los cautivos de los ataques en la frontera se vendieron aquí durante siete días. Recibió a algunos y los vendió.",
+     "fr": "Il raconte que les captifs des raids frontaliers furent vendus ici pendant sept jours. Il en reçut et les vendit."
+    }
+   },
+   {
+    "lon": 16.37,
+    "lat": 48.21,
+    "nome": {
+     "pt": "Viena",
+     "en": "Vienna",
+     "es": "Viena",
+     "fr": "Vienne"
+    },
+    "data": {
+     "pt": "1665",
+     "en": "1665",
+     "es": "1665",
+     "fr": "1665"
+    },
+    "texto": {
+     "pt": "Veio com a embaixada otomana. Uma lista austríaca traz o nome dele em 11º lugar.",
+     "en": "He came with the Ottoman embassy. An Austrian list has his name in 11th place.",
+     "es": "Vino con la embajada otomana. Una lista austriaca trae su nombre en el puesto 11.",
+     "fr": "Il vint avec l’ambassade ottomane. Une liste autrichienne porte son nom en 11e place."
+    }
+   },
+   {
+    "lon": 25.41,
+    "lat": 41.12,
+    "nome": {
+     "pt": "Komotini",
+     "en": "Komotini",
+     "es": "Komotini",
+     "fr": "Komotini"
+    },
+    "data": {
+     "pt": "1668",
+     "en": "1668",
+     "es": "1668",
+     "fr": "1668"
+    },
+    "texto": {
+     "pt": "Anotou palavras e frases em romani, o texto mais antigo que se conhece nessa língua nos Bálcãs.",
+     "en": "He wrote down words and phrases in Romani, the oldest known text in that language from the Balkans.",
+     "es": "Anotó palabras y frases en romaní, el texto más antiguo que se conoce en esa lengua en los Balcanes.",
+     "fr": "Il nota des mots et des phrases en romani, le plus ancien texte connu dans cette langue pour les Balkans."
+    }
+   },
+   {
+    "lon": 39.83,
+    "lat": 21.42,
+    "nome": {
+     "pt": "Meca",
+     "en": "Mecca",
+     "es": "La Meca",
+     "fr": "La Mecque"
+    },
+    "data": {
+     "pt": "1672",
+     "en": "1672",
+     "es": "1672",
+     "fr": "1672"
+    },
+    "texto": {
+     "pt": "Fez a peregrinação aos 60 anos.",
+     "en": "He made the pilgrimage at the age of 60.",
+     "es": "Hizo la peregrinación a los 60 años.",
+     "fr": "Il fit le pèlerinage à 60 ans."
+    }
+   },
+   {
+    "lon": 31.25,
+    "lat": 30.05,
+    "nome": {
+     "pt": "Cairo",
+     "en": "Cairo",
+     "es": "El Cairo",
+     "fr": "Le Caire"
+    },
+    "data": {
+     "pt": "1672 em diante",
+     "en": "From 1672",
+     "es": "Desde 1672",
+     "fr": "À partir de 1672"
+    },
+    "texto": {
+     "pt": "Ficou aqui e terminou o livro, em dez volumes. É também o lugar mais aceito da morte dele.",
+     "en": "He settled here and finished his book, in ten volumes. It is also the most widely accepted place of his death.",
+     "es": "Se quedó aquí y terminó el libro, en diez volúmenes. Es también el lugar más aceptado de su muerte.",
+     "fr": "Il s’y établit et acheva son livre, en dix volumes. C’est aussi le lieu le plus admis de sa mort."
+    }
+   },
+   {
+    "lon": 33.63,
+    "lat": 13.55,
+    "nome": {
+     "pt": "Sennar",
+     "en": "Sennar",
+     "es": "Sennar",
+     "fr": "Sennar"
+    },
+    "data": {
+     "pt": "1673",
+     "en": "1673",
+     "es": "1673",
+     "fr": "1673"
+    },
+    "texto": {
+     "pt": "Capital do reino dos Funj, no atual Sudão. Diz ter ido ainda mais ao sul, sem alcançar a nascente do Nilo.",
+     "en": "Capital of the Funj kingdom, in present-day Sudan. He says he went still farther south, without reaching the source of the Nile.",
+     "es": "Capital del reino de los funj, en el actual Sudán. Dice haber ido aún más al sur, sin alcanzar las fuentes del Nilo.",
+     "fr": "Capitale du royaume des Funj, dans l’actuel Soudan. Il dit être allé plus au sud encore, sans atteindre la source du Nil."
+    }
+   }
+  ],
+  "faxian": [
+   {
+    "lon": 108.94,
+    "lat": 34.34,
+    "nome": {
+     "pt": "Chang’an (Xi’an)",
+     "en": "Chang’an (Xi’an)",
+     "es": "Chang’an (Xi’an)",
+     "fr": "Chang’an (Xi’an)"
+    },
+    "data": {
+     "pt": "399",
+     "en": "399",
+     "es": "399",
+     "fr": "399"
+    },
+    "texto": {
+     "pt": "Partiu daqui a pé, com quatro monges, para buscar as regras que faltavam aos mosteiros chineses.",
+     "en": "He left here on foot, with four monks, to look for the rules that Chinese monasteries lacked.",
+     "es": "Partió de aquí a pie, con cuatro monjes, en busca de las reglas que faltaban a los monasterios chinos.",
+     "fr": "Il partit d’ici à pied, avec quatre moines, chercher les règles qui manquaient aux monastères chinois."
+    }
+   },
+   {
+    "lon": 71.5,
+    "lat": 34.0,
+    "nome": {
+     "pt": "Região de Peshawar",
+     "en": "Peshawar region",
+     "es": "Región de Peshawar",
+     "fr": "Région de Peshawar"
+    },
+    "data": {
+     "pt": "c. 403–404",
+     "en": "c. 403–404",
+     "es": "c. 403–404",
+     "fr": "c. 403–404"
+    },
+    "texto": {
+     "pt": "O grupo se desfez. Três voltaram à China, e Huiying morreu num mosteiro. Huijing morreria logo depois, na neve.",
+     "en": "The group broke up. Three turned back to China, and Huiying died in a monastery. Huijing would die soon after, in the snow.",
+     "es": "El grupo se deshizo. Tres volvieron a China, y Huiying murió en un monasterio. Huijing moriría poco después, en la nieve.",
+     "fr": "Le groupe se défit. Trois rentrèrent en Chine et Huiying mourut dans un monastère. Huijing allait mourir peu après, dans la neige."
+    }
+   },
+   {
+    "lon": 85.14,
+    "lat": 25.6,
+    "nome": {
+     "pt": "Pataliputra (Patna)",
+     "en": "Pataliputra (Patna)",
+     "es": "Pataliputra (Patna)",
+     "fr": "Pataliputra (Patna)"
+    },
+    "data": {
+     "pt": "c. 405–407",
+     "en": "c. 405–407",
+     "es": "c. 405–407",
+     "fr": "c. 405–407"
+    },
+    "texto": {
+     "pt": "Aqui achou, por escrito, o livro de regras que buscava. Ficou três anos copiando e aprendendo sânscrito.",
+     "en": "Here he found, in writing, the book of rules he was looking for. He stayed three years, copying and learning Sanskrit.",
+     "es": "Aquí halló, por escrito, el libro de reglas que buscaba. Se quedó tres años copiando y aprendiendo sánscrito.",
+     "fr": "Il trouva ici, par écrit, le livre de règles qu’il cherchait. Il resta trois ans à copier et à apprendre le sanskrit."
+    }
+   },
+   {
+    "lon": 80.4,
+    "lat": 8.35,
+    "nome": {
+     "pt": "Anuradhapura, Sri Lanka",
+     "en": "Anuradhapura, Sri Lanka",
+     "es": "Anuradhapura, Sri Lanka",
+     "fr": "Anuradhapura, Sri Lanka"
+    },
+    "data": {
+     "pt": "c. 409–411",
+     "en": "c. 409–411",
+     "es": "c. 409–411",
+     "fr": "c. 409–411"
+    },
+    "texto": {
+     "pt": "Dois anos na ilha. Diante de um leque de seda branca, como os da China, chorou.",
+     "en": "Two years on the island. Before a white silk fan like those of China, he wept.",
+     "es": "Dos años en la isla. Ante un abanico de seda blanca, como los de China, lloró.",
+     "fr": "Deux ans sur l’île. Devant un éventail de soie blanche, comme ceux de Chine, il pleura."
+    }
+   },
+   {
+    "lon": 105.8,
+    "lat": -6.0,
+    "nome": {
+     "pt": "Yepoti: Java ou Sumatra?",
+     "en": "Yepoti: Java or Sumatra?",
+     "es": "Yepoti: ¿Java o Sumatra?",
+     "fr": "Yepoti : Java ou Sumatra ?"
+    },
+    "data": {
+     "pt": "411–412",
+     "en": "411–412",
+     "es": "411–412",
+     "fr": "411–412"
+    },
+    "texto": {
+     "pt": "Esperou cinco meses por outro navio. O lugar é discutido: o ponto só mostra a dúvida.",
+     "en": "He waited five months for another ship. The place is debated: the marker only shows the doubt.",
+     "es": "Esperó cinco meses otro barco. El lugar se discute: el punto solo muestra la duda.",
+     "fr": "Il attendit cinq mois un autre navire. Le lieu est débattu : le point ne montre que le doute."
+    }
+   },
+   {
+    "lon": 120.6,
+    "lat": 36.1,
+    "nome": {
+     "pt": "Monte Lao",
+     "en": "Mount Lao",
+     "es": "Monte Lao",
+     "fr": "Mont Lao"
+    },
+    "data": {
+     "pt": "412",
+     "en": "412",
+     "es": "412",
+     "fr": "412"
+    },
+    "texto": {
+     "pt": "Desembarcou aqui, com água e comida no fim. O navio ia para Guangzhou, mais de mil quilômetros ao sul.",
+     "en": "He landed here, with water and food almost gone. The ship had been bound for Guangzhou, over a thousand kilometres to the south.",
+     "es": "Desembarcó aquí, con el agua y la comida casi agotadas. El barco iba a Guangzhou, más de mil kilómetros al sur.",
+     "fr": "Il débarqua ici, à court d’eau et de vivres. Le navire allait à Guangzhou, plus de mille kilomètres au sud."
+    }
+   }
+  ],
+  "ibn-fadlan": [
+   {
+    "lon": 44.4,
+    "lat": 33.3,
+    "nome": {
+     "pt": "Bagdá",
+     "en": "Baghdad",
+     "es": "Bagdad",
+     "fr": "Bagdad"
+    },
+    "data": {
+     "pt": "21 de junho de 921",
+     "en": "21 June 921",
+     "es": "21 de junio de 921",
+     "fr": "21 juin 921"
+    },
+    "texto": {
+     "pt": "A embaixada do califa al-Muqtadir saiu daqui. Ibn Fadlan levava a carta e os presentes.",
+     "en": "The embassy of Caliph al-Muqtadir left here. Ibn Fadlan carried the letter and the gifts.",
+     "es": "La embajada del califa al-Muqtadir salió de aquí. Ibn Fadlan llevaba la carta y los regalos.",
+     "fr": "L’ambassade du calife al-Muqtadir partit d’ici. Ibn Fadlan portait la lettre et les présents."
+    }
+   },
+   {
+    "lon": 64.42,
+    "lat": 39.77,
+    "nome": {
+     "pt": "Bukhara",
+     "en": "Bukhara",
+     "es": "Bujará",
+     "fr": "Boukhara"
+    },
+    "data": {
+     "pt": "921",
+     "en": "921",
+     "es": "921",
+     "fr": "921"
+    },
+    "texto": {
+     "pt": "Esperou 28 dias pelos 4.000 dinares da fortaleza. Seguiu sem eles.",
+     "en": "He waited 28 days for the 4,000 dinars for the fortress. He went on without them.",
+     "es": "Esperó 28 días los 4.000 dinares de la fortaleza. Siguió sin ellos.",
+     "fr": "Il attendit 28 jours les 4 000 dinars de la forteresse. Il repartit sans eux."
+    }
+   },
+   {
+    "lon": 59.15,
+    "lat": 42.3,
+    "nome": {
+     "pt": "Gurganj",
+     "en": "Gurganj",
+     "es": "Gurganj",
+     "fr": "Gourgandj"
+    },
+    "data": {
+     "pt": "Inverno de 921 a 922",
+     "en": "Winter 921 to 922",
+     "es": "Invierno de 921 a 922",
+     "fr": "Hiver 921-922"
+    },
+    "texto": {
+     "pt": "O rio congelou por três meses, e a barba dele virava gelo ao sair do banho. Partiu em 4 de março.",
+     "en": "The river froze for three months, and his beard turned to ice when he left the baths. He set out on 4 March.",
+     "es": "El río se heló tres meses, y la barba se le volvía hielo al salir del baño. Partió el 4 de marzo.",
+     "fr": "Le fleuve gela trois mois et sa barbe se changeait en glace au sortir du bain. Il partit le 4 mars."
+    }
+   },
+   {
+    "lon": 49.0,
+    "lat": 54.7,
+    "nome": {
+     "pt": "Búlgaros do Volga",
+     "en": "Volga Bulghars",
+     "es": "Búlgaros del Volga",
+     "fr": "Bulgares de la Volga"
+    },
+    "data": {
+     "pt": "12 de maio de 922",
+     "en": "12 May 922",
+     "es": "12 de mayo de 922",
+     "fr": "12 mai 922"
+    },
+    "texto": {
+     "pt": "Leu a carta do califa diante do rei, que cobrou dele os 4.000 dinares. Nesta região viu os rus. Ponto aproximado.",
+     "en": "He read the caliph’s letter before the king, who demanded the 4,000 dinars from him. In this region he saw the Rus. Approximate point.",
+     "es": "Leyó la carta del califa ante el rey, que le reclamó los 4.000 dinares. En esta región vio a los rus. Punto aproximado.",
+     "fr": "Il lut la lettre du calife devant le roi, qui lui réclama les 4 000 dinars. Dans cette région, il vit les Rus. Point approximatif."
+    }
+   }
+  ],
+  "ibn-jubayr": [
+   {
+    "lon": 29.9,
+    "lat": 31.2,
+    "nome": {
+     "pt": "Alexandria",
+     "en": "Alexandria",
+     "es": "Alejandría",
+     "fr": "Alexandrie"
+    },
+    "data": {
+     "pt": "26 de março de 1183",
+     "en": "26 March 1183",
+     "es": "26 de marzo de 1183",
+     "fr": "26 mars 1183"
+    },
+    "texto": {
+     "pt": "Na alfândega, os funcionários revistaram até a cintura dos peregrinos. Muito depois, morreu nesta cidade, em 1217.",
+     "en": "At the customs house officials searched the pilgrims down to their waistbands. Long afterwards, in 1217, he died in this city.",
+     "es": "En la aduana, los funcionarios registraron a los peregrinos hasta la cintura. Mucho después, en 1217, murió en esta ciudad.",
+     "fr": "À la douane, les agents fouillèrent les pèlerins jusqu’à la ceinture. Bien plus tard, en 1217, il mourut dans cette ville."
+    }
+   },
+   {
+    "lon": 39.83,
+    "lat": 21.42,
+    "nome": {
+     "pt": "Meca",
+     "en": "Mecca",
+     "es": "La Meca",
+     "fr": "La Mecque"
+    },
+    "data": {
+     "pt": "Agosto de 1183 a abril de 1184",
+     "en": "August 1183 to April 1184",
+     "es": "Agosto de 1183 a abril de 1184",
+     "fr": "Août 1183 à avril 1184"
+    },
+    "texto": {
+     "pt": "Ficou mais de oito meses. É a parte mais longa do diário.",
+     "en": "He stayed more than eight months. It is the longest part of the diary.",
+     "es": "Se quedó más de ocho meses. Es la parte más larga del diario.",
+     "fr": "Il resta plus de huit mois. C’est la partie la plus longue du journal."
+    }
+   },
+   {
+    "lon": 44.4,
+    "lat": 33.3,
+    "nome": {
+     "pt": "Bagdá",
+     "en": "Baghdad",
+     "es": "Bagdad",
+     "fr": "Bagdad"
+    },
+    "data": {
+     "pt": "1184",
+     "en": "1184",
+     "es": "1184",
+     "fr": "1184"
+    },
+    "texto": {
+     "pt": "Decepcionou-se: da antiga capital, escreveu, sobrava quase só o nome.",
+     "en": "He was disappointed: of the old capital, he wrote, little but the name was left.",
+     "es": "Se decepcionó: de la antigua capital, escribió, quedaba casi solo el nombre.",
+     "fr": "Il fut déçu : de l’ancienne capitale, écrivit-il, il ne restait guère que le nom."
+    }
+   },
+   {
+    "lon": 36.3,
+    "lat": 33.51,
+    "nome": {
+     "pt": "Damasco",
+     "en": "Damascus",
+     "es": "Damasco",
+     "fr": "Damas"
+    },
+    "data": {
+     "pt": "5 de julho de 1184",
+     "en": "5 July 1184",
+     "es": "5 de julio de 1184",
+     "fr": "5 juillet 1184"
+    },
+    "texto": {
+     "pt": "Passou aqui mais de dois meses. Na saída, cruzou com cativos francos trazidos pelo exército de Saladino.",
+     "en": "He spent more than two months here. On leaving he passed Frankish captives brought in by Saladin’s army.",
+     "es": "Pasó aquí más de dos meses. Al salir se cruzó con cautivos francos que traía el ejército de Saladino.",
+     "fr": "Il y passa plus de deux mois. En partant, il croisa des captifs francs amenés par l’armée de Saladin."
+    }
+   },
+   {
+    "lon": 35.07,
+    "lat": 32.92,
+    "nome": {
+     "pt": "Acre",
+     "en": "Acre",
+     "es": "Acre",
+     "fr": "Acre"
+    },
+    "data": {
+     "pt": "Setembro e outubro de 1184",
+     "en": "September and October 1184",
+     "es": "Septiembre y octubre de 1184",
+     "fr": "Septembre et octobre 1184"
+    },
+    "texto": {
+     "pt": "No porto dos cruzados, viu cativos muçulmanos com ferros nos pés. Embarcou num navio cristão.",
+     "en": "In the crusader port he saw Muslim captives with irons on their feet. He sailed on a Christian ship.",
+     "es": "En el puerto de los cruzados vio cautivos musulmanes con hierros en los pies. Embarcó en un barco cristiano.",
+     "fr": "Dans le port des croisés, il vit des captifs musulmans aux fers. Il embarqua sur un navire chrétien."
+    }
+   },
+   {
+    "lon": 15.55,
+    "lat": 38.19,
+    "nome": {
+     "pt": "Messina",
+     "en": "Messina",
+     "es": "Mesina",
+     "fr": "Messine"
+    },
+    "data": {
+     "pt": "Dezembro de 1184",
+     "en": "December 1184",
+     "es": "Diciembre de 1184",
+     "fr": "Décembre 1184"
+    },
+    "texto": {
+     "pt": "A ventania jogou o navio contra a costa. O rei Guilherme II mandou pagar os barqueiros que tiraram os passageiros pobres de bordo.",
+     "en": "A gale drove the ship ashore. King William II paid the boatmen who took the poor passengers off.",
+     "es": "El vendaval arrojó el barco contra la costa. El rey Guillermo II mandó pagar a los barqueros que sacaron a los pasajeros pobres.",
+     "fr": "La tempête jeta le navire à la côte. Le roi Guillaume II fit payer les bateliers qui débarquèrent les passagers pauvres."
+    }
+   }
+  ],
+  "enrique-of-malacca": [
+   {
+    "lon": 102.25,
+    "lat": 2.19,
+    "nome": {
+     "pt": "Malaca",
+     "en": "Malacca",
+     "es": "Malaca",
+     "fr": "Malacca"
+    },
+    "data": {
+     "pt": "Provavelmente 1511",
+     "en": "Probably 1511",
+     "es": "Probablemente 1511",
+     "fr": "Probablement 1511"
+    },
+    "texto": {
+     "pt": "Magalhães o capturou ou comprou aqui e o levou para a Europa. A rota dessa viagem não foi registrada.",
+     "en": "Magellan captured or bought him here and took him to Europe. The route of that journey was not recorded.",
+     "es": "Magallanes lo capturó o lo compró aquí y lo llevó a Europa. La ruta de ese viaje no quedó registrada.",
+     "fr": "Magellan le captura ou l’acheta ici et l’emmena en Europe. La route de ce voyage n’a pas été consignée."
+    }
+   },
+   {
+    "lon": -5.99,
+    "lat": 37.39,
+    "nome": {
+     "pt": "Sevilha",
+     "en": "Seville",
+     "es": "Sevilla",
+     "fr": "Séville"
+    },
+    "data": {
+     "pt": "24 de agosto de 1519",
+     "en": "24 August 1519",
+     "es": "24 de agosto de 1519",
+     "fr": "24 août 1519"
+    },
+    "texto": {
+     "pt": "No testamento, Magalhães mandou que Enrique ficasse livre quando ele morresse.",
+     "en": "In his will, Magellan ordered that Enrique should be free when he himself died.",
+     "es": "En su testamento, Magallanes mandó que Enrique quedara libre cuando él muriera.",
+     "fr": "Dans son testament, Magellan ordonna qu’Enrique soit libre à sa mort."
+    }
+   },
+   {
+    "lon": 125.07,
+    "lat": 9.93,
+    "nome": {
+     "pt": "Limasawa",
+     "en": "Limasawa",
+     "es": "Limasawa",
+     "fr": "Limasawa"
+    },
+    "data": {
+     "pt": "28 de março de 1521",
+     "en": "28 March 1521",
+     "es": "28 de marzo de 1521",
+     "fr": "28 mars 1521"
+    },
+    "texto": {
+     "pt": "Enrique falou com homens num barco, e eles o entenderam na hora. É a ilha que Pigafetta chama de Mazaua, na identificação mais comum.",
+     "en": "Enrique spoke to men in a boat, and they understood him at once. This is the island Pigafetta calls Mazaua, as usually identified.",
+     "es": "Enrique habló con hombres de un barco, y lo entendieron enseguida. Es la isla que Pigafetta llama Mazaua, en la identificación más común.",
+     "fr": "Enrique parla à des hommes dans une barque, et ils le comprirent aussitôt. C’est l’île que Pigafetta appelle Mazaua, selon l’identification la plus courante."
+    }
+   },
+   {
+    "lon": 123.9,
+    "lat": 10.3,
+    "nome": {
+     "pt": "Cebu",
+     "en": "Cebu",
+     "es": "Cebú",
+     "fr": "Cebu"
+    },
+    "data": {
+     "pt": "7 de abril a 1º de maio de 1521",
+     "en": "7 April to 1 May 1521",
+     "es": "7 de abril a 1 de mayo de 1521",
+     "fr": "7 avril au 1er mai 1521"
+    },
+    "texto": {
+     "pt": "Foi o intérprete junto ao rei. Morto Magalhães, negaram-lhe a liberdade. Depois do ataque no banquete, não há mais registro dele.",
+     "en": "He was the interpreter before the king. With Magellan dead, they denied him his freedom. After the attack at the banquet there is no further record of him.",
+     "es": "Fue el intérprete ante el rey. Muerto Magallanes, le negaron la libertad. Tras el ataque en el banquete no hay más registro de él.",
+     "fr": "Il fut l’interprète auprès du roi. Magellan mort, on lui refusa la liberté. Après l’attaque du banquet, on perd sa trace."
+    }
+   }
+  ],
+  "isabel-barreto": [
+   {
+    "lon": -139.1,
+    "lat": -9.95,
+    "nome": {
+     "pt": "Tahuata, Marquesas",
+     "en": "Tahuata, Marquesas",
+     "es": "Tahuata, Marquesas",
+     "fr": "Tahuata, Marquises"
+    },
+    "data": {
+     "pt": "Julho de 1595",
+     "en": "July 1595",
+     "es": "Julio de 1595",
+     "fr": "Juillet 1595"
+    },
+    "texto": {
+     "pt": "Os soldados atiraram nos moradores desde o primeiro dia. O relato espanhol fala em 200 mortos.",
+     "en": "The soldiers fired on the islanders from the first day. The Spanish account speaks of 200 dead.",
+     "es": "Los soldados dispararon contra los habitantes desde el primer día. El relato español habla de 200 muertos.",
+     "fr": "Les soldats tirèrent sur les habitants dès le premier jour. Le récit espagnol parle de 200 morts."
+    }
+   },
+   {
+    "lon": 165.85,
+    "lat": -10.7,
+    "nome": {
+     "pt": "Santa Cruz (Nendö)",
+     "en": "Santa Cruz (Nendö)",
+     "es": "Santa Cruz (Nendö)",
+     "fr": "Santa Cruz (Nendö)"
+    },
+    "data": {
+     "pt": "Setembro a novembro de 1595",
+     "en": "September to November 1595",
+     "es": "Septiembre a noviembre de 1595",
+     "fr": "Septembre à novembre 1595"
+    },
+    "texto": {
+     "pt": "Soldados assassinaram o chefe Malope. Mendaña morreu em 18 de outubro, e Isabel passou a governar.",
+     "en": "Soldiers murdered the chief Malope. Mendaña died on 18 October, and Isabel took over as governor.",
+     "es": "Unos soldados asesinaron al jefe Malope. Mendaña murió el 18 de octubre, e Isabel pasó a gobernar.",
+     "fr": "Des soldats assassinèrent le chef Malope. Mendaña mourut le 18 octobre et Isabel prit le gouvernement."
+    }
+   },
+   {
+    "lon": 161.9,
+    "lat": -10.6,
+    "nome": {
+     "pt": "Makira (San Cristóbal)",
+     "en": "Makira (San Cristóbal)",
+     "es": "Makira (San Cristóbal)",
+     "fr": "Makira (San Cristóbal)"
+    },
+    "data": {
+     "pt": "Novembro de 1595",
+     "en": "November 1595",
+     "es": "Noviembre de 1595",
+     "fr": "Novembre 1595"
+    },
+    "texto": {
+     "pt": "Isabel mandou procurar aqui o Santa Isabel, sumido em setembro. Não acharam terra em dois dias e seguiram para Manila.",
+     "en": "Isabel ordered a search here for the Santa Isabel, missing since September. After two days without sighting land they made for Manila.",
+     "es": "Isabel mandó buscar aquí el Santa Isabel, perdido en septiembre. Tras dos días sin ver tierra, siguieron hacia Manila.",
+     "fr": "Isabel fit chercher ici le Santa Isabel, disparu en septembre. Après deux jours sans voir de terre, ils mirent le cap sur Manille."
+    }
+   },
+   {
+    "lon": 120.9,
+    "lat": 14.48,
+    "nome": {
+     "pt": "Cavite, Manila",
+     "en": "Cavite, Manila",
+     "es": "Cavite, Manila",
+     "fr": "Cavite, Manille"
+    },
+    "data": {
+     "pt": "Fevereiro de 1596",
+     "en": "February 1596",
+     "es": "Febrero de 1596",
+     "fr": "Février 1596"
+    },
+    "texto": {
+     "pt": "O navio chegou com cerca de 100 pessoas vivas. Em maio, ela se casou com Fernando de Castro.",
+     "en": "The ship arrived with about 100 people alive. In May she married Fernando de Castro.",
+     "es": "El barco llegó con unas 100 personas vivas. En mayo se casó con Fernando de Castro.",
+     "fr": "Le navire arriva avec une centaine de survivants. En mai, elle épousa Fernando de Castro."
+    }
+   },
+   {
+    "lon": -75.32,
+    "lat": -13.28,
+    "nome": {
+     "pt": "Castrovirreyna",
+     "en": "Castrovirreyna",
+     "es": "Castrovirreyna",
+     "fr": "Castrovirreyna"
+    },
+    "data": {
+     "pt": "3 de setembro de 1612",
+     "en": "3 September 1612",
+     "es": "3 de septiembre de 1612",
+     "fr": "3 septembre 1612"
+    },
+    "texto": {
+     "pt": "Fez aqui o testamento, em julho, e morreu em setembro.",
+     "en": "She made her will here in July and died in September.",
+     "es": "Hizo aquí el testamento, en julio, y murió en septiembre.",
+     "fr": "Elle y fit son testament en juillet et mourut en septembre."
+    }
+   }
+  ],
+  "nobu-shirase": [
+   {
+    "lon": 172.1,
+    "lat": -74.27,
+    "nome": {
+     "pt": "O gelo fecha o caminho",
+     "en": "The ice closes the way",
+     "es": "El hielo cierra el paso",
+     "fr": "La glace ferme la route"
+    },
+    "data": {
+     "pt": "Março de 1911",
+     "en": "March 1911",
+     "es": "Marzo de 1911",
+     "fr": "Mars 1911"
+    },
+    "texto": {
+     "pt": "A 74°16′ S, tarde demais na estação, o navio teve de recuar para a Austrália.",
+     "en": "At 74°16′ S, too late in the season, the ship had to fall back to Australia.",
+     "es": "A 74°16′ S, demasiado tarde en la temporada, el barco tuvo que retroceder a Australia.",
+     "fr": "Par 74°16′ S, trop tard dans la saison, le navire dut se replier vers l’Australie."
+    }
+   },
+   {
+    "lon": 151.2,
+    "lat": -33.87,
+    "nome": {
+     "pt": "Sydney",
+     "en": "Sydney",
+     "es": "Sídney",
+     "fr": "Sydney"
+    },
+    "data": {
+     "pt": "1º de maio a 19 de novembro de 1911",
+     "en": "1 May to 19 November 1911",
+     "es": "1 de mayo a 19 de noviembre de 1911",
+     "fr": "1er mai au 19 novembre 1911"
+    },
+    "texto": {
+     "pt": "Passaram o inverno acampados num parque. O geólogo Edgeworth David os defendeu e ganhou de Shirase uma espada.",
+     "en": "They spent the winter camped in a park. The geologist Edgeworth David stood up for them, and Shirase gave him a sword.",
+     "es": "Pasaron el invierno acampados en un parque. El geólogo Edgeworth David los defendió y Shirase le regaló una espada.",
+     "fr": "Ils passèrent l’hiver à camper dans un parc. Le géologue Edgeworth David les défendit, et Shirase lui offrit un sabre."
+    }
+   },
+   {
+    "lon": -164.4,
+    "lat": -78.55,
+    "nome": {
+     "pt": "Baía das Baleias",
+     "en": "Bay of Whales",
+     "es": "Bahía de las Ballenas",
+     "fr": "Baie des Baleines"
+    },
+    "data": {
+     "pt": "16 de janeiro de 1912",
+     "en": "16 January 1912",
+     "es": "16 de enero de 1912",
+     "fr": "16 janvier 1912"
+    },
+    "texto": {
+     "pt": "Encontraram o Fram, que esperava Amundsen voltar do polo.",
+     "en": "They found the Fram, waiting for Amundsen to return from the pole.",
+     "es": "Encontraron el Fram, que esperaba a que Amundsen volviera del polo.",
+     "fr": "Ils trouvèrent le Fram, qui attendait le retour d’Amundsen du pôle."
+    }
+   },
+   {
+    "lon": -156.6,
+    "lat": -80.08,
+    "nome": {
+     "pt": "80°05′ S",
+     "en": "80°05′ S",
+     "es": "80°05′ S",
+     "fr": "80°05′ S"
+    },
+    "data": {
+     "pt": "28 de janeiro de 1912",
+     "en": "28 January 1912",
+     "es": "28 de enero de 1912",
+     "fr": "28 janvier 1912"
+    },
+    "texto": {
+     "pt": "Shirase, Takeda, Miisho, Yamabe e Hanamori fincaram a bandeira e voltaram. Estavam sobre uma plataforma de gelo, não sobre terra.",
+     "en": "Shirase, Takeda, Miisho, Yamabe and Hanamori planted the flag and turned back. They were on an ice shelf, not on land.",
+     "es": "Shirase, Takeda, Miisho, Yamabe y Hanamori plantaron la bandera y regresaron. Estaban sobre una plataforma de hielo, no sobre tierra.",
+     "fr": "Shirase, Takeda, Miisho, Yamabe et Hanamori plantèrent le drapeau et firent demi-tour. Ils étaient sur une plate-forme de glace, non sur la terre."
+    }
+   }
+  ],
+  "naomi-uemura": [
+   {
+    "lon": 86.93,
+    "lat": 27.99,
+    "nome": {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    "data": {
+     "pt": "11 de maio de 1970",
+     "en": "11 May 1970",
+     "es": "11 de mayo de 1970",
+     "fr": "11 mai 1970"
+    },
+    "texto": {
+     "pt": "Com Matsuura Teruo, foi um dos primeiros japoneses no cume.",
+     "en": "With Matsuura Teruo, he was one of the first Japanese on the summit.",
+     "es": "Con Matsuura Teruo, fue uno de los primeros japoneses en la cumbre.",
+     "fr": "Avec Matsuura Teruo, il fut l’un des premiers Japonais au sommet."
+    }
+   },
+   {
+    "lon": -70.6,
+    "lat": 77.79,
+    "nome": {
+     "pt": "Siorapaluk",
+     "en": "Siorapaluk",
+     "es": "Siorapaluk",
+     "fr": "Siorapaluk"
+    },
+    "data": {
+     "pt": "1972",
+     "en": "1972",
+     "es": "1972",
+     "fr": "1972"
+    },
+    "texto": {
+     "pt": "Morou cerca de dez meses nesta aldeia. Os Inuit o ensinaram a guiar cães e a viver no frio.",
+     "en": "He lived for about ten months in this village. The Inuit taught him to drive dogs and to live in the cold.",
+     "es": "Vivió unos diez meses en esta aldea. Los inuit le enseñaron a guiar perros y a vivir en el frío.",
+     "fr": "Il vécut environ dix mois dans ce village. Les Inuits lui apprirent à mener des chiens et à vivre dans le froid."
+    }
+   },
+   {
+    "lon": -51.1,
+    "lat": 69.22,
+    "nome": {
+     "pt": "Ilulissat",
+     "en": "Ilulissat",
+     "es": "Ilulissat",
+     "fr": "Ilulissat"
+    },
+    "data": {
+     "pt": "Dezembro de 1974",
+     "en": "December 1974",
+     "es": "Diciembre de 1974",
+     "fr": "Décembre 1974"
+    },
+    "texto": {
+     "pt": "Partiu daqui com os cães, sete meses depois de se casar com Kimiko.",
+     "en": "He set out from here with his dogs, seven months after marrying Kimiko.",
+     "es": "Partió de aquí con los perros, siete meses después de casarse con Kimiko.",
+     "fr": "Il partit d’ici avec ses chiens, sept mois après avoir épousé Kimiko."
+    }
+   },
+   {
+    "lon": -162.6,
+    "lat": 66.9,
+    "nome": {
+     "pt": "Kotzebue",
+     "en": "Kotzebue",
+     "es": "Kotzebue",
+     "fr": "Kotzebue"
+    },
+    "data": {
+     "pt": "Maio de 1976",
+     "en": "May 1976",
+     "es": "Mayo de 1976",
+     "fr": "Mai 1976"
+    },
+    "texto": {
+     "pt": "Fim da viagem de 12.000 km, a mais longa viagem solitária de trenó registrada até então.",
+     "en": "End of the 12,000 km journey, the longest solo sled journey recorded until then.",
+     "es": "Fin del viaje de 12.000 km, el viaje en trineo en solitario más largo registrado hasta entonces.",
+     "fr": "Fin du voyage de 12 000 km, le plus long voyage solitaire en traîneau enregistré jusqu’alors."
+    }
+   },
+   {
+    "lon": 0,
+    "lat": 90,
+    "nome": {
+     "pt": "Polo Norte",
+     "en": "North Pole",
+     "es": "Polo Norte",
+     "fr": "Pôle Nord"
+    },
+    "data": {
+     "pt": "Primavera de 1978",
+     "en": "Spring 1978",
+     "es": "Primavera de 1978",
+     "fr": "Printemps 1978"
+    },
+    "texto": {
+     "pt": "Chegou em 29 de abril, segundo a maioria das fontes; a revista TIME deu 1º de maio.",
+     "en": "He arrived on 29 April, according to most sources; TIME magazine gave 1 May.",
+     "es": "Llegó el 29 de abril, según la mayoría de las fuentes; la revista TIME dio el 1 de mayo.",
+     "fr": "Il arriva le 29 avril, selon la plupart des sources ; le magazine TIME donna le 1er mai."
+    }
+   },
+   {
+    "lon": -151.0,
+    "lat": 63.07,
+    "nome": {
+     "pt": "Denali",
+     "en": "Denali",
+     "es": "Denali",
+     "fr": "Denali"
+    },
+    "data": {
+     "pt": "1970 e fevereiro de 1984",
+     "en": "1970 and February 1984",
+     "es": "1970 y febrero de 1984",
+     "fr": "1970 et février 1984"
+    },
+    "texto": {
+     "pt": "Subiu sozinho duas vezes. Na segunda, no inverno, chegou ao cume em 12 de fevereiro e desapareceu na descida.",
+     "en": "He climbed it alone twice. The second time, in winter, he reached the summit on 12 February and vanished on the way down.",
+     "es": "Lo subió solo dos veces. La segunda, en invierno, llegó a la cumbre el 12 de febrero y desapareció en el descenso.",
+     "fr": "Il le gravit seul deux fois. La seconde, en hiver, il atteignit le sommet le 12 février et disparut à la descente."
+    }
+   }
+  ],
+  "therese-of-bavaria": [
+   {
+    "lon": -48.5,
+    "lat": -1.45,
+    "nome": {
+     "pt": "Belém",
+     "en": "Belém",
+     "es": "Belém",
+     "fr": "Belém"
+    },
+    "data": {
+     "pt": "26 de junho de 1888",
+     "en": "26 June 1888",
+     "es": "26 de junio de 1888",
+     "fr": "26 juin 1888"
+    },
+    "texto": {
+     "pt": "Desembarcou aqui com três acompanhantes, sob nome falso.",
+     "en": "She landed here with three companions, under a false name.",
+     "es": "Desembarcó aquí con tres acompañantes, con nombre falso.",
+     "fr": "Elle débarqua ici avec trois compagnons, sous un faux nom."
+    }
+   },
+   {
+    "lon": -60.02,
+    "lat": -3.1,
+    "nome": {
+     "pt": "Manaus",
+     "en": "Manaus",
+     "es": "Manaos",
+     "fr": "Manaus"
+    },
+    "data": {
+     "pt": "Julho de 1888",
+     "en": "July 1888",
+     "es": "Julio de 1888",
+     "fr": "Juillet 1888"
+    },
+    "texto": {
+     "pt": "Contratou Maximiliano Roberto, que falava 15 línguas indígenas.",
+     "en": "She hired Maximiliano Roberto, who spoke 15 Indigenous languages.",
+     "es": "Contrató a Maximiliano Roberto, que hablaba 15 lenguas indígenas.",
+     "fr": "Elle engagea Maximiliano Roberto, qui parlait 15 langues autochtones."
+    }
+   },
+   {
+    "lon": -43.2,
+    "lat": -22.9,
+    "nome": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "data": {
+     "pt": "Agosto de 1888",
+     "en": "August 1888",
+     "es": "Agosto de 1888",
+     "fr": "Août 1888"
+    },
+    "texto": {
+     "pt": "Chegou três meses depois da Abolição e aprovou a lei.",
+     "en": "She arrived three months after slavery was abolished, and approved of the law.",
+     "es": "Llegó tres meses después de la abolición de la esclavitud y aprobó la ley.",
+     "fr": "Elle arriva trois mois après l’abolition de l’esclavage et approuva la loi."
+    }
+   },
+   {
+    "lon": -40.95,
+    "lat": -19.45,
+    "nome": {
+     "pt": "Mutum, rio Doce",
+     "en": "Mutum, Doce River",
+     "es": "Mutum, río Doce",
+     "fr": "Mutum, rio Doce"
+    },
+    "data": {
+     "pt": "1º de setembro de 1888",
+     "en": "1 September 1888",
+     "es": "1 de septiembre de 1888",
+     "fr": "1er septembre 1888"
+    },
+    "texto": {
+     "pt": "Encontrou mais de 20 Borum num aldeamento do governo. Discordou de um fazendeiro que queria matá-los. Ponto aproximado.",
+     "en": "She met more than 20 Borum in a government settlement. She disagreed with a farmer who wanted to kill them. Approximate point.",
+     "es": "Encontró a más de 20 Borum en un asentamiento del gobierno. Discrepó de un hacendado que quería matarlos. Punto aproximado.",
+     "fr": "Elle rencontra plus de 20 Borum dans un établissement du gouvernement. Elle s’opposa à un fermier qui voulait les tuer. Point approximatif."
+    }
+   },
+   {
+    "lon": -76.95,
+    "lat": -12.1,
+    "nome": {
+     "pt": "Pachacámac e Ancón",
+     "en": "Pachacámac and Ancón",
+     "es": "Pachacámac y Ancón",
+     "fr": "Pachacámac et Ancón"
+    },
+    "data": {
+     "pt": "Setembro de 1898",
+     "en": "September 1898",
+     "es": "Septiembre de 1898",
+     "fr": "Septembre 1898"
+    },
+    "texto": {
+     "pt": "Levou 32 crânios e uma múmia destes cemitérios, perto de Lima. Não se sabe se os crânios ainda existem.",
+     "en": "She took 32 skulls and a mummy from these cemeteries, near Lima. It is not known whether the skulls still exist.",
+     "es": "Se llevó 32 cráneos y una momia de estos cementerios, cerca de Lima. No se sabe si los cráneos aún existen.",
+     "fr": "Elle emporta 32 crânes et une momie de ces cimetières, près de Lima. On ignore si les crânes existent encore."
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,1685 @@
+{
+ "v": 1,
+ "feito": "2026-12-27",
+ "eventos": [
+  {
+   "id": "lt-e01",
+   "n": "pardo",
+   "d": "1882-09-20",
+   "k": "nasc",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Nasce Luis Pardo, em Santiago, no Chile. Em 1916, ele levaria o Yelcho à ilha Elefante e traria os 22 homens de Shackleton.",
+    "Luis Pardo is born in Santiago, Chile. In 1916 he would take the Yelcho to Elephant Island and bring back Shackleton’s 22 men.",
+    "Nace Luis Pardo, en Santiago de Chile. En 1916 llevaría la Yelcho a la isla Elefante y traería a los 22 hombres de Shackleton.",
+    "Naissance de Luis Pardo, à Santiago, au Chili. En 1916, il mènera le Yelcho à l’île de l’Éléphant et ramènera les 22 hommes de Shackleton."
+   ],
+   "h": [
+    "Nasce Luis Pardo",
+    "Luis Pardo is born",
+    "Nace Luis Pardo",
+    "Naissance de Luis Pardo"
+   ],
+   "lx": [
+    "Nasce Luis Pardo, em Santiago, no Chile. Em 1916, ele levaria o Yelcho à ilha Elefante e traria os 22 homens de Shackleton.\n\nLuis Pardo nasceu em Santiago, filho de Fernando Pardo Tagle, capitão de cavalaria que tinha lutado na Guerra do Pacífico. Em julho de 1900, entrou na escola de pilotos, que funcionava a bordo da corveta Abtao, em Coquimbo. Passou pela marinha mercante e ingressou na Marinha de guerra em 27 de junho de 1906, como piloto de terceira classe.\n\nEm 1910, promovido a segunda classe, foi para a base de Magalhães, em Punta Arenas. Ali serviu nas escampavias: vapores pequenos que abasteciam faróis e cuidavam das boias.",
+    "Luis Pardo is born in Santiago, Chile. In 1916 he would take the Yelcho to Elephant Island and bring back Shackleton’s 22 men.\n\nLuis Pardo was born in Santiago, the son of Fernando Pardo Tagle, a cavalry captain who had fought in the War of the Pacific. In July 1900 he entered the school for pilots, held aboard the corvette Abtao at Coquimbo. He spent time in the merchant service and joined the Navy on 27 June 1906 as a pilot, third class.\n\nIn 1910, promoted to second class, he was sent to the Magallanes station at Punta Arenas. There he served in the escampavías: small steamers that supplied lighthouses and tended buoys.",
+    "Nace Luis Pardo, en Santiago de Chile. En 1916 llevaría la Yelcho a la isla Elefante y traería a los 22 hombres de Shackleton.\n\nLuis Pardo nació en Santiago, hijo de Fernando Pardo Tagle, capitán de caballería que había combatido en la Guerra del Pacífico. En julio de 1900 entró en la escuela de pilotines, que funcionaba a bordo de la corbeta Abtao, en Coquimbo. Pasó por la marina mercante e ingresó en la Armada el 27 de junio de 1906, como piloto tercero.\n\nEn 1910, ascendido a piloto segundo, fue destinado al apostadero de Magallanes, en Punta Arenas. Allí sirvió en las escampavías: vapores pequeños que abastecían faros y cuidaban las boyas.",
+    "Naissance de Luis Pardo, à Santiago, au Chili. En 1916, il mènera le Yelcho à l’île de l’Éléphant et ramènera les 22 hommes de Shackleton.\n\nLuis Pardo naquit à Santiago, fils de Fernando Pardo Tagle, capitaine de cavalerie qui avait combattu dans la guerre du Pacifique. En juillet 1900, il entra à l’école de pilotes, installée à bord de la corvette Abtao, à Coquimbo. Il passa par la marine marchande et rejoignit la marine de guerre le 27 juin 1906, comme pilote de troisième classe.\n\nEn 1910, promu en deuxième classe, il fut affecté à la station de Magallanes, à Punta Arenas. Il y servit sur les escampavías : de petits vapeurs qui ravitaillaient les phares et entretenaient les bouées."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luis-pardo",
+     "n": [
+      "Luis Pardo",
+      "Luis Pardo",
+      "Luis Pardo",
+      "Luis Pardo"
+     ]
+    },
+    {
+     "u": "/explorers/ernest-shackleton",
+     "n": [
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton"
+     ]
+    },
+    {
+     "u": "/historic-expeditions/endurance",
+     "n": [
+      "Endurance",
+      "Endurance",
+      "Endurance",
+      "Endurance"
+     ]
+    }
+   ],
+   "img": "Pardo y los británicos rescatados.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de um grupo de cerca de vinte homens de pé diante de um prédio claro com portas altas; no centro, um homem de bigode com quepe e casaco naval escuro de botões; em volta, homens de barba, com malhas, gorros e roupas gastas",
+    "Old photograph of about twenty men standing in front of a pale building with tall doors; in the centre, a man with a moustache in a naval cap and dark buttoned coat; around him, bearded men in jerseys, woollen caps and worn clothes",
+    "Foto antigua de un grupo de unos veinte hombres de pie ante un edificio claro de puertas altas; en el centro, un hombre de bigote con gorra y abrigo naval oscuro con botones; alrededor, hombres con barba, jerséis, gorros y ropa gastada",
+    "Photo ancienne d’une vingtaine d’hommes debout devant un bâtiment clair aux hautes portes ; au centre, un homme moustachu en casquette et manteau de marine sombre à boutons ; autour, des hommes barbus en tricot, bonnet et vêtements usés"
+   ],
+   "lug": [
+    -70.65,
+    -33.45,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e02",
+   "n": "pardo",
+   "d": "1935-02-21",
+   "k": "morte",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Morre Luis Pardo, em Santiago, aos 52 anos. O piloto do Yelcho tinha sido cônsul do Chile em Liverpool.",
+    "Luis Pardo dies in Santiago, aged 52. The pilot of the Yelcho had been Chile’s consul in Liverpool.",
+    "Muere Luis Pardo, en Santiago, a los 52 años. El piloto de la Yelcho había sido cónsul de Chile en Liverpool.",
+    "Mort de Luis Pardo, à Santiago, à 52 ans. Le pilote du Yelcho avait été consul du Chili à Liverpool."
+   ],
+   "h": [
+    "Morre Luis Pardo",
+    "Luis Pardo dies",
+    "Muere Luis Pardo",
+    "Mort de Luis Pardo"
+   ],
+   "lx": [
+    "Morre Luis Pardo, em Santiago, aos 52 anos. O piloto do Yelcho tinha sido cônsul do Chile em Liverpool.\n\nConta-se muito que o governo britânico ofereceu a Pardo 25.000 libras e que ele recusou, por ter só cumprido o dever. A embaixadora britânica no Chile repetiu a história em 2016. Historiadores navais também, mas os textos que lemos não apontam carta, ofício ou decreto. Um deles, Alfonso Filippi, escreve apenas que isso “se publicou” e que o governo “teria oferecido” o dinheiro.\n\nEm 1930, foi nomeado cônsul do Chile em Liverpool. Teve contato ali com alguns dos homens resgatados e com a viúva de Shackleton. Voltou em 1932, segundo os autores chilenos; o texto da embaixadora diz 1934. Elsio Cárcamo liga a volta à morte do filho Ricardo, da Força Aérea, num acidente de avião. Pardo morreu em Santiago em 21 de fevereiro de 1935, aos 52 anos.",
+    "Luis Pardo dies in Santiago, aged 52. The pilot of the Yelcho had been Chile’s consul in Liverpool.\n\nIt is often said that the British government offered Pardo £25,000 and that he refused, having only done his duty. The British ambassador to Chile repeated the story in 2016. Naval historians give it too, but the texts we read point to no letter, dispatch or decree. One of them, Alfonso Filippi, writes only that this “was published” and that the government “is said to have offered” the money.\n\nIn 1930 he was appointed Chilean consul in Liverpool. There he was in contact with some of the rescued men and with Shackleton’s widow. He returned in 1932, according to Chilean authors; the ambassador’s text says 1934. Elsio Cárcamo links the return to the death of his son Ricardo, of the Air Force, in a plane crash. Pardo died in Santiago on 21 February 1935, aged 52.",
+    "Muere Luis Pardo, en Santiago, a los 52 años. El piloto de la Yelcho había sido cónsul de Chile en Liverpool.\n\nSe cuenta mucho que el gobierno británico ofreció a Pardo 25.000 libras y que él las rechazó, por haber solo cumplido con su deber. La embajadora británica en Chile repitió la historia en 2016. Los historiadores navales también la traen, pero los textos que leímos no señalan carta, oficio ni decreto. Uno de ellos, Alfonso Filippi, escribe solo que eso “se publicó” y que el gobierno le “habría ofrecido” el dinero.\n\nEn 1930 fue nombrado cónsul de Chile en Liverpool. Allí tuvo contacto con algunos de los hombres rescatados y con la viuda de Shackleton. Volvió en 1932, según los autores chilenos; el texto de la embajadora dice 1934. Elsio Cárcamo une la vuelta a la muerte de su hijo Ricardo, de la Fuerza Aérea, en un accidente de avión. Pardo murió en Santiago el 21 de febrero de 1935, a los 52 años.",
+    "Mort de Luis Pardo, à Santiago, à 52 ans. Le pilote du Yelcho avait été consul du Chili à Liverpool.\n\nOn raconte souvent que le gouvernement britannique offrit 25 000 livres à Pardo et qu’il refusa, n’ayant fait que son devoir. L’ambassadrice britannique au Chili a repris l’histoire en 2016. Des historiens de la marine la donnent aussi, mais les textes que nous avons lus ne citent ni lettre, ni dépêche, ni décret. L’un d’eux, Alfonso Filippi, écrit seulement que cela « fut publié » et que le gouvernement lui « aurait offert » l’argent.\n\nEn 1930, il fut nommé consul du Chili à Liverpool. Il y fut en contact avec quelques-uns des hommes secourus et avec la veuve de Shackleton. Il rentra en 1932, selon les auteurs chiliens ; le texte de l’ambassadrice dit 1934. Elsio Cárcamo lie ce retour à la mort de son fils Ricardo, de l’armée de l’air, dans un accident d’avion. Pardo mourut à Santiago le 21 février 1935, à 52 ans."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luis-pardo",
+     "n": [
+      "Luis Pardo",
+      "Luis Pardo",
+      "Luis Pardo",
+      "Luis Pardo"
+     ]
+    },
+    {
+     "u": "/explorers/ernest-shackleton",
+     "n": [
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton"
+     ]
+    },
+    {
+     "u": "/historic-expeditions/endurance",
+     "n": [
+      "Endurance",
+      "Endurance",
+      "Endurance",
+      "Endurance"
+     ]
+    }
+   ],
+   "img": "Shackleton-Pardo-Yelcho.JPG",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Cartão antigo com um pequeno vapor de uma chaminé, enfeitado de bandeiras, cercado de botes cheios de gente; no alto, à esquerda, o retrato de um homem de chapéu; à direita, o de um homem de bigode com quepe naval",
+    "Old card showing a small one-funnelled steamer dressed with flags, surrounded by boats full of people; above left, the portrait of a man in a hat; above right, that of a man with a moustache in a naval cap",
+    "Tarjeta antigua con un pequeño vapor de una chimenea, adornado con banderas y rodeado de botes llenos de gente; arriba a la izquierda, el retrato de un hombre con sombrero; a la derecha, el de un hombre de bigote con gorra naval",
+    "Carte ancienne montrant un petit vapeur à une cheminée, pavoisé, entouré de barques pleines de monde ; en haut à gauche, le portrait d’un homme au chapeau ; à droite, celui d’un homme moustachu en casquette de marine"
+   ],
+   "lug": [
+    -70.65,
+    -33.45,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e03",
+   "n": "sobral",
+   "d": "1903-11-08",
+   "k": "exped",
+   "th": "polos",
+   "imp": 2,
+   "x": [
+    "A corveta argentina Uruguay, de Julián Irízar, resgata em Snow Hill os homens de Otto Nordenskjöld, entre eles o argentino José María Sobral.",
+    "The Argentine corvette Uruguay, under Julián Irízar, rescues Otto Nordenskjöld’s men at Snow Hill, among them the Argentine José María Sobral.",
+    "La corbeta argentina Uruguay, de Julián Irízar, rescata en Cerro Nevado a los hombres de Otto Nordenskjöld, entre ellos el argentino José María Sobral.",
+    "La corvette argentine Uruguay, de Julián Irízar, secourt à Snow Hill les hommes d’Otto Nordenskjöld, dont l’Argentin José María Sobral."
+   ],
+   "h": [
+    "A Uruguay chega a Snow Hill",
+    "The Uruguay reaches Snow Hill",
+    "La Uruguay llega a Cerro Nevado",
+    "L’Uruguay atteint Snow Hill"
+   ],
+   "lx": [
+    "A corveta argentina Uruguay, de Julián Irízar, resgata em Snow Hill os homens de Otto Nordenskjöld, entre eles o argentino José María Sobral.\n\nSem navio, os seis juntaram carne de foca e de pinguim para um segundo inverno. Em 12 de outubro de 1903, os três de Hope Bay toparam com Nordenskjöld e Jonassen em pleno gelo.\n\nA Argentina, por seu lado, reforçou uma velha canhoneira, a Uruguay, e entregou o comando a Julián Irízar, sob cujas ordens Sobral já tinha servido. Ela alcançou os homens em 8 de novembro, segundo a Marinha. Na mesma noite, Larsen apareceu em Snow Hill, depois de ir de bote, sem saber do navio. O grupo passou por Paulet, recolheu os outros náufragos e atracou em Buenos Aires em 2 de dezembro, diante de umas 100.000 pessoas.",
+    "The Argentine corvette Uruguay, under Julián Irízar, rescues Otto Nordenskjöld’s men at Snow Hill, among them the Argentine José María Sobral.\n\nWith no ship, the six stored seal and penguin meat for a second winter. On 12 October 1903 the three from Hope Bay ran into Nordenskjöld and Jonassen out on the ice.\n\nArgentina, for its part, strengthened an old gunboat, the Uruguay, and gave the command to Julián Irízar, under whom Sobral had already served. She reached the men on 8 November, according to the Navy. That same night Larsen turned up at Snow Hill after a boat journey, knowing nothing of the ship. The party called at Paulet, took off the other castaways and docked in Buenos Aires on 2 December before some 100,000 people.",
+    "La corbeta argentina Uruguay, de Julián Irízar, rescata en Cerro Nevado a los hombres de Otto Nordenskjöld, entre ellos el argentino José María Sobral.\n\nSin barco, los seis juntaron carne de foca y de pingüino para un segundo invierno. El 12 de octubre de 1903, los tres de Bahía Esperanza se toparon con Nordenskjöld y Jonassen en pleno hielo.\n\nArgentina, por su parte, reforzó una vieja cañonera, la Uruguay, y dio el mando a Julián Irízar, a cuyas órdenes ya había servido Sobral. Alcanzó a los hombres el 8 de noviembre, según la Armada. Esa misma noche, Larsen apareció en Cerro Nevado, después de un viaje en bote, sin saber del barco. El grupo pasó por Paulet, recogió a los otros náufragos y atracó en Buenos Aires el 2 de diciembre, ante unas 100.000 personas.",
+    "La corvette argentine Uruguay, de Julián Irízar, secourt à Snow Hill les hommes d’Otto Nordenskjöld, dont l’Argentin José María Sobral.\n\nSans navire, les six amassèrent de la viande de phoque et de manchot pour un second hiver. Le 12 octobre 1903, les trois de Hope Bay tombèrent sur Nordenskjöld et Jonassen en pleine glace.\n\nL’Argentine, de son côté, renforça une vieille canonnière, l’Uruguay, et en donna le commandement à Julián Irízar, sous les ordres de qui Sobral avait déjà servi. Elle atteignit les hommes le 8 novembre, selon la marine. La même nuit, Larsen parut à Snow Hill après un trajet en canot, sans rien savoir du navire. Le groupe passa par Paulet, recueillit les autres naufragés et accosta à Buenos Aires le 2 décembre, devant quelque 100 000 personnes."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jose-maria-sobral",
+     "n": [
+      "José María Sobral",
+      "José María Sobral",
+      "José María Sobral",
+      "José María Sobral"
+     ]
+    },
+    {
+     "u": "/explorers/otto-nordenskjold",
+     "n": [
+      "Otto Nordenskjöld",
+      "Otto Nordenskjöld",
+      "Otto Nordenskjöld",
+      "Otto Nordenskjöld"
+     ]
+    },
+    {
+     "u": "/destinations/antarctic-peninsula",
+     "n": [
+      "Península Antártica",
+      "Antarctic Peninsula",
+      "Península Antártica",
+      "Péninsule Antarctique"
+     ]
+    }
+   ],
+   "img": "Första svenska Antarktisexpeditionen 1901-1904- Övervintrarna på Snow Hill- DIG131019.tif",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de seis homens com gorros diante da parede de uma casa de madeira; três atrás e três na frente; o da direita, sem barba, usa gorro de pele, malha escura e suspensórios claros",
+    "Old photograph of six men in caps in front of the wall of a wooden house; three behind and three in front; the one on the right, clean-shaven, wears a fur hat, dark jersey and pale braces",
+    "Foto antigua de seis hombres con gorros ante la pared de una casa de madera; tres detrás y tres delante; el de la derecha, sin barba, lleva gorro de piel, jersey oscuro y tirantes claros",
+    "Photo ancienne de six hommes coiffés de bonnets devant le mur d’une maison de bois ; trois derrière et trois devant ; celui de droite, rasé, porte une toque de fourrure, un tricot sombre et des bretelles claires"
+   ],
+   "lug": [
+    -57.0,
+    -64.37,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e04",
+   "n": "barth",
+   "d": "1821-02-16",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Hamburgo Heinrich Barth, o geógrafo que passou cinco anos entre Trípoli e Tombuctu e estudou as línguas e a história escrita da região.",
+    "Heinrich Barth is born in Hamburg, the geographer who spent five years between Tripoli and Timbuktu studying the region’s languages and written history.",
+    "Nace en Hamburgo Heinrich Barth, el geógrafo que pasó cinco años entre Trípoli y Tombuctú y estudió las lenguas y la historia escrita de la región.",
+    "Naissance à Hambourg de Heinrich Barth, le géographe qui passa cinq ans entre Tripoli et Tombouctou à étudier les langues et l’histoire écrite de la région."
+   ],
+   "h": [
+    "Nasce Heinrich Barth",
+    "Heinrich Barth is born",
+    "Nace Heinrich Barth",
+    "Naissance de Heinrich Barth"
+   ],
+   "lx": [
+    "Nasce em Hamburgo Heinrich Barth, o geógrafo que passou cinco anos entre Trípoli e Tombuctu e estudou as línguas e a história escrita da região.\n\nFilho de um comerciante de Hamburgo, Barth estudou em Berlim o mundo antigo, as línguas clássicas e a geografia, com Carl Ritter. Entre 1845 e 1847, percorreu sozinho o Mediterrâneo, do Marrocos à Turquia, e viveu quase só entre árabes. Em Kef, na Tunísia, um hauçá escravizado percebeu o interesse dele e disse: se Deus quiser, irás a Kano. Barth contou que a frase não lhe saía dos ouvidos.\n\nEm 5 de outubro de 1849, Ritter lhe avisou que Londres mandaria James Richardson à África Central e aceitava um viajante alemão, se pagasse 200 libras do próprio bolso. Barth pôs uma condição: a exploração devia ser o objetivo principal. Adolf Overweg, geólogo, foi também.",
+    "Heinrich Barth is born in Hamburg, the geographer who spent five years between Tripoli and Timbuktu studying the region’s languages and written history.\n\nThe son of a Hamburg merchant, Barth studied the ancient world, classical languages and geography in Berlin, with Carl Ritter. Between 1845 and 1847 he travelled alone round the Mediterranean, from Morocco to Turkey, living almost entirely among Arabs. In Kef, in Tunisia, an enslaved Hausa man noticed his interest and told him: God willing, you will go to Kano. Barth said the words kept ringing in his ears.\n\nOn 5 October 1849 Ritter told him that London was sending James Richardson to Central Africa and would accept a German traveller, if he paid 200 pounds of his own. Barth set one condition: exploration had to be the main purpose. Adolf Overweg, a geologist, went too.",
+    "Nace en Hamburgo Heinrich Barth, el geógrafo que pasó cinco años entre Trípoli y Tombuctú y estudió las lenguas y la historia escrita de la región.\n\nHijo de un comerciante de Hamburgo, Barth estudió en Berlín el mundo antiguo, las lenguas clásicas y la geografía, con Carl Ritter. Entre 1845 y 1847 recorrió solo el Mediterráneo, de Marruecos a Turquía, y vivió casi siempre entre árabes. En Kef, en Túnez, un hausa esclavizado notó su interés y le dijo: si Dios quiere, irás a Kano. Barth contó que la frase no se le iba de los oídos.\n\nEl 5 de octubre de 1849, Ritter le avisó de que Londres enviaba a James Richardson a África Central y aceptaba a un viajero alemán, si pagaba 200 libras de su bolsillo. Barth puso una condición: la exploración debía ser el objetivo principal. Adolf Overweg, geólogo, fue también.",
+    "Naissance à Hambourg de Heinrich Barth, le géographe qui passa cinq ans entre Tripoli et Tombouctou à étudier les langues et l’histoire écrite de la région.\n\nFils d’un commerçant de Hambourg, Barth étudia à Berlin le monde antique, les langues classiques et la géographie, avec Carl Ritter. Entre 1845 et 1847, il fit seul le tour de la Méditerranée, du Maroc à la Turquie, en vivant presque toujours parmi les Arabes. Au Kef, en Tunisie, un Haoussa esclave remarqua son intérêt et lui dit : si Dieu le veut, tu iras à Kano. Barth raconta que la phrase ne lui sortait plus des oreilles.\n\nLe 5 octobre 1849, Ritter l’avertit que Londres envoyait James Richardson en Afrique centrale et acceptait un voyageur allemand, s’il payait 200 livres de sa poche. Barth posa une condition : l’exploration devait être le but principal. Adolf Overweg, géologue, partit aussi."
+   ],
+   "l": [
+    {
+     "u": "/explorers/heinrich-barth",
+     "n": [
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth"
+     ]
+    },
+    {
+     "u": "/explorers/dorugu",
+     "n": [
+      "Dorugu",
+      "Dorugu",
+      "Dorugu",
+      "Dorugu"
+     ]
+    }
+   ],
+   "img": "H. Barth - Otto Speckter lith. - btv1b105015633.jpg",
+   "a": "Otto Speckter",
+   "c": "Public domain",
+   "alt": [
+    "Litografia antiga de um homem branco sentado, de cabelo curto e bigode, com casaco escuro, colete, gravata-borboleta e as mãos cruzadas, um braço apoiado numa mesa; embaixo, a assinatura “H. Barth Dr.”",
+    "Old lithograph of a seated white man with short hair and a moustache, in a dark coat, waistcoat and bow tie, his hands crossed and one arm resting on a table; below, the signature “H. Barth Dr.”",
+    "Litografía antigua de un hombre blanco sentado, de pelo corto y bigote, con abrigo oscuro, chaleco, pajarita y las manos cruzadas, un brazo apoyado en una mesa; abajo, la firma “H. Barth Dr.”",
+    "Lithographie ancienne d’un homme blanc assis, cheveux courts et moustache, manteau sombre, gilet, nœud papillon et mains croisées, un bras appuyé sur une table ; en bas, la signature « H. Barth Dr. »"
+   ],
+   "lug": [
+    9.99,
+    53.55,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e05",
+   "n": "barth",
+   "d": "1853-09-07",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Heinrich Barth entra em Tombuctu, onde viveria meses sob a proteção do xeque Ahmad al-Bakkai. Com ele iam Dorugu e Abbega.",
+    "Heinrich Barth enters Timbuktu, where he would live for months under the protection of Sheikh Ahmad al-Bakkai. With him were Dorugu and Abbega.",
+    "Heinrich Barth entra en Tombuctú, donde viviría meses bajo la protección del jeque Ahmad al-Bakkai. Con él iban Dorugu y Abbega.",
+    "Heinrich Barth entre à Tombouctou, où il vivra des mois sous la protection du cheikh Ahmad al-Bakkaï. Avec lui, Dorugu et Abbega."
+   ],
+   "h": [
+    "Barth entra em Tombuctu",
+    "Barth enters Timbuktu",
+    "Barth entra en Tombuctú",
+    "Barth entre à Tombouctou"
+   ],
+   "lx": [
+    "Heinrich Barth entra em Tombuctu, onde viveria meses sob a proteção do xeque Ahmad al-Bakkai. Com ele iam Dorugu e Abbega.\n\nBarth escreveu que só uma vez, por cerca de um mês, se fez passar por muçulmano: no caminho de Tombuctu. Entrou na cidade em 7 de setembro de 1853. Alexander Gordon Laing tinha morrido ao deixá-la, em 1826, e René Caillié saíra vivo dela em 1828.\n\nOs governantes fulas de Masina queriam expulsá-lo. Quem o salvou foi Ahmad al-Bakkai, chefe religioso da família Kunta. Ele o hospedou, discutiu religião com ele, levou-o para o acampamento no deserto nas horas de perigo e escreveu versos contra os que atacavam o hóspede. Tinha também os seus motivos: temia o avanço francês no Saara e via nos britânicos um contrapeso. Em 17 de março de 1854, Barth teve de deixar a cidade. Partiu com al-Bakkai em 19 de abril, voltou atrás e só seguiu de vez em 17 de maio. O xeque o acompanhou por semanas ao longo do Níger, além de Gao.",
+    "Heinrich Barth enters Timbuktu, where he would live for months under the protection of Sheikh Ahmad al-Bakkai. With him were Dorugu and Abbega.\n\nBarth wrote that only once, for about a month, did he pass himself off as a Muslim: on the road to Timbuktu. He entered the town on 7 September 1853. Alexander Gordon Laing had died on leaving it, in 1826, and René Caillié had got out alive in 1828.\n\nThe Fulani rulers of Masina wanted him expelled. The man who saved him was Ahmad al-Bakkai, religious head of the Kunta family. He lodged him, debated religion with him, took him to his desert camp in times of danger and wrote verses against those who attacked his guest. He had reasons of his own too: he feared the French advance in the Sahara and saw the British as a counterweight. On 17 March 1854 Barth had to leave the town. He set out with al-Bakkai on 19 April, turned back, and left for good only on 17 May. The sheikh travelled with him for weeks along the Niger, beyond Gao.",
+    "Heinrich Barth entra en Tombuctú, donde viviría meses bajo la protección del jeque Ahmad al-Bakkai. Con él iban Dorugu y Abbega.\n\nBarth escribió que solo una vez, durante cerca de un mes, se hizo pasar por musulmán: en el camino a Tombuctú. Entró en la ciudad el 7 de septiembre de 1853. Alexander Gordon Laing había muerto al dejarla, en 1826, y René Caillié había salido vivo de ella en 1828.\n\nLos gobernantes fulani de Masina querían expulsarlo. Quien lo salvó fue Ahmad al-Bakkai, jefe religioso de la familia Kunta. Lo alojó, discutió de religión con él, lo llevó a su campamento en el desierto en las horas de peligro y escribió versos contra los que atacaban a su huésped. Tenía también sus motivos: temía el avance francés en el Sahara y veía en los británicos un contrapeso. El 17 de marzo de 1854, Barth tuvo que dejar la ciudad. Partió con al-Bakkai el 19 de abril, volvió atrás y solo se marchó del todo el 17 de mayo. El jeque lo acompañó durante semanas a lo largo del Níger, más allá de Gao.",
+    "Heinrich Barth entre à Tombouctou, où il vivra des mois sous la protection du cheikh Ahmad al-Bakkaï. Avec lui, Dorugu et Abbega.\n\nBarth écrivit qu’une seule fois, pendant un mois environ, il se fit passer pour musulman : sur la route de Tombouctou. Il entra dans la ville le 7 septembre 1853. Alexander Gordon Laing était mort en la quittant, en 1826, et René Caillié en était sorti vivant en 1828.\n\nLes souverains peuls du Macina voulaient l’expulser. Celui qui le sauva fut Ahmad al-Bakkai, chef religieux de la famille Kounta. Il le logea, débattit de religion avec lui, l’emmena dans son campement du désert aux heures de danger et écrivit des vers contre ceux qui attaquaient son hôte. Il avait aussi ses raisons : il craignait l’avancée française au Sahara et voyait dans les Britanniques un contrepoids. Le 17 mars 1854, Barth dut quitter la ville. Il partit avec al-Bakkai le 19 avril, revint en arrière et ne s’en alla pour de bon que le 17 mai. Le cheikh l’accompagna pendant des semaines le long du Niger, au-delà de Gao."
+   ],
+   "l": [
+    {
+     "u": "/explorers/heinrich-barth",
+     "n": [
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth"
+     ]
+    },
+    {
+     "u": "/explorers/dorugu",
+     "n": [
+      "Dorugu",
+      "Dorugu",
+      "Dorugu",
+      "Dorugu"
+     ]
+    },
+    {
+     "u": "/destinations/mali",
+     "n": [
+      "Mali",
+      "Mali",
+      "Malí",
+      "Mali"
+     ]
+    }
+   ],
+   "img": "Barth 1858 Timbuktu from terrace.jpg",
+   "a": "Johann Martin Bernatz",
+   "c": "Public domain",
+   "alt": [
+    "Litografia antiga de uma cidade de casas baixas de barro vista de um terraço; ao fundo, a torre em forma de cone de uma mesquita; no terraço, quatro homens de túnica e turbante, um deles sentado",
+    "Old lithograph of a town of low mud houses seen from a terrace; in the distance, the cone-shaped tower of a mosque; on the terrace, four men in robes and turbans, one of them seated",
+    "Litografía antigua de una ciudad de casas bajas de barro vista desde una terraza; al fondo, la torre en forma de cono de una mezquita; en la terraza, cuatro hombres con túnica y turbante, uno de ellos sentado",
+    "Lithographie ancienne d’une ville aux maisons basses en terre, vue d’une terrasse ; au loin, la tour en cône d’une mosquée ; sur la terrasse, quatre hommes en tunique et turban, dont un assis"
+   ],
+   "lug": [
+    -3.0,
+    16.77,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e06",
+   "n": "dorugu",
+   "d": "1856",
+   "k": "marco",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Na Inglaterra, Dorugu, que tinha sido escravizado quando menino, dita em hauçá a história da própria vida e das viagens com Heinrich Barth.",
+    "In England, Dorugu, enslaved as a boy, dictates in Hausa the story of his own life and of his travels with Heinrich Barth.",
+    "En Inglaterra, Dorugu, esclavizado cuando era niño, dicta en hausa la historia de su propia vida y de sus viajes con Heinrich Barth.",
+    "En Angleterre, Dorugu, réduit en esclavage enfant, dicte en haoussa l’histoire de sa vie et de ses voyages avec Heinrich Barth."
+   ],
+   "h": [
+    "Dorugu dita a própria vida",
+    "Dorugu dictates his own life",
+    "Dorugu dicta su propia vida",
+    "Dorugu dicte sa vie"
+   ],
+   "lx": [
+    "Na Inglaterra, Dorugu, que tinha sido escravizado quando menino, dita em hauçá a história da própria vida e das viagens com Heinrich Barth.\n\nSchön, sim. Em Kent, Dorugu ditou a vida, as viagens e dezenas de histórias, muitas vezes noite adentro. Schön anotou em letras latinas. Os dois foram batizados em maio de 1857, com Barth presente, para um dia servirem de missionários. Um trecho em inglês saiu em 1862; o relato inteiro, só em 1885, no livro Magana Hausa.\n\nO texto passou, portanto, por outra mão. O linguista Paul Newman notou que Schön cortou da tradução inglesa uma cena de sedução, mas a deixou em hauçá. Não há prova de que Dorugu tenha sido pago. O pesquisador Sani Abba Aliyu fala em exploração. Mesmo assim, as frases curtas, as piadas e as comparações são de Dorugu, e serviram de base às obras de Schön sobre a língua.",
+    "In England, Dorugu, enslaved as a boy, dictates in Hausa the story of his own life and of his travels with Heinrich Barth.\n\nSchön did. In Kent, Dorugu dictated his life, his travels and dozens of stories, often late into the night. Schön took it down in Latin letters. Both were baptised in May 1857, with Barth present, so that they might one day serve as missionaries. A passage in English came out in 1862; the whole account only in 1885, in the book Magana Hausa.\n\nSo the text passed through another hand. The linguist Paul Newman noticed that Schön cut a seduction scene from the English translation but left it in the Hausa. There is no evidence that Dorugu was paid. The scholar Sani Abba Aliyu speaks of exploitation. Even so, the short sentences, the jokes and the comparisons are Dorugu’s, and they were the basis of Schön’s works on the language.",
+    "En Inglaterra, Dorugu, esclavizado cuando era niño, dicta en hausa la historia de su propia vida y de sus viajes con Heinrich Barth.\n\nSchön sí lo hizo. En Kent, Dorugu dictó su vida, sus viajes y decenas de historias, muchas veces hasta entrada la noche. Schön lo anotó en letras latinas. Los dos fueron bautizados en mayo de 1857, con Barth presente, para que un día sirvieran como misioneros. Un pasaje en inglés salió en 1862; el relato entero, solo en 1885, en el libro Magana Hausa.\n\nEl texto pasó, por tanto, por otra mano. El lingüista Paul Newman notó que Schön cortó de la traducción inglesa una escena de seducción, pero la dejó en hausa. No hay prueba de que Dorugu cobrara. El investigador Sani Abba Aliyu habla de explotación. Aun así, las frases cortas, las bromas y las comparaciones son de Dorugu, y sirvieron de base a las obras de Schön sobre la lengua.",
+    "En Angleterre, Dorugu, réduit en esclavage enfant, dicte en haoussa l’histoire de sa vie et de ses voyages avec Heinrich Barth.\n\nSchön, lui, la leur donna. Dans le Kent, Dorugu dicta sa vie, ses voyages et des dizaines d’histoires, souvent tard dans la nuit. Schön nota tout en lettres latines. Tous deux furent baptisés en mai 1857, en présence de Barth, pour servir un jour de missionnaires. Un passage en anglais parut en 1862 ; le récit entier, seulement en 1885, dans le livre Magana Hausa.\n\nLe texte est donc passé par une autre main. Le linguiste Paul Newman a remarqué que Schön avait coupé de la traduction anglaise une scène de séduction, tout en la laissant en haoussa. Rien ne prouve que Dorugu ait été payé. Le chercheur Sani Abba Aliyu parle d’exploitation. Pourtant, les phrases courtes, les plaisanteries et les comparaisons sont de Dorugu, et elles servirent de base aux ouvrages de Schön sur la langue."
+   ],
+   "l": [
+    {
+     "u": "/explorers/dorugu",
+     "n": [
+      "Dorugu",
+      "Dorugu",
+      "Dorugu",
+      "Dorugu"
+     ]
+    },
+    {
+     "u": "/explorers/heinrich-barth",
+     "n": [
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth",
+      "Heinrich Barth"
+     ]
+    },
+    {
+     "u": "/destinations/niger",
+     "n": [
+      "Níger",
+      "Niger",
+      "Níger",
+      "Niger"
+     ]
+    }
+   ],
+   "img": "Travels and discoveries in North and Central Africa. From the journal of an expedition undertaken under the auspices of H.B.M.'s government, in the years 1849-1855 (1859) (14594469038).jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Gravura antiga de dois jovens negros de túnica clara e larga, de decote reto: o da esquerda está sentado, com as mãos no colo; o da direita, Dorugu, está de pé, com uma mão no ombro do outro e a outra perto da cintura",
+    "Old engraving of two young Black men in wide pale robes with a square neckline: the one on the left is seated, his hands in his lap; the one on the right, Dorugu, stands with one hand on the other’s shoulder and one near his waist",
+    "Grabado antiguo de dos jóvenes negros con túnica clara y ancha, de escote recto: el de la izquierda está sentado, con las manos en el regazo; el de la derecha, Dorugu, está de pie, con una mano en el hombro del otro y la otra cerca de la cintura",
+    "Gravure ancienne de deux jeunes hommes noirs en large tunique claire à encolure carrée : celui de gauche est assis, les mains sur les genoux ; celui de droite, Dorugu, est debout, une main sur l’épaule de l’autre et l’autre près de la taille"
+   ],
+   "lug": [
+    0.55,
+    51.35,
+    "a"
+   ]
+  },
+  {
+   "id": "lt-e07",
+   "n": "north",
+   "d": "1830-10-24",
+   "k": "nasc",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Nasce em Hastings, na Inglaterra, Marianne North, que pintou plantas nas Américas, na Ásia, na Oceania e na África.",
+    "Marianne North is born in Hastings, England. She painted plants in the Americas, Asia, Oceania and Africa.",
+    "Nace en Hastings, Inglaterra, Marianne North, que pintó plantas en las Américas, Asia, Oceanía y África.",
+    "Naissance à Hastings, en Angleterre, de Marianne North, qui peignit des plantes dans les Amériques, en Asie, en Océanie et en Afrique."
+   ],
+   "h": [
+    "Nasce Marianne North",
+    "Marianne North is born",
+    "Nace Marianne North",
+    "Naissance de Marianne North"
+   ],
+   "lx": [
+    "Nasce em Hastings, na Inglaterra, Marianne North, que pintou plantas nas Américas, na Ásia, na Oceania e na África.\n\nMarianne cresceu entre Hastings e Norfolk. O pai, Frederick North, era dono de terras e deputado. A mãe morreu em 1855, e pai e filha passaram a viajar juntos, até o Egito e a Síria. Num passeio a Kew, o diretor, William Hooker, deu a ela uma flor de Amherstia nobilis. Ali começou a vontade de ver os trópicos.\n\nFrederick morreu em outubro de 1869. Ela herdou o bastante para nunca depender de emprego. Em 12 de julho de 1871, embarcou para os Estados Unidos com uma amiga, levando cartas de apresentação. Em Washington, jantou com o presidente Grant. A mulher dele falava de North como filha de Lord North, primeiro-ministro inglês do século anterior. Na véspera do Natal chegou à Jamaica e, dali em diante, pintou quase todos os dias.",
+    "Marianne North is born in Hastings, England. She painted plants in the Americas, Asia, Oceania and Africa.\n\nMarianne grew up between Hastings and Norfolk. Her father, Frederick North, was a landowner and Member of Parliament. Her mother died in 1855, and father and daughter began to travel together, as far as Egypt and Syria. On a visit to Kew the director, William Hooker, gave her a flower of Amherstia nobilis. Her wish to see the tropics began there.\n\nFrederick died in October 1869. She inherited enough never to depend on a job. On 12 July 1871 she sailed for the United States with a friend, carrying letters of introduction. In Washington she dined with President Grant. His wife spoke of her as the daughter of Lord North, an English prime minister of the previous century. On Christmas Eve she reached Jamaica and, from then on, painted almost every day.",
+    "Nace en Hastings, Inglaterra, Marianne North, que pintó plantas en las Américas, Asia, Oceanía y África.\n\nMarianne creció entre Hastings y Norfolk. Su padre, Frederick North, era terrateniente y diputado. La madre murió en 1855, y padre e hija empezaron a viajar juntos, hasta Egipto y Siria. En una visita a Kew, el director, William Hooker, le dio una flor de Amherstia nobilis. Allí nacieron las ganas de ver los trópicos.\n\nFrederick murió en octubre de 1869. Ella heredó lo bastante para no depender nunca de un empleo. El 12 de julio de 1871 embarcó hacia Estados Unidos con una amiga, con cartas de presentación. En Washington cenó con el presidente Grant. La esposa de este hablaba de ella como hija de Lord North, un primer ministro inglés del siglo anterior. En Nochebuena llegó a Jamaica y, desde entonces, pintó casi todos los días.",
+    "Naissance à Hastings, en Angleterre, de Marianne North, qui peignit des plantes dans les Amériques, en Asie, en Océanie et en Afrique.\n\nMarianne grandit entre Hastings et le Norfolk. Son père, Frederick North, était propriétaire terrien et député. Sa mère mourut en 1855, et le père et la fille se mirent à voyager ensemble, jusqu’en Égypte et en Syrie. Lors d’une visite à Kew, le directeur, William Hooker, lui donna une fleur d’Amherstia nobilis. L’envie de voir les tropiques commença là.\n\nFrederick mourut en octobre 1869. Elle hérita d’assez pour ne jamais dépendre d’un emploi. Le 12 juillet 1871, elle embarqua pour les États-Unis avec une amie, munie de lettres d’introduction. À Washington, elle dîna avec le président Grant. L’épouse de celui-ci parlait d’elle comme de la fille de Lord North, premier ministre anglais du siècle précédent. La veille de Noël, elle arriva en Jamaïque et, dès lors, peignit presque tous les jours."
+   ],
+   "l": [
+    {
+     "u": "/explorers/marianne-north",
+     "n": [
+      "Marianne North",
+      "Marianne North",
+      "Marianne North",
+      "Marianne North"
+     ]
+    },
+    {
+     "u": "/destinations/ouro-preto-estrada-real",
+     "n": [
+      "Ouro Preto e Estrada Real",
+      "Ouro Preto and the Estrada Real",
+      "Ouro Preto y la Estrada Real",
+      "Ouro Preto et l’Estrada Real"
+     ]
+    }
+   ],
+   "img": "Marianne North in Mrs Cameron's house in Ceylon, by Julia Margaret Cameron.jpg",
+   "a": "Julia Margaret Cameron",
+   "c": "Public domain",
+   "alt": [
+    "Fotografia em sépia de uma varanda com telhado de ripas: à esquerda, uma mulher de vestido escuro comprido pinta num cavalete; à direita, um menino sem camisa segura um jarro no ombro, encostado a uma coluna",
+    "Sepia photograph of a veranda with a slatted roof: on the left, a woman in a long dark dress paints at an easel; on the right, a bare-chested boy holds a jar on his shoulder, beside a column",
+    "Fotografía en sepia de una galería con techo de listones: a la izquierda, una mujer de vestido oscuro y largo pinta en un caballete; a la derecha, un niño sin camisa sostiene una jarra en el hombro, junto a una columna",
+    "Photographie sépia d’une véranda au toit de lattes : à gauche, une femme en longue robe sombre peint devant un chevalet ; à droite, un garçon torse nu tient une jarre sur l’épaule, près d’une colonne"
+   ],
+   "lug": [
+    0.57,
+    50.86,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e08",
+   "n": "north",
+   "d": "1882-06-07",
+   "k": "marco",
+   "th": "natureza",
+   "imp": 2,
+   "x": [
+    "Abre em Kew, em Londres, a galeria que Marianne North pagou e encheu com os seus quadros de plantas do mundo.",
+    "In Kew, London, the gallery that Marianne North paid for and filled with her paintings of the world’s plants opens.",
+    "Abre en Kew, Londres, la galería que Marianne North pagó y llenó con sus cuadros de plantas del mundo.",
+    "À Kew, à Londres, ouvre la galerie que Marianne North a payée et remplie de ses tableaux de plantes du monde."
+   ],
+   "h": [
+    "Abre a galeria de Marianne North",
+    "Marianne North’s gallery opens",
+    "Abre la galería de Marianne North",
+    "Ouverture de la galerie de Marianne North"
+   ],
+   "lx": [
+    "Abre em Kew, em Londres, a galeria que Marianne North pagou e encheu com os seus quadros de plantas do mundo.\n\nEm 1879, North ofereceu a coleção a Joseph Hooker, diretor de Kew, com o prédio incluído. Quis servir chá e café aos visitantes. Hooker recusou, e ela pintou um pé de chá e um de café nas portas. O arquiteto foi o amigo James Fergusson.\n\nCharles Darwin disse-lhe que não devia mostrar a vegetação do mundo sem ver a da Austrália. Ela foi em 1880, com escala em Sarawak, e seguiu à Nova Zelândia. A galeria abriu em 7 de junho de 1882, com os quadros por país, sem espaço entre eles.",
+    "In Kew, London, the gallery that Marianne North paid for and filled with her paintings of the world’s plants opens.\n\nIn 1879 North offered her collection to Joseph Hooker, director of Kew, building included. She wanted to serve visitors tea and coffee. Hooker refused, and she painted a tea plant and a coffee plant on the doors. The architect was her friend James Fergusson.\n\nCharles Darwin told her that she should not show the vegetation of the world without seeing Australia’s. She went in 1880, by way of Sarawak, and continued to New Zealand. The gallery opened on 7 June 1882, with the paintings arranged by country and no gaps between them.",
+    "Abre en Kew, Londres, la galería que Marianne North pagó y llenó con sus cuadros de plantas del mundo.\n\nEn 1879, North ofreció la colección a Joseph Hooker, director de Kew, con el edificio incluido. Quiso servir té y café a los visitantes. Hooker se negó, y ella pintó una planta de té y otra de café en las puertas. El arquitecto fue su amigo James Fergusson.\n\nCharles Darwin le dijo que no debía mostrar la vegetación del mundo sin ver la de Australia. Fue en 1880, con escala en Sarawak, y siguió a Nueva Zelanda. La galería abrió el 7 de junio de 1882, con los cuadros por países, sin espacio entre ellos.",
+    "À Kew, à Londres, ouvre la galerie que Marianne North a payée et remplie de ses tableaux de plantes du monde.\n\nEn 1879, North offrit sa collection à Joseph Hooker, directeur de Kew, bâtiment compris. Elle voulait servir du thé et du café aux visiteurs. Hooker refusa, et elle peignit un théier et un caféier sur les portes. L’architecte fut son ami James Fergusson.\n\nCharles Darwin lui dit qu’elle ne devait pas montrer la végétation du monde sans avoir vu celle de l’Australie. Elle y alla en 1880, avec une étape au Sarawak, puis gagna la Nouvelle-Zélande. La galerie ouvrit le 7 juin 1882, avec les tableaux classés par pays, sans espace entre eux."
+   ],
+   "l": [
+    {
+     "u": "/explorers/marianne-north",
+     "n": [
+      "Marianne North",
+      "Marianne North",
+      "Marianne North",
+      "Marianne North"
+     ]
+    },
+    {
+     "u": "/explorers/charles-darwin",
+     "n": [
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin"
+     ]
+    }
+   ],
+   "img": "Marianne North (1830-1890) - View of the Old Gold Works at Morro Velho, Brazil - MN79 - Marianne North Gallery.jpg",
+   "a": "Marianne North",
+   "c": "Public domain",
+   "alt": [
+    "Pintura de um vale verde: ao centro, galpões de telhado vermelho e uma roda-d’água; embaixo, pequenas figuras junto a um riacho; nas bordas, bananeiras e árvores altas",
+    "Painting of a green valley: in the centre, red-roofed sheds and a water wheel; below, small figures beside a stream; at the edges, banana plants and tall trees",
+    "Pintura de un valle verde: en el centro, galpones de techo rojo y una rueda hidráulica; abajo, pequeñas figuras junto a un arroyo; en los bordes, plataneros y árboles altos",
+    "Peinture d’une vallée verte : au centre, des hangars aux toits rouges et une roue à eau ; en bas, de petites silhouettes près d’un ruisseau ; sur les bords, des bananiers et de grands arbres"
+   ],
+   "lug": [
+    -0.29,
+    51.47,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e09",
+   "n": "cruls",
+   "d": "1848-01-21",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce em Diest, na Bélgica, Luiz Cruls, o astrônomo que dirigiu o Observatório do Rio de Janeiro e demarcou a área do futuro Distrito Federal.",
+    "Luiz Cruls is born in Diest, Belgium, the astronomer who ran the Rio de Janeiro Observatory and marked out the area of Brazil’s future Federal District.",
+    "Nace en Diest, Bélgica, Luiz Cruls, el astrónomo que dirigió el Observatorio de Río de Janeiro y demarcó el área del futuro Distrito Federal.",
+    "Naissance à Diest, en Belgique, de Luiz Cruls, l’astronome qui dirigea l’Observatoire de Rio de Janeiro et délimita la zone du futur District fédéral."
+   ],
+   "h": [
+    "Nasce Luiz Cruls",
+    "Luiz Cruls is born",
+    "Nace Luiz Cruls",
+    "Naissance de Luiz Cruls"
+   ],
+   "lx": [
+    "Nasce em Diest, na Bélgica, Luiz Cruls, o astrônomo que dirigiu o Observatório do Rio de Janeiro e demarcou a área do futuro Distrito Federal.\n\nLouis Ferdinand Cruls estudou engenharia civil na Universidade de Gand e serviu no exército belga. Em 1874, deixou a farda e embarcou em Bordeaux. Chegou ao Rio de Janeiro no fim de setembro.\n\nTrabalhou no mapa do Império e entrou para o Imperial Observatório, no Morro do Castelo. Em 1881, tornou-se brasileiro, com o nome de Luiz, e assumiu a direção do Observatório.",
+    "Luiz Cruls is born in Diest, Belgium, the astronomer who ran the Rio de Janeiro Observatory and marked out the area of Brazil’s future Federal District.\n\nLouis Ferdinand Cruls studied civil engineering at the University of Ghent and served in the Belgian army. In 1874 he left the uniform behind and sailed from Bordeaux. He reached Rio de Janeiro at the end of September.\n\nHe worked on the map of the Empire and joined the Imperial Observatory, on Castelo hill. In 1881 he became Brazilian, under the name Luiz, and took over as director of the Observatory.",
+    "Nace en Diest, Bélgica, Luiz Cruls, el astrónomo que dirigió el Observatorio de Río de Janeiro y demarcó el área del futuro Distrito Federal.\n\nLouis Ferdinand Cruls estudió ingeniería civil en la Universidad de Gante y sirvió en el ejército belga. En 1874 dejó el uniforme y embarcó en Burdeos. Llegó a Río de Janeiro a fines de septiembre.\n\nTrabajó en el mapa del Imperio y entró en el Observatorio Imperial, en el Morro do Castelo. En 1881 se hizo brasileño, con el nombre de Luiz, y asumió la dirección del Observatorio.",
+    "Naissance à Diest, en Belgique, de Luiz Cruls, l’astronome qui dirigea l’Observatoire de Rio de Janeiro et délimita la zone du futur District fédéral.\n\nLouis Ferdinand Cruls étudia le génie civil à l’université de Gand et servit dans l’armée belge. En 1874, il quitta l’uniforme et embarqua à Bordeaux. Il arriva à Rio de Janeiro à la fin de septembre.\n\nIl travailla à la carte de l’Empire et entra à l’Observatoire impérial, sur la colline du Castelo. En 1881, il devint brésilien, sous le nom de Luiz, et prit la direction de l’Observatoire."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luiz-cruls",
+     "n": [
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls"
+     ]
+    }
+   ],
+   "img": "Crules (i.e. Cruls) - btv1b53100783s.jpg",
+   "a": "Atelier Nadar",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo em tom sépia de um homem de cabelo escuro penteado para trás, bigode e barba cheia, de casaco escuro trespassado, camisa branca e gravata-borboleta, olhando para o lado",
+    "Old sepia portrait of a man with dark hair combed back, a moustache and a full beard, in a dark double-breasted coat, white shirt and bow tie, looking to one side",
+    "Retrato antiguo en tono sepia de un hombre de pelo oscuro peinado hacia atrás, bigote y barba tupida, con abrigo oscuro cruzado, camisa blanca y pajarita, que mira hacia un lado",
+    "Portrait ancien en sépia d’un homme aux cheveux foncés coiffés en arrière, avec moustache et barbe fournie, en manteau sombre croisé, chemise blanche et nœud papillon, regardant de côté"
+   ],
+   "lug": [
+    5.05,
+    50.99,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e10",
+   "n": "cruls",
+   "d": "1892-06-09",
+   "k": "exped",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "A comissão de Luiz Cruls sai do Rio de Janeiro para marcar, no Planalto Central, a área da futura capital do Brasil. Ali já viviam muitas comunidades.",
+    "Luiz Cruls’s commission leaves Rio de Janeiro to mark out, on the Central Plateau, the area of Brazil’s future capital. Many communities already lived there.",
+    "La comisión de Luiz Cruls sale de Río de Janeiro para marcar, en la Meseta Central, el área de la futura capital de Brasil. Allí ya vivían muchas comunidades.",
+    "La commission de Luiz Cruls quitte Rio de Janeiro pour délimiter, sur le Plateau central, la zone de la future capitale du Brésil. De nombreuses communautés y vivaient déjà."
+   ],
+   "h": [
+    "A Missão Cruls parte do Rio",
+    "The Cruls Mission leaves Rio",
+    "La Misión Cruls parte de Río",
+    "La mission Cruls quitte Rio"
+   ],
+   "lx": [
+    "A comissão de Luiz Cruls sai do Rio de Janeiro para marcar, no Planalto Central, a área da futura capital do Brasil. Ali já viviam muitas comunidades.\n\nA Constituição de 1891 mandava reservar, no Planalto Central, 14.400 km² para a futura capital. Em 17 de maio de 1892, Cruls recebeu a chefia da Comissão Exploradora. O grupo saiu do Rio em 9 de junho, com 206 caixas e fardos, cerca de dez toneladas. O trem ia só até Uberaba. Dali, em lombo de animal, a comissão chegou a Pirenópolis em 1º de agosto.\n\nCruls dividiu a comissão em quatro turmas, uma para cada canto de um quadrilátero entre os paralelos 15 e 16 sul. Os chefes eram ele, Henrique Morize, Augusto Tasso Fragoso e Antônio Cavalcanti de Albuquerque. Pelas estrelas, calculavam a posição. No caminho, contavam passos e anotavam rumo e altitude. O pico dos Pireneus, que diziam ter 3.000 metros, ficou com 1.385. Os trabalhos foram até março de 1893, e o relatório saiu em 1894.\n\nO relatório ajudou a fixar a imagem de um centro do Brasil à espera de ser ocupado. A historiadora Moema Vergara mostra que a história da região, que vinha do século 18, foi apagada do texto, e ficou só a natureza. Andermann lembra que o tal centro vazio era povoado desde a época colonial.",
+    "Luiz Cruls’s commission leaves Rio de Janeiro to mark out, on the Central Plateau, the area of Brazil’s future capital. Many communities already lived there.\n\nThe Constitution of 1891 ordered 14,400 km² on the Central Plateau to be set aside for the future capital. On 17 May 1892, Cruls was put in charge of the Exploring Commission. The party left Rio on 9 June with 206 crates and bundles, about ten tonnes. The train went only as far as Uberaba. From there, with pack animals, the commission reached Pirenópolis on 1 August.\n\nCruls split the commission into four parties, one for each corner of a quadrilateral between the 15th and 16th parallels south. Their leaders were Cruls himself, Henrique Morize, Augusto Tasso Fragoso and Antônio Cavalcanti de Albuquerque. They worked out positions from the stars. On the way they counted paces and noted bearing and height. The Pireneus peak, said to be 3,000 metres high, came down to 1,385. Work went on until March 1893, and the report came out in 1894.\n\nThe report helped to fix the image of a centre of Brazil waiting to be settled. The historian Moema Vergara shows that the history of the region, going back to the 18th century, was erased from the text, and only nature remained. Andermann says this supposedly empty centre had been a populated place since colonial times.",
+    "La comisión de Luiz Cruls sale de Río de Janeiro para marcar, en la Meseta Central, el área de la futura capital de Brasil. Allí ya vivían muchas comunidades.\n\nLa Constitución de 1891 mandaba reservar, en la Meseta Central, 14.400 km² para la futura capital. El 17 de mayo de 1892, Cruls recibió la jefatura de la Comisión Exploradora. El grupo salió de Río el 9 de junio, con 206 cajas y fardos, unas diez toneladas. El tren llegaba solo hasta Uberaba. De allí, a lomo de animal, la comisión llegó a Pirenópolis el 1 de agosto.\n\nCruls dividió la comisión en cuatro grupos, uno para cada esquina de un cuadrilátero entre los paralelos 15 y 16 sur. Los jefes eran él mismo, Henrique Morize, Augusto Tasso Fragoso y Antônio Cavalcanti de Albuquerque. Por las estrellas calculaban la posición. En el camino contaban pasos y anotaban rumbo y altitud. El pico de los Pireneus, del que se decía que tenía 3.000 metros, se quedó en 1.385. Los trabajos duraron hasta marzo de 1893, y el informe salió en 1894.\n\nEl informe ayudó a fijar la imagen de un centro de Brasil a la espera de ser ocupado. La historiadora Moema Vergara muestra que la historia de la región, que venía del siglo 18, fue borrada del texto, y quedó solo la naturaleza. Andermann dice que ese centro supuestamente vacío era un lugar poblado desde la época colonial.",
+    "La commission de Luiz Cruls quitte Rio de Janeiro pour délimiter, sur le Plateau central, la zone de la future capitale du Brésil. De nombreuses communautés y vivaient déjà.\n\nLa Constitution de 1891 ordonnait de réserver, sur le Plateau central, 14 400 km² pour la future capitale. Le 17 mai 1892, Cruls reçut la direction de la Commission d’exploration. Le groupe quitta Rio le 9 juin, avec 206 caisses et ballots, environ dix tonnes. Le train n’allait que jusqu’à Uberaba. De là, à dos d’animal, la commission atteignit Pirenópolis le 1er août.\n\nCruls divisa la commission en quatre équipes, une pour chaque angle d’un quadrilatère situé entre les parallèles 15 et 16 sud. Elles étaient dirigées par lui-même, Henrique Morize, Augusto Tasso Fragoso et Antônio Cavalcanti de Albuquerque. Les étoiles leur donnaient la position. En chemin, ils comptaient leurs pas et notaient cap et altitude. Le pic des Pireneus, auquel on prêtait 3 000 mètres, n’en eut plus que 1 385. Les travaux durèrent jusqu’en mars 1893, et le rapport parut en 1894.\n\nLe rapport contribua à fixer l’image d’un centre du Brésil en attente d’occupation. L’historienne Moema Vergara montre que l’histoire de la région, qui remontait au 18e siècle, fut effacée du texte, et qu’il n’y resta que la nature. Andermann dit que ce centre prétendument vide était un lieu peuplé depuis l’époque coloniale."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luiz-cruls",
+     "n": [
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls"
+     ]
+    },
+    {
+     "u": "/destinations/chapada-dos-veadeiros-national-park",
+     "n": [
+      "Chapada dos Veadeiros",
+      "Chapada dos Veadeiros",
+      "Chapada dos Veadeiros",
+      "Chapada dos Veadeiros"
+     ]
+    }
+   ],
+   "img": "Morize - Comissão Cruls.jpg",
+   "a": "Henrique Morize",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga em preto e branco de cerca de vinte homens de paletó e chapéu, uns sentados e outros de pé, diante de um muro de pedra e de uma árvore de muitos galhos; um deles, de barba escura, está sentado de terno branco",
+    "Old black and white photo of about twenty men in jackets and hats, some seated and others standing, in front of a stone wall and a tree with many branches; one of them, with a dark beard, sits in a white suit",
+    "Foto antigua en blanco y negro de unos veinte hombres con chaqueta y sombrero, unos sentados y otros de pie, ante un muro de piedra y un árbol de muchas ramas; uno de ellos, de barba oscura, está sentado con traje blanco",
+    "Photo ancienne en noir et blanc d’une vingtaine d’hommes en veste et chapeau, les uns assis, les autres debout, devant un mur de pierre et un arbre aux nombreuses branches ; l’un d’eux, à la barbe foncée, est assis en costume blanc"
+   ],
+   "lug": [
+    -43.2,
+    -22.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e11",
+   "n": "roquette",
+   "d": "1884-09-25",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce no Rio de Janeiro Edgard Roquette-Pinto, médico e antropólogo. Em 1912, gravou em cera cantos dos Haliti-Paresi e dos Nambikwara.",
+    "Edgard Roquette-Pinto, doctor and anthropologist, is born in Rio de Janeiro. In 1912 he recorded songs of the Haliti-Paresi and the Nambikwara on wax.",
+    "Nace en Río de Janeiro Edgard Roquette-Pinto, médico y antropólogo. En 1912 grabó en cera cantos de los Haliti-Paresi y de los Nambikwara.",
+    "Naissance à Rio de Janeiro d’Edgard Roquette-Pinto, médecin et anthropologue. En 1912, il enregistra sur cire des chants des Haliti-Paresi et des Nambikwara."
+   ],
+   "h": [
+    "Nasce Roquette-Pinto",
+    "Roquette-Pinto is born",
+    "Nace Roquette-Pinto",
+    "Naissance de Roquette-Pinto"
+   ],
+   "lx": [
+    "Nasce no Rio de Janeiro Edgard Roquette-Pinto, médico e antropólogo. Em 1912, gravou em cera cantos dos Haliti-Paresi e dos Nambikwara.\n\nRoquette-Pinto formou-se em medicina no Rio, com um trabalho sobre a medicina indígena. Em 1905, entrou para a seção de antropologia do Museu Nacional. Ali chegavam objetos mandados pela comissão de Cândido Rondon, que estendia o telégrafo de Mato Grosso ao Amazonas. Ele chamou a viagem de 1912 de “sonho de estudioso”.\n\nDepois, o telegrafista Gastão Soares e o vaqueiro João Lucas encontraram um grande grupo nos campos 14 de Abril. Mais de 200 pessoas foram chegando e acamparam por dias perto do rancho dos viajantes. Já entre os Paresi, em 22 de outubro, o fonógrafo gravou os cantos de uma festa que o chefe Luiz Cintra organizou a pedido dele. A viagem rendeu 17 cilindros de cera: 14 com música Paresi e Nambikwara e três com cantigas de sertanejos de Cuiabá. Lendas Paresi gravadas em outros cilindros se estragaram no caminho. O professor Astolpho Tavares passou parte dos cantos para a pauta.",
+    "Edgard Roquette-Pinto, doctor and anthropologist, is born in Rio de Janeiro. In 1912 he recorded songs of the Haliti-Paresi and the Nambikwara on wax.\n\nRoquette-Pinto qualified as a doctor in Rio with a study of Indigenous medicine. In 1905 he joined the anthropology section of the National Museum. Objects were arriving there from the commission of Cândido Rondon, which was stretching the telegraph from Mato Grosso to the Amazon. He called the 1912 journey a “scholar’s dream”.\n\nLater, the telegraph operator Gastão Soares and the cowhand João Lucas met a large group on the 14 de Abril grasslands. More than 200 people arrived and camped for days near the travellers’ shelter. Among the Paresi, on 22 October, the phonograph recorded the songs of a feast that the chief Luiz Cintra organised at his request. The journey yielded 17 wax cylinders: 14 with Paresi and Nambikwara music and three with songs of country people from Cuiabá. Paresi legends recorded on other cylinders were ruined on the way. The teacher Astolpho Tavares wrote some of the songs down as scores.",
+    "Nace en Río de Janeiro Edgard Roquette-Pinto, médico y antropólogo. En 1912 grabó en cera cantos de los Haliti-Paresi y de los Nambikwara.\n\nRoquette-Pinto se graduó en medicina en Río, con un trabajo sobre la medicina indígena. En 1905 entró en la sección de antropología del Museo Nacional. Allí llegaban objetos enviados por la comisión de Cândido Rondon, que tendía el telégrafo de Mato Grosso al Amazonas. Llamó al viaje de 1912 “sueño de estudioso”.\n\nDespués, el telegrafista Gastão Soares y el vaquero João Lucas encontraron a un gran grupo en los campos 14 de Abril. Más de 200 personas fueron llegando y acamparon varios días cerca del rancho de los viajeros. Ya entre los Paresi, el 22 de octubre, el fonógrafo grabó los cantos de una fiesta que el jefe Luiz Cintra organizó a petición suya. El viaje dio 17 cilindros de cera: 14 con música Paresi y Nambikwara y tres con canciones de gente del campo de Cuiabá. Unas leyendas Paresi grabadas en otros cilindros se estropearon por el camino. El profesor Astolpho Tavares pasó parte de los cantos a la partitura.",
+    "Naissance à Rio de Janeiro d’Edgard Roquette-Pinto, médecin et anthropologue. En 1912, il enregistra sur cire des chants des Haliti-Paresi et des Nambikwara.\n\nRoquette-Pinto devint médecin à Rio, avec un travail sur la médecine autochtone. En 1905, il entra à la section d’anthropologie du Musée national. Des objets y arrivaient, envoyés par la commission de Cândido Rondon, qui tendait le télégraphe du Mato Grosso à l’Amazonie. Il appela le voyage de 1912 un « rêve d’érudit ».\n\nPlus tard, le télégraphiste Gastão Soares et le vacher João Lucas rencontrèrent un grand groupe dans la savane dite 14 de Abril. Plus de 200 personnes arrivèrent et campèrent plusieurs jours près de l’abri des voyageurs. Chez les Paresi, le 22 octobre, le phonographe enregistra les chants d’une fête que le chef Luiz Cintra organisa à sa demande. Le voyage donna 17 cylindres de cire : 14 avec de la musique paresi et nambikwara et trois avec des chansons de gens de la campagne de Cuiabá. Des légendes paresi gravées sur d’autres cylindres furent abîmées en route. Le professeur Astolpho Tavares transcrivit une partie des chants sur partition."
+   ],
+   "l": [
+    {
+     "u": "/explorers/edgard-roquette-pinto",
+     "n": [
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto"
+     ]
+    },
+    {
+     "u": "/explorers/candido-rondon",
+     "n": [
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon"
+     ]
+    }
+   ],
+   "img": "Albert Einstein no Museu Nacional, 1925.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de um grupo de homens de terno numa escadaria larga de pedra. Na frente, um homem de cabelo grisalho e terno claro; ao lado dele, à esquerda da foto, um homem de cabelo escuro, terno preto e gravata-borboleta, com um papel na mão",
+    "Old photo of a group of men in suits on a wide stone staircase. At the front, a grey-haired man in a light suit; beside him, on the left of the photo, a dark-haired man in a black suit and bow tie, holding a piece of paper",
+    "Foto antigua de un grupo de hombres de traje en una escalinata ancha de piedra. Delante, un hombre de pelo canoso y traje claro; a su lado, a la izquierda de la foto, un hombre de pelo oscuro, traje negro y pajarita, con un papel en la mano",
+    "Photo ancienne d’un groupe d’hommes en costume sur un large escalier de pierre. Devant, un homme aux cheveux gris en costume clair ; à côté de lui, à gauche sur la photo, un homme aux cheveux foncés, en costume noir et nœud papillon, un papier à la main"
+   ],
+   "lug": [
+    -43.2,
+    -22.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e12",
+   "n": "roquette",
+   "d": "1923-04-20",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 2,
+   "x": [
+    "Cientistas fundam a Rádio Sociedade do Rio de Janeiro, com aulas e concertos. Roquette-Pinto é um dos fundadores. Pernambuco disputa o título de primeira rádio do país.",
+    "Scientists found Rádio Sociedade in Rio de Janeiro, with lessons and concerts. Roquette-Pinto is one of the founders. Pernambuco also claims Brazil’s first radio station.",
+    "Unos científicos fundan la Rádio Sociedade de Río de Janeiro, con clases y conciertos. Roquette-Pinto es uno de los fundadores. Pernambuco disputa el título de primera radio del país.",
+    "Des scientifiques fondent la Rádio Sociedade de Rio de Janeiro, avec des cours et des concerts. Roquette-Pinto est l’un des fondateurs. Le Pernambouc revendique aussi la première radio du pays."
+   ],
+   "h": [
+    "Nasce a Rádio Sociedade",
+    "Rádio Sociedade is founded",
+    "Nace la Rádio Sociedade",
+    "Naissance de la Rádio Sociedade"
+   ],
+   "lx": [
+    "Cientistas fundam a Rádio Sociedade do Rio de Janeiro, com aulas e concertos. Roquette-Pinto é um dos fundadores. Pernambuco disputa o título de primeira rádio do país.\n\nEm 20 de abril de 1923, cientistas da Academia Brasileira de Ciências fundaram a Rádio Sociedade do Rio de Janeiro. Muitos a chamam de primeira emissora do país. Há disputa: o Rádio Clube de Pernambuco foi fundado em 1919 e reorganizado em 1923, e o pesquisador Luiz Artur Ferraretto defende que o rádio brasileiro começou no Recife. O presidente da Rádio Sociedade era o astrônomo Henrique Morize, que tinha fotografado a comissão de Luiz Cruls. Roquette-Pinto foi um dos fundadores. Havia jornal, concertos, programa infantil e aulas.\n\nDirigiu o Museu Nacional de 1926 a 1936. Naquele ano, a rádio foi doada ao governo e virou a Rádio MEC. Também em 1936 nasceu o Instituto Nacional de Cinema Educativo, que ele dirigiu até 1947, com o cineasta Humberto Mauro. O instituto serviu ainda à propaganda nacionalista de Getúlio Vargas, que virou ditador em 1937. Roquette-Pinto morreu em 18 de outubro de 1954, aos 70 anos.",
+    "Scientists found Rádio Sociedade in Rio de Janeiro, with lessons and concerts. Roquette-Pinto is one of the founders. Pernambuco also claims Brazil’s first radio station.\n\nOn 20 April 1923, scientists of the Brazilian Academy of Sciences founded Rádio Sociedade do Rio de Janeiro. Many call it the country’s first radio station. That is disputed: Rádio Clube de Pernambuco was founded in 1919 and reorganised in 1923, and the scholar Luiz Artur Ferraretto argues that Brazilian radio began in Recife. The president of Rádio Sociedade was the astronomer Henrique Morize, who had photographed Luiz Cruls’s commission. Roquette-Pinto was one of the founders. It broadcast news, concerts, a children’s programme and lessons.\n\nHe ran the National Museum from 1926 to 1936. That year the station was donated to the government and became Rádio MEC. Also in 1936 the National Institute of Educational Cinema was born, which he directed until 1947, with the film-maker Humberto Mauro. The institute also served the nationalist propaganda of Getúlio Vargas, who became a dictator in 1937. Roquette-Pinto died on 18 October 1954, aged 70.",
+    "Unos científicos fundan la Rádio Sociedade de Río de Janeiro, con clases y conciertos. Roquette-Pinto es uno de los fundadores. Pernambuco disputa el título de primera radio del país.\n\nEl 20 de abril de 1923, científicos de la Academia Brasileña de Ciencias fundaron la Rádio Sociedade do Rio de Janeiro. Muchos la llaman la primera emisora del país. Hay disputa: el Rádio Clube de Pernambuco se fundó en 1919 y se reorganizó en 1923, y el investigador Luiz Artur Ferraretto defiende que la radio brasileña empezó en Recife. El presidente de la Rádio Sociedade era el astrónomo Henrique Morize, que había fotografiado la comisión de Luiz Cruls. Roquette-Pinto fue uno de los fundadores. Había noticias, conciertos, programa infantil y clases.\n\nDirigió el Museo Nacional de 1926 a 1936. Ese año, la radio fue donada al gobierno y pasó a ser la Rádio MEC. También en 1936 nació el Instituto Nacional de Cine Educativo, que él dirigió hasta 1947, con el cineasta Humberto Mauro. El instituto sirvió además a la propaganda nacionalista de Getúlio Vargas, que se hizo dictador en 1937. Roquette-Pinto murió el 18 de octubre de 1954, a los 70 años.",
+    "Des scientifiques fondent la Rádio Sociedade de Rio de Janeiro, avec des cours et des concerts. Roquette-Pinto est l’un des fondateurs. Le Pernambouc revendique aussi la première radio du pays.\n\nLe 20 avril 1923, des scientifiques de l’Académie brésilienne des sciences fondèrent la Rádio Sociedade do Rio de Janeiro. Beaucoup l’appellent la première station du pays. C’est contesté : le Rádio Clube de Pernambuco fut fondé en 1919 et réorganisé en 1923, et le chercheur Luiz Artur Ferraretto soutient que la radio brésilienne commença à Recife. Le président de la Rádio Sociedade était l’astronome Henrique Morize, qui avait photographié la commission de Luiz Cruls. Roquette-Pinto fut l’un des fondateurs. Il y avait des informations, des concerts, une émission pour enfants et des cours.\n\nIl dirigea le Musée national de 1926 à 1936. Cette année-là, la station fut donnée au gouvernement et devint la Rádio MEC. En 1936 naquit aussi l’Institut national du cinéma éducatif, qu’il dirigea jusqu’en 1947, avec le cinéaste Humberto Mauro. L’institut servit aussi la propagande nationaliste de Getúlio Vargas, devenu dictateur en 1937. Roquette-Pinto mourut le 18 octobre 1954, à 70 ans."
+   ],
+   "l": [
+    {
+     "u": "/explorers/edgard-roquette-pinto",
+     "n": [
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto",
+      "Edgard Roquette-Pinto"
+     ]
+    }
+   ],
+   "img": "Fonógrafo - Coleção Roquette-Pinto MN 01.jpg",
+   "a": "Dornicke",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Fonógrafo antigo com caixa de madeira escura, manivela na lateral, um cilindro claro na horizontal e peças de metal preto; atrás, a tampa curva da caixa",
+    "Old phonograph with a dark wooden case, a crank on the side, a pale horizontal cylinder and black metal parts; behind it, the curved lid of the case",
+    "Fonógrafo antiguo con caja de madera oscura, manivela en el lateral, un cilindro claro en horizontal y piezas de metal negro; detrás, la tapa curva de la caja",
+    "Phonographe ancien à caisse de bois foncé, manivelle sur le côté, cylindre clair à l’horizontale et pièces de métal noir ; derrière, le couvercle bombé de la caisse"
+   ],
+   "lug": [
+    -43.2,
+    -22.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e13",
+   "n": "evliya",
+   "d": "1611-03-25",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Istambul, segundo o próprio livro, Evliya Çelebi. Ele viajou por mais de 40 anos e contou tudo nos dez volumes do Seyahatname.",
+    "Evliya Çelebi is born in Istanbul, according to his own book. He travelled for over 40 years and told it all in the ten volumes of the Seyahatname.",
+    "Nace en Estambul, según su propio libro, Evliya Çelebi. Viajó durante más de 40 años y lo contó todo en los diez volúmenes del Seyahatname.",
+    "Naissance à Istanbul, selon son propre livre, d’Evliya Çelebi. Il voyagea plus de 40 ans et raconta tout dans les dix volumes du Seyahatname."
+   ],
+   "h": [
+    "Nasce Evliya Çelebi",
+    "Evliya Çelebi is born",
+    "Nace Evliya Çelebi",
+    "Naissance d’Evliya Çelebi"
+   ],
+   "lx": [
+    "Nasce em Istambul, segundo o próprio livro, Evliya Çelebi. Ele viajou por mais de 40 anos e contou tudo nos dez volumes do Seyahatname.\n\nA história que abre o livro se passa em agosto de 1630. Evliya, com 19 anos, sonha que está numa mesquita de Istambul e que o Profeta aparece com seus companheiros. Quer pedir a intercessão dele no Juízo Final, “şefaat”. Nervoso, diz “seyahat”, viagem. O Profeta sorri e concede as duas.\n\nEvliya estudou por sete anos numa escola religiosa e aprendeu o Alcorão de cor. Em 1636, recitou em público em Santa Sofia e chamou a atenção do sultão Murad IV. Entrou para a escola do palácio, onde estudou caligrafia, música e gramática, e divertia o sultão com histórias. Uns dois anos depois saiu como cavaleiro.",
+    "Evliya Çelebi is born in Istanbul, according to his own book. He travelled for over 40 years and told it all in the ten volumes of the Seyahatname.\n\nThe story that opens the book takes place in August 1630. Evliya, aged 19, dreams that he is in a mosque in Istanbul and that the Prophet appears with his companions. He wants to ask for his intercession on Judgement Day, “şefaat”. Flustered, he says “seyahat”, travel. The Prophet smiles and grants both.\n\nEvliya studied for seven years at a religious school and learned the Koran by heart. In 1636 he recited in public in Hagia Sophia and caught the attention of Sultan Murad IV. He entered the palace school, where he studied calligraphy, music and grammar, and entertained the sultan with stories. About two years later he left as a cavalryman.",
+    "Nace en Estambul, según su propio libro, Evliya Çelebi. Viajó durante más de 40 años y lo contó todo en los diez volúmenes del Seyahatname.\n\nLa historia que abre el libro ocurre en agosto de 1630. Evliya, con 19 años, sueña que está en una mezquita de Estambul y que el Profeta aparece con sus compañeros. Quiere pedirle su intercesión en el Juicio Final, “şefaat”. Nervioso, dice “seyahat”, viaje. El Profeta sonríe y le concede las dos.\n\nEvliya estudió siete años en una escuela religiosa y aprendió el Corán de memoria. En 1636 recitó en público en Santa Sofía y llamó la atención del sultán Murad IV. Entró en la escuela del palacio, donde estudió caligrafía, música y gramática, y divertía al sultán con historias. Unos dos años después salió como jinete.",
+    "Naissance à Istanbul, selon son propre livre, d’Evliya Çelebi. Il voyagea plus de 40 ans et raconta tout dans les dix volumes du Seyahatname.\n\nL’histoire qui ouvre le livre se passe en août 1630. Evliya, 19 ans, rêve qu’il est dans une mosquée d’Istanbul et que le Prophète apparaît avec ses compagnons. Il veut demander son intercession au Jugement dernier, « şefaat ». Troublé, il dit « seyahat », voyage. Le Prophète sourit et accorde les deux.\n\nEvliya étudia sept ans dans une école religieuse et apprit le Coran par cœur. En 1636, il récita en public à Sainte-Sophie et attira l’attention du sultan Murad IV. Il entra à l’école du palais, où il étudia calligraphie, musique et grammaire, et divertissait le sultan par ses histoires. Environ deux ans plus tard, il en sortit cavalier."
+   ],
+   "l": [
+    {
+     "u": "/explorers/evliya-celebi",
+     "n": [
+      "Evliya Çelebi",
+      "Evliya Çelebi",
+      "Evliya Çelebi",
+      "Evliya Çelebi"
+     ]
+    },
+    {
+     "u": "/destinations/istanbul",
+     "n": [
+      "Istambul",
+      "Istanbul",
+      "Estambul",
+      "Istanbul"
+     ]
+    },
+    {
+     "u": "/explorers/piri-reis",
+     "n": [
+      "Piri Reis",
+      "Piri Reis",
+      "Piri Reis",
+      "Piri Reis"
+     ]
+    }
+   ],
+   "img": "Seyahatname C1 Evliya Çelebi.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Folha de rosto de livro antigo, em papel manchado, com título e texto em letras árabes pretas; há um carimbo redondo vermelho no alto e dois carimbos retangulares de biblioteca",
+    "Title page of an old book, on stained paper, with title and text in black Arabic script; there is a round red stamp at the top and two rectangular library stamps",
+    "Portada de un libro antiguo, en papel manchado, con título y texto en letras árabes negras; hay un sello redondo rojo arriba y dos sellos rectangulares de biblioteca",
+    "Page de titre d’un livre ancien, sur papier taché, avec titre et texte en caractères arabes noirs ; un cachet rond rouge en haut et deux cachets rectangulaires de bibliothèque"
+   ],
+   "lug": [
+    28.96,
+    41.01,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e14",
+   "n": "faxian",
+   "d": "0399",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "O monge Faxian sai de Chang’an, a pé, para buscar na Índia as regras que faltavam aos mosteiros chineses. Voltaria por mar, por volta de 412.",
+    "The monk Faxian leaves Chang’an on foot to look in India for the rules that Chinese monasteries lacked. He would return by sea, around 412.",
+    "El monje Faxian sale de Chang’an, a pie, para buscar en la India las reglas que faltaban a los monasterios chinos. Volvería por mar, hacia 412.",
+    "Le moine Faxian quitte Chang’an à pied pour chercher en Inde les règles qui manquaient aux monastères chinois. Il reviendra par mer, vers 412."
+   ],
+   "h": [
+    "Faxian parte para a Índia",
+    "Faxian sets out for India",
+    "Faxian parte hacia la India",
+    "Faxian part pour l’Inde"
+   ],
+   "lx": [
+    "O monge Faxian sai de Chang’an, a pé, para buscar na Índia as regras que faltavam aos mosteiros chineses. Voltaria por mar, por volta de 412.\n\nOs mosteiros da época seguiam o Vinaya, o conjunto de regras da vida dos monges: como comer, vestir-se, conviver, resolver faltas. Em Chang’an, Faxian lamentava que esses livros estivessem mutilados e com falhas. Combinou com Huijing, Daozheng, Huiying e Huiwei ir procurá-los onde o budismo nasceu.\n\nLi Hao, prefeito de Dunhuang, forneceu o necessário para a travessia do deserto. Faxian conta que ali não se via ave no céu nem bicho no chão. O único sinal do caminho eram ossos de quem tinha morrido. Foram 17 dias até o reino de Shanshan. Depois, até Khotan, mais de um mês por terra sem gente, com rios difíceis de cruzar.",
+    "The monk Faxian leaves Chang’an on foot to look in India for the rules that Chinese monasteries lacked. He would return by sea, around 412.\n\nMonasteries of the time followed the Vinaya, the body of rules for monks’ lives: how to eat, dress, live together and deal with offences. In Chang’an Faxian lamented that these books were mutilated and full of gaps. He agreed with Huijing, Daozheng, Huiying and Huiwei to look for them where Buddhism was born.\n\nLi Hao, prefect of Dunhuang, supplied what they needed to cross the desert. Faxian tells that no bird could be seen in the sky there, nor any animal on the ground. The only mark of the way was the bones of those who had died. It took 17 days to reach the kingdom of Shanshan. Then came more than a month to Khotan, across empty country, with rivers hard to cross.",
+    "El monje Faxian sale de Chang’an, a pie, para buscar en la India las reglas que faltaban a los monasterios chinos. Volvería por mar, hacia 412.\n\nLos monasterios de la época seguían el Vinaya, el conjunto de reglas de la vida de los monjes: cómo comer, vestirse, convivir, resolver faltas. En Chang’an, Faxian lamentaba que esos libros estuvieran mutilados y con lagunas. Acordó con Huijing, Daozheng, Huiying y Huiwei ir a buscarlos donde nació el budismo.\n\nLi Hao, prefecto de Dunhuang, les dio lo necesario para cruzar el desierto. Faxian cuenta que allí no se veía ave en el cielo ni animal en el suelo. La única señal del camino eran los huesos de quienes habían muerto. Fueron 17 días hasta el reino de Shanshan. Después, hasta Jotán, más de un mes por tierra sin gente, con ríos difíciles de cruzar.",
+    "Le moine Faxian quitte Chang’an à pied pour chercher en Inde les règles qui manquaient aux monastères chinois. Il reviendra par mer, vers 412.\n\nLes monastères de l’époque suivaient le Vinaya, l’ensemble des règles de la vie des moines : manger, se vêtir, vivre ensemble, régler les fautes. À Chang’an, Faxian déplorait que ces livres soient mutilés et lacunaires. Il convint avec Huijing, Daozheng, Huiying et Huiwei d’aller les chercher là où le bouddhisme était né.\n\nLi Hao, préfet de Dunhuang, leur fournit de quoi traverser le désert. Faxian raconte qu’on n’y voyait ni oiseau dans le ciel ni bête au sol. Le seul repère était les ossements de ceux qui étaient morts. Il fallut 17 jours jusqu’au royaume de Shanshan. Puis plus d’un mois jusqu’à Khotan, par un pays vide, avec des rivières difficiles à franchir."
+   ],
+   "l": [
+    {
+     "u": "/explorers/faxian",
+     "n": [
+      "Faxian",
+      "Faxian",
+      "Faxian",
+      "Faxian"
+     ]
+    },
+    {
+     "u": "/explorers/xuanzang",
+     "n": [
+      "Xuanzang",
+      "Xuanzang",
+      "Xuanzang",
+      "Xuanzang"
+     ]
+    },
+    {
+     "u": "/destinations/sri-lanka",
+     "n": [
+      "Sri Lanka",
+      "Sri Lanka",
+      "Sri Lanka",
+      "Sri Lanka"
+     ]
+    }
+   ],
+   "img": "Fa Hsien at the ruins of Asoka's palace.jpg",
+   "a": "Allan Stewart",
+   "c": "Public domain",
+   "alt": [
+    "Desenho em preto e branco de quatro homens de cabeça raspada, com túnicas claras, diante de pilares e muros em ruínas cobertos de relevos; há blocos caídos e mato alto em primeiro plano",
+    "Black and white drawing of four men with shaven heads and pale robes before ruined pillars and walls covered in reliefs; fallen blocks and tall plants fill the foreground",
+    "Dibujo en blanco y negro de cuatro hombres de cabeza rapada, con túnicas claras, ante pilares y muros en ruinas cubiertos de relieves; hay bloques caídos y maleza alta en primer plano",
+    "Dessin en noir et blanc de quatre hommes au crâne rasé, en robes claires, devant des piliers et des murs en ruine couverts de reliefs ; des blocs tombés et de hautes herbes occupent le premier plan"
+   ],
+   "lug": [
+    108.94,
+    34.34,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e15",
+   "n": "ibnfadlan",
+   "d": "0921-06-21",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "A embaixada do califa al-Muqtadir deixa Bagdá rumo ao Volga. Ibn Fadlan leva a carta e escreveria o relato da viagem.",
+    "The embassy of Caliph al-Muqtadir leaves Baghdad for the Volga. Ibn Fadlan carries the letter and would write the account of the journey.",
+    "La embajada del califa al-Muqtadir deja Bagdad rumbo al Volga. Ibn Fadlan lleva la carta y escribiría el relato del viaje.",
+    "L’ambassade du calife al-Muqtadir quitte Bagdad pour la Volga. Ibn Fadlan porte la lettre et écrira le récit du voyage."
+   ],
+   "h": [
+    "Ibn Fadlan sai de Bagdá",
+    "Ibn Fadlan leaves Baghdad",
+    "Ibn Fadlan sale de Bagdad",
+    "Ibn Fadlan quitte Bagdad"
+   ],
+   "lx": [
+    "A embaixada do califa al-Muqtadir deixa Bagdá rumo ao Volga. Ibn Fadlan leva a carta e escreveria o relato da viagem.\n\nO rei dos búlgaros do Volga, Almish, escreveu ao califa com três pedidos: gente que ensinasse a religião, uma mesquita e uma fortaleza contra os reis inimigos. O principal deles era o cagã dos cazares, judeu, a quem os búlgaros pagavam tributo em peles.\n\nO chefe da missão era Sawsan al-Rassi. Iam também Takin, o turco, Bars, o eslavo, e Abdallah ibn Bashtu, o cazar que trouxera a carta do rei. Ibn Fadlan leria as mensagens, entregaria os presentes e cuidaria dos juristas e professores.",
+    "The embassy of Caliph al-Muqtadir leaves Baghdad for the Volga. Ibn Fadlan carries the letter and would write the account of the journey.\n\nThe king of the Volga Bulghars, Almish, wrote to the caliph with three requests: people to teach the religion, a mosque and a fortress against hostile kings. The chief of these was the khagan of the Khazars, a Jew, to whom the Bulghars paid tribute in furs.\n\nThe head of the mission was Sawsan al-Rassi. With him went Takin the Turk, Bars the Slav and Abdallah ibn Bashtu, the Khazar who had brought the king’s letter. Ibn Fadlan was to read the messages, deliver the gifts and look after the jurists and teachers.",
+    "La embajada del califa al-Muqtadir deja Bagdad rumbo al Volga. Ibn Fadlan lleva la carta y escribiría el relato del viaje.\n\nEl rey de los búlgaros del Volga, Almish, escribió al califa con tres peticiones: gente que enseñara la religión, una mezquita y una fortaleza contra los reyes enemigos. El principal era el kagan de los jázaros, judío, a quien los búlgaros pagaban tributo en pieles.\n\nEl jefe de la misión era Sawsan al-Rassi. Iban también Takin, el turco, Bars, el eslavo, y Abdallah ibn Bashtu, el jázaro que había traído la carta del rey. Ibn Fadlan leería los mensajes, entregaría los regalos y se ocuparía de los juristas y maestros.",
+    "L’ambassade du calife al-Muqtadir quitte Bagdad pour la Volga. Ibn Fadlan porte la lettre et écrira le récit du voyage.\n\nLe roi des Bulgares de la Volga, Almish, écrivit au calife avec trois demandes : des gens pour enseigner la religion, une mosquée et une forteresse contre les rois ennemis. Le principal était le khagan des Khazars, juif, à qui les Bulgares payaient un tribut en fourrures.\n\nLe chef de la mission était Sawsan al-Rassi. L’accompagnaient Takin le Turc, Bars le Slave et Abdallah ibn Bashtu, le Khazar qui avait apporté la lettre du roi. Ibn Fadlan devait lire les messages, remettre les cadeaux et encadrer juristes et maîtres."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ibn-fadlan",
+     "n": [
+      "Ibn Fadlan",
+      "Ibn Fadlan",
+      "Ibn Fadlan",
+      "Ibn Fadlan"
+     ]
+    },
+    {
+     "u": "/destinations/samarkand-bukhara-khiva",
+     "n": [
+      "Samarcanda, Bukhara e Khiva",
+      "Samarkand, Bukhara and Khiva",
+      "Samarcanda, Bujará y Jiva",
+      "Samarcande, Boukhara et Khiva"
+     ]
+    }
+   ],
+   "img": "Ibn fadlan, Bnf ms arabe 6600.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Página de manuscrito em árabe, com 25 linhas de tinta preta dentro de uma moldura vermelha; algumas palavras estão escritas em vermelho, em papel bege",
+    "Page of an Arabic manuscript, with 25 lines in black ink inside a red frame; a few words are written in red, on beige paper",
+    "Página de un manuscrito en árabe, con 25 líneas de tinta negra dentro de un marco rojo; algunas palabras están escritas en rojo, sobre papel beis",
+    "Page d’un manuscrit arabe, avec 25 lignes à l’encre noire dans un cadre rouge ; quelques mots sont écrits en rouge, sur papier beige"
+   ],
+   "lug": [
+    44.4,
+    33.3,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e16",
+   "n": "ibnfadlan",
+   "d": "0922-05-12",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Depois de 70 dias pela estepe, Ibn Fadlan chega à terra dos búlgaros do Volga. Foi nessa viagem que viu os rus e o funeral de um chefe.",
+    "After 70 days across the steppe, Ibn Fadlan reaches the land of the Volga Bulghars. It was on this journey that he saw the Rus and a chief’s funeral.",
+    "Tras 70 días por la estepa, Ibn Fadlan llega a la tierra de los búlgaros del Volga. En ese viaje vio a los rus y el funeral de un jefe.",
+    "Après 70 jours de steppe, Ibn Fadlan atteint le pays des Bulgares de la Volga. C’est lors de ce voyage qu’il vit les Rus et les funérailles d’un chef."
+   ],
+   "h": [
+    "Ibn Fadlan chega aos búlgaros do Volga",
+    "Ibn Fadlan reaches the Volga Bulghars",
+    "Ibn Fadlan llega a los búlgaros del Volga",
+    "Ibn Fadlan atteint les Bulgares de la Volga"
+   ],
+   "lx": [
+    "Depois de 70 dias pela estepe, Ibn Fadlan chega à terra dos búlgaros do Volga. Foi nessa viagem que viu os rus e o funeral de um chefe.\n\nChegaram em 12 de maio de 922. O rei desceu do cavalo, prostrou-se e jogou moedas sobre os visitantes. Dias depois, ouviu de pé a carta do califa, traduzida palavra por palavra. Adotou o nome do califa, Jafar.\n\nEntão perguntou pelos 4.000 dinares. Disse a Ibn Fadlan que só dele cobraria, porque os outros não eram árabes. Ele saiu apavorado. Com o tempo, o rei passou a tratá-lo com estima e o apelidou de Abu Bakr, o Veraz, nome do primeiro califa.",
+    "After 70 days across the steppe, Ibn Fadlan reaches the land of the Volga Bulghars. It was on this journey that he saw the Rus and a chief’s funeral.\n\nThey arrived on 12 May 922. The king got off his horse, prostrated himself and threw coins over the visitors. Days later he stood to hear the caliph’s letter, translated word for word. He took the caliph’s own name, Jafar.\n\nThen he asked about the 4,000 dinars. He told Ibn Fadlan that he would claim them from him alone, because the others were not Arabs. Ibn Fadlan left in terror. In time the king came to treat him with regard and nicknamed him Abu Bakr the Truthful, after the first caliph.",
+    "Tras 70 días por la estepa, Ibn Fadlan llega a la tierra de los búlgaros del Volga. En ese viaje vio a los rus y el funeral de un jefe.\n\nLlegaron el 12 de mayo de 922. El rey bajó del caballo, se postró y lanzó monedas sobre los visitantes. Días después escuchó de pie la carta del califa, traducida palabra por palabra. Adoptó el nombre del califa, Yafar.\n\nEntonces preguntó por los 4.000 dinares. Dijo a Ibn Fadlan que solo a él se los reclamaría, porque los otros no eran árabes. Él salió aterrado. Con el tiempo, el rey pasó a tratarlo con aprecio y lo apodó Abu Bakr el Veraz, como el primer califa.",
+    "Après 70 jours de steppe, Ibn Fadlan atteint le pays des Bulgares de la Volga. C’est lors de ce voyage qu’il vit les Rus et les funérailles d’un chef.\n\nIls arrivèrent le 12 mai 922. Le roi descendit de cheval, se prosterna et jeta des pièces sur les visiteurs. Quelques jours plus tard, il écouta debout la lettre du calife, traduite mot à mot. Il prit le nom du calife, Jafar.\n\nPuis il demanda les 4 000 dinars. Il dit à Ibn Fadlan qu’il ne les réclamerait qu’à lui, car les autres n’étaient pas arabes. Celui-ci sortit terrifié. Avec le temps, le roi le traita avec estime et le surnomma Abu Bakr le Véridique, comme le premier calife."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ibn-fadlan",
+     "n": [
+      "Ibn Fadlan",
+      "Ibn Fadlan",
+      "Ibn Fadlan",
+      "Ibn Fadlan"
+     ]
+    },
+    {
+     "u": "/explorers/leif-erikson",
+     "n": [
+      "Leif Eriksson",
+      "Leif Erikson",
+      "Leif Erikson",
+      "Leif Eriksson"
+     ]
+    }
+   ],
+   "img": "Bolghar Cathedral Mosque 2024-07-12 1056.jpg",
+   "a": "Mike1979 Russia",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Muralhas baixas de pedra clara em ruínas sobre um gramado; atrás delas, um minarete redondo de ponta preta e uma igreja branca de duas torres, sob céu azul",
+    "Low ruined walls of pale stone on a lawn; behind them a round minaret with a black tip and a white church with two towers, under a blue sky",
+    "Muros bajos de piedra clara en ruinas sobre un prado; detrás, un minarete redondo de punta negra y una iglesia blanca de dos torres, bajo un cielo azul",
+    "Murs bas de pierre claire, en ruine, sur une pelouse ; derrière eux, un minaret rond à pointe noire et une église blanche à deux tours, sous un ciel bleu"
+   ],
+   "lug": [
+    49.0,
+    54.7,
+    "a"
+   ]
+  },
+  {
+   "id": "lt-e17",
+   "n": "ibnjubayr",
+   "d": "1185-04-25",
+   "k": "exped",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Ibn Jubayr chega em casa, em Granada, mais de dois anos depois de partir para Meca. No caminho, passou por portos dos cruzados e por um naufrágio.",
+    "Ibn Jubayr reaches home in Granada, more than two years after leaving for Mecca. On the way he passed through crusader ports and a shipwreck.",
+    "Ibn Yubair llega a su casa, en Granada, más de dos años después de partir hacia La Meca. En el camino pasó por puertos de los cruzados y por un naufragio.",
+    "Ibn Jubayr retrouve sa maison, à Grenade, plus de deux ans après son départ pour La Mecque. En chemin, il traversa des ports croisés et fit naufrage."
+   ],
+   "h": [
+    "Ibn Jubayr volta a Granada",
+    "Ibn Jubayr returns to Granada",
+    "Ibn Yubair vuelve a Granada",
+    "Ibn Jubayr rentre à Grenade"
+   ],
+   "lx": [
+    "Ibn Jubayr chega em casa, em Granada, mais de dois anos depois de partir para Meca. No caminho, passou por portos dos cruzados e por um naufrágio.\n\nO navio, comandado por um genovês, saiu de Acre em 18 de outubro de 1184 com mais de 2.000 peregrinos cristãos, pela conta dele, e um grupo de muçulmanos. O vento contrário quebrou uma verga, a comida encareceu e houve mortos lançados ao mar. Na noite de 8 para 9 de dezembro, já diante de Messina, a ventania jogou o navio contra a costa.\n\nDesembarcou em Cartagena e chegou em casa, em Granada, em 25 de abril de 1185. Fez a segunda viagem entre 1189 e 1191, depois da notícia de que Saladino tomara Jerusalém. A terceira veio no começo dos anos 1200, após a morte da mulher, Atika. Acabou ficando em Alexandria, onde ensinava, e lá morreu. Dessas duas viagens não há relato.",
+    "Ibn Jubayr reaches home in Granada, more than two years after leaving for Mecca. On the way he passed through crusader ports and a shipwreck.\n\nThe ship, commanded by a Genoese, left Acre on 18 October 1184 with more than 2,000 Christian pilgrims, by his count, and a group of Muslims. A contrary wind broke a yard, food grew dear and the dead were cast into the sea. On the night of 8 to 9 December, already off Messina, the gale drove the ship onto the shore.\n\nHe landed at Cartagena and reached home, in Granada, on 25 April 1185. He made the second journey between 1189 and 1191, after the news that Saladin had taken Jerusalem. The third came in the early 1200s, after the death of his wife, Atika. He ended up staying in Alexandria, where he taught, and there he died. Of those two journeys there is no account.",
+    "Ibn Yubair llega a su casa, en Granada, más de dos años después de partir hacia La Meca. En el camino pasó por puertos de los cruzados y por un naufragio.\n\nEl barco, al mando de un genovés, salió de Acre el 18 de octubre de 1184 con más de 2.000 peregrinos cristianos, según su cuenta, y un grupo de musulmanes. El viento contrario rompió una verga, la comida se encareció y hubo muertos arrojados al mar. En la noche del 8 al 9 de diciembre, ya frente a Mesina, el vendaval lanzó el barco contra la costa.\n\nDesembarcó en Cartagena y llegó a casa, en Granada, el 25 de abril de 1185. Hizo el segundo viaje entre 1189 y 1191, tras la noticia de que Saladino había tomado Jerusalén. El tercero llegó a comienzos de los años 1200, después de la muerte de su mujer, Atika. Acabó quedándose en Alejandría, donde enseñaba, y allí murió. De esos dos viajes no hay relato.",
+    "Ibn Jubayr retrouve sa maison, à Grenade, plus de deux ans après son départ pour La Mecque. En chemin, il traversa des ports croisés et fit naufrage.\n\nLe navire, commandé par un Génois, quitta Acre le 18 octobre 1184 avec plus de 2 000 pèlerins chrétiens, selon son compte, et un groupe de musulmans. Le vent contraire brisa une vergue, la nourriture renchérit et des morts furent jetés à la mer. Dans la nuit du 8 au 9 décembre, déjà devant Messine, la tempête jeta le navire à la côte.\n\nIl débarqua à Carthagène et arriva chez lui, à Grenade, le 25 avril 1185. Il fit le deuxième voyage entre 1189 et 1191, après la nouvelle que Saladin avait pris Jérusalem. Le troisième vint au début des années 1200, après la mort de sa femme, Atika. Il finit par rester à Alexandrie, où il enseignait, et y mourut. De ces deux voyages, il n’existe pas de récit."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ibn-jubayr",
+     "n": [
+      "Ibn Jubayr",
+      "Ibn Jubayr",
+      "Ibn Yubair",
+      "Ibn Jubayr"
+     ]
+    },
+    {
+     "u": "/destinations/alhambra-granada",
+     "n": [
+      "Granada e a Alhambra",
+      "Granada and the Alhambra",
+      "Granada y la Alhambra",
+      "Grenade et l’Alhambra"
+     ]
+    },
+    {
+     "u": "/explorers/ibn-battuta",
+     "n": [
+      "Ibn Battuta",
+      "Ibn Battuta",
+      "Ibn Battuta",
+      "Ibn Battuta"
+     ]
+    }
+   ],
+   "img": "Martorana Palermo msu2017-0166.jpg",
+   "a": "Matthias Süßen",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Mosaico de fundo dourado: à esquerda, um rei barbudo de coroa e túnica azul enfeitada inclina a cabeça; à direita, Cristo, de manto escuro e auréola, toca a coroa dele",
+    "Mosaic with a gold background: on the left, a bearded king with a crown and ornate blue robe bows his head; on the right, Christ, with a dark mantle and halo, touches his crown",
+    "Mosaico de fondo dorado: a la izquierda, un rey barbudo con corona y túnica azul adornada inclina la cabeza; a la derecha, Cristo, con manto oscuro y aureola, le toca la corona",
+    "Mosaïque à fond d’or : à gauche, un roi barbu, couronné, en robe bleue ornée, incline la tête ; à droite, le Christ, en manteau sombre et auréolé, touche sa couronne"
+   ],
+   "lug": [
+    -3.6,
+    37.18,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e18",
+   "n": "enrique",
+   "d": "1521-03-28",
+   "k": "exped",
+   "th": "oceanos",
+   "imp": 3,
+   "x": [
+    "Perto da ilha de Limasawa, Enrique de Malaca, escravizado por Magalhães, fala com homens num barco, e eles o entendem na hora.",
+    "Near the island of Limasawa, Enrique of Malacca, enslaved by Magellan, speaks to men in a boat, and they understand him at once.",
+    "Cerca de la isla de Limasawa, Enrique de Malaca, esclavizado por Magallanes, habla con hombres de un barco, y lo entienden enseguida.",
+    "Près de l’île de Limasawa, Enrique de Malacca, asservi par Magellan, parle à des hommes dans une barque, et ils le comprennent aussitôt."
+   ],
+   "h": [
+    "Enrique se faz entender nas Filipinas",
+    "Enrique makes himself understood in the Philippines",
+    "Enrique se hace entender en Filipinas",
+    "Enrique se fait comprendre aux Philippines"
+   ],
+   "lx": [
+    "Perto da ilha de Limasawa, Enrique de Malaca, escravizado por Magalhães, fala com homens num barco, e eles o entendem na hora.\n\nEm 28 de março de 1521, perto da ilha que Pigafetta chama de Mazaua, em geral identificada com Limasawa, um barco com oito homens se aproximou. Enrique falou, e eles entenderam na hora. Logo falou também com o rei deles. No dia seguinte, foi à terra pedir comida e dizer que vinham como amigos.\n\nO argumento a favor é simples. Enrique saiu de Malaca para oeste, até a Europa. De lá, seguiu sempre para oeste e chegou a Cebu. Se dali voltou para casa, fechou o círculo antes de setembro de 1522, quando Juan Sebastián Elcano e outros 17 homens chegaram à Espanha. Se era de Cebu, já o tinha fechado em abril de 1521.\n\nO argumento contra é a falta de prova. Entre Cebu e Malaca há uns 2.500 km em linha reta, e nenhum documento mostra Enrique nesse caminho, nem em lugar algum depois de 1º de maio de 1521. Uma lista de mortos publicada por Navarrete inclui o nome dele. O historiador Rommel Curaming acha que pode ser engano; Baigorri a aceita e conclui que Enrique morreu no banquete. E a origem em Cebu é hipótese.",
+    "Near the island of Limasawa, Enrique of Malacca, enslaved by Magellan, speaks to men in a boat, and they understand him at once.\n\nOn 28 March 1521, near the island Pigafetta calls Mazaua, usually identified as Limasawa, a boat with eight men came close. Enrique spoke and they understood him at once. Soon he spoke with their king too. The next day he went ashore to ask for food and to say that they came as friends.\n\nThe case for is simple. Enrique left Malacca heading west, to Europe. From there he kept going west and reached Cebu. If he then went home, he closed the circle before September 1522, when Juan Sebastián Elcano and 17 other men reached Spain. If he was from Cebu, he had already closed it in April 1521.\n\nThe case against is the lack of proof. Between Cebu and Malacca lie some 2,500 km in a straight line, and no document shows Enrique on that route, or anywhere else after 1 May 1521. A list of the dead published by Navarrete includes his name. The historian Rommel Curaming thinks it may be a mistake; Baigorri accepts it and concludes that Enrique died at the banquet. And a Cebuano origin is a hypothesis.",
+    "Cerca de la isla de Limasawa, Enrique de Malaca, esclavizado por Magallanes, habla con hombres de un barco, y lo entienden enseguida.\n\nEl 28 de marzo de 1521, cerca de la isla que Pigafetta llama Mazaua, por lo general identificada con Limasawa, se acercó una barca con ocho hombres. Enrique habló y le entendieron enseguida. Poco después habló con su rey. Al día siguiente fue a tierra a pedir comida y a decir que venían como amigos.\n\nEl argumento a favor es sencillo. Enrique salió de Malaca hacia el oeste, hasta Europa. Desde allí siguió siempre hacia el oeste y llegó a Cebú. Si luego volvió a casa, cerró el círculo antes de septiembre de 1522, cuando Juan Sebastián Elcano y otros 17 hombres llegaron a España. Si era de Cebú, ya lo había cerrado en abril de 1521.\n\nEl argumento en contra es la falta de prueba. Entre Cebú y Malaca hay unos 2.500 km en línea recta, y ningún documento muestra a Enrique en ese camino, ni en ningún otro lugar después del 1 de mayo de 1521. Una lista de muertos publicada por Navarrete incluye su nombre. El historiador Rommel Curaming cree que puede ser un error; Baigorri la acepta y concluye que Enrique murió en el banquete. Y el origen en Cebú es una hipótesis.",
+    "Près de l’île de Limasawa, Enrique de Malacca, asservi par Magellan, parle à des hommes dans une barque, et ils le comprennent aussitôt.\n\nLe 28 mars 1521, près de l’île que Pigafetta nomme Mazaua, en général identifiée à Limasawa, une barque s’approcha avec huit hommes. Enrique parla et ils le comprirent aussitôt. Bientôt, il parla aussi à leur roi. Le lendemain, il descendit à terre demander des vivres et dire qu’ils venaient en amis.\n\nL’argument pour est simple. Enrique quitta Malacca vers l’ouest, jusqu’en Europe. De là, il continua toujours vers l’ouest et atteignit Cebu. S’il rentra ensuite chez lui, il boucla le cercle avant septembre 1522, quand Juan Sebastián Elcano et 17 autres hommes arrivèrent en Espagne. S’il était de Cebu, il l’avait déjà bouclé en avril 1521.\n\nL’argument contre est l’absence de preuve. Il y a quelque 2 500 km à vol d’oiseau entre Cebu et Malacca, et aucun document ne montre Enrique sur ce trajet, ni nulle part ailleurs après le 1er mai 1521. Une liste des morts publiée par Navarrete porte son nom. L’historien Rommel Curaming y voit une erreur possible ; Baigorri l’accepte et conclut qu’Enrique mourut au banquet. Et l’origine cebuane est une hypothèse."
+   ],
+   "l": [
+    {
+     "u": "/explorers/enrique-of-malacca",
+     "n": [
+      "Enrique de Malaca",
+      "Enrique of Malacca",
+      "Enrique de Malaca",
+      "Enrique de Malacca"
+     ]
+    },
+    {
+     "u": "/explorers/ferdinand-magellan",
+     "n": [
+      "Fernão de Magalhães",
+      "Ferdinand Magellan",
+      "Fernando de Magallanes",
+      "Fernand de Magellan"
+     ]
+    },
+    {
+     "u": "/court-of-history/first-around-the-world-elcano-or-enrique",
+     "n": [
+      "Elcano ou Enrique?",
+      "Elcano or Enrique?",
+      "¿Elcano o Enrique?",
+      "Elcano ou Enrique ?"
+     ]
+    }
+   ],
+   "img": "Plaza Sugbu and the Magellan's Cross Pavilion in Cebu City.jpg",
+   "a": "Alvin Casitas",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Praça de pedra ao anoitecer, com um pequeno pavilhão octogonal iluminado, de arcos e telhado vermelho, entre palmeiras; riscos de luz de carros cruzam a imagem",
+    "Paved square at dusk with a small lit octagonal pavilion, with arches and a red roof, among palm trees; streaks of car lights cross the picture",
+    "Plaza empedrada al anochecer, con un pequeño pabellón octogonal iluminado, de arcos y tejado rojo, entre palmeras; estelas de luz de coches cruzan la imagen",
+    "Place pavée à la tombée du jour, avec un petit pavillon octogonal éclairé, à arcades et toit rouge, parmi des palmiers ; des traînées de phares traversent l’image"
+   ],
+   "lug": [
+    125.07,
+    9.93,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e19",
+   "n": "barreto",
+   "d": "1595-10-18",
+   "k": "exped",
+   "th": "oceanos",
+   "imp": 3,
+   "x": [
+    "Álvaro de Mendaña morre na ilha de Santa Cruz, no Pacífico, e Isabel Barreto passa a governar a expedição. Os soldados já tinham matado muitos moradores das ilhas.",
+    "Álvaro de Mendaña dies on the island of Santa Cruz, in the Pacific, and Isabel Barreto becomes governor of the expedition. Its soldiers had already killed many islanders.",
+    "Álvaro de Mendaña muere en la isla de Santa Cruz, en el Pacífico, e Isabel Barreto pasa a gobernar la expedición. Los soldados ya habían matado a muchos habitantes de las islas.",
+    "Álvaro de Mendaña meurt sur l’île de Santa Cruz, dans le Pacifique, et Isabel Barreto prend le gouvernement de l’expédition. Les soldats avaient déjà tué beaucoup d’habitants des îles."
+   ],
+   "h": [
+    "Isabel Barreto assume a expedição",
+    "Isabel Barreto takes over the expedition",
+    "Isabel Barreto asume la expedición",
+    "Isabel Barreto prend la tête de l’expédition"
+   ],
+   "lx": [
+    "Álvaro de Mendaña morre na ilha de Santa Cruz, no Pacífico, e Isabel Barreto passa a governar a expedição. Os soldados já tinham matado muitos moradores das ilhas.\n\nUma doença se espalhou pela colônia. Na véspera de morrer, Mendaña ditou o testamento: Isabel seria herdeira e governadora, como lhe permitia uma ordem do rei, e o irmão dela, Lorenzo, capitão-general. Mendaña morreu no dia 18. Lorenzo, ferido por uma flecha, morreu em 2 de novembro.\n\nTodos pediam para ir embora. Em 18 de novembro, os três navios que restavam partiram. Isabel mandou procurar o Santa Isabel na ilha de San Cristóbal (Makira). Depois de dois dias sem ver terra, e a pedido de todos, ordenou o rumo de Manila. A bordo do San Jerónimo ia muita gente doente, com pouca água e um casco que fazia água.",
+    "Álvaro de Mendaña dies on the island of Santa Cruz, in the Pacific, and Isabel Barreto becomes governor of the expedition. Its soldiers had already killed many islanders.\n\nDisease spread through the colony. On the eve of his death Mendaña dictated his will: Isabel was to be his heir and governor, as a royal order allowed, and her brother Lorenzo captain-general. Mendaña died on the 18th. Lorenzo, wounded by an arrow, died on 2 November.\n\nEveryone begged to leave. On 18 November the three remaining ships sailed. Isabel ordered a search for the Santa Isabel at the island of San Cristóbal (Makira). After two days without sighting land, and at everyone’s request, she ordered the course for Manila. The San Jerónimo carried many sick people, little water and a leaking hull.",
+    "Álvaro de Mendaña muere en la isla de Santa Cruz, en el Pacífico, e Isabel Barreto pasa a gobernar la expedición. Los soldados ya habían matado a muchos habitantes de las islas.\n\nUna enfermedad se extendió por la colonia. La víspera de morir, Mendaña dictó su testamento: Isabel sería heredera y gobernadora, como le permitía una orden del rey, y el hermano de ella, Lorenzo, capitán general. Mendaña murió el día 18. Lorenzo, herido por una flecha, murió el 2 de noviembre.\n\nTodos pedían irse. El 18 de noviembre partieron las tres naves que quedaban. Isabel mandó buscar a la Santa Isabel en la isla de San Cristóbal (Makira). Tras dos días sin ver tierra, y a petición de todos, ordenó el rumbo de Manila. En la San Jerónimo iba mucha gente enferma, con poca agua y un casco que hacía agua.",
+    "Álvaro de Mendaña meurt sur l’île de Santa Cruz, dans le Pacifique, et Isabel Barreto prend le gouvernement de l’expédition. Les soldats avaient déjà tué beaucoup d’habitants des îles.\n\nUne maladie se répandit dans la colonie. La veille de sa mort, Mendaña dicta son testament : Isabel serait héritière et gouverneure, comme l’y autorisait un ordre du roi, et le frère de celle-ci, Lorenzo, capitaine général. Mendaña mourut le 18. Lorenzo, blessé par une flèche, mourut le 2 novembre.\n\nTous demandaient à partir. Le 18 novembre, les trois navires restants appareillèrent. Isabel fit chercher le Santa Isabel à l’île de San Cristóbal (Makira). Après deux jours sans voir de terre, et à la demande de tous, elle ordonna de faire route vers Manille. Le San Jerónimo portait beaucoup de malades, peu d’eau et une coque qui prenait l’eau."
+   ],
+   "l": [
+    {
+     "u": "/explorers/isabel-barreto",
+     "n": [
+      "Isabel Barreto",
+      "Isabel Barreto",
+      "Isabel Barreto",
+      "Isabel Barreto"
+     ]
+    },
+    {
+     "u": "/destinations/marquesas-islands",
+     "n": [
+      "Ilhas Marquesas",
+      "Marquesas Islands",
+      "Islas Marquesas",
+      "Îles Marquises"
+     ]
+    },
+    {
+     "u": "/explorers/luis-vaz-de-torres",
+     "n": [
+      "Luís Vaz de Torres",
+      "Luís Vaz de Torres",
+      "Luis Váez de Torres",
+      "Luís Vaz de Torres"
+     ]
+    }
+   ],
+   "img": "ESC large ISS006 ISS006-E-40027.JPG",
+   "a": "NASA",
+   "c": "Public domain",
+   "alt": [
+    "Ilha alongada e verde vista do espaço, com duas ilhas menores ao lado, cercada de mar azul e de pequenas nuvens brancas",
+    "Long green island seen from space, with two smaller islands beside it, surrounded by blue sea and small white clouds",
+    "Isla alargada y verde vista desde el espacio, con dos islas menores al lado, rodeada de mar azul y pequeñas nubes blancas",
+    "Île allongée et verte vue de l’espace, flanquée de deux îles plus petites, entourée de mer bleue et de petits nuages blancs"
+   ],
+   "lug": [
+    165.85,
+    -10.7,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e20",
+   "n": "shirase",
+   "d": "1912-01-28",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Nobu Shirase e quatro companheiros, dois deles ainos, chegam a 80°05′ S na plataforma de Ross e dão meia-volta. É a primeira expedição japonesa à Antártida.",
+    "Nobu Shirase and four companions, two of them Ainu, reach 80°05′ S on the Ross Ice Shelf and turn back. It is the first Japanese expedition to Antarctica.",
+    "Nobu Shirase y cuatro compañeros, dos de ellos ainus, llegan a 80°05′ S en la plataforma de Ross y dan la vuelta. Es la primera expedición japonesa a la Antártida.",
+    "Nobu Shirase et quatre compagnons, dont deux Aïnous, atteignent 80°05′ S sur la barrière de Ross et font demi-tour. C’est la première expédition japonaise en Antarctique."
+   ],
+   "h": [
+    "Shirase chega a 80°05′ S",
+    "Shirase reaches 80°05′ S",
+    "Shirase llega a 80°05′ S",
+    "Shirase atteint 80°05′ S"
+   ],
+   "lx": [
+    "Nobu Shirase e quatro companheiros, dois deles ainos, chegam a 80°05′ S na plataforma de Ross e dão meia-volta. É a primeira expedição japonesa à Antártida.\n\nNo dia 20, Shirase partiu para o sul com o cientista Takeda Terutarō, com Miisho Seizō, encarregado da saúde, e com os condutores de cães Yamabe Yasunosuke e Hanamori Shinkichi. Pegaram nevascas e cerca de 20 graus negativos.\n\nEm 28 de janeiro, no nono dia, a comida e os cães estavam no fim. A 80°05′ S, fincaram a bandeira, e Shirase chamou tudo o que se via de Yamato Yukihara, “planície de neve de Yamato”, e o declarou terra do Japão. Não era terra: era a plataforma de gelo de Ross, que flutua no mar. Voltaram à base em três dias.",
+    "Nobu Shirase and four companions, two of them Ainu, reach 80°05′ S on the Ross Ice Shelf and turn back. It is the first Japanese expedition to Antarctica.\n\nOn the 20th Shirase set off south with the scientist Takeda Terutarō, with Miisho Seizō, in charge of health, and with the dog drivers Yamabe Yasunosuke and Hanamori Shinkichi. They met blizzards and about 20 degrees below zero.\n\nOn 28 January, the ninth day, the food and the dogs were giving out. At 80°05′ S they planted the flag, and Shirase named all that could be seen Yamato Yukihara, “snow plain of Yamato”, and declared it Japanese land. It was not land: it was the Ross Ice Shelf, which floats on the sea. They were back at base in three days.",
+    "Nobu Shirase y cuatro compañeros, dos de ellos ainus, llegan a 80°05′ S en la plataforma de Ross y dan la vuelta. Es la primera expedición japonesa a la Antártida.\n\nEl día 20, Shirase partió hacia el sur con el científico Takeda Terutarō, con Miisho Seizō, encargado de la salud, y con los conductores de perros Yamabe Yasunosuke y Hanamori Shinkichi. Soportaron ventiscas y unos 20 grados bajo cero.\n\nEl 28 de enero, el noveno día, la comida y los perros estaban al límite. A 80°05′ S clavaron la bandera, y Shirase llamó a todo lo que se veía Yamato Yukihara, “llanura de nieve de Yamato”, y lo declaró tierra de Japón. No era tierra: era la plataforma de hielo de Ross, que flota en el mar. Volvieron a la base en tres días.",
+    "Nobu Shirase et quatre compagnons, dont deux Aïnous, atteignent 80°05′ S sur la barrière de Ross et font demi-tour. C’est la première expédition japonaise en Antarctique.\n\nLe 20, Shirase partit vers le sud avec le scientifique Takeda Terutarō, avec Miisho Seizō, chargé de la santé, et avec les conducteurs de chiens Yamabe Yasunosuke et Hanamori Shinkichi. Ils affrontèrent des blizzards et environ 20 degrés sous zéro.\n\nLe 28 janvier, neuvième jour, la nourriture et les chiens étaient à bout. À 80°05′ S, ils plantèrent le drapeau, et Shirase nomma tout ce que l’on voyait Yamato Yukihara, « plaine de neige de Yamato », et le déclara terre du Japon. Ce n’était pas une terre : c’était la plateforme de glace de Ross, qui flotte sur la mer. Ils regagnèrent la base en trois jours."
+   ],
+   "l": [
+    {
+     "u": "/explorers/nobu-shirase",
+     "n": [
+      "Nobu Shirase",
+      "Nobu Shirase",
+      "Nobu Shirase",
+      "Nobu Shirase"
+     ]
+    },
+    {
+     "u": "/explorers/roald-amundsen",
+     "n": [
+      "Roald Amundsen",
+      "Roald Amundsen",
+      "Roald Amundsen",
+      "Roald Amundsen"
+     ]
+    },
+    {
+     "u": "/world/antarctica",
+     "n": [
+      "Antártica",
+      "Antarctica",
+      "Antártida",
+      "Antarctique"
+     ]
+    }
+   ],
+   "img": "Shirase Antaractic Expedition Memorial Museum 20180401-3.jpg",
+   "a": "Totti",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Sala de museu escura, com vitrines dos dois lados; no centro, um manequim com roupa de pele segura uma bandeira do Japão ao lado de uma barraca, sob uma placa oval onde se lê Kainan-Maru, Tokyo",
+    "Dark museum room with display cases on both sides; in the centre, a mannequin in fur clothing holds a Japanese flag beside a tent, under an oval sign reading Kainan-Maru, Tokyo",
+    "Sala de museo oscura, con vitrinas a ambos lados; en el centro, un maniquí con ropa de piel sostiene una bandera de Japón junto a una tienda, bajo un letrero ovalado donde se lee Kainan-Maru, Tokyo",
+    "Salle de musée sombre, avec des vitrines des deux côtés ; au centre, un mannequin en vêtements de fourrure tient un drapeau japonais près d’une tente, sous un panneau ovale où on lit Kainan-Maru, Tokyo"
+   ],
+   "lug": [
+    -156.6,
+    -80.08,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e21",
+   "n": "shirase",
+   "d": "1946-09-04",
+   "k": "morte",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Morre em Koromo, no Japão, Nobu Shirase, aos 85 anos. Passou mais de vinte anos pagando a dívida da viagem à Antártida.",
+    "Nobu Shirase dies in Koromo, Japan, aged 85. He had spent more than twenty years paying off the debt of his Antarctic voyage.",
+    "Muere en Koromo, Japón, Nobu Shirase, a los 85 años. Pasó más de veinte años pagando la deuda del viaje a la Antártida.",
+    "Mort à Koromo, au Japon, de Nobu Shirase, à 85 ans. Il avait passé plus de vingt ans à rembourser la dette de son voyage en Antarctique."
+   ],
+   "h": [
+    "Morre Nobu Shirase",
+    "Nobu Shirase dies",
+    "Muere Nobu Shirase",
+    "Mort de Nobu Shirase"
+   ],
+   "lx": [
+    "Morre em Koromo, no Japão, Nobu Shirase, aos 85 anos. Passou mais de vinte anos pagando a dívida da viagem à Antártida.\n\nO museu de Nikaho calcula em quase 40.000 ienes a dívida que caiu sobre Shirase. Ele vendeu a casa e a espada e percorreu o Japão, Sacalina, a Coreia, a Manchúria e Taiwan com o filme da viagem, dando palestras. Em 1927, num encontro com Amundsen, disse que não tinha tido êxito. Terminou de pagar em 1935, aos 74 anos.\n\nEm 4 de setembro de 1946, morreu num quarto alugado em cima de uma peixaria, em Koromo. A causa registrada foi obstrução intestinal. McInnes acha mais provável a desnutrição do pós-guerra.",
+    "Nobu Shirase dies in Koromo, Japan, aged 85. He had spent more than twenty years paying off the debt of his Antarctic voyage.\n\nThe Nikaho museum puts the debt that fell on Shirase at almost 40,000 yen. He sold his house and his sword and travelled Japan, Sakhalin, Korea, Manchuria and Taiwan with the film of the voyage, giving lectures. In 1927, when he met Amundsen, he said he had not succeeded. He finished paying in 1935, aged 74.\n\nOn 4 September 1946 he died in a rented room above a fishmonger’s, in Koromo. The recorded cause was intestinal obstruction. McInnes thinks post-war malnutrition more likely.",
+    "Muere en Koromo, Japón, Nobu Shirase, a los 85 años. Pasó más de veinte años pagando la deuda del viaje a la Antártida.\n\nEl museo de Nikaho calcula en casi 40.000 yenes la deuda que cayó sobre Shirase. Vendió la casa y la espada y recorrió Japón, Sajalín, Corea, Manchuria y Taiwán con la película del viaje, dando conferencias. En 1927, en un encuentro con Amundsen, dijo que no había tenido éxito. Terminó de pagar en 1935, a los 74 años.\n\nEl 4 de septiembre de 1946 murió en un cuarto alquilado encima de una pescadería, en Koromo. La causa registrada fue obstrucción intestinal. McInnes cree más probable la desnutrición de la posguerra.",
+    "Mort à Koromo, au Japon, de Nobu Shirase, à 85 ans. Il avait passé plus de vingt ans à rembourser la dette de son voyage en Antarctique.\n\nLe musée de Nikaho évalue à près de 40 000 yens la dette qui retomba sur Shirase. Il vendit sa maison et son sabre et parcourut le Japon, Sakhaline, la Corée, la Mandchourie et Taïwan avec le film du voyage, en donnant des conférences. En 1927, lors d’une rencontre avec Amundsen, il dit qu’il n’avait pas réussi. Il finit de payer en 1935, à 74 ans.\n\nLe 4 septembre 1946, il mourut dans une chambre louée au-dessus d’une poissonnerie, à Koromo. La cause enregistrée fut une occlusion intestinale. McInnes juge plus probable la malnutrition de l’après-guerre."
+   ],
+   "l": [
+    {
+     "u": "/explorers/nobu-shirase",
+     "n": [
+      "Nobu Shirase",
+      "Nobu Shirase",
+      "Nobu Shirase",
+      "Nobu Shirase"
+     ]
+    }
+   ],
+   "img": "Le Temple Shintô Semon-jinja - Le tombeau de capitaine Shirase.jpg",
+   "a": "Yanajin33",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Pedra alta e arredondada com inscrição em japonês, sobre uma rocha, com flores em dois vasos de pedra e uma lanterna de pedra à direita, num bosque",
+    "Tall rounded stone with a Japanese inscription, set on a rock, with flowers in two stone vases and a stone lantern on the right, in a wood",
+    "Piedra alta y redondeada con inscripción en japonés, sobre una roca, con flores en dos jarrones de piedra y un farol de piedra a la derecha, en un bosque",
+    "Haute pierre arrondie portant une inscription en japonais, posée sur un rocher, avec des fleurs dans deux vases de pierre et une lanterne de pierre à droite, dans un bois"
+   ],
+   "lug": [
+    137.16,
+    35.08,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e22",
+   "n": "uemura",
+   "d": "1941-02-12",
+   "k": "nasc",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Nasce em Kokufu, no Japão, Naomi Uemura, que foi sozinho, com cães, ao Polo Norte.",
+    "Naomi Uemura is born in Kokufu, Japan. He would go alone, with dogs, to the North Pole.",
+    "Nace en Kokufu, Japón, Naomi Uemura, que fue solo, con perros, al Polo Norte.",
+    "Naissance à Kokufu, au Japon, de Naomi Uemura, qui alla seul, avec des chiens, au pôle Nord."
+   ],
+   "h": [
+    "Nasce Naomi Uemura",
+    "Naomi Uemura is born",
+    "Nace Naomi Uemura",
+    "Naissance de Naomi Uemura"
+   ],
+   "lx": [
+    "Nasce em Kokufu, no Japão, Naomi Uemura, que foi sozinho, com cães, ao Polo Norte.\n\nUemura nasceu numa família de agricultores da província de Hyōgo. Estudou agronomia na universidade Meiji, em Tóquio, e entrou no clube de montanhismo. Em 1964, assim que ficou mais fácil para um japonês viajar, embarcou para Los Angeles. Trabalhou numa fazenda sem licença, foi mandado embora e seguiu para a França, onde arranjou emprego numa estação de esqui.\n\nDali saía para as montanhas. Em 1965, fez com o nepalês Pemba Tenzing a primeira subida de um dos cumes do Ngojumba Kang, no Himalaia. Depois foi sozinho: Mont Blanc e Kilimanjaro em 1966, Aconcágua em 1968.",
+    "Naomi Uemura is born in Kokufu, Japan. He would go alone, with dogs, to the North Pole.\n\nUemura was born into a farming family in Hyōgo Prefecture. He studied agriculture at Meiji University, in Tokyo, and joined the mountaineering club. In 1964, as soon as it became easier for a Japanese to travel, he sailed for Los Angeles. He worked on a farm without a permit, was sent away and went on to France, where he found a job at a ski resort.\n\nFrom there he set off for the mountains. In 1965, with the Nepalese Pemba Tenzing, he made the first ascent of one of the summits of Ngojumba Kang, in the Himalaya. After that he went alone: Mont Blanc and Kilimanjaro in 1966, Aconcagua in 1968.",
+    "Nace en Kokufu, Japón, Naomi Uemura, que fue solo, con perros, al Polo Norte.\n\nUemura nació en una familia de agricultores de la prefectura de Hyōgo. Estudió agronomía en la universidad Meiji, en Tokio, y entró en el club de montañismo. En 1964, en cuanto fue más fácil para un japonés viajar, embarcó hacia Los Ángeles. Trabajó en una granja sin permiso, lo echaron del país y siguió hacia Francia, donde consiguió empleo en una estación de esquí.\n\nDe allí salía a las montañas. En 1965 hizo con el nepalí Pemba Tenzing la primera ascensión de una de las cumbres del Ngojumba Kang, en el Himalaya. Después fue solo: Mont Blanc y Kilimanjaro en 1966, Aconcagua en 1968.",
+    "Naissance à Kokufu, au Japon, de Naomi Uemura, qui alla seul, avec des chiens, au pôle Nord.\n\nUemura naquit dans une famille d’agriculteurs de la préfecture de Hyōgo. Il étudia l’agronomie à l’université Meiji, à Tokyo, et entra au club d’alpinisme. En 1964, dès qu’il devint plus facile pour un Japonais de voyager, il embarqua pour Los Angeles. Il travailla dans une ferme sans permis, fut renvoyé et gagna la France, où il trouva un emploi dans une station de ski.\n\nDe là, il partait en montagne. En 1965, avec le Népalais Pemba Tenzing, il réussit la première ascension d’un des sommets du Ngojumba Kang, dans l’Himalaya. Ensuite, il alla seul : mont Blanc et Kilimandjaro en 1966, Aconcagua en 1968."
+   ],
+   "l": [
+    {
+     "u": "/explorers/naomi-uemura",
+     "n": [
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura"
+     ]
+    },
+    {
+     "u": "/world/inuit",
+     "n": [
+      "Inuit",
+      "Inuit",
+      "Inuit",
+      "Inuits"
+     ]
+    }
+   ],
+   "img": "Dog sled 1974 of Naomi Uemura.jpg",
+   "a": "hashi photo",
+   "c": "CC BY 3.0",
+   "alt": [
+    "Trenó comprido de madeira exposto num museu, com mastro, vela vermelha triangular e caixas de papelão amarradas; ao lado, um filme projetado na parede mostra uma paisagem de gelo",
+    "Long wooden sled on display in a museum, with a mast, a triangular red sail and cardboard boxes tied on; beside it, a film projected on the wall shows an icy landscape",
+    "Trineo largo de madera expuesto en un museo, con mástil, vela roja triangular y cajas de cartón atadas; al lado, una película proyectada en la pared muestra un paisaje de hielo",
+    "Long traîneau de bois exposé dans un musée, avec un mât, une voile rouge triangulaire et des cartons arrimés ; à côté, un film projeté au mur montre un paysage de glace"
+   ],
+   "lug": [
+    134.79,
+    35.49,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e23",
+   "n": "uemura",
+   "d": "1970-05-11",
+   "k": "cume",
+   "th": "montanhas",
+   "imp": 2,
+   "x": [
+    "Matsuura Teruo e Naomi Uemura chegam ao cume do Everest. São os primeiros japoneses a pisar ali.",
+    "Matsuura Teruo and Naomi Uemura reach the summit of Everest. They are the first Japanese to stand there.",
+    "Matsuura Teruo y Naomi Uemura llegan a la cumbre del Everest. Son los primeros japoneses en pisarla.",
+    "Matsuura Teruo et Naomi Uemura atteignent le sommet de l’Everest. Ils sont les premiers Japonais à y poser le pied."
+   ],
+   "h": [
+    "Os primeiros japoneses no Everest",
+    "The first Japanese on Everest",
+    "Los primeros japoneses en el Everest",
+    "Les premiers Japonais à l’Everest"
+   ],
+   "lx": [
+    "Matsuura Teruo e Naomi Uemura chegam ao cume do Everest. São os primeiros japoneses a pisar ali.\n\nEm 1970, o Clube Alpino Japonês levou 39 pessoas ao Everest, nove delas jornalistas e cinegrafistas. O chefe era Matsukata Saburō. Em 11 de maio, às 9h10, Matsuura Teruo e Uemura pisaram no cume. Foram os primeiros japoneses. No dia seguinte subiram Hirabayashi Katsutoshi e o xerpa Chotare.\n\nO alpinista Narita Kiyoshi morreu do coração no acampamento, e o carregador Kyak Tsering, sob blocos de gelo. Uma avalanche matou outros seis xerpas, de uma expedição japonesa de esqui que estava na mesma montanha.",
+    "Matsuura Teruo and Naomi Uemura reach the summit of Everest. They are the first Japanese to stand there.\n\nIn 1970 the Japanese Alpine Club took 39 people to Everest, nine of them reporters and cameramen. The leader was Matsukata Saburō. On 11 May, at 9.10 am, Matsuura Teruo and Uemura stood on the summit. They were the first Japanese to do so. The next day Hirabayashi Katsutoshi and the Sherpa Chotare went up.\n\nThe climber Narita Kiyoshi died of heart failure in camp, and the porter Kyak Tsering under blocks of ice. An avalanche killed six more Sherpas, from a Japanese ski expedition that was on the same mountain.",
+    "Matsuura Teruo y Naomi Uemura llegan a la cumbre del Everest. Son los primeros japoneses en pisarla.\n\nEn 1970, el Club Alpino Japonés llevó a 39 personas al Everest, nueve de ellas periodistas y camarógrafos. El jefe era Matsukata Saburō. El 11 de mayo, a las 9:10, Matsuura Teruo y Uemura pisaron la cumbre. Fueron los primeros japoneses. Al día siguiente subieron Hirabayashi Katsutoshi y el sherpa Chotare.\n\nEl alpinista Narita Kiyoshi murió del corazón en el campamento, y el porteador Kyak Tsering, bajo bloques de hielo. Una avalancha mató a otros seis sherpas, de una expedición japonesa de esquí que estaba en la misma montaña.",
+    "Matsuura Teruo et Naomi Uemura atteignent le sommet de l’Everest. Ils sont les premiers Japonais à y poser le pied.\n\nEn 1970, le Club alpin japonais emmena 39 personnes à l’Everest, dont neuf journalistes et cameramen. Le chef était Matsukata Saburō. Le 11 mai, à 9 h 10, Matsuura Teruo et Uemura foulèrent le sommet. C’étaient les premiers Japonais. Le lendemain montèrent Hirabayashi Katsutoshi et le Sherpa Chotare.\n\nL’alpiniste Narita Kiyoshi mourut du cœur au camp, et le porteur Kyak Tsering, sous des blocs de glace. Une avalanche tua six autres Sherpas, d’une expédition japonaise de ski présente sur la même montagne."
+   ],
+   "l": [
+    {
+     "u": "/explorers/naomi-uemura",
+     "n": [
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura"
+     ]
+    },
+    {
+     "u": "/destinations/mount-everest",
+     "n": [
+      "Everest",
+      "Everest",
+      "Everest",
+      "Everest"
+     ]
+    },
+    {
+     "u": "/explorers/junko-tabei",
+     "n": [
+      "Junko Tabei",
+      "Junko Tabei",
+      "Junko Tabei",
+      "Junko Tabei"
+     ]
+    }
+   ],
+   "img": "1978 with Naomi Uemura a Japanese explorer who went solo to the pole (7).jpg",
+   "a": "RobertTheRed",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Pano claro preso à armação de um trenó de madeira, na neve, com letras pintadas à mão: Dogsledge North Pole Exp, The Aurora, N. Uemura; ao fundo, pessoas desfocadas",
+    "Pale cloth tied to the frame of a wooden sled, on snow, with hand-painted letters: Dogsledge North Pole Exp, The Aurora, N. Uemura; blurred people in the background",
+    "Tela clara atada al armazón de un trineo de madera, en la nieve, con letras pintadas a mano: Dogsledge North Pole Exp, The Aurora, N. Uemura; al fondo, personas desenfocadas",
+    "Toile claire attachée à l’armature d’un traîneau de bois, sur la neige, avec des lettres peintes à la main : Dogsledge North Pole Exp, The Aurora, N. Uemura ; au fond, des personnes floues"
+   ],
+   "lug": [
+    86.93,
+    27.99,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e24",
+   "n": "uemura",
+   "d": "1984-02-12",
+   "k": "cume",
+   "th": "montanhas",
+   "imp": 3,
+   "x": [
+    "No dia em que faz 43 anos, Naomi Uemura chega sozinho ao cume do Denali, a primeira subida solitária no inverno. Desaparece na descida.",
+    "On his 43rd birthday, Naomi Uemura reaches the summit of Denali alone, the first solo ascent in winter. He disappears on the way down.",
+    "El día en que cumple 43 años, Naomi Uemura llega solo a la cumbre del Denali, la primera ascensión en solitario en invierno. Desaparece en el descenso.",
+    "Le jour de ses 43 ans, Naomi Uemura atteint seul le sommet du Denali, première ascension solitaire en hiver. Il disparaît à la descente."
+   ],
+   "h": [
+    "Uemura sobe o Denali sozinho no inverno",
+    "Uemura climbs Denali alone in winter",
+    "Uemura sube solo el Denali en invierno",
+    "Uemura gravit seul le Denali en hiver"
+   ],
+   "lx": [
+    "No dia em que faz 43 anos, Naomi Uemura chega sozinho ao cume do Denali, a primeira subida solitária no inverno. Desaparece na descida.\n\nComeçou a subir em 1º de fevereiro de 1984, pela rota West Buttress, a mesma de 1970. Levava varas de bambu de uns 5 metros para não cair nas gretas. No dia 12, o piloto Lowell Thomas o viu ainda subindo. No dia 13, pelo rádio, Uemura disse que tinha chegado ao cume às 18h50 da véspera e pediu para ser buscado no dia 15.\n\nNão apareceu. No dia 16, com vento forte, o piloto Doug Geeting achou que o viu acenar de um buraco na neve, a uns 5.000 metros. Outro avião, no mesmo lugar, não viu nada. Quando o tempo abriu, no dia 20, não havia sinal dele. Seu amigo Jim Wickwire e o alpinista japonês Eiho Otani, levados de helicóptero até a encosta, acharam o diário, as raquetes de neve e um abrigo vazio. Em 26 de fevereiro, o parque suspendeu a busca.",
+    "On his 43rd birthday, Naomi Uemura reaches the summit of Denali alone, the first solo ascent in winter. He disappears on the way down.\n\nHe started up on 1 February 1984, by the West Buttress route, the same as in 1970. He carried bamboo poles about 5 metres long so as not to fall into crevasses. On the 12th the pilot Lowell Thomas saw him still climbing. On the 13th, by radio, Uemura said he had reached the summit at 18:50 the day before and asked to be picked up on the 15th.\n\nHe did not appear. On the 16th, in strong wind, the pilot Doug Geeting thought he saw him waving from a hole in the snow, at about 5,000 metres. Another plane, in the same place, saw nothing. When the weather cleared, on the 20th, there was no sign of him. His friend Jim Wickwire and the Japanese climber Eiho Otani, taken to the slope by helicopter, found his diary, his snowshoes and an empty shelter. On 26 February the park suspended the search.",
+    "El día en que cumple 43 años, Naomi Uemura llega solo a la cumbre del Denali, la primera ascensión en solitario en invierno. Desaparece en el descenso.\n\nEmpezó a subir el 1 de febrero de 1984, por la ruta West Buttress, la misma de 1970. Llevaba varas de bambú de unos 5 metros para no caer en las grietas. El día 12, el piloto Lowell Thomas lo vio todavía subiendo. El día 13, por radio, Uemura dijo que había llegado a la cumbre a las 18:50 de la víspera y pidió que lo recogieran el día 15.\n\nNo apareció. El día 16, con viento fuerte, el piloto Doug Geeting creyó verlo saludar desde un hueco en la nieve, a unos 5.000 metros. Otro avión, en el mismo lugar, no vio nada. Cuando el tiempo abrió, el día 20, no había rastro de él. Su amigo Jim Wickwire y el alpinista japonés Eiho Otani, llevados en helicóptero hasta la ladera, hallaron el diario, las raquetas de nieve y un refugio vacío. El 26 de febrero, el parque suspendió la búsqueda.",
+    "Le jour de ses 43 ans, Naomi Uemura atteint seul le sommet du Denali, première ascension solitaire en hiver. Il disparaît à la descente.\n\nIl commença à monter le 1er février 1984, par la voie du West Buttress, la même qu’en 1970. Il portait des perches de bambou d’environ 5 mètres pour ne pas tomber dans les crevasses. Le 12, le pilote Lowell Thomas le vit encore en train de monter. Le 13, par radio, Uemura dit avoir atteint le sommet la veille à 18 h 50 et demanda qu’on vienne le chercher le 15.\n\nIl ne parut pas. Le 16, par vent fort, le pilote Doug Geeting crut le voir faire signe depuis un trou dans la neige, vers 5 000 mètres. Un autre avion, au même endroit, ne vit rien. Quand le ciel se dégagea, le 20, il n’y avait aucune trace de lui. Son ami Jim Wickwire et l’alpiniste japonais Eiho Otani, déposés sur la pente par hélicoptère, trouvèrent son journal, ses raquettes et un abri vide. Le 26 février, le parc suspendit les recherches."
+   ],
+   "l": [
+    {
+     "u": "/explorers/naomi-uemura",
+     "n": [
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura",
+      "Naomi Uemura"
+     ]
+    },
+    {
+     "u": "/destinations/denali-national-park-and-preserve",
+     "n": [
+      "Denali",
+      "Denali",
+      "Denali",
+      "Denali"
+     ]
+    }
+   ],
+   "img": "Dog sled 1974 of Naomi Uemura.jpg",
+   "a": "hashi photo",
+   "c": "CC BY 3.0",
+   "alt": [
+    "Trenó comprido de madeira exposto num museu, com mastro, vela vermelha triangular e caixas de papelão amarradas; ao lado, um filme projetado na parede mostra uma paisagem de gelo",
+    "Long wooden sled on display in a museum, with a mast, a triangular red sail and cardboard boxes tied on; beside it, a film projected on the wall shows an icy landscape",
+    "Trineo largo de madera expuesto en un museo, con mástil, vela roja triangular y cajas de cartón atadas; al lado, una película proyectada en la pared muestra un paisaje de hielo",
+    "Long traîneau de bois exposé dans un musée, avec un mât, une voile rouge triangulaire et des cartons arrimés ; à côté, un film projeté au mur montre un paysage de glace"
+   ],
+   "lug": [
+    -151.0,
+    63.07,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e25",
+   "n": "therese",
+   "d": "1850-11-12",
+   "k": "nasc",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Nasce em Munique Teresa da Baviera, a princesa que estudou por conta própria e percorreu o Brasil em 1888.",
+    "Therese of Bavaria is born in Munich, the princess who taught herself science and travelled through Brazil in 1888.",
+    "Nace en Múnich Teresa de Baviera, la princesa que estudió por su cuenta y recorrió Brasil en 1888.",
+    "Naissance à Munich de Thérèse de Bavière, la princesse qui étudia par elle-même et parcourut le Brésil en 1888."
+   ],
+   "h": [
+    "Nasce Teresa da Baviera",
+    "Therese of Bavaria is born",
+    "Nace Teresa de Baviera",
+    "Naissance de Thérèse de Bavière"
+   ],
+   "lx": [
+    "Nasce em Munique Teresa da Baviera, a princesa que estudou por conta própria e percorreu o Brasil em 1888.\n\nTherese nasceu no palácio real de Munique, única filha de Luitpold, que governou a Baviera como príncipe regente a partir de 1886. A mãe, Auguste da Toscana, morreu quando ela tinha 13 anos. As universidades da Baviera só aceitaram mulheres em 1903. Therese estudou por conta própria e com professores particulares, e aprendeu mais de dez línguas.\n\nPara se livrar do protocolo, viajava como condessa Elpen, com três acompanhantes no máximo. Assinou os primeiros livros “Th. von Bayer”, sem revelar que era mulher nem princesa. Antes do Brasil, foi à Grécia, à Tunísia, à Escandinávia e à Rússia. Não se casou. Tinha renda, tempo e portas abertas, coisas que quase nenhuma mulher de sua época reunia.",
+    "Therese of Bavaria is born in Munich, the princess who taught herself science and travelled through Brazil in 1888.\n\nTherese was born in the royal palace in Munich, the only daughter of Luitpold, who ruled Bavaria as prince regent from 1886. Her mother, Auguste of Tuscany, died when she was 13. Bavaria’s universities admitted women only in 1903. Therese studied on her own and with private teachers, and learned more than ten languages.\n\nTo escape protocol, she travelled as Countess Elpen, with three companions at most. She signed her first books “Th. von Bayer”, without revealing that she was a woman or a princess. Before Brazil she went to Greece, Tunisia, Scandinavia and Russia. She never married. She had income, time and open doors, which almost no woman of her day had together.",
+    "Nace en Múnich Teresa de Baviera, la princesa que estudió por su cuenta y recorrió Brasil en 1888.\n\nTherese nació en el palacio real de Múnich, única hija de Luitpold, que gobernó Baviera como príncipe regente desde 1886. Su madre, Augusta de Toscana, murió cuando ella tenía 13 años. Las universidades de Baviera solo admitieron mujeres en 1903. Therese estudió por su cuenta y con profesores particulares, y aprendió más de diez lenguas.\n\nPara librarse del protocolo viajaba como condesa Elpen, con tres acompañantes como máximo. Firmó sus primeros libros “Th. von Bayer”, sin revelar que era mujer ni princesa. Antes de Brasil fue a Grecia, a Túnez, a Escandinavia y a Rusia. No se casó. Tenía renta, tiempo y puertas abiertas, cosas que casi ninguna mujer de su época reunía.",
+    "Naissance à Munich de Thérèse de Bavière, la princesse qui étudia par elle-même et parcourut le Brésil en 1888.\n\nTherese naquit au palais royal de Munich, fille unique de Luitpold, qui gouverna la Bavière comme prince régent à partir de 1886. Sa mère, Auguste de Toscane, mourut quand elle avait 13 ans. Les universités bavaroises n’admirent les femmes qu’en 1903. Therese étudia seule et avec des professeurs particuliers, et apprit plus de dix langues.\n\nPour échapper au protocole, elle voyageait sous le nom de comtesse Elpen, avec trois accompagnateurs au plus. Elle signa ses premiers livres « Th. von Bayer », sans révéler qu’elle était femme ni princesse. Avant le Brésil, elle alla en Grèce, en Tunisie, en Scandinavie et en Russie. Elle ne se maria pas. Elle avait des revenus, du temps et des portes ouvertes, ce que presque aucune femme de son époque ne réunissait."
+   ],
+   "l": [
+    {
+     "u": "/explorers/therese-of-bavaria",
+     "n": [
+      "Teresa da Baviera",
+      "Therese of Bavaria",
+      "Teresa de Baviera",
+      "Thérèse de Bavière"
+     ]
+    },
+    {
+     "u": "/explorers/carl-von-martius",
+     "n": [
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius",
+      "Carl von Martius"
+     ]
+    }
+   ],
+   "img": "Rio Doce, Itapina-ES. (4613101780).jpg",
+   "a": "Daniel Filgueiras",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Rio largo e calmo ao anoitecer, entre morros escuros; o céu amarelo se reflete na água, com folhagem escura em primeiro plano",
+    "Wide, calm river at dusk between dark hills; the yellow sky is reflected in the water, with dark foliage in the foreground",
+    "Río ancho y tranquilo al anochecer, entre cerros oscuros; el cielo amarillo se refleja en el agua, con follaje oscuro en primer plano",
+    "Fleuve large et calme au crépuscule, entre des collines sombres ; le ciel jaune se reflète dans l’eau, avec un feuillage sombre au premier plan"
+   ],
+   "lug": [
+    11.58,
+    48.14,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-e26",
+   "n": "therese",
+   "d": "1925-09-19",
+   "k": "morte",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Morre em Lindau, na Alemanha, Teresa da Baviera, primeira mulher a receber um doutorado honorário da Universidade de Munique.",
+    "Therese of Bavaria dies in Lindau, Germany. She was the first woman to receive an honorary doctorate from the University of Munich.",
+    "Muere en Lindau, Alemania, Teresa de Baviera, la primera mujer en recibir un doctorado honorario de la Universidad de Múnich.",
+    "Mort à Lindau, en Allemagne, de Thérèse de Bavière, première femme docteure honoris causa de l’université de Munich."
+   ],
+   "h": [
+    "Morre Teresa da Baviera",
+    "Therese of Bavaria dies",
+    "Muere Teresa de Baviera",
+    "Mort de Thérèse de Bavière"
+   ],
+   "lx": [
+    "Morre em Lindau, na Alemanha, Teresa da Baviera, primeira mulher a receber um doutorado honorário da Universidade de Munique.\n\nDepois de cavalgar até a Serra dos Órgãos e visitar São Paulo, ela deixou o Brasil em outubro de 1888. Passou cinco anos identificando o que trouxera. Meine Reise in den brasilianischen Tropen saiu em Berlim em 1897, dedicado a D. Pedro II, que a recebera no Rio. Em 1892, já era membro honorário da Academia de Ciências da Baviera. Em 1897 veio o doutorado honorário de Munique. Nos dois casos, foi a primeira mulher.\n\nTherese era pacifista. Na Primeira Guerra Mundial, mandou montar um hospital militar ao lado de sua casa em Lindau, cidade onde morreu em 1925.",
+    "Therese of Bavaria dies in Lindau, Germany. She was the first woman to receive an honorary doctorate from the University of Munich.\n\nAfter riding to the Serra dos Órgãos and visiting São Paulo, she left Brazil in October 1888. She spent five years identifying what she had brought back. Meine Reise in den brasilianischen Tropen came out in Berlin in 1897, dedicated to Emperor Pedro II, who had received her in Rio. In 1892 she had become an honorary member of the Bavarian Academy of Sciences. In 1897 came the honorary doctorate from Munich. In both cases she was the first woman.\n\nTherese was a pacifist. In the First World War she had a military hospital set up beside her house in Lindau, the town where she died in 1925.",
+    "Muere en Lindau, Alemania, Teresa de Baviera, la primera mujer en recibir un doctorado honorario de la Universidad de Múnich.\n\nTras cabalgar hasta la Serra dos Órgãos y visitar São Paulo, dejó Brasil en octubre de 1888. Pasó cinco años identificando lo que había traído. Meine Reise in den brasilianischen Tropen salió en Berlín en 1897, dedicado a Pedro II, que la había recibido en Río. En 1892 ya era miembro honorario de la Academia de Ciencias de Baviera. En 1897 llegó el doctorado honorario de Múnich. En los dos casos fue la primera mujer.\n\nTherese era pacifista. En la Primera Guerra Mundial hizo instalar un hospital militar junto a su casa de Lindau, ciudad donde murió en 1925.",
+    "Mort à Lindau, en Allemagne, de Thérèse de Bavière, première femme docteure honoris causa de l’université de Munich.\n\nAprès une chevauchée jusqu’à la Serra dos Órgãos et une visite à São Paulo, elle quitta le Brésil en octobre 1888. Elle passa cinq ans à identifier ce qu’elle avait rapporté. Meine Reise in den brasilianischen Tropen parut à Berlin en 1897, dédié à Pedro II, qui l’avait reçue à Rio. En 1892, elle était déjà membre honoraire de l’Académie des sciences de Bavière. En 1897 vint le doctorat honoraire de Munich. Dans les deux cas, elle fut la première femme.\n\nTherese était pacifiste. Pendant la Première Guerre mondiale, elle fit installer un hôpital militaire à côté de sa maison de Lindau, ville où elle mourut en 1925."
+   ],
+   "l": [
+    {
+     "u": "/explorers/therese-of-bavaria",
+     "n": [
+      "Teresa da Baviera",
+      "Therese of Bavaria",
+      "Teresa de Baviera",
+      "Thérèse de Bavière"
+     ]
+    }
+   ],
+   "img": "321 of 'Meine Reise in den brasilianischen Tropen ... Mit zwei Karten, 4 Tafeln, etc' (11242011156).jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Mapa antigo do litoral sudeste do Espírito Santo, com o rio Doce no alto e uma linha vermelha que marca o caminho da viajante",
+    "Old map of the south-eastern coast of Espírito Santo, with the Doce River at the top and a red line marking the traveller’s route",
+    "Mapa antiguo de la costa sudeste de Espírito Santo, con el río Doce arriba y una línea roja que marca el camino de la viajera",
+    "Carte ancienne de la côte sud-est de l’Espírito Santo, avec le rio Doce en haut et une ligne rouge qui marque l’itinéraire de la voyageuse"
+   ],
+   "lug": [
+    9.68,
+    47.55,
+    "c"
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "n": "pardo",
+   "lt": "n488",
+   "nd": "08-30 1916",
+   "tem": "Elefante",
+   "l": {
+    "u": "/explorers/luis-pardo",
+    "n": [
+     "Luis Pardo",
+     "Luis Pardo",
+     "Luis Pardo",
+     "Luis Pardo"
+    ]
+   }
+  },
+  {
+   "n": "pardo",
+   "lt": "x-pa-ernest-shackleton-0-4",
+   "nd": "",
+   "tem": "Luis Pardo",
+   "l": {
+    "u": "/explorers/luis-pardo",
+    "n": [
+     "Luis Pardo",
+     "Luis Pardo",
+     "Luis Pardo",
+     "Luis Pardo"
+    ]
+   }
+  },
+  {
+   "n": "barth",
+   "lt": "",
+   "nd": "11-25 1865",
+   "tem": "Heinrich Barth",
+   "l": {
+    "u": "/explorers/heinrich-barth",
+    "n": [
+     "Heinrich Barth",
+     "Heinrich Barth",
+     "Heinrich Barth",
+     "Heinrich Barth"
+    ]
+   }
+  }
+ ]
+}

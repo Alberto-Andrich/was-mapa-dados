@@ -683,3 +683,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Exploradores novos: quais dos 12 primeiros da LISTA.md?
 - "Humanizado por" em inglês: "Edited by" ou "With a human touch by"?
 - Lives: Beto Pandiani em 18/4/2020 aconteceu?
+- (27/12, 17h32) Cambridge Bay: o segundo encontro com o Belov, em setembro de 2022, foi em Gjoa Haven? Ele e o Socci estavam na reunião a bordo do Fraternidade? Há foto do dia? Pode citar o primeiro nome da brasileira da vila (já saiu na imprensa)? Ano do curso com Roy e Michelle?
+- (27/12, 17h32) Oito exploradores (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique, Isabel Barreto, Shirase, Uemura, Teresa da Baviera) podem ir ao ar sem retrato, com foto do lugar, se não houver retrato livre?
