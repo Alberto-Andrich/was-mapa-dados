@@ -146,3 +146,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 18h15: lote B pronto (11, 16, 17, 18, 19, 20), com segunda leitura. RETORNO-10. Lotes C e D em escrita.
 - 27/12 18h27: lote C pronto (21, 22, 23, 24), com segunda leitura. O 27 (Klink) ficou fora: só uma fonte para o encontro. RETORNO-11. Lote D em segunda leitura.
 - 27/12 18h35: lote D pronto (30 a 34), com segunda leitura. RETORNO-12, retorno único do PROMPT-4. Parei. Nada pendente de push.
+- 27/12 18h38: Alberto respondeu às 2 perguntas. DECISOES e RETORNO-12 atualizados. Nenhuma pergunta aberta.
