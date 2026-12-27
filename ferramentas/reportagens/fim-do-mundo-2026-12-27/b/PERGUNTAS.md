@@ -4,4 +4,4 @@
 3. **Invasor da Sentinela:** aprova contar o caso de 2025 sem o nome dele?
 4. **Cidade mais ao sul:** aprova mostrar os dois lados e corrigir os guias de Ushuaia e do Cabo Horn, que hoje dão o título a cidades diferentes?
 5. **Trindade e São Pedro e São Paulo:** a WAS conhece alguém da Marinha ou um pesquisador que tenha vivido lá e queira dar um depoimento?
-6. **Bruno Pereira e Dom Phillips:** quer que a gente procure as famílias antes de publicar?
+6. RESOLVIDA (27/12): o parágrafo saiu da reportagem.

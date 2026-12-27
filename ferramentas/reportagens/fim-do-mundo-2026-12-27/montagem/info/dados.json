@@ -1,0 +1,1532 @@
+{
+ "gerado": "2026-12-27",
+ "nota": "Versão conferida pela Conta 2 C em 27/12/2026. \"conta WAS\" = distância em linha reta pelas coordenadas, recalculada. \"guia da casa\" = guia já publicado no site, sem fonte externa aberta. null = sem dado (não foi estimado). Códigos: ver \"fontes\" e ../CONFERENCIA.md. Povos isolados não entram em nenhum gráfico.",
+ "infograficos": {
+  "01-vizinho": {
+   "unidade": "km em linha reta até o lugar com moradores mais próximo; na Antártica, até a base ocupada",
+   "itens": [
+    {
+     "id": "nemo",
+     "valor": 2695,
+     "fonte": [
+      "conta WAS",
+      "R10"
+     ],
+     "viz": "rapanui"
+    },
+    {
+     "id": "tristao",
+     "valor": 2435,
+     "fonte": [
+      "R3"
+     ],
+     "viz": "helena"
+    },
+    {
+     "id": "bouvet",
+     "valor": 2260,
+     "fonte": [
+      "R7"
+     ],
+     "viz": "tristao"
+    },
+    {
+     "id": "havai",
+     "valor": 2140,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "kiritimati"
+    },
+    {
+     "id": "rapanui",
+     "valor": 2075,
+     "fonte": [
+      "conta WAS",
+      "guia da casa"
+     ],
+     "viz": "pitcairn"
+    },
+    {
+     "id": "trindade",
+     "valor": 1140,
+     "fonte": [
+      "R73"
+     ],
+     "viz": "vitoria"
+    },
+    {
+     "id": "poloant",
+     "valor": 903,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "vostok",
+     "nota": "903 km a partir do polo calculado (cerca de 83,9° S). A estação soviética do busto fica a cerca de 1.010 km de Vostok"
+    },
+    {
+     "id": "fjl",
+     "valor": 700,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "longyearbyen"
+    },
+    {
+     "id": "sps",
+     "valor": 630,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "noronha",
+     "nota": "outras fontes: 520, 610 e 627 km"
+    },
+    {
+     "id": "concordia",
+     "valor": 560,
+     "fonte": [
+      "a/FONTES 158",
+      "conta WAS"
+     ],
+     "viz": "vostok"
+    },
+    {
+     "id": "pitcairn",
+     "valor": 540,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "mangareva"
+    },
+    {
+     "id": "ittoq",
+     "valor": 468,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "grimsey"
+    },
+    {
+     "id": "medog",
+     "valor": 73,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "bome"
+    },
+    {
+     "id": "kilda",
+     "valor": 64,
+     "fonte": [
+      "R88b"
+     ],
+     "viz": "uist",
+     "nota": "hoje sem moradores fixos"
+    },
+    {
+     "id": "supai",
+     "valor": 53,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "gcv"
+    },
+    {
+     "id": "ushuaia",
+     "valor": 46,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "williams"
+    },
+    {
+     "id": "oymyakon",
+     "valor": 31,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "tomtor"
+    },
+    {
+     "id": "neblina",
+     "valor": 24,
+     "fonte": [
+      "conta WAS"
+     ],
+     "viz": "maturaca"
+    }
+   ]
+  },
+  "02-navios": {
+   "tristao": {
+    "navios": {
+     "id": "navios",
+     "valor": 9,
+     "fonte": [
+      "R5"
+     ],
+     "ano": 2026
+    },
+    "moradores": {
+     "id": "m",
+     "valor": 220,
+     "fonte": [
+      "A5"
+     ],
+     "ano": 2026
+    },
+    "vizinho_km": {
+     "id": "v",
+     "valor": 2435,
+     "fonte": [
+      "R3"
+     ]
+    },
+    "viagem": {
+     "id": "d",
+     "valor": [
+      5,
+      8
+     ],
+     "fonte": [
+      "R5"
+     ],
+     "unidade": "dias"
+    },
+    "visitantes": {
+     "id": "vis",
+     "valor": null,
+     "fonte": [
+      "não achado"
+     ]
+    }
+   },
+   "havai": {
+    "visitantes": {
+     "id": "visitantes",
+     "valor": 9642991,
+     "fonte": [
+      "R12"
+     ],
+     "ano": 2025
+    },
+    "moradores": {
+     "id": "m",
+     "valor": 1432820,
+     "fonte": [
+      "R13"
+     ],
+     "ano": 2025
+    },
+    "vizinho_km": {
+     "id": "v",
+     "valor": 2140,
+     "fonte": [
+      "conta WAS"
+     ]
+    },
+    "viagem": {
+     "id": "d",
+     "valor": 5.83,
+     "fonte": [
+      "R96"
+     ],
+     "unidade": "horas"
+    }
+   },
+   "ponto_vale": 10000
+  },
+  "03-dias": {
+   "unidade": "dias, só ida, salvo aviso",
+   "itens": [
+    {
+     "id": "poloant",
+     "valor": 30,
+     "fonte": [
+      "R45"
+     ],
+     "meio": "pipa"
+    },
+    {
+     "id": "tibete",
+     "valor": 21,
+     "fonte": [
+      "R51",
+      "R51b"
+     ],
+     "meio": "modelo"
+    },
+    {
+     "id": "neblina",
+     "valor": [
+      11,
+      15
+     ],
+     "fonte": [
+      "R28",
+      "R30"
+     ],
+     "meio": "idaevolta"
+    },
+    {
+     "id": "concordia",
+     "valor": [
+      10,
+      15
+     ],
+     "fonte": [
+      "R39",
+      "R41"
+     ],
+     "meio": "trator"
+    },
+    {
+     "id": "tristao",
+     "valor": [
+      5,
+      8
+     ],
+     "fonte": [
+      "R5"
+     ],
+     "meio": "navio_cabo"
+    },
+    {
+     "id": "kerguelen",
+     "valor": 7,
+     "fonte": [
+      "A13"
+     ],
+     "meio": "navio_reuniao"
+    },
+    {
+     "id": "medog",
+     "valor": [
+      4,
+      7
+     ],
+     "fonte": [
+      "a/FONTES 86"
+     ],
+     "meio": "ape_antes"
+    },
+    {
+     "id": "bouvet",
+     "valor": 6,
+     "fonte": [
+      "a/FONTES 27"
+     ],
+     "meio": "expedicao"
+    },
+    {
+     "id": "trindade",
+     "valor": 3.5,
+     "fonte": [
+      "X6"
+     ],
+     "meio": "navio_vitoria"
+    },
+    {
+     "id": "sps",
+     "valor": 3,
+     "fonte": [
+      "b: InfoCIRM"
+     ],
+     "meio": "navio_natal",
+     "nota": "sem página aberta que confirme os 3 dias"
+    },
+    {
+     "id": "oymyakon",
+     "valor": 2,
+     "fonte": [
+      "a/FONTES 126"
+     ],
+     "meio": "carro_yakutsk"
+    },
+    {
+     "id": "estados",
+     "valor": 1.5,
+     "fonte": [
+      "b: Vía País"
+     ],
+     "meio": "veleiro"
+    }
+   ],
+   "horas": [
+    {
+     "id": "pitcairn",
+     "valor": 32,
+     "fonte": [
+      "guia da casa"
+     ],
+     "meio": "navio_mangareva"
+    },
+    {
+     "id": "williams",
+     "valor": 30,
+     "fonte": [
+      "b: Wikipédia, balsa"
+     ],
+     "meio": "balsa",
+     "nota": "sem página aberta que confirme as 30 horas"
+    },
+    {
+     "id": "havai",
+     "valor": 5.83,
+     "fonte": [
+      "R96"
+     ],
+     "meio": "voo_sf"
+    },
+    {
+     "id": "rapanui",
+     "valor": 5.5,
+     "fonte": [
+      "guia da casa"
+     ],
+     "meio": "voo_santiago"
+    },
+    {
+     "id": "medog",
+     "valor": 4,
+     "fonte": [
+      "a/FONTES 93"
+     ],
+     "meio": "carro_hoje"
+    },
+    {
+     "id": "ushuaia",
+     "valor": 3.5,
+     "fonte": [
+      "guia da casa"
+     ],
+     "meio": "voo_ba"
+    },
+    {
+     "id": "supai",
+     "valor": 3,
+     "fonte": [
+      "R18"
+     ],
+     "meio": "mula"
+    },
+    {
+     "id": "ittoq",
+     "valor": 2.25,
+     "fonte": [
+      "R95"
+     ],
+     "meio": "voo_ittoq"
+    }
+   ],
+   "sem_dado": [
+    "nemo",
+    "fjl",
+    "lena"
+   ]
+  },
+  "04-frio": {
+   "unidade": "°C, menor temperatura registrada",
+   "itens": [
+    {
+     "id": "vostok",
+     "valor": -89.2,
+     "fonte": [
+      "R34b"
+     ],
+     "ano": "1983",
+     "ref": true
+    },
+    {
+     "id": "concordia",
+     "valor": -84.7,
+     "fonte": [
+      "R40"
+     ],
+     "ano": "2010"
+    },
+    {
+     "id": "groenlandia",
+     "valor": -69.6,
+     "fonte": [
+      "R34"
+     ],
+     "ano": "1991",
+     "ref": true
+    },
+    {
+     "id": "oymyakon",
+     "valor": -67.8,
+     "fonte": [
+      "R34",
+      "R34b"
+     ],
+     "ano": "1933"
+    },
+    {
+     "id": "havai",
+     "valor": -11.1,
+     "fonte": [
+      "a/FONTES 69"
+     ],
+     "ano": "1979",
+     "nota": "só imprensa; sem fonte oficial aberta"
+    },
+    {
+     "id": "rapanui",
+     "valor": 6.1,
+     "fonte": [
+      "a/FONTES 62"
+     ],
+     "ano": "1954 a 2026"
+    }
+   ],
+   "sem_dado": [
+    "tristao",
+    "bouvet",
+    "supai",
+    "medog",
+    "neblina",
+    "ittoq",
+    "kilda",
+    "trindade",
+    "ushuaia",
+    "fjl"
+   ]
+  },
+  "05-polos": {
+   "unidade": "km até a costa (ou até a terra, no mar)",
+   "itens": [
+    {
+     "id": "p_nemo",
+     "valor": 2688,
+     "fonte": [
+      "R10"
+     ],
+     "mar": true
+    },
+    {
+     "id": "p_eurasia",
+     "valor": 2514,
+     "fonte": [
+      "R42"
+     ],
+     "nota": "outro candidato: 2.510 km"
+    },
+    {
+     "id": "p_africa",
+     "valor": 1814,
+     "fonte": [
+      "R42"
+     ]
+    },
+    {
+     "id": "p_norte",
+     "valor": 1639,
+     "fonte": [
+      "R42"
+     ]
+    },
+    {
+     "id": "p_antartica",
+     "valor": 1590,
+     "fonte": [
+      "R44"
+     ],
+     "nota": "1.179 km se contar só o gelo apoiado no chão"
+    },
+    {
+     "id": "p_sul",
+     "valor": 1517,
+     "fonte": [
+      "R42"
+     ],
+     "nota": "margem de 12 km"
+    },
+    {
+     "id": "p_artico",
+     "valor": 1008,
+     "fonte": [
+      "R46b"
+     ],
+     "mar": true
+    },
+    {
+     "id": "p_australia",
+     "valor": 928,
+     "fonte": [
+      "R42"
+     ]
+    }
+   ]
+  },
+  "06-indice": {
+   "criterio": {
+    "vizinho": "até 100 km = 0; de 100 a 1.000 = 1; mais de 1.000 = 2 (lugar com moradores; na Antártica, base ocupada)",
+    "viagem": "menos de 1 dia = 0; de 1 a menos de 5 dias = 1; 5 dias ou mais = 2 (só ida, meio mais rápido em uso)",
+    "espera": "transporte quase todo dia = 0; toda semana ou quinzena = 1; mais de um mês, temporada fechada ou sem linha = 2",
+    "medico": "hospital = 0; médico ou posto = 1; nenhum = 2; hospital pequeno, com equipe mínima, conta como posto",
+    "gente": "mais de 1.000 moradores fixos = 0; de 1 a 1.000 = 1; nenhum = 2"
+   },
+   "medidas": [
+    {
+     "id": "bouvet",
+     "vizinho": 2260,
+     "viagem_dias": 6,
+     "espera_dias": null,
+     "espera": "sem linha",
+     "medico": "nenhum",
+     "gente": 0,
+     "fonte": [
+      "R7",
+      "a/FONTES 27",
+      "a/FONTES 24"
+     ]
+    },
+    {
+     "id": "poloant",
+     "vizinho": 903,
+     "viagem_dias": 30,
+     "espera_dias": null,
+     "espera": "sem linha",
+     "medico": "nenhum",
+     "gente": 0,
+     "fonte": [
+      "conta WAS",
+      "R45"
+     ]
+    },
+    {
+     "id": "tristao",
+     "vizinho": 2435,
+     "viagem_dias": 5,
+     "espera_dias": 63,
+     "espera": "intervalos de 6 a 63 dias em 2026",
+     "medico": "posto",
+     "gente": 220,
+     "fonte": [
+      "R3",
+      "R5",
+      "A5"
+     ]
+    },
+    {
+     "id": "sps",
+     "vizinho": 630,
+     "viagem_dias": 3,
+     "espera_dias": 15,
+     "espera": "troca a cada 15 dias",
+     "medico": "nenhum",
+     "gente": 0,
+     "fonte": [
+      "conta WAS",
+      "R76",
+      "R78"
+     ]
+    },
+    {
+     "id": "concordia",
+     "vizinho": 560,
+     "viagem_dias": 0.17,
+     "espera_dias": null,
+     "espera": "fechada no inverno",
+     "medico": "posto",
+     "gente": 0,
+     "fonte": [
+      "R39",
+      "a/FONTES 153"
+     ]
+    },
+    {
+     "id": "pitcairn",
+     "vizinho": 540,
+     "viagem_dias": 1.33,
+     "espera_dias": 14,
+     "espera": "26 viagens por ano",
+     "medico": "posto",
+     "gente": 35,
+     "fonte": [
+      "guia da casa",
+      "a/FONTES 179",
+      "a/FONTES 181"
+     ]
+    },
+    {
+     "id": "ittoq",
+     "vizinho": 468,
+     "viagem_dias": 0.1,
+     "espera_dias": 4,
+     "espera": "2 voos por semana, um de Akureyri e um de Reykjavík",
+     "medico": "posto",
+     "gente": 328,
+     "fonte": [
+      "conta WAS",
+      "R95",
+      "R35",
+      "R38"
+     ]
+    },
+    {
+     "id": "supai",
+     "vizinho": 53,
+     "viagem_dias": 0.13,
+     "espera_dias": 1,
+     "espera": "correio 5 dias por semana",
+     "medico": "posto",
+     "gente": 214,
+     "fonte": [
+      "conta WAS",
+      "R18",
+      "R19",
+      "a/FONTES 76",
+      "a/FONTES 78"
+     ]
+    },
+    {
+     "id": "rapanui",
+     "vizinho": 2075,
+     "viagem_dias": 0.23,
+     "espera_dias": 1,
+     "espera": "voos quase todos os dias",
+     "medico": "hospital",
+     "gente": 4800,
+     "fonte": [
+      "conta WAS",
+      "guia da casa",
+      "R16"
+     ]
+    },
+    {
+     "id": "havai",
+     "vizinho": 2140,
+     "viagem_dias": 0.23,
+     "espera_dias": 1,
+     "espera": "voos todos os dias",
+     "medico": "hospital",
+     "gente": 1432820,
+     "fonte": [
+      "conta WAS",
+      "R96",
+      "R13"
+     ]
+    },
+    {
+     "id": "williams",
+     "vizinho": 46,
+     "viagem_dias": 0.06,
+     "espera_dias": 1,
+     "espera": "avião de segunda a sábado",
+     "medico": "hospital",
+     "gente": 1750,
+     "fonte": [
+      "conta WAS",
+      "C5",
+      "C6"
+     ],
+     "nota": "gente: comuna inteira"
+    },
+    {
+     "id": "ushuaia",
+     "vizinho": 46,
+     "viagem_dias": 0.15,
+     "espera_dias": 1,
+     "espera": "voos e estrada",
+     "medico": "hospital",
+     "gente": 80371,
+     "fonte": [
+      "conta WAS",
+      "guia da casa",
+      "R92",
+      "C1"
+     ],
+     "nota": "gente: departamento, Censo de 2022"
+    }
+   ],
+   "sem_nota": [
+    "trindade",
+    "oymyakon",
+    "kerguelen",
+    "medog",
+    "neblina",
+    "nemo",
+    "fjl"
+   ],
+   "notas": {
+    "bouvet": {
+     "vizinho": 2,
+     "viagem": 2,
+     "espera": 2,
+     "medico": 2,
+     "gente": 2,
+     "total": 10
+    },
+    "poloant": {
+     "vizinho": 1,
+     "viagem": 2,
+     "espera": 2,
+     "medico": 2,
+     "gente": 2,
+     "total": 9
+    },
+    "tristao": {
+     "vizinho": 2,
+     "viagem": 2,
+     "espera": 2,
+     "medico": 1,
+     "gente": 1,
+     "total": 8
+    },
+    "sps": {
+     "vizinho": 1,
+     "viagem": 1,
+     "espera": 1,
+     "medico": 2,
+     "gente": 2,
+     "total": 7
+    },
+    "concordia": {
+     "vizinho": 1,
+     "viagem": 0,
+     "espera": 2,
+     "medico": 1,
+     "gente": 2,
+     "total": 6
+    },
+    "pitcairn": {
+     "vizinho": 1,
+     "viagem": 1,
+     "espera": 1,
+     "medico": 1,
+     "gente": 1,
+     "total": 5
+    },
+    "ittoq": {
+     "vizinho": 1,
+     "viagem": 0,
+     "espera": 1,
+     "medico": 1,
+     "gente": 1,
+     "total": 4
+    },
+    "supai": {
+     "vizinho": 0,
+     "viagem": 0,
+     "espera": 0,
+     "medico": 1,
+     "gente": 1,
+     "total": 2
+    },
+    "rapanui": {
+     "vizinho": 2,
+     "viagem": 0,
+     "espera": 0,
+     "medico": 0,
+     "gente": 0,
+     "total": 2
+    },
+    "havai": {
+     "vizinho": 2,
+     "viagem": 0,
+     "espera": 0,
+     "medico": 0,
+     "gente": 0,
+     "total": 2
+    },
+    "williams": {
+     "vizinho": 0,
+     "viagem": 0,
+     "espera": 0,
+     "medico": 0,
+     "gente": 0,
+     "total": 0
+    },
+    "ushuaia": {
+     "vizinho": 0,
+     "viagem": 0,
+     "espera": 0,
+     "medico": 0,
+     "gente": 0,
+     "total": 0
+    }
+   }
+  },
+  "07-moradores": {
+   "unidade": "pessoas",
+   "itens": [
+    {
+     "id": "sps",
+     "valor": 4,
+     "fonte": [
+      "R76"
+     ],
+     "ano": 2012,
+     "tipo": "equipe"
+    },
+    {
+     "id": "concordia",
+     "valor": 12,
+     "fonte": [
+      "R39"
+     ],
+     "ano": 2026,
+     "tipo": "equipe"
+    },
+    {
+     "id": "toro",
+     "valor": 22,
+     "fonte": [
+      "R63"
+     ],
+     "ano": 2024
+    },
+    {
+     "id": "pitcairn",
+     "valor": 35,
+     "fonte": [
+      "guia da casa"
+     ],
+     "ano": 2025
+    },
+    {
+     "id": "trindade",
+     "valor": 36,
+     "fonte": [
+      "R73"
+     ],
+     "ano": 2026,
+     "tipo": "equipe"
+    },
+    {
+     "id": "kilda",
+     "valor": 36,
+     "fonte": [
+      "R69"
+     ],
+     "ano": 1930,
+     "tipo": "antes"
+    },
+    {
+     "id": "kerguelen",
+     "valor": 50,
+     "fonte": [
+      "a/FONTES 185"
+     ],
+     "ano": 2022,
+     "tipo": "equipe"
+    },
+    {
+     "id": "supai",
+     "valor": 214,
+     "fonte": [
+      "a/FONTES 76"
+     ],
+     "ano": 2020
+    },
+    {
+     "id": "tristao",
+     "valor": 220,
+     "fonte": [
+      "A5"
+     ],
+     "ano": 2026
+    },
+    {
+     "id": "ittoq",
+     "valor": 328,
+     "fonte": [
+      "R35"
+     ],
+     "ano": 2026
+    },
+    {
+     "id": "oymyakon",
+     "valor": 500,
+     "fonte": [
+      "guia da casa"
+     ],
+     "ano": 2021
+    }
+   ],
+   "grandes": [
+    {
+     "id": "williams",
+     "valor": 1750,
+     "fonte": [
+      "C5"
+     ],
+     "ano": 2024,
+     "nota": "comuna inteira"
+    },
+    {
+     "id": "tiksi",
+     "valor": 4442,
+     "fonte": [
+      "a/FONTES 131"
+     ],
+     "ano": 2025
+    },
+    {
+     "id": "rapanui",
+     "valor": 4800,
+     "fonte": [
+      "R16"
+     ],
+     "ano": 2024
+    },
+    {
+     "id": "medog",
+     "valor": 15300,
+     "fonte": [
+      "R24"
+     ],
+     "ano": 2024
+    },
+    {
+     "id": "ushuaia",
+     "valor": 80371,
+     "fonte": [
+      "C1"
+     ],
+     "ano": 2022,
+     "nota": "departamento"
+    },
+    {
+     "id": "havai",
+     "valor": 1432820,
+     "fonte": [
+      "R13"
+     ],
+     "ano": 2025
+    }
+   ],
+   "zero": [
+    "bouvet",
+    "nemo",
+    "fjl",
+    "poloant",
+    "kilda"
+   ]
+  },
+  "08-servicos": {
+   "itens": [
+    {
+     "id": "havai",
+     "comida": [
+      "navio"
+     ],
+     "correio": [
+      "aviao"
+     ],
+     "medico": [
+      "hospital"
+     ],
+     "fonte": [
+      "R83",
+      "conhecimento geral (correio e médico)"
+     ]
+    },
+    {
+     "id": "rapanui",
+     "comida": [
+      "navio",
+      "aviao"
+     ],
+     "correio": [
+      "aviao"
+     ],
+     "medico": [
+      "hospital",
+      "aviao"
+     ],
+     "fonte": [
+      "R15",
+      "a/FONTES 56 e 57"
+     ]
+    },
+    {
+     "id": "supai",
+     "comida": [
+      "mula"
+     ],
+     "correio": [
+      "mula"
+     ],
+     "medico": [
+      "posto"
+     ],
+     "fonte": [
+      "R18",
+      "R19",
+      "a/FONTES 78"
+     ]
+    },
+    {
+     "id": "ittoq",
+     "comida": [
+      "navio",
+      "caca"
+     ],
+     "correio": [
+      "aviao"
+     ],
+     "medico": [
+      "posto"
+     ],
+     "fonte": [
+      "R36",
+      "R37",
+      "R38"
+     ]
+    },
+    {
+     "id": "tristao",
+     "comida": [
+      "horta",
+      "navio"
+     ],
+     "correio": [
+      "navio"
+     ],
+     "medico": [
+      "posto"
+     ],
+     "fonte": [
+      "a/FONTES 11",
+      "R3",
+      "R1"
+     ]
+    },
+    {
+     "id": "pitcairn",
+     "comida": [
+      "horta",
+      "navio"
+     ],
+     "correio": [
+      "navio"
+     ],
+     "medico": [
+      "posto"
+     ],
+     "fonte": [
+      "a/FONTES 179, 180 e 182"
+     ]
+    },
+    {
+     "id": "concordia",
+     "comida": [
+      "trator",
+      "aviao"
+     ],
+     "correio": null,
+     "medico": [
+      "posto"
+     ],
+     "fonte": [
+      "a/FONTES 154 e 159",
+      "R39"
+     ]
+    },
+    {
+     "id": "oymyakon",
+     "comida": [
+      "caca",
+      "carro"
+     ],
+     "correio": [
+      "agencia"
+     ],
+     "medico": [
+      "hospital"
+     ],
+     "fonte": [
+      "a/FONTES 127 e 130",
+      "B8"
+     ]
+    },
+    {
+     "id": "trindade",
+     "comida": [
+      "navio"
+     ],
+     "correio": null,
+     "medico": null,
+     "fonte": [
+      "b: Marinha"
+     ]
+    },
+    {
+     "id": "sps",
+     "comida": null,
+     "correio": null,
+     "medico": [
+      "nada"
+     ],
+     "fonte": [
+      "b: InfoCIRM"
+     ]
+    },
+    {
+     "id": "kilda",
+     "comida": [
+      "caca",
+      "horta"
+     ],
+     "correio": [
+      "barquinho"
+     ],
+     "medico": [
+      "enfermeira"
+     ],
+     "fonte": [
+      "R72",
+      "R70",
+      "R68"
+     ]
+    }
+   ]
+  },
+  "09-linha-do-tempo": {
+   "itens": [
+    {
+     "id": "t1",
+     "fonte": [
+      "T1"
+     ]
+    },
+    {
+     "id": "t2",
+     "fonte": [
+      "T2"
+     ]
+    },
+    {
+     "id": "t3",
+     "fonte": [
+      "T3",
+      "R66"
+     ]
+    },
+    {
+     "id": "t4",
+     "fonte": [
+      "T4"
+     ]
+    },
+    {
+     "id": "t5",
+     "fonte": [
+      "T5"
+     ]
+    },
+    {
+     "id": "t6",
+     "fonte": [
+      "T6"
+     ]
+    },
+    {
+     "id": "t7",
+     "fonte": [
+      "T7"
+     ]
+    },
+    {
+     "id": "t8",
+     "fonte": [
+      "T8"
+     ]
+    },
+    {
+     "id": "t9",
+     "fonte": [
+      "R58",
+      "R58b"
+     ]
+    },
+    {
+     "id": "t10",
+     "fonte": [
+      "E3",
+      "T10"
+     ]
+    },
+    {
+     "id": "t11",
+     "fonte": [
+      "T11"
+     ]
+    },
+    {
+     "id": "t12",
+     "fonte": [
+      "T12",
+      "R80"
+     ]
+    }
+   ]
+  }
+ },
+ "fontes": {
+  "A5": {
+   "fonte": "Site de Tristão, população",
+   "url": "https://www.tristandc.com/population.php"
+  },
+  "A13": {
+   "fonte": "Terras Austrais e Antárticas Francesas, guia de 2023",
+   "url": "https://taaf.fr//content/uploads/2022/07/Guide-hivernant-2023.pdf"
+  },
+  "B8": {
+   "fonte": "EastRussia, a médica de Oymyakon (17/6/2020)",
+   "url": "https://www.eastrussia.ru/material/vrach-iz-polyusa-kholoda-zdes-ya-spokoyna-i-schastliva/"
+  },
+  "C1": {
+   "fonte": "IPIEC, Censo 2022 (INDEC), departamento de Ushuaia",
+   "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf"
+  },
+  "C5": {
+   "fonte": "Emol, 28/3/2025, com o Censo de 2024 do INE",
+   "url": "https://www.emol.com/noticias/Nacional/2025/03/28/1161836/censo-2024-comunas-mas-menos.html"
+  },
+  "C6": {
+   "fonte": "Emol, Puerto Williams",
+   "url": "https://www.emol.com/noticias/Nacional/2026/08/02/1207121/puerto-williams-potencian-turismo-hotel.html"
+  },
+  "E3": {
+   "fonte": "Arquivo Nacional dos EUA, o grupo de Peary",
+   "url": "https://www.archives.gov/exhibits/american_originals/peary2.html"
+  },
+  "R1": {
+   "fonte": "Governo britânico, salto de paraquedas",
+   "url": "https://www.gov.uk/government/news/military-conducts-daring-parachute-drop-to-deliver-critical-medical-support-to-tristan-da-cunha"
+  },
+  "R3": {
+   "fonte": "Guinness World Records, Most remote inhabited island",
+   "url": "https://www.guinnessworldrecords.com/world-records/66683-most-remote-inhabited-island"
+  },
+  "R5": {
+   "fonte": "Governo de Tristão da Cunha, tabela de navios",
+   "url": "https://www.tristandc.com/shipping.php"
+  },
+  "R7": {
+   "fonte": "NASA, A Thousand Miles from Nowhere",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-thousand-miles-from-nowhere-83203/"
+  },
+  "R10": {
+   "fonte": "NOAA, Point Nemo",
+   "url": "https://oceanservice.noaa.gov/facts/nemo.html"
+  },
+  "R12": {
+   "fonte": "Governo do Havaí, visitantes de 2025 (preliminar)",
+   "url": "https://governor.hawaii.gov/?p=10433"
+  },
+  "R13": {
+   "fonte": "Governo do Havaí, estimativa de população de 2025",
+   "url": "https://census.hawaii.gov/?p=11686"
+  },
+  "R15": {
+   "fonte": "Ministério de Obras Públicas do Chile",
+   "url": "https://dop.mop.gob.cl/uploads/sites/7/2025/04/Presentacion-Reunion-Entrega-de-Informacion-completa.pdf"
+  },
+  "R16": {
+   "fonte": "Biblioteca do Congresso do Chile, Censo de 2024",
+   "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=5201"
+  },
+  "R18": {
+   "fonte": "Smithsonian, Mules still deliver mail in the Grand Canyon",
+   "url": "https://www.si.edu/stories/mules-still-deliver-mail-grand-canyon"
+  },
+  "R19": {
+   "fonte": "Marketplace, com ficha dos Correios dos EUA",
+   "url": "https://www.marketplace.org/story/2026/03/27/how-does-mail-get-to-the-grand-canyon"
+  },
+  "R24": {
+   "fonte": "Academia Chinesa de Ciências Sociais",
+   "url": "https://www.cssn.cn/skgz/bwyc/202512/t20251202_5953436.shtml"
+  },
+  "R28": {
+   "fonte": "ICMBio, edital de credenciamento 023144826",
+   "url": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf"
+  },
+  "R30": {
+   "fonte": "Catraca Livre, com a Vivalá",
+   "url": "https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/"
+  },
+  "R34": {
+   "fonte": "Organização Meteorológica Mundial",
+   "url": "https://wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record"
+  },
+  "R34b": {
+   "fonte": "Organização Meteorológica Mundial, mapa de extremos",
+   "url": "https://wmo.int/ru/asu-map?map=Temp_020"
+  },
+  "R35": {
+   "fonte": "Estatística da Groenlândia",
+   "url": "https://bank.stat.gl/sq/93488866-2aeb-449c-bf80-a1e9dc640b0e"
+  },
+  "R36": {
+   "fonte": "Turismo do leste da Groenlândia",
+   "url": "https://eastgreenland.com/destinations/ittoqqortoormiit/"
+  },
+  "R37": {
+   "fonte": "Parlamento da Groenlândia, pergunta 049/2026",
+   "url": "https://www.inatsisartut.gl/media/e4llxixj/049_2026_post_ittoqqortoormiit_jnapp_da.pdf"
+  },
+  "R38": {
+   "fonte": "Parlamento da Groenlândia, pergunta 238/2025",
+   "url": "https://www.ina.gl/media/0irhggv2/238_2025_ittoqqortoormiini_peqqinnissaq_mettah_da.pdf"
+  },
+  "R39": {
+   "fonte": "ESA, Earth’s most remote laboratory",
+   "url": "https://www.esa.int/media/earth-s-most-remote-laboratory"
+  },
+  "R40": {
+   "fonte": "Live Science, com dado do Instituto Polar Francês",
+   "url": "https://livescience.com/planet-earth/antarctica/antarctica-just-experienced-minus-119-f-earths-coldest-temperature-since-2012-heres-why"
+  },
+  "R41": {
+   "fonte": "Blog da ESA em Concordia",
+   "url": "https://blogs.esa.int/concordia/?p=2297"
+  },
+  "R42": {
+   "fonte": "Garcia-Castellanos e Lombardo, Poles of inaccessibility: tabela",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s"
+  },
+  "R44": {
+   "fonte": "Rees e outros, Finding Antarctica's Pole of Inaccessibility",
+   "url": "https://nora.nerc.ac.uk/531111/1/finding-antarcticas-pole-of-inaccessibility.pdf"
+  },
+  "R45": {
+   "fonte": "elDiario.es, expedição de Ramón Larramendi",
+   "url": "https://eldiario.es/sociedad/exploradores-espanoles-llegan-estatua-lenin-punto-remoto-antartida-planeta_1_13745550.html"
+  },
+  "R46b": {
+   "fonte": "Scientific American, Arctic pole of inaccessibility is on the move",
+   "url": "https://www.scientificamerican.com/article/arctic-pole-of-inaccessibility-is-on-the-move"
+  },
+  "R51": {
+   "fonte": "Comissão Europeia (CORDIS)",
+   "url": "https://cordis.europa.eu/article/id/30257-new-world-map-highlights-urbanisation-trends/en"
+  },
+  "R51b": {
+   "fonte": "Universe Today, citando a New Scientist",
+   "url": "https://www.universetoday.com/29469/where-is-the-most-remote-location-on-earth"
+  },
+  "R58": {
+   "fonte": "Governo da Argentina, farol San Juan de Salvamento",
+   "url": "https://www.argentina.gob.ar/node/149834"
+  },
+  "R58b": {
+   "fonte": "IntraText, Le phare du bout du monde",
+   "url": "https://www.intratext.com/Y/FRA1544.htm"
+  },
+  "R63": {
+   "fonte": "Interpatagonia, Puerto Toro",
+   "url": "https://www.interpatagonia.com/puerto-williams/puerto-toro-o-povoado-mais-austral.html"
+  },
+  "R66": {
+   "fonte": "INE da Espanha, Anuario Estadístico, território",
+   "url": "https://www.ine.es/prodyser/pubweb/anuario01/01territ.pdf"
+  },
+  "R68": {
+   "fonte": "National Trust for Scotland, a saída",
+   "url": "https://nts.org.uk/stories/st-kilda-the-evacuation-of-a-community"
+  },
+  "R69": {
+   "fonte": "Scotland's People, as últimas casas",
+   "url": "https://www.scotlandspeople.gov.uk/article/last-households-st-kilda"
+  },
+  "R70": {
+   "fonte": "National Trust for Scotland, os barquinhos",
+   "url": "https://nts.org.uk/stories/st-kilda-mailboats-epic-journey"
+  },
+  "R72": {
+   "fonte": "Governo da Escócia, censo de 1764",
+   "url": "https://gov.scot/news/st-kilda-census-discovery"
+  },
+  "R73": {
+   "fonte": "Marinha, SECIRM, Trindade",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/592"
+  },
+  "R76": {
+   "fonte": "InfoCIRM, São Pedro e São Paulo",
+   "url": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1779/1754/6474"
+  },
+  "R78": {
+   "fonte": "Marinha, 28 anos da estação",
+   "url": "https://www.marinha.mil.br/secirm/pt-br/node/861"
+  },
+  "R80": {
+   "fonte": "NASA, Voyager 1 volta a mandar dados",
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+  },
+  "R83": {
+   "fonte": "Hawaii Business",
+   "url": "https://www.hawaiibusiness.com/hawaii-shipping-air-transportation-industry-continues-to-grow-pasha-matson-young-brothers/"
+  },
+  "R88b": {
+   "fonte": "Mary Harman, tese sobre St. Kilda, 1993",
+   "url": "https://core.ac.uk/download/429736273.pdf"
+  },
+  "R92": {
+   "fonte": "Governo da Terra do Fogo, terapia intensiva",
+   "url": "https://compras.tierradelfuego.gob.ar/wp-content/uploads/2025/04/informe-tecnico-setia-2025.pdf"
+  },
+  "R95": {
+   "fonte": "Norlandair, tabela de voos",
+   "url": "https://www.norlandair.is/en/moya/extras/1/nerlerit-inaat"
+  },
+  "R96": {
+   "fonte": "Airport Overview, São Francisco a Honolulu",
+   "url": "https://www.airportoverview.com/routes/SFO/HNL"
+  },
+  "T1": {
+   "fonte": "Centro de Estudos Helênicos, Harvard",
+   "url": "https://www-current.chs.harvard.edu/?p=228021"
+  },
+  "T2": {
+   "fonte": "Encyclopedia.com, Píteas",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/pytheas-massalia"
+  },
+  "T3": {
+   "fonte": "Turismo da Galiza, cabo Touriñán",
+   "url": "https://www.turismo.gal/recurso/-/detalle/19751/cabo-tourinan?langId=en_US"
+  },
+  "T4": {
+   "fonte": "Nunatsiaq, o casamento de Hvalsey",
+   "url": "https://nunatsiaq.com/stories/article/a-wedding-at-hvalsey-church/"
+  },
+  "T5": {
+   "fonte": "Universidade de Oxford, mapa de Hereford",
+   "url": "https://www.cabinet.ox.ac.uk/node/7669"
+  },
+  "T6": {
+   "fonte": "Rumeu de Armas, sobre o Atlântico no século 14",
+   "url": "https://mdc.ulpgc.es/files/original/20bc9f4bf3e1d5f80af80ea5a0d4cd505ded4983.pdf"
+  },
+  "T7": {
+   "fonte": "Biblioteca Pública de Nova York, globo Hunt-Lenox",
+   "url": "https://gopher.nypl.org/events/exhibitions/galleries/explorations/item/4095"
+  },
+  "T8": {
+   "fonte": "Museu Marítimo da Austrália, Schouten",
+   "url": "https://collections.sea.museum/objects/16918/journal-ou-relation-exacte-du-voyage-de-guill-schouten-dans"
+  },
+  "T10": {
+   "fonte": "Arquivo Nacional dos EUA, Polo Norte",
+   "url": "https://prologue.blogs.archives.gov/2022/04/06/mystery-of-the-arctic-ice-who-was-first-to-the-north-pole/"
+  },
+  "T11": {
+   "fonte": "Guinness, Ponto Nemo",
+   "url": "https://www.guinnessworldrecords.com/world-records/66641-remotest-spot-from-land"
+  },
+  "T12": {
+   "fonte": "NASA, um dia-luz",
+   "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+  },
+  "X6": {
+   "fonte": "CNPq, anexo IV, Protrindade",
+   "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIVChamada392012PROTRINDADE.pdf"
+  }
+ }
+}

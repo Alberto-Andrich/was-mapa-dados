@@ -1,16 +1,1431 @@
-{"_nota":"Rótulos dos infográficos. pt está completo. en, es e fr entram depois da revisão do texto: copiar a chave pt, traduzir e rodar gera.py. Língua vazia usa pt.",
-"pt":{
-"fmt":{"milhar":".","decimal":","},
-"comum":{"kicker":"Onde é o fim do mundo?","assina":"World Adventure Society","sem":"Sem dado","fontes":"Fontes","conta":"conta WAS: linha reta, pelas coordenadas","dias":"dias","km":"km"},
-"lugar":{"nemo":"Ponto Nemo","tristao":"Tristão da Cunha","bouvet":"Bouvet","havai":"Havaí","rapanui":"Rapa Nui","trindade":"Trindade","poloant":"Polo de inacessibilidade da Antártica","fjl":"Terra de Francisco José","sps":"São Pedro e São Paulo","concordia":"Concordia","pitcairn":"Pitcairn","ittoq":"Ittoqqortoormiit","medog":"Medog","kilda":"St. Kilda","supai":"Supai","ushuaia":"Ushuaia","oymyakon":"Oymyakon","neblina":"Pico da Neblina","kerguelen":"Kerguelen","tibete":"Um ponto no planalto do Tibete","estados":"Ilha dos Estados","williams":"Puerto Williams","toro":"Puerto Toro","tiksi":"Tiksi, no delta do Lena","lena":"Delta do Lena","vostok":"Vostok, Antártica","groenlandia":"Gelo da Groenlândia"},
-"vizinho":{"rapanui":"Rapa Nui","helena":"Santa Helena","tristao":"Tristão da Cunha","kiritimati":"Kiritimati","pitcairn":"Pitcairn","vitoria":"Vitória (ES)","vostok":"base Vostok","longyearbyen":"Longyearbyen, Svalbard","noronha":"Fernando de Noronha","mangareva":"Mangareva","grimsey":"Grímsey, Islândia","bome":"Bome","uist":"North Uist","gcv":"Grand Canyon Village","williams":"Puerto Williams, Chile","tomtor":"Tomtor","maturaca":"Maturacá"},
-"01":{"t":"O vizinho mais próximo","s":"Quilômetros em linha reta até o lugar habitado mais perto. O vizinho de Bouvet é Tristão; o de Rapa Nui é Pitcairn.","rot":"vizinho:","n":"Na Antártica, o vizinho é uma base de pesquisa. São Pedro e São Paulo: as fontes vão de 520 a 630 km. Os dois últimos têm vizinho perto e são isolados por outro motivo: o frio e a mata."},
-"02":{"t":"Nove navios e 9,6 milhões de visitantes","s":"Os dois lugares têm o vizinho a mais de 2 mil quilômetros. Um tem aeroporto.","a":"navios previstos em 2026, no ano inteiro","b":"visitantes em 2025","c":"Cada ponto vale 10 mil visitantes.","linhas":{"vizinho_km":"Vizinho mais próximo","viagem":"Viagem","moradores":"Moradores"},"va":{"viagem":"5 a 10 dias de navio, da Cidade do Cabo"},"vb":{"viagem":"5h35 de voo, de São Francisco"},"n":"As unidades são diferentes de propósito: em Tristão contam-se navios de linha, porque não achamos o total de visitantes por ano."},
-"03":{"t":"Quantos dias para chegar","s":"Só ida, a partir do ponto de partida mais usado. Um dia de mar vale o mesmo que um dia a pé.","h":"Em horas","meio":{"pipa":"expedição de 2026, em trenó puxado por pipas","modelo":"um dia de carro e 20 a pé, em modelo de 2009","idaevolta":"viagem inteira, ida e volta: estrada, barco e trilha","navio_reuniao":"navio, desde a ilha da Reunião","trator":"comboio de tratores, desde a costa; de avião, 4 horas","navio_cabo":"navio, da Cidade do Cabo","ape_antes":"a pé, antes da estrada de 2013","expedicao":"navio de expedição, da Cidade do Cabo, em 2026","navio_vitoria":"navio da Marinha, de Vitória","navio_natal":"navio, de Natal","carro_yakutsk":"estrada, de Yakutsk","veleiro":"veleiro, de Ushuaia","navio_mangareva":"navio, de Mangareva","balsa":"balsa, de Punta Arenas","voo_sf":"voo, de São Francisco","voo_santiago":"voo, de Santiago","carro_hoje":"carro, de Bome, hoje","voo_ba":"voo, de Buenos Aires","mula":"mula do correio, desde o fim da estrada","voo_ittoq":"avião e helicóptero, de Akureyri"},"n":"Barra clara: a faixa entre o menor e o maior tempo citado. Barra listrada: ida e volta somadas."},
-"04":{"t":"A régua do frio","s":"A menor temperatura registrada em cada lugar, em graus Celsius.","ref":"para comparar","obs":{"vostok":"recorde do planeta, 1983","concordia":"2010; em 18/7/2026 fez −84,1","groenlandia":"recorde do hemisfério norte, 1991","oymyakon":"1933, lugar com moradores","fjl":"ilha Hayes","havai":"alto do Mauna Kea, 1979; contestado","rapanui":"de 1954 a 2026"},"n":"Barra cinza: referência, fora da reportagem."},
-"05":{"t":"O tamanho do vazio","s":"Cada círculo é o maior que cabe sem tocar na costa. O raio é a distância até ela, em quilômetros, todos na mesma escala.","itens":{"p_nemo":["Ponto Nemo","no oceano · nadaram ali em 2024"],"p_eurasia":["Eurásia","Xinjiang, China"],"p_africa":["África","perto de Obo, República Centro-Africana"],"p_norte":["América do Norte","reserva Pine Ridge, EUA"],"p_antartica":["Antártica","1.179 km, se contar só o gelo apoiado no chão"],"p_sul":["América do Sul","Mato Grosso, Brasil · chega-se de carro"],"p_artico":["Ártico","mar congelado · primeiro navio em 2024"],"p_australia":["Austrália","a oeste de Alice Springs"]},"mar":"no mar: distância até a terra","terra":"em terra: distância até o mar"},
-"06":{"t":"O índice do fim do mundo","s":"Critério da WAS: cinco perguntas, de 0 a 2 pontos cada. Quanto mais perto de 10, mais isolado.","col":{"vizinho":"Vizinho","viagem":"Viagem","espera":"Espera","medico":"Médico","gente":"Gente"},"tot":"Nota","reg":{"vizinho":"até 100 km, 0; de 100 a 1.000, 1; mais de 1.000, 2","viagem":"menos de 1 dia, 0; de 1 a menos de 5, 1; 5 ou mais, 2","espera":"transporte quase todo dia, 0; toda semana ou quinzena, 1; mais de um mês, temporada fechada ou sem linha, 2","medico":"hospital, 0; médico ou posto, 1; nenhum, 2","gente":"mais de 1.000 moradores fixos, 0; de 1 a 1.000, 1; nenhum, 2"},"como":"Como se dá a nota","de":"de 10","semt":"Sem nota, porque falta ao menos um dado","n":"A nota mede isolamento e mais nada. Os povos isolados ficam fora do índice."},
-"07":{"t":"Quantos moram lá","s":"Um ponto, uma pessoa.","tipo":{"mora":"moradores","equipe":"equipe em rodízio","antes":"no dia da saída, em 1930"},"g":"Não cabem aqui","gs":"Para desenhar o Havaí com estes pontos seriam precisos mais de 2.800 quadros iguais ao de Oymyakon.","z":"Ninguém mora: Bouvet, Ponto Nemo, Terra de Francisco José, os polos de inacessibilidade e, hoje, St. Kilda. Pode haver equipes de trabalho.","n":"Supai: a reserva inteira, no censo de 2020; a imprensa fala em cerca de 500. Oymyakon e Trindade: números aproximados."},
-"08":{"t":"Como chegam comida, correio e médico","s":"O que falta primeiro quando o tempo fecha.","col":{"comida":"Comida","correio":"Correio","medico":"Médico"},"txt":{"havai":["85% a 90% vem de fora","todos os dias","hospitais"],"rapanui":["95% de navio, em barcaças; 5% de avião","de avião","hospital; caso grave voa para Santiago"],"supai":["de mula","de mula, 5 dias por semana","posto de saúde"],"ittoq":["navio só no verão; caça","de avião; já parou mais de 30 dias","hospital pequeno; em 2025, sem médico fixo"],"tristao":["batata, gado e lagosta da ilha; o resto de navio","de navio","hospital pequeno, equipe de 2"],"pitcairn":["hortas e pesca; carga a cada 3 meses","no navio de carga","1 médico e 1 enfermeiro"],"concordia":["congelados, de trator; fruta fresca só no verão","","médico na equipe"],"oymyakon":["carne, peixe e leite do lugar; verdura vem de longe","há agência",""],"trindade":["navio a cada dois meses","",""],"sps":["","","ninguém; kit e telefone por satélite"],"kilda":["aves, ovos, ovelhas e algum grão","barquinho solto no mar; agência desde 1900","uma enfermeira"]},"quando":{"kilda":"em 1930"},"ic":{"navio":"navio","aviao":"avião","mula":"mula","trator":"trator","carro":"estrada","horta":"do lugar","caca":"caça e criação","hospital":"hospital","posto":"posto ou médico","enfermeira":"enfermeira","barquinho":"barquinho","agencia":"agência","nada":"não há"}},
-"09":{"t":"Onde ficava o fim do mundo","s":"Doze lugares onde alguém achou, ou contou, que o mundo acabava.","itens":{"t1":["século 8 a.C.","Na borda de um escudo","Na Ilíada, o rio Oceano dá a volta na Terra inteira, na borda do escudo de Aquiles."],"t2":["c. 325 a.C.","Seis dias ao norte da Grã-Bretanha","Píteas, de Marselha, conta de Tule, onde mar, terra e ar se misturavam. Ninguém provou onde era."],"t3":["Império Romano","Num cabo da Galiza","Finis terrae, o fim da terra, segundo a tradição. O cabo não é o ponto mais a oeste nem da Espanha."],"t4":["c. 985 a 1408","Nas fazendas da Groenlândia","A última notícia escrita dos colonos nórdicos é um casamento, em setembro de 1408. Depois, silêncio."],"t5":["c. 1300","Na margem de um couro de bezerro","O mapa de Hereford põe Jerusalém no centro. O mundo termina onde termina a pele."],"t6":["1434","Depois do Cabo Bojador","Gil Eanes falha em 1433 e passa no ano seguinte. Um estudo conta quinze tentativas."],"t7":["c. 1504 a 1510","Num globo pequeno de cobre","A frase “aqui há dragões” está ali e num globo de ovo de avestruz. Não se conhece mapa antigo que a traga."],"t8":["1616","Ao sul da Terra do Fogo","Schouten e Le Maire dobram o Cabo Horn. Povos canoeiros já andavam por ali."],"t9":["1884 e 1905","Num farol","A Argentina acende San Juan de Salvamento. O romance de Júlio Verne, publicado depois de sua morte, faz a fama."],"t10":["1909 e 1911","Nos dois polos","Peary e Henson, com quatro inuítes, dizem ter chegado ao Norte; a disputa segue. Amundsen chega ao Sul."],"t11":["1992","Num ponto sem terra nenhuma","O engenheiro Hrvoje Lukatela calcula o Ponto Nemo, a 2.688 km da terra mais próxima."],"t12":["2026","A um dia de luz daqui","Em 18 de novembro, a Voyager 1 chega a 25,9 bilhões de km da Terra. Um recado leva um dia para ir e outro para voltar."]},"n":"As datas com “c.” são aproximadas."}
-},"en":null,"es":null,"fr":null}
+{
+ "_nota": "Rótulos dos infográficos, nas quatro línguas, conferidos pela Conta 2 C em 27/12/2026.",
+ "pt": {
+  "fmt": {
+   "milhar": ".",
+   "decimal": ","
+  },
+  "comum": {
+   "kicker": "Onde é o fim do mundo?",
+   "assina": "World Adventure Society",
+   "sem": "Sem dado",
+   "fontes": "Fontes",
+   "conta": "conta WAS: linha reta, pelas coordenadas",
+   "dias": "dias",
+   "km": "km"
+  },
+  "lugar": {
+   "nemo": "Ponto Nemo",
+   "tristao": "Tristão da Cunha",
+   "bouvet": "Bouvet",
+   "havai": "Havaí",
+   "rapanui": "Rapa Nui",
+   "trindade": "Trindade",
+   "poloant": "Polo de inacessibilidade da Antártica",
+   "fjl": "Terra de Francisco José",
+   "sps": "São Pedro e São Paulo",
+   "concordia": "Concordia",
+   "pitcairn": "Pitcairn",
+   "ittoq": "Ittoqqortoormiit",
+   "medog": "Medog",
+   "kilda": "St. Kilda",
+   "supai": "Supai",
+   "ushuaia": "Ushuaia",
+   "oymyakon": "Oymyakon",
+   "neblina": "Pico da Neblina",
+   "kerguelen": "Kerguelen",
+   "tibete": "Um ponto no planalto do Tibete",
+   "estados": "Ilha dos Estados",
+   "williams": "Puerto Williams",
+   "toro": "Puerto Toro",
+   "tiksi": "Tiksi, no delta do Lena",
+   "lena": "Delta do Lena",
+   "vostok": "Vostok, Antártica",
+   "groenlandia": "Gelo da Groenlândia"
+  },
+  "vizinho": {
+   "rapanui": "Rapa Nui",
+   "helena": "Santa Helena",
+   "tristao": "Tristão da Cunha",
+   "kiritimati": "Kiritimati",
+   "pitcairn": "Pitcairn",
+   "vitoria": "Vitória (ES)",
+   "vostok": "base Vostok",
+   "longyearbyen": "Longyearbyen, Svalbard",
+   "noronha": "Fernando de Noronha",
+   "mangareva": "Mangareva",
+   "grimsey": "Grímsey, Islândia",
+   "bome": "Bome",
+   "uist": "North Uist",
+   "gcv": "Grand Canyon Village",
+   "williams": "Puerto Williams, Chile",
+   "tomtor": "Tomtor",
+   "maturaca": "Maturacá"
+  },
+  "01": {
+   "t": "O vizinho mais próximo",
+   "s": "Quilômetros em linha reta até o lugar com moradores mais perto. O vizinho de Bouvet é Tristão; o de Rapa Nui é Pitcairn.",
+   "rot": "vizinho:",
+   "n": "Na Antártica, o vizinho é uma base de pesquisa. Bases em ilhas, como a de Gough, ficam fora da conta. São Pedro e São Paulo: as fontes vão de 520 a 630 km. Os dois últimos têm vizinho perto e são isolados por outro motivo: o frio e a mata."
+  },
+  "02": {
+   "t": "Nove navios e 9,6 milhões de visitantes",
+   "s": "Os dois lugares têm o vizinho a mais de 2 mil quilômetros. Um tem aeroporto.",
+   "a": "navios previstos em 2026, no ano inteiro",
+   "b": "visitantes em 2025",
+   "c": "Cada ponto vale 10 mil visitantes.",
+   "linhas": {
+    "vizinho_km": "Vizinho mais próximo",
+    "viagem": "Viagem",
+    "moradores": "Moradores"
+   },
+   "va": {
+    "viagem": "5 a 8 dias de navio, da Cidade do Cabo"
+   },
+   "vb": {
+    "viagem": "cerca de 5h50 de voo, de São Francisco"
+   },
+   "n": "As unidades são diferentes de propósito: em Tristão contam-se navios de linha, porque não achamos o total de visitantes por ano."
+  },
+  "03": {
+   "t": "Quantos dias para chegar",
+   "s": "Só ida, a partir do ponto de partida mais usado. Um dia de mar vale o mesmo que um dia a pé.",
+   "h": "Em horas",
+   "meio": {
+    "pipa": "expedição de 2026, em trenó puxado por pipas",
+    "modelo": "um dia de carro e 20 a pé, em modelo de 2008",
+    "idaevolta": "viagem inteira, ida e volta: estrada, barco e trilha",
+    "navio_reuniao": "navio, desde a ilha da Reunião, sem contar as paradas",
+    "trator": "comboio de tratores, desde a costa; de avião, 4 horas",
+    "navio_cabo": "navio, da Cidade do Cabo",
+    "ape_antes": "a pé, antes da estrada de 2013",
+    "expedicao": "navio de expedição, da Cidade do Cabo, em 2026",
+    "navio_vitoria": "navio da Marinha, de Vitória",
+    "navio_natal": "navio, de Natal",
+    "carro_yakutsk": "estrada, de Yakutsk",
+    "veleiro": "veleiro, de Ushuaia",
+    "navio_mangareva": "navio, de Mangareva",
+    "balsa": "balsa, de Punta Arenas",
+    "voo_sf": "voo, de São Francisco",
+    "voo_santiago": "voo, de Santiago",
+    "carro_hoje": "carro, de Bome, hoje",
+    "voo_ba": "voo, de Buenos Aires",
+    "mula": "mula do correio, desde o fim da estrada",
+    "voo_ittoq": "avião, de Akureyri; depois, helicóptero"
+   },
+   "n": "Barra clara: a faixa entre o menor e o maior tempo citado. Barra listrada: ida e volta somadas."
+  },
+  "04": {
+   "t": "A régua do frio",
+   "s": "A menor temperatura registrada em cada lugar, em graus Celsius.",
+   "ref": "para comparar",
+   "obs": {
+    "vostok": "recorde do planeta, 1983",
+    "concordia": "2010; em 18/7/2026 fez −84,1",
+    "groenlandia": "recorde do hemisfério norte, 1991",
+    "oymyakon": "1933, lugar com moradores",
+    "havai": "alto do Mauna Kea, 1979; contestado",
+    "rapanui": "de 1954 a 2026"
+   },
+   "n": "Barra cinza: referência, fora da reportagem."
+  },
+  "05": {
+   "t": "O tamanho do vazio",
+   "s": "Cada círculo é o maior que cabe sem tocar na costa. O raio é a distância até ela, em quilômetros, todos na mesma escala.",
+   "itens": {
+    "p_nemo": [
+     "Ponto Nemo",
+     "no oceano · nadaram ali em 2024"
+    ],
+    "p_eurasia": [
+     "Eurásia",
+     "Xinjiang, China"
+    ],
+    "p_africa": [
+     "África",
+     "perto de Obo, República Centro-Africana"
+    ],
+    "p_norte": [
+     "América do Norte",
+     "reserva Pine Ridge, EUA"
+    ],
+    "p_antartica": [
+     "Antártica",
+     "1.179 km, se contar só o gelo apoiado no chão"
+    ],
+    "p_sul": [
+     "América do Sul",
+     "Mato Grosso, Brasil · de carro e, no fim, a pé"
+    ],
+    "p_artico": [
+     "Ártico",
+     "mar congelado · primeiro navio em 2024"
+    ],
+    "p_australia": [
+     "Austrália",
+     "a oeste de Alice Springs"
+    ]
+   },
+   "mar": "no mar: distância até a terra",
+   "terra": "em terra: distância até o mar"
+  },
+  "06": {
+   "t": "O índice do fim do mundo",
+   "s": "Critério da WAS: cinco perguntas, de 0 a 2 pontos cada. Quanto mais perto de 10, mais isolado.",
+   "col": {
+    "vizinho": "Vizinho",
+    "viagem": "Viagem",
+    "espera": "Espera",
+    "medico": "Médico",
+    "gente": "Gente"
+   },
+   "tot": "Nota",
+   "reg": {
+    "vizinho": "até 100 km, 0; de 100 a 1.000, 1; mais de 1.000, 2",
+    "viagem": "menos de 1 dia, 0; de 1 a menos de 5, 1; 5 ou mais, 2",
+    "espera": "transporte quase todo dia, 0; toda semana ou quinzena, 1; mais de um mês, temporada fechada ou sem linha, 2",
+    "medico": "hospital, 0; médico, posto ou hospital pequeno com equipe mínima, 1; nenhum, 2",
+    "gente": "mais de 1.000 moradores fixos, 0; de 1 a 1.000, 1; nenhum, 2"
+   },
+   "como": "Como se dá a nota",
+   "de": "de 10",
+   "semt": "Sem nota, porque falta ao menos um dado",
+   "n": "A nota mede isolamento e mais nada. Os povos isolados ficam fora do índice."
+  },
+  "07": {
+   "t": "Quantos moram lá",
+   "s": "Um ponto, uma pessoa.",
+   "tipo": {
+    "mora": "moradores",
+    "equipe": "equipe em rodízio",
+    "antes": "no dia da saída, em 1930"
+   },
+   "g": "Não cabem aqui",
+   "gs": "Para desenhar o Havaí com estes pontos seriam precisos mais de 2.800 quadros iguais ao de Oymyakon.",
+   "z": "Ninguém mora: Bouvet, Ponto Nemo, Terra de Francisco José, os polos de inacessibilidade e, hoje, St. Kilda. Pode haver equipes de trabalho.",
+   "n": "Supai: a reserva inteira, no censo de 2020; a imprensa fala em cerca de 500. Oymyakon e Trindade: números aproximados. Puerto Williams: a comuna inteira. Ushuaia: o departamento."
+  },
+  "08": {
+   "t": "Como chegam comida, correio e médico",
+   "s": "O que falta primeiro quando o tempo fecha.",
+   "col": {
+    "comida": "Comida",
+    "correio": "Correio",
+    "medico": "Médico"
+   },
+   "txt": {
+    "havai": [
+     "85% a 90% vem de fora",
+     "todos os dias",
+     "hospitais"
+    ],
+    "rapanui": [
+     "95% de navio, em barcaças; 5% de avião",
+     "de avião",
+     "hospital; caso grave voa para Santiago"
+    ],
+    "supai": [
+     "de mula",
+     "de mula, 5 dias por semana",
+     "posto de saúde"
+    ],
+    "ittoq": [
+     "dois navios por ano; caça",
+     "de avião; em 2026, queixa de mais de 30 dias",
+     "hospital pequeno; em 2025, pedido de médico fixo"
+    ],
+    "tristao": [
+     "batata, gado e lagosta da ilha; o resto de navio",
+     "de navio",
+     "hospital pequeno, equipe de 2"
+    ],
+    "pitcairn": [
+     "hortas e pesca; carga a cada 3 meses",
+     "no navio de carga",
+     "1 médico e 1 enfermeiro"
+    ],
+    "concordia": [
+     "congelados, de trator; fruta fresca só no verão",
+     "",
+     "médico na equipe"
+    ],
+    "oymyakon": [
+     "carne, peixe e leite do lugar; verdura vem de longe",
+     "há agência",
+     "hospital com médica, em 2020"
+    ],
+    "trindade": [
+     "navio a cada dois meses",
+     "",
+     ""
+    ],
+    "sps": [
+     "",
+     "",
+     "nenhum citado; primeiros socorros e telefone por satélite"
+    ],
+    "kilda": [
+     "aves, ovos, ovelhas e algum grão",
+     "barquinho solto no mar; agência desde 1900",
+     "uma enfermeira"
+    ]
+   },
+   "quando": {
+    "kilda": "em 1930"
+   },
+   "ic": {
+    "navio": "navio",
+    "aviao": "avião",
+    "mula": "mula",
+    "trator": "trator",
+    "carro": "estrada",
+    "horta": "do lugar",
+    "caca": "caça e criação",
+    "hospital": "hospital",
+    "posto": "posto ou médico",
+    "enfermeira": "enfermeira",
+    "barquinho": "barquinho",
+    "agencia": "agência",
+    "nada": "não há"
+   }
+  },
+  "09": {
+   "t": "Onde ficava o fim do mundo",
+   "s": "Doze lugares onde alguém achou, ou contou, que o mundo acabava.",
+   "itens": {
+    "t1": [
+     "século 8 a.C.",
+     "Na borda de um escudo",
+     "Na Ilíada, o rio Oceano dá a volta na Terra inteira, na borda do escudo de Aquiles."
+    ],
+    "t2": [
+     "c. 325 a.C.",
+     "Seis dias ao norte da Grã-Bretanha",
+     "Píteas, de Marselha, conta de Tule, onde mar, terra e ar se misturavam. Ninguém provou onde era."
+    ],
+    "t3": [
+     "Império Romano",
+     "Num cabo da Galiza",
+     "Finis terrae, o fim da terra, segundo a tradição. O cabo não é o ponto mais a oeste nem da Espanha."
+    ],
+    "t4": [
+     "c. 985 a 1408",
+     "Nas fazendas da Groenlândia",
+     "A última notícia escrita dos colonos nórdicos é um casamento, em setembro de 1408. Depois, silêncio."
+    ],
+    "t5": [
+     "c. 1300",
+     "Na margem de um couro de bezerro",
+     "O mapa de Hereford põe Jerusalém no centro. O mundo termina onde termina a pele."
+    ],
+    "t6": [
+     "1434",
+     "Depois do Cabo Bojador",
+     "Gil Eanes falha em 1433 e passa no ano seguinte. Um documento da época conta quinze tentativas."
+    ],
+    "t7": [
+     "c. 1504 a 1510",
+     "Num globo pequeno de cobre",
+     "A frase “aqui há dragões” está ali e num globo de ovo de avestruz. Não se conhece mapa antigo que a traga."
+    ],
+    "t8": [
+     "1616",
+     "Ao sul da Terra do Fogo",
+     "Schouten e Le Maire dobram o Cabo Horn. Povos canoeiros já andavam por ali."
+    ],
+    "t9": [
+     "1884 e 1905",
+     "Num farol",
+     "A Argentina acende San Juan de Salvamento. O romance de Júlio Verne, publicado depois de sua morte, faz a fama."
+    ],
+    "t10": [
+     "1909 e 1911",
+     "Nos dois polos",
+     "Peary e Henson, com quatro inuítes, dizem ter chegado ao Norte; a disputa segue. Amundsen chega ao Sul."
+    ],
+    "t11": [
+     "1992",
+     "Num ponto sem terra nenhuma",
+     "O engenheiro Hrvoje Lukatela calcula o Ponto Nemo, a 2.688 km da terra mais próxima."
+    ],
+    "t12": [
+     "2026",
+     "A um dia de luz daqui",
+     "Em 18 de novembro, a Voyager 1 chega a 25,9 bilhões de km da Terra. Um recado leva um dia para ir e outro para voltar."
+    ]
+   },
+   "n": "As datas com “c.” são aproximadas."
+  }
+ },
+ "en": {
+  "fmt": {
+   "milhar": ",",
+   "decimal": "."
+  },
+  "comum": {
+   "kicker": "Where is the end of the world?",
+   "assina": "World Adventure Society",
+   "sem": "No data",
+   "fontes": "Sources",
+   "conta": "WAS calculation: straight line, from coordinates",
+   "dias": "days",
+   "km": "km"
+  },
+  "lugar": {
+   "nemo": "Point Nemo",
+   "tristao": "Tristan da Cunha",
+   "bouvet": "Bouvet",
+   "havai": "Hawaii",
+   "rapanui": "Rapa Nui",
+   "trindade": "Trindade",
+   "poloant": "Antarctic pole of inaccessibility",
+   "fjl": "Franz Josef Land",
+   "sps": "Saint Peter and Saint Paul",
+   "concordia": "Concordia",
+   "pitcairn": "Pitcairn",
+   "ittoq": "Ittoqqortoormiit",
+   "medog": "Medog",
+   "kilda": "St. Kilda",
+   "supai": "Supai",
+   "ushuaia": "Ushuaia",
+   "oymyakon": "Oymyakon",
+   "neblina": "Pico da Neblina",
+   "kerguelen": "Kerguelen",
+   "tibete": "A spot on the Tibetan plateau",
+   "estados": "Isla de los Estados",
+   "williams": "Puerto Williams",
+   "toro": "Puerto Toro",
+   "tiksi": "Tiksi, in the Lena Delta",
+   "lena": "Lena Delta",
+   "vostok": "Vostok, Antarctica",
+   "groenlandia": "Greenland ice"
+  },
+  "vizinho": {
+   "rapanui": "Rapa Nui",
+   "helena": "Saint Helena",
+   "tristao": "Tristan da Cunha",
+   "kiritimati": "Kiritimati",
+   "pitcairn": "Pitcairn",
+   "vitoria": "Vitória, Brazil",
+   "vostok": "Vostok Station",
+   "longyearbyen": "Longyearbyen, Svalbard",
+   "noronha": "Fernando de Noronha",
+   "mangareva": "Mangareva",
+   "grimsey": "Grímsey, Iceland",
+   "bome": "Bome",
+   "uist": "North Uist",
+   "gcv": "Grand Canyon Village",
+   "williams": "Puerto Williams, Chile",
+   "tomtor": "Tomtor",
+   "maturaca": "Maturacá"
+  },
+  "01": {
+   "t": "The nearest neighbour",
+   "s": "Kilometres in a straight line to the nearest place with residents. Bouvet's neighbour is Tristan; Rapa Nui's is Pitcairn.",
+   "rot": "neighbour:",
+   "n": "In Antarctica, the neighbour is a research station. Stations on islands, such as Gough, are left out. Saint Peter and Saint Paul: sources range from 520 to 630 km. The last two have a neighbour close by and are isolated for another reason: cold and forest."
+  },
+  "02": {
+   "t": "Nine ships and 9.6 million visitors",
+   "s": "Both places are more than 2,000 kilometres from their neighbour. One has an airport.",
+   "a": "ships scheduled in 2026, for the whole year",
+   "b": "visitors in 2025",
+   "c": "Each dot stands for 10,000 visitors.",
+   "linhas": {
+    "vizinho_km": "Nearest neighbour",
+    "viagem": "Journey",
+    "moradores": "Residents"
+   },
+   "va": {
+    "viagem": "5 to 8 days by ship from Cape Town"
+   },
+   "vb": {
+    "viagem": "about 5 h 50 min by air from San Francisco"
+   },
+   "n": "The units are different on purpose: for Tristan we count scheduled ships, because we found no total for visitors per year."
+  },
+  "03": {
+   "t": "How many days to get there",
+   "s": "One way, from the most commonly used starting point. A day at sea counts the same as a day on foot.",
+   "h": "In hours",
+   "meio": {
+    "pipa": "2026 expedition, on a sledge pulled by kites",
+    "modelo": "one day by car and 20 on foot, in a 2008 model",
+    "idaevolta": "whole trip, there and back: road, boat and trail",
+    "navio_reuniao": "ship, from Réunion, not counting stops",
+    "trator": "tractor convoy, from the coast; by plane, 4 hours",
+    "navio_cabo": "ship, from Cape Town",
+    "ape_antes": "on foot, before the 2013 road",
+    "expedicao": "expedition ship, from Cape Town, in 2026",
+    "navio_vitoria": "Navy ship, from Vitória",
+    "navio_natal": "ship, from Natal",
+    "carro_yakutsk": "road, from Yakutsk",
+    "veleiro": "sailing boat, from Ushuaia",
+    "navio_mangareva": "ship, from Mangareva",
+    "balsa": "ferry, from Punta Arenas",
+    "voo_sf": "flight, from San Francisco",
+    "voo_santiago": "flight, from Santiago",
+    "carro_hoje": "car, from Bome, today",
+    "voo_ba": "flight, from Buenos Aires",
+    "mula": "mail mule, from the end of the road",
+    "voo_ittoq": "plane, from Akureyri; then helicopter"
+   },
+   "n": "Light bar: the range between the shortest and longest times cited. Striped bar: there and back combined."
+  },
+  "04": {
+   "t": "Measured by cold",
+   "s": "The lowest temperature recorded in each place, in degrees Celsius.",
+   "ref": "for comparison",
+   "obs": {
+    "vostok": "world record, 1983",
+    "concordia": "2010; on 18 July 2026 it was −84.1",
+    "groenlandia": "Northern Hemisphere record, 1991",
+    "oymyakon": "1933, place with residents",
+    "havai": "top of Mauna Kea, 1979; disputed",
+    "rapanui": "from 1954 to 2026"
+   },
+   "n": "Grey bar: for reference, not part of the story."
+  },
+  "05": {
+   "t": "The size of the emptiness",
+   "s": "Each circle is the largest that fits without touching the coast. The radius is the distance to it, in kilometres, all on the same scale.",
+   "itens": {
+    "p_nemo": [
+     "Point Nemo",
+     "in the ocean · people swam there in 2024"
+    ],
+    "p_eurasia": [
+     "Eurasia",
+     "Xinjiang, China"
+    ],
+    "p_africa": [
+     "Africa",
+     "near Obo, Central African Republic"
+    ],
+    "p_norte": [
+     "North America",
+     "Pine Ridge Reservation, US"
+    ],
+    "p_antartica": [
+     "Antarctica",
+     "1,179 km, counting only ice resting on the ground"
+    ],
+    "p_sul": [
+     "South America",
+     "Mato Grosso, Brazil · by car and, at the end, on foot"
+    ],
+    "p_artico": [
+     "Arctic",
+     "frozen sea · first ship in 2024"
+    ],
+    "p_australia": [
+     "Australia",
+     "west of Alice Springs"
+    ]
+   },
+   "mar": "at sea: distance to land",
+   "terra": "on land: distance to the sea"
+  },
+  "06": {
+   "t": "The end-of-the-world index",
+   "s": "WAS criteria: five questions, 0 to 2 points each. The closer to 10, the more isolated.",
+   "col": {
+    "vizinho": "Neighbour",
+    "viagem": "Journey",
+    "espera": "Wait",
+    "medico": "Doctor",
+    "gente": "People"
+   },
+   "tot": "Score",
+   "reg": {
+    "vizinho": "up to 100 km, 0; 100 to 1,000, 1; more than 1,000, 2",
+    "viagem": "less than 1 day, 0; from 1 to under 5, 1; 5 or more, 2",
+    "espera": "transport almost every day, 0; every week or fortnight, 1; more than a month, closed season or no service, 2",
+    "medico": "hospital, 0; doctor, clinic or small hospital with minimal staff, 1; none, 2",
+    "gente": "more than 1,000 permanent residents, 0; 1 to 1,000, 1; none, 2"
+   },
+   "como": "How the score works",
+   "de": "out of 10",
+   "semt": "No score, because at least one figure is missing",
+   "n": "The score measures isolation and nothing else. Isolated peoples are left out of the index."
+  },
+  "07": {
+   "t": "How many live there",
+   "s": "One dot, one person.",
+   "tipo": {
+    "mora": "residents",
+    "equipe": "rotating team",
+    "antes": "on the day they left, in 1930"
+   },
+   "g": "Too many to fit here",
+   "gs": "Drawing Hawaii with these dots would take more than 2,800 panels like Oymyakon's.",
+   "z": "No one lives there: Bouvet, Point Nemo, Franz Josef Land, the poles of inaccessibility and, today, St. Kilda. There may be work teams.",
+   "n": "Supai: the whole reservation, in the 2020 census; press reports say about 500. Oymyakon and Trindade: approximate figures. Puerto Williams: the whole municipality. Ushuaia: the department."
+  },
+  "08": {
+   "t": "How food, mail and doctors get there",
+   "s": "What runs short first when the weather closes in.",
+   "col": {
+    "comida": "Food",
+    "correio": "Mail",
+    "medico": "Doctor"
+   },
+   "txt": {
+    "havai": [
+     "85% to 90% from outside",
+     "every day",
+     "hospitals"
+    ],
+    "rapanui": [
+     "95% by ship, on barges; 5% by plane",
+     "by plane",
+     "hospital; serious cases fly to Santiago"
+    ],
+    "supai": [
+     "by mule",
+     "by mule, 5 days a week",
+     "clinic"
+    ],
+    "ittoq": [
+     "two ships a year; hunting",
+     "by plane; in 2026, complaints of over 30 days",
+     "small hospital; in 2025, call for a permanent doctor"
+    ],
+    "tristao": [
+     "potatoes, cattle and lobster from the island; the rest by ship",
+     "by ship",
+     "small hospital, staff of 2"
+    ],
+    "pitcairn": [
+     "gardens and fishing; cargo every 3 months",
+     "on the cargo ship",
+     "1 doctor and 1 nurse"
+    ],
+    "concordia": [
+     "frozen food, by tractor; fresh fruit only in summer",
+     "",
+     "doctor on the crew"
+    ],
+    "oymyakon": [
+     "local meat, fish and milk; vegetables from far away",
+     "post office",
+     "hospital with a doctor, in 2020"
+    ],
+    "trindade": [
+     "ship every two months",
+     "",
+     ""
+    ],
+    "sps": [
+     "",
+     "",
+     "none mentioned; first aid and satellite phone"
+    ],
+    "kilda": [
+     "birds, eggs, sheep and some grain",
+     "little boat set adrift; post office from 1900",
+     "one nurse"
+    ]
+   },
+   "quando": {
+    "kilda": "in 1930"
+   },
+   "ic": {
+    "navio": "ship",
+    "aviao": "plane",
+    "mula": "mule",
+    "trator": "tractor",
+    "carro": "road",
+    "horta": "local",
+    "caca": "hunting and livestock",
+    "hospital": "hospital",
+    "posto": "clinic or doctor",
+    "enfermeira": "nurse",
+    "barquinho": "little boat",
+    "agencia": "post office",
+    "nada": "none"
+   }
+  },
+  "09": {
+   "t": "Where the end of the world used to be",
+   "s": "Twelve places where someone thought, or said, the world came to an end.",
+   "itens": {
+    "t1": [
+     "8th century BC",
+     "On the rim of a shield",
+     "In the Iliad, the river Ocean runs around the whole Earth, on the rim of Achilles' shield."
+    ],
+    "t2": [
+     "c. 325 BC",
+     "Six days north of Britain",
+     "Pytheas, from Marseille, tells of Thule, where sea, land and air blended together. No one has proved where it was."
+    ],
+    "t3": [
+     "Roman Empire",
+     "On a cape in Galicia",
+     "Finis terrae, the end of the land, according to tradition. The cape isn't the westernmost point even of Spain."
+    ],
+    "t4": [
+     "c. 985 to 1408",
+     "On the farms of Greenland",
+     "The last written news of the Norse settlers is a wedding, in September 1408. After that, silence."
+    ],
+    "t5": [
+     "c. 1300",
+     "At the edge of a calfskin",
+     "The Hereford map puts Jerusalem at the centre. The world ends where the skin ends."
+    ],
+    "t6": [
+     "1434",
+     "Beyond Cape Bojador",
+     "Gil Eanes fails in 1433 and gets past the following year. A document of the time counts fifteen attempts."
+    ],
+    "t7": [
+     "c. 1504 to 1510",
+     "On a small copper globe",
+     "The phrase “here be dragons” appears there and on a globe made of ostrich egg. No old map is known to carry it."
+    ],
+    "t8": [
+     "1616",
+     "South of Tierra del Fuego",
+     "Schouten and Le Maire round Cape Horn. Canoe peoples were already travelling these waters."
+    ],
+    "t9": [
+     "1884 and 1905",
+     "At a lighthouse",
+     "Argentina lights San Juan de Salvamento. Jules Verne's novel, published after his death, makes it famous."
+    ],
+    "t10": [
+     "1909 and 1911",
+     "At the two poles",
+     "Peary and Henson, with four Inuit, say they have reached the North Pole; the dispute goes on. Amundsen reaches the South Pole."
+    ],
+    "t11": [
+     "1992",
+     "At a point with no land at all",
+     "The engineer Hrvoje Lukatela calculates Point Nemo, 2,688 km from the nearest land."
+    ],
+    "t12": [
+     "2026",
+     "A light-day from here",
+     "On 18 November, Voyager 1 reaches 25.9 billion km from Earth. A message takes one day to get there and another to come back."
+    ]
+   },
+   "n": "Dates marked “c.” are approximate."
+  }
+ },
+ "es": {
+  "fmt": {
+   "milhar": ".",
+   "decimal": ","
+  },
+  "comum": {
+   "kicker": "¿Dónde está el fin del mundo?",
+   "assina": "World Adventure Society",
+   "sem": "Sin datos",
+   "fontes": "Fuentes",
+   "conta": "cálculo de la WAS: línea recta, por coordenadas",
+   "dias": "días",
+   "km": "km"
+  },
+  "lugar": {
+   "nemo": "Punto Nemo",
+   "tristao": "Tristán de Acuña",
+   "bouvet": "Bouvet",
+   "havai": "Hawái",
+   "rapanui": "Rapa Nui",
+   "trindade": "Trindade",
+   "poloant": "Polo de inaccesibilidad de la Antártida",
+   "fjl": "Tierra de Francisco José",
+   "sps": "San Pedro y San Pablo",
+   "concordia": "Concordia",
+   "pitcairn": "Pitcairn",
+   "ittoq": "Ittoqqortoormiit",
+   "medog": "Medog",
+   "kilda": "St. Kilda",
+   "supai": "Supai",
+   "ushuaia": "Ushuaia",
+   "oymyakon": "Oymyakon",
+   "neblina": "Pico da Neblina",
+   "kerguelen": "Kerguelen",
+   "tibete": "Un punto en la meseta del Tíbet",
+   "estados": "Isla de los Estados",
+   "williams": "Puerto Williams",
+   "toro": "Puerto Toro",
+   "tiksi": "Tiksi, en el delta del Lena",
+   "lena": "Delta del Lena",
+   "vostok": "Vostok, Antártida",
+   "groenlandia": "Hielo de Groenlandia"
+  },
+  "vizinho": {
+   "rapanui": "Rapa Nui",
+   "helena": "Santa Elena",
+   "tristao": "Tristán de Acuña",
+   "kiritimati": "Kiritimati",
+   "pitcairn": "Pitcairn",
+   "vitoria": "Vitória (ES)",
+   "vostok": "base Vostok",
+   "longyearbyen": "Longyearbyen, Svalbard",
+   "noronha": "Fernando de Noronha",
+   "mangareva": "Mangareva",
+   "grimsey": "Grímsey, Islandia",
+   "bome": "Bome",
+   "uist": "North Uist",
+   "gcv": "Grand Canyon Village",
+   "williams": "Puerto Williams, Chile",
+   "tomtor": "Tomtor",
+   "maturaca": "Maturacá"
+  },
+  "01": {
+   "t": "El vecino más cercano",
+   "s": "Kilómetros en línea recta hasta el lugar habitado más próximo. El vecino de Bouvet es Tristán; el de Rapa Nui es Pitcairn.",
+   "rot": "vecino:",
+   "n": "En la Antártida, el vecino es una base de investigación. Las bases en islas, como la de Gough, quedan fuera del cálculo. San Pedro y San Pablo: las fuentes van de 520 a 630 km. Los dos últimos tienen un vecino cerca y están aislados por otro motivo: el frío y la selva."
+  },
+  "02": {
+   "t": "Nueve barcos y 9,6 millones de visitantes",
+   "s": "Los dos lugares tienen al vecino a más de 2 mil kilómetros. Uno tiene aeropuerto.",
+   "a": "barcos previstos en 2026, en todo el año",
+   "b": "visitantes en 2025",
+   "c": "Cada punto equivale a 10 mil visitantes.",
+   "linhas": {
+    "vizinho_km": "Vecino más cercano",
+    "viagem": "Viaje",
+    "moradores": "Habitantes"
+   },
+   "va": {
+    "viagem": "5 a 8 días en barco, desde Ciudad del Cabo"
+   },
+   "vb": {
+    "viagem": "unas 5h50 de vuelo, desde San Francisco"
+   },
+   "n": "Las unidades son distintas a propósito: en Tristán se cuentan barcos de línea, porque no encontramos el total de visitantes por año."
+  },
+  "03": {
+   "t": "Cuántos días se tarda en llegar",
+   "s": "Solo ida, desde el punto de partida más usado. Un día de mar vale lo mismo que un día a pie.",
+   "h": "En horas",
+   "meio": {
+    "pipa": "expedición de 2026, en trineo tirado por cometas",
+    "modelo": "un día en coche y 20 a pie, en un modelo de 2008",
+    "idaevolta": "viaje completo, ida y vuelta: carretera, barco y sendero",
+    "navio_reuniao": "barco, desde la isla de Reunión, sin contar las escalas",
+    "trator": "convoy de tractores, desde la costa; en avión, 4 horas",
+    "navio_cabo": "barco, desde Ciudad del Cabo",
+    "ape_antes": "a pie, antes de la carretera de 2013",
+    "expedicao": "barco de expedición, desde Ciudad del Cabo, en 2026",
+    "navio_vitoria": "barco de la Marina, desde Vitória",
+    "navio_natal": "barco, desde Natal",
+    "carro_yakutsk": "carretera, desde Yakutsk",
+    "veleiro": "velero, desde Ushuaia",
+    "navio_mangareva": "barco, desde Mangareva",
+    "balsa": "ferri, desde Punta Arenas",
+    "voo_sf": "vuelo, desde San Francisco",
+    "voo_santiago": "vuelo, desde Santiago",
+    "carro_hoje": "coche, desde Bome, hoy",
+    "voo_ba": "vuelo, desde Buenos Aires",
+    "mula": "mula del correo, desde el final de la carretera",
+    "voo_ittoq": "avión, desde Akureyri; luego, helicóptero"
+   },
+   "n": "Barra clara: la franja entre el menor y el mayor tiempo citado. Barra rayada: ida y vuelta sumadas."
+  },
+  "04": {
+   "t": "La vara del frío",
+   "s": "La temperatura más baja registrada en cada lugar, en grados Celsius.",
+   "ref": "para comparar",
+   "obs": {
+    "vostok": "récord del planeta, 1983",
+    "concordia": "2010; el 18/7/2026 marcó −84,1",
+    "groenlandia": "récord del hemisferio norte, 1991",
+    "oymyakon": "1933, lugar habitado",
+    "havai": "cima del Mauna Kea, 1979; discutido",
+    "rapanui": "de 1954 a 2026"
+   },
+   "n": "Barra gris: referencia, fuera del reportaje."
+  },
+  "05": {
+   "t": "El tamaño del vacío",
+   "s": "Cada círculo es el mayor que cabe sin tocar la costa. El radio es la distancia hasta ella, en kilómetros, todos en la misma escala.",
+   "itens": {
+    "p_nemo": [
+     "Punto Nemo",
+     "en el océano · nadaron allí en 2024"
+    ],
+    "p_eurasia": [
+     "Eurasia",
+     "Xinjiang, China"
+    ],
+    "p_africa": [
+     "África",
+     "cerca de Obo, República Centroafricana"
+    ],
+    "p_norte": [
+     "América del Norte",
+     "reserva Pine Ridge, EE. UU."
+    ],
+    "p_antartica": [
+     "Antártida",
+     "1.179 km, si se cuenta solo el hielo apoyado en tierra"
+    ],
+    "p_sul": [
+     "América del Sur",
+     "Mato Grosso, Brasil · en coche y, al final, a pie"
+    ],
+    "p_artico": [
+     "Ártico",
+     "mar helado · primer barco en 2024"
+    ],
+    "p_australia": [
+     "Australia",
+     "al oeste de Alice Springs"
+    ]
+   },
+   "mar": "en el mar: distancia hasta la tierra",
+   "terra": "en tierra: distancia hasta el mar"
+  },
+  "06": {
+   "t": "El índice del fin del mundo",
+   "s": "Criterio de la WAS: cinco preguntas, de 0 a 2 puntos cada una. Cuanto más cerca de 10, más aislado.",
+   "col": {
+    "vizinho": "Vecino",
+    "viagem": "Viaje",
+    "espera": "Espera",
+    "medico": "Médico",
+    "gente": "Gente"
+   },
+   "tot": "Nota",
+   "reg": {
+    "vizinho": "hasta 100 km, 0; de 100 a 1.000, 1; más de 1.000, 2",
+    "viagem": "menos de 1 día, 0; de 1 a menos de 5, 1; 5 o más, 2",
+    "espera": "transporte casi todos los días, 0; cada semana o quincena, 1; más de un mes, temporada cerrada o sin línea regular, 2",
+    "medico": "hospital, 0; médico, puesto de salud u hospital pequeño con equipo mínimo, 1; ninguno, 2",
+    "gente": "más de 1.000 habitantes fijos, 0; de 1 a 1.000, 1; ninguno, 2"
+   },
+   "como": "Cómo se pone la nota",
+   "de": "de 10",
+   "semt": "Sin nota, porque falta al menos un dato",
+   "n": "La nota mide el aislamiento y nada más. Los pueblos aislados quedan fuera del índice."
+  },
+  "07": {
+   "t": "Cuántos viven allí",
+   "s": "Un punto, una persona.",
+   "tipo": {
+    "mora": "habitantes",
+    "equipe": "equipo por turnos",
+    "antes": "el día de la partida, en 1930"
+   },
+   "g": "No caben aquí",
+   "gs": "Para dibujar Hawái con estos puntos harían falta más de 2.800 cuadros iguales al de Oymyakon.",
+   "z": "No vive nadie: Bouvet, Punto Nemo, Tierra de Francisco José, los polos de inaccesibilidad y, hoy, St. Kilda. Puede haber equipos de trabajo.",
+   "n": "Supai: la reserva entera, en el censo de 2020; la prensa habla de unas 500 personas. Oymyakon y Trindade: cifras aproximadas. Puerto Williams: la comuna entera. Ushuaia: el departamento."
+  },
+  "08": {
+   "t": "Cómo llegan la comida, el correo y el médico",
+   "s": "Lo que falta primero cuando empeora el tiempo.",
+   "col": {
+    "comida": "Comida",
+    "correio": "Correo",
+    "medico": "Médico"
+   },
+   "txt": {
+    "havai": [
+     "del 85% al 90% viene de fuera",
+     "todos los días",
+     "hospitales"
+    ],
+    "rapanui": [
+     "95% en barco, con barcazas; 5% en avión",
+     "en avión",
+     "hospital; los casos graves vuelan a Santiago"
+    ],
+    "supai": [
+     "en mula",
+     "en mula, 5 días por semana",
+     "puesto de salud"
+    ],
+    "ittoq": [
+     "dos barcos al año; caza",
+     "en avión; en 2026, queja por más de 30 días",
+     "hospital pequeño; en 2025, se pide un médico fijo"
+    ],
+    "tristao": [
+     "papas, ganado y langosta de la isla; el resto, en barco",
+     "en barco",
+     "hospital pequeño, equipo de 2"
+    ],
+    "pitcairn": [
+     "huertas y pesca; carga cada 3 meses",
+     "en el barco de carga",
+     "1 médico y 1 enfermero"
+    ],
+    "concordia": [
+     "congelados, en tractor; fruta fresca solo en verano",
+     "",
+     "médico en el equipo"
+    ],
+    "oymyakon": [
+     "carne, pescado y leche del lugar; la verdura viene de lejos",
+     "hay oficina",
+     "hospital con médica, en 2020"
+    ],
+    "trindade": [
+     "barco cada dos meses",
+     "",
+     ""
+    ],
+    "sps": [
+     "",
+     "",
+     "ninguno citado; primeros auxilios y teléfono satelital"
+    ],
+    "kilda": [
+     "aves, huevos, ovejas y algo de grano",
+     "barquito soltado en el mar; oficina desde 1900",
+     "una enfermera"
+    ]
+   },
+   "quando": {
+    "kilda": "en 1930"
+   },
+   "ic": {
+    "navio": "barco",
+    "aviao": "avión",
+    "mula": "mula",
+    "trator": "tractor",
+    "carro": "carretera",
+    "horta": "del lugar",
+    "caca": "caza y cría",
+    "hospital": "hospital",
+    "posto": "puesto o médico",
+    "enfermeira": "enfermera",
+    "barquinho": "barquito",
+    "agencia": "oficina",
+    "nada": "no hay"
+   }
+  },
+  "09": {
+   "t": "Dónde quedaba el fin del mundo",
+   "s": "Doce lugares donde alguien creyó, o contó, que se acababa el mundo.",
+   "itens": {
+    "t1": [
+     "siglo VIII a. C.",
+     "En el borde de un escudo",
+     "En la Ilíada, el río Océano rodea la Tierra entera, en el borde del escudo de Aquiles."
+    ],
+    "t2": [
+     "c. 325 a. C.",
+     "Seis días al norte de Gran Bretaña",
+     "Piteas, de Marsella, habla de Tule, donde mar, tierra y aire se mezclaban. Nadie ha probado dónde estaba."
+    ],
+    "t3": [
+     "Imperio romano",
+     "En un cabo de Galicia",
+     "Finis terrae, el fin de la tierra, según la tradición. El cabo no es el punto más al oeste ni siquiera de España."
+    ],
+    "t4": [
+     "c. 985 a 1408",
+     "En las granjas de Groenlandia",
+     "La última noticia escrita de los colonos nórdicos es una boda, en septiembre de 1408. Después, silencio."
+    ],
+    "t5": [
+     "c. 1300",
+     "En el margen de una piel de becerro",
+     "El mapa de Hereford pone Jerusalén en el centro. El mundo termina donde termina la piel."
+    ],
+    "t6": [
+     "1434",
+     "Más allá del cabo Bojador",
+     "Gil Eanes fracasa en 1433 y pasa al año siguiente. Un documento de la época cuenta quince intentos."
+    ],
+    "t7": [
+     "c. 1504 a 1510",
+     "En un pequeño globo de cobre",
+     "La frase “aquí hay dragones” está ahí y en un globo de huevo de avestruz. No se conoce ningún mapa antiguo que la lleve."
+    ],
+    "t8": [
+     "1616",
+     "Al sur de Tierra del Fuego",
+     "Schouten y Le Maire doblan el Cabo de Hornos. Los pueblos canoeros ya andaban por allí."
+    ],
+    "t9": [
+     "1884 y 1905",
+     "En un faro",
+     "Argentina enciende San Juan de Salvamento. La novela de Julio Verne, publicada después de su muerte, le da la fama."
+    ],
+    "t10": [
+     "1909 y 1911",
+     "En los dos polos",
+     "Peary y Henson, con cuatro inuit, dicen haber llegado al Norte; la disputa sigue. Amundsen llega al Sur."
+    ],
+    "t11": [
+     "1992",
+     "En un punto sin tierra alguna",
+     "El ingeniero Hrvoje Lukatela calcula el Punto Nemo, a 2.688 km de la tierra más cercana."
+    ],
+    "t12": [
+     "2026",
+     "A un día luz de aquí",
+     "El 18 de noviembre, la Voyager 1 llega a 25.900 millones de km de la Tierra. Un mensaje tarda un día en ir y otro en volver."
+    ]
+   },
+   "n": "Las fechas con “c.” son aproximadas."
+  }
+ },
+ "fr": {
+  "fmt": {
+   "milhar": " ",
+   "decimal": ","
+  },
+  "comum": {
+   "kicker": "Où est le bout du monde ?",
+   "assina": "World Adventure Society",
+   "sem": "Pas de donnée",
+   "fontes": "Sources",
+   "conta": "calcul WAS : ligne droite, d’après les coordonnées",
+   "dias": "jours",
+   "km": "km"
+  },
+  "lugar": {
+   "nemo": "Point Nemo",
+   "tristao": "Tristan da Cunha",
+   "bouvet": "Bouvet",
+   "havai": "Hawaï",
+   "rapanui": "Rapa Nui",
+   "trindade": "Trindade",
+   "poloant": "Pôle d’inaccessibilité de l’Antarctique",
+   "fjl": "Terre François-Joseph",
+   "sps": "Saint-Pierre-et-Saint-Paul",
+   "concordia": "Concordia",
+   "pitcairn": "Pitcairn",
+   "ittoq": "Ittoqqortoormiit",
+   "medog": "Medog",
+   "kilda": "St. Kilda",
+   "supai": "Supai",
+   "ushuaia": "Ushuaia",
+   "oymyakon": "Oïmiakon",
+   "neblina": "Pico da Neblina",
+   "kerguelen": "Kerguelen",
+   "tibete": "Un point du plateau du Tibet",
+   "estados": "Île des États",
+   "williams": "Puerto Williams",
+   "toro": "Puerto Toro",
+   "tiksi": "Tiksi, delta de la Léna",
+   "lena": "Delta de la Léna",
+   "vostok": "Vostok, Antarctique",
+   "groenlandia": "Glace du Groenland"
+  },
+  "vizinho": {
+   "rapanui": "Rapa Nui",
+   "helena": "Sainte-Hélène",
+   "tristao": "Tristan da Cunha",
+   "kiritimati": "Kiritimati",
+   "pitcairn": "Pitcairn",
+   "vitoria": "Vitória (ES)",
+   "vostok": "base Vostok",
+   "longyearbyen": "Longyearbyen, Svalbard",
+   "noronha": "Fernando de Noronha",
+   "mangareva": "Mangareva",
+   "grimsey": "Grímsey, Islande",
+   "bome": "Bome",
+   "uist": "North Uist",
+   "gcv": "Grand Canyon Village",
+   "williams": "Puerto Williams, Chili",
+   "tomtor": "Tomtor",
+   "maturaca": "Maturacá"
+  },
+  "01": {
+   "t": "Le plus proche voisin",
+   "s": "Kilomètres en ligne droite jusqu’au lieu habité le plus proche. Le voisin de Bouvet est Tristan ; celui de Rapa Nui est Pitcairn.",
+   "rot": "voisin :",
+   "n": "En Antarctique, le voisin est une base de recherche. Les bases situées sur des îles, comme celle de Gough, ne comptent pas. Saint-Pierre-et-Saint-Paul : selon les sources, de 520 à 630 km. Les deux derniers ont un voisin proche et sont isolés pour une autre raison : le froid et la forêt."
+  },
+  "02": {
+   "t": "Neuf navires et 9,6 millions de visiteurs",
+   "s": "Les deux lieux ont leur voisin à plus de 2 000 kilomètres. L’un des deux a un aéroport.",
+   "a": "navires prévus en 2026, sur toute l’année",
+   "b": "visiteurs en 2025",
+   "c": "Chaque point représente 10 000 visiteurs.",
+   "linhas": {
+    "vizinho_km": "Plus proche voisin",
+    "viagem": "Trajet",
+    "moradores": "Habitants"
+   },
+   "va": {
+    "viagem": "5 à 8 jours de bateau, depuis Le Cap"
+   },
+   "vb": {
+    "viagem": "environ 5 h 50 de vol, depuis San Francisco"
+   },
+   "n": "Les unités diffèrent exprès : à Tristan, on compte les navires de ligne, car nous n’avons pas trouvé le total des visiteurs par an."
+  },
+  "03": {
+   "t": "Combien de jours pour y arriver",
+   "s": "Aller simple, depuis le point de départ le plus courant. Un jour de mer compte autant qu’un jour de marche.",
+   "h": "En heures",
+   "meio": {
+    "pipa": "expédition de 2026, en traîneau tiré par des cerfs-volants",
+    "modelo": "un jour en voiture et 20 à pied, modèle de 2008",
+    "idaevolta": "voyage complet, aller-retour : route, bateau et sentier",
+    "navio_reuniao": "bateau, depuis l’île de La Réunion, hors escales",
+    "trator": "convoi de tracteurs, depuis la côte ; en avion, 4 heures",
+    "navio_cabo": "bateau, depuis Le Cap",
+    "ape_antes": "à pied, avant la route de 2013",
+    "expedicao": "navire d’expédition, depuis Le Cap, en 2026",
+    "navio_vitoria": "navire de la Marine brésilienne, depuis Vitória",
+    "navio_natal": "bateau, depuis Natal",
+    "carro_yakutsk": "route, depuis Iakoutsk",
+    "veleiro": "voilier, depuis Ushuaia",
+    "navio_mangareva": "bateau, depuis Mangareva",
+    "balsa": "ferry, depuis Punta Arenas",
+    "voo_sf": "vol, depuis San Francisco",
+    "voo_santiago": "vol, depuis Santiago",
+    "carro_hoje": "voiture, depuis Bome, aujourd’hui",
+    "voo_ba": "vol, depuis Buenos Aires",
+    "mula": "mule du courrier, depuis le bout de la route",
+    "voo_ittoq": "avion, depuis Akureyri ; puis hélicoptère"
+   },
+   "n": "Barre claire : l’écart entre le temps le plus court et le plus long cités. Barre rayée : aller et retour additionnés."
+  },
+  "04": {
+   "t": "L’échelle du froid",
+   "s": "La température la plus basse relevée dans chaque lieu, en degrés Celsius.",
+   "ref": "pour comparer",
+   "obs": {
+    "vostok": "record de la planète, 1983",
+    "concordia": "2010 ; le 18/7/2026, −84,1",
+    "groenlandia": "record de l’hémisphère Nord, 1991",
+    "oymyakon": "1933, lieu habité",
+    "havai": "sommet du Mauna Kea, 1979 ; contesté",
+    "rapanui": "de 1954 à 2026"
+   },
+   "n": "Barre grise : référence, hors reportage."
+  },
+  "05": {
+   "t": "La taille du vide",
+   "s": "Chaque cercle est le plus grand qui tienne sans toucher la côte. Le rayon est la distance jusqu’à celle-ci, en kilomètres, tous à la même échelle.",
+   "itens": {
+    "p_nemo": [
+     "Point Nemo",
+     "dans l’océan · on y a nagé en 2024"
+    ],
+    "p_eurasia": [
+     "Eurasie",
+     "Xinjiang, Chine"
+    ],
+    "p_africa": [
+     "Afrique",
+     "près d’Obo, République centrafricaine"
+    ],
+    "p_norte": [
+     "Amérique du Nord",
+     "réserve de Pine Ridge, États-Unis"
+    ],
+    "p_antartica": [
+     "Antarctique",
+     "1 179 km, si l’on ne compte que la glace posée sur le sol"
+    ],
+    "p_sul": [
+     "Amérique du Sud",
+     "Mato Grosso, Brésil · en voiture et, à la fin, à pied"
+    ],
+    "p_artico": [
+     "Arctique",
+     "mer gelée · premier navire en 2024"
+    ],
+    "p_australia": [
+     "Australie",
+     "à l’ouest d’Alice Springs"
+    ]
+   },
+   "mar": "en mer : distance jusqu’à la terre",
+   "terra": "sur terre : distance jusqu’à la mer"
+  },
+  "06": {
+   "t": "L’indice du bout du monde",
+   "s": "Critère de la WAS : cinq questions, de 0 à 2 points chacune. Plus on approche de 10, plus le lieu est isolé.",
+   "col": {
+    "vizinho": "Voisin",
+    "viagem": "Trajet",
+    "espera": "Attente",
+    "medico": "Médecin",
+    "gente": "Habitants"
+   },
+   "tot": "Note",
+   "reg": {
+    "vizinho": "jusqu’à 100 km, 0 ; de 100 à 1 000, 1 ; plus de 1 000, 2",
+    "viagem": "moins de 1 jour, 0 ; de 1 à moins de 5, 1 ; 5 ou plus, 2",
+    "espera": "transport presque tous les jours, 0 ; chaque semaine ou quinzaine, 1 ; plus d’un mois, saison fermée ou pas de ligne, 2",
+    "medico": "hôpital, 0 ; médecin, dispensaire ou petit hôpital à équipe minimale, 1 ; aucun, 2",
+    "gente": "plus de 1 000 habitants permanents, 0 ; de 1 à 1 000, 1 ; aucun, 2"
+   },
+   "como": "Comment on note",
+   "de": "sur 10",
+   "semt": "Sans note, car il manque au moins une donnée",
+   "n": "La note mesure l’isolement et rien d’autre. Les peuples isolés restent en dehors de l’indice."
+  },
+  "07": {
+   "t": "Combien y vivent",
+   "s": "Un point, une personne.",
+   "tipo": {
+    "mora": "habitants",
+    "equipe": "équipe qui se relaie",
+    "antes": "le jour du départ, en 1930"
+   },
+   "g": "Ne tiennent pas ici",
+   "gs": "Pour dessiner Hawaï avec ces points, il faudrait plus de 2 800 cadres comme celui d’Oïmiakon.",
+   "z": "Personne n’habite à Bouvet, au Point Nemo, sur la Terre François-Joseph, aux pôles d’inaccessibilité ni, aujourd’hui, à St. Kilda. Des équipes peuvent y travailler.",
+   "n": "Supai : la réserve entière, au recensement de 2020 ; la presse parle d’environ 500. Oïmiakon et Trindade : chiffres approximatifs. Puerto Williams : la commune entière. Ushuaia : le département."
+  },
+  "08": {
+   "t": "Comment arrivent vivres, courrier et médecin",
+   "s": "Ce qui manque en premier quand le temps se gâte.",
+   "col": {
+    "comida": "Vivres",
+    "correio": "Courrier",
+    "medico": "Médecin"
+   },
+   "txt": {
+    "havai": [
+     "85 % à 90 % viennent d’ailleurs",
+     "tous les jours",
+     "hôpitaux"
+    ],
+    "rapanui": [
+     "95 % par bateau, sur des barges ; 5 % par avion",
+     "par avion",
+     "hôpital ; les cas graves partent en avion à Santiago"
+    ],
+    "supai": [
+     "à dos de mule",
+     "à dos de mule, 5 jours par semaine",
+     "dispensaire"
+    ],
+    "ittoq": [
+     "deux navires par an ; chasse",
+     "par avion ; en 2026, plainte pour des délais de plus de 30 jours",
+     "petit hôpital ; en 2025, demande d’un médecin permanent"
+    ],
+    "tristao": [
+     "pommes de terre, bétail et langouste de l’île ; le reste par bateau",
+     "par bateau",
+     "petit hôpital, équipe de 2"
+    ],
+    "pitcairn": [
+     "potagers et pêche ; cargo tous les 3 mois",
+     "par le cargo",
+     "1 médecin et 1 infirmier"
+    ],
+    "concordia": [
+     "surgelés, par tracteur ; fruits frais l’été seulement",
+     "",
+     "médecin dans l’équipe"
+    ],
+    "oymyakon": [
+     "viande, poisson et lait du village ; les légumes viennent de loin",
+     "il y a un bureau de poste",
+     "hôpital avec une médecin, en 2020"
+    ],
+    "trindade": [
+     "navire tous les deux mois",
+     "",
+     ""
+    ],
+    "sps": [
+     "",
+     "",
+     "aucun cité ; premiers secours et téléphone satellite"
+    ],
+    "kilda": [
+     "oiseaux, œufs, moutons et un peu de grain",
+     "petit bateau lâché en mer ; bureau de poste depuis 1900",
+     "une infirmière"
+    ]
+   },
+   "quando": {
+    "kilda": "en 1930"
+   },
+   "ic": {
+    "navio": "bateau",
+    "aviao": "avion",
+    "mula": "mule",
+    "trator": "tracteur",
+    "carro": "route",
+    "horta": "sur place",
+    "caca": "chasse et élevage",
+    "hospital": "hôpital",
+    "posto": "dispensaire ou médecin",
+    "enfermeira": "infirmière",
+    "barquinho": "petit bateau",
+    "agencia": "poste",
+    "nada": "aucun"
+   }
+  },
+  "09": {
+   "t": "Où était le bout du monde",
+   "s": "Douze lieux où quelqu’un a cru, ou raconté, que le monde finissait.",
+   "itens": {
+    "t1": [
+     "VIIIe siècle av. J.-C.",
+     "Au bord d’un bouclier",
+     "Dans l’Iliade, le fleuve Océan fait le tour de la Terre entière, au bord du bouclier d’Achille."
+    ],
+    "t2": [
+     "v. 325 av. J.-C.",
+     "À six jours au nord de la Grande-Bretagne",
+     "Pythéas, de Marseille, parle de Thulé, où la mer, la terre et l’air se mêlaient. Personne n’a prouvé où c’était."
+    ],
+    "t3": [
+     "Empire romain",
+     "Sur un cap de Galice",
+     "Finis terrae, la fin de la terre, selon la tradition. Le cap n’est même pas le point le plus à l’ouest de l’Espagne."
+    ],
+    "t4": [
+     "v. 985 à 1408",
+     "Dans les fermes du Groenland",
+     "La dernière nouvelle écrite des colons nordiques est un mariage, en septembre 1408. Ensuite, le silence."
+    ],
+    "t5": [
+     "v. 1300",
+     "Au bord d’une peau de veau",
+     "La carte de Hereford place Jérusalem au centre. Le monde finit où finit la peau."
+    ],
+    "t6": [
+     "1434",
+     "Après le cap Bojador",
+     "Gil Eanes échoue en 1433 et passe l’année suivante. Un document de l’époque compte quinze tentatives."
+    ],
+    "t7": [
+     "v. 1504 à 1510",
+     "Sur un petit globe de cuivre",
+     "La phrase « ici, il y a des dragons » figure là et sur un globe en œuf d’autruche. On ne connaît pas de carte ancienne qui la porte."
+    ],
+    "t8": [
+     "1616",
+     "Au sud de la Terre de Feu",
+     "Schouten et Le Maire doublent le cap Horn. Des peuples en canoë parcouraient déjà ces eaux."
+    ],
+    "t9": [
+     "1884 et 1905",
+     "Dans un phare",
+     "L’Argentine allume San Juan de Salvamento. Le roman de Jules Verne, publié après sa mort, fait sa renommée."
+    ],
+    "t10": [
+     "1909 et 1911",
+     "Aux deux pôles",
+     "Peary et Henson, avec quatre Inuits, disent avoir atteint le Nord ; le débat continue. Amundsen atteint le Sud."
+    ],
+    "t11": [
+     "1992",
+     "En un point sans aucune terre",
+     "L’ingénieur Hrvoje Lukatela calcule le Point Nemo, à 2 688 km de la terre la plus proche."
+    ],
+    "t12": [
+     "2026",
+     "À un jour-lumière d’ici",
+     "Le 18 novembre, Voyager 1 arrive à 25,9 milliards de km de la Terre. Un message met un jour pour aller et un autre pour revenir."
+    ]
+   },
+   "n": "Les dates précédées de « v. » sont approximatives."
+  }
+ }
+}
