@@ -729,3 +729,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - FEITO (27/12, 0h50): galeria do Léo Papini "Mar, gelo e estrada", 30 fotos, 4 línguas, ligada ao perfil, no espelho e no oficial. Fotos só no Worker (galeria-corpo-1.0.0, home-galerias-1.0.3, galerias-indice-cedo-1.1.0). Fora: foto 24 (ele pediu) e 25 (filho, espera autorização).
 - FEITO (27/12): cartões de "Outros exploradores e aventureiros" saíam espremidos (99 px) em TODOS os perfis; conserto no rodapé do modelo Aventureiros.
 - LIÇÃO (27/12, 0h15): depois de uma reinicialização a fila antiga pode continuar viva; duas filas se cancelam. Conferir com ps e usar trava (flock).
+- 27/12, 1h27: **a galeria do Léo tem de seguir o PADRÃO das outras galerias** (mosaico no topo, sem legenda à vista, visor em tela cheia, "Por", "Sobre o fotógrafo"). Vale para toda galeria nova. Conserto: `v1/site/galeria-corpo-1.1.0.js` (fotos no Worker, na mesma marcação do CMS) e fila `galeria-leonardo-papini-padrao.json`.
+- 27/12, 1h54: pediu para salvar os certificados de gratidão numa pasta do computador. Os PDFs estão no chat "WAS Certificados"; falta ele dizer a pasta (ou mandar os PDFs).
