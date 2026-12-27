@@ -1,15 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2035 erros: 0
-lista: 468; faltam: 9
-ok Cerro_Torre__east_face__and_Laguna_Torre-cee120e7 (1920, 2560)
-ok Darwin_Tree_1837-a225bb7e (1390, 2265)
-ok Detail_from_a_map_of_Ortelius_-_Magellan_s_ship_Victoria-610c2d56 (1920, 1171)
+novas: 0 prontas: 2042 erros: 0
+lista: 470; faltam: 3
+ok Archeologists_Uncover_Ice_Age_Footprints__7970cc77-e177-4e4f-e8c01c5a (1920, 1156)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Figure_de_la_Barque_invent_e_en_1709_par_Barth_lemi_Laurent_-90e891ab (1920, 1479)
-ok Jules_Leclercq-_Aux_sources_du_Nil-1913-chutes_Ripon-9aea69d9 (1920, 1412)
-ok Machupicchu_hb10-b26ce674 (1920, 1194)
-ok Piri_reis_world_map_01-39f342c6 (1920, 2560)
-ok Scott_s_party_at_the_South_Pole-bb26bec3 (1920, 1358)
-novas: 8 prontas: 2042 erros: 1
+ok Vinland_Map_HiRes-ec4613d9 (1920, 1329)
+novas: 2 prontas: 2044 erros: 1
