@@ -1,0 +1,1122 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b0864641b89e1888a77e32c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-vesuvius",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "ac1fe71f726a47c79835e937d514f4dc1e7dea28883b95bd14e65da75f09d119",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Nos trens e estações de Nápoles, cuide da mochila e dos documentos. Avisos oficiais. Os EUA pedem cautela reforçada na Itália (nível 2 de 4, 10 de setembro de 2026) por risco de terrorismo. O Reino Unido não desaconselha nenhuma região (página atualizada em 18 de dezembro de 2026). Os dois lembram que há vulcões ativos no sul e que uma erupção pode fechar aeroportos. Emergência: 112. Socorro na montanha: 118. Guarda costeira: 1530. Confira os avisos do seu país antes de ir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Nos trens e estações de Nápoles, cuide da mochila e dos documentos. Avisos oficiais. Os EUA pedem cautela reforçada na Itália (nível 2 de 4, 10 de setembro de 2026) por risco de terrorismo. O Reino Unido não desaconselha nenhuma região (página atualizada em 18 de dezembro de 2026). Os dois lembram que há vulcões ativos no sul e que uma erupção pode fechar aeroportos. Emergência: 112. Socorro na montanha: 118. Guarda costeira: 1530. Confira os avisos do seu país antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gases na cratera</h3><p class=\"dw-card-p\">O vulcão está quieto, mas vivo: dentro da cratera ainda há fumarolas, saídas de vapor e gás, segundo a Defesa Civil da Itália. Não passe das cercas nem desça para vê-las: em vulcões, o gás carbônico não tem cheiro, pode se juntar nas partes baixas e matar, avisa o Serviço Geológico dos Estados Unidos. Quem tem asma ou problema de coração deve falar antes com um médico. Ardor nos olhos, tosse, tontura ou dor de cabeça: afaste-se e desça.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026 em sites de venda de ingressos, porque o parque não publica a tabela em inglês. Confirme antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026 em sites de venda de ingressos, porque o parque não publica a tabela em inglês. Confirme antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ov.ingv.it/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INGV, Osservatorio Vesuviano</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ov.ingv.it/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INGV, Osservatorio Vesuviano</a></p><p class=\"dw-small\"><a href=\"https://iononrischio.protezionecivile.gov.it/en/get-ready/volcanoes/vesuvius/what-know/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Defesa Civil da Itália, o que saber sobre o Vesúvio, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviço Geológico dos Estados Unidos (USGS), perigo dos gases de vulcão, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0864641b89e1888a77e32c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-vesuvius",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "33ae6fc6da0c24feb19c0e4b4528e111af464e90c8310fbc627ca2ccca06789a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>On the trains and in the stations of Naples, keep an eye on your backpack and documents. Official advice. The US advises increased caution in Italy (level 2 of 4, September 10, 2026) because of the risk of terrorism. The UK does not advise against travel to any region (page updated December 18, 2026). Both note that there are active volcanoes in the south and that an eruption can disrupt flights. Emergency: 112. Mountain rescue: 118. Coast guard: 1530. Check your own country’s advice before you go.</p></div></div>",
+     "depois": "<p class='dw-card-p'>On the trains and in the stations of Naples, keep an eye on your backpack and documents. Official advice. The US advises increased caution in Italy (level 2 of 4, September 10, 2026) because of the risk of terrorism. The UK does not advise against travel to any region (page updated December 18, 2026). Both note that there are active volcanoes in the south and that an eruption can disrupt flights. Emergency: 112. Mountain rescue: 118. Coast guard: 1530. Check your own country’s advice before you go.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Gases in the crater</h3><p class='dw-card-p'>The volcano is quiet but alive: inside the crater there are still fumaroles, vents of steam and gas, according to Italy’s Civil Protection. Do not cross the fences or go down to see them: at volcanoes, carbon dioxide has no smell and can gather in low places and kill, the US Geological Survey warns. Anyone with asthma or heart trouble should talk to a doctor first. Stinging eyes, coughing, dizziness or headache: move away and go down.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Practical information checked on November 26, 2026 on ticket sales websites, because the park does not publish its price list in English. Confirm before you go. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Practical information checked on November 26, 2026 on ticket sales websites, because the park does not publish its price list in English. Confirm before you go. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.ov.ingv.it/' class='dw-link' target='_blank' rel='noopener'>INGV, Osservatorio Vesuviano</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.ov.ingv.it/' class='dw-link' target='_blank' rel='noopener'>INGV, Osservatorio Vesuviano</a></p><p class='dw-small'><a href='https://iononrischio.protezionecivile.gov.it/en/get-ready/volcanoes/vesuvius/what-know/' class='dw-link' target='_blank' rel='noopener'>Italian Civil Protection, what to know about Vesuvius, checked 26/12/2026</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>US Geological Survey (USGS), hazards of volcanic gases, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0864641b89e1888a77e32c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-vesuvius",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "a06b1f1a3c0ec8a4fef6f376adcda1479ca3130a8cff6001681cf0673688e176",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>En los trenes y estaciones de Nápoles, cuida la mochila y los documentos. Avisos oficiales. Estados Unidos pide mayor precaución en Italia (nivel 2 de 4, 10 de septiembre de 2026) por riesgo de terrorismo. El Reino Unido no desaconseja ninguna región (página actualizada el 18 de diciembre de 2026). Los dos recuerdan que hay volcanes activos en el sur y que una erupción puede afectar a los vuelos. Emergencias: 112. Rescate en montaña: 118. Guardia costera: 1530. Consulta los avisos de tu país antes de ir.</p></div></div>",
+     "depois": "<p class='dw-card-p'>En los trenes y estaciones de Nápoles, cuida la mochila y los documentos. Avisos oficiales. Estados Unidos pide mayor precaución en Italia (nivel 2 de 4, 10 de septiembre de 2026) por riesgo de terrorismo. El Reino Unido no desaconseja ninguna región (página actualizada el 18 de diciembre de 2026). Los dos recuerdan que hay volcanes activos en el sur y que una erupción puede afectar a los vuelos. Emergencias: 112. Rescate en montaña: 118. Guardia costera: 1530. Consulta los avisos de tu país antes de ir.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Gases en el cráter</h3><p class='dw-card-p'>El volcán está tranquilo, pero vivo: dentro del cráter todavía hay fumarolas, salidas de vapor y gas, según la Protección Civil italiana. No hay que pasar las vallas ni bajar a verlas: en los volcanes, el dióxido de carbono no huele y puede acumularse en las partes bajas y matar, advierte el Servicio Geológico de Estados Unidos. Quien tiene asma o problemas de corazón debe consultar antes con un médico. Ardor en los ojos, tos, mareo o dolor de cabeza: hay que alejarse y bajar.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026 en sitios de venta de entradas, porque el parque no publica sus tarifas en inglés. Confírmala antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026 en sitios de venta de entradas, porque el parque no publica sus tarifas en inglés. Confírmala antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.ov.ingv.it/' class='dw-link' target='_blank' rel='noopener'>INGV, Osservatorio Vesuviano</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.ov.ingv.it/' class='dw-link' target='_blank' rel='noopener'>INGV, Osservatorio Vesuviano</a></p><p class='dw-small'><a href='https://iononrischio.protezionecivile.gov.it/en/get-ready/volcanoes/vesuvius/what-know/' class='dw-link' target='_blank' rel='noopener'>Protección Civil italiana, qué saber sobre el Vesubio, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>Servicio Geológico de Estados Unidos (USGS), peligro de los gases volcánicos, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0864641b89e1888a77e32c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-vesuvius",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "7563156d1c81958a5638b873c06e565c2d65e951f6771ae9de3594e0d839fac0",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Dans les trains et les gares de Naples, surveillez votre sac à dos et vos papiers. Avis officiels. Les États-Unis recommandent une prudence accrue en Italie (niveau 2 sur 4, 10 septembre 2026) en raison du risque de terrorisme. Le Royaume-Uni ne déconseille aucune région (page mise à jour le 18 décembre 2026). Tous deux rappellent que le sud compte des volcans actifs et qu’une éruption peut perturber les vols. Urgences : 112. Secours en montagne : 118. Garde-côtes : 1530. Consultez les conseils de votre pays avant de partir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Dans les trains et les gares de Naples, surveillez votre sac à dos et vos papiers. Avis officiels. Les États-Unis recommandent une prudence accrue en Italie (niveau 2 sur 4, 10 septembre 2026) en raison du risque de terrorisme. Le Royaume-Uni ne déconseille aucune région (page mise à jour le 18 décembre 2026). Tous deux rappellent que le sud compte des volcans actifs et qu’une éruption peut perturber les vols. Urgences : 112. Secours en montagne : 118. Garde-côtes : 1530. Consultez les conseils de votre pays avant de partir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gaz dans le cratère</h3><p class=\"dw-card-p\">Le volcan est calme, mais vivant : dans le cratère, il y a encore des fumerolles, des sorties de vapeur et de gaz, selon la Protection civile italienne. Ne franchissez pas les barrières et ne descendez pas les voir : sur les volcans, le gaz carbonique n’a pas d’odeur et peut s’accumuler dans les creux et tuer, avertit le Service géologique des États-Unis. Les personnes asthmatiques ou cardiaques doivent d’abord consulter un médecin. Yeux qui piquent, toux, vertiges ou mal de tête : éloignez-vous et redescendez.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026 sur des sites de vente de billets, car le parc ne publie pas ses tarifs en anglais. Vérifiez avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026 sur des sites de vente de billets, car le parc ne publie pas ses tarifs en anglais. Vérifiez avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ov.ingv.it/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INGV, Osservatorio Vesuviano</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ov.ingv.it/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INGV, Osservatorio Vesuviano</a></p><p class=\"dw-small\"><a href=\"https://iononrischio.protezionecivile.gov.it/en/get-ready/volcanoes/vesuvius/what-know/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Protection civile italienne, ce qu’il faut savoir sur le Vésuve, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Service géologique des États-Unis (USGS), dangers des gaz volcaniques, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08751178c05527ab9aa556",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hekla",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2c-1-1359+fila",
+   "antes_sha256": {
+    "corpo": "71a06a6385cc66b11db287eb0fecfceff340c9b266b2410f0714e82d54c2aab3",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Comece a subida pela manhã para descer com luz e tempo bom. Avisos oficiais. Os EUA deixam a Islândia no nível 1 de 4, precauções normais (5 de maio de 2026), e citam tempo que muda rápido, natureza perigosa, vulcões ativos e terremotos. O Reino Unido não desaconselha nenhuma região e lembra as erupções recentes na península de Reykjanes (página atualizada em 18 de dezembro de 2026). Emergência e resgate: 112. Deixe o roteiro em safetravel.is e confira vedur.is, umferdin.is e os avisos do seu país antes de ir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Comece a subida pela manhã para descer com luz e tempo bom. Avisos oficiais. Os EUA deixam a Islândia no nível 1 de 4, precauções normais (5 de maio de 2026), e citam tempo que muda rápido, natureza perigosa, vulcões ativos e terremotos. O Reino Unido não desaconselha nenhuma região e lembra as erupções recentes na península de Reykjanes (página atualizada em 18 de dezembro de 2026). Emergência e resgate: 112. Deixe o roteiro em safetravel.is e confira vedur.is, umferdin.is e os avisos do seu país antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Queda e pedra solta</h3><p class=\"dw-card-p\">As encostas são de cinza e pedra solta, com neve dura em alguns trechos: é fácil escorregar, sobretudo na descida. Use bota firme e bastões, não ande embaixo de outra pessoa e não corte caminho. Com neve dura ou gelo, só com crampons, piqueta e prática. O Canadá avisa que, na Islândia, nem toda trilha e nem todo perigo têm placa, e pede para nunca ir sozinho.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026. Antes de subir, confira os alertas do instituto meteorológico islandês. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026. Antes de subir, confira os alertas do instituto meteorológico islandês. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.vedur.is/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Veðurstofa Íslands, alertas</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.vedur.is/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Veðurstofa Íslands, alertas</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/iceland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Islândia (atualizado em 11/8/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08751178c05527ab9aa556",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hekla",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2c-1-1359+fila",
+   "antes_sha256": {
+    "corpo": "66e34ae219132ffef9ab219b8e5c985a90e0d6e6fe4b99302e76667b422d7622",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>Start the climb in the morning so you descend in daylight and good weather. Official advice. The US keeps Iceland at level 1 of 4, normal precautions (May 5, 2026), and cites fast-changing weather, dangerous natural features, active volcanoes and earthquakes. The UK does not advise against travel to any region and notes the recent eruptions on the Reykjanes peninsula (page updated December 18, 2026). Emergency and rescue: 112. Leave your travel plan at safetravel.is and check vedur.is, umferdin.is and your own country’s advice before you go.</p></div></div>",
+     "depois": "<p class='dw-card-p'>Start the climb in the morning so you descend in daylight and good weather. Official advice. The US keeps Iceland at level 1 of 4, normal precautions (May 5, 2026), and cites fast-changing weather, dangerous natural features, active volcanoes and earthquakes. The UK does not advise against travel to any region and notes the recent eruptions on the Reykjanes peninsula (page updated December 18, 2026). Emergency and rescue: 112. Leave your travel plan at safetravel.is and check vedur.is, umferdin.is and your own country’s advice before you go.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Falls and loose rock</h3><p class='dw-card-p'>The slopes are ash and loose rock, with hard snow in places: it is easy to slip, above all on the way down. Wear sturdy boots and use poles, do not walk below another person and do not take shortcuts. On hard snow or ice, only with crampons, an ice axe and practice. Canada warns that in Iceland not every trail and not every hazard has a sign, and says never to go alone.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Practical information checked on November 26, 2026. Before climbing, check the alerts from the Icelandic Meteorological Office. If you find anything out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Practical information checked on November 26, 2026. Before climbing, check the alerts from the Icelandic Meteorological Office. If you find anything out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://en.vedur.is/' class='dw-link' target='_blank' rel='noopener'>Veðurstofa Íslands, alerts</a></p>",
+     "depois": "<p class='dw-small'><a href='https://en.vedur.is/' class='dw-link' target='_blank' rel='noopener'>Veðurstofa Íslands, alerts</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/iceland' class='dw-link' target='_blank' rel='noopener'>Government of Canada, travel advice: Iceland (updated 11/8/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08751178c05527ab9aa556",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hekla",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2c-1-1359+fila",
+   "antes_sha256": {
+    "corpo": "280a7fbd328ab72e52881457b6213504cc96c0695e8b99a5eca8b2206758b020",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>Empieza la subida por la mañana para bajar con luz y buen tiempo. Avisos oficiales. Estados Unidos mantiene Islandia en el nivel 1 de 4, precauciones normales (5 de mayo de 2026), y cita el tiempo cambiante, la naturaleza peligrosa, los volcanes activos y los terremotos. El Reino Unido no desaconseja ninguna región y recuerda las erupciones recientes en la península de Reykjanes (página actualizada el 18 de diciembre de 2026). Emergencias y rescate: 112. Deja tu itinerario en safetravel.is y consulta vedur.is, umferdin.is y los avisos de tu país antes de ir.</p></div></div>",
+     "depois": "<p class='dw-card-p'>Empieza la subida por la mañana para bajar con luz y buen tiempo. Avisos oficiales. Estados Unidos mantiene Islandia en el nivel 1 de 4, precauciones normales (5 de mayo de 2026), y cita el tiempo cambiante, la naturaleza peligrosa, los volcanes activos y los terremotos. El Reino Unido no desaconseja ninguna región y recuerda las erupciones recientes en la península de Reykjanes (página actualizada el 18 de diciembre de 2026). Emergencias y rescate: 112. Deja tu itinerario en safetravel.is y consulta vedur.is, umferdin.is y los avisos de tu país antes de ir.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Caídas y piedra suelta</h3><p class='dw-card-p'>Las laderas son de ceniza y piedra suelta, con nieve dura en algunos tramos: es fácil resbalar, sobre todo en la bajada. Conviene usar botas firmes y bastones, no caminar debajo de otra persona y no tomar atajos. Con nieve dura o hielo, solo con crampones, piolet y práctica. Canadá advierte de que en Islandia no todos los senderos ni todos los peligros tienen señal, y pide no ir nunca en solitario.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026. Antes de subir, consulta las alertas del instituto meteorológico islandés. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026. Antes de subir, consulta las alertas del instituto meteorológico islandés. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://en.vedur.is/' class='dw-link' target='_blank' rel='noopener'>Veðurstofa Íslands, alertas</a></p>",
+     "depois": "<p class='dw-small'><a href='https://en.vedur.is/' class='dw-link' target='_blank' rel='noopener'>Veðurstofa Íslands, alertas</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/iceland' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá, consejos de viaje: Islandia (actualizado el 11/8/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08751178c05527ab9aa556",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hekla",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2c-1-1359+fila",
+   "antes_sha256": {
+    "corpo": "951486a9796528c79bdda045b0e0e65bc72e12b626533e6dd9d08f4614061207",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Commencez l’ascension le matin pour redescendre de jour et par beau temps. Avis officiels. Les États-Unis placent l’Islande au niveau 1 sur 4, précautions normales (5 mai 2026), et citent la météo changeante, les dangers naturels, les volcans actifs et les séismes. Le Royaume-Uni ne déconseille aucune région et rappelle les éruptions récentes dans la péninsule de Reykjanes (page mise à jour le 18 décembre 2026). Urgences et secours : 112. Laissez votre itinéraire sur safetravel.is et consultez vedur.is, umferdin.is et les conseils de votre pays avant de partir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Commencez l’ascension le matin pour redescendre de jour et par beau temps. Avis officiels. Les États-Unis placent l’Islande au niveau 1 sur 4, précautions normales (5 mai 2026), et citent la météo changeante, les dangers naturels, les volcans actifs et les séismes. Le Royaume-Uni ne déconseille aucune région et rappelle les éruptions récentes dans la péninsule de Reykjanes (page mise à jour le 18 décembre 2026). Urgences et secours : 112. Laissez votre itinéraire sur safetravel.is et consultez vedur.is, umferdin.is et les conseils de votre pays avant de partir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Chutes et pierres instables</h3><p class=\"dw-card-p\">Les pentes sont faites de cendre et de pierres instables, avec de la neige dure par endroits : on glisse facilement, surtout à la descente. Portez de bonnes chaussures et des bâtons, ne marchez pas sous une autre personne et ne prenez pas de raccourci. Sur neige dure ou glace, uniquement avec crampons, piolet et pratique. Le Canada avertit qu’en Islande tous les sentiers et tous les dangers ne sont pas signalés, et demande de ne jamais partir seul.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026. Avant de monter, consultez les alertes de l’institut météorologique islandais. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026. Avant de monter, consultez les alertes de l’institut météorologique islandais. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.vedur.is/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Veðurstofa Íslands, alertes</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.vedur.is/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Veðurstofa Íslands, alertes</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/iceland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Islande (mis à jour le 11/8/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b096b86f327423792537996",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "gunung-mulu-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "f166a5bf228fe13bbf550bc389f3b57af6bc6c900c7d18017f5f544afcacb325",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Os EUA põem a Malásia no nível 1 de 4, precauções normais (22 de fevereiro de 2026). O alerta de sequestro dos EUA e do Reino Unido (18 de novembro de 2026) vale para as ilhas e o mar do leste de Sabah, não para Mulu nem para o resto de Sarawak. Emergência: 999. Os bombeiros mais próximos ficam a cerca de 120 km, então o primeiro socorro é o do parque: tenha seguro com evacuação. Confira os avisos do seu país antes de ir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Os EUA põem a Malásia no nível 1 de 4, precauções normais (22 de fevereiro de 2026). O alerta de sequestro dos EUA e do Reino Unido (18 de novembro de 2026) vale para as ilhas e o mar do leste de Sabah, não para Mulu nem para o resto de Sarawak. Emergência: 999. Os bombeiros mais próximos ficam a cerca de 120 km, então o primeiro socorro é o do parque: tenha seguro com evacuação. Confira os avisos do seu país antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Queda nos Pináculos</h3><p class=\"dw-card-p\">O fim da subida é quase vertical, com cordas e escadas, sobre pedra que corta, e o parque avisa que a descida é mais difícil e pode levar 5 horas ou mais. Em março de 2018, um turista britânico morreu depois de cair nessa trilha. Suba só com o guia do parque, use as duas mãos nas escadas e volte se ele mandar, se chover ou se você se sentir fraco ou tonto. O horário de retorno existe para ninguém descer no escuro.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026. Taxas oficiais da Sarawak Forestry e do parque; horários de voo mudam com frequência. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026. Taxas oficiais da Sarawak Forestry e do parque; horários de voo mudam com frequência. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, taxas dos parques (atualizadas em 01/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, taxas dos parques (atualizadas em 01/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://mulupark.com/?p=683\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional de Mulu, trilha dos Pináculos, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.pressreader.com/malaysia/the-borneo-post-sabah/20180328/281874413955430\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Borneo Post, morte na trilha dos Pináculos (28/3/2018)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b096b86f327423792537996",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gunung-mulu-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "680b597253565b120dadfae5ab50a048b13a30979dc00513b063c4bad93f7ed7",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">The US puts Malaysia at level 1 of 4, normal precautions (February 22, 2026). The US and UK kidnapping warning (UK: November 18, 2026) covers the islands and waters off eastern Sabah, not Mulu or the rest of Sarawak. Emergency: 999. The nearest fire station is about 120 km away, so first help comes from the park itself: have insurance that covers evacuation. Check your own country’s advice before you go.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">The US puts Malaysia at level 1 of 4, normal precautions (February 22, 2026). The US and UK kidnapping warning (UK: November 18, 2026) covers the islands and waters off eastern Sabah, not Mulu or the rest of Sarawak. Emergency: 999. The nearest fire station is about 120 km away, so first help comes from the park itself: have insurance that covers evacuation. Check your own country’s advice before you go.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Falls on the Pinnacles</h3><p class=\"dw-card-p\">The end of the climb is almost vertical, with ropes and ladders, over rock that cuts, and the park warns that the descent is harder and can take 5 hours or more. In March 2018, a British tourist died after a fall on this trail. Climb only with the park guide, use both hands on the ladders and turn back if the guide says so, if it rains or if you feel weak or dizzy. The turn-back time exists so that nobody comes down in the dark.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked on November 27, 2026. Official fees from Sarawak Forestry and the park; flight times change often. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class=\"dw-p\">Information checked on November 27, 2026. Official fees from Sarawak Forestry and the park; flight times change often. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, park fees (updated 04/01/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, park fees (updated 04/01/2026)</a></p><p class=\"dw-small\"><a href=\"https://mulupark.com/?p=683\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mulu National Park, the Pinnacles trail, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.pressreader.com/malaysia/the-borneo-post-sabah/20180328/281874413955430\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Borneo Post, death on the Pinnacles trail (28/3/2018)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b096b86f327423792537996",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gunung-mulu-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "c5da57f13428ff0993f36eae5cea901f99716e67e589c7fc2f611c0c7465e092",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Estados Unidos pone a Malasia en el nivel 1 de 4, precauciones normales (22 de febrero de 2026). La alerta de secuestros de Estados Unidos y del Reino Unido (18 de noviembre de 2026) vale para las islas y el mar del este de Sabah, no para Mulu ni para el resto de Sarawak. Emergencias: 999. Los bomberos más cercanos están a unos 120 km, así que la primera ayuda es la del parque: ten un seguro con evacuación. Consulta los avisos de tu país antes de ir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Estados Unidos pone a Malasia en el nivel 1 de 4, precauciones normales (22 de febrero de 2026). La alerta de secuestros de Estados Unidos y del Reino Unido (18 de noviembre de 2026) vale para las islas y el mar del este de Sabah, no para Mulu ni para el resto de Sarawak. Emergencias: 999. Los bomberos más cercanos están a unos 120 km, así que la primera ayuda es la del parque: ten un seguro con evacuación. Consulta los avisos de tu país antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Caídas en los Pináculos</h3><p class=\"dw-card-p\">El final de la subida es casi vertical, con cuerdas y escaleras, sobre roca que corta, y el parque advierte de que la bajada es más difícil y puede llevar 5 horas o más. En marzo de 2018, un turista británico murió tras caer en este sendero. Solo se sube con el guía del parque, con las dos manos en las escaleras, y hay que volver si él lo dice, si llueve o si hay debilidad o mareo. La hora límite existe para que nadie baje a oscuras.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026. Tarifas oficiales de Sarawak Forestry y del parque; los horarios de vuelo cambian con frecuencia. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026. Tarifas oficiales de Sarawak Forestry y del parque; los horarios de vuelo cambian con frecuencia. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, tarifas de los parques (actualizadas el 01/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, tarifas de los parques (actualizadas el 01/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://mulupark.com/?p=683\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional de Mulu, sendero de los Pináculos, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.pressreader.com/malaysia/the-borneo-post-sabah/20180328/281874413955430\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Borneo Post, muerte en el sendero de los Pináculos (28/3/2018)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b096b86f327423792537996",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gunung-mulu-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "b2b76506dca02cc9183d627769e308a4651c283918a3340a3a9a86762b41e7e2",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Les États-Unis placent la Malaisie au niveau 1 sur 4, précautions normales (22 février 2026). L’alerte aux enlèvements des États-Unis et du Royaume-Uni (18 novembre 2026) concerne les îles et la mer de l’est du Sabah, pas Mulu ni le reste du Sarawak. Urgences : 999. Les pompiers les plus proches sont à environ 120 km ; les premiers secours sont donc ceux du parc : prenez une assurance avec évacuation. Consultez les conseils de votre pays avant de partir.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Les États-Unis placent la Malaisie au niveau 1 sur 4, précautions normales (22 février 2026). L’alerte aux enlèvements des États-Unis et du Royaume-Uni (18 novembre 2026) concerne les îles et la mer de l’est du Sabah, pas Mulu ni le reste du Sarawak. Urgences : 999. Les pompiers les plus proches sont à environ 120 km ; les premiers secours sont donc ceux du parc : prenez une assurance avec évacuation. Consultez les conseils de votre pays avant de partir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Chutes aux Pinacles</h3><p class=\"dw-card-p\">La fin de la montée est presque verticale, avec cordes et échelles, sur une roche coupante, et le parc avertit que la descente est plus difficile et peut prendre 5 heures ou plus. En mars 2018, un touriste britannique est mort après une chute sur ce sentier. Montez uniquement avec le guide du parc, les deux mains sur les échelles, et faites demi-tour s’il le demande, s’il pleut ou si vous vous sentez faible ou étourdi. L’heure limite existe pour que personne ne descende dans le noir.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026. Tarifs officiels de la Sarawak Forestry et du parc ; les horaires des vols changent souvent. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026. Tarifs officiels de la Sarawak Forestry et du parc ; les horaires des vols changent souvent. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, tarifs des parcs (mis à jour le 01/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://sarawakforestry.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sarawak Forestry Corporation, tarifs des parcs (mis à jour le 01/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://mulupark.com/?p=683\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parc national de Mulu, sentier des Pinacles, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.pressreader.com/malaysia/the-borneo-post-sabah/20180328/281874413955430\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Borneo Post, mort sur le sentier des Pinacles (28/3/2018)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d62",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "juan-fernandez-islands",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "103c5f2eac932842ebf900514910ef595fcccdf853c9ab440708a23e3623d2b2"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">A ilha tem só um posto de saúde, e uma retirada depende do tempo. Leve seus remédios para uns dias a mais e um seguro que cubra resgate aéreo. Telefones: polícia 133, ambulância 131, bombeiros 132, resgate no mar 137. O parque tem um celular de emergência: +56 9 7430 4793.</li>",
+     "depois": "<li class=\"ds-li\">A ilha tem só um posto de saúde, e uma retirada depende do tempo. Leve seus remédios para uns dias a mais e um seguro que cubra resgate aéreo. Telefones: polícia 133, ambulância 131, bombeiros 132, resgate no mar 137. O parque tem um celular de emergência: +56 9 7430 4793.</li><li class=\"ds-li\">Na lancha entre a pista e a vila, o mar pode estar grosso. O Canadá avisa que na costa do Chile ondas grandes podem chegar sem aviso, mesmo com céu limpo, e pede para não entrar no mar quando há alerta de ondas. Vista o colete, sente-se onde o piloto mandar e guarde o celular e a mala em saco estanque. Com aviso de “marejadas” da Marinha, não embarque nem fique nas pedras. Quem enjoa deve levar remédio.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: a ampliação do parque marinho suspensa (23/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: a ampliação do parque marinho suspensa (23/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/chile\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Chile (atualizado em 14/12/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d62",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "juan-fernandez-islands",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "ea458f37057204e0d43af61e4200821b38fb56ea4747b9c57a75bb5b3241e951"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The island has just a health post, and an evacuation depends on the weather. Bring your medicines for a few extra days and insurance that covers air rescue. Phone numbers: police 133, ambulance 131, fire 132, sea rescue 137. The park has an emergency mobile: +56 9 7430 4793.</li>",
+     "depois": "<li class=\"ds-li\">The island has just a health post, and an evacuation depends on the weather. Bring your medicines for a few extra days and insurance that covers air rescue. Phone numbers: police 133, ambulance 131, fire 132, sea rescue 137. The park has an emergency mobile: +56 9 7430 4793.</li><li class=\"ds-li\">On the boat between the airstrip and the village, the sea can be rough. Canada warns that on the Chilean coast big waves can arrive without warning, even under a clear sky, and says not to go into the sea when a swell warning is in force. Put on the life jacket, sit where the skipper tells you and keep your phone and bag in a dry bag. If the Navy has issued a “marejadas” (swell) warning, do not board and stay off the rocks. If you get seasick, bring medicine.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: marine park expansion on hold (23/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: marine park expansion on hold (23/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/chile\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Chile (updated 14/12/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d62",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "juan-fernandez-islands",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "b6f414755056678902f3f81bcece030a7d84704af55ea24a752d8708a1d74baa"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">La isla tiene solo un consultorio, y una evacuación depende del tiempo. Lleva tus medicinas para unos días más y un seguro que cubra el rescate aéreo. Teléfonos: policía 133, ambulancia 131, bomberos 132, rescate en el mar 137. El parque tiene un móvil de emergencia: +56 9 7430 4793.</li>",
+     "depois": "<li class=\"ds-li\">La isla tiene solo un consultorio, y una evacuación depende del tiempo. Lleva tus medicinas para unos días más y un seguro que cubra el rescate aéreo. Teléfonos: policía 133, ambulancia 131, bomberos 132, rescate en el mar 137. El parque tiene un móvil de emergencia: +56 9 7430 4793.</li><li class=\"ds-li\">En la lancha entre la pista y el pueblo, el mar puede estar picado. Canadá advierte de que en la costa de Chile pueden llegar olas grandes sin aviso, incluso con cielo despejado, y pide no entrar en el mar cuando hay aviso de oleaje. Hay que ponerse el chaleco, sentarse donde diga el patrón y guardar el móvil y la maleta en bolsa estanca. Con aviso de “marejadas” de la Armada, no hay que embarcar ni quedarse en las rocas. Quien se marea debe llevar medicación.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: la ampliación del parque marino, suspendida (23/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay: la ampliación del parque marino, suspendida (23/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/chile\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Chile (actualizado el 14/12/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d62",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "juan-fernandez-islands",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "19e5d6374eae9d58b215db6d77ec61d1185606e59f6ea5b4d4d72cae0e677bdf"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">L’île n’a qu’un poste de santé, et une évacuation dépend du temps. Prenez vos médicaments pour quelques jours de plus et une assurance qui couvre le secours aérien. Téléphones : police 133, ambulance 131, pompiers 132, sauvetage en mer 137. Le parc a un portable d’urgence : +56 9 7430 4793.</li>",
+     "depois": "<li class=\"ds-li\">L’île n’a qu’un poste de santé, et une évacuation dépend du temps. Prenez vos médicaments pour quelques jours de plus et une assurance qui couvre le secours aérien. Téléphones : police 133, ambulance 131, pompiers 132, sauvetage en mer 137. Le parc a un portable d’urgence : +56 9 7430 4793.</li><li class=\"ds-li\">Dans la vedette entre la piste et le village, la mer peut être forte. Le Canada avertit que, sur la côte chilienne, de grosses vagues peuvent arriver sans prévenir, même par ciel dégagé, et demande de ne pas entrer dans la mer quand une alerte à la houle est en vigueur. Mettez le gilet, asseyez-vous où le pilote le dit et gardez téléphone et bagage dans un sac étanche. En cas d’avis de « marejadas » (houle) de la Marine, n’embarquez pas et ne restez pas sur les rochers. Si vous avez le mal de mer, prévoyez un médicament.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay : l’extension du parc marin suspendue (23/04/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://news.mongabay.com/short-article/2026/04/chiles-plan-to-protect-another-10-of-its-ocean-is-stalled-by-the-new-government/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mongabay : l’extension du parc marin suspendue (23/04/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/chile\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Chili (mis à jour le 14/12/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0877c568926ca66a9e6a73",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-rinjani",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "df8eb6209f931d23a05944d40ba80426ac326bd0678d7e7c51322f50640e4b0f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Fique no centro da trilha e perto do guia.",
+     "depois": "Fique no centro da trilha e perto do guia. Uma queda ali mata, como em junho de 2025. Com vento forte, chuva, neblina ou cansaço, não siga para o cume. No lago, fique a pelo menos 1,5 km do cone Barujari, como manda o serviço de vulcões da Indonésia: ele é ativo, e crateras ativas soltam gases que podem matar."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 26 de novembro de 2026. As regras e as reservas do Rinjani mudaram muito em 2025 e 2026; confirme antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 26 de novembro de 2026. As regras e as reservas do Rinjani mudaram muito em 2025 e 2026; confirme antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jakarta Globe, app de rastreamento (14/08/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jakarta Globe, app de rastreamento (14/08/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.antaranews.com/berita/5751116/pgmbg-gunung-rinjani-berstatus-waspada-sejak-2015\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antara, com o serviço de vulcões (PVMBG): 1,5 km do Barujari, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviço Geológico dos Estados Unidos (USGS), perigo dos gases de vulcão, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0877c568926ca66a9e6a73",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-rinjani",
+   "lingua": "en",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "9dc4c69368b75f59f7fbb05ae167bbbb4201a390e2ab84c8ff7be9ec9babe40e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Stay in the middle of the trail and close to your guide.",
+     "depois": "Stay in the middle of the trail and close to your guide. A fall there kills, as in June 2025. In strong wind, rain or fog, or if you are tired, do not go on to the summit. At the lake, stay at least 1.5 km from the Barujari cone, as Indonesia’s volcano service orders: it is active, and active craters release gases that can kill."
+    },
+    {
+     "antes": "<p class='dw-p'>Information checked on November 26, 2026. Rinjani's rules and bookings changed a lot in 2025 and 2026; confirm before you go. If you find anything out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Information checked on November 26, 2026. Rinjani's rules and bookings changed a lot in 2025 and 2026; confirm before you go. If you find anything out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app' class='dw-link' target='_blank' rel='noopener'>Jakarta Globe, tracking app (08/14/2025)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app' class='dw-link' target='_blank' rel='noopener'>Jakarta Globe, tracking app (08/14/2025)</a></p><p class='dw-small'><a href='https://www.antaranews.com/berita/5751116/pgmbg-gunung-rinjani-berstatus-waspada-sejak-2015' class='dw-link' target='_blank' rel='noopener'>Antara, citing the volcano service (PVMBG): 1.5 km from Barujari, checked 26/12/2026</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>US Geological Survey (USGS), hazards of volcanic gases, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0877c568926ca66a9e6a73",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-rinjani",
+   "lingua": "es",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "943f33b5a1e9fda13e9b46c280541d29ca6dad4009b60d3d06604d091f6ad200",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Mantente en el centro del sendero y cerca del guía.",
+     "depois": "Mantente en el centro del sendero y cerca del guía. Una caída allí mata, como en junio de 2025. Con viento fuerte, lluvia, niebla o cansancio, no sigas hacia la cima. En el lago, quédate a al menos 1,5 km del cono Barujari, como ordena el servicio de volcanes de Indonesia: está activo, y los cráteres activos sueltan gases que pueden matar."
+    },
+    {
+     "antes": "<p class='dw-p'>Información verificada el 26 de noviembre de 2026. Las normas y las reservas del Rinjani cambiaron mucho en 2025 y 2026; confírmalas antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información verificada el 26 de noviembre de 2026. Las normas y las reservas del Rinjani cambiaron mucho en 2025 y 2026; confírmalas antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app' class='dw-link' target='_blank' rel='noopener'>Jakarta Globe, app de rastreo (14/08/2025)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app' class='dw-link' target='_blank' rel='noopener'>Jakarta Globe, app de rastreo (14/08/2025)</a></p><p class='dw-small'><a href='https://www.antaranews.com/berita/5751116/pgmbg-gunung-rinjani-berstatus-waspada-sejak-2015' class='dw-link' target='_blank' rel='noopener'>Antara, con el servicio de volcanes (PVMBG): 1,5 km del Barujari, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>Servicio Geológico de Estados Unidos (USGS), peligro de los gases volcánicos, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0877c568926ca66a9e6a73",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-rinjani",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-ajustes-3-1346+fila",
+   "antes_sha256": {
+    "corpo": "b42583fce97444f2a21eb9da1577130a40a2417d4eb940a7dbbd294892587110",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Restez au centre du sentier et près du guide.",
+     "depois": "Restez au centre du sentier et près du guide. Une chute y est mortelle, comme en juin 2025. En cas de vent fort, de pluie, de brouillard ou de fatigue, ne continuez pas vers le sommet. Au lac, restez à au moins 1,5 km du cône Barujari, comme l’ordonne le service des volcans d’Indonésie : il est actif, et les cratères actifs dégagent des gaz qui peuvent tuer."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 26 novembre 2026. Les règles et les réservations du Rinjani ont beaucoup changé en 2025 et 2026 ; vérifiez avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 26 novembre 2026. Les règles et les réservations du Rinjani ont beaucoup changé en 2025 et 2026 ; vérifiez avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jakarta Globe, application de suivi (14/08/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://jakartaglobe.id/lifestyle/rinjani-climbers-to-use-mandatory-tracking-app\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jakarta Globe, application de suivi (14/08/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.antaranews.com/berita/5751116/pgmbg-gunung-rinjani-berstatus-waspada-sejak-2015\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antara, d’après le service des volcans (PVMBG) : 1,5 km du Barujari, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Service géologique des États-Unis (USGS), dangers des gaz volcaniques, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be0deba7776f0c6c7ba5a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "taroko-gorge",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "90edd104b3ec6ed51732a347dce47a979b6726c04681cbd8941a13fbe3d241c9",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Desista do passeio se choveu forte ou se há tufão por perto.",
+     "depois": "Desista do passeio se choveu forte ou se há tufão por perto. Há também deslizamento de terra: a encosta inteira pode descer e fechar a estrada. Não pare o carro embaixo de paredão nem em trecho com marca de queda, e saia na hora se ouvir estalos ou vir pedrinhas caindo."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trens, entrada, rochas e cuidados</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trens, entrada, rochas e cuidados</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov.tw/en/titlelist/news/3079\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional de Taroko, aviso de queda de pedras depois de chuva forte e tremor (sem data), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be0deba7776f0c6c7ba5a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "taroko-gorge",
+   "lingua": "en",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "b918b7a1852e9a357a67b11c8cf28a9484ea2ccc7506f23b3537e99e23b8c58b",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Call off the trip if it has rained hard or a typhoon is near.",
+     "depois": "Call off the trip if it has rained hard or a typhoon is near. There are landslides too: a whole slope can come down and close the road. Do not stop the car under a cliff or where there are marks of past slides, and leave at once if you hear cracking or see small stones falling."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trains, entry, rocks and precautions</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trains, entry, rocks and precautions</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov.tw/en/titlelist/news/3079\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Taroko National Park, warning of falling rocks after heavy rain and earthquakes (undated), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be0deba7776f0c6c7ba5a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "taroko-gorge",
+   "lingua": "es",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "b3d395175fbdbc4b38f7d13af5e3abaa5448f03fe805cd8052e474355fa0aee1",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Renuncia al paseo si ha llovido fuerte o hay un tifón cerca.",
+     "depois": "Renuncia al paseo si ha llovido fuerte o hay un tifón cerca. También hay deslizamientos de tierra: la ladera entera puede bajar y cerrar la carretera. No pares el coche bajo un paredón ni en un tramo con marcas de derrumbe, y sal de inmediato si oyes crujidos o ves caer piedrecitas."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trenes, entrada, rocas y precauciones</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage: trenes, entrada, rocas y precauciones</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov.tw/en/titlelist/news/3079\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional de Taroko, aviso de caída de rocas tras lluvias fuertes y temblores (sin fecha), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be0deba7776f0c6c7ba5a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "taroko-gorge",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "976a1dbd82ae049b6883342f3f505624773d2b3c7dd9460420b53ec234bc338f",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Renoncez à la sortie s’il a beaucoup plu ou si un typhon approche.",
+     "depois": "Renoncez à la sortie s’il a beaucoup plu ou si un typhon approche. Il y a aussi des glissements de terrain : une pente entière peut descendre et couper la route. N’arrêtez pas la voiture sous une paroi ni là où il y a des traces d’éboulement, et partez aussitôt si vous entendez des craquements ou voyez tomber de petites pierres."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage : trains, entrée, roches et précautions</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikivoyage.org/wiki/Taroko_Gorge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikivoyage : trains, entrée, roches et précautions</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov.tw/en/titlelist/news/3079\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parc national de Taroko, avis de chutes de pierres après de fortes pluies et des séismes (sans date), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b229d434fe688a87512992b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "la-soufriere-guadeloupe",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "4f0e3e6c8018bf8e3c380d880bd01c1f52fca29cab1aa3735faf6dd188cec985",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Use bota e leve água, casaco e capa de chuva.",
+     "depois": "Use bota e leve água, casaco e capa de chuva. O topo passa quase o tempo todo dentro da nuvem, com vento, chuva e frio, mesmo quando faz calor na praia. O parque fala em rajadas de até 50 km/h. Roupa molhada pode levar à hipotermia, e na neblina é fácil perder o caminho. Se não der para ver a próxima marca, pare e volte."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, subida à Soufrière</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, subida à Soufrière</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b229d434fe688a87512992b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "la-soufriere-guadeloupe",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "590c0641c12ab59d089fe5725de7f26f3e26670d378911ae14ad3d41b2d62016",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Wear boots and bring water, a jacket and rain gear.",
+     "depois": "Wear boots and bring water, a jacket and rain gear. The top is inside the cloud almost all the time, with wind, rain and cold, even when it is hot on the beach. The park mentions gusts of up to 50 km/h. Wet clothes can lead to hypothermia, and in fog it is easy to lose the way. If you cannot see the next marker, stop and go back."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, climbing La Soufrière</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, climbing La Soufrière</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b229d434fe688a87512992b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "la-soufriere-guadeloupe",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "66ad4fd35aa08d2dff72fbb650f651ce5a224d259d54c444a979a52551287d98",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Usa botas y lleva agua, chaqueta y ropa de lluvia.",
+     "depois": "Usa botas y lleva agua, chaqueta y ropa de lluvia. La cima está casi siempre dentro de la nube, con viento, lluvia y frío, aunque haga calor en la playa. El parque habla de rachas de hasta 50 km/h. La ropa mojada puede llevar a la hipotermia, y con niebla es fácil perder el camino. Si no se ve la siguiente marca, para y vuelve."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, subida a la Soufrière</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, subida a la Soufrière</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b229d434fe688a87512992b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "la-soufriere-guadeloupe",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "b7c356e1595952cf0c4204da16f47ab8c0b0451956f2ea1bb3e343545b543bd4",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Portez des chaussures de randonnée et prenez de l’eau, une veste et un vêtement de pluie.",
+     "depois": "Portez des chaussures de randonnée et prenez de l’eau, une veste et un vêtement de pluie. Le sommet est presque toujours dans les nuages, avec vent, pluie et froid, même quand il fait chaud à la plage. Le parc signale des rafales jusqu’à 50 km/h. Des vêtements mouillés peuvent mener à l’hypothermie, et dans le brouillard on perd facilement le chemin. Si vous ne voyez pas la marque suivante, arrêtez-vous et faites demi-tour."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, ascension de la Soufrière</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://france.fr/en/article/guadeloupe-4-great-reasons-to-climb-la-soufriere\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">France.fr, ascension de la Soufrière</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608add",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "merzouga-erg-chebbi",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "b036b3a3e5e49f5d55eca14863960088916666265aefc59506355f639bc8f790",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "em setembro de 2024 as chuvas mataram pelo menos 28 pessoas no sul do Marrocos.",
+     "depois": "em setembro de 2024 as chuvas mataram pelo menos 28 pessoas no sul do Marrocos. A estrada até aqui é longa e cruza montanhas: o cansaço causa acidentes. Durma no caminho e não dirija à noite: o Reino Unido avisa que a pouca luz torna a estrada perigosa e pede atenção a pedestres e animais. Com tempo ruim, as estradas de montanha ficam ainda mais perigosas, diz o mesmo aviso."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Sijilmasa</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Sijilmasa</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Marrocos: estradas (15/12/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608add",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "merzouga-erg-chebbi",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "565ce87b5683f9fa3201033361da2595dce264c659765ac6d234cbbd8559e818",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "in September 2024 the rains killed at least 28 people in southern Morocco.",
+     "depois": "in September 2024 the rains killed at least 28 people in southern Morocco. The road here is long and crosses mountains: tiredness causes accidents. Sleep on the way and do not drive at night: the United Kingdom warns that poor light makes the road dangerous and says to watch for pedestrians and animals. In bad weather, mountain roads are even more dangerous, the same advice says."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Sijilmasa</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Sijilmasa</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Morocco: roads (15/12/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608add",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "merzouga-erg-chebbi",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "a2d42e76cf0ff6f02f15d552d14cbff7751269115a4e8b0e5c4e83e2aafad715",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "en septiembre de 2024 las lluvias mataron al menos a 28 personas en el sur de Marruecos.",
+     "depois": "en septiembre de 2024 las lluvias mataron al menos a 28 personas en el sur de Marruecos. La carretera hasta aquí es larga y cruza montañas: el cansancio causa accidentes. Duerme en el camino y no conduzcas de noche: el Reino Unido advierte de que la poca luz hace peligrosa la carretera y pide atención a peatones y animales. Con mal tiempo, las carreteras de montaña son aún más peligrosas, dice el mismo aviso."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Sijilmasa</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Sijilmasa</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Marruecos: carreteras (15/12/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608add",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "merzouga-erg-chebbi",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "b755dddc53c78de0bee4c7c0f09afb1b2a622e280217121b7a4d0f274b551fef",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "en septembre 2024, les pluies ont tué au moins 28 personnes dans le sud du Maroc.",
+     "depois": "en septembre 2024, les pluies ont tué au moins 28 personnes dans le sud du Maroc. La route jusqu’ici est longue et traverse des montagnes : la fatigue provoque des accidents. Dormez en chemin et ne conduisez pas la nuit : le Royaume-Uni avertit que le manque de lumière rend la route dangereuse et demande de faire attention aux piétons et aux animaux. Par mauvais temps, les routes de montagne sont encore plus dangereuses, dit le même avis."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Sijilmassa</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sijilmasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Sijilmassa</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Maroc : routes (15/12/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0976ec0f8b2bde85f5c1b3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kakadu-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2c-3-1406+fila",
+   "antes_sha256": {
+    "corpo": "df40931c21b9b3315046436f0502a1d6816d7e72c8b6ea32adffc5f736689da1",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Não atravesse áreas alagadas; consulte o boletim de acesso do parque.",
+     "depois": "Não atravesse áreas alagadas; consulte o boletim de acesso do parque. Nas trilhas também: riachos e poços de cachoeira podem encher de repente, com corrente forte, mesmo sem chuva onde você está. Se a água subir ou ficar barrenta, vá para um lugar alto e espere. A pedra molhada junto das cachoeiras escorrega muito."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026 em fontes oficiais da Parks Australia e da UNESCO. Acessos e preços mudam com frequência. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026 em fontes oficiais da Parks Australia e da UNESCO. Acessos e preços mudam com frequência. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p><p class=\"dw-small\"><a href=\"https://kakadu.gov.au/plan/plan-your-trip/staying-safe/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Australia, segurança em Kakadu, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0976ec0f8b2bde85f5c1b3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kakadu-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2c-3-1406+fila",
+   "antes_sha256": {
+    "corpo": "9dc5150b6155fb84679fbb95ea7522857f740fe911f887aa452bd568e6a15a2f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Do not cross flooded areas; check the park access report.",
+     "depois": "Do not cross flooded areas; check the park access report. On the trails too: creeks and waterfall pools can flood suddenly, with a strong current, even without rain where you are. If the water rises or turns muddy, go to high ground and wait. Wet rock by the waterfalls is very slippery."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked on November 27, 2026 against official sources from Parks Australia and UNESCO. Access and prices change often. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class=\"dw-p\">Information checked on November 27, 2026 against official sources from Parks Australia and UNESCO. Access and prices change often. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p><p class=\"dw-small\"><a href=\"https://kakadu.gov.au/plan/plan-your-trip/staying-safe/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Australia, staying safe in Kakadu, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0976ec0f8b2bde85f5c1b3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kakadu-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2c-3-1406+fila",
+   "antes_sha256": {
+    "corpo": "72fbdd794cdb24fa45fa0abb2c5c7becb95cc0762bf91aee6edf73f470e02a1a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "No cruces zonas inundadas; consulta el boletín de acceso del parque.",
+     "depois": "No cruces zonas inundadas; consulta el boletín de acceso del parque. En los senderos también: los arroyos y las pozas de las cascadas pueden crecer de repente, con corriente fuerte, aunque no llueva donde estás. Si el agua sube o se pone turbia, ve a un lugar alto y espera. La roca mojada junto a las cascadas resbala mucho."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026 en fuentes oficiales de Parks Australia y de la UNESCO. Los accesos y precios cambian con frecuencia. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026 en fuentes oficiales de Parks Australia y de la UNESCO. Los accesos y precios cambian con frecuencia. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p><p class=\"dw-small\"><a href=\"https://kakadu.gov.au/plan/plan-your-trip/staying-safe/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Australia, seguridad en Kakadu, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0976ec0f8b2bde85f5c1b3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kakadu-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2c-3-1406+fila",
+   "antes_sha256": {
+    "corpo": "f61d830993c35184080efb947f1532cc023b822a751d7425a01af37ca1dea699",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ne traversez pas les zones inondées ; consultez le bulletin d’accès du parc.",
+     "depois": "Ne traversez pas les zones inondées ; consultez le bulletin d’accès du parc. Sur les sentiers aussi : les ruisseaux et les bassins de cascade peuvent se remplir soudainement, avec un fort courant, même sans pluie là où vous êtes. Si l’eau monte ou devient boueuse, gagnez un point haut et attendez. La roche mouillée près des cascades est très glissante."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026 auprès de sources officielles de Parks Australia et de l’UNESCO. Les accès et les tarifs changent souvent. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026 auprès de sources officielles de Parks Australia et de l’UNESCO. Les accès et les tarifs changent souvent. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/147/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Kakadu National Park</a></p><p class=\"dw-small\"><a href=\"https://kakadu.gov.au/plan/plan-your-trip/staying-safe/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Australia, sécurité à Kakadu, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "los-glaciares-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2d-6-1525+fila",
+   "antes_sha256": {
+    "corpo": "ec75929ee9d86f98f8f3cd3407450ee7b07ce3061e305177e3099ff06358915f",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "No gelo, só com guia autorizado.",
+     "depois": "No gelo, só com guia autorizado. O gelo tem fendas fundas, às vezes escondidas pela neve, e quem cai numa delas pode não sair. Use os grampões, ande onde o guia pisa, não se afaste do grupo para tirar foto e nunca entre em gruta de gelo: o teto pode cair."
+    },
+    {
+     "antes": "<p class='dw-p'>Informações práticas conferidas em 25 de novembro de 2026. Tarifas, horários, formas de pagamento e regras das trilhas mudam com frequência; confira com a APN e com as empresas autorizadas antes de viajar. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class='dw-p'>Informações práticas conferidas em 25 de novembro de 2026. Tarifas, horários, formas de pagamento e regras das trilhas mudam com frequência; confira com a APN e com as empresas autorizadas antes de viajar. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p><p class='dw-small'><a href='https://www.nps.gov/articles/crevasses.htm' class='dw-link' target='_blank' rel='noopener'>Serviço de Parques dos Estados Unidos (NPS), fendas escondidas em geleiras (2018), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "los-glaciares-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2d-6-1525+fila",
+   "antes_sha256": {
+    "corpo": "3682403e51ffaf9fc2032e37d8db412d163ae484f00715838a01bb439a71f837",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "On the ice, go only with an authorized guide.",
+     "depois": "On the ice, go only with an authorized guide. The ice has deep crevasses, sometimes hidden by snow, and whoever falls into one may not get out. Wear the crampons, walk where the guide steps, do not leave the group to take a photo and never enter an ice cave: the roof can fall in."
+    },
+    {
+     "antes": "<p class='dw-p'>Practical information checked on November 25, 2026. Fees, hours, payment methods and trail rules change often; check with the APN and the authorized companies before you travel. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Practical information checked on November 25, 2026. Fees, hours, payment methods and trail rules change often; check with the APN and the authorized companies before you travel. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p><p class='dw-small'><a href='https://www.nps.gov/articles/crevasses.htm' class='dw-link' target='_blank' rel='noopener'>US National Park Service (NPS), hidden crevasses in glaciers (2018), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "los-glaciares-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2d-6-1525+fila",
+   "antes_sha256": {
+    "corpo": "93799dc9f9328397e63e6b2f3dea404b5c1fc50c7f74bbeb5739f40b78832e8f",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Sobre el hielo, solo con guía autorizado.",
+     "depois": "Sobre el hielo, solo con guía autorizado. El hielo tiene grietas profundas, a veces ocultas por la nieve, y quien cae en una puede no salir. Usa los crampones, camina por donde pisa el guía, no te apartes del grupo para hacer una foto y nunca entres en una cueva de hielo: el techo puede caerse."
+    },
+    {
+     "antes": "<p class='dw-p'>Información práctica verificada el 25 de noviembre de 2026. Tarifas, horarios, formas de pago y reglas de los senderos cambian a menudo; consulta con la APN y con las empresas autorizadas antes de viajar. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información práctica verificada el 25 de noviembre de 2026. Tarifas, horarios, formas de pago y reglas de los senderos cambian a menudo; consulta con la APN y con las empresas autorizadas antes de viajar. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p><p class='dw-small'><a href='https://www.nps.gov/articles/crevasses.htm' class='dw-link' target='_blank' rel='noopener'>Servicio de Parques de Estados Unidos (NPS), grietas ocultas en glaciares (2018), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "los-glaciares-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2d-6-1525+fila",
+   "antes_sha256": {
+    "corpo": "d24e3e994b555611a17a02018a200eda327977a13320291ca4816d3d3c6fa64a",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Sur la glace, uniquement avec un guide autorisé.",
+     "depois": "Sur la glace, uniquement avec un guide autorisé. La glace a des crevasses profondes, parfois cachées par la neige, et qui y tombe peut ne pas en sortir. Portez les crampons, marchez là où le guide pose le pied, ne quittez pas le groupe pour une photo et n’entrez jamais dans une grotte de glace : le plafond peut s’effondrer."
+    },
+    {
+     "antes": "<p class='dw-p'>Informations pratiques vérifiées le 25 novembre 2026. Les tarifs, horaires, moyens de paiement et règles des sentiers changent souvent ; vérifiez auprès de l’APN et des entreprises autorisées avant de partir. Si vous trouvez une information dépassée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class='dw-p'>Informations pratiques vérifiées le 25 novembre 2026. Les tarifs, horaires, moyens de paiement et règles des sentiers changent souvent ; vérifiez auprès de l’APN et des entreprises autorisées avant de partir. Si vous trouvez une information dépassée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/145' rel='noopener' class='dw-link'>UNESCO, Los Glaciares National Park</a></p><p class='dw-small'><a href='https://www.nps.gov/articles/crevasses.htm' class='dw-link' target='_blank' rel='noopener'>Service des parcs des États-Unis (NPS), crevasses cachées dans les glaciers (2018), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

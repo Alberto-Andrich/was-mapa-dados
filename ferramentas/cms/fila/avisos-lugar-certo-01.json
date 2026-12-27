@@ -1,0 +1,1334 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b2709b98a4917192a1fec5b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "burkina-faso",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "b993d4e4fe4c430fcfb9659f8aedfc4d1763034b328cb182511a8f64d203c255",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Burkina Faso</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Burkina Faso</div><div class=\"ds-note\"><strong>Não viaje para Burkina Faso agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio também sofre: os parques do leste, parte do complexo W-Arly-Pendjari, Patrimônio Mundial, ficam numa das regiões mais atingidas, e o turismo nas ruínas de Loropéni e nas aldeias do sul praticamente parou.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio também sofre: os parques do leste, parte do complexo W-Arly-Pendjari, Patrimônio Mundial, ficam numa das regiões mais atingidas, e o turismo nas ruínas de Loropéni e nas aldeias do sul praticamente parou.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Fora de Ouagadougou, há bombas caseiras nas estradas, avisa o Canadá. De junho a outubro, a chuva alaga estradas, e ruas da capital também. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Burkina Faso (área, relevo, história)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Burkina Faso (área, relevo, história)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/burkina-faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Burkina Faso (atualizado em 14/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2709b98a4917192a1fec5b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "burkina-faso",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "84017a3082cc1c42d57c05f8c1602960e694cd30c8bf12f123f969d504213f33",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Burkina Faso</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Burkina Faso</div><div class=\"ds-note\"><strong>Do not travel to Burkina Faso now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is suffering too: the eastern parks, part of the W-Arly-Pendjari World Heritage complex, lie in one of the hardest-hit regions, and tourism at the Loropéni ruins and in the southern villages has all but stopped.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is suffering too: the eastern parks, part of the W-Arly-Pendjari World Heritage complex, lie in one of the hardest-hit regions, and tourism at the Loropéni ruins and in the southern villages has all but stopped.</p><p class=\"dw-p\"><strong>Other local risks.</strong> Outside Ouagadougou there are improvised bombs on the roads, Canada warns. From June to October, rain floods roads, and streets in the capital too. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Burkina Faso (area, relief, history)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Burkina Faso (area, relief, history)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/burkina-faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Burkina Faso (updated 14/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2709b98a4917192a1fec5b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "burkina-faso",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "582c08a3f1cd2a7f96731538b016bbd1e2875a39fe4a32c83243674b234a3dd3",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Burkina Faso</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Burkina Faso</div><div class=\"ds-note\"><strong>No viaje a Burkina Faso ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio también sufre: los parques del este, parte del complejo W-Arly-Pendjari, Patrimonio Mundial, están en una de las regiones más golpeadas, y el turismo en las ruinas de Loropéni y en las aldeas del sur prácticamente se detuvo.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio también sufre: los parques del este, parte del complejo W-Arly-Pendjari, Patrimonio Mundial, están en una de las regiones más golpeadas, y el turismo en las ruinas de Loropéni y en las aldeas del sur prácticamente se detuvo.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Fuera de Uagadugú hay bombas caseras en las carreteras, advierte Canadá. De junio a octubre, la lluvia inunda carreteras, y también calles de la capital. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Burkina Faso (superficie, relieve, historia)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Burkina Faso (superficie, relieve, historia)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/burkina-faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Burkina Faso (actualizado el 14/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2709b98a4917192a1fec5b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "burkina-faso",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "b57652c7767b8db96c0c1e5bf30fd75d5552396707613e9f5adbda2b5bca9df0",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Burkina Faso</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Burkina Faso</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Burkina Faso en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine souffre aussi : les parcs de l’Est, partie du complexe W-Arly-Pendjari, inscrit au patrimoine mondial, se trouvent dans l’une des régions les plus touchées, et le tourisme aux ruines de Loropéni et dans les villages du sud s’est presque arrêté.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine souffre aussi : les parcs de l’Est, partie du complexe W-Arly-Pendjari, inscrit au patrimoine mondial, se trouvent dans l’une des régions les plus touchées, et le tourisme aux ruines de Loropéni et dans les villages du sud s’est presque arrêté.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> En dehors de Ouagadougou, il y a des bombes artisanales sur les routes, avertit le Canada. De juin à octobre, la pluie inonde des routes, et aussi des rues de la capitale. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Burkina Faso (superficie, relief, histoire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Burkina Faso (superficie, relief, histoire)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/burkina-faso\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Burkina Faso (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b271214200f879abfe9c353",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "chad",
+   "lingua": "pt",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "51f629a2b87d451086e98f9eb608ba2abcb17cdfdf73bafddf7ed98253cdcdcc",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Chade</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Chade</div><div class=\"ds-note\"><strong>Não viaje para o Chade agora.</strong> Os Estados Unidos pedem para não ir por nenhum motivo. O Reino Unido desaconselha qualquer viagem ao Tibesti, à região do lago Chade, ao oeste de Kanem e às fronteiras, e só admite viagem essencial ao resto, inclusive N’Djamena. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio natural resiste em lugares remotos: o Ennedi e os lagos de Ounianga estão na Lista do Patrimônio Mundial, e o Parque Nacional de Zakouma, no sul, virou um caso de recuperação: depois de anos de caça ilegal, os elefantes voltaram a crescer sob a gestão da African Parks, desde 2010, e os rinocerontes-negros foram reintroduzidos em 2018.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio natural resiste em lugares remotos: o Ennedi e os lagos de Ounianga estão na Lista do Patrimônio Mundial, e o Parque Nacional de Zakouma, no sul, virou um caso de recuperação: depois de anos de caça ilegal, os elefantes voltaram a crescer sob a gestão da African Parks, desde 2010, e os rinocerontes-negros foram reintroduzidos em 2018.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Há minas e munição não detonada em todo o país, nem sempre sinalizadas, avisam os Estados Unidos: não saia da estrada principal nem toque em objetos no chão. O risco é maior no norte, em Sila, no leste, e em Moyen-Chari, no sul. No norte, que é deserto, a insolação é uma emergência: confusão, tontura e corpo muito quente pedem sombra, água na pele e socorro na hora. De maio a outubro, a chuva alaga estradas no sul, e de novembro a abril há tempestades de poeira. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b271214200f879abfe9c353",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "chad",
+   "lingua": "en",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "4df91f1988480defb06724bdc63340a611f08ea5e9ab41ca047c5270e310d2ac",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Chad</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Chad</div><div class=\"ds-note\"><strong>Do not travel to Chad now.</strong> The United States says not to go for any reason. The United Kingdom advises against all travel to the Tibesti, the Lake Chad region, western Kanem and the borders, and against all but essential travel to the rest, including N’Djamena. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Natural heritage holds out in remote places: the Ennedi and the Lakes of Ounianga are on the World Heritage List, and Zakouma National Park, in the south, has become a recovery story: after years of poaching, the elephants have grown in number again under African Parks management, since 2010, and black rhinos were reintroduced in 2018.</p>",
+     "depois": "<p class=\"dw-p\">Natural heritage holds out in remote places: the Ennedi and the Lakes of Ounianga are on the World Heritage List, and Zakouma National Park, in the south, has become a recovery story: after years of poaching, the elephants have grown in number again under African Parks management, since 2010, and black rhinos were reintroduced in 2018.</p><p class=\"dw-p\"><strong>Other local risks.</strong> There are landmines and unexploded ordnance throughout the country, not always marked, the United States warns: stay on the main road and do not touch objects on the ground. The risk is highest in the north, in Sila in the east and in Moyen-Chari in the south. In the north, which is desert, heat stroke is an emergency: confusion, dizziness and a very hot body call for shade, water on the skin and help at once. From May to October, rain floods roads in the south, and from November to April there are dust storms. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b271214200f879abfe9c353",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "chad",
+   "lingua": "es",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "1b79c858552e2e0ac8199cd3bb5a4b6548e7b3b94a23487371706aac155de58b",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Chad</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Chad</div><div class=\"ds-note\"><strong>No viaje a Chad ahora.</strong> Estados Unidos pide no ir por ningún motivo. El Reino Unido desaconseja cualquier viaje al Tibesti, a la región del lago Chad, al oeste de Kanem y a las fronteras, y solo admite viajes esenciales al resto, incluida Yamena. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio natural resiste en lugares remotos: el Ennedi y los lagos de Ounianga están en la Lista del Patrimonio Mundial, y el Parque Nacional de Zakouma, en el sur, se ha convertido en un caso de recuperación: tras años de caza furtiva, los elefantes volvieron a aumentar bajo la gestión de African Parks, desde 2010, y los rinocerontes negros fueron reintroducidos en 2018.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio natural resiste en lugares remotos: el Ennedi y los lagos de Ounianga están en la Lista del Patrimonio Mundial, y el Parque Nacional de Zakouma, en el sur, se ha convertido en un caso de recuperación: tras años de caza furtiva, los elefantes volvieron a aumentar bajo la gestión de African Parks, desde 2010, y los rinocerontes negros fueron reintroducidos en 2018.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Hay minas y munición sin detonar en todo el país, no siempre señalizadas, advierte Estados Unidos: no se salga de la carretera principal ni toque objetos en el suelo. El riesgo es mayor en el norte, en Sila, al este, y en Moyen-Chari, al sur. En el norte, que es desierto, el golpe de calor es una emergencia: confusión, mareo y cuerpo muy caliente exigen sombra, agua en la piel y ayuda inmediata. De mayo a octubre, la lluvia inunda carreteras en el sur, y de noviembre a abril hay tormentas de polvo. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b271214200f879abfe9c353",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "chad",
+   "lingua": "fr",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "61ed3c69781debd825ceadc3bbb4fe0bab268075c15410e8af9a0549c5927edb",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Tchad</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Tchad</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Tchad en ce moment.</strong> Les États-Unis demandent de n’y aller sous aucun prétexte. Le Royaume-Uni déconseille tout voyage au Tibesti, dans la région du lac Tchad, dans l’ouest du Kanem et aux frontières, et n’admet que les voyages essentiels ailleurs, N’Djamena comprise. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine naturel résiste dans des lieux reculés : l’Ennedi et les lacs d’Ounianga sont inscrits sur la Liste du patrimoine mondial, et le parc national de Zakouma, dans le sud, est devenu un exemple de redressement : après des années de braconnage, les éléphants ont recommencé à augmenter sous la gestion d’African Parks, depuis 2010, et des rhinocéros noirs ont été réintroduits en 2018.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine naturel résiste dans des lieux reculés : l’Ennedi et les lacs d’Ounianga sont inscrits sur la Liste du patrimoine mondial, et le parc national de Zakouma, dans le sud, est devenu un exemple de redressement : après des années de braconnage, les éléphants ont recommencé à augmenter sous la gestion d’African Parks, depuis 2010, et des rhinocéros noirs ont été réintroduits en 2018.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Il y a des mines et des munitions non explosées dans tout le pays, pas toujours signalées, avertissent les États-Unis : restez sur la route principale et ne touchez pas aux objets au sol. Le risque est plus élevé dans le nord, dans le Sila, à l’est, et dans le Moyen-Chari, au sud. Dans le nord, désertique, le coup de chaleur est une urgence : confusion, vertiges et corps brûlant exigent de l’ombre, de l’eau sur la peau et des secours immédiats. De mai à octobre, la pluie inonde des routes dans le sud, et de novembre à avril il y a des tempêtes de poussière. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2703cbbcbcb516b9427b94",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mali",
+   "lingua": "pt",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "2005b1a758c6cab296731ff70e30d038c6469b0466fb36a2c44de2a35c74f2d2",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Mali</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Mali</div><div class=\"ds-note\"><strong>Não viaje para o Mali agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio sofre: Djenné, Tombuctu, o túmulo de Askia, em Gao, e as falésias de Bandiagara estão na lista de perigo da UNESCO. Em 2012, mausoléus de Tombuctu foram destruídos por grupos armados; foram reconstruídos em 2015 com as comunidades locais.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio sofre: Djenné, Tombuctu, o túmulo de Askia, em Gao, e as falésias de Bandiagara estão na lista de perigo da UNESCO. Em 2012, mausoléus de Tombuctu foram destruídos por grupos armados; foram reconstruídos em 2015 com as comunidades locais.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> De março a junho o calor chega a 45 °C, segundo o Canadá, e a insolação é uma emergência: confusão, tontura e corpo muito quente pedem sombra, água na pele e socorro na hora. Tempestades de areia são frequentes, e de junho a outubro há cheias. Os Estados Unidos avisam que há bombas nas estradas. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mali\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Mali, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2703cbbcbcb516b9427b94",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mali",
+   "lingua": "en",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "2f8eb93e86e0e407cf549f7fcad182ad3edff2a9f42cef397c055203d4eed8b9",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Mali</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Mali</div><div class=\"ds-note\"><strong>Do not travel to Mali now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is suffering: Djenné, Timbuktu, the Tomb of Askia in Gao and the Bandiagara cliffs are on UNESCO’s danger list. In 2012, mausoleums in Timbuktu were destroyed by armed groups; they were rebuilt in 2015 with local communities.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is suffering: Djenné, Timbuktu, the Tomb of Askia in Gao and the Bandiagara cliffs are on UNESCO’s danger list. In 2012, mausoleums in Timbuktu were destroyed by armed groups; they were rebuilt in 2015 with local communities.</p><p class=\"dw-p\"><strong>Other local risks.</strong> From March to June the heat reaches 45 °C, according to Canada, and heat stroke is an emergency: confusion, dizziness and a very hot body call for shade, water on the skin and help at once. Sandstorms are frequent, and from June to October there are floods. The United States warns of bombs along the roads. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mali\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Mali, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2703cbbcbcb516b9427b94",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mali",
+   "lingua": "es",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "d75b1d4edd51ae6d8620d958ad1a0c869549ccec4cd86d335747152482432377",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Malí</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Malí</div><div class=\"ds-note\"><strong>No viaje a Malí ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio sufre: Djenné, Tombuctú, la tumba de Askia, en Gao, y los acantilados de Bandiagara están en la lista de peligro de la UNESCO. En 2012, mausoleos de Tombuctú fueron destruidos por grupos armados; se reconstruyeron en 2015 con las comunidades locales.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio sufre: Djenné, Tombuctú, la tumba de Askia, en Gao, y los acantilados de Bandiagara están en la lista de peligro de la UNESCO. En 2012, mausoleos de Tombuctú fueron destruidos por grupos armados; se reconstruyeron en 2015 con las comunidades locales.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> De marzo a junio el calor llega a 45 °C, según Canadá, y el golpe de calor es una emergencia: confusión, mareo y cuerpo muy caliente exigen sombra, agua en la piel y ayuda inmediata. Las tormentas de arena son frecuentes, y de junio a octubre hay inundaciones. Estados Unidos advierte de bombas en las carreteras. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mali\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Malí, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2703cbbcbcb516b9427b94",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mali",
+   "lingua": "fr",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "0fbf3790f417440cf40450583f8428898aa980cacdd55ff1cae33ab0516570ac",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Mali</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Mali</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Mali en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine souffre : Djenné, Tombouctou, le tombeau des Askia, à Gao, et les falaises de Bandiagara sont sur la liste du patrimoine en péril de l’UNESCO. En 2012, des mausolées de Tombouctou ont été détruits par des groupes armés ; ils ont été reconstruits en 2015 avec les communautés locales.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine souffre : Djenné, Tombouctou, le tombeau des Askia, à Gao, et les falaises de Bandiagara sont sur la liste du patrimoine en péril de l’UNESCO. En 2012, des mausolées de Tombouctou ont été détruits par des groupes armés ; ils ont été reconstruits en 2015 avec les communautés locales.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> De mars à juin, la chaleur atteint 45 °C, selon le Canada, et le coup de chaleur est une urgence : confusion, vertiges et corps brûlant exigent de l’ombre, de l’eau sur la peau et des secours immédiats. Les tempêtes de sable sont fréquentes, et de juin à octobre il y a des inondations. Les États-Unis signalent des bombes sur les routes. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mali\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Mali, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b27058a53e2280fba0d3e7d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "niger",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "fca9872952bc2647a3194ab7ebcfd3631a4543e40fdb8485105f11beb46e0f52",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Níger</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Níger</div><div class=\"ds-note\"><strong>Não viaje para o Níger agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio também sofre: as reservas naturais do Aïr e do Ténéré estão na lista de perigo da UNESCO desde 1992, por causa de conflitos, caça e da falta de controle. Os turistas, que chegavam a Agadez em voos fretados nos anos 2000, praticamente desapareceram.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio também sofre: as reservas naturais do Aïr e do Ténéré estão na lista de perigo da UNESCO desde 1992, por causa de conflitos, caça e da falta de controle. Os turistas, que chegavam a Agadez em voos fretados nos anos 2000, praticamente desapareceram.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Ao norte de Agadez há minas: o Canadá pede para não sair da estrada. Ondas de calor passam de 40 °C por vários dias, e a insolação é uma emergência: confusão, tontura e corpo muito quente pedem sombra, água na pele e socorro na hora. De junho a outubro, a chuva traz enxurradas. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Niger (área, relevo, história)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Niger (área, relevo, história)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Níger (atualizado em 15/10/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b27058a53e2280fba0d3e7d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "niger",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "3fb3976ca7fe7fba609cdab174e28741cfde200392f9d73a00591e9c32f8fbfa",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Niger</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Niger</div><div class=\"ds-note\"><strong>Do not travel to Niger now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is suffering too: the Aïr and Ténéré natural reserves have been on UNESCO’s danger list since 1992, because of conflict, poaching and lack of control. Tourists, who reached Agadez on charter flights in the 2000s, have all but disappeared.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is suffering too: the Aïr and Ténéré natural reserves have been on UNESCO’s danger list since 1992, because of conflict, poaching and lack of control. Tourists, who reached Agadez on charter flights in the 2000s, have all but disappeared.</p><p class=\"dw-p\"><strong>Other local risks.</strong> North of Agadez there are landmines: Canada says not to leave the road. Heat waves go above 40 °C for several days, and heat stroke is an emergency: confusion, dizziness and a very hot body call for shade, water on the skin and help at once. From June to October, rain brings flash floods. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Niger (area, relief, history)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Niger (area, relief, history)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Niger (updated 15/10/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b27058a53e2280fba0d3e7d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "niger",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "570f8bbc519f9c8bb56cba47be1f04f80fce73bd4ff1dd2d5b958685fb43f6d1",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Níger</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Níger</div><div class=\"ds-note\"><strong>No viaje a Níger ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio también sufre: las reservas naturales del Aïr y del Teneré están en la lista de peligro de la UNESCO desde 1992, por los conflictos, la caza furtiva y la falta de control. Los turistas, que llegaban a Agadez en vuelos chárter en los años 2000, casi han desaparecido.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio también sufre: las reservas naturales del Aïr y del Teneré están en la lista de peligro de la UNESCO desde 1992, por los conflictos, la caza furtiva y la falta de control. Los turistas, que llegaban a Agadez en vuelos chárter en los años 2000, casi han desaparecido.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Al norte de Agadez hay minas: Canadá pide no salirse de la carretera. Las olas de calor superan los 40 °C durante varios días, y el golpe de calor es una emergencia: confusión, mareo y cuerpo muy caliente exigen sombra, agua en la piel y ayuda inmediata. De junio a octubre, la lluvia trae crecidas repentinas. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Niger (superficie, relieve, historia)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Niger (superficie, relieve, historia)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Níger (actualizado el 15/10/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b27058a53e2280fba0d3e7d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "niger",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "ecadfecb334bf2daa1a7f3ee6acb94c9c4814bf9165927f2d2c8af3919b3cd18",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Niger</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Niger</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Niger en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine souffre aussi : les réserves naturelles de l’Aïr et du Ténéré sont sur la liste du patrimoine en péril de l’UNESCO depuis 1992, à cause des conflits, du braconnage et du manque de contrôle. Les touristes, qui arrivaient à Agadez par vols charters dans les années 2000, ont pratiquement disparu.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine souffre aussi : les réserves naturelles de l’Aïr et du Ténéré sont sur la liste du patrimoine en péril de l’UNESCO depuis 1992, à cause des conflits, du braconnage et du manque de contrôle. Les touristes, qui arrivaient à Agadez par vols charters dans les années 2000, ont pratiquement disparu.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Au nord d’Agadez, il y a des mines : le Canada demande de ne pas quitter la route. Les vagues de chaleur dépassent 40 °C pendant plusieurs jours, et le coup de chaleur est une urgence : confusion, vertiges et corps brûlant exigent de l’ombre, de l’eau sur la peau et des secours immédiats. De juin à octobre, la pluie provoque des crues soudaines. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Niger (superficie, relief, histoire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Niger (superficie, relief, histoire)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/niger\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Niger (mis à jour le 15/10/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b270da8196d4679b8dd66e6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "central-african-republic",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "62c89c7fad4bb7b78cf693fc9ac8829303ebd7c44de96e79c2b9e8ae11f83296",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · República Centro-Africana</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · República Centro-Africana</div><div class=\"ds-note\"><strong>Não viaje para a República Centro-Africana agora.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem ao país. O Reino Unido também, e em Bangui só admite viagem essencial. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio também sofre: o Parque Nacional Manovo-Gounda St. Floris está na Lista do Patrimônio Mundial em Perigo desde 1997, depois de anos de caça ilegal que acabou com os rinocerontes e reduziu muito os elefantes. Dzanga-Sangha, no sudoeste, parte do Trinacional da Sangha, segue protegida e é a área mais conhecida do país.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio também sofre: o Parque Nacional Manovo-Gounda St. Floris está na Lista do Patrimônio Mundial em Perigo desde 1997, depois de anos de caça ilegal que acabou com os rinocerontes e reduziu muito os elefantes. Dzanga-Sangha, no sudoeste, parte do Trinacional da Sangha, segue protegida e é a área mais conhecida do país.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> De maio a outubro, na estação das chuvas, as enxurradas são comuns, segundo o Canadá. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Central African Republic (área, relevo, história)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Central African Republic (área, relevo, história)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/central-african-republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: República Centro-Africana (atualizado em 14/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b270da8196d4679b8dd66e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "central-african-republic",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "6cf334d44685da3e79da8a2985fa6990b406c59ee676805710585e4c2ab4b353",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Central African Republic</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Central African Republic</div><div class=\"ds-note\"><strong>Do not travel to the Central African Republic now.</strong> The United States and Canada advise against all travel to the country. So does the United Kingdom, which accepts only essential travel to Bangui. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is suffering too: Manovo-Gounda St. Floris National Park has been on the List of World Heritage in Danger since 1997, after years of poaching that wiped out the rhinos and sharply reduced the elephants. Dzanga-Sangha, in the south-west, part of the Sangha Trinational, remains protected and is the best-known area of the country.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is suffering too: Manovo-Gounda St. Floris National Park has been on the List of World Heritage in Danger since 1997, after years of poaching that wiped out the rhinos and sharply reduced the elephants. Dzanga-Sangha, in the south-west, part of the Sangha Trinational, remains protected and is the best-known area of the country.</p><p class=\"dw-p\"><strong>Other local risks.</strong> From May to October, in the rainy season, flash floods are common, according to Canada. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Central African Republic (area, relief, history)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Central African Republic (area, relief, history)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/central-african-republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Central African Republic (updated 14/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b270da8196d4679b8dd66e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "central-african-republic",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "cbf91b4dc43d950aa3faa2a352187c3b026ce21f262bad1fa2c5e2a0c59623c3",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · República Centroafricana</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · República Centroafricana</div><div class=\"ds-note\"><strong>No viaje a la República Centroafricana ahora.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje al país. El Reino Unido también, y en Bangui solo admite viajes esenciales. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio también sufre: el Parque Nacional Manovo-Gounda St. Floris está en la Lista del Patrimonio Mundial en Peligro desde 1997, tras años de caza furtiva que acabó con los rinocerontes y redujo mucho los elefantes. Dzanga-Sangha, en el suroeste, parte del Trinacional de la Sangha, sigue protegida y es la zona más conocida del país.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio también sufre: el Parque Nacional Manovo-Gounda St. Floris está en la Lista del Patrimonio Mundial en Peligro desde 1997, tras años de caza furtiva que acabó con los rinocerontes y redujo mucho los elefantes. Dzanga-Sangha, en el suroeste, parte del Trinacional de la Sangha, sigue protegida y es la zona más conocida del país.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> De mayo a octubre, en la temporada de lluvias, las crecidas repentinas son comunes, según Canadá. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Central African Republic (superficie, relieve, historia)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Central African Republic (superficie, relieve, historia)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/central-african-republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: República Centroafricana (actualizado el 14/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b270da8196d4679b8dd66e6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "central-african-republic",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "09118dcdc466d70ed3be023e4af2c8d78b49e950c212dd94416bef1c64965475",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · République centrafricaine</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · République centrafricaine</div><div class=\"ds-note\"><strong>Ne vous rendez pas en République centrafricaine en ce moment.</strong> Les États-Unis et le Canada déconseillent tout voyage dans le pays. Le Royaume-Uni aussi, et il n’admet que les voyages essentiels à Bangui. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine souffre aussi : le parc national du Manovo-Gounda St Floris est sur la Liste du patrimoine mondial en péril depuis 1997, après des années de braconnage qui ont fait disparaître les rhinocéros et fortement réduit les éléphants. Dzanga-Sangha, au sud-ouest, partie du Trinational de la Sangha, reste protégée et c’est la zone la plus connue du pays.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine souffre aussi : le parc national du Manovo-Gounda St Floris est sur la Liste du patrimoine mondial en péril depuis 1997, après des années de braconnage qui ont fait disparaître les rhinocéros et fortement réduit les éléphants. Dzanga-Sangha, au sud-ouest, partie du Trinational de la Sangha, reste protégée et c’est la zone la plus connue du pays.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> De mai à octobre, pendant la saison des pluies, les crues soudaines sont fréquentes, selon le Canada. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Central African Republic (superficie, relief, histoire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Central_African_Republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Central African Republic (superficie, relief, histoire)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/central-african-republic\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : République centrafricaine (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f5a18858a8d8a1275efa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sudan",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "79d3094c011b5ca967d6b97250593f5760cb651d8038414db4f4ed13431b4e0f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "aviso de 15 de outubro de 2025)",
+     "depois": "aviso de 15 de maio de 2026)"
+    },
+    {
+     "antes": "(nível 4, 15/10/2025), consultado em 19/12/2026",
+     "depois": "(nível 4, 15/5/2026), consultado em 26/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Sudão</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Sudão</div><div class=\"ds-note\"><strong>Não viaje para o Sudão agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham viajar ao país, que está em guerra. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio também sofre: houve relatos de saque do Museu Nacional do Sudão, em Cartum, e a situação em Meroé e em Karima é incerta, segundo o governo alemão. Mergulhadores devem saber que os portos do mar Vermelho têm saídas comerciais limitadas.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio também sofre: houve relatos de saque do Museu Nacional do Sudão, em Cartum, e a situação em Meroé e em Karima é incerta, segundo o governo alemão. Mergulhadores devem saber que os portos do mar Vermelho têm saídas comerciais limitadas.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Há minas em muitas áreas fora das cidades principais, avisa o Canadá, e também em Cartum, segundo os Estados Unidos: não saia da estrada nem toque em objetos no chão. De julho a outubro há tempestades de areia, e a chuva alaga estradas. Há cólera em partes do país: beba só água tratada. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Sudan (área, relevo, história)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Sudan (área, relevo, história)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Sudão, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f5a18858a8d8a1275efa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sudan",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "c617e7d4275365bef09a2cf46aea7bb83f79be259930273ae0e8148ad905192f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "advisory of 15 October 2025)",
+     "depois": "advisory of 15 May 2026)"
+    },
+    {
+     "antes": "(Level 4, 15/10/2025), checked 19/12/2026",
+     "depois": "(Level 4, 15/5/2026), checked 26/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Sudan</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Sudan</div><div class=\"ds-note\"><strong>Do not travel to Sudan now.</strong> The United States, the United Kingdom and Canada advise against travel to the country, which is at war. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is suffering too: there have been reports of looting at the National Museum of Sudan in Khartoum, and the situation at Meroë and Karima is unclear, according to the German government. Divers should know that Red Sea ports have limited commercial departures.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is suffering too: there have been reports of looting at the National Museum of Sudan in Khartoum, and the situation at Meroë and Karima is unclear, according to the German government. Divers should know that Red Sea ports have limited commercial departures.</p><p class=\"dw-p\"><strong>Other local risks.</strong> There are landmines in many areas outside the main cities, Canada warns, and in Khartoum too, according to the United States: do not leave the road or touch objects on the ground. From July to October there are sandstorms, and rain floods roads. Cholera is present in parts of the country: drink only treated water. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Sudan (area, relief, history)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Sudan (area, relief, history)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Sudan, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f5a18858a8d8a1275efa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sudan",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "a13d81c0c06a70bc04b37452896bb90a8f7078126dad92bb14e9f6fee7335b34",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "aviso del 15 de octubre de 2025)",
+     "depois": "aviso del 15 de mayo de 2026)"
+    },
+    {
+     "antes": "(nivel 4, 15/10/2025), consultado el 19/12/2026",
+     "depois": "(nivel 4, 15/5/2026), consultado el 26/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Sudán</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Sudán</div><div class=\"ds-note\"><strong>No viaje a Sudán ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan viajar al país, que está en guerra. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio también sufre: hubo informes de saqueo del Museo Nacional de Sudán, en Jartum, y la situación en Meroe y en Karima es incierta, según el gobierno alemán. Los buceadores deben saber que los puertos del mar Rojo tienen salidas comerciales limitadas.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio también sufre: hubo informes de saqueo del Museo Nacional de Sudán, en Jartum, y la situación en Meroe y en Karima es incierta, según el gobierno alemán. Los buceadores deben saber que los puertos del mar Rojo tienen salidas comerciales limitadas.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Hay minas en muchas zonas fuera de las ciudades principales, advierte Canadá, y también en Jartum, según Estados Unidos: no se salga de la carretera ni toque objetos en el suelo. De julio a octubre hay tormentas de arena, y la lluvia inunda carreteras. Hay cólera en partes del país: beba solo agua tratada. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Sudan (superficie, relieve, historia)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Sudan (superficie, relieve, historia)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Sudán, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f5a18858a8d8a1275efa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sudan",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "4a3a092096d1413f4915f319828000da13df6a6360c8f8b10b0fd520b87295c9",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "avis du 15 octobre 2025)",
+     "depois": "avis du 15 mai 2026)"
+    },
+    {
+     "antes": "(niveau 4, 15/10/2025), consulté le 19/12/2026",
+     "depois": "(niveau 4, 15/5/2026), consulté le 26/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Soudan</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Soudan</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Soudan en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent de se rendre dans le pays, qui est en guerre. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine souffre aussi : des pillages du Musée national du Soudan, à Khartoum, ont été signalés, et la situation à Méroé et à Karima est incertaine, selon le gouvernement allemand. Les plongeurs doivent savoir que les ports de la mer Rouge offrent peu de départs commerciaux.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine souffre aussi : des pillages du Musée national du Soudan, à Khartoum, ont été signalés, et la situation à Méroé et à Karima est incertaine, selon le gouvernement allemand. Les plongeurs doivent savoir que les ports de la mer Rouge offrent peu de départs commerciaux.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Il y a des mines dans de nombreuses zones hors des grandes villes, avertit le Canada, et aussi à Khartoum, selon les États-Unis : ne quittez pas la route et ne touchez pas aux objets au sol. De juillet à octobre, il y a des tempêtes de sable, et la pluie inonde des routes. Le choléra est présent dans certaines régions : ne buvez que de l’eau traitée. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Sudan (superficie, relief, histoire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Sudan (superficie, relief, histoire)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Soudan, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f775611af0a0408d4736",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "south-sudan",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "f6bf6db5b8acaf379d04f67d06a9139d56c012dc5e14248e89e278d0318cab27",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Sudão do Sul</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Sudão do Sul</div><div class=\"ds-note\"><strong>Não viaje para o Sudão do Sul agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A natureza também está em risco: a caça para consumo e o comércio de carne de caça pressionam a migração, e os parques de Boma e Badingilo dependem de acordos de gestão com organizações de conservação.</p>",
+     "depois": "<p class=\"dw-p\">A natureza também está em risco: a caça para consumo e o comércio de carne de caça pressionam a migração, e os parques de Boma e Badingilo dependem de acordos de gestão com organizações de conservação.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Fora de Juba há minas, ataques armados e sequestros nas estradas, avisa o Canadá: evite qualquer viagem por terra. De março a outubro, a chuva alaga e fecha muitas estradas, e o calor úmido pode ser forte o ano todo. Há cólera em partes do país, e surtos de ebola acontecem de tempos em tempos: beba só água tratada e não toque em doentes nem em animais mortos. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/south-sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Sudão do Sul (atualizado em 27/11/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f775611af0a0408d4736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "south-sudan",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "fb431709d0886915c59a5801eb5a92fb0ad536cc388cc857da7180b961ed38ab",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · South Sudan</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · South Sudan</div><div class=\"ds-note\"><strong>Do not travel to South Sudan now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Nature is at risk too: hunting for food and the bushmeat trade put pressure on the migration, and Boma and Badingilo parks depend on management agreements with conservation organisations.</p>",
+     "depois": "<p class=\"dw-p\">Nature is at risk too: hunting for food and the bushmeat trade put pressure on the migration, and Boma and Badingilo parks depend on management agreements with conservation organisations.</p><p class=\"dw-p\"><strong>Other local risks.</strong> Outside Juba there are landmines, armed attacks and kidnappings on the roads, Canada warns: avoid all overland travel. From March to October, rain floods and closes many roads, and the humid heat can be severe all year. Cholera is present in parts of the country, and Ebola outbreaks happen from time to time: drink only treated water and do not touch sick people or dead animals. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/south-sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: South Sudan (updated 27/11/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f775611af0a0408d4736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "south-sudan",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "b94156bb0b46f4e070db0b57b8527972bc28b7eac00881f43790e152a690b8c4",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Sudán del Sur</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Sudán del Sur</div><div class=\"ds-note\"><strong>No viaje a Sudán del Sur ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La naturaleza también corre peligro: la caza para consumo y el comercio de carne de monte presionan la migración, y los parques de Boma y Badingilo dependen de acuerdos de gestión con organizaciones de conservación.</p>",
+     "depois": "<p class=\"dw-p\">La naturaleza también corre peligro: la caza para consumo y el comercio de carne de monte presionan la migración, y los parques de Boma y Badingilo dependen de acuerdos de gestión con organizaciones de conservación.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Fuera de Yuba hay minas, ataques armados y secuestros en las carreteras, advierte Canadá: evite cualquier viaje por tierra. De marzo a octubre, la lluvia inunda y cierra muchas carreteras, y el calor húmedo puede ser fuerte todo el año. Hay cólera en partes del país, y de vez en cuando hay brotes de ébola: beba solo agua tratada y no toque a personas enfermas ni animales muertos. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/south-sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Sudán del Sur (actualizado el 27/11/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f775611af0a0408d4736",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "south-sudan",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "274be69b875494b400ec62c9fd89198d5ce06196c1b43fe98ff47cd9b07b511d",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Soudan du Sud</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Soudan du Sud</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Soudan du Sud en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La nature est elle aussi menacée : la chasse de subsistance et le commerce de viande de brousse pèsent sur la migration, et les parcs de Boma et de Badingilo dépendent d’accords de gestion avec des organisations de conservation.</p>",
+     "depois": "<p class=\"dw-p\">La nature est elle aussi menacée : la chasse de subsistance et le commerce de viande de brousse pèsent sur la migration, et les parcs de Boma et de Badingilo dépendent d’accords de gestion avec des organisations de conservation.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Hors de Djouba, il y a des mines, des attaques armées et des enlèvements sur les routes, avertit le Canada : évitez tout déplacement par la route. De mars à octobre, la pluie inonde et coupe de nombreuses routes, et la chaleur humide peut être forte toute l’année. Le choléra est présent dans certaines régions, et des flambées d’Ebola surviennent de temps en temps : ne buvez que de l’eau traitée et ne touchez ni malades ni animaux morts. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/south-sudan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Soudan du Sud (mis à jour le 27/11/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f3009e83f88bfb10783d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "somalia",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "4c821c191c79c6ea468b897b54fb209c8c1e98a9e79503e937a822664a550dca",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Somália</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Somália</div><div class=\"ds-note\"><strong>Não viaje para a Somália agora.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem ao país. O Reino Unido também, e só admite viagem essencial a três regiões da Somalilândia: Awdal, Maroodi Jeex e Sahil. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio também corre risco: Laas Geel depende de guardas locais e de verbas difíceis de conseguir, e prédios históricos de Mogadíscio foram destruídos nos combates. Navegadores devem saber que a pirataria ao largo da Somália voltou a ser registrada nos últimos anos.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio também corre risco: Laas Geel depende de guardas locais e de verbas difíceis de conseguir, e prédios históricos de Mogadíscio foram destruídos nos combates. Navegadores devem saber que a pirataria ao largo da Somália voltou a ser registrada nos últimos anos.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Há minas terrestres e munição não detonada em todo o país, muitas vezes sem sinalização, avisam os Estados Unidos e o Canadá: não saia da estrada principal, não toque em objetos no chão e afaste-se. De abril a junho e de outubro a dezembro há enxurradas, sobretudo perto dos rios Juba e Shabelle. Há cólera em partes do país: beba só água tratada. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/somalia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Somália, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f3009e83f88bfb10783d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "somalia",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "a14521355feb3ee10320d96f38b7ec9e11976ded96dd4adb71159b7622de6a72",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Somalia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Somalia</div><div class=\"ds-note\"><strong>Do not travel to Somalia now.</strong> The United States and Canada advise against all travel to the country. So does the United Kingdom, which accepts only essential travel to three regions of Somaliland: Awdal, Maroodi Jeex and Sahil. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is also at risk: Laas Geel depends on local guards and on funding that is hard to obtain, and historic buildings in Mogadishu were destroyed in the fighting. Sailors should know that piracy off Somalia has been reported again in recent years.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is also at risk: Laas Geel depends on local guards and on funding that is hard to obtain, and historic buildings in Mogadishu were destroyed in the fighting. Sailors should know that piracy off Somalia has been reported again in recent years.</p><p class=\"dw-p\"><strong>Other local risks.</strong> There are landmines and unexploded ordnance throughout the country, often unmarked, the United States and Canada warn: stay on the main road, do not touch objects on the ground and move away. From April to June and from October to December there are flash floods, above all near the Juba and Shabelle rivers. Cholera is present in parts of the country: drink only treated water. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/somalia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Somalia, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f3009e83f88bfb10783d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "somalia",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "9e3eaafb89c8087095b5e76cbfb92133fedc697d6f72e3ebd6ca55fc3eb1398e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Somalia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Somalia</div><div class=\"ds-note\"><strong>No viaje a Somalia ahora.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje al país. El Reino Unido también, y solo admite viajes esenciales a tres regiones de Somalilandia: Awdal, Maroodi Jeex y Sahil. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio también corre peligro: Laas Geel depende de guardias locales y de fondos difíciles de conseguir, y edificios históricos de Mogadiscio fueron destruidos en los combates. Los navegantes deben saber que la piratería frente a Somalia ha vuelto a registrarse en los últimos años.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio también corre peligro: Laas Geel depende de guardias locales y de fondos difíciles de conseguir, y edificios históricos de Mogadiscio fueron destruidos en los combates. Los navegantes deben saber que la piratería frente a Somalia ha vuelto a registrarse en los últimos años.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Hay minas terrestres y munición sin detonar en todo el país, muchas veces sin señalizar, advierten Estados Unidos y Canadá: no se salga de la carretera principal, no toque objetos en el suelo y aléjese. De abril a junio y de octubre a diciembre hay crecidas repentinas, sobre todo cerca de los ríos Juba y Shabelle. Hay cólera en partes del país: beba solo agua tratada. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/somalia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Somalia, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f3009e83f88bfb10783d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "somalia",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "ad7e4d1f973161ae859d09386f79b4802d7410ef97b428c9e98071ea40556c82",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Somalie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Somalie</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Somalie en ce moment.</strong> Les États-Unis et le Canada déconseillent tout voyage dans le pays. Le Royaume-Uni aussi, et il n’admet que les voyages essentiels dans trois régions du Somaliland : Awdal, Maroodi Jeex et Sahil. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine est lui aussi menacé : Laas Geel dépend de gardiens locaux et de fonds difficiles à obtenir, et des bâtiments historiques de Mogadiscio ont été détruits dans les combats. Les navigateurs doivent savoir que la piraterie au large de la Somalie est de nouveau signalée ces dernières années.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine est lui aussi menacé : Laas Geel dépend de gardiens locaux et de fonds difficiles à obtenir, et des bâtiments historiques de Mogadiscio ont été détruits dans les combats. Les navigateurs doivent savoir que la piraterie au large de la Somalie est de nouveau signalée ces dernières années.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Il y a des mines terrestres et des munitions non explosées dans tout le pays, souvent sans signalisation, avertissent les États-Unis et le Canada : restez sur la route principale, ne touchez pas aux objets au sol et éloignez-vous. D’avril à juin et d’octobre à décembre, il y a des crues soudaines, surtout près des fleuves Juba et Shabelle. Le choléra est présent dans certaines régions : ne buvez que de l’eau traitée. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/somalia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Somalie, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1a2d054efe41b1ec0e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "yemen",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "4c64a4c6fbbd1f728ef42f7cefd84f7eceb00d9da25aa969a3d4e2ccd6660240",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Iêmen</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Iêmen</div><div class=\"ds-note\"><strong>Não viaje para o Iêmen agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país, inclusive a Socotra. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "</strong> desde o fim de 2023 houve ataques a navios no Mar Vermelho, no estreito de Bab el-Mandeb e no Golfo de Áden. Antes de planejar qualquer travessia, consulte os avisos marítimos atualizados e as autoridades do seu país.</p>",
+     "depois": "</strong> desde o fim de 2023 houve ataques a navios no Mar Vermelho, no estreito de Bab el-Mandeb e no Golfo de Áden. Antes de planejar qualquer travessia, consulte os avisos marítimos atualizados e as autoridades do seu país.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Os Estados Unidos avisam que há minas e munição não detonada em todo o país, muitas vezes sem sinalização: não se deve sair da estrada nem tocar em objetos no chão. Nas montanhas, a chuva traz enchentes fortes, e às vezes passam ciclones. Há cólera: só água tratada. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em fontes oficiais e de referência em 27 de novembro de 2026. A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em fontes oficiais e de referência em 27 de novembro de 2026. A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/yemen\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Iêmen (atualizado em 13/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1a2d054efe41b1ec0e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "yemen",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "4249f67d845c14fc7ab76ced584f566fb0f9e03b40e0d89a5d5c48de4421a9d3",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure map · Expeditions · Yemen</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure map · Expeditions · Yemen</div><div class=\"ds-note\"><strong>Do not travel to Yemen now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country, including Socotra. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "</strong> since late 2023 there have been attacks on ships in the Red Sea, the Bab-el-Mandeb strait and the Gulf of Aden. Before planning any passage, check up-to-date maritime warnings and your country’s authorities.</p>",
+     "depois": "</strong> since late 2023 there have been attacks on ships in the Red Sea, the Bab-el-Mandeb strait and the Gulf of Aden. Before planning any passage, check up-to-date maritime warnings and your country’s authorities.</p><p class=\"dw-p\"><strong>Other local risks.</strong> The United States warns of landmines and unexploded ordnance throughout the country, often unmarked: nobody should leave the road or touch objects on the ground. In the mountains, rain brings heavy flooding, and cyclones sometimes pass. Cholera is present: only treated water is safe to drink. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked against official and reference sources on 27 November 2026. The security situation changes quickly: before making any plans, check your country’s travel advice. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Information checked against official and reference sources on 27 November 2026. The security situation changes quickly: before making any plans, check your country’s travel advice. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/yemen\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Yemen (updated 13/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1a2d054efe41b1ec0e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "yemen",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "411b39fd7ff3748248c7699256a035cfe6755dcd54f2608685b0f88b7416dcaf",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Yemen</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Yemen</div><div class=\"ds-note\"><strong>No viaje a Yemen ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país, incluida Socotra. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "</strong> desde finales de 2023 ha habido ataques a barcos en el mar Rojo, el estrecho de Bab el-Mandeb y el golfo de Adén. Antes de planear cualquier travesía, consulta los avisos marítimos actualizados y las autoridades de tu país.</p>",
+     "depois": "</strong> desde finales de 2023 ha habido ataques a barcos en el mar Rojo, el estrecho de Bab el-Mandeb y el golfo de Adén. Antes de planear cualquier travesía, consulta los avisos marítimos actualizados y las autoridades de tu país.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Estados Unidos advierte de minas y munición sin detonar en todo el país, muchas veces sin señalizar: no hay que salirse de la carretera ni tocar objetos en el suelo. En las montañas, la lluvia trae fuertes inundaciones, y a veces pasan ciclones. Hay cólera: solo agua tratada. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada en fuentes oficiales y de referencia el 27 de noviembre de 2026. La situación de seguridad cambia rápido: antes de cualquier plan, consulta el aviso de viaje de tu país. Si encuentras algo desactualizado, escribe a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada en fuentes oficiales y de referencia el 27 de noviembre de 2026. La situación de seguridad cambia rápido: antes de cualquier plan, consulta el aviso de viaje de tu país. Si encuentras algo desactualizado, escribe a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/yemen\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Yemen (actualizado el 13/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1a2d054efe41b1ec0e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "yemen",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "1a51ad3e3df72e26c9df51a7196491f7f18f2d4424e6a0651af59fead5911058",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Yémen</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Yémen</div><div class=\"ds-note\"><strong>Ne vous rendez pas au Yémen en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays, Socotra comprise. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "</strong> depuis fin 2023, des navires ont été attaqués en mer Rouge, dans le détroit de Bab el-Mandeb et dans le golfe d’Aden. Avant de planifier toute traversée, consultez les avis maritimes à jour et les autorités de votre pays.</p>",
+     "depois": "</strong> depuis fin 2023, des navires ont été attaqués en mer Rouge, dans le détroit de Bab el-Mandeb et dans le golfe d’Aden. Avant de planifier toute traversée, consultez les avis maritimes à jour et les autorités de votre pays.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Les États-Unis signalent des mines et des munitions non explosées dans tout le pays, souvent sans signalisation : il ne faut ni quitter la route ni toucher aux objets au sol. En montagne, la pluie provoque de fortes inondations, et des cyclones passent parfois. Le choléra est présent : seule l’eau traitée est sûre. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées auprès de sources officielles et de référence le 27 novembre 2026. La situation de sécurité évolue vite : avant tout projet, consultez l’avis aux voyageurs de votre pays. Si vous trouvez une information dépassée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées auprès de sources officielles et de référence le 27 novembre 2026. La situation de sécurité évolue vite : avant tout projet, consultez l’avis aux voyageurs de votre pays. Si vous trouvez une information dépassée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/yemen\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Yémen (mis à jour le 13/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f930e15296d13f1e67a6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "libya",
+   "lingua": "pt",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "df14ce296ce7924a807fa51a8f4f0fdc5e99ee6fb02af0a24fce45b883972c2a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O aviso britânico desaconselha qualquer viagem à Líbia, inclusive a Trípoli, com exceção de Benghazi e Misrata, onde desaconselha viagens não essenciais.",
+     "depois": "O aviso britânico, atualizado em 21 de julho de 2026, desaconselha qualquer viagem à Líbia. Só para Trípoli, Benghazi, Al-Bayda, Derna, Misrata e a área de Jebel Akhdar ele admite viagem essencial."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Líbia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Expedições · Líbia</div><div class=\"ds-note\"><strong>Não viaje para a Líbia agora.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem ao país. O Reino Unido também, e só admite viagem essencial a algumas cidades do litoral. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">O patrimônio corre risco: os cinco sítios do Patrimônio Mundial (Leptis Magna, Sabratha, Cirene, Ghadames e o Tadrart Acacus) estão na lista de perigo da UNESCO desde 2016, por causa dos conflitos, do saque e da falta de proteção. Em 2023, a tempestade Daniel destruiu parte de Derna, perto de Cirene.</p>",
+     "depois": "<p class=\"dw-p\">O patrimônio corre risco: os cinco sítios do Patrimônio Mundial (Leptis Magna, Sabratha, Cirene, Ghadames e o Tadrart Acacus) estão na lista de perigo da UNESCO desde 2016, por causa dos conflitos, do saque e da falta de proteção. Em 2023, a tempestade Daniel destruiu parte de Derna, perto de Cirene.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> De junho a setembro o calor passa de 40 °C e as tempestades de areia são frequentes, segundo o Canadá. A insolação é uma emergência: confusão, tontura e corpo muito quente pedem sombra, água na pele e socorro na hora. Há minas e bombas que não explodiram em todo o país, inclusive nas cidades, avisa o Canadá, e muitas vezes sem sinalização, segundo os Estados Unidos: fique nas estradas asfaltadas e não toque em objetos no chão. Chuvas fortes já causaram enchentes no litoral: graves no leste, em 2023, e em Trípoli e Misrata, em 2024.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 19 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Libya (área, relevo, história)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Libya (área, relevo, história)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Líbia, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f930e15296d13f1e67a6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "libya",
+   "lingua": "en",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "fd9133ca4fedd5d04dfab5275e858ee66d5f0dcedbeb597960ac8740c24dbeda",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The British advice is against all travel to Libya, including Tripoli, except Benghazi and Misrata, where it advises against all but essential travel.",
+     "depois": "The British advice, updated on 21 July 2026, is against all travel to Libya. Only for Tripoli, Benghazi, Al-Bayda, Derna, Misrata and the Jebel Akhdar area does it accept essential travel."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Libya</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Expeditions · Libya</div><div class=\"ds-note\"><strong>Do not travel to Libya now.</strong> The United States and Canada advise against all travel to the country. So does the United Kingdom, which accepts only essential travel to a few cities on the coast. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Heritage is at risk: the five World Heritage sites (Leptis Magna, Sabratha, Cyrene, Ghadames and the Tadrart Acacus) have been on UNESCO’s danger list since 2016, because of conflict, looting and lack of protection. In 2023, Storm Daniel destroyed part of Derna, near Cyrene.</p>",
+     "depois": "<p class=\"dw-p\">Heritage is at risk: the five World Heritage sites (Leptis Magna, Sabratha, Cyrene, Ghadames and the Tadrart Acacus) have been on UNESCO’s danger list since 2016, because of conflict, looting and lack of protection. In 2023, Storm Daniel destroyed part of Derna, near Cyrene.</p><p class=\"dw-p\"><strong>Other local risks.</strong> From June to September the heat goes above 40 °C and sandstorms are frequent, according to Canada. Heat stroke is an emergency: confusion, dizziness and a very hot body call for shade, water on the skin and help at once. There are landmines and unexploded bombs throughout the country, including in cities, Canada warns, and often unmarked, according to the United States: stay on paved roads and do not touch objects on the ground. Heavy rain has caused floods on the coast: severe in the east in 2023, and in Tripoli and Misrata in 2024.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 19 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Libya (area, relief, history)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Libya (area, relief, history)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Libya, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f930e15296d13f1e67a6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "libya",
+   "lingua": "es",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "30ba35db959f08e9c01bc2425465ccb9d5cc7a321d7a52aa4e9dac4c861606b4",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El aviso británico desaconseja todo viaje a Libia, incluida Trípoli, salvo a Bengasi y Misrata, donde desaconseja los viajes no esenciales.",
+     "depois": "El aviso británico, actualizado el 21 de julio de 2026, desaconseja todo viaje a Libia. Solo para Trípoli, Bengasi, Al-Bayda, Derna, Misrata y la zona de Jebel Akhdar admite viajes esenciales."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Libia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Expediciones · Libia</div><div class=\"ds-note\"><strong>No viaje a Libia ahora.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje al país. El Reino Unido también, y solo admite viajes esenciales a algunas ciudades de la costa. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">El patrimonio corre peligro: los cinco sitios del Patrimonio Mundial (Leptis Magna, Sabratha, Cirene, Gadamés y el Tadrart Acacus) están en la lista de peligro de la UNESCO desde 2016, por los conflictos, el saqueo y la falta de protección. En 2023, la tormenta Daniel destruyó parte de Derna, cerca de Cirene.</p>",
+     "depois": "<p class=\"dw-p\">El patrimonio corre peligro: los cinco sitios del Patrimonio Mundial (Leptis Magna, Sabratha, Cirene, Gadamés y el Tadrart Acacus) están en la lista de peligro de la UNESCO desde 2016, por los conflictos, el saqueo y la falta de protección. En 2023, la tormenta Daniel destruyó parte de Derna, cerca de Cirene.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> De junio a septiembre el calor supera los 40 °C y las tormentas de arena son frecuentes, según Canadá. El golpe de calor es una emergencia: confusión, mareo y cuerpo muy caliente exigen sombra, agua en la piel y ayuda inmediata. Hay minas y bombas sin explotar en todo el país, incluso en las ciudades, advierte Canadá, y muchas veces sin señalizar, según Estados Unidos: quédese en las carreteras asfaltadas y no toque objetos en el suelo. Las lluvias fuertes ya causaron inundaciones en la costa: graves en el este, en 2023, y en Trípoli y Misrata, en 2024.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 19 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Libya (superficie, relieve, historia)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Libya (superficie, relieve, historia)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Libia, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26f930e15296d13f1e67a6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "libya",
+   "lingua": "fr",
+   "base": "cms-gravar/exploradores-w75c-1-lugares-0156",
+   "antes_sha256": {
+    "corpo": "e06c265973ea1c3117e102f376a5c576757b68debf4c4c8680fc16e8f4129ab8",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "L’avis britannique déconseille tout voyage en Libye, y compris à Tripoli, sauf à Benghazi et Misrata, où il déconseille les voyages non essentiels.",
+     "depois": "L’avis britannique, mis à jour le 21 juillet 2026, déconseille tout voyage en Libye. Il n’admet les voyages essentiels que pour Tripoli, Benghazi, Al-Bayda, Derna, Misrata et la région du Djebel Akhdar."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Libye</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Expéditions · Libye</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Libye en ce moment.</strong> Les États-Unis et le Canada déconseillent tout voyage dans le pays. Le Royaume-Uni aussi, et il n’admet que les voyages essentiels dans quelques villes du littoral. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Le patrimoine est menacé : les cinq sites du patrimoine mondial (Leptis Magna, Sabratha, Cyrène, Ghadamès et le Tadrart Acacus) sont sur la liste du patrimoine en péril de l’UNESCO depuis 2016, à cause des conflits, du pillage et du manque de protection. En 2023, la tempête Daniel a détruit une partie de Derna, près de Cyrène.</p>",
+     "depois": "<p class=\"dw-p\">Le patrimoine est menacé : les cinq sites du patrimoine mondial (Leptis Magna, Sabratha, Cyrène, Ghadamès et le Tadrart Acacus) sont sur la liste du patrimoine en péril de l’UNESCO depuis 2016, à cause des conflits, du pillage et du manque de protection. En 2023, la tempête Daniel a détruit une partie de Derna, près de Cyrène.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> De juin à septembre, la chaleur dépasse 40 °C et les tempêtes de sable sont fréquentes, selon le Canada. Le coup de chaleur est une urgence : confusion, vertiges et corps brûlant exigent de l’ombre, de l’eau sur la peau et des secours immédiats. Il y a des mines et des bombes non explosées dans tout le pays, y compris dans les villes, avertit le Canada, et souvent sans signalisation, selon les États-Unis : restez sur les routes goudronnées et ne touchez pas aux objets au sol. De fortes pluies ont déjà provoqué des inondations sur la côte : graves dans l’est, en 2023, et à Tripoli et Misrata, en 2024.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 19 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Libya (superficie, relief, histoire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Libya (superficie, relief, histoire)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/libya\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Libye, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

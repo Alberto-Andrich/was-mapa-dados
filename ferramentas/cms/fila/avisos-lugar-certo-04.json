@@ -1,0 +1,1102 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b2c0895b1c48664dbf6e7cc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tongariro-alpine-crossing",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "0d93d87f7c65c1763ecd1d1ae43e64d7631ec1f2c03184250fa58c16aaa1f98c"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">O frio, o vento e a neblina são os perigos mais comuns. Se o tempo virar, volte. O DOC não recomenda a trilha para menores de 10 anos. O sinal de celular falha em alguns trechos. Em emergência, ligue 111 e peça a polícia.</li>",
+     "depois": "<li class=\"ds-li\">O frio, o vento e a neblina são os perigos mais comuns. Se o tempo virar, volte. O DOC não recomenda a trilha para menores de 10 anos. O sinal de celular falha em alguns trechos. Em emergência, ligue 111 e peça a polícia.</li><li class=\"ds-li\">Do fim de maio a outubro a trilha cruza terreno de avalanche, com neve e gelo. O DOC, que cuida do parque, trata a travessia como coisa de especialista nesses meses: é preciso saber usar crampons e piolet, ler o risco de avalanche e levar transmissor, sonda e pá. Sem isso, só com guia de montanha, ou deixe para o verão. Veja o boletim em avalanche.net.nz no dia.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tongariro-alpine-crossing",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "f77a157692e7bfb3f9d71a7cc2a361c58781479eec1b7d19f2625e065682791f"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Cold, wind and fog are the most common dangers. If the weather turns, go back. DOC does not recommend the track for children under 10. Mobile signal drops out in places. In an emergency, call 111 and ask for Police.</li>",
+     "depois": "<li class=\"ds-li\">Cold, wind and fog are the most common dangers. If the weather turns, go back. DOC does not recommend the track for children under 10. Mobile signal drops out in places. In an emergency, call 111 and ask for Police.</li><li class=\"ds-li\">From late May to October the track crosses avalanche terrain, with snow and ice. DOC, which looks after the park, treats the crossing as one for experts in those months: you need to know how to use crampons and an ice axe, read avalanche danger and carry a transceiver, probe and shovel. Without that, go only with a mountain guide, or leave it for summer. Check the bulletin at avalanche.net.nz on the day.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tongariro-alpine-crossing",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "8ed195f3dfd986fe311a04465819772edbace6fa6bc195427c46879881a1d5b8"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">El frío, el viento y la niebla son los peligros más comunes. Si el tiempo cambia, vuelve. El DOC no recomienda el sendero a menores de 10 años. La señal del móvil falla en algunos tramos. En una emergencia, llama al 111 y pide la policía.</li>",
+     "depois": "<li class=\"ds-li\">El frío, el viento y la niebla son los peligros más comunes. Si el tiempo cambia, vuelve. El DOC no recomienda el sendero a menores de 10 años. La señal del móvil falla en algunos tramos. En una emergencia, llama al 111 y pide la policía.</li><li class=\"ds-li\">De fines de mayo a octubre el sendero cruza terreno de avalanchas, con nieve y hielo. El DOC, que cuida el parque, trata la travesía como algo para expertos en esos meses: hay que saber usar crampones y piolet, leer el riesgo de avalancha y llevar transmisor, sonda y pala. Sin eso, solo con guía de montaña, o mejor dejarla para el verano. El boletín del día está en avalanche.net.nz.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7cc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tongariro-alpine-crossing",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "0b20d669b8f41c8baf8f466e2741c7fb1e7d9f9dab7907c4d2b3ae01c66b75d8"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Le froid, le vent et le brouillard sont les dangers les plus courants. Si le temps tourne, faites demi-tour. Le DOC ne recommande pas le sentier aux moins de 10 ans. Le téléphone ne capte pas partout. En cas d’urgence, appelez le 111 et demandez la police.</li>",
+     "depois": "<li class=\"ds-li\">Le froid, le vent et le brouillard sont les dangers les plus courants. Si le temps tourne, faites demi-tour. Le DOC ne recommande pas le sentier aux moins de 10 ans. Le téléphone ne capte pas partout. En cas d’urgence, appelez le 111 et demandez la police.</li><li class=\"ds-li\">De fin mai à octobre, le sentier traverse un terrain d’avalanche, avec neige et glace. Le DOC, qui gère le parc, réserve la traversée aux experts pendant ces mois : il faut savoir se servir de crampons et d’un piolet, lire le risque d’avalanche et porter un détecteur, une sonde et une pelle. Sinon, uniquement avec un guide de montagne, ou mieux vaut attendre l’été. Le bulletin du jour est sur avalanche.net.nz.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d8a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "klondike-chilkoot-trail",
+   "lingua": "pt",
+   "base": "cms-gravar/exploradores-w78-1-lugares-1953",
+   "antes_sha256": {
+    "corpo": "7a3740ffe17f955e4a30f230e7697a1c95a1670a956154df94ab196a3e40935a",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Ursos-pardos e ursos-negros aparecem muito na trilha. Faça barulho, guarde comida e tudo que tem cheiro nos armários dos acampamentos e nunca coma na barraca. Veja o filme sobre ursos no Trail Center. Ferros, botas e latas antigas são peças de museu a céu aberto: deixe onde estão. No cemitério da avalanche, perto de Dyea, fale baixo.</li>",
+     "depois": "<li class=\"ds-li\">Ursos-pardos e ursos-negros aparecem muito na trilha. Faça barulho, guarde comida e tudo que tem cheiro nos armários dos acampamentos e nunca coma na barraca. Veja o filme sobre ursos no Trail Center. Ferros, botas e latas antigas são peças de museu a céu aberto: deixe onde estão. No cemitério da avalanche, perto de Dyea, fale baixo.</li><li class=\"ds-li\">Avalanche: o risco vai até meados de julho entre Pleasant Camp e o passo, e continua do lado canadense, avisam os dois parques. Saia de Sheep Camp ao nascer do dia, ande rápido, não pare nas zonas de avalanche e pergunte aos guardas como está a neve. Em 1898, um só dia de avalanches matou dezenas de pessoas ali.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Moosehide</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Moosehide</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/lhn-nhs/yt/chilkoot/securite-safety/ete-summer\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, perigos da Chilkoot Trail no verão, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/articles/palm-sunday-avalanche.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, a avalanche do Domingo de Ramos na Chilkoot Trail (3/4/1898)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d8a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "klondike-chilkoot-trail",
+   "lingua": "en",
+   "base": "cms-gravar/exploradores-w78-1-lugares-1953",
+   "antes_sha256": {
+    "corpo": "5c80ed4f9b11f0e4fdcb38b5ee08cfde0c07adbfbecf2fe3f4bd0aa1586cc56c",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Brown bears and black bears are often seen on the trail. Make noise, store food and anything that smells in the campground lockers and never eat in your tent. Watch the bear film at the Trail Center. Old irons, boots and tins are pieces of an open-air museum: leave them where they are. At the avalanche cemetery, near Dyea, speak softly.</li>",
+     "depois": "<li class=\"ds-li\">Brown bears and black bears are often seen on the trail. Make noise, store food and anything that smells in the campground lockers and never eat in your tent. Watch the bear film at the Trail Center. Old irons, boots and tins are pieces of an open-air museum: leave them where they are. At the avalanche cemetery, near Dyea, speak softly.</li><li class=\"ds-li\">Avalanches: the danger lasts until mid-July between Pleasant Camp and the pass, and continues on the Canadian side, both parks warn. Leave Sheep Camp at first light, move quickly, do not stop in avalanche zones and ask the rangers about the snow. In 1898 a single day of avalanches killed dozens of people there.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Moosehide</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Moosehide</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/lhn-nhs/yt/chilkoot/securite-safety/ete-summer\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Chilkoot Trail summer hazards, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/articles/palm-sunday-avalanche.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, the Palm Sunday avalanche on the Chilkoot Trail (3/4/1898)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d8a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "klondike-chilkoot-trail",
+   "lingua": "es",
+   "base": "cms-gravar/exploradores-w78-1-lugares-1953",
+   "antes_sha256": {
+    "corpo": "cd99adf1478e6c8833bccf9929f842a38aca127b28a39677e0abd17fc51412de",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Los osos pardos y los osos negros se ven a menudo en el sendero. Haz ruido, guarda la comida y todo lo que huele en los armarios de los campamentos y nunca comas en la tienda. Mira la película sobre osos en el Trail Center. Hierros, botas y latas antiguas son piezas de un museo al aire libre: déjalos donde están. En el cementerio del alud, cerca de Dyea, habla bajo.</li>",
+     "depois": "<li class=\"ds-li\">Los osos pardos y los osos negros se ven a menudo en el sendero. Haz ruido, guarda la comida y todo lo que huele en los armarios de los campamentos y nunca comas en la tienda. Mira la película sobre osos en el Trail Center. Hierros, botas y latas antiguas son piezas de un museo al aire libre: déjalos donde están. En el cementerio del alud, cerca de Dyea, habla bajo.</li><li class=\"ds-li\">Avalanchas: el riesgo dura hasta mediados de julio entre Pleasant Camp y el paso, y sigue en el lado canadiense, advierten los dos parques. Hay que salir de Sheep Camp al amanecer, avanzar rápido, no parar en las zonas de avalancha y preguntar a los guardaparques por la nieve. En 1898, un solo día de avalanchas mató allí a decenas de personas.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Moosehide</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Moosehide</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/lhn-nhs/yt/chilkoot/securite-safety/ete-summer\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, peligros de la Chilkoot Trail en verano, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/articles/palm-sunday-avalanche.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, la avalancha del Domingo de Ramos en la Chilkoot Trail (3/4/1898)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d8a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "klondike-chilkoot-trail",
+   "lingua": "fr",
+   "base": "cms-gravar/exploradores-w78-1-lugares-1953",
+   "antes_sha256": {
+    "corpo": "6095ff36a646512e64c818ee24d1aa32ae75745873c4f760a0732b9a0e2990c0",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Les ours bruns et les ours noirs se montrent souvent sur le sentier. Faites du bruit, rangez la nourriture et tout ce qui sent dans les casiers des campings et ne mangez jamais dans la tente. Regardez le film sur les ours au Trail Center. Vieux fers, bottes et boîtes sont les pièces d’un musée en plein air : laissez-les où ils sont. Au cimetière de l’avalanche, près de Dyea, parlez bas.</li>",
+     "depois": "<li class=\"ds-li\">Les ours bruns et les ours noirs se montrent souvent sur le sentier. Faites du bruit, rangez la nourriture et tout ce qui sent dans les casiers des campings et ne mangez jamais dans la tente. Regardez le film sur les ours au Trail Center. Vieux fers, bottes et boîtes sont les pièces d’un musée en plein air : laissez-les où ils sont. Au cimetière de l’avalanche, près de Dyea, parlez bas.</li><li class=\"ds-li\">Avalanches : le danger dure jusqu’à la mi-juillet entre Pleasant Camp et le col, et se poursuit du côté canadien, avertissent les deux parcs. Il faut quitter Sheep Camp au lever du jour, avancer vite, ne pas s’arrêter dans les zones d’avalanche et demander aux gardes l’état de la neige. En 1898, une seule journée d’avalanches y a tué des dizaines de personnes.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Moosehide</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Moosehide\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Moosehide</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/lhn-nhs/yt/chilkoot/securite-safety/ete-summer\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parcs Canada, dangers de la Chilkoot Trail en été, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/articles/palm-sunday-avalanche.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, l’avalanche du dimanche des Rameaux sur la Chilkoot Trail (3/4/1898)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1764000",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "grand-teton-national-park",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "45f8c0b3e2dff7be1ae83fd4a10e4abf241928c019cde57483ab9df08afd0320",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Em 2026 o serviço de incêndios listou dez focos no parque, todos muito pequenos. Mesmo assim, houve restrição de fogo a partir de 22 de julho. No verão, olhe o alerta de fumaça. O sinal de celular falha em muitos pontos: baixe o mapa. Em emergência, ligue 911.</li>",
+     "depois": "<li class=\"ds-li\">Em 2026 o serviço de incêndios listou dez focos no parque, todos muito pequenos. Mesmo assim, houve restrição de fogo a partir de 22 de julho. No verão, olhe o alerta de fumaça. O sinal de celular falha em muitos pontos: baixe o mapa. Em emergência, ligue 911.</li><li class=\"ds-li\">Queda e avalanche matam aqui. Segundo o parque, cair em neve íngreme sem conseguir se segurar com a piqueta é a maior causa de morte e ferimento na montanha. Se a trilha tiver neve dura e você não souber usar o equipamento, volte. No inverno e na primavera, esquiadores já morreram em avalanches: veja o boletim em bridgertetonavalanchecenter.org antes de sair do vale.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Grand Teton</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Grand Teton</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/planyourvisit/climb.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, Grand Teton: escalada e montanhismo, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/learn/news/news-release-13-10.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, esquiador morto por avalanche na serra Teton (1/3/2013)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1764000",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "grand-teton-national-park",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "5a958fbde81d591fa6f767628c12d59ac95f8697bcd55e2076dcad58060edff1",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">In 2026 the fire service listed ten fires in the park, all of them very small. Even so, fire restrictions applied from 22 July. In summer, check the smoke alert. Phone signal drops out in many places: download the map. In an emergency, call 911.</li>",
+     "depois": "<li class=\"ds-li\">In 2026 the fire service listed ten fires in the park, all of them very small. Even so, fire restrictions applied from 22 July. In summer, check the smoke alert. Phone signal drops out in many places: download the map. In an emergency, call 911.</li><li class=\"ds-li\">Falls and avalanches kill here. According to the park, a fall on steep snow without being able to stop yourself with an ice axe is the main cause of death and injury in the mountains. If the trail has hard snow and you do not know how to use the gear, turn back. In winter and spring, skiers have died in avalanches: check the bulletin at bridgertetonavalanchecenter.org before leaving the valley.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Grand Teton National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Grand Teton National Park</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/planyourvisit/climb.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, Grand Teton: climbing and mountaineering, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/learn/news/news-release-13-10.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, skier killed by an avalanche in the Teton Range (1/3/2013)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1764000",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "grand-teton-national-park",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "3b1798b4f6c0e8052e0a5c25540879a6086f3ac1a8a6fcdbd6c62c3a1d8a6d51",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En 2026 el servicio de incendios registró diez focos en el parque, todos muy pequeños. Aun así, hubo restricción de fuego desde el 22 de julio. En verano, mira la alerta de humo. La señal del móvil falla en muchos puntos: descarga el mapa. En una emergencia, llama al 911.</li>",
+     "depois": "<li class=\"ds-li\">En 2026 el servicio de incendios registró diez focos en el parque, todos muy pequeños. Aun así, hubo restricción de fuego desde el 22 de julio. En verano, mira la alerta de humo. La señal del móvil falla en muchos puntos: descarga el mapa. En una emergencia, llama al 911.</li><li class=\"ds-li\">Las caídas y las avalanchas matan aquí. Según el parque, caer en nieve empinada sin poder frenar con el piolet es la mayor causa de muerte y heridas en la montaña. Si el sendero tiene nieve dura y no se domina el equipo, hay que volver. En invierno y primavera ya murieron esquiadores en avalanchas: el boletín está en bridgertetonavalanchecenter.org y conviene leerlo antes de salir del valle.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Grand Teton</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Grand Teton</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/planyourvisit/climb.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, Grand Teton: escalada y montañismo, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/learn/news/news-release-13-10.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, esquiador muerto por una avalancha en la sierra Teton (1/3/2013)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1764000",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "grand-teton-national-park",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "9c7b5f1b536cda5614192a2f3153d9d10665b0fa776316b6cd9801831ed76212",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En 2026, le service des incendies a recensé dix feux dans le parc, tous très petits. Il y a pourtant eu des restrictions de feu à partir du 22 juillet. L’été, regardez l’alerte fumée. Le réseau mobile manque à beaucoup d’endroits : téléchargez la carte. En cas d’urgence, appelez le 911.</li>",
+     "depois": "<li class=\"ds-li\">En 2026, le service des incendies a recensé dix feux dans le parc, tous très petits. Il y a pourtant eu des restrictions de feu à partir du 22 juillet. L’été, regardez l’alerte fumée. Le réseau mobile manque à beaucoup d’endroits : téléchargez la carte. En cas d’urgence, appelez le 911.</li><li class=\"ds-li\">Les chutes et les avalanches tuent ici. Selon le parc, tomber sur une neige raide sans pouvoir s’arrêter avec le piolet est la première cause de mort et de blessure en montagne. Si le sentier est couvert de neige dure et que vous ne maîtrisez pas le matériel, faites demi-tour. En hiver et au printemps, des skieurs sont morts dans des avalanches : lisez le bulletin sur bridgertetonavalanchecenter.org avant de quitter la vallée.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national de Grand Teton</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Grand_Teton_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national de Grand Teton</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/planyourvisit/climb.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, Grand Teton : escalade et alpinisme, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grte/learn/news/news-release-13-10.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, skieur tué par une avalanche dans la chaîne Teton (1/3/2013)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d94",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "skellig-michael",
+   "lingua": "pt",
+   "base": "cms-gravar/lote10-3-0937+fila",
+   "antes_sha256": {
+    "corpo": "ecfb4d0434e94d8f8cba554b746db5e1079ea38b37a94b3625f2f75d2384d1fc",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">O OPW manda levar comida e bebida para o dia todo. O guia oficial de 2020 fala em um banheiro na ilha, mas não conte com ele: vá antes de embarcar. É um lugar santo para muita gente: fale baixo, não mexa em pedra nenhuma e traga o lixo de volta. Drone é proibido. Emergência: 112 ou 999. No mar, peça a guarda costeira.</li>",
+     "depois": "<li class=\"ds-li\">O OPW manda levar comida e bebida para o dia todo. O guia oficial de 2020 fala em um banheiro na ilha, mas não conte com ele: vá antes de embarcar. É um lugar santo para muita gente: fale baixo, não mexa em pedra nenhuma e traga o lixo de volta. Drone é proibido. Emergência: 112 ou 999. No mar, peça a guarda costeira.</li><li class=\"ds-li\">O desembarque também é perigoso. Não há porto: o barco sobe e desce com a onda, e se passa dele para um cais molhado. O OPW avisa que, com mar ruim, essa passagem pode causar ferimento grave ou morte. Só se mexa quando o marinheiro mandar, com as duas mãos livres e o colete vestido. O acesso depende do mar, e às vezes ninguém desembarca. Não insista, e guarde um dia de folga.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: estrada R565, de Portmagee a Valentia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: estrada R565, de Portmagee a Valentia</a></p><p class=\"dw-small\"><a href=\"https://heritageireland.ie/assets/uploads/2020/03/7147-OPW-SkelligMichael-A5-visitor-guide_ENG_v8_spreads.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OPW, guia de segurança de Skellig Michael (2020), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d94",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "skellig-michael",
+   "lingua": "en",
+   "base": "cms-gravar/lote10-3-0937+fila",
+   "antes_sha256": {
+    "corpo": "c75402d97f9a1e665b5d4f57997c6221fbebffaa001af9329d29eefe3b5b79b0",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The OPW tells you to bring food and drink for the whole day. The official guide of 2020 mentions a toilet on the island, but do not count on it: go before you board. It is a holy place for many people: speak softly, move no stone and take your rubbish back. Drones are forbidden. Emergency: 112 or 999. At sea, ask for the Coast Guard.</li>",
+     "depois": "<li class=\"ds-li\">The OPW tells you to bring food and drink for the whole day. The official guide of 2020 mentions a toilet on the island, but do not count on it: go before you board. It is a holy place for many people: speak softly, move no stone and take your rubbish back. Drones are forbidden. Emergency: 112 or 999. At sea, ask for the Coast Guard.</li><li class=\"ds-li\">The landing is dangerous too. There is no harbour: the boat rises and falls with the swell, and you step from it onto a wet pier. The OPW warns that in bad seas this step can cause serious injury or death. Move only when the boatman tells you to, with both hands free and your life jacket on. Access depends on the sea, and sometimes nobody lands. Do not insist, and keep a spare day.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: R565 road, Portmagee and Valentia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: R565 road, Portmagee and Valentia</a></p><p class=\"dw-small\"><a href=\"https://heritageireland.ie/assets/uploads/2020/03/7147-OPW-SkelligMichael-A5-visitor-guide_ENG_v8_spreads.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OPW, Skellig Michael site and safety guide (2020), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d94",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "skellig-michael",
+   "lingua": "es",
+   "base": "cms-gravar/lote10-3-0937+fila",
+   "antes_sha256": {
+    "corpo": "f5c759a5cbc0fa8a331c0ad627770041913cdcdf904be49f42ae8fa51634e617",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">El OPW pide llevar comida y bebida para todo el día. La guía oficial de 2020 habla de un baño en la isla, pero no cuentes con él: ve antes de embarcar. Es un lugar santo para mucha gente: habla bajo, no muevas ninguna piedra y llévate tu basura. Los drones están prohibidos. Emergencias: 112 o 999. En el mar, pide la guardia costera.</li>",
+     "depois": "<li class=\"ds-li\">El OPW pide llevar comida y bebida para todo el día. La guía oficial de 2020 habla de un baño en la isla, pero no cuentes con él: ve antes de embarcar. Es un lugar santo para mucha gente: habla bajo, no muevas ninguna piedra y llévate tu basura. Los drones están prohibidos. Emergencias: 112 o 999. En el mar, pide la guardia costera.</li><li class=\"ds-li\">El desembarco también es peligroso. No hay puerto: el barco sube y baja con la ola, y se pasa de él a un muelle mojado. La OPW advierte de que, con mala mar, ese paso puede causar heridas graves o la muerte. Hay que moverse solo cuando el marinero lo diga, con las dos manos libres y el chaleco puesto. El acceso depende del mar, y a veces no desembarca nadie. No hay que insistir, y conviene guardar un día libre.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: carretera R565, Portmagee y Valentia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: carretera R565, Portmagee y Valentia</a></p><p class=\"dw-small\"><a href=\"https://heritageireland.ie/assets/uploads/2020/03/7147-OPW-SkelligMichael-A5-visitor-guide_ENG_v8_spreads.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OPW, guía de seguridad de Skellig Michael (2020), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d94",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "skellig-michael",
+   "lingua": "fr",
+   "base": "cms-gravar/lote10-3-0937+fila",
+   "antes_sha256": {
+    "corpo": "f5873d9ce709f6ac6ecd674c294a5929e15628662d74f476538e01c1fc6cd0ec",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">L’OPW demande d’apporter à manger et à boire pour toute la journée. Le guide officiel de 2020 parle de toilettes sur l’île, mais n’y comptez pas : prenez vos précautions avant d’embarquer. C’est un lieu saint pour beaucoup de gens : parlez bas, ne déplacez aucune pierre et remportez vos déchets. Les drones sont interdits. Urgences : 112 ou 999. En mer, demandez les garde-côtes.</li>",
+     "depois": "<li class=\"ds-li\">L’OPW demande d’apporter à manger et à boire pour toute la journée. Le guide officiel de 2020 parle de toilettes sur l’île, mais n’y comptez pas : prenez vos précautions avant d’embarquer. C’est un lieu saint pour beaucoup de gens : parlez bas, ne déplacez aucune pierre et remportez vos déchets. Les drones sont interdits. Urgences : 112 ou 999. En mer, demandez les garde-côtes.</li><li class=\"ds-li\">Le débarquement est dangereux lui aussi. Il n’y a pas de port : le bateau monte et descend avec la houle, et l’on passe de là sur un quai mouillé. L’OPW avertit que, par mauvaise mer, ce passage peut causer des blessures graves ou la mort. Ne bougez que lorsque le marin le dit, les deux mains libres et le gilet enfilé. L’accès dépend de la mer, et parfois personne ne débarque. N’insistez pas, et gardez une journée de réserve.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : route R565, Portmagee et Valentia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/R565_road_(Ireland)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : route R565, Portmagee et Valentia</a></p><p class=\"dw-small\"><a href=\"https://heritageireland.ie/assets/uploads/2020/03/7147-OPW-SkelligMichael-A5-visitor-guide_ENG_v8_spreads.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OPW, guide de sécurité de Skellig Michael (2020), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b05299",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bounty-bay-pitcairn",
+   "lingua": "pt",
+   "base": "cms-gravar/e149-bounty-bay-1648+fila",
+   "antes_sha256": {
+    "corpo": "7ffb0fe30cc30eb6c38a3e1a7f0f7834522d19cf3df8a9a9f10c0dea0f009fb4",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Levar menores de 16 anos exige autorização prévia da imigração. Para mais de 14 dias, é um pedido por criança. Escreva antes de reservar. Também é proibido trazer álcool sem licença e mel. Não há rede de celular.</li>",
+     "depois": "<li class=\"ds-li\">Levar menores de 16 anos exige autorização prévia da imigração. Para mais de 14 dias, é um pedido por criança. Escreva antes de reservar. Também é proibido trazer álcool sem licença e mel. Não há rede de celular.</li><li class=\"ds-li\">O desembarque é o momento mais delicado. Não há porto nem recife que segure a onda: passa-se do navio para um barco comprido, que sobe e desce. O governo britânico avisa que isso é difícil com tempo ruim, sobretudo para quem tem pouca mobilidade. Use o colete, espere a ordem da tripulação e deixe as mãos livres. Se o mar estiver bravo, o desembarque pode atrasar: tenha dias de folga.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Ilhas Pitcairn, áreas, clima e coordenadas</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Ilhas Pitcairn, áreas, clima e coordenadas</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Pitcairn: segurança e desembarque (27/3/2025), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b05299",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bounty-bay-pitcairn",
+   "lingua": "en",
+   "base": "cms-gravar/e149-bounty-bay-1648+fila",
+   "antes_sha256": {
+    "corpo": "1d91173219af24e491f4451fc8005331a8eca3aee3fc96afe02906bb31c7193b",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Bringing anyone under 16 requires prior authorisation from immigration. For more than 14 days, it is one application per child. Write before you book. Bringing in alcohol without a licence is also banned, and so is honey. There is no mobile network.</li>",
+     "depois": "<li class=\"ds-li\">Bringing anyone under 16 requires prior authorisation from immigration. For more than 14 days, it is one application per child. Write before you book. Bringing in alcohol without a licence is also banned, and so is honey. There is no mobile network.</li><li class=\"ds-li\">The landing is the most delicate moment. There is no harbour and no reef to hold back the swell: you pass from the ship to a longboat that rises and falls. The British government warns that this is hard in bad weather, above all for people with limited mobility. Wear the life jacket, wait for the crew’s order and keep your hands free. If the sea is rough, the landing may be delayed: keep spare days.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Pitcairn Islands, areas, climate and coordinates</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Pitcairn Islands, areas, climate and coordinates</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Pitcairn: safety and landing (27/3/2025), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b05299",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bounty-bay-pitcairn",
+   "lingua": "es",
+   "base": "cms-gravar/e149-bounty-bay-1648+fila",
+   "antes_sha256": {
+    "corpo": "8b36a8f3d96d5769d93062865cf7c16af9b0f7a27a169290d152eb5df2f5ebaf",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Llevar a menores de 16 años exige autorización previa de inmigración. Para más de 14 días, es una solicitud por cada niño. Escribe antes de reservar. También está prohibido llevar alcohol sin licencia y miel. No hay red de telefonía móvil.</li>",
+     "depois": "<li class=\"ds-li\">Llevar a menores de 16 años exige autorización previa de inmigración. Para más de 14 días, es una solicitud por cada niño. Escribe antes de reservar. También está prohibido llevar alcohol sin licencia y miel. No hay red de telefonía móvil.</li><li class=\"ds-li\">El desembarco es el momento más delicado. No hay puerto ni arrecife que frene la ola: se pasa del barco a una lancha larga, que sube y baja. El gobierno británico advierte de que eso es difícil con mal tiempo, sobre todo para quien tiene poca movilidad. Hay que usar el chaleco, esperar la orden de la tripulación y tener las manos libres. Si el mar está bravo, el desembarco puede retrasarse: conviene tener días libres.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Islas Pitcairn, superficies, clima y coordenadas</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Islas Pitcairn, superficies, clima y coordenadas</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Pitcairn: seguridad y desembarco (27/3/2025), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b05299",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bounty-bay-pitcairn",
+   "lingua": "fr",
+   "base": "cms-gravar/e149-bounty-bay-1648+fila",
+   "antes_sha256": {
+    "corpo": "6f8696c323956deaa0cdad1e34c5ef7f1fd2ded2641aff6ba1753ebbe8a3334f",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Venir avec un mineur de moins de 16 ans exige une autorisation préalable de l’immigration. Au-delà de 14 jours, il faut une demande par enfant. Écrivez avant de réserver. Il est aussi interdit d’apporter de l’alcool sans licence et du miel. Il n’y a pas de réseau mobile.</li>",
+     "depois": "<li class=\"ds-li\">Venir avec un mineur de moins de 16 ans exige une autorisation préalable de l’immigration. Au-delà de 14 jours, il faut une demande par enfant. Écrivez avant de réserver. Il est aussi interdit d’apporter de l’alcool sans licence et du miel. Il n’y a pas de réseau mobile.</li><li class=\"ds-li\">Le débarquement est le moment le plus délicat. Il n’y a ni port ni récif pour casser la houle : on passe du navire à une longue barque qui monte et descend. Le gouvernement britannique avertit que c’est difficile par mauvais temps, surtout pour les personnes à mobilité réduite. Portez le gilet, attendez l’ordre de l’équipage et gardez les mains libres. Si la mer est forte, le débarquement peut être retardé : prévoyez des jours de réserve.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : îles Pitcairn, superficies, climat et coordonnées</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pitcairn_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : îles Pitcairn, superficies, climat et coordonnées</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pitcairn-island/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Pitcairn : sécurité et débarquement (27/3/2025), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7d1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aoraki-mount-cook",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "cd6e9f94120fb37bfb03ee03f0f7d580c585ee38e237e7bc8a4341a79341f435"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Fazer fogo é proibido o ano todo. Cães e drones de lazer também não entram. Não deixe coisas à vista no carro. Em emergência, ligue 111 e peça a polícia.</li>",
+     "depois": "<li class=\"ds-li\">Fazer fogo é proibido o ano todo. Cães e drones de lazer também não entram. Não deixe coisas à vista no carro. Em emergência, ligue 111 e peça a polícia.</li><li class=\"ds-li\">Na rota do Mueller Hut, o perigo é a queda. O trecho final é uma encosta de cascalho solto, e a parte baixa da crista costuma ter gelo de manhã. O DOC manda descer devagar e só seguir além do Mount Ollivier com experiência. De abril a meados de novembro o risco de avalanche ali é considerável, e pode haver avalanche em qualquer mês. Sem prática, piqueta, crampons e equipamento de avalanche, fique nas trilhas do vale.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: geleira Tasman</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: geleira Tasman</a></p><p class=\"dw-small\"><a href=\"https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/mueller-hut-route/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DOC (Nova Zelândia), rota do Mueller Hut, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7d1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aoraki-mount-cook",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "27fad1bfd700b1de73ad9c03c0569ddc1584c2604556c195760c953cb17cc0f6"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Fires are banned all year. Dogs and recreational drones are not allowed either. Do not leave things in view in your car. In an emergency, call 111 and ask for Police.</li>",
+     "depois": "<li class=\"ds-li\">Fires are banned all year. Dogs and recreational drones are not allowed either. Do not leave things in view in your car. In an emergency, call 111 and ask for Police.</li><li class=\"ds-li\">On the Mueller Hut route, the danger is falling. The last stretch is a slope of loose gravel, and the lower ridge often has ice in the morning. DOC says to come down slowly and to go beyond Mount Ollivier only with experience. From April to mid-November the avalanche danger there is considerable, and avalanches are possible in any month. Without experience, an ice axe, crampons and avalanche gear, stay on the valley tracks.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Tasman Glacier</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Tasman Glacier</a></p><p class=\"dw-small\"><a href=\"https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/mueller-hut-route/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DOC (New Zealand), Mueller Hut Route, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7d1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aoraki-mount-cook",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "d813e884c53636273c9595573ba9fa265d2773ab8e1cbdaf9668dbc53c6f743b"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Hacer fuego está prohibido todo el año. Tampoco entran perros ni drones de ocio. No dejes cosas a la vista en el coche. En una emergencia, llama al 111 y pide la policía.</li>",
+     "depois": "<li class=\"ds-li\">Hacer fuego está prohibido todo el año. Tampoco entran perros ni drones de ocio. No dejes cosas a la vista en el coche. En una emergencia, llama al 111 y pide la policía.</li><li class=\"ds-li\">En la ruta del Mueller Hut, el peligro es la caída. El tramo final es una ladera de grava suelta, y la parte baja de la cresta suele tener hielo por la mañana. El DOC manda bajar despacio y seguir más allá del Mount Ollivier solo con experiencia. De abril a mediados de noviembre el riesgo de avalancha allí es considerable, y puede haber avalanchas en cualquier mes. Sin experiencia, piolet, crampones y equipo de avalancha, lo mejor es quedarse en los senderos del valle.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: glaciar Tasman</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: glaciar Tasman</a></p><p class=\"dw-small\"><a href=\"https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/mueller-hut-route/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DOC (Nueva Zelanda), ruta del Mueller Hut, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7d1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aoraki-mount-cook",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "0dbd788eee840fe1f0d1800a891142cfb361f3a96a54b6455a54c965cea8d503"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Le feu est interdit toute l’année. Les chiens et les drones de loisir aussi. Ne laissez rien de visible dans la voiture. En cas d’urgence, appelez le 111 et demandez la police.</li>",
+     "depois": "<li class=\"ds-li\">Le feu est interdit toute l’année. Les chiens et les drones de loisir aussi. Ne laissez rien de visible dans la voiture. En cas d’urgence, appelez le 111 et demandez la police.</li><li class=\"ds-li\">Sur l’itinéraire de Mueller Hut, le danger est la chute. La dernière partie est une pente de gravier instable, et le bas de la crête est souvent verglacé le matin. Le DOC demande de descendre lentement et de ne continuer au-delà du Mount Ollivier qu’avec de l’expérience. D’avril à la mi-novembre, le risque d’avalanche y est considérable, et une avalanche est possible en toute saison. Sans expérience, piolet, crampons ni matériel d’avalanche, restez sur les sentiers de la vallée.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : glacier Tasman</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasman_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : glacier Tasman</a></p><p class=\"dw-small\"><a href=\"https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/mueller-hut-route/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DOC (Nouvelle-Zélande), itinéraire de Mueller Hut, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff978",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arches-canyonlands-moab",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "11d5ce9dda6c5abb17ee21a2589d92d160eb69da9da28d7baf488ca380559c36",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Na White Rim não há água, e um reboque pode passar de 1.000 dólares. Em novembro de 2026 o parque pedia para evitar o lado oeste, por lama e areia movediça, e várias estradas de terra de Needles estavam fechadas ou intransitáveis. Veja a página de estradas antes de sair. Não suba nos arcos. Em emergência, ligue 911.</li>",
+     "depois": "<li class=\"ds-li\">Na White Rim não há água, e um reboque pode passar de 1.000 dólares. Em novembro de 2026 o parque pedia para evitar o lado oeste, por lama e areia movediça, e várias estradas de terra de Needles estavam fechadas ou intransitáveis. Veja a página de estradas antes de sair. Não suba nos arcos. Em emergência, ligue 911.</li><li class=\"ds-li\">Quedas também matam. Em outubro de 2024, um homem de 68 anos morreu ao cair cerca de 9 metros na trilha Devils Garden, segundo o parque. O arenito escorrega quando está molhado ou com areia, solta pedaços, e subir é mais fácil do que descer. Fique longe das beiradas, segure as crianças e não suba onde você não consegue voltar.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Delicate Arch</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Delicate Arch</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/arch/learn/news/news10092024.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, morte por queda na trilha Devils Garden (9/10/2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff978",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arches-canyonlands-moab",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "c52061b84b4a85b7e5a1b59c67e085bc6c77cef24a833717f548141595abd30b",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">On the White Rim there is no water, and a tow can cost more than $1,000. In November 2026 the park advised against the west side because of mud and quicksand, and several dirt roads in the Needles were closed or impassable. Check the roads page before leaving. Do not climb on the arches. In an emergency, call 911.</li>",
+     "depois": "<li class=\"ds-li\">On the White Rim there is no water, and a tow can cost more than $1,000. In November 2026 the park advised against the west side because of mud and quicksand, and several dirt roads in the Needles were closed or impassable. Check the roads page before leaving. Do not climb on the arches. In an emergency, call 911.</li><li class=\"ds-li\">Falls kill too. In October 2024, a 68-year-old man died after falling about 9 metres on the Devils Garden trail, according to the park. Sandstone is slippery when wet or sandy, it crumbles, and climbing up is easier than climbing down. Keep away from the edges, hold on to children and do not climb where you cannot get back.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Delicate Arch</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Delicate Arch</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/arch/learn/news/news10092024.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, fatal fall on the Devils Garden trail (9/10/2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff978",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arches-canyonlands-moab",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "d9d517fb30f7309e4b698cabce2524b78ebba35e095c99056c2a109ab5f00a82",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En White Rim no hay agua, y una grúa puede pasar de 1000 dólares. En noviembre de 2026 el parque pedía evitar el lado oeste, por barro y arenas movedizas, y varias pistas de tierra de Needles estaban cerradas o intransitables. Mira la página de carreteras antes de salir. No te subas a los arcos. En una emergencia, llama al 911.</li>",
+     "depois": "<li class=\"ds-li\">En White Rim no hay agua, y una grúa puede pasar de 1000 dólares. En noviembre de 2026 el parque pedía evitar el lado oeste, por barro y arenas movedizas, y varias pistas de tierra de Needles estaban cerradas o intransitables. Mira la página de carreteras antes de salir. No te subas a los arcos. En una emergencia, llama al 911.</li><li class=\"ds-li\">Las caídas también matan. En octubre de 2024, un hombre de 68 años murió al caer unos 9 metros en el sendero Devils Garden, según el parque. La arenisca resbala cuando está mojada o con arena, se deshace, y subir es más fácil que bajar. Hay que mantenerse lejos de los bordes, sujetar a los niños y no subir por donde no se pueda volver.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Delicate Arch</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Delicate Arch</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/arch/learn/news/news10092024.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, muerte por caída en el sendero Devils Garden (9/10/2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff978",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arches-canyonlands-moab",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-02-2026-12-25-171744 +galeria",
+   "antes_sha256": {
+    "corpo": "622f7e9ef937d2a6a91f541fe67b43be2771a1fd868f001a73f48128a7cb6523",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sur White Rim, il n’y a pas d’eau, et un remorquage peut dépasser 1 000 dollars. En novembre 2026, le parc demandait d’éviter le côté ouest, à cause de la boue et des sables mouvants, et plusieurs pistes de Needles étaient fermées ou impraticables. Consultez la page des routes avant de partir. Ne grimpez pas sur les arches. En cas d’urgence, appelez le 911.</li>",
+     "depois": "<li class=\"ds-li\">Sur White Rim, il n’y a pas d’eau, et un remorquage peut dépasser 1 000 dollars. En novembre 2026, le parc demandait d’éviter le côté ouest, à cause de la boue et des sables mouvants, et plusieurs pistes de Needles étaient fermées ou impraticables. Consultez la page des routes avant de partir. Ne grimpez pas sur les arches. En cas d’urgence, appelez le 911.</li><li class=\"ds-li\">Les chutes tuent aussi. En octobre 2024, un homme de 68 ans est mort après une chute d’environ 9 mètres sur le sentier Devils Garden, selon le parc. Le grès glisse lorsqu’il est mouillé ou couvert de sable, il s’effrite, et monter est plus facile que redescendre. Restez loin des bords, tenez les enfants et ne montez pas là d’où vous ne pourriez pas revenir.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Delicate Arch</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Delicate_Arch\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Delicate Arch</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/arch/learn/news/news10092024.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, chute mortelle sur le sentier Devils Garden (9/10/2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0854434053470741acb0c6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "yosemite-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "7af4d7a1d02ff31d441000618935109f991d3355b5aa4050031f92929149431a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>Os Estados Unidos não dão nível de aviso para o próprio país. O Reino Unido não desaconselha nenhuma área, mas diz que tentativas de atentado são muito prováveis no país (página de 20 de novembro de 2026). Brasileiros precisam de visto de turista antes de viajar: a taxa é de 185 dólares e, em geral, há entrevista. Uma lei criou mais 250 dólares, e as fontes divergem sobre quem já paga: pergunte ao consulado. Portugueses, espanhóis, franceses e britânicos usam o ESTA, a 40,62 dólares. Desde 3 de novembro de 2026, quem voa para o país assina um formulário sobre passagem recente pela República Democrática do Congo, por causa do ebola. Confira tudo de novo antes de comprar a passagem. Emergência: 911.</p></div></div>",
+     "depois": "<p class='dw-card-p'>Os Estados Unidos não dão nível de aviso para o próprio país. O Reino Unido não desaconselha nenhuma área, mas diz que tentativas de atentado são muito prováveis no país (página de 20 de novembro de 2026). Brasileiros precisam de visto de turista antes de viajar: a taxa é de 185 dólares e, em geral, há entrevista. Uma lei criou mais 250 dólares, e as fontes divergem sobre quem já paga: pergunte ao consulado. Portugueses, espanhóis, franceses e britânicos usam o ESTA, a 40,62 dólares. Desde 3 de novembro de 2026, quem voa para o país assina um formulário sobre passagem recente pela República Democrática do Congo, por causa do ebola. Confira tudo de novo antes de comprar a passagem. Emergência: 911.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Queda de pedras</h3><p class='dw-card-p'>Pedras caem dos paredões do vale em qualquer época, em média uma vez a cada cinco dias. Até 2020, foram 16 mortes e mais de cem feridos, segundo o parque. Não pare nem descanse ao pé dos paredões. Se estiver no fundo do vale e vir uma queda, afaste-se depressa do paredão, em direção ao centro do vale. Se estiver ao pé do paredão e as pedras caírem de cima, proteja-se atrás da pedra grande mais próxima e saia dali assim que parar.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Informações práticas conferidas em 26 de novembro de 2026. Taxas, estradas, permissões e regras mudam a cada temporada; confirme no site do NPS antes de viajar. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class='dw-p'>Informações práticas conferidas em 26 de novembro de 2026. Taxas, estradas, permissões e regras mudam a cada temporada; confirme no site do NPS antes de viajar. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite deixa de exigir reservas em 2026 (19/02/2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite deixa de exigir reservas em 2026 (19/02/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/yose/learn/nature/rockfall.htm' class='dw-link' target='_blank' rel='noopener'>NPS, queda de pedras em Yosemite, consultado em 26/12/2026</a></p><p class='dw-small'><a href='https://www.nps.gov/places/000/geology-tour-rockfall-hazards-stop-6.htm' class='dw-link' target='_blank' rel='noopener'>NPS, mortes e feridos por queda de pedras em Yosemite (até 2020)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0854434053470741acb0c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "yosemite-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "d8401659996d83030c8f1fe42ba283eaf556d50c90b47f626b2457fee05605d8",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>The United States gives no advisory level for itself. The United Kingdom advises against no area, but says attempted attacks are very likely in the country (page dated November 20, 2026). Brazilians need a tourist visa before travelling: the fee is $185 and there is usually an interview. A law added another $250, and sources disagree on who already pays it: ask the consulate. British, French, Spanish and Portuguese visitors use the ESTA, at $40.62. Since November 3, 2026, anyone flying to the country signs a form about recent travel in the Democratic Republic of the Congo, because of Ebola. Check everything again before you buy a ticket. Emergencies: 911.</p></div></div>",
+     "depois": "<p class='dw-card-p'>The United States gives no advisory level for itself. The United Kingdom advises against no area, but says attempted attacks are very likely in the country (page dated November 20, 2026). Brazilians need a tourist visa before travelling: the fee is $185 and there is usually an interview. A law added another $250, and sources disagree on who already pays it: ask the consulate. British, French, Spanish and Portuguese visitors use the ESTA, at $40.62. Since November 3, 2026, anyone flying to the country signs a form about recent travel in the Democratic Republic of the Congo, because of Ebola. Check everything again before you buy a ticket. Emergencies: 911.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Rockfall</h3><p class='dw-card-p'>Rocks fall from the valley walls at any time of year, on average once every five days. Up to 2020 there were 16 deaths and more than a hundred injuries, according to the park. Do not stop or rest at the foot of the cliffs. If you are on the valley floor and see a rockfall, move quickly away from the cliff, toward the center of the valley. If you are at the foot of the cliff and rocks fall from above, shelter behind the nearest large boulder and leave as soon as it stops.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Practical information checked on November 26, 2026. Fees, roads, permits and rules change every season; confirm on the NPS website before you travel. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Practical information checked on November 26, 2026. Fees, roads, permits and rules change every season; confirm on the NPS website before you travel. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite drops reservation requirement for 2026 (19/02/2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite drops reservation requirement for 2026 (19/02/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/yose/learn/nature/rockfall.htm' class='dw-link' target='_blank' rel='noopener'>NPS, rockfall in Yosemite, checked 26/12/2026</a></p><p class='dw-small'><a href='https://www.nps.gov/places/000/geology-tour-rockfall-hazards-stop-6.htm' class='dw-link' target='_blank' rel='noopener'>NPS, deaths and injuries from rockfall in Yosemite (up to 2020)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0854434053470741acb0c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "yosemite-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "50bbfa0cd783a38b837cfc79457c94cae791f981e0bca1a0d4e46ff1d1178ee7",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>Estados Unidos no da nivel de aviso para su propio país. El Reino Unido no desaconseja ninguna zona, pero dice que los intentos de atentado son muy probables en el país (página del 20 de noviembre de 2026). Los brasileños necesitan visado de turista antes de viajar: la tasa es de 185 dólares y, en general, hay entrevista. Una ley creó otros 250 dólares, y las fuentes no coinciden en quién los paga ya: pregunta en el consulado. Españoles, franceses, portugueses y británicos usan el ESTA, a 40,62 dólares. Desde el 3 de noviembre de 2026, quien vuela al país firma un formulario sobre estancias recientes en la República Democrática del Congo, por el ébola. Compruébalo todo otra vez antes de comprar el billete. Emergencias: 911.</p></div></div>",
+     "depois": "<p class='dw-card-p'>Estados Unidos no da nivel de aviso para su propio país. El Reino Unido no desaconseja ninguna zona, pero dice que los intentos de atentado son muy probables en el país (página del 20 de noviembre de 2026). Los brasileños necesitan visado de turista antes de viajar: la tasa es de 185 dólares y, en general, hay entrevista. Una ley creó otros 250 dólares, y las fuentes no coinciden en quién los paga ya: pregunta en el consulado. Españoles, franceses, portugueses y británicos usan el ESTA, a 40,62 dólares. Desde el 3 de noviembre de 2026, quien vuela al país firma un formulario sobre estancias recientes en la República Democrática del Congo, por el ébola. Compruébalo todo otra vez antes de comprar el billete. Emergencias: 911.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Caída de piedras</h3><p class='dw-card-p'>Caen piedras de los paredones del valle en cualquier época, en promedio una vez cada cinco días. Hasta 2020 hubo 16 muertes y más de cien heridos, según el parque. No hay que parar ni descansar al pie de los paredones. Si se ve una caída desde el fondo del valle, hay que alejarse rápido del paredón, hacia el centro del valle. Si se está al pie del paredón y las piedras caen desde arriba, hay que protegerse tras la roca grande más cercana y salir de allí en cuanto pare.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Información práctica comprobada el 26 de noviembre de 2026. Las tarifas, las carreteras, los permisos y las normas cambian cada temporada; confírmalos en el sitio web del NPS antes de viajar. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información práctica comprobada el 26 de noviembre de 2026. Las tarifas, las carreteras, los permisos y las normas cambian cada temporada; confírmalos en el sitio web del NPS antes de viajar. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite deja de exigir reservas en 2026 (19/02/2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite deja de exigir reservas en 2026 (19/02/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/yose/learn/nature/rockfall.htm' class='dw-link' target='_blank' rel='noopener'>NPS, caída de rocas en Yosemite, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://www.nps.gov/places/000/geology-tour-rockfall-hazards-stop-6.htm' class='dw-link' target='_blank' rel='noopener'>NPS, muertes y heridos por caída de rocas en Yosemite (hasta 2020)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0854434053470741acb0c6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "yosemite-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2c-2-1403+fila",
+   "antes_sha256": {
+    "corpo": "c15bcc4b745c624bd3771d6e46f6e43d478653c1c43da85a649266eb690e7208",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>Les États-Unis ne donnent pas de niveau d’avis pour leur propre pays. Le Royaume-Uni ne déconseille aucune zone, mais dit que des tentatives d’attentat sont très probables dans le pays (page du 20 novembre 2026). Les Brésiliens ont besoin d’un visa de tourisme avant de partir : les frais sont de 185 dollars, avec en général un entretien. Une loi a ajouté 250 dollars, et les sources divergent sur ceux qui les paient déjà : demandez au consulat. Français, Espagnols, Portugais et Britanniques utilisent l’ESTA, à 40,62 dollars. Depuis le 3 novembre 2026, toute personne qui prend l’avion pour le pays signe un formulaire sur un séjour récent en République démocratique du Congo, à cause d’Ebola. Revérifiez tout avant d’acheter le billet. Urgences : 911.</p></div></div>",
+     "depois": "<p class='dw-card-p'>Les États-Unis ne donnent pas de niveau d’avis pour leur propre pays. Le Royaume-Uni ne déconseille aucune zone, mais dit que des tentatives d’attentat sont très probables dans le pays (page du 20 novembre 2026). Les Brésiliens ont besoin d’un visa de tourisme avant de partir : les frais sont de 185 dollars, avec en général un entretien. Une loi a ajouté 250 dollars, et les sources divergent sur ceux qui les paient déjà : demandez au consulat. Français, Espagnols, Portugais et Britanniques utilisent l’ESTA, à 40,62 dollars. Depuis le 3 novembre 2026, toute personne qui prend l’avion pour le pays signe un formulaire sur un séjour récent en République démocratique du Congo, à cause d’Ebola. Revérifiez tout avant d’acheter le billet. Urgences : 911.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Chutes de pierres</h3><p class='dw-card-p'>Des pierres tombent des parois de la vallée en toute saison, en moyenne une fois tous les cinq jours. Jusqu’en 2020, on comptait 16 morts et plus de cent blessés, selon le parc. Ne vous arrêtez pas et ne vous reposez pas au pied des parois. Si vous voyez une chute depuis le fond de la vallée, éloignez-vous vite de la paroi, vers le centre de la vallée. Si vous êtes au pied de la paroi et que les pierres tombent d’en haut, abritez-vous derrière le gros rocher le plus proche et partez dès que cela cesse.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Informations pratiques vérifiées le 26 novembre 2026. Les tarifs, les routes, les permis et les règles changent à chaque saison ; vérifiez sur le site du NPS avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class='dw-p'>Informations pratiques vérifiées le 26 novembre 2026. Les tarifs, les routes, les permis et les règles changent à chaque saison ; vérifiez sur le site du NPS avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite n’exige plus de réservation en 2026 (19/02/2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.axios.com/local/san-francisco/2026/02/19/bay-area-yosemite-no-reservations-summer-2026-national-park-staffing-cuts-traffic' rel='noopener' class='dw-link'>Axios, Yosemite n’exige plus de réservation en 2026 (19/02/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/yose/learn/nature/rockfall.htm' class='dw-link' target='_blank' rel='noopener'>NPS, chutes de pierres à Yosemite, consulté le 26/12/2026</a></p><p class='dw-small'><a href='https://www.nps.gov/places/000/geology-tour-rockfall-hazards-stop-6.htm' class='dw-link' target='_blank' rel='noopener'>NPS, morts et blessés par chutes de pierres à Yosemite (jusqu’en 2020)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ae7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jasper-national-park",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "c49847e0a70bff0c8c226eb8a76832947e8783554dab0cf87662e7e8b18ac1d4",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">O número de emergência é 911, mas na Icefields Parkway não há sinal no meio do caminho. Avise alguém do seu roteiro. No verão, veja os alertas de fogo e de fumaça todo dia. Na área queimada, respeite as trilhas fechadas.</li>",
+     "depois": "<li class=\"ds-li\">O número de emergência é 911, mas na Icefields Parkway não há sinal no meio do caminho. Avise alguém do seu roteiro. No verão, veja os alertas de fogo e de fumaça todo dia. Na área queimada, respeite as trilhas fechadas.</li><li class=\"ds-li\">O frio mata. No alto, a temperatura pode cair a 40 graus negativos até em março, e neve e gelo são possíveis em qualquer mês, segundo o parque. Vista camadas, leve gorro, luvas e roupa seca. Tremor, mãos desajeitadas e confusão são sinais de hipotermia: abrigue e aqueça a pessoa e peça socorro. Com neve na encosta pode haver avalanche: veja avalanche.ca antes de sair da estrada.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: geleira Athabasca</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: geleira Athabasca</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/securite-safety\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: segurança fora da estrada, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/skirandonee-skitour\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: esqui de montanha, frio e boletim de avalanche, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ae7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jasper-national-park",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "e728523efd1fdba3ba7483e9d239998c3c0b75569af04275df8fe0b395f8ae76",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The emergency number is 911, but there is no signal along the middle of the Icefields Parkway. Tell someone your route. In summer, check fire and smoke alerts every day. In the burned area, respect closed trails.</li>",
+     "depois": "<li class=\"ds-li\">The emergency number is 911, but there is no signal along the middle of the Icefields Parkway. Tell someone your route. In summer, check fire and smoke alerts every day. In the burned area, respect closed trails.</li><li class=\"ds-li\">Cold kills. High up, the temperature can fall to minus 40 degrees even in March, and snow and freezing weather are possible in any month, according to the park. Wear layers and carry a hat, gloves and dry clothes. Shivering, clumsy hands and confusion are signs of hypothermia: shelter and warm the person and get help. Wherever there is snow on a slope there can be an avalanche: check avalanche.ca before leaving the road.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Athabasca Glacier</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Athabasca Glacier</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/securite-safety\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: backcountry safety, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/skirandonee-skitour\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: ski touring, cold and avalanche bulletin, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ae7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jasper-national-park",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "288b44824375ff871fe08ca3e5a7022e7712269a81cfbfefbf997d7e16cd2610",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">El número de emergencia es el 911, pero en medio de la Icefields Parkway no hay cobertura. Cuéntale tu ruta a alguien. En verano, mira las alertas de fuego y de humo cada día. En la zona quemada, respeta los senderos cerrados.</li>",
+     "depois": "<li class=\"ds-li\">El número de emergencia es el 911, pero en medio de la Icefields Parkway no hay cobertura. Cuéntale tu ruta a alguien. En verano, mira las alertas de fuego y de humo cada día. En la zona quemada, respeta los senderos cerrados.</li><li class=\"ds-li\">El frío mata. En lo alto, la temperatura puede bajar a 40 grados bajo cero incluso en marzo, y la nieve y las heladas son posibles en cualquier mes, según el parque. Hay que vestir por capas y llevar gorro, guantes y ropa seca. Temblor, manos torpes y confusión son señales de hipotermia: hay que abrigar y calentar a la persona y pedir ayuda. Con nieve en la ladera puede haber avalancha: conviene mirar avalanche.ca antes de salir de la carretera.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: glaciar Athabasca</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: glaciar Athabasca</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/securite-safety\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: seguridad fuera de la carretera, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/skirandonee-skitour\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parks Canada, Jasper: esquí de montaña, frío y boletín de avalanchas, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ae7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jasper-national-park",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "df548d107d90a0ea56a8c5fcc742171dac01367eeff308a46996dc070ebc3eff",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Le numéro d’urgence est le 911, mais il n’y a pas de réseau au milieu de la promenade des Glaciers. Donnez votre itinéraire à quelqu’un. En été, regardez chaque jour les alertes de feu et de fumée. Dans la zone brûlée, respectez les sentiers fermés.</li>",
+     "depois": "<li class=\"ds-li\">Le numéro d’urgence est le 911, mais il n’y a pas de réseau au milieu de la promenade des Glaciers. Donnez votre itinéraire à quelqu’un. En été, regardez chaque jour les alertes de feu et de fumée. Dans la zone brûlée, respectez les sentiers fermés.</li><li class=\"ds-li\">Le froid tue. En altitude, la température peut descendre à moins 40 degrés même en mars, et la neige et le gel sont possibles en toute saison, selon le parc. Habillez-vous par couches et emportez bonnet, gants et vêtements secs. Frissons, mains maladroites et confusion sont des signes d’hypothermie : abritez et réchauffez la personne et demandez de l’aide. Dès qu’il y a de la neige sur une pente, une avalanche est possible : consultez avalanche.ca avant de quitter la route.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : glacier Athabasca</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Athabasca_Glacier\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : glacier Athabasca</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/passez-stay/arrierepays-backcountry/securite-safety\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parcs Canada, Jasper : sécurité dans l’arrière-pays, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.canada.ca/pn-np/ab/jasper/activ/experience/hiver-winter/skirandonee-skitour\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parcs Canada, Jasper : ski de randonnée, froid et bulletin d’avalanche, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08657cb212b4f6a934c20e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-teide",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "f1d1717111fc8d952f04b25aabf3c6d5e8096f81afec9e8e03021348277d5e39",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">O solo é frágil e protegido. Pisar fora das trilhas danifica plantas que só existem ali e dá multa. Os Estados Unidos põem a Espanha no nível 2, cautela maior, por terrorismo e distúrbios (1º de agosto de 2026). O Reino Unido não desaconselha nenhuma região (18 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Emergência: 112.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">O solo é frágil e protegido. Pisar fora das trilhas danifica plantas que só existem ali e dá multa. Os Estados Unidos põem a Espanha no nível 2, cautela maior, por terrorismo e distúrbios (1º de agosto de 2026). O Reino Unido não desaconselha nenhuma região (18 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Emergência: 112.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gases na cratera</h3><p class=\"dw-card-p\">No cume ainda saem do chão vapor a mais de 80 °C, gás carbônico e gases de enxofre. Não se abaixe nem descanse perto das saídas de gás, não entre em buracos e não toque no chão quente. Quem tem asma ou problema de coração deve falar antes com um médico. Ardor nos olhos, tosse, tontura ou dor de cabeça: afaste-se contra o vento e desça.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026. As regras do parque mudaram em outubro de 2026; confirme a reserva e os horários em tenerifeon.es antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 26 de novembro de 2026. As regras do parque mudaram em outubro de 2026; confirme a reserva e os horários em tenerifeon.es antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1258\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Teide National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1258\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Teide National Park</a></p><p class=\"dw-small\"><a href=\"https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/teide/valores-naturales/default.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Espanha (MITECO), Teide: fumarolas do cume, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU26/EGU26-9913.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INVOLCAN, gases da cratera do Teide (EGU, 14/3/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08657cb212b4f6a934c20e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-teide",
+   "lingua": "en",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "97dc05cfff682a087a5c67e0990d6c66d6642a403491201ac8864bf6e1dc6170",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>The ground is fragile and protected. Stepping off the trails damages plants found nowhere else and can get you fined. The United States puts Spain at level 2, increased caution, because of terrorism and unrest (August 1, 2026). The United Kingdom does not advise against any region (December 18, 2026). Read your government’s advice before you go. Emergency: 112.</p></div></div>",
+     "depois": "<p class='dw-card-p'>The ground is fragile and protected. Stepping off the trails damages plants found nowhere else and can get you fined. The United States puts Spain at level 2, increased caution, because of terrorism and unrest (August 1, 2026). The United Kingdom does not advise against any region (December 18, 2026). Read your government’s advice before you go. Emergency: 112.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Gases in the crater</h3><p class='dw-card-p'>At the summit, steam at more than 80 °C, carbon dioxide and sulfur gases still come out of the ground. Do not crouch or rest near the gas vents, do not enter holes and do not touch the hot ground. Anyone with asthma or heart trouble should talk to a doctor first. Stinging eyes, coughing, dizziness or headache: move away upwind and go down.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Practical information checked on November 26, 2026. The park rules changed in October 2026; confirm your booking and opening hours at tenerifeon.es before you go. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Practical information checked on November 26, 2026. The park rules changed in October 2026; confirm your booking and opening hours at tenerifeon.es before you go. If you find something out of date, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/1258' class='dw-link' target='_blank' rel='noopener'>UNESCO, Teide National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/1258' class='dw-link' target='_blank' rel='noopener'>UNESCO, Teide National Park</a></p><p class='dw-small'><a href='https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/teide/valores-naturales/default.aspx' class='dw-link' target='_blank' rel='noopener'>Government of Spain (MITECO), Teide: summit fumaroles, checked 26/12/2026</a></p><p class='dw-small'><a href='https://meetingorganizer.copernicus.org/EGU26/EGU26-9913.html' class='dw-link' target='_blank' rel='noopener'>INVOLCAN, gases from the Teide crater (EGU, 14/3/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08657cb212b4f6a934c20e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-teide",
+   "lingua": "es",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "c77043126b6394550e8df7c452471b8a73bf5c3075d71a73e59dfbf21cb4357e",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>El suelo es frágil y está protegido. Pisar fuera de los senderos daña plantas que solo existen allí y conlleva multa. Estados Unidos pone a España en el nivel 2, mayor precaución, por terrorismo y disturbios (1 de agosto de 2026). El Reino Unido no desaconseja ninguna región (18 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Emergencias: 112.</p></div></div>",
+     "depois": "<p class='dw-card-p'>El suelo es frágil y está protegido. Pisar fuera de los senderos daña plantas que solo existen allí y conlleva multa. Estados Unidos pone a España en el nivel 2, mayor precaución, por terrorismo y disturbios (1 de agosto de 2026). El Reino Unido no desaconseja ninguna región (18 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Emergencias: 112.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Gases en el cráter</h3><p class='dw-card-p'>En la cima todavía salen del suelo vapor a más de 80 °C, dióxido de carbono y gases de azufre. No hay que agacharse ni descansar cerca de las salidas de gas, ni entrar en huecos, ni tocar el suelo caliente. Quien tiene asma o problemas de corazón debe consultar antes con un médico. Ardor en los ojos, tos, mareo o dolor de cabeza: hay que alejarse contra el viento y bajar.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026. Las reglas del parque cambiaron en octubre de 2026; confirma la reserva y los horarios en tenerifeon.es antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información práctica verificada el 26 de noviembre de 2026. Las reglas del parque cambiaron en octubre de 2026; confirma la reserva y los horarios en tenerifeon.es antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/1258' class='dw-link' target='_blank' rel='noopener'>UNESCO, Teide National Park</a></p>",
+     "depois": "<p class='dw-small'><a href='https://whc.unesco.org/en/list/1258' class='dw-link' target='_blank' rel='noopener'>UNESCO, Teide National Park</a></p><p class='dw-small'><a href='https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/teide/valores-naturales/default.aspx' class='dw-link' target='_blank' rel='noopener'>Gobierno de España (MITECO), Teide: fumarolas de la cima, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://meetingorganizer.copernicus.org/EGU26/EGU26-9913.html' class='dw-link' target='_blank' rel='noopener'>INVOLCAN, gases del cráter del Teide (EGU, 14/3/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08657cb212b4f6a934c20e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-teide",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-prazos-1-1649+fila",
+   "antes_sha256": {
+    "corpo": "cc87eae2b9fd1f1b046453d512331cb992cc73096e6838150e1b8d5a2c766d77",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Le sol est fragile et protégé. Marcher hors des sentiers abîme des plantes qui n’existent que là et expose à une amende. Les États-Unis placent l’Espagne au niveau 2, prudence accrue, à cause du terrorisme et de troubles (1er août 2026). Le Royaume-Uni ne déconseille aucune région (18 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Urgences : 112.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Le sol est fragile et protégé. Marcher hors des sentiers abîme des plantes qui n’existent que là et expose à une amende. Les États-Unis placent l’Espagne au niveau 2, prudence accrue, à cause du terrorisme et de troubles (1er août 2026). Le Royaume-Uni ne déconseille aucune région (18 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Urgences : 112.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gaz dans le cratère</h3><p class=\"dw-card-p\">Au sommet, de la vapeur à plus de 80 °C, du gaz carbonique et des gaz soufrés sortent encore du sol. Ne vous baissez pas et ne vous reposez pas près des bouches de gaz, n’entrez pas dans les cavités et ne touchez pas le sol chaud. Les personnes asthmatiques ou cardiaques doivent d’abord consulter un médecin. Yeux qui piquent, toux, vertiges ou mal de tête : éloignez-vous face au vent et redescendez.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026. Les règles du parc ont changé en octobre 2026 ; confirmez la réservation et les horaires sur tenerifeon.es avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 26 novembre 2026. Les règles du parc ont changé en octobre 2026 ; confirmez la réservation et les horaires sur tenerifeon.es avant de partir. Si vous trouvez une information obsolète, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1258\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Teide National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1258\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO, Teide National Park</a></p><p class=\"dw-small\"><a href=\"https://www.miteco.gob.es/es/red-parques-nacionales/nuestros-parques/teide/valores-naturales/default.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement espagnol (MITECO), Teide : fumerolles du sommet, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU26/EGU26-9913.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">INVOLCAN, gaz du cratère du Teide (EGU, 14/3/2026)</a></p>"
+    }
+   ]
+  }
+ ]
+}

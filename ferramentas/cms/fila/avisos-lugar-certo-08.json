@@ -1,0 +1,670 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b295d05ba7fb6bd68d53771",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jotunheimen-national-park",
+   "lingua": "pt",
+   "base": "trafego-corpos-otimiza-2026-12-22-0140/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "e0554c6f44d830f17bbb281dc755ccb322760d9d30d8cf567c3bda4998841845",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Em Besseggen, evite a crista com chuva ou gelo.",
+     "depois": "Em Besseggen, evite a crista com chuva ou gelo. Já morreu gente ali: em 28 de junho de 2018, um homem caiu cerca de 10 metros num dos trechos mais estreitos e morreu. Se o trecho parecer íngreme demais, volte para Memurubu. Com neve há risco de avalanche: veja varsom.no."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Parque Nacional de Jotunheimen (Galdhøpiggen 2.469 m; Glittertind 2.466 m com a geleira do topo)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Parque Nacional de Jotunheimen (Galdhøpiggen 2.469 m; Glittertind 2.466 m com a geleira do topo)</a></p><p class=\"dw-small\"><a href=\"https://www.thelocal.com/20180628/man-dies-in-fall-from-popular-norwegian-mountain-trail\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Local, com a polícia da Noruega: morte em Besseggen (28/6/2018)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/norway\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Noruega (atualizado em 11/8/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.newsinenglish.no/?p=126391\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">News in English, morte em Besseggen (28/6/2018), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b295d05ba7fb6bd68d53771",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jotunheimen-national-park",
+   "lingua": "en",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "2690bcde5eb603cb05ec83e7b350b579a88809f85032e5bbc5f20a8f4bd22d8d",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "On Besseggen, avoid the ridge in rain or ice.",
+     "depois": "On Besseggen, avoid the ridge in rain or ice. People have died there: on 28 June 2018, a man fell about 10 metres at one of the narrowest points and died. If it looks too steep, go back to Memurubu. With snow there is a risk of avalanche: check varsom.no."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Jotunheimen National Park (Galdhøpiggen 2,469 m; Glittertind 2,466 m including its summit glacier)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Jotunheimen National Park (Galdhøpiggen 2,469 m; Glittertind 2,466 m including its summit glacier)</a></p><p class=\"dw-small\"><a href=\"https://www.thelocal.com/20180628/man-dies-in-fall-from-popular-norwegian-mountain-trail\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Local, citing Norwegian police: death on Besseggen (28/6/2018)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/norway\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Norway (updated 11/8/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.newsinenglish.no/?p=126391\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">News in English, death on Besseggen (28/6/2018), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b295d05ba7fb6bd68d53771",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jotunheimen-national-park",
+   "lingua": "es",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "46d709e15d4f9e0b254d7a5dd43b589d666cc4846afc1e3c66df6fce1ef08241",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En Besseggen, evite la cresta con lluvia o hielo.",
+     "depois": "En Besseggen, evite la cresta con lluvia o hielo. Allí ya ha muerto gente: el 28 de junio de 2018, un hombre cayó unos 10 metros en uno de los tramos más estrechos y murió. Si el tramo parece demasiado empinado, vuelva a Memurubu. Con nieve hay riesgo de avalancha: consulte varsom.no."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Parque Nacional de Jotunheimen (Galdhøpiggen 2469 m; Glittertind 2466 m con el glaciar de la cima)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon: Parque Nacional de Jotunheimen (Galdhøpiggen 2469 m; Glittertind 2466 m con el glaciar de la cima)</a></p><p class=\"dw-small\"><a href=\"https://www.thelocal.com/20180628/man-dies-in-fall-from-popular-norwegian-mountain-trail\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Local, con la policía noruega: muerte en Besseggen (28/6/2018)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/norway\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Noruega (actualizado el 11/8/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.newsinenglish.no/?p=126391\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">News in English, muerte en Besseggen (28/6/2018), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b295d05ba7fb6bd68d53771",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jotunheimen-national-park",
+   "lingua": "fr",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "54030804f5a5967a99a2d7b57978775c7bf80887f0d6e8c8fdeeb5b2e79f1823",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Sur Besseggen, évitez l’arête par pluie ou verglas.",
+     "depois": "Sur Besseggen, évitez l’arête par pluie ou verglas. Des gens y sont morts : le 28 juin 2018, un homme est tombé d’environ 10 mètres dans l’un des passages les plus étroits et il est mort. Si le passage vous semble trop raide, retournez à Memurubu. Avec la neige, il y a un risque d’avalanche : consultez varsom.no."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon : parc national du Jotunheimen (Galdhøpiggen 2 469 m ; Glittertind 2 466 m avec le glacier sommital)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://snl.no/Jotunheimen_nasjonalpark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Store norske leksikon : parc national du Jotunheimen (Galdhøpiggen 2 469 m ; Glittertind 2 466 m avec le glacier sommital)</a></p><p class=\"dw-small\"><a href=\"https://www.thelocal.com/20180628/man-dies-in-fall-from-popular-norwegian-mountain-trail\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Local, d’après la police norvégienne : mort sur Besseggen (28/6/2018)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/norway\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Norvège (mis à jour le 11/8/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.newsinenglish.no/?p=126391\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">News in English, mort sur Besseggen (28/6/2018), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cdcc5463cec8d3e23380",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ordesa-y-monte-perdido-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "5de1fbc3f9925403025bf1eb76ccff8d1a7c5dbd1d3972a0321b556ce20ef26e",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "comece cedo e esteja fora das cristas depois do meio-dia.",
+     "depois": "comece cedo e esteja fora das cristas depois do meio-dia. De dezembro a maio, o perigo é a avalanche: a AEMET avisa que, com neve, risco zero não existe, e que até uma avalanche pequena pode ferir gravemente. Vá só com experiência, leia o boletim do Pirineu aragonês em aemet.es no dia e leve transmissor, sonda e pá. Não vá com perigo 3 (notável) ou mais: cerca de metade das mortes por avalanche acontece no nível 3, segundo os serviços europeus de avalanche."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: ônibus de Torla à Pradera em 2026 (preço e funcionamento)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: ônibus de Torla à Pradera em 2026 (preço e funcionamento)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/es/eltiempo/prediccion/montana?p=arn1&amp;w=1\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, montanha e perigo de avalanche no Pirineu aragonês, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.avalanches.org/avalanche-danger-scale\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviços europeus de avalanche (EAWS), escala de perigo, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cdcc5463cec8d3e23380",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ordesa-y-monte-perdido-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "90fc93468bb8ed38884dbc749e599de788c9008741104225a9ae281b9917ab3f",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "start early and be off the ridges after midday.",
+     "depois": "start early and be off the ridges after midday. From December to May, the danger is avalanches: AEMET warns that with snow there is no such thing as zero risk, and that even a small avalanche can cause serious injury. Go only with experience, read the Aragonese Pyrenees bulletin at aemet.es on the day and carry a transceiver, probe and shovel. Do not go at danger level 3 (considerable) or above: about half of avalanche deaths happen at level 3, according to the European avalanche services."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: the Torla–Pradera bus in 2026 (price and how it works)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: the Torla–Pradera bus in 2026 (price and how it works)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/es/eltiempo/prediccion/montana?p=arn1&amp;w=1\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, mountain forecast and avalanche danger in the Aragonese Pyrenees, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.avalanches.org/avalanche-danger-scale\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">European Avalanche Warning Services (EAWS), danger scale, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cdcc5463cec8d3e23380",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ordesa-y-monte-perdido-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "3d898e55bd11e9d18f678f42518af9cd80d2b24ba6e6a26e7008dd1ade6d3cae",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "empiece temprano y esté fuera de las crestas después del mediodía.",
+     "depois": "empiece temprano y esté fuera de las crestas después del mediodía. De diciembre a mayo, el peligro son los aludes: la AEMET advierte de que, con nieve, el riesgo cero no existe, y de que hasta un alud pequeño puede causar heridas graves. Vaya solo con experiencia, lea el boletín del Pirineo aragonés en aemet.es ese día y lleve transmisor, sonda y pala. No vaya con peligro 3 (notable) o más: cerca de la mitad de las muertes por alud ocurre en el nivel 3, según los servicios europeos de aludes."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: autobús de Torla a la Pradera en 2026 (precio y funcionamiento)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta: autobús de Torla a la Pradera en 2026 (precio y funcionamiento)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/es/eltiempo/prediccion/montana?p=arn1&amp;w=1\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, montaña y peligro de aludes en el Pirineo aragonés, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.avalanches.org/avalanche-danger-scale\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Servicios europeos de aludes (EAWS), escala de peligro, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cdcc5463cec8d3e23380",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ordesa-y-monte-perdido-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "9d2caef5a4088ea3d326454a029504a81fb658d9701e8cb33d48a5a3b9339e68",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "partez tôt et quittez les crêtes après midi.",
+     "depois": "partez tôt et quittez les crêtes après midi. De décembre à mai, le danger est l’avalanche : l’AEMET avertit qu’avec la neige le risque zéro n’existe pas, et que même une petite avalanche peut blesser gravement. N’y allez qu’avec de l’expérience, lisez le bulletin des Pyrénées aragonaises sur aemet.es le jour même et emportez détecteur, sonde et pelle. N’y allez pas avec un danger de niveau 3 (marqué) ou plus : environ la moitié des morts par avalanche surviennent au niveau 3, selon les services européens d’avalanche."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta : le bus Torla–Pradera en 2026 (prix et fonctionnement)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lamaletainquieta.com/como-llegar-ordesa/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La Maleta Inquieta : le bus Torla–Pradera en 2026 (prix et fonctionnement)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/es/eltiempo/prediccion/montana?p=arn1&amp;w=1\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, montagne et danger d’avalanche dans les Pyrénées aragonaises, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.avalanches.org/avalanche-danger-scale\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Services européens d’avalanche (EAWS), échelle de danger, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd4d2cbdc5b587d25bb89",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kong-lor-cave",
+   "lingua": "pt",
+   "base": "cms-gravar/e109-laos-1407+fila",
+   "antes_sha256": {
+    "corpo": "028c442204c323ea7178fe8f3b9cf88c23a2a5c4ae05111d9bffd5b80c0b6043",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Se choveu forte, espere.",
+     "depois": "Se choveu forte, espere. Na época das chuvas, de maio a outubro, os rios do Laos podem subir muito em poucas horas, avisa o Reino Unido. A caverna pode encher e fechar, e quem está dentro pode ficar preso. Não insista com o barqueiro, e saia se a água subir ou ficar barrenta."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Vientiane, posição</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Vientiane, posição</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/laos/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Laos: chuvas e rios (15/12/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd4d2cbdc5b587d25bb89",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kong-lor-cave",
+   "lingua": "en",
+   "base": "cms-gravar/e109-laos-1407+fila",
+   "antes_sha256": {
+    "corpo": "4a333daed7ed3eaaab7397100e9b73a0fc4e7f733c7a96eb19689e5cbb079765",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "If it has rained hard, wait.",
+     "depois": "If it has rained hard, wait. In the rainy season, from May to October, rivers in Laos can rise a lot within hours, the United Kingdom warns. The cave can fill and close, and anyone inside can be trapped. Do not press the boatman, and leave if the water rises or turns muddy."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Vientiane, location</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Vientiane, location</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/laos/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Laos: rains and rivers (15/12/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd4d2cbdc5b587d25bb89",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kong-lor-cave",
+   "lingua": "es",
+   "base": "cms-gravar/e109-laos-1407+fila",
+   "antes_sha256": {
+    "corpo": "a735e91aa253edeb9fd634e0a61b971a553e88320c4e7bcc6306228db7a97bbc",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Si ha llovido mucho, espera.",
+     "depois": "Si ha llovido mucho, espera. En la temporada de lluvias, de mayo a octubre, los ríos de Laos pueden subir mucho en pocas horas, advierte el Reino Unido. La cueva puede llenarse y cerrarse, y quien está dentro puede quedar atrapado. No insistas al barquero, y sal si el agua sube o se pone turbia."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Vientián, posición</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Vientián, posición</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/laos/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Laos: lluvias y ríos (15/12/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd4d2cbdc5b587d25bb89",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kong-lor-cave",
+   "lingua": "fr",
+   "base": "cms-gravar/e109-laos-1407+fila",
+   "antes_sha256": {
+    "corpo": "0467f7f8c3d6fde87299b6a54f3e04813a179e5c94eff7fe7d68a2b63878f821",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "S’il a beaucoup plu, attendez.",
+     "depois": "S’il a beaucoup plu, attendez. Pendant la saison des pluies, de mai à octobre, les rivières du Laos peuvent beaucoup monter en quelques heures, avertit le Royaume-Uni. La grotte peut se remplir et se fermer, et l’on peut rester piégé à l’intérieur. N’insistez pas auprès du batelier, et sortez si l’eau monte ou devient boueuse."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Vientiane, position</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Vientiane\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Vientiane, position</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/laos/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Laos : pluies et rivières (15/12/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae44",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "belem-lisbon-and-sagres",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "18dcad75b00383dd4ca2573a240270edaf78f5ef28a405282471f2e160e563f5"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Quem ignora as placas pode levar multa.",
+     "depois": "Quem ignora as placas pode levar multa. O mar também mata: todo ano há afogamentos em Portugal, com correntes fortes até para quem nada bem, avisa o Canadá. Nade só em praia vigiada e com bandeira verde. No outono e no inverno o mar costuma ficar bravo: não chegue perto da água nem de molhes e pedras em dia de aviso do IPMA."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: festival da migração das aves (01/10/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: festival da migração das aves (01/10/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/portugal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Portugal (atualizado em 11/8/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae44",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "belem-lisbon-and-sagres",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "a38eb4355e16ab737a9fa4d79d4f478e1952b0b6214af8db536eec1456887d13"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "You can be fined for ignoring the signs.",
+     "depois": "You can be fined for ignoring the signs. The sea kills too: there are drownings in Portugal every year, with strong currents even for good swimmers, Canada warns. Swim only at a beach with lifeguards and a green flag. In autumn and winter the sea is often rough: keep away from the water, breakwaters and rocks on days with an IPMA warning."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: bird migration festival (01/10/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: bird migration festival (01/10/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/portugal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Portugal (updated 11/8/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae44",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "belem-lisbon-and-sagres",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "360fedb38dd8436059e235f696691846cbc4836334fe6c326ba98f7e590c2121"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ignorar las señales puede costar una multa.",
+     "depois": "Ignorar las señales puede costar una multa. El mar también mata: cada año hay ahogamientos en Portugal, con corrientes fuertes incluso para quien nada bien, advierte Canadá. Nada solo en playas vigiladas y con bandera verde. En otoño e invierno el mar suele estar bravo: no te acerques al agua, a los espigones ni a las rocas en días con aviso del IPMA."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: festival de la migración de las aves (01/10/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve: festival de la migración de las aves (01/10/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/portugal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Portugal (actualizado el 11/8/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae44",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "belem-lisbon-and-sagres",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "3aea9b0928aa5c5b6505d10c5a3c80c8853210dd89bc786da5961bd0620563c9"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ignorer les panneaux peut coûter une amende.",
+     "depois": "Ignorer les panneaux peut coûter une amende. La mer tue aussi : il y a des noyades au Portugal chaque année, avec des courants forts même pour les bons nageurs, avertit le Canada. Ne nagez que sur une plage surveillée et avec drapeau vert. En automne et en hiver, la mer est souvent forte : ne vous approchez pas de l’eau, des jetées ni des rochers les jours d’alerte de l’IPMA."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve : festival de la migration des oiseaux (01/10/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://postal.pt/algarve/sagres-recebe-mais-de-300-atividades-no-festival-que-celebra-a-migracao-das-aves/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Postal do Algarve : festival de la migration des oiseaux (01/10/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/portugal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Portugal (mis à jour le 11/8/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d80",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mesa-verde-national-park",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "e7a17a7491acb06ebaea1f76ed97e83896a1277d354a1809a4b567bc57d95f3a"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "vá devagar e beba água.",
+     "depois": "vá devagar e beba água. O calor pesa: no verão passa de 32 °C, o ar é seco, e o parque recomenda cerca de 4 litros de água por pessoa num dia de caminhada. Vá cedo, use chapéu e não deixe criança nem bicho no carro. Confusão, tontura e corpo muito quente são insolação: sombra, água na pele e 911."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Mesa Verde: relevo, pedra e plantas</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Mesa Verde: relevo, pedra e plantas</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d80",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mesa-verde-national-park",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "7c19e0fb7dd0f58c141da5cee47507ffdccff964708b10f32425e62efea42a12"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "go slowly and drink water.",
+     "depois": "go slowly and drink water. The heat is hard: in summer it goes above 32 °C, the air is dry, and the park recommends about 4 litres of water per person for a day of hiking. Go early, wear a hat and do not leave a child or pet in the car. Confusion, dizziness and a very hot body mean heat stroke: shade, water on the skin and 911."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mesa Verde National Park: landform, rock and plants</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mesa Verde National Park: landform, rock and plants</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d80",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mesa-verde-national-park",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "859a1ed5a832946c1ea93dc50262899607de8790378661730462bae9ae033c22"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ve despacio y bebe agua.",
+     "depois": "ve despacio y bebe agua. El calor pesa: en verano pasa de 32 °C, el aire es seco, y el parque recomienda unos 4 litros de agua por persona en un día de caminata. Ve temprano, usa sombrero y no dejes a un niño ni a un animal en el coche. Confusión, mareo y cuerpo muy caliente son golpe de calor: sombra, agua en la piel y 911."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Mesa Verde: relieve, roca y plantas</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Mesa Verde: relieve, roca y plantas</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d80",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mesa-verde-national-park",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "a169025220111769098c63cb2a5c735366bba779e736cbab5a542a7073e2dbb8"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "allez lentement et buvez de l’eau.",
+     "depois": "allez lentement et buvez de l’eau. La chaleur est éprouvante : en été, elle dépasse 32 °C, l’air est sec, et le parc recommande environ 4 litres d’eau par personne pour une journée de marche. Partez tôt, portez un chapeau et ne laissez ni enfant ni animal dans la voiture. Confusion, vertiges et corps brûlant : c’est un coup de chaleur. Ombre, eau sur la peau et 911."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parc de Mesa Verde : relief, roche et plantes</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://home.nps.gov/meve/learn/nature/naturalfeaturesandecosystems.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parc de Mesa Verde : relief, roche et plantes</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296870c76430aaa849de70",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "retezat-national-park",
+   "lingua": "pt",
+   "base": "trafego-corpos-otimiza-2026-12-22-0140/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "593bf07c04ae7380033c11111d146ed38c5f29ca1464027c3f53b1e9e446dd3b",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "e desça das cristas se o tempo virar.",
+     "depois": "e desça das cristas se o tempo virar. As cristas são estreitas e íngremes, e uma queda ali pode matar: não vá com neve dura, gelo ou neblina sem equipamento, experiência e guia. De novembro a maio há risco de avalanche, também quando esquenta rápido depois de um inverno duro, como avisa o Canadá. Antes de subir, pergunte ao Salvamont como está a montanha (contatos em salvamontromania.ro)."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Lago Bucura, o maior lago glacial da Romênia, a cerca de 2.040 m, ao pé do Peleaga</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Lago Bucura, o maior lago glacial da Romênia, a cerca de 2.040 m, ao pé do Peleaga</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/romania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Romênia (atualizado em 11/8/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296870c76430aaa849de70",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "retezat-national-park",
+   "lingua": "en",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "007c4c898ad655e5a54d58d0e1ad9fca53a2a4bf65821d91de039d919e003391",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "and come down from the ridges if the weather turns.",
+     "depois": "and come down from the ridges if the weather turns. The ridges are narrow and steep, and a fall there can kill: do not go in hard snow, ice or fog without gear, experience and a guide. From November to May there is a risk of avalanche, also when it warms up quickly after a harsh winter, as Canada warns. Before you climb, ask Salvamont about conditions on the mountain (contacts at salvamontromania.ro)."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Bucura Lake, Romania’s largest glacial lake, at about 2,040 m, at the foot of Peleaga</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Bucura Lake, Romania’s largest glacial lake, at about 2,040 m, at the foot of Peleaga</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/romania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Romania (updated 11/8/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296870c76430aaa849de70",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "retezat-national-park",
+   "lingua": "es",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "b61e9836b0a051943a8fb0e2ebce99a8a9b89dfc371338f1e67976ad92bb4a8d",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "y baje de las crestas si el tiempo cambia.",
+     "depois": "y baje de las crestas si el tiempo cambia. Las crestas son estrechas y empinadas, y una caída allí puede matar: no vaya con nieve dura, hielo o niebla sin equipo, experiencia y guía. De noviembre a mayo hay riesgo de avalancha, también cuando la temperatura sube rápido tras un invierno duro, como advierte Canadá. Antes de subir, pregunte al Salvamont cómo está la montaña (contactos en salvamontromania.ro)."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: lago Bucura, el mayor lago glaciar de Rumania, a unos 2040 m, al pie del Peleaga</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: lago Bucura, el mayor lago glaciar de Rumania, a unos 2040 m, al pie del Peleaga</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/romania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Rumanía (actualizado el 11/8/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296870c76430aaa849de70",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "retezat-national-park",
+   "lingua": "fr",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "40d18df58f0b7f206ee0aacd67f8798ccf697f8b7c8495bf86a135f6c276cca5",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "et quittez les crêtes si le temps tourne.",
+     "depois": "et quittez les crêtes si le temps tourne. Les crêtes sont étroites et raides, et une chute peut y être mortelle : n’y allez pas par neige dure, glace ou brouillard sans matériel, expérience et guide. De novembre à mai, il y a un risque d’avalanche, y compris lors d’un redoux rapide après un hiver rude, comme l’avertit le Canada. Avant de monter, demandez au Salvamont l’état de la montagne (contacts sur salvamontromania.ro)."
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : lac Bucura, le plus grand lac glaciaire de Roumanie, à environ 2 040 m, au pied du Peleaga</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bucura_Lake\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : lac Bucura, le plus grand lac glaciaire de Roumanie, à environ 2 040 m, au pied du Peleaga</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/romania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Roumanie (mis à jour le 11/8/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

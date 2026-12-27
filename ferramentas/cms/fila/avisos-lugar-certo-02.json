@@ -1,0 +1,1250 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b0876104f39a731ff8d343d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-nyiragongo",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "c5b1f63322db29ef5a51a9e8826e6645c17d708dd8260290c604ef0737c95bf0",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Em 1977, a lava desceu a até 60 km por hora: não dá para correr dela. A erupção de 2021 deixou 31 mortos. Em qualquer sinal de erupção, siga as ordens das autoridades.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Em 1977, a lava desceu a até 60 km por hora: não dá para correr dela. A erupção de 2021 deixou 31 mortos. Em qualquer sinal de erupção, siga as ordens das autoridades.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Munição não detonada</h3><p class=\"dw-card-p\">A guerra deixou munição que não explodiu em muitos pontos do Kivu do Norte, inclusive em Goma e Sake, segundo a Cruz Vermelha (junho de 2025). Não saia do caminho conhecido, não toque em objetos no chão e avise as autoridades.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Malária</h3><p class=\"dw-card-p\">A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 26 de novembro de 2026. O turismo está suspenso; regras e limites podem mudar na reabertura. Se encontrar algo desatualizado, escreva para a WAS. Avisos de segurança e regras de vacina conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 26 de novembro de 2026. O turismo está suspenso; regras e limites podem mudar na reabertura. Se encontrar algo desatualizado, escreva para a WAS. Avisos de segurança e regras de vacina conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Situação do Parque de Virunga (atualizado em 15/06/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Situação do Parque de Virunga (atualizado em 15/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Comitê Internacional da Cruz Vermelha, restos explosivos de guerra no Kivu do Norte (2/6/2025), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: República Democrática do Congo, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0876104f39a731ff8d343d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-nyiragongo",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "6b6992900847a08e1922b124abbda0f384d8ac531bbdbf530f03b56386876f0a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>In 1977, the lava came down at up to 60 km per hour: you cannot outrun it. The 2021 eruption left 31 dead. At any sign of an eruption, follow the authorities' instructions.</p></div></div>",
+     "depois": "<p class='dw-card-p'>In 1977, the lava came down at up to 60 km per hour: you cannot outrun it. The 2021 eruption left 31 dead. At any sign of an eruption, follow the authorities' instructions.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Unexploded ordnance</h3><p class='dw-card-p'>The war left ammunition that did not explode in many places in North Kivu, including Goma and Sake, according to the Red Cross (June 2025). Stay on known paths, do not touch objects on the ground and tell the authorities.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Information checked on November 26, 2026. Tourism is suspended; rules and limits may change when the park reopens. If you find anything out of date, write to WAS. Safety advice and vaccine rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Information checked on November 26, 2026. Tourism is suspended; rules and limits may change when the park reopens. If you find anything out of date, write to WAS. Safety advice and vaccine rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/' class='dw-link' target='_blank' rel='noopener'>Virunga National Park status (updated June 15, 2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/' class='dw-link' target='_blank' rel='noopener'>Virunga National Park status (updated June 15, 2026)</a></p><p class='dw-small'><a href='https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives' class='dw-link' target='_blank' rel='noopener'>International Committee of the Red Cross, explosive remnants of war in North Kivu (2/6/2025), checked 26/12/2026</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/congo-kinshasa' class='dw-link' target='_blank' rel='noopener'>Government of Canada, travel advice: Democratic Republic of the Congo, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0876104f39a731ff8d343d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-nyiragongo",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "ccea91bf3df9ed7451dd7cc49f571fb946d3e5ddb323c698de28d802f3ea84e0",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>En 1977, la lava bajó a hasta 60 km por hora: no se puede correr más que ella. La erupción de 2021 dejó 31 muertos. Ante cualquier señal de erupción, siga las órdenes de las autoridades.</p></div></div>",
+     "depois": "<p class='dw-card-p'>En 1977, la lava bajó a hasta 60 km por hora: no se puede correr más que ella. La erupción de 2021 dejó 31 muertos. Ante cualquier señal de erupción, siga las órdenes de las autoridades.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Munición sin detonar</h3><p class='dw-card-p'>La guerra dejó munición sin explotar en muchos puntos de Kivu del Norte, incluidos Goma y Sake, según la Cruz Roja (junio de 2025). No salga del camino conocido, no toque objetos en el suelo y avise a las autoridades.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Información comprobada el 26 de noviembre de 2026. El turismo está suspendido; las reglas y los límites pueden cambiar con la reapertura. Si encuentra algo desactualizado, escriba a la WAS. Avisos de seguridad y reglas de vacunas verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Información comprobada el 26 de noviembre de 2026. El turismo está suspendido; las reglas y los límites pueden cambiar con la reapertura. Si encuentra algo desactualizado, escriba a la WAS. Avisos de seguridad y reglas de vacunas verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/' class='dw-link' target='_blank' rel='noopener'>Situación del Parque de Virunga (actualizado el 15/06/2026)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/' class='dw-link' target='_blank' rel='noopener'>Situación del Parque de Virunga (actualizado el 15/06/2026)</a></p><p class='dw-small'><a href='https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives' class='dw-link' target='_blank' rel='noopener'>Comité Internacional de la Cruz Roja, restos explosivos de guerra en Kivu del Norte (2/6/2025), consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/congo-kinshasa' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá, consejos de viaje: República Democrática del Congo, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0876104f39a731ff8d343d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-nyiragongo",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-1-1330+fila",
+   "antes_sha256": {
+    "corpo": "003a5bd56d85cc045f78cfb2dc78ecc8efe0874f18abe169974014c638ad30e7",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">En 1977, la lave est descendue jusqu’à 60 km/h : impossible de la distancer. L’éruption de 2021 a fait 31 morts. Au moindre signe d’éruption, suivez les consignes des autorités.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">En 1977, la lave est descendue jusqu’à 60 km/h : impossible de la distancer. L’éruption de 2021 a fait 31 morts. Au moindre signe d’éruption, suivez les consignes des autorités.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Munitions non explosées</h3><p class=\"dw-card-p\">La guerre a laissé des munitions qui n’ont pas explosé en de nombreux endroits du Nord-Kivu, y compris à Goma et à Sake, selon la Croix-Rouge (juin 2025). Restez sur les chemins connus, ne touchez pas aux objets au sol et prévenez les autorités.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Paludisme</h3><p class=\"dw-card-p\">Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 26 novembre 2026. Le tourisme est suspendu ; les règles et les limites peuvent changer à la réouverture. Si vous trouvez une information obsolète, écrivez à la WAS. Avis de sécurité et règles vaccinales vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 26 novembre 2026. Le tourisme est suspendu ; les règles et les limites peuvent changer à la réouverture. Si vous trouvez une information obsolète, écrivez à la WAS. Avis de sécurité et règles vaccinales vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Situation du parc des Virunga (mise à jour du 15/06/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.visitrwandagorilla.com/blog/current-status-of-virunga-national-park-congo-june-2025-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Situation du parc des Virunga (mise à jour du 15/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Comité international de la Croix-Rouge, restes explosifs de guerre au Nord-Kivu (2/6/2025), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : République démocratique du Congo, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "virunga-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "1bbdcf40a7f747f7a2745ba5524211ada8b1ad5309360051320a44bce3c58976",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Destinos WAS · Kivu do Norte, República Democrática do Congo · África</div>",
+     "depois": "<div class=\"dw-kicker\">Destinos WAS · Kivu do Norte, República Democrática do Congo · África</div><div class=\"ds-note\"><strong>Não viaje para Virunga agora. O parque está fechado ao turismo.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem ao país, e o Reino Unido, qualquer viagem ao Kivu do Norte, a província do parque. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Quando o turismo voltar, o anúncio será feito no site oficial do parque, visitvirunga.org. Não confie em agências que ofereçam visitas ao lado congolês enquanto o parque estiver fechado.</p>",
+     "depois": "<p class=\"dw-p\">Quando o turismo voltar, o anúncio será feito no site oficial do parque, visitvirunga.org. Não confie em agências que ofereçam visitas ao lado congolês enquanto o parque estiver fechado.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> O ebola circula no Kivu do Norte, segundo o centro europeu de controle de doenças (17 de dezembro de 2026): não toque em doentes, corpos nem animais mortos. O Nyiragongo pode entrar em erupção a qualquer momento, avisa o Reino Unido. Perto de Goma, o gás carbônico que sai do chão, o mazuku, se junta em baixadas e pode matar. A guerra deixou munição não detonada na região, segundo a Cruz Vermelha. A malária é um risco no país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026. A situação de segurança muda rápido: antes de qualquer plano, consulte o site oficial do parque e o aviso de viagem do seu país. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026. A situação de segurança muda rápido: antes de qualquer plano, consulte o site oficial do parque e o aviso de viagem do seu país. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ECDC, surto de ebola na República Democrática do Congo (17/12/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), República Democrática do Congo: segurança, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://nhess.copernicus.org/articles/26/1141/2026/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mafuko-Nyandwi e colegas, os gases mazuku na área de Goma (NHESS, 5/3/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Comitê Internacional da Cruz Vermelha, restos explosivos de guerra no Kivu do Norte (2/6/2025), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: República Democrática do Congo, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "virunga-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "6c95dabb4196d56d627255892d407d6d3847b438aad2413164bff24d2a030f0c",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">WAS Destinations · North Kivu, Democratic Republic of the Congo · Africa</div>",
+     "depois": "<div class=\"dw-kicker\">WAS Destinations · North Kivu, Democratic Republic of the Congo · Africa</div><div class=\"ds-note\"><strong>Do not travel to Virunga now. The park is closed to tourism.</strong> The United States and Canada advise against all travel to the country, and the United Kingdom against all travel to North Kivu, the park’s province. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">When tourism returns, it will be announced on the park's official website, visitvirunga.org. Do not trust agencies offering visits to the Congolese side while the park is closed.</p>",
+     "depois": "<p class=\"dw-p\">When tourism returns, it will be announced on the park's official website, visitvirunga.org. Do not trust agencies offering visits to the Congolese side while the park is closed.</p><p class=\"dw-p\"><strong>Other local risks.</strong> Ebola is spreading in North Kivu, according to the European disease control centre (17 December 2026): do not touch sick people, bodies or dead animals. Nyiragongo could erupt at any time, the United Kingdom warns. Near Goma, carbon dioxide seeping from the ground, called mazuku, gathers in low places and can kill. The war left unexploded ordnance in the region, according to the Red Cross. Malaria is a risk in the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked on 27 November 2026. The security situation changes quickly: before making any plans, check the park's official website and your country's travel advisory. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Information checked on 27 November 2026. The security situation changes quickly: before making any plans, check the park's official website and your country's travel advisory. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ECDC, Ebola outbreak in the Democratic Republic of the Congo (17/12/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Democratic Republic of the Congo: safety and security, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://nhess.copernicus.org/articles/26/1141/2026/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mafuko-Nyandwi and colleagues, mazuku gases in the Goma area (NHESS, 5/3/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">International Committee of the Red Cross, explosive remnants of war in North Kivu (2/6/2025), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Democratic Republic of the Congo, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "virunga-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "c811a7c682e440918f45fe7108a286d31f54484e16fce60b3c81078c1d7c6e74",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Destinos WAS · Kivu del Norte, República Democrática del Congo · África</div>",
+     "depois": "<div class=\"dw-kicker\">Destinos WAS · Kivu del Norte, República Democrática del Congo · África</div><div class=\"ds-note\"><strong>No viaje a Virunga ahora. El parque está cerrado al turismo.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje al país, y el Reino Unido, cualquier viaje a Kivu del Norte, la provincia del parque. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Cuando vuelva el turismo, el anuncio se hará en el sitio oficial del parque, visitvirunga.org. No confíe en agencias que ofrezcan visitas al lado congoleño mientras el parque esté cerrado.</p>",
+     "depois": "<p class=\"dw-p\">Cuando vuelva el turismo, el anuncio se hará en el sitio oficial del parque, visitvirunga.org. No confíe en agencias que ofrezcan visitas al lado congoleño mientras el parque esté cerrado.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> El ébola circula en Kivu del Norte, según el centro europeo de control de enfermedades (17 de diciembre de 2026): no toque a enfermos, cadáveres ni animales muertos. El Nyiragongo puede entrar en erupción en cualquier momento, advierte el Reino Unido. Cerca de Goma, el dióxido de carbono que sale del suelo, el mazuku, se acumula en zonas bajas y puede matar. La guerra dejó munición sin detonar en la región, según la Cruz Roja. La malaria es un riesgo en el país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026. La situación de seguridad cambia rápido: antes de cualquier plan, consulte el sitio oficial del parque y el aviso de viaje de su país. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026. La situación de seguridad cambia rápido: antes de cualquier plan, consulte el sitio oficial del parque y el aviso de viaje de su país. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ECDC, brote de ébola en la República Democrática del Congo (17/12/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), República Democrática del Congo: seguridad, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://nhess.copernicus.org/articles/26/1141/2026/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mafuko-Nyandwi y colegas, los gases mazuku en la zona de Goma (NHESS, 5/3/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Comité Internacional de la Cruz Roja, restos explosivos de guerra en Kivu del Norte (2/6/2025), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: República Democrática del Congo, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "virunga-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "98c4b3aae7dd60f359dabd47b8bf832950ec391983289ba05316ee95780fcd67",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Destinations WAS · Nord-Kivu, République démocratique du Congo · Afrique</div>",
+     "depois": "<div class=\"dw-kicker\">Destinations WAS · Nord-Kivu, République démocratique du Congo · Afrique</div><div class=\"ds-note\"><strong>Ne vous rendez pas dans les Virunga en ce moment. Le parc est fermé au tourisme.</strong> Les États-Unis et le Canada déconseillent tout voyage dans le pays, et le Royaume-Uni tout voyage au Nord-Kivu, la province du parc. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Quand le tourisme reprendra, l’annonce sera faite sur le site officiel du parc, visitvirunga.org. Ne faites pas confiance aux agences qui proposent des visites du côté congolais tant que le parc est fermé.</p>",
+     "depois": "<p class=\"dw-p\">Quand le tourisme reprendra, l’annonce sera faite sur le site officiel du parc, visitvirunga.org. Ne faites pas confiance aux agences qui proposent des visites du côté congolais tant que le parc est fermé.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Ebola circule au Nord-Kivu, selon le centre européen de contrôle des maladies (17 décembre 2026) : ne touchez ni malades, ni corps, ni animaux morts. Le Nyiragongo peut entrer en éruption à tout moment, avertit le Royaume-Uni. Près de Goma, le gaz carbonique qui sort du sol, le mazuku, s’accumule dans les creux et peut tuer. La guerre a laissé des munitions non explosées dans la région, selon la Croix-Rouge. Le paludisme est un risque dans le pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026. La situation sécuritaire évolue vite : avant tout projet, consultez le site officiel du parc et les conseils aux voyageurs de votre pays. Si vous trouvez une information dépassée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026. La situation sécuritaire évolue vite : avant tout projet, consultez le site officiel du parc et les conseils aux voyageurs de votre pays. Si vous trouvez une information dépassée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ECDC, flambée d’Ebola en République démocratique du Congo (17/12/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), République démocratique du Congo : sécurité, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://nhess.copernicus.org/articles/26/1141/2026/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mafuko-Nyandwi et collègues, les gaz mazuku dans la région de Goma (NHESS, 5/3/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.icrc.org/en/article/democratic-republic-congo-explosive-remnants-war-threaten-lives\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Comité international de la Croix-Rouge, restes explosifs de guerre au Nord-Kivu (2/6/2025), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/congo-kinshasa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : République démocratique du Congo, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08682e76175c63dc19dcf4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "erta-ale",
+   "lingua": "pt",
+   "base": "cms-gravar/seguranca-urgentes-1-1235+fila",
+   "antes_sha256": {
+    "corpo": "94310f4873ab3151799315ce4d4e05dd9699fe04ea654c1920def17ce90afc5e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">A região é terra afar. Siga as regras dos guias locais e pergunte antes de fotografar pessoas.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">A região é terra afar. Siga as regras dos guias locais e pergunte antes de fotografar pessoas.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Minas e munição</h3><p class=\"dw-card-p\">O Reino Unido avisa que há minas e munição não detonada ao longo da fronteira com a Eritreia e no limite entre o Tigré e Amhara. O Canadá, que desaconselha qualquer viagem a Afar, cita a mesma fronteira, outras áreas de fronteira e as regiões atingidas por conflitos. Não saia das estradas principais nem toque em objetos no chão.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Malária</h3><p class=\"dw-card-p\">Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Situação de segurança conferida em 26 de novembro de 2026. A WAS não encontrou fontes atuais sobre preços, licenças e o estado do lago de lava e por isso não publica esses dados. Se tiver informação confiável, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Situação de segurança conferida em 26 de novembro de 2026. A WAS não encontrou fontes atuais sobre preços, licenças e o estado do lago de lava e por isso não publica esses dados. Se tiver informação confiável, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.br/mre/pt-br\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Itamaraty, avisos de viagem</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.br/mre/pt-br\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Itamaraty, avisos de viagem</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Etiópia: segurança e minas (23/12/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Etiópia (atualizado em 29/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08682e76175c63dc19dcf4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "erta-ale",
+   "lingua": "en",
+   "base": "cms-gravar/seguranca-urgentes-1-1235+fila",
+   "antes_sha256": {
+    "corpo": "413684de17dd9bfb0fa3bd55b55e0f82b05370aa06a97a23f5f5dbe692f2d84b",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>The region is Afar land. Follow the rules of local guides and ask before photographing people.</p></div></div>",
+     "depois": "<p class='dw-card-p'>The region is Afar land. Follow the rules of local guides and ask before photographing people.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Landmines and ordnance</h3><p class='dw-card-p'>The United Kingdom warns of landmines and unexploded ordnance along the border with Eritrea and on the line between Tigray and Amhara. Canada, which advises against all travel to Afar, mentions the same border, other border areas and the regions affected by conflict. Stay on the main roads and do not touch objects on the ground.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Safety situation checked on November 26, 2026. WAS found no current sources on prices, permits or the state of the lava lake, so it does not publish that information. If you have reliable information, write to WAS. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class='dw-p'>Safety situation checked on November 26, 2026. WAS found no current sources on prices, permits or the state of the lava lake, so it does not publish that information. If you have reliable information, write to WAS. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.gov.br/mre/pt-br' class='dw-link' target='_blank' rel='noopener'>Itamaraty (Brazilian Foreign Ministry), travel advisories</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.gov.br/mre/pt-br' class='dw-link' target='_blank' rel='noopener'>Itamaraty (Brazilian Foreign Ministry), travel advisories</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security' class='dw-link' target='_blank' rel='noopener'>UK Government (FCDO), Ethiopia: safety, security and landmines (23/12/2026), checked 26/12/2026</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/ethiopia' class='dw-link' target='_blank' rel='noopener'>Government of Canada, travel advice: Ethiopia (updated 29/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08682e76175c63dc19dcf4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "erta-ale",
+   "lingua": "es",
+   "base": "cms-gravar/seguranca-urgentes-1-1235+fila",
+   "antes_sha256": {
+    "corpo": "0fde0cab3671174c172fd21a5b9d7fbb24450038312e0d6612a073d4c3c02a5a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class='dw-card-p'>La región es tierra afar. Siga las reglas de los guías locales y pregunte antes de fotografiar a las personas.</p></div></div>",
+     "depois": "<p class='dw-card-p'>La región es tierra afar. Siga las reglas de los guías locales y pregunte antes de fotografiar a las personas.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Minas y munición</h3><p class='dw-card-p'>El Reino Unido advierte de minas y munición sin detonar a lo largo de la frontera con Eritrea y en el límite entre Tigray y Amhara. Canadá, que desaconseja cualquier viaje a Afar, cita la misma frontera, otras zonas fronterizas y las regiones afectadas por conflictos. No salga de las carreteras principales ni toque objetos en el suelo.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p></div></div>"
+    },
+    {
+     "antes": "<p class='dw-p'>Situación de seguridad verificada el 26 de noviembre de 2026. La WAS no encontró fuentes actuales sobre precios, permisos y el estado del lago de lava, y por eso no publica esos datos. Si tiene información confiable, escriba a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class='dw-p'>Situación de seguridad verificada el 26 de noviembre de 2026. La WAS no encontró fuentes actuales sobre precios, permisos y el estado del lago de lava, y por eso no publica esos datos. Si tiene información confiable, escriba a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.gov.br/mre/pt-br' class='dw-link' target='_blank' rel='noopener'>Itamaraty (cancillería de Brasil), avisos de viaje</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.gov.br/mre/pt-br' class='dw-link' target='_blank' rel='noopener'>Itamaraty (cancillería de Brasil), avisos de viaje</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security' class='dw-link' target='_blank' rel='noopener'>Gobierno del Reino Unido (FCDO), Etiopía: seguridad y minas (23/12/2026), consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/ethiopia' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá, consejos de viaje: Etiopía (actualizado el 29/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08682e76175c63dc19dcf4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "erta-ale",
+   "lingua": "fr",
+   "base": "cms-gravar/seguranca-urgentes-1-1235+fila",
+   "antes_sha256": {
+    "corpo": "b5bf34882455b175632a7d39bfee5275ee55002974aba428de304b529ce3bff9",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">La région est une terre afar. Suivez les règles des guides locaux et demandez avant de photographier des personnes.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">La région est une terre afar. Suivez les règles des guides locaux et demandez avant de photographier des personnes.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Mines et munitions</h3><p class=\"dw-card-p\">Le Royaume-Uni signale des mines et des munitions non explosées le long de la frontière avec l’Érythrée et à la limite entre le Tigré et l’Amhara. Le Canada, qui déconseille tout voyage en Afar, cite la même frontière, d’autres zones frontalières et les régions touchées par les conflits. Restez sur les routes principales et ne touchez pas aux objets au sol.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Paludisme</h3><p class=\"dw-card-p\">Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Situation sécuritaire vérifiée le 26 novembre 2026. La WAS n’a pas trouvé de sources actuelles sur les prix, les permis et l’état du lac de lave, et ne publie donc pas ces données. Si vous disposez d’une information fiable, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Situation sécuritaire vérifiée le 26 novembre 2026. La WAS n’a pas trouvé de sources actuelles sur les prix, les permis et l’état du lac de lave, et ne publie donc pas ces données. Si vous disposez d’une information fiable, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.br/mre/pt-br\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Itamaraty, conseils aux voyageurs</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.br/mre/pt-br\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Itamaraty, conseils aux voyageurs</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Éthiopie : sécurité et mines (23/12/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Éthiopie (mis à jour le 29/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae5d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lalibela",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "6c64bf08f6e1273365f3017aa40a1bb61941031f375a8fc1209b528a83fbb68a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Cidade santa · Etiópia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Cidade santa · Etiópia</div><div class=\"ds-note\"><strong>Não viaje para Lalibela agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem à região de Amhara, que está em conflito armado. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "</strong> Espere por três sinais juntos: os EUA tirarem Amhara do nível 4, o Reino Unido retirar o “não viaje” da região e a Ethiopian Airlines vender o voo com regularidade. Depois, peça à seguradora a cobertura por escrito. Para acompanhar, siga as páginas da Etiópia em travel.state.gov e em gov.uk. O visto de turismo é pedido em evisa.gov.et, por qualquer nacionalidade: brasileiros, americanos, britânicos, franceses, espanhóis e portugueses. Vale 30 dias, com uma entrada, e ficar além do prazo custa 30 dólares por dia. O visto aprovado não quer dizer que a região seja segura.</p>",
+     "depois": "</strong> Espere por três sinais juntos: os EUA tirarem Amhara do nível 4, o Reino Unido retirar o “não viaje” da região e a Ethiopian Airlines vender o voo com regularidade. Depois, peça à seguradora a cobertura por escrito. Para acompanhar, siga as páginas da Etiópia em travel.state.gov e em gov.uk. O visto de turismo é pedido em evisa.gov.et, por qualquer nacionalidade: brasileiros, americanos, britânicos, franceses, espanhóis e portugueses. Vale 30 dias, com uma entrada, e ficar além do prazo custa 30 dólares por dia. O visto aprovado não quer dizer que a região seja segura.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> O Reino Unido avisa que há minas e munição não detonada no limite entre Amhara e o Tigré, e o Canadá, em várias regiões do país: ninguém deve sair das estradas principais nem tocar em objetos no chão. A cidade fica a uns 2.500 metros, altitude em que o corpo já pode sentir falta de ar, dor de cabeça e enjoo: quem piora deve descer. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Etiópia: segurança e minas (23/12/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Etiópia (atualizado em 29/10/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viagem a grande altitude, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae5d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lalibela",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "195e2c304e237a7b6ac3c564355c36162fbd45431bdc69854e126c750d628cdf",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Holy town · Ethiopia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Holy town · Ethiopia</div><div class=\"ds-note\"><strong>Do not travel to Lalibela now.</strong> The United States, the United Kingdom and Canada advise against all travel to the Amhara region, which is in armed conflict. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "</strong> Wait for three signs together: the US taking Amhara off level 4, the UK lifting its “do not travel” for the region, and Ethiopian Airlines selling the flight on a regular basis. Then ask your insurer for cover in writing. To follow the situation, use the Ethiopia pages at travel.state.gov and gov.uk. The tourist visa is requested at evisa.gov.et, by any nationality: Brazilian, American, British, French, Spanish or Portuguese. It lasts 30 days, with one entry, and overstaying costs 30 dollars a day. An approved visa does not mean the region is safe.</p>",
+     "depois": "</strong> Wait for three signs together: the US taking Amhara off level 4, the UK lifting its “do not travel” for the region, and Ethiopian Airlines selling the flight on a regular basis. Then ask your insurer for cover in writing. To follow the situation, use the Ethiopia pages at travel.state.gov and gov.uk. The tourist visa is requested at evisa.gov.et, by any nationality: Brazilian, American, British, French, Spanish or Portuguese. It lasts 30 days, with one entry, and overstaying costs 30 dollars a day. An approved visa does not mean the region is safe.</p><p class=\"dw-p\"><strong>Other local risks.</strong> The United Kingdom warns of landmines and unexploded ordnance on the line between Amhara and Tigray, and Canada in several regions of the country: nobody should leave the main roads or touch objects on the ground. The town sits at about 2,500 metres, high enough to bring breathlessness, headache and nausea: anyone who gets worse should go down. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Ethiopia: safety, security and landmines (23/12/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Ethiopia (updated 29/10/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), high-altitude travel and altitude illness, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae5d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lalibela",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "f6584f253501fc40f20610d7cea00ddbfa3067c7dce2c6ba1755a7fcf00a7076",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Ciudad santa · Etiopía</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Ciudad santa · Etiopía</div><div class=\"ds-note\"><strong>No viajes a Lalibela ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje a la región de Amhara, que está en conflicto armado. Avisos leídos el 26 de diciembre de 2026. Mira la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirma en el aviso de tu gobierno.</div>"
+    },
+    {
+     "antes": "</strong> Espera a ver tres señales juntas: que EE. UU. saque a Amhara del nivel 4, que el Reino Unido retire el “no viajes” de la región y que Ethiopian Airlines venda el vuelo con regularidad. Después, pide a tu aseguradora la cobertura por escrito. Para seguir la situación, usa las páginas de Etiopía en travel.state.gov y en gov.uk. El visado de turismo se pide en evisa.gov.et, con cualquier nacionalidad: brasileños, estadounidenses, británicos, franceses, españoles y portugueses. Vale 30 días, con una entrada, y pasarse del plazo cuesta 30 dólares al día. Un visado aprobado no quiere decir que la región sea segura.</p>",
+     "depois": "</strong> Espera a ver tres señales juntas: que EE. UU. saque a Amhara del nivel 4, que el Reino Unido retire el “no viajes” de la región y que Ethiopian Airlines venda el vuelo con regularidad. Después, pide a tu aseguradora la cobertura por escrito. Para seguir la situación, usa las páginas de Etiopía en travel.state.gov y en gov.uk. El visado de turismo se pide en evisa.gov.et, con cualquier nacionalidad: brasileños, estadounidenses, británicos, franceses, españoles y portugueses. Vale 30 días, con una entrada, y pasarse del plazo cuesta 30 dólares al día. Un visado aprobado no quiere decir que la región sea segura.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> El Reino Unido advierte de minas y munición sin detonar en el límite entre Amhara y Tigray, y Canadá, en varias regiones del país: nadie debe salir de las carreteras principales ni tocar objetos en el suelo. La ciudad está a unos 2.500 metros, altitud en la que ya puede haber falta de aire, dolor de cabeza y náuseas: quien empeore debe bajar. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Etiopía: seguridad y minas (23/12/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Etiopía (actualizado el 29/10/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viajes a gran altitud, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae5d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lalibela",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "680b8becf420604234d7d0b46ea1f8c52b9f485d9c409b0c72b50f09e4c48ad8",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Ville sainte · Éthiopie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Ville sainte · Éthiopie</div><div class=\"ds-note\"><strong>N’allez pas à Lalibela en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans la région Amhara, en proie à un conflit armé. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "</strong> Attendez trois signes réunis : que les États-Unis retirent l’Amhara du niveau 4, que le Royaume-Uni lève son « n’y allez pas » pour la région et qu’Ethiopian Airlines vende le vol de façon régulière. Demandez ensuite à votre assureur une garantie écrite. Pour suivre la situation, consultez les pages sur l’Éthiopie de travel.state.gov et de gov.uk. Le visa de tourisme se demande sur evisa.gov.et, quelle que soit la nationalité : Brésiliens, Américains, Britanniques, Français, Espagnols et Portugais. Il vaut 30 jours, avec une seule entrée, et dépasser la durée coûte 30 dollars par jour. Un visa accordé ne veut pas dire que la région est sûre.</p>",
+     "depois": "</strong> Attendez trois signes réunis : que les États-Unis retirent l’Amhara du niveau 4, que le Royaume-Uni lève son « n’y allez pas » pour la région et qu’Ethiopian Airlines vende le vol de façon régulière. Demandez ensuite à votre assureur une garantie écrite. Pour suivre la situation, consultez les pages sur l’Éthiopie de travel.state.gov et de gov.uk. Le visa de tourisme se demande sur evisa.gov.et, quelle que soit la nationalité : Brésiliens, Américains, Britanniques, Français, Espagnols et Portugais. Il vaut 30 jours, avec une seule entrée, et dépasser la durée coûte 30 dollars par jour. Un visa accordé ne veut pas dire que la région est sûre.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Le Royaume-Uni signale des mines et des munitions non explosées à la limite entre l’Amhara et le Tigré, et le Canada dans plusieurs régions du pays : personne ne doit quitter les routes principales ni toucher aux objets au sol. La ville se trouve à environ 2 500 mètres, une altitude où peuvent déjà apparaître essoufflement, maux de tête et nausées : si l’état s’aggrave, il faut descendre. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Éthiopie : sécurité et mines (23/12/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Éthiopie (mis à jour le 29/10/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), voyage en haute altitude, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "simien-mountains",
+   "lingua": "pt",
+   "base": "cms-gravar/e179-simien-1827+fila",
+   "antes_sha256": {
+    "corpo": "0e38309b773400d9ea1155d1103ad368b9e38288917413850ef30b1a6ab5c9ae",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Etiópia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Etiópia</div><div class=\"ds-note\"><strong>Não viaje para as Montanhas Simien agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem à região de Amhara, que está em conflito armado. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Para quando os avisos mudarem: o visto de turismo é pedido pela internet, em evisa.gov.et, vale 30 dias com uma entrada e serve a todas as nacionalidades, com chegada pelo aeroporto de Adis Abeba. O preço varia conforme a fonte, então confira no site. Leve o certificado de febre amarela se vier de país com risco, como o Brasil. Há malária abaixo de 2.000 metros. O parque passa de 3.000 metros, e o mal de altitude pede subida lenta.</p>",
+     "depois": "<p class=\"dw-p\">Para quando os avisos mudarem: o visto de turismo é pedido pela internet, em evisa.gov.et, vale 30 dias com uma entrada e serve a todas as nacionalidades, com chegada pelo aeroporto de Adis Abeba. O preço varia conforme a fonte, então confira no site. Leve o certificado de febre amarela se vier de país com risco, como o Brasil. Há malária abaixo de 2.000 metros. O parque passa de 3.000 metros, e o mal de altitude pede subida lenta.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> O Reino Unido avisa que há minas e munição não detonada no limite entre Amhara e o Tigré, e o Canadá, em várias regiões do país: ninguém deve sair das estradas principais nem tocar em objetos no chão. Os penhascos do parque caem até uns 1.500 metros, e a névoa esconde a borda: uma queda ali é fatal.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Debark</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Debark</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Etiópia: segurança e minas (23/12/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Etiópia (atualizado em 29/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "simien-mountains",
+   "lingua": "en",
+   "base": "cms-gravar/e179-simien-1827+fila",
+   "antes_sha256": {
+    "corpo": "fde9f43d8ec789c06fdb5294516b27db074226f32d31bfd470d92fc55633bfd1",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · National park · Ethiopia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · National park · Ethiopia</div><div class=\"ds-note\"><strong>Do not travel to the Simien Mountains now.</strong> The United States, the United Kingdom and Canada advise against all travel to the Amhara region, which is in armed conflict. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">For when the advisories change: the tourist visa is requested online, at evisa.gov.et, lasts 30 days with a single entry and is open to all nationalities, arriving through Addis Ababa airport. The price varies by source, so check the website. Carry a yellow fever certificate if you come from a country with risk, such as Brazil. There is malaria below 2,000 metres. The park rises above 3,000 metres, and altitude sickness calls for a slow ascent.</p>",
+     "depois": "<p class=\"dw-p\">For when the advisories change: the tourist visa is requested online, at evisa.gov.et, lasts 30 days with a single entry and is open to all nationalities, arriving through Addis Ababa airport. The price varies by source, so check the website. Carry a yellow fever certificate if you come from a country with risk, such as Brazil. There is malaria below 2,000 metres. The park rises above 3,000 metres, and altitude sickness calls for a slow ascent.</p><p class=\"dw-p\"><strong>Other local risks.</strong> The United Kingdom warns of landmines and unexploded ordnance on the line between Amhara and Tigray, and Canada in several regions of the country: nobody should leave the main roads or touch objects on the ground. The park’s cliffs drop as much as 1,500 metres, and mist hides the edge: a fall there is fatal.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Debarq</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Debarq</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Ethiopia: safety, security and landmines (23/12/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Ethiopia (updated 29/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "simien-mountains",
+   "lingua": "es",
+   "base": "cms-gravar/e179-simien-1827+fila",
+   "antes_sha256": {
+    "corpo": "da5bc342c212e5d16d2908ce8d9bca3b5a0cf5c32b0b8ca934330deba08118bf",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Etiopía</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Etiopía</div><div class=\"ds-note\"><strong>No viajes a las Montañas Simien ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje a la región de Amhara, que está en conflicto armado. Avisos leídos el 26 de diciembre de 2026. Mira la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirma en el aviso de tu gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Para cuando cambien los avisos: el visado de turismo se pide por internet, en evisa.gov.et, vale 30 días con una entrada y sirve para todas las nacionalidades, con llegada por el aeropuerto de Adís Abeba. El precio varía según la fuente, así que consúltalo en la web. Lleva el certificado de fiebre amarilla si vienes de un país con riesgo, como Brasil. Hay malaria por debajo de 2000 metros. El parque supera los 3000 metros, y el mal de altura pide subir despacio.</p>",
+     "depois": "<p class=\"dw-p\">Para cuando cambien los avisos: el visado de turismo se pide por internet, en evisa.gov.et, vale 30 días con una entrada y sirve para todas las nacionalidades, con llegada por el aeropuerto de Adís Abeba. El precio varía según la fuente, así que consúltalo en la web. Lleva el certificado de fiebre amarilla si vienes de un país con riesgo, como Brasil. Hay malaria por debajo de 2000 metros. El parque supera los 3000 metros, y el mal de altura pide subir despacio.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> El Reino Unido advierte de minas y munición sin detonar en el límite entre Amhara y Tigray, y Canadá, en varias regiones del país: nadie debe salir de las carreteras principales ni tocar objetos en el suelo. Los acantilados del parque caen hasta unos 1.500 metros, y la niebla oculta el borde: una caída allí es mortal.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Debark</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Debark</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Etiopía: seguridad y minas (23/12/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Etiopía (actualizado el 29/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "simien-mountains",
+   "lingua": "fr",
+   "base": "cms-gravar/e179-simien-1827+fila",
+   "antes_sha256": {
+    "corpo": "9b9cf1f4e04164004c7a3fac5fe04467ec997eab517c9419740cdeac4fae739e",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Éthiopie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Éthiopie</div><div class=\"ds-note\"><strong>Ne vous rendez pas dans les monts Simien en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans la région Amhara, en proie à un conflit armé. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Pour quand les avis changeront : le visa de tourisme se demande en ligne, sur evisa.gov.et, vaut 30 jours avec une seule entrée et est ouvert à toutes les nationalités, avec arrivée par l’aéroport d’Addis-Abeba. Le prix varie selon les sources : vérifiez-le sur le site. Emportez le certificat de fièvre jaune si vous venez d’un pays à risque, comme le Brésil. Le paludisme est présent au-dessous de 2 000 mètres. Le parc dépasse 3 000 mètres, et le mal des montagnes impose de monter lentement.</p>",
+     "depois": "<p class=\"dw-p\">Pour quand les avis changeront : le visa de tourisme se demande en ligne, sur evisa.gov.et, vaut 30 jours avec une seule entrée et est ouvert à toutes les nationalités, avec arrivée par l’aéroport d’Addis-Abeba. Le prix varie selon les sources : vérifiez-le sur le site. Emportez le certificat de fièvre jaune si vous venez d’un pays à risque, comme le Brésil. Le paludisme est présent au-dessous de 2 000 mètres. Le parc dépasse 3 000 mètres, et le mal des montagnes impose de monter lentement.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Le Royaume-Uni signale des mines et des munitions non explosées à la limite entre l’Amhara et le Tigré, et le Canada dans plusieurs régions du pays : personne ne doit quitter les routes principales ni toucher aux objets au sol. Les falaises du parc plongent jusqu’à environ 1 500 mètres, et la brume cache le bord : une chute y est mortelle.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Debark</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Debarq\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Debark</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Éthiopie : sécurité et mines (23/12/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ethiopia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Éthiopie (mis à jour le 29/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2a30c763f714c80168ef1a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "band-e-amir-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "09aa94054dc703eae983013c44efb4f35eb3f27ee3dfd700c6471e79e60257cf",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Afeganistão</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Afeganistão</div><div class=\"ds-note\"><strong>Não viaje para o Afeganistão agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Viajar contra o aviso do próprio governo costuma anular o seguro. Terremotos fortes são frequentes, e os hospitais têm poucos recursos.</p>",
+     "depois": "<p class=\"dw-p\">Viajar contra o aviso do próprio governo costuma anular o seguro. Terremotos fortes são frequentes, e os hospitais têm poucos recursos.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Apesar da limpeza, ainda há minas e munição não detonada em todo o país, avisa o Canadá: não saia da estrada nem do caminho marcado e não toque em objetos no chão. No inverno, com cerca de −20 °C, os lagos congelam: não ande sobre o gelo. De março a maio, a chuva traz enchentes e deslizamentos. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 22 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 22 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: lista de avisos por país, consultada em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/afghanistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Afeganistão (atualizado em 14/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2a30c763f714c80168ef1a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "band-e-amir-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "404a6c3c83bff37942f3a82474eab69cc93caa6b7722dab5a8c78258c8b5214e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · National park · Afghanistan</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · National park · Afghanistan</div><div class=\"ds-note\"><strong>Do not travel to Afghanistan now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Travelling against your own government’s advice usually voids your insurance. Strong earthquakes are frequent and hospitals have few resources.</p>",
+     "depois": "<p class=\"dw-p\">Travelling against your own government’s advice usually voids your insurance. Strong earthquakes are frequent and hospitals have few resources.</p><p class=\"dw-p\"><strong>Other local risks.</strong> Despite clearing, there are still landmines and unexploded ordnance throughout the country, Canada warns: stay on the road and the marked path and do not touch objects on the ground. In winter, at around −20 °C, the lakes freeze: do not walk on the ice. From March to May, rain brings floods and landslides. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 22 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 22 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisories by country, checked on 24 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/afghanistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Afghanistan (updated 14/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2a30c763f714c80168ef1a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "band-e-amir-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "a4c21515a7a4efb6962f3f58f3f6ace3a6d50c1a746864f34cec3391e568442c",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Afganistán</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Afganistán</div><div class=\"ds-note\"><strong>No viaje a Afganistán ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Viajar en contra del aviso del propio gobierno suele anular el seguro. Los terremotos fuertes son frecuentes y los hospitales tienen pocos recursos.</p>",
+     "depois": "<p class=\"dw-p\">Viajar en contra del aviso del propio gobierno suele anular el seguro. Los terremotos fuertes son frecuentes y los hospitales tienen pocos recursos.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> A pesar de la limpieza, todavía hay minas y munición sin detonar en todo el país, advierte Canadá: no se salga de la carretera ni del camino marcado y no toque objetos en el suelo. En invierno, con unos −20 °C, los lagos se congelan: no camine sobre el hielo. De marzo a mayo, la lluvia trae inundaciones y deslizamientos. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 22 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 22 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: lista de avisos por país, consultada el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/afghanistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Afganistán (actualizado el 14/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2a30c763f714c80168ef1a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "band-e-amir-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-convites-2-1333+fila",
+   "antes_sha256": {
+    "corpo": "5ca1b736cae9fef7a2b74eb9ad64fb274d505f712547e876b4a90d8f8c03dbcc",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Afghanistan</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Afghanistan</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Afghanistan en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Voyager contre l’avis de son propre gouvernement annule en général l’assurance. Les forts séismes sont fréquents et les hôpitaux ont peu de moyens.</p>",
+     "depois": "<p class=\"dw-p\">Voyager contre l’avis de son propre gouvernement annule en général l’assurance. Les forts séismes sont fréquents et les hôpitaux ont peu de moyens.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Malgré le déminage, il reste des mines et des munitions non explosées dans tout le pays, avertit le Canada : ne quittez ni la route ni le chemin balisé et ne touchez pas aux objets au sol. En hiver, vers −20 °C, les lacs gèlent : ne marchez pas sur la glace. De mars à mai, la pluie provoque des inondations et des glissements de terrain. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 22 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 22 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : liste des avis par pays, consultée le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/afghanistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Afghanistan (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cca17cd5b1f23a23186a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "carpathian-national-nature-park",
+   "lingua": "pt",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "5f8fd47ca0e0e55908a1e34355802bbd3fbb85dce472947abcac6fdb734b8e48",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Ucrânia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Ucrânia</div><div class=\"ds-note\"><strong>Não viaje para a Ucrânia agora.</strong> O país está em guerra. Os Estados Unidos e o Canadá desaconselham qualquer viagem, e o Reino Unido só admite viagem essencial à região do parque. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Viajar contra o aviso do próprio governo costuma anular o seguro. Quem tem família ou trabalho no país deve seguir as orientações da embaixada e ter um plano de saída próprio.</p>",
+     "depois": "<p class=\"dw-p\">Viajar contra o aviso do próprio governo costuma anular o seguro. Quem tem família ou trabalho no país deve seguir as orientações da embaixada e ter um plano de saída próprio.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> Pode haver munição não detonada em qualquer parte da Ucrânia, e o risco é maior no sul e no leste, avisa o Reino Unido: não chegue perto nem toque, guarde o lugar e ligue para 101. No inverno, há avalanches e neve pesada, segundo o Canadá. De abril a novembro, carrapatos transmitem encefalite nas matas de algumas áreas: use calça comprida e examine o corpo.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 21 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 21 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Hoverla (altitude, rota de 1880, nascente do Prut)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Hoverla (altitude, rota de 1880, nascente do Prut)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Ucrânia: segurança e munição não detonada, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ukraine\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Ucrânia (atualizado em 26/5/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cca17cd5b1f23a23186a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "carpathian-national-nature-park",
+   "lingua": "en",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "1844ed50ebc17d2cbabc2f26256466471a61b055637a9f156a2f6fbcfcdab9f5",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · National park · Ukraine</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · National park · Ukraine</div><div class=\"ds-note\"><strong>Do not travel to Ukraine now.</strong> The country is at war. The United States and Canada advise against all travel, and the United Kingdom accepts only essential travel to the park’s region. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Travelling against your own government’s advice usually voids your insurance. Anyone with family or work in the country should follow their embassy’s guidance and have their own exit plan.</p>",
+     "depois": "<p class=\"dw-p\">Travelling against your own government’s advice usually voids your insurance. Anyone with family or work in the country should follow their embassy’s guidance and have their own exit plan.</p><p class=\"dw-p\"><strong>Other local risks.</strong> Unexploded ordnance may be found anywhere in Ukraine, with a higher risk in the south and east, the United Kingdom warns: do not go near or touch it, note the place and call 101. In winter there are avalanches and heavy snow, according to Canada. From April to November, ticks spread encephalitis in the forests of some areas: wear long trousers and check your body.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 21 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 21 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hoverla (height, 1880 route, source of the Prut)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hoverla (height, 1880 route, source of the Prut)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Ukraine: safety, security and unexploded ordnance, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ukraine\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Ukraine (updated 26/5/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cca17cd5b1f23a23186a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "carpathian-national-nature-park",
+   "lingua": "es",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "ff879b39de06d735eb05bd3a009cda67a2b2c7c00d2ec9c44232bd8c790a7c70",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Ucrania</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Ucrania</div><div class=\"ds-note\"><strong>No viaje a Ucrania ahora.</strong> El país está en guerra. Estados Unidos y Canadá desaconsejan cualquier viaje, y el Reino Unido solo admite viajes esenciales a la región del parque. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Viajar en contra del aviso del propio gobierno suele anular el seguro. Quien tenga familia o trabajo en el país debe seguir las indicaciones de su embajada y contar con un plan de salida propio.</p>",
+     "depois": "<p class=\"dw-p\">Viajar en contra del aviso del propio gobierno suele anular el seguro. Quien tenga familia o trabajo en el país debe seguir las indicaciones de su embajada y contar con un plan de salida propio.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> Puede haber munición sin detonar en cualquier parte de Ucrania, y el riesgo es mayor en el sur y el este, advierte el Reino Unido: no se acerque ni la toque, anote el lugar y llame al 101. En invierno hay avalanchas y nieve intensa, según Canadá. De abril a noviembre, las garrapatas transmiten encefalitis en los bosques de algunas zonas: use pantalón largo y revise el cuerpo.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 21 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 21 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hoverla (altitud, ruta de 1880, nacimiento del Prut)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Hoverla (altitud, ruta de 1880, nacimiento del Prut)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Ucrania: seguridad y munición sin detonar, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ukraine\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Ucrania (actualizado el 26/5/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cca17cd5b1f23a23186a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "carpathian-national-nature-park",
+   "lingua": "fr",
+   "base": "cms-gravar/og-destinos-europa-0122",
+   "antes_sha256": {
+    "corpo": "dc913b2223a87e98334f50c5de9227726c5c37e5b01ba160c077f094ddd74096",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Ukraine</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Ukraine</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Ukraine en ce moment.</strong> Le pays est en guerre. Les États-Unis et le Canada déconseillent tout voyage, et le Royaume-Uni n’admet que les voyages essentiels dans la région du parc. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Voyager contre l’avis de son propre gouvernement annule en général l’assurance. Ceux qui ont de la famille ou un travail dans le pays doivent suivre les consignes de leur ambassade et prévoir leur propre plan de départ.</p>",
+     "depois": "<p class=\"dw-p\">Voyager contre l’avis de son propre gouvernement annule en général l’assurance. Ceux qui ont de la famille ou un travail dans le pays doivent suivre les consignes de leur ambassade et prévoir leur propre plan de départ.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> Des munitions non explosées peuvent se trouver partout en Ukraine, avec un risque plus élevé dans le sud et l’est, avertit le Royaume-Uni : n’approchez pas, ne touchez à rien, notez l’endroit et appelez le 101. En hiver, il y a des avalanches et de fortes chutes de neige, selon le Canada. D’avril à novembre, les tiques transmettent l’encéphalite dans les forêts de certaines zones : portez un pantalon long et inspectez votre corps.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 21 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 21 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Hoverla (altitude, itinéraire de 1880, source du Prout)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Hoverla\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Hoverla (altitude, itinéraire de 1880, source du Prout)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/ukraine/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Ukraine : sécurité et munitions non explosées, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/ukraine\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Ukraine (mis à jour le 26/5/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d72",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "inle-lake",
+   "lingua": "pt",
+   "base": "cms-gravar/e122-mianmar-1443+fila",
+   "antes_sha256": {
+    "corpo": "8a1d46132265f51f4f862f8d9cb22546fb871fb86f3239a4daf861f3ffc2a1da",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Lago e templos · Mianmar</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Lago e templos · Mianmar</div><div class=\"ds-note\"><strong>Não viaje para o lago Inle agora.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem a Mianmar, e o Reino Unido só admite viagem essencial ao sul e ao leste do estado de Shan. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A página britânica não cita o Inle pelo nome, e isso não quer dizer que o lago seja seguro. Ela lembra que a situação pode piorar em pouco tempo e que viajar contra o aviso pode anular o seguro. Quem tem família ou trabalho em Mianmar deve seguir a orientação da sua embaixada.</p>",
+     "depois": "<p class=\"dw-p\">A página britânica não cita o Inle pelo nome, e isso não quer dizer que o lago seja seguro. Ela lembra que a situação pode piorar em pouco tempo e que viajar contra o aviso pode anular o seguro. Quem tem família ou trabalho em Mianmar deve seguir a orientação da sua embaixada.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> De maio a novembro, chuvas fortes podem causar enxurradas e deslizamentos, segundo o Canadá, e novos tremores de terra são prováveis: não entre em prédios nem estupas com rachaduras. Há cólera em partes do país: beba só água tratada. Há malária em partes do país: quem precisa ir deve falar antes com um médico sobre o remédio preventivo, usar repelente e mosquiteiro e procurar atendimento na hora se tiver febre, mesmo meses depois de voltar.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: a lenda de Ashoka em In Dein</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: a lenda de Ashoka em In Dein</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/myanmar\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Mianmar (atualizado em 15/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d72",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "inle-lake",
+   "lingua": "en",
+   "base": "cms-gravar/e122-mianmar-1443+fila",
+   "antes_sha256": {
+    "corpo": "935b8edce35e0058998dc602e4d3bbe825d34dcacc27c0c3fbcedce6d106b192",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Lake and temples · Myanmar</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Lake and temples · Myanmar</div><div class=\"ds-note\"><strong>Do not travel to Inle Lake now.</strong> The United States and Canada advise against all travel to Myanmar, and the United Kingdom accepts only essential travel to southern and eastern Shan State. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The British page does not mention Inle by name, and that does not make the lake safe. It points out that things can get worse at short notice and that travelling against the advice can void your insurance. Anyone with family or work in Myanmar should follow their embassy’s guidance.</p>",
+     "depois": "<p class=\"dw-p\">The British page does not mention Inle by name, and that does not make the lake safe. It points out that things can get worse at short notice and that travelling against the advice can void your insurance. Anyone with family or work in Myanmar should follow their embassy’s guidance.</p><p class=\"dw-p\"><strong>Other local risks.</strong> From May to November, heavy rain can cause flash floods and landslides, according to Canada, and more earth tremors are likely: do not enter cracked buildings or stupas. Cholera is present in parts of the country: drink only treated water. Malaria is present in parts of the country: anyone who has to go should ask a doctor beforehand about preventive medicine, use repellent and a mosquito net, and get care at once for any fever, even months after returning.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: the Ashoka legend at In Dein</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: the Ashoka legend at In Dein</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/myanmar\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Myanmar (updated 15/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d72",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "inle-lake",
+   "lingua": "es",
+   "base": "cms-gravar/e122-mianmar-1443+fila",
+   "antes_sha256": {
+    "corpo": "fb0d2324aba8aaa4a1d7897a01a2941a29150d2f99332204497493256a4c16b2",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Lago y templos · Myanmar</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Lago y templos · Myanmar</div><div class=\"ds-note\"><strong>No viaje al lago Inle ahora.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje a Myanmar, y el Reino Unido solo admite viajes esenciales al sur y al este del estado de Shan. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La página británica no menciona el Inle por su nombre, y eso no significa que el lago sea seguro. Recuerda que la situación puede empeorar en poco tiempo y que viajar en contra del aviso puede anular el seguro. Quien tenga familia o trabajo en Myanmar debe seguir las indicaciones de su embajada.</p>",
+     "depois": "<p class=\"dw-p\">La página británica no menciona el Inle por su nombre, y eso no significa que el lago sea seguro. Recuerda que la situación puede empeorar en poco tiempo y que viajar en contra del aviso puede anular el seguro. Quien tenga familia o trabajo en Myanmar debe seguir las indicaciones de su embajada.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> De mayo a noviembre, las lluvias fuertes pueden causar crecidas repentinas y deslizamientos, según Canadá, y es probable que haya más temblores: no entre en edificios ni estupas con grietas. Hay cólera en partes del país: beba solo agua tratada. Hay malaria en partes del país: quien tenga que ir debe consultar antes con un médico sobre la medicación preventiva, usar repelente y mosquitero y pedir atención de inmediato si tiene fiebre, incluso meses después de volver.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: la leyenda de Ashoka en In Dein</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News: la leyenda de Ashoka en In Dein</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/myanmar\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Myanmar (actualizado el 15/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d72",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "inle-lake",
+   "lingua": "fr",
+   "base": "cms-gravar/e122-mianmar-1443+fila",
+   "antes_sha256": {
+    "corpo": "6922f39c6d0b2d0ca687a4d36836469d57c4d19107bb60da25ef4174cac6da00",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Lac et temples · Birmanie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Lac et temples · Birmanie</div><div class=\"ds-note\"><strong>Ne vous rendez pas au lac Inle en ce moment.</strong> Les États-Unis et le Canada déconseillent tout voyage en Birmanie, et le Royaume-Uni n’admet que les voyages essentiels dans le sud et l’est de l’État Shan. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La page britannique ne cite pas le lac Inle par son nom, et cela ne le rend pas sûr pour autant. Elle rappelle que la situation peut se dégrader en peu de temps et que voyager contre l’avis peut annuler l’assurance. Ceux qui ont de la famille ou un travail en Birmanie doivent suivre les consignes de leur ambassade.</p>",
+     "depois": "<p class=\"dw-p\">La page britannique ne cite pas le lac Inle par son nom, et cela ne le rend pas sûr pour autant. Elle rappelle que la situation peut se dégrader en peu de temps et que voyager contre l’avis peut annuler l’assurance. Ceux qui ont de la famille ou un travail en Birmanie doivent suivre les consignes de leur ambassade.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> De mai à novembre, de fortes pluies peuvent provoquer des crues soudaines et des glissements de terrain, selon le Canada, et de nouvelles secousses sont probables : n’entrez pas dans des bâtiments ou des stupas fissurés. Le choléra est présent dans certaines régions : ne buvez que de l’eau traitée. Le paludisme est présent dans certaines régions du pays : toute personne obligée de s’y rendre doit consulter un médecin avant le départ au sujet du traitement préventif, utiliser un répulsif et une moustiquaire, et se faire soigner sans attendre en cas de fièvre, même des mois après le retour.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News : la légende d’Ashoka à In Dein</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.thevintagenews.com/2015/09/25/the-breath-taking-village-of-temples-lost-to-the-myanmar-jungle/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Vintage News : la légende d’Ashoka à In Dein</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/myanmar\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Birmanie (mis à jour le 15/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "citadelle-laferriere",
+   "lingua": "pt",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "97aeecf08bd95f4b3ca4e9d43c53549d9611ccff3d8e24a9e090ca62f73bd52e"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Patrimônio · Norte do Haiti · América Central e Caribe</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Patrimônio · Norte do Haiti · América Central e Caribe</div><div class=\"ds-note\"><strong>Não viaje para o Haiti agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#seguranca\" class=\"dw-link\">seção Segurança</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Tenha um plano de saída: o aeroporto de Cap-Haïtien é a melhor opção para deixar o país.</li>",
+     "depois": "<li class=\"ds-li\">Tenha um plano de saída: o aeroporto de Cap-Haïtien é a melhor opção para deixar o país.</li><li class=\"ds-li\">Malária e cólera: os Estados Unidos recomendam remédio preventivo contra a malária a todo viajante, mesmo em estada curta. Fale antes com um médico, use repelente e mosquiteiro, e procure atendimento na hora se tiver febre. Beba só água tratada: há cólera em partes do país.</li><li class=\"ds-li\">Furacões, enchentes e terremotos: a temporada de furacões vai de junho a novembro, as chuvas podem causar enchentes graves e o país fica em zona de terremotos, segundo o Canadá. Acompanhe a previsão e as ordens das autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pt.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navio)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navio)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pt.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navio)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navio)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), aviso de viagem do Haiti, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "citadelle-laferriere",
+   "lingua": "en",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "7e5c551c376f9f5cb2f100e9311669bc29a8461c1e7ac88622b048603b13f183"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Heritage · Northern Haiti · Central America &amp; the Caribbean</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Heritage · Northern Haiti · Central America &amp; the Caribbean</div><div class=\"ds-note\"><strong>Do not travel to Haiti now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#seguranca\" class=\"dw-link\">Safety section</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Have an exit plan: Cap-Haïtien airport is the best option for leaving the country.</li>",
+     "depois": "<li class=\"ds-li\">Have an exit plan: Cap-Haïtien airport is the best option for leaving the country.</li><li class=\"ds-li\">Malaria and cholera: the United States recommends preventive malaria medicine for every traveler, even on short stays. Talk to a doctor beforehand, use repellent and a mosquito net, and get care at once for any fever. Drink only treated water: cholera is present in parts of the country.</li><li class=\"ds-li\">Hurricanes, floods and earthquakes: the hurricane season runs from June to November, rain can cause severe flooding and the country lies in an earthquake zone, according to Canada. Follow the forecast and the authorities’ orders.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Santa María (ship)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Santa María (ship)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Haiti travel advice, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "citadelle-laferriere",
+   "lingua": "es",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "4ac3bc50449eb7875e66486259d427731804d88cf1d2668a37cfa99e234e48d4"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Patrimonio · Norte de Haití · Centroamérica y el Caribe</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Patrimonio · Norte de Haití · Centroamérica y el Caribe</div><div class=\"ds-note\"><strong>No viaje a Haití ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#seguranca\" class=\"dw-link\">sección Seguridad</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Tenga un plan de salida: el aeropuerto de Cap-Haïtien es la mejor opción para dejar el país.</li>",
+     "depois": "<li class=\"ds-li\">Tenga un plan de salida: el aeropuerto de Cap-Haïtien es la mejor opción para dejar el país.</li><li class=\"ds-li\">Malaria y cólera: Estados Unidos recomienda medicación preventiva contra la malaria a todo viajero, incluso en estancias cortas. Consulte antes con un médico, use repelente y mosquitero, y pida atención de inmediato si tiene fiebre. Beba solo agua tratada: hay cólera en partes del país.</li><li class=\"ds-li\">Huracanes, inundaciones y terremotos: la temporada de huracanes va de junio a noviembre, las lluvias pueden causar inundaciones graves y el país está en zona de terremotos, según Canadá. Siga el pronóstico y las órdenes de las autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirme en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirme en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://es.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, La Santa María</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://es.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, La Santa María</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), aviso de viaje de Haití, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "citadelle-laferriere",
+   "lingua": "fr",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "397ba21d42559063a7d84df410aa7683a373f56bf44eb65f844e1baed5b5be5c"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Patrimoine · Nord d’Haïti · Amérique centrale et Caraïbes</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Patrimoine · Nord d’Haïti · Amérique centrale et Caraïbes</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Haïti en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#seguranca\" class=\"dw-link\">rubrique Sécurité</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Ayez un plan de sortie : l’aéroport du Cap-Haïtien est la meilleure option pour quitter le pays.</li>",
+     "depois": "<li class=\"ds-li\">Ayez un plan de sortie : l’aéroport du Cap-Haïtien est la meilleure option pour quitter le pays.</li><li class=\"ds-li\">Paludisme et choléra : les États-Unis recommandent un traitement préventif contre le paludisme à tous les voyageurs, même pour un court séjour. Consultez un médecin avant le départ, utilisez un répulsif et une moustiquaire, et faites-vous soigner sans attendre en cas de fièvre. Ne buvez que de l’eau traitée : le choléra est présent dans certaines régions.</li><li class=\"ds-li\">Ouragans, inondations et séismes : la saison des ouragans va de juin à novembre, les pluies peuvent provoquer de graves inondations et le pays se trouve en zone sismique, selon le Canada. Suivez les prévisions et les consignes des autorités.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://fr.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navire)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://fr.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navire)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navire)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), conseils aux voyageurs pour Haïti, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be606367ae1572288c15a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-paektu",
+   "lingua": "pt",
+   "base": "cms-gravar/e126-paektu-1523+fila",
+   "antes_sha256": {
+    "corpo": "e79b89b816146b9cf57abf249314b05dc797dd20bdf2c63de649f62f28972c28",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Vulcão sagrado · Coreia do Norte</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Vulcão sagrado · Coreia do Norte</div><div class=\"ds-note\"><strong>Não viaje para a Coreia do Norte agora.</strong> Os Estados Unidos e o Canadá desaconselham qualquer viagem ao país, por risco de prisão arbitrária. O Reino Unido só admite viagem essencial. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#aviso\" class=\"dw-link\">situação atual</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">As fronteiras fecharam em 2020, na pandemia. As regras começaram a ser aliviadas e um turismo limitado voltou, mas nem todas as rotas funcionam. Viajar contra o aviso do próprio governo pode anular o seguro. Este guia não avalia a viagem pelo lado chinês, que tem regras e avisos próprios.</p>",
+     "depois": "<p class=\"dw-p\">As fronteiras fecharam em 2020, na pandemia. As regras começaram a ser aliviadas e um turismo limitado voltou, mas nem todas as rotas funcionam. Viajar contra o aviso do próprio governo pode anular o seguro. Este guia não avalia a viagem pelo lado chinês, que tem regras e avisos próprios.</p><p class=\"dw-p\"><strong>Outros riscos do lugar.</strong> No alto da montanha venta quase sempre e o frio é perigoso: a média do ano fica entre 5 e 7 °C negativos, conforme a fonte, e o inverno é bem mais frio que isso. De fim de junho a agosto, a chuva causa enchentes e deslizamentos, e em agosto e setembro há tufões, segundo o Canadá. Os hospitais são precários: às vezes faltam anestesia e antibiótico, avisa o Reino Unido, que cita também o mal de altitude em partes do país e a cólera. Beba só água fervida ou engarrafada.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país. Avisos conferidos pela WAS em 23 de dezembro de 2026. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: o lado chinês, Changbaishan, vira geoparque (28/3/2024)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: o lado chinês, Changbaishan, vira geoparque (28/3/2024)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/north-korea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Coreia do Norte, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/north-korea/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), Coreia do Norte: saúde (10/12/2025), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be606367ae1572288c15a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-paektu",
+   "lingua": "en",
+   "base": "cms-gravar/e126-paektu-1523+fila",
+   "antes_sha256": {
+    "corpo": "124a6341ab69711def13da79289e375ca8a328abc31536ee7c0c1dd2931bbe07",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Sacred volcano · North Korea</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Sacred volcano · North Korea</div><div class=\"ds-note\"><strong>Do not travel to North Korea now.</strong> The United States and Canada advise against all travel to the country, because of the risk of arbitrary detention. The United Kingdom accepts only essential travel. Advisories read on 26 December 2026. See the <a href=\"#aviso\" class=\"dw-link\">current situation</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The borders closed in 2020, during the pandemic. The rules have begun to ease and limited tourism has returned, but not every route is running. Travelling against your own government’s advice can void your insurance. This guide does not assess a trip on the Chinese side, which has its own rules and advisories.</p>",
+     "depois": "<p class=\"dw-p\">The borders closed in 2020, during the pandemic. The rules have begun to ease and limited tourism has returned, but not every route is running. Travelling against your own government’s advice can void your insurance. This guide does not assess a trip on the Chinese side, which has its own rules and advisories.</p><p class=\"dw-p\"><strong>Other local risks.</strong> High on the mountain the wind rarely stops and the cold is dangerous: the yearly average is between 5 and 7 °C below zero, depending on the source, and winter is much colder than that. From late June to August, rain causes floods and landslides, and there are typhoons in August and September, according to Canada. Hospitals are poor: anaesthetics and antibiotics are sometimes unavailable, warns the United Kingdom, which also mentions altitude sickness in parts of the country and cholera. Drink only boiled or bottled water.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">The security situation changes fast: before making any plans, check your own government’s travel advice. Advisories checked by WAS on 23 December 2026. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: the Chinese side, Changbaishan, becomes a geopark (28/3/2024)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: the Chinese side, Changbaishan, becomes a geopark (28/3/2024)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/north-korea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: North Korea, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/north-korea/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), North Korea: health (10/12/2025), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be606367ae1572288c15a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-paektu",
+   "lingua": "es",
+   "base": "cms-gravar/e126-paektu-1523+fila",
+   "antes_sha256": {
+    "corpo": "444b492a91ab756558ec655bc2132cb79d2ea223cbb26bbb53d3b0e8b885adaf",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Volcán sagrado · Corea del Norte</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Volcán sagrado · Corea del Norte</div><div class=\"ds-note\"><strong>No viaje a Corea del Norte ahora.</strong> Estados Unidos y Canadá desaconsejan cualquier viaje al país, por el riesgo de detención arbitraria. El Reino Unido solo admite viajes esenciales. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#aviso\" class=\"dw-link\">situación actual</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Las fronteras se cerraron en 2020, durante la pandemia. Las reglas empezaron a relajarse y ha vuelto un turismo limitado, pero no todas las rutas funcionan. Viajar en contra del aviso del propio gobierno puede anular el seguro. Esta guía no evalúa el viaje por el lado chino, que tiene reglas y avisos propios.</p>",
+     "depois": "<p class=\"dw-p\">Las fronteras se cerraron en 2020, durante la pandemia. Las reglas empezaron a relajarse y ha vuelto un turismo limitado, pero no todas las rutas funcionan. Viajar en contra del aviso del propio gobierno puede anular el seguro. Esta guía no evalúa el viaje por el lado chino, que tiene reglas y avisos propios.</p><p class=\"dw-p\"><strong>Otros riesgos del lugar.</strong> En lo alto de la montaña casi siempre hay viento y el frío es peligroso: la media del año está entre 5 y 7 °C bajo cero, según la fuente, y el invierno es mucho más frío. De fines de junio a agosto, la lluvia causa inundaciones y deslizamientos, y en agosto y septiembre hay tifones, según Canadá. Los hospitales son precarios: a veces faltan anestesia y antibióticos, advierte el Reino Unido, que también cita el mal de altura en partes del país y el cólera. Beba solo agua hervida o embotellada.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situación de seguridad cambia rápido: antes de cualquier plan, consulte el aviso de viaje de su país. Avisos verificados por la WAS el 23 de diciembre de 2026. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: el lado chino, Changbaishan, se convierte en geoparque (28/3/2024)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times: el lado chino, Changbaishan, se convierte en geoparque (28/3/2024)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/north-korea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Corea del Norte, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/north-korea/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), Corea del Norte: salud (10/12/2025), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2be606367ae1572288c15a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-paektu",
+   "lingua": "fr",
+   "base": "cms-gravar/e126-paektu-1523+fila",
+   "antes_sha256": {
+    "corpo": "44aaa3acfc3efa6e2e5f25258488850477cd1ca560edf4b9ccfca46483def856",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Volcan sacré · Corée du Nord</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Volcan sacré · Corée du Nord</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Corée du Nord en ce moment.</strong> Les États-Unis et le Canada déconseillent tout voyage dans le pays, en raison du risque de détention arbitraire. Le Royaume-Uni n’admet que les voyages essentiels. Avis lus le 26 décembre 2026. Voyez la <a href=\"#aviso\" class=\"dw-link\">situation actuelle</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Les frontières ont fermé en 2020, pendant la pandémie. Les règles ont commencé à s’assouplir et un tourisme limité a repris, mais toutes les liaisons ne fonctionnent pas. Voyager contre l’avis de son propre gouvernement peut annuler l’assurance. Ce guide n’évalue pas le voyage par le côté chinois, qui a ses propres règles et avis.</p>",
+     "depois": "<p class=\"dw-p\">Les frontières ont fermé en 2020, pendant la pandémie. Les règles ont commencé à s’assouplir et un tourisme limité a repris, mais toutes les liaisons ne fonctionnent pas. Voyager contre l’avis de son propre gouvernement peut annuler l’assurance. Ce guide n’évalue pas le voyage par le côté chinois, qui a ses propres règles et avis.</p><p class=\"dw-p\"><strong>Autres risques sur place.</strong> En haut de la montagne, le vent ne s’arrête presque jamais et le froid est dangereux : la moyenne annuelle se situe entre 5 et 7 °C au-dessous de zéro, selon les sources, et l’hiver est bien plus froid. De fin juin à août, la pluie provoque des inondations et des glissements de terrain, et il y a des typhons en août et en septembre, selon le Canada. Les hôpitaux sont précaires : anesthésiques et antibiotiques manquent parfois, avertit le Royaume-Uni, qui cite aussi le mal des montagnes dans certaines régions et le choléra. Ne buvez que de l’eau bouillie ou en bouteille.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">La situation sécuritaire change vite : avant tout projet, consultez les conseils aux voyageurs de votre pays. Avis vérifiés par la WAS le 23 décembre 2026. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times : le côté chinois, Changbaishan, devient géoparc (28/3/2024)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.koreatimes.co.kr/foreignaffairs/20240328/unesco-designates-chinese-side-of-mountain-paekdu-as-global-geopark\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Korea Times : le côté chinois, Changbaishan, devient géoparc (28/3/2024)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/north-korea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Corée du Nord, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/north-korea/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), Corée du Nord : santé (10/12/2025), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}
