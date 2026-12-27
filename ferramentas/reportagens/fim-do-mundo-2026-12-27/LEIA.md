@@ -4,6 +4,15 @@ Pronta e testada numa página simulada. Nada foi publicado, gravado no Webflow n
 **Não há fila do CMS.** As grandes reportagens são páginas fixas em `/world/`; não existe coleção delas, e coleção não entra nessa pasta. O caminho aqui é o de "O que fazemos" e `/lives`, de hoje: o texto mora no Worker, e o Webflow fica com o título, o SEO e poucas linhas. O "JSON de criação" é o da página.
 Endereço proposto: `/world/where-is-the-end-of-the-world`, igual nas 4 línguas.
 
+## Versão 1.0.2 (27/12, 17h)
+1. Subir `v1/reportagens/fim-do-mundo/*1.0.2*` e esperar o Worker.
+2. Trocar o head e o footer da página `6b315ecd7763a844f1d0e099` pelos de `montagem/criar-pagina.json`.
+3. Em `worker/corpos.js`, trocar `1.0.1` por `1.0.2` (2 lugares), ou copiar `montagem/porteiro/corpos.js`.
+
+Mudou: seis pontos no mapa (polos da África, da América do Norte e da Austrália; o ponto mais isolado do Atlântico Norte, do Atlântico Sul e do Índico) e a vista "Índico"; "O tamanho do vazio" em dois grupos, terra e mar; um parágrafo no capítulo 1; aviso sobre a República Centro-Africana na ficha 5; no quadro do Mike, a data (29/3/2017) e Skellig Michael; legendas sempre à esquerda; crédito "Cookson69" numa linha.
+Conta dos oceanos: `montagem/oceanos.py` (base, limites e provas no cabeçalho). Só o número do Atlântico Sul é da WAS; os do Atlântico Norte e do Índico são de Barnes (2019), refeitos.
+**Desfazer:** head, footer e `corpos.js` de volta para 1.0.1.
+
 ## Versão 1.0.1 (27/12, 16h30)
 A página já existe: `6b315ecd7763a844f1d0e099`, no espelho com a 1.0.0. Para passar à 1.0.1:
 1. Subir `v1/reportagens/fim-do-mundo/*1.0.1*` e `v1/leves-h/fim-do-mundo-chris-brown-mato-grosso-{1600,800}.webp` e esperar o Worker.
@@ -17,8 +26,8 @@ A de Chris Brown é recorte da vertical; o arquivo "-1600" tem 960 px de largura
 ## Arquivos
 | Arquivo | O que é |
 |---|---|
-| `v1/reportagens/fim-do-mundo/corpo-1.0.1-{pt,en,es,fr}.html` | o corpo de cada língua, com JSON-LD |
-| `.../fim-do-mundo-1.0.1.js` e `.css`, `.../og-1.0.1.jpg` | carrega o corpo e o mapa; estilo; foto de compartilhamento |
+| `v1/reportagens/fim-do-mundo/corpo-1.0.2-{pt,en,es,fr}.html` | o corpo de cada língua, com JSON-LD |
+| `.../fim-do-mundo-1.0.2.js` e `.css`, `.../og-1.0.2.jpg` | carrega o corpo e o mapa; estilo; foto de compartilhamento |
 | `montagem/montar.py` | gera tudo. `rotulos.py`: SEO, quadro do Mike, legendas novas, cartões, data. `base.css` e `entra.js`: moldes |
 | `montagem/criar-pagina.json` | criação da página, head, footer e línguas |
 | `montagem/teste/{pt,en,es,fr}.html` | páginas de teste, com o lugar das fotos que faltam |
@@ -29,7 +38,7 @@ A de Chris Brown é recorte da vertical; o arquivo "-1600" tem 960 px de largura
 | `montagem/A-CONFIRMAR.md` | perguntas ao Alberto |
 | `montagem/info/` | cópia de trabalho do assistente anterior; não é usada |
 
-O mapa é a `mini-mapa-reportagens-v8` como está: os 27 pontos vão na própria figura (`data-mm`). Não precisa de v9.
+O mapa é a `mini-mapa-reportagens-v8` como está: os 33 pontos vão na própria figura (`data-mm`). Não precisa de v9.
 
 ## 1. Fotos (antes de publicar)
 ```
@@ -55,7 +64,7 @@ Ver: `python3 -m http.server` na raiz e abrir `/ferramentas/reportagens/fim-do-m
 3. Na cópia ficam o menu, o cabeçalho (`header.pg-avex-section`, com o H1) e o rodapé. Conferir os ids com `get_all_elements`.
 4. `set_text_pt`; `set_page_freeform_code` com `head` e `footer`; línguas por `update_page_settings` e `update_static_content`.
 5. Não registrar `wasassinatura`, `wasminimapa` nem outro mini-mapa: a assinatura e o mapa já vêm no corpo.
-6. Publicar só o espelho e olhar: 4 línguas, claro e escuro, 390 e 1200; mapa abrindo em Tristão, "1 de 27"; um H1.
+6. Publicar só o espelho e olhar: 4 línguas, claro e escuro, 390 e 1200; mapa abrindo em Tristão, "1 de 33"; um H1.
 
 ## 4. Corpo no código da página (recomendado para a busca)
 ```
@@ -75,7 +84,7 @@ Página em rascunho; tirar a linha de `CORPOS`; menu anterior. Os arquivos de `v
 - 4 línguas, 390 e 1200 px, claro e escuro, com o `tema-1.1.44.js`: sem rolagem lateral, sem rótulo sobre rótulo, contraste do texto 4,5 ou mais, nenhuma foto quebrada. Os números brancos dentro das barras de "A régua do frio" foram vistos a olho.
 - `gera.py`: "to", "à" e "a" entre dois números. As 36 peças saem; vistas em imagem por amostra em cada língua, e medidas todas nos dois temas.
 - Dois consertos: os pontos do Havaí sumiam na montagem, e o tema claro pintava de bege uma seção sim, outra não.
-- Mapa: 27 pontos, 5 vistas. Os povos isolados não estão nele; o capítulo 6 não tem foto nem figura (o `montar.py` confere).
+- Mapa: 33 pontos, 6 vistas. Os povos isolados não estão nele; o capítulo 6 não tem foto nem figura (o `montar.py` confere).
 - O parágrafo que saiu do capítulo 6 não aparece em nenhuma língua (o `montar.py` confere os nomes).
 
 **Não conferido:** a página real no Webflow; o relevo de satélite do mapa (sem rede aqui); leitor de tela; leitura do quadro do Mike por falante nativo.

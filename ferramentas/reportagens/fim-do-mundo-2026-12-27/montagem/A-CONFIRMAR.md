@@ -1,8 +1,8 @@
 # A confirmar com o Alberto (27/12/2026)
 ## Quadro do Mike O'Shea
-1. A ida a Dingle foi em 2017? O texto diz "por volta de 2017".
+1. RESOLVIDA (27/12): a visita a Dingle foi em 29 de março de 2017.
 2. O Explorers World é do Mike? O texto diz só "o centro de escalada de Dingle". A busca o dá como fechado.
-3. Rob Flood: a grafia e o título "embaixador da WAS na Irlanda" estão certos?
+3. RESOLVIDA (27/12): Rob Flood ainda é embaixador da WAS na Irlanda.
 4. Os três (Alberto, Rob e Mike) deixam publicar a foto da fachada? Quem apertou o botão? O crédito está como "Alberto Andrich / WAS".
 5. Se Mike já tinha ido ao ponto de Mato Grosso em 3/12/2016. O quadro não toca no assunto. Também faltam a lista dos polos e uma frase dele.
 6. Tim Lavery estava em Dingle? Ficou fora.

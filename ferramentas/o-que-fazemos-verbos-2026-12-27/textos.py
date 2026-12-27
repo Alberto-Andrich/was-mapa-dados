@@ -48,7 +48,7 @@ VERBOS = [
    'Looking after the people who go on adventures and the places adventure takes them.',
    'Cuidar a quienes viven la aventura y los lugares por donde pasa.',
    'Prendre soin des personnes qui partent à l’aventure et des lieux qu’elles traversent.'],
-  ['aventura-segura', 'conservation']),
+  ['sentinel', 'conservation']),
 ]
 
 # Se todos os programas de um verbo forem desligados, o verbo mostra estas ligações do portal.
@@ -99,7 +99,7 @@ PROGRAMAS = {
   links=[('/about/activity-history', ['Os encontros no Histórico de atividades', 'The events in the Activity record', 'Los encuentros en el Historial de actividades', 'Les rencontres dans l’Historique des activités'])]),
 
  'lives': dict(construcao=True,
-  nome=['WASlives'] * 4,
+  nome=['WAS Lives'] * 4,
   frase=['Conversas ao vivo com quem vive a aventura.',
          'Live conversations with people who live for adventure.',
          'Conversaciones en vivo con quienes viven la aventura.',
@@ -152,7 +152,7 @@ PROGRAMAS = {
   links=[('/world/partner-expeditions', ['Ver as expedições parceiras', 'See the partner expeditions', 'Ver las expediciones asociadas', 'Voir les expéditions partenaires'])]),
 
  'bases': dict(construcao=True,
-  nome=['WASbases'] * 4,
+  nome=['WAS Bases'] * 4,
   frase=['Lugares de encontro para quem vive a aventura.',
          'Meeting places for people who live for adventure.',
          'Lugares de encuentro para quienes viven la aventura.',
@@ -179,7 +179,7 @@ PROGRAMAS = {
          ('/content/library', ['Biblioteca', 'Library', 'Biblioteca', 'Bibliothèque'])]),
 
  'culture': dict(
-  nome=['WASculture'] * 4,
+  nome=['WAS Culture'] * 4,
   frase=['Fotografias, livros e filmes que contam a aventura.',
          'Photographs, books and films that tell the story of adventure.',
          'Fotografías, libros y películas que cuentan la aventura.',
@@ -218,13 +218,12 @@ PROGRAMAS = {
         'L’idée est que les photos et les observations faites en voyage puissent aider la recherche, avec méthode et avec les autorisations nécessaires.'],
   links=[('/world/great-explorers-science', ['Exploradores cientistas', 'Scientist explorers', 'Exploradores científicos', 'Explorateurs scientifiques'])]),
 
- 'aventura-segura': dict(construcao=True, marca_pt=True,
-  nome=['Segurança na aventura', 'Safety in adventure', 'Seguridad en la aventura', 'La sécurité dans l’aventure'],  # provisório, sem marca (Alberto, 27/12 13h54)
-  glosa=[None, None, None, None],
-  frase=['Para prevenir acidentes: preparar-se melhor e voltar bem para casa.',
-         'Preventing accidents: preparing better and getting home safely.',
-         'Para prevenir accidentes: prepararse mejor y volver bien a casa.',
-         'Pour prévenir les accidents : mieux se préparer et bien rentrer chez soi.'],
+ 'sentinel': dict(construcao=True,
+  nome=['WAS Sentinel'] * 4,  # nome escolhido pelo Alberto em 27/12, 16h32
+  frase=['O programa de segurança da WAS, para prevenir acidentes: preparar-se melhor e voltar bem para casa.',
+         'The WAS safety programme, for preventing accidents: preparing better and getting home safely.',
+         'El programa de seguridad de la WAS, para prevenir accidentes: prepararse mejor y volver bien a casa.',
+         'Le programme de sécurité de la WAS, pour prévenir les accidents : mieux se préparer et bien rentrer chez soi.'],
   fato=['Boa parte da informação já está aqui no portal.',
         'Much of the information is already here on this website.',
         'Buena parte de la información ya está aquí en el portal.',
@@ -239,7 +238,7 @@ PROGRAMAS = {
          ('/trip-plan', ['Se eu não voltar', 'If I’m not back', 'Si no vuelvo', 'Si je ne reviens pas'])]),
 
  'conservation': dict(
-  nome=['WASconservation'] * 4,
+  nome=['WAS Conservation'] * 4,
   frase=['Cuidar dos lugares que a aventura nos mostra.',
          'Caring for the places adventure shows us.',
          'Cuidar los lugares que la aventura nos muestra.',

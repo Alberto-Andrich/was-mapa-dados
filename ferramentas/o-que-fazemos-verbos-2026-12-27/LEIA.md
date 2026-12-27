@@ -1,4 +1,19 @@
-# "O que fazemos" em cinco verbos (27/12/2026)
+# "O que fazemos" em cinco verbos
+
+## 1.1.0 (27/12/2026, 16h32): nomes separados e WAS Sentinel. PRONTA, não aplicada
+`v1/site/o-que-fazemos-1.1.0.js`, no lugar da 1.0.1. A folha é a mesma, `o-que-fazemos-1.0.0.css`.
+- WASlives, WASculture e WASconservation viram **WAS Lives, WAS Culture, WAS Conservation** (e WAS Bases, desligado).
+- "Segurança na aventura" vira **WAS Sentinel**, com o mesmo nome nas 4 línguas, ainda "Em construção". A linha que explica: "O programa de segurança da WAS, para prevenir acidentes: preparar-se melhor e voltar bem para casa." O aviso de que a WAS não faz resgate continua igual. A chave em `programas-ligados.json` passou a ser `sentinel`.
+- `gerar.py` agora grava também o `.js` (a versão está em `VERSAO`). Nada mais mudou em relação à 1.0.1 (comparado língua por língua).
+
+**Aplicar:** (1) subir o arquivo e ver se abre; (2) no rodapé da página `64deae254b5dc28b318042a2`, trocar `o-que-fazemos-1.0.1.js` por `o-que-fazemos-1.1.0.js`; (3) publicar o espelho e conferir pt e fr, claro e escuro; (4) oficial; (5) reler a busca de `/about/what-we-do`. O SEO não muda.
+**Desfazer:** voltar a linha do rodapé para a 1.0.1 e publicar.
+
+**Conferido** em Chromium local, página simulada: pt e fr em 1440 e 390, claro e escuro, mais en em 820, es em 320 e dois casos com o `tema-1.1.45.js`. Menor contraste 7,1, sem rolagem lateral, sem erro. Não conferido: a página real.
+
+Daqui para baixo, o registro da 1.0.0.
+
+---
 
 PROPOSTA. Nada foi aplicado no Webflow. Página `64deae254b5dc28b318042a2` (`/about/what-we-do`).
 O sim do Alberto (27/12, 12h56) vale para os cinco verbos e para os cinco programas de 2027. Os textos e os itens marcados abaixo ainda esperam.

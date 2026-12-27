@@ -13,6 +13,14 @@ CSS = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/site/o-que-fazemos-1
 LIGADOS = json.load(open(os.path.join(AQUI, 'programas-ligados.json'), encoding='utf-8'))
 falta = set(T.PROGRAMAS) - set(LIGADOS)
 if falta: sys.exit('programas-ligados.json: falta ' + ', '.join(sorted(falta)))
+VERSAO = '1.1.0'
+MOLDE = """/* WAS o-que-fazemos %V% (27/12/2026): a página /about/what-we-do em cinco verbos, 4 línguas. O texto mora aqui, e não no Webflow. Nomes dos programas separados (WAS Lives, WAS Culture, WAS Conservation) e o programa de segurança com o nome WAS Sentinel.
+   Usa a mesma folha o-que-fazemos-1.0.0.css. Gerado por ferramentas/o-que-fazemos-verbos-2026-12-27/gerar.py. Nunca editar: versão nova. Desfazer: voltar a linha do rodapé da página para a versão anterior. */
+(function(){if(document.getElementById('was-verbos'))return;var H=%H%,
+l=(location.pathname.match(/^\\/(en|es|fr)(?=\\/|$)/)||[0,'pt'])[1],m=document.querySelector('.sobre-bottom-menu-div');if(!m)return;
+m.insertAdjacentHTML('beforebegin',H[l]);var s=m.closest('.pgs-sobre');if(s)s.classList.add('wv-pronto');
+if(location.hash.length>1){var a=document.getElementById(location.hash.slice(1));if(a)a.scrollIntoView()}})();
+"""
 def icone(k): return '<i class="wv-i-%s" aria-hidden="true"></i>' % k
 
 def tx(s, l):
@@ -80,5 +88,10 @@ if __name__ == '__main__':
     if erros: sys.exit('ERRO: ' + '; '.join(erros))
     for f, s in sai.items():
         open(os.path.join(AQUI, f), 'w', encoding='utf-8').write(s); print(f, len(s), 'caracteres')
+    # o arquivo que a página usa: versão nova a cada mudança, nunca reescrever uma que já está no ar
+    H = {l: re.sub(r'^<!--.*?-->\n<link[^>]*>\n', '', sai['html-%s.html' % l]).strip() for l in T.LINGUAS}
+    js = MOLDE.replace('%V%', VERSAO).replace('%H%', json.dumps(H, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
+    f = os.path.join(RAIZ, 'v1/site/o-que-fazemos-%s.js' % VERSAO)
+    open(f, 'w', encoding='utf-8').write(js); print(os.path.basename(f), len(js.encode()), 'bytes')
     print('desligados:', ', '.join(k for k in T.PROGRAMAS if not LIGADOS[k]) or 'nenhum')
     for l, (t, d) in T.SEO.items(): print('SEO', l, len(t), len(d))

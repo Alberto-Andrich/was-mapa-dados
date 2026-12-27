@@ -4,14 +4,14 @@ Uso (na raiz do repositório): python3 -B ferramentas/reportagens/fim-do-mundo-2
 Lê: ../TEXTO-*.md, ../info (gera.py, dados, textos, mapa), ../fotos/fotos.json, rotulos.py.
 Escreve: v1/reportagens/fim-do-mundo/ (corpo-VER-<língua>.html, .css, .js, og) e teste/<língua>.html (página local).
 Foto que ainda não tem versão leve NÃO entra no corpo (a página nunca quebra); na página de teste aparece o lugar reservado.
-Já publicado? Não reescrever: mudar VER (1.0.1) e rodar de novo."""
+Já publicado? Não reescrever: mudar VER e rodar de novo."""
 import json,os,re,sys,urllib.parse
 from html import escape as E
 A=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(A); R=os.path.abspath(F+'/../../..')
 sys.path[:0]=[A,F+'/info',R+'/ferramentas/fotos-leves']
 import gera; from commons import chave; from rotulos import *
 from PIL import Image
-VER='1.0.1'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.0.2'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 FOTOS={f['n']:f for f in json.load(open(F+'/fotos/fotos.json'))['fotos']}; MAPA=json.load(open(F+'/info/mapa.json'))
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
@@ -66,9 +66,9 @@ def quadro_mike(l):
         m=800 if os.path.exists(f'{R}/{b}-800.webp') else 960
         f=fig(l,f'{b}-1600.webp',f'{b}-{m}.webp',m,tam(f'{b}-1600.webp'),k['leg'][l],k['alt'][l],k['cred'],k['pos'],'meia')
     else: f=pend('Dingle',k['chave']+' (com a Conta 1, fora do repositório)',l,'meia',k['leg'][l])
-    return f'<aside class="wnfm-casa"><div><p class="wnfm-k">{ROT[l]["casa"]}</p><h3>{E(t)}</h3>'+''.join(f'<p>{E(p,quote=False)}</p>' for p in ps)+f'</div>{f}</aside>'
+    return f'<aside class="wnfm-casa"><div><p class="wnfm-k">{ROT[l]["casa"]}</p><h3>{E(t)}</h3>'+''.join(f'<p>{inl(p,l)}</p>' for p in ps)+f'</div>{f}</aside>'
 def mapa(l):
-    pts=[[p['lon'],p['lat'],p['nome'][l],'poi',None,p['ficha'][l]] for p in MAPA['pontos']]; assert len(pts)==27
+    pts=[[p['lon'],p['lat'],p['nome'][l],'poi',None,p['ficha'][l]] for p in MAPA['pontos']]; assert len(pts)==33
     cfg={'k':'X','so':1,'ord':1,'nm':1,'sel':0,'globo':[-15,-25],'gz':0,'gzc':1.4,'kt':ROT[l]['kt'],'alt':ROT[l]['mapaalt'],'pts':pts,'vs':[{'n':n[l],'c':c,'z':z} for n,c,z in VISTAS]}
     return f'<section class="wnfm-mapa" id="mapa"><h2 class="wnfm-h">{E(ROT[l]["mapa"])}</h2><figure class="ds-fig-map" data-mm="{E(json.dumps(cfg,ensure_ascii=False,separators=(",",":")))}"><figcaption>{E(ROT[l]["mapac"])}</figcaption></figure></section>'
 CSSI=[]

@@ -1,7 +1,7 @@
 {
  "gerado": "2026-12-27",
  "nota": "Pontos para o mapa da WAS, um só na página. Nada desenhado aqui. Coordenadas públicas, a conferir no mapa base. Vale do Javari e Sentinela do Norte ficam FORA de propósito: não acrescentar. Rótulos em inglês, espanhol e francês são primeira tradução. Textos acertados pela Conta 2 C em 27/12/2026.",
- "total": 27,
+ "total": 33,
  "pontos": [
   {
    "id": "tristao",
@@ -59,6 +59,66 @@
     "fr": "Le point de l’océan le plus éloigné de toute terre : 2 688 km. Les engins spatiaux en fin de vie retombent dans cette région."
    },
    "guia": null
+  },
+  {
+   "id": "isolado-atlantico-norte",
+   "capitulo": 1,
+   "lat": 24.1851,
+   "lon": -43.3704,
+   "nome": {
+    "pt": "O ponto mais isolado do Atlântico Norte",
+    "en": "The remotest point in the North Atlantic",
+    "es": "El punto más aislado del Atlántico Norte",
+    "fr": "Le point le plus isolé de l’Atlantique Nord"
+   },
+   "ficha": {
+    "pt": "A 2.034 km de qualquer terra. As mais próximas ficam nos Açores, em Cabo Verde e em Guadalupe, no Caribe.",
+    "en": "2,034 km from any land. The nearest is in the Azores, Cape Verde and Guadeloupe, in the Caribbean.",
+    "es": "A 2.034 km de cualquier tierra. Las más cercanas están en las Azores, en Cabo Verde y en Guadalupe, en el Caribe.",
+    "fr": "À 2 034 km de toute terre. Les plus proches se trouvent aux Açores, au Cap-Vert et en Guadeloupe."
+   },
+   "guia": null,
+   "obs": "Barnes, 2019 (OpenStreetMap, WGS84). oceanos.py (GSHHG) dá 2.033,5 km em 24,193 N, 43,373 O."
+  },
+  {
+   "id": "isolado-atlantico-sul",
+   "capitulo": 1,
+   "lat": -38.11,
+   "lon": -33.07,
+   "nome": {
+    "pt": "O ponto mais isolado do Atlântico Sul",
+    "en": "The remotest point in the South Atlantic",
+    "es": "El punto más aislado del Atlántico Sur",
+    "fr": "Le point le plus isolé de l’Atlantique Sud"
+   },
+   "ficha": {
+    "pt": "A cerca de 1.790 km do Rio Grande do Sul, da Geórgia do Sul e da ilha Inacessível, ao lado de Tristão da Cunha. Conta da WAS.",
+    "en": "About 1,790 km from southern Brazil, South Georgia and Inaccessible Island, next to Tristan da Cunha. WAS calculation.",
+    "es": "A unos 1.790 km del sur de Brasil, de Georgia del Sur y de la isla Inaccesible, junto a Tristán de Acuña. Cálculo de la WAS.",
+    "fr": "À environ 1 790 km du sud du Brésil, de la Géorgie du Sud et de l’île Inaccessible, voisine de Tristan da Cunha. Calcul de la WAS."
+   },
+   "guia": null,
+   "obs": "Conta da WAS: montagem/oceanos.py, GSHHG 2.3.6, 1.794,4 km em 38,1055 S, 33,0727 O. Arredondado."
+  },
+  {
+   "id": "isolado-indico",
+   "capitulo": 1,
+   "lat": -47.63,
+   "lon": 99.97,
+   "nome": {
+    "pt": "O ponto mais isolado do Índico",
+    "en": "The remotest point in the Indian Ocean",
+    "es": "El punto más aislado del Índico",
+    "fr": "Le point le plus isolé de l’océan Indien"
+   },
+   "ficha": {
+    "pt": "A cerca de 1.940 km da Austrália, da ilha Heard e da Antártica.",
+    "en": "About 1,940 km from Australia, Heard Island and Antarctica.",
+    "es": "A unos 1.940 km de Australia, de la isla Heard y de la Antártida.",
+    "fr": "À environ 1 940 km de l’Australie, de l’île Heard et de l’Antarctique."
+   },
+   "guia": null,
+   "obs": "Barnes, 2019 (OpenStreetMap): 1.940,9 km. oceanos.py (GSHHG) dá 1.941,5 km em 47,639 S, 99,953 L."
   },
   {
    "id": "havai",
@@ -307,6 +367,66 @@
    },
    "guia": null,
    "obs": "Há dois candidatos; o outro é 44,29 N, 82,19 L."
+  },
+  {
+   "id": "polo-africa",
+   "capitulo": 5,
+   "lat": 5.65,
+   "lon": 26.17,
+   "nome": {
+    "pt": "Polo de inacessibilidade da África",
+    "en": "African pole of inaccessibility",
+    "es": "Polo de inaccesibilidad de África",
+    "fr": "Pôle d’inaccessibilité de l’Afrique"
+   },
+   "ficha": {
+    "pt": "A cerca de 1.814 km do mar, perto de Obo, na República Centro-Africana. Chris Brown e mais três fizeram em dezembro de 2021 a primeira visita registrada. Há avisos oficiais contra viajar ao país.",
+    "en": "About 1,814 km from the sea, near Obo in the Central African Republic. In December 2021 Chris Brown and three others made the first recorded visit. There is official advice against travel to the country.",
+    "es": "A unos 1.814 km del mar, cerca de Obo, en la República Centroafricana. En diciembre de 2021, Chris Brown y tres personas más hicieron la primera visita registrada. Hay avisos oficiales contra los viajes al país.",
+    "fr": "À environ 1 814 km de la mer, près d’Obo, en République centrafricaine. En décembre 2021, Chris Brown et trois autres personnes ont fait la première visite connue. Des avis officiels déconseillent tout voyage dans le pays."
+   },
+   "guia": null,
+   "obs": "Garcia-Castellanos e Lombardo, 2007. oceanos.py confere: 1.814 km."
+  },
+  {
+   "id": "polo-america-do-norte",
+   "capitulo": 5,
+   "lat": 43.36,
+   "lon": -101.97,
+   "nome": {
+    "pt": "Polo de inacessibilidade da América do Norte",
+    "en": "North American pole of inaccessibility",
+    "es": "Polo de inaccesibilidad de América del Norte",
+    "fr": "Pôle d’inaccessibilité de l’Amérique du Nord"
+   },
+   "ficha": {
+    "pt": "A cerca de 1.639 km do mar, em terra da tribo Oglala Sioux, na Dakota do Sul. A primeira visita registrada é de 2014. Chris Brown foi em julho de 2019.",
+    "en": "About 1,639 km from the sea, on land of the Oglala Sioux Tribe in South Dakota. The first recorded visit was in 2014. Chris Brown went in July 2019.",
+    "es": "A unos 1.639 km del mar, en tierras de la tribu Oglala Sioux, en Dakota del Sur. La primera visita registrada es de 2014. Chris Brown fue en julio de 2019.",
+    "fr": "À environ 1 639 km de la mer, sur les terres de la tribu Oglala Sioux, dans le Dakota du Sud. La première visite connue date de 2014. Chris Brown y est allé en juillet 2019."
+   },
+   "guia": null,
+   "obs": "Garcia-Castellanos e Lombardo, 2007. A Wikipédia atual escreve 43,46 N, mas ali a distância é de 1.629 km; em 43,36 N dá 1.639 (oceanos.py)."
+  },
+  {
+   "id": "polo-australia",
+   "capitulo": 5,
+   "lat": -23.17,
+   "lon": 132.27,
+   "nome": {
+    "pt": "Polo de inacessibilidade da Austrália",
+    "en": "Australian pole of inaccessibility",
+    "es": "Polo de inaccesibilidad de Australia",
+    "fr": "Pôle d’inaccessibilité de l’Australie"
+   },
+   "ficha": {
+    "pt": "A cerca de 928 km do mar e a uns 175 km de Alice Springs. Chris Brown foi em maio de 2022.",
+    "en": "About 928 km from the sea and some 175 km from Alice Springs. Chris Brown went in May 2022.",
+    "es": "A unos 928 km del mar y a unos 175 km de Alice Springs. Chris Brown fue en mayo de 2022.",
+    "fr": "À environ 928 km de la mer et à quelque 175 km d’Alice Springs. Chris Brown y est allé en mai 2022."
+   },
+   "guia": null,
+   "obs": "Garcia-Castellanos e Lombardo, 2007. oceanos.py confere: 928 km."
   },
   {
    "id": "polo-antartica",

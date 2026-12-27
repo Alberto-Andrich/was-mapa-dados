@@ -498,14 +498,6 @@
    "unidade": "km até a costa (ou até a terra, no mar)",
    "itens": [
     {
-     "id": "p_nemo",
-     "valor": 2688,
-     "fonte": [
-      "R10"
-     ],
-     "mar": true
-    },
-    {
      "id": "p_eurasia",
      "valor": 2514,
      "fonte": [
@@ -544,19 +536,56 @@
      "nota": "margem de 12 km"
     },
     {
+     "id": "p_australia",
+     "valor": 928,
+     "fonte": [
+      "R42"
+     ]
+    },
+    {
+     "id": "p_nemo",
+     "valor": 2688,
+     "fonte": [
+      "R10"
+     ],
+     "mar": true
+    },
+    {
+     "id": "p_atl_n",
+     "valor": 2034,
+     "fonte": [
+      "R42b"
+     ],
+     "mar": true,
+     "nota": "Barnes 2019: 2.033,9 km; conta da WAS: 2.033,5"
+    },
+    {
+     "id": "p_indico",
+     "valor": 1940,
+     "fonte": [
+      "R42b",
+      "W1"
+     ],
+     "mar": true,
+     "nota": "Barnes 2019: 1.940,9 km; conta da WAS: 1.941,5; arredondado"
+    },
+    {
+     "id": "p_atl_s",
+     "valor": 1790,
+     "fonte": [
+      "conta WAS",
+      "W1"
+     ],
+     "mar": true,
+     "nota": "conta da WAS: 1.794,4 km, arredondado; outra conta aberta (Point Vova) dá 1.789"
+    },
+    {
      "id": "p_artico",
      "valor": 1008,
      "fonte": [
       "R46b"
      ],
      "mar": true
-    },
-    {
-     "id": "p_australia",
-     "valor": 928,
-     "fonte": [
-      "R42"
-     ]
     }
    ]
   },
@@ -1527,6 +1556,14 @@
   "X6": {
    "fonte": "CNPq, anexo IV, Protrindade",
    "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIVChamada392012PROTRINDADE.pdf"
+  },
+  "R42b": {
+   "fonte": "Barnes, 2019, polos de inacessibilidade",
+   "url": "https://richard.science/sci/2019_barnes_dgg_published.pdf"
+  },
+  "W1": {
+   "fonte": "GSHHG, linha de costa aberta",
+   "url": "https://www.soest.hawaii.edu/pwessel/gshhg"
   }
  }
 }

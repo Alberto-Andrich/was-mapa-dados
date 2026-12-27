@@ -1,4 +1,4 @@
-/* Reportagem "Onde é o fim do mundo?" 1.0.1 (27/12/2026). Gerado por montagem/montar.py. Nunca editar: versão nova.
+/* Reportagem "Onde é o fim do mundo?" 1.0.2 (27/12/2026). Gerado por montagem/montar.py. Nunca editar: versão nova.
    Classes wnfm-*: o tema do portal não repinta o que começa com "wn" (tema-1.1.44.js, EXC); as cores dos dois temas estão aqui. */
 header.pg-avex-section{position:relative;max-width:1440px;margin-left:auto;margin-right:auto;background:#000 url(@@CAPA16) 50% 75%/cover no-repeat;min-height:clamp(380px,46vw,660px);display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
 @media(max-width:640px){header.pg-avex-section{background-image:url(@@CAPA8)}}
@@ -29,6 +29,8 @@ html #was-fim-do-mundo section[id]{background:transparent!important;box-shadow:n
 .wnfm .wnfm-sb{max-width:700px;margin:40px auto 12px;font:700 23px/1.25 Montserrat,system-ui,sans-serif}
 .wnfm-ft{margin:34px auto!important}.wnfm-ft img{display:block;width:100%;max-width:100%;height:auto;max-height:660px;object-fit:cover;border-radius:4px;background:var(--f2)}
 .wnfm-ft figcaption{margin-top:8px;font-size:15px;line-height:1.4;color:var(--s);text-align:left}.wnfm-ft figcaption small{display:block}
+/* legenda sempre à esquerda, sob a própria foto: vale também contra o estilo do portal */
+#was-fim-do-mundo .wnfm-ft{display:block!important;text-align:left!important}#was-fim-do-mundo .wnfm-ft :is(figcaption,figcaption small){display:block!important;float:none!important;position:static!important;width:auto!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;text-align:left!important;direction:ltr}
 .wnfm-ft.inteira{max-width:560px}.wnfm-ft.inteira img{max-height:none;object-fit:contain;background:#000}
 .wnfm-ft.quadrada{max-width:700px}.wnfm-ft.quadrada img{aspect-ratio:4/3}
 .wnfm-ft.retrato{max-width:440px}.wnfm-ft.retrato img{max-height:none}

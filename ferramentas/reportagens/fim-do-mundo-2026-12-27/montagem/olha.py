@@ -4,7 +4,7 @@ Uso: python3 -B olha.py <pasta de saída> [pecas|pagina|mede|mapa]   Precisa de 
 import json,mimetypes,os,re,sys
 from playwright.sync_api import sync_playwright
 A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'); SAI=sys.argv[1]; MODO=sys.argv[2] if len(sys.argv)>2 else 'mede'
-VER='1.0.1'; SLUG='where-is-the-end-of-the-world'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/fdm/npm/package/dist'); perdidos=set()
+VER='1.0.2'; SLUG='where-is-the-end-of-the-world'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/fdm/npm/package/dist'); perdidos=set()
 def pagina(l,tema):
     return f'''<!doctype html><html lang="{l}" data-wf-page="x"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TIT[l]}</title>
 <script>try{{localStorage.setItem('was-tema','{tema}');localStorage.setItem('wasTema','{tema}')}}catch(e){{}}document.documentElement.setAttribute('data-tema','{tema}')</script>

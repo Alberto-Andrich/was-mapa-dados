@@ -32,6 +32,8 @@ In April 1964 a Royal Navy helicopter landed on the only flat strip on Bouvet, a
 
 Take away the island too and you are left with Point Nemo, in the South Pacific: 2,688 kilometres of water to the nearest land. This is the region where space agencies send their retired spacecraft. When the Space Station passes over, about 400 kilometres up, the astronauts are the nearest neighbours of anyone sailing there.
 
+Every ocean has a point like this. In the North Atlantic, it lies 2,034 kilometres from the Azores, Cape Verde and Guadeloupe. In the Indian Ocean, about 1,940 from Australia, Heard Island and Antarctica. For the South Atlantic, the WAS did the sums: some 1,790 kilometres to southern Brazil, to South Georgia and to the uninhabited island next to Tristan. Its name is Inaccessible.
+
 [INFOGRÁFICO 1: vizinho]
 
 [FICHA 1]
@@ -220,7 +222,7 @@ Shumakhov had his bank of ice on the Lena, the Havasupai won back part of the pl
 - **Getting there:** to the spot in Mato Grosso, by car on dirt roads and on foot at the end; it is on a private farm, and you must ask permission. To the Antarctic and Arctic poles, only on your own expedition or a specialised ship.
 - **What you'll find:** dense forest and crops in Mato Grosso, cold desert in Xinjiang, a bust of Lenin in Antarctica, drifting ice in the Arctic.
 - **Not to be confused with:** the obelisk in Cuiabá, which marks the Geodesic Centre of South America, calculated by Rondon in 1909. That is a different calculation.
-- **Take care:** Xinjiang has controls on foreigners. Read the official advice before you think of going.
+- **Take care:** the African point is in the Central African Republic, and there is official advice against travelling there. Xinjiang has controls on foreigners. Read the official advice before you think of going.
 
 ### FICHA 7
 - **Getting there:** to Ushuaia, by plane, road or ship. To Isla de los Estados, only by sea and with a permit: it is a nature reserve, and the national government says there are no visits at present. Check with the Tierra del Fuego Environment Secretariat. To Puerto Williams, by plane from Punta Arenas or by a ferry that takes more than a day; check the timetables. To Finisterre and North Cape, by road.
@@ -270,7 +272,7 @@ The WAS is a starting point, and this story is not an itinerary. In a remote pla
 - [Antarctica](/world/antarctica)
 
 ### Sources
-Links opened and checked on 27 December 2026.
+Links opened, or checked through a search, on 27 December 2026.
 
 **Opening and chapter 1**
 - [British government, parachute drop](https://www.gov.uk/government/news/military-conducts-daring-parachute-drop-to-deliver-critical-medical-support-to-tristan-da-cunha)
@@ -293,6 +295,8 @@ Links opened and checked on 27 December 2026.
 - [Geographical, the mystery of Bouvet](https://geographical.co.uk/news/phenomena-the-mystery-of-bouvet-island)
 - [NOAA, Point Nemo](https://oceanservice.noaa.gov/facts/nemo.html)
 - [Smithsonian Magazine, the spacecraft cemetery](https://www.smithsonianmag.com/smart-news/theres-spacecraft-cemetery-pacific-180955338/)
+- [Barnes, 2019, poles of inaccessibility (North Atlantic and Indian Ocean)](https://richard.science/sci/2019_barnes_dgg_published.pdf)
+- [GSHHG, the open shoreline used in the WAS calculation](https://www.soest.hawaii.edu/pwessel/gshhg)
 
 **Chapter 2**
 - [Government of Hawaii, 2025 visitors (preliminary)](https://governor.hawaii.gov/?p=10433)
@@ -351,6 +355,9 @@ Links opened and checked on 27 December 2026.
 **Chapter 5**
 - [Garcia-Castellanos and Lombardo, Poles of inaccessibility: table](https://sites.google.com/site/polesofinaccessibility/location-of-pia-s)
 - [Inaccessibility.net, South American Pole](https://inaccessibility.net/south-america-pole/)
+- [Inaccessibility.net, African Pole](https://inaccessibility.net/african-pole)
+- [Inaccessibility.net, North American Pole](https://inaccessibility.net/north-america-pole/)
+- [Inaccessibility.net, Australian Pole](https://inaccessibility.net/australian-pole)
 - [IBGE, municipal boundaries of Diamantino](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/5103502?formato=application/vnd.geo+json&qualidade=minima)
 - [Canal Rural, with Cuiabá City Hall, the geodesic centre marker](https://www.canalrural.com.br/alem-do-agro/?p=3445)
 - [Rees and others, Finding Antarctica's Pole of Inaccessibility](https://nora.nerc.ac.uk/531111/1/finding-antarcticas-pole-of-inaccessibility.pdf)
@@ -365,6 +372,10 @@ Links opened and checked on 27 December 2026.
 - [Irish Examiner, the 2014 accident](https://www.irishexaminer.com/news/arid-20262471.html)
 - [Irish Times, Lake Baikal](https://www.irishtimes.com/news/irish-adventurers-trek-640km-along-siberian-frozen-lake-1.1345702)
 - [British government, regional risks in China](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
+- [British government, Central African Republic](https://www.gov.uk/foreign-travel-advice/central-african-republic)
+- [Irish Examiner, Mike O’Shea in the Star Wars credits](https://www.irishexaminer.com/news/arid-20375064.html)
+- [Irish Examiner, the logistics on Skellig Michael](https://www.irishexaminer.com/news/arid-20372138.html)
+- [Wikipedia, Mike O’Shea (credits on both films)](https://en.wikipedia.org/wiki/Mike_O%27Shea_%28adventurer%29)
 
 **Chapter 6**
 - [Government of India, the Sentinelese](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)

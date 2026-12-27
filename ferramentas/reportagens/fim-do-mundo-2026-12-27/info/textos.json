@@ -135,7 +135,7 @@
    "itens": {
     "p_nemo": [
      "Ponto Nemo",
-     "no oceano · nadaram ali em 2024"
+     "Pacífico Sul · nadaram ali em 2024"
     ],
     "p_eurasia": [
      "Eurásia",
@@ -164,10 +164,23 @@
     "p_australia": [
      "Austrália",
      "a oeste de Alice Springs"
+    ],
+    "p_atl_n": [
+     "Atlântico Norte",
+     "entre Açores, Cabo Verde e Guadalupe"
+    ],
+    "p_indico": [
+     "Índico",
+     "valor arredondado · entre Austrália, ilha Heard e Antártica"
+    ],
+    "p_atl_s": [
+     "Atlântico Sul",
+     "valor arredondado · entre Brasil, Geórgia do Sul e a ilha Inacessível"
     ]
    },
-   "mar": "no mar: distância até a terra",
-   "terra": "em terra: distância até o mar"
+   "mar": "No mar: distância até a terra",
+   "terra": "Em terra: distância até o mar",
+   "n": "A conta do Atlântico Sul é da WAS, com a linha de costa aberta GSHHG, ilhas pequenas incluídas. O mesmo programa repetiu, com até 0,1% de diferença, os números de Richard Barnes (2019) para o Atlântico Norte e o Índico. Para o Ponto Nemo fica o número da NOAA; Barnes e a nossa conta dão cerca de 2.700 km."
   },
   "06": {
    "t": "O índice do fim do mundo",
@@ -492,7 +505,7 @@
    "itens": {
     "p_nemo": [
      "Point Nemo",
-     "in the ocean · people swam there in 2024"
+     "South Pacific · people swam there in 2024"
     ],
     "p_eurasia": [
      "Eurasia",
@@ -521,10 +534,23 @@
     "p_australia": [
      "Australia",
      "west of Alice Springs"
+    ],
+    "p_atl_n": [
+     "North Atlantic",
+     "between the Azores, Cape Verde and Guadeloupe"
+    ],
+    "p_indico": [
+     "Indian Ocean",
+     "rounded figure · between Australia, Heard Island and Antarctica"
+    ],
+    "p_atl_s": [
+     "South Atlantic",
+     "rounded figure · between Brazil, South Georgia and Inaccessible Island"
     ]
    },
-   "mar": "at sea: distance to land",
-   "terra": "on land: distance to the sea"
+   "mar": "At sea: distance to land",
+   "terra": "On land: distance to the sea",
+   "n": "The South Atlantic figure is a WAS calculation, using the open GSHHG shoreline, small islands included. The same program matched Richard Barnes’s 2019 figures for the North Atlantic and Indian Ocean to within 0.1%. For Point Nemo we keep NOAA’s number; Barnes and our own calculation give about 2,700 km."
   },
   "06": {
    "t": "The end-of-the-world index",
@@ -849,7 +875,7 @@
    "itens": {
     "p_nemo": [
      "Punto Nemo",
-     "en el océano · nadaron allí en 2024"
+     "Pacífico Sur · nadaron allí en 2024"
     ],
     "p_eurasia": [
      "Eurasia",
@@ -878,10 +904,23 @@
     "p_australia": [
      "Australia",
      "al oeste de Alice Springs"
+    ],
+    "p_atl_n": [
+     "Atlántico Norte",
+     "entre Azores, Cabo Verde y Guadalupe"
+    ],
+    "p_indico": [
+     "Índico",
+     "cifra redondeada · entre Australia, la isla Heard y la Antártida"
+    ],
+    "p_atl_s": [
+     "Atlántico Sur",
+     "cifra redondeada · entre Brasil, Georgia del Sur y la isla Inaccesible"
     ]
    },
-   "mar": "en el mar: distancia hasta la tierra",
-   "terra": "en tierra: distancia hasta el mar"
+   "mar": "En el mar: distancia hasta la tierra",
+   "terra": "En tierra: distancia hasta el mar",
+   "n": "El cálculo del Atlántico Sur es de la WAS, con la línea de costa abierta GSHHG, islas pequeñas incluidas. El mismo programa repitió, con una diferencia de hasta el 0,1%, las cifras de Richard Barnes (2019) para el Atlántico Norte y el Índico. Para el Punto Nemo queda la cifra de la NOAA; Barnes y nuestro cálculo dan unos 2.700 km."
   },
   "06": {
    "t": "El índice del fin del mundo",
@@ -1206,7 +1245,7 @@
    "itens": {
     "p_nemo": [
      "Point Nemo",
-     "dans l’océan · on y a nagé en 2024"
+     "Pacifique Sud · on y a nagé en 2024"
     ],
     "p_eurasia": [
      "Eurasie",
@@ -1235,10 +1274,23 @@
     "p_australia": [
      "Australie",
      "à l’ouest d’Alice Springs"
+    ],
+    "p_atl_n": [
+     "Atlantique Nord",
+     "entre Açores, Cap-Vert et Guadeloupe"
+    ],
+    "p_indico": [
+     "Océan Indien",
+     "chiffre arrondi · entre Australie, île Heard et Antarctique"
+    ],
+    "p_atl_s": [
+     "Atlantique Sud",
+     "chiffre arrondi · entre Brésil, Géorgie du Sud et île Inaccessible"
     ]
    },
-   "mar": "en mer : distance jusqu’à la terre",
-   "terra": "sur terre : distance jusqu’à la mer"
+   "mar": "En mer : distance jusqu’à la terre",
+   "terra": "Sur terre : distance jusqu’à la mer",
+   "n": "Le calcul de l’Atlantique Sud est de la WAS, avec le trait de côte ouvert GSHHG, petites îles comprises. Le même programme a retrouvé, à 0,1 % près, les chiffres de Richard Barnes (2019) pour l’Atlantique Nord et l’océan Indien. Pour le Point Nemo, nous gardons le chiffre de la NOAA ; Barnes et notre calcul donnent environ 2 700 km."
   },
   "06": {
    "t": "L’indice du bout du monde",

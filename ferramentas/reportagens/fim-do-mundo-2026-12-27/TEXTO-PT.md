@@ -32,6 +32,8 @@ Em abril de 1964, um helicóptero da Marinha britânica pousou na única faixa p
 
 Tire também a ilha e sobra o Ponto Nemo, no Pacífico Sul: 2.688 quilômetros de água até a terra mais próxima. É para aquela região que as agências espaciais mandam suas naves aposentadas. Quando a Estação Espacial passa ali, a uns 400 quilômetros de altura, os astronautas são os vizinhos mais próximos de quem navega por ali.
 
+Cada oceano tem o seu ponto. No Atlântico Norte, ele está a 2.034 quilômetros dos Açores, de Cabo Verde e de Guadalupe. No Índico, a cerca de 1.940 da Austrália, da ilha Heard e da Antártica. No Atlântico Sul, a conta é da WAS: uns 1.790 quilômetros até o Rio Grande do Sul, a Geórgia do Sul e a ilha deserta ao lado de Tristão. O nome dela é Inacessível.
+
 [INFOGRÁFICO 1: vizinho]
 
 [FICHA 1]
@@ -220,7 +222,7 @@ Shumakhov tinha o seu barranco no Lena, os havasupai recuperaram parte do planal
 - **Como se chega:** ao ponto de Mato Grosso, de carro por estrada de terra e a pé no fim; fica em fazenda particular, e é preciso pedir licença. Aos polos da Antártica e do Ártico, só em expedição própria ou navio especializado.
 - **O que se encontra:** mata fechada e lavoura em Mato Grosso, deserto frio em Xinjiang, um busto de Lenin na Antártica, gelo à deriva no Ártico.
 - **Não confundir:** o obelisco de Cuiabá marca o Centro Geodésico da América do Sul, calculado por Rondon em 1909. É outra conta.
-- **Cuidado:** Xinjiang tem controles para estrangeiros. Leia os avisos oficiais antes de pensar em ir.
+- **Cuidado:** o ponto da África fica na República Centro-Africana, e há avisos oficiais contra viajar para lá. Xinjiang tem controles para estrangeiros. Leia os avisos oficiais antes de pensar em ir.
 
 ### FICHA 7
 - **Como se chega:** a Ushuaia, avião, estrada ou navio. À Ilha dos Estados, só por mar e com autorização: é reserva natural, e o governo nacional diz que hoje não há visitação. Confirme com a Secretaria de Ambiente da Terra do Fogo. A Puerto Williams, avião de Punta Arenas ou balsa de mais de um dia; confirme os horários. A Finisterra e ao Cabo Norte, por estrada.
@@ -270,7 +272,7 @@ A WAS é uma porta de entrada, e esta reportagem não é um roteiro. Em lugar re
 - [Antártica](/world/antarctica)
 
 ### Fontes
-Endereços abertos e conferidos em 27 de dezembro de 2026.
+Endereços abertos ou conferidos em busca em 27 de dezembro de 2026.
 
 **Abertura e capítulo 1**
 - [Governo britânico, salto de paraquedas](https://www.gov.uk/government/news/military-conducts-daring-parachute-drop-to-deliver-critical-medical-support-to-tristan-da-cunha)
@@ -293,6 +295,8 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [Geographical, o mistério de Bouvet](https://geographical.co.uk/news/phenomena-the-mystery-of-bouvet-island)
 - [NOAA, Point Nemo](https://oceanservice.noaa.gov/facts/nemo.html)
 - [Smithsonian Magazine, o cemitério de naves](https://www.smithsonianmag.com/smart-news/theres-spacecraft-cemetery-pacific-180955338/)
+- [Barnes, 2019, polos de inacessibilidade (Atlântico Norte e Índico)](https://richard.science/sci/2019_barnes_dgg_published.pdf)
+- [GSHHG, linha de costa aberta usada na conta da WAS](https://www.soest.hawaii.edu/pwessel/gshhg)
 
 **Capítulo 2**
 - [Governo do Havaí, visitantes de 2025 (preliminar)](https://governor.hawaii.gov/?p=10433)
@@ -351,6 +355,9 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 **Capítulo 5**
 - [Garcia-Castellanos e Lombardo, Poles of inaccessibility: tabela](https://sites.google.com/site/polesofinaccessibility/location-of-pia-s)
 - [Inaccessibility.net, South American Pole](https://inaccessibility.net/south-america-pole/)
+- [Inaccessibility.net, African Pole](https://inaccessibility.net/african-pole)
+- [Inaccessibility.net, North American Pole](https://inaccessibility.net/north-america-pole/)
+- [Inaccessibility.net, Australian Pole](https://inaccessibility.net/australian-pole)
 - [IBGE, malha municipal de Diamantino](https://servicodados.ibge.gov.br/api/v3/malhas/municipios/5103502?formato=application/vnd.geo+json&qualidade=minima)
 - [Canal Rural, com a Prefeitura de Cuiabá, o marco do centro geodésico](https://www.canalrural.com.br/alem-do-agro/?p=3445)
 - [Rees e outros, Finding Antarctica's Pole of Inaccessibility](https://nora.nerc.ac.uk/531111/1/finding-antarcticas-pole-of-inaccessibility.pdf)
@@ -365,6 +372,10 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [Irish Examiner, o acidente de 2014](https://www.irishexaminer.com/news/arid-20262471.html)
 - [Irish Times, lago Baikal](https://www.irishtimes.com/news/irish-adventurers-trek-640km-along-siberian-frozen-lake-1.1345702)
 - [Governo britânico, riscos regionais na China](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
+- [Governo britânico, República Centro-Africana](https://www.gov.uk/foreign-travel-advice/central-african-republic)
+- [Irish Examiner, Mike O’Shea nos créditos de Star Wars](https://www.irishexaminer.com/news/arid-20375064.html)
+- [Irish Examiner, a logística em Skellig Michael](https://www.irishexaminer.com/news/arid-20372138.html)
+- [Wikipédia, Mike O’Shea (créditos nos dois filmes)](https://en.wikipedia.org/wiki/Mike_O%27Shea_%28adventurer%29)
 
 **Capítulo 6**
 - [Governo da Índia, Sentineleses](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
