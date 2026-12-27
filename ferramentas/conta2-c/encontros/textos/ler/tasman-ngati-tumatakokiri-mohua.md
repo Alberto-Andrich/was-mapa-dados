@@ -10,7 +10,7 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 ## [pt] Tocaram trombeta dos dois lados e ninguém se entendeu
 
-**Cartão:** O primeiro encontro conhecido entre maori e europeus começou com música, à noite. De manhã, quatro marinheiros foram mortos.
+**Cartão:** O primeiro encontro conhecido entre maori e europeus começou com música, à noite. De manhã, quatro marinheiros foram mortos e um maori foi baleado.
 
 **Título de busca:** Tasman e os Ngāti Tūmatakōkiri em Mohua, 1642 | WAS
 
@@ -24,9 +24,9 @@ Quem conta é o diário de [Abel Tasman](/explorers/abel-tasman). Para os holand
 
 De manhã veio uma canoa com 13 homens. A tripulação mostrou pano branco e facas. Ninguém subiu a bordo. Os oficiais decidiram chegar mais perto da terra: “essa gente”, diz o diário, parecia “buscar a nossa amizade”.
 
-Então saíram mais sete canoas. O Zeehaen tinha um bote na água, com o contramestre Cornelis Joppen e seis remadores. Entre os dois navios, uma canoa bateu nele com força. Joppen levou golpes de lança sem ponta no pescoço e caiu no mar. Os outros foram atacados com clavas curtas e remos. Três morreram, e um quarto ficou ferido de morte.
+Então saíram mais sete canoas. O Zeehaen tinha um bote na água, com o suboficial Cornelis Joppen e seis remadores. Entre os dois navios, uma canoa bateu nele com força. Joppen levou golpes de lança sem ponta no pescoço e caiu no mar. Os outros foram atacados com clavas curtas e remos. Três morreram, e um quarto ficou ferido de morte.
 
-Joppen e dois marinheiros nadaram até o Heemskerck. Os atacantes levaram um dos mortos na canoa. Os navios atiraram, sem acertar.
+Joppen e dois marinheiros nadaram até o Heemskerck. Os homens da canoa levaram um dos mortos e jogaram outro no mar. Os navios atiraram, sem acertar.
 
 ### Quem vinha de Batávia
 
@@ -44,17 +44,17 @@ Há também uma lembrança do próprio povo. No século 19, gente dos Ngāti Tū
 
 Os navios já iam embora quando viram 22 canoas junto à terra. Onze avançaram. Na maior, um homem segurava uma bandeirinha branca. Um tiro do Zeehaen o atingiu, e ele caiu. Não se sabe o nome dele, nem se morreu. Tasman chamou o lugar de Baía dos Assassinos e partiu sem pisar em terra.
 
-Passaram 127 anos até o encontro seguinte de que há registro, com [James Cook](/explorers/james-cook). Também houve mortes. Mas dessa vez vinha a bordo [Tupaia](/explorers/tupaia), um sacerdote polinésio que conseguia falar com os maori.
+Passaram 127 anos até o encontro seguinte de que há registro, com [James Cook](/explorers/james-cook). Também houve mortes, de maori. Mas dessa vez vinha a bordo [Tupaia](/explorers/tupaia), um sacerdote polinésio que conseguia falar com os maori.
 
-Por volta de 1810, outros povos maori venceram os Ngāti Tūmatakōkiri. Os sobreviventes foram escravizados. Os descendentes vivem até hoje. Em dezembro de 2017, eles receberam uma delegação holandesa em Mohua. Barney Thomas, porta-voz dos maori da região, falou em “uma aproximação dos dois lados”.
+Por volta de 1810, outros povos maori venceram os Ngāti Tūmatakōkiri. Os sobreviventes foram escravizados. Os descendentes vivem até hoje. Em dezembro de 2017, eles encontraram uma delegação holandesa numa cerimônia em Mohua. Dave Huria, porta-voz deles, disse que voltavam com a bênção dos maori que hoje cuidam do lugar. Barney Thomas, porta-voz destes, comparou a recepção a “uma aproximação dos dois lados”.
 
-> **O que ainda se discute.** Quase toda a cena vem do diário, escrito por um lado só. O site NZHistory e o casal Mitchell dizem que os holandeses deram um tiro de canhão na primeira noite, e que isso assustou ou irritou os maori. No diário, não achamos esse tiro. A bandeira branca podia ser um sinal de paz; ninguém sabe. Outros estudiosos lembram que era época de cultivo da kūmara, a batata-doce, e que ela seria defendida. Os nomes dos mortos também são incertos: um jornal de Nelson, de 1937, dá Jan Tyssen, Tohas Pietersz e Jan Isbrantz. O quarto fica sem nome.
+> **O que ainda se discute.** Quase toda a cena vem do diário, escrito por um lado só. O site NZHistory e Karen Stade, no site The Prow, dizem que os holandeses deram um tiro de canhão na primeira noite, e que isso irritou ou assustou os maori. No diário, não achamos esse tiro. A bandeira branca podia ser um sinal de paz; ninguém sabe. Stade lembra que era época de cultivo da kūmara, a batata-doce, e que ela seria defendida. O diário não dá o nome dos mortos. O monumento a Tasman na baía, de 1942, dá três: Jan Tyssen, Tobias Pietersz e Jan Isbrantsz. O quarto está lá como marinheiro de nome desconhecido.
 
 ---
 
 ## [en] Trumpets sounded on both sides, and no one understood
 
-**Cartão:** The first known meeting between Māori and Europeans began with music in the dark. By morning four sailors had been killed.
+**Cartão:** The first known meeting between Māori and Europeans began with music in the dark. Next morning four sailors were killed and a Māori man was shot.
 
 **Título de busca:** Tasman and the Ngāti Tūmatakōkiri at Mohua, 1642 | WAS
 
@@ -70,7 +70,7 @@ In the morning a canoe came with 13 men. The crew held up white linen and knives
 
 Then seven more canoes put out. The Zeehaen had a small boat in the water, with the quartermaster, Cornelis Joppen, and six rowers. Between the two ships a canoe struck it hard. Joppen was thrust in the neck with a blunt pike and fell into the sea. The others were attacked with short clubs and paddles. Three were killed, and a fourth was mortally wounded.
 
-Joppen and two sailors swam to the Heemskerck. The attackers took one of the dead away in their canoe. The ships fired, and missed.
+Joppen and two sailors swam to the Heemskerck. The men in the canoe took one of the dead with them and threw another into the sea. The ships fired, and missed.
 
 ### The men from Batavia
 
@@ -88,17 +88,17 @@ There is also a memory from the people themselves. In the nineteenth century, Ng
 
 The ships were already leaving when they saw 22 canoes close to shore. Eleven came on. In the largest a man was holding a small white flag. A shot from the Zeehaen hit him, and he fell. His name is not known, nor whether he died. Tasman called the place Murderers’ Bay and left without setting foot on land.
 
-It was 127 years before the next meeting on record, with [James Cook](/explorers/james-cook). There were deaths then too. But this time [Tupaia](/explorers/tupaia) was on board, a Polynesian priest who could speak with the Māori.
+It was 127 years before the next meeting on record, with [James Cook](/explorers/james-cook). There were deaths then too, among the Māori. But this time [Tupaia](/explorers/tupaia) was on board, a Polynesian priest who could speak with the Māori.
 
-Around 1810 other Māori peoples defeated the Ngāti Tūmatakōkiri. The survivors were enslaved. Their descendants are alive today. In December 2017 they welcomed a Dutch delegation to Mohua. Barney Thomas, spokesman for the Māori of the area, spoke of “a coming together of the two sides”.
+Around 1810 other Māori peoples defeated the Ngāti Tūmatakōkiri. The survivors were enslaved. Their descendants are alive today. In December 2017 they met a Dutch delegation at a ceremony in Mohua. Dave Huria, their spokesman, said they were going back with the blessing of the Māori who look after the area today. Barney Thomas, spokesman for those Māori, said the welcome was like “a coming together of the two sides”.
 
-> **What is still debated.** Nearly all of the scene comes from the journal, written by one side only. The NZHistory website and the Mitchells say the Dutch fired a cannon on the first night, and that it frightened or angered the Māori. We did not find that shot in the journal. The white flag may have been a sign of peace; nobody knows. Other scholars point out that it was the growing season for kūmara, the sweet potato, which would have been defended. The names of the dead are uncertain too: a Nelson newspaper of 1937 gives Jan Tyssen, Tohas Pietersz and Jan Isbrantz. The fourth man has no name.
+> **What is still debated.** Nearly all of the scene comes from the journal, written by one side only. The NZHistory website and Karen Stade, on The Prow website, say the Dutch fired a cannon on the first night, and that it angered or frightened the Māori. We did not find that shot in the journal. The white flag may have been a sign of peace; nobody knows. Stade points out that it was the growing season for kūmara, the sweet potato, which would have been defended. The journal does not name the dead. The Tasman monument on the bay, from 1942, gives three: Jan Tyssen, Tobias Pietersz and Jan Isbrantsz. The fourth appears there as a sailor of unknown name.
 
 ---
 
 ## [es] Sonaron trompetas en los dos lados y nadie se entendió
 
-**Cartão:** El primer encuentro conocido entre maoríes y europeos empezó con música, de noche. Por la mañana mataron a cuatro marineros.
+**Cartão:** El primer encuentro conocido entre maoríes y europeos empezó con música, de noche. Al día siguiente murieron cuatro marineros y un maorí fue baleado.
 
 **Título de busca:** Tasman y los ngāti tūmatakōkiri en Mohua, 1642 | WAS
 
@@ -112,9 +112,9 @@ Quien lo cuenta es el diario de [Abel Tasman](/explorers/abel-tasman). A los hol
 
 Por la mañana vino una canoa con 13 hombres. La tripulación mostró tela blanca y cuchillos. Nadie subió a bordo. Los oficiales decidieron acercarse más a tierra: “esta gente”, dice el diario, parecía “buscar nuestra amistad”.
 
-Entonces salieron otras siete canoas. El Zeehaen tenía un bote en el agua, con el contramaestre Cornelis Joppen y seis remeros. Entre los dos barcos, una canoa lo embistió con fuerza. Joppen recibió golpes de pica sin punta en el cuello y cayó al mar. A los demás los atacaron con mazas cortas y remos. Tres murieron, y un cuarto quedó herido de muerte.
+Entonces salieron otras siete canoas. El Zeehaen tenía un bote en el agua, con el suboficial Cornelis Joppen y seis remeros. Entre los dos barcos, una canoa lo embistió con fuerza. Joppen recibió golpes de pica sin punta en el cuello y cayó al mar. A los demás los atacaron con mazas cortas y remos. Tres murieron, y un cuarto quedó herido de muerte.
 
-Joppen y dos marineros nadaron hasta el Heemskerck. Los atacantes se llevaron a uno de los muertos en la canoa. Los barcos dispararon, sin acertar.
+Joppen y dos marineros nadaron hasta el Heemskerck. Los hombres de la canoa se llevaron a uno de los muertos y echaron a otro al mar. Los barcos dispararon, sin acertar.
 
 ### Los que venían de Batavia
 
@@ -132,17 +132,17 @@ Hay también un recuerdo del propio pueblo. En el siglo XIX, gente de los ngāti
 
 Los barcos ya se iban cuando vieron 22 canoas junto a la costa. Once avanzaron. En la mayor, un hombre sostenía una banderita blanca. Un disparo del Zeehaen lo alcanzó, y cayó. No se sabe su nombre, ni si murió. Tasman llamó al lugar Bahía de los Asesinos y se marchó sin pisar tierra.
 
-Pasaron 127 años hasta el siguiente encuentro del que hay registro, con [James Cook](/explorers/james-cook). También hubo muertos. Pero esta vez iba a bordo [Tupaia](/explorers/tupaia), un sacerdote polinesio que podía hablar con los maoríes.
+Pasaron 127 años hasta el siguiente encuentro del que hay registro, con [James Cook](/explorers/james-cook). También hubo muertos, entre los maoríes. Pero esta vez iba a bordo [Tupaia](/explorers/tupaia), un sacerdote polinesio que podía hablar con los maoríes.
 
-Hacia 1810, otros pueblos maoríes vencieron a los ngāti tūmatakōkiri. Los supervivientes fueron esclavizados. Sus descendientes viven hoy. En diciembre de 2017 recibieron en Mohua a una delegación neerlandesa. Barney Thomas, portavoz de los maoríes de la zona, habló de “un acercamiento de los dos lados”.
+Hacia 1810, otros pueblos maoríes vencieron a los ngāti tūmatakōkiri. Los supervivientes fueron esclavizados. Sus descendientes viven hoy. En diciembre de 2017 se encontraron con una delegación neerlandesa en una ceremonia en Mohua. Dave Huria, su portavoz, dijo que volvían con la bendición de los maoríes que hoy cuidan el lugar. Barney Thomas, portavoz de estos, comparó la bienvenida con “un acercamiento de los dos lados”.
 
-> **Lo que aún se discute.** Casi toda la escena viene del diario, escrito por un solo lado. El sitio NZHistory y los Mitchell dicen que los holandeses dispararon un cañón la primera noche, y que eso asustó o irritó a los maoríes. En el diario no hallamos ese disparo. La bandera blanca podía ser una señal de paz; nadie lo sabe. Otros estudiosos recuerdan que era la época de cultivo del kūmara, la batata, y que la habrían defendido. También son inciertos los nombres de los muertos: un periódico de Nelson, de 1937, da Jan Tyssen, Tohas Pietersz y Jan Isbrantz. El cuarto queda sin nombre.
+> **Lo que aún se discute.** Casi toda la escena viene del diario, escrito por un solo lado. El sitio NZHistory y Karen Stade, en el sitio The Prow, dicen que los holandeses dispararon un cañón la primera noche, y que eso irritó o asustó a los maoríes. En el diario no hallamos ese disparo. La bandera blanca podía ser una señal de paz; nadie lo sabe. Stade recuerda que era la época de cultivo del kūmara, la batata, y que lo habrían defendido. El diario no da los nombres de los muertos. El monumento a Tasman en la bahía, de 1942, da tres: Jan Tyssen, Tobias Pietersz y Jan Isbrantsz. El cuarto figura allí como marinero de nombre desconocido.
 
 ---
 
 ## [fr] Les trompettes sonnèrent des deux côtés et nul ne se comprit
 
-**Cartão:** La première rencontre connue entre Maoris et Européens commença en musique, la nuit. Au matin, quatre marins furent tués.
+**Cartão:** La première rencontre connue entre Maoris et Européens commença en musique, la nuit. Au matin, quatre marins furent tués et un Maori fut touché.
 
 **Título de busca:** Tasman et les Ngāti Tūmatakōkiri à Mohua, 1642 | WAS
 
@@ -158,7 +158,7 @@ Au matin vint une pirogue avec 13 hommes. L’équipage montra du linge blanc et
 
 Sept autres pirogues sortirent alors. Le Zeehaen avait un canot à l’eau, avec le quartier-maître Cornelis Joppen et six rameurs. Entre les deux navires, une pirogue le heurta violemment. Joppen reçut dans le cou des coups de pique sans pointe et tomba à la mer. Les autres furent attaqués à coups de massues courtes et de pagaies. Trois furent tués, et un quatrième blessé à mort.
 
-Joppen et deux matelots nagèrent jusqu’au Heemskerck. Les assaillants emportèrent un des morts dans leur pirogue. Les navires tirèrent, sans toucher personne.
+Joppen et deux matelots nagèrent jusqu’au Heemskerck. Les hommes de la pirogue emportèrent un des morts et en jetèrent un autre à la mer. Les navires tirèrent, sans toucher personne.
 
 ### Ceux qui venaient de Batavia
 
@@ -176,11 +176,11 @@ Il existe aussi un souvenir du peuple lui-même. Au XIXe siècle, des Ngāti Tū
 
 Les navires partaient déjà quand ils virent 22 pirogues près du rivage. Onze s’avancèrent. Dans la plus grande, un homme tenait un petit drapeau blanc. Un tir du Zeehaen l’atteignit, et il tomba. On ne connaît pas son nom, et on ignore s’il mourut. Tasman appela l’endroit baie des Assassins et repartit sans avoir mis pied à terre.
 
-Il fallut 127 ans pour la rencontre suivante dont on ait trace, avec [James Cook](/explorers/james-cook). Il y eut aussi des morts. Mais cette fois se trouvait à bord [Tupaia](/explorers/tupaia), un prêtre polynésien qui pouvait parler avec les Maoris.
+Il fallut 127 ans pour la rencontre suivante dont on ait trace, avec [James Cook](/explorers/james-cook). Il y eut aussi des morts, chez les Maoris. Mais cette fois se trouvait à bord [Tupaia](/explorers/tupaia), un prêtre polynésien qui pouvait parler avec les Maoris.
 
-Vers 1810, d’autres peuples maoris vainquirent les Ngāti Tūmatakōkiri. Les survivants furent réduits en esclavage. Leurs descendants vivent aujourd’hui. En décembre 2017, ils accueillirent une délégation néerlandaise à Mohua. Barney Thomas, porte-parole des Maoris de la région, parla d’« un rapprochement des deux côtés ».
+Vers 1810, d’autres peuples maoris vainquirent les Ngāti Tūmatakōkiri. Les survivants furent réduits en esclavage. Leurs descendants vivent aujourd’hui. En décembre 2017, ils rencontrèrent une délégation néerlandaise lors d’une cérémonie à Mohua. Dave Huria, leur porte-parole, dit qu’ils revenaient avec la bénédiction des Maoris qui veillent aujourd’hui sur le lieu. Barney Thomas, porte-parole de ces derniers, compara l’accueil à « un rapprochement des deux côtés ».
 
-> **Ce qui fait encore débat.** Presque toute la scène vient du journal, écrit d’un seul côté. Le site NZHistory et les Mitchell disent que les Hollandais tirèrent un coup de canon le premier soir, et que cela effraya ou irrita les Maoris. Nous n’avons pas trouvé ce tir dans le journal. Le drapeau blanc pouvait être un signe de paix ; nul ne le sait. D’autres chercheurs rappellent que c’était la saison de culture du kūmara, la patate douce, et qu’on l’aurait défendu. Les noms des morts sont incertains eux aussi : un journal de Nelson, en 1937, donne Jan Tyssen, Tohas Pietersz et Jan Isbrantz. Le quatrième reste sans nom.
+> **Ce qui fait encore débat.** Presque toute la scène vient du journal, écrit d’un seul côté. Le site NZHistory et Karen Stade, sur le site The Prow, disent que les Hollandais tirèrent un coup de canon le premier soir, et que cela irrita ou effraya les Maoris. Nous n’avons pas trouvé ce tir dans le journal. Le drapeau blanc pouvait être un signe de paix ; nul ne le sait. Karen Stade rappelle que c’était la saison de culture du kūmara, la patate douce, et qu’on l’aurait défendu. Le journal ne nomme pas les morts. Le monument à Tasman, dressé sur la baie en 1942, donne trois noms : Jan Tyssen, Tobias Pietersz et Jan Isbrantsz. Le quatrième y figure comme un matelot au nom inconnu.
 
 ---
 
@@ -189,7 +189,7 @@ Vers 1810, d’autres peuples maoris vainquirent les Ngāti Tūmatakōkiri. Les 
 | Fonte | Sustenta |
 |---|---|
 | [Diário de Abel Tasman, 1642, tradução inglesa (Project Gutenberg Australia)](https://gutenberg.net.au/ebooks06/0600571h.html) | toda a cena de 18 e 19 de dezembro; Joppen; 22 canoas; bandeira branca; nome da baía |
-| [The Prow: The first meeting, Abel Tasman and Māori in Golden Bay](https://www.theprow.org.nz/events/the-first-meeting-abel-tasman-and-maori-in-golden-bay) | leituras de John e Hilary Mitchell e de Ian Barber; canhão na primeira noite; partida sem desembarque |
+| [The Prow: The first meeting, Abel Tasman and Māori in Golden Bay](https://www.theprow.org.nz/events/the-first-meeting-abel-tasman-and-maori-in-golden-bay) | texto de Karen Stade; leituras de John e Hilary Mitchell; canhão na primeira noite (com base em R. Nunns); época da kūmara (com base em Ian Barber) |
 | [John e Hilary Mitchell, Ngāti Tūmatakōkiri (The Prow, 2012)](https://theprow.org.nz/ngati-tumatakokiri) | origem, canoa Kurahaupō, derrota, escravidão, descendentes |
 | [Site dos Ngāti Tūmatakōkiri: Our History](https://sites.google.com/3ml.nz/ngati-tumatakokiri/our-history) | a lembrança contada a James Mackay, publicada por S. Percy Smith em 1901; descendentes |
 | [Site dos Ngāti Tūmatakōkiri: First Encounter 375](https://sites.google.com/3ml.nz/ngati-tumatakokiri/home) | a organização do encontro de 2017 pelos descendentes |
@@ -197,7 +197,8 @@ Vers 1810, d’autres peuples maoris vainquirent les Ngāti Tūmatakōkiri. Les 
 | [RNZ: First contact, fatal encounter remembered (18/12/2017)](https://www.rnz.co.nz/news/national/346443/first-contact-fatal-encounter-remembered) | recepção à delegação holandesa; fala de Barney Thomas |
 | [Waatea News (13/12/2017)](https://waateanews.com/?p=366090) | cerca de 40 descendentes na cerimônia; fala de Dave Huria |
 | [Te Ara: biografia de Abel Tasman](https://teara.govt.nz/en/biographies/1t17/tasman-abel-janszoon/print) | a missão, a passagem para o Chile, o relato do ataque |
-| [Nelson Evening Mail, 29/4/1937 (Papers Past)](https://paperspast.natlib.govt.nz/newspapers/NEM19370429.2.22) | três nomes de mortos |
+| [Nelson Evening Mail, 29/4/1937 (Papers Past)](https://paperspast.natlib.govt.nz/newspapers/NEM19370429.2.22) | três nomes de mortos, com outra grafia |
+| [Wikipédia: Abel Tasman Monument](https://en.wikipedia.org/wiki/Abel_Tasman_Monument) | inscrição do monumento de 1942 em Tarakohe: três nomes e um marinheiro de nome desconhecido |
 | [NZHistory: early meetings](https://nzhistory.govt.nz/culture/encounters/early-meetings) | Cook, as mortes de 1769 e Tupaia |
 | [Wikipédia: Ngāti Tūmatakōkiri](https://en.wikipedia.org/wiki/Ng%C4%81ti_T%C5%ABmatak%C5%8Dkiri) | derrota por volta de 1810 e povos vencedores |
 | [Wikipédia: Golden Bay / Mohua](https://en.wikipedia.org/wiki/Golden_Bay_/_Mohua) | nome duplo e coordenadas |
@@ -218,11 +219,12 @@ Vers 1810, d’autres peuples maoris vainquirent les Ngāti Tūmatakōkiri. Les 
 - O título da lista dizia “cada um entendeu outra coisa”: é leitura, não fato. Troquei por “ninguém se entendeu”; o diário diz que não entenderam as palavras.
 - Caiu a concha na cena: o diário fala só num instrumento com som de trombeta moura. The Prow diz concha; NZHistory diz pūkāea ou pūtātara.
 - Caiu “os holandeses acham bonito”: nenhuma fonte aberta diz isso.
-- Tiro de canhão na primeira noite: NZHistory e The Prow dizem que houve; o diário, na parte lida, só fala em preparar as armas, e Te Ara também não cita. Ficou no bloco final.
+- Tiro de canhão na primeira noite: NZHistory e The Prow dizem que houve; o diário só fala em preparar as armas, e Te Ara também não cita. Ficou no bloco final.
 - A ferramenta de leitura resume o diário: conferir com os olhos, na página, os trechos de 18 e 19/12 e as aspas.
-- “Tohas Pietersz” está assim na página do jornal de 1937, talvez erro de leitura automática por Tobias. Só uma fonte dá os nomes.
+- O jornal de Nelson de 1937 traz “Tohas Pietersz” e “Jan Isbrantz”; o monumento, Tobias e Isbrantsz. Ficou o monumento, lido pela Wikipédia.
 - The Prow diz quatro canoas na primeira noite; o diário fala em quatro barcos perto da terra, dois vindo aos navios. Ficamos com o diário.
 - Te Ara dá o bote como do Heemskerck; o diário, do Zeehaen. A Wikipédia diz que os quatro se afogaram; o diário diz que morreram dos golpes.
 - A lembrança do povo passou por James Mackay e S. Percy Smith, dois homens de fora. O próprio site dos descendentes a reproduz.
 - A ascendência dos Mitchell não está dita na página lida, por isso o texto os chama só de historiadores.
 - O autor do desenho e a licença não foram conferidos em página aberta.
+- Segunda leitura: 18 e 19/12 pedidos duas vezes ao diário; aspas confirmadas (“these people apparently sought our friendship”). O leitor resume: vale um olhar humano nas aspas. O canhão da primeira noite não está no diário, nem em Te Ara, nem no estudo do DOC; quem o conta é NZHistory e Karen Stade, não os Mitchell, e o texto foi corrigido. Três nomes confirmados pelo monumento de 1942; o quarto é desconhecido também lá. Entrou Dave Huria, porta-voz dos descendentes (Waatea News); Barney Thomas fala pelos Manawhenua ki Mohua. O cartão agora diz também que um maori foi baleado; saiu “atacantes”. Em dúvida: a data da derrota (Mitchell e Wikipédia, por volta de 1810; o DOC, fim dos anos 1790). PODE.

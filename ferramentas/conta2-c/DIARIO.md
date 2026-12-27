@@ -28,7 +28,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | encontros: 4 rascunhos | P3 | prontos (RETORNO-7) |
 | encontros: leitura dos 5 da Conta 1 | P4 | enviado (RETORNO-8) |
 | encontros: lote A | P4 | enviado (RETORNO-9) |
-| encontros: lotes B, C, D | P4 | B em escrita |
+| encontros: lote B | P4 | enviado (RETORNO-10) |
+| encontros: lotes C, D | P4 | em escrita |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -141,3 +142,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 17h42: leitura cruzada terminada (5 textos, 22 trocas). RETORNO-8.md. Lote A: 8, 12 escritos e em segunda leitura; 13, 14, 15, 25 em escrita. Lote B começou (11, 16).
 - 27/12 17h54: Encontros, lote A pronto (8, 12, 13, 14, 15, 25), com segunda leitura. RETORNO-9. Lote B em escrita.
 - 27/12 18h05: rascunhos de 11, 16, 19 e 20 escritos, em segunda leitura; 17, 18, 21 e 22 em escrita.
+- 27/12 18h15: lote B pronto (11, 16, 17, 18, 19, 20), com segunda leitura. RETORNO-10. Lotes C e D em escrita.

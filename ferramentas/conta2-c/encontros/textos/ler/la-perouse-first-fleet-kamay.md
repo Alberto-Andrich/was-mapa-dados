@@ -46,13 +46,15 @@ Houve tiros. David Collins, oficial da colônia, escreveu que La Pérouse foi �
 
 ### O que ficou na baía
 
-Em 10 de março, os dois navios partiram. As cartas de La Pérouse ficaram com os ingleses e chegaram à Europa no navio Alexander. Foram as últimas. A expedição naufragou em [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). Em 1826, Peter Dillon achou restos dela, e depois [Dumont d’Urville](/explorers/jules-dumont-durville) identificou a Astrolabe.
+Em 10 de março, os dois navios partiram. As cartas de La Pérouse ficaram com os ingleses e chegaram à Europa no navio Alexander. Foram as últimas. A expedição naufragou em [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). Em 1826, Peter Dillon viu objetos franceses na ilha de Tikopia. Em 1828, [Dumont d’Urville](/explorers/jules-dumont-durville) confirmou o lugar do naufrágio.
 
 Em 1789, a varíola se espalhou entre os aborígines de Sydney e matou muitos. Em 1845, Mahroot, homem da baía, disse a uma comissão da colônia: “Tudo isto, minha terra!”
 
-O lugar onde os franceses acamparam se chama hoje La Perouse. É também o nome da comunidade aborígine dali. Marcia Ella-Duncan, que presidiu o conselho de terras, disse à rede SBS que seu povo nunca deixou de ocupar aquela terra.
+Para muitos dos primeiros povos da Austrália, o 26 de janeiro, dia em que a bandeira inglesa subiu em Port Jackson, é o Dia da Invasão, e uma assembleia aborígine em Sydney já o tinha declarado dia de luto em 1938.
 
-> **O que ainda se discute.** Tench diz que mosquetes foram disparados uma ou duas vezes, sem mortes, e culpa furtos dos moradores. Uma nota da Art Gallery of New South Wales diz que não está claro como a violência começou. Só temos o lado dos europeus. Também não se sabe se a varíola veio com os ingleses ou com os franceses. Para a partida, Tench escreveu “meados do mês”. O dia 10 é o do Museu da Austrália Ocidental.
+O lugar onde os franceses acamparam se chama hoje La Perouse. É também o nome da comunidade aborígine dali. Marcia Ella-Duncan, que presidiu o conselho de terras, disse à rede SBS, em 2012, que seu povo ocupa aquela terra desde tempos imemoriais.
+
+> **O que ainda se discute.** Tench diz que mosquetes foram disparados uma ou duas vezes, sem mortes, e culpa furtos dos moradores. Uma nota da Art Gallery of New South Wales diz que não está claro como a violência começou. Só temos o lado dos europeus. Também não se sabe se a varíola veio com os ingleses, com os franceses ou se já estava ali. Para a partida, Tench escreveu “meados do mês”. O dia 10 é o do Museu da Austrália Ocidental.
 
 ---
 
@@ -94,13 +96,15 @@ Shots were fired. David Collins, an officer of the colony, wrote that La Pérous
 
 ### What stayed in the bay
 
-On 10 March the two ships left. La Pérouse’s letters stayed with the British and reached Europe on the ship Alexander. They were the last. The expedition was wrecked at [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). In 1826 Peter Dillon found remains of it, and later [Dumont d’Urville](/explorers/jules-dumont-durville) identified the Astrolabe.
+On 10 March the two ships left. La Pérouse’s letters stayed with the British and reached Europe on the ship Alexander. They were the last. The expedition was wrecked at [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). In 1826 Peter Dillon saw French objects on the island of Tikopia. In 1828 [Dumont d’Urville](/explorers/jules-dumont-durville) confirmed the site of the wreck.
 
 In 1789 smallpox spread among the Aboriginal people of Sydney and killed many. In 1845 Mahroot, a man of the bay, told a committee of the colony: “All this my country!”
 
-The place where the French camped is now called La Perouse. That is also the name of the Aboriginal community there. Marcia Ella-Duncan, who chaired its land council, told the broadcaster SBS that her people have never stopped occupying that land.
+For many of Australia’s First Peoples, 26 January, the day the British flag went up at Port Jackson, is Invasion Day, and an Aboriginal meeting in Sydney had already declared it a day of mourning in 1938.
 
-> **What is still debated.** Tench says muskets were fired once or twice, with no deaths, and blames thefts by the local people. A note from the Art Gallery of New South Wales says it is unclear how the violence began. We have only the European side. Nor is it known whether smallpox came with the British or the French. For the departure, Tench wrote “the middle of the month”. The 10th is the date given by the Western Australian Museum.
+The place where the French camped is now called La Perouse. That is also the name of the Aboriginal community there. Marcia Ella-Duncan, who chaired its land council, told the broadcaster SBS in 2012 that her people have occupied that land since time immemorial.
+
+> **What is still debated.** Tench says muskets were fired once or twice, with no deaths, and blames thefts by the local people. A note from the Art Gallery of New South Wales says it is unclear how the violence began. We have only the European side. Nor is it known whether smallpox came with the British, came with the French or was already there. For the departure, Tench wrote “the middle of the month”. The 10th is the date given by the Western Australian Museum.
 
 ---
 
@@ -142,13 +146,15 @@ Hubo disparos. David Collins, oficial de la colonia, escribió que La Pérouse s
 
 ### Lo que quedó en la bahía
 
-El 10 de marzo, los dos barcos partieron. Las cartas de La Pérouse quedaron en manos de los ingleses y llegaron a Europa en el barco Alexander. Fueron las últimas. La expedición naufragó en [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). En 1826, Peter Dillon halló restos, y más tarde [Dumont d’Urville](/explorers/jules-dumont-durville) identificó la Astrolabe.
+El 10 de marzo, los dos barcos partieron. Las cartas de La Pérouse quedaron en manos de los ingleses y llegaron a Europa en el barco Alexander. Fueron las últimas. La expedición naufragó en [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). En 1826, Peter Dillon vio objetos franceses en la isla de Tikopia. En 1828, [Dumont d’Urville](/explorers/jules-dumont-durville) confirmó el lugar del naufragio.
 
 En 1789, la viruela se extendió entre los aborígenes de Sídney y mató a muchos. En 1845, Mahroot, hombre de la bahía, dijo ante una comisión de la colonia: “¡Todo esto, mi tierra!”
 
-El lugar donde acamparon los franceses se llama hoy La Perouse. Es también el nombre de la comunidad aborigen de allí. Marcia Ella-Duncan, que presidió su consejo de tierras, dijo a la cadena SBS que su pueblo nunca ha dejado de ocupar esa tierra.
+Para muchos de los primeros pueblos de Australia, el 26 de enero, día en que se izó la bandera inglesa en Port Jackson, es el Día de la Invasión, y una asamblea aborigen en Sídney ya lo había declarado día de luto en 1938.
 
-> **Lo que aún se discute.** Tench dice que se disparó con mosquete una o dos veces, sin muertos, y culpa a los robos de los habitantes. Una nota de la Art Gallery of New South Wales dice que no está claro cómo empezó la violencia. Solo tenemos el lado de los europeos. Tampoco se sabe si la viruela vino con los ingleses o con los franceses. Para la partida, Tench escribió “mediados de mes”. El día 10 es el que da el Museo de Australia Occidental.
+El lugar donde acamparon los franceses se llama hoy La Perouse. Es también el nombre de la comunidad aborigen de allí. Marcia Ella-Duncan, que presidió su consejo de tierras, dijo a la cadena SBS, en 2012, que su pueblo ocupa esa tierra desde tiempos inmemoriales.
+
+> **Lo que aún se discute.** Tench dice que se disparó con mosquete una o dos veces, sin muertos, y culpa a los robos de los habitantes. Una nota de la Art Gallery of New South Wales dice que no está claro cómo empezó la violencia. Solo tenemos el lado de los europeos. Tampoco se sabe si la viruela vino con los ingleses, con los franceses o si ya estaba allí. Para la partida, Tench escribió “mediados de mes”. El día 10 es el que da el Museo de Australia Occidental.
 
 ---
 
@@ -168,7 +174,7 @@ Les Anglais n’étaient que depuis quelques jours à Kamay, la baie que [James 
 
 Ils mouillèrent le 26 janvier, alors que la flotte anglaise partait déjà pour Port Jackson, plus au nord. Le capitaine John Hunter envoya deux hommes offrir son aide, mais il ne pouvait céder ni vivres, ni munitions, ni voiles. Si loin de chez soi, nota La Pérouse, tous les Européens sont compatriotes.
 
-Le 1er février, les officiers Philip Gidley King et William Dawes vinrent en canot lui rendre visite. King passa la journée avec lui, dîna et ne repartit que le lendemain à cinq heures du matin. La Pérouse lui dit que Cook avait tout fait et ne lui avait laissé qu’à admirer.
+Le 1er février, les officiers Philip Gidley King et William Dawes vinrent en canot lui rendre visite. King passa la journée avec lui, dîna et ne repartit que le lendemain à cinq heures du matin. La Pérouse lui dit que Cook avait tout fait et ne lui avait laissé que le soin d’admirer.
 
 ### Ceux qui arrivaient de loin
 
@@ -190,13 +196,15 @@ Il y eut des coups de feu. David Collins, officier de la colonie, écrivit que L
 
 ### Ce qui resta dans la baie
 
-Le 10 mars, les deux navires partirent. Les lettres de La Pérouse, confiées aux Anglais, arrivèrent en Europe à bord de l’Alexander. Ce furent les dernières. L’expédition fit naufrage à [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). En 1826, Peter Dillon en trouva des restes, puis [Dumont d’Urville](/explorers/jules-dumont-durville) identifia l’Astrolabe.
+Le 10 mars, les deux navires partirent. Les lettres de La Pérouse, confiées aux Anglais, arrivèrent en Europe à bord de l’Alexander. Ce furent les dernières. L’expédition fit naufrage à [Vanikoro](/unsolved-mysteries/la-perouse-vanikoro-survivors). En 1826, Peter Dillon vit des objets français sur l’île de Tikopia. En 1828, [Dumont d’Urville](/explorers/jules-dumont-durville) confirma le lieu du naufrage.
 
 En 1789, la variole se répandit chez les Aborigènes de Sydney et en tua beaucoup. En 1845, Mahroot, un homme de la baie, dit devant une commission de la colonie : « Tout ceci, mon pays ! »
 
-L’endroit où campèrent les Français s’appelle aujourd’hui La Perouse. C’est aussi le nom de la communauté aborigène qui y vit. Marcia Ella-Duncan, qui a présidé son conseil foncier, a dit à la chaîne SBS que son peuple n’avait jamais cessé d’occuper cette terre.
+Pour beaucoup des premiers peuples d’Australie, le 26 janvier, jour où le drapeau anglais fut hissé à Port Jackson, est le Jour de l’invasion, et une assemblée aborigène l’avait déjà déclaré jour de deuil à Sydney en 1938.
 
-> **Ce qui fait encore débat.** Tench dit que l’on tira au mousquet une ou deux fois, sans faire de morts, et accuse les habitants de vols. Une note de l’Art Gallery of New South Wales dit qu’on ne sait pas bien comment la violence commença. Nous n’avons que le côté des Européens. On ignore aussi si la variole vint avec les Anglais ou avec les Français. Pour le départ, Tench écrit « vers le milieu du mois ». Le 10 est la date du Musée d’Australie-Occidentale.
+L’endroit où campèrent les Français s’appelle aujourd’hui La Perouse. C’est aussi le nom de la communauté aborigène qui y vit. Marcia Ella-Duncan, qui a présidé son conseil foncier, a dit à la chaîne SBS, en 2012, que son peuple occupait cette terre depuis des temps immémoriaux.
+
+> **Ce qui fait encore débat.** Tench dit que l’on tira au mousquet une ou deux fois, sans faire de morts, et accuse les habitants de vols. Une note de l’Art Gallery of New South Wales dit qu’on ne sait pas bien comment la violence commença. Nous n’avons que le côté des Européens. On ignore aussi si la variole vint avec les Anglais, avec les Français, ou si elle était déjà là. Pour le départ, Tench écrit « vers le milieu du mois ». Le 10 est la date du Musée d’Australie-Occidentale.
 
 ---
 
@@ -208,15 +216,17 @@ L’endroit où campèrent les Français s’appelle aujourd’hui La Perouse. C
 | [Watkin Tench, A Narrative of the Expedition to Botany Bay (1789), caps. VIII e XII](https://gutenberg.org/cache/epub/3535/pg3535-images.html) | alarme a bordo; Phillip reconhece franceses; velho e menino; tiros sem mortes; Receveur; meados do mês |
 | [La Pérouse, A Voyage Round the World, vol. III, p. 152-153 (tradução inglesa de 1798-99)](https://darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1798-9_LaPerouse_A801.03.html) | frase sobre os compatriotas; oferta de Hunter |
 | [John Hunter, An Historical Journal (com o diário de King)](https://gutenberg.org/files/15662/15662-h/15662-h.htm) | visita de 1/2; paliçada e canhões; condenados; samoanos mortos; saída às cinco da manhã |
-| [State Library of NSW: Last contact in Botany Bay](https://www2.sl.nsw.gov.au/archive/discover_collections/society_art/french/perouse/botanybay.html) | King e Dawes; frase sobre Cook; seis semanas |
+| [State Library of NSW: Last contact in Botany Bay](https://www2.sl.nsw.gov.au/archive/discover_collections/society_art/french/perouse/botanybay.html) | King e Dawes; frase sobre Cook; bandeira inglesa em Port Jackson em 26/1 |
 | [State Library of NSW: carta de Dagelet a Dawes, 3/3/1788](https://www.sl.nsw.gov.au/node/34481) | aviso para não andar sem armas; marinheiro atacado |
 | [State Library of NSW: The fate of La Pérouse](https://www.sl.nsw.gov.au/stories/french-australia/fate-la-perouse) | ingleses se achavam isolados; 24/1; Dillon e Dumont d’Urville |
 | [Migration Heritage Centre NSW: At the Beach, Contact](https://www.migrationheritage.nsw.gov.au/exhibition/atthebeach/contact/index.html) | ordem de Phillip; sem ordem de tomar a Austrália; doze mortos em Samoa; varíola de 1789 |
 | [Art Gallery of NSW: La Per, notas da coleção (2010)](https://media.artgallery.nsw.gov.au/downloads/files/la-per-collection-notes.pdf) | Collins sobre os tiros; origem da violência não clara; Mahroot em 1845 |
 | [Burraga Foundation, com Uncle Shayne Williams, ancião dharawal e dhungutti](https://burraga.org/tour) | Gweagal como grupo do povo Dharawal; franceses em Kamay |
 | [National Museum of Australia: After 1770](https://nma.gov.au/exhibitions/endeavour-voyage/kamay-botany-bay/after-1770) | Esme Timbery, bidjigal, sobre o laço da família com Kamay |
-| [SBS News: La Perouse](https://www.sbs.com.au/news/article/la-perouses-unknown-historical-significance/vislua7h9) | Marcia Ella-Duncan: ocupação contínua |
-| [Western Australian Museum: de Lapérouse](https://museum.wa.gov.au/exhibitions/journeys/The_Explorers/de_Laperouse.html) | partida em 10/3; cartas no Alexander |
+| [SBS News: La Perouse](https://www.sbs.com.au/news/article/la-perouses-unknown-historical-significance/vislua7h9) | Marcia Ella-Duncan (2012): ocupação desde tempos imemoriais |
+| [Western Australian Museum: de Lapérouse](https://museum.wa.gov.au/exhibitions/journeys/The_Explorers/de_Laperouse.html) | partida em 10/3; cartas no Alexander; Dillon em Tikopia (1826); Dumont d’Urville (1828) |
+| [Australian Museum: Generations of resistance](https://australian.museum/learn/first-nations/unsettled/continued-resistance/generations-of-resistance/) | 26 de janeiro chamado de Dia da Invasão, da Sobrevivência ou de Luto por muitos dos primeiros povos |
+| [AIATSIS: Day of Mourning](https://aiatsis.gov.au/explore/day-of-mourning) | assembleia aborígine em Sydney em 26/1/1938; dia de luto |
 | [Wikipédia: Louis Receveur](https://en.wikipedia.org/wiki/Louis_Receveur) | morte em 17/2/1788; coordenadas do túmulo |
 
 ## Pontos para o mapa da WAS
@@ -240,6 +250,7 @@ L’endroit où campèrent les Français s’appelle aujourd’hui La Perouse. C
 - A Migration Heritage diz que o velho Mahroot, quando menino, viu o acampamento francês. Os anos dessa página não fecham entre si. Ficou só a fala de 1845.
 - Sobre 1788, a voz própria da baía vem de Shane Ingrey, que fala da frota inglesa. Não achei relato da comunidade sobre os franceses nem sobre os tiros. O texto diz isso. A voz bidjigal é uma frase de Esme Timbery, no museu nacional.
 - O cargo de Marcia Ella-Duncan é o da época da reportagem da SBS; por isso “presidiu”. Conferir se ainda preside.
-- O 26 de janeiro como data de dor na Austrália está na LISTA, mas não abri fonte sobre isso. Ficou fora.
+- O 26 de janeiro entrou na segunda leitura, em uma frase, com o Australian Museum e o AIATSIS.
 - O site laperouseheadland.com desviou para o endereço de uma escola que nada tem com o assunto. Não segui. Não ligar para esse site.
 - Recomendo leitura pela comunidade de La Perouse antes de publicar.
+- Segunda leitura: PODE. Entrou a frase do 26 de janeiro. A fala de Marcia Ella-Duncan foi ajustada ao que está na SBS (tempos imemoriais, 2012). Dillon viu objetos em Tikopia em 1826; Dumont d’Urville confirmou o naufrágio em 1828. A varíola pode também já estar ali, diz a Migration Heritage. Dúvidas: o diário de King no livro de Hunter dá a visita em 1º de fevereiro, e a State Library of NSW dá 2 de fevereiro; ficou o dia 1º. As citações foram vistas pela ferramenta de leitura, que resume.

@@ -24,23 +24,23 @@ Outro homem apareceu de perfil na duna. Os dois agitaram os braços. Ele olhava 
 
 O homem veio andando pela areia. Pôs as mãos nos ombros dos dois, e eles se deitaram. Beberam de bruços, com o rosto numa bacia. Ele os segurava, para que não bebessem depressa demais. O relato não fala de pergunta nem de pagamento.
 
-Seguiram três horas no alto de um camelo, até um acampamento. Os dois ficaram ali, e os cameleiros foram buscar ajuda. Por volta das seis da tarde chegou um carro com beduínos armados. À meia-noite, o piloto estava no Cairo.
+Seguiram três horas no alto de um camelo, até um acampamento. Os dois ficaram ali, e os cameleiros foram buscar ajuda. Por volta das seis da tarde chegou um carro com beduínos armados. À meia-noite, estavam no Cairo.
 
 ### Quem tinha caído do céu
 
 [Saint-Exupéry](/explorers/antoine-de-saint-exupery) tinha 35 anos e já era escritor conhecido. Tinha voado no correio da [Aéropostale](/world/aeropostale). Prévot, nascido em 1907, era mecânico. Conheceram-se na companhia Air Bleu.
 
-Saíram de Paris em 29 de dezembro de 1935, às 7h01, num Caudron Simoun. Queriam bater o recorde até Saigon, e havia um prêmio com prazo até o dia 31. De noite, depois de Benghazi, tomaram uma luz por um farol do mar. O avião bateu no chão a cerca de 270 quilômetros por hora e deslizou de barriga. Prévot machucou o joelho. Só isso.
+Saíram de Paris em 29 de dezembro de 1935, às 7h01, num Caudron Simoun. Queriam bater o recorde até Saigon, e havia um prêmio com prazo até o dia 31. De noite, depois de Benghazi, tomaram uma luz por um farol do mar. Às 4h05 do dia 30, o avião bateu no chão a cerca de 270 quilômetros por hora e deslizou de barriga. Prévot machucou o joelho. Só isso.
 
-Sobraram meio litro de café, um quarto de litro de vinho branco, umas uvas e uma laranja. Eles recolheram orvalho, que veio com gosto de metal e os fez vomitar. Viram lagos que não existiam. Pela conta do piloto, ele andou mais de 180 quilômetros. Foram para leste, porque essa direção tinha salvado o amigo [Henri Guillaumet](/explorers/henri-guillaumet) nos Andes.
+Sobraram meio litro de café, um quarto de litro de vinho branco, umas uvas e uma laranja. Prévot desmontou um tanque do avião para juntar orvalho. A água veio com gosto de metal e fez os dois vomitarem. Viram lagos que não existiam. Pela conta do piloto, ele andou mais de 180 quilômetros. Foram para leste, porque essa direção tinha salvado o amigo [Henri Guillaumet](/explorers/henri-guillaumet) nos Andes.
 
 ### Quem vinha com os camelos
 
 Do homem da água, sabemos o que Saint-Exupéry escreveu: que era nômade e pobre. Os telegramas da época falam só em “árabes”. Não achamos nome, tribo, foto nem palavra dele.
 
-No deserto a oeste do Nilo, o maior grupo beduíno é o dos Awlad Ali, vindos da Líbia no século XVII. A antropóloga Lila Abu-Lughod, que viveu entre eles, conta como era a vida antes da fixação em casas: camelos, ovelhas, cabras, cevada perto do mar e algum comércio, num vai e vem entre a costa e o interior. O homem podia ser um deles. Nada prova isso.
+No deserto a oeste do Nilo, um dos maiores grupos beduínos é o dos Awlad Ali, vindos da Líbia no século XVII. A antropóloga Lila Abu-Lughod, que viveu entre eles, conta como era a vida antes da fixação em casas: camelos, ovelhas, cabras, cevada perto do mar e algum comércio, num vai e vem entre a costa e o interior. O homem podia ser um deles. Nada prova isso.
 
-Perto dali fica Wadi Natrun, um vale de lagos salgados e mosteiros coptas. O suíço Émile Raccaud dirigia ali uma fábrica de soda. Segundo um texto do centro de estudos CSA, do Cairo, os dois mandaram um bilhete, a mulher de Raccaud enviou o carro e o marido os levou à capital.
+No jornal, o carro os leva à casa do engenheiro suíço Raccaud, que dirigia uma fábrica de soda. O centro de estudos CSA, do Cairo, situa a fábrica em Wadi Natrun, um vale de lagos salgados e mosteiros coptas. Só a CSA conta, sem citar fonte, que os dois mandaram um bilhete, que a mulher de Raccaud enviou o carro e que o marido, Émile, os levou à capital.
 
 ### O rosto que ele não guardou
 
@@ -50,7 +50,7 @@ Prévot voltou a voar com ele. Em 1938, os dois caíram na Cidade da Guatemala, 
 
 Não sabemos se o homem da duna soube quem tinha salvado.
 
-> **O que ainda se discute.** A cena só tem uma testemunha que escreveu: Saint-Exupéry. Resumos modernos falam em caravana; no jornal, um homem dá a água, e outros aparecem depois. O texto da CSA diz que os dois só beberam num oásis. O dia exato varia com a conta: o telegrama do Cairo é de 3 de janeiro. O lugar da queda também é incerto. Um banco de dados de acidentes indica Wadi Natrun; o catálogo de um leilão, 200 quilômetros do Cairo; os jornais da Nova Zelândia escreveram “a leste” da cidade, o que não combina com a rota.
+> **O que ainda se discute.** A cena só tem uma testemunha que escreveu: Saint-Exupéry. Resumos modernos falam em caravana; no jornal, um homem dá a água, e outros aparecem depois. O texto da CSA diz que os dois só beberam num oásis. Nenhuma fonte que abrimos escreve o dia do resgate. Deve ser 2 de janeiro: *Le Petit Havre*, num despacho do Cairo de 3 de janeiro, conta que os dois entraram num hotel à meia-noite e meia. O lugar da queda também é incerto. Um banco de dados de acidentes indica Wadi Natrun; o catálogo de um leilão fala em cerca de 200 quilômetros do Cairo; os jornais da Nova Zelândia escreveram “a leste” da cidade, o que não combina com a rota.
 
 ---
 
@@ -70,23 +70,23 @@ Another man appeared in profile on the dune. The two of them waved their arms. H
 
 The man came walking over the sand. He put his hands on their shoulders, and they lay down. They drank flat on their stomachs, faces in a basin, while he held them back from drinking too fast. The account mentions no question and no payment.
 
-Then came three hours perched on a camel, as far as a camp. The two stayed there while the camel drivers went for help. At about six in the evening a car arrived, full of armed Bedouins. By midnight the pilot was in Cairo.
+Then came three hours perched on a camel, as far as a camp. The two stayed there while the camel drivers went for help. At about six in the evening a car arrived, full of armed Bedouins. By midnight they were in Cairo.
 
 ### The two who fell
 
 [Saint-Exupéry](/explorers/antoine-de-saint-exupery) was 35 and already a well-known writer. He had flown the mail for the [Aéropostale](/world/aeropostale). Prévot, born in 1907, was a mechanic. They had met at the airline Air Bleu.
 
-They left Paris on 29 December 1935, at 7.01 am, in a Caudron Simoun. They were after the record to Saigon, and there was a prize to be won by the 31st. That night, beyond Benghazi, they took a light for a lighthouse. The aircraft hit the ground at about 270 kilometres an hour and slid along on its belly. Prévot hurt his knee. That was all.
+They left Paris on 29 December 1935, at 7.01 am, in a Caudron Simoun. They were after the record to Saigon, and there was a prize to be won by the 31st. That night, beyond Benghazi, they mistook a light for a lighthouse. At 4.05 am on the 30th the aircraft hit the ground at about 270 kilometres an hour and slid along on its belly. Prévot hurt his knee. That was all.
 
-They had half a litre of coffee, a quarter of a litre of white wine, a few grapes and an orange. They collected dew, which tasted of metal and made them vomit. They saw lakes that were not there. By the pilot’s own reckoning he walked more than 180 kilometres. They went east, because that direction had saved his friend [Henri Guillaumet](/explorers/henri-guillaumet) in the Andes.
+They had half a litre of coffee, a quarter of a litre of white wine, a few grapes and an orange. Prévot took a fuel tank out of the aircraft to collect dew. The water tasted of metal and made them both vomit. They saw lakes that were not there. By the pilot’s own reckoning he walked more than 180 kilometres. They went east, because that direction had saved his friend [Henri Guillaumet](/explorers/henri-guillaumet) in the Andes.
 
 ### The men with the camels
 
 Of the man with the water we know what Saint-Exupéry wrote: that he was a nomad, and poor. The cables of the day say only “Arabs”. We have found no name, no tribe, no photograph and no word of his.
 
-In the desert west of the Nile the largest Bedouin group is the Awlad Ali, who came from Libya in the seventeenth century. The anthropologist Lila Abu-Lughod, who lived among them, describes their life before they settled in houses: camels, sheep, goats, barley near the sea and some trade, moving back and forth between coast and interior. The man may have been one of them. Nothing proves it.
+In the desert west of the Nile one of the largest Bedouin groups is the Awlad Ali, who came from Libya in the seventeenth century. The anthropologist Lila Abu-Lughod, who lived among them, describes their life before they settled in houses: camels, sheep, goats, barley near the sea and some trade, moving back and forth between coast and interior. The man may have been one of them. Nothing proves it.
 
-Not far away is Wadi Natrun, a valley of salt lakes and Coptic monasteries. Émile Raccaud, a Swiss, ran a soda works there. According to an article by the CSA centre in Cairo, the two men sent a note, Raccaud’s wife sent the car, and her husband drove them to the capital.
+In the newspaper, the car takes them to the house of a Swiss engineer, Raccaud, who ran a soda works. The CSA centre in Cairo places the works at Wadi Natrun, a valley of salt lakes and Coptic monasteries. Only the CSA says, without naming a source, that the two men sent a note, that Raccaud’s wife sent the car and that her husband, Émile, drove them to the capital.
 
 ### The face he did not keep
 
@@ -96,13 +96,13 @@ Prévot flew with him again. In 1938 the two crashed in Guatemala City, and the 
 
 We do not know whether the man on the dune ever learned whom he had saved.
 
-> **What is still debated.** Only one witness to the scene wrote it down: Saint-Exupéry. Modern summaries speak of a caravan; in the newspaper one man gives the water, and others appear later. The CSA article says the two drank only when they reached an oasis. The exact day depends on how you count: the cable from Cairo is dated 3 January. The crash site is uncertain too. An accident database points to Wadi Natrun; an auction catalogue says 200 kilometres from Cairo; New Zealand newspapers wrote “east” of the city, which does not fit the route.
+> **What is still debated.** Only one witness to the scene wrote it down: Saint-Exupéry. Modern summaries speak of a caravan; in the newspaper one man gives the water, and others appear later. The CSA article says the two drank only when they reached an oasis. No source we opened writes down the day of the rescue. It was probably 2 January: *Le Petit Havre*, in a dispatch from Cairo dated 3 January, has the two walking into a hotel at half past midnight. The crash site is uncertain too. An accident database points to Wadi Natrun; an auction catalogue says about 200 kilometres from Cairo; New Zealand newspapers wrote “east” of the city, which does not fit the route.
 
 ---
 
 ## [es] El hombre que les dio agua no dejó su nombre
 
-**Cartão:** Saint-Exupéry y André Prévot estaban sin agua en el desierto de Egipto. Un beduino los vio, les dio de beber y salió de la historia sin nombre.
+**Cartão:** Saint-Exupéry y André Prévot se habían quedado sin agua en el desierto de Egipto. Un beduino los vio, les dio de beber y salió de la historia sin nombre.
 
 **Título de busca:** Saint-Exupéry y el beduino que lo salvó, 1936 | WAS
 
@@ -116,33 +116,33 @@ Otro hombre apareció de perfil en la duna. Los dos agitaron los brazos. Él mir
 
 El hombre se acercó caminando por la arena. Les puso las manos en los hombros y ellos se tumbaron. Bebieron boca abajo, con la cara en una palangana. Él los sujetaba para que no bebieran demasiado deprisa. El relato no habla de preguntas ni de pago.
 
-Siguieron tres horas en lo alto de un camello, hasta un campamento. Los dos se quedaron allí y los camelleros fueron a buscar ayuda. Hacia las seis de la tarde llegó un coche con beduinos armados. A medianoche, el piloto estaba en El Cairo.
+Siguieron tres horas en lo alto de un camello, hasta un campamento. Los dos se quedaron allí y los camelleros fueron a buscar ayuda. Hacia las seis de la tarde llegó un coche con beduinos armados. A medianoche estaban en El Cairo.
 
 ### Los que habían caído del cielo
 
 [Saint-Exupéry](/explorers/antoine-de-saint-exupery) tenía 35 años y ya era un escritor conocido. Había volado con el correo de la [Aéropostale](/world/aeropostale). Prévot, nacido en 1907, era mecánico. Se habían conocido en la compañía Air Bleu.
 
-Salieron de París el 29 de diciembre de 1935, a las 7:01, en un Caudron Simoun. Querían batir el récord hasta Saigón, y había un premio con plazo hasta el día 31. De noche, pasada Bengasi, tomaron una luz por un faro del mar. El avión golpeó el suelo a unos 270 kilómetros por hora y resbaló sobre la panza. Prévot se lastimó la rodilla. Nada más.
+Salieron de París el 29 de diciembre de 1935, a las 7:01, en un Caudron Simoun. Querían batir el récord hasta Saigón, y había un premio con plazo hasta el día 31. De noche, pasada Bengasi, tomaron una luz por un faro del mar. A las 4:05 del día 30, el avión golpeó el suelo a unos 270 kilómetros por hora y resbaló sobre la panza. Prévot se lastimó la rodilla. Nada más.
 
-Les quedaban medio litro de café, un cuarto de litro de vino blanco, unas uvas y una naranja. Recogieron rocío, que sabía a metal y los hizo vomitar. Vieron lagos que no existían. Según sus propias cuentas, el piloto caminó más de 180 kilómetros. Fueron hacia el este, porque ese rumbo había salvado a su amigo [Henri Guillaumet](/explorers/henri-guillaumet) en los Andes.
+Les quedaban medio litro de café, un cuarto de litro de vino blanco, unas uvas y una naranja. Prévot desmontó un depósito del avión para juntar rocío. El agua sabía a metal y los hizo vomitar a los dos. Vieron lagos que no existían. Según sus propias cuentas, el piloto caminó más de 180 kilómetros. Fueron hacia el este, porque ese rumbo había salvado a su amigo [Henri Guillaumet](/explorers/henri-guillaumet) en los Andes.
 
 ### Los que venían con los camellos
 
 Del hombre del agua sabemos lo que escribió Saint-Exupéry: que era nómada y pobre. Los telegramas de la época solo dicen “árabes”. No hemos encontrado nombre, tribu, foto ni palabra suya.
 
-En el desierto al oeste del Nilo, el mayor grupo beduino es el de los Awlad Ali, llegados de Libia en el siglo XVII. La antropóloga Lila Abu-Lughod, que vivió entre ellos, cuenta cómo era su vida antes de instalarse en casas: camellos, ovejas, cabras, cebada cerca del mar y algo de comercio, en un ir y venir entre la costa y el interior. El hombre pudo ser uno de ellos. Nada lo prueba.
+En el desierto al oeste del Nilo, uno de los mayores grupos beduinos es el de los Awlad Ali, llegados de Libia en el siglo XVII. La antropóloga Lila Abu-Lughod, que vivió entre ellos, cuenta cómo era su vida antes de instalarse en casas: camellos, ovejas, cabras, cebada cerca del mar y algo de comercio, en un ir y venir entre la costa y el interior. El hombre pudo ser uno de ellos. Nada lo prueba.
 
-Cerca de allí está Wadi Natrun, un valle de lagos salados y monasterios coptos. El suizo Émile Raccaud dirigía allí una fábrica de sosa. Según un texto del centro CSA, de El Cairo, los dos mandaron una nota, la mujer de Raccaud envió el coche y su marido los llevó a la capital.
+En el diario, el coche los lleva a casa del ingeniero suizo Raccaud, que dirigía una fábrica de sosa. El centro CSA, de El Cairo, sitúa la fábrica en Wadi Natrun, un valle de lagos salados y monasterios coptos. Solo la CSA cuenta, sin citar fuente, que los dos mandaron una nota, que la mujer de Raccaud envió el coche y que su marido, Émile, los llevó a la capital.
 
 ### La cara que no guardó
 
 La historia salió en seis entregas en el diario, del 30 de enero al 4 de febrero. En 1939 se convirtió en un capítulo de *Tierra de hombres*. En el diario le habla al beduino: “Nunca me acordaré de tu cara”. Dice también que vio en él la cara de todos los hombres.
 
-Prévot volvió a volar con él. En 1938 los dos se estrellaron en la Ciudad de Guatemala y el mecánico quedó malherido. No volvió a volar como profesional. Trabajó en tierra, en Air France, y murió en 1947. Saint-Exupéry desapareció en un vuelo de guerra el 31 de julio de 1944.
+Prévot volvió a volar con él. En 1938 los dos se estrellaron en Ciudad de Guatemala y el mecánico quedó malherido. No volvió a volar como profesional. Trabajó en tierra, en Air France, y murió en 1947. Saint-Exupéry desapareció en un vuelo de guerra el 31 de julio de 1944.
 
 No sabemos si el hombre de la duna llegó a saber a quién había salvado.
 
-> **Lo que aún se discute.** De la escena solo escribió un testigo: Saint-Exupéry. Los resúmenes modernos hablan de una caravana; en el diario, un hombre da el agua y otros aparecen después. El texto de la CSA dice que los dos no bebieron hasta llegar a un oasis. El día exacto depende de la cuenta: el telegrama de El Cairo es del 3 de enero. El lugar de la caída también es incierto. Una base de datos de accidentes señala Wadi Natrun; el catálogo de una subasta, 200 kilómetros de El Cairo; los periódicos de Nueva Zelanda escribieron “al este” de la ciudad, lo que no encaja con la ruta.
+> **Lo que aún se discute.** De la escena solo escribió un testigo: Saint-Exupéry. Los resúmenes modernos hablan de una caravana; en el diario, un hombre da el agua y otros aparecen después. El texto de la CSA dice que los dos no bebieron hasta llegar a un oasis. Ninguna fuente que abrimos escribe el día del rescate. Debió de ser el 2 de enero: *Le Petit Havre*, en un despacho de El Cairo del 3 de enero, cuenta que los dos entraron en un hotel a las doce y media de la noche. El lugar del accidente también es incierto. Una base de datos de accidentes señala Wadi Natrun; el catálogo de una subasta habla de unos 200 kilómetros de El Cairo; los periódicos de Nueva Zelanda escribieron “al este” de la ciudad, lo que no encaja con la ruta.
 
 ---
 
@@ -154,7 +154,7 @@ No sabemos si el hombre de la duna llegó a saber a quién había salvado.
 
 **Descrição:** Janvier 1936 : perdus dans le désert d’Égypte, Saint-Exupéry et André Prévot sont sauvés par un Bédouin. Ce qu’on sait de lui, ce que nul n’a noté.
 
-Il y avait des traces dans le sable. Deux hommes s’étaient quittés là, un chameau s’y était couché. Antoine de Saint-Exupéry et André Prévot, à court d’eau, aperçurent alors un Bédouin et sa bête. Ils crièrent, mais leur voix se perdait avant cinquante mètres. L’homme et le chameau s’éloignèrent.
+Il y avait des traces dans le sable. Deux hommes s’étaient quittés là, un chameau s’y était agenouillé. Antoine de Saint-Exupéry et André Prévot, à court d’eau, aperçurent alors un Bédouin et sa bête. Ils crièrent, mais leur voix se perdait avant cinquante mètres. L’homme et le chameau s’éloignèrent.
 
 ### De profil, sur la dune
 
@@ -162,23 +162,23 @@ Un autre homme parut de profil sur la dune. Les deux naufragés agitèrent les b
 
 L’homme vint à pied sur le sable. Il posa les mains sur leurs épaules, et ils s’allongèrent. Ils burent à plat ventre, le visage dans une bassine. Il les retenait, pour qu’ils ne boivent pas trop vite. Le récit ne parle ni de question ni de paiement.
 
-Suivirent trois heures en haut d’un chameau, jusqu’à un campement. Tous deux y restèrent pendant que les chameliers allaient chercher du secours. Vers six heures du soir arriva une voiture pleine de Bédouins en armes. À minuit, le pilote était au Caire.
+Suivirent trois heures en haut d’un chameau, jusqu’à un campement. Tous deux y restèrent pendant que les chameliers allaient chercher du secours. Vers six heures du soir arriva une voiture pleine de Bédouins en armes. À minuit, ils étaient au Caire.
 
 ### Ceux qui étaient tombés du ciel
 
 [Saint-Exupéry](/explorers/antoine-de-saint-exupery) avait 35 ans et était déjà un écrivain connu. Il avait transporté le courrier de l’[Aéropostale](/world/aeropostale). Prévot, né en 1907, était mécanicien. Ils s’étaient connus à la compagnie Air Bleu.
 
-Ils quittèrent Paris le 29 décembre 1935, à 7 h 01, dans un Caudron Simoun. Ils visaient le record jusqu’à Saïgon, et une prime était à gagner avant le 31. La nuit, passé Benghazi, ils prirent une lumière pour un phare. L’avion toucha le sol à environ 270 kilomètres à l’heure et glissa sur le ventre. Prévot se blessa au genou. Rien d’autre.
+Ils quittèrent Paris le 29 décembre 1935, à 7 h 01, dans un Caudron Simoun. Ils visaient le record jusqu’à Saïgon, et une prime était à gagner avant le 31. La nuit, passé Benghazi, ils prirent une lumière pour un phare. À 4 h 05, le 30, l’avion heurta le sol à environ 270 kilomètres à l’heure et glissa sur le ventre. Prévot se blessa au genou. Rien d’autre.
 
-Il leur restait un demi-litre de café, un quart de litre de vin blanc, un peu de raisin et une orange. Ils recueillirent de la rosée, qui avait un goût de métal et les fit vomir. Ils virent des lacs qui n’existaient pas. D’après ses propres calculs, le pilote parcourut plus de 180 kilomètres. Ils allaient vers l’est, parce que cette direction avait sauvé son ami [Henri Guillaumet](/explorers/henri-guillaumet) dans les Andes.
+Il leur restait un demi-litre de café, un quart de litre de vin blanc, un peu de raisin et une orange. Prévot démonta un réservoir de l’avion pour recueillir la rosée. L’eau avait un goût de métal et les fit vomir tous les deux. Ils virent des lacs qui n’existaient pas. D’après ses propres calculs, le pilote parcourut plus de 180 kilomètres. Ils allaient vers l’est, parce que cette direction avait sauvé son ami [Henri Guillaumet](/explorers/henri-guillaumet) dans les Andes.
 
 ### Ceux qui venaient avec les chameaux
 
 De l’homme à l’eau, on sait ce qu’en a écrit Saint-Exupéry : il était nomade, et pauvre. Les dépêches de l’époque disent seulement « Arabes ». Nous n’avons trouvé ni nom, ni tribu, ni photo, ni parole de lui.
 
-Dans le désert à l’ouest du Nil, le plus grand groupe bédouin est celui des Awlad Ali, venus de Libye au XVIIe siècle. L’anthropologue Lila Abu-Lughod, qui a vécu parmi eux, décrit leur vie avant les maisons : des chameaux, des moutons, des chèvres, de l’orge près de la mer et un peu de commerce, dans un va-et-vient entre la côte et l’intérieur. L’homme était peut-être l’un d’eux. Rien ne le prouve.
+Dans le désert à l’ouest du Nil, l’un des plus grands groupes bédouins est celui des Awlad Ali, venus de Libye au XVIIe siècle. L’anthropologue Lila Abu-Lughod, qui a vécu parmi eux, décrit leur vie avant les maisons : des chameaux, des moutons, des chèvres, de l’orge près de la mer et un peu de commerce, dans un va-et-vient entre la côte et l’intérieur. L’homme était peut-être l’un d’eux. Rien ne le prouve.
 
-Non loin de là s’étend le Wadi Natroun, vallée de lacs salés et de monastères coptes. Le Suisse Émile Raccaud y dirigeait une usine de soude. Selon un texte du centre CSA, au Caire, les deux hommes firent porter un mot, Mme Raccaud envoya la voiture et son mari les conduisit à la capitale.
+Dans le journal, la voiture les mène chez l’ingénieur suisse Raccaud, qui dirigeait une usine de soude. Le centre CSA, au Caire, situe l’usine au Wadi Natroun, vallée de lacs salés et de monastères coptes. Seul le CSA raconte, sans citer de source, que les deux hommes firent porter un mot, que Mme Raccaud envoya la voiture et que son mari, Émile, les conduisit à la capitale.
 
 ### Le visage qu’il n’a pas gardé
 
@@ -188,7 +188,7 @@ Prévot revola avec lui. En 1938, ils s’écrasèrent à Guatemala, la capitale
 
 Nous ne savons pas si l’homme de la dune apprit un jour qui il avait sauvé.
 
-> **Ce qui fait encore débat.** Un seul témoin de la scène l’a écrite : Saint-Exupéry. Des résumés modernes parlent d’une caravane ; dans le journal, un homme donne l’eau, et d’autres paraissent ensuite. Le texte du CSA dit que les deux hommes ne burent qu’une fois arrivés dans une oasis. Le jour exact dépend du calcul : la dépêche du Caire est datée du 3 janvier. Le lieu de l’accident reste incertain lui aussi. Une base de données d’accidents indique le Wadi Natroun ; un catalogue de vente, 200 kilomètres du Caire ; des journaux de Nouvelle-Zélande ont écrit « à l’est » de la ville, ce qui ne colle pas avec la route.
+> **Ce qui fait encore débat.** Un seul témoin de la scène l’a écrite : Saint-Exupéry. Des résumés modernes parlent d’une caravane ; dans le journal, un homme donne l’eau, et d’autres paraissent ensuite. Le texte du CSA dit que les deux hommes ne burent qu’une fois arrivés dans une oasis. Aucune source consultée n’écrit le jour du sauvetage. Ce fut sans doute le 2 janvier : *Le Petit Havre*, dans une dépêche du Caire datée du 3, raconte que les deux hommes entrèrent dans un hôtel à minuit et demi. Le lieu de l’accident reste incertain lui aussi. Une base de données d’accidents indique le Wadi Natroun ; un catalogue de vente parle d’environ 200 kilomètres du Caire ; des journaux de Nouvelle-Zélande ont écrit « à l’est » de la ville, ce qui ne correspond pas à la route.
 
 ---
 
@@ -200,8 +200,9 @@ Nous ne savons pas si l’homme de la dune apprit un jour qui il avait sauvé.
 | [Drouot: manuscrito de “Au centre du désert” (capítulo VII de Terre des hommes)](https://drouot.com/en/l/15860505-saint-exupery-antoine-de-19001) | seis artigos de 30/1 a 4/2/1936; recorde e prêmio até 31/12; cerca de 200 km do Cairo; um beduíno dá água |
 | [Aerovfr: exposição André Prévot (10/2015)](https://aerovfr.com/2015/10/exposition-andre-prevot) | Prévot: 1907 a 1947, Air Bleu, Guatemala 1938, ferimentos, trabalho em terra na Air France |
 | [Evening Star, Nova Zelândia (4/1/1936), Papers Past](https://paperspast.natlib.govt.nz/newspapers/ESD19360104.2.54) | telegrama: guiados por árabes; “120 milhas a leste do Cairo” |
+| [Le Petit Havre (4/1/1936), Nutrisco, Le Havre (em francês)](https://nutrisco-patrimoine.lehavre.fr/ark:/12148/bd6t52636380k?rk=64378) | despacho do Cairo de 3/1: saída de Benghazi na noite de domingo para segunda, os dois no Hotel Continental à meia-noite e meia, Prévot ileso |
 | [Gisborne Times, Nova Zelândia (4/1/1936), Papers Past](https://paperspast.natlib.govt.nz/newspapers/GIST19360104.2.6) | telegrama do Cairo datado de 3 de janeiro; guiados por árabes |
-| [CSA, Cairo: Pilots and Princes](https://csa-living.org/oasis-blog/pilots-and-princes-antoine-de-saint-exuperys-fateful-crash-in-the-libyan-desert) | caravana; bilhete; Mme Raccaud manda o carro; Émile Raccaud leva ao Cairo; versão do oásis; morte em 31/7/1944. Não cita fontes |
+| [CSA, Cairo: Pilots and Princes](https://csa-living.org/oasis-blog/pilots-and-princes-antoine-de-saint-exuperys-fateful-crash-in-the-libyan-desert) | caravana; bilhete; Mme Raccaud manda o carro; Émile Raccaud leva ao Cairo; versão do oásis; voo sem volta em 31/7/1944. Não cita fontes |
 | [Cultural Survival Quarterly: Lila Abu-Lughod, Change and Egyptian Bedouins](https://www.culturalsurvival.org/node/4791) | a economia e o modo de vida dos Awlad Ali antes da fixação |
 | [Al Arabiya (23/2/2011): tribos de origem líbia no Egito (em árabe)](https://www.alarabiya.net/articles/2011/02/23/138941.html) | Awlad Ali: maior grupo, vindos da Líbia em 1670, de Salum a Alexandria e Beheira |
 | [Aviation Safety Network: Caudron C.630 Simoun nº 7042](https://asn.flightsafety.org/wikibase/223154) | lugar indicado: perto de Wadi Natrun; os dois sem ferimentos graves |
@@ -226,10 +227,11 @@ Nous ne savons pas si l’homme de la dune apprit un jour qui il avait sauvé.
 - A LISTA fala num camelo de perfil na duna. Na versão de jornal, um primeiro beduíno com camelo se afasta e depois outro árabe aparece de perfil. O texto segue o jornal. O livro pode diferir e não foi lido.
 - A leitura do PDF do Bibert foi feita pela ferramenta, em três pedaços e sobre um texto digitalizado com erros. A frase citada foi pedida duas vezes e veio igual, em francês: “Je ne me souviendrai jamais de ton visage.” Vale bater com o olho no PDF.
 - As traduções da frase em português, inglês e espanhol são nossas, não de edição publicada.
-- Data: nenhuma fonte dá o dia do resgate. Partida em 29/12, queda na madrugada, quarto dia segundo o NEH, telegrama do Cairo de 3/1. Por isso “primeiros dias de janeiro”.
-- Só a CSA conta o bilhete e a ajuda da mulher de Raccaud, e não diz de onde tirou. No jornal não aparecem. Está atribuído no texto.
+- Data: partida em 29/12 às 7h01 (jornal; o catálogo Drouot diz 7h07). Queda às 4h05 (jornal), na segunda-feira 30/12. O dia do resgate, 2/1, é dedução nossa: manhã seguinte ao terceiro dia sem água, hotel no Cairo à meia-noite e meia, despacho de 3/1. O arquivo BAAA data a queda de 29/12, o que não combina com a hora de partida.
+- Só a CSA conta o bilhete e a ajuda da mulher de Raccaud, e não diz de onde tirou. Raccaud e a fábrica de soda estão também no jornal; o bilhete e a mulher, não. Está atribuído no texto.
 - Que o homem fosse Awlad Ali é só possibilidade. O artigo da Al Arabiya e o de Abu-Lughod não falam deste caso. Não achamos fonte aberta sobre os beduínos que viviam em Wadi Natrun em 1936.
 - O artigo do NEH diz que foram levados a um posto francês. Nenhuma outra fonte confirma. Ficou fora.
 - A ligação com O Pequeno Príncipe ficou fora do texto: não é preciso para o encontro.
 - A página This Day in Aviation, da LISTA, recusa leitura automática. Não foi usada.
 - A LISTA avisa que o caso está também na lista futura de Sobreviventes: escolher uma das duas séries.
+- Segunda leitura: o jornal cita Raccaud e a casa dele, e o texto agora separa isso do que só a CSA diz (bilhete, mulher, motorista). Entraram a hora e o dia da queda, o dia provável do resgate como dedução e o tanque que Prévot desmontou para o orvalho. “O maior grupo beduíno” virou “um dos maiores”: a Al Arabiya só diz maior entre as tribos de origem líbia. Uma só frase de Saint-Exupéry, igual nas 4 línguas. Seguem em dúvida: o ponto da queda e o crédito da foto do Simoun. O PDF do jornal foi lido pela ferramenta, sem conferência a olho. Veredito: PODE.
