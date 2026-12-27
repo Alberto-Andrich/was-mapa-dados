@@ -47,6 +47,8 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 112 | Baixa | 27/12 04h48 | Manpupuner é sagrado para os mansi: mantém o ponto arredondado no mapa? | Dizer sim ou não |
 | 113 | Baixa | 27/12 04h48 | Ícone dos guias de lugares gelados: hoje sai o de expedição (camelos na areia). Trocar por um de frio? | Dizer sim ou não |
 | 114 | Média | 27/12 04h48 | Capa parada do Mapa da aventura na home ainda mostra o norte da Rússia vazio. Refazer a imagem? | Dizer sim ou não |
+| 115 | Baixa | 27/12 09h50 | Criar o perfil de Karl Weyprecht em Grandes exploradores? | Dizer sim ou não |
+| 116 | **Alta** (hoje) | 27/12 09h38 | Lista dos perfis: quem mais sai; e quem estiver pela metade em 30/12 fica escondido no lançamento? | Mandar os nomes e sim ou não |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 

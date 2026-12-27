@@ -1008,3 +1008,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 27/12 · Destinos · Delta do Lena · /destinations/lena-delta · alimenta: mapa, quando ir, busca, categorias, alerta
 - 27/12 · Destinos · Cratera de Batagaika · /destinations/batagaika-crater · alimenta: mapa, quando ir, busca, categorias, alerta
 - 27/12 · Destinos · Oymyakon · /destinations/oymyakon · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12/2026 · Mapa da aventura, globo, linha do tempo e guia · A descoberta da Terra de Francisco José (rota) · /destinations/franz-josef-land · alimenta: mapa, globo, linha do tempo

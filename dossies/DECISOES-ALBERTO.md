@@ -746,3 +746,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 27/12, 9h44: **quer a rota do descobrimento da Terra de Francisco José.** Ela já existia no mapa (id `payer-tegetthoff`), com data e autores incompletos. EM ANDAMENTO: corrigir no Mapa da aventura e no globo, e desenhar no mapa do guia (`ferramentas/mapa-tegetthoff-2026-12-27/`).
 - PERGUNTA (27/12, 9h50): criar o perfil de Karl Weyprecht em Grandes exploradores?
 - FEITO no espelho (27/12, 10h20): rota "A descoberta da Terra de Francisco José", 1872–1874, Weyprecht e Payer, no Mapa da aventura (v111), no globo (1.8.7) e na linha do tempo (1.10.3), 4 línguas. Falta o mapa do guia; depois, oficial.
+- FEITO (27/12, 10h40): rota da descoberta da Terra de Francisco José também no mapa do guia (mini-mapa-destinos v91), 4 línguas; tudo no espelho e no oficial. A MELHORAR: ponto do resgate (cabo Britvin, uns 60 km mais ao sul) nos três mapas juntos, quando houver a latitude confirmada.

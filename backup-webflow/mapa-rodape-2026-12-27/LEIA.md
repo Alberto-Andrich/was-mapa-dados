@@ -1,1 +1,2 @@
 Rodape do Mapa da aventura em 27/12/2026: antes mapa-aventura-v110.js e globo-tempo-1.8.6.js; depois v111 e 1.8.7. Home, embed 5dc554ad-87d5-9c37-ce6e-cb8e1a700152: antes linha-do-tempo-1.10.2.js (reserva 1.10.1); depois 1.10.3 (reserva 1.10.2). Desfazer: voltar os numeros.
+Rodape do modelo Destinos (6b0837c91c01a8c7356ac753) em 27/12/2026: antes mini-mapa-destinos-v90.js, depois v91. So esse numero mudou. Desfazer: v90 e a fila destinos-russia-norte-5 ao contrario.
