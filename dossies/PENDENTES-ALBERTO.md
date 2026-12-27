@@ -50,6 +50,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 119 | Média | 27/12 11h45 | Crédito de quem revisar guia: "Revisado por Fulano de Tal, do Conselho Editorial da WAS" serve? (melhor que "humanizado", que sugere texto de máquina) | Sim ou outra frase |
 | 120 | Média | 27/12 11h45 | Galeria do Thistlegorm: tirar as outras fotos com cara de IA e trocar a capa da galeria? | Sim ou não |
 | 121 | Média | 27/12 11h45 | Radar: aprovar os 2 temas (corais 2027; reserva marinha Rei Dom Carlos)? | Sim ou não |
+| 122 | **Alta** (até 30/12) | 27/12 12h10 | Os 13 programas escondidos: documento com textos e perguntas (responder "1a sim, 1b não"). Urgentes: 5a Socorro ainda é base?; 7a WAS Science aparece no lançamento?; 1a lista de embaixadores vai ao ar como está?; 13a WASrescue vira "WAS Aventura Segura"?; 14a trocar "ajudar na busca" em Conhecendo a WAS?; 14b WAS na Escola em "O que fazemos"? | Responder com número e letra |
+| 123 | **Alta** (até 29/12) | 27/12 12h17 | Lives de 2020 no site: ver se as gravações ainda abrem no Instagram da WAS (há links de 6 partes) ou se ele tem os arquivos; faltam a do Alasca e a primeira, com Celso Cavallini | Olhar e dizer |
+| 124 | Média | 27/12 12h20 | Perfil de Karl Weyprecht: ler o trecho da briga com Payer (revólver), escrito como relato do diário | Ler e dizer se fica |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 

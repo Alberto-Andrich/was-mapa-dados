@@ -1,10 +1,11 @@
-"""Aplica a fila perfis-antartica-1.json sobre a leitura do CMS e confere. Uso: python3 verifica.py [bell.json]. Sai com 1 se algo falhar."""
+"""Aplica uma fila perfis-antartica-N.json sobre a leitura do CMS e confere. Sai com 1 se algo falhar.
+Uso: python3 -B verifica.py [leitura.json] [perfis-antartica-1.json]"""
 import hashlib, json, os, re, sys
 from collections import Counter
 from html.parser import HTMLParser
 RAIZ = os.path.abspath(os.path.dirname(os.path.abspath(__file__)) + '/../../..')
 ATUAL = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/w80/bell.json'
-fila = json.load(open(RAIZ + '/ferramentas/cms/fila/perfis-antartica-1.json'))
+fila = json.load(open(RAIZ + '/ferramentas/cms/fila/' + (sys.argv[2] if len(sys.argv) > 2 else 'perfis-antartica-1.json')))
 atual = {(i['id'], i['cmsLocaleId']): i['fieldData'] for i in json.load(open(ATUAL))}
 LIM = {'titulo-seo': 65, 'descricao-seo': 160}
 PRE = {'pt': '', 'en': '/en', 'es': '/es', 'fr': '/fr'}
@@ -14,7 +15,7 @@ D28 = re.compile(r'\b28(?:th)?\b')
 RUINS = [r'\b2 (dias|days|días|jours)\b', r'\b(dois dias|two days|dos días|deux jours)\b(?! e )',
  r'28 (de )?(janeiro|January|enero|janvier)', r'\b(foi|fue|fut|was) (o|a|el|la|le|the) (primeir|primer|premi|first)\w* (a|en|à|to) (ver|avistar|voir|apercevoir|see|sight)',
  r'Bellingshausen, (o primeiro|the first|el primero|le premier)', r'>(Primeiro a avistar|First to sight|Primero en avistar|Premier à apercevoir)',
- r'(avistou pela primeira vez|first sighted the Antarctic|avistó por primera vez|aperçut pour la première fois)']
+ r'(avistou pela primeira vez|viu pela primeira vez a borda|vio por primera vez el borde|vit pour la première fois le bord|first saw the edge|diários de bordo registram|logs record|diarios de a bordo registran|journaux de bord indiquent|first sighted the Antarctic|avistó por primera vez|aperçut pour la première fois)']
 VAZIAS = {'img', 'br', 'hr', 'meta', 'link', 'input', 'source', 'wbr'}
 def h(v): return hashlib.sha256(json.dumps(v, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 class P(HTMLParser):
@@ -32,7 +33,7 @@ falhas = []; n = 0
 def ok(c, *q):
     global n; n += 1
     if not c: falhas.append(q)
-assert len(fila['itens']) == len(atual) == 8 and fila['colecao'] == '6b0837c0a87db1ef502abe95'
+assert len(fila['itens']) == len(atual) == (4 if '-2' in sys.argv[-1] else 8) and fila['colecao'] == '6b0837c0a87db1ef502abe95'
 for it in fila['itens']:
     fd = atual[it['id'], it['cmsLocaleId']]; l = it['lingua']; q = (it['slug'], l); novo = dict(fd)
     ok(set(it['antes_sha256']) == {'corpo', *it['fieldData']}, *q, 'antes_sha256 não cobre os campos')

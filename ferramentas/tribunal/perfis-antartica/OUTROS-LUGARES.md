@@ -1,5 +1,6 @@
 # Outros lugares com a data antiga ou com "o primeiro a ver a Antártica" (27/12/2026)
-Só lista: **nada daqui foi mudado**. Busca feita nos arquivos do repositório; nenhuma página do site foi aberta. Cópias antigas (backup, `cat` a `cat-5`, `dados-v2` a `v7`, mini-mapas velhos) têm o mesmo texto e não precisam de troca. Não conferi no ar qual versão de cada arquivo está em uso.
+**Situação em 27/12, segunda parte:** item 1 (Lazarev) na fila `perfis-antartica-2.json`; item 2 aplicado em `v1/`; mini-mapas do item 4 feitos (v148, destinos v92, aventureiros v8); item 3 e o resto do 4 em `PROXIMA-VERSAO-MAPA.md`. Os itens 5, 7 e 8 continuam abertos. A frase de 27/01 aplicada é mais curta que a sugerida aqui (ver `LEIA.md`).
+A lista abaixo é a original, de antes das mudanças. Busca feita nos arquivos do repositório; nenhuma página do site foi aberta. Cópias antigas (backup, `cat` a `cat-5`, `dados-v2` a `v7`, mini-mapas velhos) têm o mesmo texto e não precisam de troca. Não conferi no ar qual versão de cada arquivo está em uso.
 
 Datas: 27 de janeiro (28, na data comemorada na Rússia); Bransfield em 30 de janeiro, três dias depois.
 
@@ -46,7 +47,7 @@ Fonte: `ferramentas/mapa-exploradores/fichas/fichas.json` e `vida.json`. Saída:
 ## 4. Mapas das páginas e mapa das rotas
 - `v1/mini/mini-mapa-v147.js`, `mini-mapa-aventureiros-v7.js` e `mini-mapa-destinos-v91.js`: ponto "primeira vista do continente", "28 jan. 1820", "Em 28 de janeiro de 1820 os russos avistaram uma barreira de gelo sólido…". **Aparece no próprio perfil de Bellingshausen.** Sugestão: "à vista do continente", "27 jan. 1820" e a frase do item 3; "É considerada uma das primeiras vistas" fica. Pede versão nova do arquivo.
 - `v1/mapa-paradas-v2.json` e `v1/rotas-paradas.json`: "Primeira vista do continente", "28 jan. 1820" → "À vista do continente", "27 jan. 1820".
-- `v1/i18n/dados-v8-{en,es,fr}.json`: descrição da rota, "ao ponto onde avistaram a Antártica em 28 de janeiro de 1820" → "em 27 de janeiro de 1820". A frase em português é a **chave** da tradução: mudar o português na origem e a chave nas três línguas ao mesmo tempo, senão a tradução some. Não achei no repositório onde fica o português de origem.
+- `v1/i18n/dados-v8-{en,es,fr}.json`: descrição da rota, "ao ponto onde avistaram a Antártica em 28 de janeiro de 1820" → "em 27 de janeiro de 1820". A frase em português é a **chave** da tradução: mudar o português na origem e a chave nas três línguas ao mesmo tempo, senão a tradução some. **Corrigido depois:** a frase é sobra dos dicionários; o texto da rota hoje é outro. Não precisa mudar.
 - Desenho do mapa no perfil (`bellingshausen-mapa-pt.svg`, `-en`, `-es`; o francês usa o português): o arquivo não está no repositório. **Olhar se há "28 jan" ou "primeira vista" escrito no desenho.**
 
 ## 5. Saem do resumo ou do título do CMS: refazer depois de gravar a fila

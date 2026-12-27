@@ -1,0 +1,166 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Perfil de Mikhail Lazarev de acordo com o caso do Tribunal da História who-saw-antarctica-first-1820, no mesmo dia da perfis-antartica-1. Gravar e publicar JUNTO com o caso: a ligação nova dá 404 enquanto ele não estiver no ar. Só o corpo muda. Corrige também um erro de fato: os diários de bordo russos não chegaram até nós.",
+ "itens": [
+  {
+   "id": "6b1ee824308ef738e3e937c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mikhail-lazarev",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "1b22d3c230d73ae91283cca7008ee37b0ed606e1201ee09834536aa54835ce4b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "expedição russa que, em 28 de janeiro de 1820, viu pela primeira vez a borda do continente antártico.",
+     "depois": "expedição russa apontada por muitos historiadores como a primeira a ver a borda do continente antártico, em 27 de janeiro de 1820 (28, na data comemorada na Rússia)."
+    },
+    {
+     "antes": "Em 28 de janeiro de 1820, a cerca de 69 graus sul, os dois navios viram uma imensa parede de gelo: a borda de uma plataforma presa ao continente, hoje chamada Fimbul.",
+     "depois": "Em 27 de janeiro de 1820 (28, na data comemorada na Rússia), a cerca de 69 graus sul, os dois navios encontraram muito gelo. Para muitos historiadores, era a borda de uma plataforma presa ao continente, hoje chamada Fimbul."
+    },
+    {
+     "antes": ">latitude aproximada da primeira vista do gelo continental<",
+     "depois": ">latitude aproximada do gelo visto em janeiro de 1820<"
+    },
+    {
+     "antes": "A data de 28 de janeiro de 1820 é uma das mais discutidas da história polar, porque três expedições viram terras antárticas em poucos meses.</p>",
+     "depois": "O fim de janeiro de 1820 é um dos momentos mais discutidos da história polar, porque três expedições viram terras antárticas em poucos meses. A WAS conta essa disputa em <a href='/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>O Tribunal da História</a>.</p>"
+    },
+    {
+     "antes": "Os diários de bordo registram que, em 28 de janeiro de 1820, os navios de Bellingshausen e Lazarev chegaram a uma barreira de gelo contínua, perto de 69 graus sul.",
+     "depois": "Os relatos da expedição contam que, no fim de janeiro de 1820, os navios de Bellingshausen e Lazarev encontraram muito gelo perto de 69 graus sul. Os diários de bordo não chegaram até nós."
+    },
+    {
+     "antes": "conta como “ver o continente”. Dois dias depois, em 30 de janeiro, o britânico",
+     "depois": "conta como “ver o continente”. Rip Bulkeley concluiu em 2019 que os russos só viram a costa de gelo em fevereiro. Em 30 de janeiro, três dias depois da data mais usada para os russos, o britânico"
+    },
+    {
+     "antes": ">Avista a borda do continente antártico em 28 de janeiro.<",
+     "depois": ">Avista a borda do continente antártico em 27 de janeiro, segundo muitos historiadores (a Rússia comemora no dia 28).<"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee824308ef738e3e937c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mikhail-lazarev",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "0e6a53fb1161aa73402908b956fe1f8bd02cf42bcd5f2ba9deafc740512f1392"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Russian expedition that, on 28 January 1820, first saw the edge of the Antarctic continent.",
+     "depois": "Russian expedition that many historians regard as the first to see the edge of the Antarctic continent, on 27 January 1820 (the 28th, the date marked in Russia)."
+    },
+    {
+     "antes": "On 28 January 1820, at about 69 degrees south, the two ships saw an immense wall of ice: the edge of a shelf attached to the continent, now called the Fimbul Ice Shelf.",
+     "depois": "On 27 January 1820 (the 28th, the date marked in Russia), at about 69 degrees south, the two ships met a great deal of ice. For many historians, it was the edge of a shelf attached to the continent, now called the Fimbul Ice Shelf."
+    },
+    {
+     "antes": ">approximate latitude of the first sighting of continental ice<",
+     "depois": ">approximate latitude of the ice seen in January 1820<"
+    },
+    {
+     "antes": "The date of 28 January 1820 is one of the most argued-over in polar history, because three expeditions saw Antarctic land within a few months.</p>",
+     "depois": "The end of January 1820 is one of the most argued-over moments in polar history, because three expeditions saw Antarctic land within a few months. The WAS tells the story of this dispute in <a href='/en/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>The Court of History</a>.</p>"
+    },
+    {
+     "antes": "The logs record that on 28 January 1820 the ships of Bellingshausen and Lazarev reached a continuous ice barrier near 69 degrees south.",
+     "depois": "The accounts of the expedition say that at the end of January 1820 the ships of Bellingshausen and Lazarev met a great deal of ice near 69 degrees south. The logbooks have not come down to us."
+    },
+    {
+     "antes": "counts as “seeing the continent”. Two days later, on 30 January, the Briton",
+     "depois": "counts as “seeing the continent”. Rip Bulkeley concluded in 2019 that the Russians saw the coast of ice only in February. On 30 January, three days after the date most often given for the Russians, the Briton"
+    },
+    {
+     "antes": ">Sights the edge of the Antarctic continent on 28 January.<",
+     "depois": ">Sights the edge of the Antarctic continent on 27 January, according to many historians (Russia marks the 28th).<"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee824308ef738e3e937c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mikhail-lazarev",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "f0d01db1ddab2385a35c050298c4b99759fe84e4efb6dbdaa944f147d5e1a832"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "expedición rusa que, el 28 de enero de 1820, vio por primera vez el borde del continente antártico.",
+     "depois": "expedición rusa que muchos historiadores señalan como la primera en ver el borde del continente antártico, el 27 de enero de 1820 (el 28, en la fecha que celebra Rusia)."
+    },
+    {
+     "antes": "El 28 de enero de 1820, hacia los 69 grados sur, los dos barcos vieron una inmensa pared de hielo: el borde de una plataforma unida al continente, hoy llamada Fimbul.",
+     "depois": "El 27 de enero de 1820 (el 28, en la fecha que celebra Rusia), hacia los 69 grados sur, los dos barcos encontraron mucho hielo. Para muchos historiadores, era el borde de una plataforma unida al continente, hoy llamada Fimbul."
+    },
+    {
+     "antes": ">latitud aproximada del primer avistamiento del hielo continental<",
+     "depois": ">latitud aproximada del hielo visto en enero de 1820<"
+    },
+    {
+     "antes": "La fecha del 28 de enero de 1820 es una de las más discutidas de la historia polar, porque tres expediciones vieron tierras antárticas en pocos meses.</p>",
+     "depois": "El final de enero de 1820 es uno de los momentos más discutidos de la historia polar, porque tres expediciones vieron tierras antárticas en pocos meses. La WAS cuenta esta disputa en <a href='/es/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>El Tribunal de la Historia</a>.</p>"
+    },
+    {
+     "antes": "Los diarios de a bordo registran que, el 28 de enero de 1820, los barcos de Bellingshausen y Lázarev llegaron a una barrera de hielo continua, cerca de los 69 grados sur.",
+     "depois": "Los relatos de la expedición cuentan que, a finales de enero de 1820, los barcos de Bellingshausen y Lázarev encontraron mucho hielo cerca de los 69 grados sur. Los diarios de a bordo no han llegado hasta nosotros."
+    },
+    {
+     "antes": "cuenta como “ver el continente”. Dos días después, el 30 de enero, el británico",
+     "depois": "cuenta como “ver el continente”. Rip Bulkeley concluyó en 2019 que los rusos no vieron la costa de hielo hasta febrero. El 30 de enero, tres días después de la fecha más usada para los rusos, el británico"
+    },
+    {
+     "antes": ">Avista el borde del continente antártico el 28 de enero.<",
+     "depois": ">Avista el borde del continente antártico el 27 de enero, según muchos historiadores (Rusia celebra el día 28).<"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee824308ef738e3e937c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mikhail-lazarev",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7368eccf8426bbaf93b5acdb73429d00b32d03b1c85382e47df49f79272fc5d6"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "l’expédition russe qui, le 28 janvier 1820, vit pour la première fois le bord du continent antarctique.",
+     "depois": "l’expédition russe que beaucoup d’historiens considèrent comme la première à avoir vu le bord du continent antarctique, le 27 janvier 1820 (le 28, à la date que retient la Russie)."
+    },
+    {
+     "antes": "Le 28 janvier 1820, vers 69 degrés sud, les deux navires virent un immense mur de glace : le bord d’une plate-forme attachée au continent, aujourd’hui appelée Fimbul.",
+     "depois": "Le 27 janvier 1820 (le 28, à la date que retient la Russie), vers 69 degrés sud, les deux navires rencontrèrent beaucoup de glace. Pour beaucoup d’historiens, c’était le bord d’une plate-forme attachée au continent, aujourd’hui appelée Fimbul."
+    },
+    {
+     "antes": ">latitude approximative de la première vue de la glace continentale<",
+     "depois": ">latitude approximative de la glace vue en janvier 1820<"
+    },
+    {
+     "antes": "La date du 28 janvier 1820 est l’une des plus discutées de l’histoire polaire, car trois expéditions virent des terres antarctiques en quelques mois.</p>",
+     "depois": "La fin de janvier 1820 est l’un des moments les plus discutés de l’histoire polaire, car trois expéditions virent des terres antarctiques en quelques mois. La WAS raconte ce débat dans <a href='/fr/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>Le Tribunal de l’Histoire</a>.</p>"
+    },
+    {
+     "antes": "Les journaux de bord indiquent que, le 28 janvier 1820, les navires de Bellingshausen et de Lazarev atteignirent une barrière de glace continue, près de 69 degrés sud.",
+     "depois": "Les récits de l’expédition racontent qu’à la fin de janvier 1820, les navires de Bellingshausen et de Lazarev rencontrèrent beaucoup de glace près de 69 degrés sud. Les journaux de bord ne nous sont pas parvenus."
+    },
+    {
+     "antes": "revient à « voir le continent ». Deux jours plus tard, le 30 janvier, le Britannique",
+     "depois": "revient à « voir le continent ». Rip Bulkeley conclut en 2019 que les Russes ne virent la côte de glace qu’en février. Le 30 janvier, trois jours après la date la plus souvent retenue pour les Russes, le Britannique"
+    },
+    {
+     "antes": ">Aperçoit le bord du continent antarctique le 28 janvier.<",
+     "depois": ">Aperçoit le bord du continent antarctique le 27 janvier, selon beaucoup d’historiens (la Russie retient le 28).<"
+    }
+   ]
+  }
+ ]
+}
