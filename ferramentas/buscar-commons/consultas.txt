@@ -1,35 +1,18 @@
-intitle:"FRANZ JOSEF LAND- NEAR CAPE FLORA (19001494964)"
-intitle:"Walruses on ice floes"
-intitle:"Polar Bear (19423201978)"
-intitle:"Franz Josef Land, Aug 2011"
-intitle:"Плато Маньпупунёр"
-intitle:"Снежный Великан"
-intitle:"Плато Маньпупунер"
-intitle:"Entrance to hiking trail in Pechora-Ilych B.R"
-intitle:"Lena River Delta IMG 20140908 201936"
-intitle:"Lena River Delta - Landsat 2000"
-intitle:"Lena River Delta ESA19448987"
-intitle:"USS Jeannette;h52199"
-intitle:"Остров Столб"
-intitle:"Могила Делонга"
-intitle:"Полет над Ленской Дельтой"
-intitle:"Бухта Сокол"
 intitle:"Gateway to Hell- Batagaika Crater ESA22289466"
-intitle:"Verkhoyansk Range, Republic of Sakha (Yakutia), Russia - 2-2019"
-intitle:"Verkhoyansk Range, Republic of Sakha (Yakutia), Russia - 2019"
-intitle:"1,150 kilometers wide stretch in the Sakha Republic with countless wildfires, lots of them within the Arctic Circle, Russia - August 6th, 2020 (50194726558)"
-intitle:"20190228 Oymyakon Russia"
-intitle:"Oymyakon - 190228 DSC 5855"
-intitle:"Me in Oymyakon (9726746348)"
-intitle:"Laika ac Kolyma Highway (6479494337)"
-Batagaika crater
-Batagay megaslump
-incategory:"Batagaika crater"
-incategory:"Franz Josef Land"
-incategory:"Champ Island"
-incategory:"Manpupuner rock formations"
-incategory:"Yamal Peninsula"
-Nenets reindeer Yamal
-incategory:"Lena Delta"
-Yakutian horse winter Oymyakon
-incategory:"Oymyakon"
+intitle:"Oxbow lake,Yamal Peninsula,Russia"
+Батагайка
+Батагайская котловина
+Batagaika Landsat
+Verkhoyansk Yana river
+Ненцы Ямал олени
+Ненцы чум тундра
+Nenets herders reindeer sledge
+Yamal crater permafrost
+Yamal tundra lakes
+Полярный Урал Ямал тундра
+intitle:"Oymyakon - 190228 DSC 5733"
+Kolyma Highway winter
+Kolyma highway Oymyakon
+intitle:"USS Jeannette"
+Ust-Lensky Nature Reserve
+Tiksi
