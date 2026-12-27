@@ -1,4 +1,4 @@
-# Um veio pelo mar, o outro por terra. Faltaram 48 dias
+# Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias
 Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 - **Quem:** George Vancouver, pelo mar, e Alexander Mackenzie, por terra; Os Nuxalk e os Haíɫzaqv (Heiltsuk), donos da casa
@@ -8,15 +8,15 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 ---
 
-## [pt] Um veio pelo mar, o outro por terra. Faltaram 48 dias
+## [pt] Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias
 
 **Cartão:** Vancouver e Mackenzie passaram pelo mesmo braço de mar no mesmo verão, sem se ver. Quem viu os dois foi quem morava ali.
 
 **Título de busca:** Mackenzie e Vancouver: o quase encontro de 1793 | WAS
 
-**Descrição:** Em 1793, Vancouver e Mackenzie passaram pelo canal Dean com 48 dias de diferença. Os Nuxalk e os Heiltsuk receberam os dois. O que cada lado contou.
+**Descrição:** Em 1793, Vancouver e Mackenzie passaram pelo canal Dean com 48 dias de diferença. Os Nuxalk e os Heiltsuk viram os dois. O que cada lado contou.
 
-Três canoas cruzaram com a de Alexander Mackenzie. Eram quinze homens. Um deles, irritado, contou por gestos que uma canoa grande tinha estado ali havia pouco, com gente parecida com ele. E repetia um nome: Macubah.
+Três canoas cruzaram com a de Alexander Mackenzie. Eram quinze homens. Um deles, que Mackenzie achou insolente, contou por gestos que uma canoa grande tinha estado ali havia pouco, com gente parecida com ele. E dizia um nome: Macubah.
 
 ### O homem que repetia um nome
 
@@ -32,9 +32,9 @@ Mackenzie era escocês e comerciante de peles. Saíra do rio Peace em 9 de maio,
 
 Do outro lado das montanhas estavam os Nuxalk. Deram a eles casa, salmão assado e frutas. Levaram o grupo de canoa pelo rio Bella Coola. Um chefe contou que, uns dez invernos antes, tinha visto dois navios com gente como aquela. Mackenzie achou que eram os de [James Cook](/explorers/james-cook).
 
-Os Nuxalk também contam essa visita. Uma página sobre o território deles diz que ofereceram a Mackenzie gordura de peixe com frutas. Ele não gostou. “Então nossos antepassados deram só as frutas.” A boa acolhida ainda é motivo de orgulho.
+Os Nuxalk também contam essa visita. Uma página sobre o território deles diz que ofereceram a Mackenzie gordura de peixe com frutas. Ele não gostou, “então nossos antepassados lhe deram só frutas”. A boa acolhida ainda é motivo de orgulho.
 
-Um jovem chefe nuxalk foi com ele até o mar. Não era a sua gente que vivia mais adiante, e ele teve medo. No dia 23, já na volta para o rio, dois homens correram para Mackenzie com punhais, perto de uma aldeia. O homem irritado estava lá, repetindo os dois nomes. Mackenzie ergueu a arma. Seus companheiros chegaram, e os outros entraram nas casas. O diário não fala em mortos.
+Um jovem chefe nuxalk foi com ele até o mar. Não era a sua gente que vivia mais adiante, e ele teve medo. No dia 23, já na volta para o rio, dois homens correram para Mackenzie com punhais, perto de uma aldeia. O homem da canoa estava lá, repetindo os dois nomes. Mackenzie ergueu a arma. Seus companheiros chegaram, e os outros entraram nas casas. O diário não fala em mortos.
 
 ### Quem veio pelo mar
 
@@ -52,7 +52,7 @@ Em 1862, a varíola chegou à costa. Os Haíɫzaqv passaram de mais de 20 mil pe
 
 Os dois povos continuam lá. A Nação Nuxalk afirma que nunca assinou tratado com o [Canadá](/paises/canada).
 
-> **O que ainda se discute.** Macubah era Vancouver? É o que os historiadores costumam aceitar, e Bensins seria Archibald Menzies, o naturalista do navio. Mas ninguém confirmou os tiros. Um estudioso acha que o homem inventou a história depois de um susto. Só temos a palavra dele, por gestos, anotada por quem não gostou dele. De que povo ele era? Mackenzie só diz que era outro. O parque da província fala em disputa entre Nuxalk e Heiltsuk. Não achamos um relato heiltsuk sobre Mackenzie. A página nuxalk diz ainda que decidiram não matá-lo, como tinham feito com métis antes dele. Não achamos outra fonte para isso.
+> **O que ainda se discute.** Macubah era Vancouver? É o que os historiadores costumam aceitar, e Bensins seria Archibald Menzies, o naturalista do navio. Mas ninguém confirmou os tiros. Um estudioso acha que o homem fugiu de Vancouver em 2 de junho e imaginou os tiros depois do susto. Só temos a palavra dele, por gestos, anotada por quem não gostou dele. De que povo ele era? Mackenzie só diz que falava a língua do jovem chefe com outro sotaque. A *Canadian Encyclopedia* fala em heiltsuk desconfiados. O parque da província fala em disputa entre Nuxalk e Heiltsuk. Não achamos um relato heiltsuk sobre Mackenzie. A página nuxalk diz ainda que decidiram não matá-lo, e que antes dele tinham matado métis. Não achamos outra fonte para isso.
 
 ---
 
@@ -64,7 +64,7 @@ Os dois povos continuam lá. A Nação Nuxalk afirma que nunca assinou tratado c
 
 **Descrição:** In 1793 Vancouver and Mackenzie reached Dean Channel 48 days apart. The Nuxalk and the Heiltsuk met them both. What each side said about it.
 
-Three canoes met Alexander Mackenzie’s canoe. There were fifteen men in them. One, who was angry, explained by signs that a large canoe had been there not long before, with people like him on board. And he kept saying a name: Macubah.
+Three canoes met Alexander Mackenzie’s canoe. There were fifteen men in them. One of them, whom Mackenzie found insolent, explained by signs that a large canoe had been there not long before, with people like him on board. And he gave a name: Macubah.
 
 ### The man who kept saying a name
 
@@ -82,7 +82,7 @@ Beyond the mountains were the Nuxalk. They gave the party shelter, roast salmon 
 
 The Nuxalk tell of this visit too. A page about their territory says Mackenzie was offered fish grease with berries. He didn’t like it, “so our Ancestors just gave him berries”. The welcome they gave is still a source of pride.
 
-A young Nuxalk chief went with him to the sea. The people further on were not his own, and he was afraid. On the 23rd, on the way back to the river, two men ran at Mackenzie with daggers near a village. The angry man was there, repeating the two names. Mackenzie raised his gun. His companions came up, and the others went into the houses. The journal mentions no deaths.
+A young Nuxalk chief went with him to the sea. The people further on were not his own, and he was afraid. On the 23rd, on the way back to the river, two men ran at Mackenzie with daggers near a village. The man from the canoe was there, repeating the two names. Mackenzie raised his gun. His companions came up, and the others went into the houses. The journal mentions no deaths.
 
 ### The one who came by sea
 
@@ -100,11 +100,11 @@ In 1862 smallpox reached the coast. The Haíɫzaqv went from more than 20,000 pe
 
 Both peoples are still there. The Nuxalk Nation says it has never signed a treaty with [Canada](/paises/canada).
 
-> **What is still debated.** Was Macubah Vancouver? Historians usually accept that he was, and that Bensins was Archibald Menzies, the ship’s naturalist. But nobody has confirmed the shots. One scholar thinks the man made the story up after a fright. All we have is his word, given in signs and written down by someone who disliked him. Which people was he from? Mackenzie says only that it was a different one. The provincial park speaks of a dispute between the Nuxalk and the Heiltsuk. We found no Heiltsuk account of Mackenzie. The Nuxalk page also says they decided not to kill him, as they had killed Métis people before him. We found no other source for that.
+> **What is still debated.** Was Macubah Vancouver? Historians usually accept that he was, and that Bensins was Archibald Menzies, the ship’s naturalist. But nobody has confirmed the shots. One scholar thinks the man had fled from Vancouver on 2 June and imagined the shots after his fright. All we have is his word, given in signs and written down by someone who disliked him. Which people was he from? Mackenzie says only that he spoke the young chief’s language with a different accent. *The Canadian Encyclopedia* writes of suspicious Heiltsuk. The provincial park speaks of a dispute between the Nuxalk and the Heiltsuk. We found no Heiltsuk account of Mackenzie. The Nuxalk page also says they decided not to kill him, though they had killed Métis people before him. We found no other source for that.
 
 ---
 
-## [es] Uno llegó por mar, el otro por tierra. Faltaron 48 días
+## [es] Uno llegó por mar, el otro por tierra. Pasaron con 48 días de diferencia
 
 **Cartão:** Vancouver y Mackenzie pasaron por el mismo brazo de mar el mismo verano, sin verse. Quienes vivían allí vieron a los dos.
 
@@ -112,7 +112,7 @@ Both peoples are still there. The Nuxalk Nation says it has never signed a treat
 
 **Descrição:** En 1793, Vancouver y Mackenzie pasaron por el canal Dean con 48 días de diferencia. Los nuxalk y los heiltsuk vieron a ambos. Qué contó cada parte.
 
-Tres canoas salieron al paso de la de Alexander Mackenzie. Llevaban quince hombres. Uno de ellos, enfadado, contó por señas que hacía poco había estado allí una canoa grande, con gente parecida a él. Y repetía un nombre: Macubah.
+Tres canoas salieron al paso de la de Alexander Mackenzie. Llevaban quince hombres. Uno de ellos, que a Mackenzie le pareció insolente, contó por señas que hacía poco había estado allí una canoa grande, con gente parecida a él. Y decía un nombre: Macubah.
 
 ### El hombre que repetía un nombre
 
@@ -128,9 +128,9 @@ Mackenzie era escocés y comerciante de pieles. Había salido del río Peace el 
 
 Al otro lado de las montañas estaban los nuxalk. Les dieron casa, salmón asado y bayas, y los llevaron en canoa por el río Bella Coola. Un jefe contó que unos diez inviernos antes había visto dos barcos llenos de gente como aquella. Mackenzie pensó que eran los de [James Cook](/explorers/james-cook).
 
-Los nuxalk también cuentan esta visita. Una página sobre su territorio dice que le ofrecieron a Mackenzie grasa de pescado con bayas. No le gustó. “Así que nuestros antepasados le dieron solo las bayas.” Aquella acogida sigue siendo motivo de orgullo.
+Los nuxalk también cuentan esta visita. Una página sobre su territorio dice que le ofrecieron a Mackenzie grasa de pescado con bayas. No le gustó, “así que nuestros antepasados le dieron solo bayas”. Aquella acogida sigue siendo motivo de orgullo.
 
-Un joven jefe nuxalk fue con él hasta el mar. Los que vivían más allá no eran los suyos, y tuvo miedo. El día 23, ya de vuelta hacia el río, dos hombres corrieron hacia Mackenzie con puñales, cerca de una aldea. El hombre enfadado estaba allí, repitiendo los dos nombres. Mackenzie levantó el arma. Llegaron sus compañeros, y los otros se metieron en las casas. El diario no habla de muertos.
+Un joven jefe nuxalk fue con él hasta el mar. Los que vivían más allá no eran los suyos, y tuvo miedo. El día 23, ya de vuelta hacia el río, dos hombres corrieron hacia Mackenzie con puñales, cerca de una aldea. El hombre de la canoa estaba allí, repitiendo los dos nombres. Mackenzie levantó el arma. Llegaron sus compañeros, y los otros se metieron en las casas. El diario no habla de muertos.
 
 ### El que llegó por mar
 
@@ -148,11 +148,11 @@ En 1862 llegó la viruela a la costa. Los haíɫzaqv pasaron de más de 20.000 p
 
 Los dos pueblos siguen allí. La Nación Nuxalk afirma que nunca firmó un tratado con [Canadá](/paises/canada).
 
-> **Lo que aún se discute.** ¿Macubah era Vancouver? Es lo que suelen aceptar los historiadores, y Bensins sería Archibald Menzies, el naturalista del barco. Pero nadie ha confirmado los disparos. Un estudioso cree que el hombre inventó la historia después de un susto. Solo tenemos su palabra, dicha por señas y anotada por alguien a quien no le cayó bien. ¿De qué pueblo era? Mackenzie solo dice que era otro. El parque provincial habla de una disputa entre nuxalk y heiltsuk. No encontramos ningún relato heiltsuk sobre Mackenzie. La página nuxalk dice además que decidieron no matarlo, como sí habían hecho antes con unos métis. No encontramos otra fuente para eso.
+> **Lo que aún se discute.** ¿Macubah era Vancouver? Es lo que suelen aceptar los historiadores, y Bensins sería Archibald Menzies, el naturalista del barco. Pero nadie ha confirmado los disparos. Un estudioso cree que el hombre había huido de Vancouver el 2 de junio e imaginó los disparos después del susto. Solo tenemos su palabra, dicha por señas y anotada por alguien a quien no le cayó bien. ¿De qué pueblo era? Mackenzie solo dice que hablaba la lengua del joven jefe con otro acento. *The Canadian Encyclopedia* habla de heiltsuk desconfiados. El parque provincial habla de una disputa entre nuxalk y heiltsuk. No encontramos ningún relato heiltsuk sobre Mackenzie. La página nuxalk dice además que decidieron no matarlo, aunque antes de él habían matado a unos métis. No encontramos otra fuente para eso.
 
 ---
 
-## [fr] L’un vint par la mer, l’autre par la terre. À 48 jours près
+## [fr] L’un vint par la mer, l’autre par la terre. Ils se manquèrent de 48 jours
 
 **Cartão:** Vancouver et Mackenzie passèrent par le même bras de mer, le même été, sans se voir. Les gens du lieu, eux, virent les deux.
 
@@ -160,7 +160,7 @@ Los dos pueblos siguen allí. La Nación Nuxalk afirma que nunca firmó un trata
 
 **Descrição:** En 1793, Vancouver et Mackenzie passèrent par le chenal Dean à 48 jours d’écart. Nuxalk et Heiltsuk virent les deux. Ce que chacun en a dit.
 
-Trois canoës croisèrent celui d’Alexander Mackenzie. Ils portaient quinze hommes. L’un d’eux, en colère, expliqua par gestes qu’un grand canoë était venu là peu avant, avec des gens semblables à lui. Et il répétait un nom : Macubah.
+Trois canoës croisèrent celui d’Alexander Mackenzie. Ils portaient quinze hommes. L’un d’eux, que Mackenzie jugea insolent, expliqua par gestes qu’un grand canoë était venu là peu avant, avec des gens semblables à lui. Et il disait un nom : Macubah.
 
 ### L’homme qui répétait un nom
 
@@ -168,7 +168,7 @@ C’était le 21 juillet 1793, dans le chenal Dean, un bras de mer sur la côte 
 
 Plus tard, sept hommes arrivèrent dans un autre canoë. Eux aussi parlèrent de Macubah. Il avait laissé son navire derrière une pointe de terre, dirent-ils, et était venu en chaloupe jusqu’à leur village.
 
-Le 22, Mackenzie mêla du vermillon à de la graisse fondue et peignit sur un rocher : « Alexander Mackenzie, du Canada, par terre ». Dessous, la date.
+Le 22, Mackenzie mêla du vermillon à de la graisse fondue et peignit sur un rocher : « Alexander Mackenzie, du Canada, par voie de terre ». Dessous, la date.
 
 ### Celui qui vint par la terre
 
@@ -176,9 +176,9 @@ Mackenzie était écossais et marchand de fourrures. Il avait quitté la rivièr
 
 De l’autre côté des montagnes vivaient les Nuxalk. Ils leur donnèrent un toit, du saumon grillé et des baies, puis leur firent descendre la rivière Bella Coola en canoë. Un chef raconta qu’une dizaine d’hivers plus tôt, il avait vu deux navires pleins de gens comme eux. Mackenzie pensa que c’étaient ceux de [James Cook](/explorers/james-cook).
 
-Les Nuxalk racontent eux aussi cette visite. Une page sur leur territoire dit qu’on offrit à Mackenzie de la graisse de poisson avec des baies. Il n’aima pas cela. « Alors nos ancêtres lui donnèrent seulement les baies. » Cet accueil reste un sujet de fierté.
+Les Nuxalk racontent eux aussi cette visite. Une page sur leur territoire dit qu’on offrit à Mackenzie de la graisse de poisson avec des baies. Il n’aima pas cela, « alors nos ancêtres lui donnèrent seulement des baies ». Cet accueil reste un sujet de fierté.
 
-Un jeune chef nuxalk l’accompagna jusqu’à la mer. Plus loin, ce n’étaient plus les siens, et il eut peur. Le 23, sur le chemin du retour vers la rivière, deux hommes coururent vers Mackenzie avec des poignards, près d’un village. L’homme en colère était là et répétait les deux noms. Mackenzie leva son fusil. Ses compagnons arrivèrent, et les autres rentrèrent dans les maisons. Le journal ne parle d’aucun mort.
+Un jeune chef nuxalk l’accompagna jusqu’à la mer. Plus loin, ce n’étaient plus les siens, et il eut peur. Le 23, sur le chemin du retour vers la rivière, deux hommes coururent vers Mackenzie avec des poignards, près d’un village. L’homme du canoë était là et répétait les deux noms. Mackenzie leva son fusil. Ses compagnons arrivèrent, et les autres rentrèrent dans les maisons. Le journal ne parle d’aucun mort.
 
 ### Celui qui vint par la mer
 
@@ -196,7 +196,7 @@ En 1862, la variole atteignit la côte. Les Haíɫzaqv passèrent de plus de 20 
 
 Les deux peuples sont toujours là. La Nation nuxalk affirme n’avoir jamais signé de traité avec le [Canada](/paises/canada).
 
-> **Ce qui fait encore débat.** Macubah était-il Vancouver ? C’est ce qu’admettent d’ordinaire les historiens, et Bensins serait Archibald Menzies, le naturaliste du navire. Mais personne n’a confirmé les coups de feu. Un chercheur pense que l’homme inventa l’histoire après une frayeur. Nous n’avons que sa parole, donnée par gestes et notée par quelqu’un à qui il déplaisait. De quel peuple était-il ? Mackenzie dit seulement que c’en était un autre. Le parc provincial parle d’un différend entre Nuxalk et Heiltsuk. Nous n’avons trouvé aucun récit heiltsuk sur Mackenzie. La page nuxalk dit aussi qu’ils décidèrent de ne pas le tuer, comme ils l’avaient fait avec des Métis avant lui. Nous n’avons pas trouvé d’autre source à ce sujet.
+> **Ce qui fait encore débat.** Macubah était-il Vancouver ? C’est ce qu’admettent d’ordinaire les historiens, et Bensins serait Archibald Menzies, le naturaliste du navire. Mais personne n’a confirmé les coups de feu. Un chercheur pense que l’homme avait fui devant Vancouver le 2 juin et qu’il imagina les coups de feu après sa frayeur. Nous n’avons que sa parole, donnée par gestes et notée par quelqu’un à qui il déplaisait. De quel peuple était-il ? Mackenzie dit seulement qu’il parlait la langue du jeune chef avec un autre accent. *L’Encyclopédie canadienne* parle de Heiltsuk méfiants. Le parc provincial parle d’un différend entre Nuxalk et Heiltsuk. Nous n’avons trouvé aucun récit heiltsuk sur Mackenzie. La page nuxalk dit aussi qu’ils décidèrent de ne pas le tuer, alors qu’ils avaient tué des Métis avant lui. Nous n’avons pas trouvé d’autre source à ce sujet.
 
 ---
 
@@ -211,10 +211,10 @@ Les deux peuples sont toujours là. La Nation nuxalk affirme n’avoir jamais si
 | [Ocean School, cronologia feita com colaboradores da Nação Haíɫzaqv](https://oceanschool.nfb.ca/timeline) | chefes Haíɫzaqv no navio de Vancouver, primeiro contato registrado; varíola, de mais de 20 mil a 128 |
 | [Caitlin Thompson, Ground truthing, mestrado, Universidade de Victoria (2024)](https://dspace.library.uvic.ca/bitstreams/8cf986bf-6e67-4ca7-99da-77b12174c628/download) | varíola entre os Nuxalk, de pelo menos 30 mil a cerca de 300; feito com seis cidadãos nuxalk |
 | [The Canadian Encyclopedia, Nuxalk](https://thecanadianencyclopedia.ca/en/article/nuxalk-bella-coola) | Vancouver e Mackenzie em 1793; a acolhida na tradição oral, motivo de orgulho |
-| [The Canadian Encyclopedia, Alexander Mackenzie](https://thecanadianencyclopedia.ca/en/article/sir-alexander-mackenzie-explorer) | biografia; seis semanas de diferença; canoas nuxalk |
+| [The Canadian Encyclopedia, Alexander Mackenzie](https://thecanadianencyclopedia.ca/en/article/sir-alexander-mackenzie-explorer) | biografia; seis semanas de diferença; canoas nuxalk; heiltsuk desconfiados, sem violência |
 | [BC Parks, Sir Alexander Mackenzie Park](https://bcparks.ca/sir-alexander-mackenzie-park/nature-culture) | guias nuxalk; disputa com os Heiltsuk; doze anos antes de Lewis e Clark |
 | [Parks Canada, First Crossing of North America](https://pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1549) | lugar da rocha e texto da inscrição |
-| [UNBC, arquivo digital, estudo sobre o lugar da rocha (página 18)](https://unbc.arcabc.ca/_flysystem/repo-service/2025-03/28914-Extracted%20Text.txt) | a hipótese de que o homem inventou os tiros |
+| [UNBC, arquivo digital, estudo sobre o lugar da rocha (página 18)](https://unbc.arcabc.ca/_flysystem/repo-service/2025-03/28914-Extracted%20Text.txt) | a hipótese de que o homem fugiu de Vancouver em 2/6 e imaginou os tiros |
 | [Encyclopedia of Raincoast Place Names, Bensins Island](https://knowbc.com/limited/Books/The-Encyclopedia-of-Raincoast-Place-Names/B/Bensins-Island) | Bensins como Archibald Menzies |
 | [Mighty Peace, blog de história regional (21/7/2020)](https://mighty-peace.blogspot.com/2020/07/july-21-1793-macubah-and-bensins.html) | os historiadores costumam aceitar Macubah como Vancouver |
 | [Encyclopedia of Raincoast Place Names, Restoration Bay](https://knowbc.com/limited/Books/The-Encyclopedia-of-Raincoast-Place-Names/R/Restoration-Bay) | coordenadas do ancoradouro; o ano de 1793 |
@@ -242,10 +242,11 @@ Les deux peuples sont toujours là. La Nation nuxalk affirme n’avoir jamais si
 - Só essa página conta a gordura com frutas nesses termos e a morte de métis antes de Mackenzie. O diário dele fala em frutas e em óleo oferecido, sem dizer que recusou por gosto.
 - Não achei relato heiltsuk sobre Mackenzie. O site oficial da Nação Heiltsuk, aberto hoje, não cita Mackenzie nem o encontro de 1793. A voz deles vem da cronologia da Ocean School, feita com colaboradores Haíɫzaqv. Vale perguntar a eles.
 - O diário de Vancouver, no trecho lido (27/5 a cerca de 12/6), não registra tiro nem golpe de espada contra ninguém. Isso não prova que não houve.
-- Caiu: chamar o homem irritado de heiltsuk. Mackenzie só diz que falava com outro sotaque e era de outro povo.
+- Caiu: chamar o homem da canoa de heiltsuk. Mackenzie só diz que o grupo falava a língua do jovem chefe com outro sotaque e não parecia ser gente que ele já tinha visto.
 - Caiu: que os sete homens da segunda canoa vinham da aldeia de sete casas. É provável, porque Vancouver foi de bote até lá, mas é dedução.
 - O estudo da UNBC é uma página solta, sem autor nem título visíveis.
 - Os números da varíola são altos e vêm de uma fonte cada. O texto diz de quem são.
 - As letras que se veem hoje na rocha foram gravadas depois; a tinta de Mackenzie sumiu. Não entrou no texto por espaço; pôr na legenda da foto.
 - Retrato de Vancouver: a identidade do retratado precisa ser conferida na ficha do museu.
 - Foram abertas mais de 18 páginas nesta história, porque várias só repetiam o diário ou não tratavam do assunto. Estas ficaram fora das fontes.
+- Segunda leitura: reabertos os dois diários e as páginas nuxalk, heiltsuk e de referência. Mudou: o homem não era “irritado”, o diário diz “with an air of insolence”; o estudo da UNBC diz “imaginou” os tiros, não “inventou” a história; o povo dele, agora com o que Mackenzie escreveu e o que a Canadian Encyclopedia diz; a frase sobre os métis, que dava para ler ao contrário; títulos e “par voie de terre” em francês. Conferidas palavra por palavra: “acted with the strictest honesty” (Vancouver, sobre a aldeia de sete casas, 4/6) e “so our Ancestors just gave him berries” (página nuxalk). 4/6 a 22/7 são 48 dias. Em dúvida: a página nuxalk não tem autor nem data; os números da varíola vêm de uma fonte cada, e o dos Nuxalk é comunicação pessoal de Snxakila citada na tese. Veredito: PODE, com o pedido de confirmar com a Nação Nuxalk a página dela.

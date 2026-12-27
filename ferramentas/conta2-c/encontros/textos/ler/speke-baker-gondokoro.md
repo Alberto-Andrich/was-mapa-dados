@@ -30,11 +30,11 @@ Os homens de Baker davam salvas com bala de verdade e mataram um dos burros dele
 
 Não chegaram sozinhos. Speke conta dezoito homens e quatro mulheres que ficaram até o fim. Um deles era [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay), guia e intérprete, do povo yao. Capturado menino, tinha sido vendido como escravo. Muitos dos contratados em Zanzibar também eram libertos. Vestiam trapos de casca de árvore e receberam ali alguns metros de algodão.
 
-A escolta era de homens do mercador Andrea Debono. Speke viu o chefe deles, Mahamed, voltar de um ataque com cinco moças escravizadas e trinta cabeças de gado. Dentro da caravana também havia gente tratada como propriedade. Grant conta que uma mulher, dada a Bombay pelo rei de Buganda, passou a outro homem, Frij, por doze dólares.
+A escolta era de homens do mercador Andrea Debono. Speke viu o chefe deles, Mahamed, voltar de um ataque com cinco moças escravizadas e trinta cabeças de gado. Dentro da caravana também havia gente tratada como propriedade. Grant conta que uma mulher, dada a Bombay pelo rei de Buganda, passou a outro homem, Frij, pela promessa de doze dólares.
 
 ### Quem vinha do norte
 
-Baker tinha deixado Cartum em dezembro de 1862, com 98 pessoas. Dizia estar à procura de Speke e Grant. Com ele viajava Florence, nascida na Transilvânia. Segundo os relatos sobre a vida dela, foi posta à venda num leilão de escravos em Vidin, hoje na Bulgária, e Baker a tirou de lá.
+Baker tinha deixado Cartum em dezembro de 1862, numa comitiva de 98 pessoas. Buscava as nascentes do Nilo e notícias de Speke e Grant. Com ele viajava Florence, nascida na Transilvânia. Segundo os relatos sobre a vida dela, foi posta à venda num leilão de escravos em Vidin, hoje na Bulgária, e Baker a tirou de lá.
 
 Para Baker, Gondokoro era um inferno. Havia ali uns seiscentos homens dos mercadores de marfim. Os acampamentos estavam cheios de gente escravizada, presa por argolas nos tornozelos. Quando ele se aproximava, os cativos eram escondidos. Ele escreveu que os mercadores saqueavam e matavam os bari, o povo do lugar, e que por isso os bari flechavam estranhos.
 
@@ -42,9 +42,9 @@ Para Baker, Gondokoro era um inferno. Havia ali uns seiscentos homens dos mercad
 
 Baker perguntou a Speke: “Não sobra para mim nem uma folha do louro?” Sobrava. Speke não tinha conseguido ver um lago, o Luta N’zige, por onde o Nilo passaria. Ele e Grant deram um mapa a Baker.
 
-No dia 20 chegou John Petherick, que tinha recebido dinheiro para socorrer Speke. Speke preferiu os barcos de Baker e desceu o rio no dia 26.
+No dia 20 chegou John Petherick, que tinha recebido dinheiro para socorrer Speke. O algodão dado aos homens da caravana tinha saído do depósito dele. Speke preferiu os barcos de Baker e desceu o rio no dia 26.
 
-Baker e Florence partiram um mês depois, após um motim, e se juntaram à caravana do mercador Ibrahim. Nela, conta Baker, cerca de sessenta mulheres escravizadas levavam carga, muitas com filhos nas costas. Em 14 de março de 1864, com o guia Rabonga, o casal chegou ao lago. Baker lhe deu o nome do príncipe Albert. Saat, o menino que viajava com eles, morreu de peste na volta. Tinha quase quinze anos.
+Baker e Florence partiram um mês depois, após um motim, e se juntaram a uma caravana do mercador Koorshid Aga, chefiada por Ibrahim. Nela, conta Baker, cerca de sessenta mulheres escravizadas levavam carga, muitas com filhos nas costas. Em 14 de março de 1864, com o guia Rabonga, o casal chegou ao lago. Baker lhe deu o nome do príncipe Albert. Saat, o menino que viajava com eles, morreu de peste na volta. Tinha quase quinze anos.
 
 Speke morreu em setembro de 1864, com um tiro da própria arma. Bombay voltou a Zanzibar. Em 1876, a Royal Geographical Society lhe deu uma medalha de prata, mas não o convidou para ir buscá-la.
 
@@ -60,7 +60,7 @@ Speke morreu em setembro de 1864, com um tiro da própria arma. Bombay voltou a 
 
 **Descrição:** On 15 February 1863 Speke, Grant and Bombay’s caravan met Samuel Baker at Gondokoro, a slave-trading port on the Nile. The scene, the map and the doubts.
 
-On 15 February 1863 Samuel Baker heard distant gunfire to the south of Gondokoro. His men told him that two white men were on their way in, and that they had come from the sea. Baker set off along the bank of the Nile. At about 90 metres he knew John Hanning Speke, pulled off his cap and ran.
+On 15 February 1863 Samuel Baker heard distant gunfire to the south of Gondokoro. His men told him that two white men were on their way in, and that they had come from the sea. Baker set off along the bank of the Nile. At about 90 metres he recognised John Hanning Speke, pulled off his cap and ran to him.
 
 ### A salute and a dead donkey
 
@@ -74,11 +74,11 @@ Baker’s men fired their salutes with live rounds and killed one of his donkeys
 
 They did not arrive alone. Speke counts eighteen men and four women who stayed to the end. One was [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay), guide and interpreter, a Yao. Captured as a boy, he had been sold as a slave. Many of the others hired in Zanzibar were freed slaves too. They were dressed in rags of bark cloth, and here they were given a few yards of cotton.
 
-Their escort belonged to the trader Andrea Debono. Speke had watched its leader, Mahamed, come back from a raid with five enslaved girls and thirty head of cattle. Inside the caravan, too, there were people treated as property. Grant says that a woman given to Bombay by the king of Buganda was passed on to another man, Frij, for twelve dollars.
+Their escort belonged to the trader Andrea Debono. Speke had watched its leader, Mahamed, come back from a raid with five enslaved girls and thirty head of cattle. Inside the caravan, too, there were people treated as property. Grant says that a woman given to Bombay by the king of Buganda was passed on to another man, Frij, for a promise of twelve dollars.
 
 ### The ones from the north
 
-Baker had left Khartoum in December 1862 with 98 people. He said he was looking for Speke and Grant. With him was Florence, born in Transylvania. Accounts of her life say she was put up for sale at a slave auction in Vidin, now in Bulgaria, and that Baker got her out.
+Baker had left Khartoum in December 1862 in a party of 98. He was after the sources of the Nile, and news of Speke and Grant. With him was Florence, born in Transylvania. Accounts of her life say she was put up for sale at a slave auction in Vidin, now in Bulgaria, and that Baker got her out.
 
 To Baker, Gondokoro was hell. Some six hundred of the ivory traders’ men were there. The camps were full of enslaved people chained by rings around their ankles. When he came near, the captives were hidden. He wrote that the traders robbed and murdered the Bari, whose home this was, and that this was why the Bari shot arrows at strangers.
 
@@ -86,11 +86,11 @@ To Baker, Gondokoro was hell. Some six hundred of the ivory traders’ men were 
 
 Baker asked Speke: “Does not one leaf of the laurel remain for me?” One did. There was a lake Speke had not managed to see, the Luta N’zige, and the Nile was said to run through it. He and Grant gave Baker a map.
 
-On the 20th John Petherick arrived. He had been given money to bring Speke relief. Speke chose Baker’s boats instead, and went down the river on the 26th.
+On the 20th John Petherick arrived. He had been given money to bring Speke relief. The cotton handed to the men of the caravan had come from his stores. Speke chose Baker’s boats instead, and went down the river on the 26th.
 
-Baker and Florence left a month later, after a mutiny, and joined the caravan of a trader named Ibrahim. In it, Baker says, about sixty enslaved women carried loads, many with children on their backs. On 14 March 1864, with Rabonga as their guide, the couple reached the lake. Baker named it after Prince Albert. Saat, the boy who travelled with them, died of plague on the way back. He was nearly fifteen.
+Baker and Florence left a month later, after a mutiny, and joined a caravan belonging to the trader Koorshid Aga and led by Ibrahim. In it, Baker says, about sixty enslaved women carried loads, many with children on their backs. On 14 March 1864, with Rabonga as their guide, the couple reached the lake. Baker named it after Prince Albert. Saat, the boy who travelled with them, died of plague on the way back. He was nearly fifteen.
 
-Speke died in September 1864, shot by his own gun. Bombay went home to Zanzibar. In 1876 the Royal Geographical Society gave him a silver medal, but did not invite him to come and collect it.
+Speke died in September 1864, shot by his own gun. Bombay went back to Zanzibar. In 1876 the Royal Geographical Society gave him a silver medal, but did not invite him to come and collect it.
 
 > **What is still debated.** Petherick answered in a book that the boats and stores were there, and that Speke turned them down as a “succour dodge”. Speke and Grant do not mention Florence in their pages on Gondokoro. Wikipedia says this was agreed with Baker; she and Baker married in London in 1865. As for Vidin, some say he bought her, others that he bribed the guards. The quarrel over the source is in our [Court of History](/court-of-history/who-found-the-source-of-the-nile). What Bombay, the porters and the Bari made of that day, we have not found written down.
 
@@ -118,21 +118,21 @@ Los hombres de Baker disparaban salvas con bala de verdad y mataron a uno de sus
 
 No llegaron solos. Speke cuenta dieciocho hombres y cuatro mujeres que siguieron hasta el final. Uno era [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay), guía e intérprete, del pueblo yao. Capturado de niño, lo habían vendido como esclavo. Muchos de los contratados en Zanzíbar también eran libertos. Vestían harapos de corteza de árbol y allí recibieron unos metros de algodón.
 
-La escolta era gente del mercader Andrea Debono. Speke había visto a su jefe, Mahamed, volver de un ataque con cinco muchachas esclavizadas y treinta cabezas de ganado. También dentro de la caravana había personas tratadas como propiedad. Grant cuenta que una mujer, regalada a Bombay por el rey de Buganda, pasó a otro hombre, Frij, por doce dólares.
+La escolta era gente del mercader Andrea Debono. Speke había visto a su jefe, Mahamed, volver de un ataque con cinco muchachas esclavizadas y treinta cabezas de ganado. También dentro de la caravana había personas tratadas como propiedad. Grant cuenta que una mujer, regalada a Bombay por el rey de Buganda, pasó a otro hombre, Frij, por la promesa de doce dólares.
 
 ### Los que venían del norte
 
-Baker había dejado Jartum en diciembre de 1862, con 98 personas. Decía que buscaba a Speke y a Grant. Con él viajaba Florence, nacida en Transilvania. Según los relatos de su vida, la pusieron en venta en una subasta de esclavos en Vidin, hoy en Bulgaria, y Baker la sacó de allí.
+Baker había salido de Jartum en diciembre de 1862, en una comitiva de 98 personas. Buscaba las fuentes del Nilo y noticias de Speke y Grant. Con él viajaba Florence, nacida en Transilvania. Según los relatos de su vida, la pusieron en venta en una subasta de esclavos en Vidin, hoy en Bulgaria, y Baker la sacó de allí.
 
-Para Baker, Gondokoro era un infierno. Había unos seiscientos hombres de los mercaderes de marfil. Los campamentos estaban llenos de personas esclavizadas, sujetas con argollas en los tobillos. Cuando él se acercaba, escondían a los cautivos. Escribió que los mercaderes saqueaban y mataban a los bari, el pueblo del lugar, y que por eso los bari lanzaban flechas a los extraños.
+Para Baker, Gondokoro era un infierno. Había unos seiscientos hombres de los mercaderes de marfil. Los campamentos estaban llenos de personas esclavizadas, sujetas con argollas en los tobillos. Cuando él se acercaba, escondían a los cautivos. Escribió que los mercaderes saqueaban y mataban a los bari, el pueblo del lugar, y que por eso los bari lanzaban flechas a los forasteros.
 
 ### El lago que faltaba
 
 Baker preguntó a Speke: “¿No queda para mí ni una hoja del laurel?” Quedaba. Speke no había logrado ver un lago, el Luta N’zige, por el que pasaría el Nilo. Él y Grant le dieron un mapa a Baker.
 
-El día 20 llegó John Petherick, que había recibido dinero para socorrer a Speke. Speke prefirió los barcos de Baker y bajó por el río el día 26.
+El día 20 llegó John Petherick, que había recibido dinero para socorrer a Speke. El algodón entregado a los hombres de la caravana había salido de su almacén. Speke prefirió los barcos de Baker y bajó por el río el día 26.
 
-Baker y Florence partieron un mes más tarde, después de un motín, y se unieron a la caravana del mercader Ibrahim. En ella, cuenta Baker, unas sesenta mujeres esclavizadas llevaban carga, muchas con sus hijos a la espalda. El 14 de marzo de 1864, con el guía Rabonga, la pareja llegó al lago. Baker le puso el nombre del príncipe Alberto. Saat, el niño que viajaba con ellos, murió de peste en el regreso. Tenía casi quince años.
+Baker y Florence partieron un mes más tarde, después de un motín, y se unieron a una caravana del mercader Koorshid Aga, al mando de Ibrahim. En ella, cuenta Baker, unas sesenta mujeres esclavizadas llevaban carga, muchas con sus hijos a la espalda. El 14 de marzo de 1864, con el guía Rabonga, la pareja llegó al lago. Baker le puso el nombre del príncipe Alberto. Saat, el niño que viajaba con ellos, murió de peste en el regreso. Tenía casi quince años.
 
 Speke murió en septiembre de 1864, de un tiro de su propia arma. Bombay volvió a Zanzíbar. En 1876, la Royal Geographical Society le dio una medalla de plata, pero no lo invitó a recogerla.
 
@@ -162,11 +162,11 @@ Les hommes de Baker tiraient leurs salves à balles réelles et tuèrent un de s
 
 Ils n’arrivèrent pas seuls. Speke compte dix-huit hommes et quatre femmes restés jusqu’au bout. L’un d’eux était [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay), guide et interprète, du peuple yao. Capturé enfant, il avait été vendu comme esclave. Beaucoup de ceux engagés à Zanzibar étaient eux aussi des affranchis. Ils portaient des haillons d’écorce battue et reçurent là quelques mètres de coton.
 
-L’escorte appartenait au marchand Andrea Debono. Speke avait vu son chef, Mahamed, revenir d’un raid avec cinq jeunes filles réduites en esclavage et trente têtes de bétail. Dans la caravane aussi, des personnes étaient traitées comme une propriété. Grant raconte qu’une femme, donnée à Bombay par le roi du Buganda, passa à un autre homme, Frij, pour douze dollars.
+L’escorte appartenait au marchand Andrea Debono. Speke avait vu son chef, Mahamed, revenir d’un raid avec cinq jeunes filles réduites en esclavage et trente têtes de bétail. Dans la caravane aussi, des personnes étaient traitées comme des biens. Grant raconte qu’une femme, donnée à Bombay par le roi du Buganda, passa à un autre homme, Frij, contre la promesse de douze dollars.
 
 ### Ceux qui venaient du nord
 
-Baker avait quitté Khartoum en décembre 1862 avec 98 personnes. Il disait chercher Speke et Grant. Florence, née en Transylvanie, voyageait avec lui. D’après les récits de sa vie, elle fut mise en vente dans un marché aux esclaves à Vidin, aujourd’hui en Bulgarie, et Baker l’en sortit.
+Baker avait quitté Khartoum en décembre 1862, dans un groupe de 98 personnes. Il cherchait les sources du Nil et des nouvelles de Speke et Grant. Florence, née en Transylvanie, voyageait avec lui. D’après les récits de sa vie, elle fut mise en vente lors d’une vente aux enchères d’esclaves à Vidin, aujourd’hui en Bulgarie, et Baker l’en sortit.
 
 Pour Baker, Gondokoro était un enfer. Quelque six cents hommes des marchands d’ivoire s’y trouvaient. Les camps étaient pleins de gens réduits en esclavage, enchaînés par des anneaux aux chevilles. Quand il approchait, on cachait les captifs. Il écrivit que les marchands pillaient et tuaient les Bari, le peuple du lieu, et que c’était pour cela que les Bari tiraient des flèches sur les étrangers.
 
@@ -174,11 +174,11 @@ Pour Baker, Gondokoro était un enfer. Quelque six cents hommes des marchands d�
 
 Baker demanda à Speke : « Ne reste-t-il pas pour moi une seule feuille du laurier ? » Il en restait une. Speke n’avait pas pu voir un lac, le Luta N’zige, que le Nil devait traverser. Grant et lui donnèrent une carte à Baker.
 
-Le 20 arriva John Petherick, qui avait reçu de l’argent pour secourir Speke. Speke préféra les bateaux de Baker et descendit le fleuve le 26.
+Le 20 arriva John Petherick, qui avait reçu de l’argent pour secourir Speke. Le coton remis aux hommes de la caravane venait de son dépôt. Speke préféra les bateaux de Baker et descendit le fleuve le 26.
 
-Baker et Florence partirent un mois plus tard, après une mutinerie, et se joignirent à la caravane du marchand Ibrahim. Baker y compte une soixantaine de femmes esclaves chargées de fardeaux, beaucoup avec leurs enfants sur le dos. Le 14 mars 1864, avec le guide Rabonga, le couple atteignit le lac. Baker lui donna le nom du prince Albert. Saat, le garçon qui voyageait avec eux, mourut de la peste au retour. Il avait presque quinze ans.
+Baker et Florence partirent un mois plus tard, après une mutinerie, et se joignirent à une caravane du marchand Koorshid Aga, menée par Ibrahim. Une soixantaine de femmes réduites en esclavage y portaient des charges, raconte Baker, beaucoup avec un enfant sur le dos. Le 14 mars 1864, avec le guide Rabonga, le couple atteignit le lac. Baker lui donna le nom du prince Albert. Saat, le garçon qui voyageait avec eux, mourut de la peste au retour. Il avait presque quinze ans.
 
-Speke mourut en septembre 1864, d’un coup de sa propre arme. Bombay rentra à Zanzibar. En 1876, la Royal Geographical Society lui décerna une médaille d’argent, mais ne l’invita pas à venir la chercher.
+Speke mourut en septembre 1864, d’un coup de feu de sa propre arme. Bombay rentra à Zanzibar. En 1876, la Royal Geographical Society lui décerna une médaille d’argent, mais ne l’invita pas à venir la chercher.
 
 > **Ce qui fait encore débat.** Petherick répondit dans un livre que les bateaux et les vivres étaient là, et que Speke les refusa comme une « comédie du secours ». Speke et Grant ne parlent pas de Florence dans leurs pages sur Gondokoro. Selon Wikipédia, c’était convenu avec Baker ; elle et lui se marièrent à Londres en 1865. Sur Vidin, les uns disent qu’il l’acheta, les autres qu’il soudoya les gardes. La querelle de la source est au [Tribunal de l’Histoire](/court-of-history/who-found-the-source-of-the-nile). Ce que Bombay, les porteurs et les Bari pensèrent de ce jour, nous ne l’avons trouvé écrit nulle part.
 
@@ -188,9 +188,9 @@ Speke mourut en septembre 1864, d’un coup de sa propre arme. Bombay rentra à 
 
 | Fonte | Sustenta |
 |---|---|
-| [Samuel Baker, The Albert N’yanza (1866), Projeto Gutenberg](https://www.gutenberg.org/cache/epub/3668/pg3668.html) | a cena; barba; burro; “leaf of the laurel”; mapa; os escravizados e os bari em Gondokoro; caravana de Ibrahim; Rabonga; morte de Saat |
+| [Samuel Baker, The Albert N’yanza (1866), Projeto Gutenberg](https://www.gutenberg.org/cache/epub/3668/pg3668.html) | a cena; barba; burro; “leaf of the laurel”; mapa; os escravizados e os bari em Gondokoro; caravana de Koorshid Aga, chefiada por Ibrahim; Rabonga; morte de Saat |
 | [John H. Speke, Journal of the Discovery of the Source of the Nile (1863), Projeto Gutenberg](https://gutenberg.org/files/3284/3284-h/3284-h.htm) | a alegria do encontro; dezoito homens e quatro mulheres; libertos na caravana; as cinco moças levadas por Mahamed; Bombay e a volta a Zanzibar |
-| [James A. Grant, A Walk Across Africa (1864), Internet Archive](https://archive.org/stream/awalkacrossafri00grangoog/awalkacrossafri00grangoog_djvu.txt) | 15 de fevereiro; chá, café, pão e vinho; trapos de casca de árvore; a mulher passada a Frij |
+| [James A. Grant, A Walk Across Africa (1864), Internet Archive](https://archive.org/stream/awalkacrossafri00grangoog/awalkacrossafri00grangoog_djvu.txt) | 15 de fevereiro; chá, café, pão e vinho; trapos de casca de árvore; o algodão do depósito de Petherick; a mulher passada a Frij |
 | [John e Katharine Petherick, Travels in Central Africa (1869), Internet Archive](https://archive.org/stream/travelsincentral21869peth/travelsincentral21869peth_djvu.txt) | chegada em 20 de fevereiro; barcos e mantimentos; “succour dodge” |
 | [The Spectator, resenha do livro de Petherick (12/2/1870)](https://archive.spectator.co.uk/article/12th-february-1870/20/mr-petherick-and-the-geographical-society-how-far-) | o dinheiro e o acordo para socorrer Speke; a crítica a Petherick |
 | [Princeton University Library: Sir Samuel White Baker](https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/baker/baker.html) | partida de Cartum com 98 pessoas; Vidin; lago em 14/3/1864 |
@@ -228,3 +228,4 @@ Speke mourut en septembre 1864, d’un coup de sa propre arme. Bombay rentra à 
 - O papel de Bombay naquele dia não está descrito em nenhuma página aberta. Só está a presença dele na caravana, antes e depois: o texto não inventa.
 - Morte de Speke: Princeton fala em acidente com arma e diz que alguns pensaram em suicídio. O texto diz só “com um tiro da própria arma”.
 - Tamanho do encontro: a escolta de Mahamed era de centenas de pessoas; não achei número seguro para o dia 15.
+- Segunda leitura: reabertas em 27/12/2026 todas as fontes, com os capítulos de Gondokoro em Baker, Speke, Grant e Petherick. Conferem data, falas, 100 jardas, 600 homens, argolas, cinco moças, sessenta mulheres, 20 e 26 de fevereiro, 14 de março e a idade de Saat. Mudou: Ibrahim era o chefe da caravana, e o mercador era Koorshid Aga; o algodão veio do depósito de Petherick (Grant e Speke), o que é justo dizer; Baker buscava as nascentes e também Speke; os doze dólares eram promessa, a pagar em Zanzibar. Ajustes de língua em inglês, espanhol e francês. Segue em dúvida: 98 pessoas é de Princeton, e Baker escreve 96, talvez sem contar o casal; Florence na chegada; a voz de Bombay e dos bari. Veredito: PODE.

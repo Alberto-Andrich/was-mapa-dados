@@ -24,11 +24,11 @@ A expedição tinha chegado ao rio dois dias antes. Comemorou com três tiros de
 
 Quando a flecha bateu, Rondon atirou várias vezes para o alto, para espantar quem estava na mata. O cachorro dele, Rio Negro, foi flechado e morreu. Naquela noite, Rondon escreveu no diário: “Longe estávamos de esperar essa traição que quase me trouxe a morte.”
 
-Na manhã seguinte, proibiu os homens de perseguir os atacantes. Disse que eles só respondiam aos ataques que sofriam dos seringueiros. Depois mandou voltar para Diamantino.
+Na manhã seguinte, segundo Granato, proibiu os homens de perseguir os atacantes. Disse que eles respondiam a ataques de seringueiros. O antropólogo Edwin Reesink escreve que Rondon teve de segurar os companheiros, que queriam vingança na hora. Com homens doentes de malária, o grupo voltou para Diamantino.
 
 ### Quem vinha com o telégrafo
 
-[Cândido Rondon](/explorers/candido-rondon) era militar. Procurava o caminho para uma linha de telégrafo entre Mato Grosso e o Amazonas. Com ele iam o tenente Lyra e o fotógrafo Leduc. Ele voltou em 1908 e foi atacado de novo. Dessa vez deixou machados e enfeites no lugar.
+[Cândido Rondon](/explorers/candido-rondon) era militar. Procurava o caminho para uma linha de telégrafo entre Mato Grosso e o Amazonas. Com ele iam o tenente Lyra e o fotógrafo Leduc. Ele voltou em 1908 e foi atacado de novo. Dessa vez deixou machados e enfeites no lugar. Um destacamento militar ficou no rio.
 
 O lema dele ficou famoso: “Morrer, se preciso for; matar, nunca.” Em 1914, quando passou pelo Juruena na [expedição com Theodore Roosevelt](/historic-expeditions/roosevelt-rondon-expedition), 25 Nambikwara os receberam com alegria, segundo o próprio Rondon.
 
@@ -36,23 +36,23 @@ O lema dele ficou famoso: “Morrer, se preciso for; matar, nunca.” Em 1914, q
 
 Os Nambikwara são vários povos, com línguas aparentadas. Já conheciam os seringueiros, que matavam os homens e levavam as mulheres.
 
-Os Sabanê, um desses povos, contam a chegada de Rondon do lado de dentro da mata. O antropólogo Edwin Reesink ouviu a história de Manezinho Sabanê. Duas aldeias se juntaram para saber quem era aquele homem. Três flecharam. As flechas não entraram, e eles acharam que ele se vestia de ferro. A aldeia, então, preferiu não matá-lo.
+Os Sabanê, um desses povos, contam a chegada de Rondon do lado de dentro da mata. Reesink ouviu a história de Manezinho Sabanê. Duas aldeias se juntaram para ver se era verdade que aquela gente tinha chegado. Três homens atiraram flechas. A que foi em Rondon não entrou, e eles acharam que ele se vestia de ferro. Na aldeia, a maioria preferiu não matá-lo.
 
 Ficaram com os machados e os facões. As roupas e os cobertores foram para a água, por causa do cheiro e do medo de doença.
 
-Daniel Wakalitesu contou em 2000 o que ouviu dos pais. Eles jogaram fora o açúcar e o sal de Rondon. A carne seca assustou: “Pensaram que era carne de gente.”
+Daniel Wakalitesu contou em 2000 o que a mãe lembrava. O açúcar e o sal deixados por Rondon foram jogados fora. A carne seca assustou: “Pensaram que era carne de gente.”
 
 ### O que a linha trouxe
 
-A linha foi inaugurada em 1915. Antes de 1924, seis trabalhadores do telégrafo foram mortos por indígenas. As doenças mataram muito mais gente.
+A linha foi inaugurada em 1915. Pouco antes de 1924, os Nambikwara mataram seis trabalhadores do telégrafo, talvez em vingança pela morte de um indígena. As doenças mataram muito mais gente.
 
-Depois de 1921, o sarampo atingiu os Mamaindê. Em novembro de 1929, a gripe chegou ao acampamento do Espirro. Claude Lévi-Strauss escreveu que 300 pessoas morreram em 48 horas. Em 1945, o sarampo entrou nas aldeias do cerrado. Uma mulher contou que, ali, só três pessoas sobreviveram. Dona Ivone, de família indígena da região, resumiu: “O sarampo atacou. Morreram tantos, sobraram poucos.”
+Depois de 1921, contam os Mamaindê, o sarampo pegou o grupo inteiro e matou muitos. Em novembro de 1929, a gripe chegou ao acampamento do Espirro. Claude Lévi-Strauss escreveu que 300 pessoas morreram em 48 horas. Em 1945, o sarampo entrou nas aldeias do cerrado. Uma mulher, provavelmente falando dessa epidemia, contou que toda a família dela morreu. Pelas contas de Reesink, em duas aldeias que somavam cerca de 50 pessoas, sobraram três.
 
-No posto do Espirro, o encarregado Afonso França obrigava indígenas a tirar borracha, até crianças. Era funcionário do Serviço de Proteção aos Índios, que Rondon tinha dirigido. Manezinho e dona Ivone contam que ele mandou matar dois chefes sabanê que tinham fugido.
+No posto do Espirro, o encarregado Afonso França impôs trabalho forçado aos indígenas, até às crianças. Era funcionário do Serviço de Proteção aos Índios, que Rondon tinha dirigido. Dona Ivone, mulher de Manezinho, falou assim do povo do pai dela: “O sarampo atacou. Morreram tantos, sobraram poucos.” Os dois contam que França mandou matar dois chefes que tinham fugido, os capitães Paulo e Manaliasi.
 
 Em 1969, um censo contou 550 Nambikwara. No começo do século eram milhares. Em 2014, eram 2.332.
 
-> **O que ainda se discute.** A cena do rio vem de Rondon e de quem escreveu a partir dele. O dia 22 está em Roquette-Pinto, que viajou pela região depois. Um estudo fala em três flechas e num companheiro ferido por duas. Não se sabe se a história dos Sabanê é a do mesmo ataque: eles vivem mais ao norte. O tamanho do povo também varia: 5 mil, 10 mil ou 20 mil no começo do século. Sobre 1929, Luiz de Castro Faria anotou que, de 300 pessoas, só sete escaparam. Mais histórias em [exploradores do sertão](/world/great-explorers-backlands-and-indigenous-peoples).
+> **O que ainda se discute.** A cena do rio vem de Rondon e de quem escreveu a partir dele. O dia 22 está em Roquette-Pinto, que viajou pela região depois. Granato põe a chegada e a flecha no mesmo dia. Um estudo fala em três flechas e num companheiro atingido por duas. Nada prova que a história dos Sabanê seja a do mesmo ataque: ela não tem data, se passa na abertura da linha, e o povo vivia mais ao norte. O tamanho dos Nambikwara também varia: 5 mil para David Price, 10 mil para Lévi-Strauss, 20 mil para Rondon. Sobre 1929, Luiz de Castro Faria anotou que, de 300 pessoas, só sete escaparam. Mais histórias em [exploradores do sertão](/world/great-explorers-backlands-and-indigenous-peoples).
 
 ---
 
@@ -72,11 +72,11 @@ The expedition had reached the river two days earlier and celebrated with three 
 
 When the arrow struck, Rondon fired several times into the air to scare off whoever was in the forest. His dog, Rio Negro, was hit by an arrow and died. That night Rondon wrote in his diary: “We were far from expecting this treachery, which nearly brought me death.”
 
-The next morning he forbade his men to go after the attackers. He said they were only answering the attacks they suffered from rubber tappers. Then he ordered everyone back to Diamantino.
+The next morning, Granato says, he forbade his men to go after the attackers. He said they were answering attacks by rubber tappers. The anthropologist Edwin Reesink writes that Rondon had to hold back his companions, who wanted revenge on the spot. With men sick with malaria, the party went back to Diamantino.
 
 ### The men with the telegraph
 
-[Cândido Rondon](/explorers/candido-rondon) was an army officer, looking for a route for a telegraph line between Mato Grosso and Amazonas. With him were Lieutenant Lyra and the photographer Leduc. He came back in 1908 and was attacked again. This time he left axes and ornaments on the spot.
+[Cândido Rondon](/explorers/candido-rondon) was an army officer, looking for a route for a telegraph line between Mato Grosso and Amazonas. With him were Lieutenant Lyra and the photographer Leduc. He came back in 1908 and was attacked again. This time he left axes and ornaments on the spot. A military detachment stayed at the river.
 
 His motto became famous: “Die if need be; kill, never.” In 1914, when he passed the Juruena on the [expedition with Theodore Roosevelt](/historic-expeditions/roosevelt-rondon-expedition), 25 Nambikwara greeted them with joy, by Rondon’s own account.
 
@@ -84,23 +84,23 @@ His motto became famous: “Die if need be; kill, never.” In 1914, when he pas
 
 The Nambikwara are several peoples with related languages. They already knew the rubber tappers, who killed the men and carried off the women.
 
-The Sabanê, one of those peoples, tell of Rondon’s arrival from inside the forest. The anthropologist Edwin Reesink heard the story from Manezinho Sabanê. Two villages joined up to find out who this man was. Three men shot at him. The arrows did not go in, and they decided that he dressed in iron. The village then preferred not to kill him.
+The Sabanê, one of those peoples, tell of Rondon’s arrival from inside the forest. Reesink heard the story from Manezinho Sabanê. Two villages joined up to see whether it was true that these people had come. Three men shot arrows. The one that went for Rondon did not go in, and they decided that he dressed in iron. In the village, most preferred not to kill him.
 
 They kept the axes and machetes. The clothes and blankets went into the water, because of the smell and the fear of disease.
 
-In 2000 Daniel Wakalitesu told what he had heard from his parents. They threw away Rondon’s sugar and salt. The dried meat frightened them: “They thought it was human flesh.”
+In 2000 Daniel Wakalitesu told what his mother remembered. The sugar and salt Rondon left were thrown away. The dried meat frightened them: “They thought it was human flesh.”
 
 ### What the line brought
 
-The line opened in 1915. Before 1924 six telegraph workers were killed by Indigenous people. Disease killed far more.
+The line opened in 1915. Shortly before 1924 the Nambikwara killed six telegraph workers, perhaps in revenge for the death of an Indigenous person. Disease killed far more people.
 
-Some time after 1921, measles hit the Mamaindê. In November 1929 influenza reached the camp at Espirro. Claude Lévi-Strauss wrote that 300 people died in 48 hours. In 1945 measles got into the villages of the savanna. One woman said that only three people there survived. Dona Ivone, from an Indigenous family of the region, put it like this: “The measles attacked. So many died and a few were left.”
+Some time after 1921, the Mamaindê say, measles spread through the whole group and killed many. In November 1929 influenza reached the camp at Espirro. Claude Lévi-Strauss wrote that 300 people died in 48 hours. In 1945 measles got into the villages of the savanna. One woman, probably speaking of this epidemic, said that her whole family died. By Reesink’s reckoning, three people were left in two villages that together had held about 50.
 
-At the Espirro post the man in charge, Afonso França, forced Indigenous people to collect rubber, children included. He worked for the Indian Protection Service, which Rondon had once directed. Manezinho and Dona Ivone say he had two Sabanê leaders killed after they fled.
+At the Espirro post the man in charge, Afonso França, imposed forced labour on Indigenous people, children included. He worked for the Indian Protection Service, which Rondon had once directed. Dona Ivone, Manezinho’s wife, said of her father’s people: “The measles attacked. So many died and a few were left.” The couple say França had two leaders killed after they fled, Captain Paulo and Captain Manaliasi.
 
 A census in 1969 counted 550 Nambikwara. At the start of the century there had been thousands. In 2014 there were 2,332.
 
-> **What is still debated.** The scene at the river comes from Rondon and from people who wrote after him. The date of the 22nd is in Roquette-Pinto, who travelled in the region later. One study has three arrows, and a companion wounded by two more. Nobody knows whether the Sabanê story is about the same attack: they live further north. The size of the people varies too: 5,000, 10,000 or 20,000 at the start of the century. On 1929, Luiz de Castro Faria noted that of 300 people only seven escaped. There are more stories in [explorers of the backlands](/world/great-explorers-backlands-and-indigenous-peoples).
+> **What is still debated.** The scene at the river comes from Rondon and from people who wrote after him. The date of the 22nd is in Roquette-Pinto, who travelled in the region later. Granato puts the arrival and the arrow on the same day. One study has three arrows, and a companion hit by two more. Nothing proves that the Sabanê story is about the same attack: it has no date, it is set while the line was being cut, and they lived further north. Estimates of the Nambikwara population vary too: 5,000 for David Price, 10,000 for Lévi-Strauss, 20,000 for Rondon. On 1929, Luiz de Castro Faria noted that of 300 people only seven escaped. There are more stories in [explorers of the backlands](/world/great-explorers-backlands-and-indigenous-peoples).
 
 ---
 
@@ -120,11 +120,11 @@ La expedición había llegado al río dos días antes. Lo celebró con tres disp
 
 Al recibir el flechazo, Rondon disparó varias veces al aire para asustar a quienes estaban en la selva. A su perro, Rio Negro, lo alcanzó una flecha y murió. Esa noche, Rondon escribió en su diario: “Lejos estábamos de esperar esta traición que casi me trajo la muerte”.
 
-A la mañana siguiente prohibió a sus hombres perseguir a los atacantes. Dijo que solo respondían a los ataques que sufrían de los caucheros. Después ordenó volver a Diamantino.
+A la mañana siguiente, según Granato, prohibió a sus hombres perseguir a los atacantes. Dijo que respondían a ataques de los caucheros. El antropólogo Edwin Reesink escribe que Rondon tuvo que contener a sus compañeros, que querían vengarse en el acto. Con hombres enfermos de malaria, el grupo volvió a Diamantino.
 
 ### Los que venían con el telégrafo
 
-[Cândido Rondon](/explorers/candido-rondon) era militar. Buscaba el camino para una línea de telégrafo entre Mato Grosso y Amazonas. Con él iban el teniente Lyra y el fotógrafo Leduc. Volvió en 1908 y lo atacaron otra vez. En esa ocasión dejó hachas y adornos en el lugar.
+[Cândido Rondon](/explorers/candido-rondon) era militar. Buscaba el camino para una línea de telégrafo entre Mato Grosso y Amazonas. Con él iban el teniente Lyra y el fotógrafo Leduc. Volvió en 1908 y lo atacaron otra vez. En esa ocasión dejó hachas y adornos en el lugar. Un destacamento militar se quedó en el río.
 
 Su lema se hizo famoso: “Morir, si es preciso; matar, nunca”. En 1914, cuando pasó por el Juruena en la [expedición con Theodore Roosevelt](/historic-expeditions/roosevelt-rondon-expedition), 25 nambikwara los recibieron con alegría, según el propio Rondon.
 
@@ -132,23 +132,23 @@ Su lema se hizo famoso: “Morir, si es preciso; matar, nunca”. En 1914, cuand
 
 Los nambikwara son varios pueblos con lenguas emparentadas. Ya conocían a los caucheros, que mataban a los hombres y se llevaban a las mujeres.
 
-Los sabanê, uno de esos pueblos, cuentan la llegada de Rondon desde dentro de la selva. El antropólogo Edwin Reesink oyó la historia de Manezinho Sabanê. Dos aldeas se unieron para saber quién era aquel hombre. Tres le lanzaron flechas. Las flechas no entraron, y ellos creyeron que se vestía de hierro. La aldea prefirió entonces no matarlo.
+Los sabanê, uno de esos pueblos, cuentan la llegada de Rondon desde dentro de la selva. Reesink oyó la historia de Manezinho Sabanê. Dos aldeas se unieron para ver si era verdad que había llegado aquella gente. Tres hombres lanzaron flechas. La que iba hacia Rondon no entró, y ellos creyeron que se vestía de hierro. En la aldea, la mayoría prefirió no matarlo.
 
 Se quedaron con las hachas y los machetes. La ropa y las mantas acabaron en el agua, por el olor y por miedo a las enfermedades.
 
-Daniel Wakalitesu contó en 2000 lo que oyó de sus padres. Tiraron el azúcar y la sal de Rondon. La carne seca los asustó: “Pensaron que era carne humana”.
+Daniel Wakalitesu contó en 2000 lo que recordaba su madre. El azúcar y la sal que dejó Rondon acabaron tirados. La carne seca los asustó: “Pensaron que era carne humana”.
 
 ### Lo que trajo la línea
 
-La línea se inauguró en 1915. Antes de 1924, seis trabajadores del telégrafo murieron a manos de indígenas. Las enfermedades mataron a mucha más gente.
+La línea se inauguró en 1915. Poco antes de 1924, los nambikwara mataron a seis trabajadores del telégrafo, quizá en venganza por la muerte de un indígena. Las enfermedades mataron a mucha más gente.
 
-Después de 1921, el sarampión golpeó a los mamaindê. En noviembre de 1929, la gripe llegó al campamento de Espirro. Claude Lévi-Strauss escribió que 300 personas murieron en 48 horas. En 1945, el sarampión entró en las aldeas de la sabana. Una mujer contó que allí solo sobrevivieron tres personas. Doña Ivone, de familia indígena de la región, lo resumió así: “El sarampión atacó. Murieron tantos, quedaron pocos”.
+Después de 1921, cuentan los mamaindê, el sarampión alcanzó a todo el grupo y mató a muchos. En noviembre de 1929, la gripe llegó al campamento de Espirro. Claude Lévi-Strauss escribió que 300 personas murieron en 48 horas. En 1945, el sarampión entró en las aldeas de la sabana. Una mujer, que probablemente hablaba de esta epidemia, contó que murió toda su familia. Según el cálculo de Reesink, en dos aldeas que sumaban unas 50 personas quedaron tres.
 
-En el puesto de Espirro, el encargado, Afonso França, obligaba a los indígenas a sacar caucho, incluso a los niños. Era funcionario del Servicio de Protección a los Indios, que Rondon había dirigido. Manezinho y doña Ivone cuentan que mandó matar a dos jefes sabanê que habían huido.
+En el puesto de Espirro, el encargado, Afonso França, impuso trabajo forzado a los indígenas, incluso a los niños. Era funcionario del Servicio de Protección a los Indios, que Rondon había dirigido. Doña Ivone, la mujer de Manezinho, habló así del pueblo de su padre: “El sarampión atacó. Murieron tantos, quedaron pocos”. Los dos cuentan que França mandó matar a dos jefes que habían huido, los capitanes Paulo y Manaliasi.
 
 En 1969, un censo contó 550 nambikwara. A principios de siglo eran miles. En 2014 eran 2.332.
 
-> **Lo que aún se discute.** La escena del río viene de Rondon y de quienes escribieron a partir de él. El día 22 está en Roquette-Pinto, que viajó por la región después. Un estudio habla de tres flechas y de un compañero herido por otras dos. No se sabe si la historia de los sabanê es la del mismo ataque: ellos viven más al norte. El tamaño del pueblo también varía: 5.000, 10.000 o 20.000 a principios de siglo. Sobre 1929, Luiz de Castro Faria anotó que, de 300 personas, solo siete se salvaron. Hay más historias en [exploradores del sertão](/world/great-explorers-backlands-and-indigenous-peoples).
+> **Lo que aún se discute.** La escena del río viene de Rondon y de quienes escribieron a partir de él. El día 22 está en Roquette-Pinto, que viajó por la región después. Granato pone la llegada y la flecha en el mismo día. Un estudio habla de tres flechas y de un compañero alcanzado por otras dos. Nada prueba que la historia de los sabanê sea la del mismo ataque: no tiene fecha, ocurre mientras se abría la línea, y ellos vivían más al norte. El número de nambikwara también varía: 5.000 para David Price, 10.000 para Lévi-Strauss, 20.000 para Rondon. Sobre 1929, Luiz de Castro Faria anotó que, de 300 personas, solo siete se salvaron. Hay más historias en [exploradores del sertão](/world/great-explorers-backlands-and-indigenous-peoples).
 
 ---
 
@@ -168,11 +168,11 @@ L’expédition avait atteint la rivière deux jours plus tôt. Elle avait fêt�
 
 Quand la flèche le frappa, Rondon tira plusieurs fois en l’air pour faire fuir ceux qui se trouvaient dans la forêt. Son chien, Rio Negro, reçut une flèche et mourut. Ce soir-là, Rondon écrivit dans son journal : « Nous étions loin d’attendre cette trahison qui faillit m’apporter la mort. »
 
-Le lendemain matin, il interdit à ses hommes de poursuivre les attaquants. Il dit qu’ils ne faisaient que répondre aux attaques des récolteurs de caoutchouc. Puis il ordonna le retour à Diamantino.
+Le lendemain matin, selon Granato, il interdit à ses hommes de poursuivre les attaquants. Il dit qu’ils répondaient à des attaques de récolteurs de caoutchouc. L’anthropologue Edwin Reesink écrit que Rondon dut retenir ses compagnons, qui voulaient se venger sur-le-champ. Avec des hommes atteints de paludisme, le groupe rentra à Diamantino.
 
 ### Ceux qui venaient avec le télégraphe
 
-[Cândido Rondon](/explorers/candido-rondon) était militaire. Il cherchait un tracé pour une ligne de télégraphe entre le Mato Grosso et l’Amazonas. Le lieutenant Lyra et le photographe Leduc l’accompagnaient. Il revint en 1908 et fut de nouveau attaqué. Cette fois, il laissa sur place des haches et des parures.
+[Cândido Rondon](/explorers/candido-rondon) était militaire. Il cherchait un tracé pour une ligne de télégraphe entre le Mato Grosso et l’Amazonas. Le lieutenant Lyra et le photographe Leduc l’accompagnaient. Il revint en 1908 et fut de nouveau attaqué. Cette fois, il laissa sur place des haches et des parures. Un détachement militaire resta au bord de la rivière.
 
 Sa devise devint célèbre : « Mourir, s’il le faut ; tuer, jamais. » En 1914, quand il passa au Juruena lors de l’[expédition avec Theodore Roosevelt](/historic-expeditions/roosevelt-rondon-expedition), 25 Nambikwara les accueillirent avec joie, selon Rondon lui-même.
 
@@ -180,23 +180,23 @@ Sa devise devint célèbre : « Mourir, s’il le faut ; tuer, jamais. » En
 
 Les Nambikwara sont plusieurs peuples aux langues apparentées. Ils connaissaient déjà les récolteurs de caoutchouc, qui tuaient les hommes et enlevaient les femmes.
 
-Les Sabanê, l’un de ces peuples, racontent l’arrivée de Rondon vue de la forêt. L’anthropologue Edwin Reesink tient l’histoire de Manezinho Sabanê. Deux villages s’allièrent pour savoir qui était cet homme. Trois hommes lui décochèrent des flèches. Elles n’entrèrent pas, et ils crurent qu’il était vêtu de fer. Le village préféra alors ne pas le tuer.
+Les Sabanê, l’un de ces peuples, racontent l’arrivée de Rondon vue de la forêt. Reesink tient l’histoire de Manezinho Sabanê. Deux villages s’allièrent pour vérifier que ces gens étaient bien arrivés. Trois hommes tirèrent des flèches. Celle qui visait Rondon n’entra pas, et ils crurent qu’il était vêtu de fer. Au village, la plupart préférèrent ne pas le tuer.
 
 Ils gardèrent les haches et les machettes. Les vêtements et les couvertures finirent dans l’eau, à cause de l’odeur et par peur des maladies.
 
-En 2000, Daniel Wakalitesu raconta ce qu’il tenait de ses parents. Ils avaient jeté le sucre et le sel de Rondon. La viande séchée leur fit peur : « Ils ont cru que c’était de la chair humaine. »
+En 2000, Daniel Wakalitesu raconta les souvenirs de sa mère. Le sucre et le sel laissés par Rondon furent jetés. La viande séchée leur fit peur : « Ils ont cru que c’était de la chair humaine. »
 
 ### Ce que la ligne apporta
 
-La ligne fut inaugurée en 1915. Avant 1924, six employés du télégraphe furent tués par des autochtones. Les maladies tuèrent bien davantage.
+La ligne fut inaugurée en 1915. Peu avant 1924, les Nambikwara tuèrent six employés du télégraphe, peut-être pour venger la mort d’un autochtone. Les maladies tuèrent bien davantage de gens.
 
-Après 1921, la rougeole frappa les Mamaindê. En novembre 1929, la grippe atteignit le campement d’Espirro. Claude Lévi-Strauss écrit que 300 personnes moururent en 48 heures. En 1945, la rougeole entra dans les villages de la savane. Une femme raconta que trois personnes seulement y avaient survécu. Dona Ivone, d’une famille autochtone de la région, le résumait ainsi : « La rougeole a attaqué. Tant sont morts, peu sont restés. »
+Après 1921, racontent les Mamaindê, la rougeole gagna tout le groupe et fit beaucoup de morts. En novembre 1929, la grippe atteignit le campement d’Espirro. Claude Lévi-Strauss écrit que 300 personnes moururent en 48 heures. En 1945, la rougeole entra dans les villages de la savane. Une femme, qui parlait sans doute de cette épidémie, raconta que toute sa famille était morte. D’après le calcul de Reesink, il resta trois personnes dans deux villages qui comptaient ensemble environ 50 habitants.
 
-Au poste d’Espirro, le responsable, Afonso França, forçait des autochtones à récolter le caoutchouc, enfants compris. Il travaillait pour le Service de protection des Indiens, que Rondon avait dirigé. Manezinho et Dona Ivone racontent qu’il fit tuer deux chefs sabanê qui s’étaient enfuis.
+Au poste d’Espirro, le responsable, Afonso França, imposa le travail forcé aux autochtones, enfants compris. Il travaillait pour le Service de protection des Indiens, que Rondon avait dirigé. Dona Ivone, la femme de Manezinho, disait du peuple de son père : « La rougeole a attaqué. Tant sont morts, peu sont restés. » Tous deux racontent que França fit tuer deux chefs qui s’étaient enfuis, les capitaines Paulo et Manaliasi.
 
 En 1969, un recensement compta 550 Nambikwara. Au début du siècle, ils étaient des milliers. En 2014, ils étaient 2 332.
 
-> **Ce qui fait encore débat.** La scène de la rivière vient de Rondon et de ceux qui ont écrit d’après lui. La date du 22 se trouve chez Roquette-Pinto, qui voyagea plus tard dans la région. Une étude parle de trois flèches et d’un compagnon blessé par deux autres. On ignore si le récit des Sabanê porte sur la même attaque : ils vivent plus au nord. La taille du peuple varie aussi : 5 000, 10 000 ou 20 000 personnes au début du siècle. Sur 1929, Luiz de Castro Faria nota que, sur 300 personnes, sept seulement en réchappèrent. D’autres histoires se trouvent dans [explorateurs du sertão](/world/great-explorers-backlands-and-indigenous-peoples).
+> **Ce qui fait encore débat.** La scène de la rivière vient de Rondon et de ceux qui ont écrit d’après lui. La date du 22 se trouve chez Roquette-Pinto, qui voyagea plus tard dans la région. Granato place l’arrivée et la flèche le même jour. Une étude parle de trois flèches et d’un compagnon touché par deux autres. Rien ne prouve que le récit des Sabanê porte sur la même attaque : il n’a pas de date, il se passe pendant l’ouverture de la ligne, et ils vivaient plus au nord. Le nombre de Nambikwara varie aussi : 5 000 pour David Price, 10 000 pour Lévi-Strauss, 20 000 pour Rondon. Sur 1929, Luiz de Castro Faria nota que, sur 300 personnes, sept seulement en réchappèrent. D’autres histoires se trouvent dans [explorateurs du sertão](/world/great-explorers-backlands-and-indigenous-peoples).
 
 ---
 
@@ -208,12 +208,12 @@ En 1969, un recensement compta 550 Nambikwara. Au début du siècle, ils étaien
 | [Fernando Granato, Aventuras na História (18/4/2019)](https://aventurasnahistoria.com.br/noticias/reportagem/comissao-rondon-nasce-o-indigenismo-no-brasil.phtml) | três tiros, banho, sopro, flecha, tiros para o alto, cão Rio Negro, diário, ordem de não perseguir, volta, linha em 1915 |
 | [Branco Vivo, Antonio Lino](https://fernandonogueiracosta.wordpress.com/wp-content/uploads/2018/11/branco-vivo.pdf) | segunda versão da cena: couro, pássaro, tiros para o alto, morte do cão; lema |
 | [Edwin Reesink, Allegories of Wildness: Converging Histories (Rozenberg Quarterly)](https://rozenbergquarterly.com/allegories-of-wildness-converging-histories-rondon-myth-ideology-and-petty-domination/) | o relato sabanê das três flechas, roupa de ferro, presentes, roupas na água; fala de dona Ivone; chefes mortos |
-| [Edwin Reesink, Allegories of Wildness (Rozenberg Quarterly, p=29140)](https://rozenbergquarterly.com/?p=29140) | Daniel Wakalitesu (2000), os três sobreviventes, sarampo de 1945 e dos Mamaindê |
-| [Edwin Reesink, Allegories of Wildness: The String of Events (Rozenberg Quarterly)](https://rozenbergquarterly.com/allegories-of-wildness-the-string-of-events/) | a flecha no couro do peito; Rondon segura os companheiros |
+| [Edwin Reesink, Allegories of Wildness (Rozenberg Quarterly, p=29140)](https://rozenbergquarterly.com/?p=29140) | Daniel Wakalitesu (2000, em Costa); a mulher que perdeu a família (em Kroeker, 1999); conta de três sobreviventes em cerca de 50; sarampo dos Mamaindê (em Aspelin, 1975) |
+| [Edwin Reesink, Allegories of Wildness: The String of Events (Rozenberg Quarterly)](https://rozenbergquarterly.com/allegories-of-wildness-the-string-of-events/) | a flecha no couro do peito; Rondon segura os companheiros e recusa represália |
 | [Povos Indígenas no Brasil: Nambikwara (Joana Miller, ISA)](https://pib.socioambiental.org/en/Povo:Nambikwara) | 1907, seringueiros, seis mortos antes de 1924, estimativas, 550 em 1969, 2.332 em 2014 |
 | [Edwin Reesink, Tellus n. 29, 2015: Os Sabanê e os povos do Nambikwara do Norte](https://tellus.ucdb.br/tellus/article/download/341/350/1240) | gripe de 1929, as duas versões, trabalho forçado, os dois chefes, 20 mil em 1915 |
 | [Edwin Reesink, Tellus n. 29, 2015: A ocupação dos Sabanê](https://tellus.ucdb.br/tellus/article/download/342/353/1243) | novembro de 1929, 300 mortos em 48 horas; Manezinho |
-| [Rondon, conferências de 1915, tradução de 1916 (Biblioteca Brasiliana, USP)](https://digital.bbm.usp.br/bitstream/bbm/4503/25/016181_COMPLETO.pdf) | os 25 Nambikwara no Juruena, fevereiro de 1914 |
+| [Rondon, conferências de 1915, tradução de 1916 (Biblioteca Brasiliana, USP)](https://digital.bbm.usp.br/bitstream/bbm/4503/25/016181_COMPLETO.pdf) | os 25 Nambikwara no Juruena, fevereiro de 1914; destacamento militar no rio desde 1908 |
 | [Daniel Pinc Luciano, Universidade Federal de Sergipe](https://ri.ufs.br/bitstream/riufs/10690/2/Daniel_Pinc_Luciano.pdf) | três flechas e o companheiro atingido por duas |
 | [Wikipédia: Juruena River](https://en.wikipedia.org/wiki/Juruena_River) | coordenadas da nascente |
 | [Wikipédia: Diamantino](https://pt.wikipedia.org/wiki/Diamantino) | coordenadas |
@@ -239,10 +239,12 @@ En 1969, un recensement compta 550 Nambikwara. Au début du siècle, ils étaien
 - “Couro no peito”: Granato diz cartucheira, Lino diz bandoleira da Remington, Reesink diz bandoleira no peito. O texto usa só “couro”.
 - Dia do ataque: 22/10 em Roquette-Pinto. Luciano põe o ataque na volta, sem dia.
 - O relato sabanê das flechas é resumo de Reesink. Ele o liga às conversas com Manezinho e a uma versão parecida de Mané Torto (Latundê). A fonte não dá dia nem lugar. As falas de Daniel e de dona Ivone foram traduzidas do inglês do livro: vale achar o português em Costa (2000) e na tese.
-- Dona Ivone aparece no livro como remanescente sowaintê, mulher de Manezinho. O texto diz “de família indígena da região” para não errar o povo.
+- Dona Ivone aparece no livro como remanescente sowaintê, mulher de Manezinho. O texto diz só “mulher de Manezinho” e “povo do pai dela” para não errar o povo.
 - Procurei texto escrito por autor nambikwara e não achei aberto. As vozes chegam por Reesink, Costa e Price. Recomendo leitura por alguém do povo antes de publicar.
 - A mulher dos três sobreviventes não tem nome na fonte. O ano 1945 é dado como muito provável por Reesink, não como certo.
 - Os seis trabalhadores do telégrafo mortos antes de 1924 estão no Povos Indígenas no Brasil. Em 1950 e 1929 também houve mortes de missionários, que ficaram fora por espaço.
 - Só a reserva de 1968, com um sexto do território, ficou fora por espaço. Pode entrar se o Alberto quiser.
 - Nenhum lugar de povo isolado é citado. O mapa usa a nascente do rio e uma cidade.
 - O portal da SECEL de Mato Grosso recusou a leitura e não foi usado.
+- Segunda leitura: “não perseguir” na manhã seguinte só está em Granato, e o texto agora diz isso; Reesink confirma que Rondon recusou represália. O relato sabanê não tem data nem cita o Juruena: ficou separado da cena do rio. A fala de dona Ivone não é sobre 1945, e sim sobre o povo do pai no tempo do Espirro: mudou de lugar. Os três sobreviventes são conta de Reesink, não fala da mulher. Trabalho forçado: a fonte fala em roça para as crianças, não em borracha. Os dois chefes ganharam nome.
+- Em dúvida: na tese, dona Ivone chama um dos chefes de capitão dos Mamaindê; na Tellus, os dois são sabanê. O texto diz só “dois chefes”. Quem matou também varia: Faustino, para ela; seringueiros armados, para Manezinho. O relato direto de Rondon em 1907 não foi achado aberto. Veredito: PODE, com a recomendação de leitura por alguém do povo.
