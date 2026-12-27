@@ -1002,3 +1002,9 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 24/12/2026 · Destinos · galerias de fotos em 60 guias (lote 01)
 - 25/12/2026 · Grandes exploradores · Niède Guidon · /explorers/niede-guidon · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
 - 25/12/2026 · Grandes exploradores · Keish (Skookum Jim) · /explorers/keish-skookum-jim · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 27/12 · Destinos · Terra de Francisco José · /destinations/franz-josef-land · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Manpupuner · /destinations/manpupuner · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Península de Yamal · /destinations/yamal-peninsula · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Delta do Lena · /destinations/lena-delta · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Cratera de Batagaika · /destinations/batagaika-crater · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Oymyakon · /destinations/oymyakon · alimenta: mapa, quando ir, busca, categorias, alerta

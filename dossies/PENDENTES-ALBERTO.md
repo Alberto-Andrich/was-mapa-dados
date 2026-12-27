@@ -44,6 +44,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 108 | **Alta** (segunda, 28/12, 9h) | 26/12 22h10 | Eduardo Nery: mandar a autorização de uso de fotos e textos, para leitura jurídica (documento e mensagem prontos, no chat 80) | Mandar na segunda e trazer a resposta |
 | 111 | **Alta** | 26/12 22h45 | Baffin: título e ícone aprovados. Faltam a revisão do texto e mandar a mensagem de fotos a Caleb e Henry | Avisar quando terminar de revisar |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
+| 112 | Baixa | 27/12 04h48 | Manpupuner é sagrado para os mansi: mantém o ponto arredondado no mapa? | Dizer sim ou não |
+| 113 | Baixa | 27/12 04h48 | Ícone dos guias de lugares gelados: hoje sai o de expedição (camelos na areia). Trocar por um de frio? | Dizer sim ou não |
+| 114 | Média | 27/12 04h48 | Capa parada do Mapa da aventura na home ainda mostra o norte da Rússia vazio. Refazer a imagem? | Dizer sim ou não |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
