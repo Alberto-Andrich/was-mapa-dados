@@ -1,0 +1,414 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "SO TESTE: ler o icone atual dos guias gelados",
+ "itens": [
+  {
+   "id": "6b09cb9b4f924d794a3a33ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alaska",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09550ed6b092df4b98e011",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "antarctic-peninsula",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2c0895b1c48664dbf6e7d1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aoraki-mount-cook",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "batagaika-crater",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09b77c43430a9928f77a63",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bering-strait",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09c5b160f2e2fa476e6aae",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cape-chelyuskin",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b08575b2df0756aead97b10",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "churchill-manitoba",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2413a800ba87469988434c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "denman-glacier",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b095b8487d5f528db68ca9d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "drake-passage",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "franz-josef-land",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2c0970b49a1f0c2345d77d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "glacier-national-park-montana",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lena-delta",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "los-glaciares-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09bc229f2f2472f52252fd",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "murmansk",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b08544fc6602cfa10564a65",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "northeast-greenland-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09c09245fc8373ae51f037",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "northeast-passage",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b095d991d3b032405d8b260",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "northwest-passage",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "oymyakon",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b09685968cdd8a9247b1ef9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "port-lockroy",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b097457ed0b64a00f2de85d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ushuaia",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b13fe22da9fe367958e6d37",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "utqiagvik",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b08544af3f3bb23434f3a27",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vatnajokull-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b096ebd8ca25fcd9bb0ec23",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vernadsky-station",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b098958960f06842a9dbb28",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vinson-massif",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b13ee38f60a8893715ea827",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wrangel-island",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "yamal-peninsula",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bcc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "putorana-plateau",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b26b2a26db181f2333433e2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "grytviken",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502c5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "nordkapp-north-cape",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b29ce87b3ab431f161f35e7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "abisko-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017d8a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "klondike-chilkoot-trail",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe90f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rovaniemi-finnish-lapland",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "manpupuner",
+   "lingua": "pt",
+   "fieldData": {
+    "icone-do-cabecalho": {
+     "fileId": "6b0c6be3a39f7805db18bf2a",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+    }
+   }
+  }
+ ]
+}
