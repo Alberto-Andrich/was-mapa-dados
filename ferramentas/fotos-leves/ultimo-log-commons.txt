@@ -1,9 +1,31 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2042 erros: 0
-lista: 470; faltam: 3
-ok Archeologists_Uncover_Ice_Age_Footprints__7970cc77-e177-4e4f-e8c01c5a (1920, 1156)
+novas: 0 prontas: 2044 erros: 0
+lista: 495; faltam: 25
+ok 00_124_2490_Puerto_Williams_-_S_damerika__Feuerland_-_Tierra-d7508b2e (1920, 1275)
+ok 2010-10-07_20-26-46_Wrangel_Boris-ec025149 (1920, 1285)
+ok 90_sea-ice_pressure_ridge__detail__Cape_Columbia-74e56f26 (1920, 1290)
+ok A_Proliferation_of_Lakes_on_the_Tibetan_Plateau__154011_-_ol-4e5f270a (1920, 1280)
+ok After_sunset_____near_Oymyakon_in_Yakutia____-_Flickr_-_Maar-d67c3d25 (1500, 990)
+ok Captain_Daikokuya_Kodayu_and_crewmate_Isokichi_1792-bb7ac39c (1920, 2467)
+ok Daikokoya_Kodayu_-_Landkarte_von_Japan-f6fed390 (1920, 984)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Vinland_Map_HiRes-ec4613d9 (1920, 1329)
-novas: 2 prontas: 2044 erros: 1
+ok Edinburgh_of_the_Seven_Seas_01-92da2e9b (1920, 1440)
+ok Edinburgh_of_the_Seven_Seas_02-92eb2698 (1920, 1440)
+ok Edinburgh-Tristan-729b8f70 (1920, 1440)
+ok El_Faro__Les_Eclaireurs___3529699628_-c8831518 (1722, 1139)
+ok Farodelfindelmundo-2022-lethalcrysis-b1dfcc4b (1920, 1920)
+ok HMHS_Britannic-4ea23811 (1920, 1105)
+ok Hereford-Karte-e525cd7 (1920, 2232)
+ok Hunt-Lenox_globe_-_Full_view_of_globe_with_stand_in_color_-_-b5cc2f50 (1920, 2889)
+ok ISS064-E-44399_-_View_of_South_America_-_Patagonia_-_Norther-c9ba17d0 (1920, 1342)
+ok Knivskjellodden_2021__DJI_0167-2-ae11c3b5 (1920, 1438)
+ok MA_I263888_TePapa_Wreck-of-Grafton-Epigwaitt_full-be1f9431 (1920, 1472)
+ok North_Pole__Arctic_Ocean__sea_ice_03-7c8fd0dc (1920, 1258)
+ok PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1 (1920, 1440)
+ok Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186 (1920, 1440)
+ok SS_Polaris_crew-fd4ecc6f (1600, 813)
+ok St_Kilda_-_Hirta_-_Coastline_east_of_Village_Bay_-_geograph_-7b9532f8 (1920, 2025)
+ok Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha__UK-7e89a48a (1920, 1280)
+novas: 24 prontas: 2068 erros: 1
