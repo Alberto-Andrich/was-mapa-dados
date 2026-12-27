@@ -1,0 +1,91 @@
+YOU HAVE LIVED THE ADVENTURE.
+The World Adventure Society wants it never to be lost.
+
+Hello, {{ contact.FIRSTNAME|default:"explorer" }},
+
+The photos sit on a hard drive. The journal, in a drawer. And what you lived is still told only to the people close to you.
+
+The World Adventure Society wants to change that. We give every explorer a permanent place for their story, in English, French, Spanish and Portuguese.
+
+This is your invitation to join the WAS Explorers team.
+
+I WANT TO BE A WAS EXPLORER
+Write to news@worldadventuresociety.org
+Subject: I want to be a WAS Explorer
+
+---
+
+WHAT BECOMES YOURS
+
+- Your page
+  Your stories, your timeline, your books and your films, all in one place.
+- Your map
+  All your major journeys, traced on the WAS map.
+- Your galleries
+  Your expeditions told in photographs.
+- Your author page, with a blog (coming soon)
+  Field accounts, research, essays and behind-the-scenes stories, published by you, on the subjects WAS covers.
+- Your work in the Library
+  Your books and films, with links to buy or watch them.
+- Your next expedition
+  Followed in news, a feature story, an interview and a gallery.
+
+---
+
+YOUR PART: KEEPING THAT STORY ALIVE
+
+Your page lives on what you bring to it. Everyone who joins makes a commitment: to send the material (photos, accounts, dates, books, films) and to keep the page up to date, so that your achievements are shared with our society. There is no calendar: once a month or once a year, whenever you do something that matters.
+
+And the more you update it, the more your page connects with the rest of the website: the guide to the place, the map, the Library, the feature stories, the great explorers. Each link is one more way to reach you.
+
+---
+
+ALONGSIDE THE GREAT EXPLORERS OF ALL TIME
+
+Your page links to theirs whenever the stories cross: the same place, the same date, the same feat, the same subject. We call these adventure ties.
+
+The same ocean: Thor Heyerdahl and Beto Pandiani
+Heyerdahl crossed the Pacific on the Kon-Tiki raft in 1947. Beto crossed the South Pacific in an open boat.
+
+The same passage: Roald Amundsen and Igor Bely
+Amundsen was the first to sail the whole Northwest Passage, from 1903 to 1906. In 2022, Igor sailed it as far as Arctic Bay, in a catamaran with no cabin.
+
+The same horizon: Yuri Gagarin and Marcos Palhares
+Gagarin was the first human in space, in 1961. Marcos is preparing to go there.
+
+---
+
+NEW TOOLS REACH YOU FIRST
+
+WAS will create tools for documentation, photography, science and history expeditions. The explorers use them before anyone else and help to build them.
+
+YOU HELP DECIDE THE NEXT DECADE AND THE NEXT CENTURY
+
+Everyone who joins the explorers team becomes part of the WAS Advisory Council and helps define what the website and WAS itself will become.
+
+WHAT IS YOURS STAYS YOURS
+
+Your photos, your writing and your films remain yours. And your page goes live only after you approve it.
+
+---
+
+Amundsen, Shackleton and Cousteau left the record their time allowed.
+Let us record ours.
+
+I WANT TO BE A WAS EXPLORER
+Write to news@worldadventuresociety.org
+Subject: I want to be a WAS Explorer
+
+Read the full invitation: 
+[LINK-DO-CONVITE]
+
+The new WAS website opens on 31 December 2026, at 8:59 pm Brasília time (23:59 UTC).
+
+---
+You are receiving this invitation because your name is among the contacts of the World Adventure Society.
+
+Unsubscribe: 
+{{ unsubscribe }}
+
+World Adventure Society
+[ENDEREÇO DA WAS]

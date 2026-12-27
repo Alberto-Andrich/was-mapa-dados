@@ -1,0 +1,1122 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b296404103c7145492cd614",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lake-district-national-park",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "6238047a12de2b45d7c0df9e3cb1c83cd851f5f27a8234c25a7727025d184262",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Em emergência na montanha, ligue 999 ou 112 e peça a polícia e depois o resgate de montanha.</li>",
+     "depois": "<li class=\"ds-li\">Em emergência na montanha, ligue 999 ou 112 e peça a polícia e depois o resgate de montanha.</li><li class=\"ds-li\">Striding Edge mata. É uma crista estreita, com queda dos dois lados e um trecho em que se desce com as mãos, o “bad step”. Em 28 de julho de 2024, um homem morreu ali, numa queda de cerca de 100 metros, segundo o resgate de Patterdale. Não vá com vento forte, chuva, neblina, neve ou gelo, nem se tiver vertigem. No inverno, só com piqueta, crampons e experiência. Há caminhos mais seguros para o Helvellyn.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, Patrimônio Mundial como paisagem cultural (2017)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, Patrimônio Mundial como paisagem cultural (2017)</a></p><p class=\"dw-small\"><a href=\"https://grough.co.uk/magazine/2024/07/30/helvellyn-walker-dies-after-falling-300ft-from-striding-edge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Grough, com o resgate de Patterdale: morte na Striding Edge (30/7/2024)</a></p><p class=\"dw-small\"><a href=\"https://lakedistrict.gov.uk/explore/plan-your-visit/lake-district-weather/fell-top-assessors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional do Lake District, segurança no inverno, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296404103c7145492cd614",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lake-district-national-park",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "42a9fe225635c4994cacebcef40e93c15053c67ea80eb228d7751ea68db49260",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">In a mountain emergency, call 999 or 112 and ask for the police, then mountain rescue.</li>",
+     "depois": "<li class=\"ds-li\">In a mountain emergency, call 999 or 112 and ask for the police, then mountain rescue.</li><li class=\"ds-li\">Striding Edge kills. It is a narrow ridge with drops on both sides and a section you climb down with your hands, the “bad step”. On 28 July 2024, a man died there in a fall of about 100 metres, according to Patterdale mountain rescue. Do not go in strong wind, rain, fog, snow or ice, or if you suffer from vertigo. In winter, only with an ice axe, crampons and experience. There are safer paths up Helvellyn.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, World Heritage cultural landscape (2017)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, World Heritage cultural landscape (2017)</a></p><p class=\"dw-small\"><a href=\"https://grough.co.uk/magazine/2024/07/30/helvellyn-walker-dies-after-falling-300ft-from-striding-edge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Grough, citing Patterdale Mountain Rescue: death on Striding Edge (30/7/2024)</a></p><p class=\"dw-small\"><a href=\"https://lakedistrict.gov.uk/explore/plan-your-visit/lake-district-weather/fell-top-assessors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lake District National Park, winter safety, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296404103c7145492cd614",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lake-district-national-park",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "1ccc9b61c601524c90ac10581ee315f08d363ab59762935ef0073fa9b4ab7d39",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En una emergencia en la montaña, llame al 999 o al 112 y pida la policía y luego el rescate de montaña.</li>",
+     "depois": "<li class=\"ds-li\">En una emergencia en la montaña, llame al 999 o al 112 y pida la policía y luego el rescate de montaña.</li><li class=\"ds-li\">Striding Edge mata. Es una cresta estrecha, con caída a ambos lados y un tramo que se baja con las manos, el “bad step”. El 28 de julio de 2024, un hombre murió allí, en una caída de unos 100 metros, según el rescate de Patterdale. No se debe ir con viento fuerte, lluvia, niebla, nieve o hielo, ni con vértigo. En invierno, solo con piolet, crampones y experiencia. Hay caminos más seguros al Helvellyn.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, Patrimonio Mundial como paisaje cultural (2017)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO: The English Lake District, Patrimonio Mundial como paisaje cultural (2017)</a></p><p class=\"dw-small\"><a href=\"https://grough.co.uk/magazine/2024/07/30/helvellyn-walker-dies-after-falling-300ft-from-striding-edge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Grough, con el rescate de Patterdale: muerte en Striding Edge (30/7/2024)</a></p><p class=\"dw-small\"><a href=\"https://lakedistrict.gov.uk/explore/plan-your-visit/lake-district-weather/fell-top-assessors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parque Nacional del Lake District, seguridad en invierno, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296404103c7145492cd614",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lake-district-national-park",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "7f731b8d5fc4d6281a5a3f7deb4701402edf61c2a8d3ccd24938b82defa2064a",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En cas d’urgence en montagne, appelez le 999 ou le 112 et demandez la police, puis le secours en montagne.</li>",
+     "depois": "<li class=\"ds-li\">En cas d’urgence en montagne, appelez le 999 ou le 112 et demandez la police, puis le secours en montagne.</li><li class=\"ds-li\">Striding Edge tue. C’est une arête étroite, avec du vide des deux côtés et un passage qui se descend avec les mains, le « bad step ». Le 28 juillet 2024, un homme est mort à cet endroit, dans une chute d’environ 100 mètres, selon les secours de Patterdale. N’y allez pas par vent fort, pluie, brouillard, neige ou glace, ni si vous avez le vertige. En hiver, uniquement avec piolet, crampons et expérience. Il existe des chemins plus sûrs vers le Helvellyn.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO : The English Lake District, paysage culturel inscrit au patrimoine mondial (2017)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/422\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UNESCO : The English Lake District, paysage culturel inscrit au patrimoine mondial (2017)</a></p><p class=\"dw-small\"><a href=\"https://grough.co.uk/magazine/2024/07/30/helvellyn-walker-dies-after-falling-300ft-from-striding-edge\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Grough, d’après les secours de Patterdale : mort sur Striding Edge (30/7/2024)</a></p><p class=\"dw-small\"><a href=\"https://lakedistrict.gov.uk/explore/plan-your-visit/lake-district-weather/fell-top-assessors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Parc national du Lake District, sécurité en hiver, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d5e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "chimgan-mountains",
+   "lingua": "pt",
+   "base": "cms-gravar/e116-uzbequistao-1436+fila",
+   "antes_sha256": {
+    "corpo": "316bdd5591e226e92a0040b96c1c61f07513e1410e919db573bbccaea087d2eb",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Em áreas remotas o socorro pode não chegar, e os hospitais têm poucos recursos. Faça seguro com resgate. A região de Tashkent também tem risco de terremoto. Telefones: 103 para ambulância, 1050 para emergências e 1173 para a polícia turística.</li>",
+     "depois": "<li class=\"ds-li\">Em áreas remotas o socorro pode não chegar, e os hospitais têm poucos recursos. Faça seguro com resgate. A região de Tashkent também tem risco de terremoto. Telefones: 103 para ambulância, 1050 para emergências e 1173 para a polícia turística.</li><li class=\"ds-li\">Na crista do Grande Chimgan, o risco é a queda, e no alto faz frio mesmo no verão. Há trechos de rocha, e o Canadá avisa que as trilhas podem não ter marca e que o tempo vira rápido. Vá com guia experiente, capacete e corda, leve casaco, gorro e luvas, e volte com chuva, neve ou trovoada. Nunca suba sozinho.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora e estradas de Chimgan e Beldersay</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora e estradas de Chimgan e Beldersay</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uzbekistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Uzbequistão (atualizado em 14/10/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviço de Parques dos Estados Unidos (NPS), segurança na escalada (7/6/2021), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d5e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "chimgan-mountains",
+   "lingua": "en",
+   "base": "cms-gravar/e116-uzbequistao-1436+fila",
+   "antes_sha256": {
+    "corpo": "c68b79c19fb311bab572421693f68acd79201d24beeabc3d70c16b0d8ce6252b",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Rescuers may not reach remote areas, and hospitals have few resources. Take insurance that covers rescue. The Tashkent area also has earthquake risk. Numbers: 103 for an ambulance, 1050 for emergencies and 1173 for the tourist police.</li>",
+     "depois": "<li class=\"ds-li\">Rescuers may not reach remote areas, and hospitals have few resources. Take insurance that covers rescue. The Tashkent area also has earthquake risk. Numbers: 103 for an ambulance, 1050 for emergencies and 1173 for the tourist police.</li><li class=\"ds-li\">On the ridge of Greater Chimgan, the risk is falling, and it is cold high up even in summer. There are stretches of rock, and Canada warns that trails may be unmarked and that the weather turns quickly. Go with an experienced guide, a helmet and a rope, carry a jacket, hat and gloves, and turn back in rain, snow or thunder. Never climb alone.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora and roads of Chimgan and Beldersay</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora and roads of Chimgan and Beldersay</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uzbekistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Uzbekistan (updated 14/10/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US National Park Service (NPS), climbing safety (7/6/2021), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d5e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "chimgan-mountains",
+   "lingua": "es",
+   "base": "cms-gravar/e116-uzbequistao-1436+fila",
+   "antes_sha256": {
+    "corpo": "e00be737d93eaee4ccb6e15157dc27126d63431aa10a32c86f7bec1f8af10cb7",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En zonas remotas la ayuda puede no llegar, y los hospitales tienen pocos recursos. Contrata un seguro con rescate. La zona de Taskent también tiene riesgo de terremoto. Teléfonos: 103 para ambulancia, 1050 para emergencias y 1173 para la policía turística.</li>",
+     "depois": "<li class=\"ds-li\">En zonas remotas la ayuda puede no llegar, y los hospitales tienen pocos recursos. Contrata un seguro con rescate. La zona de Taskent también tiene riesgo de terremoto. Teléfonos: 103 para ambulancia, 1050 para emergencias y 1173 para la policía turística.</li><li class=\"ds-li\">En la cresta del Gran Chimgán, el riesgo es la caída, y en lo alto hace frío incluso en verano. Hay tramos de roca, y Canadá advierte de que los senderos pueden no estar marcados y de que el tiempo cambia rápido. Hay que ir con guía experto, casco y cuerda, llevar abrigo, gorro y guantes, y volver con lluvia, nieve o tormenta. Nunca en solitario.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora y carreteras de Chimgan y Beldersay</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour: flora y carreteras de Chimgan y Beldersay</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uzbekistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Uzbekistán (actualizado el 14/10/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Servicio de Parques de Estados Unidos (NPS), seguridad en la escalada (7/6/2021), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d5e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "chimgan-mountains",
+   "lingua": "fr",
+   "base": "cms-gravar/e116-uzbequistao-1436+fila",
+   "antes_sha256": {
+    "corpo": "03031c6adebdca7846e9f8a0c457443d4a80c45aa064103f1786173bc6f5d63a",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Dans les zones isolées, les secours peuvent ne pas arriver, et les hôpitaux ont peu de moyens. Prenez une assurance qui couvre le secours. La région de Tachkent est aussi exposée aux séismes. Numéros : 103 pour une ambulance, 1050 pour les urgences et 1173 pour la police touristique.</li>",
+     "depois": "<li class=\"ds-li\">Dans les zones isolées, les secours peuvent ne pas arriver, et les hôpitaux ont peu de moyens. Prenez une assurance qui couvre le secours. La région de Tachkent est aussi exposée aux séismes. Numéros : 103 pour une ambulance, 1050 pour les urgences et 1173 pour la police touristique.</li><li class=\"ds-li\">Sur l’arête du Grand Chimgan, le risque est la chute, et il fait froid en altitude même en été. Il y a des passages rocheux, et le Canada avertit que les sentiers peuvent ne pas être balisés et que le temps change vite. Partez avec un guide expérimenté, un casque et une corde, emportez manteau, bonnet et gants, et faites demi-tour en cas de pluie, de neige ou d’orage. Ne montez jamais seul.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour : flore et routes de Tchimgan et Beldersay</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pagetour.org/wp/?p=14\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Pagetour : flore et routes de Tchimgan et Beldersay</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uzbekistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Ouzbékistan (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Service des parcs des États-Unis (NPS), sécurité en escalade (7/6/2021), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098e0d0af32c1ac6296cd7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "new-caledonia",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-leitura2c-5-1452+fila",
+   "antes_sha256": {
+    "corpo": "f13e5f17d290c71d1a4f306bc39d0155d13b2bdf8638b03601336b10bfe02fa8",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Nos trópicos o sol queima rápido. Use chapéu e protetor solar que não agrida o coral. Aviso oficial. Em maio de 2024 houve protestos violentos, com incêndios e saques. Os Estados Unidos põem o território no nível 2, cautela maior, por crime, e pedem mais cuidado à noite fora de Nouméa (21 de maio de 2026). O Canadá pede grande cautela por tensão política e avisa que pode haver bloqueio de estrada sem aviso (15 de outubro de 2026). O Reino Unido não cita área desaconselhada (10 de dezembro de 2025). Não tente passar por um bloqueio e evite dirigir à noite. Leia o aviso do seu governo antes de ir. Emergência: 17 polícia, 15 ambulância, 18 bombeiros, 16 no mar.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Nos trópicos o sol queima rápido. Use chapéu e protetor solar que não agrida o coral. Aviso oficial. Em maio de 2024 houve protestos violentos, com incêndios e saques. Os Estados Unidos põem o território no nível 2, cautela maior, por crime, e pedem mais cuidado à noite fora de Nouméa (21 de maio de 2026). O Canadá pede grande cautela por tensão política e avisa que pode haver bloqueio de estrada sem aviso (15 de outubro de 2026). O Reino Unido não cita área desaconselhada (10 de dezembro de 2025). Não tente passar por um bloqueio e evite dirigir à noite. Leia o aviso do seu governo antes de ir. Emergência: 17 polícia, 15 ambulância, 18 bombeiros, 16 no mar.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Mergulho e avião</h3><p class=\"dw-card-p\">Depois de mergulhar com cilindro, voar cedo demais pode causar doença descompressiva, que pode matar ou paralisar. Espere de 18 a 24 horas, mesmo depois de um só mergulho e mesmo para o voo curto entre ilhas. Se fez parada de descompressão, espere de 24 a 48 horas, segundo o CDC. Dor nas juntas, formigamento, tontura ou falta de ar depois do mergulho: não voe e ligue 15, ou 16 no mar.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em fontes oficiais e de referência em 27/11/2026. Horários, preços e regras mudam: confirme antes de ir. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em fontes oficiais e de referência em 27/11/2026. Horários, preços e regras mudam: confirme antes de ir. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), mergulho e doença descompressiva, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098e0d0af32c1ac6296cd7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "new-caledonia",
+   "lingua": "en",
+   "base": "cms-gravar/seg-leitura2c-5-1452+fila",
+   "antes_sha256": {
+    "corpo": "d3e17d4188eae39e0f62d85d00691092d055582f5425a4d762b047492afd50b6",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">In the tropics the sun burns fast. Wear a hat and a reef-safe sunscreen. Official advice. In May 2024 there were violent protests, with arson and looting. The United States puts the territory at level 2, increased caution, because of crime, and asks for more care at night outside Nouméa (May 21, 2026). Canada asks for a high degree of caution because of political tension and warns that roadblocks can appear without notice (October 15, 2026). The United Kingdom names no area to avoid (December 10, 2025). Do not try to get through a roadblock and avoid driving at night. Read your government’s advice before you go. Emergency: 17 police, 15 ambulance, 18 fire, 16 at sea.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">In the tropics the sun burns fast. Wear a hat and a reef-safe sunscreen. Official advice. In May 2024 there were violent protests, with arson and looting. The United States puts the territory at level 2, increased caution, because of crime, and asks for more care at night outside Nouméa (May 21, 2026). Canada asks for a high degree of caution because of political tension and warns that roadblocks can appear without notice (October 15, 2026). The United Kingdom names no area to avoid (December 10, 2025). Do not try to get through a roadblock and avoid driving at night. Read your government’s advice before you go. Emergency: 17 police, 15 ambulance, 18 fire, 16 at sea.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Diving and flying</h3><p class=\"dw-card-p\">After scuba diving, flying too soon can cause decompression sickness, which can kill or paralyse. Wait 18 to 24 hours, even after a single dive and even for the short flights between islands. If you made decompression stops, wait 24 to 48 hours, according to the CDC. Joint pain, tingling, dizziness or breathlessness after a dive: do not fly and call 15, or 16 at sea.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked against official and reference sources on November 27, 2026. Times, prices and rules change: check before you go. Safety advice and rules checked on December 24, 2026.</p>",
+     "depois": "<p class=\"dw-p\">Information checked against official and reference sources on November 27, 2026. Times, prices and rules change: check before you go. Safety advice and rules checked on December 24, 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), scuba diving and decompression illness, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098e0d0af32c1ac6296cd7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "new-caledonia",
+   "lingua": "es",
+   "base": "cms-gravar/seg-leitura2c-5-1452+fila",
+   "antes_sha256": {
+    "corpo": "9f5e52596123d98106211665adfe4e4f66e77188de304dc6b7f3f1bcb6c9013c",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">En los trópicos el sol quema rápido. Usa sombrero y protector solar que no dañe el coral. Aviso oficial. En mayo de 2024 hubo protestas violentas, con incendios y saqueos. Estados Unidos pone el territorio en el nivel 2, mayor precaución, por delincuencia, y pide más cuidado de noche fuera de Numea (21 de mayo de 2026). Canadá pide mucha precaución por la tensión política y avisa de que puede haber cortes de carretera sin aviso (15 de octubre de 2026). El Reino Unido no cita ninguna zona desaconsejada (10 de diciembre de 2025). No intentes pasar un corte y evita conducir de noche. Lee el aviso de tu gobierno antes de ir. Emergencias: 17 policía, 15 ambulancia, 18 bomberos, 16 en el mar.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">En los trópicos el sol quema rápido. Usa sombrero y protector solar que no dañe el coral. Aviso oficial. En mayo de 2024 hubo protestas violentas, con incendios y saqueos. Estados Unidos pone el territorio en el nivel 2, mayor precaución, por delincuencia, y pide más cuidado de noche fuera de Numea (21 de mayo de 2026). Canadá pide mucha precaución por la tensión política y avisa de que puede haber cortes de carretera sin aviso (15 de octubre de 2026). El Reino Unido no cita ninguna zona desaconsejada (10 de diciembre de 2025). No intentes pasar un corte y evita conducir de noche. Lee el aviso de tu gobierno antes de ir. Emergencias: 17 policía, 15 ambulancia, 18 bomberos, 16 en el mar.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Buceo y avión</h3><p class=\"dw-card-p\">Después de bucear con botella, volar demasiado pronto puede causar enfermedad descompresiva, que puede matar o paralizar. Hay que esperar de 18 a 24 horas, incluso tras una sola inmersión e incluso para el vuelo corto entre islas. Si hubo paradas de descompresión, hay que esperar de 24 a 48 horas, según los CDC. Dolor en las articulaciones, hormigueo, mareo o falta de aire tras la inmersión: no volar y llamar al 15, o al 16 en el mar.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada en fuentes oficiales y de referencia el 27/11/2026. Horarios, precios y reglas cambian: confirma antes de ir. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada en fuentes oficiales y de referencia el 27/11/2026. Horarios, precios y reglas cambian: confirma antes de ir. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), buceo y enfermedad descompresiva, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098e0d0af32c1ac6296cd7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "new-caledonia",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-leitura2c-5-1452+fila",
+   "antes_sha256": {
+    "corpo": "0ad544d95c263ff060ed1cc9246adb337349aaeab1ca810a34192f0ce24321bc",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Sous les tropiques, le soleil brûle vite. Portez un chapeau et une crème solaire sans danger pour les coraux. Avis officiel. En mai 2024, des manifestations violentes ont donné lieu à des incendies et des pillages. Les États-Unis placent le territoire au niveau 2, prudence accrue, à cause de la criminalité, et demandent plus de prudence la nuit hors de Nouméa (21 mai 2026). Le Canada demande une grande prudence à cause des tensions politiques et signale que des barrages routiers peuvent apparaître sans préavis (15 octobre 2026). Le Royaume-Uni ne cite aucune zone déconseillée (10 décembre 2025). N’essayez pas de franchir un barrage et évitez de conduire la nuit. Lisez l’avis de votre gouvernement avant de partir. Urgences : 17 police, 15 ambulance, 18 pompiers, 16 en mer.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Sous les tropiques, le soleil brûle vite. Portez un chapeau et une crème solaire sans danger pour les coraux. Avis officiel. En mai 2024, des manifestations violentes ont donné lieu à des incendies et des pillages. Les États-Unis placent le territoire au niveau 2, prudence accrue, à cause de la criminalité, et demandent plus de prudence la nuit hors de Nouméa (21 mai 2026). Le Canada demande une grande prudence à cause des tensions politiques et signale que des barrages routiers peuvent apparaître sans préavis (15 octobre 2026). Le Royaume-Uni ne cite aucune zone déconseillée (10 décembre 2025). N’essayez pas de franchir un barrage et évitez de conduire la nuit. Lisez l’avis de votre gouvernement avant de partir. Urgences : 17 police, 15 ambulance, 18 pompiers, 16 en mer.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Plongée et avion</h3><p class=\"dw-card-p\">Après une plongée avec bouteille, prendre l’avion trop tôt peut provoquer une maladie de décompression, qui peut tuer ou paralyser. Attendez de 18 à 24 heures, même après une seule plongée et même pour les vols courts entre îles. Après des paliers de décompression, attendez de 24 à 48 heures, selon les CDC. Douleurs articulaires, fourmillements, vertiges ou essoufflement après la plongée : ne prenez pas l’avion et appelez le 15, ou le 16 en mer.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées auprès de sources officielles et de référence le 27 novembre 2026. Les horaires, les prix et les règles changent : vérifiez avant de partir. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées auprès de sources officielles et de référence le 27 novembre 2026. Les horaires, les prix et les règles changent : vérifiez avant de partir. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.nouvellecaledonie.travel/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nouvelle-Calédonie Tourisme</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), plongée et maladie de décompression, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b16bb3701ca1e501682c70a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pico-da-neblina-national-park",
+   "lingua": "pt",
+   "base": "cms-gravar/seg-decisoes-1-1540+fila",
+   "antes_sha256": {
+    "corpo": "a9fcb5839cca5101cd326677f821a672a29475b79cdcd32b5e8368f0eb26d33e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">O ICMBio exige seguro viagem que cubra resgate. Pergunte à operadora qual é o plano de resgate, se o grupo leva telefone satelital e quem tem curso de socorro em área remota. Cobra: lave com água e sabão, não faça torniquete, não corte nem sugue, e avise o guia na hora. Segundo o Ministério da Saúde, há soro contra jararaca no posto de saúde de Maturacá e no Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li>",
+     "depois": "<li class=\"ds-li\">O ICMBio exige seguro viagem que cubra resgate. Pergunte à operadora qual é o plano de resgate, se o grupo leva telefone satelital e quem tem curso de socorro em área remota. Cobra: lave com água e sabão, não faça torniquete, não corte nem sugue, e avise o guia na hora. Segundo o Ministério da Saúde, há soro contra jararaca no posto de saúde de Maturacá e no Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li><li class=\"ds-li\">No alto faz frio de verdade. Nas partes mais altas, a temperatura pode chegar perto de zero, segundo uma reportagem de novembro de 2026. Chuva e vento pioram o frio. Leve saco de dormir para 0 °C, isolante para a rede, casaco, gorro, luvas e uma muda sempre seca. Tremor, mãos desajeitadas, fala enrolada e confusão são hipotermia: avise o guia, troque a roupa molhada e aqueça a pessoa. O socorro demora: depende de barco ou helicóptero.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 7 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 7 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p><p class=\"dw-small\"><a href=\"https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Catraca Livre, com a operadora Vivalá: frio e equipamento no Pico da Neblina (12/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b16bb3701ca1e501682c70a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pico-da-neblina-national-park",
+   "lingua": "en",
+   "base": "cms-gravar/seg-decisoes-1-1540+fila",
+   "antes_sha256": {
+    "corpo": "40706e97a79edc6c4f19491871545edf67c223ca2f1036428833d241d3cd8bf2",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">ICMBio requires travel insurance that covers rescue. Ask the operator what the rescue plan is, whether the group carries a satellite phone and who is trained in remote-area first aid. Snakes: wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and tell the guide at once. According to the Health Ministry, there is antivenom for lanceheads (jararaca) at the Maturacá health post and at the Hospital de Guarnição in São Gabriel da Cachoeira, (97) 3471-1413.</li>",
+     "depois": "<li class=\"ds-li\">ICMBio requires travel insurance that covers rescue. Ask the operator what the rescue plan is, whether the group carries a satellite phone and who is trained in remote-area first aid. Snakes: wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and tell the guide at once. According to the Health Ministry, there is antivenom for lanceheads (jararaca) at the Maturacá health post and at the Hospital de Guarnição in São Gabriel da Cachoeira, (97) 3471-1413.</li><li class=\"ds-li\">It gets truly cold high up. In the highest parts, the temperature can come close to zero, according to a November 2026 report. Rain and wind make the cold worse. Bring a sleeping bag for 0 °C, insulation for the hammock, a jacket, hat, gloves and one set of clothes that always stays dry. Shivering, clumsy hands, slurred speech and confusion mean hypothermia: tell the guide, change the wet clothes and warm the person. Help is slow: it depends on a boat or a helicopter.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 7 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 7 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p><p class=\"dw-small\"><a href=\"https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Catraca Livre, citing the operator Vivalá: cold and gear on Pico da Neblina (12/11/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b16bb3701ca1e501682c70a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pico-da-neblina-national-park",
+   "lingua": "es",
+   "base": "cms-gravar/seg-decisoes-1-1540+fila",
+   "antes_sha256": {
+    "corpo": "943adb82d04bf2617b9f19cdf56fc68c3426e756a541f146063589a834bda282",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">El ICMBio exige un seguro de viaje que cubra el rescate. Pregunta a la operadora cuál es el plan de rescate, si el grupo lleva teléfono satelital y quién tiene formación de auxilio en zona remota. Serpientes: lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y avisa al guía enseguida. Según el Ministerio de Salud, hay suero contra la yarará (jararaca) en el puesto de salud de Maturacá y en el Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li>",
+     "depois": "<li class=\"ds-li\">El ICMBio exige un seguro de viaje que cubra el rescate. Pregunta a la operadora cuál es el plan de rescate, si el grupo lleva teléfono satelital y quién tiene formación de auxilio en zona remota. Serpientes: lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y avisa al guía enseguida. Según el Ministerio de Salud, hay suero contra la yarará (jararaca) en el puesto de salud de Maturacá y en el Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li><li class=\"ds-li\">En lo alto hace frío de verdad. En las partes más altas, la temperatura puede acercarse a cero, según un reportaje de noviembre de 2026. La lluvia y el viento empeoran el frío. Hay que llevar saco de dormir para 0 °C, aislante para la hamaca, abrigo, gorro, guantes y una muda siempre seca. Temblor, manos torpes, habla confusa y desorientación son hipotermia: avisar al guía, cambiar la ropa mojada y calentar a la persona. La ayuda tarda: depende de un barco o un helicóptero.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 7 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirma en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 7 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirma en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p><p class=\"dw-small\"><a href=\"https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Catraca Livre, con la operadora Vivalá: frío y equipo en el Pico da Neblina (12/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b16bb3701ca1e501682c70a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pico-da-neblina-national-park",
+   "lingua": "fr",
+   "base": "cms-gravar/seg-decisoes-1-1540+fila",
+   "antes_sha256": {
+    "corpo": "4cc02f5c2a2c7209b0d85d5707fac9fc8b3ff53a9b5a3b797e02c59fd8b8147d",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">L’ICMBio exige une assurance voyage qui couvre le secours. Demandez à l’opérateur quel est le plan de secours, si le groupe a un téléphone satellite et qui est formé au secours en zone isolée. Serpents : lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et prévenez aussitôt le guide. Selon le ministère de la Santé, il y a du sérum contre le jararaca au poste de santé de Maturacá et à l’Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li>",
+     "depois": "<li class=\"ds-li\">L’ICMBio exige une assurance voyage qui couvre le secours. Demandez à l’opérateur quel est le plan de secours, si le groupe a un téléphone satellite et qui est formé au secours en zone isolée. Serpents : lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et prévenez aussitôt le guide. Selon le ministère de la Santé, il y a du sérum contre le jararaca au poste de santé de Maturacá et à l’Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.</li><li class=\"ds-li\">En altitude, il fait vraiment froid. Dans les parties les plus hautes, la température peut approcher zéro, selon un reportage de novembre 2026. La pluie et le vent aggravent le froid. Emportez un sac de couchage pour 0 °C, un isolant pour le hamac, un manteau, un bonnet, des gants et une tenue toujours sèche. Frissons, mains maladroites, élocution pâteuse et confusion sont une hypothermie : prévenez le guide, changez les vêtements mouillés et réchauffez la personne. Les secours sont lents : ils dépendent d’un bateau ou d’un hélicoptère.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 7 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 7 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Portal Amazônia, 10 jul. 2024 (expedições Yaripo)</a></p><p class=\"dw-small\"><a href=\"https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Catraca Livre, d’après l’opérateur Vivalá : froid et équipement au Pico da Neblina (12/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29707c36b132bddd9ea6a9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "swiss-national-park",
+   "lingua": "pt",
+   "base": "trafego-corpos-otimiza-2026-12-22-0140/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "00d81fbe8dc62847e1d15ccfc799199a85d6d34882bf74fe83d8d824a81edfbc",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">As trilhas altas são de montanha: leve roupa de frio, água e comida e acompanhe a previsão do tempo, que muda rápido. Em emergência, ligue 112 ou chame o resgate aéreo Rega, no 1414.</li>",
+     "depois": "<li class=\"ds-li\">As trilhas altas são de montanha: leve roupa de frio, água e comida e acompanhe a previsão do tempo, que muda rápido. Em emergência, ligue 112 ou chame o resgate aéreo Rega, no 1414.</li><li class=\"ds-li\">As trilhas altas passam por encostas íngremes, e um escorregão ali pode matar: use bota firme, não corra e não vá com neve, gelo ou chuva forte. De novembro a maio o parque fica coberto de neve e as trilhas fecham; em junho e outubro ainda pode haver neve no alto. As avalanches matam mesmo com pouca neve, avisa o Canadá. Veja o boletim do dia em slf.ch e respeite o fechamento.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Suíço (1/8/1914; 170,3 km²; categoria Ia da UICN; 21 rotas e mais de 80 km de trilhas; lagos de Macun incluídos em 2000)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Suíço (1/8/1914; 170,3 km²; categoria Ia da UICN; 21 rotas e mais de 80 km de trilhas; lagos de Macun incluídos em 2000)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/switzerland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Suíça (atualizado em 13/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29707c36b132bddd9ea6a9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "swiss-national-park",
+   "lingua": "en",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "45e880b34b27f5931c6e269ddb4c0828a9f3c1357060128bbfd3e43e0d2beacd",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The high trails are mountain terrain: carry warm clothes, water and food and follow the forecast, which changes fast. In an emergency, call 112 or the Rega air rescue on 1414.</li>",
+     "depois": "<li class=\"ds-li\">The high trails are mountain terrain: carry warm clothes, water and food and follow the forecast, which changes fast. In an emergency, call 112 or the Rega air rescue on 1414.</li><li class=\"ds-li\">The high trails cross steep slopes, and a slip there can kill: wear sturdy boots, do not run and do not go in snow, ice or heavy rain. From November to May the park is covered in snow and the trails close; in June and October there may still be snow high up. Avalanches kill even with little snow, Canada warns. Check the day’s bulletin at slf.ch and respect the closure.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Swiss National Park (1/8/1914; 170.3 km²; IUCN category Ia; 21 routes and over 80 km of trails; Macun lakes added in 2000)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Swiss National Park (1/8/1914; 170.3 km²; IUCN category Ia; 21 routes and over 80 km of trails; Macun lakes added in 2000)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/switzerland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Switzerland (updated 13/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29707c36b132bddd9ea6a9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "swiss-national-park",
+   "lingua": "es",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "d6ae7099108d41798c2b7046cf27201a4acc7b74a73c21b66cdc579ccd286d63",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Los senderos altos son de montaña: lleve ropa de abrigo, agua y comida y siga la previsión, que cambia rápido. En emergencias, llame al 112 o al rescate aéreo Rega, en el 1414.</li>",
+     "depois": "<li class=\"ds-li\">Los senderos altos son de montaña: lleve ropa de abrigo, agua y comida y siga la previsión, que cambia rápido. En emergencias, llame al 112 o al rescate aéreo Rega, en el 1414.</li><li class=\"ds-li\">Los senderos altos cruzan laderas empinadas, y un resbalón allí puede matar: hay que usar botas firmes, no correr y no ir con nieve, hielo o lluvia fuerte. De noviembre a mayo el parque está cubierto de nieve y los senderos cierran; en junio y octubre aún puede haber nieve en lo alto. Las avalanchas matan incluso con poca nieve, advierte Canadá. El boletín del día está en slf.ch, y hay que respetar el cierre.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Suizo (1/8/1914; 170,3 km²; categoría Ia de la UICN; 21 rutas y más de 80 km de senderos; lagos de Macun añadidos en 2000)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Suizo (1/8/1914; 170,3 km²; categoría Ia de la UICN; 21 rutas y más de 80 km de senderos; lagos de Macun añadidos en 2000)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/switzerland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Suiza (actualizado el 13/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b29707c36b132bddd9ea6a9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "swiss-national-park",
+   "lingua": "fr",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
+   "antes_sha256": {
+    "corpo": "01b11449c00ff0af401efe76af15a05326a21121776a97f8c8a3ca062e4c267f",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Les sentiers d’altitude relèvent de la montagne : prévoyez vêtements chauds, eau et nourriture et suivez la météo, qui change vite. En cas d’urgence, appelez le 112 ou la Rega, le sauvetage aérien, au 1414.</li>",
+     "depois": "<li class=\"ds-li\">Les sentiers d’altitude relèvent de la montagne : prévoyez vêtements chauds, eau et nourriture et suivez la météo, qui change vite. En cas d’urgence, appelez le 112 ou la Rega, le sauvetage aérien, au 1414.</li><li class=\"ds-li\">Les sentiers d’altitude traversent des pentes raides, et une glissade peut y être mortelle : portez de bonnes chaussures, ne courez pas et n’y allez pas par neige, glace ou forte pluie. De novembre à mai, le parc est enneigé et les sentiers ferment ; en juin et en octobre, il peut encore y avoir de la neige en altitude. Les avalanches tuent même avec peu de neige, avertit le Canada. Consultez le bulletin du jour sur slf.ch et respectez la fermeture.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national suisse (1/8/1914 ; 170,3 km² ; catégorie Ia de l’UICN ; 21 itinéraires et plus de 80 km de sentiers ; lacs de Macun ajoutés en 2000)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Swiss_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national suisse (1/8/1914 ; 170,3 km² ; catégorie Ia de l’UICN ; 21 itinéraires et plus de 80 km de sentiers ; lacs de Macun ajoutés en 2000)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/switzerland\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Suisse (mis à jour le 13/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296ed2f4c5ddee8f4da33d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "triglav-national-park",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "65f6fd10c6006c617590ff7d5047847b3c8dfe7e09985a97b3f9977040d63911",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Reserve os abrigos com antecedência no verão. Acampar e fazer fogo fora das áreas permitidas é proibido no parque. Em emergência, ligue 112.</li>",
+     "depois": "<li class=\"ds-li\">Reserve os abrigos com antecedência no verão. Acampar e fazer fogo fora das áreas permitidas é proibido no parque. Em emergência, ligue 112.</li><li class=\"ds-li\">Avalanche: com neve, a alta montanha é só para quem tem experiência. O Canadá avisa que o risco cresce depois de nevasca e que há avalanches que matam. Leve transmissor, sonda e pá, vá com guia de montanha e veja o boletim da ARSO (meteo.arso.gov.si) no dia. Sem isso, fique nos vales e no lago Bohinj.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Triglav (proteção do Vale dos Lagos em 1924; parque em 1961; forma atual em 1981; cerca de 880 km², 4% do país)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Parque Nacional Triglav (proteção do Vale dos Lagos em 1924; parque em 1961; forma atual em 1981; cerca de 880 km², 4% do país)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/slovenia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Eslovênia, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296ed2f4c5ddee8f4da33d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "triglav-national-park",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "039a80526205715463cf8ef84276670f4fe687856cef4e1f8e430e698e72f753",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Book huts in advance in summer. Camping and fires outside permitted areas are banned in the park. In an emergency, call 112.</li>",
+     "depois": "<li class=\"ds-li\">Book huts in advance in summer. Camping and fires outside permitted areas are banned in the park. In an emergency, call 112.</li><li class=\"ds-li\">Avalanches: with snow, the high mountains are only for experienced people. Canada warns that the risk grows after heavy snowfall and that some avalanches kill. Carry a transceiver, probe and shovel, go with a mountain guide and check the ARSO bulletin (meteo.arso.gov.si) on the day. Without that, stay in the valleys and at Lake Bohinj.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Triglav National Park (Lakes Valley protected in 1924; park in 1961; current form in 1981; about 880 km², 4% of the country)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Triglav National Park (Lakes Valley protected in 1924; park in 1961; current form in 1981; about 880 km², 4% of the country)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/slovenia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Slovenia, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296ed2f4c5ddee8f4da33d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "triglav-national-park",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "d5063aa6e0f47ab595a81ffada87c954a92a5015663443ca57e2d65d34e5b28e",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Reserve los refugios con antelación en verano. Acampar y hacer fuego fuera de las zonas permitidas está prohibido en el parque. En emergencias, llame al 112.</li>",
+     "depois": "<li class=\"ds-li\">Reserve los refugios con antelación en verano. Acampar y hacer fuego fuera de las zonas permitidas está prohibido en el parque. En emergencias, llame al 112.</li><li class=\"ds-li\">Avalanchas: con nieve, la alta montaña es solo para quien tiene experiencia. Canadá advierte de que el riesgo crece tras una nevada y de que hay avalanchas mortales. Hay que llevar transmisor, sonda y pala, ir con guía de montaña y mirar el boletín de la ARSO (meteo.arso.gov.si) ese día. Sin eso, lo mejor es quedarse en los valles y en el lago Bohinj.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Triglav (protección del valle de los Lagos en 1924; parque en 1961; forma actual en 1981; unos 880 km², 4 % del país)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Parque Nacional Triglav (protección del valle de los Lagos en 1924; parque en 1961; forma actual en 1981; unos 880 km², 4 % del país)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/slovenia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Eslovenia, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b296ed2f4c5ddee8f4da33d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "triglav-national-park",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "32aa2470b245bd1b9d246baed6986ee160d5f3a3b9503b049563f1b20fe4a014",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Réservez les refuges à l’avance en été. Camping et feu hors des zones autorisées sont interdits dans le parc. En cas d’urgence, appelez le 112.</li>",
+     "depois": "<li class=\"ds-li\">Réservez les refuges à l’avance en été. Camping et feu hors des zones autorisées sont interdits dans le parc. En cas d’urgence, appelez le 112.</li><li class=\"ds-li\">Avalanches : avec la neige, la haute montagne est réservée aux personnes expérimentées. Le Canada avertit que le risque augmente après de fortes chutes de neige et que certaines avalanches tuent. Emportez détecteur, sonde et pelle, partez avec un guide de montagne et consultez le bulletin de l’ARSO (meteo.arso.gov.si) le jour même. Sinon, restez dans les vallées et au lac Bohinj.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national du Triglav (vallée des Lacs protégée en 1924 ; parc en 1961 ; forme actuelle en 1981 ; environ 880 km², 4 % du pays)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Triglav_National_Park\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : parc national du Triglav (vallée des Lacs protégée en 1924 ; parc en 1961 ; forme actuelle en 1981 ; environ 880 km², 4 % du pays)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/slovenia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Slovénie, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23d5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arenal-monteverde",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "403e143b4a1c87ac72a6752c6311b46872a3f31aa3d5e36ca834b881a437e125"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Na tirolesa, exija duas ligações ao cabo, guia em cada ponta e checagem do equipamento. Em 2023 um guia morreu numa queda em Nosara, no litoral. Veja o limite de peso, em geral perto de 110 kg, e se o seu seguro cobre. Há dengue: até o começo de junho de 2026 foram 38 casos na região norte e 1.192 no país. Use repelente. Emergência: 911.</li>",
+     "depois": "<li class=\"ds-li\">Na tirolesa, exija duas ligações ao cabo, guia em cada ponta e checagem do equipamento. Em 2023 um guia morreu numa queda em Nosara, no litoral. Veja o limite de peso, em geral perto de 110 kg, e se o seu seguro cobre. Há dengue: até o começo de junho de 2026 foram 38 casos na região norte e 1.192 no país. Use repelente. Emergência: 911.</li><li class=\"ds-li\">O Arenal ainda é um vulcão. Não há erupção desde 2010, mas o Canadá avisa que vulcões da Costa Rica podem entrar em atividade a qualquer momento e obrigar a sair às pressas. Subir ao cone ou ao Cerro Chato é proibido: a encosta é solta, pode haver gases, e ninguém vai resgatar você. Fique nas trilhas abertas, obedeça às placas e, se houver explosão, tremor ou cinza, afaste-se do vulcão e siga as autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: lago Arenal</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: lago Arenal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/costa-rica\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Costa Rica (atualizado em 13/11/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23d5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arenal-monteverde",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "20dda5535d644222d9f7fd2a5af51f206fa37835a6fd11b829c09d7192f6aaa2"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">On a zipline, insist on two connections to the cable, a guide at each end and an equipment check. In 2023 a guide died in a fall in Nosara, on the coast. Check the weight limit, usually around 110 kg, and whether your insurance covers you. There is dengue: by early June 2026 there had been 38 cases in the northern region and 1,192 in the country. Use repellent. Emergency: 911.</li>",
+     "depois": "<li class=\"ds-li\">On a zipline, insist on two connections to the cable, a guide at each end and an equipment check. In 2023 a guide died in a fall in Nosara, on the coast. Check the weight limit, usually around 110 kg, and whether your insurance covers you. There is dengue: by early June 2026 there had been 38 cases in the northern region and 1,192 in the country. Use repellent. Emergency: 911.</li><li class=\"ds-li\">Arenal is still a volcano. It has not erupted since 2010, but Canada warns that Costa Rica’s volcanoes can become active at any time and force people to leave in a hurry. Climbing the cone or Cerro Chato is forbidden: the slope is loose, there may be gases, and nobody will come to rescue you. Stay on the open trails, obey the signs and, if there is an explosion, a tremor or ash, move away from the volcano and follow the authorities.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Lake Arenal</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Lake Arenal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/costa-rica\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Costa Rica (updated 13/11/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23d5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arenal-monteverde",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "a5438d76591f25610a6bae00da398ac5fdae0c0bf52d6f4f5bc028dad444ee30"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En la tirolesa, exige dos conexiones al cable, un guía en cada extremo y revisión del equipo. En 2023 un guía murió en una caída en Nosara, en la costa. Mira el límite de peso, en general cerca de 110 kg, y si tu seguro lo cubre. Hay dengue: hasta principios de junio de 2026 hubo 38 casos en la región norte y 1192 en el país. Usa repelente. Emergencia: 911.</li>",
+     "depois": "<li class=\"ds-li\">En la tirolesa, exige dos conexiones al cable, un guía en cada extremo y revisión del equipo. En 2023 un guía murió en una caída en Nosara, en la costa. Mira el límite de peso, en general cerca de 110 kg, y si tu seguro lo cubre. Hay dengue: hasta principios de junio de 2026 hubo 38 casos en la región norte y 1192 en el país. Usa repelente. Emergencia: 911.</li><li class=\"ds-li\">El Arenal sigue siendo un volcán. No hay erupción desde 2010, pero Canadá advierte de que los volcanes de Costa Rica pueden entrar en actividad en cualquier momento y obligar a salir deprisa. Subir al cono o al Cerro Chato está prohibido: la ladera es suelta, puede haber gases y nadie irá al rescate. Hay que quedarse en los senderos abiertos, obedecer las señales y, si hay explosión, temblor o ceniza, alejarse del volcán y seguir a las autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: lago Arenal</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: lago Arenal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/costa-rica\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Costa Rica (actualizado el 13/11/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23d5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arenal-monteverde",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-04-2026-12-26-230311 +galeria",
+   "antes_sha256": {
+    "corpo": "72e8300873a2738b802e08030f69072861a642fc3f1cec6facf287e762e5994d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Pour la tyrolienne, exigez deux attaches au câble, un guide à chaque bout et un contrôle du matériel. En 2023, un guide est mort d’une chute à Nosara, sur la côte. Regardez la limite de poids, en général près de 110 kg, et si votre assurance vous couvre. Il y a de la dengue : jusqu’au début de juin 2026, on comptait 38 cas dans la région nord et 1 192 dans le pays. Mettez du répulsif. Urgences : 911.</li>",
+     "depois": "<li class=\"ds-li\">Pour la tyrolienne, exigez deux attaches au câble, un guide à chaque bout et un contrôle du matériel. En 2023, un guide est mort d’une chute à Nosara, sur la côte. Regardez la limite de poids, en général près de 110 kg, et si votre assurance vous couvre. Il y a de la dengue : jusqu’au début de juin 2026, on comptait 38 cas dans la région nord et 1 192 dans le pays. Mettez du répulsif. Urgences : 911.</li><li class=\"ds-li\">L’Arenal reste un volcan. Il n’est plus en éruption depuis 2010, mais le Canada avertit que les volcans du Costa Rica peuvent entrer en activité à tout moment et obliger à partir en urgence. Monter au cône ou au Cerro Chato est interdit : la pente est instable, il peut y avoir des gaz, et personne ne viendra vous secourir. Restez sur les sentiers ouverts, respectez les panneaux et, en cas d’explosion, de secousse ou de cendres, éloignez-vous du volcan et suivez les autorités.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : lac Arenal</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lake_Arenal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : lac Arenal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/costa-rica\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Costa Rica (mis à jour le 13/11/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26cfb608d8acee384be5b4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mlilwane-wildlife-sanctuary",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "b1895847349d0be07e26dd84548933f3ab53f60eca537c4cd2b5b090be3760e6",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Os Estados Unidos põem Essuatíni no nível 2, cautela maior, por crime e distúrbios (10 de julho de 2026). O Reino Unido não desaconselha nenhuma área (9 de novembro de 2026). Fique longe de protestos e evite o centro de Mbabane e de Manzini à noite. Emergência: polícia 999, ambulância 977. Confira as duas páginas antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Os Estados Unidos põem Essuatíni no nível 2, cautela maior, por crime e distúrbios (10 de julho de 2026). O Reino Unido não desaconselha nenhuma área (9 de novembro de 2026). Fique longe de protestos e evite o centro de Mbabane e de Manzini à noite. Emergência: polícia 999, ambulância 977. Confira as duas páginas antes de ir.</li><li class=\"ds-li\">Malária: há risco em partes do país e em certas épocas do ano, avisa o Canadá. Neste roteiro, vale principalmente para quem segue para Hlane ou Mkhaya, no leste baixo e quente, sobretudo de novembro a maio. Para o leste do país, o CDC, dos Estados Unidos, recomenda remédio preventivo. Fale com um médico antes da viagem, use repelente, manga comprida à noite e mosquiteiro. Febre durante a viagem ou nos meses seguintes: procure atendimento no mesmo dia e diga onde esteve.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: cabanas em forma de colmeia e criação em 1960 ou 1961</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: cabanas em forma de colmeia e criação em 1960 ou 1961</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/eswatini\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Essuatíni, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), malária por país, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26cfb608d8acee384be5b4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mlilwane-wildlife-sanctuary",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "bc9ac2132eefd51a61b62debcfa70d6f21a1057859388cc36f577f9af993f8fc",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The United States puts Eswatini at level 2, increased caution, because of crime and unrest (10 July 2026). The United Kingdom does not advise against any area (9 November 2026). Stay away from protests and avoid central Mbabane and Manzini at night. Emergency numbers: police 999, ambulance 977. Check both pages before you go.</li>",
+     "depois": "<li class=\"ds-li\">The United States puts Eswatini at level 2, increased caution, because of crime and unrest (10 July 2026). The United Kingdom does not advise against any area (9 November 2026). Stay away from protests and avoid central Mbabane and Manzini at night. Emergency numbers: police 999, ambulance 977. Check both pages before you go.</li><li class=\"ds-li\">Malaria: there is a risk in parts of the country and at certain times of year, Canada warns. On this route it matters most if you go on to Hlane or Mkhaya, in the low, hot east, above all from November to May. For the east of the country, the CDC in the United States recommends preventive medicine. Talk to a doctor before the trip, use repellent, long sleeves at night and a mosquito net. Fever during the trip or in the following months: get care the same day and say where you have been.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: beehive huts and founding in 1960 or 1961</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: beehive huts and founding in 1960 or 1961</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/eswatini\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Eswatini, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), malaria by country, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26cfb608d8acee384be5b4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mlilwane-wildlife-sanctuary",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "7e86a8da70009672a0cc3d31ec7ff8de8aef910ac11de7383bb773e921b8e104",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Estados Unidos pone a Esuatini en el nivel 2, mayor precaución, por delincuencia y disturbios (10 de julio de 2026). El Reino Unido no desaconseja ninguna zona (9 de noviembre de 2026). Aléjate de las protestas y evita el centro de Mbabane y de Manzini de noche. Emergencias: policía 999, ambulancia 977. Revisa las dos páginas antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Estados Unidos pone a Esuatini en el nivel 2, mayor precaución, por delincuencia y disturbios (10 de julio de 2026). El Reino Unido no desaconseja ninguna zona (9 de noviembre de 2026). Aléjate de las protestas y evita el centro de Mbabane y de Manzini de noche. Emergencias: policía 999, ambulancia 977. Revisa las dos páginas antes de ir.</li><li class=\"ds-li\">Malaria: hay riesgo en partes del país y en ciertas épocas del año, advierte Canadá. En esta ruta importa especialmente a quien sigue hacia Hlane o Mkhaya, en el este bajo y cálido, sobre todo de noviembre a mayo. Para el este del país, los CDC de Estados Unidos recomiendan medicación preventiva. Hay que consultar con un médico antes del viaje, usar repelente, manga larga por la noche y mosquitero. Fiebre durante el viaje o en los meses siguientes: pedir atención el mismo día y decir dónde se ha estado.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: chozas en forma de colmena y creación en 1960 o 1961</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings: chozas en forma de colmena y creación en 1960 o 1961</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/eswatini\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Esuatini, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), malaria por país, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26cfb608d8acee384be5b4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mlilwane-wildlife-sanctuary",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "4765894a8b451f07c41f5cd173a596c4066850ac9d0c4bc6094fd0bc143e2796",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Les États-Unis placent l’Eswatini au niveau 2, prudence accrue, à cause de la criminalité et des troubles (10 juillet 2026). Le Royaume-Uni ne déconseille aucune zone (9 novembre 2026). Évitez les manifestations et le centre de Mbabane et de Manzini la nuit. Urgences : police 999, ambulance 977. Consultez les deux pages avant de partir.</li>",
+     "depois": "<li class=\"ds-li\">Les États-Unis placent l’Eswatini au niveau 2, prudence accrue, à cause de la criminalité et des troubles (10 juillet 2026). Le Royaume-Uni ne déconseille aucune zone (9 novembre 2026). Évitez les manifestations et le centre de Mbabane et de Manzini la nuit. Urgences : police 999, ambulance 977. Consultez les deux pages avant de partir.</li><li class=\"ds-li\">Paludisme : il existe un risque dans certaines régions du pays et à certaines périodes de l’année, avertit le Canada. Sur cet itinéraire, cela concerne en premier lieu ceux qui continuent vers Hlane ou Mkhaya, dans l’est bas et chaud, surtout de novembre à mai. Pour l’est du pays, les CDC des États-Unis recommandent un traitement préventif. Consultez un médecin avant le voyage, utilisez un répulsif, des manches longues le soir et une moustiquaire. Fièvre pendant le voyage ou dans les mois suivants : consultez le jour même et dites où vous êtes allé.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings : huttes en forme de ruche et création en 1960 ou 1961</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.safaribookings.com/pr10177\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">SafariBookings : huttes en forme de ruche et création en 1960 ou 1961</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/eswatini\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Eswatini, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), paludisme par pays, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22a34610ce885c7f6e4cd7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arikok",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "985c0b1a774452749733846eedd95108dacb1383852d45d07dcfb8e0008a36d9",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Pele muito quente, seca ou suada, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora. Avisos oficiais. Os EUA põem Aruba no nível 1 de 4, precauções normais (20 de agosto de 2026). Há furtos em áreas turísticas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 7 de julho de 2026). A ilha fica perto da Venezuela. Em 3 de janeiro de 2026, os EUA atacaram a Venezuela e os voos foram cancelados em boa parte do Caribe. A restrição já acabou, mas em julho de 2026 a Defesa dos Países Baixos avisou que o espaço aéreo pode fechar de novo se a tensão subir. Tenha seguro e dias de folga, e confira o voo. Ambulância e bombeiros: 911. Polícia: 100. Resgate no mar: 913. Confira os avisos do seu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Pele muito quente, seca ou suada, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora. Avisos oficiais. Os EUA põem Aruba no nível 1 de 4, precauções normais (20 de agosto de 2026). Há furtos em áreas turísticas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 7 de julho de 2026). A ilha fica perto da Venezuela. Em 3 de janeiro de 2026, os EUA atacaram a Venezuela e os voos foram cancelados em boa parte do Caribe. A restrição já acabou, mas em julho de 2026 a Defesa dos Países Baixos avisou que o espaço aéreo pode fechar de novo se a tensão subir. Tenha seguro e dias de folga, e confira o voo. Ambulância e bombeiros: 911. Polícia: 100. Resgate no mar: 913. Confira os avisos do seu país antes de ir.</li><li class=\"ds-li\">Na costa norte, o mar é bravo. Em Conchi, Dos Playa e Boca Prins, uma onda pode passar por cima das pedras e levar quem está na beira. Não nade nas praias, não entre na piscina natural se a água estiver passando por cima das rochas e não vire as costas para o mar. A pedra é cortante e escorrega: use calçado fechado e ande devagar. O Canadá avisa que o mar pode ser perigoso e que o resgate pode não ter o padrão canadense.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/aruba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Aruba (atualizado em 14/10/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22a34610ce885c7f6e4cd7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arikok",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "4eaa9d10c492d5d80a365421ee30e171e83ecebed245b242145ce709f19010b7",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Very hot skin, dry or sweaty, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once. Official advice. The US puts Aruba at level 1 of 4, normal precautions (20 August 2026). Theft happens in tourist areas. The UK names no area to avoid on its main page (updated 7 July 2026). The island is close to Venezuela. On 3 January 2026, the US struck Venezuela and flights were cancelled across much of the Caribbean. The restriction is over, but in July 2026 the Dutch Ministry of Defence warned that the airspace could close again if tension rises. Have insurance and spare days, and check your flight. Ambulance and fire: 911. Police: 100. Rescue at sea: 913. Check your own country’s advice before you go.</li>",
+     "depois": "<li class=\"ds-li\">Very hot skin, dry or sweaty, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once. Official advice. The US puts Aruba at level 1 of 4, normal precautions (20 August 2026). Theft happens in tourist areas. The UK names no area to avoid on its main page (updated 7 July 2026). The island is close to Venezuela. On 3 January 2026, the US struck Venezuela and flights were cancelled across much of the Caribbean. The restriction is over, but in July 2026 the Dutch Ministry of Defence warned that the airspace could close again if tension rises. Have insurance and spare days, and check your flight. Ambulance and fire: 911. Police: 100. Rescue at sea: 913. Check your own country’s advice before you go.</li><li class=\"ds-li\">On the north coast the sea is rough. At Conchi, Dos Playa and Boca Prins, a wave can come over the rocks and take whoever is on the edge. Do not swim at the beaches, do not enter the natural pool if water is coming over the rocks and never turn your back on the sea. The rock is sharp and slippery: wear closed shoes and walk slowly. Canada warns that the sea can be dangerous and that rescue services may not meet Canadian standards.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/aruba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Aruba (updated 14/10/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22a34610ce885c7f6e4cd7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arikok",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "1eae7abaa4f5c5ffad44ee6cfcfcd336fbaec18846759dd2fc9726a7220036e5",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">La piel muy caliente, seca o sudada, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida. Avisos oficiales. Estados Unidos pone a Aruba en el nivel 1 de 4, precauciones normales (20 de agosto de 2026). Hay hurtos en zonas turísticas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 7 de julio de 2026). La isla está cerca de Venezuela. El 3 de enero de 2026, Estados Unidos atacó Venezuela y se cancelaron vuelos en buena parte del Caribe. La restricción ya terminó, pero en julio de 2026 el Ministerio de Defensa neerlandés avisó de que el espacio aéreo puede cerrarse otra vez si sube la tensión. Lleva seguro y días de margen, y consulta tu vuelo. Ambulancia y bomberos: 911. Policía: 100. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">La piel muy caliente, seca o sudada, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida. Avisos oficiales. Estados Unidos pone a Aruba en el nivel 1 de 4, precauciones normales (20 de agosto de 2026). Hay hurtos en zonas turísticas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 7 de julio de 2026). La isla está cerca de Venezuela. El 3 de enero de 2026, Estados Unidos atacó Venezuela y se cancelaron vuelos en buena parte del Caribe. La restricción ya terminó, pero en julio de 2026 el Ministerio de Defensa neerlandés avisó de que el espacio aéreo puede cerrarse otra vez si sube la tensión. Lleva seguro y días de margen, y consulta tu vuelo. Ambulancia y bomberos: 911. Policía: 100. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.</li><li class=\"ds-li\">En la costa norte, el mar es bravo. En Conchi, Dos Playa y Boca Prins, una ola puede pasar por encima de las rocas y llevarse a quien está en el borde. No se debe nadar en las playas, ni entrar en la piscina natural si el agua pasa sobre las rocas, ni dar la espalda al mar. La roca corta y resbala: calzado cerrado y paso lento. Canadá advierte de que el mar puede ser peligroso y de que el rescate puede no tener el nivel canadiense.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/aruba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Aruba (actualizado el 14/10/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22a34610ce885c7f6e4cd7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arikok",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "4939750d994c0ea815de5449aa6c38e72c930fc5dc3c04f1270b34095265cf4d",
+    "atualizado-em": "65eef24b2194d2a8c8577ab931ee8bedebee44f45a2cc048f0b703c8861733b7"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Une peau très chaude, sèche ou en sueur, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite. Avis officiels. Les États-Unis placent Aruba au niveau 1 sur 4, précautions normales (20 août 2026). Il y a des vols dans les zones touristiques. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 7 juillet 2026). L’île est proche du Venezuela. Le 3 janvier 2026, les États-Unis ont frappé le Venezuela et des vols ont été annulés dans une grande partie des Caraïbes. La restriction est levée, mais en juillet 2026 le ministère néerlandais de la Défense a averti que l’espace aérien pourrait fermer de nouveau si la tension monte. Prenez une assurance et des jours de marge, et vérifiez votre vol. Ambulance et pompiers : 911. Police : 100. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.</li>",
+     "depois": "<li class=\"ds-li\">Une peau très chaude, sèche ou en sueur, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite. Avis officiels. Les États-Unis placent Aruba au niveau 1 sur 4, précautions normales (20 août 2026). Il y a des vols dans les zones touristiques. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 7 juillet 2026). L’île est proche du Venezuela. Le 3 janvier 2026, les États-Unis ont frappé le Venezuela et des vols ont été annulés dans une grande partie des Caraïbes. La restriction est levée, mais en juillet 2026 le ministère néerlandais de la Défense a averti que l’espace aérien pourrait fermer de nouveau si la tension monte. Prenez une assurance et des jours de marge, et vérifiez votre vol. Ambulance et pompiers : 911. Police : 100. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.</li><li class=\"ds-li\">Sur la côte nord, la mer est violente. À Conchi, Dos Playa et Boca Prins, une vague peut passer par-dessus les rochers et emporter qui se tient au bord. Ne nagez pas aux plages, n’entrez pas dans la piscine naturelle si l’eau passe par-dessus les rochers et ne tournez jamais le dos à la mer. La roche est coupante et glissante : portez des chaussures fermées et marchez lentement. Le Canada avertit que la mer peut être dangereuse et que les secours peuvent ne pas être au niveau canadien.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aaa.com/tripcanvas/attraction/arikok-national-park-VA14374\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AAA, Arikok National Park</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/aruba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Aruba (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26e33e419c6557d9a44cf6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pico-basile",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "a6f08d4690d5a0447e32d305eabdaf1220cc0bddb9b23a77ff39eff7aefed3d6",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Os Estados Unidos põem a Guiné Equatorial no nível 2, por crime e saúde precária (27/10/2025). O Reino Unido não desaconselha nenhuma área (página vigente em 24/12/2026).</li>",
+     "depois": "<li class=\"ds-li\">Os Estados Unidos põem a Guiné Equatorial no nível 2, por crime e saúde precária (27/10/2025). O Reino Unido não desaconselha nenhuma área (página vigente em 24/12/2026).</li><li class=\"ds-li\">O topo passa de 3.000 metros e muda tudo em menos de uma hora de carro: faz frio, com nuvem, vento e chuva. Leve casaco, capa e roupa seca. A essa altura o corpo pode sentir o mal de altitude, segundo o CDC, dos Estados Unidos: com dor de cabeça forte, enjoo ou falta de ar, desça logo. De julho a janeiro é época de chuva em Bioko, e as cheias podem deixar estradas do país sem passagem, avisa o Canadá.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos de segurança e regras de vacina conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos de segurança e regras de vacina conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Bioko Norte (minas em Rebola, Baney e vale de Moka)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Bioko Norte (minas em Rebola, Baney e vale de Moka)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viagem a grande altitude, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/equatorial-guinea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Guiné Equatorial (atualizado em 8/9/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26e33e419c6557d9a44cf6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pico-basile",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "ae4b6d3d7d527aaf14c5b9fa581ddb0077886cddbdcd5313ed0bc1d738ceaf8b",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The United States puts Equatorial Guinea at level 2, because of crime and poor health care (27 October 2025). The UK does not advise against any area (page current on 24 December 2026).</li>",
+     "depois": "<li class=\"ds-li\">The United States puts Equatorial Guinea at level 2, because of crime and poor health care (27 October 2025). The UK does not advise against any area (page current on 24 December 2026).</li><li class=\"ds-li\">The top is above 3,000 metres and everything changes in less than an hour’s drive: it is cold, with cloud, wind and rain. Bring a jacket, rain gear and dry clothes. At that height the body may feel altitude sickness, according to the CDC in the United States: with a bad headache, nausea or breathlessness, go down at once. From July to January it is the rainy season on Bioko, and floods can make roads in the country impassable, Canada warns.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and vaccine rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and vaccine rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Bioko Norte (mines in Rebola, Baney and the Moka valley)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Bioko Norte (mines in Rebola, Baney and the Moka valley)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), high-altitude travel and altitude illness, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/equatorial-guinea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Equatorial Guinea (updated 8/9/2026), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26e33e419c6557d9a44cf6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pico-basile",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "86eb20f886fa74106dfa5364fef4a0c3f27735996af622190c68df35a0477b7f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Estados Unidos pone a Guinea Ecuatorial en el nivel 2, por delincuencia y sanidad precaria (27/10/2025). El Reino Unido no desaconseja ninguna zona (página vigente el 24/12/2026).</li>",
+     "depois": "<li class=\"ds-li\">Estados Unidos pone a Guinea Ecuatorial en el nivel 2, por delincuencia y sanidad precaria (27/10/2025). El Reino Unido no desaconseja ninguna zona (página vigente el 24/12/2026).</li><li class=\"ds-li\">La cima pasa de 3.000 metros y todo cambia en menos de una hora de coche: hace frío, con nubes, viento y lluvia. Hay que llevar abrigo, impermeable y ropa seca. A esa altura el cuerpo puede sentir el mal de altura, según los CDC de Estados Unidos: con dolor de cabeza fuerte, náuseas o falta de aire, hay que bajar enseguida. De julio a enero es temporada de lluvias en Bioko, y las inundaciones pueden dejar intransitables carreteras del país, advierte Canadá.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Avisos de seguridad y reglas de vacunas verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Avisos de seguridad y reglas de vacunas verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Bioko Norte (minas en Rebola, Baney y el valle de Moka)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Bioko Norte (minas en Rebola, Baney y el valle de Moka)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viajes a gran altitud, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/equatorial-guinea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Guinea Ecuatorial (actualizado el 8/9/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26e33e419c6557d9a44cf6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pico-basile",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "c083b898e582268aaa7f9771c6a563491dec679edb0c589259ecb07f8934318a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Les États-Unis placent la Guinée équatoriale au niveau 2, en raison de la criminalité et de la faiblesse des soins (27/10/2025). Le Royaume-Uni ne déconseille aucune zone (page en vigueur le 24/12/2026).</li>",
+     "depois": "<li class=\"ds-li\">Les États-Unis placent la Guinée équatoriale au niveau 2, en raison de la criminalité et de la faiblesse des soins (27/10/2025). Le Royaume-Uni ne déconseille aucune zone (page en vigueur le 24/12/2026).</li><li class=\"ds-li\">Le sommet dépasse 3 000 mètres et tout change en moins d’une heure de route : il fait froid, avec nuages, vent et pluie. Emportez manteau, vêtement de pluie et tenue sèche. À cette hauteur, le corps peut ressentir le mal des montagnes, selon les CDC des États-Unis : en cas de fort mal de tête, de nausées ou d’essoufflement, redescendez aussitôt. De juillet à janvier, c’est la saison des pluies à Bioko, et les inondations peuvent rendre des routes du pays impraticables, avertit le Canada.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis de sécurité et règles vaccinales vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis de sécurité et règles vaccinales vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Bioko Norte (mines à Rebola, Baney et dans la vallée de Moka)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Bioko_Norte\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, Bioko Norte (mines à Rebola, Baney et dans la vallée de Moka)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), voyage en haute altitude, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/equatorial-guinea\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Guinée équatoriale (mis à jour le 8/9/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

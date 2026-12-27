@@ -1,0 +1,91 @@
+YA VIVISTE LA AVENTURA.
+La World Adventure Society quiere que nunca se pierda.
+
+Hola, {{ contact.FIRSTNAME|default:"explorador" }},
+
+Las fotos se quedan en un disco. El diario, en un cajón. Y lo que viviste se sigue contando solo a quienes están cerca.
+
+La World Adventure Society quiere cambiar eso. Damos a cada explorador un lugar permanente para su historia, en inglés, francés, español y portugués.
+
+Esta es tu invitación a entrar en el equipo de Exploradores WAS.
+
+QUIERO SER EXPLORADOR WAS
+Escribe a news@worldadventuresociety.org
+Asunto: Quiero ser Explorador WAS
+
+---
+
+LO QUE PASA A SER TUYO
+
+- Tu página
+  Tus historias, tu línea de tiempo, tus libros y tus películas, reunidos en un solo lugar.
+- Tu mapa
+  Todos tus grandes viajes, trazados en el mapa de la WAS.
+- Tus galerías
+  Tus expediciones contadas en fotografía.
+- Tu página de autor, con blog (pronto)
+  Relatos, investigaciones, ensayos y lo que pasa entre bastidores, publicados por ti, sobre los temas de la WAS.
+- Tu obra en la Biblioteca
+  Tus libros y películas, con enlace para comprarlos o verlas.
+- Tu próxima expedición
+  Contada en noticia, reportaje, entrevista y galería.
+
+---
+
+TU PARTE: MANTENER VIVA ESA HISTORIA
+
+Tu página vive de lo que tú aportas. El compromiso de quien entra es enviar el material (fotos, relatos, fechas, libros, películas) y mantener la página al día, para compartir tus hazañas con nuestra sociedad. No hay calendario: una vez al mes o una vez al año, siempre que hagas algo relevante.
+
+Y cuanto más la actualizas, más se une tu página al resto del portal: a la guía del lugar, al mapa, a la Biblioteca, a los reportajes, a los grandes exploradores. Cada enlace es un camino más hacia ti.
+
+---
+
+JUNTO A LOS GRANDES EXPLORADORES DE TODOS LOS TIEMPOS
+
+Tu página se une a la de ellos siempre que las historias se cruzan: el mismo lugar, la misma fecha, la misma hazaña, el mismo tema. A eso lo llamamos lazos de aventura.
+
+El mismo océano: Thor Heyerdahl y Beto Pandiani
+Heyerdahl cruzó el Pacífico en la balsa Kon-Tiki, en 1947. Beto atravesó el Pacífico Sur en un barco abierto.
+
+El mismo paso: Roald Amundsen y Igor Bely
+Amundsen fue el primero en atravesar el Paso del Noroeste, de 1903 a 1906. En 2022, Igor navegó por él hasta Arctic Bay, en un catamarán sin cabina.
+
+El mismo horizonte: Yuri Gagarin y Marcos Palhares
+Gagarin fue el primer ser humano en el espacio, en 1961. Marcos se prepara para ir hasta allí.
+
+---
+
+LAS HERRAMIENTAS NUEVAS LLEGAN PRIMERO A TI
+
+La WAS va a crear herramientas para expediciones de documentación, fotografía, ciencia e historia. Los exploradores las usan antes que nadie y ayudan a construirlas.
+
+AYUDAS A DECIDIR LA PRÓXIMA DÉCADA Y EL PRÓXIMO SIGLO
+
+Quien entra en el equipo de exploradores pasa a formar parte del Consejo Consultivo de la WAS y ayuda a definir lo que serán el portal y la propia WAS.
+
+LO QUE ES TUYO SIGUE SIENDO TUYO
+
+Tus fotos, tus textos y tus películas siguen siendo tuyos. Y tu página solo se publica cuando tú la apruebas.
+
+---
+
+Amundsen, Shackleton y Cousteau dejaron el registro que su tiempo permitía.
+Hagamos el del nuestro.
+
+QUIERO SER EXPLORADOR WAS
+Escribe a news@worldadventuresociety.org
+Asunto: Quiero ser Explorador WAS
+
+Leer la invitación completa: 
+[LINK-DO-CONVITE]
+
+El nuevo portal de la WAS abre el 31 de diciembre de 2026, a las 20:59, hora de Brasilia (23:59 UTC).
+
+---
+Recibes esta invitación porque tu nombre está entre los contactos de la World Adventure Society.
+
+Cancelar la suscripción: 
+{{ unsubscribe }}
+
+World Adventure Society
+[ENDEREÇO DA WAS]

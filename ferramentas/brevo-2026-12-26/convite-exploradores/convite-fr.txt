@@ -1,0 +1,91 @@
+L’AVENTURE, VOUS L’AVEZ VÉCUE.
+La World Adventure Society veut qu’elle ne se perde jamais.
+
+Bonjour {{ contact.FIRSTNAME|default:"explorateur" }},
+
+Les photos restent sur un disque dur. Le carnet, dans un tiroir. Et ce que vous avez vécu ne se raconte encore qu’à vos proches.
+
+La World Adventure Society veut changer cela. Nous offrons à chaque explorateur un lieu permanent pour son histoire, en anglais, en français, en espagnol et en portugais.
+
+Voici votre invitation à rejoindre l’équipe des Explorateurs WAS.
+
+JE VEUX DEVENIR EXPLORATEUR WAS
+Écrivez à news@worldadventuresociety.org
+Objet : Je veux devenir Explorateur WAS
+
+---
+
+CE QUI DEVIENT LE VÔTRE
+
+- Votre page
+  Vos histoires, votre chronologie, vos livres et vos films, réunis en un seul lieu.
+- Votre carte
+  Tous vos grands voyages, tracés sur la carte de la WAS.
+- Vos galeries
+  Vos expéditions racontées en photographies.
+- Votre page d’auteur, avec un blog (bientôt)
+  Récits, recherches, essais et coulisses, publiés par vous, sur les thèmes de la WAS.
+- Votre œuvre dans la Bibliothèque
+  Vos livres et vos films, avec un lien pour les acheter ou les regarder.
+- Votre prochaine expédition
+  Suivie en actualité, en reportage, en interview et en galerie.
+
+---
+
+VOTRE PART : GARDER CETTE HISTOIRE VIVANTE
+
+Votre page vit de ce que vous y apportez. L’engagement de ceux qui nous rejoignent : envoyer le matériel (photos, récits, dates, livres, films) et tenir la page à jour, pour partager vos exploits avec notre société. Pas de calendrier : une fois par mois ou une fois par an, chaque fois que vous faites quelque chose de marquant.
+
+Et plus vous l’actualisez, plus votre page se relie au reste du portail : le guide du lieu, la carte, la Bibliothèque, les reportages, les grands explorateurs. Chaque lien est un chemin de plus vers vous.
+
+---
+
+AUX CÔTÉS DES GRANDS EXPLORATEURS DE TOUS LES TEMPS
+
+Votre page se relie à la leur chaque fois que les histoires se croisent : le même lieu, la même date, le même exploit, le même thème. Nous appelons cela des liens d’aventure.
+
+Le même océan : Thor Heyerdahl et Beto Pandiani
+Heyerdahl a traversé le Pacifique sur le radeau Kon-Tiki, en 1947. Beto a traversé le Pacifique Sud dans un bateau ouvert.
+
+Le même passage : Roald Amundsen et Igor Bely
+Amundsen a été le premier à franchir le passage du Nord-Ouest, de 1903 à 1906. En 2022, Igor y a navigué jusqu’à Arctic Bay, sur un catamaran sans cabine.
+
+Le même horizon : Youri Gagarine et Marcos Palhares
+Gagarine a été le premier être humain dans l’espace, en 1961. Marcos se prépare à y aller.
+
+---
+
+LES NOUVEAUX OUTILS ARRIVENT D’ABORD CHEZ VOUS
+
+La WAS va créer des outils pour les expéditions de documentation, de photographie, de science et d’histoire. Les explorateurs les utilisent avant tout le monde et aident à les construire.
+
+VOUS AIDEZ À DÉCIDER DE LA PROCHAINE DÉCENNIE ET DU PROCHAIN SIÈCLE
+
+Toute personne qui rejoint l’équipe des explorateurs entre au Conseil consultatif de la WAS et aide à définir ce que deviendront le portail et la WAS elle-même.
+
+CE QUI EST À VOUS RESTE À VOUS
+
+Vos photos, vos textes et vos films restent les vôtres. Et votre page n’est mise en ligne qu’après votre accord.
+
+---
+
+Amundsen, Shackleton et Cousteau ont laissé la trace que leur époque permettait.
+Laissons celle de la nôtre.
+
+JE VEUX DEVENIR EXPLORATEUR WAS
+Écrivez à news@worldadventuresociety.org
+Objet : Je veux devenir Explorateur WAS
+
+Lire l’invitation complète : 
+[LINK-DO-CONVITE]
+
+Le nouveau portail de la WAS ouvre le 31 décembre 2026 à 20 h 59, heure de Brasília (23 h 59 UTC).
+
+---
+Vous recevez cette invitation parce que votre nom figure parmi les contacts de la World Adventure Society.
+
+Se désinscrire : 
+{{ unsubscribe }}
+
+World Adventure Society
+[ENDEREÇO DA WAS]
