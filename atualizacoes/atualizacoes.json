@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T07:50:02Z",
+ "at": "2026-12-27T13:36:20Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 6,
+ "hoje": 7,
  "dias": {
-  "2026-12-27": 6,
+  "2026-12-27": 7,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -66,6 +66,14 @@
    "secao": "Destinos",
    "titulo": "Oymyakon",
    "link": "https://was-mirror.webflow.io/destinations/oymyakon",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Mapa da aventura, globo, linha do…",
+   "titulo": "A descoberta da Terra de Francisco José",
+   "link": "https://was-mirror.webflow.io/destinations/franz-josef-land",
    "publicado": false
   },
   {
@@ -330,14 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "York",
    "link": "https://was-mirror.webflow.io/explorers/york",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Fanny Bullock Workman",
-   "link": "https://was-mirror.webflow.io/explorers/fanny-bullock-workman",
    "publicado": false
   }
  ]
