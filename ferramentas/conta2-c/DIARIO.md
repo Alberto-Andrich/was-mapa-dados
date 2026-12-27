@@ -4,23 +4,23 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 ## Situação
 | Item | Lote | Situação |
 |---|---|---|
-| scott | 1 | enviado (RETORNO-1) |
-| nilo | 1 | enviado (RETORNO-1) |
-| machupicchu | 1 | enviado (RETORNO-1) |
-| evolucao | 1 | enviado (RETORNO-1) |
-| voltaaomundo | 2 | enviado (RETORNO-2) |
-| pirireis | 2 | enviado (RETORNO-2) |
-| gusmao | 2 | enviado (RETORNO-2) |
-| cerrotorre | 2 | enviado (RETORNO-2) |
-| mapavinland | 3 | enviado (RETORNO-3) |
-| primeirosamericanos | 3 | enviado (RETORNO-3) |
+| scott | 1 | entregue; a Conta 1 já pegou |
+| nilo | 1 | entregue; a Conta 1 já pegou |
+| machupicchu | 1 | entregue; a Conta 1 já pegou |
+| evolucao | 1 | entregue; a Conta 1 já pegou |
+| voltaaomundo | 2 | entregue; a Conta 1 já pegou |
+| pirireis | 2 | entregue; a Conta 1 já pegou |
+| gusmao | 2 | entregue; a Conta 1 já pegou |
+| cerrotorre | 2 | entregue; a Conta 1 já pegou |
+| mapavinland | 3 | entregue; a Conta 1 já pegou |
+| primeirosamericanos | 3 | entregue; a Conta 1 já pegou |
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
-| grafton | B | pronto |
-| polaris | B | pronto |
-| kodayu | B | pronto |
-| wager | B | pronto |
-| karluk | B | pronto |
-| jessop | B | pronto |
+| grafton | B | enviado (RETORNO-4) |
+| polaris | B | enviado (RETORNO-4) |
+| kodayu | B | enviado (RETORNO-4) |
+| wager | B | enviado (RETORNO-4) |
+| karluk | B | enviado (RETORNO-4) |
+| jessop | B | enviado (RETORNO-4) |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -103,3 +103,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h02: kodayu: segunda leitura por EE, PODE. Mastro foi cortado, não levado; a filha do chefe morta em Amchitka ganhou o nome, Oniinshi. Onze nomes japoneses sem leitura confirmada, e o texto avisa.
 - 27/12 14h05: wager: segunda leitura por FF, PODE. Quem mandou Olleta buscar Hamilton foi o governador de Chiloé; entrou uma linha sobre os kawésqar de hoje; o 137 foi confirmado em página chilena de 30/06/2026. Ficou fora a acusação de Byron contra Olleta, palavra de um só.
 - 27/12 14h05: as 6 histórias dos Sobreviventes prontas, todas com confere.py OK e PODE. FOTOS.md e SEGUNDA-LEITURA.md gerados. Falta só a resposta do Alberto sobre a foto do Polaris; depois sai o prompt de retorno único.
+- 27/12 14h08: Alberto autorizou a foto do grupo do Polaris com as crianças. Virou a abertura; imagem e licença conferidas pela conversa principal.
+- 27/12 14h09: visto no GitHub: a Conta 1 já pegou os 10 casos do Tribunal; 8 estão no ar e 2 no lote 3 dela, com Monte Verde em correção. O prompt de retorno não pede nada disso de novo.
+- 27/12 14h09: RETORNO-4 gravado: é o prompt único, no lugar do 1, 2 e 3.
