@@ -79,6 +79,7 @@ export const linguaDoPais = (pais, al = '') => Object.hasOwn(DUAS, pais) ? doApa
 // Páginas que o índice da busca só achou em português: ficam sem hreflang até alguém conferir as outras línguas. Conferida: tirar o nome daqui.
 const SO_PT = /^\/historias\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vida|onca-pintada)$/;
 const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
+const CAPA_GALERIA = { 'leonardo-papini': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-02-arco-iris-na-trindade-1600.webp' }; // 27/12/2026: galerias sem campo de imagem no CMS
 // páginas de sistema e de uso interno: fora do mapa do site e sem hreflang
 const SEM_MAPA = /^(?:\/(?:en|es|fr))?\/(?:departamentos|especialidades-do-staff|site-styles|product|checkout|order-confirmation|paypal-checkout|search|reframe|photo-sheet-internal|folha-de-fotos-uso-interno|places-data|dados-lugares|em-breve-[a-z0-9]+|401|404)(?:\/|$)/;
 // 3) Fichas da equipe que só têm o nome (Alberto, 26/12/2026, 07h16): abertas às pessoas, fora do Google e do mapa do site.
@@ -281,7 +282,7 @@ export function completa(r, url, ensaio, rss) {
       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd(ld)) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
       .on('a[data-was-rss]', { element(e) { if (!rss) { e.remove(); return; } const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); e.setAttribute('href', (m ? '/' + m[1] : '') + '/rss.xml'); } }) // 26/12/2026: ícone do RSS no rodapé leva ao da língua da página; com o RSS desligado, o ícone some
       .on('img', altDaFoto(url)).on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
-      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (rss) f.before(rede(() => rss.etiqueta(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + FOTO_PADRAO + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
+      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (rss) f.before(rede(() => rss.etiqueta(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + (CAPA_GALERIA[(url.pathname.match(/\/galerias\/([^\/]+)\/?$/) || [])[1]] || FOTO_PADRAO) + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }
 }
