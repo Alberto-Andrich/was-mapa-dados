@@ -1,18 +1,18 @@
 {
- "gerado": "2026-12-27T14:30+00:00",
+ "gerado": "2026-12-27T17:03+00:00",
  "status": {
-  "sd-sci": "ok 37 de 60",
-  "sd-env": "ok 28 de 60",
+  "sd-sci": "ok 39 de 60",
+  "sd-env": "ok 29 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 23 de 30",
+  "deeperblue": "ok 24 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 6 de 60",
+  "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
   "explorersweb": "ok 18 de 63",
@@ -20,6 +20,42 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "397a9a2893",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Philippine Lawmakers Seek Investigation Into Sea Turtle Deaths As Toll Reaches 272",
+   "link": "https://www.deeperblue.com/philippine-lawmakers-seek-investigation-into-sea-turtle-deaths-as-toll-reaches-272/",
+   "data": "2026-12-27T16:53:48+00:00",
+   "desc": "Lawmakers in the Philippines House of Representatives and the Senate are calling for an investigation into the cause of the deaths of sea turtles off the country's coast, as the toll has reached 272.",
+   "img": ""
+  },
+  {
+   "id": "3f04a29fe8",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+   "data": "2026-12-27T15:36:54+00:00",
+   "desc": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially rewriting part of Iberia’s prehistoric history.",
+   "img": ""
+  },
+  {
+   "id": "113b7943aa",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "The Moon may be hiding 100 million years of exploding stars",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+   "data": "2026-12-27T15:12:28+00:00",
+   "desc": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by distant supernovas. Successfully tested against lunar samples collected during NASA’s Apollo missions, the model accurate",
+   "img": ""
+  },
   {
    "id": "08b77a60ad",
    "feed": "deeperblue",
@@ -30,6 +66,18 @@
    "link": "https://www.deeperblue.com/diving-a-pristine-patagonia-kelp-forest-an-ocean-unknown-film/",
    "data": "2026-12-27T14:00:00+00:00",
    "desc": "Dr. Shireen Rahimi dives a Patagonia kelp forest with two marine biologists in a 27-minute National Geographic film.",
+   "img": ""
+  },
+  {
+   "id": "51b592e73d",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Human skin inspires an ingenious new coating that fights fire and repels water",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+   "data": "2026-12-27T11:04:16+00:00",
+   "desc": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
    "img": ""
   },
   {
@@ -1798,7 +1846,7 @@
   },
   {
    "id": "3cc2202b04",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1843,18 +1891,6 @@
    "data": "2026-12-16T17:28:18+00:00",
    "desc": "The 42-year-old Polish alpinist has just climbed 7,126m Himlung in high winds and winter temperatures, completely on his own.",
    "img": ""
-  },
-  {
-   "id": "462101fd6d",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "OSIRIS-APEX Sees Earth from a Distance",
-   "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
-   "data": "2026-12-16T16:56:00+00:00",
-   "desc": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
   },
   {
    "id": "3cc6f2eff8",
