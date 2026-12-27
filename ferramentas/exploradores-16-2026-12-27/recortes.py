@@ -10,7 +10,8 @@ LISTA = [
  ('Frederick_Buxton_Abbega_and_James_Henry_Dorugu-4650f3e0', (68, 142, 900, 1242), 'abbega-dorugu-1868-recorte'),
  ('Crules__i_e__Cruls__-_btv1b53100783s-1a30a718', (102, 152, 1506, 2108), 'luiz-cruls-nadar-recorte'),
  ('Marianne_North_in_Mrs_Cameron_s_house_in_Ceylon__by_Julia_Ma-fcf58e4c', (30, 125, 1570, 1896), 'marianne-north-cameron-1877-recorte'),
- ('Tahuata_CoteHapatoni_20061113-1151c2d5', (391, 0, 1389, 499), 'tahuata-hapatoni-2006-recorte')]
+ ('Tahuata_CoteHapatoni_20061113-1151c2d5', (391, 0, 1389, 499), 'tahuata-hapatoni-2006-recorte'),
+ ('Wilhelm_von_R_mann_-_Prinzessin_Therese_von_Bayern-5926a9de', (0, 0, 1521, 1014), 'therese-bayern-ruemann-recorte')]
 def main(saida):
     for k, cx, nova in LISTA:
         im = Image.open(f'{H}{k}-1600.webp').convert('RGB').crop(cx)

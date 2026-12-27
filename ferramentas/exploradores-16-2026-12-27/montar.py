@@ -18,7 +18,7 @@ def existe(k, w=1600): return os.path.exists(f'{R}/v1/leves-h/{k}-{w}.webp')
 def nomes(q=QUAIS): return [n for l in q for n in CFG['lotes'][l]]
 
 def confere():
-    er = [x for x in lote.confere(cfg, Ps)]
+    er = [x for x in lote.confere(cfg, Ps) if not ('endereço já existe no site' in x and x.split()[0].rstrip(':') in CFG['lotes']['A'])]  # o lote A já está no ar
     for n, P in Ps.items():
         for cam, o in lote.textos(P):
             if '.mapa.spec' in cam: continue

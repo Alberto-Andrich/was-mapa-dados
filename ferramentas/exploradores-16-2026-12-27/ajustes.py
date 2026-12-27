@@ -74,6 +74,11 @@ def uemura(P):
     troca(m, 'es', 'la salida hacia el Polo Norte, que queda más allá del borde del mapa, y', 'la ida al Polo Norte y'); troca(m, 'fr', 'le départ pour le pôle Nord, situé au-delà du bord de la carte, et', 'la route du pôle Nord et')
 def north(P): recorte(P, 0)
 def therese(P):
+    # 27/12/2026, 21h: busto dela em domínio público, no lugar da paisagem do rio Doce (pedido do Alberto: "tenta achar alguma coisa")
+    P['foto'] = dict(alt=L('Busto em mármore claro de uma mulher de perfil, com o cabelo preso no alto, gola de babado e um laço no peito', 'Pale marble bust of a woman in profile, with her hair pinned up, a ruffled collar and a bow on her chest', 'Busto de mármol claro de una mujer de perfil, con el pelo recogido en alto, cuello de volantes y un lazo en el pecho', 'Buste en marbre clair d’une femme de profil, cheveux relevés, col à volants et nœud sur la poitrine'),
+      cap=L('Teresa da Baviera num busto do escultor Wilhelm von Rümann (1850 a 1906). Domínio público, via Wikimedia Commons.', 'Therese of Bavaria in a bust by the sculptor Wilhelm von Rümann (1850–1906). Public domain, via Wikimedia Commons.', 'Teresa de Baviera en un busto del escultor Wilhelm von Rümann (1850-1906). Dominio público, vía Wikimedia Commons.', 'Thérèse de Bavière, buste du sculpteur Wilhelm von Rümann (1850-1906). Domaine public, via Wikimedia Commons.'))
+    P['creditos'][0] = dict(txt=L('Busto de Teresa da Baviera, de Wilhelm von Rümann. Domínio público.', 'Bust of Therese of Bavaria, by Wilhelm von Rümann. Public domain.', 'Busto de Teresa de Baviera, de Wilhelm von Rümann. Dominio público.', 'Buste de Thérèse de Bavière, par Wilhelm von Rümann. Domaine public.'), arquivo='Wilhelm von Rümann - Prinzessin Therese von Bayern.jpg')
+    recorte(P, 0)
     troca(P['headline'], 'pt', 'Therese da Baviera', 'Teresa da Baviera')
     a = P['mapa']['alt']; troca(a, 'pt', 'linha tracejada', 'linha'); troca(a, 'en', 'a dashed line', 'a line'); troca(a, 'es', 'una línea discontinua', 'una línea'); troca(a, 'fr', 'une ligne en pointillé', 'une ligne')
     m = P['mapa']['txt']
