@@ -12,3 +12,4 @@ Worker **separado** do site (`was-certificados`). Nome, e-mail, telefone, PDF, a
 - `keep_names: false` no wrangler.jsonc é obrigatório: o programa do painel vai como texto para o navegador.
 - Não apagar o binding `COFRE` nem a migração: é onde estão os dados.
 - Teste local: copiar a pasta para fora do repositório, criar `.dev.vars` com os segredos falsos e `BREVO_URL`, rodar `npx wrangler dev`.
+- Entrada automática (`/entrada/estado|lista|pdf/NNN`, cabeçalho Bearer): só com o interruptor do painel ligado. Chave perdida: gerar outra e trocar a impressão ENTRADA em cofre.js.

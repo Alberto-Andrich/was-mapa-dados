@@ -22,6 +22,9 @@ export function acha(lista, escrito) {
   return c.length === 1 ? c[0].n : null;
 }
 
+// Entrada automática: aqui fica só a impressão digital (SHA-256) da chave, que é aleatória, de 256 bits; a chave nunca entra no repositório
+const ENTRADA = '665b02dc6c54319c4576941cb6b7c3137dd85148c6e3fba16c9d99c02e5954f9';
+
 export class Cofre extends DurableObject {
   constructor(ctx, env) {
     super(ctx, env); this.sql = ctx.storage.sql; this.freio = new Map(); this.erros = [];
@@ -52,6 +55,16 @@ export class Cofre extends DurableObject {
   }
   async vale(f) { if (!f || !this.env.SENHA_PAINEL) return false; const r = this.um('SELECT fim FROM sessao WHERE h=?', await sha(f + this.env.SENHA_PAINEL)); return !!r && r.fim > Date.now(); }
   async sai(f) { this.sql.exec('DELETE FROM sessao WHERE h=?', await sha(f + this.env.SENHA_PAINEL)); }
+
+  // ---------- entrada automática (só funciona com o interruptor do painel ligado) ----------
+  // põe e troca nome e PDF; não vê e-mail nem telefone, não envia nada, não apaga nada
+  async entrada(k, oque, n, x) {
+    if (this.ajuste('entrada', '') !== '1') return { erro: 'entrada automática desligada no painel', st: 403 };
+    if (await sha(String(k || '')) !== ENTRADA) return { erro: 'chave errada', st: 401 };
+    if (oque === 'lista') return this.importa((Array.isArray(x) ? x : []).map(({ n, nome, lingua, apelido, mem, lista, porque }) => ({ n, nome, lingua, apelido, mem, lista, porque })));
+    if (oque === 'pdf') return this.guardaPdf(n, x);
+    return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,pdf IS NOT NULL pdf FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
+  }
 
   // ---------- página pública ----------
   async pede({ nome, email, news, ip, lingua, base }) {
@@ -111,7 +124,7 @@ export class Cofre extends DurableObject {
   // ---------- painel ----------
   estado(base) {
     const aberto = Date.now() >= ABERTURA ? 1 : 0;
-    return { agora: Date.now(), base, hoje: this.hoje(), limite: this.limite(), brevo: !!this.env.BREVO_API_KEY, remetente: this.ajuste('remetente', 'news@worldadventuresociety.org'),
+    return { agora: Date.now(), base, hoje: this.hoje(), limite: this.limite(), entrada: this.ajuste('entrada', '') === '1', brevo: !!this.env.BREVO_API_KEY, remetente: this.ajuste('remetente', 'news@worldadventuresociety.org'),
       zap: Object.fromEntries(Object.keys(ZAP).map(k => [k, this.ajuste('zap-' + k, '') || ZAP[k]])), portal: Object.fromEntries(Object.entries(PORTAL).map(([k, v]) => [k, v[aberto]])),
       pessoas: this.sql.exec('SELECT * FROM pessoa ORDER BY n').toArray(), pedidos: this.sql.exec('SELECT * FROM pedido ORDER BY id DESC LIMIT 2000').toArray(), historia: this.sql.exec('SELECT * FROM historia ORDER BY id DESC LIMIT 300').toArray() };
   }
@@ -163,6 +176,7 @@ export class Cofre extends DurableObject {
   ajusta(k, v) {
     if (/^zap-(pt|en|es|geral)$/.test(k)) v = String(v || '').slice(0, 4000);
     else if (k === 'limite') { v = String(Math.max(0, Math.min(100000, Math.round(Number(v)) || 0))); }
+    else if (k === 'entrada') v = v ? '1' : '';
     else if (k === 'remetente') { v = corta(v, 160).toLowerCase(); if (!/^[^\s@]+@worldadventuresociety\.org$/.test(v)) throw new Error('use um endereço @worldadventuresociety.org'); }
     else throw new Error('ajuste desconhecido');
     this.sql.exec('INSERT INTO ajuste VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', k, v);

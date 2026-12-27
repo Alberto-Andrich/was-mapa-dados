@@ -44,9 +44,15 @@ export default {
         if (m === 'POST' && daqui && parte === 'abriu') { await cofre.abriu(cod); return js({ ok: 1 }); }
         if (m === 'POST' && daqui && parte === 'corrigir') { const t = await req.text(); if (t.length > 2000) return js({ erro: 1 }, 413); const f = JSON.parse(t), ok = await cofre.corrige({ codigo: cod, texto: f.texto, email: f.email, ip }); return js(ok ? { ok: 1 } : { erro: 1 }, ok ? 200 : 400); }
       }
+      const e = p.match(/^\/entrada\/(estado|lista|pdf)(?:\/(\d{3,5}))?$/);
+      if (e && m === ({ estado: 'GET', lista: 'POST', pdf: 'PUT' })[e[1]]) {
+        if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'grande demais' }, 413);
+        const k = (req.headers.get('authorization') || '').replace(/^Bearer /, ''); if (!/^[a-f0-9]{64}$/.test(k)) return js({ erro: 'chave errada' }, 401);
+        const r = await cofre.entrada(k, e[1], e[2], e[1] === 'lista' ? await req.json() : e[1] === 'pdf' ? await req.arrayBuffer() : null); return js(r, r.erro ? r.st || 400 : 200);
+      }
       if (p === '/painel' || p.startsWith('/painel/')) return await doPainel(req, env, cofre, url, p, m, daqui, base);
       return pagina(k => naoHa(lingua(req, url), k), 404);
-    } catch (e) { console.error(e?.name || 'erro'); return m === 'POST' || m === 'PUT' ? js({ erro: p.startsWith('/painel') ? String(e?.message || e).slice(0, 200) : 1 }, 400) : pagina(k => naoHa(lingua(req, url), k), 500); }
+    } catch (e) { console.error(e?.name || 'erro'); return m === 'POST' || m === 'PUT' ? js({ erro: /^\/(painel|entrada)/.test(p) ? String(e?.message || e).slice(0, 200) : 1 }, 400) : pagina(k => naoHa(lingua(req, url), k), 500); }
   }
 };
 
