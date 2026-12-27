@@ -8,10 +8,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | nilo | 1 | enviado (RETORNO-1) |
 | machupicchu | 1 | enviado (RETORNO-1) |
 | evolucao | 1 | enviado (RETORNO-1) |
-| voltaaomundo | 2 | escrevendo |
-| pirireis | 2 | escrevendo |
-| gusmao | 2 | escrevendo |
-| cerrotorre | 2 | escrevendo |
+| voltaaomundo | 2 | em conferência |
+| pirireis | 2 | em conferência |
+| gusmao | 2 | em conferência |
+| cerrotorre | 2 | em conferência |
 | mapavinland | 3 | na fila |
 | primeirosamericanos | 3 | na fila |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
@@ -54,3 +54,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h36: a conversa principal leu os 4 casos em português e trechos em en, es e fr. Trocou uma citação de Burton não vista no original por paráfrase (nilo, en) e uma frase torta em inglês (evolucao).
 - 27/12 12h36: criados junta.py, SEGUNDA-LEITURA.md e FOTOS.md. Lote 1 pronto. cerrotorre: escreve L.
 - 27/12 12h37: RETORNO-1 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 57262efde.
+- 27/12 12h40: pirireis escrito por J, monta.py OK. Recusou: archive.org (livro de McIntosh, não contornado); Wikisource e um artigo da Nature não abriram. Confere: M.
+- 27/12 12h42: cerrotorre escrito por L, monta.py OK. Recusou: PlanetMountain (não contornado). Falta melhor voz de Maestri: pedido ao leitor. Confere: N.
+- 27/12 12h46: voltaaomundo escrito por I e gusmao por K, os dois com monta.py OK. Recusaram: Berita Harian, OpenEdition, Unesco, Smithsonian (não contornados). Conferem: O = voltaaomundo, P = gusmao.
+- 27/12 12h46: já existe a ficha do Enrique em ferramentas/destinos/conta2/exploradores/enrique.py, ainda fora do ar. Quando entrar, ligar os dois.
+- 27/12 12h46: o leitor M (pirireis) parou à espera de permissão do Alberto. Avisado.
