@@ -80,3 +80,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h13: primeirosamericanos: segunda leitura feita por T, veredito PODE. Entrou a escavação de setembro de 2026 em Monte Verde, que o caso não tinha. Corrigidos: a posição de Eduardo Góes Neves, a data da separação genética e a crítica dos macacos-prego. A conversa principal leu o texto em português.
 - 27/12 13h13: complemento ao pedido 10: DADOS-VELHOS-2026-12-24.md para em agosto (falta a escavação de setembro) e a carta de 5/5/2026 é encabeçada por Michael Waters, não por Davis e Holliday.
 - 27/12 13h13: conferência final: os 10 casos com monta.py OK, nenhum título ou descrição repetido, nenhum endereço já em uso, nenhum contato pessoal na pasta. Lote 3 pronto. Tarefa A terminada.
+- 27/12 13h13: RETORNO-3 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 9d6a8ca27. Fila parada só à espera do sim do Alberto para os Sobreviventes.
