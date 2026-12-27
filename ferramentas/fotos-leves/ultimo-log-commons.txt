@@ -1,10 +1,38 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2135 erros: 0
-lista: 553; faltam: 4
-ok DeforestationBR163-f0541717 (1920, 1280)
+novas: 0 prontas: 2138 erros: 0
+lista: 584; faltam: 32
+ok 00_Rio_Trombetas-Reserva_Biol_gica_do_Trombetas-Par__-_foto_-6d60fc2e (1920, 1280)
+ok 1_-_General_C_ndido_Mariano_da_Silva_Rondon__comandante_em_c-3d2894fb (684, 452)
+ok Agust_n_Liz_rraga_signature_on_Temple_of_Three_Windows_of_Ma-341d7bbf (1500, 870)
+ok Aida-1903-1041fcdd (1920, 1849)
+ok Amir_Mehdi_-_Hunza_Mehdi-60c23c64 (626, 871)
+ok Dibujo_344__Mapa_Mundi_de_las_Indias_del_Per___con_la_divisi-f8ccfc8e (734, 530)
+ok Dinelli-skipper-2ffff312 (1920, 1280)
+ok Dinelli-skipper02-388a9510 (1920, 2880)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Guanaja_Honduras_-enhanced-1923bbeb (1200, 702)
-ok Ligar_Bay_and_Tata_Beach_2196-9a972f28 (1920, 1440)
-novas: 3 prontas: 2138 erros: 1
+ok Gedenkstein_von_Curt_Unckel_Nimuendaj_-c18c2dc9 (1920, 1440)
+ok Hidroavi_o_Jahu__1927_-16dd7366 (1748, 1065)
+ok JoaoRibeirodeBarros-7db0f04b (430, 538)
+ok KatiaMauriceKrafft-f7cbe3e8 (500, 306)
+ok Maeda_Park_Triangular_Prism_ac__3_-d3b7bf45 (1920, 1277)
+ok ManoelUrbano-30617577 (1000, 521)
+ERRO Maria Reiche 1986.jpg 'imageinfo'
+ok Maria_Reiche-8dc9618f (1920, 2880)
+ok Mrs__Oren_Root_LCCN2014692864-4063dad9 (1920, 1421)
+ok Octavie_Coudreau-2591fed4 (406, 572)
+ok POMA1105-df0c2c40 (767, 1130)
+ok Parque_Zoobot_nico_do_Museu_Paraense_Em_lio_Goeldi-01-8071385e (1920, 1430)
+ok Pinatubo_1991-06-12__USGS_-bbd9f9fa (1920, 1285)
+ok Retrato_de_Agustin_Lizarraga-1d2cc249 (1174, 1109)
+ok RioPurus-681c573 (1920, 1440)
+ok Ruhmeshalle_Muenchen_Therese_Prinzessin_v__Bayern_Forscherin-7ae2574c (1601, 2300)
+ok Statue_of_Tom_Crean__Anascaul_-_geograph_org_uk_-_5948631-574ebccb (1920, 1440)
+ok Tom_Crean__Scott_s_Antarctic_Expedition__c1911-efe55ba8 (1920, 2622)
+ok Uemura_plaque_Narsarsuaq-a596ed9a (1920, 1080)
+ok Unknown_-_Handprints_in_Ueno_Park__Tokyo_-_DSC07976-8f55d840 (1920, 2880)
+ok Unzen_pyroclastic_and_lahar_deposits-c25053f5 (800, 500)
+ok Wilhelm_von_R_mann_-_Prinzessin_Therese_von_Bayern-5926a9de (1521, 2331)
+ok _ndios_da_etnia_Bororo-Boe-27b34d41 (1920, 1300)
+novas: 30 prontas: 2168 erros: 2
