@@ -21,7 +21,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | wager | B | enviado (RETORNO-4) |
 | karluk | B | enviado (RETORNO-4) |
 | jessop | B | enviado (RETORNO-4) |
-| fim-do-mundo: fontes A, B, C, D | P2 | em conferência |
+| fim-do-mundo: fontes A, B, C, D | P2 | conferidas |
 | fim-do-mundo: texto v2 em português | P2 | na fila |
 | fim-do-mundo: en, es, fr | P2 | na fila |
 
@@ -113,3 +113,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h25: criada a pasta fim-do-mundo/ com cópia do texto e dos dados e as instruções. Conferem: A = capítulos 1 e 2 e fecho; B = 3 e 4; C = 5 e 7; D = 6, 8, 9 e linha do tempo.
 - 27/12 14h49: fim-do-mundo: partes A, B e D entregues (fontes abertas, correções e números). Falta a C. A conversa principal refez as contas de distância: batem com as da Conta 1.
 - 27/12 14h50: fim-do-mundo: parte C entregue. Erros graves achados nas quatro partes: duas Rachel misturadas em St. Kilda; hantavírus confirmado, não só suspeito; a tábua dos Turner não foi achada; cenas de Supai e Medog sem apoio na fonte. A conversa principal monta o texto v2.
+- 27/12 14h54: fim-do-mundo: TEXTO-PT-v2.md pronto, 2.992 palavras no corpo, sem marca [REPARO], com 143 fontes conferidas no fim. CONFERENCIA.md pronta. dados.json, textos.json (pt) e mapa.json corrigidos. gera.py testado numa cópia fora do repositório: as nove peças saem. Escrito pela conversa principal; correções das partes A a D.
+- 27/12 14h54: decisões: páginas que podem descrever o lugar de povos isolados ficam fora da lista de fontes do texto; "doenças" saiu do motivo do isolamento porque a fonte só fala em massacres; polo da Antártica fica em 903 km, com nota sobre a estação do busto.
+- 27/12 14h54: começam as traduções para inglês, espanhol e francês, um assistente por língua.
