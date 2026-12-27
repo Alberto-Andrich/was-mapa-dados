@@ -1,0 +1,86 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Alberto, 26/12/2026, 21h18: quem falou em 7.000 m foi o piloto. DEPOIS da fila respostas-1944-aconcagua-guia já gravada. SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aconcagua",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "34b74cda4a769b0178bfce1c7cd3ebafaec741d239ee66a2037f027057234a37"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "de um helicóptero de resgate que atingiu 7.000 metros de altitude durante o voo.",
+     "depois": "de um helicóptero de resgate que, segundo o piloto, Horacio Freschi, chegou a 7.000 metros de altitude durante o voo."
+    },
+    {
+     "antes": "de um helicóptero de resgate que atingiu 7.000 metros durante o voo, de frente para o cume, que tem 6.961 metros.",
+     "depois": "de um helicóptero de resgate, de frente para o cume, que tem 6.961 metros. Segundo o piloto, o helicóptero chegou a 7.000 metros durante o voo."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aconcagua",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "bc3623ab311d686a559f467fcedc73718d9fb2606fc50d0c74fe5e65562a2eba"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "from a rescue helicopter that reached an altitude of 7,000 metres during the flight.",
+     "depois": "from a rescue helicopter that, according to the pilot, Horacio Freschi, reached an altitude of 7,000 metres during the flight."
+    },
+    {
+     "antes": "of a rescue helicopter that reached 7,000 metres during the flight, facing the summit, which is 6,961 metres high.",
+     "depois": "of a rescue helicopter, facing the summit, which is 6,961 metres high. According to the pilot, the helicopter reached 7,000 metres during the flight."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aconcagua",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "9de6ac06fc385d22f164ac3f3f4343f71819c96d74a59f58551976c993386d1e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "desde un helicóptero de rescate que alcanzó los 7.000 metros de altitud durante el vuelo.",
+     "depois": "desde un helicóptero de rescate que, según el piloto, Horacio Freschi, llegó a 7.000 metros de altitud durante el vuelo."
+    },
+    {
+     "antes": "de un helicóptero de rescate que alcanzó los 7.000 metros durante el vuelo, frente a la cumbre, que está a 6.961 metros.",
+     "depois": "de un helicóptero de rescate, frente a la cumbre, que está a 6.961 metros. Según el piloto, el helicóptero llegó a 7.000 metros durante el vuelo."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aconcagua",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "c7d7067698788e2e5f93cdf1dd639e82535f1e78c818078034456aae4676d3ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "d’un hélicoptère de secours qui a atteint 7 000 mètres d’altitude pendant le vol.",
+     "depois": "d’un hélicoptère de secours qui, selon le pilote, Horacio Freschi, a atteint 7 000 mètres d’altitude pendant le vol."
+    },
+    {
+     "antes": "d’un hélicoptère de secours qui a atteint 7 000 mètres pendant le vol, face au sommet, qui culmine à 6 961 mètres.",
+     "depois": "d’un hélicoptère de secours, face au sommet, qui culmine à 6 961 mètres. Selon le pilote, l’hélicoptère a atteint 7 000 mètres pendant le vol."
+    }
+   ]
+  }
+ ]
+}
