@@ -42,8 +42,8 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 103 | **Alta** (até 29/12) | 26/12 21h18 | Marcos Palhares: lugar da foto das ruínas, foto certa do submergível, autor das duas | Mandar a mensagem (já escrita) e trazer a resposta |
 | 107 | **Alta** (até 29/12) | 26/12 22h10 | Arthur Simões: mensagem enviada. Falta a resposta (texto de "Um Amigo na Fronteira", data de "As Aparências Enganam", quem apertou o botão em "Nos Trilhos da Vida") | Trazer a resposta |
 | 108 | **Alta** (segunda, 28/12, 9h) | 26/12 22h10 | Eduardo Nery: mandar a autorização de uso de fotos e textos, para leitura jurídica (documento e mensagem prontos, no chat 80) | Mandar na segunda e trazer a resposta |
-| 110 | **Alta** | 26/12 22h15 | Thistlegorm: foto de abertura nova | Escolher entre as opções, ou mandar uma dele |
-| 111 | **Alta** | 26/12 22h35 | Reportagem de Baffin: revisar o texto e dizer se pede fotos aos dois | Ler o documento e responder |
+| 110 | **Alta** | 26/12 22h45 | Thistlegorm: escolher a foto de abertura entre A e F (folha entregue no chat 80; A = Descendiendo al Thistlegorm, B e C = Wikicomman 3 e 1, D = Aft view, E = stern gun, F = DD 09) | Só a letra |
+| 111 | **Alta** | 26/12 22h45 | Baffin: título e ícone aprovados. Faltam a revisão do texto e mandar a mensagem de fotos a Caleb e Henry | Avisar quando terminar de revisar |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
