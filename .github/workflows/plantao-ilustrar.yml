@@ -1,6 +1,7 @@
 # Plantão WAS (20/12/2026, chat "WAS Inicial 62"): imagens ilustrativas livres do Wikimedia Commons para as notas sem imagem
 # (ferramentas/plantao/ilustrar.py + ilustrar-termos.json), depois baixa as cópias leves para v1/plantao/img/ (imagens.py).
 # Disparar: gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/plantao-ilustrar.yml/dispatches -f ref=main
+# 26/12/2026: + galeria.py (fotos extras do carrossel, galeria-termos.json).
 # Desfazer: apagar este arquivo; tirar img/img_src/img_credito/img_ilustr das notas no notas.json.
 name: Plantao WAS ilustrar
 on:
@@ -9,6 +10,8 @@ on:
     paths:
       - 'ferramentas/plantao/ilustrar.py'
       - 'ferramentas/plantao/ilustrar-termos.json'
+      - 'ferramentas/plantao/galeria.py'
+      - 'ferramentas/plantao/galeria-termos.json'
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,6 +27,7 @@ jobs:
           pip install -q pillow
           python3 ferramentas/plantao/ilustrar.py
           python3 ferramentas/plantao/imagens.py
+          python3 ferramentas/plantao/galeria.py
       - name: Publicar
         run: |
           git config user.name "WAS plantao"
