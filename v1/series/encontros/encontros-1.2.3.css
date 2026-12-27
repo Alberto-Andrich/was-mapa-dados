@@ -1,0 +1,58 @@
+/* encontros 1.2.3 (2026-12-27): as regras de series-1.0.0.css (cartões da entrada) + o que é só desta série. Gerado por ferramentas/series/encontros/aprovados/molde/gera.py. Nunca editar: versão nova. */
+#casos a.ds-card{display:block;height:100%;text-decoration:none}
+#casos .w-dyn-item{min-width:0}
+#casos a.ds-card>.ds-card-img{background:#1c2330}
+#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{content:"";display:block;height:220px;background:#1c2330}
+#casos .w-dyn-empty{display:none}
+#casos a.ds-card:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
+html[data-tema="claro"] #casos a.ds-card:focus-visible{outline-color:#7a0d0d}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo{display:inline-block;margin:0 0 10px;padding:4px 10px;border-radius:4px;background:#3d4654!important;color:#fff!important;font:700 13px/1.35 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-aberto{background:#1f4e79!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-quase{background:#1f6b3a!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-disputa{background:#855400!important}
+.dw-btns .dw-btn{-webkit-user-select:none;user-select:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .dw-btns a.dw-btn:is(:hover,:focus-visible){background-color:#8f0000!important;color:#fff!important;filter:none!important}
+@media (max-width:767px){#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{height:200px}}
+/* ---- só da série Encontros ---- */
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo{display:inline-block;margin:0 8px 10px 0;padding:4px 10px;border-radius:4px;color:#fff!important;font:700 13px/1.35 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t0{background:#1f6b3a!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t1{background:#1f4e79!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t2{background:#6b3f7f!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t3{background:#8a3b12!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t4{background:#0f5f66!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t5{background:#3d4654!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t6{background:#5a2a2a!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-was{background:#8f0000!important}
+#was-encontros .en-selos{margin:0 0 6px}
+#was-encontros .en-fatos{margin:22px 0}
+#was-encontros .en-casa{margin-top:20px}
+#was-encontros .en-mais{max-width:820px;box-sizing:border-box;margin:0 auto 28px;padding-left:20px;line-height:1.5}
+#was-encontros .en-mais li{margin:0 0 4px;color:inherit}
+#was-encontros .en-mais a{display:inline-block;padding:9px 0}
+/* mapa: a caixa de espera tem as medidas do mapa pronto (mini-mapa v8): largura do bloco, 2/1 até 61.5vh (regra do site, medida na tela em 27/12); no celular, borda a borda, 4/5 até 78vh e a ficha embaixo.
+   A ficha (data-f) e a legenda das rotas (data-k) entram invisíveis, com o próprio texto, para o navegador guardar a altura certa em cada língua e largura. */
+#was-encontros .ds-fig-map{margin:0 0 28px;max-width:none!important}
+#was-encontros .ds-fig-map>figcaption{margin-top:10px}
+#was-encontros .wmm-espera:not(.wmm-on){display:flex;flex-direction:column}
+#was-encontros .wmm-espera>.wmm{flex:none}
+#was-encontros .wmm-espera:not(.wmm-on)::before{content:"";display:block;flex:none;box-sizing:border-box;width:100%;aspect-ratio:2/1;max-height:61.5vh;min-height:225px;margin:0;background:#0a1622;border:1px solid #1d2630}
+#was-encontros .wmm-espera>figcaption[data-k]::before{content:attr(data-k);content:attr(data-k) / "";display:block;visibility:hidden;box-sizing:border-box;height:34px;overflow:hidden}
+#was-encontros .wmm-espera>.wmm-key+figcaption::before{display:none!important}
+@media(max-width:701px){
+#was-encontros .wmm-espera:not(.wmm-on)::before{aspect-ratio:4/5;max-height:78vh;min-height:300px}
+#was-encontros .wmm-espera:not(.wmm-on)::after{content:attr(data-f);content:attr(data-f) / "";order:1;display:block;flex:none;box-sizing:border-box;width:100%;margin:0;padding:calc(36px + var(--en-g,0px)) 16px 79px;border:1px solid #1d2630;border-top:4px solid #b90000;background:#11161d;color:transparent;font-size:15px;line-height:1.55;white-space:pre-line;user-select:none}
+#was-encontros .wmm-espera:has(>.wmm-fw.baixo:empty)::after{content:attr(data-f);content:attr(data-f) / "";order:1;display:block;flex:none;box-sizing:border-box;width:100%;margin:0;padding:calc(36px + var(--en-g,0px)) 16px 79px;border:1px solid #1d2630;border-top:4px solid #b90000;background:#11161d;color:transparent;font-size:15px;line-height:1.55;white-space:pre-line;user-select:none}
+#was-encontros .wmm-espera:has(>.wmm-fw.baixo:empty){display:flex;flex-direction:column}
+#was-encontros .wmm-espera:has(>.wmm-fw.baixo:empty)>.wmm-fw{display:none}
+#was-encontros .wmm-espera>:is(figcaption,.wmm-key){order:2}
+#was-encontros .wmm-espera>figcaption[data-k]::before{height:auto;padding:10px 2px 0;font-size:12.5px;line-height:23px;white-space:pre-line}
+}
+@media(max-width:600px){
+#was-encontros .wmm-espera:not(.wmm-on)::before{width:100vw;margin-left:calc(50% - 50vw);border-left:0;border-right:0}
+#was-encontros .wmm-espera::after{width:100vw!important;margin-left:calc(50% - 50vw)!important;border-left:0!important;border-right:0!important}
+}
+#was-encontros .wmm-nao{padding:28px 24px;border:1px solid #39434f;border-radius:5px;background:#1a212b;text-align:center}
+#was-encontros .wmm-nao p{margin:0 0 18px;color:#e9ecef}
+#was-encontros .wmm-nao a{display:inline-block;padding:10px 20px;border-radius:5px;background:#b90000;color:#fff;text-decoration:none;font-weight:600}
+#was-encontros a:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
+html[data-tema="claro"] #was-encontros a:focus-visible{outline-color:#7a0d0d}

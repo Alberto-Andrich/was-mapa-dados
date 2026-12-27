@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Molde da série Encontros (27/12/2026). O texto mora no Worker; o Webflow guarda só o endereço, o título, o SEO e o cartão.
-Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9] [--leva=1.2.2]
+Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9] [--leva=1.2.3]
 Lê ../historias/*.py, na ordem de PRONTAS.
 Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
 Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
@@ -46,7 +46,7 @@ PRONTAS=[
  'orundellico_wulaia',       # leitura recomendada: Comunidade Indígena Yagán de Bahía Mejillones
  'panara_villas_boas',       # leitura recomendada: Associação Iakiô, do povo Panará (a WAS não conhece ninguém)
 ]
-LEVAS={'1.2.2':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.2 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.2/, sem tocar na 1.1.0
+LEVAS={'1.2.3':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.3 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.3/, sem tocar na 1.1.0
 LEVA=next((a.split('=')[1] for a in sys.argv if a.startswith('--leva=')),'')
 if LEVA: PRONTAS+=LEVAS[LEVA]; VER=LEVA; SAI=f'{B}/v1-novos-{LEVA}/series/encontros'
 PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]

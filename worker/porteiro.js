@@ -349,6 +349,7 @@ const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z
 // O perfil ficou completo? Apagar a linha dele e subir. Todos de volta: deixar a lista vazia, {}. Guia: ferramentas/perfis-lancamento-2026-12-26/ESCONDER.md
 const PERFIS_FORA = new Map(Object.entries({
   'aventureiros-e-exploradores/karina-oliani': '/world/explorers-and-adventurers',
+  'staff/karina-oliani': '/world/explorers-and-adventurers',   // 27/12/2026, 20h17: ficha escondida a pedido do Alberto
   'aventureiros-e-exploradores/maximo-kausch': '/world/explorers-and-adventurers',
   'aventureiros-e-exploradores/max-fercondini': '/world/explorers-and-adventurers',
 }));
