@@ -1,6 +1,102 @@
 {
- "atualizado": "2026-12-26T21:20+00:00",
+ "atualizado": "2026-12-27T09:06+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-27-1831",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n727",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-27T03:06:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 195 anos: O HMS Beagle parte de Plymouth com Charles Darwin a bordo, na viagem que mudaria a biologia",
+     "resumo": [
+      "27 de dezembro de 1831. O HMS Beagle parte de Plymouth com Charles Darwin a bordo, na viagem que mudaria a biologia.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 195 anos: O HMS Beagle parte de Plymouth com Charles Darwin a bordo, na viagem que mudaria a biologia"
+    },
+    "en": {
+     "titulo": "195 years ago: HMS Beagle leaves Plymouth with Charles Darwin aboard, on the voyage that would change biology",
+     "resumo": [
+      "27 December 1831. HMS Beagle leaves Plymouth with Charles Darwin aboard, on the voyage that would change biology.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "195 years ago: HMS Beagle leaves Plymouth with Charles Darwin aboard, on the voyage that would change biology"
+    },
+    "es": {
+     "titulo": "Hace 195 años: El HMS Beagle zarpa de Plymouth con Charles Darwin a bordo, en el viaje que cambiaría la biología",
+     "resumo": [
+      "27 de diciembre de 1831. El HMS Beagle zarpa de Plymouth con Charles Darwin a bordo, en el viaje que cambiaría la biología.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 195 años: El HMS Beagle zarpa de Plymouth con Charles Darwin a bordo, en el viaje que cambiaría la biología"
+    },
+    "fr": {
+     "titulo": "Il y a 195 ans : Le HMS Beagle quitte Plymouth avec Charles Darwin à bord, pour le voyage qui changera la biologie",
+     "resumo": [
+      "27 décembre 1831. Le HMS Beagle quitte Plymouth avec Charles Darwin à bord, pour le voyage qui changera la biologie.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 195 ans : Le HMS Beagle quitte Plymouth avec Charles Darwin à bord, pour le voyage qui changera la biologie"
+    }
+   },
+   "img": "ha-2026-12-27-1831",
+   "img_credito": "Maull & Fox · Public domain · Wikimedia Commons",
+   "foco": 4
+  },
+  {
+   "id": "ha-2026-12-27-1966",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n728",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-27T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 60 anos: É descoberto no México o Sótano de las Golondrinas, um poço de caverna de cerca de 370 metros de queda livre",
+     "resumo": [
+      "27 de dezembro de 1966. É descoberto no México o Sótano de las Golondrinas, um poço de caverna de cerca de 370 metros de queda livre.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 60 anos: É descoberto no México o Sótano de las Golondrinas, um poço de caverna de cerca de 370 metros de queda livre"
+    },
+    "en": {
+     "titulo": "60 years ago: The Cave of Swallows is discovered in Mexico, a cave shaft with a free fall of some 370 metres",
+     "resumo": [
+      "27 December 1966. The Cave of Swallows is discovered in Mexico, a cave shaft with a free fall of some 370 metres.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "60 years ago: The Cave of Swallows is discovered in Mexico, a cave shaft with a free fall of some 370 metres"
+    },
+    "es": {
+     "titulo": "Hace 60 años: Se descubre en México el Sótano de las Golondrinas, un pozo de caverna de unos 370 metros de caída libre",
+     "resumo": [
+      "27 de diciembre de 1966. Se descubre en México el Sótano de las Golondrinas, un pozo de caverna de unos 370 metros de caída libre.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 60 años: Se descubre en México el Sótano de las Golondrinas, un pozo de caverna de unos 370 metros de caída libre"
+    },
+    "fr": {
+     "titulo": "Il y a 60 ans : Découverte au Mexique du Sótano de las Golondrinas, un puits de grotte d’environ 370 mètres de chute libre",
+     "resumo": [
+      "27 décembre 1966. Découverte au Mexique du Sótano de las Golondrinas, un puits de grotte d’environ 370 mètres de chute libre.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 60 ans : Découverte au Mexique du Sótano de las Golondrinas, un puits de grotte d’environ 370 mètres de chute libre"
+    }
+   },
+   "img": "ha-2026-12-27-1966",
+   "img_credito": "Onixmtz · CC BY-SA 3.0 · Wikimedia Commons",
+   "foco": 50
+  },
   {
    "id": "0e5293cb17",
    "cat": "aventura",
