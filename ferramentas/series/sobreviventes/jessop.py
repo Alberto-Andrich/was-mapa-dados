@@ -1,5 +1,5 @@
 D={
-'slug':'violet-jessop','id':'__ID_violet-jessop__','publicado':'2026-12-27','hora':'12:06',
+'slug':'violet-jessop','id':'6b314ab4b2d17d510965dd58','publicado':'2026-12-27','hora':'12:06',
 'nome':{'pt':'Violet Jessop','en':'Violet Jessop','es':'Violet Jessop','fr':'Violet Jessop'},
 'onde':{'pt':'Inglaterra, Atlântico Norte e mar Egeu','en':'England, North Atlantic and Aegean Sea','es':'Inglaterra, Atlántico Norte y mar Egeo','fr':'Angleterre, Atlantique Nord et mer Égée'},
 'quando':{'pt':'1911, 1912 e 1916','en':'1911, 1912 and 1916','es':'1911, 1912 y 1916','fr':'1911, 1912 et 1916'},

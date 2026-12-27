@@ -1,5 +1,5 @@
 D={
-'slug':'hms-wager','id':'__ID_hms-wager__','publicado':'2026-12-27','hora':'12:04',
+'slug':'hms-wager','id':'6b314ab4b2d17d510965dd62','publicado':'2026-12-27','hora':'12:04',
 'nome':{'pt':'Os náufragos do Wager','en':'The Castaways of the Wager','es':'Los náufragos del Wager','fr':'Les naufragés du Wager'},
 'onde':{'pt':'Patagônia chilena','en':'Chilean Patagonia','es':'Patagonia chilena','fr':'Patagonie chilienne'},
 'quando':{'pt':'1741 a 1746','en':'1741 to 1746','es':'1741 a 1746','fr':'1741 à 1746'},

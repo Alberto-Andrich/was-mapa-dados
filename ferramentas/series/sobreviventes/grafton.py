@@ -1,5 +1,5 @@
 D={
-'slug':'grafton-and-invercauld','id':'__ID_grafton-and-invercauld__','publicado':'2026-12-27','hora':'12:03',
+'slug':'grafton-and-invercauld','id':'6b314ab4b2d17d510965dd67','publicado':'2026-12-27','hora':'12:03',
 'nome':{'pt':'O Grafton e o Invercauld','en':'The Grafton and the Invercauld','es':'El Grafton y el Invercauld','fr':'Le Grafton et l’Invercauld'},
 'onde':{'pt':'Ilhas Auckland, Nova Zelândia','en':'Auckland Islands, New Zealand','es':'Islas Auckland, Nueva Zelanda','fr':'Îles Auckland, Nouvelle-Zélande'},
 'quando':{'pt':'1864 e 1865','en':'1864 and 1865','es':'1864 y 1865','fr':'1864 et 1865'},
@@ -14,7 +14,7 @@ D={
 'en':'Two wrecks in the Auckland Islands in 1864: what each group saved from the sea, how they lived, who died, who came home and what a visit takes today.',
 'es':'Dos naufragios en las islas Auckland en 1864: qué salvó cada grupo del mar, cómo vivió, quién murió, quién volvió y qué exige hoy una visita.',
 'fr':'Deux naufrages aux îles Auckland en 1864 : ce que chaque groupe a sauvé, comment il a vécu, qui est mort, qui est revenu et comment visiter l’île.'},
-'foto':{'chave':'MA_I263888_TePapa_Wreck-of-Grafton-Epigwaitt_full-be1f9431','arquivo':'MA I263888 TePapa Wreck-of-Grafton-Epigwaitt full.jpg',
+'foto':{'w':1456,'chave':'MA_I263888_TePapa_Wreck-of-Grafton-Epigwaitt_full-be1f9431-recorte-was','arquivo':'MA I263888 TePapa Wreck-of-Grafton-Epigwaitt full.jpg',
 'pagina':'https://commons.wikimedia.org/wiki/File:MA_I263888_TePapa_Wreck-of-Grafton-Epigwaitt_full.jpg',
 'autor':'William Dougall, Burton Brothers','licenca':'domínio público','tamanho':'8079 x 6196','vista':True,
 'alt':{'pt':'Restos de madeira do casco de um navio numa praia de pedras, com mata baixa e montanha ao fundo','en':'Timber remains of a ship’s hull on a stony beach, with low forest and a mountain behind','es':'Restos de madera del casco de un barco en una playa de piedras, con bosque bajo y una montaña al fondo','fr':'Restes en bois d’une coque de navire sur une plage de pierres, avec une forêt basse et une montagne au fond'},

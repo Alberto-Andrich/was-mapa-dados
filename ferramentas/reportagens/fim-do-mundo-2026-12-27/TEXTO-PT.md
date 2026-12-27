@@ -108,6 +108,8 @@ O do Ártico não tem chão. Fica no mar congelado, a 1.008 quilômetros da terr
 
 Quem conhece esse tipo de gelo é o irlandês [Mike O'Shea](/aventureiros-e-exploradores/mike-oshea), da WAS. Com Clare O'Leary, ele tentou ir a pé ao Polo Norte geográfico, que é outro ponto, em 2012 e em 2014. Na primeira vez, o gelo se desfazia embaixo dos dois, e foi preciso recuar. Na segunda, já tinham vencido 60 quilômetros quando um bloco se mexeu e o trenó caiu sobre eles. Saíram feridos. [REPARO: R48, R49] Entre uma e outra, percorreram os 640 quilômetros do lago Baikal congelado, em 26 dias. [REPARO: R50]
 
+O'Shea também foi atrás do ponto brasileiro. Em dezembro de 2016 alugou um carro, provavelmente no Rio de Janeiro, e no caminho parou em Minas Gerais, na casa de Alberto Andrich, da WAS. Depois seguiu para Mato Grosso. [REPARO: relato do Alberto, com foto de 3/12/2016; falta o que o Mike encontrou lá e se foi antes dos gêmeos Turner, que chegaram em 2017]
+
 [INFOGRÁFICO 5: polos]
 
 [FICHA 5]

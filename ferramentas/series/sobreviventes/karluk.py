@@ -1,7 +1,7 @@
 def A(u,t): return f'<a href="{u}" class="dw-link">{t}</a>'
 AB,WI,TP,EN='/mishaps/ada-blackjack-wrangel','/destinations/wrangel-island','/trip-plan','/emergency-numbers'
 D={
-'slug':'karluk-wrangel-island','id':'__ID_karluk-wrangel-island__','publicado':'2026-12-27','hora':'12:02',
+'slug':'karluk-wrangel-island','id':'6b314ab4b2d17d510965dd6c','publicado':'2026-12-27','hora':'12:02',
 'nome':{'pt':'O Karluk','en':'The Karluk','es':'El Karluk','fr':'Le Karluk'},
 'onde':{'pt':'Mar de Chukchi e ilha Wrangel','en':'Chukchi Sea and Wrangel Island','es':'Mar de Chukchi e isla Wrangel','fr':'Mer des Tchouktches et île Wrangel'},
 'quando':{'pt':'1913 e 1914','en':'1913 and 1914','es':'1913 y 1914','fr':'1913 et 1914'},
