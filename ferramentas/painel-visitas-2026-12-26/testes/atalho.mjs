@@ -1,0 +1,14 @@
+import fs from 'fs'; import crypto from 'crypto'; import { createRequire } from 'module';
+const T='/tmp/painel-dev',{Miniflare,Response}=createRequire(T+'/')('miniflare4');
+let cod=fs.readFileSync(T+'/pacote/index.js','utf8'); const K=crypto.randomBytes(12).toString('hex'),H=crypto.createHash('sha256').update(K).digest('hex'); cod=cod.replace(cod.match(/HASH = "([0-9a-f]{64})"/)[1],H);
+const m=new Miniflare({modules:true,script:cod,compatibilityDate:'2026-08-01',cf:false,durableObjects:{CONTAS:{className:'ContagemWAS',useSQLite:true}},serviceBindings:{ASSETS:()=>new Response('a')},outboundService:()=>new Response('<html><head></head></html>',{headers:{'content-type':'text/html'}})});
+const W='https://www.worldadventuresociety.org',v=(p,o={})=>m.dispatchFetch(W+p,{redirect:'manual',...o,headers:{'user-agent':'x','accept-language':'pt',...(o.headers||{})}});
+let r=await v('/porta/painel/entrar/'+K); const ck=(r.headers.get('set-cookie')||'').split(';')[0]; console.log('atalho',r.status,r.headers.get('location'),!!ck);
+r=await v('/porta/painel',{headers:{cookie:ck}}); let t=await r.text(); console.log('sem campo do link',r.status,!t.includes('name="chave"'));
+r=await v('/porta/painel/entrar/errada'); console.log('chave errada',r.status,r.headers.get('set-cookie'));
+const S='uma frase bem comprida',f=(c,h={})=>v('/porta/painel',{method:'POST',body:new URLSearchParams({senha:S,outra:S,chave:c}).toString(),headers:{'content-type':'application/x-www-form-urlencoded',origin:W,...h}});
+console.log('painel colado por engano',(await f(W+'/porta/painel')).status);
+console.log('vazio',(await f('')).status);
+console.log('com espaços e texto',(await f('  Link: '+W+'/porta/'+K+' \n')).status);
+r=await v('/porta/painel',{method:'POST',body:new URLSearchParams({senha:S}).toString(),headers:{'content-type':'application/x-www-form-urlencoded',origin:W}}); console.log('entrar de novo',r.status);
+await m.dispose();
