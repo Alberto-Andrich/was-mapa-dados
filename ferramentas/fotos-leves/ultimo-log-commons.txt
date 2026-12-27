@@ -1,10 +1,12 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2073 erros: 0
-lista: 498; faltam: 4
-ok Arquip_lago_de_S_o_Pedro_e_S_o_Paulo_-_2016__53008821154_-a2895b38 (1920, 1040)
+novas: 0 prontas: 2076 erros: 0
+lista: 503; faltam: 6
+ok 090-ilha-da-trindade_1_20111203_trindade1_2718__32594403722_-c15824c2 (1920, 1079)
+ok Antarktisk_pelssel_p__Bouvet_ya__Nyr_ysa-915cdb0 (1920, 1275)
+ok Bouvet_Island_west_coast_glacier-a4bbd97c (1920, 1272)
+ok Chris_at_the_South_American_Pole_of_Inaccessibility_in_Brazi-a7e66bb2 (1920, 3413)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Little_boxes_on_the_hillside__44676550064_-dcbeaf50 (1920, 1080)
-ok Yukimarimo_at_Concordia_Station-def0ccd (1920, 1280)
-novas: 3 prontas: 2076 erros: 1
+ok Southern_Pole_of_Inaccessibility_Henry_Cookson_team_n2i-6821e8a9 (1628, 916)
+novas: 5 prontas: 2081 erros: 1
