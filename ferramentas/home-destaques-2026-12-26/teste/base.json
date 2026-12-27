@@ -1,0 +1,45 @@
+{
+ "destaques": [
+  {
+   "slug": "saqqara-khaemwaset",
+   "data": "2026-12-24T12:00:00-03:00",
+   "cats": [
+    "terra",
+    "historia"
+   ],
+   "foto": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1-d0ed59b0",
+   "foco": "50% 45%",
+   "revisor": "Alberto Andrich",
+   "t": {
+    "pt": {
+     "assunto": "Arqueologia e história",
+     "titulo": "Egito anuncia três sarcófagos ligados a um filho de Ramsés II",
+     "resumo": "Um poço de 11 metros em Saqqara guardava os nomes de Khaemwaset, filho de Ramsés II, e da rainha Isetnofret. Especialistas já discutem de quem era cada peça, e se aquele era o túmulo original.",
+     "alt": "Face de uma pirâmide em ruínas, com grandes blocos lisos de pedra clara no centro e pedras soltas dos lados, sob céu azul com nuvens",
+     "credito": "Foto: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons"
+    },
+    "en": {
+     "assunto": "Archaeology and history",
+     "titulo": "Egypt unveils three sarcophagi linked to a son of Ramses II",
+     "resumo": "An 11-metre shaft at Saqqara held the names of Khaemwaset, son of Ramses II, and Queen Isetnofret. Experts are already debating who owned each piece, and whether this was the original tomb.",
+     "alt": "Face of a ruined pyramid, with large smooth blocks of pale stone in the centre and loose rubble on both sides, under a blue sky with clouds",
+     "credito": "Photo: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons"
+    },
+    "es": {
+     "assunto": "Arqueología e historia",
+     "titulo": "Egipto anuncia tres sarcófagos ligados a un hijo de Ramsés II",
+     "resumo": "Un pozo de 11 metros en Saqqara guardaba los nombres de Khaemwaset, hijo de Ramsés II, y de la reina Isetnofret. Los especialistas ya discuten de quién era cada pieza y si aquella era la tumba original.",
+     "alt": "Cara de una pirámide en ruinas, con grandes bloques lisos de piedra clara en el centro y piedras sueltas a los lados, bajo un cielo azul con nubes",
+     "credito": "Foto: DominicPerryEgyptPodcast, CC0, vía Wikimedia Commons"
+    },
+    "fr": {
+     "assunto": "Archéologie et histoire",
+     "titulo": "L’Égypte dévoile trois sarcophages liés à un fils de Ramsès II",
+     "resumo": "Un puits de 11 mètres à Saqqarah gardait les noms de Khâemouaset, fils de Ramsès II, et de la reine Isetnofret. Les spécialistes se demandent déjà à qui était chaque pièce, et si c’était bien la tombe d’origine.",
+     "alt": "Face d’une pyramide en ruine, avec de grands blocs lisses de pierre claire au centre et des pierres éboulées de chaque côté, sous un ciel bleu nuageux",
+     "credito": "Photo : DominicPerryEgyptPodcast, CC0, via Wikimedia Commons"
+    }
+   }
+  }
+ ]
+}

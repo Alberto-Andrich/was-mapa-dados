@@ -42,7 +42,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 103 | **Alta** (até 29/12) | 26/12 21h18 | Marcos Palhares: lugar da foto das ruínas, foto certa do submergível, autor das duas | Mandar a mensagem (já escrita) e trazer a resposta |
 | 107 | **Alta** (até 29/12) | 26/12 22h10 | Arthur Simões: mensagem enviada. Falta a resposta (texto de "Um Amigo na Fronteira", data de "As Aparências Enganam", quem apertou o botão em "Nos Trilhos da Vida") | Trazer a resposta |
 | 108 | **Alta** (segunda, 28/12, 9h) | 26/12 22h10 | Eduardo Nery: mandar a autorização de uso de fotos e textos, para leitura jurídica (documento e mensagem prontos, no chat 80) | Mandar na segunda e trazer a resposta |
-| 110 | **Alta** | 26/12 22h45 | Thistlegorm: escolher a foto de abertura entre A e F (folha entregue no chat 80; A = Descendiendo al Thistlegorm, B e C = Wikicomman 3 e 1, D = Aft view, E = stern gun, F = DD 09) | Só a letra |
 | 111 | **Alta** | 26/12 22h45 | Baffin: título e ícone aprovados. Faltam a revisão do texto e mandar a mensagem de fotos a Caleb e Henry | Avisar quando terminar de revisar |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
