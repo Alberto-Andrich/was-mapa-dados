@@ -30,11 +30,11 @@ Depois a comida acabou. No dia 20, Hall tentou ir ao navio buscar mais e não te
 
 O casal já conhecia o país dos outros. Em 1853, o comerciante John Bowlby os levou para a Inglaterra com um menino, Akulukjuk. Foram exibidos ao público. Em Londres, nas salas da Lowther Arcade, adulto pagava um xelim e criança, meio. A historiadora Nanna Kaalund escreve que as salas eram quentes e os dias, longos.
 
-Em 3 de fevereiro de 1854, foram levados ao castelo de Windsor, vestidos de pele de foca. Visitaram as salas e almoçaram. Só depois viram a rainha Vitória, que ganhou um par de chinelos feito por Taqulittuq. Ela anotou no diário que eram os primeiros Inuit a ir à Inglaterra. Estava enganada. Um músico belga compôs uma polca em honra de Taqulittuq. O recibo de 25 libras pela visita, assinado por outros, está no arquivo real.
+Em 3 de fevereiro de 1854, foram levados ao castelo de Windsor, vestidos de pele de foca. Visitaram as salas e almoçaram. Só depois viram a rainha Vitória, que ganhou um par de chinelos feito por Taqulittuq. Ela anotou no diário que eram os primeiros Inuit a ir à Inglaterra. Estava enganada. Um músico belga compôs uma polca em honra de Taqulittuq. As 25 libras pagas pela visita foram para quem os exibia. O recibo está no arquivo real.
 
 ### O homem de Cincinnati
 
-[Hall](/explorers/charles-francis-hall) tinha 39 anos. Gravava sinetes em Cincinnati e fazia dois pequenos jornais. Em 1859, convenceu-se de que seu destino era achar sobreviventes da [expedição de Franklin](/historic-expeditions/franklin-lost-expedition). Foi de carona num baleeiro e perdeu o bote que levava. Conheceu o casal em novembro de 1860. Taqulittuq passou a lhe ensinar a língua e pediu, em troca, ajuda para ler.
+[Hall](/explorers/charles-francis-hall) tinha 39 anos. Gravava sinetes em Cincinnati e fazia dois pequenos jornais. Em 1859, convenceu-se de que seu destino era achar sobreviventes da [expedição de Franklin](/historic-expeditions/franklin-lost-expedition). Viajou num baleeiro e perdeu o bote que levava. Conheceu o casal em novembro de 1860. Taqulittuq passou a lhe ensinar a língua e pediu a ele ajuda para ler.
 
 No diário, em 1862, Hall anotou o que Ipiirvik dizia dos brancos no Ártico: “São todos iguais a meninos bem pequenos”. Kaalund afirma que os dois cuidavam de quase tudo, e que os livros de Hall apagaram boa parte disso.
 
@@ -44,7 +44,7 @@ Em 1862, Hall convenceu o casal a ir aos Estados Unidos e os pôs de novo diante
 
 Hall morreu no Ártico em 1871. O casal e a menina ainda passaram seis meses [à deriva no gelo](/survivors/polaris-ice-floe-drift). No inquérito, Ipiirvik disse: “Capitão Hall bom homem. Muito triste quando ele morre”.
 
-Taqulittuq morreu em Groton, Connecticut, em 31 de dezembro de 1876. A lápide lhe dá 38 anos. Ipiirvik voltou para o norte e morreu lá. Em 2018, Bernadette Dean, inuk de Nunavut, pediu ao historiador Kenn Harper que deixasse uma rosa no túmulo dela. Ele encontrou outra, fresca, já posta ali.
+Taqulittuq morreu em Groton, Connecticut, em 31 de dezembro de 1876. A lápide lhe dá 38 anos. Ipiirvik voltou para o norte e morreu lá. Em 2018, Bernadette Dean, inuk de Nunavut, pediu ao historiador Kenn Harper que deixasse uma rosa no túmulo dela. Harper encontrou outra, fresca, já posta ali.
 
 > **O que ainda se discute.** Hall escreveu que o casal jantou com o príncipe Albert. Harper conta um almoço oferecido pelo pessoal do castelo e, depois, uma audiência de 20 minutos. Um perfil da revista *Arctic* põe o encontro em Buckingham; o arquivo real confirma Windsor. As falas na neve vêm só do livro de Hall. Não achamos o relato do casal sobre aquele inverno.
 
@@ -72,11 +72,11 @@ Then the food ran out. On the 20th Hall tried to reach the ship for more, and hi
 
 The couple already knew the other side’s country. In 1853 the merchant John Bowlby took them to England with a boy, Akulukjuk. They were put on show. In London, at the Lowther Arcade rooms, adults paid a shilling and children half that. The historian Nanna Kaalund writes that the rooms were hot and the days long.
 
-On 3 February 1854 they were taken to Windsor Castle, dressed in sealskin. They toured the rooms and had lunch. Only then did they see Queen Victoria, who was given a pair of slippers made by Taqulittuq. She noted in her journal that they were the first Inuit to come to England. She was wrong. A Belgian musician wrote a polka in Taqulittuq’s honour. The receipt for £25 for the visit, signed by others, is in the Royal Archives.
+On 3 February 1854 they were taken to Windsor Castle, dressed in sealskin. They toured the rooms and had lunch. Only then did they see Queen Victoria, who was given a pair of slippers made by Taqulittuq. She noted in her journal that they were the first Inuit to come to England. She was wrong. A Belgian musician wrote a polka in Taqulittuq’s honour. The £25 paid for the visit went to the men who were showing them. The receipt is in the Royal Archives.
 
 ### The man from Cincinnati
 
-[Hall](/explorers/charles-francis-hall) was 39. He engraved seals in Cincinnati and ran two small newspapers. In 1859 he became convinced he was meant to find survivors of [Franklin’s expedition](/historic-expeditions/franklin-lost-expedition). He got a passage on a whaler and lost the boat he had brought. He met the couple in November 1860. Taqulittuq began teaching him the language and asked, in return, for help with reading.
+[Hall](/explorers/charles-francis-hall) was 39. He engraved seals in Cincinnati and ran two small newspapers. In 1859 he became convinced he was meant to find survivors of [Franklin’s expedition](/historic-expeditions/franklin-lost-expedition). He sailed on a whaler and lost the boat he had brought. He met the couple in November 1860. Taqulittuq began teaching him the language and asked him for help with reading.
 
 In his journal, in 1862, Hall noted what Ipiirvik said of white men in the Arctic: “They be all the same as very small boys.” Kaalund argues that the two of them took care of almost everything, and that Hall’s books erased much of it.
 
@@ -86,7 +86,7 @@ In 1862 Hall persuaded the couple to go to the United States and put them before
 
 Hall died in the Arctic in 1871. The couple and the girl then spent six months [adrift on the ice](/survivors/polaris-ice-floe-drift). At the inquiry Ipiirvik said: “Captain Hall good man. Very sorry when he die.”
 
-Taqulittuq died in Groton, Connecticut, on 31 December 1876. Her headstone gives her age as 38. Ipiirvik went back north and died there. In 2018 Bernadette Dean, an Inuk from Nunavut, asked the historian Kenn Harper to leave a rose on her grave. He found another one, fresh, already there.
+Taqulittuq died in Groton, Connecticut, on 31 December 1876. Her headstone gives her age as 38. Ipiirvik went back north and died there. In 2018 Bernadette Dean, an Inuk from Nunavut, asked the historian Kenn Harper to leave a rose on her grave. Harper found another one, fresh, already there.
 
 > **What is still debated.** Hall wrote that the couple dined with Prince Albert. Harper describes a lunch given by the castle staff and, after it, an audience of 20 minutes. A profile in the journal *Arctic* places the meeting at Buckingham Palace; the Royal Archives confirm Windsor. The words spoken in the snow house come only from Hall’s book. We found no account of that winter by the couple.
 
@@ -114,11 +114,11 @@ Luego se acabó la comida. El día 20, Hall intentó llegar al barco a buscar m�
 
 La pareja ya conocía el país de los otros. En 1853, el comerciante John Bowlby los llevó a Inglaterra con un niño, Akulukjuk. Los exhibieron ante el público. En Londres, en las salas de la Lowther Arcade, los adultos pagaban un chelín y los niños, medio. La historiadora Nanna Kaalund escribe que las salas eran calurosas y los días, largos.
 
-El 3 de febrero de 1854 los llevaron al castillo de Windsor, vestidos con piel de foca. Recorrieron las salas y almorzaron. Solo después vieron a la reina Victoria, que recibió unas zapatillas hechas por Taqulittuq. La reina anotó en su diario que eran los primeros inuit en ir a Inglaterra. Se equivocaba. Un músico belga compuso una polca en honor de Taqulittuq. El recibo de 25 libras por la visita, firmado por otros, está en el archivo real.
+El 3 de febrero de 1854 los llevaron al castillo de Windsor, vestidos con piel de foca. Recorrieron las salas y almorzaron. Solo después vieron a la reina Victoria, que recibió unas zapatillas hechas por Taqulittuq. La reina anotó en su diario que eran los primeros inuit en ir a Inglaterra. Se equivocaba. Un músico belga compuso una polca en honor de Taqulittuq. Las 25 libras pagadas por la visita fueron para quienes los exhibían. El recibo está en el archivo real.
 
 ### El hombre de Cincinnati
 
-[Hall](/explorers/charles-francis-hall) tenía 39 años. Grababa sellos en Cincinnati y hacía dos pequeños periódicos. En 1859 se convenció de que su destino era encontrar supervivientes de la [expedición de Franklin](/historic-expeditions/franklin-lost-expedition). Consiguió pasaje en un ballenero y perdió el bote que llevaba. Conoció a la pareja en noviembre de 1860. Taqulittuq empezó a enseñarle la lengua y pidió, a cambio, ayuda para leer.
+[Hall](/explorers/charles-francis-hall) tenía 39 años. Grababa sellos en Cincinnati y hacía dos pequeños periódicos. En 1859 se convenció de que su destino era encontrar supervivientes de la [expedición de Franklin](/historic-expeditions/franklin-lost-expedition). Viajó en un ballenero y perdió el bote que llevaba. Conoció a la pareja en noviembre de 1860. Taqulittuq empezó a enseñarle la lengua y le pidió ayuda para leer.
 
 En su diario, en 1862, Hall anotó lo que Ipiirvik decía de los blancos en el Ártico: “Son todos iguales que niños muy pequeños”. Kaalund sostiene que los dos se ocupaban de casi todo, y que los libros de Hall borraron buena parte de ello.
 
@@ -128,7 +128,7 @@ En 1862, Hall convenció a la pareja de ir a Estados Unidos y volvió a ponerlos
 
 Hall murió en el Ártico en 1871. La pareja y la niña pasaron después seis meses [a la deriva en el hielo](/survivors/polaris-ice-floe-drift). En la investigación, Ipiirvik dijo: “Capitán Hall buen hombre. Muy triste cuando él muere”.
 
-Taqulittuq murió en Groton, Connecticut, el 31 de diciembre de 1876. La lápida le da 38 años. Ipiirvik regresó al norte y murió allí. En 2018, Bernadette Dean, inuk de Nunavut, pidió al historiador Kenn Harper que dejara una rosa en la tumba de ella. Él encontró otra, fresca, ya puesta allí.
+Taqulittuq murió en Groton, Connecticut, el 31 de diciembre de 1876. La lápida le da 38 años. Ipiirvik regresó al norte y murió allí. En 2018, Bernadette Dean, inuk de Nunavut, pidió al historiador Kenn Harper que dejara una rosa en la tumba de ella. Harper encontró otra, fresca, ya puesta allí.
 
 > **Lo que aún se discute.** Hall escribió que la pareja cenó con el príncipe Alberto. Harper cuenta un almuerzo ofrecido por el personal del castillo y, después, una audiencia de 20 minutos. Un perfil de la revista *Arctic* sitúa el encuentro en Buckingham; el archivo real confirma Windsor. Las palabras dichas en la nieve vienen solo del libro de Hall. No encontramos el relato de la pareja sobre aquel invierno.
 
@@ -142,7 +142,7 @@ Taqulittuq murió en Groton, Connecticut, el 31 de diciembre de 1876. La lápida
 
 **Descrição:** Le premier voyage en traîneau de Hall avec Taqulittuq et Ipiirvik, en 1861 : l’exhibition à Londres, le déjeuner à Windsor et le prix payé par le couple.
 
-Dans la nuit du 15 janvier 1861, dans une maison de neige de l’île de Baffin, Charles Francis Hall ne dormait pas. Taqulittuq lui demanda s’il avait froid. Il répondit que ses pieds étaient presque gelés. Elle alla au pied du lit et y posa les mains. « Vos pieds sont comme de la glace, il faut les réchauffer à la mode inuite ! »
+Dans la nuit du 15 janvier 1861, dans une maison de neige de l’île de Baffin, Charles Francis Hall ne dormait pas. Taqulittuq lui demanda s’il avait froid. Il répondit que ses pieds étaient presque gelés. Elle alla au pied du lit et y posa les mains. « Vos pieds sont glacés, il faut les réchauffer à la mode inuite ! »
 
 ### Un phoque pour tout le village
 
@@ -156,11 +156,11 @@ Puis les vivres manquèrent. Le 20, Hall voulut gagner le navire pour en rapport
 
 Le couple connaissait déjà le pays des autres. En 1853, le négociant John Bowlby les emmena en Angleterre avec un garçon, Akulukjuk. On les exhiba devant le public. À Londres, dans les salles de la Lowther Arcade, un adulte payait un shilling, un enfant la moitié. L’historienne Nanna Kaalund écrit que les salles étaient chaudes et les journées longues.
 
-Le 3 février 1854, on les conduisit au château de Windsor, vêtus de peau de phoque. Ils visitèrent les salles et déjeunèrent. Ils ne virent qu’ensuite la reine Victoria, qui reçut des pantoufles faites par Taqulittuq. Elle nota dans son journal qu’ils étaient les premiers Inuits venus en Angleterre. Elle se trompait. Un musicien belge composa une polka en l’honneur de Taqulittuq. Le reçu de 25 livres pour la visite, signé par d’autres, se trouve aux archives royales.
+Le 3 février 1854, on les conduisit au château de Windsor, vêtus de peau de phoque. Ils visitèrent les salles et déjeunèrent. Ils ne virent qu’ensuite la reine Victoria, qui reçut des pantoufles faites par Taqulittuq. Elle nota dans son journal qu’ils étaient les premiers Inuits venus en Angleterre. Elle se trompait. Un musicien belge composa une polka en l’honneur de Taqulittuq. Les 25 livres versées pour la visite allèrent à ceux qui les exhibaient. Le reçu se trouve aux archives royales.
 
 ### L’homme de Cincinnati
 
-[Hall](/explorers/charles-francis-hall) avait 39 ans. Il gravait des sceaux à Cincinnati et publiait deux petits journaux. En 1859, il se persuada que son destin était de retrouver des survivants de l’[expédition Franklin](/historic-expeditions/franklin-lost-expedition). Il obtint un passage sur un baleinier et perdit le canot qu’il emportait. Il rencontra le couple en novembre 1860. Taqulittuq se mit à lui apprendre la langue et demanda, en retour, de l’aide pour lire.
+[Hall](/explorers/charles-francis-hall) avait 39 ans. Il gravait des sceaux à Cincinnati et publiait deux petits journaux. En 1859, il se persuada que son destin était de retrouver des survivants de l’[expédition Franklin](/historic-expeditions/franklin-lost-expedition). Il partit sur un baleinier et perdit le canot qu’il emportait. Il rencontra le couple en novembre 1860. Taqulittuq se mit à lui apprendre la langue et lui demanda de l’aide pour lire.
 
 Dans son journal, en 1862, Hall nota ce qu’Ipiirvik disait des Blancs dans l’Arctique : « Ils sont tous pareils à de tout petits garçons. » Kaalund soutient que le couple s’occupait de presque tout, et que les livres de Hall en ont effacé une bonne part.
 
@@ -170,7 +170,7 @@ En 1862, Hall persuada le couple de venir aux États-Unis et le remit devant le 
 
 Hall mourut dans l’Arctique en 1871. Le couple et la fillette passèrent ensuite six mois [à la dérive sur la glace](/survivors/polaris-ice-floe-drift). Lors de l’enquête, Ipiirvik dit : « Capitaine Hall homme bon. Très triste quand il meurt. »
 
-Taqulittuq mourut à Groton, dans le Connecticut, le 31 décembre 1876. Sa pierre tombale lui donne 38 ans. Ipiirvik repartit dans le Nord et y mourut. En 2018, Bernadette Dean, Inuk du Nunavut, demanda à l’historien Kenn Harper de déposer une rose sur sa tombe. Il en trouva une autre, fraîche, déjà posée là.
+Taqulittuq mourut à Groton, dans le Connecticut, le 31 décembre 1876. Sa pierre tombale lui donne 38 ans. Ipiirvik repartit dans le Nord et y mourut. En 2018, Bernadette Dean, Inuk du Nunavut, demanda à l’historien Kenn Harper de déposer une rose sur sa tombe. Harper en trouva une autre, fraîche, déjà posée là.
 
 > **Ce qui fait encore débat.** Hall écrivit que le couple avait dîné avec le prince Albert. Harper parle d’un déjeuner offert par le personnel du château, puis d’une audience de 20 minutes. Un portrait paru dans la revue *Arctic* place la rencontre à Buckingham ; les archives royales confirment Windsor. Les paroles dites dans la neige viennent du seul livre de Hall. Nous n’avons pas trouvé de récit de cet hiver par le couple.
 
@@ -217,7 +217,7 @@ Taqulittuq mourut à Groton, dans le Connecticut, le 31 décembre 1876. Sa pierr
 - Punnie: Hall a apresenta como mulher de Ugarng, dono de outra casa de neve. O texto diz só vizinha.
 - Hall tinha 39 anos: conta feita com 1821, ano do Dicionário Biográfico do Canadá, que não dá o dia. Podia ter 39 ou 40.
 - A coluna de Harper sobre a polca traz 1853 para a visita a Windsor. As outras fontes dão 1854, e ficamos com elas.
-- Kaalund diz que Bowlby recebeu as 25 libras; Harper diz que foi Bowser. O texto diz só que outros assinaram: o arquivo real descreve a carta como de Bowlby.
+- Kaalund diz que Bowlby recebeu as 25 libras; Harper diz que foi Bowser. O texto diz só que o dinheiro foi para quem os exibia. O arquivo real descreve a carta como de Bowlby.
 - Voz inuit: as falas dos dois, sempre filtradas, e o gesto de Bernadette Dean em 2018. Não achamos texto inuit longo sobre o casal. A carta de Taqulittuq a Sarah Budington existe (Kaalund), mas não a lemos.
 - A rosa que já estava no túmulo foi deixada por Logan Zachary, segundo Harper.
 - Pontos do mapa copiados do perfil do site; o de Baffin é aproximado.

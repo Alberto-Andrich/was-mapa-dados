@@ -29,7 +29,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | encontros: leitura dos 5 da Conta 1 | P4 | enviado (RETORNO-8) |
 | encontros: lote A | P4 | enviado (RETORNO-9) |
 | encontros: lote B | P4 | enviado (RETORNO-10) |
-| encontros: lotes C, D | P4 | em escrita |
+| encontros: lote C | P4 | enviado (RETORNO-11); 27 fora |
+| encontros: lote D | P4 | em segunda leitura |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -143,3 +144,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 17h54: Encontros, lote A pronto (8, 12, 13, 14, 15, 25), com segunda leitura. RETORNO-9. Lote B em escrita.
 - 27/12 18h05: rascunhos de 11, 16, 19 e 20 escritos, em segunda leitura; 17, 18, 21 e 22 em escrita.
 - 27/12 18h15: lote B pronto (11, 16, 17, 18, 19, 20), com segunda leitura. RETORNO-10. Lotes C e D em escrita.
+- 27/12 18h27: lote C pronto (21, 22, 23, 24), com segunda leitura. O 27 (Klink) ficou fora: só uma fonte para o encontro. RETORNO-11. Lote D em segunda leitura.

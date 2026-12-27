@@ -44,7 +44,7 @@ Pedro Mártir de Anghiera conta outra cena. Eram duas canoas, puxadas por escrav
 
 ### Depois da canoa
 
-As ilhas eram habitadas por gente que os estudiosos ligam aos pech. Las Casas conta que, em 1516, o governador de Cuba, Diego Velázquez, autorizou uma expedição para capturar moradores. Em Havana, os cativos arrombaram a escotilha, mataram os oito ou nove guardas e levaram o navio de volta, por mais de 250 léguas. Velázquez mandou outros dois navios, que voltaram com cerca de 400 cativos.
+As ilhas eram habitadas por gente que os estudiosos ligam aos pech. Las Casas conta que, em 1516, o governador de Cuba, Diego Velázquez, autorizou uma expedição para capturar moradores. Os espanhóis mataram gente nas ilhas e encheram um navio de cativos. Em Havana, os cativos arrombaram a escotilha, mataram os oito ou nove guardas e levaram o navio de volta, por mais de 250 léguas. Velázquez mandou outros dois navios, que voltaram com cerca de 400 cativos.
 
 Em 1526, os ataques já tinham quase esvaziado as ilhas, segundo Whitney Goodwin. Mas em 1639 ainda se contavam uns 400 moradores. Em 1650, ilhéus pech foram levados para a costa da Guatemala. Os pech vivem hoje no continente, em Honduras. O censo de 2013 contou 6.024 pessoas.
 
@@ -88,7 +88,7 @@ Peter Martyr d’Anghiera tells it differently. There were two canoes, hauled by
 
 ### After the canoe
 
-The islands were home to people whom scholars link to the Pech. Las Casas writes that in 1516 the governor of Cuba, Diego Velázquez, licensed an expedition to capture islanders. At Havana the captives broke open the hatch, killed the eight or nine guards and sailed the ship back, more than 250 leagues. Velázquez sent two more ships, which returned with about 400 captives.
+The islands were home to people whom scholars link to the Pech. Las Casas writes that in 1516 the governor of Cuba, Diego Velázquez, licensed an expedition to capture islanders. The Spaniards killed people on the islands and filled a ship with captives. At Havana the captives broke open the hatch, killed the eight or nine guards and sailed the ship back, more than 250 leagues. Velázquez sent two more ships, which returned with about 400 captives.
 
 By 1526 the raids had almost emptied the islands, according to Whitney Goodwin. Yet some 400 inhabitants were still counted in 1639. In 1650 Pech islanders were moved to the coast of Guatemala. The Pech now live on the mainland of Honduras. The 2013 census counted 6,024 people.
 
@@ -132,7 +132,7 @@ Pedro Mártir de Anglería cuenta otra escena. Eran dos canoas, tiradas por escl
 
 ### Después de la canoa
 
-En las islas vivía gente que los estudiosos relacionan con los pech. Las Casas cuenta que, en 1516, el gobernador de Cuba, Diego Velázquez, autorizó una expedición para capturar a sus habitantes. En La Habana, los cautivos forzaron la escotilla, mataron a los ocho o nueve guardias y llevaron el barco de vuelta, a más de 250 leguas. Velázquez envió otros dos barcos, que volvieron con unos 400 cautivos.
+En las islas vivía gente que los estudiosos relacionan con los pech. Las Casas cuenta que, en 1516, el gobernador de Cuba, Diego Velázquez, autorizó una expedición para capturar a sus habitantes. Los españoles mataron a gente en las islas y llenaron un barco de cautivos. En La Habana, los cautivos forzaron la escotilla, mataron a los ocho o nueve guardias y llevaron el barco de vuelta, a más de 250 leguas. Velázquez envió otros dos barcos, que volvieron con unos 400 cautivos.
 
 En 1526, los ataques ya habían vaciado casi por completo las islas, según Whitney Goodwin. Pero en 1639 aún se contaban unos 400 habitantes. En 1650, isleños pech fueron trasladados a la costa de Guatemala. Los pech viven hoy en tierra firme, en Honduras. El censo de 2013 contó 6.024 personas.
 
@@ -176,7 +176,7 @@ Pierre Martyr d’Anghiera raconte une autre scène. Il y avait deux pirogues, t
 
 ### Après la pirogue
 
-Les îles étaient habitées par des gens que les spécialistes rattachent aux Pech. Las Casas raconte qu’en 1516 le gouverneur de Cuba, Diego Velázquez, autorisa une expédition pour capturer des habitants. À La Havane, les captifs forcèrent l’écoutille, tuèrent les huit ou neuf gardes et ramenèrent le navire chez eux, à plus de 250 lieues. Velázquez envoya deux autres navires, qui revinrent avec environ 400 captifs.
+Les îles étaient habitées par des gens que les spécialistes rattachent aux Pech. Las Casas raconte qu’en 1516 le gouverneur de Cuba, Diego Velázquez, autorisa une expédition pour capturer des habitants. Les Espagnols tuèrent des gens dans les îles et remplirent un navire de captifs. À La Havane, les captifs forcèrent l’écoutille, tuèrent les huit ou neuf gardes et ramenèrent le navire chez eux, à plus de 250 lieues. Velázquez envoya deux autres navires, qui revinrent avec environ 400 captifs.
 
 En 1526, les attaques avaient déjà presque vidé les îles, selon Whitney Goodwin. On y comptait pourtant encore quelque 400 habitants en 1639. En 1650, des insulaires pech furent déplacés vers la côte du Guatemala. Les Pech vivent aujourd’hui sur le continent, au Honduras. Le recensement de 2013 a compté 6 024 personnes.
 
