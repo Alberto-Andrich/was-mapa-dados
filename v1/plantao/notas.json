@@ -43,7 +43,20 @@
      ],
      "alt": "Portrait d’Eivind Astrup"
     }
-   }
+   },
+   "img": "h-astrup-1895",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Astrup_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Eivind Astrup, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "h-astrup-1895-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Northward_over_the_great_ice_-_a_narrative_of_life_and_work_along_the_shores_and_upon_the_interior_ice-cap_of_northern_Greenland_in_the_years_1886_and_1891-1897%2C_with_a_description_of_the_little_tribe_%2814595704229%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Internet Archive Book Images, Wikimedia Commons, No restrictions",
+     "ilustr": true,
+     "arquivo": "File:Northward over the great ice - a narrative of life and work along the shores and upon the interior ice-cap of northern Greenland in the years 1886 and 1891-1897, with a description of the little tribe (14595704229).jpg"
+    }
+   ]
   },
   {
    "id": "f6a50b56c1",
@@ -86,7 +99,34 @@
      ],
      "alt": "Image d’illustration : le massif du Siguniang, au Sichuan"
     }
-   }
+   },
+   "img": "f6a50b56c1",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Yaomei_Feng_Northface.JPG/1920px-Yaomei_Feng_Northface.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Kogo, Wikimedia Commons, CC BY-SA 3.0 de",
+   "galeria": [
+    {
+     "img": "f6a50b56c1-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Mount_Siguniang_2.jpg/1920px-Mount_Siguniang_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Johannes Böckh, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Mount Siguniang 2.jpg"
+    },
+    {
+     "img": "f6a50b56c1-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_27.jpg/1920px-%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "George N, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 27.jpg"
+    },
+    {
+     "img": "f6a50b56c1-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_16.jpg/1920px-%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E6%99%AF%E5%8C%BA_Mount_Siguniang_Scenic_Area_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "George N, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:四姑娘山景区 Mount Siguniang Scenic Area 16.jpg"
+    }
+   ]
   },
   {
    "id": "ha-2026-12-27-1831",
@@ -296,7 +336,27 @@
      ],
      "alt": "Image d’illustration : grenouille de la forêt atlantique"
     }
-   }
+   },
+   "img": "3cc6f2eff8",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Perereca-macaco_-_Phyllomedusa_rohdei.jpg/1920px-Perereca-macaco_-_Phyllomedusa_rohdei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Renato Augusto Martins, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "3cc6f2eff8-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/FrogBahiaBrazil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Popovkin, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:FrogBahiaBrazil.JPG"
+    },
+    {
+     "img": "3cc6f2eff8-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Frog%2C_Atlantic_forest%2C_Bahia%2C_Brazil_-_Flickr_-_Alex_Popovkin%2C_Bahia%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Alex Popovkin, Bahia, Brazil from Brazil, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Frog, Atlantic forest, Bahia, Brazil - Flickr - Alex Popovkin, Bahia, Brazil.jpg"
+    }
+   ]
   },
   {
    "id": "h-lock-1961",
@@ -479,7 +539,27 @@
      ],
      "alt": "Image d’illustration"
     }
-   }
+   },
+   "img": "4252d73cfe",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sandstone_toadstools_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_3_%2838335011365%29.jpg/1920px-Sandstone_toadstools_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_3_%2838335011365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "James St. John, Wikimedia Commons, CC BY 2.0",
+   "galeria": [
+    {
+     "img": "4252d73cfe-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cross-bedded_sandstone_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_%2839183497432%29.jpg/1920px-Cross-bedded_sandstone_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_%2839183497432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Cross-bedded sandstone (Dakota Sandstone, Upper Cretaceous; outcrop south of Interstate 70, Ellsworth County, Kansas, USA) (39183497432).jpg"
+    },
+    {
+     "img": "4252d73cfe-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg/1920px-Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg"
+    }
+   ]
   },
   {
    "id": "ha-2026-12-26-2004",

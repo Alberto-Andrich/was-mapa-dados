@@ -1,4 +1,34 @@
 {
+ "h-astrup-1895": {
+  "termo": "File:Astrup 1892.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Astrup 1892.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Astrup_1892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Astrup_1892.jpg",
+    "lic": "Public domain",
+    "autor": "Eivind Astrup",
+    "w": 1082,
+    "h": 1491
+   }
+  ],
+  "recusadas": []
+ },
+ "f6a50b56c1": {
+  "termo": "File:Yaomei Feng Northface.JPG",
+  "candidatas": [
+   {
+    "titulo": "File:Yaomei Feng Northface.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Yaomei_Feng_Northface.JPG/1920px-Yaomei_Feng_Northface.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Yaomei_Feng_Northface.JPG",
+    "lic": "CC BY-SA 3.0 de",
+    "autor": "Kogo",
+    "w": 4288,
+    "h": 2848
+   }
+  ],
+  "recusadas": []
+ },
  "0e5293cb17": {
   "termo": "File:Roussanou Monastery on its rock at Meteora in winter, Greece, 2009.jpg",
   "candidatas": [
@@ -8,6 +38,21 @@
     "pagina": "https://commons.wikimedia.org/wiki/File:Roussanou_Monastery_on_its_rock_at_Meteora_in_winter,_Greece,_2009.jpg",
     "lic": "CC BY-SA 4.0",
     "autor": "Josep M. Gracia",
+    "w": 4288,
+    "h": 2848
+   }
+  ],
+  "recusadas": []
+ },
+ "3cc6f2eff8": {
+  "termo": "File:Perereca-macaco - Phyllomedusa rohdei.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Perereca-macaco - Phyllomedusa rohdei.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Perereca-macaco_-_Phyllomedusa_rohdei.jpg/1920px-Perereca-macaco_-_Phyllomedusa_rohdei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Perereca-macaco_-_Phyllomedusa_rohdei.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Renato Augusto Martins",
     "w": 4288,
     "h": 2848
    }
@@ -40,6 +85,26 @@
     "autor": "NASA/Michael Studinger",
     "w": 2400,
     "h": 1590
+   }
+  ],
+  "recusadas": []
+ },
+ "6a5bbe46ed": {
+  "termo": "Polarstern sea ice",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "4252d73cfe": {
+  "termo": "File:Sandstone toadstools (Dakota Sandstone, Upper Cretaceous; outcrop south of Interstate 70, Ellsworth County, Kansas, USA) 3 (38335011365).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Sandstone toadstools (Dakota Sandstone, Upper Cretaceous; outcrop south of Interstate 70, Ellsworth County, Kansas, USA) 3 (38335011365).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sandstone_toadstools_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_3_%2838335011365%29.jpg/1920px-Sandstone_toadstools_%28Dakota_Sandstone%2C_Upper_Cretaceous%3B_outcrop_south_of_Interstate_70%2C_Ellsworth_County%2C_Kansas%2C_USA%29_3_%2838335011365%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sandstone_toadstools_(Dakota_Sandstone,_Upper_Cretaceous;_outcrop_south_of_Interstate_70,_Ellsworth_County,_Kansas,_USA)_3_(38335011365).jpg",
+    "lic": "CC BY 2.0",
+    "autor": "James St. John",
+    "w": 2933,
+    "h": 1613
    }
   ],
   "recusadas": []
