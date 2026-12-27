@@ -1,0 +1,16 @@
+// Certificados da WAS: página pública de retirada e painel do Alberto. Worker SEPARADO do site.
+// Segredos (só no painel da Cloudflare, nunca aqui): SENHA_PAINEL e BREVO_API_KEY. Nomes e PDFs ficam no cofre (Durable Object), nunca no repositório.
+{
+  "name": "was-certificados",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_names": false, // sem isto o programa do painel quebra no navegador
+  "routes": [
+    { "pattern": "certificates.worldadventuresociety.org", "custom_domain": true }
+  ],
+  // NÃO apagar: é aqui que ficam os certificados e os registros
+  "durable_objects": { "bindings": [{ "name": "COFRE", "class_name": "Cofre" }] },
+  "migrations": [{ "tag": "cofre-1", "new_sqlite_classes": ["Cofre"] }]
+}
