@@ -674,3 +674,12 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 20h20 (fim do chat 79)
 - 20h13 e 20h15: **15ª RODADA PUBLICADA (oficial 2x)**: Léo Papini com o mapa da WAS; fotos em 40 guias. Contagem certa. Busca refeita.
 - Tudo o que falta e TODAS as perguntas abertas: RELATORIO-PENDENCIAS-2026-12-26-2020.md.
+
+<!-- 27/12, 17h20: perguntas novas (respostas das 16h32) -->
+- Conselho Técnico (30 áreas, 76 nomes do bloco antigo de Quem somos): a lista ainda vale? Lista em ferramentas/respostas-1632-2026-12-27/conselho-tecnico/LISTA.md
+- Edson Vandeira (faleceu em 2025, no Peru): fora do Conselho ou "em memória"?
+- Karina Oliani e Max Fercondini: sair também das listas de embaixadores em Quem somos?
+- Página ou série de mapas ("Mapas que mudaram o mundo", com Hereford)?
+- Exploradores novos: quais dos 12 primeiros da LISTA.md?
+- "Humanizado por" em inglês: "Edited by" ou "With a human touch by"?
+- Lives: Beto Pandiani em 18/4/2020 aconteceu?
