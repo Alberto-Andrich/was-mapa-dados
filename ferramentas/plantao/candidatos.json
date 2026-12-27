@@ -1,25 +1,37 @@
 {
- "gerado": "2026-12-27T17:03+00:00",
+ "gerado": "2026-12-27T21:46+00:00",
  "status": {
   "sd-sci": "ok 39 de 60",
   "sd-env": "ok 29 de 60",
-  "conv": "ok 2 de 25",
+  "conv": "ok 3 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 24 de 30",
+  "deeperblue": "ok 23 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 10 de 10",
+  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 5 de 60",
+  "nasa-iotd": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/feeds/iotd-feed/')",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 18 de 63",
+  "explorersweb": "ok 17 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "f56b8a75c1",
+   "feed": "conv",
+   "fonte": "The Conversation",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
+   "link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480",
+   "data": "2026-12-27T18:42:07+00:00",
+   "desc": "Wave-energy converters are huge machines that generate electricity from ocean waves.",
+   "img": ""
+  },
   {
    "id": "397a9a2893",
    "feed": "deeperblue",
@@ -1866,30 +1878,6 @@
    "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
    "data": "2026-12-16T22:36:10+00:00",
    "desc": "New research explores why some of NZ’s largest companies embrace ambitious emissions reduction targets while others are reluctant to commit to them.",
-   "img": ""
-  },
-  {
-   "id": "5cf924d07a",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Report Reveals Safety Failings In Fatal Police Dive",
-   "link": "https://www.deeperblue.com/report-reveals-safety-failings-in-fatal-police-dive/",
-   "data": "2026-12-16T18:00:00+00:00",
-   "desc": "An investigation into the death of a South Carolina police diver has revealed a series of safety failings during her training course.",
-   "img": ""
-  },
-  {
-   "id": "00fa5f64b2",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Oswald Pereira on Climbing Himlung Solo in December",
-   "link": "https://explorersweb.com/oswald-pereira-on-climbing-himlung-solo-in-december/",
-   "data": "2026-12-16T17:28:18+00:00",
-   "desc": "The 42-year-old Polish alpinist has just climbed 7,126m Himlung in high winds and winter temperatures, completely on his own.",
    "img": ""
   },
   {
