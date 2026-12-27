@@ -48,23 +48,23 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 117 | **Alta** (até 28/12, 9h) | 27/12 11h41 | Limpeza do histórico do GitHub, segunda 28/12 de manhã: exige a Conta 2 PARADA, e ela agora trabalha nos casos do Tribunal | Escolher: parar a outra conta na segunda de manhã, ou deixar a limpeza para depois de 2/1 |
 | 118 | Média | 27/12 11h35 | Reportagens (Heinz, deficiência, comida, ilhas), lista dos perfis e fotos de Marrakech em DNG: ele revisa no computador | LEMBRAR quando ele avisar que está no computador |
 | 119 | Média | 27/12 11h45 | Crédito de quem revisar guia: "Revisado por Fulano de Tal, do Conselho Editorial da WAS" serve? (melhor que "humanizado", que sugere texto de máquina) | Sim ou outra frase |
-| 120 | Média | 27/12 11h45 | Galeria do Thistlegorm: tirar as outras fotos com cara de IA e trocar a capa da galeria? | Sim ou não |
-| 121 | Média | 27/12 11h45 | Radar: aprovar os 2 temas (corais 2027; reserva marinha Rei Dom Carlos)? | Sim ou não |
 | 122 | **Alta** (até 30/12) | 27/12 12h10 | Os 13 programas escondidos: documento com textos e perguntas (responder "1a sim, 1b não"). Urgentes: 5a Socorro ainda é base?; 7a WAS Science aparece no lançamento?; 1a lista de embaixadores vai ao ar como está?; 13a WASrescue vira "WAS Aventura Segura"?; 14a trocar "ajudar na busca" em Conhecendo a WAS?; 14b WAS na Escola em "O que fazemos"? | Responder com número e letra |
 | 123 | **Alta** (até 29/12) | 27/12 12h17 | Lives de 2020 no site: ver se as gravações ainda abrem no Instagram da WAS (há links de 6 partes) ou se ele tem os arquivos; faltam a do Alasca e a primeira, com Celso Cavallini | Olhar e dizer |
-| 124 | Média | 27/12 12h20 | Perfil de Karl Weyprecht: ler o trecho da briga com Payer (revólver), escrito como relato do diário | Ler e dizer se fica |
 | 125 | Média | 27/12 12h33 | Master plans: os cinco programas de 2027 são History, Lives, Embaixadores, Aventura Segura e um mutirão do Conservation? Os cinco verbos (Encontrar, Explorar, Conhecer, Ensinar, Cuidar) organizam a página "O que fazemos"? | RESPONDIDA 27/12 12h56: sim, os cinco como base (pode trocar algum); os verbos organizam a página |
-| 126 | Alta | 27/12 13h40 | "O que fazemos" em cinco verbos: imagem enviada. Posso aplicar no espelho assim? | RESPONDIDA 27/12 13h50: sim, como na imagem |
-| 127 | Média | 27/12 13h40 | Nome do programa de segurança: "Aventura Segura" já é usado por um programa brasileiro. Fica ou vira "WAS Ida e Volta"? | RESPONDIDA 27/12 13h54: nenhum dos dois; precisa de outro nome (sugeri WAS Safety, WAS Ponto de Retorno, WAS Sentinela) |
-| 128 | Média | 27/12 13h40 | WAS na Escola e WAS Science já aparecem em "O que fazemos", com a etiqueta "Em construção"? | RESPONDIDA 27/12 13h54: sim |
-| 129 | Média | 27/12 13h40 | Mistérios e Sobreviventes na home no mesmo formato do Tribunal (3 com foto e 6 só de texto)? | RESPONDIDA 27/12 13h54: sim |
-| 130 | Baixa | 27/12 13h40 | Perfil de Weyprecht: o trecho "Dois chefes e uma briga" fica? | RESPONDIDA 27/12 13h54: fica |
-| 131 | Média | 27/12 14h00 | Nome do programa de segurança: WAS Safety, WAS Ponto de Retorno, WAS Sentinela ou outro? | Escolher |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
 ## Resolvidas
 
+- 120: 27/12: sim; galeria pronta, em gravação.
+- 121: 27/12: sim; os 2 temas estão no espelho.
+- 124: 27/12: fica.
+- 126: 27/12: sim, como na imagem; aplicado.
+- 127: 27/12: WAS Sentinel (27/12, 16h32).
+- 128: 27/12: sim.
+- 129: 27/12: sim; aplicado.
+- 130: 27/12: fica.
+- 131: 27/12: WAS Sentinel (27/12, 16h32).
 - 60: 26/12 (Alberto): assinatura em PNG transparente já enviada na conversa "WAS CERTIFICADOS 01", onde os certificados foram gerados com ela; reenviada em 26/12. Nunca no repositório.
 - 44: 23/12 08h30: SIM. Descrição nova nos cartões e na 1ª frase do perfil.
 - 47: 23/12 08h30: não há outra planilha além do que já temos; "Pamela" é sem acento; o 029 pode ser refeito se precisar.
@@ -155,6 +155,13 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
 | 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
 | 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
+| 132 | **Alta** | 27/12 17h32 | Lugar do segundo encontro com o Belov (a fonte aponta Gjoa Haven, por volta de 25/8/2022) | Ele vai procurar saber |
+| 133 | **Alta** | 27/12 17h55 | Fotos de Cambridge Bay, agosto de 2022: não estão na pasta _WAS. Em que pasta ou disco ficam? | Dizer o lugar; a data da foto também dá o dia do encontro |
+| 134 | **Alta** | 27/12 17h55 | 8 exploradores sem retrato livre (Enrique, Isabel Barreto, Faxian, Shirase, Uemura e outros): podem ir ao ar com foto de lugar? | Sim ou não |
+| 135 | Média | 27/12 17h55 | Curso com Roy e Michelle: antes da partida da Latitude 70 (17/8/2014) ou já na estrada? | Dizer |
+| 136 | **Alta** | 27/12 18h00 | Ícone da série Encontros: 1 (ponto) ou 2 (setas)? Imagem enviada no chat | Escolher |
+| 137 | Média | 27/12 18h00 | Lago Baikal e Poço de Kola: também no modelo de Yamal (sem roteiro, sem custos)? E as fichas de parques russos, sem sugestão de esqui e trilha? | Sim ou não |
+| 138 | Baixa | 27/12 18h00 | Encontro Goss e Dinelli: usar a foto livre de Dinelli na largada de 2008? | Sim ou não |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
