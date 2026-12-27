@@ -1,0 +1,496 @@
+{
+ "caves-of-drach": {
+  "pt": [
+   "As cavernas ficam na saída sul de Porto Cristo, a poucos passos do mar. Manacor, a cidade do município, fica a cerca de 12 km para o interior, e a estrada até Porto Cristo passa pelas Coves dels Hams. Mapa: WAS, sobre o litoral do OpenStreetMap."
+  ],
+  "en": [
+   "The caves are on the southern edge of Porto Cristo, a few steps from the sea. Manacor, the main town of the municipality, lies about 12 km inland, and the road to Porto Cristo passes the Coves dels Hams. Map: WAS, based on the OpenStreetMap coastline."
+  ],
+  "es": [
+   "Las cuevas están a la salida sur de Porto Cristo, a pocos pasos del mar. Manacor, la ciudad del municipio, está a unos 12 km hacia el interior, y la carretera hasta Porto Cristo pasa por las Coves dels Hams. Mapa: WAS, sobre la costa de OpenStreetMap."
+  ],
+  "fr": [
+   "Les grottes se trouvent à la sortie sud de Porto Cristo, à quelques pas de la mer. Manacor, la ville de la commune, est à environ 12 km à l’intérieur des terres, et la route vers Porto Cristo passe par les Coves dels Hams. Carte : WAS, d’après le littoral d’OpenStreetMap."
+  ]
+ },
+ "blue-grotto-capri": {
+  "pt": [
+   "A gruta fica na costa noroeste de Capri, embaixo de Anacapri. Os barcos de Nápoles e de Sorrento chegam a Marina Grande, na costa norte, e de lá outros barcos seguem até a boca da gruta. Por terra, um ônibus desce de Anacapri até uma escada que leva ao mar. Mapa: WAS, sobre o litoral do OpenStreetMap."
+  ],
+  "en": [
+   "The cave lies on the north-west coast of Capri, below Anacapri. Boats from Naples and Sorrento arrive at Marina Grande, on the north coast, and from there other boats go on to the mouth of the cave. By land, a bus goes down from Anacapri to a stairway that leads to the sea. Map: WAS, based on the OpenStreetMap coastline."
+  ],
+  "es": [
+   "La gruta está en la costa noroeste de Capri, debajo de Anacapri. Los barcos de Nápoles y de Sorrento llegan a Marina Grande, en la costa norte, y desde allí otros barcos siguen hasta la boca de la gruta. Por tierra, un autobús baja desde Anacapri hasta una escalera que lleva al mar. Mapa: WAS, sobre la costa de OpenStreetMap."
+  ],
+  "fr": [
+   "La grotte se trouve sur la côte nord-ouest de Capri, sous Anacapri. Les bateaux de Naples et de Sorrente arrivent à Marina Grande, sur la côte nord, et de là d’autres bateaux vont jusqu’à l’entrée de la grotte. Par la route, un bus descend d’Anacapri jusqu’à un escalier qui mène à la mer. Carte : WAS, d’après le littoral d’OpenStreetMap."
+  ]
+ },
+ "frasassi-caves": {
+  "pt": [
+   "A caverna fica no desfiladeiro de Frasassi, cavado pelo rio Sentino, perto do encontro com o rio Esino. A bilheteria e o estacionamento ficam em San Vittore delle Chiuse, junto da abadia. O santuário e o Tempietto do Valadier ficam numa caverna aberta do outro lado do desfiladeiro. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The cave lies in the Frasassi gorge, cut by the Sentino river, near where it meets the Esino. The ticket office and car park are at San Vittore delle Chiuse, next to the abbey. The sanctuary and the Tempietto del Valadier are in an open cave on the other side of the gorge. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "La cueva está en el desfiladero de Frasassi, excavado por el río Sentino, cerca de su encuentro con el río Esino. La taquilla y el estacionamiento están en San Vittore delle Chiuse, junto a la abadía. El santuario y el Tempietto del Valadier están en una cueva abierta al otro lado del desfiladero. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "La grotte se trouve dans les gorges de Frasassi, creusées par le Sentino, près de sa confluence avec l’Esino. La billetterie et le parking sont à San Vittore delle Chiuse, à côté de l’abbaye. Le sanctuaire et le Tempietto du Valadier se trouvent dans une grotte ouverte de l’autre côté des gorges. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "eisriesenwelt": {
+  "pt": [
+   "A caverna fica na encosta oeste do Tennengebirge, a nordeste de Werfen, acima do vale do rio Salzach. O castelo de Hohenwerfen fica no vale, junto da cidade. Bischofshofen fica uns 7 km ao sul de Werfen. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The cave is on the western slope of the Tennengebirge, north-east of Werfen, above the Salzach valley. Hohenwerfen Castle stands in the valley, next to the town. Bischofshofen is about 7 km south of Werfen. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "La cueva está en la ladera oeste del Tennengebirge, al noreste de Werfen, encima del valle del río Salzach. El castillo de Hohenwerfen está en el valle, junto a la ciudad. Bischofshofen queda a unos 7 km al sur de Werfen. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "La grotte se trouve sur le versant ouest du Tennengebirge, au nord-est de Werfen, au-dessus de la vallée de la Salzach. Le château de Hohenwerfen est dans la vallée, à côté de la ville. Bischofshofen est à environ 7 km au sud de Werfen. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "skocjan-caves": {
+  "pt": [
+   "As cavernas ficam 4 km a sudeste de Divača, onde estão a estação de trem e a saída da autoestrada. O rio Reka vem do sudeste, passa por Famlje e entra na terra em Škocjan. Lipica e a caverna Vilenica ficam a oeste, perto de Sežana. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The caves lie 4 km south-east of Divača, where the railway station and the motorway exit are. The Reka comes from the south-east, passes Famlje and goes underground at Škocjan. Lipica and Vilenica Cave lie to the west, near Sežana. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "Las cuevas están 4 km al sureste de Divača, donde se encuentran la estación de tren y la salida de la autopista. El Reka llega desde el sureste, pasa por Famlje y se mete bajo tierra en Škocjan. Lipica y la cueva Vilenica quedan al oeste, cerca de Sežana. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Les grottes se trouvent à 4 km au sud-est de Divača, où se trouvent la gare et la sortie d’autoroute. La Reka arrive du sud-est, passe par Famlje et s’enfonce sous terre à Škocjan. Lipica et la grotte de Vilenica sont à l’ouest, près de Sežana. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "waitomo-caves": {
+  "pt": [
+   "As três cavernas turísticas ficam a poucos quilômetros umas das outras, perto da vila de Waitomo. A Te Anga Road segue para oeste até a ponte natural de Mangapohue e a cachoeira de Marokopa. Te Kūiti, a cidade mais próxima, fica 12 km a sudeste. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The three show caves are a few kilometres from one another, near Waitomo village. Te Anga Road runs west to the Mangapohue Natural Bridge and Marokopa Falls. Te Kūiti, the nearest town, is 12 km to the south-east. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "Las tres cuevas turísticas están a pocos kilómetros unas de otras, cerca del pueblo de Waitomo. La Te Anga Road sigue hacia el oeste hasta el puente natural de Mangapohue y la cascada de Marokopa. Te Kūiti, la ciudad más cercana, está 12 km al sudeste. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Les trois grottes touristiques sont à quelques kilomètres les unes des autres, près du village de Waitomo. La Te Anga Road file vers l’ouest jusqu’au pont naturel de Mangapohue et à la cascade de Marokopa. Te Kūiti, la ville la plus proche, est à 12 km au sud-est. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "carlsbad-caverns": {
+  "pt": [
+   "A caverna fica no alto de uma escarpa das montanhas Guadalupe. Whites City está na estrada US 62/180, a 11 km do centro de visitantes, e a cidade de Carlsbad fica a cerca de 32 km ao norte. Ao sul, já no Texas, está o Guadalupe Peak. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The cave sits high on an escarpment of the Guadalupe Mountains. Whites City is on US 62/180, 11 km from the visitor center, and the town of Carlsbad lies about 32 km to the north. To the south, already in Texas, is Guadalupe Peak. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "La cueva está en lo alto de un escarpe de las montañas Guadalupe. Whites City está en la carretera US 62/180, a 11 km del centro de visitantes, y la ciudad de Carlsbad queda a unos 32 km al norte. Al sur, ya en Texas, está el Guadalupe Peak. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "La grotte se trouve en haut d’un escarpement des monts Guadalupe. Whites City est sur la route US 62/180, à 11 km du centre d’accueil, et la ville de Carlsbad se trouve à environ 32 km au nord. Au sud, déjà au Texas, se dresse le Guadalupe Peak. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "mammoth-cave": {
+  "pt": [
+   "A caverna fica ao sul do rio Green, que corta o parque de leste a oeste. Sand Cave, onde Floyd Collins ficou preso em 1925, está perto da estrada de Cave City. Rios: OpenStreetMap. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The cave lies south of the Green River, which crosses the park from east to west. Sand Cave, where Floyd Collins was trapped in 1925, is near the road from Cave City. Rivers: OpenStreetMap. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "La cueva está al sur del río Green, que cruza el parque de este a oeste. Sand Cave, donde Floyd Collins quedó atrapado en 1925, está cerca de la carretera de Cave City. Ríos: OpenStreetMap. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "La grotte se trouve au sud de la rivière Green, qui traverse le parc d’est en ouest. Sand Cave, où Floyd Collins resta coincé en 1925, est près de la route de Cave City. Rivières : OpenStreetMap. Carte : WAS, sur Natural Earth."
+  ]
+ },
+ "ojos-del-salado": {
+  "pt": [
+   "O tracejado vermelho mostra o acesso de Laguna Verde aos refúgios Atacama e Tejos e ao cume. Traçado aproximado. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The red dashed line shows the access from Laguna Verde to the Atacama and Tejos refuges and the summit. Approximate route. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "La línea discontinua roja muestra el acceso de Laguna Verde a los refugios Atacama y Tejos y a la cumbre. Trazado aproximado. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Le tireté rouge indique l’accès depuis Laguna Verde aux refuges Atacama et Tejos et au sommet. Tracé approximatif. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "hang-son-doong": {
+  "pt": [
+   "Em amarelo, o caminho da expedição britânica de 2009, desde a estrada 20, por Ban Đoòng e Hang Én, até a entrada de Sơn Đoòng; as expedições de hoje seguem o mesmo trajeto. Traçado aproximado. Mapa: WAS."
+  ],
+  "en": [
+   "In yellow, the route of the 2009 British expedition from Road 20 through Ban Đoòng and Hang Én to the entrance of Sơn Đoòng; today's expeditions follow the same path. Approximate route. Map: WAS."
+  ],
+  "es": [
+   "En amarillo, el camino de la expedición británica de 2009 desde la carretera 20, por Ban Đoòng y Hang Én, hasta la entrada de Sơn Đoòng; las expediciones de hoy siguen el mismo trayecto. Trazado aproximado. Mapa: WAS."
+  ],
+  "fr": [
+   "En jaune, le chemin de l’expédition britannique de 2009, depuis la route 20, par Ban Đoòng et Hang Én, jusqu’à l’entrée de Sơn Đoòng ; les expéditions d’aujourd’hui suivent le même trajet. Tracé approximatif. Carte : WAS."
+  ]
+ },
+ "broad-peak": {
+  "pt": [
+   "Em vermelho, o caminho de Skardu a Shigar, Askole e, pelo Glaciar Baltoro, a Concordia. O tracejado mostra a saída pelo Gondogoro La até Hushe. Traçados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the way from Skardu to Shigar, Askole and, along the Baltoro Glacier, to Concordia. The dashed line shows the exit over the Gondogoro La to Hushe. Approximate routes. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el camino de Skardu a Shigar, Askole y, por el glaciar Baltoro, a Concordia. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Trazados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le chemin de Skardu à Shigar, à Askole puis, par le glacier du Baltoro, à Concordia. Les pointillés indiquent la sortie par le Gondogoro La jusqu’à Hushe. Tracés approximatifs. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "gasherbrum-i": {
+  "pt": [
+   "Em vermelho, o caminho de Skardu a Shigar, Askole e, pelo Glaciar Baltoro, a Concordia. O tracejado mostra a saída pelo Gondogoro La até Hushe. Traçados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the way from Skardu to Shigar, Askole and, along the Baltoro Glacier, to Concordia. The dashed line shows the exit over the Gondogoro La to Hushe. Approximate routes. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el camino de Skardu a Shigar, Askole y, por el glaciar Baltoro, a Concordia. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Trazados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le chemin de Skardu à Shigar, Askole puis, par le glacier du Baltoro, Concordia. Le pointillé indique la sortie par le Gondogoro La jusqu’à Hushe. Tracés approximatifs. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "annapurna-i": {
+  "pt": [
+   "Em vermelho, a trilha de Pokhara por Ghandruk até o campo-base do Annapurna, no Santuário. O tracejado mostra o Circuito do Annapurna, de Besisahar a Manang, ao passo Thorong La, a Muktinath e a Jomsom. Traçados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the trail from Pokhara through Ghandruk to Annapurna Base Camp, in the Sanctuary. The dashed line shows the Annapurna Circuit, from Besisahar to Manang, the Thorong La pass, Muktinath and Jomsom. Approximate routes. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el sendero de Pokhara por Ghandruk hasta el campo base del Annapurna, en el Santuario. La línea punteada muestra el Circuito del Annapurna, de Besisahar a Manang, al paso Thorong La, a Muktinath y a Jomsom. Trazados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le sentier de Pokhara par Ghandruk jusqu’au camp de base de l’Annapurna, dans le Sanctuaire. Les pointillés indiquent le Circuit de l’Annapurna, de Besisahar à Manang, au col du Thorong La, à Muktinath et à Jomsom. Tracés approximatifs. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "nanga-parbat": {
+  "pt": [
+   "Em vermelho, o caminho da ponte Raikot, na Karakoram Highway, a Tato, Fairy Meadows e o campo-base da face Rakhiot. O tracejado mostra o caminho de Astore a Tarishing e ao campo-base Rupal. Traçados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the route from Raikot Bridge, on the Karakoram Highway, to Tato, Fairy Meadows and the base camp of the Rakhiot face. The dashed line shows the route from Astore to Tarishing and Rupal base camp. Approximate routes. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el camino del puente Raikot, en la Karakoram Highway, a Tato, Fairy Meadows y el campo base de la cara Rakhiot. La línea punteada muestra el camino de Astore a Tarishing y al campo base Rupal. Trazados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le chemin du pont de Raikot, sur la Karakoram Highway, à Tato, Fairy Meadows et le camp de base de la face Rakhiot. Les pointillés montrent le chemin d’Astore à Tarishing et au camp de base Rupal. Tracés approximatifs. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "manaslu": {
+  "pt": [
+   "Em vermelho, o Circuito do Manaslu, de Arughat a Dharapani pelo Larkya La. O tracejado mostra o desvio pelo vale de Tsum até Mu Gompa. Traçados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the Manaslu Circuit, from Arughat to Dharapani over the Larkya La. The dashed line shows the detour through the Tsum valley to Mu Gompa. Approximate routes. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el Circuito del Manaslu, de Arughat a Dharapani por el Larkya La. La línea discontinua muestra el desvío por el valle de Tsum hasta Mu Gompa. Trazados aproximados. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le tour du Manaslu, d’Arughat à Dharapani par le Larkya La. Les pointillés indiquent le détour par la vallée de Tsum jusqu’à Mu Gompa. Tracés approximatifs. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "dhaulagiri": {
+  "pt": [
+   "Em vermelho, o circuito do Dhaulagiri, de Darbang a Marpha. O tracejado mostra a trilha do vale do Kali Gandaki, de Beni a Jomsom, por Tatopani, Ghasa e Tukuche. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the Dhaulagiri Circuit, from Darbang to Marpha. The dashed line shows the Kali Gandaki valley trail, from Beni to Jomsom, via Tatopani, Ghasa and Tukuche. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el circuito del Dhaulagiri, de Darbang a Marpha. La línea discontinua muestra el sendero del valle del Kali Gandaki, de Beni a Jomsom, por Tatopani, Ghasa y Tukuche. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le circuit du Dhaulagiri, de Darbang à Marpha. Les pointillés indiquent le sentier de la vallée de la Kali Gandaki, de Beni à Jomsom, par Tatopani, Ghasa et Tukuche. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "aleutian-islands": {
+  "pt": [
+   "O arco das Aleutas separa o Mar de Bering, ao norte, do Oceano Pacífico, ao sul. As ilhas de Kiska e Attu ficam mais a oeste, perto da Rússia. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The Aleutian arc separates the Bering Sea, to the north, from the Pacific Ocean, to the south. The islands of Kiska and Attu lie further west, near Russia. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "El arco de las Aleutianas separa el mar de Bering, al norte, del océano Pacífico, al sur. Las islas de Kiska y Attu quedan más al oeste, cerca de Rusia. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "L’arc des Aléoutiennes sépare la mer de Béring, au nord, de l’océan Pacifique, au sud. Les îles Kiska et Attu se trouvent plus à l’ouest, près de la Russie. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "cho-oyu": {
+  "pt": [
+   "Em vermelho, o trekking de Lukla a Gokyo. O tracejado mostra a subida ao Gokyo Ri, a volta por Renjo La e Thame e a velha rota do Nangpa La. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the trek from Lukla to Gokyo. The dashed lines show the climb up Gokyo Ri, the return via the Renjo La and Thame, and the old Nangpa La route. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el trekking de Lukla a Gokyo. La línea discontinua muestra la subida al Gokyo Ri, el regreso por el Renjo La y Thame y la vieja ruta del Nangpa La. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le trek de Lukla à Gokyo. Les pointillés indiquent la montée au Gokyo Ri, le retour par le Renjo La et Thame, et la vieille route du Nangpa La. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "makalu": {
+  "pt": [
+   "Em vermelho, o trekking de Tumlingtar ao campo-base do Makalu pelo vale do Arun e pelo vale do Barun. O tracejado mostra a subida ao cume. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the trek from Tumlingtar to Makalu Base Camp through the Arun and Barun valleys. The dashed line shows the climb to the summit. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el trekking de Tumlingtar al campamento base del Makalu por el valle del Arun y el valle del Barun. La línea discontinua muestra la subida a la cumbre. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le trek de Tumlingtar au camp de base du Makalu par la vallée de l’Arun et la vallée du Barun. Les pointillés indiquent la montée au sommet. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "lhotse": {
+  "pt": [
+   "Em vermelho, o trekking de Lukla até Chhukung e a base da face sul do Lhotse. O tracejado mostra o desvio ao Island Peak e o caminho de Dingboche ao campo-base do Everest. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the trek from Lukla to Chhukung and the foot of the south face of Lhotse. The dashed lines show the detour to Island Peak and the trail from Dingboche to Everest Base Camp. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el trekking de Lukla a Chhukung y la base de la cara sur del Lhotse. La línea discontinua muestra el desvío al Island Peak y el camino de Dingboche al campo base del Everest. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le trek de Lukla jusqu’à Chhukung et le pied de la face sud du Lhotse. Les pointillés indiquent le détour vers l’Island Peak et le chemin de Dingboche au camp de base de l’Everest. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "kangchenjunga": {
+  "pt": [
+   "Em vermelho, o trekking de Taplejung ao campo-base norte, em Pangpema. O tracejado mostra o caminho ao campo-base sul, em Oktang, e a trilha de Yuksom ao Goecha La, no Sikkim. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the trek from Taplejung to the north base camp, at Pangpema. The dashed lines show the route to the south base camp, at Oktang, and the trail from Yuksom to Goecha La, in Sikkim. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el trekking de Taplejung al campo base norte, en Pangpema. Las líneas discontinuas muestran el camino al campo base sur, en Oktang, y el sendero de Yuksom al Goecha La, en Sikkim. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le trek de Taplejung au camp de base nord, à Pangpema. Les pointillés indiquent le chemin du camp de base sud, à Oktang, et le sentier de Yuksom au Goecha La, au Sikkim. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "k2": {
+  "pt": [
+   "Em vermelho, o caminho de Skardu ao campo-base do K2, de jipe até Askole e depois a pé pelo Baltoro. O tracejado mostra a saída pelo Gondogoro La até Hushe. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the way from Skardu to K2 Base Camp, by jeep to Askole and then on foot along the Baltoro. The dashed line shows the exit over Gondogoro La to Hushe. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el camino de Skardu al campo base del K2, en jeep hasta Askole y luego a pie por el Baltoro. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le chemin de Skardu au camp de base du K2, en jeep jusqu’à Askole puis à pied par le Baltoro. Le pointillé indique la sortie par le Gondogoro La jusqu’à Hushe. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "mount-kosciuszko": {
+  "pt": [
+   "Em vermelho, as duas caminhadas ao cume: desde o alto do teleférico de Thredbo e desde Charlotte Pass, que se encontram no Rawson Pass. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the two summit walks: from the top of the Thredbo chairlift and from Charlotte Pass, which meet at Rawson Pass. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, las dos caminatas a la cima: desde lo alto del telesilla de Thredbo y desde Charlotte Pass, que se unen en el Rawson Pass. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, les deux randonnées vers le sommet : depuis le haut du télésiège de Thredbo et depuis Charlotte Pass, qui se rejoignent au Rawson Pass. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "carstensz-pyramid": {
+  "pt": [
+   "Em vermelho, o voo de helicóptero de Timika ao campo-base. A mina de Grasberg fica a poucos quilômetros do cume, e não é permitido atravessá-la para chegar à montanha. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the helicopter flight from Timika to base camp. The Grasberg mine lies a few kilometres from the summit, and crossing it to reach the mountain is not allowed. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "En rojo, el vuelo en helicóptero de Timika al campo base. La mina de Grasberg queda a pocos kilómetros de la cumbre, y no está permitido atravesarla para llegar a la montaña. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, le vol en hélicoptère de Timika au camp de base. La mine de Grasberg se trouve à quelques kilomètres du sommet, et il est interdit de la traverser pour rejoindre la montagne. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "vinson-massif": {
+  "pt": [
+   "Em vermelho, a rota normal: do campo-base na Geleira Branscomb, pelo campo baixo e pelo campo alto, até o cume. O acampamento de Union Glacier fica a cerca de 150 km a sudeste. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the normal route: from base camp on the Branscomb Glacier, through low camp and high camp, to the summit. The Union Glacier camp lies about 150 km to the southeast. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "En rojo, la ruta normal: desde el campo base en el Glaciar Branscomb, por el campo bajo y el campo alto, hasta la cumbre. El campamento de Union Glacier queda a unos 150 km al sureste. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, la voie normale : du camp de base sur le glacier Branscomb, par le camp bas et le camp haut, jusqu’au sommet. Le camp d’Union Glacier se trouve à environ 150 km au sud-est. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "mount-everest": {
+  "pt": [
+   "Em vermelho, as rotas ao cume: a do sul, pelo Colo Sul, e a do norte, pelo Tibete. Em linha clara, o caminho do trekking de Lukla ao campo-base sul. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "In red, the summit routes: the southern one, via the South Col, and the northern one, through Tibet. In a light line, the trekking path from Lukla to South Base Camp. Map: WAS, on Natural Earth."
+  ],
+  "es": [
+   "En rojo, las rutas a la cumbre: la del sur, por el Collado Sur, y la del norte, por el Tíbet. En línea clara, el camino del trekking de Lukla al campo base sur. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "En rouge, les voies vers le sommet : celle du sud, par le col Sud, et celle du nord, par le Tibet. En trait clair, le tracé du trek de Lukla au camp de base sud. Carte : WAS, sur fond Natural Earth."
+  ]
+ },
+ "cape-horn": {
+  "pt": [
+   "Puerto Williams e Ushuaia ficam no Canal Beagle. O Horn fica cerca de 100 km ao sul, no fim do arquipélago. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "Puerto Williams and Ushuaia are on the Beagle Channel. The Horn lies about 100 km to the south, at the end of the archipelago. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "Puerto Williams y Ushuaia están en el Canal Beagle. El Cabo de Hornos queda a unos 100 km al sur, al final del archipiélago. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Puerto Williams et Ushuaia se trouvent sur le canal Beagle. Le Horn est à environ 100 km au sud, au bout de l’archipel. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "santorini-volcano": {
+  "pt": [
+   "Santorini fica no sul das Cíclades. Nea Kameni está no meio da caldeira, a poucos quilômetros de Fira. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "Santorini lies in the southern Cyclades. Nea Kameni is in the middle of the caldera, a few kilometers from Fira. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "Santorini está en el sur de las Cícladas. Nea Kameni está en medio de la caldera, a pocos kilómetros de Fira. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Santorin se trouve au sud des Cyclades. Nea Kameni est au milieu de la caldeira, à quelques kilomètres de Fira. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "valdes-peninsula": {
+  "pt": [
+   "A estrada entra pelo istmo Carlos Ameghino e chega a Puerto Pirámides. Punta Norte, Caleta Valdés e Punta Delgada ficam nas pontas da península, por estradas de terra. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The road enters across the Carlos Ameghino isthmus and reaches Puerto Pirámides. Punta Norte, Caleta Valdés and Punta Delgada lie at the tips of the peninsula, on dirt roads. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "La ruta entra por el istmo Carlos Ameghino y llega a Puerto Pirámides. Punta Norte, Caleta Valdés y Punta Delgada están en los extremos de la península, por caminos de tierra. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "La route entre par l’isthme Carlos Ameghino et arrive à Puerto Pirámides. Punta Norte, Caleta Valdés et Punta Delgada se trouvent aux extrémités de la péninsule, par des pistes. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "ss-thistlegorm": {
+  "pt": [
+   "O Thistlegorm fica no Estreito de Gubal, entre a ponta do Sinai e a costa africana do Egito, no caminho dos navios para o Canal de Suez. Mapa: WAS, sobre Natural Earth."
+  ],
+  "en": [
+   "The Thistlegorm lies in the Strait of Gubal, between the tip of Sinai and Egypt's African coast, on the shipping route to the Suez Canal. Map: WAS, based on Natural Earth."
+  ],
+  "es": [
+   "El Thistlegorm está en el estrecho de Gubal, entre la punta del Sinaí y la costa africana de Egipto, en la ruta de los barcos hacia el canal de Suez. Mapa: WAS, sobre Natural Earth."
+  ],
+  "fr": [
+   "Le Thistlegorm se trouve dans le détroit de Gubal, entre la pointe du Sinaï et la côte africaine de l’Égypte, sur la route des navires vers le canal de Suez. Carte : WAS, d’après Natural Earth."
+  ]
+ },
+ "banff-national-park": {
+  "pt": [
+   "Em amarelo tracejado, a estrada do Lago Moraine, fechada a carros particulares. O traçado das estradas é esquemático; o contorno do parque, o rio Bow e os lagos seguem os dados do OpenStreetMap. Mapa: WAS. Dados © colaboradores do OpenStreetMap (ODbL)."
+  ],
+  "en": [
+   "The dashed yellow line shows the Moraine Lake road, closed to private cars. Road lines are schematic; the park boundary, the Bow River and the lakes follow OpenStreetMap data. Map: WAS. Data © OpenStreetMap contributors (ODbL)."
+  ],
+  "es": [
+   "En amarillo discontinuo, la carretera del lago Moraine, cerrada a los coches particulares. El trazado de las carreteras es esquemático; el contorno del parque, el río Bow y los lagos siguen los datos de OpenStreetMap. Mapa: WAS. Datos © colaboradores de OpenStreetMap (ODbL)."
+  ],
+  "fr": [
+   "En jaune pointillé, la route du lac Moraine, fermée aux voitures particulières. Le tracé des routes est schématique ; le contour du parc, la rivière Bow et les lacs suivent les données d’OpenStreetMap. Carte : WAS. Données © contributeurs d’OpenStreetMap (ODbL)."
+  ]
+ },
+ "manu-national-park": {
+  "pt": [
+   "A estrada sai de Cusco, passa por Paucartambo e pelo mirante de Tres Cruces e desce até Atalaya. Dali, barcos seguem pelo Alto Madre de Dios até Boca Manu e sobem o rio Manu até os lagos. O traçado da estrada é esquemático; o contorno do parque e os rios seguem os dados do OpenStreetMap. Mapa: WAS. Dados © colaboradores do OpenStreetMap (ODbL)."
+  ],
+  "en": [
+   "The road leaves Cusco, passes through Paucartambo and the Tres Cruces viewpoint and descends to Atalaya. From there, boats travel down the Alto Madre de Dios to Boca Manu and up the Manu River to the lakes. The road route is schematic; the park boundary and rivers follow OpenStreetMap data. Map: WAS. Data © OpenStreetMap contributors (ODbL)."
+  ],
+  "es": [
+   "La carretera sale de Cusco, pasa por Paucartambo y por el mirador de Tres Cruces y baja hasta Atalaya. Desde allí, los botes siguen por el Alto Madre de Dios hasta Boca Manu y remontan el río Manu hasta las lagunas. El trazado de la carretera es esquemático; el contorno del parque y los ríos siguen los datos de OpenStreetMap. Mapa: WAS. Datos © colaboradores de OpenStreetMap (ODbL)."
+  ],
+  "fr": [
+   "La route part de Cuzco, passe par Paucartambo et le belvédère de Tres Cruces, puis descend jusqu’à Atalaya. De là, des bateaux suivent l’Alto Madre de Dios jusqu’à Boca Manu et remontent la rivière Manú jusqu’aux lacs. Le tracé de la route est schématique ; le contour du parc et les rivières suivent les données d’OpenStreetMap. Carte : WAS. Données © contributeurs d’OpenStreetMap (ODbL)."
+  ]
+ },
+ "iguazu-national-park": {
+  "pt": [
+   "A região: os dois parques nacionais formam um só bloco de floresta entre Brasil e Argentina, a poucos quilômetros de Foz do Iguaçu, de Puerto Iguazú e de Ciudad del Este. Mapa: WAS. Dados © colaboradores do OpenStreetMap (ODbL).",
+   "As quedas de perto: a Trilha das Cataratas (Brasil) acompanha o cânion; os circuitos Superior e Inferior e a passarela da Garganta del Diablo (Argentina) entram no rio. Mapa: WAS. Dados © colaboradores do OpenStreetMap (ODbL)."
+  ],
+  "en": [
+   "The region: the two national parks form a single block of forest between Brazil and Argentina, just a few kilometers from Foz do Iguaçu, Puerto Iguazú, and Ciudad del Este. Map: WAS. Data © OpenStreetMap contributors (ODbL).",
+   "The falls up close: the Falls Trail (Brazil) follows the canyon; the Upper and Lower circuits and the Devil's Throat walkway (Argentina) extend out over the river. Map: WAS. Data © OpenStreetMap contributors (ODbL)."
+  ],
+  "es": [
+   "La región: los dos parques nacionales forman un solo bloque de bosque entre Brasil y Argentina, a pocos kilómetros de Foz do Iguaçu, Puerto Iguazú y Ciudad del Este. Mapa: WAS. Datos © colaboradores de OpenStreetMap (ODbL).",
+   "Las cataratas de cerca: el Sendero de las Cataratas (Brasil) acompaña el cañón; los circuitos Superior e Inferior y la pasarela de la Garganta del Diablo (Argentina) se adentran en el río. Mapa: WAS. Datos © colaboradores de OpenStreetMap (ODbL)."
+  ],
+  "fr": [
+   "La région : les deux parcs nationaux forment un seul massif forestier entre le Brésil et l’Argentine, à quelques kilomètres de Foz do Iguaçu, de Puerto Iguazú et de Ciudad del Este. Carte : WAS. Données © contributeurs d’OpenStreetMap (ODbL).",
+   "Les chutes de près : la Trilha das Cataratas (Brésil) longe le canyon ; les circuits Superior et Inferior et la passerelle de la Garganta del Diablo (Argentine) s’avancent dans le fleuve. Carte : WAS. Données © contributeurs d’OpenStreetMap (ODbL)."
+  ]
+ },
+ "john-rae": {
+  "pt": [
+   "John Rae no Ártico canadense, de 1846 a 1854. Mapa elaborado pela WAS sobre dados de domínio público do Natural Earth; rotas aproximadas."
+  ],
+  "en": [
+   "John Rae in the Canadian Arctic, 1846 to 1854. Map by WAS using public domain data from Natural Earth; routes are approximate."
+  ],
+  "es": [
+   "John Rae en el Ártico canadiense, de 1846 a 1854. Mapa elaborado por la WAS con datos de dominio público de Natural Earth; rutas aproximadas."
+  ],
+  "fr": [
+   "John Rae dans l’Arctique canadien, de 1846 à 1854. Carte réalisée par la WAS à partir de données du domaine public de Natural Earth ; itinéraires approximatifs."
+  ]
+ },
+ "jules-dumont-durville": {
+  "pt": [
+   "A viagem do Astrolabe e do Zélée, de 1837 a 1840. Mapa elaborado pela WAS sobre dados de domínio público do Natural Earth; rota aproximada."
+  ],
+  "en": [
+   "The voyage of the Astrolabe and the Zélée, 1837 to 1840. Map made by WAS with public domain data from Natural Earth; route is approximate."
+  ],
+  "es": [
+   "El viaje del Astrolabe y el Zélée, de 1837 a 1840. Mapa elaborado por la WAS con datos de dominio público de Natural Earth; ruta aproximada."
+  ],
+  "fr": [
+   "Le voyage de l’Astrolabe et de la Zélée, de 1837 à 1840. Carte réalisée par la WAS à partir de données du domaine public de Natural Earth ; itinéraire approximatif."
+  ]
+ }
+}
