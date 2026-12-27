@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T13:36:20Z",
+ "at": "2026-12-27T16:41:29Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 7,
+ "hoje": 16,
  "dias": {
-  "2026-12-27": 7,
+  "2026-12-27": 16,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -74,6 +74,78 @@
    "secao": "Mapa da aventura, globo, linha do…",
    "titulo": "A descoberta da Terra de Francisco José",
    "link": "https://was-mirror.webflow.io/destinations/franz-josef-land",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Karl Weyprecht",
+   "link": "https://was-mirror.webflow.io/explorers/karl-weyprecht",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Quem achou a nascente do Nilo?",
+   "link": "https://was-mirror.webflow.io/court-of-history/who-found-the-source-of-the-nile",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Scott falhou por erro ou por azar?",
+   "link": "https://was-mirror.webflow.io/court-of-history/scott-south-pole-error-or-bad-luck",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Quem “descobriu” Machu Picchu?",
+   "link": "https://was-mirror.webflow.io/court-of-history/who-discovered-machu-picchu",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Darwin ou Wallace",
+   "link": "https://was-mirror.webflow.io/court-of-history/darwin-or-wallace-evolution",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Quem completou a primeira volta ao mundo",
+   "link": "https://was-mirror.webflow.io/court-of-history/first-around-the-world-elcano-or-enrique",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "O mapa de Piri Reis mostra a Antártida?",
+   "link": "https://was-mirror.webflow.io/court-of-history/piri-reis-map-antarctica",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Bartolomeu de Gusmão voou em 1709?",
+   "link": "https://was-mirror.webflow.io/court-of-history/did-bartolomeu-de-gusmao-fly-1709",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Cesare Maestri subiu o Cerro Torre em 1959?",
+   "link": "https://was-mirror.webflow.io/court-of-history/did-maestri-climb-cerro-torre-1959",
    "publicado": false
   },
   {
@@ -266,78 +338,6 @@
    "secao": "Livros",
    "titulo": "The Last Days of the Incas",
    "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-last-days-of-the-incas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "Os seis de ʻAta",
-   "link": "https://was-mirror.webflow.io/survivors/six-tongans-ata-island",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ada Blackjack",
-   "link": "https://was-mirror.webflow.io/explorers/ada-blackjack",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Sidi Mubarak Bombay",
-   "link": "https://was-mirror.webflow.io/explorers/sidi-mubarak-bombay",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Suersaq",
-   "link": "https://was-mirror.webflow.io/explorers/hans-hendrik",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Taqulittuq",
-   "link": "https://was-mirror.webflow.io/explorers/taqulittuq",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Thanadelthur",
-   "link": "https://was-mirror.webflow.io/explorers/thanadelthur",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Matonabbee",
-   "link": "https://was-mirror.webflow.io/explorers/matonabbee",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Estevanico",
-   "link": "https://was-mirror.webflow.io/explorers/estevanico",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "York",
-   "link": "https://was-mirror.webflow.io/explorers/york",
    "publicado": false
   }
  ]
