@@ -13,16 +13,17 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Série Encontros: 15 histórias no molde (9 da casa e o lote A), mapa da WAS em cada uma, páginas no Webflow | 1 | 27/12 18h30 | `ferramentas/series/encontros/aprovados/` |
+| Série Encontros: 13 no espelho; montar os lotes B, C e D no molde, com foto e mapa; conferir as frases entre aspas; publicar com o sim do Alberto | 1 | 27/12 18h45 | `ferramentas/series/encontros/aprovados/` e `citacoes-2026-12-27/` |
+| Encontro novo: Saint-Exupéry e Guillaumet, junho de 1930 (pedido às 18h30) | 1 | 27/12 18h32 | `ferramentas/series/encontros/aprovados/` |
 | 16 perfis de exploradores: 8 no ar (27/12, 18h35); 8 sem retrato esperam o Alberto | 1 | 27/12 18h35 | `ferramentas/exploradores-16-2026-12-27/` |
 | Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Encontros, lote B: 11, 16, 17, 18, 19 e 20 (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-10.md` |
-| Encontros, lote C: 21, 22, 23 e 24 (4 línguas); o 27 ficou fora | 2 | 1 | `ferramentas/conta2-c/RETORNO-11.md` |
-| Encontros, lote D: 30, 31, 32, 33 e 34 (4 línguas). Retorno único do PROMPT-4 | 2 | 1 | `ferramentas/conta2-c/RETORNO-12.md` |
+| Encontros, lote B: 11, 16, 17, 18, 19 e 20 (4 línguas) | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-10.md` |
+| Encontros, lote C: 21, 22, 23 e 24 (4 línguas); o 27 ficou fora | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-11.md` |
+| Encontros, lote D: 30, 31, 32, 33 e 34 (4 línguas). Retorno único do PROMPT-4 | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-12.md` |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
