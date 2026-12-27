@@ -1,0 +1,30 @@
+{
+ "nota": "Grupo 3 dos perfis novos (27/12/2026). Mesmo desenho de exploradores-16-2026-12-27/lote.json e ajustes.py. Katia e Maurice sobem juntos. 'lugares' traz só o endereço do guia: os ids do CMS não estão no repositório, menos Machu Picchu e Kīlauea.",
+ "ordem": ["mehdi", "lizarraga", "reiche", "katia", "maurice"],
+ "slugs": {"mehdi": "amir-mehdi", "lizarraga": "agustin-lizarraga", "reiche": "maria-reiche", "katia": "katia-krafft", "maurice": "maurice-krafft"},
+ "nome_cms": {},
+ "variantes": {
+  "mehdi": ["Amir Mahdi", "Hunza Mehdi"],
+  "lizarraga": ["Agustín Lizárraga Ruiz", "Agustin Lizarraga"],
+  "reiche": ["María Reiche", "Maria Reiche-Grosse"],
+  "katia": ["Katia Conrad"],
+  "maurice": []
+ },
+ "variantes_fora_de_proposito": "Mehdi, Mahdi, Lizárraga, Reiche e Krafft sozinhos: há outras pessoas com esses nomes. 'Katia e Maurice Krafft' numa frase liga os dois se o ligador aceitar nome completo.",
+ "lugares_slugs": {
+  "mehdi": ["hunza-valley", "k2", "nanga-parbat"],
+  "lizarraga": ["machu-picchu", "cusco-sacred-valley"],
+  "reiche": ["nazca-lines"],
+  "katia": ["stromboli", "mount-etna", "mount-nyiragongo", "kilauea"],
+  "maurice": ["stromboli", "ol-doinyo-lengai", "kilauea"]
+ },
+ "lugares_ids_achados": {"machu-picchu": "6b2c08911bcdac593d27a6de", "kilauea": "6b08662b776e3accbcc45cce"},
+ "paginas_que_devem_apontar_para_eles": {
+  "mehdi": ["/court-of-history/bonatti-k2-1954-oxygen", "/explorers/walter-bonatti", "/explorers/hermann-buhl"],
+  "lizarraga": ["/court-of-history/who-discovered-machu-picchu", "/explorers/hiram-bingham", "/accidental-discoveries/machu-picchu-lost-found"],
+  "reiche": ["/destinations/nazca-lines", "/explorers/julio-c-tello"],
+  "katia": ["/guias-de-destino/vulcoes"],
+  "maurice": ["/guias-de-destino/vulcoes"]
+ },
+ "corrigir_no_ar": "Linha do tempo (n169) e Neste dia de 25/03/1946 dizem que Maurice Krafft nasceu em Guebwiller. Quase todas as fontes dizem Mulhouse (Vulcania, Wikipédia em francês e em inglês, Commons)."
+}

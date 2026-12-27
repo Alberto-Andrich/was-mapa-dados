@@ -1,0 +1,22 @@
+# Fotos do grupo 3. Formato de exploradores-16-2026-12-27/fotos-16.txt: comentário (perfil, posição | chave | crédito e licença | página | o que olhar) e, abaixo, o nome exato no Commons.
+# Autor e licença foram lidos nos resultados da busca, sem abrir a página do Commons. Só foram vistas as que estão marcadas "vista".
+# amir-mehdi, principal | Amir_Mehdi_-_Hunza_Mehdi-60c23c64 | Zachaboi, 23/4/2017, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Amir_Mehdi_-_Hunza_Mehdi.jpg | RETRATO, 626 x 871. Mehdi com medalhas. Dúvida: o autor marcou "obra própria" em 2017, mas Mehdi morreu em 1999: deve ser cópia de foto antiga, talvez da família. Se Alberto não quiser arriscar, usar "K2 campXI bivouacBonatti.jpg" (já no site; Svy123 e EMajor, CC BY 3.0). Não vista: conferir o alt. Cortar embaixo, nunca a cabeça.
+Amir Mehdi - Hunza Mehdi.jpg
+# amir-mehdi, segunda | Ice_Axe_of_Amir_Mehdi-622dab76 | Zachaboi, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ice_Axe_of_Amir_Mehdi.jpg | vista, já em v1/leves-h; piolet de pé, foto vertical: não cortar a ponta
+Ice Axe of Amir Mehdi.jpg
+# agustin-lizarraga, principal | Retrato_de_Agustin_Lizarraga-1d2cc249 | autor desconhecido, c. 1900, domínio público | https://commons.wikimedia.org/wiki/File:Retrato_de_Agustin_Lizarraga.jpg | RETRATO; o Commons dá El País como fonte e o tem como a melhor imagem dele. Há também "Retrato de Agustin Lizarraga (cropped).jpg". Não vista: o alt segue a descrição do jornal La Tercera (terno e gravata escuros, chapéu de lado, bigode fino); conferir. Não cortar o chapéu.
+Retrato de Agustin Lizarraga.jpg
+# agustin-lizarraga, segunda | Agust_n_Liz_rraga_signature_on_Temple_of_Three_Windows_of_Ma-341d7bbf | Hiram Bingham, 24/7/1911, Yale, domínio público | https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu.jpg | 1500 x 870; vista pela conta do Tribunal, que não conseguiu ler o nome neste tamanho: a legenda diz "segundo o Commons". Existe a ampliação "... enhanced (cropped).jpg", só 332 x 421
+Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg
+# maria-reiche, principal | Maria_Reiche-8dc9618f | Kevo287, 29/9/2016, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Maria_Reiche.jpg | 2848 x 4272, homenagem na praça de Vista Alegre, Nasca. NÃO é retrato, e não foi vista: conferir se é mesmo estátua e acertar o alt. Não cortar a cabeça. Melhor opção, se a licença servir: "Maria Reiche 1986.jpg", retrato de 1986 usado na Wikipédia em inglês (licença não achada na busca; não está na lista antiga da categoria). Fora: "Maria Reiche Nazca.jpg" e "Maria reiche nazca.jpg" são bonecos de cera; "Maria Reiche 1910.jpg" é ela criança; "Maria Reiche y Renate.jpeg" tem licença duvidosa.
+Maria Reiche.jpg
+# maria-reiche, segunda | L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_52-c5bda120 | Diego Delso, 29/7/2015, CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG | vista, já em v1/leves-h; o beija-flor. É a capa do guia de Nazca
+Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG
+# katia-krafft, principal | KatiaMauriceKrafft-f7cbe3e8 | USGS, 1990 (data da categoria do Commons), domínio público | https://commons.wikimedia.org/wiki/File:KatiaMauriceKrafft.jpg | RETRATO dos dois, vista, só 500 x 306; a cópia de v1/leves-c existe, falta em v1/leves-h. No cartão, recorte (x0, y0, x1, y1) = (0, 0, 290, 306): Katia inteira, de gorro vermelho. O corte pelo centro perde os dois rostos.
+KatiaMauriceKrafft.jpg
+# katia-krafft, segunda | Unzen_pyroclastic_and_lahar_deposits-c25053f5 | USGS, 1991, domínio público | https://commons.wikimedia.org/wiki/File:Unzen_pyroclastic_and_lahar_deposits.jpg | 800 x 500, não vista: conferir o alt (faixas de cinza no vale)
+Unzen pyroclastic and lahar deposits.jpg
+# maurice-krafft, principal | KatiaMauriceKrafft-f7cbe3e8 | a mesma foto do perfil de Katia | https://commons.wikimedia.org/wiki/File:KatiaMauriceKrafft.jpg | recorte do cartão (195, 0, 500, 306): Maurice inteiro. Dar chave própria a cada recorte
+KatiaMauriceKrafft.jpg
+# maurice-krafft, segunda | Pinatubo_1991-06-12__USGS_-bbd9f9fa | Dave Harlow, USGS, 12/6/1991, domínio público | https://commons.wikimedia.org/wiki/File:Pinatubo_1991-06-12_(USGS).jpg | 2921 x 1955, não vista: coluna de cinza a partir da base de Clark
+Pinatubo 1991-06-12 (USGS).jpg

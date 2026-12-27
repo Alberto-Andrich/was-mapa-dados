@@ -1,0 +1,37 @@
+{
+ "_leia": "Peças para somar ao lote.json, ajustes.py, notas-fotos.json e ANDAMENTO.md do lote. Nada aqui foi publicado.",
+ "perfis": ["barros", "acosta", "crean", "octavie"],
+ "categorias": {"barros": "Aviação", "acosta": "Aviação", "crean": "Polos", "octavie": "Rios e grandes descidas"},
+ "variantes": {
+  "barros": ["Ribeiro de Barros", "Comandante João Ribeiro de Barros"],
+  "acosta": ["Aida D’Acosta", "Aida de Acosta Root", "Aida Breckinridge", "Aida de Acosta Breckinridge"],
+  "crean": ["Thomas Crean"],
+  "octavie": ["Marie Octavie Coudreau", "Octavie Renard-Coudreau", "Madame Coudreau"]
+ },
+ "variantes_nota": "Não usar só Barros, Acosta, Crean nem Coudreau: Coudreau é também Henri; Barros e Acosta são sobrenomes comuns.",
+ "lugares_slugs": {
+  "barros": ["fernando-de-noronha-marine-national-park"],
+  "acosta": [],
+  "crean": ["scott-shackleton-huts-ross-island", "grytviken"],
+  "octavie": []
+ },
+ "lugares_nota": "Faltam os ids dos destinos no CMS. Grytviken é vizinha de Stromness; só ligar se o guia citar a travessia de 1916.",
+ "notas_fotos": {
+  "barros": ["retrato pequeno (430 x 538): não ampliar; olhar a licença na página do Commons (vista só em fonte secundária) e a cabeça inteira no cartão. Se ficar ruim, trocar as duas: o Jahú de 1927 abre a página", "1.748 x 1.065: deve mostrar 'JÁ VOLTO' e a matrícula I-BAUQ; conferir o alt"],
+  "acosta": ["negativo de vidro de 5.772 x 4.272, da Biblioteca do Congresso: olhar borda, letreiro do Bain e a cabeça no cartão", "1.965 x 1.892: Aida no cesto; não cortar a cabeça; conferir o alt e a licença na página do Commons"],
+  "crean": ["2.345 x 3.203, corpo inteiro: cortar pelos pés, nunca pela cabeça; conferir o alt (roupa polar, neve)", "2.000 x 1.500: estátua de 2003 (Irlanda permite foto de obra em lugar público); não cortar a cabeça da estátua"],
+  "octavie": ["retrato pequeno (406 x 572): não ampliar; há cópia maior no Gallica (BnF, SG PORTRAIT-1556), a ver. O Commons marca o direito como provável, por ter mais de 120 anos", "4.608 x 3.072, rio; autora e CC BY-SA 3.0 vistas em fonte secundária: reabrir a página do Commons"]
+ },
+ "reservas_fotos": {
+  "barros": "Museu TAM - Jahu.JPG (JCMA, CC BY-SA 4.0, 4.320 x 3.240)",
+  "acosta": "Goodhue Livingston & Mrs. Oren Root LCCN2014699392.jpg (Bain, domínio público, 5.754 x 4.222; mostra duas pessoas)",
+  "crean": "Tom Crean2b.JPG (Frank Hurley, domínio público, 434 x 606; já usada no Neste dia); Anascaul, South Pole Inn - geograph.org.uk - 256287.jpg (Nigel Cox, CC BY-SA 2.0, 640 x 480)",
+  "octavie": "Map-of-the-rio-cumina-From-Voyage-au-Cumina.png (mapa dela, 850 x 812): só depois de ver se marca aldeias"
+ },
+ "andamento": [
+  "| João Ribeiro de Barros | joao-ribeiro-de-barros | Câmara Municipal de São Paulo; Biblioteca Nacional (dossiê e jornais); Senado; Smithsonian; Novo Milênio | JoaoRibeirodeBarros.jpg (domínio público); Hidroavião Jahu (1927).jpg (domínio público) | Assistente do grupo 1 releu e conferiu por script, 27/12/2026; falta segunda leitura | Dia da saída de Gênova; saída de Cunha; primeira sem escalas; onde o voo acabou | sacadura-cabral, gago-coutinho, charles-lindbergh, fernando-de-noronha |",
+  "| Aida de Acosta | aida-de-acosta | National Air and Space Museum; FAA; Biblioteca do Congresso; New York Times; Eye-Bank for Sight Restoration | Mrs. Oren Root LCCN2014692864.jpg (domínio público); Aida-1903.jpg (domínio público) | Assistente do grupo 1 releu e conferiu por script, 27/12/2026; falta segunda leitura | Dia do voo; idade; Rose Spencer em 1902; dia da morte | alberto-santos-dumont, tribunal do primeiro voo, os-meus-baloes |",
+  "| Tom Crean | tom-crean | Dictionary of Irish Biography; Scott Polar Research Institute; Cherry-Garrard; Polar Record; Tim Foley | Tom Crean, Scott's Antarctic Expedition, c1911.jpg (domínio público); Statue of Tom Crean, Anascaul - geograph.org.uk - 5948631.jpg (CC BY-SA 2.0) | Assistente do grupo 1 releu e conferiu por script, 27/12/2026; falta segunda leitura | Dia do nascimento; ano do pub (1927 ou 1929); reabertura em março de 2027 | robert-falcon-scott, ernest-shackleton, frank-worsley, terra-nova-expedition, endurance |",
+  "| Octavie Coudreau | octavie-coudreau | Ferretti (2017); Carey-Webb (2018); Biblioteca Nacional da França; Universidade Federal de Santa Catarina; henricoudreau.fr | Octavie Coudreau.jpg (domínio público provável); 00 Rio Trombetas-Reserva Biológica do Trombetas-Pará - foto de Carolina de Melo Franco.JPG (CC BY-SA 3.0) | Assistente do grupo 1 releu e conferiu por script, 27/12/2026; falta segunda leitura | Ano de nascimento (1867 ou 1870); desde quando viajou com Henri; nomes da tripulação | henri-coudreau, emilie-snethlage, candido-rondon |"
+ ]
+}

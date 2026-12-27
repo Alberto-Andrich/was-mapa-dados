@@ -1,0 +1,82 @@
+{
+ "_leia": "Peças para somar ao lote.json, ajustes.py, notas-fotos.json e ANDAMENTO.md do lote. Nada aqui foi publicado. Pesquisa só por busca (WebSearch): páginas e fotos não foram abertas; conferir foto, tamanho e licença na página do Commons antes de baixar.",
+ "perfis": [
+  "nimuendaju",
+  "manuelurbano",
+  "thomazreis",
+  "guamanpoma"
+ ],
+ "categorias": {
+  "nimuendaju": "Sertão e povos indígenas, Ciência",
+  "manuelurbano": "Rios e grandes descidas, Sertão e povos indígenas",
+  "thomazreis": "Sertão e povos indígenas",
+  "guamanpoma": "Sertão e povos indígenas, Ciência"
+ },
+ "variantes": {
+  "nimuendaju": [
+   "Curt Unckel",
+   "Nimuendajú",
+   "Curt Nimuendaju",
+   "Nimuendaju"
+  ],
+  "manuelurbano": [
+   "Manoel Urbano da Encarnação"
+  ],
+  "thomazreis": [
+   "Thomaz Reis",
+   "Major Thomaz Reis",
+   "Luiz Tomás Reis",
+   "Major Reis"
+  ],
+  "guamanpoma": [
+   "Guaman Poma",
+   "Guamán Poma",
+   "Guaman Poma de Ayala",
+   "Guamán Poma de Ayala",
+   "Huamán Poma",
+   "Waman Puma"
+  ]
+ },
+ "variantes_nota": "Não usar só Manoel Urbano (é município do Acre) nem só Reis.",
+ "lugares_slugs": {
+  "nimuendaju": [
+   "marajo-island"
+  ],
+  "manuelurbano": [],
+  "thomazreis": [],
+  "guamanpoma": [
+   "cusco-sacred-valley"
+  ]
+ },
+ "lugares_nota": "Faltam os ids dos destinos no CMS.",
+ "notas_fotos": {
+  "nimuendaju": [
+   "2.048 x 1.536: pedra em memória dele em Jena; a inscrição tem de aparecer inteira",
+   "3.967 x 2.954: conteúdo não visto; conferir o alt e, se houver gente, não cortar cabeças"
+  ],
+  "manuelurbano": [
+   "1.000 x 521, pequena: não ampliar; vista aérea da cidade; conferir se o rio aparece, como diz o alt",
+   "4.000 x 3.000: Purus no Peru; conferir o alt"
+  ],
+  "thomazreis": [
+   "684 x 452, pequena: não ampliar; grupo de oficiais: não cortar nenhuma cabeça e manter Rondon no cartão. Autor e licença deduzidos dos arquivos da mesma série: abrir a página antes de usar",
+   "2.598 x 1.759: homens Boe com cocares: não cortar cabeças nem cocares"
+  ],
+  "guamanpoma": [
+   "767 x 1.130, de pé: usar a página inteira, sem cortar a cabeça dele nem os títulos; a legenda à mão traz o nome do filho, que o texto não repete; conferir a licença",
+   "734 x 530, pequena para um mapa: melhor pegar as páginas 1001 e 1002 em poma.kb.dk; não cortar o alto (sol, lua, Antisuyu)"
+  ]
+ },
+ "reservas_fotos": {
+  "nimuendaju": "Kartenskizze, Palikur und Uaca.jpg (esboço de mapa dele, 1926, domínio público, 1.270 x 3.248): NÃO usada porque mostra cemitérios Palikur. Melhor opção: o próprio Mapa Etno-Histórico, na edição digital do Iphan (autor morto em 1945); ver condições de uso",
+  "manuelurbano": "Existe retrato dele, de 1889, no blog Alma Acreana e na tese de A. A. I. Cardoso; não está no Commons. Domínio público provável pela idade: falta achar autor e origem. Outra opção: WilliamChandless.jpg (419 x 607)",
+  "thomazreis": "Há fotos com ele no acervo do Museu Nacional dos Povos Indígenas (antigo Museu do Índio), c. 1912; não achadas no Commons: pedir ao museu. Rituais e festas Borôro, 1917.webm existe no Commons: NÃO tirar cena do funeral",
+  "guamanpoma": "Felipe Guamán Poma de Ayala.jpg (Pregunta el autor, 400 x 574). Só existem autorretratos em desenho"
+ },
+ "andamento": [
+  "| Curt Nimuendajú | curt-nimuendaju | Peter Schröder; Elena Welper (2016); Pablo Antunha Barbosa; Iphan; Censo 2022 | Gedenkstein von Curt Unckel Nimuendajú.jpg (CC BY-SA 3.0 DE); Parque Zoobotânico do Museu Paraense Emílio Goeldi-01.jpg (CC BY-SA 4.0) | Assistente do grupo 2 releu e conferiu por script, 27/12/2026; falta segunda leitura | Causa da morte; ano da cidadania (1922 ou 1926); demissão de 1915 | emilie-snethlage, marajo-island, candido-rondon, villas-boas-brothers, mapas |",
+  "| Manuel Urbano da Encarnação | manuel-urbano-da-encarnacao | A. A. I. Cardoso; Castelo Branco; Euclides da Cunha; Instituto Socioambiental | ManoelUrbano.jpg (CC BY 2.0); RioPurus.jpg (domínio público) | Assistente do grupo 2 releu e conferiu por script, 27/12/2026; falta segunda leitura | Ano de nascimento; se guiou Chandless ou se foi um filho; até onde subiu; dia da morte (12 ou 17/6) | euclides-da-cunha, acre-geoglyphs-plane, unsung-heroes |",
+  "| Luiz Thomaz Reis | luiz-thomaz-reis | Fernando de Tacca; Caiuby Novaes, Cunha e Henley (2017); F. Kudoro Bororo; J. da S. Ribeiro (2016); Arquivo Nacional | 1 - General Cândido Mariano da Silva Rondon... (domínio público, a confirmar); Índios da etnia Bororo-Boe.jpg (CC BY 3.0 BR) | Assistente do grupo 2 releu e conferiu por script, 27/12/2026; falta segunda leitura | Ano de nascimento; se é o primeiro documentário etnográfico; público dos filmes | candido-rondon, edgard-roquette-pinto, theodore-roosevelt, nanook-of-the-north, in-the-land-of-the-head-hunters |",
+  "| Felipe Guaman Poma de Ayala | felipe-guaman-poma-de-ayala | Biblioteca Real da Dinamarca (poma.kb.dk); Rolena Adorno; Boserup e Krabbe Meyer; López-Baralt; Unesco | POMA1105.jpg (domínio público); Dibujo 344. Mapa Mundi... (domínio público) | Assistente do grupo 2 releu e conferiu por script, 27/12/2026; falta segunda leitura | Nascimento e morte; linhagem; para que lado aponta o mapa; como o livro chegou à Dinamarca; papéis de Nápoles | cusco-sacred-valley, francisco-pizarro, mapas |"
+ ]
+}

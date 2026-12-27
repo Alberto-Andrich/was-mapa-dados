@@ -1,0 +1,533 @@
+{
+ "v": 1,
+ "feito": "2026-12-27",
+ "eventos": [
+  {
+   "id": "g1-e01",
+   "n": "barros",
+   "d": "1900-04-04",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce em Jaú, no interior de São Paulo, João Ribeiro de Barros, que comandaria o hidroavião Jahú na travessia do Atlântico Sul em 1927.",
+    "João Ribeiro de Barros is born in Jaú, inland São Paulo. In 1927 he would command the flying boat Jahú across the South Atlantic.",
+    "Nace en Jaú, en el interior de São Paulo, João Ribeiro de Barros, que mandaría el hidroavión Jahú en la travesía del Atlántico Sur en 1927.",
+    "Naissance à Jaú, dans l’État de São Paulo, de João Ribeiro de Barros, qui mènera l’hydravion Jahú à travers l’Atlantique Sud en 1927."
+   ],
+   "h": [
+    "Nasce João Ribeiro de Barros",
+    "João Ribeiro de Barros is born",
+    "Nace João Ribeiro de Barros",
+    "Naissance de João Ribeiro de Barros"
+   ],
+   "lx": [
+    "Nasce em Jaú, no interior de São Paulo, João Ribeiro de Barros, que comandaria o hidroavião Jahú na travessia do Atlântico Sul em 1927.\n\nJoão Ribeiro de Barros nasceu em Jaú, no interior de São Paulo, numa família rica de café. Largou o curso de direito para estudar mecânica de aviões e pilotagem, e tirou o brevê internacional na França em 1923.\n\nEm 1922, os portugueses Sacadura Cabral e Gago Coutinho tinham chegado ao Brasil pelo ar, usando três aviões. Barros queria fazer o caminho com um só. Sem ajuda do governo, vendeu aos irmãos a sua parte da herança.",
+    "João Ribeiro de Barros is born in Jaú, inland São Paulo. In 1927 he would command the flying boat Jahú across the South Atlantic.\n\nJoão Ribeiro de Barros was born in Jaú, inland in the state of São Paulo, into a wealthy coffee family. He dropped out of law school to study aircraft mechanics and flying, and earned his international licence in France in 1923.\n\nIn 1922 the Portuguese Sacadura Cabral and Gago Coutinho had reached Brazil by air, using three aircraft. Barros wanted to do it with just one. With no help from the government, he sold his share of the inheritance to his brothers and sisters.",
+    "Nace en Jaú, en el interior de São Paulo, João Ribeiro de Barros, que mandaría el hidroavión Jahú en la travesía del Atlántico Sur en 1927.\n\nJoão Ribeiro de Barros nació en Jaú, en el interior de São Paulo, en una familia rica del café. Dejó la carrera de derecho para estudiar mecánica de aviones y pilotaje, y sacó la licencia internacional en Francia en 1923.\n\nEn 1922, los portugueses Sacadura Cabral y Gago Coutinho habían llegado a Brasil por el aire, con tres aviones. Barros quería hacerlo con uno solo. Sin ayuda del gobierno, vendió a sus hermanos su parte de la herencia.",
+    "Naissance à Jaú, dans l’État de São Paulo, de João Ribeiro de Barros, qui mènera l’hydravion Jahú à travers l’Atlantique Sud en 1927.\n\nJoão Ribeiro de Barros naquit à Jaú, dans l’intérieur de l’État de São Paulo, dans une riche famille du café. Il abandonna ses études de droit pour apprendre la mécanique des avions et le pilotage, et obtint son brevet international en France en 1923.\n\nEn 1922, les Portugais Sacadura Cabral et Gago Coutinho avaient gagné le Brésil par les airs, avec trois avions. Barros voulait le faire avec un seul. Sans aide du gouvernement, il vendit à ses frères et sœurs sa part d’héritage."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    }
+   ],
+   "img": "JoaoRibeirodeBarros.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, do aviador João Ribeiro de Barros",
+    "Old black-and-white portrait of the aviator João Ribeiro de Barros",
+    "Retrato antiguo, en blanco y negro, del aviador João Ribeiro de Barros",
+    "Portrait ancien, en noir et blanc, de l’aviateur João Ribeiro de Barros"
+   ],
+   "lug": [
+    -48.56,
+    -22.3,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e02",
+   "n": "barros",
+   "d": "1927-04-28",
+   "k": "voo",
+   "th": "ceu",
+   "imp": 3,
+   "x": [
+    "João Ribeiro de Barros, João Negrão, Newton Braga e Vasco Cinquini voam 12 horas no hidroavião Jahú, de Cabo Verde até perto de Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga and Vasco Cinquini fly for 12 hours in the Jahú, from Cape Verde to near Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga y Vasco Cinquini vuelan 12 horas en el hidroavión Jahú, de Cabo Verde hasta cerca de Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga et Vasco Cinquini volent 12 heures à bord du Jahú, du Cap-Vert aux abords de Fernando de Noronha."
+   ],
+   "h": [
+    "O Jahú cruza o Atlântico Sul",
+    "The Jahú crosses the South Atlantic",
+    "El Jahú cruza el Atlántico Sur",
+    "Le Jahú traverse l’Atlantique Sud"
+   ],
+   "lx": [
+    "João Ribeiro de Barros, João Negrão, Newton Braga e Vasco Cinquini voam 12 horas no hidroavião Jahú, de Cabo Verde até perto de Fernando de Noronha.\n\nO Jahú saiu de Praia às 4h30. Voou baixo, a uns 250 metros da água, a cerca de 190 quilômetros por hora. Braga cuidava do rumo. Dois meses depois, Osório, irmão de Barros, diria ao jornal A Noite que Braga tinha traçado sem ajuda de rádio a rota até Cabo Verde.\n\nDepois de 12 horas, uma hélice quebrou, e o avião desceu no mar. O cargueiro Angelo Toso o rebocou até Fernando de Noronha. Outros textos dizem que o Jahú pousou na enseada da ilha às 17 horas, com 250 litros de combustível de sobra.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga and Vasco Cinquini fly for 12 hours in the Jahú, from Cape Verde to near Fernando de Noronha.\n\nThe Jahú left Praia at 4.30 in the morning. It flew low, some 250 metres above the water, at about 190 kilometres an hour. Braga kept the course. Two months later Barros’s brother Osório told the newspaper A Noite that Braga had plotted the route to Cape Verde without help from radio.\n\nAfter 12 hours a propeller broke, and the aircraft came down on the sea. The cargo ship Angelo Toso towed it to Fernando de Noronha. Other texts say that the Jahú landed in the island’s bay at five in the afternoon, with 250 litres of fuel to spare.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga y Vasco Cinquini vuelan 12 horas en el hidroavión Jahú, de Cabo Verde hasta cerca de Fernando de Noronha.\n\nEl Jahú salió de Praia a las 4:30. Voló bajo, a unos 250 metros del agua, a cerca de 190 kilómetros por hora. Braga cuidaba el rumbo. Dos meses después, Osório, hermano de Barros, diría al diario A Noite que Braga había trazado sin ayuda de radio la ruta hasta Cabo Verde.\n\nTras 12 horas se rompió una hélice, y el avión bajó en el mar. El carguero Angelo Toso lo remolcó hasta Fernando de Noronha. Otros textos dicen que el Jahú amerizó en la ensenada de la isla a las 17 horas, con 250 litros de combustible de sobra.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga et Vasco Cinquini volent 12 heures à bord du Jahú, du Cap-Vert aux abords de Fernando de Noronha.\n\nLe Jahú quitta Praia à 4 h 30. Il vola bas, à quelque 250 mètres au-dessus de l’eau, à environ 190 kilomètres à l’heure. Braga tenait le cap. Deux mois plus tard, Osório, le frère de Barros, dirait au journal A Noite que Braga avait tracé sans l’aide de la radio la route jusqu’au Cap-Vert.\n\nAprès 12 heures, une hélice se brisa, et l’appareil se posa sur la mer. Le cargo Angelo Toso le remorqua jusqu’à Fernando de Noronha. D’autres textes disent que le Jahú se posa dans la baie de l’île à 17 heures, avec 250 litres de carburant de reste."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    },
+    {
+     "u": "/destinations/fernando-de-noronha-marine-national-park",
+     "n": [
+      "Fernando de Noronha",
+      "Fernando de Noronha",
+      "Fernando de Noronha",
+      "Fernando de Noronha"
+     ]
+    }
+   ],
+   "img": "Hidroavião Jahu (1927).jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga do hidroavião Jahú, de dois cascos lado a lado, com a frase “já volto” e a matrícula I-BAUQ",
+    "Old photograph of the flying boat Jahú, with its two side-by-side hulls, the words “já volto” (back soon) and the registration I-BAUQ",
+    "Foto antigua del hidroavión Jahú, de dos cascos paralelos, con la frase “já volto” (ya vuelvo) y la matrícula I-BAUQ",
+    "Photo ancienne de l’hydravion Jahú, à deux coques parallèles, avec les mots « já volto » (je reviens) et l’immatriculation I-BAUQ"
+   ],
+   "lug": [
+    -32.42,
+    -3.84,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e03",
+   "n": "barros",
+   "d": "1947-07-20",
+   "k": "morte",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Morre em Jaú, aos 47 anos, João Ribeiro de Barros, o comandante do Jahú.",
+    "João Ribeiro de Barros, commander of the Jahú, dies in Jaú, aged 47.",
+    "Muere en Jaú, a los 47 años, João Ribeiro de Barros, el comandante del Jahú.",
+    "Mort à Jaú, à 47 ans, de João Ribeiro de Barros, le commandant du Jahú."
+   ],
+   "h": [
+    "Morre João Ribeiro de Barros",
+    "João Ribeiro de Barros dies",
+    "Muere João Ribeiro de Barros",
+    "Mort de João Ribeiro de Barros"
+   ],
+   "lx": [
+    "Morre em Jaú, aos 47 anos, João Ribeiro de Barros, o comandante do Jahú.\n\nDurante a ditadura de Vargas, a polícia o deteve em Jaú, sob a acusação de publicar um jornal clandestino, e o soltou por falta de prova. Morreu na fazenda em 20 de julho de 1947, aos 47 anos, de uma doença do fígado que os biógrafos atribuem à malária.\n\nO Jahú passou anos ao relento, atrás do Museu do Ipiranga, e décadas na Oca do Ibirapuera, onde os cupins o atacaram. A Helipark o restaurou entre 2004 e 2007, em mais de 12 mil horas de trabalho. Em dezembro de 2026, estava guardado em São Carlos, fora de exposição, e a Fundação Santos-Dumont queria levá-lo a São Paulo para o centenário, em 28 de abril de 2027.",
+    "João Ribeiro de Barros, commander of the Jahú, dies in Jaú, aged 47.\n\nUnder the Vargas dictatorship the police detained him in Jaú, accused of publishing a clandestine newspaper, and released him for lack of proof. He died on the farm on 20 July 1947, aged 47, of a liver disease that his biographers put down to malaria.\n\nThe Jahú spent years in the open behind the Ipiranga Museum and decades in the Oca building in Ibirapuera Park, where termites attacked it. Helipark restored it between 2004 and 2007, in more than 12,000 hours of work. In December 2026 it was in storage in São Carlos, off display, and the Santos-Dumont Foundation wanted to take it to São Paulo for the centenary, on 28 April 2027.",
+    "Muere en Jaú, a los 47 años, João Ribeiro de Barros, el comandante del Jahú.\n\nDurante la dictadura de Vargas, la policía lo detuvo en Jaú, acusado de publicar un diario clandestino, y lo soltó por falta de pruebas. Murió en la hacienda el 20 de julio de 1947, a los 47 años, de una enfermedad del hígado que los biógrafos atribuyen a la malaria.\n\nEl Jahú pasó años a la intemperie, detrás del Museo de Ipiranga, y décadas en la Oca del parque Ibirapuera, donde lo atacaron las termitas. Helipark lo restauró entre 2004 y 2007, en más de 12.000 horas de trabajo. En diciembre de 2026 estaba guardado en São Carlos, fuera de exposición, y la Fundación Santos-Dumont quería llevarlo a São Paulo para el centenario, el 28 de abril de 2027.",
+    "Mort à Jaú, à 47 ans, de João Ribeiro de Barros, le commandant du Jahú.\n\nSous la dictature de Vargas, la police l’arrêta à Jaú, accusé de publier un journal clandestin, et le relâcha faute de preuves. Il mourut à la ferme le 20 juillet 1947, à 47 ans, d’une maladie du foie que ses biographes attribuent au paludisme.\n\nLe Jahú passa des années en plein air, derrière le musée d’Ipiranga, et des décennies dans l’Oca du parc d’Ibirapuera, où les termites l’attaquèrent. Helipark le restaura entre 2004 et 2007, en plus de 12 000 heures de travail. En décembre 2026, il était entreposé à São Carlos, hors exposition, et la Fondation Santos-Dumont voulait l’amener à São Paulo pour le centenaire, le 28 avril 2027."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    }
+   ],
+   "img": "JoaoRibeirodeBarros.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, do aviador João Ribeiro de Barros",
+    "Old black-and-white portrait of the aviator João Ribeiro de Barros",
+    "Retrato antiguo, en blanco y negro, del aviador João Ribeiro de Barros",
+    "Portrait ancien, en noir et blanc, de l’aviateur João Ribeiro de Barros"
+   ],
+   "lug": [
+    -48.56,
+    -22.3,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e04",
+   "n": "acosta",
+   "d": "1884-07-28",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce em Elberon, Nova Jersey, Aida de Acosta, que pilotaria sozinha o dirigível nº 9 de Santos-Dumont, em Paris, em 1903.",
+    "Aida de Acosta is born in Elberon, New Jersey. In 1903 she would pilot Santos-Dumont’s airship No. 9 alone in Paris.",
+    "Nace en Elberon, Nueva Jersey, Aida de Acosta, que pilotaría sola el dirigible n.º 9 de Santos-Dumont, en París, en 1903.",
+    "Naissance à Elberon, dans le New Jersey, d’Aida de Acosta, qui pilotera seule le dirigeable nº 9 de Santos-Dumont, à Paris, en 1903."
+   ],
+   "h": [
+    "Nasce Aida de Acosta",
+    "Aida de Acosta is born",
+    "Nace Aida de Acosta",
+    "Naissance d’Aida de Acosta"
+   ],
+   "lx": [
+    "Nasce em Elberon, Nova Jersey, Aida de Acosta, que pilotaria sozinha o dirigível nº 9 de Santos-Dumont, em Paris, em 1903.\n\nAida de Acosta nasceu em Elberon, no litoral de Nova Jersey. O pai, Ricardo, era cubano e trabalhava com navios a vapor. A mãe, Micaela Hernández de Alba, vinha de uma família espanhola. Duas das irmãs também ficaram conhecidas: Rita Lydig, da alta sociedade, e Mercedes, escritora.\n\nO dia varia nas fontes: 27, 28 ou 29 de junho de 1903. Aida subiu do hangar e atravessou o parque a cerca de 25 quilômetros por hora. Desceu no campo de polo de Bagatelle, onde jogavam um time americano e um inglês. Santos-Dumont perguntou como tinha sido. Pelo que ela contou depois, respondeu que era muito agradável, e ele a chamou de “première aéro-chauffeuse du monde”, a primeira motorista do ar.",
+    "Aida de Acosta is born in Elberon, New Jersey. In 1903 she would pilot Santos-Dumont’s airship No. 9 alone in Paris.\n\nAida de Acosta was born in Elberon, on the New Jersey shore. Her father, Ricardo, was Cuban and worked in the steamship business. Her mother, Micaela Hernández de Alba, came from a Spanish family. Two of her sisters also became well known: Rita Lydig, in high society, and Mercedes, a writer.\n\nSources differ on the day: 27, 28 or 29 June 1903. Aida rose from the hangar and crossed the park at about 25 kilometres an hour. She came down on the Bagatelle polo ground, where an American team was playing an English one. Santos-Dumont asked how it had been. By her own later account she said it was very nice, and he called her “première aéro-chauffeuse du monde”, the first woman air-driver in the world.",
+    "Nace en Elberon, Nueva Jersey, Aida de Acosta, que pilotaría sola el dirigible n.º 9 de Santos-Dumont, en París, en 1903.\n\nAida de Acosta nació en Elberon, en la costa de Nueva Jersey. Su padre, Ricardo, era cubano y trabajaba con barcos de vapor. Su madre, Micaela Hernández de Alba, venía de una familia española. Dos de sus hermanas también fueron conocidas: Rita Lydig, de la alta sociedad, y Mercedes, escritora.\n\nEl día varía según la fuente: 27, 28 o 29 de junio de 1903. Aida subió del hangar y cruzó el parque a unos 25 kilómetros por hora. Bajó en el campo de polo de Bagatelle, donde jugaban un equipo estadounidense y uno inglés. Santos-Dumont le preguntó cómo había sido. Según contó ella después, respondió que era muy agradable, y él la llamó “première aéro-chauffeuse du monde”, la primera conductora del aire.",
+    "Naissance à Elberon, dans le New Jersey, d’Aida de Acosta, qui pilotera seule le dirigeable nº 9 de Santos-Dumont, à Paris, en 1903.\n\nAida de Acosta naquit à Elberon, sur la côte du New Jersey. Son père, Ricardo, était cubain et travaillait dans les bateaux à vapeur. Sa mère, Micaela Hernández de Alba, venait d’une famille espagnole. Deux de ses sœurs furent connues elles aussi : Rita Lydig, dans la haute société, et Mercedes, écrivaine.\n\nLe jour varie selon les sources : le 27, le 28 ou le 29 juin 1903. Aida s’éleva du hangar et traversa le parc à environ 25 kilomètres à l’heure. Elle se posa sur le terrain de polo de Bagatelle, où jouaient une équipe américaine et une équipe anglaise. Santos-Dumont lui demanda comment cela s’était passé. D’après ce qu’elle raconta ensuite, elle répondit que c’était très agréable, et il l’appela « première aéro-chauffeuse du monde »."
+   ],
+   "l": [
+    {
+     "u": "/explorers/aida-de-acosta",
+     "n": [
+      "Aida de Acosta",
+      "Aida de Acosta",
+      "Aida de Acosta",
+      "Aida de Acosta"
+     ]
+    },
+    {
+     "u": "/explorers/alberto-santos-dumont",
+     "n": [
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont"
+     ]
+    }
+   ],
+   "img": "Mrs. Oren Root LCCN2014692864.jpg",
+   "a": "Bain News Service",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo de Aida de Acosta, então senhora Oren Root, em foto de imprensa em preto e branco",
+    "Old press portrait, in black and white, of Aida de Acosta, then Mrs Oren Root",
+    "Retrato antiguo de prensa, en blanco y negro, de Aida de Acosta, entonces señora de Oren Root",
+    "Portrait de presse ancien, en noir et blanc, d’Aida de Acosta, alors Mme Oren Root"
+   ],
+   "lug": [
+    -73.98,
+    40.28,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e05",
+   "n": "crean",
+   "d": "1912-02-18",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Para salvar Edward Evans, doente de escorbuto, Tom Crean anda 56 quilômetros sozinho na Antártida, em 18 horas, até Hut Point.",
+    "To save Edward Evans, sick with scurvy, Tom Crean walks 56 kilometres alone in Antarctica, in 18 hours, to Hut Point.",
+    "Para salvar a Edward Evans, enfermo de escorbuto, Tom Crean camina 56 kilómetros solo en la Antártida, en 18 horas, hasta Hut Point.",
+    "Pour sauver Edward Evans, atteint du scorbut, Tom Crean marche seul 56 kilomètres en Antarctique, en 18 heures, jusqu’à Hut Point."
+   ],
+   "h": [
+    "Tom Crean sai sozinho pelo gelo",
+    "Tom Crean sets out alone over the ice",
+    "Tom Crean sale solo por el hielo",
+    "Tom Crean part seul sur la glace"
+   ],
+   "lx": [
+    "Para salvar Edward Evans, doente de escorbuto, Tom Crean anda 56 quilômetros sozinho na Antártida, em 18 horas, até Hut Point.\n\nNa manhã de 18 de fevereiro, Evans desmaiou. Restava comida para um ou dois dias, e faltavam quatro ou cinco de marcha. Crean se ofereceu para ir buscar ajuda em Hut Point. Saiu às 10 horas. No caminho, comeu dois biscoitos e o chocolate. Mais tarde, resumiu numa carta: “So it fell to my lot to do the 30 miles for help”, coube a mim fazer as 30 milhas para buscar ajuda. São milhas náuticas, cerca de 56 quilômetros.\n\nNa cabana estavam o médico Edward Atkinson e Dimitri Gerov, que cuidava dos cães. Pouco depois da chegada, veio uma tempestade de neve. Quando ela passou, os dois saíram com os cães e trouxeram Evans e Lashly. Era 22 de fevereiro. Crean e Lashly receberam do rei a Medalha Albert, dada a quem salva vidas. A cabana do Discovery e a de Cape Evans ainda estão de pé na ilha de Ross.",
+    "To save Edward Evans, sick with scurvy, Tom Crean walks 56 kilometres alone in Antarctica, in 18 hours, to Hut Point.\n\nOn the morning of 18 February Evans fainted. They had food for a day or two and four or five days’ march ahead. Crean offered to go to Hut Point for help. He left at ten o’clock. On the way he ate two biscuits and the chocolate. Later he summed it up in a letter: “So it fell to my lot to do the 30 miles for help”. Those are nautical miles, about 56 kilometres.\n\nAt the hut were the doctor Edward Atkinson and Dimitri Gerov, who looked after the dogs. Soon after Crean arrived, a blizzard came on. When it had passed, the two set out with the dogs and brought in Evans and Lashly. It was 22 February. Crean and Lashly received from the king the Albert Medal, given for saving life. The Discovery hut and the one at Cape Evans still stand on Ross Island.",
+    "Para salvar a Edward Evans, enfermo de escorbuto, Tom Crean camina 56 kilómetros solo en la Antártida, en 18 horas, hasta Hut Point.\n\nEn la mañana del 18 de febrero, Evans se desmayó. Quedaba comida para uno o dos días y faltaban cuatro o cinco de marcha. Crean se ofreció a ir a Hut Point por ayuda. Salió a las 10. Por el camino comió dos galletas y el chocolate. Más tarde lo resumió en una carta: “So it fell to my lot to do the 30 miles for help”, me tocó a mí hacer las 30 millas para buscar ayuda. Son millas náuticas, unos 56 kilómetros.\n\nEn la cabaña estaban el médico Edward Atkinson y Dimitri Gerov, que cuidaba los perros. Poco después de su llegada empezó una tormenta de nieve. Cuando pasó, los dos salieron con los perros y trajeron a Evans y a Lashly. Era el 22 de febrero. Crean y Lashly recibieron del rey la Medalla Albert, que se da a quien salva vidas. La cabaña del Discovery y la de Cape Evans siguen en pie en la isla de Ross.",
+    "Pour sauver Edward Evans, atteint du scorbut, Tom Crean marche seul 56 kilomètres en Antarctique, en 18 heures, jusqu’à Hut Point.\n\nAu matin du 18 février, Evans s’évanouit. Il restait des vivres pour un jour ou deux, et quatre ou cinq jours de marche. Crean proposa d’aller chercher de l’aide à Hut Point. Il partit à 10 heures. En chemin, il mangea deux biscuits et le chocolat. Plus tard, il le résuma dans une lettre : « So it fell to my lot to do the 30 miles for help », c’est à moi qu’il revint de faire les 30 milles pour chercher de l’aide. Ce sont des milles nautiques, environ 56 kilomètres.\n\nÀ la cabane se trouvaient le médecin Edward Atkinson et Dimitri Gerov, qui s’occupait des chiens. Peu après son arrivée, une tempête de neige se leva. Quand elle fut passée, les deux hommes partirent avec les chiens et ramenèrent Evans et Lashly. C’était le 22 février. Crean et Lashly reçurent du roi la médaille Albert, donnée à ceux qui sauvent des vies. La cabane du Discovery et celle du cap Evans sont encore debout sur l’île de Ross."
+   ],
+   "l": [
+    {
+     "u": "/explorers/tom-crean",
+     "n": [
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean"
+     ]
+    },
+    {
+     "u": "/explorers/robert-falcon-scott",
+     "n": [
+      "Robert Falcon Scott",
+      "Robert Falcon Scott",
+      "Robert Falcon Scott",
+      "Robert Falcon Scott"
+     ]
+    },
+    {
+     "u": "/historic-expeditions/terra-nova-expedition",
+     "n": [
+      "Terra Nova",
+      "Terra Nova",
+      "Terra Nova",
+      "Terra Nova"
+     ]
+    }
+   ],
+   "img": "Tom Crean, Scott's Antarctic Expedition, c1911.jpg",
+   "a": "Herbert Ponting",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de Tom Crean de pé na neve, com roupa de viagem polar",
+    "Old photograph of Tom Crean standing in the snow in polar travelling clothes",
+    "Foto antigua de Tom Crean de pie en la nieve, con ropa de viaje polar",
+    "Photo ancienne de Tom Crean debout dans la neige, en tenue de voyage polaire"
+   ],
+   "lug": [
+    168.9,
+    -78.05,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e06",
+   "n": "crean",
+   "d": "1916-05-20",
+   "k": "exped",
+   "th": "polos",
+   "imp": 2,
+   "x": [
+    "Depois de 36 horas a pé pelas montanhas da Geórgia do Sul, Ernest Shackleton, Tom Crean e Frank Worsley chegam à estação baleeira de Stromness.",
+    "After 36 hours on foot across the mountains of South Georgia, Ernest Shackleton, Tom Crean and Frank Worsley reach the whaling station at Stromness.",
+    "Tras 36 horas a pie por las montañas de Georgia del Sur, Ernest Shackleton, Tom Crean y Frank Worsley llegan a la estación ballenera de Stromness.",
+    "Après 36 heures à pied dans les montagnes de Géorgie du Sud, Ernest Shackleton, Tom Crean et Frank Worsley atteignent la station baleinière de Stromness."
+   ],
+   "h": [
+    "Shackleton, Crean e Worsley chegam a Stromness",
+    "Shackleton, Crean and Worsley reach Stromness",
+    "Shackleton, Crean y Worsley llegan a Stromness",
+    "Shackleton, Crean et Worsley atteignent Stromness"
+   ],
+   "lx": [
+    "Depois de 36 horas a pé pelas montanhas da Geórgia do Sul, Ernest Shackleton, Tom Crean e Frank Worsley chegam à estação baleeira de Stromness.\n\nShackleton escolheu cinco homens para buscar ajuda no James Caird, um bote de menos de 7 metros. Crean pediu para ir. Foram 1.500 quilômetros até a Geórgia do Sul, em 16 dias. Shackleton escreveu que ele cantava sempre que pegava o leme e que ninguém descobriu qual era a música.\n\nAs estações baleeiras ficavam do outro lado da ilha. Shackleton, Crean e Frank Worsley cruzaram a pé, em 36 horas, montanhas que não estavam em mapa nenhum. Chegaram a Stromness em 20 de maio, e ninguém os reconheceu. Crean estava a bordo do navio chileno Yelcho quando os 22 homens da ilha Elefante foram enfim resgatados, em 30 de agosto.",
+    "After 36 hours on foot across the mountains of South Georgia, Ernest Shackleton, Tom Crean and Frank Worsley reach the whaling station at Stromness.\n\nShackleton chose five men to seek help in the James Caird, a boat less than 7 metres long. Crean asked to go. It was 1,500 kilometres to South Georgia, and it took 16 days. Shackleton wrote that he sang whenever he was steering and that nobody ever found out what the song was.\n\nThe whaling stations were on the other side of the island. Shackleton, Crean and Frank Worsley crossed, on foot and in 36 hours, mountains that were on no map. They reached Stromness on 20 May, and no one recognised them. Crean was aboard the Chilean ship Yelcho when the 22 men on Elephant Island were rescued at last, on 30 August.",
+    "Tras 36 horas a pie por las montañas de Georgia del Sur, Ernest Shackleton, Tom Crean y Frank Worsley llegan a la estación ballenera de Stromness.\n\nShackleton eligió a cinco hombres para buscar ayuda en el James Caird, un bote de menos de 7 metros. Crean pidió ir. Fueron 1.500 kilómetros hasta Georgia del Sur, en 16 días. Shackleton escribió que cantaba siempre que llevaba el timón y que nadie descubrió qué canción era.\n\nLas estaciones balleneras estaban al otro lado de la isla. Shackleton, Crean y Frank Worsley cruzaron a pie, en 36 horas, montañas que no figuraban en ningún mapa. Llegaron a Stromness el 20 de mayo, y nadie los reconoció. Crean iba a bordo del barco chileno Yelcho cuando por fin rescataron a los 22 hombres de la isla Elefante, el 30 de agosto.",
+    "Après 36 heures à pied dans les montagnes de Géorgie du Sud, Ernest Shackleton, Tom Crean et Frank Worsley atteignent la station baleinière de Stromness.\n\nShackleton choisit cinq hommes pour aller chercher de l’aide sur le James Caird, un canot de moins de 7 mètres. Crean demanda à en être. Il y avait 1 500 kilomètres jusqu’à la Géorgie du Sud ; il leur fallut 16 jours. Shackleton écrivit qu’il chantait chaque fois qu’il barrait et que personne ne sut jamais quelle était la chanson.\n\nLes stations baleinières se trouvaient de l’autre côté de l’île. Shackleton, Crean et Frank Worsley franchirent à pied, en 36 heures, des montagnes qui ne figuraient sur aucune carte. Ils atteignirent Stromness le 20 mai, et personne ne les reconnut. Crean était à bord du navire chilien Yelcho quand les 22 hommes de l’île de l’Éléphant furent enfin secourus, le 30 août."
+   ],
+   "l": [
+    {
+     "u": "/explorers/tom-crean",
+     "n": [
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean"
+     ]
+    },
+    {
+     "u": "/explorers/ernest-shackleton",
+     "n": [
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton"
+     ]
+    },
+    {
+     "u": "/explorers/frank-worsley",
+     "n": [
+      "Frank Worsley",
+      "Frank Worsley",
+      "Frank Worsley",
+      "Frank Worsley"
+     ]
+    }
+   ],
+   "img": "Tom Crean, Scott's Antarctic Expedition, c1911.jpg",
+   "a": "Herbert Ponting",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de Tom Crean de pé na neve, com roupa de viagem polar",
+    "Old photograph of Tom Crean standing in the snow in polar travelling clothes",
+    "Foto antigua de Tom Crean de pie en la nieve, con ropa de viaje polar",
+    "Photo ancienne de Tom Crean debout dans la neige, en tenue de voyage polaire"
+   ],
+   "lug": [
+    -36.71,
+    -54.16,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e07",
+   "n": "octavie",
+   "d": "1900-04-20",
+   "k": "exped",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Cinco meses depois de enterrar o marido, Octavie Coudreau começa a viagem ao rio Cuminá, no Pará, no comando da própria expedição.",
+    "Five months after burying her husband, Octavie Coudreau begins the journey up the Cuminá River, in Pará, Brazil, in command of her own expedition.",
+    "Cinco meses después de enterrar a su marido, Octavie Coudreau empieza el viaje al río Cuminá, en Pará, al mando de su propia expedición.",
+    "Cinq mois après avoir enterré son mari, Octavie Coudreau commence le voyage du rio Cuminá, au Pará, à la tête de sa propre expédition."
+   ],
+   "h": [
+    "Octavie Coudreau volta à Amazônia, como chefe",
+    "Octavie Coudreau returns to the Amazon, in charge",
+    "Octavie Coudreau vuelve a la Amazonia, como jefa",
+    "Octavie Coudreau revient en Amazonie, à la tête de l’équipe"
+   ],
+   "lx": [
+    "Cinco meses depois de enterrar o marido, Octavie Coudreau começa a viagem ao rio Cuminá, no Pará, no comando da própria expedição.\n\nEm 20 de abril de 1900, ela entrou no Cuminá, que hoje se chama também Erepecuru, comandando a tripulação. O padre José Nicolino tinha aberto esse caminho antes. Octavie foi mais longe, até uns 150 quilômetros da nascente, na conta que Rondon faria em 1928.\n\nO mapa do Cuminá tinha 18 folhas, a quatro cores, e foi gravado em Bruxelas pela equipe do geógrafo Élisée Reclus. Nos textos, ela se chamava explorateur, no masculino. Escreveu que viajava para levar os restos do marido aos pais dele e para terminar a obra. Em 1904, conseguiu: Henri está enterrado em Angoulême.",
+    "Five months after burying her husband, Octavie Coudreau begins the journey up the Cuminá River, in Pará, Brazil, in command of her own expedition.\n\nOn 20 April 1900 she entered the Cuminá, now also called the Erepecuru, in command of the crew. Father José Nicolino had opened that route before her. Octavie went farther, to some 150 kilometres from the source, by the reckoning Rondon made in 1928.\n\nThe map of the Cuminá had 18 sheets in four colours and was engraved in Brussels by the team of the geographer Élisée Reclus. In her texts she called herself explorateur, in the masculine. She wrote that she travelled to take her husband’s remains to his parents and to finish the work. In 1904 she succeeded: Henri is buried in Angoulême.",
+    "Cinco meses después de enterrar a su marido, Octavie Coudreau empieza el viaje al río Cuminá, en Pará, al mando de su propia expedición.\n\nEl 20 de abril de 1900 entró en el Cuminá, hoy llamado también Erepecuru, al mando de la tripulación. El padre José Nicolino había abierto antes ese camino. Octavie llegó más lejos, hasta unos 150 kilómetros de la naciente, según la cuenta que haría Rondon en 1928.\n\nEl mapa del Cuminá tenía 18 hojas, a cuatro colores, y lo grabó en Bruselas el equipo del geógrafo Élisée Reclus. En sus textos se llamaba a sí misma explorateur, en masculino. Escribió que viajaba para llevar los restos de su marido a los padres de él y para terminar la obra. En 1904 lo logró: Henri está enterrado en Angulema.",
+    "Cinq mois après avoir enterré son mari, Octavie Coudreau commence le voyage du rio Cuminá, au Pará, à la tête de sa propre expédition.\n\nLe 20 avril 1900, elle entra dans le Cuminá, aussi appelé aujourd’hui Erepecuru, à la tête de l’équipage. Le père José Nicolino avait ouvert ce chemin avant elle. Octavie alla plus loin, jusqu’à quelque 150 kilomètres de la source, selon le calcul de Rondon en 1928.\n\nLa carte du Cuminá comptait 18 feuilles, en quatre couleurs, et fut gravée à Bruxelles par l’équipe du géographe Élisée Reclus. Dans ses textes, elle se disait explorateur, au masculin. Elle écrivit qu’elle voyageait pour ramener les restes de son mari à ses parents et pour terminer l’œuvre. En 1904, elle y parvint : Henri repose à Angoulême."
+   ],
+   "l": [
+    {
+     "u": "/explorers/octavie-coudreau",
+     "n": [
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau"
+     ]
+    },
+    {
+     "u": "/explorers/henri-coudreau",
+     "n": [
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau"
+     ]
+    }
+   ],
+   "img": "00 Rio Trombetas-Reserva Biológica do Trombetas-Pará - foto de Carolina de Melo Franco.JPG",
+   "a": "Carolina Teixeira de Melo Franco",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "O rio Trombetas, no Pará, em foto recente",
+    "The Trombetas River, in Pará, Brazil, in a recent photograph",
+    "El río Trombetas, en Pará, Brasil, en una foto reciente",
+    "Le rio Trombetas, au Pará, au Brésil, sur une photo récente"
+   ],
+   "lug": [
+    -55.52,
+    -1.92,
+    "c"
+   ]
+  },
+  {
+   "id": "g1-e08",
+   "n": "octavie",
+   "d": "1938-02-06",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre em Sonnac, na França, Octavie Coudreau, que mapeou e fotografou rios da Amazônia entre 1899 e 1906.",
+    "Octavie Coudreau, who mapped and photographed rivers of the Amazon between 1899 and 1906, dies in Sonnac, France.",
+    "Muere en Sonnac, Francia, Octavie Coudreau, que cartografió y fotografió ríos de la Amazonia entre 1899 y 1906.",
+    "Mort à Sonnac, en France, d’Octavie Coudreau, qui cartographia et photographia des rivières d’Amazonie entre 1899 et 1906."
+   ],
+   "h": [
+    "Morre Octavie Coudreau",
+    "Octavie Coudreau dies",
+    "Muere Octavie Coudreau",
+    "Mort d’Octavie Coudreau"
+   ],
+   "lx": [
+    "Morre em Sonnac, na França, Octavie Coudreau, que mapeou e fotografou rios da Amazônia entre 1899 e 1906.\n\nEm 1906, Octavie se recolheu em Sonnac, a terra de Henri, e viveu ali mais de 30 anos. Quase ninguém escreveu sobre ela. Em 1928, Cândido Rondon subiu o Cuminá e citou o trabalho de “Madame Coudreau”, que levara a exploração até perto da fronteira. O escritor Gastão Cruls, que ia com ele, também a citou.\n\nEla voltou a ser lida no século 21. Em 2022, a Biblioteca Nacional da França a pôs numa exposição sobre os rostos da exploração. No Brasil, tradutoras da Universidade Federal de Santa Catarina vertem os livros dela para o português, sem esconder as passagens racistas.",
+    "Octavie Coudreau, who mapped and photographed rivers of the Amazon between 1899 and 1906, dies in Sonnac, France.\n\nIn 1906 Octavie withdrew to Sonnac, Henri’s home village, and lived there for more than 30 years. Hardly anyone wrote about her. In 1928 Cândido Rondon went up the Cuminá and cited the work of “Madame Coudreau”, who had taken exploration almost to the border. The writer Gastão Cruls, who was with him, cited her too.\n\nShe began to be read again in the 21st century. In 2022 the National Library of France included her in an exhibition on the faces of exploration. In Brazil, translators at the Federal University of Santa Catarina are putting her books into Portuguese without hiding the racist passages.",
+    "Muere en Sonnac, Francia, Octavie Coudreau, que cartografió y fotografió ríos de la Amazonia entre 1899 y 1906.\n\nEn 1906, Octavie se retiró a Sonnac, el pueblo de Henri, y vivió allí más de 30 años. Casi nadie escribió sobre ella. En 1928, Cândido Rondon subió el Cuminá y citó el trabajo de “Madame Coudreau”, que había llevado la exploración hasta cerca de la frontera. El escritor Gastão Cruls, que iba con él, también la citó.\n\nVolvió a ser leída en el siglo XXI. En 2022, la Biblioteca Nacional de Francia la incluyó en una exposición sobre los rostros de la exploración. En Brasil, traductoras de la Universidad Federal de Santa Catarina llevan sus libros al portugués, sin esconder los pasajes racistas.",
+    "Mort à Sonnac, en France, d’Octavie Coudreau, qui cartographia et photographia des rivières d’Amazonie entre 1899 et 1906.\n\nEn 1906, Octavie se retira à Sonnac, le village d’Henri, et y vécut plus de 30 ans. Presque personne n’écrivit sur elle. En 1928, Cândido Rondon remonta le Cuminá et cita le travail de « Madame Coudreau », qui avait poussé l’exploration jusque près de la frontière. L’écrivain Gastão Cruls, qui l’accompagnait, la cita aussi.\n\nOn la relit depuis le XXIe siècle. En 2022, la Bibliothèque nationale de France lui fit place dans une exposition sur les visages de l’exploration. Au Brésil, des traductrices de l’Université fédérale de Santa Catarina mettent ses livres en portugais, sans cacher les passages racistes."
+   ],
+   "l": [
+    {
+     "u": "/explorers/octavie-coudreau",
+     "n": [
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau"
+     ]
+    },
+    {
+     "u": "/explorers/henri-coudreau",
+     "n": [
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau"
+     ]
+    }
+   ],
+   "img": "Octavie Coudreau.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, de Octavie Coudreau",
+    "Old black-and-white portrait of Octavie Coudreau",
+    "Retrato antiguo, en blanco y negro, de Octavie Coudreau",
+    "Portrait ancien, en noir et blanc, d’Octavie Coudreau"
+   ],
+   "lug": [
+    -0.26,
+    45.86,
+    "c"
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "n": "crean",
+   "lt": "n92",
+   "nd": "02-16 1877",
+   "tem": "Tom Crean",
+   "l": {
+    "u": "/explorers/tom-crean",
+    "n": [
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean"
+    ]
+   }
+  },
+  {
+   "n": "crean",
+   "lt": "n420",
+   "nd": "07-27 1938",
+   "tem": "Tom Crean",
+   "l": {
+    "u": "/explorers/tom-crean",
+    "n": [
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean"
+    ]
+   }
+  },
+  {
+   "n": "octavie",
+   "lt": "n633",
+   "nd": "11-10 1899",
+   "tem": "Henri Coudreau",
+   "l": {
+    "u": "/explorers/octavie-coudreau",
+    "n": [
+     "Octavie Coudreau",
+     "Octavie Coudreau",
+     "Octavie Coudreau",
+     "Octavie Coudreau"
+    ]
+   }
+  }
+ ]
+}
