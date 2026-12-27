@@ -18,10 +18,9 @@ Mudar uma frase: `textos.py`, depois `monta.py`. Para as fichas: `fichas.py` (`f
 |---|---|
 | murmansk, northeast-passage, wrangel-island, cape-chelyuskin | no modelo |
 | mount-elbrus, oymyakon, batagaika-crater, kamchatka-volcanoes, altai-mountains-belukha, kizhi-island-karelia, putorana-plateau | no modelo: aviso no alto, sem partes de viagem |
-| franz-josef-land, yamal-peninsula, lena-delta, manpupuner | sem partes de viagem; o começo diz "não é um convite" e traz os avisos na caixa de fatos, mas sem a caixa "Não viaje" |
-| lena-pillars | sem partes de viagem, mas "O que ver" ainda conta o cruzeiro, a lancha e a trilha |
+| franz-josef-land, yamal-peninsula, lena-delta, manpupuner, lena-pillars | já sem partes de viagem; as filas da parte 7 acertam o que faltava |
 | **lake-baikal, kola-superdeep-borehole** | **ainda não: são as filas daqui** |
-| bering-strait | metade Alasca: tem roteiros, como chegar e custos, sem aviso no alto |
+| bering-strait | metade Alasca: fica com a viagem do Alasca; a fila da parte 7 põe o aviso do lado russo |
 | curonian-spit-national-park | guia do lado da Lituânia; fora desta tarefa |
 
 Não existe guia de Taimyr, Solovetsky, Commander ou Curilas. Nos mapas, as três fichas russas (Avachinsky, Estrada dos Ossos, Elbrus) já estão com aviso e sem "como fazer".
@@ -82,5 +81,21 @@ Não existe guia de Taimyr, Solovetsky, Commander ou Curilas. Nos mapas, as trê
 1. **Acidente de 1984:** quase todas as fontes dizem 5 km de tubos perdidos; a Wikipedia de hoje diz 5 metros. Usei 5 km.
 2. **Lei do Baikal:** contei o fato e a data, sem opinião. Se o Alberto preferir, sai o parágrafo.
 3. **Itamaraty:** não achei a página oficial na busca, só jornal de maio ("grau moderado de cautela"). Não usei. France Diplomatie: a página existe, mas o resumo corta a frase; também não usei.
-4. Falta decidir: aviso no alto em franz-josef-land, yamal, lena-delta e manpupuner; tirar cruzeiro e trilha de lena-pillars; aviso em bering-strait para o lado russo.
+4. Os seis guias que faltavam: feitos, ver parte 7.
 5. O nome dos dois guias no CMS tem travessão ("Lago Baikal — Sibéria, Rússia"). Não mexi: vale para muitos guias.
+
+## 7. Mais seis guias (pasta `mais-guias/`)
+Uma fila por guia, 4 línguas, com trava, em `mais-guias/fila/`. Não dependem uma da outra nem das de Baikal e Kola. Copiar com `cp ferramentas/baikal-kola-2026-12-27/mais-guias/fila/*.json ferramentas/cms/fila/` e gravar com `trava-e-grava.sh`.
+
+| Fila | O que muda |
+|---|---|
+| `russia-aviso-franz-josef-land`, `russia-aviso-manpupuner` | caixa "Não viaje" no alto, igual à de Murmansk; sai do texto a frase repetida "não é um convite" |
+| `russia-aviso-yamal-peninsula`, `russia-aviso-lena-delta` | a mesma caixa; o parágrafo "Primeiro, o aviso" encurta e leva à Situação atual; entra o Canadá, que faltava na caixa de fatos, no aviso e nas fontes |
+| `russia-aviso-lena-pillars` | já tinha a caixa. Em "O que ver" saem cruzeiro, lancha, trilha e guias, e entram o rio e a rocha. **Mudei também**, pelo mesmo motivo: a abertura (contava o cruzeiro), a frase "os cruzeiros continuam", "Porta de entrada" e o título e a descrição do Google (passavam do tamanho e citavam cruzeiros) |
+| `russia-aviso-bering-strait` | caixa no alto só para o lado russo, com as três datas; em Como chegar, "O lado russo" diz só para não ir; sai a linha da Rússia em Custos; "não cruze a linha". Alasca igual. Não havia roteiro russo |
+
+- Partida: a cópia mais nova de cada guia (`base.py`). Lena-delta em en, es e fr vem da gravação das 7h56 UTC de 27/12; o português foi lido de novo às 14h47 e bate. Se algo mudou direto no Webflow, a trava recusa.
+- Testes, todos certos: `monta.py confere`, `confere.py`, `teste_gravar.py`. Desfazer: `python3 -B desfaz.py russia-aviso-lena-pillars`.
+- Fonte nova: rio Lena, 4.400 km e nascente (Museu Americano de História Natural; Springer).
+- Depois de publicar o espelho, olhar `/destinations/yamal-peninsula`, `/en/destinations/lena-pillars` e `/es/destinations/bering-strait`, e rodar "Mapa: guias" e a Busca.
+- Não mexi: títulos do Google com 61 a 63 letras em manpupuner (pt, en, fr) e yamal (fr), e descrição com 157 em manpupuner (es).

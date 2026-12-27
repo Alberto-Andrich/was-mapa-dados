@@ -1,0 +1,150 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem no alto (ferramentas/baikal-kola-2026-12-27/LEIA.md, parte 7). Gravar com trava-e-grava.sh; depois publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lena-delta",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "97419769b373a18c985e5e61349fe6c123c1b023ddb56a7216cdb2120cfad2db",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "0bac56c02959990b5df50d61825bbb4d42fd3efdcc6c7fef55a1e177e232cdbb",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Delta e reserva natural · Rússia · Ásia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Delta e reserva natural · Rússia · Ásia</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Primeiro, o aviso.</strong> Em 27 de dezembro de 2026, os Estados Unidos mantinham toda a Rússia no nível 4, “não viajar” (aviso de 29 de dezembro de 2025). O Reino Unido desaconselhava qualquer viagem ao país (1º de dezembro de 2026). Este guia não é um convite para ir agora. Ele conta a natureza e a história do lugar, sem tomar partido.</p>",
+     "depois": "<p class=\"dw-p\">Este guia conta a natureza e a história do lugar, sem tomar partido. Os avisos, com as datas, estão em <a href=\"#aviso\" class=\"dw-link\">Situação atual</a>.</p>"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">EUA e Reino Unido: não viajar à Rússia</div>",
+     "depois": "<div class=\"dw-fact-v\">EUA, Reino Unido e Canadá: não viajar à Rússia</div>"
+    },
+    {
+     "antes": "em página atualizada em 1º de dezembro de 2026.",
+     "depois": "em página atualizada em 1º de dezembro de 2026. O Canadá pede para evitar qualquer viagem (19 de novembro de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: aviso de viagem para a Rússia, consultado em 27/12/2026 (1/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: aviso de viagem para a Rússia, consultado em 27/12/2026 (1/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de viagem para a Rússia, consultado em 27/12/2026 (19/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lena-delta",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "8687f8d36c15885315acc72853362a45953ad0991edcfb9e83fc30ee950350c6",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "f24bb44110369f2cc79f9209131a2dcf5b267c107530852d86505f95b49add4b",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Delta and nature reserve · Russia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Delta and nature reserve · Russia · Asia</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>The warning comes first.</strong> On 27 December 2026, the United States kept all of Russia at Level 4, “do not travel” (advisory of 29 December 2025). The United Kingdom advised against all travel to the country (1 December 2026). This guide is not an invitation to go now. It tells the natural and human story of the place without taking sides.</p>",
+     "depois": "<p class=\"dw-p\">This guide tells the natural and human story of the place without taking sides. The advisories, with their dates, are under <a href=\"#aviso\" class=\"dw-link\">Current situation</a>.</p>"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">US and UK: do not travel to Russia</div>",
+     "depois": "<div class=\"dw-fact-v\">US, UK and Canada: do not travel to Russia</div>"
+    },
+    {
+     "antes": "on a page updated on 1 December 2026.",
+     "depois": "on a page updated on 1 December 2026. Canada says to avoid all travel (19 November 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: travel advice for Russia, checked on 27/12/2026 (1/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: travel advice for Russia, checked on 27/12/2026 (1/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: travel advice for Russia, checked on 27 December 2026 (19 November 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lena-delta",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "5a74e829fe9738df07219117176834ca6bc9162fe99e3676ce9ff42fbfa81664",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "71f95ed571a0ee48330d5f772953a9fb49eb9b299a620a0dff1a528566232437",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Delta y reserva natural · Rusia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Delta y reserva natural · Rusia · Asia</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Primero, el aviso.</strong> El 27 de diciembre de 2026, Estados Unidos mantenía a toda Rusia en el nivel 4, “no viajar” (aviso del 29 de diciembre de 2025). El Reino Unido desaconsejaba cualquier viaje al país (1 de diciembre de 2026). Esta guía no es una invitación a ir ahora. Cuenta la naturaleza y la historia del lugar, sin tomar partido.</p>",
+     "depois": "<p class=\"dw-p\">Esta guía cuenta la naturaleza y la historia del lugar, sin tomar partido. Los avisos, con las fechas, están en <a href=\"#aviso\" class=\"dw-link\">Situación actual</a>.</p>"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">EE. UU. y Reino Unido: no viajar a Rusia</div>",
+     "depois": "<div class=\"dw-fact-v\">EE. UU., Reino Unido y Canadá: no viajar a Rusia</div>"
+    },
+    {
+     "antes": "en una página actualizada el 1 de diciembre de 2026.",
+     "depois": "en una página actualizada el 1 de diciembre de 2026. Canadá pide evitar cualquier viaje (19 de noviembre de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: aviso de viaje para Rusia, consultado el 27/12/2026 (1/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: aviso de viaje para Rusia, consultado el 27/12/2026 (1/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de viaje para Rusia, consultado el 27/12/2026 (19/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lena-delta",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "304f09a4e882e3487656b9954aa34145591af462efbfe13583f6d3474086f0f7",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "a60407d600083c84ae4ef3e897578811958cc0425d9f422c02f340bb3d6f85ed",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Delta et réserve naturelle · Russie · Asie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Delta et réserve naturelle · Russie · Asie</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>D’abord, l’avertissement.</strong> Le 27 décembre 2026, les États-Unis maintenaient toute la Russie au niveau 4, « ne pas voyager » (avis du 29 décembre 2025). Le Royaume-Uni déconseillait tout voyage dans le pays (1er décembre 2026). Ce guide n’invite pas à y aller maintenant. Il raconte la nature et l’histoire du lieu, sans prendre parti.</p>",
+     "depois": "<p class=\"dw-p\">Ce guide raconte la nature et l’histoire du lieu, sans prendre parti. Les avis, avec leurs dates, sont dans <a href=\"#aviso\" class=\"dw-link\">Situation actuelle</a>.</p>"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">États-Unis et Royaume-Uni : ne pas se rendre en Russie</div>",
+     "depois": "<div class=\"dw-fact-v\">États-Unis, Royaume-Uni et Canada : ne pas se rendre en Russie</div>"
+    },
+    {
+     "antes": "sur une page mise à jour le 1er décembre 2026.",
+     "depois": "sur une page mise à jour le 1er décembre 2026. Le Canada demande d’éviter tout voyage (19 novembre 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conseils aux voyageurs pour la Russie, consulté le 27/12/2026 (1/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conseils aux voyageurs pour la Russie, consulté le 27/12/2026 (1/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : conseils aux voyageurs pour la Russie, consulté le 27/12/2026 (19/11/2026)</a></p>"
+    }
+   ]
+  }
+ ]
+}

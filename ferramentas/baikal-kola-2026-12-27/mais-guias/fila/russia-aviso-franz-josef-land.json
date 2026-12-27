@@ -1,0 +1,102 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem no alto (ferramentas/baikal-kola-2026-12-27/LEIA.md, parte 7). Gravar com trava-e-grava.sh; depois publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "franz-josef-land",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "a8b21e0fc19b0f1e7d2618f8a1a172411d9a867e195242e97f39b85f079f2b83",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "5cd3eff5e009ccfefd893d072dd04fdd57c2451fd16c7699b3d327fcde1180d8",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Arquipélago polar · Rússia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Arquipélago polar · Rússia · Europa</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Este guia não é um convite para ir agora.</strong> Ele conta a história e a natureza do lugar, explica os avisos e as autorizações e mostra outras terras do Ártico que recebem visitantes.</p>",
+     "depois": "<p class=\"dw-p\">Este guia conta a história e a natureza do lugar, explica os avisos e as autorizações e mostra outras terras do Ártico que recebem visitantes.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "franz-josef-land",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "e50bac6e9e045a1f5b157e201c563e546664fb58496921e58ad496d013fe0921",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "870e734b0eda6bb0d8b357b8a67d042ab5671d04b801eb4106d9e6f4e7cfee51",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Polar archipelago · Russia · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Polar archipelago · Russia · Europe</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>This guide is not an invitation to go now.</strong> It tells the story and describes the nature of the place, explains the advisories and permits, and points to other Arctic lands that do receive visitors.</p>",
+     "depois": "<p class=\"dw-p\">This guide tells the story and describes the nature of the place, explains the advisories and permits, and points to other Arctic lands that do receive visitors.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "franz-josef-land",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "e10f33cf687ca6c50230958d82088a0cf4d4f2840aecfea5bcbd88c2de8b0cab",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "92cf22baa2322788c60985732c2fbbee29ed5469a215bbaa94a8b719300b80a8",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Archipiélago polar · Rusia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Archipiélago polar · Rusia · Europa</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Esta guía no es una invitación a ir ahora.</strong> Cuenta la historia y la naturaleza del lugar, explica los avisos y los permisos y muestra otras tierras del Ártico que reciben visitantes.</p>",
+     "depois": "<p class=\"dw-p\">Esta guía cuenta la historia y la naturaleza del lugar, explica los avisos y los permisos y muestra otras tierras del Ártico que reciben visitantes.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "franz-josef-land",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "f662e871dd0b3527a8cf0327509b709121dd39eabf3900cec005954f73e80689",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "4174c7a0f66cae075c044cbfe22157c6ead31677837377a9a9090114a31b2418",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Archipel polaire · Russie · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Archipel polaire · Russie · Europe</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Ce guide n’est pas une invitation à partir maintenant.</strong> Il raconte l’histoire et la nature du lieu, explique les avis et les autorisations, et présente d’autres terres arctiques qui accueillent des visiteurs.</p>",
+     "depois": "<p class=\"dw-p\">Ce guide raconte l’histoire et la nature du lieu, explique les avis et les autorisations, et présente d’autres terres arctiques qui accueillent des visiteurs.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem no alto (ferramentas/baikal-kola-2026-12-27/LEIA.md, parte 7). Gravar com trava-e-grava.sh; depois publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "manpupuner",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "46d2ac9e5d8bfd7ba7832bdecb9cc24e6468a7bfcdff6c35c7978cf13435188c",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "c5d867cee5c738a5b1989e8f0022bab03391975cc5632f47779ff40497ded5ee",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Formação rochosa sagrada · Rússia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Formação rochosa sagrada · Rússia · Europa</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Este guia não é um convite para ir agora.</strong> Ele conta como a pedra ganhou essa forma e o que o povo mansi diz dela. Explica também os avisos e os limites da reserva e mostra lugares parecidos que recebem visitantes.</p>",
+     "depois": "<p class=\"dw-p\">Este guia conta como a pedra ganhou essa forma e o que o povo mansi diz dela. Explica também os avisos e os limites da reserva e mostra lugares parecidos que recebem visitantes.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "manpupuner",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "241011041310d92dcb2e5777131162678d2a7e6267dc6e569f92242d1044f8d9",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "a3b738e3db35344d4e2704fd3a2a0f730feaadfeeb638dac6064f44c00ab9229",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Sacred rock formation · Russia · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Sacred rock formation · Russia · Europe</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>This guide is not an invitation to go now.</strong> It tells how the rock took this shape and what the Mansi say about it. It also explains the advisories and the reserve’s limits, and points to similar places that do receive visitors.</p>",
+     "depois": "<p class=\"dw-p\">This guide tells how the rock took this shape and what the Mansi say about it. It also explains the advisories and the reserve’s limits, and points to similar places that do receive visitors.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "manpupuner",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "99d72cec255166ee2331b381300927a3bc801f25bd31cd81099f0b43128313c3",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "68f0bd1436cc055d639636a5fcc20d8b0af388db03c916cadac0069e8134a6fe",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Formación rocosa sagrada · Rusia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Formación rocosa sagrada · Rusia · Europa</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Esta guía no es una invitación a ir ahora.</strong> Cuenta cómo la piedra tomó esa forma y qué dice de ella el pueblo mansi. Explica también los avisos y los límites de la reserva y muestra lugares parecidos que reciben visitantes.</p>",
+     "depois": "<p class=\"dw-p\">Esta guía cuenta cómo la piedra tomó esa forma y qué dice de ella el pueblo mansi. Explica también los avisos y los límites de la reserva y muestra lugares parecidos que reciben visitantes.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "manpupuner",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "e428f734d0cf2fcc5a694c08837d8f1e21c5c55822d230768d832f4f48adbf0c",
+    "atualizado-em": "165a335cdfdc99bc6399832e54885467e97a6785dbb193dca4cae66cc19d9a8b"
+   },
+   "depois_sha256": "d12fd86db5f66cc8454f0933e02248ce611c7ce036f1ac93ee0eae2c594b570e",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Formation rocheuse sacrée · Russie · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Formation rocheuse sacrée · Russie · Europe</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\"><strong>Ce guide n’est pas une invitation à partir maintenant.</strong> Il raconte comment la pierre a pris cette forme et ce qu’en dit le peuple mansi. Il explique aussi les avis et les limites de la réserve, et présente des lieux semblables qui accueillent des visiteurs.</p>",
+     "depois": "<p class=\"dw-p\">Ce guide raconte comment la pierre a pris cette forme et ce qu’en dit le peuple mansi. Il explique aussi les avis et les limites de la réserve, et présente des lieux semblables qui accueillent des visiteurs.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem no alto (ferramentas/baikal-kola-2026-12-27/LEIA.md, parte 7). Gravar com trava-e-grava.sh; depois publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lena-pillars",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "f8f4639e7bc6902e87aec79a570f4b8376dc4fbb52609c1741e69fcda117a280",
+    "atualizado-em": "4821af8473671ec124a778744e07339985b92507b440598405a17ace3f63e371",
+    "titulo-seo": "b83b7a01acac2e81342899f170aae31711259d953b4a80eee61c41b3d7f7cfb0",
+    "descricao-seo": "030e0d0cd7475f4ead033e39c10c07ecf9fe733fcd91fa00668a5fc8f1e3323a"
+   },
+   "depois_sha256": "0861c5a730da49e90c6ea911dea39637341724d9a4d3afcb0ead0c87a90dc064",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z",
+    "titulo-seo": "Pilares de Lena: a floresta de pedra da Sibéria | WAS",
+    "descricao-seo": "Pilares de Lena, na Iacútia: torres de pedra de até 100 metros, fósseis de 500 milhões de anos, o povo sakha, os avisos de viagem e lugares parecidos."
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-lead\">O barco sai de Yakutsk no fim da tarde e navega a noite toda, uma noite que no verão nem chega a escurecer. De manhã, a margem direita do rio já não é margem: é uma muralha de torres, dedos e agulhas de pedra, com pinheiros crescendo nas frestas. E ela não acaba.</p>",
+     "depois": "<p class=\"dw-lead\">A margem direita do rio Lena parece uma muralha: torres, dedos e agulhas de pedra, com pinheiros crescendo nas frestas. No verão, a noite sobre elas nem chega a escurecer. E a muralha segue por dezenas de quilômetros.</p>"
+    },
+    {
+     "antes": "\"description\":\"O barco sai de Yakutsk no fim da tarde e navega a noite toda, uma noite que no verão nem chega a escurecer. De manhã, a margem direita do rio já não é margem: é uma muralha de torres, dedos e agulhas de pedra, com pinheiros crescendo nas frestas. E ela não acaba.\",\"geo\"",
+     "depois": "\"description\":\"A margem direita do rio Lena parece uma muralha: torres, dedos e agulhas de pedra, com pinheiros crescendo nas frestas. No verão, a noite sobre elas nem chega a escurecer. E a muralha segue por dezenas de quilômetros.\",\"geo\""
+    },
+    {
+     "antes": "<div class=\"dw-fact-l\">Porta de entrada</div>",
+     "depois": "<div class=\"dw-fact-l\">Cidade grande mais próxima</div>"
+    },
+    {
+     "antes": ", e os cruzeiros pelo rio continuam a levar viajantes russos no verão. Mesmo assim, os avisos valem",
+     "depois": ". Mesmo assim, os avisos valem"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">evitar qualquer viagem</div>",
+     "depois": "<div class=\"dw-fact-v\">evitar qualquer viagem (19/11/2026)</div>"
+    },
+    {
+     "antes": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">O que ver</a>",
+     "depois": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">O lugar</a>"
+    },
+    {
+     "antes": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">O que ver quando for possível</h2><p class=\"dw-p\">Quase todos os visitantes chegam de barco, entre junho e setembro. No inverno, o próprio rio gelado vira estrada.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Rio</div><h3 class=\"dw-card-h\">O cruzeiro desde Yakutsk</h3><p class=\"dw-card-p\">O passeio clássico dura de dois a três dias, ida e volta, com paradas nas margens. Há também saídas de lancha, no mesmo dia.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Trilha</div><h3 class=\"dw-card-h\">Subida ao mirante</h3><p class=\"dw-card-p\">Da margem, uma trilha íngreme leva ao alto das colunas em cerca de uma hora. Lá de cima se vê o Lena inteiro, largo como um lago e cheio de ilhas de areia.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fauna</div><h3 class=\"dw-card-h\">Bisões da Buotama</h3><p class=\"dw-card-p\">No vale do rio Buotama vivem bisões-da-floresta trazidos do Canadá, no lugar dos bisões que habitavam a Sibéria na era do gelo.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cultura</div><h3 class=\"dw-card-h\">O povo sakha</h3><p class=\"dw-card-p\">Na margem dos pilares, os guias costumam receber os viajantes com o ritual de alimentar o fogo, para pedir licença aos espíritos do lugar.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cidade</div><h3 class=\"dw-card-h\">Yakutsk e o permafrost</h3><p class=\"dw-card-p\">A maior cidade do mundo construída sobre solo congelado, com museu do mamute e túneis de gelo que não derretem no verão.</p></div></div></div></div></section>",
+     "depois": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">O que torna este lugar único</h2><p class=\"dw-p\">A pedra, o rio, os bichos e o povo sakha contam a história deste trecho da Sibéria.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Rio</div><h3 class=\"dw-card-h\">O Lena</h3><p class=\"dw-card-p\">O rio nasce nas montanhas ao lado do Baikal e corre cerca de 4.400 km até o Ártico. Diante dos pilares ele é largo como um lago, cheio de ilhas de areia. No inverno, congela.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Rocha</div><h3 class=\"dw-card-h\">A floresta de pedra</h3><p class=\"dw-card-p\">As torres chegam a cerca de 100 metros. O calcário se formou no fundo do mar há mais de 500 milhões de anos, e a pedra guarda fósseis daquela época.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fauna</div><h3 class=\"dw-card-h\">Bisões da Buotama</h3><p class=\"dw-card-p\">No vale do rio Buotama vivem bisões-da-floresta trazidos do Canadá, no lugar dos bisões que habitavam a Sibéria na era do gelo.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cultura</div><h3 class=\"dw-card-h\">O povo sakha</h3><p class=\"dw-card-p\">Os sakha têm o ritual de alimentar o fogo, para pedir licença aos espíritos do lugar. Eles chegaram do sul há centenas de anos, com os seus cavalos.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cidade</div><h3 class=\"dw-card-h\">Yakutsk e o permafrost</h3><p class=\"dw-card-p\">A maior cidade do mundo construída sobre solo congelado, com museu do mamute e túneis de gelo que não derretem no verão.</p></div></div></div></div></section>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Pilares de Lena</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://amnh.org/learn-teach/curriculum-collections/grace/grace-tracking-water-from-space/lena-basin-russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Museu Americano de História Natural: o rio Lena (lida só em resumo)</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Pilares de Lena</a></p>"
+    },
+    {
+     "antes": "\"dateModified\":\"2026-12-21\"",
+     "depois": "\"dateModified\":\"2026-12-27\""
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lena-pillars",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "09266683b86c0c48f6a95a328bfb624516d9032f8b5829e70e7f075b0f8d0464",
+    "atualizado-em": "4821af8473671ec124a778744e07339985b92507b440598405a17ace3f63e371",
+    "titulo-seo": "3578b9384c150e1b574fd10efbbc92dfa2915f76eb0f3e274ae29343ff581ee6",
+    "descricao-seo": "ff8222c371b4309a9c8ac14a56b8fdd7c61ce718f23557ad05fee84de9b6d68b"
+   },
+   "depois_sha256": "646fff9331081940996fc4e196a5acbe63fb6db026669d3f6b5eed7983dda6bc",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z",
+    "titulo-seo": "Lena Pillars: the stone forest of Siberia, Russia | WAS",
+    "descricao-seo": "Lena Pillars, in Yakutia: stone towers up to 100 metres high, fossils 500 million years old, the Sakha people, travel advisories and similar places."
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-lead\">The boat leaves Yakutsk in the late afternoon and sails all night, a night that in summer never quite gets dark. By morning the right bank of the river is no longer a bank: it is a wall of towers, fingers and needles of stone, with pines growing in the cracks. And it does not end.</p>",
+     "depois": "<p class=\"dw-lead\">The right bank of the Lena looks like a wall: towers, fingers and needles of stone, with pines growing in the cracks. In summer, the night above them never quite gets dark. And the wall runs on for tens of kilometres.</p>"
+    },
+    {
+     "antes": "\"description\":\"The boat leaves Yakutsk in the late afternoon and sails all night, a night that in summer never quite gets dark. By morning the right bank of the river is no longer a bank: it is a wall of towers, fingers and needles of stone, with pines growing in the cracks. And it does not end.\",\"geo\"",
+     "depois": "\"description\":\"The right bank of the Lena looks like a wall: towers, fingers and needles of stone, with pines growing in the cracks. In summer, the night above them never quite gets dark. And the wall runs on for tens of kilometres.\",\"geo\""
+    },
+    {
+     "antes": "<div class=\"dw-fact-l\">Gateway</div>",
+     "depois": "<div class=\"dw-fact-l\">Nearest big city</div>"
+    },
+    {
+     "antes": ", and river cruises still carry Russian travellers there in summer. Even so, the advisories",
+     "depois": ". Even so, the advisories"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">avoid all travel</div>",
+     "depois": "<div class=\"dw-fact-v\">avoid all travel (19/11/2026)</div>"
+    },
+    {
+     "antes": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">What to see</a>",
+     "depois": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">The place</a>"
+    },
+    {
+     "antes": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">What to see when it becomes possible</h2><p class=\"dw-p\">Almost everyone arrives by boat, between June and September. In winter the frozen river itself becomes the road.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">River</div><h3 class=\"dw-card-h\">The cruise from Yakutsk</h3><p class=\"dw-card-p\">The classic trip takes two to three days there and back, with stops along the banks. There are also speedboats that go and return the same day.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Trail</div><h3 class=\"dw-card-h\">Climb to the viewpoint</h3><p class=\"dw-card-p\">From the shore a steep path reaches the top of the columns in about an hour. From up there you see the whole Lena, wide as a lake and dotted with sand islands.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Wildlife</div><h3 class=\"dw-card-h\">The Buotama bison</h3><p class=\"dw-card-p\">Wood bison brought from Canada live in the Buotama valley, taking the place of the bison that roamed Siberia in the ice age.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Culture</div><h3 class=\"dw-card-h\">The Sakha people</h3><p class=\"dw-card-p\">On the shore by the pillars, guides often greet travellers with the ritual of feeding the fire, to ask leave of the spirits of the place.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">City</div><h3 class=\"dw-card-h\">Yakutsk and the permafrost</h3><p class=\"dw-card-p\">The largest city in the world built on frozen ground, with a mammoth museum and ice tunnels that do not melt in summer.</p></div></div></div></div></section>",
+     "depois": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">What makes this place unique</h2><p class=\"dw-p\">The stone, the river, the animals and the Sakha people tell the story of this stretch of Siberia.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">River</div><h3 class=\"dw-card-h\">The Lena</h3><p class=\"dw-card-p\">The river rises in the mountains beside Lake Baikal and runs about 4,400 km to the Arctic. In front of the pillars it is as wide as a lake, dotted with sand islands. In winter it freezes.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Rock</div><h3 class=\"dw-card-h\">The stone forest</h3><p class=\"dw-card-p\">The towers reach about 100 metres. The limestone formed on the sea floor more than 500 million years ago, and the stone holds fossils from that time.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Wildlife</div><h3 class=\"dw-card-h\">The Buotama bison</h3><p class=\"dw-card-p\">Wood bison brought from Canada live in the Buotama valley, taking the place of the bison that roamed Siberia in the ice age.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Culture</div><h3 class=\"dw-card-h\">The Sakha people</h3><p class=\"dw-card-p\">The Sakha have a ritual of feeding the fire, to ask leave of the spirits of the place. They came from the south hundreds of years ago, with their horses.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">City</div><h3 class=\"dw-card-h\">Yakutsk and the permafrost</h3><p class=\"dw-card-p\">The largest city in the world built on frozen ground, with a mammoth museum and ice tunnels that do not melt in summer.</p></div></div></div></div></section>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Lena Pillars</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://amnh.org/learn-teach/curriculum-collections/grace/grace-tracking-water-from-space/lena-basin-russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">American Museum of Natural History: the Lena River (read in summary only)</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Lena Pillars</a></p>"
+    },
+    {
+     "antes": "\"dateModified\":\"2026-12-21\"",
+     "depois": "\"dateModified\":\"2026-12-27\""
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lena-pillars",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "71d004502a4547c843228c2c3ccdb678b186473a724fb49447b1a86ac5f948f5",
+    "atualizado-em": "4821af8473671ec124a778744e07339985b92507b440598405a17ace3f63e371",
+    "titulo-seo": "86bde45621b5127b2199326b6186fc44c58833a66dd230e0f1fe5ca7774282d0",
+    "descricao-seo": "8c1954d6a1ab428319d7e7bd3c95b935e124ccfaf802a96f8cd311d5584748a7"
+   },
+   "depois_sha256": "98a69a57a0fcd3f6f44f4f806b4c960fa9adaa78380307e448d1fbb19f5e01bf",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z",
+    "titulo-seo": "Pilares del Lena: el bosque de piedra de Siberia | WAS",
+    "descricao-seo": "Pilares del Lena, en Yakutia: torres de piedra de hasta 100 metros, fósiles de 500 millones de años, el pueblo sajá, los avisos y lugares parecidos."
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>",
+     "depois": "<div class=\"ds-note\"><strong>No viaje a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-lead\">El barco sale de Yakutsk al final de la tarde y navega toda la noche, una noche que en verano ni siquiera llega a oscurecer. Por la mañana, la orilla derecha del río ya no es orilla: es una muralla de torres, dedos y agujas de piedra, con pinos que crecen en las grietas. Y no se acaba.</p>",
+     "depois": "<p class=\"dw-lead\">La orilla derecha del río Lena parece una muralla: torres, dedos y agujas de piedra, con pinos que crecen en las grietas. En verano, la noche sobre ellas ni siquiera llega a oscurecer. Y la muralla sigue durante decenas de kilómetros.</p>"
+    },
+    {
+     "antes": "\"description\":\"El barco sale de Yakutsk al final de la tarde y navega toda la noche, una noche que en verano ni siquiera llega a oscurecer. Por la mañana, la orilla derecha del río ya no es orilla: es una muralla de torres, dedos y agujas de piedra, con pinos que crecen en las grietas. Y no se acaba.\",\"geo\"",
+     "depois": "\"description\":\"La orilla derecha del río Lena parece una muralla: torres, dedos y agujas de piedra, con pinos que crecen en las grietas. En verano, la noche sobre ellas ni siquiera llega a oscurecer. Y la muralla sigue durante decenas de kilómetros.\",\"geo\""
+    },
+    {
+     "antes": "<div class=\"dw-fact-l\">Puerta de entrada</div>",
+     "depois": "<div class=\"dw-fact-l\">Ciudad grande más cercana</div>"
+    },
+    {
+     "antes": ", y los cruceros por el río siguen llevando viajeros rusos en verano. Aun así, los avisos",
+     "depois": ". Aun así, los avisos"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">evitar cualquier viaje</div>",
+     "depois": "<div class=\"dw-fact-v\">evitar cualquier viaje (19/11/2026)</div>"
+    },
+    {
+     "antes": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">Qué ver</a>",
+     "depois": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">El lugar</a>"
+    },
+    {
+     "antes": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Qué ver cuando sea posible</h2><p class=\"dw-p\">Casi todos los visitantes llegan en barco, entre junio y septiembre. En invierno, el propio río helado se vuelve carretera.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Río</div><h3 class=\"dw-card-h\">El crucero desde Yakutsk</h3><p class=\"dw-card-p\">El paseo clásico dura de dos a tres días, ida y vuelta, con paradas en las orillas. También hay lanchas rápidas que van y vuelven en el día.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Sendero</div><h3 class=\"dw-card-h\">Subida al mirador</h3><p class=\"dw-card-p\">Desde la orilla, un sendero empinado lleva a lo alto de las columnas en cerca de una hora. Desde arriba se ve el Lena entero, ancho como un lago y lleno de islas de arena.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fauna</div><h3 class=\"dw-card-h\">Bisontes del Buotama</h3><p class=\"dw-card-p\">En el valle del río Buotama viven bisontes de bosque traídos de Canadá, en lugar de los bisontes que habitaban Siberia en la era del hielo.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cultura</div><h3 class=\"dw-card-h\">El pueblo sajá</h3><p class=\"dw-card-p\">En la orilla de los pilares, los guías suelen recibir a los viajeros con el ritual de alimentar el fuego, para pedir permiso a los espíritus del lugar.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Ciudad</div><h3 class=\"dw-card-h\">Yakutsk y el permafrost</h3><p class=\"dw-card-p\">La mayor ciudad del mundo construida sobre suelo helado, con un museo del mamut y túneles de hielo que no se derriten en verano.</p></div></div></div></div></section>",
+     "depois": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lo que hace único este lugar</h2><p class=\"dw-p\">La piedra, el río, los animales y el pueblo sajá cuentan la historia de este tramo de Siberia.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Río</div><h3 class=\"dw-card-h\">El Lena</h3><p class=\"dw-card-p\">El río nace en las montañas junto al Baikal y corre unos 4.400 km hasta el Ártico. Frente a los pilares es ancho como un lago, lleno de islas de arena. En invierno se congela.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Roca</div><h3 class=\"dw-card-h\">El bosque de piedra</h3><p class=\"dw-card-p\">Las torres llegan a unos 100 metros. La caliza se formó en el fondo del mar hace más de 500 millones de años, y la piedra guarda fósiles de aquella época.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fauna</div><h3 class=\"dw-card-h\">Bisontes del Buotama</h3><p class=\"dw-card-p\">En el valle del río Buotama viven bisontes de bosque traídos de Canadá, en lugar de los bisontes que habitaban Siberia en la era del hielo.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Cultura</div><h3 class=\"dw-card-h\">El pueblo sajá</h3><p class=\"dw-card-p\">Los sajá tienen el ritual de alimentar el fuego, para pedir permiso a los espíritus del lugar. Llegaron del sur hace cientos de años, con sus caballos.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Ciudad</div><h3 class=\"dw-card-h\">Yakutsk y el permafrost</h3><p class=\"dw-card-p\">La mayor ciudad del mundo construida sobre suelo helado, con un museo del mamut y túneles de hielo que no se derriten en verano.</p></div></div></div></div></section>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Pilares del Lena</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://amnh.org/learn-teach/curriculum-collections/grace/grace-tracking-water-from-space/lena-basin-russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Museo Americano de Historia Natural: el río Lena (leída solo en resumen)</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Pilares del Lena</a></p>"
+    },
+    {
+     "antes": "\"dateModified\":\"2026-12-21\"",
+     "depois": "\"dateModified\":\"2026-12-27\""
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lena-pillars",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "590673a0c3181d9abb61e734f120d8e337ed7aca2e2413a28aa254ebb80acac1",
+    "atualizado-em": "4821af8473671ec124a778744e07339985b92507b440598405a17ace3f63e371",
+    "titulo-seo": "461680eec532976b00e65d1eb3f12a9644e3dc9356d16d2d37739887d4f65c73",
+    "descricao-seo": "b49d81c0760c2a2f4ee71ed7ad3e619a995b1b481f88d66e8a58407c67560bdb"
+   },
+   "depois_sha256": "5a89a9cfdf9faf46fbb0364200910a3cc28e14a10407c025a03ebc7e284f90c1",
+   "fieldData": {
+    "atualizado-em": "2026-12-28T00:30:00.000Z",
+    "titulo-seo": "Colonnes de la Lena : la forêt de pierre de Sibérie | WAS",
+    "descricao-seo": "Colonnes de la Lena, en Iakoutie : des tours de près de 100 mètres, des fossiles de 500 millions d’années, le peuple sakha et les avis de voyage."
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>",
+     "depois": "<div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    },
+    {
+     "antes": "<p class=\"dw-lead\">Le bateau quitte Iakoutsk en fin d’après-midi et navigue toute la nuit, une nuit d’été qui ne devient jamais noire. Au matin, la rive droite n’est plus une rive : c’est une muraille de tours, de doigts et d’aiguilles de pierre, avec des pins dans les fissures. Et elle n’en finit pas.</p>",
+     "depois": "<p class=\"dw-lead\">La rive droite de la Lena ressemble à une muraille : des tours, des doigts et des aiguilles de pierre, avec des pins dans les fissures. En été, la nuit n’y devient jamais noire. Et la muraille s’étire sur des dizaines de kilomètres.</p>"
+    },
+    {
+     "antes": "\"description\":\"Le bateau quitte Iakoutsk en fin d’après-midi et navigue toute la nuit, une nuit d’été qui ne devient jamais noire. Au matin, la rive droite n’est plus une rive : c’est une muraille de tours, de doigts et d’aiguilles de pierre, avec des pins dans les fissures. Et elle n’en finit pas.\",\"geo\"",
+     "depois": "\"description\":\"La rive droite de la Lena ressemble à une muraille : des tours, des doigts et des aiguilles de pierre, avec des pins dans les fissures. En été, la nuit n’y devient jamais noire. Et la muraille s’étire sur des dizaines de kilomètres.\",\"geo\""
+    },
+    {
+     "antes": "<div class=\"dw-fact-l\">Porte d’entrée</div>",
+     "depois": "<div class=\"dw-fact-l\">Grande ville la plus proche</div>"
+    },
+    {
+     "antes": ", et les croisières sur le fleuve transportent toujours des voyageurs russes l’été. Les avis",
+     "depois": ". Les avis"
+    },
+    {
+     "antes": "<div class=\"dw-fact-v\">éviter tout voyage</div>",
+     "depois": "<div class=\"dw-fact-v\">éviter tout voyage (19/11/2026)</div>"
+    },
+    {
+     "antes": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">Que voir</a>",
+     "depois": "<a href=\"#o-que-fazer\" class=\"dw-nav-a\">Le lieu</a>"
+    },
+    {
+     "antes": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Que voir quand ce sera possible</h2><p class=\"dw-p\">Presque tous les visiteurs arrivent en bateau, entre juin et septembre. En hiver, le fleuve gelé devient lui-même une route.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fleuve</div><h3 class=\"dw-card-h\">La croisière depuis Iakoutsk</h3><p class=\"dw-card-p\">La sortie classique dure deux à trois jours aller-retour, avec des haltes sur les rives. Des vedettes rapides font aussi le trajet dans la journée.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Sentier</div><h3 class=\"dw-card-h\">Montée au belvédère</h3><p class=\"dw-card-p\">De la rive, un sentier raide mène au sommet des colonnes en une heure environ. De là-haut, on voit toute la Lena, large comme un lac et semée d’îles de sable.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Faune</div><h3 class=\"dw-card-h\">Les bisons de la Bouotama</h3><p class=\"dw-card-p\">Dans la vallée de la Bouotama vivent des bisons des bois venus du Canada, à la place de ceux qui peuplaient la Sibérie à l’âge glaciaire.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Culture</div><h3 class=\"dw-card-h\">Le peuple sakha</h3><p class=\"dw-card-p\">Sur la rive des colonnes, les guides accueillent souvent les voyageurs par le rituel de l’offrande au feu, pour demander la permission aux esprits du lieu.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Ville</div><h3 class=\"dw-card-h\">Iakoutsk et le pergélisol</h3><p class=\"dw-card-p\">La plus grande ville du monde bâtie sur un sol gelé, avec un musée du mammouth et des tunnels de glace qui ne fondent pas l’été.</p></div></div></div></div></section>",
+     "depois": "<section id=\"o-que-fazer\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Ce qui rend ce lieu unique</h2><p class=\"dw-p\">La pierre, le fleuve, les animaux et le peuple sakha racontent l’histoire de ce coin de Sibérie.</p><div class=\"dw-cards\"><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Fleuve</div><h3 class=\"dw-card-h\">La Lena</h3><p class=\"dw-card-p\">Le fleuve naît dans les montagnes voisines du Baïkal et parcourt environ 4 400 km jusqu’à l’Arctique. Devant les colonnes, il est large comme un lac et semé d’îles de sable. En hiver, il gèle.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Roche</div><h3 class=\"dw-card-h\">La forêt de pierre</h3><p class=\"dw-card-p\">Les tours atteignent près de 100 mètres. Le calcaire s’est formé au fond de la mer il y a plus de 500 millions d’années, et la pierre garde des fossiles de cette époque.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Faune</div><h3 class=\"dw-card-h\">Les bisons de la Bouotama</h3><p class=\"dw-card-p\">Dans la vallée de la Bouotama vivent des bisons des bois venus du Canada, à la place de ceux qui peuplaient la Sibérie à l’âge glaciaire.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Culture</div><h3 class=\"dw-card-h\">Le peuple sakha</h3><p class=\"dw-card-p\">Les Sakhas ont un rituel d’offrande au feu, pour demander la permission aux esprits du lieu. Ils sont venus du sud il y a des centaines d’années, avec leurs chevaux.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Ville</div><h3 class=\"dw-card-h\">Iakoutsk et le pergélisol</h3><p class=\"dw-card-p\">La plus grande ville du monde bâtie sur un sol gelé, avec un musée du mammouth et des tunnels de glace qui ne fondent pas l’été.</p></div></div></div></div></section>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : colonnes de la Lena</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://amnh.org/learn-teach/curriculum-collections/grace/grace-tracking-water-from-space/lena-basin-russia\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Musée américain d’histoire naturelle : la Lena (lue en résumé seulement)</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Lena_Pillars\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : colonnes de la Lena</a></p>"
+    },
+    {
+     "antes": "\"dateModified\":\"2026-12-21\"",
+     "depois": "\"dateModified\":\"2026-12-27\""
+    }
+   ]
+  }
+ ]
+}
