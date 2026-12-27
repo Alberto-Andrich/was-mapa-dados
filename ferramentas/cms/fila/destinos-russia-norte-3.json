@@ -1,0 +1,390 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Norte da Rússia: ligações entre os seis guias",
+ "itens": [
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "franz-josef-land",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "17b035645b1afc4557da2fa949734e9802ec25c21cde58c68d9510183ac5df0b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Outros lugares guardam a mesma mistura de gelo, bichos e história polar. Os da Rússia têm o mesmo aviso de viagem.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Outros lugares guardam a mesma mistura de gelo, bichos e história polar. Os da Rússia têm o mesmo aviso de viagem.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta do Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratera de Batagaika</a> e <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "franz-josef-land",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "01a03d90c34f78fd19cfe1c5ad1570617b1d81922e2d1839d2fde2693fe114da"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Other places hold the same mix of ice, animals and polar history. Those in Russia carry the same travel advice.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Other places hold the same mix of ice, animals and polar history. Those in Russia carry the same travel advice.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Yamal Peninsula</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Lena Delta</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Batagaika Crater</a> and <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "franz-josef-land",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6fb4a9a93944158970ca78459903fc9f4df5267ee1aa7996ddfc49eb91ea045c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Otros lugares guardan la misma mezcla de hielo, animales e historia polar. Los de Rusia tienen el mismo aviso de viaje.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Otros lugares guardan la misma mezcla de hielo, animales e historia polar. Los de Rusia tienen el mismo aviso de viaje.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta del Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cráter de Batagaika</a> y <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0a9d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "franz-josef-land",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "73c6cab65b675079641efd7da970f923ec31773e5873d35cb076b26e7f543b22"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">D’autres lieux gardent le même mélange de glace, d’animaux et d’histoire polaire. Ceux de Russie ont le même avis de voyage.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">D’autres lieux gardent le même mélange de glace, d’animaux et d’histoire polaire. Ceux de Russie ont le même avis de voyage.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Péninsule de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta de la Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratère de Batagaïka</a> et <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oïmiakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "manpupuner",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e76e71d4391652246bb31ebe94177e01d2f5dcbc506626edfb46b5413924520b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Muitos povos viram gente, gigantes e espíritos na pedra. Os lugares da Rússia têm o mesmo aviso de viagem.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Muitos povos viram gente, gigantes e espíritos na pedra. Os lugares da Rússia têm o mesmo aviso de viagem.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terra de Francisco José</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta do Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratera de Batagaika</a> e <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "manpupuner",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "5ed6d719b7187df0d7edf7c0a4757c38eff245598fbe73db4551a4f9e490ce74"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Many peoples have seen humans, giants and spirits in stone. The places in Russia carry the same travel advice.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Many peoples have seen humans, giants and spirits in stone. The places in Russia carry the same travel advice.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Franz Josef Land</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Yamal Peninsula</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Lena Delta</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Batagaika Crater</a> and <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "manpupuner",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "eb3ef515bcae8ee69742fa73658dfe568eb97b80bbe01f68e494b872515c6832"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Muchos pueblos vieron personas, gigantes y espíritus en la piedra. Los lugares de Rusia tienen el mismo aviso de viaje.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Muchos pueblos vieron personas, gigantes y espíritus en la piedra. Los lugares de Rusia tienen el mismo aviso de viaje.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Tierra de Francisco José</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta del Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cráter de Batagaika</a> y <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "manpupuner",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "1424dcd0dec659e87a958a09f958bb47fd2c997e76d855b35b1d7f7cc0676803"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Bien des peuples ont vu des humains, des géants et des esprits dans la pierre. Les lieux de Russie ont le même avis de voyage.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Bien des peuples ont vu des humains, des géants et des esprits dans la pierre. Les lieux de Russie ont le même avis de voyage.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terre François-Joseph</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Péninsule de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta de la Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratère de Batagaïka</a> et <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oïmiakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "yamal-peninsula",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e8d408c77610b59084ff8adb0d9a0447b920777c4008f4ce8a48841b798348bb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Cada um destes lugares repete um pedaço de Yamal: as renas, o gás que sai da terra ou a tundra.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Cada um destes lugares repete um pedaço de Yamal: as renas, o gás que sai da terra ou a tundra.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta do Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratera de Batagaika</a> e <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "yamal-peninsula",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "a9e2f1b2784fc86719e3495bf5bddaf3b7c5c2a9667ee6f1fcd9fb93c5c414e8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Each of these places echoes a piece of Yamal: the reindeer, the gas that comes out of the earth or the tundra.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Each of these places echoes a piece of Yamal: the reindeer, the gas that comes out of the earth or the tundra.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Franz Josef Land</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Lena Delta</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Batagaika Crater</a> and <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "yamal-peninsula",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "f73281af206f9d090feb5abe712adf87904ead6bf54bdf59a5f3915c86a4e5a8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Cada uno de estos lugares repite un trozo de Yamal: los renos, el gas que sale de la tierra o la tundra.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Cada uno de estos lugares repite un trozo de Yamal: los renos, el gas que sale de la tierra o la tundra.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Tierra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta del Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cráter de Batagaika</a> y <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "yamal-peninsula",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "74f55a66f35886d97977d694db1a25e227f51dfdd741e0900ed5909b95bf19fd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Chacun de ces lieux rappelle un morceau de Yamal : les rennes, le gaz qui sort de la terre ou la toundra.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Chacun de ces lieux rappelle un morceau de Yamal : les rennes, le gaz qui sort de la terre ou la toundra.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terre François-Joseph</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta de la Lena</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratère de Batagaïka</a> et <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oïmiakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lena-delta",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "004923fcd53edf2fd26bf8e84cc7ca1309f606344b3553c14bf6632d86089e32"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Rios que se abrem em ilhas e lugares feitos para aves existem em climas bem mais amenos.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Rios que se abrem em ilhas e lugares feitos para aves existem em climas bem mais amenos.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratera de Batagaika</a> e <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lena-delta",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "96c2497c234c4a610978ef73ab64d539690ff90d585d460dd53b5a4300c64e85"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Rivers that open into islands, and places made for birds, exist in far milder climates.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Rivers that open into islands, and places made for birds, exist in far milder climates.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Franz Josef Land</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Yamal Peninsula</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Batagaika Crater</a> and <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lena-delta",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "417994f7be2c8aeb0431258034c308e9dff6a886d6b9194007b76fa3427d5886"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Ríos que se abren en islas y lugares hechos para las aves existen en climas mucho más suaves.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Ríos que se abren en islas y lugares hechos para las aves existen en climas mucho más suaves.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Tierra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cráter de Batagaika</a> y <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aac",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lena-delta",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "016685822bca1f9d4283f705350ffa59fccda729dbeb7f65c1da45e4e30c2ef1"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Des fleuves qui s’ouvrent en îles et des lieux faits pour les oiseaux, il en existe sous des climats bien plus doux.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Des fleuves qui s’ouvrent en îles et des lieux faits pour les oiseaux, il en existe sous des climats bien plus doux.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terre François-Joseph</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Péninsule de Yamal</a>, <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratère de Batagaïka</a> et <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oïmiakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "batagaika-crater",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "efa5ea225bee555611cc16612fc31f97dee3224ea8c6386a67c9785771ef4392"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Terra aberta, camadas à vista, gelo que esculpe: outros lugares contam histórias parecidas.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Terra aberta, camadas à vista, gelo que esculpe: outros lugares contam histórias parecidas.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta do Lena</a> e <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "batagaika-crater",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "98dc00ebc4a22997a65d01b9a7daf6be163227956afa1243fea951bfd71914f5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Open ground, layers in plain view, ice at work: other places tell similar stories.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">Open ground, layers in plain view, ice at work: other places tell similar stories.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Franz Josef Land</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Yamal Peninsula</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Lena Delta</a> and <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "batagaika-crater",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "4e4c305f4b8a840283a2abbc3c8537eeacb32c0df2c911e578bed1f3c55f3a09"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Tierra abierta, capas a la vista, hielo que esculpe: otros lugares cuentan historias parecidas.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Tierra abierta, capas a la vista, hielo que esculpe: otros lugares cuentan historias parecidas.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Tierra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta del Lena</a> y <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oymyakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "batagaika-crater",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "67e5ba98d12aa9d48a9fb9f96e26a8caa990c64bcb0c2fc592f37572a1fbcf6a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Terre ouverte, couches à nu, glace qui sculpte : d’autres lieux racontent des histoires semblables.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Terre ouverte, couches à nu, glace qui sculpte : d’autres lieux racontent des histoires semblables.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terre François-Joseph</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Péninsule de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta de la Lena</a> et <a href=\"/destinations/oymyakon\" class=\"dw-link\">Oïmiakon</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "oymyakon",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "c5f97fe5464ed92b00bb6b6d965935604e78aed2aea401930556d7629ea5782c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Um recorde discutido, um povo de cavalos, uma memória de presos: três ideias de Oymyakon que existem também em outros lugares.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos no mundo</h2><p class=\"dw-p\">Um recorde discutido, um povo de cavalos, uma memória de presos: três ideias de Oymyakon que existem também em outros lugares.</p><p class=\"dw-p\">Outros guias no norte da Rússia, com os mesmos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta do Lena</a> e <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratera de Batagaika</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "oymyakon",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "98fbe2d7f5a48d39b3ded76dfcbf4bc6e4936a13184f3d2ca20a1f59bce09818"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">A disputed record, a people of horses, a memory of prisoners: three ideas from Oymyakon that exist elsewhere too.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Similar places around the world</h2><p class=\"dw-p\">A disputed record, a people of horses, a memory of prisoners: three ideas from Oymyakon that exist elsewhere too.</p><p class=\"dw-p\">More guides to northern Russia, with the same warnings: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Franz Josef Land</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Yamal Peninsula</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Lena Delta</a> and <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Batagaika Crater</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "oymyakon",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "290d3eb0749b3d47fa1e4fb04fd464fc23194209e0cfd3fe0173c9dd453b355d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Un récord discutido, un pueblo de caballos, una memoria de presos: tres ideas de Oymyakon que existen también en otros lugares.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lugares parecidos en el mundo</h2><p class=\"dw-p\">Un récord discutido, un pueblo de caballos, una memoria de presos: tres ideas de Oymyakon que existen también en otros lugares.</p><p class=\"dw-p\">Otras guías del norte de Rusia, con los mismos avisos: <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Tierra de Francisco José</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Península de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta del Lena</a> y <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cráter de Batagaika</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0ab6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "oymyakon",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "a19292b7b66918dc765a6c750c8cc3432d118a6ac61de47ec194e8d9cf2a076b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Un record discuté, un peuple du cheval, une mémoire de prisonniers : trois idées d’Oïmiakon qui existent aussi ailleurs.</p>",
+     "depois": "<section id=\"no-mundo\" class=\"ds-sec-alt\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Lieux semblables dans le monde</h2><p class=\"dw-p\">Un record discuté, un peuple du cheval, une mémoire de prisonniers : trois idées d’Oïmiakon qui existent aussi ailleurs.</p><p class=\"dw-p\">D’autres guides sur le nord de la Russie, avec les mêmes avis : <a href=\"/destinations/franz-josef-land\" class=\"dw-link\">Terre François-Joseph</a>, <a href=\"/destinations/manpupuner\" class=\"dw-link\">Manpupuner</a>, <a href=\"/destinations/yamal-peninsula\" class=\"dw-link\">Péninsule de Yamal</a>, <a href=\"/destinations/lena-delta\" class=\"dw-link\">Delta de la Lena</a> et <a href=\"/destinations/batagaika-crater\" class=\"dw-link\">Cratère de Batagaïka</a>.</p>"
+    }
+   ]
+  }
+ ]
+}
