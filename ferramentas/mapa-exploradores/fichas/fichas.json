@@ -1725,6 +1725,33 @@
    "fr": "Fouilla les grottes du mont Carmel et fut la première femme titulaire d’une chaire à Cambridge"
   }
  },
+ "dorugu": {
+  "nasc_ano": 1840,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1912,
+   "aprox": true,
+   "lugar": {
+    "pt": "Kano",
+    "en": "Kano",
+    "es": "Kano",
+    "fr": "Kano"
+   },
+   "pais": {
+    "pt": "Nigéria",
+    "en": "Nigeria",
+    "es": "Nigeria",
+    "fr": "Nigéria"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Ditou em hauçá, em 1856, o relato da própria vida e das suas viagens",
+   "en": "Dictated in Hausa, in 1856, the account of his own life and travels",
+   "es": "Dictó en hausa, en 1856, el relato de su propia vida y de sus viajes",
+   "fr": "Dicta en haoussa, en 1856, le récit de sa vie et de ses voyages"
+  }
+ },
  "douglas-mawson": {
   "nasc_ano": 1882,
   "nasc_aprox": false,
@@ -1772,6 +1799,33 @@
    "en": "Wrote the Esmeraldo de Situ Orbis, a guide to the coast of Africa",
    "es": "Escribió el Esmeraldo de Situ Orbis, derrotero de la costa de África",
    "fr": "Écrivit l’Esmeraldo de Situ Orbis, routier de la côte d’Afrique"
+  }
+ },
+ "edgard-roquette-pinto": {
+  "nasc_ano": 1884,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1954,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Gravou cantos na Serra do Norte em 1912, escreveu Rondônia e ajudou a criar o rádio no Brasil",
+   "en": "Recorded songs in the Serra do Norte in 1912, wrote Rondônia and helped start radio in Brazil",
+   "es": "Grabó cantos en la Serra do Norte en 1912, escribió Rondônia y ayudó a crear la radio en Brasil",
+   "fr": "Enregistra des chants dans la Serra do Norte en 1912, écrivit Rondônia et aida à créer la radio au Brésil"
   }
  },
  "edmund-hillary": {
@@ -2017,6 +2071,33 @@
    "fr": "La traversée à pied entre le Xingu et le Tapajós, en 1909"
   }
  },
+ "enrique-of-malacca": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escravizado por Magalhães, foi o intérprete da frota nas Filipinas, em 1521",
+   "en": "Enslaved by Magellan, he was the fleet’s interpreter in the Philippines, in 1521",
+   "es": "Esclavizado por Magallanes, fue el intérprete de la flota en Filipinas, en 1521",
+   "fr": "Asservi par Magellan, il fut l’interprète de la flotte aux Philippines, en 1521"
+  }
+ },
  "eratosthenes": {
   "nasc_ano": -276,
   "nasc_aprox": true,
@@ -2152,6 +2233,38 @@
    "fr": "La remontée du Purus jusqu’à ses sources, en 1905"
   }
  },
+ "evliya-celebi": {
+  "nasc_ano": 1611,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1683",
+    "en": "after 1683",
+    "es": "después de 1683",
+    "fr": "après 1683"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Provavelmente no Cairo",
+    "en": "Probably in Cairo",
+    "es": "Probablemente en El Cairo",
+    "fr": "Probablement au Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viajou por mais de 40 anos e escreveu os dez volumes do Seyahatname",
+   "en": "Travelled for over 40 years and wrote the ten volumes of the Seyahatname",
+   "es": "Viajó durante más de 40 años y escribió los diez volúmenes del Seyahatname",
+   "fr": "Voyagea plus de 40 ans et écrivit les dix volumes du Seyahatname"
+  }
+ },
  "fabian-von-bellingshausen": {
   "nasc_ano": 1778,
   "nasc_aprox": false,
@@ -2231,6 +2344,38 @@
    "en": "Led the expedition that mapped the Siachen Glacier, in 1912",
    "es": "Dirigió la expedición que cartografió el glaciar Siachen, en 1912",
    "fr": "Dirigea l’expédition qui cartographia le glacier du Siachen, en 1912"
+  }
+ },
+ "faxian": {
+  "nasc_ano": {
+   "pt": "em disputa: c. 337 ou anos 370",
+   "en": "disputed: c. 337 or the 370s",
+   "es": "en disputa: c. 337 o años 370",
+   "fr": "débattue : v. 337 ou années 370"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 422,
+   "aprox": true,
+   "lugar": {
+    "pt": "Jingzhou, Hubei",
+    "en": "Jingzhou, Hubei",
+    "es": "Jingzhou, Hubei",
+    "fr": "Jingzhou, Hubei"
+   },
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi a pé da China à Índia e voltou por mar com os livros de regras, de 399 a 412",
+   "en": "Walked from China to India and came back by sea with the books of rules, 399 to 412",
+   "es": "Fue a pie de China a la India y volvió por mar con los libros de reglas, de 399 a 412",
+   "fr": "Alla à pied de Chine en Inde et revint par mer avec les livres de règles, de 399 à 412"
   }
  },
  "felicity-aston": {
@@ -2995,6 +3140,33 @@
    "fr": "Mena l’ambassade Keichō au Mexique, en Espagne et à Rome, de 1613 à 1620"
   }
  },
+ "heinrich-barth": {
+  "nasc_ano": 1821,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1865,
+   "aprox": false,
+   "lugar": {
+    "pt": "Berlim",
+    "en": "Berlin",
+    "es": "Berlín",
+    "fr": "Berlin"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Percorreu o Saara e o Sudão central, de Trípoli a Tombuctu, de 1850 a 1855",
+   "en": "Crossed the Sahara and the central Sudan, from Tripoli to Timbuktu, 1850 to 1855",
+   "es": "Recorrió el Sahara y el Sudán central, de Trípoli a Tombuctú, de 1850 a 1855",
+   "fr": "Parcourut le Sahara et le Soudan central, de Tripoli à Tombouctou, de 1850 à 1855"
+  }
+ },
  "henri-coudreau": {
   "nasc_ano": 1859,
   "nasc_aprox": false,
@@ -3348,6 +3520,60 @@
    "fr": "Environ 120 000 kilomètres de voyages entre 1325 et 1354, de l’Afrique de l’Ouest à la Chine"
   }
  },
+ "ibn-fadlan": {
+  "nasc_ano": {
+   "pt": "desconhecida",
+   "en": "unknown",
+   "es": "desconocida",
+   "fr": "inconnue"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Relatou a embaixada de Bagdá ao Volga, em 921 e 922, e um funeral dos rus",
+   "en": "Told of the embassy from Baghdad to the Volga, in 921 and 922, and of a Rus funeral",
+   "es": "Relató la embajada de Bagdad al Volga, en 921 y 922, y un funeral de los rus",
+   "fr": "Raconta l’ambassade de Bagdad à la Volga, en 921 et 922, et des funérailles des Rus"
+  }
+ },
+ "ibn-jubayr": {
+  "nasc_ano": 1145,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1217,
+   "aprox": false,
+   "lugar": {
+    "pt": "Alexandria",
+    "en": "Alexandria",
+    "es": "Alejandría",
+    "fr": "Alexandrie"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi de Granada a Meca, de 1183 a 1185, e anotou a viagem dia a dia",
+   "en": "Went from Granada to Mecca, 1183 to 1185, and wrote down the journey day by day",
+   "es": "Fue de Granada a La Meca, de 1183 a 1185, y anotó el viaje día a día",
+   "fr": "Alla de Grenade à La Mecque, de 1183 à 1185, et nota le voyage jour après jour"
+  }
+ },
  "ida-pfeiffer": {
   "nasc_ano": 1797,
   "nasc_aprox": false,
@@ -3412,6 +3638,33 @@
    "en": "Surveyed Japan’s coastline over ten journeys; his team finished the map in 1821",
    "es": "Midió el litoral de Japón en diez viajes; su equipo terminó el mapa en 1821",
    "fr": "Mesura le littoral du Japon en dix voyages ; son équipe acheva la carte en 1821"
+  }
+ },
+ "isabel-barreto": {
+  "nasc_ano": 1567,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1612,
+   "aprox": false,
+   "lugar": {
+    "pt": "Castrovirreyna",
+    "en": "Castrovirreyna",
+    "es": "Castrovirreyna",
+    "fr": "Castrovirreyna"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Governou a expedição de Mendaña, de Santa Cruz a Manila, em 1595 e 1596",
+   "en": "Governed Mendaña’s expedition from Santa Cruz to Manila, in 1595 and 1596",
+   "es": "Gobernó la expedición de Mendaña, de Santa Cruz a Manila, en 1595 y 1596",
+   "fr": "Gouverna l’expédition de Mendaña, de Santa Cruz à Manille, en 1595 et 1596"
   }
  },
  "isabel-godin-des-odonais": {
@@ -4064,6 +4317,33 @@
    "fr": "Découvrir en 1854 le détroit de Rae, dernier maillon du passage du Nord-Ouest, et le sort de l’expédition Franklin"
   }
  },
+ "jose-maria-sobral": {
+  "nasc_ano": 1880,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1961,
+   "aprox": false,
+   "lugar": {
+    "pt": "Buenos Aires",
+    "en": "Buenos Aires",
+    "es": "Buenos Aires",
+    "fr": "Buenos Aires"
+   },
+   "pais": {
+    "pt": "Argentina",
+    "en": "Argentina",
+    "es": "Argentina",
+    "fr": "Argentine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeiro argentino a invernar na Antártida, de 1902 a 1903",
+   "en": "First Argentine to winter in Antarctica, from 1902 to 1903",
+   "es": "Primer argentino en invernar en la Antártida, de 1902 a 1903",
+   "fr": "Premier Argentin à hiverner en Antarctique, de 1902 à 1903"
+  }
+ },
  "joseph-banks": {
   "nasc_ano": 1743,
   "nasc_aprox": false,
@@ -4588,6 +4868,33 @@
    "fr": "Il dirigea la cartographie de la côte nord-est du Groenland"
   }
  },
+ "luis-pardo": {
+  "nasc_ano": 1882,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1935,
+   "aprox": false,
+   "lugar": {
+    "pt": "Santiago",
+    "en": "Santiago",
+    "es": "Santiago",
+    "fr": "Santiago"
+   },
+   "pais": {
+    "pt": "Chile",
+    "en": "Chile",
+    "es": "Chile",
+    "fr": "Chili"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou o Yelcho no resgate dos 22 homens de Shackleton, em 1916",
+   "en": "Commanded the Yelcho in the rescue of Shackleton’s 22 men, in 1916",
+   "es": "Comandó la Yelcho en el rescate de los 22 hombres de Shackleton, en 1916",
+   "fr": "Commanda le Yelcho lors du sauvetage des 22 hommes de Shackleton, en 1916"
+  }
+ },
  "luis-vaz-de-torres": {
   "nasc_ano": 1565,
   "nasc_aprox": true,
@@ -4598,6 +4905,33 @@
    "en": "First recorded passage of the strait between New Guinea and Australia, in 1606",
    "es": "Primera travesía registrada del estrecho entre Nueva Guinea y Australia, en 1606",
    "fr": "Première traversée attestée du détroit entre la Nouvelle-Guinée et l’Australie, en 1606"
+  }
+ },
+ "luiz-cruls": {
+  "nasc_ano": 1848,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1908,
+   "aprox": false,
+   "lugar": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a comissão que demarcou a área do futuro Distrito Federal, de 1892 a 1893",
+   "en": "Led the commission that marked out the area of the future Federal District, 1892 to 1893",
+   "es": "Dirigió la comisión que demarcó el área del futuro Distrito Federal, de 1892 a 1893",
+   "fr": "Dirigea la commission qui délimita la zone du futur District fédéral, de 1892 à 1893"
   }
  },
  "lynne-cox": {
@@ -4703,6 +5037,33 @@
    "en": "The Suriname journey and the book Metamorphosis insectorum Surinamensium (1705)",
    "es": "El viaje a Surinam y el libro Metamorphosis insectorum Surinamensium (1705)",
    "fr": "Le voyage au Suriname et le livre Metamorphosis insectorum Surinamensium (1705)"
+  }
+ },
+ "marianne-north": {
+  "nasc_ano": 1830,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1890,
+   "aprox": false,
+   "lugar": {
+    "pt": "Alderley, Gloucestershire",
+    "en": "Alderley, Gloucestershire",
+    "es": "Alderley, Gloucestershire",
+    "fr": "Alderley, Gloucestershire"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pintou plantas pelo mundo e deu a Kew uma galeria com mais de 800 quadros",
+   "en": "Painted plants around the world and gave Kew a gallery with over 800 pictures",
+   "es": "Pintó plantas por el mundo y dio a Kew una galería con más de 800 cuadros",
+   "fr": "Peignit des plantes dans le monde entier et offrit à Kew une galerie de plus de 800 tableaux"
   }
  },
  "marie-tharp": {
@@ -5193,6 +5554,33 @@
    "fr": "Traduisit en japonais le manuel de navigation de Bowditch et traversa le Pacifique sur le Kanrin Maru"
   }
  },
+ "naomi-uemura": {
+  "nasc_ano": 1941,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1984,
+   "aprox": false,
+   "lugar": {
+    "pt": "Desaparecido no Denali, Alasca",
+    "en": "Disappeared on Denali, Alaska",
+    "es": "Desaparecido en el Denali, Alaska",
+    "fr": "Disparu sur le Denali, Alaska"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi sozinho, com cães, ao Polo Norte, em 1978, e subiu o Denali no inverno",
+   "en": "Went alone, with dogs, to the North Pole in 1978 and climbed Denali in winter",
+   "es": "Fue solo, con perros, al Polo Norte en 1978 y subió el Denali en invierno",
+   "fr": "Alla seul, avec des chiens, au pôle Nord en 1978 et gravit le Denali en hiver"
+  }
+ },
  "nasib-al-bakri": {
   "nasc_ano": 1888,
   "nasc_aprox": false,
@@ -5380,6 +5768,33 @@
    "en": "All 14 mountains over 8,000 metres in 6 months and 6 days (2019)",
    "es": "Las 14 montañas de más de 8.000 metros en 6 meses y 6 días (2019)",
    "fr": "Les 14 montagnes de plus de 8 000 mètres en 6 mois et 6 jours (2019)"
+  }
+ },
+ "nobu-shirase": {
+  "nasc_ano": 1861,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1946,
+   "aprox": false,
+   "lugar": {
+    "pt": "Koromo, hoje Toyota",
+    "en": "Koromo, now Toyota",
+    "es": "Koromo, hoy Toyota",
+    "fr": "Koromo, aujourd’hui Toyota"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a primeira expedição japonesa à Antártida, de 1910 a 1912",
+   "en": "Led the first Japanese expedition to Antarctica, from 1910 to 1912",
+   "es": "Dirigió la primera expedición japonesa a la Antártida, de 1910 a 1912",
+   "fr": "Dirigea la première expédition japonaise en Antarctique, de 1910 à 1912"
   }
  },
  "norbert-casteret": {
@@ -6745,6 +7160,33 @@
    "en": "Descending and mapping the River of Doubt, about 750 km, with Rondon in 1914",
    "es": "Descender y cartografiar con Rondon el Río de la Duda, de unos 750 km, en 1914",
    "fr": "Descendre et cartographier avec Rondon le fleuve du Doute, environ 750 km, en 1914"
+  }
+ },
+ "therese-of-bavaria": {
+  "nasc_ano": 1850,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1925,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lindau",
+    "en": "Lindau",
+    "es": "Lindau",
+    "fr": "Lindau"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Percorreu o Brasil em 1888 e escreveu sobre a viagem um livro de ciência e etnografia",
+   "en": "Travelled through Brazil in 1888 and wrote a book of science and ethnography about it",
+   "es": "Recorrió Brasil en 1888 y escribió sobre el viaje un libro de ciencia y etnografía",
+   "fr": "Parcourut le Brésil en 1888 et en tira un livre de science et d’ethnographie"
   }
  },
  "thor-heyerdahl": {
