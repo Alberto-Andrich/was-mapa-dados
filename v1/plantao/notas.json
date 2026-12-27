@@ -42,7 +42,41 @@
      ],
      "alt": "Tortue verte en mer"
     }
-   }
+   },
+   "img": "397a9a2893",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Green_Turtle_Keaukaha.jpg/1920px-Green_Turtle_Keaukaha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Narrissa P. Spies, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "397a9a2893-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sibuyan_Island_%28Romblon%3B_12-05-2023%29.jpg/1920px-Sibuyan_Island_%28Romblon%3B_12-05-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Patrickroque01, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Sibuyan Island (Romblon; 12-05-2023).jpg"
+    },
+    {
+     "img": "397a9a2893-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Sibuyan_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "P199, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Sibuyan Island.JPG"
+    },
+    {
+     "img": "397a9a2893-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Green_turtle_swimming.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Profmauri, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Green turtle swimming.JPG"
+    },
+    {
+     "img": "397a9a2893-5",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Underwater_portrait_of_green_turtle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Brocken Inaglory, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Underwater portrait of green turtle.jpg"
+    }
+   ]
   },
   {
    "id": "803f2e0a0b",
@@ -85,7 +119,20 @@
      ],
      "alt": "Le paquebot SS United States"
     }
-   }
+   },
+   "img": "803f2e0a0b",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/StateLibQld_1_169487_United_States_%28ship%29_%28colorized%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Unknown authorUnknown author, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "803f2e0a0b-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg/1920px-Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "WSRower, Wikimedia Commons, CC0",
+     "ilustr": true,
+     "arquivo": "File:Tugboat alongside the SS United States in the morning of her tow.jpg"
+    }
+   ]
   },
   {
    "id": "3f04a29fe8",
@@ -128,7 +175,34 @@
      ],
      "alt": "Cap Trafalgar, Espagne"
     }
-   }
+   },
+   "img": "3f04a29fe8",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/CaboDeTrafalgarFaro.jpg/1920px-CaboDeTrafalgarFaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Mussklprozz, Wikimedia Commons, CC BY-SA 3.0",
+   "galeria": [
+    {
+     "img": "3f04a29fe8-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Faro_de_Cabo_Trafalgar_-_01.jpg/1920px-Faro_de_Cabo_Trafalgar_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Maesi64, Wikimedia Commons, CC0",
+     "ilustr": true,
+     "arquivo": "File:Faro de Cabo Trafalgar - 01.jpg"
+    },
+    {
+     "img": "3f04a29fe8-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Faro_del_cabo_de_Trafalgar%2C_Zahora%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-09%2C_DD_01.JPG/1920px-Faro_del_cabo_de_Trafalgar%2C_Zahora%2C_C%C3%A1diz%2C_Espa%C3%B1a%2C_2015-12-09%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Faro del cabo de Trafalgar, Zahora, Cádiz, España, 2015-12-09, DD 01.JPG"
+    },
+    {
+     "img": "3f04a29fe8-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Faro_de_Cabo_Trafalgar_-_03.jpg/1920px-Faro_de_Cabo_Trafalgar_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Maesi64, Wikimedia Commons, CC0",
+     "ilustr": true,
+     "arquivo": "File:Faro de Cabo Trafalgar - 03.jpg"
+    }
+   ]
   },
   {
    "id": "113b7943aa",
@@ -171,7 +245,34 @@
      ],
      "alt": "Sol lunaire photographié par Apollo"
     }
-   }
+   },
+   "img": "113b7943aa",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Irwin_Scoops_up_Soil_-_GPN-2000-001129.jpg/1920px-Irwin_Scoops_up_Soil_-_GPN-2000-001129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA David Scott, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "113b7943aa-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Apollo_11_bootprint.jpg/1920px-Apollo_11_bootprint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA / Buzz Aldrin, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 11 bootprint.jpg"
+    },
+    {
+     "img": "113b7943aa-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Eugene A. CernanPhotomontage by User:Grunpfnul, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg"
+    },
+    {
+     "img": "113b7943aa-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/View_of_Apollo_17_lunar_rock_sample_no_72255_%28S73-16007%29.jpg/1920px-View_of_Apollo_17_lunar_rock_sample_no_72255_%28S73-16007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA Johnson Space Center, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:View of Apollo 17 lunar rock sample no 72255 (S73-16007).jpg"
+    }
+   ]
   },
   {
    "id": "h-astrup-1895",
