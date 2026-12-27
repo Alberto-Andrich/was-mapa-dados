@@ -65,7 +65,7 @@
 "u": "/news-now?cat=aventura",
 "h": 2200,
 "y": 120,
-"js": "()=>{const n=document.getElementById('n-861bf1f32e'),p=document.querySelector('.pl-it');if(n&&p&&n!==p)p.parentNode.insertBefore(n,p)}"
+"js": "()=>{const n=document.getElementById('n-861bf1f32e');if(!n)return;const h=document.querySelector('.pl-hero');if(h)h.remove();const l=n.parentNode;l.insertBefore(n,l.firstChild);let e=l.previousElementSibling;if(e)e=e.previousElementSibling;while(e){const a=e.previousElementSibling;e.remove();e=a}}"
 },
 {
 "k": "alerta",
@@ -79,7 +79,7 @@
 "u": "/travel-requirements",
 "h": 2100,
 "espera": 10000,
-"y": 735
+"y": 600
 },
 {
 "k": "jornais",
