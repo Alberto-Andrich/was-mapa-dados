@@ -15,12 +15,12 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | mapavinland | 3 | enviado (RETORNO-3) |
 | primeirosamericanos | 3 | enviado (RETORNO-3) |
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
-| grafton | B | escrevendo |
-| polaris | B | escrevendo |
+| grafton | B | em conferência |
+| polaris | B | escrita, falta conferir |
 | kodayu | B | escrevendo |
-| wager | B | escrevendo |
-| karluk | B | na fila |
-| jessop | B | na fila |
+| wager | B | escrita, falta conferir |
+| karluk | B | escrevendo |
+| jessop | B | escrevendo |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -90,3 +90,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h17: Alberto respondeu: pode escrever as 6 histórias dos Sobreviventes; a acusação do Cerro Torre fica fora. Sobre o tamanho dos casos, pediu explicação; sugeri manter cerca de 800 palavras.
 - 27/12 13h17: novo jeito de fechar, pedido por ele: primeiro tudo pronto, depois as perguntas, depois UM prompt de retorno só. Os RETORNO-1, 2 e 3 não foram colados na Conta 1 e serão substituídos por um único.
 - 27/12 13h18: criados confere.py, COMO-ESCREVER.md e COMO-CONFERIR.md dos Sobreviventes. Escrevem: U = grafton, V = polaris, X = kodayu, Z = wager. karluk e jessop entram quando abrir vaga (até 4 ao mesmo tempo).
+- 27/12 13h21: Alberto decidiu: os casos do Tribunal ficam com o tamanho que têm, sem corte e sem nova conferência.
+- 27/12 13h26: grafton, polaris e wager escritas, confere.py OK. Recusaram: NZETC, Papers Past e uma cópia no archive.org (não contornados). Escrevem agora: AA = karluk, BB = jessop. Confere grafton: CC.
+- 27/12 13h26: pergunta guardada para o Alberto: a foto real do grupo do Polaris (1873) mostra crianças; a regra da série é criança sem rosto.
