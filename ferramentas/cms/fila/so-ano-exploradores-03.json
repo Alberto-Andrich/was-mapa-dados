@@ -1,0 +1,606 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b24995b0967e809903f904e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexey-molchanov",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1474,
+      "ate": ", Volgogrado",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 6222,
+      "ate": ", Volgogrado",
+      "depois": "O ano e o lugar de nascimento: 1987"
+     },
+     {
+      "pos": 8556,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Volgogrado."
+     },
+     {
+      "pos": 11762,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "cff70adb9ed52e45747be235c6ba51b60a347d5790b52dbdf7cecf94f4803a0d"
+   }
+  },
+  {
+   "id": "6b24995b0967e809903f904e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexey-molchanov",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1404,
+      "ate": ", Volgograd,",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 6143,
+      "ate": ", Volgograd.",
+      "depois": "The year and place of birth: 1987"
+     },
+     {
+      "pos": 8474,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Volgograd."
+     },
+     {
+      "pos": 11578,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "89ff4d26e56aae4baea98c9c51bd882b8a0d5c3aa77bdc8a888843864e70a817"
+   }
+  },
+  {
+   "id": "6b24995b0967e809903f904e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexey-molchanov",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1447,
+      "ate": ", Volgogrado",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 6209,
+      "ate": ", Volgogrado",
+      "depois": "El año y el lugar de nacimiento: 1987"
+     },
+     {
+      "pos": 8613,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Volgogrado."
+     },
+     {
+      "pos": 11850,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "36444377d0f1764e724717e4b1fde6cca69b916713c6eee8f55f2ff68e177435"
+   }
+  },
+  {
+   "id": "6b24995b0967e809903f904e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexey-molchanov",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1463,
+      "ate": ", Volgograd,",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 6468,
+      "ate": ", Volgograd.",
+      "depois": "L’année et le lieu de naissance : 1987"
+     },
+     {
+      "pos": 8924,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Volgograd."
+     },
+     {
+      "pos": 12175,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "005e641ec21003637b3d8c149bac8a5f33fc7d0250c25d177e161444ac84e572"
+   }
+  },
+  {
+   "id": "6b0855d6ee972e8c3d5d9d91",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "borge-ousland",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1300,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>Oslo, Noruega, 1962"
+     },
+     {
+      "pos": 13699,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Oslo."
+     },
+     {
+      "pos": 20653,
+      "ate": ",    \"image\"",
+      "depois": "\"birthDate\": \"1962\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "2cdd48f9d0a3731ed892cdc7905b067e8c567776cbfc3a9a24d9b05e11dee6dd"
+   }
+  },
+  {
+   "id": "6b0855d6ee972e8c3d5d9d91",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "borge-ousland",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1310,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>Oslo, Norway, 1962"
+     },
+     {
+      "pos": 13761,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Oslo."
+     },
+     {
+      "pos": 20663,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"birthDate\":\"1962\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "49f532dae9b55fc1cf6a703c48297858ef9abaddc7489d8dd2d7c18f425139bd"
+   }
+  },
+  {
+   "id": "6b0855d6ee972e8c3d5d9d91",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "borge-ousland",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1331,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>Oslo, Noruega, 1962"
+     },
+     {
+      "pos": 13993,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Oslo."
+     },
+     {
+      "pos": 21062,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"birthDate\":\"1962\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5a7892ce816fd76437e57557b4991c64775b67fd984704a0efb9d074885d068f"
+   }
+  },
+  {
+   "id": "6b0855d6ee972e8c3d5d9d91",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "borge-ousland",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1380,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>Oslo, Norvège, 1962"
+     },
+     {
+      "pos": 14433,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Oslo."
+     },
+     {
+      "pos": 21647,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"birthDate\":\"1962\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "997fdfa409b1368b97fe4be85815836bc2d3d9b067dc68a66bf367bc1b13a010"
+   }
+  },
+  {
+   "id": "6b22b7561ad67f6d48b1353c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "felicity-aston",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1116,
+      "ate": ", em Kent (I",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1977"
+     },
+     {
+      "pos": 11744,
+      "ate": " e cresce em",
+      "depois": "<div class='dw-tl-t'>Nasce"
+     },
+     {
+      "pos": 15808,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1977\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "aa69fd256ad5ccbcdad5467d8fc0c647d00289a5522e94133d4e3191000f1680"
+   }
+  },
+  {
+   "id": "6b22b7561ad67f6d48b1353c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "felicity-aston",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1324,
+      "ate": ", in Kent (E",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1977"
+     },
+     {
+      "pos": 12077,
+      "ate": ", England.</",
+      "depois": "<div class='dw-tl-t'>Born and raised in Kent"
+     },
+     {
+      "pos": 16118,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1977\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4b52383baa1a9856a51657b8bdf7dc54bb85772a9665df3e4056c04ecf729803"
+   }
+  },
+  {
+   "id": "6b22b7561ad67f6d48b1353c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "felicity-aston",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1343,
+      "ate": ", en Kent (I",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1977"
+     },
+     {
+      "pos": 12206,
+      "ate": " y crece en ",
+      "depois": "<div class='dw-tl-t'>Nace"
+     },
+     {
+      "pos": 16347,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1977\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "28deb5ea126290cc2c1f661ed563c87ac8e7a65b4ff57f03accb90d75669e9fe"
+   }
+  },
+  {
+   "id": "6b22b7561ad67f6d48b1353c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "felicity-aston",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1384,
+      "ate": ", dans le Ke",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1977"
+     },
+     {
+      "pos": 12736,
+      "ate": " et grandit ",
+      "depois": "<div class='dw-tl-t'>Naît"
+     },
+     {
+      "pos": 16991,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1977\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "7e16b012627c3c8e30bd16e7cacf81b6c878ae3a62bc6ea912c08bc4650bc2ba"
+   }
+  },
+  {
+   "id": "6b24e7c2f8fa41e95c5ea862",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "francois-gabart",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1465,
+      "ate": ", Saint-Mich",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1983"
+     },
+     {
+      "pos": 10089,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce na Charente."
+     },
+     {
+      "pos": 13595,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "e73bb01942c5a2922c461d62e5c0c1174e646da92a706dd01f6dfb01ba093c47"
+   }
+  },
+  {
+   "id": "6b24e7c2f8fa41e95c5ea862",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "francois-gabart",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1449,
+      "ate": ", Saint-Mich",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1983"
+     },
+     {
+      "pos": 9858,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Charente."
+     },
+     {
+      "pos": 13313,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "07f5611db68faf54ccdf424e2d8c31124c313609e5df17a10b446baf3d8f2301"
+   }
+  },
+  {
+   "id": "6b24e7c2f8fa41e95c5ea862",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "francois-gabart",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1485,
+      "ate": ", Saint-Mich",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1983"
+     },
+     {
+      "pos": 10253,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Charente."
+     },
+     {
+      "pos": 13784,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "240944c670e74aefb3cf18aff286235d6cd38845d4f411e605d729e238c41970"
+   }
+  },
+  {
+   "id": "6b24e7c2f8fa41e95c5ea862",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "francois-gabart",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1485,
+      "ate": ", Saint-Mich",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1983"
+     },
+     {
+      "pos": 10418,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît en Charente."
+     },
+     {
+      "pos": 14013,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "25f6c1066ea9a7bca517e7712558f4f1b66cf3859f3d35bb5b22f4256187993c"
+   }
+  },
+  {
+   "id": "6b22b22a2458349da2c13aaf",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lynne-cox",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1162,
+      "ate": ", em Boston ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1957"
+     },
+     {
+      "pos": 11680,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Boston."
+     },
+     {
+      "pos": 15815,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1957\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "2a01d61de2a90d0df47df6d05dae6c57d5197545e4b818626c97308c68daaa3e"
+   }
+  },
+  {
+   "id": "6b22b22a2458349da2c13aaf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lynne-cox",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1382,
+      "ate": ", in Boston ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1957"
+     },
+     {
+      "pos": 11792,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Boston."
+     },
+     {
+      "pos": 15828,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1957\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "00134e3d83a3eac445d704146452b82edb98a43fe4835a5fe6468ac92d91fb2d"
+   }
+  },
+  {
+   "id": "6b22b22a2458349da2c13aaf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lynne-cox",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1394,
+      "ate": ", en Boston ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1957"
+     },
+     {
+      "pos": 12080,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Boston."
+     },
+     {
+      "pos": 16299,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1957\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "e2ce424e0cbe7183770bb32f5344ce8767722ee148e93d3238f11ea9ecff4ac7"
+   }
+  },
+  {
+   "id": "6b22b22a2458349da2c13aaf",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lynne-cox",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1429,
+      "ate": ", à Boston (",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1957"
+     },
+     {
+      "pos": 12505,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Boston."
+     },
+     {
+      "pos": 16746,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1957\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "b290ccb67c333393cba03dfc9380598af2903848673b45894753bbfb013e2834"
+   }
+  }
+ ]
+}

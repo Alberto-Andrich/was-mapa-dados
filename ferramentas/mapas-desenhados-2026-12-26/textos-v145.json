@@ -24,10 +24,10 @@
 "fr": "1923"
 },
 "x": {
-"pt": "A rota de 1923 cortou o que hoje é Egito, Líbia, Chade e Sudão.",
-"en": "The 1923 route cut through what are now Egypt, Libya, Chad and Sudan.",
-"es": "La ruta de 1923 cruzó lo que hoy son Egipto, Libia, Chad y Sudán.",
-"fr": "La route de 1923 coupa l’Égypte, la Libye, le Tchad et le Soudan actuels."
+"pt": "Oásis do Egito por onde a caravana passou antes de Jaghbub.",
+"en": "Oasis in Egypt that the caravan passed through before Jaghbub.",
+"es": "Oasis de Egipto por donde la caravana pasó antes de Jaghbub.",
+"fr": "Oasis d’Égypte où la caravane passa avant Jaghbub."
 },
 "r": null
 },
@@ -39,10 +39,10 @@
 "fr": "1923"
 },
 "x": {
-"pt": "A rota de 1923 cortou o que hoje é Egito, Líbia, Chade e Sudão.",
-"en": "The 1923 route cut through what are now Egypt, Libya, Chad and Sudan.",
-"es": "La ruta de 1923 cruzó lo que hoy son Egipto, Libia, Chad y Sudán.",
-"fr": "La route de 1923 coupa l’Égypte, la Libye, le Tchad et le Soudan actuels."
+"pt": "Oásis da Líbia, na rota das caravanas entre Jaghbub e Kufra.",
+"en": "Oasis in Libya, on the caravan route between Jaghbub and Kufra.",
+"es": "Oasis de Libia, en la ruta de las caravanas entre Jaghbub y Kufra.",
+"fr": "Oasis de Libye, sur la route des caravanes entre Jaghbub et Koufra."
 },
 "r": null
 },
@@ -123,10 +123,10 @@
 }
 ],
 "rota": {
-"pt": "A linha é simplificada.",
-"en": "The line is simplified.",
-"es": "La línea está simplificada.",
-"fr": "La ligne est simplifiée."
+"pt": "De Sollum, no Mediterrâneo, a El Obeid, no Sudão, pelo que hoje é Egito, Líbia, Chade e Sudão. A linha é simplificada.",
+"en": "From Sollum, on the Mediterranean, to El Obeid, in Sudan, across what are now Egypt, Libya, Chad and Sudan. The line is simplified.",
+"es": "De Sollum, en el Mediterráneo, a El Obeid, en Sudán, por lo que hoy son Egipto, Libia, Chad y Sudán. La línea está simplificada.",
+"fr": "De Sollum, sur la Méditerranée, à El Obeid, au Soudan, à travers l’Égypte, la Libye, le Tchad et le Soudan actuels. Le tracé est simplifié."
 }
 },
 "al-biruni": {
@@ -244,10 +244,10 @@
 "fr": "1855–1862"
 },
 "x": {
-"pt": "De dezembro de 1855 a fevereiro de 1862, com cerca de um ano de intervalo, Ali andou com Wallace por Singapura, Bali, Lombok, Celebes, as ilhas Aru, Ternate, Nova Guiné, Buru, Java e Sumatra.",
-"en": "From December 1855 to February 1862, with a gap of about a year, Ali went with Wallace to Singapore, Bali, Lombok, Celebes, the Aru Islands, Ternate, New Guinea, Buru, Java and Sumatra.",
-"es": "De diciembre de 1855 a febrero de 1862, con un intervalo de cerca de un año, Ali anduvo con Wallace por Singapur, Bali, Lombok, Célebes, las islas Aru, Ternate, Nueva Guinea, Buru, Java y Sumatra.",
-"fr": "De décembre 1855 à février 1862, avec une interruption d’environ un an, Ali suivit Wallace à Singapour, Bali, Lombok, aux Célèbes, aux îles Aru, à Ternate, en Nouvelle-Guinée, à Buru, à Java et à Sumatra."
+"pt": "Um dos lugares por onde Ali passou com Wallace entre dezembro de 1855 e fevereiro de 1862.",
+"en": "One of the places Ali travelled through with Wallace between December 1855 and February 1862.",
+"es": "Uno de los lugares por donde Ali pasó con Wallace entre diciembre de 1855 y febrero de 1862.",
+"fr": "L’un des lieux où Ali passa avec Wallace entre décembre 1855 et février 1862."
 },
 "r": null
 },
@@ -259,10 +259,10 @@
 "fr": "1855–1862"
 },
 "x": {
-"pt": "De dezembro de 1855 a fevereiro de 1862, com cerca de um ano de intervalo, Ali andou com Wallace por Singapura, Bali, Lombok, Celebes, as ilhas Aru, Ternate, Nova Guiné, Buru, Java e Sumatra.",
-"en": "From December 1855 to February 1862, with a gap of about a year, Ali went with Wallace to Singapore, Bali, Lombok, Celebes, the Aru Islands, Ternate, New Guinea, Buru, Java and Sumatra.",
-"es": "De diciembre de 1855 a febrero de 1862, con un intervalo de cerca de un año, Ali anduvo con Wallace por Singapur, Bali, Lombok, Célebes, las islas Aru, Ternate, Nueva Guinea, Buru, Java y Sumatra.",
-"fr": "De décembre 1855 à février 1862, avec une interruption d’environ un an, Ali suivit Wallace à Singapour, Bali, Lombok, aux Célèbes, aux îles Aru, à Ternate, en Nouvelle-Guinée, à Buru, à Java et à Sumatra."
+"pt": "Um dos lugares por onde Ali passou com Wallace entre dezembro de 1855 e fevereiro de 1862, na ilha de Celebes.",
+"en": "One of the places Ali travelled through with Wallace between December 1855 and February 1862, on the island of Celebes.",
+"es": "Uno de los lugares por donde Ali pasó con Wallace entre diciembre de 1855 y febrero de 1862, en la isla de Célebes.",
+"fr": "L’un des lieux où Ali passa avec Wallace entre décembre 1855 et février 1862, sur l’île de Célèbes."
 },
 "r": null
 },
@@ -299,10 +299,10 @@
 "fr": "1855–1862"
 },
 "x": {
-"pt": "De dezembro de 1855 a fevereiro de 1862, com cerca de um ano de intervalo, Ali andou com Wallace por Singapura, Bali, Lombok, Celebes, as ilhas Aru, Ternate, Nova Guiné, Buru, Java e Sumatra.",
-"en": "From December 1855 to February 1862, with a gap of about a year, Ali went with Wallace to Singapore, Bali, Lombok, Celebes, the Aru Islands, Ternate, New Guinea, Buru, Java and Sumatra.",
-"es": "De diciembre de 1855 a febrero de 1862, con un intervalo de cerca de un año, Ali anduvo con Wallace por Singapur, Bali, Lombok, Célebes, las islas Aru, Ternate, Nueva Guinea, Buru, Java y Sumatra.",
-"fr": "De décembre 1855 à février 1862, avec une interruption d’environ un an, Ali suivit Wallace à Singapour, Bali, Lombok, aux Célèbes, aux îles Aru, à Ternate, en Nouvelle-Guinée, à Buru, à Java et à Sumatra."
+"pt": "Um dos lugares por onde Ali passou com Wallace entre dezembro de 1855 e fevereiro de 1862.",
+"en": "One of the places Ali travelled through with Wallace between December 1855 and February 1862.",
+"es": "Uno de los lugares por donde Ali pasó con Wallace entre diciembre de 1855 y febrero de 1862.",
+"fr": "L’un des lieux où Ali passa avec Wallace entre décembre 1855 et février 1862."
 },
 "r": null
 },
@@ -314,10 +314,10 @@
 "fr": "1855–1862"
 },
 "x": {
-"pt": "De dezembro de 1855 a fevereiro de 1862, com cerca de um ano de intervalo, Ali andou com Wallace por Singapura, Bali, Lombok, Celebes, as ilhas Aru, Ternate, Nova Guiné, Buru, Java e Sumatra.",
-"en": "From December 1855 to February 1862, with a gap of about a year, Ali went with Wallace to Singapore, Bali, Lombok, Celebes, the Aru Islands, Ternate, New Guinea, Buru, Java and Sumatra.",
-"es": "De diciembre de 1855 a febrero de 1862, con un intervalo de cerca de un año, Ali anduvo con Wallace por Singapur, Bali, Lombok, Célebes, las islas Aru, Ternate, Nueva Guinea, Buru, Java y Sumatra.",
-"fr": "De décembre 1855 à février 1862, avec une interruption d’environ un an, Ali suivit Wallace à Singapour, Bali, Lombok, aux Célèbes, aux îles Aru, à Ternate, en Nouvelle-Guinée, à Buru, à Java et à Sumatra."
+"pt": "Um dos lugares por onde Ali passou com Wallace entre dezembro de 1855 e fevereiro de 1862, na Nova Guiné.",
+"en": "One of the places Ali travelled through with Wallace between December 1855 and February 1862, in New Guinea.",
+"es": "Uno de los lugares por donde Ali pasó con Wallace entre diciembre de 1855 y febrero de 1862, en Nueva Guinea.",
+"fr": "L’un des lieux où Ali passa avec Wallace entre décembre 1855 et février 1862, en Nouvelle-Guinée."
 },
 "r": null
 }
@@ -439,10 +439,10 @@
 {
 "d": null,
 "x": {
-"pt": "Ela olhava para a parede inteira, e não para um bicho de cada vez.",
-"en": "She looked at the whole wall, not at one animal at a time.",
-"es": "Ella miraba la pared entera, no un animal cada vez.",
-"fr": "Elle regardait la paroi entière, et non un animal à la fois."
+"pt": "Nas pinturas daqui, ela olhava para a parede inteira, e não para um bicho de cada vez. Na tese de 1957, concluiu que as paredes eram composições pensadas.",
+"en": "With the paintings here she looked at the whole wall, not at one animal at a time. In her 1957 thesis she concluded that the walls were planned compositions.",
+"es": "En las pinturas de aquí miraba la pared entera, y no un animal cada vez. En su tesis de 1957 concluyó que las paredes eran composiciones pensadas.",
+"fr": "Devant les peintures d’ici, elle regardait la paroi entière, et non un animal à la fois. Dans sa thèse de 1957, elle conclut que les parois étaient des compositions pensées."
 },
 "r": null
 },
@@ -869,10 +869,10 @@
 {
 "d": null,
 "x": {
-"pt": "Foi e voltou, e o diário virou um livro muito vendido. Com esse dinheiro foi à Islândia.",
-"en": "She went and came back, and her diary became a best-selling book. With the money she went to Iceland.",
-"es": "Fue y volvió, y el diario se convirtió en un libro muy vendido. Con ese dinero fue a Islandia.",
-"fr": "Elle alla et revint, et son journal devint un livre très vendu. Avec cet argent, elle partit en Islande."
+"pt": "Pagou a viagem à Islândia com o dinheiro do primeiro livro, o diário da ida a Jerusalém.",
+"en": "She paid for her journey to Iceland with the money from her first book, the diary of her trip to Jerusalem.",
+"es": "Pagó el viaje a Islandia con el dinero de su primer libro, el diario de su ida a Jerusalén.",
+"fr": "Elle paya son voyage en Islande avec l’argent de son premier livre, le journal de son voyage à Jérusalem."
 },
 "r": null
 },
@@ -1419,20 +1419,20 @@
 {
 "d": null,
 "x": {
-"pt": "O Everest, que os calculistas conheciam só como Pico XV. Sikdar talvez nunca o tenha visto.",
-"en": "Everest, which the computers knew only as Peak XV. Sikdar may never have seen it.",
-"es": "El Everest, que los calculistas conocían solo como Pico XV. Quizá Sikdar nunca lo vio.",
-"fr": "L’Everest, que les calculateurs ne connaissaient que comme le pic XV. Sikdar ne l’a peut-être jamais vu."
+"pt": "Os calculistas o conheciam só como Pico XV. Sikdar talvez nunca o tenha visto.",
+"en": "The computers knew it only as Peak XV. Sikdar may never have seen it.",
+"es": "Los calculistas lo conocían solo como Pico XV. Sikdar quizá nunca lo vio.",
+"fr": "Les calculateurs ne le connaissaient que comme le pic XV. Sikdar ne l’a peut-être jamais vu."
 },
 "r": null
 },
 {
 "d": null,
 "x": {
-"pt": "O Kangchenjunga, que se tomava pela maior montanha do mundo antes da conta do Pico XV.",
-"en": "Kangchenjunga, taken for the highest mountain in the world before the sum on Peak XV.",
-"es": "El Kangchenjunga, que se tenía por la montaña más alta del mundo antes de la cuenta del Pico XV.",
-"fr": "Le Kangchenjunga, tenu pour la plus haute montagne du monde avant le calcul du pic XV."
+"pt": "Era tido como a maior montanha do mundo antes da conta do Pico XV.",
+"en": "It was taken for the highest mountain in the world before Peak XV was calculated.",
+"es": "Se tenía por la montaña más alta del mundo antes del cálculo del Pico XV.",
+"fr": "Il passait pour la plus haute montagne du monde avant le calcul du pic XV."
 },
 "r": null
 }
@@ -1563,10 +1563,10 @@
 }
 ],
 "rota": {
-"pt": "A linha da caravana é aproximada.",
-"en": "The caravan line is approximate.",
-"es": "La línea de la caravana es aproximada.",
-"fr": "La ligne de la caravane est approximative."
+"pt": "Partiu com uma caravana de mercadores em 28 de junho de 1858, cruzou as montanhas e chegou a Kashgar em outubro. A linha é aproximada.",
+"en": "He left with a merchant caravan on 28 June 1858, crossed the mountains and reached Kashgar in October. The line is approximate.",
+"es": "Partió con una caravana de mercaderes el 28 de junio de 1858, cruzó las montañas y llegó a Kashgar en octubre. La línea es aproximada.",
+"fr": "Il partit avec une caravane de marchands le 28 juin 1858, franchit les montagnes et atteignit Kachgar en octobre. Le tracé est approximatif."
 }
 },
 "te-rangi-hiroa": {
@@ -1729,10 +1729,10 @@
 "fr": "17 décembre 1903"
 },
 "x": {
-"pt": "O primeiro voo de 17 de dezembro de 1903: Orville no comando, Wilbur em pé. Kitty Hawk, o campo de provas.",
-"en": "The first flight of 17 December 1903: Orville at the controls, Wilbur standing. Kitty Hawk was the testing ground.",
-"es": "El primer vuelo del 17 de diciembre de 1903: Orville a los mandos, Wilbur de pie. Kitty Hawk, el campo de pruebas.",
-"fr": "Le premier vol du 17 décembre 1903 : Orville aux commandes, Wilbur debout. Kitty Hawk, le terrain d’essai."
+"pt": "Nas dunas daqui, os irmãos fizeram mais de mil voos de planador. Em 17 de dezembro de 1903, foram quatro voos com motor. No primeiro, Orville ficou 12 segundos no ar.",
+"en": "On the dunes here the brothers made more than a thousand glider flights. On 17 December 1903 they made four powered flights. On the first, Orville stayed in the air for 12 seconds.",
+"es": "En las dunas de aquí, los hermanos hicieron más de mil vuelos en planeador. El 17 de diciembre de 1903 hicieron cuatro vuelos con motor. En el primero, Orville estuvo 12 segundos en el aire.",
+"fr": "Sur les dunes d’ici, les frères firent plus de mille vols en planeur. Le 17 décembre 1903, ils firent quatre vols à moteur. Au premier, Orville resta 12 secondes en l’air."
 },
 "r": null
 },

@@ -1,0 +1,646 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b08e3287c7c69736d07409e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aleixo-belov",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1443,
+      "ate": ", em Merefa,",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1943"
+     },
+     {
+      "pos": 2614,
+      "ate": " em Merefa, ",
+      "depois": "nasceu em 1943"
+     },
+     {
+      "pos": 7339,
+      "ate": " o Cabo Horn",
+      "depois": "Em 2014, aos 71 anos, passou"
+     },
+     {
+      "pos": 10767,
+      "ate": ".</p></div><",
+      "depois": "Península Antártica, aos 71 anos"
+     },
+     {
+      "pos": 11331,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Merefa, na Ucrânia."
+     },
+     {
+      "pos": 17267,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1943\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "dca1719d108a9c29f57d84b7434b1432c49addb994034749bc0e881b5b249356"
+   }
+  },
+  {
+   "id": "6b08e3287c7c69736d07409e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aleixo-belov",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1470,
+      "ate": ", in Merefa,",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1943"
+     },
+     {
+      "pos": 2622,
+      "ate": " in Merefa, ",
+      "depois": "was born in 1943"
+     },
+     {
+      "pos": 7266,
+      "ate": " rounded Cap",
+      "depois": "In 2014, aged 71, he"
+     },
+     {
+      "pos": 10748,
+      "ate": ".</p></div><",
+      "depois": "Antarctic Peninsula at the age of 71"
+     },
+     {
+      "pos": 11316,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Merefa, Ukraine."
+     },
+     {
+      "pos": 17286,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1943\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "7ea19f0651fa0d38a169dba63138bd63d50e9098074b3cc1e2df78e38fd89bb6"
+   }
+  },
+  {
+   "id": "6b08e3287c7c69736d07409e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aleixo-belov",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1504,
+      "ate": ", en Merefa,",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1943"
+     },
+     {
+      "pos": 2689,
+      "ate": " en Merefa, ",
+      "depois": "nació en 1943"
+     },
+     {
+      "pos": 7551,
+      "ate": " el Cabo de ",
+      "depois": "En 2014, a los 71 años, dobló"
+     },
+     {
+      "pos": 11073,
+      "ate": ".</p></div><",
+      "depois": "Península Antártica, a los 71 años"
+     },
+     {
+      "pos": 11644,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Merefa, Ucrania."
+     },
+     {
+      "pos": 17701,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1943\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "3658e88ccf77894aca919eab3698975d7986612bed6cfd3ec7b7c873ce4b49c9"
+   }
+  },
+  {
+   "id": "6b08e3287c7c69736d07409e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aleixo-belov",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1472,
+      "ate": ", à Merefa, ",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1943"
+     },
+     {
+      "pos": 2672,
+      "ate": " à Merefa, e",
+      "depois": "naquit en 1943"
+     },
+     {
+      "pos": 7703,
+      "ate": " passa le ca",
+      "depois": "En 2014, à 71 ans, il"
+     },
+     {
+      "pos": 11346,
+      "ate": ".</p></div><",
+      "depois": "péninsule Antarctique, à 71 ans"
+     },
+     {
+      "pos": 11924,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Merefa, en Ukraine."
+     },
+     {
+      "pos": 18143,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1943\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5e1953e437241260af5f66c7d07480694d690e4fc24aad43b8bd8b4df06ab97c"
+   }
+  },
+  {
+   "id": "6b0855f1189f4eeea85094a9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "amyr-klink",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1173,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>São Paulo, 1955"
+     },
+     {
+      "pos": 7802,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em São Paulo."
+     },
+     {
+      "pos": 10955,
+      "ate": ",    \"jobTit",
+      "depois": "\"birthDate\": \"1955\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "197cd894c00b8d61e1cab10e83de6da71cdd049f9a5c29acedec31d7650fd5e6"
+   }
+  },
+  {
+   "id": "6b0855f1189f4eeea85094a9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "amyr-klink",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1180,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>São Paulo, 1955"
+     },
+     {
+      "pos": 8032,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in São Paulo."
+     },
+     {
+      "pos": 11174,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1955\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "a9366c1b5414727ce61f93ed4f111c83bb171f94be3319871ecfa52fd4cceb84"
+   }
+  },
+  {
+   "id": "6b0855f1189f4eeea85094a9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "amyr-klink",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1186,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>São Paulo, 1955"
+     },
+     {
+      "pos": 8055,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en São Paulo."
+     },
+     {
+      "pos": 11284,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1955\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "464d6b2158974ca7f8e06aa69de432947a98af661bb069952e5d0bf9a22739d7"
+   }
+  },
+  {
+   "id": "6b0855f1189f4eeea85094a9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "amyr-klink",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1236,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>São Paulo, 1955"
+     },
+     {
+      "pos": 8313,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à São Paulo."
+     },
+     {
+      "pos": 11641,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1955\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0a21ed9ba258c8c929aa556978fc7f98579390af5bea0b99b9b052728ea173be"
+   }
+  },
+  {
+   "id": "6b0855d5a933b1c79e1d2dc2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marcos-pontes",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1329,
+      "ate": ", em Bauru, ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1963"
+     },
+     {
+      "pos": 12077,
+      "ate": "  },  \"image",
+      "depois": "\"birthDate\": \"1963\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "b53f72e99c7b5018e00706c39734cf5d04aa17b640b819e854252cacbf7cf84d"
+   }
+  },
+  {
+   "id": "6b0855d5a933b1c79e1d2dc2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marcos-pontes",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1317,
+      "ate": ", in Bauru, ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1963"
+     },
+     {
+      "pos": 12123,
+      "ate": "},\"image\":\"h",
+      "depois": "\"birthDate\":\"1963\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "32143cbd349a52176745a444e7d4b55ebc400ba9f999ea1dc80378fa72b2e055"
+   }
+  },
+  {
+   "id": "6b0855d5a933b1c79e1d2dc2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marcos-pontes",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1359,
+      "ate": ", en Bauru, ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1963"
+     },
+     {
+      "pos": 12397,
+      "ate": "},\"image\":\"h",
+      "depois": "\"birthDate\":\"1963\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "715d1b38e633052a68f5f11ea7ece0986516d8bc137669df2cb22d558f332597"
+   }
+  },
+  {
+   "id": "6b0855d5a933b1c79e1d2dc2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marcos-pontes",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1357,
+      "ate": ", à Bauru, É",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1963"
+     },
+     {
+      "pos": 12773,
+      "ate": "  },  \"image",
+      "depois": "\"birthDate\": \"1963\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "bfc7b13362fa08cffa6ed63d4e6823c01b8366095b123e01a5335ebfabd716cc"
+   }
+  },
+  {
+   "id": "6b245648f63ffb2a8064cbdb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "maya-gabeira",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1293,
+      "ate": ", no Rio de ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 2342,
+      "ate": ". É filha do",
+      "depois": "nasceu no Rio de Janeiro em 1987"
+     },
+     {
+      "pos": 8364,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce no Rio de Janeiro."
+     },
+     {
+      "pos": 12053,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0ffe86ab1868436f32a2c8f689e58da2dc1aec0225ed3a14c623f668f28b98ea"
+   }
+  },
+  {
+   "id": "6b245648f63ffb2a8064cbdb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "maya-gabeira",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1268,
+      "ate": ", in Rio de ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 2297,
+      "ate": ". She is the",
+      "depois": "was born in Rio de Janeiro in 1987"
+     },
+     {
+      "pos": 8218,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Rio de Janeiro."
+     },
+     {
+      "pos": 11830,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0ab3c52c8a031e937272b26adce22cba2de345e7202250c2317f7b3b3910caa5"
+   }
+  },
+  {
+   "id": "6b245648f63ffb2a8064cbdb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "maya-gabeira",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1313,
+      "ate": ", en Río de ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 2356,
+      "ate": ". Es hija de",
+      "depois": "nació en Río de Janeiro en 1987"
+     },
+     {
+      "pos": 8415,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Río de Janeiro."
+     },
+     {
+      "pos": 12109,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "e05a9df2cde1bcf66a11002b70e67ab8e61f0a762ca28b9dfbeb7e9aebfa9161"
+   }
+  },
+  {
+   "id": "6b245648f63ffb2a8064cbdb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "maya-gabeira",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1324,
+      "ate": ", à Rio de J",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1987"
+     },
+     {
+      "pos": 2376,
+      "ate": ". Elle est l",
+      "depois": "est née à Rio de Janeiro en 1987"
+     },
+     {
+      "pos": 8774,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Rio de Janeiro."
+     },
+     {
+      "pos": 12549,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1987\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "73a5825961eb9f0d00327849ad8e5b7232a64b83b79d3920d0f2d04299f84242"
+   }
+  },
+  {
+   "id": "6b08561a004897bcc2c713f8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sydney-possuelo",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1199,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1940"
+     },
+     {
+      "pos": 8152,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce."
+     },
+     {
+      "pos": 11682,
+      "ate": ",    \"jobTit",
+      "depois": "\"birthDate\": \"1940\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5bc7373f41dd75af645a48a807faa2e5be8b7316efa52fc809baecf675605303"
+   }
+  },
+  {
+   "id": "6b08561a004897bcc2c713f8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sydney-possuelo",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1250,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1940"
+     },
+     {
+      "pos": 8466,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born."
+     },
+     {
+      "pos": 12009,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1940\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "ea8d9056e0c93889d2178f37531847745261d92bd12c56315bd1d1c29f40553f"
+   }
+  },
+  {
+   "id": "6b08561a004897bcc2c713f8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sydney-possuelo",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1231,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1940"
+     },
+     {
+      "pos": 8501,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace."
+     },
+     {
+      "pos": 12117,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1940\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0cafe5789c76ce5ff3f237926abe8f149230e7a8bc1a087e6d707476359bbb45"
+   }
+  },
+  {
+   "id": "6b08561a004897bcc2c713f8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sydney-possuelo",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1291,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1940"
+     },
+     {
+      "pos": 8776,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît."
+     },
+     {
+      "pos": 12475,
+      "ate": ",    \"jobTit",
+      "depois": "\"birthDate\": \"1940\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "be5f8ad6d0cc91c6a33079455591d6f106473dbba9fd393ee93c2f17924afedf"
+   }
+  }
+ ]
+}

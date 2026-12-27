@@ -28,7 +28,7 @@ def fim():
 itens = {i['id']: i for i in D['itens']}; det = DET['det']
 if modo == 'desfazer':
     R = json.load(open(DESF, encoding='utf-8'))
-    for novo, velho in R['fatos']:                                   # velho = null: fato novo, sai
+    for novo, velho in reversed(R['fatos']):                                # velho = null: fato novo, sai
         i = next(i for i, f in enumerate(ND['fatos']) if f['t'][0] == novo)
         if velho: ND['fatos'][i] = velho
         else: del ND['fatos'][i]

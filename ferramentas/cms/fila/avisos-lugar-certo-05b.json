@@ -1,0 +1,1126 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b2c2d71c8e43fc494562830",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-sinai-saint-catherine",
+   "lingua": "pt",
+   "base": "cms-gravar/continente-certo-2051+fila",
+   "antes_sha256": {
+    "corpo": "39e59c1cb946e02b9b1be86dcbabce8fe63f70bf23b66a2332eea413f72562e6",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Na trilha, o risco é frio, escuro e tombo na descida. Leve lanterna de cabeça, água, tênis firme e camadas de roupa. No mosteiro cubra ombros e joelhos; mulheres levam um lenço. Em emergência, ambulância 123, polícia 122 e polícia de turismo 126.</li>",
+     "depois": "<li class=\"ds-li\">Na trilha, o risco é frio, escuro e tombo na descida. Leve lanterna de cabeça, água, tênis firme e camadas de roupa. No mosteiro cubra ombros e joelhos; mulheres levam um lenço. Em emergência, ambulância 123, polícia 122 e polícia de turismo 126.</li><li class=\"ds-li\">Altitude e sol também contam. O cume tem 2.285 metros, e quem vem direto da praia pode sentir falta de ar, dor de cabeça ou enjoo: suba devagar, descanse e desça se piorar. De dia quase não há sombra: leve água, chapéu e protetor. Confusão, tontura e corpo muito quente são sinais de insolação: sombra, água na pele e ambulância, 123.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: a borboleta-azul do Sinai</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: a borboleta-azul do Sinai</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viagem a grande altitude, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc494562830",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-sinai-saint-catherine",
+   "lingua": "en",
+   "base": "cms-gravar/continente-certo-2051+fila",
+   "antes_sha256": {
+    "corpo": "81f3445e8e6d07d3e67b2d2c5b1946ff3ffe780bad6c23c7b6d3a4ac630b2808",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">On the trail the risks are cold, darkness and a fall on the way down. Bring a head torch, water, firm shoes and layers. At the monastery cover shoulders and knees; women should bring a scarf. In an emergency, ambulance 123, police 122 and tourist police 126.</li>",
+     "depois": "<li class=\"ds-li\">On the trail the risks are cold, darkness and a fall on the way down. Bring a head torch, water, firm shoes and layers. At the monastery cover shoulders and knees; women should bring a scarf. In an emergency, ambulance 123, police 122 and tourist police 126.</li><li class=\"ds-li\">Altitude and sun count too. The summit is at 2,285 metres, and anyone coming straight from the beach may feel breathless, have a headache or feel sick: climb slowly, rest and go down if it gets worse. By day there is almost no shade: carry water, a hat and sunscreen. Confusion, dizziness and a very hot body are signs of heat stroke: shade, water on the skin and an ambulance, 123.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: the Sinai baton blue butterfly</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: the Sinai baton blue butterfly</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), high-altitude travel and altitude illness, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc494562830",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-sinai-saint-catherine",
+   "lingua": "es",
+   "base": "cms-gravar/continente-certo-2051+fila",
+   "antes_sha256": {
+    "corpo": "934c906ab20dfe55f40e43f56c657fc77351050fa64b0626584756ed133856d9",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En el sendero, el riesgo es el frío, la oscuridad y una caída al bajar. Lleva linterna frontal, agua, calzado firme y varias capas. En el monasterio cubre hombros y rodillas; las mujeres llevan pañuelo. En una emergencia, ambulancia 123, policía 122 y policía de turismo 126.</li>",
+     "depois": "<li class=\"ds-li\">En el sendero, el riesgo es el frío, la oscuridad y una caída al bajar. Lleva linterna frontal, agua, calzado firme y varias capas. En el monasterio cubre hombros y rodillas; las mujeres llevan pañuelo. En una emergencia, ambulancia 123, policía 122 y policía de turismo 126.</li><li class=\"ds-li\">La altitud y el sol también cuentan. La cima está a 2.285 metros, y quien viene directo de la playa puede sentir falta de aire, dolor de cabeza o náuseas: hay que subir despacio, descansar y bajar si empeora. De día casi no hay sombra: agua, sombrero y protector solar. Confusión, mareo y cuerpo muy caliente son señales de golpe de calor: sombra, agua en la piel y ambulancia, 123.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: la mariposa azul del Sinaí</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: la mariposa azul del Sinaí</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), viajes a gran altitud, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc494562830",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-sinai-saint-catherine",
+   "lingua": "fr",
+   "base": "cms-gravar/continente-certo-2051+fila",
+   "antes_sha256": {
+    "corpo": "ead072b75836dee26bee140de4272287a2eda739049eba37d775fbeb21bbad50",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sur le sentier, le risque est le froid, le noir et une chute à la descente. Prenez une lampe frontale, de l’eau, des chaussures solides et plusieurs couches. Au monastère, couvrez épaules et genoux ; les femmes prennent un foulard. En cas d’urgence, ambulance 123, police 122 et police touristique 126.</li>",
+     "depois": "<li class=\"ds-li\">Sur le sentier, le risque est le froid, le noir et une chute à la descente. Prenez une lampe frontale, de l’eau, des chaussures solides et plusieurs couches. Au monastère, couvrez épaules et genoux ; les femmes prennent un foulard. En cas d’urgence, ambulance 123, police 122 et police touristique 126.</li><li class=\"ds-li\">L’altitude et le soleil comptent aussi. Le sommet est à 2 285 mètres, et qui arrive directement de la plage peut ressentir essoufflement, mal de tête ou nausées : montez lentement, reposez-vous et redescendez si cela empire. De jour, il n’y a presque pas d’ombre : eau, chapeau et crème solaire. Confusion, vertiges et corps brûlant sont des signes de coup de chaleur : ombre, eau sur la peau et ambulance, 123.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : le papillon bleu du Sinaï</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Pseudophilotes_sinaicus\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : le papillon bleu du Sinaï</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), voyage en haute altitude, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "pt",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "097cd5d293fff012353f68c154e53600cabcc5afcd62c02958b47b55544a5a0c",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">A Arábia Saudita fica logo ao sul. Não há passagem de fronteira dentro da área protegida.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">A Arábia Saudita fica logo ao sul. Não há passagem de fronteira dentro da área protegida.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Queda na pedra</h3><p class=\"dw-card-p\">Cair é o maior risco para quem sobe às pontes de pedra ou escala. O arenito quebra e escorrega, a descida é mais difícil que a subida, e o socorro fica longe. Suba só com guia local experiente, com corda e capacete nas vias, e nunca com chuva, vento forte ou pouca luz. Ficou inseguro na ponte de Burdah? Pare e volte com o guia.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026 em fontes oficiais da UNESCO, da área protegida e do turismo da Jordânia. O valor da entrada não foi confirmado em fonte oficial recente; confira no Centro de Visitantes. Se encontrar algo desatualizado, escreva para a WAS. Avisos dos governos conferidos em 25 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações conferidas em 27 de novembro de 2026 em fontes oficiais da UNESCO, da área protegida e do turismo da Jordânia. O valor da entrada não foi confirmado em fonte oficial recente; confira no Centro de Visitantes. Se encontrar algo desatualizado, escreva para a WAS. Avisos dos governos conferidos em 25 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Serviço de Parques dos Estados Unidos (NPS), segurança na escalada (7/6/2021), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "en",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "d085fce15e6d138a9750f3c86a2a2bf6e72925973afbd6734ce277cd1cd203b8",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Saudi Arabia lies just to the south. There is no border crossing inside the protected area.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Saudi Arabia lies just to the south. There is no border crossing inside the protected area.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Falls on the rock</h3><p class=\"dw-card-p\">Falling is the biggest risk for anyone climbing the rock bridges or the walls. Sandstone breaks and slips, going down is harder than going up, and help is far away. Climb only with an experienced local guide, with a rope and helmet on the routes, and never in rain, strong wind or poor light. Feeling unsure on Burdah bridge? Stop and go back with the guide.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Information checked on 27 November 2026 against official sources from UNESCO, the protected area and Jordan's tourism board. The entrance fee was not confirmed in a recent official source; check at the Visitor Center. If you find something out of date, write to WAS. Government advice checked on 25 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Information checked on 27 November 2026 against official sources from UNESCO, the protected area and Jordan's tourism board. The entrance fee was not confirmed in a recent official source; check at the Visitor Center. If you find something out of date, write to WAS. Government advice checked on 25 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US National Park Service (NPS), climbing safety (7/6/2021), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "es",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "008a86343ef7933d78124597ae3a964afa9085360356b01b33c22c6fcf5e3cf1",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">Arabia Saudita queda justo al sur. No hay paso fronterizo dentro del área protegida.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">Arabia Saudita queda justo al sur. No hay paso fronterizo dentro del área protegida.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Caídas en la roca</h3><p class=\"dw-card-p\">Caer es el mayor riesgo para quien sube a los puentes de piedra o escala. La arenisca se rompe y resbala, bajar es más difícil que subir, y la ayuda está lejos. Solo con guía local experto, con cuerda y casco en las vías, y nunca con lluvia, viento fuerte o poca luz. ¿Inseguridad en el puente de Burdah? Hay que parar y volver con el guía.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026 en fuentes oficiales de la UNESCO, del área protegida y del turismo de Jordania. El valor de la entrada no se confirmó en una fuente oficial reciente; verifíquelo en el Centro de Visitantes. Si encuentra algo desactualizado, escriba a la WAS. Avisos de los gobiernos verificados el 25 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información verificada el 27 de noviembre de 2026 en fuentes oficiales de la UNESCO, del área protegida y del turismo de Jordania. El valor de la entrada no se confirmó en una fuente oficial reciente; verifíquelo en el Centro de Visitantes. Si encuentra algo desactualizado, escriba a la WAS. Avisos de los gobiernos verificados el 25 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Servicio de Parques de Estados Unidos (NPS), seguridad en la escalada (7/6/2021), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "fr",
+   "base": "cms-gravar/avisos-4-paises-campos-2026-12-25-2219",
+   "antes_sha256": {
+    "corpo": "2add5b475883255de724ff32d1e0a5c272e95eb63372e27aedc0be281b8f8667",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-card-p\">L’Arabie saoudite se trouve juste au sud. Il n’y a pas de poste-frontière dans l’aire protégée.</p></div></div>",
+     "depois": "<p class=\"dw-card-p\">L’Arabie saoudite se trouve juste au sud. Il n’y a pas de poste-frontière dans l’aire protégée.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Chutes sur le rocher</h3><p class=\"dw-card-p\">La chute est le plus grand risque pour qui monte sur les ponts de pierre ou grimpe. Le grès casse et glisse, descendre est plus difficile que monter, et les secours sont loin. Ne montez qu’avec un guide local expérimenté, avec corde et casque sur les voies, jamais par pluie, vent fort ou faible lumière. Un doute sur le pont de Burdah ? Arrêtez-vous et revenez avec le guide.</p></div></div>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026 auprès des sources officielles de l’UNESCO, de l’aire protégée et de l’office du tourisme jordanien. Le prix de l’entrée n’a pas été confirmé par une source officielle récente ; vérifiez-le au centre d’accueil. Si vous trouvez une information périmée, écrivez à la WAS. Avis des gouvernements vérifiés le 25 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations vérifiées le 27 novembre 2026 auprès des sources officielles de l’UNESCO, de l’aire protégée et de l’office du tourisme jordanien. Le prix de l’entrée n’a pas été confirmé par une source officielle récente ; vérifiez-le au centre d’accueil. Si vous trouvez une information périmée, écrivez à la WAS. Avis des gouvernements vérifiés le 25 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://international.visitjordan.com/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Jordan Tourism Board</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/subjects/climbing/staying-safe.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Service des parcs des États-Unis (NPS), sécurité en escalade (7/6/2021), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "pt",
+   "base": "cms-gravar/e106-tadjiquistao-1400+fila",
+   "antes_sha256": {
+    "corpo": "f908e14c59b4e6fc5905816625c8d93dfcad8e5668003cbb20a7fa8027cb1b7d",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Não se vende água engarrafada na vila: leve filtro. O hospital está longe e o socorro demora. Fique nas trilhas e estradas usadas, por causa das minas em áreas de fronteira, e contrate seguro que cubra resgate em altitude.</li>",
+     "depois": "<li class=\"ds-li\">Não se vende água engarrafada na vila: leve filtro. O hospital está longe e o socorro demora. Fique nas trilhas e estradas usadas, por causa das minas em áreas de fronteira, e contrate seguro que cubra resgate em altitude.</li><li class=\"ds-li\">O frio é perigoso o ano todo. Mesmo no verão a noite é gelada e o vento é forte, e em janeiro a média no leste do Pamir fica entre 15 e 20 °C negativos: a noite é ainda mais fria. Leve casaco, gorro, luvas, roupa seca e saco de dormir quente. Tremor, mãos desajeitadas e confusão são sinais de hipotermia: abrigue e aqueça a pessoa. Com neve há avalanches no Pamir, e a estrada pode fechar de repente, avisa o Canadá. Não ande no lago congelado.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: gelo no lago Karakul</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: gelo no lago Karakul</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/tajikistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, conselhos de viagem: Tadjiquistão (atualizado em 14/10/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "en",
+   "base": "cms-gravar/e106-tadjiquistao-1400+fila",
+   "antes_sha256": {
+    "corpo": "36353bd76e4bb76a91958b73e966f707e6229d355edc6ab13f006dcd682f4e34",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">No bottled water is sold in the village: bring a filter. Hospitals are far away and help is slow. Keep to used tracks and roads because of mines in border areas, and take insurance that covers high-altitude rescue.</li>",
+     "depois": "<li class=\"ds-li\">No bottled water is sold in the village: bring a filter. Hospitals are far away and help is slow. Keep to used tracks and roads because of mines in border areas, and take insurance that covers high-altitude rescue.</li><li class=\"ds-li\">The cold is dangerous all year. Even in summer the nights are freezing and the wind is strong, and in January the average in the eastern Pamirs is 15 to 20 °C below zero: the nights are colder still. Bring a jacket, hat, gloves, dry clothes and a warm sleeping bag. Shivering, clumsy hands and confusion are signs of hypothermia: shelter and warm the person. With snow there are avalanches in the Pamirs, and the road may close suddenly, Canada warns. Do not walk on the frozen lake.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: ice on Karakul lake</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: ice on Karakul lake</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/tajikistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, travel advice: Tajikistan (updated 14/10/2026), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "es",
+   "base": "cms-gravar/e106-tadjiquistao-1400+fila",
+   "antes_sha256": {
+    "corpo": "60cf89b116f2aecc15b5d9745c6a09e18a952f91fd3e951cbd0c2f34ddda3dbf",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En el pueblo no se vende agua embotellada: lleva un filtro. El hospital está lejos y la ayuda tarda. Quédate en caminos y carreteras transitados, por las minas en zonas de frontera, y contrata un seguro que cubra rescate en altura.</li>",
+     "depois": "<li class=\"ds-li\">En el pueblo no se vende agua embotellada: lleva un filtro. El hospital está lejos y la ayuda tarda. Quédate en caminos y carreteras transitados, por las minas en zonas de frontera, y contrata un seguro que cubra rescate en altura.</li><li class=\"ds-li\">El frío es peligroso todo el año. Incluso en verano la noche es helada y el viento es fuerte, y en enero la media en el este del Pamir está entre 15 y 20 °C bajo cero: la noche es aún más fría. Hay que llevar abrigo, gorro, guantes, ropa seca y saco de dormir cálido. Temblor, manos torpes y confusión son señales de hipotermia: hay que abrigar y calentar a la persona. Con nieve hay avalanchas en el Pamir, y la carretera puede cerrarse de repente, advierte Canadá. No hay que caminar sobre el lago helado.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: hielo en el lago Karakul</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers: hielo en el lago Karakul</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/tajikistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, consejos de viaje: Tayikistán (actualizado el 14/10/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "fr",
+   "base": "cms-gravar/e106-tadjiquistao-1400+fila",
+   "antes_sha256": {
+    "corpo": "d483b1b05b308aa8fa163d54119669cf9c4ac535696e21a445ee58cefad2cc6a",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">On ne vend pas d’eau en bouteille au village : apportez un filtre. L’hôpital est loin et les secours sont lents. Restez sur les pistes et les routes fréquentées, à cause des mines dans les zones frontalières, et prenez une assurance qui couvre le secours en altitude.</li>",
+     "depois": "<li class=\"ds-li\">On ne vend pas d’eau en bouteille au village : apportez un filtre. L’hôpital est loin et les secours sont lents. Restez sur les pistes et les routes fréquentées, à cause des mines dans les zones frontalières, et prenez une assurance qui couvre le secours en altitude.</li><li class=\"ds-li\">Le froid est dangereux toute l’année. Même en été, les nuits sont glaciales et le vent est fort, et en janvier la moyenne dans l’est du Pamir est de 15 à 20 °C au-dessous de zéro : les nuits sont encore plus froides. Emportez manteau, bonnet, gants, vêtements secs et sac de couchage chaud. Frissons, mains maladroites et confusion sont des signes d’hypothermie : abritez et réchauffez la personne. Avec la neige, il y a des avalanches dans le Pamir, et la route peut fermer soudainement, avertit le Canada. Ne marchez pas sur le lac gelé.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers : la glace du lac Karakoul</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://lakelubbers.com/lake/karakul-lake-tajikistan/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">LakeLubbers : la glace du lac Karakoul</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/tajikistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, conseils aux voyageurs : Tadjikistan (mis à jour le 14/10/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bf74316cc9e490addb2bc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "forbidden-island-saipan",
+   "lingua": "pt",
+   "base": "cms-gravar/e145-forbidden-island-1638+fila",
+   "antes_sha256": {
+    "corpo": "ffe067d4ee51684923a0ce997974bb201188777334cf91942362295777020040",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">O tufão Sinlaku atingiu Saipan e Tinian em abril de 2026, com ventos de até 240 km/h. Em julho, o Bavi atingiu Rota. Em outubro, o Choi-wan deixou partes de Saipan sem luz. Alguns hotéis ainda estavam fechados no segundo semestre.</li>",
+     "depois": "<li class=\"ds-li\">O tufão Sinlaku atingiu Saipan e Tinian em abril de 2026, com ventos de até 240 km/h. Em julho, o Bavi atingiu Rota. Em outubro, o Choi-wan deixou partes de Saipan sem luz. Alguns hotéis ainda estavam fechados no segundo semestre.</li><li class=\"ds-li\">Na descida, o perigo é cair. O caminho é íngreme, o barro se desfaz, e não achamos quem cuide das cordas: teste cada uma e não ponha todo o peso nela. Com chuva, não desça. Na volta, a subida é no calor forte: leve bastante água, vá cedo e pare à sombra. Tontura, confusão e corpo muito quente são sinais de insolação: molhe a pele e ligue 911.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Banzai Cliff</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Banzai Cliff</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bf74316cc9e490addb2bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "forbidden-island-saipan",
+   "lingua": "en",
+   "base": "cms-gravar/e145-forbidden-island-1638+fila",
+   "antes_sha256": {
+    "corpo": "24867f5f8bc4da60a165ad93d263fffdab6299df1c0a68639adaa37d83a4eb41",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Typhoon Sinlaku hit Saipan and Tinian in April 2026, with winds of up to 240 km/h. In July, Bavi hit Rota. In October, Choi-wan left parts of Saipan without power. Some hotels were still closed in the second half of the year.</li>",
+     "depois": "<li class=\"ds-li\">Typhoon Sinlaku hit Saipan and Tinian in April 2026, with winds of up to 240 km/h. In July, Bavi hit Rota. In October, Choi-wan left parts of Saipan without power. Some hotels were still closed in the second half of the year.</li><li class=\"ds-li\">On the way down, the danger is falling. The path is steep, the soil crumbles, and we found no one in charge of checking the ropes: test each one and do not put your full weight on it. In rain, do not go down. The climb back is in strong heat: carry plenty of water, go early and rest in the shade. Dizziness, confusion and a very hot body are signs of heat stroke: wet the skin and call 911.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Banzai Cliff</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Banzai Cliff</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bf74316cc9e490addb2bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "forbidden-island-saipan",
+   "lingua": "es",
+   "base": "cms-gravar/e145-forbidden-island-1638+fila",
+   "antes_sha256": {
+    "corpo": "9951de67169fa90bf959211caac945d92dd514fc46a07ff11af28e73d4605b7f",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">El tifón Sinlaku golpeó Saipán y Tinian en abril de 2026, con vientos de hasta 240 km/h. En julio, Bavi golpeó Rota. En octubre, Choi-wan dejó partes de Saipán sin luz. Algunos hoteles seguían cerrados en el segundo semestre.</li>",
+     "depois": "<li class=\"ds-li\">El tifón Sinlaku golpeó Saipán y Tinian en abril de 2026, con vientos de hasta 240 km/h. En julio, Bavi golpeó Rota. En octubre, Choi-wan dejó partes de Saipán sin luz. Algunos hoteles seguían cerrados en el segundo semestre.</li><li class=\"ds-li\">En la bajada, el peligro es caerse. El camino es empinado, la tierra se deshace, y no encontramos quién revise las cuerdas: hay que probar cada una y no cargar todo el peso en ella. Con lluvia, no se debe bajar. La vuelta es cuesta arriba y con mucho calor: hay que llevar bastante agua, ir temprano y parar a la sombra. Mareo, confusión y cuerpo muy caliente son señales de golpe de calor: mojar la piel y llamar al 911.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Banzai Cliff</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Banzai Cliff</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bf74316cc9e490addb2bc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "forbidden-island-saipan",
+   "lingua": "fr",
+   "base": "cms-gravar/e145-forbidden-island-1638+fila",
+   "antes_sha256": {
+    "corpo": "a3cb1b283cbfbd2a6961446cbe8d7db5c24ce9ba307a632dbcb986fafacaa900",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Le typhon Sinlaku a frappé Saipan et Tinian en avril 2026, avec des vents allant jusqu’à 240 km/h. En juillet, Bavi a frappé Rota. En octobre, Choi-wan a privé de courant une partie de Saipan. Certains hôtels étaient encore fermés au second semestre.</li>",
+     "depois": "<li class=\"ds-li\">Le typhon Sinlaku a frappé Saipan et Tinian en avril 2026, avec des vents allant jusqu’à 240 km/h. En juillet, Bavi a frappé Rota. En octobre, Choi-wan a privé de courant une partie de Saipan. Certains hôtels étaient encore fermés au second semestre.</li><li class=\"ds-li\">À la descente, le danger est la chute. Le chemin est raide, la terre s’effrite, et nous n’avons trouvé personne qui contrôle les cordes : testez chacune et n’y mettez pas tout votre poids. Par temps de pluie, ne descendez pas. La remontée se fait en pleine chaleur : prenez beaucoup d’eau, partez tôt et reposez-vous à l’ombre. Vertiges, confusion et corps brûlant sont des signes de coup de chaleur : mouillez la peau et appelez le 911.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Banzai Cliff</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Banzai_Cliff\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : Banzai Cliff</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2691e1094b51a41014ed7c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saba",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "8ca372f765ecaf38b109b6a4811d327bc20fa020c4e18fd435a4bc5be1811a26",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Avisos oficiais. Os EUA põem Saba e Sint Eustatius no nível 1 de 4, precauções normais (20 de agosto de 2026): há furtos e o atendimento médico é limitado. Casos graves costumam ir de avião para Sint Maarten, por isso tenha seguro com remoção aérea. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025). Emergência: 911. Resgate no mar: 913. Confira os avisos do seu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Avisos oficiais. Os EUA põem Saba e Sint Eustatius no nível 1 de 4, precauções normais (20 de agosto de 2026): há furtos e o atendimento médico é limitado. Casos graves costumam ir de avião para Sint Maarten, por isso tenha seguro com remoção aérea. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025). Emergência: 911. Resgate no mar: 913. Confira os avisos do seu país antes de ir.</li><li class=\"ds-li\">O mar aqui é aberto. Ondas e correntes mudam no mesmo dia, e a travessia de barco pode balançar muito ou ser cancelada. No mergulho, entre e saia da água só quando o guia mandar, fique perto dele e do cabo, e desista se a corrente estiver forte ou se você não tiver experiência. Nos pináculos submarinos a corrente pode ser forte e mudar rápido, avisa a DAN, rede de segurança do mergulho: são mergulhos para quem tem experiência. As piscinas naturais da costa também são perigosas. A Saba Conservation Foundation avisa que a corrente de retorno, sobretudo de novembro a abril, pode arrastar e afogar até quem está só na beira. Fique longe das ondas e não vá sem guia.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 19 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: primeiro guia de Saba (voos e ferries)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: primeiro guia de Saba (voos e ferries)</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/diving-in-saba/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, mergulho em Saba (19/8/2022), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.sabapark.org/downloads/Tide%20Pool%20Advisory.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Saba Conservation Foundation, aviso sobre as piscinas naturais (sem data), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2691e1094b51a41014ed7c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saba",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "dd11eaf6d25c7bbc99ca36ee7a787641a0a966c560a212b62134ce279c104c00",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Official advice. The US puts Saba and Sint Eustatius at level 1 of 4, normal precautions (20 August 2026): there is some theft and medical care is limited. Serious cases are often flown to Sint Maarten, so have insurance with air evacuation. The UK advises against no area (page updated 10 December 2025). Emergency: 911. Rescue at sea: 913. Check your own country’s advice before you go.</li>",
+     "depois": "<li class=\"ds-li\">Official advice. The US puts Saba and Sint Eustatius at level 1 of 4, normal precautions (20 August 2026): there is some theft and medical care is limited. Serious cases are often flown to Sint Maarten, so have insurance with air evacuation. The UK advises against no area (page updated 10 December 2025). Emergency: 911. Rescue at sea: 913. Check your own country’s advice before you go.</li><li class=\"ds-li\">The sea here is open. Waves and currents change within a day, and the boat crossing can be very rough or be cancelled. When diving, enter and leave the water only when the guide says so, stay close to the guide and the line, and call it off if the current is strong or you lack experience. At the underwater pinnacles the current can be strong and change fast, warns DAN, the diving safety network: these dives are for experienced divers. The natural pools on the coast are dangerous too. The Saba Conservation Foundation warns that rip currents, above all from November to April, can drag away and drown even people standing at the edge. Keep away from the waves and do not go without a guide.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 19 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: first-time guide to Saba (flights and ferries)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: first-time guide to Saba (flights and ferries)</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/diving-in-saba/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, diving in Saba (19/8/2022), checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.sabapark.org/downloads/Tide%20Pool%20Advisory.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Saba Conservation Foundation, tide pool advisory (undated), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2691e1094b51a41014ed7c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saba",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "ba6e942aa917a9a4c6cf037616dcfb2713cedb768bc1f47ed0ea0509bf05894a",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Avisos oficiales. Estados Unidos pone a Saba y Sint Eustatius en el nivel 1 de 4, precauciones normales (20 de agosto de 2026): hay hurtos y la atención médica es limitada. Los casos graves suelen ir en avión a Sint Maarten, así que lleva seguro con evacuación aérea. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025). Emergencias: 911. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Avisos oficiales. Estados Unidos pone a Saba y Sint Eustatius en el nivel 1 de 4, precauciones normales (20 de agosto de 2026): hay hurtos y la atención médica es limitada. Los casos graves suelen ir en avión a Sint Maarten, así que lleva seguro con evacuación aérea. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025). Emergencias: 911. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.</li><li class=\"ds-li\">Aquí el mar es abierto. Las olas y las corrientes cambian en el mismo día, y la travesía en barco puede moverse mucho o cancelarse. Al bucear, hay que entrar y salir del agua solo cuando el guía lo diga, quedarse cerca de él y del cabo, y desistir si la corriente es fuerte o falta experiencia. En los pináculos submarinos la corriente puede ser fuerte y cambiar rápido, advierte la DAN, red de seguridad del buceo: son inmersiones para quien tiene experiencia. Las piscinas naturales de la costa también son peligrosas. La Saba Conservation Foundation advierte de que la corriente de resaca, sobre todo de noviembre a abril, puede arrastrar y ahogar incluso a quien solo está en la orilla. Hay que quedarse lejos de las olas y no ir sin guía.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 19 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: primera guía de Saba (vuelos y ferris)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet: primera guía de Saba (vuelos y ferris)</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/diving-in-saba/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, buceo en Saba (19/8/2022), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.sabapark.org/downloads/Tide%20Pool%20Advisory.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Saba Conservation Foundation, aviso sobre las piscinas naturales (sin fecha), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2691e1094b51a41014ed7c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saba",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "44227e7409a2608b2dfefc8e2e34cea18509a32c0ea3b107e04b5de69a43ef63",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Avis officiels. Les États-Unis placent Saba et Sint Eustatius au niveau 1 sur 4, précautions normales (20 août 2026) : il y a des vols et les soins sont limités. Les cas graves partent souvent en avion vers Sint Maarten : prenez une assurance avec évacuation aérienne. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025). Urgences : 911. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.</li>",
+     "depois": "<li class=\"ds-li\">Avis officiels. Les États-Unis placent Saba et Sint Eustatius au niveau 1 sur 4, précautions normales (20 août 2026) : il y a des vols et les soins sont limités. Les cas graves partent souvent en avion vers Sint Maarten : prenez une assurance avec évacuation aérienne. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025). Urgences : 911. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.</li><li class=\"ds-li\">Ici, la mer est ouverte. Les vagues et les courants changent dans la même journée, et la traversée en bateau peut être très agitée ou annulée. En plongée, n’entrez dans l’eau et n’en sortez que lorsque le guide le dit, restez près de lui et du câble, et renoncez si le courant est fort ou si vous manquez d’expérience. Sur les pinacles sous-marins, le courant peut être fort et changer vite, avertit le DAN, réseau de sécurité de la plongée : ces plongées sont réservées aux personnes expérimentées. Les piscines naturelles de la côte sont dangereuses aussi. La Saba Conservation Foundation avertit que le courant d’arrachement, surtout de novembre à avril, peut emporter et noyer même une personne restée au bord. Tenez-vous loin des vagues et n’y allez pas sans guide.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 19 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet : premier guide de Saba (vols et ferries)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.lonelyplanet.com/articles/first-time-guide-saba\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Lonely Planet : premier guide de Saba (vols et ferries)</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/diving-in-saba/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, plongée à Saba (19/8/2022), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.sabapark.org/downloads/Tide%20Pool%20Advisory.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Saba Conservation Foundation, avis sur les piscines naturelles (sans date), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "salar-de-uyuni",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "6bd2b9e46239f22c77cb3ff2adeaae76b5e343a5127c8c9664ef3761f987dd53",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Emergência: polícia 110. Para ambulância, o Reino Unido indica o 118, e os Estados Unidos avisam que o serviço público não é confiável. Hospital costuma pedir pagamento na hora: tenha seguro que cubra resgate em altitude. Não beba água da torneira.</li>",
+     "depois": "<li class=\"ds-li\">Emergência: polícia 110. Para ambulância, o Reino Unido indica o 118, e os Estados Unidos avisam que o serviço público não é confiável. Hospital costuma pedir pagamento na hora: tenha seguro que cubra resgate em altitude. Não beba água da torneira.</li><li class=\"ds-li\">O frio pode matar. No inverno, de junho a agosto, o serviço de meteorologia da Bolívia já previu noites de −15 °C no Altiplano, e pode ser pior nas lagunas, mais altas. Muitos refúgios não têm aquecimento. Leve casaco, gorro, luvas, roupa seca e saco de dormir para temperatura negativa, e recuse carro sem aquecedor. Tremor, mãos desajeitadas, fala enrolada e confusão são hipotermia: abrigue, aqueça e peça socorro.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 24 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: as comunidades que recusaram o pacto (09/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: as comunidades que recusaram o pacto (09/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "salar-de-uyuni",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "3ebb030b4735f362145007f703ddf7bd37998154cfe8ea2ffe2711bd000d4882",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Emergency: police 110. For an ambulance the United Kingdom gives 118, and the United States warns that the public service is unreliable. Hospitals often ask for payment up front: have insurance that covers rescue at altitude. Do not drink tap water.</li>",
+     "depois": "<li class=\"ds-li\">Emergency: police 110. For an ambulance the United Kingdom gives 118, and the United States warns that the public service is unreliable. Hospitals often ask for payment up front: have insurance that covers rescue at altitude. Do not drink tap water.</li><li class=\"ds-li\">The cold can kill. In winter, from June to August, Bolivia’s weather service has forecast nights of −15 °C on the Altiplano, and it can be worse at the higher lagoons. Many refuges have no heating. Bring a jacket, hat, gloves, dry clothes and a sleeping bag for below zero, and refuse a car without a heater. Shivering, clumsy hands, slurred speech and confusion mean hypothermia: shelter and warm the person and get help.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 24 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: the communities that refused the pact (9 December 2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: the communities that refused the pact (9 December 2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "salar-de-uyuni",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "b9fbdacce44e4737f03686ad76ca0e77c981aa9a0fe69c2ff0f5635fa198885b",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Emergencia: policía 110. Para ambulancia, el Reino Unido indica el 118, y Estados Unidos avisa de que el servicio público no es fiable. Los hospitales suelen pedir el pago por adelantado: ten un seguro que cubra el rescate en altitud. No bebas agua del grifo.</li>",
+     "depois": "<li class=\"ds-li\">Emergencia: policía 110. Para ambulancia, el Reino Unido indica el 118, y Estados Unidos avisa de que el servicio público no es fiable. Los hospitales suelen pedir el pago por adelantado: ten un seguro que cubra el rescate en altitud. No bebas agua del grifo.</li><li class=\"ds-li\">El frío puede matar. En invierno, de junio a agosto, el servicio de meteorología de Bolivia ya ha previsto noches de −15 °C en el Altiplano, y puede ser peor en las lagunas, más altas. Muchos refugios no tienen calefacción. Hay que llevar abrigo, gorro, guantes, ropa seca y saco de dormir para temperaturas bajo cero, y rechazar un coche sin calefacción. Temblor, manos torpes, habla confusa y desorientación son hipotermia: hay que abrigar, calentar y pedir ayuda.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 24 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: las comunidades que rechazaron el pacto (09/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur: las comunidades que rechazaron el pacto (09/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "salar-de-uyuni",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-01-2026-12-25-005315 +galeria",
+   "antes_sha256": {
+    "corpo": "601c6dae104b91a8907ba999c6c518f8934416479e8ffe0a0dc88e7835798886",
+    "atualizado-em": "ef972710abaa9bdba99aefb97b434a2d67daa13d7e2aec56d06ea4bd73fea746"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Urgences : police 110. Pour une ambulance, le Royaume-Uni indique le 118, et les États-Unis préviennent que le service public n’est pas fiable. L’hôpital demande souvent un paiement d’avance : prenez une assurance qui couvre le secours en altitude. Ne buvez pas l’eau du robinet.</li>",
+     "depois": "<li class=\"ds-li\">Urgences : police 110. Pour une ambulance, le Royaume-Uni indique le 118, et les États-Unis préviennent que le service public n’est pas fiable. L’hôpital demande souvent un paiement d’avance : prenez une assurance qui couvre le secours en altitude. Ne buvez pas l’eau du robinet.</li><li class=\"ds-li\">Le froid peut tuer. En hiver, de juin à août, le service météo bolivien a déjà prévu des nuits à −15 °C sur l’Altiplano, et cela peut être pire aux lagunes, plus hautes. Beaucoup de refuges n’ont pas de chauffage. Emportez manteau, bonnet, gants, vêtements secs et sac de couchage pour températures négatives, et refusez une voiture sans chauffage. Frissons, mains maladroites, élocution pâteuse et confusion sont une hypothermie : abritez, réchauffez et demandez de l’aide.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 24 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur : les communautés qui ont refusé le pacte (09/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://correodelsur.com/politica/20261209/paz-firma-el-pacto-de-los-salares-en-medio-de-cuestionamientos-de-comunidades.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Correo del Sur : les communautés qui ont refusé le pacte (09/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763ff6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "caminito-del-rey",
+   "lingua": "pt",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "624949641dc849dd3c6126292c749f1cce322c42466aa86b10a7cbbcfcc11891",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Leve pelo menos 1,5 litro de água por pessoa e capa de chuva se o céu fechar. Em dezembro de 2022 uma queda de pedras estragou 20 metros de passarela e fechou tudo por três dias. Obedeça ao aviso de fechamento. Em emergência, ligue 112.</li>",
+     "depois": "<li class=\"ds-li\">Leve pelo menos 1,5 litro de água por pessoa e capa de chuva se o céu fechar. Em dezembro de 2022 uma queda de pedras estragou 20 metros de passarela e fechou tudo por três dias. Obedeça ao aviso de fechamento. Em emergência, ligue 112.</li><li class=\"ds-li\">O calor é perigoso no verão, quando a previsão na região já chegou a 41 °C. Há pouca sombra e não dá para voltar no meio do caminho. Escolha o primeiro horário, use chapéu e beba água antes de sentir sede. Com alerta laranja da AEMET, a direção pode fechar o Caminito. Confusão, tontura e corpo muito quente são sinais de insolação: pare, molhe a pele, avise os funcionários e ligue 112.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: regras de entrada na Espanha (18/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: regras de entrada na Espanha (18/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://inspain.news/?p=26948\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">InSpain News, com a direção do Caminito: fechado por alerta laranja de calor (11/7/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20260723090851_AFAZ612903ATTA2419.xml\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, alerta laranja de calor, 40 °C, Sol y Guadalhorce (23/7/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), doenças do calor e do frio em viajantes, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763ff6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "caminito-del-rey",
+   "lingua": "en",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "97ca6219623a22758c43d979f5de5285c9029a31c00db8e3bc6372fff67995a7",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Bring at least 1.5 litres of water each, and a rain jacket if the sky darkens. In December 2022 a rockfall damaged 20 metres of walkway and shut everything for three days. Respect a closure notice. In an emergency, call 112.</li>",
+     "depois": "<li class=\"ds-li\">Bring at least 1.5 litres of water each, and a rain jacket if the sky darkens. In December 2022 a rockfall damaged 20 metres of walkway and shut everything for three days. Respect a closure notice. In an emergency, call 112.</li><li class=\"ds-li\">The heat is dangerous in summer, when the forecast for the area has reached 41 °C. There is little shade and you cannot turn back halfway. Choose the first time slot, wear a hat and drink water before you feel thirsty. Under an orange AEMET alert, the management may close the Caminito. Confusion, dizziness and a very hot body are signs of heat stroke: stop, wet the skin, tell the staff and call 112.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: entry requirements for Spain (18/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: entry requirements for Spain (18/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://inspain.news/?p=26948\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">InSpain News, citing the Caminito management: closed for an orange heat alert (11/7/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20260723090851_AFAZ612903ATTA2419.xml\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, orange heat alert, 40 °C, Sol y Guadalhorce (23/7/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), heat and cold illness in travelers, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763ff6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "caminito-del-rey",
+   "lingua": "es",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "fea0036d77a109db371e1c07a3b3466d0fabe3b0ec0b0517f4e5022d840e10fd",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Lleva al menos 1,5 litros de agua por persona y un chubasquero si el cielo se cierra. En diciembre de 2022 una caída de piedras dañó 20 metros de pasarela y lo cerró todo tres días. Respeta el aviso de cierre. En una emergencia, llama al 112.</li>",
+     "depois": "<li class=\"ds-li\">Lleva al menos 1,5 litros de agua por persona y un chubasquero si el cielo se cierra. En diciembre de 2022 una caída de piedras dañó 20 metros de pasarela y lo cerró todo tres días. Respeta el aviso de cierre. En una emergencia, llama al 112.</li><li class=\"ds-li\">El calor es peligroso en verano, cuando la previsión en la zona ya ha llegado a 41 °C. Hay poca sombra y no se puede volver a mitad de camino. Conviene elegir el primer horario, usar sombrero y beber agua antes de tener sed. Con aviso naranja de la AEMET, la dirección puede cerrar el Caminito. Confusión, mareo y cuerpo muy caliente son señales de golpe de calor: hay que parar, mojar la piel, avisar al personal y llamar al 112.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: requisitos de entrada en España (18/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: requisitos de entrada en España (18/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://inspain.news/?p=26948\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">InSpain News, con la dirección del Caminito: cerrado por aviso naranja de calor (11/7/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20260723090851_AFAZ612903ATTA2419.xml\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, aviso naranja de calor, 40 °C, Sol y Guadalhorce (23/7/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), enfermedades por calor y frío en viajeros, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763ff6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "caminito-del-rey",
+   "lingua": "fr",
+   "base": "fotos-guias/gravar-lote-03-2026-12-25-191041 +galeria",
+   "antes_sha256": {
+    "corpo": "51f5523212436d484f0228433983fbbbc44f69375852245f4faa9688c6add371",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Prenez au moins 1,5 litre d’eau par personne, et une veste de pluie si le ciel se couvre. En décembre 2022, une chute de pierres a abîmé 20 mètres de passerelle et tout fermé pendant trois jours. Respectez l’avis de fermeture. En cas d’urgence, appelez le 112.</li>",
+     "depois": "<li class=\"ds-li\">Prenez au moins 1,5 litre d’eau par personne, et une veste de pluie si le ciel se couvre. En décembre 2022, une chute de pierres a abîmé 20 mètres de passerelle et tout fermé pendant trois jours. Respectez l’avis de fermeture. En cas d’urgence, appelez le 112.</li><li class=\"ds-li\">La chaleur est dangereuse en été, quand les prévisions pour la région ont déjà atteint 41 °C. Il y a peu d’ombre et l’on ne peut pas faire demi-tour. Choisissez le premier créneau, portez un chapeau et buvez avant d’avoir soif. En cas d’alerte orange de l’AEMET, la direction peut fermer le Caminito. Confusion, vertiges et corps brûlant sont des signes de coup de chaleur : arrêtez-vous, mouillez la peau, prévenez le personnel et appelez le 112.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conditions d’entrée en Espagne (18/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/spain/entry-requirements\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conditions d’entrée en Espagne (18/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://inspain.news/?p=26948\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">InSpain News, d’après la direction du Caminito : fermé pour alerte orange à la chaleur (11/7/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/cap/Z_CAP_C_LEMM_20260723090851_AFAZ612903ATTA2419.xml\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AEMET, alerte orange à la chaleur, 40 °C, Sol y Guadalhorce (23/7/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/heat-and-cold-illness-in-travelers.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), maladies liées à la chaleur et au froid chez les voyageurs, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff9a0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cradle-mountain-tasmania",
+   "lingua": "pt",
+   "base": "cms-gravar/lote7-resto-2041+fila",
+   "antes_sha256": {
+    "corpo": "c98ccbc27d79603d30378e9840b99074933871064340debe62cf60be0fba3c15",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Há cobras e aranhas venenosas no país: use bota e olhe onde pisa. Não dê comida aos bichos e fique longe das tocas. O sinal de celular pode faltar, então avise alguém do seu plano. Em emergência, ligue 000. O 112 também funciona no celular.</li>",
+     "depois": "<li class=\"ds-li\">Há cobras e aranhas venenosas no país: use bota e olhe onde pisa. Não dê comida aos bichos e fique longe das tocas. O sinal de celular pode faltar, então avise alguém do seu plano. Em emergência, ligue 000. O 112 também funciona no celular.</li><li class=\"ds-li\">No cume, o risco é a queda. O final da subida é por blocos grandes de pedra, com as mãos, e a pedra molhada ou com gelo escorrega. Em 2 de abril de 2023, um homem morreu numa queda quando subia para Weindorfers Tower, em Cradle Mountain, segundo a polícia da Tasmânia. Se chover, ventar forte ou houver gelo, pare antes dos blocos e volte. Não saia da rota marcada.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Patrimônio Mundial da Tasmânia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia: Patrimônio Mundial da Tasmânia</a></p><p class=\"dw-small\"><a href=\"https://www.police.tas.gov.au/news-events/media-releases/cradle-mountain-incident-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Polícia da Tasmânia, morte por queda em Cradle Mountain (2/4/2023)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff9a0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cradle-mountain-tasmania",
+   "lingua": "en",
+   "base": "cms-gravar/lote7-resto-2041+fila",
+   "antes_sha256": {
+    "corpo": "03db61c376758ab5f909bbbf3d2e053ed83d6ad17a7f2c5983b12d07ed0e0836",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">The country has venomous snakes and spiders: wear boots and watch where you step. Do not feed the animals, and keep away from burrows. Phone signal can fail, so tell someone your plan. In an emergency, call 000. The 112 number also works from a mobile.</li>",
+     "depois": "<li class=\"ds-li\">The country has venomous snakes and spiders: wear boots and watch where you step. Do not feed the animals, and keep away from burrows. Phone signal can fail, so tell someone your plan. In an emergency, call 000. The 112 number also works from a mobile.</li><li class=\"ds-li\">On the summit, the risk is falling. The last part of the climb is over large boulders, using your hands, and wet or icy rock is slippery. On 2 April 2023, a man died in a fall while climbing to Weindorfers Tower, at Cradle Mountain, according to Tasmania Police. If it rains, blows hard or there is ice, stop before the boulders and go back. Do not leave the marked route.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Tasmanian Wilderness World Heritage Area</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Tasmanian Wilderness World Heritage Area</a></p><p class=\"dw-small\"><a href=\"https://www.police.tas.gov.au/news-events/media-releases/cradle-mountain-incident-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Tasmania Police, fatal fall at Cradle Mountain (2/4/2023)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff9a0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cradle-mountain-tasmania",
+   "lingua": "es",
+   "base": "cms-gravar/lote7-resto-2041+fila",
+   "antes_sha256": {
+    "corpo": "c50657fcb537e53a6580ecd7e238227f92fb20505be45a8d51c6a7362f576488",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">En el país hay serpientes y arañas venenosas: usa botas y mira dónde pisas. No des comida a los animales y aléjate de las madrigueras. La señal del móvil puede faltar, así que avisa a alguien de tu plan. En una emergencia, llama al 000. El 112 también funciona desde el móvil.</li>",
+     "depois": "<li class=\"ds-li\">En el país hay serpientes y arañas venenosas: usa botas y mira dónde pisas. No des comida a los animales y aléjate de las madrigueras. La señal del móvil puede faltar, así que avisa a alguien de tu plan. En una emergencia, llama al 000. El 112 también funciona desde el móvil.</li><li class=\"ds-li\">En la cumbre, el riesgo es la caída. El final de la subida va por bloques grandes de roca, con las manos, y la roca mojada o con hielo resbala. El 2 de abril de 2023, un hombre murió en una caída cuando subía a Weindorfers Tower, en Cradle Mountain, según la policía de Tasmania. Si llueve, hay viento fuerte o hielo, hay que parar antes de los bloques y volver. No se debe salir de la ruta marcada.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Patrimonio Mundial de Tasmania</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia: Patrimonio Mundial de Tasmania</a></p><p class=\"dw-small\"><a href=\"https://www.police.tas.gov.au/news-events/media-releases/cradle-mountain-incident-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Policía de Tasmania, muerte por caída en Cradle Mountain (2/4/2023)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d72bf882065ea5ff9a0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cradle-mountain-tasmania",
+   "lingua": "fr",
+   "base": "cms-gravar/lote7-resto-2041+fila",
+   "antes_sha256": {
+    "corpo": "c8b5a636c0493a154b2a0162f25523e0997965bd8dfb9e2e441ca9bbde06a388",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Le pays a des serpents et des araignées venimeux : mettez des chaussures montantes et regardez où vous marchez. Ne nourrissez pas les animaux et restez loin des terriers. Le réseau mobile peut manquer, alors dites votre plan à quelqu’un. En cas d’urgence, appelez le 000. Le 112 marche aussi depuis un mobile.</li>",
+     "depois": "<li class=\"ds-li\">Le pays a des serpents et des araignées venimeux : mettez des chaussures montantes et regardez où vous marchez. Ne nourrissez pas les animaux et restez loin des terriers. Le réseau mobile peut manquer, alors dites votre plan à quelqu’un. En cas d’urgence, appelez le 000. Le 112 marche aussi depuis un mobile.</li><li class=\"ds-li\">Au sommet, le risque est la chute. La fin de la montée passe par de gros blocs de rocher, avec les mains, et la roche mouillée ou verglacée glisse. Le 2 avril 2023, un homme est mort dans une chute alors qu’il montait à Weindorfers Tower, à Cradle Mountain, selon la police de Tasmanie. En cas de pluie, de vent fort ou de glace, arrêtez-vous avant les blocs et faites demi-tour. Ne quittez pas l’itinéraire balisé.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : zone du patrimoine mondial de Tasmanie</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Tasmanian_Wilderness_World_Heritage_Area\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia : zone du patrimoine mondial de Tasmanie</a></p><p class=\"dw-small\"><a href=\"https://www.police.tas.gov.au/news-events/media-releases/cradle-mountain-incident-update/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Police de Tasmanie, chute mortelle à Cradle Mountain (2/4/2023)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22871cbb94c9e143b215c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "grace-bay",
+   "lingua": "pt",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "1521a2b96b90ecc8ae617a6087ea3f26ae196f86b370591b2803af14f8fdce8d",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Entrada e avisos oficiais. Brasileiros não precisam de visto para as Turks e Caicos, e não há exigência de febre amarela na lista internacional. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa de visto americano. Os EUA pedem cautela reforçada (nível 2 de 4, 7 de julho de 2026) por crime, sobretudo em Providenciales. Use só táxi licenciado, evite lugares vazios à noite e não reaja a assalto. Arma ou munição na mala, mesmo uma bala ou cartucho vazio esquecido, pode dar 12 anos de prisão ou mais: revise a bagagem. O Reino Unido não desaconselha nenhuma área (página atualizada em 13 de março de 2026). Confira as regras e os avisos do seu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Entrada e avisos oficiais. Brasileiros não precisam de visto para as Turks e Caicos, e não há exigência de febre amarela na lista internacional. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa de visto americano. Os EUA pedem cautela reforçada (nível 2 de 4, 7 de julho de 2026) por crime, sobretudo em Providenciales. Use só táxi licenciado, evite lugares vazios à noite e não reaja a assalto. Arma ou munição na mala, mesmo uma bala ou cartucho vazio esquecido, pode dar 12 anos de prisão ou mais: revise a bagagem. O Reino Unido não desaconselha nenhuma área (página atualizada em 13 de março de 2026). Confira as regras e os avisos do seu país antes de ir.</li><li class=\"ds-li\">Corrente e mergulho. Nos canais entre as ilhas e nas aberturas do recife a água corre forte: não nade nem reme ali sozinho, use colete e pergunte à operadora pela maré. Se a corrente levar você, não lute contra ela: boie, peça ajuda e saia de lado. Depois de mergulhar com cilindro, espere pelo menos 18 horas para voar: é o mínimo da DAN para quem fez mais de um mergulho. Se fez parada de descompressão, espere de 24 a 48 horas, segundo o CDC.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 16 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Avisos e regras de segurança conferidos em 24 de dezembro de 2026. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Ilhas Turks e Caicos</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia em inglês, Ilhas Turks e Caicos</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), mergulho e doença descompressiva, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22871cbb94c9e143b215c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "grace-bay",
+   "lingua": "en",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "0352e9421c00f894c77dbdedfb8dacec857b07b70fba1eb6ee09752eb33ff652",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Entry and official advice. Brazilians do not need a visa for Turks and Caicos, and there is no yellow fever requirement on the international list. If your flight connects in the United States, Brazilians need a US visa. The US advises increased caution (level 2 of 4, 7 July 2026) because of crime, mostly on Providenciales. Use only licensed taxis, avoid empty places at night and do not resist a robbery. A gun or ammunition in your luggage, even one forgotten bullet or empty shell, can mean 12 years in prison or more: check your bags. The UK advises against no area (page updated 13 March 2026). Check the rules and your own country’s advice before you go.</li>",
+     "depois": "<li class=\"ds-li\">Entry and official advice. Brazilians do not need a visa for Turks and Caicos, and there is no yellow fever requirement on the international list. If your flight connects in the United States, Brazilians need a US visa. The US advises increased caution (level 2 of 4, 7 July 2026) because of crime, mostly on Providenciales. Use only licensed taxis, avoid empty places at night and do not resist a robbery. A gun or ammunition in your luggage, even one forgotten bullet or empty shell, can mean 12 years in prison or more: check your bags. The UK advises against no area (page updated 13 March 2026). Check the rules and your own country’s advice before you go.</li><li class=\"ds-li\">Currents and diving. In the channels between the islands and the gaps in the reef the water runs fast: do not swim or paddle there alone, wear a life jacket and ask the operator about the tide. If the current takes you, do not fight it: float, call for help and get out sideways. After scuba diving, wait at least 18 hours before flying: that is DAN’s minimum after more than one dive. If you made decompression stops, wait 24 to 48 hours, according to the CDC.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 16 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Safety advice and rules checked on 24 December 2026. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Turks and Caicos Islands</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Turks and Caicos Islands</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (United States), scuba diving and decompression illness, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22871cbb94c9e143b215c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "grace-bay",
+   "lingua": "es",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "4247914194d973090f7fc4ad69c1fe5c97a03fa6fdfbaf98bf482554a7b1df2f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Entrada y avisos oficiales. Los brasileños no necesitan visado para Turcas y Caicos, y no hay exigencia de fiebre amarilla en la lista internacional. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan visado estadounidense. Estados Unidos pide mayor precaución (nivel 2 de 4, 7 de julio de 2026) por el crimen, sobre todo en Providenciales. Usa solo taxis autorizados, evita lugares vacíos de noche y no te resistas a un robo. Un arma o munición en la maleta, incluso una bala o un casquillo vacío olvidado, puede costar 12 años de prisión o más: revisa el equipaje. El Reino Unido no desaconseja ninguna zona (página actualizada el 13 de marzo de 2026). Consulta las reglas y los avisos de tu país antes de ir.</li>",
+     "depois": "<li class=\"ds-li\">Entrada y avisos oficiales. Los brasileños no necesitan visado para Turcas y Caicos, y no hay exigencia de fiebre amarilla en la lista internacional. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan visado estadounidense. Estados Unidos pide mayor precaución (nivel 2 de 4, 7 de julio de 2026) por el crimen, sobre todo en Providenciales. Usa solo taxis autorizados, evita lugares vacíos de noche y no te resistas a un robo. Un arma o munición en la maleta, incluso una bala o un casquillo vacío olvidado, puede costar 12 años de prisión o más: revisa el equipaje. El Reino Unido no desaconseja ninguna zona (página actualizada el 13 de marzo de 2026). Consulta las reglas y los avisos de tu país antes de ir.</li><li class=\"ds-li\">Corriente y buceo. En los canales entre las islas y en las aberturas del arrecife el agua corre con fuerza: no hay que nadar ni remar allí en solitario, y conviene usar chaleco y preguntar a la operadora por la marea. Si la corriente arrastra, no hay que luchar contra ella: flotar, pedir ayuda y salir de lado. Tras bucear con botella, hay que esperar al menos 18 horas para volar: es el mínimo de la DAN tras más de una inmersión. Si hubo paradas de descompresión, hay que esperar de 24 a 48 horas, según los CDC.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 16 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmalos en los canales oficiales antes de ir. Si encuentras algo desactualizado, escribe a la WAS. Avisos y reglas de seguridad verificados el 24 de diciembre de 2026. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Islas Turcas y Caicos</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia en inglés, Islas Turcas y Caicos</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (Estados Unidos), buceo y enfermedad descompresiva, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22871cbb94c9e143b215c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "grace-bay",
+   "lingua": "fr",
+   "base": "cms-gravar/etiquetas-guias-2026-12-26-1557+fila",
+   "antes_sha256": {
+    "corpo": "29c647c379eb18f028f74957b30abd861a49addf2175cb62e6968427abb605ef",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Entrée et avis officiels. Les Brésiliens n’ont pas besoin de visa pour les Turques-et-Caïques, et la liste internationale n’exige pas la fièvre jaune. Si le vol fait escale aux États-Unis, les Brésiliens ont besoin d’un visa américain. Les États-Unis recommandent une prudence accrue (niveau 2 sur 4, 7 juillet 2026) en raison de la criminalité, surtout à Providenciales. Ne prenez que des taxis agréés, évitez les lieux déserts la nuit et ne résistez pas à un vol. Une arme ou des munitions dans vos bagages, même une balle ou une douille vide oubliée, peuvent valoir 12 ans de prison ou plus : vérifiez vos sacs. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 13 mars 2026). Vérifiez les règles et les conseils de votre pays avant de partir.</li>",
+     "depois": "<li class=\"ds-li\">Entrée et avis officiels. Les Brésiliens n’ont pas besoin de visa pour les Turques-et-Caïques, et la liste internationale n’exige pas la fièvre jaune. Si le vol fait escale aux États-Unis, les Brésiliens ont besoin d’un visa américain. Les États-Unis recommandent une prudence accrue (niveau 2 sur 4, 7 juillet 2026) en raison de la criminalité, surtout à Providenciales. Ne prenez que des taxis agréés, évitez les lieux déserts la nuit et ne résistez pas à un vol. Une arme ou des munitions dans vos bagages, même une balle ou une douille vide oubliée, peuvent valoir 12 ans de prison ou plus : vérifiez vos sacs. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 13 mars 2026). Vérifiez les règles et les conseils de votre pays avant de partir.</li><li class=\"ds-li\">Courant et plongée. Dans les chenaux entre les îles et les passes du récif, l’eau est rapide : n’y nagez pas et n’y pagayez pas seul, portez un gilet et renseignez-vous sur la marée. Si le courant vous emporte, ne luttez pas : flottez, appelez à l’aide et sortez de côté. Après une plongée avec bouteille, attendez au moins 18 heures avant de prendre l’avion : c’est le minimum du DAN après plus d’une plongée. Après des paliers de décompression, attendez de 24 à 48 heures, selon les CDC.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 16 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Avis et règles de sécurité vérifiés le 24 décembre 2026. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, îles Turques-et-Caïques</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia en anglais, îles Turques-et-Caïques</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/scuba-diving-decompression-illness-and-other-dive-related-injuries.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC (États-Unis), plongée et maladie de décompression, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "la-coupee-sark",
+   "lingua": "pt",
+   "base": "cms-gravar/e156-la-coupee-1658+fila",
+   "antes_sha256": {
+    "corpo": "2d5dbe6345c43c2207286f9d5706366a7d9494b493928615fee1cba38c73038b",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sark tem um médico e um posto para casos simples. Emergências vão para o hospital de Guernsey, e nem os moradores do Reino Unido têm esse transporte coberto pelo acordo de saúde. Tenha seguro. O número de emergência é 999.</li>",
+     "depois": "<li class=\"ds-li\">Sark tem um médico e um posto para casos simples. Emergências vão para o hospital de Guernsey, e nem os moradores do Reino Unido têm esse transporte coberto pelo acordo de saúde. Tenha seguro. O número de emergência é 999.</li><li class=\"ds-li\">No mar, o perigo é a maré. Ela pode cortar a volta das praias, e nas cavernas a água corre com muita força, avisa o turismo de Sark. A Venus Pool só aparece 2 horas antes e 2 horas depois da maré baixa. Nas cavernas Gouliot só é seguro entrar na maré baixa, e o turismo de Guernsey recomenda muito um guia. Na véspera, veja a hora da maré baixa, e saia assim que a água começar a subir. Com ondas grandes, não desça: uma onda pode arrancar alguém da pedra. Nunca vá sozinho.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 23 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: clima da vizinha Jersey</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: clima da vizinha Jersey</a></p><p class=\"dw-small\"><a href=\"https://sark.co.uk/nature/our-coast\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo de Sark, marés e correntes na costa, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.visitguernsey.com/articles/2025/caving-in-the-islands-of-guernsey/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo de Guernsey, cavernas Gouliot: maré baixa e guia (2025), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "la-coupee-sark",
+   "lingua": "en",
+   "base": "cms-gravar/e156-la-coupee-1658+fila",
+   "antes_sha256": {
+    "corpo": "6759db1b3a7a09935b45dce5bd608513a4dea734749d3aac5268782cdd70560c",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sark has a doctor and a medical centre for simple cases. Emergencies go to the hospital in Guernsey, and even UK residents do not have that transfer covered by the health agreement. Have insurance. The emergency number is 999.</li>",
+     "depois": "<li class=\"ds-li\">Sark has a doctor and a medical centre for simple cases. Emergencies go to the hospital in Guernsey, and even UK residents do not have that transfer covered by the health agreement. Have insurance. The emergency number is 999.</li><li class=\"ds-li\">By the sea, the danger is the tide. It can cut off the way back from the beaches, and in the caves the water runs very hard, Sark’s tourism site warns. The Venus Pool only appears 2 hours before and 2 hours after low tide. The Gouliot caves are only safe to enter at low tide, and Guernsey’s tourism site strongly advises a guide. The day before, check the time of low tide, and leave as soon as the water starts to rise. With big waves, do not go down: a wave can sweep someone off the rock. Never go alone.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 23 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: climate in neighbouring Jersey</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: climate in neighbouring Jersey</a></p><p class=\"dw-small\"><a href=\"https://sark.co.uk/nature/our-coast\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sark tourism, tides and currents on the coast, checked 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.visitguernsey.com/articles/2025/caving-in-the-islands-of-guernsey/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Guernsey tourism, Gouliot caves: low tide and a guide (2025), checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "la-coupee-sark",
+   "lingua": "es",
+   "base": "cms-gravar/e156-la-coupee-1658+fila",
+   "antes_sha256": {
+    "corpo": "4734536b86e7f8ab71e691639c7c3aac6c726d4bdda1319b8d58b794168cc575",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sark tiene un médico y un centro para casos sencillos. Las urgencias van al hospital de Guernsey, y ni los residentes en el Reino Unido tienen ese traslado cubierto por el acuerdo de salud. Ten seguro. El número de emergencias es el 999.</li>",
+     "depois": "<li class=\"ds-li\">Sark tiene un médico y un centro para casos sencillos. Las urgencias van al hospital de Guernsey, y ni los residentes en el Reino Unido tienen ese traslado cubierto por el acuerdo de salud. Ten seguro. El número de emergencias es el 999.</li><li class=\"ds-li\">En el mar, el peligro es la marea. Puede cortar la vuelta de las playas, y en las cuevas el agua corre con mucha fuerza, advierte el turismo de Sark. La Venus Pool solo aparece 2 horas antes y 2 horas después de la bajamar. En las cuevas Gouliot solo es seguro entrar con la bajamar, y el turismo de Guernsey recomienda mucho un guía. La víspera hay que mirar la hora de la bajamar, y salir en cuanto el agua empiece a subir. Con olas grandes, no se debe bajar: una ola puede arrancar a alguien de la roca. Nunca en solitario.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 23 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: clima de la vecina Jersey</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel: clima de la vecina Jersey</a></p><p class=\"dw-small\"><a href=\"https://sark.co.uk/nature/our-coast\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo de Sark, mareas y corrientes en la costa, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.visitguernsey.com/articles/2025/caving-in-the-islands-of-guernsey/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo de Guernsey, cuevas Gouliot: bajamar y guía (2025), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "la-coupee-sark",
+   "lingua": "fr",
+   "base": "cms-gravar/e156-la-coupee-1658+fila",
+   "antes_sha256": {
+    "corpo": "4d01d5602e32fea237e080296a65f93c46d9934dda8b48acfe4b2dc01a008b8d",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<li class=\"ds-li\">Sercq a un médecin et un centre pour les cas simples. Les urgences sont transférées à l’hôpital de Guernesey, et même les résidents du Royaume-Uni n’ont pas ce transfert couvert par l’accord de santé. Prenez une assurance. Le numéro d’urgence est le 999.</li>",
+     "depois": "<li class=\"ds-li\">Sercq a un médecin et un centre pour les cas simples. Les urgences sont transférées à l’hôpital de Guernesey, et même les résidents du Royaume-Uni n’ont pas ce transfert couvert par l’accord de santé. Prenez une assurance. Le numéro d’urgence est le 999.</li><li class=\"ds-li\">Au bord de la mer, le danger est la marée. Elle peut couper le retour depuis les plages, et dans les grottes l’eau est très violente, avertit le site touristique de Sark. La Venus Pool n’apparaît que 2 heures avant et 2 heures après la marée basse. Dans les grottes Gouliot, il n’est sûr d’entrer qu’à marée basse, et le site touristique de Guernesey conseille vivement un guide. La veille, vérifiez l’heure de la marée basse, et repartez dès que l’eau commence à monter. Par grosses vagues, ne descendez pas : une vague peut arracher quelqu’un du rocher. N’y allez jamais seul.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 23 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel : climat de l’île voisine de Jersey</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.weather2travel.com/jersey/climate\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Weather2Travel : climat de l’île voisine de Jersey</a></p><p class=\"dw-small\"><a href=\"https://sark.co.uk/nature/our-coast\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Tourisme de Sark, marées et courants sur la côte, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.visitguernsey.com/articles/2025/caving-in-the-islands-of-guernsey/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Tourisme de Guernesey, grottes Gouliot : marée basse et guide (2025), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b227fc2028de15c3ba3961b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bill-stone",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1175,
+      "ate": ", na Pensilv",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1952"
+     },
+     {
+      "pos": 8837,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce na Pensilvânia."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "a99530367295e8c4e5ab6a16eb64c62100a19c10f6cc98686a08185ab93fc07b"
+   }
+  },
+  {
+   "id": "6b227fc2028de15c3ba3961b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bill-stone",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1359,
+      "ate": ", in Pennsyl",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1952"
+     },
+     {
+      "pos": 8875,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Pennsylvania."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "cec429ccaf1f708d09b5452a9126ef27d755cb0b0e3a8d928f73ba5917d579a6"
+   }
+  },
+  {
+   "id": "6b227fc2028de15c3ba3961b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bill-stone",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1422,
+      "ate": ", en Pensilv",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1952"
+     },
+     {
+      "pos": 9199,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Pensilvania."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4d7dd71da446a0b1727f697ef521d3415673432d27b594ac664888a7fa0b1793"
+   }
+  },
+  {
+   "id": "6b227fc2028de15c3ba3961b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bill-stone",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1458,
+      "ate": ", en Pennsyl",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1952"
+     },
+     {
+      "pos": 9511,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît en Pennsylvanie."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "8fd860ecd983f4f0b913bfde34af1db75fb0865903f4b31550cb98e2d64a1c25"
+   }
+  },
+  {
+   "id": "6b08b382b23a3251c1a37fb5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "chris-bonington",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1312,
+      "ate": ", em Londres",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1934"
+     },
+     {
+      "pos": 8109,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Londres."
+     },
+     {
+      "pos": 12944,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1934\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "c3900cf9ae003f307b507f8be1f4b850168debfafd207738b306cd4ec794799b"
+   }
+  },
+  {
+   "id": "6b08b382b23a3251c1a37fb5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "chris-bonington",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1320,
+      "ate": ", in London,",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1934"
+     },
+     {
+      "pos": 8197,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in London."
+     },
+     {
+      "pos": 12999,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1934\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "3a05951e1f5dc716c7cfa46bbdea5bc93c35808995c4fdb205b9edea9e6f7784"
+   }
+  },
+  {
+   "id": "6b08b382b23a3251c1a37fb5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "chris-bonington",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1344,
+      "ate": ", en Londres",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1934"
+     },
+     {
+      "pos": 8308,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Londres."
+     },
+     {
+      "pos": 13233,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1934\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "cab1da6de30797d0de8c85d867d6dab6dba95f0c6af273b2f2f667df10796243"
+   }
+  },
+  {
+   "id": "6b08b382b23a3251c1a37fb5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "chris-bonington",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1386,
+      "ate": ", à Londres,",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1934"
+     },
+     {
+      "pos": 8622,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Londres."
+     },
+     {
+      "pos": 13673,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1934\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "60d83ee0856bfad347e947b00b71cd37e90464420d16ca6991f86196fa6fb709"
+   }
+  },
+  {
+   "id": "6b09ae7045fc8373ae4ee81f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "daniel-janzen",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1250,
+      "ate": ", em Milwauk",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1939"
+     },
+     {
+      "pos": 9333,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Milwaukee."
+     },
+     {
+      "pos": 13285,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1939\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "554f30bb37b57872c348678854c5f822f7a9402d7ea2b6e1b67d40ef97ab3290"
+   }
+  },
+  {
+   "id": "6b09ae7045fc8373ae4ee81f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "daniel-janzen",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1270,
+      "ate": ", Milwaukee,",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1939"
+     },
+     {
+      "pos": 9258,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Milwaukee."
+     },
+     {
+      "pos": 13205,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1939\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "759d8fd75ac715f33d19cdd6649bb74a35abb1a3d05b159901460d3d08e5d59e"
+   }
+  },
+  {
+   "id": "6b09ae7045fc8373ae4ee81f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "daniel-janzen",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1280,
+      "ate": ", en Milwauk",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1939"
+     },
+     {
+      "pos": 9472,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Milwaukee."
+     },
+     {
+      "pos": 13474,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1939\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "58aede88b491bb976c5cbd368cba19ce6259e89236b31935a76ea0c32bd25b79"
+   }
+  },
+  {
+   "id": "6b09ae7045fc8373ae4ee81f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "daniel-janzen",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1305,
+      "ate": ", à Milwauke",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1939"
+     },
+     {
+      "pos": 9779,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Milwaukee."
+     },
+     {
+      "pos": 13922,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1939\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "d7eab9c4842a96968ff22f2d517ce484bd1ab6c234c81503f997ec1b3f0a3a5a"
+   }
+  },
+  {
+   "id": "6b245b9a6c3ce233b91d64c1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kristin-harila",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1314,
+      "ate": ", em Vestre ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1986"
+     },
+     {
+      "pos": 2341,
+      "ate": " em Vestre J",
+      "depois": "nasceu em 1986"
+     },
+     {
+      "pos": 10711,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Vestre Jakobselv, na Noruega."
+     },
+     {
+      "pos": 14592,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1986\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "ac4bcd5293724152bc6143519715883d3909e59977bda524c1405bd3f7b09073"
+   }
+  },
+  {
+   "id": "6b245b9a6c3ce233b91d64c1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kristin-harila",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1328,
+      "ate": ", in Vestre ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1986"
+     },
+     {
+      "pos": 2381,
+      "ate": " in Vestre J",
+      "depois": "was born in 1986"
+     },
+     {
+      "pos": 10625,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Vestre Jakobselv, Norway."
+     },
+     {
+      "pos": 14455,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1986\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "f587e685504009cfbc29d73ae28042af2ef8761aa447c986330e0e76916a3beb"
+   }
+  },
+  {
+   "id": "6b245b9a6c3ce233b91d64c1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kristin-harila",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1328,
+      "ate": ", en Vestre ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1986"
+     },
+     {
+      "pos": 2354,
+      "ate": " en Vestre J",
+      "depois": "nació en 1986"
+     },
+     {
+      "pos": 10923,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Vestre Jakobselv, Noruega."
+     },
+     {
+      "pos": 14863,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1986\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "145b465df181cc6839093eba2797be43822f4e478fb7ce4477574a3612ca3c14"
+   }
+  },
+  {
+   "id": "6b245b9a6c3ce233b91d64c1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kristin-harila",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1391,
+      "ate": ", à Vestre J",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1986"
+     },
+     {
+      "pos": 2440,
+      "ate": " à Vestre Ja",
+      "depois": "est née en 1986"
+     },
+     {
+      "pos": 11351,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Vestre Jakobselv, en Norvège."
+     },
+     {
+      "pos": 15328,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1986\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "6599744d4caa3097d7b957098adcdd9279f4393bab471f15138b1eb03773b058"
+   }
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "reinhold-messner",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1025,
+      "ate": ", Brixen (Br",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1944"
+     },
+     {
+      "pos": 10849,
+      "ate": " em Brixen (",
+      "depois": "<div class='dw-tl-t'>Nasce"
+     },
+     {
+      "pos": 18506,
+      "ate": ",    \"birthP",
+      "depois": "\"birthDate\": \"1944\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "668378ae275196f34fc729cfb036ad6c3e42353b569b51077e0639461bb53abd"
+   }
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "reinhold-messner",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1031,
+      "ate": ", Brixen (Br",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1944"
+     },
+     {
+      "pos": 11015,
+      "ate": " in Brixen (",
+      "depois": "<div class='dw-tl-t'>Born"
+     },
+     {
+      "pos": 18743,
+      "ate": ",\"birthPlace",
+      "depois": "\"birthDate\":\"1944\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "bd3eade63694118565f18bd16a0d1daf769f1638fd23495940105a8db0544ec6"
+   }
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "reinhold-messner",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1046,
+      "ate": ", Brixen (Br",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1944"
+     },
+     {
+      "pos": 11226,
+      "ate": " en Brixen (",
+      "depois": "<div class='dw-tl-t'>Nace"
+     },
+     {
+      "pos": 19095,
+      "ate": ",\"birthPlace",
+      "depois": "\"birthDate\":\"1944\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "d6e4e1177bb617e0dcba45ba4155e4674b31f497a4363c452aed49b2f822b4c6"
+   }
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "reinhold-messner",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1037,
+      "ate": ", Brixen (Br",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1944"
+     },
+     {
+      "pos": 11392,
+      "ate": " à Brixen (B",
+      "depois": "<div class='dw-tl-t'>Naît"
+     },
+     {
+      "pos": 19378,
+      "ate": ",    \"birthP",
+      "depois": "\"birthDate\": \"1944\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "43bf823a546058ba78518addc9e61b64fea2cf06e666bb00682b738f58e34a68"
+   }
+  }
+ ]
+}

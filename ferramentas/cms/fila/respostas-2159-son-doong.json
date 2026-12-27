@@ -1,0 +1,142 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Sơn Đoòng: sai a entrada exata da caverna. Fila reservada. DEPOIS de v1/mini/parados/hang-son-doong-mapa-1.svg responder 200. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Guia: ferramentas/respostas-2159-2026-12-26/LEIA.md.",
+ "itens": [
+  {
+   "id": "6b0a1ab8a4b28fa571d5c5cb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hang-son-doong",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 9321,
+      "ate": ".</p>",
+      "depois": "com a vila de Phong Nha, o caminho da expedição de 2009 até Hang Én e os outros pontos do parque"
+     },
+     {
+      "pos": 9336,
+      "ate": "<div class=\"",
+      "depois": "<figure class=\"ds-fig-map\" data-mm='{\"k\":\"Y\",\"pts\":[[106.3053,17.6119,{\"pt\":\"Phong Nha\",\"en\":\"Phong Nha\",\"es\":\"Phong Nha\",\"fr\":\"Phong Nha\"},\"cid\",{\"pt\":\"centro de turismo do parque\",\"en\":\"park tourism centre\",\"es\":\"centro de turismo del parque\",\"fr\":\"centre touristique du parc\"},{\"pt\":\"A vila onde fica o centro de turismo do Parque Nacional Phong Nha-Kẻ Bàng. Em Sơn Đoòng só se entra com a operadora autorizada; por isso o mapa não mostra a entrada da caverna.\",\"en\":\"The village where the tourism centre of Phong Nha-Kẻ Bàng National Park is based. Sơn Đoòng can only be entered with the authorised operator, so the map does not show the cave entrance.\",\"es\":\"El pueblo donde está el centro de turismo del Parque Nacional Phong Nha-Kẻ Bàng. En Sơn Đoòng solo se entra con la operadora autorizada; por eso el mapa no muestra la entrada de la cueva.\",\"fr\":\"Le village où se trouve le centre touristique du parc national de Phong Nha-Kẻ Bàng. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte ne montre donc pas l’entrée de la grotte.\"}],[106.6119,17.4656,\"Đồng Hới\",\"cid\"],[106.302,17.446,\"Hang Én\",\"poi\"],[106.312,17.462,\"Ban Đoòng\",\"cid\"],[106.283,17.581,\"Gruta de Phong Nha\",\"poi\"],[106.2228,17.5196,\"Gruta do Paraíso\",\"poi\"]],\"lin\":[{\"n\":{\"pt\":\"2009: o caminho da expedição britânica até Hang Én\",\"en\":\"2009: the British expedition’s path to Hang Én\",\"es\":\"2009: el camino de la expedición británica hasta Hang Én\",\"fr\":\"2009 : le chemin de l’expédition britannique jusqu’à Hang Én\"},\"lg\":{\"pt\":\"BCRA, 2009\",\"en\":\"BCRA, 2009\",\"es\":\"BCRA, 2009\",\"fr\":\"BCRA, 2009\"},\"c\":\"#e8d27a\",\"t\":\"line\",\"p\":[[106.345,17.5],[106.33,17.48],[106.312,17.462],[106.302,17.446]],\"d\":{\"pt\":\"Guiada por Hồ Khanh, a expedição da BCRA passou por Ban Đoòng e Hang Én antes de chegar a Sơn Đoòng, que explorou entre 10 e 14 de abril de 2009. Só se entra em Sơn Đoòng com a operadora autorizada, por isso o mapa para em Hang Én. Traçado aproximado, não serve para navegação.\",\"en\":\"Guided by Hồ Khanh, the BCRA expedition passed Ban Đoòng and Hang Én before reaching Sơn Đoòng, which it explored from 10 to 14 April 2009. Sơn Đoòng can only be entered with the authorised operator, so the map stops at Hang Én. Approximate route, not for navigation.\",\"es\":\"Guiada por Hồ Khanh, la expedición de la BCRA pasó por Ban Đoòng y Hang Én antes de llegar a Sơn Đoòng, que exploró entre el 10 y el 14 de abril de 2009. En Sơn Đoòng solo se entra con la operadora autorizada, por eso el mapa se detiene en Hang Én. Trazado aproximado, no sirve para la navegación.\",\"fr\":\"Guidée par Hồ Khanh, l’expédition de la BCRA passa par Ban Đoòng et Hang Én avant d’atteindre Sơn Đoòng, qu’elle explora du 10 au 14 avril 2009. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte s’arrête donc à Hang Én. Tracé approximatif, à ne pas utiliser pour la navigation.\"},\"cru\":1}],\"bb\":[106.05,106.7,17.33,17.68],\"so\":1}'><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/parados/hang-son-doong-mapa-1.svg\" alt=\"Mapa do parque Phong Nha-Kẻ Bàng com o caminho de 2009 até Hang Én, a Gruta de Phong Nha, a Gruta do Paraíso, a vila de Phong Nha e Đồng Hới. A entrada de Sơn Đoòng não aparece.\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">Em amarelo, o caminho da expedição britânica de 2009, desde a estrada 20, por Ban Đoòng, até Hang Én. Só se entra em Sơn Đoòng com a operadora autorizada, e o mapa não mostra o trecho final nem a entrada. Traçado aproximado, não serve para navegação. Mapa: WAS.</figcaption></figure>"
+     },
+     {
+      "pos": 23353,
+      "ate": " Os traçados",
+      "depois": "O mapa desta página mostra o caminho até Hang Én, não a entrada de Sơn Đoòng."
+     },
+     {
+      "pos": 38858,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":17.6119,\"longitude\":106.3053}"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "3d21da354de727b70ae0fa449593c266abd597af2fe6cbe97426630837f5d4f2"
+   }
+  },
+  {
+   "id": "6b0a1ab8a4b28fa571d5c5cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hang-son-doong",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 9135,
+      "ate": "'s other sig",
+      "depois": "with the village of Phong Nha, the route of the 2009 expedition to Hang Én and the park"
+     },
+     {
+      "pos": 9165,
+      "ate": "<div class=\"",
+      "depois": "<figure class=\"ds-fig-map\" data-mm='{\"k\":\"Y\",\"pts\":[[106.3053,17.6119,{\"pt\":\"Phong Nha\",\"en\":\"Phong Nha\",\"es\":\"Phong Nha\",\"fr\":\"Phong Nha\"},\"cid\",{\"pt\":\"centro de turismo do parque\",\"en\":\"park tourism centre\",\"es\":\"centro de turismo del parque\",\"fr\":\"centre touristique du parc\"},{\"pt\":\"A vila onde fica o centro de turismo do Parque Nacional Phong Nha-Kẻ Bàng. Em Sơn Đoòng só se entra com a operadora autorizada; por isso o mapa não mostra a entrada da caverna.\",\"en\":\"The village where the tourism centre of Phong Nha-Kẻ Bàng National Park is based. Sơn Đoòng can only be entered with the authorised operator, so the map does not show the cave entrance.\",\"es\":\"El pueblo donde está el centro de turismo del Parque Nacional Phong Nha-Kẻ Bàng. En Sơn Đoòng solo se entra con la operadora autorizada; por eso el mapa no muestra la entrada de la cueva.\",\"fr\":\"Le village où se trouve le centre touristique du parc national de Phong Nha-Kẻ Bàng. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte ne montre donc pas l’entrée de la grotte.\"}],[106.6119,17.4656,\"Đồng Hới\",\"cid\"],[106.302,17.446,\"Hang Én\",\"poi\"],[106.312,17.462,\"Ban Đoòng\",\"cid\"],[106.283,17.581,\"Phong Nha Cave\",\"poi\"],[106.2228,17.5196,\"Paradise Cave\",\"poi\"]],\"lin\":[{\"n\":{\"pt\":\"2009: o caminho da expedição britânica até Hang Én\",\"en\":\"2009: the British expedition’s path to Hang Én\",\"es\":\"2009: el camino de la expedición británica hasta Hang Én\",\"fr\":\"2009 : le chemin de l’expédition britannique jusqu’à Hang Én\"},\"lg\":{\"pt\":\"BCRA, 2009\",\"en\":\"BCRA, 2009\",\"es\":\"BCRA, 2009\",\"fr\":\"BCRA, 2009\"},\"c\":\"#e8d27a\",\"t\":\"line\",\"p\":[[106.345,17.5],[106.33,17.48],[106.312,17.462],[106.302,17.446]],\"d\":{\"pt\":\"Guiada por Hồ Khanh, a expedição da BCRA passou por Ban Đoòng e Hang Én antes de chegar a Sơn Đoòng, que explorou entre 10 e 14 de abril de 2009. Só se entra em Sơn Đoòng com a operadora autorizada, por isso o mapa para em Hang Én. Traçado aproximado, não serve para navegação.\",\"en\":\"Guided by Hồ Khanh, the BCRA expedition passed Ban Đoòng and Hang Én before reaching Sơn Đoòng, which it explored from 10 to 14 April 2009. Sơn Đoòng can only be entered with the authorised operator, so the map stops at Hang Én. Approximate route, not for navigation.\",\"es\":\"Guiada por Hồ Khanh, la expedición de la BCRA pasó por Ban Đoòng y Hang Én antes de llegar a Sơn Đoòng, que exploró entre el 10 y el 14 de abril de 2009. En Sơn Đoòng solo se entra con la operadora autorizada, por eso el mapa se detiene en Hang Én. Trazado aproximado, no sirve para la navegación.\",\"fr\":\"Guidée par Hồ Khanh, l’expédition de la BCRA passa par Ban Đoòng et Hang Én avant d’atteindre Sơn Đoòng, qu’elle explora du 10 au 14 avril 2009. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte s’arrête donc à Hang Én. Tracé approximatif, à ne pas utiliser pour la navigation.\"},\"cru\":1}],\"bb\":[106.05,106.7,17.33,17.68],\"so\":1}'><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/parados/hang-son-doong-mapa-1.svg\" alt=\"Map of Phong Nha-Kẻ Bàng park with the 2009 path to Hang Én, Phong Nha Cave, Paradise Cave, the village of Phong Nha and Đồng Hới. The entrance to Sơn Đoòng is not shown.\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">In yellow, the path of the 2009 British expedition from Road 20 through Ban Đoòng to Hang Én. Sơn Đoòng can only be entered with the authorised operator, and the map leaves out the last stretch and the entrance. Approximate route, not for navigation. Map: WAS.</figcaption></figure>"
+     },
+     {
+      "pos": 23112,
+      "ate": " Routes are ",
+      "depois": "The map on this page shows the route as far as Hang Én, not the entrance to Sơn Đoòng."
+     },
+     {
+      "pos": 38592,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":17.6119,\"longitude\":106.3053}"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "3c1653629d90a3d68ef565d58283d335793421f155357a6b6f0b53c942a664a0"
+   }
+  },
+  {
+   "id": "6b0a1ab8a4b28fa571d5c5cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hang-son-doong",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 9423,
+      "ate": ".</p>",
+      "depois": "con el pueblo de Phong Nha, el camino de la expedición de 2009 hasta Hang Én y los otros puntos del parque"
+     },
+     {
+      "pos": 9438,
+      "ate": "<div class=\"",
+      "depois": "<figure class=\"ds-fig-map\" data-mm='{\"k\":\"Y\",\"pts\":[[106.3053,17.6119,{\"pt\":\"Phong Nha\",\"en\":\"Phong Nha\",\"es\":\"Phong Nha\",\"fr\":\"Phong Nha\"},\"cid\",{\"pt\":\"centro de turismo do parque\",\"en\":\"park tourism centre\",\"es\":\"centro de turismo del parque\",\"fr\":\"centre touristique du parc\"},{\"pt\":\"A vila onde fica o centro de turismo do Parque Nacional Phong Nha-Kẻ Bàng. Em Sơn Đoòng só se entra com a operadora autorizada; por isso o mapa não mostra a entrada da caverna.\",\"en\":\"The village where the tourism centre of Phong Nha-Kẻ Bàng National Park is based. Sơn Đoòng can only be entered with the authorised operator, so the map does not show the cave entrance.\",\"es\":\"El pueblo donde está el centro de turismo del Parque Nacional Phong Nha-Kẻ Bàng. En Sơn Đoòng solo se entra con la operadora autorizada; por eso el mapa no muestra la entrada de la cueva.\",\"fr\":\"Le village où se trouve le centre touristique du parc national de Phong Nha-Kẻ Bàng. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte ne montre donc pas l’entrée de la grotte.\"}],[106.6119,17.4656,\"Đồng Hới\",\"cid\"],[106.302,17.446,\"Hang Én\",\"poi\"],[106.312,17.462,\"Ban Đoòng\",\"cid\"],[106.283,17.581,\"Cueva de Phong Nha\",\"poi\"],[106.2228,17.5196,\"Cueva del Paraíso\",\"poi\"]],\"lin\":[{\"n\":{\"pt\":\"2009: o caminho da expedição britânica até Hang Én\",\"en\":\"2009: the British expedition’s path to Hang Én\",\"es\":\"2009: el camino de la expedición británica hasta Hang Én\",\"fr\":\"2009 : le chemin de l’expédition britannique jusqu’à Hang Én\"},\"lg\":{\"pt\":\"BCRA, 2009\",\"en\":\"BCRA, 2009\",\"es\":\"BCRA, 2009\",\"fr\":\"BCRA, 2009\"},\"c\":\"#e8d27a\",\"t\":\"line\",\"p\":[[106.345,17.5],[106.33,17.48],[106.312,17.462],[106.302,17.446]],\"d\":{\"pt\":\"Guiada por Hồ Khanh, a expedição da BCRA passou por Ban Đoòng e Hang Én antes de chegar a Sơn Đoòng, que explorou entre 10 e 14 de abril de 2009. Só se entra em Sơn Đoòng com a operadora autorizada, por isso o mapa para em Hang Én. Traçado aproximado, não serve para navegação.\",\"en\":\"Guided by Hồ Khanh, the BCRA expedition passed Ban Đoòng and Hang Én before reaching Sơn Đoòng, which it explored from 10 to 14 April 2009. Sơn Đoòng can only be entered with the authorised operator, so the map stops at Hang Én. Approximate route, not for navigation.\",\"es\":\"Guiada por Hồ Khanh, la expedición de la BCRA pasó por Ban Đoòng y Hang Én antes de llegar a Sơn Đoòng, que exploró entre el 10 y el 14 de abril de 2009. En Sơn Đoòng solo se entra con la operadora autorizada, por eso el mapa se detiene en Hang Én. Trazado aproximado, no sirve para la navegación.\",\"fr\":\"Guidée par Hồ Khanh, l’expédition de la BCRA passa par Ban Đoòng et Hang Én avant d’atteindre Sơn Đoòng, qu’elle explora du 10 au 14 avril 2009. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte s’arrête donc à Hang Én. Tracé approximatif, à ne pas utiliser pour la navigation.\"},\"cru\":1}],\"bb\":[106.05,106.7,17.33,17.68],\"so\":1}'><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/parados/hang-son-doong-mapa-1.svg\" alt=\"Mapa del parque Phong Nha-Kẻ Bàng con el camino de 2009 hasta Hang Én, la cueva de Phong Nha, la cueva del Paraíso, el pueblo de Phong Nha y Đồng Hới. La entrada de Sơn Đoòng no aparece.\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">En amarillo, el camino de la expedición británica de 2009, desde la carretera 20, por Ban Đoòng, hasta Hang Én. En Sơn Đoòng solo se entra con la operadora autorizada, y el mapa no muestra el tramo final ni la entrada. Trazado aproximado, no sirve para la navegación. Mapa: WAS.</figcaption></figure>"
+     },
+     {
+      "pos": 23690,
+      "ate": " Los trazado",
+      "depois": "El mapa de esta página muestra el camino hasta Hang Én, no la entrada de Sơn Đoòng."
+     },
+     {
+      "pos": 39346,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":17.6119,\"longitude\":106.3053}"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "72aa562f8ae1391548790fbd13564a4b826be957a8c0e2f7b0a33c93b7d74b79"
+   }
+  },
+  {
+   "id": "6b0a1ab8a4b28fa571d5c5cb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hang-son-doong",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 9800,
+      "ate": ".</p>",
+      "depois": "avec le village de Phong Nha, le chemin de l’expédition de 2009 jusqu’à Hang Én et les autres sites du parc"
+     },
+     {
+      "pos": 9815,
+      "ate": "<div class=\"",
+      "depois": "<figure class=\"ds-fig-map\" data-mm='{\"k\":\"Y\",\"pts\":[[106.3053,17.6119,{\"pt\":\"Phong Nha\",\"en\":\"Phong Nha\",\"es\":\"Phong Nha\",\"fr\":\"Phong Nha\"},\"cid\",{\"pt\":\"centro de turismo do parque\",\"en\":\"park tourism centre\",\"es\":\"centro de turismo del parque\",\"fr\":\"centre touristique du parc\"},{\"pt\":\"A vila onde fica o centro de turismo do Parque Nacional Phong Nha-Kẻ Bàng. Em Sơn Đoòng só se entra com a operadora autorizada; por isso o mapa não mostra a entrada da caverna.\",\"en\":\"The village where the tourism centre of Phong Nha-Kẻ Bàng National Park is based. Sơn Đoòng can only be entered with the authorised operator, so the map does not show the cave entrance.\",\"es\":\"El pueblo donde está el centro de turismo del Parque Nacional Phong Nha-Kẻ Bàng. En Sơn Đoòng solo se entra con la operadora autorizada; por eso el mapa no muestra la entrada de la cueva.\",\"fr\":\"Le village où se trouve le centre touristique du parc national de Phong Nha-Kẻ Bàng. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte ne montre donc pas l’entrée de la grotte.\"}],[106.6119,17.4656,\"Đồng Hới\",\"cid\"],[106.302,17.446,\"Hang Én\",\"poi\"],[106.312,17.462,\"Ban Đoòng\",\"cid\"],[106.283,17.581,\"Gruta de Phong Nha\",\"poi\"],[106.2228,17.5196,\"Gruta do Paraíso\",\"poi\"]],\"lin\":[{\"n\":{\"pt\":\"2009: o caminho da expedição britânica até Hang Én\",\"en\":\"2009: the British expedition’s path to Hang Én\",\"es\":\"2009: el camino de la expedición británica hasta Hang Én\",\"fr\":\"2009 : le chemin de l’expédition britannique jusqu’à Hang Én\"},\"lg\":{\"pt\":\"BCRA, 2009\",\"en\":\"BCRA, 2009\",\"es\":\"BCRA, 2009\",\"fr\":\"BCRA, 2009\"},\"c\":\"#e8d27a\",\"t\":\"line\",\"p\":[[106.345,17.5],[106.33,17.48],[106.312,17.462],[106.302,17.446]],\"d\":{\"pt\":\"Guiada por Hồ Khanh, a expedição da BCRA passou por Ban Đoòng e Hang Én antes de chegar a Sơn Đoòng, que explorou entre 10 e 14 de abril de 2009. Só se entra em Sơn Đoòng com a operadora autorizada, por isso o mapa para em Hang Én. Traçado aproximado, não serve para navegação.\",\"en\":\"Guided by Hồ Khanh, the BCRA expedition passed Ban Đoòng and Hang Én before reaching Sơn Đoòng, which it explored from 10 to 14 April 2009. Sơn Đoòng can only be entered with the authorised operator, so the map stops at Hang Én. Approximate route, not for navigation.\",\"es\":\"Guiada por Hồ Khanh, la expedición de la BCRA pasó por Ban Đoòng y Hang Én antes de llegar a Sơn Đoòng, que exploró entre el 10 y el 14 de abril de 2009. En Sơn Đoòng solo se entra con la operadora autorizada, por eso el mapa se detiene en Hang Én. Trazado aproximado, no sirve para la navegación.\",\"fr\":\"Guidée par Hồ Khanh, l’expédition de la BCRA passa par Ban Đoòng et Hang Én avant d’atteindre Sơn Đoòng, qu’elle explora du 10 au 14 avril 2009. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte s’arrête donc à Hang Én. Tracé approximatif, à ne pas utiliser pour la navigation.\"},\"cru\":1}],\"bb\":[106.05,106.7,17.33,17.68],\"so\":1}'><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/parados/hang-son-doong-mapa-1.svg\" alt=\"Carte du parc de Phong Nha-Kẻ Bàng avec le chemin de 2009 jusqu’à Hang Én, la grotte de Phong Nha, la grotte du Paradis, le village de Phong Nha et Đồng Hới. L’entrée de Sơn Đoòng n’est pas indiquée.\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">En jaune, le chemin de l’expédition britannique de 2009, depuis la route 20, par Ban Đoòng, jusqu’à Hang Én. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé, et la carte ne montre ni la dernière partie ni l’entrée. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS.</figcaption></figure>"
+     },
+     {
+      "pos": 24517,
+      "ate": " Les tracés ",
+      "depois": "La carte de cette page montre le chemin jusqu’à Hang Én, pas l’entrée de Sơn Đoòng."
+     },
+     {
+      "pos": 40414,
+      "ate": ",\"image\":\"ht",
+      "depois": "\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":17.6119,\"longitude\":106.3053}"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "1b95fc15b10bda4cb823d1f5c65c5fe1fe42eb46b4cc1de31a14c6cfa7468244"
+   }
+  }
+ ]
+}

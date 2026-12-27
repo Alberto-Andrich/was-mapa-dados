@@ -1,0 +1,354 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1ee8704d8162bf8033ec7f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "buzz-aldrin",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1421,
+      "ate": ", em Glen Ri",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1930"
+     },
+     {
+      "pos": 2396,
+      "ate": ". O apelido ",
+      "depois": "nasceu em Glen Ridge, Nova Jersey, em 1930"
+     },
+     {
+      "pos": 9094,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Glen Ridge, Nova Jersey."
+     },
+     {
+      "pos": 12877,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1930\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4172b64e7cd57382152fb4c61a6b32e2894643929d921719d92198e3422215e7"
+   }
+  },
+  {
+   "id": "6b1ee8704d8162bf8033ec7f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "buzz-aldrin",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1413,
+      "ate": ", in Glen Ri",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1930"
+     },
+     {
+      "pos": 2426,
+      "ate": ". The nickna",
+      "depois": "was born in Glen Ridge, New Jersey, in 1930"
+     },
+     {
+      "pos": 9032,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Glen Ridge, New Jersey."
+     },
+     {
+      "pos": 12793,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1930\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "e60193d846b9393c472a34c51714473c15000f2e725fe11f926c742824d39dfe"
+   }
+  },
+  {
+   "id": "6b1ee8704d8162bf8033ec7f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "buzz-aldrin",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1450,
+      "ate": ", en Glen Ri",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1930"
+     },
+     {
+      "pos": 2456,
+      "ate": ". El apodo B",
+      "depois": "nació en Glen Ridge, Nueva Jersey, en 1930"
+     },
+     {
+      "pos": 9353,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Glen Ridge, Nueva Jersey."
+     },
+     {
+      "pos": 13228,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1930\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0362d7bd492f9b2f7d42ae2321e5ab3c3be553cce61fcfa8c89921d2aa30462a"
+   }
+  },
+  {
+   "id": "6b1ee8704d8162bf8033ec7f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "buzz-aldrin",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1494,
+      "ate": ", à Glen Rid",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1930"
+     },
+     {
+      "pos": 2509,
+      "ate": ". Le surnom ",
+      "depois": "naquit à Glen Ridge, dans le New Jersey, en 1930"
+     },
+     {
+      "pos": 9566,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Glen Ridge, dans le New Jersey."
+     },
+     {
+      "pos": 13462,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1930\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5d89f02c7636ceb1f82db1a1c29b913b2e01a9634a75e061b13e801b2d3b748a"
+   }
+  },
+  {
+   "id": "6b24ea7bbe966d7d680985c5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "oleg-kononenko",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1442,
+      "ate": ", Chardzhou ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1964"
+     },
+     {
+      "pos": 8716,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Chardzhou, no Turcomenistão."
+     },
+     {
+      "pos": 12316,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1964\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "38f5f14d0735a280dd5ed7d0026eef9db4f1ea92964a97d59355e3bfafaef28f"
+   }
+  },
+  {
+   "id": "6b24ea7bbe966d7d680985c5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "oleg-kononenko",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1404,
+      "ate": ", Chardzhou ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1964"
+     },
+     {
+      "pos": 8678,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Chardzhou, Turkmenistan."
+     },
+     {
+      "pos": 12226,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1964\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "38cc207e41fe929015de78f595d8f5536113d8a2496084742fd4bbea1afac51b"
+   }
+  },
+  {
+   "id": "6b24ea7bbe966d7d680985c5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "oleg-kononenko",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1479,
+      "ate": ", Chardzhou ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1964"
+     },
+     {
+      "pos": 8948,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Chardzhou, Turkmenistán."
+     },
+     {
+      "pos": 12615,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1964\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "29eb000bcf1944a367003ea40074955ebadc051eee088ba727138750159e19ee"
+   }
+  },
+  {
+   "id": "6b24ea7bbe966d7d680985c5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "oleg-kononenko",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1486,
+      "ate": ", Tchardjou ",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1964"
+     },
+     {
+      "pos": 9212,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Tchardjou, au Turkménistan."
+     },
+     {
+      "pos": 12952,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1964\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "d32f9e8ae7731112904fa9a315c7329c407d43a721620357e1db0e9206697fb1"
+   }
+  },
+  {
+   "id": "6b0855d2b685dcb63cdf14d4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "valentina-tereshkova",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1313,
+      "ate": ", em Bolshoy",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1937"
+     },
+     {
+      "pos": 11394,
+      "ate": "  },  \"image",
+      "depois": "\"birthDate\": \"1937\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "c8cf84d2db6ade41f3c53ea1bceded4d3e104b9391647dd359e6a5bc1fec3253"
+   }
+  },
+  {
+   "id": "6b0855d2b685dcb63cdf14d4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "valentina-tereshkova",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1331,
+      "ate": ", in Bolshoy",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1937"
+     },
+     {
+      "pos": 11418,
+      "ate": "},\"image\":\"h",
+      "depois": "\"birthDate\":\"1937\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "1160775d60e8adefcdfc891c1c4059612c2932abe86f967cc58081ed6e606486"
+   }
+  },
+  {
+   "id": "6b0855d2b685dcb63cdf14d4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "valentina-tereshkova",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1342,
+      "ate": ", en Bolshoy",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1937"
+     },
+     {
+      "pos": 11674,
+      "ate": "},\"image\":\"h",
+      "depois": "\"birthDate\":\"1937\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "27aa3f9aba73cb9b7644678a9d240f7bf8a9054652ff21bcd9408854041afdb7"
+   }
+  },
+  {
+   "id": "6b0855d2b685dcb63cdf14d4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valentina-tereshkova",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1371,
+      "ate": ", à Bolchoïé",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1937"
+     },
+     {
+      "pos": 11940,
+      "ate": "  },  \"image",
+      "depois": "\"birthDate\": \"1937\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "06a097daf41a34e58d7a097f636fa3c2aa5ea26ed50852d10f2906c6d6099b57"
+   }
+  }
+ ]
+}

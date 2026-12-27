@@ -54,7 +54,7 @@ A frase acima do mapa promete a rota que não se mostra:
 | Carstensz | es | con el campo base, los picos vecinos y el recorrido del helicóptero desde Timika | con el campo base, los picos vecinos y la mina de Grasberg |
 | Carstensz | fr | avec le camp de base, les sommets voisins et le trajet de l’hélicoptère depuis Timika | avec le camp de base, les sommets voisins et la mine de Grasberg |
 
-**Sơn Đoòng, entrada exata (106.2875, 17.4569):** o `px:1` tira do que se vê, mas ela continua no código do `data-mm`, no `geo` do JSON-LD da página e na camada `mapa-cavernas`. Tirar dali é outra tarefa. Sugestão: usar a vila de Phong Nha, 106.3053, 17.6119.
+**Sơn Đoòng, entrada exata (coordenada retirada):** o `px:1` tira do que se vê, mas ela continua no código do `data-mm`, no `geo` do JSON-LD da página e na camada `mapa-cavernas`. Tirar dali é outra tarefa. Sugestão: usar a vila de Phong Nha, 106.3053, 17.6119.
 
 ## Desfazer
 Voltar `v90` para `v89` e `v146` para `v145` nos dois rodapés e publicar. Os textos do CMS voltam pela cópia salva.

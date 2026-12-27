@@ -1,0 +1,37 @@
+# Lote extra (26/12/2026): 10 guias de países em nível 3 dos EUA (Alberto, 21h59: SIM, com o aviso à vista) e segunda busca de sotano-de-las-golondrinas. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Para disparar a busca, copiar para ferramentas/fotos-guias/consultas/lote-06.txt (ver LEIA.md). Mudar as linhas de um guia refaz só esse guia.
+# Fotos SEM selo do Commons só vêm das 2 primeiras C: e das 3 primeiras B:. Por isso elas pedem assuntos diferentes; as outras só trazem foto com selo.
+# sotano: SEM categorias largas de propósito. No lote 5, "La Huasteca" e "Cascada de Tamul" encheram a lista e a caverna sumiu. Com menos de 25 candidatas, o script também procura num raio de 10 km da boca.
+cano-cristales
+C: Caño Cristales | Serranía de la Macarena | Macarenia
+B: Macarenia clavigera | La Macarena Meta | río Guayabero | Caño Cristales | Caño Cristales cascada | Serranía de la Macarena
+kaieteur-national-park
+C: Kaieteur Falls | Kaieteur National Park | Potaro River
+B: Anomaloglossus beebei | Kaieteur gorge | Potaro River Guyana | Kaieteur Falls | Rupicola rupicola | Brocchinia micrantha
+antigua-guatemala-and-lake-atitlan
+C: Lake Atitlán | Iximche | Antigua Guatemala | Arco de Santa Catalina, Antigua Guatemala
+B: Antigua Guatemala convento | Santiago Atitlán | San Juan La Laguna | Lago de Atitlán | Volcán de Fuego Antigua | Panajachel
+palenque
+C: Palace of Palenque | Temple of the Cross, Palenque | Palenque | Artefacts from Palenque
+B: Palenque Otulum | Misol-Há | Alouatta Palenque | Palenque Temple of the Sun | Palenque Chiapas | Palenque Palacio torre
+copan
+C: Copán | Museum of Maya Sculpture, Copán | Copán Ruinas | Stelae of Copán
+B: Copán ball court | Ara macao Copán | Copán Ruinas town | Copán stela | Rosalila Copán | Copán Altar Q
+amboseli-national-park
+C: Amboseli National Park | Birds of Amboseli National Park | Kilimanjaro from Amboseli National Park | Loxodonta africana in Amboseli National Park
+B: Amboseli swamp hippo | Balearica regulorum Amboseli | Amboseli zebra wildebeest | Amboseli elephants | Amboseli Kilimanjaro | Amboseli Phoeniconaias minor
+volcanoes-national-park
+C: Volcanoes National Park | Gorilla beringei beringei of Volcanoes National Park | Mount Bisoke | Mount Karisimbi
+B: Cercopithecus kandti | Bisoke crater lake | Musanze volcanoes | Gorilla beringei beringei Rwanda | Virunga Mountains Rwanda | Dian Fossey grave
+hunza-valley
+C: Baltit Fort | Attabad Lake | Passu Cones | Altit Fort
+B: Hussaini suspension bridge | Khunjerab Pass | Hunza autumn | Passu Cones | Karimabad Hunza | Rakaposhi Hunza
+macau
+C: Senado Square | A-Ma Temple | Guia Fortress | Historic Centre of Macau
+B: Coloane Macau | Taipa Houses Macau | Macau skyline night | Guia Lighthouse Macau | Hac Sa Beach | Mandarin's House Macau
+jebel-shams
+C: Jebel Shams | Wadi Ghul | Al Hamra, Oman | Misfat al Abriyeen
+B: Wadi Ghul Oman | Wadi Nakhr | Al Hamra Oman | Jebel Shams | Misfat al Abriyyin | Hajar Mountains Oman
+sotano-de-las-golondrinas
+C: Sótano de las Golondrinas | Sótano de las Huahuas
+B: Sótano de las Golondrinas | Golondrinas Aquismón | Cave of Swallows Mexico | sótano Aquismón | Hoya de las Guaguas | Streptoprocne zonaris Mexico

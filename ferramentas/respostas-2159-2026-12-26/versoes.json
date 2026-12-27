@@ -1,0 +1,79 @@
+[
+ {
+  "novo": "v1/livros/wasmos6-3.json",
+  "sai": "v1/livros/wasmos6-2.json",
+  "onde": "wasmosaicolivros-1.2.6.js",
+  "muda": "5 créditos do Socci",
+  "sha384": "sha384-+26t3D67czZgJxVtTXiOZVYb5z179WckpYe6njwtbFbSlMzwuh85DkreKzylbGoo"
+ },
+ {
+  "novo": "v1/legendas/wascredcards-15.json",
+  "sai": "v1/legendas/wascredcards-14.json",
+  "onde": "waslegendas-1.0.28.js",
+  "muda": "1 crédito do Socci (Green Pixel)",
+  "sha384": "sha384-WNLPy4L2ixj957etSFYsrsfTNWNceyil4B/HGiGZoSMTe/4GDjjAww9yVqnML2Zp"
+ },
+ {
+  "novo": "i18n/legendas/world_polar-route-3.json",
+  "sai": "i18n/legendas/world_polar-route-2.json",
+  "onde": "waslegendas-1.0.28.js",
+  "muda": "12 créditos do Socci (en e es)",
+  "sha384": "sha384-v0LBGtHjvZOk/ddFSuDFhaDtp46prgP86VnIpiWkQyOiopY8bVPuEMXdVxUEeKAv"
+ },
+ {
+  "novo": "v1/livros/wasmosaicolivros-1.2.6.js",
+  "sai": "v1/livros/wasmosaicolivros-1.2.5.js",
+  "onde": "livros-home-1.0.5.js",
+  "muda": "dados novos",
+  "sha384": "sha384-I/i006/FbWrlPm2k+OX+6qxucYhBDB6Y7Y0qsYFP7xi1lr2ME7ENttDWiviuHfKf"
+ },
+ {
+  "novo": "v1/home/livros-home-1.0.5.js",
+  "sai": "v1/home/livros-home-1.0.4.js",
+  "onde": "home, rodapé, <script id=\"was-livros-home-js\">",
+  "muda": "chama o mosaico novo",
+  "sha384": "sha384-4EYtsYlVreb/mILsE6KDi9kUAW2BK1szP1fG7t+5X3LF6vDs7uZSvBQW9ybYdKVF"
+ },
+ {
+  "novo": "v1/legendas/waslegendas-1.0.28.js",
+  "sai": "v1/legendas/waslegendas-1.0.27.js",
+  "onde": "script registrado waslegendas (site)",
+  "muda": "ordem do crédito na tela, dados novos, tradução com o texto antigo e o novo",
+  "sha384": "sha384-RO1E2kcLGGWDXPZRiWyzi+C6ajCp6un0dRQAoLw9F7+uTlIWGfqky0SdeHtIUOn+"
+ },
+ {
+  "novo": "v1/mapa-aventura/mapa-cavernas-v6.json",
+  "sai": "v1/mapa-aventura/mapa-cavernas-v5.json",
+  "onde": "mapa-aventura-v110.js (e os mini-mapas, na próxima versão deles)",
+  "muda": "Sơn Đoòng na vila de Phong Nha, com aviso, 4 línguas",
+  "sha384": "sha384-88zEFf908wYzzF/f5O2MG6AAjoqPc1SeKb7v8EyM2s77F2n7g1CIzYFFgtR3/zXm"
+ },
+ {
+  "novo": "v1/mapa-aventura/mapa-fauna-ativ-v6.json",
+  "sai": "v1/mapa-aventura/mapa-fauna-ativ-v5.json",
+  "onde": "mapa-aventura-v110.js (e os mini-mapas, na próxima versão deles)",
+  "muda": "o mesmo ponto na camada Atividades",
+  "sha384": "sha384-Rt3JkIptuwvgUwrIf3jWrJ474OyNKZcMZ2yhhCuUN0+i5OHTiya0FtWPdZCWsWDq"
+ },
+ {
+  "novo": "v1/mapa-aventura/mapa-aventura-v110.js",
+  "sai": "v1/mapa-aventura/mapa-aventura-v109.js",
+  "onde": "página Mapa da aventura (onde hoje está a v109)",
+  "muda": "camadas novas e aviso na ficha, 4 línguas",
+  "sha384": "sha384-hXNQdn/512RgcgRLtoBIGWX2PrmF077Jgu7aWu3VFgwUs48huzc/RsccRdNsGf07"
+ },
+ {
+  "novo": "v1/mini/parados/hang-son-doong-mapa-1.svg",
+  "sai": "lugar-mapa-son-doong.svg (Webflow)",
+  "onde": "CMS, guia hang-son-doong (fila respostas-2159-son-doong)",
+  "muda": "desenho sem a entrada",
+  "sha384": "sha384-frvmjTM/7RaqbiBzawfri3UH3BqgC0a5fypV76ecgrMq0aCefgSehlZm6IVDsUw6"
+ },
+ {
+  "novo": "v1/uma-foto/entrada-1.1.7.js",
+  "sai": "v1/uma-foto/entrada-1.1.6.js",
+  "onde": "página Uma foto, uma história, rodapé (página 64deae254b5dc28b31804315)",
+  "muda": "frase de abertura, 4 línguas",
+  "sha384": "sha384-8DMryPT2jy6vgVeommNjP/vzlRxe0+TBo1hGKohaMtPHUi216RPO84bjcItKR/Qk"
+ }
+]

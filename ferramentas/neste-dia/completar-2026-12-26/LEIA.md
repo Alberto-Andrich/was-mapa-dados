@@ -1,5 +1,5 @@
 # Neste dia: completar os 3 dias, conserto de datas e auditoria (26/12/2026)
-Pronto e testado numa cópia. **Nada foi aplicado em v1/.** Falta segunda leitura dos textos (`textos.py`) por outra pessoa.
+Pronto e testado numa cópia. **Nada foi aplicado em v1/.** Segunda leitura feita: `SEGUNDA-LEITURA.md` (o que mudou; onde este texto e ela divergirem, vale ela).
 
 ## Por que faltavam 3 dias
 - **08/10** chegou a 3 fatos em 15/12 e caiu para 2 em 24/12 (commit a56815f83): a morte de Isabella Bird estava no dia errado e foi para 07/10. A mudança estava certa; faltou repor o fato.
@@ -18,13 +18,13 @@ Pronto e testado numa cópia. **Nada foi aplicado em v1/.** Falta segunda leitur
 1. `git pull`; `python3 -B ferramentas/neste-dia/completar-2026-12-26/aplicar.py` (só mostra).
 2. Mesmo comando com `aplicar`. Grava `desfazer.json` nesta pasta: incluir no commit. Se um texto tiver mudado nesse meio-tempo, o programa para sem gravar nada.
 3. `cat ferramentas/neste-dia/completar-2026-12-26/fotos-commons.txt >> ferramentas/fotos-leves/commons-lista.txt`.
-4. `python3 -B ferramentas/neste-dia/completar-2026-12-26/auditoria.py`: deve dizer 1149 fatos e "nenhum" dia com menos de 3.
-5. Commit, push, registro em ENTRADAS-NO-SITE.md. Olhar nos dois temas, no celular e no computador: `/on-this-day#10-08`, `#11-13`, `#12-20`, `#12-26`, `#02-18`, `#02-22`, e um deles em `/fr`. As fotos não foram vistas (o Commons não abre daqui), só a ficha de cada uma. A de Tupaia e a de Macau já estão no site.
+4. `python3 -B ferramentas/neste-dia/completar-2026-12-26/auditoria.py`: deve dizer 1150 fatos e "nenhum" dia com menos de 3.
+5. Commit, push, registro em ENTRADAS-NO-SITE.md. Olhar nos dois temas, no celular e no computador: `/on-this-day#10-08`, `#11-13`, `#12-20`, `#12-26`, `#02-18`, `#02-22`, `#06-17`, `#07-26`, e um deles em `/fr`. As fotos não foram vistas (o Commons não abre daqui), só a ficha de cada uma. A de Tupaia e a de Macau já estão no site.
 6. O retrato de Mary Somerville (26/12) é de pé: conferir se o rosto não sai cortado na miniatura.
 
 Desfazer: `aplicar.py desfazer` (devolve só o que este lote mudou; ficam 6 nomes de links em francês, sem efeito).
 
-## Fatos novos (8) e fontes
+## Fatos novos (9) e fontes
 | Dia | Fato | Data: opções | Fontes | Foto |
 |---|---|---|---|---|
 | 08/10/1769 | Cook desembarca em Tūranganui-a-Kiwa; Tupaia intérprete (3 páginas da WAS) | 8/10 pela data civil a bordo; 9/10 no diário de Cook, contado de meio-dia a meio-dia; 9/10 também pelo calendário neozelandês de hoje (linha de data). Uma página da Wikipédia diz 7/10 | [NZHistory](https://nzhistory.govt.nz/culture/encounters/early-meetings), [Te Ara](https://teara.govt.nz/en/european-discovery-of-new-zealand/page-5), [Mackay, sobre as datas](https://nzetc.victoria.ac.nz/tm/scholarly/tei-MacHist-t1-body-d3-d8.html) | desenho de Tupaia, DP |
@@ -35,6 +35,7 @@ Desfazer: `aplicar.py desfazer` (devolve só o que este lote mudou; ficam 6 nome
 | 20/12/1999 | Portugal devolve Macau | meia-noite em Macau; ainda 19/12 no Brasil e em Portugal | [SCMP](https://www.scmp.com/news/china/article/3291215/macau-returns-china-1999-after-442-years-portuguese-rule-scmp-archive), [Wikipédia](https://en.wikipedia.org/wiki/Handover_of_Macau) | a do nosso guia de Macau |
 | 26/12/1780 | Nasce Mary Somerville (tapa a saída de 1982) | sem dúvida | [St Andrews](https://mathshistory.st-andrews.ac.uk/DNB/Somerville.html), [Physics Today](https://physicstoday.aip.org/news/mary-somerville), [Glasgow](https://gla.ac.uk/events/sciencefestival/community/monumental/marysomerville) | retrato de 1834, DP |
 | 18/02/1911 | Primeiro correio aéreo oficial, Índia (tapa a saída de Worsley) | sem dúvida | [Guinness](https://www.guinnessworldrecords.com/world-records/106718-first-airmail-flight), [governo da Índia](https://pib.gov.in/PressReleasePage.aspx?PRID=2104087) | forte de Allahabad, CC BY-SA 4.0 |
+| 26/07/1971 | Decola a Apollo 15 (tapa a saída de Drake; somado na segunda leitura) | sem dúvida | [NASA](https://www.nasa.gov/mission/apollo-15/), [Wikipédia](https://en.wikipedia.org/wiki/Apollo_15) | a que o fato de 30/07 já usa |
 
 ## Erros achados e já corrigidos no lote
 **Dia errado (2):** a primeira expedição do Brasil à Antártida partiu em **20/12/1982**, não 26/12, com um navio saindo do Rio e outro de Santos ([Revista do Clube Naval 1](https://portaldeperiodicos.marinha.mil.br/index.php/clubenaval/article/download/4001/4050/15464), [2](https://portaldeperiodicos.marinha.mil.br/index.php/clubenaval/article/download/4002/4049/15462)). Frank Worsley nasceu em **22/02**, não 18/02 ([Te Ara](https://teara.govt.nz/en/biographies/3w28/worsley-frank-arthur)). O nosso próprio texto longo já dizia as datas certas.

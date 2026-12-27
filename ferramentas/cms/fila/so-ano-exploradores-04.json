@@ -1,0 +1,566 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b24783ab5f136a55a74d72e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alan-eustace",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 7492,
+      "ate": " outras font",
+      "depois": "O ano de nascimento: a Wikipédia em inglês dá 1956;"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "673772c9201306e97c3aedff21488cb49da4b12428fbe5714577524e4752596e"
+   }
+  },
+  {
+   "id": "6b24783ab5f136a55a74d72e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alan-eustace",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 7338,
+      "ate": " other sourc",
+      "depois": "The year of birth: English Wikipedia gives 1956;"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "6783b9797434f12eb919dc6830e53946d0f4ea72bd1284259d4831be2404cacb"
+   }
+  },
+  {
+   "id": "6b24783ab5f136a55a74d72e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alan-eustace",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 7605,
+      "ate": " otras fuent",
+      "depois": "El año de nacimiento: la Wikipedia en inglés da 1956;"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "321645494fc20db319a989dbacc81b1069aeb99f6f2ac88223086872bbaeb603"
+   }
+  },
+  {
+   "id": "6b24783ab5f136a55a74d72e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alan-eustace",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 7896,
+      "ate": " ; d’autres ",
+      "depois": "L’année de naissance : Wikipédia en anglais indique 1956"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "057ab3eb6d30d87a8543954b1ca1ae3ed2205775517e503300773dc2446ec25e"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bertrand-piccard",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1280,
+      "ate": ", em Lausann",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1958"
+     },
+     {
+      "pos": 2330,
+      "ate": ", em Lausann",
+      "depois": "nasceu em 1958"
+     },
+     {
+      "pos": 10779,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Lausanne."
+     },
+     {
+      "pos": 14483,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1958\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "8426a72660b83af79ebedd096f7d62b1510c7461e615c53782db55c89f7188f8"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bertrand-piccard",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1335,
+      "ate": ", in Lausann",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1958"
+     },
+     {
+      "pos": 2412,
+      "ate": " in Lausanne",
+      "depois": "was born in 1958"
+     },
+     {
+      "pos": 11067,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Lausanne."
+     },
+     {
+      "pos": 14764,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1958\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "66f84d7eafa99ff9678c136b33df717aefcf1b91c99ec5c685a7e4541de850b7"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bertrand-piccard",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1296,
+      "ate": ", en Lausana",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1958"
+     },
+     {
+      "pos": 2342,
+      "ate": " en Lausana.",
+      "depois": "nació en 1958"
+     },
+     {
+      "pos": 11027,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Lausana."
+     },
+     {
+      "pos": 14797,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1958\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "d66f83f34fe309d9c45fccc9f20a6a25c4f266ea7e72e2c82df34427fff14f2d"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bertrand-piccard",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1322,
+      "ate": ", à Lausanne",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1958"
+     },
+     {
+      "pos": 2408,
+      "ate": " à Lausanne.",
+      "depois": "est né en 1958"
+     },
+     {
+      "pos": 11204,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Lausanne."
+     },
+     {
+      "pos": 15008,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1958\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "6fc4751b7d5d8e3b4b6f40e97e1dd9b4e81d53e04f48a94e9da401c27592672a"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "brian-jones",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1263,
+      "ate": ", em Bristol",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1947"
+     },
+     {
+      "pos": 2211,
+      "ate": ", em Bristol",
+      "depois": "nasceu em 1947"
+     },
+     {
+      "pos": 9359,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Bristol."
+     },
+     {
+      "pos": 12717,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1947\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "b015ce2682fa82ebd9e351becebc2b4d87c05e7751d35387751c1d8d4dfe679a"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "brian-jones",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1261,
+      "ate": ", in Bristol",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1947"
+     },
+     {
+      "pos": 2254,
+      "ate": " in Bristol ",
+      "depois": "was born in 1947"
+     },
+     {
+      "pos": 9507,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Bristol."
+     },
+     {
+      "pos": 12875,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1947\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "986c9c4579b1388b0b9768dafb10fd3ec30ba568d997d6a97974fc025d0237ab"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "brian-jones",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1285,
+      "ate": ", en Bristol",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1947"
+     },
+     {
+      "pos": 2250,
+      "ate": " en Bristol ",
+      "depois": "nació en 1947"
+     },
+     {
+      "pos": 9732,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Bristol."
+     },
+     {
+      "pos": 13171,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1947\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "1e65a381f1b502c3d371df36f00022fd327db761101a6b9ede583e9b6687337e"
+   }
+  },
+  {
+   "id": "6b252a84deeb1b0d9b4c3fc8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "brian-jones",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1260,
+      "ate": ", à Bristol ",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1947"
+     },
+     {
+      "pos": 2227,
+      "ate": " à Bristol e",
+      "depois": "est né en 1947"
+     },
+     {
+      "pos": 9790,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Bristol."
+     },
+     {
+      "pos": 13257,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1947\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "d97a72b136fdce491ef738e7fbeffffd9f449c96f9288f02f80f59ca38090caf"
+   }
+  },
+  {
+   "id": "6b0855e7a933b1c79e1d4e83",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sylvia-earle",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1208,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>Gibbstown, Nova Jersey, Estados Unidos, 1935"
+     },
+     {
+      "pos": 8675,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Gibbstown, Nova Jersey."
+     },
+     {
+      "pos": 12192,
+      "ate": ",    \"jobTit",
+      "depois": "\"birthDate\": \"1935\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "af88e0fe037ce2bc0241ea75965f7982d2013388880021eb57c550aed6d2cf2b"
+   }
+  },
+  {
+   "id": "6b0855e7a933b1c79e1d4e83",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sylvia-earle",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1170,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>Gibbstown, New Jersey, United States, 1935"
+     },
+     {
+      "pos": 8516,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Gibbstown, New Jersey."
+     },
+     {
+      "pos": 11960,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1935\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "94cd00672c5d8d7f4db3787f69a61177b607076327f810a4b37a176ba5ec82ea"
+   }
+  },
+  {
+   "id": "6b0855e7a933b1c79e1d4e83",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sylvia-earle",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1234,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>Gibbstown, Nueva Jersey, Estados Unidos, 1935"
+     },
+     {
+      "pos": 8916,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Gibbstown, Nueva Jersey."
+     },
+     {
+      "pos": 12484,
+      "ate": ",\"jobTitle\":",
+      "depois": "\"birthDate\":\"1935\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "74f1d88216ca4e2d7d9432f358cf24c2581b9de5a14fbdaeca7809a62498118c"
+   }
+  },
+  {
+   "id": "6b0855e7a933b1c79e1d4e83",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sylvia-earle",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1232,
+      "ate": "</div><div class='dw-fact-l",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>Gibbstown, New Jersey, États-Unis, 1935"
+     },
+     {
+      "pos": 9077,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Gibbstown, dans le New Jersey."
+     },
+     {
+      "pos": 12735,
+      "ate": ",    \"jobTit",
+      "depois": "\"birthDate\": \"1935\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "92539ba92ad6c02e5246f1ffd42c3724fb95ff7bff38e707f9bb8b6b1d84b8a6"
+   }
+  },
+  {
+   "id": "6b2279fbf058631b837b2ed5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "victor-vescovo",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1174,
+      "ate": ", em Dallas ",
+      "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1966"
+     },
+     {
+      "pos": 8385,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nasce em Dallas, no Texas."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "c5c4faa5935c78abe9c316353d9c007c2df6810fc4f9c84b6d3668df52a38c5c"
+   }
+  },
+  {
+   "id": "6b2279fbf058631b837b2ed5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "victor-vescovo",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1375,
+      "ate": ", in Dallas ",
+      "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1966"
+     },
+     {
+      "pos": 8615,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Born in Dallas, Texas."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "e927ebe048e413a69129e9ed1696ac79590701f8e0110c78a2ae9babaab8ddcd"
+   }
+  },
+  {
+   "id": "6b2279fbf058631b837b2ed5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "victor-vescovo",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1422,
+      "ate": ", en Dallas ",
+      "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1966"
+     },
+     {
+      "pos": 8832,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Nace en Dallas, Texas."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "9e2518c9139fabde8ac6fee6c08b2e5dc86df0a40bba2b50accc4b01fed4f111"
+   }
+  },
+  {
+   "id": "6b2279fbf058631b837b2ed5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "victor-vescovo",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1418,
+      "ate": ", à Dallas (",
+      "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1966"
+     },
+     {
+      "pos": 8962,
+      "ate": "</div></div>",
+      "depois": "<div class='dw-tl-t'>Naît à Dallas, au Texas."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "a3331739c48317a4587d9e640658c65b484e674032e8887b48f82df7a0fdbe57"
+   }
+  }
+ ]
+}

@@ -7,9 +7,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "citadelle-laferriere",
    "lingua": "pt",
-   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
    "antes_sha256": {
-    "corpo": "5ac7e788b7b9c9985141168af79ca49c5de32c7126abf861e8d4d2ce35ef4f9b"
+    "corpo": "7cc086d43d310b59b1be56d23f456f704adce586165d65edecd0f7e5cf82550c"
    },
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -38,9 +38,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "citadelle-laferriere",
    "lingua": "en",
-   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
    "antes_sha256": {
-    "corpo": "af60069bb95b3acd0fe9c2c37e84abd796ceea60db649436a5c9be2093f7c7ff"
+    "corpo": "76f8e1b8313fb2566b88160d6bcd4b35bac0da1df3babd452835aec795d704bb"
    },
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -69,9 +69,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "citadelle-laferriere",
    "lingua": "es",
-   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
    "antes_sha256": {
-    "corpo": "eb977e36b83f043f1b6ed9efdc35ff9cb026084adf544f0ac4ddee356f5ad691"
+    "corpo": "288b33e16decdc3e6620939c4eadb27ba5bf65602bdc49ad2c3a4db62148622d"
    },
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -100,9 +100,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "citadelle-laferriere",
    "lingua": "fr",
-   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "base": "trafego-corpos-otimiza-2026-12-22-0144/6b0837c81c01a8c7356ac72e",
    "antes_sha256": {
-    "corpo": "ead0cfd22c93204e1c2e7fad0aecf5af7e1a8153daed8d2fdb84a75b466992ef"
+    "corpo": "e4dc7c98224ca2370f63c77b45697cf1ad10e4d588a55647ca1e8bdce4619ec7"
    },
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"

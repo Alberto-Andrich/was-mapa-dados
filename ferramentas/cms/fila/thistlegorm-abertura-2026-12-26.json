@@ -1,0 +1,101 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b08561cb5c58cdaf4ca77e9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ss-thistlegorm",
+   "lingua": "pt",
+   "fieldData": {
+    "foto-principal": null,
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+   },
+   "trocas": [
+    {
+     "antes": "<figure class=\"ds-hero\"><img fetchpriority=\"high\" decoding=\"async\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-960.webp 960w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp 1600w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg\" onerror=\"this.onerror=null;this.removeAttribute('srcset');this.src=this.dataset.orig\" alt=\"Mergulhadores nadando sobre o casco do Thistlegorm coberto de corais, em água azul\" class=\"ds-hero-img\"><figcaption class=\"dw-cap\">Mergulhadores sobre o casco do Thistlegorm, no fundo do Mar Vermelho. Foto: Mike Fox (Schröckenfuchs), CC0, via <a href=\"https://commons.wikimedia.org/wiki/File:Thistlegorm_wrack4.png\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>",
+     "depois": "<figure class=\"ds-hero\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-800.webp 800w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp 1500w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" alt=\"Quatro mergulhadores, vistos de costas, descem entre partes do casco do Thistlegorm cobertas de corais, em água azul\" class=\"ds-hero-img\" style=\"object-position:61% 43%\" fetchpriority=\"high\" decoding=\"async\"><figcaption class=\"dw-cap\">Quatro mergulhadores descem até o Thistlegorm, no fundo do Mar Vermelho. Foto: Gustavo Gerdel, CC BY-SA 4.0 (cor ajustada pela WAS), via <a href=\"https://commons.wikimedia.org/wiki/File:Descendiendo_al_Thistlegorm.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>"
+    },
+    {
+     "antes": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    },
+    {
+     "antes": "o mais famoso do Mar Vermelho\",\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "o mais famoso do Mar Vermelho\",\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "6b08561cb5c58cdaf4ca77e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ss-thistlegorm",
+   "lingua": "en",
+   "fieldData": {
+    "foto-principal": null,
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+   },
+   "trocas": [
+    {
+     "antes": "<figure class='ds-hero'><img fetchpriority=\"high\" decoding=\"async\" src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' alt='Divers swimming over the coral-covered hull of the Thistlegorm in blue water' class='ds-hero-img' loading='lazy'><figcaption class='dw-cap'>Divers above the hull of the Thistlegorm, on the floor of the Red Sea. Photo: Mike Fox (Schröckenfuchs), CC0, via <a href='https://commons.wikimedia.org/wiki/File:Thistlegorm_wrack4.png' class='dw-link' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure>",
+     "depois": "<figure class=\"ds-hero\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-800.webp 800w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp 1500w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" alt=\"Four divers, seen from behind, descend between coral-covered sections of the Thistlegorm’s hull in blue water\" class=\"ds-hero-img\" style=\"object-position:61% 43%\" fetchpriority=\"high\" decoding=\"async\"><figcaption class=\"dw-cap\">Four divers descend to the Thistlegorm, on the floor of the Red Sea. Photo: Gustavo Gerdel, CC BY-SA 4.0 (color adjusted by WAS), via <a href=\"https://commons.wikimedia.org/wiki/File:Descendiendo_al_Thistlegorm.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>"
+    },
+    {
+     "antes": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    },
+    {
+     "antes": "e Red Sea's most famous wreck\",\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "e Red Sea's most famous wreck\",\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "6b08561cb5c58cdaf4ca77e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ss-thistlegorm",
+   "lingua": "es",
+   "fieldData": {
+    "foto-principal": null,
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+   },
+   "trocas": [
+    {
+     "antes": "<figure class='ds-hero'><img fetchpriority=\"high\" decoding=\"async\" src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' alt='Buzos nadando sobre el casco del Thistlegorm cubierto de corales, en agua azul' class='ds-hero-img' loading='lazy'><figcaption class='dw-cap'>Buzos sobre el casco del Thistlegorm, en el fondo del mar Rojo. Foto: Mike Fox (Schröckenfuchs), CC0, via <a href='https://commons.wikimedia.org/wiki/File:Thistlegorm_wrack4.png' class='dw-link' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure>",
+     "depois": "<figure class=\"ds-hero\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-800.webp 800w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp 1500w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" alt=\"Cuatro buzos, vistos de espaldas, descienden entre partes del casco del Thistlegorm cubiertas de corales, en agua azul\" class=\"ds-hero-img\" style=\"object-position:61% 43%\" fetchpriority=\"high\" decoding=\"async\"><figcaption class=\"dw-cap\">Cuatro buzos descienden hasta el Thistlegorm, en el fondo del mar Rojo. Foto: Gustavo Gerdel, CC BY-SA 4.0 (color ajustado por la WAS), via <a href=\"https://commons.wikimedia.org/wiki/File:Descendiendo_al_Thistlegorm.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>"
+    },
+    {
+     "antes": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    },
+    {
+     "antes": "pecio más famoso del mar Rojo\",\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "pecio más famoso del mar Rojo\",\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    }
+   ]
+  },
+  {
+   "id": "6b08561cb5c58cdaf4ca77e9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ss-thistlegorm",
+   "lingua": "fr",
+   "fieldData": {
+    "foto-principal": null,
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+   },
+   "trocas": [
+    {
+     "antes": "<figure class=\"ds-hero\"><img fetchpriority=\"high\" decoding=\"async\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-960.webp 960w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp 1600w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01-1600.webp\" data-orig=\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg\" onerror=\"this.onerror=null;this.removeAttribute('srcset');this.src=this.dataset.orig\" alt=\"Des plongeurs nageant au-dessus de la coque du Thistlegorm couverte de coraux, dans une eau bleue\" class=\"ds-hero-img\"><figcaption class=\"dw-cap\">Des plongeurs au-dessus de la coque du Thistlegorm, au fond de la mer Rouge. Photo&nbsp;: Mike Fox (Schröckenfuchs), CC0, via <a href=\"https://commons.wikimedia.org/wiki/File:Thistlegorm_wrack4.png\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>",
+     "depois": "<figure class=\"ds-hero\"><img src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp\" srcset=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-800.webp 800w, https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp 1500w\" sizes=\"(max-width: 1440px) 96vw, 1380px\" alt=\"Quatre plongeurs, vus de dos, descendent entre des parties de la coque du Thistlegorm couvertes de coraux, dans une eau bleue\" class=\"ds-hero-img\" style=\"object-position:61% 43%\" fetchpriority=\"high\" decoding=\"async\"><figcaption class=\"dw-cap\">Quatre plongeurs descendent vers le Thistlegorm, au fond de la mer Rouge. Photo&nbsp;: Gustavo Gerdel, CC BY-SA 4.0 (couleurs ajustées par la WAS), via <a href=\"https://commons.wikimedia.org/wiki/File:Descendiendo_al_Thistlegorm.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.</figcaption></figure>"
+    },
+    {
+     "antes": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": "tude\":27.81,\"longitude\":33.92},\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    },
+    {
+     "antes": " plus célèbre de la mer Rouge\",\"image\":\"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b10db96192dd34a2e3deb29_6b10db79192dd34a2e3ddc55_thistlegorm-gal-01.jpeg",
+     "depois": " plus célèbre de la mer Rouge\",\"image\":\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp"
+    }
+   ]
+  }
+ ]
+}
