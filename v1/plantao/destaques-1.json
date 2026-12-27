@@ -1,6 +1,58 @@
 {
  "destaques": [
   {
+   "slug": "baffin-island-loop-ski-foot-packraft",
+   "ligado": false,
+   "noAr": false,
+   "pendencias": [
+    "aprovação do Alberto",
+    "foto de capa (foto, foco, alt e crédito nas 4 línguas)",
+    "revisão dos textos en, es e fr deste cartão",
+    "página publicada nas 4 línguas"
+   ],
+   "data": "2026-12-27T12:00:00-03:00",
+   "cats": [
+    "aventura",
+    "terra"
+   ],
+   "notas": [
+    "861bf1f32e"
+   ],
+   "foto": "",
+   "foco": "50% 50%",
+   "revisor": "",
+   "t": {
+    "pt": {
+     "assunto": "Aventura no Ártico",
+     "titulo": "Em volta de Baffin, com o barco na mochila",
+     "resumo": "Os americanos Caleb McDaniels, de 25 anos, e Henry Penfold, de 22, fecharam em 145 dias um circuito de 3.262 km pela quinta maior ilha do mundo, de esqui, a pé e em botes infláveis.",
+     "alt": "",
+     "credito": ""
+    },
+    "en": {
+     "assunto": "Arctic adventure",
+     "titulo": "Around Baffin with a boat in the backpack",
+     "resumo": "Americans Caleb McDaniels, 25, and Henry Penfold, 22, closed a 3,262 km loop of the world’s fifth-largest island in 145 days, on skis, on foot and in inflatable boats.",
+     "alt": "",
+     "credito": ""
+    },
+    "es": {
+     "assunto": "Aventura en el Ártico",
+     "titulo": "Alrededor de Baffin, con el barco en la mochila",
+     "resumo": "Los estadounidenses Caleb McDaniels, de 25 años, y Henry Penfold, de 22, cerraron en 145 días un circuito de 3.262 km por la quinta isla más grande del mundo, con esquís, a pie y en botes inflables.",
+     "alt": "",
+     "credito": ""
+    },
+    "fr": {
+     "assunto": "Aventure en Arctique",
+     "titulo": "Autour de Baffin, le bateau dans le sac à dos",
+     "resumo": "Les Américains Caleb McDaniels, 25 ans, et Henry Penfold, 22 ans, ont bouclé en 145 jours un circuit de 3 262 km sur la cinquième plus grande île du monde, à ski, à pied et en bateau gonflable.",
+     "alt": "",
+     "credito": ""
+    }
+   }
+  },
+  {
    "slug": "saqqara-khaemwaset",
    "data": "2026-12-24T12:00:00-03:00",
    "cats": [
