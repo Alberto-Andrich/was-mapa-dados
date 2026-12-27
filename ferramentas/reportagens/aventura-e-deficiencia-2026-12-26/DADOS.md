@@ -3,10 +3,10 @@
 ## Busca (SEO)
 | Língua | Título (até 60) | Descrição (até 155) |
 |---|---|---|
-| pt | Aventura e deficiência: direito, ciência e como começar | Trilha, mergulho, surfe e montanha com deficiência, autismo ou síndrome de Down: o que a ciência sabe, as barreiras e como começar com segurança. |
 | en | Adventure and disability: rights, science, first steps | Hiking, diving, surfing and climbing for disabled and autistic people and people with Down syndrome: the evidence, the barriers and how to start safely. |
-| es | Aventura y discapacidad: derechos, ciencia y cómo empezar | Senderismo, buceo, surf y montaña con discapacidad, autismo o síndrome de Down: qué dice la ciencia, qué barreras hay y cómo empezar con seguridad. |
 | fr | Aventure et handicap : droits, science et premiers pas | Randonnée, plongée, surf et montagne avec un handicap, l’autisme ou la trisomie 21 : ce que dit la science, les obstacles et comment débuter. |
+| es | Aventura y discapacidad: derechos, ciencia y cómo empezar | Senderismo, buceo, surf y montaña con discapacidad, autismo o síndrome de Down: qué dice la ciencia, qué barreras hay y cómo empezar con seguridad. |
+| pt | Aventura e deficiência: direito, ciência e como começar | Trilha, mergulho, surfe e montanha com deficiência, autismo ou síndrome de Down: o que a ciência sabe, as barreiras e como começar com segurança. |
 
 - **Slug:** `adventure-and-disability`
 - **Coleção e endereço:** a decidir com o Alberto (ver PERGUNTAS.md).
