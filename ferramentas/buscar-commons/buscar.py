@@ -21,7 +21,7 @@ for q in [l.strip() for l in open(os.path.join(D, 'consultas.txt'), encoding='ut
     for p in (d.get('query', {}).get('pages', {}) or {}).values():
         ii = (p.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
         lic = (m.get('LicenseShortName') or {}).get('value', '')
-        if not OK.search(lic.strip()) or ii.get('width', 0) < 1200: continue
+        if not OK.search(lic.strip()) or ii.get('width', 0) < 1200: print('fora:', p['title'], '|', lic, '|', ii.get('width'), 'x', ii.get('height'), '|', re.sub('<[^>]+>', '', (m.get('Artist') or {}).get('value', ''))[:60]); continue
         k = hashlib.md5(p['title'].encode()).hexdigest()[:10]
         try: open(os.path.join(D, 'mini', k + '.jpg'), 'wb').write(get(ii['thumburl'])); time.sleep(1)
         except Exception as e: print('mini', e); continue
