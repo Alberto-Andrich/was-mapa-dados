@@ -1,9 +1,10 @@
 {
- "at": "2026-12-26T15:55:12Z",
+ "at": "2026-12-27T07:50:02Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 0,
+ "hoje": 6,
  "dias": {
+  "2026-12-27": 6,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -16,10 +17,57 @@
   "2026-12-17": 33,
   "2026-12-16": 39,
   "2026-12-15": 30,
-  "2026-12-14": 34,
-  "2026-12-13": 136
+  "2026-12-14": 34
  },
  "itens": [
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Terra de Francisco José",
+   "link": "https://was-mirror.webflow.io/destinations/franz-josef-land",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Manpupuner",
+   "link": "https://was-mirror.webflow.io/destinations/manpupuner",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Península de Yamal",
+   "link": "https://was-mirror.webflow.io/destinations/yamal-peninsula",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Delta do Lena",
+   "link": "https://was-mirror.webflow.io/destinations/lena-delta",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Cratera de Batagaika",
+   "link": "https://was-mirror.webflow.io/destinations/batagaika-crater",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Oymyakon",
+   "link": "https://was-mirror.webflow.io/destinations/oymyakon",
+   "publicado": false
+  },
   {
    "t": "2026-12-25T12:00-03:00",
    "hora": false,
@@ -290,54 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Fanny Bullock Workman",
    "link": "https://was-mirror.webflow.io/explorers/fanny-bullock-workman",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Isabella Bird",
-   "link": "https://was-mirror.webflow.io/explorers/isabella-bird",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Bessie Coleman",
-   "link": "https://was-mirror.webflow.io/explorers/bessie-coleman",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ynés Mexía",
-   "link": "https://was-mirror.webflow.io/explorers/ynes-mexia",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Galmahra",
-   "link": "https://was-mirror.webflow.io/explorers/jackey-jackey",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Teodoro Sampaio",
-   "link": "https://was-mirror.webflow.io/explorers/teodoro-sampaio",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Hasekura Tsunenaga",
-   "link": "https://was-mirror.webflow.io/explorers/hasekura-tsunenaga",
    "publicado": false
   }
  ]
