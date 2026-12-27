@@ -5,12 +5,12 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | Item | Lote | Situação |
 |---|---|---|
 | scott | 1 | pronto |
-| nilo | 1 | em conferência |
+| nilo | 1 | pronto |
 | machupicchu | 1 | em conferência |
 | evolucao | 1 | pronto |
 | voltaaomundo | 2 | escrevendo |
 | pirireis | 2 | escrevendo |
-| gusmao | 2 | na fila |
+| gusmao | 2 | escrevendo |
 | cerrotorre | 2 | na fila |
 | mapavinland | 3 | na fila |
 | primeirosamericanos | 3 | na fila |
@@ -46,3 +46,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h26: decisão: foto só com licença clara. Ficam fora "sem restrições conhecidas", foto de obra recente e foto de foto alheia.
 - 27/12 12h27: scott: segunda leitura feita por F, veredito PODE. Caiu a frase sem segunda fonte sobre os cães; a conta do One Ton agora aparece como conta da WAS; o condutor é Dmitriy Girev (Canterbury Museum). Corpo com cerca de 800 palavras, um pouco acima do guia. Acusações a Meares lidas só em resumo e atribuídas a May.
 - 27/12 12h27: pirireis: escreve J.
+- 27/12 12h34: nilo: segunda leitura feita por G, veredito PODE. A nascente de 2006 passou a "em disputa", com os dois lados; entraram Nalubaale, baganda, basoga e Bunyoro; Stanley ganhou as datas de 1875; reserva da foto trocada por domínio público. Corpo com 769 palavras.
+- 27/12 12h34: gusmao: escreve K. O assistente J (pirireis) parou à espera de permissão do Alberto. Avisado.
