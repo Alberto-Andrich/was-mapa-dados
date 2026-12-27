@@ -4,11 +4,21 @@ Pronta e testada numa página simulada. Nada foi publicado, gravado no Webflow n
 **Não há fila do CMS.** As grandes reportagens são páginas fixas em `/world/`; não existe coleção delas, e coleção não entra nessa pasta. O caminho aqui é o de "O que fazemos" e `/lives`, de hoje: o texto mora no Worker, e o Webflow fica com o título, o SEO e poucas linhas. O "JSON de criação" é o da página.
 Endereço proposto: `/world/where-is-the-end-of-the-world`, igual nas 4 línguas.
 
+## Versão 1.0.1 (27/12, 16h30)
+A página já existe: `6b315ecd7763a844f1d0e099`, no espelho com a 1.0.0. Para passar à 1.0.1:
+1. Subir `v1/reportagens/fim-do-mundo/*1.0.1*` e `v1/leves-h/fim-do-mundo-chris-brown-mato-grosso-{1600,800}.webp` e esperar o Worker.
+2. Trocar o head e o footer da página pelos de `montagem/criar-pagina.json` (só muda o número).
+3. Se `corpos.js` já estiver em `worker/`, copiar de novo (aponta para 1.0.1).
+
+Mudou: cinco fotos novas (Bouvet em par, busto de Lenin, Chris Brown, praia da Trindade); o busto abre o capítulo 5 e a do Polo Norte desceu para o trecho do Ártico; Trindade abre o capítulo 9. No celular, as fotos baixam em 800 px.
+A de Chris Brown é recorte da vertical; o arquivo "-1600" tem 960 px de largura.
+**Desfazer:** head e footer de volta para 1.0.0; os arquivos continuam lá.
+
 ## Arquivos
 | Arquivo | O que é |
 |---|---|
-| `v1/reportagens/fim-do-mundo/corpo-1.0.0-{pt,en,es,fr}.html` | o corpo de cada língua, com JSON-LD |
-| `.../fim-do-mundo-1.0.0.js` e `.css`, `.../og-1.0.0.jpg` | carrega o corpo e o mapa; estilo; foto de compartilhamento |
+| `v1/reportagens/fim-do-mundo/corpo-1.0.1-{pt,en,es,fr}.html` | o corpo de cada língua, com JSON-LD |
+| `.../fim-do-mundo-1.0.1.js` e `.css`, `.../og-1.0.1.jpg` | carrega o corpo e o mapa; estilo; foto de compartilhamento |
 | `montagem/montar.py` | gera tudo. `rotulos.py`: SEO, quadro do Mike, legendas novas, cartões, data. `base.css` e `entra.js`: moldes |
 | `montagem/criar-pagina.json` | criação da página, head, footer e línguas |
 | `montagem/teste/{pt,en,es,fr}.html` | páginas de teste, com o lugar das fotos que faltam |

@@ -10,7 +10,7 @@
 
 ## Fotos
 8. Farol da Ilha dos Estados: a página do Commons diz que é a ilha. A placa não se lê na imagem.
-9. São Pedro e São Paulo, Ittoqqortoormiit e Concordia foram escolhidas na miniatura de 480 px: olhar a de 1600.
+9. RESOLVIDA (27/12, 16h20): São Pedro e São Paulo, Ittoqqortoormiit e Concordia vistas em 1600 px.
 
 ## No dia de publicar
 10. Reler os avisos da Rússia (EUA e Reino Unido) e a obra em São Pedro e São Paulo.

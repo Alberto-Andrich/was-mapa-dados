@@ -1,3 +1,4 @@
+import { comCorpo } from './corpos.js';
 import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma, confere, ABERTURA } from './porteiro.js';
 import { contaVisita, painel, ehDoPainel, entrada } from './contagem.js'; // 26/12/2026: visitas do site, ferramentas/painel-visitas-2026-12-26/LEIA.md
 import PAINEL_HTML from './painel-html.js';
@@ -251,7 +252,7 @@ export default {
     const url = new URL(req.url);
     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
       if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada });
-      const r = await porteiro(req, url, Date.now(), ctx, rss);
+      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss), url, env);  // 27/12: corpo das reportagens do Worker no código da página
       contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
       return r;
     }

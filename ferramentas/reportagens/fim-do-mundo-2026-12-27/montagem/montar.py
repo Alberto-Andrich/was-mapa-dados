@@ -11,7 +11,7 @@ A=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(A); R=os.path.ab
 sys.path[:0]=[A,F+'/info',R+'/ferramentas/fotos-leves']
 import gera; from commons import chave; from rotulos import *
 from PIL import Image
-VER='1.0.0'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.0.1'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 FOTOS={f['n']:f for f in json.load(open(F+'/fotos/fotos.json'))['fotos']}; MAPA=json.load(open(F+'/info/mapa.json'))
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
@@ -35,7 +35,9 @@ def inl(t,l):
     return re.sub(r'(?<![\w/])\*([^*<>]+?)\*(?!\w)',r'<em>\1</em>',t)
 def fig(l,src16,srcm,wm,wh,leg,alt,cred,pos,cls='',link=None,cedo=False,cont=False):
     c=f'<a href="{link}" target="_blank" rel="noopener">{E(cred,quote=False)}</a>' if link else E(cred,quote=False)
-    ss=f' srcset="{W}{srcm} {wm}w, {W}{src16} {wh[0]}w" sizes="{"(max-width:640px) 100vw, 480px" if "meia" in cls else "(max-width:1040px) 100vw, 1000px"}"' if srcm else ''
+    # celular: 60vw de propósito, para a tela de 3x pegar a de 800 px (2 pontos por pixel) e não a de 1600
+    larg='480px' if 'meia' in cls else '560px' if 'inteira' in cls else '700px' if 'quadrada' in cls else '(max-width:1040px) 100vw, 1000px'
+    ss=f' srcset="{W}{srcm} {wm}w, {W}{src16} {wh[0]}w" sizes="(max-width:640px) 60vw, {larg}"' if srcm else ''
     return (f'<figure class="wnfm-ft {cls}"><img src="{W}{src16}"{ss} width="{wh[0]}" height="{wh[1]}" alt="{E(alt)}"'
       +(' fetchpriority="high"' if cedo else ' loading="lazy" decoding="async"')+(f' style="object-position:{pos}"' if not cont else '')
       +f'><figcaption>{E(leg,quote=False)} <small>{c}</small></figcaption></figure>')
@@ -49,10 +51,10 @@ def foto(n,l,cls='',cedo=False,cont=False):
     if not os.path.exists(f'{R}/{b}-1600.webp'): return pend(f"foto {n}",f['arquivo'],l,cls)
     lg=BCP[l]; return fig(l,f'{b}-1600.webp',f'{b}-{m}.webp',m,tam(f'{b}-1600.webp'),f['legenda'][lg],f['alt'][lg],credito(f['autor'],f['licenca'],l),f['posicao'],cls,f['pagina'],cedo,cont)
 def nova(k,l,cls=''):
-    f=NOVAS[k]; b=f'v1/leves-h/{chave(f["arquivo"])}'
+    f=NOVAS[k]; b='v1/leves-h/'+(f.get('chave') or chave(f['arquivo']))
     if not os.path.exists(f'{R}/{b}-1600.webp'): return pend(k,f['arquivo'],l,cls,f['leg'][l],f['mini'])
     pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f['arquivo'].replace(' ','_'))
-    return fig(l,f'{b}-1600.webp',f'{b}-800.webp',800,tam(f'{b}-1600.webp'),f['leg'][l],f['alt'][l],credito(f['autor'],f['licenca'],l),f['pos'],cls,pg)
+    return fig(l,f'{b}-1600.webp',f'{b}-800.webp',tam(f'{b}-800.webp')[0],tam(f'{b}-1600.webp'),f['leg'][l],f['alt'][l],credito(f['autor'],f['licenca'],l),f['pos'],cls,pg)
 def pend(k,arq,l,cls,leg='',mini=''):
     """marca que só a página de teste mostra; sai do corpo publicado"""
     if (k,arq) not in faltam: faltam.append((k,arq))
@@ -95,7 +97,7 @@ def fr(h):
 def corpo(l):
     d=le(l); inf=pecas(l); o=[]; nav=[]; ult=None; Q=ROT[l]
     abre=lambda i,c='':o.append(f'<section id="{i}" class="wnfm-s{c}">'); aberto=False
-    P=re.split(r'\n\n+',d['corpo'])
+    P=re.split(r'\n\n+',d['corpo']); usos=[]; usa=usos.append
     for b in P:
         b=b.strip()
         if b.startswith('## '):
@@ -107,9 +109,10 @@ def corpo(l):
             if ult=='fim': o.append(foto(26,l))
         elif b.startswith('### '): o.append(f'<h3 class="wnfm-sb">{E(b[4:],quote=False)}</h3>')
         elif re.fullmatch(r'\*[^*]+\*',b):
-            o.append(f'<p class="wnfm-lu">{E(b[1:-1],quote=False)}</p>'); ab={'1':2,'2':4,'3':7,'4':11,'5':15,'7':18,'8':22}.get(ult)
+            o.append(f'<p class="wnfm-lu">{E(b[1:-1],quote=False)}</p>'); ab={'1':2,'2':4,'3':7,'4':11,'7':18,'8':22}.get(ult)
             if ab: o.append(foto(ab,l))
-            if ult=='9': o.append(nova('sps',l))
+            if ult=='5': o.append(nova('lenin',l))
+            if ult=='9': o.append(nova('trindade',l))
         elif b.startswith('[INFOGR'): o.append(inf[re.search(r'\d',b)[0]])
         elif b.startswith('[FICHA'): o.append(f'<aside class="wnfm-cx"><h3>{Q["antes"]}</h3>{lista(d["ficha"][re.search(r"[0-9]",b)[0]],l)}</aside>')
         elif b.startswith('[AVISO'): o.append(f'<aside class="wnfm-cx av"><p>{inl(d["russia"],l)}</p></aside>')
@@ -119,6 +122,10 @@ def corpo(l):
             assert not b.startswith('['+'MAPA') and not re.match(r'\[[A-ZÀ-Ú]{4}',b),b[:60]
             if not aberto: abre('inicio'); aberto=True; o.append(f'<p class="wnfm-k">{E(d["chapeu"],quote=False)}</p><p class="wnfm-lf">{inl(d["linha"],l)}</p>')
             o.append(f'<p>{inl(b,l)}</p>')
+            if ult=='1' and '1964' in b: usa('bouvet'); o.append('<div class="wnfm-par">'+nova('bouvet',l,'meia')+nova('focas',l,'meia')+'</div>')
+            if ult=='5' and 'Chris Brown' in b: usa('chris'); o.append(nova('chris',l,'meia retrato'))
+            if ult=='5' and 'Charcot' in b: usa('gelo'); o.append(foto(15,l))
+            if ult=='9' and '2006' in b: usa('sps'); o.append(nova('sps',l))
             if '/rapa-nui-easter-island)' in b: o.append(foto(5,l))
             if '/pico-da-neblina-national-park)' in b: o.append(foto(8,l))
             if ult=='3' and '2008' in b: o.append(foto(9,l))
@@ -128,6 +135,7 @@ def corpo(l):
                 g=MIKE_GELO; o.append(fig(l,g['src'],None,0,g['wh'],g['leg'][l],g['alt'][l],g['cred'][l],g['pos'],'',None)+quadro_mike(l))
             if 'San Juan de Salvamento' in b and '1884' in b: o.append(foto(19,l,'quadrada'))
             if '/nordkapp-north-cape)' in b: o.append(foto(20,l))
+    assert sorted(usos)==['bouvet','chris','gelo','sps'],(l,usos)
     if aberto: o.append('</section>')
     h=''.join(o).replace('@@PAR@@','<div class="wnfm-par">'+nova('ittoq',l,'meia')+nova('concordia',l,'meia')+'</div>')
     # o mapa fecha a abertura e vira seção própria
