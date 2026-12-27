@@ -1,0 +1,70 @@
+{
+ "colecao": "64deae254b5dc28b318043ce",
+ "aviso": "OPCIONAL: o Alberto não citou esta página; é a mesma altitude, na história \"Porta Aberta nas Alturas\". SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "pt",
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "d3b61294351965ba457f3a078d4551ad0be24b09dcf7dba7ea2af5bbc487ba07",
+    "historia": "a4a32a4b5c61c4ad654fae46541dd8cfca3c8b052ed57753e857fd57c07f101b",
+    "historia-html": "ceadfa8ffd2c751789a4f45479ab1824f13a68a1ddcdb3082c1c8f72d6f9d66f"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Em março de 2013, Alberto Andrich fotografou o cume do Aconcágua da porta aberta de um helicóptero de resgate, que atingiu 7.000 metros no voo.",
+    "historia": "<p>Foi em março de 2013 que vivi esta experiência, da qual nunca vou me esquecer. Estas são fotos aéreas do Monte Aconcágua e do seu entorno, feitas a partir do helicóptero de resgate que atingiu 7.000 metros de altitude durante o voo, de onde vimos o cume do Aconcágua, de 6.961 metros (por cima!).</p><p>Para mim, foi uma das experiências mais incríveis que já tive. Talvez eu seja, hoje, o único fotógrafo do mundo a ter fotos do Aconcágua feitas de frente para o cume, a partir da porta aberta de um helicóptero. Segundo o piloto, Horacio Freschi, fui a única pessoa que ele levou até lá para fotografar. Foi um momento crítico, pela dificuldade de respirar e pelo frio extremo (cerca de -20 °C). Para piorar, com a porta aberta, o fluxo de ar do rotor lançava sobre mim o ar congelante dos Andes. Em determinado momento, não consegui mover os dedos para ajustar a câmera, devido a um “quase congelamento” das minhas mãos.</p><p>Sempre que vejo as fotos dessa aventura, me lembro daquele momento mágico, cheio de tensão, adrenalina e arrebatamento.</p>",
+    "historia-html": "Foi em março de 2013 que vivi esta experiência, da qual nunca vou me esquecer. Estas são fotos aéreas do Monte Aconcágua e do seu entorno, feitas a partir do helicóptero de resgate que atingiu 7.000 metros de altitude durante o voo, de onde vimos o cume do Aconcágua, de 6.961 metros (por cima!). Para mim, foi uma das experiências mais incríveis que já tive. Talvez eu seja, hoje, o único fotógrafo do mundo a ter fotos do Aconcágua feitas de frente para o cume, a partir da porta aberta de um helicóptero. Segundo o piloto, Horacio Freschi, fui a única pessoa que ele levou até lá para fotografar. Foi um momento crítico, pela dificuldade de respirar e pelo frio extremo (cerca de -20 °C). Para piorar, com a porta aberta, o fluxo de ar do rotor lançava sobre mim o ar congelante dos Andes. Em determinado momento, não consegui mover os dedos para ajustar a câmera, devido a um “quase congelamento” das minhas mãos. Sempre que vejo as fotos dessa aventura, me lembro daquele momento mágico, cheio de tensão, adrenalina e arrebatamento."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "en",
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "03edef3e2387b6510b0ebbd2bfbcdf56a5c4f01dc217e1dfe1a3708428484ad4",
+    "historia": "6179c658e37322b6a8f68cd9f9bdc7476be2bb95bcddb6026faae1f5d62f1ed3",
+    "historia-html": "66f6a6cad036db9cbeedf8cff0a88daba46e22b1470d23451092007d70888541"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "In March 2013, Alberto Andrich photographed the summit of Aconcagua from the open door of a rescue helicopter that reached 7,000 meters in flight.",
+    "historia": "<p>It was in March 2013 that I lived this experience, one I will never forget. These are aerial photos of Mount Aconcagua and its surroundings, taken from the rescue helicopter that reached an altitude of 7,000 meters during the flight, from where we saw the summit of Aconcagua, at 6,961 meters (from above!).</p><p>For me, it was one of the most incredible experiences I have ever had. I may be, to this day, the only photographer in the world with photos of Aconcagua taken facing the summit from the open door of a helicopter. According to the pilot, Horacio Freschi, I was the only person he ever took there to take photographs. It was a critical moment, because of the difficulty in breathing and the extreme cold (around -20 °C). To make matters worse, with the door open, the rotor wash blasted the freezing Andean air right at me. At one point I couldn’t move my fingers to adjust the camera, because my hands were “almost frozen”.</p><p>Whenever I look at the photos from that adventure, I remember that magical moment, full of tension, adrenaline and rapture.</p>",
+    "historia-html": "It was in March 2013 that I lived this experience, one I will never forget. These are aerial photos of Mount Aconcagua and its surroundings, taken from the rescue helicopter that reached an altitude of 7,000 meters during the flight, from where we saw the summit of Aconcagua, at 6,961 meters (from above!). For me, it was one of the most incredible experiences I have ever had. I may be, to this day, the only photographer in the world with photos of Aconcagua taken facing the summit from the open door of a helicopter. According to the pilot, Horacio Freschi, I was the only person he ever took there to take photographs. It was a critical moment, because of the difficulty in breathing and the extreme cold (around -20 °C). To make matters worse, with the door open, the rotor wash blasted the freezing Andean air right at me. At one point I couldn’t move my fingers to adjust the camera, because my hands were “almost frozen”. Whenever I look at the photos from that adventure, I remember that magical moment, full of tension, adrenaline and rapture."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "es",
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "96ecc8dd04438afb6b6e6342e16429e16e043f5ed4d7fc8eb089d48f4f209716",
+    "historia": "1862afc382df80889844ca0b765556ac5c946392f01d0c33f217be0793adb241",
+    "historia-html": "949f608d97d6136dc6663df8fd69d6576cfda970dfb5d9f248dc55006e74e2d5"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En marzo de 2013, Alberto Andrich fotografió la cumbre del Aconcagua desde la puerta abierta de un helicóptero de rescate que alcanzó los 7.000 metros en vuelo.",
+    "historia": "<p>Fue en marzo de 2013 cuando viví esta experiencia, que nunca olvidaré. Estas son fotos aéreas del monte Aconcagua y sus alrededores, tomadas desde el helicóptero de rescate que alcanzó los 7.000 metros de altitud durante el vuelo, desde donde vimos la cumbre del Aconcagua, a 6.961 metros (¡desde arriba!).</p><p>Para mí, fue una de las experiencias más increíbles que he tenido. Quizá sea, hoy, el único fotógrafo del mundo con fotos del Aconcagua hechas de frente a la cumbre, desde la puerta abierta de un helicóptero. Según el piloto, Horacio Freschi, fui la única persona que él llevó hasta allí para fotografiar. Fue un momento crítico, por la dificultad para respirar y el frío extremo (unos -20 °C). Para colmo, con la puerta abierta, el flujo de aire del rotor lanzaba sobre mí el aire helado de los Andes. En un momento dado no pude mover los dedos para ajustar la cámara, por un “casi congelamiento” de las manos.</p><p>Cada vez que veo las fotos de aquella aventura, recuerdo ese momento mágico, lleno de tensión, adrenalina y éxtasis.</p>",
+    "historia-html": "Fue en marzo de 2013 cuando viví esta experiencia, que nunca olvidaré. Estas son fotos aéreas del monte Aconcagua y sus alrededores, tomadas desde el helicóptero de rescate que alcanzó los 7.000 metros de altitud durante el vuelo, desde donde vimos la cumbre del Aconcagua, a 6.961 metros (¡desde arriba!). Para mí, fue una de las experiencias más increíbles que he tenido. Quizá sea, hoy, el único fotógrafo del mundo con fotos del Aconcagua hechas de frente a la cumbre, desde la puerta abierta de un helicóptero. Según el piloto, Horacio Freschi, fui la única persona que él llevó hasta allí para fotografiar. Fue un momento crítico, por la dificultad para respirar y el frío extremo (unos -20 °C). Para colmo, con la puerta abierta, el flujo de aire del rotor lanzaba sobre mí el aire helado de los Andes. En un momento dado no pude mover los dedos para ajustar la cámara, por un “casi congelamiento” de las manos. Cada vez que veo las fotos de aquella aventura, recuerdo ese momento mágico, lleno de tensión, adrenalina y éxtasis."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "fr",
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "1076b10f1c63d6e3e839101dde65c68549d366f158ca5f104aef7cdcc1c49b5c",
+    "historia": "c09e0c06ab03bd4a7b2e4ec90e6a9ef68b7f37f1063e46ab3501484b9bcfe77e",
+    "historia-html": "573f5e78f1d171cf9026802d7d74ad44f0c57941f1dfcadab771f0b2666d96cd"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En mars 2013, Alberto Andrich a photographié le sommet de l’Aconcagua par la porte ouverte d’un hélicoptère de secours qui a atteint 7 000 m en vol.",
+    "historia": "<p>C’est en mars 2013 que j’ai vécu cette expérience, que je n’oublierai jamais. Voici des photos aériennes du mont Aconcagua et de ses environs, prises depuis l’hélicoptère de secours qui a atteint 7 000 mètres d’altitude pendant le vol, d’où nous avons vu le sommet de l’Aconcagua, à 6 961 mètres (d’en haut !).</p><p>Pour moi, ce fut l’une des expériences les plus incroyables de ma vie. Je suis peut-être, aujourd’hui, le seul photographe au monde à avoir des photos de l’Aconcagua prises face au sommet, depuis la porte ouverte d’un hélicoptère. Selon le pilote, Horacio Freschi, je suis la seule personne qu’il ait emmenée jusque-là pour photographier. Le moment était critique, à cause de la difficulté à respirer et du froid extrême (environ -20 °C). Pour ne rien arranger, avec la porte ouverte, le souffle du rotor projetait sur moi l’air glacial des Andes. À un moment donné, je n’ai plus réussi à bouger les doigts pour régler l’appareil : mes mains étaient « presque gelées ».</p><p>Chaque fois que je revois les photos de cette aventure, je repense à ce moment magique, plein de tension, d’adrénaline et d’exaltation.</p>",
+    "historia-html": "C’est en mars 2013 que j’ai vécu cette expérience, que je n’oublierai jamais. Voici des photos aériennes du mont Aconcagua et de ses environs, prises depuis l’hélicoptère de secours qui a atteint 7 000 mètres d’altitude pendant le vol, d’où nous avons vu le sommet de l’Aconcagua, à 6 961 mètres (d’en haut !). Pour moi, ce fut l’une des expériences les plus incroyables de ma vie. Je suis peut-être, aujourd’hui, le seul photographe au monde à avoir des photos de l’Aconcagua prises face au sommet, depuis la porte ouverte d’un hélicoptère. Selon le pilote, Horacio Freschi, je suis la seule personne qu’il ait emmenée jusque-là pour photographier. Le moment était critique, à cause de la difficulté à respirer et du froid extrême (environ -20 °C). Pour ne rien arranger, avec la porte ouverte, le souffle du rotor projetait sur moi l’air glacial des Andes. À un moment donné, je n’ai plus réussi à bouger les doigts pour régler l’appareil : mes mains étaient « presque gelées ». Chaque fois que je revois les photos de cette aventure, je repense à ce moment magique, plein de tension, d’adrénaline et d’exaltation."
+   }
+  }
+ ]
+}

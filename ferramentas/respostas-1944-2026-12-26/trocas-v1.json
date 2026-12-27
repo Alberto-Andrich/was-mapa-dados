@@ -1,0 +1,294 @@
+[
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 1,
+  "antes": "Onde Waldemar nasceu, em \\d{1,2} de [a-zç]+ de 1966\\.",
+  "depois": "Onde Waldemar nasceu, em 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 1,
+  "antes": "Where Waldemar was born, on \\d{1,2} [A-Za-z]+ 1966\\.",
+  "depois": "Where Waldemar was born, in 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 1,
+  "antes": "Donde nació Waldemar, el \\d{1,2} de [a-z]+ de 1966\\.",
+  "depois": "Donde nació Waldemar, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 1,
+  "antes": "Là où Waldemar est né, le \\d{1,2}(?:er)? [a-zéû]+ 1966\\.",
+  "depois": "Là où Waldemar est né, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 2,
+  "antes": "da porta aberta de um helicóptero de resgate, a cerca de 7 mil metros, com uns 20 graus negativos.",
+  "depois": "da porta aberta de um helicóptero de resgate que atingiu 7.000 metros no voo, com uns 20 graus negativos. O cume tem 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 2,
+  "antes": "from the open door of a rescue helicopter, at about 7,000 metres and around minus 20 degrees.",
+  "depois": "from the open door of a rescue helicopter that reached 7,000 metres in flight, at around minus 20 degrees. The summit is at 6,961 metres."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 2,
+  "antes": "desde la puerta abierta de un helicóptero de rescate, a unos 7.000 metros y con unos 20 grados bajo cero.",
+  "depois": "desde la puerta abierta de un helicóptero de rescate que alcanzó 7.000 metros en vuelo, a unos -20 °C. La cumbre está a 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-aventureiros-v5.js",
+  "onde": "modelo Aventureiros",
+  "vezes": 2,
+  "antes": "depuis la porte ouverte d’un hélicoptère de secours, à environ 7 000 mètres, par quelque 20 degrés sous zéro.",
+  "depois": "depuis la porte ouverte d’un hélicoptère de secours qui a atteint 7 000 mètres en vol, par environ -20 °C. Le sommet est à 6 961 mètres."
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 1,
+  "antes": "Onde Waldemar nasceu, em \\d{1,2} de [a-zç]+ de 1966\\.",
+  "depois": "Onde Waldemar nasceu, em 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 1,
+  "antes": "Where Waldemar was born, on \\d{1,2} [A-Za-z]+ 1966\\.",
+  "depois": "Where Waldemar was born, in 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 1,
+  "antes": "Donde nació Waldemar, el \\d{1,2} de [a-z]+ de 1966\\.",
+  "depois": "Donde nació Waldemar, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 1,
+  "antes": "Là où Waldemar est né, le \\d{1,2}(?:er)? [a-zéû]+ 1966\\.",
+  "depois": "Là où Waldemar est né, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 2,
+  "antes": "da porta aberta de um helicóptero de resgate, a cerca de 7 mil metros, com uns 20 graus negativos.",
+  "depois": "da porta aberta de um helicóptero de resgate que atingiu 7.000 metros no voo, com uns 20 graus negativos. O cume tem 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 2,
+  "antes": "from the open door of a rescue helicopter, at about 7,000 metres and around minus 20 degrees.",
+  "depois": "from the open door of a rescue helicopter that reached 7,000 metres in flight, at around minus 20 degrees. The summit is at 6,961 metres."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 2,
+  "antes": "desde la puerta abierta de un helicóptero de rescate, a unos 7.000 metros y con unos 20 grados bajo cero.",
+  "depois": "desde la puerta abierta de un helicóptero de rescate que alcanzó 7.000 metros en vuelo, a unos -20 °C. La cumbre está a 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-destinos-v88.js",
+  "onde": "modelo Destinos",
+  "vezes": 2,
+  "antes": "depuis la porte ouverte d’un hélicoptère de secours, à environ 7 000 mètres, par quelque 20 degrés sous zéro.",
+  "depois": "depuis la porte ouverte d’un hélicoptère de secours qui a atteint 7 000 mètres en vol, par environ -20 °C. Le sommet est à 6 961 mètres."
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 1,
+  "antes": "Onde Waldemar nasceu, em \\d{1,2} de [a-zç]+ de 1966\\.",
+  "depois": "Onde Waldemar nasceu, em 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 1,
+  "antes": "Where Waldemar was born, on \\d{1,2} [A-Za-z]+ 1966\\.",
+  "depois": "Where Waldemar was born, in 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 1,
+  "antes": "Donde nació Waldemar, el \\d{1,2} de [a-z]+ de 1966\\.",
+  "depois": "Donde nació Waldemar, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "waldemar",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 1,
+  "antes": "Là où Waldemar est né, le \\d{1,2}(?:er)? [a-zéû]+ 1966\\.",
+  "depois": "Là où Waldemar est né, en 1966.",
+  "re": true
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 2,
+  "antes": "da porta aberta de um helicóptero de resgate, a cerca de 7 mil metros, com uns 20 graus negativos.",
+  "depois": "da porta aberta de um helicóptero de resgate que atingiu 7.000 metros no voo, com uns 20 graus negativos. O cume tem 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 2,
+  "antes": "from the open door of a rescue helicopter, at about 7,000 metres and around minus 20 degrees.",
+  "depois": "from the open door of a rescue helicopter that reached 7,000 metres in flight, at around minus 20 degrees. The summit is at 6,961 metres."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 2,
+  "antes": "desde la puerta abierta de un helicóptero de rescate, a unos 7.000 metros y con unos 20 grados bajo cero.",
+  "depois": "desde la puerta abierta de un helicóptero de rescate que alcanzó 7.000 metros en vuelo, a unos -20 °C. La cumbre está a 6.961 metros."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mini/mini-mapa-v144.js",
+  "onde": "modelo Grandes exploradores",
+  "vezes": 2,
+  "antes": "depuis la porte ouverte d’un hélicoptère de secours, à environ 7 000 mètres, par quelque 20 degrés sous zéro.",
+  "depois": "depuis la porte ouverte d’un hélicoptère de secours qui a atteint 7 000 mètres en vol, par environ -20 °C. Le sommet est à 6 961 mètres."
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/legendas/wascredcards-12.json",
+  "onde": "créditos dos cartões no site todo; são os 3 cartões do Léo Papini",
+  "vezes": 1,
+  "antes": "Igor Belly / Rota Polar",
+  "depois": "Igor Bely / WAS / Rota Polar"
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/legendas/wascredcards-12.json",
+  "onde": "créditos dos cartões no site todo; são os 3 cartões do Léo Papini",
+  "vezes": 17,
+  "antes": "Igor Bely / Rota Polar",
+  "depois": "Igor Bely / WAS / Rota Polar"
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/livros/wasmos48.json",
+  "onde": "mosaico dos livros",
+  "vezes": 9,
+  "antes": "Igor Belly / Rota Polar",
+  "depois": "Igor Bely / WAS / Rota Polar"
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/site/wasmosaico-1.0.7.js",
+  "onde": "mosaico da home",
+  "vezes": 1,
+  "antes": "Igor Belly / WAS",
+  "depois": "Igor Bely / WAS / Rota Polar"
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/home/wasreportagenshome-1.1.10.js",
+  "onde": "reportagens da home",
+  "vezes": 3,
+  "antes": "Igor Bely / Rota Polar",
+  "depois": "Igor Bely / WAS / Rota Polar"
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/linha-do-tempo/linha-do-tempo-detalhes.json",
+  "onde": "linha do tempo (home)",
+  "vezes": 1,
+  "antes": "\"cr\":\"Igor Bely / Rota Polar\"",
+  "depois": "\"cr\":\"Igor Bely / WAS / Rota Polar\""
+ },
+ {
+  "tarefa": "credito",
+  "arquivo_hoje": "v1/teaser/teaser-3.1.19.js",
+  "onde": "contagem regressiva, foto 72; sai do ar em 31/12",
+  "vezes": 1,
+  "antes": "\"Igor Bely / WAS\"",
+  "depois": "\"Igor Bely / WAS / Rota Polar\""
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mapa-aventura/guias/fotos/pt-2.json",
+  "onde": "Mapa da aventura, fotos do guia",
+  "vezes": 1,
+  "antes": "O cume do Aconcágua visto de um helicóptero de resgate, a cerca de 7 mil metros.",
+  "depois": "O cume do Aconcágua, a 6.961 metros, visto de um helicóptero de resgate que atingiu 7.000 metros de altitude durante o voo."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mapa-aventura/guias/fotos/en-2.json",
+  "onde": "Mapa da aventura, fotos do guia",
+  "vezes": 1,
+  "antes": "The summit of Aconcagua seen from a rescue helicopter at about 7,000 metres.",
+  "depois": "The summit of Aconcagua, at 6,961 metres, seen from a rescue helicopter that reached an altitude of 7,000 metres during the flight."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mapa-aventura/guias/fotos/es-2.json",
+  "onde": "Mapa da aventura, fotos do guia",
+  "vezes": 1,
+  "antes": "La cumbre del Aconcagua vista desde un helicóptero de rescate, a unos 7.000 metros.",
+  "depois": "La cumbre del Aconcagua, a 6.961 metros, vista desde un helicóptero de rescate que alcanzó los 7.000 metros de altitud durante el vuelo."
+ },
+ {
+  "tarefa": "aconcagua",
+  "arquivo_hoje": "v1/mapa-aventura/guias/fotos/fr-2.json",
+  "onde": "Mapa da aventura, fotos do guia",
+  "vezes": 1,
+  "antes": "Le sommet de l’Aconcagua vu d’un hélicoptère de secours, à environ 7 000 mètres.",
+  "depois": "Le sommet de l’Aconcagua, à 6 961 mètres, vu d’un hélicoptère de secours qui a atteint 7 000 mètres d’altitude pendant le vol."
+ }
+]

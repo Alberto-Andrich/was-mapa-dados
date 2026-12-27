@@ -1,0 +1,142 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "waldemar-niclevicz",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1944,
+      "ate": "/div><div cl",
+      "depois": "), 1966<"
+     },
+     {
+      "pos": 3016,
+      "ate": "bisneto de u",
+      "depois": " em 1966, "
+     },
+     {
+      "pos": 16708,
+      "ate": "/div></div><",
+      "depois": ".<"
+     },
+     {
+      "pos": 20638,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1966\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "21fa8d42ccf8ed991667a2a2ad0c3fdea89ac29188d7958ec37bfdf9f82f5e5a"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "waldemar-niclevicz",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1995,
+      "ate": "/div><div cl",
+      "depois": "), 1966<"
+     },
+     {
+      "pos": 3057,
+      "ate": "the great-gr",
+      "depois": " in 1966, "
+     },
+     {
+      "pos": 16878,
+      "ate": "/div></div><",
+      "depois": ".<"
+     },
+     {
+      "pos": 20801,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1966\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "f5267a5a33957131a254598253c66e347e961494ebcbe016b25a3d4a53861b95"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "waldemar-niclevicz",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 2002,
+      "ate": "/div><div cl",
+      "depois": "), 1966<"
+     },
+     {
+      "pos": 3075,
+      "ate": "bisnieto de ",
+      "depois": " en 1966, "
+     },
+     {
+      "pos": 17030,
+      "ate": "/div></div><",
+      "depois": ".<"
+     },
+     {
+      "pos": 21020,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1966\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "a2a6659bc3cc7cff7cb65be3e93c359a7d18bb99e96c722f0167233d68237dd9"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "waldemar-niclevicz",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1981,
+      "ate": "/div><div cl",
+      "depois": "), 1966<"
+     },
+     {
+      "pos": 3059,
+      "ate": "arrière-peti",
+      "depois": " en 1966, "
+     },
+     {
+      "pos": 17093,
+      "ate": "/div></div><",
+      "depois": ".<"
+     },
+     {
+      "pos": 21113,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1966\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "9debbb5497a0debcd0bcce22ecc605dc6bbae38736c1f15aafea7603621486cc"
+   }
+  }
+ ]
+}

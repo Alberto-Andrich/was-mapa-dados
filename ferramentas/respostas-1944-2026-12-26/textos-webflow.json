@@ -1,0 +1,106 @@
+{
+ "pagina": "6b08111f9e65b4d1cf73b288",
+ "endereco": "/world/polar-route",
+ "aviso": "Texto final das 11 legendas. Partida: backup-webflow/rota-polar-2026-12-26/textos-antes.json (copia de 26/12). null = a copia em portugues nao traz esse elemento: ler no Webflow e trocar so \"Igor Bely / Rota Polar\" por \"Igor Bely / WAS / Rota Polar\".",
+ "itens": [
+  {
+   "elemento": "53a2fb5c-e6d4-effd-e8b6-e42b0f093233",
+   "textos": {
+    "pt": "O Igloo sob os paredões da Enseada Admiralty, na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "The Igloo beneath the cliffs of Admiralty Inlet, arriving at Arctic Bay on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "El Igloo bajo los acantilados de la ensenada Admiralty, a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "L’Igloo sous les falaises de l’inlet de l’Amirauté, à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "9d9786c1-7fa9-ebe4-1321-4f3f52c7c92d",
+   "textos": {
+    "pt": "O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "El Igloo junto a un témpano a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "d20278d6-4257-3900-f1ee-952fcaa43eb8",
+   "textos": {
+    "pt": "Placas de gelo espalhadas até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "Ice floes scattered to the horizon, seen by the drone in August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Témpanos esparcidos hasta el horizonte, vistos por el dron en agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "f108b376-1a91-6222-358e-19475653e957",
+   "textos": {
+    "pt": "O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "L’Igloo sur une eau calme, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "80d4a00b-2de8-36b2-63a8-398494a2e1d4",
+   "textos": {
+    "pt": "Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "Belugas seen by the drone in shallow water, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Des bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "f2adf7cf-cb0e-87a4-264e-56b35b8211a5",
+   "textos": {
+    "pt": "Os paredões de rocha na chegada a Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "en": "The rock cliffs on arrival at Arctic Bay, on 3 September 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Los acantilados de roca a la llegada a Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Les falaises rocheuses à l’arrivée à Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "0d2d5e30-7907-aea9-edd7-c78aee835140",
+   "textos": {
+    "pt": null,
+    "en": "The ice floe seen from above, with the Igloo alongside, on 27 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "El témpano visto desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "5c9569dc-c5cc-89e3-7b66-6fa80a6cecbf",
+   "textos": {
+    "pt": null,
+    "en": "Whales seen by the drone, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Ballenas vistas por el dron, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Des baleines vues par le drone, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "52efa339-b811-6b7f-a5ae-324d528105c4",
+   "textos": {
+    "pt": null,
+    "en": "A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Un îlot de graviers entouré d’eau verte, le 29 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "93889917-6f1f-ecee-62b0-ec8452c0cbc9",
+   "textos": {
+    "pt": null,
+    "en": "A polar bear on a gravel beach, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "Un oso polar en una playa de grava, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "Un ours polaire sur une plage de graviers, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  },
+  {
+   "elemento": "b30894ca-df98-e614-4e9d-93f9c71438c5",
+   "textos": {
+    "pt": null,
+    "en": "The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / WAS / Rota Polar.",
+    "es": "El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / WAS / Rota Polar.",
+    "fr": "L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo : Igor Bely / WAS / Rota Polar."
+   }
+  }
+ ]
+}

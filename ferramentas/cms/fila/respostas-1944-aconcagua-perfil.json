@@ -1,0 +1,86 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "244493bb618743fac838b5245e95318fb8c07230b855ebb4c3831c8a8284d725"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "fotografou o Aconcágua da porta aberta de um helicóptero de resgate, de frente para o cume, a cerca de 7 mil metros de altitude e com frio de uns 20 graus negativos.",
+     "depois": "fotografou o Aconcágua, de 6.961 metros, da porta aberta de um helicóptero de resgate, de frente para o cume e com frio de uns 20 graus negativos. Durante o voo, o helicóptero atingiu 7.000 metros de altitude. O piloto, Horacio Freschi, contou que Alberto foi a única pessoa que ele levou até lá para fotografar. Por isso, talvez Alberto seja o único fotógrafo com fotos assim."
+    },
+    {
+     "antes": "'>7 mil m</div><div class='dw-stat-t'>de altitude no voo diante do Aconcágua<",
+     "depois": "'>7.000 m</div><div class='dw-stat-t'>altitude do voo diante do Aconcágua, que tem 6.961 m<"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "53cf99973667675a621ee24dcb63d86813425d735cba5f06d10a57abf5ad1fa8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "photographed Aconcagua from the open door of a rescue helicopter, facing the summit, at about 7,000 metres and in roughly minus 20 degrees Celsius.",
+     "depois": "photographed Aconcagua, which is 6,961 metres high, from the open door of a rescue helicopter, facing the summit and in roughly minus 20 degrees Celsius. During the flight, the helicopter reached an altitude of 7,000 metres. The pilot, Horacio Freschi, said that Alberto was the only person he ever took there to take photographs. That is why Alberto may be the only photographer with photos like these."
+    },
+    {
+     "antes": "'>7,000 m</div><div class='dw-stat-t'>altitude of the flight facing Aconcagua<",
+     "depois": "'>7,000 m</div><div class='dw-stat-t'>altitude of the flight facing Aconcagua, which is 6,961 m high<"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "0ceb2695586bb4aac47ddf33b8c908dc69e711ada554109f951e7643ea4aa0b4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "fotografió el Aconcagua desde la puerta abierta de un helicóptero de rescate, frente a la cumbre, a unos 7.000 metros de altitud y con un frío de unos 20 grados bajo cero.",
+     "depois": "fotografió el Aconcagua, de 6.961 metros, desde la puerta abierta de un helicóptero de rescate, frente a la cumbre y con un frío de unos 20 grados bajo cero. Durante el vuelo, el helicóptero alcanzó los 7.000 metros de altitud. El piloto, Horacio Freschi, contó que Alberto fue la única persona que él llevó hasta allí para fotografiar. Por eso, quizá Alberto sea el único fotógrafo con fotos así."
+    },
+    {
+     "antes": "'>7.000 m</div><div class='dw-stat-t'>de altitud en el vuelo frente al Aconcagua<",
+     "depois": "'>7.000 m</div><div class='dw-stat-t'>altitud del vuelo frente al Aconcagua, que mide 6.961 m<"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b907c9e81cbd15f829ab02e33f565860f055b211ff89060553f81edb088f87a7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "photographié l’Aconcagua depuis la porte ouverte d’un hélicoptère de secours, face au sommet, à environ 7 000 mètres d’altitude et par un froid d’environ moins 20 degrés.",
+     "depois": "photographié l’Aconcagua, haut de 6 961 mètres, depuis la porte ouverte d’un hélicoptère de secours, face au sommet et par un froid d’environ moins 20 degrés. Pendant le vol, l’hélicoptère a atteint 7 000 mètres d’altitude. Le pilote, Horacio Freschi, a raconté qu’Alberto est la seule personne qu’il ait emmenée jusque-là pour photographier. Alberto est donc peut-être le seul photographe à avoir de telles photos."
+    },
+    {
+     "antes": "'>7 000 m</div><div class='dw-stat-t'>d’altitude lors du vol face à l’Aconcagua<",
+     "depois": "'>7 000 m</div><div class='dw-stat-t'>altitude du vol face à l’Aconcagua, qui culmine à 6 961 m<"
+    }
+   ]
+  }
+ ]
+}

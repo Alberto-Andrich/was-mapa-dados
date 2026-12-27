@@ -1,0 +1,70 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e48f6bf00de37d4a7db14c275825a3e8d2b0cc89c34aa6c6d153cae256be46de"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alexandre Socci / WAS / Rota Polar; Brejões",
+     "depois": "Alexandre Socci / WAS / Rota Polar (foto do cartão da reportagem: Igor Bely / WAS / Rota Polar); Brejões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "59e1a083d496b18471655b0a97a20a5dc2318e008abc45e203898e1e378c5ca4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alexandre Socci / WAS / Rota Polar; Brejões",
+     "depois": "Alexandre Socci / WAS / Rota Polar (photo on the story card: Igor Bely / WAS / Rota Polar); Brejões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "7ad722a6179e90675c6633270ecdf0fc7a6f36b0a7c923269a9e323cfa2b8f30"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alexandre Socci / WAS / Rota Polar; Brejões",
+     "depois": "Alexandre Socci / WAS / Rota Polar (foto de la tarjeta del reportaje: Igor Bely / WAS / Rota Polar); Brejões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "587611ddd3da3bd31ef598a3cfa56361652c23ab3508f91bb1c4aa0041e4604f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alexandre Socci / WAS / Rota Polar ; Brejões",
+     "depois": "Alexandre Socci / WAS / Rota Polar (photo de la carte du reportage : Igor Bely / WAS / Rota Polar) ; Brejões"
+    }
+   ]
+  }
+ ]
+}
