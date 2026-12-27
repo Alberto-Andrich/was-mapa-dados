@@ -21,6 +21,9 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | wager | B | enviado (RETORNO-4) |
 | karluk | B | enviado (RETORNO-4) |
 | jessop | B | enviado (RETORNO-4) |
+| fim-do-mundo: fontes A, B, C, D | P2 | em conferência |
+| fim-do-mundo: texto v2 em português | P2 | na fila |
+| fim-do-mundo: en, es, fr | P2 | na fila |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -106,3 +109,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h08: Alberto autorizou a foto do grupo do Polaris com as crianças. Virou a abertura; imagem e licença conferidas pela conversa principal.
 - 27/12 14h09: visto no GitHub: a Conta 1 já pegou os 10 casos do Tribunal; 8 estão no ar e 2 no lote 3 dela, com Monte Verde em correção. O prompt de retorno não pede nada disso de novo.
 - 27/12 14h09: RETORNO-4 gravado: é o prompt único, no lugar do 1, 2 e 3.
+- 27/12 14h25: PROMPT-2 lido (reportagem "Onde é o fim do mundo?"). Parar hoje até as 22h, com o último push feito. Tribunal e Sobreviventes: não mexer mais.
+- 27/12 14h25: criada a pasta fim-do-mundo/ com cópia do texto e dos dados e as instruções. Conferem: A = capítulos 1 e 2 e fecho; B = 3 e 4; C = 5 e 7; D = 6, 8, 9 e linha do tempo.
