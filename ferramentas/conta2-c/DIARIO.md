@@ -15,12 +15,12 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | mapavinland | 3 | enviado (RETORNO-3) |
 | primeirosamericanos | 3 | enviado (RETORNO-3) |
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
-| grafton | B | em conferência |
-| polaris | B | em conferência |
-| kodayu | B | escrita, falta conferir |
-| wager | B | escrita, falta conferir |
+| grafton | B | pronto |
+| polaris | B | pronto |
+| kodayu | B | em conferência |
+| wager | B | em conferência |
 | karluk | B | escrevendo |
-| jessop | B | escrevendo |
+| jessop | B | em conferência |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -94,3 +94,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h26: grafton, polaris e wager escritas, confere.py OK. Recusaram: NZETC, Papers Past e uma cópia no archive.org (não contornados). Escrevem agora: AA = karluk, BB = jessop. Confere grafton: CC.
 - 27/12 13h26: pergunta guardada para o Alberto: a foto real do grupo do Polaris (1873) mostra crianças; a regra da série é criança sem rosto.
 - 27/12 13h27: kodayu escrita por X, confere.py OK; a conta das 17 pessoas fecha, com nomes. Site do governo brasileiro pediu CAPTCHA: usada a Câmara dos Deputados. Confere polaris: DD. AA (karluk) parou à espera de permissão do Alberto. Avisado.
+- 27/12 13h36: grafton: segunda leitura por CC, PODE. Conselho de segurança errado corrigido (distâncias dos animais no DOC, nov. 2026). Lista de mortos reduzida aos nomes confirmados. A conversa principal conferiu a foto de abertura no Commons. Decisão: o relato de canibalismo, de fonte secundária, fica fora, pela mesma razão do Cerro Torre.
+- 27/12 13h36: polaris: segunda leitura por DD, PODE. Quem costurava para os homens era Mequ, não Taqulittuq. Nomes postos na forma que a WAS já usa nos perfis (Ipiirvik, Mequ), com a outra forma ao lado.
+- 27/12 13h36: jessop escrita por BB, OK. Conferem: EE = kodayu, FF = wager, GG = jessop.
