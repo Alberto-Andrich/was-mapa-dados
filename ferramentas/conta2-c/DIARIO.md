@@ -13,7 +13,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | gusmao | 2 | enviado (RETORNO-2) |
 | cerrotorre | 2 | enviado (RETORNO-2) |
 | mapavinland | 3 | em conferência |
-| primeirosamericanos | 3 | escrevendo |
+| primeirosamericanos | 3 | em conferência |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
 
 ## Pedidos para a Conta 1
@@ -31,6 +31,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 7. Perfil de Gusmão, 4 línguas: junta os quatro metros ao dia 8 de agosto e à Casa da Índia. Nos depoimentos, os quatro metros são do dia 5; o dia 8 é outra notícia.
 8. Mapas: Elcano voltou "com 18 homens"; são 18 contando com ele. A partida de Magalhães aparece com 240 e com 270 homens: acertar um número só, com fonte.
 9. Ficha do Enrique (ferramentas/destinos/conta2/exploradores/enrique.py), antes de ir ao ar: o testamento diz "Malega", lido com dúvida como Malaca.
+
+10. Monte Verde: em 2026 a data de 14.500 anos foi contestada na Science (março) e defendida por Dillehay (agosto). A página /accidental-discoveries/monte-verde-mastodon ainda a dá como certa na busca. A correção está em dossies/conferencia-seguranca/DADOS-VELHOS-2026-12-24.md: aplicar antes de publicar este caso.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -72,3 +74,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h04: gusmao: segunda leitura feita por P, veredito PODE. Achados dois defensores antigos do voo do padre (São Leopoldo e uma biografia de 1817); o motivo da fuga aparece como incerto, e a religião só como palavra do irmão à Inquisição. A conversa principal leu os 4 casos do lote em português e trechos nas outras línguas.
 - 27/12 13h04: Lote 2 pronto, dois dias antes do prazo. FOTOS.md e SEGUNDA-LEITURA.md refeitos.
 - 27/12 13h04: falha: um push não subiu porque um assistente gravava um arquivo na hora. Repetido e certo.
+- 27/12 13h04: RETORNO-2 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 4cc96085d.
+- 27/12 13h05: primeirosamericanos escrito por R, monta.py OK. Achado: a idade de Monte Verde está em disputa desde março de 2026 (pedido 10 à Conta 1). Confere: T.
