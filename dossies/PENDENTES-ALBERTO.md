@@ -166,7 +166,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 140 | **Alta** | 27/12 18h10 | Encontros: abrir com 9 ou com 15 histórias? Rondon/Nambikwara e Mackenzie/Nuxalk esperam leitura de alguém desses povos (ficam 13)? | Escolher |
 | 141 | Média | 27/12 18h10 | Um perfil escondido por decisão dele ainda tem a ficha de equipe, só com o nome, aberta: esconder também? | Sim ou não |
 | 142 | Média | até 30/12 | Conferir se a assinatura do Workers pago (Cloudflare) está em dia | Olhar no painel |
-| 143 | **Alta** | 27/12 18h40 | Fotos de Cambridge Bay e Gjoa Haven: quais das 9 usar, autor de cada uma, quem é o senhor da foto 5 e se autoriza; confirmar que ele não estava em Gjoa Haven | Responder |
+| 143 | **Alta** | 27/12 18h40 | Fotos de Cambridge Bay (1 a 9) e de Gjoa Haven em 17/8 (A a I, de Leonardo Papini, com mensagem pronta para pedir autorização): quais usar, autor de cada uma, quem é o senhor da foto 5 e se autoriza | Responder |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
