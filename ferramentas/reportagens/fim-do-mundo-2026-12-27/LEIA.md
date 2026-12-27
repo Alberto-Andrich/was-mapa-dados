@@ -15,6 +15,7 @@ Endereço proposto: `/world/where-is-the-end-of-the-world`, igual nas 4 línguas
 | `montagem/olha.py` | abre numa página simulada com o tema de verdade e mede ou fotografa |
 | `montagem/porteiro/` | proposta: o corpo no código da página (busca) |
 | `montagem/fotos/` | fotos leves e consultas a enviar |
+| Página no Webflow | `6b315ecd7763a844f1d0e099`, cópia de Mistérios sem as 3 seções (27/12). O rascunho `6b315e5aa29d2fe0c3ebbe1d` está vazio e pode ser apagado |
 | `montagem/A-CONFIRMAR.md` | perguntas ao Alberto |
 | `montagem/info/` | cópia de trabalho do assistente anterior; não é usada |
 
