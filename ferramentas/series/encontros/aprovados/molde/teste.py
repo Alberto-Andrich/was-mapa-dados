@@ -1,0 +1,14 @@
+"""Páginas locais de teste: imitam o cabeçalho e as classes do Webflow (cores aproximadas) e usam o tema de verdade. Só para olhar."""
+import os
+P='''<!doctype html><html lang="{l}"{t} data-wf-page="x"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>TESTE</title>
+<script>try{{localStorage.setItem('was-tema','{tema}');localStorage.setItem('wasTema','{tema}')}}catch(e){{}}document.documentElement.setAttribute('data-tema','{tema}')</script>
+<style>*{{box-sizing:border-box}}body{{margin:0;background:#0b1017;color:#e9ecef;font:18px/1.6 Lato,Arial,sans-serif}}.pg-avex-section{{background:#000;padding:40px 20px;display:flex;gap:18px;align-items:center}}.pg-avex-section img{{background:#b90000;padding:8px;width:64px;height:64px}}h1{{font:800 clamp(28px,5vw,48px)/1.1 Montserrat,Arial;color:#fff;margin:0}}
+.dw-section{{padding:40px 20px;background:#11161d}}.dw-wrap{{max-width:820px;margin:0 auto}}.dw-fig{{margin:0 0 24px}}.dw-img{{width:100%;display:block}}.dw-cap,.dw-small,.ds-meta{{font-size:14px;color:#aab2bb}}.dw-kicker{{font:700 13px Montserrat,Arial;text-transform:uppercase;color:#ff8a80}}.dw-lead{{font-size:21px}}.dw-h2{{font:700 28px/1.2 Montserrat,Arial;border-left:4px solid #b90000;padding-left:12px}}.dw-link{{color:#ff8a80}}.ds-note,.dw-facts{{background:#1c2330;border-top:3px solid #b90000;padding:18px}}.dw-facts{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}}.dw-fact-l{{font-size:14px;color:#aab2bb}}.dw-cards{{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}}.ds-card{{background:#1c2330;border-top:3px solid #b90000;color:inherit}}.ds-card-img{{width:100%;height:220px;object-fit:cover;display:block}}.ds-card-body{{padding:16px}}.dw-card-h{{font:700 19px/1.3 Montserrat,Arial;margin:6px 0}}.dw-card-p{{font-size:16px;margin:0}}.en-vaga{{border:2px dashed #aab2bb;padding:50px 16px;text-align:center}}</style>
+<link rel="stylesheet" href="{raiz}ferramentas/series/encontros/aprovados/v1-novos/series/encontros/encontros-{v}.css"></head><body>
+<header class="pg-avex-section"><img src="../icone-encontros-PROPOSTA.svg" alt=""><h1>{h}</h1></header>{c}<footer class="footer-section" style="background:#000;color:#fff;padding:30px">rodapé</footer><script src="{raiz}v1/tema/tema-1.1.45.js"></script></body></html>'''
+def grava(S,pasta,v):
+    import re
+    os.makedirs(pasta,exist_ok=True); raiz='../../../../../../'
+    for (n,l),h in S.items():
+        t=re.search(r'"(?:headline|name)": "([^"]+)"',h)[1]; h=h.replace('https://was-mapa-dados.albertoandrich.workers.dev/',raiz)
+        for tema in ('escuro','claro'): open(f'{pasta}/{n}-{l}-{tema}.html','w',encoding='utf8').write(P.format(l=l,t='',tema=tema,raiz=raiz,v=v,h=t,c=h))

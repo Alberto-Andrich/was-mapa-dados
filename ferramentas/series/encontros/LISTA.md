@@ -65,7 +65,7 @@ Pedido do Alberto em 27/12, 14h40. Ordem: da mais forte para a mais fraca. "WAS"
 - **Já está no site?** Não. A página de Bullimore conta o resgate de outros dois velejadores da mesma regata.
 
 ### 5. Um menino de 14 anos achou o piloto que todos davam por morto
-- **Quem:** Henri Guillaumet, Juan Gualberto García e a mãe dele, María
+- **Quem:** Henri Guillaumet, Juan Gualberto García e a mãe dele, Manuela Romero de García
 - **Onde e quando:** arroio Yaucha, perto da Laguna del Diamante, Mendoza, Argentina; 19/6/1930
 - **Tipo e meio:** o encontro que salvou; montanha e ar
 - **Por que é bom:** Todo mundo conhece a versão de Saint-Exupéry. Quase ninguém sabe o nome do menino, que só recebeu a Legião de Honra em 2001, aos 85 anos.

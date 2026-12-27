@@ -10,14 +10,14 @@ Cinco textos, em português, inglês, espanhol e francês. Nada foi publicado.
 |---|---|---|
 | Ano | O pedido dizia 2012. Todas as fontes e os nossos registros dizem 2022 | Usei 2022 |
 | Dia do encontro | Great White Con: em 6/8 o Fraternidade se aproximava e o Igloo estava lá; em 9/8, Beto disse que se encontraram | "Entre 6 e 9 de agosto" |
-| Segundo encontro | ENaRede e Alô Alô Bahia, 9/2022: Belov encontrou os dois "mais uma vez", "na mesma região". O trecho não diz o lugar. Os dois barcos passaram por Gjoa Haven em agosto, e Beto disse que iam para o mesmo destino | Dei o reencontro como informado pela expedição. Gjoa Haven ficou como "pode ter sido" |
+| Segundo encontro | A imprensa (9/2022) diz "mais uma vez", sem o lugar. Alberto, 27/12, 17h32: "tenho certeza absoluta", mas não lembra onde e vai procurar | Aconteceu; lugar a confirmar; Gjoa Haven só como "pode ter sido" |
 | Acaso ou plano | ExplorersWeb: "complete chance". Rumo ao Mar (2019) e Catsailing News (6/2022): Fraternidade seria o apoio. A nossa reportagem: sem barco de apoio | As três versões, com a fala do Alberto, no quadro |
-| Alberto no encontro | Nenhuma fonte diz se ele estava a bordo do Fraternidade naquele dia | O texto diz que ele filmava a Rota Polar. Não o põe na cena. PERGUNTAR |
-| Juliana | A imprensa publicou só o primeiro nome | Mantive o primeiro nome. Ver se Alberto prefere tirar |
+| Alberto e Socci no encontro | Alberto confirmou em 27/12, 17h32: os dois estavam na reunião a bordo do Fraternidade | Entraram na cena com "conta Alberto", sem outro detalhe |
+| Juliana | Alberto autorizou o primeiro nome (27/12, 17h32) | Fica |
 | Família da Juliana em visita | Só na ExplorersWeb | Fora |
 | Dez dias no gelo | Náutica e outros: foi antes, no norte do Alasca. Ao chegar a Cambridge Bay "quase não tinha mais gelo" | Contei assim. **O nosso mapa está errado**, ver abaixo |
 | Grupo nas ilhas Carey | Mar Sem Fim, "Viagem da Kika". Não confirmei se Kika é o barco, nem quem ia nele | Escrevi "outro grupo de velejadores, amigos de Beto e Igor" |
-| Curso de Roy e Michelle | Só o Alberto conta. Não achei fonte de fora | "Ele conta que". Sem data e sem endereço, só Minas Gerais |
+| Curso de Roy e Michelle | Alberto: entre agosto e setembro de 2014 (antes tinha dito "antes da Latitude 70"). O Projeto ViraVolta dá a partida em 17/8/2014, e outro blog, agosto. Então parte desse período já é depois da partida | "Bem na época da partida", com as duas datas. Falta saber se o curso foi antes de 17/8 ou já na estrada |
 
 **Erro em arquivos da casa (não mexi).** O ponto Cambridge Bay da rota `belov-2022` diz "set. 2022" e "cerca de dez dias preso no gelo" ali. Pelas fontes, foi em agosto, e o gelo foi antes. Está em `v1/mapa-paradas-v3.json`, `v1/rotas-paradas.json`, `v1/mapa-aventura/exploradores/exploradores-vida-2-*.json`, `v1/mini/mini-mapa-aventureiros-v9.js` e `v1/globo-tempo/globo-tempo-dados.json`. O perfil do Belov pode repetir.
 

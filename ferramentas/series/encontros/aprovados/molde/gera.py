@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Molde da série Encontros (27/12/2026). O texto mora no Worker; o Webflow guarda só o endereço, o título, o SEO e o cartão.
+Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste]
+Lê ../historias/*.py (as 4 aprovadas) e, quando PRONTAS tiver o nome, ../../textos/historias/*.py.
+Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
+Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
+import importlib.util,json,os,re,sys,urllib.parse
+from html import escape as E
+A=os.path.dirname(os.path.abspath(__file__)); B=os.path.dirname(A); R=os.path.abspath(B+'/../../../..'); sys.path.insert(0,A)
+from textos import *
+VER='1.0.0'; DATA='2026-12-28'   # dia da publicação: conferir antes de gerar
+L=['pt','en','es','fr']; N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en','es':'es','fr':'fr'}
+W='https://was-mapa-dados.albertoandrich.workers.dev/v1/'; SITE='https://www.worldadventuresociety.org'; SAI=B+'/v1-novos/series/encontros'
+# Ordem da entrada. As 5 do outro assistente (cambridge_bay, gagarin, flinders_baudin, tupaia, ibn_battuta) entram aqui depois do sim do Alberto.
+PRONTAS=['sacagawea_cameahwait','goss_dinelli','guillaumet_garcia','crowther_afala']
+OUTRAS=['/mishaps/stanley-livingstone','/mishaps/nansen-small-world','/accidental-discoveries/pitcairn-mutiny','/mishaps/john-ross-not-dead','/mishaps/manjiro-castaway','/mishaps/shackleton-remember-me','/mishaps/ada-blackjack-wrangel','/mishaps/tham-luang-rescue']
+IDX={i['p']:i for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
+def le(n):
+    for p in (f'{B}/historias/{n}.py',f'{B}/../textos/historias/{n}.py'):
+        if os.path.exists(p):
+            s=importlib.util.spec_from_file_location(n,p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.D
+    raise SystemExit('não achei '+n)
+def tem(f): return bool(f) and '@' not in json.dumps(f['leg'],ensure_ascii=False) and os.path.exists(f"{R}/v1/leves-h/{f['chave']}-1600.webp")
+def lig(x,l): return x.replace('href="/','href="'+PRE[l]+'/')
+def nome_antigo(p,l): return re.sub(r'(\d)\u2013(\d)',lambda m:m[1]+{'pt':' a ','en':' to ','es':' a ','fr':' à '}[l]+m[2],IDX[p]['l'][l][0])
+def dia(l): a,m,d=DATA.split('-'); return f'{int(d)} {MES[l].split()[int(m)-1]} {a}'
+def selo(d,l): t,_=TIPO[d['tipo']]; k=list(TIPO).index(d['tipo']); return f'<span class="sr-selo en-t{k}">{t[l]}</span>'+('<span class="sr-selo en-was">WAS</span>' if d.get('was') else '')
+def fatos(v): return '<div class="dw-facts en-fatos">'+''.join(f'<div class="dw-fact"><div class="dw-fact-l">{a}</div><div class="dw-fact-v">{b}</div></div>' for a,b in v)+'</div>'
+def ld(o): return '<script type="application/ld+json">'+json.dumps(o,ensure_ascii=False).replace('<','\\u003c')+'</script>'
+ORG={'@type':'Organization','name':'World Adventure Society','url':SITE+'/'}
+def url(l,s=''): return f'{SITE}{PRE[l]}/encounters'+('/'+s if s else '')
+def figura(d,l):
+    f=d.get('foto')
+    if not tem(f): return f'<!--PEND--><p class="en-vaga">Falta a foto: {E((f or {}).get("arquivo","a escolher"))}</p><!--/PEND-->'
+    u=W+'leves-h/'+f['chave']; pag='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f['arquivo'].replace(' ','_'))
+    return f'<figure class="dw-fig rd-abertura"><img src="{u}-1600.webp" srcset="{u}-800.webp 800w, {u}-1600.webp {f.get("w",1600)}w" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img" fetchpriority="high"><figcaption class="dw-cap">{f["leg"][l]} <a href="{pag}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>'
+def historia(d,l,todas):
+    h='<section id="inicio" class="dw-section"><div class="dw-wrap">'+figura(d,l)
+    h+=f'<div class="dw-kicker">{NOME[l]} · {d["onde"][l]} · {d["quando"][l]}</div><p class="en-selos">{selo(d,l)}</p>'
+    h+=f'<p class="dw-lead">{lig(d["lead"][l],l)}</p>'+fatos(zip(LADOS[l],(d['quem_a'][l],d['quem_b'][l])))
+    for t,x in d['corpo'][l]:
+        x=lig(x,l); h+=f'<h2 class="dw-h2">{x}</h2>' if t=='h' else f'<div class="ds-note{" en-casa" if t=="c" else ""}">{x}</div>' if t in 'nc' else f'<p class="dw-p">{x}</p>'
+    h+=f'<p class="dw-small"><strong>{FONTES[l]}{N if l=="fr" else ""}:</strong> '+' · '.join(f'<a href="{E(b)}" class="dw-link" target="_blank" rel="noopener">{E(a,quote=False)}</a>' for a,b,_ in d['fontes'])+'</p>'
+    h+=f'<p class="dw-small">World Adventure Society · {AS[l].format(dia(l))}</p>'
+    o=[x for x in todas if x['slug']!=d['slug']][:3]
+    if o: h+=f'<h2 class="dw-h2">{MAIS[l]}</h2><ul class="en-mais">'+''.join(f'<li><a class="dw-link" href="{PRE[l]}/encounters/{x["slug"]}">{x["nome"][l]}</a></li>' for x in o)+'</ul>'
+    f=d.get('foto'); art={'@context':'https://schema.org','@type':'Article','@id':url(l,d['slug'])+'#article','headline':d['nome'][l].replace(N,' '),'description':d['seo_d'][l].replace(N,' '),'datePublished':DATA,'inLanguage':BCP[l],'mainEntityOfPage':url(l,d['slug']),'isPartOf':{'@type':'CollectionPage','@id':url(l)+'#webpage','name':TIT[l].replace(N,' ')},'author':ORG,'publisher':ORG,'contentLocation':{'@type':'Place','name':d['onde'][l],'geo':{'@type':'GeoCoordinates','latitude':d['mapa'][0][0],'longitude':d['mapa'][0][1]}}}
+    if tem(f): art['image']=W+'leves-h/'+f['chave']+'-1600.webp'
+    return f'<article id="was-encontros" lang="{BCP[l]}">{h}</div></section>{ld(art)}</article>'
+def entrada(l,todas):
+    h=f'<section id="inicio" class="dw-section"><div class="dw-wrap"><p class="dw-lead">{LEAD[l]}</p>{fatos(FATOS[l])}</div></section>'
+    h+=f'<section id="casos" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_LISTA[l]}</h2><div class="dw-cards">'
+    for d in todas:
+        f=d.get('foto'); im=f'<img class="ds-card-img" src="{W}leves-h/{f["chave"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"'+(f' style="object-position:{f["pos"]}"' if f.get('pos') else '')+'>' if tem(f) else ''
+        h+=f'<a class="ds-card{"" if im else " sr-sem"}" data-slug="{d["slug"]}" href="{PRE[l]}/encounters/{d["slug"]}">{im}<div class="ds-card-body"><div>{selo(d,l)}</div><div class="ds-meta">{d["onde"][l]} · {d["quando"][l]}</div><h3 class="dw-card-h">{d["nome"][l]}</h3><p class="dw-card-p">{d["resumo"][l]}</p></div></a>'
+    h+=f'</div></div></section><section id="outras" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_OUTRAS[l]}</h2><p class="dw-p">{P_OUTRAS[l]}</p><ul class="en-mais">'
+    for p in OUTRAS: h+=f'<li><a class="dw-link" href="{PRE[l]}{p}">{E(nome_antigo(p,l),quote=False)}</a></li>'
+    pg={'@context':'https://schema.org','@type':'CollectionPage','@id':url(l)+'#webpage','url':url(l),'name':TIT[l].replace(N,' '),'description':SEO_D[l],'inLanguage':BCP[l],'publisher':ORG,'mainEntity':{'@type':'ItemList','numberOfItems':len(todas),'itemListElement':[{'@type':'ListItem','position':i+1,'url':url(l,d['slug']),'name':d['nome'][l].replace(N,' ')} for i,d in enumerate(todas)]}}
+    return f'<article id="was-encontros" lang="{BCP[l]}">{h}</ul></div></section>{ld(pg)}</article>'
+CSS_NOVO='''
+/* ---- só da série Encontros ---- */
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo{display:inline-block;margin:0 8px 10px 0;padding:4px 10px;border-radius:4px;color:#fff!important;font:700 13px/1.35 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+@@CORES@@
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-was{background:#8f0000!important}
+#was-encontros .en-selos{margin:0 0 6px}
+#was-encontros .en-fatos{margin:22px 0}
+#was-encontros .en-casa{margin-top:20px}
+#was-encontros .en-mais{margin:0 0 28px;padding-left:20px;line-height:1.5}
+#was-encontros .en-mais li{margin:0 0 4px;color:inherit}
+#was-encontros .en-mais a{display:inline-block;padding:9px 0}
+#was-encontros a:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
+html[data-tema="claro"] #was-encontros a:focus-visible{outline-color:#7a0d0d}
+'''
+def css():
+    s=open(R+'/v1/series/series-1.0.0.css',encoding='utf8').read().split('*/',1)[1].strip()
+    cor='\n'.join(f'html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-selo.en-t{i}{{background:{c}!important}}' for i,(_,c) in enumerate(TIPO.values()))
+    return f'/* encontros {VER} ({DATA}): as regras de series-1.0.0.css (cartões da entrada) + o que é só desta série. Gerado por ferramentas/series/encontros/aprovados/molde/gera.py. Nunca editar: versão nova. */\n{s}\n{CSS_NOVO.replace("@@CORES@@",cor).strip()}\n'
+def luz(c): v=[int(c[i:i+2],16)/255 for i in (1,3,5)]; v=[x/12.92 if x<=.03928 else ((x+.055)/1.055)**2.4 for x in v]; return .2126*v[0]+.7152*v[1]+.0722*v[2]
+def confere(todas,saida):
+    e=[]
+    for l in L:
+        if len(SEO_T[l])>65 or len(SEO_D[l])>160: e.append(('SEO',l,len(SEO_T[l]),len(SEO_D[l])))
+    for (n,l),h in saida.items():
+        t=re.sub(r'<script.*?</script>|<[^>]+>',' ',h,flags=re.S)
+        if re.search('[\u2013\u2014]|@LIC|@AUTOR|@@',t): e.append((n,l,'travessão ou marca'))
+        for x in re.findall(r'href="(/[^"#]*)"',h):
+            p=re.sub(r'^/(en|es|fr)(?=/)','',x)
+            if (x!=p)!=(l!='pt'): e.append((n,l,'língua da ligação',x))
+            if not p.startswith('/encounters') and p not in IDX: e.append((n,l,'fora do índice',p))
+        for tag in 'section div p ul li a article figure strong em h2 h3 span'.split():
+            if len(re.findall(f'<{tag}[ >]',h))!=h.count(f'</{tag}>'): e.append((n,l,'etiqueta aberta',tag))
+        if re.search(r'<img(?![^>]* alt=)',h): e.append((n,l,'foto sem alt'))
+        for j in re.findall(r'ld\+json">(.*?)</script>',h,re.S): json.loads(j)
+    for t,(_,c) in TIPO.items():
+        k=1.05/(luz(c)+.05)
+        if k<4.5: e.append(('contraste',t,round(k,2)))
+    return e
+def webflow(todas):
+    itens=[{'fieldData':{'name':d['nome']['pt'],'slug':d['slug']},'linguas':{l:{'name':d['nome'][l],'chapeu':f"{NOME[l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'quando':d['quando'][l],'onde':d['onde'][l],'foto-de-compartilhamento-worker':W+'leves-h/'+d['foto']['chave']+'-1600.webp' if tem(d.get('foto')) else 'FALTA A FOTO'} for l in L}} for d in todas]
+    base=f'{W}series/encontros/'
+    return {'leia':'Nada foi gravado. Passos em ../LEIA.md.','colecao':{'displayName':'Encontros','singularName':'Encontro','slug':'encounters','campos (todos PlainText)':['chapeu','resumo','titulo-seo','descricao-seo','quando','onde','foto-de-compartilhamento-worker'],'sem':'corpo: o texto vem do Worker'},
+      'modelo':{'head':f'<link rel="stylesheet" href="{base}encontros-{VER}.css">','footer':f'<script src="{base}encontros-{VER}.js" defer></script>'},
+      'entrada':{'title':NOME['pt'],'slug':'encounters','h1':TIT,'seo':{l:{'title':SEO_T[l],'description':SEO_D[l]} for l in L},'head':f'<link rel="stylesheet" href="{base}encontros-{VER}.css">','footer':f'<script src="{base}encontros-{VER}.js" defer></script>'},'itens':itens}
+if __name__=='__main__':
+    T=[le(n) for n in PRONTAS]; os.makedirs(SAI,exist_ok=True); S={}
+    for l in L:
+        S['entrada',l]=entrada(l,T)
+        for d in T: S[d['slug'],l]=historia(d,l,T)
+    P={k:re.sub(r'<!--PEND-->.*?<!--/PEND-->','',h,flags=re.S) for k,h in S.items()}
+    for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
+    open(f'{SAI}/encontros-{VER}.css','w',encoding='utf8').write(css())
+    open(f'{SAI}/encontros-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER))
+    json.dump(webflow(T),open(A+'/webflow.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+    if '--teste' in sys.argv:
+        import teste; teste.grava(S,A+'/teste',VER)
+    e=confere(T,P); print('OK' if not e else e); print(len(P),'páginas; maior',max(len(h.encode()) for h in P.values())//1024,'KB; faltam fotos:',[d['foto']['arquivo'] for d in T if not tem(d.get('foto'))]); sys.exit(bool(e))

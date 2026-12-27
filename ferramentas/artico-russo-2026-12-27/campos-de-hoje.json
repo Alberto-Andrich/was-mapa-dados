@@ -1,0 +1,74 @@
+{
+ "murmansk": {
+  "pt": {
+   "resumo": "A maior cidade ao norte do Círculo Polar: o quebra-gelo nuclear Lenin, o memorial do Aliocha, a aurora boreal, Teriberka e o Mar de Barents, e a chegada de Aleixo Belov em 2025.",
+   "descricao-seo": "Guia de Murmansk: quebra-gelo Lenin, Aliocha, Teriberka, aurora boreal, Khibiny, melhor época, como chegar e o aviso de viagem para a Rússia."
+  },
+  "en": {
+   "resumo": "The largest city north of the Arctic Circle: the nuclear icebreaker Lenin, the Alyosha memorial, the northern lights, Teriberka and the Barents Sea, and Aleixo Belov's arrival in 2025.",
+   "descricao-seo": "Guide to Murmansk: the icebreaker Lenin, the Alyosha memorial, Teriberka, northern lights, the Khibiny, when to go and Aleixo Belov’s 2025 arrival."
+  },
+  "es": {
+   "resumo": "La mayor ciudad al norte del círculo polar ártico: el rompehielos nuclear Lenin, el memorial de Aliosha, la aurora boreal, Teriberka y el mar de Barents, y la llegada de Aleixo Belov en 2025.",
+   "descricao-seo": "Guía de Múrmansk: el rompehielos Lenin, el memorial de Aliosha, Teriberka, la aurora boreal, los Jibiny, cuándo ir y la llegada de Aleixo Belov en 2025."
+  },
+  "fr": {
+   "resumo": "La plus grande ville au nord du cercle polaire : brise-glace Lénine, Aliocha, aurores, Teriberka et Aleixo Belov en 2025.",
+   "descricao-seo": "Guide de Mourmansk : brise-glace Lénine, Aliocha, Teriberka, aurore boréale, Khibiny, meilleure période, accès et conseils aux voyageurs pour la Russie."
+  }
+ },
+ "northeast-passage": {
+  "pt": {
+   "resumo": "O caminho entre o Atlântico e o Pacífico pela costa ártica da Rússia: o Cabo Chelyuskin, a Ilha Wrangel, ursos-polares e morsas, o Vega de Nordenskiöld e a travessia de Aleixo Belov em 2025.",
+   "descricao-seo": "Guia da Passagem Nordeste: Rota do Mar do Norte, Cabo Chelyuskin, Ilha Wrangel, Delta do Lena, melhor época, regras para navegar e o aviso de viagem para a Rússia."
+  },
+  "en": {
+   "resumo": "The route between the Atlantic and the Pacific along Russia's Arctic coast: Cape Chelyuskin, Wrangel Island, polar bears and walruses, Nordenskiöld's Vega and Aleixo Belov's 2025 crossing.",
+   "descricao-seo": "Guide to the Northeast Passage: the Northern Sea Route, Cape Chelyuskin, Wrangel Island, the Lena Delta, best season, sailing rules and Russia advisory."
+  },
+  "es": {
+   "resumo": "La ruta entre el Atlántico y el Pacífico por la costa ártica de Rusia: el cabo Cheliuskin, la isla Wrangel, osos polares y morsas, el Vega de Nordenskiöld y la travesía de Aleixo Belov en 2025.",
+   "descricao-seo": "Guía del Paso del Noreste: Ruta del Mar del Norte, cabo Cheliuskin, isla Wrangel, delta del Lena, mejor época, reglas para navegar y avisos sobre Rusia."
+  },
+  "fr": {
+   "resumo": "De l’Atlantique au Pacifique par l’Arctique russe : cap Tcheliouskine, île Wrangel, la Vega et Aleixo Belov.",
+   "descricao-seo": "Guide du passage du Nord-Est : route maritime du Nord, cap Tcheliouskine, île Wrangel, delta de la Léna, saison, règles et conseils pour la Russie."
+  }
+ },
+ "wrangel-island": {
+  "pt": {
+   "resumo": "A reserva natural do Ártico russo com a maior densidade de tocas de ursos-polares do mundo, a maior população de morsas do Pacífico, os últimos mamutes da Terra e a passagem de Aleixo Belov pelo Estreito de Long em 2025.",
+   "descricao-seo": "Guia da Ilha Wrangel: como chegar, melhor época, ursos-polares, morsas, mamutes, a história do Karluk e de Ada Blackjack e o aviso de viagem para a Rússia."
+  },
+  "en": {
+   "resumo": "The Russian Arctic nature reserve with the world's highest density of polar bear dens, the largest population of Pacific walruses, the last mammoths on Earth and Aleixo Belov's 2025 passage through the Long Strait.",
+   "descricao-seo": "Wrangel Island guide: getting there, best time, polar bears, walruses, mammoths, the story of the Karluk and Ada Blackjack, and travel advice for Russia."
+  },
+  "es": {
+   "resumo": "La reserva natural del Ártico ruso con la mayor densidad de oseras de osos polares del mundo, la mayor población de morsas del Pacífico, los últimos mamuts de la Tierra y el paso de Aleixo Belov por el estrecho de Long en 2025.",
+   "descricao-seo": "Guía de la isla Wrangel: cómo llegar, mejor época, osos polares, morsas, mamuts, la historia del Karluk y de Ada Blackjack y la recomendación de viaje para Rusia."
+  },
+  "fr": {
+   "resumo": "La réserve naturelle de l’Arctique russe qui compte la plus forte densité de tanières d’ours polaires au monde, la plus grande population de morses du Pacifique, les derniers mammouths de la Terre et le passage d’Aleixo Belov par le détroit de Long en 2025.",
+   "descricao-seo": "Guide de l’île Wrangel : accès, meilleure période, ours polaires, morses, mammouths, le Karluk et Ada Blackjack, conseils pour la Russie."
+  }
+ },
+ "cape-chelyuskin": {
+  "pt": {
+   "resumo": "O ponto mais ao norte do continente asiático, na Península de Taymyr: a estação polar, o Estreito de Vilkitsky, a fauna do alto Ártico, o Vega e o Maud e a passagem de Aleixo Belov em 2025.",
+   "descricao-seo": "Guia do Cabo Chelyuskin: como chegar, melhor época, fauna, a estação polar, a história do Vega e do Maud e o aviso de viagem para a Rússia."
+  },
+  "en": {
+   "resumo": "The northernmost point of mainland Asia, on the Taymyr Peninsula: the polar station, the Vilkitsky Strait, high Arctic wildlife, the Vega and the Maud, and Aleixo Belov's 2025 passage.",
+   "descricao-seo": "Guide to Cape Chelyuskin: getting there, best time, wildlife, the polar station, the story of the Vega and the Maud, and the travel advice for Russia."
+  },
+  "es": {
+   "resumo": "El punto más septentrional de Asia continental, en la península de Taimir: la estación polar, el estrecho de Vilkitski, la fauna del alto Ártico, el Vega y el Maud y el paso de Aleixo Belov en 2025.",
+   "descricao-seo": "Guía del cabo Cheliuskin: cómo llegar, mejor época, fauna, la estación polar, la historia del Vega y del Maud y la advertencia de viaje para Rusia."
+  },
+  "fr": {
+   "resumo": "Le point le plus au nord de l’Asie continentale, péninsule de Taïmyr : station polaire, Vega, Maud et Belov.",
+   "descricao-seo": "Guide du cap Tcheliouskine : accès, meilleure période, faune, station polaire, histoire de la Vega et du Maud et conseils aux voyageurs pour la Russie."
+  }
+ }
+}
