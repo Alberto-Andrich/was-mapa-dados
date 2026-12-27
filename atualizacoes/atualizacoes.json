@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T20:11:27Z",
+ "at": "2026-12-27T21:29:03Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 28,
+ "hoje": 39,
  "dias": {
-  "2026-12-27": 28,
+  "2026-12-27": 39,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -232,7 +232,7 @@
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
    "secao": "Acervo",
-   "titulo": "WASlives, as conversas de 2020",
+   "titulo": "WAS Lives, as conversas de 2020",
    "link": "https://was-mirror.webflow.io/lives",
    "publicado": false
   },
@@ -245,99 +245,99 @@
    "publicado": false
   },
   {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Luis Pardo",
+   "link": "https://was-mirror.webflow.io/explorers/luis-pardo",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "José Maria Sobral",
+   "link": "https://was-mirror.webflow.io/explorers/jose-maria-sobral",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Heinrich Barth",
+   "link": "https://was-mirror.webflow.io/explorers/heinrich-barth",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Dorugu",
+   "link": "https://was-mirror.webflow.io/explorers/dorugu",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Marianne North",
+   "link": "https://was-mirror.webflow.io/explorers/marianne-north",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Luiz Cruls",
+   "link": "https://was-mirror.webflow.io/explorers/luiz-cruls",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Edgard Roquette-Pinto",
+   "link": "https://was-mirror.webflow.io/explorers/edgard-roquette-pinto",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Evliya Çelebi",
+   "link": "https://was-mirror.webflow.io/explorers/evliya-celebi",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Radar",
+   "titulo": "Branqueamento de corais em 2027",
+   "link": "https://was-mirror.webflow.io/radar/coral-bleaching-forecast-2027",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Radar",
+   "titulo": "Reserva marinha Rei Dom Carlos",
+   "link": "https://was-mirror.webflow.io/radar/portugal-rei-dom-carlos-marine-reserve",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Galerias",
+   "titulo": "Thistlegorm com fotos reais",
+   "link": "https://was-mirror.webflow.io/galerias/thistlegorm",
+   "publicado": false
+  },
+  {
    "t": "2026-12-25T12:00-03:00",
    "hora": false,
    "secao": "Grandes exploradores",
    "titulo": "Niède Guidon",
    "link": "https://was-mirror.webflow.io/explorers/niede-guidon",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-25T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Keish",
-   "link": "https://was-mirror.webflow.io/explorers/keish-skookum-jim",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Cavernas do Peruaçu",
-   "link": "https://was-mirror.webflow.io/destinations/peruacu-caves",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Rota Lund e Lagoa Santa",
-   "link": "https://was-mirror.webflow.io/destinations/lund-route-lagoa-santa",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Longitude",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/longitude",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "In the Heart of the Sea",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-the-heart-of-the-sea",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Livros 438 Days",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/438-days",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "The Wager",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-wager",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "We, the Navigators",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/we-the-navigators",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "In the Kingdom of Ice",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-the-kingdom-of-ice",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "The Lost Men",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-lost-men",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "L’Africain du Groenland",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/lafricain-du-groenland",
    "publicado": false
   }
  ]
