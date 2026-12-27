@@ -1,0 +1,1428 @@
+{
+ "nan-madol": [
+  {
+   "n": 8,
+   "foco": [
+    0.77,
+    0.5
+   ],
+   "alt": {
+    "pt": "Muralha de pedra coberta de plantas, ao lado de um caminho e de um canal, em Nan Madol",
+    "en": "Stone wall covered in plants, beside a path and a canal, at Nan Madol",
+    "es": "Muralla de piedra cubierta de plantas, junto a un sendero y un canal, en Nan Madol",
+    "fr": "Muraille de pierre couverte de plantes, au bord d'un sentier et d'un canal, à Nan Madol"
+   },
+   "motivo": "muralha e canal vistos do caminho"
+  },
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.33
+   ],
+   "alt": {
+    "pt": "Blocos compridos de basalto alternados com fileiras de pedras menores, numa parede de Nan Madol",
+    "en": "Long basalt blocks alternating with rows of smaller stones, in a wall at Nan Madol",
+    "es": "Bloques largos de basalto alternados con hileras de piedras más pequeñas, en un muro de Nan Madol",
+    "fr": "Longs blocs de basalte alternant avec des rangées de pierres plus petites, dans un mur de Nan Madol"
+   },
+   "motivo": "detalhe do encaixe do basalto"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Molusco gigante de manto azul com pontos claros, preso ao coral, em Pohnpei",
+    "en": "Giant clam with a blue mantle and light spots, set in coral, in Pohnpei",
+    "es": "Almeja gigante de manto azul con puntos claros, encajada en el coral, en Pohnpei",
+    "fr": "Bénitier au manteau bleu tacheté de clair, logé dans le corail, à Pohnpei"
+   },
+   "motivo": "vida no recife"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.5,
+    0.21
+   ],
+   "alt": {
+    "pt": "Cachoeira Kepirohi, que se abre em leque sobre a rocha escura, na ilha de Pohnpei",
+    "en": "Kepirohi Waterfall fanning out over dark rock, on the island of Pohnpei",
+    "es": "Cascada Kepirohi, que se abre en abanico sobre la roca oscura, en la isla de Pohnpei",
+    "fr": "Cascade de Kepirohi, qui s'ouvre en éventail sur la roche sombre, sur l'île de Pohnpei"
+   },
+   "motivo": "cachoeira perto das ruínas"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.07,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rochedos cercados de mata, com o mar e os recifes de Pohnpei ao fundo, vistos da crista de Sokehs",
+    "en": "Rocky outcrops ringed by forest, with the sea and reefs of Pohnpei beyond, seen from Sokehs Ridge",
+    "es": "Peñascos rodeados de selva, con el mar y los arrecifes de Pohnpei al fondo, vistos desde la cresta de Sokehs",
+    "fr": "Rochers entourés de forêt, avec la mer et les récifs de Pohnpei au fond, vus de la crête de Sokehs"
+   },
+   "motivo": "a ilha vista do alto"
+  }
+ ],
+ "rock-of-gibraltar": [
+  {
+   "n": 3,
+   "foco": [
+    0.54,
+    0.05
+   ],
+   "alt": {
+    "pt": "Dois macacos-de-gibraltar com um filhote sobre um muro, com a cidade e a baía ao fundo, em Gibraltar",
+    "en": "Two Barbary macaques with an infant on a wall, with the city and the bay behind, in Gibraltar",
+    "es": "Dos macacos de Gibraltar con una cría sobre un muro, con la ciudad y la bahía al fondo, en Gibraltar",
+    "fr": "Deux macaques de Barbarie avec un petit sur un muret, avec la ville et la baie au fond, à Gibraltar"
+   },
+   "motivo": "macacos, os moradores famosos"
+  },
+  {
+   "n": 16,
+   "foco": [
+    0.5,
+    0.18
+   ],
+   "alt": {
+    "pt": "Farol de Europa Point, branco com uma faixa vermelha, diante do mar, em Gibraltar",
+    "en": "Europa Point Lighthouse, white with a red band, in front of the sea, in Gibraltar",
+    "es": "Faro de Punta Europa, blanco con una franja roja, frente al mar, en Gibraltar",
+    "fr": "Phare de la pointe de l'Europe, blanc à bande rouge, face à la mer, à Gibraltar"
+   },
+   "motivo": "farol"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Escadaria de pedra entre plantas e rocha clara, na trilha Mediterranean Steps, em Gibraltar",
+    "en": "Stone stairway between plants and pale rock on the Mediterranean Steps trail, in Gibraltar",
+    "es": "Escalera de piedra entre plantas y roca clara, en el sendero Mediterranean Steps, en Gibraltar",
+    "fr": "Escalier de pierre entre les plantes et la roche claire, sur le sentier Mediterranean Steps, à Gibraltar"
+   },
+   "motivo": "trilha"
+  },
+  {
+   "n": 23,
+   "foco": [
+    0.5,
+    0.33
+   ],
+   "alt": {
+    "pt": "Colunas e estalactites iluminadas na caverna de St. Michael, dentro do Rochedo de Gibraltar",
+    "en": "Lit columns and stalactites in St. Michael's Cave, inside the Rock of Gibraltar",
+    "es": "Columnas y estalactitas iluminadas en la cueva de San Miguel, dentro del Peñón de Gibraltar",
+    "fr": "Colonnes et stalactites éclairées dans la grotte Saint-Michel, à l'intérieur du rocher de Gibraltar"
+   },
+   "motivo": "dentro da rocha"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.65,
+    0.82
+   ],
+   "alt": {
+    "pt": "O Rochedo de Gibraltar visto de uma praia com palmeiras em La Línea de la Concepción, na Espanha",
+    "en": "The Rock of Gibraltar seen from a beach with palm trees in La Línea de la Concepción, Spain",
+    "es": "El Peñón de Gibraltar visto desde una playa con palmeras en La Línea de la Concepción, España",
+    "fr": "Le rocher de Gibraltar vu d'une plage bordée de palmiers à La Línea de la Concepción, en Espagne"
+   },
+   "motivo": "o rochedo visto da Espanha"
+  }
+ ],
+ "durmitor-national-park": [
+  {
+   "n": 4,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "alt": {
+    "pt": "Estrada em curva ao pé do pico rochoso Uvita Greda, nas montanhas Durmitor",
+    "en": "Curving road below the rocky peak of Uvita Greda, in the Durmitor mountains",
+    "es": "Carretera en curva al pie del pico rocoso Uvita Greda, en las montañas Durmitor",
+    "fr": "Route en virage au pied du pic rocheux Uvita Greda, dans les monts Durmitor"
+   },
+   "motivo": "estrada de montanha"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rio Tara no fundo do cânion, entre encostas cobertas de mata, visto da ponte Đurđevića Tara",
+    "en": "Tara River at the bottom of its canyon, between forested slopes, seen from the Đurđevića Tara Bridge",
+    "es": "Río Tara en el fondo del cañón, entre laderas cubiertas de bosque, visto desde el puente Đurđevića Tara",
+    "fr": "La Tara au fond de son canyon, entre des versants boisés, vue du pont de Đurđevića Tara"
+   },
+   "motivo": "o rio no fundo do cânion"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.47
+   ],
+   "alt": {
+    "pt": "Pedra clara cercada de água azul transparente, com o fundo de seixos à vista, no Parque Nacional de Durmitor",
+    "en": "Pale boulder in clear blue water, with the pebble bed showing, in Durmitor National Park",
+    "es": "Piedra clara rodeada de agua azul transparente, con el fondo de guijarros a la vista, en el Parque Nacional de Durmitor",
+    "fr": "Rocher clair dans une eau bleue transparente, au-dessus d'un fond de galets, dans le parc national du Durmitor"
+   },
+   "motivo": "detalhe da água"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.59,
+    0.85
+   ],
+   "alt": {
+    "pt": "Lago Škrčko, de água azul, no fundo de um vale entre paredões de rocha, no Durmitor",
+    "en": "Blue Škrčko lake at the bottom of a valley between rock walls, in Durmitor",
+    "es": "Lago Škrčko, de agua azul, en el fondo de un valle entre paredes de roca, en el Durmitor",
+    "fr": "Lac Škrčko, aux eaux bleues, au fond d'une vallée entre des parois rocheuses, dans le Durmitor"
+   },
+   "motivo": "lago glacial visto do alto"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.71
+   ],
+   "alt": {
+    "pt": "Arcos da ponte Đurđevića Tara acima da mata, no cânion do rio Tara",
+    "en": "Arches of the Đurđevića Tara Bridge above the forest, in the Tara River canyon",
+    "es": "Arcos del puente Đurđevića Tara sobre el bosque, en el cañón del río Tara",
+    "fr": "Arches du pont de Đurđevića Tara au-dessus de la forêt, dans le canyon de la Tara"
+   },
+   "motivo": "ponte"
+  }
+ ],
+ "rila-national-park": [
+  {
+   "n": 8,
+   "foco": [
+    0.67,
+    0.5
+   ],
+   "alt": {
+    "pt": "Flores roxas de croco diante de montanhas ainda com neve, na área de Malyovitsa, em Rila",
+    "en": "Purple crocus flowers in front of mountains still holding snow, in the Malyovitsa area of Rila",
+    "es": "Flores moradas de croco ante montañas todavía con nieve, en la zona de Malyovitsa, en Rila",
+    "fr": "Fleurs violettes de crocus devant des montagnes encore enneigées, dans le secteur de Malyovitsa, à Rila"
+   },
+   "motivo": "primavera"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.36
+   ],
+   "alt": {
+    "pt": "Cachoeira Skakavitsa descendo entre paredões e blocos de rocha, nas montanhas de Rila",
+    "en": "Skakavitsa Waterfall dropping between cliffs and boulders, in the Rila mountains",
+    "es": "Cascada Skakavitsa cayendo entre paredes y bloques de roca, en las montañas de Rila",
+    "fr": "Cascade de Skakavitsa tombant entre parois et blocs de roche, dans les montagnes de Rila"
+   },
+   "motivo": "cachoeira"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.24
+   ],
+   "alt": {
+    "pt": "Marco de concreto com a bandeira da Bulgária no cume do Musala, nas montanhas de Rila",
+    "en": "Concrete marker with the Bulgarian flag on the summit of Musala, in the Rila mountains",
+    "es": "Hito de hormigón con la bandera de Bulgaria en la cumbre del Musala, en las montañas de Rila",
+    "fr": "Borne en béton avec le drapeau bulgare au sommet du Musala, dans les montagnes de Rila"
+   },
+   "motivo": "o cume mais alto"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Pinheiros e montanhas cobertos de neve, com o pico Malyovitsa ao fundo, em Rila",
+    "en": "Snow-covered conifers and mountains, with Malyovitsa peak in the distance, in Rila",
+    "es": "Coníferas y montañas cubiertas de nieve, con el pico Malyovitsa al fondo, en Rila",
+    "fr": "Conifères et montagnes couverts de neige, avec le pic Malyovitsa au fond, à Rila"
+   },
+   "motivo": "inverno"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.5,
+    0.19
+   ],
+   "alt": {
+    "pt": "Igreja de arcos listrados em preto e branco e cúpulas, no pátio do Mosteiro de Rila",
+    "en": "Church with black and white striped arches and domes, in the courtyard of Rila Monastery",
+    "es": "Iglesia de arcos a rayas blancas y negras y cúpulas, en el patio del Monasterio de Rila",
+    "fr": "Église à arcades rayées de noir et blanc et à coupoles, dans la cour du monastère de Rila"
+   },
+   "motivo": "arquitetura"
+  }
+ ],
+ "jotunheimen-national-park": [
+  {
+   "n": 1,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Estrada Fv55 entre paredes de neve em junho, no planalto de Sognefjellet, junto a Jotunheimen",
+    "en": "Fv55 road between walls of snow in June, on the Sognefjellet plateau, next to Jotunheimen",
+    "es": "Carretera Fv55 entre paredes de nieve en junio, en la meseta de Sognefjellet, junto a Jotunheimen",
+    "fr": "Route Fv55 entre des murs de neige en juin, sur le plateau de Sognefjellet, près de Jotunheimen"
+   },
+   "motivo": "estrada com neve"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.43,
+    0.5
+   ],
+   "alt": {
+    "pt": "Abrigo Knut Voles, de pedra e vidro, cercado de neve no Galdhøpiggen, em Jotunheimen",
+    "en": "Knut Voles hut, of stone and glass, surrounded by snow on Galdhøpiggen, in Jotunheimen",
+    "es": "Refugio Knut Voles, de piedra y vidrio, rodeado de nieve en el Galdhøpiggen, en Jotunheimen",
+    "fr": "Refuge Knut Voles, en pierre et en verre, entouré de neige sur le Galdhøpiggen, dans le Jotunheimen"
+   },
+   "motivo": "abrigo no alto da montanha"
+  },
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.62
+   ],
+   "alt": {
+    "pt": "Pilha de pedras com um T vermelho que marca a trilha, num vale verde de Jotunheimen",
+    "en": "Stone cairn with a red T marking the trail, in a green valley in Jotunheimen",
+    "es": "Montón de piedras con una T roja que marca el sendero, en un valle verde de Jotunheimen",
+    "fr": "Cairn portant un T rouge qui balise le sentier, dans une vallée verte du Jotunheimen"
+   },
+   "motivo": "marco de trilha"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.68,
+    0.31
+   ],
+   "alt": {
+    "pt": "Picos rochosos e geleira do maciço Hurrungane, em Jotunheimen",
+    "en": "Rocky peaks and glacier of the Hurrungane massif, in Jotunheimen",
+    "es": "Picos rocosos y glaciar del macizo Hurrungane, en Jotunheimen",
+    "fr": "Pics rocheux et glacier du massif du Hurrungane, dans le Jotunheimen"
+   },
+   "motivo": "picos e geleira"
+  },
+  {
+   "n": 16,
+   "foco": [
+    1.0,
+    0.65
+   ],
+   "alt": {
+    "pt": "Barco de passageiros no lago Gjende, ao pé de uma encosta rochosa, perto de Gjendesheim",
+    "en": "Passenger boat on Lake Gjende, below a rocky slope, near Gjendesheim",
+    "es": "Barco de pasajeros en el lago Gjende, al pie de una ladera rocosa, cerca de Gjendesheim",
+    "fr": "Bateau de passagers sur le lac Gjende, au pied d'un versant rocheux, près de Gjendesheim"
+   },
+   "motivo": "barco no lago"
+  }
+ ],
+ "bialowieza-national-park": [
+  {
+   "n": 7,
+   "foco": [
+    0.76,
+    0.35
+   ],
+   "alt": {
+    "pt": "Bisão-europeu macho jovem na grama com geada, diante de arbustos, na Floresta de Białowieża, na Polônia",
+    "en": "Young male European bison on frosty grass, in front of bushes, in Białowieża Forest, Poland",
+    "es": "Bisonte europeo macho joven en la hierba con escarcha, ante unos arbustos, en el bosque de Białowieża, Polonia",
+    "fr": "Jeune bison d'Europe mâle dans l'herbe givrée, devant des buissons, en forêt de Białowieża, en Pologne"
+   },
+   "motivo": "bisão"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Tronco caído com musgo entre árvores altas e plantas rasteiras, na reserva estrita de Białowieża",
+    "en": "Mossy fallen trunk among tall trees and ground plants, in the strict reserve of Białowieża",
+    "es": "Tronco caído con musgo entre árboles altos y plantas bajas, en la reserva estricta de Białowieża",
+    "fr": "Tronc moussu tombé entre de grands arbres et des plantes basses, dans la réserve intégrale de Białowieża"
+   },
+   "motivo": "a mata da reserva estrita"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.64
+   ],
+   "alt": {
+    "pt": "Flor roxa de campânula no antigo parque do palácio, em Białowieża",
+    "en": "Purple bellflower in the former palace park, in Białowieża",
+    "es": "Flor morada de campanilla en el antiguo parque del palacio, en Białowieża",
+    "fr": "Campanule violette dans l'ancien parc du palais, à Białowieża"
+   },
+   "motivo": "flor"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.77,
+    0.5
+   ],
+   "alt": {
+    "pt": "Antigo estábulo do palácio dos czares, de madeira amarela e tijolo, em Białowieża",
+    "en": "Former stable of the tsars' palace, in yellow timber and brick, in Białowieża",
+    "es": "Antiguo establo del palacio de los zares, de madera amarilla y ladrillo, en Białowieża",
+    "fr": "Ancienne écurie du palais des tsars, en bois jaune et en brique, à Białowieża"
+   },
+   "motivo": "arquitetura"
+  },
+  {
+   "n": 32,
+   "foco": [
+    0.5,
+    0.24
+   ],
+   "alt": {
+    "pt": "Árvore morta de galhos secos entre coníferas, vista de baixo, no Parque Nacional de Białowieża",
+    "en": "Dead tree with bare branches among conifers, seen from below, in Białowieża National Park",
+    "es": "Árbol muerto de ramas secas entre coníferas, visto desde abajo, en el Parque Nacional de Białowieża",
+    "fr": "Arbre mort aux branches nues entre des conifères, vu d'en bas, dans le parc national de Białowieża"
+   },
+   "motivo": "árvore morta em pé"
+  }
+ ],
+ "skellig-michael": [
+  {
+   "n": 7,
+   "foco": [
+    0.4,
+    0.95
+   ],
+   "alt": {
+    "pt": "Papagaio-do-mar de bico alaranjado parado sobre uma rocha, em Skellig Michael",
+    "en": "Puffin with an orange bill standing on a rock, on Skellig Michael",
+    "es": "Frailecillo de pico anaranjado posado sobre una roca, en Skellig Michael",
+    "fr": "Macareux au bec orangé posé sur un rocher, à Skellig Michael"
+   },
+   "motivo": "papagaio-do-mar"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cabana de pedra em forma de colmeia e lápides do cemitério no mosteiro de Skellig Michael, com o mar ao fundo",
+    "en": "Beehive-shaped stone hut and graveyard slabs at the Skellig Michael monastery, with the sea behind",
+    "es": "Cabaña de piedra en forma de colmena y lápidas del cementerio en el monasterio de Skellig Michael, con el mar al fondo",
+    "fr": "Cabane de pierre en forme de ruche et stèles du cimetière au monastère de Skellig Michael, avec la mer au fond"
+   },
+   "motivo": "mosteiro"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Escadaria de pedra subindo a encosta verde de Skellig Michael, com visitantes de costas e ao longe",
+    "en": "Stone stairway climbing the green slope of Skellig Michael, with visitors seen from behind and far off",
+    "es": "Escalera de piedra que sube la ladera verde de Skellig Michael, con visitantes de espaldas y a lo lejos",
+    "fr": "Escalier de pierre montant le versant vert de Skellig Michael, avec des visiteurs de dos et au loin"
+   },
+   "motivo": "a escadaria"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "A ilhota Little Skellig no mar, vista por uma abertura de pedra da igreja medieval de Skellig Michael",
+    "en": "The islet of Little Skellig in the sea, seen through a stone opening in the medieval church on Skellig Michael",
+    "es": "El islote Little Skellig en el mar, visto por una abertura de piedra de la iglesia medieval de Skellig Michael",
+    "fr": "L'îlot de Little Skellig dans la mer, vu par une ouverture de pierre de l'église médiévale de Skellig Michael"
+   },
+   "motivo": "vista pela janela"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.78,
+    0.67
+   ],
+   "alt": {
+    "pt": "Barcos azuis e brancos no cais de Portmagee, de onde se sai para Skellig Michael",
+    "en": "Blue and white boats at the pier in Portmagee, the departure point for Skellig Michael",
+    "es": "Barcos azules y blancos en el muelle de Portmagee, de donde se sale hacia Skellig Michael",
+    "fr": "Bateaux bleus et blancs au quai de Portmagee, d'où l'on part pour Skellig Michael"
+   },
+   "motivo": "o porto de partida"
+  }
+ ],
+ "ben-nevis": [
+  {
+   "n": 31,
+   "foco": [
+    0.57,
+    0.15
+   ],
+   "alt": {
+    "pt": "Marco de concreto sobre uma pilha de pedras no cume do Ben Nevis, na Escócia",
+    "en": "Trig point on top of a stone cairn at the summit of Ben Nevis, in Scotland",
+    "es": "Vértice geodésico sobre un montículo de piedras en la cumbre del Ben Nevis, en Escocia",
+    "fr": "Borne géodésique sur un tas de pierres au sommet du Ben Nevis, en Écosse"
+   },
+   "motivo": "o cume"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.39,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cachoeira Polldubh caindo entre rochas e mato, no vale Glen Nevis",
+    "en": "Polldubh Falls dropping between rocks and greenery, in Glen Nevis",
+    "es": "Cascada Polldubh cayendo entre rocas y vegetación, en el valle Glen Nevis",
+    "fr": "Chutes de Polldubh entre les rochers et la verdure, dans la vallée de Glen Nevis"
+   },
+   "motivo": "cachoeira do vale"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Encosta verde com árvores e um morro rochoso sob céu azul, em Glen Nevis",
+    "en": "Green slope with trees and a rocky hill under a blue sky, in Glen Nevis",
+    "es": "Ladera verde con árboles y un cerro rocoso bajo un cielo azul, en Glen Nevis",
+    "fr": "Versant vert boisé et colline rocheuse sous un ciel bleu, à Glen Nevis"
+   },
+   "motivo": "o vale no verão"
+  },
+  {
+   "n": 18,
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "alt": {
+    "pt": "Ben Nevis com luz rosada antes do pôr do sol, visto da margem do lago Loch Linnhe, junto a Fort William",
+    "en": "Ben Nevis in pink light before sunset, seen from the shore of Loch Linnhe, near Fort William",
+    "es": "El Ben Nevis con luz rosada antes de la puesta de sol, visto desde la orilla del Loch Linnhe, junto a Fort William",
+    "fr": "Le Ben Nevis dans une lumière rosée avant le coucher du soleil, vu de la rive du Loch Linnhe, près de Fort William"
+   },
+   "motivo": "a montanha vista da água"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Trem a vapor Jacobite, que sai de Fort William, atravessando o viaduto de Glenfinnan",
+    "en": "The Jacobite steam train, which leaves from Fort William, crossing the Glenfinnan Viaduct",
+    "es": "Tren de vapor Jacobite, que sale de Fort William, cruzando el viaducto de Glenfinnan",
+    "fr": "Le train à vapeur Jacobite, qui part de Fort William, sur le viaduc de Glenfinnan"
+   },
+   "motivo": "trem a vapor na região"
+  }
+ ],
+ "lanse-aux-meadows": [
+  {
+   "n": 1,
+   "foco": [
+    0.66,
+    0.5
+   ],
+   "alt": {
+    "pt": "Silhuetas de metal de seis nórdicos sobre as rochas, em L'Anse aux Meadows, na Terra Nova",
+    "en": "Metal silhouettes of six Norse figures on the rocks at L'Anse aux Meadows, Newfoundland",
+    "es": "Siluetas de metal de seis nórdicos sobre las rocas, en L'Anse aux Meadows, Terranova",
+    "fr": "Silhouettes en métal de six Scandinaves sur les rochers, à L'Anse aux Meadows, Terre-Neuve"
+   },
+   "motivo": "escultura dos nórdicos"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.94,
+    0.5
+   ],
+   "alt": {
+    "pt": "Barco branco sobre um cais de troncos, junto ao mar e às pedras, em L'Anse aux Meadows",
+    "en": "White boat on a log wharf beside the sea and boulders, at L'Anse aux Meadows",
+    "es": "Barco blanco sobre un muelle de troncos, junto al mar y las piedras, en L'Anse aux Meadows",
+    "fr": "Bateau blanc sur un quai de rondins, au bord de la mer et des rochers, à L'Anse aux Meadows"
+   },
+   "motivo": "a costa de pescadores"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "alt": {
+    "pt": "Iceberg branco e azul diante de um paredão escuro, em St. Anthony, na Terra Nova",
+    "en": "White and blue iceberg in front of a dark cliff, at St. Anthony, Newfoundland",
+    "es": "Iceberg blanco y azul ante un acantilado oscuro, en St. Anthony, Terranova",
+    "fr": "Iceberg blanc et bleu devant une falaise sombre, à St. Anthony, Terre-Neuve"
+   },
+   "motivo": "iceberg de verão"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.15,
+    0.5
+   ],
+   "alt": {
+    "pt": "Interior de casa nórdica reconstruída, com tear, bancos de madeira e fogo aceso, em L'Anse aux Meadows",
+    "en": "Inside a reconstructed Norse hall, with a loom, wooden benches and a fire burning, at L'Anse aux Meadows",
+    "es": "Interior de una casa nórdica reconstruida, con telar, bancos de madera y fuego encendido, en L'Anse aux Meadows",
+    "fr": "Intérieur d'une maison nordique reconstituée, avec métier à tisser, bancs de bois et feu, à L'Anse aux Meadows"
+   },
+   "motivo": "dentro da casa"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.4,
+    0.35
+   ],
+   "alt": {
+    "pt": "Escultura de bronze esverdeado em duas partes, sobre um deque de madeira, em L'Anse aux Meadows",
+    "en": "Two-part sculpture in greenish bronze on a wooden boardwalk, at L'Anse aux Meadows",
+    "es": "Escultura de bronce verdoso en dos partes, sobre una pasarela de madera, en L'Anse aux Meadows",
+    "fr": "Sculpture en deux parties, en bronze verdi, sur une passerelle de bois, à L'Anse aux Meadows"
+   },
+   "motivo": "arte no caminho"
+  }
+ ],
+ "klondike-chilkoot-trail": [
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Barcos dobráveis abandonados na corrida do ouro, amontoados junto à Chilkoot Trail, com um caminhante ao lado",
+    "en": "Collapsible boats abandoned in the gold rush, in a heap beside the Chilkoot Trail, with a hiker nearby",
+    "es": "Botes plegables abandonados en la fiebre del oro, amontonados junto al Chilkoot Trail, con un caminante al lado",
+    "fr": "Bateaux pliants abandonnés lors de la ruée vers l'or, en tas au bord du Chilkoot Trail, avec un randonneur à côté"
+   },
+   "motivo": "restos da corrida do ouro"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Draga nº 4, usada na mineração de ouro, com peças enferrujadas à frente, em Dawson City",
+    "en": "Dredge No. 4, used in gold mining, with rusted parts in front, in Dawson City",
+    "es": "Draga n.º 4, usada en la minería de oro, con piezas oxidadas delante, en Dawson City",
+    "fr": "Drague n° 4, utilisée pour extraire l'or, avec des pièces rouillées au premier plan, à Dawson City"
+   },
+   "motivo": "mineração do ouro"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.32,
+    0.12
+   ],
+   "alt": {
+    "pt": "Prédio dos correios de Dawson City, de madeira clara, com torre e porta vermelha",
+    "en": "Post office building in Dawson City, in pale timber, with a tower and a red door",
+    "es": "Edificio de correos de Dawson City, de madera clara, con torre y puerta roja",
+    "fr": "Bâtiment de la poste de Dawson City, en bois clair, avec une tour et une porte rouge"
+   },
+   "motivo": "arquitetura de Dawson"
+  },
+  {
+   "n": 6,
+   "foco": [
+    0.7,
+    0.35
+   ],
+   "alt": {
+    "pt": "Tronco seco na margem do lago Bennett, com gelo e montanhas ao amanhecer, no Yukon",
+    "en": "Driftwood on the shore of Bennett Lake, with ice and mountains at sunrise, in the Yukon",
+    "es": "Tronco seco a orillas del lago Bennett, con hielo y montañas al amanecer, en el Yukón",
+    "fr": "Bois flotté sur la rive du lac Bennett, avec de la glace et des montagnes au lever du soleil, au Yukon"
+   },
+   "motivo": "lago Bennett"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.97,
+    0.5
+   ],
+   "alt": {
+    "pt": "Locomotiva preta número 73 da ferrovia White Pass and Yukon Route, em Skagway, no Alasca",
+    "en": "Black locomotive number 73 of the White Pass and Yukon Route railway, in Skagway, Alaska",
+    "es": "Locomotora negra número 73 del ferrocarril White Pass and Yukon Route, en Skagway, Alaska",
+    "fr": "Locomotive noire numéro 73 du chemin de fer White Pass and Yukon Route, à Skagway, en Alaska"
+   },
+   "motivo": "trem histórico"
+  }
+ ],
+ "ordesa-y-monte-perdido-national-park": [
+  {
+   "n": 7,
+   "foco": [
+    0.39,
+    0.12
+   ],
+   "alt": {
+    "pt": "Vale de Ordesa no outono, com mata colorida e paredões em camadas, visto do mirante de Calcilarruego",
+    "en": "Ordesa Valley in autumn, with coloured forest and layered cliffs, seen from the Calcilarruego viewpoint",
+    "es": "Valle de Ordesa en otoño, con bosque de colores y paredes en capas, visto desde el mirador de Calcilarruego",
+    "fr": "Vallée d'Ordesa en automne, avec forêt colorée et falaises en strates, vue du belvédère de Calcilarruego"
+   },
+   "motivo": "o vale visto de cima"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Cachoeira Cola de Caballo entre paredões de rocha e flores amarelas, no vale de Ordesa",
+    "en": "Cola de Caballo waterfall between rock walls and yellow flowers, in the Ordesa Valley",
+    "es": "Cascada Cola de Caballo entre paredes de roca y flores amarillas, en el valle de Ordesa",
+    "fr": "Cascade Cola de Caballo entre parois rocheuses et fleurs jaunes, dans la vallée d'Ordesa"
+   },
+   "motivo": "cachoeira"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.66
+   ],
+   "alt": {
+    "pt": "Piscina natural de água verde e transparente entre rochas claras, no cânion de Añisclo",
+    "en": "Natural pool of clear green water between pale rocks, in the Añisclo Canyon",
+    "es": "Poza natural de agua verde y transparente entre rocas claras, en el cañón de Añisclo",
+    "fr": "Bassin naturel d'eau verte et transparente entre des rochers clairs, dans le canyon d'Añisclo"
+   },
+   "motivo": "cânion de Añisclo"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.9
+   ],
+   "alt": {
+    "pt": "Corredeiras de Soaso, no rio Arazas, entre árvores de outono e montanhas com névoa, em Ordesa",
+    "en": "Soaso rapids on the Arazas River, among autumn trees and misty mountains, in Ordesa",
+    "es": "Rápidos de Soaso, en el río Arazas, entre árboles de otoño y montañas con niebla, en Ordesa",
+    "fr": "Rapides de Soaso, sur l'Arazas, entre des arbres d'automne et des montagnes brumeuses, à Ordesa"
+   },
+   "motivo": "rio no outono"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.38,
+    0.5
+   ],
+   "alt": {
+    "pt": "Igreja de pedra de San Salvador, em Torla, com montanhas nevadas ao fundo",
+    "en": "Stone church of San Salvador in Torla, with snowy mountains behind",
+    "es": "Iglesia de piedra de San Salvador, en Torla, con montañas nevadas al fondo",
+    "fr": "Église en pierre de San Salvador, à Torla, avec des montagnes enneigées au fond"
+   },
+   "motivo": "vila de entrada"
+  }
+ ],
+ "swiss-national-park": [
+  {
+   "n": 2,
+   "foco": [
+    0.86,
+    0.8
+   ],
+   "alt": {
+    "pt": "Ponte de madeira sobre um riacho de pedras, com trilha e mata, no Val Trupchun, Parque Nacional Suíço",
+    "en": "Wooden footbridge over a stony stream, with a trail and forest, in Val Trupchun, Swiss National Park",
+    "es": "Puente de madera sobre un arroyo de piedras, con sendero y bosque, en Val Trupchun, Parque Nacional Suizo",
+    "fr": "Passerelle en bois sur un ruisseau caillouteux, avec sentier et forêt, dans le Val Trupchun, Parc national suisse"
+   },
+   "motivo": "trilha e ponte"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.7,
+    0.35
+   ],
+   "alt": {
+    "pt": "Vale de cascalho entre montanhas, acima de uma mata dourada de outono, no Parque Nacional Suíço",
+    "en": "Scree valley between mountains, above a golden autumn forest, in the Swiss National Park",
+    "es": "Valle de derrubios entre montañas, sobre un bosque dorado de otoño, en el Parque Nacional Suizo",
+    "fr": "Vallée d'éboulis entre des montagnes, au-dessus d'une forêt dorée d'automne, dans le Parc national suisse"
+   },
+   "motivo": "montanhas no outono"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.61,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cabana antiga de pedra com telhado de madeira, à beira da mata, no Val Trupchun",
+    "en": "Old stone hut with a wooden roof at the edge of the forest, in Val Trupchun",
+    "es": "Cabaña antigua de piedra con tejado de madera, junto al bosque, en Val Trupchun",
+    "fr": "Vieille cabane de pierre au toit de bois, en lisière de forêt, dans le Val Trupchun"
+   },
+   "motivo": "cabana antiga"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.33,
+    0.98
+   ],
+   "alt": {
+    "pt": "Flores lilases num prado verde, com mata e montanhas ao fundo, no Val Trupchun",
+    "en": "Lilac flowers in a green meadow, with forest and mountains behind, in Val Trupchun",
+    "es": "Flores lilas en un prado verde, con bosque y montañas al fondo, en Val Trupchun",
+    "fr": "Fleurs lilas dans un pré vert, avec forêt et montagnes au fond, dans le Val Trupchun"
+   },
+   "motivo": "flores do prado"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "alt": {
+    "pt": "Camadas de rocha dobradas acima de um riacho, no Val Trupchun, Parque Nacional Suíço",
+    "en": "Folded rock layers above a stream, in Val Trupchun, Swiss National Park",
+    "es": "Capas de roca plegadas sobre un arroyo, en Val Trupchun, Parque Nacional Suizo",
+    "fr": "Couches de roche plissées au-dessus d'un ruisseau, dans le Val Trupchun, Parc national suisse"
+   },
+   "motivo": "geologia"
+  }
+ ],
+ "abisko-national-park": [
+  {
+   "n": 1,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Aurora boreal verde sobre arbustos e neve, no Parque Nacional de Abisko",
+    "en": "Green northern lights over bushes and snow, in Abisko National Park",
+    "es": "Aurora boreal verde sobre arbustos y nieve, en el Parque Nacional de Abisko",
+    "fr": "Aurore boréale verte au-dessus d'arbustes et de neige, dans le parc national d'Abisko"
+   },
+   "motivo": "aurora"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.36
+   ],
+   "alt": {
+    "pt": "Rio Abiskojåkka entre bétulas com cores de outono, no Parque Nacional de Abisko",
+    "en": "Abiskojåkka river among birches in autumn colours, in Abisko National Park",
+    "es": "Río Abiskojåkka entre abedules con colores de otoño, en el Parque Nacional de Abisko",
+    "fr": "Rivière Abiskojåkka entre des bouleaux aux couleurs d'automne, dans le parc national d'Abisko"
+   },
+   "motivo": "outono"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.48
+   ],
+   "alt": {
+    "pt": "Salgueiro-anão Salix reticulata, de folhas verdes, visto de perto no Parque Nacional de Abisko",
+    "en": "Close view of net-leaved willow, Salix reticulata, with green leaves, in Abisko National Park",
+    "es": "Sauce enano Salix reticulata, de hojas verdes, visto de cerca en el Parque Nacional de Abisko",
+    "fr": "Saule réticulé, Salix reticulata, aux feuilles vertes, vu de près dans le parc national d'Abisko"
+   },
+   "motivo": "planta ártica"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.34,
+    0.2
+   ],
+   "alt": {
+    "pt": "Ponte vermelha sobre o cânion do rio Abiskojåkka, com água esverdeada, em Abisko",
+    "en": "Red bridge over the canyon of the Abiskojåkka river, with greenish water, in Abisko",
+    "es": "Puente rojo sobre el cañón del río Abiskojåkka, de agua verdosa, en Abisko",
+    "fr": "Pont rouge sur le canyon de la rivière Abiskojåkka, aux eaux verdâtres, à Abisko"
+   },
+   "motivo": "cânion e ponte"
+  },
+  {
+   "n": 18,
+   "foco": [
+    0.1,
+    0.65
+   ],
+   "alt": {
+    "pt": "Árvores cobertas de neve e cabana de madeira, com o lago Torneträsk ao fundo e céu rosado, em Abisko",
+    "en": "Snow-covered trees and a wooden cabin, with Lake Torneträsk behind and a pink sky, in Abisko",
+    "es": "Árboles cubiertos de nieve y cabaña de madera, con el lago Torneträsk al fondo y cielo rosado, en Abisko",
+    "fr": "Arbres enneigés et cabane en bois, avec le lac Torneträsk au fond et un ciel rosé, à Abisko"
+   },
+   "motivo": "inverno"
+  }
+ ],
+ "grytviken": [
+  {
+   "n": 2,
+   "foco": [
+    0.6,
+    0.35
+   ],
+   "alt": {
+    "pt": "Navio baleeiro Petrel, enferrujado e encalhado na praia de Grytviken, com neve ao fundo",
+    "en": "Rusty whaling ship Petrel aground on the beach at Grytviken, with snow behind",
+    "es": "Barco ballenero Petrel, oxidado y varado en la playa de Grytviken, con nieve al fondo",
+    "fr": "Navire baleinier Petrel, rouillé et échoué sur la plage de Grytviken, avec de la neige au fond"
+   },
+   "motivo": "navio baleeiro"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.74,
+    0.95
+   ],
+   "alt": {
+    "pt": "Pinguim-rei diante das máquinas enferrujadas da antiga estação baleeira de Grytviken",
+    "en": "King penguin in front of the rusty machinery of the old whaling station at Grytviken",
+    "es": "Pingüino rey ante la maquinaria oxidada de la antigua estación ballenera de Grytviken",
+    "fr": "Manchot royal devant les machines rouillées de l'ancienne station baleinière de Grytviken"
+   },
+   "motivo": "pinguim e a estação"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.94,
+    0.65
+   ],
+   "alt": {
+    "pt": "Elefante-marinho-do-sul deitado na grama junto ao mar, em Grytviken",
+    "en": "Southern elephant seal lying on the grass by the sea, in Grytviken",
+    "es": "Elefante marino del sur tumbado en la hierba junto al mar, en Grytviken",
+    "fr": "Éléphant de mer du Sud couché dans l'herbe au bord de la mer, à Grytviken"
+   },
+   "motivo": "elefante-marinho"
+  },
+  {
+   "n": 23,
+   "foco": [
+    0.6,
+    0.35
+   ],
+   "alt": {
+    "pt": "Igreja branca de madeira, com torre pontuda, diante de encostas com neve, em Grytviken",
+    "en": "White wooden church with a pointed spire, in front of snowy slopes, in Grytviken",
+    "es": "Iglesia blanca de madera, con torre puntiaguda, ante laderas con nieve, en Grytviken",
+    "fr": "Église blanche en bois, au clocher pointu, devant des versants enneigés, à Grytviken"
+   },
+   "motivo": "igreja"
+  },
+  {
+   "n": 20,
+   "foco": [
+    1,
+    0.95
+   ],
+   "alt": {
+    "pt": "Cemitério de Grytviken junto à baía, com a lápide de granito de Ernest Shackleton à direita",
+    "en": "Grytviken cemetery beside the bay, with the granite headstone of Ernest Shackleton on the right",
+    "es": "Cementerio de Grytviken junto a la bahía, con la lápida de granito de Ernest Shackleton a la derecha",
+    "fr": "Cimetière de Grytviken au bord de la baie, avec la stèle de granit d'Ernest Shackleton à droite"
+   },
+   "motivo": "túmulo de Shackleton"
+  }
+ ],
+ "volunteer-point": [
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "alt": {
+    "pt": "Grupo de pinguins-rei andando na areia clara de Volunteer Point, nas Ilhas Malvinas",
+    "en": "Group of king penguins walking on the pale sand of Volunteer Point, in the Falkland Islands",
+    "es": "Grupo de pingüinos rey caminando por la arena clara de Volunteer Point, en las islas Malvinas",
+    "fr": "Groupe de manchots royaux marchant sur le sable clair de Volunteer Point, aux îles Malouines"
+   },
+   "motivo": "pinguins-rei na praia"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.27
+   ],
+   "alt": {
+    "pt": "Pinguim-gentoo de bico e pés alaranjados numa praia de areia clara, na Malvina Oriental",
+    "en": "Gentoo penguin with orange bill and feet on a pale sandy beach, on East Falkland",
+    "es": "Pingüino papúa de pico y patas anaranjados en una playa de arena clara, en la isla Soledad, Malvinas",
+    "fr": "Manchot papou au bec et aux pattes orangés sur une plage de sable clair, en Malouine orientale"
+   },
+   "motivo": "pinguim-gentoo"
+  },
+  {
+   "n": 27,
+   "foco": [
+    0,
+    0.55
+   ],
+   "alt": {
+    "pt": "Fila de pinguins-rei ao longe, na praia, com dunas e nuvens de chuva, em Volunteer Point",
+    "en": "Distant line of king penguins on the beach, with dunes and rain clouds, at Volunteer Point",
+    "es": "Fila de pingüinos rey a lo lejos, en la playa, con dunas y nubes de lluvia, en Volunteer Point",
+    "fr": "File de manchots royaux au loin sur la plage, avec des dunes et des nuages de pluie, à Volunteer Point"
+   },
+   "motivo": "praia e tempestade"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.5,
+    0.62
+   ],
+   "alt": {
+    "pt": "Onda quebrando numa praia larga e vazia, sob nuvens escuras, em Volunteer Point",
+    "en": "Wave breaking on a wide, empty beach under dark clouds, at Volunteer Point",
+    "es": "Ola rompiendo en una playa ancha y vacía, bajo nubes oscuras, en Volunteer Point",
+    "fr": "Vague se brisant sur une large plage vide, sous des nuages sombres, à Volunteer Point"
+   },
+   "motivo": "o mar"
+  },
+  {
+   "n": 15,
+   "foco": [
+    0.39,
+    0.5
+   ],
+   "alt": {
+    "pt": "Grupo de pinguins-de-magalhães na areia, visto de cima, perto de Stanley, nas Ilhas Malvinas",
+    "en": "Magellanic penguins gathered on the sand, seen from above, near Stanley, in the Falkland Islands",
+    "es": "Grupo de pingüinos de Magallanes en la arena, visto desde arriba, cerca de Stanley, en las islas Malvinas",
+    "fr": "Manchots de Magellan rassemblés sur le sable, vus d'en haut, près de Stanley, aux îles Malouines"
+   },
+   "motivo": "pinguins-de-magalhães"
+  }
+ ],
+ "scott-shackleton-huts-ross-island": [
+  {
+   "n": 18,
+   "foco": [
+    0.23,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cabana de Shackleton em Cape Royds, com o monte Erebus coberto de neve ao fundo",
+    "en": "Shackleton's hut at Cape Royds, with snow-covered Mount Erebus behind",
+    "es": "Cabaña de Shackleton en Cape Royds, con el monte Erebus cubierto de nieve al fondo",
+    "fr": "Cabane de Shackleton au cap Royds, avec le mont Erebus enneigé au fond"
+   },
+   "motivo": "cabana de Shackleton"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.2,
+    0.5
+   ],
+   "alt": {
+    "pt": "Frascos e tubos de vidro sobre a mesa junto à janela, na cabana de Scott, em Cape Evans",
+    "en": "Glass jars and tubes on the table by the window, in Scott's hut at Cape Evans",
+    "es": "Frascos y tubos de vidrio sobre la mesa junto a la ventana, en la cabaña de Scott, en Cape Evans",
+    "fr": "Flacons et tubes de verre sur la table près de la fenêtre, dans la cabane de Scott, au cap Evans"
+   },
+   "motivo": "laboratório de Scott"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.13,
+    0.11
+   ],
+   "alt": {
+    "pt": "Cruz de madeira em memória de George Vince, diante do mar congelado, na ilha de Ross",
+    "en": "Wooden cross in memory of George Vince, in front of the frozen sea, on Ross Island",
+    "es": "Cruz de madera en memoria de George Vince, frente al mar helado, en la isla de Ross",
+    "fr": "Croix de bois à la mémoire de George Vince, devant la mer gelée, sur l'île de Ross"
+   },
+   "motivo": "cruz de George Vince"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.4,
+    0.65
+   ],
+   "alt": {
+    "pt": "Fogão de ferro e prateleiras com latas e potes dentro da cabana de Shackleton, em Cape Royds",
+    "en": "Iron stove and shelves of tins and jars inside Shackleton's hut, at Cape Royds",
+    "es": "Cocina de hierro y estantes con latas y frascos dentro de la cabaña de Shackleton, en Cape Royds",
+    "fr": "Poêle en fonte et étagères de boîtes et de bocaux dans la cabane de Shackleton, au cap Royds"
+   },
+   "motivo": "dentro da cabana de Shackleton"
+  },
+  {
+   "n": 4,
+   "foco": [
+    0.28,
+    0.9
+   ],
+   "alt": {
+    "pt": "Cabana Discovery, de Scott, de madeira e telhado em pirâmide, diante do mar congelado, na ilha de Ross",
+    "en": "Scott's Discovery Hut, in timber with a pyramid roof, in front of the frozen sea, on Ross Island",
+    "es": "Cabaña Discovery, de Scott, de madera y techo piramidal, frente al mar helado, en la isla de Ross",
+    "fr": "Cabane Discovery, de Scott, en bois à toit pyramidal, devant la mer gelée, sur l'île de Ross"
+   },
+   "motivo": "a primeira cabana"
+  }
+ ],
+ "pico-de-orizaba": [
+  {
+   "n": 10,
+   "foco": [
+    0.59,
+    0.02
+   ],
+   "alt": {
+    "pt": "Pico de Orizaba com neve e uma nuvem em forma de lente sobre o cume, visto de Veracruz, no México",
+    "en": "Pico de Orizaba with snow and a lens-shaped cloud over the summit, seen from Veracruz, Mexico",
+    "es": "Pico de Orizaba con nieve y una nube en forma de lente sobre la cumbre, visto desde Veracruz, México",
+    "fr": "Pic d'Orizaba enneigé, avec un nuage en forme de lentille au-dessus du sommet, vu du Veracruz, au Mexique"
+   },
+   "motivo": "o vulcão com nuvem"
+  },
+  {
+   "n": 4,
+   "foco": [
+    0.39,
+    0.79
+   ],
+   "alt": {
+    "pt": "Cratera do Pico de Orizaba, com paredões de rocha escura e bordas de neve",
+    "en": "Crater of Pico de Orizaba, with dark rock walls and snowy rims",
+    "es": "Cráter del Pico de Orizaba, con paredes de roca oscura y bordes de nieve",
+    "fr": "Cratère du pic d'Orizaba, aux parois de roche sombre et aux bords enneigés"
+   },
+   "motivo": "a cratera"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Abrigo Augusto Pellet, de chapa amarela, numa encosta com névoa do Pico de Orizaba",
+    "en": "Augusto Pellet shelter, of yellow sheet metal, on a misty slope of Pico de Orizaba",
+    "es": "Albergue Augusto Pellet, de lámina amarilla, en una ladera con niebla del Pico de Orizaba",
+    "fr": "Refuge Augusto Pellet, en tôle jaune, sur un versant brumeux du pic d'Orizaba"
+   },
+   "motivo": "abrigo de montanha"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.22,
+    0.35
+   ],
+   "alt": {
+    "pt": "Ovelhas pastando diante do cume do Pico de Orizaba, no México",
+    "en": "Sheep grazing in front of the summit of Pico de Orizaba, in Mexico",
+    "es": "Ovejas pastando ante la cumbre del Pico de Orizaba, en México",
+    "fr": "Moutons au pâturage devant le sommet du pic d'Orizaba, au Mexique"
+   },
+   "motivo": "vida no campo"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.32,
+    0.87
+   ],
+   "alt": {
+    "pt": "Torres e cúpula vermelhas do Santuário de La Concordia, em Orizaba, com o vulcão nevado ao fundo",
+    "en": "Red towers and dome of the La Concordia sanctuary in Orizaba, with the snowy volcano behind",
+    "es": "Torres y cúpula rojas del Santuario de la Concordia, en Orizaba, con el volcán nevado al fondo",
+    "fr": "Tours et coupole rouges du sanctuaire de La Concordia, à Orizaba, avec le volcan enneigé au fond"
+   },
+   "motivo": "a cidade"
+  }
+ ],
+ "iztaccihuatl-popocatepetl": [
+  {
+   "n": 1,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Popocatépetl com neve e um pouco de vapor em 2006, visto do Paso de Cortés, entre campos e mata",
+    "en": "Popocatépetl with snow and a little steam in 2006, seen from Paso de Cortés, among fields and forest",
+    "es": "El Popocatépetl con nieve y un poco de vapor en 2006, visto desde el Paso de Cortés, entre campos y bosque",
+    "fr": "Le Popocatépetl enneigé avec un peu de vapeur en 2006, vu du Paso de Cortés, entre champs et forêt"
+   },
+   "motivo": "o Popocatépetl"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cachoeira Apatlaco entre pinheiros e capim, no Parque Nacional Iztaccíhuatl-Popocatépetl, em Puebla",
+    "en": "Apatlaco Waterfall among pines and grasses, in Iztaccíhuatl-Popocatépetl National Park, Puebla",
+    "es": "Cascada de Apatlaco entre pinos y pastos, en el Parque Nacional Iztaccíhuatl-Popocatépetl, en Puebla",
+    "fr": "Cascade d'Apatlaco entre pins et herbes, dans le parc national Iztaccíhuatl-Popocatépetl, à Puebla"
+   },
+   "motivo": "cachoeira"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.46,
+    0.8
+   ],
+   "alt": {
+    "pt": "Silhueta de um montanhista entre rochas à espera do nascer do sol, no Iztaccíhuatl",
+    "en": "Silhouette of a mountaineer among rocks waiting for sunrise, on Iztaccíhuatl",
+    "es": "Silueta de un montañista entre rocas a la espera del amanecer, en el Iztaccíhuatl",
+    "fr": "Silhouette d'un alpiniste entre des rochers attendant le lever du soleil, sur l'Iztaccíhuatl"
+   },
+   "motivo": "montanhista"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.72,
+    0.5
+   ],
+   "alt": {
+    "pt": "Os vulcões Iztaccíhuatl e Popocatépetl com neve, vistos de um avião",
+    "en": "The volcanoes Iztaccíhuatl and Popocatépetl with snow, seen from a plane",
+    "es": "Los volcanes Iztaccíhuatl y Popocatépetl con nieve, vistos desde un avión",
+    "fr": "Les volcans Iztaccíhuatl et Popocatépetl enneigés, vus d'avion"
+   },
+   "motivo": "os dois vulcões do alto"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Popocatépetl ao longe, sob um céu alaranjado, visto da cidade de Puebla em 2014",
+    "en": "Popocatépetl in the distance under an orange sky, seen from the city of Puebla in 2014",
+    "es": "El Popocatépetl a lo lejos, bajo un cielo anaranjado, visto desde la ciudad de Puebla en 2014",
+    "fr": "Le Popocatépetl au loin sous un ciel orangé, vu de la ville de Puebla en 2014"
+   },
+   "motivo": "pôr do sol visto da cidade"
+  }
+ ],
+ "sotano-de-las-golondrinas": [
+  {
+   "n": 17,
+   "foco": [
+    0.74,
+    0.79
+   ],
+   "alt": {
+    "pt": "Pessoa de costas num mirante, diante da mata e dos morros em volta do Sótano de las Golondrinas",
+    "en": "Person seen from behind at a viewpoint, facing the forest and hills around the Sótano de las Golondrinas",
+    "es": "Persona de espaldas en un mirador, ante la selva y los cerros que rodean el Sótano de las Golondrinas",
+    "fr": "Personne de dos à un belvédère, face à la forêt et aux collines autour du Sótano de las Golondrinas"
+   },
+   "motivo": "a paisagem em volta"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cachoeira de Tamul caindo num rio esverdeado entre paredões com mata, em San Luis Potosí",
+    "en": "Tamul Waterfall dropping into a greenish river between forested cliffs, in San Luis Potosí",
+    "es": "Cascada de Tamul cayendo en un río verdoso entre paredes con vegetación, en San Luis Potosí",
+    "fr": "Cascade de Tamul tombant dans une rivière verdâtre entre des parois boisées, à San Luis Potosí"
+   },
+   "motivo": "cachoeira da região"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.66,
+    0.0
+   ],
+   "alt": {
+    "pt": "Cachoeira de Tamul vista do alto, com água verde e branca chegando à beira da mata, em San Luis Potosí",
+    "en": "Tamul Waterfall from the air, with green and white water reaching the edge of the forest, in San Luis Potosí",
+    "es": "Cascada de Tamul vista desde el aire, con agua verde y blanca al borde de la selva, en San Luis Potosí",
+    "fr": "Cascade de Tamul vue du ciel, avec une eau verte et blanche au bord de la forêt, à San Luis Potosí"
+   },
+   "motivo": "cachoeira vista do alto"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.5,
+    0.74
+   ],
+   "alt": {
+    "pt": "Fachada enfeitada com flores, máscaras e caveiras para o Xantolo, em 2014, na Huasteca Potosina",
+    "en": "Façade decorated with flowers, masks and skulls for Xantolo, in 2014, in the Huasteca Potosina",
+    "es": "Fachada adornada con flores, máscaras y calaveras para el Xantolo, en 2014, en la Huasteca Potosina",
+    "fr": "Façade décorée de fleurs, de masques et de crânes pour le Xantolo, en 2014, dans la Huasteca Potosina"
+   },
+   "motivo": "festa do Xantolo"
+  }
+ ],
+ "laguna-san-ignacio": [
+  {
+   "n": 10,
+   "foco": [
+    0.0,
+    0.95
+   ],
+   "alt": {
+    "pt": "Cabeça de baleia-cinzenta com cracas grudadas na pele, na superfície da água verde, na Baixa Califórnia",
+    "en": "Head of a gray whale with barnacles on its skin, at the surface of green water, in Baja California",
+    "es": "Cabeza de ballena gris con percebes pegados a la piel, en la superficie del agua verde, en Baja California",
+    "fr": "Tête de baleine grise aux balanes collées à la peau, à la surface d'une eau verte, en Basse-Californie"
+   },
+   "motivo": "baleia de perto"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.5,
+    0.65
+   ],
+   "alt": {
+    "pt": "Montes de conchas sobre a terra seca, na margem da Laguna San Ignacio",
+    "en": "Heaps of clam shells on the dry ground beside Laguna San Ignacio",
+    "es": "Montones de conchas sobre la tierra seca, a orillas de la Laguna San Ignacio",
+    "fr": "Tas de coquillages sur la terre sèche, au bord de la Laguna San Ignacio"
+   },
+   "motivo": "conchas na margem"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.46,
+    0.04
+   ],
+   "alt": {
+    "pt": "Fachada de pedra da missão de San Ignacio Kadakaamán, no povoado de San Ignacio, Baixa Califórnia Sul",
+    "en": "Stone façade of the San Ignacio Kadakaamán mission, in the village of San Ignacio, Baja California Sur",
+    "es": "Fachada de piedra de la misión de San Ignacio Kadakaamán, en el pueblo de San Ignacio, Baja California Sur",
+    "fr": "Façade en pierre de la mission San Ignacio Kadakaamán, au village de San Ignacio, en Basse-Californie du Sud"
+   },
+   "motivo": "a missão"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.27,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cauda de baleia-cinzenta fora da água, em Puerto Adolfo López Mateos, na Baixa Califórnia Sul",
+    "en": "Tail of a gray whale above the water at Puerto Adolfo López Mateos, Baja California Sur",
+    "es": "Cola de ballena gris fuera del agua, en Puerto Adolfo López Mateos, Baja California Sur",
+    "fr": "Queue de baleine grise hors de l'eau, à Puerto Adolfo López Mateos, en Basse-Californie du Sud"
+   },
+   "motivo": "cauda"
+  },
+  {
+   "n": 13,
+   "foco": [
+    0.5,
+    0.98
+   ],
+   "alt": {
+    "pt": "Esqueleto de baleia junto ao mar, com montanhas ao fundo no fim do dia, na Laguna San Ignacio",
+    "en": "Whale skeleton beside the sea, with mountains behind at the end of the day, at Laguna San Ignacio",
+    "es": "Esqueleto de ballena junto al mar, con montañas al fondo al final del día, en la Laguna San Ignacio",
+    "fr": "Squelette de baleine au bord de la mer, avec des montagnes au fond en fin de journée, à la Laguna San Ignacio"
+   },
+   "motivo": "esqueleto na praia"
+  }
+ ]
+}
