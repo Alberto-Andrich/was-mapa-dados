@@ -4,12 +4,12 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 ## Situação
 | Item | Lote | Situação |
 |---|---|---|
-| scott | 1 | em conferência |
+| scott | 1 | pronto |
 | nilo | 1 | em conferência |
 | machupicchu | 1 | em conferência |
 | evolucao | 1 | pronto |
 | voltaaomundo | 2 | escrevendo |
-| pirireis | 2 | na fila |
+| pirireis | 2 | escrevendo |
 | gusmao | 2 | na fila |
 | cerrotorre | 2 | na fila |
 | mapavinland | 3 | na fila |
@@ -23,6 +23,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 3. O perfil de Speke (v1/mapa-aventura/exploradores/exploradores-1-pt.json, -2-pt.json e busca) diz que ele "descobriu" o lago Vitória. Sugestão: "o primeiro europeu a ver".
 
 4. O perfil de Wallace e o "Neste dia" dizem que a ideia veio em Ternate. As fontes deixam a dúvida entre Ternate e Gilolo (Halmahera): vale acrescentar. O perfil de Ali data o retrato dele de fev. 1862; o Commons diz 1872.
+
+5. v1/neste-dia e a linha do tempo dizem que Oates saiu em 17 de março de 1912. O diário de Scott não garante o dia ("16 ou 17"). Sugestão: "por volta de". A linha do tempo e as rotas dão 18 km até o depósito; são 11 milhas geográficas, uns 20 km.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -42,3 +44,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h26: o leitor G (nilo) parou à espera de permissão do Alberto para abrir uma página. Avisado.
 - 27/12 12h26: Lote 2 começou: voltaaomundo, escreve I.
 - 27/12 12h26: decisão: foto só com licença clara. Ficam fora "sem restrições conhecidas", foto de obra recente e foto de foto alheia.
+- 27/12 12h27: scott: segunda leitura feita por F, veredito PODE. Caiu a frase sem segunda fonte sobre os cães; a conta do One Ton agora aparece como conta da WAS; o condutor é Dmitriy Girev (Canterbury Museum). Corpo com cerca de 800 palavras, um pouco acima do guia. Acusações a Meares lidas só em resumo e atribuídas a May.
+- 27/12 12h27: pirireis: escreve J.
