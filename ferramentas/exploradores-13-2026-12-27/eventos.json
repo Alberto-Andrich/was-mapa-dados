@@ -1,0 +1,1754 @@
+{
+ "v": 1,
+ "feito": "2026-12-27",
+ "eventos": [
+  {
+   "id": "lt13-e01",
+   "n": "barros",
+   "d": "1900-04-04",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce em Jaú, no interior de São Paulo, João Ribeiro de Barros, que comandaria o hidroavião Jahú na travessia do Atlântico Sul em 1927.",
+    "João Ribeiro de Barros is born in Jaú, inland São Paulo. In 1927 he would command the flying boat Jahú across the South Atlantic.",
+    "Nace en Jaú, en el interior de São Paulo, João Ribeiro de Barros, que mandaría el hidroavión Jahú en la travesía del Atlántico Sur en 1927.",
+    "Naissance à Jaú, dans l’État de São Paulo, de João Ribeiro de Barros, qui mènera l’hydravion Jahú à travers l’Atlantique Sud en 1927."
+   ],
+   "h": [
+    "Nasce João Ribeiro de Barros",
+    "João Ribeiro de Barros is born",
+    "Nace João Ribeiro de Barros",
+    "Naissance de João Ribeiro de Barros"
+   ],
+   "lx": [
+    "Nasce em Jaú, no interior de São Paulo, João Ribeiro de Barros, que comandaria o hidroavião Jahú na travessia do Atlântico Sul em 1927.\n\nJoão Ribeiro de Barros nasceu em Jaú, no interior de São Paulo, numa família rica de café. Largou o curso de direito para estudar mecânica de aviões e pilotagem, e tirou o brevê internacional na França em 1923.\n\nEm 1922, os portugueses Sacadura Cabral e Gago Coutinho tinham chegado ao Brasil pelo ar, usando três aviões. Barros queria fazer o caminho com um só. Sem ajuda do governo, vendeu aos irmãos a sua parte da herança.",
+    "João Ribeiro de Barros is born in Jaú, inland São Paulo. In 1927 he would command the flying boat Jahú across the South Atlantic.\n\nJoão Ribeiro de Barros was born in Jaú, inland in the state of São Paulo, into a wealthy coffee family. He dropped out of law school to study aircraft mechanics and flying, and earned his international licence in France in 1923.\n\nIn 1922 the Portuguese Sacadura Cabral and Gago Coutinho had reached Brazil by air, using three aircraft. Barros wanted to do it with just one. With no help from the government, he sold his share of the inheritance to his brothers and sisters.",
+    "Nace en Jaú, en el interior de São Paulo, João Ribeiro de Barros, que mandaría el hidroavión Jahú en la travesía del Atlántico Sur en 1927.\n\nJoão Ribeiro de Barros nació en Jaú, en el interior de São Paulo, en una familia rica del café. Dejó la carrera de derecho para estudiar mecánica de aviones y pilotaje, y sacó la licencia internacional en Francia en 1923.\n\nEn 1922, los portugueses Sacadura Cabral y Gago Coutinho habían llegado a Brasil por el aire, con tres aviones. Barros quería hacerlo con uno solo. Sin ayuda del gobierno, vendió a sus hermanos su parte de la herencia.",
+    "Naissance à Jaú, dans l’État de São Paulo, de João Ribeiro de Barros, qui mènera l’hydravion Jahú à travers l’Atlantique Sud en 1927.\n\nJoão Ribeiro de Barros naquit à Jaú, dans l’intérieur de l’État de São Paulo, dans une riche famille du café. Il abandonna ses études de droit pour apprendre la mécanique des avions et le pilotage, et obtint son brevet international en France en 1923.\n\nEn 1922, les Portugais Sacadura Cabral et Gago Coutinho avaient gagné le Brésil par les airs, avec trois avions. Barros voulait le faire avec un seul. Sans aide du gouvernement, il vendit à ses frères et sœurs sa part d’héritage."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    }
+   ],
+   "img": "JoaoRibeirodeBarros.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, do aviador João Ribeiro de Barros",
+    "Old black-and-white portrait of the aviator João Ribeiro de Barros",
+    "Retrato antiguo, en blanco y negro, del aviador João Ribeiro de Barros",
+    "Portrait ancien, en noir et blanc, de l’aviateur João Ribeiro de Barros"
+   ],
+   "lug": [
+    -48.56,
+    -22.3,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e02",
+   "n": "barros",
+   "d": "1927-04-28",
+   "k": "voo",
+   "th": "ceu",
+   "imp": 3,
+   "x": [
+    "João Ribeiro de Barros, João Negrão, Newton Braga e Vasco Cinquini voam 12 horas no hidroavião Jahú, de Cabo Verde até perto de Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga and Vasco Cinquini fly for 12 hours in the Jahú, from Cape Verde to near Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga y Vasco Cinquini vuelan 12 horas en el hidroavión Jahú, de Cabo Verde hasta cerca de Fernando de Noronha.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga et Vasco Cinquini volent 12 heures à bord du Jahú, du Cap-Vert aux abords de Fernando de Noronha."
+   ],
+   "h": [
+    "O Jahú cruza o Atlântico Sul",
+    "The Jahú crosses the South Atlantic",
+    "El Jahú cruza el Atlántico Sur",
+    "Le Jahú traverse l’Atlantique Sud"
+   ],
+   "lx": [
+    "João Ribeiro de Barros, João Negrão, Newton Braga e Vasco Cinquini voam 12 horas no hidroavião Jahú, de Cabo Verde até perto de Fernando de Noronha.\n\nO Jahú saiu de Praia às 4h30. Voou baixo, a uns 250 metros da água, a cerca de 190 quilômetros por hora. Braga cuidava do rumo. Dois meses depois, Osório, irmão de Barros, diria ao jornal A Noite que Braga tinha traçado sem ajuda de rádio a rota até Cabo Verde.\n\nDepois de 12 horas, uma hélice quebrou, e o avião desceu no mar. O cargueiro Angelo Toso o rebocou até Fernando de Noronha. Outros textos dizem que o Jahú pousou na enseada da ilha às 17 horas, com 250 litros de combustível de sobra.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga and Vasco Cinquini fly for 12 hours in the Jahú, from Cape Verde to near Fernando de Noronha.\n\nThe Jahú left Praia at 4.30 in the morning. It flew low, some 250 metres above the water, at about 190 kilometres an hour. Braga kept the course. Two months later Barros’s brother Osório told the newspaper A Noite that Braga had plotted the route to Cape Verde without help from radio.\n\nAfter 12 hours a propeller broke, and the aircraft came down on the sea. The cargo ship Angelo Toso towed it to Fernando de Noronha. Other texts say that the Jahú landed in the island’s bay at five in the afternoon, with 250 litres of fuel to spare.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga y Vasco Cinquini vuelan 12 horas en el hidroavión Jahú, de Cabo Verde hasta cerca de Fernando de Noronha.\n\nEl Jahú salió de Praia a las 4:30. Voló bajo, a unos 250 metros del agua, a cerca de 190 kilómetros por hora. Braga cuidaba el rumbo. Dos meses después, Osório, hermano de Barros, diría al diario A Noite que Braga había trazado sin ayuda de radio la ruta hasta Cabo Verde.\n\nTras 12 horas se rompió una hélice, y el avión bajó en el mar. El carguero Angelo Toso lo remolcó hasta Fernando de Noronha. Otros textos dicen que el Jahú amerizó en la ensenada de la isla a las 17 horas, con 250 litros de combustible de sobra.",
+    "João Ribeiro de Barros, João Negrão, Newton Braga et Vasco Cinquini volent 12 heures à bord du Jahú, du Cap-Vert aux abords de Fernando de Noronha.\n\nLe Jahú quitta Praia à 4 h 30. Il vola bas, à quelque 250 mètres au-dessus de l’eau, à environ 190 kilomètres à l’heure. Braga tenait le cap. Deux mois plus tard, Osório, le frère de Barros, dirait au journal A Noite que Braga avait tracé sans l’aide de la radio la route jusqu’au Cap-Vert.\n\nAprès 12 heures, une hélice se brisa, et l’appareil se posa sur la mer. Le cargo Angelo Toso le remorqua jusqu’à Fernando de Noronha. D’autres textes disent que le Jahú se posa dans la baie de l’île à 17 heures, avec 250 litres de carburant de reste."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    },
+    {
+     "u": "/destinations/fernando-de-noronha-marine-national-park",
+     "n": [
+      "Fernando de Noronha",
+      "Fernando de Noronha",
+      "Fernando de Noronha",
+      "Fernando de Noronha"
+     ]
+    }
+   ],
+   "img": "Hidroavião Jahu (1927).jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga do hidroavião Jahú, de dois cascos lado a lado, com a frase “já volto” e a matrícula I-BAUQ",
+    "Old photograph of the flying boat Jahú, with its two side-by-side hulls, the words “já volto” (back soon) and the registration I-BAUQ",
+    "Foto antigua del hidroavión Jahú, de dos cascos paralelos, con la frase “já volto” (ya vuelvo) y la matrícula I-BAUQ",
+    "Photo ancienne de l’hydravion Jahú, à deux coques parallèles, avec les mots « já volto » (je reviens) et l’immatriculation I-BAUQ"
+   ],
+   "lug": [
+    -32.42,
+    -3.84,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e03",
+   "n": "barros",
+   "d": "1947-07-20",
+   "k": "morte",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Morre em Jaú, aos 47 anos, João Ribeiro de Barros, o comandante do Jahú.",
+    "João Ribeiro de Barros, commander of the Jahú, dies in Jaú, aged 47.",
+    "Muere en Jaú, a los 47 años, João Ribeiro de Barros, el comandante del Jahú.",
+    "Mort à Jaú, à 47 ans, de João Ribeiro de Barros, le commandant du Jahú."
+   ],
+   "h": [
+    "Morre João Ribeiro de Barros",
+    "João Ribeiro de Barros dies",
+    "Muere João Ribeiro de Barros",
+    "Mort de João Ribeiro de Barros"
+   ],
+   "lx": [
+    "Morre em Jaú, aos 47 anos, João Ribeiro de Barros, o comandante do Jahú.\n\nDurante a ditadura de Vargas, a polícia o deteve em Jaú, sob a acusação de publicar um jornal clandestino, e o soltou por falta de prova. Morreu na fazenda em 20 de julho de 1947, aos 47 anos, de uma doença do fígado que os biógrafos atribuem à malária.\n\nO Jahú passou anos ao relento, atrás do Museu do Ipiranga, e décadas na Oca do Ibirapuera, onde os cupins o atacaram. A Helipark o restaurou entre 2004 e 2007, em mais de 12 mil horas de trabalho. Em dezembro de 2026, estava guardado em São Carlos, fora de exposição, e a Fundação Santos-Dumont queria levá-lo a São Paulo para o centenário, em 28 de abril de 2027.",
+    "João Ribeiro de Barros, commander of the Jahú, dies in Jaú, aged 47.\n\nUnder the Vargas dictatorship the police detained him in Jaú, accused of publishing a clandestine newspaper, and released him for lack of proof. He died on the farm on 20 July 1947, aged 47, of a liver disease that his biographers put down to malaria.\n\nThe Jahú spent years in the open behind the Ipiranga Museum and decades in the Oca building in Ibirapuera Park, where termites attacked it. Helipark restored it between 2004 and 2007, in more than 12,000 hours of work. In December 2026 it was in storage in São Carlos, off display, and the Santos-Dumont Foundation wanted to take it to São Paulo for the centenary, on 28 April 2027.",
+    "Muere en Jaú, a los 47 años, João Ribeiro de Barros, el comandante del Jahú.\n\nDurante la dictadura de Vargas, la policía lo detuvo en Jaú, acusado de publicar un diario clandestino, y lo soltó por falta de pruebas. Murió en la hacienda el 20 de julio de 1947, a los 47 años, de una enfermedad del hígado que los biógrafos atribuyen a la malaria.\n\nEl Jahú pasó años a la intemperie, detrás del Museo de Ipiranga, y décadas en la Oca del parque Ibirapuera, donde lo atacaron las termitas. Helipark lo restauró entre 2004 y 2007, en más de 12.000 horas de trabajo. En diciembre de 2026 estaba guardado en São Carlos, fuera de exposición, y la Fundación Santos-Dumont quería llevarlo a São Paulo para el centenario, el 28 de abril de 2027.",
+    "Mort à Jaú, à 47 ans, de João Ribeiro de Barros, le commandant du Jahú.\n\nSous la dictature de Vargas, la police l’arrêta à Jaú, accusé de publier un journal clandestin, et le relâcha faute de preuves. Il mourut à la ferme le 20 juillet 1947, à 47 ans, d’une maladie du foie que ses biographes attribuent au paludisme.\n\nLe Jahú passa des années en plein air, derrière le musée d’Ipiranga, et des décennies dans l’Oca du parc d’Ibirapuera, où les termites l’attaquèrent. Helipark le restaura entre 2004 et 2007, en plus de 12 000 heures de travail. En décembre 2026, il était entreposé à São Carlos, hors exposition, et la Fondation Santos-Dumont voulait l’amener à São Paulo pour le centenaire, le 28 avril 2027."
+   ],
+   "l": [
+    {
+     "u": "/explorers/joao-ribeiro-de-barros",
+     "n": [
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros",
+      "João Ribeiro de Barros"
+     ]
+    }
+   ],
+   "img": "JoaoRibeirodeBarros.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, do aviador João Ribeiro de Barros",
+    "Old black-and-white portrait of the aviator João Ribeiro de Barros",
+    "Retrato antiguo, en blanco y negro, del aviador João Ribeiro de Barros",
+    "Portrait ancien, en noir et blanc, de l’aviateur João Ribeiro de Barros"
+   ],
+   "lug": [
+    -48.56,
+    -22.3,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e04",
+   "n": "acosta",
+   "d": "1884-07-28",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce em Elberon, Nova Jersey, Aida de Acosta, que pilotaria sozinha o dirigível nº 9 de Santos-Dumont, em Paris, em 1903.",
+    "Aida de Acosta is born in Elberon, New Jersey. In 1903 she would pilot Santos-Dumont’s airship No. 9 alone in Paris.",
+    "Nace en Elberon, Nueva Jersey, Aida de Acosta, que pilotaría sola el dirigible n.º 9 de Santos-Dumont, en París, en 1903.",
+    "Naissance à Elberon, dans le New Jersey, d’Aida de Acosta, qui pilotera seule le dirigeable nº 9 de Santos-Dumont, à Paris, en 1903."
+   ],
+   "h": [
+    "Nasce Aida de Acosta",
+    "Aida de Acosta is born",
+    "Nace Aida de Acosta",
+    "Naissance d’Aida de Acosta"
+   ],
+   "lx": [
+    "Nasce em Elberon, Nova Jersey, Aida de Acosta, que pilotaria sozinha o dirigível nº 9 de Santos-Dumont, em Paris, em 1903.\n\nAida de Acosta nasceu em Elberon, no litoral de Nova Jersey. O pai, Ricardo, era cubano e trabalhava com navios a vapor. A mãe, Micaela Hernández de Alba, vinha de uma família espanhola. Duas das irmãs também ficaram conhecidas: Rita Lydig, da alta sociedade, e Mercedes, escritora.\n\nO dia varia nas fontes: 27, 28 ou 29 de junho de 1903. Aida subiu do hangar e atravessou o parque a cerca de 25 quilômetros por hora. Desceu no campo de polo de Bagatelle, onde jogavam um time americano e um inglês. Santos-Dumont perguntou como tinha sido. Pelo que ela contou depois, respondeu que era muito agradável, e ele a chamou de “première aéro-chauffeuse du monde”, a primeira motorista do ar.",
+    "Aida de Acosta is born in Elberon, New Jersey. In 1903 she would pilot Santos-Dumont’s airship No. 9 alone in Paris.\n\nAida de Acosta was born in Elberon, on the New Jersey shore. Her father, Ricardo, was Cuban and worked in the steamship business. Her mother, Micaela Hernández de Alba, came from a Spanish family. Two of her sisters also became well known: Rita Lydig, in high society, and Mercedes, a writer.\n\nSources differ on the day: 27, 28 or 29 June 1903. Aida rose from the hangar and crossed the park at about 25 kilometres an hour. She came down on the Bagatelle polo ground, where an American team was playing an English one. Santos-Dumont asked how it had been. By her own later account she said it was very nice, and he called her “première aéro-chauffeuse du monde”, the first woman air-driver in the world.",
+    "Nace en Elberon, Nueva Jersey, Aida de Acosta, que pilotaría sola el dirigible n.º 9 de Santos-Dumont, en París, en 1903.\n\nAida de Acosta nació en Elberon, en la costa de Nueva Jersey. Su padre, Ricardo, era cubano y trabajaba con barcos de vapor. Su madre, Micaela Hernández de Alba, venía de una familia española. Dos de sus hermanas también fueron conocidas: Rita Lydig, de la alta sociedad, y Mercedes, escritora.\n\nEl día varía según la fuente: 27, 28 o 29 de junio de 1903. Aida subió del hangar y cruzó el parque a unos 25 kilómetros por hora. Bajó en el campo de polo de Bagatelle, donde jugaban un equipo estadounidense y uno inglés. Santos-Dumont le preguntó cómo había sido. Según contó ella después, respondió que era muy agradable, y él la llamó “première aéro-chauffeuse du monde”, la primera conductora del aire.",
+    "Naissance à Elberon, dans le New Jersey, d’Aida de Acosta, qui pilotera seule le dirigeable nº 9 de Santos-Dumont, à Paris, en 1903.\n\nAida de Acosta naquit à Elberon, sur la côte du New Jersey. Son père, Ricardo, était cubain et travaillait dans les bateaux à vapeur. Sa mère, Micaela Hernández de Alba, venait d’une famille espagnole. Deux de ses sœurs furent connues elles aussi : Rita Lydig, dans la haute société, et Mercedes, écrivaine.\n\nLe jour varie selon les sources : le 27, le 28 ou le 29 juin 1903. Aida s’éleva du hangar et traversa le parc à environ 25 kilomètres à l’heure. Elle se posa sur le terrain de polo de Bagatelle, où jouaient une équipe américaine et une équipe anglaise. Santos-Dumont lui demanda comment cela s’était passé. D’après ce qu’elle raconta ensuite, elle répondit que c’était très agréable, et il l’appela « première aéro-chauffeuse du monde »."
+   ],
+   "l": [
+    {
+     "u": "/explorers/aida-de-acosta",
+     "n": [
+      "Aida de Acosta",
+      "Aida de Acosta",
+      "Aida de Acosta",
+      "Aida de Acosta"
+     ]
+    },
+    {
+     "u": "/explorers/alberto-santos-dumont",
+     "n": [
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont",
+      "Alberto Santos-Dumont"
+     ]
+    }
+   ],
+   "img": "Mrs. Oren Root LCCN2014692864.jpg",
+   "a": "Bain News Service",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo de Aida de Acosta, então senhora Oren Root, em foto de imprensa em preto e branco",
+    "Old press portrait, in black and white, of Aida de Acosta, then Mrs Oren Root",
+    "Retrato antiguo de prensa, en blanco y negro, de Aida de Acosta, entonces señora de Oren Root",
+    "Portrait de presse ancien, en noir et blanc, d’Aida de Acosta, alors Mme Oren Root"
+   ],
+   "lug": [
+    -73.98,
+    40.28,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e05",
+   "n": "crean",
+   "d": "1912-02-18",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Para salvar Edward Evans, doente de escorbuto, Tom Crean anda 56 quilômetros sozinho na Antártida, em 18 horas, até Hut Point.",
+    "To save Edward Evans, sick with scurvy, Tom Crean walks 56 kilometres alone in Antarctica, in 18 hours, to Hut Point.",
+    "Para salvar a Edward Evans, enfermo de escorbuto, Tom Crean camina 56 kilómetros solo en la Antártida, en 18 horas, hasta Hut Point.",
+    "Pour sauver Edward Evans, atteint du scorbut, Tom Crean marche seul 56 kilomètres en Antarctique, en 18 heures, jusqu’à Hut Point."
+   ],
+   "h": [
+    "Tom Crean sai sozinho pelo gelo",
+    "Tom Crean sets out alone over the ice",
+    "Tom Crean sale solo por el hielo",
+    "Tom Crean part seul sur la glace"
+   ],
+   "lx": [
+    "Para salvar Edward Evans, doente de escorbuto, Tom Crean anda 56 quilômetros sozinho na Antártida, em 18 horas, até Hut Point.\n\nNa manhã de 18 de fevereiro, Evans desmaiou. Restava comida para um ou dois dias, e faltavam quatro ou cinco de marcha. Crean se ofereceu para ir buscar ajuda em Hut Point. Saiu às 10 horas. No caminho, comeu dois biscoitos e o chocolate. Mais tarde, resumiu numa carta: “So it fell to my lot to do the 30 miles for help”, coube a mim fazer as 30 milhas para buscar ajuda. São milhas náuticas, cerca de 56 quilômetros.\n\nNa cabana estavam o médico Edward Atkinson e Dimitri Gerov, que cuidava dos cães. Pouco depois da chegada, veio uma tempestade de neve. Quando ela passou, os dois saíram com os cães e trouxeram Evans e Lashly. Era 22 de fevereiro. Crean e Lashly receberam do rei a Medalha Albert, dada a quem salva vidas. A cabana do Discovery e a de Cape Evans ainda estão de pé na ilha de Ross.",
+    "To save Edward Evans, sick with scurvy, Tom Crean walks 56 kilometres alone in Antarctica, in 18 hours, to Hut Point.\n\nOn the morning of 18 February Evans fainted. They had food for a day or two and four or five days’ march ahead. Crean offered to go to Hut Point for help. He left at ten o’clock. On the way he ate two biscuits and the chocolate. Later he summed it up in a letter: “So it fell to my lot to do the 30 miles for help”. Those are nautical miles, about 56 kilometres.\n\nAt the hut were the doctor Edward Atkinson and Dimitri Gerov, who looked after the dogs. Soon after Crean arrived, a blizzard came on. When it had passed, the two set out with the dogs and brought in Evans and Lashly. It was 22 February. Crean and Lashly received from the king the Albert Medal, given for saving life. The Discovery hut and the one at Cape Evans still stand on Ross Island.",
+    "Para salvar a Edward Evans, enfermo de escorbuto, Tom Crean camina 56 kilómetros solo en la Antártida, en 18 horas, hasta Hut Point.\n\nEn la mañana del 18 de febrero, Evans se desmayó. Quedaba comida para uno o dos días y faltaban cuatro o cinco de marcha. Crean se ofreció a ir a Hut Point por ayuda. Salió a las 10. Por el camino comió dos galletas y el chocolate. Más tarde lo resumió en una carta: “So it fell to my lot to do the 30 miles for help”, me tocó a mí hacer las 30 millas para buscar ayuda. Son millas náuticas, unos 56 kilómetros.\n\nEn la cabaña estaban el médico Edward Atkinson y Dimitri Gerov, que cuidaba los perros. Poco después de su llegada empezó una tormenta de nieve. Cuando pasó, los dos salieron con los perros y trajeron a Evans y a Lashly. Era el 22 de febrero. Crean y Lashly recibieron del rey la Medalla Albert, que se da a quien salva vidas. La cabaña del Discovery y la de Cape Evans siguen en pie en la isla de Ross.",
+    "Pour sauver Edward Evans, atteint du scorbut, Tom Crean marche seul 56 kilomètres en Antarctique, en 18 heures, jusqu’à Hut Point.\n\nAu matin du 18 février, Evans s’évanouit. Il restait des vivres pour un jour ou deux, et quatre ou cinq jours de marche. Crean proposa d’aller chercher de l’aide à Hut Point. Il partit à 10 heures. En chemin, il mangea deux biscuits et le chocolat. Plus tard, il le résuma dans une lettre : « So it fell to my lot to do the 30 miles for help », c’est à moi qu’il revint de faire les 30 milles pour chercher de l’aide. Ce sont des milles nautiques, environ 56 kilomètres.\n\nÀ la cabane se trouvaient le médecin Edward Atkinson et Dimitri Gerov, qui s’occupait des chiens. Peu après son arrivée, une tempête de neige se leva. Quand elle fut passée, les deux hommes partirent avec les chiens et ramenèrent Evans et Lashly. C’était le 22 février. Crean et Lashly reçurent du roi la médaille Albert, donnée à ceux qui sauvent des vies. La cabane du Discovery et celle du cap Evans sont encore debout sur l’île de Ross."
+   ],
+   "l": [
+    {
+     "u": "/explorers/tom-crean",
+     "n": [
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean"
+     ]
+    },
+    {
+     "u": "/explorers/robert-falcon-scott",
+     "n": [
+      "Robert Falcon Scott",
+      "Robert Falcon Scott",
+      "Robert Falcon Scott",
+      "Robert Falcon Scott"
+     ]
+    },
+    {
+     "u": "/historic-expeditions/terra-nova-expedition",
+     "n": [
+      "Terra Nova",
+      "Terra Nova",
+      "Terra Nova",
+      "Terra Nova"
+     ]
+    }
+   ],
+   "img": "Tom Crean, Scott's Antarctic Expedition, c1911.jpg",
+   "a": "Herbert Ponting",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de Tom Crean de pé na neve, com roupa de viagem polar",
+    "Old photograph of Tom Crean standing in the snow in polar travelling clothes",
+    "Foto antigua de Tom Crean de pie en la nieve, con ropa de viaje polar",
+    "Photo ancienne de Tom Crean debout dans la neige, en tenue de voyage polaire"
+   ],
+   "lug": [
+    168.9,
+    -78.05,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e06",
+   "n": "crean",
+   "d": "1916-05-20",
+   "k": "exped",
+   "th": "polos",
+   "imp": 2,
+   "x": [
+    "Depois de 36 horas a pé pelas montanhas da Geórgia do Sul, Ernest Shackleton, Tom Crean e Frank Worsley chegam à estação baleeira de Stromness.",
+    "After 36 hours on foot across the mountains of South Georgia, Ernest Shackleton, Tom Crean and Frank Worsley reach the whaling station at Stromness.",
+    "Tras 36 horas a pie por las montañas de Georgia del Sur, Ernest Shackleton, Tom Crean y Frank Worsley llegan a la estación ballenera de Stromness.",
+    "Après 36 heures à pied dans les montagnes de Géorgie du Sud, Ernest Shackleton, Tom Crean et Frank Worsley atteignent la station baleinière de Stromness."
+   ],
+   "h": [
+    "Shackleton, Crean e Worsley chegam a Stromness",
+    "Shackleton, Crean and Worsley reach Stromness",
+    "Shackleton, Crean y Worsley llegan a Stromness",
+    "Shackleton, Crean et Worsley atteignent Stromness"
+   ],
+   "lx": [
+    "Depois de 36 horas a pé pelas montanhas da Geórgia do Sul, Ernest Shackleton, Tom Crean e Frank Worsley chegam à estação baleeira de Stromness.\n\nShackleton escolheu cinco homens para buscar ajuda no James Caird, um bote de menos de 7 metros. Crean pediu para ir. Foram 1.500 quilômetros até a Geórgia do Sul, em 16 dias. Shackleton escreveu que ele cantava sempre que pegava o leme e que ninguém descobriu qual era a música.\n\nAs estações baleeiras ficavam do outro lado da ilha. Shackleton, Crean e Frank Worsley cruzaram a pé, em 36 horas, montanhas que não estavam em mapa nenhum. Chegaram a Stromness em 20 de maio, e ninguém os reconheceu. Crean estava a bordo do navio chileno Yelcho quando os 22 homens da ilha Elefante foram enfim resgatados, em 30 de agosto.",
+    "After 36 hours on foot across the mountains of South Georgia, Ernest Shackleton, Tom Crean and Frank Worsley reach the whaling station at Stromness.\n\nShackleton chose five men to seek help in the James Caird, a boat less than 7 metres long. Crean asked to go. It was 1,500 kilometres to South Georgia, and it took 16 days. Shackleton wrote that he sang whenever he was steering and that nobody ever found out what the song was.\n\nThe whaling stations were on the other side of the island. Shackleton, Crean and Frank Worsley crossed, on foot and in 36 hours, mountains that were on no map. They reached Stromness on 20 May, and no one recognised them. Crean was aboard the Chilean ship Yelcho when the 22 men on Elephant Island were rescued at last, on 30 August.",
+    "Tras 36 horas a pie por las montañas de Georgia del Sur, Ernest Shackleton, Tom Crean y Frank Worsley llegan a la estación ballenera de Stromness.\n\nShackleton eligió a cinco hombres para buscar ayuda en el James Caird, un bote de menos de 7 metros. Crean pidió ir. Fueron 1.500 kilómetros hasta Georgia del Sur, en 16 días. Shackleton escribió que cantaba siempre que llevaba el timón y que nadie descubrió qué canción era.\n\nLas estaciones balleneras estaban al otro lado de la isla. Shackleton, Crean y Frank Worsley cruzaron a pie, en 36 horas, montañas que no figuraban en ningún mapa. Llegaron a Stromness el 20 de mayo, y nadie los reconoció. Crean iba a bordo del barco chileno Yelcho cuando por fin rescataron a los 22 hombres de la isla Elefante, el 30 de agosto.",
+    "Après 36 heures à pied dans les montagnes de Géorgie du Sud, Ernest Shackleton, Tom Crean et Frank Worsley atteignent la station baleinière de Stromness.\n\nShackleton choisit cinq hommes pour aller chercher de l’aide sur le James Caird, un canot de moins de 7 mètres. Crean demanda à en être. Il y avait 1 500 kilomètres jusqu’à la Géorgie du Sud ; il leur fallut 16 jours. Shackleton écrivit qu’il chantait chaque fois qu’il barrait et que personne ne sut jamais quelle était la chanson.\n\nLes stations baleinières se trouvaient de l’autre côté de l’île. Shackleton, Crean et Frank Worsley franchirent à pied, en 36 heures, des montagnes qui ne figuraient sur aucune carte. Ils atteignirent Stromness le 20 mai, et personne ne les reconnut. Crean était à bord du navire chilien Yelcho quand les 22 hommes de l’île de l’Éléphant furent enfin secourus, le 30 août."
+   ],
+   "l": [
+    {
+     "u": "/explorers/tom-crean",
+     "n": [
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean",
+      "Tom Crean"
+     ]
+    },
+    {
+     "u": "/explorers/ernest-shackleton",
+     "n": [
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton",
+      "Ernest Shackleton"
+     ]
+    },
+    {
+     "u": "/explorers/frank-worsley",
+     "n": [
+      "Frank Worsley",
+      "Frank Worsley",
+      "Frank Worsley",
+      "Frank Worsley"
+     ]
+    }
+   ],
+   "img": "Tom Crean, Scott's Antarctic Expedition, c1911.jpg",
+   "a": "Herbert Ponting",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de Tom Crean de pé na neve, com roupa de viagem polar",
+    "Old photograph of Tom Crean standing in the snow in polar travelling clothes",
+    "Foto antigua de Tom Crean de pie en la nieve, con ropa de viaje polar",
+    "Photo ancienne de Tom Crean debout dans la neige, en tenue de voyage polaire"
+   ],
+   "lug": [
+    -36.71,
+    -54.16,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e07",
+   "n": "octavie",
+   "d": "1900-04-20",
+   "k": "exped",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Cinco meses depois de enterrar o marido, Octavie Coudreau começa a viagem ao rio Cuminá, no Pará, no comando da própria expedição.",
+    "Five months after burying her husband, Octavie Coudreau begins the journey up the Cuminá River, in Pará, Brazil, in command of her own expedition.",
+    "Cinco meses después de enterrar a su marido, Octavie Coudreau empieza el viaje al río Cuminá, en Pará, al mando de su propia expedición.",
+    "Cinq mois après avoir enterré son mari, Octavie Coudreau commence le voyage du rio Cuminá, au Pará, à la tête de sa propre expédition."
+   ],
+   "h": [
+    "Octavie Coudreau volta à Amazônia, como chefe",
+    "Octavie Coudreau returns to the Amazon, in charge",
+    "Octavie Coudreau vuelve a la Amazonia, como jefa",
+    "Octavie Coudreau revient en Amazonie, à la tête de l’équipe"
+   ],
+   "lx": [
+    "Cinco meses depois de enterrar o marido, Octavie Coudreau começa a viagem ao rio Cuminá, no Pará, no comando da própria expedição.\n\nEm 20 de abril de 1900, ela entrou no Cuminá, que hoje se chama também Erepecuru, comandando a tripulação. O padre José Nicolino tinha aberto esse caminho antes. Octavie foi mais longe, até uns 150 quilômetros da nascente, na conta que Rondon faria em 1928.\n\nO mapa do Cuminá tinha 18 folhas, a quatro cores, e foi gravado em Bruxelas pela equipe do geógrafo Élisée Reclus. Nos textos, ela se chamava explorateur, no masculino. Escreveu que viajava para levar os restos do marido aos pais dele e para terminar a obra. Em 1904, conseguiu: Henri está enterrado em Angoulême.",
+    "Five months after burying her husband, Octavie Coudreau begins the journey up the Cuminá River, in Pará, Brazil, in command of her own expedition.\n\nOn 20 April 1900 she entered the Cuminá, now also called the Erepecuru, in command of the crew. Father José Nicolino had opened that route before her. Octavie went farther, to some 150 kilometres from the source, by the reckoning Rondon made in 1928.\n\nThe map of the Cuminá had 18 sheets in four colours and was engraved in Brussels by the team of the geographer Élisée Reclus. In her texts she called herself explorateur, in the masculine. She wrote that she travelled to take her husband’s remains to his parents and to finish the work. In 1904 she succeeded: Henri is buried in Angoulême.",
+    "Cinco meses después de enterrar a su marido, Octavie Coudreau empieza el viaje al río Cuminá, en Pará, al mando de su propia expedición.\n\nEl 20 de abril de 1900 entró en el Cuminá, hoy llamado también Erepecuru, al mando de la tripulación. El padre José Nicolino había abierto antes ese camino. Octavie llegó más lejos, hasta unos 150 kilómetros de la naciente, según la cuenta que haría Rondon en 1928.\n\nEl mapa del Cuminá tenía 18 hojas, a cuatro colores, y lo grabó en Bruselas el equipo del geógrafo Élisée Reclus. En sus textos se llamaba a sí misma explorateur, en masculino. Escribió que viajaba para llevar los restos de su marido a los padres de él y para terminar la obra. En 1904 lo logró: Henri está enterrado en Angulema.",
+    "Cinq mois après avoir enterré son mari, Octavie Coudreau commence le voyage du rio Cuminá, au Pará, à la tête de sa propre expédition.\n\nLe 20 avril 1900, elle entra dans le Cuminá, aussi appelé aujourd’hui Erepecuru, à la tête de l’équipage. Le père José Nicolino avait ouvert ce chemin avant elle. Octavie alla plus loin, jusqu’à quelque 150 kilomètres de la source, selon le calcul de Rondon en 1928.\n\nLa carte du Cuminá comptait 18 feuilles, en quatre couleurs, et fut gravée à Bruxelles par l’équipe du géographe Élisée Reclus. Dans ses textes, elle se disait explorateur, au masculin. Elle écrivit qu’elle voyageait pour ramener les restes de son mari à ses parents et pour terminer l’œuvre. En 1904, elle y parvint : Henri repose à Angoulême."
+   ],
+   "l": [
+    {
+     "u": "/explorers/octavie-coudreau",
+     "n": [
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau"
+     ]
+    },
+    {
+     "u": "/explorers/henri-coudreau",
+     "n": [
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau"
+     ]
+    }
+   ],
+   "img": "00 Rio Trombetas-Reserva Biológica do Trombetas-Pará - foto de Carolina de Melo Franco.JPG",
+   "a": "Carolina Teixeira de Melo Franco",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "O rio Trombetas, no Pará, em foto recente",
+    "The Trombetas River, in Pará, Brazil, in a recent photograph",
+    "El río Trombetas, en Pará, Brasil, en una foto reciente",
+    "Le rio Trombetas, au Pará, au Brésil, sur une photo récente"
+   ],
+   "lug": [
+    -55.52,
+    -1.92,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e08",
+   "n": "octavie",
+   "d": "1938-02-06",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre em Sonnac, na França, Octavie Coudreau, que mapeou e fotografou rios da Amazônia entre 1899 e 1906.",
+    "Octavie Coudreau, who mapped and photographed rivers of the Amazon between 1899 and 1906, dies in Sonnac, France.",
+    "Muere en Sonnac, Francia, Octavie Coudreau, que cartografió y fotografió ríos de la Amazonia entre 1899 y 1906.",
+    "Mort à Sonnac, en France, d’Octavie Coudreau, qui cartographia et photographia des rivières d’Amazonie entre 1899 et 1906."
+   ],
+   "h": [
+    "Morre Octavie Coudreau",
+    "Octavie Coudreau dies",
+    "Muere Octavie Coudreau",
+    "Mort d’Octavie Coudreau"
+   ],
+   "lx": [
+    "Morre em Sonnac, na França, Octavie Coudreau, que mapeou e fotografou rios da Amazônia entre 1899 e 1906.\n\nEm 1906, Octavie se recolheu em Sonnac, a terra de Henri, e viveu ali mais de 30 anos. Quase ninguém escreveu sobre ela. Em 1928, Cândido Rondon subiu o Cuminá e citou o trabalho de “Madame Coudreau”, que levara a exploração até perto da fronteira. O escritor Gastão Cruls, que ia com ele, também a citou.\n\nEla voltou a ser lida no século 21. Em 2022, a Biblioteca Nacional da França a pôs numa exposição sobre os rostos da exploração. No Brasil, tradutoras da Universidade Federal de Santa Catarina vertem os livros dela para o português, sem esconder as passagens racistas.",
+    "Octavie Coudreau, who mapped and photographed rivers of the Amazon between 1899 and 1906, dies in Sonnac, France.\n\nIn 1906 Octavie withdrew to Sonnac, Henri’s home village, and lived there for more than 30 years. Hardly anyone wrote about her. In 1928 Cândido Rondon went up the Cuminá and cited the work of “Madame Coudreau”, who had taken exploration almost to the border. The writer Gastão Cruls, who was with him, cited her too.\n\nShe began to be read again in the 21st century. In 2022 the National Library of France included her in an exhibition on the faces of exploration. In Brazil, translators at the Federal University of Santa Catarina are putting her books into Portuguese without hiding the racist passages.",
+    "Muere en Sonnac, Francia, Octavie Coudreau, que cartografió y fotografió ríos de la Amazonia entre 1899 y 1906.\n\nEn 1906, Octavie se retiró a Sonnac, el pueblo de Henri, y vivió allí más de 30 años. Casi nadie escribió sobre ella. En 1928, Cândido Rondon subió el Cuminá y citó el trabajo de “Madame Coudreau”, que había llevado la exploración hasta cerca de la frontera. El escritor Gastão Cruls, que iba con él, también la citó.\n\nVolvió a ser leída en el siglo XXI. En 2022, la Biblioteca Nacional de Francia la incluyó en una exposición sobre los rostros de la exploración. En Brasil, traductoras de la Universidad Federal de Santa Catarina llevan sus libros al portugués, sin esconder los pasajes racistas.",
+    "Mort à Sonnac, en France, d’Octavie Coudreau, qui cartographia et photographia des rivières d’Amazonie entre 1899 et 1906.\n\nEn 1906, Octavie se retira à Sonnac, le village d’Henri, et y vécut plus de 30 ans. Presque personne n’écrivit sur elle. En 1928, Cândido Rondon remonta le Cuminá et cita le travail de « Madame Coudreau », qui avait poussé l’exploration jusque près de la frontière. L’écrivain Gastão Cruls, qui l’accompagnait, la cita aussi.\n\nOn la relit depuis le XXIe siècle. En 2022, la Bibliothèque nationale de France lui fit place dans une exposition sur les visages de l’exploration. Au Brésil, des traductrices de l’Université fédérale de Santa Catarina mettent ses livres en portugais, sans cacher les passages racistes."
+   ],
+   "l": [
+    {
+     "u": "/explorers/octavie-coudreau",
+     "n": [
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau",
+      "Octavie Coudreau"
+     ]
+    },
+    {
+     "u": "/explorers/henri-coudreau",
+     "n": [
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau",
+      "Henri Coudreau"
+     ]
+    }
+   ],
+   "img": "Octavie Coudreau.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo, em preto e branco, de Octavie Coudreau",
+    "Old black-and-white portrait of Octavie Coudreau",
+    "Retrato antiguo, en blanco y negro, de Octavie Coudreau",
+    "Portrait ancien, en noir et blanc, d’Octavie Coudreau"
+   ],
+   "lug": [
+    -0.26,
+    45.86,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e09",
+   "n": "nimuendaju",
+   "d": "1883-04-17",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Jena, na Alemanha, Curt Unckel, que os Guarani chamariam de Nimuendajú. Ele desenharia o Mapa Etno-Histórico do Brasil.",
+    "Curt Unckel, whom the Guarani would name Nimuendajú, is born in Jena, Germany. He would draw the Ethno-Historical Map of Brazil.",
+    "Nace en Jena, Alemania, Curt Unckel, a quien los guaraníes llamarían Nimuendajú. Dibujaría el Mapa Etnohistórico de Brasil.",
+    "Naissance à Iéna, en Allemagne, de Curt Unckel, que les Guarani nommeront Nimuendajú. Il dessinera la Carte ethno-historique du Brésil."
+   ],
+   "h": [
+    "Nasce Curt Nimuendajú",
+    "Curt Nimuendajú is born",
+    "Nace Curt Nimuendajú",
+    "Naissance de Curt Nimuendajú"
+   ],
+   "lx": [
+    "Nasce em Jena, na Alemanha, Curt Unckel, que os Guarani chamariam de Nimuendajú. Ele desenharia o Mapa Etno-Histórico do Brasil.\n\nÓrfão desde pequeno, Curt foi criado pela avó e por uma tia. Aos 16 anos entrou como aprendiz na fábrica Zeiss, e foi na biblioteca popular da cidade que leu sobre viagens e povos distantes. No Brasil, em 1905, arranjou lugar de ajudante de cozinha numa expedição da Comissão Geográfica de São Paulo. Deixou o grupo e foi viver com os Apapocuva-Guarani, às margens do rio Batalha.\n\nEntre 1942 e 1944, ele desenhou três vezes o Mapa Etno-Histórico do Brasil e Regiões Adjacentes. A primeira versão foi para a Smithsonian, nos Estados Unidos; a segunda, para o Museu Goeldi; a terceira, para o Museu Nacional, no Rio. Cada uma tem cerca de dois metros por dois.",
+    "Curt Unckel, whom the Guarani would name Nimuendajú, is born in Jena, Germany. He would draw the Ethno-Historical Map of Brazil.\n\nOrphaned as a small child, Curt was raised by his grandmother and an aunt. At 16 he became an apprentice at the Zeiss works, and it was in the city’s public library that he read about travel and distant peoples. In Brazil, in 1905, he found a place as a cook’s helper on an expedition of São Paulo’s Geographical Commission. He left the party and went to live with the Apapocuva-Guarani, by the Batalha River.\n\nBetween 1942 and 1944 he drew the Ethno-Historical Map of Brazil and Adjacent Regions three times. The first version went to the Smithsonian, in the United States; the second to the Museu Goeldi; the third to the National Museum, in Rio. Each is about two metres by two.",
+    "Nace en Jena, Alemania, Curt Unckel, a quien los guaraníes llamarían Nimuendajú. Dibujaría el Mapa Etnohistórico de Brasil.\n\nHuérfano desde pequeño, a Curt lo criaron su abuela y una tía. A los 16 años entró de aprendiz en la fábrica Zeiss, y en la biblioteca popular de la ciudad leyó sobre viajes y pueblos lejanos. En Brasil, en 1905, consiguió un puesto de ayudante de cocina en una expedición de la Comisión Geográfica de São Paulo. Dejó el grupo y se fue a vivir con los apapocuva-guaraní, a orillas del río Batalha.\n\nEntre 1942 y 1944 dibujó tres veces el Mapa Etnohistórico de Brasil y Regiones Adyacentes. La primera versión fue para la Smithsonian, en Estados Unidos; la segunda, para el Museu Goeldi; la tercera, para el Museo Nacional, en Río. Cada una mide unos dos metros por dos.",
+    "Naissance à Iéna, en Allemagne, de Curt Unckel, que les Guarani nommeront Nimuendajú. Il dessinera la Carte ethno-historique du Brésil.\n\nOrphelin tout petit, Curt fut élevé par sa grand-mère et par une tante. À 16 ans, il entra comme apprenti chez Zeiss, et c’est à la bibliothèque populaire de la ville qu’il lut des récits de voyages et de peuples lointains. Au Brésil, en 1905, il trouva une place d’aide-cuisinier dans une expédition de la Commission géographique de São Paulo. Il quitta le groupe et alla vivre chez les Apapocuva-Guarani, au bord du rio Batalha.\n\nEntre 1942 et 1944, il dessina trois fois la Carte ethno-historique du Brésil et des régions adjacentes. La première version alla à la Smithsonian, aux États-Unis ; la deuxième au Museu Goeldi ; la troisième au Musée national, à Rio. Chacune mesure environ deux mètres sur deux."
+   ],
+   "l": [
+    {
+     "u": "/explorers/curt-nimuendaju",
+     "n": [
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú"
+     ]
+    },
+    {
+     "u": "/content/maps",
+     "n": [
+      "Mapas históricos",
+      "Historical maps",
+      "Mapas históricos",
+      "Cartes historiques"
+     ]
+    }
+   ],
+   "img": "Gedenkstein von Curt Unckel Nimuendajú.jpg",
+   "a": "Michael B. (BeVor)",
+   "c": "CC BY-SA 3.0 DE",
+   "alt": [
+    "Pedra com inscrição em alemão, num parque, em memória de Curt Unckel Nimuendajú",
+    "Stone with a German inscription, in a park, in memory of Curt Unckel Nimuendajú",
+    "Piedra con inscripción en alemán, en un parque, en memoria de Curt Unckel Nimuendajú",
+    "Pierre portant une inscription en allemand, dans un parc, à la mémoire de Curt Unckel Nimuendajú"
+   ],
+   "lug": [
+    11.59,
+    50.93,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e10",
+   "n": "nimuendaju",
+   "d": "1906-07-14",
+   "k": "marco",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Na noite de 14 para 15 de julho, os Apapocuva-Guarani do rio Batalha, em São Paulo, dão ao alemão Curt Unckel o nome de Nimuendajú.",
+    "On the night of 14 to 15 July, the Apapocuva-Guarani of the Batalha River, in São Paulo, give the German Curt Unckel the name Nimuendajú.",
+    "En la noche del 14 al 15 de julio, los apapocuva-guaraní del río Batalha, en São Paulo, dan al alemán Curt Unckel el nombre de Nimuendajú.",
+    "Dans la nuit du 14 au 15 juillet, les Apapocuva-Guarani du rio Batalha, dans l’État de São Paulo, donnent à l’Allemand Curt Unckel le nom de Nimuendajú."
+   ],
+   "h": [
+    "Os Guarani dão um nome a Curt Unckel",
+    "The Guarani give Curt Unckel a name",
+    "Los guaraníes dan un nombre a Curt Unckel",
+    "Les Guarani donnent un nom à Curt Unckel"
+   ],
+   "lx": [
+    "Na noite de 14 para 15 de julho, os Apapocuva-Guarani do rio Batalha, em São Paulo, dão ao alemão Curt Unckel o nome de Nimuendajú.\n\nNa noite de 14 para 15 de julho de 1906, a comunidade se reuniu para lhe achar um nome. O pajé Avacaujú cantou até encontrá-lo. Nimuendajú costuma ser traduzido como aquele que fez para si uma morada. Quando virou brasileiro, em 1922 (Peter Schröder já deu 1926), foi com esse nome.\n\nEntrou no Serviço de Proteção aos Índios (SPI) em 1910, ano em que o órgão nasceu. Em maio de 1912, perto da cidade de São Paulo, encontrou seis Guarani vindos do Paraguai. Queriam atravessar o mar e chegar à Terra sem Mal, onde não se morre. Ele andou três dias com o grupo até a Praia Grande. Diante das ondas, a viagem parou, e Nimuendajú os levou para a reserva de Araribá. Pouco depois, foram embora. Várias famílias aceitaram aquela reserva a contragosto, nota o antropólogo Pablo Antunha Barbosa. O livro de 1914 tornou a Terra sem Mal famosa, e há quem discuta quanto dela é leitura do autor.",
+    "On the night of 14 to 15 July, the Apapocuva-Guarani of the Batalha River, in São Paulo, give the German Curt Unckel the name Nimuendajú.\n\nOn the night of 14 to 15 July 1906 the community gathered to find him a name. The shaman Avacaujú sang until he found it. Nimuendajú is usually translated as the one who made himself a home. When he became Brazilian, in 1922 (Peter Schröder has also given 1926), it was under that name.\n\nHe joined the Indian Protection Service (SPI) in 1910, the year it was created. In May 1912, near the city of São Paulo, he met six Guarani who had come from Paraguay. They wanted to cross the sea and reach the Land without Evil, where nobody dies. He walked with them for three days as far as Praia Grande. Before the waves the journey stopped, and Nimuendajú took them to the Araribá reserve. Soon afterwards they left. Several families accepted that reserve against their will, notes the anthropologist Pablo Antunha Barbosa. His book of 1914 made the Land without Evil famous, and scholars still debate how much of it is the author’s own reading.",
+    "En la noche del 14 al 15 de julio, los apapocuva-guaraní del río Batalha, en São Paulo, dan al alemán Curt Unckel el nombre de Nimuendajú.\n\nEn la noche del 14 al 15 de julio de 1906, la comunidad se reunió para encontrarle un nombre. El chamán Avacaujú cantó hasta encontrarlo. Nimuendajú suele traducirse como el que se hizo una morada. Cuando se hizo brasileño, en 1922 (Peter Schröder también ha dado 1926), fue con ese nombre.\n\nEntró en el Servicio de Protección a los Indios (SPI) en 1910, el año en que nació el organismo. En mayo de 1912, cerca de la ciudad de São Paulo, encontró a seis guaraníes venidos de Paraguay. Querían cruzar el mar y llegar a la Tierra sin Mal, donde no se muere. Él caminó tres días con ellos hasta Praia Grande. Ante las olas, el viaje se detuvo, y Nimuendajú los llevó a la reserva de Araribá. Poco después se marcharon. Varias familias aceptaron aquella reserva a disgusto, señala el antropólogo Pablo Antunha Barbosa. El libro de 1914 hizo famosa la Tierra sin Mal, y aún se discute cuánto de ella es lectura del autor.",
+    "Dans la nuit du 14 au 15 juillet, les Apapocuva-Guarani du rio Batalha, dans l’État de São Paulo, donnent à l’Allemand Curt Unckel le nom de Nimuendajú.\n\nDans la nuit du 14 au 15 juillet 1906, la communauté se réunit pour lui trouver un nom. Le chamane Avacaujú chanta jusqu’à ce qu’il le trouve. On traduit d’ordinaire Nimuendajú par celui qui s’est fait une demeure. Quand il devint brésilien, en 1922 (Peter Schröder a aussi donné 1926), ce fut sous ce nom.\n\nIl entra au Service de protection des Indiens (SPI) en 1910, l’année de sa création. En mai 1912, près de la ville de São Paulo, il rencontra six Guarani venus du Paraguay. Ils voulaient traverser la mer et gagner la Terre sans Mal, où l’on ne meurt pas. Il marcha trois jours avec eux jusqu’à Praia Grande. Devant les vagues, le voyage s’arrêta, et Nimuendajú les conduisit à la réserve d’Araribá. Ils repartirent peu après. Plusieurs familles acceptèrent cette réserve à contrecœur, note l’anthropologue Pablo Antunha Barbosa. Le livre de 1914 rendit célèbre la Terre sans Mal, et l’on débat encore de ce qui y relève de la lecture de l’auteur."
+   ],
+   "l": [
+    {
+     "u": "/explorers/curt-nimuendaju",
+     "n": [
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú"
+     ]
+    }
+   ],
+   "img": "Gedenkstein von Curt Unckel Nimuendajú.jpg",
+   "a": "Michael B. (BeVor)",
+   "c": "CC BY-SA 3.0 DE",
+   "alt": [
+    "Pedra com inscrição em alemão, num parque, em memória de Curt Unckel Nimuendajú",
+    "Stone with a German inscription, in a park, in memory of Curt Unckel Nimuendajú",
+    "Piedra con inscripción en alemán, en un parque, en memoria de Curt Unckel Nimuendajú",
+    "Pierre portant une inscription en allemand, dans un parc, à la mémoire de Curt Unckel Nimuendajú"
+   ],
+   "lug": [
+    -49.3,
+    -22.2,
+    "a"
+   ]
+  },
+  {
+   "id": "lt13-e11",
+   "n": "nimuendaju",
+   "d": "1945-12-10",
+   "k": "morte",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "Morre entre os Ticuna, no alto Solimões, Curt Nimuendajú, aos 62 anos. A causa nunca foi esclarecida.",
+    "Curt Nimuendajú dies among the Ticuna, on the upper Solimões, aged 62. The cause was never settled.",
+    "Muere entre los ticuna, en el alto Solimões, Curt Nimuendajú, a los 62 años. La causa nunca se aclaró.",
+    "Mort chez les Ticuna, sur le haut Solimões, de Curt Nimuendajú, à 62 ans. La cause ne fut jamais établie."
+   ],
+   "h": [
+    "Morre Curt Nimuendajú",
+    "Curt Nimuendajú dies",
+    "Muere Curt Nimuendajú",
+    "Mort de Curt Nimuendajú"
+   ],
+   "lx": [
+    "Morre entre os Ticuna, no alto Solimões, Curt Nimuendajú, aos 62 anos. A causa nunca foi esclarecida.\n\nOs médicos desaconselharam a viagem. Ele foi assim mesmo, pela quarta vez, para junto dos Ticuna. Hospedou-se com Nino Ataíde, amigo e colaborador de anos, perto de Santa Rita do Weil, no Amazonas. Ali morreu, em 10 de dezembro de 1945, aos 62 anos. Foi enterrado no dia seguinte, e o caso ficou como morte natural.\n\nLogo surgiram outras histórias. Numa, brancos da região o teriam envenenado, porque ele defendia os Ticuna contra patrões de seringal. Noutra, repetida pelos moradores não indígenas, os culpados seriam os próprios Ticuna. Um enviado do SPI, Nunes Pereira, defendeu a exumação, mas o relatório dele nunca apareceu. A antropóloga Elena Welper comparou as versões em 2016. Nenhuma tem prova, e por isso não escolhemos uma.",
+    "Curt Nimuendajú dies among the Ticuna, on the upper Solimões, aged 62. The cause was never settled.\n\nHis doctors advised against the journey. He went all the same, for the fourth time, to the Ticuna. He stayed with Nino Ataíde, a friend and collaborator of many years, near Santa Rita do Weil, in Amazonas. There he died, on 10 December 1945, aged 62. He was buried the next day, and the case was treated as a natural death.\n\nOther stories soon appeared. In one, local whites had poisoned him, because he defended the Ticuna against the rubber bosses. In another, repeated by the non-Indigenous residents, the culprits were the Ticuna themselves. Nunes Pereira, sent by the SPI, argued for an exhumation, but his report never surfaced. The anthropologist Elena Welper compared the versions in 2016. None has proof, and so we do not choose one.",
+    "Muere entre los ticuna, en el alto Solimões, Curt Nimuendajú, a los 62 años. La causa nunca se aclaró.\n\nLos médicos desaconsejaron el viaje. Fue de todos modos, por cuarta vez, junto a los ticuna. Se alojó con Nino Ataíde, amigo y colaborador de años, cerca de Santa Rita do Weil, en Amazonas. Allí murió, el 10 de diciembre de 1945, a los 62 años. Lo enterraron al día siguiente, y el caso quedó como muerte natural.\n\nPronto surgieron otras historias. En una, blancos de la región lo habrían envenenado, porque defendía a los ticuna contra los patrones del caucho. En otra, repetida por los vecinos no indígenas, los culpables serían los propios ticuna. Un enviado del SPI, Nunes Pereira, defendió la exhumación, pero su informe nunca apareció. La antropóloga Elena Welper comparó las versiones en 2016. Ninguna tiene prueba, y por eso no elegimos una.",
+    "Mort chez les Ticuna, sur le haut Solimões, de Curt Nimuendajú, à 62 ans. La cause ne fut jamais établie.\n\nLes médecins déconseillaient le voyage. Il partit quand même, pour la quatrième fois, chez les Ticuna. Il logea chez Nino Ataíde, ami et collaborateur de longue date, près de Santa Rita do Weil, en Amazonas. Il y mourut le 10 décembre 1945, à 62 ans. On l’enterra le lendemain, et l’affaire fut classée comme mort naturelle.\n\nD’autres récits surgirent bientôt. Dans l’un, des Blancs de la région l’auraient empoisonné, parce qu’il défendait les Ticuna contre les patrons du caoutchouc. Dans l’autre, répété par les habitants non autochtones, les coupables seraient les Ticuna eux-mêmes. Un envoyé du SPI, Nunes Pereira, plaida pour l’exhumation, mais son rapport ne fut jamais retrouvé. L’anthropologue Elena Welper a comparé les versions en 2016. Aucune n’est prouvée, et nous n’en choisissons donc pas."
+   ],
+   "l": [
+    {
+     "u": "/explorers/curt-nimuendaju",
+     "n": [
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú",
+      "Curt Nimuendajú"
+     ]
+    },
+    {
+     "u": "/explorers/emilie-snethlage",
+     "n": [
+      "Emilie Snethlage",
+      "Emilie Snethlage",
+      "Emilie Snethlage",
+      "Emilie Snethlage"
+     ]
+    },
+    {
+     "u": "/content/maps",
+     "n": [
+      "Mapas históricos",
+      "Historical maps",
+      "Mapas históricos",
+      "Cartes historiques"
+     ]
+    }
+   ],
+   "img": "Parque Zoobotânico do Museu Paraense Emílio Goeldi-01.jpg",
+   "a": "JLPizzol",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Vista do Parque Zoobotânico do Museu Paraense Emílio Goeldi, em Belém",
+    "View of the zoological and botanical park of the Museu Paraense Emílio Goeldi, in Belém",
+    "Vista del parque zoobotánico del Museu Paraense Emílio Goeldi, en Belém",
+    "Vue du parc zoobotanique du Museu Paraense Emílio Goeldi, à Belém"
+   ],
+   "lug": [
+    -69.3,
+    -3.5,
+    "a"
+   ]
+  },
+  {
+   "id": "lt13-e12",
+   "n": "manuelurbano",
+   "d": "1862-02-16",
+   "k": "exped",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "O vapor Pirajá parte para o rio Purus com o prático Manuel Urbano da Encarnação, que no ano anterior tinha navegado 20 dias pelo rio Acre.",
+    "The steamer Pirajá leaves for the Purus River with the pilot Manuel Urbano da Encarnação, who the year before had spent 20 days going up the Acre.",
+    "El vapor Pirajá parte hacia el río Purus con el práctico Manuel Urbano da Encarnação, que el año anterior había navegado 20 días por el río Acre.",
+    "Le vapeur Pirajá part pour le Purus avec le pilote Manuel Urbano da Encarnação, qui l’année précédente avait remonté l’Acre pendant 20 jours."
+   ],
+   "h": [
+    "O primeiro vapor sobe o Purus",
+    "The first steamer goes up the Purus",
+    "El primer vapor remonta el Purus",
+    "Le premier vapeur remonte le Purus"
+   ],
+   "lx": [
+    "O vapor Pirajá parte para o rio Purus com o prático Manuel Urbano da Encarnação, que no ano anterior tinha navegado 20 dias pelo rio Acre.\n\nOs remadores eram Paumari. Num afluente que os moradores chamavam de Aquiri, hoje rio Acre, subiram 20 dias. Quando a água baixou demais, os remadores ainda arrastaram a canoa, até não dar mais. Conta-se que a viagem toda levou 155 dias. No Purus, não se sabe ao certo até onde ele foi, e as fontes discordam. Passagem não havia. Ele trouxe outra coisa: o curso do rio, os afluentes, os nomes dos povos e uma conta de umas 5 mil pessoas pelo caminho. Falou dos Manchineri, que fiavam e teciam o próprio algodão.\n\nEm 16 de fevereiro de 1862, voltou a bordo do Pirajá, o primeiro vapor a entrar no Purus, com o engenheiro João Martins da Silva Coutinho e o botânico alemão Gustav Wallis. A comida acabou, e o navio deu meia-volta em Hyutanahã. No ofício ao governo, Coutinho escreveu que ninguém conhecia melhor aquele rio.",
+    "The steamer Pirajá leaves for the Purus River with the pilot Manuel Urbano da Encarnação, who the year before had spent 20 days going up the Acre.\n\nThe paddlers were Paumari. On a tributary that local people called Aquiri, now the Acre River, they went up for 20 days. When the water fell too low the paddlers still dragged the canoe, until they could go no further. The whole journey is said to have taken 155 days. On the Purus, nobody knows for certain how far he went, and the sources disagree. There was no passage. He brought back something else: the course of the river, its tributaries, the names of the peoples and a count of about 5,000 people along the way. He spoke of the Manchineri, who spun and wove their own cotton.\n\nOn 16 February 1862 he set out again on the Pirajá, the first steamer to enter the Purus, with the engineer João Martins da Silva Coutinho and the German botanist Gustav Wallis. The food ran out, and the ship turned back at Hyutanahã. In his report to the government, Coutinho wrote that nobody knew that river better.",
+    "El vapor Pirajá parte hacia el río Purus con el práctico Manuel Urbano da Encarnação, que el año anterior había navegado 20 días por el río Acre.\n\nLos remeros eran paumari. Por un afluente que los habitantes llamaban Aquiri, hoy río Acre, subieron 20 días. Cuando el agua bajó demasiado, los remeros aún arrastraron la canoa, hasta que no pudieron más. Se cuenta que todo el viaje duró 155 días. En el Purus, no se sabe con certeza hasta dónde llegó, y las fuentes discrepan. No había paso. Trajo otra cosa: el curso del río, los afluentes, los nombres de los pueblos y una cuenta de unas 5.000 personas por el camino. Habló de los manchineri, que hilaban y tejían su propio algodón.\n\nEl 16 de febrero de 1862 volvió a bordo del Pirajá, el primer vapor que entró en el Purus, con el ingeniero João Martins da Silva Coutinho y el botánico alemán Gustav Wallis. Se acabó la comida, y el barco dio la vuelta en Hyutanahã. En su oficio al gobierno, Coutinho escribió que nadie conocía mejor aquel río.",
+    "Le vapeur Pirajá part pour le Purus avec le pilote Manuel Urbano da Encarnação, qui l’année précédente avait remonté l’Acre pendant 20 jours.\n\nLes pagayeurs étaient des Paumari. Sur un affluent que les habitants appelaient Aquiri, aujourd’hui rio Acre, ils remontèrent 20 jours. Quand l’eau devint trop basse, ils traînèrent encore la pirogue, jusqu’à ne plus pouvoir avancer. Le voyage entier aurait duré 155 jours. Sur le Purus, on ne sait pas au juste jusqu’où il alla, et les sources divergent. Il n’y avait pas de passage. Il rapporta autre chose : le cours du fleuve, ses affluents, les noms des peuples et un compte d’environ 5 000 personnes en chemin. Il parla des Manchineri, qui filaient et tissaient leur propre coton.\n\nLe 16 février 1862, il repartit à bord du Pirajá, le premier vapeur à entrer dans le Purus, avec l’ingénieur João Martins da Silva Coutinho et le botaniste allemand Gustav Wallis. Les vivres manquèrent, et le navire fit demi-tour à Hyutanahã. Dans son rapport au gouvernement, Coutinho écrivit que personne ne connaissait mieux ce fleuve."
+   ],
+   "l": [
+    {
+     "u": "/explorers/manuel-urbano-da-encarnacao",
+     "n": [
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação"
+     ]
+    },
+    {
+     "u": "/explorers/euclides-da-cunha",
+     "n": [
+      "Euclides da Cunha",
+      "Euclides da Cunha",
+      "Euclides da Cunha",
+      "Euclides da Cunha"
+     ]
+    }
+   ],
+   "img": "RioPurus.jpg",
+   "a": "Michael Kleiman",
+   "c": "Public domain",
+   "alt": [
+    "Trecho do rio Purus entre margens de floresta",
+    "A stretch of the Purus River between forested banks",
+    "Tramo del río Purus entre orillas de selva",
+    "Un tronçon du Purus entre des rives boisées"
+   ],
+   "lug": [
+    -61.47,
+    -3.69,
+    "a"
+   ]
+  },
+  {
+   "id": "lt13-e13",
+   "n": "manuelurbano",
+   "d": "1897-06-12",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre em Manaus, de varíola, Manuel Urbano da Encarnação, prático do Purus e diretor de índios. Tinha cerca de 90 anos.",
+    "Manuel Urbano da Encarnação, pilot of the Purus and director of Indians, dies of smallpox in Manaus. He was about 90.",
+    "Muere en Manaos, de viruela, Manuel Urbano da Encarnação, práctico del Purus y director de indios. Tenía unos 90 años.",
+    "Mort à Manaus, de la variole, de Manuel Urbano da Encarnação, pilote du Purus et directeur d’Indiens. Il avait environ 90 ans."
+   ],
+   "h": [
+    "Morre Manuel Urbano da Encarnação",
+    "Manuel Urbano da Encarnação dies",
+    "Muere Manuel Urbano da Encarnação",
+    "Mort de Manuel Urbano da Encarnação"
+   ],
+   "lx": [
+    "Morre em Manaus, de varíola, Manuel Urbano da Encarnação, prático do Purus e diretor de índios. Tinha cerca de 90 anos.\n\nNo Império, o governo entregava a particulares a tarefa de atrair povos indígenas, juntá-los em aldeias, batizá-los e fazê-los trabalhar. Manuel Urbano já era encarregado disso em 1854 e virou diretor parcial em 1861. Fez descimentos, palavra da época para tirar gente do lugar em que vivia e levá-la rio abaixo. Em 1862, Wallis viu 600 Paumari e Juberi reunidos por ele, abrindo um roçado e levantando uma capela.\n\nNo fim da vida, o estado do Amazonas lhe deu uma pensão. Durou pouco: a varíola o matou em Manaus, em 1897, com cerca de 90 anos. O município acriano de Manoel Urbano, criado em 1963, guarda o nome dele, e um afluente do Purus ficou com o de Chandless.",
+    "Manuel Urbano da Encarnação, pilot of the Purus and director of Indians, dies of smallpox in Manaus. He was about 90.\n\nUnder the Empire, the government entrusted private individuals with attracting Indigenous peoples, gathering them in villages, baptising them and making them work. Manuel Urbano was already doing this in 1854 and became a partial director in 1861. He carried out descimentos, the word of the time for taking people from where they lived and bringing them downriver. In 1862 Wallis saw 600 Paumari and Juberi whom he had gathered, clearing a field and raising a chapel.\n\nLate in his life the state of Amazonas gave him a pension. It did not last long: smallpox killed him in Manaus in 1897, aged about 90. The municipality of Manoel Urbano, in Acre, created in 1963, keeps his name, and a tributary of the Purus kept that of Chandless.",
+    "Muere en Manaos, de viruela, Manuel Urbano da Encarnação, práctico del Purus y director de indios. Tenía unos 90 años.\n\nEn el Imperio, el gobierno encargaba a particulares atraer a los pueblos indígenas, juntarlos en aldeas, bautizarlos y hacerlos trabajar. Manuel Urbano ya se ocupaba de eso en 1854 y pasó a ser director parcial en 1861. Hizo descimentos, palabra de la época para sacar a la gente del lugar donde vivía y llevarla río abajo. En 1862, Wallis vio a 600 paumari y juberi reunidos por él, abriendo un campo y levantando una capilla.\n\nAl final de su vida, el estado de Amazonas le dio una pensión. Duró poco: la viruela lo mató en Manaos, en 1897, con unos 90 años. El municipio de Manoel Urbano, en Acre, creado en 1963, guarda su nombre, y un afluente del Purus se quedó con el de Chandless.",
+    "Mort à Manaus, de la variole, de Manuel Urbano da Encarnação, pilote du Purus et directeur d’Indiens. Il avait environ 90 ans.\n\nSous l’Empire, le gouvernement confiait à des particuliers la tâche d’attirer les peuples autochtones, de les rassembler en villages, de les baptiser et de les faire travailler. Manuel Urbano s’en chargeait déjà en 1854 et devint directeur partiel en 1861. Il fit des descimentos, mot de l’époque pour tirer des gens du lieu où ils vivaient et les emmener en aval. En 1862, Wallis vit 600 Paumari et Juberi rassemblés par lui, défrichant un champ et élevant une chapelle.\n\nÀ la fin de sa vie, l’État d’Amazonas lui accorda une pension. Elle dura peu : la variole l’emporta à Manaus, en 1897, à 90 ans environ. La commune de Manoel Urbano, en Acre, créée en 1963, garde son nom, et un affluent du Purus a gardé celui de Chandless."
+   ],
+   "l": [
+    {
+     "u": "/explorers/manuel-urbano-da-encarnacao",
+     "n": [
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação",
+      "Manuel Urbano da Encarnação"
+     ]
+    },
+    {
+     "u": "/explorers/euclides-da-cunha",
+     "n": [
+      "Euclides da Cunha",
+      "Euclides da Cunha",
+      "Euclides da Cunha",
+      "Euclides da Cunha"
+     ]
+    }
+   ],
+   "img": "ManoelUrbano.jpg",
+   "a": "Gleilson Miranda / Governo do Acre",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Vista aérea da pequena cidade de Manoel Urbano, no Acre, com o rio Purus e a floresta",
+    "Aerial view of the small town of Manoel Urbano, in Acre, with the Purus River and the forest",
+    "Vista aérea de la pequeña ciudad de Manoel Urbano, en Acre, con el río Purus y la selva",
+    "Vue aérienne de la petite ville de Manoel Urbano, en Acre, avec le Purus et la forêt"
+   ],
+   "lug": [
+    -60.02,
+    -3.12,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e14",
+   "n": "thomazreis",
+   "d": "1916",
+   "k": "marco",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "De julho a outubro, Luiz Thomaz Reis filma uma aldeia Bororo em Mato Grosso. Há quem veja ali o primeiro documentário etnográfico do mundo.",
+    "From July to October, Luiz Thomaz Reis films a Bororo village in Mato Grosso. Some see it as the world’s first ethnographic documentary.",
+    "De julio a octubre, Luiz Thomaz Reis filma una aldea bororo en Mato Grosso. Hay quien ve allí el primer documental etnográfico del mundo.",
+    "De juillet à octobre, Luiz Thomaz Reis filme un village bororo au Mato Grosso. Certains y voient le premier documentaire ethnographique du monde."
+   ],
+   "h": [
+    "Thomaz Reis filma os Bororo",
+    "Thomaz Reis films the Bororo",
+    "Thomaz Reis filma a los bororo",
+    "Thomaz Reis filme les Bororo"
+   ],
+   "lx": [
+    "De julho a outubro, Luiz Thomaz Reis filma uma aldeia Bororo em Mato Grosso. Há quem veja ali o primeiro documentário etnográfico do mundo.\n\nEntre julho e outubro de 1916, Reis viveu numa aldeia Bororo de umas 350 pessoas, perto de um posto do governo, em Mato Grosso. Quem o mandou foi Rondon, que tinha antepassados Bororo e conhecia os ritos. O filme mostra homens tecendo redes, uma pescaria, danças e, no centro, o funeral de uma mulher. Fernando de Tacca leu os relatórios de Reis e conclui que o funeral não estava no plano: a morte aconteceu enquanto ele estava lá.\n\nNão é um registro sem escolhas. Reis trocou a ordem das cenas, deixou etapas de fora e pediu a alguns homens que mostrassem o perfil, como em foto de identificação. E o filme cala uma coisa: os Bororo conheciam os brancos desde o século 18. Na tela, parecem nunca ter visto ninguém.\n\nBororo é como os outros os chamam. Eles se dizem Boe. O funeral é o centro da vida da aldeia: dura de um a três meses, junta parentes de longe e continua a ser feito. Mas nem tudo nele é para todos. Fernando Kudoro Bororo, que estudou o funeral do próprio povo na Universidade do Estado de Mato Grosso, escreve sobre momentos reservados, que as mulheres e parte dos jovens não acompanham. Por respeito a isso, esta página não mostra cenas do filme.",
+    "From July to October, Luiz Thomaz Reis films a Bororo village in Mato Grosso. Some see it as the world’s first ethnographic documentary.\n\nBetween July and October 1916 Reis stayed in a Bororo village of some 350 people, near a government post, in Mato Grosso. It was Rondon who sent him, a man with Bororo forebears who knew the rites. The film shows men making nets, a fishing party, dances and, at its centre, the funeral of a woman. Fernando de Tacca read Reis’s reports and concludes that the funeral was not in the plan: the death happened while he was there.\n\nIt is not a record free of choices. Reis changed the order of the scenes, left stages out and asked some men to show their profile, as in an identity photo. And the film is silent on one thing: the Bororo had known white people since the 18th century. On screen they seem never to have met anyone.\n\nBororo is what others call them. They call themselves Boe. The funeral is at the heart of village life: it lasts from one to three months, brings in relatives from afar and is still held. But not everything in it is for everyone. Fernando Kudoro Bororo, who studied his own people’s funeral at Mato Grosso State University, writes of reserved moments that women and some of the young do not attend. Out of respect for that, this page shows no scenes from the film.",
+    "De julio a octubre, Luiz Thomaz Reis filma una aldea bororo en Mato Grosso. Hay quien ve allí el primer documental etnográfico del mundo.\n\nEntre julio y octubre de 1916, Reis vivió en una aldea bororo de unas 350 personas, cerca de un puesto del gobierno, en Mato Grosso. Lo envió Rondon, que tenía antepasados bororo y conocía los ritos. La película muestra a hombres tejiendo redes, una pesca, danzas y, en el centro, el funeral de una mujer. Fernando de Tacca leyó los informes de Reis y concluye que el funeral no estaba en el plan: la muerte ocurrió mientras él estaba allí.\n\nNo es un registro sin elecciones. Reis cambió el orden de las escenas, dejó etapas fuera y pidió a algunos hombres que mostraran el perfil, como en una foto de identificación. Y la película calla una cosa: los bororo conocían a los blancos desde el siglo XVIII. En la pantalla parecen no haber visto nunca a nadie.\n\nBororo es como los llaman los demás. Ellos se dicen boe. El funeral es el centro de la vida de la aldea: dura de uno a tres meses, reúne a parientes de lejos y se sigue haciendo. Pero no todo en él es para todos. Fernando Kudoro Bororo, que estudió el funeral de su propio pueblo en la Universidad del Estado de Mato Grosso, escribe sobre momentos reservados, que las mujeres y parte de los jóvenes no presencian. Por respeto a eso, esta página no muestra escenas de la película.",
+    "De juillet à octobre, Luiz Thomaz Reis filme un village bororo au Mato Grosso. Certains y voient le premier documentaire ethnographique du monde.\n\nEntre juillet et octobre 1916, Reis vécut dans un village bororo d’environ 350 personnes, près d’un poste du gouvernement, au Mato Grosso. C’est Rondon qui l’envoya, lui qui avait des ancêtres bororo et connaissait les rites. Le film montre des hommes tissant des filets, une pêche, des danses et, au centre, les funérailles d’une femme. Fernando de Tacca a lu les rapports de Reis et conclut que les funérailles n’étaient pas prévues : la mort survint pendant son séjour.\n\nCe n’est pas un enregistrement sans choix. Reis changea l’ordre des scènes, laissa des étapes de côté et demanda à quelques hommes de montrer leur profil, comme sur une photo d’identité. Et le film tait une chose : les Bororo connaissaient les Blancs depuis le XVIIIe siècle. À l’écran, ils semblent n’avoir jamais vu personne.\n\nBororo est le nom que les autres leur donnent. Eux se disent Boe. Les funérailles sont au cœur de la vie du village : elles durent d’un à trois mois, réunissent des parents venus de loin et se font toujours. Mais tout n’y est pas pour tous. Fernando Kudoro Bororo, qui a étudié les funérailles de son propre peuple à l’université de l’État du Mato Grosso, parle de moments réservés, auxquels les femmes et une partie des jeunes n’assistent pas. Par respect, cette page ne montre aucune scène du film."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luiz-thomaz-reis",
+     "n": [
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis"
+     ]
+    },
+    {
+     "u": "/explorers/candido-rondon",
+     "n": [
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon"
+     ]
+    },
+    {
+     "u": "/films/nanook-of-the-north",
+     "n": [
+      "Nanook, o esquimó",
+      "Nanook of the North",
+      "Nanook, el esquimal",
+      "Nanouk l’Esquimau"
+     ]
+    }
+   ],
+   "img": "Índios da etnia Bororo-Boe.jpg",
+   "a": "Valter Campanato / Agência Brasil",
+   "c": "CC BY 3.0 BR",
+   "alt": [
+    "Homens Boe-Bororo com cocares de penas e pintura no corpo, numa cerimônia",
+    "Boe-Bororo men with feather headdresses and body paint, at a ceremony",
+    "Hombres boe-bororo con tocados de plumas y pintura corporal, en una ceremonia",
+    "Des hommes boe-bororo portant des coiffes de plumes et des peintures corporelles, lors d’une cérémonie"
+   ],
+   "lug": [
+    -55.3,
+    -16.5,
+    "a"
+   ]
+  },
+  {
+   "id": "lt13-e15",
+   "n": "thomazreis",
+   "d": "1918",
+   "k": "marco",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Luiz Thomaz Reis mostra Wilderness no Carnegie Hall, em Nova York, com cenas dos Bororo e das cataratas do Iguaçu. Theodore Roosevelt fala na sessão.",
+    "Luiz Thomaz Reis shows Wilderness at Carnegie Hall, New York, with scenes of the Bororo and of the Iguaçu Falls. Theodore Roosevelt speaks at the event.",
+    "Luiz Thomaz Reis muestra Wilderness en el Carnegie Hall, en Nueva York, con escenas de los bororo y de las cataratas del Iguazú. Theodore Roosevelt habla en la función.",
+    "Luiz Thomaz Reis montre Wilderness au Carnegie Hall, à New York, avec des scènes des Bororo et des chutes d’Iguaçu. Theodore Roosevelt y prend la parole."
+   ],
+   "h": [
+    "Os filmes de Rondon em Nova York",
+    "Rondon’s films in New York",
+    "Las películas de Rondon en Nueva York",
+    "Les films de Rondon à New York"
+   ],
+   "lx": [
+    "Luiz Thomaz Reis mostra Wilderness no Carnegie Hall, em Nova York, com cenas dos Bororo e das cataratas do Iguaçu. Theodore Roosevelt fala na sessão.\n\nEm 1918, Reis foi a Nova York com apoio da National Geographic Society. No Carnegie Hall, Theodore Roosevelt deu uma palestra, e na tela passou Wilderness, um programa que juntava cenas dos Bororo, das cataratas do Iguaçu e de caçadas. No Brasil, a mesma montagem se chamou De Santa Cruz. Reis fechou um contrato de distribuição com uma empresa americana, a Interocean. Se rendeu dinheiro, não se sabe.\n\nOs filmes tinham um trabalho a fazer. Rondon mostrava-os nas cidades para ganhar apoio e verba. Deviam mostrar que o sertão era do Brasil, que o telégrafo chegava e que os indígenas podiam ser trazidos em paz para o país.",
+    "Luiz Thomaz Reis shows Wilderness at Carnegie Hall, New York, with scenes of the Bororo and of the Iguaçu Falls. Theodore Roosevelt speaks at the event.\n\nIn 1918 Reis went to New York with the support of the National Geographic Society. At Carnegie Hall Theodore Roosevelt gave a talk, and on the screen ran Wilderness, a programme that joined scenes of the Bororo, of the Iguaçu Falls and of hunts. In Brazil the same compilation was called De Santa Cruz. Reis signed a distribution contract with an American company, Interocean. Whether it earned any money is not known.\n\nThe films had a job to do. Rondon showed them in the cities to win support and funds. They were meant to show that the backlands were Brazil’s, that the telegraph was arriving and that Indigenous people could be brought peacefully into the country.",
+    "Luiz Thomaz Reis muestra Wilderness en el Carnegie Hall, en Nueva York, con escenas de los bororo y de las cataratas del Iguazú. Theodore Roosevelt habla en la función.\n\nEn 1918, Reis fue a Nueva York con apoyo de la National Geographic Society. En el Carnegie Hall, Theodore Roosevelt dio una charla, y en la pantalla pasó Wilderness, un programa que juntaba escenas de los bororo, de las cataratas del Iguazú y de cacerías. En Brasil, el mismo montaje se llamó De Santa Cruz. Reis firmó un contrato de distribución con una empresa estadounidense, la Interocean. Si dio dinero, no se sabe.\n\nLas películas tenían un trabajo que hacer. Rondon las mostraba en las ciudades para ganar apoyo y fondos. Debían mostrar que el sertón era de Brasil, que el telégrafo llegaba y que los indígenas podían ser traídos en paz al país.",
+    "Luiz Thomaz Reis montre Wilderness au Carnegie Hall, à New York, avec des scènes des Bororo et des chutes d’Iguaçu. Theodore Roosevelt y prend la parole.\n\nEn 1918, Reis alla à New York avec l’appui de la National Geographic Society. Au Carnegie Hall, Theodore Roosevelt donna une conférence, et l’on projeta Wilderness, un programme qui réunissait des scènes des Bororo, des chutes d’Iguaçu et de chasses. Au Brésil, le même montage s’appela De Santa Cruz. Reis signa un contrat de distribution avec une société américaine, l’Interocean. S’il rapporta de l’argent, on l’ignore.\n\nLes films avaient une tâche. Rondon les montrait dans les villes pour gagner des appuis et des fonds. Ils devaient montrer que le sertão était brésilien, que le télégraphe arrivait et que les Autochtones pouvaient entrer en paix dans le pays."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luiz-thomaz-reis",
+     "n": [
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis",
+      "Luiz Thomaz Reis"
+     ]
+    },
+    {
+     "u": "/explorers/theodore-roosevelt",
+     "n": [
+      "Theodore Roosevelt",
+      "Theodore Roosevelt",
+      "Theodore Roosevelt",
+      "Theodore Roosevelt"
+     ]
+    },
+    {
+     "u": "/explorers/candido-rondon",
+     "n": [
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon",
+      "Cândido Rondon"
+     ]
+    }
+   ],
+   "img": "1 - General Cândido Mariano da Silva Rondon, comandante em chefe das forças em operações no Paraná e Santa Catarina e os oficiais de seu Estado-Maior.jpg",
+   "a": "Luiz Thomaz Reis",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga de um grupo de oficiais do Exército brasileiro fardados, com o general Cândido Rondon",
+    "Old photo of a group of uniformed Brazilian army officers, with General Cândido Rondon",
+    "Foto antigua de un grupo de oficiales del Ejército brasileño de uniforme, con el general Cândido Rondon",
+    "Photo ancienne d’un groupe d’officiers de l’armée brésilienne en uniforme, avec le général Cândido Rondon"
+   ],
+   "lug": [
+    -73.98,
+    40.76,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e16",
+   "n": "guamanpoma",
+   "d": "1615-02-14",
+   "k": "marco",
+   "th": "terras",
+   "imp": 2,
+   "x": [
+    "De Santiago de Chipao, nos Andes, Felipe Guaman Poma de Ayala avisa o rei Felipe III de que terminou a crônica: 1.189 páginas e 398 desenhos.",
+    "From Santiago de Chipao, in the Andes, Felipe Guaman Poma de Ayala tells King Philip III that his chronicle is finished: 1,189 pages and 398 drawings.",
+    "Desde Santiago de Chipao, en los Andes, Felipe Guaman Poma de Ayala avisa al rey Felipe III de que terminó la crónica: 1.189 páginas y 398 dibujos.",
+    "De Santiago de Chipao, dans les Andes, Felipe Guaman Poma de Ayala annonce au roi Philippe III que sa chronique est finie : 1 189 pages et 398 dessins."
+   ],
+   "h": [
+    "Guaman Poma escreve ao rei",
+    "Guaman Poma writes to the king",
+    "Guaman Poma escribe al rey",
+    "Guaman Poma écrit au roi"
+   ],
+   "lx": [
+    "De Santiago de Chipao, nos Andes, Felipe Guaman Poma de Ayala avisa o rei Felipe III de que terminou a crônica: 1.189 páginas e 398 desenhos.\n\nA primeira parte conta a história do mundo e dos Andes, antes e durante os incas. A segunda descreve a vida sob os espanhóis e diz como deveria ser. O texto é em espanhol, com trechos em quéchua, e quase uma página em cada três é desenho. Em 14 de fevereiro de 1615, de Santiago de Chipao, ele escreveu a Felipe III para avisar que a obra estava pronta.\n\nAs denúncias têm nome, cargo e lugar. Corregedores que roubam, um encomendeiro que faz enforcar um chefe, padres que abusam das mulheres. Nas minas de mercúrio de Huancavelica, chefes andinos despidos e torturados, e trabalhadores que morrem. No fim de muitos parágrafos volta a mesma frase: “y no ay rremedio”, não há remédio.",
+    "From Santiago de Chipao, in the Andes, Felipe Guaman Poma de Ayala tells King Philip III that his chronicle is finished: 1,189 pages and 398 drawings.\n\nThe first part tells the history of the world and of the Andes, before and under the Incas. The second describes life under the Spanish and says how it ought to be. The text is in Spanish, with passages in Quechua, and almost one page in three is a drawing. On 14 February 1615, from Santiago de Chipao, he wrote to Philip III to say that the work was ready.\n\nThe complaints have names, offices and places. Corregidores who steal, an encomendero who has a chief hanged, priests who abuse women. In the mercury mines of Huancavelica, Andean chiefs stripped and tortured, and workers dying. At the end of many paragraphs the same phrase returns: “y no ay rremedio”, there is no remedy.",
+    "Desde Santiago de Chipao, en los Andes, Felipe Guaman Poma de Ayala avisa al rey Felipe III de que terminó la crónica: 1.189 páginas y 398 dibujos.\n\nLa primera parte cuenta la historia del mundo y de los Andes, antes de los incas y con ellos. La segunda describe la vida bajo los españoles y dice cómo debería ser. El texto está en español, con pasajes en quechua, y casi una página de cada tres es dibujo. El 14 de febrero de 1615, desde Santiago de Chipao, escribió a Felipe III para avisarle de que la obra estaba lista.\n\nLas denuncias tienen nombre, cargo y lugar. Corregidores que roban, un encomendero que hace ahorcar a un cacique, curas que abusan de las mujeres. En las minas de mercurio de Huancavelica, caciques andinos desnudados y torturados, y trabajadores que mueren. Al final de muchos párrafos vuelve la misma frase: “y no ay rremedio”, no hay remedio.",
+    "De Santiago de Chipao, dans les Andes, Felipe Guaman Poma de Ayala annonce au roi Philippe III que sa chronique est finie : 1 189 pages et 398 dessins.\n\nLa première partie raconte l’histoire du monde et des Andes, avant les Incas et sous leur règne. La seconde décrit la vie sous les Espagnols et dit ce qu’elle devrait être. Le texte est en espagnol, avec des passages en quechua, et presque une page sur trois est un dessin. Le 14 février 1615, de Santiago de Chipao, il écrivit à Philippe III que l’ouvrage était prêt.\n\nLes dénonciations ont un nom, une charge et un lieu. Des corregidores qui volent, un encomendero qui fait pendre un chef, des prêtres qui abusent des femmes. Dans les mines de mercure de Huancavelica, des chefs andins dénudés et torturés, et des travailleurs qui meurent. À la fin de bien des paragraphes revient la même phrase : « y no ay rremedio », il n’y a pas de remède."
+   ],
+   "l": [
+    {
+     "u": "/explorers/felipe-guaman-poma-de-ayala",
+     "n": [
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala"
+     ]
+    },
+    {
+     "u": "/destinations/cusco-sacred-valley",
+     "n": [
+      "Cusco",
+      "Cusco",
+      "Cusco",
+      "Cusco"
+     ]
+    }
+   ],
+   "img": "POMA1105.jpg",
+   "a": "Felipe Guaman Poma de Ayala",
+   "c": "Public domain",
+   "alt": [
+    "Desenho a tinta, de linhas finas: um homem de chapéu e capa caminha com um bastão ao lado de um menino, de um cavalo e de dois cães; há texto manuscrito em volta",
+    "Ink drawing in fine lines: a man in hat and cape walks with a staff beside a boy, a horse and two dogs; there is handwriting around them",
+    "Dibujo a tinta, de líneas finas: un hombre con sombrero y capa camina con un bastón junto a un niño, un caballo y dos perros; hay texto manuscrito alrededor",
+    "Dessin à l’encre, aux traits fins : un homme en chapeau et cape marche avec un bâton à côté d’un garçon, d’un cheval et de deux chiens ; un texte manuscrit les entoure"
+   ],
+   "lug": [
+    -73.87,
+    -14.37,
+    "a"
+   ]
+  },
+  {
+   "id": "lt13-e17",
+   "n": "guamanpoma",
+   "d": "1908",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 2,
+   "x": [
+    "Em Copenhague, Richard Pietschmann encontra o manuscrito de Guaman Poma, com um mapa-múndi de cerca de 1615 que põe Cusco no centro.",
+    "In Copenhagen, Richard Pietschmann finds Guaman Poma’s manuscript, with a world map of around 1615 that puts Cusco at the centre.",
+    "En Copenhague, Richard Pietschmann encuentra el manuscrito de Guaman Poma, con un mapamundi de hacia 1615 que pone Cusco en el centro.",
+    "À Copenhague, Richard Pietschmann trouve le manuscrit de Guaman Poma, avec une mappemonde d’environ 1615 qui place Cusco au centre."
+   ],
+   "h": [
+    "A crônica esquecida reaparece",
+    "The forgotten chronicle resurfaces",
+    "La crónica olvidada reaparece",
+    "La chronique oubliée réapparaît"
+   ],
+   "lx": [
+    "Em Copenhague, Richard Pietschmann encontra o manuscrito de Guaman Poma, com um mapa-múndi de cerca de 1615 que põe Cusco no centro.\n\nO mapa abre o capítulo das cidades e ocupa duas páginas. Tem moldura europeia: mar em volta, quadrícula, sol e lua, navios, uma sereia, brasões. Mas a armação é andina. Duas diagonais cruzam o papel, e no cruzamento está Cusco, que ele chama de cabeça e corte do reino. Elas separam os quatro suyus, as partes do mundo inca, cada um com um casal que o governa.\n\nDepois disso, ele some. O livro atravessou o mar. Um palpite antigo diz que Cornelius Lerche, embaixador da Dinamarca em Madri entre 1650 e 1662, o comprou ali. Em 1908, o alemão Richard Pietschmann deu com ele na Biblioteca Real, em Copenhague. Saiu em fac-símile em Paris, em 1936, e está inteiro na internet desde 2001.",
+    "In Copenhagen, Richard Pietschmann finds Guaman Poma’s manuscript, with a world map of around 1615 that puts Cusco at the centre.\n\nThe map opens the chapter on the cities and fills two pages. Its frame is European: sea all round, a grid, sun and moon, ships, a mermaid, coats of arms. But the skeleton is Andean. Two diagonals cross the paper, and at the crossing stands Cusco, which he calls the head and court of the kingdom. They separate the four suyus, the parts of the Inca world, each with a couple who govern it.\n\nAfter that he vanishes. The book crossed the sea. An old guess says that Cornelius Lerche, Denmark’s envoy in Madrid between 1650 and 1662, bought it there. In 1908 the German Richard Pietschmann came upon it in the Royal Library, Copenhagen. It came out in facsimile in Paris, in 1936, and has been complete on the internet since 2001.",
+    "En Copenhague, Richard Pietschmann encuentra el manuscrito de Guaman Poma, con un mapamundi de hacia 1615 que pone Cusco en el centro.\n\nEl mapa abre el capítulo de las ciudades y ocupa dos páginas. Tiene marco europeo: mar alrededor, cuadrícula, sol y luna, barcos, una sirena, escudos. Pero el armazón es andino. Dos diagonales cruzan el papel, y en el cruce está Cusco, que él llama cabeza y corte del reino. Separan los cuatro suyus, las partes del mundo inca, cada uno con una pareja que lo gobierna.\n\nDespués de eso, desaparece. El libro cruzó el mar. Una vieja conjetura dice que Cornelius Lerche, embajador de Dinamarca en Madrid entre 1650 y 1662, lo compró allí. En 1908, el alemán Richard Pietschmann dio con él en la Biblioteca Real, en Copenhague. Salió en facsímil en París, en 1936, y está entero en internet desde 2001.",
+    "À Copenhague, Richard Pietschmann trouve le manuscrit de Guaman Poma, avec une mappemonde d’environ 1615 qui place Cusco au centre.\n\nLa carte ouvre le chapitre des villes et occupe deux pages. Son cadre est européen : la mer tout autour, un quadrillage, soleil et lune, navires, une sirène, des blasons. Mais l’ossature est andine. Deux diagonales traversent le papier, et à leur croisement se trouve Cusco, qu’il appelle tête et cour du royaume. Elles séparent les quatre suyus, les parties du monde inca, chacun avec un couple qui le gouverne.\n\nAprès cela, il disparaît. Le livre traversa la mer. Une vieille hypothèse veut que Cornelius Lerche, envoyé du Danemark à Madrid entre 1650 et 1662, l’y ait acheté. En 1908, l’Allemand Richard Pietschmann tomba dessus à la Bibliothèque royale, à Copenhague. Il parut en fac-similé à Paris, en 1936, et se trouve en entier sur internet depuis 2001."
+   ],
+   "l": [
+    {
+     "u": "/explorers/felipe-guaman-poma-de-ayala",
+     "n": [
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala",
+      "Felipe Guaman Poma de Ayala"
+     ]
+    },
+    {
+     "u": "/destinations/cusco-sacred-valley",
+     "n": [
+      "Cusco",
+      "Cusco",
+      "Cusco",
+      "Cusco"
+     ]
+    },
+    {
+     "u": "/content/maps",
+     "n": [
+      "Mapas históricos",
+      "Historical maps",
+      "Mapas históricos",
+      "Cartes historiques"
+     ]
+    }
+   ],
+   "img": "Dibujo 344. Mapa Mundi de las Indias del Perú, con la división cuatripartita del imperio incaico del Tawantinsuyu.jpg",
+   "a": "Felipe Guaman Poma de Ayala",
+   "c": "Public domain",
+   "alt": [
+    "Mapa desenhado a tinta em duas páginas: terra cercada de mar, cortada por duas diagonais que se cruzam em Cusco, com casais em pé, cidades, bichos, sol, lua e navios",
+    "Map drawn in ink over two pages: land surrounded by sea, cut by two diagonals that cross at Cusco, with standing couples, towns, animals, sun, moon and ships",
+    "Mapa dibujado a tinta en dos páginas: tierra rodeada de mar, cortada por dos diagonales que se cruzan en Cusco, con parejas de pie, ciudades, animales, sol, luna y barcos",
+    "Carte dessinée à l’encre sur deux pages : une terre entourée de mer, coupée par deux diagonales qui se croisent à Cusco, avec des couples debout, des villes, des animaux, soleil, lune et navires"
+   ],
+   "lug": [
+    12.58,
+    55.67,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e18",
+   "n": "mehdi",
+   "d": "1954-07-30",
+   "k": "exped",
+   "th": "montanhas",
+   "imp": 3,
+   "x": [
+    "Amir Mehdi, de Hunza, e Walter Bonatti levam o oxigênio a 8.100 metros no K2, não acham a barraca e passam a noite na neve. Mehdi perderia os dedos dos pés.",
+    "Amir Mehdi, of Hunza, and Walter Bonatti take the oxygen to 8,100 metres on K2, cannot find the tent and spend the night in the snow. Mehdi would lose his toes.",
+    "Amir Mehdi, de Hunza, y Walter Bonatti suben el oxígeno a 8.100 metros en el K2, no hallan la tienda y pasan la noche en la nieve. Mehdi perdería los dedos de los pies.",
+    "Amir Mehdi, de Hunza, et Walter Bonatti montent l’oxygène à 8 100 mètres au K2, ne trouvent pas la tente et passent la nuit dans la neige. Mehdi y perdra ses orteils."
+   ],
+   "h": [
+    "A noite de Mehdi e Bonatti no K2",
+    "Mehdi and Bonatti’s night on K2",
+    "La noche de Mehdi y Bonatti en el K2",
+    "La nuit de Mehdi et Bonatti au K2"
+   ],
+   "lx": [
+    "Amir Mehdi, de Hunza, e Walter Bonatti levam o oxigênio a 8.100 metros no K2, não acham a barraca e passam a noite na neve. Mehdi perderia os dedos dos pés.\n\nEm 30 de julho, Achille Compagnoni e Lino Lacedelli foram montar o acampamento IX, o último. Faltava o oxigênio: dois conjuntos de uns 18 quilos cada. Isakhan estava doente e um dos italianos, esgotado. Às 15h30, Bonatti, Mehdi e Erich Abram saíram do acampamento VIII com a carga. Abram voltou no caminho.\n\nA barraca não estava no lugar combinado. Já no escuro, ouviram a ordem de deixar o oxigênio e descer. Mehdi não tinha condições. Os dois cavaram um degrau na neve, a uns 8.100 metros, e esperaram a manhã sem barraca e sem saco de dormir. A BBC fala em 50 graus abaixo de zero. Até ali, ninguém tinha notícia de uma noite ao relento tão alta.\n\nNa base, Mehdi já não andava. Foi de maca até Skardu e, dali, para um hospital militar em Rawalpindi. Os médicos amputaram todos os dedos dos pés. Só saiu oito meses depois.",
+    "Amir Mehdi, of Hunza, and Walter Bonatti take the oxygen to 8,100 metres on K2, cannot find the tent and spend the night in the snow. Mehdi would lose his toes.\n\nOn 30 July Achille Compagnoni and Lino Lacedelli went up to pitch Camp IX, the last one. The oxygen was still missing: two sets of about 18 kilos each. Isakhan was ill and one of the Italians was worn out. At 3.30 p.m. Bonatti, Mehdi and Erich Abram left Camp VIII with the load. Abram turned back on the way.\n\nThe tent was not in the agreed place. In the dark they heard the order to leave the oxygen and go down. Mehdi was in no state to do so. The two dug a step in the snow, at about 8,100 metres, and waited for morning with no tent and no sleeping bags. The BBC speaks of 50 degrees below zero. No night in the open had been known at such a height until then.\n\nAt base camp Mehdi could no longer walk. He went by stretcher to Skardu and from there to a military hospital in Rawalpindi. The doctors amputated all his toes. He was not discharged until eight months later.",
+    "Amir Mehdi, de Hunza, y Walter Bonatti suben el oxígeno a 8.100 metros en el K2, no hallan la tienda y pasan la noche en la nieve. Mehdi perdería los dedos de los pies.\n\nEl 30 de julio, Achille Compagnoni y Lino Lacedelli fueron a montar el campamento IX, el último. Faltaba el oxígeno: dos equipos de unos 18 kilos cada uno. Isakhan estaba enfermo y uno de los italianos, agotado. A las 15.30, Bonatti, Mehdi y Erich Abram salieron del campamento VIII con la carga. Abram se volvió por el camino.\n\nLa tienda no estaba en el lugar acordado. Ya a oscuras, oyeron la orden de dejar el oxígeno y bajar. Mehdi no estaba en condiciones. Los dos cavaron un escalón en la nieve, a unos 8.100 metros, y esperaron la mañana sin tienda y sin saco de dormir. La BBC habla de 50 grados bajo cero. Hasta entonces no se tenía noticia de una noche a la intemperie a tanta altura.\n\nEn la base, Mehdi ya no podía andar. Fue en camilla hasta Skardu y, desde allí, a un hospital militar de Rawalpindi. Los médicos le amputaron todos los dedos de los pies. No salió hasta ocho meses después.",
+    "Amir Mehdi, de Hunza, et Walter Bonatti montent l’oxygène à 8 100 mètres au K2, ne trouvent pas la tente et passent la nuit dans la neige. Mehdi y perdra ses orteils.\n\nLe 30 juillet, Achille Compagnoni et Lino Lacedelli allèrent dresser le camp IX, le dernier. Il manquait l’oxygène : deux appareils d’environ 18 kilos chacun. Isakhan était malade et l’un des Italiens, épuisé. À 15 h 30, Bonatti, Mehdi et Erich Abram quittèrent le camp VIII avec la charge. Abram fit demi-tour en route.\n\nLa tente n’était pas à l’endroit convenu. Dans le noir, ils entendirent l’ordre de laisser l’oxygène et de redescendre. Mehdi n’en était pas capable. Les deux hommes creusèrent une marche dans la neige, vers 8 100 mètres, et attendirent le matin sans tente ni sac de couchage. La BBC parle de 50 degrés au-dessous de zéro. On ne connaissait alors aucune nuit en plein air à une telle altitude.\n\nAu camp de base, Mehdi ne pouvait plus marcher. On le porta sur une civière jusqu’à Skardu, puis il gagna un hôpital militaire de Rawalpindi. Les médecins l’amputèrent de tous ses orteils. Il n’en sortit que huit mois plus tard."
+   ],
+   "l": [
+    {
+     "u": "/explorers/amir-mehdi",
+     "n": [
+      "Amir Mehdi",
+      "Amir Mehdi",
+      "Amir Mehdi",
+      "Amir Mehdi"
+     ]
+    },
+    {
+     "u": "/explorers/walter-bonatti",
+     "n": [
+      "Walter Bonatti",
+      "Walter Bonatti",
+      "Walter Bonatti",
+      "Walter Bonatti"
+     ]
+    },
+    {
+     "u": "/court-of-history/bonatti-k2-1954-oxygen",
+     "n": [
+      "O oxigênio do K2",
+      "The oxygen on K2",
+      "El oxígeno del K2",
+      "L’oxygène du K2"
+     ]
+    }
+   ],
+   "img": "Ice Axe of Amir Mehdi.jpg",
+   "a": "Zachaboi",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Piolet antigo de cabo de madeira e cabeça de metal, de pé contra uma parede azulada",
+    "Old ice axe with a wooden shaft and a metal head, upright against a bluish wall",
+    "Piolet antiguo con mango de madera y cabeza de metal, de pie contra una pared azulada",
+    "Vieux piolet à manche de bois et tête de métal, debout contre un mur bleuté"
+   ],
+   "lug": [
+    76.51,
+    35.88,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e19",
+   "n": "lizarraga",
+   "d": "1865-06-12",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Mollepata, no Peru, Agustín Lizárraga, o agricultor que escreveu o nome em Machu Picchu nove anos antes da chegada de Bingham.",
+    "Agustín Lizárraga is born in Mollepata, Peru, the farmer who wrote his name at Machu Picchu nine years before Bingham arrived.",
+    "Nace en Mollepata, Perú, Agustín Lizárraga, el agricultor que escribió su nombre en Machu Picchu nueve años antes de la llegada de Bingham.",
+    "Naissance à Mollepata, au Pérou, d’Agustín Lizárraga, l’agriculteur qui écrivit son nom au Machu Picchu neuf ans avant l’arrivée de Bingham."
+   ],
+   "h": [
+    "Nasce Agustín Lizárraga",
+    "Agustín Lizárraga is born",
+    "Nace Agustín Lizárraga",
+    "Naissance d’Agustín Lizárraga"
+   ],
+   "lx": [
+    "Nasce em Mollepata, no Peru, Agustín Lizárraga, o agricultor que escreveu o nome em Machu Picchu nove anos antes da chegada de Bingham.\n\nLizárraga nasceu em Mollepata, a oeste de Cusco. Com o irmão Ángel Mariano, foi viver no vale, perto da ponte de San Miguel. Era lugar de passagem para quem ia de Cusco às terras quentes. Os dois plantavam milho, hortaliças e granadilha, um maracujá doce.\n\nAs terras eram da família Ochoa, dona da fazenda Collpani. O engenheiro Américo Rivas, de Cusco, pesquisou a vida dele por dez anos. Descreve um agricultor conhecido e respeitado na região, não um fazendeiro rico. Lizárraga arrendava a terra e trabalhava para os Ochoa. Uma das fontes de Rivas é uma carta de 1961, escrita por um filho de Enrique Palma, que esteve com Lizárraga nas ruínas.",
+    "Agustín Lizárraga is born in Mollepata, Peru, the farmer who wrote his name at Machu Picchu nine years before Bingham arrived.\n\nLizárraga was born in Mollepata, west of Cusco. With his brother Ángel Mariano he went to live in the valley, near the San Miguel bridge. It was a stopping place for people travelling from Cusco to the warm lands. The two grew maize, vegetables and granadilla, a sweet passion fruit.\n\nThe land belonged to the Ochoa family, owners of the Collpani estate. Américo Rivas, an engineer from Cusco, spent ten years researching his life. He describes a farmer who was well known and respected in the area, not a rich landowner. Lizárraga rented his land and worked for the Ochoas. One of Rivas’s sources is a letter of 1961, written by a son of Enrique Palma, who was with Lizárraga at the ruins.",
+    "Nace en Mollepata, Perú, Agustín Lizárraga, el agricultor que escribió su nombre en Machu Picchu nueve años antes de la llegada de Bingham.\n\nLizárraga nació en Mollepata, al oeste de Cusco. Con su hermano Ángel Mariano se fue a vivir al valle, cerca del puente de San Miguel. Era lugar de paso para quien iba de Cusco a las tierras cálidas. Los dos cultivaban maíz, hortalizas y granadilla.\n\nLas tierras eran de la familia Ochoa, dueña de la hacienda Collpani. El ingeniero cusqueño Américo Rivas investigó su vida durante diez años. Describe a un agricultor conocido y respetado en la zona, no a un hacendado rico. Lizárraga arrendaba la tierra y trabajaba para los Ochoa. Una de las fuentes de Rivas es una carta de 1961, escrita por un hijo de Enrique Palma, que estuvo con Lizárraga en las ruinas.",
+    "Naissance à Mollepata, au Pérou, d’Agustín Lizárraga, l’agriculteur qui écrivit son nom au Machu Picchu neuf ans avant l’arrivée de Bingham.\n\nLizárraga naquit à Mollepata, à l’ouest de Cusco. Avec son frère Ángel Mariano, il s’installa dans la vallée, près du pont de San Miguel. C’était un lieu de passage pour qui allait de Cusco vers les terres chaudes. Tous deux cultivaient du maïs, des légumes et de la grenadille.\n\nLes terres étaient à la famille Ochoa, propriétaire du domaine de Collpani. Américo Rivas, ingénieur de Cusco, a étudié sa vie pendant dix ans. Il décrit un agriculteur connu et respecté dans la région, pas un riche propriétaire. Lizárraga louait sa terre et travaillait pour les Ochoa. L’une des sources de Rivas est une lettre de 1961, écrite par un fils d’Enrique Palma, qui était avec Lizárraga dans les ruines."
+   ],
+   "l": [
+    {
+     "u": "/explorers/agustin-lizarraga",
+     "n": [
+      "Agustín Lizárraga",
+      "Agustín Lizárraga",
+      "Agustín Lizárraga",
+      "Agustín Lizárraga"
+     ]
+    },
+    {
+     "u": "/destinations/machu-picchu",
+     "n": [
+      "Machu Picchu",
+      "Machu Picchu",
+      "Machu Picchu",
+      "Machu Picchu"
+     ]
+    }
+   ],
+   "img": "Retrato de Agustin Lizarraga.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo de Agustín Lizárraga, de bigode, com terno escuro, gravata e chapéu",
+    "Old portrait of Agustín Lizárraga, with a moustache, in a dark suit, tie and hat",
+    "Retrato antiguo de Agustín Lizárraga, con bigote, traje oscuro, corbata y sombrero",
+    "Portrait ancien d’Agustín Lizárraga, moustachu, en costume sombre, cravate et chapeau"
+   ],
+   "lug": [
+    -72.54,
+    -13.51,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e20",
+   "n": "lizarraga",
+   "d": "1902-07-14",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Agustín Lizárraga sobe a Machu Picchu com companheiros e escreve o nome a carvão numa parede. Bingham leria a inscrição em 1911.",
+    "Agustín Lizárraga climbs to Machu Picchu with companions and writes his name in charcoal on a wall. Bingham would read it in 1911.",
+    "Agustín Lizárraga sube a Machu Picchu con unos compañeros y escribe su nombre con carbón en una pared. Bingham leería la inscripción en 1911.",
+    "Agustín Lizárraga monte au Machu Picchu avec des compagnons et écrit son nom au charbon sur un mur. Bingham lira l’inscription en 1911."
+   ],
+   "h": [
+    "Lizárraga em Machu Picchu",
+    "Lizárraga at Machu Picchu",
+    "Lizárraga en Machu Picchu",
+    "Lizárraga au Machu Picchu"
+   ],
+   "lx": [
+    "Agustín Lizárraga sobe a Machu Picchu com companheiros e escreve o nome a carvão numa parede. Bingham leria a inscrição em 1911.\n\nLizárraga saiu com o primo Enrique Palma, administrador da fazenda, com Gabino Sánchez e com o trabalhador Toribio Recharte. Algumas fontes somam Justo Ochoa. Procuravam terra nova para plantar.\n\nLá em cima acharam muros, terraços e templos dentro do mato. Lizárraga escreveu a carvão, numa pedra do Templo das Três Janelas. Bingham leu ali “Lizárraga 1902”. Outros autores contam uma frase mais longa, com o dia e o mês.\n\nO ano tem uma dúvida. José Gabriel Cosío, professor de Cusco, escreveu em 1912 que a visita foi em 14 de julho de 1901. Ele conhecia os visitantes. Mas a parede dizia 1902, e é essa a data que a maioria aceita.",
+    "Agustín Lizárraga climbs to Machu Picchu with companions and writes his name in charcoal on a wall. Bingham would read it in 1911.\n\nLizárraga set out with his cousin Enrique Palma, who managed the estate, with Gabino Sánchez and with the labourer Toribio Recharte. Some sources add Justo Ochoa. They were looking for new land to plant.\n\nAt the top they found walls, terraces and temples in the forest. Lizárraga wrote in charcoal on a stone of the Temple of the Three Windows. Bingham read there “Lizárraga 1902”. Other authors give a longer sentence, with the day and the month.\n\nThere is some doubt about the year. José Gabriel Cosío, a professor in Cusco, wrote in 1912 that the visit was on 14 July 1901. He knew the visitors. But the wall said 1902, and that is the date most people accept.",
+    "Agustín Lizárraga sube a Machu Picchu con unos compañeros y escribe su nombre con carbón en una pared. Bingham leería la inscripción en 1911.\n\nLizárraga salió con su primo Enrique Palma, administrador de la hacienda, con Gabino Sánchez y con el peón Toribio Recharte. Algunas fuentes suman a Justo Ochoa. Buscaban tierra nueva para sembrar.\n\nArriba encontraron muros, andenes y templos dentro del monte. Lizárraga escribió con carbón en una piedra del Templo de las Tres Ventanas. Bingham leyó allí “Lizárraga 1902”. Otros autores dan una frase más larga, con el día y el mes.\n\nEl año tiene una duda. José Gabriel Cosío, profesor de Cusco, escribió en 1912 que la visita fue el 14 de julio de 1901. Él conocía a los visitantes. Pero la pared decía 1902, y esa es la fecha que acepta la mayoría.",
+    "Agustín Lizárraga monte au Machu Picchu avec des compagnons et écrit son nom au charbon sur un mur. Bingham lira l’inscription en 1911.\n\nLizárraga partit avec son cousin Enrique Palma, administrateur du domaine, avec Gabino Sánchez et l’ouvrier agricole Toribio Recharte. Certaines sources ajoutent Justo Ochoa. Ils cherchaient de nouvelles terres à cultiver.\n\nEn haut, ils trouvèrent des murs, des terrasses et des temples dans la forêt. Lizárraga écrivit au charbon sur une pierre du temple des Trois Fenêtres. Bingham y lut « Lizárraga 1902 ». D’autres auteurs donnent une phrase plus longue, avec le jour et le mois.\n\nIl y a un doute sur l’année. José Gabriel Cosío, professeur à Cusco, écrivit en 1912 que la visite eut lieu le 14 juillet 1901. Il connaissait les visiteurs. Mais le mur disait 1902, et c’est la date que la plupart acceptent."
+   ],
+   "l": [
+    {
+     "u": "/explorers/agustin-lizarraga",
+     "n": [
+      "Agustín Lizárraga",
+      "Agustín Lizárraga",
+      "Agustín Lizárraga",
+      "Agustín Lizárraga"
+     ]
+    },
+    {
+     "u": "/court-of-history/who-discovered-machu-picchu",
+     "n": [
+      "Quem “descobriu” Machu Picchu?",
+      "Who “discovered” Machu Picchu?",
+      "¿Quién “descubrió” Machu Picchu?",
+      "Qui a « découvert » le Machu Picchu ?"
+     ]
+    },
+    {
+     "u": "/destinations/machu-picchu",
+     "n": [
+      "Machu Picchu",
+      "Machu Picchu",
+      "Machu Picchu",
+      "Machu Picchu"
+     ]
+    }
+   ],
+   "img": "Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+   "a": "Hiram Bingham",
+   "c": "Public domain",
+   "alt": [
+    "Homem de chapéu e casaco com botões, de pé ao lado de um grande bloco de pedra e de janelas incas",
+    "Man in a hat and buttoned jacket standing beside a large stone block and Inca windows",
+    "Hombre con sombrero y chaqueta de botones, de pie junto a un gran bloque de piedra y ventanas incas",
+    "Homme en chapeau et veste à boutons, debout près d’un grand bloc de pierre et de fenêtres incas"
+   ],
+   "lug": [
+    -72.545,
+    -13.163,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e21",
+   "n": "reiche",
+   "d": "1903-05-15",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce em Dresden, na Alemanha, Maria Reiche, a professora de matemática que passou meio século medindo e defendendo as linhas de Nazca.",
+    "Maria Reiche is born in Dresden, Germany, the mathematics teacher who spent half a century measuring and defending the Nazca Lines.",
+    "Nace en Dresde, Alemania, Maria Reiche, la profesora de matemáticas que pasó medio siglo midiendo y defendiendo las líneas de Nazca.",
+    "Naissance à Dresde, en Allemagne, de Maria Reiche, la professeure de mathématiques qui passa un demi-siècle à mesurer et défendre les lignes de Nazca."
+   ],
+   "h": [
+    "Nasce Maria Reiche",
+    "Maria Reiche is born",
+    "Nace Maria Reiche",
+    "Naissance de Maria Reiche"
+   ],
+   "lx": [
+    "Nasce em Dresden, na Alemanha, Maria Reiche, a professora de matemática que passou meio século medindo e defendendo as linhas de Nazca.\n\nFilha mais velha de um juiz, estudou matemática, física e geografia em Dresden e em Hamburgo e fez o exame de professora em 1928. Contou mais tarde que foi embora da Alemanha enojada com o ódio que crescia no país. Em 1932, aceitou um emprego em Cusco: ensinar os filhos do cônsul alemão.\n\nDormia numa cabana à beira da pampa. Subia numa escada de mão para enxergar os desenhos e anotava ângulos e distâncias. As biografias falam em umas 50 figuras e mil linhas medidas. A Força Aérea do Peru a levou para fotografar do alto. Por volta de 1955, ela voou amarrada do lado de fora de um helicóptero, para segurar a câmera na vertical.",
+    "Maria Reiche is born in Dresden, Germany, the mathematics teacher who spent half a century measuring and defending the Nazca Lines.\n\nThe eldest daughter of a judge, she studied mathematics, physics and geography in Dresden and Hamburg and took her teaching exam in 1928. She later said that she left Germany sickened by the hatred growing there. In 1932 she took a job in Cusco: teaching the German consul’s children.\n\nShe slept in a hut at the edge of the pampa. She climbed a stepladder to make out the drawings, and noted angles and distances. Biographies speak of some 50 figures and a thousand lines measured. The Peruvian Air Force took her up to photograph from above. In about 1955 she flew strapped to the outside of a helicopter, so as to hold her camera straight down.",
+    "Nace en Dresde, Alemania, Maria Reiche, la profesora de matemáticas que pasó medio siglo midiendo y defendiendo las líneas de Nazca.\n\nHija mayor de un juez, estudió matemáticas, física y geografía en Dresde y en Hamburgo y aprobó el examen de profesora en 1928. Contó más tarde que se fue de Alemania asqueada por el odio que crecía en el país. En 1932 aceptó un empleo en Cusco: enseñar a los hijos del cónsul alemán.\n\nDormía en una cabaña al borde de la pampa. Subía a una escalera de mano para distinguir los dibujos y anotaba ángulos y distancias. Las biografías hablan de unas 50 figuras y mil líneas medidas. La Fuerza Aérea del Perú la llevó a fotografiar desde lo alto. Hacia 1955 voló atada por fuera a un helicóptero, para sostener la cámara en vertical.",
+    "Naissance à Dresde, en Allemagne, de Maria Reiche, la professeure de mathématiques qui passa un demi-siècle à mesurer et défendre les lignes de Nazca.\n\nFille aînée d’un juge, elle étudia les mathématiques, la physique et la géographie à Dresde et à Hambourg et passa l’examen de professeure en 1928. Elle raconta plus tard qu’elle avait quitté l’Allemagne écœurée par la haine qui y montait. En 1932, elle accepta un emploi à Cusco : instruire les enfants du consul allemand.\n\nElle dormait dans une cabane au bord de la pampa. Elle montait sur un escabeau pour distinguer les dessins et notait angles et distances. Les biographies parlent d’une cinquantaine de figures et d’un millier de lignes mesurées. L’armée de l’air péruvienne l’emmena photographier d’en haut. Vers 1955, elle vola attachée à l’extérieur d’un hélicoptère, pour tenir son appareil à la verticale."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-reiche",
+     "n": [
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche"
+     ]
+    },
+    {
+     "u": "/destinations/nazca-lines",
+     "n": [
+      "Linhas de Nazca",
+      "Nazca Lines",
+      "Líneas de Nazca",
+      "Lignes de Nazca"
+     ]
+    }
+   ],
+   "img": "Maria Reiche.jpg",
+   "a": "Kevo287",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Estátua de Maria Reiche numa praça de Vista Alegre, em Nasca, no Peru",
+    "Statue of Maria Reiche in a square in Vista Alegre, Nasca, Peru",
+    "Estatua de Maria Reiche en una plaza de Vista Alegre, en Nasca, Perú",
+    "Statue de Maria Reiche sur une place de Vista Alegre, à Nasca, au Pérou"
+   ],
+   "lug": [
+    13.74,
+    51.05,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e22",
+   "n": "reiche",
+   "d": "1941-06-22",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 2,
+   "x": [
+    "Paul Kosok vê o sol se pôr na ponta de uma das linhas de Nazca. Nasce daí a tese do calendário, que Maria Reiche defenderia por toda a vida.",
+    "Paul Kosok sees the sun set at the end of one of the Nazca Lines. From it came the calendar theory that Maria Reiche would defend all her life.",
+    "Paul Kosok ve ponerse el sol en la punta de una de las líneas de Nazca. De ahí nace la tesis del calendario, que Maria Reiche defendería toda la vida.",
+    "Paul Kosok voit le soleil se coucher au bout d’une ligne de Nazca. De là naît la thèse du calendrier, que Maria Reiche défendra toute sa vie."
+   ],
+   "h": [
+    "O sol na ponta da linha, em Nazca",
+    "The sun at the end of the line, at Nazca",
+    "El sol en la punta de la línea, en Nazca",
+    "Le soleil au bout de la ligne, à Nazca"
+   ],
+   "lx": [
+    "Paul Kosok vê o sol se pôr na ponta de uma das linhas de Nazca. Nasce daí a tese do calendário, que Maria Reiche defenderia por toda a vida.\n\nMaria Reiche não foi a primeira. Em 1927, o arqueólogo peruano Toribio Mejía Xesspe, da equipe de Tello, viu as linhas ao caminhar pelos morros. Para ele, eram caminhos antigos, ligados ao culto. Apresentou o estudo em Lima, em 1939.\n\nKosok pesquisava canais de irrigação. Em 22 de junho de 1941, um dia depois do solstício de inverno, viu o sol se pôr bem na ponta de uma das linhas. Chamou aquele chão de “o maior livro de astronomia do mundo”. Maria passou a trabalhar com ele e viu ali o que faria dali em diante.\n\nA ideia foi testada. O astrônomo Gerald Hawkins estudou 186 linhas e viu que só umas 20 em cada 100 apontavam para algo no céu, o que o acaso já explicaria. Anthony Aveni chegou a resultado parecido nos anos 1980. Hoje a maioria dos pesquisadores liga os desenhos à água, ao culto e à caminhada: linhas feitas para andar, como Mejía Xesspe já sugeria.",
+    "Paul Kosok sees the sun set at the end of one of the Nazca Lines. From it came the calendar theory that Maria Reiche would defend all her life.\n\nMaria Reiche was not the first. In 1927 the Peruvian archaeologist Toribio Mejía Xesspe, of Tello’s team, saw the lines while walking in the hills. To him they were ancient paths, linked to worship. He presented his study in Lima in 1939.\n\nKosok was researching irrigation canals. On 22 June 1941, the day after the winter solstice, he saw the sun set right at the end of one of the lines. He called that ground “the largest astronomy book in the world”. Maria began to work with him and saw there what she would do from then on.\n\nThe idea was tested. The astronomer Gerald Hawkins studied 186 lines and found that only some 20 in every 100 pointed to something in the sky, no more than chance would explain. Anthony Aveni came to a similar result in the 1980s. Today most researchers link the drawings to water, worship and walking: lines made to be walked, as Mejía Xesspe had already suggested.",
+    "Paul Kosok ve ponerse el sol en la punta de una de las líneas de Nazca. De ahí nace la tesis del calendario, que Maria Reiche defendería toda la vida.\n\nMaria Reiche no fue la primera. En 1927, el arqueólogo peruano Toribio Mejía Xesspe, del equipo de Tello, vio las líneas al caminar por los cerros. Para él eran caminos antiguos, ligados al culto. Presentó su estudio en Lima, en 1939.\n\nKosok investigaba canales de riego. El 22 de junio de 1941, un día después del solsticio de invierno, vio ponerse el sol justo en la punta de una de las líneas. Llamó a aquel suelo “el libro de astronomía más grande del mundo”. Maria empezó a trabajar con él y vio allí lo que haría de ahí en adelante.\n\nLa idea se puso a prueba. El astrónomo Gerald Hawkins estudió 186 líneas y vio que solo unas 20 de cada 100 apuntaban a algo en el cielo, lo que el azar ya explicaría. Anthony Aveni llegó a un resultado parecido en los años 1980. Hoy la mayoría de los investigadores relaciona los dibujos con el agua, el culto y la marcha: líneas hechas para caminar, como ya sugería Mejía Xesspe.",
+    "Paul Kosok voit le soleil se coucher au bout d’une ligne de Nazca. De là naît la thèse du calendrier, que Maria Reiche défendra toute sa vie.\n\nMaria Reiche ne fut pas la première. En 1927, l’archéologue péruvien Toribio Mejía Xesspe, de l’équipe de Tello, vit les lignes en marchant dans les collines. Pour lui, c’étaient d’anciens chemins, liés au culte. Il présenta son étude à Lima, en 1939.\n\nKosok étudiait les canaux d’irrigation. Le 22 juin 1941, au lendemain du solstice d’hiver, il vit le soleil se coucher juste au bout d’une des lignes. Il appela ce sol « le plus grand livre d’astronomie du monde ». Maria se mit à travailler avec lui et y trouva l’œuvre de sa vie.\n\nL’idée fut mise à l’épreuve. L’astronome Gerald Hawkins étudia 186 lignes et vit que seules une vingtaine sur 100 visaient quelque chose dans le ciel, ce que le hasard suffirait à expliquer. Anthony Aveni parvint à un résultat voisin dans les années 1980. Aujourd’hui, la plupart des chercheurs relient les dessins à l’eau, au culte et à la marche : des lignes faites pour être parcourues, comme Mejía Xesspe le suggérait déjà."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-reiche",
+     "n": [
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche"
+     ]
+    },
+    {
+     "u": "/destinations/nazca-lines",
+     "n": [
+      "Linhas de Nazca",
+      "Nazca Lines",
+      "Líneas de Nazca",
+      "Lignes de Nazca"
+     ]
+    },
+    {
+     "u": "/explorers/julio-c-tello",
+     "n": [
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello"
+     ]
+    }
+   ],
+   "img": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG",
+   "a": "Diego Delso",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Vista aérea do desenho de um beija-flor de bico comprido e asas abertas, riscado no chão do deserto",
+    "Aerial view of the outline of a hummingbird with a long beak and open wings, drawn on the desert floor",
+    "Vista aérea del dibujo de un colibrí de pico largo y alas abiertas, trazado en el suelo del desierto",
+    "Vue aérienne du dessin d’un colibri au long bec et aux ailes ouvertes, tracé sur le sol du désert"
+   ],
+   "lug": [
+    -75.13,
+    -14.7,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e23",
+   "n": "reiche",
+   "d": "1998-06-08",
+   "k": "morte",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Morre em Lima, aos 95 anos, Maria Reiche. Ajudou a barrar a irrigação da pampa de Nazca e pagou guardas para as linhas do próprio bolso.",
+    "Maria Reiche dies in Lima, aged 95. She helped to stop the irrigation of the Nazca pampa and paid for guards for the lines out of her own pocket.",
+    "Muere en Lima, a los 95 años, Maria Reiche. Ayudó a frenar el riego de la pampa de Nazca y pagó de su bolsillo guardias para las líneas.",
+    "Mort à Lima, à 95 ans, de Maria Reiche. Elle contribua à empêcher l’irrigation de la pampa de Nazca et paya de sa poche des gardiens pour les lignes."
+   ],
+   "h": [
+    "Morre Maria Reiche",
+    "Maria Reiche dies",
+    "Muere Maria Reiche",
+    "Mort de Maria Reiche"
+   ],
+   "lx": [
+    "Morre em Lima, aos 95 anos, Maria Reiche. Ajudou a barrar a irrigação da pampa de Nazca e pagou guardas para as linhas do próprio bolso.\n\nEm 1955, um projeto queria irrigar a pampa para plantar algodão. A água teria apagado parte dos desenhos. Maria escreveu artigos, deu palestras e procurou quem mandava. O projeto parou.\n\nDepois vieram os turistas. Numa carta, ela se queixou de que os hotéis enchiam de gente que ia ver a pampa e pisar nela, e ninguém fazia nada. Em 1970, num congresso internacional em Lima, pediu proteção para o lugar. Nada mudou, e ela passou a pagar vigias do próprio bolso. A irmã, Renate, foi quem mais a ajudou com dinheiro. Em 1976, as duas conseguiram erguer uma torre de 13 metros à beira da estrada, de onde se veem algumas figuras sem pisar nelas.\n\nNos últimos anos, com Parkinson e quase cega, vivia num quarto de hotel em Nasca e ainda dava palestras aos visitantes. Morreu em Lima, aos 95 anos. Está enterrada perto da casa onde trabalhou, hoje um museu, ao lado de Renate.",
+    "Maria Reiche dies in Lima, aged 95. She helped to stop the irrigation of the Nazca pampa and paid for guards for the lines out of her own pocket.\n\nIn 1955 a project aimed to irrigate the pampa to grow cotton. The water would have wiped out part of the drawings. Maria wrote articles, gave talks and went to those in charge. The project was stopped.\n\nThen came the tourists. In a letter she complained that the hotels were filling with people who came to see the pampa and trample on it, and nobody did anything. In 1970, at an international congress in Lima, she asked for the place to be protected. Nothing changed, and she began to pay for guards out of her own pocket. Her sister Renate helped her most with money. In 1976 the two managed to put up a 13-metre tower by the road, from which some figures can be seen without treading on them.\n\nIn her last years, with Parkinson’s disease and nearly blind, she lived in a hotel room in Nasca and still gave talks to visitors. She died in Lima, aged 95. She is buried near the house where she worked, now a museum, beside Renate.",
+    "Muere en Lima, a los 95 años, Maria Reiche. Ayudó a frenar el riego de la pampa de Nazca y pagó de su bolsillo guardias para las líneas.\n\nEn 1955, un proyecto quería regar la pampa para sembrar algodón. El agua habría borrado parte de los dibujos. Maria escribió artículos, dio charlas y buscó a quienes mandaban. El proyecto se detuvo.\n\nDespués llegaron los turistas. En una carta se quejó de que los hoteles se llenaban de gente que iba a ver la pampa y a pisarla, y nadie hacía nada. En 1970, en un congreso internacional en Lima, pidió protección para el lugar. Nada cambió, y empezó a pagar guardias de su bolsillo. Su hermana Renate fue quien más la ayudó con dinero. En 1976, las dos lograron levantar una torre de 13 metros junto a la carretera, desde donde se ven algunas figuras sin pisarlas.\n\nEn sus últimos años, con párkinson y casi ciega, vivía en un cuarto de hotel en Nasca y aún daba charlas a los visitantes. Murió en Lima, a los 95 años. Está enterrada cerca de la casa donde trabajó, hoy un museo, junto a Renate.",
+    "Mort à Lima, à 95 ans, de Maria Reiche. Elle contribua à empêcher l’irrigation de la pampa de Nazca et paya de sa poche des gardiens pour les lignes.\n\nEn 1955, un projet voulait irriguer la pampa pour y planter du coton. L’eau aurait effacé une partie des dessins. Maria écrivit des articles, donna des conférences et alla voir les responsables. Le projet fut arrêté.\n\nPuis vinrent les touristes. Dans une lettre, elle se plaignit que les hôtels se remplissaient de gens venus voir la pampa et la piétiner, et que personne ne faisait rien. En 1970, lors d’un congrès international à Lima, elle demanda la protection du site. Rien ne changea, et elle se mit à payer des gardiens de sa poche. Sa sœur Renate fut celle qui l’aida le plus financièrement. En 1976, toutes deux parvinrent à faire élever une tour de 13 mètres au bord de la route, d’où l’on voit quelques figures sans marcher dessus.\n\nDans ses dernières années, atteinte de la maladie de Parkinson et presque aveugle, elle vivait dans une chambre d’hôtel à Nasca et donnait encore des conférences aux visiteurs. Elle mourut à Lima, à 95 ans. Elle repose près de la maison où elle travaillait, aujourd’hui un musée, à côté de Renate."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maria-reiche",
+     "n": [
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche",
+      "Maria Reiche"
+     ]
+    },
+    {
+     "u": "/destinations/nazca-lines",
+     "n": [
+      "Linhas de Nazca",
+      "Nazca Lines",
+      "Líneas de Nazca",
+      "Lignes de Nazca"
+     ]
+    }
+   ],
+   "img": "Maria Reiche.jpg",
+   "a": "Kevo287",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Estátua de Maria Reiche numa praça de Vista Alegre, em Nasca, no Peru",
+    "Statue of Maria Reiche in a square in Vista Alegre, Nasca, Peru",
+    "Estatua de Maria Reiche en una plaza de Vista Alegre, en Nasca, Perú",
+    "Statue de Maria Reiche sur une place de Vista Alegre, à Nasca, au Pérou"
+   ],
+   "lug": [
+    -77.03,
+    -12.05,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e24",
+   "n": "katia",
+   "d": "1942-04-17",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce na Alsácia, na França, Katia Krafft, a química que levou à cratera dos vulcões um aparelho portátil para analisar gases.",
+    "Katia Krafft is born in Alsace, France, the chemist who took a portable gas analyser to the craters of volcanoes.",
+    "Nace en Alsacia, Francia, Katia Krafft, la química que llevó al cráter de los volcanes un aparato portátil para analizar gases.",
+    "Naissance en Alsace de Katia Krafft, la chimiste qui porta au cratère des volcans un appareil portable pour analyser les gaz."
+   ],
+   "h": [
+    "Nasce Katia Krafft",
+    "Katia Krafft is born",
+    "Nace Katia Krafft",
+    "Naissance de Katia Krafft"
+   ],
+   "lx": [
+    "Nasce na Alsácia, na França, Katia Krafft, a química que levou à cratera dos vulcões um aparelho portátil para analisar gases.\n\nA família de Catherine Conrad, a Katia, tinha pouco dinheiro. Ela era uma menina agitada, e os pais a puseram num colégio de freiras para ver se sossegava. Em 1957, passou no concurso da École Normale, que formava professores. Deu aulas a crianças e, depois, de matemática.\n\nEm 1969, ganhou o Prêmio da Vocação, uma bolsa francesa para jovens, pelos primeiros trabalhos. Com o dinheiro, montou um dos primeiros cromatógrafos portáteis para vulcões, um aparelho que separa e identifica gases. Começou uma tese de doutorado, mas não a terminou.",
+    "Katia Krafft is born in Alsace, France, the chemist who took a portable gas analyser to the craters of volcanoes.\n\nThe family of Catherine Conrad, known as Katia, had little money. She was a restless girl, and her parents sent her to a convent school in the hope that she would settle down. In 1957 she passed the entrance exam for the École Normale, which trained teachers. She taught children and, later, mathematics.\n\nIn 1969 she won the Prix de la Vocation, a French award for young people, for her early work. With the money she built one of the first portable chromatographs for volcanoes, a device that separates and identifies gases. She began a doctoral thesis but did not finish it.",
+    "Nace en Alsacia, Francia, Katia Krafft, la química que llevó al cráter de los volcanes un aparato portátil para analizar gases.\n\nLa familia de Catherine Conrad, a quien llamaban Katia, tenía poco dinero. Era una niña inquieta, y sus padres la mandaron a un colegio de monjas a ver si se calmaba. En 1957 aprobó el ingreso en la École Normale, que formaba maestros. Dio clases a niños y, después, de matemáticas.\n\nEn 1969 ganó el Premio de la Vocación, una beca francesa para jóvenes, por sus primeros trabajos. Con el dinero montó uno de los primeros cromatógrafos portátiles para volcanes, un aparato que separa e identifica gases. Empezó una tesis doctoral, pero no la terminó.",
+    "Naissance en Alsace de Katia Krafft, la chimiste qui porta au cratère des volcans un appareil portable pour analyser les gaz.\n\nLa famille de Catherine Conrad, dite Katia, avait peu d’argent. C’était une enfant turbulente, et ses parents la placèrent dans une école religieuse pour l’assagir. En 1957, elle réussit le concours de l’École normale, qui formait les instituteurs. Elle enseigna aux enfants, puis les mathématiques.\n\nEn 1969, elle reçut le prix de la Vocation, une bourse pour les jeunes, pour ses premiers travaux. Avec cet argent, elle mit au point l’un des premiers chromatographes portables pour les volcans, un appareil qui sépare et identifie les gaz. Elle commença une thèse, mais ne l’acheva pas."
+   ],
+   "l": [
+    {
+     "u": "/explorers/katia-krafft",
+     "n": [
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft"
+     ]
+    },
+    {
+     "u": "/explorers/maurice-krafft",
+     "n": [
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft"
+     ]
+    },
+    {
+     "u": "/guias-de-destino/vulcoes",
+     "n": [
+      "Vulcões",
+      "Volcanoes",
+      "Volcanes",
+      "Volcans"
+     ]
+    }
+   ],
+   "img": "KatiaMauriceKrafft.jpg",
+   "a": "United States Geological Survey",
+   "c": "Public domain",
+   "alt": [
+    "Katia Krafft, à esquerda, de gorro vermelho e óculos, sorri para Maurice; os dois estão sentados, com roupa de proteção clara e máscara contra gases no pescoço",
+    "Katia Krafft, on the left, in a red cap and glasses, smiles at Maurice; both are seated, in pale protective clothing with gas masks round their necks",
+    "Katia Krafft, a la izquierda, con gorro rojo y gafas, sonríe a Maurice; los dos están sentados, con ropa de protección clara y máscara antigás al cuello",
+    "Katia Krafft, à gauche, bonnet rouge et lunettes, sourit à Maurice ; tous deux sont assis, en tenue de protection claire, un masque à gaz autour du cou"
+   ],
+   "lug": [
+    7.23,
+    47.88,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e25",
+   "n": "katia",
+   "d": "1991-06-03",
+   "k": "morte",
+   "th": "tragedias",
+   "imp": 3,
+   "x": [
+    "Uma nuvem de gás e cinza quente desce o monte Unzen, no Japão, e mata 43 pessoas. Entre elas estão os vulcanólogos Katia e Maurice Krafft e Harry Glicken.",
+    "A cloud of gas and hot ash comes down Mount Unzen, in Japan, and kills 43 people. Among them are the volcanologists Katia and Maurice Krafft and Harry Glicken.",
+    "Una nube de gas y ceniza ardiente baja por el monte Unzen, en Japón, y mata a 43 personas. Entre ellas, los vulcanólogos Katia y Maurice Krafft y Harry Glicken.",
+    "Une nuée de gaz et de cendre brûlante dévale le mont Unzen, au Japon, et tue 43 personnes, dont les volcanologues Katia et Maurice Krafft et Harry Glicken."
+   ],
+   "h": [
+    "A nuvem do monte Unzen",
+    "The cloud of Mount Unzen",
+    "La nube del monte Unzen",
+    "La nuée du mont Unzen"
+   ],
+   "lx": [
+    "Uma nuvem de gás e cinza quente desce o monte Unzen, no Japão, e mata 43 pessoas. Entre elas estão os vulcanólogos Katia e Maurice Krafft e Harry Glicken.\n\nO monte Unzen, no sul do Japão, tinha acordado em 1990. Em maio de 1991, uma massa de lava cresceu no topo e começou a se desfazer em nuvens de cinza quente. No dia 26, a prefeitura de Shimabara recomendou que os bairros do vale saíssem. Katia e Maurice chegaram no dia 29 e encontraram o vulcanólogo americano Harry Glicken.\n\nEm 3 de junho, foram com ele a um ponto elevado do bairro de Kita-Kamikoba, dentro da área de risco, onde fotógrafos e repórteres também esperavam. Às 16h08, uma parte grande da lava desabou. A nuvem alcançou o lugar.\n\nMorreram 43 pessoas: 16 da imprensa, 12 bombeiros voluntários, 6 moradores e trabalhadores, 4 taxistas a serviço da imprensa, 2 policiais e os 3 vulcanólogos. Os bombeiros vigiavam as casas e o risco de lama. A polícia pedia que as pessoas saíssem. Os corpos do casal foram encontrados dois dias depois, um ao lado do outro. Katia tinha 49 anos. As cinzas dos dois foram levadas para o túmulo da família dela, na França.",
+    "A cloud of gas and hot ash comes down Mount Unzen, in Japan, and kills 43 people. Among them are the volcanologists Katia and Maurice Krafft and Harry Glicken.\n\nMount Unzen, in southern Japan, had awoken in 1990. In May 1991 a mass of lava grew at the top and began to break up into clouds of hot ash. On the 26th the city of Shimabara advised people in the valley districts to leave. Katia and Maurice arrived on the 29th and met the American volcanologist Harry Glicken.\n\nOn 3 June they went with him to a raised spot in the Kita-Kamikoba district, inside the danger area, where photographers and reporters were waiting too. At 4.08 p.m. a large part of the lava collapsed. The cloud reached the place.\n\nForty-three people died: 16 from the press, 12 volunteer firefighters, 6 residents and workers, 4 taxi drivers hired by the press, 2 police officers and the 3 volcanologists. The firefighters were watching over the houses and the risk of mudflows. The police were telling people to leave. The couple’s bodies were found two days later, side by side. Katia was 49. The ashes of both were taken to her family’s grave, in France.",
+    "Una nube de gas y ceniza ardiente baja por el monte Unzen, en Japón, y mata a 43 personas. Entre ellas, los vulcanólogos Katia y Maurice Krafft y Harry Glicken.\n\nEl monte Unzen, en el sur de Japón, había despertado en 1990. En mayo de 1991, una masa de lava creció en la cima y empezó a deshacerse en nubes de ceniza ardiente. El día 26, la ciudad de Shimabara recomendó evacuar los barrios del valle. Katia y Maurice llegaron el día 29 y se reunieron con el vulcanólogo estadounidense Harry Glicken.\n\nEl 3 de junio fueron con él a un punto elevado del barrio de Kita-Kamikoba, dentro de la zona de riesgo, donde también esperaban fotógrafos y reporteros. A las 16.08 se derrumbó una parte grande de la lava. La nube alcanzó el lugar.\n\nMurieron 43 personas: 16 de la prensa, 12 bomberos voluntarios, 6 vecinos y trabajadores, 4 taxistas contratados por la prensa, 2 policías y los 3 vulcanólogos. Los bomberos vigilaban las casas y el riesgo de lodo. La policía pedía a la gente que saliera. Los cuerpos de la pareja se hallaron dos días después, uno junto al otro. Katia tenía 49 años. Las cenizas de los dos fueron llevadas a la tumba de la familia de ella, en Francia.",
+    "Une nuée de gaz et de cendre brûlante dévale le mont Unzen, au Japon, et tue 43 personnes, dont les volcanologues Katia et Maurice Krafft et Harry Glicken.\n\nLe mont Unzen, dans le sud du Japon, s’était réveillé en 1990. En mai 1991, une masse de lave grandit au sommet et commença à se défaire en nuées ardentes. Le 26, la ville de Shimabara recommanda d’évacuer les quartiers de la vallée. Katia et Maurice arrivèrent le 29 et retrouvèrent le volcanologue américain Harry Glicken.\n\nLe 3 juin, ils allèrent avec lui sur un point élevé du quartier de Kita-Kamikoba, dans la zone à risque, où attendaient aussi photographes et reporters. À 16 h 08, une grande partie de la lave s’effondra. La nuée atteignit l’endroit.\n\nIl y eut 43 morts : 16 de la presse, 12 pompiers volontaires, 6 habitants et ouvriers, 4 chauffeurs de taxi engagés par la presse, 2 policiers et les 3 volcanologues. Les pompiers surveillaient les maisons et le risque de coulées de boue. La police demandait aux gens de partir. Les corps du couple furent retrouvés deux jours plus tard, côte à côte. Katia avait 49 ans. Leurs cendres furent portées dans la tombe de sa famille, en France."
+   ],
+   "l": [
+    {
+     "u": "/explorers/katia-krafft",
+     "n": [
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft"
+     ]
+    },
+    {
+     "u": "/explorers/maurice-krafft",
+     "n": [
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft"
+     ]
+    },
+    {
+     "u": "/paises/japao",
+     "n": [
+      "Japão",
+      "Japan",
+      "Japón",
+      "Japon"
+     ]
+    }
+   ],
+   "img": "Unzen pyroclastic and lahar deposits.jpg",
+   "a": "United States Geological Survey",
+   "c": "Public domain",
+   "alt": [
+    "Vista do monte Unzen com as faixas de rocha e cinza que desceram pelo vale até perto das casas",
+    "View of Mount Unzen with the bands of rock and ash that came down the valley close to the houses",
+    "Vista del monte Unzen con las franjas de roca y ceniza que bajaron por el valle hasta cerca de las casas",
+    "Vue du mont Unzen avec les traînées de roche et de cendre descendues dans la vallée jusque près des maisons"
+   ],
+   "lug": [
+    130.34,
+    32.75,
+    "c"
+   ]
+  },
+  {
+   "id": "lt13-e26",
+   "n": "maurice",
+   "d": "1991-06-15",
+   "k": "marco",
+   "th": "natureza",
+   "imp": 3,
+   "x": [
+    "O Pinatubo explode nas Filipinas. Dezenas de milhares de pessoas já tinham saído, convencidas pelas medições e também por um filme de Maurice Krafft.",
+    "Pinatubo explodes in the Philippines. Tens of thousands of people had already left, convinced by measurements and also by a film by Maurice Krafft.",
+    "El Pinatubo explota en Filipinas. Decenas de miles de personas ya se habían ido, convencidas por las mediciones y también por una película de Maurice Krafft.",
+    "Le Pinatubo explose aux Philippines. Des dizaines de milliers de personnes étaient déjà parties, convaincues par les mesures et aussi par un film de Maurice Krafft."
+   ],
+   "h": [
+    "A explosão do Pinatubo",
+    "The explosion of Pinatubo",
+    "La explosión del Pinatubo",
+    "L’explosion du Pinatubo"
+   ],
+   "lx": [
+    "O Pinatubo explode nas Filipinas. Dezenas de milhares de pessoas já tinham saído, convencidas pelas medições e também por um filme de Maurice Krafft.\n\nEm abril de 1991, o Pinatubo, nas Filipinas, começou a soltar vapor. Ninguém vivo o tinha visto em erupção. Mais de 1 milhão de pessoas moravam num raio de 50 quilômetros, e havia ali uma grande base aérea americana.\n\nOs cientistas filipinos e americanos tinham uma cópia do filme de Maurice. A partir de maio, passaram trechos para quem pudessem: a presidente Corazon Aquino, ministros, governadores, militares, padres, professores, moradores. Muita gente que duvidava mudou de ideia. O filme foi uma ajuda entre várias, ao lado das medições e dos mapas.\n\nDezenas de milhares saíram. Em 15 de junho, o vulcão explodiu, numa das maiores erupções do século 20. Centenas de pessoas morreram, muitas sob telhados que cederam com o peso da cinza molhada. Segundo o Serviço Geológico dos Estados Unidos, as previsões salvaram pelo menos 5 mil vidas.",
+    "Pinatubo explodes in the Philippines. Tens of thousands of people had already left, convinced by measurements and also by a film by Maurice Krafft.\n\nIn April 1991 Pinatubo, in the Philippines, began to give off steam. Nobody alive had seen it erupt. More than a million people lived within 50 kilometres of it, and there was a large American air base.\n\nThe Filipino and American scientists had a copy of Maurice’s film. From May they showed parts of it to everyone they could: President Corazon Aquino, ministers, governors, the military, priests, teachers, villagers. Many who had doubted changed their minds. The film was one help among several, beside the measurements and the maps.\n\nTens of thousands left. On 15 June the volcano exploded, in one of the largest eruptions of the 20th century. Hundreds of people died, many under roofs that gave way beneath the weight of wet ash. According to the United States Geological Survey, the forecasts saved at least 5,000 lives.",
+    "El Pinatubo explota en Filipinas. Decenas de miles de personas ya se habían ido, convencidas por las mediciones y también por una película de Maurice Krafft.\n\nEn abril de 1991, el Pinatubo, en Filipinas, empezó a soltar vapor. Nadie vivo lo había visto en erupción. Más de un millón de personas vivían en un radio de 50 kilómetros, y había una gran base aérea estadounidense.\n\nLos científicos filipinos y estadounidenses tenían una copia de la película de Maurice. A partir de mayo pasaron fragmentos a quien pudieron: la presidenta Corazon Aquino, ministros, gobernadores, militares, curas, maestros, vecinos. Mucha gente que dudaba cambió de idea. La película fue una ayuda entre varias, junto a las mediciones y los mapas.\n\nDecenas de miles se marcharon. El 15 de junio, el volcán explotó, en una de las mayores erupciones del siglo XX. Murieron cientos de personas, muchas bajo tejados que cedieron por el peso de la ceniza mojada. Según el Servicio Geológico de Estados Unidos, los pronósticos salvaron al menos 5.000 vidas.",
+    "Le Pinatubo explose aux Philippines. Des dizaines de milliers de personnes étaient déjà parties, convaincues par les mesures et aussi par un film de Maurice Krafft.\n\nEn avril 1991, le Pinatubo, aux Philippines, se mit à lâcher de la vapeur. Personne de vivant ne l’avait vu en éruption. Plus d’un million de personnes vivaient dans un rayon de 50 kilomètres, et il y avait une grande base aérienne américaine.\n\nLes scientifiques philippins et américains avaient une copie du film de Maurice. À partir de mai, ils en montrèrent des extraits à tous ceux qu’ils purent : la présidente Corazon Aquino, des ministres, des gouverneurs, des militaires, des religieux, des enseignants, des villageois. Beaucoup de sceptiques changèrent d’avis. Le film fut une aide parmi d’autres, à côté des mesures et des cartes.\n\nDes dizaines de milliers de personnes partirent. Le 15 juin, le volcan explosa, dans l’une des plus grandes éruptions du XXe siècle. Des centaines de personnes moururent, beaucoup sous des toits qui cédèrent au poids de la cendre mouillée. Selon le Service géologique des États-Unis, les prévisions sauvèrent au moins 5 000 vies."
+   ],
+   "l": [
+    {
+     "u": "/explorers/maurice-krafft",
+     "n": [
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft",
+      "Maurice Krafft"
+     ]
+    },
+    {
+     "u": "/explorers/katia-krafft",
+     "n": [
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft",
+      "Katia Krafft"
+     ]
+    },
+    {
+     "u": "/guias-de-destino/vulcoes",
+     "n": [
+      "Vulcões",
+      "Volcanoes",
+      "Volcanes",
+      "Volcans"
+     ]
+    }
+   ],
+   "img": "Pinatubo 1991-06-12 (USGS).jpg",
+   "a": "Dave Harlow, USGS",
+   "c": "Public domain",
+   "alt": [
+    "Coluna enorme de cinza sobe do Pinatubo e se abre no céu, vista da base aérea de Clark",
+    "Huge column of ash rising from Pinatubo and spreading across the sky, seen from Clark Air Base",
+    "Enorme columna de ceniza que sube del Pinatubo y se abre en el cielo, vista desde la base aérea de Clark",
+    "Immense colonne de cendre s’élevant du Pinatubo et s’étalant dans le ciel, vue de la base aérienne de Clark"
+   ],
+   "lug": [
+    120.35,
+    15.14,
+    "c"
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "n": "crean",
+   "lt": "n92",
+   "nd": "02-16 1877",
+   "tem": "Tom Crean",
+   "l": {
+    "u": "/explorers/tom-crean",
+    "n": [
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean"
+    ]
+   }
+  },
+  {
+   "n": "crean",
+   "lt": "n420",
+   "nd": "07-27 1938",
+   "tem": "Tom Crean",
+   "l": {
+    "u": "/explorers/tom-crean",
+    "n": [
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean",
+     "Tom Crean"
+    ]
+   }
+  },
+  {
+   "n": "octavie",
+   "lt": "n633",
+   "nd": "11-10 1899",
+   "tem": "Henri Coudreau",
+   "l": {
+    "u": "/explorers/octavie-coudreau",
+    "n": [
+     "Octavie Coudreau",
+     "Octavie Coudreau",
+     "Octavie Coudreau",
+     "Octavie Coudreau"
+    ]
+   }
+  },
+  {
+   "n": "mehdi",
+   "lt": "n428",
+   "nd": "07-31 1954",
+   "tem": "K2",
+   "l": {
+    "u": "/explorers/amir-mehdi",
+    "n": [
+     "Amir Mehdi",
+     "Amir Mehdi",
+     "Amir Mehdi",
+     "Amir Mehdi"
+    ]
+   }
+  },
+  {
+   "n": "lizarraga",
+   "lt": "n414",
+   "nd": "07-24 1911",
+   "tem": "Machu Picchu",
+   "l": {
+    "u": "/explorers/agustin-lizarraga",
+    "n": [
+     "Agustín Lizárraga",
+     "Agustín Lizárraga",
+     "Agustín Lizárraga",
+     "Agustín Lizárraga"
+    ]
+   }
+  },
+  {
+   "n": "maurice",
+   "lt": "n169",
+   "nd": "03-25 1946",
+   "tem": "Maurice Krafft",
+   "l": {
+    "u": "/explorers/maurice-krafft",
+    "n": [
+     "Maurice Krafft",
+     "Maurice Krafft",
+     "Maurice Krafft",
+     "Maurice Krafft"
+    ]
+   }
+  },
+  {
+   "n": "katia",
+   "lt": "n169",
+   "nd": "03-25 1946",
+   "tem": "Maurice Krafft",
+   "l": {
+    "u": "/explorers/katia-krafft",
+    "n": [
+     "Katia Krafft",
+     "Katia Krafft",
+     "Katia Krafft",
+     "Katia Krafft"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "data": "2026-12-27",
+ "hora": 20,
+ "perfis": [
+  "barros",
+  "acosta",
+  "crean",
+  "octavie",
+  "nimuendaju",
+  "manuelurbano",
+  "thomazreis",
+  "guamanpoma",
+  "mehdi",
+  "lizarraga",
+  "reiche",
+  "katia",
+  "maurice"
+ ],
+ "grupos": {
+  "barros": 1,
+  "acosta": 1,
+  "crean": 1,
+  "octavie": 1,
+  "nimuendaju": 2,
+  "manuelurbano": 2,
+  "thomazreis": 2,
+  "guamanpoma": 2,
+  "mehdi": 3,
+  "lizarraga": 3,
+  "reiche": 3,
+  "katia": 3,
+  "maurice": 3
+ },
+ "lugares": {
+  "barros": {
+   "fernando-de-noronha-marine-national-park": "6b085445ee972e8c3d5cf0dd"
+  },
+  "crean": {
+   "scott-shackleton-huts-ross-island": "6b2ce5128252e34827017da8",
+   "grytviken": "6b26b2a26db181f2333433e2"
+  },
+  "nimuendaju": {
+   "marajo-island": "6b245236c639fe16007245c6"
+  },
+  "guamanpoma": {
+   "cusco-sacred-valley": "6b2c747a0d3638f58a994ef1"
+  },
+  "mehdi": {
+   "hunza-valley": "6b2c4dafb44bdc67fadbe923",
+   "k2": "6b099c097bed007efa592351",
+   "nanga-parbat": "6b09ce93565d53af104406b6"
+  },
+  "lizarraga": {
+   "machu-picchu": "6b2c08911bcdac593d27a6de",
+   "cusco-sacred-valley": "6b2c747a0d3638f58a994ef1"
+  },
+  "reiche": {
+   "nazca-lines": "6b2c747a0d3638f58a994efb"
+  },
+  "katia": {
+   "stromboli": "6b0863ddc33fdd33bc3b8886",
+   "mount-etna": "6b084e750aa0a9f7aab51d4b",
+   "mount-nyiragongo": "6b0876104f39a731ff8d343d",
+   "kilauea": "6b08662b776e3accbcc45cce"
+  },
+  "maurice": {
+   "stromboli": "6b0863ddc33fdd33bc3b8886",
+   "ol-doinyo-lengai": "6b08768c78c05527ab9b3198",
+   "kilauea": "6b08662b776e3accbcc45cce"
+  }
+ },
+ "chaves": {
+  "barros": {
+   "main": "joao-ribeiro-de-barros-recorte"
+  },
+  "acosta": {
+   "main": "aida-de-acosta-bain-recorte"
+  },
+  "crean": {
+   "main": "tom-crean-ponting-1911-recorte"
+  },
+  "octavie": {
+   "main": "octavie-coudreau-recorte"
+  },
+  "guamanpoma": {
+   "main": "guaman-poma-camina-el-autor-recorte"
+  },
+  "mehdi": {
+   "main": "amir-mehdi-medalhas-recorte"
+  },
+  "lizarraga": {
+   "main": "agustin-lizarraga-recorte"
+  },
+  "reiche": {
+   "main": "maria-reiche-vista-alegre-recorte"
+  },
+  "katia": {
+   "main": "katia-krafft-usgs-1990-recorte"
+  },
+  "maurice": {
+   "main": "maurice-krafft-usgs-1990-recorte"
+  }
+ }
+}
