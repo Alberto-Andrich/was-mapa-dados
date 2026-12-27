@@ -122,3 +122,9 @@
 - `reserva-1.0.0.svg`: desenho neutro para os guias futuros, posto por `reserva()` em `ferramentas/destinos/peruacu-lund/comum.py`. O alt diz o que o desenho é; a descrição do mapa vai em `data-mapa-alt`, que só a v83 em diante lê.
 - Limite: sem JavaScript, os 370 guias ainda mostram a foto com o alt de mapa. O Mapa da aventura também usa WebGL, então o botão pode não resolver num aparelho sem ele.
 - Em uso: ainda não. Trocar no rodapé do modelo Destinos (`6b0837c91c01a8c7356ac753`) v82 por v83. Desfazer: voltar para v82.
+
+## mini-mapa-destinos-v91.js (27/12/2026)
+- Base destinos-v90 + 1 mapa: `franz-josef-land`, com a rota da descoberta (Weyprecht e Payer, navio Tegetthoff, 1872–1874): 4 trechos, 5 pontos novos e os 4 cabos de antes, 4 línguas. Leva `px:1`, então vence o `data-mm` do CMS. Nenhuma outra página mudou.
+- Geometria de `v1/mapa-rotas-v3.json`. Gerador, fontes e limites: `ferramentas/mapa-tegetthoff-2026-12-27/guia/`.
+- `sha384-LWYmqeS9Xnadwc4CTQAlGmG6SZ/qlf+ni49Y4GaV3uEiQMmSf2Vv3jbQhFEVNSUW`
+- Em uso: ainda não. Trocar v90 por v91 no rodapé do modelo Destinos e só depois aplicar `ferramentas/cms/fila/destinos-russia-norte-5.json`. Desfazer: voltar para v90 e desfazer a fila 5.
