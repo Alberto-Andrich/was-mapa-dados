@@ -1028,5 +1028,16 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 27/12 · Sobreviventes · O Grafton e o Invercauld · /survivors/grafton-and-invercauld · alimenta: página de entrada, home, ligações de volta
 - 27/12 · Sobreviventes · O Karluk · /survivors/karluk-wrangel-island · alimenta: página de entrada, home, ligações de volta
 - 27/12 · Sobreviventes · Daikokuya Kōdayū · /survivors/daikokuya-kodayu · alimenta: página de entrada, home, ligações de volta
-- 27/12 · Acervo · WASlives, as conversas de 2020 · /lives · alimenta: menu (Vídeos), O que fazemos, endereços antigos de /waslives
+- 27/12 · Acervo · WAS Lives, as conversas de 2020 · /lives · alimenta: menu (Vídeos), O que fazemos, endereços antigos de /waslives
 - 27/12 · A WAS · O que fazemos em cinco verbos · /about/what-we-do · alimenta: menu
+- 27/12 · Grandes exploradores · Luis Pardo · /explorers/luis-pardo · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · José Maria Sobral · /explorers/jose-maria-sobral · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Heinrich Barth · /explorers/heinrich-barth · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Dorugu · /explorers/dorugu · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Marianne North · /explorers/marianne-north · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Luiz Cruls · /explorers/luiz-cruls · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Edgard Roquette-Pinto · /explorers/edgard-roquette-pinto · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Grandes exploradores · Evliya Çelebi · /explorers/evliya-celebi · alimenta: mini-mapa v150, mapa dos exploradores; falta: categorias (cat-7), Neste dia, linha do tempo, ligador
+- 27/12 · Radar · Branqueamento de corais em 2027 · /radar/coral-bleaching-forecast-2027 · alimenta: Radar da home, busca
+- 27/12 · Radar · Reserva marinha Rei Dom Carlos · /radar/portugal-rei-dom-carlos-marine-reserve · alimenta: Radar da home, busca
+- 27/12 · Galerias · Thistlegorm com fotos reais · /galerias/thistlegorm · alimenta: índice de galerias, home
