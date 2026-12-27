@@ -1,0 +1,394 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Perfis de Bellingshausen e Bransfield de acordo com o caso do Tribunal da História who-saw-antarctica-first-1820. Gravar e publicar JUNTO com o caso: a ligação nova dá 404 enquanto ele não estiver no ar. Conferir antes: python3 ferramentas/tribunal/perfis-antartica/verifica.py. fotos-das-secoes vai inteiro em fieldData (o gravar.py só troca no corpo); só a legenda da plataforma Getz mudou.",
+ "itens": [
+  {
+   "id": "6b08be92ca392842d84d0e26",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fabian-von-bellingshausen",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "9c034d40705abafc3c251c931db70a086523abc910e42f355a9a945ada8efa08",
+    "titulo-seo": "80c9aa486bca5ff867176c7c416f676d71198dc3256cae15ed6c53cda41f2149",
+    "descricao-seo": "2ca564ddc4ce8c811c868ba5e5daae28a9800619ac6375a482348dc18e9c7277",
+    "resumo": "5dd4b4bb234ea930ceb1cb95e354ec4a954b676d225067c32c76262d2a706a56",
+    "fotos-das-secoes": "023fa33be4883e29b96449621a453ef9caacb76eb9cf6a38516ac3999057f549"
+   },
+   "fieldData": {
+    "titulo-seo": "Bellingshausen, um dos primeiros a ver a Antártica | WAS",
+    "descricao-seo": "Fabian von Bellingshausen: o navegador russo que avistou a Antártica em 1820 e deu a volta nela com a Vostok e a Mirny. Foi o primeiro? Com mapa da viagem.",
+    "resumo": "Comandante russo, um dos primeiros a avistar o continente antártico, em 1820. Deu a volta completa nele em dois navios.",
+    "fotos-das-secoes": "<div data-rt-embed-type='true'><figure class='dw-fig fs-2-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='A borda de uma plataforma de gelo da Antártica, uma parede branca sobre o mar' class='dw-img'><figcaption class='dw-cap'>A borda da plataforma de gelo Getz, na Antártica. Para muitos historiadores, foi uma parede de gelo assim que a tripulação de Bellingshausen viu em 27 de janeiro de 1820 (28, na data comemorada na Rússia). NASA, Operation IceBridge. Domínio público, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='O atol de Nengonengo, nas Tuamotu, visto do espaço: um anel de recife em volta de uma lagoa' class='dw-img'><figcaption class='dw-cap'>O atol de Nengonengo, nas ilhas Tuamotu, visto da Estação Espacial. Entre os dois verões antárticos, Bellingshausen mapeou vários atóis dessas ilhas. NASA, tripulação da Estação Espacial Internacional. Domínio público, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='A Ilha Pedro I, coberta de gelo, vista do mar sob céu nublado' class='dw-img'><figcaption class='dw-cap'>A Ilha Pedro I, no Mar de Bellingshausen, descoberta por ele em janeiro de 1821 e batizada em homenagem ao czar que fundou a Marinha russa. Foto de owamux. CC BY 2.0, via Wikimedia Commons.</figcaption></figure><p class='dw-small fs-cred'>A borda de uma plataforma de gelo da Antártica, uma parede branca sobre o mar. NASA, Operation IceBridge. Domínio público. <a href='https://commons.wikimedia.org/wiki/File:Edge_of_Getz_Ice_Shelf_(30724532702).jpg' class='dw-link'>Ver no Commons</a></p><p class='dw-small fs-cred'>O atol de Nengonengo, nas Tuamotu, visto do espaço: um anel de recife em volta de uma lagoa. NASA, tripulação da Estação Espacial Internacional. Domínio público. <a href='https://commons.wikimedia.org/wiki/File:Nengonengo_Atoll_(ISS004-E-6545).jpg' class='dw-link'>Ver no Commons</a></p><p class='dw-small fs-cred'>A Ilha Pedro I, coberta de gelo, vista do mar sob céu nublado. Foto de owamux. CC BY 2.0. <a href='https://commons.wikimedia.org/wiki/File:Peter_I_Island.jpg' class='dw-link'>Ver no Commons</a></p><p class='fs-intro'>As imagens têm licença livre ou são de domínio público, com os créditos abaixo.</p></div>"
+   },
+   "trocas": [
+    {
+     "antes": "comandou a expedição russa que, em 28 de janeiro de 1820, foi a primeira a avistar o continente antártico. Em dois anos e dois navios, deu a volta",
+     "depois": "comandou a expedição russa apontada por muitos historiadores como a primeira a avistar o continente antártico, em 27 de janeiro de 1820 (28, na data comemorada na Rússia). Essa prioridade é discutida. Em dois anos e dois navios, ele deu a volta"
+    },
+    {
+     "antes": ">Primeiro a avistar o continente antártico, em 1820, e a dar a volta nele<",
+     "depois": ">Um dos primeiros a avistar o continente antártico, em 1820, e a dar a volta nele<"
+    },
+    {
+     "antes": "class='dw-nav-a'>A primeira vista do continente<",
+     "depois": "class='dw-nav-a'>À vista do continente<"
+    },
+    {
+     "antes": "<h2 class='dw-h2'>A primeira vista do continente</h2>",
+     "depois": "<h2 class='dw-h2'>À vista do continente</h2>"
+    },
+    {
+     "antes": "Em 28 de janeiro de 1820, a cerca de 69 graus de latitude sul, a tripulação viu à frente uma imensa parede de gelo que se estendia até o horizonte. Era a borda de uma plataforma de gelo presa ao continente, hoje chamada de plataforma Fimbul. Foi o primeiro registro de alguém que viu a Antártica, dois dias antes do britânico",
+     "depois": "Em 27 de janeiro de 1820 (28, na data comemorada na Rússia), a cerca de 69 graus de latitude sul, a tripulação viu à frente um gelo que se estendia até o horizonte. Para muitos historiadores, era a borda de uma plataforma de gelo presa ao continente, hoje chamada de plataforma Fimbul, e a primeira vez que alguém viu a Antártica, três dias antes do britânico"
+    },
+    {
+     "antes": "Edward Bransfield avistar a ponta da península.</p>",
+     "depois": "Edward Bransfield avistar a ponta da península. Outros discordam: em 2019, o historiador Rip Bulkeley concluiu que os russos só viram a costa de gelo em meados de fevereiro. A WAS conta essa disputa em <a href='/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>O Tribunal da História</a>.</p>"
+    },
+    {
+     "antes": "com o ponto onde a tripulação avistou o continente pela primeira vez.",
+     "depois": "com o ponto onde, para muitos historiadores, a tripulação avistou o continente pela primeira vez."
+    },
+    {
+     "antes": "<h3 class='dw-card-h'>Primeira vista</h3><p class='dw-card-p'>Avistou o continente antártico em 28 de janeiro de 1820.</p>",
+     "depois": "<h3 class='dw-card-h'>À vista da Antártica</h3><p class='dw-card-p'>Foi um dos primeiros a avistar o continente: para muitos historiadores, em 27 de janeiro de 1820 (28, na data comemorada na Rússia).</p>"
+    },
+    {
+     "antes": ">Avista o continente antártico em 28 de janeiro.<",
+     "depois": ">Avista o continente antártico em 27 de janeiro, segundo muitos historiadores (a Rússia comemora no dia 28).<"
+    },
+    {
+     "antes": "a primeira vista do continente passou a ser creditada a ele.",
+     "depois": "a primeira vista do continente passou a ser creditada a ele por muitos historiadores."
+    },
+    {
+     "antes": "foi o primeiro a ver o último continente",
+     "depois": "foi um dos primeiros a ver o último continente"
+    },
+    {
+     "antes": "\"headline\": \"Fabian von Bellingshausen, o primeiro a avistar a Antártica\"",
+     "depois": "\"headline\": \"Fabian von Bellingshausen, um dos primeiros a avistar a Antártica\""
+    },
+    {
+     "antes": "\"description\": \"Fabian von Bellingshausen: o navegador russo que avistou o continente antártico em 1820 e deu a volta nele com a Vostok e a Mirny. Com mapa da viagem.\"",
+     "depois": "\"description\": \"Fabian von Bellingshausen: o navegador russo que avistou a Antártica em 1820 e deu a volta nela com a Vostok e a Mirny. Foi o primeiro? Com mapa da viagem.\""
+    }
+   ]
+  },
+  {
+   "id": "6b08be92ca392842d84d0e26",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "fabian-von-bellingshausen",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "a2b54b7de72ff66c83d295ac9989f474fe2b0b58004f658a3f1fe406fe7340c2",
+    "titulo-seo": "d1356dfa7eb339b04e37413e1ab0242d2f3875135a83f3eb66903b2b73b517de",
+    "descricao-seo": "0097767b15ddecc48dadfe98ba0e39eeca9f3887c336fd167e4d558e8241cd22",
+    "resumo": "a1c03dda6bd47b1cc3d6218afb2f09a042212ac660671b0df954cbf336568d79",
+    "fotos-das-secoes": "0dfcaf7002c2f180bcca6a517160dc6638eeda643d3095ce9f0246aed23e7719"
+   },
+   "fieldData": {
+    "titulo-seo": "Bellingshausen, one of the first to see Antarctica | WAS",
+    "descricao-seo": "Fabian von Bellingshausen: the Russian navigator who sighted Antarctica in 1820 and sailed around it with Vostok and Mirny. Was he the first? With a route map.",
+    "resumo": "Russian commander, one of the first to sight the Antarctic continent, in 1820. He sailed all the way around it with two ships.",
+    "fotos-das-secoes": "<div data-rt-embed-type='true'><figure class='dw-fig fs-2-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='The edge of an Antarctic ice shelf, a white wall above the sea' class='dw-img'><figcaption class='dw-cap'>The edge of the Getz Ice Shelf, in Antarctica. For many historians, it was an ice wall like this that Bellingshausen's crew saw on 27 January 1820 (the 28th, the date marked in Russia). NASA, Operation IceBridge. Public domain, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Nengonengo Atoll, in the Tuamotus, seen from space: a ring of reef around a lagoon' class='dw-img'><figcaption class='dw-cap'>Nengonengo Atoll, in the Tuamotu Islands, seen from the Space Station. Between the two Antarctic summers, Bellingshausen charted several atolls in these islands. NASA, International Space Station crew. Public domain, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Peter I Island, covered in ice, seen from the sea under a cloudy sky' class='dw-img'><figcaption class='dw-cap'>Peter I Island, in the Bellingshausen Sea, discovered by him in January 1821 and named after the tsar who founded the Russian Navy. Photo by owamux. CC BY 2.0, via Wikimedia Commons.</figcaption></figure><p class='dw-small fs-cred'>The edge of an Antarctic ice shelf, a white wall above the sea. NASA, Operation IceBridge. Public domain. <a href='https://commons.wikimedia.org/wiki/File:Edge_of_Getz_Ice_Shelf_(30724532702).jpg' class='dw-link'>View on Commons</a></p><p class='dw-small fs-cred'>Nengonengo Atoll, in the Tuamotus, seen from space: a ring of reef around a lagoon. NASA, International Space Station crew. Public domain. <a href='https://commons.wikimedia.org/wiki/File:Nengonengo_Atoll_(ISS004-E-6545).jpg' class='dw-link'>View on Commons</a></p><p class='dw-small fs-cred'>Peter I Island, covered in ice, seen from the sea under a cloudy sky. Photo by owamux. CC BY 2.0. <a href='https://commons.wikimedia.org/wiki/File:Peter_I_Island.jpg' class='dw-link'>View on Commons</a></p><p class='fs-intro'>The images are freely licensed or in the public domain, with the credits below.</p></div>"
+   },
+   "trocas": [
+    {
+     "antes": "led the Russian expedition that, on 28 January 1820, was the first to sight the Antarctic continent. In two years",
+     "depois": "led the Russian expedition that many historians regard as the first to sight the Antarctic continent, on 27 January 1820 (the 28th, the date marked in Russia). That priority is disputed. In two years"
+    },
+    {
+     "antes": ">First to sight the Antarctic continent, in 1820, and to sail around it<",
+     "depois": ">One of the first to sight the Antarctic continent, in 1820, and to sail around it<"
+    },
+    {
+     "antes": "class='dw-nav-a'>First sight of the continent<",
+     "depois": "class='dw-nav-a'>Within sight of the continent<"
+    },
+    {
+     "antes": "<h2 class='dw-h2'>First sight of the continent</h2>",
+     "depois": "<h2 class='dw-h2'>Within sight of the continent</h2>"
+    },
+    {
+     "antes": "On 28 January 1820, at about 69 degrees south, the crew saw ahead of them a vast wall of ice stretching to the horizon. It was the edge of an ice shelf attached to the continent, now called the Fimbul Ice Shelf. It is the first record of anyone seeing Antarctica, two days before the Briton",
+     "depois": "On 27 January 1820 (the 28th, the date marked in Russia), at about 69 degrees south, the crew saw ahead of them ice stretching to the horizon. For many historians, it was the edge of an ice shelf attached to the continent, now called the Fimbul Ice Shelf, and the first time anyone saw Antarctica, three days before the Briton"
+    },
+    {
+     "antes": "Edward Bransfield sighted the tip of the peninsula.</p>",
+     "depois": "Edward Bransfield sighted the tip of the peninsula. Others disagree: in 2019 the historian Rip Bulkeley concluded that the Russians saw the coast of ice only in mid-February. The WAS tells the story of this dispute in <a href='/en/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>The Court of History</a>.</p>"
+    },
+    {
+     "antes": "with the point where the crew first sighted the continent.",
+     "depois": "with the point where, for many historians, the crew first sighted the continent."
+    },
+    {
+     "antes": "<h3 class='dw-card-h'>First sight</h3><p class='dw-card-p'>Sighted the Antarctic continent on 28 January 1820.</p>",
+     "depois": "<h3 class='dw-card-h'>Within sight of Antarctica</h3><p class='dw-card-p'>Was one of the first to sight the continent: for many historians, on 27 January 1820 (the 28th, the date marked in Russia).</p>"
+    },
+    {
+     "antes": ">Sights the Antarctic continent on 28 January.<",
+     "depois": ">Sights the Antarctic continent on 27 January, according to many historians (Russia marks the 28th).<"
+    },
+    {
+     "antes": "was the first sighting of the continent credited to him.",
+     "depois": "was the first sighting of the continent credited to him by many historians."
+    },
+    {
+     "antes": "was the first to see the last continent",
+     "depois": "was one of the first to see the last continent"
+    },
+    {
+     "antes": "\"headline\": \"Fabian von Bellingshausen, the first to sight Antarctica\"",
+     "depois": "\"headline\": \"Fabian von Bellingshausen, one of the first to sight Antarctica\""
+    },
+    {
+     "antes": "\"description\": \"Fabian von Bellingshausen: the Russian navigator who sighted the Antarctic continent in 1820 and sailed around it with Vostok and Mirny. With a map of the voyage.\"",
+     "depois": "\"description\": \"Fabian von Bellingshausen: the Russian navigator who sighted Antarctica in 1820 and sailed around it with Vostok and Mirny. Was he the first? With a route map.\""
+    }
+   ]
+  },
+  {
+   "id": "6b08be92ca392842d84d0e26",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "fabian-von-bellingshausen",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "18e27f1211c522abc49ddb42c452b7376356d6433ea17e5ad5155a29d3da7f2b",
+    "titulo-seo": "51b96b28fe38af79b447b47ef10a8f22fdb9769de74f998bfbbae6a6991efa01",
+    "descricao-seo": "f1368f923a928d57ea2c96d4cc86e3857e06196be62c8a52df03c9d84f056800",
+    "resumo": "5640c35f9302401595619378c58312aeafb714dd5fc78105022503f8a76f4f6d",
+    "fotos-das-secoes": "be6e851685f91378ed15a907517cf8086208d5443e0e8393f06372e42de91a9a"
+   },
+   "fieldData": {
+    "titulo-seo": "Bellingshausen, uno de los primeros en ver la Antártida | WAS",
+    "descricao-seo": "Fabian von Bellingshausen: el navegante ruso que avistó la Antártida en 1820 y la rodeó con el Vostok y el Mirny. ¿Fue el primero? Con mapa del viaje.",
+    "resumo": "Comandante ruso, uno de los primeros en avistar el continente antártico, en 1820. Le dio la vuelta completa con dos barcos.",
+    "fotos-das-secoes": "<div data-rt-embed-type='true'><figure class='dw-fig fs-2-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='El borde de una plataforma de hielo de la Antártida, una pared blanca sobre el mar' class='dw-img'><figcaption class='dw-cap'>El borde de la plataforma de hielo Getz, en la Antártida. Para muchos historiadores, fue una pared de hielo así la que vio la tripulación de Bellingshausen el 27 de enero de 1820 (el 28, en la fecha que celebra Rusia). NASA, Operation IceBridge. Dominio público, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='El atolón de Nengonengo, en las Tuamotu, visto desde el espacio: un anillo de arrecife alrededor de una laguna' class='dw-img'><figcaption class='dw-cap'>El atolón de Nengonengo, en las islas Tuamotu, visto desde la Estación Espacial. Entre los dos veranos antárticos, Bellingshausen cartografió varios atolones de estas islas. NASA, tripulación de la Estación Espacial Internacional. Dominio público, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='La isla Pedro I, cubierta de hielo, vista desde el mar bajo un cielo nublado' class='dw-img'><figcaption class='dw-cap'>La isla Pedro I, en el mar de Bellingshausen, descubierta por él en enero de 1821 y bautizada en honor al zar que fundó la Armada rusa. Foto de owamux. CC BY 2.0, via Wikimedia Commons.</figcaption></figure><p class='dw-small fs-cred'>El borde de una plataforma de hielo de la Antártida, una pared blanca sobre el mar. NASA, Operation IceBridge. Dominio público. <a href='https://commons.wikimedia.org/wiki/File:Edge_of_Getz_Ice_Shelf_(30724532702).jpg' class='dw-link'>Ver en Commons</a></p><p class='dw-small fs-cred'>El atolón de Nengonengo, en las Tuamotu, visto desde el espacio: un anillo de arrecife alrededor de una laguna. NASA, tripulación de la Estación Espacial Internacional. Dominio público. <a href='https://commons.wikimedia.org/wiki/File:Nengonengo_Atoll_(ISS004-E-6545).jpg' class='dw-link'>Ver en Commons</a></p><p class='dw-small fs-cred'>La isla Pedro I, cubierta de hielo, vista desde el mar bajo un cielo nublado. Foto de owamux. CC BY 2.0. <a href='https://commons.wikimedia.org/wiki/File:Peter_I_Island.jpg' class='dw-link'>Ver en Commons</a></p><p class='fs-intro'>Las imágenes tienen licencia libre o son de dominio público, con los créditos abajo.</p></div>"
+   },
+   "trocas": [
+    {
+     "antes": "dirigió la expedición rusa que, el 28 de enero de 1820, fue la primera en avistar el continente antártico. En dos años y con dos barcos dio la vuelta",
+     "depois": "dirigió la expedición rusa que muchos historiadores señalan como la primera en avistar el continente antártico, el 27 de enero de 1820 (el 28, en la fecha que celebra Rusia). Esa prioridad se discute. En dos años y con dos barcos, él dio la vuelta"
+    },
+    {
+     "antes": ">Primero en avistar el continente antártico, en 1820, y en rodearlo<",
+     "depois": ">Uno de los primeros en avistar el continente antártico, en 1820, y en rodearlo<"
+    },
+    {
+     "antes": "class='dw-nav-a'>La primera vista del continente<",
+     "depois": "class='dw-nav-a'>A la vista del continente<"
+    },
+    {
+     "antes": "<h2 class='dw-h2'>La primera vista del continente</h2>",
+     "depois": "<h2 class='dw-h2'>A la vista del continente</h2>"
+    },
+    {
+     "antes": "El 28 de enero de 1820, a unos 69 grados de latitud sur, la tripulación vio delante una inmensa pared de hielo que se extendía hasta el horizonte. Era el borde de una plataforma de hielo unida al continente, hoy llamada plataforma Fimbul. Es el primer registro de alguien que vio la Antártida, dos días antes de que el británico",
+     "depois": "El 27 de enero de 1820 (el 28, en la fecha que celebra Rusia), a unos 69 grados de latitud sur, la tripulación vio delante un hielo que se extendía hasta el horizonte. Para muchos historiadores, era el borde de una plataforma de hielo unida al continente, hoy llamada plataforma Fimbul, y la primera vez que alguien vio la Antártida, tres días antes de que el británico"
+    },
+    {
+     "antes": "Edward Bransfield avistara la punta de la península.</p>",
+     "depois": "Edward Bransfield avistara la punta de la península. Otros no están de acuerdo: en 2019, el historiador Rip Bulkeley concluyó que los rusos no vieron la costa de hielo hasta mediados de febrero. La WAS cuenta esta disputa en <a href='/es/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>El Tribunal de la Historia</a>.</p>"
+    },
+    {
+     "antes": "con el punto donde la tripulación avistó el continente por primera vez.",
+     "depois": "con el punto donde, para muchos historiadores, la tripulación avistó el continente por primera vez."
+    },
+    {
+     "antes": "<h3 class='dw-card-h'>Primera vista</h3><p class='dw-card-p'>Avistó el continente antártico el 28 de enero de 1820.</p>",
+     "depois": "<h3 class='dw-card-h'>A la vista de la Antártida</h3><p class='dw-card-p'>Fue uno de los primeros en avistar el continente: para muchos historiadores, el 27 de enero de 1820 (el 28, en la fecha que celebra Rusia).</p>"
+    },
+    {
+     "antes": ">Avista el continente antártico el 28 de enero.<",
+     "depois": ">Avista el continente antártico el 27 de enero, según muchos historiadores (Rusia celebra el día 28).<"
+    },
+    {
+     "antes": "solo en el siglo XX se le atribuyó la primera vista del continente.",
+     "depois": "solo en el siglo XX muchos historiadores le atribuyeron la primera vista del continente."
+    },
+    {
+     "antes": "fue el primero en ver el último continente",
+     "depois": "fue uno de los primeros en ver el último continente"
+    },
+    {
+     "antes": "\"headline\": \"Fabian von Bellingshausen, el primero en avistar la Antártida\"",
+     "depois": "\"headline\": \"Fabian von Bellingshausen, uno de los primeros en avistar la Antártida\""
+    },
+    {
+     "antes": "\"description\": \"Fabian von Bellingshausen: el navegante ruso que avistó el continente antártico en 1820 y lo rodeó con el Vostok y el Mirny. Con mapa del viaje.\"",
+     "depois": "\"description\": \"Fabian von Bellingshausen: el navegante ruso que avistó la Antártida en 1820 y la rodeó con el Vostok y el Mirny. ¿Fue el primero? Con mapa del viaje.\""
+    }
+   ]
+  },
+  {
+   "id": "6b08be92ca392842d84d0e26",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "fabian-von-bellingshausen",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "e41abd5155b1bb05498029f72aad11c4dc64e1772c62db8fd707be0247604413",
+    "titulo-seo": "d4e19de697788d05c91a4b3c35ad25638ab376e7401495dbdb58b48e186a673b",
+    "descricao-seo": "c022ba87d2068d1850e0f76043f7e8694bf4fd07bd8cf0b27b0ba7fe66e73523",
+    "resumo": "56550e138531ed01df8c1c375e8feaa580f2ba96d493f496a2bf25e87a95ce04",
+    "fotos-das-secoes": "5db20fd9064779e1b4b2d32f5ba8d481e57cef4139ae9e88d3e275613bb0ba7f"
+   },
+   "fieldData": {
+    "titulo-seo": "Bellingshausen, l’un des premiers à voir l’Antarctique | WAS",
+    "descricao-seo": "Fabian von Bellingshausen : le navigateur russe qui aperçut l’Antarctique en 1820 et en fit le tour avec le Vostok et le Mirny. Fut-il le premier ? Avec carte.",
+    "resumo": "Commandant russe, l’un des premiers à apercevoir le continent antarctique, en 1820. Il en fit le tour complet avec deux navires.",
+    "fotos-das-secoes": "<div data-rt-embed-type='true'><figure class='dw-fig fs-2-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f1239ad9d752cead6a2f_bellingshausen-plataforma-getz.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Le bord d’une plate-forme de glace de l’Antarctique, une muraille blanche au-dessus de la mer' class='dw-img'><figcaption class='dw-cap'>Le bord de la plate-forme de glace de Getz, en Antarctique. Pour beaucoup d’historiens, c’est une muraille de glace comme celle-ci que l’équipage de Bellingshausen vit le 27 janvier 1820 (le 28, à la date que retient la Russie). NASA, Operation IceBridge. Domaine public, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124444b9a83dd1484a7_bellingshausen-atol-tuamotu.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='L’atoll de Nengonengo, aux Tuamotu, vu de l’espace : un anneau de récif autour d’un lagon' class='dw-img'><figcaption class='dw-cap'>L’atoll de Nengonengo, aux îles Tuamotu, vu depuis la Station spatiale. Entre les deux étés antarctiques, Bellingshausen cartographia plusieurs atolls de ces îles. NASA, équipage de la Station spatiale internationale. Domaine public, via Wikimedia Commons.</figcaption></figure><figure class='dw-fig fs-3-1' style='max-width:1040px;margin:10px auto 34px'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08f124d77963cbf4c70c81_bellingshausen-ilha-pedro-i.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='L’île Pierre-Ier, couverte de glace, vue depuis la mer sous un ciel nuageux' class='dw-img'><figcaption class='dw-cap'>L’île Pierre I<sup>er</sup>, dans la mer de Bellingshausen, découverte par lui en janvier 1821 et baptisée en l’honneur du tsar fondateur de la marine russe. Photo d’owamux. CC BY 2.0, via Wikimedia Commons.</figcaption></figure><p class='dw-small fs-cred'>Le bord d’une plate-forme de glace de l’Antarctique, une muraille blanche au-dessus de la mer. NASA, Operation IceBridge. Domaine public. <a href='https://commons.wikimedia.org/wiki/File:Edge_of_Getz_Ice_Shelf_(30724532702).jpg' class='dw-link'>Voir sur Commons</a></p><p class='dw-small fs-cred'>L’atoll de Nengonengo, aux Tuamotu, vu de l’espace : un anneau de récif autour d’un lagon. NASA, équipage de la Station spatiale internationale. Domaine public. <a href='https://commons.wikimedia.org/wiki/File:Nengonengo_Atoll_(ISS004-E-6545).jpg' class='dw-link'>Voir sur Commons</a></p><p class='dw-small fs-cred'>L’île Pierre I<sup>er</sup>, couverte de glace, vue depuis la mer sous un ciel nuageux. Photo d’owamux. CC BY 2.0. <a href='https://commons.wikimedia.org/wiki/File:Peter_I_Island.jpg' class='dw-link'>Voir sur Commons</a></p><p class='fs-intro'>Les images sont sous licence libre ou dans le domaine public, avec les crédits ci-dessous.</p></div>"
+   },
+   "trocas": [
+    {
+     "antes": "commanda l’expédition russe qui, le 28 janvier 1820, fut la première à apercevoir le continent antarctique. En deux ans",
+     "depois": "commanda l’expédition russe que beaucoup d’historiens considèrent comme la première à avoir aperçu le continent antarctique, le 27 janvier 1820 (le 28, à la date que retient la Russie). Cette priorité est discutée. En deux ans"
+    },
+    {
+     "antes": ">Premier à apercevoir le continent antarctique, en 1820, et à en faire le tour<",
+     "depois": ">L’un des premiers à apercevoir le continent antarctique, en 1820, et à en faire le tour<"
+    },
+    {
+     "antes": "class='dw-nav-a'>La première vue du continent<",
+     "depois": "class='dw-nav-a'>En vue du continent<"
+    },
+    {
+     "antes": "<h2 class='dw-h2'>La première vue du continent</h2>",
+     "depois": "<h2 class='dw-h2'>En vue du continent</h2>"
+    },
+    {
+     "antes": "Le 28 janvier 1820, vers 69 degrés de latitude sud, l’équipage vit devant lui une immense muraille de glace qui s’étendait jusqu’à l’horizon. C’était le bord d’une plate-forme de glace rattachée au continent, aujourd’hui appelée plate-forme de Fimbul. Ce fut le premier témoignage de quelqu’un ayant vu l’Antarctique, deux jours avant que le Britannique",
+     "depois": "Le 27 janvier 1820 (le 28, à la date que retient la Russie), vers 69 degrés de latitude sud, l’équipage vit devant lui une glace qui s’étendait jusqu’à l’horizon. Pour beaucoup d’historiens, c’était le bord d’une plate-forme de glace rattachée au continent, aujourd’hui appelée plate-forme de Fimbul, et la première fois que quelqu’un voyait l’Antarctique, trois jours avant que le Britannique"
+    },
+    {
+     "antes": "Edward Bransfield n’aperçoive la pointe de la péninsule.</p>",
+     "depois": "Edward Bransfield n’aperçoive la pointe de la péninsule. D’autres ne sont pas d’accord : en 2019, l’historien Rip Bulkeley conclut que les Russes ne virent la côte de glace qu’à la mi-février. La WAS raconte ce débat dans <a href='/fr/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>Le Tribunal de l’Histoire</a>.</p>"
+    },
+    {
+     "antes": "avec le point où l’équipage aperçut le continent pour la première fois.",
+     "depois": "avec le point où, pour beaucoup d’historiens, l’équipage aperçut le continent pour la première fois."
+    },
+    {
+     "antes": "<h3 class='dw-card-h'>Première vue</h3><p class='dw-card-p'>Il aperçut le continent antarctique le 28 janvier 1820.</p>",
+     "depois": "<h3 class='dw-card-h'>En vue de l’Antarctique</h3><p class='dw-card-p'>Il fut l’un des premiers à apercevoir le continent : pour beaucoup d’historiens, le 27 janvier 1820 (le 28, à la date que retient la Russie).</p>"
+    },
+    {
+     "antes": ">Aperçoit le continent antarctique le 28 janvier.<",
+     "depois": ">Aperçoit le continent antarctique le 27 janvier, selon beaucoup d’historiens (la Russie retient le 28).<"
+    },
+    {
+     "antes": "que la première vue du continent lui fut attribuée.",
+     "depois": "que la première vue du continent lui fut attribuée par beaucoup d’historiens."
+    },
+    {
+     "antes": "fut le premier à voir le dernier continent",
+     "depois": "fut l’un des premiers à voir le dernier continent"
+    },
+    {
+     "antes": "\"headline\": \"Fabian von Bellingshausen, le premier à apercevoir l’Antarctique\"",
+     "depois": "\"headline\": \"Fabian von Bellingshausen, l’un des premiers à apercevoir l’Antarctique\""
+    },
+    {
+     "antes": "\"description\": \"Fabian von Bellingshausen : le navigateur russe qui aperçut le continent antarctique en 1820 et en fit le tour à bord du Vostok et du Mirny. Avec carte du voyage.\"",
+     "depois": "\"description\": \"Fabian von Bellingshausen : le navigateur russe qui aperçut l’Antarctique en 1820 et en fit le tour avec le Vostok et le Mirny. Fut-il le premier ? Avec carte.\""
+    }
+   ]
+  },
+  {
+   "id": "6b1ee9526653390a4318f48b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "edward-bransfield",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "73cd95f6881e83cdc65df519b03d3c4351ab47828efb198a65e469bc67f64351"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2 dias</div><div class='dw-stat-t'>depois da vista do gelo por Bellingshausen e Lazarev</div>",
+     "depois": "<div class='dw-stat-n'>3 dias</div><div class='dw-stat-t'>depois da vista do gelo por Bellingshausen e Lazarev, pela conta mais usada</div>"
+    },
+    {
+     "antes": "a resposta depende do que se conta como “ver”.</p>",
+     "depois": "a resposta depende do que se conta como “ver”. A WAS conta essa disputa em <a href='/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>O Tribunal da História</a>.</p>"
+    },
+    {
+     "antes": "Em 28 de janeiro de 1820, dois dias antes, a expedição russa de Bellingshausen e Lazarev viu uma barreira de gelo presa ao continente. Muitos historiadores dão a eles a primeira vista; outros",
+     "depois": "Em 27 de janeiro de 1820 (28, na data comemorada na Rússia), três dias antes, a expedição russa de Bellingshausen e Lazarev viu muito gelo. Para muitos historiadores, era a borda do continente, e a primeira vista é deles. Rip Bulkeley concluiu em 2019 que eles só viram a costa de gelo em fevereiro. Outros"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee9526653390a4318f48b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "edward-bransfield",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "55ebc1e883717b99f88ff2b16b0c4bf311264c7f3185c91891bf7d2f684c8f45"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2 days</div><div class='dw-stat-t'>after Bellingshausen and Lazarev saw the ice</div>",
+     "depois": "<div class='dw-stat-n'>3 days</div><div class='dw-stat-t'>after Bellingshausen and Lazarev saw the ice, by the most common count</div>"
+    },
+    {
+     "antes": "the answer depends on what counts as “seeing”.</p>",
+     "depois": "the answer depends on what counts as “seeing”. The WAS tells the story of this dispute in <a href='/en/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>The Court of History</a>.</p>"
+    },
+    {
+     "antes": "On 28 January 1820, two days earlier, the Russian expedition of Bellingshausen and Lazarev saw an ice barrier attached to the continent. Many historians give them the first sighting; others",
+     "depois": "On 27 January 1820 (the 28th, the date marked in Russia), three days earlier, the Russian expedition of Bellingshausen and Lazarev saw a great deal of ice. For many historians, it was the edge of the continent, and the first sighting is theirs. Rip Bulkeley concluded in 2019 that they saw the coast of ice only in February. Others"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee9526653390a4318f48b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "edward-bransfield",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "498576a4ae73e024b8477f0532cf044ae919c5c7d0a3d53a3c5c2291ddb3f099"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2 días</div><div class='dw-stat-t'>después de que Bellingshausen y Lázarev vieran el hielo</div>",
+     "depois": "<div class='dw-stat-n'>3 días</div><div class='dw-stat-t'>después de que Bellingshausen y Lázarev vieran el hielo, según la cuenta más usada</div>"
+    },
+    {
+     "antes": "la respuesta depende de qué se considere “ver”.</p>",
+     "depois": "la respuesta depende de qué se considere “ver”. La WAS cuenta esta disputa en <a href='/es/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>El Tribunal de la Historia</a>.</p>"
+    },
+    {
+     "antes": "El 28 de enero de 1820, dos días antes, la expedición rusa de Bellingshausen y Lázarev vio una barrera de hielo unida al continente. Muchos historiadores les atribuyen el primer avistamiento; otros",
+     "depois": "El 27 de enero de 1820 (el 28, en la fecha que celebra Rusia), tres días antes, la expedición rusa de Bellingshausen y Lázarev vio mucho hielo. Para muchos historiadores, era el borde del continente, y el primer avistamiento es suyo. Rip Bulkeley concluyó en 2019 que no vieron la costa de hielo hasta febrero. Otros"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee9526653390a4318f48b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "edward-bransfield",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d13aab291f27da0f5bd3ef9b348008faccfea3347d8e1a1993e024267a7cac0d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2 jours</div><div class='dw-stat-t'>après la vue de la glace par Bellingshausen et Lazarev</div>",
+     "depois": "<div class='dw-stat-n'>3 jours</div><div class='dw-stat-t'>après la vue de la glace par Bellingshausen et Lazarev, selon le calcul le plus courant</div>"
+    },
+    {
+     "antes": "la réponse dépend de ce que l’on entend par « voir ».</p>",
+     "depois": "la réponse dépend de ce que l’on entend par « voir ». La WAS raconte ce débat dans <a href='/fr/court-of-history/who-saw-antarctica-first-1820' class='dw-link'>Le Tribunal de l’Histoire</a>.</p>"
+    },
+    {
+     "antes": "Le 28 janvier 1820, deux jours plus tôt, l’expédition russe de Bellingshausen et Lazarev vit une barrière de glace attachée au continent. Beaucoup d’historiens leur attribuent la première observation ; d’autres",
+     "depois": "Le 27 janvier 1820 (le 28, à la date que retient la Russie), trois jours plus tôt, l’expédition russe de Bellingshausen et Lazarev vit beaucoup de glace. Pour beaucoup d’historiens, c’était le bord du continent, et la première observation leur revient. Rip Bulkeley conclut en 2019 qu’ils ne virent la côte de glace qu’en février. D’autres"
+    }
+   ]
+  }
+ ]
+}
