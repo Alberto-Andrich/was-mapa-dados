@@ -34,7 +34,7 @@ Testei os três arquivos com o seu `gera.py`, numa cópia fora do repositório: 
 2. **`gera.py`, linha 82:** a palavra "a" está fixa entre dois números, e o inglês sai "11 a 15 days". Precisa ser "to" em inglês e "à" em francês.
 3. Rodar o `gera.py` nas quatro línguas e olhar as peças. Eu olhei duas na tela.
 4. Nas traduções, "Chapéu" e "Linha fina" também foram traduzidos: acerte se algum script procura essas palavras.
-5. **Antes da limpeza do histórico:** `FONTES-A-ABRIR.md`, `b/FONTES.md` e o `dados.json` antigo têm links que podem descrever o lugar de povos isolados (R54, R56, R87 e outros). Tirei dos meus arquivos, mas uma versão antiga deles também ficou no histórico (`partes/D.md`, `partes/D.json` e `CONFERENCIA.md`).
+5. Feito em 27/12, 15h40, pela Conta 1.
 6. **No dia de publicar:** reler o caso de Bruno e Dom, os avisos da Rússia e a obra em São Pedro e São Paulo.
 7. As fotos: não mexi.
 

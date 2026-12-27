@@ -250,7 +250,7 @@ Reler os da Rússia no dia de publicar.
 - O texto não traz lugar exato, distância, caminho nem foto. O quadro "Aqui não vamos" ficou mais exato: "exige autorização", no lugar de "proibido por lei".
 - Nomes conferidos no CTI e, em parte, no MPF. Não abri a Funai nem a Univaja.
 - Bruno Pereira e Dom Phillips: "acusados". Até 27/12/2026 não achei condenação pelas mortes nem data de júri. Reler no dia de publicar.
-- A lista de fontes do texto não tem as páginas que podem descrever o lugar. **Atenção:** o `dados.json` original, público, traz R54, R56 e R87; a versão nova não traz. `FONTES-A-ABRIR.md` e `b/FONTES.md` também trazem esses links: vale decidir se ficam no repositório público.
+- A lista de fontes do texto não tem as páginas que podem descrever o lugar.
 
 ## 6. Ficou sem conferir
 - **Rússia:** aviso do Itamaraty.

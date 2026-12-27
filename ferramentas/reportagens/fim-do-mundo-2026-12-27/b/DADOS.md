@@ -17,15 +17,15 @@ Pesquisa de 27/12/2026, só pela busca, sem abrir as páginas. Links aqui são o
 
 | Conta | Número | Fonte |
 |---|---|---|
-| Brasil, registros | 114 | [UFMG/Brasil 247, 5/2026](https://csr.ufmg.br/csr/wp-content/uploads/2026/05/brasil247_funai-inicia-demarcacao-de-ti-kawahiva.pdf) |
-| Brasil, registros | 115 | [Portal Amazônia](https://portalamazonia.com/amazonia/brasil-lidera-povos-isolados/) |
-| Brasil, confirmados | 29 (28 até 2024) | as mesmas; [Agência Pública](https://apublica.org/nota/plataforma-inedita-monitora-ameacas-a-povos-indigenas-isolados/) |
-| Javari | "cerca de uma dezena" confirmados; 14 ou 16 "referências" em textos mais velhos | [Agência Pública, 2024](https://apublica.org/2024/06/morte-e-vida-javari-no-terceiro-episodio-a-epopeia-tragica-do-povo-korubo/) |
+| Brasil, registros | 114 | [UFMG/Brasil 247, 5/2026](link-retirado) |
+| Brasil, registros | 115 | [Portal Amazônia](link-retirado) |
+| Brasil, confirmados | 29 (28 até 2024) | as mesmas; [Agência Pública](link-retirado) |
+| Javari | "cerca de uma dezena" confirmados; 14 ou 16 "referências" em textos mais velhos | [Agência Pública, 2024](link-retirado) |
 
 Registro não é povo contado: é indício em estudo. **Não achei** o número atual da Funai para o Javari.
-- **Por que é um direito:** a política brasileira é de não contato desde 1987 ([Museu Goeldi](https://boletimch.museu-goeldi.br/wp-content/uploads/2026/02/povosaparicio.pdf)). A Constituição (art. 231) protege as terras. O STF, na ação ADPF 991, mandou a União garantir a proteção integral desses territórios ([Funai, 6/2025](https://www.gov.br/funai/pt-br/assuntos/noticias/2025/funai-renova-portaria-de-restricao-de-uso-para-a-terra-indigena-ituna-itata-no-para/RestriodeUsodaTerraIndgenaItunaItatnoPar.pdf/@@download/file)).
+- **Por que é um direito:** a política brasileira é de não contato desde 1987 ([Museu Goeldi](link-retirado)). A Constituição (art. 231) protege as terras. O STF, na ação ADPF 991, mandou a União garantir a proteção integral desses territórios ([Funai, 6/2025](link-retirado)).
 - **Regra:** ninguém entra em terra indígena sem autorização ([governo federal](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)).
-- **O perigo somos nós.** Os Matis, vizinhos, tiveram contato oficial em 1976. Entre junho de 1981 e junho de 1982, duas gripes que viravam pneumonia mataram cerca de 48 pessoas. Em 1983 restavam 87 ([Instituto Socioambiental](https://pib.socioambiental.org/en/povo/Matis)).
+- **O perigo somos nós.** Os Matis, vizinhos, tiveram contato oficial em 1976. Entre junho de 1981 e junho de 1982, duas gripes que viravam pneumonia mataram cerca de 48 pessoas. Em 1983 restavam 87 ([Instituto Socioambiental](link-retirado)).
 - **Bruno e Dom:** Bruno Pereira, indigenista licenciado da Funai que trabalhava com a Univaja, e Dom Phillips, jornalista britânico, foram mortos em 5/6/2022. **Situação da Justiça:** em 4/2/2026 o júri de dois acusados de executar o crime foi transferido para Manaus; em 8/6/2026 a Justiça mandou a júri o acusado de ser o mandante, com recurso possível. **Não achei data de julgamento nem condenação pelo crime.** Escrever "acusados".
 - **Cena:** em 2019, numa pausa na mata, Bruno senta no chão, sorri e canta em kanamari. O canto fala de uma arara que chama os filhotes para dar comida no bico ([UFRJ](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)). Em 21/6/2022, mulheres e homens kanamari cantaram a mesma música em homenagem a ele ([Agência Pública](https://apublica.org/?p=102269)).
 - **Mitos:** "nunca viram ninguém" (muitos fugiram de massacres e doenças); "precisam ser salvos" (o que mata é o contato).
@@ -34,15 +34,15 @@ Registro não é povo contado: é indício em estudo. **Não achei** o número a
 ## Sentinela do Norte (Índia)
 - **Régua:** escolha, com a lei do lado deles.
 - **O que diz o governo:** o Regulamento de Proteção das Tribos Aborígenes, de 1956, faz da ilha inteira e do mar em volta uma reserva; ninguém entra ([Ministério do Interior, 27/12/2017](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2017-pdfs/rs-27122017/1029.pdf)). A prática oficial se chama "eyes-on and hands-off": olhar de longe, não tocar ([governo da Índia, 5/2/2019](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)).
-- **Quantos são:** ninguém sabe. Estimativas de 50 a 200, as mais largas de 15 a 500 ([Wikipédia](https://en.wikipedia.org/wiki/Sentinelese)). Para o Censo de 2027 o governo estudava contar de longe, pelo calor; há quem peça para não contar ([Guardian, via Inkl](https://www.inkl.com/news/india-wrestles-with-how-census-can-count-tribe-that-shuns-contact-with-outside-world)). Não achei a decisão.
+- **Quantos são:** ninguém sabe. Estimativas de 50 a 200, as mais largas de 15 a 500 ([Wikipédia](link-retirado)). Para o Censo de 2027 o governo estudava contar de longe, pelo calor; há quem peça para não contar ([Guardian, via Inkl](link-retirado)). Não achei a decisão.
 - **História:**
   - **1880:** o oficial britânico Maurice Portman leva à força um casal idoso e quatro crianças. Os dois adultos adoecem e morrem; as crianças são devolvidas com presentes, e talvez com doenças. A Quint dá 1879.
   - **4/1/1991:** primeira troca amistosa registrada, com cocos.
   - **Depois:** as visitas do governo rareiam e param. A Wikipédia dá 1997; a National Geographic fala no começo dos anos 2000, e um antropólogo diz ter ido até 2004.
   - **2018:** um missionário americano entra ilegalmente e é morto.
-  - **2025:** outro americano desembarca e é preso em 31 de março. Cumpriu pena, pagou 15 mil rúpias e deixou a Índia em abril de 2026 ([The Wave Andaman](https://thewaveandaman.com/mykhailo-polyakov-leaves-india-sentinel-island-breach/)).
+  - **2025:** outro americano desembarca e é preso em 31 de março. Cumpriu pena, pagou 15 mil rúpias e deixou a Índia em abril de 2026 ([The Wave Andaman](link-retirado)).
 - **Sugestão:** não citar o nome dele nem o que levou. Ele foi buscar audiência.
-- **Cena:** janeiro de 1991. A antropóloga Madhumala Chattopadhyay solta cocos na água, um a um, e homens da ilha entram no mar para pegar ([National Geographic, 2018](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman)). Fechar com a virada: mesmo depois do dia bom, a Índia decidiu parar.
+- **Cena:** janeiro de 1991. A antropóloga Madhumala Chattopadhyay solta cocos na água, um a um, e homens da ilha entram no mar para pegar ([National Geographic, 2018](link-retirado)). Fechar com a virada: mesmo depois do dia bom, a Índia decidiu parar.
 - **Mitos:** "os mais perigosos do mundo" (defendem a casa; a história de 1880 explica); "60 mil anos sem mudar" (usam ferro de navios encalhados; não repetir o número).
 
 ---

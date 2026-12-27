@@ -65,8 +65,8 @@ Ordem de trabalho: **1** é segurança, justiça, regra de visita ou afirmação
 | R44 | [Rees e outros, Polar Record](https://nora.nerc.ac.uk/531111/1/finding-antarcticas-pole-of-inaccessibility.pdf) | 1.590 e 1.179 km |
 | R50 | [Irish Times, lago Baikal](https://www.irishtimes.com/news/irish-adventurers-trek-640km-along-siberian-frozen-lake-1.1345702) | 640 km em 26 dias, março de 2013 |
 | R51 | [Comissão Europeia, mapa de acessibilidade](https://forobs.jrc.ec.europa.eu/products/gam/index.php) | cidade de 50 mil habitantes, 10%, 48 horas; as três semanas estão em https://www.universetoday.com/29469/where-is-the-most-remote-location-on-earth |
-| R54 | [Instituto Socioambiental, Matis](https://pib.socioambiental.org/en/povo/Matis) | 1976, 48 mortes, 87 pessoas em 1983 |
-| R56 | [National Geographic, Madhumala Chattopadhyay](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman) | janeiro de 1991, cocos na água; quando as visitas pararam |
+| R54 | [Instituto Socioambiental, Matis](link-retirado) | 1976, 48 mortes, 87 pessoas em 1983 |
+| R56 | [National Geographic, Madhumala Chattopadhyay](link-retirado) | janeiro de 1991, cocos na água; quando as visitas pararam |
 | R58 | [Governo da Argentina, o farol](https://www.argentina.gob.ar/node/149834) | 25/5/1884, até 1902 |
 | R59 | [IALA, San Juan de Salvamento](https://heritage.iala.int/?p=46395) | morros tapavam a luz |
 | R60 | [La Nación, 1998](https://lanacion.com.ar/sociedad/el-fin-del-mundo-tendra-su-faro-nid86618) | a cena do desembarque; 21 navios naufragados |
@@ -90,7 +90,7 @@ Ordem de trabalho: **1** é segurança, justiça, regra de visita ou afirmação
 | R83 | [Hawaii Business](https://www.hawaiibusiness.com/hawaii-shipping-air-transportation-industry-continues-to-grow-pasha-matson-young-brothers/) | 85% a 90% |
 | R84 | [24 Horas](https://www.24horas.cl/regiones/zona-centro/valparaiso/el-emotivo-regreso-de-los-vuelos-turisticos-a-rapa-nui-tras-dos-ano-pandemia) | 868 dias, tapu |
 | R85 | [Wikipédia; Atlas Obscura; Museu Zoológico de Moscou](https://en.wikipedia.org/wiki/Adams_mammoth), [2](https://atlasobscura.com/articles/terrible-mammoth-drawing-naturalists), [3](https://zmmu.msu.ru/rjt/articles/ther25_1_083-093.pdf) | Ossip Shumakhov, 1799; onde está o esqueleto |
-| R87 | [Museu Goeldi](https://boletimch.museu-goeldi.br/wp-content/uploads/2026/02/povosaparicio.pdf) | política de não contato desde 1987 |
+| R87 | [Museu Goeldi](link-retirado) | política de não contato desde 1987 |
 | R88 | [Plano de manejo de St. Kilda](https://whc.unesco.org/document/208913) | 75 dias de vendaval; o aluguel em penas ainda precisa de fonte própria |
 | R89 | [BBC, a morte de Rachel Johnson](https://www.bbc.com/news/uk-scotland-highlands-islands-35985243) | 93 anos, 2016; 64 km de North Uist. O endereço foi montado a partir de uma cópia: conferir |
 | R90 | [Inkl, visitantes](https://www.inkl.com/news/tiny-scottish-islands-risk-damage-from-over-tourism-as-thousands-add-to-bucket-list) | 5.112 por ano, em média |

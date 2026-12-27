@@ -109,7 +109,7 @@ O número é o que aparece entre colchetes em `DADOS.md`. "Sem data" quer dizer 
 | 99 | [China Daily, parte 1](https://www.chinadaily.com.cn/2013-08/07/content_16875730.htm) | 07/08/2013 | Sangye Dorje, 8 dias a pé |
 | 100 | [Wikipédia e Catraca Livre, Pico da Neblina](https://en.wikipedia.org/wiki/Pico_da_Neblina), [2](https://catracalivre.com.br/noticias/pico-neblina-amazonas-ponto-alto-brasil-quase-3/) | 2026 | Altitudes; 1965. **Buscar o IBGE para confirmar** |
 | 101 | [ICMBio, edital de credenciamento](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf) | 2026 | Regras, 2003, 2022, Funai. Os 700 m da fronteira: edital de 2023 |
-| 102 | [Folha, no acervo do ISA](https://documentacao.socioambiental.org/noticias/anexo_noticia/42753_20170911_123008.PDF) | 11/09/2017 | 6 horas de barco; clima |
+| 102 | [Folha, no acervo do ISA](link-retirado) | 11/09/2017 | 6 horas de barco; clima |
 | 103 | [Catraca Livre, com a Vivalá](https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/) | 2026 | 15 dias, 70 km, R$ 24.150. **Texto de divulgação da operadora** |
 | 104 | [Catraca Livre](https://catracalivre.com.br/noticias/pico-neblina-amazonas-ponto-alto-brasil-quase-3/) | 2026 | 11 dias; até 10 pessoas |
 | 105 | [ICMBio, anexo IV](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/SEI_022546264_Anexo_IV.pdf) | 2026 | Bebida e droga |

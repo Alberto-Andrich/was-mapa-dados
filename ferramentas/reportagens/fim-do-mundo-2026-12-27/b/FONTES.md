@@ -4,27 +4,27 @@ Consultadas em 27/12/2026. **Todas em nível B**: só o trecho que a busca mostr
 ## 6. Remoto por escolha
 | Fonte | Data | O que sustenta |
 |---|---|---|
-| ★ [MPF, O Vale do Javari e os fatos](https://www.mpf.mp.br/atuacao/defesa-dos-direitos-do-cidadao/comissoes-e-grupos/mecanismo-nacional-de-monitoramento-do-cumprimento-das-obrigacoes-internacionais/grupos-de-atuacao-conjunta/bruno-e-dom/o-vale-do-javari-e-os-fatos) | atualizada em 8/10/2026 | Manhã de 5/6/2022; quem eram Bruno e Dom |
-| ★ [MPF, condenação de ex-coordenador da Funai](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/mpf-garante-a-condenacao-de-ex-coordenador-da-funai-que-incitou-violencia-contra-indigenas-do-vale-do-javari-am) | s/d no trecho | Segunda maior TI do país; maior concentração de povos em isolamento voluntário do mundo |
+| ★ [MPF, O Vale do Javari e os fatos](link-retirado) | atualizada em 8/10/2026 | Manhã de 5/6/2022; quem eram Bruno e Dom |
+| ★ [MPF, condenação de ex-coordenador da Funai](link-retirado) | s/d no trecho | Segunda maior TI do país; maior concentração de povos em isolamento voluntário do mundo |
 | ★ [MPF, "Colômbia" vai a júri](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular) | 8/6/2026 | Acusado de ser o mandante vai a júri; cabe recurso; sem data |
 | ★ [MPF/TRF1, júri dos executores vai para Manaus](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am) | 4/2/2026 | Mudança de Tabatinga para Manaus |
 | ★ [Ministério dos Povos Indígenas, 2º relatório do plano de proteção](https://revistacenarium.com.br/wp-content/uploads/2025/06/Relatorio-PPT_TIVJ-Versao_Final_assinado-1-1.pdf) | 2025 | Homologada em 2001, 8,554 milhões de hectares; povos que vivem ali |
-| [UFMG, reprodução do Brasil 247](https://csr.ufmg.br/csr/wp-content/uploads/2026/05/brasil247_funai-inicia-demarcacao-de-ti-kawahiva.pdf) | 5/2026 | 114 registros, 29 confirmados |
-| [Portal Amazônia](https://portalamazonia.com/amazonia/brasil-lidera-povos-isolados/) | s/d | 115 registros, 29 confirmados |
-| [Agência Pública](https://apublica.org/nota/plataforma-inedita-monitora-ameacas-a-povos-indigenas-isolados/) | 10/12/2024 | 114 registros; coordenadas deslocadas de propósito para proteger |
-| [Agência Pública, Korubo](https://apublica.org/2024/06/morte-e-vida-javari-no-terceiro-episodio-a-epopeia-tragica-do-povo-korubo/) | 6/2024 | Cerca de uma dezena de registros confirmados no Javari |
-| ★ [Instituto Socioambiental, Matis](https://pib.socioambiental.org/en/povo/Matis) | s/d | Contato em 1976; 11 mortes de 1976 a 1980; cerca de 48 entre 6/1981 e 6/1982, por gripe que virava pneumonia; 87 pessoas em 1983 |
+| [UFMG, reprodução do Brasil 247](link-retirado) | 5/2026 | 114 registros, 29 confirmados |
+| [Portal Amazônia](link-retirado) | s/d | 115 registros, 29 confirmados |
+| [Agência Pública](link-retirado) | 10/12/2024 | 114 registros; coordenadas deslocadas de propósito para proteger |
+| [Agência Pública, Korubo](link-retirado) | 6/2024 | Cerca de uma dezena de registros confirmados no Javari |
+| ★ [Instituto Socioambiental, Matis](link-retirado) | s/d | Contato em 1976; 11 mortes de 1976 a 1980; cerca de 48 entre 6/1981 e 6/1982, por gripe que virava pneumonia; 87 pessoas em 1983 |
 | ★ [Saúde e Sociedade (SciELO)](https://www.scielo.br/j/sausoc/a/JN6TjVdsvWySrh9QQrkVJjS/?lang=pt) | 2020 | Vulnerabilidade a epidemias |
-| ★ [Boletim do Museu Goeldi](https://boletimch.museu-goeldi.br/wp-content/uploads/2026/02/povosaparicio.pdf) | 2026 | Não contato na política nacional desde 1987 |
+| ★ [Boletim do Museu Goeldi](link-retirado) | 2026 | Não contato na política nacional desde 1987 |
 | ★ [Governo da Índia, PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728) | 5/2/2019 | "eyes-on and hands-off" |
 | ★ [Ministério do Interior da Índia, resposta ao Parlamento](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2017-pdfs/rs-27122017/1029.pdf) | 27/12/2017 | Reserva tribal, ilha inteira e o mar em volta |
 | ★ [Regulation 1956, texto](https://indiacode.nic.in/bitstream/123456789/19311/1/pat_regualtion_1956.pdf) | 1956 | A lei |
-| [National Geographic, Chattopadhyay](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman) | 12/2018 | A cena dos cocos, janeiro de 1991 |
-| [National Geographic](https://www.nationalgeographic.com/culture/article/north-sentinel-islanders-live-in-isolation) e [Scroll](https://scroll.in/article/903254/scroll_in) | 2018 | O sequestro de 1880 |
+| [National Geographic, Chattopadhyay](link-retirado) | 12/2018 | A cena dos cocos, janeiro de 1991 |
+| [National Geographic](link-retirado) e [Scroll](https://scroll.in/article/903254/scroll_in) | 2018 | O sequestro de 1880 |
 | [NBC News](https://www.nbcnews.com/news/world/american-arrested-trying-reach-protected-remote-tribe-indian-coast-rcna199794) | 4/2025 | Turista preso em 31/3/2025; pena de até cinco anos |
 | [Gadget Review](https://www.gadgetreview.com/youtuber-brought-diet-coke-to-the-worlds-most-isolated-tribe-now-the-footage-is-out) | 2026 | Culpa admitida em 12/2025, 25 dias e multa. **Fonte única e fraca: não usar sem outra** |
-| [Deccan Herald](https://www.deccanherald.com/india/andaman-and-nicobar-islands/census-in-andaman-tribal-affairs-ministry-may-go-for-non-invasive-thermal-census-of-sentinelese-3707863) e [Guardian, via Inkl](https://www.inkl.com/news/india-wrestles-with-how-census-can-count-tribe-that-shuns-contact-with-outside-world) | 9/2025 | Debate do Censo de 2027 |
-| [Wikipédia, Sentinelese](https://en.wikipedia.org/wiki/Sentinelese) | s/d | Estimativas de 50 a 200 (as amplas, de 15 a 500) |
+| [Deccan Herald](link-retirado) e [Guardian, via Inkl](link-retirado) | 9/2025 | Debate do Censo de 2027 |
+| [Wikipédia, Sentinelese](link-retirado) | s/d | Estimativas de 50 a 200 (as amplas, de 15 a 500) |
 
 ## 7. Quem se diz o fim do mundo
 | Fonte | Data | O que sustenta |
@@ -145,8 +145,8 @@ Consultadas em 27/12/2026. **Todas em nível B**: só o trecho que a busca mostr
 |---|---|---|
 | ★ [UFRJ, Arte & Ensaios](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202) | s/d | O canto kanamari de Bruno, 2019, e o que ele conta |
 | [Agência Pública](https://apublica.org/?p=102269) | 21/6/2022 | Kanamari cantam o mesmo canto na homenagem em Atalaia do Norte |
-| [The Wave Andaman](https://thewaveandaman.com/mykhailo-polyakov-leaves-india-sentinel-island-breach/) e [IBTimes](https://www.ibtimes.co.uk/youtuber-north-sentinel-island-visit-1799058) | 22/4/2026 e 5/2026 | O turista cumpriu pena, pagou 15 mil rúpias e deixou a Índia |
-| ★ [Funai, ADPF 991 e restrição de uso](https://www.gov.br/funai/pt-br/assuntos/noticias/2025/funai-renova-portaria-de-restricao-de-uso-para-a-terra-indigena-ituna-itata-no-para/RestriodeUsodaTerraIndgenaItunaItatnoPar.pdf/@@download/file) | 6/2025 | STF manda a União garantir proteção integral aos territórios de isolados |
+| [The Wave Andaman](link-retirado) e [IBTimes](link-retirado) | 22/4/2026 e 5/2026 | O turista cumpriu pena, pagou 15 mil rúpias e deixou a Índia |
+| ★ [Funai, ADPF 991 e restrição de uso](link-retirado) | 6/2025 | STF manda a União garantir proteção integral aos territórios de isolados |
 | ★ [Governo federal, ingresso em terra indígena](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena) | s/d | Entrada só com autorização; IN 001/PRES/1995 |
 | ★ [Criminocorpus](https://criminocorpus.org/en/ref/177/5/) e ★ [Museu Marítimo](https://museomaritimo.com/en/isla-de-los-estados-1) | s/d | Presídio militar em San Juan (1884–1899), depois Puerto Cook (1899–1902); farol apagado em 1/10/1902 |
 | [Find Del Mundo](https://findelmundo.tur.ar/en/ushuaia/historias-locales/la-carcel-del-fin-del-mundo/4367) | s/d | Motim de 1902 |
