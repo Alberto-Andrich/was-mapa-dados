@@ -1,0 +1,130 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Aviso de viagem e de risco no lugar certo (26/12/2026). SEM SEGUNDA LEITURA: não gravar antes dela. Depois: gravar.py em teste; python3 -B ferramentas/releitura-guias/avisos-2026-12-26/base.py <cópia do teste> e monta.py se algum corpo mudou; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "citadelle-laferriere",
+   "lingua": "pt",
+   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "antes_sha256": {
+    "corpo": "5ac7e788b7b9c9985141168af79ca49c5de32c7126abf861e8d4d2ce35ef4f9b"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Patrimônio · Norte do Haiti · América Central e Caribe</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Patrimônio · Norte do Haiti · América Central e Caribe</div><div class=\"ds-note\"><strong>Não viaje para o Haiti agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Avisos lidos em 26 de dezembro de 2026. Veja a <a href=\"#seguranca\" class=\"dw-link\">seção Segurança</a> e confirme no aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Tenha um plano de saída: o aeroporto de Cap-Haïtien é a melhor opção para deixar o país.</li>",
+     "depois": "<li class=\"ds-li\">Tenha um plano de saída: o aeroporto de Cap-Haïtien é a melhor opção para deixar o país.</li><li class=\"ds-li\">Malária e cólera: os Estados Unidos recomendam remédio preventivo contra a malária a todo viajante, mesmo em estada curta. Fale antes com um médico, use repelente e mosquiteiro, e procure atendimento na hora se tiver febre. Beba só água tratada: há cólera em partes do país.</li><li class=\"ds-li\">Furacões, enchentes e terremotos: a temporada de furacões vai de junho a novembro, as chuvas podem causar enchentes graves e o país fica em zona de terremotos, segundo o Canadá. Acompanhe a previsão e as ordens das autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Outros riscos do lugar conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://pt.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navio)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navio)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://pt.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navio)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navio)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido (FCDO), aviso de viagem do Haiti, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "citadelle-laferriere",
+   "lingua": "en",
+   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "antes_sha256": {
+    "corpo": "af60069bb95b3acd0fe9c2c37e84abd796ceea60db649436a5c9be2093f7c7ff"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Heritage · Northern Haiti · Central America &amp; the Caribbean</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Heritage · Northern Haiti · Central America &amp; the Caribbean</div><div class=\"ds-note\"><strong>Do not travel to Haiti now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. Advisories read on 26 December 2026. See the <a href=\"#seguranca\" class=\"dw-link\">Safety section</a> and check your own government’s advice.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Have an exit plan: Cap-Haïtien airport is the best option for leaving the country.</li>",
+     "depois": "<li class=\"ds-li\">Have an exit plan: Cap-Haïtien airport is the best option for leaving the country.</li><li class=\"ds-li\">Malaria and cholera: the United States recommends preventive malaria medicine for every traveler, even on short stays. Talk to a doctor beforehand, use repellent and a mosquito net, and get care at once for any fever. Drink only treated water: cholera is present in parts of the country.</li><li class=\"ds-li\">Hurricanes, floods and earthquakes: the hurricane season runs from June to November, rain can cause severe flooding and the country lies in an earthquake zone, according to Canada. Follow the forecast and the authorities’ orders.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Opening times, rules, prices and bookings change; check the official channels before you go. If you find something out of date, write to the WAS. Other local risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Santa María (ship)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Santa María (ship)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government (FCDO), Haiti travel advice, checked 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "citadelle-laferriere",
+   "lingua": "es",
+   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "antes_sha256": {
+    "corpo": "eb977e36b83f043f1b6ed9efdc35ff9cb026084adf544f0ac4ddee356f5ad691"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Patrimonio · Norte de Haití · Centroamérica y el Caribe</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Patrimonio · Norte de Haití · Centroamérica y el Caribe</div><div class=\"ds-note\"><strong>No viaje a Haití ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Avisos leídos el 26 de diciembre de 2026. Vea la <a href=\"#seguranca\" class=\"dw-link\">sección Seguridad</a> y confirme en el aviso de su gobierno.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Tenga un plan de salida: el aeropuerto de Cap-Haïtien es la mejor opción para dejar el país.</li>",
+     "depois": "<li class=\"ds-li\">Tenga un plan de salida: el aeropuerto de Cap-Haïtien es la mejor opción para dejar el país.</li><li class=\"ds-li\">Malaria y cólera: Estados Unidos recomienda medicación preventiva contra la malaria a todo viajero, incluso en estancias cortas. Consulte antes con un médico, use repelente y mosquitero, y pida atención de inmediato si tiene fiebre. Beba solo agua tratada: hay cólera en partes del país.</li><li class=\"ds-li\">Huracanes, inundaciones y terremotos: la temporada de huracanes va de junio a noviembre, las lluvias pueden causar inundaciones graves y el país está en zona de terremotos, según Canadá. Siga el pronóstico y las órdenes de las autoridades.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirme en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confirme en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Otros riesgos del lugar verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://es.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, La Santa María</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://es.wikipedia.org/wiki/La_Santa_Mar%C3%ADa\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, La Santa María</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido (FCDO), aviso de viaje de Haití, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed4726ee1c43ca5373384",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "citadelle-laferriere",
+   "lingua": "fr",
+   "base": "cms-gravar/avisos-lugar-certo-02-0200.json.gz",
+   "antes_sha256": {
+    "corpo": "ead0cfd22c93204e1c2e7fad0aecf5af7e1a8153daed8d2fdb84a75b466992ef"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Patrimoine · Nord d’Haïti · Amérique centrale et Caraïbes</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Patrimoine · Nord d’Haïti · Amérique centrale et Caraïbes</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Haïti en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Avis lus le 26 décembre 2026. Voyez la <a href=\"#seguranca\" class=\"dw-link\">rubrique Sécurité</a> et vérifiez l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<li class=\"ds-li\">Ayez un plan de sortie : l’aéroport du Cap-Haïtien est la meilleure option pour quitter le pays.</li>",
+     "depois": "<li class=\"ds-li\">Ayez un plan de sortie : l’aéroport du Cap-Haïtien est la meilleure option pour quitter le pays.</li><li class=\"ds-li\">Paludisme et choléra : les États-Unis recommandent un traitement préventif contre le paludisme à tous les voyageurs, même pour un court séjour. Consultez un médecin avant le départ, utilisez un répulsif et une moustiquaire, et faites-vous soigner sans attendre en cas de fièvre. Ne buvez que de l’eau traitée : le choléra est présent dans certaines régions.</li><li class=\"ds-li\">Ouragans, inondations et séismes : la saison des ouragans va de juin à novembre, les pluies peuvent provoquer de graves inondations et le pays se trouve en zone sismique, selon le Canada. Suivez les prévisions et les consignes des autorités.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Autres risques sur place vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://fr.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navire)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navire)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://fr.wikipedia.org/wiki/Santa_Mar%C3%ADa_(navire)\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipédia, Santa María (navire)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/haiti\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni (FCDO), conseils aux voyageurs pour Haïti, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  }
+ ]
+}
