@@ -17,3 +17,9 @@ Textos da Rota Polar nas 4 línguas: rota-polar-*.json (antes). Mudou: crédito 
 | Rodapé WAS-FOOTER | sem o ícone do RSS (elemento d43c1e2d-9f4f-39b6-bf06-9aeeed0c7753) |
 Texto alternativo das 3 imagens (textos-webflow.json) não foi mudado no elemento: o script já troca na tela.
 | Modelo Aventureiros, título de busca | `{{wf name}} | Aventureiros WAS` (en WAS Adventurers, es Aventureros de la WAS, fr Aventuriers de la WAS); agora só o campo titulo-seo |
+
+## Menu 3.63, continentes e Bangladesh (26/12, 21h35)
+- Rodapé do site: `menu-3.62.js` virou `menu-3.63.js` (foto do mapa de Waldseemüller pelo Worker). Antes: `site-footer-antes.html`.
+- Página /world/continents: imagem de compartilhamento pelo Worker, no lugar do jsDelivr (mesma foto `Waldseemuller_map_2-28fdfc9a-1600.webp`).
+- Coleção de países, item 64deae264b5dc28b31804564, só português: nome "Bangladeche" virou "Bangladesh". O endereço continua /paises/bangladeche.
+- O índice da busca pega as duas mudanças quando for refeito, depois de publicar.
