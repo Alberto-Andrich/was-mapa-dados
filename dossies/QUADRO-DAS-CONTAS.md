@@ -1,0 +1,43 @@
+# Quadro das contas: quem está fazendo o quê
+Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a outra está fazendo: a gente precisa manter o controle disso. Verificar e validar."
+
+## Como usar (vale para as duas contas)
+1. **Ao começar, ao mudar de tarefa e antes de cada pergunta ao Alberto:** `git pull --rebase`, ler este quadro e o fim de `dossies/DECISOES-ALBERTO.md` (as últimas 40 linhas).
+2. **Antes de pegar uma tarefa:** pôr a linha em "Em andamento", com conta, hora e pasta, e fazer push. Se a linha já existe com a outra conta, não pegar.
+3. **Antes de perguntar algo ao Alberto:** procurar em DECISOES se ele já respondeu. Se respondeu à outra conta, a resposta vale para as duas.
+4. **Toda resposta dele** entra em DECISOES na hora, com data e hora, por quem recebeu, com push em seguida.
+5. **Ao terminar:** mudar a linha para "Entregue", com o arquivo. Quem recebe confere e escreve "Conferido por" e a hora. Sem isso, não vai para o site.
+6. Cada linha é editada só pela conta dona dela. A Conta 1 é a única que publica, mexe no Webflow e na pasta `v1/`.
+7. Repositório público: nada de senha, contato, endereço, link secreto ou dado de pessoa.
+
+## Em andamento
+| Tarefa | Conta | Desde | Pasta |
+|---|---|---|---|
+| Gravar os 115 avisos de segurança no site | 1 | 27/12 17h16 | `ferramentas/seguranca-2026-12-27/` |
+| Murmansk, Passagem Nordeste, Wrangel e Chelyuskin no modelo de Yamal | 1 | 27/12 17h25 | `ferramentas/artico-russo-2026-12-27/` |
+| Encontros aprovados da Conta 2 (Goss, Guillaumet, Sacagawea, Crowther): pontas soltas, tradução, fotos e molde da série | 1 | 27/12 17h25 | `ferramentas/series/encontros/aprovados/` |
+| 16 perfis de exploradores que estavam parados (Luis Pardo, Sobral, Faxian e outros) | 1 | 27/12 16h58 | `ferramentas/exploradores-16-2026-12-27/` |
+| Cabeçalho com ícone (WAS Lives, O que fazemos) e listas da home pelo Worker | 1 | 27/12 17h08 | `ferramentas/cabecalhos-e-home-2026-12-27/` |
+| Galeria do Thistlegorm com fotos reais | 1 | 27/12 17h25 | `ferramentas/respostas-1632-2026-12-27/` |
+| Leitura cruzada dos 5 Encontros escritos pela Conta 1 | 2 | a começar (PROMPT-4) | `ferramentas/conta2-c/encontros/leitura/` |
+| Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | a começar (PROMPT-4) | `ferramentas/conta2-c/encontros/` |
+
+## Entregue, à espera de conferência
+| O quê | De | Para conferir | Onde |
+|---|---|---|---|
+| Encontros: Cambridge Bay, Gagarin, Flinders e Baudin, Tupaia, Ibn Battuta (4 línguas) | 1 | 2 | `ferramentas/series/encontros/textos/ler/` |
+
+## Entregue e conferido
+| O quê | De | Conferido por |
+|---|---|---|
+| Avisos de segurança (115 trocas) | 2 | 1, 27/12 17h20 (amostra em fonte oficial; o resto na trava do gravador) |
+| Tribunal, 10 casos; Sobreviventes, 6; Onde é o fim do mundo? | 2 | 1, no ar em 27/12 |
+
+## Aprovações que valem para as duas contas
+- Série "Encontros: quando dois caminhos se cruzam": nome aprovado (27/12, 16h32). **A lista inteira está liberada para escrever** (27/12, 17h23: "Você já tem o meu sim para escrever os outros encontros").
+- Encontros da casa (1, 26, 28, 29, 35 e 36): só a Conta 1 escreve, porque dependem de perguntas ao Alberto.
+- Nomes de programa: em texto, separados ("WAS Lives", "WAS Science"); juntos só na marca.
+- Programa de segurança: WAS Sentinel.
+
+## À espera do Alberto (não perguntar de novo)
+Ver "Abertas" em `dossies/PENDENTES-ALBERTO.md`.
