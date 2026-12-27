@@ -12,7 +12,7 @@ Six parachutistes et deux soignants ont sauté. Ils visaient un terrain plein de
 
 L’île semble une bonne réponse à la question du titre. Elle l’est, si l’on mesure la distance entre voisins. Si l’on mesure le froid, la réponse change de coin sur la carte. Et si l’on mesure la distance à la mer, l’un des points tombe dans une forêt du Mato Grosso, au-delà du bout de la route.
 
-Ce reportage prend neuf fois la mesure du monde. Chaque mesure désigne un lieu.
+Ce reportage mesure le monde de neuf façons. Chacune pointe dans une direction.
 
 [MAPA DA WAS]
 
@@ -28,9 +28,9 @@ En 1817, quand la troupe britannique est repartie, le caporal William Glass a vo
 
 Si l’on n’exige plus qu’il y ait des habitants, le titre passe à Bouvet, une île norvégienne presque entièrement couverte de glace. La terre la plus proche est l’Antarctique, à environ 1 700 kilomètres. Le lieu habité le plus proche est Tristan, à 2 260.
 
-En avril 1964, un hélicoptère de la marine britannique s’est posé sur la seule bande de terrain plat de Bouvet, et l’équipe a trouvé une barque dans une lagune, au milieu des phoques. Elle ne portait pas de nom. À côté, des rames, un fût, un réservoir en cuivre. Personne. L’explication la plus admise est celle d’un groupe de la flotte baleinière soviétique, bloqué là par trois jours de tempête en 1958. Il serait reparti sans la barque, mais la preuve manque.
+En avril 1964, un hélicoptère de la Marine britannique s’est posé sur la seule bande de terrain plat de Bouvet, et l’équipe a trouvé une barque dans une lagune, au milieu des phoques. Elle ne portait pas de nom. À côté, des rames, un fût, un réservoir en cuivre. Personne. L’explication la plus admise est celle d’un groupe de la flotte baleinière soviétique, bloqué là par trois jours de tempête en 1958. Il serait reparti sans la barque, mais la preuve manque.
 
-Enlevez aussi l’île, et il reste le Point Nemo, dans le Pacifique Sud : 2 688 kilomètres d’eau jusqu’à la terre la plus proche. C’est vers cette région que les agences spatiales envoient leurs engins en fin de vie. La Station spatiale passe à quelque 400 kilomètres d’altitude. Pendant ces minutes-là, les plus proches voisins de ceux qui naviguent dans ces eaux sont les astronautes.
+Enlevez aussi l’île, et il reste le Point Nemo, dans le Pacifique Sud : 2 688 kilomètres d’eau jusqu’à la terre la plus proche. C’est vers cette région que les agences spatiales envoient leurs engins en fin de vie. Quand la Station spatiale passe par là, à quelque 400 kilomètres d’altitude, les astronautes sont les plus proches voisins de ceux qui naviguent dans ces eaux.
 
 [INFOGRÁFICO 1: vizinho]
 
@@ -46,9 +46,9 @@ La distance n’a pas disparu. Elle se lit dans les rayons du supermarché : de
 
 [INFOGRÁFICO 2: navios]
 
-Le 1er mai 1976, la pirogue Hōkūleʻa a quitté Maui sans aucun instrument à bord. Le navigateur [Mau Piailug](/explorers/mau-piailug), venu de Micronésie, lisait les étoiles, la houle et le vent. Au bout de 31 jours, la terre était en vue. À Papeete, à Tahiti, plus de 17 000 personnes attendaient sur la plage. Des Polynésiens avaient déjà fait de tels voyages des siècles plus tôt. Pour eux, l’océan était le chemin.
+Le 1er mai 1976, la pirogue Hōkūleʻa a quitté Maui sans aucun instrument à bord. Le navigateur [Mau Piailug](/explorers/mau-piailug), venu de Micronésie, lisait les étoiles, la houle et le vent. La terre est apparue au bout de 31 jours. À Papeete, à Tahiti, plus de 17 000 personnes attendaient sur la plage. Des Polynésiens avaient déjà fait de tels voyages des siècles plus tôt. Pour eux, l’océan était le chemin.
 
-À [Rapa Nui](/destinations/rapa-nui-easter-island), l’île de Pâques, l’isolement a commencé à prendre fin un jour précis. Le 20 janvier 1951, le capitaine chilien Roberto Parragué est arrivé en hydravion, guidé par les astres, après 19 heures et 22 minutes. Aujourd’hui, le vol depuis Santiago dure cinq heures et demie. Il manque un port : 95 % de ce que l’île consomme arrive par bateau et débarque sur des barges, quand la mer le permet. Lors de la pandémie, l’île s’est fermée pendant 868 jours, et le maire a choisi un mot ancien pour l’expliquer : *tapu*, l’interdit sacré.
+À [Rapa Nui](/destinations/rapa-nui-easter-island), l’île de Pâques, l’isolement a commencé à prendre fin le 20 janvier 1951. Le capitaine chilien Roberto Parragué est arrivé en hydravion, guidé par les astres, après 19 heures et 22 minutes. Aujourd’hui, le vol depuis Santiago dure cinq heures et demie. Il manque un port : 95 % de ce que l’île consomme arrive par bateau et débarque sur des barges, quand la mer le permet. Lors de la pandémie, l’île s’est fermée pendant 868 jours, et le maire a choisi un mot ancien pour l’expliquer : *tapu*, l’interdit sacré.
 
 [FICHA 2]
 
@@ -62,7 +62,7 @@ Ceux qui viennent pour les cascades peuvent croire que ce peuple a voulu se cach
 
 Medog, au Tibet, a été le dernier comté de Chine sans route. En 1993, on a ouvert une piste de terre. La première voiture est entrée et n’est jamais ressortie : les glissements de terrain ont coupé le passage. La route définitive a ouvert vingt ans plus tard. En 2025, Medog a compté 777 000 visites, plus de 50 par habitant. Les étrangers ne peuvent pas s’y rendre aujourd’hui, selon une agence de la région. La montagne ne barre plus la route. Le règlement, si.
 
-Le point culminant du Brésil est aussi l’un des plus longs à atteindre. Le [Pico da Neblina](/destinations/pico-da-neblina-national-park), 2 995 mètres, se dresse sur la terre des Yanomami, qui l’appellent Yaripo, la montagne du vent, demeure des esprits. On n’y monte qu’avec eux, au cours d’un voyage de 11 à 15 jours entre route, bateau et, selon un voyagiste, plus de 70 kilomètres à pied. De septembre 2024 à décembre 2025, il y a eu 120 places. Hawaï reçoit autant de monde en sept minutes.
+Le point culminant du Brésil est aussi l’un des plus longs à atteindre. Le [Pico da Neblina](/destinations/pico-da-neblina-national-park), 2 995 mètres, se dresse sur la terre des Yanomami, qui l’appellent Yaripo, la montagne du vent, demeure d’esprits. On n’y monte qu’avec eux, au cours d’un voyage de 11 à 15 jours entre route, bateau et, selon un voyagiste, plus de 70 kilomètres à pied. De septembre 2024 à décembre 2025, il y a eu 120 places. Hawaï reçoit 120 personnes en sept minutes.
 
 ### Le point le plus long à atteindre de la planète
 
@@ -118,11 +118,11 @@ Quelqu’un connaît ce genre de glace : l’Irlandais [Mike O’Shea](/aventur
 
 Ce chapitre n’a ni carte, ni distance, ni photo. C’est voulu.
 
-Dans la vallée du Javari, dans l’État d’Amazonas, vivent les Kanamari, les Marubo, les Matis, les Matsés, les Kulina Pano, les Korubo, les Tsohom-dyapa et des groupes qui refusent le contact. Beaucoup de ces groupes avaient déjà subi des massacres. Le contact officiel avec les Matis date de 1975 ou de 1976, selon les sources. Entre juin 1981 et juin 1982, deux épidémies de grippe ont tué environ 48 d’entre eux. En 1983, sur 135 personnes, il en restait 87. Depuis 1987, la politique du Brésil est de ne pas aller chercher ceux qui ne veulent pas être trouvés.
+Dans la vallée du Javari, dans l’État d’Amazonas, vivent les Kanamari, les Marubo, les Matis, les Matsés, les Kulina Pano, les Korubo, les Tsohom-dyapa et des groupes qui refusent le contact. Beaucoup de ces derniers ont subi des massacres. Le contact officiel avec les Matis date de 1975 ou de 1976, selon les sources. Entre juin 1981 et juin 1982, deux épidémies de grippe ont tué environ 48 d’entre eux. En 1983, sur 135 personnes, il en restait 87. Depuis 1987, la politique du Brésil est de ne pas aller chercher ceux qui ne veulent pas être trouvés.
 
-L’indigéniste Bruno Pereira et le journaliste britannique Dom Phillips ont été tués dans la région le 5 juin 2022. La justice a renvoyé devant un jury populaire deux hommes accusés d’avoir exécuté le crime et, en juin 2026, l’homme accusé de l’avoir commandité, qui pouvait encore faire appel. Nous n’avons pas trouvé de date fixée pour le procès. Il existe un enregistrement de Bruno, de 2019, lors d’une expédition, où il chante en kanamari. Le chant parle d’un oiseau qui appelle ses petits pour manger. Après la mort de Bruno, les Kanamari ont chanté le même air.
+L’indigéniste Bruno Pereira et le journaliste britannique Dom Phillips ont été tués dans la région le 5 juin 2022. La justice a renvoyé devant un jury populaire deux hommes accusés d’être les exécutants du crime et, en juin 2026, l’homme accusé d’en être le commanditaire, qui pouvait encore faire appel. Nous n’avons pas trouvé de date fixée pour le procès. Il existe un enregistrement de Bruno, de 2019, lors d’une expédition, où il chante en kanamari. Le chant parle d’un oiseau qui appelle ses petits pour manger. Après la mort de Bruno, les Kanamari ont chanté le même chant.
 
-L’île de North Sentinel, en Inde, est une réserve tribale. La loi qui protège son peuple date de 1956. En 1880, un officier britannique avait emmené de là, de force, un couple âgé et quatre enfants. L’homme et la femme sont tombés malades et sont morts. En janvier 1991, il y a eu un bon jour : l’équipe de l’anthropologue Madhumala Chattopadhyay a lâché des noix de coco dans l’eau, et des habitants sont entrés dans la mer pour les prendre. Les visites ont encore duré quelques années. Puis l’Inde a décidé d’arrêter, et aujourd’hui la règle est de regarder de loin.
+L’île de North Sentinel, en Inde, est une réserve tribale. La loi qui protège son peuple date de 1956. En 1880, un officier britannique avait emmené de force un couple âgé et quatre enfants. L’homme et la femme sont tombés malades et sont morts. En janvier 1991, il y a eu une rencontre pacifique : l’équipe de l’anthropologue Madhumala Chattopadhyay a lâché des noix de coco dans l’eau, et des habitants sont entrés dans la mer pour les prendre. Les visites ont encore duré quelques années. Puis l’Inde a décidé d’arrêter, et aujourd’hui la règle est de ne pas entrer en contact.
 
 Ces peuples vivent à notre époque et ont déjà donné leur réponse. Une grippe venue de chez nous peut tuer un village entier.
 
@@ -136,9 +136,9 @@ Ces peuples vivent à notre époque et ont déjà donné leur réponse. Une grip
 
 Le phare des photos trompe aussi son monde. Les Éclaireurs, dans le canal Beagle, a été inauguré en 1920, quinze ans après la mort de Jules Verne. Celui du *Phare du bout du monde* est sur l’île des États, à un jour et demi de voilier. San Juan de Salvamento s’est allumé en 1884 et s’est éteint en 1902 : il était usé, et des îles voisines masquaient sa lumière. En janvier 1998, huit Français se sont installés là pour bâtir une réplique au même endroit.
 
-Le titre de ville la plus au sud a deux propriétaires. Le Chili le donne à Puerto Williams, située à environ 15 kilomètres plus au sud et peuplée de moins de 2 000 habitants. Avant, même le Chili n’appelait pas cela une ville. En 2019, la définition a changé, et Puerto Williams en est devenue une, comme capitale de province. Plus au sud que les deux, il y a Puerto Toro, avec 22 habitants au recensement de 2024.
+Deux villes portent le titre de ville la plus au sud. Le Chili le donne à Puerto Williams, située à environ 15 kilomètres plus au sud et peuplée de moins de 2 000 habitants. Avant, même le Chili ne la considérait pas comme une ville. En 2019, il a changé la définition, et Puerto Williams est devenue une ville parce qu’elle est capitale de province. Plus au sud que les deux, il y a Puerto Toro, avec 22 habitants au recensement de 2024.
 
-L’Europe a les siens. Finisterre veut dire fin de la terre, mais le cap Touriñán s’avance plus à l’ouest. Au [cap Nord](/destinations/nordkapp-north-cape), en Norvège, une route va jusqu’au bout. Le cap d’à côté, Knivskjellodden, le dépasse de 1 450 mètres. Vers 1664, le prêtre italien Francesco Negri a atteint le cap Nord, en hiver. Il a écrit qu’il était au bord du monde, a jugé sa curiosité satisfaite et est rentré chez lui.
+L’Europe a les siens. Finisterre veut dire fin de la terre, mais le cap Touriñán s’avance plus à l’ouest. Au [cap Nord](/destinations/nordkapp-north-cape), en Norvège, une route va jusqu’au bout. Le cap d’à côté, Knivskjellodden, le dépasse de 1 450 mètres. Vers 1664, le prêtre italien Francesco Negri a atteint le cap Nord, en hiver. Il a écrit qu’il était au bord du monde, a jugé sa curiosité satisfaite et est rentré chez lui.
 
 [INFOGRÁFICO 6: indice]
 
@@ -148,15 +148,15 @@ L’Europe a les siens. Finisterre veut dire fin de la terre, mais le cap Touri�
 
 *St. Kilda*
 
-À huit heures du matin, le 29 août 1930, les 36 habitants de St. Kilda ont quitté l’île sur un navire de la marine britannique. Rachel Johnson avait huit ans. Elle est partie avec ses parents et sa sœur, Kate. D’une autre maison est sortie Annie Gillies, veuve, avec deux filles. La troisième, Mary, était morte le mois précédent.
+À huit heures du matin, le 29 août 1930, les 36 habitants de St. Kilda ont quitté l’île sur un navire de la Marine britannique. Rachel avait huit ans. Elle est partie avec ses parents et sa sœur, Kate. D’une autre maison est sortie Annie Gillies, veuve, avec deux filles. La troisième, Mary, était morte le mois précédent.
 
-St. Kilda est à 64 kilomètres des autres îles d’Écosse. Sur la carte, c’est peu. En mer, non : sur 900 jours de relevés, à partir de 1957, 212 ont connu un coup de vent. On vivait d’oiseaux, d’œufs et de moutons, et la nourriture séchait dans des cabanes de pierre que le vent traverse. Les plumes et l’huile d’oiseau payaient une bonne part du loyer.
+St. Kilda est à 64 kilomètres des autres îles d’Écosse. Sur la carte, c’est peu. En mer, non : sur quelque 900 jours de relevés, à partir de 1957, 212 ont connu un coup de vent. On vivait d’oiseaux, d’œufs et de moutons, et la nourriture séchait dans des cabanes de pierre que le vent traverse. Les plumes et l’huile d’oiseau payaient une bonne part du loyer.
 
 Pour appeler à l’aide, on mettait une lettre dans un petit bateau de bois et on le confiait au courant. En 1885, alors que l’île avait faim, Alexander Ferguson, 14 ans, en a lancé cinq. La coutume est restée. Un petit bateau lancé en 2010 a été retrouvé en Norvège dix ans plus tard.
 
 Personne ne les a chassés. Le 10 mai 1930, 20 habitants ont signé une demande de départ. Le nombre d’hommes baissait depuis des années, et plusieurs allaient partir. Le West Highland Museum raconte qu’ils ont laissé dans chaque maison une Bible ouverte et un petit tas d’avoine.
 
-Depuis 2015, environ 5 000 visiteurs s’y rendent chaque année. Rachel est morte en 2016, à 93 ans. C’était la dernière personne encore en vie née à St. Kilda.
+Depuis 2015, environ 5 000 visiteurs s’y rendent chaque année. Rachel Johnson, de son nom d’épouse, est morte en 2016, à 93 ans. C’était la dernière personne encore en vie née à St. Kilda.
 
 [INFOGRÁFICO 7: moradores]
 
@@ -166,11 +166,11 @@ Depuis 2015, environ 5 000 visiteurs s’y rendent chaque année. Rachel est m
 
 *Trindade, Saint-Pierre-et-Saint-Paul*
 
-Monsieur Libório était un âne. Sur l’île de Trindade, raconte la Marine, il aidait à tirer la *cabrita*, le radeau qui portait la cargaison du navire à la plage. Il a appris ce que voulait dire le coup de sifflet du navire qui jette l’ancre. Dès qu’il l’entendait, il filait dans la montagne, et la garnison devait aller le chercher.
+Monsieur Libório était un âne. Sur l’île de Trindade, raconte la Marine brésilienne, il aidait à tirer la *cabrita*, le radeau qui portait la cargaison du navire à la plage. Il a appris ce que voulait dire le coup de sifflet du navire qui jette l’ancre. Dès qu’il l’entendait, il filait vers les hauteurs, et la garnison devait aller le chercher.
 
 Trindade appartient à la commune de Vitória, à 1 140 kilomètres de là. Le navire met environ trois jours et demi et vient tous les deux mois. Environ 36 militaires se relaient sur l’île, avec des chercheurs. Les touristes n’y ont pas accès. Les plages accueillent, en moyenne, 3 600 nids de tortues vertes par saison, les trois quarts du total du pays.
 
-Saint-Pierre-et-Saint-Paul est encore plus petit : des rochers qui, réunis, font à peu près deux terrains de football, presque sans plantes et sans eau douce, à un millier de kilomètres de Natal. Dans la station, qui date de 1998, vivent jusqu’à quatre chercheurs, relevés tous les 15 jours. En juin 2006, la mer a brisé les murs et détruit l’intérieur de la maison. Les chercheurs sont montés près du phare et ont parlé par radio avec le bateau jusqu’à ce que la vague retombe. Personne n’a été blessé.
+Saint-Pierre-et-Saint-Paul est encore plus petit : des rochers qui, réunis, font à peu près deux terrains de football, presque sans plantes et sans eau douce, à un millier de kilomètres de Natal. Dans la station, qui date de 1998, vivent jusqu’à quatre chercheurs, relevés tous les 15 jours. En juin 2006, la mer a brisé les murs et détruit l’intérieur de la maison. L’équipe est montée près du phare et a parlé par radio avec le bateau jusqu’à ce que la vague retombe. Personne n’a été blessé.
 
 Il y a une raison d’insister. Selon la Convention sur le droit de la mer, un rocher qui ne peut faire vivre ni habitants ni économie propre ne donne pas droit à une zone économique. Avec des gens sur place, le Brésil compte 450 000 kilomètres carrés d’océan tout autour.
 
@@ -180,7 +180,7 @@ Il y a une raison d’insister. Selon la Convention sur le droit de la mer, un r
 
 ## Où était le bout du monde
 
-Avant toutes ces mesures, le bout du monde était un bord, et ce bord s’est déplacé. Chaque repère de cette frise est la limite de ceux qui dessinaient la carte. Pour plusieurs d’entre eux, des gens vivaient déjà de l’autre côté.
+Avant toutes ces mesures, le bout du monde était un bord, et ce bord s’est déplacé. Chaque repère de cette frise est la limite de ceux qui dessinaient la carte. Dans plusieurs cas, des gens vivaient déjà de l’autre côté.
 
 [INFOGRÁFICO 9: tempo]
 
@@ -190,7 +190,7 @@ En octobre 1961, un volcan s’est ouvert à côté du village de Tristan da Cun
 
 Résultat : 148 voix contre 5 pour le retour.
 
-Choumakhov avait sa berge sur la Léna, les Havasupai ont le plateau qu’ils ont récupéré et, à Tristan, les pommes de terre attendent dans le même champ. Aucun d’eux n’habite au bout de quoi que ce soit. Vu du village, à une semaine de mer, le coin le plus reculé de la planète, c’est ici, là où quelqu’un lit un reportage sur eux. Pour ceux qui vivent là-bas, le bout du monde, c’est nous.
+Choumakhov avait sa berge sur la Léna, les Havasupai ont récupéré une partie du plateau et, à Tristan, les pommes de terre attendent dans le même champ. Aucun d’eux n’habite au bout de quoi que ce soit. Vu du village, à une semaine de mer, le coin le plus reculé de la planète, c’est ici, là où quelqu’un lit un reportage sur eux. Pour ceux qui vivent là-bas, le bout du monde, c’est nous.
 
 <!-- corpo:fim -->
 
@@ -209,12 +209,12 @@ Choumakhov avait sa berge sur la Léna, les Havasupai ont le plateau qu’ils on
 - **Combien d’habitants :** 1,43 million à Hawaï (2025) et 4 800 à Rapa Nui (recensement de 2024).
 
 ### FICHA 3
-- **Comment y aller :** à Supai, par 13 km de sentier, à dos de mule ou en hélicoptère, avec une réservation auprès de la tribu et sans aller-retour dans la journée. À Medog, par la route ; les étrangers ne peuvent pas s’y rendre, selon une agence : vérifiez avant. Au Pico da Neblina, uniquement par le projet Yaripo, des Yanomami, avec un voyagiste agréé par l’ICMBio et accepté par eux.
+- **Comment y aller :** à Supai, par 13 km de sentier, à dos de mule ou en hélicoptère, avec une réservation auprès des Havasupai et sans aller-retour dans la journée. À Medog, par la route ; les étrangers ne peuvent pas s’y rendre, selon une agence : vérifiez avant. Au Pico da Neblina, uniquement par le projet Yaripo, des Yanomami, avec un voyagiste agréé par l’ICMBio et accepté par eux.
 - **Ce qu’on y trouve :** des cascades bleues à Supai ; de la neige à la forêt en quelques dizaines de kilomètres à Medog ; la forêt, le fleuve et le froid de la montagne au Yaripo.
-- **Attention :** à Supai, crues soudaines : le 22 août 2024, le ruisseau est monté de plus de 2 mètres en 15 minutes, et une visiteuse est morte dans le canyon. Au Yaripo, paludisme, orpaillage illégal et secours lents à venir. On n’entre en terre indigène qu’avec une autorisation individuelle.
+- **Attention :** à Supai, crues soudaines : le 22 août 2024, le ruisseau est monté de plus de 2 mètres en 15 minutes, et une visiteuse est morte dans le canyon. Au Yaripo, paludisme, orpaillage illégal et secours lents à venir. On n’entre en terre indigène qu’avec une autorisation individuelle.
 
 ### FICHA 4
-- **Comment y aller :** à Oïmiakon, 2 jours de route depuis Iakoutsk. À la Terre François-Joseph, uniquement en bateau, l’été, avec une autorisation. Dans les deux cas, vérifiez auprès des autorités. À Ittoqqortoormiit, 2 h 15 d’avion depuis Akureyri ou 1 h 45 depuis Reykjavík, en Islande, un vol par semaine de chaque ville, puis l’hélicoptère, si le temps le permet. À Concordia, uniquement les équipes de recherche : 4 heures d’avion depuis la côte, ou de 10 à 15 jours en tracteur.
+- **Comment y aller :** à Oïmiakon, 2 jours de route depuis Iakoutsk. À la Terre François-Joseph, uniquement en bateau, l’été, avec une autorisation. Lisez d’abord l’avertissement sur la Russie. À Ittoqqortoormiit, 2 h 15 d’avion depuis Akureyri ou 1 h 45 depuis Reykjavík, en Islande, un vol par semaine de chaque ville, puis l’hélicoptère, si le temps le permet. À Concordia, uniquement les équipes de recherche : 4 heures d’avion depuis la côte, ou de 10 à 15 jours en tracteur.
 - **Ce qu’on y trouve :** la nuit polaire, des ours, de la glace mince, des villages qui chassent pour se nourrir. À Concordia, pas un animal.
 - **Attention :** le plus grand risque, c’est le transport qui ne vient pas. Ittoqqortoormiit a un petit magasin. Avant de partir, demandez au village ce qu’il faut emporter.
 
@@ -226,26 +226,26 @@ Choumakhov avait sa berge sur la Léna, les Havasupai ont le plateau qu’ils on
 
 ### FICHA 7
 - **Comment y aller :** à Ushuaia, en avion, par la route ou en bateau. À l’île des États, uniquement par la mer et avec une autorisation : c’est une réserve naturelle, et le gouvernement national dit qu’elle ne se visite pas aujourd’hui. Vérifiez auprès du secrétariat à l’Environnement de la Terre de Feu. À Puerto Williams, en avion depuis Punta Arenas ou en ferry, plus d’un jour ; vérifiez les horaires. Au cap Finisterre et au cap Nord, par la route.
-- **Ce qu’on y trouve :** des fjords, de la forêt, des manchots, la réplique du phare et, dans la baie, au moins 21 épaves de navires.
+- **Ce qu’on y trouve :** des fjords, de la forêt, des manchots, la réplique du phare et, dans la même baie, au moins 21 épaves de navires.
 - **Attention :** le vent et le courant du détroit de Le Maire ne pardonnent pas aux petits bateaux.
 
 ### FICHA 8
 - **Comment y aller :** en bateau, en excursion d’une journée ou en croisière, quand la mer le permet. Mieux vaut prévoir quelques jours de marge.
-- **Ce qu’on y trouve :** environ 1 400 *cleits*, les cabanes de pierre, la rue aux maisons vides, des falaises et des oiseaux. Des équipes y travaillent, sans habitants permanents.
-- **Attention :** grippe aviaire : passez sur le tapis désinfectant et ne touchez ni aux oiseaux, ni aux plumes, ni aux œufs. À cause d’un glissement de terrain en 2025, il est demandé d’éviter le Conachair : vérifiez avant.
+- **Ce qu’on y trouve :** environ 1 400 *cleits*, les cabanes de pierre, la rue aux maisons vides, des falaises et des oiseaux. Des équipes y travaillent, mais il n’y a pas d’habitants permanents.
+- **Attention :** grippe aviaire : passez sur le tapis désinfectant et ne touchez ni aux oiseaux, ni aux plumes, ni aux œufs. À cause d’un glissement de terrain en 2025, il est demandé d’éviter le mont Conachair : vérifiez avant.
 
 ### FICHA 9
-- **Comment y aller :** uniquement en mission de la Marine ou dans le cadre d’un projet de recherche approuvé. À Saint-Pierre-et-Saint-Paul, en bateau depuis Natal, après une formation à la survie en mer.
+- **Comment y aller :** uniquement en mission de la Marine brésilienne ou dans le cadre d’un projet de recherche approuvé. À Saint-Pierre-et-Saint-Paul, en bateau depuis Natal, après une formation à la survie en mer.
 - **Ce qu’on y trouve :** à Trindade, un volcan ancien, de l’eau courante et des tortues. À Saint-Pierre-et-Saint-Paul, de la roche, la mer et des tremblements de terre. Le chantier d’une nouvelle station a commencé en décembre 2025 et se poursuivait en juin 2026.
-- **Attention :** à Trindade, les touristes n’ont pas accès à l’île. À Saint-Pierre-et-Saint-Paul, nous n’avons pas trouvé de tourisme officiel : vérifiez la règle auprès de la Marine et de l’ICMBio.
+- **Attention :** à Trindade, les touristes n’ont pas accès à l’île. À Saint-Pierre-et-Saint-Paul, nous n’avons pas trouvé de tourisme officiel : vérifiez la règle auprès de la Marine brésilienne et de l’ICMBio.
 
 ## Avertissements
 
 ### AVISO russia
-**Avant de rêver de la Iakoutie ou de la Terre François-Joseph.** Des avis officiels déconseillent les voyages en Russie. Les États-Unis sont au niveau 4, « ne pas voyager » (29/12/2025), et le Royaume-Uni déconseille tout voyage dans le pays (1/12/2026). Pour l’avis destiné aux Brésiliens, consultez le Portail consulaire du ministère brésilien des Affaires étrangères. Ce reportage raconte la vie et l’histoire de ces lieux et ne recommande pas de s’y rendre en ce moment.
+**Avant de rêver de la Iakoutie ou de la Terre François-Joseph.** Des avis officiels déconseillent les voyages en Russie. Les États-Unis sont au niveau 4, « ne pas voyager » (29/12/2025), et le Royaume-Uni déconseille tout voyage dans le pays (1er/12/2026). Consultez l’avis officiel de votre pays. Ce reportage raconte la vie et l’histoire de ces lieux et ne recommande pas de s’y rendre en ce moment.
 
 ### AQUI NÃO VAMOS
-**Ici, nous n’allons pas.** Entrer en terre indigène exige une autorisation, et une maladie venue de chez nous peut tuer ceux qui y vivent. La WAS ne publie ni emplacement, ni itinéraire, ni image de peuples isolés, et vous demande de ne pas en publier non plus.
+**Nous n’y allons pas.** Entrer en terre indigène exige une autorisation, et une maladie venue de chez nous peut tuer ceux qui y vivent. La WAS ne publie ni emplacement, ni itinéraire, ni image de peuples isolés, et vous demande de ne pas en publier non plus.
 
 ## Légendes des photos (suggestions ; aucune photo n’a été vue)
 - **COUVERTURE :** le village d’Edinburgh of the Seven Seas, à Tristan da Cunha, entre le volcan et la mer.
@@ -261,13 +261,13 @@ Choumakhov avait sa berge sur la Léna, les Havasupai ont le plateau qu’ils on
 - **FIN :** les champs de pommes de terre de Tristan da Cunha.
 
 ### Partir à l’aventure de façon responsable
-La WAS est une porte d’entrée, et ce reportage n’est pas un itinéraire. Dans un lieu isolé, les secours tardent ou ne viennent pas. Avant tout voyage, vérifiez les règles, la météo et la sécurité auprès des autorités locales, de guides et d’agences agréées, lisez les avis du ministère brésilien des Affaires étrangères et prenez une assurance qui couvre les secours. En terre indigène, on n’entre qu’avec une autorisation. Les règles, les prix et les horaires changent. À partir d’ici, c’est à vous de chercher l’information la plus récente.
+La WAS est une porte d’entrée, et ce reportage n’est pas un itinéraire. Dans un lieu isolé, les secours tardent ou ne viennent pas. Avant tout voyage, vérifiez les règles, la météo et la sécurité auprès des autorités locales, de guides et d’agences agréées, lisez les avis officiels de votre pays et prenez une assurance qui couvre les secours. En terre indigène, on n’entre qu’avec une autorisation. Les règles, les prix et les horaires changent. À partir d’ici, c’est à vous de chercher l’information la plus récente.
 
 ### À lire aussi
 - [Galerie : Mike O’Shea, explorateur polaire](/galerias/mike-oshea-explorador-polar)
 - [Ushuaia](/destinations/ushuaia) et [cap Horn](/destinations/cape-horn)
 - [Svalbard](/destinations/svalbard)
-- [Pitcairn et la baie de Bounty](/destinations/bounty-bay-pitcairn)
+- [Pitcairn et la baie de la Bounty](/destinations/bounty-bay-pitcairn)
 - [Rapa Nui et le hasard de Roggeveen](/accidental-discoveries/easter-island-roggeveen)
 - [Antarctique](/world/antarctica)
 
@@ -307,6 +307,7 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 - [Ministère des Travaux publics du Chili](https://dop.mop.gob.cl/uploads/sites/7/2025/04/Presentacion-Reunion-Entrega-de-Informacion-completa.pdf)
 - [Bibliothèque du Congrès du Chili, recensement de 2024](https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=5201)
 - [24 Horas, la réouverture de Rapa Nui](https://www.24horas.cl/regiones/zona-centro/valparaiso/el-emotivo-regreso-de-los-vuelos-turisticos-a-rapa-nui-tras-dos-ano-pandemia)
+- [Airport Overview, San Francisco à Honolulu](https://www.airportoverview.com/routes/SFO/HNL)
 
 **Chapitre 3**
 - [Smithsonian, Mules still deliver mail in the Grand Canyon](https://www.si.edu/stories/mules-still-deliver-mail-grand-canyon)
@@ -321,6 +322,8 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 - [Tibet Vista (agence)](https://www.tibettravel.org/tibet-travel-guide/motuo-tibet.html)
 - [ICMBio, avis d’agrément 023144826](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf)
 - [ICMBio, annexe III de l’avis](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_022546164_Anexo_III.pdf)
+- [ICMBio, plan d’affaires du Yaripo](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy4_of_Entrega_Plano_de_Negocios.pdf)
+- [Ministère de la Santé du Brésil, bulletin 9](https://www.gov.br/saude/pt-br/composicao/svsa/coes/coe-yanomami/informes/missao-yanomami-informe-09.pdf)
 - [IBGE, altitudes de sept points culminants](https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/15744-geosciences-ibge-revises-altitudes-of-seven-highest-peaks.html?lang=en-GB)
 - [Catraca Livre, avec Vivalá](https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/)
 - [Portal Amazônia](https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/)
@@ -331,7 +334,7 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 **Chapitre 4**
 - [Organisation météorologique mondiale](https://wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record)
 - [Organisation météorologique mondiale, carte des extrêmes](https://wmo.int/ru/asu-map?map=Temp_020)
-- [National Geographic, la vie dans le froid de Sibérie](https://www.nationalgeographic.com/adventure/article/life-is-a-chilling-challenge-in-subzero-siberia)
+- [The National, les lieux les plus froids](https://thenationalnews.com/travel/destinations/2023/01/17/the-coldest-places-on-earth-from-a-siberian-village-to-the-wilds-of-antarctica)
 - [Russian Journal of Theriology, 2026 (musées russes)](https://zmmu.msu.ru/rjt/articles/ther25_1_083-093.pdf)
 - [Atlas Obscura](https://atlasobscura.com/articles/terrible-mammoth-drawing-naturalists)
 - [Institut polaire russe (AARI), n° 34](https://data.aari.ru/publicat/rpr/sources/34/RPR-34el_l_54-54.pdf)
@@ -371,7 +374,7 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 - [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)
 - [Agência Pública, hommage des Kanamari](https://apublica.org/?p=102269)
 - [Gouvernement de l’Inde, Sentinelles](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
-- [Gouvernement fédéral, entrée en terre indigène](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
+- [Gouvernement fédéral du Brésil, entrée en terre indigène](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
 
 **Chapitre 7**
 - [IPIEC, recensement de 2022 (INDEC), département d’Ushuaia](https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf)
@@ -406,19 +409,20 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 - [National Trust for Scotland, visite](https://www.nts.org.uk/visit/places/st-kilda/planning-your-visit)
 
 **Chapitre 9**
-- [Marine, O lado pitoresco da Marinha](https://www.marinha.mil.br/node/5859)
-- [Marine, SECIRM, Trindade](https://www.marinha.mil.br/secirm/pt-br/node/592)
+- [Marine brésilienne, O lado pitoresco da Marinha](https://www.marinha.mil.br/node/5859)
+- [Marine brésilienne, SECIRM, Trindade](https://www.marinha.mil.br/secirm/pt-br/node/592)
 - [InfoCIRM, tortues](https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/3853/3772/14341)
 - [CNPq, annexe IV, Protrindade](https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIVChamada392012PROTRINDADE.pdf)
 - [InfoCIRM, Trindade](https://portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/5100/4975/19071)
 - [InfoCIRM, Saint-Pierre-et-Saint-Paul](https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1779/1754/6474)
 - [CNPq, annexe II, Proarquipélago](https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf)
 - [InfoCIRM, la vague](https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1962/1926/7115)
-- [Marine, les 28 ans de la station](https://www.marinha.mil.br/secirm/pt-br/node/861)
-- [Marine, début de la nouvelle station](https://www.marinha.mil.br/secirm/pt-br/assuntos/noticias/noticias-psrm/2025/12/marinha-e-ufes-dao-inicio-construcao-da-nova-estacao)
+- [UFES, mémoire sur la nouvelle station](https://lpp.ufes.br/sites/lpp.ufes.br/files/field/anexo/cp084834red.pdf)
+- [Marine brésilienne, les 28 ans de la station](https://www.marinha.mil.br/secirm/pt-br/node/861)
+- [Marine brésilienne, début de la nouvelle station](https://www.marinha.mil.br/secirm/pt-br/assuntos/noticias/noticias-psrm/2025/12/marinha-e-ufes-dao-inicio-construcao-da-nova-estacao)
 - [ONU, étude sur le régime des îles](https://www.un.org/Depts/los/doalos_publications/publicationstexts/E_87_V_11_e.pdf)
-- [Marine, PROTRINDADE](https://www.marinha.mil.br/secirm/pt-br/node/582)
-- [Marine, PROILHAS](https://www.marinha.mil.br/secirm/pt-br/node/22)
+- [Marine brésilienne, PROTRINDADE](https://www.marinha.mil.br/secirm/pt-br/node/582)
+- [Marine brésilienne, PROILHAS](https://www.marinha.mil.br/secirm/pt-br/node/22)
 
 **Frise chronologique**
 - [Center for Hellenic Studies, Harvard](https://www-current.chs.harvard.edu/?p=228021)

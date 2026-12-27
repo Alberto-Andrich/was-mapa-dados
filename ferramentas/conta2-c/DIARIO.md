@@ -23,7 +23,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | jessop | B | enviado (RETORNO-4) |
 | fim-do-mundo: fontes A, B, C, D | P2 | conferidas |
 | fim-do-mundo: texto v2 em português | P2 | pronto |
-| fim-do-mundo: en, es, fr | P2 | em tradução |
+| fim-do-mundo: en, es, fr | P2 | pronto (RETORNO-5) |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -119,3 +119,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h58: fim-do-mundo: segunda leitura do português feita por outro assistente (LEITURA-PT.md, 20 pontos). Aceitos 19 deles e mais um acerto ("tonel"); o ano da onda de 2006 foi confirmado na UFES. Texto v2 final: 2.995 palavras. Mudanças para as traduções em MUDANCAS-PT.md.
 - 27/12 14h58: links das páginas que podem descrever o lugar de povos isolados tirados de CONFERENCIA.md e das partes. Eles continuam nos arquivos da Conta 1 e no histórico: aviso no retorno.
 - 27/12 14h58: traduções em inglês e espanhol entregues; francês no fim. Agora cada língua é lida por outro assistente.
+- 27/12 15h02: fim-do-mundo: inglês, espanhol e francês prontos. Traduziu um assistente por língua; leu outro (LEITURA-EN, -ES, -FR). Conferido por script: mesmos 164 links, mesmas marcas e títulos, nenhum travessão, JSON com as mesmas chaves. textos-en/es/fr juntados em info/textos.json. mapa.json acertado conforme as leituras.
+- 27/12 15h02: decisão: nas traduções, o aviso da Rússia e o "Aventure-se" mandam o leitor ao governo do país dele, e não ao Itamaraty.
+- 27/12 15h02: gera.py rodado fora do repositório nas quatro línguas: 36 peças, nada passa da tela.
+- **Pedidos para a Conta 1** (27/12 15h02): gera.py, linha 82, o "a" fixo entre dois números; links de povos isolados nos arquivos e no histórico. Ver RETORNO-5.md.
+- 27/12 15h02: RETORNO-5.md escrito. PROMPT-2 terminado. Parado até o Alberto mandar.
