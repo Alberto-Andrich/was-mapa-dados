@@ -1,0 +1,71 @@
+{
+ "collection_id": "6b2d948b7ca861adf8e627fd",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Scott falhou por erro ou por azar?",
+     "slug": "scott-south-pole-error-or-bad-luck"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quem achou a nascente do Nilo?",
+     "slug": "who-found-the-source-of-the-nile"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quem “descobriu” Machu Picchu?",
+     "slug": "who-discovered-machu-picchu"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Darwin ou Wallace: de quem foi a ideia da evolução?",
+     "slug": "darwin-or-wallace-evolution"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quem completou a primeira volta ao mundo: Elcano ou Enrique?",
+     "slug": "first-around-the-world-elcano-or-enrique"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "O mapa de Piri Reis mostra a Antártica?",
+     "slug": "piri-reis-map-antarctica"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Bartolomeu de Gusmão voou em 1709?",
+     "slug": "did-bartolomeu-de-gusmao-fly-1709"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Cesare Maestri subiu o Cerro Torre em 1959?",
+     "slug": "did-maestri-climb-cerro-torre-1959"
+    }
+   }
+  ]
+ }
+}

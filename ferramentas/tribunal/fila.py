@@ -14,7 +14,7 @@ def modulo(n,c):
 SER=modulo('series_monta',R+'/ferramentas/series/monta.py')   # línguas, endereços e assinatura iguais aos das duas séries
 L,LOC,PRE,W,esc=SER.L,SER.LOC,SER.PRE,SER.W,SER.esc
 PUB='2026-12-24'   # data dos 6 primeiros casos; os novos vão em PUBS
-PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti')}
+PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti','scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre')}
 def pub(n): return PUBS.get(n,PUB)
 # data de publicação; caso revisto depois: ATUAL[caso]='2027-..'
 ATUAL={}   # os minutos de atualizado-em seguem a ordem de CASOS: a entrada mostra o mais novo primeiro e, no mesmo dia, essa ordem (Brasil abre)

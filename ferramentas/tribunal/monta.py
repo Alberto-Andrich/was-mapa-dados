@@ -7,7 +7,8 @@ R=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,R)
 from nomes_fontes import tr,T
 from casos._base import fr,L
 N='\u00a0'
-CASOS=['brasil','colombo','polo','everest','marcopolo','voo','vinland','cabral','antartica1820','bonatti']
+CASOS=['brasil','colombo','polo','everest','marcopolo','voo','vinland','cabral','antartica1820','bonatti',
+ 'scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre']   # só acrescentar no fim: a posição dá o minuto de atualizado-em (até 60 casos)
 SERIE={'pt':'O Tribunal da História','en':'The Court of History','es':'El Tribunal de la Historia','fr':'Le Tribunal de l’Histoire'}
 SUB={'pt':'Quem tem razão?','en':'Who’s Right?','es':'¿Quién tiene razón?','fr':'Qui a raison'+N+'?'}
 PARTES={'pt':['O caso','As versões','As provas','Onde a balança está hoje','O julgamento continua'],'en':['The case','The versions','The evidence','Where the scales stand today','The trial goes on'],
@@ -31,9 +32,10 @@ def consulta(d,l):
     return CON[l].format(f'{int(a)} {MES[l].split()[int(m)-1]} {y}')
 PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}
 IDX={i['p']:i for i in json.load(open(R+'/../../v1/busca/indice.json'))['itens']}
-def titulo(p,l):
+def titulo(p,l,curto=False):
     x=IDX[p]['l'].get(l) or IDX[p]['l']['pt']; t=x[2] or x[0]
-    return re.split(r' \| | · Lit',t)[0].strip()
+    t=re.split(r' \| | · Lit',t)[0].strip()
+    return t.split(' — ')[0] if curto else t   # 'titulo_curto':True no caso: sem o que vem depois do travessão
 def corpo(d,l):
     p=lambda x:x.replace('href="/','href="'+PRE[l]+'/')
     h='<div class="dw-wrap">'
@@ -43,7 +45,7 @@ def corpo(d,l):
         elif t=='n': h+=f'<div class="ds-note">{p(x)}</div>'
         elif t=='l': h+='<ul class="ds-list">'+''.join(f'<li>{p(i)}</li>' for i in x)+'</ul>'
         else: h+=f'<p class="dw-p">{p(x)}</p>'
-    h+=f'<div class="ds-note">{FIM[l]}</div><h2 class="dw-h2">{VEJA[l]}</h2><ul class="ds-list">'+''.join(f'<li><a href="{PRE[l]}{k}" class="dw-link">{titulo(k,l)}</a></li>' for k in d['ligacoes'])+'</ul>'
+    h+=f'<div class="ds-note">{FIM[l]}</div><h2 class="dw-h2">{VEJA[l]}</h2><ul class="ds-list">'+''.join(f'<li><a href="{PRE[l]}{k}" class="dw-link">{titulo(k,l,d.get('titulo_curto'))}</a></li>' for k in d['ligacoes'])+'</ul>'
     lados=[]
     for _,_,z in d['fontes']:
         if z not in lados: lados.append(z)
