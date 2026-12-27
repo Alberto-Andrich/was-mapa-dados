@@ -1,5 +1,5 @@
 # Próxima versão do Mapa da aventura: lista exata de trocas (27/12/2026)
-**Nada daqui foi aplicado.** São duas coisas para a mesma versão: (A) o ponto de Bellingshausen e (B) o lugar do resgate do Tegetthoff.
+**Feito em 27/12/2026, falta enviar:** ver `ferramentas/mapa-tegetthoff-2026-12-27/resgate/LEIA.md`. Os mini-mapas ficaram na v148, destinos v92 e aventureiros v8. O texto abaixo é o pedido original. São duas coisas para a mesma versão: (A) o ponto de Bellingshausen e (B) o lugar do resgate do Tegetthoff.
 A `v111` lê `mapa-rotas-v3.json`, `mapa-paradas-v2.json`, `dados-v8-*`, `exploradores-2-*` e `exploradores-vida-2-*`. Se ela já estiver no ar, criar `mapa-rotas-v4`, `mapa-paradas-v3` e `mapa-aventura-v112`. Se ainda não estiver, ver com quem cuida dela se dá para refazer a v3 e a v2.
 
 ## A. Bellingshausen

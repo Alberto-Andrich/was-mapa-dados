@@ -8715,22 +8715,22 @@
    "lon": -2.3,
    "lat": -69.4,
    "nome": {
-    "pt": "Costa da Antártida: primeira vista",
-    "en": "Antarctic coast: first sighting",
-    "es": "Costa de la Antártida: primer avistamiento",
-    "fr": "Côte de l’Antarctique : première vue"
+    "pt": "Costa da Antártida",
+    "en": "Antarctic coast",
+    "es": "Costa de la Antártida",
+    "fr": "Côte de l’Antarctique"
    },
    "data": {
-    "pt": "28 jan. 1820",
-    "en": "28 Jan. 1820",
-    "es": "28 ene. 1820",
-    "fr": "28 janv. 1820"
+    "pt": "27 jan. 1820",
+    "en": "27 Jan. 1820",
+    "es": "27 ene. 1820",
+    "fr": "27 janv. 1820"
    },
    "texto": {
-    "pt": "Em 28 de janeiro de 1820 os russos avistaram uma barreira de gelo sólido no que hoje é a plataforma Fimbul.",
-    "en": "On 28 January 1820 the Russians sighted a wall of solid ice at what is now the Fimbul Ice Shelf.",
-    "es": "El 28 de enero de 1820 los rusos avistaron una barrera de hielo sólido en lo que hoy es la plataforma Fimbul.",
-    "fr": "Le 28 janvier 1820, les Russes aperçurent une barrière de glace compacte à l’emplacement de l’actuelle plate-forme Fimbul."
+    "pt": "Em 27 de janeiro de 1820 (28, na data comemorada na Rússia) os russos avistaram muito gelo no que hoje é a plataforma Fimbul.",
+    "en": "On 27 January 1820 (the 28th, the date marked in Russia) the Russians sighted a great deal of ice at what is now the Fimbul Ice Shelf.",
+    "es": "El 27 de enero de 1820 (el 28, en la fecha que celebra Rusia) los rusos avistaron mucho hielo en lo que hoy es la plataforma Fimbul.",
+    "fr": "Le 27 janvier 1820 (le 28, à la date que retient la Russie), les Russes aperçurent beaucoup de glace à l’emplacement de l’actuelle plate-forme Fimbul."
    }
   },
   {
@@ -17368,8 +17368,8 @@
    }
   },
   {
-   "lon": 52.6,
-   "lat": 73.3,
+   "lon": 52.4,
+   "lat": 72.71,
    "nome": {
     "pt": "Nova Zembla: o resgate",
     "en": "Novaya Zemlya: the rescue",

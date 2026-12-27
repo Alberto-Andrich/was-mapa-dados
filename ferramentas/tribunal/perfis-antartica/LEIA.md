@@ -6,7 +6,7 @@
 | `verifica.py <leitura> <fila>` | aplica a fila sobre a leitura do CMS e confere |
 | `dados_v1.py mostrar, aplicar ou desfazer` | Neste dia, Linha do tempo e globo. **Já aplicado em v1/** |
 | `confere_dados.py [commit]` | compara v1/ com um commit. Depois do envio, passar o commit de antes |
-| `gerar_minis.py [conferir]` | mini-mapa v148, destinos v92, aventureiros v8 |
+| `gerar_minis.py [conferir]` | mini-mapa v148, destinos v92, aventureiros v8 (com o resgate do Tegetthoff) |
 | `OUTROS-LUGARES.md` | a lista de onde saiu tudo |
 | `PROXIMA-VERSAO-MAPA.md` | o que ficou para o Mapa da aventura |
 
