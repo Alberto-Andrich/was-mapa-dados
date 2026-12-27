@@ -1,0 +1,102 @@
+{
+ "home": {
+  "location": "footer",
+  "content": "<script id=\"was-leves-js\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-leves-1.0.0.js\" integrity=\"sha384-tcFC6emB3X4JhEA6Io9j/RRfb7M1S/4FuJ7GFqMbZg1sfsayQKz6Y9uinsXC7XzC\" crossorigin=\"anonymous\"></script>\n<script id=\"was-rodizio-home-js\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/home/rodizio-capas-2.3.0.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-galerias-1.0.2.js\" integrity=\"sha384-WL11yHYkRNkt/805lbE7Vo9egpkccM6wEv77CaiQ1wMONQilknI8plM2a2bRlF7F\" crossorigin=\"anonymous\"></script>\n<script id=\"was-destinos-atlas-js\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/home/destinos-atlas-1.0.40.js\"></script>\n<script id=\"was-livros-home-js\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/home/livros-home-1.0.4.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasidiomascss-1.0.0.js\" integrity=\"sha384-GkoAMtSYd9koHyRMLSheyNInAwtHeiF0bpSBKA5ugPt3e4EV0Ujbbx5wCYWisVgj\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasidiomas-1.0.2.js\" integrity=\"sha384-ycg4SECu4EpVhq6jSCSZDz1FcocIEAp0Bw355NqT55HYRySWRDlG/VVzN4GFFLmg\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.5.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/recordes/recordes-1.0.3.js\" defer></script>\n<script id=\"was-home-fr-js\" src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/home-fr-1.1.0.js\" integrity=\"sha384-T9LwCK308YalfdU+ekrXg3M4hf25mliM2S6nJh1owSbUI7LBDWdtrnUV599td354\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/alerta/alerta-was-1.0.1.js\" defer></script>"
+ },
+ "homescripts": {
+  "scripts": [
+   {
+    "id": "homeregistrados",
+    "displayName": "homeregistrados",
+    "version": "1.0.1",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "gehomerodizio5",
+    "displayName": "GEHomeRodizio5",
+    "version": "2.2.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "seriehome",
+    "displayName": "seriehome",
+    "version": "1.2.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "alertawas117",
+    "displayName": "AlertaWAS117",
+    "version": "1.1.7",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "wasradarhome9",
+    "displayName": "wasradarhome9",
+    "version": "1.0.14",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "wasplantaohome",
+    "displayName": "wasplantaohome",
+    "version": "1.0.9",
+    "location": "footer",
+    "attributes": {}
+   }
+  ],
+  "lastUpdated": "2026-12-27T01:48:12.568Z",
+  "createdOn": "2026-11-26T16:29:32.260Z"
+ },
+ "mapa": {
+  "location": "footer",
+  "content": "<script src=\"https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.js\"></script>\n<!-- 12/12 Tutoriais do Mapa da aventura (geográfico e cronológico): TEM de vir antes do mapa-aventura (desliga o tutorial antigo do v92). 2.0.1: mais de 10 mil lugares. Desfazer: voltar para 2.0.0. LEIA: v1/tutorial/LEIA.md -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/tutorial/mapa-tutorial-2.0.1.js\"></script>\n<!-- 26/12 v109: = v108 com a frase do Salar de Uyuni. Desfazer: voltar para mapa-aventura-v108.js. LEIA: ferramentas/sobras-2026-12-26/LEIA.md -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mapa-aventura/mapa-aventura-v109.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasespecies-1.0.2.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasfauna-1.0.6.js\"></script>\n<!-- 26/12 Mapa cronológico (Globo do Tempo) 1.8.6: = 1.8.5 com 4 textos corrigidos. Desfazer: voltar para globo-tempo-1.8.5.js. LEIA: v1/globo-tempo/LEIA.md -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/globo-tempo/globo-tempo-1.8.6.js\"></script>"
+ },
+ "umafoto": {
+  "location": "footer",
+  "content": "<!-- 26/12/2026: Uma foto, uma história. Cabeçalho e grade montados por v1/uma-foto/entrada-1.1.6.js (Worker). Ordem sorteada a cada visita; aviso no cartão dos trilhos. Desfazer: voltar para 1.1.5. -->\n<script defer src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/uma-foto/entrada-1.1.6.js\"></script>"
+ },
+ "aventureiros": {
+  "location": "footer",
+  "content": "<style>.av2-sub{box-sizing:border-box;padding-inline:20px}</style>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/perfil-livros-1.0.7.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-aventureiros-v5.js\" defer></script>"
+ },
+ "exploradores": {
+  "location": "footer",
+  "content": "<style>html[data-tema=\"escuro\"] .dw-alt .dw-tl-y{color:#ef5a48!important} html[data-tema=\"claro\"] .dw-alt .dw-cap{color:#4a5361!important}</style>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v144.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/sem-ampliar-1.0.0.js\" integrity=\"sha384-LjY6K0SC9GBgvUAVOAuIBBqHdsKGiCUeIK9POjFy4uBlCvOzWMrTYIFwPF752HNP\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/tpl-exploradores-1.0.0.js\" integrity=\"sha384-iJJCTKlB1AgRPda+bFu+XU/y3YNF6AB5bzf5rMtZ6uaONZr+83jnQBGUxPNrxKtw\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/links/links-perfis-1.0.0.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/perfil-livros-explorador-1.0.5.js\" defer></script>"
+ },
+ "destinos": {
+  "location": "footer",
+  "content": "<style>html[data-tema=\"escuro\"] .dw-tl-y{color:#ef5a48!important}.w-richtext>div>.dw-wrap{padding-top:60px}.w-richtext>div>.dw-wrap:last-of-type{padding-bottom:60px}</style>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-destinos-v88.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasespecies-1.0.2.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasguiafauna-1.2.2.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/tpl-destinos-1.0.0.js\" integrity=\"sha384-+8a5E+E/fsetQd27q7nVwMro5pz07hVSHCOopAK0/9Mkb87kZDRneRZoxvOCUQ8M\" crossorigin=\"anonymous\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/capas/capa-foco-1.0.6.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/links/links-perfis-1.0.0.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/textos/trocas-1.0.0.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/destinos/servicos-destino-1.0.4.js\" defer></script>"
+ },
+ "expedicoes": {
+  "location": "footer",
+  "content": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/wasexphistmapas-1.11.0.js\" integrity=\"sha384-Tr2/S7q12GFmc7KZJc8qHV6JRjL2Pk+ZpTUss16dze0nRQtKdM+RsUb5fyW3qRtT\" crossorigin=\"anonymous\"></script>\n<script>(function(){var M=window.WAS_EXP_MM||{},s=location.pathname.replace(/\\/+$/,'').split('/').pop(),c=M[s],f=document.querySelector('figure.dw-fig-map');if(c&&f&&!f.hasAttribute('data-mm'))f.setAttribute('data-mm',JSON.stringify(c))})();</script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v68.js\" defer></script>"
+ },
+ "nestedia": {
+  "location": "footer",
+  "content": "<!-- WAS · Página-calendário do \"Neste dia na aventura\" (/on-this-day) · 1.2.3 · 25/12/2026: barra de rolagem discreta. Desfazer: calendario-1.2.2.js. Versão v1.1 (código completo aqui no rodapé): backup-webflow/fotos-leves-home-2026-12-07/item3/on-this-day-footer-antes.html -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/neste-dia/calendario-1.2.3.js\"></script>\n"
+ },
+ "sitescripts": {
+  "scripts": [
+   {
+    "id": "siteregistrados",
+    "displayName": "siteregistrados",
+    "version": "1.0.2",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "waslegendas",
+    "displayName": "WASlegendas",
+    "version": "1.0.27",
+    "location": "footer",
+    "attributes": {}
+   }
+  ],
+  "lastUpdated": "2026-12-27T00:59:39.572Z",
+  "createdOn": "2026-11-26T18:03:15.962Z"
+ }
+}
