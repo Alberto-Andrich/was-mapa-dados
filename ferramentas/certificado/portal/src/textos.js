@@ -42,7 +42,7 @@ export const PORTAL = {
 export const ZAP = {
   pt: `Salve, [nome]! Tudo bem?
 
-A World Adventure Society está fechando sua primeira década, e eu não queria deixar este momento passar sem lhe agradecer. Ela existe porque você e tantos outros acreditaram nela, deram seu tempo, seu nome e sua amizade.
+A World Adventure Society está fechando sua primeira década, e eu não queria deixar este momento passar sem lhe agradecer. A WAS existe porque você e tantos outros acreditaram nela, deram seu tempo, seu nome e sua amizade.
 
 Por isso preparamos um certificado de gratidão em seu nome. Ele está guardado aqui, e você pode baixar quando quiser:
 [link]
@@ -57,7 +57,7 @@ Espero continuar contando com você nesta próxima década.
 Um Ano Novo de paz, saúde e boas aventuras para você e sua família! 🎆`,
   en: `Hi, [nome]! How are you?
 
-The World Adventure Society is closing its first decade, and I didn't want this moment to pass without thanking you. It exists because you and so many others believed in it and gave it your time, your name and your friendship.
+The World Adventure Society is closing its first decade, and I didn't want this moment to pass without thanking you. WAS exists because you and so many others believed in it and gave it your time, your name and your friendship.
 
 That is why we have prepared a certificate of gratitude in your name. It is waiting for you here, and you can download it whenever you like:
 [link]
@@ -72,7 +72,7 @@ I hope to keep counting on you in this next decade.
 Wishing you and your family a New Year of peace, health and great adventures! 🎆`,
   es: `¡Hola, [nome]! ¿Cómo estás?
 
-La World Adventure Society está cerrando su primera década, y no quería dejar pasar este momento sin darte las gracias. Existe porque tú y tantos otros creyeron en ella y le dieron su tiempo, su nombre y su amistad.
+La World Adventure Society está cerrando su primera década, y no quería dejar pasar este momento sin darte las gracias. La WAS existe porque tú y tantos otros creyeron en ella y le dieron su tiempo, su nombre y su amistad.
 
 Por eso preparamos un certificado de gratitud a tu nombre. Está guardado aquí, y puedes descargarlo cuando quieras:
 [link]
