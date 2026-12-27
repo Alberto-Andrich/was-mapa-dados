@@ -1,0 +1,7 @@
+# Thistlegorm, foto de abertura (26/12/2026). Formato do lote-05.txt: slug na linha, "C:" categorias do Commons, "B:" buscas (separadas por |).
+# NÃO está em consultas/ de propósito: lá dispara a busca. Antes de usar, ler "Como buscar" em OPCOES.md:
+# (1) o slug ss-thistlegorm não está em prioridade.json e o buscar_guias.py pula quem não está lá;
+# (2) o buscar_guias.py guarda no máximo 4 fotos da mesma série e autor, e a série do Diego Delso tem mais de 30. Para ver todas: consultas-buscar-commons.txt.
+ss-thistlegorm
+C: Thistlegorm (ship, 1940)
+B: Thistlegorm | Pecio SS Thistlegorm | Thistlegorm red sea | Thistlegorm wreck bow | Thistlegorm gun | Thistlegorm locomotive
