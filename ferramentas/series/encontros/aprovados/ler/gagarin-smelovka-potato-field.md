@@ -24,7 +24,7 @@ Era 12 de abril de 1961, perto de Smelovka, na região do Volga, na Rússia. Qua
 
 Rumiya contou essa cena muitas vezes depois de adulta. A avó começou a rezar. As duas correram. Só pararam quando ouviram o estranho falar russo. A voz saía abafada, como se viesse de dentro de um barril.
 
-“Mãe, sou dos nossos!”, gritou ele, pelo que Rumiya contou. A avó chegou perto e ajudou a soltar a trava apertada do capacete. Ofereceu o leite que tinha levado para o almoço. Ele agradeceu e perguntou onde havia um telefone.
+“Espere, mãe, sou dos nossos!”, gritou ele, pelo que Rumiya contou. A avó chegou perto e ajudou a soltar a trava apertada do capacete. Ofereceu o leite que tinha levado para o almoço. Ele agradeceu e perguntou onde havia um telefone.
 
 ### Quem vinha do céu
 
@@ -70,7 +70,7 @@ It was 12 April 1961, near Smelovka, in the Volga region of Russia. When the gir
 
 Rumiya told the story many times as an adult. Her grandmother began to pray. The two of them ran, and stopped only when they heard the stranger speak Russian. His voice was muffled, as if it came from inside a barrel.
 
-“Mother, I’m one of ours!” he shouted, as Rumiya told it. The grandmother came closer and helped undo the stiff catch on his helmet. She offered him the milk she had brought for lunch. He thanked her and asked where he could find a telephone.
+“Wait, mother, I’m one of your own!” he shouted, as Rumiya told it. The grandmother came closer and helped undo the stiff catch on his helmet. She offered him the milk she had brought for lunch. He thanked her and asked where he could find a telephone.
 
 ### The one from the sky
 
@@ -116,7 +116,7 @@ Era el 12 de abril de 1961, cerca de Smelovka, en la región del Volga, en Rusia
 
 Rumiya contó la escena muchas veces de adulta. La abuela se puso a rezar. Las dos echaron a correr y solo pararon cuando oyeron al extraño hablar en ruso. La voz sonaba ahogada, como si saliera de un barril.
 
-“¡Madre, soy de los nuestros!”, gritó él, según contó Rumiya. La abuela se acercó y le ayudó a soltar el cierre del casco, que estaba duro. Le ofreció la leche que llevaba para el almuerzo. Él dio las gracias y preguntó dónde había un teléfono.
+“¡Espere, madre, soy de los nuestros!”, gritó él, según contó Rumiya. La abuela se acercó y le ayudó a soltar el cierre del casco, que estaba duro. Le ofreció la leche que llevaba para el almuerzo. Él dio las gracias y preguntó dónde había un teléfono.
 
 ### Quien venía del cielo
 
@@ -162,7 +162,7 @@ C’était le 12 avril 1961, près de Smelovka, dans la région de la Volga, en 
 
 Devenue adulte, Roumia a souvent raconté la scène. Sa grand-mère se mit à prier. Toutes deux s’enfuirent et ne s’arrêtèrent qu’en entendant l’inconnu parler russe. Sa voix était étouffée, comme si elle sortait d’un tonneau.
 
-« Mère, je suis des nôtres ! », cria-t-il, d’après le récit de Roumia. La grand-mère s’approcha et l’aida à ouvrir le verrou du casque, qui résistait. Elle lui offrit le lait qu’elle avait apporté pour midi. Il la remercia et demanda où trouver un téléphone.
+« Attendez, la mère, je suis des vôtres ! », cria-t-il, d’après le récit de Roumia. La grand-mère s’approcha et l’aida à ouvrir le verrou du casque, qui résistait. Elle lui offrit le lait qu’elle avait apporté pour midi. Il la remercia et demanda où trouver un téléphone.
 
 ### Celui qui venait du ciel
 

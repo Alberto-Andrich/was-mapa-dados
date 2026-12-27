@@ -20,7 +20,7 @@ Ibn Battuta estava hospedado na casa de um xeque, numa cidade chinesa que ele ch
 
 ### “De que terra você é?”
 
-O outro percebeu e disse que ele o olhava como se o conhecesse. Ibn Battuta quis saber de onde ele era. De Ceuta, disse o homem. “Eu sou de Tânger”, respondeu Ibn Battuta. As duas cidades ficam no norte da África, a menos de 60 quilômetros uma da outra. O homem chorou. Ibn Battuta também.
+O outro percebeu e disse que ele o olhava como se o conhecesse. Ibn Battuta quis saber de onde ele era. De Ceuta, disse o homem. Ibn Battuta contou que era de Tânger. As duas cidades ficam no norte da África, a menos de 60 quilômetros uma da outra. O homem chorou. Ibn Battuta também.
 
 Então veio a segunda pergunta. O homem já tinha estado na Índia? Tinha, em Délhi. Aí Ibn Battuta se lembrou: era al-Bushri. Os dois tinham se conhecido lá, anos antes.
 
@@ -40,7 +40,7 @@ Quando Ibn Battuta partiu, al-Bushri viajou com ele por quatro dias antes de se 
 
 Ibn Battuta voltou ao Marrocos em 1349. Dois anos depois, quis conhecer o Mali. Antes de atravessar o deserto, parou em Sijilmasa, a cidade das tâmaras, de onde saíam as caravanas. Hospedou-se com um jurista generoso, Abu Muhammad al-Bushri. Era irmão do homem da China.
 
-Em linha reta, são mais de 11 mil quilômetros entre Fuzhou e Sijilmasa. “Como estão longe um do outro!”, diz o livro. E passa a outro assunto: os camelos que ele comprou ali e a ração para quatro meses. A caravana partiu em fevereiro de 1352.
+Em linha reta, são mais de 11 mil quilômetros entre Fuzhou e Sijilmasa. O livro se espanta com a distância entre os dois irmãos. E passa a outro assunto: os camelos que ele comprou ali e a ração para quatro meses. A caravana partiu em fevereiro de 1352.
 
 Não sabemos se Ibn Battuta deu ao anfitrião notícias do irmão. O livro não conta. Também não sabemos se os dois irmãos voltaram a se ver.
 
@@ -62,7 +62,7 @@ Ibn Battuta was staying at a sheikh’s house in a Chinese city he calls Qanjanf
 
 ### “Which country are you from?”
 
-The other man noticed and said he was looking at him as if he knew him. Ibn Battuta wanted to know where he came from. Ceuta, the man said. “I am from Tangier,” answered Ibn Battuta. Both towns are in North Africa, less than 60 kilometres apart. The man wept. So did Ibn Battuta.
+The other man noticed and said he was looking at him as if he knew him. Ibn Battuta wanted to know where he came from. Ceuta, the man said. Ibn Battuta told him he came from Tangier. Both towns are in North Africa, less than 60 kilometres apart. The man wept. So did Ibn Battuta.
 
 Then came a second question. Had he ever been to India? He had, to Delhi. Now Ibn Battuta remembered. This was al-Bushri, and they had met there years before.
 
@@ -82,7 +82,7 @@ When Ibn Battuta moved on, al-Bushri travelled with him for four days before say
 
 Ibn Battuta was back in Morocco in 1349. Two years later he wanted to see Mali. Before crossing the desert he stopped at Sijilmasa, a town known for its dates, where the caravans set out. His host was a generous jurist, Abu Muhammad al-Bushri. He was the brother of the man in China.
 
-In a straight line, Fuzhou and Sijilmasa are more than 11,000 kilometres apart. “How far apart they are!” says the book. Then it changes the subject, to the camels he bought there and four months’ fodder. The caravan left in February 1352.
+In a straight line, Fuzhou and Sijilmasa are more than 11,000 kilometres apart. The book marvels at the distance between the two brothers. Then it changes the subject, to the camels he bought there and four months’ fodder. The caravan left in February 1352.
 
 We do not know whether Ibn Battuta gave his host news of his brother. The book does not say. Nor do we know whether the brothers ever saw each other again.
 
@@ -104,7 +104,7 @@ Ibn Battuta se alojaba en casa de un jeque, en una ciudad china que él llama Qa
 
 ### “¿De qué tierra eres?”
 
-El otro se dio cuenta y le dijo que lo miraba como si lo conociera. Ibn Battuta quiso saber de dónde era. De Ceuta, dijo el hombre. “Yo soy de Tánger”, respondió Ibn Battuta. Las dos ciudades están en el norte de África, a menos de 60 kilómetros una de otra. El hombre lloró. Ibn Battuta también.
+El otro se dio cuenta y le dijo que lo miraba como si lo conociera. Ibn Battuta quiso saber de dónde era. De Ceuta, dijo el hombre. Ibn Battuta le contó que era de Tánger. Las dos ciudades están en el norte de África, a menos de 60 kilómetros una de otra. El hombre lloró. Ibn Battuta también.
 
 Vino entonces la segunda pregunta. ¿Había estado en la India? Sí, en Delhi. Ahí Ibn Battuta se acordó: era al-Bushri. Se habían conocido allí años antes.
 
@@ -124,7 +124,7 @@ Cuando Ibn Battuta se marchó, al-Bushri viajó con él cuatro días antes de de
 
 Ibn Battuta volvió a Marruecos en 1349. Dos años después quiso conocer Malí. Antes de cruzar el desierto paró en Sijilmasa, la ciudad de los dátiles, de donde salían las caravanas. Lo alojó un jurista generoso, Abu Muhammad al-Bushri. Era hermano del hombre de China.
 
-En línea recta hay más de 11 000 kilómetros entre Fuzhou y Sijilmasa. “¡Qué lejos están el uno del otro!”, dice el libro. Y pasa a otra cosa: los camellos que compró allí y el forraje para cuatro meses. La caravana partió en febrero de 1352.
+En línea recta hay más de 11 000 kilómetros entre Fuzhou y Sijilmasa. El libro se asombra de la distancia entre los dos hermanos. Y pasa a otra cosa: los camellos que compró allí y el forraje para cuatro meses. La caravana partió en febrero de 1352.
 
 No sabemos si Ibn Battuta le dio a su anfitrión noticias del hermano. El libro no lo cuenta. Tampoco sabemos si los dos hermanos volvieron a verse.
 
@@ -146,7 +146,7 @@ Ibn Battuta logeait chez un cheikh, dans une ville chinoise qu’il appelle Qanj
 
 ### « De quel pays es-tu ? »
 
-L’autre s’en aperçut et lui dit qu’il le regardait comme s’il le connaissait. Ibn Battuta voulut savoir d’où il venait. De Ceuta, dit l’homme. « Moi, je suis de Tanger », répondit Ibn Battuta. Les deux villes se trouvent en Afrique du Nord, à moins de 60 kilomètres l’une de l’autre. L’homme pleura. Ibn Battuta aussi.
+L’autre s’en aperçut et lui dit qu’il le regardait comme s’il le connaissait. Ibn Battuta voulut savoir d’où il venait. De Ceuta, dit l’homme. Ibn Battuta lui apprit qu’il était de Tanger. Les deux villes se trouvent en Afrique du Nord, à moins de 60 kilomètres l’une de l’autre. L’homme pleura. Ibn Battuta aussi.
 
 Vint alors la seconde question. Était-il déjà allé en Inde ? Oui, à Delhi. Cette fois, Ibn Battuta se souvint : c’était al-Bushri. Ils s’étaient connus là-bas, des années plus tôt.
 
@@ -166,7 +166,7 @@ Quand Ibn Battuta repartit, al-Bushri voyagea quatre jours avec lui avant de lui
 
 Ibn Battuta était de retour au Maroc en 1349. Deux ans plus tard, il voulut voir le Mali. Avant de traverser le désert, il s’arrêta à Sijilmassa, la ville des dattes, d’où partaient les caravanes. Un juriste généreux l’hébergea, Abu Muhammad al-Bushri. C’était le frère de l’homme de Chine.
 
-À vol d’oiseau, plus de 11 000 kilomètres séparent Fuzhou de Sijilmassa. « Comme ils sont loin l’un de l’autre ! », dit le livre. Puis il change de sujet : les chameaux achetés sur place et quatre mois de fourrage. La caravane partit en février 1352.
+À vol d’oiseau, plus de 11 000 kilomètres séparent Fuzhou de Sijilmassa. Le livre s’étonne de la distance entre les deux frères. Puis il change de sujet : les chameaux achetés sur place et quatre mois de fourrage. La caravane partit en février 1352.
 
 Nous ne savons pas si Ibn Battuta donna à son hôte des nouvelles de son frère. Le livre n’en dit rien. Nous ne savons pas non plus si les deux frères se revirent.
 

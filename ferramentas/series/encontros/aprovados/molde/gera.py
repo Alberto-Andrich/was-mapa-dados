@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Molde da série Encontros (27/12/2026). O texto mora no Worker; o Webflow guarda só o endereço, o título, o SEO e o cartão.
-Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9]
+Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9] [--leva=1.2.0]
 Lê ../historias/*.py, na ordem de PRONTAS.
 Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
 Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
@@ -40,12 +40,15 @@ PRONTAS=[
  'vespucio_cabral_dacar',
  'tasman_mohua',
  # Prontas e completas. Para ligar uma, tirar o # da linha. A leitura por alguém do povo é recomendada, mas não trava (Alberto, 27/12/2026).
- #'rondon_nambikwara',        # leitura recomendada: povo Nambikwara (a WAS não conhece ninguém)
- #'mackenzie_vancouver',      # leitura recomendada: Nação Nuxalk
- #'la_perouse_botany_bay',    # leitura recomendada: comunidade aborígine de La Perouse
- #'orundellico_wulaia',       # leitura recomendada: Comunidade Indígena Yagán de Bahía Mejillones
- #'panara_villas_boas',       # leitura recomendada: Associação Iakiô, do povo Panará (a WAS não conhece ninguém)
+ 'rondon_nambikwara',        # leitura recomendada: povo Nambikwara (a WAS não conhece ninguém)
+ 'mackenzie_vancouver',      # leitura recomendada: Nação Nuxalk
+ 'la_perouse_botany_bay',    # leitura recomendada: comunidade aborígine de La Perouse
+ 'orundellico_wulaia',       # leitura recomendada: Comunidade Indígena Yagán de Bahía Mejillones
+ 'panara_villas_boas',       # leitura recomendada: Associação Iakiô, do povo Panará (a WAS não conhece ninguém)
 ]
+LEVAS={'1.2.0':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.0 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.0/, sem tocar na 1.1.0
+LEVA=next((a.split('=')[1] for a in sys.argv if a.startswith('--leva=')),'')
+if LEVA: PRONTAS+=LEVAS[LEVA]; VER=LEVA; SAI=f'{B}/v1-novos-{LEVA}/series/encontros'
 PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]
 OUTRAS=['/mishaps/stanley-livingstone','/mishaps/nansen-small-world','/accidental-discoveries/pitcairn-mutiny','/mishaps/john-ross-not-dead','/mishaps/manjiro-castaway','/mishaps/shackleton-remember-me','/mishaps/ada-blackjack-wrangel','/mishaps/tham-luang-rescue']
 IDX={i['p']:i for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
@@ -205,7 +208,7 @@ if __name__=='__main__':
     for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
     open(f'{SAI}/encontros-{VER}.css','w',encoding='utf8').write(css())
     open(f'{SAI}/encontros-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER).replace('@@MINI',MINI))
-    json.dump(webflow(T),open(A+'/webflow.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+    json.dump(webflow(T),open(A+('/webflow-'+LEVA if LEVA else '/webflow')+'.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
     if '--teste' in sys.argv:
-        import teste; teste.grava(S,A+'/teste',VER)
+        import teste; teste.grava(S,A+'/teste'+('-'+LEVA if LEVA else ''),VER)
     e=confere(T,P); print('OK' if not e else e); print(len(P),'páginas; maior',max(len(h.encode()) for h in P.values())//1024,'KB; faltam fotos:',[d['foto']['arquivo'] for d in T if not tem(d.get('foto'))]); sys.exit(bool(e))

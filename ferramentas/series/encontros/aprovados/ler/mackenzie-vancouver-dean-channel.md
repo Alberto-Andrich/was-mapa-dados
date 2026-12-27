@@ -32,7 +32,7 @@ Mackenzie era escocês e comerciante de peles. Saíra do rio Peace em 9 de maio,
 
 Do outro lado das montanhas estavam os Nuxalk. Deram a eles casa, salmão assado e frutas. Levaram o grupo de canoa pelo rio Bella Coola. Um chefe contou que, uns dez invernos antes, tinha visto dois navios com gente como aquela. Mackenzie achou que eram os de [James Cook](/explorers/james-cook).
 
-Os Nuxalk também contam essa visita. Uma página sobre o território deles diz que ofereceram a Mackenzie gordura de peixe com frutas. Ele não gostou, “então nossos antepassados lhe deram só frutas”. A boa acolhida ainda é motivo de orgulho.
+Os Nuxalk também contam essa visita. Uma página feita por alunos da escola nuxalk Acwsalcta diz que ofereceram a Mackenzie gordura de peixe com frutas. Ele não gostou, “então nossos antepassados lhe deram só frutas”. A boa acolhida ainda é motivo de orgulho.
 
 Um jovem chefe nuxalk foi com ele até o mar. Não era a sua gente que vivia mais adiante, e ele teve medo. No dia 23, já na volta para o rio, dois homens correram para Mackenzie com punhais, perto de uma aldeia. O homem da canoa estava lá, repetindo os dois nomes. Mackenzie ergueu a arma. Seus companheiros chegaram, e os outros entraram nas casas. O diário não fala em mortos.
 
@@ -80,7 +80,7 @@ Mackenzie was a Scot and a fur trader. He had left the Peace River on 9 May with
 
 Beyond the mountains were the Nuxalk. They gave the party shelter, roast salmon and berries, and took them down the Bella Coola River by canoe. One chief said that some ten winters earlier he had seen two ships full of people like these. Mackenzie thought they were [James Cook’s](/explorers/james-cook).
 
-The Nuxalk tell of this visit too. A page about their territory says Mackenzie was offered fish grease with berries. He didn’t like it, “so our Ancestors just gave him berries”. The welcome they gave is still a source of pride.
+The Nuxalk tell of this visit too. A page made by pupils at Acwsalcta, the Nuxalk school, says Mackenzie was offered fish grease with berries. He didn’t like it, “so our Ancestors just gave him berries”. The welcome they gave is still a source of pride.
 
 A young Nuxalk chief went with him to the sea. The people further on were not his own, and he was afraid. On the 23rd, on the way back to the river, two men ran at Mackenzie with daggers near a village. The man from the canoe was there, repeating the two names. Mackenzie raised his gun. His companions came up, and the others went into the houses. The journal mentions no deaths.
 
@@ -128,7 +128,7 @@ Mackenzie era escocés y comerciante de pieles. Había salido del río Peace el 
 
 Al otro lado de las montañas estaban los nuxalk. Les dieron casa, salmón asado y bayas, y los llevaron en canoa por el río Bella Coola. Un jefe contó que unos diez inviernos antes había visto dos barcos llenos de gente como aquella. Mackenzie pensó que eran los de [James Cook](/explorers/james-cook).
 
-Los nuxalk también cuentan esta visita. Una página sobre su territorio dice que le ofrecieron a Mackenzie grasa de pescado con bayas. No le gustó, “así que nuestros antepasados le dieron solo bayas”. Aquella acogida sigue siendo motivo de orgullo.
+Los nuxalk también cuentan esta visita. Una página hecha por alumnos de la escuela nuxalk Acwsalcta dice que le ofrecieron a Mackenzie grasa de pescado con bayas. No le gustó, “así que nuestros antepasados le dieron solo bayas”. Aquella acogida sigue siendo motivo de orgullo.
 
 Un joven jefe nuxalk fue con él hasta el mar. Los que vivían más allá no eran los suyos, y tuvo miedo. El día 23, ya de vuelta hacia el río, dos hombres corrieron hacia Mackenzie con puñales, cerca de una aldea. El hombre de la canoa estaba allí, repitiendo los dos nombres. Mackenzie levantó el arma. Llegaron sus compañeros, y los otros se metieron en las casas. El diario no habla de muertos.
 
@@ -176,7 +176,7 @@ Mackenzie était écossais et marchand de fourrures. Il avait quitté la rivièr
 
 De l’autre côté des montagnes vivaient les Nuxalk. Ils leur donnèrent un toit, du saumon grillé et des baies, puis leur firent descendre la rivière Bella Coola en canoë. Un chef raconta qu’une dizaine d’hivers plus tôt, il avait vu deux navires pleins de gens comme eux. Mackenzie pensa que c’étaient ceux de [James Cook](/explorers/james-cook).
 
-Les Nuxalk racontent eux aussi cette visite. Une page sur leur territoire dit qu’on offrit à Mackenzie de la graisse de poisson avec des baies. Il n’aima pas cela, « alors nos ancêtres lui donnèrent seulement des baies ». Cet accueil reste un sujet de fierté.
+Les Nuxalk racontent eux aussi cette visite. Une page faite par des élèves de l’école nuxalk Acwsalcta dit qu’on offrit à Mackenzie de la graisse de poisson avec des baies. Il n’aima pas cela, « alors nos ancêtres lui donnèrent seulement des baies ». Cet accueil reste un sujet de fierté.
 
 Un jeune chef nuxalk l’accompagna jusqu’à la mer. Plus loin, ce n’étaient plus les siens, et il eut peur. Le 23, sur le chemin du retour vers la rivière, deux hommes coururent vers Mackenzie avec des poignards, près d’un village. L’homme du canoë était là et répétait les deux noms. Mackenzie leva son fusil. Ses compagnons arrivèrent, et les autres rentrèrent dans les maisons. Le journal ne parle d’aucun mort.
 

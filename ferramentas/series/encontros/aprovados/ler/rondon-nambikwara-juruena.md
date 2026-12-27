@@ -40,7 +40,7 @@ Os Sabanê, um desses povos, contam a chegada de Rondon do lado de dentro da mat
 
 Ficaram com os machados e os facões. As roupas e os cobertores foram para a água, por causa do cheiro e do medo de doença.
 
-Daniel Wakalitesu contou em 2000 o que a mãe lembrava. O açúcar e o sal deixados por Rondon foram jogados fora. A carne seca assustou: “Pensaram que era carne de gente.”
+Daniel Wakalitesu contou em 2000 o que a mãe lembrava. O açúcar e o sal deixados por Rondon foram jogados fora. A carne seca assustou: acharam que era carne de gente.
 
 ### O que a linha trouxe
 
@@ -88,7 +88,7 @@ The Sabanê, one of those peoples, tell of Rondon’s arrival from inside the fo
 
 They kept the axes and machetes. The clothes and blankets went into the water, because of the smell and the fear of disease.
 
-In 2000 Daniel Wakalitesu told what his mother remembered. The sugar and salt Rondon left were thrown away. The dried meat frightened them: “They thought it was human flesh.”
+In 2000 Daniel Wakalitesu told what his mother remembered. The sugar and salt Rondon left were thrown away. The dried meat frightened them: they took it for human flesh.
 
 ### What the line brought
 
@@ -136,7 +136,7 @@ Los sabanê, uno de esos pueblos, cuentan la llegada de Rondon desde dentro de l
 
 Se quedaron con las hachas y los machetes. La ropa y las mantas acabaron en el agua, por el olor y por miedo a las enfermedades.
 
-Daniel Wakalitesu contó en 2000 lo que recordaba su madre. El azúcar y la sal que dejó Rondon acabaron tirados. La carne seca los asustó: “Pensaron que era carne humana”.
+Daniel Wakalitesu contó en 2000 lo que recordaba su madre. El azúcar y la sal que dejó Rondon acabaron tirados. La carne seca los asustó: creyeron que era carne humana.
 
 ### Lo que trajo la línea
 
@@ -184,7 +184,7 @@ Les Sabanê, l’un de ces peuples, racontent l’arrivée de Rondon vue de la f
 
 Ils gardèrent les haches et les machettes. Les vêtements et les couvertures finirent dans l’eau, à cause de l’odeur et par peur des maladies.
 
-En 2000, Daniel Wakalitesu raconta les souvenirs de sa mère. Le sucre et le sel laissés par Rondon furent jetés. La viande séchée leur fit peur : « Ils ont cru que c’était de la chair humaine. »
+En 2000, Daniel Wakalitesu raconta les souvenirs de sa mère. Le sucre et le sel laissés par Rondon furent jetés. La viande séchée leur fit peur : ils la prirent pour de la chair humaine.
 
 ### Ce que la ligne apporta
 

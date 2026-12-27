@@ -1,4 +1,4 @@
-"""Confere os 26 textos de Encontros e gera ler/<slug>.md. Não usa rede, não publica.
+"""Confere os 31 textos de Encontros e gera ler/<slug>.md. Não usa rede, não publica.
 Uso (na raiz do repositório): python3 -B ferramentas/series/encontros/aprovados/confere.py
 Mesmas regras de ../textos/confere.py, mais: espaço que não quebra nos números, foto com chave certa, 4 línguas em todo campo."""
 import importlib,json,os,re,sys
@@ -7,7 +7,9 @@ from commons import chave
 from mapas import MAPAS
 L=['pt','en','es','fr']; N='\u00a0'; CASOS=['goss_dinelli','guillaumet_garcia','sacagawea_cameahwait','crowther_afala','cambridge_bay','gagarin','flinders_baudin','tupaia','ibn_battuta','fram_terra_nova','rondon_nambikwara','apollo_soyuz','mackenzie_vancouver','gondokoro_nilo','lincoln_hall',
  # leva 1.1.0
- 'la_perouse_botany_bay','orundellico_wulaia','panara_villas_boas','rae_inuit_franklin','bar_sauma_edward','tasman_mohua','saint_exupery_beduino','younghusband_grombchevsky','vespucio_cabral_dacar','colombo_canoa_maia','saint_exupery_guillaumet']
+ 'la_perouse_botany_bay','orundellico_wulaia','panara_villas_boas','rae_inuit_franklin','bar_sauma_edward','tasman_mohua','saint_exupery_beduino','younghusband_grombchevsky','vespucio_cabral_dacar','colombo_canoa_maia','saint_exupery_guillaumet',
+ # lote D, 1.2.0
+ 'taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']
 IDX={i['p'] for i in json.load(open(RAIZ+'/v1/busca/indice.json'))['itens']}
 SLUGS={'/encounters/'+m for n in CASOS for m in re.findall(r"^'slug':'([^']+)'",open(f'{R}/historias/{n}.py',encoding='utf8').read(),re.M)}   # ligação entre histórias da série
 LIM=(('seo_t',65),('seo_d',160),('resumo',160)); TIPOS={'salvou','mudou a história','improvável','rivais','povos','quase','não terminou bem'}

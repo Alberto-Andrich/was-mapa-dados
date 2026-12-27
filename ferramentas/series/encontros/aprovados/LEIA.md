@@ -1,5 +1,5 @@
-# Encontros: 26 histórias no molde (27/12/2026)
-**No ar: 1.0.0, com 13 histórias. Pronta para subir: 1.1.0, com 21** (as 13, mais 8). Outras 5 estão completas e desligadas em `PRONTAS`. Nunca regravar `v1/series/encontros/*-1.0.0*`: os arquivos da 1.1.0 têm outro nome e convivem com os antigos.
+# Encontros: 31 histórias no molde (27/12/2026)
+**No ar: 1.0.0, com 13 histórias. Pronta para subir: 1.1.0, com 21** (as 13, mais 8). **Depois dela: 1.2.0, com 26** (mais as 5 do lote D), já gerada em `v1-novos-1.2.0/`. Outras 5 estão completas e desligadas em `PRONTAS`. Nunca regravar `v1/series/encontros/*-1.0.0*`: os arquivos da 1.1.0 têm outro nome e convivem com os antigos.
 
 **Ligar uma história.** Em `molde/gera.py`, tirar o `#` da linha dela em `PRONTAS` e rodar o passo 3. Se a 1.1.0 já estiver no ar, mudar também `VER`, aqui e no `corpos.js`. Pôr `#` tira a história de tudo; ligação de uma irmã para ela vira texto simples. As cinco desligadas (Rondon, Mackenzie, La Pérouse, Orundellico, Panará) esperam só a decisão: a leitura por alguém do povo é recomendada, mas não trava (Alberto, 27/12).
 
@@ -9,6 +9,9 @@
 3. Webflow, modelo e entrada: `encontros-1.0.0.css` e `.js` viram `encontros-1.1.0.css` e `.js`. Os dois passos juntos: a página nova pede o CSS novo.
 4. Coleção: 8 itens novos, por `molde/webflow.json`. Dos 13 antigos, só Cambridge Bay muda no CMS: a foto de compartilhamento.
 5. Medir na tela a caixa de espera do mapa, em 1440 e em 390 (ver "O mapa").
+
+## Subir a 1.2.0 (depois da 1.1.0)
+Gerar de novo se algum texto mudou: `gera.py --teste --leva=1.2.0`. Ela pega as de `PRONTAS` mais a lista de `LEVAS` e não toca em `v1-novos/`. Os passos são os mesmos, com `v1-novos-1.2.0/`, `molde/webflow-1.2.0.json` e `'1.2.0'` no `corpos.js`. Se sair em outro dia, mudar `DATA` e pôr em `DATAS` o dia das que já estavam no ar.
 
 | Caso | Endereço (/encounters/...) | Foto de abertura |
 |---|---|---|
@@ -36,6 +39,13 @@
 | Colombo e Yumbe | columbus-yumbe-trading-canoe-guanaja | Guanaja vista do espaço |
 | Vespúcio e os navios de Cabral | vespucci-cabral-ships-dakar-1501 | Livro das Armadas |
 | Tasman e os Ngāti Tūmatakōkiri | tasman-ngati-tumatakokiri-mohua | Golden Bay hoje, sem gente |
+| **Lote D, 1.2.0** | | |
+| Taqulittuq, Ipiirvik e Hall | taqulittuq-ipiirvik-hall-baffin-1861 | ferrótipo do casal |
+| Júlio e Honorine Verne e Nellie Bly | jules-honorine-verne-nellie-bly-amiens | Bly, c. 1890 |
+| David-Néel e o 13º Dalai Lama | david-neel-dalai-lama-kalimpong-1912 | ela em Lhasa, 1924 |
+| Kingsley e Slessor | mary-kingsley-mary-slessor-okoyong-1895 | Kingsley. **Melhorar:** Slessor |
+| Newby, Carless e Thesiger | newby-carless-thesiger-panjshir-1956 | Thesiger, de Anthony Devas |
+| **Desligadas** | | |
 | La Pérouse em Kamay (desligada) | la-perouse-first-fleet-kamay | a frota inglesa, aquarela de 1788 |
 | Orundellico (desligada) | orundellico-fitzroy-darwin-wulaia | o Beagle, de Martens |
 | Panará (desligada) | panara-villas-boas-1973 | queimadas na BR-163, NASA. Nada de lugar de povo isolado |

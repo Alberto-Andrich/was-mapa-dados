@@ -1,0 +1,89 @@
+# Rascunho das buscas (salvo aos poucos)
+- apollo lead "Very good to see you!" CONFIRMADA nasa.gov/feature/45-years-ago-historic-handshake-in-space (trecho visto). Outras versões: "Glad to see you" (RIA 2010, transcrição astp14.pdf)
+- apollo "Лучше бы была водка!" CONFIRMADA na entrevista rg.ru/2015/07/15/kosmos-site.html (frase vista; quem disse não aparece no trecho)
+- oklahomski CONFIRMADO astronomy.com, earthsky.org
+- "like a brother" Stafford 1997: página achada, frase não vista
+- bar sauma "upon our bodies the sign of the Cross": páginas achadas, frase não vista; Budge 1928
+- bly 79 days CONFIRMADA smithsonianmag, theneweuropean, wng
+- bly "M. Jules Verne said it could not be done. I have done it." CONFIRMADA blog.genealogybank.com/?p=28619; está no RELATO que ela escreveu para o World, não "declarou a um jornal"
+- bly "She will beat your record": página achada (blog.genealogybank.com/?p=54061), frase não vista
+- belov: não achei frase
+- bly "she will beat your record" CONFIRMADA genealogybank.com/blog/nellie-bly-raced-to-set-around-the-world-record-in-1889.html
+- bar sauma CONFIRMADA depts.washington.edu/silkroad/texts/sauma.html e uoregon ("bear upon our bodies the sign of the Cross")
+- belov: Go Outside mostra a reunião e Juliana, a frase não aparece no trecho -> ABRIR
+- brother Stafford: não vista (2 buscas) -> ABRIR
+- colon ojo: não vista na 1a busca
+- DICA: buscar com allowed_domains no domínio da fonte mostra o trecho
+- colon ojo: página certa vista (biblioteca-antologica pdf) mas a frase do olho não aparece no trecho -> ABRIR
+- las casas "no sé yo cómo pudo volver á ella quedando sólo y sin canoa" CONFIRMADA gutenberg.org/files/53171/53171-h/53171-h.htm cap. XX
+- crowther "She could not believe her own eyes" CONFIRMADA anglicanhistory page1892/06, tucker 09, walker 06; "came with my brother in quest of me" CONFIRMADO page1892/06
+- townsend "Another town is swept off from the face of the earth!" CONFIRMADA tucker_abbeokuta1854/09
+- fram "How are you this morning" + "Curses loud & deep were heard everywhere" CONFIRMADAS scottvsamundsen.blogspot.com/2011/02/saturday-4-february-1911.html (Curses loud & deep = eco de Macbeth)
+- priestley "very dangerous rivals", scott "proceed exactly as though this had not happened" CONFIRMADAS gutenberg 14363 e standardebooks (livro de 1922)
+- lantz "already on terra firma" CONFIRMADA cambridge.org e research.chalmers.se/publication/520063
+- gagarin: russo "Мамаша, стойте, я свой!" (mk.ru 2021, life.ru 1388399); "Мамаша! Свои!!!" (kp.ru 25662/823512); "Стойте, мамаша, свои" (life.ru/p/131106). Falta o "espere/pare". PROXIMA
+- gagarin "Отвезите меня домой!" CONFIRMADA mk.ru/science/2021/04/11/...
+- goss "It's you!" CONFIRMADA sailingscuttlebutt.com/2024/02/21/sitting-down-with-pete-goss/ e sail-world 272327
+- gondokoro: 3 frases não vistas na 1a busca
+- ibn battuta: "Which country are you from?" / "I'm from Tangiers" CONFIRMADAS international.ucla.edu/institute/article/21336 (Dunn, da tradução Gibb/Beckingham 1994); "How far apart they are!" CONFIRMADA taylorfrancis.com/books/9781315552002/chapters/10.4324/9781315552002-11. REGRA: 3 trechos em inglês da mesma tradução protegida -> deixar 1
+- kingsley "Yesterday I was a woman, now I am a horror" CONFIRMADA gutenberg 5891 cap XIII; "I would give anything to possess your beliefs" CONFIRMADA gutenberg 8906 cap XXV (1915)
+- rondon: REGRA 2 citações do mesmo livro de Reesink (Daniel e Ivone) -> tirar aspas de uma
+- gondokoro: 2a busca também sem ver (Baker, Speke)
+- baker laurel CONFIRMADA (trecho "I even said to Speke, 'Does not one leaf of the laurel'") cdn.fulltextarchive.com/wp-content/uploads/wp-advanced-pdf/1/The-Albert-N-Yanza-Great-Basin-of-the.pdf ; mesmo texto gutenberg 3668 cap II
+- speke joy: 3 buscas sem ver -> ABRIR gutenberg 3284 cap XX
+- petherick succour dodge: 1 busca sem ver -> ABRIR
+- la perouse: PROXIMA, outra traducao "Europeans are all compatriots at such distance from their homeland" / "Europeans are all compatriots at such a great distance" (laperouseheadland.com); texto exato da ed. 1798-99 não visto -> ABRIR darwin-online
+- collins CONFIRMADA gutenberg.net.au/ebooks/e00010.html cap I: "M. De la Perouse had been compelled to fire upon the natives at Botany Bay" (livro 1798, melhor que nota da galeria)
+- mahroot CONFIRMADA en.wikipedia.org/wiki/Mahroot "all this my country, pretty place Botany"; transcrição do inquérito hunterlivinghistories.com/2018/01/04/1845-aborigines
+- ingrey: busca deu erro, refazer
+- ingrey CONFIRMADA gujaga.org.au/our-work/stories-from-the-shore (endereço novo): "you're (they) all dead"; 'go away' em sbs.com.au/nitv 2022/01/20
+- tench "About the middle of the month our good friends the French departed" CONFIRMADA gutenberg 3535 cap XII
+- lincoln hall "I imagine you are surprised to see me here" CONFIRMADA nbcnews wbna13272568 (contada por Mazur)
+- osborne "I can't leave him here" CONFIRMADA nbcnews 13543799 (Mazur contando); o próprio Osborne: "We can't leave him here" colorado.edu/asmagazine-archive/node/38
+- hall/brash "I want to say thank you for giving up your summit" CONFIRMADA outsideonline 1909966/over-top
+- mackenzie inscrição CONFIRMADA gutenberg 35659 cap X
+- nuxalk berries: página do site achada, frase não vista -> ABRIR
+- vancouver strictest honesty: 1 busca sem ver -> ABRIR
+- fitzroy "without any previous intention" CONFIRMADA gutenberg 38961 cap XXIII
+- yagan "secuestros" CONFIRMADA pueblosoriginarios.gob.cl FolletoProtocolo_Yagán.pdf
+- akã CONFIRMADA site-antigo.socioambiental.org/pt-br/noticias-socioambientais/o-tempo-em-que-todo-mundo-morreu-... (palavra por palavra, em português)
+- dickens CONFIRMADA canadianmysteries DickensHouseholdWords1_en.htm, djo.org.uk vol X p.362
+- curley CONFIRMADA cbc.ca 1.723233 "this was the beginning of the healing process"
+- newby: busca deu erro 400, refazer
+- links: vancouver www.fadedpage.com/books/20220937/20220937.txt ; nuxalk nuxalkterritory.opened.ca/?p=29 ; ipiirvik polaris journalhosting.ucalgary.ca/index.php/arctic/article/download/65123/49037/185153 ; hopkirk erenow.org/common/thegreatgamepeterhopkirk/36.php
+- newby CONFIRMADA kar.kent.ac.uk/id/document/49319 (última linha do livro), geographical.co.uk, wikipedia
+- rondon lema CONFIRMADA aman.eb.mil.br ebook vol2 "Morrer, se preciso for; matar, nunca."; fgv.br cpdoc; gov.br defesa
+- rondon diário: 1a busca sem ver
+- daniel wakalitesu "human flesh": 1 busca no rozenberg sem ver -> ABRIR rozenbergquarterly.com/?p=29140
+- ivone CONFIRMADA rozenbergquarterly converging-histories "the measles attacked. So many died and a few were left."
+- bulls eye CONFIRMADA mhanation West Segment PDF "was not a Shoshoni. She was a Hidatsa." e lewis-clark.org
+- burden CONFIRMADA lmtribune "that is the burden she carries"; jumping fish CONFIRMADA lewisandclarkjournals 1805-08-17
+- guillaumet frase CONFIRMADA ebooks-bnr.com, antoinedesaintexupery.org, retronews.fr
+- stex beduino "Je ne me souviendrai jamais de ton visage": 1 busca sem ver -> ABRIR bibert pdf
+- papers past "a leste": não visto; é termo de jornal, já citado nas fontes (Evening Star 4/1/1936) -> ABRIR
+- hall "must be warmed Innuit fashion": 1 busca sem ver -> ABRIR
+- kaalund "They be all the same as very small boys." CONFIRMADA cambridge.org Historical Journal
+- ipiirvik polaris: 1 busca sem ver
+- rondon diário: erro 400 na 2a busca
+- rondon diário: página Granato achada (aventurasnahistoria.com.br/noticias/reportagem/comissao-rondon-nasce-o-indigenismo-no-brasil.phtml), flecha e Rio Negro vistos, frase do diário não -> ABRIR
+- ipiirvik "Captain Hall good man. Very sorry when he die." CONFIRMADA journalhosting.ucalgary.ca/index.php/arctic/article/view/65123
+- tasman "these people apparently sought our friendship" CONFIRMADA gutenberg.net.au/ebooks04/0400771h.html e theprow
+- barney thomas "that was like a coming together of the two sides" CONFIRMADA rnz 346443
+- sylla "Nous avons notre propre système de gouvernance" CONFIRMADA afrique.le360.ma (17/6/2025)
+- vespucci Lorenzo: não visto -> ABRIR
+- younghusband: defenceforumindia cita "will cause him extreme hardship and loss to his party" (outra forma) -> PROXIMA, ABRIR Hopkirk cap 36
+- la perouse CONFIRMADA palavra por palavra darwin-online.org.uk/converted/Ancillary/BeagleLibrary/1798-9_LaPerouse_A801.03.html
+- stex beduino: a frase está também em Terre des hommes cap VII (ebooks-bnr.com html e pdf4) CONFIRMADA no LIVRO; no jornal (bibert) não vista. Texto diz "No jornal". Obra = mesma do Encontro Guillaumet (uma citação em cada página)
+- daniel wakalitesu CONFIRMADA rozenbergquarterly .../allegories-of-wildness-the-cartography-of-war-and-peace-worlds-in-collision/ "They say he left dried meat. They thought it was human flesh."
+- petherick "succour dodge" CONFIRMADA sumário vol II p. 20 archive.org travelsincentral21869peth
+- vancouver: ATENCAO vol 5 (fadedpage 20230840) tem "all their actions were directed by the strictest honesty", sobre outro povo; vol 4 não visto -> ABRIR
+- nuxalk: autoria achada: alunos do 7o ano da escola Acwsalcta com a professora Kim Baglot, 2018/2019, com knowledge keepers (nuxalkterritory.opened.ca); frase não vista -> ABRIR
+- vespucci: 2 buscas sem ver
+- colon ojo: PROXIMA. biblioteca-antologica: "procuraban todos cogerlas como si se les hubiera caído un ojo" (hubiera, não hubiese)
+- speke: na mesma página do Gutenberg 3284 cap XX o trecho vizinho aparece ("my old friend Baker, famed for his sports in Ceylon, seized me by the hand"); a frase da alegria não -> ABRIR
+- hall pés: não visto em 2 buscas. Diário manuscrito transcrito: transcription.si.edu/view/8116/NMAH-AC0702-0000005-121 é o dia 21/1/1861 (o dia 15 fica umas páginas antes)
+- vespucci: 3 buscas sem ver
+- stafford CONFIRMADA nasa.gov/wp-content/uploads/2025/08/staffordtp-10-15-97.pdf "he's like a brother to me now"
+- belov CONFIRMADA gooutside.com.br (nov 2022) "Nunca tivemos tantos brasileiros juntos."
+- rondon diário: 3 buscas sem ver
+- hall pés: 3 buscas sem ver

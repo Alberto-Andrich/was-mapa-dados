@@ -111,3 +111,17 @@ FitzRoy ("without any previous intention", o botão, os 14 anos); os 176 nomes e
 
 ## Não achei de novo por busca (fica só a leitura da Conta 2 C)
 "Caído un ojo" e "no sé yo cómo pudo volver" (Colombo); a nota confidencial citada por Hopkirk (atribuída no texto); "Nunca me lembrarei do seu rosto" no jornal de 1936.
+
+# Lote D, 1.2.0 (27/12/2026)
+Cinco histórias da Conta 2 C, lidas aqui nas 4 línguas.
+
+## O que mudei
+- **Newby e Thesiger:** saiu a frase final do livro. O texto diz que Thesiger usou um insulto homofóbico e que não o repetimos.
+- **Kingsley e Slessor:** saiu "É uma ideia racista", que era julgamento nosso, sem fonte. Fica o que Kingsley escreveu e o que o historiador J. E. Flint nota. Saíram os nomes das crianças adotadas por Slessor. Susie, filha de Iye, ficou.
+- **Taqulittuq e Hall:** saíram os nomes do filho e da filha do casal, mortos crianças. Akulukjuk ficou: não era filho deles.
+
+## Confirmado por busca
+A frase de Verne dos setenta e nove dias (Smithsonian e outros); Badar Khan com o livro de cabeça para baixo (Wanderlust); a noite no alto Panjshir (Cambridge, capítulo de Cocking); a audiência de 15/4/1912 em Kalimpong; Kingsley e Slessor em abril (Wikipédia, que segue o Oxford Dictionary).
+
+## Não achei de novo por busca (fica só a leitura da Conta 2 C)
+As duas falas de Kingsley e Slessor (Livingstone e o livro de Kingsley, os dois no Gutenberg); a fala de Taqulittuq na casa de neve; as duas de Ipiirvik; "Ela vai bater o seu recorde", de Honorine, e a frase de Bly na chegada.

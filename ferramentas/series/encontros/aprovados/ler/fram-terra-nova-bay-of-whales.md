@@ -24,7 +24,7 @@ Era 4 de fevereiro de 1911. No Fram, o vigia se chamava Beck. Chamou o comandant
 
 Segundo o diário do oficial H. F. Gjertsen, Beck carregou uma arma velha com nove balas. Depois procurou numa gramática velha a frase certa em inglês: “How are you this morning”.
 
-Do outro lado, o clima era ruim. Três semanas depois, o oficial Wilfred Bruce escreveu à irmã, Kathleen, mulher de Scott: “Ouviam-se pragas altas e profundas por toda parte.”
+Do outro lado, o clima era ruim. Três semanas depois, o oficial Wilfred Bruce escreveu à irmã, Kathleen, mulher de Scott: “Por toda parte se ouviam pragas, altas e sentidas.”
 
 Às três da manhã, dois ingleses subiram a bordo: Victor Campbell, chefe do grupo que ia desembarcar, e Harry Pennell, comandante do Terra Nova. Nilsen conta que eles custaram a acreditar que aquele era mesmo o Fram.
 
@@ -120,7 +120,7 @@ Era el 4 de febrero de 1911. El vigía del Fram se llamaba Beck. Avisó al coman
 
 Según el diario del oficial H. F. Gjertsen, Beck cargó un arma vieja con nueve balas. Luego buscó en una vieja gramática la frase adecuada en inglés: “How are you this morning”.
 
-En el otro barco había mal ambiente. Tres semanas después, el oficial Wilfred Bruce escribió a su hermana Kathleen, la mujer de Scott: “Se oían maldiciones fuertes y profundas por todas partes”.
+En el otro barco había mal ambiente. Tres semanas después, el oficial Wilfred Bruce escribió a su hermana Kathleen, la mujer de Scott: “Por todas partes se oían maldiciones, fuertes y sentidas”.
 
 A las tres de la madrugada subieron a bordo dos ingleses: Victor Campbell, jefe del grupo que iba a desembarcar, y Harry Pennell, comandante del Terra Nova. Nilsen cuenta que les costó creer que aquel fuera de verdad el Fram.
 
