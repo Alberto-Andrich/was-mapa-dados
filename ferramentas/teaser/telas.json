@@ -1,5 +1,5 @@
 {
-"v": "5",
+"v": "6",
 "linguas": [
 "pt",
 "en",
@@ -36,9 +36,10 @@
 },
 {
 "k": "reportagem",
-"u": "/world/antarctica",
+"u": "/world/where-is-the-end-of-the-world",
 "h": 2400,
-"y": 0
+"y": 0,
+"espera": 9000
 },
 {
 "k": "destino",
@@ -61,9 +62,10 @@
 },
 {
 "k": "plantao",
-"u": "/news-now",
+"u": "/news-now?cat=aventura",
 "h": 2200,
-"y": 120
+"y": 120,
+"js": "()=>{const n=document.getElementById('n-861bf1f32e'),p=document.querySelector('.pl-it');if(n&&p&&n!==p)p.parentNode.insertBefore(n,p)}"
 },
 {
 "k": "alerta",
@@ -91,6 +93,31 @@
 "u": "/content/film-library",
 "h": 2400,
 "y": 1540
+},
+{
+"k": "tribunal",
+"u": "/court-of-history",
+"h": 2400,
+"y": 0
+},
+{
+"k": "misterios",
+"u": "/unsolved-mysteries",
+"h": 2400,
+"y": 0
+},
+{
+"k": "sobreviventes",
+"u": "/survivors",
+"h": 2400,
+"y": 0
+},
+{
+"k": "lives",
+"u": "/lives",
+"h": 2400,
+"y": 0,
+"espera": 9000
 }
 ],
 "refazer": 0

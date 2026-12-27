@@ -25,6 +25,7 @@ with sync_playwright() as p:
                 pg.goto(B+('' if l=='pt' else '/'+l)+t['u'],wait_until='domcontentloaded',timeout=60000)
                 pg.wait_for_timeout(t.get('espera',6000))
                 if t.get('css'): pg.add_style_tag(content=t['css'])
+                if t.get('js'): pg.evaluate(t['js']); pg.wait_for_timeout(2500)  # 27/12: ajuste antes da foto
                 if t.get('clicar'):
                     r=pg.evaluate('''n=>{const b=[...document.querySelectorAll('button,a')].filter(e=>e.offsetParent&&e.closest('[class*=tut],[id*=tut],[role=dialog]'));const x=b.find(e=>/^(×|✕|x)$/i.test(e.textContent.trim())||/fechar|close|cerrar|fermer/i.test(e.getAttribute('aria-label')||''));if(x){x.click();return 'fechou'}return b.map(e=>e.className+':'+e.textContent.trim()).join('|')}''',t['clicar']); print('tutorial:',r)
                     pg.wait_for_timeout(4000)
