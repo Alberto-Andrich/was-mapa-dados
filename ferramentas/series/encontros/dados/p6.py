@@ -1,0 +1,25 @@
+from p1 import e
+e('guillaumet-garcia',t='Um menino de 14 anos achou o piloto que todos davam por morto',q='Henri Guillaumet, Juan Gualberto García e a mãe dele, María',o='arroio Yaucha, perto da Laguna del Diamante, Mendoza, Argentina',d='19/6/1930',tp='o encontro que salvou',m='montanha e ar',
+pq='Todo mundo conhece a versão de Saint-Exupéry. Quase ninguém sabe o nome do menino, que só recebeu a Legião de Honra em 2001, aos 85 anos.',
+c='Do outro lado do riacho, uma figura que cambaleia e fala uma língua estranha. O menino hesita. Ele e a mãe o levam para o rancho, no inverno dos Andes.',
+f='A',du='A idade de Juan varia, 14 ou 15. Os dias de caminhada também: cinco, seis ou sete, conforme a conta. O avião caiu numa sexta-feira, 13.',
+ft=['https://www.diariouno.com.ar/sociedad/chico-14-anos-aviador-moribundo-milagro-laguna-diamante-08162020_48z3DIQS6','https://www.losandes.com.ar/sociedad/como-en-la-sociedad-de-la-nieve-el-aviador-frances-que-se-estrello-en-la-cordillera-mendocina-y-fue-rescatado-a-los-7-dias/','https://www.mendoza.gov.ar/prensa/91-aniversario-del-accidente-aereo-de-henri-guillaumet-en-laguna-del-diamante/'],
+li='perfis de Henri Guillaumet, Antoine de Saint-Exupéry e Jean Mermoz; /world/aeropostale',fo='Provável: Guillaumet e um Potez 25 em domínio público; Laguna del Diamante no Commons',rep='A reportagem da Aéropostale conta a caminhada: conferir se cita Juan García. O ângulo novo é o dele.')
+e('hall-taqulittuq',t='Ele procurava intérprete. Ela já tinha jantado com a rainha',q='Charles Francis Hall, Taqulittuq e Ipiirvik',o='ilha de Baffin, a bordo do baleeiro George Henry',d='2/11/1860',tp='o que mudou a história',m='gelo',
+pq='Um gravador de Cincinnati, novato no Ártico, conhece o casal que faria todas as viagens dele. Sem os dois, a deriva do Polaris teria acabado em mortes.',
+c='Hall escreve na cabine, de costas para a porta. Uma voz suave cumprimenta em inglês perfeito. Ele se vira e vê uma mulher inuk de vestido, com chapéu na mão.',
+f='A',du='A cena é de Hall. O jantar com a rainha Vitória tem versões: Windsor ou Buckingham, refeição ou só audiência. Eles foram levados à Inglaterra para ser exibidos: dizer isso.',
+ft=['https://journalhosting.ucalgary.ca/index.php/arctic/article/download/65123/49037/185153','https://cambridge.org/core/services/aop-cambridge-core/content/view/S0018246X22000139','https://www.biographi.ca/en/bio/hall_charles_francis_10E.html'],
+li='perfis de Taqulittuq, Charles Francis Hall e Hans Hendrik; /survivors/polaris-ice-floe-drift (lote 2, ainda fora do índice); /world/inuit',fo='Sim: gravura de 1865 com os três, domínio público',rep='Conferir no perfil de Taqulittuq e no texto do Polaris, que estreia agora.')
+e('lincoln-hall-mazur',t='“Imagino que vocês estejam surpresos de me ver aqui”',q='Lincoln Hall; Dan Mazur, Andrew Brash, Myles Osborne e Jangbu Sherpa; e os sherpas que o desceram',o='crista nordeste do Everest, a cerca de 8.600 m',d='26/5/2006',tp='o encontro que salvou',m='montanha',
+pq='Dado por morto na véspera, com a família já avisada. Quatro pessoas a duas horas do cume, com tempo perfeito, desistem da subida para ficar com ele.',
+c='O sol nasce. Um homem sentado na beira do abismo, sem luvas nem gorro, com o macacão aberto, diz a frase com a maior educação.',
+f='A',du='A altitude vai de 8.530 a 8.700 m nas fontes. Dias antes, na mesma rota, David Sharp morreu sem socorro: contar com cuidado. Hall morreu de câncer em 2012.',
+ft=['https://publications.americanalpineclub.org/articles/12200743500','https://www.nbcnews.com/id/wbna13272568','https://www.nationalgeographic.com/adventure/article/dan-mazur-2006'],
+li='guia do Everest; /historic-expeditions/everest-1953; /mishaps/simpson-siula-grande',fo='Difícil: as fotos são dos envolvidos. Livre: a crista nordeste, no Commons',rep='Está na lista futura de Sobreviventes. Decidir em qual das duas entra: aqui o ângulo é o de quem parou.')
+e('apollo-soyuz',t='Inimigos na Terra, eles brindaram com sopa de beterraba',q='Thomas Stafford, Deke Slayton, Vance Brand, Alexei Leonov e Valeri Kubasov',o='órbita da Terra, sobre a Europa',d='17/7/1975',tp='rivais',m='espaço',
+pq='O aperto de mão da Guerra Fria. O melhor é o que veio depois: Stafford e Leonov ficaram amigos por mais de 40 anos.',
+c='A escotilha abre. Um fala a língua do outro, com sotaque. Leonov entrega tubos com rótulo de vodca, ao vivo para o mundo, e dentro há borsch.',
+f='A',du='Leonov dizia que o aperto de mão foi sobre o rio Elba, onde os dois exércitos se encontraram em 1945; outras contas põem a nave em outro ponto. Quase acabou mal: a cabine americana encheu de gás tóxico na descida.',
+ft=['https://www.nasa.gov/history/45-years-ago-historic-handshake-in-space/','https://www.themoscowtimes.com/2015/07/16/russian-and-us-space-legends-meet-40-years-after-handshake-in-space-video-a48224','https://www.theregister.com/2025/07/14/50_apollo_soyuz/'],
+li='perfil de Alexei Leonov; /mishaps/leonov-spacewalk-suit; /historic-expeditions/apollo-10 (Stafford); exploradores do espaço',fo='Sim, ótimas: NASA, domínio público',rep='Neste dia cita em uma linha.')

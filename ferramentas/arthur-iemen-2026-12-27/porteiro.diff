@@ -1,0 +1,5 @@
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -139 +139 @@
+-const RETIDAS = 'um-amigo-na-fronteira|escoltado-no-iemen';
++const RETIDAS = 'um-amigo-na-fronteira';
