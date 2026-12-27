@@ -1,31 +1,26 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1982 erros: 0
-lista: 441; faltam: 25
-ok 1_150_kilometers_wide_stretch_in_the_Sakha_Republic_with_cou-1236a70b (1920, 975)
-ok 20190228_Oymyakon_Russia-9350c332 (1920, 960)
+novas: 0 prontas: 2018 erros: 0
+lista: 460; faltam: 20
+ok 1954_Italian_K2_team-d9c8e672 (1920, 1152)
+ok Armada_de_Pedro_Alvares_Cabral_1500__livro_de_Lisuarte_de_Ab-7db3778b (1600, 1200)
+ok Carta-caminha-folio01r-cda4bf46 (648, 900)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok FRANZ_JOSEF_LAND-_NEAR_CAPE_FLORA__19001494964_-b1afb42b (1920, 1281)
-ok Franz_Josef_Land__Aug_2011-bcd460b8 (1920, 1440)
-ok Gateway_to_Hell-_Batagaika_Crater_ESA22289466-cfb64b9f (1219, 1081)
-ok Lena_River_Delta_-_Landsat_2000-175cd0c3 (1920, 1920)
-ok Me_in_Oymyakon__9726746348_-b514faae (1920, 1411)
-ok Neito_L7_20010910-b930553f (1920, 1453)
-ok Nenets_host__Yamal_1982-918ee4d8 (1920, 1412)
-ok No-nb_bldsa_3f039-777ca481 (1920, 1901)
-ok Oxbow_lake_Yamal_Peninsula_Russia-1df8eab8 (1920, 1285)
-ok Oymyakon_-_190228_DSC_5733-471ea8c4 (1920, 1280)
-ok Oymyakon_-_190228_DSC_5855-11084fcb (1920, 1280)
-ok Polar_Bear__19423201978_-b6d3e43b (1920, 1255)
-ok Verkhoyansk_Range__Republic_of_Sakha__Yakutia___Russia_-_2-2-6247d3a9 (1920, 1280)
-ok Verkhoyansk_Range__Republic_of_Sakha__Yakutia___Russia_-_201-7f094536 (1920, 1267)
-ok Walruses_on_ice_floes-f60cab4c (1920, 1280)
-ok ___________-4b64d66c (1920, 1280)
-ok ______________-95ffc411 (1920, 1440)
-ok ____________-b9c5270f (1920, 1280)
-ok _________________-66bc5310 (1920, 1008)
-ok _________________-a22a88b4 (1920, 1440)
-ok _________________-969e970 (1920, 1280)
-ok _______________-b2d619ea (1920, 1280)
-novas: 24 prontas: 2006 erros: 1
+ok Franz_Chalaupka_Das_Verlassen_der_Tegethoff_am_20_Mai_1874-ffadc23 (1920, 1261)
+ok Hope_Bay-2016-Trinity_Peninsula_Arena_Glacier_01-4169e375 (1920, 1280)
+ok Hope_Bay-2016-Trinity_Peninsula_Depot_Glacier-a85a7878 (1920, 881)
+ok Ice_Axe_of_Amir_Mehdi-622dab76 (1920, 2550)
+ok Julius_Payer_Nie_zur_ck-667ef281 (1209, 876)
+ok Julius_von_Payer_und_Karl_Weyprecht__Haz_nk_s_a_K_lf_ld__187-7cf55a90 (1360, 1079)
+ok K2_campXI_bivouacBonatti-621effcf (1600, 1200)
+ok Karl_Weyprecht-29208eae (1216, 1800)
+ok L_Anse_aux_Meadows__mounds_from_original_Viking_Longhouse-b673e2c6 (1920, 1280)
+ok L_Anse_aux_Meadows__recreated_long_house-644299c4 (1920, 1080)
+ok LanseAuxMeadows_LargeBuilding-dafacb9d (1920, 1440)
+ok Monte_Pascoal__visto_da_Rodovia_BR-498-d3c28a89 (1920, 1440)
+ok Monte_Pascoal-d3aa9897 (1920, 1285)
+ok Pedro_Alvares_Cabral_fleet-3de8b8fa (1296, 2040)
+ok The_Soviet_Union_1970_CPA_3852_stamp__Sloops-of-war_Mirny_an-315748b0 (1920, 1336)
+ok Weyprecht_Kar_csony_1874-52-f2a81634 (1920, 1250)
+novas: 19 prontas: 2035 erros: 1
