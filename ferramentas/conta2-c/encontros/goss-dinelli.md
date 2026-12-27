@@ -15,7 +15,7 @@ Raphaël Dinelli estava numa balsa, sozinho. O barco dele, o Algimouss, já tinh
 
 Goss encostou o veleiro na balsa. Dinelli agarrou o cabo, e com esforço dos dois ele subiu ao convés.
 
-No livro que escreveu depois, Goss conta que virou o homem de frente e viu dois olhos muito inflamados. De dentro da roupa de sobrevivência veio um obrigado fraco. Dinelli não conseguia andar. Goss o arrastou pelos tornozelos, levou-o para dentro, trocou a roupa dele e fez chá doce numa garrafa de ciclista. As mãos do francês estavam geladas e sem uso. Goss o ajudou a segurar a garrafa.
+No livro que escreveu depois, Goss conta que virou o homem de frente e viu dois olhos muito inflamados. De dentro da roupa de sobrevivência veio um obrigado fraco. Dinelli não conseguia andar. Goss o arrastou pelos tornozelos até um canto coberto do convés e tirou a roupa dele ali. Só depois o levou para dentro. Fez chá doce numa garrafa de ciclista. As mãos do francês estavam geladas e sem uso. Goss o ajudou a segurar a garrafa.
 
 ## O francês que largou fora da lista
 
@@ -39,15 +39,15 @@ Não era bem assim. Havia os homens do Orion. Um ano depois, num salão náutico
 
 ## Doze dias e uma garrafa de champanhe
 
-Goss mudou o rumo para Hobart, na Tasmânia. Durante dias, Dinelli mal se mexeu. O inglês dava chá e fazia fisioterapia nele, na cabine de um barco feito para uma pessoa.
+Goss mudou o rumo para Hobart, na Tasmânia. Durante dias, Dinelli mal se mexeu. O inglês dava chá e fazia fisioterapia nele, num barco que corria com uma pessoa só.
 
-Dinelli tinha salvado uma garrafa de champanhe. Os dois brindaram com ela na virada do ano. Foi pelo fax de Goss que o francês pediu a namorada em casamento. Goss foi o padrinho.
+Dinelli tinha levado para bordo uma garrafa de champanhe, conta o site de Goss. Os dois brindaram com ela na virada do ano. Foi pelo fax de Goss que o francês pediu a namorada em casamento. Goss foi o padrinho.
 
 Depois de deixar Dinelli em terra, Goss voltou à regata e a terminou. A França lhe deu a Legião de Honra. Ainda em 1997, os dois atravessaram o Atlântico juntos na Transat Jacques Vabre e venceram na classe deles.
 
-Dinelli diz que aqueles dias a bordo foram difíceis, mas formidáveis, e que ali começou a amizade. Goss diz que o francês recebe pouco crédito: o resgate só deu certo porque ele aguentou vivo.
+Dinelli diz que aqueles dias a bordo foram difíceis, mas formidáveis, e que ali começou a amizade. Goss diz que o francês recebe pouco crédito: ter aguentado vivo foi grande parte do êxito do resgate.
 
-Dinelli voltou a largar na Vendée Globe três vezes. Hoje dirige a construção do Climate Impulse, o avião a hidrogênio de Bertrand Piccard. Em julho de 2026, trinta anos depois, os dois anunciaram que correriam de novo no mesmo barco, na Drheam Cup, na França.
+Dinelli voltou a largar na Vendée Globe três vezes. Em 2024, foi apresentado como chefe da construção do Climate Impulse, o avião a hidrogênio de Bertrand Piccard. Em julho de 2026, trinta anos depois, os dois anunciaram que correriam de novo no mesmo barco, na Drheam Cup, na França.
 
 ---
 
@@ -55,7 +55,7 @@ Dinelli voltou a largar na Vendée Globe três vezes. Hoje dirige a construção
 
 - **O dia em que o barco virou.** Dinelli disse ao Ouest-France, em 2012, que foi em 23 de dezembro. A boats.com e o podcast Spordcast põem o pedido de socorro ou a virada no dia de Natal.
 - **O dia do resgate.** O Irish Times dá 23h40 de Greenwich, em edição do dia 27: seria a noite de 26. A Marinha australiana escreve 27 de dezembro. As duas contas cabem, pelo fuso.
-- **O mar na hora do encontro.** O Irish Times fala em mar mais calmo e vento de 15 milhas por hora. A Marinha australiana fala em condições perigosas.
+- **O mar na hora do encontro.** O Irish Times fala em mar mais calmo e vento de 15 milhas por hora. A Marinha australiana chama o resgate de arriscado, sem descrever o mar.
 - **A distância de Goss.** São 160 milhas para Goss e 150 para a Vendée Globe e a boats.com.
 - **Quanto durou a viagem até Hobart.** Dez dias, disse Goss em 2024. Quinze, disse Dinelli em 2012. Cerca de doze, segundo o blog que transcreve o livro de Goss e o Spordcast.
 
@@ -75,7 +75,7 @@ Todas consultadas em 27/12/2026.
 | https://johnvigor.blogspot.com/2015/03/rescue-n-southern-ocean.html | Sim | **Voz de Goss**: trecho do livro Close to the Wind. Cabo, olhos, obrigado, não andava, chá, garrafa de ciclista. Também 160 milhas e 12 dias, que são do blogueiro |
 | https://www.vendeeglobe.org/en/article/pete-goss-vendee-globe-so-much-more-race | Sim | **Voz de Goss** (9/11/2024): 160 milhas, contra o vento, dez dias, crédito a Dinelli, padrinho |
 | https://www.sail-world.com/news/272327/Shirley-Robertson-talks-with-Pete-Goss | Sim | **Voz de Goss**: rádio com o avião, 70 milhas, "É você!", encontro com piloto e navegador |
-| https://petegoss.com/adventures/vendee-globe/ | Sim | Site de Goss, em terceira pessoa: fax à mulher, chá, fisioterapia, champanhe, pedido de casamento, Jacques Vabre |
+| https://petegoss.com/adventures/vendee-globe/ | Sim | Site de Goss, em terceira pessoa: fax à mulher, chá, fisioterapia, champanhe (levado para bordo por Dinelli), pedido de casamento, Jacques Vabre |
 | https://www.irishtimes.com/news/rival-sails-to-rescue-sinking-sailor-1.119144 | Sim | Jornal de 27/12/1996: idades, casa vendida, dívida, Orion, homem de pé no convés, 23h40 GMT, vento |
 | https://seapower.navy.gov.au/node/3364 | Sim | Marinha australiana: pedido em 26/12, 1.100 milhas náuticas, dois Orion, balsa pouco antes de afundar, 27/12 |
 | https://archives.vendeeglobe.org/en/the-legend/3/1996-1997 | Sim | Dinelli fora da lista, barco de 50 pés de Goss, dois dias, 150 milhas |
@@ -83,7 +83,7 @@ Todas consultadas em 27/12/2026.
 | https://www.spordcast.com/episode/vendee-globe-1996 | Sim | Em francês: qualificação, 12 dias, padrinho no verão de 1997 |
 | https://en.wikipedia.org/wiki/Rapha%C3%ABl_Dinelli | Sim | Só apoio: Vendée Globe de 2000, 2004 e 2008; Jacques Vabre |
 | https://www.sail-world.com/news/297684/?source=rss | Sim | Anúncio da Drheam Cup de julho de 2026; Legião de Honra |
-| https://impulse-foundation.com/newsroom/news/bertrand-piccard-unveils-climate-impulse | Sim | Dinelli dirige a construção do Climate Impulse |
+| https://impulse-foundation.com/newsroom/news/bertrand-piccard-unveils-climate-impulse | Sim | Notícia de 7/2/2024: Dinelli dirigiria a construção do Climate Impulse, prevista para dois anos |
 | https://sailmagazine.com/?p=3782 | Sim | Confirma avião, balsa e hipotermia |
 | https://www.ouest-france.fr/vendee-globe/recit-vendee-globe-je-sens-la-mort-le-sauvetage-perilleux-de-raphael-dinelli-par-pete-goss-7036325 | Só o começo (assinantes) | Nada usado no texto |
 | https://www.independent.co.uk/arts-entertainment/how-we-met-pete-goss-and-raphael-dinelli-1262298.html | **Não** (site bloqueado) | Entrevista de 17/5/1997 com os dois. Nada usado |
@@ -107,3 +107,33 @@ Todas consultadas em 27/12/2026.
 - Os nomes da mulher de Goss e da namorada de Dinelli: não estavam nas páginas lidas. Vale achar e incluir.
 
 **Foto:** não procurei. A LISTA avisa que a do resgate é de imprensa.
+
+## Segunda leitura
+
+Feita em 27/12/2026 por quem não escreveu o texto. Reabri 14 das fontes da tabela e mais uma, a do Cruising Club of America. A ferramenta de leitura resume parte das páginas.
+
+**Mudanças**
+- Roupa: o trecho do livro diz que Goss despiu Dinelli no cockpit, sob a parte coberta, e só depois o levou para dentro. O rascunho dizia o contrário.
+- Champanhe: "tinha salvado" virou "tinha levado para bordo, conta o site de Goss". O site só diz que ele teve a ideia de trazer a garrafa. Não diz como, nem que foi salva do naufrágio.
+- Crédito a Dinelli: "só deu certo porque" virou "foi grande parte do êxito", que é o que Goss diz.
+- "Cabine de um barco feito para uma pessoa" virou "barco que corria com uma pessoa só". A fonte não fala da cabine.
+- Climate Impulse: "Hoje dirige" virou "Em 2024, foi apresentado como chefe". A fonte é de 7/2/2024 e previa dois anos de obra.
+- Quadro, mar no encontro: a Marinha australiana chama o resgate de arriscado. Ela não descreve o mar.
+- Tabela de fontes: ajustei as linhas do champanhe e do Climate Impulse.
+
+**Conferido, sem mudança**
+- "É você!": está na Sail-World como "It's you!". É a lembrança de Goss, na conversa por VHF com o avião, a "setenta milhas ou algo assim".
+- Datas e horas: 23 de dezembro (Ouest-France), 23h40 GMT em jornal do dia 27 (Irish Times), resgate no dia seguinte ao 26 (Marinha).
+- Distâncias: 160 milhas (Goss) e 150 (arquivo da Vendée Globe e boats.com); 1.100 milhas náuticas de Perth (Marinha).
+- Padrinho: a Vendée Globe diz que foi; o site de Goss diz que Dinelli o convidou; o Spordcast dá o verão de 1997.
+
+**Em dúvida**
+- Tempo de busca: doze horas, segundo Dinelli; vinte, segundo o Cruising Club of America (https://cruisingclub.org/awards/1997-blue-water-medal-peter-goss-aboard-aqua-quorum). O texto atribui as doze a Dinelli.
+- Champanhe e pedido de casamento por fax só aparecem no site de Goss.
+- "Dia 27 naquele mar" continua sendo conta pelo fuso, não frase de fonte.
+- Edição do livro: a nota cita Headline, 1998; o blog cita Carroll & Graf, Nova York, 1999. Conferir antes de citar.
+- Seguem sem nome a tripulação do Orion, a mulher de Goss e a namorada de Dinelli. O resultado da Drheam Cup não foi procurado.
+
+**Contagem:** 653 palavras no corpo, 682 com os títulos. Quatro partes, sem travessão.
+
+**Veredito: PODE**, como rascunho. Antes de publicar, conferir no livro de Goss a cena da chegada.

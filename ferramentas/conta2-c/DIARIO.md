@@ -24,8 +24,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | fim-do-mundo: fontes A, B, C, D | P2 | conferidas |
 | fim-do-mundo: texto v2 em português | P2 | pronto |
 | fim-do-mundo: en, es, fr | P2 | pronto (RETORNO-5) |
-| segurança: A, B, C, D | P3 | em conferência |
-| encontros: 4 rascunhos | P3 | na fila |
+| segurança: A, B, C, D | P3 | enviado (RETORNO-6) |
+| encontros: 4 rascunhos | P3 | em escrita |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -130,3 +130,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 15h47: PROMPT-3 lido. Tarefa 1: textos de hoje montados a partir do backup mais novo mais as filas aplicadas (fora do repositório). Quatro assistentes relendo: A = El Salvador, "tempos de tensão", Jordânia, Emirados, Cuba; B = Rússia, Malvinas, Uganda, Ruanda, Hunza, Himalaia; C = vulcões e fichas do mapa; D = Egito, K'gari, Bolívia, Tailândia, Rota da Seda, Socotra, Galápagos.
 - 27/12 16h03: segurança: partes A (14 trocas), B (74) e D (14) entregues. C (vulcões) em andamento. Começa a segunda leitura, por outros assistentes, e o primeiro rascunho de Encontros.
 - 27/12 16h24: segurança: segunda leitura de A, B e D pronta (PODE em todas). LISTA.md e TROCAS.json montados; falta a segunda leitura de C. Rascunhos: Goss e Dinelli pronto; Guillaumet, Sacagawea e Crowther em escrita.
+- 27/12 16h43: segurança terminada: segunda leitura de C feita pela conversa principal. LISTA.md, TROCAS.json (115) e RETORNO-6.md prontos.
+- 27/12 16h48: segurança: o assistente da letra C entregou a segunda leitura completa (10 trocas PODE, com palavras acertadas). TROCAS.json e LISTA.md refeitos. Encontros: Goss e Dinelli escrito e conferido; Guillaumet e Crowther escritos, em conferência.

@@ -61,7 +61,7 @@ Feito pela Conta 2 C para a abertura de 31/12. **Nada foi gravado no site.**
 ## 2. O que uma pessoa precisa abrir (a ferramenta não consegue)
 | Endereço | Por quê | O que procurar |
 |---|---|---|
-| https://bromotenggersemeru.id/ | O guia do Bromo manda comprar ingresso ali. Pede prova de humano, e uma cópia guardada mostrava passeios de Londres e Istambul | BROMO-NOTA |
+| https://bromotenggersemeru.id/ | O guia do Bromo manda comprar ingresso ali. Pede prova de humano, e uma cópia guardada mostrava passeios de Londres e Istambul | Se abre e vende ingresso. As páginas que achei confirmam que é o endereço oficial |
 | https://magma.esdm.go.id/v1/gunung-api/tingkat-aktivitas | Recusa leitura automática | Bromo II, Semeru III, Merapi III, Anak Krakatau II |
 | https://travel.gc.ca/destinations/ + `thailand`, `cuba`, `el-salvador`, `russia`, `uganda`, `rwanda`, `pakistan`, `jordan` | Não abriu ao vivo; só cópias, algumas sem data | "Last updated" e o nível. Na Tailândia, 50 km da fronteira |
 | https://www.gov.br/mre/pt-br/assuntos/portal-consular/alertas-e-noticias/alertas | Pede prova de humano | Alerta depois de 21/7; Rússia |
