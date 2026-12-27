@@ -226,6 +226,28 @@ En 1969, un recensement compta 550 Nambikwara. Au début du siècle, ils étaien
 | -14.718 | -59.163 | Nascente do rio Juruena | referência do rio; o ponto do ataque não está nas fontes | Wikipédia, Juruena River |
 | -14.409 | -56.446 | Diamantino, Mato Grosso | para onde a expedição voltou | Wikipédia, Diamantino |
 
+## O mapa na página (mapas.py)
+
+**[pt]** O rio Juruena, em Mato Grosso, e Diamantino, para onde a expedição voltou. A marca do rio é só uma referência.
+
+- **Rio Juruena (referência)** (22 de outubro de 1907): Foi na margem deste rio que uma flecha bateu no couro que Rondon levava no peito. As fontes não dizem o ponto: a marca fica na nascente do rio.
+- **Diamantino** (1907): Com homens doentes de malária, o grupo voltou para esta cidade.
+
+**[en]** The Juruena River, in Mato Grosso, and Diamantino, where the expedition returned. The river marker is only a reference.
+
+- **Juruena River (reference)** (22 October 1907): It was on the bank of this river that an arrow struck the leather across Rondon’s chest. The sources do not say where: the marker is at the river’s source.
+- **Diamantino** (1907): With men sick with malaria, the group returned to this town.
+
+**[es]** El río Juruena, en Mato Grosso, y Diamantino, adonde volvió la expedición. La marca del río es solo una referencia.
+
+- **Río Juruena (referencia)** (22 de octubre de 1907): Fue en la orilla de este río donde una flecha dio en el cuero que Rondon llevaba en el pecho. Las fuentes no dicen el punto: la marca está en el nacimiento del río.
+- **Diamantino** (1907): Con hombres enfermos de malaria, el grupo volvió a esta ciudad.
+
+**[fr]** La rivière Juruena, au Mato Grosso, et Diamantino, où l’expédition retourna. Le repère de la rivière n’est qu’une référence.
+
+- **Rivière Juruena (référence)** (22 octobre 1907): C’est sur la rive de cette rivière qu’une flèche frappa le cuir qui barrait la poitrine de Rondon. Les sources ne disent pas où : le repère est à la source de la rivière.
+- **Diamantino** (1907): Avec des hommes malades du paludisme, le groupe revint dans cette ville.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b06eb56a9aca99513b3aa1e_rondon-retrato-salvador-1600.webp: retrato de Rondon. Acervo do Instituto Geográfico e Histórico da Bahia, domínio público, via Wikimedia Commons.

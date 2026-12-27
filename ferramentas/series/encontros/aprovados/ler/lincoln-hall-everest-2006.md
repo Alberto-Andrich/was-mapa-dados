@@ -219,6 +219,28 @@ Quelques semaines plus tard, à Katmandou, Hall s’approcha de la table de Bras
 |---|---|---|---|---|
 | 27.98833 | 86.92528 | Everest, cume | referência: Hall foi achado na crista nordeste, abaixo do Segundo Degrau | Wikipédia, Mount Everest (coordenada do cume). Não há ponto exato do encontro |
 
+## O mapa na página (mapas.py)
+
+**[pt]** O Everest e Katmandu, onde Hall agradeceu a Brash. O encontro foi na crista nordeste, e o ponto é aproximado.
+
+- **Crista nordeste do Everest (aprox.)** (26 de maio de 2006): Hall foi achado a cerca de 8.550 metros, do lado do Tibete. As fontes não dão o ponto exato: a marca fica no cume.
+- **Katmandu** (semanas depois): Aqui Hall foi até a mesa de Brash e agradeceu por ele ter aberto mão do cume.
+
+**[en]** Everest and Kathmandu, where Hall thanked Brash. The meeting took place on the northeast ridge, and the point is approximate.
+
+- **Northeast ridge of Everest (approx.)** (26 May 2006): Hall was found at about 8,550 metres, on the Tibetan side. The sources do not give the exact spot: the marker is on the summit.
+- **Kathmandu** (weeks later): Here Hall walked over to Brash’s table and thanked him for giving up his summit.
+
+**[es]** El Everest y Katmandú, donde Hall le dio las gracias a Brash. El encuentro fue en la arista nordeste, y el punto es aproximado.
+
+- **Arista nordeste del Everest (aprox.)** (26 de mayo de 2006): Hall fue encontrado a unos 8550 metros, del lado del Tíbet. Las fuentes no dan el punto exacto: la marca está en la cumbre.
+- **Katmandú** (semanas después): Aquí Hall fue hasta la mesa de Brash y le agradeció que hubiera renunciado a la cumbre.
+
+**[fr]** L’Everest et Katmandou, où Hall remercia Brash. La rencontre eut lieu sur l’arête nord-est, et le point est approximatif.
+
+- **Arête nord-est de l’Everest (approx.)** (26 mai 2006): Hall fut trouvé à environ 8 550 mètres, côté Tibet. Les sources ne donnent pas le point exact : le repère est au sommet.
+- **Katmandou** (des semaines plus tard): Ici, Hall alla jusqu’à la table de Brash et le remercia d’avoir renoncé au sommet.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b09b2259f2f2472f5201692_mp-everest-face-norte-1600.webp: face norte do Everest, já no site. Crédito e legenda: copiar da página onde está. Boa abertura, sem ninguém na foto.

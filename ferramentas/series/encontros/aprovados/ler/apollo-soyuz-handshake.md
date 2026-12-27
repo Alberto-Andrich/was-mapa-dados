@@ -217,6 +217,44 @@ Slayton mourut en 1993, et Koubassov en 2014. En octobre 2019, Stafford se rendi
 | 50.783333 | 67.116667 | Estepe do Cazaquistão, perto de Arkalyk | pouso da Soyuz 19, 21/7/1975 | Wikipédia, Apollo–Soyuz |
 | 22.01 | -163.0125 | Oceano Pacífico, a oeste do Havaí | pouso da Apollo, 24/7/1975 | Wikipédia, Apollo–Soyuz |
 
+## O mapa na página (mapas.py)
+
+**[pt]** De onde as naves saíram, onde pousaram e os dois lugares contados para o aperto de mão.
+
+- **Sobre Metz, segundo a NASA** (17 de julho de 1975): O aperto de mão entre Stafford e Leonov. A posição é a que a NASA dá, um pouco a oeste da cidade francesa.
+- **Rio Elba, segundo Leonov (aprox.)**: Leonov dizia que foi aqui, onde soldados soviéticos e americanos se encontraram em 1945. O ponto é só a região do rio.
+- **Baikonur, Cazaquistão** (15 de julho de 1975): Partida da Soyuz, com Alexei Leonov e Valeri Kubasov.
+- **Flórida, Estados Unidos** (15 de julho de 1975): Partida da Apollo, com Thomas Stafford, Deke Slayton e Vance Brand.
+- **Pouso da Soyuz** (21 de julho de 1975): Na estepe do Cazaquistão, perto de Arkalyk.
+- **Pouso da Apollo** (24 de julho de 1975): No oceano Pacífico, perto do Havaí. Na descida, um gás tóxico entrou na cabine.
+
+**[en]** Where the spacecraft took off, where they landed and the two places given for the handshake.
+
+- **Over Metz, according to NASA** (17 July 1975): The handshake between Stafford and Leonov. The position is the one given by NASA, a little west of the French city.
+- **River Elbe, according to Leonov (approx.)**: Leonov said it was here, where Soviet and American soldiers met in 1945. The point only shows the area of the river.
+- **Baikonur, Kazakhstan** (15 July 1975): Launch of the Soyuz, with Alexei Leonov and Valeri Kubasov.
+- **Florida, United States** (15 July 1975): Launch of the Apollo, with Thomas Stafford, Deke Slayton and Vance Brand.
+- **Soyuz landing** (21 July 1975): On the steppe of Kazakhstan, near Arkalyk.
+- **Apollo splashdown** (24 July 1975): In the Pacific Ocean, near Hawaii. On the way down, a toxic gas entered the cabin.
+
+**[es]** De dónde salieron las naves, dónde aterrizaron y los dos lugares que se cuentan para el apretón de manos.
+
+- **Sobre Metz, según la NASA** (17 de julio de 1975): El apretón de manos entre Stafford y Leónov. La posición es la que da la NASA, un poco al oeste de la ciudad francesa.
+- **Río Elba, según Leónov (aprox.)**: Leónov decía que fue aquí, donde soldados soviéticos y estadounidenses se encontraron en 1945. El punto es solo la zona del río.
+- **Baikonur, Kazajistán** (15 de julio de 1975): Partida de la Soyuz, con Alexei Leónov y Valeri Kubásov.
+- **Florida, Estados Unidos** (15 de julio de 1975): Partida de la Apolo, con Thomas Stafford, Deke Slayton y Vance Brand.
+- **Aterrizaje de la Soyuz** (21 de julio de 1975): En la estepa de Kazajistán, cerca de Arkalyk.
+- **Amerizaje de la Apolo** (24 de julio de 1975): En el océano Pacífico, cerca de Hawái. En el descenso, un gas tóxico entró en la cabina.
+
+**[fr]** D’où partirent les vaisseaux, où ils se posèrent et les deux lieux avancés pour la poignée de main.
+
+- **Au-dessus de Metz, selon la NASA** (17 juillet 1975): La poignée de main entre Stafford et Leonov. La position est celle donnée par la NASA, un peu à l’ouest de la ville.
+- **L’Elbe, selon Leonov (approx.)**: Leonov disait que c’était ici, là où des soldats soviétiques et américains se rencontrèrent en 1945. Le point n’indique que la région du fleuve.
+- **Baïkonour, Kazakhstan** (15 juillet 1975): Départ du Soyouz, avec Alexeï Leonov et Valeri Koubassov.
+- **Floride, États-Unis** (15 juillet 1975): Départ de l’Apollo, avec Thomas Stafford, Deke Slayton et Vance Brand.
+- **Atterrissage du Soyouz** (21 juillet 1975): Dans la steppe du Kazakhstan, près d’Arkalyk.
+- **Amerrissage de l’Apollo** (24 juillet 1975): Dans l’océan Pacifique, près d’Hawaï. Pendant la descente, un gaz toxique entra dans la cabine.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp: retrato de Leonov, 1974. NASA, domínio público (crédito do perfil dele no site).

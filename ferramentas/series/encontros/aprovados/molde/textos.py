@@ -33,3 +33,8 @@ TIPO={ # rótulo e cor (texto branco por cima)
 'não terminou bem':({'pt':'Não terminou bem','en':'It did not end well','es':'No terminó bien','fr':'Une fin sombre'},'#5a2a2a')}
 AS={'pt':'Escrito com IA, com fontes citadas. O Conselho Editorial lê uma amostra das páginas · Publicado em {}','en':'Written with AI, with sources cited. The Editorial Council reviews a sample of the pages · Published {}','es':'Escrito con IA, con fuentes citadas. El Consejo Editorial lee una muestra de las páginas · Publicado el {}','fr':'Écrit avec l’IA, sources citées. Le Conseil éditorial relit un échantillon des pages · Publié le {}'}
 MES={'pt':'jan. fev. mar. abr. maio jun. jul. ago. set. out. nov. dez.','en':'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec','es':'ene. feb. mar. abr. may. jun. jul. ago. sept. oct. nov. dic.','fr':'janv. févr. mars avr. mai juin juil. août sept. oct. nov. déc.'}
+# mapa da WAS (um por história)
+NOMAPA={'pt':'No mapa','en':'On the map','es':'En el mapa','fr':'Sur la carte'}
+LUGAR={'pt':'Lugar desta história','en':'Place in this story','es':'Lugar de esta historia','fr':'Lieu de cette histoire'}
+LUGARES={'pt':'Lugares no mapa: ','en':'Places on the map: ','es':'Lugares en el mapa: ','fr':'Lieux sur la carte : '}
+CREDITO={'pt':'Mapa elaborado pela WAS sobre dados de domínio público do Natural Earth.','en':'Map made by the WAS using public domain data from Natural Earth.','es':'Mapa elaborado por la WAS con datos de dominio público de Natural Earth.','fr':'Carte réalisée par la WAS à partir de données du domaine public de Natural Earth.'}

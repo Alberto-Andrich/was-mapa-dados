@@ -199,6 +199,48 @@ Sijilmassa n’est plus aujourd’hui qu’un champ de ruines à côté de Rissa
 | 35.77 | -5.8 | Tânger | terra de Ibn Battuta | coordenada geral da cidade; já deve estar na rota do mapa da WAS |
 | 35.889 | -5.316 | Ceuta | terra dos irmãos al-Bushri | coordenada geral da cidade |
 
+## O mapa na página (mapas.py)
+
+**[pt]** Os dois encontros com os irmãos al-Bushri, nas duas pontas da viagem. As rotas são aproximadas, e Fuzhou é só o lugar mais provável.
+
+- **Fuzhou (talvez)** (por volta de 1346): O encontro com al-Bushri. O tradutor Gibb achava que Qanjanfu era Fuzhou; outras cidades já foram sugeridas.
+- **Sijilmasa** (por volta de 1351): A cidade das caravanas, onde morava o irmão, Abu Muhammad al-Bushri. Hoje é um campo de ruínas ao lado de Rissani.
+- **Tânger** (1325): A terra de Ibn Battuta, de onde ele saiu aos 21 anos para ir a Meca.
+- **Ceuta**: A terra dos irmãos al-Bushri, a menos de 60 quilômetros de Tânger.
+- **Délhi**: Onde Ibn Battuta foi juiz do sultão e viu al-Bushri pela primeira vez, ainda sem barba.
+- *Rota:* **Ida até a China (aproximada)**: De 1325 a cerca de 1346, por Meca e Délhi. O traçado é simplificado e deixa de fora outras viagens.
+- *Rota:* **Volta ao Marrocos e ida a Sijilmasa (aproximada)**: Ele chegou ao Marrocos em 1349. Dois anos depois, foi ao Mali e parou em Sijilmasa.
+
+**[en]** The two meetings with the al-Bushri brothers, at either end of the journey. The routes are approximate, and Fuzhou is only the most likely place.
+
+- **Fuzhou (perhaps)** (around 1346): The meeting with al-Bushri. The translator Gibb thought Qanjanfu was Fuzhou; other cities have been suggested.
+- **Sijilmasa** (around 1351): The caravan city where the brother, Abu Muhammad al-Bushri, lived. Today it is a field of ruins next to Rissani.
+- **Tangier** (1325): Ibn Battuta’s home, which he left at 21 to go to Mecca.
+- **Ceuta**: Home of the al-Bushri brothers, less than 60 kilometres from Tangier.
+- **Delhi**: Where Ibn Battuta was a judge for the sultan and first saw al-Bushri, then still beardless.
+- *Rota:* **Outward journey to China (approximate)**: From 1325 to about 1346, by way of Mecca and Delhi. The line is simplified and leaves out other journeys.
+- *Rota:* **Return to Morocco and on to Sijilmasa (approximate)**: He reached Morocco in 1349. Two years later, he went to Mali and stopped in Sijilmasa.
+
+**[es]** Los dos encuentros con los hermanos al-Bushri, en las dos puntas del viaje. Las rutas son aproximadas, y Fuzhou es solo el lugar más probable.
+
+- **Fuzhou (quizá)** (hacia 1346): El encuentro con al-Bushri. El traductor Gibb creía que Qanjanfu era Fuzhou; se han sugerido otras ciudades.
+- **Sijilmasa** (hacia 1351): La ciudad de las caravanas, donde vivía el hermano, Abu Muhammad al-Bushri. Hoy es un campo de ruinas junto a Rissani.
+- **Tánger** (1325): La tierra de Ibn Battuta, de donde salió a los 21 años para ir a La Meca.
+- **Ceuta**: La tierra de los hermanos al-Bushri, a menos de 60 kilómetros de Tánger.
+- **Delhi**: Donde Ibn Battuta fue juez del sultán y vio por primera vez a al-Bushri, todavía sin barba.
+- *Rota:* **Ida hasta China (aproximada)**: De 1325 a cerca de 1346, por La Meca y Delhi. El trazado está simplificado y deja fuera otros viajes.
+- *Rota:* **Vuelta a Marruecos e ida a Sijilmasa (aproximada)**: Llegó a Marruecos en 1349. Dos años después, fue a Malí y paró en Sijilmasa.
+
+**[fr]** Les deux rencontres avec les frères al-Bushri, aux deux bouts du voyage. Les routes sont approximatives, et Fuzhou n’est que le lieu le plus probable.
+
+- **Fuzhou (peut-être)** (vers 1346): La rencontre avec al-Bushri. Le traducteur Gibb pensait que Qanjanfu était Fuzhou ; d’autres villes ont été proposées.
+- **Sijilmassa** (vers 1351): La ville des caravanes, où vivait le frère, Abu Muhammad al-Bushri. C’est aujourd’hui un champ de ruines à côté de Rissani.
+- **Tanger** (1325): La terre d’Ibn Battuta, d’où il partit à 21 ans pour La Mecque.
+- **Ceuta**: La terre des frères al-Bushri, à moins de 60 kilomètres de Tanger.
+- **Delhi**: Là où Ibn Battuta fut juge du sultan et vit al-Bushri pour la première fois, encore sans barbe.
+- *Rota:* **Aller jusqu’en Chine (approximatif)**: De 1325 à 1346 environ, par La Mecque et Delhi. Le tracé est simplifié et omet d’autres voyages.
+- *Rota:* **Retour au Maroc, puis Sijilmassa (approximatif)**: Il arriva au Maroc en 1349. Deux ans plus tard, il partit pour le Mali et s’arrêta à Sijilmassa.
+
 ## Imagens
 
 - **TEMOS** File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg, 3.712 x 2.647: detalhe do Atlas Catalão, atribuído a Abraham Cresques, domínio público. Vista, boa. É a abertura.

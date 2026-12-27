@@ -231,6 +231,36 @@ Selon les éditeurs des journaux, elle est sans doute morte en 1812, à environ 
 | 45.927 | -111.505 | Three Forks, Montana | onde ela foi capturada, por volta de 1800 | coordenada geral; conferir ao gravar |
 | 44.974 | -113.445 | Lemhi Pass, divisa de Montana e Idaho | caminho para a terra dos Agaidika | coordenada geral; conferir ao gravar |
 
+## O mapa na página (mapas.py)
+
+**[pt]** Do lugar onde Sacagawea foi levada, ainda menina, ao lugar onde reencontrou a sua gente. O caminho é aproximado.
+
+- **Camp Fortunate** (17 de agosto de 1805): O acampamento onde Sacagawea reencontrou a sua gente e o chefe Cameahwait. Hoje o lugar está debaixo do lago Clark Canyon.
+- **Three Forks** (por volta de 1800): Perto daqui, guerreiros Hidatsa atacaram o grupo dela e a levaram. Ela tinha uns 12 anos.
+- **Passo Lemhi**: A passagem nas montanhas para o vale do Lemhi, terra dos Agaidika, o povo de Cameahwait.
+- *Rota:* **Caminho da expedição, 1805 (aproximado)**: De Three Forks, a expedição de Lewis e Clark subiu os rios até onde os barcos passavam. Dali, precisava dos cavalos para cruzar as montanhas.
+
+**[en]** From the place where Sacagawea was taken as a girl to the place where she met her people again. The route is approximate.
+
+- **Camp Fortunate** (17 August 1805): The camp where Sacagawea met her people and Chief Cameahwait again. Today the place lies under Clark Canyon Reservoir.
+- **Three Forks** (around 1800): Near here, Hidatsa warriors attacked her group and took her away. She was about 12.
+- **Lemhi Pass**: The mountain pass into the Lemhi valley, land of the Agaidika, Cameahwait’s people.
+- *Rota:* **The expedition’s route, 1805 (approximate)**: From Three Forks, the Lewis and Clark expedition went up the rivers as far as the boats could go. From there, it needed horses to cross the mountains.
+
+**[es]** Del lugar donde se llevaron a Sacagawea, todavía niña, al lugar donde se reencontró con su gente. El camino es aproximado.
+
+- **Camp Fortunate** (17 de agosto de 1805): El campamento donde Sacagawea se reencontró con su gente y con el jefe Cameahwait. Hoy el lugar está bajo el lago Clark Canyon.
+- **Three Forks** (hacia 1800): Cerca de aquí, guerreros Hidatsa atacaron a su grupo y se la llevaron. Tenía unos 12 años.
+- **Paso Lemhi**: El paso de montaña hacia el valle del Lemhi, tierra de los Agaidika, el pueblo de Cameahwait.
+- *Rota:* **Camino de la expedición, 1805 (aproximado)**: Desde Three Forks, la expedición de Lewis y Clark subió los ríos hasta donde pasaban los barcos. Desde allí, necesitaba los caballos para cruzar las montañas.
+
+**[fr]** Du lieu où Sacagawea fut enlevée, encore enfant, à celui où elle retrouva les siens. Le chemin est approximatif.
+
+- **Camp Fortunate** (17 août 1805): Le camp où Sacagawea retrouva les siens et le chef Cameahwait. Aujourd’hui, le lieu se trouve sous le lac Clark Canyon.
+- **Three Forks** (vers 1800): Près d’ici, des guerriers Hidatsa attaquèrent son groupe et l’enlevèrent. Elle avait environ 12 ans.
+- **Col Lemhi**: Le passage dans les montagnes vers la vallée de la Lemhi, terre des Agaidika, le peuple de Cameahwait.
+- *Rota:* **Route de l’expédition, 1805 (approximative)**: Depuis Three Forks, l’expédition de Lewis et Clark remonta les rivières aussi loin que les bateaux passaient. De là, il lui fallait des chevaux pour franchir les montagnes.
+
 ## Imagens
 
 - **TEMOS** File:Lewis and Clark Reach Shoshone Camp Led by Sacajawea.jpg: óleo de Charles M. Russell, 1918, Gilcrease Museum. Domínio público na página do Commons (lida em busca). É a cena desta página, imaginada 113 anos depois. Primeira escolha para a abertura.

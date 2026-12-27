@@ -46,7 +46,7 @@ O *Igloo* parou em Arctic Bay no dia 3 de setembro. Faltavam menos de 400 quilô
 
 Na saída, ancorou em Pond Inlet, no norte da ilha de Baffin, ao lado de outro grupo de velejadores, amigos de Beto e Igor. Eles contaram depois, no site Mar Sem Fim, a surpresa de acordar com o barco de Belov ali do lado. A tripulação dele trazia uma notícia: Beto e Igor estavam em Arctic Bay.
 
-> **O que ainda se discute.** Acaso ou combinado? O site ExplorersWeb escreveu que foi puro acaso. Mas o projeto da Rota Polar, em 2019, previa o *Fraternidade* como barco de apoio, e um site de vela repetiu isso em junho de 2022. No fim, o *Igloo* foi sem apoio: em 4 de agosto, Igor Bely escreveu ao Great White Con para pedir a correção. Alberto diz que não foi uma coisa nem outra: uns acompanhavam a expedição dos outros, e as datas coincidiram. Falta também o lugar do segundo encontro. Alberto tem certeza de que ele aconteceu, mas não se lembra de onde. Pode ter sido em Gjoa Haven, de onde os dois barcos partiram no mesmo dia, mas nenhuma fonte que lemos diz o lugar. E o dia do primeiro só dá para cercar: entre 6 e 9 de agosto.
+> **O que ainda se discute.** Acaso ou combinado? O site ExplorersWeb escreveu que foi puro acaso. Mas o projeto da Rota Polar, em 2019, previa o *Fraternidade* como barco de apoio, e um site de vela repetiu isso em junho de 2022. No fim, o *Igloo* foi sem apoio: em 4 de agosto, Igor Bely escreveu ao Great White Con para pedir a correção. Alberto diz que não foi uma coisa nem outra: uns acompanhavam a expedição dos outros, e as datas coincidiram. Falta também o lugar do segundo encontro. Alberto confirma que ele aconteceu; o lugar está a confirmar. Pode ter sido em Gjoa Haven, de onde os dois barcos partiram no mesmo dia, mas nenhuma fonte que lemos diz o lugar. E o dia do primeiro só dá para cercar: entre 6 e 9 de agosto.
 
 > **Outro encontro da casa: Minas Gerais.** Entre agosto e setembro de 2014, [Roy Rudnick e Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), do [Mundo por Terra](/world/world-by-land), passaram pela casa de Alberto Andrich, em Minas Gerais. Ele conta que os dois fizeram com ele um curso de produção audiovisual. Foi bem na época da partida para a segunda volta ao mundo: a Latitude 70 saiu em 17 de agosto daquele ano e durou até 2017. Foram 51 países num Land Rover, com três metas acima dos 70 graus norte, no Alasca, na Rússia e na Noruega. O casal publicou livros e um documentário.
 
@@ -90,7 +90,7 @@ The weather held *Igloo* a few days more. Beto reported that he could not leave 
 
 On her way out she anchored at Pond Inlet, in the north of Baffin Island, next to another group of sailors, friends of Beto and Igor. They later wrote on the website Mar Sem Fim of their surprise at waking to find Belov’s boat beside them. His crew had news to share: Beto and Igor were in Arctic Bay.
 
-> **What is still debated.** Chance or plan? The website ExplorersWeb called it pure chance. Yet in 2019 the Polar Route project listed *Fraternidade* as its support boat, and a sailing website repeated this in June 2022. In the end *Igloo* sailed without support: on 4 August Igor Bely wrote to Great White Con asking for a correction. Alberto says it was neither: each team was following the other’s expedition, and the dates happened to match. The place of the second meeting is also missing. Alberto is certain it happened but does not remember where. It may have been Gjoa Haven, which both boats left on the same day, but no source we have read names the place. As for the day of the first, we can only narrow it down to between 6 and 9 August.
+> **What is still debated.** Chance or plan? The website ExplorersWeb called it pure chance. Yet in 2019 the Polar Route project listed *Fraternidade* as its support boat, and a sailing website repeated this in June 2022. In the end *Igloo* sailed without support: on 4 August Igor Bely wrote to Great White Con asking for a correction. Alberto says it was neither: each team was following the other’s expedition, and the dates happened to match. The place of the second meeting is also missing. Alberto confirms that it happened; the place is still to be confirmed. It may have been Gjoa Haven, which both boats left on the same day, but no source we have read names the place. As for the day of the first, we can only narrow it down to between 6 and 9 August.
 
 > **Another meeting of ours: Minas Gerais.** Between August and September 2014, [Roy Rudnick and Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), of [World by Land](/world/world-by-land), stopped at Alberto Andrich’s home in the Brazilian state of Minas Gerais. He says they took a course in video production with him. It was just when their second drive around the world was starting: Latitude 70 set off on 17 August that year and ran until 2017. It took in 51 countries in a Land Rover, with three goals above 70 degrees north, in Alaska, Russia and Norway. The couple went on to publish books and a documentary.
 
@@ -134,7 +134,7 @@ El *Igloo* se detuvo en Arctic Bay el 3 de septiembre. Faltaban menos de 400 kil
 
 A la salida fondeó en Pond Inlet, en el norte de la isla de Baffin, junto a otro grupo de navegantes, amigos de Beto e Igor. Ellos contaron después, en el sitio Mar Sem Fim, la sorpresa de despertar con el barco de Belov al lado. Su tripulación traía una noticia: Beto e Igor estaban en Arctic Bay.
 
-> **Lo que aún se discute.** ¿Casualidad o acuerdo? El sitio ExplorersWeb escribió que fue pura casualidad. Pero en 2019 el proyecto de la Ruta Polar contaba con el *Fraternidade* como barco de apoyo, y una web de vela lo repitió en junio de 2022. Al final, el *Igloo* fue sin apoyo: el 4 de agosto, Igor Bely escribió a Great White Con para pedir que lo corrigieran. Alberto dice que no fue ni lo uno ni lo otro: cada grupo seguía la expedición del otro, y las fechas coincidieron. Falta también el lugar del segundo encuentro. Alberto está seguro de que ocurrió, pero no recuerda dónde. Pudo ser en Gjoa Haven, de donde los dos barcos zarparon el mismo día, pero ninguna fuente que hayamos leído nombra el lugar. Y el día del primero solo se puede acotar: entre el 6 y el 9 de agosto.
+> **Lo que aún se discute.** ¿Casualidad o acuerdo? El sitio ExplorersWeb escribió que fue pura casualidad. Pero en 2019 el proyecto de la Ruta Polar contaba con el *Fraternidade* como barco de apoyo, y una web de vela lo repitió en junio de 2022. Al final, el *Igloo* fue sin apoyo: el 4 de agosto, Igor Bely escribió a Great White Con para pedir que lo corrigieran. Alberto dice que no fue ni lo uno ni lo otro: cada grupo seguía la expedición del otro, y las fechas coincidieron. Falta también el lugar del segundo encuentro. Alberto confirma que ocurrió; el lugar está por confirmar. Pudo ser en Gjoa Haven, de donde los dos barcos zarparon el mismo día, pero ninguna fuente que hayamos leído nombra el lugar. Y el día del primero solo se puede acotar: entre el 6 y el 9 de agosto.
 
 > **Otro encuentro de la casa: Minas Gerais.** Entre agosto y septiembre de 2014, [Roy Rudnick y Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), de [Mundo por Terra](/world/world-by-land), pasaron por la casa de Alberto Andrich, en Minas Gerais, Brasil. Él cuenta que hicieron con él un curso de producción audiovisual. Fue justo cuando empezaba su segunda vuelta al mundo: Latitude 70 partió el 17 de agosto de ese año y duró hasta 2017. Fueron 51 países en un Land Rover, con tres metas por encima de los 70 grados norte, en Alaska, Rusia y Noruega. La pareja publicó libros y un documental.
 
@@ -178,7 +178,7 @@ L’*Igloo* s’est arrêté à Arctic Bay le 3 septembre. Pond Inlet, la fin du
 
 À la sortie, il a mouillé à Pond Inlet, au nord de l’île de Baffin, à côté d’un autre groupe de navigateurs, amis de Beto et d’Igor. Ils ont raconté plus tard, sur le site Mar Sem Fim, leur surprise au réveil : le bateau de Belov était là, tout près. Son équipage apportait une nouvelle : Beto et Igor étaient à Arctic Bay.
 
-> **Ce qui fait encore débat.** Hasard ou rendez-vous ? Le site ExplorersWeb a parlé de pur hasard. Pourtant, en 2019, le projet de la Route polaire prévoyait le *Fraternidade* comme bateau d’assistance, et un site de voile l’a répété en juin 2022. Finalement, l’*Igloo* est parti sans assistance : le 4 août, Igor Bely a écrit à Great White Con pour demander une correction. Pour Alberto, ce n’était ni l’un ni l’autre : chacun suivait l’expédition de l’autre, et les dates ont coïncidé. Il manque aussi le lieu de la seconde rencontre. Alberto est certain qu’elle a eu lieu, mais ne se rappelle plus où. C’était peut-être Gjoa Haven, d’où les deux bateaux sont repartis le même jour, mais aucune source que nous avons lue ne nomme l’endroit. Quant au jour de la première, on peut seulement le situer entre le 6 et le 9 août.
+> **Ce qui fait encore débat.** Hasard ou rendez-vous ? Le site ExplorersWeb a parlé de pur hasard. Pourtant, en 2019, le projet de la Route polaire prévoyait le *Fraternidade* comme bateau d’assistance, et un site de voile l’a répété en juin 2022. Finalement, l’*Igloo* est parti sans assistance : le 4 août, Igor Bely a écrit à Great White Con pour demander une correction. Pour Alberto, ce n’était ni l’un ni l’autre : chacun suivait l’expédition de l’autre, et les dates ont coïncidé. Il manque aussi le lieu de la seconde rencontre. Alberto confirme qu’elle a eu lieu ; le lieu reste à confirmer. C’était peut-être Gjoa Haven, d’où les deux bateaux sont repartis le même jour, mais aucune source que nous avons lue ne nomme l’endroit. Quant au jour de la première, on peut seulement le situer entre le 6 et le 9 août.
 
 > **Une autre rencontre de la maison : le Minas Gerais.** Entre août et septembre 2014, [Roy Rudnick et Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), de [Mundo por Terra](/world/world-by-land), sont passés chez Alberto Andrich, dans le Minas Gerais, au Brésil. Il raconte qu’ils ont suivi avec lui une formation à la production audiovisuelle. C’était juste au moment où commençait leur second tour du monde : Latitude 70 est partie le 17 août de cette année-là et a duré jusqu’en 2017. Au total, 51 pays en Land Rover, avec trois objectifs au-delà de 70 degrés nord, en Alaska, en Russie et en Norvège. Le couple a ensuite publié des livres et un documentaire.
 
@@ -213,6 +213,52 @@ L’*Igloo* s’est arrêté à Arctic Bay le 3 septembre. Pond Inlet, la fin du
 | 69.44 | -133.03 | Tuktoyaktuk | partida do Igloo, 19/7/2022 | mapa da WAS, rota rotapolar |
 | 73.04 | -85.15 | Arctic Bay | fim da Rota Polar, 3/9/2022 | mapa da WAS, rota rotapolar |
 | -12.97 | -38.5 | Salvador | partida do Fraternidade, 5/2/2022 | mapa da WAS, rota belov-2022 |
+
+## O mapa na página (mapas.py)
+
+**[pt]** As rotas do Igloo e do Fraternidade em 2022. O lugar do segundo encontro está a confirmar e por isso não aparece.
+
+- **Cambridge Bay** (agosto de 2022): Iqaluktuuttiaq, em inuinnaqtun. O Igloo chegou em 5 de agosto, o Fraternidade logo depois, e a festa foi a bordo do veleiro de Belov.
+- **Tuktoyaktuk** (19 de julho de 2022): Beto Pandiani e Igor Bely esperaram uns 20 dias pelo gelo e partiram daqui no Igloo.
+- **Gjoa Haven** (25 de agosto de 2022): Os dois barcos saíram daqui no mesmo dia.
+- **Arctic Bay** (3 de setembro de 2022): Onde o Igloo parou, com o verão no fim.
+- **Pond Inlet** (setembro de 2022): O Fraternidade ancorou ao lado de velejadores amigos de Beto e Igor e deu a notícia: os dois estavam em Arctic Bay.
+- **Salvador, Bahia** (5 de fevereiro de 2022): De onde o Fraternidade saiu, com Aleixo Belov no comando.
+- *Rota:* **Igloo, de Tuktoyaktuk a Arctic Bay**: Beto Pandiani e Igor Bely, num barco de 7,6 metros, só com velas e pedais.
+- *Rota:* **Fraternidade, de Salvador à Passagem Noroeste**: Aleixo Belov e a tripulação, num veleiro de 21 metros, pelo Alasca.
+
+**[en]** The routes of the Igloo and the Fraternidade in 2022. The place of the second meeting is still to be confirmed, so it is not shown.
+
+- **Cambridge Bay** (August 2022): Iqaluktuuttiaq, in Inuinnaqtun. The Igloo arrived on 5 August, the Fraternidade soon after, and the party was aboard Belov’s boat.
+- **Tuktoyaktuk** (19 July 2022): Beto Pandiani and Igor Bely waited about 20 days for the ice and set off from here in the Igloo.
+- **Gjoa Haven** (25 August 2022): Both boats left here on the same day.
+- **Arctic Bay** (3 September 2022): Where the Igloo stopped, as summer was ending.
+- **Pond Inlet** (September 2022): The Fraternidade anchored next to sailors who were friends of Beto and Igor and passed on the news: the two were in Arctic Bay.
+- **Salvador, Bahia** (5 February 2022): Where the Fraternidade set out from, with Aleixo Belov in command.
+- *Rota:* **Igloo, from Tuktoyaktuk to Arctic Bay**: Beto Pandiani and Igor Bely, in a 7.6-metre boat with only sails and pedals.
+- *Rota:* **Fraternidade, from Salvador to the Northwest Passage**: Aleixo Belov and his crew, in a 21-metre sailing boat, by way of Alaska.
+
+**[es]** Las rutas del Igloo y del Fraternidade en 2022. El lugar del segundo encuentro está por confirmar y por eso no aparece.
+
+- **Cambridge Bay** (agosto de 2022): Iqaluktuuttiaq, en inuinnaqtun. El Igloo llegó el 5 de agosto, el Fraternidade poco después, y la fiesta fue a bordo del velero de Belov.
+- **Tuktoyaktuk** (19 de julio de 2022): Beto Pandiani e Igor Bely esperaron unos 20 días por el hielo y partieron de aquí en el Igloo.
+- **Gjoa Haven** (25 de agosto de 2022): Los dos barcos salieron de aquí el mismo día.
+- **Arctic Bay** (3 de septiembre de 2022): Donde el Igloo se detuvo, con el verano por terminar.
+- **Pond Inlet** (septiembre de 2022): El Fraternidade fondeó junto a navegantes amigos de Beto e Igor y dio la noticia: los dos estaban en Arctic Bay.
+- **Salvador, Bahía** (5 de febrero de 2022): De donde salió el Fraternidade, con Aleixo Belov al mando.
+- *Rota:* **Igloo, de Tuktoyaktuk a Arctic Bay**: Beto Pandiani e Igor Bely, en un barco de 7,6 metros, solo con velas y pedales.
+- *Rota:* **Fraternidade, de Salvador al Paso del Noroeste**: Aleixo Belov y su tripulación, en un velero de 21 metros, por Alaska.
+
+**[fr]** Les routes de l’Igloo et du Fraternidade en 2022. Le lieu de la deuxième rencontre reste à confirmer et n’est donc pas indiqué.
+
+- **Cambridge Bay** (août 2022): Iqaluktuuttiaq, en inuinnaqtun. L’Igloo arriva le 5 août, le Fraternidade peu après, et la fête eut lieu à bord du voilier de Belov.
+- **Tuktoyaktuk** (19 juillet 2022): Beto Pandiani et Igor Bely attendirent la glace une vingtaine de jours et partirent d’ici sur l’Igloo.
+- **Gjoa Haven** (25 août 2022): Les deux bateaux partirent d’ici le même jour.
+- **Arctic Bay** (3 septembre 2022): Là où l’Igloo s’arrêta, à la fin de l’été.
+- **Pond Inlet** (septembre 2022): Le Fraternidade mouilla à côté de navigateurs amis de Beto et Igor et donna la nouvelle : les deux étaient à Arctic Bay.
+- **Salvador, Bahia** (5 février 2022): D’où partit le Fraternidade, commandé par Aleixo Belov.
+- *Rota:* **Igloo, de Tuktoyaktuk à Arctic Bay**: Beto Pandiani et Igor Bely, sur un bateau de 7,6 mètres, à la voile et aux pédales seulement.
+- *Rota:* **Fraternidade, de Salvador au passage du Nord-Ouest**: Aleixo Belov et son équipage, sur un voilier de 21 mètres, par l’Alaska.
 
 ## Imagens
 

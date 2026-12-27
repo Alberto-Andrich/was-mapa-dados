@@ -226,6 +226,40 @@ La baie des Baleines n’existe plus. En 1987, un iceberg de 154 kilomètres se 
 | -78.5 | -164.333 | Baía das Baleias (posição histórica) | o encontro e a base de Amundsen | Wikipédia, Bay of Whales |
 | -77.633 | 166.4 | Cabo Evans, Ilha de Ross | base de Scott | Wikipédia, Cape Evans |
 
+## O mapa na página (mapas.py)
+
+**[pt]** A Baía das Baleias, a base de Scott e o Polo Sul. Os dois caminhos são aproximados.
+
+- **Baía das Baleias** (4 de fevereiro de 1911): Onde o Terra Nova achou o Fram. A posição é a da época: um pedaço enorme de gelo se soltou em 1987, e a baía já não existe.
+- **Cabo Evans** (22 de fevereiro de 1911): A base de Scott, na ilha de Ross. A notícia do Fram chegou a ele nesse dia, numa carta de Campbell.
+- **Polo Sul** (dezembro de 1911 e janeiro de 1912): Amundsen chegou em 14 de dezembro. Scott, 34 dias depois, em 17 de janeiro.
+- *Rota:* **Amundsen, ida ao polo (aproximado)**: O caminho dos noruegueses, com trenós e cachorros, desde a Baía das Baleias.
+- *Rota:* **Scott, ida ao polo (aproximado)**: Scott e quatro companheiros chegaram ao polo. Os cinco morreram na volta.
+
+**[en]** The Bay of Whales, Scott’s base and the South Pole. Both routes are approximate.
+
+- **Bay of Whales** (4 February 1911): Where the Terra Nova found the Fram. The position is that of the time: a huge piece of ice broke off in 1987, and the bay no longer exists.
+- **Cape Evans** (22 February 1911): Scott’s base, on Ross Island. News of the Fram reached him that day, in a letter from Campbell.
+- **South Pole** (December 1911 and January 1912): Amundsen arrived on 14 December. Scott came 34 days later, on 17 January.
+- *Rota:* **Amundsen, route to the Pole (approximate)**: The Norwegians’ route, with sledges and dogs, from the Bay of Whales.
+- *Rota:* **Scott, route to the Pole (approximate)**: Scott and four companions reached the Pole. All five died on the way back.
+
+**[es]** La Bahía de las Ballenas, la base de Scott y el Polo Sur. Los dos caminos son aproximados.
+
+- **Bahía de las Ballenas** (4 de febrero de 1911): Donde el Terra Nova encontró al Fram. La posición es la de la época: un enorme pedazo de hielo se desprendió en 1987, y la bahía ya no existe.
+- **Cabo Evans** (22 de febrero de 1911): La base de Scott, en la isla de Ross. La noticia del Fram le llegó ese día, en una carta de Campbell.
+- **Polo Sur** (diciembre de 1911 y enero de 1912): Amundsen llegó el 14 de diciembre. Scott, 34 días después, el 17 de enero.
+- *Rota:* **Amundsen, ida al polo (aproximado)**: El camino de los noruegos, con trineos y perros, desde la Bahía de las Ballenas.
+- *Rota:* **Scott, ida al polo (aproximado)**: Scott y cuatro compañeros llegaron al polo. Los cinco murieron en la vuelta.
+
+**[fr]** La baie des Baleines, la base de Scott et le pôle Sud. Les deux chemins sont approximatifs.
+
+- **Baie des Baleines** (4 février 1911): Là où le Terra Nova trouva le Fram. La position est celle de l’époque : un énorme morceau de glace se détacha en 1987, et la baie n’existe plus.
+- **Cap Evans** (22 février 1911): La base de Scott, sur l’île de Ross. La nouvelle du Fram lui parvint ce jour-là, dans une lettre de Campbell.
+- **Pôle Sud** (décembre 1911 et janvier 1912): Amundsen arriva le 14 décembre. Scott, 34 jours plus tard, le 17 janvier.
+- *Rota:* **Amundsen, aller au pôle (approximatif)**: Le chemin des Norvégiens, avec traîneaux et chiens, depuis la baie des Baleines.
+- *Rota:* **Scott, aller au pôle (approximatif)**: Scott et quatre compagnons atteignirent le pôle. Tous les cinq moururent sur le retour.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b06e3722d94958b7ad12618_amundsen-fram-1911-1600.webp: o Fram em 1911. Domínio público, via Wikimedia Commons, já usado nas indicações de literatura. Conferir na página do Commons o lugar e o autor.

@@ -244,6 +244,32 @@ Dinelli a repris le départ du Vendée Globe trois fois. En 2024, il a été pr�
 | -42.8806 | 147.325 | Hobart, Tasmânia | chegada em 8/1/1997 | coordenada geral da cidade; conferir ao gravar |
 | 46.4972 | -1.7833 | Les Sables-d’Olonne, França | largada da regata, 3/11/1996 | coordenada geral da cidade; conferir ao gravar |
 
+## O mapa na página (mapas.py)
+
+**[pt]** O resgate foi no meio do Oceano Austral, longe de qualquer porto. A posição é uma conta da WAS.
+
+- **O resgate (aprox.)** (Natal de 1996): Goss recolheu Dinelli da balsa. Nenhuma fonte dá a posição exata: o ponto sai das distâncias até Perth que a Marinha da Austrália e a imprensa informaram.
+- **Hobart, Tasmânia** (8 de janeiro de 1997): Goss deixou Dinelli em terra e voltou à regata.
+- **Les Sables-d’Olonne, França** (3 de novembro de 1996): Largada e chegada da Vendée Globe, a volta ao mundo em solitário e sem escala.
+
+**[en]** The rescue took place in the middle of the Southern Ocean, far from any port. The position is a WAS estimate.
+
+- **The rescue (approx.)** (Christmas 1996): Goss took Dinelli off the life raft. No source gives the exact position: the point is based on the distances to Perth reported by the Australian Navy and the press.
+- **Hobart, Tasmania** (8 January 1997): Goss put Dinelli ashore and went back to the race.
+- **Les Sables-d’Olonne, France** (3 November 1996): Start and finish of the Vendée Globe, the solo, non-stop race around the world.
+
+**[es]** El rescate fue en medio del océano Austral, lejos de cualquier puerto. La posición es un cálculo de la WAS.
+
+- **El rescate (aprox.)** (Navidad de 1996): Goss recogió a Dinelli de la balsa. Ninguna fuente da la posición exacta: el punto sale de las distancias a Perth que informaron la Marina de Australia y la prensa.
+- **Hobart, Tasmania** (8 de enero de 1997): Goss dejó a Dinelli en tierra y volvió a la regata.
+- **Les Sables-d’Olonne, Francia** (3 de noviembre de 1996): Salida y llegada de la Vendée Globe, la vuelta al mundo en solitario y sin escalas.
+
+**[fr]** Le sauvetage a eu lieu au milieu de l’océan Austral, loin de tout port. La position est un calcul de la WAS.
+
+- **Le sauvetage (approx.)** (Noël 1996): Goss recueillit Dinelli sur le radeau. Aucune source ne donne la position exacte : le point vient des distances jusqu’à Perth données par la Marine australienne et la presse.
+- **Hobart, Tasmanie** (8 janvier 1997): Goss déposa Dinelli à terre et reprit la course.
+- **Les Sables-d’Olonne, France** (3 novembre 1996): Départ et arrivée du Vendée Globe, le tour du monde en solitaire et sans escale.
+
 ## Imagens
 
 - **TEMOS** File:AP-3 Orion with bomb bay doors open 2010.jpg: Orion da Força Aérea australiana, com o compartimento aberto. Autor Jason B, 3.888 x 2.592. CC BY 2.0. Vista: avião inteiro, sem corte. É o avião modernizado, de 2010, e a legenda diz isso.

@@ -228,6 +228,28 @@ Les deux peuples sont toujours là. La Nation nuxalk affirme n’avoir jamais si
 | 52.38 | -127.471111 | Rocha de Mackenzie, canal Dean | a inscrição de 22/7/1793 | Wikipédia, Sir Alexander Mackenzie Provincial Park (ponto do parque) |
 | 52.116667 | -127.633333 | Restoration Bay, canal Burke | ancoradouro de Vancouver, 27/5 a 10/6/1793 | Encyclopedia of Raincoast Place Names |
 
+## O mapa na página (mapas.py)
+
+**[pt]** A rocha onde Mackenzie pintou o nome e a baía onde Vancouver tinha ancorado, semanas antes.
+
+- **Rocha de Mackenzie, canal Dean** (22 de julho de 1793): Aqui Mackenzie pintou que tinha vindo “do Canadá, por terra”. Na véspera, no mesmo canal, um homem lhe falou de Macubah.
+- **Restoration Bay, canal Burke** (27 de maio a 10 de junho de 1793): Onde ficou ancorado o navio de Vancouver. Daqui ele saiu de bote para mapear o canal Dean.
+
+**[en]** The rock where Mackenzie painted his name and the bay where Vancouver had anchored weeks earlier.
+
+- **Mackenzie’s rock, Dean Channel** (22 July 1793): Here Mackenzie painted that he had come “from Canada, by land”. The day before, on the same channel, a man had told him about Macubah.
+- **Restoration Bay, Burke Channel** (27 May to 10 June 1793): Where Vancouver’s ship lay at anchor. From here he set out by boat to chart Dean Channel.
+
+**[es]** La roca donde Mackenzie pintó su nombre y la bahía donde Vancouver había fondeado semanas antes.
+
+- **Roca de Mackenzie, canal Dean** (22 de julio de 1793): Aquí Mackenzie pintó que había venido “desde Canadá, por tierra”. La víspera, en el mismo canal, un hombre le habló de Macubah.
+- **Restoration Bay, canal Burke** (27 de mayo al 10 de junio de 1793): Donde estuvo fondeado el barco de Vancouver. De aquí salió en bote para cartografiar el canal Dean.
+
+**[fr]** Le rocher où Mackenzie peignit son nom et la baie où Vancouver avait mouillé des semaines plus tôt.
+
+- **Rocher de Mackenzie, chenal Dean** (22 juillet 1793): Ici, Mackenzie peignit qu’il était venu « du Canada, par voie de terre ». La veille, dans le même chenal, un homme lui avait parlé de Macubah.
+- **Restoration Bay, chenal Burke** (27 mai au 10 juin 1793): Là où mouilla le navire de Vancouver. D’ici, il partit en canot cartographier le chenal Dean.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b09a90db5e257098144b815_6b09963be638428c4c885c2a_cr-r-vancouver-1600.webp: retrato tido como de George Vancouver, já usado no site. Vista a versão de 960. Conferir crédito e licença na página onde já está.

@@ -222,6 +222,32 @@ Un parc et un monument marquent aujourd’hui l’endroit. Roumia est morte en j
 | 51.270682 | 45.99727 | Campo do pouso, perto de Smelovka | o encontro | Wikipédia, Vostok 1 (landing site) |
 | 45.920278 | 63.342222 | Baikonur, plataforma 1/5 | partida da Vostok 1 | Wikipédia, Vostok 1 (launch site) |
 
+## O mapa na página (mapas.py)
+
+**[pt]** A volta de Gagarin na Terra, de Baikonur ao campo perto de Smelovka. A trajetória é aproximada.
+
+- **O campo perto de Smelovka** (12 de abril de 1961): Gagarin desceu de paraquedas onde Rumiya e a avó, Anikhayat, plantavam batatas. Hoje há um parque e um monumento.
+- **Baikonur** (12 de abril de 1961): A Vostok 1 partiu daqui naquela manhã.
+- *Rota:* **Trajetória da Vostok 1 (aproximada)**: Uma volta na Terra. A viagem toda durou menos de duas horas.
+
+**[en]** Gagarin’s trip around the Earth, from Baikonur to the field near Smelovka. The path is approximate.
+
+- **The field near Smelovka** (12 April 1961): Gagarin came down by parachute where Rumiya and her grandmother, Anikhayat, were planting potatoes. Today there is a park and a monument.
+- **Baikonur** (12 April 1961): Vostok 1 lifted off from here that morning.
+- *Rota:* **Path of Vostok 1 (approximate)**: Once around the Earth. The whole trip took less than two hours.
+
+**[es]** La vuelta de Gagarin a la Tierra, de Baikonur al campo cerca de Smelovka. La trayectoria es aproximada.
+
+- **El campo cerca de Smelovka** (12 de abril de 1961): Gagarin bajó en paracaídas donde Rumiya y su abuela, Anikhayat, plantaban papas. Hoy hay un parque y un monumento.
+- **Baikonur** (12 de abril de 1961): La Vostok 1 partió de aquí aquella mañana.
+- *Rota:* **Trayectoria de la Vostok 1 (aproximada)**: Una vuelta a la Tierra. Todo el viaje duró menos de dos horas.
+
+**[fr]** Le tour de la Terre de Gagarine, de Baïkonour au champ près de Smelovka. La trajectoire est approximative.
+
+- **Le champ près de Smelovka** (12 avril 1961): Gagarine descendit en parachute là où Roumia et sa grand-mère, Anikhaïat, plantaient des pommes de terre. Il y a aujourd’hui un parc et un monument.
+- **Baïkonour** (12 avril 1961): Vostok 1 décolla d’ici ce matin-là.
+- *Rota:* **Trajectoire de Vostok 1 (approximative)**: Un tour de la Terre. Le voyage dura en tout moins de deux heures.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b083164c66f831be0610aea_yg-vostok-1600.webp: modelo da Vostok 1 com o módulo de serviço. Alan Wilson, CC BY-SA 2.0, Wikimedia Commons. Vista. Serve de reserva: não mostra o campo.

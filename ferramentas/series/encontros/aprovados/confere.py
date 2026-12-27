@@ -4,6 +4,7 @@ Mesmas regras de ../textos/confere.py, mais: espaço que não quebra nos número
 import importlib,json,os,re,sys
 R=os.path.dirname(os.path.abspath(__file__)); RAIZ=os.path.abspath(R+'/../../../..'); sys.path[:0]=[R,RAIZ+'/ferramentas/fotos-leves']
 from commons import chave
+from mapas import MAPAS
 L=['pt','en','es','fr']; N='\u00a0'; CASOS=['goss_dinelli','guillaumet_garcia','sacagawea_cameahwait','crowther_afala','cambridge_bay','gagarin','flinders_baudin','tupaia','ibn_battuta','fram_terra_nova','rondon_nambikwara','apollo_soyuz','mackenzie_vancouver','gondokoro_nilo','lincoln_hall']
 IDX={i['p'] for i in json.load(open(RAIZ+'/v1/busca/indice.json'))['itens']}
 LIM=(('seo_t',65),('seo_d',160),('resumo',160)); TIPOS={'salvou','mudou a história','improvável','rivais','povos','quase','não terminou bem'}
@@ -52,17 +53,41 @@ def confere(d):
     for la,lo,*_ in d['mapa']:
         if not(-90<=la<=90 and -180<=lo<=180): e.append('ponto fora do mapa')
     return e,n
+def conf_mapa(n,d):   # o mapa da WAS desta história (mapas.py)
+    m=MAPAS.get(n); e=[]
+    if not m: return ['sem mapa em mapas.py']
+    P,X=m['pts'],m.get('lin',[]); rot=json.load(open(R+'/molde/rotas.json'))
+    tx={l:[m['cap'][l]]+[t for p in P for t in (p[3][l],p[4][l] if p[4] else '',p[5][l])]+[t for x in X for t in (x[3][l],x[4][l])] for l in L}
+    for l in L:
+        j=' '.join(tx[l])
+        if [bool(a) for a in tx[l]]!=[bool(a) for a in tx['pt']]: e.append(l+' mapa: texto falta')
+        if re.search('[\u2013\u2014"]',j): e.append(l+' mapa: travessão ou aspas retas')
+        for w in ('descobri','discover','découvri'):
+            if w in j.lower(): e.append(f'{l} mapa: palavra {w}')
+        if any(len(p[5][l])>280 for p in P): e.append(l+' mapa: texto do ponto passa de 280')
+        a=lambda t:sorted(re.findall(r'1[0-9]{3}|20\d\d',t)); dif=set(a(j))^set(a(' '.join(tx['pt'])))
+        if dif: e.append(f'{l} mapa: anos diferentes do pt {sorted(dif)}')
+        tem=re.search('aprox|approx|referência|reference|referencia|référence|talvez|perhaps|quizá|peut-être',' '.join(p[3][l] for p in P))
+        if any('APROX' in x[3] or 'PROVÁVEL' in x[2].upper() or 'referência' in x[3] for x in d['mapa']) and not tem: e.append(l+' mapa: lugar aproximado sem aviso')
+    for la,lo,*_ in d['mapa']:
+        if not any(abs(la-p[0])<.002 and abs(lo-p[1])<.002 for p in P): e.append(f'mapa: falta o ponto {la},{lo}')
+    if (P[0][0],P[0][1])!=tuple(d['mapa'][0][:2]): e.append('mapa: o primeiro ponto não é o encontro')
+    for x in X:
+        g=rot.get(x[0]) if isinstance(x[0],str) else x[0]
+        if not g or any(not(-90<=b<=90) for _,b in g): e.append('mapa: rota '+str(x[0])[:20])
+        if x[5] and max(x[5])>=len(P): e.append('mapa: ponto da rota não existe')
+    return e
 md=lambda x:re.sub('</?strong>','**',re.sub('</?em>','*',re.sub(r'<a href="([^"]+)"[^>]*>(.*?)</a>',r'[\2](\1)',x)))
-def ler(d):
+def ler(d,n):
     o=[f"# {d['nome']['pt']}",'Gerado por confere.py. Para mudar o texto, edite historias/.','',f"- **Quem:** {d['quem_a']['pt']}; {d['quem_b']['pt']}",f"- **Onde e quando:** {d['onde']['pt']}; {d['quando']['pt']}",f"- **Tipo:** {d['tipo']}",f"- **Endereço proposto:** /encounters/{d['slug']}",'']
     for l in L:
         o+=['---','',f"## [{l}] {d['nome'][l]}",'',f"**Cartão:** {d['resumo'][l]}",'',f"**Título de busca:** {d['seo_t'][l]}",'',f"**Descrição:** {d['seo_d'][l]}",'',md(d['lead'][l]),'']
         for t,x in d['corpo'][l]: o+=[('### ' if t=='h' else '> ' if t in 'nc' else '')+md(x),'']
-    o+=['---','','## Fontes','','| Fonte | Sustenta |','|---|---|']+[f'| [{a}]({u}) | {s} |' for a,u,s in d['fontes']]+['','## Pontos para o mapa da WAS','','| Lat | Lon | Lugar | O que é | Fonte |','|---|---|---|---|---|']+[f'| {a} | {b} | {c} | {x} | {f} |' for a,b,c,x,f in d['mapa']]+['','## Imagens','']+[f'- **{a}** {b}' for a,b in d['imagens']]+['']
+    o+=['---','','## Fontes','','| Fonte | Sustenta |','|---|---|']+[f'| [{a}]({u}) | {s} |' for a,u,s in d['fontes']]+['','## Pontos para o mapa da WAS','','| Lat | Lon | Lugar | O que é | Fonte |','|---|---|---|---|---|']+[f'| {a} | {b} | {c} | {x} | {f} |' for a,b,c,x,f in d['mapa']]+['','## O mapa na página (mapas.py)','']+[y for l in L for y in [f"**[{l}]** {MAPAS[n]['cap'][l]}",'']+[f"- **{p[3][l]}**{' ('+p[4][l]+')' if p[4] else ''}: {p[5][l]}" for p in MAPAS[n]['pts']]+[f"- *Rota:* **{x[3][l]}**: {x[4][l]}" for x in MAPAS[n].get('lin',[])]+['']]+['## Imagens','']+[f'- **{a}** {b}' for a,b in d['imagens']]+['']
     os.makedirs(R+'/ler',exist_ok=True); open(f"{R}/ler/{d['slug']}.md",'w',encoding='utf8').write('\n'.join(o))
 if __name__=='__main__':
-    ruim=0
+    ruim=0; arruma(R+'/mapas.py')
     for n in CASOS:
-        arruma(f'{R}/historias/{n}.py'); d=importlib.import_module('historias.'+n).D; e,k=confere(d); ler(d); ruim+=bool(e)
+        arruma(f'{R}/historias/{n}.py'); d=importlib.import_module('historias.'+n).D; e,k=confere(d); e+=conf_mapa(n,d); ler(d,n); ruim+=bool(e)
         print(n,'OK' if not e else e,k,'palavras em pt',{l:(len(d['seo_t'][l]),len(d['seo_d'][l]),len(d['resumo'][l])) for l in L})
     sys.exit(ruim)

@@ -1,5 +1,5 @@
 {
- "leia": "Nada foi gravado. Passos em ../LEIA.md.",
+ "leia": "Nada foi gravado. Passos em ../LEIA.md. O mapa não pede linha nova: encontros-VER.js carrega o mini-mapa da WAS sozinho.",
  "colecao": {
   "displayName": "Encontros",
   "singularName": "Encontro",
@@ -580,54 +580,6 @@
   },
   {
    "fieldData": {
-    "name": "A flecha ficou presa no couro",
-    "slug": "rondon-nambikwara-juruena"
-   },
-   "linguas": {
-    "pt": {
-     "name": "A flecha ficou presa no couro",
-     "chapeu": "Encontros · Rio Juruena, Mato Grosso, Brasil",
-     "resumo": "Rondon levou uma flechada e proibiu a perseguição. Os Nambikwara contam a chegada dele, e o que veio depois: sarampo, gripe e trabalho forçado.",
-     "titulo-seo": "Rondon e os Nambikwara no rio Juruena, 1907 | WAS",
-     "descricao-seo": "Em outubro de 1907, os Nambikwara atacaram a expedição de Rondon no Juruena. O relato dele, a memória deles e as epidemias depois da linha do telégrafo.",
-     "quando": "22 de outubro de 1907",
-     "onde": "Rio Juruena, Mato Grosso, Brasil",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
-    },
-    "en": {
-     "name": "The arrow stuck in the leather",
-     "chapeu": "Encounters · Juruena River, Mato Grosso, Brazil",
-     "resumo": "Rondon was shot with an arrow and forbade any pursuit. The Nambikwara tell of his coming, and of what followed: measles, flu and forced labour.",
-     "titulo-seo": "Rondon and the Nambikwara on the Juruena, 1907 | WAS",
-     "descricao-seo": "In October 1907 the Nambikwara attacked Rondon’s expedition on the Juruena. His account, their memory, and the epidemics that followed the telegraph line.",
-     "quando": "22 October 1907",
-     "onde": "Juruena River, Mato Grosso, Brazil",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
-    },
-    "es": {
-     "name": "La flecha se quedó clavada en el cuero",
-     "chapeu": "Encuentros · Río Juruena, Mato Grosso, Brasil",
-     "resumo": "A Rondon le dieron un flechazo y prohibió la persecución. Los nambikwara cuentan su llegada y lo que vino después: sarampión, gripe y trabajo forzado.",
-     "titulo-seo": "Rondon y los nambikwara en el río Juruena, 1907 | WAS",
-     "descricao-seo": "En octubre de 1907, los nambikwara atacaron la expedición de Rondon en el Juruena. Su relato, la memoria de ellos y las epidemias que siguieron.",
-     "quando": "22 de octubre de 1907",
-     "onde": "Río Juruena, Mato Grosso, Brasil",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
-    },
-    "fr": {
-     "name": "La flèche resta plantée dans le cuir",
-     "chapeu": "Rencontres · Rivière Juruena, Mato Grosso, Brésil",
-     "resumo": "Touché par une flèche, Rondon interdit la poursuite. Les Nambikwara racontent son arrivée et la suite : rougeole, grippe et travail forcé.",
-     "titulo-seo": "Rondon et les Nambikwara au bord du Juruena, 1907 | WAS",
-     "descricao-seo": "En octobre 1907, les Nambikwara attaquèrent l’expédition de Rondon au bord du Juruena. Son récit, leur mémoire et les épidémies qui suivirent.",
-     "quando": "22 octobre 1907",
-     "onde": "Rivière Juruena, Mato Grosso, Brésil",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
-    }
-   }
-  },
-  {
-   "fieldData": {
     "name": "Rivais na Terra, eles brindaram com sopa de beterraba",
     "slug": "apollo-soyuz-handshake"
    },
@@ -671,54 +623,6 @@
      "quando": "17 juillet 1975",
      "onde": "En orbite terrestre, au-dessus de l’Europe",
      "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp"
-    }
-   }
-  },
-  {
-   "fieldData": {
-    "name": "Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias",
-    "slug": "mackenzie-vancouver-dean-channel"
-   },
-   "linguas": {
-    "pt": {
-     "name": "Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias",
-     "chapeu": "Encontros · Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
-     "resumo": "Vancouver e Mackenzie passaram pelo mesmo braço de mar no mesmo verão, sem se ver. Quem viu os dois foi quem morava ali.",
-     "titulo-seo": "Mackenzie e Vancouver: o quase encontro de 1793 | WAS",
-     "descricao-seo": "Em 1793, Vancouver e Mackenzie passaram pelo canal Dean com 48 dias de diferença. Os Nuxalk e os Heiltsuk viram os dois. O que cada lado contou.",
-     "quando": "Junho e julho de 1793",
-     "onde": "Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
-    },
-    "en": {
-     "name": "One came by sea, the other by land. They missed each other by 48 days",
-     "chapeu": "Encounters · Dean Channel, near Bella Coola, British Columbia, Canada",
-     "resumo": "Vancouver and Mackenzie came to the same arm of the sea in the same summer and never met. The people who lived there saw them both.",
-     "titulo-seo": "Mackenzie and Vancouver: the near miss of 1793 | WAS",
-     "descricao-seo": "In 1793 Vancouver and Mackenzie reached Dean Channel 48 days apart. The Nuxalk and the Heiltsuk met them both. What each side said about it.",
-     "quando": "June and July 1793",
-     "onde": "Dean Channel, near Bella Coola, British Columbia, Canada",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
-    },
-    "es": {
-     "name": "Uno llegó por mar, el otro por tierra. Pasaron con 48 días de diferencia",
-     "chapeu": "Encuentros · Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
-     "resumo": "Vancouver y Mackenzie pasaron por el mismo brazo de mar el mismo verano, sin verse. Quienes vivían allí vieron a los dos.",
-     "titulo-seo": "Mackenzie y Vancouver: el casi encuentro de 1793 | WAS",
-     "descricao-seo": "En 1793, Vancouver y Mackenzie pasaron por el canal Dean con 48 días de diferencia. Los nuxalk y los heiltsuk vieron a ambos. Qué contó cada parte.",
-     "quando": "Junio y julio de 1793",
-     "onde": "Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
-    },
-    "fr": {
-     "name": "L’un vint par la mer, l’autre par la terre. Ils se manquèrent de 48 jours",
-     "chapeu": "Rencontres · Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
-     "resumo": "Vancouver et Mackenzie passèrent par le même bras de mer, le même été, sans se voir. Les gens du lieu, eux, virent les deux.",
-     "titulo-seo": "Mackenzie et Vancouver : la rencontre manquée de 1793 | WAS",
-     "descricao-seo": "En 1793, Vancouver et Mackenzie passèrent par le chenal Dean à 48 jours d’écart. Nuxalk et Heiltsuk virent les deux. Ce que chacun en a dit.",
-     "quando": "Juin et juillet 1793",
-     "onde": "Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
-     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
     }
    }
   },

@@ -1,4 +1,4 @@
-/* encontros 1.0.0 (2026-12-28): as regras de series-1.0.0.css (cartões da entrada) + o que é só desta série. Gerado por ferramentas/series/encontros/aprovados/molde/gera.py. Nunca editar: versão nova. */
+/* encontros 1.0.0 (2026-12-27): as regras de series-1.0.0.css (cartões da entrada) + o que é só desta série. Gerado por ferramentas/series/encontros/aprovados/molde/gera.py. Nunca editar: versão nova. */
 #casos a.ds-card{display:block;height:100%;text-decoration:none}
 #casos .w-dyn-item{min-width:0}
 #casos a.ds-card>.ds-card-img{background:#1c2330}
@@ -29,5 +29,14 @@ html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-s
 #was-encontros .en-mais{margin:0 0 28px;padding-left:20px;line-height:1.5}
 #was-encontros .en-mais li{margin:0 0 4px;color:inherit}
 #was-encontros .en-mais a{display:inline-block;padding:9px 0}
+/* mapa: o lugar já fica guardado antes de o mini-mapa chegar (mesmas medidas dele), e no celular também o da ficha que vai embaixo */
+#was-encontros .ds-fig-map{margin:0 0 28px}
+#was-encontros .ds-fig-map>figcaption{margin-top:10px}
+#was-encontros .wmm-espera:not(.wmm-on)::before{content:"";display:block;box-sizing:border-box;width:100%;aspect-ratio:3/2;max-height:82vh;min-height:300px;background:#0a1622;border:1px solid #1d2630}
+@media(max-width:680px){#was-encontros .wmm-espera:not(.wmm-on)::before{aspect-ratio:4/5;max-height:78vh;margin-bottom:250px}#was-encontros .wmm-fw.baixo{min-height:250px}}
+@media(max-width:600px){#was-encontros .wmm-espera:not(.wmm-on)::before{width:100vw;margin-left:calc(50% - 50vw)}}
+#was-encontros .wmm-nao{padding:28px 24px;border:1px solid #39434f;border-radius:5px;background:#1a212b;text-align:center}
+#was-encontros .wmm-nao p{margin:0 0 18px;color:#e9ecef}
+#was-encontros .wmm-nao a{display:inline-block;padding:10px 20px;border-radius:5px;background:#b90000;color:#fff;text-decoration:none;font-weight:600}
 #was-encontros a:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
 html[data-tema="claro"] #was-encontros a:focus-visible{outline-color:#7a0d0d}

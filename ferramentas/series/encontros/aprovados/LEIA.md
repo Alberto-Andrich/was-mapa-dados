@@ -21,8 +21,18 @@ Nada foi publicado, gravado no Webflow nem enviado ao GitHub. As 4 primeiras tê
 | Mackenzie e Vancouver | mackenzie-vancouver-dean-channel | o Discovery nas rochas, 1792. Só 900 de largura |
 | Speke e Baker | speke-baker-gondokoro | Cataratas Ripon, 1913. **Melhorar:** os homens e mulheres da caravana |
 
+## O mapa (27/12, noite)
+Cada história tem um mapa interativo da WAS, um só, entre o fim do texto e o quadro das dúvidas. Nenhum mapa desenhado.
+- **Onde mudar:** `mapas.py` (pontos, rotas, legenda e textos nas 4 línguas). `molde/rotas.json` guarda as rotas tiradas do mini-mapa v150. Os pontos vão dentro da própria página, no `data-mm` da figura.
+- **O que desenha:** `v1/mini/mini-mapa-reportagens-v8.js`, que já existe e tem 0,4 MB. Não foi preciso criar a v151 (3,2 MB). Para trocar por um mais novo: `MINI` em `molde/gera.py`.
+- **No Webflow não entra linha nova.** `encontros-1.0.0.js` baixa o mini-mapa quando a pessoa chega perto dele, no oficial e no espelho. **Não pôr** no modelo outro `mini-mapa` nem o `espera-1.0.1.js`: a altura já está guardada em `encontros-1.0.0.css`.
+- **Se não abrir:** aviso e botão para o Mapa da aventura.
+- **Rotas (7 histórias):** Cambridge Bay, Guillaumet, Sacagawea, Gagarin, Ibn Battuta, Fram e Terra Nova, Speke e Baker. As outras só têm pontos, porque as fontes não dão o caminho.
+- **Lugar aproximado diz que é:** resgate de Dinelli, posto Cerro Negro, Osogun, Fuzhou, crista do Everest, rio Elba. **Rondon:** só a nascente do Juruena, como referência, e a cidade de Diamantino; nenhuma aldeia. **Cambridge Bay:** o segundo encontro não tem ponto.
+- **A decidir:** no perfil de Henri Guillaumet, o mapa põe o lugar onde ele foi achado em -33,95, -69,30; aqui, o Cerro Negro está em -34,2158, -69,35. Falta medir o ponto certo e igualar os dois.
+
 ## Arquivos
-- `historias/*.py`: texto, SEO, cartão, fontes, mapa e imagens, nas 4 línguas. `ler/*.md`: para ler (gerado).
+- `historias/*.py`: texto, SEO, cartão, fontes, pontos e imagens, nas 4 línguas. `mapas.py`: o mapa de cada uma. `ler/*.md`: para ler (gerado).
 - `confere.py`: regras. `CONFERENCIA.md`: o que fechou e o que não.
 - `fotos/`: as listas 1 e 2 já rodaram. **`consultas-3.txt` (15 buscas) falta rodar**: é para melhorar fotos, não impede nada. Não há `lista-leves-3.txt`: nenhum nome novo certo.
 - `molde/gera.py`, `textos.py`, `entra.js`, `teste.py`: geram `v1-novos/series/encontros/` e `molde/webflow.json`.
@@ -49,14 +59,14 @@ python3 -B ferramentas/series/encontros/aprovados/molde/gera.py --teste   # tem 
 `--teste` faz páginas locais em `molde/teste/` (claro e escuro). Não subir essa pasta.
 4. Copiar `v1-novos/series/encontros/` para `v1/series/encontros/`, o ícone aprovado para `v1/series/icone-encontros-1.svg`, e subir.
 5. Comparar `molde/porteiro/corpos.js` com `worker/corpos.js` (pode ter mudado), rodar `MF=<pasta com miniflare> node ferramentas/series/encontros/aprovados/molde/porteiro/teste.mjs` e copiar.
-6. Webflow, por `molde/webflow.json`: criar a coleção Encontros (`encounters`) com 7 campos de texto; no modelo, só cabeçalho (com ícone) e rodapé, e o `head` e o `footer`; página de entrada `encounters` do mesmo jeito; os itens, 4 línguas. **Conferir** que o cabeçalho do modelo é `header.pg-avex-section`: é onde o texto entra. NÃO TESTADO: se a página de entrada e a coleção podem ter o mesmo endereço, como em /survivors.
-7. Publicar só o espelho e olhar: entrada e 2 histórias, claro e escuro, celular e computador. Depois o oficial.
+6. Webflow, por `molde/webflow.json`: criar a coleção Encontros (`encounters`) com 7 campos de texto; no modelo, só cabeçalho (com ícone) e rodapé, e o `head` e o `footer` (uma linha cada; o mapa vem junto); página de entrada `encounters` do mesmo jeito; os itens, 4 línguas. **Conferir** que o cabeçalho do modelo é `header.pg-avex-section`: é onde o texto entra. NÃO TESTADO: se a página de entrada e a coleção podem ter o mesmo endereço, como em /survivors.
+7. Publicar só o espelho e olhar: entrada e 2 histórias, claro e escuro, celular e computador. **Olhar os 15 mapas**, com atenção a Fram (globo do Polo Sul), Goss e Ibn Battuta (abrem no plano) e Cambridge Bay (duas rotas). Depois o oficial.
 8. Registrar em `ENTRADAS-NO-SITE.md`, menu e índice da busca. A faixa da home espera 9 histórias no ar.
 
 **Mudou no molde (27/12, segunda leitura):** aceita foto da casa; usa a foto de 960 ou só a de 1.600 quando não há a de 800; "Mais Encontros" mostra as três histórias seguintes, para todas receberem ligação.
 
 ## Conferido no molde
-`gera.py` diz OK: ligações existem e levam a língua certa, etiquetas fechadas, dados estruturados válidos, sem travessão. Página local com o tema de verdade (1.1.45), em 390 e 1200, claro e escuro, pt e fr: menor contraste 5,2; nada sai da tela. As cores do Webflow foram imitadas: falta olhar no espelho. **As 11 histórias novas passaram nos programas, mas ninguém as olhou ainda na tela**; `gera.py --teste` faz as páginas.
+`gera.py` diz OK: ligações existem e levam a língua certa, etiquetas fechadas, dados estruturados válidos, sem travessão. Página local com o tema de verdade (1.1.45), em 390 e 1200, claro e escuro, pt e fr: menor contraste 5,2; nada sai da tela. As cores do Webflow foram imitadas: falta olhar no espelho. A entrada e quatro histórias já foram vistas na tela; as outras, não. **Nenhum dos 15 mapas foi visto na tela**: conferi os dados, o código das rotas e um desenho simples das vistas. `gera.py --teste` faz as páginas, já com o mapa (precisa de rede).
 
 ## Desfazer
 Tirar `SERIES` de `worker/corpos.js`; coleção e página em rascunho. Os arquivos podem ficar.

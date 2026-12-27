@@ -249,6 +249,44 @@ Il est mort en décembre 2011, à 95 ans, et repose à San Carlos. En 2024, les 
 | -34.15 | -69.683 | Laguna del Diamante | pouso forçado em 13/6/1930 | Wikipédia, Laguna del Diamante |
 | -33.4489 | -70.6693 | Santiago do Chile | decolagem | coordenada geral da cidade; conferir ao gravar |
 
+## O mapa na página (mapas.py)
+
+**[pt]** O voo de Guillaumet, a caminhada na neve e a casa dos García. Os dois traçados são aproximados.
+
+- **Posto Cerro Negro (aprox.)** (19 de junho de 1930): Junto ao arroio Yaucha, Juan García, de uns 14 anos, e a mãe encontraram Guillaumet. O ponto da casa é aproximado.
+- **Laguna del Diamante** (13 de junho de 1930): A tempestade obrigou Guillaumet a descer aqui, a mais de 3 mil metros. O avião capotou.
+- **Santiago do Chile** (13 de junho de 1930): De onde ele saiu, com o correio da Aéropostale.
+- **Mendoza**: O destino do voo. Foi também a cidade onde Juan viveu depois e vendeu facas e peças de couro numa praça.
+- *Rota:* **Voo de 13 de junho de 1930 (aproximado)**: De Santiago, a tempestade empurrou o avião para longe da rota de Mendoza.
+- *Rota:* **Caminhada para o leste (aproximada)**: Cinco dias e quatro noites na neve, pela conta dele. O caminho exato não está nas fontes.
+
+**[en]** Guillaumet’s flight, his walk through the snow and the García family’s home. Both lines are approximate.
+
+- **Cerro Negro homestead (approx.)** (19 June 1930): By the Yaucha stream, Juan García, aged about 14, and his mother found Guillaumet. The position of the house is approximate.
+- **Laguna del Diamante** (13 June 1930): The storm forced Guillaumet to land here, at more than 3,000 metres. The plane flipped over.
+- **Santiago, Chile** (13 June 1930): Where he took off, carrying the Aéropostale mail.
+- **Mendoza**: The flight’s destination. It was also the city where Juan later lived, selling knives and leather goods in a square.
+- *Rota:* **Flight of 13 June 1930 (approximate)**: From Santiago, the storm pushed the plane away from the Mendoza route.
+- *Rota:* **Walk to the east (approximate)**: Five days and four nights in the snow, by his own count. The sources do not give the exact path.
+
+**[es]** El vuelo de Guillaumet, la caminata en la nieve y la casa de los García. Los dos trazados son aproximados.
+
+- **Puesto Cerro Negro (aprox.)** (19 de junio de 1930): Junto al arroyo Yaucha, Juan García, de unos 14 años, y su madre encontraron a Guillaumet. El punto de la casa es aproximado.
+- **Laguna del Diamante** (13 de junio de 1930): La tormenta obligó a Guillaumet a bajar aquí, a más de 3000 metros. El avión volcó.
+- **Santiago de Chile** (13 de junio de 1930): De donde salió, con el correo de la Aéropostale.
+- **Mendoza**: El destino del vuelo. Fue también la ciudad donde Juan vivió después y vendió cuchillos y piezas de cuero en una plaza.
+- *Rota:* **Vuelo del 13 de junio de 1930 (aproximado)**: Desde Santiago, la tormenta empujó el avión lejos de la ruta de Mendoza.
+- *Rota:* **Caminata hacia el este (aproximada)**: Cinco días y cuatro noches en la nieve, según su cuenta. El camino exacto no está en las fuentes.
+
+**[fr]** Le vol de Guillaumet, sa marche dans la neige et la maison des García. Les deux tracés sont approximatifs.
+
+- **Poste de Cerro Negro (approx.)** (19 juin 1930): Près du ruisseau Yaucha, Juan García, 14 ans environ, et sa mère trouvèrent Guillaumet. La position de la maison est approximative.
+- **Laguna del Diamante** (13 juin 1930): La tempête obligea Guillaumet à se poser ici, à plus de 3 000 mètres. L’avion capota.
+- **Santiago du Chili** (13 juin 1930): D’où il partit, avec le courrier de l’Aéropostale.
+- **Mendoza**: La destination du vol. C’est aussi la ville où Juan vécut plus tard, vendant des couteaux et des objets en cuir sur une place.
+- *Rota:* **Vol du 13 juin 1930 (approximatif)**: Depuis Santiago, la tempête poussa l’avion loin de la route de Mendoza.
+- *Rota:* **Marche vers l’est (approximative)**: Cinq jours et quatre nuits dans la neige, selon lui. Les sources ne donnent pas le chemin exact.
+
 ## Imagens
 
 - **TEMOS** File:Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg: a laguna e o vulcão Maipo, 2.112 x 1.344, de rodoluca, CC BY-SA 3.0. Vista: vulcão à esquerda, laguna no centro.

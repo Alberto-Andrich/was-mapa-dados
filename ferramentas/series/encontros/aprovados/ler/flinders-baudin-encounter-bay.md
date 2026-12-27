@@ -216,6 +216,36 @@ La baie avait déjà un nom. Pour les Ramindjeri, du peuple ngarrindjeri, c’é
 | -35.6667 | 138.9667 | Encounter Bay, posição do Investigator às 17h30 | o encontro | Scott, Life of Flinders: 35°40′ S, 138°58′ E |
 | -35.55 | 138.6167 | Victor Harbor | a cidade de hoje na baía | Wikipédia, Victor Harbor |
 
+## O mapa na página (mapas.py)
+
+**[pt]** A baía do Encontro e a ilha dos Cangurus, no sul da Austrália, e a ilha Maurício, onde os dois comandantes pararam depois.
+
+- **O encontro, em Encounter Bay** (8 e 9 de abril de 1802): Posição do Investigator às cinco e meia da tarde. Flinders vinha do oeste; Baudin, do leste.
+- **Victor Harbor**: A cidade de hoje na baía. Os Ramindjeri, do povo Ngarrindjeri, chamavam o lugar de Ramong.
+- **Ilha dos Cangurus**: Flinders contou a Baudin que ali havia água e carne de canguru. Depois, caçadores de focas levaram à força para a ilha mulheres da região da baía.
+- **Ilha Maurício** (1803): Baudin morreu aqui em setembro. Três meses depois, Flinders parou na mesma ilha e foi preso. Só saiu em 1810.
+
+**[en]** Encounter Bay and Kangaroo Island, in southern Australia, and Mauritius, where both captains later stopped.
+
+- **The meeting, in Encounter Bay** (8 and 9 April 1802): Position of the Investigator at half past five in the afternoon. Flinders was coming from the west, Baudin from the east.
+- **Victor Harbor**: Today’s town on the bay. The Ramindjeri, of the Ngarrindjeri people, called the place Ramong.
+- **Kangaroo Island**: Flinders told Baudin there was water and kangaroo meat there. Later, sealers took women from the bay area to the island by force.
+- **Mauritius** (1803): Baudin died here in September. Three months later, Flinders stopped at the same island and was detained. He was only released in 1810.
+
+**[es]** La bahía del Encuentro y la isla Canguro, en el sur de Australia, y la isla Mauricio, donde los dos comandantes pararon después.
+
+- **El encuentro, en Encounter Bay** (8 y 9 de abril de 1802): Posición del Investigator a las cinco y media de la tarde. Flinders venía del oeste; Baudin, del este.
+- **Victor Harbor**: La ciudad actual en la bahía. Los Ramindjeri, del pueblo Ngarrindjeri, llamaban Ramong al lugar.
+- **Isla Canguro**: Flinders le contó a Baudin que allí había agua y carne de canguro. Después, cazadores de focas se llevaron a la fuerza a la isla a mujeres de la zona de la bahía.
+- **Isla Mauricio** (1803): Baudin murió aquí en septiembre. Tres meses después, Flinders paró en la misma isla y fue detenido. Solo salió en 1810.
+
+**[fr]** La baie de la Rencontre et l’île Kangourou, dans le sud de l’Australie, et l’île Maurice, où les deux commandants s’arrêtèrent plus tard.
+
+- **La rencontre, à Encounter Bay** (8 et 9 avril 1802): Position de l’Investigator à cinq heures et demie de l’après-midi. Flinders venait de l’ouest, Baudin de l’est.
+- **Victor Harbor**: La ville actuelle sur la baie. Les Ramindjeri, du peuple Ngarrindjeri, appelaient le lieu Ramong.
+- **Île Kangourou**: Flinders dit à Baudin qu’il y avait là de l’eau et de la viande de kangourou. Plus tard, des chasseurs de phoques emmenèrent de force sur l’île des femmes de la région de la baie.
+- **Île Maurice** (1803): Baudin mourut ici en septembre. Trois mois plus tard, Flinders s’arrêta sur la même île et y fut retenu. Il n’en repartit qu’en 1810.
+
 ## Imagens
 
 - **TEMOS** v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp: a carta geral de Flinders, 1814. Domínio público. Vista: 1.600 x 1.127. Segunda foto.

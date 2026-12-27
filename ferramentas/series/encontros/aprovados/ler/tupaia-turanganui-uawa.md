@@ -200,6 +200,32 @@ Le rocher du premier hongi fut dynamité en 1877, pour les travaux du port. En o
 | -38.6754 | 178.0256 | Tūranganui-a-Kiwa / Gisborne (Puhi Kai Iti) | o primeiro encontro, 8 e 9/10/1769 | Wikipédia, Puhi Kai Iti / Cook Landing Site |
 | -38.3801 | 178.3211 | Ōpoutama (Cook’s Cove), Ūawa / Tolaga Bay | a caverna e a conversa com o sacerdote, fim de outubro de 1769 | Captain Cook Society, Cook’s Cove |
 
+## O mapa na página (mapas.py)
+
+**[pt]** Os dois lugares da história na costa leste da Nova Zelândia, e Ra‘iātea, a ilha de Tupaia.
+
+- **Tūranganui-a-Kiwa (Gisborne)** (8 e 9 de outubro de 1769): Tupaia falou da beira do rio e foi entendido. Aqui morreram Te Maro, Te Rakau e outros, pelas armas dos homens de Cook.
+- **Ōpoutama, em Ūawa (Tolaga Bay)** (fim de outubro de 1769): Aqui Tupaia conversou com um sacerdote e descansou numa caverna que ganhou o seu nome.
+- **Ra‘iātea**: A ilha de Tupaia, sacerdote e mestre navegador. Para muitos maori, os antepassados vieram daquela região.
+
+**[en]** The two places in the story on New Zealand’s east coast, and Ra‘iātea, Tupaia’s island.
+
+- **Tūranganui-a-Kiwa (Gisborne)** (8 and 9 October 1769): Tupaia spoke from the river bank and was understood. Te Maro, Te Rakau and others were killed here by Cook’s men.
+- **Ōpoutama, in Ūawa (Tolaga Bay)** (late October 1769): Here Tupaia talked with a priest and rested in a cave that was named after him.
+- **Ra‘iātea**: The island of Tupaia, priest and master navigator. For many Māori, the ancestors came from that region.
+
+**[es]** Los dos lugares de la historia en la costa este de Nueva Zelanda, y Ra‘iātea, la isla de Tupaia.
+
+- **Tūranganui-a-Kiwa (Gisborne)** (8 y 9 de octubre de 1769): Tupaia habló desde la orilla del río y lo entendieron. Aquí murieron Te Maro, Te Rakau y otros, por las armas de los hombres de Cook.
+- **Ōpoutama, en Ūawa (Tolaga Bay)** (fines de octubre de 1769): Aquí Tupaia conversó con un sacerdote y descansó en una cueva que recibió su nombre.
+- **Ra‘iātea**: La isla de Tupaia, sacerdote y maestro navegante. Para muchos maories, los antepasados vinieron de esa región.
+
+**[fr]** Les deux lieux de l’histoire sur la côte est de la Nouvelle-Zélande, et Ra‘iātea, l’île de Tupaia.
+
+- **Tūranganui-a-Kiwa (Gisborne)** (8 et 9 octobre 1769): Tupaia parla depuis la rive et fut compris. Ici moururent Te Maro, Te Rakau et d’autres, sous les armes des hommes de Cook.
+- **Ōpoutama, à Ūawa (Tolaga Bay)** (fin octobre 1769): Ici, Tupaia s’entretint avec un prêtre et se reposa dans une grotte qui reçut son nom.
+- **Ra‘iātea**: L’île de Tupaia, prêtre et maître navigateur. Pour beaucoup de Maoris, les ancêtres venaient de cette région.
+
 ## Imagens
 
 - **PEDIR** Segunda foto possível: File:A larger view (by another artist) of that celebrated natural curiosity, the perforated rock in Tolaga Bay, in New Zealand by Herman Diedrich Sporing & M. Sibelius, 1784.jpg, 2.960 x 1.840, domínio público.

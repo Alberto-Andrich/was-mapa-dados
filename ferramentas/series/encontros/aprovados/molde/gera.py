@@ -5,10 +5,12 @@ Lê ../historias/*.py, na ordem de PRONTAS.
 Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
 Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
 import importlib.util,json,os,re,sys,urllib.parse
-from html import escape as E
-A=os.path.dirname(os.path.abspath(__file__)); B=os.path.dirname(A); R=os.path.abspath(B+'/../../../..'); sys.path.insert(0,A)
+from html import escape as E, unescape
+A=os.path.dirname(os.path.abspath(__file__)); B=os.path.dirname(A); R=os.path.abspath(B+'/../../../..'); sys.path[:0]=[A,B]
 from textos import *
-VER='1.0.0'; DATA='2026-12-28'   # dia da publicação: conferir antes de gerar
+from mapas import MAPAS
+ROTAS=json.load(open(A+'/rotas.json')); MINI='v1/mini/mini-mapa-reportagens-v8.js'   # o mini-mapa leve que já está no ar (0,4 MB); o de cada história vai no data-mm da figura
+VER='1.0.0'; DATA='2026-12-27'   # dia da publicação: conferir antes de gerar
 L=['pt','en','es','fr']; N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en','es':'es','fr':'fr'}
 W='https://was-mapa-dados.albertoandrich.workers.dev/v1/'; SITE='https://www.worldadventuresociety.org'; SAI=B+'/v1-novos/series/encontros'
 # Ordem da entrada: uma história por linha. Para deixar uma de fora, pôr # na frente. Para abrir só com as primeiras: --quantas=9
@@ -25,16 +27,16 @@ PRONTAS=[
  # segunda leva
  'fram_terra_nova',
  'lincoln_hall',
- 'rondon_nambikwara',
+ #'rondon_nambikwara',   # espera leitura de alguém do povo Nambikwara (sugestão de 27/12, falta o sim do Alberto)
  'apollo_soyuz',
- 'mackenzie_vancouver',
+ #'mackenzie_vancouver',   # espera leitura da Nação Nuxalk (idem)
  'gondokoro_nilo',
 ]
 PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]
 OUTRAS=['/mishaps/stanley-livingstone','/mishaps/nansen-small-world','/accidental-discoveries/pitcairn-mutiny','/mishaps/john-ross-not-dead','/mishaps/manjiro-castaway','/mishaps/shackleton-remember-me','/mishaps/ada-blackjack-wrangel','/mishaps/tham-luang-rescue']
 IDX={i['p']:i for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
 def le(n):
-    s=importlib.util.spec_from_file_location(n,f'{B}/historias/{n}.py'); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.D
+    s=importlib.util.spec_from_file_location(n,f'{B}/historias/{n}.py'); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); m.D['_n']=n; return m.D
 def base(f): return f.get('casa') or 'leves-h/'+f['chave']   # casa: foto nossa, fora do Commons (caminho dentro de v1/, sem o tamanho)
 def tem(f): return bool(f) and '@' not in json.dumps(f['leg'],ensure_ascii=False) and os.path.exists(f"{R}/v1/{base(f)}-1600.webp")
 def menor(f): return next((w for w in (800,960) if os.path.exists(f"{R}/v1/{base(f)}-{w}.webp")),None)   # sem versão menor, usa só a de 1600
@@ -51,12 +53,21 @@ def figura(d,l):
     if not tem(f): return f'<!--PEND--><p class="en-vaga">Falta a foto: {E((f or {}).get("arquivo","a escolher"))}</p><!--/PEND-->'
     u=W+base(f); m=menor(f); ss=(f'{u}-{m}.webp {m}w, ' if m else '')+f'{u}-1600.webp {f.get("w",1600)}w'; pag='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f['arquivo'].replace(' ','_'))
     return f'<figure class="dw-fig rd-abertura"><img src="{u}-1600.webp" srcset="{ss}" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img"{' style="width:auto;max-width:100%;max-height:640px;margin:0 auto"' if f.get("alta") else ""} fetchpriority="high"><figcaption class="dw-cap">{f["leg"][l]}{"" if f.get("casa") else f' <a href="{pag}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'}</figcaption></figure>'
+def mapa(d,l):
+    m=MAPAS[d['_n']]; ln=m.get('lin',[]); de=lambda i:[r for r,x in enumerate(ln) if i in x[5]] or -1
+    c={'k':'V','so':1,'ord':1,'nm':1,'mg':1,'kt':LUGAR[l],'tk':LUGAR[l],**m['v'],'alt':m['cap'][l]+' '+LUGARES[l]+'; '.join(p[3][l] for p in m['pts'])+'.',
+       'pts':[[p[1],p[0],p[3][l],p[2],p[4] and p[4][l],p[5][l]]+([de(i)] if ln else []) for i,p in enumerate(m['pts'])]}
+    if ln: c['lin']=[{'n':n[l],'c':cor,'t':t,'d':x[l],'p':ROTAS[p] if isinstance(p,str) else p} for p,cor,t,n,x,_ in ln]
+    j=E(json.dumps(c,ensure_ascii=False,separators=(',',':'))).replace('&quot;','"')
+    return f'<h2 class="dw-h2" id="mapa">{NOMAPA[l]}</h2><figure class="ds-fig-map wmm-espera" data-mm=\'{j}\'><figcaption class="dw-cap">{m["cap"][l]} {CREDITO[l]}</figcaption></figure>'
 def historia(d,l,todas):
     h='<section id="inicio" class="dw-section"><div class="dw-wrap">'+figura(d,l)
     h+=f'<div class="dw-kicker">{NOME[l]} · {d["onde"][l]} · {d["quando"][l]}</div><p class="en-selos">{selo(d,l)}</p>'
     h+=f'<p class="dw-lead">{lig(d["lead"][l],l)}</p>'+fatos(zip(LADOS[l],(d['quem_a'][l],d['quem_b'][l])))
-    for t,x in d['corpo'][l]:
+    b=d['corpo'][l]; fim=max(i for i,(t,_) in enumerate(b) if t=='p')
+    for i,(t,x) in enumerate(b):
         x=lig(x,l); h+=f'<h2 class="dw-h2">{x}</h2>' if t=='h' else f'<div class="ds-note{" en-casa" if t=="c" else ""}">{x}</div>' if t in 'nc' else f'<p class="dw-p">{x}</p>'
+        if i==fim: h+=mapa(d,l)   # depois do texto, antes do quadro das dúvidas
     h+=f'<p class="dw-small"><strong>{FONTES[l]}{N if l=="fr" else ""}:</strong> '+' · '.join(f'<a href="{E(b)}" class="dw-link" target="_blank" rel="noopener">{E(a,quote=False)}</a>' for a,b,_ in d['fontes'])+'</p>'
     h+=f'<p class="dw-small">World Adventure Society · {AS[l].format(dia(l))}</p>'
     i=[x['slug'] for x in todas].index(d['slug']); o=(todas[i+1:]+todas[:i])[:3]   # as três seguintes, para todas receberem ligação
@@ -85,6 +96,15 @@ html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-s
 #was-encontros .en-mais{margin:0 0 28px;padding-left:20px;line-height:1.5}
 #was-encontros .en-mais li{margin:0 0 4px;color:inherit}
 #was-encontros .en-mais a{display:inline-block;padding:9px 0}
+/* mapa: o lugar já fica guardado antes de o mini-mapa chegar (mesmas medidas dele), e no celular também o da ficha que vai embaixo */
+#was-encontros .ds-fig-map{margin:0 0 28px}
+#was-encontros .ds-fig-map>figcaption{margin-top:10px}
+#was-encontros .wmm-espera:not(.wmm-on)::before{content:"";display:block;box-sizing:border-box;width:100%;aspect-ratio:3/2;max-height:82vh;min-height:300px;background:#0a1622;border:1px solid #1d2630}
+@media(max-width:680px){#was-encontros .wmm-espera:not(.wmm-on)::before{aspect-ratio:4/5;max-height:78vh;margin-bottom:250px}#was-encontros .wmm-fw.baixo{min-height:250px}}
+@media(max-width:600px){#was-encontros .wmm-espera:not(.wmm-on)::before{width:100vw;margin-left:calc(50% - 50vw)}}
+#was-encontros .wmm-nao{padding:28px 24px;border:1px solid #39434f;border-radius:5px;background:#1a212b;text-align:center}
+#was-encontros .wmm-nao p{margin:0 0 18px;color:#e9ecef}
+#was-encontros .wmm-nao a{display:inline-block;padding:10px 20px;border-radius:5px;background:#b90000;color:#fff;text-decoration:none;font-weight:600}
 #was-encontros a:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
 html[data-tema="claro"] #was-encontros a:focus-visible{outline-color:#7a0d0d}
 '''
@@ -108,6 +128,16 @@ def confere(todas,saida):
             if len(re.findall(f'<{tag}[ >]',h))!=h.count(f'</{tag}>'): e.append((n,l,'etiqueta aberta',tag))
         if re.search(r'<img(?![^>]* alt=)',h): e.append((n,l,'foto sem alt'))
         for j in re.findall(r'ld\+json">(.*?)</script>',h,re.S): json.loads(j)
+    for d in todas:   # mapa: um por página, inteiro, nas 4 línguas
+        m=MAPAS[d['_n']]
+        for l in L:
+            h=saida[d['slug'],l]; c=re.findall(r"data-mm='([^']*)'",h)
+            if len(c)!=1 or h.count('ds-fig-map')!=1: e.append((d['slug'],l,'mapas na página',len(c))); continue
+            c=json.loads(unescape(c[0]))
+            if CREDITO[l] not in h: e.append((d['slug'],l,'mapa sem crédito'))
+            if [p[:2] for p in c['pts']]!=[[p[1],p[0]] for p in m['pts']] or not all(p[2] and p[5] for p in c['pts']): e.append((d['slug'],l,'pontos do mapa'))
+            if any(len(p[5])>280 for p in c['pts']): e.append((d['slug'],l,'texto do ponto passa de 280 e seria cortado'))
+    if not os.path.exists(f'{R}/{MINI}'): e.append(('mini-mapa não existe',MINI))
     for t,(_,c) in TIPO.items():
         k=1.05/(luz(c)+.05)
         if k<4.5: e.append(('contraste',t,round(k,2)))
@@ -115,7 +145,7 @@ def confere(todas,saida):
 def webflow(todas):
     itens=[{'fieldData':{'name':d['nome']['pt'],'slug':d['slug']},'linguas':{l:{'name':d['nome'][l],'chapeu':f"{NOME[l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'quando':d['quando'][l],'onde':d['onde'][l],'foto-de-compartilhamento-worker':W+base(d['foto'])+'-1600.webp' if tem(d.get('foto')) else 'FALTA A FOTO'} for l in L}} for d in todas]
     pasta=f'{W}series/encontros/'
-    return {'leia':'Nada foi gravado. Passos em ../LEIA.md.','colecao':{'displayName':'Encontros','singularName':'Encontro','slug':'encounters','campos (todos PlainText)':['chapeu','resumo','titulo-seo','descricao-seo','quando','onde','foto-de-compartilhamento-worker'],'sem':'corpo: o texto vem do Worker'},
+    return {'leia':'Nada foi gravado. Passos em ../LEIA.md. O mapa não pede linha nova: encontros-VER.js carrega o mini-mapa da WAS sozinho.','colecao':{'displayName':'Encontros','singularName':'Encontro','slug':'encounters','campos (todos PlainText)':['chapeu','resumo','titulo-seo','descricao-seo','quando','onde','foto-de-compartilhamento-worker'],'sem':'corpo: o texto vem do Worker'},
       'modelo':{'head':f'<link rel="stylesheet" href="{pasta}encontros-{VER}.css">','footer':f'<script src="{pasta}encontros-{VER}.js" defer></script>'},
       'entrada':{'title':NOME['pt'],'slug':'encounters','h1':TIT,'seo':{l:{'title':SEO_T[l],'description':SEO_D[l]} for l in L},'head':f'<link rel="stylesheet" href="{pasta}encontros-{VER}.css">','footer':f'<script src="{pasta}encontros-{VER}.js" defer></script>'},'itens':itens}
 if __name__=='__main__':
@@ -128,7 +158,7 @@ if __name__=='__main__':
         if x.endswith('.html'): os.remove(f'{SAI}/{x}')
     for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
     open(f'{SAI}/encontros-{VER}.css','w',encoding='utf8').write(css())
-    open(f'{SAI}/encontros-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER))
+    open(f'{SAI}/encontros-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER).replace('@@MINI',MINI))
     json.dump(webflow(T),open(A+'/webflow.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
     if '--teste' in sys.argv:
         import teste; teste.grava(S,A+'/teste',VER)

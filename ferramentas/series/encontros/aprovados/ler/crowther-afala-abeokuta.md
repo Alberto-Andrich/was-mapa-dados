@@ -235,6 +235,36 @@ Osogun fut refondée en 1912 par Papa Alabi Olakoilo, a raconté le chef local B
 | 6.455 | 3.394 | Lagos | embarque no Esperança Feliz, 4/1822 | coordenada geral da cidade; conferir ao gravar |
 | 8.484 | -13.234 | Freetown, Serra Leoa | desembarque e liberdade, 17/6/1822 | coordenada geral da cidade; conferir ao gravar |
 
+## O mapa na página (mapas.py)
+
+**[pt]** Os lugares da separação e do reencontro. A posição de Osogun é aproximada.
+
+- **Abeokuta** (21 de agosto de 1846): Afala e Ajayi se reencontraram aqui, 25 anos depois da captura da família.
+- **Osogun (aprox.)** (1821): A cidade da família, atacada quando preparavam a comida da manhã. O ponto marcado é o de Iseyin, ali perto.
+- **Lagos** (abril de 1822): Vendido a um português, Ajayi saiu daqui num navio negreiro que ia para o Brasil. Dois navios de guerra britânicos o tomaram.
+- **Freetown, Serra Leoa** (junho de 1822): Onde Ajayi ficou livre, aprendeu a ler e foi batizado Samuel Crowther.
+
+**[en]** The places of the separation and the reunion. The position of Osogun is approximate.
+
+- **Abeokuta** (21 August 1846): Afala and Ajayi met again here, 25 years after the family was captured.
+- **Osogun (approx.)** (1821): The family’s town, attacked while they were preparing the morning meal. The point shown is Iseyin, nearby.
+- **Lagos** (April 1822): Sold to a Portuguese man, Ajayi left here on a slave ship bound for Brazil. Two British warships captured it.
+- **Freetown, Sierra Leone** (June 1822): Where Ajayi became free, learned to read and was baptised Samuel Crowther.
+
+**[es]** Los lugares de la separación y del reencuentro. La posición de Osogun es aproximada.
+
+- **Abeokuta** (21 de agosto de 1846): Afala y Ajayi se reencontraron aquí, 25 años después de la captura de la familia.
+- **Osogun (aprox.)** (1821): La ciudad de la familia, atacada cuando preparaban la comida de la mañana. El punto marcado es el de Iseyin, allí cerca.
+- **Lagos** (abril de 1822): Vendido a un portugués, Ajayi salió de aquí en un barco negrero que iba a Brasil. Dos barcos de guerra británicos lo capturaron.
+- **Freetown, Sierra Leona** (junio de 1822): Donde Ajayi quedó libre, aprendió a leer y fue bautizado Samuel Crowther.
+
+**[fr]** Les lieux de la séparation et des retrouvailles. La position d’Osogun est approximative.
+
+- **Abeokuta** (21 août 1846): Afala et Ajayi se retrouvèrent ici, 25 ans après la capture de la famille.
+- **Osogun (approx.)** (1821): La ville de la famille, attaquée pendant la préparation du repas du matin. Le point indiqué est celui d’Iseyin, tout près.
+- **Lagos** (avril 1822): Vendu à un Portugais, Ajayi partit d’ici sur un navire négrier à destination du Brésil. Deux navires de guerre britanniques le capturèrent.
+- **Freetown, Sierra Leone** (juin 1822): Là où Ajayi devint libre, apprit à lire et fut baptisé Samuel Crowther.
+
 ## Imagens
 
 - **TEMOS** v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp: Crowther, no alto e ao centro, com missionários em Keston, 1873. Autor desconhecido, domínio público. Vista: 1.600 x 971. É a abertura.

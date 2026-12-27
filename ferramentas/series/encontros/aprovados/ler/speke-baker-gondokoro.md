@@ -209,6 +209,44 @@ Speke mourut en septembre 1864, d’un coup de feu de sa propre arme. Bombay ren
 |---|---|---|---|---|
 | 4.90722 | 31.66139 | Gondokoro | o encontro | Wikipédia, Gondokoro |
 
+## O mapa na página (mapas.py)
+
+**[pt]** Speke e Grant vinham do sul, e os Baker, do norte. A rota é aproximada.
+
+- **Gondokoro** (15 de fevereiro de 1863): O encontro, na margem do Nilo, terra do povo bari. O lugar fica no atual Sudão do Sul.
+- **Zanzibar** (setembro de 1860): Speke e Grant saíram daqui numa caravana de 217 pessoas. Uma delas era Sidi Mubarak Bombay, guia e intérprete.
+- **Saída do Nilo, lago Vitória** (1862): A resposta que Speke e Grant traziam: o Nilo saía do lago Vitória.
+- **Cartum** (dezembro de 1862): Samuel e Florence Baker saíram daqui, numa comitiva de 98 pessoas, atrás de Speke, Grant e das nascentes do Nilo.
+- **Lago Alberto** (14 de março de 1864): O lago que faltava a Speke. O casal Baker chegou até ele com o guia Rabonga. A marca é a do lago, não a do lugar da chegada.
+- *Rota:* **Speke e Grant, 1860 a 1863 (aproximado)**: De Zanzibar ao lago Vitória, a Gondokoro e, já nos barcos de Baker, rio abaixo.
+
+**[en]** Speke and Grant came from the south, and the Bakers from the north. The route is approximate.
+
+- **Gondokoro** (15 February 1863): The meeting, on the bank of the Nile, in the land of the Bari people. The place is in what is now South Sudan.
+- **Zanzibar** (September 1860): Speke and Grant set out from here in a caravan of 217 people. One of them was Sidi Mubarak Bombay, guide and interpreter.
+- **Outlet of the Nile, Lake Victoria** (1862): The answer Speke and Grant were bringing: the Nile flowed out of Lake Victoria.
+- **Khartoum** (December 1862): Samuel and Florence Baker set out from here, in a party of 98 people, looking for Speke, Grant and the sources of the Nile.
+- **Lake Albert** (14 March 1864): The lake Speke had missed. The Bakers reached it with the guide Rabonga. The marker shows the lake, not the spot where they arrived.
+- *Rota:* **Speke and Grant, 1860 to 1863 (approximate)**: From Zanzibar to Lake Victoria, to Gondokoro and then, in Baker’s boats, downriver.
+
+**[es]** Speke y Grant venían del sur, y los Baker, del norte. La ruta es aproximada.
+
+- **Gondokoro** (15 de febrero de 1863): El encuentro, en la orilla del Nilo, tierra del pueblo bari. El lugar está en el actual Sudán del Sur.
+- **Zanzíbar** (septiembre de 1860): Speke y Grant salieron de aquí en una caravana de 217 personas. Una de ellas era Sidi Mubarak Bombay, guía e intérprete.
+- **Salida del Nilo, lago Victoria** (1862): La respuesta que traían Speke y Grant: el Nilo salía del lago Victoria.
+- **Jartum** (diciembre de 1862): Samuel y Florence Baker salieron de aquí, en una comitiva de 98 personas, en busca de Speke, Grant y las fuentes del Nilo.
+- **Lago Alberto** (14 de marzo de 1864): El lago que le faltaba a Speke. Los Baker llegaron hasta él con el guía Rabonga. La marca es la del lago, no la del lugar de llegada.
+- *Rota:* **Speke y Grant, 1860 a 1863 (aproximado)**: De Zanzíbar al lago Victoria, a Gondokoro y, ya en los barcos de Baker, río abajo.
+
+**[fr]** Speke et Grant venaient du sud, et les Baker, du nord. La route est approximative.
+
+- **Gondokoro** (15 février 1863): La rencontre, au bord du Nil, en terre du peuple bari. Le lieu se trouve dans l’actuel Soudan du Sud.
+- **Zanzibar** (septembre 1860): Speke et Grant partirent d’ici dans une caravane de 217 personnes. L’une d’elles était Sidi Mubarak Bombay, guide et interprète.
+- **Sortie du Nil, lac Victoria** (1862): La réponse que rapportaient Speke et Grant : le Nil sortait du lac Victoria.
+- **Khartoum** (décembre 1862): Samuel et Florence Baker partirent d’ici, dans un groupe de 98 personnes, à la recherche de Speke, de Grant et des sources du Nil.
+- **Lac Albert** (14 mars 1864): Le lac qui manquait à Speke. Les Baker l’atteignirent avec le guide Rabonga. Le repère indique le lac, pas le lieu d’arrivée.
+- *Rota:* **Speke et Grant, 1860 à 1863 (approximatif)**: De Zanzibar au lac Victoria, à Gondokoro puis, dans les bateaux de Baker, vers l’aval.
+
 ## Imagens
 
 - **TEMOS** v1/leves/6b08e95da65c2403d4383809_speke-lago-vitoria-1600.webp: lago Vitória, já usado no perfil de Speke. Crédito e legenda: copiar do perfil. Serve de reserva: não mostra Gondokoro.
