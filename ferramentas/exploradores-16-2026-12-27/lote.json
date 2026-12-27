@@ -19,5 +19,11 @@
   "uemura": {"mount-everest": "6b098113de100dd4fdedcf01", "denali-national-park-and-preserve": "6b08543ef3f3bb23434f37cc", "mont-blanc-chamonix": "6b2c08911bcdac593d27a6e3", "kilimanjaro-national-park": "6b08544c45fad900fca8ff6e", "aconcagua": "6b08534b6a462c6b86fb4629"},
   "therese": {"manaus-meeting-of-waters": "6b2ce5128252e34827017d67", "salvador": "6b0965223dd0ed999433caf4", "tijuca-national-park": "6b16679458273d45b9576a80", "ouro-preto-estrada-real": "6b2c747a0d3638f58a994f05", "serra-dos-orgaos-national-park": "6b164c8b6af4789ce71d98a0", "chimborazo": "6b2415df01d2a8f29e33651a"}
  },
- "chaves": {}
+ "chaves": {
+  "barth": {"main": "heinrich-barth-speckter-1853-recorte"},
+  "dorugu": {"sec": "abbega-dorugu-1868-recorte"},
+  "north": {"main": "marianne-north-cameron-1877-recorte"},
+  "cruls": {"main": "luiz-cruls-nadar-recorte"},
+  "barreto": {"main": "tahuata-hapatoni-2006-recorte"}
+ }
 }

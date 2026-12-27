@@ -11,6 +11,13 @@ Nada foi enviado, gravado no Webflow nem publicado. Os `.py` da Conta 2 não mud
 
 Barth e Dorugu têm link um para o outro: gravar juntos (já estão no mesmo arquivo).
 
+## Situação em 27/12, 17h45
+**Feitos, para A e B de uma vez:** 1 a 6. Os 16 itens existem em rascunho (`ids.json`), as filas têm id, o `mini-mapa-v150.js`, a `cat-7` e os dois scripts 1.0.5 estão em `v1/`. **Falta:** 7 a 13. O 11 pode ir antes; o 12 só com os perfis no ar.
+
+**Recortes da WAS** (`recortes.py`, chaves em `lote.json`, "Recorte da WAS" na legenda e no crédito, 4 línguas): Barth, Cruls, North e Barreto (principal) e Dorugu (segunda). A assinatura de Barth ficou fora, porque está colada ao carimbo da biblioteca. Os arquivos de `textos/` e `fotos-16.txt` são de antes dos recortes.
+
+**Retratos:** nada melhor na busca. "HenriqueofMalacca.jpg" (abdullatif hamidin, CC BY-SA 2.0) é foto de uma estátua imaginada, do Museu Marítimo de Malaca. "Enrique melaka.png" é um mapa. "Le monument de pierre" é a pedra com a história do túmulo de Shirase.
+
 ## O que fazer, em ordem
 Na raiz, com `P=ferramentas/exploradores-16-2026-12-27`. Os passos 3 a 12 podem ser só com `A` e, depois, com `B`.
 
@@ -44,7 +51,7 @@ Os arquivos dos passos 11 a 13 têm endereço fixo e mudam no lugar, como nos lo
 - **Roquette-Pinto** agora leva a Luiz Cruls.
 
 ## Mini-mapa v150
-É o v149 com os 16 mapas, `mapa-vulcoes-v5` e `dados-v9` (ficha nova do Kīlauea). A `dados-v9` tem todas as frases da `dados-v6`, sem tradução diferente, e mais 5.
+É o v149 com os 16 mapas e o do Aleixo Belov corrigido (Cambridge Bay em agosto de 2022; ver `ferramentas/belov-cambridge-bay-2026-12-27/`), `mapa-vulcoes-v5` e `dados-v9` (ficha nova do Kīlauea). A `dados-v9` tem todas as frases da `dados-v6`, sem tradução diferente, e mais 5.
 
 ## Páginas que devem apontar para eles
 O ligador cobre boa parte. Olhar: Endurance, Shackleton, Frank Wild (Pardo); Otto Nordenskjöld e o livro de Sobral; Magalhães, Elcano e o caso do Tribunal (Enrique); Marquesas e Torres (Barreto); Ibn Battuta (Ibn Jubayr); Rondon (Roquette-Pinto); Ynés Mexía e Peter Lund (North); Xuanzang e Hyecho (Faxian). Os livros South, The Endurance e Dos años entre los hielos: ligar pela API, os ids não estão no repositório.

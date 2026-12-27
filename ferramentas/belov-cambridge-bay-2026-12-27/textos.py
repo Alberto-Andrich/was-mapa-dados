@@ -1,0 +1,17 @@
+"""Rota belov-2022: Cambridge Bay foi em agosto de 2022 e os dez dias no gelo foram antes, no norte do Alasca (27/12/2026).
+Fontes: ferramentas/series/encontros/textos/CONFERENCIA.md. (trecho antigo, trecho novo) por língua."""
+LG = ('pt', 'en', 'es', 'fr'); q4 = lambda *a: dict(zip(LG, a))
+DATA_V, DATA_N = q4('set. 2022', 'Sept. 2022', 'sept. 2022', 'sept. 2022'), q4('ago. 2022', 'Aug. 2022', 'ago. 2022', 'août 2022')
+PT_V = q4('No meio da Passagem Noroeste, onde o Fraternidade ficou cerca de dez dias preso no gelo.', 'Midway through the Northwest Passage, where Fraternidade was held about ten days by the ice.', 'En medio del Paso del Noroeste, donde el Fraternidade quedó unos diez días atrapado en el hielo.', 'Au milieu du passage du Nord-Ouest, où le Fraternidade resta une dizaine de jours bloqué par les glaces.')
+PT_V2 = {**PT_V, 'fr': 'Au milieu du passage du Nord-Ouest, où le Fraternidade est resté une dizaine de jours prisonnier des glaces.'}
+PT_N = q4('No meio da Passagem Noroeste. O Fraternidade chegou em agosto, depois de cerca de dez dias preso no gelo no norte do Alasca.', 'Midway through the Northwest Passage. Fraternidade arrived in August, after about ten days held by the ice off northern Alaska.', 'En medio del Paso del Noroeste. El Fraternidade llegó en agosto, tras unos diez días atrapado en el hielo en el norte de Alaska.', 'Au milieu du passage du Nord-Ouest. Le Fraternidade y arriva en août, après une dizaine de jours bloqué par les glaces au nord de l’Alaska.')
+# texto da rota: só o trecho do meio
+MEIO = [('atravessou a Passagem Noroeste, ficando cerca de dez dias preso no gelo em Cambridge Bay. Voltou', 'atravessou a Passagem Noroeste. No norte do Alasca, ficou cerca de dez dias preso no gelo; em agosto, chegou a Cambridge Bay. Voltou'),
+ ('transited the Northwest Passage, spending about ten days stuck in the ice at Cambridge Bay. She came', 'transited the Northwest Passage. Off northern Alaska she spent about ten days stuck in the ice; in August she reached Cambridge Bay. She came'),
+ ('atravesó el Paso del Noroeste, quedando unos diez días atrapado en el hielo en Cambridge Bay. Volvió', 'atravesó el Paso del Noroeste. En el norte de Alaska quedó unos diez días atrapado en el hielo; en agosto llegó a Cambridge Bay. Volvió'),
+ ('traverse le passage du Nord-Ouest, en restant une dizaine de jours bloqué par les glaces à Cambridge Bay. Il rentre', 'traverse le passage du Nord-Ouest. Au nord de l’Alaska, il reste une dizaine de jours bloqué par les glaces ; en août, il atteint Cambridge Bay. Il rentre')]
+# texto longo da linha do tempo
+LONGO = [('Perto de Cambridge Bay, o barco ficou cerca de dez dias preso no gelo.', 'No norte do Alasca, o barco ficou cerca de dez dias preso no gelo. Em agosto, chegou a Cambridge Bay, no Canadá.'),
+ ('Near Cambridge Bay the boat was stuck in the ice for about ten days.', 'Off northern Alaska the boat was stuck in the ice for about ten days. In August it reached Cambridge Bay, in Canada.'),
+ ('Cerca de Cambridge Bay, el barco quedó unos diez días atrapado en el hielo.', 'En el norte de Alaska, el barco quedó unos diez días atrapado en el hielo. En agosto llegó a Cambridge Bay, en Canadá.'),
+ ('Près de Cambridge Bay, le bateau resta pris une dizaine de jours dans la glace.', 'Au nord de l’Alaska, le bateau resta pris une dizaine de jours dans la glace. En août, il atteignit Cambridge Bay, au Canada.')]

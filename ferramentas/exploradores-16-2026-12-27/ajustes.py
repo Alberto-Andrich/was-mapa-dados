@@ -4,6 +4,12 @@ LG = ('pt', 'en', 'es', 'fr')
 def L(pt, en, es, fr): return dict(pt=pt, en=en, es=es, fr=fr)
 def I(x): return L(x, x, x, x)
 
+REC = L(' Recorte da WAS.', ' Cropped by WAS.', ' Recorte de la WAS.', ' Recadrage de la WAS.')
+def recorte(P, i):
+    "foto i (0 principal, 1 segunda) recortada por recortes.py: diz isso na legenda e no crédito"
+    for l in LG:
+        for o in (P['foto' if i == 0 else 'foto2']['cap'], P['creditos'][i]['txt']):
+            assert o[l].endswith('.'), o[l]; o[l] += REC[l]
 def troca(o, l, velho, novo):
     s = o[l]; assert s.count(velho) == 1, (l, velho, s.count(velho)); o[l] = s.replace(velho, novo)
 def sec(P, i): return next(s for s in P['secoes'] if s['id'] == i)
@@ -54,9 +60,11 @@ def enrique(P):
       f'Los dos lados están en el caso [[Elcano o Enrique|{TRIB}]], del Tribunal de la Historia.', f'Les deux points de vue sont dans l’affaire [[Elcano ou Enrique|{TRIB}]], du Tribunal de l’Histoire.'))
     b = P['botoes']; i = next(k for k, x in enumerate(b) if x[1] == '/explorers/juan-sebastian-elcano')
     b[i] = [L('Julgue o caso: Elcano ou Enrique?', 'Judge the case: Elcano or Enrique?', 'Juzga el caso: ¿Elcano o Enrique?', 'Jugez l’affaire : Elcano ou Enrique ?'), TRIB]
-def barreto(P): pass
-def dorugu(P): pass
-def barth(P): pass
+def barreto(P): recorte(P, 0)
+def dorugu(P): recorte(P, 1)
+def barth(P):
+    recorte(P, 0); a = P['foto']['alt']  # a assinatura "H. Barth Dr." ficou fora: está colada ao carimbo da biblioteca
+    troca(a, 'pt', '; embaixo, a assinatura “H. Barth Dr.”', ''); troca(a, 'en', '; below, the signature “H. Barth Dr.”', ''); troca(a, 'es', '; abajo, la firma “H. Barth Dr.”', ''); troca(a, 'fr', ' ; en bas, la signature « H. Barth Dr. »', '')
 def shirase(P):
     f = P['fatos'][1]  # outros sites dão 13 de junho: é a mesma data no calendário antigo do Japão (13º dia do 6º mês do 1º ano Bunkyū)
     f['pt'] += '. No calendário antigo do país, 13 do sexto mês'; f['en'] += '. In the country’s old calendar, the 13th of the sixth month'; f['es'] += '. En el antiguo calendario del país, el 13 del sexto mes'; f['fr'] += '. Dans l’ancien calendrier du pays, le 13 du sixième mois'
@@ -64,13 +72,14 @@ def uemura(P):
     m = P['mapa']['txt']
     troca(m, 'pt', 'a saída para o Polo Norte, que fica além da borda do mapa, e', 'a ida ao Polo Norte e'); troca(m, 'en', 'the start for the North Pole, which lies beyond the edge of the map, and', 'the way to the North Pole and')
     troca(m, 'es', 'la salida hacia el Polo Norte, que queda más allá del borde del mapa, y', 'la ida al Polo Norte y'); troca(m, 'fr', 'le départ pour le pôle Nord, situé au-delà du bord de la carte, et', 'la route du pôle Nord et')
-def north(P): pass
+def north(P): recorte(P, 0)
 def therese(P):
     troca(P['headline'], 'pt', 'Therese da Baviera', 'Teresa da Baviera')
     a = P['mapa']['alt']; troca(a, 'pt', 'linha tracejada', 'linha'); troca(a, 'en', 'a dashed line', 'a line'); troca(a, 'es', 'una línea discontinua', 'una línea'); troca(a, 'fr', 'une ligne en pointillé', 'une ligne')
     m = P['mapa']['txt']
     for l, t in L(' Dois pontos mostram a viagem de 1898: o Chimborazo e os cemitérios do litoral do Peru.', ' Two points show the journey of 1898: Chimborazo and the cemeteries on the coast of Peru.', ' Dos puntos muestran el viaje de 1898: el Chimborazo y los cementerios de la costa del Perú.', ' Deux points montrent le voyage de 1898 : le Chimborazo et les cimetières de la côte du Pérou.').items(): m[l] += t
 def cruls(P):
+    recorte(P, 0)
     m = P['mapa']['txt']
     troca(m, 'pt', 'e a nascente do Javari, na fronteira amazônica, em 1901', 'e a fronteira do Javari, na Amazônia, em 1901, com posição só aproximada'); troca(m, 'en', 'and the source of the Javari, on the Amazon border, in 1901', 'and the Javari border, in the Amazon, in 1901, in an approximate position only')
     troca(m, 'es', 'y la naciente del Javari, en la frontera amazónica, en 1901', 'y la frontera del Javari, en la Amazonia, en 1901, con posición solo aproximada'); troca(m, 'fr', 'et la source du Javari, à la frontière amazonienne, en 1901', 'et la frontière du Javari, en Amazonie, en 1901, à une position seulement approximative')
