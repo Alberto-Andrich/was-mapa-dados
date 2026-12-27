@@ -163,7 +163,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 137 | Média | 27/12 18h00 | Lago Baikal e Poço de Kola: também no modelo de Yamal (sem roteiro, sem custos)? E as fichas de parques russos, sem sugestão de esqui e trilha? | Sim ou não |
 | 138 | Baixa | 27/12 18h00 | Encontro Goss e Dinelli: usar a foto livre de Dinelli na largada de 2008? | Sim ou não |
 | 139 | **Alta** (até 29/12) | 27/12 18h10 | Proteção da abertura: instalar a página "Estamos nos últimos ajustes" e a chave de emergência (testadas)? | Sim ou não |
-| 140 | **Alta** | 27/12 18h10 | Encontros: abrir com 9 ou com 15 histórias? Rondon/Nambikwara e Mackenzie/Nuxalk esperam leitura de alguém desses povos (ficam 13)? | Escolher |
+| 140 | **Alta** | 27/12 18h43 | Encontros no espelho (/encounters), 13 histórias: publicar todas as prontas? As de povos indígenas (Nambikwara, Nuxalk, Panará, Yagán) esperam leitura de alguém deles? | Responder |
 | 141 | Média | 27/12 18h10 | Um perfil escondido por decisão dele ainda tem a ficha de equipe, só com o nome, aberta: esconder também? | Sim ou não |
 | 142 | Média | até 30/12 | Conferir se a assinatura do Workers pago (Cloudflare) está em dia | Olhar no painel |
 | 143 | **Alta** | 27/12 18h40 | Fotos de Cambridge Bay (1 a 9) e de Gjoa Haven em 17/8 (A a I, de Leonardo Papini, com mensagem pronta para pedir autorização): quais usar, autor de cada uma, quem é o senhor da foto 5 e se autoriza | Responder |
