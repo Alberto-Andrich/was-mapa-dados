@@ -4,10 +4,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 ## Situação
 | Item | Lote | Situação |
 |---|---|---|
-| scott | 1 | na fila |
-| nilo | 1 | na fila |
-| machupicchu | 1 | na fila |
-| evolucao | 1 | na fila |
+| scott | 1 | escrevendo |
+| nilo | 1 | escrevendo |
+| machupicchu | 1 | escrevendo |
+| evolucao | 1 | escrevendo |
 | voltaaomundo | 2 | na fila |
 | pirireis | 2 | na fila |
 | gusmao | 2 | na fila |
@@ -26,3 +26,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h00: criada a pasta tribunal/ com cópia de _base.py e de monta.py (mais conferências: citação longa, foto completa, fonte sem link), fotos.py, COMO-ESCREVER.md e COMO-CONFERIR.md.
 - 27/12 12h00: decisão: o prompt permite descrição de busca até 185 letras, mas o monta.py da Conta 1 recusa acima de 160. Fico em 160, que serve para os dois.
 - 27/12 12h00: o terminal não alcança o Wikimedia Commons (rede bloqueada). As fotos são conferidas pela leitura de páginas e pelo navegador em nuvem.
+- 27/12 12h03: Lote 1 em pesquisa e escrita. Escrevem: A = scott, B = nilo, C = machupicchu, D = evolucao. Quem confere cada caso será outro assistente.
