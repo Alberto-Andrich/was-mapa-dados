@@ -742,3 +742,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - PERGUNTAS (27/12): Manpupuner é sagrado para os mansi: mantém o ponto no mapa? Ícone do quadrado vermelho: cinco dos seis saem com o de expedição (camelos na areia), o padrão do tipo; troca por um de frio? A capa parada do mapa na home (`mapa-capa-v2`) é uma imagem fixa e ainda mostra o norte da Rússia vazio: refazer?
 - FEITO (27/12, 5h01): os seis guias do norte da Rússia ligados entre si (parágrafo em "Lugares parecidos", 4 línguas), no espelho e no oficial.
 - 27/12, 9h41: Terra de Francisco José: contar no guia quem foi o imperador (1 frase, 4 línguas): SIM. EM ANDAMENTO.
+- FEITO no espelho (27/12, 9h47): frase sobre o imperador no guia da Terra de Francisco José, 4 línguas, com fonte.
+- 27/12, 9h44: **quer a rota do descobrimento da Terra de Francisco José.** Ela já existia no mapa (id `payer-tegetthoff`), com data e autores incompletos. EM ANDAMENTO: corrigir no Mapa da aventura e no globo, e desenhar no mapa do guia (`ferramentas/mapa-tegetthoff-2026-12-27/`).
+- PERGUNTA (27/12, 9h50): criar o perfil de Karl Weyprecht em Grandes exploradores?
