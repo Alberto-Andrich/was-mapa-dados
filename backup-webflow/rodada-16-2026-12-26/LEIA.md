@@ -1,0 +1,16 @@
+# 16ª rodada (26/12/2026, noite): o que havia antes
+Textos da Rota Polar nas 4 línguas: rota-polar-*.json (antes). Mudou: crédito "/ WAS / Rota Polar" em 17 legendas (Igor Bely e Alexandre Socci).
+| Lugar | Antes |
+|---|---|
+| Site, script registrado waslegendas | 1.0.25 |
+| Grandes exploradores e Biblioteca, wasmosaicolivros | 1.2.49 |
+| Destinos, wasmosaicolivros | 1.2.48 |
+| Grandes exploradores e Aventureiros, wascontinue | 1.1.5 |
+| Destinos, wasdestav | 1.0.3 |
+| Rota Polar e World by Land | sem wasinfograficos 1.0.0 (tirar o script desfaz) |
+| Uma foto, uma história, rodapé | entrada-1.1.5.js |
+| Mapa da aventura, rodapé | mapa-aventura-v108.js |
+| Home, elemento 33052793-ae7c-236c-2a26-1f9da0f724f6 | wasmosaico-1.0.7.js, sha384-N3V0Z6KTxvq8wj1xAzrassWU8l427RN7dh0/1nbAJ5bU3GzthCnqXvcVb6+1L90j |
+| Home, 187e9813-a57e-9f17-3567-72562efa703e, 4 línguas | "301 mil" (textos em ferramentas/sobras-2026-12-26/textos-webflow.json) |
+| World by Land, dados estruturados, 4 línguas | 301 mil e endereços antigos /mundo-was/mundo-por-terra |
+Texto alternativo das 3 imagens (textos-webflow.json) não foi mudado no elemento: o script já troca na tela.
