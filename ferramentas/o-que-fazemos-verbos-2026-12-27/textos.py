@@ -108,7 +108,7 @@ PROGRAMAS = {
         'The first ones were in 2020, early in the pandemic. We are now preparing their return.',
         'Las primeras fueron en 2020, al comienzo de la pandemia. Ahora preparamos su regreso.',
         'Les premières ont eu lieu en 2020, au début de la pandémie. Nous préparons maintenant leur retour.'],
-  links=[(H + 'was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel',
+  links=[('/lives',
           ['As lives de 2020', 'The 2020 live sessions', 'Las conversaciones de 2020', 'Les directs de 2020'])]),
 
  'embaixadores': dict(
