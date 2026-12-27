@@ -1,4 +1,7 @@
-import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma } from './porteiro.js';
+import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma, confere, ABERTURA } from './porteiro.js';
+import { contaVisita, painel, ehDoPainel, entrada } from './contagem.js'; // 26/12/2026: visitas do site, ferramentas/painel-visitas-2026-12-26/LEIA.md
+import PAINEL_HTML from './painel-html.js';
+export { ContagemWAS } from './contagem-cofre.js'; // não apagar esta linha: sem ela a Cloudflare recusa o envio
 import { altDestino } from './alts-destinos.js';
 import * as rss from './rss.js'; // 26/12/2026: RSS nas 4 línguas, ferramentas/rss-2026-12-26/LEIA.md
 import { POR_TEXTO } from './alts.js'; // 25/12/2026: alt em português no CMS -> língua da lista
@@ -246,7 +249,12 @@ async function notaCompartilhada(url, env) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url, Date.now(), ctx, rss);
+    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
+      if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada });
+      const r = await porteiro(req, url, Date.now(), ctx, rss);
+      contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
+      return r;
+    }
     const previa = linguaDoTeaser(url.pathname); if (previa && !ehOficial(url.hostname)) return desvioDeIdioma(req, url, url.searchParams.get('pais') || (req.cf && req.cf.country)) || teaser(req, previa, false); // ensaio do teaser em workers.dev, fora do Google
     if (url.pathname.startsWith('/v1/c/')) return notaCompartilhada(url, env);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;

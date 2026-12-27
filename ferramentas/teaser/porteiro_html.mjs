@@ -43,7 +43,7 @@ function pede(){if(document.querySelector('.ck'))return;var d=document.createEle
 function ev(n,p){if(on&&window.gtag)gtag('event',n,p||{})}
 var v=le();if(v==='1')liga();else if(v!=='0')pede();
 var f=document.querySelector('.wt-foot');if(f){var l=document.createElement('button');l.type='button';l.className='ckl';l.textContent=T[3];l.onclick=pede;f.parentNode.appendChild(l)}
-var ok=document.querySelector('.wt-fok');if(ok){var ja=0;new MutationObserver(function(){if(!ok.hidden&&!ja){ja=1;ev('generate_lead',{form_name:'avise-me',lead_source:'teaser'})}}).observe(ok,{attributes:true,attributeFilter:['hidden']})}
+var ok=document.querySelector('.wt-fok');if(ok){var ja=0;new MutationObserver(function(){if(!ok.hidden&&!ja){ja=1;try{navigator.sendBeacon('/porta/inscrito','teaser')}catch(e){}ev('generate_lead',{form_name:'avise-me',lead_source:'teaser'})}}).observe(ok,{attributes:true,attributeFilter:['hidden']})}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#wt-share a,#wt-share button');if(a)ev('share',{method:a.textContent.trim(),content_type:'teaser'})})})()</script>`;
 // guarda a língua escolhida nos botões (cookie de funcionamento, 30 dias), para a entrada não desviar de volta
 const LINGUA = "<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.wt-lg a[hreflang]');if(a)document.cookie='was_lg='+a.getAttribute('hreflang').slice(0,2)+'; path=/; max-age=2592000; SameSite=Lax'},true)</script>";

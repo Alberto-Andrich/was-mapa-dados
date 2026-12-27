@@ -14,5 +14,8 @@
     { "pattern": "en.worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" },
     { "pattern": "pt.worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" }
   ],
-  "assets": { "directory": "./", "binding": "ASSETS" }
+  "assets": { "directory": "./", "binding": "ASSETS" },
+  // Contagem de visitas (26/12/2026). NÃO apagar estas duas linhas para desligar: usar LIGADA = false em worker/contagem.js
+  "durable_objects": { "bindings": [{ "name": "CONTAS", "class_name": "ContagemWAS" }] },
+  "migrations": [{ "tag": "contagem-1", "new_sqlite_classes": ["ContagemWAS"] }]
 }

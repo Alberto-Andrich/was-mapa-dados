@@ -39,7 +39,7 @@ export function desvioDeIdioma(req, url, pais) {
 }
 export const ehOficial = h => h === OFICIAL || h === RAIZ || h in ANTIGOS;
 
-async function confere(chave) {
+export async function confere(chave) {
   if (!chave || chave.length > 100) return false;
   const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(chave));
   return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join('') === HASH;
