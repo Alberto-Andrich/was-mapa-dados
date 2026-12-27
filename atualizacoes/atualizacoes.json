@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T16:41:29Z",
+ "at": "2026-12-27T18:36:13Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 16,
+ "hoje": 26,
  "dias": {
-  "2026-12-27": 16,
+  "2026-12-27": 26,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -149,6 +149,86 @@
    "publicado": false
   },
   {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "O mapa de Vinland é falso?",
+   "link": "https://was-mirror.webflow.io/court-of-history/is-the-vinland-map-a-fake",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Tribunal da História",
+   "titulo": "Quando chegaram os primeiros humanos à América?",
+   "link": "https://was-mirror.webflow.io/court-of-history/when-did-the-first-people-reach-the-americas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "Violet Jessop",
+   "link": "https://was-mirror.webflow.io/survivors/violet-jessop",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "A deriva do Polaris",
+   "link": "https://was-mirror.webflow.io/survivors/polaris-ice-floe-drift",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "Os náufragos do Wager",
+   "link": "https://was-mirror.webflow.io/survivors/hms-wager",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "O Grafton e o Invercauld",
+   "link": "https://was-mirror.webflow.io/survivors/grafton-and-invercauld",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "O Karluk",
+   "link": "https://was-mirror.webflow.io/survivors/karluk-wrangel-island",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Sobreviventes",
+   "titulo": "Daikokuya Kōdayū",
+   "link": "https://was-mirror.webflow.io/survivors/daikokuya-kodayu",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Acervo",
+   "titulo": "WASlives, as conversas de 2020",
+   "link": "https://was-mirror.webflow.io/lives",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "A WAS",
+   "titulo": "O que fazemos em cinco verbos",
+   "link": "https://was-mirror.webflow.io/about/what-we-do",
+   "publicado": false
+  },
+  {
    "t": "2026-12-25T12:00-03:00",
    "hora": false,
    "secao": "Grandes exploradores",
@@ -258,86 +338,6 @@
    "secao": "Livros",
    "titulo": "The Climb",
    "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-climb",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Mountains of the Mind",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/mountains-of-the-mind",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "The Living Mountain",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-living-mountain",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Annapurna",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/annapurna-a-womans-place",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Diários índios",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/diarios-indios",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "O povo brasileiro",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/o-povo-brasileiro",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "História dos índios no Brasil",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/historia-dos-indios-no-brasil",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "A vida não é útil",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/a-vida-nao-e-util",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Futuro ancestral",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/futuro-ancestral",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Banzeiro òkòtó",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/banzeiro-okoto",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "The Last Days of the Incas",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-last-days-of-the-incas",
    "publicado": false
   }
  ]
