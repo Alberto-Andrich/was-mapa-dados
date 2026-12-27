@@ -1,0 +1,69 @@
+/* lives 1.1.0 (27/12/2026): acervo das conversas ao vivo de 2020 (/lives, #was-lives), com a arte de cada conversa que tem uma. Escuro é o padrão; claro por html[data-tema="claro"]. Nunca editar: fazer versão nova. Guia: ferramentas/lives-artes-2026-12-27/LEIA.md */
+#was-lives{--w-fundo:#000;--w-tx:#fff;--w-tx2:#d3d6da;--w-tx3:#b4bac2;--w-linha:#3a4049;--w-campo:#171b21;--w-borda:#7d8794;--w-risco:#e5484d;--w-bt:#b90000;--w-et:#ffd58a;--w-foco:#ffb4ab;box-sizing:border-box;width:100%;margin:0;padding:48px 0 64px;background:var(--w-fundo);color:var(--w-tx);font-family:Lato,"Open Sans",system-ui,sans-serif;font-size:18px;line-height:1.55;text-align:left}
+html[data-tema="claro"] #was-lives{--w-fundo:#f7f5f0;--w-tx:#1a1d21;--w-tx2:#3c444f;--w-tx3:#4a5361;--w-linha:#cfc9bc;--w-campo:#fff;--w-borda:#767e89;--w-risco:#b90000;--w-et:#6b4700;--w-foco:#7a0d0d}
+#was-lives *{box-sizing:border-box}
+#was-lives [hidden]{display:none!important}
+#was-lives .wlv{max-width:1200px;margin:0 auto;padding:0 32px}
+#was-lives :is(h2,h3,p,ul,li,form,label){margin:0;padding:0;border:0;color:inherit;text-align:left;text-transform:none;letter-spacing:0;background:none}
+#was-lives ul{list-style:none}
+#was-lives a{color:var(--w-tx);text-decoration:none}
+#was-lives :is(a,button,input,select,h3):focus-visible{outline:3px solid var(--w-foco);outline-offset:3px;border-radius:2px}
+#was-lives h3:focus:not(:focus-visible){outline:none}
+#was-lives .wlv-abre{max-width:860px;font-size:22px;line-height:1.5;text-wrap:pretty}
+#was-lives .wlv-av{max-width:860px;margin-top:16px;color:var(--w-tx2);font-size:17px;text-wrap:pretty}
+#was-lives h2{margin-top:44px;font:600 34px/1.2 Montserrat,system-ui,sans-serif}
+#was-lives form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px) minmax(0,220px);gap:14px 18px;margin-top:22px}
+#was-lives label{display:block;color:var(--w-tx2);font:600 15px/1.4 Montserrat,system-ui,sans-serif}
+#was-lives :is(input,select){display:block;width:100%;height:48px;margin:6px 0 0;padding:0 14px;border:1px solid var(--w-borda);border-radius:4px;background-color:var(--w-campo);color:var(--w-tx);font:400 17px/1.3 Lato,"Open Sans",system-ui,sans-serif}
+#was-lives input::placeholder{color:var(--w-tx3);opacity:1}
+#was-lives .wlv-s{margin-top:20px;color:var(--w-tx2);font:600 18px/1.4 Montserrat,system-ui,sans-serif}
+#was-lives .wlv-lista{margin-top:14px;border-top:1px solid var(--w-linha)}
+#was-lives .wlv-c{display:grid;grid-template-columns:220px minmax(0,1fr) 236px;gap:0 36px;padding:28px 0;border-bottom:1px solid var(--w-linha);scroll-margin-top:110px}
+/* com arte: a imagem ocupa a coluna da esquerda e a data sobe para cima do título; sem arte, a data fica na coluna da imagem e os títulos continuam alinhados */
+#was-lives .wlv-ca{grid-template-rows:auto minmax(0,1fr)}
+#was-lives .wlv-r{display:block;grid-column:1;grid-row:1/3;align-self:start;width:100%;max-width:none;height:auto;aspect-ratio:4/5;margin:0;object-fit:cover;border:1px solid var(--w-linha);border-radius:5px;background:var(--w-campo);color:var(--w-tx2);font-size:14px;line-height:1.4}
+#was-lives .wlv-ca .wlv-m{grid-column:2;grid-row:1;display:flex;flex-wrap:wrap;gap:0 18px;margin-bottom:8px}
+#was-lives .wlv-ca .wlv-k{margin-top:0;line-height:1.45}
+#was-lives .wlv-ca .wlv-x{grid-column:2;grid-row:2}
+#was-lives .wlv-ca .wlv-b{grid-column:3;grid-row:1/3}
+#was-lives .wlv-d{font:600 16px/1.45 Montserrat,system-ui,sans-serif}
+#was-lives .wlv-k{margin-top:4px;color:var(--w-tx3);font-size:16px;line-height:1.4}
+#was-lives .wlv-i{color:var(--w-et);font-weight:700}
+#was-lives h3{font:600 22px/1.3 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere}
+#was-lives .wlv-g{margin-top:6px;font-size:18px;font-weight:700;overflow-wrap:anywhere}
+#was-lives .wlv-q{margin-top:6px;color:var(--w-tx2);font-size:17px;line-height:1.5;text-wrap:pretty}
+#was-lives .wlv-q b{color:var(--w-tx);font-weight:700}
+#was-lives .wlv-a{margin-top:6px;color:var(--w-tx3);font-size:16px}
+#was-lives .wlv-l{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:2px}
+#was-lives .wlv-l a,#was-lives .wlv-f a,#was-lives .wlv-falha a{display:inline-flex;align-items:center;min-height:44px;font:600 16px/1.4 Montserrat,system-ui,sans-serif;text-decoration:underline;text-decoration-color:var(--w-risco);text-decoration-thickness:2px;text-underline-offset:5px}
+#was-lives .wlv-l a{padding:7px 0}
+#was-lives .wlv-b{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+#was-lives .wlv-b a{position:relative;display:flex;flex:1 1 100%;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 6px;min-height:48px;padding:8px 12px;border:1px solid var(--w-bt);border-radius:4px;background:var(--w-bt);color:#fff!important;font:600 15px/1.3 Montserrat,system-ui,sans-serif;text-align:center}
+#was-lives .wlv-b a.wlv-p{flex:1 1 0;min-width:84px;min-height:44px;border-color:var(--w-borda);background:none;color:var(--w-tx)!important}
+#was-lives .wlv-mais{display:block;min-width:240px;min-height:48px;margin:28px auto 0;padding:10px 28px;border:1px solid var(--w-borda);border-radius:4px;background:none;color:var(--w-tx);font:600 17px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer}
+#was-lives .wlv-falha{margin-top:22px;color:var(--w-tx2)}
+#was-lives .wlv-f{margin-top:44px;padding-top:24px;border-top:1px solid var(--w-linha);font-size:18px}
+#was-lives .wlv-f p{display:flex;flex-wrap:wrap;align-items:center;gap:0 26px}
+#was-lives .wlv-lido{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (hover:hover){#was-lives .wlv-b a:hover{background:#8f0000;border-color:#8f0000}#was-lives .wlv-b a.wlv-p:hover,#was-lives .wlv-mais:hover{border-color:var(--w-risco);background:none}#was-lives :is(.wlv-l,.wlv-f) a:hover{text-decoration-thickness:4px}}
+@media (max-width:991px){#was-lives{padding:40px 0 52px}#was-lives form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#was-lives form label:first-child{grid-column:1/-1}#was-lives .wlv-c{grid-template-columns:minmax(0,1fr) 216px;gap:8px 28px}#was-lives .wlv-m{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 18px}#was-lives .wlv-k{margin-top:0;line-height:1.45}#was-lives .wlv-ca{grid-template-columns:180px minmax(0,1fr) 216px;gap:0 22px}#was-lives .wlv-ca .wlv-m{grid-column:2}}
+@media (max-width:767px){#was-lives{padding:28px 0 40px}#was-lives .wlv{padding:0 20px}#was-lives .wlv-abre{font-size:19px}#was-lives .wlv-av{font-size:16px}#was-lives h2{margin-top:32px;font-size:27px}#was-lives .wlv-c{grid-template-columns:minmax(0,1fr);gap:8px;padding:20px 0}#was-lives h3{font-size:20px}#was-lives .wlv-b{margin-top:6px}#was-lives .wlv-ca{grid-template-columns:150px minmax(0,1fr);gap:0 18px}#was-lives .wlv-ca .wlv-m{margin-bottom:6px}#was-lives .wlv-ca .wlv-b{grid-column:1/-1;grid-row:3;margin-top:14px}#was-lives .wlv-mais{width:100%}}
+@media (max-width:479px){#was-lives form{grid-template-columns:minmax(0,1fr)}
+/* no celular, ao lado da arte ficam só data, título e nomes; o resto desce e usa a largura toda */
+#was-lives .wlv-ca{grid-template-columns:116px minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr);gap:0 16px}#was-lives .wlv-ca .wlv-r{grid-row:1/4}#was-lives .wlv-ca .wlv-x{display:contents}#was-lives .wlv-ca h3{grid-column:2;grid-row:2}#was-lives .wlv-ca .wlv-g{grid-column:2;grid-row:3}#was-lives .wlv-ca :is(.wlv-q,.wlv-a,.wlv-l,.wlv-b){grid-column:1/-1;grid-row:auto}#was-lives .wlv-ca .wlv-x>:is(.wlv-q,.wlv-a){margin-top:10px}#was-lives .wlv-ca .wlv-x>.wlv-q~:is(.wlv-q,.wlv-a){margin-top:4px}}
+@media (forced-colors:active){#was-lives .wlv-b a{border-color:LinkText}}
+@media print{#was-lives :is(form,.wlv-mais){display:none}}
+/* no claro, o tema automático do portal troca cores sozinho: estas ficam */
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives{background-color:var(--w-fundo)!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives :is(.wlv,.wlv-lista,.wlv-c,.wlv-c>div,form,.wlv-f){background:none!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives :is(.wlv-av,.wlv-q,.wlv-s,label,.wlv-falha){color:var(--w-tx2)!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives :is(.wlv-k:not(.wlv-i),.wlv-a){color:var(--w-tx3)!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives .wlv-i{color:var(--w-et)!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives :is(.wlv-abre,h2,h3,.wlv-d,.wlv-g,.wlv-q b,.wlv-f p,.wlv-l a,.wlv-f a,.wlv-mais,input,select){color:var(--w-tx)!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives .wlv-b a:not(.wlv-p){background:var(--w-bt)!important;color:#fff!important}
+html[data-tema="claro"]:not(#w_a):not(#w_b):not(#w_c) #was-lives :is(.wlv-b a.wlv-p,.wlv-mais,input,select){border-color:var(--w-borda)!important}
+/* se os 4 embeds estiverem na página, só aparece o da língua dela */
+html:lang(pt) #was-lives:not(:has(>.wlv[data-l="pt"])){display:none}
+html:lang(en) #was-lives:not(:has(>.wlv[data-l="en"])){display:none}
+html:lang(es) #was-lives:not(:has(>.wlv[data-l="es"])){display:none}
+html:lang(fr) #was-lives:not(:has(>.wlv[data-l="fr"])){display:none}
