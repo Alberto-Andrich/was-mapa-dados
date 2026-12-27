@@ -769,3 +769,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - LIVES (27/12): 5 conversas de 2020 levantadas (13/5, 22/5, 4/6, 15/6 e 26/6); 3 com gravação no Instagram da WAS. Página pronta em rascunho particular; faltam ele abrir os links, o sim dos convidados e o nome/endereço.
 - FEITO no espelho (27/12, 12h22): Tribunal da História com 10 casos; perfil de Karl Weyprecht. Perfis de Bellingshausen, Bransfield e Lazarev, Neste dia, linha do tempo e globo de acordo com o caso da Antártica (27/1/1820, prioridade discutida).
 - CONFERIDO (27/12, 12h38): página Documentos, item de Rondon: o texto citado é de Theodore Roosevelt (1914, domínio público). Nada a mudar.
+- 27/12, 12h28 a 12h56 (respostas dele): LIVES: os convidados concordam; a do Alasca ACONTECEU (Bianca Wardwell; ele acha que foi o anfitrião); procurar mais no Instagram da WAS; as gravações devem estar no computador dele, LEMBRAR quando ele estiver lá.
+- 27/12, 12h45: **TRIBUNAL NA HOME: só 3 entradas (sempre os 3 últimos casos) e, embaixo, 6 cartões pequenos só de texto (título e chamada), 2 por coluna, com link para a página do Tribunal com todos.** Testar assim.
+- 27/12, 12h49: **REGRA DE OURO: explorador nenhum com mapa desenhado 2D; sempre o mapa da WAS.** (O de Karl Weyprecht estava na espera da publicação travada.)
+- 27/12, 12h56: PROGRAMAS de 2027: começar pelos cinco (History, Lives, Embaixadores, Aventura Segura, mutirão do Conservation), podendo trocar algum. CINCO VERBOS (Encontrar, Explorar, Conhecer, Ensinar, Cuidar): SIM, organizam a página "O que fazemos".
+- 27/12, 13h18: uma publicação da Cloudflare travou das 12h47 às 13h18 e segurou o Worker; caiu sozinha.
