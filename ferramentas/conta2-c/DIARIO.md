@@ -24,6 +24,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | fim-do-mundo: fontes A, B, C, D | P2 | conferidas |
 | fim-do-mundo: texto v2 em português | P2 | pronto |
 | fim-do-mundo: en, es, fr | P2 | pronto (RETORNO-5) |
+| segurança: A, B, C, D | P3 | em conferência |
+| encontros: 4 rascunhos | P3 | na fila |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -125,3 +127,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - **Pedidos para a Conta 1** (27/12 15h02): gera.py, linha 82, o "a" fixo entre dois números. Ver RETORNO-5.md.
 - 27/12 15h02: RETORNO-5.md escrito. PROMPT-2 terminado. Parado até o Alberto mandar.
 - 27/12 15h30: por ordem do Alberto, o parágrafo sobre Bruno Pereira e Dom Phillips saiu do capítulo 6, nas quatro línguas, com as quatro fontes dele. Respostas dele no item 5 do RETORNO-5.md. Parado de novo.
+- 27/12 15h47: PROMPT-3 lido. Tarefa 1: textos de hoje montados a partir do backup mais novo mais as filas aplicadas (fora do repositório). Quatro assistentes relendo: A = El Salvador, "tempos de tensão", Jordânia, Emirados, Cuba; B = Rússia, Malvinas, Uganda, Ruanda, Hunza, Himalaia; C = vulcões e fichas do mapa; D = Egito, K'gari, Bolívia, Tailândia, Rota da Seda, Socotra, Galápagos.
