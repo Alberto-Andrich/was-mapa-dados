@@ -12,9 +12,15 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | pirireis | 2 | enviado (RETORNO-2) |
 | gusmao | 2 | enviado (RETORNO-2) |
 | cerrotorre | 2 | enviado (RETORNO-2) |
-| mapavinland | 3 | em conferência |
-| primeirosamericanos | 3 | escrevendo |
-| Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
+| mapavinland | 3 | enviado (RETORNO-3) |
+| primeirosamericanos | 3 | enviado (RETORNO-3) |
+| Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
+| grafton | B | escrevendo |
+| polaris | B | escrevendo |
+| kodayu | B | escrevendo |
+| wager | B | escrevendo |
+| karluk | B | na fila |
+| jessop | B | na fila |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -31,6 +37,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 7. Perfil de Gusmão, 4 línguas: junta os quatro metros ao dia 8 de agosto e à Casa da Índia. Nos depoimentos, os quatro metros são do dia 5; o dia 8 é outra notícia.
 8. Mapas: Elcano voltou "com 18 homens"; são 18 contando com ele. A partida de Magalhães aparece com 240 e com 270 homens: acertar um número só, com fonte.
 9. Ficha do Enrique (ferramentas/destinos/conta2/exploradores/enrique.py), antes de ir ao ar: o testamento diz "Malega", lido com dúvida como Malaca.
+
+10. Monte Verde: em 2026 a data de 14.500 anos foi contestada na Science (março) e defendida por Dillehay (agosto). A página /accidental-discoveries/monte-verde-mastodon ainda a dá como certa na busca. A correção está em dossies/conferencia-seguranca/DADOS-VELHOS-2026-12-24.md: aplicar antes de publicar este caso.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -72,3 +80,13 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h04: gusmao: segunda leitura feita por P, veredito PODE. Achados dois defensores antigos do voo do padre (São Leopoldo e uma biografia de 1817); o motivo da fuga aparece como incerto, e a religião só como palavra do irmão à Inquisição. A conversa principal leu os 4 casos do lote em português e trechos nas outras línguas.
 - 27/12 13h04: Lote 2 pronto, dois dias antes do prazo. FOTOS.md e SEGUNDA-LEITURA.md refeitos.
 - 27/12 13h04: falha: um push não subiu porque um assistente gravava um arquivo na hora. Repetido e certo.
+- 27/12 13h04: RETORNO-2 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 4cc96085d.
+- 27/12 13h05: primeirosamericanos escrito por R, monta.py OK. Achado: a idade de Monte Verde está em disputa desde março de 2026 (pedido 10 à Conta 1). Confere: T.
+- 27/12 13h07: mapavinland: segunda leitura feita por S, veredito PODE. Um erro corrigido (o "mil vezes" é sobre ferro e cobre nos livros que acompanham o mapa). Entrou a objeção à acusação contra Josef Fischer. Corpo com 821 palavras. A conversa principal leu o texto em português.
+- 27/12 13h13: primeirosamericanos: segunda leitura feita por T, veredito PODE. Entrou a escavação de setembro de 2026 em Monte Verde, que o caso não tinha. Corrigidos: a posição de Eduardo Góes Neves, a data da separação genética e a crítica dos macacos-prego. A conversa principal leu o texto em português.
+- 27/12 13h13: complemento ao pedido 10: DADOS-VELHOS-2026-12-24.md para em agosto (falta a escavação de setembro) e a carta de 5/5/2026 é encabeçada por Michael Waters, não por Davis e Holliday.
+- 27/12 13h13: conferência final: os 10 casos com monta.py OK, nenhum título ou descrição repetido, nenhum endereço já em uso, nenhum contato pessoal na pasta. Lote 3 pronto. Tarefa A terminada.
+- 27/12 13h13: RETORNO-3 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 9d6a8ca27. Fila parada só à espera do sim do Alberto para os Sobreviventes.
+- 27/12 13h17: Alberto respondeu: pode escrever as 6 histórias dos Sobreviventes; a acusação do Cerro Torre fica fora. Sobre o tamanho dos casos, pediu explicação; sugeri manter cerca de 800 palavras.
+- 27/12 13h17: novo jeito de fechar, pedido por ele: primeiro tudo pronto, depois as perguntas, depois UM prompt de retorno só. Os RETORNO-1, 2 e 3 não foram colados na Conta 1 e serão substituídos por um único.
+- 27/12 13h18: criados confere.py, COMO-ESCREVER.md e COMO-CONFERIR.md dos Sobreviventes. Escrevem: U = grafton, V = polaris, X = kodayu, Z = wager. karluk e jessop entram quando abrir vaga (até 4 ao mesmo tempo).

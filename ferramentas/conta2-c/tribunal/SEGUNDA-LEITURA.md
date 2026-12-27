@@ -11,6 +11,8 @@ Quem conferiu não escreveu. Gerado por junta.py a partir de leituras/*.md.
 | pirireis | PODE |
 | gusmao | PODE |
 | cerrotorre | PODE |
+| mapavinland | PODE |
+| primeirosamericanos | PODE |
 
 ## scott: PODE
 Segunda leitura em 27/12/2026, por quem não escreveu o caso. "PODE" vale com as dúvidas listadas no fim, todas ditas no texto ou aqui.
@@ -424,3 +426,101 @@ Foram abertas mais de 25 páginas (cerca de 35, com repetições), por causa dos
 
 ### Para a Conta 2 C
 FOTOS.md ainda traz as fotos antigas deste caso: rodar fotos.py.
+
+## mapavinland: PODE
+Segunda leitura em 27/12/2026, por quem não escreveu o caso. "PODE" vale com as dúvidas do fim. As páginas longas foram lidas por ferramenta que resume, não linha por linha.
+
+### Resposta aos onze pontos
+1. **11 de outubro de 1965.** Brown e Clark, American Heritage e Chiesa dão o livro ou o anúncio nesse dia, véspera do Dia de Colombo. Time (15/10/1965) só diz que o mapa foi exposto "nesta semana".
+2. **Modelo de Bianco: Floyd descobriu; a gravura é de Formaleoni.** Clemens (Beinecke) diz 1783; Chiesa (2023) diz 1782. O livro de Formaleoni é de 1783 (Edney; Helmink). O Commons traz 1785 num campo e 1783 na nota. O texto dá as duas datas, com nome.
+3. **"Mil vezes": estava errado.** Quem diz são Towe, Clark e Seaver (2008), sobre ferro e cobre na Relação Tártara e no Speculum, não sobre o titânio nem sobre o mapa.
+4. **Fischer: objeção incluída.** McCulloch (prova quase toda indireta; a letra não bate; o livro de Fischer de 1902 segue outra saga), Floyd (origem em Zaragoza; livro escrito em parte para inocentá-lo) e Chiesa (a teoria é tão falsa quanto o mapa). A perícia de Robert Baier só apareceu na Wikipédia: não entrou.
+5. **Motivo antinazista:** é de Seaver, segundo a resenha de Susan Gole (THE) e a Scientific American. O texto atribui a ela. "Propaganda" saiu, porque a fonte fala das políticas do regime.
+6. **Clemens:** "There is no reasonable doubt here." (6 palavras), igual em Yale News, Biblioteca de Yale e Smithsonian. Pt, es e fr são tradução.
+7. **Mellon:** perto de 300 mil dólares, no Yale Daily News. O preço era segredo; Time falou em cerca de 1 milhão e Chiesa cita os dois valores. O texto diz "dizem".
+8. **Idade:** pergaminho do mapa, por volta de 1434 (1423 a 1445; com 95%, 1411 a 1468), Donahue e outros. Speculum e Relação Tártara: cerca de 1400 a 1460, medidos em 2018, Yale News.
+9. **Povos indígenas:** Parks Canada: uso há 6 mil anos, Dorset mais de 200 anos antes dos nórdicos. Canadian Encyclopedia: cinco grupos antes e um depois. Beothuk e antepassados: Parks Canada no Google Arts & Culture. Heritage NL não foi aberta.
+10. **Artigo de 2022 a 2026 da equipe de Yale: não achei**, em duas buscas. Achei o estudo de Chiesa (2023), que não é da equipe.
+11. **Fotos:** abaixo.
+
+### Antes e agora
+| Antes | Agora | Fonte |
+|---|---|---|
+| Números de Cahill destoam mil vezes | Ferro e cobre, nos dois livros, cerca de mil vezes menores | Towe, Clark e Seaver |
+| Titânio em todas as linhas e letras | Por toda parte, nas linhas e no texto | Yale News |
+| Nota provavelmente de encadernador | Talvez | Yale News ("possibly") |
+| O novo texto ligava a folha ao livro | Fazia a nota parecer falar do mapa | Yale News; Chiesa |
+| McCrone concluiu em 1974, Yale em 2021 | Yale já anunciara em 1974 que parecia falso | American Heritage |
+| Cópia de 1783 | 1783 (Clemens) ou 1782 (Chiesa), por Formaleoni | As duas |
+| Fischer sem objeção | Três objeções | McCulloch; Floyd; Chiesa |
+| Contra a propaganda nazista | Por repulsa ao nazismo, segundo Seaver | Times Higher Education |
+| Só os Dorset | Cinco grupos antes, um depois | Canadian Encyclopedia |
+| Só a idade do pergaminho do mapa | Também a do Speculum e da Relação Tártara | Yale News |
+| Es: "pesquisadora", "polilla", "Discutió a" | "investigadora", "gusano", "Rebatió a" | Língua |
+| Freedman; medidas da folha; dois nomes da equipe; frase sobre os outros mapas (a ligação fica no fim) | Saíram, por tamanho | |
+
+### Fotos
+As quatro páginas do Commons foram abertas no navegador e as imagens olhadas. Tamanhos conferem. Autor no Commons: Yale University Press (mapa e recorte), Bianco/Formaleoni, Nordenskiöld. Mapa inteiro: domínio público nos EUA por falta de aviso de direitos; pode valer outra regra em outros países. Recorte: falta a etiqueta dos EUA. Nordenskiöld: domínio público completo. Gravura de Formaleoni: domínio público presumido pela idade (mais de 120 anos), sem a etiqueta dos EUA; se quiser etiqueta completa, a reserva de Nordenskiöld tem.
+
+### O que não deu para abrir
+- Clemens (2019), Hitotsubashi: limite do serviço de leitura, duas vezes.
+- Ficha da John Carter Brown Library: pede verificação de acesso; não contornei.
+- Project MUSE, resenha de Zur Shalev: acesso restrito.
+- O livro de Floyd (2018) e o de Seaver (2004) não foram lidos; o texto usa entrevista e resenhas.
+
+### Dúvidas que ficam
+- 1782 ou 1783 para a gravura.
+- O preço pago por Mellon não tem documento aberto.
+- McCulloch não toma partido sobre o mapa; está no lado "a favor" porque contesta as provas técnicas.
+- WAS contra WAS: nada em conflito com `teses.json` (sítio nórdico, 1021).
+- O corpo em português passa um pouco das 750 palavras.
+
+## primeirosamericanos: PODE
+Segunda leitura em 27/12/2026, por quem não escreveu o caso. `monta.py primeirosamericanos` deu OK. "PODE" vale com as dúvidas do fim.
+**Como li:** pelo WebFetch, que devolve um resumo da página feito por outro modelo, e não a página inteira. O artigo da Science eu não abri: só o resumo no USGS. As 6 fotos foram vistas no navegador em nuvem. Passei do limite de cerca de 25 páginas (foram umas 45), porque Monte Verde mudou depois de agosto.
+
+### Resposta aos onze pontos
+1. **Monte Verde.** Science, 19/03/2026: Surovell, Méndez, García, Lüthgens, Thompson e Latorre; no máximo 8.200 anos, entre 8.200 e 4.200. Cartas de maio: Dillehay e outros (4/5), Meltzer e outros, sobre genética (4/5), Waters e outros (5/5). Réplica de Surovell: 18/6. PaleoAmerica: Dillehay e outros, 19/8; Waters e outros, na mesma edição. **Novo, e o caso não tinha:** o Conselho de Monumentos autorizou (22/9) e a Fundação Monte Verde escavou de 25 a 27/9, com observadores. Ela diz que não achou a cinza. O caso ainda dizia que ela "pediria licença". De outubro a dezembro não achei artigo com esses resultados nem resposta de Surovell à escavação.
+   - Espaço dos dois lados: a escavação só é contada pela Fundação e pela imprensa local, e o texto a atribui a ela. Dois observadores (Luis Lara e Antonio Pérez-Balarezo) assinam o artigo de Dillehay: não são todos de fora. Loren Davis e Vance Holliday assinam os dois artigos contra Surovell.
+   - Convites: a Fundação diz que a Universidade Católica recusou as datas. Os autores do estudo dizem que antes convidaram a equipe original, que recusou. O texto dá as duas versões numa frase.
+   - Meltzer aparecia como voz neutra. Ele assinou carta contra o estudo: agora o texto diz isso.
+2. **White Sands.** 21 a 23 mil anos (2021, sementes). Crítica de Oviatt, Madsen, Rhode e Davis: na internet em setembro de 2022, no volume de janeiro de 2023. USGS (Pigati e Springer), 5/10/2023: pólen igual às sementes e quartzo com 21.500 no mínimo. Holliday e Windingstad, 18/6/2025: lama com 20.700 a 22.400, 55 datas ao todo. Não achei crítica nova em 2026.
+3. **Steeves.** No inglês da CBC: "Our people say we have been here forever". A citação confere palavra por palavra (cinco palavras). Ela diz "I'm Cree-Métis" na CBC; a página dela e a da Algoma University dizem o mesmo.
+4. **Macacos-prego.** A afirmação não estava justa. Os Agnolín falam da Pedra Furada, do Sítio do Meio e da Toca da Tira Peia. A lista que li não traz o Vale da Pedra Furada, de onde vem a peça de 24 mil anos, e o caso juntava as duas coisas. Eles "sugerem"; só o título da nota do CONICET diz "prove". As lascas de hoje saem sem querer. Resposta direta de Boëda ou de Guidon: **não achei**. O artigo de 2021, anterior, já dizia que a peça é obra humana. O texto traz isso.
+   - **Eduardo Góes Neves estava mal resumido.** Ele diz que trabalhos posteriores confirmaram sítios com mais de 20 mil anos; em aberto está o que é ainda mais antigo.
+5. **Santa Elina.** Pansani, Pobiner, Vialou, Vialou, Pacheco e outros, Proceedings B, 2023. Três ossos. A idade de 25 a 27 mil vem da Pesquisa FAPESP; o resumo do artigo não dá número. Hubbe elogia o trabalho e acha a cronologia em aberto.
+6. **Clovis.** 13.050 a 12.750 anos (Waters, Stafford e Carlson, 2020). Caiu por sítios mais antigos e pela genética.
+7. **Cerutti.** Segue como a tese mais fraca (Raff: a maioria rejeita). Entrou a resposta dos autores.
+8. **Genética.** Havia erro: 24 a 19 mil anos é a separação dentro da linhagem dos indígenas (antigos beringianos e os demais), e não dos "parentes siberianos". Entrou a separação norte e sul, há uns 15.700 anos (faixa de 14.600 a 17.500), e a resposta de Surovell: genes não datam um sítio.
+9. **Vozes indígenas.** Kim Charlie, Pueblo de Acoma; Josiah Blackeagle Pinkham, do programa cultural dos Nez Perce: conferem. Xamen Wai Wai não conta "a origem dos Waiwai": diz que descende dos dois irmãos, que viveram antes da criação do seu povo. Corrigido.
+10. **Outros textos da WAS.** `DADOS-VELHOS-2026-12-24.md` combina com o caso, mas para em agosto: falta a escavação de setembro. Lá está "Davis e Holliday criticaram em 5/5"; quem encabeça essa carta é Michael Waters. O resumo de `/accidental-discoveries/monte-verde-mastodon` no índice **ainda trata os 14.500 anos como certos, nas 4 línguas: contradiz este caso**. A troca já está escrita em DADOS-VELHOS. Não mexi. `teses.json`: nada sobre o tema.
+11. **Fotos.** Licenças conferidas nas 6. A passarela é obra própria em CC BY-SA 4.0. O "COPYRIGHT, 2010" não traz nome; parece texto de fábrica da câmera Samsung, mas não confirmei. Na dúvida, foi para a reserva, e o paredão de Otávio Nogueira (CC BY 2.0) passou a corpo 2.
+
+### Mudanças (nas 4 línguas)
+| Antes | Agora | Fonte |
+|---|---|---|
+| Pode ter menos de 8.200 anos | Tem no máximo 8.200, segundo o estudo; faixa de 4.200 a 8.200 no corpo | USGS |
+| Fundação "pediria licença" | Escavou em setembro, com licença; segundo ela, sem a cinza | El Insular; Mediápolis; ata do Conselho |
+| Só Dillehay contesta | Também o grupo de Waters | Three Critiques |
+| Meltzer sem lado | "contesta o estudo novo"; saiu a visita de 1997, por tamanho | Three Critiques; Live Science |
+| "Falta explicar" a falta de ferramentas | Resposta de Holliday | University of Arizona |
+| Quatro pesquisadores | Charles Oviatt e três colegas | Quaternary Research |
+| Separação dos siberianos, 24 a 19 mil | Norte e sul separados há uns 15.700 | Three Critiques; Hoffecker |
+| "DNA humano com mais de 13 mil anos, que ninguém tem" | Saiu: há DNA humano de uns 14.600 anos em fezes antigas das cavernas Paisley | Three Critiques |
+| Neves "considera a questão em aberto" | Mais de 20 mil confirmado; em aberto o mais antigo | Pesquisa FAPESP |
+| Macacos: "as pedras são obra" | "sugerem", Pedra Furada e sítios vizinhos, sem querer | CONICET; Agência FAPESP |
+| Hubbe: objetos mais novos do que a camada | A data precisa de mais provas | Pesquisa FAPESP |
+| Cerutti sem resposta | Holen e Deméré respondem | PBS; USGS |
+| Ossos "ao lado" das pontas | "perto" | OPB |
+| Fonte 24 Horas | Saiu: era o anúncio da escavação | |
+Saíram, por tamanho: a morte de Guidon, a "lista de sítios" de Steeves e a Universidade Austral.
+
+### O que não abriu
+- Science (duas notícias) e ResearchGate (réplica do grupo de Surovell a Dillehay): recusaram. HAL (Gómez Coutouly, 2021, sobre Pedra Furada): bloqueado. Não contornei.
+- Commons pelo WebFetch: endereço não encontrado. Usei o navegador.
+
+### Dúvidas que ficam
+- **O caso envelhece rápido.** Antes de publicar, procurar de novo por Monte Verde: os observadores preparam um artigo.
+- A réplica técnica de Surovell só foi lida pela nota da University of Wyoming e pela Revista Universitaria.
+- Não confirmei no artigo dos Agnolín se ele cita o Vale da Pedra Furada.
+- Inglês, espanhol e francês sem falante nativo.
