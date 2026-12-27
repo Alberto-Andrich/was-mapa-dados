@@ -16,8 +16,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | primeirosamericanos | 3 | enviado (RETORNO-3) |
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
 | grafton | B | em conferência |
-| polaris | B | escrita, falta conferir |
-| kodayu | B | escrevendo |
+| polaris | B | em conferência |
+| kodayu | B | escrita, falta conferir |
 | wager | B | escrita, falta conferir |
 | karluk | B | escrevendo |
 | jessop | B | escrevendo |
@@ -93,3 +93,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h21: Alberto decidiu: os casos do Tribunal ficam com o tamanho que têm, sem corte e sem nova conferência.
 - 27/12 13h26: grafton, polaris e wager escritas, confere.py OK. Recusaram: NZETC, Papers Past e uma cópia no archive.org (não contornados). Escrevem agora: AA = karluk, BB = jessop. Confere grafton: CC.
 - 27/12 13h26: pergunta guardada para o Alberto: a foto real do grupo do Polaris (1873) mostra crianças; a regra da série é criança sem rosto.
+- 27/12 13h27: kodayu escrita por X, confere.py OK; a conta das 17 pessoas fecha, com nomes. Site do governo brasileiro pediu CAPTCHA: usada a Câmara dos Deputados. Confere polaris: DD. AA (karluk) parou à espera de permissão do Alberto. Avisado.
