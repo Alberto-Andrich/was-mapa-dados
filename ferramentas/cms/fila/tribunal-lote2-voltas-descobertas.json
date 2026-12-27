@@ -1,0 +1,70 @@
+{
+ "colecao": "6b0aca1b35836e83e4c4dfc8",
+ "aviso": "Tribunal, lote 2: ligações de volta e correções (ferramentas/tribunal/lote2-correcoes). Casos já no ar em 27/12/2026.",
+ "itens": [
+  {
+   "id": "6b0acb97f3bcf7bb022171a6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "machu-picchu-lost-found",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "1c81ed9e97b4662fdd16e5bc76040eb043b860d586836c58ff8ba8cbfbae8839"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "foi esquecendo esse detalhe.</p>",
+     "depois": "foi esquecendo esse detalhe. O Tribunal da História junta as provas em <a href=\"/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Quem “descobriu” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0acb97f3bcf7bb022171a6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "machu-picchu-lost-found",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "27228a12311a6723615d73e969f692a2dfa6e9e435d94f219c18f96021e02a59"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "he gradually forgot that detail.</p>",
+     "depois": "he gradually forgot that detail. The Court of History gathers the evidence in <a href=\"/en/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Who “Discovered” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0acb97f3bcf7bb022171a6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "machu-picchu-lost-found",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "faddc48ec8cdefbbe1cc3fc6ad64aaf3d29c522ed8be10d16a6d7865e2f4da09"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "fue olvidando ese detalle.</p>",
+     "depois": "fue olvidando ese detalle. El Tribunal de la Historia reúne las pruebas en <a href=\"/es/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">¿Quién “descubrió” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0acb97f3bcf7bb022171a6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "machu-picchu-lost-found",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "88b1611f19c8cf737ef3461f3081a31a31ed5474d2ac19fa6f83e16f617474a9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ce détail lui sortit peu à peu de la tête.</p>",
+     "depois": "ce détail lui sortit peu à peu de la tête. Le Tribunal de l’Histoire réunit les preuves dans <a href=\"/fr/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Qui a « découvert » le Machu Picchu ?</a></p>"
+    }
+   ]
+  }
+ ]
+}

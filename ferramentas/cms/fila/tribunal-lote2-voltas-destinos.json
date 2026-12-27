@@ -1,0 +1,390 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Tribunal, lote 2: ligações de volta e correções (ferramentas/tribunal/lote2-correcoes). Casos já no ar em 27/12/2026.",
+ "itens": [
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "da5734b98c8574960d86830d8e96bc7a08462f7a106e2df8b580192bb05f9f5a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "morrem na volta do Polo Sul.</div>",
+     "depois": "morrem na volta do Polo Sul. O caso está no Tribunal da História, em <a href=\"/court-of-history/scott-south-pole-error-or-bad-luck\" class=\"dw-link\">Scott falhou por erro ou por azar?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "2a9f00c7d0b9d89fdf1e68901a85e35e812671c64464a5c5e6003056744c72ba"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "on the way back from the South Pole.</div>",
+     "depois": "on the way back from the South Pole. The case is in the Court of History, in <a href=\"/en/court-of-history/scott-south-pole-error-or-bad-luck\" class=\"dw-link\">Scott at the Pole: Error or Bad Luck?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "96845b71ad7abf96bebca01b519f461b2b95faea3af0b7afda13bf5d164f6db9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "mueren al volver del Polo Sur.</div>",
+     "depois": "mueren al volver del Polo Sur. El caso está en el Tribunal de la Historia, en <a href=\"/es/court-of-history/scott-south-pole-error-or-bad-luck\" class=\"dw-link\">Scott: ¿error o mala suerte?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d89476730f4ab475622988020732320e295927328bb283500aad7099254c963f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "meurent au retour du pôle Sud.</div>",
+     "depois": "meurent au retour du pôle Sud. Le dossier est au Tribunal de l’Histoire, dans <a href=\"/fr/court-of-history/scott-south-pole-error-or-bad-luck\" class=\"dw-link\">Scott : erreur ou malchance ?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "machu-picchu",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "6dec22fdefed1dd50f22ef1d4de6319a4c452a19dee8975e25e07f3dab7dd594"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "e estão na Casa Concha, em Cusco.</p>",
+     "depois": "e estão na Casa Concha, em Cusco. O Tribunal da História conta quem chegou antes em <a href=\"/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Quem “descobriu” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "machu-picchu",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "79147a95d508231a6859824c103a81fd228f8957f4dae4f9d62cfe7c0201e88b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and are at Casa Concha, in Cusco.</p>",
+     "depois": "and are at Casa Concha, in Cusco. The Court of History looks at who got there earlier in <a href=\"/en/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Who “Discovered” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "machu-picchu",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "a4e1388c53d346fc4db1a51d2037834386419ca0df42140b3949b4f912920cdb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "y están en la Casa Concha, en Cusco.</p>",
+     "depois": "y están en la Casa Concha, en Cusco. El Tribunal de la Historia cuenta quiénes llegaron antes en <a href=\"/es/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">¿Quién “descubrió” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "machu-picchu",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "84799bc7ff6811b413c72e6dc9be567098b287d87caae118a024f4c68f4e0ec3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et se trouvent à la Casa Concha, à Cusco.</p>",
+     "depois": "et se trouvent à la Casa Concha, à Cusco. Le Tribunal de l’Histoire raconte qui y était venu avant dans <a href=\"/fr/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Qui a « découvert » le Machu Picchu ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cusco-sacred-valley",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "505b7bb8481d2701d3e9eb7736d944aa5edb68a0b8aaf1d6dbe653aa13559806"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "e estão na Casa Concha, em Cusco. O quéchua dos incas",
+     "depois": "e estão na Casa Concha, em Cusco. O papel dele está no Tribunal da História, em <a href=\"/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Quem “descobriu” Machu Picchu?</a> O quéchua dos incas"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cusco-sacred-valley",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "df54328991cf35cbc958923d294ace99ac78f6704e09f76e64ceab8bc4263d24"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and are at Casa Concha, in Cusco. Quechua, the language of the Incas,",
+     "depois": "and are at Casa Concha, in Cusco. His part in the story is in the Court of History, in <a href=\"/en/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Who “Discovered” Machu Picchu?</a> Quechua, the language of the Incas,"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cusco-sacred-valley",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6817d9dec6a7c637aae18b08752e8a3eff03005ae6c364cbe0bb73879fd627b9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "y están en la Casa Concha, en Cusco. El quechua de los incas",
+     "depois": "y están en la Casa Concha, en Cusco. Su papel está en el Tribunal de la Historia, en <a href=\"/es/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">¿Quién “descubrió” Machu Picchu?</a> El quechua de los incas"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cusco-sacred-valley",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "5e02874e9244d8d9a55c12c752133080879c299180ec9a9498db2b00dc5b65b0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et se trouvent à la Casa Concha, à Cusco. Le quechua des Incas",
+     "depois": "et se trouvent à la Casa Concha, à Cusco. Son rôle est au Tribunal de l’Histoire, dans <a href=\"/fr/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Qui a « découvert » le Machu Picchu ?</a> Le quechua des Incas"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "choquequirao",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "078b9a719bbe48fd1796761934df3001632a1baa09ceb0b1913782d104152938"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "e não o último refúgio dos incas. Desde 2004",
+     "depois": "e não o último refúgio dos incas. Dois anos depois ele chegou a Machu Picchu: veja, no Tribunal da História, <a href=\"/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Quem “descobriu” Machu Picchu?</a> Desde 2004"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "choquequirao",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "1321c9d68b34fd7ff41a89da25b1e6ad0cf46a5e2196900222ec927a75be13a7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and not the last refuge of the Incas. From 2004",
+     "depois": "and not the last refuge of the Incas. Two years later he reached Machu Picchu: see, in the Court of History, <a href=\"/en/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Who “Discovered” Machu Picchu?</a> From 2004"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "choquequirao",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "9f2e511659a35ca3b528f593621e5d466902bd588fe69711f921c3d587068f80"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "y no el último refugio de los incas. Desde 2004",
+     "depois": "y no el último refugio de los incas. Dos años después llegó a Machu Picchu: véase, en el Tribunal de la Historia, <a href=\"/es/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">¿Quién “descubrió” Machu Picchu?</a> Desde 2004"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "choquequirao",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d175ebe96d8884be9a809132cadc07612318761a1612e21bee221bc8c63c5171"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et non au dernier refuge des Incas. À partir de 2004",
+     "depois": "et non au dernier refuge des Incas. Deux ans plus tard, il atteignit Machu Picchu : voir, au Tribunal de l’Histoire, <a href=\"/fr/court-of-history/who-discovered-machu-picchu\" class=\"dw-link\">Qui a « découvert » le Machu Picchu ?</a> À partir de 2004"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "istanbul",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "0f53330d1b3bf431fabe5625db1fc2a921e0f1a16edeeccfa2ee890721834b97"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "e só é exposto de vez em quando. Em 24 de abril de 1915",
+     "depois": "e só é exposto de vez em quando. Há quem veja nele a Antártica: o caso está no Tribunal da História, em <a href=\"/court-of-history/piri-reis-map-antarctica\" class=\"dw-link\">O mapa de Piri Reis mostra a Antártica?</a> Em 24 de abril de 1915"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "istanbul",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "89d5297dfb3c4c15de955505ba08a515da34750a0d479dd265f8df054f01da2d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and it is only shown now and then. On 24 April 1915",
+     "depois": "and it is only shown now and then. Some see Antarctica in it: the case is in the Court of History, in <a href=\"/en/court-of-history/piri-reis-map-antarctica\" class=\"dw-link\">Does the Piri Reis Map Show Antarctica?</a> On 24 April 1915"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "istanbul",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "1ca3143a60901c03c97eaca0d550c1e50ee9fb9e43a66b063b7dc2a097404ce0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "y solo se expone de vez en cuando. El 24 de abril de 1915",
+     "depois": "y solo se expone de vez en cuando. Hay quien ve en él la Antártida: el caso está en el Tribunal de la Historia, en <a href=\"/es/court-of-history/piri-reis-map-antarctica\" class=\"dw-link\">¿El mapa de Piri Reis muestra la Antártida?</a> El 24 de abril de 1915"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "istanbul",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "49b256d5d12efe885a8af71013eea87e44560b83794cb8197a85dbf2ddad4db3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et on ne l’expose que de temps en temps. Le 24 avril 1915",
+     "depois": "et on ne l’expose que de temps en temps. Certains y voient l’Antarctique : le dossier est au Tribunal de l’Histoire, dans <a href=\"/fr/court-of-history/piri-reis-map-antarctica\" class=\"dw-link\">La carte de Piri Reis montre-t-elle l’Antarctique ?</a> Le 24 avril 1915"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "los-glaciares-national-park",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d0bf0e53e384d77164ae53465ce8a7b1a6fbfe0b5a5456a690341d9c6bf63637"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "O italiano Cesare Maestri diz ter escalado o Cerro Torre; seu companheiro Toni Egger morre na descida, e a subida nunca foi comprovada.</div>",
+     "depois": "O italiano Cesare Maestri conta ter chegado ao topo do Cerro Torre com Toni Egger, que morre na montanha. A subida nunca foi comprovada. O caso está no Tribunal da História, em <a href='/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Cesare Maestri subiu o Cerro Torre em 1959?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "los-glaciares-national-park",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "045d3e88807e449f8aa0d2182b469f7993c32e1cff40e52c0ec552e874b9064d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Italian Cesare Maestri claims to have climbed Cerro Torre; his partner Toni Egger dies on the descent, and the ascent was never proven.</div>",
+     "depois": "The Italian Cesare Maestri reports reaching the top of Cerro Torre with Toni Egger, who dies on the mountain. The ascent was never proven. The case is in the Court of History, in <a href='/en/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Did Cesare Maestri Climb Cerro Torre in 1959?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "los-glaciares-national-park",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "26e88bf91af45a1904a88db857b69d04694b5602d02cb87442b00efad869f7c3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "El italiano Cesare Maestri asegura haber escalado el Cerro Torre; su compañero Toni Egger muere en el descenso, y el ascenso nunca se comprobó.</div>",
+     "depois": "El italiano Cesare Maestri cuenta que llegó a la cumbre del Cerro Torre con Toni Egger, que muere en la montaña. La ascensión nunca se comprobó. El caso está en el Tribunal de la Historia, en <a href='/es/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>¿Subió Cesare Maestri el Cerro Torre en 1959?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "los-glaciares-national-park",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "ccd94692ba4b9de64de530efda6e871c3c56af0e7d1f9befd5d3a178ff0855e5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "L’Italien Cesare Maestri affirme avoir gravi le Cerro Torre ; son compagnon Toni Egger meurt pendant la descente, et l’ascension n’a jamais été prouvée.</div>",
+     "depois": "L’Italien Cesare Maestri raconte avoir atteint le sommet du Cerro Torre avec Toni Egger, qui meurt sur la montagne. L’ascension n’a jamais été prouvée. Le dossier est au Tribunal de l’Histoire, dans <a href='/fr/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Cesare Maestri a-t-il gravi le Cerro Torre en 1959 ?</a></div>"
+    }
+   ]
+  }
+ ]
+}

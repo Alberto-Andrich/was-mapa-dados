@@ -1,0 +1,109 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b2c747a0d3638f58a994f19",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lanse-aux-meadows",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "um estudo de 2019 admite visitas soltas por até um século.</p>",
+     "depois": "um estudo de 2019 admite visitas soltas por até um século. A prova é esta, do chão. O mapa de Vinland não conta: <a href=\"/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale o declarou falso em 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f19",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lanse-aux-meadows",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a 2019 study allows for occasional visits over as much as a century.</p>",
+     "depois": "a 2019 study allows for occasional visits over as much as a century. This is the proof, from the ground. The Vinland Map does not count: <a href=\"/en/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale declared it a fake in 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f19",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lanse-aux-meadows",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "un estudio de 2019 admite visitas sueltas durante hasta un siglo.</p>",
+     "depois": "un estudio de 2019 admite visitas sueltas durante hasta un siglo. La prueba es esta, la del suelo. El mapa de Vinland no cuenta: <a href=\"/es/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale lo declaró falso en 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f19",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lanse-aux-meadows",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "une étude de 2019 admet des visites isolées pendant un siècle au plus.</p>",
+     "depois": "une étude de 2019 admet des visites isolées pendant un siècle au plus. La preuve est là, dans le sol. La carte du Vinland ne compte pas : <a href=\"/fr/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale l’a déclarée fausse en 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085436c15932b69982f4e9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "serra-da-capivara-national-park",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "de dezenas de milhares de anos, ainda são debatidas por arqueólogos.</div>",
+     "depois": "de dezenas de milhares de anos, ainda são debatidas por arqueólogos. <a href=\"/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">Veja as provas e as dúvidas</a>.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b085436c15932b69982f4e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "serra-da-capivara-national-park",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "tens of thousands of years old, are still debated by archaeologists.</div>",
+     "depois": "tens of thousands of years old, are still debated by archaeologists. <a href=\"/en/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">See the evidence and the doubts</a>.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b085436c15932b69982f4e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "serra-da-capivara-national-park",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "de decenas de miles de años, todavía se debaten entre los arqueólogos.</div>",
+     "depois": "de decenas de miles de años, todavía se debaten entre los arqueólogos. <a href=\"/es/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">Mira las pruebas y las dudas</a>.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b085436c15932b69982f4e9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "serra-da-capivara-national-park",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "de plusieurs dizaines de milliers d’années, sont encore débattues par les archéologues.</div>",
+     "depois": "de plusieurs dizaines de milliers d’années, sont encore débattues par les archéologues. <a href=\"/fr/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">Voir les preuves et les doutes</a>.</div>"
+    }
+   ]
+  }
+ ]
+}

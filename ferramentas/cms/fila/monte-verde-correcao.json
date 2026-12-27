@@ -1,0 +1,125 @@
+{
+ "colecao": "6b0aca1b35836e83e4c4dfc8",
+ "itens": [
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "monte-verde-mastodon",
+   "lingua": "pt",
+   "fieldData": {
+    "descricao-seo": "Como ossos num riacho do sul do Chile levaram a Monte Verde, o acampamento que mudou a história da chegada às Américas e cuja idade está em disputa.",
+    "resumo": "Em meados dos anos 1970, a erosão de um riacho no sul do Chile expôs ossos que pareciam de vaca. Eram de um parente do mastodonte, e o lugar, Monte Verde, virou uma das provas mais citadas de uma chegada muito antiga às Américas. Em 2026, a idade do lugar entrou em disputa.",
+    "procuravam-acharam": "Procuravam: abrir caminho para os carros de boi. Acharam: um acampamento humano que mudaria a história das Américas.",
+    "atualizado-em": "2026-12-27T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "um dos acampamentos humanos mais antigos das Américas.",
+     "depois": "um acampamento humano que mudaria a história das Américas."
+    },
+    {
+     "antes": "Foi uma virada: se havia gente no sul do Chile há 14.500 anos, os primeiros humanos chegaram às Américas bem antes do que se pensava.",
+     "depois": "Foi uma virada: com aquela idade, os primeiros humanos teriam chegado às Américas bem antes do que se pensava."
+    },
+    {
+     "antes": " A idade de 14.500 anos foi aceita por muitos, mas continua em debate, e novos estudos voltaram a questioná-la. Uma camada",
+     "depois": " A idade do acampamento está em disputa, e o caso vem logo abaixo. Uma camada"
+    },
+    {
+     "antes": "<p class='dw-small'>Fontes: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a></p>",
+     "depois": "<h2 class=\"dw-h2\">Quantos anos tem Monte Verde?</h2><p class=\"dw-p\"><strong>O que se dizia.</strong> Cerca de 14.500 anos. É a idade dada pela equipe de Tom Dillehay, e a maioria dos arqueólogos passou a aceitá-la.</p><p class=\"dw-p\"><strong>O que está em disputa.</strong> Em março de 2026, um estudo de Todd Surovell e colegas, na revista Science, propôs de 4.200 a 8.200 anos. Para eles, há cinza vulcânica de 11 mil anos embaixo da camada com sinais de gente, e o riacho misturou madeira antiga a terra nova. Em maio, três cartas contestaram o estudo, encabeçadas por Dillehay, Michael Waters e David Meltzer. Em agosto, o grupo de Dillehay e o de Waters publicaram suas respostas na revista PaleoAmerica. Surovell mantém o que publicou. Em setembro, a Fundação Monte Verde, de Dillehay e Mario Pino, voltou a escavar, diante de observadores. Ela diz que não encontrou a cinza.</p><p class=\"dw-p\"><strong>O que falta.</strong> O artigo com os resultados de setembro, que não achamos até dezembro de 2026, e um trabalho de campo com os dois grupos juntos. Até lá, a idade fica em aberto.</p><p class='dw-small'>Fontes: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a> · <a href=\"https://www.usgs.gov/publications/a-mid-holocene-age-monte-verde-challenges-timeline-human-colonization-south-america\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Surovell e colegas, Science (março de 2026, resumo)</a> · <a href=\"https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">As três cartas de maio de 2026</a> · <a href=\"https://www.uwyo.edu/news/2026/06/uws-surovell-colleagues-defend-findings-at-famous-south-american-archaeological-site.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">A resposta de Surovell (junho de 2026)</a> · <a href=\"https://doi.org/10.1080/20555563.2026.2699017\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dillehay e colegas, PaleoAmerica (agosto de 2026)</a> · <a href=\"https://elinsular.cl/2026/10/04/monte-verde-la-evidencia-sigue-en-su-lugar/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Insular, a escavação de setembro de 2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "monte-verde-mastodon",
+   "lingua": "en",
+   "fieldData": {
+    "descricao-seo": "How bones in a creek in southern Chile led to Monte Verde, the camp that changed the story of how people reached the Americas. Its age is in dispute.",
+    "resumo": "In the mid-1970s, erosion along a creek in southern Chile exposed bones that looked like a cow's. They came from a relative of the mastodon, and the site, Monte Verde, became some of the most cited evidence of a very early arrival in the Americas. In 2026 the age of the site came into dispute.",
+    "procuravam-acharam": "They were after: a track for ox carts. They found: a human camp that would change the story of the Americas.",
+    "atualizado-em": "2026-12-27T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "one of the oldest human camps in the Americas.",
+     "depois": "a human camp that would change the story of the Americas."
+    },
+    {
+     "antes": "It was a turning point: if people were in southern Chile 14,500 years ago, humans reached the Americas much earlier than thought.",
+     "depois": "It was a turning point: at that age, humans would have reached the Americas much earlier than thought."
+    },
+    {
+     "antes": " The 14,500-year age was accepted by many but is still debated, and new studies have questioned it again. A deeper",
+     "depois": " The age of the camp is in dispute, and the case is set out below. A deeper"
+    },
+    {
+     "antes": "<p class='dw-small'>Sources: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a></p>",
+     "depois": "<h2 class=\"dw-h2\">How old is Monte Verde?</h2><p class=\"dw-p\"><strong>What was said.</strong> About 14,500 years. That is the age given by Tom Dillehay’s team, and most archaeologists came to accept it.</p><p class=\"dw-p\"><strong>What is in dispute.</strong> In March 2026 a study by Todd Surovell and colleagues, in the journal Science, proposed 4,200 to 8,200 years. They say volcanic ash 11,000 years old lies beneath the layer with signs of people, and that the creek mixed old wood into new soil. In May three letters challenged the study, led by Dillehay, Michael Waters and David Meltzer. In August Dillehay’s group and Waters’s group published their replies in the journal PaleoAmerica. Surovell stands by his paper. In September the Monte Verde Foundation, led by Dillehay and Mario Pino, dug again in front of observers. It says it did not find the ash.</p><p class=\"dw-p\"><strong>What is missing.</strong> The paper with the September results, which we had not found by December 2026, and fieldwork with both groups together. Until then, the age remains open.</p><p class='dw-small'>Sources: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a> · <a href=\"https://www.usgs.gov/publications/a-mid-holocene-age-monte-verde-challenges-timeline-human-colonization-south-america\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Surovell and colleagues, Science (March 2026, abstract)</a> · <a href=\"https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The three letters of May 2026</a> · <a href=\"https://www.uwyo.edu/news/2026/06/uws-surovell-colleagues-defend-findings-at-famous-south-american-archaeological-site.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Surovell’s reply (June 2026)</a> · <a href=\"https://doi.org/10.1080/20555563.2026.2699017\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dillehay and colleagues, PaleoAmerica (August 2026)</a> · <a href=\"https://elinsular.cl/2026/10/04/monte-verde-la-evidencia-sigue-en-su-lugar/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Insular, the September 2026 dig</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "monte-verde-mastodon",
+   "lingua": "es",
+   "fieldData": {
+    "descricao-seo": "Cómo unos huesos en un arroyo del sur de Chile llevaron a Monte Verde, el campamento que cambió la historia de la llegada a América. Su edad se discute.",
+    "resumo": "A mediados de los años setenta, la erosión de un arroyo del sur de Chile dejó a la vista huesos que parecían de vaca. Eran de un pariente del mastodonte, y el lugar, Monte Verde, se convirtió en una de las pruebas más citadas de una llegada muy antigua a América. En 2026, la edad del lugar entró en disputa.",
+    "procuravam-acharam": "Buscaban: abrir paso a las carretas de bueyes. Encontraron: un campamento humano que cambiaría la historia de América.",
+    "atualizado-em": "2026-12-27T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "uno de los campamentos humanos más antiguos de América.",
+     "depois": "un campamento humano que cambiaría la historia de América."
+    },
+    {
+     "antes": "Fue un giro: si había gente en el sur de Chile hace 14.500 años, los primeros humanos llegaron a América mucho antes de lo que se pensaba.",
+     "depois": "Fue un giro: con esa edad, los primeros humanos habrían llegado a América mucho antes de lo que se pensaba."
+    },
+    {
+     "antes": " La edad de 14.500 años fue aceptada por muchos, pero sigue en debate, y nuevos estudios han vuelto a cuestionarla. Una capa",
+     "depois": " La edad del campamento está en disputa, y el caso se explica más abajo. Una capa"
+    },
+    {
+     "antes": "<p class='dw-small'>Fuentes: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a></p>",
+     "depois": "<h2 class=\"dw-h2\">¿Cuántos años tiene Monte Verde?</h2><p class=\"dw-p\"><strong>Lo que se decía.</strong> Unos 14.500 años. Es la edad que da el equipo de Tom Dillehay, y la mayoría de los arqueólogos pasó a aceptarla.</p><p class=\"dw-p\"><strong>Lo que está en disputa.</strong> En marzo de 2026, un estudio de Todd Surovell y sus colegas, en la revista Science, propuso entre 4.200 y 8.200 años. Según ellos, hay ceniza volcánica de 11.000 años debajo de la capa con señales de gente, y el arroyo mezcló madera antigua con tierra nueva. En mayo, tres cartas rebatieron el estudio, encabezadas por Dillehay, Michael Waters y David Meltzer. En agosto, el grupo de Dillehay y el de Waters publicaron sus respuestas en la revista PaleoAmerica. Surovell mantiene lo publicado. En septiembre, la Fundación Monte Verde, de Dillehay y Mario Pino, volvió a excavar ante observadores. Dice que no encontró la ceniza.</p><p class=\"dw-p\"><strong>Lo que falta.</strong> El artículo con los resultados de septiembre, que no habíamos encontrado en diciembre de 2026, y un trabajo de campo con los dos grupos juntos. Hasta entonces, la edad queda abierta.</p><p class='dw-small'>Fuentes: <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a> · <a href=\"https://www.usgs.gov/publications/a-mid-holocene-age-monte-verde-challenges-timeline-human-colonization-south-america\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Surovell y colegas, Science (marzo de 2026, resumen)</a> · <a href=\"https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Las tres cartas de mayo de 2026</a> · <a href=\"https://www.uwyo.edu/news/2026/06/uws-surovell-colleagues-defend-findings-at-famous-south-american-archaeological-site.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La respuesta de Surovell (junio de 2026)</a> · <a href=\"https://doi.org/10.1080/20555563.2026.2699017\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dillehay y colegas, PaleoAmerica (agosto de 2026)</a> · <a href=\"https://elinsular.cl/2026/10/04/monte-verde-la-evidencia-sigue-en-su-lugar/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Insular, la excavación de septiembre de 2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "monte-verde-mastodon",
+   "lingua": "fr",
+   "fieldData": {
+    "descricao-seo": "Comment des os dans un ruisseau du sud du Chili ont mené à Monte Verde, le campement qui a changé l’histoire du peuplement de l’Amérique. Son âge fait débat.",
+    "resumo": "Au milieu des années 1970, l’érosion d’un ruisseau du sud du Chili mit au jour des os qui semblaient de vache. Ils venaient d’un parent du mastodonte, et le site, Monte Verde, est devenu l’une des preuves les plus citées d’une arrivée très ancienne en Amérique. En 2026, l’âge du site est devenu un sujet de dispute.",
+    "procuravam-acharam": "Ils cherchaient : à ouvrir un passage pour les charrettes à bœufs. Ils ont trouvé : un campement humain qui allait changer l’histoire de l’Amérique.",
+    "atualizado-em": "2026-12-27T15:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "l’un des plus anciens campements humains d’Amérique.",
+     "depois": "un campement humain qui allait changer l’histoire de l’Amérique."
+    },
+    {
+     "antes": "Ce fut un tournant : s’il y avait des hommes dans le sud du Chili il y a 14 500 ans, les premiers humains sont arrivés en Amérique bien plus tôt qu’on ne le croyait.",
+     "depois": "Ce fut un tournant : avec cet âge, les premiers humains seraient arrivés en Amérique bien plus tôt qu’on ne le croyait."
+    },
+    {
+     "antes": " L’âge de 14 500 ans a été accepté par beaucoup, mais il reste débattu, et de nouvelles études l’ont de nouveau remis en question. Une couche",
+     "depois": " L’âge du campement est contesté, et l’affaire est exposée plus bas. Une couche"
+    },
+    {
+     "antes": "<p class='dw-small'>Sources : <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a></p>",
+     "depois": "<h2 class=\"dw-h2\">Quel âge a Monte Verde ?</h2><p class=\"dw-p\"><strong>Ce que l’on disait.</strong> Environ 14 500 ans. C’est l’âge donné par l’équipe de Tom Dillehay, et la plupart des archéologues l’ont accepté.</p><p class=\"dw-p\"><strong>Ce qui est contesté.</strong> En mars 2026, une étude de Todd Surovell et de ses collègues, dans la revue Science, a proposé de 4 200 à 8 200 ans. Selon eux, une cendre volcanique de 11 000 ans se trouve sous la couche portant des traces humaines, et le ruisseau a mêlé du bois ancien à de la terre récente. En mai, trois lettres ont contesté l’étude, menées par Dillehay, Michael Waters et David Meltzer. En août, le groupe de Dillehay et celui de Waters ont publié leurs réponses dans la revue PaleoAmerica. Surovell maintient ses conclusions. En septembre, la Fondation Monte Verde, celle de Dillehay et de Mario Pino, a de nouveau fouillé, devant des observateurs. Elle dit ne pas avoir trouvé la cendre.</p><p class=\"dw-p\"><strong>Ce qui manque.</strong> L’article avec les résultats de septembre, que nous n’avions pas trouvé en décembre 2026, et un travail de terrain mené par les deux groupes ensemble. D’ici là, la question de l’âge reste ouverte.</p><p class='dw-small'>Sources : <a href='https://repository.si.edu/server/api/core/bitstreams/e0a3f224-ef64-4061-9b9f-2cef68ea912d/content' class='dw-link' target='_blank' rel='noopener'>Smithsonian Institution</a> · <a href='https://www.nationalgeographic.com/history/article/monte-verde-redated' class='dw-link' target='_blank' rel='noopener'>National Geographic</a> · <a href=\"https://www.usgs.gov/publications/a-mid-holocene-age-monte-verde-challenges-timeline-human-colonization-south-america\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Surovell et collègues, Science (mars 2026, résumé)</a> · <a href=\"https://liberalarts.tamu.edu/csfa/wp-content/uploads/sites/14/2026/05/Three-Critiques.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Les trois lettres de mai 2026</a> · <a href=\"https://www.uwyo.edu/news/2026/06/uws-surovell-colleagues-defend-findings-at-famous-south-american-archaeological-site.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La réponse de Surovell (juin 2026)</a> · <a href=\"https://doi.org/10.1080/20555563.2026.2699017\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dillehay et collègues, PaleoAmerica (août 2026)</a> · <a href=\"https://elinsular.cl/2026/10/04/monte-verde-la-evidencia-sigue-en-su-lugar/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Insular, la fouille de septembre 2026</a></p>"
+    }
+   ]
+  }
+ ]
+}

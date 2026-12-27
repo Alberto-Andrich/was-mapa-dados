@@ -1,0 +1,294 @@
+{
+ "colecao": "6b1914422cd4eee437582df2",
+ "aviso": "Tribunal, lote 2: ligações de volta e correções (ferramentas/tribunal/lote2-correcoes). Casos já no ar em 27/12/2026.",
+ "itens": [
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "terra-nova-expedition",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e8c56f2808fc563217b71e73829163223d7e6981f0d88e8159e8139c18920ebe"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a cerca de 18 quilômetros de um depósito",
+     "depois": "a cerca de 20 quilômetros de um depósito"
+    },
+    {
+     "antes": ">18 km</div>",
+     "depois": ">~20 km</div>"
+    },
+    {
+     "antes": "do grupo polar não são contestados.</p>",
+     "depois": "do grupo polar não são contestados. O Tribunal da História põe lado a lado o plano e o frio daquele março em <a href='/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott falhou por erro ou por azar?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "terra-nova-expedition",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "d8e78adc38f17a688d6167a2ba54827ce5cb1c407d5c889cffb385e9f01dc677"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "about 18 kilometres from a food depot",
+     "depois": "about 20 kilometres from a food depot"
+    },
+    {
+     "antes": ">18 km</div>",
+     "depois": ">~20 km</div>"
+    },
+    {
+     "antes": "spirit of the polar party are not in question.</p>",
+     "depois": "spirit of the polar party are not in question. The Court of History sets the plan beside the cold of that March in <a href='/en/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott at the Pole: Error or Bad Luck?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "terra-nova-expedition",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "7f6dabd84bf154a818d277248cff68955d9e5439bb2c2052f28a5c71ee4506dc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a unos 18 kilómetros de un depósito",
+     "depois": "a unos 20 kilómetros de un depósito"
+    },
+    {
+     "antes": ">18 km</div>",
+     "depois": ">~20 km</div>"
+    },
+    {
+     "antes": "el valor y el espíritu científico del grupo polar.</p>",
+     "depois": "el valor y el espíritu científico del grupo polar. El Tribunal de la Historia pone lado a lado el plan y el frío de aquel marzo en <a href='/es/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott: ¿error o mala suerte?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "terra-nova-expedition",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d96214fb3ba4b3210f90e6a7608854704cf7aa64e8c6720892dc56b4df7f2d13"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à environ 18 kilomètres d’un dépôt",
+     "depois": "à environ 20 kilomètres d’un dépôt"
+    },
+    {
+     "antes": ">18 km</div>",
+     "depois": ">~20 km</div>"
+    },
+    {
+     "antes": "du groupe polaire ne sont pas contestés.</p>",
+     "depois": "du groupe polaire ne sont pas contestés. Le Tribunal de l’Histoire met face à face le plan et le froid de ce mois de mars dans <a href='/fr/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott : erreur ou malchance ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "amundsen-south-pole",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "80fbf14cc4fdd7017b52a68aeb24f9f5d68b0249be2b6cd36d4b403246dc8993"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dos episódios mais conhecidos da exploração.</p>",
+     "depois": "dos episódios mais conhecidos da exploração. O Tribunal da História examina o que deu errado com os britânicos em <a href='/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott falhou por erro ou por azar?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "amundsen-south-pole",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "2e04f1618488c5b2decdcc03ba0dad961be65fa26a2bed877538dd236d06a08e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "the best-known episodes in exploration.</p>",
+     "depois": "the best-known episodes in exploration. The Court of History examines what went wrong for the British party in <a href='/en/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott at the Pole: Error or Bad Luck?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "amundsen-south-pole",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "dde6d010f52703e8bf4e8bafd0c6060ee5d78208e9aa82627cbc421a24e556c5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "los episodios más conocidos de la exploración.</p>",
+     "depois": "los episodios más conocidos de la exploración. El Tribunal de la Historia examina qué les falló a los británicos en <a href='/es/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott: ¿error o mala suerte?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "amundsen-south-pole",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d4c6f96f2362d54fe3e8e3d36433cb1e8eb55c31dfe521405c10e959078c89cc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "les plus connus de l’exploration.</p>",
+     "depois": "les plus connus de l’exploration. Le Tribunal de l’Histoire examine ce qui a mal tourné pour les Britanniques dans <a href='/fr/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott : erreur ou malchance ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beagle-voyage",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d9fb38bb57fee05085398440c7b9d5981393721b2a1384d1eb5879be4db8297a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que explicou a evolução por seleção natural.</p>",
+     "depois": "que explicou a evolução por seleção natural. Alfred Russel Wallace chegou à mesma ideia: veja, no Tribunal da História, <a href='/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace: de quem foi a ideia da evolução?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beagle-voyage",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "3e42189c2f01a523dd809ce5bb75da840446c62d084349ae48b0597214b52acb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "which explained evolution by natural selection.</p>",
+     "depois": "which explained evolution by natural selection. Alfred Russel Wallace had reached the same idea: see, in the Court of History, <a href='/en/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin or Wallace: Whose Idea Was Evolution?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beagle-voyage",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "7841674a20e271bcca85acfe4c7021f855f1682adcc0fac562707bd22c0d5e35"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que explicó la evolución por selección natural.</p>",
+     "depois": "que explicó la evolución por selección natural. Alfred Russel Wallace llegó a la misma idea: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin o Wallace: ¿de quién fue la idea de la evolución?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beagle-voyage",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "3502363ae5a25eeea2a8bed62ae6c8b7eb1c48ac05c1e28a9d4848c6062f2df3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "qui expliqua l’évolution par la sélection naturelle.</p>",
+     "depois": "qui expliqua l’évolution par la sélection naturelle. Alfred Russel Wallace était arrivé à la même idée : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace : à qui revient l’idée de l’évolution ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "a8ec25fadb7a7663e674bca789ae94dbdb55c0ee1af200191491d53621efe890"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "“foste o primeiro a dar a volta em mim”.</p>",
+     "depois": "“foste o primeiro a dar a volta em mim”. O Tribunal da História examina se Enrique, escravizado por Magalhães, chegou antes, em <a href='/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Quem completou a primeira volta ao mundo: Elcano ou Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "9b7787622c8d97f20c564880f27f3d2f03a8f9fce8faeff689e3416a06c25a9c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "\"you were the first to sail around me\".</p>",
+     "depois": "\"you were the first to sail around me\". The Court of History asks whether Enrique, enslaved by Magellan, got there earlier, in <a href='/en/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Who First Went Around the World: Elcano or Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "4ea046f29d30b3dd7483d8233f31b7fa3c75426409ee93887847a383e49ec24b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "«fuiste el primero en darme la vuelta».</p>",
+     "depois": "«fuiste el primero en darme la vuelta». El Tribunal de la Historia examina si Enrique, esclavizado por Magallanes, llegó antes, en <a href='/es/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>¿Quién completó la primera vuelta al mundo: Elcano o Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "66d9ab80b8debc3f40c4197d3eeec71314be118b0ba49bb2b679655aebbd3ff5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à faire le tour de moi ».</p>",
+     "depois": "à faire le tour de moi ». Le Tribunal de l’Histoire se demande si Enrique, réduit en esclavage par Magellan, l’a devancé, dans <a href='/fr/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Qui a bouclé le premier tour du monde : Elcano ou Enrique ?</a></p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 # Tribunal da História, lote 3: os 2 últimos casos (27/12/2026)
-**Nada foi gravado no Webflow, publicado nem enviado ao GitHub.** Com estes dois, a série chega a 20.
+**Estado em 27/12, à tarde:** fotos no Worker e conferidas; itens criados em rascunho; ids em `ids.json`; todas as filas prontas em `ferramentas/cms/fila/`. Falta gravar e publicar. Com estes dois, a série chega a 20.
 
 | Caso | Arquivo | Endereço | Balança |
 |---|---|---|---|
@@ -9,50 +9,24 @@
 **Não rodar `fila.py preparar`:** ele reescreve listas dos outros lotes. Os comandos são na raiz do repositório. `sobe.sh` leva tudo o que estiver na pasta: olhar `git status` antes, porque há outros assistentes trabalhando.
 
 ## Passos
-**1. Monte Verde primeiro.** Seguir `monte-verde/LEIA.md`. O caso novo tem ligação para essa página.
+Subir as filas ao `main` primeiro. Depois, uma por vez, na ordem:
+```
+D=ferramentas/cms/dispara.sh
+bash $D monte-verde-correcao.json fim      # 4 línguas
+bash $D tribunal-lote3.json fim            # 8 gravações
+bash $D series-ordem-home-sobreviventes.json fim   # 36
+bash $D series-ordem-home-misterios.json fim       # 56
+```
+Publicar o espelho, conferir, publicar o oficial. **Com os 2 casos no ar:**
+```
+for f in monte-verde-ligacao lig-lote3-perfis lig-lote3-guias lig-lote3-casos; do bash $D $f.json fim; done
+```
+Publicar de novo e atualizar a busca (`ENTRADAS-NO-SITE.md` ou o "Índice da busca" com `forcar` = `/court-of-history,/accidental-discoveries/monte-verde-mastodon`).
 
-**2. Fotos.** Ver antes se `ferramentas/buscar-commons/consultas.txt` não está em uso por outro lote. O envio dispara sozinho "Buscar Commons" (licença e miniatura) e "Fotos leves" (1600 e 800 em `v1/leves-h`).
-```
-cp ferramentas/tribunal/fotos/consultas-lote3.txt ferramentas/buscar-commons/consultas.txt
-grep -vxFf ferramentas/fotos-leves/commons-capas-2.txt ferramentas/tribunal/fotos/lista-lote3.txt >> ferramentas/fotos-leves/commons-capas-2.txt
-git add ferramentas/tribunal ferramentas/buscar-commons/consultas.txt ferramentas/fotos-leves/commons-capas-2.txt
-git commit -m "Tribunal lote 3: 2 casos e pedido das fotos" && git pull --rebase --autostash && git push origin HEAD:main
-gh run list -R Alberto-Andrich/was-mapa-dados -L 4      # esperar as duas terminarem
-git pull --rebase --autostash
-python3 -B ferramentas/tribunal/fila.py licencas | tail -2
-```
-Conferir licença e tamanho, abrir as duas fotos ao lado da legenda e do alt em `fotos_casos.py`, acertar `pos` e pôr `'conferida':True`.
-- `v1/leves-h/Vinland_Map_HiRes-ec4613d9-1600.webp`: a Vinlanda Insula (alto, à esquerda) tem de aparecer no cartão.
-- `v1/leves-h/Archeologists_Uncover_Ice_Age_Footprints__7970cc77-e177-4e4f-e8c01c5a-1600.webp`: as duas cabeças têm de aparecer. Não há restos humanos.
-- Reservas, já nas consultas: `Ausschnitt der Vinland-Karte.jpg` e `Footprints at the Trench (5f00efce-524f-4981-9286-8d2a83af5fa8).JPG`.
-
-**3. Itens no CMS.** `data_cms_tool` > `create_collection_items` com `ferramentas/tribunal/criar-itens-lote3.json`, uma chamada só, como no lote 2. Pôr os 2 ids em `ferramentas/tribunal/ids.json`, com o slug como chave.
-
-**4. Fila.**
-```
-python3 -B ferramentas/tribunal/monta.py todos
-python3 -B ferramentas/tribunal/fila.py ids ferramentas/tribunal/ids.json ferramentas/cms/fila/tribunal-lote3.json mapavinland,primeirosamericanos
-bash ferramentas/cms/sobe.sh "Tribunal lote 3: fila" && bash ferramentas/cms/dispara.sh tribunal-lote3.json fim
-```
-Esperado: 8 vezes "igual".
-
-**5. Espelho.** Publicar só o espelho. Ver os 2 casos em pt e fr, claro e escuro, no computador e no celular; e a entrada, com 20 cartões. A entrada lê a coleção: nada a mudar nela. Depois, o oficial.
-
-**6. Ligações de volta**, com os casos no ar (textos em `LIGAR.md`):
-```
-python3 -B ferramentas/tribunal/lote3/ligar.py filas
-python3 -B ferramentas/tribunal/lote3/ligar.py casos
-python3 -B ferramentas/tribunal/monta.py vinland brasil
-python3 -B ferramentas/tribunal/fila.py ids ferramentas/tribunal/ids.json ferramentas/cms/fila/lig-lote3-casos.json vinland,brasil
-bash ferramentas/cms/sobe.sh "Tribunal lote 3: ligações"
-for f in lig-lote3-perfis lig-lote3-guias lig-lote3-casos; do bash ferramentas/cms/dispara.sh $f.json fim; done
-```
-Se o Monte Verde já tiver sido gravado sem a ligação: ler o CMS de novo e rodar `monte-verde/gera.py ligacao`. Publicar o espelho e o oficial.
-
-**7. Busca.** Registrar os 2 casos em `ENTRADAS-NO-SITE.md` (o envio dispara o índice) ou:
-```
-gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/busca-indice.yml/dispatches -f ref=main -f 'inputs[forcar]=/court-of-history,/accidental-discoveries/monte-verde-mastodon'
-```
+- Nenhuma página em comum com as filas `tribunal-lote2-voltas-*`: a ordem entre elas e estas não importa.
+- `lig-lote3-casos` troca só o trecho no CMS. `casos/vinland.py`, `casos/brasil.py` e as saídas já têm as ligações: não regravar esses dois casos inteiros antes de os novos estarem no ar.
+- `ids.json` vale para os 20 casos: `fila.py ids` sem lista voltou a funcionar, e a fila do lote 2 refeita sai idêntica.
+- Se for preciso refazer: `gera.py gera`, `fila.py ids ... mapavinland,primeirosamericanos` e `ligar.py filas`.
 
 ## O que mudou nos casos (as cópias de `conta2-c` não foram tocadas)
 Os dois foram lidos inteiros nas 4 línguas. `monta.py todos`: 20 OK, e as 18 saídas antigas ficaram idênticas.

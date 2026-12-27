@@ -1,6 +1,6 @@
 # Monte Verde: a idade está em disputa (27/12/2026)
 **Nada foi gravado no Webflow nem publicado.** Página: `/accidental-discoveries/monte-verde-mastodon`, item `6b1ee25d884bd409ec94eada`, coleção `6b0aca1b35836e83e4c4dfc8`.
-O corpo da página **não está no repositório** (procurei em `backup-webflow`, filas, `v1` e histórico do git). Só a descrição de busca está, no índice.
+**27/12, à tarde:** o CMS foi lido, `decisoes.json` está preenchido e as filas estão prontas: `monte-verde-correcao.json` (já) e `monte-verde-ligacao.json` (depois da correção e com o caso no ar). Os passos abaixo servem para refazer.
 
 ## Passos
 1. Ler o CMS (modo `teste`, não muda nada):
@@ -17,7 +17,7 @@ gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/cms-gravar
 ## O que o gerador faz
 - Troca a descrição de busca, exigindo o texto antigo.
 - Põe "Quantos anos tem Monte Verde?" antes das fontes: o que se dizia, o que está em disputa, o que falta. E 5 fontes novas.
-- Troca "um acampamento de 14.500 anos" onde aparecer. **Para** se sobrar qualquer frase com a idade, se o corpo já falar de 2026 ou se não achar o parágrafo das fontes. É provável que o corpo já fale: a nota de 13/12 citava o debate.
+- Troca "um acampamento de 14.500 anos" onde aparecer. **Para** se sobrar qualquer frase com a idade, se o corpo já falar de 2026 ou se não achar o parágrafo das fontes. O corpo real passou.
 - `gera.py prova` testa tudo isso com uma página inventada: passou.
 
 ## Os dois acertos do RETORNO-3

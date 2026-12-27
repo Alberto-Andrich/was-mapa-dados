@@ -1,0 +1,109 @@
+{
+ "colecao": "6b2d948b7ca861adf8e627fd",
+ "itens": [
+  {
+   "id": "6b3129593fe81d6554132a7e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "norse-in-america-where-was-vinland",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "O mapa de Vinland, guardado em Yale,",
+     "depois": "<a href=\"/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">O mapa de Vinland</a>, guardado em Yale,"
+    }
+   ]
+  },
+  {
+   "id": "6b3129593fe81d6554132a7e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "norse-in-america-where-was-vinland",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "The Vinland Map, kept at Yale,",
+     "depois": "<a href=\"/en/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">The Vinland Map</a>, kept at Yale,"
+    }
+   ]
+  },
+  {
+   "id": "6b3129593fe81d6554132a7e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "norse-in-america-where-was-vinland",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "El mapa de Vinland, guardado en Yale,",
+     "depois": "<a href=\"/es/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">El mapa de Vinland</a>, guardado en Yale,"
+    }
+   ]
+  },
+  {
+   "id": "6b3129593fe81d6554132a7e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "norse-in-america-where-was-vinland",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "La carte du Vinland, conservée à Yale,",
+     "depois": "<a href=\"/fr/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">La carte du Vinland</a>, conservée à Yale,"
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543507",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "who-reached-brazil-first",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "foram os povos indígenas, e isso ninguém discute.",
+     "depois": "foram os povos indígenas, e isso ninguém discute. O que se discute é <a href=\"/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quando eles chegaram</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543507",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "who-reached-brazil-first",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Indigenous peoples came first, and nobody disputes that.",
+     "depois": "Indigenous peoples came first, and nobody disputes that. What is debated is <a href=\"/en/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">when they arrived</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543507",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "who-reached-brazil-first",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "fueron los pueblos indígenas, y eso nadie lo discute.",
+     "depois": "fueron los pueblos indígenas, y eso nadie lo discute. Lo que se discute es <a href=\"/es/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">cuándo llegaron</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543507",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "who-reached-brazil-first",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "sont les peuples autochtones, et personne ne le conteste.",
+     "depois": "sont les peuples autochtones, et personne ne le conteste. Ce qui se discute, c’est <a href=\"/fr/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quand ils sont arrivés</a>."
+    }
+   ]
+  }
+ ]
+}

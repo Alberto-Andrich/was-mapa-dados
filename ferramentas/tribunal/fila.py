@@ -18,6 +18,7 @@ PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti','sco
 def pub(n): return PUBS.get(n,PUB)
 # data de publicação; caso revisto depois: ATUAL[caso]='2027-..'
 ATUAL={}   # os minutos de atualizado-em seguem a ordem de CASOS: a entrada mostra o mais novo primeiro e, no mesmo dia, essa ordem (Brasil abre)
+HORA={'primeirosamericanos':'T17:21:00.000Z','mapavinland':'T17:20:00.000Z'}   # caso que entra depois, no mesmo dia: vai para o alto (Alberto: sempre os 3 últimos)
 def le(c): return json.load(open(c,encoding='utf8'))
 def grava(c,o): open(c,'w',encoding='utf8').write(json.dumps(o,ensure_ascii=False,indent=1)); print('gravado',os.path.relpath(c,R))
 def djb2(s):   # mesma regra de fotos-leves/commons.py
@@ -59,7 +60,7 @@ def campos(n,o,l):
     x=o['linguas'][l]; u=W+kfoto(n)+'-1600.webp'
     for k,m in (('titulo-seo',65),('descricao-seo',160),('resumo',300),('frase-do-card',70)): assert 0<len(x[k])<=m,(n,l,k,len(x[k]))
     return {'name':x['name'],'slug':o['slug'],**{k:x[k] for k in ('chapeu','resumo','titulo-seo','descricao-seo','quando','onde','balanca','frase-do-card')},
-            'corpo':corpo(n,o,l),'foto-do-worker':u,'foto-de-compartilhamento-worker':u,'atualizado-em':ATUAL.get(n,pub(n))+f'T12:{59-monta.CASOS.index(n):02d}:00.000Z'}
+            'corpo':corpo(n,o,l),'foto-do-worker':u,'foto-de-compartilhamento-worker':u,'atualizado-em':ATUAL.get(n,pub(n))+HORA.get(n,f'T12:{59-monta.CASOS.index(n):02d}:00.000Z')}
 def casos():
     """lê saida/ e avisa se ela ficou velha em relação a casos/*.py"""
     o={}

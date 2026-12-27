@@ -1,0 +1,109 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b0855d428773d41084b6cee",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "leif-erikson",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Em 2021, um estudo mostrou que a madeira do local foi cortada no ano de 1021.</p>",
+     "depois": "Em 2021, um estudo mostrou que a madeira do local foi cortada no ano de 1021. Já o mapa de Vinland não serve de prova: <a href=\"/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale o declarou falso em 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d428773d41084b6cee",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "leif-erikson",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "In 2021, a study showed that wood at the site was cut in the year 1021.</p>",
+     "depois": "In 2021, a study showed that wood at the site was cut in the year 1021. The Vinland Map, on the other hand, proves nothing: <a href=\"/en/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale declared it a fake in 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d428773d41084b6cee",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "leif-erikson",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En 2021, un estudio mostró que la madera del lugar se cortó en el año 1021.</p>",
+     "depois": "En 2021, un estudio mostró que la madera del lugar se cortó en el año 1021. El mapa de Vinland, en cambio, no sirve de prueba: <a href=\"/es/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale lo declaró falso en 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d428773d41084b6cee",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "leif-erikson",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En 2021, une étude a montré que le bois du site avait été coupé en l’an 1021.</p>",
+     "depois": "En 2021, une étude a montré que le bois du site avait été coupé en l’an 1021. La carte du Vinland, elle, ne prouve rien : <a href=\"/fr/court-of-history/is-the-vinland-map-a-fake\" class=\"dw-link\">Yale l’a déclarée fausse en 2021</a>.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "niede-guidon",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Os ossos humanos mais antigos achados ali têm cerca de 10 mil anos.</p>",
+     "depois": "Os ossos humanos mais antigos achados ali têm cerca de 10 mil anos. O debate no continente inteiro está no Tribunal da História: <a href=\"/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quando chegaram os primeiros humanos à América?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "niede-guidon",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "The oldest human bones found there are about 10,000 years old.</p>",
+     "depois": "The oldest human bones found there are about 10,000 years old. The debate across the whole continent is in the Court of History: <a href=\"/en/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">when did the first people reach the Americas?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "niede-guidon",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Los huesos humanos más antiguos hallados allí tienen unos 10.000 años.</p>",
+     "depois": "Los huesos humanos más antiguos hallados allí tienen unos 10.000 años. El debate en todo el continente está en el Tribunal de la Historia: <a href=\"/es/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">¿cuándo llegaron los primeros humanos a América?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "niede-guidon",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Les plus anciens ossements humains trouvés là ont environ 10 000 ans.</p>",
+     "depois": "Les plus anciens ossements humains trouvés là ont environ 10 000 ans. Le débat à l’échelle du continent est au Tribunal de l’Histoire : <a href=\"/fr/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quand les premiers humains sont-ils arrivés en Amérique ?</a></p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,9 +1,9 @@
 # Lote 3: ligar de volta (27/12/2026)
-**Nada daqui foi aplicado.** Só entra com os 2 casos no ar. Escrito por `ligar.py confere`, que prova que cada trecho existe uma vez na cópia do repositório. A fila tem trava: se o texto do CMS mudou, nada é gravado.
+**Nada daqui foi aplicado.** Só entra com os 2 casos no ar. As três filas já estão geradas. Escrito por `ligar.py confere`, que prova que cada trecho existe uma vez na cópia do repositório. A fila tem trava: se o texto do CMS mudou, nada é gravado.
 
-- Perfis e guias: `python3 -B ferramentas/tribunal/lote3/ligar.py filas` grava `lig-lote3-perfis.json` (8 trocas) e `lig-lote3-guias.json` (8 trocas) em `ferramentas/cms/fila/`.
-- Casos do Tribunal: `python3 -B ferramentas/tribunal/lote3/ligar.py casos` mexe em `casos/vinland.py` e `casos/brasil.py`; depois rodar `monta.py` e `fila.py ids` só com os dois (comandos no `LEIA.md`).
-- Monte Verde: a ligação sai na correção da página, com `gera.py gera com-caso` ou, se a correção já tiver sido gravada, `gera.py ligacao` (pasta `monte-verde/`).
+- Perfis e guias: `python3 -B ferramentas/tribunal/lote3/ligar.py filas` grava `lig-lote3-perfis.json` (8 trocas) e `lig-lote3-guias.json` (8 trocas) e `lig-lote3-casos.json` (8 trocas, casos dos nórdicos e do Brasil) em `ferramentas/cms/fila/`.
+- `ligar.py casos` já rodou: `casos/vinland.py` e `casos/brasil.py` têm as ligações.
+- Monte Verde: `monte-verde-ligacao.json`, depois da correção.
 - Os casos novos já ligam para estas páginas, dentro do texto ou em "Para ir mais longe". O mapa de Vinland liga também para o caso dos nórdicos.
 - Também cabe, sem pressa: /destinations/bering-strait, /destinations/lund-route-lagoa-santa, /destinations/peruacu-caves e o livro first-peoples-in-a-new-world (primeiros humanos); o livro the-vinland-sagas (mapa).
 
@@ -18,7 +18,7 @@ Item `6b0855d428773d41084b6cee`, coleção `6b0837c0a87db1ef502abe95`. Lido em `
 | fr | En 2021, une étude a montré que le bois du site avait été coupé en l’an 1021. | La carte du Vinland, elle, ne prouve rien : <a href="/fr/court-of-history/is-the-vinland-map-a-fake" class="dw-link">Yale l’a déclarée fausse en 2021</a>. |
 
 ## /destinations/lanse-aux-meadows
-Item `6b2c747a0d3638f58a994f19`, coleção `6b0837c81c01a8c7356ac72e`. Lido em `ferramentas/cms/fila/e246-lanse-aux-meadows.json`. A frase entra no fim do parágrafo que termina com o trecho.
+Item `6b2c747a0d3638f58a994f19`, coleção `6b0837c81c01a8c7356ac72e`. Lido em `backup-webflow/fotos-guias/gravar-lote-05-2026-12-27-060232.json.gz`. A frase entra no fim do parágrafo que termina com o trecho.
 
 | Língua | O parágrafo termina com | Acrescentar |
 |---|---|---|

@@ -1,0 +1,57 @@
+{
+ "colecao": "6b0aca1b35836e83e4c4dfc8",
+ "itens": [
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "monte-verde-mastodon",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<strong>O que falta.</strong> O artigo com os resultados de setembro, que não achamos até dezembro de 2026, e um trabalho de campo com os dois grupos juntos. Até lá, a idade fica em aberto.</p>",
+     "depois": "<strong>O que falta.</strong> O artigo com os resultados de setembro, que não achamos até dezembro de 2026, e um trabalho de campo com os dois grupos juntos. Até lá, a idade fica em aberto. O debate inteiro está no Tribunal da História: <a href=\"/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quando chegaram os primeiros humanos à América?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "monte-verde-mastodon",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<strong>What is missing.</strong> The paper with the September results, which we had not found by December 2026, and fieldwork with both groups together. Until then, the age remains open.</p>",
+     "depois": "<strong>What is missing.</strong> The paper with the September results, which we had not found by December 2026, and fieldwork with both groups together. Until then, the age remains open. The whole debate is in the Court of History: <a href=\"/en/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">when did the first people reach the Americas?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "monte-verde-mastodon",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<strong>Lo que falta.</strong> El artículo con los resultados de septiembre, que no habíamos encontrado en diciembre de 2026, y un trabajo de campo con los dos grupos juntos. Hasta entonces, la edad queda abierta.</p>",
+     "depois": "<strong>Lo que falta.</strong> El artículo con los resultados de septiembre, que no habíamos encontrado en diciembre de 2026, y un trabajo de campo con los dos grupos juntos. Hasta entonces, la edad queda abierta. Todo el debate está en el Tribunal de la Historia: <a href=\"/es/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">¿cuándo llegaron los primeros humanos a América?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee25d884bd409ec94eada",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "monte-verde-mastodon",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<strong>Ce qui manque.</strong> L’article avec les résultats de septembre, que nous n’avions pas trouvé en décembre 2026, et un travail de terrain mené par les deux groupes ensemble. D’ici là, la question de l’âge reste ouverte.</p>",
+     "depois": "<strong>Ce qui manque.</strong> L’article avec les résultats de septembre, que nous n’avions pas trouvé en décembre 2026, et un travail de terrain mené par les deux groupes ensemble. D’ici là, la question de l’âge reste ouverte. Tout le débat est au Tribunal de l’Histoire : <a href=\"/fr/court-of-history/when-did-the-first-people-reach-the-americas\" class=\"dw-link\">quand les premiers humains sont-ils arrivés en Amérique ?</a></p>"
+    }
+   ]
+  }
+ ]
+}

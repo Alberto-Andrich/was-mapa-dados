@@ -1,0 +1,1489 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "Tribunal, lote 2: ligações de volta e correções (ferramentas/tribunal/lote2-correcoes). Casos já no ar em 27/12/2026.",
+ "itens": [
+  {
+   "id": "6b0855db16d65d07bf30ddad",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "robert-falcon-scott",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e233cf5573f033c5989f552161f32c602057060b05cd752a8bf915f4064cb4ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "com dois companheiros, a 18 quilômetros de",
+     "depois": "com dois companheiros, a cerca de 20 quilômetros de"
+    },
+    {
+     "antes": "a cerca de 18 quilômetros do depósito One Ton",
+     "depois": "a cerca de 20 quilômetros do depósito One Ton"
+    },
+    {
+     "antes": "escritos até o fim marcaram gerações.</p>",
+     "depois": "escritos até o fim marcaram gerações. O Tribunal da História compara os argumentos em <a href='/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott falhou por erro ou por azar?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855db16d65d07bf30ddad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "robert-falcon-scott",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "ee36df750983dfc468f5a565f74a411f446a95db9f722568c0e16f62ebd23e2f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "with two companions, 18 kilometers from",
+     "depois": "with two companions, about 20 kilometers from"
+    },
+    {
+     "antes": "about 18 kilometers from One Ton Depot",
+     "depois": "about 20 kilometers from One Ton Depot"
+    },
+    {
+     "antes": "left their mark on generations.</p>",
+     "depois": "left their mark on generations. The Court of History weighs the arguments in <a href='/en/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott at the Pole: Error or Bad Luck?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855db16d65d07bf30ddad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "robert-falcon-scott",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "9cb3ec6b8f6c38905482134f3148855313b50a416f1e7136870650c7c27e1a87"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "con dos compañeros, a 18 kilómetros de",
+     "depois": "con dos compañeros, a unos 20 kilómetros de"
+    },
+    {
+     "antes": "a unos 18 kilómetros del depósito One Ton",
+     "depois": "a unos 20 kilómetros del depósito One Ton"
+    },
+    {
+     "antes": "escritos hasta el final marcaron a generaciones.</p>",
+     "depois": "escritos hasta el final marcaron a generaciones. El Tribunal de la Historia compara los argumentos en <a href='/es/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott: ¿error o mala suerte?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855db16d65d07bf30ddad",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "robert-falcon-scott",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "941aaf132e44466edad3f6c6eac161805a890783938bfa94b71e895ea36cdad7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "avec deux compagnons, à 18 kilomètres d’",
+     "depois": "avec deux compagnons, à environ 20 kilomètres d’"
+    },
+    {
+     "antes": "à environ 18 kilomètres du dépôt One Ton",
+     "depois": "à environ 20 kilomètres du dépôt One Ton"
+    },
+    {
+     "antes": "ont marqué des générations.</p>",
+     "depois": "ont marqué des générations. Le Tribunal de l’Histoire compare les arguments dans <a href='/fr/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott : erreur ou malchance ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed9fadca1a7fee4c20e18",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "edward-wilson",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d323d72855bf3d7966200b4ea8869b284bde562bef90a6be3ab9c237b0ef3155"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a cerca de 18 quilômetros de um depósito",
+     "depois": "a cerca de 20 quilômetros de um depósito"
+    },
+    {
+     "antes": "que tenha discordado das escolhas finais.</p>",
+     "depois": "que tenha discordado das escolhas finais. O debate está no Tribunal da História, em <a href='/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott falhou por erro ou por azar?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed9fadca1a7fee4c20e18",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "edward-wilson",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "6c21f20da023bfceb8732afeba8fe6b67a0f3ebf991dee2a8568ccc750ad81c1"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "about 18 kilometres from a food depot",
+     "depois": "about 20 kilometres from a food depot"
+    },
+    {
+     "antes": "that he disagreed with the final choices.</p>",
+     "depois": "that he disagreed with the final choices. The debate is in the Court of History, in <a href='/en/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott at the Pole: Error or Bad Luck?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed9fadca1a7fee4c20e18",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "edward-wilson",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "5df27a52f3bb42362d55346a1cadd4c5339b3a1b455a929a24825d4ca59bdb50"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a unos 18 kilómetros de un depósito",
+     "depois": "a unos 20 kilómetros de un depósito"
+    },
+    {
+     "antes": "de que discrepara de las decisiones finales.</p>",
+     "depois": "de que discrepara de las decisiones finales. El debate está en el Tribunal de la Historia, en <a href='/es/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott: ¿error o mala suerte?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ed9fadca1a7fee4c20e18",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "edward-wilson",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "8d6357db97846d535ca14d924bb2b15de847292c148cce1bdf6070b903e378dd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à environ 18 kilomètres d’un dépôt",
+     "depois": "à environ 20 kilomètres d’un dépôt"
+    },
+    {
+     "antes": "qu’il ait désapprouvé les décisions finales.</p>",
+     "depois": "qu’il ait désapprouvé les décisions finales. Le débat est au Tribunal de l’Histoire, dans <a href='/fr/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott : erreur ou malchance ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08555bee972e8c3d5d72fa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roald-amundsen",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "5015aa6a5fe6c989b572bf3d9ce62615cd1c3781a227abea1e8bbe953bd7b162"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "cada lição que tinha aprendido no gelo.</p>",
+     "depois": "cada lição que tinha aprendido no gelo. O Tribunal da História examina o plano de Scott em <a href='/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott falhou por erro ou por azar?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08555bee972e8c3d5d72fa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roald-amundsen",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4d30934cd8b9de53ca30d94506fa7ba5c922de36583abab055f620c0bcf0b42c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "every lesson he had learned on the ice.</p>",
+     "depois": "every lesson he had learned on the ice. The Court of History looks at Scott’s own plan in <a href='/en/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott at the Pole: Error or Bad Luck?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08555bee972e8c3d5d72fa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roald-amundsen",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "bdf280acc7281da65ac90a15d79874729f9332ff7fe0ec1337fea11c4b7e5604"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "cada lección que había aprendido en el hielo.</p>",
+     "depois": "cada lección que había aprendido en el hielo. El Tribunal de la Historia examina el plan de Scott en <a href='/es/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott: ¿error o mala suerte?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08555bee972e8c3d5d72fa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roald-amundsen",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7100ac4c7f03185c71e90851a6fc8317d9f9a8bae083af3b3feba86cf848ecb3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "de chaque leçon apprise dans les glaces.</p>",
+     "depois": "de chaque leçon apprise dans les glaces. Le Tribunal de l’Histoire examine le plan de Scott dans <a href='/fr/court-of-history/scott-south-pole-error-or-bad-luck' class='dw-link'>Scott : erreur ou malchance ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0c3e3a9e5baa52dc3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "john-hanning-speke",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "9fb27d0235e067846747b9d8f1a634341c33651f09f081d1f1c8d8af20caec8a",
+    "descricao-seo": "46c4b0867a5d1f64b48270bdf14d0c13ef7f33c15a8228ac6b464736af016ec9",
+    "resumo": "4c098a370230bd6cb8e53f5f9d2464ebdc920cd24550626cd0c10313b6d08f16"
+   },
+   "fieldData": {
+    "descricao-seo": "John Hanning Speke: o primeiro europeu a ver o Lago Vitória e a saída do Nilo nas Cataratas Ripon, em 1862, com mapa e linha do tempo.",
+    "resumo": "Foi o primeiro europeu a ver o Lago Vitória, em 1858, e o lugar onde o Nilo sai do lago, nas Cataratas Ripon, em 1862."
+   },
+   "trocas": [
+    {
+     "antes": "A sua descoberta foi contestada",
+     "depois": "A sua conclusão foi contestada"
+    },
+    {
+     "antes": "Descobriu o Lago Vitória e a saída do Nilo, nas Cataratas Ripon, em 1862</div>",
+     "depois": "Foi o primeiro europeu a ver o Lago Vitória, em 1858, e a saída do Nilo, nas Cataratas Ripon, em 1862</div>"
+    },
+    {
+     "antes": ">descoberta do Lago Vitória<",
+     "depois": ">chegada ao Lago Vitória<"
+    },
+    {
+     "antes": ">Descobre o Lago Vitória.<",
+     "depois": ">É o primeiro europeu a ver o Lago Vitória.<"
+    },
+    {
+     "antes": ">Stanley confirma a sua descoberta.<",
+     "depois": ">Stanley confirma a sua conclusão.<"
+    },
+    {
+     "antes": "o explorador inglês que descobriu o Lago Vitória e a saída do Nilo",
+     "depois": "o primeiro europeu a ver o Lago Vitória e a saída do Nilo"
+    },
+    {
+     "antes": "o lago é a grande fonte do Nilo.</p>",
+     "depois": "o lago é a grande fonte do Nilo. O que se chama de nascente ainda se discute: veja, no Tribunal da História, <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0c3e3a9e5baa52dc3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "john-hanning-speke",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4fe36d69a9a9a740e505b9ff9728e3a5a90d5351a5c4212ddf329641e08f903d",
+    "descricao-seo": "fb68a546939c181c7504b42c7ef4a33341caac731ff78b586989819c9742b739",
+    "resumo": "c36c53581d6a22055b69505fb8fbe28b0398abc80cc66dd81b86bba9e1e680f0"
+   },
+   "fieldData": {
+    "descricao-seo": "John Hanning Speke: the first European to see Lake Victoria and the Nile's outflow at Ripon Falls in 1862, with map and timeline.",
+    "resumo": "He was the first European to see Lake Victoria, in 1858, and the place where the Nile leaves the lake, at Ripon Falls, in 1862."
+   },
+   "trocas": [
+    {
+     "antes": "His discovery was disputed",
+     "depois": "His conclusion was disputed"
+    },
+    {
+     "antes": "Discovered Lake Victoria and the outflow of the Nile, at Ripon Falls, in 1862</div>",
+     "depois": "Was the first European to see Lake Victoria, in 1858, and the outflow of the Nile, at Ripon Falls, in 1862</div>"
+    },
+    {
+     "antes": ">discovery of Lake Victoria<",
+     "depois": ">arrival at Lake Victoria<"
+    },
+    {
+     "antes": ">Discovers Lake Victoria.<",
+     "depois": ">Is the first European to see Lake Victoria.<"
+    },
+    {
+     "antes": ">Stanley confirms his discovery.<",
+     "depois": ">Stanley confirms his conclusion.<"
+    },
+    {
+     "antes": "the English explorer who discovered Lake Victoria and the Nile's outflow",
+     "depois": "the first European to see Lake Victoria and the Nile's outflow"
+    },
+    {
+     "antes": "the lake is the great source of the Nile.</p>",
+     "depois": "the lake is the great source of the Nile. What counts as the source is still debated: see, in the Court of History, <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0c3e3a9e5baa52dc3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "john-hanning-speke",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "256da2ec27e5feaae0add04af4b5a5e89be382a7e6afa89dcd4bad2d24b5831c",
+    "descricao-seo": "119480bc1218f6b93690590737838115083b909116da86e2f6ea468dcaed08c1",
+    "resumo": "9fe766f4902a36a6484bc7894e12d50c589a263192783c20975156e786bb140a"
+   },
+   "fieldData": {
+    "descricao-seo": "John Hanning Speke: el primer europeo en ver el lago Victoria y la salida del Nilo en las cataratas Ripon, en 1862, con mapa y cronología.",
+    "resumo": "Fue el primer europeo en ver el lago Victoria, en 1858, y el lugar donde el Nilo sale del lago, en las cataratas Ripon, en 1862."
+   },
+   "trocas": [
+    {
+     "antes": "Su descubrimiento fue cuestionado por Richard Burton y solo se confirmó",
+     "depois": "Su conclusión fue cuestionada por Richard Burton y solo se confirmó"
+    },
+    {
+     "antes": "Descubrió el lago Victoria y la salida del Nilo, en las cataratas Ripon, en 1862</div>",
+     "depois": "Fue el primer europeo en ver el lago Victoria, en 1858, y la salida del Nilo, en las cataratas Ripon, en 1862</div>"
+    },
+    {
+     "antes": ">descubrimiento del lago Victoria<",
+     "depois": ">llegada al lago Victoria<"
+    },
+    {
+     "antes": ">Descubre el lago Victoria.<",
+     "depois": ">Es el primer europeo en ver el lago Victoria.<"
+    },
+    {
+     "antes": ">Stanley confirma su descubrimiento.<",
+     "depois": ">Stanley confirma su conclusión.<"
+    },
+    {
+     "antes": "el explorador inglés que descubrió el lago Victoria y la salida del Nilo",
+     "depois": "el primer europeo en ver el lago Victoria y la salida del Nilo"
+    },
+    {
+     "antes": "el lago es la gran fuente del Nilo.</p>",
+     "depois": "el lago es la gran fuente del Nilo. Qué se entiende por fuente aún se discute: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f0c3e3a9e5baa52dc3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "john-hanning-speke",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "1e993190c5affbbcf4f66c92aafd93a15656b0d61bae8122462aa19f89d1d2d6",
+    "descricao-seo": "7deb12c3f843c2a7b81ad29db550a8dd35b46d7b581f496a9df0019e32cd0cc5",
+    "resumo": "effb83c083d45da37586abb22ec664d540d81a62ed801145995620949832cce8"
+   },
+   "fieldData": {
+    "descricao-seo": "John Hanning Speke : le premier Européen à voir le lac Victoria et la sortie du Nil aux chutes Ripon, en 1862, avec carte et chronologie.",
+    "resumo": "Il fut le premier Européen à voir le lac Victoria, en 1858, et l’endroit où le Nil sort du lac, aux chutes Ripon, en 1862."
+   },
+   "trocas": [
+    {
+     "antes": "Sa découverte fut contestée",
+     "depois": "Sa conclusion fut contestée"
+    },
+    {
+     "antes": "Il découvrit le lac Victoria et la sortie du Nil, aux chutes Ripon, en 1862</div>",
+     "depois": "Il fut le premier Européen à voir le lac Victoria, en 1858, et la sortie du Nil, aux chutes Ripon, en 1862</div>"
+    },
+    {
+     "antes": ">découverte du lac Victoria<",
+     "depois": ">arrivée au lac Victoria<"
+    },
+    {
+     "antes": ">Découvre le lac Victoria.<",
+     "depois": ">Est le premier Européen à voir le lac Victoria.<"
+    },
+    {
+     "antes": ">Stanley confirme sa découverte.<",
+     "depois": ">Stanley confirme sa conclusion.<"
+    },
+    {
+     "antes": "l’explorateur anglais qui découvrit le lac Victoria et la sortie du Nil",
+     "depois": "le premier Européen à voir le lac Victoria et la sortie du Nil"
+    },
+    {
+     "antes": "le lac est la grande source du Nil.</p>",
+     "depois": "le lac est la grande source du Nil. Ce qu’on appelle une source fait encore débat : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855df9a0d28e18dcbc66c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "richard-burton",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "57cb7f345ed9a99f05d2cb617d29f4852d3b4a7be4ba1d0be5f68c1053dc93ee",
+    "resumo": "b700a94796f14319b8d48357e694f42d96bc0b462e32df113cc5a5e9c8180349"
+   },
+   "fieldData": {
+    "resumo": "Il entra déguisé à La Mecque, atteignit le lac Tanganyika avec Speke et descendit le fleuve São Francisco en radeau."
+   },
+   "trocas": [
+    {
+     "antes": "Speke partit seul vers le nord et découvrit le lac Victoria",
+     "depois": "Speke partit seul vers le nord et atteignit le lac Victoria"
+    },
+    {
+     "antes": "grandes polémiques de l’histoire de l’exploration.</p>",
+     "depois": "grandes polémiques de l’histoire de l’exploration. Le Tribunal de l’Histoire reprend cette discussion dans <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855df9a0d28e18dcbc66c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "richard-burton",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "c102a088923907a05aa0f9872cd0f426e25813f389be8a4b39da387f97026f41"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "das maiores polêmicas da história da exploração.</p>",
+     "depois": "das maiores polêmicas da história da exploração. O Tribunal da História refaz essa discussão em <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855df9a0d28e18dcbc66c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "richard-burton",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "53ee2cf6441a9d1a677bebeec9b12c48e9d1935a462fdafa28a9b300cdb5d3dc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "greatest controversies in the history of exploration.</p>",
+     "depois": "greatest controversies in the history of exploration. The Court of History goes over that argument in <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855df9a0d28e18dcbc66c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "richard-burton",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "ec0430dfe31255ec3056a3dde6d2350a47a6e3f15fe66181fc89da4465cc3688"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "mayores polémicas de la historia de la exploración.</p>",
+     "depois": "mayores polémicas de la historia de la exploración. El Tribunal de la Historia repasa esa discusión en <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d4f4a9eec17b8de638b15",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sidi-mubarak-bombay",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "f1783159cc6116b8c155f9865ffe8020948e2bb9efc7225603cad4f4712d76ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "chamavam de Nyanza e que Speke batizou de Vitória.</p>",
+     "depois": "chamavam de Nyanza e que Speke batizou de Vitória. O Tribunal da História lembra quem já conhecia o lago em <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d4f4a9eec17b8de638b15",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sidi-mubarak-bombay",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "c14d675c0988fde063c4f00b2d213027f440830281183baf6000fa5cd9d9d2ba"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "on its shores called Nyanza and that Speke named Victoria.</p>",
+     "depois": "on its shores called Nyanza and that Speke named Victoria. The Court of History recalls who already knew the lake in <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d4f4a9eec17b8de638b15",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sidi-mubarak-bombay",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "375c0d096ff98d3f1f25c7adaa49cf79bb1aeab0925b6eacfa68301aca715289"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "llamaban Nyanza y que Speke bautizó Victoria.</p>",
+     "depois": "llamaban Nyanza y que Speke bautizó Victoria. El Tribunal de la Historia recuerda quiénes ya conocían el lago en <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d4f4a9eec17b8de638b15",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sidi-mubarak-bombay",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "3a9106310177af5c17dbfe9a7aca403b631cd99b0027e5ae1a81aa40a7d50a3e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "appelaient Nyanza et que Speke baptisa Victoria.</p>",
+     "depois": "appelaient Nyanza et que Speke baptisa Victoria. Le Tribunal de l’Histoire rappelle qui connaissait déjà le lac dans <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b13e5d7d289021ffbb42506",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "james-bruce",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "7293bb8ce3a49c50f5eecb3952b4af91eed1a3de89aaabd67019dc0f84001326"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "mostraram que a descrição de Lobo estava certa.</p>",
+     "depois": "mostraram que a descrição de Lobo estava certa. O Nilo Azul e o Nilo Branco são comparados no Tribunal da História, em <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b13e5d7d289021ffbb42506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "james-bruce",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "cd6e1dd63625e39361999e292db6d180223d2bb3179e5a4c328f87c690bb04e5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "has shown that Lobo’s description was correct.</p>",
+     "depois": "has shown that Lobo’s description was correct. The Blue Nile and the White Nile are compared in the Court of History, in <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b13e5d7d289021ffbb42506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "james-bruce",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "a2348638c088bae23272cb934630bb734e92d6b92f3b61fa2bd8b6dcf73783e7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que la descripción de Lobo era correcta.</p>",
+     "depois": "que la descripción de Lobo era correcta. El Nilo Azul y el Nilo Blanco se comparan en el Tribunal de la Historia, en <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b13e5d7d289021ffbb42506",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "james-bruce",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "2d7146ad2542857ab14962ac5cc4933afb71d4e62f6ae55063f6270fb89d2944"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que la description de Lobo était exacte.</p>",
+     "depois": "que la description de Lobo était exacte. Le Nil Bleu et le Nil Blanc sont comparés au Tribunal de l’Histoire, dans <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855da07fa9bf44836f830",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "henry-morton-stanley",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b0dc740dad708d7ffe459083f3fb3af20bf9c694194c12e34bb03761ac6977af"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Poucos exploradores percorreram tanto do continente.</p>",
+     "depois": "Poucos exploradores percorreram tanto do continente. A parte dele na busca do Nilo está no Tribunal da História, em <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855da07fa9bf44836f830",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "henry-morton-stanley",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "f3d2876a4e941c8ea62ba733a96dc2c03db7bb536276972a6fa9814451615392"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Few explorers covered so much of the continent.</p>",
+     "depois": "Few explorers covered so much of the continent. His part in the search for the Nile is in the Court of History, in <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855da07fa9bf44836f830",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "henry-morton-stanley",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "0f31cd88403118cab5efbc0fb25e02990a63940f82d2b4ab3a3ccdfc89079ebc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Pocos exploradores recorrieron tanto del continente.</p>",
+     "depois": "Pocos exploradores recorrieron tanto del continente. Su parte en la búsqueda del Nilo está en el Tribunal de la Historia, en <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855da07fa9bf44836f830",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "henry-morton-stanley",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "10b6c956027fda7eb038ba496e3d16b2b67e3bc7c2896987ba39142f17a9ce83"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Peu d’explorateurs parcoururent autant le continent.</p>",
+     "depois": "Peu d’explorateurs parcoururent autant le continent. Sa part dans la quête du Nil est au Tribunal de l’Histoire, dans <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d11fb69a41a2f04a76",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "david-livingstone",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "59d0d50ad9597fe046ecdae6d23bbf2ddae2c99c39d8a59267146178c602bdfd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "no fim do tráfico de escravizados na África oriental.</p>",
+     "depois": "no fim do tráfico de escravizados na África oriental. A busca pelo Nilo está no Tribunal da História, em <a href='/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Quem achou a nascente do Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d11fb69a41a2f04a76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "david-livingstone",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "cc723fe2218de403b0800a1011cd15d0fa26b41000a4fad9db13cb539896dfe9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "in ending the slave trade in East Africa.</p>",
+     "depois": "in ending the slave trade in East Africa. The search for the Nile is in the Court of History, in <a href='/en/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Who Found the Source of the Nile?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d11fb69a41a2f04a76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "david-livingstone",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "22065aade146a58f8c843e0c9a69d7e2cb378a572c7e09ccf03616e7d0ca7953"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "en el fin de la trata de esclavos en África oriental.</p>",
+     "depois": "en el fin de la trata de esclavos en África oriental. La búsqueda del Nilo está en el Tribunal de la Historia, en <a href='/es/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>¿Quién encontró la fuente del Nilo?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855d11fb69a41a2f04a76",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "david-livingstone",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "59a6f43087ddcedaba2108184c7206ab4863ffaeaf78a1862732af30201dbb7b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "la fin de la traite des esclaves en Afrique de l’Est.</p>",
+     "depois": "la fin de la traite des esclaves en Afrique de l’Est. La quête du Nil est au Tribunal de l’Histoire, dans <a href='/fr/court-of-history/who-found-the-source-of-the-nile' class='dw-link'>Qui a trouvé la source du Nil ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2270a3ee5134d8c8837742",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hiram-bingham",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "5f336af19e0aace6e37c7eec308fbbd1bd981fe9aa7d161152637003817d4424"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2012</div>",
+     "depois": "<div class='dw-stat-n'>2011</div>"
+    },
+    {
+     "antes": "Yale começou a devolvê-las em 2012",
+     "depois": "Yale começou a devolvê-las em 2011"
+    },
+    {
+     "antes": "até apresentar a descoberta como sua.</p>",
+     "depois": "até apresentar a descoberta como sua. O Tribunal da História compara esses registros em <a href='/court-of-history/who-discovered-machu-picchu' class='dw-link'>Quem “descobriu” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2270a3ee5134d8c8837742",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hiram-bingham",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "aff6d2e9a49209e8db1fc34c881a08585d1bcb456dee4b70f45ecfecbd04c49d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2012</div>",
+     "depois": "<div class='dw-stat-n'>2011</div>"
+    },
+    {
+     "antes": "Yale began returning them in 2012",
+     "depois": "Yale began returning them in 2011"
+    },
+    {
+     "antes": "until he presented the discovery as his own.</p>",
+     "depois": "until he presented the discovery as his own. The Court of History compares these records in <a href='/en/court-of-history/who-discovered-machu-picchu' class='dw-link'>Who “Discovered” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2270a3ee5134d8c8837742",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hiram-bingham",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "cff15bc6b0c508337b85499b9ef1c51f9518e287fc5e8a3425e860bf5ddf2528"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2012</div>",
+     "depois": "<div class='dw-stat-n'>2011</div>"
+    },
+    {
+     "antes": "Yale empezó a devolverlas en 2012",
+     "depois": "Yale empezó a devolverlas en 2011"
+    },
+    {
+     "antes": "hasta presentar el descubrimiento como suyo.</p>",
+     "depois": "hasta presentar el descubrimiento como suyo. El Tribunal de la Historia compara esos registros en <a href='/es/court-of-history/who-discovered-machu-picchu' class='dw-link'>¿Quién “descubrió” Machu Picchu?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2270a3ee5134d8c8837742",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hiram-bingham",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "75df6f0b42671bbef4b297410811f809a93051c5ea958817ffd115882c65c1af"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<div class='dw-stat-n'>2012</div>",
+     "depois": "<div class='dw-stat-n'>2011</div>"
+    },
+    {
+     "antes": "Yale commença à les rendre en 2012",
+     "depois": "Yale commença à les rendre en 2011"
+    },
+    {
+     "antes": "jusqu’à présenter la découverte comme la sienne.</p>",
+     "depois": "jusqu’à présenter la découverte comme la sienne. Le Tribunal de l’Histoire compare ces documents dans <a href='/fr/court-of-history/who-discovered-machu-picchu' class='dw-link'>Qui a « découvert » le Machu Picchu ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f4b685dcb63cdf7651",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alfred-russel-wallace",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e229bc1c612cd89395e55fcc5f7e77c1d3a957976912f71bccdaef7f4ddacf98"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Em fevereiro de 1858, na ilha de Ternate, Wallace estava de cama",
+     "depois": "Em fevereiro de 1858, nas Molucas, Wallace estava de cama"
+    },
+    {
+     "antes": "com quem já trocava cartas.</p>",
+     "depois": "com quem já trocava cartas. O ensaio está assinado em Ternate, mas o diário de campo o põe naquele mês na ilha vizinha, Gilolo, hoje Halmahera.</p>"
+    },
+    {
+     "antes": "sobre o tema de <em>Darwinismo</em>.</p>",
+     "depois": "sobre o tema de <em>Darwinismo</em>. O Tribunal da História compara os textos dos dois em <a href='/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace: de quem foi a ideia da evolução?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f4b685dcb63cdf7651",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alfred-russel-wallace",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "2850f718dc3ee480a115d7ca1bffdb1ffcd4ef4c8c49a2349284a0bfdceb1c82"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "In February 1858, on the island of Ternate, Wallace was in bed",
+     "depois": "In February 1858, in the Moluccas, Wallace was in bed"
+    },
+    {
+     "antes": "with whom he was already corresponding.</p>",
+     "depois": "with whom he was already corresponding. The essay is signed at Ternate, but his field journal puts him that month on the neighbouring island of Gilolo, now Halmahera.</p>"
+    },
+    {
+     "antes": "on the subject <em>Darwinism</em>.</p>",
+     "depois": "on the subject <em>Darwinism</em>. The Court of History compares the papers of both men in <a href='/en/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin or Wallace: Whose Idea Was Evolution?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f4b685dcb63cdf7651",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alfred-russel-wallace",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "e6f1485766e79f6cab11d00314e81bcf357d012d9c2e4b786af0579151cbeeec"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En febrero de 1858, en la isla de Ternate, Wallace estaba en cama",
+     "depois": "En febrero de 1858, en las Molucas, Wallace estaba en cama"
+    },
+    {
+     "antes": "con quien ya se carteaba.</p>",
+     "depois": "con quien ya se carteaba. El ensayo está firmado en Ternate, pero su diario de campo lo sitúa ese mes en la isla vecina, Gilolo, hoy Halmahera.</p>"
+    },
+    {
+     "antes": "sobre el tema <em>El darwinismo</em>.</p>",
+     "depois": "sobre el tema <em>El darwinismo</em>. El Tribunal de la Historia compara los textos de ambos en <a href='/es/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin o Wallace: ¿de quién fue la idea de la evolución?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f4b685dcb63cdf7651",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alfred-russel-wallace",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "12366b36aed7093ca44ee4924bd99225d11c62286896c1d6d29b87261e5c52cf"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En février 1858, sur l’île de Ternate, Wallace était alité",
+     "depois": "En février 1858, aux Moluques, Wallace était alité"
+    },
+    {
+     "antes": "avec qui il correspondait déjà.</p>",
+     "depois": "avec qui il correspondait déjà. L’essai est signé de Ternate, mais son journal de terrain le place ce mois-là sur l’île voisine de Gilolo, aujourd’hui Halmahera.</p>"
+    },
+    {
+     "antes": "sur le sujet <em>Darwinisme</em>.</p>",
+     "depois": "sur le sujet <em>Darwinisme</em>. Le Tribunal de l’Histoire compare les écrits des deux hommes dans <a href='/fr/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace : à qui revient l’idée de l’évolution ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "charles-darwin",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "837b1797124742e9e20bd1af5213b95286107fc9de6072406bf9e93416843d9e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "são lidos juntos na Linnean Society de Londres.</div>",
+     "depois": "são lidos juntos na Linnean Society de Londres. A parte de cada um está no Tribunal da História, em <a href=\"/court-of-history/darwin-or-wallace-evolution\" class=\"dw-link\">Darwin ou Wallace: de quem foi a ideia da evolução?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "charles-darwin",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "7f9d17908ec776ff0ac46c35ec48bc9e5d665aeebca1e706c457b258634106d3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "are read together at the Linnean Society of London.</div>",
+     "depois": "are read together at the Linnean Society of London. What each man contributed is in the Court of History, in <a href='/en/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin or Wallace: Whose Idea Was Evolution?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "charles-darwin",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "ef4a77bf9c09e44179bfd350679272985f38ecabd930e67822525a59fd2bafd8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "se leen juntos en la Linnean Society de Londres.</div>",
+     "depois": "se leen juntos en la Linnean Society de Londres. La parte de cada uno está en el Tribunal de la Historia, en <a href='/es/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin o Wallace: ¿de quién fue la idea de la evolución?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b08393a94b1cb38e19c613f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "charles-darwin",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "28becef28c0867060fee557420f561a26d298d436bfb7a7cc0c446fc03eaf8ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "sont lus ensemble à la Linnean Society de Londres.</div>",
+     "depois": "sont lus ensemble à la Linnean Society de Londres. La part de chacun est au Tribunal de l’Histoire, dans <a href=\"/fr/court-of-history/darwin-or-wallace-evolution\" class=\"dw-link\">Darwin ou Wallace : à qui revient l’idée de l’évolution ?</a></div>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398a9e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ali-wallace",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "8a127666513cb5cbe94bbbcb71d032d8ceee6efd65a011443d3b0bbf878df413"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+     "depois": "<a href='/explorers/charles-darwin' class='dw-link'>Darwin</a>. O Tribunal da História conta o que cada um fez em <a href='/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace: de quem foi a ideia da evolução?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398a9e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ali-wallace",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "32c311de19388130c3295097539cc27b03b7deb6255a7de218e47b21e8b5fddb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='/en/explorers/charles-darwin' class='dw-link'>Darwin</a>’s.</p>",
+     "depois": "<a href='/en/explorers/charles-darwin' class='dw-link'>Darwin</a>’s. The Court of History sets out what each man did in <a href='/en/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin or Wallace: Whose Idea Was Evolution?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398a9e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ali-wallace",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6015136f1f71d2a19dba1bc5d944ad722784ff1587575d1444d650d0038be717"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='/es/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+     "depois": "<a href='/es/explorers/charles-darwin' class='dw-link'>Darwin</a>. El Tribunal de la Historia cuenta qué hizo cada uno en <a href='/es/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin o Wallace: ¿de quién fue la idea de la evolución?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398a9e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ali-wallace",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "9de669978fbee8114616ce41a9f30c1ce98e276bed71652ab2134763d67fd2ae"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<a href='/fr/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+     "depois": "<a href='/fr/explorers/charles-darwin' class='dw-link'>Darwin</a>. Le Tribunal de l’Histoire raconte ce que fit chacun dans <a href='/fr/court-of-history/darwin-or-wallace-evolution' class='dw-link'>Darwin ou Wallace : à qui revient l’idée de l’évolution ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855e35f93b80c34cea58b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "juan-sebastian-elcano",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "98cbd533ad5e26ed0cbf55575398058612707f0c86d4e08951eec4f777ba704d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": ">Volta a Sanlúcar com 18 homens",
+     "depois": ">A Victoria volta a Sanlúcar com 18 homens"
+    },
+    {
+     "antes": "Primus circumdedisti me: o primeiro que me deu a volta.</p>",
+     "depois": "Primus circumdedisti me: o primeiro que me deu a volta. Enrique, que Magalhães escravizou em Malaca, já tinha dado quase toda a volta em 1521: veja, no Tribunal da História, <a href='/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Quem completou a primeira volta ao mundo: Elcano ou Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855e35f93b80c34cea58b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "juan-sebastian-elcano",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "bd9a1afb9a5d792d3e0851debe4aa238d30fa7778e0e17ee7049aca6fe865816"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": ">Returns to Sanlúcar with 18 men",
+     "depois": ">The Victoria returns to Sanlúcar with 18 men"
+    },
+    {
+     "antes": "Primus circumdedisti me: you were the first to sail around me.</p>",
+     "depois": "Primus circumdedisti me: you were the first to sail around me. Enrique, whom Magellan enslaved in Malacca, had already covered most of the circle by 1521: see, in the Court of History, <a href='/en/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Who First Went Around the World: Elcano or Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855e35f93b80c34cea58b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "juan-sebastian-elcano",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "94e0fb965907db6e1773fe1aacfd7b851785515f6e21a1549270e2a383ef2547"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": ">Vuelve a Sanlúcar con 18 hombres",
+     "depois": ">La Victoria vuelve a Sanlúcar con 18 hombres"
+    },
+    {
+     "antes": "Primus circumdedisti me: el primero que me diste la vuelta.</p>",
+     "depois": "Primus circumdedisti me: el primero que me diste la vuelta. Enrique, a quien Magallanes esclavizó en Malaca, ya había dado casi toda la vuelta en 1521: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>¿Quién completó la primera vuelta al mundo: Elcano o Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855e35f93b80c34cea58b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "juan-sebastian-elcano",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b5f75d867eb48f76e8dd7078a806908ad3f1aafe9c155af4a14e83a1884e2042"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": ">Rentre à Sanlúcar avec 18 hommes",
+     "depois": ">La Victoria rentre à Sanlúcar avec 18 hommes"
+    },
+    {
+     "antes": "Primus circumdedisti me : tu as été le premier à faire mon tour.</p>",
+     "depois": "Primus circumdedisti me : tu as été le premier à faire mon tour. Enrique, que Magellan avait réduit en esclavage à Malacca, avait déjà fait presque tout le tour en 1521 : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Qui a bouclé le premier tour du monde : Elcano ou Enrique ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f33bc97bf13e5d216a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ferdinand-magellan",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b24478c4b5226888f4c45d20e9bea2066a059805752ce937db2be9aa4c2d056b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "com ele terminaram a viagem que ele começou.</p>",
+     "depois": "com ele terminaram a viagem que ele começou. Enrique, que ele escravizou em Malaca, já tinha dado quase toda a volta em 1521: veja, no Tribunal da História, <a href='/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Quem completou a primeira volta ao mundo: Elcano ou Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f33bc97bf13e5d216a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ferdinand-magellan",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "95cd6e7f1fc92025a8aa52ed659e2f04c24b6b100dc098fc3137fa803d61f458"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "who arrived with him finished the voyage he began.</p>",
+     "depois": "who arrived with him finished the voyage he began. Enrique, whom he enslaved in Malacca, had already covered most of the circle by 1521: see, in the Court of History, <a href='/en/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Who First Went Around the World: Elcano or Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f33bc97bf13e5d216a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ferdinand-magellan",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "89a1392a9e2ddd2647b91a90d518e0421b5e61cd5d91f27cff61274c19c0a813"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "con él terminaron el viaje que él empezó.</p>",
+     "depois": "con él terminaron el viaje que él empezó. Enrique, a quien esclavizó en Malaca, ya había dado casi toda la vuelta en 1521: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>¿Quién completó la primera vuelta al mundo: Elcano o Enrique?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b0855f33bc97bf13e5d216a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ferdinand-magellan",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "5ceb8533373773158116ef4c207de794eca2937f51a6ac3423554a97e6134ee9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "avec lui terminèrent le voyage qu’il avait commencé.</p>",
+     "depois": "avec lui terminèrent le voyage qu’il avait commencé. Enrique, qu’il avait réduit en esclavage à Malacca, avait déjà fait presque tout le tour en 1521 : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/first-around-the-world-elcano-or-enrique' class='dw-link'>Qui a bouclé le premier tour du monde : Elcano ou Enrique ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee8c03abe361cc1c8bea4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "piri-reis",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "162d623fc5b1ed2c20946f61799cfe676793fa366440579c015933ac13de52c8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "um ajuste comum nos mapas da época.</p>",
+     "depois": "um ajuste comum nos mapas da época. O Tribunal da História examina a tese em <a href='/court-of-history/piri-reis-map-antarctica' class='dw-link'>O mapa de Piri Reis mostra a Antártica?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee8c03abe361cc1c8bea4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "piri-reis",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "9793b5699ede28e19f573969139c7719c5843d9d55ed58bf5603adf148dbb6e1"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a common adjustment on maps of the time.</p>",
+     "depois": "a common adjustment on maps of the time. The Court of History examines the claim in <a href='/en/court-of-history/piri-reis-map-antarctica' class='dw-link'>Does the Piri Reis Map Show Antarctica?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee8c03abe361cc1c8bea4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "piri-reis",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "254ce2a695be7dd60224a3c1b17ecf8a6a908d2a5227bf5dc33d8f6c687d17d5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "un ajuste común en los mapas de la época.</p>",
+     "depois": "un ajuste común en los mapas de la época. El Tribunal de la Historia examina la tesis en <a href='/es/court-of-history/piri-reis-map-antarctica' class='dw-link'>¿El mapa de Piri Reis muestra la Antártida?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1ee8c03abe361cc1c8bea4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "piri-reis",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b8e7a96d386ee6878e49454234864b58329d81e76d584de32ba5fc0a77f25292"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "un ajustement courant sur les cartes de l’époque.</p>",
+     "depois": "un ajustement courant sur les cartes de l’époque. Le Tribunal de l’Histoire examine cette thèse dans <a href='/fr/court-of-history/piri-reis-map-antarctica' class='dw-link'>La carte de Piri Reis montre-t-elle l’Antarctique ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eeb7082e7fe3f352b72eb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bartolomeu-de-gusmao",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "39febeebe15c15611f38181e7644c8b58a8c77762b77d1ee831ed2e67da064e4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Nos dias seguintes vieram as tentativas bem-sucedidas, a mais lembrada em 8 de agosto de 1709, na Casa da Índia, em Lisboa: diante do rei, da rainha, da corte e do núncio, o cardeal Conti, futuro papa Inocêncio XIII, um pequeno balão de papel aquecido por uma chama subiu cerca de quatro metros. Era a prova de que o ar quente, mais leve, podia levantar um objeto.</p>",
+     "depois": "Nos dias seguintes vieram as tentativas bem-sucedidas. No dia 5, diante do rei, um pequeno balão de papel aquecido por uma chama subiu cerca de quatro metros. Era a prova de que o ar quente, mais leve, podia levantar um objeto. Outra notícia da época fala do dia 8, com subida e descida suaves. O núncio, o cardeal Conti, futuro papa Inocêncio XIII, contou as provas numa carta a Roma.</p>"
+    },
+    {
+     "antes": "É lenda: não há registro de voo tripulado dele.</p>",
+     "depois": "É lenda: não há registro de voo tripulado dele. O Tribunal da História reúne os testemunhos em <a href='/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Bartolomeu de Gusmão voou em 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eeb7082e7fe3f352b72eb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bartolomeu-de-gusmao",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "9413e06f472a2e48dd456199b862edd839b2bd7c0ca523eef240e29e432e8542"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Successful attempts followed in the next days, the best remembered on 8 August 1709 at the Casa da Índia in Lisbon: before the king, the queen, the court and the papal nuncio, Cardinal Conti, the future Pope Innocent XIII, a small paper balloon heated by a flame rose about four metres. It proved that hot, lighter air could lift an object.</p>",
+     "depois": "Successful attempts followed in the next days. On the 5th, before the king, a small paper balloon heated by a flame rose about four metres. It proved that hot, lighter air could lift an object. Another report of the time speaks of the 8th, with a gentle rise and descent. The papal nuncio, Cardinal Conti, the future Pope Innocent XIII, described the trials in a letter to Rome.</p>"
+    },
+    {
+     "antes": "A legend: there is no record of any crewed flight by him.</p>",
+     "depois": "A legend: there is no record of any crewed flight by him. The Court of History gathers the testimony in <a href='/en/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Did Bartolomeu de Gusmão Fly in 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eeb7082e7fe3f352b72eb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bartolomeu-de-gusmao",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "94cc526a76e72538af7ddc91b70f992dbd9f1f333f944b7d39fb96c6e62ce9ab"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En los días siguientes llegaron los intentos con éxito, el más recordado el 8 de agosto de 1709 en la Casa de la India, en Lisboa: ante el rey, la reina, la corte y el nuncio, el cardenal Conti, futuro papa Inocencio XIII, un pequeño globo de papel calentado por una llama subió unos cuatro metros. Era la prueba de que el aire caliente, más ligero, podía levantar un objeto.</p>",
+     "depois": "En los días siguientes llegaron los intentos con éxito. El día 5, ante el rey, un pequeño globo de papel calentado por una llama subió unos cuatro metros. Era la prueba de que el aire caliente, más ligero, podía levantar un objeto. Otra noticia de la época habla del día 8, con subida y bajada suaves. El nuncio, el cardenal Conti, futuro papa Inocencio XIII, contó las pruebas en una carta a Roma.</p>"
+    },
+    {
+     "antes": "Es leyenda: no hay registro de ningún vuelo tripulado suyo.</p>",
+     "depois": "Es leyenda: no hay registro de ningún vuelo tripulado suyo. El Tribunal de la Historia reúne los testimonios en <a href='/es/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>¿Voló Bartolomeu de Gusmão en 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eeb7082e7fe3f352b72eb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bartolomeu-de-gusmao",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "23788bac0e42c3e5705b761bea6232f13224c3f2ed42d1360f1db8cd68a74acc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Les essais réussis suivirent les jours suivants, le plus célèbre le 8 août 1709 à la Casa da Índia, à Lisbonne : devant le roi, la reine, la cour et le nonce, le cardinal Conti, futur pape Innocent XIII, un petit ballon de papier chauffé par une flamme s’éleva d’environ quatre mètres. C’était la preuve que l’air chaud, plus léger, pouvait soulever un objet.</p>",
+     "depois": "Les essais réussis suivirent les jours suivants. Le 5, devant le roi, un petit ballon de papier chauffé par une flamme s’éleva d’environ quatre mètres. C’était la preuve que l’air chaud, plus léger, pouvait soulever un objet. Un autre récit de l’époque parle du 8, avec une montée et une descente douces. Le nonce, le cardinal Conti, futur pape Innocent XIII, raconta les essais dans une lettre à Rome.</p>"
+    },
+    {
+     "antes": "C’est une légende : aucun vol habité de sa part n’est attesté.</p>",
+     "depois": "C’est une légende : aucun vol habité de sa part n’est attesté. Le Tribunal de l’Histoire réunit les témoignages dans <a href='/fr/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Bartolomeu de Gusmão a-t-il volé en 1709 ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085622262ef9042628962e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alberto-santos-dumont",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "69e579b59dcb03152bc898cc1d46d6d0bd9022155aa79470931ce4d55655fb94"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ajudaram a convencer o mundo de que o avião era real.</p>",
+     "depois": "ajudaram a convencer o mundo de que o avião era real. Quase dois séculos antes, outro brasileiro fez subir um balão de papel em Lisboa: veja, no Tribunal da História, <a href='/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Bartolomeu de Gusmão voou em 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085622262ef9042628962e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alberto-santos-dumont",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "8127cf40074ff4b10e6b2a2e7a19fedfeb19b6785ba0125146b606a1ea3046f0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "helped convince the world that the airplane was real.</p>",
+     "depois": "helped convince the world that the airplane was real. Almost two centuries earlier, another man born in Brazil sent up a paper balloon in Lisbon: see, in the Court of History, <a href='/en/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Did Bartolomeu de Gusmão Fly in 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085622262ef9042628962e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alberto-santos-dumont",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "2d229b5a27f4d763a058835f31f6fb63acce4ba6f2aa067e383183b1587ab13a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ayudaron a convencer al mundo de que el avión era real.</p>",
+     "depois": "ayudaron a convencer al mundo de que el avión era real. Casi dos siglos antes, otro brasileño hizo subir un globo de papel en Lisboa: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>¿Voló Bartolomeu de Gusmão en 1709?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085622262ef9042628962e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alberto-santos-dumont",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "5aaecc1c6d4a35fcbf9bb8e180a53abe0cf308ac84a005fe5b50bdbe86d7dd64"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "aidèrent à convaincre le monde que l’avion était réel.</p>",
+     "depois": "aidèrent à convaincre le monde que l’avion était réel. Près de deux siècles plus tôt, un autre Brésilien fit monter un ballon de papier à Lisbonne : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/did-bartolomeu-de-gusmao-fly-1709' class='dw-link'>Bartolomeu de Gusmão a-t-il volé en 1709 ?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "reinhold-messner",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "696bea65a98e1d8b7d68ee61f3f9b2fe667e405af361f159e53917f8f54874fd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à relação entre as pessoas e as montanhas.</p>",
+     "depois": "à relação entre as pessoas e as montanhas. Em 2009, num livro sobre o Cerro Torre, negou a subida que Cesare Maestri dizia ter feito em 1959: veja, no Tribunal da História, <a href='/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Cesare Maestri subiu o Cerro Torre em 1959?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "reinhold-messner",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "c71d73e753e621d6d5d22212f80dff01dbe00c078e00f82b21e29d21aab006cf"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "to the relationship between people and mountains.</p>",
+     "depois": "to the relationship between people and mountains. In 2009, in a book on Cerro Torre, he denied the ascent Cesare Maestri said he had made in 1959: see, in the Court of History, <a href='/en/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Did Cesare Maestri Climb Cerro Torre in 1959?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "reinhold-messner",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "b942f588323a5425286c79a1e60a98a989526c1a9ab6e04fc548a3c13dcf14b3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a la relación entre las personas y las montañas.</p>",
+     "depois": "a la relación entre las personas y las montañas. En 2009, en un libro sobre el Cerro Torre, negó la ascensión que Cesare Maestri decía haber hecho en 1959: véase, en el Tribunal de la Historia, <a href='/es/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>¿Subió Cesare Maestri el Cerro Torre en 1959?</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085617e3b88aa27655d351",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "reinhold-messner",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "e1719790ab339bc030f3f6456045309f753b445b97213eb61a476575c759d615"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à la relation entre les hommes et les montagnes.</p>",
+     "depois": "à la relation entre les hommes et les montagnes. En 2009, dans un livre sur le Cerro Torre, il nia l’ascension que Cesare Maestri disait avoir faite en 1959 : voir, au Tribunal de l’Histoire, <a href='/fr/court-of-history/did-maestri-climb-cerro-torre-1959' class='dw-link'>Cesare Maestri a-t-il gravi le Cerro Torre en 1959 ?</a></p>"
+    }
+   ]
+  }
+ ]
+}

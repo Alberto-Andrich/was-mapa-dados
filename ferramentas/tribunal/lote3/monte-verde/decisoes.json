@@ -1,5 +1,131 @@
 {
  "bloco": "sim",
- "trocas": {"pt": {}, "en": {}, "es": {}, "fr": {}},
- "pode_ficar": {"pt": [], "en": [], "es": [], "fr": []}
+ "trocas": {
+  "pt": {
+   "corpo": [
+    [
+     "um dos acampamentos humanos mais antigos das Américas.",
+     "um acampamento humano que mudaria a história das Américas."
+    ],
+    [
+     "Foi uma virada: se havia gente no sul do Chile há 14.500 anos, os primeiros humanos chegaram às Américas bem antes do que se pensava.",
+     "Foi uma virada: com aquela idade, os primeiros humanos teriam chegado às Américas bem antes do que se pensava."
+    ],
+    [
+     " A idade de 14.500 anos foi aceita por muitos, mas continua em debate, e novos estudos voltaram a questioná-la. Uma camada",
+     " A idade do acampamento está em disputa, e o caso vem logo abaixo. Uma camada"
+    ]
+   ],
+   "resumo": [
+    [
+     "virou uma das provas mais fortes de que havia gente nas Américas há uns 14.500 anos.",
+     "virou uma das provas mais citadas de uma chegada muito antiga às Américas. Em 2026, a idade do lugar entrou em disputa."
+    ]
+   ],
+   "procuravam-acharam": [
+    [
+     "um dos acampamentos humanos mais antigos das Américas.",
+     "um acampamento humano que mudaria a história das Américas."
+    ]
+   ]
+  },
+  "en": {
+   "corpo": [
+    [
+     "one of the oldest human camps in the Americas.",
+     "a human camp that would change the story of the Americas."
+    ],
+    [
+     "It was a turning point: if people were in southern Chile 14,500 years ago, humans reached the Americas much earlier than thought.",
+     "It was a turning point: at that age, humans would have reached the Americas much earlier than thought."
+    ],
+    [
+     " The 14,500-year age was accepted by many but is still debated, and new studies have questioned it again. A deeper",
+     " The age of the camp is in dispute, and the case is set out below. A deeper"
+    ]
+   ],
+   "resumo": [
+    [
+     "became some of the strongest evidence that people were in the Americas about 14,500 years ago.",
+     "became some of the most cited evidence of a very early arrival in the Americas. In 2026 the age of the site came into dispute."
+    ]
+   ],
+   "procuravam-acharam": [
+    [
+     "one of the oldest human camps in the Americas.",
+     "a human camp that would change the story of the Americas."
+    ]
+   ]
+  },
+  "es": {
+   "corpo": [
+    [
+     "uno de los campamentos humanos más antiguos de América.",
+     "un campamento humano que cambiaría la historia de América."
+    ],
+    [
+     "Fue un giro: si había gente en el sur de Chile hace 14.500 años, los primeros humanos llegaron a América mucho antes de lo que se pensaba.",
+     "Fue un giro: con esa edad, los primeros humanos habrían llegado a América mucho antes de lo que se pensaba."
+    ],
+    [
+     " La edad de 14.500 años fue aceptada por muchos, pero sigue en debate, y nuevos estudios han vuelto a cuestionarla. Una capa",
+     " La edad del campamento está en disputa, y el caso se explica más abajo. Una capa"
+    ]
+   ],
+   "resumo": [
+    [
+     "se convirtió en una de las pruebas más fuertes de que había gente en América hace unos 14.500 años.",
+     "se convirtió en una de las pruebas más citadas de una llegada muy antigua a América. En 2026, la edad del lugar entró en disputa."
+    ]
+   ],
+   "procuravam-acharam": [
+    [
+     "uno de los campamentos humanos más antiguos de América.",
+     "un campamento humano que cambiaría la historia de América."
+    ]
+   ]
+  },
+  "fr": {
+   "corpo": [
+    [
+     "l’un des plus anciens campements humains d’Amérique.",
+     "un campement humain qui allait changer l’histoire de l’Amérique."
+    ],
+    [
+     "Ce fut un tournant : s’il y avait des hommes dans le sud du Chili il y a 14 500 ans, les premiers humains sont arrivés en Amérique bien plus tôt qu’on ne le croyait.",
+     "Ce fut un tournant : avec cet âge, les premiers humains seraient arrivés en Amérique bien plus tôt qu’on ne le croyait."
+    ],
+    [
+     " L’âge de 14 500 ans a été accepté par beaucoup, mais il reste débattu, et de nouvelles études l’ont de nouveau remis en question. Une couche",
+     " L’âge du campement est contesté, et l’affaire est exposée plus bas. Une couche"
+    ]
+   ],
+   "resumo": [
+    [
+     "l’une des preuves les plus solides d’une présence humaine en Amérique il y a environ 14 500 ans.",
+     "l’une des preuves les plus citées d’une arrivée très ancienne en Amérique. En 2026, l’âge du site est devenu un sujet de dispute."
+    ]
+   ],
+   "procuravam-acharam": [
+    [
+     "l’un des plus anciens campements humains d’Amérique.",
+     "un campement humain qui allait changer l’histoire de l’Amérique."
+    ]
+   ]
+  }
+ },
+ "pode_ficar": {
+  "pt": [
+   "O acampamento foi datado em cerca de 14.500 anos."
+  ],
+  "en": [
+   "The camp was dated to about 14,500 years ago."
+  ],
+  "es": [
+   "El campamento se fechó en unos 14.500 años."
+  ],
+  "fr": [
+   "Le campement fut daté d’environ 14 500 ans."
+  ]
+ }
 }

@@ -1,0 +1,70 @@
+{
+ "colecao": "6b2d948b7ca861adf8e627fd",
+ "aviso": "Tribunal, lote 2: ligações de volta e correções (ferramentas/tribunal/lote2-correcoes). Casos já no ar em 27/12/2026.",
+ "itens": [
+  {
+   "id": "6b2d94bb7cea7b59bd543520",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "first-flight-santos-dumont-wright-brothers",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b86031e547221167578ebc8f70ad0dd25ef78d8cc1b4e929840c3238f7489056"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dizem que ele voou em 1901, em Connecticut.</li>",
+     "depois": "dizem que ele voou em 1901, em Connecticut. Bem antes, em 1709, um pequeno balão de ar quente subiu em Lisboa: veja <a href=\"/court-of-history/did-bartolomeu-de-gusmao-fly-1709\" class=\"dw-link\">Bartolomeu de Gusmão voou em 1709?</a></li>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543520",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "first-flight-santos-dumont-wright-brothers",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "3ea143fd801fbf6e1fddea6097afd97b82ff26581245fdba217ada73f17023e4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "say he flew in Connecticut in 1901.</li>",
+     "depois": "say he flew in Connecticut in 1901. Long before, in 1709, a small hot-air balloon rose in Lisbon: see <a href=\"/en/court-of-history/did-bartolomeu-de-gusmao-fly-1709\" class=\"dw-link\">Did Bartolomeu de Gusmão Fly in 1709?</a></li>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543520",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "first-flight-santos-dumont-wright-brothers",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "c402bb102e604968da0fdd1c5d70da1fc9be69e5909edddc4cce1630fa9dd93d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dicen que voló en 1901, en Connecticut.</li>",
+     "depois": "dicen que voló en 1901, en Connecticut. Mucho antes, en 1709, un pequeño globo de aire caliente subió en Lisboa: véase <a href=\"/es/court-of-history/did-bartolomeu-de-gusmao-fly-1709\" class=\"dw-link\">¿Voló Bartolomeu de Gusmão en 1709?</a></li>"
+    }
+   ]
+  },
+  {
+   "id": "6b2d94bb7cea7b59bd543520",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "first-flight-santos-dumont-wright-brothers",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7282f223a515182fd646c519fde9e83eeb1b2563028a8b598385dbf214d2944b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "disent qu’il vola en 1901, dans le Connecticut.</li>",
+     "depois": "disent qu’il vola en 1901, dans le Connecticut. Bien avant, en 1709, un petit ballon à air chaud s’éleva à Lisbonne : voir <a href=\"/fr/court-of-history/did-bartolomeu-de-gusmao-fly-1709\" class=\"dw-link\">Bartolomeu de Gusmão a-t-il volé en 1709 ?</a></li>"
+    }
+   ]
+  }
+ ]
+}
