@@ -1,6 +1,93 @@
 {
- "atualizado": "2026-12-27T09:06+00:00",
+ "atualizado": "2026-12-27T14:11+00:00",
  "notas": [
+  {
+   "id": "h-astrup-1895",
+   "cat": "historia",
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#12-27-1895",
+   "int": "nd",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-27T11:45:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 131 anos morria Eivind Astrup, o jovem norueguês que cruzou o norte da Groenlândia com Peary",
+     "resumo": [
+      "O explorador norueguês Eivind Astrup morreu na Noruega em 27 de dezembro de 1895, aos 24 anos.",
+      "Muito jovem, juntou-se a Robert Peary e, em 1892, os dois atravessaram de trenó o gelo do norte da Groenlândia até o fiorde Independence, mapeando uma região que nenhum europeu tinha visto. Voltou com Peary em 1893 e escreveu um livro sobre os inuítes. Mais fatos deste dia em Neste dia na aventura, da WAS."
+     ],
+     "alt": "Retrato de Eivind Astrup"
+    },
+    "en": {
+     "titulo": "131 years ago, Eivind Astrup died, the young Norwegian who crossed northern Greenland with Peary",
+     "resumo": [
+      "Norwegian explorer Eivind Astrup died in Norway on 27 December 1895, aged 24.",
+      "As a very young man he joined Robert Peary, and in 1892 the two crossed the ice of northern Greenland by sledge to Independence Fjord, mapping a region no European had seen. He returned with Peary in 1893 and wrote a book about the Inuit. More events from this day in On this day in adventure, by WAS."
+     ],
+     "alt": "Portrait of Eivind Astrup"
+    },
+    "es": {
+     "titulo": "Hace 131 años moría Eivind Astrup, el joven noruego que cruzó el norte de Groenlandia con Peary",
+     "resumo": [
+      "El explorador noruego Eivind Astrup murió en Noruega el 27 de diciembre de 1895, a los 24 años.",
+      "Muy joven se unió a Robert Peary y, en 1892, los dos cruzaron en trineo el hielo del norte de Groenlandia hasta el fiordo Independence, cartografiando una región que ningún europeo había visto. Volvió con Peary en 1893 y escribió un libro sobre los inuit. Más hechos de este día en Este día en la aventura, de la WAS."
+     ],
+     "alt": "Retrato de Eivind Astrup"
+    },
+    "fr": {
+     "titulo": "Il y a 131 ans mourait Eivind Astrup, le jeune Norvégien qui traversa le nord du Groenland avec Peary",
+     "resumo": [
+      "L’explorateur norvégien Eivind Astrup est mort en Norvège le 27 décembre 1895, à 24 ans.",
+      "Très jeune, il rejoint Robert Peary et, en 1892, tous deux traversent en traîneau la glace du nord du Groenland jusqu’au fjord Independence, cartographiant une région qu’aucun Européen n’avait vue. Il repart avec Peary en 1893 et écrit un livre sur les Inuits. D’autres faits de ce jour dans « Ce jour-là dans l’aventure », de la WAS."
+     ],
+     "alt": "Portrait d’Eivind Astrup"
+    }
+   }
+  },
+  {
+   "id": "f6a50b56c1",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-4-first-ascent-of-the-east-face-of-yaomei-feng/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-27T08:00:06+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Primeira subida da face leste do Yaomei Feng, na China, entra no top 10 de expedições de 2026",
+     "resumo": [
+      "Os chineses Kong Weijie e Xian Lin fizeram, em 14 de fevereiro, a primeira ascensão da face leste do Yaomei Feng (6.250 m), o pico mais alto do maciço Siguniang, no oeste de Sichuan. Subiram em estilo alpino, no inverno, com cerca de -30 °C no acampamento-base e -40 °C no cume, e desceram pela face sul.",
+      "O site ExplorersWeb pôs a escalada em 4º lugar na sua lista das 10 melhores expedições de 2026, destacando a exploração numa área remota por uma dupla pouco conhecida."
+     ],
+     "alt": "Imagem ilustrativa: o maciço Siguniang, em Sichuan"
+    },
+    "en": {
+     "titulo": "First ascent of Yaomei Feng’s east face, in China, makes the top 10 expeditions of 2026",
+     "resumo": [
+      "On 14 February, China’s Kong Weijie and Xian Lin made the first ascent of the east face of Yaomei Feng (6,250 m), the highest peak of the Siguniang massif in western Sichuan. They climbed alpine style in winter, with about -30 °C at base camp and -40 °C on the summit, and descended by the south face.",
+      "ExplorersWeb ranked the climb 4th in its list of the 10 best expeditions of 2026, highlighting exploration in a remote area by a little-known pair."
+     ],
+     "alt": "Illustrative image: the Siguniang massif, Sichuan"
+    },
+    "es": {
+     "titulo": "La primera ascensión de la cara este del Yaomei Feng, en China, entra en el top 10 de expediciones de 2026",
+     "resumo": [
+      "Los chinos Kong Weijie y Xian Lin hicieron el 14 de febrero la primera ascensión de la cara este del Yaomei Feng (6.250 m), el pico más alto del macizo Siguniang, en el oeste de Sichuan. Subieron en estilo alpino, en invierno, con unos -30 °C en el campo base y -40 °C en la cima, y bajaron por la cara sur.",
+      "ExplorersWeb puso la escalada en el 4.º lugar de su lista de las 10 mejores expediciones de 2026, destacando la exploración en una zona remota por una cordada poco conocida."
+     ],
+     "alt": "Imagen ilustrativa: el macizo Siguniang, en Sichuan"
+    },
+    "fr": {
+     "titulo": "La première de la face est du Yaomei Feng, en Chine, entre au top 10 des expéditions de 2026",
+     "resumo": [
+      "Le 14 février, les Chinois Kong Weijie et Xian Lin ont réussi la première ascension de la face est du Yaomei Feng (6 250 m), le plus haut sommet du massif du Siguniang, dans l’ouest du Sichuan. Ils ont grimpé en style alpin, en hiver, par environ -30 °C au camp de base et -40 °C au sommet, puis sont redescendus par la face sud.",
+      "ExplorersWeb a classé l’ascension 4e de sa liste des 10 meilleures expéditions de 2026, saluant l’exploration d’une zone reculée par une cordée peu connue."
+     ],
+     "alt": "Image d’illustration : le massif du Siguniang, au Sichuan"
+    }
+   }
+  },
   {
    "id": "ha-2026-12-27-1831",
    "cat": "historia",
@@ -169,6 +256,49 @@
    "foco": 50
   },
   {
+   "id": "3cc6f2eff8",
+   "cat": "terra",
+   "fonte": "Mongabay Brasil",
+   "link": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "pt",
+   "data": "2026-12-26T12:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Fungo é o principal suspeito do sumiço de rãs da Mata Atlântica nos anos 1970 e 1980",
+     "resumo": [
+      "Pesquisadores do Brasil e dos EUA examinaram 370 rãs de 17 espécies coletadas nos anos 1970 e 1980 na Estação Biológica de Boracéia, na Mata Atlântica paulista, e guardadas no museu Smithsonian. O fungo quitrídio (Batrachochytrium dendrobatidis, ou Bd) não apareceu nas amostras de 1978, mas estava espalhado a partir de 1983, período em que as populações despencaram.",
+      "O estudo saiu na Molecular Ecology. Visitas em 2022 e 2024 mostraram que muitas espécies se recuperaram, mas até cinco das 17 sumiram da área. Há críticos: um pesquisador da USP diz que o clima pesou mais e que o desenho do estudo não prova a causa."
+     ],
+     "alt": "Imagem ilustrativa: rã da Mata Atlântica"
+    },
+    "en": {
+     "titulo": "Fungus is the main suspect in the 1970s–80s die-off of Atlantic Forest frogs",
+     "resumo": [
+      "Researchers from Brazil and the US examined 370 frogs of 17 species collected in the 1970s and 1980s at the Boracéia Biological Station, in São Paulo’s Atlantic Forest, and kept at the Smithsonian. The chytrid fungus (Batrachochytrium dendrobatidis, or Bd) was absent from 1978 samples but widespread from 1983 on, when populations crashed.",
+      "The study appeared in Molecular Ecology. Visits in 2022 and 2024 showed that many species have recovered, but up to five of the 17 have vanished from the area. There are critics: a University of São Paulo researcher argues climate mattered more and that the design cannot prove cause."
+     ],
+     "alt": "Illustrative image: Atlantic Forest frog"
+    },
+    "es": {
+     "titulo": "Un hongo es el principal sospechoso de la desaparición de ranas del Bosque Atlántico en los años 70 y 80",
+     "resumo": [
+      "Investigadores de Brasil y EE. UU. examinaron 370 ranas de 17 especies recogidas en los años 70 y 80 en la Estación Biológica de Boracéia, en el Bosque Atlántico de São Paulo, y guardadas en el Smithsonian. El hongo quitridio (Batrachochytrium dendrobatidis, o Bd) no apareció en las muestras de 1978, pero estaba extendido desde 1983, cuando las poblaciones se desplomaron.",
+      "El estudio salió en Molecular Ecology. Visitas en 2022 y 2024 mostraron que muchas especies se recuperaron, pero hasta cinco de las 17 desaparecieron de la zona. Hay críticos: un investigador de la Universidad de São Paulo sostiene que pesó más el clima y que el diseño no prueba la causa."
+     ],
+     "alt": "Imagen ilustrativa: rana del Bosque Atlántico"
+    },
+    "fr": {
+     "titulo": "Un champignon, principal suspect de la disparition de grenouilles de la forêt atlantique dans les années 1970-80",
+     "resumo": [
+      "Des chercheurs brésiliens et américains ont examiné 370 grenouilles de 17 espèces récoltées dans les années 1970 et 1980 à la station biologique de Boracéia, dans la forêt atlantique de l’État de São Paulo, et conservées au Smithsonian. Le champignon chytride (Batrachochytrium dendrobatidis, ou Bd) était absent des échantillons de 1978 mais répandu dès 1983, quand les populations se sont effondrées.",
+      "L’étude est parue dans Molecular Ecology. Des visites en 2022 et 2024 montrent que beaucoup d’espèces se sont rétablies, mais jusqu’à cinq des 17 ont disparu du site. Il y a des critiques : un chercheur de l’université de São Paulo estime que le climat a davantage pesé et que le protocole ne prouve pas la cause."
+     ],
+     "alt": "Image d’illustration : grenouille de la forêt atlantique"
+    }
+   }
+  },
+  {
    "id": "h-lock-1961",
    "cat": "historia",
    "fonte": "WAS · Neste dia",
@@ -264,6 +394,92 @@
    "img_ilustr": true,
    "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain",
    "foco": 50
+  },
+  {
+   "id": "6a5bbe46ed",
+   "cat": "oceanos",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-26T06:29:17+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Sob o gelo do Ártico, o zooplâncton tem berçário, restaurante e abrigo de inverno",
+     "resumo": [
+      "Uma pesquisa do Instituto Alfred Wegener (AWI), da Alemanha, mostrou que os primeiros 50 metros de água sob o gelo do Oceano Ártico central abrigam uma comunidade rica de zooplâncton o ano todo, com crustáceos, krill e águas-vivas. Os dados vêm da expedição MOSAiC, iniciada em 2019, e formam a primeira série de oito meses desse ambiente, coletada com uma rede fina puxada por um robô submarino.",
+      "Na primavera, a área funciona como berçário; em agosto e setembro, como zona de alimentação; e de novembro a fevereiro, na noite polar, como refúgio, onde os animais sobrevivem com o metabolismo reduzido e as reservas de gordura. O estudo saiu na Nature Ecology and Evolution."
+     ],
+     "alt": "Imagem ilustrativa: gelo marinho no Ártico"
+    },
+    "en": {
+     "titulo": "Under Arctic ice, zooplankton find a nursery, a feeding ground and a winter refuge",
+     "resumo": [
+      "Research by Germany’s Alfred Wegener Institute (AWI) shows that the top 50 metres of water beneath the ice of the central Arctic Ocean host a rich zooplankton community all year round, with crustaceans, krill and jellyfish. The data come from the MOSAiC expedition, which began in 2019, and form the first eight-month record of this habitat, gathered with a fine net towed by an underwater robot.",
+      "In spring the zone works as a nursery; in August and September as a feeding ground; and from November to February, during the polar night, as a refuge where animals survive on slowed metabolism and fat reserves. The study appeared in Nature Ecology and Evolution."
+     ],
+     "alt": "Illustrative image: Arctic sea ice"
+    },
+    "es": {
+     "titulo": "Bajo el hielo del Ártico, el zooplancton tiene guardería, comedor y refugio invernal",
+     "resumo": [
+      "Una investigación del Instituto Alfred Wegener (AWI), de Alemania, mostró que los primeros 50 metros de agua bajo el hielo del océano Ártico central albergan una comunidad rica de zooplancton todo el año, con crustáceos, kril y medusas. Los datos vienen de la expedición MOSAiC, iniciada en 2019, y forman la primera serie de ocho meses de este ambiente, recogida con una red fina remolcada por un robot submarino.",
+      "En primavera la zona funciona como guardería; en agosto y septiembre, como zona de alimentación; y de noviembre a febrero, en la noche polar, como refugio donde los animales sobreviven con el metabolismo reducido y sus reservas de grasa. El estudio salió en Nature Ecology and Evolution."
+     ],
+     "alt": "Imagen ilustrativa: hielo marino en el Ártico"
+    },
+    "fr": {
+     "titulo": "Sous la glace arctique, le zooplancton trouve nurserie, garde-manger et refuge d’hiver",
+     "resumo": [
+      "Une étude de l’Institut Alfred Wegener (AWI), en Allemagne, montre que les 50 premiers mètres d’eau sous la glace de l’océan Arctique central abritent toute l’année une riche communauté de zooplancton : crustacés, krill et méduses. Les données proviennent de l’expédition MOSAiC, lancée en 2019, et forment la première série de huit mois sur ce milieu, récoltée avec un filet fin tiré par un robot sous-marin.",
+      "Au printemps, la zone sert de nurserie ; en août et septembre, de zone d’alimentation ; et de novembre à février, pendant la nuit polaire, de refuge où les animaux survivent grâce à un métabolisme ralenti et à leurs réserves de graisse. L’étude est parue dans Nature Ecology and Evolution."
+     ],
+     "alt": "Image d’illustration : banquise arctique"
+    }
+   }
+  },
+  {
+   "id": "4252d73cfe",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-26T04:28:36+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Flor de palmeira de 100 milhões de anos estava escondida numa pedra de museu",
+     "resumo": [
+      "Uma flor do tamanho de um grão de arroz, com cerca de 100 milhões de anos, apareceu dentro de uma rocha guardada no Museu Nacional de História Natural Smithsonian, em Washington. A pedra foi coletada há cerca de 130 anos na Formação Dakota, no atual Kansas, pelo paleobotânico Leo Lesquereux. O pesquisador Steven Manchester a achou por acaso, num exame de microtomografia feito para estudar outra flor na superfície.",
+      "Batizada de Tomlinsoniella pedicellata, a flor ficou preservada como um molde vazio na rocha. Segundo o estudo, publicado no American Journal of Botany e liderado por Bruce Tiffney (Universidade da Califórnia em Santa Bárbara), com o Jardim Botânico de Kew, é a flor de palmeira mais antiga conhecida."
+     ],
+     "alt": "Imagem ilustrativa"
+    },
+    "en": {
+     "titulo": "A 100-million-year-old palm flower was hiding inside a museum rock",
+     "resumo": [
+      "A flower the size of a grain of rice, about 100 million years old, turned up inside a rock held at the Smithsonian National Museum of Natural History in Washington. The stone was collected some 130 years ago from the Dakota Formation, in what is now Kansas, by paleobotanist Leo Lesquereux. Researcher Steven Manchester found it by chance, in a micro-CT scan made to study another flower on the surface.",
+      "Named Tomlinsoniella pedicellata, the flower survived as an empty mould in the rock. According to the study, published in the American Journal of Botany and led by Bruce Tiffney (University of California, Santa Barbara) with Kew Gardens, it is the oldest known palm flower."
+     ],
+     "alt": "Illustrative image"
+    },
+    "es": {
+     "titulo": "Una flor de palmera de 100 millones de años estaba escondida en una piedra de museo",
+     "resumo": [
+      "Una flor del tamaño de un grano de arroz, de unos 100 millones de años, apareció dentro de una roca guardada en el Museo Nacional de Historia Natural Smithsonian, en Washington. La piedra fue recogida hace unos 130 años en la Formación Dakota, en el actual Kansas, por el paleobotánico Leo Lesquereux. El investigador Steven Manchester la encontró por casualidad, en una microtomografía hecha para estudiar otra flor de la superficie.",
+      "Bautizada Tomlinsoniella pedicellata, la flor se conservó como un molde vacío en la roca. Según el estudio, publicado en el American Journal of Botany y dirigido por Bruce Tiffney (Universidad de California en Santa Bárbara) con el Jardín Botánico de Kew, es la flor de palmera más antigua conocida."
+     ],
+     "alt": "Imagen ilustrativa"
+    },
+    "fr": {
+     "titulo": "Une fleur de palmier de 100 millions d’années se cachait dans une pierre de musée",
+     "resumo": [
+      "Une fleur de la taille d’un grain de riz, vieille d’environ 100 millions d’années, est apparue à l’intérieur d’une roche conservée au Muséum national d’histoire naturelle Smithsonian, à Washington. La pierre avait été récoltée il y a environ 130 ans dans la formation de Dakota, dans l’actuel Kansas, par le paléobotaniste Leo Lesquereux. Le chercheur Steven Manchester l’a trouvée par hasard, lors d’une microtomographie destinée à étudier une autre fleur en surface.",
+      "Baptisée Tomlinsoniella pedicellata, la fleur s’est conservée sous forme de moule vide dans la roche. Selon l’étude, parue dans l’American Journal of Botany et dirigée par Bruce Tiffney (université de Californie à Santa Barbara) avec les jardins de Kew, c’est la plus ancienne fleur de palmier connue."
+     ],
+     "alt": "Image d’illustration"
+    }
+   }
   },
   {
    "id": "ha-2026-12-26-2004",
