@@ -1,0 +1,9 @@
+# Fotos do perfil de Karl Weyprecht (2026-12-27). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
+
+# karl-weyprecht, principal | Karl_Weyprecht-29208eae | Karl Weyprecht. Foto de autor desconhecido. Domínio público. | https://commons.wikimedia.org/wiki/File:Karl_Weyprecht.jpg | NÃO vista. Commons: 1.216 x 1.800, domínio público, sem autor nem data (trecho da busca). Conferir se é ele e o corte do rosto em todos os aparelhos
+Karl Weyprecht.jpg
+
+# karl-weyprecht, segunda | Julius_Payer_Nie_zur_ck-667ef281 | Nie zurück!. Pintura de Julius Payer, 1892, Museu de História Militar de Viena. Domínio público. | https://commons.wikimedia.org/wiki/File:Julius_Payer_Nie_zur%C3%BCck.jpg | NÃO vista nesta sessão. Commons: 1.209 x 876, domínio público. Já usada no perfil de Payer
+Julius Payer Nie zurück.jpg

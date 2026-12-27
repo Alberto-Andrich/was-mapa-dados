@@ -1,0 +1,72 @@
+{
+ "aviso": "Pronto para somar a ferramentas/mapa-exploradores/nascimentos.json (itens) e fichas/fichas.json. Não foi somado.",
+ "nascimentos": {
+  "slug": "karl-weyprecht",
+  "precisao": "disputado",
+  "pais": "de",
+  "lon": 8.65,
+  "lat": 49.87,
+  "ponto": "aproximado",
+  "lugar": {
+   "pt": "Darmstadt, Alemanha",
+   "en": "Darmstadt, Germany",
+   "es": "Darmstadt, Alemania",
+   "fr": "Darmstadt, Allemagne"
+  },
+  "frase": {
+   "pt": "Nasceu provavelmente em Darmstadt, Alemanha.",
+   "en": "Probably born in Darmstadt, Germany.",
+   "es": "Probablemente nació en Darmstadt, Alemania.",
+   "fr": "Né probablement à Darmstadt, Allemagne."
+  },
+  "nota": {
+   "pt": "Duas fontes dizem König, hoje Bad König, no Odenwald.",
+   "en": "Two sources say König, now Bad König, in the Odenwald.",
+   "es": "Dos fuentes dicen König, hoy Bad König, en el Odenwald.",
+   "fr": "Deux sources disent König, aujourd’hui Bad König, dans l’Odenwald."
+  },
+  "fonte": [
+   {
+    "titulo": "Neue Deutsche Biographie 28 (Frank Berger, 2024), trecho da busca",
+    "url": "https://www.deutsche-biographie.de/pnd117332895.html",
+    "diz": "8.9.1838 Darmstadt"
+   },
+   {
+    "titulo": "ADB (Friedrich Ratzel, 1897), trecho da busca",
+    "url": "https://de.wikisource.org/wiki/ADB:Weyprecht,_Karl",
+    "diz": "nascido em König im Odenwald"
+   }
+  ],
+  "consulta": "2026-12-27",
+  "confirmacao": "forte"
+ },
+ "ficha": {
+  "karl-weyprecht": {
+   "nasc_ano": 1838,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1881,
+    "aprox": false,
+    "lugar": {
+     "pt": "Michelstadt",
+     "en": "Michelstadt",
+     "es": "Michelstadt",
+     "fr": "Michelstadt"
+    },
+    "pais": {
+     "pt": "Alemanha",
+     "en": "Germany",
+     "es": "Alemania",
+     "fr": "Allemagne"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Comandou o Tegetthoff no gelo e teve a ideia do primeiro Ano Polar Internacional",
+    "en": "Commanded the Tegetthoff in the ice and had the idea for the first International Polar Year",
+    "es": "Comandó el Tegetthoff en el hielo e ideó el primer Año Polar Internacional",
+    "fr": "Commanda le Tegetthoff dans les glaces et imagina la première Année polaire internationale"
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "lote": "weyprecht-1",
+ "data": "2026-12-27",
+ "perfis": ["weyprecht"],
+ "ligar": {},
+ "lugares": {"weyprecht": {"franz-josef-land": "6b30b6bdf320c61ed94d0a9d"}},
+ "livros": {},
+ "livros_ids": {},
+ "datas": [],
+ "nome_cms": {},
+ "variantes": {"weyprecht": ["Carl Weyprecht", "Weyprecht"]},
+ "chaves": {},
+ "largura_original": {"weyprecht.main": 1216, "weyprecht.sec": 1209},
+ "notas_fotos": {
+  "weyprecht.main": "NÃO vista. Commons: 1.216 x 1.800, domínio público, sem autor nem data (trecho da busca). Conferir se é ele e o corte do rosto em todos os aparelhos",
+  "weyprecht.sec": "NÃO vista nesta sessão. Commons: 1.209 x 876, domínio público. Já usada no perfil de Payer"
+ }
+}
