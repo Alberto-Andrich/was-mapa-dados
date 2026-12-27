@@ -9,10 +9,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | machupicchu | 1 | enviado (RETORNO-1) |
 | evolucao | 1 | enviado (RETORNO-1) |
 | voltaaomundo | 2 | pronto |
-| pirireis | 2 | em conferência |
+| pirireis | 2 | pronto |
 | gusmao | 2 | em conferência |
 | cerrotorre | 2 | pronto |
-| mapavinland | 3 | escrevendo |
+| mapavinland | 3 | em conferência |
 | primeirosamericanos | 3 | escrevendo |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
 
@@ -63,3 +63,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h48: Lote 3 começou: mapavinland, escreve Q.
 - 27/12 12h53: voltaaomundo: segunda leitura feita por O, veredito PODE. Um erro de conta corrigido (Sumatra não fica mais longe de Cebu que Malaca). Entrou fonte malaia de 2009. O texto diz que ninguém anotou a versão de Enrique. A conversa principal leu o texto em português.
 - 27/12 12h53: primeirosamericanos: escreve R.
+- 27/12 13h03: pirireis: segunda leitura feita por M, veredito PODE. Três fontes fracas trocadas; corrigido: na nota do mapa, quem afastava os portugueses eram as cobras, não o calor; a Unesco inscreveu o próprio mapa, em 2017. A conversa principal leu o texto em português.
+- 27/12 13h03: mapavinland escrito por Q, monta.py OK. Confere: S.
