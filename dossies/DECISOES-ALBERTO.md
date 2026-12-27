@@ -778,3 +778,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - FEITO (27/12, 13h39): lidas todas as gravações do Instagram da WAS (13/5 a 8/12/2020). Acervo de lives em preparo. As legendas de setembro de 2020 têm dados de banco: nunca copiar.
 - PROPOSTA enviada a ele (27/12): página "O que fazemos" em cinco verbos (ferramentas/o-que-fazemos-verbos-2026-12-27/). Só entra no espelho com o sim dele.
 - DECISÕES DELE na Conta 2 C (27/12, 13h17 e 13h21): pode escrever as 6 histórias dos Sobreviventes; a acusação do Cerro Torre fica fora; os casos ficam com o tamanho que têm; a Conta 2 fará UM prompt de retorno só.
+- 27/12, 13h43: **PEDIDO: grande reportagem "Onde é o fim do mundo?"** (com interrogação): lugares mais remotos, pela distância ou pela dificuldade de chegar; muitos infográficos e comparativos, dificuldades, o que se encontra lá e a história. Pauta em ferramentas/reportagens/fim-do-mundo-2026-12-27/PAUTA.md.
