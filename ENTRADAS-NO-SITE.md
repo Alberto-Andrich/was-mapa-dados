@@ -1018,3 +1018,13 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 27/12 · Tribunal da História · O mapa de Piri Reis mostra a Antártida? · /court-of-history/piri-reis-map-antarctica · alimenta: página de entrada, home; falta: ligações de volta
 - 27/12 · Tribunal da História · Bartolomeu de Gusmão voou em 1709? · /court-of-history/did-bartolomeu-de-gusmao-fly-1709 · alimenta: página de entrada, home; falta: ligações de volta
 - 27/12 · Tribunal da História · Cesare Maestri subiu o Cerro Torre em 1959? · /court-of-history/did-maestri-climb-cerro-torre-1959 · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · O mapa de Vinland é falso? · /court-of-history/is-the-vinland-map-a-fake · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Tribunal da História · Quando chegaram os primeiros humanos à América? · /court-of-history/when-did-the-first-people-reach-the-americas · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Sobreviventes · Violet Jessop · /survivors/violet-jessop · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Sobreviventes · A deriva do Polaris · /survivors/polaris-ice-floe-drift · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Sobreviventes · Os náufragos do Wager · /survivors/hms-wager · alimenta: página de entrada, home, ligações de volta; falta: livro The Wager
+- 27/12 · Sobreviventes · O Grafton e o Invercauld · /survivors/grafton-and-invercauld · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Sobreviventes · O Karluk · /survivors/karluk-wrangel-island · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Sobreviventes · Daikokuya Kōdayū · /survivors/daikokuya-kodayu · alimenta: página de entrada, home, ligações de volta
+- 27/12 · Acervo · WASlives, as conversas de 2020 · /lives · alimenta: menu (Vídeos), O que fazemos, endereços antigos de /waslives
+- 27/12 · A WAS · O que fazemos em cinco verbos · /about/what-we-do · alimenta: menu

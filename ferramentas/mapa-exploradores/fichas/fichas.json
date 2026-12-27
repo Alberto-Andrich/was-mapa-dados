@@ -4324,6 +4324,33 @@
    "fr": "Première femme d’origine indienne dans l’espace, en 1997"
   }
  },
+ "karl-weyprecht": {
+  "nasc_ano": 1838,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1881,
+   "aprox": false,
+   "lugar": {
+    "pt": "Michelstadt",
+    "en": "Michelstadt",
+    "es": "Michelstadt",
+    "fr": "Michelstadt"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou o Tegetthoff no gelo e teve a ideia do primeiro Ano Polar Internacional",
+   "en": "Commanded the Tegetthoff in the ice and had the idea for the first International Polar Year",
+   "es": "Comandó el Tegetthoff en el hielo e ideó el primer Año Polar Internacional",
+   "fr": "Commanda le Tegetthoff dans les glaces et imagina la première Année polaire internationale"
+  }
+ },
  "keish-skookum-jim": {
   "nasc_ano": 1855,
   "nasc_aprox": true,
