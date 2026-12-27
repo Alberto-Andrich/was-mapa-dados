@@ -18,12 +18,13 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 | Juntar os 9 primeiros Encontros no molde da série, com fotos, segunda leitura e as 22 trocas do RETORNO-8 | 1 | 27/12 17h45 | `ferramentas/series/encontros/aprovados/` |
 | Gravar no site os 16 perfis de exploradores (textos, fotos e mapas prontos) | 1 | 27/12 17h50 | `ferramentas/exploradores-16-2026-12-27/` |
 | Galeria do Thistlegorm com fotos reais | 1 | 27/12 17h25 | `ferramentas/respostas-1632-2026-12-27/` |
-| Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | 27/12 17h27; lote A entregue, lote B em escrita | `ferramentas/conta2-c/encontros/` |
+| Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | 27/12 17h27; lotes A e B entregues, C e D em escrita | `ferramentas/conta2-c/encontros/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
 | Encontros, lote A: 8, 12, 13, 14, 15 e 25 (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-9.md` |
+| Encontros, lote B: 11, 16, 17, 18, 19 e 20 (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-10.md` |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
