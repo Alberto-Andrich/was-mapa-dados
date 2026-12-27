@@ -64,7 +64,7 @@
      "descricao-seo": "Em 17/8/1805, Sacagawea reconheceu o chefe Cameahwait. O que está nos diários de Lewis e Clark, o que veio depois e o que contam Agaidika e Hidatsa.",
      "quando": "17 de agosto de 1805",
      "onde": "Camp Fortunate, Montana, Estados Unidos",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
     },
     "en": {
      "name": "They sent for the interpreter. The chief was her brother",
@@ -74,7 +74,7 @@
      "descricao-seo": "On 17 August 1805 Sacagawea recognised the chief Cameahwait. What the Lewis and Clark journals say, and what the Agaidika and Hidatsa tell.",
      "quando": "17 August 1805",
      "onde": "Camp Fortunate, Montana, United States",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
     },
     "es": {
      "name": "Llamaron a la intérprete para hablar con el jefe. Era su hermano",
@@ -84,7 +84,7 @@
      "descricao-seo": "El 17 de agosto de 1805, Sacagawea reconoció al jefe Cameahwait. Lo que dicen los diarios de Lewis y Clark y lo que cuentan agaidika e hidatsa.",
      "quando": "17 de agosto de 1805",
      "onde": "Camp Fortunate, Montana, Estados Unidos",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
     },
     "fr": {
      "name": "On fit venir l’interprète pour parler au chef. C’était son frère",
@@ -94,7 +94,7 @@
      "descricao-seo": "Le 17 août 1805, Sacagawea reconnut le chef Cameahwait. Ce que disent les journaux de Lewis et Clark, et ce que racontent Agaidika et Hidatsas.",
      "quando": "17 août 1805",
      "onde": "Camp Fortunate, Montana, États-Unis",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
     }
    }
   },
@@ -112,7 +112,7 @@
      "descricao-seo": "Na Vendée Globe de 1996, Pete Goss voltou contra a tempestade para salvar Raphaël Dinelli. A cena, os dois lados e a amizade que dura 30 anos.",
      "quando": "Natal de 1996",
      "onde": "Oceano Austral, no sul do Índico",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
     },
     "en": {
      "name": "He turned back into the storm to fetch a rival",
@@ -122,7 +122,7 @@
      "descricao-seo": "In the 1996 Vendée Globe, Pete Goss turned back into a storm to save Raphaël Dinelli. The scene, both sides and a friendship of 30 years.",
      "quando": "Christmas 1996",
      "onde": "Southern Ocean, south of the Indian Ocean",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
     },
     "es": {
      "name": "Dio media vuelta en la tormenta para buscar a un rival",
@@ -132,7 +132,7 @@
      "descricao-seo": "En la Vendée Globe de 1996, Pete Goss volvió contra la tormenta para salvar a Raphaël Dinelli. La escena, los dos lados y 30 años de amistad.",
      "quando": "Navidad de 1996",
      "onde": "Océano Austral, al sur del Índico",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
     },
     "fr": {
      "name": "Il a fait demi-tour dans la tempête pour aller chercher un rival",
@@ -142,7 +142,55 @@
      "descricao-seo": "Vendée Globe 1996 : Pete Goss fait demi-tour dans la tempête pour sauver Raphaël Dinelli. La scène, les deux récits et 30 ans d’amitié.",
      "quando": "Noël 1996",
      "onde": "Océan Austral, au sud de l’océan Indien",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Eles esperavam o tempo no Ártico. Chegou um barco da Bahia",
+    "slug": "cambridge-bay-igloo-fraternidade"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Eles esperavam o tempo no Ártico. Chegou um barco da Bahia",
+     "chapeu": "Encontros · Cambridge Bay, Nunavut, Canadá",
+     "resumo": "Em agosto de 2022, um catamarã sem motor e um veleiro-escola de Salvador se encontraram numa vila do Ártico canadense.",
+     "titulo-seo": "Pandiani e Belov: o encontro em Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani e Igor Bely esperavam o vento em Cambridge Bay quando chegou o Fraternidade, de Aleixo Belov. A história de dois barcos na Passagem Noroeste.",
+     "quando": "Agosto de 2022",
+     "onde": "Cambridge Bay, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b086fe8d1c4e895ec320377_rp-hero-beto-igor-1600.webp"
+    },
+    "en": {
+     "name": "They were waiting out the weather in the Arctic. A boat from Bahia sailed in",
+     "chapeu": "Encounters · Cambridge Bay, Nunavut, Canada",
+     "resumo": "In August 2022 a catamaran with no engine and a training yacht from Salvador, Brazil, met in a village in the Canadian Arctic.",
+     "titulo-seo": "Pandiani and Belov: a meeting in Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani and Igor Bely were stuck in Cambridge Bay when Aleixo Belov’s Fraternidade came in. The story of two boats in the Northwest Passage.",
+     "quando": "August 2022",
+     "onde": "Cambridge Bay, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b086fe8d1c4e895ec320377_rp-hero-beto-igor-1600.webp"
+    },
+    "es": {
+     "name": "Esperaban buen tiempo en el Ártico. Llegó un barco de Bahía",
+     "chapeu": "Encuentros · Cambridge Bay, Nunavut, Canadá",
+     "resumo": "En agosto de 2022, un catamarán sin motor y un velero escuela de Salvador de Bahía se encontraron en un pueblo del Ártico canadiense.",
+     "titulo-seo": "Pandiani y Belov: el encuentro en Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani e Igor Bely esperaban en Cambridge Bay cuando llegó el Fraternidade, de Aleixo Belov. Historia de dos barcos en el Paso del Noroeste.",
+     "quando": "Agosto de 2022",
+     "onde": "Cambridge Bay, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b086fe8d1c4e895ec320377_rp-hero-beto-igor-1600.webp"
+    },
+    "fr": {
+     "name": "Ils attendaient une éclaircie dans l’Arctique. Un voilier de Bahia est arrivé",
+     "chapeu": "Rencontres · Cambridge Bay, Nunavut, Canada",
+     "resumo": "En août 2022, un catamaran sans moteur et un voilier-école de Salvador se sont croisés dans un village de l’Arctique canadien.",
+     "titulo-seo": "Pandiani et Belov : la rencontre de Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani et Igor Bely attendaient à Cambridge Bay quand est arrivé le Fraternidade d’Aleixo Belov. Deux bateaux dans le passage du Nord-Ouest.",
+     "quando": "Août 2022",
+     "onde": "Cambridge Bay, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b086fe8d1c4e895ec320377_rp-hero-beto-igor-1600.webp"
     }
    }
   },
@@ -160,7 +208,7 @@
      "descricao-seo": "Em 19/6/1930, Juan García, de 14 anos, e a mãe, Manuela, salvaram o piloto Henri Guillaumet nos Andes. A cena contada pelos dois lados.",
      "quando": "19 de junho de 1930",
      "onde": "Arroio Yaucha, Mendoza, Argentina",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
     },
     "en": {
      "name": "The boy thought he was a madman. He was the lost pilot",
@@ -170,7 +218,7 @@
      "descricao-seo": "On 19 June 1930 Juan García, 14, and his mother Manuela saved the pilot Henri Guillaumet in the Andes. The meeting, told from both sides.",
      "quando": "19 June 1930",
      "onde": "Yaucha stream, Mendoza, Argentina",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
     },
     "es": {
      "name": "El chico creyó que era un loco. Era el piloto perdido",
@@ -180,7 +228,7 @@
      "descricao-seo": "El 19 de junio de 1930, Juan García, de 14 años, y su madre, Manuela, salvaron al piloto Henri Guillaumet en los Andes. La escena, desde los dos lados.",
      "quando": "19 de junio de 1930",
      "onde": "Arroyo Yaucha, Mendoza, Argentina",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
     },
     "fr": {
      "name": "Le garçon le prit pour un fou. C’était le pilote perdu",
@@ -190,7 +238,55 @@
      "descricao-seo": "Le 19 juin 1930, Juan García, 14 ans, et sa mère Manuela sauvèrent le pilote Henri Guillaumet dans les Andes. La rencontre, vue des deux côtés.",
      "quando": "19 juin 1930",
      "onde": "Ruisseau Yaucha, Mendoza, Argentine",
-     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O navio era inglês. Quem falou foi o homem de Ra‘iātea",
+    "slug": "tupaia-turanganui-uawa"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O navio era inglês. Quem falou foi o homem de Ra‘iātea",
+     "chapeu": "Encontros · Tūranganui-a-Kiwa (Gisborne) e Ūawa (Tolaga Bay), Nova Zelândia",
+     "resumo": "Em 1769, um sacerdote polinésio falou na língua dele com os maori e foi entendido. Isso não impediu as mortes dos primeiros dias.",
+     "titulo-seo": "Tupaia e os maori, 1769: Gisborne e Tolaga Bay | WAS",
+     "descricao-seo": "Outubro de 1769: Tupaia desce do Endeavour e fala com os maori. As mortes de Te Maro e Te Rakau, a caverna de Ūawa e o lamento de 1773.",
+     "quando": "Outubro de 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) e Ūawa (Tolaga Bay), Nova Zelândia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "en": {
+     "name": "The ship was English. The man who spoke came from Ra‘iātea",
+     "chapeu": "Encounters · Tūranganui-a-Kiwa (Gisborne) and Ūawa (Tolaga Bay), New Zealand",
+     "resumo": "In 1769 a Polynesian priest spoke to Māori in his own tongue and was understood. It did not prevent the deaths of the first days.",
+     "titulo-seo": "Tupaia and Māori, 1769: Gisborne and Tolaga Bay | WAS",
+     "descricao-seo": "October 1769: Tupaia comes ashore from the Endeavour and speaks with Māori. The deaths of Te Maro and Te Rakau, the cave at Ūawa and the lament of 1773.",
+     "quando": "October 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) and Ūawa (Tolaga Bay), New Zealand",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "es": {
+     "name": "El barco era inglés. Quien habló fue el hombre de Ra‘iātea",
+     "chapeu": "Encuentros · Tūranganui-a-Kiwa (Gisborne) y Ūawa (Tolaga Bay), Nueva Zelanda",
+     "resumo": "En 1769, un sacerdote polinesio habló a los maoríes en su propia lengua y lo entendieron. Eso no evitó las muertes de los primeros días.",
+     "titulo-seo": "Tupaia y los maoríes, 1769: Gisborne y Tolaga Bay | WAS",
+     "descricao-seo": "Octubre de 1769: Tupaia baja del Endeavour y habla con los maoríes. Las muertes de Te Maro y Te Rakau, la cueva de Ūawa y el lamento de 1773.",
+     "quando": "Octubre de 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) y Ūawa (Tolaga Bay), Nueva Zelanda",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "fr": {
+     "name": "Le navire était anglais. Celui qui parla venait de Ra‘iātea",
+     "chapeu": "Rencontres · Tūranganui-a-Kiwa (Gisborne) et Ūawa (Tolaga Bay), Nouvelle-Zélande",
+     "resumo": "En 1769, un prêtre polynésien parla aux Maoris dans sa propre langue et fut compris. Cela n’empêcha pas les morts des premiers jours.",
+     "titulo-seo": "Tupaia et les Maoris, 1769 : Gisborne et Tolaga Bay | WAS",
+     "descricao-seo": "Octobre 1769 : Tupaia descend de l’Endeavour et parle aux Maoris. La mort de Te Maro et de Te Rakau, la grotte d’Ūawa et la complainte de 1773.",
+     "quando": "Octobre 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) et Ūawa (Tolaga Bay), Nouvelle-Zélande",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
     }
    }
   },
@@ -239,6 +335,150 @@
      "quando": "21 août 1846",
      "onde": "Abeokuta, dans l’actuel Nigeria",
      "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Ele caiu do céu no meio das batatas",
+    "slug": "gagarin-smelovka-potato-field"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Ele caiu do céu no meio das batatas",
+     "chapeu": "Encontros · Smelovka, região de Saratov, Rússia",
+     "resumo": "O primeiro humano a voltar do espaço foi recebido por uma avó e uma menina que plantavam batatas. Elas correram dele.",
+     "titulo-seo": "Gagarin e a avó do campo de batatas, 1961 | WAS",
+     "descricao-seo": "Em 12/4/1961, Yuri Gagarin pousou perto de Smelovka e assustou Anikhayat Takhtarova e a neta Rumiya. O que elas contaram e o que ficou em segredo.",
+     "quando": "12 de abril de 1961",
+     "onde": "Smelovka, região de Saratov, Rússia",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "en": {
+     "name": "He fell from the sky into the potato field",
+     "chapeu": "Encounters · Smelovka, Saratov region, Russia",
+     "resumo": "The first human to come back from space was met by a grandmother and a little girl planting potatoes. They ran from him.",
+     "titulo-seo": "Gagarin and the grandmother in the potato field, 1961 | WAS",
+     "descricao-seo": "On 12 April 1961 Yuri Gagarin landed near Smelovka and frightened Anikhayat Takhtarova and her granddaughter Rumiya. Their story, and what was kept secret.",
+     "quando": "12 April 1961",
+     "onde": "Smelovka, Saratov region, Russia",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "es": {
+     "name": "Cayó del cielo en medio de las patatas",
+     "chapeu": "Encuentros · Smelovka, región de Sarátov, Rusia",
+     "resumo": "Al primer humano que volvió del espacio lo recibieron una abuela y una niña que sembraban patatas. Salieron corriendo.",
+     "titulo-seo": "Gagarin y la abuela del campo de patatas, 1961 | WAS",
+     "descricao-seo": "El 12 de abril de 1961, Yuri Gagarin aterrizó cerca de Smelovka y asustó a Anikhayat Tajtárova y a su nieta Rumiya. Qué contaron y qué se ocultó.",
+     "quando": "12 de abril de 1961",
+     "onde": "Smelovka, región de Sarátov, Rusia",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "fr": {
+     "name": "Il tomba du ciel au milieu des pommes de terre",
+     "chapeu": "Rencontres · Smelovka, région de Saratov, Russie",
+     "resumo": "Le premier humain revenu de l’espace fut accueilli par une grand-mère et une fillette qui plantaient des pommes de terre. Elles s’enfuirent.",
+     "titulo-seo": "Gagarine et la grand-mère du champ de Smelovka, 1961 | WAS",
+     "descricao-seo": "Le 12 avril 1961, Youri Gagarine atterrit près de Smelovka et effraya Anikhaïat Takhtarova et sa petite-fille. Leur récit, et ce qui resta secret.",
+     "quando": "12 avril 1961",
+     "onde": "Smelovka, région de Saratov, Russie",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Eles se achavam em guerra. Tomaram café juntos",
+    "slug": "flinders-baudin-encounter-bay"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Eles se achavam em guerra. Tomaram café juntos",
+     "chapeu": "Encontros · Encounter Bay, sul da Austrália",
+     "resumo": "Um inglês e um francês mapeavam a mesma costa, um de cada lado. Em abril de 1802, deram de cara um com o outro.",
+     "titulo-seo": "Flinders e Baudin em Encounter Bay, 1802 | WAS",
+     "descricao-seo": "Em 8/4/1802, Matthew Flinders e Nicolas Baudin se cruzaram no sul da Austrália achando que seus países estavam em guerra. Os relatos dos dois não batem.",
+     "quando": "8 e 9 de abril de 1802",
+     "onde": "Encounter Bay, sul da Austrália",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp"
+    },
+    "en": {
+     "name": "They believed they were at war. They had breakfast together",
+     "chapeu": "Encounters · Encounter Bay, South Australia",
+     "resumo": "An Englishman and a Frenchman were charting the same coast from opposite ends. In April 1802 they came face to face.",
+     "titulo-seo": "Flinders and Baudin at Encounter Bay, 1802 | WAS",
+     "descricao-seo": "On 8 April 1802 Matthew Flinders and Nicolas Baudin met off South Australia, believing their countries were at war. Their two accounts do not agree.",
+     "quando": "8 and 9 April 1802",
+     "onde": "Encounter Bay, South Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp"
+    },
+    "es": {
+     "name": "Se creían en guerra. Desayunaron juntos",
+     "chapeu": "Encuentros · Encounter Bay, sur de Australia",
+     "resumo": "Un inglés y un francés cartografiaban la misma costa, cada uno desde un extremo. En abril de 1802 se vieron las caras.",
+     "titulo-seo": "Flinders y Baudin en Encounter Bay, 1802 | WAS",
+     "descricao-seo": "El 8 de abril de 1802, Matthew Flinders y Nicolas Baudin se cruzaron en el sur de Australia creyendo que había guerra. Sus relatos no coinciden.",
+     "quando": "8 y 9 de abril de 1802",
+     "onde": "Encounter Bay, sur de Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp"
+    },
+    "fr": {
+     "name": "Ils se croyaient en guerre. Ils prirent le petit déjeuner ensemble",
+     "chapeu": "Rencontres · Encounter Bay, Australie-Méridionale",
+     "resumo": "Un Anglais et un Français cartographiaient la même côte, chacun par un bout. En avril 1802, ils se trouvèrent face à face.",
+     "titulo-seo": "Flinders et Baudin à Encounter Bay, 1802 | WAS",
+     "descricao-seo": "Le 8 avril 1802, Matthew Flinders et Nicolas Baudin se croisent au sud de l’Australie, croyant leurs pays en guerre. Leurs récits divergent.",
+     "quando": "8 et 9 avril 1802",
+     "onde": "Encounter Bay, Australie-Méridionale",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Achou um vizinho na China. Anos depois, dormiu na casa do irmão dele",
+    "slug": "ibn-battuta-al-bushri-brothers"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Achou um vizinho na China. Anos depois, dormiu na casa do irmão dele",
+     "chapeu": "Encontros · Qanjanfu (talvez Fuzhou), China, e Sijilmasa, Marrocos",
+     "resumo": "No século 14, Ibn Battuta conta que achou na China um homem quase da sua terra. Anos depois, à beira do Saara, ficou na casa do irmão dele.",
+     "titulo-seo": "Ibn Battuta e os irmãos al-Bushri: China e Saara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tânger, achou na China um homem de Ceuta. Cinco anos depois, em Sijilmasa, hospedou-se com o irmão dele. A cena e as dúvidas sobre ela.",
+     "quando": "Por volta de 1346 e de 1351",
+     "onde": "Qanjanfu (talvez Fuzhou), China, e Sijilmasa, Marrocos",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "en": {
+     "name": "He met a neighbour in China. Years later he lodged with the man’s brother",
+     "chapeu": "Encounters · Qanjanfu (perhaps Fuzhou), China, and Sijilmasa, Morocco",
+     "resumo": "In the 14th century Ibn Battuta says he met a man from near his home town in China. Years later, by the Sahara, he stayed with his brother.",
+     "titulo-seo": "Ibn Battuta and the al-Bushri brothers: China, Sahara | WAS",
+     "descricao-seo": "Ibn Battuta, of Tangier, met a man from Ceuta in China. Five years on, in Sijilmasa, he stayed with the man’s brother. The scene, and the doubts about it.",
+     "quando": "Around 1346 and 1351",
+     "onde": "Qanjanfu (perhaps Fuzhou), China, and Sijilmasa, Morocco",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "es": {
+     "name": "Encontró a un vecino en China. Años después durmió en casa de su hermano",
+     "chapeu": "Encuentros · Qanjanfu (quizá Fuzhou), China, y Sijilmasa, Marruecos",
+     "resumo": "En el siglo XIV, Ibn Battuta cuenta que halló en China a un hombre de cerca de su tierra. Años después, junto al Sáhara, se alojó con su hermano.",
+     "titulo-seo": "Ibn Battuta y los hermanos al-Bushri: China y Sáhara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tánger, encontró en China a un hombre de Ceuta. Cinco años después, en Sijilmasa, se alojó con su hermano. La escena y sus dudas.",
+     "quando": "Hacia 1346 y 1351",
+     "onde": "Qanjanfu (quizá Fuzhou), China, y Sijilmasa, Marruecos",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
+    },
+    "fr": {
+     "name": "Il retrouva un voisin en Chine. Des années après, il logea chez son frère",
+     "chapeu": "Rencontres · Qanjanfu (peut-être Fuzhou), Chine, et Sijilmassa, Maroc",
+     "resumo": "Au XIVe siècle, Ibn Battuta dit avoir croisé en Chine un homme presque de chez lui. Des années plus tard, au bord du Sahara, il logea chez son frère.",
+     "titulo-seo": "Ibn Battuta et les frères al-Bushri : Chine et Sahara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tanger, croisa en Chine un homme de Ceuta. Cinq ans plus tard, à Sijilmassa, il logea chez son frère. La scène, et les doutes.",
+     "quando": "Vers 1346 et 1351",
+     "onde": "Qanjanfu (peut-être Fuzhou), Chine, et Sijilmassa, Maroc",
+     "foto-de-compartilhamento-worker": "FALTA A FOTO"
     }
    }
   }

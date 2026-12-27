@@ -58,7 +58,7 @@ De volta a Mendoza, continuou pobre. Vendia facas e peças de couro numa praça 
 
 Morreu em dezembro de 2011, aos 95 anos, e foi enterrado em San Carlos. Em 2024, os deputados de Mendoza aprovaram dar o nome dele a um trecho da estrada da laguna. Não achamos o voto do Senado. Em janeiro de 2026, a reserva anunciou uma trilha até a casa dele.
 
-> **O que os relatos não combinam.** A mãe é Manuela na ata da polícia citada pelo Mendoza Today, numa foto do Musée Air France e no Diario UNO de 2022. O jornal Los Andes escreve María, e o próprio Diario UNO já escreveu Micaela. Juan conta que achou o homem sozinho e fugiu; no relato do piloto, a mulher aparece primeiro. Do relato do piloto, só achamos uma tradução em espanhol, sem o original. Juan diz que buscou Guillaumet a cavalo; o piloto diz que foi ela. A idade do menino vai de 14 a 15 anos, e a caminhada, de cinco a seis dias.
+> **Onde os relatos não combinam.** A mãe é Manuela na ata da polícia citada pelo Mendoza Today, numa foto do Musée Air France e no Diario UNO de 2022. O jornal Los Andes escreve María, e o próprio Diario UNO já escreveu Micaela. Juan conta que achou o homem sozinho e fugiu; no relato do piloto, a mulher aparece primeiro. Do relato do piloto, só achamos uma tradução em espanhol, sem o original. Juan diz que buscou Guillaumet a cavalo; o piloto diz que foi ela. A idade do menino vai de 14 a 15 anos, e a caminhada, de cinco a seis dias.
 
 ---
 
@@ -76,7 +76,7 @@ Juan left home at four in the morning to find his father, who was out hunting. W
 
 Juan knew that an aeroplane had come down in the mountains, but he did not make the connection. He was frightened and ran. The man ran after him.
 
-At home the boy warned his mother: a madman was coming down the stream. She said it might be the missing pilot, and told her son to go back. He would not go alone. They went together.
+At home the boy warned his mother: a madman was coming along the stream. She said it might be the missing pilot, and told her son to go back. He would not go alone. They went together.
 
 Mother and son came along one bank. The man came along the other, shouting in Spanish they could barely understand. Juan crossed on horseback to fetch him. That is how he told it as an old man.
 
@@ -148,7 +148,7 @@ Ella se lo explicó más tarde: también pensó que estaba loco. Pero había vis
 
 Los García vivían en el puesto Cerro Negro, una casa de criadores en la montaña. Manuela cuidaba las cabras. Su marido cazaba. Un blog de historia de la región da su nombre: Luis de Jesús García.
 
-Guillaumet no sabía montar, contó Juan, y estaba tan cansado que casi se cae al agua. Manuela ayudó a llevarlo adentro. El relato del piloto dice que ella encendió el fuego, le calentó los pies y le dio leche de cabra con caña, y después mate. Juan recordaba que el hombre se durmió allí mismo, en la mesa.
+Guillaumet no sabía montar, contó Juan, y estaba tan cansado que casi se cae al agua. Manuela ayudó a llevarlo adentro. El relato del piloto dice que ella encendió el fuego, le calentó los pies y le dio leche de cabra con aguardiente, y después mate. Juan recordaba que el hombre se durmió allí mismo, en la mesa.
 
 El chico volvió a la montaña a llamar a su padre. Llegaron cerca de las diez de la noche. Cuando oyó de dónde venía el extranjero, el marido de Manuela dijo que era imposible. Luego llevó la noticia a la policía.
 
@@ -164,9 +164,9 @@ Juan se fue a vivir a la ciudad de Mendoza, formó una familia y se hizo artesan
 
 De vuelta en Mendoza siguió siendo pobre. Vendía cuchillos y piezas de cuero en una plaza de la ciudad. Una crónica local dice que Francia le pagó una pensión durante algunos años y después dejó de hacerlo.
 
-Murió en diciembre de 2011, a los 95 años, y lo enterraron en San Carlos. En 2024, los diputados de Mendoza aprobaron dar su nombre a un tramo del camino a la laguna. No encontramos el voto del Senado. En enero de 2026, la reserva anunció un sendero hasta su casa.
+Murió en diciembre de 2011, a los 95 años, y lo enterraron en San Carlos. En 2024, los diputados de Mendoza aprobaron dar su nombre a un tramo del camino a la laguna. No encontramos la votación del Senado. En enero de 2026, la reserva anunció un sendero hasta su casa.
 
-> **En qué no coinciden los relatos.** La madre es Manuela en el acta policial que cita Mendoza Today, en una foto del Musée Air France y en Diario UNO de 2022. Los Andes escribe María, y el propio Diario UNO escribió una vez Micaela. Juan cuenta que encontró al hombre estando solo y huyó; en el relato del piloto, la mujer aparece primero. De ese relato solo hallamos una traducción al español, no el original. Juan dice que fue él quien buscó a Guillaumet a caballo; el piloto dice que fue ella. La edad del chico va de 14 a 15 años, y la caminata, de cinco a seis días.
+> **En qué no coinciden los relatos.** La madre es Manuela en el acta policial que cita Mendoza Today, en una foto del Musée Air France y en Diario UNO de 2022. Los Andes escribe María, y el propio Diario UNO escribió una vez Micaela. Juan cuenta que encontró al hombre estando solo y huyó; en el relato del piloto, la mujer aparece primero. De ese relato solo hallamos una traducción al español, no el original. Juan dice que fue él quien cruzó a caballo a buscar a Guillaumet; el piloto dice que fue ella. La edad del chico va de 14 a 15 años, y la caminata, de cinco a seis días.
 
 ---
 
@@ -184,7 +184,7 @@ Juan quitta la maison à quatre heures du matin pour rejoindre son père, parti 
 
 Juan savait qu’un avion était tombé dans la Cordillère, mais il ne fit pas le rapprochement. Il eut peur et s’enfuit. L’homme courut derrière lui.
 
-À la maison, le garçon prévint sa mère : un fou descendait le long du ruisseau. Elle répondit que c’était peut-être le pilote perdu et renvoya son fils là-bas. Il refusa d’y aller seul. Ils partirent tous les deux.
+À la maison, le garçon prévint sa mère : un fou arrivait le long du ruisseau. Elle répondit que c’était peut-être le pilote perdu et renvoya son fils là-bas. Il refusa d’y aller seul. Ils partirent tous les deux.
 
 La mère et le fils arrivèrent par une rive. L’homme venait par l’autre et criait dans un espagnol difficile à comprendre. Juan traversa à cheval pour aller le chercher. C’est ainsi qu’il le raconta, devenu vieux.
 
@@ -220,7 +220,7 @@ De retour à Mendoza, il resta pauvre. Il vendait des couteaux et des objets en 
 
 Il est mort en décembre 2011, à 95 ans, et repose à San Carlos. En 2024, les députés de Mendoza ont voté pour donner son nom à une partie de la route de la lagune. Nous n’avons pas trouvé le vote du Sénat. En janvier 2026, la réserve a annoncé un sentier jusqu’à sa maison.
 
-> **Là où les récits divergent.** La mère s’appelle Manuela dans le procès-verbal cité par Mendoza Today, sur une photo du Musée Air France et dans Diario UNO en 2022. Le journal Los Andes écrit María, et Diario UNO lui-même a écrit un jour Micaela. Juan dit qu’il était seul quand il vit l’homme, et qu’il s’enfuit ; dans le récit du pilote, la femme apparaît la première. De ce récit, nous n’avons trouvé qu’une traduction en espagnol, pas l’original. Juan dit avoir cherché Guillaumet à cheval ; le pilote dit que ce fut elle. L’âge du garçon va de 14 à 15 ans, et la marche, de cinq à six jours.
+> **Là où les récits divergent.** La mère s’appelle Manuela dans le procès-verbal cité par Mendoza Today, sur une photo du Musée Air France et dans Diario UNO en 2022. Le journal Los Andes écrit María, et Diario UNO lui-même a écrit un jour Micaela. Juan dit qu’il était seul quand il vit l’homme, et qu’il s’enfuit ; dans le récit du pilote, la femme apparaît la première. De ce récit, nous n’avons trouvé qu’une traduction en espagnol, pas l’original. Juan dit être allé chercher Guillaumet à cheval ; le pilote dit que ce fut elle. L’âge du garçon va de 14 à 15 ans, et la marche, de cinq à six jours.
 
 ---
 
@@ -251,8 +251,8 @@ Il est mort en décembre 2011, à 95 ans, et repose à San Carlos. En 2024, les 
 
 ## Imagens
 
-- **PEDIR** File:Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg: a laguna e o vulcão Maipo, 2.112 x 1.344, CC BY-SA 3.0 na página do Commons (lida em busca). Falta o nome do autor: vem no resultado.
+- **TEMOS** File:Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg: a laguna e o vulcão Maipo, 2.112 x 1.344, de rodoluca, CC BY-SA 3.0. Vista: vulcão à esquerda, laguna no centro.
 - **PEDIR** File:Volcan Maipo et sa Lagune.JPG, 2.816 x 1.584, de Fortunat, 2/2008: reserva.
-- **PEDIR** File:Potez 25 2 (MAE).JPG, 3.872 x 2.592, de Duch.seb, CC BY-SA 3.0: um Potez 25 no Musée de l’Air, com a estrutura à mostra. Segunda foto.
+- **TEMOS** File:Potez 25 2 (MAE).JPG, 3.872 x 2.592, de Duch.seb, CC BY-SA 3.0: um Potez 25 no Musée de l’Air, com a estrutura à mostra. Segunda foto.
 - **TEMOS** v1/leves/6b06f207bc3fefa44328fa8e_guillaumet-retrato-960.webp: retrato de Guillaumet, já no perfil dele. Conferir ali o crédito antes de repetir.
 - **NÃO USAR** A foto de Manuela é do Musée Air France: pedir licença ao museu. Seria a melhor imagem da página.

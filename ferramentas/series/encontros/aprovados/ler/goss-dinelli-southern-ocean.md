@@ -56,7 +56,7 @@ Dinelli diz que aqueles dias a bordo foram difíceis, mas formidáveis, e que al
 
 Dinelli voltou a largar na Vendée Globe três vezes. Em 2024, foi apresentado como chefe da construção do Climate Impulse, o avião a hidrogênio de [Bertrand Piccard](/explorers/bertrand-piccard). Em julho de 2026, trinta anos depois, os dois correram de novo no mesmo barco, na Drheam Cup, na França. Ficaram em segundo na classe.
 
-> **O que os relatos não combinam.** Dinelli disse em 2012 que o barco virou em 23 de dezembro; outras fontes põem a virada ou o pedido de socorro no dia de Natal. O resgate foi às 23h40 do dia 26 pela hora de Greenwich, já dia 27 naquele mar. Goss fala em 160 milhas de distância; o arquivo da regata, em 150. Dinelli conta doze horas de busca; o Cruising Club of America, vinte. E a viagem até Hobart durou dez dias para Goss e quinze para Dinelli; pelos jornais da época, foram doze. Na mesma regata, dias depois, os Orion acharam também [Tony Bullimore](/survivors/tony-bullimore).
+> **Onde os relatos não combinam.** Dinelli disse em 2012 que o barco virou em 23 de dezembro; outras fontes põem a virada ou o pedido de socorro no dia de Natal. O resgate foi às 23h40 do dia 26 pela hora de Greenwich, já dia 27 naquele mar. Goss fala em 160 milhas de distância; o arquivo da regata, em 150. Dinelli conta doze horas de busca; o Cruising Club of America, vinte. E a viagem até Hobart durou dez dias para Goss e quinze para Dinelli; pelos jornais da época, foram doze. Na mesma regata, dias depois, os Orion acharam também [Tony Bullimore](/survivors/tony-bullimore).
 
 ---
 
@@ -92,7 +92,7 @@ Goss was 34 and a former Royal Marine. He had sold his house and gone into debt 
 
 When the distress call came he was about 160 nautical miles from Dinelli, fighting the same storm. The wind was pushing him away from the Frenchman. Going back meant sailing into it. The race organisers asked for help, and Goss turned his boat around. First he sent his wife a fax. It might have been the last.
 
-It took about two days, and the waves knocked Aqua Quorum down again and again. He still had some 70 miles to go when the aircraft came up on the radio. Goss remembers asking how many people were involved in the rescue. The answer was: “It’s you!”
+It took about two days, and the waves knocked Aqua Quorum down several times. He still had some 70 miles to go when the aircraft came up on the radio. Goss remembers asking how many people were involved in the rescue. The answer was: “It’s you!”
 
 That was not quite true. There were the men in the Orion. A year later, at a boat show, Goss met the pilot and the navigator. They told him what they had seen from above: a figure climbing into the raft, and the boat vanishing beneath it. We have not found their names in any source.
 
@@ -108,7 +108,7 @@ Dinelli says those days on board were hard but wonderful, and that the friendshi
 
 Dinelli started the Vendée Globe three more times. In 2024 he was presented as head of construction of Climate Impulse, the hydrogen aircraft of [Bertrand Piccard](/explorers/bertrand-piccard). In July 2026, thirty years on, the two men raced on the same boat again, in the Drheam Cup in France. They came second in their class.
 
-> **Where the accounts differ.** In 2012 Dinelli said his boat went over on 23 December; other sources put the capsize or the distress call on Christmas Day. The rescue came at 11.40 pm on the 26th by Greenwich time, already the 27th in those waters. Goss gives the distance as 160 miles, the race archive as 150. Dinelli speaks of a twelve-hour search, the Cruising Club of America of twenty. And the passage to Hobart took ten days for Goss and fifteen for Dinelli; going by the newspapers of the time, it was twelve. In the same race, days later, Orions also found [Tony Bullimore](/survivors/tony-bullimore).
+> **Where the accounts differ.** In 2012 Dinelli said his boat went over on 23 December; other sources put the capsize or the distress call on Christmas Day. The rescue came at 11:40 pm on the 26th by Greenwich time, already the 27th in those waters. Goss gives the distance as 160 miles, the race archive as 150. Dinelli speaks of a twelve-hour search, the Cruising Club of America of twenty. And the passage to Hobart took ten days for Goss and fifteen for Dinelli; going by the newspapers of the time, it was twelve. In the same race, days later, Orions also found [Tony Bullimore](/survivors/tony-bullimore).
 
 ---
 
@@ -144,7 +144,7 @@ Goss tenía 34 años y había sido infante de marina. Vendió su casa y se endeu
 
 Cuando llegó la llamada de socorro, estaba a unas 160 millas náuticas de Dinelli, casi 300 kilómetros, y luchaba con la misma tormenta. El viento lo empujaba lejos del francés. Volver era navegar en contra. La dirección de la regata pidió ayuda, y Goss dio la vuelta. Antes le mandó un fax a su mujer. Podía ser el último.
 
-Tardó cerca de dos días, y las olas tumbaron el Aqua Quorum varias veces. Le faltaban todavía unas 70 millas cuando la radio trajo la voz del avión. Goss recuerda que preguntó cuánta gente participaba en el rescate. La respuesta fue: “¡Eres tú!”
+Tardó cerca de dos días, y las olas tumbaron el Aqua Quorum varias veces. Le faltaban todavía unas 70 millas cuando la radio trajo la voz del avión. Goss recuerda que preguntó cuánta gente participaba en el rescate. La respuesta fue: “¡Eres tú!”.
 
 No era del todo así. Estaban los hombres del Orion. Un año después, en un salón náutico, Goss conoció al piloto y al navegante. Le contaron lo que habían visto desde arriba: una figura que subía a la balsa y el barco que desaparecía debajo. No encontramos sus nombres en ninguna fuente.
 
@@ -160,7 +160,7 @@ Dinelli dice que aquellos días a bordo fueron difíciles, pero formidables, y q
 
 Dinelli volvió a tomar la salida de la Vendée Globe tres veces. En 2024 lo presentaron como jefe de construcción del Climate Impulse, el avión de hidrógeno de [Bertrand Piccard](/explorers/bertrand-piccard). En julio de 2026, treinta años después, los dos corrieron otra vez en el mismo barco, en la Drheam Cup, en Francia. Quedaron segundos en su clase.
 
-> **En qué no coinciden los relatos.** Dinelli dijo en 2012 que el barco volcó el 23 de diciembre; otras fuentes sitúan el vuelco o la llamada de socorro el día de Navidad. El rescate fue a las 23.40 del día 26, hora de Greenwich, ya día 27 en aquellas aguas. Goss habla de 160 millas de distancia; el archivo de la regata, de 150. Dinelli cuenta doce horas de búsqueda; el Cruising Club of America, veinte. Y el viaje a Hobart duró diez días para Goss y quince para Dinelli; según la prensa de la época, fueron doce. En la misma regata, días después, los Orion encontraron también a [Tony Bullimore](/survivors/tony-bullimore).
+> **En qué no coinciden los relatos.** Dinelli dijo en 2012 que el barco volcó el 23 de diciembre; otras fuentes sitúan el vuelco o la llamada de socorro el día de Navidad. El rescate fue a las 23:40 del día 26, hora de Greenwich, ya día 27 en aquellas aguas. Goss habla de 160 millas de distancia; el archivo de la regata, de 150. Dinelli cuenta doce horas de búsqueda; el Cruising Club of America, veinte. Y el viaje a Hobart duró diez días para Goss y quince para Dinelli; según la prensa de la época, fueron doce. En la misma regata, días después, los Orion encontraron también a [Tony Bullimore](/survivors/tony-bullimore).
 
 ---
 
@@ -176,7 +176,7 @@ Raphaël Dinelli était seul dans un radeau de survie. Son bateau, Algimouss, av
 
 ### Un radeau entre les vagues
 
-Goss amena son voilier contre le radeau. Dinelli saisit le bout et, à la force de leurs quatre bras, il monta sur le pont.
+Goss amena son voilier contre le radeau. Dinelli saisit le bout et, grâce à leurs efforts à tous deux, monta sur le pont.
 
 Dans le livre qu’il a écrit plus tard, Goss raconte qu’il retourna l’homme et vit deux yeux très enflammés. De la combinaison de survie sortit un faible merci. Dinelli ne pouvait pas marcher. Goss le tira par les chevilles jusqu’à un coin abrité et le déshabilla là. Ensuite seulement, il le fit entrer. Il prépara du thé sucré dans un bidon de cycliste. Les mains du Français étaient gelées et ne servaient plus à rien. Goss l’aida à tenir le bidon.
 
@@ -246,6 +246,6 @@ Dinelli a repris le départ du Vendée Globe trois fois. En 2024, il a été pr�
 
 ## Imagens
 
-- **PEDIR** File:AP-3 Orion with bomb bay doors open 2010.jpg: Orion da Força Aérea australiana, com o compartimento aberto. Autor Jason B, 3.888 x 2.592. O nome apareceu na busca; ver a licença no resultado. É o avião modernizado, de 2010, e a legenda diz isso.
-- **PEDIR** File:Dinelli-skipper.jpg: Dinelli na largada de 2008. Foto de Bpat85, enviada por quem a fez; não é de imprensa. Só entra se o Alberto quiser.
+- **TEMOS** File:AP-3 Orion with bomb bay doors open 2010.jpg: Orion da Força Aérea australiana, com o compartimento aberto. Autor Jason B, 3.888 x 2.592. CC BY 2.0. Vista: avião inteiro, sem corte. É o avião modernizado, de 2010, e a legenda diz isso.
+- **PEDIR** File:Dinelli-skipper.jpg: Dinelli na largada de 2008. Foto de Bpat85, enviada por quem a fez; domínio público no Commons. Fica fora até o Alberto responder.
 - **NÃO USAR** As fotos do resgate são da AFP e da Força Aérea, vendidas pela Getty.

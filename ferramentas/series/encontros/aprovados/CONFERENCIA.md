@@ -1,5 +1,5 @@
 # Conferência dos 4 textos aprovados (27/12/2026)
-**Como.** Só por busca (sem abrir páginas). A busca mostra trechos das páginas: "palavra por palavra" quer dizer que li a frase no trecho. O resto dos fatos vem das duas leituras da Conta 2 C, com as páginas abertas. **Ninguém leu ainda o inglês, o espanhol e o francês além de quem escreveu.**
+**Como.** Só por busca (sem abrir páginas). A busca mostra trechos das páginas: "palavra por palavra" quer dizer que li a frase no trecho. O resto dos fatos vem das duas leituras da Conta 2 C, com as páginas abertas. A segunda leitura das 4 línguas, por outra pessoa, está no fim.
 
 ## O que estava aberto no RETORNO-7
 | Ponto | Resultado | O que fiz |
@@ -32,8 +32,34 @@ Visita de Frédéric d'Agay a Juan em 1999; ajuda de Porto Novo no cerco de Abak
 ## O que entrou e o Alberto ainda não viu
 Rose Ann Abrahamson; Virginie Glory; resultado de 2026; trilha até a casa de Juan; Lagos e o mercado; Obatalá e os reis de Oyo (no quadro, como coisa de biografias atuais).
 
-## Para a segunda leitura
-1. Espanhol, francês e inglês por outra pessoa.
-2. Mapa: dois pontos são **aproximados** (o resgate de Dinelli e a longitude de Cerro Negro). Osogun está no ponto de Iseyin. As coordenadas de cidades são gerais.
-3. `../dados/p6.py` ainda tem "María": se alguém rodar `montar_lista.py`, a correção da LISTA some.
-4. Nos textos do outro assistente, os nomes das fontes estão em português e apareceriam assim nas 4 línguas. Aqui usei nomes neutros.
+## Ainda aberto nestes 4
+1. Mapa: dois pontos são **aproximados** (o resgate de Dinelli e a longitude de Cerro Negro). Osogun está no ponto de Iseyin.
+2. `../dados/p6.py` ainda tem "María": se alguém rodar `montar_lista.py`, a correção da LISTA some.
+
+# Segunda leitura (27/12/2026), por quem não escreveu
+Só por busca, nos trechos que ela mostra. Onde está "Conta 2 C", foi a outra conta que abriu a página (`ferramentas/conta2-c/encontros/leitura/`).
+
+## Os 4 aprovados
+- **Sacagawea.** "Uns 30 anos mais velho" era forte: as fontes dão 1758 ou 1767 para Charbonneau. Virou "de 20 a 30". O texto dizia que não achamos o nome do sobrinho; a tradição de Wyoming o chama de Bazil, e entrou. Smoked Lodge adotou Cameahwait **como irmão** (National Park Service).
+- **Quadros, português:** "O que os relatos não combinam" virou "Onde os relatos não combinam".
+- **Inglês:** "The horse did not please", "until hunger won", "coming down the stream", "again and again" e "slaves" (virou "enslaved people").
+- **Espanhol:** "caña" (na Espanha é outra coisa) virou "aguardiente"; "voto del Senado", "votación"; ponto depois das aspas; "bautizado como".
+- **Francês:** "avoir cherché" dizia "procurou" e era "foi buscar"; "leurs quatre bras" não estava na fonte; "les noms que disait la grand-mère".
+- **Confirmados por busca:** "It's you!", piloto e navegador; segundo lugar na Drheam Cup; Legião de Honra em Le Bourget e morte aos 95; 12 mil moradores e 187 cativos; fala de Bulls Eye.
+- **Fotos:** Russell, Laguna e Orion abertas e boas, com autor e licença. Potez vista, fica de segunda foto. Dinelli-skipper fica fora até o Alberto responder.
+
+## Os 5 novos
+As 22 trocas da Conta 2 C entraram, quatro delas com ajuste meu, marcado com *.
+- **Cambridge Bay.** Pond Inlet no lugar das ilhas Carey (confirmado por busca no Mar Sem Fim e na ExplorersWeb). Os dois barcos saíram de Gjoa Haven em 25/8 e Igor pediu a correção em 4/8 (só Conta 2 C). * Segundo encontro: aconteceu, lugar a confirmar. "Glaçon" é cubo de gelo; "summer was over" virou "was ending".
+- **Gagarin.** * Visita de 1965 com o lado da avó: séria, "Levem-me para casa!", o choro (confirmado nas duas reportagens do MK). * A fala do livro saiu; ficou a que Rumiya contou. O capacete tirado sozinho saiu. O bezerro ficou, com fonte secundária (IFLScience cita Gagarin). Rumiya morreu em 6/2021 (Rossiyskaya Gazeta). Em 2021 ela contou que foi a avó quem disse o nome Rita: entrou no quadro. O Ansar.ru apareceu na busca e conta o encontro de 1965: fica. Belvoronart saiu.
+- **Flinders.** "Levadas à força", e a editora que diz "como escravas". Baudin não elogiou o trabalho: apresentou cumprimentos (confirmado no diário). Francês: "petit déjeuner". Espanhol: "camarote". History Today saiu.
+- **Tupaia.** Ele também atirou (só Conta 2 C). De dois a quatro pescadores mortos. Os três rapazes têm nome: a grafia é a do relato de Rongowhakaata, e Mackay e Banks trazem os mesmos nomes em outra. * Quem falou das crianças: Mackay diz que foi Te Kani, o artigo de 2012 fala em guia sem nome; o texto diz "o que Polack ouviu ali". Anne McGuire mudou de lugar no texto, para não contar a morte antes da hora. O tangi é só Conta 2 C.
+- **Ibn Battuta.** O homem não pergunta, comenta. Perdeu "quase tudo". Cantão saiu. "Under his own steam" e "siguió andando" saíram.
+- **Todos.** Fontes com nome neutro. Aspas e números do espanhol iguais aos dos outros.
+
+## Segue em dúvida
+- O dia dos dois encontros de Pandiani e Belov e o lugar do segundo.
+- O pedido citava "Jonas Socci" na reunião. Os créditos do filme, a imprensa e o nosso perfil dizem **Alexandre Socci**: ficou Alexandre.
+- Te Rakau ou Te Rākau: as fontes se dividem.
+- Coordenadas gerais de cidade: Fuzhou, Tânger, Ceuta e Pond Inlet.
+- O `confere.py` pedia 500 palavras sem contar o quadro. Flinders tem 494 e Ibn Battuta, 432. Passei a contar o quadro no mínimo, em vez de encher o texto.

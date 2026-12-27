@@ -30,9 +30,9 @@ Os Agaidika, o povo de Cameahwait, guardam outra imagem. Rose Ann Abrahamson, de
 
 Sacagawea tinha cerca de 17 anos naquele dia. Por volta de 1800, guerreiros Hidatsa atacaram o grupo dela perto de Three Forks. Lewis anotou os mortos: quatro homens, quatro mulheres e vários meninos. As outras mulheres e meninas e quatro meninos foram levados como prisioneiros. Rozina George, também Agaidika e da família, conta que a mãe dela morreu no ataque.
 
-Entre 1800 e 1804, Charbonneau a comprou, com outra cativa shoshone. Era uns 30 anos mais velho. Os diários a tratam como mulher dele. Nada do que lemos registra a vontade dela. Três dias antes do reencontro, Charbonneau bateu nela, e Clark o repreendeu.
+Entre 1800 e 1804, Charbonneau a comprou, com outra cativa shoshone. Era de 20 a 30 anos mais velho, conforme a fonte. Os diários a tratam como mulher dele. Nada do que lemos registra a vontade dela. Três dias antes do reencontro, Charbonneau bateu nela, e Clark o repreendeu.
 
-Os Hidatsa contam outra vida. Bulls Eye, que a chamava de avó, falou em 1923: “Ela não era shoshone. Era hidatsa.” O pai era Smoked Lodge, e o irmão, Cherry Necklace. O erro, disse ele, veio do intérprete. A Nação Mandan, Hidatsa e Arikara acrescenta que Smoked Lodge adotou Cameahwait. Por isso ela o chamaria de irmão.
+Os Hidatsa contam outra vida. Bulls Eye, que a chamava de avó, falou em 1923: “Ela não era shoshone. Era hidatsa.” O pai era Smoked Lodge, e o irmão, Cherry Necklace. O erro, disse ele, veio do intérprete. A Nação Mandan, Hidatsa e Arikara acrescenta que Smoked Lodge adotou Cameahwait como irmão. Viria daí o jeito de ela o chamar.
 
 ### O chefe de um povo com fome
 
@@ -42,7 +42,7 @@ Ainda tinham cavalos, mas queriam armas de fogo, que os espanhóis não vendiam.
 
 ### Os cavalos passaram, a fome ficou
 
-Depois da reunião, conta Biddle, Sacagawea soube que quase toda a família tinha morrido. Restavam dois irmãos, um deles ausente, e o filho pequeno da irmã mais velha. Ela adotou o menino na hora. Não achamos o nome dele nem o que lhe aconteceu.
+Depois da reunião, conta Biddle, Sacagawea soube que quase toda a família tinha morrido. Restavam dois irmãos, um deles ausente, e o filho pequeno da irmã mais velha. Ela adotou o menino na hora. Biddle não diz o nome dele. Uma tradição de Wyoming o chama de Bazil.
 
 Oito dias depois, ela soube que o chefe ia descer o Missouri com o povo e deixar para trás os americanos e a bagagem. Contou a Charbonneau, que só à tarde avisou Lewis. Cobrado, Cameahwait ficou calado. Depois admitiu o erro: tinha visto sua gente com fome. Desfez a ordem.
 
@@ -52,7 +52,7 @@ Ela seguiu viagem. Nenhum dos capitães escreveu por quê. Para Rozina George, f
 
 Para os editores dos diários, ela morreu provavelmente em 1812, com cerca de 25 anos. Em 1907, os Agaidika foram retirados à força do vale do Lemhi e levados para Fort Hall.
 
-> **O que os relatos não combinam.** Lewis, no dia, destaca o reencontro das duas mulheres. O abraço dos irmãos só aparece em Biddle. Irmão de sangue, dizem Rozina George e Rose Ann Abrahamson; por adoção, diz a Nação Mandan, Hidatsa e Arikara. Em shoshone, irmão e primo são a mesma palavra. Os Hidatsa dizem que ela morreu em 1869; uma tradição de Wyoming, em 1884. O nome também muda: Sacajawea para os Agaidika, que leem nele “o fardo que ela carrega”; Sakakawea para os Hidatsa.
+> **Onde os relatos não combinam.** Lewis, no dia, destaca o reencontro das duas mulheres. O abraço dos irmãos só aparece em Biddle. Irmão de sangue, dizem Rozina George e Rose Ann Abrahamson; por adoção, diz a Nação Mandan, Hidatsa e Arikara. Em shoshone, irmão e primo são a mesma palavra. Os Hidatsa dizem que ela morreu em 1869; uma tradição de Wyoming, em 1884. O nome também muda: Sacajawea para os Agaidika, que leem nele “o fardo que ela carrega”; Sakakawea para os Hidatsa.
 
 ---
 
@@ -78,9 +78,9 @@ The Agaidika, Cameahwait’s people, keep another picture. Rose Ann Abrahamson, 
 
 Sacagawea was about 17 that day. Around 1800, Hidatsa warriors had attacked her group near Three Forks. Lewis wrote down the dead: four men, four women and several boys. The other women and girls and four boys were taken prisoner. Rozina George, who is also Agaidika and a relative, says Sacagawea’s mother died in the attack.
 
-Between 1800 and 1804 Charbonneau bought her, along with another Shoshone captive. He was some 30 years older. The journals call her his wife. Nothing we have read records what she wanted. Three days before the reunion Charbonneau hit her, and Clark reprimanded him.
+Between 1800 and 1804 Charbonneau bought her, along with another Shoshone captive. He was 20 to 30 years older, depending on the source. The journals call her his wife. Nothing we have read records what she wanted. Three days before the reunion Charbonneau hit her, and Clark reprimanded him.
 
-The Hidatsa tell a different life. Bulls Eye, who called her his grandmother, spoke in 1923: she “was not a Shoshoni. She was a Hidatsa.” Her father was Smoked Lodge and her brother Cherry Necklace. The mistake, he said, came from the interpreter. The Mandan, Hidatsa and Arikara Nation adds that Smoked Lodge adopted Cameahwait. That would be why she called him brother.
+The Hidatsa tell a different life. Bulls Eye, who called her his grandmother, spoke in 1923: she “was not a Shoshoni. She was a Hidatsa.” Her father was Smoked Lodge and her brother Cherry Necklace. The mistake, he said, came from the interpreter. The Mandan, Hidatsa and Arikara Nation adds that Smoked Lodge adopted Cameahwait as a brother. That would be why she called him one too.
 
 ### The chief of a hungry people
 
@@ -90,7 +90,7 @@ They still had horses, but they wanted guns, which the Spanish would not sell th
 
 ### The horses went, the hunger stayed
 
-After the meeting, Biddle says, Sacagawea learned that most of her family were dead. Two brothers were left, one of them away, and the small son of her eldest sister. She adopted the boy on the spot. We have found neither his name nor what became of him.
+After the meeting, Biddle says, Sacagawea learned that most of her family were dead. Two brothers were left, one of them away, and the small son of her eldest sister. She adopted the boy on the spot. Biddle does not name him. A Wyoming tradition calls him Bazil.
 
 Eight days later she heard that the chief was about to go down the Missouri with his people, which would strand the Americans and their baggage. She told Charbonneau, who only mentioned it to Lewis that afternoon. Challenged, Cameahwait said nothing for a while. Then he admitted he had been wrong: he had seen his people hungry. He withdrew the order.
 
@@ -126,9 +126,9 @@ Los agaidika, el pueblo de Cameahwait, guardan otra imagen. Rose Ann Abrahamson,
 
 Sacagawea tenía unos 17 años aquel día. Hacia 1800, guerreros hidatsa atacaron a su grupo cerca de Three Forks. Lewis anotó los muertos: cuatro hombres, cuatro mujeres y varios niños. A las demás mujeres y niñas y a cuatro niños se los llevaron prisioneros. Rozina George, también agaidika y de la familia, cuenta que la madre murió en el ataque.
 
-Entre 1800 y 1804, Charbonneau la compró, junto con otra cautiva shoshone. Era unos 30 años mayor. Los diarios la tratan como su mujer. Nada de lo que leímos registra lo que ella quería. Tres días antes del reencuentro, Charbonneau le pegó, y Clark lo reprendió.
+Entre 1800 y 1804, Charbonneau la compró, junto con otra cautiva shoshone. Era de 20 a 30 años mayor, según la fuente. Los diarios la tratan como su mujer. Nada de lo que leímos registra lo que ella quería. Tres días antes del reencuentro, Charbonneau le pegó, y Clark lo reprendió.
 
-Los hidatsa cuentan otra vida. Bulls Eye, que la llamaba abuela, habló en 1923: “No era shoshone. Era hidatsa.” El padre era Smoked Lodge, y el hermano, Cherry Necklace. El error, dijo, vino del intérprete. La Nación Mandan, Hidatsa y Arikara añade que Smoked Lodge adoptó a Cameahwait. Por eso ella lo llamaría hermano.
+Los hidatsa cuentan otra vida. Bulls Eye, que la llamaba abuela, habló en 1923: “No era shoshone. Era hidatsa”. El padre era Smoked Lodge, y el hermano, Cherry Necklace. El error, dijo, vino del intérprete. La Nación Mandan, Hidatsa y Arikara añade que Smoked Lodge adoptó a Cameahwait como hermano. De ahí vendría que ella lo llamara así.
 
 ### El jefe de un pueblo con hambre
 
@@ -138,7 +138,7 @@ Aún tenían caballos, pero querían armas de fuego, que los españoles no les v
 
 ### Los caballos pasaron, el hambre se quedó
 
-Después de la reunión, cuenta Biddle, Sacagawea supo que casi toda su familia había muerto. Quedaban dos hermanos, uno de ellos ausente, y el hijo pequeño de su hermana mayor. Ella adoptó al niño en el acto. No encontramos su nombre ni qué fue de él.
+Después de la reunión, cuenta Biddle, Sacagawea supo que casi toda su familia había muerto. Quedaban dos hermanos, uno de ellos ausente, y el hijo pequeño de su hermana mayor. Ella adoptó al niño en el acto. Biddle no dice su nombre. Una tradición de Wyoming lo llama Bazil.
 
 Ocho días después, supo que el jefe iba a bajar por el Misuri con su gente y dejar atrás a los estadounidenses y su equipaje. Se lo dijo a Charbonneau, que no avisó a Lewis hasta la tarde. Cuando le pidieron cuentas, Cameahwait guardó silencio. Luego admitió el error: había visto a su gente con hambre. Anuló la orden.
 
@@ -174,9 +174,9 @@ Les Agaidika, le peuple de Cameahwait, gardent une autre image. Rose Ann Abraham
 
 Sacagawea avait environ 17 ans ce jour-là. Vers 1800, des guerriers hidatsas avaient attaqué son groupe près de Three Forks. Lewis nota les morts : quatre hommes, quatre femmes et plusieurs garçons. Les autres femmes et filles et quatre garçons furent faits prisonniers. Rozina George, agaidika elle aussi et de la famille, raconte que sa mère mourut dans l’attaque.
 
-Entre 1800 et 1804, Charbonneau l’acheta, avec une autre captive shoshone. Il avait une trentaine d’années de plus qu’elle. Les journaux la disent sa femme. Rien de ce que nous avons lu ne dit ce qu’elle voulait. Trois jours avant les retrouvailles, Charbonneau la frappa, et Clark le réprimanda.
+Entre 1800 et 1804, Charbonneau l’acheta, avec une autre captive shoshone. Il avait de 20 à 30 ans de plus qu’elle, selon les sources. Les journaux la disent sa femme. Rien de ce que nous avons lu ne dit ce qu’elle voulait. Trois jours avant les retrouvailles, Charbonneau la frappa, et Clark le réprimanda.
 
-Les Hidatsas racontent une autre vie. Bulls Eye, qui l’appelait sa grand-mère, parla en 1923 : « Elle n’était pas shoshone. Elle était hidatsa. » Son père était Smoked Lodge, et son frère, Cherry Necklace. L’erreur, dit-il, venait de l’interprète. La Nation mandan, hidatsa et arikara ajoute que Smoked Lodge avait adopté Cameahwait. C’est pour cela qu’elle l’aurait appelé frère.
+Les Hidatsas racontent une autre vie. Bulls Eye, qui l’appelait sa grand-mère, parla en 1923 : « Elle n’était pas shoshone. Elle était hidatsa. » Son père était Smoked Lodge, et son frère, Cherry Necklace. L’erreur, dit-il, venait de l’interprète. La Nation mandan, hidatsa et arikara ajoute que Smoked Lodge avait adopté Cameahwait comme frère. De là viendrait qu’elle l’appelait ainsi.
 
 ### Le chef d’un peuple qui avait faim
 
@@ -186,7 +186,7 @@ Il leur restait des chevaux, mais ils voulaient des fusils, que les Espagnols re
 
 ### Les chevaux sont passés, la faim est restée
 
-Après la réunion, raconte Biddle, Sacagawea apprit que presque toute sa famille était morte. Il restait deux frères, dont un absent, et le petit garçon de sa sœur aînée. Elle adopta l’enfant sur-le-champ. Nous n’avons trouvé ni son nom ni ce qu’il est devenu.
+Après la réunion, raconte Biddle, Sacagawea apprit que presque toute sa famille était morte. Il restait deux frères, dont un absent, et le petit garçon de sa sœur aînée. Elle adopta l’enfant sur-le-champ. Biddle ne le nomme pas. Une tradition du Wyoming l’appelle Bazil.
 
 Huit jours plus tard, elle apprit que le chef allait descendre le Missouri avec les siens et laisser derrière lui les Américains et leurs bagages. Elle le dit à Charbonneau, qui n’en parla à Lewis que l’après-midi. Mis en cause, Cameahwait se tut. Puis il reconnut son tort : il avait vu les siens souffrir de la faim. Il annula l’ordre.
 
@@ -218,6 +218,9 @@ Selon les éditeurs des journaux, elle est sans doute morte en 1812, à environ 
 | [Bitterroot Star (2023)](https://bitterrootstar.com/2023/07/a-thank-you-long-overdue/) | Abrahamson: os dois tinham os mesmos pais |
 | [Bulls Eye, lewis-clark.org](https://lewis-clark.org/people/sacagawea/the-hidatsa-story-of-sakakawea/) | voz Hidatsa; a fala |
 | [MHA Nation (2023)](https://www.mhanation.com/wp-content/uploads/2026/03/October2023WestSegmentNews.pdf) | a data da fala: 29 de maio de 1923 |
+| [Oregon Encyclopedia](https://www.oregonencyclopedia.org/articles/charbonneau_toussaint/) | Charbonneau nascido em 1767 |
+| [National Park Service, Toussaint Charbonneau](https://webarchive.library.unt.edu/eot2008/20090115034219/http://www.nps.gov/jeff/historyculture/toussaint-charbonneau.htm) | Charbonneau nascido por volta de 1758 |
+| [lewis-clark.org, Sacagawea’s Death](https://lewis-clark.org/people/sacagawea/sacagaweas-death/) | tradição de Wyoming: o sobrinho Bazil |
 | [National Park Service](https://www.nps.gov/articles/000/mandan-hidatsa-and-arikara-histories-of-sacagawea.htm) | adoção de Cameahwait; 1869 |
 
 ## Pontos para o mapa da WAS
@@ -230,6 +233,6 @@ Selon les éditeurs des journaux, elle est sans doute morte en 1812, à environ 
 
 ## Imagens
 
-- **PEDIR** File:Lewis and Clark Reach Shoshone Camp Led by Sacajawea.jpg: óleo de Charles M. Russell, 1918, Gilcrease Museum. Domínio público na página do Commons (lida em busca). É a cena desta página, imaginada 113 anos depois. Primeira escolha para a abertura.
+- **TEMOS** File:Lewis and Clark Reach Shoshone Camp Led by Sacajawea.jpg: óleo de Charles M. Russell, 1918, Gilcrease Museum. Domínio público na página do Commons (lida em busca). É a cena desta página, imaginada 113 anos depois. Primeira escolha para a abertura.
 - **TEMOS** v1/leves-h/Lewis_and_Clark_at_Three_Forks_by_Edgar_S__Paxson__1912-2927c719-1600.webp: Three Forks, de E. S. Paxson, 1912. Vista: 1.115 x 500, York, Lewis, Clark e Sacagawea. Reserva; já aparece no perfil.
 - **TEMOS** v1/leves-h/lewis-clark-russell-1600.webp: Lower Columbia, de Russell, 1905. Vista. É outro lugar e outro mês: só com legenda clara.

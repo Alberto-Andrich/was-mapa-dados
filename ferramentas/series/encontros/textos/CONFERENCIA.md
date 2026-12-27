@@ -1,4 +1,5 @@
 # Conferência dos textos de Encontros (27/12/2026)
+**Versão antiga. Os 5 textos passaram para `../aprovados/historias/`, já corrigidos. Mexer só lá.**
 Cinco textos, em português, inglês, espanhol e francês. Nada foi publicado.
 
 **Onde está cada coisa.** Texto em `historias/*.py`; versão para ler em `ler/*.md`, gerada por `python3 -B ferramentas/series/encontros/textos/confere.py`. O programa confere tamanho, ligações, quatro partes, blocos iguais nas línguas, travessão, citação curta e se a imagem existe. Limites: título 65, descrição 160, cartão 160. O bloco `n` é "O que ainda se discute"; o bloco `c`, só em Cambridge Bay, é o quadro da casa.

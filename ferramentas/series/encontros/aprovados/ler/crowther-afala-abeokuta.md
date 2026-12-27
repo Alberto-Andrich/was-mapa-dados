@@ -54,7 +54,7 @@ Em 5 de fevereiro de 1848, Afala foi batizada Hannah. O filho tinha traduzido o 
 
 Osogun foi refundada em 1912 por Papa Alabi Olakoilo, contou o chefe local Bola Bambi a um jornal nigeriano, em 2007. Os repórteres viram ali o lugar da casa da família de Ajayi.
 
-> **O que os relatos não combinam.** No diário, Crowther diz que a mãe veio com “meu irmão”; Sarah Tucker, em 1854, fala em meio-irmão. Para Tucker, foi ele quem libertou as irmãs; para F. Deaville Walker, em 1930, foram os maridos. Crowther dá 12 mil moradores a Osogun; o Dicionário de Biografia Cristã Africana, uns 3 mil. Biografias de hoje dizem que Afala descendia dos reis de Oyo e servia ao orixá Obatalá; nos textos do filho que lemos, isso não aparece. Os nomes do irmão e das irmãs, não achamos. Antes de pensar em ir a Abeokuta, leia o aviso do nosso [guia da Nigéria](/destinations/nigeria).
+> **Onde os relatos não combinam.** No diário, Crowther diz que a mãe veio com “meu irmão”; Sarah Tucker, em 1854, fala em meio-irmão. Para Tucker, foi ele quem libertou as irmãs; para F. Deaville Walker, em 1930, foram os maridos. Crowther dá 12 mil moradores a Osogun; o Dicionário de Biografia Cristã Africana, uns 3 mil. Biografias de hoje dizem que Afala descendia dos reis de Oyo e servia ao orixá Obatalá; nos textos do filho que lemos, isso não aparece. Os nomes do irmão e das irmãs, não achamos. Antes de pensar em ir a Abeokuta, leia o aviso do nosso [guia da Nigéria](/destinations/nigeria).
 
 ---
 
@@ -80,7 +80,7 @@ Of what Afala felt, we have only what her son wrote.
 
 Early in 1821 the family was preparing the morning meal in Osogun when word of the attack spread. The town had 12,000 people, by Crowther’s reckoning. It held out for three or four hours.
 
-He describes an armed force: mostly Muslims from Oyo, Yoruba like himself, with Fula men and slaves who had run from their owners. They lived by selling people to the Spanish and the Portuguese. They lassoed those who ran by the neck. They took Afala, Ajayi, two of his sisters, one of them about ten months old, and a cousin. His father had come back from the fighting to tell them to flee. He died later, in another battle.
+He describes an armed force: mostly Muslims from Oyo, Yoruba like himself, with Fula men and enslaved people who had run from their owners. They lived by selling people to the Spanish and the Portuguese. They lassoed those who ran by the neck. They took Afala, Ajayi, two of his sisters, one of them about ten months old, and a cousin. His father had come back from the fighting to tell them to flee. He died later, in another battle.
 
 When the captives were shared out, Afala and the baby went one way. Ajayi and his other sister went the other. Later the half-brother won freedom for the mother and sisters and took them to Abaka. They looked for Ajayi for two or three years.
 
@@ -88,7 +88,7 @@ One day Afala was walking to market with her elder daughter when both were kidna
 
 ### Ajayi, traded for a horse
 
-Ajayi was about 13. In Iseyin the leader of the raiders traded him for a horse. The horse did not please, and the boy was sent back. In Dada he saw his mother and the baby again and lived near them for some three months. One night he was chained up with other captives. At first cockcrow they led him past what he thought was his mother’s house. He did not dare speak.
+Ajayi was about 13. In Iseyin the leader of the raiders traded him for a horse. The horse did not suit him, and the boy was sent back. In Dada he saw his mother and the baby again and lived near them for some three months. One night he was chained up with other captives. At first cockcrow they led him past what he thought was his mother’s house. He did not dare speak.
 
 He was sold again and again, once for tobacco and rum. In despair, he tried to take his own life. In Lagos a Portuguese trader bought him. The ship was the Esperança Feliz, “Happy Hope”, according to the records of the court that judged her capture. She carried 187 enslaved people and was bound for Brazil. In April 1822 two British warships took her. Of those who had been with him, 102 died when another vessel went down in a storm.
 
@@ -96,7 +96,7 @@ In Sierra Leone he was free. He learned to read and was baptised Samuel Crowther
 
 ### The war was not over yet
 
-His sisters came with their children, stayed a while and went home to Abaka. Afala stayed with him. Months later, armed men from Abeokuta, the city that had taken him in, attacked Abaka. Some chiefs in Abeokuta profited from the slave trade. The siege lasted four months, until hunger won. “Another town is swept off from the face of the earth!” wrote the missionary Henry Townsend. He blamed the war chiefs, and Brazilian traders too.
+His sisters came with their children, stayed a while and went home to Abaka. Afala stayed with him. Months later, armed men from Abeokuta, the city that had taken him in, attacked Abaka. Some chiefs in Abeokuta profited from the slave trade. The siege lasted four months, until famine set in. “Another town is swept off from the face of the earth!” wrote the missionary Henry Townsend. He blamed the war chiefs, and Brazilian traders too.
 
 Crowther had the lines of captives watched. Among them were his brother, wounded, his two sisters and their children, close to starving. He paid 150 dollars for the freedom of them all.
 
@@ -120,7 +120,7 @@ Cuando llegó el recado, la familia no lo creyó. Ajayi estaba vivo y había lle
 
 ### Los nombres que usaba la abuela
 
-[Samuel Ajayi Crowther](/explorers/samuel-ajayi-crowther) contó la escena en su diario. Su madre tembló al verlo: “No podía creer lo que veían sus ojos.” Los dos se aferraron y se quedaron mirándose, callados. Las lágrimas bajaban por la cara delgada de ella. Se juntó gente alrededor.
+[Samuel Ajayi Crowther](/explorers/samuel-ajayi-crowther) contó la escena en su diario. Su madre tembló al verlo: “No podía creer lo que veían sus ojos”. Los dos se aferraron y se quedaron mirándose, callados. Las lágrimas bajaban por la cara delgada de ella. Se juntó gente alrededor.
 
 Todavía temblando, ella le tomó la mano y lo llamó por sus nombres de infancia, los que usaba la abuela. La abuela había muerto en la esclavitud. Hablaron poco. Se quedaron sentados, mirándose de vez en cuando.
 
@@ -142,15 +142,15 @@ Ajayi tenía unos 13 años. En Iseyin, el jefe de los captores lo cambió por un
 
 Lo vendieron otras veces, una de ellas por tabaco y ron. En su desesperación, intentó quitarse la vida. En Lagos lo compró un portugués. El barco era el Esperança Feliz, según los registros del tribunal que juzgó la captura. Llevaba 187 personas esclavizadas e iba a Brasil. En abril de 1822, dos buques de guerra británicos lo apresaron. De sus compañeros, 102 murieron cuando otro barco se hundió en una tormenta.
 
-En Sierra Leona quedó libre. Aprendió a leer y fue bautizado Samuel Crowther. En 1837 escribió que ya no esperaba ver a su madre en este mundo. En 1843 se hizo sacerdote anglicano. La pista de su madre se la dio un tío, Shano, capturado cuando buscaba a su sobrino.
+En Sierra Leona quedó libre. Aprendió a leer y fue bautizado como Samuel Crowther. En 1837 escribió que ya no esperaba ver a su madre en este mundo. En 1843 se hizo sacerdote anglicano. La pista de su madre se la dio un tío, Shano, capturado cuando buscaba a su sobrino.
 
 ### La guerra no había terminado
 
-Las hermanas vinieron con sus hijos, visitaron a Crowther y volvieron a Abaka. Afala se quedó con él. Meses después, hombres armados de Abeokuta, la ciudad que lo acogía, atacaron Abaka. Algunos jefes de Abeokuta se lucraban con la trata. El cerco duró cuatro meses, hasta el hambre. “¡Otra ciudad ha sido borrada de la faz de la tierra!”, escribió el misionero Henry Townsend. Culpó a los jefes de guerra y también a comerciantes brasileños.
+Las hermanas vinieron con sus hijos, visitaron a Crowther y volvieron a Abaka. Afala se quedó con él. Meses después, hombres armados de Abeokuta, la ciudad que lo acogía, atacaron Abaka. Algunos jefes de Abeokuta se lucraban con la trata. El cerco duró cuatro meses, hasta que llegó el hambre. “¡Otra ciudad ha sido borrada de la faz de la tierra!”, escribió el misionero Henry Townsend. Culpó a los jefes de guerra y también a comerciantes brasileños.
 
 Crowther mandó vigilar las filas de cautivos. Entre ellos estaban su hermano, herido, sus dos hermanas y los hijos de ellas, casi muertos de hambre. Pagó 150 dólares por la libertad de todos.
 
-El 5 de febrero de 1848, Afala fue bautizada Hannah. Su hijo había traducido el rito al yoruba. En 1864, él fue el primer obispo anglicano africano. Ya anciana, en Lagos, ella no quiso vestir a la europea y le gustaba sentarse en el mercado, cuenta el biógrafo Jesse Page. Murió en 1883, a los 97 años.
+El 5 de febrero de 1848, Afala fue bautizada como Hannah. Su hijo había traducido el rito al yoruba. En 1864, él fue el primer obispo anglicano africano. Ya anciana, en Lagos, ella no quiso vestir a la europea y le gustaba sentarse en el mercado, cuenta el biógrafo Jesse Page. Murió en 1883, a los 97 años.
 
 Osogun volvió a fundarse en 1912 por obra de Papa Alabi Olakoilo, contó el jefe local Bola Bambi a un diario nigeriano en 2007. Los reporteros vieron allí el lugar de la casa de la familia de Ajayi.
 
@@ -168,11 +168,11 @@ Osogun volvió a fundarse en 1912 por obra de Papa Alabi Olakoilo, contó el jef
 
 Quand le message arriva, la famille n’y crut pas. Ajayi était vivant, et il était à Abeokuta. Afala alla voir quand même. Un demi-frère d’Ajayi l’accompagna. Le 21 août 1846, elle le trouva.
 
-### Les noms que disait la grand-mère
+### Les noms que lui donnait sa grand-mère
 
 [Samuel Ajayi Crowther](/explorers/samuel-ajayi-crowther) a raconté la scène dans son journal. Sa mère trembla en le voyant : « Elle n’en croyait pas ses propres yeux. » Ils s’agrippèrent l’un à l’autre et se regardèrent, sans un mot. Les larmes coulaient sur le visage amaigri d’Afala. Des gens s’attroupèrent.
 
-Tremblant encore, elle lui tint la main et l’appela par ses noms d’enfance, ceux que disait sa grand-mère. La grand-mère était morte en esclavage. Ils parlèrent peu. Ils restèrent assis, à se regarder de temps en temps.
+Tremblant encore, elle lui tint la main et l’appela par ses noms d’enfance, ceux que lui donnait sa grand-mère. La grand-mère était morte en esclavage. Ils parlèrent peu. Ils restèrent assis, à se regarder de temps en temps.
 
 De ce qu’Afala a ressenti, nous n’avons que ce que son fils a écrit.
 
@@ -239,5 +239,5 @@ Osogun fut refondée en 1912 par Papa Alabi Olakoilo, a raconté le chef local B
 
 - **TEMOS** v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp: Crowther, no alto e ao centro, com missionários em Keston, 1873. Autor desconhecido, domínio público. Vista: 1.600 x 971. É a abertura.
 - **TEMOS** v1/leves-h/Bishop_Samuel_Ajayi_Crowther-b743a559-1600.webp: retrato gravado, do livro de Jesse Page, 1888. Domínio público. Vertical: segunda foto, sem cortar o rosto.
-- **PEDIR** Olumo Rock e Abeokuta no Commons: a busca só mostrou arquivos pequenos.
+- **PEDIR** segunda foto, se um dia houver: File:New Olumo Rock, Abeokuta.jpg, de ‘Yemi King, CC BY-SA 4.0, 3.456 x 2.304.
 - **NÃO EXISTE** Imagem de Afala: não se conhece nenhuma. A legenda diz isso.
