@@ -108,6 +108,9 @@ Nevava na noite da separação (Tyson). O Dictionary of Canadian Biography credi
 ### O que não abriu
 As páginas do Commons pela ferramenta de leitura; abriram no navegador. Nada mais foi recusado. Passou das 25 páginas, contando as partes do livro de Tyson.
 
+### Complemento da conversa principal (27/12/2026)
+O Alberto autorizou a foto do grupo, com as crianças (27/12, 14h08). Virou a abertura; o retrato do casal e a gravura de Suersaq ficaram de reserva. A página do Commons e a imagem foram abertas: McKenney & Parsons, 1873, Library and Archives Canada, 1600 x 813, domínio público no país de origem e nos Estados Unidos. O Commons só diz "SS Polaris crew". Que é o grupo da deriva vem da imagem: dez homens da expedição, entre eles um negro, como o cozinheiro William Jackson, e quatro adultos inuítes com crianças, em volta de um bote.
+
 ## kodayu: PODE
 Segunda leitura em 27/12/2026, por quem não escreveu. As páginas foram lidas por ferramenta que devolve resumo, às vezes de cópia guardada; as duas do Commons, no navegador.
 

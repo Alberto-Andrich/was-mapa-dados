@@ -40,6 +40,22 @@ Gerado por confere.py. A Conta 1 baixa e sobe. Nenhuma foto foi baixada aqui.
 `/survivors/polaris-ice-floe-drift`
 
 ### abertura
+- Arquivo: `SS Polaris crew.jpg`
+- Página: https://commons.wikimedia.org/wiki/File:SS_Polaris_crew.jpg
+- Autor: McKenney & Parsons, 1873 (Library and Archives Canada)
+- Licença: domínio público
+- Tamanho: 1600 x 813
+- Vista: True
+- Legenda pt: O grupo da deriva num estúdio, em 1873, o ano do resgate. Foto: McKenney &amp; Parsons (Library and Archives Canada), domínio público, via
+- Legenda en: The people of the drift in a studio in 1873, the year of their rescue. Photo: McKenney &amp; Parsons (Library and Archives Canada), public domain, via
+- Legenda es: El grupo de la deriva en un estudio, en 1873, el año del rescate. Foto: McKenney &amp; Parsons (Library and Archives Canada), dominio público, vía
+- Legenda fr: Le groupe de la dérive dans un studio, en 1873, l’année du sauvetage. Photo : McKenney &amp; Parsons (Library and Archives Canada), domaine public, via
+- Alt pt: Retrato antigo em estúdio: homens de terno em volta de um bote, onde estão sentadas duas famílias inuítes com crianças; nas bordas, desenhos de um navio e de gelo
+- Alt en: Old studio portrait: men in suits around a small boat in which two Inuit families sit with their children; ice and a ship are drawn around the edges
+- Alt es: Retrato antiguo de estudio: hombres con traje alrededor de un bote donde están sentadas dos familias inuit con niños; en los bordes, dibujos de un barco y de hielo
+- Alt fr: Portrait ancien en studio : des hommes en costume autour d’un canot où sont assises deux familles inuites avec leurs enfants ; sur les bords, un navire et de la glace dessinés
+
+### reserva 1
 - Arquivo: `Tintype of Ebierbing (Joe) and Tookoolito (Hannah).png`
 - Página: https://commons.wikimedia.org/wiki/File:Tintype_of_Ebierbing_(Joe)_and_Tookoolito_(Hannah).png
 - Autor: Autor desconhecido (coleção do Mystic Seaport Museum)
@@ -55,7 +71,7 @@ Gerado por confere.py. A Conta 1 baixa e sobe. Nenhuma foto foi baixada aqui.
 - Alt es: Retrato antiguo de Taqulittuq, a la izquierda, e Ipiirvik, a la derecha, sentados uno junto al otro
 - Alt fr: Portrait ancien de Taqulittuq, à gauche, et d’Ipiirvik, à droite, assis côte à côte
 
-### reserva 1
+### reserva 2
 - Arquivo: `Hans Hendrik 1883.jpg`
 - Página: https://commons.wikimedia.org/wiki/File:Hans_Hendrik_1883.jpg
 - Autor: Ida Falander (1842-1927)
