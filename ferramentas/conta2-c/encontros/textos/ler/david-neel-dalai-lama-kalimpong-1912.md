@@ -22,9 +22,9 @@ Alexandra David-Néel achava que a porta dava para uma antessala. Dava para o Da
 
 Era 15 de abril de 1912, em Kalimpong, no nordeste da Índia. Ela baixou a cabeça, e ele pôs a mão no cabelo dela, com certo peso. É o que diz a carta que ela mandou naquele dia ao marido, Philippe Néel.
 
-Ele quis saber desde quando ela era budista e quem a tinha ensinado. Ninguém, ela respondeu. O Dalai Lama estranhou, depois riu. Também duvidou que um livro sagrado traduzido para o francês pudesse estar certo.
+Ele quis saber desde quando ela era budista e quem a tinha ensinado. Ninguém, ela respondeu. O Dalai Lama estranhou, depois riu. No livro que escreveu depois, ela diz que ele também desconfiou de um texto sagrado traduzido para o francês.
 
-Mais tarde, ele respondeu por escrito a outras perguntas dela. O papel veio enrolado em seda amarela. E deu um conselho, que está no livro dela: “Aprenda a língua tibetana”.
+Mais tarde, segundo ela, chegaram respostas por escrito a outras perguntas, num papel enrolado em seda amarela. O livro traz ainda um conselho dele: “Aprenda a língua tibetana”.
 
 ### Quem vinha do Tibete
 
@@ -68,9 +68,9 @@ Alexandra David-Néel thought the door led to an anteroom. It led to the Dalai L
 
 It was 15 April 1912, in Kalimpong, in north-east India. She bowed her head and he laid his hand on her hair, none too lightly. So says the letter she sent that day to her husband, Philippe Néel.
 
-He wanted to know since when she had been a Buddhist, and who had taught her. Nobody, she answered. The Dalai Lama was puzzled, then laughed. He also doubted that a sacred book put into French could be right.
+He wanted to know since when she had been a Buddhist, and who had taught her. Nobody, she answered. The Dalai Lama was puzzled, then laughed. In the book she wrote later, she says he was also wary of a sacred text put into French.
 
-Later he answered more of her questions in writing. The paper came wrapped in yellow silk. He gave her a piece of advice too, which is in her book: “Learn the Tibetan language”.
+Later, by her account, written answers to more questions reached her, the paper wrapped in yellow silk. The book also has a piece of advice from him: “Learn the Tibetan language”.
 
 ### The one from Tibet
 
@@ -114,9 +114,9 @@ Alexandra David-Néel creía que la puerta daba a una antesala. Daba al Dalái L
 
 Era el 15 de abril de 1912, en Kalimpong, en el nordeste de la India. Ella bajó la cabeza y él le puso la mano en el pelo, con cierto peso. Así lo dice la carta que ella envió ese día a su marido, Philippe Néel.
 
-Él quiso saber desde cuándo era budista y quién le había enseñado. Nadie, respondió ella. El Dalái Lama se extrañó y luego se rio. También dudó de que un libro sagrado traducido al francés pudiera ser correcto.
+Él quiso saber desde cuándo era budista y quién le había enseñado. Nadie, respondió ella. El Dalái Lama se extrañó y luego se rio. En el libro que escribió después, ella dice que él también desconfió de un texto sagrado traducido al francés.
 
-Más tarde contestó por escrito a otras preguntas suyas. El papel llegó envuelto en seda amarilla. Y le dio un consejo, que está en el libro de ella: “Aprenda la lengua tibetana”.
+Más tarde, según ella, llegaron respuestas por escrito a otras preguntas, en un papel envuelto en seda amarilla. El libro trae además un consejo de él: “Aprenda la lengua tibetana”.
 
 ### Quien venía del Tíbet
 
@@ -160,9 +160,9 @@ Alexandra David-Néel croyait que la porte donnait sur une antichambre. Elle don
 
 C’était le 15 avril 1912, à Kalimpong, dans le nord-est de l’Inde. Elle baissa la tête et il lui posa la main sur les cheveux, sans grande légèreté. C’est ce que dit la lettre qu’elle envoya le jour même à son mari, Philippe Néel.
 
-Il voulut savoir depuis quand elle était bouddhiste et qui l’avait instruite. Personne, répondit-elle. Le dalaï-lama s’étonna, puis il rit. Il doutait aussi qu’un livre sacré traduit en français pût être juste.
+Il voulut savoir depuis quand elle était bouddhiste et qui l’avait instruite. Personne, répondit-elle. Le dalaï-lama s’étonna, puis il rit. Dans le livre qu’elle écrivit ensuite, elle dit qu’il se méfia aussi d’un texte sacré traduit en français.
 
-Plus tard, il répondit par écrit à d’autres questions. Le papier arriva enveloppé de soie jaune. Il lui donna aussi un conseil, qui figure dans son livre à elle : « Apprenez la langue tibétaine ».
+Plus tard, selon elle, des réponses écrites à d’autres questions lui parvinrent, sur un papier enveloppé de soie jaune. Le livre rapporte aussi un conseil de lui : « Apprenez la langue tibétaine ».
 
 ### Celui qui venait du Tibet
 
