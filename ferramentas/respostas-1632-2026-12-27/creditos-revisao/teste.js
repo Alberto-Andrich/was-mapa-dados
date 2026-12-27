@@ -1,0 +1,10 @@
+const {JSDOM}=require('jsdom'),fs=require('fs'),p=require('path');const js=fs.readFileSync(p.join(__dirname,'v1/revisao/revisado-1.0.0.js'),'utf8');
+const dados=JSON.parse(fs.readFileSync(process.env.ASSINADOS,'utf8'));let falhas=0;const ok=(c,m)=>{if(!c){falhas++;console.log('FALHA',m)}};
+const A={pt:'. Redigido com IA, com fontes citadas. Conferimos por amostragem. Publicado em 1',en:'. Written with AI, with sources cited. We check a sample of the pages. Published 1',es:'. Redactado con IA, con fuentes citadas. Revisamos una muestra de las páginas. Publicado 1',fr:'. Rédigé avec l’IA, avec sources citées. Nous relisons un échantillon des pages. Publié 1'};
+async function abre(l,c,tarde){const ass=`<p class="was-assin dw-small">Por <strong>World Adventure Society</strong>${A[l]}</p>`;
+ const w=new JSDOM(`<html><head><script type="application/ld+json">{"@type":"Article","author":{"name":"x"}}</script></head><body><p class="dw-lead">a</p>${tarde?'':ass}</body></html>`,{runScripts:'outside-only',url:'https://x.org'+(l==='pt'?'':'/'+l)+c}).window;
+ w.fetch=async()=>({ok:true,json:async()=>dados});w.eval(js);await new Promise(r=>setTimeout(r,30));if(tarde){w.document.body.insertAdjacentHTML('beforeend',ass);await new Promise(r=>setTimeout(r,30))}return w}
+(async()=>{for(const l of ['pt','en','es','fr'])for(const t of [0,1]){const w=await abre(l,'/destinations/aconcagua',t),q=w.document.querySelectorAll('.was-rev');ok(q.length===1,l+' linha');const x=[...q[0].children].map(e=>e.textContent);if(!t)console.log(l,'|',x.join(' | '));
+ const s=w.document.querySelector('.was-assin').textContent;ok(/amostragem|sample|muestra|échantillon/.test(s)===(l!=='pt'),l+' amostragem '+s);ok(JSON.parse(w.document.querySelector('script').textContent).editor.length===1,l+' editor')}
+ const w=await abre('pt','/destinations/raja-ampat',0);ok(!w.document.querySelector('.was-rev'),'página sem marca');console.log(w.document.querySelector('.was-assin').textContent);
+ console.log(falhas?falhas+' falhas':'TUDO CERTO');process.exit(falhas?1:0)})();

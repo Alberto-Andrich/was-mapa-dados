@@ -88,3 +88,5 @@ Página em rascunho; tirar a linha de `CORPOS`; menu anterior. Os arquivos de `v
 - O parágrafo que saiu do capítulo 6 não aparece em nenhuma língua (o `montar.py` confere os nomes).
 
 **Não conferido:** a página real no Webflow; o relevo de satélite do mapa (sem rede aqui); leitor de tela; leitura do quadro do Mike por falante nativo.
+
+**1.0.3 (27/12, 17h):** igual à 1.0.2, com a legenda dentro de um span, para ficar à esquerda (o waslegendas alinhava pelo figcaption).

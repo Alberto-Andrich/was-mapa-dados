@@ -1,4 +1,4 @@
-/* Reportagem "Onde é o fim do mundo?" 1.0.2 (27/12/2026). Gerado por montagem/montar.py. Nunca editar: versão nova.
+/* Reportagem "Onde é o fim do mundo?" 1.0.3 (27/12/2026). Gerado por montagem/montar.py. Nunca editar: versão nova.
    Classes wnfm-*: o tema do portal não repinta o que começa com "wn" (tema-1.1.44.js, EXC); as cores dos dois temas estão aqui. */
 header.pg-avex-section{position:relative;max-width:1440px;margin-left:auto;margin-right:auto;background:#000 url(@@CAPA16) 50% 75%/cover no-repeat;min-height:clamp(380px,46vw,660px);display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
 @media(max-width:640px){header.pg-avex-section{background-image:url(@@CAPA8)}}
@@ -52,3 +52,5 @@ html #was-fim-do-mundo section[id]{background:transparent!important;box-shadow:n
 @media(max-width:860px){.wnfm-ca{grid-template-columns:1fr 1fr}.wnfm-nav ol{columns:2}.wnfm-casa{grid-template-columns:1fr}}
 @media(max-width:640px){.wnfm{padding:0 16px 48px}.wnfm,.wnfm-s>p{font-size:18px}.wnfm-s>.wnfm-lf{font-size:20px}.wnfm .wnfm-h{margin-top:60px}.wnfm-nav ol{columns:1}.wnfm-par{grid-template-columns:1fr}.wnfm-cx{padding:16px}.wnfm-casa{padding:20px 16px}.wnfm-ca{gap:12px}.wnfm-ca span{font-size:15px;padding:10px 12px 14px}.wnfm-ft img{max-height:520px}}
 @media print{.wnfm-mapa,.wnfm-nav,.wnfm-ca{display:none}}
+/* O script de legendas do site (waslegendas) põe text-align no figcaption, em linha e com !important: o alinhamento fica no span de dentro. */
+.wnfm-lg{display:block;text-align:left!important}

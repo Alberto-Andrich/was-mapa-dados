@@ -11,7 +11,7 @@ A=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(A); R=os.path.ab
 sys.path[:0]=[A,F+'/info',R+'/ferramentas/fotos-leves']
 import gera; from commons import chave; from rotulos import *
 from PIL import Image
-VER='1.0.2'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.0.3'; PASTA='v1/reportagens/fim-do-mundo'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 FOTOS={f['n']:f for f in json.load(open(F+'/fotos/fotos.json'))['fotos']}; MAPA=json.load(open(F+'/info/mapa.json'))
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
@@ -40,7 +40,7 @@ def fig(l,src16,srcm,wm,wh,leg,alt,cred,pos,cls='',link=None,cedo=False,cont=Fal
     ss=f' srcset="{W}{srcm} {wm}w, {W}{src16} {wh[0]}w" sizes="(max-width:640px) 60vw, {larg}"' if srcm else ''
     return (f'<figure class="wnfm-ft {cls}"><img src="{W}{src16}"{ss} width="{wh[0]}" height="{wh[1]}" alt="{E(alt)}"'
       +(' fetchpriority="high"' if cedo else ' loading="lazy" decoding="async"')+(f' style="object-position:{pos}"' if not cont else '')
-      +f'><figcaption>{E(leg,quote=False)} <small>{c}</small></figcaption></figure>')
+      +f'><figcaption><span class="wnfm-lg">{E(leg,quote=False)} <small>{c}</small></span></figcaption></figure>')
 def credito(aut,lic,l):
     if lic=='domínio público': lic=ROT[l]['dom']
     if aut.startswith('autor desconhecido'): aut=aut.replace('autor desconhecido',ROT[l]['autor'])
