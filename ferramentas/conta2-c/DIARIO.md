@@ -6,12 +6,12 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 |---|---|---|
 | scott | 1 | pronto |
 | nilo | 1 | pronto |
-| machupicchu | 1 | em conferência |
+| machupicchu | 1 | pronto |
 | evolucao | 1 | pronto |
 | voltaaomundo | 2 | escrevendo |
 | pirireis | 2 | escrevendo |
 | gusmao | 2 | escrevendo |
-| cerrotorre | 2 | na fila |
+| cerrotorre | 2 | escrevendo |
 | mapavinland | 3 | na fila |
 | primeirosamericanos | 3 | na fila |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
@@ -25,6 +25,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 4. O perfil de Wallace e o "Neste dia" dizem que a ideia veio em Ternate. As fontes deixam a dúvida entre Ternate e Gilolo (Halmahera): vale acrescentar. O perfil de Ali data o retrato dele de fev. 1862; o Commons diz 1872.
 
 5. v1/neste-dia e a linha do tempo dizem que Oates saiu em 17 de março de 1912. O diário de Scott não garante o dia ("16 ou 17"). Sugestão: "por volta de". A linha do tempo e as rotas dão 18 km até o depósito; são 11 milhas geográficas, uns 20 km.
+
+6. O perfil de Hiram Bingham (cópia de 16/12) diz duas vezes que Yale começou a devolver as peças em 2012. Foi em março de 2011; o último lote chegou em nov. de 2012.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -48,3 +50,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h27: pirireis: escreve J.
 - 27/12 12h34: nilo: segunda leitura feita por G, veredito PODE. A nascente de 2006 passou a "em disputa", com os dois lados; entraram Nalubaale, baganda, basoga e Bunyoro; Stanley ganhou as datas de 1875; reserva da foto trocada por domínio público. Corpo com 769 palavras.
 - 27/12 12h34: gusmao: escreve K. O assistente J (pirireis) parou à espera de permissão do Alberto. Avisado.
+- 27/12 12h36: machupicchu: segunda leitura feita por H, veredito PODE. Entraram Toribio Richarte, Anacleto Álvarez, Béjar Ugarte e a chegada do último lote de Yale; foto de Arteaga trocada (direito da original não declarado). Corpo com 837 palavras, o maior; o modelo brasil.py tem 773.
+- 27/12 12h36: a conversa principal leu os 4 casos em português e trechos em en, es e fr. Trocou uma citação de Burton não vista no original por paráfrase (nilo, en) e uma frase torta em inglês (evolucao).
+- 27/12 12h36: criados junta.py, SEGUNDA-LEITURA.md e FOTOS.md. Lote 1 pronto. cerrotorre: escreve L.

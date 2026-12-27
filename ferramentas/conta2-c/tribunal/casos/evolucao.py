@@ -49,7 +49,7 @@ Falta decidir também onde veio a ideia. O ensaio está assinado em Ternate, mas
 'en':'''
 # The case
 The question runs two ideas together. The first is evolution: species change, and come from other species. It is older than both men. Darwin himself credited his grandfather, Erasmus Darwin, in 1794, the Frenchman Lamarck, from 1801, and an anonymous book of 1844, Vestiges, the work of the publisher Robert Chambers.
-The second is natural selection, which explains how the change happens: the better adapted survive more often and pass on what they inherited. This is the one [[/explorers/charles-darwin|Charles Darwin]] and [[/explorers/alfred-russel-wallace|Alfred Russel Wallace]] are set against each other over.
+The second is natural selection, which explains how the change happens: the better adapted survive more often and pass on what they inherited. This is where [[/explorers/charles-darwin|Charles Darwin]] and [[/explorers/alfred-russel-wallace|Alfred Russel Wallace]] compete.
 # The versions
 - **It was Darwin, and long before.** He opened his notebooks on species in 1837. In September 1838, after reading Malthus, he arrived at natural selection. He wrote a sketch in 1842 and expanded it in 1844.
 - **It was both, each on his own.** In 1855, from Sarawak in Borneo, Wallace published a paper on how species appear. In February 1858, ill with fever, he found the missing mechanism unaided.
