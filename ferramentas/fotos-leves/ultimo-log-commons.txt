@@ -1,7 +1,15 @@
-lista: 651; faltam: 0
-novas: 0 prontas: 651 erros: 0
+lista: 659; faltam: 8
+ok A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8 (960, 645)
+ok Akbar_Fort_Allahabad-150aaa0c (960, 564)
+ok Do_a_Paz_at_Tacloban-1ae1ad34 (960, 585)
+ok Feast_at_Robert_Louis_Stevenson_s_House__Vailima__Samoa-9cbfe112 (960, 754)
+ok Leonids-1833-e2ce2744 (960, 1489)
+ok Restos_de_la_Catedral_de_San_Pablo__Macao__2013-08-08__DD_02-e05be17c (960, 604)
+ok Spirit_of_Australia-ab7ff2be (960, 720)
+ok Thomas_Phillips_-_Mary_Fairfax__Mrs_William_Somerville__1780-88f9de51 (960, 1167)
+novas: 8 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1586 erros: 0
+novas: 0 prontas: 1982 erros: 0
 lista: 417; faltam: 1
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-novas: 0 prontas: 1586 erros: 1
+novas: 0 prontas: 1982 erros: 1
