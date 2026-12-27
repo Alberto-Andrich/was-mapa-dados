@@ -1,4 +1,4 @@
-# Verne não apostou. Honorine, sim
+# Verne duvidou. Honorine, não
 Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 - **Quem:** Júlio Verne e Honorine Verne; Nellie Bly, repórter do jornal The World
@@ -8,7 +8,7 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 ---
 
-## [pt] Verne não apostou. Honorine, sim
+## [pt] Verne duvidou. Honorine, não
 
 **Cartão:** Nellie Bly queria ganhar dos 80 dias de Phileas Fogg. Em Amiens, o autor do livro duvidou. A mulher dele, não.
 
@@ -20,17 +20,17 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 ### O fogo, o vinho e o mapa
 
-Quando [Nellie Bly](/explorers/nellie-bly) desceu, Honorine Verne se espantou: uma menina, sozinha, num caminho tão longo? As duas foram juntas numa carruagem, sem língua em comum. O inglês de Honorine era “no”. O francês de Bly era “oui”. Entre elas, sorrisos.
+Quando [Nellie Bly](/explorers/nellie-bly) desceu, Honorine Verne se espantou, segundo o jornal *Oregonian*: uma menina, sozinha, num caminho tão longo? As duas foram juntas numa carruagem, sem língua em comum. O inglês de Honorine era “no”. O francês de Bly era “oui”. Entre elas, sorrisos.
 
-O que se passou na casa está no livro de Bly. Honorine acendeu a lareira com as próprias mãos e ficou com uma gata angorá branca no colo. Quem traduzia era Robert Sherard, jornalista em Paris. Verne quis saber o caminho. Por que não ia a Bombaim, como Phileas Fogg? Bly disse que preferia ganhar tempo a salvar uma jovem viúva. Ele respondeu, sorrindo, que ela talvez salvasse um viúvo.
+O que se passou na casa está no livro de Bly. Honorine acendeu a lareira com as próprias mãos e ficou com um gato angorá branco no colo. Quem traduzia era Robert Sherard, jornalista em Paris. Verne quis saber o caminho. Por que não ia a Bombaim, como Phileas Fogg? Bly disse que preferia ganhar tempo a salvar uma jovem viúva. Ele respondeu, sorrindo, que ela talvez salvasse um viúvo.
 
-Havia vinho e biscoitos. Verne não costumava beber, mas abriu uma exceção para brindar. Depois mostrou o escritório, pequeno e quase vazio. O mapa estava no corredor. Verne ergueu uma vela: a rota de Fogg aparecia em lápis azul. Com um lápis, ele marcou os trechos em que a de Bly era outra.
+Bly pediu para ver o escritório. Era pequeno e quase vazio. O mapa estava no corredor. Verne ergueu uma vela: a rota de Fogg aparecia em lápis azul. Com um lápis, ele marcou os trechos em que a de Bly era outra. De volta à sala, havia vinho e biscoitos. Verne não costumava beber, mas abriu uma exceção para brindar.
 
 Na saída, o casal foi até o portão, no frio, sem chapéu. Bly ainda os viu acenar.
 
 ### O homem que já não viajava
 
-Verne tinha sido dono de um iate e tinha ido aos Estados Unidos. Em 9 de março de 1886, o sobrinho Gaston, doente da mente, atirou nele e o acertou na perna. A bala nunca foi retirada. A Bly, Verne disse que a saúde o prendia em casa.
+Verne tinha sido dono de um iate e tinha ido aos Estados Unidos. Em 9 de março de 1886, o sobrinho Gaston, com doença mental, atirou nele e o acertou na perna. A bala nunca foi retirada. A Bly, Verne disse que a saúde o prendia em casa.
 
 Ele e Honorine moravam de aluguel na rua Charles-Dubois. Ela, viúva quando o conheceu, dava ali festas para os amigos. Ele era vereador desde 1888. Contou à repórter que a ideia do romance veio de uma conta no jornal *Le Siècle*: já se podia dar a volta ao mundo em 80 dias.
 
@@ -42,21 +42,21 @@ Havia outra mulher na corrida. Elizabeth Bisland saiu de Nova York no mesmo 14 d
 
 ### O que o casal disse, e o telegrama
 
-Uma reportagem datada de Paris, no dia seguinte, saiu em 1º de dezembro no jornal *Oregonian*. Nela, Verne acha que a visitante parece uma criança e diz que não arriscaria dinheiro nela. Honorine a acha firme e forte, e avisa o marido: “Ela vai bater o seu recorde”.
+Uma reportagem datada de Paris, no dia seguinte, saiu em 1º de dezembro no *Oregonian*. Nela, Verne acha que a visitante parece uma criança. Honorine a vê firme e forte, e avisa o marido: “Ela vai bater o seu recorde”. Ele balança a cabeça, ri e diz que não gostaria de arriscar seu dinheiro.
 
 Bly tinha prometido 75 dias. No livro, Verne lhe diz: “Se fizer em setenta e nove dias, aplaudirei com as duas mãos”. Ela entendeu que ele duvidava.
 
 Bly chegou em 25 de janeiro de 1890, com 72 dias. Dias antes, em Chicago, tinha recebido um telegrama que não a alcançara em São Francisco. Era do casal Verne, com felicitações. A um jornal, ela declarou: “O sr. Júlio Verne disse que era impossível. Eu fiz”.
 
-Bisland desembarcou no dia 30, depois de 76 dias. Em Southampton, disseram a ela que o navio rápido já tinha partido, e ela atravessou o Atlântico num lento. Quatro anos depois, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) saiu para dar a volta de bicicleta.
+Bisland desembarcou no dia 30, depois de 76 dias. Na França, um agente lhe disse que o navio não a tinha esperado. Era engano. Em Londres, soube que outro, alemão, só sairia no fim da semana. Atravessou o Atlântico num navio mais lento. Quatro anos depois, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) saiu para dar a volta de bicicleta.
 
-> **O que ainda se discute.** Os dois relatos da visita não são iguais. A lareira, o vinho e o mapa vêm do livro de Bly. O trecho da reportagem que lemos não fala do mapa. No livro, Verne deseja boa sorte em inglês, na hora do brinde. No jornal, é na despedida, e ele deseja também boa volta. Também não se sabe por que avisaram Bisland errado. A Wikipédia diz que não está claro se foi de propósito.
+> **O que ainda se discute.** Os dois relatos da visita não são iguais. A lareira, o vinho e o mapa vêm do livro de Bly. O trecho da reportagem que lemos não fala do mapa. No livro, Verne deseja boa sorte em inglês, na hora do brinde. No jornal, é na despedida, e ele deseja também boa volta. Sobre o navio alemão, Bisland escreveu que foi retirado de repente. Outros relatos, segundo o site Racing Nellie Bly, dizem que um funcionário lhe informou que já tinha partido.
 
 ---
 
-## [en] Verne would not bet on her. Honorine would
+## [en] Verne had his doubts. Honorine had none
 
-**Cartão:** Nellie Bly wanted to beat Phileas Fogg’s 80 days. In Amiens the author of the book had his doubts. His wife had none.
+**Cartão:** Nellie Bly wanted to beat Phileas Fogg’s 80 days. In Amiens the author of the book was not so sure. His wife was.
 
 **Título de busca:** Jules Verne, Honorine and Nellie Bly in Amiens, 1889 | WAS
 
@@ -66,11 +66,11 @@ At four in the afternoon on 22 November 1889, a white-haired couple were pacing 
 
 ### The fire, the wine and the map
 
-When [Nellie Bly](/explorers/nellie-bly) stepped down, Honorine Verne was amazed: a child, alone, going all that way? The two women shared a carriage but no language. Honorine’s English was “no”. Bly’s French was “oui”. In between, they smiled.
+When [Nellie Bly](/explorers/nellie-bly) stepped down, Honorine Verne was amazed, according to the *Oregonian* newspaper: a child, alone, going all that way? The two women shared a carriage but no language. Honorine’s English was “no”. Bly’s French was “oui”. In between, they smiled.
 
 What happened at the house is in Bly’s book. Honorine lit the fire with her own hands and sat with a white Angora cat in her lap. Robert Sherard, a journalist based in Paris, translated. Verne wanted to know the route. Why not Bombay, like Phileas Fogg? Bly said she would rather save time than a young widow. He said with a smile that she might save a widower.
 
-There was wine, and there were biscuits. Verne did not usually drink, but made an exception for a toast. Then he showed her his study, small and almost bare. The map was in the hall. Verne held up a candle: Fogg’s route was there in blue pencil. With a pencil he marked the stretches where Bly’s was different.
+Bly asked to see the study. It was small and almost bare. The map was in the hall. Verne held up a candle: Fogg’s route was there in blue pencil. With a pencil he marked the stretches where Bly’s was different. Back in the sitting room there were wine and biscuits. Verne did not usually drink, but made an exception for a toast.
 
 When she left, the couple came out to the gate in the cold, bareheaded. Bly could still see them waving.
 
@@ -78,7 +78,7 @@ When she left, the couple came out to the gate in the cold, bareheaded. Bly coul
 
 Verne had once owned a yacht and had been to the United States. On 9 March 1886 his nephew Gaston, who was mentally ill, shot at him and hit him in the leg. The bullet was never removed. Verne told Bly that his health kept him at home.
 
-He and Honorine rented their house in the rue Charles-Dubois. She had been a widow when he met her, and gave parties there for their friends. He had been a town councillor since 1888. He told the reporter that the idea for the novel came from a sum in the newspaper *Le Siècle*: it was now possible to go round the world in 80 days.
+He and Honorine rented their house in the rue Charles-Dubois. She was a widow when he met her, and gave parties there for their friends. He had been a town councillor since 1888. He told the reporter that the idea for the novel came from a sum in the newspaper *Le Siècle*: it was now possible to go round the world in 80 days.
 
 ### The young woman who could not miss her train
 
@@ -88,19 +88,19 @@ There was another woman in the race. Elizabeth Bisland left New York on the same
 
 ### What the couple said, and the cable
 
-A report datelined Paris, the next day, ran in the *Oregonian* on 1 December. In it Verne thinks the visitor looks like a child, and says he would not risk money on her. Honorine finds her trim and strong, and warns her husband: “She will beat your record.”
+A report datelined Paris, the next day, ran in the *Oregonian* on 1 December. In it Verne thinks the visitor looks like a child. Honorine finds her trim and strong, and warns her husband: “She will beat your record.” He shakes his head, laughs, and says he would rather not risk his money.
 
 Bly had promised 75 days. In her book Verne tells her: “If you do it in seventy-nine days, I shall applaud with both hands.” She took it that he had his doubts.
 
 Bly arrived on 25 January 1890, after 72 days. A few days earlier, in Chicago, she had been handed a cable that had missed her in San Francisco. It was from the Vernes, with their congratulations. She told a newspaper: “M. Jules Verne said it could not be done. I have done it.”
 
-Bisland landed on the 30th, after 76 days. At Southampton she had been told that the fast ship was already gone, and she crossed the Atlantic on a slow one. Four years later [Annie Londonderry](/mishaps/annie-londonderry-bicycle) set out to go round by bicycle.
+Bisland landed on the 30th, after 76 days. In France an agent had told her that her ship had not waited. He was mistaken. In London she heard that another, a German one, would not sail until late in the week. She crossed the Atlantic on a slower ship. Four years later [Annie Londonderry](/mishaps/annie-londonderry-bicycle) set out to go round by bicycle.
 
-> **What is still debated.** The two accounts of the visit are not the same. The fire, the wine and the map come from Bly’s book. The part of the report we read does not mention the map. In the book Verne wishes her good luck in English, during the toast. In the newspaper it comes at the farewell, and he wishes her a good return as well. Nor is it known why Bisland was given the wrong information. Wikipedia says it is unclear whether it was deliberate.
+> **What is still debated.** The two accounts of the visit are not the same. The fire, the wine and the map come from Bly’s book. The part of the report we read does not mention the map. In the book Verne wishes her good luck in English, during the toast. In the newspaper it comes at the farewell, and he wishes her a good return as well. As for the German ship, Bisland wrote that it was suddenly withdrawn. Other accounts, according to the website Racing Nellie Bly, say a clerk told her it had already sailed.
 
 ---
 
-## [es] Verne no apostó por ella. Honorine sí
+## [es] Verne dudó. Honorine, no
 
 **Cartão:** Nellie Bly quería superar los 80 días de Phileas Fogg. En Amiens, el autor del libro dudó. Su mujer, no.
 
@@ -112,11 +112,11 @@ A las cuatro de la tarde del 22 de noviembre de 1889, una pareja de pelo blanco 
 
 ### El fuego, el vino y el mapa
 
-Cuando [Nellie Bly](/explorers/nellie-bly) bajó, Honorine Verne se asombró: ¿una niña, sola, en un camino tan largo? Las dos fueron juntas en un coche de caballos, sin lengua en común. El inglés de Honorine era “no”. El francés de Bly era “oui”. En medio, sonrisas.
+Cuando [Nellie Bly](/explorers/nellie-bly) bajó, Honorine Verne se asombró, según el diario *Oregonian*: ¿una niña, sola, en un camino tan largo? Las dos fueron juntas en un coche de caballos, sin lengua en común. El inglés de Honorine era “no”. El francés de Bly era “oui”. En medio, sonrisas.
 
-Lo que pasó en la casa está en el libro de Bly. Honorine encendió la chimenea con sus propias manos y se sentó con una gata de angora blanca en el regazo. Traducía Robert Sherard, periodista en París. Verne quiso saber la ruta. ¿Por qué no iba a Bombay, como Phileas Fogg? Bly dijo que prefería ganar tiempo a salvar a una joven viuda. Él contestó, sonriendo, que quizá salvara a un viudo.
+Lo que pasó en la casa está en el libro de Bly. Honorine encendió la chimenea con sus propias manos y se sentó con un gato de angora blanco en el regazo. Traducía Robert Sherard, periodista en París. Verne quiso saber la ruta. ¿Por qué no iba a Bombay, como Phileas Fogg? Bly dijo que prefería ganar tiempo a salvar a una joven viuda. Él contestó, sonriendo, que quizá salvara a un viudo.
 
-Había vino y galletas. Verne no solía beber, pero hizo una excepción para brindar. Después enseñó su despacho, pequeño y casi vacío. El mapa estaba en el pasillo. Verne levantó una vela: la ruta de Fogg aparecía en lápiz azul. Con un lápiz marcó los tramos en que la de Bly era otra.
+Bly pidió ver el despacho. Era pequeño y estaba casi vacío. El mapa estaba en el pasillo. Verne levantó una vela: la ruta de Fogg aparecía en lápiz azul. Con un lápiz marcó los tramos en que la de Bly era otra. De vuelta en la sala, había vino y galletas. Verne no solía beber, pero hizo una excepción para brindar.
 
 A la salida, la pareja fue hasta el portón, con frío y sin sombrero. Bly aún los vio decir adiós con la mano.
 
@@ -134,19 +134,19 @@ Había otra mujer en la carrera. Elizabeth Bisland salió de Nueva York el mismo
 
 ### Lo que dijo la pareja, y el telegrama
 
-Una crónica fechada en París, al día siguiente, salió el 1 de diciembre en el diario *Oregonian*. En ella, a Verne la visitante le parece una niña, y dice que no arriesgaría dinero por ella. Honorine la ve firme y fuerte, y avisa a su marido: “Ella batirá tu récord”.
+Una crónica fechada en París, al día siguiente, salió el 1 de diciembre en el *Oregonian*. En ella, a Verne la visitante le parece una niña. Honorine la ve firme y fuerte, y avisa a su marido: “Ella batirá tu récord”. Él niega con la cabeza, se ríe y dice que no le gustaría arriesgar su dinero.
 
 Bly había prometido 75 días. En el libro, Verne le dice: “Si lo hace en setenta y nueve días, aplaudiré con las dos manos”. Ella entendió que él dudaba.
 
 Bly llegó el 25 de enero de 1890, con 72 días. Unos días antes, en Chicago, había recibido un telegrama que no la alcanzó en San Francisco. Era de los Verne, con felicitaciones. A un periódico le declaró: “El señor Julio Verne dijo que era imposible. Yo lo he hecho”.
 
-Bisland desembarcó el día 30, después de 76 días. En Southampton le dijeron que el barco rápido ya se había ido, y cruzó el Atlántico en uno lento. Cuatro años después, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) salió a dar la vuelta en bicicleta.
+Bisland desembarcó el día 30, después de 76 días. En Francia, un agente le dijo que el barco no la había esperado. Era un error. En Londres supo que otro, alemán, no saldría hasta el final de la semana. Cruzó el Atlántico en un barco más lento. Cuatro años después, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) salió a dar la vuelta en bicicleta.
 
-> **Lo que aún se discute.** Los dos relatos de la visita no son iguales. La chimenea, el vino y el mapa vienen del libro de Bly. La parte de la crónica que leímos no habla del mapa. En el libro, Verne le desea buena suerte en inglés, durante el brindis. En el periódico es en la despedida, y le desea también un buen regreso. Tampoco se sabe por qué informaron mal a Bisland. La Wikipedia dice que no está claro si fue a propósito.
+> **Lo que aún se discute.** Los dos relatos de la visita no son iguales. La chimenea, el vino y el mapa vienen del libro de Bly. La parte de la crónica que leímos no habla del mapa. En el libro, Verne le desea buena suerte en inglés, durante el brindis. En el periódico es en la despedida, y le desea también un buen regreso. Sobre el barco alemán, Bisland escribió que lo retiraron de repente. Otros relatos, según el sitio Racing Nellie Bly, dicen que un empleado le informó de que ya había zarpado.
 
 ---
 
-## [fr] Verne ne paria pas sur elle. Honorine, si
+## [fr] Verne doutait. Honorine, non
 
 **Cartão:** Nellie Bly voulait battre les 80 jours de Phileas Fogg. À Amiens, l’auteur du livre en doutait. Sa femme, non.
 
@@ -158,11 +158,11 @@ Bisland desembarcó el día 30, después de 76 días. En Southampton le dijeron 
 
 ### Le feu, le vin et la carte
 
-Quand [Nellie Bly](/explorers/nellie-bly) descendit, Honorine Verne s’étonna : une enfant, seule, pour un si long chemin ? Les deux femmes partagèrent une voiture, mais aucune langue. L’anglais d’Honorine, c’était « no ». Le français de Bly, c’était « oui ». Entre les deux, des sourires.
+Quand [Nellie Bly](/explorers/nellie-bly) descendit, Honorine Verne s’étonna, d’après le journal *Oregonian* : une enfant, seule, pour un si long chemin ? Les deux femmes partagèrent une voiture, mais aucune langue. L’anglais d’Honorine, c’était « no ». Le français de Bly, c’était « oui ». Entre les deux, des sourires.
 
-Ce qui se passa dans la maison se lit dans le livre de Bly. Honorine alluma le feu de ses propres mains et s’assit, une chatte angora blanche sur les genoux. Robert Sherard, journaliste à Paris, traduisait. Verne voulut connaître l’itinéraire. Pourquoi pas Bombay, comme Phileas Fogg ? Bly répondit qu’elle aimait mieux gagner du temps que sauver une jeune veuve. Il dit en souriant qu’elle sauverait peut-être un veuf.
+Ce qui se passa dans la maison se lit dans le livre de Bly. Honorine alluma le feu de ses propres mains et s’assit, un chat angora blanc sur les genoux. Robert Sherard, journaliste à Paris, traduisait. Verne voulut connaître l’itinéraire. Pourquoi pas Bombay, comme Phileas Fogg ? Bly répondit qu’elle aimait mieux gagner du temps que sauver une jeune veuve. Il dit en souriant qu’elle sauverait peut-être un veuf.
 
-Il y avait du vin et des biscuits. Verne ne buvait pas d’ordinaire, mais fit une exception pour trinquer. Puis il montra son cabinet de travail, petit et presque nu. La carte se trouvait dans le couloir. Verne leva une bougie : la route de Fogg y figurait au crayon bleu. D’un trait de crayon, il marqua les endroits où celle de Bly s’en écartait.
+Bly demanda à voir le cabinet de travail. Il était petit et presque nu. La carte se trouvait dans le couloir. Verne leva une bougie : la route de Fogg y figurait au crayon bleu. D’un trait de crayon, il marqua les endroits où celle de Bly s’en écartait. De retour au salon, ils trouvèrent du vin et des biscuits. Verne ne buvait pas d’ordinaire, mais fit une exception pour trinquer.
 
 Au départ, le couple sortit jusqu’au portail, dans le froid, tête nue. Bly les vit encore faire signe de la main.
 
@@ -180,15 +180,15 @@ Une autre femme était en course. Elizabeth Bisland quitta New York ce même 14 
 
 ### Ce que dit le couple, et le télégramme
 
-Un reportage daté de Paris, le lendemain, parut le 1er décembre dans l’*Oregonian*. Verne y trouve à la visiteuse l’air d’une enfant et dit qu’il ne risquerait pas d’argent sur elle. Honorine la juge solide et forte, et prévient son mari : « Elle battra ton record. »
+Un reportage daté de Paris, le lendemain, parut le 1er décembre dans l’*Oregonian*. Verne y trouve à la visiteuse l’air d’une enfant. Honorine la juge solide et forte, et prévient son mari : « Elle battra ton record. » Il secoue la tête, rit et dit qu’il n’aimerait pas risquer son argent.
 
 Bly avait promis 75 jours. Dans le livre, Verne lui dit : « Si vous le faites en soixante-dix-neuf jours, j’applaudirai des deux mains. » Elle comprit qu’il en doutait.
 
 Bly arriva le 25 janvier 1890, au bout de 72 jours. Quelques jours plus tôt, à Chicago, on lui avait remis un télégramme qui l’avait manquée à San Francisco. Il venait des Verne, avec leurs félicitations. Elle déclara à un journal : « M. Jules Verne a dit que c’était impossible. Je l’ai fait. »
 
-Bisland débarqua le 30, après 76 jours. À Southampton, on lui avait dit que le navire rapide était déjà parti, et elle traversa l’Atlantique sur un lent. Quatre ans plus tard, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) partit faire le tour à bicyclette.
+Bisland débarqua le 30, après 76 jours. En France, un agent lui avait dit que son navire ne l’avait pas attendue. C’était une erreur. À Londres, elle apprit qu’un autre, allemand, ne partirait qu’en fin de semaine. Elle traversa l’Atlantique sur un navire plus lent. Quatre ans plus tard, [Annie Londonderry](/mishaps/annie-londonderry-bicycle) partit faire le tour à bicyclette.
 
-> **Ce qui fait encore débat.** Les deux récits de la visite diffèrent. Le feu, le vin et la carte viennent du livre de Bly. La partie du reportage que nous avons lue ne parle pas de la carte. Dans le livre, Verne lui souhaite bonne chance en anglais, au moment du toast. Dans le journal, c’est au départ, et il lui souhaite aussi un bon retour. On ignore aussi pourquoi Bisland fut mal renseignée. Selon Wikipédia, rien ne dit clairement si ce fut délibéré.
+> **Ce qui fait encore débat.** Les deux récits de la visite diffèrent. Le feu, le vin et la carte viennent du livre de Bly. La partie du reportage que nous avons lue ne parle pas de la carte. Dans le livre, Verne lui souhaite bonne chance en anglais, au moment du toast. Dans le journal, c’est au départ, et il lui souhaite aussi un bon retour. Quant au navire allemand, Bisland écrivit qu’il avait été retiré soudainement. D’autres récits, selon le site Racing Nellie Bly, disent qu’un employé lui annonça qu’il était déjà parti.
 
 ---
 
@@ -205,7 +205,8 @@ Bisland débarqua le 30, après 76 jours. À Southampton, on lui avait dit que l
 | [Daniel Compère, cronologia de Verne, revista Nord’ (2019)](https://shs.cairn.info/article/NORD_074_0099/pdf?lang=fr) | atentado de 9/3/1886, vereador em 1888, visita em 22/11/1889, Honorine viúva |
 | [Maison de Jules Verne, guia da visita (2020)](https://maisonjulesverne.github.io/guides/FR/FR_DocVisiteCourt-2020.pdf) | casa alugada na rua Charles-Dubois de 1882 a 1900; festas de Honorine |
 | [Public Domain Review: Elizabeth Bisland](https://publicdomainreview.org/essay/elizabeth-bislands-race-around-the-world) | a recusa, o sentido oposto, 76 dias |
-| [Wikipédia: Elizabeth Bisland](https://en.wikipedia.org/wiki/Elizabeth_Bisland) | o navio Ems, a informação errada, o Bothnia, chegada em 30/1/1890 |
+| [Elizabeth Bisland, In Seven Stages (1891), Universidade da Pensilvânia](https://digital.library.upenn.edu/women/bisland/stages/stages.html) | o aviso errado na França, o navio alemão retirado, o embarque no Bothnia em Queenstown, 76 dias |
+| [Racing Nellie Bly: Bisland poderia ter vencido?](https://racingnelliebly.com/strange_times/could-elizabeth-bisland-have-won-nellie-blys-race/) | navio mais lento, a outra versão do aviso, chegada em 30/1/1890 |
 | [Wikipédia: Around the World in Seventy-Two Days](https://en.wikipedia.org/wiki/Around_the_World_in_Seventy-Two_Days) | Bly soube de Bisland em Hong Kong; chegada em 25/1/1890 |
 
 ## Pontos para o mapa da WAS
@@ -213,7 +214,7 @@ Bisland débarqua le 30, après 76 jours. À Southampton, on lui avait dit que l
 | Lat | Lon | Lugar | O que é | Fonte |
 |---|---|---|---|---|
 | 49.89 | 2.3 | Amiens | o encontro | mesmo ponto do perfil de Nellie Bly no site |
-| 50.9 | -1.4 | Southampton | Bly recebe o convite; Bisland perde o navio rápido | mesmo ponto do perfil de Nellie Bly no site |
+| 50.9 | -1.4 | Southampton | Bly recebe o convite | mesmo ponto do perfil de Nellie Bly no site |
 | 41.88 | -87.63 | Chicago | o telegrama do casal Verne | mesmo ponto da rota no perfil de Nellie Bly |
 
 ## Imagens
@@ -223,12 +224,13 @@ Bisland débarqua le 30, après 76 jours. À Southampton, on lui avait dit que l
 
 ## Notas para a redação
 
-- Lareira, vinho e mapa conferidos no livro dela. O mapa ficava no corredor, não na sala, e a rota de Fogg estava em lápis azul. Quem marcou as diferenças foi Verne. A primeira leitura da ferramenta dizia que foi Bly; duas releituras confirmaram Verne.
+- Lareira, vinho e mapa conferidos no livro dela. A ordem é: lareira, escritório, mapa, vinho. O mapa ficava no corredor, não na sala, e a rota de Fogg estava em lápis azul. Quem marcou as diferenças foi Verne. A primeira leitura da ferramenta dizia que foi Bly; duas releituras confirmaram Verne.
 - A reportagem do Oregonian foi lida só nos trechos reproduzidos pela GenealogyBank. É datada de Paris, 23/11/1889, sem assinatura. Deve ter vindo do World de 24/11 (Sherard, “Nellie meets Verne”), mas isso é suposição e ficou fora do texto.
 - A bibliografia de Verne lista ainda Sherard, “Verne’s Bravo”, no World de 26/1/1890, Tracey Greaves no World de 8/12/1889 e um texto na Pall Mall Gazette de 10/12/1889. Não achamos esses textos abertos.
 - Cartas: só achamos menção ao convite escrito. Depois da visita, só o telegrama. Não achamos carta de Verne a Bly.
 - O telegrama vem só do livro de Bly.
 - O artigo da France 3 sobre a visita recusou a leitura e não foi usado.
-- O motivo do navio perdido por Bisland vem da Wikipédia, única fonte que abrimos com esse detalhe.
+- O navio perdido por Bisland vem agora do livro dela (1891). A Wikipédia saiu desse trecho.
 - As citações em português, espanhol e francês são tradução nossa do inglês. As falas de Verne em francês são retradução: o original francês não foi registrado.
 - Annie Londonderry entra só pela ligação com a página do site (viagem de 1894 e 1895).
+- Segunda leitura: fontes reabertas, pela ferramenta, que resume (menos a página da PBS; o que ela sustenta foi conferido no livro de Bly). Mudou: o vinho veio depois do escritório e do mapa, não antes; o gato não tem sexo no livro; o espanto de Honorine na estação vem do Oregonian, e o texto agora diz isso; a fala do dinheiro é resposta de Verne à previsão de Honorine, e o jornal não diz em quem ele apostaria. Por isso o título deixou de falar em aposta. O navio de Bisland foi refeito com o livro dela: o aviso errado foi na França, e em Londres ela soube que o navio alemão tinha sido retirado. Mapa confirmado: rota de Fogg já traçada em azul por Verne, e foi Verne quem marcou a lápis as diferenças. Quem estava na estação: o jornal cita só o casal; o livro de Bly inclui Sherard. Cabelos brancos e andar manco vêm do livro de Bly. Em dúvida: a reportagem do Oregonian só foi vista na transcrição da GenealogyBank, que pode ser trecho. Veredito: PODE.
