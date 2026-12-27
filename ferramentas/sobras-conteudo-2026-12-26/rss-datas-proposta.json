@@ -1,0 +1,1003 @@
+{
+"proposta": {
+"/court-of-history/did-marco-polo-reach-china": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/court-of-history/everest-first-summit-1924-or-1953": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/court-of-history/first-flight-santos-dumont-wright-brothers": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/court-of-history/peary-cook-north-pole": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/court-of-history/where-was-columbus-born": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/court-of-history/who-reached-brazil-first": {
+"d": "2026-12-24T21:55:07Z",
+"de": "id"
+},
+"/destinations/chimborazo": {
+"d": "2026-12-17T17:03:27Z",
+"de": "id"
+},
+"/destinations/kgari": {
+"d": "2026-12-25T14:11:38Z",
+"de": "id"
+},
+"/destinations/lake-baikal": {
+"d": "2026-12-17T16:43:30Z",
+"de": "id"
+},
+"/explorers/abel-tasman": {
+"d": "2026-11-26T15:54:05Z",
+"de": "id"
+},
+"/explorers/adrien-de-gerlache": {
+"d": "2026-11-26T23:44:13Z",
+"de": "id"
+},
+"/explorers/alberto-santos-dumont": {
+"d": "2026-11-26T15:54:10Z",
+"de": "id"
+},
+"/explorers/aleixo-belov": {
+"d": "2026-11-27T01:55:52Z",
+"de": "id"
+},
+"/explorers/alexander-von-frantzius": {
+"d": "2026-11-27T16:10:52Z",
+"de": "id"
+},
+"/explorers/alexander-von-humboldt": {
+"d": "2026-11-26T15:53:26Z",
+"de": "id"
+},
+"/explorers/alfred-russel-wallace": {
+"d": "2026-11-26T15:53:24Z",
+"de": "id"
+},
+"/explorers/alfred-wegener": {
+"d": "2026-11-26T19:03:48Z",
+"de": "id"
+},
+"/explorers/amelia-earhart": {
+"d": "2026-11-26T15:53:08Z",
+"de": "id"
+},
+"/explorers/amerigo-vespucci": {
+"d": "2026-11-26T15:53:15Z",
+"de": "id"
+},
+"/explorers/amyr-klink": {
+"d": "2026-11-26T15:53:21Z",
+"de": "id"
+},
+"/explorers/antoine-de-saint-exupery": {
+"d": "2026-11-26T15:54:00Z",
+"de": "id"
+},
+"/explorers/auda-abu-tayi": {
+"d": "2026-11-27T16:03:20Z",
+"de": "id"
+},
+"/explorers/auguste-piccard": {
+"d": "2026-11-26T15:53:22Z",
+"de": "id"
+},
+"/explorers/augusto-ruschi": {
+"d": "2026-11-26T15:53:10Z",
+"de": "id"
+},
+"/explorers/bartolomeu-dias": {
+"d": "2026-11-26T15:53:02Z",
+"de": "id"
+},
+"/explorers/beto-pandiani": {
+"d": "2026-12-13T19:28:17Z",
+"de": "id"
+},
+"/explorers/borge-ousland": {
+"d": "2026-11-26T15:52:54Z",
+"de": "id"
+},
+"/explorers/candido-rondon": {
+"d": "2026-11-26T15:54:10Z",
+"de": "id"
+},
+"/explorers/carl-von-martius": {
+"d": "2026-11-26T15:53:19Z",
+"de": "id"
+},
+"/explorers/carsten-borchgrevink": {
+"d": "2026-11-26T23:54:19Z",
+"de": "id"
+},
+"/explorers/charles-darwin": {
+"d": "2026-11-26T13:50:50Z",
+"de": "id"
+},
+"/explorers/charles-francis-hall": {
+"d": "2026-11-26T20:09:23Z",
+"de": "id"
+},
+"/explorers/charles-lindbergh": {
+"d": "2026-11-26T15:54:08Z",
+"de": "id"
+},
+"/explorers/chris-bonington": {
+"d": "2026-11-26T22:32:34Z",
+"de": "id"
+},
+"/explorers/daniel-janzen": {
+"d": "2026-11-27T16:23:12Z",
+"de": "id"
+},
+"/explorers/david-livingstone": {
+"d": "2026-11-26T15:52:49Z",
+"de": "id"
+},
+"/explorers/didier-daurat": {
+"d": "2026-11-26T23:08:55Z",
+"de": "id"
+},
+"/explorers/douglas-mawson": {
+"d": "2026-11-26T15:53:02Z",
+"de": "id"
+},
+"/explorers/edouard-alfred-martel": {
+"d": "2026-11-26T15:52:53Z",
+"de": "id"
+},
+"/explorers/ejnar-mikkelsen": {
+"d": "2026-11-26T18:36:18Z",
+"de": "id"
+},
+"/explorers/ella-maillart": {
+"d": "2026-11-26T15:54:12Z",
+"de": "id"
+},
+"/explorers/eric-shipton": {
+"d": "2026-11-26T22:19:01Z",
+"de": "id"
+},
+"/explorers/ernest-shackleton": {
+"d": "2026-11-26T15:53:03Z",
+"de": "id"
+},
+"/explorers/fabian-von-bellingshausen": {
+"d": "2026-11-26T23:19:46Z",
+"de": "id"
+},
+"/explorers/faisal-i": {
+"d": "2026-11-27T17:37:36Z",
+"de": "id"
+},
+"/explorers/ferdinand-hayden": {
+"d": "2026-11-26T20:55:03Z",
+"de": "id"
+},
+"/explorers/ferdinand-magellan": {
+"d": "2026-11-26T15:53:23Z",
+"de": "id"
+},
+"/explorers/fernao-dias-pais": {
+"d": "2026-12-02T00:48:11Z",
+"de": "id"
+},
+"/explorers/fernao-mendes-pinto": {
+"d": "2026-11-26T15:53:05Z",
+"de": "id"
+},
+"/explorers/francis-drake": {
+"d": "2026-11-26T15:54:00Z",
+"de": "id"
+},
+"/explorers/francisco-de-orellana": {
+"d": "2026-11-26T15:53:23Z",
+"de": "id"
+},
+"/explorers/francisco-moreno": {
+"d": "2026-11-26T21:42:25Z",
+"de": "id"
+},
+"/explorers/frank-hurley": {
+"d": "2026-11-27T00:52:40Z",
+"de": "id"
+},
+"/explorers/frank-wild": {
+"d": "2026-11-27T00:23:10Z",
+"de": "id"
+},
+"/explorers/frank-worsley": {
+"d": "2026-11-27T00:36:52Z",
+"de": "id"
+},
+"/explorers/fridtjof-nansen": {
+"d": "2026-11-26T15:52:51Z",
+"de": "id"
+},
+"/explorers/george-vancouver": {
+"d": "2026-11-27T16:00:14Z",
+"de": "id"
+},
+"/explorers/gertrude-bell": {
+"d": "2026-11-26T15:53:09Z",
+"de": "id"
+},
+"/explorers/gil-gonzalez-davila": {
+"d": "2026-11-27T16:03:36Z",
+"de": "id"
+},
+"/explorers/hans-meyer": {
+"d": "2026-11-26T21:09:10Z",
+"de": "id"
+},
+"/explorers/henri-coudreau": {
+"d": "2026-11-26T15:54:02Z",
+"de": "id"
+},
+"/explorers/henri-guillaumet": {
+"d": "2026-11-26T15:54:09Z",
+"de": "id"
+},
+"/explorers/henri-pittier": {
+"d": "2026-11-27T16:17:23Z",
+"de": "id"
+},
+"/explorers/henry-hudson": {
+"d": "2026-11-26T19:58:40Z",
+"de": "id"
+},
+"/explorers/henry-morton-stanley": {
+"d": "2026-11-26T15:52:58Z",
+"de": "id"
+},
+"/explorers/henry-walter-bates": {
+"d": "2026-11-26T15:53:59Z",
+"de": "id"
+},
+"/explorers/hernando-de-soto": {
+"d": "2026-11-26T15:53:17Z",
+"de": "id"
+},
+"/explorers/ibn-battuta": {
+"d": "2026-11-26T15:53:12Z",
+"de": "id"
+},
+"/explorers/isabelle-eberhardt": {
+"d": "2026-11-26T15:53:18Z",
+"de": "id"
+},
+"/explorers/jacques-cartier": {
+"d": "2026-11-26T15:53:00Z",
+"de": "id"
+},
+"/explorers/jacques-cousteau": {
+"d": "2026-11-26T15:52:56Z",
+"de": "id"
+},
+"/explorers/james-bruce": {
+"d": "2026-12-05T10:22:15Z",
+"de": "id"
+},
+"/explorers/james-clark-ross": {
+"d": "2026-11-27T00:09:06Z",
+"de": "id"
+},
+"/explorers/james-cook": {
+"d": "2026-11-26T15:53:05Z",
+"de": "id"
+},
+"/explorers/jane-goodall": {
+"d": "2026-11-26T15:53:25Z",
+"de": "id"
+},
+"/explorers/jean-mermoz": {
+"d": "2026-11-26T15:54:01Z",
+"de": "id"
+},
+"/explorers/johannes-rebmann": {
+"d": "2026-11-26T22:41:56Z",
+"de": "id"
+},
+"/explorers/john-cabot": {
+"d": "2026-11-26T15:53:09Z",
+"de": "id"
+},
+"/explorers/john-franklin": {
+"d": "2026-11-26T15:54:05Z",
+"de": "id"
+},
+"/explorers/john-hanning-speke": {
+"d": "2026-11-26T15:53:20Z",
+"de": "id"
+},
+"/explorers/john-muir": {
+"d": "2026-11-26T20:28:00Z",
+"de": "id"
+},
+"/explorers/john-rae": {
+"d": "2026-11-27T01:43:17Z",
+"de": "id"
+},
+"/explorers/joseph-banks": {
+"d": "2026-11-27T15:05:30Z",
+"de": "id"
+},
+"/explorers/juan-rodriguez-cabrillo": {
+"d": "2026-11-26T15:54:07Z",
+"de": "id"
+},
+"/explorers/juan-sebastian-elcano": {
+"d": "2026-11-26T15:53:07Z",
+"de": "id"
+},
+"/explorers/juan-vazquez-de-coronado": {
+"d": "2026-11-27T16:07:46Z",
+"de": "id"
+},
+"/explorers/jules-dumont-durville": {
+"d": "2026-11-26T23:32:38Z",
+"de": "id"
+},
+"/explorers/julius-payer": {
+"d": "2026-11-26T19:31:50Z",
+"de": "id"
+},
+"/explorers/junko-tabei": {
+"d": "2026-11-26T15:54:06Z",
+"de": "id"
+},
+"/explorers/knud-rasmussen": {
+"d": "2026-11-26T15:52:55Z",
+"de": "id"
+},
+"/explorers/leif-erikson": {
+"d": "2026-11-26T15:52:52Z",
+"de": "id"
+},
+"/explorers/ludvig-mylius-erichsen": {
+"d": "2026-11-26T18:30:46Z",
+"de": "id"
+},
+"/explorers/marco-polo": {
+"d": "2026-11-26T15:54:03Z",
+"de": "id"
+},
+"/explorers/marcos-pontes": {
+"d": "2026-11-26T15:52:53Z",
+"de": "id"
+},
+"/explorers/martin-frobisher": {
+"d": "2026-11-26T19:46:06Z",
+"de": "id"
+},
+"/explorers/mary-kingsley": {
+"d": "2026-11-26T15:53:21Z",
+"de": "id"
+},
+"/explorers/matthew-henson": {
+"d": "2026-11-26T15:52:54Z",
+"de": "id"
+},
+"/explorers/matthias-zurbriggen": {
+"d": "2026-11-26T22:07:59Z",
+"de": "id"
+},
+"/explorers/michel-siffre": {
+"d": "2026-11-26T15:50:51Z",
+"de": "id"
+},
+"/explorers/nasib-al-bakri": {
+"d": "2026-11-27T17:40:29Z",
+"de": "id"
+},
+"/explorers/neil-armstrong": {
+"d": "2026-11-26T15:53:01Z",
+"de": "id"
+},
+"/explorers/norbert-casteret": {
+"d": "2026-11-26T15:52:56Z",
+"de": "id"
+},
+"/explorers/oleg-and-sophie-belly": {
+"d": "2026-11-27T01:52:09Z",
+"de": "id"
+},
+"/explorers/pedro-alvares-cabral": {
+"d": "2026-11-26T15:53:10Z",
+"de": "id"
+},
+"/explorers/pedro-teixeira": {
+"d": "2026-11-26T15:53:17Z",
+"de": "id"
+},
+"/explorers/percy-fawcett": {
+"d": "2026-11-26T15:53:13Z",
+"de": "id"
+},
+"/explorers/pero-da-covilha": {
+"d": "2026-11-26T15:53:04Z",
+"de": "id"
+},
+"/explorers/peter-freuchen": {
+"d": "2026-11-26T18:45:51Z",
+"de": "id"
+},
+"/explorers/peter-wilhelm-lund": {
+"d": "2026-12-01T15:30:46Z",
+"de": "id"
+},
+"/explorers/prince-henry-the-navigator": {
+"d": "2026-11-26T15:52:58Z",
+"de": "id"
+},
+"/explorers/reinhold-messner": {
+"d": "2026-11-26T15:53:59Z",
+"de": "id"
+},
+"/explorers/richard-burton": {
+"d": "2026-11-26T15:53:03Z",
+"de": "id"
+},
+"/explorers/richard-byrd": {
+"d": "2026-11-26T15:53:06Z",
+"de": "id"
+},
+"/explorers/richard-spruce": {
+"d": "2026-11-26T15:53:26Z",
+"de": "id"
+},
+"/explorers/roald-amundsen": {
+"d": "2026-11-26T15:50:51Z",
+"de": "id"
+},
+"/explorers/robert-falcon-scott": {
+"d": "2026-11-26T15:52:59Z",
+"de": "id"
+},
+"/explorers/robert-fitzroy": {
+"d": "2026-11-26T22:55:55Z",
+"de": "id"
+},
+"/explorers/robert-peary": {
+"d": "2026-11-26T15:53:20Z",
+"de": "id"
+},
+"/explorers/robert-schomburgk": {
+"d": "2026-11-26T21:55:40Z",
+"de": "id"
+},
+"/explorers/stephen-bishop": {
+"d": "2026-11-26T15:53:00Z",
+"de": "id"
+},
+"/explorers/sydney-possuelo": {
+"d": "2026-11-26T15:54:02Z",
+"de": "id"
+},
+"/explorers/sylvia-earle": {
+"d": "2026-11-26T15:53:11Z",
+"de": "id"
+},
+"/explorers/t-e-lawrence": {
+"d": "2026-11-27T15:59:46Z",
+"de": "id"
+},
+"/explorers/thor-heyerdahl": {
+"d": "2026-11-26T15:54:07Z",
+"de": "id"
+},
+"/explorers/umberto-nobile": {
+"d": "2026-11-26T15:52:51Z",
+"de": "id"
+},
+"/explorers/valentina-tereshkova": {
+"d": "2026-11-26T15:52:50Z",
+"de": "id"
+},
+"/explorers/vasco-da-gama": {
+"d": "2026-11-26T15:53:01Z",
+"de": "id"
+},
+"/explorers/vasco-nunez-de-balboa": {
+"d": "2026-11-26T15:54:09Z",
+"de": "id"
+},
+"/explorers/vivian-fuchs": {
+"d": "2026-11-27T01:02:37Z",
+"de": "id"
+},
+"/explorers/walter-bonatti": {
+"d": "2026-11-26T15:53:58Z",
+"de": "id"
+},
+"/explorers/wanda-rutkiewicz": {
+"d": "2026-11-26T15:54:03Z",
+"de": "id"
+},
+"/explorers/wilfred-thesiger": {
+"d": "2026-11-26T15:53:29Z",
+"de": "id"
+},
+"/explorers/willem-barentsz": {
+"d": "2026-11-26T15:53:57Z",
+"de": "id"
+},
+"/explorers/william-beebe": {
+"d": "2026-11-27T16:20:15Z",
+"de": "id"
+},
+"/explorers/william-more-gabb": {
+"d": "2026-11-27T16:13:46Z",
+"de": "id"
+},
+"/explorers/yuri-gagarin": {
+"d": "2026-11-26T15:53:16Z",
+"de": "id"
+},
+"/explorers/zheng-he": {
+"d": "2026-11-26T15:53:07Z",
+"de": "id"
+},
+"/films/agricultural-explorations-ceylon-sumatra-java": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/amazonas-o-maior-rio-do-mundo": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/apollo-8-genesis-reading": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/chang": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/en-las-ruinas-de-chan-chan": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/grass": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/in-the-land-of-the-head-hunters": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/moana": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/nanook-of-the-north": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/no-paiz-das-amazonas": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/preparativos-kon-tiki": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/the-eagle-has-landed": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/the-great-white-silence": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/films/with-byrd-at-the-south-pole": {
+"d": "2026-12-03T19:03:04Z",
+"de": "id"
+},
+"/survivors/forgotten-of-tromelin": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/harrison-okene": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/jose-salvador-alvarenga": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/maurice-and-maralyn-bailey": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/robertson-family": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/tami-oldham-ashcraft": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/tony-bullimore": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/survivors/whaleship-essex": {
+"d": "2026-12-24T10:31:39Z",
+"de": "id"
+},
+"/unsolved-mysteries/acre-geoglyphs-open-questions": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/amelia-earhart-fred-noonan-1937": {
+"d": "2026-12-24T11:04:07Z",
+"de": "id"
+},
+"/unsolved-mysteries/amundsen-latham-47-1928": {
+"d": "2026-12-24T11:04:07Z",
+"de": "id"
+},
+"/unsolved-mysteries/corte-real-brothers-1501-1502": {
+"d": "2026-12-24T12:45:36Z",
+"de": "id"
+},
+"/unsolved-mysteries/eels-sargasso-sea-spawning": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/inga-stone-brazil": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/la-perouse-vanikoro-survivors": {
+"d": "2026-12-24T11:04:07Z",
+"de": "id"
+},
+"/unsolved-mysteries/mallory-irvine-everest-1924": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/manuscript-512-lost-city": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/nungesser-coli-white-bird": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/paul-redfern-flight-to-brazil": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/percy-fawcett-disappearance": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/uss-cyclops-1918": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/unsolved-mysteries/varig-flight-967": {
+"d": "2026-12-24T10:11:58Z",
+"de": "id"
+},
+"/world/adventure-map": {
+"d": "2026-11-25T18:51:58Z",
+"de": "pagina"
+},
+"/world/adventure-territories": {
+"d": "2026-11-26T01:54:43Z",
+"de": "pagina"
+},
+"/world/aeropostale": {
+"d": "2026-11-25T16:09:00Z",
+"de": "pagina"
+},
+"/world/antarctica": {
+"d": "2026-11-26T22:21:34Z",
+"de": "pagina"
+},
+"/world/bats": {
+"d": "2026-11-28T00:07:14Z",
+"de": "pagina"
+},
+"/world/brejoes-connection": {
+"d": "2026-11-26T11:08:28Z",
+"de": "pagina"
+},
+"/world/cambridge-bay": {
+"d": "2026-11-27T10:02:50Z",
+"de": "pagina"
+},
+"/world/castles": {
+"d": "2026-11-28T00:14:02Z",
+"de": "pagina"
+},
+"/world/costa-rica": {
+"d": "2026-11-27T14:55:20Z",
+"de": "pagina"
+},
+"/world/great-explorers": {
+"d": "2026-11-25T14:07:32Z",
+"de": "pagina"
+},
+"/world/great-explorers-aviation": {
+"d": "2026-11-25T14:54:21Z",
+"de": "pagina"
+},
+"/world/great-explorers-backlands-and-indigenous-peoples": {
+"d": "2026-11-25T14:54:23Z",
+"de": "pagina"
+},
+"/world/great-explorers-caves-and-underground": {
+"d": "2026-11-26T13:02:22Z",
+"de": "pagina"
+},
+"/world/great-explorers-deserts-and-great-crossings": {
+"d": "2026-11-26T01:11:33Z",
+"de": "pagina"
+},
+"/world/great-explorers-jungles-and-rainforests": {
+"d": "2026-11-26T11:48:53Z",
+"de": "pagina"
+},
+"/world/great-explorers-mountains": {
+"d": "2026-11-25T14:54:23Z",
+"de": "pagina"
+},
+"/world/great-explorers-oceans-and-navigation": {
+"d": "2026-11-25T14:54:20Z",
+"de": "pagina"
+},
+"/world/great-explorers-poles": {
+"d": "2026-11-25T14:54:19Z",
+"de": "pagina"
+},
+"/world/great-explorers-rivers-and-great-descents": {
+"d": "2026-11-26T12:19:21Z",
+"de": "pagina"
+},
+"/world/great-explorers-science": {
+"d": "2026-11-25T14:54:23Z",
+"de": "pagina"
+},
+"/world/great-explorers-space-and-stratosphere": {
+"d": "2026-11-26T13:31:12Z",
+"de": "pagina"
+},
+"/world/highlight-of-the-day": {
+"d": "2026-12-14T01:51:49Z",
+"de": "pagina"
+},
+"/world/historic-expeditions": {
+"d": "2026-12-09T08:20:20Z",
+"de": "pagina"
+},
+"/world/inuit": {
+"d": "2026-11-26T02:13:58Z",
+"de": "pagina"
+},
+"/world/living-jewels-of-costa-rica": {
+"d": "2026-11-28T13:07:34Z",
+"de": "pagina"
+},
+"/world/northeast-greenland": {
+"d": "2026-11-26T16:48:24Z",
+"de": "pagina"
+},
+"/world/northwest-passage": {
+"d": "2026-11-26T21:13:22Z",
+"de": "pagina"
+},
+"/world/pantanal": {
+"d": "2026-11-26T20:01:09Z",
+"de": "pagina"
+},
+"/world/pantanal-fires-2020": {
+"d": "2026-11-26T21:20:05Z",
+"de": "pagina"
+},
+"/world/partner-expeditions": {
+"d": "2026-12-03T06:52:48Z",
+"de": "pagina"
+},
+"/world/polar-route": {
+"d": "2026-11-26T10:59:43Z",
+"de": "pagina"
+},
+"/world/portuguese-navigators": {
+"d": "2026-11-25T16:49:29Z",
+"de": "pagina"
+},
+"/world/routes-and-trails": {
+"d": "2026-11-27T14:55:15Z",
+"de": "pagina"
+},
+"/world/socotra": {
+"d": "2026-11-25T21:53:51Z",
+"de": "pagina"
+},
+"/world/the-leap": {
+"d": "2026-11-26T17:09:46Z",
+"de": "pagina"
+},
+"/world/unsung-heroes": {
+"d": "2026-12-13T17:41:17Z",
+"de": "pagina"
+},
+"/world/world-by-land": {
+"d": "2026-11-26T02:54:24Z",
+"de": "pagina"
+},
+"/world/yellowstone": {
+"d": "2026-11-26T01:47:07Z",
+"de": "pagina"
+}
+},
+"sem": {
+"/accidental-discoveries/altamira-look-up": "sem id no repositório",
+"/accidental-discoveries/angel-falls-gold": "sem id no repositório",
+"/accidental-discoveries/bermuda-sea-venture": "sem id no repositório",
+"/accidental-discoveries/carlsbad-bats": "sem id no repositório",
+"/accidental-discoveries/coelacanth": "sem id no repositório",
+"/accidental-discoveries/columbus-miscalculation": "sem id no repositório",
+"/accidental-discoveries/dead-sea-scrolls-stone": "sem id no repositório",
+"/accidental-discoveries/dinosaur-eggs-gobi": "sem id no repositório",
+"/accidental-discoveries/easter-island-roggeveen": "sem id no repositório",
+"/accidental-discoveries/galapagos-detour": "sem id no repositório",
+"/accidental-discoveries/hydrothermal-vents": "sem id no repositório",
+"/accidental-discoveries/lascaux-dog": "sem id no repositório",
+"/accidental-discoveries/machu-picchu-lost-found": "sem id no repositório",
+"/accidental-discoveries/naica-crystal-sauna": "sem id no repositório",
+"/accidental-discoveries/otzi-iceman": "sem id no repositório",
+"/accidental-discoveries/pitcairn-mutiny": "sem id no repositório",
+"/accidental-discoveries/son-doong-forgotten": "sem id no repositório",
+"/accidental-discoveries/surtsey-new-island": "sem id no repositório",
+"/accidental-discoveries/sutter-gold": "sem id no repositório",
+"/accidental-discoveries/velcro-burrs": "sem id no repositório",
+"/destinations/cape-chelyuskin": "sem id no repositório",
+"/destinations/murmansk": "sem id no repositório",
+"/destinations/northeast-passage": "sem id no repositório",
+"/destinations/northwest-passage": "sem id no repositório",
+"/destinations/raja-ampat": "sem id no repositório",
+"/destinations/salar-de-uyuni": "sem id no repositório",
+"/destinations/socotra": "sem id no repositório",
+"/explorers/abdullah-susi": "sem id no repositório",
+"/explorers/ahmad-ibn-majid": "sem id no repositório",
+"/explorers/alan-eustace": "sem id no repositório",
+"/explorers/aleksander-doba": "sem id no repositório",
+"/explorers/alexandre-rodrigues-ferreira": "sem id no repositório",
+"/explorers/alexei-leonov": "sem id no repositório",
+"/explorers/annie-smith-peck": "sem id no repositório",
+"/explorers/barao-de-langsdorff": "sem id no repositório",
+"/explorers/bertrand-piccard": "sem id no repositório",
+"/explorers/beryl-markham": "sem id no repositório",
+"/explorers/brian-jones": "sem id no repositório",
+"/explorers/bruce-heezen": "sem id no repositório",
+"/explorers/bungaree": "sem id no repositório",
+"/explorers/don-walsh": "sem id no repositório",
+"/explorers/edmund-hillary": "sem id no repositório",
+"/explorers/edward-whymper": "sem id no repositório",
+"/explorers/emilie-snethlage": "sem id no repositório",
+"/explorers/felicity-aston": "sem id no repositório",
+"/explorers/francis-beaufort": "sem id no repositório",
+"/explorers/freya-stark": "sem id no repositório",
+"/explorers/gertrude-ederle": "sem id no repositório",
+"/explorers/hercule-florence": "sem id no repositório",
+"/explorers/hermann-buhl": "sem id no repositório",
+"/explorers/hudson-stuck": "sem id no repositório",
+"/explorers/igor-bely": "sem id no repositório",
+"/explorers/james-chuma": "sem id no repositório",
+"/explorers/jeanne-baret": "sem id no repositório",
+"/explorers/jerzy-kukuczka": "sem id no repositório",
+"/explorers/kintup": "sem id no repositório",
+"/explorers/kristin-harila": "sem id no repositório",
+"/explorers/lincoln-ellsworth": "sem id no repositório",
+"/explorers/louis-lachenal": "sem id no repositório",
+"/explorers/luis-vaz-de-torres": "sem id no repositório",
+"/explorers/malinche": "sem id no repositório",
+"/explorers/maria-sibylla-merian": "sem id no repositório",
+"/explorers/marie-tharp": "sem id no repositório",
+"/explorers/martin-alonso-pinzon": "sem id no repositório",
+"/explorers/maurice-herzog": "sem id no repositório",
+"/explorers/meriwether-lewis": "sem id no repositório",
+"/explorers/michael-collins": "sem id no repositório",
+"/explorers/nain-singh": "sem id no repositório",
+"/explorers/nikolai-przhevalsky": "sem id no repositório",
+"/explorers/nirmal-purja": "sem id no repositório",
+"/explorers/sacadura-cabral": "sem id no repositório",
+"/explorers/sacagawea": "sem id no repositório",
+"/explorers/salomon-august-andree": "sem id no repositório",
+"/explorers/samuel-fritz": "sem id no repositório",
+"/explorers/sven-hedin": "sem id no repositório",
+"/explorers/tenjen-lama-sherpa": "sem id no repositório",
+"/explorers/tenzing-norgay": "sem id no repositório",
+"/explorers/vicente-yanez-pinzon": "sem id no repositório",
+"/explorers/walter-harper": "sem id no repositório",
+"/explorers/william-bligh": "sem id no repositório",
+"/explorers/william-clark": "sem id no repositório",
+"/galerias/alberto-andrich-a-beleza-oculta-da-natureza": "site antigo: criado em 17/08/2023",
+"/galerias/alberto-andrich-santorini": "site antigo: criado em 18/12/2024",
+"/galerias/alexandre-socci-caiaques-no-artico": "site antigo: criado em 17/08/2023",
+"/galerias/alexandre-socci-svalbard": "site antigo: criado em 17/08/2023",
+"/galerias/antarctica": "sem id no repositório",
+"/galerias/arthur-simoes-pedal-pelo-mundo": "site antigo: criado em 17/08/2023",
+"/galerias/arthur-simoes-pedal-pelo-mundo-ii": "site antigo: criado em 17/08/2023",
+"/galerias/brejoes": "sem id no repositório",
+"/galerias/campanha-adventure-sports-fair-2013": "site antigo: criado em 17/08/2023",
+"/galerias/castles": "sem id no repositório",
+"/galerias/jalapao": "site antigo: criado em 17/08/2023",
+"/galerias/joias-vivas-da-costa-rica": "sem id no repositório",
+"/galerias/mike-oshea-explorador-polar": "site antigo: criado em 17/08/2023",
+"/galerias/monte-aconcagua-aereo": "site antigo: criado em 17/08/2023",
+"/galerias/morcegos": "sem id no repositório",
+"/galerias/nordeste-da-groenlandia": "sem id no repositório",
+"/galerias/pantanal": "sem id no repositório",
+"/galerias/passagem-noroeste": "sem id no repositório",
+"/galerias/raja-ampat": "sem id no repositório",
+"/galerias/roy-rudnick-e-michelle-weiss-afeganistao": "site antigo: criado em 17/08/2023",
+"/galerias/roy-rudnick-e-michelle-weiss-manguistau": "site antigo: criado em 17/08/2023",
+"/galerias/roy-rudnick-e-michelle-weiss-russia": "site antigo: criado em 17/08/2023",
+"/galerias/ruver-bandeira-abismo-anhumas": "site antigo: criado em 02/09/2023",
+"/galerias/salar-de-uyuni": "site antigo: criado em 17/08/2023",
+"/galerias/thistlegorm": "sem id no repositório",
+"/galerias/valter-patrial": "site antigo: criado em 17/08/2023",
+"/galerias/valter-patrial-onca-pintada": "site antigo: criado em 17/08/2023",
+"/galerias/valter-patrial-patagonia": "site antigo: criado em 17/08/2023",
+"/galerias/yellowstone": "sem id no repositório",
+"/historias/de-volta-as-origens-da-terra": "site antigo: criado em 17/08/2023",
+"/historias/nos-trilhos-da-vida": "site antigo: criado em 17/08/2023",
+"/historias/o-arco-de-pedras-secas": "site antigo: criado em 12/09/2023",
+"/historias/onca-pintada": "site antigo: criado em 17/08/2023",
+"/historias/paepalanthus": "site antigo: criado em 07/09/2023",
+"/historias/pedalando-na-agua": "site antigo: criado em 17/08/2023",
+"/historias/porta-aberta-nas-alturas": "site antigo: criado em 17/08/2023",
+"/historias/sol-sob-a-agua": "site antigo: criado em 17/08/2023",
+"/historias/uma-manha-especial": "site antigo: criado em 17/08/2023",
+"/historias/vestidos-e-tubaroes": "site antigo: criado em 17/08/2023",
+"/mishaps/akeley-leopard": "sem id no repositório",
+"/mishaps/amundsen-south-pole": "sem id no repositório",
+"/mishaps/andree-balloon-photos": "sem id no repositório",
+"/mishaps/annie-londonderry-bicycle": "sem id no repositório",
+"/mishaps/barentsz-deadly-heating": "sem id no repositório",
+"/mishaps/bombard-castaway-menu": "sem id no repositório",
+"/mishaps/cabeza-de-vaca-doctor": "sem id no repositório",
+"/mishaps/cartier-fools-gold": "sem id no repositório",
+"/mishaps/cook-first-kangaroo": "sem id no repositório",
+"/mishaps/franklin-ate-his-boots": "sem id no repositório",
+"/mishaps/freuchen-dung-knife": "sem id no repositório",
+"/mishaps/hans-staden-lunch": "sem id no repositório",
+"/mishaps/harrer-escape-tibet": "sem id no repositório",
+"/mishaps/ibn-battuta-lost-ship": "sem id no repositório",
+"/mishaps/jeanne-baret-stowaway": "sem id no repositório",
+"/mishaps/john-ross-not-dead": "sem id no repositório",
+"/mishaps/larry-walters-lawn-chair": "sem id no repositório",
+"/mishaps/lewis-shot-in-the-backside": "sem id no repositório",
+"/mishaps/marco-polo-prison": "sem id no repositório",
+"/mishaps/mary-kingsley-skirt": "sem id no repositório",
+"/mishaps/mawson-double-sole": "sem id no repositório",
+"/mishaps/nansen-small-world": "sem id no repositório",
+"/mishaps/nobile-titina": "sem id no repositório",
+"/mishaps/orellana-amazon": "sem id no repositório",
+"/mishaps/pike-wrong-river": "sem id no repositório",
+"/mishaps/rene-caillie-timbuktu": "sem id no repositório",
+"/mishaps/roosevelt-river-of-doubt": "sem id no repositório",
+"/mishaps/santos-dumont-hotel-roof": "sem id no repositório",
+"/mishaps/shackleton-remember-me": "sem id no repositório",
+"/mishaps/stanley-livingstone": "sem id no repositório",
+"/world/expeditions": "site antigo: criado em 09/05/2019",
+"/world/explorers-and-adventurers": "site antigo: criado em 04/05/2019",
+"/world/one-photo-one-story": "site antigo: criado em 18/04/2019"
+}
+}

@@ -1,0 +1,10 @@
+--- a/worker/porteiro.js	2026-12-26 20:52:36.617237036 -0300
++++ b/worker/porteiro.js	2026-12-26 20:52:36.634301155 -0300
+@@ -274,6 +274,7 @@
+       .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST)
+       .on('nav a[href*="itineraries"], nav a[href*="roteiros"], footer a[href*="itineraries"], footer a[href*="roteiros"], [class*="menu"] a[href*="itineraries"], [class*="menu"] a[href*="roteiros"], [class*="footer"] a[href*="itineraries"], [class*="footer"] a[href*="roteiros"]', TIRA_ROT).on('a[href*="itineraries"], a[href*="roteiros"]', MUDA_ROT) // esta ordem: a segunda troca o endereço
+       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd(ld)) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
++      .on('a[data-was-rss]', { element(e) { if (!rss) { e.remove(); return; } const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); e.setAttribute('href', (m ? '/' + m[1] : '') + '/rss.xml'); } }) // 26/12/2026: ícone do RSS no rodapé leva ao da língua da página; com o RSS desligado, o ícone some
+       .on('img', altDaFoto(url)).on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
+       .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (rss) f.before(rede(() => rss.etiqueta(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + FOTO_PADRAO + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
+       .transform(r);

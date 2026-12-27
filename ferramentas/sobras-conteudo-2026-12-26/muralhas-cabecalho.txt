@@ -1,0 +1,25 @@
+# Reportagem Muralhas: 7 fatos a corrigir (26/12/2026)
+**A página é fixa, fora do CMS** (`/world/castles`, id `6b0a1ccafc5b63800b099193`), e o texto dela não está no repositório. Por isso não há fila: a conversa principal aplica no Webflow.
+
+**Atenção:** a coluna "Antes" é a da ficha antiga do Mapa da aventura (v3 e v4), que nasceu desta reportagem. O texto da página pode ser outro. Ache o trecho pela linha "Procurar" e mude **só o dado errado**, mantendo a redação da página. A coluna "Depois" é a redação já no ar no mapa, com segunda leitura.
+
+## Passos
+1. Ler o texto da página nas 4 línguas e guardar o "antes" em `backup-webflow/`.
+2. Procurar cada termo. Se a página não disser aquilo, não acrescentar nada (menos em Bam, onde falta o terremoto).
+3. Trocar nas 4 línguas; olhar também legendas, alt, a linha do tempo da página e os dados estruturados.
+4. Publicar só no espelho, ver claro e escuro, e então no oficial.
+
+## Fontes (abertas de novo em 26/12/2026, por ferramenta de resumo)
+| Castelo | Fonte | O que diz | Data da página |
+|---|---|---|---|
+| Alhambra | [Unesco, Memória do Mundo](https://media.unesco.org/sites/default/files/webform/mow001/santa_fe_capitulations.pdf) | Contrato assinado em 17/4/1492 em Santa Fé | 27/11/2007 |
+| Pena | [Turismo de Sintra](https://visitsintra.travel/en/visit/monuments/national-palace-of-pena) | Segundo ponto mais alto; a Cruz Alta tem 528 m | sem data (rodapé 2024) |
+| Bam | [Unesco, estado de conservação](https://whc.unesco.org/en/soc/1847) | Dano grave em dezembro de 2003; estabilização avançou | 2013 |
+| Amber | [Turismo da Índia](https://www.incredibleindia.gov.in/en/rajasthan/jaipur/amber-fort) | Encomendado por Man Singh I em 1592 | sem data |
+| San Felipe | [Fortificações de Cartagena](https://fortificacionescartagena.com.co/?p=4581) | Ordem de 20/9/1647; primeira parte pronta em 12/10/1657 | sem data |
+| Mouros | [Parques de Sintra](https://parquesdesintra.pt/media/k32p00j4/mouros_pt.pdf) | "cerca do século X" | sem data (2018 e 2019 no logotipo) |
+| Segóvia | [Alcázar de Segóvia](https://www.alcazardesegovia.com/wp-content/uploads/2025/06/la_fortaleza_del_alcazar.pdf) | Incêndios de 1681 e 1862; o autor refuta a queda de 1258. Li só o começo do livro | cita obras de 2024 |
+
+**Não achado em fonte oficial:** Jai Singh I no século XVII (a página da Índia só fala de Man Singh; a segunda leitura anterior cita a [Unesco](https://whc.unesco.org/en/list/247/), que não reabri); Mouros refeito em 1375; Bam "a maior construção de adobe do mundo". Nesta última, se a frase estiver na página, recomendo "considerada a maior" ("considered the largest", "considerada la mayor", "considérée comme la plus grande").
+
+## Tabela

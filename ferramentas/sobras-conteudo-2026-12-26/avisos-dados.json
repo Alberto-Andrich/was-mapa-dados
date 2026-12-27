@@ -1,0 +1,2642 @@
+[
+ {
+  "slug": "taroko-gorge",
+  "tipo": "LUGAR",
+  "falta": "Os deslizamentos estão no texto de abertura; a Segurança já avisa da queda de pedra",
+  "fonte": "seg-prazos-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "RA": {
+    "topo": [
+     "Há marcas de queda nas encostas e gente de capacete trabalhando.",
+     "Depois vieram tufões e mais deslizamentos."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "swiss-national-park",
+  "tipo": "LUGAR",
+  "falta": "O parque fecha com neve; quedas não estão na Segurança",
+  "fonte": "e82-parque-nacional-suico (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {}
+  }
+ },
+ {
+  "slug": "inle-lake",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "e122-mianmar (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: água, mata e templos na Ásia",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "burkina-faso",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas na África Ocidental",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "cameroon",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no golfo da Guiné",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "central-african-republic",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas na África Central",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "chad",
+  "tipo": "NAOIR",
+  "falta": "Malária e calor",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas em outras partes da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {},
+   "CA": {
+    "O que ver quando for possível": [
+     "Um poço d’água entre paredões de arenito onde bebem camelos e ainda vivem alguns crocodilos, restos de um Saara verde."
+    ],
+    "Lugares parecidos no mundo": [
+     "Grandes rochas no deserto, com poços d’água e arte rupestre."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mali",
+  "tipo": "NAOIR",
+  "falta": "Malária e calor",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas na África Ocidental",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {},
+   "CA": {}
+  }
+ },
+ {
+  "slug": "niger",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas em outras partes da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "nigeria",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no golfo da Guiné",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "south-sudan",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no leste da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "sudan",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no nordeste da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "libya",
+  "tipo": "NAOIR",
+  "falta": "Calor do deserto",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no norte da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "CA": {}
+  }
+ },
+ {
+  "slug": "somalia",
+  "tipo": "NAOIR",
+  "falta": "Minas terrestres, que estão no alerta do próprio site; malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas no Chifre da África e no leste da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MI": {},
+   "ML": {}
+  }
+ },
+ {
+  "slug": "yemen",
+  "tipo": "NAOIR",
+  "falta": "Malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "Alternativas na Arábia",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "ML": {}
+  }
+ },
+ {
+  "slug": "lalibela",
+  "tipo": "NAOIR",
+  "falta": "Minas, que estão no alerta do próprio site para a Etiópia",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outros lugares talhados na rocha",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MI": {}
+  }
+ },
+ {
+  "slug": "erta-ale",
+  "tipo": "NAOIR",
+  "falta": "Minas, que estão no alerta do próprio site para a Etiópia",
+  "fonte": "seguranca-urgentes-1",
+  "secoes": [
+   "Situação atual",
+   "O que havia para fazer",
+   "Mapa da WAS",
+   "Melhor época",
+   "Como chegar",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "MI": {}
+  }
+ },
+ {
+  "slug": "simien-mountains",
+  "tipo": "NAOIR",
+  "falta": "Minas, que estão no alerta do próprio site para a Etiópia; quedas fora da Segurança",
+  "fonte": "e179-simien (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outras montanhas da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MI": {},
+   "QU": {
+    "topo": [
+     "De manhã, os geladas saem das saliências do penhasco onde passaram a noite.",
+     "A beira dos penhascos das Montanhas Simien.",
+     "Os penhascos chegam a uns 1.500 metros de queda."
+    ],
+    "Alternativas: outras montanhas da África": [
+     "Mas estes destinos da WAS também têm altitude, penhascos ou aldeias de montanha.",
+     "Uma queda de 192 metros num cânion de basalto, no alto das montanhas do Lesoto."
+    ],
+    "O que ver quando for possível": [
+     "Vive entre 2.500 e 4.500 metros, em encostas muito íngremes.",
+     "A rota clássica, com três noites, liga os acampamentos da beira do penhasco."
+    ],
+    "Lugares parecidos no mundo": [
+     "Penhascos, cabras de montanha e aldeias no alto existem em outros continentes."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "carpathian-national-nature-park",
+  "tipo": "NAOIR",
+  "falta": "Minas e munição não detonada",
+  "fonte": "e83-carpatos-ucrania (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outras montanhas do leste europeu",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MI": {}
+  }
+ },
+ {
+  "slug": "band-e-amir-national-park",
+  "tipo": "NAOIR",
+  "falta": "Minas; frio",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: água azul entre pedras",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MI": {},
+   "FR": {
+    "Natureza": [
+     "O inverno chega a cerca de −20 °C, e os lagos congelam.",
+     "Mais de 170 espécies de aves já foram registradas, entre elas o tentilhão-da-neve-afegão."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "virunga-national-park",
+  "tipo": "NAOIR",
+  "falta": "Ebola, malária, erupção e gases do Nyiragongo. O guia do Nyiragongo já avisa",
+  "fonte": "avisos-4-paises-2026-12-25",
+  "secoes": [
+   "Situação atual",
+   "Onde mais vivem gorilas",
+   "O que havia para fazer",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Os guardas de Virunga",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "DO": {},
+   "ML": {},
+   "ER": {
+    "História": [
+     "Erupção do Nyiragongo atinge a periferia de Goma."
+    ]
+   },
+   "GA": {}
+  }
+ },
+ {
+  "slug": "mount-nyiragongo",
+  "tipo": "NAOIR",
+  "falta": "Minas e malária",
+  "fonte": "seg-convites-1",
+  "secoes": [
+   "Situação atual",
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "MI": {},
+   "ML": {}
+  }
+ },
+ {
+  "slug": "citadelle-laferriere",
+  "tipo": "NAOIR",
+  "falta": "Malária e cólera: conferir",
+  "fonte": "trafego-otimiza-2026-12-22-0144",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "ML": {},
+   "DO": {}
+  }
+ },
+ {
+  "slug": "western-sahara",
+  "tipo": "NAOIR",
+  "falta": "Calor do deserto",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas na costa atlântica do Saara",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "CA": {}
+  }
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "tipo": "NAOIR",
+  "falta": "Avalanche, fendas e frio",
+  "fonte": "e88-altai (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: lagos de geleira e trilhas de vários dias",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "AV": {},
+   "FR": {
+    "topo": [
+     "É uma terra de vales largos, rios cor de leite e montanhas com neve o ano todo."
+    ],
+    "Natureza": [
+     "É uma das últimas casas do leopardo-das-neves na Rússia e do argali do Altai, o maior carneiro selvagem do mundo."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mount-elbrus",
+  "tipo": "NAOIR",
+  "falta": "Altitude, fendas e tempestade estão no texto, fora da Segurança",
+  "fonte": "seg-decisoes-1",
+  "secoes": [
+   "Situação atual",
+   "A montanha, de longe",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "AL": {
+    "topo": [
+     "Altitude",
+     "altitude do último teleférico"
+    ],
+    "A montanha, de longe": [
+     "Altitude"
+    ]
+   },
+   "AV": {
+    "A montanha, de longe": [
+     "Elas têm fendas escondidas, principalmente na face norte."
+    ]
+   },
+   "FR": {
+    "topo": [
+     "O frio, o vento e as tempestades súbitas fazem do Elbrus uma montanha que mata todos os anos."
+    ],
+    "A montanha, de longe": [
+     "É o lado mais frio e mais vazio da montanha.",
+     "Tempestade e neblina",
+     "Com neblina, a encosta larga e branca vira um labirinto."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "putorana-plateau",
+  "tipo": "NAOIR",
+  "falta": "Ursos e frio",
+  "fonte": "seg-convites-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outras terras selvagens do norte",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "AN": {
+    "Alternativas: outras terras selvagens do norte": [
+     "A tundra da baía de Hudson, com ursos-polares, belugas e aurora boreal."
+    ],
+    "Natureza": [
+     "O carneiro-da-neve de Putorana, isolado há milhares de anos, só existe neste planalto, e há também ursos, lobos, carcajus e mais de cem espécies de aves."
+    ]
+   },
+   "FR": {
+    "O que ver quando for possível": [
+     "As poucas expedições acontecem entre julho e começo de setembro, de barco pelos lagos ou de helicóptero, ou em março e abril, sobre a neve."
+    ],
+    "Natureza": [
+     "O carneiro-da-neve de Putorana, isolado há milhares de anos, só existe neste planalto, e há também ursos, lobos, carcajus e mais de cem espécies de aves."
+    ],
+    "História": [
+     "A reserva natural foi criada no fim da década de 1980 para proteger as renas e o carneiro-da-neve."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "kola-superdeep-borehole",
+  "tipo": "NAOIR",
+  "falta": "Socorro longe",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Para continuar na WAS",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "IS": {
+    "Mapa da WAS": [
+     "O mapa mostra o poço no noroeste da Península de Kola, perto de Zapolyarny e longe de Murmansk, a capital da região."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "socotra",
+  "tipo": "NAOIR",
+  "falta": "Mar de monção, ondas e correntes",
+  "fonte": "socotra-guia-2",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outras ilhas de natureza única",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "MA": {}
+  }
+ },
+ {
+  "slug": "qadisha-valley",
+  "tipo": "LUGAR",
+  "falta": "Quedas no penhasco",
+  "fonte": "e114-libano (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outros vales de montanha",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "QU": {
+    "topo": [
+     "No alto, casas de pedra ficam bem na beira do penhasco.",
+     "O vale de Qadisha, com casas na beira do penhasco."
+    ],
+    "Natureza": [
+     "Hoje o lugar é protegido, e a UNESCO pede cuidado com construções novas nas bordas do vale e com o número de visitantes."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "barranca-del-cobre",
+  "tipo": "LUGAR",
+  "falta": "Calor no fundo do cânion",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "CA": {
+    "Quando ir": [
+     "No fundo dos cânions faz calor o ano todo."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "antigua-guatemala-and-lake-atitlan",
+  "tipo": "LUGAR",
+  "falta": "Erupção do Fuego",
+  "fonte": "e278-antigua-guatemala-and-lake-atitlan (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "ER": {
+    "topo": [
+     "Mais longe, o Fuego solta uma nuvem cinza, e ninguém na rua levanta a cabeça."
+    ],
+    "Natureza": [
+     "O lago ocupa a cratera de uma erupção enorme, de uns 79.500 anos atrás."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "arenal-monteverde",
+  "tipo": "LUGAR",
+  "falta": "Erupção e área proibida do vulcão",
+  "fonte": "lote8-2 (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "ER": {
+    "topo": [
+     "O Arenal parou em 2010, depois de 42 anos de erupções, e hoje solta só um pouco de vapor.",
+     "última erupção"
+    ],
+    "História": [
+     "O Arenal para, depois de 42 anos de erupções."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "arikok",
+  "tipo": "LUGAR",
+  "falta": "Ondas e quedas",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "O que fazer": [
+     "Não entre na água se as ondas estiverem passando por cima das pedras.",
+     "Praias de areia na costa de mar aberto.",
+     "Fique na areia, longe das ondas."
+    ]
+   },
+   "QU": {}
+  }
+ },
+ {
+  "slug": "bounty-bay-pitcairn",
+  "tipo": "LUGAR",
+  "falta": "Ondas no desembarque",
+  "fonte": "e149-bounty-bay (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "Um barco comprido encosta ao lado e sobe e desce com a onda."
+    ],
+    "Como chegar": [
+     "Com onda, a passagem é difícil para quem tem pouca mobilidade."
+    ],
+    "Natureza": [
+     "Por isso a onda chega direto ao cais."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "caminito-del-rey",
+  "tipo": "LUGAR",
+  "falta": "Calor",
+  "fonte": "correcoes-lote10-2",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "CA": {
+    "Quando ir": [
+     "Em julho e agosto chega a 33 °C, e o calor forte também pode fechar o caminho.",
+     "e nov., ou já calor, jun.",
+     "a fev., ou calor forte, jul."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "chapada-dos-guimaraes-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas no paredão",
+  "fonte": "seg-leitura2c-4",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "A Chapada dos Guimarães fica a uma hora e meia de Cuiabá, na borda entre o cerrado e o Pantanal.",
+     "A cachoeira Véu de Noiva cai 86 metros num cânion de arenito vermelho.",
+     "de queda do Véu de Noiva"
+    ],
+    "O que fazer": [
+     "Uma trilha autoguiada de 650 metros leva ao mirante da queda de 86 metros, que despenca num cânion de mata.",
+     "Percurso de cerca de 4,6 km ida e volta pelo córrego Independência, com seis quedas d’água, entre elas a Prainha e a Andorinhas."
+    ],
+    "Como chegar": [
+     "A MT-251 pode fechar com chuva forte no Portão do Inferno, onde cai terra e pedra: aconteceu em 23 de dezembro de 2025."
+    ],
+    "Natureza": [
+     "Flores do cerrado nas bordas da chapada."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "chimgan-mountains",
+  "tipo": "LUGAR",
+  "falta": "Frio e quedas na crista",
+  "fonte": "e116-uzbequistao (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "topo": [
+     "Atrás, os morros vão sumindo na névoa, um depois do outro.",
+     "Vale verde em Chimgan, com os morros na névoa.",
+     "Neve"
+    ],
+    "Quando ir": [
+     "A primavera chega ao meio da montanha em abril, mas no alto a neve pode durar até o meio do verão.",
+     "A neve é mais confiável do fim de dezembro a fevereiro.",
+     "· ■ Neve e esqui, dez."
+    ],
+    "Natureza": [
+     "Ali vivem o leopardo-das-neves, o urso-pardo-do-tien-shan, o lince e a marmota-de-menzbier."
+    ]
+   },
+   "QU": {}
+  }
+ },
+ {
+  "slug": "cradle-mountain-tasmania",
+  "tipo": "LUGAR",
+  "falta": "Quedas no trecho íngreme",
+  "fonte": "lote7-resto (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "Na beira do lago há uma casa de barcos de madeira velha, e a água é tão transparente que dá para contar as pedras."
+    ],
+    "O que fazer": [
+     "Conte cerca de 3 horas, com trechos íngremes."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "forbidden-island-saipan",
+  "tipo": "LUGAR",
+  "falta": "Quedas na trilha com cordas e calor",
+  "fonte": "e145-forbidden-island (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "A encosta verde cai de repente, e lá embaixo a espuma branca abre e fecha entre as pedras.",
+     "curta, íngreme, com cordas"
+    ],
+    "O que fazer": [
+     "O carro fica na beira da estrada.",
+     "Nestes penhascos morreram centenas de civis e soldados japoneses em 1944.",
+     "Fale baixo, não suba nos monumentos e fique atrás da grade."
+    ],
+    "Natureza": [
+     "É proibido pescar, usar moto aquática, levar conchas ou plantas e pisar no recife exposto."
+    ],
+    "História": [
+     "No fim dela, muitos civis japoneses morreram nos penhascos do norte, com medo de serem capturados."
+    ]
+   },
+   "CA": {
+    "Quando ir": [
+     "Faz calor o ano todo, com máxima média perto de 29 °C.",
+     "Saia cedo e leve bastante água."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "grace-bay",
+  "tipo": "LUGAR",
+  "falta": "Corrente no canal e tempo entre mergulho e voo",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "Na costa norte de Providenciales, um recife de barreira segura as ondas longe da praia."
+    ],
+    "Como chegar": [
+     "Há correnteza no canal; vá com cuidado ou com guia."
+    ],
+    "Natureza": [
+     "O recife de barreira do norte de Providenciales quebra as ondas antes da praia."
+    ]
+   },
+   "ME": {
+    "Como chegar": [
+     "Se mergulhar com cilindro, espere pelo menos 18 horas depois do último mergulho antes de voar (DAN).",
+     "Há uma câmara hiperbárica na clínica Associated Medical Practices, na Leeward Highway, em Providenciales."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "gunung-mulu-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas na subida dos Pinnacles",
+  "fonte": "seg-ajustes-3",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "QU": {
+    "O que fazer": [
+     "Três dias: barco e 8,8 km de trilha até o Camp 5, depois uma subida de 2,4 km muito íngreme, com escadas e cordas, até o mirante das lâminas de calcário."
+    ],
+    "Roteiros sugeridos": [
+     "É obrigatório ir com guia, e o parque não recomenda a subida a menores de 17 anos nem a quem tem vertigem."
+    ],
+    "Melhor época": [
+     "Mulu é úmido o ano todo, e a chuva costuma cair à tarde."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "jasper-national-park",
+  "tipo": "LUGAR",
+  "falta": "Frio",
+  "fonte": "continente-certo",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "Quando ir": [
+     "De novembro a abril há neve e frio.",
+     "Pneus de inverno ou correntes são obrigatórios nela de 1º de novembro a 31 de março, e sempre que houver neve ou gelo na pista.",
+     "· ■ Neve, frio forte e poucos serviços, nov."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "jericoacoara-national-park",
+  "tipo": "LUGAR",
+  "falta": "Direção em areia",
+  "fonte": "seg-leitura2c-6",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "VE": {
+    "Como chegar": [
+     "De Fortaleza a Jijoca são cerca de 280 km de estrada asfaltada; de lá até a vila, o caminho é de areia, só em veículo 4x4 ou transfer credenciado.",
+     "Ônibus ou transfer até Jijoca, depois 4x4 pela areia."
+    ],
+    "História": [
+     "Até os anos 1980, Jericoacoara era uma vila de pescadores sem luz elétrica nem estrada."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "jotunheimen-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas em Besseggen e frio",
+  "fonte": "e73-jotunheimen (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "O que fazer": [
+     "A clássica: barco de Gjendesheim a Memurubu e volta a pé pela crista até Gjendesheim, cerca de 14 km e 6 a 8 horas, com trechos íngremes e expostos onde se usa as mãos."
+    ]
+   },
+   "FR": {
+    "Quando ir": [
+     "A temporada é curta: de fim de junho a meados de setembro a neve sai das trilhas altas, os barcos do Gjende funcionam e as cabanas abrem.",
+     "Fora disso a montanha é de inverno: neve até junho, dias curtos e frio forte.",
+     "■ Trilhas sem neve, barco do Gjende e cabanas abertas, jul."
+    ],
+    "Segurança": [
+     "O tempo muda rápido na montanha: neblina, vento forte e neve podem chegar mesmo em agosto.",
+     "Leve roupa de inverno, comida e mapa, avise alguém do roteiro e siga a regra norueguesa de voltar a tempo, sem vergonha."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "kakadu-national-park",
+  "tipo": "LUGAR",
+  "falta": "Cheias",
+  "fonte": "seg-leitura2c-3",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "EN": {
+    "topo": [
+     "Kakadu é o maior parque nacional terrestre da Austrália: quase 20 mil km² de planícies que alagam na chuva, rios cheios de crocodilos, florestas de monção e uma muralha de arenito com centenas de quilômetros."
+    ],
+    "O que fazer": [
+     "Uma caminhada pela mata de monção leva a um poço escuro no fundo de um desfiladeiro, com uma cachoeira na parede."
+    ],
+    "Roteiros sugeridos": [
+     "Voo panorâmico sobre as cachoeiras cheias."
+    ],
+    "Natureza": [
+     "Kakadu reúne quase todos os ambientes do norte da Austrália: o planalto de Arnhem Land, a escarpa, florestas de eucalipto, matas de monção, planícies alagáveis, manguezais e a costa."
+    ],
+    "Lugares parecidos no mundo": [
+     "Na Índia, rinocerontes e tigres numa planície que alaga com as cheias."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "karakul-lake-tajikistan",
+  "tipo": "LUGAR",
+  "falta": "Frio",
+  "fonte": "e106-tadjiquistao (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "topo": [
+     "No fim da tarde o vento aumenta, as casas baixas da vila fecham as portas, e o lago vai ficando escuro devagar."
+    ],
+    "O que fazer": [
+     "Volte antes de escurecer, porque a temperatura cai rápido.",
+     "De manhã, com pouco vento, a água reflete as montanhas."
+    ],
+    "Quando ir": [
+     "Julho, agosto e setembro são os meses mais simples: a estrada costuma estar aberta e o frio é suportável.",
+     "Mesmo assim, a noite é gelada e o vento é forte.",
+     "· ■ Gelo, muito frio e pouco movimento"
+    ],
+    "Natureza": [
+     "No parque vivem o leopardo-das-neves, o íbex-siberiano e o carneiro-de-marco-polo."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "khao-sok-national-park",
+  "tipo": "LUGAR",
+  "falta": "Cheia nas trilhas e cavernas",
+  "fonte": "e101-tailandia (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "A floresta fica linda e vazia, mas há sanguessugas, e trilhas e cavernas fecham quando o rio sobe.",
+     "· ■ Chuva parcial, floresta verde · ■ Chuva forte; trilhas e cavernas fecham"
+    ]
+   }
+  }
+ },
+ {
+  "slug": "kong-lor-cave",
+  "tipo": "LUGAR",
+  "falta": "Cheia na caverna",
+  "fonte": "e109-laos (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "Depois de uma chuva forte a caverna pode encher e fechar.",
+     "· ■ Chuva forte e risco de cheia, mai."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "klondike-chilkoot-trail",
+  "tipo": "LUGAR",
+  "falta": "Avalanche até meados de julho: está em Quando ir",
+  "fonte": "seg-prazos-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AV": {
+    "Quando ir": [
+     "Em junho ainda há muita neve no alto, e o perigo de avalanche dura até meados de julho."
+    ],
+    "Segurança": [
+     "No cemitério da avalanche, perto de Dyea, fale baixo."
+    ],
+    "História": [
+     "Em 3 de abril de 1898, uma avalanche matou mais de 60 pessoas; as listas vão de 48 a 70 nomes.",
+     "Uma avalanche mata mais de 60 pessoas na Chilkoot."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "kuelap-chachapoyas",
+  "tipo": "LUGAR",
+  "falta": "Cheias e deslizamentos",
+  "fonte": "lote11-1 (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "Gocta fica mais cheia, e a estrada, mais frágil.",
+     "Em 17 de novembro a rodovia que leva a Chachapoyas foi cortada no km 276, e no dia 27 a cheia do rio Utcubamba atingiu a estrada PE-08B.",
+     "· ■ Chuva forte e risco de deslizamento, nov."
+    ],
+    "Como chegar": [
+     "Se só houver ônibus à noite, não vá com chuva forte."
+    ]
+   },
+   "RA": {
+    "Quando ir": [
+     "Em janeiro de 2026 o teleférico parou três vezes por deslizamento e lama.",
+     "· ■ Chuva forte e risco de deslizamento, nov."
+    ],
+    "História": [
+     "Parte da muralha sul desaba em 10 de abril."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "la-soufriere-guadeloupe",
+  "tipo": "LUGAR",
+  "falta": "Frio e nuvem no topo",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "Quando ir": [
+     "Mesmo assim, o topo vive entre nuvens e o tempo muda rápido."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "lake-district-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas na crista Striding Edge",
+  "fonte": "e76-lake-district (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {}
+  }
+ },
+ {
+  "slug": "merzouga-erg-chebbi",
+  "tipo": "LUGAR",
+  "falta": "Enchente repentina e estrada",
+  "fonte": "continente-certo",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "É também a época mais cheia."
+    ],
+    "História": [
+     "Em 26 de maio de 2006 uma enchente matou três pessoas e deixou 1.200 sem casa."
+    ]
+   },
+   "VE": {
+    "topo": [
+     "Lá em cima não há barulho de motor, só o vento e o próprio fôlego.",
+     "1 a 2 noites, fora a estrada",
+     "Estrada"
+    ],
+    "Como chegar": [
+     "São cerca de 530 a 560 km e mais de 9 horas ao volante, sem contar paradas."
+    ],
+    "Natureza": [
+     "O Erg Chebbi é formado por dunas em estrela, moldadas por ventos que mudam de direção."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mesa-verde-national-park",
+  "tipo": "LUGAR",
+  "falta": "Altitude e calor",
+  "fonte": "e279-mesa-verde-national-park (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AL": {
+    "topo": [
+     "Altitude"
+    ]
+   },
+   "CA": {
+    "O que fazer": [
+     "Leve 2 litros de água."
+    ],
+    "Quando ir": [
+     "· ■ Tours, mas calor de 29 a 31 °C e trovoada, jul."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "monument-valley",
+  "tipo": "LUGAR",
+  "falta": "Enchente repentina",
+  "fonte": "continente-certo",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Como chegar": [
+     "Em 2 de novembro de 2026 a enchente levou parte da ponte de Comb Wash, perto de Bluff."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mount-rinjani",
+  "tipo": "LUGAR",
+  "falta": "A queda fatal de 2025 está na abertura; a Segurança avisa da crista estreita sem dizer que mata. Faltam os gases do Barujari",
+  "fonte": "seg-ajustes-3",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "É uma montanha exigente: em 21 de junho de 2025, a brasileira Juliana Marins morreu depois de uma queda na trilha do cume."
+    ],
+    "O que fazer": [
+     "O roteiro clássico sobe por Sembalun até a borda da cratera, faz o cume ao amanhecer, desce ao lago e sai por Senaru.",
+     "Acampar na borda",
+     "A noite na borda da cratera, em Plawangan, tem a vista do lago e, muitas vezes, um mar de nuvens abaixo."
+    ],
+    "Roteiros sugeridos": [
+     "Borda e cume",
+     "Dia 1: Sembalun até a borda da cratera.",
+     "Dia 1: Sembalun até a borda."
+    ]
+   },
+   "GA": {}
+  }
+ },
+ {
+  "slug": "mount-teide",
+  "tipo": "LUGAR",
+  "falta": "Gases na cratera",
+  "fonte": "seg-prazos-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras em 2026",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "GA": {
+    "topo": [
+     "Um teleférico leva quase até o topo, mas os últimos metros, até a cratera que cheira a enxofre, pedem permissão e pernas."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mount-vesuvius",
+  "tipo": "LUGAR",
+  "falta": "Gases",
+  "fonte": "seg-leitura2c-2",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras em 2026",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "GA": {
+    "O que fazer": [
+     "Instrumentos espalhados pela borda medem tremores, gases e deformação do solo."
+    ],
+    "Natureza": [
+     "O Vesúvio é famoso por erupções violentas, com colunas de cinza que sobem dezenas de quilômetros e fluxos piroclásticos, nuvens de gás e rocha quente que descem a encosta em alta velocidade."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mlilwane-wildlife-sanctuary",
+  "tipo": "LUGAR",
+  "falta": "Malária nos parques do leste",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "ML": {
+    "Como chegar": [
+     "Se for também a Hlane ou a Mkhaya, no leste, há malária de novembro a maio: fale com um médico antes."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "new-caledonia",
+  "tipo": "LUGAR",
+  "falta": "Tempo entre mergulho e voo",
+  "fonte": "seg-leitura2c-5",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "Por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "ME": {
+    "O que fazer": [
+     "Depois de mergulhar com cilindro, espere de 18 a 24 horas antes de qualquer voo, inclusive os curtos entre ilhas e o voo sobre o Coração de Voh.",
+     "Mergulhe só com o nível do seu certificado e com operadora local."
+    ],
+    "Custos e regras": [
+     "vacina contra a febre amarela obrigatória a partir de 1 ano para quem chega do Brasil ou passou mais de 12 horas em aeroporto de país com risco: leve o certificado internacional; confirme a regra de visto no France-Visas, porque ela é própria do território"
+    ]
+   }
+  }
+ },
+ {
+  "slug": "ordesa-y-monte-perdido-national-park",
+  "tipo": "LUGAR",
+  "falta": "Avalanche e gelo",
+  "fonte": "e85-ordesa (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AV": {
+    "Quando ir": [
+     "De dezembro a março o parque é para quem sabe andar com crampons e ler o boletim de avalanches.",
+     "a set.; outubro é o mês das cores · ■ Cachoeiras cheias na primavera, com neve no alto; novembro frio · ■ Inverno: neve, gelo e risco de avalanche"
+    ]
+   },
+   "GE": {
+    "O que fazer": [
+     "É para quem tem preparo e só com tempo firme e sem gelo."
+    ],
+    "Quando ir": [
+     "Em abril e maio as cachoeiras correm cheias, mas ainda há neve e gelo no alto.",
+     "a set.; outubro é o mês das cores · ■ Cachoeiras cheias na primavera, com neve no alto; novembro frio · ■ Inverno: neve, gelo e risco de avalanche"
+    ],
+    "Segurança": [
+     "Não vá com chuva, gelo ou se tiver vertigem."
+    ],
+    "Natureza": [
+     "O gelo abriu os vales em forma de U, como Ordesa e Pineta, e a água cavou os cânions estreitos, como Añisclo e Escuaín."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "paro-taktsang-tigers-nest",
+  "tipo": "LUGAR",
+  "falta": "Altitude",
+  "fonte": "e97-butao (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AL": {
+    "topo": [
+     "Quem visita faz o mesmo caminho: meio dia de caminhada, com subida forte e ar rarefeito.",
+     "Altitude",
+     "de altitude"
+    ],
+    "O que fazer": [
+     "Boa visita para o dia de se acostumar à altitude."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "pico-basile",
+  "tipo": "LUGAR",
+  "falta": "Frio no topo",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "topo": [
+     "Lá em cima faz frio, e, quando o céu abre, aparece ao longe, do outro lado do mar, a silhueta do monte Camarões.",
+     "floresta tropical, floresta de neblina e charneca"
+    ],
+    "O que fazer": [
+     "A floresta de neblina",
+     "Acima da floresta tropical aparece a floresta de neblina, com árvores cobertas de musgo e samambaias, e, perto do topo, uma charneca fria."
+    ],
+    "Quando ir": [
+     "No resto do ano chove muito em Bioko, e o alto da montanha passa quase o tempo todo na neblina.",
+     "Em qualquer época, leve agasalho: no topo faz frio.",
+     "■ Estação seca · ■ Transição · ■ Chuvas e neblina"
+    ]
+   }
+  }
+ },
+ {
+  "slug": "pico-da-neblina-national-park",
+  "tipo": "LUGAR",
+  "falta": "Frio no topo",
+  "fonte": "seg-decisoes-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "topo": [
+     "Chegar ao Pico da Neblina, o Yaripo dos Yanomami, é uma expedição de duas semanas guiada pelos próprios Yanomami.",
+     "O Pico da Neblina, o ponto mais alto do Brasil, acima das nuvens.",
+     "O Parque Nacional do Pico da Neblina fica no noroeste do Amazonas, nos municípios de São Gabriel da Cachoeira e Santa Isabel do Rio Negro."
+    ],
+    "O que fazer": [
+     "Vizinho do Neblina e sobre a fronteira, é o segundo ponto mais alto do Brasil.",
+     "No alto da serra, plantas carnívoras e espécies que só existem ali, como a Heliamphora neblinae.",
+     "O Pico 31 de Março, vizinho do Neblina, sobre a fronteira com a Venezuela."
+    ],
+    "Mapa da WAS": [
+     "O Pico da Neblina fica no extremo norte do parque, na serra que marca a fronteira com a Venezuela."
+    ],
+    "Natureza": [
+     "No alto, há plantas que só existem na serra da Neblina."
+    ],
+    "História": [
+     "Decreto 83.550 cria o Parque Nacional do Pico da Neblina.",
+     "Amanhecer com névoa sobre um rio da região."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "retezat-national-park",
+  "tipo": "LUGAR",
+  "falta": "Avalanche e quedas",
+  "fonte": "e78-retezat (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AV": {
+    "Quando ir": [
+     "De novembro a maio o Retezat é inverno de alta montanha, com neve funda e risco de avalanche, só para quem tem experiência, equipamento e guia.",
+     "· ■ Neve nas cristas em junho e outubro; abrigos com horário reduzido · ■ Inverno de alta montanha: neve funda e risco de avalanche"
+    ]
+   },
+   "QU": {
+    "O que fazer": [
+     "Do Lago Bucura, uma trilha íngreme leva em cerca de duas horas aos 2.509 m do Peleaga, o ponto mais alto do parque, com vista para dezenas de lagos."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "tipo": "LUGAR",
+  "falta": "Altitude, frio e fendas",
+  "fonte": "avisos-4-paises-2026-12-25",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outras montanhas altas da África",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "AL": {
+    "O que ver quando for possível": [
+     "O acampamento de Mutinda fica a uns 3.690 metros, então a altitude já conta.",
+     "Margherita, gelo e altitude",
+     "Leve seguro que cubra helicóptero e a altitude do cume."
+    ],
+    "Lugares parecidos no mundo": [
+     "Geleiras e trilhas de altitude existem em outros continentes.",
+     "O cume da Austrália, por uma trilha suave entre campos de altitude."
+    ]
+   },
+   "FR": {
+    "topo": [
+     "A neblina abre por um minuto e mostra um lago escuro, parado entre paredes de pedra.",
+     "É uma viagem de lama, chuva e frio, com geleira no fim."
+    ],
+    "História": [
+     "O nome Rwenzori vem de uma palavra deles ligada à neve."
+    ]
+   },
+   "AV": {
+    "O que ver quando for possível": [
+     "Em 2024, a subida parou por 3 meses, até porem uma ponte sobre as fendas."
+    ],
+    "Natureza": [
+     "Com o recuo, abrem-se fendas, e os guias precisam mudar o caminho."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "saba",
+  "tipo": "LUGAR",
+  "falta": "Mar e corrente",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "desde 1987, da linha da maré alta até 60 m de profundidade"
+    ]
+   }
+  }
+ },
+ {
+  "slug": "salar-de-uyuni",
+  "tipo": "LUGAR",
+  "falta": "Frio",
+  "fonte": "refeitos-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Para continuar na WAS",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "FR": {
+    "Quando ir": [
+     "Frio: em Uyuni, mesmo em dezembro a mínima normal é de 3 °C.",
+     "O refúgio costuma não ter aquecimento no quarto: leve saco de dormir quente, gorro, luvas e roupa em camadas.",
+     "Neve: não é comum, mas para tudo."
+    ],
+    "Como chegar": [
+     "Guarde um dia de folga antes do voo de volta para casa: voo atrasa e estrada fecha com bloqueio, chuva ou neve.",
+     "A neve fecha o passo, e os horários que achamos não batem entre si: confirme com a agência e com a aduana chilena na véspera."
+    ],
+    "História": [
+     "Neve fora do comum em agosto; pacto sobre os salares em dezembro."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "serra-da-canastra-national-park",
+  "tipo": "LUGAR",
+  "falta": "Cabeça-d'água",
+  "fonte": "seg-leitura2c-4",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "De dezembro a março chove muito: as cachoeiras ficam cheias, mas as estradas de terra ficam ruins e há risco de cabeça-d’água."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "serra-do-cipo-national-park",
+  "tipo": "LUGAR",
+  "falta": "Cabeça-d'água",
+  "fonte": "seg-leitura2c-6",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "EN": {
+    "Quando ir": [
+     "De novembro a março chove muito: as cachoeiras ficam cheias, mas há risco real de cabeça-d’água.",
+     "Em 20 de março de 2026 fechou todas as portarias depois de um temporal."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "skellig-michael",
+  "tipo": "LUGAR",
+  "falta": "Ondas no desembarque",
+  "fonte": "e283-skellig-michael (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "O marinheiro espera a onda certa e diz: agora."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "tongariro-alpine-crossing",
+  "tipo": "LUGAR",
+  "falta": "Avalanche de maio a outubro",
+  "fonte": "e170-tongariro (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AV": {
+    "Quando ir": [
+     "Do fim de maio a outubro há neve e gelo, com risco de avalanche.",
+     "É preciso saber usar crampons e piolet e levar equipamento de avalanche."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "toubkal-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas no gelo",
+  "fonte": "etiquetas-guias-2026-12-26",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "O que fazer": [
+     "A subida vira uma pequena expedição de inverno, e Oukaïmeden, na borda do parque, tem pistas de esqui."
+    ],
+    "Como chegar": [
+     "A trilha sobe cerca de 1.500 m de desnível até o refúgio."
+    ]
+   },
+   "GE": {
+    "Quando ir": [
+     "De dezembro a março há neve e gelo: só com crampons, piolet e guia com experiência de inverno.",
+     "■ Melhor época · ■ Possível · ■ Neve e gelo: crampons"
+    ],
+    "Segurança": [
+     "No inverno, a encosta de cima vira neve dura e gelo: sem crampons, piolet e experiência, não suba."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "triglav-national-park",
+  "tipo": "LUGAR",
+  "falta": "Avalanche no inverno",
+  "fonte": "e81-triglav (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AV": {
+    "O que fazer": [
+     "A cachoeira Savica despenca acima do lago Bohinj; do outro lado das montanhas, o rio Soča nasce numa fenda de rocha e corre verde-turquesa por gargantas, com trilha ao longo do vale."
+    ],
+    "Quando ir": [
+     "No inverno o alto da montanha tem neve e risco de avalanche, só para quem tem experiência; Bohinj e os vales ficam tranquilos e nevados.",
+     "· ■ Vales e lagos bons; neve nas partes altas em junho e outubro · ■ Inverno: neve e avalanche no alto; só os vales para caminhar"
+    ]
+   }
+  }
+ },
+ {
+  "slug": "wadi-rum-protected-area",
+  "tipo": "LUGAR",
+  "falta": "Quedas na escalada: só no cartão do passeio",
+  "fonte": "avisos-4-paises-2026-12-25",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "QU": {
+    "O que fazer": [
+     "A subida é uma escalada fácil, mas exposta, e só deve ser feita com guia."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "yosemite-national-park",
+  "tipo": "LUGAR",
+  "falta": "Queda de pedra",
+  "fonte": "seg-leitura2c-2",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras em 2026",
+   "Onde ficar",
+   "Natureza",
+   "História",
+   "Dicas de segurança",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "RA": {
+    "O que fazer": [
+     "No inverno, o trecho da Mist Trail acima da ponte da Vernal Fall fecha por gelo e queda de pedras."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mount-paektu",
+  "tipo": "NAOIR",
+  "falta": "Frio e vento no topo",
+  "fonte": "e126-paektu (sem backup)",
+  "secoes": [
+   "Situação atual",
+   "Alternativas: outros vulcões e lagos de altitude",
+   "O que ver quando for possível",
+   "Mapa da WAS",
+   "Natureza",
+   "História",
+   "Lugares parecidos no mundo",
+   "Fontes e créditos"
+  ],
+  "seg": [],
+  "risco": {
+   "FR": {
+    "topo": [
+     "O vento quase não para."
+    ],
+    "Alternativas: outros vulcões e lagos de altitude": [
+     "Há crateras, lagos frios e montanhas de fogo em lugares mais fáceis de percorrer hoje."
+    ],
+    "Natureza": [
+     "O frio manda aqui.",
+     "O lago costuma ficar congelado de meados de outubro a meados de junho."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "grand-teton-national-park",
+  "tipo": "LUGAR",
+  "falta": "Quedas; avalanche no inverno não aparece",
+  "fonte": "seg-prazos-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "O dia ainda não clareou e já há gente parada na beira do rio, com as mãos no bolso."
+    ]
+   },
+   "AV": {
+    "Segurança": [
+     "Nos passos altos ainda pode haver neve dura no verão, e aí é preciso piqueta e crampons."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "aoraki-mount-cook",
+  "tipo": "LUGAR",
+  "falta": "Quedas no trecho íngreme",
+  "fonte": "e171-aoraki (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "Na beira do lago, pedaços de gelo flutuam na água cinza, sem pressa."
+    ],
+    "O que fazer": [
+     "O trecho final é estreito e íngreme."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "arches-canyonlands-moab",
+  "tipo": "LUGAR",
+  "falta": "Quedas na pedra lisa",
+  "fonte": "continente-certo",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "QU": {
+    "topo": [
+     "Ali está o arco, sozinho na borda da pedra."
+    ],
+    "Natureza": [
+     "O Wall Arch caiu em 2008: os arcos também acabam."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "hekla",
+  "tipo": "LUGAR",
+  "falta": "Queda e pedra solta",
+  "fonte": "seg-leitura2c-1",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos e regras",
+   "Dicas de segurança",
+   "Natureza",
+   "História",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "QU": {},
+   "RA": {
+    "O que fazer": [
+     "As encostas são de cinza e pedra solta, com neve misturada a rocha ainda quente em alguns pontos do topo."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "los-glaciares-national-park",
+  "tipo": "LUGAR",
+  "falta": "Fendas no gelo",
+  "fonte": "seg-leitura2d-6",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Roteiros sugeridos",
+   "Melhor época",
+   "Como chegar",
+   "Custos em 2026",
+   "Onde ficar",
+   "Natureza",
+   "História",
+   "Dicas de segurança",
+   "O que há por perto",
+   "Lugares parecidos no mundo",
+   "Galeria",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Dicas de segurança"
+  ],
+  "risco": {
+   "AV": {
+    "O que fazer": [
+     "Com guia, grampões e grupos pequenos, é possível caminhar sobre o próprio Perito Moreno, entre fendas, poços e lagoas azuis."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "juan-fernandez-islands",
+  "tipo": "LUGAR",
+  "falta": "Mar grosso",
+  "fonte": "e273-juan-fernandez-islands (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "Como chegar": [
+     "Leve remédio para enjoo e um casaco à prova d’água."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "la-coupee-sark",
+  "tipo": "LUGAR",
+  "falta": "Ondas e maré nas piscinas",
+  "fonte": "e156-la-coupee (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "Lá embaixo as ondas batem, primeiro de um lado, depois do outro."
+    ],
+    "O que fazer": [
+     "Na maré baixa",
+     "Vá no máximo 2 horas antes ou depois da maré mais baixa e siga os montinhos de pedra."
+    ],
+    "Natureza": [
+     "Na maré baixa, algumas cavernas ao nível do mar mostram anêmonas grudadas na rocha."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "belem-lisbon-and-sagres",
+  "tipo": "LUGAR",
+  "falta": "Mar bravo em Sagres",
+  "fonte": "lote9-2 (sem backup)",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "MA": {
+    "topo": [
+     "A maré bate nos degraus.",
+     "Um cargueiro passa devagar rumo ao mar aberto, pelo mesmo rio de onde saíram as naus."
+    ],
+    "Quando ir": [
+     "· ■ Mais chuva e mar bravo, nov."
+    ],
+    "Natureza": [
+     "Em Belém, o Tejo já tem maré e cheiro de mar."
+    ]
+   }
+  }
+ },
+ {
+  "slug": "mount-sinai-saint-catherine",
+  "tipo": "LUGAR",
+  "falta": "Altitude e sol forte",
+  "fonte": "continente-certo",
+  "secoes": [
+   "O que fazer",
+   "Mapa da WAS",
+   "Quando ir",
+   "Como chegar",
+   "Custos",
+   "Segurança",
+   "Natureza",
+   "História",
+   "Fontes e créditos"
+  ],
+  "seg": [
+   "Segurança"
+  ],
+  "risco": {
+   "AL": {
+    "topo": [
+     "altitude da cidade"
+    ]
+   },
+   "CA": {
+    "Quando ir": [
+     "e nov., ou sol forte, jun."
+    ],
+    "Natureza": [
+     "Cabras, coleta da planta e calor a ameaçam."
+    ]
+   }
+  }
+ }
+]

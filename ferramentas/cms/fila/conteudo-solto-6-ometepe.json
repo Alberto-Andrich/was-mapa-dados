@@ -1,0 +1,102 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Ometepe, detenção indevida, política e táxi. SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ometepe",
+   "lingua": "pt",
+   "trocas": [
+    {
+     "antes": "como pede o Reino Unido.",
+     "depois": "como pede o Reino Unido. O Canadá pede só táxi rosa, reservado antes, ou aplicativo de confiança."
+    },
+    {
+     "antes": "Polícia: 118.</li>",
+     "depois": "Polícia: 118.</li><li class=\"ds-li\">Detenção e política. Os Estados Unidos dizem que seus cidadãos correm risco sério de detenção indevida pelo governo da Nicarágua e que as leis são muitas vezes aplicadas de forma arbitrária contra quem é visto como opositor (14 de maio de 2026). O Canadá cita relatos da ONU sobre prisões arbitrárias e diz que celulares e computadores já foram revistados atrás de conteúdo contra o governo (página sem data, lida em 26 de dezembro de 2026). Estrangeiro não pode participar de atividade política: o Reino Unido avisa que ir a protestos ou reuniões políticas pode dar prisão ou deportação (5 de novembro de 2026). Não critique o governo, nem nas redes sociais: os Estados Unidos avisam que isso pode acabar em detenção ou expulsão.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: segurança na Nicarágua (05/11/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: segurança na Nicarágua (05/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nicaragua\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de viagem para a Nicarágua (sem data)</a></p>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "aeccca8c3a6b54ee569880ee7b8a742b29b40feb14fbaf846f2676a8a623047a"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ometepe",
+   "lingua": "en",
+   "trocas": [
+    {
+     "antes": "as the UK advises.",
+     "depois": "as the UK advises. Canada says to use only pink taxis booked in advance, or a trusted ride-hailing app."
+    },
+    {
+     "antes": "Police: 118.</li>",
+     "depois": "Police: 118.</li><li class=\"ds-li\">Detention and politics. The United States says its nationals are at serious risk of wrongful detention by the Nicaraguan government, and that laws are often applied arbitrarily to people seen as opponents (14 May 2026). Canada cites UN reports of arbitrary arrests and says phones and computers have been searched for anti-government content (undated page, read on 26 December 2026). Foreigners may not take part in political activity: the UK warns that going to protests or political meetings can lead to arrest or deportation (5 November 2026). Do not criticise the government, not even on social media: the United States warns that this can end in detention or expulsion.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government: safety in Nicaragua (05/11/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government: safety in Nicaragua (05/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nicaragua\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: travel advice for Nicaragua (undated)</a></p>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "efeff61aeeb489bbb88906e98d0f185ee194488e8de08fedf59e1af6bda24dcf"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ometepe",
+   "lingua": "es",
+   "trocas": [
+    {
+     "antes": "como aconseja el Reino Unido.",
+     "depois": "como aconseja el Reino Unido. Canadá pide usar solo taxis rosados reservados con antelación o una aplicación de confianza."
+    },
+    {
+     "antes": "Policía: 118.</li>",
+     "depois": "Policía: 118.</li><li class=\"ds-li\">Detención y política. Estados Unidos dice que sus ciudadanos corren un riesgo serio de detención indebida por el gobierno de Nicaragua y que las leyes se aplican muchas veces de forma arbitraria a quien es visto como opositor (14 de mayo de 2026). Canadá cita informes de la ONU sobre arrestos arbitrarios y dice que se han registrado teléfonos y computadoras en busca de contenido contra el gobierno (página sin fecha, leída el 26 de diciembre de 2026). Los extranjeros no pueden participar en actividades políticas: el Reino Unido avisa que ir a protestas o reuniones políticas puede acabar en arresto o deportación (5 de noviembre de 2026). No critique al gobierno, tampoco en las redes sociales: Estados Unidos avisa que eso puede acabar en detención o expulsión.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: seguridad en Nicaragua (05/11/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: seguridad en Nicaragua (05/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nicaragua\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: recomendaciones de viaje para Nicaragua (sin fecha)</a></p>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "17686cdc05be57ab4566a8b96b9f9c95f70a400efe524430205574811e3322c1"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ometepe",
+   "lingua": "fr",
+   "trocas": [
+    {
+     "antes": "comme le conseille le Royaume-Uni.",
+     "depois": "comme le conseille le Royaume-Uni. Le Canada demande de n’utiliser que des taxis roses réservés à l’avance ou une application de confiance."
+    },
+    {
+     "antes": "Police : 118.</li>",
+     "depois": "Police : 118.</li><li class=\"ds-li\">Détention et politique. Les États-Unis disent que leurs ressortissants courent un risque sérieux de détention injustifiée par le gouvernement du Nicaragua et que les lois sont souvent appliquées de façon arbitraire à ceux qui passent pour des opposants (14 mai 2026). Le Canada cite des rapports de l’ONU sur des arrestations arbitraires et indique que des téléphones et des ordinateurs ont été fouillés à la recherche de contenus hostiles au gouvernement (page sans date, lue le 26 décembre 2026). Les étrangers n’ont pas le droit de participer à une activité politique : le Royaume-Uni avertit qu’aller à des manifestations ou à des réunions politiques peut mener à une arrestation ou à une expulsion (5 novembre 2026). Ne critiquez pas le gouvernement, même sur les réseaux sociaux : les États-Unis avertissent que cela peut mener à une détention ou à une expulsion.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : sécurité au Nicaragua (05/11/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : sécurité au Nicaragua (05/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nicaragua\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : conseils aux voyageurs pour le Nicaragua (sans date)</a></p>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "de95174d3c3e52193ee57d2c6d28e52e3970b34981b7b0dae734b71660cb9729"
+   },
+   "fieldData": {}
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "Autores ligados por \"e\" fora do português. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1416e3c152aab8c8723f97",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "niede-guidon-a-arqueologa-da-humanidade",
+   "lingua": "en",
+   "antes_sha256": {
+    "autor-es": "1f0a5d17cc2a5ded60047f9b5d4d65540c83fc876e22e3edfe3e64c84373643a"
+   },
+   "fieldData": {
+    "autor-es": "Valeska Zanello and Ana Míriam Wuensch (illustrations by Maria Clara Palma)"
+   }
+  },
+  {
+   "id": "6b1416e3c152aab8c8723f97",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "niede-guidon-a-arqueologa-da-humanidade",
+   "lingua": "es",
+   "antes_sha256": {
+    "autor-es": "1f0a5d17cc2a5ded60047f9b5d4d65540c83fc876e22e3edfe3e64c84373643a"
+   },
+   "fieldData": {
+    "autor-es": "Valeska Zanello y Ana Míriam Wuensch (ilustraciones de Maria Clara Palma)"
+   }
+  },
+  {
+   "id": "6b1416e3c152aab8c8723f97",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "niede-guidon-a-arqueologa-da-humanidade",
+   "lingua": "fr",
+   "antes_sha256": {
+    "autor-es": "1f0a5d17cc2a5ded60047f9b5d4d65540c83fc876e22e3edfe3e64c84373643a"
+   },
+   "fieldData": {
+    "autor-es": "Valeska Zanello et Ana Míriam Wuensch (illustrations de Maria Clara Palma)"
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "una-isi-kayawa",
+   "lingua": "fr",
+   "antes_sha256": {
+    "autor-es": "63ec1a94330167986d274d9dfe80683d8c2486cd288904d30d51b5638cec3356"
+   },
+   "fieldData": {
+    "autor-es": "Agostinho Manduca Mateus Ika Muru et le peuple Huni Kuin de la rivière Jordão"
+   }
+  }
+ ]
+}

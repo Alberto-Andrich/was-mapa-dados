@@ -1,0 +1,86 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Marcos Palhares, foto das ruínas no lugar certo. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marcos-palhares",
+   "lingua": "pt",
+   "trocas": [
+    {
+     "antes": "<figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Silhueta de um homem olhando pela janela de um submergível para o fundo do mar iluminado' class='dw-img'><figcaption class='dw-cap'>Pela janela do submergível. Foto: acervo WAS.</figcaption></figure>",
+     "depois": ""
+    },
+    {
+     "antes": "<figcaption class='dw-cap'>Em Machu Picchu, no Peru. Foto: acervo WAS.</figcaption></figure>",
+     "depois": "<figcaption class='dw-cap'>Em Machu Picchu, no Peru. Foto: acervo WAS.</figcaption></figure><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Homem de óculos escuros, com as mãos na cintura, diante de ruínas de barro no deserto' class='dw-img'><figcaption class='dw-cap'>Diante de ruínas no deserto. Foto: acervo WAS.</figcaption></figure>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "5af40fc9eb5f465c30d46a5970428404976a37590dbf004526dd08fe53ec1044"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marcos-palhares",
+   "lingua": "en",
+   "trocas": [
+    {
+     "antes": "<figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Silhouette of a man looking through a submersible window at the lit seabed' class='dw-img'><figcaption class='dw-cap'>Through the submersible window. Photo: WAS archive.</figcaption></figure>",
+     "depois": ""
+    },
+    {
+     "antes": "<figcaption class='dw-cap'>At Machu Picchu, Peru. Photo: WAS archive.</figcaption></figure>",
+     "depois": "<figcaption class='dw-cap'>At Machu Picchu, Peru. Photo: WAS archive.</figcaption></figure><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Man in sunglasses, hands on his hips, in front of mud-brick ruins in the desert' class='dw-img'><figcaption class='dw-cap'>In front of ruins in the desert. Photo: WAS archive.</figcaption></figure>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "07071c199e4a328aef924b30b6cc4b8c6378325e4cd1c230b4ca846422880641"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marcos-palhares",
+   "lingua": "es",
+   "trocas": [
+    {
+     "antes": "<figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Silueta de un hombre que mira por la ventana de un sumergible el fondo del mar iluminado' class='dw-img'><figcaption class='dw-cap'>Por la ventana del sumergible. Foto: archivo WAS.</figcaption></figure>",
+     "depois": ""
+    },
+    {
+     "antes": "<figcaption class='dw-cap'>En Machu Picchu, Perú. Foto: archivo WAS.</figcaption></figure>",
+     "depois": "<figcaption class='dw-cap'>En Machu Picchu, Perú. Foto: archivo WAS.</figcaption></figure><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Hombre con gafas de sol y las manos en la cintura, frente a unas ruinas de barro en el desierto' class='dw-img'><figcaption class='dw-cap'>Frente a unas ruinas en el desierto. Foto: archivo WAS.</figcaption></figure>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "2d6adafe1639cede7bd3789cf40e1981407bf4a0f9164d19f5cce0420f4e3de5"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marcos-palhares",
+   "lingua": "fr",
+   "trocas": [
+    {
+     "antes": "<figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Silhouette d’un homme qui regarde par le hublot d’un submersible le fond marin éclairé' class='dw-img'><figcaption class='dw-cap'>Par le hublot du submersible. Photo : archives de la WAS.</figcaption></figure>",
+     "depois": ""
+    },
+    {
+     "antes": "<figcaption class='dw-cap'>Au Machu Picchu, au Pérou. Photo : archives de la WAS.</figcaption></figure>",
+     "depois": "<figcaption class='dw-cap'>Au Machu Picchu, au Pérou. Photo : archives de la WAS.</figcaption></figure><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/5cf5bfa01931d99362e4fb40_WhatsApp_Image_2019-05-24_at_23_43_46_1_-1600.webp' data-orig='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cf5bfa01931d99362e4fb40_WhatsApp%20Image%202019-05-24%20at%2023.43.46(1).jpeg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Homme à lunettes de soleil, les mains sur les hanches, devant des ruines en terre dans le désert' class='dw-img'><figcaption class='dw-cap'>Devant des ruines dans le désert. Photo : archives de la WAS.</figcaption></figure>"
+    }
+   ],
+   "antes_sha256": {
+    "corpo": "9a8b511b74ce75568487e1e1cea2dc92c714b707b6a4bfd9f4d31a51dcea72c9"
+   },
+   "fieldData": {}
+  }
+ ]
+}

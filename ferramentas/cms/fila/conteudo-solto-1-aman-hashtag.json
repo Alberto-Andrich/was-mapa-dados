@@ -1,0 +1,54 @@
+{
+ "colecao": "64deae254b5dc28b31804211",
+ "aviso": "Hashtag #WaldemarNiclevicz na página da AMAN. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "pt",
+   "antes_sha256": {
+    "tags": "402b8fca0547d91016e10761b3d174986ebbb73006026c007698b1ba8cad5543"
+   },
+   "fieldData": {
+    "tags": "#AdventureCrossroads #ResendeRJ #WorldAdventureSociety #AMAN #Exploração #Aventura #Desafios #Inspiracional #PalestrantesNotáveis #CelsoCavallini #CoronelLeite #WaldemarNiclevicz #ForçasArmadas #SuperarLimites #Natureza #Resiliência #Liderança #Montanhismo #PreservaçãoAmbiental #CrescimentoPessoal"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "en",
+   "antes_sha256": {
+    "tags": "50b20cbaf69d8fdfa38b44d20704ee22a1c9cc001ed1d1b9732f0856e9c29163"
+   },
+   "fieldData": {
+    "tags": "#AdventureCrossroads #ResendeRJ #WorldAdventureSociety #AMAN #Exploration #Adventure #Challenges #Inspirational #NotableSpeakers #CelsoCavallini #CoronelLeite #WaldemarNiclevicz #ArmedForces #PushingLimits #Nature #Resilience #Leadership #Mountaineering #EnvironmentalProtection #PersonalGrowth"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "es",
+   "antes_sha256": {
+    "tags": "9f29b694abfeb893abdc73b682b2f5efa73f41aa33f6df2c75b0f119900b648b"
+   },
+   "fieldData": {
+    "tags": "#AdventureCrossroads #ResendeRJ #WorldAdventureSociety #AMAN #Exploración #Aventura #Desafíos #Inspiración #ConferencistasDestacados #CelsoCavallini #CoronelLeite #WaldemarNiclevicz #FuerzasArmadas #SuperarLímites #Naturaleza #Resiliencia #Liderazgo #Montañismo #ProtecciónAmbiental #CrecimientoPersonal"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "fr",
+   "antes_sha256": {
+    "tags": "42248a3fc6d58457cefb068710c2dc134de0441b352bc994ec809aa65f4a2d21"
+   },
+   "fieldData": {
+    "tags": "#AdventureCrossroads #ResendeRJ #WorldAdventureSociety #AMAN #Exploration #Aventure #Défis #Inspiration #Intervenants #CelsoCavallini #CoronelLeite #WaldemarNiclevicz #ForcesArmées #DépasserSesLimites #Nature #Résilience #Leadership #Alpinisme #PréservationDeLEnvironnement #DéveloppementPersonnel"
+   }
+  }
+ ]
+}

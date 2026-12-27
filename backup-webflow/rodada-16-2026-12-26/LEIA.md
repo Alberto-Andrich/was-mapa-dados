@@ -14,3 +14,4 @@ Textos da Rota Polar nas 4 línguas: rota-polar-*.json (antes). Mudou: crédito 
 | Home, 187e9813-a57e-9f17-3567-72562efa703e, 4 línguas | "301 mil" (textos em ferramentas/sobras-2026-12-26/textos-webflow.json) |
 | World by Land, dados estruturados, 4 línguas | 301 mil e endereços antigos /mundo-was/mundo-por-terra |
 Texto alternativo das 3 imagens (textos-webflow.json) não foi mudado no elemento: o script já troca na tela.
+| Modelo Aventureiros, título de busca | `{{wf name}} | Aventureiros WAS` (en WAS Adventurers, es Aventureros de la WAS, fr Aventuriers de la WAS); agora só o campo titulo-seo |

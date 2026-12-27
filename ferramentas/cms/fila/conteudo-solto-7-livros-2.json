@@ -1,0 +1,78 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "Autores ligados por \"e\" fora do português. gravar.py em teste; confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1646883d7daba106716ece",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "my-life-at-the-limit",
+   "lingua": "en",
+   "antes_sha256": {
+    "autor-es": "a430f898462c02c30b67f0f668e3b58867055b0c59b621d74d2a9d67d3df2e3d"
+   },
+   "fieldData": {
+    "autor-es": "Reinhold Messner and Thomas Hüetlin"
+   }
+  },
+  {
+   "id": "6b1646883d7daba106716ece",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "my-life-at-the-limit",
+   "lingua": "es",
+   "antes_sha256": {
+    "autor-es": "a430f898462c02c30b67f0f668e3b58867055b0c59b621d74d2a9d67d3df2e3d"
+   },
+   "fieldData": {
+    "autor-es": "Reinhold Messner y Thomas Hüetlin"
+   }
+  },
+  {
+   "id": "6b1646883d7daba106716ece",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "my-life-at-the-limit",
+   "lingua": "fr",
+   "antes_sha256": {
+    "autor-es": "a430f898462c02c30b67f0f668e3b58867055b0c59b621d74d2a9d67d3df2e3d"
+   },
+   "fieldData": {
+    "autor-es": "Reinhold Messner et Thomas Hüetlin"
+   }
+  },
+  {
+   "id": "6b1646883d7daba106716eab",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "two-sides-of-the-moon",
+   "lingua": "en",
+   "antes_sha256": {
+    "autor-es": "674351c43ec8bfc881ac24a06c8d7460256ca2fc8b6aa922b035099c8e5cdf02"
+   },
+   "fieldData": {
+    "autor-es": "David Scott and Alexei Leonov"
+   }
+  },
+  {
+   "id": "6b1646883d7daba106716eab",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "two-sides-of-the-moon",
+   "lingua": "es",
+   "antes_sha256": {
+    "autor-es": "674351c43ec8bfc881ac24a06c8d7460256ca2fc8b6aa922b035099c8e5cdf02"
+   },
+   "fieldData": {
+    "autor-es": "David Scott y Alexei Leonov"
+   }
+  },
+  {
+   "id": "6b1646883d7daba106716eab",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "two-sides-of-the-moon",
+   "lingua": "fr",
+   "antes_sha256": {
+    "autor-es": "674351c43ec8bfc881ac24a06c8d7460256ca2fc8b6aa922b035099c8e5cdf02"
+   },
+   "fieldData": {
+    "autor-es": "David Scott et Alexei Leonov"
+   }
+  }
+ ]
+}
