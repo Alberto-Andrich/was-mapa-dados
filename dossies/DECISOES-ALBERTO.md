@@ -705,3 +705,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 22h22: ele não tem fotos do Thistlegorm: usar de licença livre; mostrar opções. 22h23: refazer os dois assistentes parados: FEITO.
 - 22h24: Neste dia na aventura: pelo menos 3 por dia. Estado: 1.141 fatos, 363 de 366 dias; faltam 8/10, 13/11 e 20/12. EM ANDAMENTO.
 - 22h26: **HOME, Plantão: em cima sempre os DOIS últimos destaques; embaixo, um de cada um dos 6 temas. Quem diz o que é destaque é só ele.** EM ANDAMENTO. Destaques até agora: Saqqara e Baffin (falta a revisão).
+- 26/12, 22h31: Baffin: título "Em volta de Baffin, com o barco na mochila" APROVADO; ícone: exploração polar (o que já existe); pedir fotos aos dois: SIM (mensagem em inglês entregue; ele manda). Falta ele terminar a revisão do texto; depois, en, es e fr e a página.
