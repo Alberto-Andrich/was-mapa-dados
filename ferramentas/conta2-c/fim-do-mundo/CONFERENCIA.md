@@ -19,7 +19,7 @@ Conta 2 C, 27/12/2026. Resumo das quatro partes. O detalhe de cada correção, c
 12. **Mapa de acessibilidade:** é de 2008, não de 2009.
 
 ## 2. Fontes, uma a uma
-"Sustenta: em parte" quer dizer que a frase foi mudada para caber no que a página diz. As marcadas "só para a redação" não vão ao ar, porque podem descrever o lugar de povos isolados.
+"Sustenta: em parte" quer dizer que a frase foi mudada para caber no que a página diz. As marcadas "só para a redação" não vão ao ar, porque podem descrever o lugar de povos isolados; por isso, aqui elas aparecem sem link.
 
 ### Abertura, capítulos 1 e 2, fecho
 | Código | Abriu? | Data da página | O que ela diz de fato | Sustenta? |
@@ -121,12 +121,12 @@ Conta 2 C, 27/12/2026. Resumo das quatro partes. O detalhe de cada correção, c
 | R52b: [MPF, TRF1 leva o júri dos dois acusados de executar para Manaus](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am) | sim | 4/2/2026, alterada em 9/2/2026 | Dois acusados vão a júri em Manaus. Mortes em 5/6/2022. Sem data de júri. | sim |
 | R52c: [Portal Terra Digital, pedido para levar o júri do acusado de mandar a Manaus](https://www.portalterradigital.com.br/2026/08/19/caso-bruno-e-dom-justica-federal-de-tabatinga-defende-que-julgamento-de-mandante-das-mortes-seja-transferido-para-manaus/) | sim | 19/8/2026 | A Justiça de primeira instância apoiou o pedido e mandou ao TRF1. Sem data de júri. | sim |
 | R52d: [Acessa, STJ revoga medidas contra o terceiro denunciado](https://www.acessa.com/noticias/2026/06/amp/331977-stj-revoga-prisao-apos-acusado-ser-tirado-de-acao-por-morte-de-bruno-e-dom.html) | sim | 25/6/2026 | O terceiro denunciado saiu do júri por falta de indícios. Os outros dois seguem para júri. | sim |
-| R54 (só para a redação): [Instituto Socioambiental, Matis](https://pib.socioambiental.org/en/povo/Matis) | sim | sem data | Duas datas de contato oficial: 25/8/1975 e 21/12/1976, conforme a fonte. Cerca de 48 mortes entre 6/1981 e 6/1982, em duas gripes que viravam pneumonia. De 135 para 87 pessoas em 1983. | em parte |
+| R54 (só para a redação): Instituto Socioambiental, Matis | sim | sem data | Duas datas de contato oficial: 25/8/1975 e 21/12/1976, conforme a fonte. Cerca de 48 mortes entre 6/1981 e 6/1982, em duas gripes que viravam pneumonia. De 135 para 87 pessoas em 1983. | em parte |
 | R55: [Governo da Índia, Sentineleses](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728) | sim | 5/2/2019 | Ilha notificada como reserva tribal. Cita o regulamento de 1956 entre as leis. Vigiar de longe, sem contato. Não liga a reserva ao ano de 1956 nem escreve a palavra proibido. | em parte |
 | R55b: [Ministério do Interior da Índia, resposta de 2017](https://www.mha.gov.in/MHA1/Par2017/pdfs/par2017-pdfs/rs-27122017/1029.pdf) | não existe (erro do site) | - | - | não |
-| R56 (só para a redação): [National Geographic, Madhumala Chattopadhyay](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman) | sim | 7/12/2018 | A equipe soltou cocos na água; ela era a única mulher do grupo. As visitas ficaram mais raras, para evitar doenças. Não traz 1880. | em parte |
-| R56b (só para a redação): [National Geographic, a ilha e seus moradores (só para a redação: não pôr no ar)](https://www.nationalgeographic.com/culture/article/north-sentinel-islanders-live-in-isolation) | sim | 2018 (data das notas b/) | Em 1880, um oficial levou um casal idoso e quatro crianças. Os seis adoeceram, o casal morreu, as crianças voltaram. Diz que houve visitas até o começo dos anos 2000. | sim |
-| R56c (só para a redação): [Quartz, quando a Índia parou (só para a redação)](https://qz.com/india/1473128/andamans-sentinelese-who-killed-john-chau-werent-always-hostile) | sim | sem data lida | O governo parou os contatos em 1997. | sim |
+| R56 (só para a redação): National Geographic, Madhumala Chattopadhyay | sim | 7/12/2018 | A equipe soltou cocos na água; ela era a única mulher do grupo. As visitas ficaram mais raras, para evitar doenças. Não traz 1880. | em parte |
+| R56b (só para a redação): National Geographic, a ilha e seus moradores (só para a redação: não pôr no ar) | sim | 2018 (data das notas b/) | Em 1880, um oficial levou um casal idoso e quatro crianças. Os seis adoeceram, o casal morreu, as crianças voltaram. Diz que houve visitas até o começo dos anos 2000. | sim |
+| R56c (só para a redação): Quartz, quando a Índia parou (só para a redação) | sim | sem data lida | O governo parou os contatos em 1997. | sim |
 | R57: [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202) | sim | v. 31, n. 50, jul. a dez. de 2025 | Bruno cantou em 2019, numa expedição. Aldair Kanamary explica: a ave mãe chama os filhotes para comer no bico. Imita o canto das araras. É canto do ritual da ayahuasca. | sim |
 | R57b: [Agência Pública, homenagem dos Kanamari](https://apublica.org/?p=102269) | sim | 6/2022 | Mulheres e homens kanamari cantaram a mesma música em 21/6/2022. Não descreve Bruno sentado no chão. | em parte |
 | R67: [Arquivo Nacional da Escócia, a carta](https://nrscotland.gov.uk/files/research/StKildaFeature-AF57-26-3Transcription.pdf) | sim | 10/5/1930 | 20 assinaturas (12 homens e 8 mulheres). 36 pessoas. O número de homens caía havia anos e vários iam partir naquele ano. | sim |
@@ -145,7 +145,7 @@ Conta 2 C, 27/12/2026. Resumo das quatro partes. O detalhe de cada correção, c
 | R78: [Marinha, 28 anos da estação](https://www.marinha.mil.br/secirm/pt-br/node/861) | sim | 25/6/2026 (data das notas b/) | Estação de 1998. Cerca de 1.100 km do litoral do RN. Nova estação em construção. Não diz quantos estão lá. | em parte |
 | R78b: [Marinha, início da nova estação](https://www.marinha.mil.br/secirm/pt-br/assuntos/noticias/noticias-psrm/2025/12/marinha-e-ufes-dao-inicio-construcao-da-nova-estacao) | sim | 9/12/2025 | A obra começou em 8/12/2025 e vai ao longo de 2026. A estação atual só sai na última fase. | sim |
 | R80: [NASA, Voyager 1 volta a mandar dados](https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/) | sim | 22/12/2026 | Parou em 14/11. Dados de engenharia em 8/12 e de ciência em 19/12. | sim |
-| R87 (só para a redação): [Museu Goeldi, Aparicio e outros](https://boletimch.museu-goeldi.br/wp-content/uploads/2026/02/povosaparicio.pdf) | sim | 2026 | Desde 1987, proteção, autonomia e não contato. O artigo diz que a política foi rompida entre 2019 e 2022. | sim |
+| R87 (só para a redação): Museu Goeldi, Aparicio e outros | sim | 2026 | Desde 1987, proteção, autonomia e não contato. O artigo diz que a política foi rompida entre 2019 e 2022. | sim |
 | R88: [Plano de manejo de St. Kilda, Unesco](https://whc.unesco.org/document/208913) | sim | sem data lida | Média de 5.112 visitantes por ano desde 2015, sem 2020. 1.400 cleits. Nada sobre 75 dias de vendaval nem sobre penas. | não |
 | R88b: [Mary Harman, tese sobre St. Kilda, 1993](https://core.ac.uk/download/429736273.pdf) | sim (primeira parte) | 1993 | Penas e óleo de ave eram grande parte do aluguel. Vento de vendaval em 212 de uns 900 dias medidos desde o fim de 1957. 40 milhas até North Uist. | sim |
 | R89: [BBC, a morte de Rachel Johnson](https://www.bbc.com/news/uk-scotland-highlands-islands-35985243) | recusou | - | - | não |
@@ -153,8 +153,8 @@ Conta 2 C, 27/12/2026. Resumo das quatro partes. O detalhe de cada correção, c
 | R90: [Daily Record, pela Inkl, visitantes](https://www.inkl.com/news/tiny-scottish-islands-risk-damage-from-over-tourism-as-thousands-add-to-bucket-list) | sim | sem data | 5.112 por ano, do relatório do National Trust. Não diz que quase todos voltam no mesmo dia. | em parte |
 | R93: [Convenção do Mar, texto na ONU](https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf) | recusou (erro do site) | - | - | não |
 | R93b: [ONU, estudo sobre o regime das ilhas](https://www.un.org/Depts/los/doalos_publications/publicationstexts/E_87_V_11_e.pdf) | sim (primeira parte) | sem data lida | Traz o artigo 121(3): rochedo que não sustenta gente nem vida econômica própria fica sem zona econômica e sem plataforma continental. | sim |
-| X1 (só para a redação): [CTI, Programa Javari (só para a redação)](https://trabalhoindigenista.org.br/?p=12835) | sim | sem data | Kanamari, Kulina-Pano, Marubo, Matis, Matsés (ou Mayuruna), Korubo, Tsohom-Dyapa e isolados. | sim |
-| X2 (só para a redação): [MPF, Bruno e Dom, os fatos (só para a redação)](https://www.mpf.mp.br/atuacao/defesa-dos-direitos-do-cidadao/comissoes-e-grupos/mecanismo-nacional-de-monitoramento-do-cumprimento-das-obrigacoes-internacionais/grupos-de-atuacao-conjunta/bruno-e-dom/o-vale-do-javari-e-os-fatos) | sim | 8/10/2026 | Mortes em 5/6/2022, de manhã. Cita Korubo e Tsohom-dyapa como povos de recente contato. | sim |
+| X1 (só para a redação): CTI, Programa Javari (só para a redação) | sim | sem data | Kanamari, Kulina-Pano, Marubo, Matis, Matsés (ou Mayuruna), Korubo, Tsohom-Dyapa e isolados. | sim |
+| X2 (só para a redação): MPF, Bruno e Dom, os fatos (só para a redação) | sim | 8/10/2026 | Mortes em 5/6/2022, de manhã. Cita Korubo e Tsohom-dyapa como povos de recente contato. | sim |
 | X3: [Marinha, PROTRINDADE](https://www.marinha.mil.br/secirm/pt-br/node/582) | sim | 29/5/2023, atualizada em 8/6/2026 | Só vai pesquisador ligado a projeto científico. | sim |
 | X4: [Marinha, PROILHAS](https://www.marinha.mil.br/secirm/pt-br/node/22) | sim | 29/6/2017, atualizada em 26/6/2026 | Expedições quinzenais, projeto escolhido pelo CNPq, treinamento. Zona de cerca de 450 mil km². | sim |
 | X5: [National Trust for Scotland, visita](https://www.nts.org.uk/visit/places/st-kilda/planning-your-visit) | sim | consulta em 27/12/2026 | Tapete com desinfetante; não tocar em aves, penas e ovos; drone proibido; camping pequeno com reserva; aviso de deslizamento de 8/2025 no Conachair. | sim |
@@ -178,11 +178,12 @@ R79 é o próprio arquivo da linha do tempo: ver T1 a T12. T9 (farol) usa R58, d
 ### Achadas pela conversa principal
 | Para quê | Fonte | Sustenta? |
 |---|---|---|
-| "Muitos desses grupos já tinham sofrido massacres" (só para a redação) | [Agência Brasil](https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2023-06/saiba-quem-sao-e-como-vivem-os-povos-isolados), 5/6/2023 | sim; doenças não aparecem como motivo, por isso a palavra saiu |
-| Obelisco de Cuiabá, Rondon, 1909 | [Canal Rural, com a Prefeitura de Cuiabá](https://www.canalrural.com.br/alem-do-agro/?p=3445), 31/8/2026 (lido na busca) | sim |
-| Quatro inuítes com Peary e Henson | [Arquivo Nacional dos EUA](https://www.archives.gov/exhibits/american_originals/peary2.html) (lido na busca) | sim |
-| Naves aposentadas perto do Ponto Nemo | [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/theres-spacecraft-cemetery-pacific-180955338/) (lido na busca) | sim |
-| −71,2 °C no monumento de Oymyakon | Vários jornais e a [National Geographic](https://www.nationalgeographic.com/adventure/article/life-is-a-chilling-challenge-in-subzero-siberia) dão o número (lido na busca); a OMM não o reconhece | sim, com "não é oficial" |
+| "Muitos desses grupos já tinham sofrido massacres" (só para a redação) | Agência Brasil, 5/6/2023 | sim; doenças não aparecem como motivo, por isso a palavra saiu |
+| Obelisco de Cuiabá, Rondon, 1909 | [Canal Rural, com a Prefeitura de Cuiabá](https://www.canalrural.com.br/alem-do-agro/?p=3445), 31/8/2026 | sim |
+| Quatro inuítes com Peary e Henson | [Arquivo Nacional dos EUA](https://www.archives.gov/exhibits/american_originals/peary2.html) | sim |
+| Naves aposentadas perto do Ponto Nemo | [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/theres-spacecraft-cemetery-pacific-180955338/) | sim |
+| −71,2 °C no monumento de Oymyakon | [The National](https://thenationalnews.com/travel/destinations/2023/01/17/the-coldest-places-on-earth-from-a-siberian-village-to-the-wilds-of-antarctica), 17/1/2023: monumento com leitura não oficial | sim, com "não é oficial" |
+| A onda de junho de 2006 | [UFES, dissertação de 2008](https://lpp.ufes.br/sites/lpp.ufes.br/files/field/anexo/cp084834red.pdf) | sim, dá o mês e o ano |
 
 ## 3. Números mudados em `info/dados.json`
 | Infográfico | Item | Campo | Antes | Agora |
@@ -249,7 +250,7 @@ Reler os da Rússia no dia de publicar.
 - O texto não traz lugar exato, distância, caminho nem foto. O quadro "Aqui não vamos" ficou mais exato: "exige autorização", no lugar de "proibido por lei".
 - Nomes conferidos no CTI e, em parte, no MPF. Não abri a Funai nem a Univaja.
 - Bruno Pereira e Dom Phillips: "acusados". Até 27/12/2026 não achei condenação pelas mortes nem data de júri. Reler no dia de publicar.
-- A lista de fontes do texto não tem as páginas que podem descrever o lugar. **Atenção:** o `dados.json` original, público, traz R54, R56 e R87; a versão nova não traz.
+- A lista de fontes do texto não tem as páginas que podem descrever o lugar. **Atenção:** o `dados.json` original, público, traz R54, R56 e R87; a versão nova não traz. `FONTES-A-ABRIR.md` e `b/FONTES.md` também trazem esses links: vale decidir se ficam no repositório público.
 
 ## 6. Ficou sem conferir
 - **Rússia:** aviso do Itamaraty.
@@ -259,7 +260,7 @@ Reler os da Rússia no dia de publicar.
 - **Pitcairn:** 35 moradores e 26 viagens por ano. A OMS fala em cerca de 40 pessoas.
 - **Puerto Williams:** número só da cidade. Usei a comuna inteira (1.750, Censo de 2024), com o rótulo.
 - **Tristão:** lotes de batata a cinco quilômetros. O ônibus saiu do texto.
-- **São Pedro e São Paulo:** o ano da onda (2006) é dedução pela obra de 2007; médico na equipe; quantas pessoas ficaram durante a obra.
+- **São Pedro e São Paulo:** médico na equipe; quantas pessoas ficaram durante a obra.
 - **St. Kilda:** agência de correio desde 1900 (infográfico 08). Medição do vento: o ano de início é dedução.
 - **Linha do tempo:** data e material do globo de cobre; Le Maire no Cabo Horn.
 - **Rapa Nui:** regra de entrada em página do governo do Chile (recusou).

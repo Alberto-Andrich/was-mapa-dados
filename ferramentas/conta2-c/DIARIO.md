@@ -22,8 +22,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | karluk | B | enviado (RETORNO-4) |
 | jessop | B | enviado (RETORNO-4) |
 | fim-do-mundo: fontes A, B, C, D | P2 | conferidas |
-| fim-do-mundo: texto v2 em português | P2 | na fila |
-| fim-do-mundo: en, es, fr | P2 | na fila |
+| fim-do-mundo: texto v2 em português | P2 | pronto |
+| fim-do-mundo: en, es, fr | P2 | em tradução |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -116,3 +116,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h54: fim-do-mundo: TEXTO-PT-v2.md pronto, 2.992 palavras no corpo, sem marca [REPARO], com 143 fontes conferidas no fim. CONFERENCIA.md pronta. dados.json, textos.json (pt) e mapa.json corrigidos. gera.py testado numa cópia fora do repositório: as nove peças saem. Escrito pela conversa principal; correções das partes A a D.
 - 27/12 14h54: decisões: páginas que podem descrever o lugar de povos isolados ficam fora da lista de fontes do texto; "doenças" saiu do motivo do isolamento porque a fonte só fala em massacres; polo da Antártica fica em 903 km, com nota sobre a estação do busto.
 - 27/12 14h54: começam as traduções para inglês, espanhol e francês, um assistente por língua.
+- 27/12 14h58: fim-do-mundo: segunda leitura do português feita por outro assistente (LEITURA-PT.md, 20 pontos). Aceitos 19 deles e mais um acerto ("tonel"); o ano da onda de 2006 foi confirmado na UFES. Texto v2 final: 2.995 palavras. Mudanças para as traduções em MUDANCAS-PT.md.
+- 27/12 14h58: links das páginas que podem descrever o lugar de povos isolados tirados de CONFERENCIA.md e das partes. Eles continuam nos arquivos da Conta 1 e no histórico: aviso no retorno.
+- 27/12 14h58: traduções em inglês e espanhol entregues; francês no fim. Agora cada língua é lida por outro assistente.

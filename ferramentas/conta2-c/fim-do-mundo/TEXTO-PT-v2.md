@@ -12,7 +12,7 @@ Seis paraquedistas e dois profissionais de saúde saltaram. O alvo era um campo 
 
 A ilha parece uma boa resposta para a pergunta do título, e é, para uma régua: a da distância entre vizinhos. Pela régua do frio, a resposta muda de canto no mapa. Pela distância do mar, um dos pontos cai numa mata de Mato Grosso, depois do fim da estrada.
 
-Esta reportagem mede o mundo com nove réguas. Cada uma aponta para um lugar.
+Esta reportagem mede o mundo com nove réguas. Cada uma aponta para um lado.
 
 [MAPA DA WAS]
 
@@ -28,9 +28,9 @@ Em 1817, quando a tropa britânica foi embora, o cabo William Glass quis ficar c
 
 Sem a exigência de haver gente, o título passa para Bouvet, uma ilha norueguesa quase toda coberta de gelo. A terra mais próxima é a Antártica, a cerca de 1.700 quilômetros. O lugar com moradores mais próximo é Tristão, a 2.260.
 
-Em abril de 1964, um helicóptero da Marinha britânica pousou na única faixa plana de Bouvet, e a equipe achou um barco a remo numa lagoa, entre focas. Não tinha nome. Perto, remos, um tambor, um tanque de cobre. Ninguém. A explicação mais aceita é a de um grupo da frota baleeira soviética, preso ali por três dias de tempestade em 1958. Ele teria saído sem o barco, mas falta prova.
+Em abril de 1964, um helicóptero da Marinha britânica pousou na única faixa plana de Bouvet, e a equipe achou um barco a remo numa lagoa, entre focas. Não tinha nome. Perto, remos, um tonel, um tanque de cobre. Ninguém. A explicação mais aceita é a de um grupo da frota baleeira soviética, preso ali por três dias de tempestade em 1958. Ele teria saído sem o barco, mas falta prova.
 
-Tire também a ilha e sobra o Ponto Nemo, no Pacífico Sul: 2.688 quilômetros de água até a terra mais próxima. É para aquela região que as agências espaciais mandam suas naves aposentadas. A Estação Espacial passa a uns 400 quilômetros de altura. Nesses minutos, os astronautas são os vizinhos mais próximos de quem navega por ali.
+Tire também a ilha e sobra o Ponto Nemo, no Pacífico Sul: 2.688 quilômetros de água até a terra mais próxima. É para aquela região que as agências espaciais mandam suas naves aposentadas. Quando a Estação Espacial passa ali, a uns 400 quilômetros de altura, os astronautas são os vizinhos mais próximos de quem navega por ali.
 
 [INFOGRÁFICO 1: vizinho]
 
@@ -46,9 +46,9 @@ A distância não sumiu. Está na prateleira do mercado: de 85% a 90% da comida 
 
 [INFOGRÁFICO 2: navios]
 
-Em 1º de maio de 1976, a canoa Hōkūleʻa saiu de Maui sem nenhum instrumento a bordo. O navegador [Mau Piailug](/explorers/mau-piailug), da Micronésia, lia as estrelas, as ondas e o vento. Em 31 dias viram terra. Em Papeete, no Taiti, mais de 17 mil pessoas esperavam na praia. Polinésios já tinham feito viagens assim séculos antes. Para eles, o oceano era o caminho.
+Em 1º de maio de 1976, a canoa Hōkūleʻa saiu de Maui sem nenhum instrumento a bordo. O navegador [Mau Piailug](/explorers/mau-piailug), da Micronésia, lia as estrelas, as ondas e o vento. A terra surgiu em 31 dias. Em Papeete, no Taiti, mais de 17 mil pessoas esperavam na praia. Polinésios já tinham feito viagens assim séculos antes. Para eles, o oceano era o caminho.
 
-Em [Rapa Nui](/destinations/rapa-nui-easter-island), a Ilha de Páscoa, o isolamento começou a acabar num dia. Em 20 de janeiro de 1951, o capitão chileno Roberto Parragué chegou num hidroavião, guiado pelos astros, depois de 19 horas e 22 minutos. Hoje o voo desde Santiago leva cinco horas e meia. Falta um porto: 95% do que a ilha consome chega de navio e desce em barcaças, quando o mar deixa. Na pandemia, a ilha se fechou por 868 dias, e o prefeito usou uma palavra antiga para explicar: *tapu*, a proibição sagrada.
+Em [Rapa Nui](/destinations/rapa-nui-easter-island), a Ilha de Páscoa, o isolamento começou a acabar em 20 de janeiro de 1951. O capitão chileno Roberto Parragué chegou num hidroavião, guiado pelos astros, depois de 19 horas e 22 minutos. Hoje o voo desde Santiago leva cinco horas e meia. Falta um porto: 95% do que a ilha consome chega de navio e desce em barcaças, quando o mar deixa. Na pandemia, a ilha se fechou por 868 dias, e o prefeito usou uma palavra antiga para explicar: *tapu*, a proibição sagrada.
 
 [FICHA 2]
 
@@ -62,7 +62,7 @@ Quem vai pelas cachoeiras pode pensar que aquele povo quis se esconder. Os havas
 
 Medog, no Tibete, foi o último condado da China sem estrada. Em 1993, abriu-se uma estrada de terra. O primeiro carro entrou e não saiu mais: os deslizamentos fecharam o caminho. A estrada definitiva abriu vinte anos mais tarde. Em 2025, Medog contou 777 mil visitas, mais de 50 para cada morador. Estrangeiros não podem visitar hoje, segundo uma agência da região. A montanha saiu do caminho e ficou a regra.
 
-O ponto mais alto do Brasil também está entre os mais demorados. O [Pico da Neblina](/destinations/pico-da-neblina-national-park), com 2.995 metros, fica na terra dos Yanomami, que o chamam de Yaripo, a montanha do vento, morada de espíritos. Só se sobe com eles, numa viagem de 11 a 15 dias entre estrada, barco e, segundo uma operadora, mais de 70 quilômetros a pé. De setembro de 2024 a dezembro de 2025 foram 120 vagas. O Havaí recebe essa gente em sete minutos.
+O ponto mais alto do Brasil também está entre os mais demorados. O [Pico da Neblina](/destinations/pico-da-neblina-national-park), com 2.995 metros, fica na terra dos Yanomami, que o chamam de Yaripo, a montanha do vento, morada de espíritos. Só se sobe com eles, numa viagem de 11 a 15 dias entre estrada, barco e, segundo uma operadora, mais de 70 quilômetros a pé. De setembro de 2024 a dezembro de 2025 foram 120 vagas. O Havaí recebe 120 pessoas em sete minutos.
 
 ### O ponto mais demorado do planeta
 
@@ -118,11 +118,11 @@ Quem conhece esse tipo de gelo é o irlandês [Mike O'Shea](/aventureiros-e-expl
 
 Este capítulo não tem mapa, distância nem foto. É de propósito.
 
-No Vale do Javari, no Amazonas, vivem Kanamari, Marubo, Matis, Matsés, Kulina Pano, Korubo, Tsohom-dyapa e grupos que recusam o contato. Muitos desses grupos já tinham sofrido massacres. O contato oficial dos Matis é de 1975 ou 1976, conforme a fonte. Entre junho de 1981 e junho de 1982, duas gripes mataram cerca de 48 deles. Em 1983, de 135 pessoas, restavam 87. Desde 1987, a política do Brasil é não ir atrás de quem não quer ser encontrado.
+No Vale do Javari, no Amazonas, vivem Kanamari, Marubo, Matis, Matsés, Kulina Pano, Korubo, Tsohom-dyapa e grupos que recusam o contato. Muitos destes últimos sofreram massacres. O contato oficial dos Matis é de 1975 ou 1976, conforme a fonte. Entre junho de 1981 e junho de 1982, duas gripes mataram cerca de 48 deles. Em 1983, de 135 pessoas, restavam 87. Desde 1987, a política do Brasil é não ir atrás de quem não quer ser encontrado.
 
 O indigenista Bruno Pereira e o jornalista britânico Dom Phillips foram mortos na região em 5 de junho de 2022. A Justiça mandou a júri dois acusados de executar o crime e, em junho de 2026, o acusado de ser o mandante, que ainda podia recorrer. Não encontramos data marcada para o julgamento. Há um registro de Bruno, de 2019, numa expedição, cantando em kanamari. O canto fala de uma ave que chama os filhotes para comer. Depois da morte dele, os Kanamari cantaram a mesma música.
 
-A ilha Sentinela do Norte, na Índia, é reserva tribal. A lei que protege seu povo é de 1956. Em 1880, um oficial britânico tinha levado dali, à força, um casal idoso e quatro crianças. O casal adoeceu e morreu. Em janeiro de 1991 houve um dia bom: a equipe da antropóloga Madhumala Chattopadhyay soltou cocos na água, e moradores entraram no mar para pegá-los. As visitas ainda duraram alguns anos. Depois, a Índia decidiu parar, e hoje a regra é olhar de longe.
+A ilha Sentinela do Norte, na Índia, é reserva tribal. A lei que protege seu povo é de 1956. Em 1880, um oficial britânico tinha levado dali, à força, um casal idoso e quatro crianças. O casal adoeceu e morreu. Em janeiro de 1991 houve um encontro pacífico: a equipe da antropóloga Madhumala Chattopadhyay soltou cocos na água, e moradores entraram no mar para pegá-los. As visitas ainda duraram alguns anos. Depois, a Índia decidiu parar, e hoje a regra é não fazer contato.
 
 Esses povos vivem no nosso tempo e já deram a sua resposta. Uma gripe nossa pode matar uma aldeia inteira.
 
@@ -136,7 +136,7 @@ Esses povos vivem no nosso tempo e já deram a sua resposta. Uma gripe nossa pod
 
 O farol das fotos também engana. Les Éclaireurs, no Canal Beagle, foi inaugurado em 1920, quinze anos depois da morte de Júlio Verne. O de *O Farol do Fim do Mundo* fica na Ilha dos Estados, a um dia e meio de veleiro. San Juan de Salvamento acendeu em 1884 e apagou em 1902: estava gasto, e ilhas próximas tapavam a luz. Em janeiro de 1998, oito franceses se instalaram ali para erguer uma réplica no mesmo lugar.
 
-O título de cidade mais ao sul tem dois donos. O Chile o dá a Puerto Williams, que fica uns 15 quilômetros mais ao sul e tem menos de 2 mil moradores. Antes, nem o Chile chamava aquilo de cidade. Em 2019, mudou a definição, e Puerto Williams entrou por ser capital de província. Mais ao sul das duas está Puerto Toro, com 22 moradores no censo de 2024.
+O título de cidade mais ao sul tem dois donos. O Chile o dá a Puerto Williams, que fica uns 15 quilômetros mais ao sul e tem menos de 2 mil moradores. Antes, nem o Chile a chamava de cidade. Em 2019, mudou a definição, e Puerto Williams virou cidade por ser capital de província. Mais ao sul das duas está Puerto Toro, com 22 moradores no censo de 2024.
 
 A Europa tem os seus. Finisterra quer dizer fim da terra, mas o cabo Touriñán avança mais para oeste. No [Cabo Norte](/destinations/nordkapp-north-cape), na Noruega, há estrada até lá. O cabo ao lado, Knivskjellodden, passa dele em 1.450 metros. Por volta de 1664, o padre italiano Francesco Negri alcançou o Cabo Norte, no inverno. Escreveu que estava na beira do mundo, deu a curiosidade por satisfeita e voltou para casa.
 
@@ -148,15 +148,15 @@ A Europa tem os seus. Finisterra quer dizer fim da terra, mas o cabo Touriñán 
 
 *St. Kilda*
 
-Às oito da manhã de 29 de agosto de 1930, os 36 moradores de St. Kilda deixaram a ilha num navio da Marinha britânica. Rachel Johnson tinha oito anos. Foi com os pais e a irmã, Kate. De outra casa saiu Annie Gillies, viúva, com duas filhas. A outra, Mary, tinha morrido no mês anterior.
+Às oito da manhã de 29 de agosto de 1930, os 36 moradores de St. Kilda deixaram a ilha num navio da Marinha britânica. Rachel tinha oito anos. Foi com os pais e a irmã, Kate. De outra casa saiu Annie Gillies, viúva, com duas filhas. A terceira, Mary, tinha morrido no mês anterior.
 
-St. Kilda fica a 64 quilômetros das outras ilhas da Escócia. No mapa é pouco. No mar, não: numa medição de 900 dias, a partir de 1957, houve vendaval em 212. Vivia-se de aves, ovos e ovelhas, e a comida secava em cabanas de pedra por onde o vento passa. Penas e óleo de ave pagavam boa parte do aluguel.
+St. Kilda fica a 64 quilômetros das outras ilhas da Escócia. No mapa é pouco. No mar, não: numa medição de uns 900 dias, a partir de 1957, houve vendaval em 212. Vivia-se de aves, ovos e ovelhas, e a comida secava em cabanas de pedra por onde o vento passa. Penas e óleo de ave pagavam boa parte do aluguel.
 
 Para pedir socorro, punham uma carta num barquinho de madeira e o soltavam na corrente. Em 1885, com a ilha passando fome, Alexander Ferguson, de 14 anos, soltou cinco. O costume ficou. Um barquinho lançado em 2010 foi achado na Noruega dez anos depois.
 
 Ninguém os expulsou. Em 10 de maio de 1930, 20 moradores assinaram um pedido para sair. O número de homens caía havia anos, e vários iam partir. O West Highland Museum conta que deixaram em cada casa uma Bíblia aberta e um montinho de aveia.
 
-Desde 2015, passam por lá cerca de 5 mil visitantes por ano. Rachel morreu em 2016, aos 93 anos. Era a última pessoa viva nascida em St. Kilda.
+Desde 2015, passam por lá cerca de 5 mil visitantes por ano. Rachel Johnson, seu nome de casada, morreu em 2016, aos 93 anos. Era a última pessoa viva nascida em St. Kilda.
 
 [INFOGRÁFICO 7: moradores]
 
@@ -170,9 +170,9 @@ Seu Libório era um burro. Na ilha da Trindade, conta a Marinha, ele ajudava a p
 
 Trindade pertence ao município de Vitória, a 1.140 quilômetros dali. O navio leva uns três dias e meio e vai a cada dois meses. Cerca de 36 militares se revezam na ilha, com pesquisadores. Turista não entra. As praias recebem, em média, 3.600 ninhos de tartaruga-verde por temporada, três quartos do total do país.
 
-São Pedro e São Paulo é ainda menor: rochedos que, somados, dão uns dois campos de futebol, quase sem planta e sem água doce, a cerca de mil quilômetros de Natal. Na estação, de 1998, vivem até quatro pesquisadores, trocados a cada 15 dias. Em junho de 2006, o mar quebrou as paredes e destruiu a casa por dentro. Eles subiram para perto do farol e falaram pelo rádio com o barco até a onda baixar. Ninguém se feriu.
+São Pedro e São Paulo é ainda menor: rochedos que, somados, dão uns dois campos de futebol, quase sem planta e sem água doce, a cerca de mil quilômetros de Natal. Na estação, de 1998, vivem até quatro pesquisadores, trocados a cada 15 dias. Em junho de 2006, o mar quebrou as paredes e destruiu a casa por dentro. A equipe subiu para perto do farol e falou pelo rádio com o barco até a onda baixar. Ninguém se feriu.
 
-Há um motivo para insistir. Pela Convenção do Mar, rochedo que não sustenta gente nem economia própria não dá direito a zona econômica. Com gente morando, o Brasil conta 450 mil quilômetros quadrados de oceano em volta.
+Há um motivo para insistir. Pela Convenção do Mar, rochedo que não sustenta gente nem economia própria não dá direito a zona econômica. Com gente ali, o Brasil conta 450 mil quilômetros quadrados de oceano em volta.
 
 [INFOGRÁFICO 8: servicos]
 
@@ -190,7 +190,7 @@ Em outubro de 1961, um vulcão se abriu ao lado da vila de Tristão da Cunha. Os
 
 Deu 148 a 5 pela volta.
 
-Shumakhov tinha o seu barranco no Lena, os havasupai têm o planalto que recuperaram, e em Tristão as batatas esperam no mesmo campo. Nenhum deles mora no fim de nada. Vista da vila, a uma semana de mar, a parte mais afastada do planeta é esta aqui, onde alguém lê uma reportagem sobre eles. Para quem mora lá, o fim do mundo somos nós.
+Shumakhov tinha o seu barranco no Lena, os havasupai recuperaram parte do planalto, e em Tristão as batatas esperam no mesmo campo. Nenhum deles mora no fim de nada. Vista da vila, a uma semana de mar, a parte mais afastada do planeta é esta aqui, onde alguém lê uma reportagem sobre eles. Para quem mora lá, o fim do mundo somos nós.
 
 <!-- corpo:fim -->
 
@@ -209,12 +209,12 @@ Shumakhov tinha o seu barranco no Lena, os havasupai têm o planalto que recuper
 - **Quantos moram:** 1,43 milhão no Havaí (2025) e 4.800 em Rapa Nui (Censo de 2024).
 
 ### FICHA 3
-- **Como se chega:** a Supai, por 13 km de trilha, de mula ou de helicóptero, com reserva da tribo e sem bate-volta. A Medog, por estrada; estrangeiros não podem visitar, segundo uma agência: confirme antes. Ao Pico da Neblina, só pelo projeto Yaripo, dos Yanomami, com operadora credenciada pelo ICMBio e aceita por eles.
+- **Como se chega:** a Supai, por 13 km de trilha, de mula ou de helicóptero, com reserva dos havasupai e sem bate-volta. A Medog, por estrada; estrangeiros não podem visitar, segundo uma agência: confirme antes. Ao Pico da Neblina, só pelo projeto Yaripo, dos Yanomami, com operadora credenciada pelo ICMBio e aceita por eles.
 - **O que se encontra:** cachoeiras azuis em Supai; da neve à floresta em poucas dezenas de quilômetros em Medog; mata, rio e frio de montanha no Yaripo.
 - **Cuidado:** em Supai, enchente repentina: em 22 de agosto de 2024 o riacho subiu mais de 2 metros em 15 minutos, e uma visitante morreu no cânion. No Yaripo, malária, garimpo ilegal e resgate demorado. Só se entra na terra indígena com autorização individual.
 
 ### FICHA 4
-- **Como se chega:** a Oymyakon, 2 dias de estrada desde Yakutsk. À Terra de Francisco José, só de navio, no verão, com autorização. Confirme os dois com as autoridades. A Ittoqqortoormiit, 2h15 de avião desde Akureyri ou 1h45 desde Reykjavík, na Islândia, um voo por semana de cada cidade, mais o helicóptero, se o tempo deixar. A Concordia, só equipes de pesquisa: 4 horas de avião da costa, ou de 10 a 15 dias de trator.
+- **Como se chega:** a Oymyakon, 2 dias de estrada desde Yakutsk. À Terra de Francisco José, só de navio, no verão, com autorização. Leia antes o aviso sobre a Rússia. A Ittoqqortoormiit, 2h15 de avião desde Akureyri ou 1h45 desde Reykjavík, na Islândia, um voo por semana de cada cidade, mais o helicóptero, se o tempo deixar. A Concordia, só equipes de pesquisa: 4 horas de avião da costa, ou de 10 a 15 dias de trator.
 - **O que se encontra:** noite polar, ursos, gelo fino, vilas que caçam para comer. Em Concordia, nenhum bicho.
 - **Cuidado:** o maior risco é o transporte que não vem. Ittoqqortoormiit tem um mercado pequeno. Antes de ir, pergunte à vila o que levar.
 
@@ -226,13 +226,13 @@ Shumakhov tinha o seu barranco no Lena, os havasupai têm o planalto que recuper
 
 ### FICHA 7
 - **Como se chega:** a Ushuaia, avião, estrada ou navio. À Ilha dos Estados, só por mar e com autorização: é reserva natural, e o governo nacional diz que hoje não há visitação. Confirme com a Secretaria de Ambiente da Terra do Fogo. A Puerto Williams, avião de Punta Arenas ou balsa de mais de um dia; confirme os horários. A Finisterra e ao Cabo Norte, por estrada.
-- **O que se encontra:** fiordes, mata, pinguins, a réplica do farol e, na baía, pelo menos 21 navios naufragados.
+- **O que se encontra:** fiordes, mata, pinguins, a réplica do farol e, na mesma baía, pelo menos 21 navios naufragados.
 - **Cuidado:** o vento e a corrente do Estreito de Le Maire não perdoam barco pequeno.
 
 ### FICHA 8
 - **Como se chega:** de barco, em passeio de um dia ou cruzeiro, quando o mar deixa. Convém ter dias de folga.
 - **O que se encontra:** cerca de 1.400 *cleits*, as cabanas de pedra, a rua de casas vazias, falésias e aves. Há equipes de trabalho, sem moradores fixos.
-- **Cuidado:** gripe aviária: passar no tapete com desinfetante e não tocar em aves, penas nem ovos. Por um deslizamento em 2025, pede-se evitar o Conachair: confirme antes.
+- **Cuidado:** gripe aviária: passar no tapete com desinfetante e não tocar em aves, penas nem ovos. Por um deslizamento em 2025, pede-se evitar o monte Conachair: confirme antes.
 
 ### FICHA 9
 - **Como se chega:** só em missão da Marinha ou em projeto de pesquisa aprovado. A São Pedro e São Paulo, de navio desde Natal, com treinamento de sobrevivência no mar.
@@ -307,6 +307,7 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [Ministério de Obras Públicas do Chile](https://dop.mop.gob.cl/uploads/sites/7/2025/04/Presentacion-Reunion-Entrega-de-Informacion-completa.pdf)
 - [Biblioteca do Congresso do Chile, Censo de 2024](https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=5201)
 - [24 Horas, a reabertura de Rapa Nui](https://www.24horas.cl/regiones/zona-centro/valparaiso/el-emotivo-regreso-de-los-vuelos-turisticos-a-rapa-nui-tras-dos-ano-pandemia)
+- [Airport Overview, São Francisco a Honolulu](https://www.airportoverview.com/routes/SFO/HNL)
 
 **Capítulo 3**
 - [Smithsonian, Mules still deliver mail in the Grand Canyon](https://www.si.edu/stories/mules-still-deliver-mail-grand-canyon)
@@ -321,6 +322,8 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [Tibet Vista (agência)](https://www.tibettravel.org/tibet-travel-guide/motuo-tibet.html)
 - [ICMBio, edital de credenciamento 023144826](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf)
 - [ICMBio, anexo III do edital](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_022546164_Anexo_III.pdf)
+- [ICMBio, plano de negócios do Yaripo](https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy4_of_Entrega_Plano_de_Negocios.pdf)
+- [Ministério da Saúde, informe 9](https://www.gov.br/saude/pt-br/composicao/svsa/coes/coe-yanomami/informes/missao-yanomami-informe-09.pdf)
 - [IBGE, altitudes de sete pontos culminantes](https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/15744-geosciences-ibge-revises-altitudes-of-seven-highest-peaks.html?lang=en-GB)
 - [Catraca Livre, com a Vivalá](https://catracalivre.com.br/rede/o-que-voce-precisa-saber-antes-de-subir-o-pico-da-neblina/)
 - [Portal Amazônia](https://portalamazonia.com/turismo/pico-da-neblina-volta-a-receber-viajantes-em-expedicoes-junto-ao-povo-yanomami/)
@@ -331,7 +334,7 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 **Capítulo 4**
 - [Organização Meteorológica Mundial](https://wmo.int/media/press-release/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record)
 - [Organização Meteorológica Mundial, mapa de extremos](https://wmo.int/ru/asu-map?map=Temp_020)
-- [National Geographic, a vida no frio da Sibéria](https://www.nationalgeographic.com/adventure/article/life-is-a-chilling-challenge-in-subzero-siberia)
+- [The National, os lugares mais frios](https://thenationalnews.com/travel/destinations/2023/01/17/the-coldest-places-on-earth-from-a-siberian-village-to-the-wilds-of-antarctica)
 - [Russian Journal of Theriology, 2026 (museus russos)](https://zmmu.msu.ru/rjt/articles/ther25_1_083-093.pdf)
 - [Atlas Obscura](https://atlasobscura.com/articles/terrible-mammoth-drawing-naturalists)
 - [Instituto polar russo (AARI), n. 34](https://data.aari.ru/publicat/rpr/sources/34/RPR-34el_l_54-54.pdf)
@@ -414,6 +417,7 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [InfoCIRM, São Pedro e São Paulo](https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1779/1754/6474)
 - [CNPq, anexo II, Proarquipélago](https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf)
 - [InfoCIRM, a onda](https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1962/1926/7115)
+- [UFES, dissertação sobre a nova estação](https://lpp.ufes.br/sites/lpp.ufes.br/files/field/anexo/cp084834red.pdf)
 - [Marinha, 28 anos da estação](https://www.marinha.mil.br/secirm/pt-br/node/861)
 - [Marinha, início da nova estação](https://www.marinha.mil.br/secirm/pt-br/assuntos/noticias/noticias-psrm/2025/12/marinha-e-ufes-dao-inicio-construcao-da-nova-estacao)
 - [ONU, estudo sobre o regime das ilhas](https://www.un.org/Depts/los/doalos_publications/publicationstexts/E_87_V_11_e.pdf)
