@@ -8,10 +8,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | nilo | 1 | enviado (RETORNO-1) |
 | machupicchu | 1 | enviado (RETORNO-1) |
 | evolucao | 1 | enviado (RETORNO-1) |
-| voltaaomundo | 2 | pronto |
-| pirireis | 2 | pronto |
-| gusmao | 2 | em conferência |
-| cerrotorre | 2 | pronto |
+| voltaaomundo | 2 | enviado (RETORNO-2) |
+| pirireis | 2 | enviado (RETORNO-2) |
+| gusmao | 2 | enviado (RETORNO-2) |
+| cerrotorre | 2 | enviado (RETORNO-2) |
 | mapavinland | 3 | em conferência |
 | primeirosamericanos | 3 | escrevendo |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
@@ -27,6 +27,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 5. v1/neste-dia e a linha do tempo dizem que Oates saiu em 17 de março de 1912. O diário de Scott não garante o dia ("16 ou 17"). Sugestão: "por volta de". A linha do tempo e as rotas dão 18 km até o depósito; são 11 milhas geográficas, uns 20 km.
 
 6. O perfil de Hiram Bingham (cópia de 16/12) diz duas vezes que Yale começou a devolver as peças em 2012. Foi em março de 2011; o último lote chegou em nov. de 2012.
+
+7. Perfil de Gusmão, 4 línguas: junta os quatro metros ao dia 8 de agosto e à Casa da Índia. Nos depoimentos, os quatro metros são do dia 5; o dia 8 é outra notícia.
+8. Mapas: Elcano voltou "com 18 homens"; são 18 contando com ele. A partida de Magalhães aparece com 240 e com 270 homens: acertar um número só, com fonte.
+9. Ficha do Enrique (ferramentas/destinos/conta2/exploradores/enrique.py), antes de ir ao ar: o testamento diz "Malega", lido com dúvida como Malaca.
 
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
@@ -65,3 +69,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h53: primeirosamericanos: escreve R.
 - 27/12 13h03: pirireis: segunda leitura feita por M, veredito PODE. Três fontes fracas trocadas; corrigido: na nota do mapa, quem afastava os portugueses eram as cobras, não o calor; a Unesco inscreveu o próprio mapa, em 2017. A conversa principal leu o texto em português.
 - 27/12 13h03: mapavinland escrito por Q, monta.py OK. Confere: S.
+- 27/12 13h04: gusmao: segunda leitura feita por P, veredito PODE. Achados dois defensores antigos do voo do padre (São Leopoldo e uma biografia de 1817); o motivo da fuga aparece como incerto, e a religião só como palavra do irmão à Inquisição. A conversa principal leu os 4 casos do lote em português e trechos nas outras línguas.
+- 27/12 13h04: Lote 2 pronto, dois dias antes do prazo. FOTOS.md e SEGUNDA-LEITURA.md refeitos.
+- 27/12 13h04: falha: um push não subiu porque um assistente gravava um arquivo na hora. Repetido e certo.
