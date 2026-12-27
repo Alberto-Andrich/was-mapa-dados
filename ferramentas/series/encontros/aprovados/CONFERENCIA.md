@@ -33,7 +33,7 @@ Visita de Frédéric d'Agay a Juan em 1999; ajuda de Porto Novo no cerco de Abak
 Rose Ann Abrahamson; Virginie Glory; resultado de 2026; trilha até a casa de Juan; Lagos e o mercado; Obatalá e os reis de Oyo (no quadro, como coisa de biografias atuais).
 
 ## Ainda aberto nestes 4
-1. Mapa: dois pontos são **aproximados** (o resgate de Dinelli e a longitude de Cerro Negro). Osogun está no ponto de Iseyin.
+1. Mapa: dois pontos são **aproximados** (o resgate de Dinelli e a casa de Cerro Negro, marcada pelo morro). Osogun está no ponto de Iseyin.
 2. `../dados/p6.py` ainda tem "María": se alguém rodar `montar_lista.py`, a correção da LISTA some.
 
 # Segunda leitura (27/12/2026), por quem não escreveu
@@ -50,7 +50,7 @@ Só por busca, nos trechos que ela mostra. Onde está "Conta 2 C", foi a outra c
 
 ## Os 5 novos
 As 22 trocas da Conta 2 C entraram, quatro delas com ajuste meu, marcado com *.
-- **Cambridge Bay.** Pond Inlet no lugar das ilhas Carey (confirmado por busca no Mar Sem Fim e na ExplorersWeb). Os dois barcos saíram de Gjoa Haven em 25/8 e Igor pediu a correção em 4/8 (só Conta 2 C). * Segundo encontro: aconteceu, lugar a confirmar. "Glaçon" é cubo de gelo; "summer was over" virou "was ending".
+- **Cambridge Bay.** Pond Inlet no lugar das ilhas Carey (confirmado por busca no Mar Sem Fim e na ExplorersWeb). Os dois barcos saíram de Gjoa Haven em 25/8 e Igor pediu a correção em 4/8 (só Conta 2 C). Segundo encontro: resolvido depois pelas fotos (ver a leva 1.1.0). "Glaçon" é cubo de gelo; "summer was over" virou "was ending".
 - **Gagarin.** * Visita de 1965 com o lado da avó: séria, "Levem-me para casa!", o choro (confirmado nas duas reportagens do MK). * A fala do livro saiu; ficou a que Rumiya contou. O capacete tirado sozinho saiu. O bezerro ficou, com fonte secundária (IFLScience cita Gagarin). Rumiya morreu em 6/2021 (Rossiyskaya Gazeta). Em 2021 ela contou que foi a avó quem disse o nome Rita: entrou no quadro. O Ansar.ru apareceu na busca e conta o encontro de 1965: fica. Belvoronart saiu.
 - **Flinders.** "Levadas à força", e a editora que diz "como escravas". Baudin não elogiou o trabalho: apresentou cumprimentos (confirmado no diário). Francês: "petit déjeuner". Espanhol: "camarote". History Today saiu.
 - **Tupaia.** Ele também atirou (só Conta 2 C). De dois a quatro pescadores mortos. Os três rapazes têm nome: a grafia é a do relato de Rongowhakaata, e Mackay e Banks trazem os mesmos nomes em outra. * Quem falou das crianças: Mackay diz que foi Te Kani, o artigo de 2012 fala em guia sem nome; o texto diz "o que Polack ouviu ali". Anne McGuire mudou de lugar no texto, para não contar a morte antes da hora. O tangi é só Conta 2 C.
@@ -58,7 +58,6 @@ As 22 trocas da Conta 2 C entraram, quatro delas com ajuste meu, marcado com *.
 - **Todos.** Fontes com nome neutro. Aspas e números do espanhol iguais aos dos outros.
 
 ## Segue em dúvida
-- O dia dos dois encontros de Pandiani e Belov e o lugar do segundo.
 - Te Rakau ou Te Rākau: as fontes se dividem.
 - Coordenadas gerais de cidade: Fuzhou, Tânger, Ceuta e Pond Inlet.
 - O `confere.py` pedia 500 palavras sem contar o quadro. Flinders tem 494 e Ibn Battuta, 432. Passei a contar o quadro no mínimo, em vez de encher o texto.
@@ -88,3 +87,27 @@ Rondon: nenhum lugar de povo isolado. O mapa usa a nascente do rio e uma cidade,
 
 ## Fotos fechadas
 Gagarin: autor e licença vieram de uma cópia da página do Commons, porque o arquivo é pequeno e a busca da casa o pula. Flinders: a baía virou abertura, e a carta de 1814, segunda foto. As seis novas usam fotos que o site já tem, com o crédito da página de origem.
+
+# Leva 1.1.0 (27/12/2026)
+Dez histórias da Conta 2 C, lidas aqui nas 4 línguas, mais uma nova. Só por busca.
+
+## Cambridge Bay e Gjoa Haven
+Datas e horas vêm da data e do GPS das fotos do arquivo Rota Polar, informadas pelo coordenador (vi quatro das fotos, não os dados delas; a câmera indica Leonardo Papini como autor, e o Alberto escolheu o crédito do arquivo): lado a lado em 8/8; reunião a bordo na noite de 9/8; em Gjoa Haven, o Igloo chega a vela em 17/8 às 16h32, encosta às 16h42, todos a bordo às 17h04; o Fraternidade sai na manhã de 25/8. O quadro guarda uma diferença: o Great White Con diz que os dois saíram no mesmo dia. O Alberto confirmou: ele e Alexandre Socci estiveram em Cambridge Bay e foram embora juntos de lá. O texto diz isso.
+
+## Saint-Exupéry e Guillaumet (nova)
+- **Fechado:** cargo desde 12/10/1929; Deley e os cinco dias; o restaurante, os dois mecânicos, os quarenta minutos (Terre des hommes, cap. 2); a frase citada (Aleteia a repete palavra por palavra); 27/11/1940 e 31/7/1944.
+- **As fontes brigam:** lugar (estrada, pasto em San Carlos, La Consulta, Eugenio Bustos, Plaza Hotel) e dia (19 ou 20). Está no quadro.
+- **Falta:** endereço direto da página do Los Andes e do projeto 6768 dos deputados. As fontes levam à página principal dos dois.
+
+## O que mudei nas dez
+- **Tasman:** o porta-voz é **Doug** Huria (RNZ, TVNZ, Newshub e o site do povo); só a Waatea News escreve Dave.
+- **Panará:** Suakiê virou **Swakiê** (Jornal da Unicamp).
+- **Orundellico:** a descrição de busca agora diz que foram os ingleses que o apelidaram.
+- **Rae:** Hannah virou **Taqulittuq**, com ligação para o perfil. Vírgula original na frase de Dickens em inglês.
+- **Saint-Exupéry e o beduíno; Guillaumet e Juan García:** ligação para a história nova.
+
+## Confirmado por busca
+FitzRoy ("without any previous intention", o botão, os 14 anos); os 176 nomes e os 79 sobreviventes panará, e a fala de Akã; Dickens, o prêmio de 1856 e o pedido de desculpas de 2008; a frase de Tasman sobre amizade e as 22 canoas; Collins ("compelled to fire upon the natives") e "warra warra wai"; a carta de 4/6/1501; Guanaja em 30/7/1502 e a revolta de 1516.
+
+## Não achei de novo por busca (fica só a leitura da Conta 2 C)
+"Caído un ojo" e "no sé yo cómo pudo volver" (Colombo); a nota confidencial citada por Hopkirk (atribuída no texto); "Nunca me lembrarei do seu rosto" no jornal de 1936.

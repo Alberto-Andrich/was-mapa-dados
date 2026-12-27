@@ -44,7 +44,7 @@ Guillaumet não sabia montar, contou Juan, e quase caiu na água de tão cansado
 
 O menino ainda voltou à montanha para chamar o pai. Chegaram perto das dez da noite. Quando ouviu de onde o estrangeiro vinha, o marido de Manuela disse que era impossível. Depois levou a notícia à polícia.
 
-No dia seguinte, levaram Guillaumet embora, e ele reencontrou Saint-Exupéry. A família mal conseguiu se despedir, segundo o mesmo blog.
+No dia seguinte, levaram Guillaumet embora, e ele [reencontrou Saint-Exupéry](/encounters/saint-exupery-guillaumet-andes). A família mal conseguiu se despedir, segundo o mesmo blog.
 
 ### Três voltas sobre o telhado
 
@@ -98,7 +98,7 @@ Guillaumet could not ride, Juan said, and was so tired that he nearly fell in th
 
 The boy went back into the mountains to fetch his father. They got home at about ten that night. When he heard where the stranger had come from, Manuela’s husband said it was impossible. Then he took the news to the police.
 
-The next day Guillaumet was taken away, and he met Saint-Exupéry again. The family hardly had time to say goodbye, says the same blog.
+The next day Guillaumet was taken away, and he [met Saint-Exupéry again](/encounters/saint-exupery-guillaumet-andes). The family hardly had time to say goodbye, says the same blog.
 
 ### Three circles over the roof
 
@@ -152,7 +152,7 @@ Guillaumet no sabía montar, contó Juan, y estaba tan cansado que casi se cae a
 
 El chico volvió a la montaña a llamar a su padre. Llegaron cerca de las diez de la noche. Cuando oyó de dónde venía el extranjero, el marido de Manuela dijo que era imposible. Luego llevó la noticia a la policía.
 
-Al día siguiente se llevaron a Guillaumet, que se reencontró con Saint-Exupéry. La familia apenas pudo despedirse, según el mismo blog.
+Al día siguiente se llevaron a Guillaumet, que [se reencontró con Saint-Exupéry](/encounters/saint-exupery-guillaumet-andes). La familia apenas pudo despedirse, según el mismo blog.
 
 ### Tres vueltas sobre el techo
 
@@ -206,7 +206,7 @@ Guillaumet ne savait pas monter à cheval, raconta Juan, et il était si fatigu�
 
 Le garçon repartit dans la montagne chercher son père. Ils rentrèrent vers dix heures du soir. Quand il apprit d’où venait l’étranger, le mari de Manuela dit que c’était impossible. Puis il alla prévenir la police.
 
-Le lendemain, on emmena Guillaumet, qui retrouva Saint-Exupéry. La famille eut à peine le temps de lui dire au revoir, selon le même blog.
+Le lendemain, on emmena Guillaumet, qui [retrouva Saint-Exupéry](/encounters/saint-exupery-guillaumet-andes). La famille eut à peine le temps de lui dire au revoir, selon le même blog.
 
 ### Trois tours au-dessus du toit
 
@@ -245,7 +245,7 @@ Il est mort en décembre 2011, à 95 ans, et repose à San Carlos. En 2024, les 
 
 | Lat | Lon | Lugar | O que é | Fonte |
 |---|---|---|---|---|
-| -34.2158 | -69.35 | Cerro Negro, arroio Yaucha | o encontro (longitude APROXIMADA) | Latitude 34°12′57″ S do Mindat (Cerro Negro de Yaucha); a longitude não apareceu na busca: medir no mapa antes de gravar |
+| -34.2159 | -69.278 | Cerro Negro, arroio Yaucha | o encontro (APROXIMADO: é o morro, não a casa) | Cerro Negro de Yaucha, 34°12′57″ S e 69°16′40″ O (Mindat, Mapcarta e PeakVisor, por busca em 27/12/2026) |
 | -34.15 | -69.683 | Laguna del Diamante | pouso forçado em 13/6/1930 | Wikipédia, Laguna del Diamante |
 | -33.4489 | -70.6693 | Santiago do Chile | decolagem | coordenada geral da cidade; conferir ao gravar |
 

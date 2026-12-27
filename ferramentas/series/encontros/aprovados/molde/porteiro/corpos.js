@@ -3,7 +3,7 @@
 // Página nova servida assim: mais uma linha em CORPOS. Desfazer: tirar a linha.
 const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/v1/reportagens/fim-do-mundo/corpo-1.0.3-'] };
 // Série inteira: /<pasta> é a entrada e /<pasta>/<história> é o arquivo de mesmo nome. História nova: só subir os 4 arquivos. PROPOSTA de ferramentas/series/encontros/aprovados.
-const SERIES = { encounters: ['was-encontros', '/v1/series/encontros/', '1.0.0'] };
+const SERIES = { encounters: ['was-encontros', '/v1/series/encontros/', '1.1.0'] };
 const tem = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 function acha(p) {
   p = p.replace(/\/+$/, '');
