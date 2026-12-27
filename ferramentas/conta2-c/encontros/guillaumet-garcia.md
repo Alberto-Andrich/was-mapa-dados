@@ -5,9 +5,9 @@
 - **Quando:** 19 de junho de 1930
 - **Tipo:** o encontro que salvou; montanha
 
-**Resumo para o cartão:** Em 1930, um menino fugiu de um homem que gritava na montanha. A mãe mandou voltar. Era Guillaumet, o piloto que todos procuravam nos Andes.
+**Resumo para o cartão:** Em 1930, um menino fugiu de um homem que gritava na montanha. A mãe mandou voltar. Era Guillaumet, o piloto procurado nos Andes.
 
-## Uma pegada antes do sol
+## Uma pegada ao clarear
 
 Juan saiu de casa às quatro da manhã para encontrar o pai, que caçava. Quando clareou, viu uma pegada. Achou que era de bicho e foi atrás.
 
@@ -21,7 +21,7 @@ Mãe e filho chegaram por uma margem. O homem vinha pela outra e gritava num esp
 
 Henri Guillaumet levava o correio da Aéropostale. Em 13 de junho, saiu de Santiago para Mendoza. Uma tempestade de neve o obrigou a descer junto à Laguna del Diamante, a mais de 3 mil metros. O avião capotou.
 
-Ele passou cerca de dois dias abrigado entre os sacos de cartas. Depois foi a pé para o leste. Numa queda, perdeu a comida. Andou cinco dias e quatro noites, segundo o próprio Guillaumet. O amigo Antoine de Saint-Exupéry o procurava de avião e não achava nada.
+Ele passou cerca de dois dias abrigado entre os sacos de cartas. Depois foi a pé para o leste. Numa queda, perdeu a comida. Andou cinco dias e quatro noites, como contou ao amigo Antoine de Saint-Exupéry, que o procurava de avião e não achava nada.
 
 Um relato atribuído ao piloto mostra a mesma manhã pelo outro lado. Ele viu cabras, ouviu cães e percebeu uma mulher escondida, que o observava. Gritou que era o aviador perdido e caiu, sem forças. Viu o menino montar a cavalo, com a mulher atrás, e os dois se afastarem. Uns 50 metros depois, voltaram.
 
@@ -37,19 +37,19 @@ O menino ainda voltou à montanha para chamar o pai. Chegaram perto das dez da n
 
 Quando ouviu de onde o estrangeiro vinha, o marido de Manuela disse que era impossível. Isso também está no relato do piloto.
 
-No dia seguinte, levaram Guillaumet embora, e ele reencontrou Saint-Exupéry. A família mal conseguiu se despedir, contou Juan.
+No dia seguinte, levaram Guillaumet embora, e ele reencontrou Saint-Exupéry. A família mal conseguiu se despedir, segundo o mesmo blog.
 
 ## Três voltas sobre o telhado
 
-Dias depois, um avião passou baixo sobre o posto, deu três voltas e o piloto acenou. Era Guillaumet. As duas famílias trocaram cartas por mais de dez anos, segundo o jornal Página/12.
+Seis dias depois, contou Juan, um avião passou baixo sobre o posto e deu três voltas. Era Guillaumet, que acenou. As duas famílias trocaram cartas por mais de dez anos, segundo o jornal Página/12.
 
 Saint-Exupéry contou a caminhada em "Terra dos Homens", de 1939. Guillaumet morreu em novembro de 1940, quando o avião dele foi abatido sobre o Mediterrâneo.
 
 Juan foi morar na cidade de Mendoza, formou família e virou artesão. Em 1999, Frédéric d'Agay, parente de Saint-Exupéry, o encontrou ali e recebeu o relato dele.
 
-Em 19 de junho de 2001, exatos 71 anos depois daquela manhã, Juan recebeu a Legião de Honra perto de Paris. O presidente Jacques Chirac entregou a medalha. Juan deu a ele uma faca feita por suas mãos. Sobre 1930, disse: "Naquele dia, Deus me iluminou."
+Em 19 de junho de 2001, exatos 71 anos depois daquela manhã, Juan recebeu a Legião de Honra, no grau de cavaleiro, no salão aeronáutico de Le Bourget, perto de Paris. O presidente Jacques Chirac entregou a medalha. Juan deu a ele uma faca feita por suas mãos. Anos antes, ele tinha dito sobre 1930: "Naquele dia, Deus me iluminou."
 
-A medalha não mudou a vida dele. Juan continuou pobre e vendia seu trabalho em couro numa praça de Mendoza. Uma crônica local diz que a França lhe pagou uma pensão por alguns anos e depois parou.
+De volta a Mendoza, Juan continuou pobre. Vendia facas e peças de couro numa praça da cidade. Uma crônica local diz que a França lhe pagou uma pensão por alguns anos e depois parou.
 
 Morreu em dezembro de 2011, aos 95 anos, e foi enterrado em San Carlos. Em 2024, os deputados de Mendoza aprovaram dar o nome dele a um trecho da estrada que leva à laguna. Faltava o voto do Senado.
 
@@ -59,7 +59,7 @@ Morreu em dezembro de 2011, aos 95 anos, e foi enterrado em San Carlos. Em 2024,
 - **Quem viu primeiro.** Juan conta que achou o homem sozinho, fugiu e voltou com a mãe. O relato atribuído a Guillaumet começa com a mulher escondida, e o menino só aparece depois. A ata diz que quem o encontrou foi ela.
 - **Como ele estava.** Juan e o piloto falam de um homem que gritava. O jornal Los Andes escreve que ele estava desacordado.
 - **Quem o fez atravessar.** Juan diz que foi ele, a cavalo, e que depois passaram por uma ponte de madeira. O piloto diz que foi a mulher, a cavalo.
-- **A idade de Juan.** Quase todos dizem 14 anos. O governo de Mendoza diz 15. Em 2001, os jornais dão 85 ou 86.
+- **A idade de Juan e os dias a pé.** Quase todos dizem 14 anos. O governo de Mendoza diz 15. Em 2001, os jornais dão 85 ou 86. Guillaumet fala em cinco dias de caminhada; o La Nación escreve seis.
 
 ## Liga com
 
@@ -94,7 +94,7 @@ Abertas em 27/12/2026.
 
 - **O nome da mãe mudou.** O pedido e a LISTA dizem María. Usei Manuela por causa da ata policial e da foto do Musée Air France. Não vi a ata: ela estaria no museu El Fuerte, em San Carlos, e a crônica é que a cita. Vale pedir uma foto ao museu.
 - **O relato de Guillaumet não tem origem declarada.** O blog traduz o texto sem dizer de que livro ou jornal veio. Por isso escrevi "atribuído". Achar o original em francês antes de publicar.
-- **A fala de Juan** foi traduzida do espanhol. É a única citação do texto.
+- **A fala de Juan** foi traduzida do espanhol. O La Nación diz que ela é de anos antes da medalha, não da cerimônia. É a única citação do texto.
 - **Saint-Exupéry:** não citei nenhuma frase do livro. Só vi trechos em slides, sem o nome dos García. Não dá para afirmar que o livro inteiro os omite.
 - **A LISTA falava em hesitação do menino.** Está confirmada, e foi mais que isso: ele fugiu.
 - **Caíram:** a hora do meio-dia, a roupa de gaúcho e os guanacos (só no Diario UNO, e a hora contraria Juan); o rádio da mãe (só no Mendoza Today); o cachorro Florero (o Página/12 trata como lenda, mas aparece num relato de Juan); os cães que lambem os pés do piloto; o conhaque da EFE; o Plaza Hotel.
@@ -102,3 +102,25 @@ Abertas em 27/12/2026.
 - **O dia da morte de Guillaumet:** só pus o mês. Uma fonte diz 29/11/1940. Conferir com o perfil da casa.
 - **A estrada:** o Mendoza Today, em 2025, diz que o nome já foi dado. Não achei o voto do Senado. Conferir antes de publicar.
 - **A pensão:** só o Diario UNO e o Mendoza Today falam dela, e só o segundo diz que parou.
+
+## Segunda leitura
+
+Feita em 27/12/2026, por quem não escreveu o texto. Reabertas as 15 páginas que tinham aberto da tabela, lidas por ferramenta que resume, não palavra por palavra; do blog, faltou o trecho final. Não reabri a do Élysée nem as do free.fr.
+
+- Fala de Juan: estava colada à cerimônia de 2001. O La Nación diz que é de anos antes. Corrigido.
+- Despedida: era dada como fala de Juan. É frase do blog. Corrigido.
+- Três voltas do avião: agora são "seis dias depois" e estão atribuídas a Juan.
+- Dias a pé: ficou claro que "cinco dias e quatro noites" é fala de Guillaumet registrada por Saint-Exupéry. Os seis dias do La Nación entraram no quadro.
+- Legião de Honra: entraram o grau (cavaleiro) e o lugar (Le Bourget). Data de 19/6/2001 confirmada pelo "ontem" dos jornais de 20/6.
+- "A medalha não mudou a vida dele" saiu: era conclusão nossa. Ficou só o que as fontes dizem.
+- Título da primeira parte: a pegada foi vista já com luz, não antes do sol.
+- Resumo: "que todos procuravam" virou "procurado".
+- Conferidos sem mudança: 14 anos em 1930; achado em 19/6/1930; saída às 4h; nome da mãe na ata; relato do piloto (cabras, 50 metros, leite com aguardente, mate, "impossível").
+
+**Em dúvida**
+
+- Dia da morte de Juan: 12/12/2011 no obituário do Diario UNO copiado no blog, 14/12 no Argentina Excepción. O texto dá só o mês. Um texto do Diario UNO diz 94 anos; os outros, 95.
+- 86 anos em 2001 não combina com 95 em dezembro de 2011. Os 14 anos em 1930 combinam.
+- Continuam sem prova direta: a origem do relato atribuído a Guillaumet, a ata original e o voto do Senado sobre a estrada (uma busca nova não achou nada).
+
+**Veredito: PODE**, como rascunho. Antes de publicar, resolver a origem do relato do piloto e o voto do Senado.
