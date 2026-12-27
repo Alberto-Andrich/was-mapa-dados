@@ -8,7 +8,8 @@ from nomes_fontes import tr,T
 from casos._base import fr,L
 N='\u00a0'
 CASOS=['brasil','colombo','polo','everest','marcopolo','voo','vinland','cabral','antartica1820','bonatti',
- 'scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre']   # só acrescentar no fim: a posição dá o minuto de atualizado-em (até 60 casos)
+ 'scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre',
+ 'mapavinland','primeirosamericanos']   # só acrescentar no fim: a posição dá o minuto de atualizado-em (até 60 casos)
 SERIE={'pt':'O Tribunal da História','en':'The Court of History','es':'El Tribunal de la Historia','fr':'Le Tribunal de l’Histoire'}
 SUB={'pt':'Quem tem razão?','en':'Who’s Right?','es':'¿Quién tiene razón?','fr':'Qui a raison'+N+'?'}
 PARTES={'pt':['O caso','As versões','As provas','Onde a balança está hoje','O julgamento continua'],'en':['The case','The versions','The evidence','Where the scales stand today','The trial goes on'],
@@ -32,6 +33,13 @@ def consulta(d,l):
     return CON[l].format(f'{int(a)} {MES[l].split()[int(m)-1]} {y}')
 PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}
 IDX={i['p']:i for i in json.load(open(R+'/../../v1/busca/indice.json'))['itens']}
+def irmaos():
+    """casos já criados no CMS (id em ids.json) que a busca ainda não leu: deixa um caso ligar para o outro (27/12/2026)"""
+    ids=json.load(open(R+'/ids.json'))
+    for n in CASOS:
+        d=importlib.import_module('casos.'+n).D; p='/court-of-history/'+d['slug']
+        if p not in IDX and ids.get(d['slug']): IDX[p]={'p':p,'l':{l:['','',d['nome'][l],''] for l in L}}
+irmaos()
 def titulo(p,l,curto=False):
     x=IDX[p]['l'].get(l) or IDX[p]['l']['pt']; t=x[2] or x[0]
     t=re.split(r' \| | · Lit',t)[0].strip()

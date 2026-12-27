@@ -1,0 +1,23 @@
+{
+ "collection_id": "6b2d948b7ca861adf8e627fd",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "O mapa de Vinland é falso?",
+     "slug": "is-the-vinland-map-a-fake"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quando chegaram os primeiros humanos à América?",
+     "slug": "when-did-the-first-people-reach-the-americas"
+    }
+   }
+  ]
+ }
+}

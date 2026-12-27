@@ -18,3 +18,6 @@ Fio: o fim do mundo muda conforme a régua. Fecho: para quem mora lá, o fim do 
 
 Infográficos: dias para chegar; vizinho mais próximo; moradores; comida, correio e médico; régua do frio; índice do fim do mundo da WAS; linha do tempo. Mapa: um só, o da WAS.
 Guias da casa para ligar: ushuaia, franz-josef-land, oymyakon, lena-delta, rapa-nui-easter-island, pico-da-neblina-national-park, nordkapp-north-cape, svalbard, bounty-bay-pitcairn, socotra. Perfis e acasos: easter-island-roggeveen, pitcairn-mutiny.
+
+## Pedido do Alberto, 27/12, 13h56
+Capítulo 5 (polos de inacessibilidade) liga com **Mike O'Shea**, da WAS (/aventureiros-e-exploradores/mike-oshea, /galerias/mike-oshea-explorador-polar). Conferido em busca: tentou ir a pé ao Polo Norte em 2012 e 2014, com Clare O'Leary (Ice Project), e voltou nas duas; atravessou o Baikal, a Groenlândia e o Campo de Gelo Norte da Patagônia. NÃO achei fonte de que tenha ido ou tentado ir a um polo de inacessibilidade: não escrever isso; perguntar ao Alberto. Somar também o polo de inacessibilidade do Ártico, no mar gelado, que falta na pesquisa (projeto Ice Warrior, de Jim McNeill: conferir se alguém já chegou lá).

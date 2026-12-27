@@ -1,0 +1,5 @@
+{
+ "bloco": "sim",
+ "trocas": {"pt": {}, "en": {}, "es": {}, "fr": {}},
+ "pode_ficar": {"pt": [], "en": [], "es": [], "fr": []}
+}

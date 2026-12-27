@@ -3,7 +3,7 @@ Uso (na raiz do repositório): python3 -B ferramentas/tribunal/fila.py ...
   preparar                 -> criar-itens.json, ids-vazio.json, modelo-fila.json (com __ID_slug__), fotos/lista.txt e fotos/consultas.txt
   licencas                 -> confere autor, licença e tamanho em ferramentas/buscar-commons/resultados.json
   par                      -> junta as duas fotos do primeiro voo em v1/leves-h/tribunal-voo-par-{1600,800}.webp
-  ids <ids.json> [saida]   -> troca os marcadores e grava ferramentas/cms/fila/tribunal-1.json (para o que faltar)
+  ids <ids.json> [saida] [caso,caso]  -> troca os marcadores e grava ferramentas/cms/fila/tribunal-1.json (para se faltar algo). Com a lista de casos, a fila sai só com eles
 Colocar um caso novo: casos/, CASOS em monta.py e FOTOS em fotos_casos.py."""
 import importlib.util,json,os,re,sys,urllib.parse
 A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../..'); sys.path[:0]=[A,R+'/ferramentas/fotos-leves']
@@ -14,7 +14,7 @@ def modulo(n,c):
 SER=modulo('series_monta',R+'/ferramentas/series/monta.py')   # línguas, endereços e assinatura iguais aos das duas séries
 L,LOC,PRE,W,esc=SER.L,SER.LOC,SER.PRE,SER.W,SER.esc
 PUB='2026-12-24'   # data dos 6 primeiros casos; os novos vão em PUBS
-PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti','scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre')}
+PUBS={n:'2026-12-27' for n in ('vinland','cabral','antartica1820','bonatti','scott','nilo','machupicchu','evolucao','voltaaomundo','pirireis','gusmao','cerrotorre','mapavinland','primeirosamericanos')}
 def pub(n): return PUBS.get(n,PUB)
 # data de publicação; caso revisto depois: ATUAL[caso]='2027-..'
 ATUAL={}   # os minutos de atualizado-em seguem a ordem de CASOS: a entrada mostra o mais novo primeiro e, no mesmo dia, essa ordem (Brasil abre)
@@ -97,8 +97,11 @@ def par(pasta=R+'/v1/leves-h'):
         t.paste(im.crop((x,y,x+lw,y+lh)),(0,i*454))
     for w in (1600,800): t.resize((w,w*9//16),Image.LANCZOS).save(f'{pasta}/{f["chave"]}-{w}.webp','WEBP',quality=80,method=6)
     print('par pronto: OLHAR; o corte de cada avião muda em par_pos, em fotos_casos.py')
-def aplicar(arq,sai=R+'/ferramentas/cms/fila/tribunal-1.json'):
-    o=casos(); ids=le(arq); col=ids.pop('colecao',''); q={x['slug'] for x in o.values()}
+def aplicar(arq,sai=R+'/ferramentas/cms/fila/tribunal-1.json',so=None):
+    o=casos(); ids=le(arq); col=ids.pop('colecao','')
+    if so:   # só estes casos (27/12/2026): os outros não precisam de id nem de foto conferida, e a fila sai só com eles
+        o={n:o[n] for n in so.split(',')}; ids={x['slug']:ids.get(x['slug'],'') for x in o.values()}
+    q={x['slug'] for x in o.values()}
     assert set(ids)==q,('faltam ou sobram slugs',set(ids)^q)
     assert re.fullmatch('[0-9a-f]{24}',col) and all(re.fullmatch('[0-9a-f]{24}',v) for v in ids.values()),'há id vazio ou errado'
     assert len(set(ids.values()))==len(q),'há id repetido'
@@ -109,4 +112,4 @@ def aplicar(arq,sai=R+'/ferramentas/cms/fila/tribunal-1.json'):
     open(sai,'w',encoding='utf8').write(t); print('fila pronta:',sai,len(o)*4,'gravações')
 if __name__=='__main__':
     c=sys.argv[1:] or ['?']
-    {'preparar':preparar,'licencas':licencas,'par':par}.get(c[0],lambda:aplicar(*c[1:3]) if c[0]=='ids' and len(c)>1 else print(__doc__))()
+    {'preparar':preparar,'licencas':licencas,'par':par}.get(c[0],lambda:aplicar(*c[1:4]) if c[0]=='ids' and len(c)>1 else print(__doc__))()
