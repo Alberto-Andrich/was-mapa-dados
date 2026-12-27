@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T21:29:03Z",
+ "at": "2026-12-27T23:21:44Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 39,
+ "hoje": 40,
  "dias": {
-  "2026-12-27": 39,
+  "2026-12-27": 71,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -20,6 +20,262 @@
   "2026-12-14": 34
  },
  "itens": [
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Encontros",
+   "link": "https://was-mirror.webflow.io/encounters",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Chamaram a intérprete para falar com o chefe",
+   "link": "https://was-mirror.webflow.io/encounters/sacagawea-cameahwait",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Ele deu meia-volta na tempestade para buscar um rival",
+   "link": "https://was-mirror.webflow.io/encounters/goss-dinelli-southern-ocean",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Eles esperavam o tempo no Ártico",
+   "link": "https://was-mirror.webflow.io/encounters/cambridge-bay-igloo-fraternidade",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "O menino achou que era um louco",
+   "link": "https://was-mirror.webflow.io/encounters/guillaumet-juan-garcia",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "O navio era inglês",
+   "link": "https://was-mirror.webflow.io/encounters/tupaia-turanganui-uawa",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Ela tremeu quando viu o filho, 25 anos depois",
+   "link": "https://was-mirror.webflow.io/encounters/crowther-afala-abeokuta",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Ele caiu do céu no meio das batatas",
+   "link": "https://was-mirror.webflow.io/encounters/gagarin-smelovka-potato-field",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Eles se achavam em guerra",
+   "link": "https://was-mirror.webflow.io/encounters/flinders-baudin-encounter-bay",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Achou um vizinho na China",
+   "link": "https://was-mirror.webflow.io/encounters/ibn-battuta-al-bushri-brothers",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Os rivais do Polo Sul almoçaram juntos",
+   "link": "https://was-mirror.webflow.io/encounters/fram-terra-nova-bay-of-whales",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Quatro pararam por um homem dado por morto",
+   "link": "https://was-mirror.webflow.io/encounters/lincoln-hall-everest-2006",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Rivais na Terra, eles brindaram com sopa de beterraba",
+   "link": "https://was-mirror.webflow.io/encounters/apollo-soyuz-handshake",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Vieram do mar, a pé, com um mapa do Nilo",
+   "link": "https://was-mirror.webflow.io/encounters/speke-baker-gondokoro",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Ele procurava o amigo nos Andes",
+   "link": "https://was-mirror.webflow.io/encounters/saint-exupery-guillaumet-andes",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "O caçador de focas que falou dos mortos",
+   "link": "https://was-mirror.webflow.io/encounters/john-rae-inuit-franklin-1854",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "O homem que lhes deu água não deixou o nome",
+   "link": "https://was-mirror.webflow.io/encounters/saint-exupery-bedouin-egypt-1936",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Dois rivais do Grande Jogo jantaram na mesma tenda",
+   "link": "https://was-mirror.webflow.io/encounters/younghusband-grombchevsky-raskam-1889",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
+   "link": "https://was-mirror.webflow.io/encounters/bar-sauma-edward-gascony",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "A canoa seguiu viagem sem o velho Yumbe",
+   "link": "https://was-mirror.webflow.io/encounters/columbus-yumbe-trading-canoe-guanaja",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Três navios iam para o Brasil",
+   "link": "https://was-mirror.webflow.io/encounters/vespucci-cabral-ships-dakar-1501",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Tocaram trombeta dos dois lados e ninguém se entendeu",
+   "link": "https://was-mirror.webflow.io/encounters/tasman-ngati-tumatakokiri-mohua",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "A flecha ficou presa no couro",
+   "link": "https://was-mirror.webflow.io/encounters/rondon-nambikwara-juruena",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Um veio pelo mar, o outro por terra",
+   "link": "https://was-mirror.webflow.io/encounters/mackenzie-vancouver-dean-channel",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Dois impérios chegaram à mesma baía na mesma semana",
+   "link": "https://was-mirror.webflow.io/encounters/la-perouse-first-fleet-kamay",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "O navio voltou",
+   "link": "https://was-mirror.webflow.io/encounters/orundellico-fitzroy-darwin-wulaia",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Os velhos diziam que os brancos matavam",
+   "link": "https://was-mirror.webflow.io/encounters/panara-villas-boas-1973",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Na casa de neve, o novato era Hall",
+   "link": "https://was-mirror.webflow.io/encounters/taqulittuq-ipiirvik-hall-baffin-1861",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Verne duvidou",
+   "link": "https://was-mirror.webflow.io/encounters/jules-honorine-verne-nellie-bly-amiens",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "No segundo exílio, ele recebeu uma francesa",
+   "link": "https://was-mirror.webflow.io/encounters/david-neel-dalai-lama-kalimpong-1912",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Duas Marys conversaram até tarde em Okoyong",
+   "link": "https://was-mirror.webflow.io/encounters/mary-kingsley-mary-slessor-okoyong-1895",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Encontros",
+   "titulo": "Dois amadores, um explorador e dois colchões de ar",
+   "link": "https://was-mirror.webflow.io/encounters/newby-carless-thesiger-panjshir-1956",
+   "publicado": false
+  },
   {
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
@@ -82,262 +338,6 @@
    "secao": "Destinos",
    "titulo": "Oymyakon",
    "link": "https://was-mirror.webflow.io/destinations/oymyakon",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Mapa da aventura, globo, linha do…",
-   "titulo": "A descoberta da Terra de Francisco José",
-   "link": "https://was-mirror.webflow.io/destinations/franz-josef-land",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Karl Weyprecht",
-   "link": "https://was-mirror.webflow.io/explorers/karl-weyprecht",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Quem achou a nascente do Nilo?",
-   "link": "https://was-mirror.webflow.io/court-of-history/who-found-the-source-of-the-nile",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Scott falhou por erro ou por azar?",
-   "link": "https://was-mirror.webflow.io/court-of-history/scott-south-pole-error-or-bad-luck",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Quem “descobriu” Machu Picchu?",
-   "link": "https://was-mirror.webflow.io/court-of-history/who-discovered-machu-picchu",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Darwin ou Wallace",
-   "link": "https://was-mirror.webflow.io/court-of-history/darwin-or-wallace-evolution",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Quem completou a primeira volta ao mundo",
-   "link": "https://was-mirror.webflow.io/court-of-history/first-around-the-world-elcano-or-enrique",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "O mapa de Piri Reis mostra a Antártida?",
-   "link": "https://was-mirror.webflow.io/court-of-history/piri-reis-map-antarctica",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Bartolomeu de Gusmão voou em 1709?",
-   "link": "https://was-mirror.webflow.io/court-of-history/did-bartolomeu-de-gusmao-fly-1709",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Cesare Maestri subiu o Cerro Torre em 1959?",
-   "link": "https://was-mirror.webflow.io/court-of-history/did-maestri-climb-cerro-torre-1959",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "O mapa de Vinland é falso?",
-   "link": "https://was-mirror.webflow.io/court-of-history/is-the-vinland-map-a-fake",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Tribunal da História",
-   "titulo": "Quando chegaram os primeiros humanos à América?",
-   "link": "https://was-mirror.webflow.io/court-of-history/when-did-the-first-people-reach-the-americas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "Violet Jessop",
-   "link": "https://was-mirror.webflow.io/survivors/violet-jessop",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "A deriva do Polaris",
-   "link": "https://was-mirror.webflow.io/survivors/polaris-ice-floe-drift",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "Os náufragos do Wager",
-   "link": "https://was-mirror.webflow.io/survivors/hms-wager",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "O Grafton e o Invercauld",
-   "link": "https://was-mirror.webflow.io/survivors/grafton-and-invercauld",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "O Karluk",
-   "link": "https://was-mirror.webflow.io/survivors/karluk-wrangel-island",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Sobreviventes",
-   "titulo": "Daikokuya Kōdayū",
-   "link": "https://was-mirror.webflow.io/survivors/daikokuya-kodayu",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Acervo",
-   "titulo": "WAS Lives, as conversas de 2020",
-   "link": "https://was-mirror.webflow.io/lives",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "A WAS",
-   "titulo": "O que fazemos em cinco verbos",
-   "link": "https://was-mirror.webflow.io/about/what-we-do",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Luis Pardo",
-   "link": "https://was-mirror.webflow.io/explorers/luis-pardo",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "José Maria Sobral",
-   "link": "https://was-mirror.webflow.io/explorers/jose-maria-sobral",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Heinrich Barth",
-   "link": "https://was-mirror.webflow.io/explorers/heinrich-barth",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Dorugu",
-   "link": "https://was-mirror.webflow.io/explorers/dorugu",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Marianne North",
-   "link": "https://was-mirror.webflow.io/explorers/marianne-north",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Luiz Cruls",
-   "link": "https://was-mirror.webflow.io/explorers/luiz-cruls",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Edgard Roquette-Pinto",
-   "link": "https://was-mirror.webflow.io/explorers/edgard-roquette-pinto",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Evliya Çelebi",
-   "link": "https://was-mirror.webflow.io/explorers/evliya-celebi",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Radar",
-   "titulo": "Branqueamento de corais em 2027",
-   "link": "https://was-mirror.webflow.io/radar/coral-bleaching-forecast-2027",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Radar",
-   "titulo": "Reserva marinha Rei Dom Carlos",
-   "link": "https://was-mirror.webflow.io/radar/portugal-rei-dom-carlos-marine-reserve",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Galerias",
-   "titulo": "Thistlegorm com fotos reais",
-   "link": "https://was-mirror.webflow.io/galerias/thistlegorm",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-25T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Niède Guidon",
-   "link": "https://was-mirror.webflow.io/explorers/niede-guidon",
    "publicado": false
   }
  ]
