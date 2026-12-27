@@ -112,3 +112,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h25: PROMPT-2 lido (reportagem "Onde é o fim do mundo?"). Parar hoje até as 22h, com o último push feito. Tribunal e Sobreviventes: não mexer mais.
 - 27/12 14h25: criada a pasta fim-do-mundo/ com cópia do texto e dos dados e as instruções. Conferem: A = capítulos 1 e 2 e fecho; B = 3 e 4; C = 5 e 7; D = 6, 8, 9 e linha do tempo.
 - 27/12 14h49: fim-do-mundo: partes A, B e D entregues (fontes abertas, correções e números). Falta a C. A conversa principal refez as contas de distância: batem com as da Conta 1.
+- 27/12 14h50: fim-do-mundo: parte C entregue. Erros graves achados nas quatro partes: duas Rachel misturadas em St. Kilda; hantavírus confirmado, não só suspeito; a tábua dos Turner não foi achada; cenas de Supai e Medog sem apoio na fonte. A conversa principal monta o texto v2.

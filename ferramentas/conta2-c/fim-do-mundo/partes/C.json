@@ -1,0 +1,362 @@
+{
+ "dados": [
+  {
+   "infografico": "05-polos",
+   "id": "p_norte",
+   "campo": "valor",
+   "antes": 1650,
+   "agora": 1639,
+   "fonte": "Garcia-Castellanos e Lombardo, 2007, tabela 1",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s"
+  },
+  {
+   "infografico": "05-polos",
+   "id": "p_sul",
+   "campo": "valor",
+   "antes": 1510,
+   "agora": 1517,
+   "fonte": "Garcia-Castellanos e Lombardo, 2007, tabela 1",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s"
+  },
+  {
+   "infografico": "05-polos",
+   "id": "p_australia",
+   "campo": "valor",
+   "antes": 920,
+   "agora": 928,
+   "fonte": "Garcia-Castellanos e Lombardo, 2007, tabela 1",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s"
+  },
+  {
+   "infografico": "05-polos",
+   "id": "p_sul",
+   "campo": "nota",
+   "antes": "as fontes vão de 1.504 a 1.512",
+   "agora": "margem de 12 km",
+   "fonte": "Garcia-Castellanos e Lombardo, 2007, tabela 1",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "ushuaia",
+   "campo": "gente",
+   "antes": 90000,
+   "agora": 80371,
+   "fonte": "IPIEC, Censo 2022 (INDEC), departamento de Ushuaia",
+   "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf"
+  },
+  {
+   "infografico": "07-moradores",
+   "id": "ushuaia",
+   "campo": "valor",
+   "antes": 90000,
+   "agora": 80371,
+   "fonte": "IPIEC, Censo 2022 (INDEC), departamento de Ushuaia",
+   "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf"
+  },
+  {
+   "infografico": "07-moradores",
+   "id": "ushuaia",
+   "campo": "ano",
+   "antes": null,
+   "agora": 2022,
+   "fonte": "IPIEC, Censo 2022 (INDEC), departamento de Ushuaia",
+   "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "williams",
+   "campo": "gente",
+   "antes": 1608,
+   "agora": 1750,
+   "fonte": "Emol, 28/3/2025, com o Censo de 2024 do INE",
+   "url": "https://www.emol.com/noticias/Nacional/2025/03/28/1161836/censo-2024-comunas-mas-menos.html",
+   "obs": "comuna de Cabo de Hornos inteira; 1.608 não tem fonte oficial"
+  },
+  {
+   "infografico": "07-moradores",
+   "id": "williams",
+   "campo": "valor",
+   "antes": 1608,
+   "agora": 1750,
+   "fonte": "Emol, 28/3/2025, com o Censo de 2024 do INE",
+   "url": "https://www.emol.com/noticias/Nacional/2025/03/28/1161836/censo-2024-comunas-mas-menos.html",
+   "obs": "comuna de Cabo de Hornos inteira; 1.608 não tem fonte oficial"
+  },
+  {
+   "infografico": "06-indice",
+   "id": "williams",
+   "campo": "espera",
+   "antes": "avião diário (dado antigo, conferir)",
+   "agora": "avião de segunda a sábado",
+   "fonte": "Emol, 2/8/2026",
+   "url": "https://www.emol.com/noticias/Nacional/2026/08/02/1207121/puerto-williams-potencian-turismo-hotel.html"
+  }
+ ],
+ "fontes": [
+  {
+   "codigo": "R42",
+   "titulo": "Garcia-Castellanos e Lombardo, Poles of inaccessibility: tabela",
+   "url": "https://sites.google.com/site/polesofinaccessibility/location-of-pia-s",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R43",
+   "titulo": "Inaccessibility.net, South American Pole",
+   "url": "https://inaccessibility.net/south-america-pole/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R43b",
+   "titulo": "IBGE, malha municipal de Diamantino",
+   "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/5103502?formato=application/vnd.geo+json&qualidade=minima",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R44",
+   "titulo": "Rees e outros, Finding Antarctica's Pole of Inaccessibility",
+   "url": "https://nora.nerc.ac.uk/531111/1/finding-antarcticas-pole-of-inaccessibility.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R45",
+   "titulo": "elDiario.es, expedição de Ramón Larramendi",
+   "url": "https://eldiario.es/sociedad/exploradores-espanoles-llegan-estatua-lenin-punto-remoto-antartida-planeta_1_13745550.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R45b",
+   "titulo": "RFE/RL, o busto de Lenin na Antártica",
+   "url": "https://thehub.rferl.org/a/soviet-russia-lenin-antarctica/30234532.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R46",
+   "titulo": "Rees e outros, Finding the Arctic pole of inaccessibility",
+   "url": "https://cambridge.org/core/journals/polar-record/article/finding-the-arctic-pole-of-inaccessibility/C0F1264693FD8B22B81ADBFC6AA5DA16",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R46b",
+   "titulo": "Scientific American, Arctic pole of inaccessibility is on the move",
+   "url": "https://www.scientificamerican.com/article/arctic-pole-of-inaccessibility-is-on-the-move",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R46c",
+   "titulo": "Smithsonian Magazine, o polo de inacessibilidade e Jim McNeill",
+   "url": "https://www.smithsonianmag.com/science-nature/pole-inaccessibility-has-eluded-adventurers-more-than-century-180971012/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R47",
+   "titulo": "gCaptain, Le Commandant Charcot",
+   "url": "https://gcaptain.com/ponants-le-commandant-charcot-becomes-first-ship-to-reach-the-north-pole-of-inaccessibility",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R47b",
+   "titulo": "Inaccessibility.net, Northern Pole of Inaccessibility",
+   "url": "https://inaccessibility.net/northern-pole-of-inaccessibility/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R48",
+   "titulo": "Irish Times, a retirada de 2012",
+   "url": "https://www.irishtimes.com/news/explorers-vow-to-make-second-attempt-on-pole-after-risky-retreat-1.487696",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R49",
+   "titulo": "Irish Examiner, o acidente de 2014",
+   "url": "https://www.irishexaminer.com/news/arid-20262471.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R50",
+   "titulo": "Irish Times, lago Baikal",
+   "url": "https://www.irishtimes.com/news/irish-adventurers-trek-640km-along-siberian-frozen-lake-1.1345702",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R58",
+   "titulo": "Governo da Argentina, farol San Juan de Salvamento",
+   "url": "https://www.argentina.gob.ar/node/149834",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R58b",
+   "titulo": "IntraText, Le phare du bout du monde",
+   "url": "https://www.intratext.com/Y/FRA1544.htm",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R59",
+   "titulo": "IALA, San Juan de Salvamento",
+   "url": "https://heritage.iala.int/?p=46395",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R60",
+   "titulo": "La Nación, El fin del mundo tendrá su faro",
+   "url": "https://lanacion.com.ar/sociedad/el-fin-del-mundo-tendra-su-faro-nid86618",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R61",
+   "titulo": "La Capital, Les Éclaireurs",
+   "url": "https://www.lacapitalmdp.com/les-eclaireurs-el-falso-faro-del-fin-del-mundo-cumple-105-anos-entre-las-olas-del-canal-beagle/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R62",
+   "titulo": "24 Horas, Puerto Williams",
+   "url": "https://www.24horas.cl/actualidad/nacional/boric-puerto-williams-ushuaia",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R62b",
+   "titulo": "CNN Chile, Puerto Williams",
+   "url": "https://www.cnnchile.com/pais/por-que-puerto-williams-pasara-a-ser-la-ciudad-mas-austral-de-chile_20190215/",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R63",
+   "titulo": "Interpatagonia, Puerto Toro",
+   "url": "https://www.interpatagonia.com/puerto-williams/puerto-toro-o-povoado-mais-austral.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R64",
+   "titulo": "Enciclopédia Norueguesa, Nordkapp",
+   "url": "https://snl.no/Nordkapp",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R65",
+   "titulo": "Universidade de Tromsø, Negri",
+   "url": "https://www.ub.uit.no/northernlights/eng/negri.htm",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  },
+  {
+   "codigo": "R66",
+   "titulo": "INE da Espanha, Anuario Estadístico, território",
+   "url": "https://www.ine.es/prodyser/pubweb/anuario01/01territ.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R91",
+   "titulo": "Governo da Argentina, porto de Ushuaia",
+   "url": "https://www.argentina.gob.ar/noticias/la-anpyn-recibio-las-ofertas-para-el-recambio-de-defensas-en-el-puerto-de-ushuaia-y-avanza",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "R92",
+   "titulo": "Governo da Terra do Fogo, terapia intensiva",
+   "url": "https://compras.tierradelfuego.gob.ar/wp-content/uploads/2025/04/informe-tecnico-setia-2025.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C1",
+   "titulo": "IPIEC, Censo 2022 (INDEC), departamento de Ushuaia",
+   "url": "https://ipiec.tierradelfuego.gob.ar/wp-content/uploads/2024/01/CNPHyV-Censo-Nacional-de-Poblacion-Hogares-y-Viviendas-Tierra-del-Fuego.pdf",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C2",
+   "titulo": "Governo da Argentina, Reserva Natural Silvestre Isla de los Estados",
+   "url": "https://www.argentina.gob.ar/node/393100",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C3",
+   "titulo": "Boletim Oficial da Argentina, Decreto 929/2016",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/149260/20160810",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C4",
+   "titulo": "Governo britânico, riscos regionais na China",
+   "url": "https://www.gov.uk/foreign-travel-advice/china/regional-risks",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C5",
+   "titulo": "Emol, 28/3/2025, com o Censo de 2024 do INE",
+   "url": "https://www.emol.com/noticias/Nacional/2025/03/28/1161836/censo-2024-comunas-mas-menos.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "sim"
+  },
+  {
+   "codigo": "C6",
+   "titulo": "Emol, Puerto Williams",
+   "url": "https://www.emol.com/noticias/Nacional/2026/08/02/1207121/puerto-williams-potencian-turismo-hotel.html",
+   "aberta": true,
+   "data": "2026-12-27",
+   "sustenta": "parte"
+  }
+ ]
+}
