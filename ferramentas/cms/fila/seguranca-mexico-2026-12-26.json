@@ -1,0 +1,646 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Releitura de seguranca do Mexico, 26/12/2026: avisos que faltavam, com data. Ver ferramentas/releitura-guias/mexico-2026-12-26/. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <copia do teste>; gravar so com PODE GRAVAR. Se a trava recusar por causa das galerias, refazer: monta.py <copia do teste>.",
+ "itens": [
+  {
+   "id": "6b26713a8b7e843b2626c94b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pico-de-orizaba",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "77168a0458c21f4d67773a70f239cb0b3c935956b7be41dc08f9904761ed394e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "por crime e grupos armados (29 de maio de 2026). O Reino Unido não desaconselha nenhum dos dois estados (24 de novembro de 2026).",
+     "depois": "por terrorismo e crime, e não deixam seus funcionários ir de uma cidade a outra depois de escurecer (29 de maio de 2026). O Reino Unido não desaconselha nenhum dos dois estados, mas pede muita cautela em Veracruz: relata mais incidentes de segurança e bloqueios ilegais frequentes nas estradas (24 de novembro de 2026)."
+    },
+    {
+     "antes": "registre a subida com o operador ou com o socorro de montanha local.",
+     "depois": "registre a subida com o operador ou com o socorro de montanha local. Deixe com essa pessoa a rota e a hora de volta, e baixe o mapa no celular, sem depender do sinal. O socorro pode demorar: leve agasalho para uma espera longa. A imprensa mexicana noticiou dois acidentes recentes. Em novembro de 2026, duas montanhistas caíram na face sul, a uns 5.300 m. Em 20 de dezembro, outra se feriu acima de 5.000 m e teve sinais de hipotermia, e o resgate levou mais de oito horas."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: México, níveis por estado (29/05/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no México (24/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.unotv.com/estados/puebla/excursion-en-el-pico-de-orizaba-termina-con-dos-mujeres-heridas-asi-fue-su-rescate-en-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uno TV (imprensa): duas montanhistas resgatadas na face sul (23/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nmas.com.mx/puebla/seguridad/accidentes/mujer-alpinista-rescatada-con-fractura-pico-de-orizaba-volcan-citlaltepetl-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">N+ (imprensa): resgate de 20 de dezembro e conselhos a montanhistas (21/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b26713a8b7e843b2626c94b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pico-de-orizaba",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "276c1954d3ce9e30aa3100066f55065838cf9ea0abd7ee37ba545eb855c0c6a0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "because of crime and armed groups (29 May 2026). The United Kingdom does not advise against either state (24 November 2026).",
+     "depois": "because of terrorism and crime, and does not let its staff travel between cities after dark (29 May 2026). The United Kingdom does not advise against either state, but asks for great caution in Veracruz: it reports more security incidents and frequent illegal roadblocks (24 November 2026)."
+    },
+    {
+     "antes": "register your climb with your operator or the local mountain rescue.",
+     "depois": "register your climb with your operator or the local mountain rescue. Leave your route and return time with that person, and download the map to your phone, so as not to depend on a signal. Help can take a long time: carry warm clothes for a long wait. The Mexican press reported two recent accidents. In November 2026 two climbers fell on the south face, at about 5,300 m. On 20 December another was hurt above 5,000 m and showed signs of hypothermia, and the rescue took more than eight hours."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Mexico, levels by state (29/05/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Mexico (24/11/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.unotv.com/estados/puebla/excursion-en-el-pico-de-orizaba-termina-con-dos-mujeres-heridas-asi-fue-su-rescate-en-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uno TV (press): two climbers rescued on the south face (23/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nmas.com.mx/puebla/seguridad/accidentes/mujer-alpinista-rescatada-con-fractura-pico-de-orizaba-volcan-citlaltepetl-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">N+ (press): the 20 December rescue and advice for climbers (21/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b26713a8b7e843b2626c94b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pico-de-orizaba",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "404dc78b924965ce050db665a8880803e4989acf77f9448489084c8170147cc2"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "por delincuencia y grupos armados (29 de mayo de 2026). El Reino Unido no desaconseja ninguno de los dos estados (24 de noviembre de 2026).",
+     "depois": "por terrorismo y delincuencia, y no deja que sus funcionarios vayan de una ciudad a otra después de anochecer (29 de mayo de 2026). El Reino Unido no desaconseja ninguno de los dos estados, pero pide mucha cautela en Veracruz: informa de más incidentes de seguridad y de bloqueos ilegales frecuentes en las carreteras (24 de noviembre de 2026)."
+    },
+    {
+     "antes": "registra el ascenso con tu operador o con el rescate de montaña local.",
+     "depois": "registra el ascenso con tu operador o con el rescate de montaña local. Deja a esa persona la ruta y la hora de regreso, y descarga el mapa en el celular, para no depender de la señal. El rescate puede tardar: lleva abrigo para una espera larga. La prensa mexicana informó de dos accidentes recientes. En noviembre de 2026, dos montañistas cayeron en la cara sur, a unos 5.300 m. El 20 de diciembre, otra se lesionó por encima de los 5.000 m y tuvo signos de hipotermia, y el rescate tardó más de ocho horas."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: México, niveles por estado (29/05/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en México (24/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.unotv.com/estados/puebla/excursion-en-el-pico-de-orizaba-termina-con-dos-mujeres-heridas-asi-fue-su-rescate-en-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uno TV (prensa): dos montañistas rescatadas en la cara sur (23/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nmas.com.mx/puebla/seguridad/accidentes/mujer-alpinista-rescatada-con-fractura-pico-de-orizaba-volcan-citlaltepetl-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">N+ (prensa): rescate del 20 de diciembre y consejos a montañistas (21/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b26713a8b7e843b2626c94b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pico-de-orizaba",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "92ba0e1880c26e343b8b2c3846d9bfa0fc17d43b65d2d4bd797f2a9c495ea501"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à cause de la criminalité et de groupes armés (29 mai 2026). Le Royaume-Uni ne déconseille aucun des deux États (24 novembre 2026).",
+     "depois": "à cause du terrorisme et de la criminalité, et ne laissent pas leurs agents aller d’une ville à l’autre après la tombée de la nuit (29 mai 2026). Le Royaume-Uni ne déconseille aucun des deux États, mais demande une grande prudence dans le Veracruz : il signale davantage d’incidents de sécurité et des barrages illégaux fréquents sur les routes (24 novembre 2026)."
+    },
+    {
+     "antes": "déclarez votre ascension à votre opérateur ou au secours en montagne local.",
+     "depois": "déclarez votre ascension à votre opérateur ou au secours en montagne local. Laissez à cette personne l’itinéraire et l’heure de retour, et téléchargez la carte sur le téléphone pour ne pas dépendre du réseau. Les secours peuvent tarder : emportez des vêtements chauds pour une longue attente. La presse mexicaine a signalé deux accidents récents. En novembre 2026, deux alpinistes sont tombées sur la face sud, à environ 5 300 m. Le 20 décembre, une autre s’est blessée au-dessus de 5 000 m et a montré des signes d’hypothermie, et le secours a pris plus de huit heures."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Mexique, niveaux par État (29/05/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Mexique (24/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.unotv.com/estados/puebla/excursion-en-el-pico-de-orizaba-termina-con-dos-mujeres-heridas-asi-fue-su-rescate-en-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Uno TV (presse) : deux alpinistes secourues sur la face sud (23/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nmas.com.mx/puebla/seguridad/accidentes/mujer-alpinista-rescatada-con-fractura-pico-de-orizaba-volcan-citlaltepetl-puebla/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">N+ (presse) : le secours du 20 décembre et des conseils aux alpinistes (21/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.inegi.org.mx/contenidos/saladeprensa/aproposito/2020/EAP_Montanas20.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d76",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "palenque",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "a5ad9e3dd36c84c311458bba1dfe1c7d92be73928a81644a4cd64bff749b0128"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "É o caminho mais simples.",
+     "depois": "É o caminho mais simples. Escolha um horário de dia: os Estados Unidos não deixam seus funcionários ir de uma cidade a outra depois de escurecer (29 de maio de 2026). Por ali também há bloqueios ilegais nas estradas: leia a parte de Segurança."
+    },
+    {
+     "antes": "por disputa entre grupos criminosos.",
+     "depois": "por disputa entre grupos criminosos.</li><li class=\"ds-li\">Villahermosa fica em outro estado, Tabasco. Os Estados Unidos o põem no nível 2, cautela maior, por terrorismo e crime (29 de maio de 2026). O Reino Unido não o desaconselha, mas pede muita cautela: relata mais incidentes de segurança e bloqueios ilegais frequentes nas estradas (24 de novembro de 2026). O Canadá pede para evitar viagem não essencial a Chiapas, mas abre exceção, entre outras, para a cidade e as ruínas de Palenque e para a rodovia 186 até elas (3 de dezembro de 2026). Viaje de dia e leia o aviso do seu governo antes de ir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: áreas desaconselhadas no México (24/11/2026), consultado em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: áreas desaconselhadas no México (24/11/2026), consultado em 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: México, avisos por região (03/12/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "palenque",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "b45cb8e291b9473ef4f32a437fa0da75d0a06e946a0db262b561c08927eb61d9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "It is the simplest way.",
+     "depois": "It is the simplest way. Choose a daytime departure: the United States does not let its staff travel between cities after dark (29 May 2026). There are illegal roadblocks on this side too: read the Safety section."
+    },
+    {
+     "antes": "where criminal groups are fighting.",
+     "depois": "where criminal groups are fighting.</li><li class=\"ds-li\">Villahermosa is in another state, Tabasco. The United States puts it at level 2, increased caution, for terrorism and crime (29 May 2026). The United Kingdom does not advise against it, but asks for great caution: it reports more security incidents and frequent illegal roadblocks (24 November 2026). Canada says to avoid non-essential travel to Chiapas, but makes exceptions, among them the town and ruins of Palenque and Highway 186 to reach them (3 December 2026). Travel by day and read your government’s advice before you go."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: areas advised against in Mexico (24/11/2026), checked on 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: areas advised against in Mexico (24/11/2026), checked on 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Mexico, regional advisories (03/12/2026), checked on 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d76",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "palenque",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "e821cdbf4a8ee3bf7ef3107d171e5a727a898c628a56b8d9086eef45cc6696e0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Es el camino más sencillo.",
+     "depois": "Es el camino más sencillo. Elige un horario de día: Estados Unidos no deja que sus funcionarios vayan de una ciudad a otra después de anochecer (29 de mayo de 2026). Por ahí también hay bloqueos ilegales en las carreteras: lee la parte de Seguridad."
+    },
+    {
+     "antes": "donde pelean grupos criminales.",
+     "depois": "donde pelean grupos criminales.</li><li class=\"ds-li\">Villahermosa está en otro estado, Tabasco. Estados Unidos lo pone en el nivel 2, mayor precaución, por terrorismo y delincuencia (29 de mayo de 2026). El Reino Unido no lo desaconseja, pero pide mucha cautela: informa de más incidentes de seguridad y de bloqueos ilegales frecuentes en las carreteras (24 de noviembre de 2026). Canadá pide evitar los viajes no esenciales a Chiapas, pero hace excepción, entre otras, con la ciudad y las ruinas de Palenque y con la carretera 186 para llegar a ellas (3 de diciembre de 2026). Viaja de día y lee el aviso de tu gobierno antes de ir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: zonas desaconsejadas en México (24/11/2026), consultado el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: zonas desaconsejadas en México (24/11/2026), consultado el 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: México, avisos por región (03/12/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d76",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "palenque",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "36f95bbbe19ed48da0286006a62f1c2f80de033e698a649efa969659c8831b19"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "C’est le plus simple.",
+     "depois": "C’est le plus simple. Choisissez un départ de jour : les États-Unis ne laissent pas leurs agents aller d’une ville à l’autre après la tombée de la nuit (29 mai 2026). De ce côté aussi, il y a des barrages illégaux sur les routes : lisez la partie Sécurité."
+    },
+    {
+     "antes": "que se disputent des groupes criminels.",
+     "depois": "que se disputent des groupes criminels.</li><li class=\"ds-li\">Villahermosa est dans un autre État, le Tabasco. Les États-Unis le placent au niveau 2, prudence accrue, pour terrorisme et criminalité (29 mai 2026). Le Royaume-Uni ne le déconseille pas, mais demande une grande prudence : il signale davantage d’incidents de sécurité et des barrages illégaux fréquents sur les routes (24 novembre 2026). Le Canada demande d’éviter tout voyage non essentiel au Chiapas, mais fait exception, entre autres, pour la ville et les ruines de Palenque et pour la route 186 qui y mène (3 décembre 2026). Voyagez de jour et lisez l’avis de votre gouvernement avant de partir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : zones déconseillées au Mexique (24/11/2026), consulté le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : zones déconseillées au Mexique (24/11/2026), consulté le 24/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : Mexique, avis par région (03/12/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22bd1aebceb70c26892986",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "barranca-del-cobre",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "26b7d04d062af0194e932557405d6b58ce09ea589226d4a3bb7c616ccd0203be"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Urique, Batopilas e Basaseachi ficam de fora. Se puder, espere.",
+     "depois": "Urique, Batopilas e Basaseachi ficam de fora. O Canadá só abre exceção para a cidade de Chihuahua (03/12/2026). Se puder, espere."
+    },
+    {
+     "antes": "Urique, Batopilas e Basaseachi não estão entre as exceções. Se for,",
+     "depois": "Urique, Batopilas e Basaseachi não estão entre as exceções. O Canadá é mais rígido que o Reino Unido: pede para evitar viagem não essencial a todo o estado, e a única exceção é a cidade de Chihuahua (3 de dezembro de 2026). A página canadense não cita o trem nem Creel. Como Creel e parte da linha ficam no estado, a WAS entende que o aviso vale também ali. No cânion, o Reino Unido pede para não andar sozinho, não sair da trilha turística e terminar tudo com luz do dia (24 de novembro de 2026). Se for,"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: México, níveis por estado (29/05/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no México (24/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: México, avisos por região (03/12/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\""
+    }
+   ]
+  },
+  {
+   "id": "6b22bd1aebceb70c26892986",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "barranca-del-cobre",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4efbad04f7ec0150597203e9da686efc68947d3e4bd05e745f56c1d535c706fe"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Urique, Batopilas and Basaseachi are not among them. If you can, wait.",
+     "depois": "Urique, Batopilas and Basaseachi are not among them. Canada makes an exception only for Chihuahua city (3 December 2026). If you can, wait."
+    },
+    {
+     "antes": "Urique, Batopilas and Basaseachi are not among the exceptions. If you go,",
+     "depois": "Urique, Batopilas and Basaseachi are not among the exceptions. Canada is stricter than the United Kingdom: it says to avoid non-essential travel to the whole state, and the only exception is Chihuahua city (3 December 2026). The Canadian page does not mention the train or Creel. As Creel and part of the line are in the state, WAS takes the advice to apply there too. In the canyon, the United Kingdom asks visitors not to walk alone, not to leave the tourist trail and to finish everything in daylight (24 November 2026). If you go,"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Mexico, levels by state (29/05/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Mexico (24/11/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Mexico, regional advisories (03/12/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\""
+    }
+   ]
+  },
+  {
+   "id": "6b22bd1aebceb70c26892986",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "barranca-del-cobre",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "0e399ae1f1b1ac3e9ca32623157623ced8d9b89226af251d7e20a95f24e169a4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Urique, Batopilas y Basaseachi quedan fuera. Si puedes, espera.",
+     "depois": "Urique, Batopilas y Basaseachi quedan fuera. Canadá solo hace excepción con la ciudad de Chihuahua (03/12/2026). Si puedes, espera."
+    },
+    {
+     "antes": "Urique, Batopilas y Basaseachi no están entre las excepciones. Si vas,",
+     "depois": "Urique, Batopilas y Basaseachi no están entre las excepciones. Canadá es más estricto que el Reino Unido: pide evitar los viajes no esenciales a todo el estado, y la única excepción es la ciudad de Chihuahua (3 de diciembre de 2026). La página canadiense no menciona el tren ni Creel. Como Creel y parte de la línea están en el estado, la WAS entiende que el aviso vale también allí. En el cañón, el Reino Unido pide no caminar solo, no salir del sendero turístico y terminar todo con luz de día (24 de noviembre de 2026). Si vas,"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: México, niveles por estado (29/05/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en México (24/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: México, avisos por región (03/12/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\""
+    }
+   ]
+  },
+  {
+   "id": "6b22bd1aebceb70c26892986",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "barranca-del-cobre",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b34b7581f84176e122c2fb6aed779d6b8bacc964ca2eabdfbace1e05f76df9ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Urique, Batopilas et Basaseachi n’en font pas partie. Si vous le pouvez, attendez.",
+     "depois": "Urique, Batopilas et Basaseachi n’en font pas partie. Le Canada ne fait exception que pour la ville de Chihuahua (03/12/2026). Si vous le pouvez, attendez."
+    },
+    {
+     "antes": "Urique, Batopilas et Basaseachi ne font pas partie des exceptions. Si vous y allez,",
+     "depois": "Urique, Batopilas et Basaseachi ne font pas partie des exceptions. Le Canada est plus strict que le Royaume-Uni : il demande d’éviter tout voyage non essentiel dans tout l’État, et la seule exception est la ville de Chihuahua (3 décembre 2026). La page canadienne ne mentionne ni le train ni Creel. Comme Creel et une partie de la ligne se trouvent dans l’État, la WAS considère que l’avis s’y applique aussi. Dans le canyon, le Royaume-Uni demande de ne pas marcher seul, de ne pas quitter le sentier touristique et de tout finir de jour (24 novembre 2026). Si vous y allez,"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Mexique, niveaux par État (29/05/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Mexique (24/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : Mexique, avis par région (03/12/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://escapadas.mexicodesconocido.com.mx/atractivos/barrancas-del-cobre/\""
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f00",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "teotihuacan",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d73c46e8770a238f208c61447e657650d0288133e7acc6b1828d94e05ee6d459"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "mas não esse estado nem a capital (24 de novembro de 2026).",
+     "depois": "mas não esse estado nem a capital. No Estado do México, pede cuidado nas viagens: relata assalto à mão armada no transporte público e roubo de veículos na estrada (24 de novembro de 2026). Vá e volte de dia e leia o aviso do seu governo antes de ir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: avisos para o México (24/11/2026), consultado em 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: avisos para o México (24/11/2026), consultado em 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no México (24/11/2026), consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f00",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "teotihuacan",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "6f6a36d0220a483176f03eb6ba3fd4c437215d11ecde67c61010acc0fbfa6367"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "but not this state or the capital (24 November 2026).",
+     "depois": "but not this state or the capital. In the State of Mexico it asks travellers to take care: it reports armed robbery on public transport and vehicle theft on the highway (24 November 2026). Go and come back by day, and read your government’s advice before you go."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: warnings for Mexico (24/11/2026), checked on 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: warnings for Mexico (24/11/2026), checked on 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Mexico (24/11/2026), checked on 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f00",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "teotihuacan",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "367dbd64e414f79a254b17fabef14acd42d6424794a22d9f6dda8c02c6f4914d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "pero no ese estado ni la capital (24 de noviembre de 2026).",
+     "depois": "pero no ese estado ni la capital. En el Estado de México pide cuidado al viajar: informa de asaltos a mano armada en el transporte público y robo de vehículos en la carretera (24 de noviembre de 2026). Ve y vuelve de día, y lee el aviso de tu gobierno antes de ir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: avisos para México (24/11/2026), consultado el 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: avisos para México (24/11/2026), consultado el 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en México (24/11/2026), consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994f00",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "teotihuacan",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b8d29dfda8e6a6b12eb6c10c2fd2c4b792b26a2a7a01b3c8ee3511a0dae14e59"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "mais ni cet État ni la capitale (24 novembre 2026).",
+     "depois": "mais ni cet État ni la capitale. Dans l’État de Mexico, il demande de la prudence en voyage : il signale des vols à main armée dans les transports publics et des vols de véhicules sur la route (24 novembre 2026). Faites l’aller et le retour de jour, et lisez l’avis de votre gouvernement avant de partir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : avertissements pour le Mexique (24/11/2026), consulté le 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/warnings-and-insurance\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : avertissements pour le Mexique (24/11/2026), consulté le 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Mexique (24/11/2026), consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2688af5a6040db09fc55f3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "iztaccihuatl-popocatepetl",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "1e9a08994dcbf180866d71a44bb5b5b91bc90e843e08823c729272e2d52fda9d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "O Reino Unido não desaconselha nenhum dos três (24 de novembro de 2026).",
+     "depois": "O Reino Unido não desaconselha nenhum dos três. No Estado do México, pede cuidado nas viagens: relata assalto à mão armada no transporte público e roubo de veículos na estrada (24 de novembro de 2026)."
+    },
+    {
+     "antes": "por crime e grupos armados (29 de maio de 2026).",
+     "depois": "por terrorismo e crime (29 de maio de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: México, níveis por estado (29/05/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no México (24/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b2688af5a6040db09fc55f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "iztaccihuatl-popocatepetl",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "02db4b7b4c120c77a19b4c848271a13a19bf98d9bf84b8aaa13e02f6bdbd3734"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "The United Kingdom does not advise against any of the three (24 November 2026).",
+     "depois": "The United Kingdom does not advise against any of the three. In the State of Mexico it asks travellers to take care: it reports armed robbery on public transport and vehicle theft on the highway (24 November 2026)."
+    },
+    {
+     "antes": "because of crime and armed groups (29 May 2026).",
+     "depois": "because of terrorism and crime (29 May 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Mexico, levels by state (29/05/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Mexico (24/11/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b2688af5a6040db09fc55f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "iztaccihuatl-popocatepetl",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "1c23426edb87b1dc5d96b0f0279afa52946dbde713f22e32fc532568a4deb23d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "El Reino Unido no desaconseja ninguno de los tres (24 de noviembre de 2026).",
+     "depois": "El Reino Unido no desaconseja ninguno de los tres. En el Estado de México pide cuidado al viajar: informa de asaltos a mano armada en el transporte público y robo de vehículos en la carretera (24 de noviembre de 2026)."
+    },
+    {
+     "antes": "por delincuencia y grupos armados (29 de mayo de 2026).",
+     "depois": "por terrorismo y delincuencia (29 de mayo de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: México, niveles por estado (29/05/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en México (24/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b2688af5a6040db09fc55f3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "iztaccihuatl-popocatepetl",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "74041d0fb77e17b9221335cae9bf799c22287070145b063217c5461350eaeece"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Le Royaume-Uni ne déconseille aucun des trois (24 novembre 2026).",
+     "depois": "Le Royaume-Uni ne déconseille aucun des trois. Dans l’État de Mexico, il demande de la prudence en voyage : il signale des vols à main armée dans les transports publics et des vols de véhicules sur la route (24 novembre 2026)."
+    },
+    {
+     "antes": "à cause de la criminalité et de groupes armés (29 mai 2026).",
+     "depois": "à cause du terrorisme et de la criminalité (29 mai 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Mexique, niveaux par État (29/05/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Mexique (24/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://faolex.fao.org/docs/pdf/mex122397.pdf\""
+    }
+   ]
+  },
+  {
+   "id": "6b2675b7e9ea6f911e26f582",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mariposa-monarca",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "d4bac0025677f2e6ca93b3d16fb125d7264f272d444537aae4328d2129fc0e7e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "com registro de sequestros: vá e volte de dia.",
+     "depois": "com registro de sequestros. O Reino Unido não desaconselha esse estado, mas relata assalto à mão armada no transporte público e roubo de veículos na estrada (24 de novembro de 2026). Vá e volte de dia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: México, níveis por estado (29/05/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no México (24/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\""
+    }
+   ]
+  },
+  {
+   "id": "6b2675b7e9ea6f911e26f582",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mariposa-monarca",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "8a6196bd9be99263d8d18c723063bfca24c4c42d0e27b360a6b4d9e7e5c659eb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and mentions kidnappings: go and come back by day.",
+     "depois": "and mentions kidnappings. The United Kingdom does not advise against this state, but reports armed robbery on public transport and vehicle theft on the highway (24 November 2026). Go and come back by day."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Mexico, levels by state (29/05/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Mexico (24/11/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\""
+    }
+   ]
+  },
+  {
+   "id": "6b2675b7e9ea6f911e26f582",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mariposa-monarca",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "9818480ac89f719fdbd4ba289d24c99b8f28b709e3621fde8cf1679ad3a3d791"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "con registro de secuestros: ve y vuelve de día.",
+     "depois": "con registro de secuestros. El Reino Unido no desaconseja ese estado, pero informa de asaltos a mano armada en el transporte público y robo de vehículos en la carretera (24 de noviembre de 2026). Ve y vuelve de día."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: México, niveles por estado (29/05/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en México (24/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\""
+    }
+   ]
+  },
+  {
+   "id": "6b2675b7e9ea6f911e26f582",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mariposa-monarca",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "059f05b5b190a884723562afe415d6a8595609fc2a11a0c5774468ed72c1f8fb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et signalent des enlèvements : faites l’aller et le retour de jour.",
+     "depois": "et signalent des enlèvements. Le Royaume-Uni ne déconseille pas cet État, mais signale des vols à main armée dans les transports publics et des vols de véhicules sur la route (24 novembre 2026). Faites l’aller et le retour de jour."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Mexique, niveaux par État (29/05/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Mexique (24/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/1290\""
+    }
+   ]
+  },
+  {
+   "id": "6b268531d513494fa9655b29",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "laguna-san-ignacio",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "2d474fed51ba4ae7dfad99a7012635eb3309a2ae2a732feb4eafebc25d89fbdf"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que os Estados Unidos põem no nível 3, reconsidere a viagem (29/05/2026).",
+     "depois": "que os Estados Unidos põem no nível 3, reconsidere a viagem (29/05/2026). O Reino Unido só aceita viagem essencial a Tijuana e a Tecate, também na estrada entre as duas. Em Tijuana, abre exceção para a conexão no aeroporto sem sair da área de embarque, a ponte Cross Border Xpress e o caminho até a fronteira pela rodovia 1D, com pedágio, e pela Vía Rápida (24/11/2026)."
+    },
+    {
+     "antes": "por crime e grupos armados (29 de maio de 2026).",
+     "depois": "por terrorismo e crime (29 de maio de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: México, níveis por estado (29/05/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: áreas desaconselhadas no México (24/11/2026), consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\""
+    }
+   ]
+  },
+  {
+   "id": "6b268531d513494fa9655b29",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "laguna-san-ignacio",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4d56735eee51841affa084053ad4f2cc0b061129bf7eebf660f17dbbb08921ee"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "which the United States puts at level 3, reconsider travel (29 May 2026).",
+     "depois": "which the United States puts at level 3, reconsider travel (29 May 2026). The United Kingdom accepts only essential travel to Tijuana and Tecate, including the road between them. In Tijuana it makes exceptions for airside transit at the airport, the Cross Border Xpress bridge and the way to the border on toll road 1D and the Vía Rápida (24 November 2026)."
+    },
+    {
+     "antes": "because of crime and armed groups (29 May 2026).",
+     "depois": "because of terrorism and crime (29 May 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Mexico, levels by state (29/05/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: areas advised against in Mexico (24/11/2026), checked on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\""
+    }
+   ]
+  },
+  {
+   "id": "6b268531d513494fa9655b29",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "laguna-san-ignacio",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "80ba4eb649599713bfa49883f93003b9fd0c8ca6e89a4cdebfdafe57e3bc07dd"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que Estados Unidos pone en el nivel 3, reconsidera el viaje (29/05/2026).",
+     "depois": "que Estados Unidos pone en el nivel 3, reconsidera el viaje (29/05/2026). El Reino Unido solo acepta viajes esenciales a Tijuana y a Tecate, también en la carretera entre las dos. En Tijuana hace excepción con la conexión en el aeropuerto sin salir de la zona de embarque, el puente Cross Border Xpress y el camino a la frontera por la autopista de cuota 1D y la Vía Rápida (24/11/2026)."
+    },
+    {
+     "antes": "por delincuencia y grupos armados (29 de mayo de 2026).",
+     "depois": "por terrorismo y delincuencia (29 de mayo de 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: México, niveles por estado (29/05/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: zonas desaconsejadas en México (24/11/2026), consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\""
+    }
+   ]
+  },
+  {
+   "id": "6b268531d513494fa9655b29",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "laguna-san-ignacio",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "051d627d25048533bc146010496f191ed43eaa5bd14cc46309ec00c963ff2e85"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que les États-Unis placent au niveau 3, reconsidérez votre voyage (29/05/2026).",
+     "depois": "que les États-Unis placent au niveau 3, reconsidérez votre voyage (29/05/2026). Le Royaume-Uni n’admet que les voyages essentiels à Tijuana et à Tecate, y compris sur la route entre les deux. À Tijuana, il fait exception pour le transit à l’aéroport sans quitter la zone d’embarquement, le pont Cross Border Xpress et le trajet jusqu’à la frontière par l’autoroute à péage 1D et la Vía Rápida (24/11/2026)."
+    },
+    {
+     "antes": "à cause de la criminalité et de groupes armés (29 mai 2026).",
+     "depois": "à cause du terrorisme et de la criminalité (29 mai 2026)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/mexico.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Mexique, niveaux par État (29/05/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/mexico\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : zones déconseillées au Mexique (24/11/2026), consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://whc.unesco.org/en/list/554\""
+    }
+   ]
+  }
+ ]
+}
