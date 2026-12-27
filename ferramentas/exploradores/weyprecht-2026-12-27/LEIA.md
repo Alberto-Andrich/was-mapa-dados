@@ -2,7 +2,7 @@
 
 `/explorers/karl-weyprecht`, 4 línguas. Nada foi enviado, gravado no Webflow nem publicado. Texto para leitura: `texto.md`. Fontes: `FONTES.md`.
 
-**Faltam três coisas antes de aplicar: as fotos, a segunda leitura e o id do CMS.**
+**Faltam duas coisas antes de aplicar: as fotos e o id do CMS.** A segunda leitura foi feita em 27/12/2026 (`SEGUNDA-LEITURA.md`).
 
 | Arquivo | O que é |
 |---|---|
@@ -39,7 +39,7 @@ Ninguém viu as fotos nesta sessão. Os textos alternativos são provisórios. A
 ## Aplicar
 Na raiz, com `P=ferramentas/exploradores/weyprecht-2026-12-27`.
 1. **Fotos.** Somar os nomes de `fotos-falta-baixar.txt` a `ferramentas/fotos-leves/commons-capas-2.txt` (ver antes se termina em quebra de linha) e rodar o workflow **Fotos leves** (`fotos-leves.yml`). Têm de aparecer em `v1/leves-h`, 1600 e 800: `Karl_Weyprecht-29208eae` e `Julius_Payer_Nie_zur_ck-667ef281`. Olhar, corrigir alt e licença em `comum.py`.
-2. **Segunda leitura.** Outro assistente lê `texto.md` com `FONTES.md`. Depois, trocar `PENDENTE` em `ANDAMENTO.md` por "outro assistente, data". Se a data de publicação mudar: `publicado_em` em `weyprecht.py` e `data` em `lote.json`.
+2. **Segunda leitura.** Feita: ver `SEGUNDA-LEITURA.md`. Se a data de publicação mudar: `publicado_em` em `weyprecht.py` e `data` em `lote.json`.
 3. `python3 -B $P/montar.py` grava os 4 mapas em `v1/exploradores/mapas` e a fila em `ferramentas/cms/fila/`.
 4. **Criar o item** em rascunho, 4 línguas, coleção `6b0837c0a87db1ef502abe95`, só com o que está em `criar-weyprecht.json`. Pôr o id em `$P/ids.json`: `{"karl-weyprecht":{"id":"ID_DE_24_LETRAS"}}`.
 5. `python3 -B $P/montar.py ids $P/ids.json` põe o id na fila e cria a leitura do guia, a base nova (309 registros) e `v1/exploradores/cat-6` (Polos 57, Ciência 60, as outras com o mesmo número). Não rodar mais sem `ids` depois disto.

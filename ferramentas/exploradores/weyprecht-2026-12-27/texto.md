@@ -12,7 +12,7 @@ Gerado por `texto.py`. Não editar aqui: mudar em `weyprecht.py`. Ordem: portugu
 
 SEO: Karl Weyprecht: do gelo ao Ano Polar Internacional | WAS / Karl Weyprecht comandou o Tegetthoff no gelo, ajudou a salvar a tripulação em 1874 e teve a ideia do primeiro Ano Polar Internacional. Com mapa.
 
-Karl Weyprecht passou dois invernos preso no gelo do Ártico e voltou com uma ideia nova. Em vez de correr para o polo, os países deviam medir o Ártico ao mesmo tempo, com os mesmos instrumentos. Isso aconteceu, mas ele morreu pouco mais de um ano antes.
+Karl Weyprecht passou dois invernos preso no gelo do Ártico e voltou com uma ideia nova. Em vez de correr para o polo, os países deviam medir o Ártico ao mesmo tempo, com os mesmos instrumentos. Isso aconteceu, mas ele tinha morrido pouco mais de um ano antes.
 
 - **Nome:** Karl (ou Carl) Georg Ludwig Wilhelm Weyprecht
 - **Nascimento:** 8 de setembro de 1838, em Darmstadt, hoje Alemanha (há fontes que dizem König, no Odenwald)
@@ -36,29 +36,29 @@ A viagem durou de 20 de junho a 4 de outubro. Eles chegaram perto dos 79 graus d
 
 ## Um posto de ciência no gelo
 
-O comando era dividido: Weyprecht no navio, Payer em terra. A tripulação vinha de vários cantos do império, com muitos marinheiros da costa da atual Croácia, e a bordo se falava sobretudo italiano. O Tegetthoff deixou Tromsø em julho de 1872, com 24 homens, em busca da [Passagem Nordeste](/destinations/northeast-passage). No fim de agosto, o gelo o prendeu ao norte de Nova Zembla. O navio nunca mais navegou.
+O comando era dividido: Weyprecht mandava no navio, e Payer, nas viagens de trenó por terra. A tripulação vinha de vários cantos do império, com muitos marinheiros da costa da atual Croácia. Entre si, eles falavam línguas eslavas; no serviço, italiano. O Tegetthoff saiu de Bremerhaven, na Alemanha, em 13 de junho de 1872, e de Tromsø em julho, com 24 homens, em busca da [Passagem Nordeste](/destinations/northeast-passage). Em 21 de agosto, o gelo o prendeu perto de Nova Zembla. O navio nunca mais navegou.
 
-Weyprecht fez dele um posto de observação. Com os oficiais Gustav Brosch e Eduard Orel, mediu o magnetismo da Terra e o tempo e observou as auroras. Em 30 de agosto de 1873, a deriva os levou a uma terra que não estava nos mapas, a [Terra de Francisco José](/destinations/franz-josef-land). Payer a explorou de trenó. A Academia de Ciências de Viena publicou os resultados em 1878. No ano seguinte, Weyprecht lançou um livro só sobre o gelo do mar, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
+Weyprecht fez dele um posto de observação. Com os oficiais Gustav Brosch e Eduard Orel, mediu o magnetismo da Terra, registrou o tempo e observou as auroras. Em 30 de agosto de 1873, a deriva os deixou à vista de uma terra que não estava nos mapas, a [Terra de Francisco José](/destinations/franz-josef-land). Payer a explorou de trenó. A Academia de Ciências de Viena publicou os resultados em 1878. No ano seguinte, Weyprecht lançou um livro só sobre o gelo do mar, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
 
 ## Não voltar
 
 A comida não dava para mais um ano, e o maquinista Otto Krisch tinha morrido em março. Em 20 de maio de 1874, os outros 23 homens deixaram o navio e foram para o sul, puxando os botes sobre o gelo. Levavam as anotações bem fechadas, a salvo da água. Mas o vento contrário empurrava o gelo de volta. Em meados de julho, depois de quase dois meses de esforço, ainda se via o Tegetthoff ao longe.
 
-Vários quiseram voltar para bordo. Weyprecht falou com eles e os convenceu a seguir. Conta-se que tinha uma Bíblia na mão. Por dentro, ele também duvidava: segundo a Biblioteca Nacional da Áustria, fazia planos em segredo de voltar ao navio, se até o fim de agosto não tivessem avançado o bastante. Não foi preciso. Em meados de agosto, acharam mar aberto. No dia 24, depois de 96 dias, pescadores russos os recolheram em Nova Zembla. Em setembro, estavam em Vardø, na Noruega.
+Vários quiseram voltar para bordo. Weyprecht falou com eles e os convenceu a seguir. Conta-se que tinha uma Bíblia na mão. Por dentro, ele também duvidava: segundo a Biblioteca Nacional da Áustria, fazia planos em segredo de voltar ao navio, se até o fim de agosto não tivessem avançado o bastante. Não foi preciso. Em meados de agosto, acharam mar aberto. No dia 24, depois de 96 dias, os pescadores russos da escuna Nikolai os recolheram em Nova Zembla. Em setembro, estavam em Vardø, na Noruega.
 
 *Nie zurück! (Nunca voltar!). Weyprecht pede à tripulação que siga para o sul, em 1874. Pintura de Julius Payer, 1892, Museu de História Militar de Viena, domínio público, via Wikimedia Commons.*
 
 ## Dois chefes e uma briga
 
-O comando dividido pesou. No diário da volta, citado no romance [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht conta uma discussão dura com Payer. Payer lembrou que Weyprecht o tinha ameaçado com um revólver um ano antes. E avisou que atentaria contra a vida do colega, se visse que não voltaria para casa. O jornal Wiener Zeitung também fala do revólver e diz que os dois romperam logo depois da volta.
+Os dois chefes nem sempre se entenderam. No diário da volta, citado no romance [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht conta uma discussão entre eles. Segundo o diário, Payer se enfureceu e disse que Weyprecht já o tinha ameaçado com um revólver, um ano antes. Ainda segundo o diário, Payer avisou que atentaria contra a vida de Weyprecht se visse que não poderia voltar para casa. O jornal Wiener Zeitung também cita o caso do revólver, como coisa que se conta, e diz que os dois romperam pouco depois da volta.
 
-É a versão de um lado só, escrita no pior momento da viagem. No prefácio do próprio livro, Payer foi generoso: elogiou a dedicação de Weyprecht à ciência e lembrou que ele também fazia o trabalho mais pesado.
+Esse é o relato de Weyprecht. O de Payer sobre essa conversa não apareceu nas fontes que consultamos, e por isso não damos razão a um nem a outro. No prefácio do próprio livro, de 1876, Payer elogiou a dedicação de Weyprecht à ciência e lembrou que ele também fazia o trabalho mais pesado.
 
 ## Medir juntos, em vez de correr
 
-Weyprecht chegou a Viena sem voz, com a garganta doente, e logo buscou o silêncio do Odenwald. Tinha tirado uma lição da viagem. Medições feitas num lugar só, por um navio de cada vez, explicavam pouco. Em 18 de setembro de 1875, num encontro de cientistas em Graz, ele propôs um anel de estações fixas em volta do polo. Todas mediriam as mesmas coisas, ao mesmo tempo, do mesmo jeito. Sem isso, escreveu, as expedições seriam só uma corrida entre países.
+Weyprecht chegou a Viena sem voz, com a garganta doente, e logo buscou o silêncio do Odenwald. Tinha tirado uma lição da viagem. Medições feitas num lugar só, por um navio de cada vez, explicavam pouco. Em janeiro de 1875 ele falou disso na Academia de Ciências de Viena. Em 18 de setembro, num encontro de cientistas em Graz, propôs um anel de estações fixas em volta do polo. Todas mediriam as mesmas coisas, ao mesmo tempo, do mesmo jeito. Enquanto as expedições fossem vistas como uma corrida entre países, avisou, os mistérios da meteorologia e do magnetismo continuariam sem resposta.
 
-O conde Wilczek ficou ao lado dele. Em 1879, em Hamburgo, uma conferência criou a Comissão Polar Internacional, presidida por Georg von Neumayer. Entre 1882 e 1883, 11 países mantiveram 14 estações, 12 no Ártico e 2 no sul. Foi o primeiro Ano Polar Internacional.
+O conde Wilczek ficou ao lado dele. Em 1879, em Hamburgo, uma conferência criou a Comissão Polar Internacional, que teve Georg von Neumayer como primeiro presidente. Entre 1882 e 1883, 11 países mantiveram 14 estações, 12 no Ártico e 2 no sul. Foi o primeiro Ano Polar Internacional.
 
 Weyprecht não viu nada disso. Estava com tuberculose. O irmão Robert, médico, foi buscá-lo em Viena e o levou para Michelstadt, onde ele morreu em 29 de março de 1881, aos 42 anos. Está enterrado em Bad König. A estação austríaca, paga por Wilczek na ilha de Jan Mayen, teve outro chefe, o oficial Emil von Wohlgemuth.
 
@@ -79,8 +79,8 @@ Nem tudo na vida de Weyprecht está documentado. Aqui separamos o que as fontes 
 
 **Não confirmado**
 
-- O lugar do nascimento: Darmstadt, para a maioria das fontes; König, para duas delas.
-- O dia da morte: 29 de março de 1881 nos dicionários biográficos; a Wikipédia em inglês traz 2 e 3 de março.
+- O lugar do nascimento: Darmstadt, para a maioria das fontes; König, para outras; Michelstadt, para um dicionário austríaco de 1887.
+- O dia da morte: 29 de março de 1881 em quase todos os dicionários biográficos; o de 1887 diz 28 e cita também o 29; a Wikipédia em inglês traz 2 e 3 de março.
 - Quantos países fizeram o primeiro Ano Polar: 10, 11 ou 12, conforme a fonte.
 - A Bíblia na mão, no discurso do gelo. A cena é muito repetida, mas não achamos a origem dela.
 
@@ -100,7 +100,7 @@ O mapa mostra a viagem do Tegetthoff, a deriva no gelo e a volta da tripulação
 - **Batalha de Lissa, 1866:** Foi o oficial de navegação do encouraçado Drache.
 - **Isbjørn, 1871:** Chegou perto dos 79 graus norte num veleiro pequeno.
 - **Tegetthoff, 1872 a 1874:** Comandou o navio na viagem que achou a Terra de Francisco José.
-- **A retirada, 1874:** Manteve o grupo unido por 96 dias no gelo e no mar.
+- **A retirada, 1874:** Conduziu o grupo por 96 dias no gelo e no mar.
 - **Ciência do gelo e da aurora:** Publicou estudos sobre auroras, magnetismo e gelo do mar.
 - **Ano Polar Internacional:** Teve a ideia que reuniu 11 países entre 1882 e 1883.
 
@@ -132,7 +132,7 @@ Porque cuidou da tripulação quando tudo parecia perdido e, depois, pediu aos p
 
 ## Créditos das imagens e fontes
 
-As imagens vêm do Wikimedia Commons. Os fatos foram conferidos em 27 de dezembro de 2026 em trechos da Deutsche Biographie (os dicionários NDB, de 2024, e ADB, de 1897), do dicionário biográfico da Academia de Ciências da Áustria, da Hessische Biografie e das enciclopédias das cidades de Darmstadt e de Viena; do diário de Weyprecht traduzido por William Barr (Polar Record, 2011); do Instituto Alfred Wegener e da revista Polarforschung; da Biblioteca Nacional da Áustria; do livro de Julius Payer (1876); e do Wiener Zeitung. A Wikipédia serviu só de apoio.
+As imagens vêm do Wikimedia Commons. Os fatos foram conferidos em 27 de dezembro de 2026 em trechos da Deutsche Biographie (os dicionários NDB, de 2024, e ADB, de 1897), do dicionário biográfico da Academia de Ciências da Áustria, da Hessische Biografie e das enciclopédias das cidades de Darmstadt e de Viena; do diário de Weyprecht traduzido por William Barr (Polar Record, 2011); do Instituto Alfred Wegener e da revista Polarforschung; da Biblioteca Nacional da Áustria; da NOAA, para o Ano Polar; do livro de Julius Payer (1876); e do Wiener Zeitung. A Wikipédia serviu só de apoio.
 
 - Karl Weyprecht. Foto de autor desconhecido. Domínio público.
 - Nie zurück!. Pintura de Julius Payer, 1892, Museu de História Militar de Viena. Domínio público.
@@ -147,7 +147,7 @@ As imagens vêm do Wikimedia Commons. Os fatos foram conferidos em 27 de dezembr
 
 SEO: Karl Weyprecht: from the ice to the Polar Year | WAS / Karl Weyprecht commanded the Tegetthoff in the ice, helped save its crew in 1874 and had the idea for the first International Polar Year. With map.
 
-Karl Weyprecht spent two winters locked in the Arctic ice and came back with a new idea. Instead of racing for the pole, countries should measure the Arctic at the same time, with the same instruments. It happened, but he died little more than a year before.
+Karl Weyprecht spent two winters locked in the Arctic ice and came back with a new idea. Instead of racing for the pole, countries should measure the Arctic at the same time, with the same instruments. It happened, but he had died little more than a year earlier.
 
 - **Name:** Karl (or Carl) Georg Ludwig Wilhelm Weyprecht
 - **Born:** 8 September 1838, in Darmstadt, now Germany (some sources say König, in the Odenwald)
@@ -167,37 +167,37 @@ On the frigate Radetzky he served under Wilhelm von Tegetthoff, who encouraged h
 
 The plan took time. First came a voyage to Mexico and the survey of the Dalmatian coast. Only in 1871 did he go to see the ice, with [Julius Payer](/explorers/julius-payer), an army officer and mountaineer. In Tromsø, Norway, they hired a small sailing vessel, the Isbjørn. Their target was the sea between [Svalbard](/destinations/svalbard) and Novaya Zemlya, which science hardly knew.
 
-The voyage lasted from 20 June to 4 October. They came close to 79 degrees north and found a great deal of open water. The news stirred Vienna. Count Hans Wilczek and other donors paid for a larger expedition. While Payer raised money, Weyprecht followed, in northern Germany, the building of a wooden ship with sails and a steam engine. It was given the name of his old commander: Tegetthoff.
+The voyage lasted from 20 June to 4 October. They came close to 79 degrees north and found a great deal of open water. The news stirred Vienna. Count Hans Wilczek and other donors paid for a larger expedition. While Payer raised money, Weyprecht was in northern Germany, overseeing the building of a wooden ship with sails and a steam engine. It was given the name of his old commander: Tegetthoff.
 
-## A science post in the ice
+## A scientific post in the ice
 
-Command was divided: Weyprecht on the ship, Payer on land. The crew came from many corners of the empire, with many sailors from the coast of present-day Croatia, and on board they spoke mostly Italian. The Tegetthoff left Tromsø in July 1872 with 24 men, looking for the [Northeast Passage](/destinations/northeast-passage). At the end of August the ice trapped it north of Novaya Zemlya. The ship never sailed again.
+Command was divided: Weyprecht was in charge on the ship, and Payer on the sledge journeys over land. The crew came from many parts of the empire, and many of the sailors were from the coast of present-day Croatia. Among themselves they spoke Slavic languages; on duty, Italian. The Tegetthoff left Bremerhaven, Germany, on 13 June 1872 and Tromsø in July, with 24 men, looking for the [Northeast Passage](/destinations/northeast-passage). On 21 August the ice trapped it near Novaya Zemlya. The ship never sailed again.
 
-Weyprecht made it an observation post. With the officers Gustav Brosch and Eduard Orel, he measured the Earth’s magnetism and the weather and observed the auroras. On 30 August 1873 the drift brought them to a land that was on no map, [Franz Josef Land](/destinations/franz-josef-land). Payer explored it by sledge. The Academy of Sciences in Vienna published the results in 1878. The next year Weyprecht brought out a book on sea ice alone, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
+Weyprecht made it an observation post. With the officers Gustav Brosch and Eduard Orel, he measured the Earth’s magnetism, recorded the weather and observed the auroras. On 30 August 1873 the drift brought them within sight of a land that was on no map, [Franz Josef Land](/destinations/franz-josef-land). Payer explored it by sledge. The Academy of Sciences in Vienna published the results in 1878. The next year Weyprecht brought out a book on sea ice alone, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
 
 ## No turning back
 
 There was not enough food for another year, and the engineer Otto Krisch had died in March. On 20 May 1874 the other 23 men left the ship and went south, hauling the boats over the ice. They carried their records tightly sealed, safe from water. But a contrary wind pushed the ice back. In mid-July, after almost two months of effort, the Tegetthoff could still be seen in the distance.
 
-Several wanted to go back on board. Weyprecht spoke to them and persuaded them to go on. The story goes that he had a Bible in his hand. Inside, he had doubts too: according to the Austrian National Library, he was secretly planning to return to the ship if they had not got far enough by the end of August. There was no need. In mid-August they found open sea. On the 24th, after 96 days, Russian fishermen picked them up off Novaya Zemlya. In September they were in Vardø, Norway.
+Several wanted to go back on board. Weyprecht spoke to them and persuaded them to go on. The story goes that he had a Bible in his hand. Inside, he had doubts too: according to the Austrian National Library, he was secretly planning to return to the ship if they had not got far enough by the end of August. There was no need. In mid-August they found open sea. On the 24th, after 96 days, the Russian fishermen of the schooner Nikolai picked them up off Novaya Zemlya. In September they were in Vardø, Norway.
 
 *Nie zurück! (Never back!). Weyprecht urges the crew to keep going south, in 1874. Painting by Julius Payer, 1892, Museum of Military History, Vienna, public domain, via Wikimedia Commons.*
 
 ## Two leaders and a quarrel
 
-The divided command took its toll. In his diary of the retreat, quoted in Christoph Ransmayr’s novel [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), Weyprecht tells of a harsh argument with Payer. Payer recalled that Weyprecht had threatened him with a revolver a year before. And he warned that he would make an attempt on Weyprecht’s life if he saw that he would not get home. The newspaper Wiener Zeitung also mentions the revolver and says the two broke with each other soon after their return.
+The two leaders did not always get on. In his diary of the return journey, quoted in Christoph Ransmayr’s novel [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), Weyprecht tells of an argument between them. According to the diary, Payer flew into a rage and said that Weyprecht had already threatened him with a revolver, a year before. Again according to the diary, Payer warned that he would make an attempt on Weyprecht’s life if he saw that he could not get home. The newspaper Wiener Zeitung also mentions the revolver, as something that is said to have happened, and states that the two broke with each other soon after their return.
 
-It is one side of the story, written at the worst moment of the journey. In the preface to his own book Payer was generous: he praised Weyprecht’s devotion to science and recalled that he, too, did the heaviest work.
+This is Weyprecht’s account. Payer’s account of that conversation did not turn up in the sources we consulted, so we do not take either man’s side. In the preface to his own book, of 1876, Payer praised Weyprecht’s devotion to science and recalled that he, too, did the heaviest work.
 
 ## Measuring together instead of racing
 
-Weyprecht reached Vienna without a voice, his throat ill, and soon sought the quiet of the Odenwald. He had drawn a lesson from the voyage. Measurements made in one place only, by one ship at a time, explained little. On 18 September 1875, at a meeting of scientists in Graz, he proposed a ring of fixed stations around the pole. All would measure the same things, at the same time, in the same way. Without that, he wrote, expeditions would be only a race between countries.
+Weyprecht reached Vienna without a voice, his throat ill, and soon sought the quiet of the Odenwald. He had drawn a lesson from the voyage. Measurements made in one place only, by one ship at a time, explained little. In January 1875 he spoke of this at the Academy of Sciences in Vienna. On 18 September, at a meeting of scientists in Graz, he proposed a ring of fixed stations around the pole. All would measure the same things, at the same time, in the same way. As long as expeditions were seen as a race between countries, he warned, the mysteries of meteorology and magnetism would remain unanswered.
 
-Count Wilczek stood by him. In 1879, in Hamburg, a conference created the International Polar Commission, chaired by Georg von Neumayer. Between 1882 and 1883, 11 countries kept 14 stations, 12 in the Arctic and 2 in the south. It was the first International Polar Year.
+Count Wilczek stood by him. In 1879, in Hamburg, a conference created the International Polar Commission, with Georg von Neumayer as its first chairman. Between 1882 and 1883, 11 countries ran 14 stations, 12 in the Arctic and 2 in the south. It was the first International Polar Year.
 
 Weyprecht saw none of it. He had tuberculosis. His brother Robert, a doctor, went to fetch him in Vienna and took him to Michelstadt, where he died on 29 March 1881, aged 42. He is buried in Bad König. The Austrian station, paid for by Wilczek on the island of Jan Mayen, had another leader, the officer Emil von Wohlgemuth.
 
-- **2** winters in the ice with the Tegetthoff
+- **2** winters in the ice on the Tegetthoff
 - **96 days** from leaving the ship to the rescue
 - **11** countries in the first Polar Year
 - **14** stations measuring at the same time
@@ -214,8 +214,8 @@ Not everything in the life of Weyprecht is documented. Here we separate what the
 
 **Not confirmed**
 
-- The place of birth: Darmstadt for most sources; König for two of them.
-- The day of death: 29 March 1881 in the biographical dictionaries; the English Wikipedia gives 2 and 3 March.
+- The place of birth: Darmstadt for most sources; König for others; Michelstadt for an Austrian dictionary of 1887.
+- The day of death: 29 March 1881 in almost all the biographical dictionaries; the one of 1887 says the 28th and also mentions the 29th; the English Wikipedia gives 2 and 3 March.
 - How many countries took part in the first Polar Year: 10, 11 or 12, depending on the source.
 - The Bible in his hand during the speech on the ice. The scene is often repeated, but we did not find where it comes from.
 
@@ -235,7 +235,7 @@ The map shows the voyage of the Tegetthoff, the drift in the ice and the crew’
 - **Battle of Lissa, 1866:** He was navigation officer of the ironclad Drache.
 - **Isbjørn, 1871:** Came close to 79 degrees north in a small sailing vessel.
 - **Tegetthoff, 1872 to 1874:** Commanded the ship on the voyage that found Franz Josef Land.
-- **The retreat, 1874:** Kept the group together for 96 days on the ice and at sea.
+- **The retreat, 1874:** Led the group for 96 days on the ice and at sea.
 - **Science of ice and aurora:** Published studies on auroras, magnetism and sea ice.
 - **International Polar Year:** Had the idea that brought 11 countries together in 1882 and 1883.
 
@@ -245,7 +245,7 @@ The map shows the voyage of the Tegetthoff, the drift in the ice and the crew’
 - **1856** Joins the Austrian navy as a cadet.
 - **1866** Fights at the Battle of Lissa on 20 July.
 - **1871** Sails on the Isbjørn with Payer, June to October.
-- **1872** Leaves Tromsø with the Tegetthoff, which is trapped in the ice.
+- **1872** Leaves Tromsø on the Tegetthoff, which is trapped in the ice.
 - **1873** The crew sights Franz Josef Land on 30 August.
 - **1874** Leads the return over the ice to Novaya Zemlya.
 - **1875** Proposes the polar stations in Graz. Receives the gold medal of the Royal Geographical Society, London.
@@ -267,7 +267,7 @@ Because he looked after his crew when all seemed lost and then asked countries t
 
 ## Image credits and sources
 
-Images come from Wikimedia Commons. Facts were checked on 27 December 2026 in extracts from the Deutsche Biographie (the dictionaries NDB, 2024, and ADB, 1897), the biographical dictionary of the Austrian Academy of Sciences, the Hessische Biografie and the city encyclopedias of Darmstadt and Vienna; Weyprecht’s diary translated by William Barr (Polar Record, 2011); the Alfred Wegener Institute and the journal Polarforschung; the Austrian National Library; Julius Payer’s book (1876); and the Wiener Zeitung. Wikipedia was used only as support.
+Images come from Wikimedia Commons. Facts were checked on 27 December 2026 in extracts from the Deutsche Biographie (the dictionaries NDB, 2024, and ADB, 1897), the biographical dictionary of the Austrian Academy of Sciences, the Hessische Biografie and the city encyclopedias of Darmstadt and Vienna; Weyprecht’s diary translated by William Barr (Polar Record, 2011); the Alfred Wegener Institute and the journal Polarforschung; the Austrian National Library; NOAA, for the Polar Year; Julius Payer’s book (1876); and the Wiener Zeitung. Wikipedia was used only as support.
 
 - Karl Weyprecht. Photo by an unknown author. Public domain.
 - Nie zurück!. Painting by Julius Payer, 1892, Museum of Military History, Vienna. Public domain.
@@ -282,7 +282,7 @@ Images come from Wikimedia Commons. Facts were checked on 27 December 2026 in ex
 
 SEO: Karl Weyprecht: del hielo al Año Polar Internacional | WAS / Karl Weyprecht comandó el Tegetthoff en el hielo, ayudó a salvar a la tripulación en 1874 e ideó el primer Año Polar Internacional. Con mapa.
 
-Karl Weyprecht pasó dos inviernos atrapado en el hielo del Ártico y volvió con una idea nueva. En vez de correr hacia el polo, los países debían medir el Ártico al mismo tiempo, con los mismos instrumentos. Así ocurrió, pero él murió poco más de un año antes.
+Karl Weyprecht pasó dos inviernos atrapado en el hielo del Ártico y volvió con una idea nueva. En vez de correr hacia el polo, los países debían medir el Ártico al mismo tiempo, con los mismos instrumentos. Así ocurrió, pero él había muerto poco más de un año antes.
 
 - **Nombre:** Karl (o Carl) Georg Ludwig Wilhelm Weyprecht
 - **Nacimiento:** 8 de septiembre de 1838, en Darmstadt, hoy Alemania (hay fuentes que dicen König, en el Odenwald)
@@ -302,33 +302,33 @@ En la fragata Radetzky sirvió a las órdenes de Wilhelm von Tegetthoff, que ale
 
 El plan tardó. Antes vinieron un viaje a México y el levantamiento de la costa de Dalmacia. Solo en 1871 fue a ver el hielo, con [Julius Payer](/explorers/julius-payer), oficial del ejército y alpinista. En Tromsø, Noruega, alquilaron un velero pequeño, el Isbjørn. El objetivo era el mar entre [Svalbard](/destinations/svalbard) y Nueva Zembla, que la ciencia apenas conocía.
 
-El viaje duró del 20 de junio al 4 de octubre. Llegaron cerca de los 79 grados de latitud norte y hallaron mucha agua libre. La noticia animó a Viena. El conde Hans Wilczek y otros donantes pagaron una expedición mayor. Mientras Payer reunía dinero, Weyprecht seguía, en el norte de Alemania, la construcción de un barco de madera, con velas y máquina de vapor. Le pusieron el nombre de su antiguo comandante: Tegetthoff.
+El viaje duró del 20 de junio al 4 de octubre. Llegaron cerca de los 79 grados de latitud norte y hallaron mucha agua libre. La noticia animó a Viena. El conde Hans Wilczek y otros donantes pagaron una expedición mayor. Mientras Payer reunía dinero, Weyprecht supervisaba, en el norte de Alemania, la construcción de un barco de madera, con velas y máquina de vapor. Le pusieron el nombre de su antiguo comandante: Tegetthoff.
 
 ## Un puesto de ciencia en el hielo
 
-El mando estaba dividido: Weyprecht en el barco, Payer en tierra. La tripulación venía de varios rincones del imperio, con muchos marineros de la costa de la actual Croacia, y a bordo se hablaba sobre todo italiano. El Tegetthoff salió de Tromsø en julio de 1872, con 24 hombres, en busca del [Paso del Noreste](/destinations/northeast-passage). A finales de agosto, el hielo lo atrapó al norte de Nueva Zembla. El barco nunca volvió a navegar.
+El mando estaba dividido: Weyprecht mandaba en el barco, y Payer, en los viajes en trineo por tierra. La tripulación venía de varios rincones del imperio, con muchos marineros de la costa de la actual Croacia. Entre ellos hablaban lenguas eslavas; en el servicio, italiano. El Tegetthoff salió de Bremerhaven, en Alemania, el 13 de junio de 1872, y de Tromsø en julio, con 24 hombres, en busca del [Paso del Noreste](/destinations/northeast-passage). El 21 de agosto, el hielo lo atrapó cerca de Nueva Zembla. El barco nunca volvió a navegar.
 
-Weyprecht lo convirtió en un puesto de observación. Con los oficiales Gustav Brosch y Eduard Orel, midió el magnetismo de la Tierra y el tiempo y observó las auroras. El 30 de agosto de 1873, la deriva los llevó a una tierra que no estaba en los mapas, la [Tierra de Francisco José](/destinations/franz-josef-land). Payer la exploró en trineo. La Academia de Ciencias de Viena publicó los resultados en 1878. Al año siguiente, Weyprecht sacó un libro solo sobre el hielo del mar, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
+Weyprecht lo convirtió en un puesto de observación. Con los oficiales Gustav Brosch y Eduard Orel, midió el magnetismo de la Tierra, registró el tiempo y observó las auroras. El 30 de agosto de 1873, la deriva los dejó a la vista de una tierra que no estaba en los mapas, la [Tierra de Francisco José](/destinations/franz-josef-land). Payer la exploró en trineo. La Academia de Ciencias de Viena publicó los resultados en 1878. Al año siguiente, Weyprecht sacó un libro solo sobre el hielo del mar, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
 
 ## No volver atrás
 
 La comida no alcanzaba para otro año, y el maquinista Otto Krisch había muerto en marzo. El 20 de mayo de 1874, los otros 23 hombres dejaron el barco y fueron hacia el sur, tirando de los botes sobre el hielo. Llevaban las anotaciones bien cerradas, a salvo del agua. Pero el viento contrario empujaba el hielo hacia atrás. A mediados de julio, tras casi dos meses de esfuerzo, todavía se veía el Tegetthoff a lo lejos.
 
-Varios quisieron volver a bordo. Weyprecht les habló y los convenció de seguir. Se cuenta que tenía una Biblia en la mano. Por dentro, él también dudaba: según la Biblioteca Nacional de Austria, planeaba en secreto volver al barco si a finales de agosto no habían avanzado lo suficiente. No hizo falta. A mediados de agosto hallaron mar abierto. El día 24, después de 96 días, pescadores rusos los recogieron en Nueva Zembla. En septiembre estaban en Vardø, Noruega.
+Varios quisieron volver a bordo. Weyprecht les habló y los convenció de seguir. Se cuenta que tenía una Biblia en la mano. Por dentro, él también dudaba: según la Biblioteca Nacional de Austria, planeaba en secreto volver al barco si a finales de agosto no habían avanzado lo suficiente. No hizo falta. A mediados de agosto hallaron mar abierto. El día 24, después de 96 días, los pescadores rusos de la goleta Nikolai los recogieron en Nueva Zembla. En septiembre estaban en Vardø, Noruega.
 
 *Nie zurück! (¡Nunca atrás!). Weyprecht pide a la tripulación que siga hacia el sur, en 1874. Pintura de Julius Payer, 1892, Museo de Historia Militar de Viena, dominio público, vía Wikimedia Commons.*
 
-## Dos jefes y una pelea
+## Dos jefes y una disputa
 
-El mando dividido pesó. En su diario de la vuelta, citado en la novela [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht cuenta una discusión dura con Payer. Payer recordó que Weyprecht lo había amenazado con un revólver un año antes. Y advirtió que atentaría contra la vida de su colega si veía que no volvería a casa. El periódico Wiener Zeitung también habla del revólver y dice que los dos rompieron poco después de la vuelta.
+Los dos jefes no siempre se entendieron. En su diario de la vuelta, citado en la novela [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht cuenta una discusión entre ellos. Según el diario, Payer se enfureció y dijo que Weyprecht ya lo había amenazado con un revólver, un año antes. También según el diario, Payer advirtió que atentaría contra la vida de Weyprecht si veía que no podía volver a casa. El periódico Wiener Zeitung también cita el caso del revólver, como algo que se cuenta, y dice que los dos rompieron poco después de la vuelta.
 
-Es la versión de una sola parte, escrita en el peor momento del viaje. En el prefacio de su propio libro, Payer fue generoso: elogió la dedicación de Weyprecht a la ciencia y recordó que él también hacía el trabajo más pesado.
+Ese es el relato de Weyprecht. El de Payer sobre esa conversación no apareció en las fuentes que consultamos, y por eso no damos la razón a uno ni a otro. En el prefacio de su propio libro, de 1876, Payer elogió la dedicación de Weyprecht a la ciencia y recordó que él también hacía el trabajo más pesado.
 
 ## Medir juntos en vez de correr
 
-Weyprecht llegó a Viena sin voz, con la garganta enferma, y pronto buscó el silencio del Odenwald. Había sacado una lección del viaje. Las mediciones hechas en un solo lugar, por un barco cada vez, explicaban poco. El 18 de septiembre de 1875, en un encuentro de científicos en Graz, propuso un anillo de estaciones fijas alrededor del polo. Todas medirían lo mismo, al mismo tiempo y del mismo modo. Sin eso, escribió, las expediciones serían solo una carrera entre países.
+Weyprecht llegó a Viena sin voz, con la garganta enferma, y pronto buscó el silencio del Odenwald. Había sacado una lección del viaje. Las mediciones hechas en un solo lugar, por un barco cada vez, explicaban poco. En enero de 1875 habló de ello en la Academia de Ciencias de Viena. El 18 de septiembre, en un encuentro de científicos en Graz, propuso un anillo de estaciones fijas alrededor del polo. Todas medirían lo mismo, al mismo tiempo y del mismo modo. Mientras las expediciones se vieran como una carrera entre países, advirtió, los misterios de la meteorología y del magnetismo seguirían sin respuesta.
 
-El conde Wilczek estuvo a su lado. En 1879, en Hamburgo, una conferencia creó la Comisión Polar Internacional, presidida por Georg von Neumayer. Entre 1882 y 1883, 11 países mantuvieron 14 estaciones, 12 en el Ártico y 2 en el sur. Fue el primer Año Polar Internacional.
+El conde Wilczek estuvo a su lado. En 1879, en Hamburgo, una conferencia creó la Comisión Polar Internacional, que tuvo a Georg von Neumayer como primer presidente. Entre 1882 y 1883, 11 países mantuvieron 14 estaciones, 12 en el Ártico y 2 en el sur. Fue el primer Año Polar Internacional.
 
 Weyprecht no vio nada de eso. Tenía tuberculosis. Su hermano Robert, médico, fue a buscarlo a Viena y lo llevó a Michelstadt, donde murió el 29 de marzo de 1881, a los 42 años. Está enterrado en Bad König. La estación austriaca, pagada por Wilczek en la isla de Jan Mayen, tuvo otro jefe, el oficial Emil von Wohlgemuth.
 
@@ -349,15 +349,15 @@ No todo en la vida de Weyprecht está documentado. Aquí separamos lo que confir
 
 **No confirmado**
 
-- El lugar del nacimiento: Darmstadt, para la mayoría de las fuentes; König, para dos de ellas.
-- El día de la muerte: 29 de marzo de 1881 en los diccionarios biográficos; la Wikipedia en inglés da el 2 y el 3 de marzo.
+- El lugar del nacimiento: Darmstadt, para la mayoría de las fuentes; König, para otras; Michelstadt, para un diccionario austriaco de 1887.
+- El día de la muerte: 29 de marzo de 1881 en casi todos los diccionarios biográficos; el de 1887 dice el 28 y cita también el 29; la Wikipedia en inglés da el 2 y el 3 de marzo.
 - Cuántos países hicieron el primer Año Polar: 10, 11 o 12, según la fuente.
 - La Biblia en la mano, en el discurso del hielo. La escena se repite mucho, pero no hallamos su origen.
 
 **Especulación**
 
 - Que el frío del Ártico le diera la enfermedad, como dice la enciclopedia de la ciudad de Darmstadt. La tuberculosis viene de una bacteria, y no se sabe dónde la contrajo.
-- El tamaño real de la pelea con Payer. El diario muestra solo un lado.
+- La gravedad real de la disputa con Payer. El diario muestra solo un lado.
 
 ## En el mapa: del Odenwald al hielo
 
@@ -370,7 +370,7 @@ El mapa muestra el viaje del Tegetthoff, la deriva en el hielo y la vuelta de la
 - **Batalla de Lissa, 1866:** Fue el oficial de navegación del acorazado Drache.
 - **Isbjørn, 1871:** Llegó cerca de los 79 grados norte en un velero pequeño.
 - **Tegetthoff, 1872 a 1874:** Comandó el barco en el viaje que halló la Tierra de Francisco José.
-- **La retirada, 1874:** Mantuvo unido al grupo durante 96 días en el hielo y en el mar.
+- **La retirada, 1874:** Condujo al grupo durante 96 días en el hielo y en el mar.
 - **Ciencia del hielo y la aurora:** Publicó estudios sobre auroras, magnetismo y hielo marino.
 - **Año Polar Internacional:** Tuvo la idea que reunió a 11 países entre 1882 y 1883.
 
@@ -402,7 +402,7 @@ Porque cuidó de la tripulación cuando todo parecía perdido y, después, pidi�
 
 ## Créditos de las imágenes y fuentes
 
-Las imágenes vienen de Wikimedia Commons. Los hechos se verificaron el 27 de diciembre de 2026 en fragmentos de la Deutsche Biographie (los diccionarios NDB, de 2024, y ADB, de 1897), del diccionario biográfico de la Academia de Ciencias de Austria, de la Hessische Biografie y de las enciclopedias de las ciudades de Darmstadt y Viena; del diario de Weyprecht traducido por William Barr (Polar Record, 2011); del Instituto Alfred Wegener y de la revista Polarforschung; de la Biblioteca Nacional de Austria; del libro de Julius Payer (1876); y del Wiener Zeitung. La Wikipedia sirvió solo de apoyo.
+Las imágenes vienen de Wikimedia Commons. Los hechos se verificaron el 27 de diciembre de 2026 en fragmentos de la Deutsche Biographie (los diccionarios NDB, de 2024, y ADB, de 1897), del diccionario biográfico de la Academia de Ciencias de Austria, de la Hessische Biografie y de las enciclopedias de las ciudades de Darmstadt y Viena; del diario de Weyprecht traducido por William Barr (Polar Record, 2011); del Instituto Alfred Wegener y de la revista Polarforschung; de la Biblioteca Nacional de Austria; de la NOAA, para el Año Polar; del libro de Julius Payer (1876); y del Wiener Zeitung. La Wikipedia sirvió solo de apoyo.
 
 - Karl Weyprecht. Foto de autor desconocido. Dominio público.
 - Nie zurück!. Pintura de Julius Payer, 1892, Museo de Historia Militar de Viena. Dominio público.
@@ -413,11 +413,11 @@ Las imágenes vienen de Wikimedia Commons. Los hechos se verificaron el 27 de di
 
 **Karl Weyprecht** · Pôles · 1838–1881
 
-> Officier de la marine autrichienne, il commanda le Tegetthoff dans les glaces de l’Arctique et convainquit l’équipage de ne pas revenir au navire. Il proposa ensuite que les pays étudient les pôles ensemble. La première Année polaire internationale en est née.
+> Officier de la marine autrichienne, il commanda le Tegetthoff dans les glaces de l’Arctique et convainquit l’équipage de ne pas retourner au navire. Il proposa ensuite que les pays étudient les pôles ensemble. La première Année polaire internationale en est née.
 
 SEO: Karl Weyprecht : des glaces à l’Année polaire | WAS / Karl Weyprecht commanda le Tegetthoff dans les glaces, aida à sauver l’équipage en 1874 et imagina la première Année polaire internationale. Avec carte.
 
-Karl Weyprecht passa deux hivers prisonnier des glaces de l’Arctique et revint avec une idée neuve. Au lieu de courir vers le pôle, les pays devaient mesurer l’Arctique en même temps, avec les mêmes instruments. Cela se fit, mais il mourut un peu plus d’un an avant.
+Karl Weyprecht passa deux hivers prisonnier des glaces de l’Arctique et revint avec une idée neuve. Au lieu de courir vers le pôle, les pays devaient mesurer l’Arctique en même temps, avec les mêmes instruments. Cela se fit, mais il était mort un peu plus d’un an plus tôt.
 
 - **Nom:** Karl (ou Carl) Georg Ludwig Wilhelm Weyprecht
 - **Naissance:** 8 septembre 1838, à Darmstadt, aujourd’hui en Allemagne (certaines sources disent König, dans l’Odenwald)
@@ -437,33 +437,33 @@ Sur la frégate Radetzky, il servit sous Wilhelm von Tegetthoff, qui encouragea 
 
 Le projet prit du temps. Il y eut d’abord un voyage au Mexique et le relevé de la côte dalmate. Ce n’est qu’en 1871 qu’il alla voir les glaces, avec [Julius Payer](/explorers/julius-payer), officier de l’armée et alpiniste. À Tromsø, en Norvège, ils louèrent un petit voilier, l’Isbjørn. Leur but était la mer entre le [Svalbard](/destinations/svalbard) et la Nouvelle-Zemble, que la science connaissait à peine.
 
-Le voyage dura du 20 juin au 4 octobre. Ils approchèrent des 79 degrés de latitude nord et trouvèrent beaucoup d’eau libre. La nouvelle enthousiasma Vienne. Le comte Hans Wilczek et d’autres donateurs payèrent une expédition plus grande. Pendant que Payer réunissait l’argent, Weyprecht suivait, dans le nord de l’Allemagne, la construction d’un navire en bois, à voiles et à vapeur. On lui donna le nom de son ancien commandant : Tegetthoff.
+Le voyage dura du 20 juin au 4 octobre. Ils approchèrent des 79 degrés de latitude nord et trouvèrent beaucoup d’eau libre. La nouvelle enthousiasma Vienne. Le comte Hans Wilczek et d’autres donateurs payèrent une expédition plus grande. Pendant que Payer réunissait l’argent, Weyprecht surveillait, dans le nord de l’Allemagne, la construction d’un navire en bois, à voiles et à vapeur. On lui donna le nom de son ancien commandant : Tegetthoff.
 
 ## Un poste scientifique dans les glaces
 
-Le commandement était partagé : Weyprecht sur le navire, Payer à terre. L’équipage venait de plusieurs coins de l’empire, avec beaucoup de marins de la côte de l’actuelle Croatie, et l’on parlait surtout italien à bord. Le Tegetthoff quitta Tromsø en juillet 1872, avec 24 hommes, à la recherche du [passage du Nord-Est](/destinations/northeast-passage). Fin août, les glaces le bloquèrent au nord de la Nouvelle-Zemble. Le navire ne navigua plus jamais.
+Le commandement était partagé : Weyprecht dirigeait le navire, et Payer, les voyages en traîneau à terre. L’équipage venait de plusieurs régions de l’empire, avec beaucoup de marins de la côte de l’actuelle Croatie. Entre eux, ils parlaient des langues slaves ; en service, l’italien. Le Tegetthoff quitta Bremerhaven, en Allemagne, le 13 juin 1872, et Tromsø en juillet, avec 24 hommes, à la recherche du [passage du Nord-Est](/destinations/northeast-passage). Le 21 août, les glaces le bloquèrent près de la Nouvelle-Zemble. Le navire ne navigua plus jamais.
 
-Weyprecht en fit un poste d’observation. Avec les officiers Gustav Brosch et Eduard Orel, il mesura le magnétisme terrestre et le temps qu’il faisait, et observa les aurores. Le 30 août 1873, la dérive les mena à une terre absente des cartes, la [Terre François-Joseph](/destinations/franz-josef-land). Payer l’explora en traîneau. L’Académie des sciences de Vienne publia les résultats en 1878. L’année suivante, Weyprecht fit paraître un livre entier sur la glace de mer, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
+Weyprecht en fit un poste d’observation. Avec les officiers Gustav Brosch et Eduard Orel, il mesura le magnétisme terrestre, nota le temps qu’il faisait et observa les aurores. Le 30 août 1873, la dérive les amena en vue d’une terre absente des cartes, la [Terre François-Joseph](/destinations/franz-josef-land). Payer l’explora en traîneau. L’Académie des sciences de Vienne publia les résultats en 1878. L’année suivante, Weyprecht fit paraître un livre entier sur la glace de mer, [Die Metamorphosen des Polareises](/indicacoes-de-literatura/die-metamorphosen-des-polareises).
 
-## Ne pas revenir
+## Ne pas rebrousser chemin
 
 Les vivres ne suffisaient pas pour une année de plus, et le mécanicien Otto Krisch était mort en mars. Le 20 mai 1874, les 23 autres hommes quittèrent le navire et partirent vers le sud, en tirant les canots sur la glace. Ils emportaient leurs notes bien scellées, à l’abri de l’eau. Mais le vent contraire repoussait la glace. À la mi-juillet, après presque deux mois d’efforts, on voyait encore le Tegetthoff au loin.
 
-Plusieurs voulurent remonter à bord. Weyprecht leur parla et les convainquit de continuer. On raconte qu’il tenait une Bible à la main. Au fond, il doutait lui aussi : selon la Bibliothèque nationale d’Autriche, il projetait en secret de revenir au navire si, à la fin août, ils n’avaient pas assez avancé. Ce ne fut pas nécessaire. À la mi-août, ils trouvèrent la mer libre. Le 24, après 96 jours, des pêcheurs russes les recueillirent en Nouvelle-Zemble. En septembre, ils étaient à Vardø, en Norvège.
+Plusieurs voulurent remonter à bord. Weyprecht leur parla et les convainquit de continuer. On raconte qu’il tenait une Bible à la main. Au fond, il doutait lui aussi : selon la Bibliothèque nationale d’Autriche, il projetait en secret de retourner au navire si, à la fin août, ils n’avaient pas assez avancé. Ce ne fut pas nécessaire. À la mi-août, ils trouvèrent la mer libre. Le 24, après 96 jours, les pêcheurs russes de la goélette Nikolaï les recueillirent en Nouvelle-Zemble. En septembre, ils étaient à Vardø, en Norvège.
 
 *Nie zurück! (Jamais en arrière !). Weyprecht demande à l’équipage de continuer vers le sud, en 1874. Tableau de Julius Payer, 1892, musée d’Histoire militaire de Vienne, domaine public, via Wikimedia Commons.*
 
 ## Deux chefs et une querelle
 
-Le commandement partagé pesa lourd. Dans son journal du retour, cité dans le roman [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht raconte une dure dispute avec Payer. Payer rappela que Weyprecht l’avait menacé d’un revolver un an plus tôt. Et il avertit qu’il attenterait à la vie de son collègue s’il voyait qu’il ne rentrerait pas chez lui. Le journal Wiener Zeitung parle aussi du revolver et dit que les deux hommes rompirent peu après leur retour.
+Les deux chefs ne s’entendirent pas toujours. Dans son journal du retour, cité dans le roman [The Terrors of Ice and Darkness](/indicacoes-de-literatura/the-terrors-of-ice-and-darkness), de Christoph Ransmayr, Weyprecht raconte une dispute entre eux. Selon ce journal, Payer se mit en colère et dit que Weyprecht l’avait déjà menacé d’un revolver, un an plus tôt. Toujours selon ce journal, Payer avertit qu’il attenterait à la vie de Weyprecht s’il voyait qu’il ne pouvait pas rentrer chez lui. Le quotidien Wiener Zeitung cite aussi l’affaire du revolver, comme une chose que l’on raconte, et dit que les deux hommes rompirent peu après leur retour.
 
-C’est la version d’un seul côté, écrite au pire moment du voyage. Dans la préface de son propre livre, Payer se montra généreux : il loua le dévouement de Weyprecht à la science et rappela qu’il prenait part, lui aussi, aux travaux les plus durs.
+C’est le récit de Weyprecht. Celui de Payer sur cette conversation ne figure pas dans les sources que nous avons consultées, et nous ne donnons donc raison ni à l’un ni à l’autre. Dans la préface de son propre livre, en 1876, Payer loua le dévouement de Weyprecht à la science et rappela qu’il prenait part, lui aussi, aux travaux les plus durs.
 
 ## Mesurer ensemble au lieu de courir
 
-Weyprecht arriva à Vienne sans voix, la gorge malade, et chercha vite le calme de l’Odenwald. Il avait tiré une leçon du voyage. Des mesures faites en un seul lieu, par un navire à la fois, expliquaient peu de choses. Le 18 septembre 1875, lors d’une réunion de scientifiques à Graz, il proposa un anneau de stations fixes autour du pôle. Toutes mesureraient les mêmes choses, en même temps et de la même façon. Sans cela, écrivit-il, les expéditions ne seraient qu’une course entre pays.
+Weyprecht arriva à Vienne sans voix, la gorge malade, et chercha vite le calme de l’Odenwald. Il avait tiré une leçon du voyage. Des mesures faites en un seul lieu, par un navire à la fois, expliquaient peu de choses. En janvier 1875, il en parla à l’Académie des sciences de Vienne. Le 18 septembre, lors d’une réunion de scientifiques à Graz, il proposa un anneau de stations fixes autour du pôle. Toutes mesureraient les mêmes choses, en même temps et de la même façon. Tant que l’on verrait dans les expéditions une course entre pays, avertit-il, les mystères de la météorologie et du magnétisme resteraient sans réponse.
 
-Le comte Wilczek le soutint. En 1879, à Hambourg, une conférence créa la Commission polaire internationale, présidée par Georg von Neumayer. Entre 1882 et 1883, 11 pays entretinrent 14 stations, 12 dans l’Arctique et 2 dans le sud. Ce fut la première Année polaire internationale.
+Le comte Wilczek le soutint. En 1879, à Hambourg, une conférence créa la Commission polaire internationale, dont Georg von Neumayer fut le premier président. Entre 1882 et 1883, 11 pays firent fonctionner 14 stations, 12 dans l’Arctique et 2 dans le sud. Ce fut la première Année polaire internationale.
 
 Weyprecht n’en vit rien. Il avait la tuberculose. Son frère Robert, médecin, alla le chercher à Vienne et l’emmena à Michelstadt, où il mourut le 29 mars 1881, à 42 ans. Il est enterré à Bad König. La station autrichienne, payée par Wilczek sur l’île Jan Mayen, eut un autre chef, l’officier Emil von Wohlgemuth.
 
@@ -484,8 +484,8 @@ Tout n’est pas documenté dans la vie de Weyprecht. Nous séparons ici ce que 
 
 **Non confirmé**
 
-- Le lieu de naissance : Darmstadt pour la plupart des sources ; König pour deux d’entre elles.
-- Le jour de sa mort : le 29 mars 1881 dans les dictionnaires biographiques ; la Wikipédia en anglais donne le 2 et le 3 mars.
+- Le lieu de naissance : Darmstadt pour la plupart des sources ; König pour d’autres ; Michelstadt pour un dictionnaire autrichien de 1887.
+- Le jour de sa mort : le 29 mars 1881 dans presque tous les dictionnaires biographiques ; celui de 1887 dit le 28 et cite aussi le 29 ; Wikipédia en anglais donne le 2 et le 3 mars.
 - Le nombre de pays de la première Année polaire : 10, 11 ou 12, selon la source.
 - La Bible à la main, lors du discours sur la glace. La scène est souvent reprise, mais nous n’avons pas trouvé son origine.
 
@@ -505,7 +505,7 @@ La carte montre le voyage du Tegetthoff, la dérive dans les glaces et le retour
 - **Bataille de Lissa, 1866:** Il était officier de navigation du cuirassé Drache.
 - **Isbjørn, 1871:** Il approcha des 79 degrés nord sur un petit voilier.
 - **Tegetthoff, 1872 à 1874:** Il commanda le navire lors du voyage qui trouva la Terre François-Joseph.
-- **La retraite, 1874:** Il maintint le groupe uni pendant 96 jours sur la glace et en mer.
+- **La retraite, 1874:** Il conduisit le groupe pendant 96 jours sur la glace et en mer.
 - **Science des glaces et des aurores:** Il publia des études sur les aurores, le magnétisme et la glace de mer.
 - **Année polaire internationale:** Il eut l’idée qui réunit 11 pays en 1882 et 1883.
 
@@ -537,7 +537,7 @@ Parce qu’il prit soin de son équipage quand tout semblait perdu, puis demanda
 
 ## Crédits des images et sources
 
-Les images viennent de Wikimedia Commons. Les faits ont été vérifiés le 27 décembre 2026 dans des extraits de la Deutsche Biographie (les dictionnaires NDB, 2024, et ADB, 1897), du dictionnaire biographique de l’Académie autrichienne des sciences, de la Hessische Biografie et des encyclopédies des villes de Darmstadt et de Vienne ; du journal de Weyprecht traduit par William Barr (Polar Record, 2011) ; de l’Institut Alfred Wegener et de la revue Polarforschung ; de la Bibliothèque nationale d’Autriche ; du livre de Julius Payer (1876) ; et du Wiener Zeitung. Wikipédia n’a servi que d’appui.
+Les images viennent de Wikimedia Commons. Les faits ont été vérifiés le 27 décembre 2026 dans des extraits de la Deutsche Biographie (les dictionnaires NDB, 2024, et ADB, 1897), du dictionnaire biographique de l’Académie autrichienne des sciences, de la Hessische Biografie et des encyclopédies des villes de Darmstadt et de Vienne ; du journal de Weyprecht traduit par William Barr (Polar Record, 2011) ; de l’Institut Alfred Wegener et de la revue Polarforschung ; de la Bibliothèque nationale d’Autriche ; de la NOAA, pour l’Année polaire ; du livre de Julius Payer (1876) ; et de la Wiener Zeitung. Wikipédia n’a servi que d’appui.
 
 - Karl Weyprecht. Photo d’un auteur inconnu. Domaine public.
 - Nie zurück!. Tableau de Julius Payer, 1892, musée d’Histoire militaire de Vienne. Domaine public.
