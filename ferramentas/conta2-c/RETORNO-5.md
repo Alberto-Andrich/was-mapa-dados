@@ -7,7 +7,7 @@ O PROMPT-2 terminou. As fontes foram abertas, os números conferidos, e o texto 
 
 | Arquivo | O que é |
 |---|---|
-| `TEXTO-PT-v2.md` | Texto final, 2.995 palavras no corpo, sem marca [REPARO], com 147 fontes no fim |
+| `TEXTO-PT-v2.md` | Texto final, 2.908 palavras no corpo, sem marca [REPARO], com 143 fontes no fim |
 | `TEXTO-EN.md`, `TEXTO-ES.md`, `TEXTO-FR.md` | Traduções, com a mesma ordem, as mesmas marcas e os mesmos links |
 | `info/dados.json`, `info/textos.json`, `info/mapa.json` | Números e rótulos corrigidos, nas quatro línguas |
 | `CONFERENCIA.md` | Fonte por fonte, números antes e depois, avisos e o que ficou sem conferir |
@@ -35,7 +35,7 @@ Testei os três arquivos com o seu `gera.py`, numa cópia fora do repositório: 
 3. Rodar o `gera.py` nas quatro línguas e olhar as peças. Eu olhei duas na tela.
 4. Nas traduções, "Chapéu" e "Linha fina" também foram traduzidos: acerte se algum script procura essas palavras.
 5. Feito em 27/12, 15h40, pela Conta 1.
-6. **No dia de publicar:** reler o caso de Bruno e Dom, os avisos da Rússia e a obra em São Pedro e São Paulo.
+6. **No dia de publicar:** reler os avisos da Rússia e a obra em São Pedro e São Paulo.
 7. As fotos: não mexi.
 
 ## 4. O que ficou sem conferir
@@ -47,11 +47,11 @@ Testei os três arquivos com o seu `gera.py`, numa cópia fora do repositório: 
 - **Polo da Antártica:** 903 km até Vostok valem para o polo calculado. Da estação do busto são uns 1.010 km. Por essa conta, a nota iria de 9 para 10.
 - A lista completa está no item 6 de `CONFERENCIA.md`.
 
-## 5. Perguntas para o Alberto
-1. **Mike O'Shea:** ele confirma por que voltaram em 2012? O jornal diz que foi o plano do avião, e não o gelo.
-2. **Rússia:** você consegue abrir o Portal Consular e dizer o grau de alerta e a data?
-3. **Polo da Antártica:** fica com nota 9, pelo polo calculado, ou 10, pela estação do busto? Sugiro ficar com 9.
-4. **Bruno e Dom:** procuramos as famílias antes de publicar? (já estava em PERGUNTAS.md)
-5. **Mato Grosso:** se a WAS quiser ir até o ponto, precisa pedir licença ao dono da fazenda. Quer que alguém procure?
+## 5. Decisões do Alberto (27/12)
+1. **Bruno Pereira e Dom Phillips:** o parágrafo **saiu** do capítulo 6, nas quatro línguas, com as quatro fontes dele (R52, R52b, R57, R57b). O foco da reportagem é outro. Pode virar outro conteúdo mais para a frente. Quem já copiou o texto antes das 15h30 de 27/12 precisa copiar de novo.
+2. **Mike O'Shea:** o Alberto não sabe por que voltaram em 2012. O texto fica como o Irish Times contou, até o Mike confirmar.
+3. **Rússia:** ele vai ver o Portal Consular mais tarde, no computador.
+4. **Polo da Antártica:** nota 9.
+5. **Mato Grosso:** ele tem planos de ir, mas fica para depois. Não procurar o dono da fazenda agora.
 
 Conta 2 C parada. Só volto quando o Alberto mandar.

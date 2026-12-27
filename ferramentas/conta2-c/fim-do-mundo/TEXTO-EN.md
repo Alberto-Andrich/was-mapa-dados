@@ -120,8 +120,6 @@ This chapter has no map, no distances and no photo. That is deliberate.
 
 The Javari Valley, in Amazonas, Brazil, is home to the Kanamari, Marubo, Matis, Matsés, Kulina Pano, Korubo and Tsohom-dyapa, and to groups that refuse contact. Many of the latter have suffered massacres. Official contact with the Matis dates from 1975 or 1976, depending on the source. Between June 1981 and June 1982, two flu outbreaks killed about 48 of them. By 1983, of the 135 people there had been, 87 were left. Since 1987, Brazil's policy has been not to go after people who don't want to be found.
 
-Bruno Pereira, a specialist in Indigenous affairs, and the British journalist Dom Phillips were killed in the region on 5 June 2022. The courts ordered a jury trial for two people accused of carrying out the crime and, in June 2026, for the person accused of ordering it, who could still appeal. We found no date set for the trial. There is a recording of Bruno from 2019, on an expedition, singing in Kanamari. The song is about a bird calling its chicks to eat. After his death, the Kanamari sang the same song.
-
 North Sentinel Island, in India, is a tribal reserve. The law that protects its people dates from 1956. In 1880 a British officer had taken an elderly couple and four children from the island by force. The couple fell ill and died. In January 1991 there was a peaceful encounter: the team of the anthropologist Madhumala Chattopadhyay floated coconuts on the water, and islanders waded in to collect them. The visits went on for a few more years. Then India decided to stop, and today the rule is no contact.
 
 These peoples live in our own time and have already given their answer. A flu we carry can kill a whole village.
@@ -369,10 +367,6 @@ Links opened and checked on 27 December 2026.
 - [British government, regional risks in China](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
 
 **Chapter 6**
-- [MPF, the person accused of ordering the crime to face a jury](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular)
-- [MPF, TRF1 moves the jury trial of the two accused of carrying it out to Manaus](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am)
-- [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)
-- [Agência Pública, tribute by the Kanamari](https://apublica.org/?p=102269)
 - [Government of India, the Sentinelese](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
 - [Brazilian federal government, entry to Indigenous land](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
 

@@ -249,7 +249,7 @@ Reler os da Rússia no dia de publicar.
 ## 5. Povos isolados
 - O texto não traz lugar exato, distância, caminho nem foto. O quadro "Aqui não vamos" ficou mais exato: "exige autorização", no lugar de "proibido por lei".
 - Nomes conferidos no CTI e, em parte, no MPF. Não abri a Funai nem a Univaja.
-- Bruno Pereira e Dom Phillips: "acusados". Até 27/12/2026 não achei condenação pelas mortes nem data de júri. Reler no dia de publicar.
+- Bruno Pereira e Dom Phillips: o parágrafo saiu do texto por decisão do Alberto, em 27/12/2026. As fontes R52 a R52d, R57 e R57b ficam aqui só como registro.
 - A lista de fontes do texto não tem as páginas que podem descrever o lugar.
 
 ## 6. Ficou sem conferir

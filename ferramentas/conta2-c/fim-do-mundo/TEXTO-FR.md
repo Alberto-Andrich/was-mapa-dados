@@ -120,8 +120,6 @@ Ce chapitre n’a ni carte, ni distance, ni photo. C’est voulu.
 
 Dans la vallée du Javari, dans l’État d’Amazonas, vivent les Kanamari, les Marubo, les Matis, les Matsés, les Kulina Pano, les Korubo, les Tsohom-dyapa et des groupes qui refusent le contact. Beaucoup de ces derniers ont subi des massacres. Le contact officiel avec les Matis date de 1975 ou de 1976, selon les sources. Entre juin 1981 et juin 1982, deux épidémies de grippe ont tué environ 48 d’entre eux. En 1983, sur 135 personnes, il en restait 87. Depuis 1987, la politique du Brésil est de ne pas aller chercher ceux qui ne veulent pas être trouvés.
 
-L’indigéniste Bruno Pereira et le journaliste britannique Dom Phillips ont été tués dans la région le 5 juin 2022. La justice a renvoyé devant un jury populaire deux hommes accusés d’être les exécutants du crime et, en juin 2026, l’homme accusé d’en être le commanditaire, qui pouvait encore faire appel. Nous n’avons pas trouvé de date fixée pour le procès. Il existe un enregistrement de Bruno, de 2019, lors d’une expédition, où il chante en kanamari. Le chant parle d’un oiseau qui appelle ses petits pour manger. Après la mort de Bruno, les Kanamari ont chanté le même chant.
-
 L’île de North Sentinel, en Inde, est une réserve tribale. La loi qui protège son peuple date de 1956. En 1880, un officier britannique avait emmené de force un couple âgé et quatre enfants. L’homme et la femme sont tombés malades et sont morts. En janvier 1991, il y a eu une rencontre pacifique : l’équipe de l’anthropologue Madhumala Chattopadhyay a lâché des noix de coco dans l’eau, et des habitants sont entrés dans la mer pour les prendre. Les visites ont encore duré quelques années. Puis l’Inde a décidé d’arrêter, et aujourd’hui la règle est de ne pas entrer en contact.
 
 Ces peuples vivent à notre époque et ont déjà donné leur réponse. Une grippe venue de chez nous peut tuer un village entier.
@@ -369,10 +367,6 @@ Adresses ouvertes et vérifiées le 27 décembre 2026.
 - [Gouvernement britannique, risques régionaux en Chine](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
 
 **Chapitre 6**
-- [MPF, l’homme accusé d’être le commanditaire renvoyé devant un jury](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular)
-- [MPF, le TRF1 transfère à Manaus le procès des deux accusés de l’exécution](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am)
-- [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)
-- [Agência Pública, hommage des Kanamari](https://apublica.org/?p=102269)
 - [Gouvernement de l’Inde, Sentinelles](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
 - [Gouvernement fédéral du Brésil, entrée en terre indigène](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
 

@@ -120,8 +120,6 @@ Este capítulo no tiene mapa, distancias ni fotos. Es a propósito.
 
 En el Valle del Javari, en el estado de Amazonas, viven los kanamari, marubo, matis, matsés, kulina pano, korubo, tsohom-dyapa y grupos que rechazan el contacto. Muchos de estos últimos sufrieron masacres. El contacto oficial de los matis es de 1975 o 1976, según la fuente. Entre junio de 1981 y junio de 1982, dos brotes de gripe mataron a unos 48 de ellos. En 1983, de 135 personas, quedaban 87. Desde 1987, la política de Brasil es no ir en busca de quien no quiere que lo encuentren.
 
-El indigenista Bruno Pereira y el periodista británico Dom Phillips fueron asesinados en la región el 5 de junio de 2022. La Justicia envió a juicio con jurado a dos acusados de ejecutar el crimen y, en junio de 2026, al acusado de haberlo ordenado, que todavía podía recurrir. No encontramos fecha fijada para el juicio. Hay una grabación de Bruno, de 2019, en una expedición, cantando en kanamari. El canto habla de un ave que llama a sus crías a comer. Tras la muerte de Bruno, los kanamari cantaron la misma canción.
-
 La isla Sentinel del Norte, en la India, es reserva tribal. La ley que protege a su pueblo es de 1956. En 1880, un oficial británico se había llevado de allí, a la fuerza, a una pareja de ancianos y a cuatro niños. La pareja enfermó y murió. En enero de 1991 hubo un encuentro pacífico: el equipo de la antropóloga Madhumala Chattopadhyay soltó cocos en el agua, y los habitantes entraron en el mar a recogerlos. Las visitas duraron algunos años más. Después, la India decidió ponerles fin, y hoy la norma es no establecer contacto.
 
 Estos pueblos viven en nuestro tiempo y ya dieron su respuesta. Una gripe nuestra puede matar a una aldea entera.
@@ -369,10 +367,6 @@ Enlaces abiertos y comprobados el 27 de diciembre de 2026.
 - [Gobierno británico, riesgos regionales en China](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
 
 **Capítulo 6**
-- [MPF, el acusado de haber ordenado el crimen va a juicio con jurado](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular)
-- [MPF, el TRF1 lleva a Manaos el juicio de los dos acusados de ejecutarlo](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am)
-- [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)
-- [Agência Pública, homenaje de los kanamari](https://apublica.org/?p=102269)
 - [Gobierno de la India, sentineleses](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
 - [Gobierno federal de Brasil, ingreso en tierra indígena](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
 

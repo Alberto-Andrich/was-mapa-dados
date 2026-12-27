@@ -120,8 +120,6 @@ Este capítulo não tem mapa, distância nem foto. É de propósito.
 
 No Vale do Javari, no Amazonas, vivem Kanamari, Marubo, Matis, Matsés, Kulina Pano, Korubo, Tsohom-dyapa e grupos que recusam o contato. Muitos destes últimos sofreram massacres. O contato oficial dos Matis é de 1975 ou 1976, conforme a fonte. Entre junho de 1981 e junho de 1982, duas gripes mataram cerca de 48 deles. Em 1983, de 135 pessoas, restavam 87. Desde 1987, a política do Brasil é não ir atrás de quem não quer ser encontrado.
 
-O indigenista Bruno Pereira e o jornalista britânico Dom Phillips foram mortos na região em 5 de junho de 2022. A Justiça mandou a júri dois acusados de executar o crime e, em junho de 2026, o acusado de ser o mandante, que ainda podia recorrer. Não encontramos data marcada para o julgamento. Há um registro de Bruno, de 2019, numa expedição, cantando em kanamari. O canto fala de uma ave que chama os filhotes para comer. Depois da morte dele, os Kanamari cantaram a mesma música.
-
 A ilha Sentinela do Norte, na Índia, é reserva tribal. A lei que protege seu povo é de 1956. Em 1880, um oficial britânico tinha levado dali, à força, um casal idoso e quatro crianças. O casal adoeceu e morreu. Em janeiro de 1991 houve um encontro pacífico: a equipe da antropóloga Madhumala Chattopadhyay soltou cocos na água, e moradores entraram no mar para pegá-los. As visitas ainda duraram alguns anos. Depois, a Índia decidiu parar, e hoje a regra é não fazer contato.
 
 Esses povos vivem no nosso tempo e já deram a sua resposta. Uma gripe nossa pode matar uma aldeia inteira.
@@ -369,10 +367,6 @@ Endereços abertos e conferidos em 27 de dezembro de 2026.
 - [Governo britânico, riscos regionais na China](https://www.gov.uk/foreign-travel-advice/china/regional-risks)
 
 **Capítulo 6**
-- [MPF, o acusado de ser o mandante vai a júri](https://www.mpf.mp.br/o-mpf/unidades/pr-am/noticias/caso-bruno-e-dom-justica-federal-acolhe-pedido-do-mpf-e-leva-2018colombia2019-a-juri-popular)
-- [MPF, TRF1 leva o júri dos dois acusados de executar para Manaus](https://www.mpf.mp.br/o-mpf/unidades/prr1/noticias/trf1-acolhe-pedido-do-mpf-e-transfere-julgamento-dos-executores-de-bruno-pereira-e-dom-phillips-para-manaus-am)
-- [UFRJ, Arte & Ensaios, Julie Brasil](https://revistas.ufrj.br/index.php/ae/article/download/72902/47202)
-- [Agência Pública, homenagem dos Kanamari](https://apublica.org/?p=102269)
 - [Governo da Índia, Sentineleses](https://pib.gov.in/PressReleasePage.aspx?PRID=1562728)
 - [Governo federal, ingresso em terra indígena](https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena)
 

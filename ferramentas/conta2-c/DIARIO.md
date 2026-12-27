@@ -124,3 +124,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 15h02: gera.py rodado fora do repositório nas quatro línguas: 36 peças, nada passa da tela.
 - **Pedidos para a Conta 1** (27/12 15h02): gera.py, linha 82, o "a" fixo entre dois números; links de povos isolados nos arquivos e no histórico. Ver RETORNO-5.md.
 - 27/12 15h02: RETORNO-5.md escrito. PROMPT-2 terminado. Parado até o Alberto mandar.
+- 27/12 15h30: por ordem do Alberto, o parágrafo sobre Bruno Pereira e Dom Phillips saiu do capítulo 6, nas quatro línguas, com as quatro fontes dele. Respostas dele no item 5 do RETORNO-5.md. Parado de novo.
