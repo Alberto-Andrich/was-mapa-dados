@@ -1,0 +1,15 @@
+{
+  "_leia": "true mostra o programa, false esconde. Depois rode: python3 -B gerar.py",
+  "crossroads": true,
+  "lives": true,
+  "embaixadores": true,
+  "expedicoes-oficiais": true,
+  "expedicoes-parceiras": true,
+  "bases": false,
+  "history": true,
+  "culture": true,
+  "escola": true,
+  "science": true,
+  "aventura-segura": true,
+  "conservation": true
+}

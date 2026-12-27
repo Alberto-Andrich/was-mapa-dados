@@ -1009,3 +1009,12 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 27/12 · Destinos · Cratera de Batagaika · /destinations/batagaika-crater · alimenta: mapa, quando ir, busca, categorias, alerta
 - 27/12 · Destinos · Oymyakon · /destinations/oymyakon · alimenta: mapa, quando ir, busca, categorias, alerta
 - 27/12/2026 · Mapa da aventura, globo, linha do tempo e guia · A descoberta da Terra de Francisco José (rota) · /destinations/franz-josef-land · alimenta: mapa, globo, linha do tempo
+- 27/12 · Grandes exploradores · Karl Weyprecht · /explorers/karl-weyprecht · alimenta: mapa da WAS, categorias (Polos, Ciência), guia da Terra de Francisco José; falta: Neste dia, linha do tempo, ligações, livros
+- 27/12 · Tribunal da História · None · /court-of-history/who-found-the-source-of-the-nile · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/scott-south-pole-error-or-bad-luck · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/who-discovered-machu-picchu · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/darwin-or-wallace-evolution · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/first-around-the-world-elcano-or-enrique · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/piri-reis-map-antarctica · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/did-bartolomeu-de-gusmao-fly-1709 · alimenta: página de entrada, home; falta: ligações de volta
+- 27/12 · Tribunal da História · None · /court-of-history/did-maestri-climb-cerro-torre-1959 · alimenta: página de entrada, home; falta: ligações de volta

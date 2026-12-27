@@ -1,0 +1,64 @@
+/* o-que-fazemos 1.0.0 (27/12/2026): página "O que fazemos" em cinco verbos (#was-verbos). Só HTML e CSS, sem script. O texto vem no embed (ferramentas/o-que-fazemos-verbos-2026-12-27/html-*.html). Escuro é o padrão; claro por html[data-tema="claro"]. Nunca editar: fazer versão nova. */
+#was-verbos{--v-fundo:#000;--v-tx:#fff;--v-tx2:#d3d6da;--v-tx3:#b4bac2;--v-linha:#3a4049;--v-risco:#e5484d;--v-et:#ffd58a;--v-etb:#8a6a2a;--v-caixa:#171b21;--v-foco:#ffb4ab;box-sizing:border-box;width:100%;margin:0;padding:56px 0 64px;background:var(--v-fundo);color:var(--v-tx);font-family:Lato,"Open Sans",system-ui,sans-serif;font-size:18px;line-height:1.55;text-align:left}
+html[data-tema="claro"] #was-verbos{--v-fundo:#f7f5f0;--v-tx:#1a1d21;--v-tx2:#3c444f;--v-tx3:#4a5361;--v-linha:#cfc9bc;--v-risco:#b90000;--v-et:#6b4700;--v-etb:#b08d4a;--v-caixa:#fff;--v-foco:#7a0d0d}
+#was-verbos *{box-sizing:border-box}
+#was-verbos .wv{max-width:1200px;margin:0 auto;padding:0 32px}
+#was-verbos :is(h2,h3,p,ul,li,dl,dt,dd){margin:0;padding:0;border:0;color:inherit;text-align:left;text-transform:none;letter-spacing:0;background:none}
+#was-verbos ul{list-style:none}
+#was-verbos a{color:var(--v-tx)!important;text-decoration:none}
+#was-verbos :is(a,summary):focus-visible{outline:3px solid var(--v-foco);outline-offset:3px;border-radius:2px}
+#was-verbos .wv-abre{max-width:900px;font-size:24px;line-height:1.5;font-weight:400;text-wrap:pretty}
+#was-verbos .wv-ind{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
+#was-verbos .wv-ind a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 18px 6px 12px;border:1px solid var(--v-linha);border-radius:5px;font:600 16px/1.2 Montserrat,system-ui,sans-serif}
+#was-verbos .wv-ind i{width:26px;height:26px}
+/* ícones de linha desenhados para esta página (64 x 64) */
+#was-verbos i{display:block;flex:none;background:var(--v-risco);-webkit-mask:var(--v-i) 50% 50%/contain no-repeat;mask:var(--v-i) 50% 50%/contain no-repeat}
+#was-verbos .wv-i-encontrar{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 12h32v22H23l-9 8v-8H8z'/%3E%3Cpath d='M47 24h9v21h-6v8l-9-8H29v-5'/%3E%3C/svg%3E")}
+#was-verbos .wv-i-explorar{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 54 25 20l12 20 6-9 16 23z'/%3E%3Cpath d='M25 20V7l11 4.5-11 4.5'/%3E%3C/svg%3E")}
+#was-verbos .wv-i-conhecer{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 17c-6-5-14-6-25-6v38c11 0 19 1 25 6 6-5 14-6 25-6V11c-11 0-19 1-25 6z'/%3E%3Cpath d='M32 17v38'/%3E%3C/svg%3E")}
+#was-verbos .wv-i-ensinar{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 11h50v31H7z'/%3E%3Cpath d='M22 42l-7 14M42 42l7 14M32 11V6'/%3E%3Cpath d='M17 33l9-12 7 9 4-5 9 8'/%3E%3C/svg%3E")}
+#was-verbos .wv-i-cuidar{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 40V21'/%3E%3Cpath d='M32 25c0-9-6-14-16-14 0 9 6 14 16 14z'/%3E%3Cpath d='M32 31c0-7 5-12 14-12 0 8-5 12-14 12z'/%3E%3Cpath d='M7 39c2 11 12 17 25 17s23-6 25-17'/%3E%3C/svg%3E")}
+#was-verbos .wv-i-aviso{--v-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M32 8 5 55h54z'/%3E%3Cpath d='M32 25v14M32 46.5v.5'/%3E%3C/svg%3E")}
+#was-verbos .wv-b{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:0 64px;margin-top:56px;padding-top:44px;border-top:1px solid var(--v-linha);scroll-margin-top:110px}
+#was-verbos .wv-q{display:flex;align-items:center;gap:18px}
+#was-verbos .wv-q span{flex:none;display:grid;place-items:center;width:72px;height:72px;background:#b90000}
+#was-verbos .wv-q i{width:46px;height:46px;background:#fff}
+#was-verbos h2{font:600 34px/1.15 Montserrat,system-ui,sans-serif;overflow-wrap:anywhere}
+#was-verbos .wv-d{margin-top:20px;color:var(--v-tx2);font-size:18px;text-wrap:pretty}
+#was-verbos .wv-p{padding:0 0 26px}
+#was-verbos .wv-p+.wv-p{padding-top:26px;border-top:1px solid var(--v-linha)}
+#was-verbos .wv-p:last-child{padding-bottom:0}
+#was-verbos .wv-t{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+#was-verbos h3{font:600 23px/1.3 Montserrat,system-ui,sans-serif}
+#was-verbos h3 small{margin-left:4px;color:var(--v-tx3);font-size:16px;font-weight:500}
+#was-verbos .wv-e{padding:3px 10px;border:1px solid var(--v-etb);border-radius:4px;color:var(--v-et);font:600 14px/1.4 Montserrat,system-ui,sans-serif;white-space:nowrap}
+#was-verbos .wv-f{margin-top:8px;max-width:680px;font-size:19px;text-wrap:pretty}
+#was-verbos .wv-g{margin-top:4px;max-width:680px;color:var(--v-tx2);font-size:17px;text-wrap:pretty}
+#was-verbos .wv-l{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:8px}
+#was-verbos .wv-l a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0;font:600 16px/1.6 Montserrat,system-ui,sans-serif;text-decoration:underline;text-decoration-color:var(--v-risco);text-decoration-thickness:2px;text-underline-offset:6px}
+#was-verbos .wv-a{display:flex;align-items:flex-start;gap:14px;max-width:680px;margin-top:16px;padding:16px 18px;border:1px solid var(--v-risco);border-radius:5px;background:var(--v-caixa);font-size:17px;font-weight:700;line-height:1.5}
+#was-verbos .wv-a i{width:28px;height:28px;margin-top:-1px}
+#was-verbos details{max-width:680px;margin-top:8px}
+#was-verbos summary{display:flex;align-items:center;gap:10px;width:-moz-fit-content;width:fit-content;min-height:44px;cursor:pointer;list-style:none;font:600 16px/1.35 Montserrat,system-ui,sans-serif}
+#was-verbos summary::-webkit-details-marker{display:none}
+#was-verbos summary::before{content:"";flex:none;width:9px;height:9px;margin:0 4px 0 2px;border:solid var(--v-risco);border-width:0 3px 3px 0;transform:rotate(-45deg)}
+#was-verbos details[open]>summary::before{transform:translateY(-3px) rotate(45deg)}
+#was-verbos details dl{padding:4px 0 8px 25px;color:var(--v-tx2);font-size:17px}
+#was-verbos details dt{margin-top:14px;color:var(--v-tx);font-weight:700}
+#was-verbos details dl>dd:first-child{margin-top:4px}
+#was-verbos .wv-n{margin-top:48px;padding-top:22px;border-top:1px solid var(--v-linha);color:var(--v-tx3);font-size:16px}
+@media (hover:hover){#was-verbos .wv-ind a:hover{border-color:var(--v-risco)}#was-verbos .wv-l a:hover{text-decoration-thickness:4px}}
+@media (max-width:991px){#was-verbos{padding:44px 0 52px}#was-verbos .wv-b{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:44px;padding-top:36px}#was-verbos .wv-d{margin-top:14px;max-width:680px}#was-verbos .wv-q span{width:64px;height:64px}#was-verbos .wv-q i{width:42px;height:42px}}
+@media (max-width:767px){#was-verbos{padding:32px 0 40px}#was-verbos .wv{padding:0 20px}#was-verbos .wv-abre{font-size:20px}#was-verbos .wv-ind{gap:8px;margin-top:22px}#was-verbos .wv-ind a{padding:6px 14px 6px 10px;font-size:15px}#was-verbos h2{font-size:28px}#was-verbos h3{font-size:21px}#was-verbos .wv-q{gap:14px}#was-verbos .wv-q span{width:56px;height:56px}#was-verbos .wv-q i{width:36px;height:36px}#was-verbos .wv-f{font-size:18px}#was-verbos .wv-l{gap:0 22px}#was-verbos details dl{padding-left:0}}
+@media (forced-colors:active){#was-verbos .wv-q span{border:2px solid CanvasText}#was-verbos i{forced-color-adjust:none;background:CanvasText}}
+@media print{#was-verbos .wv-ind{display:none}}
+/* no claro, o tema automático do portal troca cores sozinho: estas ficam */
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos{background-color:var(--v-fundo)!important}
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos :is(.wv,.wv-b,.wv-p,.wv-b>div){background:none!important}
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos :is(.wv-d,.wv-g,dd){color:var(--v-tx2)!important}
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos :is(h3 small,.wv-n){color:var(--v-tx3)!important}
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos .wv-e{color:var(--v-et)!important;border-color:var(--v-etb)!important}
+html[data-tema="claro"]:not(#v_a):not(#v_b):not(#v_c) #was-verbos :is(.wv-abre,h2,h3,.wv-f,.wv-a,dt,summary){color:var(--v-tx)!important}
+/* um só embed com as 4 línguas (html-4-linguas.html): mostra a da página */
+#was-verbos .wv-4{display:none}
+html:lang(pt) #was-verbos .wv-pt,html:lang(en) #was-verbos .wv-en,html:lang(es) #was-verbos .wv-es,html:lang(fr) #was-verbos .wv-fr{display:block}
