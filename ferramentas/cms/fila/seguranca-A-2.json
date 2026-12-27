@@ -1,0 +1,966 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Avisos de segurança relidos em 27/12/2026 (ferramentas/seguranca-2026-12-27/LEIA.md). Gravar com trava-e-grava.sh: teste, confere_trava.py e só com PODE GRAVAR. Depois, publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b2d5d5a6c83cbee27e502ed",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ayutthaya-and-sukhothai",
+   "lingua": "pt",
+   "base": "gravar-lote-02-2026-12-25-171744.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "96d061c6c42913628cf11ba266153aa39578c5175bf3634cf5ac114061e35f68",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O Canadá pede para evitar toda viagem a essa faixa de 20 km, e a Austrália diz para não viajar a até 50 km da fronteira.",
+     "depois": "O Canadá e a Austrália vão além: não viaje a até 50 km da fronteira com o Camboja. O Canadá também manda evitar toda viagem a Yala, Pattani, Narathiwat e ao sul de Songkhla."
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502ed",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ayutthaya-and-sukhothai",
+   "lingua": "en",
+   "base": "gravar-lote-02-2026-12-25-171744.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "6cc74a30ccfbaa826afd40d60f89b0828a12771b72073a6189e6ca652e283a4d",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Canada says to avoid all travel to that 20 km strip, and Australia says do not travel within 50 km of the border.",
+     "depois": "Canada and Australia go further: do not travel within 50 km of the Cambodian border. Canada also says to avoid all travel to Yala, Pattani, Narathiwat and southern Songkhla."
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502ed",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ayutthaya-and-sukhothai",
+   "lingua": "es",
+   "base": "gravar-lote-02-2026-12-25-171744.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "ea979b85c9538baf2ccb6265af0a78ea3711f143a62ffa036f58bd31269f3aa4",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Canadá pide evitar todo viaje a esa franja de 20 km, y Australia dice que no se viaje a menos de 50 km de la frontera.",
+     "depois": "Canadá y Australia van más lejos: no viajes a menos de 50 km de la frontera con Camboya. Canadá también pide evitar todo viaje a Yala, Pattani, Narathiwat y el sur de Songkhla."
+    }
+   ]
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502ed",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ayutthaya-and-sukhothai",
+   "lingua": "fr",
+   "base": "gravar-lote-02-2026-12-25-171744.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "1e0ce54f2bb8ea3ede887cd6f21ec30c38c068fcd67dd5d88dc864201972baa8",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le Canada demande d’éviter tout voyage dans cette bande de 20 km, et l’Australie dit de ne pas voyager à moins de 50 km de la frontière.",
+     "depois": "Le Canada et l’Australie vont plus loin : ne voyagez pas à moins de 50 km de la frontière cambodgienne. Le Canada demande aussi d’éviter tout voyage à Yala, Pattani, Narathiwat et dans le sud de Songkhla."
+    }
+   ]
+  },
+  {
+   "id": "6b2bc2708e9f40aed2859356",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "khao-sok-national-park",
+   "lingua": "pt",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "5ddd14bec2ec63c19d029418cddbbd8b98fb983adc7b429e99a5dfc85df19c30",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O Reino Unido desaconselha essas áreas para viagens não essenciais. Khao Sok fica longe de todas elas.",
+     "depois": "O Reino Unido desaconselha viagens não essenciais a essas três províncias, a quatro distritos do sul de Songkhla e a até 20 km da fronteira com o Camboja. O Canadá e a Austrália dizem para não viajar a até 50 km dela. Khao Sok fica longe de todas essas áreas. Antes de ir, leia o aviso do seu governo."
+    },
+    {
+     "antes": "Use colete no barco e não nade sozinho no lago. Há troncos submersos.",
+     "depois": "Use colete no barco e não nade sozinho no lago. Há troncos submersos. Emergência: ambulância 1669, polícia 191, polícia turística 1155."
+    }
+   ]
+  },
+  {
+   "id": "6b2bc2708e9f40aed2859356",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "khao-sok-national-park",
+   "lingua": "en",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "7c6ebcca8c8f9a0f3ce27646e08ea5b09892c4374c107f3f70b901bf25e233e6",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The United Kingdom advises against all but essential travel to those areas. Khao Sok is far from all of them.",
+     "depois": "The United Kingdom advises against all but essential travel to those three provinces, to four districts in southern Songkhla and to within 20 km of the Cambodian border. Canada and Australia say do not travel within 50 km of it. Khao Sok is far from all of these areas. Before you go, read your own government’s advice."
+    },
+    {
+     "antes": "Wear a life jacket on the boat and do not swim alone in the lake. There are sunken tree trunks.",
+     "depois": "Wear a life jacket on the boat and do not swim alone in the lake. There are sunken tree trunks. Emergency: ambulance 1669, police 191, tourist police 1155."
+    }
+   ]
+  },
+  {
+   "id": "6b2bc2708e9f40aed2859356",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "khao-sok-national-park",
+   "lingua": "es",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "979a3b4ae5f674d99b179a4ef25c566b59e94cb165c18d16e905a295501410b2",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El Reino Unido desaconseja esas zonas salvo viajes esenciales. Khao Sok está lejos de todas ellas.",
+     "depois": "El Reino Unido desaconseja los viajes no esenciales a esas tres provincias, a cuatro distritos del sur de Songkhla y a menos de 20 km de la frontera con Camboya. Canadá y Australia dicen que no se viaje a menos de 50 km de ella. Khao Sok está lejos de todas esas zonas. Antes de ir, lea el aviso de su gobierno."
+    },
+    {
+     "antes": "Use chaleco en la barca y no nade solo en el lago. Hay troncos sumergidos.",
+     "depois": "Use chaleco en la barca y no nade solo en el lago. Hay troncos sumergidos. Emergencias: ambulancia 1669, policía 191, policía turística 1155."
+    }
+   ]
+  },
+  {
+   "id": "6b2bc2708e9f40aed2859356",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "khao-sok-national-park",
+   "lingua": "fr",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "2b568355f780c221af8f36c40ef487a838cb6fc71fe2defde5421ec8b676dd5d",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le Royaume-Uni y déconseille tout voyage non essentiel. Khao Sok est loin de toutes ces zones.",
+     "depois": "Le Royaume-Uni déconseille tout voyage non essentiel dans ces trois provinces, dans quatre districts du sud de Songkhla et à moins de 20 km de la frontière cambodgienne. Le Canada et l’Australie disent de ne pas voyager à moins de 50 km de celle-ci. Khao Sok est loin de toutes ces zones. Avant de partir, lisez l’avis de votre gouvernement."
+    },
+    {
+     "antes": "Portez un gilet dans le bateau et ne nagez pas seul dans le lac. Il y a des troncs sous l’eau.",
+     "depois": "Portez un gilet dans le bateau et ne nagez pas seul dans le lac. Il y a des troncs sous l’eau. Urgences : ambulance 1669, police 191, police touristique 1155."
+    }
+   ]
+  },
+  {
+   "id": "6b26b05f133446bab7c3ffa5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "volunteer-point",
+   "lingua": "pt",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "acdfe511157fcd83cd38ab64d749a8fc614f1dac7502c9bce378bba490352d77",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "As ilhas foram declaradas livres de minas terrestres em 14 de novembro de 2020; mesmo assim, não mexa em objetos estranhos trazidos pelo mar.",
+     "depois": "As ilhas foram declaradas livres de minas terrestres em 14 de novembro de 2020. Mesmo assim, ainda pode haver munição da guerra de 1982, às vezes nas praias. Não toque nem chegue perto de objeto suspeito: afaste-se, marque o lugar se for seguro e ligue 999 de longe."
+    }
+   ]
+  },
+  {
+   "id": "6b26b05f133446bab7c3ffa5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "volunteer-point",
+   "lingua": "en",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "942ae279608819da09bd5988325d00f008831b843ff84cba6c7e5273020e412e",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The islands were declared free of landmines on 14 November 2020; even so, do not handle strange objects washed up by the sea.",
+     "depois": "The islands were declared free of landmines on 14 November 2020. Even so, unexploded weapons from the 1982 war can still turn up, sometimes on beaches. Do not touch or go near a suspicious object: move away, mark the spot if it is safe, and call 999 from a safe distance."
+    }
+   ]
+  },
+  {
+   "id": "6b26b05f133446bab7c3ffa5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "volunteer-point",
+   "lingua": "es",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "48aedbe600e72f68f43f8a8991fdd10c721dd0ea17a31d156456e1ac830c2e27",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Las islas fueron declaradas libres de minas terrestres el 14 de noviembre de 2020; aun así, no toque objetos extraños traídos por el mar.",
+     "depois": "Las islas fueron declaradas libres de minas terrestres el 14 de noviembre de 2020. Aun así, todavía puede haber munición de la guerra de 1982, a veces en las playas. No toque ni se acerque a un objeto sospechoso: aléjese, marque el lugar si es seguro y llame al 999 desde lejos."
+    }
+   ]
+  },
+  {
+   "id": "6b26b05f133446bab7c3ffa5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "volunteer-point",
+   "lingua": "fr",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "8137c96ca0c04479e388ba58727592641b7c72dce7bee8342c4ce928f5bfd502",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Les îles ont été déclarées libres de mines terrestres le 14 novembre 2020 ; ne manipulez pas pour autant les objets étranges rejetés par la mer.",
+     "depois": "Les îles ont été déclarées libres de mines terrestres le 14 novembre 2020. Il peut pourtant rester des munitions de la guerre de 1982, parfois sur les plages. Ne touchez pas un objet suspect et ne vous en approchez pas : éloignez-vous, marquez l’endroit si c’est sans danger et appelez le 999 à bonne distance."
+    }
+   ]
+  },
+  {
+   "id": "6b26b2a26db181f2333433e2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "grytviken",
+   "lingua": "pt",
+   "base": "icones-frios-leitura-1447.json.gz",
+   "antes_sha256": {
+    "corpo": "22b52b3236d434fdf02a40980333e7cd776a1d3b8148b711ee539f8abe3685b1",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "É proibido entrar ou chegar a menos de 200 m das outras estações baleeiras abandonadas sem autorização.",
+     "depois": "É proibido entrar ou chegar a menos de 200 m das outras estações baleeiras abandonadas sem autorização. Em Grytviken, não use o píer Harpon, em frente ao museu, não suba nos navios encalhados e fique longe dos tanques de óleo quando houver vento forte. Pode haver munição da guerra de 1982 e de treinos militares: não toque nem chegue perto, marque o lugar se for seguro e avise o representante do governo (Government Officer), em King Edward Point."
+    }
+   ]
+  },
+  {
+   "id": "6b26b2a26db181f2333433e2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "grytviken",
+   "lingua": "en",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "9d3ccf33391651c85b773857474c01ac4bd00efc535aca811a976f83007b81b7",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Entering or approaching within 200 m of the other abandoned whaling stations is prohibited without authorisation.",
+     "depois": "Entering or approaching within 200 m of the other abandoned whaling stations is prohibited without authorisation. At Grytviken, do not use the Harpon jetty in front of the museum, do not climb on the wrecked ships, and keep away from the oil tanks in high winds. There may be ordnance left from the 1982 war and from military training: do not touch it or go near it, mark the spot if it is safe, and tell the Government Officer at King Edward Point."
+    }
+   ]
+  },
+  {
+   "id": "6b26b2a26db181f2333433e2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "grytviken",
+   "lingua": "es",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "c1c1c900689377ef71469c89319e172b0975fdfc98a414751c506f08e22e1b44",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Está prohibido entrar o acercarse a menos de 200 m de las otras estaciones balleneras abandonadas sin autorización.",
+     "depois": "Está prohibido entrar o acercarse a menos de 200 m de las otras estaciones balleneras abandonadas sin autorización. En Grytviken, no use el muelle Harpon, frente al museo, no suba a los barcos varados y aléjese de los tanques de aceite con viento fuerte. Puede haber munición de la guerra de 1982 y de entrenamientos militares: no la toque ni se acerque, marque el lugar si es seguro y avise al representante del gobierno (Government Officer), en King Edward Point."
+    }
+   ]
+  },
+  {
+   "id": "6b26b2a26db181f2333433e2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "grytviken",
+   "lingua": "fr",
+   "base": "gravar-lote-05-2026-12-27-060232.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "4b4704aa5446a8b3a3ed870e0b07d0b955564ce651cbcdc7b9180f2588056936",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Il est interdit d’entrer dans les autres stations baleinières abandonnées ou de s’en approcher à moins de 200 m sans autorisation.",
+     "depois": "Il est interdit d’entrer dans les autres stations baleinières abandonnées ou de s’en approcher à moins de 200 m sans autorisation. À Grytviken, n’utilisez pas la jetée Harpon, devant le musée, ne montez pas sur les navires échoués et restez loin des cuves d’huile par vent fort. Il peut rester des munitions de la guerre de 1982 et d’exercices militaires : n’y touchez pas et ne vous en approchez pas, marquez l’endroit si c’est sans danger et prévenez le représentant du gouvernement (Government Officer), à King Edward Point."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "base": "hunza-neve-2026-12-25-2329.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "8ee86927db7d71a80ff6cb98cdd1dbeb6ca99df5316c65f098fdb561d10e40ee",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O serviço de meteorologia do Paquistão (PMD) avisou de neve até 27 de dezembro, com risco de deslizamento e avalanche na região, e pediu para evitar viagens desnecessárias. Veja a previsão,",
+     "depois": "No fim de dezembro, o serviço de meteorologia do Paquistão (PMD) avisou de neve na região, com risco de deslizamento e avalanche, e pediu para evitar viagens desnecessárias. Isso pode se repetir durante todo o inverno. Veja a previsão no dia,"
+    },
+    {
+     "antes": "Não use esse trecho, nem de ônibus noturno.",
+     "depois": "Não use esse trecho, nem de ônibus noturno. O Reino Unido avisa que já houve deslizamentos também em todos os outros trechos ao norte de Battagram, até a fronteira com a China, e pede para não viajar à noite."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "base": "hunza-neve-2026-12-25-2329.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "ac06a0876f0a510c86e76687057c93f5b1409f6ea0195cf7cc4290df9c546563",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Pakistan’s weather service (PMD) warned of snow until 27 December, with a risk of landslides and avalanches in the region, and asked people to avoid unnecessary travel. Check the forecast,",
+     "depois": "In late December, Pakistan’s weather service (PMD) warned of snow in the region, with a risk of landslides and avalanches, and asked people to avoid unnecessary travel. This can happen again at any time in winter. Check the forecast on the day,"
+    },
+    {
+     "antes": "Do not use this stretch, not even on a night bus.",
+     "depois": "Do not use this stretch, not even on a night bus. The United Kingdom warns that landslides have also hit every other section north of Battagram, up to the Chinese border, and says to avoid travelling at night."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "base": "hunza-neve-2026-12-25-2329.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "5e1b194f74d7b879883f847aecee7828e0aa072ab2f9359dbc92544445ba4772",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El servicio meteorológico de Pakistán (PMD) avisó de nieve hasta el 27 de diciembre, con riesgo de desprendimientos y aludes en la región, y pidió evitar viajes innecesarios. Mira el pronóstico,",
+     "depois": "A finales de diciembre, el servicio meteorológico de Pakistán (PMD) avisó de nieve en la región, con riesgo de desprendimientos y aludes, y pidió evitar viajes innecesarios. Puede repetirse durante todo el invierno. Mira el pronóstico ese mismo día,"
+    },
+    {
+     "antes": "No uses ese tramo, ni en autobús nocturno.",
+     "depois": "No uses ese tramo, ni en autobús nocturno. El Reino Unido avisa de que también ha habido desprendimientos en todos los demás tramos al norte de Battagram, hasta la frontera con China, y pide no viajar de noche."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "base": "hunza-neve-2026-12-25-2329.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "4740c686f35758a8bff36ea4b51f0ba8b2d80037326fca5eea98686e53fbef31",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le service météo du Pakistan (PMD) a annoncé de la neige jusqu’au 27 décembre, avec un risque de glissement et d’avalanche dans la région, et a demandé d’éviter les déplacements inutiles. Consultez les prévisions,",
+     "depois": "Fin décembre, le service météo du Pakistan (PMD) a annoncé de la neige dans la région, avec un risque de glissement et d’avalanche, et a demandé d’éviter les déplacements inutiles. Cela peut se reproduire tout l’hiver. Consultez les prévisions le jour même,"
+    },
+    {
+     "antes": "N’empruntez pas ce tronçon, pas même en bus de nuit.",
+     "depois": "N’empruntez pas ce tronçon, pas même en bus de nuit. Le Royaume-Uni prévient que des glissements ont aussi touché tous les autres tronçons au nord de Battagram, jusqu’à la frontière chinoise, et conseille de ne pas rouler de nuit."
+    }
+   ]
+  },
+  {
+   "id": "6b29cf952880e216cd01ea5b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kamchatka-volcanoes",
+   "lingua": "pt",
+   "base": "avisos-imp-1-2026-12-26-1349.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "81e085ea5c48058946aef831e4b9e49d71c19201fcaed0cfa679eaa34357010f",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A natureza está aberta; a viagem é que pede cautela.",
+     "depois": "Não viaje para Kamchatka agora."
+    },
+    {
+     "antes": "Até a conferência da WAS, em 21 de dezembro de 2026",
+     "depois": "Até a conferência da WAS, em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+     "depois": "Avisos conferidos pela WAS em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 19/11/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "nível 4 (29/12/2025), consultado em 21/12/2026",
+     "depois": "nível 4 (29/12/2025), consultado em 27/12/2026"
+    },
+    {
+     "antes": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 1/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Vulcões · Rússia · Ásia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Vulcões · Rússia · Ásia</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cf952880e216cd01ea5b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kamchatka-volcanoes",
+   "lingua": "en",
+   "base": "avisos-imp-1-2026-12-26-1349.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "14c2a545f72f766b592a6d63bc11f5d7cc9c2b08c951edae5ef33efccb1f945c",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Nature is open; it is the trip that calls for caution.",
+     "depois": "Do not travel to Kamchatka now."
+    },
+    {
+     "antes": "When WAS checked on 21 December 2026",
+     "depois": "When WAS checked on 27 December 2026"
+    },
+    {
+     "antes": "Advisories checked by WAS on 21 December 2026",
+     "depois": "Advisories checked by WAS on 27 December 2026"
+    },
+    {
+     "antes": "(updated 2/11/2026), checked on 21/12/2026",
+     "depois": "(updated 19/11/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "level 4 (29/12/2025), checked on 21/12/2026",
+     "depois": "level 4 (29/12/2025), checked on 27/12/2026"
+    },
+    {
+     "antes": "(updated 1/12/2026), checked on 21/12/2026",
+     "depois": "(updated 1/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Volcanoes · Russia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Volcanoes · Russia · Asia</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cf952880e216cd01ea5b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kamchatka-volcanoes",
+   "lingua": "es",
+   "base": "avisos-imp-1-2026-12-26-1349.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "fecd991d7b0e9dd94d28f33c74c0d6dfed3dae9eea1338ed38774662feb01373",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La naturaleza está abierta; es el viaje el que pide cautela.",
+     "depois": "No viaje a Kamchatka ahora."
+    },
+    {
+     "antes": "En la verificación de la WAS, el 21 de diciembre de 2026",
+     "depois": "En la verificación de la WAS, el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+     "depois": "Avisos verificados por la WAS el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 19/11/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+     "depois": "nivel 4 (29/12/2025), consultado el 27/12/2026"
+    },
+    {
+     "antes": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 1/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Volcanes · Rusia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Volcanes · Rusia · Asia</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29cf952880e216cd01ea5b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kamchatka-volcanoes",
+   "lingua": "fr",
+   "base": "avisos-imp-1-2026-12-26-1349.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "f3ba14d74737cf3aafa8f83eb45dacb9ae50e227da3c8b90c3c6fd2c9791f74e",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La nature est ouverte ; c’est le voyage qui demande de la prudence.",
+     "depois": "Ne vous rendez pas au Kamtchatka en ce moment."
+    },
+    {
+     "antes": "Lors de la vérification de la WAS, le 21 décembre 2026",
+     "depois": "Lors de la vérification de la WAS, le 27 décembre 2026"
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 21 décembre 2026",
+     "depois": "Avis vérifiés par la WAS le 27 décembre 2026"
+    },
+    {
+     "antes": "(mis à jour le 2/11/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "niveau 4 (29/12/2025), consulté le 21/12/2026",
+     "depois": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+    },
+    {
+     "antes": "(mis à jour le 1/12/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Volcans · Russie · Asie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Volcans · Russie · Asie</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bc7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kizhi-island-karelia",
+   "lingua": "pt",
+   "base": "seg-convites-2-1333.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b9fffc64a7cc66ecde08a489228786c2e36d4bfa134a26b72a9abc6908f08855",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A ilha está aberta; a viagem à Rússia é que pede cautela.",
+     "depois": "Não viaje para Kizhi, na Rússia, agora."
+    },
+    {
+     "antes": "Até a conferência da WAS, em 21 de dezembro de 2026",
+     "depois": "Até a conferência da WAS, em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+     "depois": "Avisos conferidos pela WAS em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 19/11/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "nível 4 (29/12/2025), consultado em 21/12/2026",
+     "depois": "nível 4 (29/12/2025), consultado em 27/12/2026"
+    },
+    {
+     "antes": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 1/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Ilha histórica · Rússia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Ilha histórica · Rússia · Europa</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bc7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kizhi-island-karelia",
+   "lingua": "en",
+   "base": "seg-convites-2-1333.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "8625a0a854369834e9c5708d164f428a9132a9b68961b8b190725ae7448bb549",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The island is open; it is travel to Russia that calls for caution.",
+     "depois": "Do not travel to Kizhi, in Russia, now."
+    },
+    {
+     "antes": "When WAS checked on 21 December 2026",
+     "depois": "When WAS checked on 27 December 2026"
+    },
+    {
+     "antes": "Advisories checked by WAS on 21 December 2026",
+     "depois": "Advisories checked by WAS on 27 December 2026"
+    },
+    {
+     "antes": "(updated 2/11/2026), checked on 21/12/2026",
+     "depois": "(updated 19/11/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "level 4 (29/12/2025), checked on 21/12/2026",
+     "depois": "level 4 (29/12/2025), checked on 27/12/2026"
+    },
+    {
+     "antes": "(updated 1/12/2026), checked on 21/12/2026",
+     "depois": "(updated 1/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · Historic island · Russia · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · Historic island · Russia · Europe</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bc7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kizhi-island-karelia",
+   "lingua": "es",
+   "base": "seg-convites-2-1333.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "9b44169e77f668d9bda3f01a67f9ed4fe6b0d1e1b47ea3dc64f3d5ef972f20a7",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La isla está abierta; es el viaje a Rusia el que pide cautela.",
+     "depois": "No viaje a Kizhi, en Rusia, ahora."
+    },
+    {
+     "antes": "En la verificación de la WAS, el 21 de diciembre de 2026",
+     "depois": "En la verificación de la WAS, el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+     "depois": "Avisos verificados por la WAS el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 19/11/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+     "depois": "nivel 4 (29/12/2025), consultado el 27/12/2026"
+    },
+    {
+     "antes": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 1/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Isla histórica · Rusia · Europa</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Isla histórica · Rusia · Europa</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bc7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kizhi-island-karelia",
+   "lingua": "fr",
+   "base": "seg-convites-2-1333.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "ed7c532963ce22834fbb04f0dad80f2955adcf8d46578ff05f72900dcbfd9460",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "L’île est ouverte ; c’est le voyage en Russie qui demande de la prudence.",
+     "depois": "Ne vous rendez pas à Kiji, en Russie, en ce moment."
+    },
+    {
+     "antes": "Lors de la vérification de la WAS, le 21 décembre 2026",
+     "depois": "Lors de la vérification de la WAS, le 27 décembre 2026"
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 21 décembre 2026",
+     "depois": "Avis vérifiés par la WAS le 27 décembre 2026"
+    },
+    {
+     "antes": "(mis à jour le 2/11/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "niveau 4 (29/12/2025), consulté le 21/12/2026",
+     "depois": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+    },
+    {
+     "antes": "(mis à jour le 1/12/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Île historique · Russie · Europe</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Île historique · Russie · Europe</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lena-pillars",
+   "lingua": "pt",
+   "base": "e89-pilares-de-lena-0128.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "c62975878baa8dfa5e75cb1a0f9512d06dc5891af8e91b1b47e2080067fbb479",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "O lugar é tranquilo; a viagem à Rússia é que pede cautela.",
+     "depois": "Não viaje para os Pilares de Lena, na Rússia, agora."
+    },
+    {
+     "antes": "Até a conferência da WAS, em 21 de dezembro de 2026",
+     "depois": "Até a conferência da WAS, em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+     "depois": "Avisos conferidos pela WAS em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 19/11/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "nível 4 (29/12/2025), consultado em 21/12/2026",
+     "depois": "nível 4 (29/12/2025), consultado em 27/12/2026"
+    },
+    {
+     "antes": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 1/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Rússia · Ásia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Parque nacional · Rússia · Ásia</div><div class=\"ds-note\"><strong>Não viaje para a Rússia agora.</strong> Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lena-pillars",
+   "lingua": "en",
+   "base": "e89-pilares-de-lena-0128.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "de99b957e81005b0080a86aec236fbac46dddc86f2fb19f58784916ea8709f70",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The place is peaceful; it is travel to Russia that calls for caution.",
+     "depois": "Do not travel to the Lena Pillars, in Russia, now."
+    },
+    {
+     "antes": "When WAS checked on 21 December 2026",
+     "depois": "When WAS checked on 27 December 2026"
+    },
+    {
+     "antes": "Advisories checked by WAS on 21 December 2026",
+     "depois": "Advisories checked by WAS on 27 December 2026"
+    },
+    {
+     "antes": "(updated 2/11/2026), checked on 21/12/2026",
+     "depois": "(updated 19/11/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "level 4 (29/12/2025), checked on 21/12/2026",
+     "depois": "level 4 (29/12/2025), checked on 27/12/2026"
+    },
+    {
+     "antes": "(updated 1/12/2026), checked on 21/12/2026",
+     "depois": "(updated 1/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Adventure Map · National park · Russia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Adventure Map · National park · Russia · Asia</div><div class=\"ds-note\"><strong>Do not travel to Russia now.</strong> The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lena-pillars",
+   "lingua": "es",
+   "base": "e89-pilares-de-lena-0128.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b3fda64cd2d0bcc83378768460adb87c807d1584fb7dc2a87149160a99005953",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El lugar es tranquilo; es el viaje a Rusia el que pide cautela.",
+     "depois": "No viaje a los Pilares del Lena, en Rusia, ahora."
+    },
+    {
+     "antes": "En la verificación de la WAS, el 21 de diciembre de 2026",
+     "depois": "En la verificación de la WAS, el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+     "depois": "Avisos verificados por la WAS el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 19/11/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+     "depois": "nivel 4 (29/12/2025), consultado el 27/12/2026"
+    },
+    {
+     "antes": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 1/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Rusia · Asia</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa de la aventura · Parque nacional · Rusia · Asia</div><div class=\"ds-note\"><strong>No viajes a Rusia ahora.</strong> Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación.</div>"
+    }
+   ]
+  },
+  {
+   "id": "6b29d081b40bf9bb8cece77f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lena-pillars",
+   "lingua": "fr",
+   "base": "e89-pilares-de-lena-0128.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "d16eb7b247a5b16ed3e1753201ee3f6c424794ed0cb6b0b81025fbd4b3e2159d",
+    "atualizado-em": "0e972c130b64f842f9fbc29c5633c6c597cc3f151ae0ff48dbd07f5808c4c24d"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le lieu est paisible ; c’est le voyage en Russie qui demande de la prudence.",
+     "depois": "Ne vous rendez pas aux colonnes de la Lena, en Russie, en ce moment."
+    },
+    {
+     "antes": "Lors de la vérification de la WAS, le 21 décembre 2026",
+     "depois": "Lors de la vérification de la WAS, le 27 décembre 2026"
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 21 décembre 2026",
+     "depois": "Avis vérifiés par la WAS le 27 décembre 2026"
+    },
+    {
+     "antes": "(mis à jour le 2/11/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "niveau 4 (29/12/2025), consulté le 21/12/2026",
+     "depois": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+    },
+    {
+     "antes": "(mis à jour le 1/12/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Russie · Asie</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Parc national · Russie · Asie</div><div class=\"ds-note\"><strong>Ne vous rendez pas en Russie en ce moment.</strong> Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation.</div>"
+    }
+   ]
+  }
+ ]
+}

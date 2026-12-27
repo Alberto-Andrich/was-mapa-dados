@@ -1,0 +1,214 @@
+{
+ "colecao": "6b0980a99af63138cccd2430",
+ "aviso": "Avisos de segurança relidos em 27/12/2026 (ferramentas/seguranca-2026-12-27/LEIA.md). Gravar com trava-e-grava.sh: teste, confere_trava.py e só com PODE GRAVAR. Depois, publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b0981a5bae6e2a2114dd9a1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "travel-safely-in-tense-times",
+   "lingua": "pt",
+   "base": "radar-releitura-1-1823.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "c53a51cee50a2faa8cbada9061f499ccac64191344ca59e448a52f0e9e9f842c",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "na semana do Natal de 2026, segundo a imprensa, Emirates, Etihad e outras companhias mantinham suspensos voos para Riade e Dammam, na Arábia Saudita, e havia rotas cortadas em outros países do Golfo.",
+     "depois": "em 26 de dezembro de 2026, segundo a imprensa, os voos da Emirates para Riade e Dammam, na Arábia Saudita, estavam suspensos sem data de volta, os da Etihad até 20 de janeiro de 2027, e outras companhias tinham cortado rotas no Golfo por todo o inverno de lá."
+    },
+    {
+     "antes": "Até 25 de dezembro não achamos",
+     "depois": "Até 27 de dezembro não achamos"
+    },
+    {
+     "antes": "em 24 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita e Omã estavam no nível 3 de 4: reconsidere a viagem.",
+     "depois": "em 27 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita, Omã, Jordânia e Israel estavam no nível 3 de 4: reconsidere a viagem. Confira o nível do dia em travel.state.gov."
+    },
+    {
+     "antes": "<strong>Na prática:</strong> antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo.",
+     "depois": "<strong>Na prática:</strong> antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo. A agência europeia de aviação (EASA) mantém avisos de zona de conflito para o espaço aéreo da Jordânia, da Arábia Saudita, do Irã, do Iraque, do Líbano, do Golfo Pérsico e do golfo de Omã, válidos até 31 de janeiro de 2027. Eles podem ser renovados: confira em easa.europa.eu."
+    },
+    {
+     "antes": "Atualizado em 25 de",
+     "depois": "Atualizado em 27 de"
+    },
+    {
+     "antes": "Fatos conferidos em 25 de",
+     "depois": "Fatos conferidos em 27 de"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The National, 24/12/2026: níveis de alerta para os países do Golfo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: níveis de alerta por país, consultado em 27/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-christmas-travel-flight-disruptions-1881738\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 24/12/2026: situação dos aeroportos do Golfo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 26/12/2026: situação dos aeroportos e dos voos do Golfo</a></p><p class=\"dw-small\"><a href=\"https://www.easa.europa.eu/en/domains/air-operations/czibs\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">EASA: avisos de zona de conflito para o espaço aéreo, consultado em 27/12/2026</a></p>"
+    },
+    {
+     "antes": "são o básico de qualquer expedição, em qualquer época.",
+     "depois": "são o básico de qualquer expedição, em qualquer época. Antes de levar um aparelho por satélite, confira se o país permite: na Rússia, só ter um telefone desses pode ser ilegal, e na Jordânia ele pode ser retido na chegada."
+    }
+   ]
+  },
+  {
+   "id": "6b0981a5bae6e2a2114dd9a1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "travel-safely-in-tense-times",
+   "lingua": "en",
+   "base": "radar-releitura-1-1823.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "a80c0659e5fad92b6a042a0d7415f14bb0f2829734bdbb32e802a4262bfee1d7",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "in Christmas week 2026, according to press reports, Emirates, Etihad and other airlines still had flights to Riyadh and Dammam, in Saudi Arabia, suspended, and routes had been cut in other Gulf countries.",
+     "depois": "on 26 December 2026, according to press reports, Emirates flights to Riyadh and Dammam, in Saudi Arabia, were suspended with no return date, Etihad’s until 20 January 2027, and other airlines had cut Gulf routes for the whole northern winter."
+    },
+    {
+     "antes": "As of 25 December we had found",
+     "depois": "As of 27 December we had found"
+    },
+    {
+     "antes": "as of 24 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia and Oman were at level 3 of 4: reconsider travel.",
+     "depois": "as of 27 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia, Oman, Jordan and Israel were at level 3 of 4: reconsider travel. Check the current level at travel.state.gov."
+    },
+    {
+     "antes": "<strong>In practice:</strong> before buying a ticket, read your government’s advisory for your destination and for every stopover country.",
+     "depois": "<strong>In practice:</strong> before buying a ticket, read your government’s advisory for your destination and for every stopover country. The EU aviation agency (EASA) has conflict zone bulletins in place for the airspace of Jordan, Saudi Arabia, Iran, Iraq, Lebanon, the Persian Gulf and the Gulf of Oman, valid until 31 January 2027. They may be renewed: check easa.europa.eu."
+    },
+    {
+     "antes": "Updated 25 December",
+     "depois": "Updated 27 December"
+    },
+    {
+     "antes": "Facts checked on 25 December",
+     "depois": "Facts checked on 27 December"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The National, 24 Dec 2026: advisory levels for Gulf countries</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: advisory levels by country, consulted on 27 Dec 2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-christmas-travel-flight-disruptions-1881738\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 24 Dec 2026: status of Gulf airports</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 26 Dec 2026: status of Gulf airports and flights</a></p><p class=\"dw-small\"><a href=\"https://www.easa.europa.eu/en/domains/air-operations/czibs\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">EASA: conflict zone bulletins for airspace, consulted on 27 Dec 2026</a></p>"
+    },
+    {
+     "antes": "are the basics of any expedition, at any time.",
+     "depois": "are the basics of any expedition, at any time. Before you pack a satellite device, check that the country allows it: in Russia, just having a satellite phone may be illegal, and in Jordan it may be held on arrival."
+    }
+   ]
+  },
+  {
+   "id": "6b0981a5bae6e2a2114dd9a1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "travel-safely-in-tense-times",
+   "lingua": "es",
+   "base": "radar-releitura-1-1823.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "efbde1bcd662b1ba71e4c72edb48c03c6b18f78aeb9b3a7ae5294d600cb80d77",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "en la semana de Navidad de 2026, según la prensa, Emirates, Etihad y otras aerolíneas mantenían suspendidos vuelos a Riad y Dammam, en Arabia Saudita, y había rutas recortadas en otros países del Golfo.",
+     "depois": "el 26 de diciembre de 2026, según la prensa, los vuelos de Emirates a Riad y Dammam, en Arabia Saudita, estaban suspendidos sin fecha de regreso, los de Etihad hasta el 20 de enero de 2027, y otras aerolíneas habían recortado rutas en el Golfo durante todo el invierno boreal."
+    },
+    {
+     "antes": "Hasta el 25 de diciembre no encontramos",
+     "depois": "Hasta el 27 de diciembre no encontramos"
+    },
+    {
+     "antes": "el 24 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita y Omán estaban en el nivel 3 de 4: reconsiderar el viaje.",
+     "depois": "el 27 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita, Omán, Jordania e Israel estaban en el nivel 3 de 4: reconsiderar el viaje. Comprueba el nivel del día en travel.state.gov."
+    },
+    {
+     "antes": "<strong>En la práctica:</strong> antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala.",
+     "depois": "<strong>En la práctica:</strong> antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala. La agencia europea de aviación (EASA) mantiene avisos de zona de conflicto para el espacio aéreo de Jordania, Arabia Saudita, Irán, Irak, Líbano, el Golfo Pérsico y el golfo de Omán, válidos hasta el 31 de enero de 2027. Pueden renovarse: consulta easa.europa.eu."
+    },
+    {
+     "antes": "Actualizado el 25 de",
+     "depois": "Actualizado el 27 de"
+    },
+    {
+     "antes": "Datos revisados el 25 de",
+     "depois": "Datos revisados el 27 de"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The National, 24/12/2026: niveles de alerta para los países del Golfo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: niveles de alerta por país, consultado el 27/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-christmas-travel-flight-disruptions-1881738\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 24/12/2026: situación de los aeropuertos del Golfo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 26/12/2026: situación de los aeropuertos y los vuelos del Golfo</a></p><p class=\"dw-small\"><a href=\"https://www.easa.europa.eu/en/domains/air-operations/czibs\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">EASA: avisos de zona de conflicto para el espacio aéreo, consultado el 27/12/2026</a></p>"
+    },
+    {
+     "antes": "son lo básico de cualquier expedición, en cualquier época.",
+     "depois": "son lo básico de cualquier expedición, en cualquier época. Antes de llevar un aparato satelital, confirma que el país lo permite: en Rusia, solo tener un teléfono satelital puede ser ilegal, y en Jordania pueden retenerlo a la llegada."
+    }
+   ]
+  },
+  {
+   "id": "6b0981a5bae6e2a2114dd9a1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "travel-safely-in-tense-times",
+   "lingua": "fr",
+   "base": "radar-releitura-1-1823.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "761c1d3f51b26d0be436c4fead4e0dad8a1e879b52d666a71237aed8cdb0f680",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "pendant la semaine de Noël 2026, selon la presse, Emirates, Etihad et d’autres compagnies maintenaient la suspension de vols vers Riyad et Dammam, en Arabie saoudite, et des liaisons étaient supprimées dans d’autres pays du Golfe.",
+     "depois": "au 26 décembre 2026, selon la presse, les vols d’Emirates vers Riyad et Dammam, en Arabie saoudite, étaient suspendus sans date de reprise, ceux d’Etihad jusqu’au 20 janvier 2027, et d’autres compagnies avaient supprimé des liaisons dans le Golfe pour tout l’hiver."
+    },
+    {
+     "antes": "Au 25 décembre, nous n’avions pas trouvé",
+     "depois": "Au 27 décembre, nous n’avions pas trouvé"
+    },
+    {
+     "antes": "au 24 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite et Oman étaient au niveau 3 sur 4 : reconsidérer le voyage.",
+     "depois": "au 27 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite, Oman, la Jordanie et Israël étaient au niveau 3 sur 4 : reconsidérer le voyage. Vérifiez le niveau du jour sur travel.state.gov."
+    },
+    {
+     "antes": "<strong>En pratique :</strong> avant d’acheter votre billet, lisez l’alerte de l’Itamaraty pour le pays de destination et pour les pays d’escale. Si vous avez une autre nationalité, lisez aussi l’alerte de l’autre gouvernement.",
+     "depois": "<strong>En pratique :</strong> avant d’acheter votre billet, lisez l’avis de votre gouvernement pour le pays de destination et pour chaque pays d’escale. L’agence européenne de la sécurité aérienne (EASA) maintient des bulletins de zone de conflit pour l’espace aérien de la Jordanie, de l’Arabie saoudite, de l’Iran, de l’Irak, du Liban, du golfe Persique et du golfe d’Oman, valables jusqu’au 31 janvier 2027. Ils peuvent être prolongés : vérifiez sur easa.europa.eu."
+    },
+    {
+     "antes": "Mis à jour le 25 décembre",
+     "depois": "Mis à jour le 27 décembre"
+    },
+    {
+     "antes": "Faits vérifiés le 25 décembre",
+     "depois": "Faits vérifiés le 27 décembre"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.thenationalnews.com/news/uae/2026/12/24/latest-advice-on-travel-to-uae-as-us-updates-guidance-over-regional-war/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The National, 24/12/2026 : niveaux d’alerte pour les pays du Golfe</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : niveaux d’alerte par pays, consulté le 27/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-christmas-travel-flight-disruptions-1881738\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 24/12/2026 : situation des aéroports du Golfe</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IBTimes, 26/12/2026 : situation des aéroports et des vols du Golfe</a></p><p class=\"dw-small\"><a href=\"https://www.easa.europa.eu/en/domains/air-operations/czibs\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">EASA : bulletins de zone de conflit pour l’espace aérien, consulté le 27/12/2026</a></p>"
+    },
+    {
+     "antes": "sont la base de toute expédition, à toute époque.",
+     "depois": "sont la base de toute expédition, à toute époque. Avant d’emporter un appareil satellite, vérifiez que le pays l’autorise : en Russie, le simple fait d’avoir un téléphone satellite peut être illégal, et en Jordanie il peut être retenu à l’arrivée."
+    }
+   ]
+  }
+ ]
+}

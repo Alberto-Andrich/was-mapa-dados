@@ -1,0 +1,1014 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Avisos de segurança relidos em 27/12/2026 (ferramentas/seguranca-2026-12-27/LEIA.md). Gravar com trava-e-grava.sh: teste, confere_trava.py e só com PODE GRAVAR. Depois, publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "pt",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "75b3bff3feb4e3e880963de9fb1e6960d5beeec030130f0d13a9a68cb3b2a1c0",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "(6 de novembro de 2026)",
+     "depois": "(23 de dezembro de 2026)"
+    },
+    {
+     "antes": "(06/11/2026), consultado em 23/12/2026",
+     "depois": "(23/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "Brasileiros precisam de visto eletrônico de Uganda.",
+     "depois": "Brasileiros precisam de visto eletrônico de Uganda. Por causa do ebola, Uganda também exige de todos, por ar ou por terra, uma declaração de saúde pela internet, nas 72 horas antes da chegada, em poes.health.go.ug. O site tem outra para a saída, que a aviação civil também pede em Entebbe: preencha as duas se for sair por lá e confirme com a companhia aérea."
+    },
+    {
+     "antes": "Converse com um médico de viagem antes de ir.",
+     "depois": "Converse com um médico de viagem antes de ir. Em emergência, ligue 999. Fora de Kampala, o socorro médico é limitado."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Mapa da aventura · Observação de fauna · Uganda · África</div>",
+     "depois": "<div class=\"dw-kicker\">Mapa da aventura · Observação de fauna · Uganda · África</div><div class=\"ds-note\"><strong>Os Estados Unidos pedem para não viajar a Uganda agora.</strong> O país inteiro está no nível 4, o mais alto. O Canadá pede para evitar viagens não essenciais. O Reino Unido não desaconselha Bwindi, mas avisa que um grupo armado pode mirar turistas perto da fronteira com o Congo. Antes de reservar, leia a Situação atual, logo abaixo, e o aviso do seu governo.</div>"
+    },
+    {
+     "antes": "<strong>Reserve cedo:</strong> as permissões",
+     "depois": "<strong>Antes de reservar, leia os avisos no começo da página.</strong> As permissões"
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "en",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "12fcbcc6a6afadfe2c73a1fab3bd2bb930adc902bbb21ee36d28ccb0379bf330",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "(6 November 2026)",
+     "depois": "(23 December 2026)"
+    },
+    {
+     "antes": "(06/11/2026), checked on 23/12/2026",
+     "depois": "(23/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "Brazilian citizens need a Ugandan e-visa.",
+     "depois": "Brazilian citizens need a Ugandan e-visa. Because of Ebola, Uganda also requires everyone, by air or by land, to complete an online health declaration during the 72 hours before arrival, at poes.health.go.ug. The site has another one for departure, which the civil aviation authority also asks for at Entebbe: fill in both if you leave from there, and check with your airline."
+    },
+    {
+     "antes": "Talk to a travel doctor before you go.",
+     "depois": "Talk to a travel doctor before you go. In an emergency, call 999. Outside Kampala, medical help is limited."
+    },
+    {
+     "antes": "<div class='dw-kicker'>Adventure Map · Wildlife watching · Uganda · Africa</div>",
+     "depois": "<div class='dw-kicker'>Adventure Map · Wildlife watching · Uganda · Africa</div><div class='ds-note'><strong>The United States says not to travel to Uganda now.</strong> The whole country is at level 4, the highest. Canada says to avoid non-essential travel. The United Kingdom does not advise against Bwindi, but warns that an armed group may target tourists near the border with Congo. Before you book, read the Current situation section below and your own government’s advice.</div>"
+    },
+    {
+     "antes": "<strong>Book early:</strong> permits",
+     "depois": "<strong>Before you book, read the warnings at the top of this page.</strong> Permits"
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "es",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "62610aef80f9885347830938020a8ba4148059a71b44fa0ef5c4715e76a2edca",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "(6 de noviembre de 2026)",
+     "depois": "(23 de diciembre de 2026)"
+    },
+    {
+     "antes": "(06/11/2026), consultado el 23/12/2026",
+     "depois": "(23/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "Los ciudadanos brasileños necesitan visado electrónico de Uganda.",
+     "depois": "Los ciudadanos brasileños necesitan visado electrónico de Uganda. Por el ébola, Uganda también exige a todos, por aire o por tierra, una declaración de salud por internet, en las 72 horas antes de la llegada, en poes.health.go.ug. El sitio tiene otra para la salida, que la aviación civil también pide en Entebbe: rellena las dos si sales por allí y confirma con tu aerolínea."
+    },
+    {
+     "antes": "Consulta con un médico de viajes antes de ir.",
+     "depois": "Consulta con un médico de viajes antes de ir. En una emergencia, llama al 999. Fuera de Kampala, la atención médica es limitada."
+    },
+    {
+     "antes": "<div class='dw-kicker'>Mapa de la aventura · Observación de fauna · Uganda · África</div>",
+     "depois": "<div class='dw-kicker'>Mapa de la aventura · Observación de fauna · Uganda · África</div><div class='ds-note'><strong>Estados Unidos pide no viajar a Uganda ahora.</strong> Todo el país está en el nivel 4, el más alto. Canadá pide evitar los viajes no esenciales. El Reino Unido no desaconseja Bwindi, pero advierte de que un grupo armado puede atacar a turistas cerca de la frontera con el Congo. Antes de reservar, lee la Situación actual, más abajo, y el aviso de tu gobierno.</div>"
+    },
+    {
+     "antes": "<strong>Reserva con tiempo:</strong> los permisos",
+     "depois": "<strong>Antes de reservar, lee los avisos al principio de la página.</strong> Los permisos"
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "fr",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "dfe79e4cd743b61422b1226a223f4a89958e86d9454238631b3e440747b2cd75",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "(6 novembre 2026)",
+     "depois": "(23 décembre 2026)"
+    },
+    {
+     "antes": "(06/11/2026), consulté le 23/12/2026",
+     "depois": "(23/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "Les Brésiliens ont besoin d’un visa électronique ougandais.",
+     "depois": "Les Brésiliens ont besoin d’un visa électronique ougandais. À cause d’Ebola, l’Ouganda exige aussi de tous, par avion ou par la route, une déclaration de santé en ligne, dans les 72 heures avant l’arrivée, sur poes.health.go.ug. Le site en propose une autre pour le départ, que l’aviation civile demande aussi à Entebbe : remplissez les deux si vous repartez de là et vérifiez auprès de votre compagnie aérienne."
+    },
+    {
+     "antes": "Consultez un médecin du voyage avant de partir.",
+     "depois": "Consultez un médecin du voyage avant de partir. En cas d’urgence, appelez le 999. Hors de Kampala, les secours médicaux sont limités."
+    },
+    {
+     "antes": "<div class=\"dw-kicker\">Carte de l’aventure · Observation de la faune · Ouganda · Afrique</div>",
+     "depois": "<div class=\"dw-kicker\">Carte de l’aventure · Observation de la faune · Ouganda · Afrique</div><div class=\"ds-note\"><strong>Les États-Unis demandent de ne pas se rendre en Ouganda en ce moment.</strong> Tout le pays est au niveau 4, le plus élevé. Le Canada demande d’éviter les voyages non essentiels. Le Royaume-Uni ne déconseille pas Bwindi, mais avertit qu’un groupe armé peut viser des touristes près de la frontière avec le Congo. Avant de réserver, lisez la Situation actuelle, plus bas, et l’avis de votre gouvernement.</div>"
+    },
+    {
+     "antes": "<strong>Réservez tôt :</strong> les permis",
+     "depois": "<strong>Avant de réserver, lisez les avertissements en haut de la page.</strong> Les permis"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rwenzori-mountains",
+   "lingua": "pt",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "44707a094a7e45d5465a17230063dd6c21de37a48df068406e110e44d0749fa8",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A página, de 6 de novembro de 2026,",
+     "depois": "A página, de 23 de dezembro de 2026,"
+    },
+    {
+     "antes": "não desaconselha a área; alerta para o ADF (6/11/2026)",
+     "depois": "não desaconselha a área; alerta para o ADF (23/12/2026)"
+    },
+    {
+     "antes": "(06/11/2026), consultado em 23/12/2026",
+     "depois": "(23/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "13.392 casos confirmados e 6.710 mortes até 15 de dezembro",
+     "depois": "mais de 13.700 casos confirmados e 6.900 mortes até 22 de dezembro"
+    },
+    {
+     "antes": "ECDC: situação do ebola no Congo (17/12/2026)",
+     "depois": "ECDC: situação do ebola no Congo (23/12/2026)"
+    },
+    {
+     "antes": "Em novembro, o governo reforçou a exigência antes do embarque: pergunte à companhia aérea se vale também na saída.",
+     "depois": "Em novembro, o governo reforçou a exigência antes do embarque. O endereço é poes.health.go.ug. O site tem outro formulário para a saída, que a aviação civil também pede em Entebbe: preencha os dois e confirme com a companhia aérea."
+    },
+    {
+     "antes": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "depois": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rwenzori-mountains",
+   "lingua": "en",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "604d11f2b0bd681aa8b40721933eecb461e952ad2e3c32b901a8586a978004cf",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Its page, dated 6 November 2026,",
+     "depois": "Its page, dated 23 December 2026,"
+    },
+    {
+     "antes": "does not advise against the area; warns about the ADF (6/11/2026)",
+     "depois": "does not advise against the area; warns about the ADF (23/12/2026)"
+    },
+    {
+     "antes": "(06/11/2026), checked on 23/12/2026",
+     "depois": "(23/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "13,392 confirmed cases and 6,710 deaths up to 15 December",
+     "depois": "more than 13,700 confirmed cases and 6,900 deaths up to 22 December"
+    },
+    {
+     "antes": "ECDC: Ebola situation in the Congo (17/12/2026)",
+     "depois": "ECDC: Ebola situation in the Congo (23/12/2026)"
+    },
+    {
+     "antes": "In November the government tightened the requirement before boarding: ask your airline whether it also applies when you leave.",
+     "depois": "In November the government tightened the requirement before boarding. The address is poes.health.go.ug. The site has another form for departure, which the civil aviation authority also asks for at Entebbe: fill in both and check with your airline."
+    },
+    {
+     "antes": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "depois": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rwenzori-mountains",
+   "lingua": "es",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2cc62ebc09d02557ad9ffc53bf0bf5dfe49626339116562a459fb431d9ddd1eb",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Su página, del 6 de noviembre de 2026,",
+     "depois": "Su página, del 23 de diciembre de 2026,"
+    },
+    {
+     "antes": "no desaconseja la zona; alerta sobre el ADF (6/11/2026)",
+     "depois": "no desaconseja la zona; alerta sobre el ADF (23/12/2026)"
+    },
+    {
+     "antes": "(06/11/2026), consultado el 23/12/2026",
+     "depois": "(23/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "13.392 casos confirmados y 6710 muertes hasta el 15 de diciembre",
+     "depois": "más de 13.700 casos confirmados y 6900 muertes hasta el 22 de diciembre"
+    },
+    {
+     "antes": "ECDC: situación del ébola en el Congo (17/12/2026)",
+     "depois": "ECDC: situación del ébola en el Congo (23/12/2026)"
+    },
+    {
+     "antes": "En noviembre, el gobierno reforzó la exigencia antes del embarque: pregunta a tu aerolínea si también vale a la salida.",
+     "depois": "En noviembre, el gobierno reforzó la exigencia antes del embarque. La dirección es poes.health.go.ug. El sitio tiene otro formulario para la salida, que la aviación civil también pide en Entebbe: rellena los dos y confirma con tu aerolínea."
+    },
+    {
+     "antes": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "depois": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    }
+   ]
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rwenzori-mountains",
+   "lingua": "fr",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "47753ae6f375582ba39db7726f0fb778357127c8f0f99f67918a79f3e7695dcb",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Sa page, du 6 novembre 2026,",
+     "depois": "Sa page, du 23 décembre 2026,"
+    },
+    {
+     "antes": "ne déconseille pas la zone ; alerte sur les ADF (6/11/2026)",
+     "depois": "ne déconseille pas la zone ; alerte sur les ADF (23/12/2026)"
+    },
+    {
+     "antes": "(06/11/2026), consulté le 23/12/2026",
+     "depois": "(23/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "13 392 cas confirmés et 6 710 morts au 15 décembre",
+     "depois": "plus de 13 700 cas confirmés et 6 900 morts au 22 décembre"
+    },
+    {
+     "antes": "ECDC : situation d’Ebola au Congo (17/12/2026)",
+     "depois": "ECDC : situation d’Ebola au Congo (23/12/2026)"
+    },
+    {
+     "antes": "En novembre, le gouvernement a renforcé cette exigence avant l’embarquement : demandez à votre compagnie si elle vaut aussi au départ.",
+     "depois": "En novembre, le gouvernement a renforcé cette exigence avant l’embarquement. L’adresse est poes.health.go.ug. Le site propose un autre formulaire pour le départ, que l’aviation civile demande aussi à Entebbe : remplissez les deux et vérifiez auprès de votre compagnie."
+    },
+    {
+     "antes": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+     "depois": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda"
+    }
+   ]
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "volcanoes-national-park",
+   "lingua": "pt",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "7253b7776281df6d344dc89463f22ac958873cc384596fdfe1217dff5731fc51",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Este guia explica o que fazer, quando ir, como chegar, as permissões e os cuidados.",
+     "depois": "Este guia explica o que fazer, quando ir, como chegar, as permissões e os cuidados. Antes de reservar, leia os avisos em Segurança: os Estados Unidos pedem para reconsiderar a viagem a Ruanda (nível 3), e há regra de entrada por causa do ebola no Congo."
+    }
+   ]
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "volcanoes-national-park",
+   "lingua": "en",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "848e97fe48f10bdd2204b66ebb3c479eab567e29ff402418d41cd626b52bffd0",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "This guide explains what to do, when to go, how to get there, the permits and the precautions.",
+     "depois": "This guide explains what to do, when to go, how to get there, the permits and the precautions. Before you book, read the official advice under Safety: the United States says to reconsider travel to Rwanda (level 3), and there is an entry rule because of Ebola in the Congo."
+    }
+   ]
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "volcanoes-national-park",
+   "lingua": "es",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "df6c75158ef576fa957a7a9f1fc1c0f4c092d0a80e5b18c2ac4e3c25616d1f57",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Esta guía explica qué hacer, cuándo ir, cómo llegar, los permisos y las precauciones.",
+     "depois": "Esta guía explica qué hacer, cuándo ir, cómo llegar, los permisos y las precauciones. Antes de reservar, lea los avisos en Seguridad: Estados Unidos pide reconsiderar el viaje a Ruanda (nivel 3), y hay una norma de entrada por el ébola en el Congo."
+    }
+   ]
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "volcanoes-national-park",
+   "lingua": "fr",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "5fe57ba0f538a24ae1f63318681cb9f14516998cc37b48b30242dbab05722702",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ce guide explique que faire, quand partir, comment s’y rendre, les permis et les précautions.",
+     "depois": "Ce guide explique que faire, quand partir, comment s’y rendre, les permis et les précautions. Avant de réserver, lisez les avis dans la partie Sécurité : les États-Unis recommandent de reconsidérer tout voyage au Rwanda (niveau 3), et une règle d’entrée s’applique à cause d’Ebola au Congo."
+    }
+   ]
+  },
+  {
+   "id": "6b0866ac76175c63dc196329",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-bromo",
+   "lingua": "pt",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2e336fd7193e13055860be32991600c45b225166674297c65c8c89369e10fb23",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A borda da cratera é estreita e em parte sem proteção.",
+     "depois": "Enquanto valer o limite de 1 km, ninguém pode ir à borda da cratera. Quando o parque liberar a borda, lembre que ela é estreita e em parte sem proteção."
+    },
+    {
+     "antes": "Emergência: 112.",
+     "depois": "Emergência: 112. Ambulância: 118. Polícia: 110."
+    },
+    {
+     "antes": "É a melhor hora para fotos da cratera.",
+     "depois": "É a melhor hora para fotos da cratera. Fotografe dos mirantes, fora do limite de 1 km."
+    },
+    {
+     "antes": "Pessoas com asma ou problemas do coração devem ficar longe da borda.",
+     "depois": "Enquanto valer o limite de 1 km, a borda está fechada a todos. Quando reabrir, pessoas com asma ou problemas do coração devem ficar longe dela."
+    }
+   ]
+  },
+  {
+   "id": "6b0866ac76175c63dc196329",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-bromo",
+   "lingua": "en",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "12bcea9ddbe831415200c2c5a4e922a8c9d06b9385421b3b9072d14182a622f6",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The crater rim is narrow and partly unprotected.",
+     "depois": "While the 1 km limit is in force, nobody may go to the crater rim. When the park reopens the rim, remember that it is narrow and partly unprotected."
+    },
+    {
+     "antes": "Emergency: 112.",
+     "depois": "Emergency: 112. Ambulance: 118. Police: 110."
+    },
+    {
+     "antes": "It is the best time for photos of the crater.",
+     "depois": "It is the best time for photos of the crater. Take them from the viewpoints, outside the 1 km limit."
+    },
+    {
+     "antes": "People with asthma or heart problems should stay away from the rim.",
+     "depois": "While the 1 km limit applies, the rim is closed to everyone. When it reopens, people with asthma or heart problems should stay away from it."
+    }
+   ]
+  },
+  {
+   "id": "6b0866ac76175c63dc196329",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-bromo",
+   "lingua": "es",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "1fdf0338c5b42faf7f9e2053a764a03159db98afea01e404ad90da4521588b76",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El borde del cráter es estrecho y en parte no tiene protección.",
+     "depois": "Mientras rija el límite de 1 km, nadie puede ir al borde del cráter. Cuando el parque lo reabra, recuerda que es estrecho y en parte no tiene protección."
+    },
+    {
+     "antes": "Emergencias: 112.",
+     "depois": "Emergencias: 112. Ambulancia: 118. Policía: 110."
+    },
+    {
+     "antes": "Es la mejor hora para fotografiar el cráter.",
+     "depois": "Es la mejor hora para fotografiar el cráter. Hazlo desde los miradores, fuera del límite de 1 km."
+    },
+    {
+     "antes": "Las personas con asma o problemas cardíacos deben mantenerse lejos del borde.",
+     "depois": "Mientras rija el límite de 1 km, el borde está cerrado para todos. Cuando reabra, las personas con asma o problemas cardíacos deben mantenerse lejos de él."
+    }
+   ]
+  },
+  {
+   "id": "6b0866ac76175c63dc196329",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-bromo",
+   "lingua": "fr",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "76b30904267ce74a6cc404865942586a5542c0df2ea32cded2ffccf6e72f54da",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le bord du cratère est étroit et en partie sans protection.",
+     "depois": "Tant que la limite de 1 km est en vigueur, personne ne peut aller au bord du cratère. Quand le parc le rouvrira, n’oubliez pas qu’il est étroit et en partie sans protection."
+    },
+    {
+     "antes": "Urgences : 112.",
+     "depois": "Urgences : 112. Ambulance : 118. Police : 110."
+    },
+    {
+     "antes": "C’est le meilleur moment pour photographier le cratère.",
+     "depois": "C’est le meilleur moment pour photographier le cratère. Faites-le depuis les belvédères, hors de la limite de 1 km."
+    },
+    {
+     "antes": "Les personnes asthmatiques ou souffrant de problèmes cardiaques doivent rester à l’écart du bord.",
+     "depois": "Tant que la limite de 1 km s’applique, le bord est fermé à tous. À sa réouverture, les personnes asthmatiques ou souffrant de problèmes cardiaques devront en rester à l’écart."
+    }
+   ]
+  },
+  {
+   "id": "6b0863ddc33fdd33bc3b8886",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "stromboli",
+   "lingua": "pt",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "73a7918026504496ef91226d3c8345ad484ad7b41d2d631333ffbd596e23b5df",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Em 24 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera em 14, 16 e 19 de dezembro",
+     "depois": "Em 27 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera várias vezes em dezembro, a última no dia 21"
+    }
+   ]
+  },
+  {
+   "id": "6b0863ddc33fdd33bc3b8886",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "stromboli",
+   "lingua": "en",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b6b081ff96b12907d052d2eb0883b4b731b2c7292967de83683ed615b42997b9",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "As of December 24, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater on December 14, 16 and 19",
+     "depois": "As of December 27, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater several times in December, most recently on the 21st"
+    }
+   ]
+  },
+  {
+   "id": "6b0863ddc33fdd33bc3b8886",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "stromboli",
+   "lingua": "es",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "7d483f7be76edc25a98cd6814388aef84a4dc7087ae6e26e45c8b96a5492bfb1",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El 24 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter el 14, el 16 y el 19 de diciembre",
+     "depois": "El 27 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter varias veces en diciembre, la última el día 21"
+    }
+   ]
+  },
+  {
+   "id": "6b0863ddc33fdd33bc3b8886",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "stromboli",
+   "lingua": "fr",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "721018126dc74ff13710d4633597e54dc7243a28fb2d727db2e041c61add5a5f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Au 24 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère les 14, 16 et 19 décembre",
+     "depois": "Au 27 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère à plusieurs reprises en décembre, le dernier le 21"
+    }
+   ]
+  },
+  {
+   "id": "6b0867b41b89e1888a7902a2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "villarrica-volcano",
+   "lingua": "pt",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3ad25b8cd7febd1ed6b7132edccc4eb4d2aa623a8b3ebd7838ccf872d872e35e",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km.",
+     "depois": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km. A defesa civil (Senapred) abriu um alerta preventivo em 4 de setembro para Pucón e as cidades vizinhas, e diz que pode haver explosão súbita, sem nenhum sinal antes. Não achamos aviso que o cancele."
+    }
+   ]
+  },
+  {
+   "id": "6b0867b41b89e1888a7902a2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "villarrica-volcano",
+   "lingua": "en",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "f1d9a940a94629bd992695801035ce51917e790c3bee07f1e80d63d50a753972",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km.",
+     "depois": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km. Chile’s civil protection agency (Senapred) issued a preventive alert on 4 September for Pucón and neighbouring towns, and says a sudden explosion is possible without any warning sign. We found no notice lifting it."
+    }
+   ]
+  },
+  {
+   "id": "6b0867b41b89e1888a7902a2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "villarrica-volcano",
+   "lingua": "es",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "c12bf05ff64bdbae375e684ee66077b80aceebb124035c77ceaba2e8b84cccae",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km.",
+     "depois": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km. La defensa civil (Senapred) declaró una alerta preventiva el 4 de septiembre para Pucón y las comunas vecinas, y dice que puede haber una explosión súbita, sin señales previas. No encontramos ningún aviso que la cancele."
+    }
+   ]
+  },
+  {
+   "id": "6b0867b41b89e1888a7902a2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "villarrica-volcano",
+   "lingua": "fr",
+   "base": "seg-leitura2c-1-1359.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "be926364a14e415c9c38ac034d50a6ee43ad170eba860c3ae19e491082d4da26",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km.",
+     "depois": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km. La protection civile (Senapred) a lancé une alerte préventive le 4 septembre pour Pucón et les communes voisines, et prévient qu’une explosion soudaine, sans signe avant-coureur, est possible. Nous n’avons trouvé aucun avis qui la lève."
+    }
+   ]
+  },
+  {
+   "id": "6b1eb8c26af55e2e70beaf4b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "santa-ana-volcano",
+   "lingua": "pt",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "379c4f27032374a7c3d1d964bbea8232936b7c2585d2dc0c5d66875afa1e9978",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera, e voltou a avisar para 12 e 13 de dezembro. Veja o aviso do dia e pare onde o guarda-parque mandar.",
+     "depois": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera. O órgão espera de 4 a 10 episódios de vento norte entre dezembro de 2026 e abril de 2027, e em qualquer um deles a subida pode parar antes da cratera. Veja a previsão do dia em snet.gob.sv e pare onde o guarda-parque mandar."
+    },
+    {
+     "antes": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026).",
+     "depois": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026). O Canadá pede muita cautela no país inteiro, por crime e prisões arbitrárias."
+    },
+    {
+     "antes": "Emergência: 911.",
+     "depois": "Emergência: 911. Ambulância: 132."
+    }
+   ]
+  },
+  {
+   "id": "6b1eb8c26af55e2e70beaf4b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "santa-ana-volcano",
+   "lingua": "en",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "4e06051ca5c75943a63caf2ff02dcf6f9d4a551bf03cc2707b5725d702467472",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater, and there was another warning for 12 and 13 December. Check the notice for the day and stop where the ranger tells you.",
+     "depois": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater. It expects 4 to 10 spells of north wind between December 2026 and April 2027, and in any of them the climb may stop short of the crater. Check the day’s forecast at snet.gob.sv and stop where the ranger tells you."
+    },
+    {
+     "antes": "The United Kingdom advises against no area (5 November 2026).",
+     "depois": "The United Kingdom advises against no area (5 November 2026). Canada urges a high degree of caution across the country, because of crime and arbitrary arrests."
+    },
+    {
+     "antes": "Emergencies: 911.",
+     "depois": "Emergencies: 911. Ambulance: 132."
+    }
+   ]
+  },
+  {
+   "id": "6b1eb8c26af55e2e70beaf4b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "santa-ana-volcano",
+   "lingua": "es",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3d49149d71a39e18ab70bfd33cb91b883bdb9ce6fb25dbadeef539fe2c05cc1f",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter, y hubo otro aviso para el 12 y 13 de diciembre. Mira el aviso del día y para donde te diga el guardaparque.",
+     "depois": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter. Espera de 4 a 10 episodios de viento norte entre diciembre de 2026 y abril de 2027, y en cualquiera de ellos la subida puede quedar cortada antes del cráter. Mira el pronóstico del día en snet.gob.sv y para donde te diga el guardaparque."
+    },
+    {
+     "antes": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026).",
+     "depois": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026). Canadá pide mucha cautela en todo el país, por la delincuencia y las detenciones arbitrarias."
+    },
+    {
+     "antes": "Emergencias: 911.",
+     "depois": "Emergencias: 911. Ambulancia: 132."
+    }
+   ]
+  },
+  {
+   "id": "6b1eb8c26af55e2e70beaf4b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "santa-ana-volcano",
+   "lingua": "fr",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "5b9c7c541594f731159dc2fab6b1ea7c616df65833777c6ac2e3930088050d01",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère, et un autre avis a suivi pour les 12 et 13 décembre. Consultez l’avis du jour et arrêtez-vous là où le garde vous le dit.",
+     "depois": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère. Il prévoit de 4 à 10 épisodes de vent du nord entre décembre 2026 et avril 2027, et à chaque fois la montée peut s’arrêter avant le cratère. Consultez les prévisions du jour sur snet.gob.sv et arrêtez-vous là où le garde vous le dit."
+    },
+    {
+     "antes": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026).",
+     "depois": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026). Le Canada appelle à une grande prudence dans tout le pays, à cause de la criminalité et des arrestations arbitraires."
+    },
+    {
+     "antes": "Urgences : 911.",
+     "depois": "Urgences : 911. Ambulance : 132."
+    }
+   ]
+  },
+  {
+   "id": "6b0854470fa0cfdec169718d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "galapagos-national-park",
+   "lingua": "pt",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3a23e6fba72e27395d8de5131ae43a75d6130590e6379bf8b9ac5b9132cebc50",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "e o sul da cidade no nível 4, não viajar, por crime e sequestro (18 de agosto de 2026).",
+     "depois": "e o sul da cidade e os distritos de Nueva Prosperina e Pascuales no nível 4, não viajar, por crime, terrorismo e sequestro (18 de agosto de 2026)."
+    },
+    {
+     "antes": "Se passar por Guayaquil, não saia do aeroporto.",
+     "depois": "Se passar por Guayaquil, não saia do aeroporto. Antes de comprar, confirme com a companhia aérea que você não vai precisar sair da área de embarque."
+    },
+    {
+     "antes": "Suba só com guia e veja os avisos em igepn.edu.ec.",
+     "depois": "Suba só com guia e veja os avisos em igepn.edu.ec. Na mesma ilha, o vulcão Alcedo teve mais tremores pequenos em dezembro de 2026. Ele fica a mais de 60 km das vilas, e o instituto diz que uma erupção não ameaça diretamente os moradores. O informe não fala de quem visita a área: pergunte ao guia."
+    }
+   ]
+  },
+  {
+   "id": "6b0854470fa0cfdec169718d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "galapagos-national-park",
+   "lingua": "en",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "e8c8812909686f6d075744b18965bf1f213e0f271ef146cb58c32d4c7690091d",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "and the south of the city at level 4, do not travel, because of crime and kidnapping (August 18, 2026).",
+     "depois": "and the south of the city and the Nueva Prosperina and Pascuales districts at level 4, do not travel, because of crime, terrorism and kidnapping (August 18, 2026)."
+    },
+    {
+     "antes": "If you go through Guayaquil, do not leave the airport.",
+     "depois": "If you go through Guayaquil, do not leave the airport. Before you book, check with the airline that you will not have to leave the airside area."
+    },
+    {
+     "antes": "Go up only with a guide and check the notices at igepn.edu.ec.",
+     "depois": "Go up only with a guide and check the notices at igepn.edu.ec. On the same island, Alcedo volcano had more small earthquakes in December 2026. It is more than 60 km from the towns, and the institute says an eruption would not directly threaten residents. The report does not mention visitors to the area: ask your guide."
+    }
+   ]
+  },
+  {
+   "id": "6b0854470fa0cfdec169718d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "galapagos-national-park",
+   "lingua": "es",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2cb21d8a987ccdc907332f547476b1c826493249560a44934dc5e1e60d796ca9",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "y el sur de la ciudad en el nivel 4, no viajar, por delincuencia y secuestros (18 de agosto de 2026).",
+     "depois": "y el sur de la ciudad y los distritos de Nueva Prosperina y Pascuales en el nivel 4, no viajar, por delincuencia, terrorismo y secuestros (18 de agosto de 2026)."
+    },
+    {
+     "antes": "Si pasas por Guayaquil, no salgas del aeropuerto.",
+     "depois": "Si pasas por Guayaquil, no salgas del aeropuerto. Antes de comprar, confirma con la aerolínea que no tendrás que salir de la zona de embarque."
+    },
+    {
+     "antes": "Sube solo con guía y mira los avisos en igepn.edu.ec.",
+     "depois": "Sube solo con guía y mira los avisos en igepn.edu.ec. En la misma isla, el volcán Alcedo tuvo más sismos pequeños en diciembre de 2026. Está a más de 60 km de los pueblos, y el instituto dice que una erupción no amenaza directamente a los habitantes. El informe no habla de quienes visitan la zona: pregunta al guía."
+    }
+   ]
+  },
+  {
+   "id": "6b0854470fa0cfdec169718d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "galapagos-national-park",
+   "lingua": "fr",
+   "base": "avisos-abertura-1-2303.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b5e5bf7a1c206a1afb10267f321503853a8e04e901889c1ef9ba5d78b28e99df",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "et le sud de la ville au niveau 4, ne pas voyager, à cause de la criminalité et des enlèvements (18 août 2026).",
+     "depois": "et le sud de la ville ainsi que les districts de Nueva Prosperina et Pascuales au niveau 4, ne pas voyager, à cause de la criminalité, du terrorisme et des enlèvements (18 août 2026)."
+    },
+    {
+     "antes": "Si vous passez par Guayaquil, ne quittez pas l’aéroport.",
+     "depois": "Si vous passez par Guayaquil, ne quittez pas l’aéroport. Avant de réserver, vérifiez auprès de la compagnie que vous n’aurez pas à quitter la zone d’embarquement."
+    },
+    {
+     "antes": "Montez seulement avec un guide et consultez les avis sur igepn.edu.ec.",
+     "depois": "Montez seulement avec un guide et consultez les avis sur igepn.edu.ec. Sur la même île, le volcan Alcedo a connu davantage de petits séismes en décembre 2026. Il se trouve à plus de 60 km des villages, et l’institut indique qu’une éruption ne menacerait pas directement les habitants. Le rapport ne parle pas des visiteurs de la zone : demandez au guide."
+    }
+   ]
+  },
+  {
+   "id": "6b2dbfe1237d20ab25c9e852",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saqqara",
+   "lingua": "pt",
+   "base": "saqqara-liga-mariette-guia-3-0119.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "5d7cc577325904540f3eefdb68f33ee0a002118c402c8e70caf322eea80742be",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "não fotografe crianças, policiais nem militares.",
+     "depois": "não fotografe crianças, policiais nem militares. Para fotografar um egípcio, é preciso autorização por escrito, avisa o Reino Unido."
+    }
+   ]
+  },
+  {
+   "id": "6b2dbfe1237d20ab25c9e852",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saqqara",
+   "lingua": "en",
+   "base": "saqqara-liga-mariette-guia-3-0119.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2ba896262e28345dc106dd7c46dc26c7fee42933198ab72f3dc60ea34ad72240",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "do not photograph children, police or soldiers.",
+     "depois": "do not photograph children, police or soldiers. To photograph an Egyptian citizen you need their written permission, the UK warns."
+    }
+   ]
+  },
+  {
+   "id": "6b2dbfe1237d20ab25c9e852",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saqqara",
+   "lingua": "es",
+   "base": "saqqara-liga-mariette-guia-3-0119.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3e226836f476b833bb5ac1dc4599c70b0f036419369a4401d695244133d4ebcd",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "no fotografíes a niños, policías ni militares.",
+     "depois": "no fotografíes a niños, policías ni militares. Para fotografiar a un ciudadano egipcio necesitas su permiso por escrito, avisa el Reino Unido."
+    }
+   ]
+  },
+  {
+   "id": "6b2dbfe1237d20ab25c9e852",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saqqara",
+   "lingua": "fr",
+   "base": "saqqara-liga-mariette-guia-3-0119.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "f554434c8805512a4326a8b4d484e29b8c427b00ade432ae6b820c036e73113a",
+    "atualizado-em": "1742a1b9513e4ed408e4ea710f3e9142f8b276beb563b42804548636bd5dce94"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ne photographiez ni enfants, ni policiers, ni militaires.",
+     "depois": "ne photographiez ni enfants, ni policiers, ni militaires. Pour photographier un citoyen égyptien, il faut son autorisation écrite, prévient le Royaume-Uni."
+    }
+   ]
+  }
+ ]
+}

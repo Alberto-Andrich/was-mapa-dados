@@ -1,0 +1,998 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Avisos de segurança relidos em 27/12/2026 (ferramentas/seguranca-2026-12-27/LEIA.md). Gravar com trava-e-grava.sh: teste, confere_trava.py e só com PODE GRAVAR. Depois, publicar só o espelho.",
+ "itens": [
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "petra",
+   "lingua": "pt",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "0e3a96e9803f511f63d92ff688413ce868b71d32994df18a2d9ee230ec798db2",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Em emergência, ligue 911.",
+     "depois": "Em emergência, ligue 911. Evite dirigir à noite, sobretudo na Desert Highway, perto de Aqaba, e na King’s Highway, entre Petra e Madaba: são estreitas, com curvas e muitos caminhões, avisam os Estados Unidos. No inverno, a neve pode fechar estradas de montanha, também em volta de Petra."
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "petra",
+   "lingua": "en",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "a42e59fd8203f0a9efcdc9bf0b9d22906042e5b21d6567423c28272076e7bf1e",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "In an emergency, call 911.",
+     "depois": "In an emergency, call 911. Avoid driving at night, above all on the Desert Highway near Aqaba and on the King’s Highway between Petra and Madaba: they are narrow and winding, with many trucks, the United States warns. In winter, snow can close mountain roads, including around Petra."
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "petra",
+   "lingua": "es",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "4c9196b8d0a444bf703949ad2bcfe4da5c0f2a8e8bd1cdada5dcf2ce609ac627",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En una emergencia, llama al 911.",
+     "depois": "En una emergencia, llama al 911. Evita conducir de noche, sobre todo en la Desert Highway, cerca de Áqaba, y en la King’s Highway, entre Petra y Madaba: son estrechas, con curvas y muchos camiones, advierte Estados Unidos. En invierno, la nieve puede cerrar carreteras de montaña, también alrededor de Petra."
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "petra",
+   "lingua": "fr",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3090c4d8e09824039e0224103abd4f5867b32e9bfebbab3641b40b8f9b1848c7",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En cas d’urgence, appelez le 911.",
+     "depois": "En cas d’urgence, appelez le 911. Évitez de conduire la nuit, surtout sur la Desert Highway, près d’Aqaba, et sur la King’s Highway, entre Pétra et Madaba : elles sont étroites et sinueuses, avec beaucoup de camions, préviennent les États-Unis. En hiver, la neige peut fermer des routes de montagne, y compris autour de Pétra."
+    }
+   ]
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "dead-sea",
+   "lingua": "pt",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "005f00d03597ddb6646a1fa10c681245bce6b1dc9baebfb425df5ccea4b21bd0",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Beba muita água e evite o sol do meio do dia.",
+     "depois": "Beba muita água e evite o sol do meio do dia. Emergência: na Jordânia, 911. Em Israel e na Cisjordânia, polícia 100 e ambulância 101."
+    }
+   ]
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "dead-sea",
+   "lingua": "en",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "810870ce525ac5ecc1249cf8d7ebc4c83d585cb9097319b4bd165394b2587f02",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Drink plenty of water and avoid the midday sun.",
+     "depois": "Drink plenty of water and avoid the midday sun. Emergencies: in Jordan, 911. In Israel and the West Bank, police 100 and ambulance 101."
+    }
+   ]
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "dead-sea",
+   "lingua": "es",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "e5c42bb73c78b54acd6813784c12dd385e0de03d4abb23962d95d83103a86617",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Beba mucha agua y evite el sol del mediodía.",
+     "depois": "Beba mucha agua y evite el sol del mediodía. Emergencias: en Jordania, 911. En Israel y Cisjordania, policía 100 y ambulancia 101."
+    }
+   ]
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "dead-sea",
+   "lingua": "fr",
+   "base": "etiquetas-guias-2026-12-26-1557.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2662472fe4a54ae6a595b8fb8de52beda598b9598a99aea5c2175052f30455ff",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Buvez beaucoup d’eau et évitez le soleil de midi.",
+     "depois": "Buvez beaucoup d’eau et évitez le soleil de midi. Urgences : en Jordanie, 911. En Israël et en Cisjordanie, police 100 et ambulance 101."
+    }
+   ]
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jebel-jais",
+   "lingua": "pt",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "7938ad7628393aeaf2002ac2034be94990378146079157947ebe59892d9049ed",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Não atravesse a pé e não fotografe instalações militares ou de fronteira.",
+     "depois": "Não atravesse a pé e não fotografe instalações militares ou de fronteira. Nos Emirados, fotografar pessoas, locais militares ou aeroportos e publicar na internet insultos ou críticas a governos, instituições ou pessoas pode dar multa, prisão ou expulsão, segundo os Estados Unidos."
+    }
+   ]
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jebel-jais",
+   "lingua": "en",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "9b8d050ddeeeb42d33e35bf3e6d9faa770b8d3c84ad99925808eb23c8422312a",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Do not cross on foot, and do not photograph military or border facilities.",
+     "depois": "Do not cross on foot, and do not photograph military or border facilities. In the UAE, photographing people, military sites or airports, or posting insults or criticism of governments, institutions or people online, can bring fines, jail or deportation, according to the United States."
+    }
+   ]
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jebel-jais",
+   "lingua": "es",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "0faf061e7ee680040fa15ddc8f5ead042cbea10dd459c61e78c0408915a00c1a",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "No cruce a pie ni fotografíe instalaciones militares o fronterizas.",
+     "depois": "No cruce a pie ni fotografíe instalaciones militares o fronterizas. En Emiratos, fotografiar a personas, lugares militares o aeropuertos y publicar en internet insultos o críticas a gobiernos, instituciones o personas puede acabar en multa, cárcel o expulsión, según Estados Unidos."
+    }
+   ]
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jebel-jais",
+   "lingua": "fr",
+   "base": "avisos-4-paises-campos-2026-12-25-2219.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "1c04380d9f906388f79234bb96ebadb3e224b344b6d6281f8f88e2c0ed599ceb",
+    "atualizado-em": "6e0ef768af5e1ba8c04a2c03898777be4adcd1d072fb3cb350310fb078f83170"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières.",
+     "depois": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières. Aux Émirats, photographier des personnes, des sites militaires ou des aéroports et publier en ligne des insultes ou des critiques visant des gouvernements, des institutions ou des personnes peut entraîner une amende, la prison ou l’expulsion, selon les États-Unis."
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "pt",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "1e07cd1656ce57bd28cc3faec9700b636c10641e53b010b67516707b9b44a1e8",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "A fronteira com o Afeganistão também está no nível 3.",
+     "depois": "A fronteira com o Afeganistão também está no nível 3. O Canadá desaconselha viagem não essencial a Gorno-Badakhshan e manda evitar toda viagem a até 10 km da fronteira afegã (14 de outubro de 2026)."
+    },
+    {
+     "antes": "O hospital está longe e o socorro demora.",
+     "depois": "O hospital está longe e o socorro demora. Pelo celular: ambulância 103, polícia 102, bombeiros 101. O Canadá indica o 112. Os atendentes não falam inglês, avisa o Reino Unido."
+    },
+    {
+     "antes": "não pede mais autorização extra para cruzar.",
+     "depois": "não pede mais autorização extra para cruzar. Mas as fronteiras do país podem fechar sem aviso: na semana da viagem, confirme com a agência se ela está aberta."
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "en",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b1381634383e335082d5fc2b9859ee77155585758304df59f07f3e70c51d9430",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "The border with Afghanistan is also at level 3.",
+     "depois": "The border with Afghanistan is also at level 3. Canada advises against non-essential travel to Gorno-Badakhshan and says to avoid all travel within 10 km of the Afghan border (14 October 2026)."
+    },
+    {
+     "antes": "Hospitals are far away and help is slow.",
+     "depois": "Hospitals are far away and help is slow. From a mobile: ambulance 103, police 102, fire 101. Canada gives 112. The operators do not speak English, the United Kingdom warns."
+    },
+    {
+     "antes": "no longer needs an extra permit to cross.",
+     "depois": "no longer needs an extra permit to cross. But the country’s borders can close without notice: in the week of your trip, check with the agency that it is open."
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "es",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "5400a9ab7c023b4d55ed1219f816ef512bc101defb057d96d6141af6b225d97b",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La frontera con Afganistán también está en el nivel 3.",
+     "depois": "La frontera con Afganistán también está en el nivel 3. Canadá desaconseja los viajes no esenciales a Gorno-Badajshán y pide evitar todo viaje a menos de 10 km de la frontera afgana (14 de octubre de 2026)."
+    },
+    {
+     "antes": "El hospital está lejos y la ayuda tarda.",
+     "depois": "El hospital está lejos y la ayuda tarda. Desde el móvil: ambulancia 103, policía 102, bomberos 101. Canadá indica el 112. Los operadores no hablan inglés, avisa el Reino Unido."
+    },
+    {
+     "antes": "ya no pide una autorización extra para cruzar.",
+     "depois": "ya no pide una autorización extra para cruzar. Pero las fronteras del país pueden cerrar sin aviso: en la semana del viaje, confirma con la agencia si está abierto."
+    }
+   ]
+  },
+  {
+   "id": "6b2bd2bacedf2ee8cf819a69",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "karakul-lake-tajikistan",
+   "lingua": "fr",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "e8433078ccf49a48a33ef38cd08cbbf3501aeca9e854d9c7c7d72c100090e8a1",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La frontière avec l’Afghanistan est aussi au niveau 3.",
+     "depois": "La frontière avec l’Afghanistan est aussi au niveau 3. Le Canada déconseille les voyages non essentiels dans le Haut-Badakhchan et demande d’éviter tout voyage à moins de 10 km de la frontière afghane (14 octobre 2026)."
+    },
+    {
+     "antes": "L’hôpital est loin et les secours sont lents.",
+     "depois": "L’hôpital est loin et les secours sont lents. Depuis un portable : ambulance 103, police 102, pompiers 101. Le Canada indique le 112. Les opérateurs ne parlent pas anglais, prévient le Royaume-Uni."
+    },
+    {
+     "antes": "et, depuis juillet 2025, ne demande plus d’autorisation supplémentaire.",
+     "depois": "et, depuis juillet 2025, ne demande plus d’autorisation supplémentaire. Mais les frontières du pays peuvent fermer sans préavis : la semaine du voyage, vérifiez auprès de l’agence qu’il est ouvert."
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "salar-de-uyuni",
+   "lingua": "pt",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "fab750d3da62ca1dc85eb8b567d626adcc0ebb0b3da3486306cf22cbe8fff2e6",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Fora das trilhas o carro pode atolar ou se perder.",
+     "depois": "Fora das trilhas o carro pode atolar ou se perder. O Canadá avisa que o salar fica perigoso nessa época, de novembro a março: veja a previsão do tempo e aceite adiar."
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "salar-de-uyuni",
+   "lingua": "en",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2d115e63614cab574f8ab9eb8d5118bde3e0c1ee520654bfbf4ece28683a9fff",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Off the tracks a vehicle can get stuck or lost.",
+     "depois": "Off the tracks a vehicle can get stuck or lost. Canada warns that the salt flat becomes dangerous in that season, from November to March: check the weather forecast and be ready to postpone."
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "salar-de-uyuni",
+   "lingua": "es",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "480de87a870977787e40f730c366a9ace73d708c4f018583e5fe37a9680fd5a2",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Fuera de las huellas el vehículo puede atascarse o perderse.",
+     "depois": "Fuera de las huellas el vehículo puede atascarse o perderse. Canadá avisa de que el salar se vuelve peligroso en esa época, de noviembre a marzo: mira el pronóstico del tiempo y acepta aplazar la visita."
+    }
+   ]
+  },
+  {
+   "id": "6b2449bf36886cce854c82de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "salar-de-uyuni",
+   "lingua": "fr",
+   "base": "avisos-lugar-certo-05b-0402.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "b5d023d550842e8d23543ed7a710de39f50d3dad78156f14685cb7ad63e32c16",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Hors des pistes, un véhicule peut s’enliser ou se perdre.",
+     "depois": "Hors des pistes, un véhicule peut s’enliser ou se perdre. Le Canada prévient que le salar devient dangereux en cette saison, de novembre à mars : consultez la météo et soyez prêt à reporter la visite."
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "lake-titicaca",
+   "lingua": "pt",
+   "base": "gravar-lote-01-2026-12-25-005315.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "6d8e55b87790e1d36da9360646a35fb163b2f9146e9adb0700993f784d19d6ba",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Na Bolívia, por crime e agitação social (18 de agosto de 2026).",
+     "depois": "Na Bolívia, por crime, agitação social e riscos à saúde (18 de agosto de 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "lake-titicaca",
+   "lingua": "en",
+   "base": "gravar-lote-01-2026-12-25-005315.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "fec45fd051c705afbfe128ddcda54695e5db48fe4ab3c3470f07fa015d1a5c52",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "For Bolivia, because of crime and unrest (18 August 2026).",
+     "depois": "For Bolivia, because of crime, unrest and health risks (18 August 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "lake-titicaca",
+   "lingua": "es",
+   "base": "gravar-lote-01-2026-12-25-005315.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "9691da36fbb1126c25bd2f0ab5737085a026ac4c8e367681ae7ee66df8030763",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En Bolivia, por delincuencia y disturbios (18 de agosto de 2026).",
+     "depois": "En Bolivia, por delincuencia, disturbios y riesgos para la salud (18 de agosto de 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "lake-titicaca",
+   "lingua": "fr",
+   "base": "gravar-lote-01-2026-12-25-005315.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "efabe424a1bfb6b479eb50e835b3320ab277c943506e4f2c05b8c2a6f2521676",
+    "atualizado-em": "77028e931bb8ea0498f1ce7f00a40f9d2ad2950b3d60638b82355ee4910b6580"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Pour la Bolivie, à cause de la criminalité et des troubles (18 août 2026).",
+     "depois": "Pour la Bolivie, à cause de la criminalité, des troubles et des risques sanitaires (18 août 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d58",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tiwanaku",
+   "lingua": "pt",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "fb6ee39930ddfad23e8be3107c5033c1699abc037d721e40c96719d4fe68dbdf",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "por crime e distúrbios (18 de agosto de 2026).",
+     "depois": "por crime, distúrbios e riscos à saúde (18 de agosto de 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d58",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tiwanaku",
+   "lingua": "en",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "04dc6a578901fb7f0e34d3642f65fa767eccd1eb700cb9cab4b4d04403c95c0e",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "because of crime and unrest (18 August 2026).",
+     "depois": "because of crime, unrest and health risks (18 August 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d58",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tiwanaku",
+   "lingua": "es",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "2796d0c569acda7e46ef076bfc5bf9f9c16e4513cf3f7ba8de17f8f28b2381aa",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "por crimen y disturbios (18 de agosto de 2026).",
+     "depois": "por crimen, disturbios y riesgos para la salud (18 de agosto de 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2ce5128252e34827017d58",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tiwanaku",
+   "lingua": "fr",
+   "base": "gravar-lote-04-2026-12-26-230311.json.gz+galeria",
+   "antes_sha256": {
+    "corpo": "dd282d904427ffcc9c245e5895063c23d3d57f7b3a9c19bbd78be4310fbed3cc",
+    "atualizado-em": "333b11d36f03f37b89d308183ba3618b25863b6f818e3adcb74f927772cc2100"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "à cause de la criminalité et de troubles (18 août 2026).",
+     "depois": "à cause de la criminalité, de troubles et de risques sanitaires (18 août 2026)."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kgari",
+   "lingua": "pt",
+   "base": "destinos-2026-12-25-kgari-1-1413.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "bc5392140a64a584d1106a42b5b049849e209f3d5ca9e07582d69c1dff97d645",
+    "atualizado-em": "fdb67bb3e33a91d67a9d5d71c8b5fa6e68ad890377161ca9bed6985c01429474"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Fogueira é proibida, salvo nos locais próprios de Dundubara e Waddy Point.",
+     "depois": "Fogueira é proibida, salvo nos locais próprios de Dundubara e Waddy Point. Em dia de proibição total de fogo, nem ali: confira em fire.qld.gov.au."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kgari",
+   "lingua": "en",
+   "base": "destinos-2026-12-25-kgari-1-1413.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "bfc5a991aa9fa2a88dbbcf91248bc9c5b928fe94e14a8222f52fd292b953752f",
+    "atualizado-em": "fdb67bb3e33a91d67a9d5d71c8b5fa6e68ad890377161ca9bed6985c01429474"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Campfires are banned except in the fire rings at Dundubara and Waddy Point.",
+     "depois": "Campfires are banned except in the fire rings at Dundubara and Waddy Point. On total fire ban days, not even there: check fire.qld.gov.au."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kgari",
+   "lingua": "es",
+   "base": "destinos-2026-12-25-kgari-1-1413.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "3b1fd61c9e9c37e641b1d29f374b8a0a55cfeccad6ae2d89b7b50fb12dd8883f",
+    "atualizado-em": "fdb67bb3e33a91d67a9d5d71c8b5fa6e68ad890377161ca9bed6985c01429474"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Las hogueras están prohibidas, salvo en los lugares preparados de Dundubara y Waddy Point.",
+     "depois": "Las hogueras están prohibidas, salvo en los lugares preparados de Dundubara y Waddy Point. En días de prohibición total de fuego, ni siquiera allí: consulta fire.qld.gov.au."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kgari",
+   "lingua": "fr",
+   "base": "destinos-2026-12-25-kgari-1-1413.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "7fa1c5f6782de235363d300e498e6f817e65985d19edca18f90f5642f3d5cae7",
+    "atualizado-em": "fdb67bb3e33a91d67a9d5d71c8b5fa6e68ad890377161ca9bed6985c01429474"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Les feux sont interdits, sauf dans les foyers de Dundubara et de Waddy Point.",
+     "depois": "Les feux sont interdits, sauf dans les foyers de Dundubara et de Waddy Point. Les jours d’interdiction totale de feu, même pas là : consultez fire.qld.gov.au."
+    }
+   ]
+  },
+  {
+   "id": "6b29d010abd25fcd7873a471",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "altai-mountains-belukha",
+   "lingua": "pt",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "d49d18c0923bd4512ff17114ab0cd26c55bc94c1d1c8b75d2afdb5ffde681493",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Até a conferência da WAS, em 21 de dezembro de 2026",
+     "depois": "Até a conferência da WAS, em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+     "depois": "Avisos conferidos pela WAS em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 19/11/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "nível 4 (29/12/2025), consultado em 21/12/2026",
+     "depois": "nível 4 (29/12/2025), consultado em 27/12/2026"
+    },
+    {
+     "antes": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 1/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "Avisos lidos em 26 de dezembro de 2026",
+     "depois": "Avisos lidos em 27 de dezembro de 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d010abd25fcd7873a471",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "altai-mountains-belukha",
+   "lingua": "en",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "a92046e07da7e2f444dd0ea543aeb1b020cd4ecfda0530f55e1412c8ae164d31",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "When WAS checked on 21 December 2026",
+     "depois": "When WAS checked on 27 December 2026"
+    },
+    {
+     "antes": "Advisories checked by WAS on 21 December 2026",
+     "depois": "Advisories checked by WAS on 27 December 2026"
+    },
+    {
+     "antes": "(updated 2/11/2026), checked on 21/12/2026",
+     "depois": "(updated 19/11/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "level 4 (29/12/2025), checked on 21/12/2026",
+     "depois": "level 4 (29/12/2025), checked on 27/12/2026"
+    },
+    {
+     "antes": "(updated 1/12/2026), checked on 21/12/2026",
+     "depois": "(updated 1/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "Advisories read on 26 December 2026",
+     "depois": "Advisories read on 27 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d010abd25fcd7873a471",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "altai-mountains-belukha",
+   "lingua": "es",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "acb732bb018d55ddad837e925a5d759051a627405e1fa6274e0b1ca4b7804f3f",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En la verificación de la WAS, el 21 de diciembre de 2026",
+     "depois": "En la verificación de la WAS, el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+     "depois": "Avisos verificados por la WAS el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 19/11/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+     "depois": "nivel 4 (29/12/2025), consultado el 27/12/2026"
+    },
+    {
+     "antes": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 1/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "Avisos leídos el 26 de diciembre de 2026",
+     "depois": "Avisos leídos el 27 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d010abd25fcd7873a471",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "altai-mountains-belukha",
+   "lingua": "fr",
+   "base": "avisos-lugar-certo-03-0205.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "eb625f813ac4a8a5a5d53643cf8aebac715bab9fe7ce53054fb8b5ff518d7bad",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Lors de la vérification de la WAS, le 21 décembre 2026",
+     "depois": "Lors de la vérification de la WAS, le 27 décembre 2026"
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 21 décembre 2026",
+     "depois": "Avis vérifiés par la WAS le 27 décembre 2026"
+    },
+    {
+     "antes": "(mis à jour le 2/11/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "niveau 4 (29/12/2025), consulté le 21/12/2026",
+     "depois": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+    },
+    {
+     "antes": "(mis à jour le 1/12/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "Avis lus le 26 décembre 2026",
+     "depois": "Avis lus le 27 décembre 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bcc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "putorana-plateau",
+   "lingua": "pt",
+   "base": "icones-frios-1-1501.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "a16f83f5b557b5ab7e7b3f68cc2f15c9ea9fba81a251269e0dd304dff6ef4e96",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Até a conferência da WAS, em 21 de dezembro de 2026",
+     "depois": "Até a conferência da WAS, em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+     "depois": "Avisos conferidos pela WAS em 27 de dezembro de 2026"
+    },
+    {
+     "antes": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 19/11/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "nível 4 (29/12/2025), consultado em 21/12/2026",
+     "depois": "nível 4 (29/12/2025), consultado em 27/12/2026"
+    },
+    {
+     "antes": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+     "depois": "(atualizado em 1/12/2026), consultado em 27/12/2026"
+    },
+    {
+     "antes": "Avisos lidos em 26 de dezembro de 2026",
+     "depois": "Avisos lidos em 27 de dezembro de 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bcc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "putorana-plateau",
+   "lingua": "en",
+   "base": "icones-frios-1-1501.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "664f780a4813a1d01fb24b4b3ea588e4b8503485334556a13b93003c3ec2603b",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "When WAS checked on 21 December 2026",
+     "depois": "When WAS checked on 27 December 2026"
+    },
+    {
+     "antes": "Advisories checked by WAS on 21 December 2026",
+     "depois": "Advisories checked by WAS on 27 December 2026"
+    },
+    {
+     "antes": "(updated 2/11/2026), checked on 21/12/2026",
+     "depois": "(updated 19/11/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "level 4 (29/12/2025), checked on 21/12/2026",
+     "depois": "level 4 (29/12/2025), checked on 27/12/2026"
+    },
+    {
+     "antes": "(updated 1/12/2026), checked on 21/12/2026",
+     "depois": "(updated 1/12/2026), checked on 27/12/2026"
+    },
+    {
+     "antes": "Advisories read on 26 December 2026",
+     "depois": "Advisories read on 27 December 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bcc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "putorana-plateau",
+   "lingua": "es",
+   "base": "icones-frios-1-1501.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "1ecf2ee2097e8d5f9d36844fd9bb3be68c10aa1d75a1e729ee1657c7fd5e9e4f",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "En la verificación de la WAS, el 21 de diciembre de 2026",
+     "depois": "En la verificación de la WAS, el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+     "depois": "Avisos verificados por la WAS el 27 de diciembre de 2026"
+    },
+    {
+     "antes": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 19/11/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+     "depois": "nivel 4 (29/12/2025), consultado el 27/12/2026"
+    },
+    {
+     "antes": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+     "depois": "(actualizado el 1/12/2026), consultado el 27/12/2026"
+    },
+    {
+     "antes": "Avisos leídos el 26 de diciembre de 2026",
+     "depois": "Avisos leídos el 27 de diciembre de 2026"
+    }
+   ]
+  },
+  {
+   "id": "6b29d3ad2b4fee322e6c7bcc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "putorana-plateau",
+   "lingua": "fr",
+   "base": "icones-frios-1-1501.json.gz+fila",
+   "antes_sha256": {
+    "corpo": "2f6bc8dee28eecc873d4ea8e0ee1676c52f72a180d458c893ba3d0315efd247a",
+    "atualizado-em": "2f1f28e8bca443a3eb93569cce61a05cd78ef739d95fbb537a7795d3b8e70588"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-27T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Lors de la vérification de la WAS, le 21 décembre 2026",
+     "depois": "Lors de la vérification de la WAS, le 27 décembre 2026"
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 21 décembre 2026",
+     "depois": "Avis vérifiés par la WAS le 27 décembre 2026"
+    },
+    {
+     "antes": "(mis à jour le 2/11/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "niveau 4 (29/12/2025), consulté le 21/12/2026",
+     "depois": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+    },
+    {
+     "antes": "(mis à jour le 1/12/2026), consulté le 21/12/2026",
+     "depois": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+    },
+    {
+     "antes": "Avis lus le 26 décembre 2026",
+     "depois": "Avis lus le 27 décembre 2026"
+    }
+   ]
+  }
+ ]
+}
