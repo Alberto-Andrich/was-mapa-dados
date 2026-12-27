@@ -1,0 +1,14 @@
+// Página de mentira com as 18 do CMS + a fila de verdade. Uso: NODE_PATH=<pasta com jsdom> node teste.js
+const {JSDOM}=require('jsdom'),fs=require('fs'),p=require('path');const R=p.join(__dirname,'../../..');const js=fs.readFileSync(p.join(__dirname,'v1/site/galeria-corpo-1.2.0.js'),'utf8');
+const F=JSON.parse(fs.readFileSync(R+'/ferramentas/cms/fila/galeria-thistlegorm-1.json','utf8'));let f=0;const ok=(c,m)=>{if(!c){f++;console.log('FALHA',m)}};const S=[1,9,14,17,18,22,23];
+const roda=(rte,n,extra='')=>{const it=[];for(let i=1;i<=25;i++)if(n===25||!S.includes(i))it.push(`<div role="listitem" class="gal-fotos-item w-dyn-item"><img class="gal-fotos-img" src="cms-${i}.jpg"><div class="gal-fotos-cap"><a class="gal-fotos-credito" href="x">CC BY-SA 4.0</a></div></div>`);
+ const corpo=rte.replace(/<script[^>]*src=[^>]*><\/script>/,'');const w=new JSDOM(`<body><div class="gal-fotos-wrapper"><div role="list" class="gal-fotos-list w-dyn-items">${it.slice(0,n).join('')}</div></div>${extra}<div class="w-richtext">${corpo}</div></body>`,{runScripts:'outside-only',url:'https://x.org/galerias/thistlegorm'}).window;w.eval(js);w.eval(js);return w.document};
+for(const i of F.itens){const l=i.lingua,fd=i.fieldData;ok(fd['fotos-da-galeria'].length===18,l);const d=roda(fd['descricao-rte'],18),x=[...d.querySelectorAll('.gal-fotos-list>.gal-fotos-item')];
+ ok(x.length===25,l+' total '+x.length);x.forEach((e,k)=>{const s=e.querySelector('.gal-fotos-img').getAttribute('src'),n=S.includes(k+1);ok(n?/workers\.dev/.test(s):s===`cms-${k+1}.jpg`,l+' lugar '+(k+1)+' '+s);
+  if(n){const a=e.querySelector('a');ok(/^CC BY-SA \d\.0/.test(a.textContent)&&/commons/.test(a.href)&&e.querySelector('[data-gx-full]').src.endsWith('-1600.webp')&&e.querySelector('.gal-fotos-titulo').textContent&&e.querySelector('.gal-fotos-legenda').textContent&&e.querySelector('div.gal-fotos-credito').textContent&&e.querySelector('.gal-fotos-img').alt,l+' dados '+(k+1))}});
+ ok(!d.querySelector('.lpg-fonte')&&d.querySelectorAll('.lpg p').length===2,l+' texto');if(l==='pt')console.log([...d.querySelectorAll('.lpg p')].map(e=>e.textContent).join('\n'))}
+const d=roda(F.itens[0].fieldData['descricao-rte'],25);ok(d.querySelectorAll('.gal-fotos-item').length===32&&/workers/.test(d.querySelector('.gal-fotos-item:last-child img').src),'conta diferente: vai para o fim');
+// Léo Papini com o 1.2.0: mesmo resultado do 1.1.0
+const L=JSON.parse(fs.readFileSync(R+'/ferramentas/cms/fila/galeria-leonardo-papini-padrao-2.json','utf8')).itens[0].fieldData['descricao-rte'],v=fs.readFileSync(R+'/v1/site/galeria-corpo-1.1.0.js','utf8');
+const rl=s=>{const w=new JSDOM(`<body><div class="gal-fotos-wrapper"></div><div>${L.replace(/<script[^>]*src=[^>]*><\/script>/,'')}</div></body>`,{runScripts:'outside-only',url:'https://x.org/'}).window;w.eval(s);return w.document.body.innerHTML};ok(rl(js)===rl(v),'Léo mudou');
+console.log(f?f+' falhas':'TUDO CERTO');process.exit(f?1:0);

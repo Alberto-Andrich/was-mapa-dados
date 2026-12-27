@@ -1,0 +1,219 @@
+# Eles esperavam o tempo no Ártico. Chegou um barco da Bahia
+Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
+
+- **Quem:** Beto Pandiani e Igor Bely, no catamarã Igloo, filmados por Alberto Andrich e Alexandre Socci; Aleixo Belov, Leonardo Papini e a tripulação do veleiro Fraternidade
+- **Onde e quando:** Cambridge Bay, Nunavut, Canadá; Agosto de 2022
+- **Tipo:** improvável · WAS
+- **Endereço proposto:** /encounters/cambridge-bay-igloo-fraternidade
+
+---
+
+## [pt] Eles esperavam o tempo no Ártico. Chegou um barco da Bahia
+
+**Cartão:** Em agosto de 2022, um catamarã sem motor e um veleiro-escola de Salvador se encontraram numa vila do Ártico canadense.
+
+**Título de busca:** Pandiani e Belov: o encontro em Cambridge Bay, 2022 | WAS
+
+**Descrição:** Beto Pandiani e Igor Bely esperavam o vento em Cambridge Bay quando chegou o Fraternidade, de Aleixo Belov. A história de dois barcos na Passagem Noroeste.
+
+O *Igloo* estava amarrado no píer de Cambridge Bay, no norte do Canadá. Beto Pandiani e Igor Bely tinham chegado em 5 de agosto de 2022, e o mau tempo não os deixava sair. Então apareceu na vila um veleiro de 21 metros que eles já conheciam. Vinha de Salvador.
+
+### A festa a bordo
+
+Quem seguia os dois barcos pela internet viu a cena se formar. Em 6 de agosto, o blog Great White Con anotou que o *Fraternidade* se aproximava de [Cambridge Bay](/world/cambridge-bay) e que o *Igloo* continuava lá. No dia 9, repassou a notícia dada por Beto: eles tinham se encontrado.
+
+A vila tem cerca de 1.700 moradores. O nome dela em inuinnaqtun, Iqaluktuuttiaq, quer dizer lugar de boa pesca. Ali vivia Juliana, uma brasileira casada com o chefe da polícia montada. Foi ela quem ajudou a tripulação de Belov no que faltava. Juliana e os dois grupos se reuniram a bordo do *Fraternidade*. “Nunca tivemos tantos brasileiros juntos”, disse Belov, em nota da expedição.
+
+### Um barco sem motor
+
+[Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) nasceu em Santos. [Igor Bely](/explorers/igor-bely) é filho de navegadores. O *Igloo* tinha 7,6 metros, velas e pedais. Não tinha motor nem cabine. Os dois esperaram uns 20 dias até o gelo sair da baía de Tuktoyaktuk e partiram em 19 de julho, sem barco de apoio.
+
+Alberto Andrich, fundador da WAS, e [Alexandre Socci](/aventureiros-e-exploradores/alexandre-socci) filmavam a [Rota Polar](/world/polar-route). Iam de avião de uma vila a outra, para estar em cada porto antes dos velejadores.
+
+### Um veleiro-escola da Bahia
+
+[Aleixo Belov](/explorers/aleixo-belov) tinha 79 anos e cinco voltas ao mundo. Nasceu na Ucrânia e cresceu na Bahia. Saiu de Salvador em 5 de fevereiro e deixou Nome, no Alasca, em 12 de julho.
+
+Mais ao norte, o gelo fechou o caminho. A tripulação escolheu uma placa grande, cavou um buraco nela, prendeu um cabo e ficou à deriva junto com o gelo. Quando a placa derreteu, trocou por outra. O trecho ruim durou cerca de dez dias. Em Cambridge Bay, contou Belov, quase não havia mais gelo, e ele estava muito feliz: tinha vencido metade da passagem.
+
+O fotógrafo [Leonardo Papini](/aventureiros-e-exploradores/leonardo-papini) vinha a bordo. Ele conta que foi ali que conheceu Beto e Socci.
+
+### Uma notícia levada adiante
+
+O mau tempo segurou o *Igloo* por mais alguns dias. Beto avisou que só poderia sair na noite de sexta-feira, dia 12, e que os dois barcos iam para o mesmo lugar. Ambos passaram por Gjoa Haven, a enseada onde [Roald Amundsen](/explorers/roald-amundsen) passou dois invernos. No começo de setembro, a expedição de Belov informou que tinha encontrado Beto e Igor mais uma vez.
+
+O *Igloo* parou em Arctic Bay no dia 3 de setembro. Faltavam menos de 400 quilômetros para a baía de Baffin, e o verão acabava. O *Fraternidade* completou a [Passagem Noroeste](/world/northwest-passage) naquele mês.
+
+Na saída, ancorou nas ilhas Carey, perto da Groenlândia, ao lado de outro grupo de velejadores, amigos de Beto e Igor. Eles contaram depois, no site Mar Sem Fim, a surpresa de acordar com o barco de Belov ali do lado. A tripulação dele trazia uma notícia: Beto e Igor estavam em Arctic Bay.
+
+> **O que ainda se discute.** Acaso ou combinado? O site ExplorersWeb escreveu que foi puro acaso. Mas o projeto da Rota Polar, em 2019, previa o *Fraternidade* como barco de apoio, e um site de vela repetiu isso em junho de 2022. No fim, o *Igloo* foi sem apoio. Alberto diz que não foi uma coisa nem outra: uns acompanhavam a expedição dos outros, e as datas coincidiram. Falta também o lugar do segundo encontro. Pode ter sido em Gjoa Haven, mas não achamos registro que confirme. E o dia do primeiro só dá para cercar: entre 6 e 9 de agosto.
+
+> **Outro encontro da casa: Minas Gerais.** Antes da segunda volta ao mundo, [Roy Rudnick e Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), do [Mundo por Terra](/world/world-by-land), passaram pela casa de Alberto Andrich, em Minas Gerais. Ele conta que os dois fizeram com ele um curso de produção audiovisual. Depois veio a Latitude 70, de 2014 a 2017: 51 países num Land Rover, com três metas acima dos 70 graus norte, no Alasca, na Rússia e na Noruega. O casal publicou livros e um documentário.
+
+---
+
+## [en] They were waiting out the weather in the Arctic. A boat from Bahia sailed in
+
+**Cartão:** In August 2022 a catamaran with no engine and a training yacht from Salvador, Brazil, met in a village in the Canadian Arctic.
+
+**Título de busca:** Pandiani and Belov: a meeting in Cambridge Bay, 2022 | WAS
+
+**Descrição:** Beto Pandiani and Igor Bely were stuck in Cambridge Bay when Aleixo Belov’s Fraternidade came in. The story of two boats in the Northwest Passage.
+
+The *Igloo* was tied up at the dock in Cambridge Bay, in northern Canada. Beto Pandiani and Igor Bely had arrived on 5 August 2022, and bad weather was keeping them there. Then a 21-metre yacht they already knew turned up in the village. She had come from Salvador, in the Brazilian state of Bahia.
+
+### A party on board
+
+Anyone following the two boats online could see it coming. On 6 August the blog Great White Con noted that *Fraternidade* was nearing [Cambridge Bay](/world/cambridge-bay) and that *Igloo* was still there. On the 9th it passed on Beto’s news: they had met.
+
+The village has about 1,700 people. Its Inuinnaqtun name, Iqaluktuuttiaq, means good fishing place. One of its residents was Juliana, a Brazilian married to the local head of the Mounted Police. Whatever Belov’s crew needed, she helped them find. She and both groups got together aboard *Fraternidade*. “We’ve never had so many Brazilians together,” Belov said in an expedition press release.
+
+### A boat with no engine
+
+[Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) was born in Santos, on the coast of São Paulo. [Igor Bely](/explorers/igor-bely) is the son of sailors. *Igloo* was 7.6 metres long, with sails and pedals, and neither an engine nor a cabin. They waited some 20 days for the ice to clear Tuktoyaktuk’s bay and left on 19 July, with no support boat.
+
+Alberto Andrich, founder of WAS, and [Alexandre Socci](/aventureiros-e-exploradores/alexandre-socci) were filming the [Polar Route](/world/polar-route) expedition. They flew from village to village so as to reach each harbour before the sailors did.
+
+### A training yacht from Bahia
+
+[Aleixo Belov](/explorers/aleixo-belov) was 79 and had sailed around the world five times. Born in Ukraine, he grew up in Bahia. He left Salvador on 5 February and Nome, Alaska, on 12 July.
+
+Farther north the ice shut the way. The crew picked a big floe, dug a hole in it, made a line fast and drifted along with it. When the floe melted, they moved to another. The bad stretch lasted about ten days. By Cambridge Bay, Belov said, there was hardly any ice left, and he was very happy: half the passage was behind him.
+
+The photographer [Leonardo Papini](/aventureiros-e-exploradores/leonardo-papini) was on board. He says that this is where he first met Beto and Socci.
+
+### News carried onward
+
+The weather held *Igloo* a few days more. Beto reported that he could not leave before the evening of Friday the 12th, and that both boats were bound for the same place. Each of them called at Gjoa Haven, the cove where [Roald Amundsen](/explorers/roald-amundsen) spent two winters. In early September Belov’s expedition said it had met Beto and Igor once again.
+
+*Igloo* stopped at Arctic Bay on 3 September. Baffin Bay was less than 400 kilometres away, but summer was over. *Fraternidade* completed the [Northwest Passage](/world/northwest-passage) that month.
+
+On her way out she anchored in the Carey Islands, off Greenland, next to another group of sailors, friends of Beto and Igor. They later wrote on the website Mar Sem Fim of their surprise at waking to find Belov’s boat beside them. His crew had news to share: Beto and Igor were in Arctic Bay.
+
+> **What is still debated.** Chance or plan? The website ExplorersWeb called it pure chance. Yet in 2019 the Polar Route project listed *Fraternidade* as its support boat, and a sailing website repeated this in June 2022. In the end *Igloo* sailed without support. Alberto says it was neither: each team was following the other’s expedition, and the dates happened to match. The place of the second meeting is also missing. It may have been Gjoa Haven, but we have found no record that confirms it. As for the day of the first, we can only narrow it down to between 6 and 9 August.
+
+> **Another meeting of ours: Minas Gerais.** Before their second drive around the world, [Roy Rudnick and Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), of [World by Land](/world/world-by-land), stopped at Alberto Andrich’s home in the Brazilian state of Minas Gerais. He says they took a course in video production with him. Then came Latitude 70, from 2014 to 2017: 51 countries in a Land Rover, with three goals above 70 degrees north, in Alaska, Russia and Norway. The couple went on to publish books and a documentary.
+
+---
+
+## [es] Esperaban buen tiempo en el Ártico. Llegó un barco de Bahía
+
+**Cartão:** En agosto de 2022, un catamarán sin motor y un velero escuela de Salvador de Bahía se encontraron en un pueblo del Ártico canadiense.
+
+**Título de busca:** Pandiani y Belov: el encuentro en Cambridge Bay, 2022 | WAS
+
+**Descrição:** Beto Pandiani e Igor Bely esperaban en Cambridge Bay cuando llegó el Fraternidade, de Aleixo Belov. Historia de dos barcos en el Paso del Noroeste.
+
+El *Igloo* estaba amarrado al muelle de Cambridge Bay, en el norte de Canadá. Beto Pandiani e Igor Bely habían llegado el 5 de agosto de 2022 y el mal tiempo no los dejaba salir. Entonces apareció en el pueblo un velero de 21 metros que ya conocían. Venía de Salvador de Bahía, en Brasil.
+
+### La fiesta a bordo
+
+Quien seguía a los dos barcos por internet lo vio venir. El 6 de agosto, el blog Great White Con anotó que el *Fraternidade* se acercaba a [Cambridge Bay](/world/cambridge-bay) y que el *Igloo* seguía allí. El día 9 difundió la noticia que daba Beto: se habían encontrado.
+
+El pueblo tiene unos 1.700 habitantes. Su nombre en inuinnaqtun, Iqaluktuuttiaq, significa buen lugar de pesca. Allí vivía Juliana, una brasileña casada con el jefe de la policía montada. Ella echó una mano a la tripulación de Belov con todo lo que hizo falta. Juliana y los dos grupos se reunieron a bordo del *Fraternidade*. «Nunca tuvimos tantos brasileños juntos», dijo Belov en una nota de la expedición.
+
+### Un barco sin motor
+
+[Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) nació en Santos, en la costa de São Paulo. [Igor Bely](/explorers/igor-bely) es hijo de navegantes. El *Igloo* medía 7,6 metros y tenía velas y pedales, pero ni motor ni cabina. Esperaron unos 20 días a que el hielo saliera de la bahía de Tuktoyaktuk y zarparon el 19 de julio, sin barco de apoyo.
+
+Alberto Andrich, fundador de la WAS, y [Alexandre Socci](/aventureiros-e-exploradores/alexandre-socci) filmaban la [Ruta Polar](/world/polar-route). Volaban de un pueblo a otro para estar en cada puerto antes que los navegantes.
+
+### Un velero escuela de Bahía
+
+[Aleixo Belov](/explorers/aleixo-belov) tenía 79 años y cinco vueltas al mundo. Nació en Ucrania y creció en Bahía. Salió de Salvador el 5 de febrero y dejó Nome, en Alaska, el 12 de julio.
+
+Más al norte, el hielo cerró el paso. La tripulación eligió un témpano grande, cavó en él un agujero, fijó un cabo y se dejó llevar por la deriva. Cuando se derritió, lo cambió por otro. El mal trago duró unos diez días. En Cambridge Bay, contó Belov, ya casi no había hielo, y él estaba muy feliz: llevaba hecha la mitad del paso.
+
+A bordo iba el fotógrafo [Leonardo Papini](/aventureiros-e-exploradores/leonardo-papini). Cuenta que fue allí donde conoció a Beto y a Socci.
+
+### Una noticia que siguió viaje
+
+El mal tiempo retuvo al *Igloo* unos días más. Beto avisó de que no podría salir hasta la noche del viernes 12, y de que los dos barcos iban al mismo sitio. Ambos pasaron por Gjoa Haven, la ensenada donde [Roald Amundsen](/explorers/roald-amundsen) pasó dos inviernos. A principios de septiembre, la expedición de Belov informó de que había visto a Beto y a Igor una vez más.
+
+El *Igloo* se detuvo en Arctic Bay el 3 de septiembre. Faltaban menos de 400 kilómetros para la bahía de Baffin, y el verano se acababa. El *Fraternidade* completó el [Paso del Noroeste](/world/northwest-passage) ese mismo mes.
+
+A la salida fondeó en las islas Carey, cerca de Groenlandia, junto a otro grupo de navegantes, amigos de Beto e Igor. Ellos contaron después, en el sitio Mar Sem Fim, la sorpresa de despertar con el barco de Belov al lado. Su tripulación traía una noticia: Beto e Igor estaban en Arctic Bay.
+
+> **Lo que aún se discute.** ¿Casualidad o acuerdo? El sitio ExplorersWeb escribió que fue pura casualidad. Pero en 2019 el proyecto de la Ruta Polar contaba con el *Fraternidade* como barco de apoyo, y una web de vela lo repitió en junio de 2022. Al final, el *Igloo* fue sin apoyo. Alberto dice que no fue ni lo uno ni lo otro: cada grupo seguía la expedición del otro, y las fechas coincidieron. Tampoco se sabe dónde fue el segundo encuentro. Pudo ser en Gjoa Haven, pero no hallamos ningún registro que lo confirme. Y el día del primero solo se puede acotar: entre el 6 y el 9 de agosto.
+
+> **Otro encuentro de la casa: Minas Gerais.** Antes de su segunda vuelta al mundo, [Roy Rudnick y Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), de [Mundo por Terra](/world/world-by-land), pasaron por la casa de Alberto Andrich, en Minas Gerais, Brasil. Él cuenta que hicieron con él un curso de producción audiovisual. Después vino Latitude 70, de 2014 a 2017: 51 países en un Land Rover, con tres metas por encima de los 70 grados norte, en Alaska, Rusia y Noruega. La pareja publicó libros y un documental.
+
+---
+
+## [fr] Ils attendaient une éclaircie dans l’Arctique. Un voilier de Bahia arriva
+
+**Cartão:** En août 2022, un catamaran sans moteur et un voilier-école de Salvador se sont croisés dans un village de l’Arctique canadien.
+
+**Título de busca:** Pandiani et Belov : la rencontre de Cambridge Bay, 2022 | WAS
+
+**Descrição:** Beto Pandiani et Igor Bely attendaient à Cambridge Bay quand arriva le Fraternidade d’Aleixo Belov. Deux bateaux dans le passage du Nord-Ouest.
+
+L’*Igloo* était amarré au quai de Cambridge Bay, dans le nord du Canada. Beto Pandiani et Igor Bely y étaient arrivés le 5 août 2022, et le mauvais temps les empêchait de repartir. C’est alors qu’un voilier de 21 mètres, qu’ils connaissaient déjà, est arrivé au village. Il venait de Salvador de Bahia, au Brésil.
+
+### La fête à bord
+
+Ceux qui suivaient les deux bateaux sur internet ont vu la scène se préparer. Le 6 août, le blog Great White Con notait que le *Fraternidade* approchait de [Cambridge Bay](/world/cambridge-bay) et que l’*Igloo* s’y trouvait toujours. Le 9, il relayait la nouvelle donnée par Beto : ils s’étaient retrouvés.
+
+Le village compte environ 1 700 habitants. Son nom en inuinnaqtun, Iqaluktuuttiaq, veut dire bon lieu de pêche. Juliana, une Brésilienne mariée au chef de la police montée, y habitait. Elle a dépanné l’équipage de Belov chaque fois qu’il en a eu besoin. Juliana et les deux groupes se sont réunis à bord du *Fraternidade*. « Nous n’avons jamais eu autant de Brésiliens ensemble », a dit Belov dans un communiqué de l’expédition.
+
+### Un bateau sans moteur
+
+[Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) est né à Santos, sur la côte de São Paulo. [Igor Bely](/explorers/igor-bely) est fils de navigateurs. L’*Igloo* mesurait 7,6 mètres. Il avait des voiles et des pédales, mais ni moteur ni cabine. Les deux hommes ont attendu une vingtaine de jours que la glace quitte la baie de Tuktoyaktuk, puis sont partis le 19 juillet, sans bateau d’assistance.
+
+Alberto Andrich, fondateur de la WAS, et [Alexandre Socci](/aventureiros-e-exploradores/alexandre-socci) filmaient la [Route polaire](/world/polar-route). Ils prenaient l’avion de village en village pour être dans chaque port avant les navigateurs.
+
+### Un voilier-école de Bahia
+
+[Aleixo Belov](/explorers/aleixo-belov) avait 79 ans et cinq tours du monde derrière lui. Né en Ukraine, il a grandi à Bahia. Il avait quitté Salvador le 5 février, puis Nome, en Alaska, le 12 juillet.
+
+Plus au nord, la glace a barré la route. L’équipage a choisi un grand glaçon, y a creusé un trou, y a fixé un cordage et s’est laissé dériver avec lui. Quand il a fondu, il en a changé. Ce mauvais passage a duré une dizaine de jours. À Cambridge Bay, a raconté Belov, il n’y avait presque plus de glace, et il était très heureux : la moitié du chemin était faite.
+
+Le photographe [Leonardo Papini](/aventureiros-e-exploradores/leonardo-papini) était à bord. C’est là, dit-il, qu’il a fait la connaissance de Beto et de Socci.
+
+### Des nouvelles à faire passer
+
+Le mauvais temps a retenu l’*Igloo* quelques jours de plus. Beto annonçait qu’il ne pourrait pas partir avant le soir du vendredi 12, et que les deux bateaux allaient au même endroit. L’un et l’autre sont passés par Gjoa Haven, l’anse où [Roald Amundsen](/explorers/roald-amundsen) vécut deux hivers. Début septembre, l’expédition de Belov a fait savoir qu’elle avait croisé Beto et Igor une fois de plus.
+
+L’*Igloo* s’est arrêté à Arctic Bay le 3 septembre. La baie de Baffin était à moins de 400 kilomètres, mais l’été finissait. Le *Fraternidade* a achevé le [passage du Nord-Ouest](/world/northwest-passage) le même mois.
+
+À la sortie, il a mouillé aux îles Carey, près du Groenland, à côté d’un autre groupe de navigateurs, amis de Beto et d’Igor. Ils ont raconté plus tard, sur le site Mar Sem Fim, leur surprise au réveil : le bateau de Belov était là, tout près. Son équipage apportait une nouvelle : Beto et Igor étaient à Arctic Bay.
+
+> **Ce qui fait encore débat.** Hasard ou rendez-vous ? Le site ExplorersWeb a parlé de pur hasard. Pourtant, en 2019, le projet de la Route polaire prévoyait le *Fraternidade* comme bateau d’assistance, et un site de voile l’a répété en juin 2022. Finalement, l’*Igloo* est parti sans assistance. Pour Alberto, ce n’était ni l’un ni l’autre : chacun suivait l’expédition de l’autre, et les dates ont coïncidé. Il manque aussi le lieu de la seconde rencontre. C’était peut-être Gjoa Haven, mais nous n’avons trouvé aucune trace qui le confirme. Quant au jour de la première, on peut seulement le situer entre le 6 et le 9 août.
+
+> **Une autre rencontre de la maison : le Minas Gerais.** Avant leur second tour du monde, [Roy Rudnick et Michelle Weiss](/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss), de [Mundo por Terra](/world/world-by-land), sont passés chez Alberto Andrich, dans le Minas Gerais, au Brésil. Il raconte qu’ils ont suivi avec lui une formation à la production audiovisuelle. Puis vint Latitude 70, de 2014 à 2017 : 51 pays en Land Rover, avec trois objectifs au-delà de 70 degrés nord, en Alaska, en Russie et en Norvège. Le couple a ensuite publié des livres et un documentaire.
+
+---
+
+## Fontes (vistas em busca em 27/12/2026)
+
+| Fonte | Sustenta |
+|---|---|
+| [Great White Con, The Northwest Passage in 2022 (comentários de 6 e 9/8/2022)](https://greatwhitecon.info/2022/06/the-northwest-passage-in-2022/) | datas do encontro; Beto preso até sexta-feira; mesmo destino |
+| [Náutica: Belov enfrenta o mar gélido (15/8/2022)](https://nautica.com.br/velejador-aleixo-belov-e-tripulacao-enfrentam-o-mar-gelido-do-oceano-artico/) | Nome em 12/7; placa de gelo; dez dias; chegada a Cambridge Bay; Gjoa Haven |
+| [ENaRede: Belov, 2ª etapa (8/9/2022)](http://www.esportenarede.com.br/2022/09/belov-e-tripulacao-enfrentam-2-etapa-da.html) | Juliana; “mais uma vez” com Beto e Igor; Gjoa Haven |
+| [Go Outside: Belov desembarca em Salvador (11/2022)](https://gooutside.com.br/belov-e-tripulacao-desembarcam-em-salvador-apos-expedicao-pelo-mar-congelado-do-artico/) | reunião a bordo do Fraternidade; fala de Belov; datas da viagem |
+| [ExplorersWeb: Catamaran Journey (8/9/2022)](https://explorersweb.com/catamaran-journey-through-northwest-passage-ends-just-400km-short/) | chegada em 5/8; “por acaso”; fim em Arctic Bay |
+| [Náutica: bastidores da travessia (2023)](https://nautica.com.br/experientes-velejadores-revelam-bastidores-de-travessia-inedita-da-passagem-noroeste/) | o Igloo cruzou com o Fraternidade |
+| [Mar Sem Fim: viagem da Kika (2023)](https://marsemfim.com.br/viagem-da-kika-arquipelago-artico-canadense/) | Fraternidade nas ilhas Carey com notícias de Beto e Igor |
+| [Rumo ao Mar: Rota Polar (2019)](https://rumoaomar.org.br/noticias/rota-polar-um-mar-nunca-visto.html) | plano de 2019: Fraternidade como barco de apoio |
+| [Catsailing News (6/2022)](https://www.catsailingnews.com/2022/06/beto-pandianis-cat-for-the-2022-northwest-passage/) | repete o plano do barco de apoio |
+| [Scott Polar Research Institute, lista de travessias (18/11/2022)](https://ciltna.com/wp-content/uploads/2022/11/NWP-2022.pdf) | travessia completa do Fraternidade |
+| [Horizons Unlimited: Latitude 70](https://horizonsunlimited.com/hubb/4-wheels-travel-reports/around-the-world-second-time-83855) | quadro da casa: os três pontos acima de 70 graus |
+| [Registros da WAS: reportagem Rota Polar, perfis de Leonardo Papini e de Roy e Michelle, mapa das expedições; Alberto Andrich, depoimentos de 27/12/2026](https://www.worldadventuresociety.org/world/polar-route) | barco, datas da Rota Polar, relato de Léo, relato de Alberto, números da Latitude 70 |
+
+## Pontos para o mapa da WAS
+
+| Lat | Lon | Lugar | O que é | Fonte |
+|---|---|---|---|---|
+| 69.1139 | -105.0528 | Cambridge Bay (Iqaluktuuttiaq) | o encontro | Wikipédia, Cambridge Bay |
+| 68.625 | -95.8778 | Gjoa Haven | os dois barcos passaram; segundo encontro possível, não confirmado | Wikipédia, Gjoa Haven |
+| 69.44 | -133.03 | Tuktoyaktuk | partida do Igloo, 19/7/2022 | mapa da WAS, rota rotapolar |
+| 73.04 | -85.15 | Arctic Bay | fim da Rota Polar, 3/9/2022 | mapa da WAS, rota rotapolar |
+| -12.97 | -38.5 | Salvador | partida do Fraternidade, 5/2/2022 | mapa da WAS, rota belov-2022 |
+
+## Imagens
+
+- **PEDIR** Foto do encontro a bordo do Fraternidade ou no píer. Alberto, Alexandre Socci, Igor Bely e Leonardo Papini estavam lá ou podem ter. É a abertura certa; as outras são reserva.
+- **TEMOS** v1/leves/6b086fe8d1c4e895ec320377_rp-hero-beto-igor-1600.webp: Beto e Igor no convés do Igloo, em Tuktoyaktuk. Alberto Andrich / WAS. Vista.
+- **TEMOS** v1/leves/6b08e3287c7c69736d074099_6b08e211113d87102446e37a_aleixo-belov-retrato-1600.webp: Belov a bordo, 14/7/2022. Leonardo Papini, CC BY-SA 4.0, Wikimedia Commons.
+- **TEMOS** v1/leves/6b086b182e177d6e40daf412_rp-igloo-1600.webp: o Igloo. Igor Bely / Rota Polar / WAS.

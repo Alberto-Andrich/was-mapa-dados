@@ -5,8 +5,7 @@ Nada foi gravado no CMS, publicado ou enviado ao git. Só criei arquivos nesta p
 Copiar os arquivos de `v1/` primeiro, esperar 200 no Worker, e só depois mexer no Webflow. Publicar o espelho, olhar, e então o oficial.
 ```
 P=ferramentas/respostas-1632-2026-12-27
-cp -n $P/conselho-tecnico/v1/site/*.js $P/galeria-thistlegorm/v1/site/*.js v1/site/
-cp -n $P/galeria-thistlegorm/v1/leves-h/*.webp v1/leves-h/
+cp -n $P/conselho-tecnico/v1/site/*.js v1/site/
 mkdir -p v1/revisao && cp -n $P/creditos-revisao/v1/revisao/* v1/revisao/
 bash ferramentas/cms/espera-worker.sh
 ```
@@ -23,17 +22,10 @@ Mudar um nome: `FORA` ou `GRAFIA` em `gerar.py`, com `VERSAO` nova.
 **Desfazer:** tirar a linha.
 
 ### 2. Galeria do Thistlegorm (16)
-Olhar `folha.jpg`. **7 das 25 são suspeitas** (seis são da série "wrack", de Mike Fox): gal-01 (a capa), 09, 14, 17, 18, 22 e 23. Motivos: crosta com o mesmo grão em metal, pneu e pedra; peixes quase iguais; cor viva demais para 30 m; e, nas seis, tamanho incomum em câmera. É parecer de olho, não prova. A gal-23 não estava na lista de antes. As outras 18 têm ruído, desfoque e partículas de foto comum.
-1. Ler no CMS a galeria (coleção `64deae254b5dc28b318043cd`, slug `thistlegorm`, 4 línguas) e as 25 fotos de `fotos-da-galeria`. **O id não está no repositório.**
-2. Criar 7 itens na coleção Fotos (`thistlegorm-26` a `-32`), com `fotos-novas.json`, do mesmo jeito da galeria de Astrofotografia (15/12).
-3. Montar `LIDO.json` como diz o topo de `galeria.py` e rodar `python3 -B $P/galeria-thistlegorm/galeria.py fila LIDO.json`. Sai `ferramentas/cms/fila/galeria-thistlegorm-1.json`: cada foto nova entra no lugar da antiga, **continuam 25, sem buraco**; mudam também as 3 capas e o texto que falava das peças de locomotiva na areia. "CMS gravar": teste, depois gravar.
-4. Capa nas listas: em Galerias de fotos, `galerias-indice-cedo-1.1.0.js` → `1.2.0.js` (`sha384-Jt5gVAhapprUw1/H0uQaDTMhi+ESE2/yaxLkYkncv7S8S7GBIU6UUt8/FY2namqm`); na Home, `home-galerias-1.0.3.js` → `1.0.4.js` (`sha384-9GwGLToqAFfwlogrSFHxdjdfM7ysatv87Hy3b+uHRc+6YaPNQuB7sZMups1IZzjF`).
-5. Índice da busca com `forcar` = `/galerias/thistlegorm`.
-
-**Desfazer:** gravar de volta a cópia do passo 3 e voltar os dois números. As 7 antigas ficam no CMS, só fora da lista.
-**Visto, não mexi:** 4 fotos reais da galeria têm uma faixa verde fina no pé (gal-08, gal-21 e as "mer-rouge" 3 e 4).
+Refeita sem imagem no Webflow: seguir `galeria-thistlegorm/LEIA.md`. A receita antiga está em `galeria-thistlegorm/antigo/`; não usar.
 
 ### 3. Radar: corais e reserva marinha (15)
+**Já gravado e no espelho em 27/12.** O que segue fica de registro.
 Textos em `radar/textos.py`; o que mudou da proposta, em `radar/SEGUNDA-LEITURA.md`. Nome oficial: **Reserva Natural Marinha Rei Dom Carlos**.
 1. Pelo MCP, criar 2 itens em rascunho na coleção `6b0980a99af63138cccd2430`, nas 4 línguas, só com nome e slug (estão em `radar/itens-novos.json`).
 2. `python3 -B $P/radar/radar.py ID_CORAIS ID_RESERVA` grava `ferramentas/cms/fila/radar-corais-dom-carlos-1.json` (8 itens-língua). "CMS gravar": teste, depois gravar. O campo `foto-principal` importa a foto para o Webflow: tirar da fila se não quiser imagem lá.
@@ -65,8 +57,8 @@ python3 -B $P/creditos-revisao/marcar.py /destinations/aconcagua humanizou "Nome
 ### 5. Perfis pela metade em 30/12 (17)
 `perfis/PERFIS-PELA-METADE.md`: 11 perfis e 2 páginas duplas, o que falta a cada um e o comando pronto.
 
-## Os 6 arquivos apagados em `fotos-guias/thistlegorm-2026-12-27/v1/`
-Não fui eu. Sumiram às 16:35:22, no mesmo instante em que `rascunho-fila.json` foi regravado; meu primeiro arquivo é de 16:37:14. Não os repus. Às 16h54 já estavam de volta, iguais aos do git: alguém os repôs. Copiei daí, sem mudar, os 2 `.js` da capa para `galeria-thistlegorm/v1/site/`.
+## Os 6 arquivos de `fotos-guias/thistlegorm-2026-12-27/v1/`
+Não fui eu que tirei; a conversa principal os repôs às 16h54. Nada pendente.
 
 ## Refazer os testes
-`npm i jsdom` numa pasta de fora e, com `NODE_PATH` apontando para ela: `node conselho-tecnico/teste.js` e `ASSINADOS=/tmp/a.json node creditos-revisao/teste.js` (marcar antes, nesse mesmo arquivo, o Aconcágua com `revisou` e `humanizou`). `radar.py` e `galeria.py` conferem sozinhos.
+`npm i jsdom` numa pasta de fora e, com `NODE_PATH` apontando para ela: `node conselho-tecnico/teste.js` e `ASSINADOS=/tmp/a.json node creditos-revisao/teste.js` (marcar antes, nesse mesmo arquivo, o Aconcágua com `revisou` e `humanizou`). `radar.py` confere sozinho.

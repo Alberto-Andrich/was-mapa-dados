@@ -79,7 +79,7 @@ export const linguaDoPais = (pais, al = '') => Object.hasOwn(DUAS, pais) ? doApa
 // Páginas que o índice da busca só achou em português: ficam sem hreflang até alguém conferir as outras línguas. Conferida: tirar o nome daqui.
 const SO_PT = /^\/historias\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vida|onca-pintada)$/;
 const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
-const CAPA_GALERIA = { 'leonardo-papini': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-02-arco-iris-na-trindade-1600.webp' }; // 27/12/2026: galerias sem campo de imagem no CMS
+const CAPA_GALERIA = { 'leonardo-papini': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-02-arco-iris-na-trindade-1600.webp', 'thistlegorm': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Descendiendo_al_Thistlegorm-cor-was-1600.webp' }; // 27/12/2026: galerias sem campo de imagem no CMS
 // páginas de sistema e de uso interno: fora do mapa do site e sem hreflang
 const SEM_MAPA = /^(?:\/(?:en|es|fr))?\/(?:departamentos|especialidades-do-staff|site-styles|product|checkout|order-confirmation|paypal-checkout|search|reframe|photo-sheet-internal|folha-de-fotos-uso-interno|places-data|dados-lugares|em-breve-[a-z0-9]+|401|404)(?:\/|$)/;
 // 3) Fichas da equipe que só têm o nome (Alberto, 26/12/2026, 07h16): abertas às pessoas, fora do Google e do mapa do site.
