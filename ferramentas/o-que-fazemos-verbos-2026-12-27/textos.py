@@ -219,8 +219,8 @@ PROGRAMAS = {
   links=[('/world/great-explorers-science', ['Exploradores cientistas', 'Scientist explorers', 'Exploradores científicos', 'Explorateurs scientifiques'])]),
 
  'aventura-segura': dict(construcao=True, marca_pt=True,
-  nome=['WAS Aventura Segura'] * 4,
-  glosa=[None, 'Safe Adventure', None, 'Aventure en sécurité'],
+  nome=['Segurança na aventura', 'Safety in adventure', 'Seguridad en la aventura', 'La sécurité dans l’aventure'],  # provisório, sem marca (Alberto, 27/12 13h54)
+  glosa=[None, None, None, None],
   frase=['Para prevenir acidentes: preparar-se melhor e voltar bem para casa.',
          'Preventing accidents: preparing better and getting home safely.',
          'Para prevenir accidentes: prepararse mejor y volver bien a casa.',

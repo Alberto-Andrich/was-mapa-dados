@@ -1,0 +1,178 @@
+{
+ "robert-falcon-scott": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855db16d65d07bf30ddad"
+ },
+ "terra-nova-expedition": {
+  "colecao": "6b1914422cd4eee437582df2",
+  "id": "6b196da1f34e427ee4dbba66"
+ },
+ "edward-wilson": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b1ed9fadca1a7fee4c20e18"
+ },
+ "roald-amundsen": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b08555bee972e8c3d5d72fa"
+ },
+ "amundsen-south-pole": {
+  "colecao": "6b1914422cd4eee437582df2",
+  "id": "6b194adcf69c0e31791e79f2"
+ },
+ "john-hanning-speke": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855f0c3e3a9e5baa52dc3"
+ },
+ "richard-burton": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855df9a0d28e18dcbc66c"
+ },
+ "sidi-mubarak-bombay": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b2d4f4a9eec17b8de638b15",
+  "depois": [
+   "exploradores-lote1.json"
+  ]
+ },
+ "james-bruce": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b13e5d7d289021ffbb42506"
+ },
+ "henry-morton-stanley": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855da07fa9bf44836f830"
+ },
+ "david-livingstone": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855d11fb69a41a2f04a76"
+ },
+ "machu-picchu-lost-found": {
+  "colecao": "6b0aca1b35836e83e4c4dfc8",
+  "id": "6b0acb97f3bcf7bb022171a6"
+ },
+ "hiram-bingham": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b2270a3ee5134d8c8837742",
+  "depois": [
+   "livros-exploradores-1551.json.gz"
+  ]
+ },
+ "machu-picchu": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b2c08911bcdac593d27a6de",
+  "depois": [
+   "avisos-imp-3-2026-12-26-1630.json.gz",
+   "avisos-imp-3-2026-12-26.json"
+  ]
+ },
+ "cusco-sacred-valley": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b2c747a0d3638f58a994ef1",
+  "depois": [
+   "lote9-1.json"
+  ]
+ },
+ "choquequirao": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b2ce5128252e34827017d53",
+  "depois": [
+   "lote10-1.json"
+  ]
+ },
+ "alfred-russel-wallace": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855f4b685dcb63cdf7651"
+ },
+ "charles-darwin": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b08393a94b1cb38e19c613f"
+ },
+ "ali-wallace": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b2dca44ed5e0ac4f2398a9e",
+  "depois": [
+   "exploradores-w75c-1.json"
+  ]
+ },
+ "beagle-voyage": {
+  "colecao": "6b1914422cd4eee437582df2",
+  "id": "6b1946588eaa9cd8a4115dd4"
+ },
+ "juan-sebastian-elcano": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855e35f93b80c34cea58b"
+ },
+ "ferdinand-magellan": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b0855f33bc97bf13e5d216a"
+ },
+ "magellan-elcano-circumnavigation": {
+  "colecao": "6b1914422cd4eee437582df2",
+  "id": "6b193f61e6fe2797e9e734fe"
+ },
+ "piri-reis": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b1ee8c03abe361cc1c8bea4"
+ },
+ "istanbul": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b2c747b9ad66f8944a3ae49",
+  "depois": [
+   "lote9-2.json",
+   "exploradores-w75-1-lugares.json"
+  ]
+ },
+ "bartolomeu-de-gusmao": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b1eeb7082e7fe3f352b72eb"
+ },
+ "alberto-santos-dumont": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b085622262ef9042628962e"
+ },
+ "first-flight-santos-dumont-wright-brothers": {
+  "colecao": "6b2d948b7ca861adf8e627fd",
+  "id": "6b2d94bb7cea7b59bd543520",
+  "depois": [
+   "tribunal-1.json"
+  ]
+ },
+ "los-glaciares-national-park": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b08543927c6d7df4020e1ef",
+  "depois": [
+   "avisos-lugar-certo-07-0227.json.gz",
+   "avisos-lugar-certo-07.json"
+  ]
+ },
+ "reinhold-messner": {
+  "colecao": "6b0837c0a87db1ef502abe95",
+  "id": "6b085617e3b88aa27655d351",
+  "depois": [
+   "so-ano-exploradores-02-0509.json.gz",
+   "so-ano-exploradores-02.json"
+  ]
+ },
+ "bonatti-k2-1954-oxygen": {
+  "colecao": "6b2d948b7ca861adf8e627fd",
+  "id": "6b3129593fe81d6554132a8d",
+  "depois": [
+   "tribunal-lote1.json"
+  ]
+ },
+ "scott-shackleton-huts-ross-island": {
+  "colecao": "6b0837c81c01a8c7356ac72e",
+  "id": "6b2ce5128252e34827017da8",
+  "depois": [
+   "lote10-3.json"
+  ]
+ },
+ "valter-patrial-patagonia": {
+  "colecao": "64deae254b5dc28b318043cd",
+  "id": "64deae264b5dc28b318046e6",
+  "depois": [
+   "galerias-revisao-2026-12-26-1222.json.gz",
+   "galerias-revisao-2026-12-26.json"
+  ]
+ }
+}

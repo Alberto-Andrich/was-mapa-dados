@@ -1,0 +1,1062 @@
+{
+ "titulo": "Onde é o fim do mundo? Parte B",
+ "pesquisa": "2026-12-27, só trechos de busca",
+ "avisos": [
+  "Povos isolados sem coordenadas, distâncias, meio ou vizinho, de propósito. Não levar ao mapa nem aos gráficos.",
+  "null = não achei ou não se aplica; o motivo está em 'nota'."
+ ],
+ "campos": [
+  "lat",
+  "lon",
+  "km_vizinho",
+  "vizinho",
+  "dias_para_chegar",
+  "meio",
+  "moradores",
+  "ano",
+  "frio_recorde",
+  "chegadas_por_ano",
+  "comida",
+  "correio",
+  "medico"
+ ],
+ "lugares": [
+  {
+   "id": "vale-do-javari",
+   "nome": "Vale do Javari",
+   "pais": "Brasil",
+   "capitulo": 6,
+   "regua": "escolha",
+   "lat": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "lon": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "meio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "número de isolados: desconhecido, e não deve ser estimado"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena",
+    "nota": "entrada só com autorização: não ir"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "sentinela-do-norte",
+   "nome": "Sentinela do Norte",
+   "pais": "Índia",
+   "capitulo": 6,
+   "regua": "escolha",
+   "lat": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "lon": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "meio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "omitido de propósito: nada que ajude a achar ou chegar"
+   },
+   "moradores": {
+    "valor": "50 a 200 (estimativa)",
+    "fonte": "https://en.wikipedia.org/wiki/Sentinelese",
+    "nota": "estimativas largas vão de 15 a 500; não usar em gráfico"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2017-pdfs/rs-27122017/1029.pdf",
+    "nota": "entrada proibida por lei: não ir"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "ushuaia",
+   "nome": "Ushuaia",
+   "pais": "Argentina",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": -54.8019,
+    "fonte": "https://www.wikipedia.com/wiki/Ushuaia"
+   },
+   "lon": {
+    "valor": -68.3031,
+    "fonte": "https://www.wikipedia.com/wiki/Ushuaia"
+   },
+   "km_vizinho": {
+    "valor": 46,
+    "fonte": "cálculo próprio, linha reta",
+    "nota": "entre cidades; há povoados mais perto"
+   },
+   "vizinho": {
+    "valor": "Puerto Williams, Chile",
+    "fonte": "cálculo próprio, linha reta"
+   },
+   "dias_para_chegar": {
+    "valor": 0.15,
+    "fonte": "backup-webflow/caribe-2026-12-13/americas-pt-antes.json (guia da casa)",
+    "nota": "cerca de 3h30 de voo desde Buenos Aires"
+   },
+   "meio": {
+    "valor": "avião, estrada (Ruta 3) ou navio",
+    "fonte": "backup-webflow/caribe-2026-12-13/americas-pt-antes.json (guia da casa)"
+   },
+   "moradores": {
+    "valor": 90000,
+    "fonte": "backup-webflow/caribe-2026-12-13/americas-pt-antes.json (guia da casa)",
+    "nota": "arredondado; 82.615 no dado argentino citado pelo Emol em 7/2025"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "guia da casa sem ano"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei em fonte oficial"
+   },
+   "chegadas_por_ano": {
+    "valor": "495 escalas de cruzeiro; mais de 135 mil passageiros",
+    "fonte": "https://economis.com.ar/?p=473670",
+    "nota": "temporada 2025/2026, só navios; a CLIA conta 218.655 passageiros"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   }
+  },
+  {
+   "id": "farol-san-juan-de-salvamento",
+   "nome": "Farol de San Juan de Salvamento, Ilha dos Estados",
+   "pais": "Argentina",
+   "capitulo": 7,
+   "regua": "acesso",
+   "lat": {
+    "valor": -54.7833,
+    "fonte": "https://www.scribd.com/document/413556070/Isla-de-Los-Estados",
+    "nota": "centro da ilha, não o farol"
+   },
+   "lon": {
+    "valor": -64.25,
+    "fonte": "https://www.scribd.com/document/413556070/Isla-de-Los-Estados",
+    "nota": "centro da ilha, não o farol"
+   },
+   "km_vizinho": {
+    "valor": 29,
+    "fonte": "https://transportationhistory.org/2022/05/25/1884-the-inauguration-of-an-inspirational-lighthouse",
+    "nota": "até a ponta da Terra do Fogo, que não é povoado"
+   },
+   "vizinho": {
+    "valor": "ponta leste da Terra do Fogo",
+    "fonte": "https://transportationhistory.org/2022/05/25/1884-the-inauguration-of-an-inspirational-lighthouse"
+   },
+   "dias_para_chegar": {
+    "valor": 1.5,
+    "fonte": "https://viapais.com.ar/malvinas/el-velero-galileo-llego-a-isla-de-los-estados/",
+    "nota": "veleiro desde Ushuaia, 168 milhas náuticas"
+   },
+   "meio": {
+    "valor": "só por mar",
+    "fonte": "https://www.conicet.gov.ar/expedicion-arqueologica-en-isla-de-los-estados-un-enclave-estrategico-para-las-islas-malvinas/?lan=en"
+   },
+   "moradores": {
+    "valor": 0,
+    "fonte": "https://www.argentina.gob.ar/node/331249",
+    "nota": "sem moradores fixos; há um posto da Marinha, número não achado"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "fonte sem data"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": "cerca de 300 turistas",
+    "fonte": "https://www.tiempoar.com.ar/ta_article/macri-declaro-a-la-isla-de-los-estados-como-reserva-natural-silvestre/",
+    "nota": "verão anterior a 8/2016; dado velho"
+   },
+   "comida": {
+    "valor": "navio da Marinha, com a troca do pessoal a cada 45 dias",
+    "fonte": "https://www.argentina.gob.ar/node/182025"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   }
+  },
+  {
+   "id": "puerto-williams",
+   "nome": "Puerto Williams",
+   "pais": "Chile",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": -54.9333,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "lon": {
+    "valor": -67.6167,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "km_vizinho": {
+    "valor": 46,
+    "fonte": "cálculo próprio, linha reta"
+   },
+   "vizinho": {
+    "valor": "Ushuaia, Argentina",
+    "fonte": "cálculo próprio, linha reta",
+    "nota": "Puerto Toro, com 22 pessoas, fica a uns 38 km"
+   },
+   "dias_para_chegar": {
+    "valor": 1.25,
+    "fonte": "https://www.wikipedia.com/wiki/Transbordadora_Austral_Broom_S.A.",
+    "nota": "balsa de cerca de 30 h desde Punta Arenas; de avião, 1 h a 1h30"
+   },
+   "meio": {
+    "valor": "balsa semanal ou avião",
+    "fonte": "https://sites.google.com/site/design4sea/navarino",
+    "nota": "fonte sem data; conferir horários"
+   },
+   "moradores": {
+    "valor": 1608,
+    "fonte": "https://en.wikipedia.org/wiki/Puerto_Williams",
+    "nota": "o Emol diz cerca de 1.800 para o mesmo censo"
+   },
+   "ano": {
+    "valor": 2024,
+    "fonte": "https://en.wikipedia.org/wiki/Puerto_Williams"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "medico": {
+    "valor": "hospital Cristina Calderón; casos graves vão a Punta Arenas",
+    "fonte": "https://www.minsal.cl/?p=15366"
+   }
+  },
+  {
+   "id": "puerto-toro",
+   "nome": "Puerto Toro",
+   "pais": "Chile",
+   "capitulo": 7,
+   "regua": "latitude",
+   "lat": {
+    "valor": -55.0833,
+    "fonte": "https://en.wikipedia.org/wiki/Puerto_Toro"
+   },
+   "lon": {
+    "valor": -67.075,
+    "fonte": "https://en.wikipedia.org/wiki/Puerto_Toro"
+   },
+   "km_vizinho": {
+    "valor": 38,
+    "fonte": "cálculo próprio, linha reta"
+   },
+   "vizinho": {
+    "valor": "Puerto Williams",
+    "fonte": "cálculo próprio, linha reta"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "meio": {
+    "valor": "lancha de pescador ou balsa esporádica; sem estrada",
+    "fonte": "https://www.interpatagonia.com/puerto-williams/puerto-toro-o-povoado-mais-austral.html"
+   },
+   "moradores": {
+    "valor": 22,
+    "fonte": "https://www.interpatagonia.com/puerto-williams/puerto-toro-o-povoado-mais-austral.html"
+   },
+   "ano": {
+    "valor": 2024,
+    "fonte": "https://www.interpatagonia.com/puerto-williams/puerto-toro-o-povoado-mais-austral.html"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   }
+  },
+  {
+   "id": "finisterra",
+   "nome": "Finisterra (Fisterra)",
+   "pais": "Espanha",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 42.8825,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "lon": {
+    "valor": -9.2719,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": "estrada",
+    "fonte": "https://elespanol.com/quincemil/vivir/escapadas/20200715/mejores-planes-cosas-ver-fisterra-visita/505451145_0.html"
+   },
+   "moradores": {
+    "valor": 4700,
+    "fonte": "https://elespanol.com/quincemil/vivir/escapadas/20200715/mejores-planes-cosas-ver-fisterra-visita/505451145_0.html",
+    "nota": "município, aproximado"
+   },
+   "ano": {
+    "valor": 2020,
+    "fonte": "https://elespanol.com/quincemil/vivir/escapadas/20200715/mejores-planes-cosas-ver-fisterra-visita/505451145_0.html",
+    "nota": "ano da reportagem"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "finistere-pointe-de-corsen",
+   "nome": "Finistère, Pointe de Corsen",
+   "pais": "França",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 48.4145,
+    "fonte": "https://en.wikipedia.org/wiki/Pointe_de_Corsen"
+   },
+   "lon": {
+    "valor": -4.7955,
+    "fonte": "https://en.wikipedia.org/wiki/Pointe_de_Corsen"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei; deve ser estrada"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "cabo, sem moradores contados"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "lands-end",
+   "nome": "Land's End",
+   "pais": "Reino Unido",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 50.0686,
+    "fonte": "https://kids.kiddle.co/Land's_End"
+   },
+   "lon": {
+    "valor": -5.7161,
+    "fonte": "https://kids.kiddle.co/Land's_End"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": "estrada",
+    "fonte": "https://360cornwall.uk/locations/lands-end/"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "cabo, sem moradores contados"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": "mais de 500 mil",
+    "fonte": "https://thirdeyetraveller.com/things-to-do-in-lands-end-cornwall/",
+    "nota": "blog, fonte fraca: não publicar sem outra"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "cabo-da-roca",
+   "nome": "Cabo da Roca",
+   "pais": "Portugal",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 38.7833,
+    "fonte": "https://www.visitportugal.com/pt-pt/node/139420"
+   },
+   "lon": {
+    "valor": -9.5,
+    "fonte": "https://www.visitportugal.com/pt-pt/node/139420"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": "estrada",
+    "fonte": "https://www.visitlisboa.com/pt-pt/c/visitas-atividades/atracoes/p/cabo-da-roca"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "cabo, sem moradores contados"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "cabo-norte",
+   "nome": "Cabo Norte (Nordkapp)",
+   "pais": "Noruega",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 71.1725,
+    "fonte": "ferramentas/destinos/conta2/e296.py (guia da casa)"
+   },
+   "lon": {
+    "valor": 25.7844,
+    "fonte": "ferramentas/destinos/conta2/e296.py (guia da casa)"
+   },
+   "km_vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "vizinho": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": "estrada E69; no inverno, em comboio",
+    "fonte": "ferramentas/destinos/conta2/e296.py (guia da casa)"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "cabo, sem moradores contados"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "knivskjellodden",
+   "nome": "Knivskjellodden",
+   "pais": "Noruega",
+   "capitulo": 7,
+   "regua": "nome",
+   "lat": {
+    "valor": 71.1856,
+    "fonte": "https://snl.no/Nordkapp"
+   },
+   "lon": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "km_vizinho": {
+    "valor": 1.45,
+    "fonte": "ferramentas/destinos/conta2/e296.py (guia da casa)",
+    "nota": "quanto passa do Cabo Norte em latitude, não a distância entre os dois"
+   },
+   "vizinho": {
+    "valor": "Cabo Norte",
+    "fonte": "ferramentas/destinos/conta2/e296.py (guia da casa)"
+   },
+   "dias_para_chegar": {
+    "valor": null,
+    "fonte": null,
+    "nota": "lugar de estrada ou trilha: não entra nos gráficos de distância"
+   },
+   "meio": {
+    "valor": "a pé, 18 km ida e volta",
+    "fonte": "https://www.visitnorway.com/listings/knivskjellodden/139047"
+   },
+   "moradores": {
+    "valor": null,
+    "fonte": null,
+    "nota": "cabo, sem moradores contados"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "comida": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   },
+   "medico": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não se aplica"
+   }
+  },
+  {
+   "id": "st-kilda",
+   "nome": "St. Kilda (Hirta)",
+   "pais": "Reino Unido",
+   "capitulo": 8,
+   "regua": "acesso",
+   "lat": {
+    "valor": 57.813,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "lon": {
+    "valor": -8.587,
+    "fonte": null,
+    "nota": "coordenada de referência, sem fonte lida: conferir no mapa da WAS"
+   },
+   "km_vizinho": {
+    "valor": 64,
+    "fonte": "https://bbctodays.pages.dev/news/uk-scotland-highlands-islands-35985243",
+    "nota": "cópia da BBC; achar o original"
+   },
+   "vizinho": {
+    "valor": "North Uist",
+    "fonte": "https://bbctodays.pages.dev/news/uk-scotland-highlands-islands-35985243"
+   },
+   "dias_para_chegar": {
+    "valor": 1,
+    "fonte": "https://www.nts.org.uk/visit/places/st-kilda/planning-your-visit",
+    "nota": "passeio de ida e volta no mesmo dia, se o mar deixar"
+   },
+   "meio": {
+    "valor": "barco",
+    "fonte": "https://en.wikivoyage.org/wiki/St_Kilda"
+   },
+   "moradores": {
+    "valor": 0,
+    "fonte": "https://www.visitscotland.com/things-to-do/unesco-trail/designations/st-kilda",
+    "nota": "sem moradores fixos; há equipes de trabalho. Em 29/8/1930 eram 36"
+   },
+   "ano": {
+    "valor": null,
+    "fonte": null,
+    "nota": "fonte sem data"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": 5112,
+    "fonte": "https://www.inkl.com/news/tiny-scottish-islands-risk-damage-from-over-tourism-as-thousands-add-to-bucket-list",
+    "nota": "média anual desde 2015, notícia de 2022"
+   },
+   "comida": {
+    "valor": "antes de 1930: aves, ovos, ovelha e algum grão. Hoje: a base recebe por barco e tem helicóptero",
+    "fonte": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1471/site-management-statement.pdf",
+    "nota": "a parte antiga é da National Records of Scotland"
+   },
+   "correio": {
+    "valor": "histórico: barquinhos soltos no mar; agência desde 1900",
+    "fonte": "https://nts.org.uk/stories/st-kilda-mailboats-epic-journey",
+    "nota": "agência: core.ac.uk/download/429736273.pdf. Hoje: não achei"
+   },
+   "medico": {
+    "valor": "em 1930: uma enfermeira",
+    "fonte": "https://www.westhighlandmuseum.org.uk/2020/08/29/st-kilda-the-evacuation/",
+    "nota": "hoje: não achei"
+   }
+  },
+  {
+   "id": "trindade",
+   "nome": "Trindade e Martim Vaz",
+   "pais": "Brasil",
+   "capitulo": 9,
+   "regua": "distância",
+   "lat": {
+    "valor": -20.508,
+    "fonte": "https://www.marinha.mil.br/secirm/en/node/22",
+    "nota": "meio do intervalo publicado"
+   },
+   "lon": {
+    "valor": -29.317,
+    "fonte": "https://www.marinha.mil.br/secirm/en/node/22",
+    "nota": "meio do intervalo publicado"
+   },
+   "km_vizinho": {
+    "valor": 1140,
+    "fonte": "https://www.marinha.mil.br/secirm/pt-br/node/592",
+    "nota": "outras fontes: 1.167 e 1.200"
+   },
+   "vizinho": {
+    "valor": "Vitória (ES)",
+    "fonte": "https://www.marinha.mil.br/secirm/pt-br/node/592"
+   },
+   "dias_para_chegar": {
+    "valor": 3.5,
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIVChamada392012PROTRINDADE.pdf",
+    "nota": "2012"
+   },
+   "meio": {
+    "valor": "navio da Marinha",
+    "fonte": "https://www.marinha.mil.br/secirm/pt-br/node/592"
+   },
+   "moradores": {
+    "valor": 32,
+    "fonte": "https://www.sociedademilitar.com.br/2026/09/ilha-da-trindade-poit-marinha-guarnicao-vitoria-2022j.html",
+    "nota": "militares; a Marinha diz cerca de 36"
+   },
+   "ano": {
+    "valor": 2026,
+    "fonte": "https://www.sociedademilitar.com.br/2026/09/ilha-da-trindade-poit-marinha-guarnicao-vitoria-2022j.html"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": 6,
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoVChamada392012FormulrioLogsticoProtrindade.doc",
+    "nota": "navios de apoio, um a cada dois meses; pode haver extras"
+   },
+   "comida": {
+    "valor": "navio a cada dois meses, com guindaste e bote",
+    "fonte": "https://www.sociedademilitar.com.br/2026/12/a-mais-de-1-100-km-do-continente-marinha-mantem-presenca-desde-1957-em-ilha-brasileira-que-recebe-milhares-de-ninhos-de-tartarugas-verdes-e-abriga-laboratorios-cientificos-nbd.html"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "medico": {
+    "valor": "caso grave sai por navio e helicóptero",
+    "fonte": "https://www.marinha.mil.br/salvamarbrasil/node/77",
+    "nota": "se há médico fixo: não achei"
+   }
+  },
+  {
+   "id": "sao-pedro-e-sao-paulo",
+   "nome": "São Pedro e São Paulo",
+   "pais": "Brasil",
+   "capitulo": 9,
+   "regua": "distância",
+   "lat": {
+    "valor": 0.91694,
+    "fonte": "https://www.wikipedia.com/wiki/St_Paul%27s_Rocks"
+   },
+   "lon": {
+    "valor": -29.34583,
+    "fonte": "https://www.wikipedia.com/wiki/St_Paul%27s_Rocks"
+   },
+   "km_vizinho": {
+    "valor": 610,
+    "fonte": "https://www.marinetechnologynews.com/blogs/tags/aspsp",
+    "nota": "outras fontes: 520 e 627; de Natal, 1.100 (Marinha) ou 1.010 (CNPq)"
+   },
+   "vizinho": {
+    "valor": "Fernando de Noronha",
+    "fonte": "https://www.marinetechnologynews.com/blogs/tags/aspsp"
+   },
+   "dias_para_chegar": {
+    "valor": 3,
+    "fonte": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/6289/6020/23099",
+    "nota": "navio desde Natal; cerca de quatro dias de barco"
+   },
+   "meio": {
+    "valor": "navio ou barco",
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf"
+   },
+   "moradores": {
+    "valor": 4,
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf",
+    "nota": "pesquisadores em rodízio de 15 dias; mínimo de três"
+   },
+   "ano": {
+    "valor": 2012,
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf",
+    "nota": "conferir a ocupação durante a obra de 2025/2026"
+   },
+   "frio_recorde": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei"
+   },
+   "chegadas_por_ano": {
+    "valor": 25,
+    "fonte": "https://www.portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1167/1114/4133",
+    "nota": "conta própria: 432 expedições em 17 anos"
+   },
+   "comida": {
+    "valor": "água do mar dessalinizada",
+    "fonte": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2012/chamada-ndeg-39-2012/AnexoIIChamadal392012PROARQUIPLAGO.pdf",
+    "nota": "é só a água; a comida deve vir no barco da troca, mas não li isso escrito"
+   },
+   "correio": {
+    "valor": null,
+    "fonte": null,
+    "nota": "não achei; internet desde 2008"
+   },
+   "medico": {
+    "valor": "não há médico citado; treino de primeiros socorros, kit e telefone por satélite",
+    "fonte": "https://portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1804/1766/6517"
+   }
+  }
+ ]
+}

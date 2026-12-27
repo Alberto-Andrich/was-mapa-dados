@@ -54,11 +54,12 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 123 | **Alta** (até 29/12) | 27/12 12h17 | Lives de 2020 no site: ver se as gravações ainda abrem no Instagram da WAS (há links de 6 partes) ou se ele tem os arquivos; faltam a do Alasca e a primeira, com Celso Cavallini | Olhar e dizer |
 | 124 | Média | 27/12 12h20 | Perfil de Karl Weyprecht: ler o trecho da briga com Payer (revólver), escrito como relato do diário | Ler e dizer se fica |
 | 125 | Média | 27/12 12h33 | Master plans: os cinco programas de 2027 são History, Lives, Embaixadores, Aventura Segura e um mutirão do Conservation? Os cinco verbos (Encontrar, Explorar, Conhecer, Ensinar, Cuidar) organizam a página "O que fazemos"? | RESPONDIDA 27/12 12h56: sim, os cinco como base (pode trocar algum); os verbos organizam a página |
-| 126 | Alta | 27/12 13h40 | "O que fazemos" em cinco verbos: imagem enviada. Posso aplicar no espelho assim? | Sim, não ou mudar algo |
-| 127 | Média | 27/12 13h40 | Nome do programa de segurança: "Aventura Segura" já é usado por um programa brasileiro. Fica ou vira "WAS Ida e Volta"? | Escolher um |
-| 128 | Média | 27/12 13h40 | WAS na Escola e WAS Science já aparecem em "O que fazemos", com a etiqueta "Em construção"? | Sim ou não |
-| 129 | Média | 27/12 13h40 | Mistérios e Sobreviventes na home no mesmo formato do Tribunal (3 com foto e 6 só de texto)? | Sim ou não |
-| 130 | Baixa | 27/12 13h40 | Perfil de Weyprecht: o trecho "Dois chefes e uma briga" fica? | Sim ou não |
+| 126 | Alta | 27/12 13h40 | "O que fazemos" em cinco verbos: imagem enviada. Posso aplicar no espelho assim? | RESPONDIDA 27/12 13h50: sim, como na imagem |
+| 127 | Média | 27/12 13h40 | Nome do programa de segurança: "Aventura Segura" já é usado por um programa brasileiro. Fica ou vira "WAS Ida e Volta"? | RESPONDIDA 27/12 13h54: nenhum dos dois; precisa de outro nome (sugeri WAS Safety, WAS Ponto de Retorno, WAS Sentinela) |
+| 128 | Média | 27/12 13h40 | WAS na Escola e WAS Science já aparecem em "O que fazemos", com a etiqueta "Em construção"? | RESPONDIDA 27/12 13h54: sim |
+| 129 | Média | 27/12 13h40 | Mistérios e Sobreviventes na home no mesmo formato do Tribunal (3 com foto e 6 só de texto)? | RESPONDIDA 27/12 13h54: sim |
+| 130 | Baixa | 27/12 13h40 | Perfil de Weyprecht: o trecho "Dois chefes e uma briga" fica? | RESPONDIDA 27/12 13h54: fica |
+| 131 | Média | 27/12 14h00 | Nome do programa de segurança: WAS Safety, WAS Ponto de Retorno, WAS Sentinela ou outro? | Escolher |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 

@@ -1,0 +1,1648 @@
+{
+ "robert-falcon-scott": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "com dois companheiros, a 18 quilômetros de",
+    "depois": "com dois companheiros, a cerca de 20 quilômetros de"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a cerca de 18 quilômetros do depósito One Ton",
+    "depois": "a cerca de 20 quilômetros do depósito One Ton"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "escritos até o fim marcaram gerações.</p>",
+    "depois": "escritos até o fim marcaram gerações. O Tribunal da História compara os argumentos em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "with two companions, 18 kilometers from",
+    "depois": "with two companions, about 20 kilometers from"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "about 18 kilometers from One Ton Depot",
+    "depois": "about 20 kilometers from One Ton Depot"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "left their mark on generations.</p>",
+    "depois": "left their mark on generations. The Court of History weighs the arguments in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "con dos compañeros, a 18 kilómetros de",
+    "depois": "con dos compañeros, a unos 20 kilómetros de"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a unos 18 kilómetros del depósito One Ton",
+    "depois": "a unos 20 kilómetros del depósito One Ton"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "escritos hasta el final marcaron a generaciones.</p>",
+    "depois": "escritos hasta el final marcaron a generaciones. El Tribunal de la Historia compara los argumentos en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "avec deux compagnons, à 18 kilomètres d’",
+    "depois": "avec deux compagnons, à environ 20 kilomètres d’"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "à environ 18 kilomètres du dépôt One Ton",
+    "depois": "à environ 20 kilomètres du dépôt One Ton"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "ont marqué des générations.</p>",
+    "depois": "ont marqué des générations. Le Tribunal de l’Histoire compare les arguments dans {{caso}}</p>"
+   }
+  ]
+ },
+ "terra-nova-expedition": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a cerca de 18 quilômetros de um depósito",
+    "depois": "a cerca de 20 quilômetros de um depósito"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">18 km</div>",
+    "depois": ">~20 km</div>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "do grupo polar não são contestados.</p>",
+    "depois": "do grupo polar não são contestados. O Tribunal da História põe lado a lado o plano e o frio daquele março em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "about 18 kilometres from a food depot",
+    "depois": "about 20 kilometres from a food depot"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">18 km</div>",
+    "depois": ">~20 km</div>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "spirit of the polar party are not in question.</p>",
+    "depois": "spirit of the polar party are not in question. The Court of History sets the plan beside the cold of that March in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a unos 18 kilómetros de un depósito",
+    "depois": "a unos 20 kilómetros de un depósito"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">18 km</div>",
+    "depois": ">~20 km</div>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "el valor y el espíritu científico del grupo polar.</p>",
+    "depois": "el valor y el espíritu científico del grupo polar. El Tribunal de la Historia pone lado a lado el plan y el frío de aquel marzo en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "à environ 18 kilomètres d’un dépôt",
+    "depois": "à environ 20 kilomètres d’un dépôt"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">18 km</div>",
+    "depois": ">~20 km</div>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "du groupe polaire ne sont pas contestés.</p>",
+    "depois": "du groupe polaire ne sont pas contestés. Le Tribunal de l’Histoire met face à face le plan et le froid de ce mois de mars dans {{caso}}</p>"
+   }
+  ]
+ },
+ "edward-wilson": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a cerca de 18 quilômetros de um depósito",
+    "depois": "a cerca de 20 quilômetros de um depósito"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "que tenha discordado das escolhas finais.</p>",
+    "depois": "que tenha discordado das escolhas finais. O debate está no Tribunal da História, em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "about 18 kilometres from a food depot",
+    "depois": "about 20 kilometres from a food depot"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "that he disagreed with the final choices.</p>",
+    "depois": "that he disagreed with the final choices. The debate is in the Court of History, in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "a unos 18 kilómetros de un depósito",
+    "depois": "a unos 20 kilómetros de un depósito"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "de que discrepara de las decisiones finales.</p>",
+    "depois": "de que discrepara de las decisiones finales. El debate está en el Tribunal de la Historia, en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "à environ 18 kilomètres d’un dépôt",
+    "depois": "à environ 20 kilomètres d’un dépôt"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "qu’il ait désapprouvé les décisions finales.</p>",
+    "depois": "qu’il ait désapprouvé les décisions finales. Le débat est au Tribunal de l’Histoire, dans {{caso}}</p>"
+   }
+  ]
+ },
+ "roald-amundsen": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "cada lição que tinha aprendido no gelo.</p>",
+    "depois": "cada lição que tinha aprendido no gelo. O Tribunal da História examina o plano de Scott em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "every lesson he had learned on the ice.</p>",
+    "depois": "every lesson he had learned on the ice. The Court of History looks at Scott’s own plan in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "cada lección que había aprendido en el hielo.</p>",
+    "depois": "cada lección que había aprendido en el hielo. El Tribunal de la Historia examina el plan de Scott en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "de chaque leçon apprise dans les glaces.</p>",
+    "depois": "de chaque leçon apprise dans les glaces. Le Tribunal de l’Histoire examine le plan de Scott dans {{caso}}</p>"
+   }
+  ]
+ },
+ "amundsen-south-pole": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "dos episódios mais conhecidos da exploração.</p>",
+    "depois": "dos episódios mais conhecidos da exploração. O Tribunal da História examina o que deu errado com os britânicos em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "the best-known episodes in exploration.</p>",
+    "depois": "the best-known episodes in exploration. The Court of History examines what went wrong for the British party in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "los episodios más conocidos de la exploración.</p>",
+    "depois": "los episodios más conocidos de la exploración. El Tribunal de la Historia examina qué les falló a los británicos en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "les plus connus de l’exploration.</p>",
+    "depois": "les plus connus de l’exploration. Le Tribunal de l’Histoire examine ce qui a mal tourné pour les Britanniques dans {{caso}}</p>"
+   }
+  ]
+ },
+ "scott-shackleton-huts-ross-island": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "morrem na volta do Polo Sul.</div>",
+    "depois": "morrem na volta do Polo Sul. O caso está no Tribunal da História, em {{caso}}</div>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "on the way back from the South Pole.</div>",
+    "depois": "on the way back from the South Pole. The case is in the Court of History, in {{caso}}</div>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "mueren al volver del Polo Sur.</div>",
+    "depois": "mueren al volver del Polo Sur. El caso está en el Tribunal de la Historia, en {{caso}}</div>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "scott",
+    "antes": "meurent au retour du pôle Sud.</div>",
+    "depois": "meurent au retour du pôle Sud. Le dossier est au Tribunal de l’Histoire, dans {{caso}}</div>"
+   }
+  ]
+ },
+ "john-hanning-speke": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "A sua descoberta foi contestada",
+    "depois": "A sua conclusão foi contestada"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Descobriu o Lago Vitória e a saída do Nilo, nas Cataratas Ripon, em 1862</div>",
+    "depois": "Foi o primeiro europeu a ver o Lago Vitória, em 1858, e a saída do Nilo, nas Cataratas Ripon, em 1862</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">descoberta do Lago Vitória<",
+    "depois": ">chegada ao Lago Vitória<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Descobre o Lago Vitória.<",
+    "depois": ">É o primeiro europeu a ver o Lago Vitória.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Stanley confirma a sua descoberta.<",
+    "depois": ">Stanley confirma a sua conclusão.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "o explorador inglês que descobriu o Lago Vitória e a saída do Nilo",
+    "depois": "o primeiro europeu a ver o Lago Vitória e a saída do Nilo"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "descricao-seo",
+    "antes": "o explorador inglês que descobriu o Lago Vitória e a saída do Nilo",
+    "depois": "o primeiro europeu a ver o Lago Vitória e a saída do Nilo"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "resumo",
+    "antes": "Descobriu o Lago Vitória e o lugar onde o Nilo sai do lago, nas Cataratas Ripon, em 1862.",
+    "depois": "Foi o primeiro europeu a ver o Lago Vitória, em 1858, e o lugar onde o Nilo sai do lago, nas Cataratas Ripon, em 1862."
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "o lago é a grande fonte do Nilo.</p>",
+    "depois": "o lago é a grande fonte do Nilo. O que se chama de nascente ainda se discute: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "His discovery was disputed",
+    "depois": "His conclusion was disputed"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Discovered Lake Victoria and the outflow of the Nile, at Ripon Falls, in 1862</div>",
+    "depois": "Was the first European to see Lake Victoria, in 1858, and the outflow of the Nile, at Ripon Falls, in 1862</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">discovery of Lake Victoria<",
+    "depois": ">arrival at Lake Victoria<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Discovers Lake Victoria.<",
+    "depois": ">Is the first European to see Lake Victoria.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Stanley confirms his discovery.<",
+    "depois": ">Stanley confirms his conclusion.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "the English explorer who discovered Lake Victoria and the Nile's outflow",
+    "depois": "the first European to see Lake Victoria and the Nile's outflow"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "descricao-seo",
+    "antes": "the English explorer who discovered Lake Victoria and the Nile's outflow",
+    "depois": "the first European to see Lake Victoria and the Nile's outflow"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "resumo",
+    "antes": "He discovered Lake Victoria and the place where the Nile leaves the lake, at Ripon Falls, in 1862.",
+    "depois": "He was the first European to see Lake Victoria, in 1858, and the place where the Nile leaves the lake, at Ripon Falls, in 1862."
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "the lake is the great source of the Nile.</p>",
+    "depois": "the lake is the great source of the Nile. What counts as the source is still debated: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Su descubrimiento fue cuestionado por Richard Burton y solo se confirmó",
+    "depois": "Su conclusión fue cuestionada por Richard Burton y solo se confirmó"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Descubrió el lago Victoria y la salida del Nilo, en las cataratas Ripon, en 1862</div>",
+    "depois": "Fue el primer europeo en ver el lago Victoria, en 1858, y la salida del Nilo, en las cataratas Ripon, en 1862</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">descubrimiento del lago Victoria<",
+    "depois": ">llegada al lago Victoria<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Descubre el lago Victoria.<",
+    "depois": ">Es el primer europeo en ver el lago Victoria.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Stanley confirma su descubrimiento.<",
+    "depois": ">Stanley confirma su conclusión.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "el explorador inglés que descubrió el lago Victoria y la salida del Nilo",
+    "depois": "el primer europeo en ver el lago Victoria y la salida del Nilo"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "descricao-seo",
+    "antes": "el explorador inglés que descubrió el lago Victoria y la salida del Nilo",
+    "depois": "el primer europeo en ver el lago Victoria y la salida del Nilo"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "resumo",
+    "antes": "Descubrió el lago Victoria y el lugar donde el Nilo sale del lago, en las cataratas Ripon, en 1862.",
+    "depois": "Fue el primer europeo en ver el lago Victoria, en 1858, y el lugar donde el Nilo sale del lago, en las cataratas Ripon, en 1862."
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "el lago es la gran fuente del Nilo.</p>",
+    "depois": "el lago es la gran fuente del Nilo. Qué se entiende por fuente aún se discute: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Sa découverte fut contestée",
+    "depois": "Sa conclusion fut contestée"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Il découvrit le lac Victoria et la sortie du Nil, aux chutes Ripon, en 1862</div>",
+    "depois": "Il fut le premier Européen à voir le lac Victoria, en 1858, et la sortie du Nil, aux chutes Ripon, en 1862</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">découverte du lac Victoria<",
+    "depois": ">arrivée au lac Victoria<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Découvre le lac Victoria.<",
+    "depois": ">Est le premier Européen à voir le lac Victoria.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Stanley confirme sa découverte.<",
+    "depois": ">Stanley confirme sa conclusion.<"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "l’explorateur anglais qui découvrit le lac Victoria et la sortie du Nil",
+    "depois": "le premier Européen à voir le lac Victoria et la sortie du Nil"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "descricao-seo",
+    "antes": "l’explorateur anglais qui découvrit le lac Victoria et la sortie du Nil",
+    "depois": "le premier Européen à voir le lac Victoria et la sortie du Nil"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "resumo",
+    "antes": "Il découvrit le lac Victoria et l’endroit où le Nil sort du lac, aux chutes Ripon, en 1862.",
+    "depois": "Il fut le premier Européen à voir le lac Victoria, en 1858, et l’endroit où le Nil sort du lac, aux chutes Ripon, en 1862."
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "le lac est la grande source du Nil.</p>",
+    "depois": "le lac est la grande source du Nil. Ce qu’on appelle une source fait encore débat : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ },
+ "richard-burton": {
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Speke partit seul vers le nord et découvrit le lac Victoria",
+    "depois": "Speke partit seul vers le nord et atteignit le lac Victoria"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "resumo",
+    "antes": "découvrit le lac Tanganyika avec Speke",
+    "depois": "atteignit le lac Tanganyika avec Speke"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "grandes polémiques de l’histoire de l’exploration.</p>",
+    "depois": "grandes polémiques de l’histoire de l’exploration. Le Tribunal de l’Histoire reprend cette discussion dans {{caso}}</p>"
+   }
+  ],
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "das maiores polêmicas da história da exploração.</p>",
+    "depois": "das maiores polêmicas da história da exploração. O Tribunal da História refaz essa discussão em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "greatest controversies in the history of exploration.</p>",
+    "depois": "greatest controversies in the history of exploration. The Court of History goes over that argument in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "mayores polémicas de la historia de la exploración.</p>",
+    "depois": "mayores polémicas de la historia de la exploración. El Tribunal de la Historia repasa esa discusión en {{caso}}</p>"
+   }
+  ]
+ },
+ "sidi-mubarak-bombay": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "chamavam de Nyanza e que Speke batizou de Vitória.</p>",
+    "depois": "chamavam de Nyanza e que Speke batizou de Vitória. O Tribunal da História lembra quem já conhecia o lago em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "on its shores called Nyanza and that Speke named Victoria.</p>",
+    "depois": "on its shores called Nyanza and that Speke named Victoria. The Court of History recalls who already knew the lake in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "llamaban Nyanza y que Speke bautizó Victoria.</p>",
+    "depois": "llamaban Nyanza y que Speke bautizó Victoria. El Tribunal de la Historia recuerda quiénes ya conocían el lago en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "appelaient Nyanza et que Speke baptisa Victoria.</p>",
+    "depois": "appelaient Nyanza et que Speke baptisa Victoria. Le Tribunal de l’Histoire rappelle qui connaissait déjà le lac dans {{caso}}</p>"
+   }
+  ]
+ },
+ "james-bruce": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "mostraram que a descrição de Lobo estava certa.</p>",
+    "depois": "mostraram que a descrição de Lobo estava certa. O Nilo Azul e o Nilo Branco são comparados no Tribunal da História, em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "has shown that Lobo’s description was correct.</p>",
+    "depois": "has shown that Lobo’s description was correct. The Blue Nile and the White Nile are compared in the Court of History, in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "que la descripción de Lobo era correcta.</p>",
+    "depois": "que la descripción de Lobo era correcta. El Nilo Azul y el Nilo Blanco se comparan en el Tribunal de la Historia, en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "que la description de Lobo était exacte.</p>",
+    "depois": "que la description de Lobo était exacte. Le Nil Bleu et le Nil Blanc sont comparés au Tribunal de l’Histoire, dans {{caso}}</p>"
+   }
+  ]
+ },
+ "henry-morton-stanley": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "Poucos exploradores percorreram tanto do continente.</p>",
+    "depois": "Poucos exploradores percorreram tanto do continente. A parte dele na busca do Nilo está no Tribunal da História, em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "Few explorers covered so much of the continent.</p>",
+    "depois": "Few explorers covered so much of the continent. His part in the search for the Nile is in the Court of History, in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "Pocos exploradores recorrieron tanto del continente.</p>",
+    "depois": "Pocos exploradores recorrieron tanto del continente. Su parte en la búsqueda del Nilo está en el Tribunal de la Historia, en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "Peu d’explorateurs parcoururent autant le continent.</p>",
+    "depois": "Peu d’explorateurs parcoururent autant le continent. Sa part dans la quête du Nil est au Tribunal de l’Histoire, dans {{caso}}</p>"
+   }
+  ]
+ },
+ "david-livingstone": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "no fim do tráfico de escravizados na África oriental.</p>",
+    "depois": "no fim do tráfico de escravizados na África oriental. A busca pelo Nilo está no Tribunal da História, em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "in ending the slave trade in East Africa.</p>",
+    "depois": "in ending the slave trade in East Africa. The search for the Nile is in the Court of History, in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "en el fin de la trata de esclavos en África oriental.</p>",
+    "depois": "en el fin de la trata de esclavos en África oriental. La búsqueda del Nilo está en el Tribunal de la Historia, en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "nilo",
+    "antes": "la fin de la traite des esclaves en Afrique de l’Est.</p>",
+    "depois": "la fin de la traite des esclaves en Afrique de l’Est. La quête du Nil est au Tribunal de l’Histoire, dans {{caso}}</p>"
+   }
+  ]
+ },
+ "machu-picchu-lost-found": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "foi esquecendo esse detalhe.</p>",
+    "depois": "foi esquecendo esse detalhe. O Tribunal da História junta as provas em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "he gradually forgot that detail.</p>",
+    "depois": "he gradually forgot that detail. The Court of History gathers the evidence in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "fue olvidando ese detalle.</p>",
+    "depois": "fue olvidando ese detalle. El Tribunal de la Historia reúne las pruebas en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "ce détail lui sortit peu à peu de la tête.</p>",
+    "depois": "ce détail lui sortit peu à peu de la tête. Le Tribunal de l’Histoire réunit les preuves dans {{caso}}</p>"
+   }
+  ]
+ },
+ "hiram-bingham": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "<div class='dw-stat-n'>2012</div>",
+    "depois": "<div class='dw-stat-n'>2011</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Yale começou a devolvê-las em 2012",
+    "depois": "Yale começou a devolvê-las em 2011"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "até apresentar a descoberta como sua.</p>",
+    "depois": "até apresentar a descoberta como sua. O Tribunal da História compara esses registros em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "<div class='dw-stat-n'>2012</div>",
+    "depois": "<div class='dw-stat-n'>2011</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Yale began returning them in 2012",
+    "depois": "Yale began returning them in 2011"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "until he presented the discovery as his own.</p>",
+    "depois": "until he presented the discovery as his own. The Court of History compares these records in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "<div class='dw-stat-n'>2012</div>",
+    "depois": "<div class='dw-stat-n'>2011</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Yale empezó a devolverlas en 2012",
+    "depois": "Yale empezó a devolverlas en 2011"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "hasta presentar el descubrimiento como suyo.</p>",
+    "depois": "hasta presentar el descubrimiento como suyo. El Tribunal de la Historia compara esos registros en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "<div class='dw-stat-n'>2012</div>",
+    "depois": "<div class='dw-stat-n'>2011</div>"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Yale commença à les rendre en 2012",
+    "depois": "Yale commença à les rendre en 2011"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "jusqu’à présenter la découverte comme la sienne.</p>",
+    "depois": "jusqu’à présenter la découverte comme la sienne. Le Tribunal de l’Histoire compare ces documents dans {{caso}}</p>"
+   }
+  ]
+ },
+ "machu-picchu": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "e estão na Casa Concha, em Cusco.</p>",
+    "depois": "e estão na Casa Concha, em Cusco. O Tribunal da História conta quem chegou antes em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "and are at Casa Concha, in Cusco.</p>",
+    "depois": "and are at Casa Concha, in Cusco. The Court of History looks at who got there earlier in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "y están en la Casa Concha, en Cusco.</p>",
+    "depois": "y están en la Casa Concha, en Cusco. El Tribunal de la Historia cuenta quiénes llegaron antes en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "et se trouvent à la Casa Concha, à Cusco.</p>",
+    "depois": "et se trouvent à la Casa Concha, à Cusco. Le Tribunal de l’Histoire raconte qui y était venu avant dans {{caso}}</p>"
+   }
+  ]
+ },
+ "cusco-sacred-valley": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "e estão na Casa Concha, em Cusco. O quéchua dos incas",
+    "depois": "e estão na Casa Concha, em Cusco. O papel dele está no Tribunal da História, em {{caso}} O quéchua dos incas"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "and are at Casa Concha, in Cusco. Quechua, the language of the Incas,",
+    "depois": "and are at Casa Concha, in Cusco. His part in the story is in the Court of History, in {{caso}} Quechua, the language of the Incas,"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "y están en la Casa Concha, en Cusco. El quechua de los incas",
+    "depois": "y están en la Casa Concha, en Cusco. Su papel está en el Tribunal de la Historia, en {{caso}} El quechua de los incas"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "et se trouvent à la Casa Concha, à Cusco. Le quechua des Incas",
+    "depois": "et se trouvent à la Casa Concha, à Cusco. Son rôle est au Tribunal de l’Histoire, dans {{caso}} Le quechua des Incas"
+   }
+  ]
+ },
+ "choquequirao": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "e não o último refúgio dos incas. Desde 2004",
+    "depois": "e não o último refúgio dos incas. Dois anos depois ele chegou a Machu Picchu: veja, no Tribunal da História, {{caso}} Desde 2004"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "and not the last refuge of the Incas. From 2004",
+    "depois": "and not the last refuge of the Incas. Two years later he reached Machu Picchu: see, in the Court of History, {{caso}} From 2004"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "y no el último refugio de los incas. Desde 2004",
+    "depois": "y no el último refugio de los incas. Dos años después llegó a Machu Picchu: véase, en el Tribunal de la Historia, {{caso}} Desde 2004"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "machupicchu",
+    "antes": "et non au dernier refuge des Incas. À partir de 2004",
+    "depois": "et non au dernier refuge des Incas. Deux ans plus tard, il atteignit Machu Picchu : voir, au Tribunal de l’Histoire, {{caso}} À partir de 2004"
+   }
+  ]
+ },
+ "alfred-russel-wallace": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Em fevereiro de 1858, na ilha de Ternate, Wallace estava de cama",
+    "depois": "Em fevereiro de 1858, nas Molucas, Wallace estava de cama"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "com quem já trocava cartas.</p>",
+    "depois": "com quem já trocava cartas. O ensaio está assinado em Ternate, mas o diário de campo o põe naquele mês na ilha vizinha, Gilolo, hoje Halmahera.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "sobre o tema de <em>Darwinismo</em>.</p>",
+    "depois": "sobre o tema de <em>Darwinismo</em>. O Tribunal da História compara os textos dos dois em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "In February 1858, on the island of Ternate, Wallace was in bed",
+    "depois": "In February 1858, in the Moluccas, Wallace was in bed"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "with whom he was already corresponding.</p>",
+    "depois": "with whom he was already corresponding. The essay is signed at Ternate, but his field journal puts him that month on the neighbouring island of Gilolo, now Halmahera.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "on the subject <em>Darwinism</em>.</p>",
+    "depois": "on the subject <em>Darwinism</em>. The Court of History compares the papers of both men in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "En febrero de 1858, en la isla de Ternate, Wallace estaba en cama",
+    "depois": "En febrero de 1858, en las Molucas, Wallace estaba en cama"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "con quien ya se carteaba.</p>",
+    "depois": "con quien ya se carteaba. El ensayo está firmado en Ternate, pero su diario de campo lo sitúa ese mes en la isla vecina, Gilolo, hoy Halmahera.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "sobre el tema <em>El darwinismo</em>.</p>",
+    "depois": "sobre el tema <em>El darwinismo</em>. El Tribunal de la Historia compara los textos de ambos en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "En février 1858, sur l’île de Ternate, Wallace était alité",
+    "depois": "En février 1858, aux Moluques, Wallace était alité"
+   },
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "avec qui il correspondait déjà.</p>",
+    "depois": "avec qui il correspondait déjà. L’essai est signé de Ternate, mais son journal de terrain le place ce mois-là sur l’île voisine de Gilolo, aujourd’hui Halmahera.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "sur le sujet <em>Darwinisme</em>.</p>",
+    "depois": "sur le sujet <em>Darwinisme</em>. Le Tribunal de l’Histoire compare les écrits des deux hommes dans {{caso}}</p>"
+   }
+  ]
+ },
+ "charles-darwin": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "são lidos juntos na Linnean Society de Londres.</div>",
+    "depois": "são lidos juntos na Linnean Society de Londres. A parte de cada um está no Tribunal da História, em {{caso}}</div>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "are read together at the Linnean Society of London.</div>",
+    "depois": "are read together at the Linnean Society of London. What each man contributed is in the Court of History, in {{caso}}</div>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "se leen juntos en la Linnean Society de Londres.</div>",
+    "depois": "se leen juntos en la Linnean Society de Londres. La parte de cada uno está en el Tribunal de la Historia, en {{caso}}</div>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "sont lus ensemble à la Linnean Society de Londres.</div>",
+    "depois": "sont lus ensemble à la Linnean Society de Londres. La part de chacun est au Tribunal de l’Histoire, dans {{caso}}</div>"
+   }
+  ]
+ },
+ "ali-wallace": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "<a href='/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+    "depois": "<a href='/explorers/charles-darwin' class='dw-link'>Darwin</a>. O Tribunal da História conta o que cada um fez em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "<a href='/en/explorers/charles-darwin' class='dw-link'>Darwin</a>’s.</p>",
+    "depois": "<a href='/en/explorers/charles-darwin' class='dw-link'>Darwin</a>’s. The Court of History sets out what each man did in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "<a href='/es/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+    "depois": "<a href='/es/explorers/charles-darwin' class='dw-link'>Darwin</a>. El Tribunal de la Historia cuenta qué hizo cada uno en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "<a href='/fr/explorers/charles-darwin' class='dw-link'>Darwin</a>.</p>",
+    "depois": "<a href='/fr/explorers/charles-darwin' class='dw-link'>Darwin</a>. Le Tribunal de l’Histoire raconte ce que fit chacun dans {{caso}}</p>"
+   }
+  ]
+ },
+ "beagle-voyage": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "que explicou a evolução por seleção natural.</p>",
+    "depois": "que explicou a evolução por seleção natural. Alfred Russel Wallace chegou à mesma ideia: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "which explained evolution by natural selection.</p>",
+    "depois": "which explained evolution by natural selection. Alfred Russel Wallace had reached the same idea: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "que explicó la evolución por selección natural.</p>",
+    "depois": "que explicó la evolución por selección natural. Alfred Russel Wallace llegó a la misma idea: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "evolucao",
+    "antes": "qui expliqua l’évolution par la sélection naturelle.</p>",
+    "depois": "qui expliqua l’évolution par la sélection naturelle. Alfred Russel Wallace était arrivé à la même idée : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ },
+ "juan-sebastian-elcano": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Volta a Sanlúcar com 18 homens",
+    "depois": ">A Victoria volta a Sanlúcar com 18 homens"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "Primus circumdedisti me: o primeiro que me deu a volta.</p>",
+    "depois": "Primus circumdedisti me: o primeiro que me deu a volta. Enrique, que Magalhães escravizou em Malaca, já tinha dado quase toda a volta em 1521: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Returns to Sanlúcar with 18 men",
+    "depois": ">The Victoria returns to Sanlúcar with 18 men"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "Primus circumdedisti me: you were the first to sail around me.</p>",
+    "depois": "Primus circumdedisti me: you were the first to sail around me. Enrique, whom Magellan enslaved in Malacca, had already covered most of the circle by 1521: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Vuelve a Sanlúcar con 18 hombres",
+    "depois": ">La Victoria vuelve a Sanlúcar con 18 hombres"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "Primus circumdedisti me: el primero que me diste la vuelta.</p>",
+    "depois": "Primus circumdedisti me: el primero que me diste la vuelta. Enrique, a quien Magallanes esclavizó en Malaca, ya había dado casi toda la vuelta en 1521: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": ">Rentre à Sanlúcar avec 18 hommes",
+    "depois": ">La Victoria rentre à Sanlúcar avec 18 hommes"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "Primus circumdedisti me : tu as été le premier à faire mon tour.</p>",
+    "depois": "Primus circumdedisti me : tu as été le premier à faire mon tour. Enrique, que Magellan avait réduit en esclavage à Malacca, avait déjà fait presque tout le tour en 1521 : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ },
+ "ferdinand-magellan": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "com ele terminaram a viagem que ele começou.</p>",
+    "depois": "com ele terminaram a viagem que ele começou. Enrique, que ele escravizou em Malaca, já tinha dado quase toda a volta em 1521: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "who arrived with him finished the voyage he began.</p>",
+    "depois": "who arrived with him finished the voyage he began. Enrique, whom he enslaved in Malacca, had already covered most of the circle by 1521: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "con él terminaron el viaje que él empezó.</p>",
+    "depois": "con él terminaron el viaje que él empezó. Enrique, a quien esclavizó en Malaca, ya había dado casi toda la vuelta en 1521: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "avec lui terminèrent le voyage qu’il avait commencé.</p>",
+    "depois": "avec lui terminèrent le voyage qu’il avait commencé. Enrique, qu’il avait réduit en esclavage à Malacca, avait déjà fait presque tout le tour en 1521 : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ },
+ "magellan-elcano-circumnavigation": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "“foste o primeiro a dar a volta em mim”.</p>",
+    "depois": "“foste o primeiro a dar a volta em mim”. O Tribunal da História examina se Enrique, escravizado por Magalhães, chegou antes, em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "\"you were the first to sail around me\".</p>",
+    "depois": "\"you were the first to sail around me\". The Court of History asks whether Enrique, enslaved by Magellan, got there earlier, in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "«fuiste el primero en darme la vuelta».</p>",
+    "depois": "«fuiste el primero en darme la vuelta». El Tribunal de la Historia examina si Enrique, esclavizado por Magallanes, llegó antes, en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "voltaaomundo",
+    "antes": "à faire le tour de moi ».</p>",
+    "depois": "à faire le tour de moi ». Le Tribunal de l’Histoire se demande si Enrique, réduit en esclavage par Magellan, l’a devancé, dans {{caso}}</p>"
+   }
+  ]
+ },
+ "piri-reis": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "um ajuste comum nos mapas da época.</p>",
+    "depois": "um ajuste comum nos mapas da época. O Tribunal da História examina a tese em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "a common adjustment on maps of the time.</p>",
+    "depois": "a common adjustment on maps of the time. The Court of History examines the claim in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "un ajuste común en los mapas de la época.</p>",
+    "depois": "un ajuste común en los mapas de la época. El Tribunal de la Historia examina la tesis en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "un ajustement courant sur les cartes de l’époque.</p>",
+    "depois": "un ajustement courant sur les cartes de l’époque. Le Tribunal de l’Histoire examine cette thèse dans {{caso}}</p>"
+   }
+  ]
+ },
+ "istanbul": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "e só é exposto de vez em quando. Em 24 de abril de 1915",
+    "depois": "e só é exposto de vez em quando. Há quem veja nele a Antártica: o caso está no Tribunal da História, em {{caso}} Em 24 de abril de 1915"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "and it is only shown now and then. On 24 April 1915",
+    "depois": "and it is only shown now and then. Some see Antarctica in it: the case is in the Court of History, in {{caso}} On 24 April 1915"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "y solo se expone de vez en cuando. El 24 de abril de 1915",
+    "depois": "y solo se expone de vez en cuando. Hay quien ve en él la Antártida: el caso está en el Tribunal de la Historia, en {{caso}} El 24 de abril de 1915"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "pirireis",
+    "antes": "et on ne l’expose que de temps en temps. Le 24 avril 1915",
+    "depois": "et on ne l’expose que de temps en temps. Certains y voient l’Antarctique : le dossier est au Tribunal de l’Histoire, dans {{caso}} Le 24 avril 1915"
+   }
+  ]
+ },
+ "bartolomeu-de-gusmao": {
+  "pt": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Nos dias seguintes vieram as tentativas bem-sucedidas, a mais lembrada em 8 de agosto de 1709, na Casa da Índia, em Lisboa: diante do rei, da rainha, da corte e do núncio, o cardeal Conti, futuro papa Inocêncio XIII, um pequeno balão de papel aquecido por uma chama subiu cerca de quatro metros. Era a prova de que o ar quente, mais leve, podia levantar um objeto.</p>",
+    "depois": "Nos dias seguintes vieram as tentativas bem-sucedidas. No dia 5, diante do rei, um pequeno balão de papel aquecido por uma chama subiu cerca de quatro metros. Era a prova de que o ar quente, mais leve, podia levantar um objeto. Outra notícia da época fala do dia 8, com subida e descida suaves. O núncio, o cardeal Conti, futuro papa Inocêncio XIII, contou as provas numa carta a Roma.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "É lenda: não há registro de voo tripulado dele.</p>",
+    "depois": "É lenda: não há registro de voo tripulado dele. O Tribunal da História reúne os testemunhos em {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Successful attempts followed in the next days, the best remembered on 8 August 1709 at the Casa da Índia in Lisbon: before the king, the queen, the court and the papal nuncio, Cardinal Conti, the future Pope Innocent XIII, a small paper balloon heated by a flame rose about four metres. It proved that hot, lighter air could lift an object.</p>",
+    "depois": "Successful attempts followed in the next days. On the 5th, before the king, a small paper balloon heated by a flame rose about four metres. It proved that hot, lighter air could lift an object. Another report of the time speaks of the 8th, with a gentle rise and descent. The papal nuncio, Cardinal Conti, the future Pope Innocent XIII, described the trials in a letter to Rome.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "A legend: there is no record of any crewed flight by him.</p>",
+    "depois": "A legend: there is no record of any crewed flight by him. The Court of History gathers the testimony in {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "En los días siguientes llegaron los intentos con éxito, el más recordado el 8 de agosto de 1709 en la Casa de la India, en Lisboa: ante el rey, la reina, la corte y el nuncio, el cardenal Conti, futuro papa Inocencio XIII, un pequeño globo de papel calentado por una llama subió unos cuatro metros. Era la prueba de que el aire caliente, más ligero, podía levantar un objeto.</p>",
+    "depois": "En los días siguientes llegaron los intentos con éxito. El día 5, ante el rey, un pequeño globo de papel calentado por una llama subió unos cuatro metros. Era la prueba de que el aire caliente, más ligero, podía levantar un objeto. Otra noticia de la época habla del día 8, con subida y bajada suaves. El nuncio, el cardenal Conti, futuro papa Inocencio XIII, contó las pruebas en una carta a Roma.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "Es leyenda: no hay registro de ningún vuelo tripulado suyo.</p>",
+    "depois": "Es leyenda: no hay registro de ningún vuelo tripulado suyo. El Tribunal de la Historia reúne los testimonios en {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao",
+    "campo": "corpo",
+    "antes": "Les essais réussis suivirent les jours suivants, le plus célèbre le 8 août 1709 à la Casa da Índia, à Lisbonne : devant le roi, la reine, la cour et le nonce, le cardinal Conti, futur pape Innocent XIII, un petit ballon de papier chauffé par une flamme s’éleva d’environ quatre mètres. C’était la preuve que l’air chaud, plus léger, pouvait soulever un objet.</p>",
+    "depois": "Les essais réussis suivirent les jours suivants. Le 5, devant le roi, un petit ballon de papier chauffé par une flamme s’éleva d’environ quatre mètres. C’était la preuve que l’air chaud, plus léger, pouvait soulever un objet. Un autre récit de l’époque parle du 8, avec une montée et une descente douces. Le nonce, le cardinal Conti, futur pape Innocent XIII, raconta les essais dans une lettre à Rome.</p>"
+   },
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "C’est une légende : aucun vol habité de sa part n’est attesté.</p>",
+    "depois": "C’est une légende : aucun vol habité de sa part n’est attesté. Le Tribunal de l’Histoire réunit les témoignages dans {{caso}}</p>"
+   }
+  ]
+ },
+ "first-flight-santos-dumont-wright-brothers": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "dizem que ele voou em 1901, em Connecticut.</li>",
+    "depois": "dizem que ele voou em 1901, em Connecticut. Bem antes, em 1709, um pequeno balão de ar quente subiu em Lisboa: veja {{caso}}</li>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "say he flew in Connecticut in 1901.</li>",
+    "depois": "say he flew in Connecticut in 1901. Long before, in 1709, a small hot-air balloon rose in Lisbon: see {{caso}}</li>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "dicen que voló en 1901, en Connecticut.</li>",
+    "depois": "dicen que voló en 1901, en Connecticut. Mucho antes, en 1709, un pequeño globo de aire caliente subió en Lisboa: véase {{caso}}</li>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "disent qu’il vola en 1901, dans le Connecticut.</li>",
+    "depois": "disent qu’il vola en 1901, dans le Connecticut. Bien avant, en 1709, un petit ballon à air chaud s’éleva à Lisbonne : voir {{caso}}</li>"
+   }
+  ]
+ },
+ "alberto-santos-dumont": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "ajudaram a convencer o mundo de que o avião era real.</p>",
+    "depois": "ajudaram a convencer o mundo de que o avião era real. Quase dois séculos antes, outro brasileiro fez subir um balão de papel em Lisboa: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "helped convince the world that the airplane was real.</p>",
+    "depois": "helped convince the world that the airplane was real. Almost two centuries earlier, another man born in Brazil sent up a paper balloon in Lisbon: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "ayudaron a convencer al mundo de que el avión era real.</p>",
+    "depois": "ayudaron a convencer al mundo de que el avión era real. Casi dos siglos antes, otro brasileño hizo subir un globo de papel en Lisboa: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "gusmao",
+    "antes": "aidèrent à convaincre le monde que l’avion était réel.</p>",
+    "depois": "aidèrent à convaincre le monde que l’avion était réel. Près de deux siècles plus tôt, un autre Brésilien fit monter un ballon de papier à Lisbonne : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ },
+ "los-glaciares-national-park": {
+  "pt": [
+   {
+    "tipo": "correcao e ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "O italiano Cesare Maestri diz ter escalado o Cerro Torre; seu companheiro Toni Egger morre na descida, e a subida nunca foi comprovada.</div>",
+    "depois": "O italiano Cesare Maestri conta ter chegado ao topo do Cerro Torre com Toni Egger, que morre na montanha. A subida nunca foi comprovada. O caso está no Tribunal da História, em {{caso}}</div>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "correcao e ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "Italian Cesare Maestri claims to have climbed Cerro Torre; his partner Toni Egger dies on the descent, and the ascent was never proven.</div>",
+    "depois": "The Italian Cesare Maestri reports reaching the top of Cerro Torre with Toni Egger, who dies on the mountain. The ascent was never proven. The case is in the Court of History, in {{caso}}</div>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "correcao e ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "El italiano Cesare Maestri asegura haber escalado el Cerro Torre; su compañero Toni Egger muere en el descenso, y el ascenso nunca se comprobó.</div>",
+    "depois": "El italiano Cesare Maestri cuenta que llegó a la cumbre del Cerro Torre con Toni Egger, que muere en la montaña. La ascensión nunca se comprobó. El caso está en el Tribunal de la Historia, en {{caso}}</div>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "correcao e ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "L’Italien Cesare Maestri affirme avoir gravi le Cerro Torre ; son compagnon Toni Egger meurt pendant la descente, et l’ascension n’a jamais été prouvée.</div>",
+    "depois": "L’Italien Cesare Maestri raconte avoir atteint le sommet du Cerro Torre avec Toni Egger, qui meurt sur la montagne. L’ascension n’a jamais été prouvée. Le dossier est au Tribunal de l’Histoire, dans {{caso}}</div>"
+   }
+  ]
+ },
+ "reinhold-messner": {
+  "pt": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "à relação entre as pessoas e as montanhas.</p>",
+    "depois": "à relação entre as pessoas e as montanhas. Em 2009, num livro sobre o Cerro Torre, negou a subida que Cesare Maestri dizia ter feito em 1959: veja, no Tribunal da História, {{caso}}</p>"
+   }
+  ],
+  "en": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "to the relationship between people and mountains.</p>",
+    "depois": "to the relationship between people and mountains. In 2009, in a book on Cerro Torre, he denied the ascent Cesare Maestri said he had made in 1959: see, in the Court of History, {{caso}}</p>"
+   }
+  ],
+  "es": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "a la relación entre las personas y las montañas.</p>",
+    "depois": "a la relación entre las personas y las montañas. En 2009, en un libro sobre el Cerro Torre, negó la ascensión que Cesare Maestri decía haber hecho en 1959: véase, en el Tribunal de la Historia, {{caso}}</p>"
+   }
+  ],
+  "fr": [
+   {
+    "tipo": "ligacao",
+    "campo": "corpo",
+    "caso": "cerrotorre",
+    "antes": "à la relation entre les hommes et les montagnes.</p>",
+    "depois": "à la relation entre les hommes et les montagnes. En 2009, dans un livre sur le Cerro Torre, il nia l’ascension que Cesare Maestri disait avoir faite en 1959 : voir, au Tribunal de l’Histoire, {{caso}}</p>"
+   }
+  ]
+ }
+}

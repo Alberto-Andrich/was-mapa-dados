@@ -1,0 +1,174 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "SO LEITURA (modo teste): texto atual das páginas que ganham ligação do Tribunal, lote 2",
+ "itens": [
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017da8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "scott-shackleton-huts-ross-island",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "machu-picchu",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "machu-picchu",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "machu-picchu",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "machu-picchu",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cusco-sacred-valley",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cusco-sacred-valley",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cusco-sacred-valley",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747a0d3638f58a994ef1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cusco-sacred-valley",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "choquequirao",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "choquequirao",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "choquequirao",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2ce5128252e34827017d53",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "choquequirao",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "istanbul",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "istanbul",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "istanbul",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae49",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "istanbul",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "los-glaciares-national-park",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "los-glaciares-national-park",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "los-glaciares-national-park",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b08543927c6d7df4020e1ef",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "los-glaciares-national-park",
+   "lingua": "fr",
+   "fieldData": {}
+  }
+ ]
+}

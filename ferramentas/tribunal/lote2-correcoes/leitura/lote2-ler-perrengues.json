@@ -1,0 +1,62 @@
+{
+ "colecao": "6b0a4414927d38441aee179b",
+ "aviso": "SO LEITURA (modo teste)",
+ "itens": [
+  {
+   "id": "6b1ee40bc9fcd05935684680",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "speke-beetle-ear",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684680",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "speke-beetle-ear",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684680",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "speke-beetle-ear",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684680",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "speke-beetle-ear",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684688",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cherry-garrard-penguin-eggs",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684688",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cherry-garrard-penguin-eggs",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684688",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cherry-garrard-penguin-eggs",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ee40bc9fcd05935684688",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cherry-garrard-penguin-eggs",
+   "lingua": "fr",
+   "fieldData": {}
+  }
+ ]
+}

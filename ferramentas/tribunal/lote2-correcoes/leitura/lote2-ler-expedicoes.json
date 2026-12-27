@@ -1,0 +1,118 @@
+{
+ "colecao": "6b1914422cd4eee437582df2",
+ "aviso": "SO LEITURA (modo teste): texto atual das páginas que ganham ligação do Tribunal, lote 2",
+ "itens": [
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "terra-nova-expedition",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "terra-nova-expedition",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "terra-nova-expedition",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b196da1f34e427ee4dbba66",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "terra-nova-expedition",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "amundsen-south-pole",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "amundsen-south-pole",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "amundsen-south-pole",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b194adcf69c0e31791e79f2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "amundsen-south-pole",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beagle-voyage",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beagle-voyage",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beagle-voyage",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1946588eaa9cd8a4115dd4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beagle-voyage",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b193f61e6fe2797e9e734fe",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "magellan-elcano-circumnavigation",
+   "lingua": "fr",
+   "fieldData": {}
+  }
+ ]
+}
