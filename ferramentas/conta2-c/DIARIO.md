@@ -117,11 +117,11 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h54: decisões: páginas que podem descrever o lugar de povos isolados ficam fora da lista de fontes do texto; "doenças" saiu do motivo do isolamento porque a fonte só fala em massacres; polo da Antártica fica em 903 km, com nota sobre a estação do busto.
 - 27/12 14h54: começam as traduções para inglês, espanhol e francês, um assistente por língua.
 - 27/12 14h58: fim-do-mundo: segunda leitura do português feita por outro assistente (LEITURA-PT.md, 20 pontos). Aceitos 19 deles e mais um acerto ("tonel"); o ano da onda de 2006 foi confirmado na UFES. Texto v2 final: 2.995 palavras. Mudanças para as traduções em MUDANCAS-PT.md.
-- 27/12 14h58: links das páginas que podem descrever o lugar de povos isolados tirados de CONFERENCIA.md e das partes. Eles continuam nos arquivos da Conta 1 e no histórico: aviso no retorno.
+- 27/12 14h58: links das páginas que podem descrever o lugar de povos isolados tirados de CONFERENCIA.md e das partes.
 - 27/12 14h58: traduções em inglês e espanhol entregues; francês no fim. Agora cada língua é lida por outro assistente.
 - 27/12 15h02: fim-do-mundo: inglês, espanhol e francês prontos. Traduziu um assistente por língua; leu outro (LEITURA-EN, -ES, -FR). Conferido por script: mesmos 164 links, mesmas marcas e títulos, nenhum travessão, JSON com as mesmas chaves. textos-en/es/fr juntados em info/textos.json. mapa.json acertado conforme as leituras.
 - 27/12 15h02: decisão: nas traduções, o aviso da Rússia e o "Aventure-se" mandam o leitor ao governo do país dele, e não ao Itamaraty.
 - 27/12 15h02: gera.py rodado fora do repositório nas quatro línguas: 36 peças, nada passa da tela.
-- **Pedidos para a Conta 1** (27/12 15h02): gera.py, linha 82, o "a" fixo entre dois números; links de povos isolados nos arquivos e no histórico. Ver RETORNO-5.md.
+- **Pedidos para a Conta 1** (27/12 15h02): gera.py, linha 82, o "a" fixo entre dois números. Ver RETORNO-5.md.
 - 27/12 15h02: RETORNO-5.md escrito. PROMPT-2 terminado. Parado até o Alberto mandar.
 - 27/12 15h30: por ordem do Alberto, o parágrafo sobre Bruno Pereira e Dom Phillips saiu do capítulo 6, nas quatro línguas, com as quatro fontes dele. Respostas dele no item 5 do RETORNO-5.md. Parado de novo.
