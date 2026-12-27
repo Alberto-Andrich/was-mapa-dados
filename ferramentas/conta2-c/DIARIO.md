@@ -140,3 +140,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 17h37: o Alberto autorizou, por escrito, abrir qualquer link necessário para esta tarefa.
 - 27/12 17h42: leitura cruzada terminada (5 textos, 22 trocas). RETORNO-8.md. Lote A: 8, 12 escritos e em segunda leitura; 13, 14, 15, 25 em escrita. Lote B começou (11, 16).
 - 27/12 17h54: Encontros, lote A pronto (8, 12, 13, 14, 15, 25), com segunda leitura. RETORNO-9. Lote B em escrita.
+- 27/12 18h05: rascunhos de 11, 16, 19 e 20 escritos, em segunda leitura; 17, 18, 21 e 22 em escrita.
