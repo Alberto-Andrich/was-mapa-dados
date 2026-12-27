@@ -12,7 +12,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | pirireis | 2 | enviado (RETORNO-2) |
 | gusmao | 2 | enviado (RETORNO-2) |
 | cerrotorre | 2 | enviado (RETORNO-2) |
-| mapavinland | 3 | em conferência |
+| mapavinland | 3 | pronto |
 | primeirosamericanos | 3 | em conferência |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
 
@@ -76,3 +76,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h04: falha: um push não subiu porque um assistente gravava um arquivo na hora. Repetido e certo.
 - 27/12 13h04: RETORNO-2 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 4cc96085d.
 - 27/12 13h05: primeirosamericanos escrito por R, monta.py OK. Achado: a idade de Monte Verde está em disputa desde março de 2026 (pedido 10 à Conta 1). Confere: T.
+- 27/12 13h07: mapavinland: segunda leitura feita por S, veredito PODE. Um erro corrigido (o "mil vezes" é sobre ferro e cobre nos livros que acompanham o mapa). Entrou a objeção à acusação contra Josef Fischer. Corpo com 821 palavras. A conversa principal leu o texto em português.
