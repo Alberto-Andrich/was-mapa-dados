@@ -7,6 +7,38 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 27/12 · Encontros · Encontros: quando dois caminhos se cruzam (série nova, entrada) · /encounters · alimenta: menu Histórias, busca; falta: faixa da home (decisão do Alberto)
+- 27/12 · Encontros · Chamaram a intérprete para falar com o chefe. Era o irmão dela · /encounters/sacagawea-cameahwait · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Ele deu meia-volta na tempestade para buscar um rival · /encounters/goss-dinelli-southern-ocean · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Eles esperavam o tempo no Ártico. Chegou um barco da Bahia · /encounters/cambridge-bay-igloo-fraternidade · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · O menino achou que era um louco. Era o piloto perdido · /encounters/guillaumet-juan-garcia · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · O navio era inglês. Quem falou foi o homem de Ra‘iātea · /encounters/tupaia-turanganui-uawa · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Ela tremeu quando viu o filho, 25 anos depois · /encounters/crowther-afala-abeokuta · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Ele caiu do céu no meio das batatas · /encounters/gagarin-smelovka-potato-field · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Eles se achavam em guerra. Tomaram café juntos · /encounters/flinders-baudin-encounter-bay · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Achou um vizinho na China. Anos depois, dormiu na casa do irmão dele · /encounters/ibn-battuta-al-bushri-brothers · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Os rivais do Polo Sul almoçaram juntos · /encounters/fram-terra-nova-bay-of-whales · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Quatro pararam por um homem dado por morto · /encounters/lincoln-hall-everest-2006 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Rivais na Terra, eles brindaram com sopa de beterraba · /encounters/apollo-soyuz-handshake · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Vieram do mar, a pé, com um mapa do Nilo · /encounters/speke-baker-gondokoro · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Ele procurava o amigo nos Andes. A notícia entrou pela porta · /encounters/saint-exupery-guillaumet-andes · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · O caçador de focas que falou dos mortos · /encounters/john-rae-inuit-franklin-1854 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · O homem que lhes deu água não deixou o nome · /encounters/saint-exupery-bedouin-egypt-1936 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Dois rivais do Grande Jogo jantaram na mesma tenda · /encounters/younghusband-grombchevsky-raskam-1889 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Um monge de Pequim deu a comunhão ao rei da Inglaterra · /encounters/bar-sauma-edward-gascony · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · A canoa seguiu viagem sem o velho Yumbe · /encounters/columbus-yumbe-trading-canoe-guanaja · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Três navios iam para o Brasil. Dois voltavam da Índia · /encounters/vespucci-cabral-ships-dakar-1501 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Tocaram trombeta dos dois lados e ninguém se entendeu · /encounters/tasman-ngati-tumatakokiri-mohua · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · A flecha ficou presa no couro · /encounters/rondon-nambikwara-juruena · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias · /encounters/mackenzie-vancouver-dean-channel · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Dois impérios chegaram à mesma baía na mesma semana · /encounters/la-perouse-first-fleet-kamay · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · O navio voltou. Orundellico ficou · /encounters/orundellico-fitzroy-darwin-wulaia · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Os velhos diziam que os brancos matavam · /encounters/panara-villas-boas-1973 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Na casa de neve, o novato era Hall · /encounters/taqulittuq-ipiirvik-hall-baffin-1861 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Verne duvidou. Honorine, não · /encounters/jules-honorine-verne-nellie-bly-amiens · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · No segundo exílio, ele recebeu uma francesa · /encounters/david-neel-dalai-lama-kalimpong-1912 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Duas Marys conversaram até tarde em Okoyong · /encounters/mary-kingsley-mary-slessor-okoyong-1895 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
+- 27/12 · Encontros · Dois amadores, um explorador e dois colchões de ar · /encounters/newby-carless-thesiger-panjshir-1956 · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
 - 27/12 · Reportagens · Onde é o fim do mundo? · /world/where-is-the-end-of-the-world · alimenta: mapa (33 lugares), busca, menu Histórias, destaques
 - 27/12 · Histórias · As Aparências Enganam (Iêmen), de volta ao ar · /historias/escoltado-no-iemen · alimenta: busca, histórias
 - 24/12 · Destinos · Cavernas do Peruaçu · /destinations/peruacu-caves · alimenta: mapa, quando ir, busca, categorias, alerta

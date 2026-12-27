@@ -353,7 +353,7 @@ const PERFIS_FORA = new Map(Object.entries({
   'aventureiros-e-exploradores/maximo-kausch': '/world/explorers-and-adventurers',
   'aventureiros-e-exploradores/max-fercondini': '/world/explorers-and-adventurers',
 }));
-const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && PERFIS_FORA.get(m[2].toLowerCase()); return d ? (m[1] || '') + d : null; };
+const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers|staff)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && PERFIS_FORA.get(m[2].toLowerCase()); return d ? (m[1] || '') + d : null; };
 const semPerfis = p => rede(() => { const d = perfilFora(p); return d ? vai(d, 302, { 'cache-control': 'no-store' }) : null; }, null);
 const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
 // fim de PERFIS_FORA
