@@ -1,0 +1,10 @@
+Hirta village street St Kilda
+intitle:"St Kilda" cleit
+intitle:"Hirta" houses
+Tristan da Cunha potato patches
+intitle:"Tristan da Cunha" 1961
+intitle:"Cabo Touriñán"
+Cabo Fisterra faro
+intitle:"Havasu Falls"
+intitle:"Supai" Arizona
+intitle:"Puerto Toro"

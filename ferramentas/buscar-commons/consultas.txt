@@ -1,22 +1,10 @@
-intitle:"HMHS Britannic" "Allan C. Green"
-intitle:"HMHS Britannic" intitle:/HMHS Britannic\.jpg/
-intitle:"SS Polaris crew"
-intitle:"ISS064-E-44399"
-intitle:"MA I263888 TePapa Wreck-of-Grafton-Epigwaitt"
-intitle:"2010-10-07 20-26-46 Wrangel Boris"
-intitle:"Captain Daikokuya Kodayu and crewmate Isokichi 1792"
-intitle:"Daikokoya Kodayu - Landkarte von Japan"
-intitle:"Olympic Hawke collision damage"
-intitle:"Tintype of Ebierbing"
-intitle:"Hans Hendrik 1883"
-intitle:"John Byron-Joshua Reynolds-1759"
-incategory:"Trindade and Martim Vaz"
-Trindade Martim Vaz ilha
-Ilha da Trindade Marinha do Brasil
-incategory:"Saint Peter and Saint Paul Archipelago"
-Arquipélago São Pedro São Paulo estação científica
-intitle:"Arquipélago de São Pedro e São Paulo"
-incategory:"Concordia Station"
-Concordia station Antarctica
-Dome C Antarctica
-incategory:"Ittoqqortoormiit"
+intitle:"Ilha da Trindade"
+intitle:"Trindade" "Martim Vaz"
+Ilha da Trindade Marinha do Brasil Espírito Santo
+Trindade Island South Atlantic Brazil
+intitle:"Pole of Inaccessibility"
+Lenin bust Antarctica
+intitle:"Bouvet Island"
+intitle:"Bouvetøya"
+intitle:"Concordia Station" winter
+Dome C Antarctica Concordia towers

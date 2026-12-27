@@ -1,0 +1,72 @@
+{
+ "leia": "Reportagem é página fixa em /world/, não item de coleção. Guia: ../LEIA.md, parte 3.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "Onde é o fim do mundo?",
+  "slug": "where-is-the-end-of-the-world",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "<ID DA PAGINA /lives>",
+  "draft": true,
+  "seo": {
+   "title": "Onde é o fim do mundo? Os lugares mais remotos da Terra | WAS",
+   "description": "Tristão da Cunha, Supai, Oymyakon, Ushuaia, St. Kilda e os polos de inacessibilidade: nove réguas para medir o isolamento, com mapa e infográficos."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "set_text_pt": [
+  {
+   "element": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+   "text": "Onde é o fim do mundo?"
+  }
+ ],
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha__UK-7e89a48a-800.webp\" media=\"(max-width:640px)\">\n<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha__UK-7e89a48a-1600.webp\" media=\"(min-width:641px)\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/fim-do-mundo/fim-do-mundo-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/fim-do-mundo/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"Onde é o fim do mundo?\" (2026-12-27). Guia: ferramentas/reportagens/fim-do-mundo-2026-12-27/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/fim-do-mundo/fim-do-mundo-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "Where is the end of the world?",
+   "seo": {
+    "title": "Where is the end of the world? The remotest places | WAS",
+    "description": "Tristan da Cunha, Supai, Oymyakon, Ushuaia, St. Kilda and the poles of inaccessibility: nine ways to measure remoteness, with a map and infographics."
+   },
+   "nodes": [
+    {
+     "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+     "text": "<h1 class=\"pg-avex-head-title\">Where is the end of the world?</h1>"
+    }
+   ]
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "¿Dónde está el fin del mundo?",
+   "seo": {
+    "title": "¿Dónde está el fin del mundo? Los lugares más remotos | WAS",
+    "description": "Tristán de Acuña, Supai, Oymyakon, Ushuaia, St. Kilda y los polos de inaccesibilidad: nueve varas para medir el aislamiento, con mapa e infografías."
+   },
+   "nodes": [
+    {
+     "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+     "text": "<h1 class=\"pg-avex-head-title\">¿Dónde está el fin del mundo?</h1>"
+    }
+   ]
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "Où est le bout du monde ?",
+   "seo": {
+    "title": "Où est le bout du monde ? Les lieux les plus isolés | WAS",
+    "description": "Tristan da Cunha, Supai, Oïmiakon, Ushuaia, St. Kilda et les pôles d’inaccessibilité : neuf façons de mesurer l’isolement, avec carte et infographies."
+   },
+   "nodes": [
+    {
+     "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+     "text": "<h1 class=\"pg-avex-head-title\">Où est le bout du monde ?</h1>"
+    }
+   ]
+  }
+ }
+}
