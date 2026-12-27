@@ -59,7 +59,32 @@ As 22 trocas da Conta 2 C entraram, quatro delas com ajuste meu, marcado com *.
 
 ## Segue em dúvida
 - O dia dos dois encontros de Pandiani e Belov e o lugar do segundo.
-- O pedido citava "Jonas Socci" na reunião. Os créditos do filme, a imprensa e o nosso perfil dizem **Alexandre Socci**: ficou Alexandre.
 - Te Rakau ou Te Rākau: as fontes se dividem.
 - Coordenadas gerais de cidade: Fuzhou, Tânger, Ceuta e Pond Inlet.
 - O `confere.py` pedia 500 palavras sem contar o quadro. Flinders tem 494 e Ibn Battuta, 432. Passei a contar o quadro no mínimo, em vez de encher o texto.
+
+# As 6 da segunda leva (27/12/2026)
+Escritas e lidas pela Conta 2 C, com as páginas abertas (`ferramentas/conta2-c/RETORNO-9.md`; dúvidas na chave `notas` de cada `.py`). Aqui: leitura final das 4 línguas, busca dos fatos de maior risco e ida para o molde.
+
+## O que mudei
+- **Lincoln Hall.** Saiu a frase sobre dois alpinistas que passaram sem parar: só Mazur conta, e são pessoas vivas. O engano sobre a morte de Hall ficou como fala de Abramov, sem pôr a culpa em quem o desceu. A acusação de agressão, de fonte única, continua fora.
+- **Rondon.** Entrou o guia **Libânio Koluizorocê**, do povo Haliti-Paresi (artigo da UFRJ, visto em busca). O trabalho forçado no Espirro agora diz quem conta: Reesink.
+- **Mackenzie.** Saiu a frase da página nuxalk sobre a morte de métis: a página não tem autor nem data, e não há outra fonte. A decisão de não matar Mackenzie ficou, com aviso. Título em inglês: "missed each other".
+- **Todas.** Fontes com nome neutro, números e aspas do espanhol iguais aos das outras, tipos com o nome do molde.
+
+## O que a busca confirmou
+- Hall: a frase do barco e a da surpresa, os quatro nomes, o aviso por rádio, só dois em condições no alto; a mãe de Sharp não culpou ninguém; Phurba Tashi, Dorjee e Chaya.
+- Rondon: o relato sabanê das duas aldeias e dos três homens; Rondon não quis represália. **Não confirmei** por busca o cão, a frase do diário e a ordem da manhã seguinte: só Granato.
+- Mackenzie: Macubah e Bensins, os 48 dias, a gordura com frutas, a acolhida como motivo de orgulho.
+- Fram: a frase em inglês, as nove balas, as pragas, as três visitas às nove horas e o almoço.
+- Apollo: Metz, os tubos de borsch e de groselha, a recusa dos americanos e o Elba de Leonov.
+- Gondokoro: o encontro, a pista do outro lago e o "succour dodge". O resto é só Conta 2 C.
+
+## Respeito e lugar
+Rondon: nenhum lugar de povo isolado. O mapa usa a nascente do rio e uma cidade, e a legenda da foto diz que não é o lugar do ataque.
+
+## Antes de publicar
+- **Rondon:** leitura por alguém do povo Nambikwara. **Mackenzie:** confirmar com a Nação Nuxalk a página dela. As duas histórias só têm a voz do povo por meio de outros.
+
+## Fotos fechadas
+Gagarin: autor e licença vieram de uma cópia da página do Commons, porque o arquivo é pequeno e a busca da casa o pula. Flinders: a baía virou abertura, e a carta de 1814, segunda foto. As seis novas usam fotos que o site já tem, com o crédito da página de origem.

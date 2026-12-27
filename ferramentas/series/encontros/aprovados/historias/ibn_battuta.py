@@ -107,11 +107,11 @@ D={
 (35.77,-5.80,'Tânger','terra de Ibn Battuta','coordenada geral da cidade; já deve estar na rota do mapa da WAS'),
 (35.889,-5.316,'Ceuta','terra dos irmãos al-Bushri','coordenada geral da cidade')],
 'imagens':[
-('PEDIR','File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg, 3.712 x 2.647: detalhe do Atlas Catalão, atribuído a Abraham Cresques, domínio público (lido em busca). É a abertura. Falta ver a imagem.'),
-('PEDIR','File:1886608-the ruins of Sijilmassa-Rissani.jpg: as ruínas. O nome apareceu na busca; tamanho, autor e licença, não.'),
+('TEMOS','File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg, 3.712 x 2.647: detalhe do Atlas Catalão, atribuído a Abraham Cresques, domínio público. Vista, boa. É a abertura.'),
+('PEDIR','File:1886608-the ruins of Sijilmassa-Rissani.jpg: as ruínas. O nome apareceu na busca; não passou no filtro da busca do Commons (licença ou tamanho).'),
 ('TEMOS','v1/leves-c/Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt__-cd6ee0a7-960.webp: ilustração de Léon Benett, século 19, domínio público, Wikimedia Commons. Dizer na legenda que é imaginada.'),
 ('PEDIR','Busca no Commons: ruínas de Sijilmasa em Rissani; Atlas Catalão de 1375, parte do Saara (domínio público); vista antiga de Fuzhou. Não há retrato de época de Ibn Battuta.')],
-'foto':{'arquivo':'Catalan Atlas BNF Sheet 6 Mansa Musa.jpg','chave':'Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720','w':1600,'pendente':True,
+'foto':{'arquivo':'Catalan Atlas BNF Sheet 6 Mansa Musa.jpg','chave':'Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720','w':1600,'pendente':False,
 'alt':{'pt':'Detalhe de um mapa antigo: o rei Mansa Musa sentado num trono, com uma moeda de ouro na mão','en':'Detail of an old map: King Mansa Musa seated on a throne, holding a gold coin','es':'Detalle de un mapa antiguo: el rey Mansa Musa sentado en un trono, con una moneda de oro en la mano','fr':'Détail d’une carte ancienne : le roi Mansa Musa assis sur un trône, une pièce d’or à la main'},
 'leg':{'pt':'Mansa Musa, rei do Mali, no Atlas Catalão, de cerca de 1375. Ibn Battuta ia para o Mali quando parou em Sijilmasa. Atribuído a Abraham Cresques, Bibliothèque nationale de France, domínio público, via','en':'Mansa Musa, king of Mali, in the Catalan Atlas of about 1375. Ibn Battuta was on his way to Mali when he stopped at Sijilmasa. Attributed to Abraham Cresques, Bibliothèque nationale de France, public domain, via','es':'Mansa Musa, rey de Malí, en el Atlas Catalán, de hacia 1375. Ibn Battuta iba a Malí cuando paró en Sijilmasa. Atribuido a Abraham Cresques, Bibliothèque nationale de France, dominio público, vía','fr':'Mansa Musa, roi du Mali, dans l’Atlas catalan, vers 1375. Ibn Battuta allait au Mali quand il s’arrêta à Sijilmassa. Attribué à Abraham Cresques, Bibliothèque nationale de France, domaine public, via'}},
 }

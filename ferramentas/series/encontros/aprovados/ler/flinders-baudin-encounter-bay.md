@@ -218,8 +218,8 @@ La baie avait déjà un nom. Pour les Ramindjeri, du peuple ngarrindjeri, c’é
 
 ## Imagens
 
-- **TEMOS** v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp: a carta geral de Flinders, 1814. Domínio público. Vista: 1.600 x 1.127. É a abertura.
-- **PEDIR** File:Victor Harbor and Encounter Bay as viewed from Rosetta Head-Aug 2017.jpg, 5.130 x 3.420: a baía hoje. Segunda foto; ver autor e licença no resultado.
+- **TEMOS** v1/leves-h/Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3-1600.webp: a carta geral de Flinders, 1814. Domínio público. Vista: 1.600 x 1.127. Segunda foto.
+- **TEMOS** File:Victor Harbor and Encounter Bay as viewed from Rosetta Head-Aug 2017.jpg, 5.130 x 3.420: a baía hoje. Leybj003, CC BY-SA 4.0. Vista. É a abertura.
 - **TEMOS** v1/leves-c/Toussaint_Antoine_DE_CHAZAL_DE_Chamerel_-_Portrait_of_Captai-e086e121-960.webp: Flinders, pintado em Maurício. Antoine Toussaint de Chazal, domínio público, Wikimedia Commons. Vista. É vertical: cuidar do corte do rosto.
 - **PEDIR** Busca no Commons: retrato de Nicolas Baudin de 1800, domínio público (os do Commons que apareceram têm 561 e 838 pontos de largura, pequenos para abertura); vista de Encounter Bay ou do Bluff (Longkewar), Victor Harbor. Ideal: os dois retratos lado a lado. A pintura de 1988 é protegida.
 - **CUIDADO** v1/leves/6b089dd1c2408074980d89f1_pnw-investigator é o HMS Investigator de 1850, do Ártico. NÃO é o de Flinders.

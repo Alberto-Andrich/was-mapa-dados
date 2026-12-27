@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Molde da série Encontros (27/12/2026). O texto mora no Worker; o Webflow guarda só o endereço, o título, o SEO e o cartão.
-Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste]
+Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9]
 Lê ../historias/*.py, na ordem de PRONTAS.
 Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
 Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
@@ -11,8 +11,26 @@ from textos import *
 VER='1.0.0'; DATA='2026-12-28'   # dia da publicação: conferir antes de gerar
 L=['pt','en','es','fr']; N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en','es':'es','fr':'fr'}
 W='https://was-mapa-dados.albertoandrich.workers.dev/v1/'; SITE='https://www.worldadventuresociety.org'; SAI=B+'/v1-novos/series/encontros'
-# Ordem da entrada. Para deixar uma história de fora, tirar o nome daqui.
-PRONTAS=['sacagawea_cameahwait','goss_dinelli','cambridge_bay','guillaumet_garcia','tupaia','crowther_afala','gagarin','flinders_baudin','ibn_battuta']
+# Ordem da entrada: uma história por linha. Para deixar uma de fora, pôr # na frente. Para abrir só com as primeiras: --quantas=9
+PRONTAS=[
+ 'sacagawea_cameahwait',
+ 'goss_dinelli',
+ 'cambridge_bay',
+ 'guillaumet_garcia',
+ 'tupaia',
+ 'crowther_afala',
+ 'gagarin',
+ 'flinders_baudin',
+ 'ibn_battuta',
+ # segunda leva
+ 'fram_terra_nova',
+ 'lincoln_hall',
+ 'rondon_nambikwara',
+ 'apollo_soyuz',
+ 'mackenzie_vancouver',
+ 'gondokoro_nilo',
+]
+PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]
 OUTRAS=['/mishaps/stanley-livingstone','/mishaps/nansen-small-world','/accidental-discoveries/pitcairn-mutiny','/mishaps/john-ross-not-dead','/mishaps/manjiro-castaway','/mishaps/shackleton-remember-me','/mishaps/ada-blackjack-wrangel','/mishaps/tham-luang-rescue']
 IDX={i['p']:i for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
 def le(n):
@@ -32,7 +50,7 @@ def figura(d,l):
     f=d.get('foto')
     if not tem(f): return f'<!--PEND--><p class="en-vaga">Falta a foto: {E((f or {}).get("arquivo","a escolher"))}</p><!--/PEND-->'
     u=W+base(f); m=menor(f); ss=(f'{u}-{m}.webp {m}w, ' if m else '')+f'{u}-1600.webp {f.get("w",1600)}w'; pag='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(f['arquivo'].replace(' ','_'))
-    return f'<figure class="dw-fig rd-abertura"><img src="{u}-1600.webp" srcset="{ss}" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img" fetchpriority="high"><figcaption class="dw-cap">{f["leg"][l]}{"" if f.get("casa") else f' <a href="{pag}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'}</figcaption></figure>'
+    return f'<figure class="dw-fig rd-abertura"><img src="{u}-1600.webp" srcset="{ss}" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img"{' style="width:auto;max-width:100%;max-height:640px;margin:0 auto"' if f.get("alta") else ""} fetchpriority="high"><figcaption class="dw-cap">{f["leg"][l]}{"" if f.get("casa") else f' <a href="{pag}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'}</figcaption></figure>'
 def historia(d,l,todas):
     h='<section id="inicio" class="dw-section"><div class="dw-wrap">'+figura(d,l)
     h+=f'<div class="dw-kicker">{NOME[l]} · {d["onde"][l]} · {d["quando"][l]}</div><p class="en-selos">{selo(d,l)}</p>'
@@ -106,6 +124,8 @@ if __name__=='__main__':
         S['entrada',l]=entrada(l,T)
         for d in T: S[d['slug'],l]=historia(d,l,T)
     P={k:re.sub(r'<!--PEND-->.*?<!--/PEND-->','',h,flags=re.S) for k,h in S.items()}
+    for x in os.listdir(SAI):   # tira do rascunho as páginas de história que saiu da lista
+        if x.endswith('.html'): os.remove(f'{SAI}/{x}')
     for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
     open(f'{SAI}/encontros-{VER}.css','w',encoding='utf8').write(css())
     open(f'{SAI}/encontros-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER))

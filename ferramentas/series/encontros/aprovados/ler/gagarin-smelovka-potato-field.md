@@ -226,5 +226,5 @@ Un parc et un monument marquent aujourd’hui l’endroit. Roumia est morte en j
 
 - **TEMOS** v1/leves/6b083164c66f831be0610aea_yg-vostok-1600.webp: modelo da Vostok 1 com o módulo de serviço. Alan Wilson, CC BY-SA 2.0, Wikimedia Commons. Vista. Serve de reserva: não mostra o campo.
 - **TEMOS** v1/leves/6b08316495a64f25142ad1a1_yg-retrato-1600.webp: retrato de Gagarin. Arto Jousi, domínio público, já usado nas indicações de literatura.
-- **PEDIR** File:Gagarin Capsule.jpg: a cápsula verdadeira da Vostok 1, no museu da RKK Energia. SiefkinDR, 20/7/2010, CC BY-SA 3.0 (lido em busca, numa cópia da página do Commons). É a abertura. Falta ver a imagem e a largura.
+- **TEMOS** File:Gagarin Capsule.jpg: a cápsula verdadeira da Vostok 1, no museu da RKK Energia. SiefkinDR, 20/7/2010, CC BY-SA 3.0 (lido em busca, numa cópia da página do Commons). É a abertura. Vista: 800 x 600, pequena, mas é a cápsula verdadeira.
 - **PEDIR** Busca no Commons: monumento no lugar do pouso (“Gagarin landing site Smelovka”, “Место приземления Гагарина”); cápsula Vostok 1 no museu da RKK Energia; selo ou foto de Gagarin de traje laranja em 1961. Foto de Anikhayat e Rumiya é de imprensa: não usar.

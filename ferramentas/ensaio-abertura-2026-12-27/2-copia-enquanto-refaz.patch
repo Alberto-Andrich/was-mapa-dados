@@ -1,0 +1,37 @@
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 2679e0f..4ad915c 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -376,6 +376,9 @@ async function sitemap(req) {
+ // Cópia das páginas na borda da Cloudflare (23/12/2026, missão tráfego): o visitante recebe a cópia guardada e o Webflow só é consultado de novo a cada 10 minutos por página.
+ // Se o Webflow cair, a última cópia boa (até 7 dias) continua no ar. Buscas, formulários e outros métodos passam direto. Resposta diz x-was-copia: nova | guardada | socorro | direto.
+ const VALE = 600, SOCORRO = 604800;
++// Cópia vencida há menos de 1 hora: o visitante a recebe na hora e o Webflow é consultado por trás (x-was-copia: refazendo). Webflow sem resposta em 10 s conta como fora do ar.
++const FOLGA = 3600, PRAZO = 10000, REFAZENDO = new Map();
++const noPrazo = f => { let t; return Promise.race([f, new Promise((_, nao) => { t = setTimeout(() => nao(new Error('prazo')), PRAZO); })]).finally(() => clearTimeout(t)); };
+ const RASTRO = /^(utm_\w+|fbclid|gclid|gbraid|wbraid|msclkid|igsh|igshid|mc_cid|mc_eid|_gl|ref_src|ensaio-cache)$/i; // marcas de campanha não criam cópia nova
+ const marca = (r, como) => { const s = new Response(r.body, r); s.headers.set('x-was-copia', como); s.headers.delete('x-was-hora'); if (como !== 'direto') s.headers.set('cache-control', 'public, max-age=60'); return s; };
+ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default) {
+@@ -384,9 +387,20 @@ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalTh
+   if (limpa.search) return fetch(req); // outros parâmetros: não guarda, para ninguém encher o cofre
+   let velha;
+   try { velha = await cofre.match(new Request(limpa.href)); } catch (e) { return fetch(req); }
+-  if (velha && agora - Number(velha.headers.get('x-was-hora')) < VALE * 1000) return marca(velha, 'guardada');
++  const idade = velha ? agora - Number(velha.headers.get('x-was-hora')) : Infinity;
++  if (idade < VALE * 1000) return marca(velha, 'guardada');
++  if (idade < FOLGA * 1000 && ctx && ctx.waitUntil) {
++    if (!(agora - REFAZENDO.get(limpa.href) < 30000)) { // um pedido por vez para cada página
++      if (REFAZENDO.size > 500) REFAZENDO.clear();
++      REFAZENDO.set(limpa.href, agora); ctx.waitUntil(daOrigem(req, limpa, agora, cofre, null, ctx).catch(() => {}));
++    }
++    return marca(velha, 'refazendo');
++  }
++  return daOrigem(req, limpa, agora, cofre, velha, ctx);
++}
++async function daOrigem(req, limpa, agora, cofre, velha, ctx) {
+   let r;
+-  try { r = await fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*' }, redirect: 'manual' })); }
++  try { r = await noPrazo(fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*' }, redirect: 'manual' }))); }
+   catch (e) { if (velha) return marca(velha, 'socorro'); throw e; }
+   if ((r.status >= 500 || r.status === 429) && velha) return marca(velha, 'socorro');
+   if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;

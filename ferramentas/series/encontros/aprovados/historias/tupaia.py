@@ -108,6 +108,7 @@ D={
 (-38.6754,178.0256,'Tūranganui-a-Kiwa / Gisborne (Puhi Kai Iti)','o primeiro encontro, 8 e 9/10/1769','Wikipédia, Puhi Kai Iti / Cook Landing Site'),
 (-38.3801,178.3211,'Ōpoutama (Cook’s Cove), Ūawa / Tolaga Bay','a caverna e a conversa com o sacerdote, fim de outubro de 1769','Captain Cook Society, Cook’s Cove')],
 'imagens':[
+('PEDIR','Segunda foto possível: File:A larger view (by another artist) of that celebrated natural curiosity, the perforated rock in Tolaga Bay, in New Zealand by Herman Diedrich Sporing & M. Sibelius, 1784.jpg, 2.960 x 1.840, domínio público.'),
 ('TEMOS','v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp: um maori troca uma lagosta por pano com Joseph Banks, desenho do próprio Tupaia, 1769. British Library, domínio público, Wikimedia Commons. É a abertura ideal: foi feita por ele, naquela viagem.'),
 ('TEMOS','v1/leves-h/Canoes_near_Tahiti__Drawing_by_Tupaia__c__1769-5b2d5888-1600.webp: casa comprida e canoas, Tupaia, c. 1769. British Library, domínio público. Vista.'),
 ('PEDIR','Busca no Commons: vista de Cook’s Cove por Herman Spöring, 1769 (British Library); foto atual de Tolaga Bay ou da foz do Tūranganui. Não há retrato conhecido de Tupaia.')],

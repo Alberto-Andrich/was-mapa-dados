@@ -201,7 +201,7 @@ Sijilmassa n’est plus aujourd’hui qu’un champ de ruines à côté de Rissa
 
 ## Imagens
 
-- **PEDIR** File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg, 3.712 x 2.647: detalhe do Atlas Catalão, atribuído a Abraham Cresques, domínio público (lido em busca). É a abertura. Falta ver a imagem.
-- **PEDIR** File:1886608-the ruins of Sijilmassa-Rissani.jpg: as ruínas. O nome apareceu na busca; tamanho, autor e licença, não.
+- **TEMOS** File:Catalan Atlas BNF Sheet 6 Mansa Musa.jpg, 3.712 x 2.647: detalhe do Atlas Catalão, atribuído a Abraham Cresques, domínio público. Vista, boa. É a abertura.
+- **PEDIR** File:1886608-the ruins of Sijilmassa-Rissani.jpg: as ruínas. O nome apareceu na busca; não passou no filtro da busca do Commons (licença ou tamanho).
 - **TEMOS** v1/leves-c/Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt__-cd6ee0a7-960.webp: ilustração de Léon Benett, século 19, domínio público, Wikimedia Commons. Dizer na legenda que é imaginada.
 - **PEDIR** Busca no Commons: ruínas de Sijilmasa em Rissani; Atlas Catalão de 1375, parte do Saara (domínio público); vista antiga de Fuzhou. Não há retrato de época de Ibn Battuta.

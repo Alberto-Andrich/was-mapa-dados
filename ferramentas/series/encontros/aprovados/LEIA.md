@@ -1,26 +1,32 @@
-# Encontros: 9 histórias no molde (27/12/2026)
-Nada foi publicado, gravado no Webflow nem enviado ao GitHub. As 4 primeiras têm o sim do Alberto. **As 5 últimas esperam o sim dele**; para deixar uma de fora, tirar o nome de `PRONTAS`, em `molde/gera.py`.
+# Encontros: 15 histórias no molde (27/12/2026)
+Nada foi publicado, gravado no Webflow nem enviado ao GitHub. As 4 primeiras têm o sim do Alberto. **As outras 11 esperam o sim dele.** Nenhuma está sem foto.
 
-| Caso | Endereço | Foto de abertura |
+**Escolher quantas entram.** Em `molde/gera.py`, a lista `PRONTAS` tem uma história por linha, na ordem da entrada. Pôr `#` na frente tira a história de tudo: entrada, "Mais Encontros", `webflow.json` e rascunho. Para abrir só com as 9 primeiras, sem mexer na lista: `gera.py --teste --quantas=9`. Testado com 9 e com 15.
+
+| Caso | Endereço (/encounters/...) | Foto de abertura |
 |---|---|---|
-| Sacagawea e Cameahwait | /encounters/sacagawea-cameahwait | pronta (Russell, 1918) |
-| Goss e Dinelli | /encounters/goss-dinelli-southern-ocean | pronta (avião Orion, 2010) |
-| Guillaumet e Juan García | /encounters/guillaumet-juan-garcia | pronta (Laguna del Diamante) |
-| Crowther e Afala | /encounters/crowther-afala-abeokuta | pronta |
-| Cambridge Bay | /encounters/cambridge-bay-igloo-fraternidade | provisória, da casa: Beto e Igor. Trocar pela do encontro, se aparecer |
-| Tupaia | /encounters/tupaia-turanganui-uawa | pronta (desenho dele, 1769) |
-| Gagarin | /encounters/gagarin-smelovka-potato-field | **pedir** (Gagarin Capsule.jpg) |
-| Flinders e Baudin | /encounters/flinders-baudin-encounter-bay | pronta (carta de Flinders, 1814) |
-| Ibn Battuta | /encounters/ibn-battuta-al-bushri-brothers | **pedir** (Atlas Catalão, 1375) |
-
-Sem a foto, a página sai sem imagem e nada quebra.
+| Sacagawea e Cameahwait | sacagawea-cameahwait | Russell, 1918 |
+| Goss e Dinelli | goss-dinelli-southern-ocean | avião Orion, 2010 |
+| Cambridge Bay | cambridge-bay-igloo-fraternidade | Beto e Igor, do Alberto. **Trocar** pela do encontro, se aparecer |
+| Guillaumet e Juan García | guillaumet-juan-garcia | Laguna del Diamante |
+| Tupaia | tupaia-turanganui-uawa | desenho dele, 1769 |
+| Crowther e Afala | crowther-afala-abeokuta | Crowther, 1873 |
+| Gagarin | gagarin-smelovka-potato-field | cápsula da Vostok 1. Só 800 x 600 |
+| Flinders e Baudin | flinders-baudin-encounter-bay | a baía hoje |
+| Ibn Battuta | ibn-battuta-al-bushri-brothers | Atlas Catalão, c. 1375 |
+| Fram e Terra Nova | fram-terra-nova-bay-of-whales | o Fram, 1911 |
+| Lincoln Hall | lincoln-hall-everest-2006 | face norte do Everest |
+| Rondon e os Nambikwara | rondon-nambikwara-juruena | cachoeira em Mato Grosso, 1914. **Melhorar:** rio Juruena ou linha do telégrafo |
+| Apollo e Soyuz | apollo-soyuz-handshake | retrato de Leonov, 1974. **Melhorar:** aperto de mão ou brinde, da NASA |
+| Mackenzie e Vancouver | mackenzie-vancouver-dean-channel | o Discovery nas rochas, 1792. Só 900 de largura |
+| Speke e Baker | speke-baker-gondokoro | Cataratas Ripon, 1913. **Melhorar:** os homens e mulheres da caravana |
 
 ## Arquivos
 - `historias/*.py`: texto, SEO, cartão, fontes, mapa e imagens, nas 4 línguas. `ler/*.md`: para ler (gerado).
 - `confere.py`: regras. `CONFERENCIA.md`: o que fechou e o que não.
-- `fotos/consultas-1.txt` e `lista-leves-1.txt`: já rodaram. `fotos/consultas-2.txt` (15 buscas) e `lista-leves-2.txt` (5 arquivos: 3 novos e 2 que só tinham a versão de 1.600).
+- `fotos/`: as listas 1 e 2 já rodaram. **`consultas-3.txt` (15 buscas) falta rodar**: é para melhorar fotos, não impede nada. Não há `lista-leves-3.txt`: nenhum nome novo certo.
 - `molde/gera.py`, `textos.py`, `entra.js`, `teste.py`: geram `v1-novos/series/encontros/` e `molde/webflow.json`.
-- `molde/porteiro/corpos.js` e `teste.mjs`: proposta para o Worker, testada (15 de 15, de novo em 27/12 com as 9).
+- `molde/porteiro/corpos.js` e `teste.mjs`: proposta para o Worker, testada (15 de 15, de novo em 27/12 com as 15 histórias).
 - `molde/icone-encontros-PROPOSTA.svg` (e `-ALTERNATIVA`): **esperam o sim do Alberto**.
 
 ## Reportagem ou coleção: comparação
@@ -33,9 +39,8 @@ Sem a foto, a página sai sem imagem e nada quebra.
 **Recomendo o texto no Worker, com uma coleção leve:** só endereço, título, SEO, cartão e foto, sem o campo `corpo`. A entrada também vem do Worker, sem lista do CMS.
 
 ## Passos
-1. **Fotos.** Se `ferramentas/buscar-commons/consultas.txt` estiver livre, copiar `fotos/consultas-2.txt` para lá; juntar `fotos/lista-leves-2.txt` a `ferramentas/fotos-leves/commons-capas-2.txt`. Subir.
-2. Abrir as duas imagens novas (Gagarin e Ibn Battuta), conferir texto alternativo, autor e licença e pôr `pendente` como `False`. Se a foto tiver menos de 1.600 de largura, o `confere.py` diz o número certo para `w`.
-   Foto da casa: em `foto`, usar `casa` com o caminho dentro de `v1/`, sem o tamanho; a legenda leva o crédito inteiro e não sai a ligação para o Commons.
+1. **Fotos melhores (se quiser).** Se `ferramentas/buscar-commons/consultas.txt` estiver livre, copiar `fotos/consultas-3.txt` para lá e subir.
+2. Trocar uma foto: no campo `foto` da história, `arquivo` e `chave` do Commons, legenda com autor e licença, alt e `pendente` como `False`. O `confere.py` diz a chave e a largura (`w`) erradas. Foto que já está no site: usar `casa` com o caminho dentro de `v1/`, sem o tamanho; a legenda leva o crédito inteiro. Foto em pé: `alta` como `True`.
 3. `DATA` em `molde/gera.py` = dia da publicação. Depois:
 ```
 python3 -B ferramentas/series/encontros/aprovados/confere.py
@@ -51,7 +56,7 @@ python3 -B ferramentas/series/encontros/aprovados/molde/gera.py --teste   # tem 
 **Mudou no molde (27/12, segunda leitura):** aceita foto da casa; usa a foto de 960 ou só a de 1.600 quando não há a de 800; "Mais Encontros" mostra as três histórias seguintes, para todas receberem ligação.
 
 ## Conferido no molde
-`gera.py` diz OK: ligações existem e levam a língua certa, etiquetas fechadas, dados estruturados válidos, sem travessão. Página local com o tema de verdade (1.1.45), em 390 e 1200, claro e escuro, pt e fr: menor contraste 5,2; nada sai da tela. As cores do Webflow foram imitadas: falta olhar no espelho. **As 5 histórias novas passaram nos programas, mas ninguém as olhou ainda na tela**; `gera.py --teste` faz as páginas.
+`gera.py` diz OK: ligações existem e levam a língua certa, etiquetas fechadas, dados estruturados válidos, sem travessão. Página local com o tema de verdade (1.1.45), em 390 e 1200, claro e escuro, pt e fr: menor contraste 5,2; nada sai da tela. As cores do Webflow foram imitadas: falta olhar no espelho. **As 11 histórias novas passaram nos programas, mas ninguém as olhou ainda na tela**; `gera.py --teste` faz as páginas.
 
 ## Desfazer
 Tirar `SERIES` de `worker/corpos.js`; coleção e página em rascunho. Os arquivos podem ficar.

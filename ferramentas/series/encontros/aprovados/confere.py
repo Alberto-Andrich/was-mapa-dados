@@ -1,10 +1,10 @@
-"""Confere os 9 textos de Encontros e gera ler/<slug>.md. Não usa rede, não publica.
+"""Confere os 15 textos de Encontros e gera ler/<slug>.md. Não usa rede, não publica.
 Uso (na raiz do repositório): python3 -B ferramentas/series/encontros/aprovados/confere.py
 Mesmas regras de ../textos/confere.py, mais: espaço que não quebra nos números, foto com chave certa, 4 línguas em todo campo."""
 import importlib,json,os,re,sys
 R=os.path.dirname(os.path.abspath(__file__)); RAIZ=os.path.abspath(R+'/../../../..'); sys.path[:0]=[R,RAIZ+'/ferramentas/fotos-leves']
 from commons import chave
-L=['pt','en','es','fr']; N='\u00a0'; CASOS=['goss_dinelli','guillaumet_garcia','sacagawea_cameahwait','crowther_afala','cambridge_bay','gagarin','flinders_baudin','tupaia','ibn_battuta']
+L=['pt','en','es','fr']; N='\u00a0'; CASOS=['goss_dinelli','guillaumet_garcia','sacagawea_cameahwait','crowther_afala','cambridge_bay','gagarin','flinders_baudin','tupaia','ibn_battuta','fram_terra_nova','rondon_nambikwara','apollo_soyuz','mackenzie_vancouver','gondokoro_nilo','lincoln_hall']
 IDX={i['p'] for i in json.load(open(RAIZ+'/v1/busca/indice.json'))['itens']}
 LIM=(('seo_t',65),('seo_d',160),('resumo',160)); TIPOS={'salvou','mudou a história','improvável','rivais','povos','quase','não terminou bem'}
 def arruma(p):
@@ -31,13 +31,13 @@ def confere(d):
         for t in ('p','em','strong','a'):
             if len(re.findall(f'<{t}[ >]',txt))!=txt.count(f'</{t}>'): e.append(f'{l} etiqueta {t} aberta')
         for w in ('descobri','discover','découvri'):
-            if w in txt.lower(): e.append(f'{l} palavra: {w}')
+            if w in txt.replace('<em>Discovery</em>','').lower(): e.append(f'{l} palavra: {w}')
     n=sum(pal(x) for t,x in d['corpo']['pt'] if t in 'p')+pal(d['lead']['pt'])
     q=n+sum(pal(x) for t,x in d['corpo']['pt'] if t=='n')   # o quadro conta para o mínimo, não para o máximo
     if n>750 or q<500: e.append(f'pt com {n} palavras, {q} com o quadro')
     nums=lambda l:sorted(re.findall(r'\d{4}',limpo(' '.join(x for _,x in d['corpo'][l])+d['lead'][l])))
     for l in L[1:]:
-        dif=set(nums('pt'))^set(nums(l))-{'3000','1700'}
+        dif=set(nums('pt'))^set(nums(l))-{'3000','1700','8550','2332','5000'}   # números que só em espanhol vão sem ponto
         if dif: e.append(f'{l} anos diferentes do pt: {sorted(dif)}')
     if d['tipo'] not in TIPOS: e.append('tipo '+d['tipo'])
     for _,u,_ in d['fontes']:
