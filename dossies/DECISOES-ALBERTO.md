@@ -679,3 +679,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 20h48: pasta "WAS Inicial 80" do Mac ligada ao chat 80 (só ela). Entregas e originais ficam ali.
 - 26/12, 21h18: **Aconcágua: não há registro da altitude do voo de 2013; foi o piloto, Horacio Freschi, quem falou em 7.000 m.** Ele viu o helicóptero passar acima do cume e tem fotos quase à altura do cume, e filmagem. Solução: o texto diz "segundo o piloto". Se as imagens provarem que passou acima do cume, o texto ganha essa prova. A FAZER.
 - 26/12, 21h18: Marcos Palhares: ele vai perguntar o lugar da foto das ruínas (mensagem escrita). Conselho: ele vai se lembrar e falar depois.
+- 26/12, 21h20: **Crédito das fotos de Roy e Michelle: "Roy Rudnick e Michelle Weiss / Mundo por Terra / WAS"**, com WAS por último. A FAZER. Em aberto: se vale também para "Igor Bely / WAS / Rota Polar" (decidido às 19h44) e Socci.

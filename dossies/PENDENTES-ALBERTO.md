@@ -47,7 +47,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 102 | Média | 26/12 21h10 | Marcos Palhares não aparece no Conselho em Quem somos. Mostrar o Conselho Técnico, com ele? | Ele disse em 26/12, 21h18: "vou ter que me lembrar para te falar sobre conselho". Lembrar |
 | 103 | **Alta** (até 29/12) | 26/12 21h18 | Marcos Palhares: lugar da foto das ruínas, foto certa do submergível, autor das duas | Mandar a mensagem (já escrita) e trazer a resposta |
 | 104 | Média | 26/12 21h19 | Aconcágua, 2013: fotos e filmagens originais na altura do cume, para medir pelo horizonte se o helicóptero passou acima | Pôr na pasta do chat, em "Aconcagua 2013" |
-| 105 | Baixa | 26/12 21h10 | Crédito de Roy e Michelle nas fotos do Mundo por Terra | Vira "Roy Rudnick e Michelle Weiss / WAS / Mundo por Terra"? |
+| 105 | Média | 26/12 21h20 | Roy e Michelle respondido: "/ Mundo por Terra / WAS". Falta: Igor Bely e Alexandre Socci também ficam com WAS por último ("Igor Bely / Rota Polar / WAS")? | Sim ou não |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
