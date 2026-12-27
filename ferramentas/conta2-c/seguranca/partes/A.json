@@ -1,0 +1,240 @@
+[
+ {
+  "slug": "old-havana",
+  "motivo": "Falta a exigência de vacina de febre amarela. Quem sai do Brasil sem o certificado pode ser barrado.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements (aberta 27/12) e https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
+  "antes": {
+   "pt": "Confirme as regras para o seu passaporte.",
+   "en": "Check the rules for your passport.",
+   "es": "Confirma las reglas para tu pasaporte.",
+   "fr": "Vérifiez les règles pour votre passeport."
+  },
+  "depois": {
+   "pt": "Confirme as regras para o seu passaporte. Febre amarela: quem chega de país com risco, como o Brasil, ou passou mais de 12 horas em aeroporto de um deles, precisa do certificado de vacina a partir de 9 meses de idade. Tome a dose pelo menos 10 dias antes. Sem o papel, você pode ser barrado.",
+   "en": "Check the rules for your passport. Yellow fever: if you arrive from a country with risk, such as Brazil, or spent more than 12 hours in an airport in one, you need a vaccination certificate from the age of 9 months. Get the dose at least 10 days before. Without it you may be refused entry.",
+   "es": "Confirma las reglas para tu pasaporte. Fiebre amarilla: quien llega de un país con riesgo, como Brasil, o pasó más de 12 horas en un aeropuerto de uno de ellos, necesita el certificado de vacunación desde los 9 meses de edad. Ponte la dosis al menos 10 días antes. Sin el papel, pueden negarte la entrada.",
+   "fr": "Vérifiez les règles pour votre passeport. Fièvre jaune : si vous arrivez d’un pays à risque, comme le Brésil, ou avez passé plus de 12 heures dans un aéroport de l’un d’eux, il vous faut un certificat de vaccination dès l’âge de 9 mois. Faites la dose au moins 10 jours avant. Sans ce document, l’entrée peut vous être refusée."
+  }
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "Acréscimo: o Canadá também pede para evitar viagem não essencial.",
+  "fonte": "https://travel.gc.ca/destinations/cuba (página de 05/10/2026; cópia sem data)",
+  "antes": {
+   "pt": "porque faltam combustível, luz, água e itens básicos.",
+   "en": "because fuel, power, water and basic goods are short.",
+   "es": "porque faltan combustible, luz, agua y productos básicos.",
+   "fr": "car le carburant, l’électricité, l’eau et les produits de base manquent."
+  },
+  "depois": {
+   "pt": "porque faltam combustível, luz, água e itens básicos. O Canadá também pede para evitar viagens não essenciais.",
+   "en": "because fuel, power, water and basic goods are short. Canada also says to avoid non-essential travel.",
+   "es": "porque faltan combustible, luz, agua y productos básicos. Canadá también pide evitar los viajes no esenciales.",
+   "fr": "car le carburant, l’électricité, l’eau et les produits de base manquent. Le Canada demande lui aussi d’éviter les voyages non essentiels."
+  }
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "As datas de vento passaram. A previsão oficial vale até abril de 2027, e há vento forte previsto até 28/12.",
+  "fonte": "https://www.ambiente.gob.sv/ambiente-caluroso-y-hasta-10-eventos-de-vientos-nortes-para-el-periodo-de-diciembre-de-2026-a-abril-de-2027/ (27/11/2026, aberta ao vivo em 27/12)",
+  "antes": {
+   "pt": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera, e voltou a avisar para 12 e 13 de dezembro. Veja o aviso do dia e pare onde o guarda-parque mandar.",
+   "en": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater, and there was another warning for 12 and 13 December. Check the notice for the day and stop where the ranger tells you.",
+   "es": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter, y hubo otro aviso para el 12 y 13 de diciembre. Mira el aviso del día y para donde te diga el guardaparque.",
+   "fr": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère, et un autre avis a suivi pour les 12 et 13 décembre. Consultez l’avis du jour et arrêtez-vous là où le garde vous le dit."
+  },
+  "depois": {
+   "pt": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera. O órgão espera de 4 a 10 episódios de vento norte entre dezembro de 2026 e abril de 2027, e em qualquer um deles a subida pode parar antes da cratera. Veja a previsão do dia em snet.gob.sv e pare onde o guarda-parque mandar.",
+   "en": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater. It expects 4 to 10 spells of strong north wind between December 2026 and April 2027, and in any of them the climb may stop short of the crater. Check the day’s forecast at snet.gob.sv and stop where the ranger tells you.",
+   "es": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter. Espera de 4 a 10 episodios de viento norte entre diciembre de 2026 y abril de 2027, y en cualquiera de ellos la subida puede quedar cortada antes del cráter. Mira el pronóstico del día en snet.gob.sv y para donde te diga el guardaparque.",
+   "fr": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère. Il prévoit de 4 à 10 épisodes de vent du nord entre décembre 2026 et avril 2027, et à chaque fois la montée peut s’arrêter avant le cratère. Consultez les prévisions du jour sur snet.gob.sv et arrêtez-vous là où le garde vous le dit."
+  }
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "Acréscimo: o Canadá é mais cuidadoso que os EUA.",
+  "fonte": "https://travel.gc.ca/destinations/el-salvador (página de 02/11/2026; cópia sem data)",
+  "antes": {
+   "pt": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026).",
+   "en": "The United Kingdom advises against no area (5 November 2026).",
+   "es": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026).",
+   "fr": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026)."
+  },
+  "depois": {
+   "pt": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026). O Canadá pede muita cautela no país inteiro, por crime e prisões arbitrárias.",
+   "en": "The United Kingdom advises against no area (5 November 2026). Canada urges a high degree of caution across the country, because of crime and arbitrary arrests.",
+   "es": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026). Canadá pide mucha cautela en todo el país, por la delincuencia y las detenciones arbitrarias.",
+   "fr": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026). Le Canada appelle à une grande prudence dans tout le pays, à cause de la criminalité et des arrestations arbitraires."
+  }
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "Acréscimo: número da ambulância.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/el-salvador.html (cópia de 27/12)",
+  "antes": {
+   "pt": "Emergência: 911.",
+   "en": "Emergencies: 911.",
+   "es": "Emergencias: 911.",
+   "fr": "Urgences : 911."
+  },
+  "depois": {
+   "pt": "Emergência: 911. Ambulância: 132.",
+   "en": "Emergencies: 911. Ambulance: 132.",
+   "es": "Emergencias: 911. Ambulancia: 132.",
+   "fr": "Urgences : 911. Ambulance : 132."
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "A frase da semana do Natal vence. Parte dos cortes vai até 20/1 ou não tem data de volta.",
+  "fonte": "https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864 (26/12, imprensa); gov.br/mre pediu prova de humano",
+  "antes": {
+   "pt": "na semana do Natal de 2026, segundo a imprensa, Emirates, Etihad e outras companhias mantinham suspensos voos para Riade e Dammam, na Arábia Saudita, e havia rotas cortadas em outros países do Golfo.",
+   "en": "in Christmas week 2026, according to press reports, Emirates, Etihad and other airlines still had flights to Riyadh and Dammam, in Saudi Arabia, suspended, and routes had been cut in other Gulf countries.",
+   "es": "en la semana de Navidad de 2026, según la prensa, Emirates, Etihad y otras aerolíneas mantenían suspendidos vuelos a Riad y Dammam, en Arabia Saudita, y había rutas recortadas en otros países del Golfo.",
+   "fr": "pendant la semaine de Noël 2026, selon la presse, Emirates, Etihad et d’autres compagnies maintenaient la suspension de vols vers Riyad et Dammam, en Arabie saoudite, et des liaisons étaient supprimées dans d’autres pays du Golfe."
+  },
+  "depois": {
+   "pt": "em 26 de dezembro de 2026, segundo a imprensa, os voos da Emirates para Riade e Dammam, na Arábia Saudita, estavam suspensos sem data de volta, os da Etihad até 20 de janeiro de 2027, e outras companhias tinham cortado rotas no Golfo por todo o inverno de lá.",
+   "en": "on 26 December 2026, according to press reports, Emirates flights to Riyadh and Dammam, in Saudi Arabia, were suspended with no return date, Etihad’s until 20 January 2027, and other airlines had cut Gulf routes for the whole northern winter.",
+   "es": "el 26 de diciembre de 2026, según la prensa, los vuelos de Emirates a Riad y Dammam, en Arabia Saudita, estaban suspendidos sin fecha de regreso, los de Etihad hasta el 20 de enero de 2027, y otras aerolíneas habían recortado rutas en el Golfo durante todo el invierno boreal.",
+   "fr": "au 26 décembre 2026, selon la presse, les vols d’Emirates vers Riyad et Dammam, en Arabie saoudite, étaient suspendus sans date de reprise, ceux d’Etihad jusqu’au 20 janvier 2027, et d’autres compagnies avaient supprimé des liaisons dans le Golfe pour tout l’hiver."
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data nova: em 27/12 a página do Itamaraty seguiu sem abrir (pediu prova de humano).",
+  "fonte": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/alertas-e-noticias/alertas (não abriu)",
+  "antes": {
+   "pt": "Até 25 de dezembro não achamos",
+   "en": "As of 25 December we had found",
+   "es": "Hasta el 25 de diciembre no encontramos",
+   "fr": "Au 25 décembre, nous n’avions pas trouvé"
+  },
+  "depois": {
+   "pt": "Até 27 de dezembro não achamos",
+   "en": "As of 27 December we had found",
+   "es": "Hasta el 27 de diciembre no encontramos",
+   "fr": "Au 27 décembre, nous n’avions pas trouvé"
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Níveis relidos na fonte oficial em 27/12. A fonte de antes era jornal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories.html (cópia de 27/12, 10h44 UTC)",
+  "antes": {
+   "pt": "em 24 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita e Omã estavam no nível 3 de 4: reconsidere a viagem.",
+   "en": "as of 24 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia and Oman were at level 3 of 4: reconsider travel.",
+   "es": "el 24 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita y Omán estaban en el nivel 3 de 4: reconsiderar el viaje.",
+   "fr": "au 24 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite et Oman étaient au niveau 3 sur 4 : reconsidérer le voyage."
+  },
+  "depois": {
+   "pt": "em 27 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita, Omã, Jordânia e Israel estavam no nível 3 de 4: reconsidere a viagem. Confira o nível do dia em travel.state.gov.",
+   "en": "as of 27 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia, Oman, Jordan and Israel were at level 3 of 4: reconsider travel. Check the current level at travel.state.gov.",
+   "es": "el 27 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita, Omán, Jordania e Israel estaban en el nivel 3 de 4: reconsiderar el viaje. Comprueba el nivel del día en travel.state.gov.",
+   "fr": "au 27 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite, Oman, la Jordanie et Israël étaient au niveau 3 sur 4 : reconsidérer le voyage. Vérifiez le niveau du jour sur travel.state.gov."
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Acréscimo: avisos da EASA para o espaço aéreo. Em francês, a frase mandava ler o Itamaraty; agora manda ler o aviso do governo do leitor.",
+  "fonte": "https://www.easa.europa.eu/en/domains/air-operations/czibs (aberta ao vivo em 27/12)",
+  "antes": {
+   "pt": "Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo.",
+   "en": "In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country.",
+   "es": "En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala.",
+   "fr": "En pratique : avant d’acheter votre billet, lisez l’alerte de l’Itamaraty pour le pays de destination et pour les pays d’escale. Si vous avez une autre nationalité, lisez aussi l’alerte de l’autre gouvernement."
+  },
+  "depois": {
+   "pt": "Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo. A agência europeia de aviação (EASA) mantém avisos de zona de conflito para o espaço aéreo da Jordânia, da Arábia Saudita e do Golfo, válidos até 31 de janeiro de 2027. Eles podem ser renovados: confira em easa.europa.eu.",
+   "en": "In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country. The EU aviation agency (EASA) has conflict zone bulletins in place for the airspace of Jordan, Saudi Arabia and the Gulf, valid until 31 January 2027. They may be renewed: check easa.europa.eu.",
+   "es": "En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala. La agencia europea de aviación (EASA) mantiene avisos de zona de conflicto para el espacio aéreo de Jordania, Arabia Saudita y el Golfo, válidos hasta el 31 de enero de 2027. Pueden renovarse: consulta easa.europa.eu.",
+   "fr": "En pratique : avant d’acheter votre billet, lisez l’avis de votre gouvernement pour le pays de destination et pour chaque pays d’escale. L’agence européenne de la sécurité aérienne (AESA) maintient des bulletins de zone de conflit pour l’espace aérien de la Jordanie, de l’Arabie saoudite et du Golfe, valables jusqu’au 31 janvier 2027. Ils peuvent être prolongés : vérifiez sur easa.europa.eu."
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data da conferência no topo.",
+  "fonte": "(data)",
+  "antes": {
+   "pt": "Atualizado em 25 de",
+   "en": "Updated 25 December",
+   "es": "Actualizado el 25 de",
+   "fr": "Mis à jour le 25 décembre"
+  },
+  "depois": {
+   "pt": "Atualizado em 27 de",
+   "en": "Updated 27 December",
+   "es": "Actualizado el 27 de",
+   "fr": "Mis à jour le 27 décembre"
+  }
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data da conferência nas fontes.",
+  "fonte": "(data)",
+  "antes": {
+   "pt": "Fatos conferidos em 25 de",
+   "en": "Facts checked on 25 December",
+   "es": "Datos revisados el 25 de",
+   "fr": "Faits vérifiés le 25 décembre"
+  },
+  "depois": {
+   "pt": "Fatos conferidos em 27 de",
+   "en": "Facts checked on 27 December",
+   "es": "Datos revisados el 27 de",
+   "fr": "Faits vérifiés le 27 décembre"
+  }
+ },
+ {
+  "slug": "petra",
+  "motivo": "Acréscimo: estrada à noite e neve no inverno.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/jordan.html (cópia de 27/12) e https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao vivo em 27/12)",
+  "antes": {
+   "pt": "Em emergência, ligue 911.",
+   "en": "In an emergency, call 911.",
+   "es": "En una emergencia, llama al 911.",
+   "fr": "En cas d’urgence, appelez le 911."
+  },
+  "depois": {
+   "pt": "Em emergência, ligue 911. Não dirija à noite: os Estados Unidos citam perigo na Desert Highway, perto de Aqaba, e na King’s Highway, entre Petra e Madaba. No inverno, a neve pode fechar as estradas em volta de Petra.",
+   "en": "In an emergency, call 911. Do not drive at night: the United States warns of danger on the Desert Highway near Aqaba and on the King’s Highway between Petra and Madaba. In winter, snow can close the roads around Petra.",
+   "es": "En una emergencia, llama al 911. No conduzcas de noche: Estados Unidos advierte de peligro en la Desert Highway, cerca de Áqaba, y en la King’s Highway, entre Petra y Madaba. En invierno, la nieve puede cerrar las carreteras alrededor de Petra.",
+   "fr": "En cas d’urgence, appelez le 911. Ne conduisez pas la nuit : les États-Unis signalent un danger sur la Desert Highway, près d’Aqaba, et sur la King’s Highway, entre Pétra et Madaba. En hiver, la neige peut fermer les routes autour de Pétra."
+  }
+ },
+ {
+  "slug": "dead-sea",
+  "motivo": "Acréscimo: a página não tem telefone de emergência.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao vivo 27/12) e https://www.gov.uk/foreign-travel-advice/israel/getting-help (cópia de 19/11); EUA Israel (cópia de 26/12)",
+  "antes": {
+   "pt": "Beba muita água e evite o sol do meio do dia.",
+   "en": "Drink plenty of water and avoid the midday sun.",
+   "es": "Beba mucha agua y evite el sol del mediodía.",
+   "fr": "Buvez beaucoup d’eau et évitez le soleil de midi."
+  },
+  "depois": {
+   "pt": "Beba muita água e evite o sol do meio do dia. Emergência: na Jordânia, 911. Em Israel e na Cisjordânia, polícia 100 e ambulância 101.",
+   "en": "Drink plenty of water and avoid the midday sun. Emergencies: in Jordan, 911. In Israel and the West Bank, police 100 and ambulance 101.",
+   "es": "Beba mucha agua y evite el sol del mediodía. Emergencias: en Jordania, 911. En Israel y Cisjordania, policía 100 y ambulancia 101.",
+   "fr": "Buvez beaucoup d’eau et évitez le soleil de midi. Urgences : en Jordanie, 911. En Israël et en Cisjordanie, police 100 et ambulance 101."
+  }
+ },
+ {
+  "slug": "jebel-jais",
+  "motivo": "Acréscimo: fotos e postagens podem dar prisão nos Emirados.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html (21/12/2026, cópia de 27/12)",
+  "antes": {
+   "pt": "Não atravesse a pé e não fotografe instalações militares ou de fronteira.",
+   "en": "Do not cross on foot, and do not photograph military or border facilities.",
+   "es": "No cruce a pie ni fotografíe instalaciones militares o fronterizas.",
+   "fr": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières."
+  },
+  "depois": {
+   "pt": "Não atravesse a pé e não fotografe instalações militares ou de fronteira. Nos Emirados, fotografar locais militares ou aeroportos e publicar críticas ao governo na internet podem dar multa, prisão ou expulsão, segundo os Estados Unidos.",
+   "en": "Do not cross on foot, and do not photograph military or border facilities. In the UAE, photographing military sites or airports and posting criticism of the government online can bring fines, jail or deportation, according to the United States.",
+   "es": "No cruce a pie ni fotografíe instalaciones militares o fronterizas. En Emiratos, fotografiar lugares militares o aeropuertos y publicar críticas al gobierno en internet puede acabar en multa, cárcel o expulsión, según Estados Unidos.",
+   "fr": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières. Aux Émirats, photographier des sites militaires ou des aéroports et publier en ligne des critiques du gouvernement peut entraîner une amende, la prison ou l’expulsion, selon les États-Unis."
+  }
+ }
+]
