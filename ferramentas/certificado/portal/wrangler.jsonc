@@ -4,6 +4,8 @@
   "name": "was-certificados",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
+  // desligado de propósito: os registros guardariam os links únicos das pessoas
+  "observability": { "enabled": false },
   "workers_dev": true,
   "preview_urls": false,
   "keep_names": false, // sem isto o programa do painel quebra no navegador
