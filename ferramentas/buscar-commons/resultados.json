@@ -1,132 +1,272 @@
 [
  {
-  "q": "intitle:\"SS United States\"",
-  "k": "f0e9418e97",
-  "t": "File:SS United States Sinking 2026.png",
-  "lic": "Public domain",
-  "w": 1760,
-  "h": 990,
-  "autor": "Okaloosa County Tourist Development Department - Destin-Fort Walton Beach",
-  "desc": "The SS United States sinking on November 11, 2026, having fully rolled over onto her port side, around 2 minutes before her final plunge."
+  "q": "白瀬矗",
+  "k": "31ab1f4be8",
+  "t": "File:Le Temple Shintô Semon-jinja - Le monument de pierre.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 4128,
+  "h": 3096,
+  "autor": "Yanajin33",
+  "desc": "瀬門神社 石碑（白瀬南極探検隊長墓碑建立の由来）"
  },
  {
-  "q": "intitle:\"SS United States\"",
-  "k": "e290409731",
-  "t": "File:Tugboat alongside the SS United States in the morning of her tow.jpg",
-  "lic": "CC0",
-  "w": 5272,
-  "h": 2962,
-  "autor": "WSRower",
-  "desc": "A tug comes alongside the SS United States on the morning of her tow out of Philadelphia."
+  "q": "白瀬矗",
+  "k": "0cec876b72",
+  "t": "File:Le Temple Shintô Semon-jinja - Le tombeau de capitaine Shirase.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 4128,
+  "h": 3096,
+  "autor": "Yanajin33",
+  "desc": "瀬門神社 白瀬南極探検隊長の墓"
  },
  {
-  "q": "intitle:\"SS United States\"",
-  "k": "4d821188f3",
-  "t": "File:Vinik No. 6 alongside SS United States, February 2025 (cropped).jpg",
-  "lic": "CC0",
-  "w": 1260,
-  "h": 948,
-  "autor": "WSRower",
-  "desc": "The SS United States on the morning of her tow with the Philadelphia skyline in the background."
- },
- {
-  "q": "SS United States ship 1950s",
-  "k": "a3a0db9745",
-  "t": "File:Collision between USS Stickleback (SS-415) and USS Silverstein (DE-534) off Oahu, Hawaii (USA), on 29 May 1958 (USN 1036229).jpg",
-  "lic": "Public domain",
-  "w": 3793,
-  "h": 3724,
-  "autor": "",
-  "desc": "View of the collision between the U.S. Navy submarine USS Stickleback (SS-415) and the destroyer escort USS Silverstein (DE-534) off Oahu, Hawaii (USA), on 29 May 1958. Stickleback had completed a sim"
- },
- {
-  "q": "SS United States ship 1950s",
-  "k": "19f34b7111",
-  "t": "File:S.S. Constitution, American Export Lines, by Tichnor Brothers, c. 1950s, from the Digital Commonwealth - 1 commonwealth 8g84mw21v.jpg",
-  "lic": "Public domain",
-  "w": 3311,
-  "h": 2099,
-  "autor": "Tichnor Brothers",
-  "desc": "S.S. Constitution, American Export Lines, by Tichnor Brothers, c. 1950s, from the Digital Commonwealth - 1 commonwealth 8g84mw21v."
- },
- {
-  "q": "SS United States ship 1950s",
-  "k": "39b8631771",
-  "t": "File:S.S. Independence, American Export Lines, by Tichnor Brothers, c. 1950s, from the Digital Commonwealth - 1 commonwealth 8g84mw24p.jpg",
-  "lic": "Public domain",
-  "w": 3280,
-  "h": 2077,
-  "autor": "Tichnor Brothers",
-  "desc": "S.S. Independence, American Export Lines, by Tichnor Brothers, c. 1950s, from the Digital Commonwealth - 1 commonwealth 8g84mw24p."
- },
- {
-  "q": "SS United States ship 1950s",
-  "k": "9670b1771a",
-  "t": "File:StateLibQld 1 169487 United States (ship) (colorized).jpg",
-  "lic": "Public domain",
-  "w": 1600,
-  "h": 1016,
-  "autor": "Unknown authorUnknown author",
-  "desc": "United States (ship)"
- },
- {
-  "q": "green turtle underwater",
-  "k": "58ce254256",
-  "t": "File:Green Turtle Keaukaha.jpg",
+  "q": "白瀬矗",
+  "k": "ed6326b513",
+  "t": "File:Maeda Park Triangular Prism ac (3).jpg",
   "lic": "CC BY-SA 4.0",
+  "w": 5613,
+  "h": 3732,
+  "autor": "Asturio Cantabrio",
+  "desc": "愛知県豊田市平戸橋町波岩の前田公園にある「三角柱の碑」。「南極探検の白瀬中尉」（白瀬矗）。"
+ },
+ {
+  "q": "植村直己",
+  "k": "58a56c0d08",
+  "t": "File:130914 Uemura Naomi Memorial Museum Toyooka Hyogo pref Japan01s3.jpg",
+  "lic": "CC BY 2.5",
+  "w": 4650,
+  "h": 3100,
+  "autor": "663highland",
+  "desc": "Uemura Naomi Memorial Museum in Kannabe highlands, Toyooka, Hyogo prefecture, Japan."
+ },
+ {
+  "q": "植村直己",
+  "k": "f6361d5167",
+  "t": "File:1978 with Naomi Uemura a Japanese explorer who went solo to the pole (7).jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 1457,
+  "h": 1019,
+  "autor": "RobertTheRed",
+  "desc": "Photo of the sled used by Naomi Uemure during his solo trek to the Pole in June 1978. I met Mr. Uemura and tea and Seal stew with him before he started his trek from Alert, Nunavut, Canada."
+ },
+ {
+  "q": "植村直己",
+  "k": "9f948e0f5e",
+  "t": "File:Dog sled 1974 of Naomi Uemura.jpg",
+  "lic": "CC BY 3.0",
+  "w": 3008,
+  "h": 2000,
+  "autor": "hashi photo",
+  "desc": "This is a dog sled that \"Naomi Uemura\" used in the arctic circle."
+ },
+ {
+  "q": "植村直己",
+  "k": "909ad2d614",
+  "t": "File:Grave of Uemura Naomi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 3264,
+  "h": 2448,
+  "autor": "李桃桃内",
+  "desc": "Grave of Naomi Uemura."
+ },
+ {
+  "q": "植村直己",
+  "k": "6e0d2f8b53",
+  "t": "File:Uemura museum tokyo itabashi 2014.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 2641,
+  "h": 3556,
+  "autor": "Kentin",
+  "desc": "A photo of an overview of Uemura Bokenkan(Uemura Museum Tokyo)Hasune,Itabashi-ku,Tokyo,Japan."
+ },
+ {
+  "q": "植村直己",
+  "k": "3fdd04e96c",
+  "t": "File:Uemura plaque Narsarsuaq.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 4032,
+  "h": 2268,
+  "autor": "ThatGuyOnline",
+  "desc": "A commemorative plaque of Naomi Uemura in Narsarsuaq, Greenland."
+ },
+ {
+  "q": "植村直己",
+  "k": "92aa0fb497",
+  "t": "File:Unknown - Handprints in Ueno Park, Tokyo - DSC07976.JPG",
+  "lic": "CC0",
   "w": 3648,
-  "h": 2736,
-  "autor": "Narrissa P. Spies",
-  "desc": "This curious green sea turtle approached an algal survey crew to examine our gear."
+  "h": 5472,
+  "autor": "Daderot",
+  "desc": "Handprints (and a few other memorials) in Ueno Park, Tokyo, Japan. This memorial is a public monument with no restrictions on photography, as far as I could tell."
  },
  {
-  "q": "green turtle underwater",
-  "k": "86ce36bfa3",
-  "t": "File:Green sea turtle, Egypt0.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 4608,
-  "h": 2592,
-  "autor": "SamarBloom",
-  "desc": "Green sea turtle (Chelonia mydas) in Egypt."
- },
- {
-  "q": "green turtle underwater",
-  "k": "786baeca25",
-  "t": "File:Green sea turtle, Egypt1.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 1691,
-  "h": 984,
-  "autor": "SamarBloom",
-  "desc": "Green sea turtle (Chelonia mydas) in Egypt."
- },
- {
-  "q": "green turtle underwater",
-  "k": "2680ccba7c",
-  "t": "File:Green sea turtle underwater animal.jpg",
+  "q": "Therese von Bayern Ethnologin",
+  "k": "ff1663fa19",
+  "t": "File:Grundsteinlegung (2).png",
   "lic": "Public domain",
-  "w": 2048,
-  "h": 1536,
-  "autor": "Pattavina Pete, U.S. Fish and Wildlife Service",
-  "desc": "\nImage title: Green sea turtle underwater animal\nImage from Public domain images website, https://www.public-domain-image.com/full-image/fauna-animals-public-domain-images-pictures/reptiles-and-amphib"
+  "w": 3392,
+  "h": 2784,
+  "autor": "WALTENBERGER, Hans (1877-1942)",
+  "desc": "Grundsteinlegung des Deutsches Museum"
  },
  {
-  "q": "green turtle underwater",
-  "k": "4f4f698424",
-  "t": "File:Green turtle swimming.JPG",
+  "q": "Therese von Bayern Ethnologin",
+  "k": "223154c692",
+  "t": "File:Ruhmeshalle Muenchen Therese Prinzessin v. Bayern Forscherin-1.jpg",
   "lic": "CC BY-SA 3.0",
-  "w": 1356,
-  "h": 962,
-  "autor": "Profmauri",
-  "desc": "Green turtle swimming on pom pom island Semporna, sabah"
+  "w": 1601,
+  "h": 2300,
+  "autor": "Rufus46",
+  "desc": "Ruhmeshalle München: Therese Prinzessin v. Bayern Forscherin (im Jahre 2009 neu aufgestellt, Büste erstellt vom Bildhauer Toni Preis)"
  },
  {
-  "q": "green turtle underwater",
-  "k": "88533c9aca",
-  "t": "File:Underwater portrait of green turtle.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 1881,
-  "h": 1777,
-  "autor": "Brocken Inaglory",
-  "desc": "Underwater portrait of a Green Turtle, Chelonia mydas"
+  "q": "Therese von Bayern Ethnologin",
+  "k": "a26dda1acd",
+  "t": "File:Wilhelm von Rümann - Prinzessin Therese von Bayern.jpg",
+  "lic": "Public domain",
+  "w": 1521,
+  "h": 2331,
+  "autor": "Wilhelm von Rümann (1850-1906)",
+  "desc": "Wilhelm von Rümann - Prinzessin Therese von Bayern"
+ },
+ {
+  "q": "Therese of Bavaria ethnologist",
+  "k": "53dca7c9be",
+  "t": "File:Therese-Weg im botanischen Garten München-Nymphenburg.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 5472,
+  "h": 3648,
+  "autor": "Kritzolina",
+  "desc": "Street sign for the Therese-Weg in the botanical garden in Munich, Germany. The way ist named after Princess Therese of Bavaria (1850-1925), German Ethnologist, Zoologist, Botanist und travel writer a"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "cba0c0ab67",
+  "t": "File:Casa de Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (4912087983).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 1365,
+  "h": 2048,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "0e8d8ae688",
+  "t": "File:Casa de Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (7156906769).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 7694,
+  "h": 5152,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "b41b873ceb",
+  "t": "File:Enrique melaka.png",
+  "lic": "Public domain",
+  "w": 1425,
+  "h": 625,
+  "autor": "File:BlankMap-World-1985.png und Spqr2072",
+  "desc": "Enrique Melaka"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "e316f9ae1d",
+  "t": "File:HenriqueofMalacca.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 1559,
+  "h": 2141,
+  "autor": "abdullatif hamidin",
+  "desc": "Statue of Panglima Awang a.k.a Henrique of Malacca in the Maritime Museum of Malacca, Malaysia"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "23c7721a94",
+  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (10043008665).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 5685,
+  "h": 3789,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "acac09fe75",
+  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (5076058187).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 5184,
+  "h": 7776,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "fcc7b466c7",
+  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (8776986878).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 3888,
+  "h": 5832,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Enrique de Malaca",
+  "k": "57da6460b4",
+  "t": "File:Monumento a Fernão de Magalhães - Sabrosa (cropped).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 5662,
+  "h": 3601,
+  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+ },
+ {
+  "q": "Raphaël Dinelli",
+  "k": "feca3d020c",
+  "t": "File:20240319 Raphaël Discours.png",
+  "lic": "CC BY 4.0",
+  "w": 3840,
+  "h": 2160,
+  "autor": "49 Sud",
+  "desc": "Raphaël Dinelli Workshop"
+ },
+ {
+  "q": "Raphaël Dinelli",
+  "k": "ad88880742",
+  "t": "File:Dinelli-skipper.jpg",
+  "lic": "Public domain",
+  "w": 3456,
+  "h": 2304,
+  "autor": "Bpat85",
+  "desc": "Raphaël Dinelli sur \"Fondation Océan Vital\" au départ du Vendée Globe 2008/2009"
+ },
+ {
+  "q": "Raphaël Dinelli",
+  "k": "fa2da50211",
+  "t": "File:Dinelli-skipper02.jpg",
+  "lic": "Public domain",
+  "w": 2304,
+  "h": 3456,
+  "autor": "Bpat85",
+  "desc": "Raphaël Dinelli sur \"Fondation Océan Vital\" au départ du Vendée Globe 2008/2009"
+ },
+ {
+  "q": "Raphaël Dinelli",
+  "k": "32d33d27e0",
+  "t": "File:Eraole 01.jpg",
+  "lic": "Public domain",
+  "w": 3456,
+  "h": 2304,
+  "autor": "Bpat85",
+  "desc": "Le Carré d'Eraole réunit toutes les technologies développées par la Fondation Océan Vital et a fait également l'objet de recherches spécifiques."
+ },
+ {
+  "q": "Raphaël Dinelli",
+  "k": "b1cd2954ff",
+  "t": "File:Panneaux solaires.jpg",
+  "lic": "Public domain",
+  "w": 3456,
+  "h": 2304,
+  "autor": "Bpat85",
+  "desc": "Panneaux solaires sur le roof de \"Fondation Océan Vital\", le 60 pieds de Raphaël Dinelli lors du Vendée Globe 2008"
  }
 ]
