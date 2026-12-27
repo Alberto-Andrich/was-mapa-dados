@@ -15,10 +15,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | mapavinland | 3 | enviado (RETORNO-3) |
 | primeirosamericanos | 3 | enviado (RETORNO-3) |
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
-| grafton | B | na fila |
-| polaris | B | na fila |
-| kodayu | B | na fila |
-| wager | B | na fila |
+| grafton | B | escrevendo |
+| polaris | B | escrevendo |
+| kodayu | B | escrevendo |
+| wager | B | escrevendo |
 | karluk | B | na fila |
 | jessop | B | na fila |
 
@@ -89,3 +89,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h13: RETORNO-3 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 9d6a8ca27. Fila parada só à espera do sim do Alberto para os Sobreviventes.
 - 27/12 13h17: Alberto respondeu: pode escrever as 6 histórias dos Sobreviventes; a acusação do Cerro Torre fica fora. Sobre o tamanho dos casos, pediu explicação; sugeri manter cerca de 800 palavras.
 - 27/12 13h17: novo jeito de fechar, pedido por ele: primeiro tudo pronto, depois as perguntas, depois UM prompt de retorno só. Os RETORNO-1, 2 e 3 não foram colados na Conta 1 e serão substituídos por um único.
+- 27/12 13h18: criados confere.py, COMO-ESCREVER.md e COMO-CONFERIR.md dos Sobreviventes. Escrevem: U = grafton, V = polaris, X = kodayu, Z = wager. karluk e jessop entram quando abrir vaga (até 4 ao mesmo tempo).
