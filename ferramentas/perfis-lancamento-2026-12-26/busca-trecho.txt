@@ -1,4 +1,4 @@
 Em ferramentas/busca/gerar_indice.py, trocar a linha EXCL (o comentário do fim fica) por:
-EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product|world/itineraries|historias/(um-amigo-na-fronteira|escoltado-no-iemen)|aventureiros-e-exploradores/(karina-oliani))(/|$)')
+EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product|world/itineraries|historias/(um-amigo-na-fronteira|escoltado-no-iemen)|aventureiros-e-exploradores/(karina-oliani|maximo-kausch|max-fercondini))(/|$)')
 
 Depois: Actions > "Índice da busca" > Run workflow (forcar vazio). Os escondidos saem na mesma rodada.

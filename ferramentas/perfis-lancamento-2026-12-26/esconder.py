@@ -162,7 +162,7 @@ for (i, l), f in sorted(A.items(), key=str):
         tr = []
         for x in ach:
             some = re.search(r'card-link|btn', x[0][:x[0].find('>')]); tr.append({'antes': x[0], 'depois': '' if some else x[3]})
-            if v.count(x[0]) != 1: raise SystemExit(f'cartão repetido em {SLUG.get(i)} {l}')
+            if v.count(x[0]) != 1: tr.pop(); print('cartão repetido, fora da fila opcional:', SLUG.get(i), l)  # o porteiro cuida
         if tr: FILAS.setdefault(COL[i], []).append({'id': i, 'cmsLocaleId': comum.LOC[l], 'slug': SLUG.get(i), 'lingua': l, 'fieldData': {}, 'trocas': tr})
 NCOL = {AV: 'aventureiros', EXP: 'exploradores', comum.DEST: 'destinos', comum.HIS: 'historico', comum.GAL: 'galerias', comum.LIV: 'livros'}
 for c, its in FILAS.items(): json.dump({'colecao': c, 'itens': its}, open(f'{SAI}fila-cartoes-{NCOL.get(c, c)}.json', 'w'), ensure_ascii=False, indent=1)

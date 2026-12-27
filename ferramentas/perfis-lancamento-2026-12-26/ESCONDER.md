@@ -74,3 +74,7 @@ MF=/tmp/mf python3 -B ferramentas/perfis-lancamento-2026-12-26/testes/teste.py
 
 ## Não testado
 O CMS, o espelho e o oficial; a tela nos dois temas e no celular; se o Webflow tira o perfil das listas só com o rascunho; o que está nas páginas fixas do Webflow; o fluxo da busca com a linha nova (só a expressão foi montada).
+
+## Escondidos agora (26/12, 23h40): karina-oliani, maximo-kausch, max-fercondini
+Fora do ar com `unpublish_collection_items` + rascunho + `publicar: false` nas 4 línguas. Só o rascunho não basta.
+**Ao trazer de volta:** Maximo e Max ficaram FORA das filas de "só o ano de nascimento" e do rótulo "Explorador WAS" (o `gravar.py` os poria de novo no ar). Aplicar antes as filas inteiras guardadas em `ao-voltar/` (01 = Maximo, 02 = Max; rótulo = Max).

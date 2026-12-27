@@ -1,0 +1,630 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. DEPOIS de so-ano-aventureiros-* (a trava delas compara o texto inteiro). gravar.py em teste; ferramentas/exploradores-2200-2026-12-26/confere_rotulo.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. confere_trava.py NÃO serve aqui: sem antes_sha256 ele aprova tudo.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "c70e87e4b16e919d53e0a6163307087b6a3efaf9e9c7640cf4620c907efcb8a7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arthur-simoes",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "2a2f9baca84e0c76a7741bd63f2fc3f399885da22ae24995664eccc46a4c33a4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arthur-simoes",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "c08262a52929af5a3b365ca989499169e9b28776c6183edd242a408bd237673e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arthur-simoes",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "a02378b8cec895e9c8685487788fef0d58a449af809722a53f12f84c46c012d5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "celso-cavallini",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "fbab01876c7cad989d9d5a324a57f988ba3de178bd8c05313f1d45b4a7a8606a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "galeria de aventureiros da WAS",
+     "depois": "galeria de exploradores da WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "celso-cavallini",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "87c02902871bd532aee2653b16e02bbf83e5c1197c6018a8de1f809287773e09"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "part of the WAS adventurers gallery",
+     "depois": "part of the WAS explorers gallery"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "celso-cavallini",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "6a1b0cb2255d54e55acfad06fd2b1b6b0d2142380de68923a1191414c3752ab8"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "galería de aventureros de la WAS",
+     "depois": "galería de exploradores de la WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "celso-cavallini",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "ba406b787ca785e8548aebe480fe08356395c7d9eda02f8c10ac3f0f83f0aa56"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers de la WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "galerie des aventuriers de la WAS",
+     "depois": "galerie des explorateurs de la WAS"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "4b0ebbc4928b5eefa1a1d2d768319c4a132d640b405d2e9a7d8a646b371ae195"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Arthur Simões",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Arthur Simões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "88a19515b206aeffb8c75c89e195f2e3903f43b9bc2679361cfad09fbfb9786a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Arthur Simões",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Arthur Simões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "a74eedb257dac67f0085946fe825732691ba2bcb86c1c0b40f7c30b45443767e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Arthur Simões",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Arthur Simões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "2102817fc74da8e6d2b9d778829039cea811b6b53d7a6349c5d90e2c033690ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventuriers de la WAS</div><h3 class='dw-card-h'>Arthur Simões",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Arthur Simões"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marcos-palhares",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "d6cb94bc89bcd9351642a06f93e92270607b67e9e7ddc46358731ddf48ad61fc"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Marcos Palhares é aventureiro da WAS e membro do conselho",
+     "depois": "Marcos Palhares é explorador da WAS e membro do conselho"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marcos-palhares",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "ef3ba2a085d245d6c4229a759e748398d57452d7cd34c163b7e024e6fc34caad"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "Marcos Palhares is a WAS adventurer and sits on the boards",
+     "depois": "Marcos Palhares is a WAS explorer and sits on the boards"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marcos-palhares",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "f0feb3c7f98fee6f3447fbb68458ae2cada7091f9c6513dd2bf0430530d1f26e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Marcos Palhares es aventurero de la WAS y miembro del consejo",
+     "depois": "Marcos Palhares es explorador de la WAS y miembro del consejo"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marcos-palhares",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "bf6560c399d9ade9cfdf6d23d47cc4beb265a53e2032b653f3a898ada36af693"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "Marcos Palhares est un aventurier de la WAS et siège au conseil",
+     "depois": "Marcos Palhares est un explorateur de la WAS et siège au conseil"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "max-fercondini",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "6b24b328df0b2938eaea5b4734c7823c6555accf819bcab503bc051bd37b7d45"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "é um dos aventureiros da WAS.",
+     "depois": "é um dos exploradores da WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "max-fercondini",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "a208c46aaa88435941d03ad3cb1ffafb17eb38e1aa648820f442767723ce7ee4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "is one of the WAS adventurers.",
+     "depois": "is one of the WAS explorers."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "max-fercondini",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "918e9c6e1f218f38e7e8b45bc78924f2e32cf94f30a9940c0056691ff94215da"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "es uno de los aventureros de la WAS.",
+     "depois": "es uno de los exploradores de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "max-fercondini",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "54ec6d396105449adfa3273cc357c3dd2c10eab0ad7b35ad36f3d713adf8c180"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "est l’un des aventuriers de la WAS.",
+     "depois": "est l’un des explorateurs de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mike-oshea",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "b39aef9a868b020ec5a3806dfbf8f358f625d1ef696e4e103bcb9a2babdce244"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "é um dos aventureiros da WAS.",
+     "depois": "é um dos exploradores da WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mike-oshea",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "17cec21aa74c057f59c26a5fc3b188d6f0e46889a738bc530c1b75e537511106"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "is one of the WAS adventurers.",
+     "depois": "is one of the WAS explorers."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mike-oshea",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "7cff4cd89c5c145f4291e4ece9bc5f2647bc5a78d574e57ec09a098ff174dc64"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "es uno de los aventureros de la WAS.",
+     "depois": "es uno de los exploradores de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mike-oshea",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "ad9f491bd9bbee088e8d8695d9c15a877bc828f9d5b3942bae7c232a28528882"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "est l’un des aventuriers de la WAS.",
+     "depois": "est l’un des explorateurs de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sanner-moraes",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "5cd2d3816c347c903520aaa32b95c486461e01b2cd1b41381a3f2659bf7804c5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Sanner Moraes é aventureiro da WAS.",
+     "depois": "Sanner Moraes é explorador da WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sanner-moraes",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "3dd770521379f7dcbde9686194c37d7650a24bebb178f03a02c711c5d9f5441e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "Sanner Moraes is a WAS adventurer.",
+     "depois": "Sanner Moraes is a WAS explorer."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sanner-moraes",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "037d5fc55693f2442525e3c5ef0c36ecb0bf3379367a30c7971c209164831680"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Sanner Moraes es aventurero de la WAS.",
+     "depois": "Sanner Moraes es explorador de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sanner-moraes",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "1cbef3e396e25a83fbae753eaae1173d0dc02240b8e9c74f8ee44502e1725827"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "Sanner Moraes est un aventurier de la WAS.",
+     "depois": "Sanner Moraes est un explorateur de la WAS."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "silvio-martins",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "7bd2128db5234eaf0e0f7a7a7eb1800f7db4f78b39bcd85b2d2c20ce6508e34f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "silvio-martins",
+   "lingua": "en",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "0a084356214b2658c9acfbb2e7e3b27e609da99c863c5ef18e8d091f9d5a0aab"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "silvio-martins",
+   "lingua": "es",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "fde5a58570999cd5383e1720371df96e64f07788c5c3989e4799e62d7cdfa560"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "silvio-martins",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "lido_sha256": {
+    "corpo": "937ff04277c5b9986bf6628806b18a5855eca2265434f80bb3ec50635e2f1235"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers de la WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    }
+   ]
+  }
+ ]
+}

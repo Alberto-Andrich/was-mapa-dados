@@ -342,6 +342,8 @@ const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z
 // O perfil ficou completo? Apagar a linha dele e subir. Todos de volta: deixar a lista vazia, {}. Guia: ferramentas/perfis-lancamento-2026-12-26/ESCONDER.md
 const PERFIS_FORA = new Map(Object.entries({
   'aventureiros-e-exploradores/karina-oliani': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/maximo-kausch': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/max-fercondini': '/world/explorers-and-adventurers',
 }));
 const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && PERFIS_FORA.get(m[2].toLowerCase()); return d ? (m[1] || '') + d : null; };
 const semPerfis = p => rede(() => { const d = perfilFora(p); return d ? vai(d, 302, { 'cache-control': 'no-store' }) : null; }, null);
