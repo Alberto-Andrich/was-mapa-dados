@@ -415,3 +415,9 @@ A falha anotada em 24/12, de o cartão do guia (K2, Yasur e outros) não mostrar
 - Itamaraty: não tentei; em 24/12 recusou leitura automática.
 - 35 das 50 cavernas têm página própria (campo `pag`) cujo texto não está na fila: li a ficha, não comparei com a página.
 - Textos dos guias sem versão na fila: Chimborazo, Grytviken e outros 10.
+
+---
+
+# Releitura feita em 27/12/2026, ~1h10
+- **El Salvador: nada muda.** A própria Assembleia confirma a 58ª prorrogação, de 27/12/2026 a 25/1/2027 (https://www.asamblea.gob.sv/node/14253, em busca). Canadá: grau alto de cautela, estado de exceção segue (página de 17/12). Reino Unido: segue (5/11). As duas são cópias guardadas de 26/12. Próxima data: 25/1/2027.
+- **Sequoia: a frase já está no passado ("havia aviso de 24 a 26") e serve.** A página de condições do parque deu erro 503 de novo: NÃO se sabe se o trecho Wuksachi–Montecito fechou. Reler em 30/12.
