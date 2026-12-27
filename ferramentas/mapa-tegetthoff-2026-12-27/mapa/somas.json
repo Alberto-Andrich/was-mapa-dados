@@ -1,0 +1,10 @@
+{
+ "mapa-rotas-v3.json": "sha384-0HMY73WSR9+swgYUXmxtnawRDo1NBKngFi0KlSBZFsIjgbW2w6nQMgUtWTHw+smr",
+ "mapa-paradas-v2.json": "sha384-dOse0qP0ExFeYaQdrZ8DYC0XW2ugV9FO+3z3V+9On8675CZ0alf7Q7uGCM0ePmNb",
+ "i18n/dados-v8-en.json": "sha384-v28QMmV8pablJAmercXCai5XiPqdkapbB+z6Dw8Bpt3U2W9i8NApWkN4xUfQAkO7",
+ "i18n/dados-v8-es.json": "sha384-sioOY2WPBlNZsuPd82a08zePztyZ3slTDFSZRo7wfLLjmPTbIb/ZS+a2pAqw1XK5",
+ "i18n/dados-v8-fr.json": "sha384-QJr3lTjTt9iuCNQBqVQvebQiEIGYcsnsbuMNqzeRvHbrzDX5/JorU33MMRzM0+Ns",
+ "mapa-aventura/mapa-aventura-v111.js": "sha384-1FSvSuZC8yysXJbqV4/985shjcRHJ5skf1a9g0E75I8Rz1ETlDSMwOAdzK4ZOfWY",
+ "globo-tempo/globo-tempo-1.8.7.js": "sha384-a5ccQEQ1RdNqs50tslMfouw+7Q85h/qaINvjrYWllNJj9WtqCeUvGlHfHGjnqdSP",
+ "linha-do-tempo/linha-do-tempo-1.10.3.js": "sha384-ejGcVCyrvdy/rxztbQtGgtii4Bi6aMOxJy432Sn13giw7VcnyR1mcLupnrmiRFAl"
+}
