@@ -1,0 +1,23 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Península de Yamal — renas, nômades e crateras no fim da terra",
+     "slug": "yamal-peninsula"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Delta do Lena — o maior delta do Ártico e a cruz do Jeannette",
+     "slug": "lena-delta"
+    }
+   }
+  ]
+ }
+}

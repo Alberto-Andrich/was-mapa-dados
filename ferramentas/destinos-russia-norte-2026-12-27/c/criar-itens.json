@@ -1,0 +1,23 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Cratera de Batagaika — o chão congelado que se abre na Sibéria",
+     "slug": "batagaika-crater"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Oymyakon — viver no polo do frio, na Iacútia",
+     "slug": "oymyakon"
+    }
+   }
+  ]
+ }
+}

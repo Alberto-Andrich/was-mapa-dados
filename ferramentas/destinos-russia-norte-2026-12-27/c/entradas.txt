@@ -1,0 +1,2 @@
+- 27/12 · Destinos · Cratera de Batagaika · /destinations/batagaika-crater · alimenta: mapa, quando ir, busca, categorias, alerta
+- 27/12 · Destinos · Oymyakon · /destinations/oymyakon · alimenta: mapa, quando ir, busca, categorias, alerta
