@@ -1,18 +1,14 @@
-intitle:"Gateway to Hell- Batagaika Crater ESA22289466"
-intitle:"Oxbow lake,Yamal Peninsula,Russia"
-Батагайка
-Батагайская котловина
-Batagaika Landsat
-Verkhoyansk Yana river
-Ненцы Ямал олени
-Ненцы чум тундра
-Nenets herders reindeer sledge
-Yamal crater permafrost
-Yamal tundra lakes
-Полярный Урал Ямал тундра
-intitle:"Oymyakon - 190228 DSC 5733"
-Kolyma Highway winter
-Kolyma highway Oymyakon
-intitle:"USS Jeannette"
-Ust-Lensky Nature Reserve
-Tiksi
+incategory:"Nenets people"
+incategory:"Nenets reindeer herders"
+incategory:"Reindeer herding in Russia"
+incategory:"Nature of Yamalo-Nenets Autonomous Okrug"
+incategory:"Yamalsky District"
+incategory:"Kolyma Highway"
+incategory:"R504 Kolyma Highway"
+incategory:"Tiksi"
+incategory:"Verkhoyansk"
+incategory:"Verkhoyansky District"
+incategory:"Batagay"
+incategory:"Thermokarst in Russia"
+Batagaika
+Nenets
