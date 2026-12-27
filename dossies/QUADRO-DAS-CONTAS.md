@@ -13,17 +13,14 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Gravar os 115 avisos de segurança no site | 1 | 27/12 17h16 | `ferramentas/seguranca-2026-12-27/` |
-| Gravar no site Murmansk, Passagem Nordeste, Wrangel e Chelyuskin (textos prontos) | 1 | 27/12 17h40 | `ferramentas/artico-russo-2026-12-27/` |
-| Juntar os 9 primeiros Encontros no molde da série, com fotos, segunda leitura e as 22 trocas do RETORNO-8 | 1 | 27/12 17h45 | `ferramentas/series/encontros/aprovados/` |
-| Gravar no site os 16 perfis de exploradores (textos, fotos e mapas prontos) | 1 | 27/12 17h50 | `ferramentas/exploradores-16-2026-12-27/` |
-| Galeria do Thistlegorm com fotos reais | 1 | 27/12 17h25 | `ferramentas/respostas-1632-2026-12-27/` |
+| Série Encontros: 15 histórias no molde (9 da casa e o lote A), mapa da WAS em cada uma, páginas no Webflow | 1 | 27/12 18h30 | `ferramentas/series/encontros/aprovados/` |
+| 16 perfis de exploradores: 8 no ar (27/12, 18h35); 8 sem retrato esperam o Alberto | 1 | 27/12 18h35 | `ferramentas/exploradores-16-2026-12-27/` |
+| Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
 | Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | 27/12 17h27; lotes A, B e C entregues (27 fora), D em segunda leitura | `ferramentas/conta2-c/encontros/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Encontros, lote A: 8, 12, 13, 14, 15 e 25 (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-9.md` |
 | Encontros, lote B: 11, 16, 17, 18, 19 e 20 (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-10.md` |
 | Encontros, lote C: 21, 22, 23 e 24 (4 línguas); o 27 ficou fora | 2 | 1 | `ferramentas/conta2-c/RETORNO-11.md` |
 
@@ -32,6 +29,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 |---|---|---|
 | Avisos de segurança (115 trocas) | 2 | 1, 27/12 17h20 (amostra em fonte oficial; o resto na trava do gravador) |
 | Leitura cruzada dos 5 Encontros da Conta 1 (22 trocas, RETORNO-8) | 2 | 1, 27/12 17h50: trocas sendo aplicadas em `aprovados/` |
+| Encontros, lote A: 8, 12, 13, 14, 15 e 25 | 2 | 1, 27/12 18h10: no molde, com foto; saíram três frases de fonte única |
 | Tribunal, 10 casos; Sobreviventes, 6; Onde é o fim do mundo? | 2 | 1, no ar em 27/12 |
 
 ## Aprovações que valem para as duas contas
