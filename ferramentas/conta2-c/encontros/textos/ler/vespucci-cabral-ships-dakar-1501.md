@@ -16,41 +16,41 @@ Gerado por confere.py. Para mudar o texto, edite o arquivo em historias/.
 
 **Descrição:** Em 1501, Américo Vespúcio encontrou dois navios de Cabral na baía de Bezeguiche. O que diz a carta de 4 de junho e o que se discute sobre ela.
 
-Três caravelas portuguesas pararam na baía de Bezeguiche, onde hoje fica Dacar, no Senegal. Iam para o Brasil. Encontraram ali um navio que voltava do Oriente, e outro chegou logo depois. Os dois eram da armada de Cabral, que no ano anterior tinha tocado a terra para onde as caravelas iam.
+Três caravelas portuguesas pararam na baía de Bezeguiche, onde hoje fica Dacar, no Senegal. Iam para o Brasil. Encontraram ali dois navios que voltavam do Oriente. Os dois eram da armada de Cabral, que no ano anterior tinha tocado a terra para onde as caravelas iam.
 
 ### A carta de 4 de junho
 
-Numa das caravelas viajava [Américo Vespúcio](/explorers/amerigo-vespucci), de Florença. O grupo tinha saído de Lisboa em maio de 1501 e avistado a península do Cabo Verde no dia 27. O que sabemos da conversa na baía vem de uma carta com o nome dele, de 4 de junho, para Lorenzo di Pierfrancesco de’ Medici.
+Numa das caravelas viajava [Américo Vespúcio](/explorers/amerigo-vespucci), de Florença. Tinha embarcado em Lisboa em 13 de maio de 1501. O historiador Pietro Omodeo põe a chegada ao Cabo Verde no dia 27. O que sabemos da conversa na baía vem de uma carta com o nome dele, de 4 de junho, para Lorenzo di Pierfrancesco de’ Medici.
 
-O primeiro navio era a caravela de Diogo Dias. O outro era a Anunciada, comandada por Nicolau Coelho. Os marinheiros contaram as perdas da viagem. A carta faz a lista da carga: canela, gengibre, pimenta, cravo, noz-moscada, almíscar, cânfora.
+A carta fala de dois navios ancorados ali, por acaso. Diz que um chegou naquele mesmo dia e não dá nomes. Os historiadores os identificam: a caravela de Diogo Dias e a Anunciada, de Nicolau Coelho. Os marinheiros contaram que uma tempestade tinha afundado cinco navios, com toda a gente. Contaram também que a armada afundou doze navios no Oriente. A lista da carga tem canela, gengibre, pimenta, cravo, noz-moscada, almíscar, cânfora.
 
-Vespúcio ouviu sobretudo Gaspar da Gama, o intérprete. Com um mapa tosco, Gaspar descreveu portos da África oriental, do golfo Pérsico e da Índia. Falou do reino de Pulicat e do Ceilão, hoje Sri Lanka. “Acredite, Lorenzo, o que escrevi até aqui é a verdade”, diz a carta.
+Vespúcio ouviu sobretudo Gaspar da Gama, o intérprete, que a carta apresenta como homem digno de fé. Ela traz nomes de portos da África oriental, do golfo Pérsico e da Índia. Fala do reino de Pulicat e de uma ilha que os estudiosos ligam ao Ceilão, hoje Sri Lanka. “Acredite, Lorenzo, que o que escrevi até aqui é a verdade”, diz a carta.
 
 ### O homem que vinha da Índia
 
-Gaspar era judeu, e sua origem é incerta. O historiador Pietro Omodeo diz que era de Goa. O cronista João de Barros escreveu que os pais eram de Poznań, na Polônia, e que ele nasceu em Alexandria.
+Gaspar era judeu, e sua origem é incerta. Omodeo diz que era de Goa. O cronista João de Barros escreveu que os pais eram de Poznań, na Polônia, e que ele nasceu em Alexandria.
 
-Em 1498, ele se aproximou da frota de [Vasco da Gama](/explorers/vasco-da-gama) numa ilha perto de Goa. Gama achou que era um espião e mandou açoitá-lo e torturá-lo com óleo quente. Depois o levou para Portugal. Gaspar foi batizado, e o padrinho, o próprio Gama, lhe deu o sobrenome.
+Em 1498, ele se aproximou da frota de [Vasco da Gama](/explorers/vasco-da-gama) numa ilha perto de Goa. Os portugueses desconfiaram dele. O diário da viagem conta que o prenderam e bateram nele para que confessasse; Barros diz que foi torturado. Gama o levou para Portugal. Gaspar foi batizado, e o padrinho, o próprio Gama, lhe deu o sobrenome.
 
 Em 1500, o rei o mandou como intérprete na [armada de Cabral](/historic-expeditions/cabral-armada-1500). Quando falou com Vespúcio, Gaspar já tinha passado pelo Brasil e voltava da Índia.
 
 ### Quem já morava na baía
 
-A costa era habitada. Os lebu, povo de pescadores, viviam na península pelo menos desde o século 15. Os portugueses chamavam a baía de Bezeguiche por causa do governante do lugar.
+A costa era habitada. Os lebu, povo de pescadores, chegaram à península em ondas, nos séculos 15 e 16, segundo um estudo sobre a aldeia de Yoff. A tradição oral diz que os socé já viviam ali. Segundo a Wikipédia, Bezeguiche era o nome do governante do lugar.
 
-Em 1445, gente de duas canoas subiu em paz ao navio de Álvaro Fernandes. Depois, ele armou uma emboscada para outras canoas e capturou dois homens. A frota seguinte foi recebida com flechas. O contato pacífico só veio em 1456, e a baía virou parada para pegar água, comerciar e consertar navios.
+Por volta de 1445, conta o cronista Zurara, dez homens vieram em duas canoas até a caravela de Álvaro Fernandes. Cinco subiram a bordo e foram bem tratados. Depois, Fernandes escondeu um bote atrás do navio, esperou outras canoas e capturou dois homens. A frota seguinte deixou presentes em terra, e a gente do lugar os destruiu. Os portugueses atiraram com bestas e receberam flechas.
 
 Os lebu continuam em Dacar. “Temos nosso próprio sistema de governo”, disse Abdoulaye Sylla, um de seus dignitários, ao site Le360, em 2025.
 
 ### Cada um para o seu lado
 
-A carta foi entregue a Gherardo Verde, que embarcou na Anunciada. O navio chegou a Lisboa em 23 de junho. [Cabral](/explorers/pedro-alvares-cabral) só entrou na baía depois que as caravelas já tinham partido.
+A carta diz que Gherardo Verdi viajava com Vespúcio. Omodeo conta que ele passou para a Anunciada e levou a carta. Segundo a Wikipédia, o navio chegou a Lisboa em 23 de junho, e [Cabral](/explorers/pedro-alvares-cabral) só entrou na baía depois que as caravelas já tinham partido.
 
 Vespúcio seguiu para o Brasil. Em outra carta, escreveu que aquela terra nova era terra firme. Em 1503 saiu *Mundus Novus*, com o nome dele. Em 1507, [Martin Waldseemüller](/explorers/martin-waldseemuller) pôs a palavra América num mapa.
 
-Gaspar voltou à Índia em 1502 e em 1505. Não se sabe ao certo quando morreu. Em 1536, os portugueses já usavam a ilha de Gorée, na mesma baía, como base para embarcar pessoas escravizadas.
+Gaspar voltou à Índia em 1502 e em 1505. Não se sabe ao certo quando morreu. Do século 15 ao 19, segundo a Unesco, a ilha de Gorée, na mesma baía, foi o maior centro de tráfico de pessoas escravizadas da costa africana. Historiadores contestam esse tamanho.
 
-> **O que ainda se discute.** A carta só existe em cópia, e nós lemos trechos dela em estudos, não o texto inteiro. Alberto Magnaghi defendeu, em 1924, que as cartas manuscritas, como esta, são de Vespúcio, e que as duas publicadas em vida dele não são. Luciano Formisano rejeita essa divisão. A carta diz que Cabral chegou à mesma terra que Vespúcio visitara para Castela, só que mais a leste. Thomaz Marcondes de Souza usou a frase para pôr Vespúcio no Brasil antes de Cabral, e isso é disputado. Também não há acordo sobre quem comandava as três caravelas. Há quem ponha a chegada dos lebu à península bem mais tarde, até 1700. Nos trechos da carta que lemos, ninguém da costa africana aparece.
+> **O que ainda se discute.** A carta só existe em cópia. Alberto Magnaghi defendeu, em 1924, que as cartas manuscritas, como esta, são de Vespúcio, e que as duas publicadas em vida dele não são. Luciano Formisano rejeita essa divisão. A carta não escreve o nome de Cabral. Diz que a armada chegou à mesma terra que Vespúcio visitara para Castela, só que mais a leste. Thomaz Marcondes de Souza usou a frase para pôr Vespúcio no Brasil antes de Cabral, e isso é disputado. Também não há acordo sobre quem comandava as três caravelas. A carta inteira não fala da gente da baía.
 
 ---
 
@@ -62,41 +62,41 @@ Gaspar voltou à Índia em 1502 e em 1505. Não se sabe ao certo quando morreu. 
 
 **Descrição:** In 1501 Amerigo Vespucci met two of Cabral’s ships in the bay of Bezeguiche. What the letter of 4 June says, and what is debated about it.
 
-Three Portuguese caravels put in at the bay of Bezeguiche, where Dakar, in Senegal, now stands. They were bound for Brazil. A ship on its way home from the East was already there, and another soon came in. Both belonged to Cabral’s fleet, which a year earlier had touched the very land the caravels were heading for.
+Three Portuguese caravels put in at the bay of Bezeguiche, where Dakar, in Senegal, now stands. They were bound for Brazil. There they found two ships on their way home from the East. Both belonged to Cabral’s fleet, which a year earlier had touched the very land the caravels were heading for.
 
 ### The letter of 4 June
 
-[Amerigo Vespucci](/explorers/amerigo-vespucci), of Florence, was sailing in one of the caravels. They had left Lisbon in May 1501 and sighted the Cape Verde peninsula on the 27th. What we know of the talk in the bay comes from a letter in his name, dated 4 June and addressed to Lorenzo di Pierfrancesco de’ Medici.
+[Amerigo Vespucci](/explorers/amerigo-vespucci), of Florence, was sailing in one of the caravels. He had gone aboard at Lisbon on 13 May 1501. The historian Pietro Omodeo dates the arrival at Cape Verde to the 27th. What we know of the talk in the bay comes from a letter in his name, dated 4 June and addressed to Lorenzo di Pierfrancesco de’ Medici.
 
-The first ship was Diogo Dias’s caravel. The other was the Anunciada, under Nicolau Coelho. The sailors told of the losses on their voyage. The letter lists the cargo: cinnamon, ginger, pepper, cloves, nutmeg, musk, camphor.
+The letter speaks of two ships that happened to be lying there at anchor. It says one came in that very day, and gives no names. Historians identify them as Diogo Dias’s caravel and the Anunciada, under Nicolau Coelho. The sailors said a storm had sunk five ships with everyone on board. They also said the fleet had sunk twelve ships in the East. The list of cargo includes cinnamon, ginger, pepper, cloves, nutmeg, musk and camphor.
 
-The man Vespucci listened to most was Gaspar da Gama, the interpreter. With the help of a rough map, Gaspar described ports in East Africa, the Persian Gulf and India. He spoke of the kingdom of Pulicat and of Ceylon, now Sri Lanka. “Believe me, Lorenzo, what I have written so far is true,” says the letter.
+The man Vespucci listened to most was Gaspar da Gama, the interpreter, whom the letter presents as trustworthy. It gives the names of ports in East Africa, the Persian Gulf and India. It speaks of the kingdom of Pulicat and of an island that scholars link to Ceylon, now Sri Lanka. “Believe me, Lorenzo, what I have written so far is the truth,” says the letter.
 
 ### The man from India
 
-Gaspar was Jewish, and his origins are uncertain. The historian Pietro Omodeo says he came from Goa. The chronicler João de Barros wrote that his parents were from Poznań, in Poland, and that he was born in Alexandria.
+Gaspar was Jewish, and his origins are uncertain. Omodeo says he came from Goa. The chronicler João de Barros wrote that his parents were from Poznań, in Poland, and that he was born in Alexandria.
 
-In 1498 he approached [Vasco da Gama](/explorers/vasco-da-gama)’s fleet at an island near Goa. Gama took him for a spy and had him whipped and tortured with hot oil. He then took him to Portugal. Gaspar was baptised, and his godfather, Gama himself, gave him his surname.
+In 1498 he approached [Vasco da Gama](/explorers/vasco-da-gama)’s fleet at an island near Goa. The Portuguese were suspicious of him. The journal of the voyage says they seized him and beat him to make him confess; Barros says he was tortured. Gama took him to Portugal. Gaspar was baptised, and his godfather, Gama himself, gave him his surname.
 
 In 1500 the king sent him out as interpreter with [Cabral’s fleet](/historic-expeditions/cabral-armada-1500). By the time he spoke to Vespucci, Gaspar had already called at Brazil and was on his way back from India.
 
 ### The people of the bay
 
-This was an inhabited coast. The Lebu, a fishing people, had been living on the peninsula since the 15th century at the latest. The Portuguese called the bay Bezeguiche after the local ruler.
+This was an inhabited coast. The Lebu, a fishing people, reached the peninsula in waves in the 15th and 16th centuries, according to a study of the village of Yoff. Oral tradition says the Socé were already living there. According to Wikipedia, Bezeguiche was the name of the local ruler.
 
-In 1445 people from two canoes came aboard Álvaro Fernandes’s ship in peace. He then laid an ambush for other canoes and captured two men. The next fleet was met with arrows. Peaceful contact came only in 1456, and the bay became a stop for taking on water, trading and repairing ships.
+Around 1445, the chronicler Zurara writes, ten men came out in two canoes to Álvaro Fernandes’s caravel. Five went aboard and were well treated. Fernandes then hid a boat behind the ship, waited for other canoes and captured two men. The next fleet left gifts ashore, and the local people destroyed them. The Portuguese shot crossbows and were answered with arrows.
 
 The Lebu are still in Dakar. “We have our own system of government,” Abdoulaye Sylla, one of their dignitaries, told the news site Le360 in 2025.
 
 ### Going their separate ways
 
-The letter was handed to Gherardo Verde, who sailed in the Anunciada. The ship reached Lisbon on 23 June. [Cabral](/explorers/pedro-alvares-cabral) himself entered the bay only after the caravels had gone.
+The letter says Gherardo Verdi was travelling with Vespucci. Omodeo writes that he moved to the Anunciada and carried the letter. According to Wikipedia, the ship reached Lisbon on 23 June, and [Cabral](/explorers/pedro-alvares-cabral) himself entered the bay only after the caravels had gone.
 
 Vespucci went on to Brazil. In another letter he wrote that this new land was a mainland. *Mundus Novus* came out under his name in 1503. In 1507 [Martin Waldseemüller](/explorers/martin-waldseemuller) put the word America on a map.
 
-Gaspar went back to India in 1502 and again in 1505. Nobody knows for certain when he died. By 1536 the Portuguese were using the island of Gorée, in the same bay, as a base for shipping enslaved people.
+Gaspar went back to India in 1502 and again in 1505. Nobody knows for certain when he died. From the 15th to the 19th century, according to UNESCO, the island of Gorée, in the same bay, was the largest centre of the trade in enslaved people on the African coast. Historians dispute that scale.
 
-> **What is still debated.** The letter survives only as a copy, and we have read passages of it in scholarly studies, not the whole text. Alberto Magnaghi argued in 1924 that the manuscript letters, this one among them, are Vespucci’s, and that the two published in his lifetime are not. Luciano Formisano rejects that division. The letter says Cabral reached the same land that Vespucci had visited for Castile, only further east. Thomaz Marcondes de Souza used that sentence to place Vespucci in Brazil before Cabral, which is disputed. Nor is there agreement on who commanded the three caravels. Some date the arrival of the Lebu on the peninsula much later, as late as 1700. In the passages of the letter we read, nobody from the African coast appears.
+> **What is still debated.** The letter survives only as a copy. Alberto Magnaghi argued in 1924 that the manuscript letters, this one among them, are Vespucci’s, and that the two published in his lifetime are not. Luciano Formisano rejects that division. The letter does not mention Cabral by name. It says the fleet reached the same land that Vespucci had visited for Castile, only further east. Thomaz Marcondes de Souza used that sentence to place Vespucci in Brazil before Cabral, which is disputed. Nor is there agreement on who commanded the three caravels. Nowhere does the letter mention the people of the bay.
 
 ---
 
@@ -108,41 +108,41 @@ Gaspar went back to India in 1502 and again in 1505. Nobody knows for certain wh
 
 **Descrição:** En 1501, Américo Vespucio encontró dos barcos de Cabral en la bahía de Bezeguiche. Qué dice la carta del 4 de junio y qué se discute de ella.
 
-Tres carabelas portuguesas pararon en la bahía de Bezeguiche, donde hoy está Dakar, en Senegal. Iban a Brasil. Allí encontraron un barco que volvía de Oriente, y poco después llegó otro. Los dos eran de la armada de Cabral, que el año anterior había tocado la tierra a la que iban las carabelas.
+Tres carabelas portuguesas pararon en la bahía de Bezeguiche, donde hoy está Dakar, en Senegal. Iban a Brasil. Allí encontraron dos barcos que volvían de Oriente. Los dos eran de la armada de Cabral, que el año anterior había tocado la tierra a la que iban las carabelas.
 
 ### La carta del 4 de junio
 
-En una de las carabelas viajaba [Américo Vespucio](/explorers/amerigo-vespucci), de Florencia. Habían salido de Lisboa en mayo de 1501 y avistado la península de Cabo Verde el día 27. Lo que sabemos de la conversación en la bahía viene de una carta que lleva su nombre, del 4 de junio, dirigida a Lorenzo di Pierfrancesco de’ Medici.
+En una de las carabelas viajaba [Américo Vespucio](/explorers/amerigo-vespucci), de Florencia. Había embarcado en Lisboa el 13 de mayo de 1501. El historiador Pietro Omodeo sitúa la llegada a Cabo Verde el día 27. Lo que sabemos de la conversación en la bahía viene de una carta que lleva su nombre, del 4 de junio, dirigida a Lorenzo di Pierfrancesco de’ Medici.
 
-El primer barco era la carabela de Diogo Dias. El otro era la Anunciada, al mando de Nicolau Coelho. Los marineros contaron las pérdidas del viaje. La carta enumera la carga: canela, jengibre, pimienta, clavo, nuez moscada, almizcle, alcanfor.
+La carta habla de dos barcos anclados allí, por casualidad. Dice que uno llegó ese mismo día y no da nombres. Los historiadores los identifican: la carabela de Diogo Dias y la Anunciada, de Nicolau Coelho. Los marineros contaron que una tormenta había hundido cinco barcos con toda su gente. Contaron también que la armada hundió doce barcos en Oriente. La lista de la carga incluye canela, jengibre, pimienta, clavo, nuez moscada, almizcle y alcanfor.
 
-Vespucio escuchó sobre todo a Gaspar da Gama, el intérprete. Con un mapa tosco, Gaspar describió puertos de África oriental, del golfo Pérsico y de la India. Habló del reino de Pulicat y de Ceilán, hoy Sri Lanka. “Créame, Lorenzo, lo que he escrito hasta aquí es la verdad”, dice la carta.
+Vespucio escuchó sobre todo a Gaspar da Gama, el intérprete, a quien la carta presenta como hombre digno de confianza. Recoge nombres de puertos de África oriental, del golfo Pérsico y de la India. Habla del reino de Pulicat y de una isla que los estudiosos relacionan con Ceilán, hoy Sri Lanka. “Créame, Lorenzo, que lo que he escrito hasta aquí es la verdad”, dice la carta.
 
 ### El hombre que venía de la India
 
-Gaspar era judío y su origen es incierto. El historiador Pietro Omodeo dice que era de Goa. El cronista João de Barros escribió que sus padres eran de Poznań, en Polonia, y que él nació en Alejandría.
+Gaspar era judío y su origen es incierto. Omodeo dice que era de Goa. El cronista João de Barros escribió que sus padres eran de Poznań, en Polonia, y que él nació en Alejandría.
 
-En 1498 se acercó a la flota de [Vasco da Gama](/explorers/vasco-da-gama) en una isla próxima a Goa. Gama lo tomó por espía y mandó azotarlo y torturarlo con aceite hirviendo. Después se lo llevó a Portugal. Gaspar fue bautizado, y su padrino, el propio Gama, le dio el apellido.
+En 1498 se acercó a la flota de [Vasco da Gama](/explorers/vasco-da-gama) en una isla próxima a Goa. Los portugueses desconfiaron de él. El diario del viaje cuenta que lo apresaron y lo golpearon para que confesara; Barros dice que fue torturado. Gama se lo llevó a Portugal. Gaspar fue bautizado, y su padrino, el propio Gama, le dio el apellido.
 
 En 1500, el rey lo envió como intérprete en la [armada de Cabral](/historic-expeditions/cabral-armada-1500). Cuando habló con Vespucio, Gaspar ya había pasado por Brasil y volvía de la India.
 
 ### Quienes ya vivían en la bahía
 
-Era una costa habitada. Los lebu, un pueblo de pescadores, vivían en la península al menos desde el siglo XV. Los portugueses llamaban a la bahía Bezeguiche por el gobernante del lugar.
+Era una costa habitada. Los lebu, un pueblo de pescadores, llegaron a la península en oleadas, en los siglos XV y XVI, según un estudio sobre la aldea de Yoff. La tradición oral dice que los socé ya vivían allí. Según Wikipedia, Bezeguiche era el nombre del gobernante del lugar.
 
-En 1445, gente de dos canoas subió en paz al barco de Álvaro Fernandes. Después, él tendió una emboscada a otras canoas y capturó a dos hombres. A la flota siguiente la recibieron con flechas. El contacto pacífico no llegó hasta 1456, y la bahía pasó a ser una escala para cargar agua, comerciar y reparar barcos.
+Hacia 1445, cuenta el cronista Zurara, diez hombres llegaron en dos canoas a la carabela de Álvaro Fernandes. Cinco subieron a bordo y fueron bien tratados. Después, Fernandes escondió un bote detrás del barco, esperó a otras canoas y capturó a dos hombres. La flota siguiente dejó regalos en tierra, y la gente del lugar los destruyó. Los portugueses dispararon sus ballestas y recibieron flechas.
 
 Los lebu siguen en Dakar. “Tenemos nuestro propio sistema de gobierno”, dijo Abdoulaye Sylla, uno de sus dignatarios, al sitio Le360 en 2025.
 
 ### Cada uno por su lado
 
-La carta se entregó a Gherardo Verde, que embarcó en la Anunciada. El barco llegó a Lisboa el 23 de junio. [Cabral](/explorers/pedro-alvares-cabral) no entró en la bahía hasta después de que las carabelas se marcharan.
+La carta dice que Gherardo Verdi viajaba con Vespucio. Omodeo cuenta que pasó a la Anunciada y llevó la carta. Según Wikipedia, el barco llegó a Lisboa el 23 de junio, y [Cabral](/explorers/pedro-alvares-cabral) no entró en la bahía hasta después de que las carabelas se marcharan.
 
 Vespucio siguió hacia Brasil. En otra carta escribió que aquella tierra nueva era tierra firme. En 1503 salió *Mundus Novus*, con su nombre. En 1507, [Martin Waldseemüller](/explorers/martin-waldseemuller) puso la palabra América en un mapa.
 
-Gaspar volvió a la India en 1502 y en 1505. No se sabe con certeza cuándo murió. En 1536, los portugueses ya usaban la isla de Gorea, en la misma bahía, como base para embarcar a personas esclavizadas.
+Gaspar volvió a la India en 1502 y en 1505. No se sabe con certeza cuándo murió. Del siglo XV al XIX, según la Unesco, la isla de Gorea, en la misma bahía, fue el mayor centro de trata de personas esclavizadas de la costa africana. Hay historiadores que discuten esa magnitud.
 
-> **Lo que aún se discute.** La carta solo se conserva en copia, y nosotros hemos leído pasajes en estudios, no el texto entero. Alberto Magnaghi sostuvo en 1924 que las cartas manuscritas, como esta, son de Vespucio, y que las dos publicadas en vida suya no lo son. Luciano Formisano rechaza esa división. La carta dice que Cabral llegó a la misma tierra que Vespucio había visitado para Castilla, solo que más al este. Thomaz Marcondes de Souza usó la frase para situar a Vespucio en Brasil antes que Cabral, y eso se discute. Tampoco hay acuerdo sobre quién mandaba las tres carabelas. Hay quien sitúa la llegada de los lebu a la península mucho más tarde, hasta 1700. En los pasajes de la carta que leímos no aparece nadie de la costa africana.
+> **Lo que aún se discute.** La carta solo se conserva en copia. Alberto Magnaghi sostuvo en 1924 que las cartas manuscritas, como esta, son de Vespucio, y que las dos publicadas en vida suya no lo son. Luciano Formisano rechaza esa división. La carta no nombra a Cabral. Dice que la armada llegó a la misma tierra que Vespucio había visitado para Castilla, solo que más al este. Thomaz Marcondes de Souza usó la frase para situar a Vespucio en Brasil antes que Cabral, y eso se discute. Tampoco hay acuerdo sobre quién mandaba las tres carabelas. En toda la carta no se habla de la gente de la bahía.
 
 ---
 
@@ -154,41 +154,41 @@ Gaspar volvió a la India en 1502 y en 1505. No se sabe con certeza cuándo muri
 
 **Descrição:** En 1501, Amerigo Vespucci croisa deux navires de Cabral dans la baie de Bezeguiche. Ce que dit la lettre du 4 juin et ce qu’on en discute.
 
-Trois caravelles portugaises firent escale dans la baie de Bezeguiche, là où se trouve aujourd’hui Dakar, au Sénégal. Elles allaient au Brésil. Un navire qui rentrait d’Orient était déjà là, et un autre arriva peu après. Tous deux appartenaient à la flotte de Cabral, qui avait touché l’année précédente la terre où se rendaient les caravelles.
+Trois caravelles portugaises firent escale dans la baie de Bezeguiche, là où se trouve aujourd’hui Dakar, au Sénégal. Elles allaient au Brésil. Elles y trouvèrent deux navires qui rentraient d’Orient. Tous deux appartenaient à la flotte de Cabral, qui avait touché l’année précédente la terre où se rendaient les caravelles.
 
 ### La lettre du 4 juin
 
-Sur l’une des caravelles voyageait [Amerigo Vespucci](/explorers/amerigo-vespucci), de Florence. Partis de Lisbonne en mai 1501, ils avaient aperçu la presqu’île du Cap-Vert le 27. Ce que l’on sait de la conversation dans la baie vient d’une lettre qui porte son nom, datée du 4 juin et adressée à Lorenzo di Pierfrancesco de Médicis.
+Sur l’une des caravelles voyageait [Amerigo Vespucci](/explorers/amerigo-vespucci), de Florence. Il avait embarqué à Lisbonne le 13 mai 1501. L’historien Pietro Omodeo date du 27 l’arrivée au Cap-Vert. Ce que l’on sait de la conversation dans la baie vient d’une lettre qui porte son nom, datée du 4 juin et adressée à Lorenzo di Pierfrancesco de Médicis.
 
-Le premier navire était la caravelle de Diogo Dias. L’autre était l’Anunciada, commandée par Nicolau Coelho. Les marins racontèrent les pertes du voyage. La lettre énumère la cargaison : cannelle, gingembre, poivre, clou de girofle, muscade, musc, camphre.
+La lettre parle de deux navires à l’ancre, trouvés là par hasard. Elle dit que l’un arriva ce jour-là et ne donne pas de noms. Les historiens y reconnaissent la caravelle de Diogo Dias et l’Anunciada, commandée par Nicolau Coelho. Les marins racontèrent qu’une tempête avait coulé cinq navires, corps et biens. Ils racontèrent aussi que la flotte avait coulé douze navires en Orient. La liste de la cargaison comprend cannelle, gingembre, poivre, clou de girofle, muscade, musc et camphre.
 
-Vespucci écouta surtout Gaspar da Gama, l’interprète. À l’aide d’une carte sommaire, Gaspar décrivit des ports d’Afrique orientale, du golfe Persique et de l’Inde. Il parla du royaume de Pulicat et de Ceylan, l’actuel Sri Lanka. « Croyez-moi, Lorenzo, ce que j’ai écrit jusqu’ici est la vérité », dit la lettre.
+Vespucci écouta surtout Gaspar da Gama, l’interprète, que la lettre présente comme un homme digne de foi. Elle donne des noms de ports d’Afrique orientale, du golfe Persique et de l’Inde. Elle parle du royaume de Pulicat et d’une île que les spécialistes rapprochent de Ceylan, l’actuel Sri Lanka. « Croyez, Lorenzo, que ce que j’ai écrit jusqu’ici est la vérité », dit la lettre.
 
 ### L’homme qui venait de l’Inde
 
-Gaspar était juif, et son origine reste incertaine. L’historien Pietro Omodeo le dit natif de Goa. Le chroniqueur João de Barros a écrit que ses parents étaient de Poznań, en Pologne, et qu’il était né à Alexandrie.
+Gaspar était juif, et son origine reste incertaine. Omodeo le dit natif de Goa. Le chroniqueur João de Barros a écrit que ses parents étaient de Poznań, en Pologne, et qu’il était né à Alexandrie.
 
-En 1498, il s’approcha de la flotte de [Vasco de Gama](/explorers/vasco-da-gama) sur une île proche de Goa. Gama le prit pour un espion, le fit fouetter et torturer à l’huile bouillante. Puis il l’emmena au Portugal. Gaspar fut baptisé, et son parrain, Gama lui-même, lui donna son nom.
+En 1498, il s’approcha de la flotte de [Vasco de Gama](/explorers/vasco-da-gama) sur une île proche de Goa. Les Portugais se méfièrent de lui. Le journal du voyage raconte qu’ils le saisirent et le battirent pour le faire avouer ; Barros dit qu’il fut torturé. Gama l’emmena au Portugal. Gaspar fut baptisé, et son parrain, Gama lui-même, lui donna son nom.
 
 En 1500, le roi l’envoya comme interprète dans la [flotte de Cabral](/historic-expeditions/cabral-armada-1500). Quand il parla à Vespucci, Gaspar était déjà passé par le Brésil et revenait de l’Inde.
 
 ### Ceux qui vivaient dans la baie
 
-La côte était habitée. Les Lébous, un peuple de pêcheurs, vivaient sur la presqu’île au moins depuis le XVe siècle. Les Portugais appelaient la baie Bezeguiche, d’après le souverain du lieu.
+La côte était habitée. Les Lébous, un peuple de pêcheurs, arrivèrent sur la presqu’île par vagues, aux XVe et XVIe siècles, selon une étude sur le village de Yoff. La tradition orale dit que les Socés y vivaient déjà. Selon Wikipédia, Bezeguiche était le nom du souverain du lieu.
 
-En 1445, des gens venus dans deux pirogues montèrent en paix à bord du navire d’Álvaro Fernandes. Il tendit ensuite une embuscade à d’autres pirogues et captura deux hommes. La flotte suivante fut reçue à coups de flèches. Le contact pacifique ne vint qu’en 1456, et la baie devint une escale où l’on prenait de l’eau, commerçait et réparait les navires.
+Vers 1445, raconte le chroniqueur Zurara, dix hommes vinrent dans deux pirogues jusqu’à la caravelle d’Álvaro Fernandes. Cinq montèrent à bord et furent bien traités. Fernandes cacha ensuite une barque derrière le navire, attendit d’autres pirogues et captura deux hommes. La flotte suivante laissa des cadeaux à terre, et les gens du lieu les détruisirent. Les Portugais tirèrent à l’arbalète et reçurent des flèches.
 
 Les Lébous sont toujours à Dakar. « Nous avons notre propre système de gouvernance », a dit Abdoulaye Sylla, l’un de leurs dignitaires, au site Le360 en 2025.
 
 ### Chacun de son côté
 
-La lettre fut remise à Gherardo Verde, qui embarqua sur l’Anunciada. Le navire atteignit Lisbonne le 23 juin. [Cabral](/explorers/pedro-alvares-cabral), lui, n’entra dans la baie qu’après le départ des caravelles.
+La lettre dit que Gherardo Verdi voyageait avec Vespucci. Omodeo raconte qu’il passa sur l’Anunciada et emporta la lettre. Selon Wikipédia, le navire atteignit Lisbonne le 23 juin, et [Cabral](/explorers/pedro-alvares-cabral) n’entra dans la baie qu’après le départ des caravelles.
 
 Vespucci poursuivit vers le Brésil. Dans une autre lettre, il écrivit que cette terre nouvelle était une terre ferme. En 1503 parut *Mundus Novus*, sous son nom. En 1507, [Martin Waldseemüller](/explorers/martin-waldseemuller) inscrivit le mot America sur une carte.
 
-Gaspar retourna en Inde en 1502 et en 1505. On ne sait pas avec certitude quand il mourut. En 1536, les Portugais utilisaient déjà l’île de Gorée, dans la même baie, comme base pour embarquer des personnes réduites en esclavage.
+Gaspar retourna en Inde en 1502 et en 1505. On ne sait pas avec certitude quand il mourut. Du XVe au XIXe siècle, selon l’Unesco, l’île de Gorée, dans la même baie, fut le plus grand centre de traite des personnes réduites en esclavage de la côte africaine. Des historiens contestent cette ampleur.
 
-> **Ce qui fait encore débat.** La lettre n’existe qu’en copie, et nous en avons lu des passages dans des études, pas le texte entier. Alberto Magnaghi a soutenu en 1924 que les lettres manuscrites, comme celle-ci, sont de Vespucci, et que les deux publiées de son vivant ne le sont pas. Luciano Formisano rejette ce partage. La lettre dit que Cabral atteignit la même terre que Vespucci avait visitée pour la Castille, mais plus à l’est. Thomaz Marcondes de Souza s’est servi de cette phrase pour placer Vespucci au Brésil avant Cabral, ce qui est contesté. On ne s’accorde pas non plus sur le commandant des trois caravelles. Certains datent l’arrivée des Lébous sur la presqu’île de bien plus tard, jusqu’en 1700. Dans les passages de la lettre que nous avons lus, personne de la côte africaine n’apparaît.
+> **Ce qui fait encore débat.** La lettre n’existe qu’en copie. Alberto Magnaghi a soutenu en 1924 que les lettres manuscrites, comme celle-ci, sont de Vespucci, et que les deux publiées de son vivant ne le sont pas. Luciano Formisano rejette ce partage. La lettre ne nomme pas Cabral. Elle dit que la flotte atteignit la même terre que Vespucci avait visitée pour la Castille, mais plus à l’est. Thomaz Marcondes de Souza s’est servi de cette phrase pour placer Vespucci au Brésil avant Cabral, ce qui est contesté. On ne s’accorde pas non plus sur le commandant des trois caravelles. Nulle part la lettre ne parle des gens de la baie.
 
 ---
 
@@ -196,21 +196,26 @@ Gaspar retourna en Inde en 1502 et en 1505. On ne sait pas avec certitude quand 
 
 | Fonte | Sustenta |
 |---|---|
-| [Pietro Omodeo, Vespucci’s Third Voyage (Edizioni Ca’ Foscari)](https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-403-5/978-88-6969-403-5-ch-12_SZ0TPYK.pdf) | partida em maio; 27 de maio; navios de Dias e Coelho; carga; Gaspar, o mapa e Goa; frase da carta; Gherardo Verde |
+| [Américo Vespúcio, Novo Mundo: as cartas que batizaram a América (Fundação Darcy Ribeiro, 2013), “Carta de Cabo Verde”](https://fundar.org.br/wp-content/uploads/2021/06/novo-mundo-as-cartas-que-batizaram-a-america.pdf) | a carta inteira em português: 13 de maio, dois navios ancorados, perdas, doze navios afundados, carga, Gaspar, Verdi; e a carta de Lisboa, com “terra firme” |
+| [Varnhagen, Amerigo Vespucci (1865), texto italiano da carta (archive.org)](https://archive.org/stream/amergovespucciso00varn/amergovespucciso00varn_djvu.txt) | o italiano: dois navios ancorados, Guaspare, muschio, Perlicat, Gherardo Verdi, a frase sobre a verdade |
+| [Zurara, Chronicle of the Discovery and Conquest of Guinea, vol. 2 (Gutenberg), caps. 63 e 75](https://gutenberg.org/files/35764/35764-h/35764-h.htm) | as duas canoas, os cinco a bordo, o bote escondido, os dois capturados; os presentes destruídos, as bestas e as flechas |
+| [Dumez e Kâ, Le territoire assiégé: Yoff](https://www.vliz.be/imisdocs/publications/270176.pdf) | lebu em ondas nos séculos 15 e 16; os socé antes, segundo a tradição oral |
+| [Unesco, Island of Gorée](https://whc.unesco.org/en/list/26) | centro de tráfico do século 15 ao 19 |
+| [Pietro Omodeo, Vespucci’s Third Voyage (Edizioni Ca’ Foscari)](https://edizionicafoscari.unive.it/media/pdf/books/978-88-6969-403-5/978-88-6969-403-5-ch-12_SZ0TPYK.pdf) | 27 de maio; navios de Dias e Coelho; Gaspar de Goa; Verdi na Anunciada com a carta |
 | [Pietro Omodeo, tese sobre Vespúcio (Universidade de Pádua)](https://phaidra.cab.unipd.it/api/object/o:452360/diss/Content/get) | Bezeguiche é Dacar; terra nova como terra firme, na carta seguinte |
 | [T. O. Marcondes de Souza, Revista de História 18 (USP, 1954)](https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/018/A001N018.pdf) | data e cópia da carta; Gaspar intérprete; frase sobre a terra mais a leste; Magnaghi |
 | [História da Civilização Brasileira 10 (USP, 1949)](https://bore.usp.br/xmlui/bitstream/handle/123456789/8704/HISTORIA_DA_CIVILIZACAO_BRASILEIRA_N-10_1949.pdf?sequence=1) | a carta só existe em cópia; Gaspar informa sobre a rota da Índia |
 | [Revista de Literaturas Modernas (UNCuyo)](https://revistas.uncu.edu.ar/ojs/index.php/literaturasmodernas/article/download/7095/5811/32218) | carta de 4 de junho, dois navios de Cabral; Formisano contra Magnaghi |
 | [The Americas (Cambridge): Captaincy of the Second Portuguese Voyage](https://cambridge.org/core/journals/americas/article/captaincy-of-the-second-portuguese-voyage-to-brazil-15011502/07EA40BDD537B3A904D1A44A14A14ACE) | não há acordo sobre o comandante; dois navios de Cabral |
-| [Ravenstein, A Journal of the First Voyage of Vasco da Gama (Gutenberg)](https://gutenberg.org/cache/epub/46440/pg46440-images.html) | Gaspar em 1498, batismo, versões da origem, encontro com Vespúcio |
-| [Wikipédia: Gaspar da Gama](https://en.wikipedia.org/wiki/Gaspar_da_Gama) | tortura, padrinho, João de Barros, viagens de 1500, 1502 e 1505, morte incerta |
+| [Ravenstein, A Journal of the First Voyage of Vasco da Gama (Gutenberg)](https://gutenberg.org/cache/epub/46440/pg46440-images.html) | Gaspar em 1498: preso e espancado; Barros fala em tortura; batismo, versões da origem, encontro com Vespúcio |
+| [Wikipédia: Gaspar da Gama](https://en.wikipedia.org/wiki/Gaspar_da_Gama) | padrinho, viagens de 1500, 1502 e 1505, morte incerta |
 | [Wikipédia: 2nd Portuguese India Armada](https://en.wikipedia.org/wiki/2nd_Portuguese_India_Armada_(Cabral,_1500)) | ordem de chegada; Anunciada em Lisboa em 23 de junho; Cabral chega depois |
 | [Wikipédia: Amerigo Vespucci](https://en.wikipedia.org/wiki/Amerigo_Vespucci) | Mundus Novus em 1503; Magnaghi em 1924 |
-| [Wikipédia: Dakar](https://en.wikipedia.org/wiki/Dakar) | lebu na península; nome da baía; 1456; escala; Gorée em 1536; coordenadas |
-| [Wikipédia: Álvaro Fernandes](https://en.wikipedia.org/wiki/%C3%81lvaro_Fernandes) | as canoas e a emboscada de 1445; flechas contra a frota seguinte |
+| [Wikipédia: Dakar](https://en.wikipedia.org/wiki/Dakar) | nome da baía |
+| [Wikipédia: Álvaro Fernandes](https://en.wikipedia.org/wiki/%C3%81lvaro_Fernandes) | a data de 1445 |
 | [Wikipédia: Lebu people](https://en.wikipedia.org/wiki/Lebu_people) | povo de pescadores; data de chegada discutida |
 | [Le360 Afrique: dignitários lebu (17/6/2025)](https://afrique.le360.ma/societe/lebou-cette-autre-republique-du-senegal-6-siecles-dhistoire-racontes-par-ses-dignitaires_F347HKGZNVEZ7DFIG2Z2WWW6KE/) | fala de Abdoulaye Sylla; lebu desde o século 15 |
-| [Wikipédia: Gorée](https://en.wikipedia.org/wiki/Gor%C3%A9e) | coordenadas da ilha |
+| [Wikipédia: Gorée](https://en.wikipedia.org/wiki/Gor%C3%A9e) | coordenadas da ilha; historiadores que contestam o tamanho do tráfico |
 
 ## Pontos para o mapa da WAS
 
@@ -226,15 +231,17 @@ Gaspar retourna en Inde en 1502 et en 1505. On ne sait pas avec certitude quand 
 
 ## Notas para a redação
 
-- Não achei aberto o texto integral da carta de 4 de junho. Tudo o que o texto atribui a ela vem de Omodeo e de Marcondes de Souza. Antes de publicar, vale ler a carta inteira (Formisano, Levillier ou Greenlee) e ver se ela fala do povo da costa.
-- As frases entre aspas são traduções nossas: a da carta vem do inglês de Omodeo, e a de Sylla, do francês, onde está literal.
-- Caíram da LISTA o estado dos navios, o cheiro de especiaria e Gaspar “no convés”: nenhuma fonte aberta diz isso.
+- As frases entre aspas são traduções nossas: a da carta, do italiano publicado por Varnhagen; a de Sylla, do francês do Le360.
+- As páginas foram lidas pela ferramenta de leitura, que resume; as frases foram pedidas como trecho exato. Convém uma pessoa abrir a carta no PDF da Fundação Darcy Ribeiro antes de publicar.
+- Caíram da LISTA o estado dos navios, o cheiro de especiaria e Gaspar “no convés”: a carta inteira não diz isso.
 - Caiu a ideia de que a conversa com Gaspar fez nascer o “mundo novo”: a Wikipédia conta isso, mas marca que falta fonte.
-- A Anunciada chegou no dia seguinte (Omodeo) ou dois dias depois (Wikipédia). O texto diz “logo depois”. Omodeo põe a chegada em fim de maio; a Wikipédia, em começo de junho.
-- Omodeo diz que Verde foi na Anunciada para Cádis; a Wikipédia diz que ela chegou a Lisboa em 23 de junho. Ficou Lisboa, com uma fonte só.
-- Primeira edição da carta: 1827 (Marcondes de Souza) ou 1807 (Wikipédia). Ficou fora do texto. Omodeo chama o manuscrito de Códice Vaglienti e Marcondes de Riccardiano 1910; que sejam o mesmo é conhecimento meu, a conferir.
-- A chegada dos lebu é discutida: a Wikipédia (Dakar) e o Le360 dizem século 15; a página Lebu people fala em 1700 para a península. As canoas de 1445 eram “wolof ou mais provavelmente lebu”, segundo a Wikipédia. O texto não diz de que povo eram os dois capturados.
+- A carta diz que achou dois navios ancorados e, mais adiante, que um dos navios perdidos na tempestade “chegou hoje aqui, como digo acima”. Omodeo diz que a Anunciada chegou no dia seguinte ao encontro; a Wikipédia, dois dias depois. Entendemos que o navio de “hoje” é um dos dois; é leitura nossa.
+- A carta diz que a armada partiu em abril de 1499; é erro, a partida foi em março de 1500. Ficou fora do texto.
+- A tradução em português escreve “musgo”; o italiano é “muschio”, almíscar. O texto diz almíscar.
+- Omodeo diz que Verdi (ele escreve Verde) foi na Anunciada para Cádis; a carta só diz que ele viajava com Vespúcio; a Wikipédia diz que o navio chegou a Lisboa em 23 de junho.
+- Primeira edição da carta: 1827 (Marcondes de Souza e Varnhagen) ou 1807 (Wikipédia). Ficou fora do texto.
+- A chegada dos lebu é discutida: séculos 15 e 16 (Dumez e Kâ), século 15 (Le360), até 1700 (Wikipédia, Lebu people). A data de 1700 saiu do texto, que segue Dumez e Kâ. O texto não diz de que povo eram os dois capturados.
 - A voz lebu é de hoje e não fala de 1501. Não achei relato lebu sobre os navios.
-- O nome do governante só aparece como Bezeguiche. A parte sobre a costa depende muito da Wikipédia, que cita Zurara; conferir na crônica.
+- O nome da baía como nome do governante só está na Wikipédia, que cita Teixeira da Mota. O texto diz isso.
 - América no mapa de 1507 vem do perfil de Waldseemüller no site.
-- O site OpenEdition e o repositório do IRD não abriram; não insisti.
+- Segunda leitura: a carta inteira foi achada e lida, em português e em italiano. Mudou por causa dela: dois navios ancorados, um deles chegado no mesmo dia; saiu o “mapa tosco” de Gaspar, que é de Omodeo e não está na carta; os navios não têm nome nela, nem Cabral; Verdi viajava com Vespúcio; entraram os cinco navios perdidos e os doze afundados. Saíram o óleo quente (só na Wikipédia; o diário fala em pancadas, e Barros, em tortura), a paz de 1456, a escala de água e reparos, e a data de 1536 para Gorée (só na Wikipédia). A captura foi conferida em Zurara: dez homens em duas canoas, cinco a bordo, dois presos; na frota seguinte, os portugueses atiraram antes das flechas. Segue em dúvida: o dia 27 de maio, só em Omodeo; a chegada a Lisboa e a entrada de Cabral na baía, só na Wikipédia; o ano exato da captura. Veredito: PODE.
