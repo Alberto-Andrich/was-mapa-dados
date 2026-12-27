@@ -40,13 +40,13 @@
 **Troca.** O nível 4 dos EUA em Guayaquil não é só o sul: inclui também os distritos Nueva Prosperina e Pascuales. Fonte: https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html
 
 - pt, antes: e o sul da cidade no nível 4, não viajar, por crime e sequestro (18 de agosto de 2026).
-- pt, depois: e o sul da cidade e os distritos de Nueva Prosperina e Pascuales no nível 4, não viajar, por crime e sequestro (18 de agosto de 2026).
+- pt, depois: e o sul da cidade e os distritos de Nueva Prosperina e Pascuales no nível 4, não viajar, por crime, terrorismo e sequestro (18 de agosto de 2026).
 - en, antes: and the south of the city at level 4, do not travel, because of crime and kidnapping (August 18, 2026).
-- en, depois: and the south of the city and the Nueva Prosperina and Pascuales districts at level 4, do not travel, because of crime and kidnapping (August 18, 2026).
+- en, depois: and the south of the city and the Nueva Prosperina and Pascuales districts at level 4, do not travel, because of crime, terrorism and kidnapping (August 18, 2026).
 - es, antes: y el sur de la ciudad en el nivel 4, no viajar, por delincuencia y secuestros (18 de agosto de 2026).
-- es, depois: y el sur de la ciudad y los distritos de Nueva Prosperina y Pascuales en el nivel 4, no viajar, por delincuencia y secuestros (18 de agosto de 2026).
+- es, depois: y el sur de la ciudad y los distritos de Nueva Prosperina y Pascuales en el nivel 4, no viajar, por delincuencia, terrorismo y secuestros (18 de agosto de 2026).
 - fr, antes: et le sud de la ville au niveau 4, ne pas voyager, à cause de la criminalité et des enlèvements (18 août 2026).
-- fr, depois: et le sud de la ville ainsi que les districts de Nueva Prosperina et Pascuales au niveau 4, ne pas voyager, à cause de la criminalité et des enlèvements (18 août 2026).
+- fr, depois: et le sud de la ville ainsi que les districts de Nueva Prosperina et Pascuales au niveau 4, ne pas voyager, à cause de la criminalité, du terrorisme et des enlèvements (18 août 2026).
 
 **Troca.** O Reino Unido manda confirmar com a companhia, antes de reservar, que a conexão fica na área de embarque. Fonte: https://www.gov.uk/foreign-travel-advice/ecuador/regional-risks
 
@@ -62,13 +62,13 @@
 **Troca.** Informe especial de 22/12/2026: mais tremores no vulcão Alcedo, na mesma ilha Isabela. Fonte: https://www.igepn.edu.ec/servicios/noticias/2441-informe-volcanico-especial-alcedo-n-2026-002
 
 - pt, antes: Suba só com guia e veja os avisos em igepn.edu.ec.
-- pt, depois: Suba só com guia e veja os avisos em igepn.edu.ec. Na mesma ilha, o vulcão Alcedo teve mais tremores pequenos em dezembro de 2026. Ele fica a mais de 60 km das vilas, e o instituto diz que uma erupção não ameaça diretamente os moradores.
+- pt, depois: Suba só com guia e veja os avisos em igepn.edu.ec. Na mesma ilha, o vulcão Alcedo teve mais tremores pequenos em dezembro de 2026. Ele fica a mais de 60 km das vilas, e o instituto diz que uma erupção não ameaça diretamente os moradores. O informe não fala de quem visita a área: pergunte ao guia.
 - en, antes: Go up only with a guide and check the notices at igepn.edu.ec.
-- en, depois: Go up only with a guide and check the notices at igepn.edu.ec. On the same island, Alcedo volcano had more small earthquakes in December 2026. It is more than 60 km from the towns, and the institute says an eruption would not directly threaten residents.
+- en, depois: Go up only with a guide and check the notices at igepn.edu.ec. On the same island, Alcedo volcano had more small earthquakes in December 2026. It is more than 60 km from the towns, and the institute says an eruption would not directly threaten residents. The report does not mention visitors to the area: ask your guide.
 - es, antes: Sube solo con guía y mira los avisos en igepn.edu.ec.
-- es, depois: Sube solo con guía y mira los avisos en igepn.edu.ec. En la misma isla, el volcán Alcedo tuvo más sismos pequeños en diciembre de 2026. Está a más de 60 km de los pueblos, y el instituto dice que una erupción no amenaza directamente a los habitantes.
+- es, depois: Sube solo con guía y mira los avisos en igepn.edu.ec. En la misma isla, el volcán Alcedo tuvo más sismos pequeños en diciembre de 2026. Está a más de 60 km de los pueblos, y el instituto dice que una erupción no amenaza directamente a los habitantes. El informe no habla de quienes visitan la zona: pregunta al guía.
 - fr, antes: Montez seulement avec un guide et consultez les avis sur igepn.edu.ec.
-- fr, depois: Montez seulement avec un guide et consultez les avis sur igepn.edu.ec. Sur la même île, le volcan Alcedo a connu davantage de petits séismes en décembre 2026. Il se trouve à plus de 60 km des villages, et l’institut indique qu’une éruption ne menacerait pas directement les habitants.
+- fr, depois: Montez seulement avec un guide et consultez les avis sur igepn.edu.ec. Sur la même île, le volcan Alcedo a connu davantage de petits séismes en décembre 2026. Il se trouve à plus de 60 km des villages, et l’institut indique qu’une éruption ne menacerait pas directement les habitants. Le rapport ne parle pas des visiteurs de la zone : demandez au guide.
 
 **Reler em 30 ou 31/12:**
 - https://www.igepn.edu.ec/ : informe novo de Alcedo, Sierra Negra ou Fernandina
@@ -191,13 +191,13 @@
 **Troca.** EUA e Reino Unido dizem a quem já está no Iêmen para sair já. A página não dizia. Fonte: https://www.gov.uk/foreign-travel-advice/yemen ; https://travel.state.gov/en/international-travel/travel-advisories/destination.yem.html
 
 - pt, antes: Os EUA avisam que não podem ajudar quem estiver na ilha, e o Reino Unido, que não organiza a saída de ninguém.
-- pt, depois: Os EUA avisam que não podem ajudar quem estiver na ilha, e o Reino Unido, que não organiza a saída de ninguém. Os dois dizem a quem já está lá para sair o quanto antes.
+- pt, depois: Os EUA avisam que não podem ajudar quem estiver na ilha, e o Reino Unido, que não organiza a saída de ninguém. Os dois dizem a quem já está lá para sair imediatamente.
 - en, antes: The US warns that it cannot help anyone on the island, and the UK that it does not arrange departures.
-- en, depois: The US warns that it cannot help anyone on the island, and the UK that it does not arrange departures. Both tell anyone already there to leave as soon as possible.
+- en, depois: The US warns that it cannot help anyone on the island, and the UK that it does not arrange departures. Both tell anyone already there to leave immediately.
 - es, antes: EE. UU. avisa de que no puede ayudar a quien esté en la isla, y el Reino Unido, de que no organiza la salida de nadie.
-- es, depois: EE. UU. avisa de que no puede ayudar a quien esté en la isla, y el Reino Unido, de que no organiza la salida de nadie. Los dos piden a quien ya esté allí que salga cuanto antes.
+- es, depois: EE. UU. avisa de que no puede ayudar a quien esté en la isla, y el Reino Unido, de que no organiza la salida de nadie. Los dos piden a quien ya esté allí que salga de inmediato.
 - fr, antes: Les États-Unis préviennent qu’ils ne peuvent aider personne sur l’île, et le Royaume-Uni qu’il n’organise aucun départ.
-- fr, depois: Les États-Unis préviennent qu’ils ne peuvent aider personne sur l’île, et le Royaume-Uni qu’il n’organise aucun départ. Les deux demandent à ceux qui y sont déjà de partir au plus vite.
+- fr, depois: Les États-Unis préviennent qu’ils ne peuvent aider personne sur l’île, et le Royaume-Uni qu’il n’organise aucun départ. Les deux demandent à ceux qui y sont déjà de partir immédiatement.
 
 **Reler em 30 ou 31/12:**
 - https://www.gov.uk/foreign-travel-advice/yemen : data depois de 10/12
@@ -222,7 +222,7 @@
 - es, antes: Fuera de las huellas el vehículo puede atascarse o perderse.
 - es, depois: Fuera de las huellas el vehículo puede atascarse o perderse. Canadá avisa de que el salar se vuelve peligroso en esa época, de noviembre a marzo: mira el pronóstico del tiempo y acepta aplazar la visita.
 - fr, antes: Hors des pistes, un véhicule peut s’enliser ou se perdre.
-- fr, depois: Hors des pistes, un véhicule peut s’enliser ou se perdre. Le Canada prévient que le salar devient dangereux en cette saison, de novembre à mars : regardez la météo et acceptez de reporter.
+- fr, depois: Hors des pistes, un véhicule peut s’enliser ou se perdre. Le Canada prévient que le salar devient dangereux en cette saison, de novembre à mars : consultez la météo et soyez prêt à reporter la visite.
 
 **Reler em 30 ou 31/12:**
 - https://www.gov.uk/foreign-travel-advice/bolivia : data depois de 02/12
@@ -245,13 +245,13 @@
 **Troca.** O aviso dos EUA para a Bolívia cita também a saúde. Fonte: https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html
 
 - pt, antes: Na Bolívia, por crime e agitação social (18 de agosto de 2026).
-- pt, depois: Na Bolívia, por crime, agitação social e saúde (18 de agosto de 2026).
+- pt, depois: Na Bolívia, por crime, agitação social e riscos à saúde (18 de agosto de 2026).
 - en, antes: For Bolivia, because of crime and unrest (18 August 2026).
-- en, depois: For Bolivia, because of crime, unrest and health (18 August 2026).
+- en, depois: For Bolivia, because of crime, unrest and health risks (18 August 2026).
 - es, antes: En Bolivia, por delincuencia y disturbios (18 de agosto de 2026).
-- es, depois: En Bolivia, por delincuencia, disturbios y salud (18 de agosto de 2026).
+- es, depois: En Bolivia, por delincuencia, disturbios y riesgos para la salud (18 de agosto de 2026).
 - fr, antes: Pour la Bolivie, à cause de la criminalité et des troubles (18 août 2026).
-- fr, depois: Pour la Bolivie, à cause de la criminalité, des troubles et de la santé (18 août 2026).
+- fr, depois: Pour la Bolivie, à cause de la criminalité, des troubles et des risques sanitaires (18 août 2026).
 
 **Reler em 30 ou 31/12:**
 - https://www.gob.pe ou El Peruano: "estado de emergencia" com Yunguyo e Desaguadero
@@ -269,13 +269,13 @@
 **Troca.** O aviso dos EUA para a Bolívia cita também a saúde. Fonte: https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html
 
 - pt, antes: por crime e distúrbios (18 de agosto de 2026).
-- pt, depois: por crime, distúrbios e saúde (18 de agosto de 2026).
+- pt, depois: por crime, distúrbios e riscos à saúde (18 de agosto de 2026).
 - en, antes: because of crime and unrest (18 August 2026).
-- en, depois: because of crime, unrest and health (18 August 2026).
+- en, depois: because of crime, unrest and health risks (18 August 2026).
 - es, antes: por crimen y disturbios (18 de agosto de 2026).
-- es, depois: por crimen, disturbios y salud (18 de agosto de 2026).
+- es, depois: por crimen, disturbios y riesgos para la salud (18 de agosto de 2026).
 - fr, antes: à cause de la criminalité et de troubles (18 août 2026).
-- fr, depois: à cause de la criminalité, de troubles et de la santé (18 août 2026).
+- fr, depois: à cause de la criminalité, de troubles et de risques sanitaires (18 août 2026).
 
 **Reler em 30 ou 31/12:**
 - https://www.gov.uk/foreign-travel-advice/bolivia : se tirou greve e emergência, cortar a frase

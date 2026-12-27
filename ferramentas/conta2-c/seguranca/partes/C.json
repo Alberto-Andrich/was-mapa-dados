@@ -1,0 +1,173 @@
+[
+ {
+  "slug": "mount-bromo",
+  "motivo": "A dica fala da borda como se desse para ir. Ela está proibida.",
+  "fonte": "https://ketik.com/probolinggo/wisata-kuliner/jelang-libur-akhir-tahun-pengelola-wisata-probolinggo-perketat-pengawasan-keselamatan (22/12/2026, cita o PVMBG; MAGMA não abriu)",
+  "antes": {
+   "pt": "A borda da cratera é estreita e em parte sem proteção.",
+   "en": "The crater rim is narrow and partly unprotected.",
+   "es": "El borde del cráter es estrecho y en parte no tiene protección.",
+   "fr": "Le bord du cratère est étroit et en partie sans protection."
+  },
+  "depois": {
+   "pt": "Enquanto valer o limite de 1 km, ninguém pode ir à borda da cratera. Quando o parque reabrir, lembre que ela é estreita e em parte sem proteção.",
+   "en": "While the 1 km limit is in force, nobody may go to the crater rim. When the park reopens it, remember that it is narrow and partly unprotected.",
+   "es": "Mientras rija el límite de 1 km, nadie puede ir al borde del cráter. Cuando el parque lo reabra, recuerda que es estrecho y en parte no tiene protección.",
+   "fr": "Tant que la limite de 1 km est en vigueur, personne ne peut aller au bord du cratère. Quand le parc le rouvrira, n’oubliez pas qu’il est étroit et en partie sans protection."
+  }
+ },
+ {
+  "slug": "mount-bromo",
+  "motivo": "Faltavam ambulância e polícia. A fonte dá 112 para bombeiros.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help",
+  "antes": {
+   "pt": "Emergência: 112.",
+   "en": "Emergency: 112.",
+   "es": "Emergencias: 112.",
+   "fr": "Urgences : 112."
+  },
+  "depois": {
+   "pt": "Emergência: 112. Ambulância: 118. Polícia: 110.",
+   "en": "Emergency: 112. Ambulance: 118. Police: 110.",
+   "es": "Emergencias: 112. Ambulancia: 118. Policía: 110.",
+   "fr": "Urgences : 112. Ambulance : 118. Police : 110."
+  }
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "Faltavam ambulância e polícia. A fonte dá 112 para bombeiros.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help",
+  "antes": {
+   "pt": "Em emergência, ligue 112.",
+   "en": "In an emergency, call 112.",
+   "es": "En una emergencia, llama al 112.",
+   "fr": "En cas d’urgence, appelez le 112."
+  },
+  "depois": {
+   "pt": "Em emergência, ligue 112. Ambulância: 118. Polícia: 110.",
+   "en": "In an emergency, call 112. Ambulance: 118. Police: 110.",
+   "es": "En una emergencia, llama al 112. Ambulancia: 118. Policía: 110.",
+   "fr": "En cas d’urgence, appelez le 112. Ambulance : 118. Police : 110."
+  }
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "Houve nova nuvem quente em 26/12; o texto parava no dia 22.",
+  "fonte": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada (26/12/2026, cita o BPPTKG)",
+  "antes": {
+   "pt": "No dia 22 veio outra, de 2 km.",
+   "en": "On the 22nd came another, of 2 km.",
+   "es": "El día 22 llegó otra, de 2 km.",
+   "fr": "Le 22, il y en a eu une autre, de 2 km."
+  },
+  "depois": {
+   "pt": "No dia 22 veio outra, de 2 km, e no dia 26 mais uma, de 1,7 km. Novas nuvens podem vir a qualquer hora.",
+   "en": "On the 22nd came another, of 2 km, and on the 26th one more, of 1.7 km. New clouds can come at any time.",
+   "es": "El día 22 llegó otra, de 2 km, y el 26 una más, de 1,7 km. Pueden venir nuevas nubes en cualquier momento.",
+   "fr": "Le 22, il y en a eu une autre, de 2 km, et le 26 encore une, de 1,7 km. De nouvelles nuées peuvent survenir à tout moment."
+  }
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "A Agência Geológica proíbe toda atividade na zona de perigo; faltava dizer isso para o jipe. Kalitalang segue limitada.",
+  "fonte": "https://geologi.esdm.go.id/media-center/pers-rilis-kronologi-awan-panas-guguran-g-merapi-tanggal-19-21-desember-2026 (21/12/2026); Kalitalang: suara.com, 26/12/2026, cita o parque",
+  "antes": {
+   "pt": "Não achamos ordem de fechamento dos jipes, mas em 21 de dezembro a trilha de Kalitalang foi limitada.",
+   "en": "We found no order closing the jeep tours, but on 21 December the Kalitalang trail was cut short.",
+   "es": "No encontramos orden de cierre de los jeeps, pero el 21 de diciembre se limitó el sendero de Kalitalang.",
+   "fr": "Nous n’avons pas trouvé d’ordre de fermeture des jeeps, mais le 21 décembre le sentier de Kalitalang a été raccourci."
+  },
+  "depois": {
+   "pt": "Não achamos ordem de fechamento dos jipes, mas nenhuma atividade é permitida dentro da zona de perigo: se a rota entrar nela, recuse. A trilha de Kalitalang vai só até o posto 3, até novo aviso.",
+   "en": "We found no order closing the jeep tours, but no activity is allowed inside the danger zone: if the route enters it, say no. The Kalitalang trail is open only as far as post 3, until further notice.",
+   "es": "No encontramos orden de cierre de los jeeps, pero no se permite ninguna actividad dentro de la zona de peligro: si la ruta entra en ella, di que no. El sendero de Kalitalang llega solo hasta el puesto 3, hasta nuevo aviso.",
+   "fr": "Nous n’avons pas trouvé d’ordre de fermeture des jeeps, mais aucune activité n’est autorisée dans la zone de danger : si le circuit y entre, refusez. Le sentier de Kalitalang n’est ouvert que jusqu’au poste 3, jusqu’à nouvel ordre."
+  }
+ },
+ {
+  "slug": "mount-etna",
+  "motivo": "Milo exige 200 m da lava, até nova ordem. O texto só dava os 50 m de Belpasso.",
+  "fonte": "https://parcoetna.it/wp-content/uploads/2026/08/Ordinanza-Comune-di-Milo-del-13-08-2026.pdf (n. 41, 13/08/2026) e https://parcoetna.it/wp-content/uploads/2026/08/Comune-di-belpasso-ord_00135_10-08-2026.pdf (n. 135, 10/08/2026)",
+  "antes": {
+   "pt": "É proibido chegar a menos de 50 metros de uma lava ativa.",
+   "en": "It is forbidden to go within 50 metres of active lava.",
+   "es": "Está prohibido acercarse a menos de 50 metros de una lava activa.",
+   "fr": "Il est interdit de s’approcher à moins de 50 mètres d’une lave active."
+  },
+  "depois": {
+   "pt": "A distância mínima da lava ativa muda de município para município: 50 metros em Belpasso, 200 metros em Milo. Fique sempre a mais de 200 metros.",
+   "en": "The minimum distance from active lava changes from one municipality to the next: 50 metres in Belpasso, 200 metres in Milo. Always stay more than 200 metres away.",
+   "es": "La distancia mínima a la lava activa cambia de un municipio a otro: 50 metros en Belpasso, 200 metros en Milo. Quédate siempre a más de 200 metros.",
+   "fr": "La distance minimale avec la lave active change d’une commune à l’autre : 50 mètres à Belpasso, 200 mètres à Milo. Restez toujours à plus de 200 mètres."
+  }
+ },
+ {
+  "slug": "mount-etna",
+  "motivo": "A página nacional mostra verde. Quem ler só ela pode achar que as crateras abriram.",
+  "fonte": "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/etna/ (aberta ao vivo em 27/12/2026, sem data) e https://www.protezionecivilesicilia.it/it/news/?pageid=74 (último aviso do Etna: 12/10/2026)",
+  "antes": {
+   "pt": "A última fase achada é a de pré-alerta, com as crateras do cume fechadas a todos.",
+   "en": "The latest phase found is pre-alarm, with the summit craters closed to everyone.",
+   "es": "La última fase encontrada es la de prealarma, con los cráteres de la cumbre cerrados para todos.",
+   "fr": "La dernière phase trouvée est la préalarme, avec les cratères sommitaux fermés à tous."
+  },
+  "depois": {
+   "pt": "A última fase achada é a de pré-alerta, com as crateras do cume fechadas a todos. Em 27 de dezembro, a página da Proteção Civil nacional mostrava nível verde, mas não achamos aviso que reabra as crateras. Conte com elas fechadas até a Proteção Civil da Sicília dizer o contrário.",
+   "en": "The latest phase found is pre-alarm, with the summit craters closed to everyone. On 27 December the national Civil Protection page showed a green level, but we found no notice reopening the craters. Treat them as closed until Sicily’s Civil Protection says otherwise.",
+   "es": "La última fase encontrada es la de prealarma, con los cráteres de la cumbre cerrados para todos. El 27 de diciembre, la página de Protección Civil nacional mostraba nivel verde, pero no encontramos ningún aviso que reabra los cráteres. Dalos por cerrados hasta que Protección Civil de Sicilia diga lo contrario.",
+   "fr": "La dernière phase trouvée est la préalarme, avec les cratères sommitaux fermés à tous. Le 27 décembre, la page de la Protection civile nationale affichait le niveau vert, mais nous n’avons trouvé aucun avis rouvrant les cratères. Considérez-les comme fermés jusqu’à ce que la Protection civile de Sicile dise le contraire."
+  }
+ },
+ {
+  "slug": "stromboli",
+  "motivo": "Novo transbordamento de lava em 21/12.",
+  "fonte": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261221085529.pdf (21/12/2026) e https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/stromboli/ (amarelo)",
+  "antes": {
+   "pt": "Em 24 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera em 14, 16 e 19 de dezembro",
+   "en": "As of December 24, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater on December 14, 16 and 19",
+   "es": "El 24 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter el 14, el 16 y el 19 de diciembre",
+   "fr": "Au 24 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère les 14, 16 et 19 décembre"
+  },
+  "depois": {
+   "pt": "Em 27 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera várias vezes em dezembro, a última no dia 21",
+   "en": "As of December 27, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater several times in December, most recently on the 21st",
+   "es": "El 27 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter varias veces en diciembre, la última el día 21",
+   "fr": "Au 27 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère à plusieurs reprises en décembre, le dernier le 21"
+  }
+ },
+ {
+  "slug": "villarrica-volcano",
+  "motivo": "Faltava o alerta da defesa civil, que é oficial. Última atualização vista: 20/10/2026; nenhum cancelamento achado.",
+  "fonte": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-villarrica-pucon-y-curarrehue-en-la-region-de-la-araucania-y-para-la-comuna-de-panguipulli-en-la-region-de-los-rios-por-actividad-del-volcan-villarrica-2026-09-04-19-28-53",
+  "antes": {
+   "pt": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km.",
+   "en": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km.",
+   "es": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km.",
+   "fr": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km."
+  },
+  "depois": {
+   "pt": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km. A defesa civil (Senapred) abriu um alerta preventivo em 4 de setembro para Pucón e as cidades vizinhas, e diz que pode haver explosão súbita, sem sinal antes. Não achamos aviso que o cancele.",
+   "en": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km. Chile’s civil protection agency (Senapred) issued a preventive alert on 4 September for Pucón and neighbouring towns, and says a sudden explosion with no earlier sign is possible. We found no notice lifting it.",
+   "es": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km. La defensa civil (Senapred) declaró una alerta preventiva el 4 de septiembre para Pucón y las comunas vecinas, y dice que puede haber una explosión súbita, sin señales previas. No encontramos ningún aviso que la cancele.",
+   "fr": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km. La protection civile (Senapred) a lancé une alerte préventive le 4 septembre pour Pucón et les communes voisines, et prévient qu’une explosion soudaine, sans signe avant-coureur, est possible. Nous n’avons trouvé aucun avis qui la lève."
+  }
+ },
+ {
+  "slug": "MAPA-vulcoes:Kīlauea",
+  "campo": "fazer",
+  "motivo": "A ficha não tinha nenhum aviso de borda fechada nem de gás. en, es e fr vêm de v1/i18n/dados-v8-*.json; o txt só tem português.",
+  "fonte": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates (26/12/2026) e https://www.nps.gov/havo/planyourvisit/safety.htm (10/12/2025)",
+  "antes": {
+   "pt": "Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto.",
+   "en": "Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open.",
+   "es": "Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto.",
+   "fr": "Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert."
+  },
+  "depois": {
+   "pt": "Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto. A borda da cratera Halemaʻumaʻu está fechada: use só os mirantes abertos e não passe das cercas. O gás do vulcão faz mal, sobretudo a crianças, grávidas e quem tem asma ou doença do coração.",
+   "en": "Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open. The rim of Halemaʻumaʻu crater is closed: use only the open overlooks and stay behind the fences. Volcanic gas is harmful, above all to children, pregnant women and people with asthma or heart disease.",
+   "es": "Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto. El borde del cráter Halemaʻumaʻu está cerrado: use solo los miradores abiertos y no cruce las vallas. El gas del volcán hace daño, sobre todo a niños, embarazadas y personas con asma o enfermedades del corazón.",
+   "fr": "Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert. Le bord du cratère Halemaʻumaʻu est fermé : utilisez seulement les belvédères ouverts et ne franchissez pas les barrières. Le gaz du volcan est nocif, surtout pour les enfants, les femmes enceintes et les personnes asthmatiques ou cardiaques."
+  }
+ }
+]

@@ -34,7 +34,7 @@ Fonte: https://www.ambiente.gob.sv/ambiente-caluroso-y-hasta-10-eventos-de-vient
 - **pt, hoje:** Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera, e voltou a avisar para 12 e 13 de dezembro. Veja o aviso do dia e pare onde o guarda-parque mandar.
 - **pt, nova:** Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera. O órgão espera de 4 a 10 episódios de vento norte entre dezembro de 2026 e abril de 2027, e em qualquer um deles a subida pode parar antes da cratera. Veja a previsão do dia em snet.gob.sv e pare onde o guarda-parque mandar.
 - **en, hoje:** On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater, and there was another warning for 12 and 13 December. Check the notice for the day and stop where the ranger tells you.
-- **en, nova:** On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater. It expects 4 to 10 spells of strong north wind between December 2026 and April 2027, and in any of them the climb may stop short of the crater. Check the day’s forecast at snet.gob.sv and stop where the ranger tells you.
+- **en, nova:** On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater. It expects 4 to 10 spells of north wind between December 2026 and April 2027, and in any of them the climb may stop short of the crater. Check the day’s forecast at snet.gob.sv and stop where the ranger tells you.
 - **es, hoje:** El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter, y hubo otro aviso para el 12 y 13 de diciembre. Mira el aviso del día y para donde te diga el guardaparque.
 - **es, nova:** El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter. Espera de 4 a 10 episodios de viento norte entre diciembre de 2026 y abril de 2027, y en cualquiera de ellos la subida puede quedar cortada antes del cráter. Mira el pronóstico del día en snet.gob.sv y para donde te diga el guardaparque.
 - **fr, hoje:** Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère, et un autre avis a suivi pour les 12 et 13 décembre. Consultez l’avis du jour et arrêtez-vous là où le garde vous le dit.
@@ -123,13 +123,13 @@ Fonte: https://travel.state.gov/en/international-travel/travel-advisories.html (
 Fonte: https://www.easa.europa.eu/en/domains/air-operations/czibs (aberta ao vivo em 27/12)
 
 - **pt, hoje:** Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo.
-- **pt, nova:** Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo. A agência europeia de aviação (EASA) mantém avisos de zona de conflito para o espaço aéreo da Jordânia, da Arábia Saudita e do Golfo, válidos até 31 de janeiro de 2027. Eles podem ser renovados: confira em easa.europa.eu.
+- **pt, nova:** Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo. A agência europeia de aviação (EASA) mantém avisos de zona de conflito para o espaço aéreo da Jordânia, da Arábia Saudita, do Irã, do Iraque, do Líbano, do Golfo Pérsico e do golfo de Omã, válidos até 31 de janeiro de 2027. Eles podem ser renovados: confira em easa.europa.eu.
 - **en, hoje:** In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country.
-- **en, nova:** In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country. The EU aviation agency (EASA) has conflict zone bulletins in place for the airspace of Jordan, Saudi Arabia and the Gulf, valid until 31 January 2027. They may be renewed: check easa.europa.eu.
+- **en, nova:** In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country. The EU aviation agency (EASA) has conflict zone bulletins in place for the airspace of Jordan, Saudi Arabia, Iran, Iraq, Lebanon, the Persian Gulf and the Gulf of Oman, valid until 31 January 2027. They may be renewed: check easa.europa.eu.
 - **es, hoje:** En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala.
-- **es, nova:** En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala. La agencia europea de aviación (EASA) mantiene avisos de zona de conflicto para el espacio aéreo de Jordania, Arabia Saudita y el Golfo, válidos hasta el 31 de enero de 2027. Pueden renovarse: consulta easa.europa.eu.
+- **es, nova:** En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala. La agencia europea de aviación (EASA) mantiene avisos de zona de conflicto para el espacio aéreo de Jordania, Arabia Saudita, Irán, Irak, Líbano, el Golfo Pérsico y el golfo de Omán, válidos hasta el 31 de enero de 2027. Pueden renovarse: consulta easa.europa.eu.
 - **fr, hoje:** En pratique : avant d’acheter votre billet, lisez l’alerte de l’Itamaraty pour le pays de destination et pour les pays d’escale. Si vous avez une autre nationalité, lisez aussi l’alerte de l’autre gouvernement.
-- **fr, nova:** En pratique : avant d’acheter votre billet, lisez l’avis de votre gouvernement pour le pays de destination et pour chaque pays d’escale. L’agence européenne de la sécurité aérienne (AESA) maintient des bulletins de zone de conflit pour l’espace aérien de la Jordanie, de l’Arabie saoudite et du Golfe, valables jusqu’au 31 janvier 2027. Ils peuvent être prolongés : vérifiez sur easa.europa.eu.
+- **fr, nova:** En pratique : avant d’acheter votre billet, lisez l’avis de votre gouvernement pour le pays de destination et pour chaque pays d’escale. L’agence européenne de la sécurité aérienne (EASA) maintient des bulletins de zone de conflit pour l’espace aérien de la Jordanie, de l’Arabie saoudite, de l’Iran, de l’Irak, du Liban, du golfe Persique et du golfe d’Oman, valables jusqu’au 31 janvier 2027. Ils peuvent être prolongés : vérifiez sur easa.europa.eu.
 
 ### Troca 5: Data da conferência no topo.
 Fonte: (data)
@@ -175,13 +175,13 @@ Fonte: (data)
 Fonte: https://travel.state.gov/en/international-travel/travel-advisories/jordan.html (cópia de 27/12) e https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao vivo em 27/12)
 
 - **pt, hoje:** Em emergência, ligue 911.
-- **pt, nova:** Em emergência, ligue 911. Não dirija à noite: os Estados Unidos citam perigo na Desert Highway, perto de Aqaba, e na King’s Highway, entre Petra e Madaba. No inverno, a neve pode fechar as estradas em volta de Petra.
+- **pt, nova:** Em emergência, ligue 911. Evite dirigir à noite, sobretudo na Desert Highway, perto de Aqaba, e na King’s Highway, entre Petra e Madaba: são estreitas, com curvas e muitos caminhões, avisam os Estados Unidos. No inverno, a neve pode fechar estradas de montanha, também em volta de Petra.
 - **en, hoje:** In an emergency, call 911.
-- **en, nova:** In an emergency, call 911. Do not drive at night: the United States warns of danger on the Desert Highway near Aqaba and on the King’s Highway between Petra and Madaba. In winter, snow can close the roads around Petra.
+- **en, nova:** In an emergency, call 911. Avoid driving at night, above all on the Desert Highway near Aqaba and on the King’s Highway between Petra and Madaba: they are narrow and winding, with many trucks, the United States warns. In winter, snow can close mountain roads, including around Petra.
 - **es, hoje:** En una emergencia, llama al 911.
-- **es, nova:** En una emergencia, llama al 911. No conduzcas de noche: Estados Unidos advierte de peligro en la Desert Highway, cerca de Áqaba, y en la King’s Highway, entre Petra y Madaba. En invierno, la nieve puede cerrar las carreteras alrededor de Petra.
+- **es, nova:** En una emergencia, llama al 911. Evita conducir de noche, sobre todo en la Desert Highway, cerca de Áqaba, y en la King’s Highway, entre Petra y Madaba: son estrechas, con curvas y muchos camiones, advierte Estados Unidos. En invierno, la nieve puede cerrar carreteras de montaña, también alrededor de Petra.
 - **fr, hoje:** En cas d’urgence, appelez le 911.
-- **fr, nova:** En cas d’urgence, appelez le 911. Ne conduisez pas la nuit : les États-Unis signalent un danger sur la Desert Highway, près d’Aqaba, et sur la King’s Highway, entre Pétra et Madaba. En hiver, la neige peut fermer les routes autour de Pétra.
+- **fr, nova:** En cas d’urgence, appelez le 911. Évitez de conduire la nuit, surtout sur la Desert Highway, près d’Aqaba, et sur la King’s Highway, entre Pétra et Madaba : elles sont étroites et sinueuses, avec beaucoup de camions, préviennent les États-Unis. En hiver, la neige peut fermer des routes de montagne, y compris autour de Pétra.
 
 **Reler em 30 ou 31/12**
 - https://www.gov.uk/foreign-travel-advice/jordan : data e áreas.
@@ -241,13 +241,13 @@ Fonte: https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao v
 Fonte: https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html (21/12/2026, cópia de 27/12)
 
 - **pt, hoje:** Não atravesse a pé e não fotografe instalações militares ou de fronteira.
-- **pt, nova:** Não atravesse a pé e não fotografe instalações militares ou de fronteira. Nos Emirados, fotografar locais militares ou aeroportos e publicar críticas ao governo na internet podem dar multa, prisão ou expulsão, segundo os Estados Unidos.
+- **pt, nova:** Não atravesse a pé e não fotografe instalações militares ou de fronteira. Nos Emirados, fotografar pessoas, locais militares ou aeroportos e publicar na internet insultos ou críticas a governos, instituições ou pessoas pode dar multa, prisão ou expulsão, segundo os Estados Unidos.
 - **en, hoje:** Do not cross on foot, and do not photograph military or border facilities.
-- **en, nova:** Do not cross on foot, and do not photograph military or border facilities. In the UAE, photographing military sites or airports and posting criticism of the government online can bring fines, jail or deportation, according to the United States.
+- **en, nova:** Do not cross on foot, and do not photograph military or border facilities. In the UAE, photographing people, military sites or airports, or posting insults or criticism of governments, institutions or people online, can bring fines, jail or deportation, according to the United States.
 - **es, hoje:** No cruce a pie ni fotografíe instalaciones militares o fronterizas.
-- **es, nova:** No cruce a pie ni fotografíe instalaciones militares o fronterizas. En Emiratos, fotografiar lugares militares o aeropuertos y publicar críticas al gobierno en internet puede acabar en multa, cárcel o expulsión, según Estados Unidos.
+- **es, nova:** No cruce a pie ni fotografíe instalaciones militares o fronterizas. En Emiratos, fotografiar a personas, lugares militares o aeropuertos y publicar en internet insultos o críticas a gobiernos, instituciones o personas puede acabar en multa, cárcel o expulsión, según Estados Unidos.
 - **fr, hoje:** Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières.
-- **fr, nova:** Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières. Aux Émirats, photographier des sites militaires ou des aéroports et publier en ligne des critiques du gouvernement peut entraîner une amende, la prison ou l’expulsion, selon les États-Unis.
+- **fr, nova:** Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières. Aux Émirats, photographier des personnes, des sites militaires ou des aéroports et publier en ligne des insultes ou des critiques visant des gouvernements, des institutions ou des personnes peut entraîner une amende, la prison ou l’expulsion, selon les États-Unis.
 
 **Reler em 30 ou 31/12**
 - https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html e https://travel.gc.ca/destinations/united-arab-emirates : nível e data.

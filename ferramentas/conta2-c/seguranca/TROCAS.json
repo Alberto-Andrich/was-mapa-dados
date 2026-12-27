@@ -1,0 +1,2073 @@
+[
+ {
+  "slug": "old-havana",
+  "motivo": "Falta a exigência de vacina de febre amarela. Quem sai do Brasil sem o certificado pode ser barrado.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/entry-requirements (aberta 27/12) e https://wwwnc.cdc.gov/travel/destinations/traveler/none/cuba",
+  "antes": {
+   "pt": "Confirme as regras para o seu passaporte.",
+   "en": "Check the rules for your passport.",
+   "es": "Confirma las reglas para tu pasaporte.",
+   "fr": "Vérifiez les règles pour votre passeport."
+  },
+  "depois": {
+   "pt": "Confirme as regras para o seu passaporte. Febre amarela: quem chega de país com risco, como o Brasil, ou passou mais de 12 horas em aeroporto de um deles, precisa do certificado de vacina a partir de 9 meses de idade. Tome a dose pelo menos 10 dias antes. Sem o papel, você pode ser barrado.",
+   "en": "Check the rules for your passport. Yellow fever: if you arrive from a country with risk, such as Brazil, or spent more than 12 hours in an airport in one, you need a vaccination certificate from the age of 9 months. Get the dose at least 10 days before. Without it you may be refused entry.",
+   "es": "Confirma las reglas para tu pasaporte. Fiebre amarilla: quien llega de un país con riesgo, como Brasil, o pasó más de 12 horas en un aeropuerto de uno de ellos, necesita el certificado de vacunación desde los 9 meses de edad. Ponte la dosis al menos 10 días antes. Sin el papel, pueden negarte la entrada.",
+   "fr": "Vérifiez les règles pour votre passeport. Fièvre jaune : si vous arrivez d’un pays à risque, comme le Brésil, ou avez passé plus de 12 heures dans un aéroport de l’un d’eux, il vous faut un certificat de vaccination dès l’âge de 9 mois. Faites la dose au moins 10 jours avant. Sans ce document, l’entrée peut vous être refusée."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "Acréscimo: o Canadá também pede para evitar viagem não essencial.",
+  "fonte": "https://travel.gc.ca/destinations/cuba (página de 05/10/2026; cópia sem data)",
+  "antes": {
+   "pt": "porque faltam combustível, luz, água e itens básicos.",
+   "en": "because fuel, power, water and basic goods are short.",
+   "es": "porque faltan combustible, luz, agua y productos básicos.",
+   "fr": "car le carburant, l’électricité, l’eau et les produits de base manquent."
+  },
+  "depois": {
+   "pt": "porque faltam combustível, luz, água e itens básicos. O Canadá também pede para evitar viagens não essenciais.",
+   "en": "because fuel, power, water and basic goods are short. Canada also says to avoid non-essential travel.",
+   "es": "porque faltan combustible, luz, agua y productos básicos. Canadá también pide evitar los viajes no esenciales.",
+   "fr": "car le carburant, l’électricité, l’eau et les produits de base manquent. Le Canada demande lui aussi d’éviter les voyages non essentiels."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "As datas de vento passaram. A previsão oficial vale até abril de 2027, e há vento forte previsto até 28/12.",
+  "fonte": "https://www.ambiente.gob.sv/ambiente-caluroso-y-hasta-10-eventos-de-vientos-nortes-para-el-periodo-de-diciembre-de-2026-a-abril-de-2027/ (27/11/2026, aberta ao vivo em 27/12)",
+  "antes": {
+   "pt": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera, e voltou a avisar para 12 e 13 de dezembro. Veja o aviso do dia e pare onde o guarda-parque mandar.",
+   "en": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater, and there was another warning for 12 and 13 December. Check the notice for the day and stop where the ranger tells you.",
+   "es": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter, y hubo otro aviso para el 12 y 13 de diciembre. Mira el aviso del día y para donde te diga el guardaparque.",
+   "fr": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère, et un autre avis a suivi pour les 12 et 13 décembre. Consultez l’avis du jour et arrêtez-vous là où le garde vous le dit."
+  },
+  "depois": {
+   "pt": "Em 26 de novembro de 2026, com rajadas de até 65 km/h, o MARN limitou o tempo na cratera. O órgão espera de 4 a 10 episódios de vento norte entre dezembro de 2026 e abril de 2027, e em qualquer um deles a subida pode parar antes da cratera. Veja a previsão do dia em snet.gob.sv e pare onde o guarda-parque mandar.",
+   "en": "On 26 November 2026, with gusts of up to 65 km/h, MARN limited the time allowed at the crater. It expects 4 to 10 spells of north wind between December 2026 and April 2027, and in any of them the climb may stop short of the crater. Check the day’s forecast at snet.gob.sv and stop where the ranger tells you.",
+   "es": "El 26 de noviembre de 2026, con ráfagas de hasta 65 km/h, el MARN limitó el tiempo en el cráter. Espera de 4 a 10 episodios de viento norte entre diciembre de 2026 y abril de 2027, y en cualquiera de ellos la subida puede quedar cortada antes del cráter. Mira el pronóstico del día en snet.gob.sv y para donde te diga el guardaparque.",
+   "fr": "Le 26 novembre 2026, avec des rafales allant jusqu’à 65 km/h, le MARN a limité le temps au cratère. Il prévoit de 4 à 10 épisodes de vent du nord entre décembre 2026 et avril 2027, et à chaque fois la montée peut s’arrêter avant le cratère. Consultez les prévisions du jour sur snet.gob.sv et arrêtez-vous là où le garde vous le dit."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "Acréscimo: o Canadá é mais cuidadoso que os EUA.",
+  "fonte": "https://travel.gc.ca/destinations/el-salvador (página de 02/11/2026; cópia sem data)",
+  "antes": {
+   "pt": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026).",
+   "en": "The United Kingdom advises against no area (5 November 2026).",
+   "es": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026).",
+   "fr": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026)."
+  },
+  "depois": {
+   "pt": "O Reino Unido não desaconselha nenhuma área (5 de novembro de 2026). O Canadá pede muita cautela no país inteiro, por crime e prisões arbitrárias.",
+   "en": "The United Kingdom advises against no area (5 November 2026). Canada urges a high degree of caution across the country, because of crime and arbitrary arrests.",
+   "es": "El Reino Unido no desaconseja ninguna zona (5 de noviembre de 2026). Canadá pide mucha cautela en todo el país, por la delincuencia y las detenciones arbitrarias.",
+   "fr": "Le Royaume-Uni ne déconseille aucune zone (5 novembre 2026). Le Canada appelle à une grande prudence dans tout le pays, à cause de la criminalité et des arrestations arbitraires."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "santa-ana-volcano",
+  "motivo": "Acréscimo: número da ambulância.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/el-salvador.html (cópia de 27/12)",
+  "antes": {
+   "pt": "Emergência: 911.",
+   "en": "Emergencies: 911.",
+   "es": "Emergencias: 911.",
+   "fr": "Urgences : 911."
+  },
+  "depois": {
+   "pt": "Emergência: 911. Ambulância: 132.",
+   "en": "Emergencies: 911. Ambulance: 132.",
+   "es": "Emergencias: 911. Ambulancia: 132.",
+   "fr": "Urgences : 911. Ambulance : 132."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "A frase da semana do Natal vence. Parte dos cortes vai até 20/1 ou não tem data de volta.",
+  "fonte": "https://www.ibtimes.com.au/gulf-airports-open-airline-disruptions-iran-war-1881864 (26/12, imprensa); gov.br/mre pediu prova de humano",
+  "antes": {
+   "pt": "na semana do Natal de 2026, segundo a imprensa, Emirates, Etihad e outras companhias mantinham suspensos voos para Riade e Dammam, na Arábia Saudita, e havia rotas cortadas em outros países do Golfo.",
+   "en": "in Christmas week 2026, according to press reports, Emirates, Etihad and other airlines still had flights to Riyadh and Dammam, in Saudi Arabia, suspended, and routes had been cut in other Gulf countries.",
+   "es": "en la semana de Navidad de 2026, según la prensa, Emirates, Etihad y otras aerolíneas mantenían suspendidos vuelos a Riad y Dammam, en Arabia Saudita, y había rutas recortadas en otros países del Golfo.",
+   "fr": "pendant la semaine de Noël 2026, selon la presse, Emirates, Etihad et d’autres compagnies maintenaient la suspension de vols vers Riyad et Dammam, en Arabie saoudite, et des liaisons étaient supprimées dans d’autres pays du Golfe."
+  },
+  "depois": {
+   "pt": "em 26 de dezembro de 2026, segundo a imprensa, os voos da Emirates para Riade e Dammam, na Arábia Saudita, estavam suspensos sem data de volta, os da Etihad até 20 de janeiro de 2027, e outras companhias tinham cortado rotas no Golfo por todo o inverno de lá.",
+   "en": "on 26 December 2026, according to press reports, Emirates flights to Riyadh and Dammam, in Saudi Arabia, were suspended with no return date, Etihad’s until 20 January 2027, and other airlines had cut Gulf routes for the whole northern winter.",
+   "es": "el 26 de diciembre de 2026, según la prensa, los vuelos de Emirates a Riad y Dammam, en Arabia Saudita, estaban suspendidos sin fecha de regreso, los de Etihad hasta el 20 de enero de 2027, y otras aerolíneas habían recortado rutas en el Golfo durante todo el invierno boreal.",
+   "fr": "au 26 décembre 2026, selon la presse, les vols d’Emirates vers Riyad et Dammam, en Arabie saoudite, étaient suspendus sans date de reprise, ceux d’Etihad jusqu’au 20 janvier 2027, et d’autres compagnies avaient supprimé des liaisons dans le Golfe pour tout l’hiver."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data nova: em 27/12 a página do Itamaraty seguiu sem abrir (pediu prova de humano).",
+  "fonte": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/alertas-e-noticias/alertas (não abriu)",
+  "antes": {
+   "pt": "Até 25 de dezembro não achamos",
+   "en": "As of 25 December we had found",
+   "es": "Hasta el 25 de diciembre no encontramos",
+   "fr": "Au 25 décembre, nous n’avions pas trouvé"
+  },
+  "depois": {
+   "pt": "Até 27 de dezembro não achamos",
+   "en": "As of 27 December we had found",
+   "es": "Hasta el 27 de diciembre no encontramos",
+   "fr": "Au 27 décembre, nous n’avions pas trouvé"
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Níveis relidos na fonte oficial em 27/12. A fonte de antes era jornal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories.html (cópia de 27/12, 10h44 UTC)",
+  "antes": {
+   "pt": "em 24 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita e Omã estavam no nível 3 de 4: reconsidere a viagem.",
+   "en": "as of 24 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia and Oman were at level 3 of 4: reconsider travel.",
+   "es": "el 24 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita y Omán estaban en el nivel 3 de 4: reconsiderar el viaje.",
+   "fr": "au 24 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite et Oman étaient au niveau 3 sur 4 : reconsidérer le voyage."
+  },
+  "depois": {
+   "pt": "em 27 de dezembro, Emirados, Catar, Kuwait, Bahrein, Arábia Saudita, Omã, Jordânia e Israel estavam no nível 3 de 4: reconsidere a viagem. Confira o nível do dia em travel.state.gov.",
+   "en": "as of 27 December, the UAE, Qatar, Kuwait, Bahrain, Saudi Arabia, Oman, Jordan and Israel were at level 3 of 4: reconsider travel. Check the current level at travel.state.gov.",
+   "es": "el 27 de diciembre, Emiratos, Catar, Kuwait, Baréin, Arabia Saudita, Omán, Jordania e Israel estaban en el nivel 3 de 4: reconsiderar el viaje. Comprueba el nivel del día en travel.state.gov.",
+   "fr": "au 27 décembre, les Émirats, le Qatar, le Koweït, Bahreïn, l’Arabie saoudite, Oman, la Jordanie et Israël étaient au niveau 3 sur 4 : reconsidérer le voyage. Vérifiez le niveau du jour sur travel.state.gov."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Acréscimo: avisos da EASA para o espaço aéreo. Em francês, a frase mandava ler o Itamaraty; agora manda ler o aviso do governo do leitor.",
+  "fonte": "https://www.easa.europa.eu/en/domains/air-operations/czibs (aberta ao vivo em 27/12)",
+  "antes": {
+   "pt": "Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo.",
+   "en": "In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country.",
+   "es": "En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala.",
+   "fr": "En pratique : avant d’acheter votre billet, lisez l’alerte de l’Itamaraty pour le pays de destination et pour les pays d’escale. Si vous avez une autre nationalité, lisez aussi l’alerte de l’autre gouvernement."
+  },
+  "depois": {
+   "pt": "Na prática: antes de comprar a passagem, leia o alerta do Itamaraty para o país de destino e para os países de escala. Quem tem outra nacionalidade deve ler também o alerta do outro governo. A agência europeia de aviação (EASA) mantém avisos de zona de conflito para o espaço aéreo da Jordânia, da Arábia Saudita, do Irã, do Iraque, do Líbano, do Golfo Pérsico e do golfo de Omã, válidos até 31 de janeiro de 2027. Eles podem ser renovados: confira em easa.europa.eu.",
+   "en": "In practice: before buying a ticket, read your government’s advisory for your destination and for every stopover country. The EU aviation agency (EASA) has conflict zone bulletins in place for the airspace of Jordan, Saudi Arabia, Iran, Iraq, Lebanon, the Persian Gulf and the Gulf of Oman, valid until 31 January 2027. They may be renewed: check easa.europa.eu.",
+   "es": "En la práctica: antes de comprar el pasaje, lee la alerta de tu gobierno para el destino y para cada país de escala. La agencia europea de aviación (EASA) mantiene avisos de zona de conflicto para el espacio aéreo de Jordania, Arabia Saudita, Irán, Irak, Líbano, el Golfo Pérsico y el golfo de Omán, válidos hasta el 31 de enero de 2027. Pueden renovarse: consulta easa.europa.eu.",
+   "fr": "En pratique : avant d’acheter votre billet, lisez l’avis de votre gouvernement pour le pays de destination et pour chaque pays d’escale. L’agence européenne de la sécurité aérienne (EASA) maintient des bulletins de zone de conflit pour l’espace aérien de la Jordanie, de l’Arabie saoudite, de l’Iran, de l’Irak, du Liban, du golfe Persique et du golfe d’Oman, valables jusqu’au 31 janvier 2027. Ils peuvent être prolongés : vérifiez sur easa.europa.eu."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data da conferência no topo.",
+  "fonte": "(data)",
+  "antes": {
+   "pt": "Atualizado em 25 de",
+   "en": "Updated 25 December",
+   "es": "Actualizado el 25 de",
+   "fr": "Mis à jour le 25 décembre"
+  },
+  "depois": {
+   "pt": "Atualizado em 27 de",
+   "en": "Updated 27 December",
+   "es": "Actualizado el 27 de",
+   "fr": "Mis à jour le 27 décembre"
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "Data da conferência nas fontes.",
+  "fonte": "(data)",
+  "antes": {
+   "pt": "Fatos conferidos em 25 de",
+   "en": "Facts checked on 25 December",
+   "es": "Datos revisados el 25 de",
+   "fr": "Faits vérifiés le 25 décembre"
+  },
+  "depois": {
+   "pt": "Fatos conferidos em 27 de",
+   "en": "Facts checked on 27 December",
+   "es": "Datos revisados el 27 de",
+   "fr": "Faits vérifiés le 27 décembre"
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "petra",
+  "motivo": "Acréscimo: estrada à noite e neve no inverno.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/jordan.html (cópia de 27/12) e https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao vivo em 27/12)",
+  "antes": {
+   "pt": "Em emergência, ligue 911.",
+   "en": "In an emergency, call 911.",
+   "es": "En una emergencia, llama al 911.",
+   "fr": "En cas d’urgence, appelez le 911."
+  },
+  "depois": {
+   "pt": "Em emergência, ligue 911. Evite dirigir à noite, sobretudo na Desert Highway, perto de Aqaba, e na King’s Highway, entre Petra e Madaba: são estreitas, com curvas e muitos caminhões, avisam os Estados Unidos. No inverno, a neve pode fechar estradas de montanha, também em volta de Petra.",
+   "en": "In an emergency, call 911. Avoid driving at night, above all on the Desert Highway near Aqaba and on the King’s Highway between Petra and Madaba: they are narrow and winding, with many trucks, the United States warns. In winter, snow can close mountain roads, including around Petra.",
+   "es": "En una emergencia, llama al 911. Evita conducir de noche, sobre todo en la Desert Highway, cerca de Áqaba, y en la King’s Highway, entre Petra y Madaba: son estrechas, con curvas y muchos camiones, advierte Estados Unidos. En invierno, la nieve puede cerrar carreteras de montaña, también alrededor de Petra.",
+   "fr": "En cas d’urgence, appelez le 911. Évitez de conduire la nuit, surtout sur la Desert Highway, près d’Aqaba, et sur la King’s Highway, entre Pétra et Madaba : elles sont étroites et sinueuses, avec beaucoup de camions, préviennent les États-Unis. En hiver, la neige peut fermer des routes de montagne, y compris autour de Pétra."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "dead-sea",
+  "motivo": "Acréscimo: a página não tem telefone de emergência.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/jordan/safety-and-security (ao vivo 27/12) e https://www.gov.uk/foreign-travel-advice/israel/getting-help (cópia de 19/11); EUA Israel (cópia de 26/12)",
+  "antes": {
+   "pt": "Beba muita água e evite o sol do meio do dia.",
+   "en": "Drink plenty of water and avoid the midday sun.",
+   "es": "Beba mucha agua y evite el sol del mediodía.",
+   "fr": "Buvez beaucoup d’eau et évitez le soleil de midi."
+  },
+  "depois": {
+   "pt": "Beba muita água e evite o sol do meio do dia. Emergência: na Jordânia, 911. Em Israel e na Cisjordânia, polícia 100 e ambulância 101.",
+   "en": "Drink plenty of water and avoid the midday sun. Emergencies: in Jordan, 911. In Israel and the West Bank, police 100 and ambulance 101.",
+   "es": "Beba mucha agua y evite el sol del mediodía. Emergencias: en Jordania, 911. En Israel y Cisjordania, policía 100 y ambulancia 101.",
+   "fr": "Buvez beaucoup d’eau et évitez le soleil de midi. Urgences : en Jordanie, 911. En Israël et en Cisjordanie, police 100 et ambulance 101."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "jebel-jais",
+  "motivo": "Acréscimo: fotos e postagens podem dar prisão nos Emirados.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html (21/12/2026, cópia de 27/12)",
+  "antes": {
+   "pt": "Não atravesse a pé e não fotografe instalações militares ou de fronteira.",
+   "en": "Do not cross on foot, and do not photograph military or border facilities.",
+   "es": "No cruce a pie ni fotografíe instalaciones militares o fronterizas.",
+   "fr": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières."
+  },
+  "depois": {
+   "pt": "Não atravesse a pé e não fotografe instalações militares ou de fronteira. Nos Emirados, fotografar pessoas, locais militares ou aeroportos e publicar na internet insultos ou críticas a governos, instituições ou pessoas pode dar multa, prisão ou expulsão, segundo os Estados Unidos.",
+   "en": "Do not cross on foot, and do not photograph military or border facilities. In the UAE, photographing people, military sites or airports, or posting insults or criticism of governments, institutions or people online, can bring fines, jail or deportation, according to the United States.",
+   "es": "No cruce a pie ni fotografíe instalaciones militares o fronterizas. En Emiratos, fotografiar a personas, lugares militares o aeropuertos y publicar en internet insultos o críticas a gobiernos, instituciones o personas puede acabar en multa, cárcel o expulsión, según Estados Unidos.",
+   "fr": "Ne traversez pas à pied et ne photographiez pas les installations militaires ou frontalières. Aux Émirats, photographier des personnes, des sites militaires ou des aéroports et publier en ligne des insultes ou des critiques visant des gouvernements, des institutions ou des personnes peut entraîner une amende, la prison ou l’expulsion, selon les États-Unis."
+  },
+  "parte": "A"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "A página abre como convite e só avisa depois. O aviso vai para a primeira frase.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Murmansk é a maior cidade do mundo ao norte do Círculo Polar Ártico.",
+   "en": "Murmansk is the largest city in the world north of the Arctic Circle.",
+   "es": "Múrmansk es la mayor ciudad del mundo al norte del círculo polar ártico.",
+   "fr": "Mourmansk est la plus grande ville du monde au nord du cercle polaire arctique."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. Murmansk é a maior cidade do mundo ao norte do Círculo Polar Ártico.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. Murmansk is the largest city in the world north of the Arctic Circle.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. Múrmansk es la mayor ciudad del mundo al norte del círculo polar ártico.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. Mourmansk est la plus grande ville du monde au nord du cercle polaire arctique."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "Aviso fraco (\"antes de planejar\"), de novembro, sem Canadá, drones nem detenção.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Antes de planejar, confira o aviso de viagem do seu governo. Desde 2022, por causa da guerra na Ucrânia, vários governos, entre eles os dos Estados Unidos e do Reino Unido, recomendam não viajar à Rússia. Cartões de crédito internacionais não funcionam no país, e as regras de entrada podem mudar sem aviso. As informações abaixo descrevem o lugar e foram conferidas em 27 de novembro de 2026.",
+   "en": "Before planning, check your government's travel advice. Since 2022, because of the war in Ukraine, several governments, including those of the United States and the United Kingdom, advise against travel to Russia. International credit cards do not work in the country, and entry rules can change without notice. The information below describes the place and was checked on 27 November 2026.",
+   "es": "Antes de planificar, consulta las recomendaciones de viaje de tu gobierno. Desde 2022, por la guerra en Ucrania, varios gobiernos, entre ellos los de Estados Unidos y el Reino Unido, desaconsejan viajar a Rusia. Las tarjetas de crédito internacionales no funcionan en el país, y las reglas de entrada pueden cambiar sin aviso. La información de abajo describe el lugar y se verificó el 27 de noviembre de 2026.",
+   "fr": "Avant de planifier, consultez les conseils aux voyageurs de votre gouvernement. Depuis 2022, en raison de la guerre en Ukraine, plusieurs gouvernements, dont ceux des États-Unis et du Royaume-Uni, déconseillent de se rendre en Russie. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et les règles d’entrée peuvent changer sans préavis. Les informations ci-dessous décrivent le lieu et ont été vérifiées le 27 novembre 2026."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Eles citam ataques de drones, risco de detenção de estrangeiros, terrorismo, poucos voos e ajuda consular muito limitada. Cartões de crédito internacionais não funcionam no país, e o celular e a internet podem ser cortados sem aviso. Viajar contra o aviso do seu governo pode anular o seguro. O texto abaixo descreve o lugar e como as viagens funcionavam. Não é roteiro para agora. Avisos conferidos em 27 de dezembro de 2026: leia o do seu governo.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. They cite drone attacks, the risk of foreigners being detained, terrorism, few flights and very limited consular help. International credit cards do not work in the country, and phone and internet service can be cut without notice. Travelling against your government’s advice can void your insurance. The text below describes the place and how trips used to work. It is not an itinerary for now. Advisories checked on 27 December 2026: read your own government’s advice.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Citan ataques con drones, riesgo de detención de extranjeros, terrorismo, pocos vuelos y ayuda consular muy limitada. Las tarjetas de crédito internacionales no funcionan en el país, y el teléfono móvil e internet pueden cortarse sin aviso. Viajar contra el aviso de tu gobierno puede anular el seguro. El texto de abajo describe el lugar y cómo funcionaban los viajes. No es un itinerario para ahora. Avisos verificados el 27 de diciembre de 2026: lee el de tu gobierno.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Ils citent des attaques de drones, le risque de détention d’étrangers, le terrorisme, le faible nombre de vols et une aide consulaire très limitée. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et le téléphone mobile et Internet peuvent être coupés sans préavis. Voyager contre l’avis de votre gouvernement peut annuler votre assurance. Le texte ci-dessous décrit le lieu et le fonctionnement des voyages par le passé. Ce n’est pas un itinéraire pour maintenant. Avis vérifiés le 27 décembre 2026 : lisez celui de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "O título convida a fazer o roteiro.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Roteiros sugeridos",
+   "en": "Suggested itineraries",
+   "es": "Itinerarios sugeridos",
+   "fr": "Itinéraires suggérés"
+  },
+  "depois": {
+   "pt": "As rotas, para conhecer de longe",
+   "en": "The routes, to explore from afar",
+   "es": "Las rutas, para conocer de lejos",
+   "fr": "Les routes, à découvrir de loin"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "Roteiro ensinado sem aviso ao lado.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Murmansk se conhece em dois ou três dias. O resto do tempo vai para a costa do Mar de Barents, para as montanhas e para as noites de aurora.",
+   "en": "You can see Murmansk in two or three days. The rest of the time goes to the Barents Sea coast, the mountains and the aurora nights.",
+   "es": "Múrmansk se conoce en dos o tres días. El resto del tiempo es para la costa del mar de Barents, las montañas y las noches de aurora.",
+   "fr": "Deux ou trois jours suffisent pour découvrir Mourmansk. Le reste du temps se partage entre la côte de la mer de Barents, les montagnes et les nuits d’aurore."
+  },
+  "depois": {
+   "pt": "Não faça estas viagens agora: os avisos pedem para não ir à Rússia. Murmansk se conhece em dois ou três dias. O resto do tempo vai para a costa do Mar de Barents, para as montanhas e para as noites de aurora.",
+   "en": "Do not make these trips now: the advisories say not to go to Russia. You can see Murmansk in two or three days. The rest of the time goes to the Barents Sea coast, the mountains and the aurora nights.",
+   "es": "No hagas estos viajes ahora: los avisos piden no ir a Rusia. Múrmansk se conoce en dos o tres días. El resto del tiempo es para la costa del mar de Barents, las montañas y las noches de aurora.",
+   "fr": "Ne faites pas ces voyages maintenant : les avis demandent de ne pas aller en Russie. Deux ou trois jours suffisent pour découvrir Mourmansk. Le reste du temps se partage entre la côte de la mer de Barents, les montagnes et les nuits d’aurore."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "Diz só \"vários governos recomendam\".",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "vários governos recomendam não viajar à Rússia",
+   "en": "several governments advise against travel to Russia",
+   "es": "varios gobiernos desaconsejan viajar a Rusia",
+   "fr": "plusieurs gouvernements déconseillent de se rendre en Russie"
+  },
+  "depois": {
+   "pt": "EUA, Reino Unido e Canadá: não viajar à Rússia",
+   "en": "US, UK and Canada: do not travel to Russia",
+   "es": "EE. UU., Reino Unido y Canadá: no viajar a Rusia",
+   "fr": "États-Unis, Royaume-Uni et Canada : ne pas aller en Russie"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "murmansk",
+  "motivo": "\"Antes de ir\" trata a viagem como normal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Confira o aviso do seu governo antes de ir. Muitos recomendam não viajar à Rússia e não podem prestar ajuda consular normal no país.",
+   "en": "Check your government's advice before you go. Many advise against travel to Russia and cannot provide normal consular help in the country.",
+   "es": "Consulta las recomendaciones de tu gobierno antes de ir. Muchos desaconsejan viajar a Rusia y no pueden prestar ayuda consular normal en el país.",
+   "fr": "Consultez les conseils de votre gouvernement avant de partir. Beaucoup déconseillent de se rendre en Russie et ne peuvent pas fournir une assistance consulaire normale dans le pays."
+  },
+  "depois": {
+   "pt": "Não vá agora. Os Estados Unidos, o Reino Unido e o Canadá pedem para não viajar à Rússia e quase não podem ajudar quem tem problemas no país. Leia o aviso do seu governo.",
+   "en": "Do not go now. The United States, the United Kingdom and Canada say not to travel to Russia, and they can do very little for anyone in trouble there. Read your own government’s advice.",
+   "es": "No vayas ahora. Estados Unidos, el Reino Unido y Canadá piden no viajar a Rusia y casi no pueden ayudar a quien tenga problemas en el país. Lee el aviso de tu gobierno.",
+   "fr": "N’y allez pas maintenant. Les États-Unis, le Royaume-Uni et le Canada demandent de ne pas se rendre en Russie et ne peuvent presque rien faire pour une personne en difficulté sur place. Lisez l’avis de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "A página abre como convite e só avisa depois. O aviso vai para a primeira frase.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "A Passagem Nordeste é o caminho marítimo entre o Atlântico e o Pacífico pelo norte da Europa e da Ásia.",
+   "en": "The Northeast Passage is the sea route between the Atlantic and the Pacific across the top of Europe and Asia.",
+   "es": "El Paso del Noreste es la ruta marítima entre el Atlántico y el Pacífico por el norte de Europa y Asia.",
+   "fr": "Le passage du Nord-Est est la route maritime entre l’Atlantique et le Pacifique par le nord de l’Europe et de l’Asie."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. A Passagem Nordeste é o caminho marítimo entre o Atlântico e o Pacífico pelo norte da Europa e da Ásia.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. The Northeast Passage is the sea route between the Atlantic and the Pacific across the top of Europe and Asia.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. El Paso del Noreste es la ruta marítima entre el Atlántico y el Pacífico por el norte de Europa y Asia.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. Le passage du Nord-Est est la route maritime entre l’Atlantique et le Pacifique par le nord de l’Europe et de l’Asie."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "Aviso fraco (\"antes de planejar\"), de novembro, sem Canadá, drones nem detenção.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Antes de planejar, confira o aviso de viagem do seu governo. Desde 2022, por causa da guerra na Ucrânia, vários governos, entre eles os dos Estados Unidos e do Reino Unido, recomendam não viajar à Rússia. Cartões de crédito internacionais não funcionam no país, e as regras de entrada podem mudar sem aviso. As informações abaixo descrevem o lugar e foram conferidas em 27 de novembro de 2026.",
+   "en": "Before planning, check your government's travel advice. Since 2022, because of the war in Ukraine, several governments, including those of the United States and the United Kingdom, advise against travel to Russia. International credit cards do not work in the country, and entry rules can change without notice. The information below describes the place and was checked on 27 November 2026.",
+   "es": "Antes de planificar, consulta las recomendaciones de viaje de tu gobierno. Desde 2022, por la guerra en Ucrania, varios gobiernos, entre ellos los de Estados Unidos y el Reino Unido, desaconsejan viajar a Rusia. Las tarjetas de crédito internacionales no funcionan en el país, y las reglas de entrada pueden cambiar sin aviso. La información de abajo describe el lugar y se verificó el 27 de noviembre de 2026.",
+   "fr": "Avant de planifier, consultez les conseils aux voyageurs de votre gouvernement. Depuis 2022, en raison de la guerre en Ukraine, plusieurs gouvernements, dont ceux des États-Unis et du Royaume-Uni, déconseillent de se rendre en Russie. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et les conditions d’entrée peuvent changer sans préavis. Les informations ci-dessous décrivent le lieu et ont été vérifiées le 27 novembre 2026."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Eles citam ataques de drones, risco de detenção de estrangeiros, terrorismo, poucos voos e ajuda consular muito limitada. Cartões de crédito internacionais não funcionam no país, e o celular e a internet podem ser cortados sem aviso. Viajar contra o aviso do seu governo pode anular o seguro. O texto abaixo descreve o lugar e como as viagens funcionavam. Não é roteiro para agora. Avisos conferidos em 27 de dezembro de 2026: leia o do seu governo.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. They cite drone attacks, the risk of foreigners being detained, terrorism, few flights and very limited consular help. International credit cards do not work in the country, and phone and internet service can be cut without notice. Travelling against your government’s advice can void your insurance. The text below describes the place and how trips used to work. It is not an itinerary for now. Advisories checked on 27 December 2026: read your own government’s advice.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Citan ataques con drones, riesgo de detención de extranjeros, terrorismo, pocos vuelos y ayuda consular muy limitada. Las tarjetas de crédito internacionales no funcionan en el país, y el teléfono móvil e internet pueden cortarse sin aviso. Viajar contra el aviso de tu gobierno puede anular el seguro. El texto de abajo describe el lugar y cómo funcionaban los viajes. No es un itinerario para ahora. Avisos verificados el 27 de diciembre de 2026: lee el de tu gobierno.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Ils citent des attaques de drones, le risque de détention d’étrangers, le terrorisme, le faible nombre de vols et une aide consulaire très limitée. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et le téléphone mobile et Internet peuvent être coupés sans préavis. Voyager contre l’avis de votre gouvernement peut annuler votre assurance. Le texte ci-dessous décrit le lieu et le fonctionnement des voyages par le passé. Ce n’est pas un itinéraire pour maintenant. Avis vérifiés le 27 décembre 2026 : lisez celui de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "O título convida a fazer o roteiro.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Roteiros sugeridos",
+   "en": "Suggested itineraries",
+   "es": "Itinerarios sugeridos",
+   "fr": "Itinéraires suggérés"
+  },
+  "depois": {
+   "pt": "As rotas, para conhecer de longe",
+   "en": "The routes, to explore from afar",
+   "es": "Las rutas, para conocer de lejos",
+   "fr": "Les routes, à découvrir de loin"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "Roteiro ensinado sem aviso ao lado.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Não há jeito curto de conhecer a Passagem Nordeste. A travessia completa leva semanas, e a maioria dos visitantes conhece só um trecho, a partir de um porto da costa.",
+   "en": "There is no quick way to see the Northeast Passage. The full transit takes weeks, and most visitors see only one stretch, starting from a coastal port.",
+   "es": "No hay forma rápida de conocer el Paso del Noreste. La travesía completa lleva semanas, y la mayoría de los visitantes conoce solo un tramo, desde un puerto de la costa.",
+   "fr": "Il n’existe pas de façon rapide de découvrir le passage du Nord-Est. La traversée complète prend des semaines, et la plupart des visiteurs n’en connaissent qu’un tronçon, au départ d’un port de la côte."
+  },
+  "depois": {
+   "pt": "Não faça estas viagens agora: os avisos pedem para não ir à Rússia. Não há jeito curto de conhecer a Passagem Nordeste. A travessia completa leva semanas, e a maioria dos visitantes conhece só um trecho, a partir de um porto da costa.",
+   "en": "Do not make these trips now: the advisories say not to go to Russia. There is no quick way to see the Northeast Passage. The full transit takes weeks, and most visitors see only one stretch, starting from a coastal port.",
+   "es": "No hagas estos viajes ahora: los avisos piden no ir a Rusia. No hay forma rápida de conocer el Paso del Noreste. La travesía completa lleva semanas, y la mayoría de los visitantes conoce solo un tramo, desde un puerto de la costa.",
+   "fr": "Ne faites pas ces voyages maintenant : les avis demandent de ne pas aller en Russie. Il n’existe pas de façon rapide de découvrir le passage du Nord-Est. La traversée complète prend des semaines, et la plupart des visiteurs n’en connaissent qu’un tronçon, au départ d’un port de la côte."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "Diz só \"vários governos recomendam\".",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "vários governos recomendam não viajar à Rússia",
+   "en": "several governments advise against travel to Russia",
+   "es": "varios gobiernos desaconsejan viajar a Rusia",
+   "fr": "plusieurs gouvernements déconseillent de se rendre en Russie"
+  },
+  "depois": {
+   "pt": "EUA, Reino Unido e Canadá: não viajar à Rússia",
+   "en": "US, UK and Canada: do not travel to Russia",
+   "es": "EE. UU., Reino Unido y Canadá: no viajar a Rusia",
+   "fr": "États-Unis, Royaume-Uni et Canada : ne pas aller en Russie"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "\"Antes de ir\" trata a viagem como normal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Confira o aviso do seu governo antes de ir. Muitos recomendam não viajar à Rússia e não podem prestar ajuda consular normal no país.",
+   "en": "Check your government's advice before you go. Many advise against travel to Russia and cannot provide normal consular help in the country.",
+   "es": "Consulta las recomendaciones de tu gobierno antes de ir. Muchos desaconsejan viajar a Rusia y no pueden prestar ayuda consular normal en el país.",
+   "fr": "Consultez les conseils de votre gouvernement avant de partir. Beaucoup déconseillent de se rendre en Russie et ne peuvent pas y fournir une assistance consulaire normale."
+  },
+  "depois": {
+   "pt": "Não vá agora. Os Estados Unidos, o Reino Unido e o Canadá pedem para não viajar à Rússia e quase não podem ajudar quem tem problemas no país. Leia o aviso do seu governo.",
+   "en": "Do not go now. The United States, the United Kingdom and Canada say not to travel to Russia, and they can do very little for anyone in trouble there. Read your own government’s advice.",
+   "es": "No vayas ahora. Estados Unidos, el Reino Unido y Canadá piden no viajar a Rusia y casi no pueden ayudar a quien tenga problemas en el país. Lee el aviso de tu gobierno.",
+   "fr": "N’y allez pas maintenant. Les États-Unis, le Royaume-Uni et le Canada demandent de ne pas se rendre en Russie et ne peuvent presque rien faire pour une personne en difficulté sur place. Lisez l’avis de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "northeast-passage",
+  "motivo": "Manda levar comunicação por satélite, que a Rússia controla.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html",
+  "antes": {
+   "pt": "Socorro médico pode levar dias. Leve kit de primeiros socorros, comunicação por satélite e remédios para toda a viagem.",
+   "en": "Medical help can take days. Bring a first-aid kit, satellite communication and enough medicine for the whole trip.",
+   "es": "La ayuda médica puede tardar días. Lleva botiquín, comunicación por satélite y medicamentos para todo el viaje.",
+   "fr": "Les secours médicaux peuvent mettre des jours à arriver. Emportez une trousse de premiers secours, un moyen de communication par satellite et des médicaments pour tout le voyage."
+  },
+  "depois": {
+   "pt": "Socorro médico pode levar dias. Leve kit de primeiros socorros e remédios para toda a viagem. Não leve telefone por satélite sem confirmar as regras: a Rússia controla esses aparelhos, e só ter um pode ser ilegal.",
+   "en": "Medical help can take days. Bring a first-aid kit and enough medicine for the whole trip. Do not bring a satellite phone without checking the rules: Russia controls these devices, and just having one may be illegal.",
+   "es": "La ayuda médica puede tardar días. Lleva botiquín y medicamentos para todo el viaje. No lleves teléfono por satélite sin confirmar las reglas: Rusia controla estos aparatos, y solo tener uno puede ser ilegal.",
+   "fr": "Les secours médicaux peuvent mettre des jours à arriver. Emportez une trousse de premiers secours et des médicaments pour tout le voyage. N’emportez pas de téléphone satellite sans vérifier les règles : la Russie contrôle ces appareils, et le simple fait d’en posséder un peut être illégal."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "A página abre como convite e só avisa depois. O aviso vai para a primeira frase.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "A Ilha Wrangel fica no alto Ártico, entre o Mar da Sibéria Oriental e o Mar de Chukchi, a 140 km da costa de Chukotka, no extremo leste da Rússia.",
+   "en": "Wrangel Island lies in the high Arctic, between the East Siberian Sea and the Chukchi Sea, 140 km off the coast of Chukotka, in Russia's far east.",
+   "es": "La isla Wrangel está en el alto Ártico, entre el mar de Siberia Oriental y el mar de Chukotka, a 140 km de la costa de Chukotka, en el extremo oriental de Rusia.",
+   "fr": "L’île Wrangel se trouve dans le Haut-Arctique, entre la mer de Sibérie orientale et la mer des Tchouktches, à 140 km des côtes de la Tchoukotka, à l’extrême est de la Russie."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. A Ilha Wrangel fica no alto Ártico, entre o Mar da Sibéria Oriental e o Mar de Chukchi, a 140 km da costa de Chukotka, no extremo leste da Rússia.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. Wrangel Island lies in the high Arctic, between the East Siberian Sea and the Chukchi Sea, 140 km off the coast of Chukotka, in Russia's far east.",
+   "es": "No viaje a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. La isla Wrangel está en el alto Ártico, entre el mar de Siberia Oriental y el mar de Chukotka, a 140 km de la costa de Chukotka, en el extremo oriental de Rusia.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. L’île Wrangel se trouve dans le Haut-Arctique, entre la mer de Sibérie orientale et la mer des Tchouktches, à 140 km des côtes de la Tchoukotka, à l’extrême est de la Russie."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "Aviso fraco (\"antes de planejar\"), de novembro, sem Canadá, drones nem detenção.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Antes de planejar, confira o aviso de viagem do seu governo. Desde 2022, por causa da guerra na Ucrânia, vários governos, entre eles os dos Estados Unidos e do Reino Unido, recomendam não viajar à Rússia. Cartões de crédito internacionais não funcionam no país, e as regras de entrada podem mudar sem aviso. A Ilha Wrangel é uma reserva fechada: toda visita depende de autorização. As informações abaixo descrevem o lugar e foram conferidas em 5 de dezembro de 2026.",
+   "en": "Before you plan, check your government's travel advice. Since 2022, because of the war in Ukraine, several governments, including those of the United States and the United Kingdom, advise against travel to Russia. International credit cards do not work in the country, and entry rules can change without notice. Wrangel Island is a closed reserve: every visit requires a permit. The information below describes the place and was checked on 5 December 2026.",
+   "es": "Antes de planificar, consulte la recomendación de viaje de su gobierno. Desde 2022, por la guerra en Ucrania, varios gobiernos, entre ellos los de Estados Unidos y el Reino Unido, desaconsejan viajar a Rusia. Las tarjetas de crédito internacionales no funcionan en el país, y las reglas de entrada pueden cambiar sin aviso. La isla Wrangel es una reserva cerrada: toda visita requiere autorización. La información de abajo describe el lugar y se verificó el 5 de diciembre de 2026.",
+   "fr": "Avant de planifier, consultez les conseils aux voyageurs de votre gouvernement. Depuis 2022, en raison de la guerre en Ukraine, plusieurs gouvernements, dont ceux des États-Unis et du Royaume-Uni, déconseillent de se rendre en Russie. Les cartes de crédit internationales ne fonctionnent pas dans le pays, et les règles d’entrée peuvent changer sans préavis. L’île Wrangel est une réserve fermée : toute visite exige une autorisation. Les informations ci-dessous décrivent le lieu et ont été vérifiées le 5 décembre 2026."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Eles citam ataques de drones, risco de detenção de estrangeiros, terrorismo, poucos voos e ajuda consular muito limitada. Cartões de crédito internacionais não funcionam no país, e o celular e a internet podem ser cortados sem aviso. Viajar contra o aviso do seu governo pode anular o seguro. A Ilha Wrangel é uma reserva fechada: toda visita depende de autorização. O texto abaixo descreve o lugar e como as viagens funcionavam. Não é roteiro para agora. Avisos conferidos em 27 de dezembro de 2026: leia o do seu governo.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. They cite drone attacks, the risk of foreigners being detained, terrorism, few flights and very limited consular help. International credit cards do not work in the country, and phone and internet service can be cut without notice. Travelling against your government’s advice can void your insurance. Wrangel Island is a closed reserve: every visit requires a permit. The text below describes the place and how trips used to work. It is not an itinerary for now. Advisories checked on 27 December 2026: read your own government’s advice.",
+   "es": "No viaje a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Citan ataques con drones, riesgo de detención de extranjeros, terrorismo, pocos vuelos y ayuda consular muy limitada. Las tarjetas de crédito internacionales no funcionan en el país, y el teléfono móvil e internet pueden cortarse sin aviso. Viajar contra el aviso de su gobierno puede anular el seguro. La isla Wrangel es una reserva cerrada: toda visita requiere autorización. El texto de abajo describe el lugar y cómo funcionaban los viajes. No es un itinerario para ahora. Avisos verificados el 27 de diciembre de 2026: lea el de su gobierno.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Ils citent des attaques de drones, le risque de détention d’étrangers, le terrorisme, le faible nombre de vols et une aide consulaire très limitée. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et le téléphone mobile et Internet peuvent être coupés sans préavis. Voyager contre l’avis de votre gouvernement peut annuler votre assurance. L’île Wrangel est une réserve fermée : toute visite exige une autorisation. Le texte ci-dessous décrit le lieu et le fonctionnement des voyages par le passé. Ce n’est pas un itinéraire pour maintenant. Avis vérifiés le 27 décembre 2026 : lisez celui de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "O título convida a fazer o roteiro.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Roteiros sugeridos",
+   "en": "Suggested itineraries",
+   "es": "Itinerarios sugeridos",
+   "fr": "Itinéraires suggérés"
+  },
+  "depois": {
+   "pt": "As rotas, para conhecer de longe",
+   "en": "The routes, to explore from afar",
+   "es": "Las rutas, para conocer de lejos",
+   "fr": "Les routes, à découvrir de loin"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "Roteiro ensinado sem aviso ao lado.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "A Ilha Wrangel não recebe visitantes por conta própria. Ela aparece em expedições de navio pelo extremo leste da Rússia, sempre com autorização da reserva.",
+   "en": "Wrangel Island does not receive independent visitors. It features on ship expeditions through Russia's far east, always with the reserve's permission.",
+   "es": "La isla Wrangel no recibe visitantes por cuenta propia. Aparece en expediciones en barco por el extremo oriental de Rusia, siempre con autorización de la reserva.",
+   "fr": "L’île Wrangel ne reçoit pas de visiteurs indépendants. Elle figure dans des expéditions en navire à l’extrême est de la Russie, toujours avec l’autorisation de la réserve."
+  },
+  "depois": {
+   "pt": "Não faça estas viagens agora: os avisos pedem para não ir à Rússia. A Ilha Wrangel não recebe visitantes por conta própria. Ela aparece em expedições de navio pelo extremo leste da Rússia, sempre com autorização da reserva.",
+   "en": "Do not make these trips now: the advisories say not to go to Russia. Wrangel Island does not receive independent visitors. It features on ship expeditions through Russia's far east, always with the reserve's permission.",
+   "es": "No haga estos viajes ahora: los avisos piden no ir a Rusia. La isla Wrangel no recibe visitantes por cuenta propia. Aparece en expediciones en barco por el extremo oriental de Rusia, siempre con autorización de la reserva.",
+   "fr": "Ne faites pas ces voyages maintenant : les avis demandent de ne pas aller en Russie. L’île Wrangel ne reçoit pas de visiteurs indépendants. Elle figure dans des expéditions en navire à l’extrême est de la Russie, toujours avec l’autorisation de la réserve."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "Diz só \"vários governos recomendam\".",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "vários governos recomendam não viajar à Rússia",
+   "en": "several governments advise against travel to Russia",
+   "es": "varios gobiernos desaconsejan viajar a Rusia",
+   "fr": "plusieurs gouvernements déconseillent de se rendre en Russie"
+  },
+  "depois": {
+   "pt": "EUA, Reino Unido e Canadá: não viajar à Rússia",
+   "en": "US, UK and Canada: do not travel to Russia",
+   "es": "EE. UU., Reino Unido y Canadá: no viajar a Rusia",
+   "fr": "États-Unis, Royaume-Uni et Canada : ne pas aller en Russie"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "\"Antes de ir\" trata a viagem como normal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Confira o aviso do seu governo antes de ir. Muitos recomendam não viajar à Rússia e não podem prestar ajuda consular normal no país.",
+   "en": "Check your government's advice before you go. Many advise against travel to Russia and cannot provide normal consular help in the country.",
+   "es": "Consulte la recomendación de su gobierno antes de ir. Muchos desaconsejan viajar a Rusia y no pueden prestar ayuda consular normal en el país.",
+   "fr": "Consultez les recommandations de votre gouvernement avant de partir. Beaucoup déconseillent de se rendre en Russie et ne peuvent pas y fournir une assistance consulaire normale."
+  },
+  "depois": {
+   "pt": "Não vá agora. Os Estados Unidos, o Reino Unido e o Canadá pedem para não viajar à Rússia e quase não podem ajudar quem tem problemas no país. Leia o aviso do seu governo.",
+   "en": "Do not go now. The United States, the United Kingdom and Canada say not to travel to Russia, and they can do very little for anyone in trouble there. Read your own government’s advice.",
+   "es": "No vaya ahora. Estados Unidos, el Reino Unido y Canadá piden no viajar a Rusia y casi no pueden ayudar a quien tenga problemas en el país. Lea el aviso de su gobierno.",
+   "fr": "N’y allez pas maintenant. Les États-Unis, le Royaume-Uni et le Canada demandent de ne pas se rendre en Russie et ne peuvent presque rien faire pour une personne en difficulté sur place. Lisez l’avis de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "wrangel-island",
+  "motivo": "Manda levar comunicação por satélite, que a Rússia controla.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html",
+  "antes": {
+   "pt": "Não há hospital nem estrada. Socorro pode levar dias. Leve kit de primeiros socorros e comunicação por satélite.",
+   "en": "There is no hospital and no road. Help can take days. Bring a first-aid kit and satellite communication.",
+   "es": "No hay hospital ni carretera. El socorro puede tardar días. Lleve botiquín de primeros auxilios y comunicación por satélite.",
+   "fr": "Il n’y a ni hôpital ni route. Les secours peuvent mettre des jours à arriver. Emportez une trousse de premiers secours et un moyen de communication par satellite."
+  },
+  "depois": {
+   "pt": "Não há hospital nem estrada. Socorro pode levar dias. Leve kit de primeiros socorros. Não leve telefone por satélite sem confirmar as regras: a Rússia controla esses aparelhos, e só ter um pode ser ilegal.",
+   "en": "There is no hospital and no road. Help can take days. Bring a first-aid kit. Do not bring a satellite phone without checking the rules: Russia controls these devices, and just having one may be illegal.",
+   "es": "No hay hospital ni carretera. El socorro puede tardar días. Lleve botiquín de primeros auxilios. No lleve teléfono por satélite sin confirmar las reglas: Rusia controla estos aparatos, y solo tener uno puede ser ilegal.",
+   "fr": "Il n’y a ni hôpital ni route. Les secours peuvent mettre des jours à arriver. Emportez une trousse de premiers secours. N’emportez pas de téléphone satellite sans vérifier les règles : la Russie contrôle ces appareils, et le simple fait d’en posséder un peut être illégal."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "A página abre como convite e só avisa depois. O aviso vai para a primeira frase.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "O Cabo Chelyuskin é o ponto mais ao norte do continente asiático e de todos os continentes.",
+   "en": "Cape Chelyuskin is the northernmost point of mainland Asia and of any continent.",
+   "es": "El cabo Cheliuskin es el punto más septentrional de Asia continental y de todos los continentes.",
+   "fr": "Le cap Tcheliouskine est le point le plus septentrional du continent asiatique et de tous les continents."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. O Cabo Chelyuskin é o ponto mais ao norte do continente asiático e de todos os continentes.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. Cape Chelyuskin is the northernmost point of mainland Asia and of any continent.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. El cabo Cheliuskin es el punto más septentrional de Asia continental y de todos los continentes.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. Le cap Tcheliouskine est le point le plus septentrional du continent asiatique et de tous les continents."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "Aviso fraco (\"antes de planejar\"), de novembro, sem Canadá, drones nem detenção.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Antes de planejar, confira o aviso de viagem do seu governo. Desde 2022, por causa da guerra na Ucrânia, vários governos, entre eles os dos Estados Unidos e do Reino Unido, recomendam não viajar à Rússia. Cartões de crédito internacionais não funcionam no país, e as regras de entrada podem mudar sem aviso. As informações abaixo descrevem o lugar e foram conferidas em 27 de novembro de 2026.",
+   "en": "Before planning, check your government's travel advice. Since 2022, because of the war in Ukraine, several governments, including those of the United States and the United Kingdom, advise against travel to Russia. International credit cards do not work in the country, and entry rules can change without notice. The information below describes the place and was checked on 27 November 2026.",
+   "es": "Antes de planificar, consulta las recomendaciones de viaje de tu gobierno. Desde 2022, por la guerra en Ucrania, varios gobiernos, entre ellos los de Estados Unidos y el Reino Unido, desaconsejan viajar a Rusia. Las tarjetas de crédito internacionales no funcionan en el país, y las reglas de entrada pueden cambiar sin aviso. La información de abajo describe el lugar y se verificó el 27 de noviembre de 2026.",
+   "fr": "Avant de planifier, consultez les conseils aux voyageurs de votre gouvernement. Depuis 2022, en raison de la guerre en Ukraine, plusieurs gouvernements, dont ceux des États-Unis et du Royaume-Uni, déconseillent de se rendre en Russie. Les cartes de crédit internationales ne fonctionnent pas dans le pays, et les règles d’entrée peuvent changer sans préavis. Les informations ci-dessous décrivent le lieu et ont été vérifiées le 27 novembre 2026."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Eles citam ataques de drones, risco de detenção de estrangeiros, terrorismo, poucos voos e ajuda consular muito limitada. Cartões de crédito internacionais não funcionam no país, e o celular e a internet podem ser cortados sem aviso. Viajar contra o aviso do seu governo pode anular o seguro. O texto abaixo descreve o lugar e como as viagens funcionavam. Não é roteiro para agora. Avisos conferidos em 27 de dezembro de 2026: leia o do seu governo.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. They cite drone attacks, the risk of foreigners being detained, terrorism, few flights and very limited consular help. International credit cards do not work in the country, and phone and internet service can be cut without notice. Travelling against your government’s advice can void your insurance. The text below describes the place and how trips used to work. It is not an itinerary for now. Advisories checked on 27 December 2026: read your own government’s advice.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Citan ataques con drones, riesgo de detención de extranjeros, terrorismo, pocos vuelos y ayuda consular muy limitada. Las tarjetas de crédito internacionales no funcionan en el país, y el teléfono móvil e internet pueden cortarse sin aviso. Viajar contra el aviso de tu gobierno puede anular el seguro. El texto de abajo describe el lugar y cómo funcionaban los viajes. No es un itinerario para ahora. Avisos verificados el 27 de diciembre de 2026: lee el de tu gobierno.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Ils citent des attaques de drones, le risque de détention d’étrangers, le terrorisme, le faible nombre de vols et une aide consulaire très limitée. Les cartes bancaires internationales ne fonctionnent pas dans le pays, et le téléphone mobile et Internet peuvent être coupés sans préavis. Voyager contre l’avis de votre gouvernement peut annuler votre assurance. Le texte ci-dessous décrit le lieu et le fonctionnement des voyages par le passé. Ce n’est pas un itinéraire pour maintenant. Avis vérifiés le 27 décembre 2026 : lisez celui de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "O título convida a fazer o roteiro.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Roteiros sugeridos",
+   "en": "Suggested itineraries",
+   "es": "Itinerarios sugeridos",
+   "fr": "Itinéraires suggérés"
+  },
+  "depois": {
+   "pt": "As rotas, para conhecer de longe",
+   "en": "The routes, to explore from afar",
+   "es": "Las rutas, para conocer de lejos",
+   "fr": "Les routes, à découvrir de loin"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "Roteiro ensinado sem aviso ao lado.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "O cabo raramente é o destino único de uma viagem. Ele aparece como um ponto alto de expedições mais longas pelo Ártico russo.",
+   "en": "The cape is rarely the only goal of a trip. It is a highlight of longer expeditions across the Russian Arctic.",
+   "es": "El cabo rara vez es el único destino de un viaje. Aparece como un punto culminante de expediciones más largas por el Ártico ruso.",
+   "fr": "Le cap est rarement la seule destination d’un voyage. Il apparaît comme un temps fort d’expéditions plus longues dans l’Arctique russe."
+  },
+  "depois": {
+   "pt": "Não faça estas viagens agora: os avisos pedem para não ir à Rússia. O cabo raramente é o destino único de uma viagem. Ele aparece como um ponto alto de expedições mais longas pelo Ártico russo.",
+   "en": "Do not make these trips now: the advisories say not to go to Russia. The cape is rarely the only goal of a trip. It is a highlight of longer expeditions across the Russian Arctic.",
+   "es": "No hagas estos viajes ahora: los avisos piden no ir a Rusia. El cabo rara vez es el único destino de un viaje. Aparece como un punto culminante de expediciones más largas por el Ártico ruso.",
+   "fr": "Ne faites pas ces voyages maintenant : les avis demandent de ne pas aller en Russie. Le cap est rarement la seule destination d’un voyage. Il apparaît comme un temps fort d’expéditions plus longues dans l’Arctique russe."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "Diz só \"vários governos recomendam\".",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "vários governos recomendam não viajar à Rússia",
+   "en": "several governments advise against travel to Russia",
+   "es": "varios gobiernos desaconsejan viajar a Rusia",
+   "fr": "plusieurs gouvernements déconseillent de se rendre en Russie"
+  },
+  "depois": {
+   "pt": "EUA, Reino Unido e Canadá: não viajar à Rússia",
+   "en": "US, UK and Canada: do not travel to Russia",
+   "es": "EE. UU., Reino Unido y Canadá: no viajar a Rusia",
+   "fr": "États-Unis, Royaume-Uni et Canada : ne pas aller en Russie"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "\"Antes de ir\" trata a viagem como normal.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Confira o aviso do seu governo antes de ir. Muitos recomendam não viajar à Rússia e não podem prestar ajuda consular normal no país.",
+   "en": "Check your government's advice before you go. Many advise against travel to Russia and cannot provide normal consular help in the country.",
+   "es": "Consulta las recomendaciones de tu gobierno antes de ir. Muchos desaconsejan viajar a Rusia y no pueden prestar ayuda consular normal en el país.",
+   "fr": "Consultez les recommandations de votre gouvernement avant de partir. Beaucoup déconseillent de se rendre en Russie et ne peuvent pas y fournir une assistance consulaire normale."
+  },
+  "depois": {
+   "pt": "Não vá agora. Os Estados Unidos, o Reino Unido e o Canadá pedem para não viajar à Rússia e quase não podem ajudar quem tem problemas no país. Leia o aviso do seu governo.",
+   "en": "Do not go now. The United States, the United Kingdom and Canada say not to travel to Russia, and they can do very little for anyone in trouble there. Read your own government’s advice.",
+   "es": "No vayas ahora. Estados Unidos, el Reino Unido y Canadá piden no viajar a Rusia y casi no pueden ayudar a quien tenga problemas en el país. Lee el aviso de tu gobierno.",
+   "fr": "N’y allez pas maintenant. Les États-Unis, le Royaume-Uni et le Canada demandent de ne pas se rendre en Russie et ne peuvent presque rien faire pour une personne en difficulté sur place. Lisez l’avis de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "cape-chelyuskin",
+  "motivo": "Manda levar comunicação por satélite, que a Rússia controla.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html",
+  "antes": {
+   "pt": "Não há hospital nem estrada. Socorro pode levar dias. Leve kit de primeiros socorros e comunicação por satélite.",
+   "en": "There is no hospital or road. Help can take days. Bring a first aid kit and satellite communications.",
+   "es": "No hay hospital ni carretera. La ayuda puede tardar días. Lleva un botiquín y comunicación por satélite.",
+   "fr": "Il n’y a ni hôpital ni route. Les secours peuvent mettre des jours à arriver. Emportez une trousse de premiers secours et un moyen de communication par satellite."
+  },
+  "depois": {
+   "pt": "Não há hospital nem estrada. Socorro pode levar dias. Leve kit de primeiros socorros. Não leve telefone por satélite sem confirmar as regras: a Rússia controla esses aparelhos, e só ter um pode ser ilegal.",
+   "en": "There is no hospital or road. Help can take days. Bring a first aid kit. Do not bring a satellite phone without checking the rules: Russia controls these devices, and just having one may be illegal.",
+   "es": "No hay hospital ni carretera. La ayuda puede tardar días. Lleva un botiquín. No lleves teléfono por satélite sin confirmar las reglas: Rusia controla estos aparatos, y solo tener uno puede ser ilegal.",
+   "fr": "Il n’y a ni hôpital ni route. Les secours peuvent mettre des jours à arriver. Emportez une trousse de premiers secours. N’emportez pas de téléphone satellite sans vérifier les règles : la Russie contrôle ces appareils, et le simple fait d’en posséder un peut être illégal."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "\"A viagem pede cautela\" é mais fraco que o aviso, que é de não viajar. Mesma frase de Altai e Putorana.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "A natureza está aberta; a viagem é que pede cautela.",
+   "en": "Nature is open; it is the trip that calls for caution.",
+   "es": "La naturaleza está abierta; es el viaje el que pide cautela.",
+   "fr": "La nature est ouverte ; c’est le voyage qui demande de la prudence."
+  },
+  "depois": {
+   "pt": "Não viaje para Kamchatka agora.",
+   "en": "Do not travel to Kamchatka now.",
+   "es": "No viaje a Kamchatka ahora.",
+   "fr": "Ne vous rendez pas au Kamtchatka en ce moment."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "\"A viagem pede cautela\" é mais fraco que o aviso, que é de não viajar. Mesma frase de Altai e Putorana.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "A ilha está aberta; a viagem à Rússia é que pede cautela.",
+   "en": "The island is open; it is travel to Russia that calls for caution.",
+   "es": "La isla está abierta; es el viaje a Rusia el que pide cautela.",
+   "fr": "L’île est ouverte ; c’est le voyage en Russie qui demande de la prudence."
+  },
+  "depois": {
+   "pt": "Não viaje para Kizhi, na Rússia, agora.",
+   "en": "Do not travel to Kizhi, in Russia, now.",
+   "es": "No viaje a Kizhi, en Rusia, ahora.",
+   "fr": "Ne vous rendez pas à Kiji, en Russie, en ce moment."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "\"A viagem pede cautela\" é mais fraco que o aviso, que é de não viajar. Mesma frase de Altai e Putorana.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "O lugar é tranquilo; a viagem à Rússia é que pede cautela.",
+   "en": "The place is peaceful; it is travel to Russia that calls for caution.",
+   "es": "El lugar es tranquilo; es el viaje a Rusia el que pide cautela.",
+   "fr": "Le lieu est paisible ; c’est le voyage en Russie qui demande de la prudence."
+  },
+  "depois": {
+   "pt": "Não viaje para os Pilares de Lena, na Rússia, agora.",
+   "en": "Do not travel to the Lena Pillars, in Russia, now.",
+   "es": "No viaje a los Pilares del Lena, en Rusia, ahora.",
+   "fr": "Ne vous rendez pas aux colonnes de la Lena, en Russie, en ce moment."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Até a conferência da WAS, em 21 de dezembro de 2026",
+   "en": "When WAS checked on 21 December 2026",
+   "es": "En la verificación de la WAS, el 21 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Até a conferência da WAS, em 27 de dezembro de 2026",
+   "en": "When WAS checked on 27 December 2026",
+   "es": "En la verificación de la WAS, el 27 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 21 December 2026",
+   "es": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Avisos conferidos pela WAS em 27 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 27 December 2026",
+   "es": "Avisos verificados por la WAS el 27 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "O aviso do Canadá é de 19/11, não de 2/11.",
+  "fonte": "https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+   "en": "(updated 2/11/2026), checked on 21/12/2026",
+   "es": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 2/11/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 19/11/2026), consultado em 27/12/2026",
+   "en": "(updated 19/11/2026), checked on 27/12/2026",
+   "es": "(actualizado el 19/11/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "nível 4 (29/12/2025), consultado em 21/12/2026",
+   "en": "level 4 (29/12/2025), checked on 21/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "nível 4 (29/12/2025), consultado em 27/12/2026",
+   "en": "level 4 (29/12/2025), checked on 27/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 27/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+   "en": "(updated 1/12/2026), checked on 21/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 1/12/2026), consultado em 27/12/2026",
+   "en": "(updated 1/12/2026), checked on 27/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Até a conferência da WAS, em 21 de dezembro de 2026",
+   "en": "When WAS checked on 21 December 2026",
+   "es": "En la verificación de la WAS, el 21 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Até a conferência da WAS, em 27 de dezembro de 2026",
+   "en": "When WAS checked on 27 December 2026",
+   "es": "En la verificación de la WAS, el 27 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 21 December 2026",
+   "es": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Avisos conferidos pela WAS em 27 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 27 December 2026",
+   "es": "Avisos verificados por la WAS el 27 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "motivo": "O aviso do Canadá é de 19/11, não de 2/11.",
+  "fonte": "https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+   "en": "(updated 2/11/2026), checked on 21/12/2026",
+   "es": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 2/11/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 19/11/2026), consultado em 27/12/2026",
+   "en": "(updated 19/11/2026), checked on 27/12/2026",
+   "es": "(actualizado el 19/11/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "nível 4 (29/12/2025), consultado em 21/12/2026",
+   "en": "level 4 (29/12/2025), checked on 21/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "nível 4 (29/12/2025), consultado em 27/12/2026",
+   "en": "level 4 (29/12/2025), checked on 27/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 27/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "altai-mountains-belukha",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+   "en": "(updated 1/12/2026), checked on 21/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 1/12/2026), consultado em 27/12/2026",
+   "en": "(updated 1/12/2026), checked on 27/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Até a conferência da WAS, em 21 de dezembro de 2026",
+   "en": "When WAS checked on 21 December 2026",
+   "es": "En la verificación de la WAS, el 21 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Até a conferência da WAS, em 27 de dezembro de 2026",
+   "en": "When WAS checked on 27 December 2026",
+   "es": "En la verificación de la WAS, el 27 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 21 December 2026",
+   "es": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Avisos conferidos pela WAS em 27 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 27 December 2026",
+   "es": "Avisos verificados por la WAS el 27 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "O aviso do Canadá é de 19/11, não de 2/11.",
+  "fonte": "https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+   "en": "(updated 2/11/2026), checked on 21/12/2026",
+   "es": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 2/11/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 19/11/2026), consultado em 27/12/2026",
+   "en": "(updated 19/11/2026), checked on 27/12/2026",
+   "es": "(actualizado el 19/11/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "nível 4 (29/12/2025), consultado em 21/12/2026",
+   "en": "level 4 (29/12/2025), checked on 21/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "nível 4 (29/12/2025), consultado em 27/12/2026",
+   "en": "level 4 (29/12/2025), checked on 27/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 27/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+   "en": "(updated 1/12/2026), checked on 21/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 1/12/2026), consultado em 27/12/2026",
+   "en": "(updated 1/12/2026), checked on 27/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Até a conferência da WAS, em 21 de dezembro de 2026",
+   "en": "When WAS checked on 21 December 2026",
+   "es": "En la verificación de la WAS, el 21 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Até a conferência da WAS, em 27 de dezembro de 2026",
+   "en": "When WAS checked on 27 December 2026",
+   "es": "En la verificación de la WAS, el 27 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 21 December 2026",
+   "es": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Avisos conferidos pela WAS em 27 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 27 December 2026",
+   "es": "Avisos verificados por la WAS el 27 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "O aviso do Canadá é de 19/11, não de 2/11.",
+  "fonte": "https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+   "en": "(updated 2/11/2026), checked on 21/12/2026",
+   "es": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 2/11/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 19/11/2026), consultado em 27/12/2026",
+   "en": "(updated 19/11/2026), checked on 27/12/2026",
+   "es": "(actualizado el 19/11/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "nível 4 (29/12/2025), consultado em 21/12/2026",
+   "en": "level 4 (29/12/2025), checked on 21/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "nível 4 (29/12/2025), consultado em 27/12/2026",
+   "en": "level 4 (29/12/2025), checked on 27/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 27/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+   "en": "(updated 1/12/2026), checked on 21/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 1/12/2026), consultado em 27/12/2026",
+   "en": "(updated 1/12/2026), checked on 27/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "putorana-plateau",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Até a conferência da WAS, em 21 de dezembro de 2026",
+   "en": "When WAS checked on 21 December 2026",
+   "es": "En la verificación de la WAS, el 21 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Até a conferência da WAS, em 27 de dezembro de 2026",
+   "en": "When WAS checked on 27 December 2026",
+   "es": "En la verificación de la WAS, el 27 de diciembre de 2026",
+   "fr": "Lors de la vérification de la WAS, le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "putorana-plateau",
+  "motivo": "Avisos relidos em 27/12: nada mudou no nível. Só a data.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Avisos conferidos pela WAS em 21 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 21 December 2026",
+   "es": "Avisos verificados por la WAS el 21 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 21 décembre 2026"
+  },
+  "depois": {
+   "pt": "Avisos conferidos pela WAS em 27 de dezembro de 2026",
+   "en": "Advisories checked by WAS on 27 December 2026",
+   "es": "Avisos verificados por la WAS el 27 de diciembre de 2026",
+   "fr": "Avis vérifiés par la WAS le 27 décembre 2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "putorana-plateau",
+  "motivo": "O aviso do Canadá é de 19/11, não de 2/11.",
+  "fonte": "https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 2/11/2026), consultado em 21/12/2026",
+   "en": "(updated 2/11/2026), checked on 21/12/2026",
+   "es": "(actualizado el 2/11/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 2/11/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 19/11/2026), consultado em 27/12/2026",
+   "en": "(updated 19/11/2026), checked on 27/12/2026",
+   "es": "(actualizado el 19/11/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 19/11/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "putorana-plateau",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "nível 4 (29/12/2025), consultado em 21/12/2026",
+   "en": "level 4 (29/12/2025), checked on 21/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 21/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "nível 4 (29/12/2025), consultado em 27/12/2026",
+   "en": "level 4 (29/12/2025), checked on 27/12/2026",
+   "es": "nivel 4 (29/12/2025), consultado el 27/12/2026",
+   "fr": "niveau 4 (29/12/2025), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "putorana-plateau",
+  "motivo": "Data da consulta.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "(atualizado em 1/12/2026), consultado em 21/12/2026",
+   "en": "(updated 1/12/2026), checked on 21/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 21/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 21/12/2026"
+  },
+  "depois": {
+   "pt": "(atualizado em 1/12/2026), consultado em 27/12/2026",
+   "en": "(updated 1/12/2026), checked on 27/12/2026",
+   "es": "(actualizado el 1/12/2026), consultado el 27/12/2026",
+   "fr": "(mis à jour le 1/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lake-baikal",
+  "motivo": "O alerta cita só os EUA e termina em \"antes de planejar a viagem\". Faltam Reino Unido, Canadá e o \"não viaje\".",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "⚠ Alerta de viagem. A Rússia está em guerra com a Ucrânia desde 2022. O governo dos EUA pede que seus cidadãos não viajem ao país (nível 4, o mais alto), por riscos como detenção arbitrária e terrorismo, e cartões emitidos fora da Rússia não funcionam lá por causa das sanções. O Baikal fica a milhares de quilômetros da frente, mas confira o aviso do seu governo antes de planejar a viagem.",
+   "en": "⚠ Travel alert. Russia has been at war with Ukraine since 2022. The U.S. government tells its citizens not to travel there (Level 4, the highest), citing risks such as wrongful detention and terrorism, and cards issued outside Russia do not work there because of sanctions. Baikal is thousands of kilometres from the front, but check your own government’s advice before planning a trip.",
+   "es": "⚠ Alerta de viaje. Rusia está en guerra con Ucrania desde 2022. El gobierno de EE. UU. pide a sus ciudadanos que no viajen al país (nivel 4, el más alto), por riesgos como detenciones arbitrarias y terrorismo, y las tarjetas emitidas fuera de Rusia no funcionan allí por las sanciones. El Baikal está a miles de kilómetros del frente, pero consulte el aviso de su gobierno antes de planear el viaje.",
+   "fr": "⚠ Alerte voyage. La Russie est en guerre avec l’Ukraine depuis 2022. Le gouvernement des États-Unis demande à ses citoyens de ne pas s’y rendre (niveau 4, le plus élevé), en raison de risques comme la détention arbitraire et le terrorisme, et les cartes émises hors de Russie n’y fonctionnent pas à cause des sanctions. Le Baïkal est à des milliers de kilomètres du front, mais consultez les conseils de votre gouvernement avant de préparer le voyage."
+  },
+  "depois": {
+   "pt": "⚠ Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Eles citam os efeitos da guerra com a Ucrânia, com ataques de drones, o risco de detenção de estrangeiros, o terrorismo e a ajuda consular muito limitada. Cartões emitidos fora da Rússia não funcionam lá por causa das sanções. O Baikal fica a milhares de quilômetros da frente, mas os avisos valem para o país inteiro. Leia o do seu governo.",
+   "en": "⚠ Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. They cite the effects of the war with Ukraine, including drone attacks, the risk of foreigners being detained, terrorism and very limited consular help. Cards issued outside Russia do not work there because of sanctions. Baikal is thousands of kilometres from the front, but the advisories cover the whole country. Read your own government’s advice.",
+   "es": "⚠ No viaje a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Citan los efectos de la guerra con Ucrania, con ataques de drones, el riesgo de detención de extranjeros, el terrorismo y una ayuda consular muy limitada. Las tarjetas emitidas fuera de Rusia no funcionan allí por las sanciones. El Baikal está a miles de kilómetros del frente, pero los avisos valen para todo el país. Lea el de su gobierno.",
+   "fr": "⚠ Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Ils citent les effets de la guerre avec l’Ukraine, avec des attaques de drones, le risque de détention d’étrangers, le terrorisme et une aide consulaire très limitée. Les cartes émises hors de Russie n’y fonctionnent pas à cause des sanctions. Le Baïkal est à des milliers de kilomètres du front, mais les avis valent pour tout le pays. Lisez celui de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lake-baikal",
+  "motivo": "O guia se oferece para ajudar a planejar a viagem.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Este guia conta o recorde e mostra o que fazer no verão e no gelo, quando ir, como chegar e os cuidados de uma viagem à Rússia hoje.",
+   "en": "This guide covers the record and shows what to do in summer and on the ice, when to go, how to get there and what to keep in mind about travel to Russia today.",
+   "es": "Esta guía cuenta el récord y muestra qué hacer en verano y sobre el hielo, cuándo ir, cómo llegar y qué tener en cuenta al viajar hoy a Rusia.",
+   "fr": "Ce guide raconte le record et montre que faire en été et sur la glace, quand partir, comment y aller et ce qu’il faut savoir d’un voyage en Russie aujourd’hui."
+  },
+  "depois": {
+   "pt": "Este guia conta o recorde e como é o lago no verão e no gelo, para conhecer de longe. Não é um convite para ir agora.",
+   "en": "This guide covers the record and what the lake is like in summer and under ice, to explore from afar. It is not an invitation to go now.",
+   "es": "Esta guía cuenta el récord y cómo es el lago en verano y con hielo, para conocerlo de lejos. No es una invitación a ir ahora.",
+   "fr": "Ce guide raconte le record et décrit le lac en été et sous la glace, pour le découvrir de loin. Ce n’est pas une invitation à y aller maintenant."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lake-baikal",
+  "motivo": "Ensina a pagar uma viagem que os avisos pedem para não fazer.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Planeje como vai pagar antes de ir.",
+   "en": "Plan how you will pay before you go.",
+   "es": "Planee cómo pagará antes de ir.",
+   "fr": "Prévoyez comment payer avant de partir."
+  },
+  "depois": {
+   "pt": "Com os avisos de hoje, a WAS não recomenda organizar esta viagem.",
+   "en": "Given today’s advisories, WAS does not recommend organising this trip.",
+   "es": "Con los avisos de hoy, la WAS no recomienda organizar este viaje.",
+   "fr": "Vu les avis actuels, la WAS ne recommande pas d’organiser ce voyage."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lake-baikal",
+  "motivo": "A seção de segurança deve dizer \"não viaje\" com todas as letras.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "Siga o alerta do início desta página e o aviso do seu governo.",
+   "en": "Follow the alert at the top of this page and your government’s advice.",
+   "es": "Siga la alerta del inicio de esta página y el aviso de su gobierno.",
+   "fr": "Suivez l’alerte en haut de cette page et les conseils de votre gouvernement."
+  },
+  "depois": {
+   "pt": "Não viaje agora: é o que pedem os Estados Unidos, o Reino Unido e o Canadá. Leia o aviso do seu governo.",
+   "en": "Do not travel now: that is what the United States, the United Kingdom and Canada say. Read your own government’s advice.",
+   "es": "No viaje ahora: es lo que piden Estados Unidos, el Reino Unido y Canadá. Lea el aviso de su gobierno.",
+   "fr": "Ne partez pas maintenant : c’est ce que demandent les États-Unis, le Royaume-Uni et le Canada. Lisez l’avis de votre gouvernement."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "volunteer-point",
+  "motivo": "Falta o aviso oficial: ainda há munição de 1982, às vezes nas praias, e o que fazer.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/falkland-islands/safety-and-security",
+  "antes": {
+   "pt": "As ilhas foram declaradas livres de minas terrestres em 14 de novembro de 2020; mesmo assim, não mexa em objetos estranhos trazidos pelo mar.",
+   "en": "The islands were declared free of landmines on 14 November 2020; even so, do not handle strange objects washed up by the sea.",
+   "es": "Las islas fueron declaradas libres de minas terrestres el 14 de noviembre de 2020; aun así, no toque objetos extraños traídos por el mar.",
+   "fr": "Les îles ont été déclarées libres de mines terrestres le 14 novembre 2020 ; ne manipulez pas pour autant les objets étranges rejetés par la mer."
+  },
+  "depois": {
+   "pt": "As ilhas foram declaradas livres de minas terrestres em 14 de novembro de 2020. Mesmo assim, ainda pode haver munição da guerra de 1982, às vezes nas praias. Não toque nem chegue perto de objeto suspeito: afaste-se, marque o lugar se for seguro e ligue 999 de longe.",
+   "en": "The islands were declared free of landmines on 14 November 2020. Even so, unexploded weapons from the 1982 war can still turn up, sometimes on beaches. Do not touch or go near a suspicious object: move away, mark the spot if it is safe, and call 999 from a safe distance.",
+   "es": "Las islas fueron declaradas libres de minas terrestres el 14 de noviembre de 2020. Aun así, todavía puede haber munición de la guerra de 1982, a veces en las playas. No toque ni se acerque a un objeto sospechoso: aléjese, marque el lugar si es seguro y llame al 999 desde lejos.",
+   "fr": "Les îles ont été déclarées libres de mines terrestres le 14 novembre 2020. Il peut pourtant rester des munitions de la guerre de 1982, parfois sur les plages. Ne touchez pas un objet suspect et ne vous en approchez pas : éloignez-vous, marquez l’endroit si c’est sans danger et appelez le 999 à bonne distance."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "grytviken",
+  "motivo": "Faltam a munição de 1982 e as estruturas perigosas da própria Grytviken.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/safety-and-security ; https://gov.gs/wp-content/uploads/2025/11/GRY01-Grytviken.pdf",
+  "antes": {
+   "pt": "É proibido entrar ou chegar a menos de 200 m das outras estações baleeiras abandonadas sem autorização.",
+   "en": "Entering or approaching within 200 m of the other abandoned whaling stations is prohibited without authorisation.",
+   "es": "Está prohibido entrar o acercarse a menos de 200 m de las otras estaciones balleneras abandonadas sin autorización.",
+   "fr": "Il est interdit d’entrer dans les autres stations baleinières abandonnées ou de s’en approcher à moins de 200 m sans autorisation."
+  },
+  "depois": {
+   "pt": "É proibido entrar ou chegar a menos de 200 m das outras estações baleeiras abandonadas sem autorização. Em Grytviken, não use o píer Harpon, em frente ao museu, não suba nos navios encalhados e fique longe dos tanques de óleo quando houver vento forte. Pode haver munição da guerra de 1982 e de treinos militares: não toque nem chegue perto, marque o lugar se for seguro e avise o representante do governo (Government Officer), em King Edward Point.",
+   "en": "Entering or approaching within 200 m of the other abandoned whaling stations is prohibited without authorisation. At Grytviken, do not use the Harpon jetty in front of the museum, do not climb on the wrecked ships, and keep away from the oil tanks in high winds. There may be ordnance left from the 1982 war and from military training: do not touch it or go near it, mark the spot if it is safe, and tell the Government Officer at King Edward Point.",
+   "es": "Está prohibido entrar o acercarse a menos de 200 m de las otras estaciones balleneras abandonadas sin autorización. En Grytviken, no use el muelle Harpon, frente al museo, no suba a los barcos varados y aléjese de los tanques de aceite con viento fuerte. Puede haber munición de la guerra de 1982 y de entrenamientos militares: no la toque ni se acerque, marque el lugar si es seguro y avise al representante del gobierno (Government Officer), en King Edward Point.",
+   "fr": "Il est interdit d’entrer dans les autres stations baleinières abandonnées ou de s’en approcher à moins de 200 m sans autorisation. À Grytviken, n’utilisez pas la jetée Harpon, devant le musée, ne montez pas sur les navires échoués et restez loin des cuves d’huile par vent fort. Il peut rester des munitions de la guerre de 1982 et d’exercices militaires : n’y touchez pas et ne vous en approchez pas, marquez l’endroit si c’est sans danger et prévenez le représentant du gouvernement (Government Officer), à King Edward Point."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "bwindi-mountain-gorillas",
+  "motivo": "O Reino Unido atualizou a página em 23/12. O conselho sobre Bwindi não mudou.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda ; https://www.gov.uk/foreign-travel-advice/uganda/regional-risks",
+  "antes": {
+   "pt": "(6 de novembro de 2026)",
+   "en": "(6 November 2026)",
+   "es": "(6 de noviembre de 2026)",
+   "fr": "(6 novembre 2026)"
+  },
+  "depois": {
+   "pt": "(23 de dezembro de 2026)",
+   "en": "(23 December 2026)",
+   "es": "(23 de diciembre de 2026)",
+   "fr": "(23 décembre 2026)"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "bwindi-mountain-gorillas",
+  "motivo": "Data da fonte.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda ; https://www.gov.uk/foreign-travel-advice/uganda/regional-risks",
+  "antes": {
+   "pt": "(06/11/2026), consultado em 23/12/2026",
+   "en": "(06/11/2026), checked on 23/12/2026",
+   "es": "(06/11/2026), consultado el 23/12/2026",
+   "fr": "(06/11/2026), consulté le 23/12/2026"
+  },
+  "depois": {
+   "pt": "(23/12/2026), consultado em 27/12/2026",
+   "en": "(23/12/2026), checked on 27/12/2026",
+   "es": "(23/12/2026), consultado el 27/12/2026",
+   "fr": "(23/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "bwindi-mountain-gorillas",
+  "motivo": "Falta a declaração de saúde, obrigatória por causa do ebola. A página de Rwenzori já cita.",
+  "fonte": "https://poes.health.go.ug/declare ; https://visasnews.com/en/uganda-requires-online-health-declaration-before-arrival-amid-ebola-concerns/ (imprensa que cita o ministério: 72 horas, por ar, terra ou água) ; https://caa.go.ug/s04-26-bundibugyo-ebola-virus-disease-buevd-health-measures-for-entebbe-international-airport/",
+  "antes": {
+   "pt": "Brasileiros precisam de visto eletrônico de Uganda.",
+   "en": "Brazilian citizens need a Ugandan e-visa.",
+   "es": "Los ciudadanos brasileños necesitan visado electrónico de Uganda.",
+   "fr": "Les Brésiliens ont besoin d’un visa électronique ougandais."
+  },
+  "depois": {
+   "pt": "Brasileiros precisam de visto eletrônico de Uganda. Por causa do ebola, Uganda também exige de todos, por ar ou por terra, uma declaração de saúde pela internet, nas 72 horas antes da chegada, em poes.health.go.ug. O site tem outra para a saída, que a aviação civil também pede em Entebbe: preencha as duas se for sair por lá e confirme com a companhia aérea.",
+   "en": "Brazilian citizens need a Ugandan e-visa. Because of Ebola, Uganda also requires everyone, by air or by land, to complete an online health declaration during the 72 hours before arrival, at poes.health.go.ug. The site has another one for departure, which the civil aviation authority also asks for at Entebbe: fill in both if you leave from there, and check with your airline.",
+   "es": "Los ciudadanos brasileños necesitan visado electrónico de Uganda. Por el ébola, Uganda también exige a todos, por aire o por tierra, una declaración de salud por internet, en las 72 horas antes de la llegada, en poes.health.go.ug. El sitio tiene otra para la salida, que la aviación civil también pide en Entebbe: rellena las dos si sales por allí y confirma con tu aerolínea.",
+   "fr": "Les Brésiliens ont besoin d’un visa électronique ougandais. À cause d’Ebola, l’Ouganda exige aussi de tous, par avion ou par la route, une déclaration de santé en ligne, dans les 72 heures avant l’arrivée, sur poes.health.go.ug. Le site en propose une autre pour le départ, que l’aviation civile demande aussi à Entebbe : remplissez les deux si vous repartez de là et vérifiez auprès de votre compagnie aérienne."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "bwindi-mountain-gorillas",
+  "motivo": "Falta o telefone de emergência.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda/health",
+  "antes": {
+   "pt": "Converse com um médico de viagem antes de ir.",
+   "en": "Talk to a travel doctor before you go.",
+   "es": "Consulta con un médico de viajes antes de ir.",
+   "fr": "Consultez un médecin du voyage avant de partir."
+  },
+  "depois": {
+   "pt": "Converse com um médico de viagem antes de ir. Em emergência, ligue 999. Fora de Kampala, o socorro médico é limitado.",
+   "en": "Talk to a travel doctor before you go. In an emergency, call 999. Outside Kampala, medical help is limited.",
+   "es": "Consulta con un médico de viajes antes de ir. En una emergencia, llama al 999. Fuera de Kampala, la atención médica es limitada.",
+   "fr": "Consultez un médecin du voyage avant de partir. En cas d’urgence, appelez le 999. Hors de Kampala, les secours médicaux sont limités."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "O Reino Unido atualizou a página em 23/12. O conselho não mudou.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda ; https://www.gov.uk/foreign-travel-advice/uganda/regional-risks",
+  "antes": {
+   "pt": "A página, de 6 de novembro de 2026,",
+   "en": "Its page, dated 6 November 2026,",
+   "es": "Su página, del 6 de noviembre de 2026,",
+   "fr": "Sa page, du 6 novembre 2026,"
+  },
+  "depois": {
+   "pt": "A página, de 23 de dezembro de 2026,",
+   "en": "Its page, dated 23 December 2026,",
+   "es": "Su página, del 23 de diciembre de 2026,",
+   "fr": "Sa page, du 23 décembre 2026,"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "Data da fonte.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda ; https://www.gov.uk/foreign-travel-advice/uganda/regional-risks",
+  "antes": {
+   "pt": "não desaconselha a área; alerta para o ADF (6/11/2026)",
+   "en": "does not advise against the area; warns about the ADF (6/11/2026)",
+   "es": "no desaconseja la zona; alerta sobre el ADF (6/11/2026)",
+   "fr": "ne déconseille pas la zone ; alerte sur les ADF (6/11/2026)"
+  },
+  "depois": {
+   "pt": "não desaconselha a área; alerta para o ADF (23/12/2026)",
+   "en": "does not advise against the area; warns about the ADF (23/12/2026)",
+   "es": "no desaconseja la zona; alerta sobre el ADF (23/12/2026)",
+   "fr": "ne déconseille pas la zone ; alerte sur les ADF (23/12/2026)"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "Data da fonte.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/uganda ; https://www.gov.uk/foreign-travel-advice/uganda/regional-risks",
+  "antes": {
+   "pt": "(06/11/2026), consultado em 23/12/2026",
+   "en": "(06/11/2026), checked on 23/12/2026",
+   "es": "(06/11/2026), consultado el 23/12/2026",
+   "fr": "(06/11/2026), consulté le 23/12/2026"
+  },
+  "depois": {
+   "pt": "(23/12/2026), consultado em 27/12/2026",
+   "en": "(23/12/2026), checked on 27/12/2026",
+   "es": "(23/12/2026), consultado el 27/12/2026",
+   "fr": "(23/12/2026), consulté le 27/12/2026"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "Números do Congo subiram.",
+  "fonte": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+  "antes": {
+   "pt": "13.392 casos confirmados e 6.710 mortes até 15 de dezembro",
+   "en": "13,392 confirmed cases and 6,710 deaths up to 15 December",
+   "es": "13.392 casos confirmados y 6710 muertes hasta el 15 de diciembre",
+   "fr": "13 392 cas confirmés et 6 710 morts au 15 décembre"
+  },
+  "depois": {
+   "pt": "mais de 13.700 casos confirmados e 6.900 mortes até 22 de dezembro",
+   "en": "more than 13,700 confirmed cases and 6,900 deaths up to 22 December",
+   "es": "más de 13.700 casos confirmados y 6900 muertes hasta el 22 de diciembre",
+   "fr": "plus de 13 700 cas confirmés et 6 900 morts au 22 décembre"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "Fonte dos números novos. Trocar também o link para https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+  "fonte": "https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda",
+  "antes": {
+   "pt": "ECDC: situação do ebola no Congo (17/12/2026)",
+   "en": "ECDC: Ebola situation in the Congo (17/12/2026)",
+   "es": "ECDC: situación del ébola en el Congo (17/12/2026)",
+   "fr": "ECDC : situation d’Ebola au Congo (17/12/2026)"
+  },
+  "depois": {
+   "pt": "ECDC: situação do ebola no Congo (23/12/2026)",
+   "en": "ECDC: Ebola situation in the Congo (23/12/2026)",
+   "es": "ECDC: situación del ébola en el Congo (23/12/2026)",
+   "fr": "ECDC : situation d’Ebola au Congo (23/12/2026)"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "rwenzori-mountains",
+  "motivo": "A aviação civil de Uganda pede o formulário na chegada e na saída, e o site oficial tem os dois.",
+  "fonte": "https://poes.health.go.ug/declare ; https://caa.go.ug/s04-26-bundibugyo-ebola-virus-disease-buevd-health-measures-for-entebbe-international-airport/",
+  "antes": {
+   "pt": "Em novembro, o governo reforçou a exigência antes do embarque: pergunte à companhia aérea se vale também na saída.",
+   "en": "In November the government tightened the requirement before boarding: ask your airline whether it also applies when you leave.",
+   "es": "En noviembre, el gobierno reforzó la exigencia antes del embarque: pregunta a tu aerolínea si también vale a la salida.",
+   "fr": "En novembre, le gouvernement a renforcé cette exigence avant l’embarquement : demandez à votre compagnie si elle vaut aussi au départ."
+  },
+  "depois": {
+   "pt": "Em novembro, o governo reforçou a exigência antes do embarque. O endereço é poes.health.go.ug. O site tem outro formulário para a saída, que a aviação civil também pede em Entebbe: preencha os dois e confirme com a companhia aérea.",
+   "en": "In November the government tightened the requirement before boarding. The address is poes.health.go.ug. The site has another form for departure, which the civil aviation authority also asks for at Entebbe: fill in both and check with your airline.",
+   "es": "En noviembre, el gobierno reforzó la exigencia antes del embarque. La dirección es poes.health.go.ug. El sitio tiene otro formulario para la salida, que la aviación civil también pide en Entebbe: rellena los dos y confirma con tu aerolínea.",
+   "fr": "En novembre, le gouvernement a renforcé cette exigence avant l’embarquement. L’adresse est poes.health.go.ug. Le site propose un autre formulaire pour le départ, que l’aviation civile demande aussi à Entebbe : remplissez les deux et vérifiez auprès de votre compagnie."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "volcanoes-national-park",
+  "motivo": "Os avisos só aparecem no fim da seção de segurança, depois de \"reserve\". Aponta para eles no começo.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html ; https://rbc.gov.rw/info-note-for-travelers",
+  "antes": {
+   "pt": "Este guia explica o que fazer, quando ir, como chegar, as permissões e os cuidados.",
+   "en": "This guide explains what to do, when to go, how to get there, the permits and the precautions.",
+   "es": "Esta guía explica qué hacer, cuándo ir, cómo llegar, los permisos y las precauciones.",
+   "fr": "Ce guide explique que faire, quand partir, comment s’y rendre, les permis et les précautions."
+  },
+  "depois": {
+   "pt": "Este guia explica o que fazer, quando ir, como chegar, as permissões e os cuidados. Antes de reservar, leia os avisos em Segurança: os Estados Unidos pedem para reconsiderar a viagem a Ruanda (nível 3), e há regra de entrada por causa do ebola no Congo.",
+   "en": "This guide explains what to do, when to go, how to get there, the permits and the precautions. Before you book, read the official advice under Safety: the United States says to reconsider travel to Rwanda (level 3), and there is an entry rule because of Ebola in the Congo.",
+   "es": "Esta guía explica qué hacer, cuándo ir, cómo llegar, los permisos y las precauciones. Antes de reservar, lea los avisos en Seguridad: Estados Unidos pide reconsiderar el viaje a Ruanda (nivel 3), y hay una norma de entrada por el ébola en el Congo.",
+   "fr": "Ce guide explique que faire, quand partir, comment s’y rendre, les permis et les précautions. Avant de réserver, lisez les avis dans la partie Sécurité : les États-Unis recommandent de reconsidérer tout voyage au Rwanda (niveau 3), et une règle d’entrée s’applique à cause d’Ebola au Congo."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "hunza-valley",
+  "motivo": "A data de 27/12 vence hoje. A frase nova não vence.",
+  "fonte": "https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27 (imprensa que cita o PMD; o site do PMD só veio em cópia velha)",
+  "antes": {
+   "pt": "O serviço de meteorologia do Paquistão (PMD) avisou de neve até 27 de dezembro, com risco de deslizamento e avalanche na região, e pediu para evitar viagens desnecessárias. Veja a previsão,",
+   "en": "Pakistan’s weather service (PMD) warned of snow until 27 December, with a risk of landslides and avalanches in the region, and asked people to avoid unnecessary travel. Check the forecast,",
+   "es": "El servicio meteorológico de Pakistán (PMD) avisó de nieve hasta el 27 de diciembre, con riesgo de desprendimientos y aludes en la región, y pidió evitar viajes innecesarios. Mira el pronóstico,",
+   "fr": "Le service météo du Pakistan (PMD) a annoncé de la neige jusqu’au 27 décembre, avec un risque de glissement et d’avalanche dans la région, et a demandé d’éviter les déplacements inutiles. Consultez les prévisions,"
+  },
+  "depois": {
+   "pt": "No fim de dezembro, o serviço de meteorologia do Paquistão (PMD) avisou de neve na região, com risco de deslizamento e avalanche, e pediu para evitar viagens desnecessárias. Isso pode se repetir durante todo o inverno. Veja a previsão no dia,",
+   "en": "In late December, Pakistan’s weather service (PMD) warned of snow in the region, with a risk of landslides and avalanches, and asked people to avoid unnecessary travel. This can happen again at any time in winter. Check the forecast on the day,",
+   "es": "A finales de diciembre, el servicio meteorológico de Pakistán (PMD) avisó de nieve en la región, con riesgo de desprendimientos y aludes, y pidió evitar viajes innecesarios. Puede repetirse durante todo el invierno. Mira el pronóstico ese mismo día,",
+   "fr": "Fin décembre, le service météo du Pakistan (PMD) a annoncé de la neige dans la région, avec un risque de glissement et d’avalanche, et a demandé d’éviter les déplacements inutiles. Cela peut se reproduire tout l’hiver. Consultez les prévisions le jour même,"
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "hunza-valley",
+  "motivo": "Falta o risco de deslizamento nos outros trechos, inclusive em Hunza.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks",
+  "antes": {
+   "pt": "Não use esse trecho, nem de ônibus noturno.",
+   "en": "Do not use this stretch, not even on a night bus.",
+   "es": "No uses ese tramo, ni en autobús nocturno.",
+   "fr": "N’empruntez pas ce tronçon, pas même en bus de nuit."
+  },
+  "depois": {
+   "pt": "Não use esse trecho, nem de ônibus noturno. O Reino Unido avisa que já houve deslizamentos também em todos os outros trechos ao norte de Battagram, até a fronteira com a China, e pede para não viajar à noite.",
+   "en": "Do not use this stretch, not even on a night bus. The United Kingdom warns that landslides have also hit every other section north of Battagram, up to the Chinese border, and says to avoid travelling at night.",
+   "es": "No uses ese tramo, ni en autobús nocturno. El Reino Unido avisa de que también ha habido desprendimientos en todos los demás tramos al norte de Battagram, hasta la frontera con China, y pide no viajar de noche.",
+   "fr": "N’empruntez pas ce tronçon, pas même en bus de nuit. Le Royaume-Uni prévient que des glissements ont aussi touché tous les autres tronçons au nord de Battagram, jusqu’à la frontière chinoise, et conseille de ne pas rouler de nuit."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "mount-bromo",
+  "motivo": "A dica fala da borda como se desse para ir. Ela está proibida.",
+  "fonte": "https://ketik.com/probolinggo/wisata-kuliner/jelang-libur-akhir-tahun-pengelola-wisata-probolinggo-perketat-pengawasan-keselamatan (22/12/2026, cita o PVMBG; MAGMA não abriu)",
+  "antes": {
+   "pt": "A borda da cratera é estreita e em parte sem proteção.",
+   "en": "The crater rim is narrow and partly unprotected.",
+   "es": "El borde del cráter es estrecho y en parte no tiene protección.",
+   "fr": "Le bord du cratère est étroit et en partie sans protection."
+  },
+  "depois": {
+   "pt": "Enquanto valer o limite de 1 km, ninguém pode ir à borda da cratera. Quando o parque reabrir, lembre que ela é estreita e em parte sem proteção.",
+   "en": "While the 1 km limit is in force, nobody may go to the crater rim. When the park reopens it, remember that it is narrow and partly unprotected.",
+   "es": "Mientras rija el límite de 1 km, nadie puede ir al borde del cráter. Cuando el parque lo reabra, recuerda que es estrecho y en parte no tiene protección.",
+   "fr": "Tant que la limite de 1 km est en vigueur, personne ne peut aller au bord du cratère. Quand le parc le rouvrira, n’oubliez pas qu’il est étroit et en partie sans protection."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "mount-bromo",
+  "motivo": "Faltavam ambulância e polícia. A fonte dá 112 para bombeiros.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help",
+  "antes": {
+   "pt": "Emergência: 112.",
+   "en": "Emergency: 112.",
+   "es": "Emergencias: 112.",
+   "fr": "Urgences : 112."
+  },
+  "depois": {
+   "pt": "Emergência: 112. Ambulância: 118. Polícia: 110.",
+   "en": "Emergency: 112. Ambulance: 118. Police: 110.",
+   "es": "Emergencias: 112. Ambulancia: 118. Policía: 110.",
+   "fr": "Urgences : 112. Ambulance : 118. Police : 110."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "Faltavam ambulância e polícia. A fonte dá 112 para bombeiros.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help",
+  "antes": {
+   "pt": "Em emergência, ligue 112.",
+   "en": "In an emergency, call 112.",
+   "es": "En una emergencia, llama al 112.",
+   "fr": "En cas d’urgence, appelez le 112."
+  },
+  "depois": {
+   "pt": "Em emergência, ligue 112. Ambulância: 118. Polícia: 110.",
+   "en": "In an emergency, call 112. Ambulance: 118. Police: 110.",
+   "es": "En una emergencia, llama al 112. Ambulancia: 118. Policía: 110.",
+   "fr": "En cas d’urgence, appelez le 112. Ambulance : 118. Police : 110."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "Houve nova nuvem quente em 26/12; o texto parava no dia 22.",
+  "fonte": "https://www.suara.com/news/2026/12/26/082630/aktivitas-gunung-merapi-masih-tinggi-wisatawan-libur-nataru-diminta-waspada (26/12/2026, cita o BPPTKG)",
+  "antes": {
+   "pt": "No dia 22 veio outra, de 2 km.",
+   "en": "On the 22nd came another, of 2 km.",
+   "es": "El día 22 llegó otra, de 2 km.",
+   "fr": "Le 22, il y en a eu une autre, de 2 km."
+  },
+  "depois": {
+   "pt": "No dia 22 veio outra, de 2 km, e no dia 26 mais uma, de 1,7 km. Novas nuvens podem vir a qualquer hora.",
+   "en": "On the 22nd came another, of 2 km, and on the 26th one more, of 1.7 km. New clouds can come at any time.",
+   "es": "El día 22 llegó otra, de 2 km, y el 26 una más, de 1,7 km. Pueden venir nuevas nubes en cualquier momento.",
+   "fr": "Le 22, il y en a eu une autre, de 2 km, et le 26 encore une, de 1,7 km. De nouvelles nuées peuvent survenir à tout moment."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "borobudur-merapi",
+  "motivo": "A Agência Geológica proíbe toda atividade na zona de perigo; faltava dizer isso para o jipe. Kalitalang segue limitada.",
+  "fonte": "https://geologi.esdm.go.id/media-center/pers-rilis-kronologi-awan-panas-guguran-g-merapi-tanggal-19-21-desember-2026 (21/12/2026); Kalitalang: suara.com, 26/12/2026, cita o parque",
+  "antes": {
+   "pt": "Não achamos ordem de fechamento dos jipes, mas em 21 de dezembro a trilha de Kalitalang foi limitada.",
+   "en": "We found no order closing the jeep tours, but on 21 December the Kalitalang trail was cut short.",
+   "es": "No encontramos orden de cierre de los jeeps, pero el 21 de diciembre se limitó el sendero de Kalitalang.",
+   "fr": "Nous n’avons pas trouvé d’ordre de fermeture des jeeps, mais le 21 décembre le sentier de Kalitalang a été raccourci."
+  },
+  "depois": {
+   "pt": "Não achamos ordem de fechamento dos jipes, mas nenhuma atividade é permitida dentro da zona de perigo: se a rota entrar nela, recuse. A trilha de Kalitalang vai só até o posto 3, até novo aviso.",
+   "en": "We found no order closing the jeep tours, but no activity is allowed inside the danger zone: if the route enters it, say no. The Kalitalang trail is open only as far as post 3, until further notice.",
+   "es": "No encontramos orden de cierre de los jeeps, pero no se permite ninguna actividad dentro de la zona de peligro: si la ruta entra en ella, di que no. El sendero de Kalitalang llega solo hasta el puesto 3, hasta nuevo aviso.",
+   "fr": "Nous n’avons pas trouvé d’ordre de fermeture des jeeps, mais aucune activité n’est autorisée dans la zone de danger : si le circuit y entre, refusez. Le sentier de Kalitalang n’est ouvert que jusqu’au poste 3, jusqu’à nouvel ordre."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "mount-etna",
+  "motivo": "Milo exige 200 m da lava, até nova ordem. O texto só dava os 50 m de Belpasso.",
+  "fonte": "https://parcoetna.it/wp-content/uploads/2026/08/Ordinanza-Comune-di-Milo-del-13-08-2026.pdf (n. 41, 13/08/2026) e https://parcoetna.it/wp-content/uploads/2026/08/Comune-di-belpasso-ord_00135_10-08-2026.pdf (n. 135, 10/08/2026)",
+  "antes": {
+   "pt": "É proibido chegar a menos de 50 metros de uma lava ativa.",
+   "en": "It is forbidden to go within 50 metres of active lava.",
+   "es": "Está prohibido acercarse a menos de 50 metros de una lava activa.",
+   "fr": "Il est interdit de s’approcher à moins de 50 mètres d’une lave active."
+  },
+  "depois": {
+   "pt": "A distância mínima da lava ativa muda de município para município: 50 metros em Belpasso, 200 metros em Milo. Fique sempre a mais de 200 metros.",
+   "en": "The minimum distance from active lava changes from one municipality to the next: 50 metres in Belpasso, 200 metres in Milo. Always stay more than 200 metres away.",
+   "es": "La distancia mínima a la lava activa cambia de un municipio a otro: 50 metros en Belpasso, 200 metros en Milo. Quédate siempre a más de 200 metros.",
+   "fr": "La distance minimale avec la lave active change d’une commune à l’autre : 50 mètres à Belpasso, 200 mètres à Milo. Restez toujours à plus de 200 mètres."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "mount-etna",
+  "motivo": "A página nacional mostra verde. Quem ler só ela pode achar que as crateras abriram.",
+  "fonte": "https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/etna/ (aberta ao vivo em 27/12/2026, sem data) e https://www.protezionecivilesicilia.it/it/news/?pageid=74 (último aviso do Etna: 12/10/2026)",
+  "antes": {
+   "pt": "A última fase achada é a de pré-alerta, com as crateras do cume fechadas a todos.",
+   "en": "The latest phase found is pre-alarm, with the summit craters closed to everyone.",
+   "es": "La última fase encontrada es la de prealarma, con los cráteres de la cumbre cerrados para todos.",
+   "fr": "La dernière phase trouvée est la préalarme, avec les cratères sommitaux fermés à tous."
+  },
+  "depois": {
+   "pt": "A última fase achada é a de pré-alerta, com as crateras do cume fechadas a todos. Em 27 de dezembro, a página da Proteção Civil nacional mostrava nível verde, mas não achamos aviso que reabra as crateras. Conte com elas fechadas até a Proteção Civil da Sicília dizer o contrário.",
+   "en": "The latest phase found is pre-alarm, with the summit craters closed to everyone. On 27 December the national Civil Protection page showed a green level, but we found no notice reopening the craters. Treat them as closed until Sicily’s Civil Protection says otherwise.",
+   "es": "La última fase encontrada es la de prealarma, con los cráteres de la cumbre cerrados para todos. El 27 de diciembre, la página de Protección Civil nacional mostraba nivel verde, pero no encontramos ningún aviso que reabra los cráteres. Dalos por cerrados hasta que Protección Civil de Sicilia diga lo contrario.",
+   "fr": "La dernière phase trouvée est la préalarme, avec les cratères sommitaux fermés à tous. Le 27 décembre, la page de la Protection civile nationale affichait le niveau vert, mais nous n’avons trouvé aucun avis rouvrant les cratères. Considérez-les comme fermés jusqu’à ce que la Protection civile de Sicile dise le contraire."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "stromboli",
+  "motivo": "Novo transbordamento de lava em 21/12.",
+  "fonte": "https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI20261221085529.pdf (21/12/2026) e https://rischi.protezionecivile.gov.it/it/vulcanico/vulcani-italia/stromboli/ (amarelo)",
+  "antes": {
+   "pt": "Em 24 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera em 14, 16 e 19 de dezembro",
+   "en": "As of December 24, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater on December 14, 16 and 19",
+   "es": "El 24 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter el 14, el 16 y el 19 de diciembre",
+   "fr": "Au 24 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère les 14, 16 et 19 décembre"
+  },
+  "depois": {
+   "pt": "Em 27 de dezembro de 2026, a Proteção Civil mostra alerta amarelo. O INGV registrou lava transbordando da cratera várias vezes em dezembro, a última no dia 21",
+   "en": "As of December 27, 2026, Civil Protection shows a yellow alert. INGV recorded lava overflowing the crater several times in December, most recently on the 21st",
+   "es": "El 27 de diciembre de 2026, Protección Civil muestra alerta amarilla. El INGV registró lava que desbordaba el cráter varias veces en diciembre, la última el día 21",
+   "fr": "Au 27 décembre 2026, la Protection civile affiche une alerte jaune. L’INGV a relevé des débordements de lave du cratère à plusieurs reprises en décembre, le dernier le 21"
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "villarrica-volcano",
+  "motivo": "Faltava o alerta da defesa civil, que é oficial. Última atualização vista: 20/10/2026; nenhum cancelamento achado.",
+  "fonte": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-villarrica-pucon-y-curarrehue-en-la-region-de-la-araucania-y-para-la-comuna-de-panguipulli-en-la-region-de-los-rios-por-actividad-del-volcan-villarrica-2026-09-04-19-28-53",
+  "antes": {
+   "pt": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km.",
+   "en": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km.",
+   "es": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km.",
+   "fr": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km."
+  },
+  "depois": {
+   "pt": "um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km. A defesa civil (Senapred) abriu um alerta preventivo em 4 de setembro para Pucón e as cidades vizinhas, e diz que pode haver explosão súbita, sem sinal antes. Não achamos aviso que o cancele.",
+   "en": "a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km. Chile’s civil protection agency (Senapred) issued a preventive alert on 4 September for Pucón and neighbouring towns, and says a sudden explosion with no earlier sign is possible. We found no notice lifting it.",
+   "es": "un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km. La defensa civil (Senapred) declaró una alerta preventiva el 4 de septiembre para Pucón y las comunas vecinas, y dice que puede haber una explosión súbita, sin señales previas. No encontramos ningún aviso que la cancele.",
+   "fr": "un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km. La protection civile (Senapred) a lancé une alerte préventive le 4 septembre pour Pucón et les communes voisines, et prévient qu’une explosion soudaine, sans signe avant-coureur, est possible. Nous n’avons trouvé aucun avis qui la lève."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "MAPA-vulcoes:Kīlauea",
+  "campo": "fazer",
+  "motivo": "A ficha não tinha nenhum aviso de borda fechada nem de gás. en, es e fr vêm de v1/i18n/dados-v8-*.json; o txt só tem português.",
+  "fonte": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates (26/12/2026) e https://www.nps.gov/havo/planyourvisit/safety.htm (10/12/2025)",
+  "antes": {
+   "pt": "Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto.",
+   "en": "Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open.",
+   "es": "Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto.",
+   "fr": "Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert."
+  },
+  "depois": {
+   "pt": "Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto. A borda da cratera Halemaʻumaʻu está fechada: use só os mirantes abertos e não passe das cercas. O gás do vulcão faz mal, sobretudo a crianças, grávidas e quem tem asma ou doença do coração.",
+   "en": "Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open. The rim of Halemaʻumaʻu crater is closed: use only the open overlooks and stay behind the fences. Volcanic gas is harmful, above all to children, pregnant women and people with asthma or heart disease.",
+   "es": "Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto. El borde del cráter Halemaʻumaʻu está cerrado: use solo los miradores abiertos y no cruce las vallas. El gas del volcán hace daño, sobre todo a niños, embarazadas y personas con asma o enfermedades del corazón.",
+   "fr": "Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert. Le bord du cratère Halemaʻumaʻu est fermé : utilisez seulement les belvédères ouverts et ne franchissez pas les barrières. Le gaz du volcan est nocif, surtout pour les enfants, les femmes enceintes et les personnes asthmatiques ou cardiaques."
+  },
+  "parte": "C"
+ },
+ {
+  "slug": "galapagos-national-park",
+  "motivo": "O nível 4 dos EUA em Guayaquil não é só o sul: inclui também os distritos Nueva Prosperina e Pascuales.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html",
+  "antes": {
+   "pt": "e o sul da cidade no nível 4, não viajar, por crime e sequestro (18 de agosto de 2026).",
+   "en": "and the south of the city at level 4, do not travel, because of crime and kidnapping (August 18, 2026).",
+   "es": "y el sur de la ciudad en el nivel 4, no viajar, por delincuencia y secuestros (18 de agosto de 2026).",
+   "fr": "et le sud de la ville au niveau 4, ne pas voyager, à cause de la criminalité et des enlèvements (18 août 2026)."
+  },
+  "depois": {
+   "pt": "e o sul da cidade e os distritos de Nueva Prosperina e Pascuales no nível 4, não viajar, por crime, terrorismo e sequestro (18 de agosto de 2026).",
+   "en": "and the south of the city and the Nueva Prosperina and Pascuales districts at level 4, do not travel, because of crime, terrorism and kidnapping (August 18, 2026).",
+   "es": "y el sur de la ciudad y los distritos de Nueva Prosperina y Pascuales en el nivel 4, no viajar, por delincuencia, terrorismo y secuestros (18 de agosto de 2026).",
+   "fr": "et le sud de la ville ainsi que les districts de Nueva Prosperina et Pascuales au niveau 4, ne pas voyager, à cause de la criminalité, du terrorisme et des enlèvements (18 août 2026)."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "galapagos-national-park",
+  "motivo": "O Reino Unido manda confirmar com a companhia, antes de reservar, que a conexão fica na área de embarque.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/ecuador/regional-risks",
+  "antes": {
+   "pt": "Se passar por Guayaquil, não saia do aeroporto.",
+   "en": "If you go through Guayaquil, do not leave the airport.",
+   "es": "Si pasas por Guayaquil, no salgas del aeropuerto.",
+   "fr": "Si vous passez par Guayaquil, ne quittez pas l’aéroport."
+  },
+  "depois": {
+   "pt": "Se passar por Guayaquil, não saia do aeroporto. Antes de comprar, confirme com a companhia aérea que você não vai precisar sair da área de embarque.",
+   "en": "If you go through Guayaquil, do not leave the airport. Before you book, check with the airline that you will not have to leave the airside area.",
+   "es": "Si pasas por Guayaquil, no salgas del aeropuerto. Antes de comprar, confirma con la aerolínea que no tendrás que salir de la zona de embarque.",
+   "fr": "Si vous passez par Guayaquil, ne quittez pas l’aéroport. Avant de réserver, vérifiez auprès de la compagnie que vous n’aurez pas à quitter la zone d’embarquement."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "galapagos-national-park",
+  "motivo": "Informe especial de 22/12/2026: mais tremores no vulcão Alcedo, na mesma ilha Isabela.",
+  "fonte": "https://www.igepn.edu.ec/servicios/noticias/2441-informe-volcanico-especial-alcedo-n-2026-002",
+  "antes": {
+   "pt": "Suba só com guia e veja os avisos em igepn.edu.ec.",
+   "en": "Go up only with a guide and check the notices at igepn.edu.ec.",
+   "es": "Sube solo con guía y mira los avisos en igepn.edu.ec.",
+   "fr": "Montez seulement avec un guide et consultez les avis sur igepn.edu.ec."
+  },
+  "depois": {
+   "pt": "Suba só com guia e veja os avisos em igepn.edu.ec. Na mesma ilha, o vulcão Alcedo teve mais tremores pequenos em dezembro de 2026. Ele fica a mais de 60 km das vilas, e o instituto diz que uma erupção não ameaça diretamente os moradores. O informe não fala de quem visita a área: pergunte ao guia.",
+   "en": "Go up only with a guide and check the notices at igepn.edu.ec. On the same island, Alcedo volcano had more small earthquakes in December 2026. It is more than 60 km from the towns, and the institute says an eruption would not directly threaten residents. The report does not mention visitors to the area: ask your guide.",
+   "es": "Sube solo con guía y mira los avisos en igepn.edu.ec. En la misma isla, el volcán Alcedo tuvo más sismos pequeños en diciembre de 2026. Está a más de 60 km de los pueblos, y el instituto dice que una erupción no amenaza directamente a los habitantes. El informe no habla de quienes visitan la zona: pregunta al guía.",
+   "fr": "Montez seulement avec un guide et consultez les avis sur igepn.edu.ec. Sur la même île, le volcan Alcedo a connu davantage de petits séismes en décembre 2026. Il se trouve à plus de 60 km des villages, et l’institut indique qu’une éruption ne menacerait pas directement les habitants. Le rapport ne parle pas des visiteurs de la zone : demandez au guide."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "ayutthaya-and-sukhothai",
+  "motivo": "A cópia da página do Canadá lida hoje (atualizada em 13/10/2026) diz 50 km, e o texto diz 20. Sem data da cópia, não dá para saber qual leitura é a mais nova: vale a mais cuidadosa. O Canadá também manda evitar o extremo sul.",
+  "fonte": "https://travel.gc.ca/destinations/thailand",
+  "antes": {
+   "pt": "O Canadá pede para evitar toda viagem a essa faixa de 20 km, e a Austrália diz para não viajar a até 50 km da fronteira.",
+   "en": "Canada says to avoid all travel to that 20 km strip, and Australia says do not travel within 50 km of the border.",
+   "es": "Canadá pide evitar todo viaje a esa franja de 20 km, y Australia dice que no se viaje a menos de 50 km de la frontera.",
+   "fr": "Le Canada demande d’éviter tout voyage dans cette bande de 20 km, et l’Australie dit de ne pas voyager à moins de 50 km de la frontière."
+  },
+  "depois": {
+   "pt": "O Canadá e a Austrália vão além: não viaje a até 50 km da fronteira com o Camboja. O Canadá também manda evitar toda viagem a Yala, Pattani, Narathiwat e ao sul de Songkhla.",
+   "en": "Canada and Australia go further: do not travel within 50 km of the Cambodian border. Canada also says to avoid all travel to Yala, Pattani, Narathiwat and southern Songkhla.",
+   "es": "Canadá y Australia van más lejos: no viajes a menos de 50 km de la frontera con Camboya. Canadá también pide evitar todo viaje a Yala, Pattani, Narathiwat y el sur de Songkhla.",
+   "fr": "Le Canada et l’Australie vont plus loin : ne voyagez pas à moins de 50 km de la frontière cambodgienne. Le Canada demande aussi d’éviter tout voyage à Yala, Pattani, Narathiwat et dans le sud de Songkhla."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "khao-sok-national-park",
+  "motivo": "Faltavam o sul de Songkhla e as distâncias da fronteira com o Camboja (20 km no Reino Unido, 50 km no Canadá e na Austrália).",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/thailand ; https://travel.gc.ca/destinations/thailand ; https://www.smartraveller.gov.au/destinations/asia/thailand",
+  "antes": {
+   "pt": "O Reino Unido desaconselha essas áreas para viagens não essenciais. Khao Sok fica longe de todas elas.",
+   "en": "The United Kingdom advises against all but essential travel to those areas. Khao Sok is far from all of them.",
+   "es": "El Reino Unido desaconseja esas zonas salvo viajes esenciales. Khao Sok está lejos de todas ellas.",
+   "fr": "Le Royaume-Uni y déconseille tout voyage non essentiel. Khao Sok est loin de toutes ces zones."
+  },
+  "depois": {
+   "pt": "O Reino Unido desaconselha viagens não essenciais a essas três províncias, a quatro distritos do sul de Songkhla e a até 20 km da fronteira com o Camboja. O Canadá e a Austrália dizem para não viajar a até 50 km dela. Khao Sok fica longe de todas essas áreas. Antes de ir, leia o aviso do seu governo.",
+   "en": "The United Kingdom advises against all but essential travel to those three provinces, to four districts in southern Songkhla and to within 20 km of the Cambodian border. Canada and Australia say do not travel within 50 km of it. Khao Sok is far from all of these areas. Before you go, read your own government’s advice.",
+   "es": "El Reino Unido desaconseja los viajes no esenciales a esas tres provincias, a cuatro distritos del sur de Songkhla y a menos de 20 km de la frontera con Camboya. Canadá y Australia dicen que no se viaje a menos de 50 km de ella. Khao Sok está lejos de todas esas zonas. Antes de ir, lea el aviso de su gobierno.",
+   "fr": "Le Royaume-Uni déconseille tout voyage non essentiel dans ces trois provinces, dans quatre districts du sud de Songkhla et à moins de 20 km de la frontière cambodgienne. Le Canada et l’Australie disent de ne pas voyager à moins de 50 km de celle-ci. Khao Sok est loin de toutes ces zones. Avant de partir, lisez l’avis de votre gouvernement."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "khao-sok-national-park",
+  "motivo": "A página não tinha telefone de emergência.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/thailand/getting-help",
+  "antes": {
+   "pt": "Use colete no barco e não nade sozinho no lago. Há troncos submersos.",
+   "en": "Wear a life jacket on the boat and do not swim alone in the lake. There are sunken tree trunks.",
+   "es": "Use chaleco en la barca y no nade solo en el lago. Hay troncos sumergidos.",
+   "fr": "Portez un gilet dans le bateau et ne nagez pas seul dans le lac. Il y a des troncs sous l’eau."
+  },
+  "depois": {
+   "pt": "Use colete no barco e não nade sozinho no lago. Há troncos submersos. Emergência: ambulância 1669, polícia 191, polícia turística 1155.",
+   "en": "Wear a life jacket on the boat and do not swim alone in the lake. There are sunken tree trunks. Emergency: ambulance 1669, police 191, tourist police 1155.",
+   "es": "Use chaleco en la barca y no nade solo en el lago. Hay troncos sumergidos. Emergencias: ambulancia 1669, policía 191, policía turística 1155.",
+   "fr": "Portez un gilet dans le bateau et ne nagez pas seul dans le lac. Il y a des troncs sous l’eau. Urgences : ambulance 1669, police 191, police touristique 1155."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "karakul-lake-tajikistan",
+  "motivo": "O Canadá desaconselha viagem não essencial a todo o GBAO e toda viagem a até 10 km do Afeganistão (página de 14/10/2026).",
+  "fonte": "https://travel.gc.ca/destinations/tajikistan",
+  "antes": {
+   "pt": "A fronteira com o Afeganistão também está no nível 3.",
+   "en": "The border with Afghanistan is also at level 3.",
+   "es": "La frontera con Afganistán también está en el nivel 3.",
+   "fr": "La frontière avec l’Afghanistan est aussi au niveau 3."
+  },
+  "depois": {
+   "pt": "A fronteira com o Afeganistão também está no nível 3. O Canadá desaconselha viagem não essencial a Gorno-Badakhshan e manda evitar toda viagem a até 10 km da fronteira afegã (14 de outubro de 2026).",
+   "en": "The border with Afghanistan is also at level 3. Canada advises against non-essential travel to Gorno-Badakhshan and says to avoid all travel within 10 km of the Afghan border (14 October 2026).",
+   "es": "La frontera con Afganistán también está en el nivel 3. Canadá desaconseja los viajes no esenciales a Gorno-Badajshán y pide evitar todo viaje a menos de 10 km de la frontera afgana (14 de octubre de 2026).",
+   "fr": "La frontière avec l’Afghanistan est aussi au niveau 3. Le Canada déconseille les voyages non essentiels dans le Haut-Badakhchan et demande d’éviter tout voyage à moins de 10 km de la frontière afghane (14 octobre 2026)."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "karakul-lake-tajikistan",
+  "motivo": "A página não tinha telefone de emergência.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/tajikistan/getting-help ; https://travel.gc.ca/destinations/tajikistan",
+  "antes": {
+   "pt": "O hospital está longe e o socorro demora.",
+   "en": "Hospitals are far away and help is slow.",
+   "es": "El hospital está lejos y la ayuda tarda.",
+   "fr": "L’hôpital est loin et les secours sont lents."
+  },
+  "depois": {
+   "pt": "O hospital está longe e o socorro demora. Pelo celular: ambulância 103, polícia 102, bombeiros 101. O Canadá indica o 112. Os atendentes não falam inglês, avisa o Reino Unido.",
+   "en": "Hospitals are far away and help is slow. From a mobile: ambulance 103, police 102, fire 101. Canada gives 112. The operators do not speak English, the United Kingdom warns.",
+   "es": "El hospital está lejos y la ayuda tarda. Desde el móvil: ambulancia 103, policía 102, bomberos 101. Canadá indica el 112. Los operadores no hablan inglés, avisa el Reino Unido.",
+   "fr": "L’hôpital est loin et les secours sont lents. Depuis un portable : ambulance 103, police 102, pompiers 101. Le Canada indique le 112. Les opérateurs ne parlent pas anglais, prévient le Royaume-Uni."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "socotra",
+  "motivo": "EUA e Reino Unido dizem a quem já está no Iêmen para sair já. A página não dizia.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/yemen ; https://travel.state.gov/en/international-travel/travel-advisories/destination.yem.html",
+  "antes": {
+   "pt": "Os EUA avisam que não podem ajudar quem estiver na ilha, e o Reino Unido, que não organiza a saída de ninguém.",
+   "en": "The US warns that it cannot help anyone on the island, and the UK that it does not arrange departures.",
+   "es": "EE. UU. avisa de que no puede ayudar a quien esté en la isla, y el Reino Unido, de que no organiza la salida de nadie.",
+   "fr": "Les États-Unis préviennent qu’ils ne peuvent aider personne sur l’île, et le Royaume-Uni qu’il n’organise aucun départ."
+  },
+  "depois": {
+   "pt": "Os EUA avisam que não podem ajudar quem estiver na ilha, e o Reino Unido, que não organiza a saída de ninguém. Os dois dizem a quem já está lá para sair imediatamente.",
+   "en": "The US warns that it cannot help anyone on the island, and the UK that it does not arrange departures. Both tell anyone already there to leave immediately.",
+   "es": "EE. UU. avisa de que no puede ayudar a quien esté en la isla, y el Reino Unido, de que no organiza la salida de nadie. Los dos piden a quien ya esté allí que salga de inmediato.",
+   "fr": "Les États-Unis préviennent qu’ils ne peuvent aider personne sur l’île, et le Royaume-Uni qu’il n’organise aucun départ. Les deux demandent à ceux qui y sont déjà de partir immédiatement."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "salar-de-uyuni",
+  "motivo": "O Canadá avisa que o salar fica perigoso na época das chuvas. O site abre nessa época.",
+  "fonte": "https://travel.gc.ca/destinations/bolivia",
+  "antes": {
+   "pt": "Fora das trilhas o carro pode atolar ou se perder.",
+   "en": "Off the tracks a vehicle can get stuck or lost.",
+   "es": "Fuera de las huellas el vehículo puede atascarse o perderse.",
+   "fr": "Hors des pistes, un véhicule peut s’enliser ou se perdre."
+  },
+  "depois": {
+   "pt": "Fora das trilhas o carro pode atolar ou se perder. O Canadá avisa que o salar fica perigoso nessa época, de novembro a março: veja a previsão do tempo e aceite adiar.",
+   "en": "Off the tracks a vehicle can get stuck or lost. Canada warns that the salt flat becomes dangerous in that season, from November to March: check the weather forecast and be ready to postpone.",
+   "es": "Fuera de las huellas el vehículo puede atascarse o perderse. Canadá avisa de que el salar se vuelve peligroso en esa época, de noviembre a marzo: mira el pronóstico del tiempo y acepta aplazar la visita.",
+   "fr": "Hors des pistes, un véhicule peut s’enliser ou se perdre. Le Canada prévient que le salar devient dangereux en cette saison, de novembre à mars : consultez la météo et soyez prêt à reporter la visite."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "lake-titicaca",
+  "motivo": "O aviso dos EUA para a Bolívia cita também a saúde.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
+  "antes": {
+   "pt": "Na Bolívia, por crime e agitação social (18 de agosto de 2026).",
+   "en": "For Bolivia, because of crime and unrest (18 August 2026).",
+   "es": "En Bolivia, por delincuencia y disturbios (18 de agosto de 2026).",
+   "fr": "Pour la Bolivie, à cause de la criminalité et des troubles (18 août 2026)."
+  },
+  "depois": {
+   "pt": "Na Bolívia, por crime, agitação social e riscos à saúde (18 de agosto de 2026).",
+   "en": "For Bolivia, because of crime, unrest and health risks (18 August 2026).",
+   "es": "En Bolivia, por delincuencia, disturbios y riesgos para la salud (18 de agosto de 2026).",
+   "fr": "Pour la Bolivie, à cause de la criminalité, des troubles et des risques sanitaires (18 août 2026)."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "tiwanaku",
+  "motivo": "O aviso dos EUA para a Bolívia cita também a saúde.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
+  "antes": {
+   "pt": "por crime e distúrbios (18 de agosto de 2026).",
+   "en": "because of crime and unrest (18 August 2026).",
+   "es": "por crimen y disturbios (18 de agosto de 2026).",
+   "fr": "à cause de la criminalité et de troubles (18 août 2026)."
+  },
+  "depois": {
+   "pt": "por crime, distúrbios e riscos à saúde (18 de agosto de 2026).",
+   "en": "because of crime, unrest and health risks (18 August 2026).",
+   "es": "por crimen, disturbios y riesgos para la salud (18 de agosto de 2026).",
+   "fr": "à cause de la criminalité, de troubles et de risques sanitaires (18 août 2026)."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "saqqara",
+  "motivo": "Lei citada pelo Reino Unido: para fotografar um egípcio é preciso autorização por escrito.",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/egypt/safety-and-security",
+  "antes": {
+   "pt": "não fotografe crianças, policiais nem militares.",
+   "en": "do not photograph children, police or soldiers.",
+   "es": "no fotografíes a niños, policías ni militares.",
+   "fr": "ne photographiez ni enfants, ni policiers, ni militaires."
+  },
+  "depois": {
+   "pt": "não fotografe crianças, policiais nem militares. Para fotografar um egípcio, é preciso autorização por escrito, avisa o Reino Unido.",
+   "en": "do not photograph children, police or soldiers. To photograph an Egyptian citizen you need their written permission, the UK warns.",
+   "es": "no fotografíes a niños, policías ni militares. Para fotografiar a un ciudadano egipcio necesitas su permiso por escrito, avisa el Reino Unido.",
+   "fr": "ne photographiez ni enfants, ni policiers, ni militaires. Pour photographier un citoyen égyptien, il faut son autorisation écrite, prévient le Royaume-Uni."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "kgari",
+  "motivo": "Em dia de proibição total de fogo (total fire ban), nem os locais próprios valem.",
+  "fonte": "https://parks.qld.gov.au/parks/kgari-fraser/visiting-safely/staying-safe",
+  "antes": {
+   "pt": "Fogueira é proibida, salvo nos locais próprios de Dundubara e Waddy Point.",
+   "en": "Campfires are banned except in the fire rings at Dundubara and Waddy Point.",
+   "es": "Las hogueras están prohibidas, salvo en los lugares preparados de Dundubara y Waddy Point.",
+   "fr": "Les feux sont interdits, sauf dans les foyers de Dundubara et de Waddy Point."
+  },
+  "depois": {
+   "pt": "Fogueira é proibida, salvo nos locais próprios de Dundubara e Waddy Point. Em dia de proibição total de fogo, nem ali: confira em fire.qld.gov.au.",
+   "en": "Campfires are banned except in the fire rings at Dundubara and Waddy Point. On total fire ban days, not even there: check fire.qld.gov.au.",
+   "es": "Las hogueras están prohibidas, salvo en los lugares preparados de Dundubara y Waddy Point. En días de prohibición total de fuego, ni siquiera allí: consulta fire.qld.gov.au.",
+   "fr": "Les feux sont interdits, sauf dans les foyers de Dundubara et de Waddy Point. Les jours d’interdiction totale de feu, même pas là : consultez fire.qld.gov.au."
+  },
+  "parte": "D"
+ },
+ {
+  "slug": "kamchatka-volcanoes",
+  "motivo": "O \"não viaje\" só vinha no quarto parágrafo. Vai para a primeira frase, com o mesmo texto já conferido em Murmansk.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "O helicóptero contorna uma crista e o chão começa a soltar fumaça.",
+   "en": "The helicopter rounds a ridge and the ground begins to smoke.",
+   "es": "El helicóptero rodea una cresta y el suelo empieza a echar humo.",
+   "fr": "L’hélicoptère contourne une crête et le sol se met à fumer."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. O helicóptero contorna uma crista e o chão começa a soltar fumaça.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. The helicopter rounds a ridge and the ground begins to smoke.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. El helicóptero rodea una cresta y el suelo empieza a echar humo.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. L’hélicoptère contourne une crête et le sol se met à fumer."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "kizhi-island-karelia",
+  "motivo": "O \"não viaje\" só vinha no quarto parágrafo. Vai para a primeira frase, com o mesmo texto já conferido em Murmansk.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "De longe, do barco, parece um pinheiro grande demais.",
+   "en": "From the boat, far off, it looks like a pine tree grown too big.",
+   "es": "De lejos, desde el barco, parece un pino demasiado grande.",
+   "fr": "De loin, depuis le bateau, on dirait un sapin trop grand."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. De longe, do barco, parece um pinheiro grande demais.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. From the boat, far off, it looks like a pine tree grown too big.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. De lejos, desde el barco, parece un pino demasiado grande.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. De loin, depuis le bateau, on dirait un sapin trop grand."
+  },
+  "parte": "B"
+ },
+ {
+  "slug": "lena-pillars",
+  "motivo": "O \"não viaje\" só vinha no quarto parágrafo. Vai para a primeira frase, com o mesmo texto já conferido em Murmansk.",
+  "fonte": "https://travel.state.gov/en/international-travel/travel-advisories/russia.html ; https://www.gov.uk/foreign-travel-advice/russia ; https://travel.gc.ca/destinations/russia",
+  "antes": {
+   "pt": "O barco sai de Yakutsk no fim da tarde e navega a noite toda, uma noite que no verão nem chega a escurecer.",
+   "en": "The boat leaves Yakutsk in the late afternoon and sails all night, a night that in summer never quite gets dark.",
+   "es": "El barco sale de Yakutsk al final de la tarde y navega toda la noche, una noche que en verano ni siquiera llega a oscurecer.",
+   "fr": "Le bateau quitte Iakoutsk en fin d’après-midi et navigue toute la nuit, une nuit d’été qui ne devient jamais noire."
+  },
+  "depois": {
+   "pt": "Não viaje para a Rússia agora. Os Estados Unidos, o Reino Unido e o Canadá desaconselham qualquer viagem ao país. Esta página conta o lugar de longe: não é um convite. O barco sai de Yakutsk no fim da tarde e navega a noite toda, uma noite que no verão nem chega a escurecer.",
+   "en": "Do not travel to Russia now. The United States, the United Kingdom and Canada advise against all travel to the country. This page describes the place from afar: it is not an invitation. The boat leaves Yakutsk in the late afternoon and sails all night, a night that in summer never quite gets dark.",
+   "es": "No viajes a Rusia ahora. Estados Unidos, el Reino Unido y Canadá desaconsejan cualquier viaje al país. Esta página cuenta el lugar de lejos: no es una invitación. El barco sale de Yakutsk al final de la tarde y navega toda la noche, una noche que en verano ni siquiera llega a oscurecer.",
+   "fr": "Ne vous rendez pas en Russie en ce moment. Les États-Unis, le Royaume-Uni et le Canada déconseillent tout voyage dans le pays. Cette page raconte le lieu de loin : ce n’est pas une invitation. Le bateau quitte Iakoutsk en fin d’après-midi et navigue toute la nuit, une nuit d’été qui ne devient jamais noire."
+  },
+  "parte": "B"
+ }
+]
