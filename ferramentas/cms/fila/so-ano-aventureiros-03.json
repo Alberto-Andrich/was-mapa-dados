@@ -1,0 +1,142 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR. Gravar DEPOIS de credito-was-ultimo-aventureiros.json.",
+ "itens": [
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "igor-bely",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1800,
+      "ate": ", na Ilha da",
+      "depois": "1983, num veleiro"
+     },
+     {
+      "pos": 2946,
+      "ate": " veleiro, na",
+      "depois": "nasceu em 1983 num"
+     },
+     {
+      "pos": 12701,
+      "ate": ", na Ilha da",
+      "depois": "Nasce num veleiro"
+     },
+     {
+      "pos": 15855,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "2587028144d07674bcf3da653eac690afe0c5a29526a16b49bc86dfffad5ce45"
+   }
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "igor-bely",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1826,
+      "ate": " at Réunion ",
+      "depois": "'>1983, on a sailboat"
+     },
+     {
+      "pos": 2970,
+      "ate": " a sailboat ",
+      "depois": "was born in 1983 on"
+     },
+     {
+      "pos": 12689,
+      "ate": " at Réunion ",
+      "depois": "Born on a sailboat"
+     },
+     {
+      "pos": 15832,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "106670fec93796ddd2d8978f64c72767dda69e0ced90742f1751cdfb9e77a1c0"
+   }
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "igor-bely",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1831,
+      "ate": ", en la Isla",
+      "depois": "1983, en un velero"
+     },
+     {
+      "pos": 2992,
+      "ate": " un velero, ",
+      "depois": "nació en 1983 en"
+     },
+     {
+      "pos": 12928,
+      "ate": ", en la Isla",
+      "depois": "Nace en un velero"
+     },
+     {
+      "pos": 16132,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "7d1264440f5e6ecfef446e70be117363e5938efc39fd2ea6d1f8cd8dafb33106"
+   }
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "igor-bely",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1848,
+      "ate": ", à La Réuni",
+      "depois": "1983, sur un voilier"
+     },
+     {
+      "pos": 3003,
+      "ate": " un voilier,",
+      "depois": "est né en 1983 sur"
+     },
+     {
+      "pos": 13014,
+      "ate": ", à La Réuni",
+      "depois": "Naît sur un voilier"
+     },
+     {
+      "pos": 16258,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "9db8c918ed70576c528b6b13dd83a068714c2dfb039521efe79c0ea48c1de516"
+   }
+  }
+ ]
+}

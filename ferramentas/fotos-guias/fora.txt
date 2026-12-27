@@ -24,3 +24,6 @@ dead-sea 4   # aviso de viagem, segurar
 manaus-meeting-of-waters 35   # rostos de visitantes de frente embaixo, na foto inteira; lustre estourado, que toma o corte da galeria
 gobekli-tepe 6   # Harran: a uns 19 km da fronteira com a Síria; EUA e Reino Unido vetam a faixa de 10 km e os EUA pedem para evitar as áreas perto da fronteira (vistos em 26/12/2026). Por cautela
 kazbegi-gergeti 8   # vale Truso: vai até a linha da Ossétia do Sul; o Reino Unido só admite viagem essencial junto da linha (gov.uk, vigente em 26/12/2026). Por cautela
+the-baths 28   # pontezinha com tábuas gastas e vãos, de 2015; o furacão Irma danificou a trilha em 2017 e não se sabe se ela ainda existe
+vavau-tonga 11   # mole e sem detalhe em tamanho real, com o céu arroxeado
+cabo-polonio 29   # estrela-do-mar e conchas à venda: não divulgar comércio de animal marinho (26/12/2026)

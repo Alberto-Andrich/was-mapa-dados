@@ -1,0 +1,142 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180476b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "maximo-kausch",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1555,
+      "ate": " criado no B",
+      "depois": "'>Argentina, 1981;"
+     },
+     {
+      "pos": 2620,
+      "ate": " cresceu no ",
+      "depois": "nasceu na Argentina em 1981,"
+     },
+     {
+      "pos": 13425,
+      "ate": "/div></div><",
+      "depois": "Nasce na Argentina.<"
+     },
+     {
+      "pos": 16459,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "2aa8630718519efa982d91bb7d9b8ee45d383823eda0849a6f408ca875af2317"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180476b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "maximo-kausch",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1580,
+      "ate": " raised in B",
+      "depois": "'>Argentina, 1981;"
+     },
+     {
+      "pos": 2658,
+      "ate": " grew up in ",
+      "depois": "was born in Argentina in 1981,"
+     },
+     {
+      "pos": 13430,
+      "ate": "/div></div><",
+      "depois": "Born in Argentina.<"
+     },
+     {
+      "pos": 16479,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "00e67914a377703730d02685494012baed974e9985d9deb5ce61efe878af803e"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180476b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "maximo-kausch",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1560,
+      "ate": " criado en B",
+      "depois": "'>Argentina, 1981;"
+     },
+     {
+      "pos": 2632,
+      "ate": " creció en B",
+      "depois": "nació en Argentina en 1981,"
+     },
+     {
+      "pos": 13541,
+      "ate": "/div></div><",
+      "depois": "Nace en Argentina.<"
+     },
+     {
+      "pos": 16601,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4e3b9801563ec4c87b8414b90a426c30ade96ffb868138e3b693b8728c31831b"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180476b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "maximo-kausch",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1604,
+      "ate": " élevé au Br",
+      "depois": "'>Argentine, 1981 ;"
+     },
+     {
+      "pos": 2693,
+      "ate": " a grandi au",
+      "depois": "est né en Argentine en 1981,"
+     },
+     {
+      "pos": 13868,
+      "ate": "/div></div><",
+      "depois": "Naissance en Argentine.<"
+     },
+     {
+      "pos": 16977,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "709c1e7c15a65ac005bd9d6907f913bf448c277eb0ca99a56128df7bede4f739"
+   }
+  }
+ ]
+}

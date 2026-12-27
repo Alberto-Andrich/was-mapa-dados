@@ -33,7 +33,7 @@ def textos(s, o, cam=''):
             for l in LG:
                 t = o[l]
                 if '—' in t: e(f'{s}{cam}.{l}: travessão longo')
-                if re.search(CLICHE, t, re.I): e(f'{s}{cam}.{l}: palavra de propaganda: {t[:80]}')
+                if re.search(CLICHE, re.sub('Gruta do Paraíso|Paradise Cave|cueva del Paraíso|grotte du Paradis', '', t), re.I): e(f'{s}{cam}.{l}: palavra de propaganda: {t[:80]}')
                 if '  ' in t or ' .' in t or ' ,' in t or '..' in t: e(f'{s}{cam}.{l}: pontuação: {t[:80]}')
                 if "'" in t: e(f'{s}{cam}.{l}: apóstrofo reto: {t[:80]}')
             if len(o['pt']) > 60 and len({o[l] for l in LG}) < 4: e(f'{s}{cam}: texto repetido entre línguas')
@@ -68,6 +68,7 @@ for s, d in S.items():
             if km(a, b) > 45: e(f'{s}: {l["n"]["pt"]}: {km(a, b):.0f} km entre pontos')
     for x in ent.get('tx', []): coord(s, x, str(x[2]['pt']))
     if (ent.get('lin') or ent.get('rio')) and not d.get('cap'): e(f'{s}: sem legenda com o aviso')
+    if d['tipo'] == 'destinos' and (d.get('so') or 'sem rota' in d['estado'] or 'retida' in d['estado']) and not d.get('alt'): e(f'{s}: sem texto novo para leitor de tela')
     if s in M:
         m = M[s][0] if isinstance(M[s], list) else M[s]
         if d['tipo'] == 'destinos' and m.get('px') != 1: e(f'{s}: sem px')
@@ -81,5 +82,26 @@ if 'asmara' in S or 'elbrus' in S: e('Asmara e Elbrus não têm mapa')
 j = json.dumps(M['hang-son-doong']) + json.dumps(M['carlsbad-caverns'])
 if '106.2875' in j or '-104.5031' in j: e('entrada de caverna fechada ainda no mapa')
 if S['carstensz-pyramid'].get('entra'): e('Carstensz com acesso')
+# segunda leitura (26/12/2026)
+u = lambda m: m[0] if isinstance(m, list) else m
+for s in ('k2', 'broad-peak', 'gasherbrum-i', 'nanga-parbat'):
+    if S[s].get('entra'): e(f'{s}: entrou coisa nova no mapa do Paquistão')
+    if [l['n'] for l in u(M[s])['lin']] != [l['n'] for l in u(B['destinos'][s])['lin']]: e(f'{s}: as linhas não são só as históricas da v88')
+    if any('26/12/2026' not in S[s]['cap'][l] for l in ('pt', 'es', 'fr')) or '26 December 2026' not in S[s]['cap']['en']: e(f'{s}: legenda sem a data dos avisos')
+h = u(M['hang-son-doong'])
+if h.get('p') or h.get('so') != 1: e('Sơn Đoòng: o alfinete da camada Cavernas (entrada exata) volta a aparecer')
+if any(km(q, [106.2875, 17.4569]) < 1 for q in [p[:2] for p in h['pts']] + [q for l in h['lin'] for q in l['p']]): e('Sơn Đoòng: ponto a menos de 1 km da entrada')
+r = u(M['john-rae'])['lin'][2]['p']
+if r[0] != [-92.3, 57.0] or [-94.17, 58.77] in r: e('John Rae: a linha de 1853 não sai de York Factory')
+for s, m in M.items():  # toda linha com trecho reto de mais de 20 km avisa na ficha
+    for l in u(m).get('lin', []):
+        if max(km(a, b) for a, b in zip(l['p'], l['p'][1:])) > 20:
+            for g, w in (('pt', 'proximad|simplificad'), ('en', 'pproximate|implified'), ('es', 'proximad|implificad'), ('fr', 'pproximati|implifi')):
+                if not re.search(w, l.get('d', {}).get(g, '')): e(f'{s}: {l["n"]} com trecho reto longo sem aviso em {g}')
+for s, d in S.items():  # quem tem rota nova, trecho reto longo ou estrada em poucos pontos avisa também na legenda
+    ls = u(M[s]).get('lin', []) if s in M else []
+    if d.get('cap') and (d.get('entra', {}).get('lin') or d.get('entra', {}).get('rio') or s in ('k2', 'broad-peak', 'gasherbrum-i', 'nanga-parbat', 'hang-son-doong')):
+        for l, a in (('pt', 'Traçado aproximado, não serve para navegação.'), ('en', 'Approximate route, not for navigation.'), ('es', 'Trazado aproximado, no sirve para la navegación.'), ('fr', 'Tracé approximatif, à ne pas utiliser pour la navigation.')):
+            if a not in d['cap'][l]: e(f'{s}: legenda sem o aviso em {l}')
 print('entram:', n, '| páginas:', len(S), '| países conferidos:', bool(PAIS)); [print('AVISO', a) for a in AV]
 print('\n'.join('ERRO ' + x for x in ERR) if ERR else 'TUDO CERTO'); sys.exit(bool(ERR))

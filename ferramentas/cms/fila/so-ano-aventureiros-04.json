@@ -1,0 +1,122 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "SÓ COM SEGUNDA LEITURA. Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1ef28b324727c95a9bd9ca",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "igor-bely",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1442,
+      "ate": " na Ilha da ",
+      "depois": "1983, num veleiro"
+     },
+     {
+      "pos": 6688,
+      "ate": "/div></div><",
+      "depois": "Ilha da Reunião.<"
+     },
+     {
+      "pos": 9864,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4e25c7586d902c1c834fe90afd9790cc84137b6465a7b04b35fe7c9baab58d2b"
+   }
+  },
+  {
+   "id": "6b1ef28b324727c95a9bd9ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "igor-bely",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1455,
+      "ate": " at Réunion ",
+      "depois": "'>1983, on a sailboat"
+     },
+     {
+      "pos": 6687,
+      "ate": "/div></div><",
+      "depois": "at Réunion Island.<"
+     },
+     {
+      "pos": 9815,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "c24df98d2538662ca7d6a898b6a82dab82359ebfe73c15687a1462a02ea99229"
+   }
+  },
+  {
+   "id": "6b1ef28b324727c95a9bd9ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "igor-bely",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1503,
+      "ate": " en la isla ",
+      "depois": "1983, en un velero"
+     },
+     {
+      "pos": 6834,
+      "ate": "/div></div><",
+      "depois": "isla de la Reunión.<"
+     },
+     {
+      "pos": 10052,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "8ea30c1cafce4cc80230ad7eec9a33df2f32729be695224790ea0e7fc01ca2da"
+   }
+  },
+  {
+   "id": "6b1ef28b324727c95a9bd9ca",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "igor-bely",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1505,
+      "ate": " à l’île de ",
+      "depois": "1983, sur un voilier"
+     },
+     {
+      "pos": 6963,
+      "ate": "/div></div><",
+      "depois": "à La Réunion.<"
+     },
+     {
+      "pos": 10242,
+      "ate": ", \"sameAs\": ",
+      "depois": "\"birthDate\": \"1983\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "850af3570ded8c13e6484cd4eebafae81f8d9ae3b6584ad10b660bed28b6eb1b"
+   }
+  }
+ ]
+}

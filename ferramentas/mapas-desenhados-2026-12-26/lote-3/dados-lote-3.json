@@ -143,9 +143,7 @@
     "motivo": "a suavização para rotas longas tirava estas linhas do lugar"
    }
   ],
-  "sem_fonte_aberta": [
-   "Pokhara"
-  ],
+  "sem_fonte_aberta": [],
   "_chaves": [
    "abc",
    "birethanti",
@@ -284,120 +282,20 @@
  },
  "broad-peak": {
   "tipo": "destinos",
-  "estado": "pronta, decidir",
-  "bb": [
-   75.45,
-   76.9,
-   35.25,
-   35.95
-  ],
+  "estado": "pronta, sem rota por segurança",
   "cap": {
-   "pt": "Em vermelho, o caminho de Skardu a Shigar, Askole e, pelo Glaciar Baltoro, a Concordia. O tracejado mostra a saída pelo Gondogoro La até Hushe. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the way from Skardu to Shigar, Askole and, along the Baltoro Glacier, to Concordia. The dashed line shows the exit over the Gondogoro La to Hushe. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, el camino de Skardu a Shigar, Askole y, por el glaciar Baltoro, a Concordia. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, le chemin de Skardu à Shigar, à Askole puis, par le glacier du Baltoro, à Concordia. Les pointillés indiquent la sortie par le Gondogoro La jusqu’à Hushe. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "As linhas mostram expedições históricas: Conway em 1892, Herrligkoffer em 1954 e a primeira subida em 1957. O mapa não mostra o caminho de acesso, de propósito: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido informa que estrangeiros não podem ir a menos de 16 km da fronteira com a China, fora das passagens oficiais (avisos lidos em 26/12/2026). Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "The lines show historic expeditions: Conway in 1892, Herrligkoffer in 1954 and the first ascent in 1957. The map leaves out the access route on purpose: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom says foreigners may not go within 10 miles of the border with China, except at official crossings (advice read on 26 December 2026). Approximate route, not for navigation. Map: WAS, on Natural Earth.",
+   "es": "Las líneas muestran expediciones históricas: Conway en 1892, Herrligkoffer en 1954 y la primera ascensión en 1957. El mapa no muestra el camino de acceso, a propósito: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido informa de que los extranjeros no pueden ir a menos de 16 km de la frontera con China, fuera de los pasos oficiales (avisos leídos el 26/12/2026). Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "Les lignes montrent des expéditions historiques : Conway en 1892, Herrligkoffer en 1954 et la première ascension en 1957. La carte ne montre pas le chemin d’accès, et c’est voulu : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni indique que les étrangers ne peuvent pas aller à moins de 16 km de la frontière avec la Chine, hors des postes officiels (avis lus le 26/12/2026). Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+  },
+  "alt": {
+   "pt": "Mapa do Broad Peak com o glaciar Baltoro, Concordia, o K2, os Gasherbrum e as linhas das expedições de 1892, 1954 e 1957. Sem rota de acesso.",
+   "en": "Map of Broad Peak with the Baltoro Glacier, Concordia, K2, the Gasherbrums and the lines of the 1892, 1954 and 1957 expeditions. No access route.",
+   "es": "Mapa del Broad Peak con el glaciar Baltoro, Concordia, el K2, los Gasherbrum y las líneas de las expediciones de 1892, 1954 y 1957. Sin ruta de acceso.",
+   "fr": "Carte du Broad Peak avec le glacier du Baltoro, Concordia, le K2, les Gasherbrum et les lignes des expéditions de 1892, 1954 et 1957. Sans voie d’accès."
   },
   "px": 1,
-  "entra": {
-   "lin": [
-    {
-     "n": {
-      "pt": "Trekking de Skardu a Concordia",
-      "en": "Trek from Skardu to Concordia",
-      "es": "Trekking de Skardu a Concordia",
-      "fr": "Trek de Skardu à Concordia"
-     },
-     "lg": {
-      "pt": "Trekking do Baltoro",
-      "en": "Baltoro trek",
-      "es": "Trekking del Baltoro",
-      "fr": "Trek du Baltoro"
-     },
-     "c": "#ff5a4a",
-     "t": "line",
-     "p": [
-      [
-       75.633,
-       35.297
-      ],
-      [
-       75.74,
-       35.42
-      ],
-      [
-       75.5208,
-       35.7197
-      ],
-      [
-       75.815,
-       35.681
-      ],
-      [
-       76.1428,
-       35.6811
-      ],
-      [
-       76.285,
-       35.7292
-      ],
-      [
-       76.512,
-       35.745
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "De Skardu a Askole vai-se de jipe. De Askole, a pé, por Paiju e Urdukas, sobre a geleira do Baltoro, até Concordia. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "From Skardu to Askole the way is by jeep. From Askole it is on foot, past Paiju and Urdukas, over the Baltoro Glacier to Concordia. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "De Skardu a Askole se va en jeep. Desde Askole, a pie, por Paiju y Urdukas, sobre el glaciar Baltoro, hasta Concordia. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "De Skardu à Askole, on va en jeep. Depuis Askole, à pied, par Paiju et Urdukas, sur le glacier du Baltoro, jusqu’à Concordia. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    },
-    {
-     "n": {
-      "pt": "Saída pelo Gondogoro La até Hushe",
-      "en": "Exit over the Gondogoro La to Hushe",
-      "es": "Salida por el Gondogoro La hasta Hushe",
-      "fr": "Sortie par le Gondogoro La jusqu’à Hushe"
-     },
-     "lg": {
-      "pt": "Gondogoro La",
-      "en": "Gondogoro La",
-      "es": "Gondogoro La",
-      "fr": "Gondogoro La"
-     },
-     "c": "#ff5a4a",
-     "t": "dash",
-     "p": [
-      [
-       76.512,
-       35.745
-      ],
-      [
-       76.4744,
-       35.6525
-      ],
-      [
-       76.3572,
-       35.4525
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "O Gondogoro La passa de 5.500 m e tem gelo e risco de queda de pedras. Pede corda, guia e tempo firme. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "The Gondogoro La is above 5,500 m, with ice and rockfall risk. It calls for ropes, a guide and settled weather. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "El Gondogoro La supera los 5.500 m y tiene hielo y riesgo de caída de piedras. Pide cuerda, guía y tiempo estable. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le Gondogoro La dépasse 5 500 m, avec de la glace et un risque de chutes de pierres. Il faut des cordes, un guide et un temps stable. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    }
-   ]
-  },
-  "aviso": {
-   "pt": "Traçado aproximado, não serve para navegação.",
-   "en": "Approximate route, not for navigation.",
-   "es": "Trazado aproximado, no sirve para la navegación.",
-   "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
-  },
   "trocas": [
    {
     "ponto": "Gondogoro La",
@@ -458,15 +356,12 @@
   ],
   "sem_fonte_aberta": [],
   "_chaves": [
-   "askole",
-   "concordia",
-   "dusso",
    "gondogoro",
    "hushe",
-   "paiju",
-   "shigar",
-   "skardu",
-   "urdukas"
+   "paiju"
+  ],
+  "fora": [
+   "Rota de acesso e de caminhada até o campo-base: não desenhada, por decisão da conversa principal (26/12/2026). Avisos: https://travel.gc.ca/destinations/pakistan e https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks"
   ]
  },
  "cape-horn": {
@@ -643,7 +538,13 @@
    "pt": "O mapa não mostra o caminho até a montanha de propósito: o aviso dos Estados Unidos, de julho de 2026, diz “não viaje” para a Papua Central, onde estrangeiros já foram sequestrados. A mina de Grasberg fica a poucos quilômetros do cume, e não é permitido atravessá-la. Mapa: WAS, sobre Natural Earth.",
    "en": "The map leaves out the way to the mountain on purpose: the United States advisory of July 2026 says “Do not travel” to Central Papua, where foreigners have been kidnapped. The Grasberg mine lies a few kilometres from the summit, and crossing it is not allowed. Map: WAS, based on Natural Earth.",
    "es": "El mapa no muestra el camino hasta la montaña a propósito: el aviso de Estados Unidos, de julio de 2026, dice “no viaje” a Papúa Central, donde ya hubo secuestros de extranjeros. La mina de Grasberg queda a pocos kilómetros de la cumbre, y no está permitido atravesarla. Mapa: WAS, sobre Natural Earth.",
-   "fr": "La carte ne montre pas le chemin vers la montagne, et c’est voulu : l’avis des États-Unis de juillet 2026 demande de ne pas se rendre en Papouasie centrale, où des étrangers ont été enlevés. La mine de Grasberg est à quelques kilomètres du sommet, et il est interdit de la traverser. Carte : WAS, sur fond Natural Earth."
+   "fr": "La carte ne montre pas le chemin vers la montagne, et c’est voulu : l’avis des États-Unis de juillet 2026 demande de ne pas se rendre en Papouasie centrale, où des étrangers ont été enlevés. La mine de Grasberg est à quelques kilomètres du sommet, et il est interdit de la traverser. Carte : WAS, sur fond Natural Earth."
+  },
+  "alt": {
+   "pt": "Mapa do Puncak Jaya (Carstensz) com o campo-base, o Ngga Pulu, a mina de Grasberg, Tembagapura e Timika. Sem rota de acesso.",
+   "en": "Map of Puncak Jaya (Carstensz) with base camp, Ngga Pulu, the Grasberg mine, Tembagapura and Timika. No access route.",
+   "es": "Mapa del Puncak Jaya (Carstensz) con el campo base, el Ngga Pulu, la mina de Grasberg, Tembagapura y Timika. Sin ruta de acceso.",
+   "fr": "Carte du Puncak Jaya (Carstensz) avec le camp de base, le Ngga Pulu, la mine de Grasberg, Tembagapura et Timika. Sans voie d’accès."
   },
   "px": 1,
   "sem_fonte_aberta": [],
@@ -737,9 +638,7 @@
     ]
    ]
   },
-  "sem_fonte_aberta": [
-   "Coves dels Hams"
-  ],
+  "sem_fonte_aberta": [],
   "_chaves": [
    "anguila",
    "hams",
@@ -881,8 +780,8 @@
        27.953
       ],
       [
-       86.648,
-       27.958
+       86.6584,
+       27.9472
       ],
       [
        86.652,
@@ -911,6 +810,19 @@
   },
   "trocas": [
    {
+    "ponto": "Renjo La",
+    "de": [
+     86.648,
+     27.958
+    ],
+    "para": [
+     86.6584,
+     27.9472
+    ],
+    "motivo": "UTM 45R 466396 3091405, convertido; o mapa tinha 86,648; 27,958, a 1,6 km. A Wikipedia (Renjo_La) dá 27,98028 N, 86,66861 E, mas a página fala dos lagos",
+    "fonte": "https://peakbook.org/peakbook-element/101740/Renjo+La+Pass.html"
+   },
+   {
     "linhas": [
      "Há séculos: a rota do Nangpa La",
      "1954: primeira subida, pela crista noroeste",
@@ -920,9 +832,7 @@
     "motivo": "a suavização para rotas longas tirava estas linhas do lugar"
    }
   ],
-  "sem_fonte_aberta": [
-   "Renjo La"
-  ],
+  "sem_fonte_aberta": [],
   "_chaves": [
    "dole",
    "gokyo",
@@ -1233,120 +1143,20 @@
  },
  "gasherbrum-i": {
   "tipo": "destinos",
-  "estado": "pronta, decidir",
-  "bb": [
-   75.45,
-   76.9,
-   35.25,
-   35.95
-  ],
+  "estado": "pronta, sem rota por segurança",
   "cap": {
-   "pt": "Em vermelho, o caminho de Skardu a Shigar, Askole e, pelo Glaciar Baltoro, a Concordia. O tracejado mostra a saída pelo Gondogoro La até Hushe. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the way from Skardu to Shigar, Askole and, along the Baltoro Glacier, to Concordia. The dashed line shows the exit over the Gondogoro La to Hushe. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, el camino de Skardu a Shigar, Askole y, por el glaciar Baltoro, a Concordia. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, le chemin de Skardu à Shigar, Askole puis, par le glacier du Baltoro, Concordia. Le pointillé indique la sortie par le Gondogoro La jusqu’à Hushe. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "As linhas mostram expedições históricas: Conway em 1892, a primeira subida em 1958 e Messner e Habeler em 1975. O mapa não mostra o caminho de acesso, de propósito: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido informa que estrangeiros não podem ir a menos de 16 km da fronteira com a China, fora das passagens oficiais (avisos lidos em 26/12/2026). Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "The lines show historic expeditions: Conway in 1892, the first ascent in 1958 and Messner and Habeler in 1975. The map leaves out the access route on purpose: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom says foreigners may not go within 10 miles of the border with China, except at official crossings (advice read on 26 December 2026). Approximate route, not for navigation. Map: WAS, on Natural Earth.",
+   "es": "Las líneas muestran expediciones históricas: Conway en 1892, la primera ascensión en 1958 y Messner y Habeler en 1975. El mapa no muestra el camino de acceso, a propósito: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido informa de que los extranjeros no pueden ir a menos de 16 km de la frontera con China, fuera de los pasos oficiales (avisos leídos el 26/12/2026). Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "Les lignes montrent des expéditions historiques : Conway en 1892, la première ascension en 1958, puis Messner et Habeler en 1975. La carte ne montre pas le chemin d’accès, et c’est voulu : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni indique que les étrangers ne peuvent pas aller à moins de 16 km de la frontière avec la Chine, hors des postes officiels (avis lus le 26/12/2026). Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+  },
+  "alt": {
+   "pt": "Mapa do Gasherbrum I com o glaciar Baltoro, Concordia, o K2, o Broad Peak e as linhas das expedições de 1892, 1958 e 1975. Sem rota de acesso.",
+   "en": "Map of Gasherbrum I with the Baltoro Glacier, Concordia, K2, Broad Peak and the lines of the 1892, 1958 and 1975 expeditions. No access route.",
+   "es": "Mapa del Gasherbrum I con el glaciar Baltoro, Concordia, el K2, el Broad Peak y las líneas de las expediciones de 1892, 1958 y 1975. Sin ruta de acceso.",
+   "fr": "Carte du Gasherbrum I avec le glacier du Baltoro, Concordia, le K2, le Broad Peak et les lignes des expéditions de 1892, 1958 et 1975. Sans voie d’accès."
   },
   "px": 1,
-  "entra": {
-   "lin": [
-    {
-     "n": {
-      "pt": "Trekking de Skardu a Concordia",
-      "en": "Trek from Skardu to Concordia",
-      "es": "Trekking de Skardu a Concordia",
-      "fr": "Trek de Skardu à Concordia"
-     },
-     "lg": {
-      "pt": "Trekking do Baltoro",
-      "en": "Baltoro trek",
-      "es": "Trekking del Baltoro",
-      "fr": "Trek du Baltoro"
-     },
-     "c": "#ff5a4a",
-     "t": "line",
-     "p": [
-      [
-       75.633,
-       35.297
-      ],
-      [
-       75.74,
-       35.42
-      ],
-      [
-       75.5208,
-       35.7197
-      ],
-      [
-       75.815,
-       35.681
-      ],
-      [
-       76.1428,
-       35.6811
-      ],
-      [
-       76.285,
-       35.7292
-      ],
-      [
-       76.512,
-       35.745
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "De Skardu a Askole vai-se de jipe. De Askole, a pé, por Paiju e Urdukas, sobre a geleira do Baltoro, até Concordia. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "From Skardu to Askole the way is by jeep. From Askole it is on foot, past Paiju and Urdukas, over the Baltoro Glacier to Concordia. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "De Skardu a Askole se va en jeep. Desde Askole, a pie, por Paiju y Urdukas, sobre el glaciar Baltoro, hasta Concordia. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "De Skardu à Askole, on va en jeep. Depuis Askole, à pied, par Paiju et Urdukas, sur le glacier du Baltoro, jusqu’à Concordia. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    },
-    {
-     "n": {
-      "pt": "Saída pelo Gondogoro La até Hushe",
-      "en": "Exit over the Gondogoro La to Hushe",
-      "es": "Salida por el Gondogoro La hasta Hushe",
-      "fr": "Sortie par le Gondogoro La jusqu’à Hushe"
-     },
-     "lg": {
-      "pt": "Gondogoro La",
-      "en": "Gondogoro La",
-      "es": "Gondogoro La",
-      "fr": "Gondogoro La"
-     },
-     "c": "#ff5a4a",
-     "t": "dash",
-     "p": [
-      [
-       76.512,
-       35.745
-      ],
-      [
-       76.4744,
-       35.6525
-      ],
-      [
-       76.3572,
-       35.4525
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "O Gondogoro La passa de 5.500 m e tem gelo e risco de queda de pedras. Pede corda, guia e tempo firme. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "The Gondogoro La is above 5,500 m, with ice and rockfall risk. It calls for ropes, a guide and settled weather. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "El Gondogoro La supera los 5.500 m y tiene hielo y riesgo de caída de piedras. Pide cuerda, guía y tiempo estable. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le Gondogoro La dépasse 5 500 m, avec de la glace et un risque de chutes de pierres. Il faut des cordes, un guide et un temps stable. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    }
-   ]
-  },
-  "aviso": {
-   "pt": "Traçado aproximado, não serve para navegação.",
-   "en": "Approximate route, not for navigation.",
-   "es": "Trazado aproximado, no sirve para la navegación.",
-   "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
-  },
   "trocas": [
    {
     "ponto": "Gondogoro La",
@@ -1407,20 +1217,18 @@
   ],
   "sem_fonte_aberta": [],
   "_chaves": [
-   "askole",
-   "concordia",
-   "dusso",
    "gondogoro",
    "hushe",
-   "paiju",
-   "shigar",
-   "skardu",
-   "urdukas"
+   "paiju"
+  ],
+  "fora": [
+   "Rota de acesso e de caminhada até o campo-base: não desenhada, por decisão da conversa principal (26/12/2026). Avisos: https://travel.gc.ca/destinations/pakistan e https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks"
   ]
  },
  "hang-son-doong": {
   "tipo": "destinos",
   "estado": "pronta",
+  "so": 1,
   "lin_trocadas": {
    "0": {
     "n": {
@@ -1465,10 +1273,16 @@
    }
   },
   "cap": {
-   "pt": "Em amarelo, o caminho da expedição britânica de 2009, desde a estrada 20, por Ban Đoòng, até Hang Én. Só se entra em Sơn Đoòng com a operadora autorizada, e o mapa não mostra o trecho final. Traçado aproximado, não serve para navegação. Mapa: WAS.",
-   "en": "In yellow, the path of the 2009 British expedition from Road 20 through Ban Đoòng to Hang Én. Sơn Đoòng can only be entered with the authorised operator, and the map leaves out the last stretch. Approximate route, not for navigation. Map: WAS.",
-   "es": "En amarillo, el camino de la expedición británica de 2009, desde la carretera 20, por Ban Đoòng, hasta Hang Én. En Sơn Đoòng solo se entra con la operadora autorizada, y el mapa no muestra el tramo final. Trazado aproximado, no sirve para la navegación. Mapa: WAS.",
-   "fr": "En jaune, le chemin de l’expédition britannique de 2009, depuis la route 20, par Ban Đoòng, jusqu’à Hang Én. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé, et la carte ne montre pas la dernière partie. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS."
+   "pt": "Em amarelo, o caminho da expedição britânica de 2009, desde a estrada 20, por Ban Đoòng, até Hang Én. Só se entra em Sơn Đoòng com a operadora autorizada, e o mapa não mostra o trecho final nem a entrada. Traçado aproximado, não serve para navegação. Mapa: WAS.",
+   "en": "In yellow, the path of the 2009 British expedition from Road 20 through Ban Đoòng to Hang Én. Sơn Đoòng can only be entered with the authorised operator, and the map leaves out the last stretch and the entrance. Approximate route, not for navigation. Map: WAS.",
+   "es": "En amarillo, el camino de la expedición británica de 2009, desde la carretera 20, por Ban Đoòng, hasta Hang Én. En Sơn Đoòng solo se entra con la operadora autorizada, y el mapa no muestra el tramo final ni la entrada. Trazado aproximado, no sirve para la navegación. Mapa: WAS.",
+   "fr": "En jaune, le chemin de l’expédition britannique de 2009, depuis la route 20, par Ban Đoòng, jusqu’à Hang Én. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé, et la carte ne montre ni la dernière partie ni l’entrée. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS."
+  },
+  "alt": {
+   "pt": "Mapa do parque Phong Nha-Kẻ Bàng com o caminho de 2009 até Hang Én, a Gruta de Phong Nha, a Gruta do Paraíso, a vila de Phong Nha e Đồng Hới. A entrada de Sơn Đoòng não aparece.",
+   "en": "Map of Phong Nha-Kẻ Bàng park with the 2009 path to Hang Én, Phong Nha Cave, Paradise Cave, the village of Phong Nha and Đồng Hới. The entrance to Sơn Đoòng is not shown.",
+   "es": "Mapa del parque Phong Nha-Kẻ Bàng con el camino de 2009 hasta Hang Én, la cueva de Phong Nha, la cueva del Paraíso, el pueblo de Phong Nha y Đồng Hới. La entrada de Sơn Đoòng no aparece.",
+   "fr": "Carte du parc de Phong Nha-Kẻ Bàng avec le chemin de 2009 jusqu’à Hang Én, la grotte de Phong Nha, la grotte du Paradis, le village de Phong Nha et Đồng Hới. L’entrée de Sơn Đoòng n’est pas indiquée."
   },
   "px": 1,
   "aviso": {
@@ -1479,13 +1293,40 @@
   },
   "trocas": [
    {
+    "ponto": "Phong Nha",
+    "de": [
+     106.31,
+     17.605
+    ],
+    "para": [
+     106.3053,
+     17.6119
+    ],
+    "ficha": {
+     "pt": "A vila onde fica o centro de turismo do Parque Nacional Phong Nha-Kẻ Bàng. Em Sơn Đoòng só se entra com a operadora autorizada; por isso o mapa não mostra a entrada da caverna.",
+     "en": "The village where the tourism centre of Phong Nha-Kẻ Bàng National Park is based. Sơn Đoòng can only be entered with the authorised operator, so the map does not show the cave entrance.",
+     "es": "El pueblo donde está el centro de turismo del Parque Nacional Phong Nha-Kẻ Bàng. En Sơn Đoòng solo se entra con la operadora autorizada; por eso el mapa no muestra la entrada de la cueva.",
+     "fr": "Le village où se trouve le centre touristique du parc national de Phong Nha-Kẻ Bàng. On n’entre à Sơn Đoòng qu’avec l’opérateur autorisé : la carte ne montre donc pas l’entrée de la grotte."
+    },
+    "fonte": "https://en.wikipedia.org/wiki/Phong_Nha"
+   },
+   {
+    "sai_do_mapa": "p",
+    "entra": {
+     "so": 1
+    },
+    "motivo": "o alfinete vinha da camada Cavernas, na entrada exata; só nesta página, o mapa deixa a camada de fora (so:1) e a ficha vai para a vila de Phong Nha"
+   },
+   {
     "linha": 0,
     "corta": "6 para 4 pontos, para em Hang Én",
     "motivo": "não mostrar a entrada de Sơn Đoòng, que só se visita com a operadora autorizada"
    }
   ],
   "sem_fonte_aberta": [],
-  "_chaves": []
+  "_chaves": [
+   "pnha"
+  ]
  },
  "iguazu-national-park": {
   "tipo": "destinos",
@@ -1524,9 +1365,47 @@
     ]
    ]
   },
+  "trocas": [
+   {
+    "linha": "1853–1854: Pelly Bay e o estreito de Rae",
+    "tira_do_inicio": [
+     [
+      -94.17,
+      58.77
+     ]
+    ],
+    "poe_no_inicio": [
+     [
+      -92.3,
+      57.0
+     ],
+     [
+      -91.0,
+      58.0
+     ]
+    ],
+    "texto_novo": {
+     "pt": "Em junho de 1853 Rae saiu de York Factory com dois barcos e doze homens. Passou o inverno em Repulse Bay e, em 1854, seguiu para Pelly Bay, onde os inuítes lhe contaram o destino dos homens de Franklin. Descobriu também que a ilha do Rei Guilherme era uma ilha: o estreito de Rae era o último elo navegável da Passagem Noroeste.",
+     "en": "In June 1853 Rae left York Factory with two boats and twelve men. He wintered at Repulse Bay and in 1854 went on to Pelly Bay, where the Inuit told him the fate of Franklin’s men. He also found that King William Island was an island: Rae Strait was the last navigable link of the Northwest Passage.",
+     "es": "En junio de 1853 Rae salió de York Factory con dos barcos y doce hombres. Pasó el invierno en Repulse Bay y en 1854 siguió hasta Pelly Bay, donde los inuit le contaron el destino de los hombres de Franklin. Descubrió además que la isla del Rey Guillermo era una isla: el estrecho de Rae era el último eslabón navegable del Paso del Noroeste.",
+     "fr": "En juin 1853, Rae quitta York Factory avec deux bateaux et douze hommes. Il passa l’hiver à Repulse Bay et, en 1854, poursuivit jusqu’à Pelly Bay, où les Inuits lui racontèrent le sort des hommes de Franklin. Il découvrit aussi que la terre du Roi-Guillaume est une île : le détroit de Rae était le dernier maillon navigable du passage du Nord-Ouest."
+    },
+    "motivo": "a linha começava em Churchill; Rae saiu de York Factory em junho de 1853 (http://www.biographi.ca/en/bio/rae_john_1813_93_12E.html e https://en.wikipedia.org/wiki/John_Rae_(explorer), que dá 24 de junho)"
+   },
+   {
+    "linhas": [
+     "1846–1847: até Repulse Bay e a costa de Boothia",
+     "1851: costas sul e leste da ilha Victoria",
+     "1853–1854: Pelly Bay e o estreito de Rae"
+    ],
+    "ficha": "entra no fim: Traçado aproximado.",
+    "motivo": "trechos retos longos sem aviso"
+   }
+  ],
   "sem_fonte_aberta": [],
   "_chaves": [
-   "churchill"
+   "churchill",
+   "yorkfactory"
   ]
  },
  "jules-dumont-durville": {
@@ -1582,6 +1461,18 @@
     ]
    ]
   },
+  "trocas": [
+   {
+    "linhas": [
+     "1837–1838: do Atlântico à primeira tentativa no gelo",
+     "1838–1839: Pacífico e sudeste da Ásia",
+     "1838–1839: Pacífico e sudeste da Ásia",
+     "1839–1840: Terra Adélia e volta à França"
+    ],
+    "ficha": "entra no fim: Traçado aproximado.",
+    "motivo": "trechos retos longos sem aviso"
+   }
+  ],
   "sem_fonte_aberta": [],
   "_chaves": [
    "milos",
@@ -1590,153 +1481,20 @@
  },
  "k2": {
   "tipo": "destinos",
-  "estado": "pronta, decidir",
+  "estado": "pronta, sem rota por segurança",
   "cap": {
-   "pt": "Em vermelho, o caminho de Skardu ao campo-base do K2, de jipe até Askole e depois a pé pelo Baltoro. O tracejado mostra a saída pelo Gondogoro La até Hushe. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the way from Skardu to K2 Base Camp, by jeep to Askole and then on foot along the Baltoro. The dashed line shows the exit over Gondogoro La to Hushe. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, el camino de Skardu al campo base del K2, en jeep hasta Askole y luego a pie por el Baltoro. La línea discontinua muestra la salida por el Gondogoro La hasta Hushe. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, le chemin de Skardu au camp de base du K2, en jeep jusqu’à Askole puis à pied par le Baltoro. Le pointillé indique la sortie par le Gondogoro La jusqu’à Hushe. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "As linhas mostram expedições históricas: Younghusband em 1887, o duque dos Abruzzi em 1909 e a primeira subida em 1954. O mapa não mostra o caminho de acesso, de propósito: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido informa que estrangeiros não podem ir a menos de 16 km da fronteira com a China, fora das passagens oficiais (avisos lidos em 26/12/2026). Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "The lines show historic expeditions: Younghusband in 1887, the Duke of the Abruzzi in 1909 and the first ascent in 1954. The map leaves out the access route on purpose: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom says foreigners may not go within 10 miles of the border with China, except at official crossings (advice read on 26 December 2026). Approximate route, not for navigation. Map: WAS, on Natural Earth.",
+   "es": "Las líneas muestran expediciones históricas: Younghusband en 1887, el duque de los Abruzos en 1909 y la primera ascensión en 1954. El mapa no muestra el camino de acceso, a propósito: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido informa de que los extranjeros no pueden ir a menos de 16 km de la frontera con China, fuera de los pasos oficiales (avisos leídos el 26/12/2026). Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "Les lignes montrent des expéditions historiques : Younghusband en 1887, le duc des Abruzzes en 1909 et la première ascension en 1954. La carte ne montre pas le chemin d’accès, et c’est voulu : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni indique que les étrangers ne peuvent pas aller à moins de 16 km de la frontière avec la Chine, hors des postes officiels (avis lus le 26/12/2026). Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+  },
+  "alt": {
+   "pt": "Mapa do K2 com Skardu, Askole, Concordia, o campo-base e as linhas das expedições de 1887, 1909 e 1954. Sem rota de acesso.",
+   "en": "Map of K2 with Skardu, Askole, Concordia, base camp and the lines of the 1887, 1909 and 1954 expeditions. No access route.",
+   "es": "Mapa del K2 con Skardu, Askole, Concordia, el campo base y las líneas de las expediciones de 1887, 1909 y 1954. Sin ruta de acceso.",
+   "fr": "Carte du K2 avec Skardu, Askole, Concordia, le camp de base et les lignes des expéditions de 1887, 1909 et 1954. Sans voie d’accès."
   },
   "px": 1,
-  "entra": {
-   "pts": [
-    [
-     76.1428,
-     35.6811,
-     {
-      "pt": "Paiju",
-      "en": "Paiju",
-      "es": "Paiju",
-      "fr": "Paiju"
-     },
-     "poi"
-    ],
-    [
-     76.285,
-     35.7292,
-     {
-      "pt": "Urdukas",
-      "en": "Urdukas",
-      "es": "Urdukas",
-      "fr": "Urdukas"
-     },
-     "poi"
-    ],
-    [
-     75.74,
-     35.42,
-     {
-      "pt": "Shigar",
-      "en": "Shigar",
-      "es": "Shigar",
-      "fr": "Shigar"
-     },
-     "cid"
-    ]
-   ],
-   "lin": [
-    {
-     "n": {
-      "pt": "Trekking de Skardu ao campo-base do K2",
-      "en": "Trek from Skardu to K2 Base Camp",
-      "es": "Trekking de Skardu al campo base del K2",
-      "fr": "Trek de Skardu au camp de base du K2"
-     },
-     "lg": {
-      "pt": "Trekking do Baltoro",
-      "en": "Baltoro trek",
-      "es": "Trekking del Baltoro",
-      "fr": "Trek du Baltoro"
-     },
-     "c": "#ff5a4a",
-     "t": "line",
-     "p": [
-      [
-       75.633,
-       35.297
-      ],
-      [
-       75.74,
-       35.42
-      ],
-      [
-       75.5208,
-       35.7197
-      ],
-      [
-       75.815,
-       35.681
-      ],
-      [
-       76.1428,
-       35.6811
-      ],
-      [
-       76.285,
-       35.7292
-      ],
-      [
-       76.512,
-       35.745
-      ],
-      [
-       76.51,
-       35.835
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "De Skardu a Askole vai-se de jipe. De Askole, a pé, por Paiju e Urdukas, sobre a geleira do Baltoro, até Concordia. Dali se segue ao norte até o campo-base do K2. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "From Skardu to Askole the way is by jeep. From Askole it is on foot, past Paiju and Urdukas, over the Baltoro Glacier to Concordia. From there the way goes north to K2 Base Camp. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "De Skardu a Askole se va en jeep. Desde Askole, a pie, por Paiju y Urdukas, sobre el glaciar Baltoro, hasta Concordia. De allí se sigue al norte hasta el campo base del K2. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "De Skardu à Askole, on va en jeep. Depuis Askole, à pied, par Paiju et Urdukas, sur le glacier du Baltoro, jusqu’à Concordia. De là, on continue vers le nord jusqu’au camp de base du K2. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    },
-    {
-     "n": {
-      "pt": "Saída pelo Gondogoro La até Hushe",
-      "en": "Exit over the Gondogoro La to Hushe",
-      "es": "Salida por el Gondogoro La hasta Hushe",
-      "fr": "Sortie par le Gondogoro La jusqu’à Hushe"
-     },
-     "lg": {
-      "pt": "Gondogoro La",
-      "en": "Gondogoro La",
-      "es": "Gondogoro La",
-      "fr": "Gondogoro La"
-     },
-     "c": "#ff5a4a",
-     "t": "dash",
-     "p": [
-      [
-       76.512,
-       35.745
-      ],
-      [
-       76.4744,
-       35.6525
-      ],
-      [
-       76.3572,
-       35.4525
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "O Gondogoro La passa de 5.500 m e tem gelo e risco de queda de pedras. Pede corda, guia e tempo firme. Perto da fronteira com a China, o Canadá desaconselha qualquer viagem a menos de 10 km, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km fora das passagens oficiais. A trilha exige licença. Traçado aproximado, não serve para navegação.",
-      "en": "The Gondogoro La is above 5,500 m, with ice and rockfall risk. It calls for ropes, a guide and settled weather. Near the border with China, Canada advises against all travel within 10 km, and the United Kingdom says foreigners may not go within 10 miles except at official crossings. The trek requires a permit. Approximate route, not for navigation.",
-      "es": "El Gondogoro La supera los 5.500 m y tiene hielo y riesgo de caída de piedras. Pide cuerda, guía y tiempo estable. Cerca de la frontera con China, Canadá desaconseja todo viaje a menos de 10 km, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km fuera de los pasos oficiales. La ruta exige permiso. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le Gondogoro La dépasse 5 500 m, avec de la glace et un risque de chutes de pierres. Il faut des cordes, un guide et un temps stable. Près de la frontière chinoise, le Canada déconseille tout voyage à moins de 10 km, et le Royaume-Uni indique que les étrangers ne peuvent pas s’approcher à moins de 16 km hors des postes officiels. Le trek exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    }
-   ]
-  },
-  "aviso": {
-   "pt": "Traçado aproximado, não serve para navegação.",
-   "en": "Approximate route, not for navigation.",
-   "es": "Trazado aproximado, no sirve para la navegación.",
-   "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
-  },
   "trocas": [
    {
     "ponto": "Gondogoro La",
@@ -1790,30 +1548,23 @@
     "motivo": "a suavização para rotas longas tirava estas linhas do lugar"
    }
   ],
-  "sem_fonte_aberta": [
-   "Campo-base do K2"
-  ],
+  "sem_fonte_aberta": [],
   "_chaves": [
-   "askole",
-   "concordia",
-   "dusso",
    "gondogoro",
-   "hushe",
-   "k2bc",
-   "paiju",
-   "shigar",
-   "skardu",
-   "urdukas"
+   "hushe"
+  ],
+  "fora": [
+   "Rota de acesso e de caminhada até o campo-base: não desenhada, por decisão da conversa principal (26/12/2026). Avisos: https://travel.gc.ca/destinations/pakistan e https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks"
   ]
  },
  "kangchenjunga": {
   "tipo": "destinos",
   "estado": "pronta",
   "cap": {
-   "pt": "Em vermelho, o trekking de Taplejung ao campo-base norte, em Pangpema. O tracejado mostra o caminho ao campo-base sul, em Oktang, e a trilha de Yuksom ao Goecha La, no Sikkim. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the trek from Taplejung to the north base camp, at Pangpema. The dashed lines show the route to the south base camp, at Oktang, and the trail from Yuksom to Goecha La, in Sikkim. Approximate route, not for navigation. Map: WAS, based on Natural Earth.",
-   "es": "En rojo, el trekking de Taplejung al campo base norte, en Pangpema. Las líneas discontinuas muestran el camino al campo base sur, en Oktang, y el sendero de Yuksom al Goecha La, en Sikkim. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, le trek de Taplejung au camp de base nord, à Pangpema. Les pointillés indiquent le chemin du camp de base sud, à Oktang, et le sentier de Yuksom au Goecha La, au Sikkim. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "Em vermelho, o trekking de Taplejung ao campo-base norte, em Pangpema. O tracejado mostra o caminho ao campo-base sul, em Oktang, e a trilha de Yuksom ao Goecha La, no Sikkim. No Nepal a área é restrita, com licença e guia obrigatórios. No Sikkim, as agências param antes do passo. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "In red, the trek from Taplejung to the north base camp, at Pangpema. The dashed lines show the route to the south base camp, at Oktang, and the trail from Yuksom to Goecha La, in Sikkim. In Nepal the area is restricted, with a compulsory permit and guide. In Sikkim, agencies stop before the pass. Approximate route, not for navigation. Map: WAS, based on Natural Earth.",
+   "es": "En rojo, el trekking de Taplejung al campo base norte, en Pangpema. Las líneas discontinuas muestran el camino al campo base sur, en Oktang, y el sendero de Yuksom al Goecha La, en Sikkim. En Nepal la zona es restringida, con permiso y guía obligatorios. En Sikkim, las agencias paran antes del paso. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "En rouge, le trek de Taplejung au camp de base nord, à Pangpema. Les pointillés indiquent le chemin du camp de base sud, à Oktang, et le sentier de Yuksom au Goecha La, au Sikkim. Au Népal, la zone est réglementée, avec permis et guide obligatoires. Au Sikkim, les agences s’arrêtent avant le col. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
   },
   "px": 1,
   "entra": {
@@ -1911,10 +1662,10 @@
      ],
      "cru": 1,
      "d": {
-      "pt": "O caminho segue o rio Tamur e depois o Ghunsa Khola, passa pela vila de Ghunsa e por Lhonak e chega a Pangpema. É remoto, e o socorro pode demorar. No Nepal, os Estados Unidos dizem que estrangeiro sem grupo precisa contratar guia local licenciado nos parques e áreas protegidas: confirme a regra e as licenças antes de ir. Traçado aproximado, não serve para navegação.",
-      "en": "The trail follows the Tamur river and then the Ghunsa Khola, passes the village of Ghunsa and Lhonak and reaches Pangpema. It is remote, and rescue can take time. In Nepal, the United States says foreigners trekking without a group must hire a licensed local guide in parks and protected areas: check the rule and the permits before you go. Approximate route, not for navigation.",
-      "es": "El camino sigue el río Tamur y después el Ghunsa Khola, pasa por la aldea de Ghunsa y por Lhonak y llega a Pangpema. Es remoto, y el rescate puede tardar. En Nepal, Estados Unidos dice que el extranjero sin grupo debe contratar un guía local con licencia en los parques y áreas protegidas: confirma la regla y los permisos antes de ir. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le chemin suit la rivière Tamur puis la Ghunsa Khola, passe par le village de Ghunsa et par Lhonak et arrive à Pangpema. C’est isolé, et les secours peuvent tarder. Au Népal, les États-Unis indiquent que l’étranger sans groupe doit engager un guide local agréé dans les parcs et zones protégées : vérifiez la règle et les permis avant de partir. Tracé approximatif, à ne pas utiliser pour la navigation."
+      "pt": "O caminho segue o rio Tamur e depois o Ghunsa Khola, passa pela vila de Ghunsa e por Lhonak e chega a Pangpema. É remoto, e o socorro pode demorar. A área é restrita: é preciso licença, guia licenciado e agência registrada. Traçado aproximado, não serve para navegação.",
+      "en": "The trail follows the Tamur river and then the Ghunsa Khola, passes the village of Ghunsa and Lhonak and reaches Pangpema. It is remote, and rescue can take time. This is a restricted area: a permit, a licensed guide and a registered agency are required. Approximate route, not for navigation.",
+      "es": "El camino sigue el río Tamur y después el Ghunsa Khola, pasa por la aldea de Ghunsa y por Lhonak y llega a Pangpema. Es remoto, y el rescate puede tardar. La zona es restringida: hacen falta permiso, guía con licencia y agencia registrada. Trazado aproximado, no sirve para la navegación.",
+      "fr": "Le chemin suit la rivière Tamur puis la Ghunsa Khola, passe par le village de Ghunsa et par Lhonak et arrive à Pangpema. C’est isolé, et les secours peuvent tarder. La zone est réglementée : il faut un permis, un guide agréé et une agence enregistrée. Tracé approximatif, à ne pas utiliser pour la navigation."
      }
     },
     {
@@ -1952,10 +1703,10 @@
      ],
      "cru": 1,
      "d": {
-      "pt": "O caminho do sul passa por Yamphudin e Tseram e sobe ao lado da geleira Yalung até Oktang. No Nepal, os Estados Unidos dizem que estrangeiro sem grupo precisa contratar guia local licenciado nos parques e áreas protegidas: confirme a regra e as licenças antes de ir. Traçado aproximado, não serve para navegação.",
-      "en": "The southern trail passes Yamphudin and Tseram and climbs beside the Yalung glacier to Oktang. In Nepal, the United States says foreigners trekking without a group must hire a licensed local guide in parks and protected areas: check the rule and the permits before you go. Approximate route, not for navigation.",
-      "es": "El camino del sur pasa por Yamphudin y Tseram y sube junto al glaciar Yalung hasta Oktang. En Nepal, Estados Unidos dice que el extranjero sin grupo debe contratar un guía local con licencia en los parques y áreas protegidas: confirma la regla y los permisos antes de ir. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le chemin du sud passe par Yamphudin et Tseram et monte le long du glacier Yalung jusqu’à Oktang. Au Népal, les États-Unis indiquent que l’étranger sans groupe doit engager un guide local agréé dans les parcs et zones protégées : vérifiez la règle et les permis avant de partir. Tracé approximatif, à ne pas utiliser pour la navigation."
+      "pt": "O caminho do sul passa por Yamphudin e Tseram e sobe ao lado da geleira Yalung até Oktang. A área é restrita: é preciso licença, guia licenciado e agência registrada. Traçado aproximado, não serve para navegação.",
+      "en": "The southern trail passes Yamphudin and Tseram and climbs beside the Yalung glacier to Oktang. This is a restricted area: a permit, a licensed guide and a registered agency are required. Approximate route, not for navigation.",
+      "es": "El camino del sur pasa por Yamphudin y Tseram y sube junto al glaciar Yalung hasta Oktang. La zona es restringida: hacen falta permiso, guía con licencia y agencia registrada. Trazado aproximado, no sirve para la navegación.",
+      "fr": "Le chemin du sud passe par Yamphudin et Tseram et monte le long du glacier Yalung jusqu’à Oktang. La zone est réglementée : il faut un permis, un guide agréé et une agence enregistrée. Tracé approximatif, à ne pas utiliser pour la navigation."
      }
     },
     {
@@ -1989,10 +1740,10 @@
      ],
      "cru": 1,
      "d": {
-      "pt": "Do lado indiano, a trilha sai de Yuksom, passa por Dzongri e sobe até o Goecha La, a 4.940 m. Confirme com uma agência registrada as licenças exigidas e se o passo está aberto. Traçado aproximado, não serve para navegação.",
-      "en": "On the Indian side, the trail leaves Yuksom, passes Dzongri and climbs to the Goecha La, at 4,940 m. Check with a registered agency which permits are required and whether the pass is open. Approximate route, not for navigation.",
-      "es": "Del lado indio, el sendero sale de Yuksom, pasa por Dzongri y sube hasta el Goecha La, a 4.940 m. Confirma con una agencia registrada los permisos exigidos y si el paso está abierto. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Côté indien, le sentier part de Yuksom, passe par Dzongri et monte au Goecha La, à 4 940 m. Vérifiez auprès d’une agence enregistrée les permis exigés et si le col est ouvert. Tracé approximatif, à ne pas utiliser pour la navigation."
+      "pt": "Do lado indiano, a trilha sai de Yuksom, passa por Dzongri e segue na direção do Goecha La, de 4.940 m. As agências param no View Point 1, a cerca de 4.600 m, e uma delas diz que não é permitido passar dali: pergunte antes de contratar. Estrangeiro precisa de licença e de guia. Traçado aproximado, não serve para navegação.",
+      "en": "On the Indian side, the trail leaves Yuksom, passes Dzongri and heads for the Goecha La, at 4,940 m. Agencies stop at View Point 1, at about 4,600 m, and one of them says going beyond it is not allowed: ask before you book. Foreigners need a permit and a guide. Approximate route, not for navigation.",
+      "es": "Del lado indio, el sendero sale de Yuksom, pasa por Dzongri y sigue hacia el Goecha La, de 4.940 m. Las agencias paran en el View Point 1, a unos 4.600 m, y una de ellas dice que no está permitido pasar de allí: pregunta antes de contratar. El extranjero necesita permiso y guía. Trazado aproximado, no sirve para la navegación.",
+      "fr": "Côté indien, le sentier part de Yuksom, passe par Dzongri et se dirige vers le Goecha La, à 4 940 m. Les agences s’arrêtent au View Point 1, à environ 4 600 m, et l’une d’elles indique qu’il est interdit d’aller au-delà : renseignez-vous avant de réserver. L’étranger a besoin d’un permis et d’un guide. Tracé approximatif, à ne pas utiliser pour la navigation."
      }
     }
    ]
@@ -2250,7 +2001,7 @@
   "cap": {
    "pt": "Em vermelho, o trekking de Tumlingtar ao campo-base do Makalu pelo vale do Arun e pelo vale do Barun. A linha amarela mostra a primeira subida ao cume, em 1955. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
    "en": "In red, the trek from Tumlingtar to Makalu Base Camp through the Arun and Barun valleys. The yellow line shows the first ascent, in 1955. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, el trekking de Tumlingtar al campamento base del Makalu por el valle del Arun y el valle del Barun. La línea amarilla muestra la primera ascensión, en 1955. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "es": "En rojo, el trekking de Tumlingtar al campo base del Makalu por el valle del Arun y el valle del Barun. La línea amarilla muestra la primera ascensión, en 1955. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
    "fr": "En rouge, le trek de Tumlingtar au camp de base du Makalu par la vallée de l’Arun et la vallée du Barun. La ligne jaune indique la première ascension, en 1955. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
   },
   "px": 1,
@@ -2302,8 +2053,8 @@
        27.58
       ],
       [
-       87.236,
-       27.618
+       87.2528,
+       27.6281
       ],
       [
        87.205,
@@ -2324,10 +2075,10 @@
      ],
      "cru": 1,
      "d": {
-      "pt": "O caminho segue o vale do Arun até Num, passa por Seduwa e Tashigaon, cruza os passos perto de Khongma Danda e sobe o vale do Barun até o campo-base. Depois de Tashigaon há pouco apoio. No Nepal, os Estados Unidos dizem que estrangeiro sem grupo precisa contratar guia local licenciado nos parques e áreas protegidas: confirme a regra e as licenças antes de ir. Traçado aproximado, não serve para navegação.",
-      "en": "The trail follows the Arun valley to Num, passes Seduwa and Tashigaon, crosses the passes near Khongma Danda and climbs the Barun valley to base camp. There is little support after Tashigaon. In Nepal, the United States says foreigners trekking without a group must hire a licensed local guide in parks and protected areas: check the rule and the permits before you go. Approximate route, not for navigation.",
-      "es": "El camino sigue el valle del Arun hasta Num, pasa por Seduwa y Tashigaon, cruza los pasos cerca de Khongma Danda y sube el valle del Barun hasta el campo base. Después de Tashigaon hay poco apoyo. En Nepal, Estados Unidos dice que el extranjero sin grupo debe contratar un guía local con licencia en los parques y áreas protegidas: confirma la regla y los permisos antes de ir. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Le chemin suit la vallée de l’Arun jusqu’à Num, passe par Seduwa et Tashigaon, franchit les cols près de Khongma Danda et remonte la vallée de la Barun jusqu’au camp de base. Après Tashigaon, il y a peu de services. Au Népal, les États-Unis indiquent que l’étranger sans groupe doit engager un guide local agréé dans les parcs et zones protégées : vérifiez la règle et les permis avant de partir. Tracé approximatif, à ne pas utiliser pour la navigation."
+      "pt": "O caminho segue o vale do Arun até Num, passa por Seduwa e Tashigaon, cruza os passos perto de Khongma Danda e sobe o vale do Barun até o campo-base. Depois de Tashigaon há pouco apoio. No Nepal, os Estados Unidos dizem que estrangeiro sem grupo precisa contratar guia local licenciado nos parques e áreas protegidas: confirme a regra e as licenças antes de ir. O município de Makalu está na lista de áreas restritas: pergunte a uma agência registrada se a sua rota precisa de licença. Traçado aproximado, não serve para navegação.",
+      "en": "The trail follows the Arun valley to Num, passes Seduwa and Tashigaon, crosses the passes near Khongma Danda and climbs the Barun valley to base camp. There is little support after Tashigaon. In Nepal, the United States says foreigners trekking without a group must hire a licensed local guide in parks and protected areas: check the rule and the permits before you go. Makalu municipality is on the list of restricted areas: ask a registered agency whether your route needs a permit. Approximate route, not for navigation.",
+      "es": "El camino sigue el valle del Arun hasta Num, pasa por Seduwa y Tashigaon, cruza los pasos cerca de Khongma Danda y sube el valle del Barun hasta el campo base. Después de Tashigaon hay poco apoyo. En Nepal, Estados Unidos dice que el extranjero sin grupo debe contratar un guía local con licencia en los parques y áreas protegidas: confirma la regla y los permisos antes de ir. El municipio de Makalu está en la lista de zonas restringidas: pregunta a una agencia registrada si tu ruta necesita permiso. Trazado aproximado, no sirve para la navegación.",
+      "fr": "Le chemin suit la vallée de l’Arun jusqu’à Num, passe par Seduwa et Tashigaon, franchit les cols près de Khongma Danda et remonte la vallée de la Barun jusqu’au camp de base. Après Tashigaon, il y a peu de services. Au Népal, les États-Unis indiquent que l’étranger sans groupe doit engager un guide local agréé dans les parcs et zones protégées : vérifiez la règle et les permis avant de partir. La municipalité de Makalu figure sur la liste des zones réglementées : demandez à une agence enregistrée si votre itinéraire exige un permis. Tracé approximatif, à ne pas utiliser pour la navigation."
      }
     }
    ]
@@ -2339,6 +2090,30 @@
    "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
   },
   "trocas": [
+   {
+    "ponto": "Tashigaon",
+    "de": [
+     87.236,
+     27.618
+    ],
+    "para": [
+     87.2528,
+     27.6281
+    ],
+    "motivo": "GeoNames escreve Tashi Gaon; o mapa tinha 87,236; 27,618, a 2 km: corrigir",
+    "fonte": "https://www.geonames.org/search.html?q=Makalu&country=NP"
+   },
+   {
+    "linha": "1954: a exploração do vale do Barun",
+    "de": [
+     87.236,
+     27.618
+    ],
+    "para": [
+     87.2528,
+     27.6281
+    ]
+   },
    {
     "linhas": [
      "1954: a exploração do vale do Barun",
@@ -2353,7 +2128,6 @@
    "Khongma Danda",
    "Langmale",
    "Campo-base do Makalu",
-   "Tashigaon",
    "Yangle Kharka"
   ],
   "_chaves": [
@@ -2634,8 +2408,8 @@
        28.2306
       ],
       [
-       84.893,
-       28.335
+       84.8958,
+       28.3514
       ],
       [
        84.9,
@@ -2717,10 +2491,10 @@
      ],
      "cru": 1,
      "d": {
-      "pt": "Depois de Philim, um ramal sobe o vale de Tsum por Chumling e Chhekampar até o mosteiro de Mu Gompa. Também é área restrita, com licença e guia. Traçado aproximado, não serve para navegação.",
-      "en": "After Philim, a branch climbs the Tsum valley past Chumling and Chhekampar to the monastery of Mu Gompa. This is also a restricted area, with permit and guide. Approximate route, not for navigation.",
-      "es": "Después de Philim, un ramal sube el valle de Tsum por Chumling y Chhekampar hasta el monasterio de Mu Gompa. También es zona restringida, con permiso y guía. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Après Philim, une branche remonte la vallée de Tsum par Chumling et Chhekampar jusqu’au monastère de Mu Gompa. C’est aussi une zone réglementée, avec permis et guide. Tracé approximatif, à ne pas utiliser pour la navigation."
+      "pt": "Depois de Philim, um ramal sobe o vale de Tsum por Chumling e Chhekampar até o mosteiro de Mu Gompa. Também é área restrita, com licença e guia. A enchente de outubro de 2026 levou pontes na entrada do vale, e o caminho reabriu com pontes de madeira provisórias: confirme antes de pagar. Traçado aproximado, não serve para navegação.",
+      "en": "After Philim, a branch climbs the Tsum valley past Chumling and Chhekampar to the monastery of Mu Gompa. This is also a restricted area, with permit and guide. The October 2026 flood swept away bridges at the entrance to the valley, and the trail reopened with temporary wooden bridges: check before you pay. Approximate route, not for navigation.",
+      "es": "Después de Philim, un ramal sube el valle de Tsum por Chumling y Chhekampar hasta el monasterio de Mu Gompa. También es zona restringida, con permiso y guía. La inundación de octubre de 2026 se llevó puentes en la entrada del valle, y el camino reabrió con puentes de madera provisionales: confírmalo antes de pagar. Trazado aproximado, no sirve para la navegación.",
+      "fr": "Après Philim, une branche remonte la vallée de Tsum par Chumling et Chhekampar jusqu’au monastère de Mu Gompa. C’est aussi une zone réglementée, avec permis et guide. La crue d’octobre 2026 a emporté des ponts à l’entrée de la vallée, et le chemin a rouvert avec des ponts de bois provisoires : vérifiez avant de payer. Tracé approximatif, à ne pas utiliser pour la navigation."
      }
     }
    ]
@@ -2732,6 +2506,30 @@
    "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
   },
   "trocas": [
+   {
+    "ponto": "Jagat",
+    "de": [
+     84.893,
+     28.335
+    ],
+    "para": [
+     84.8958,
+     28.3514
+    ],
+    "motivo": "o mapa tinha 84,893; 28,335, a 1,8 km: corrigir",
+    "fonte": "https://www.geonames.org/search.html?q=Jagat+Gorkha&country=NP"
+   },
+   {
+    "linha": "A rota do sal do Budhi Gandaki",
+    "de": [
+     84.893,
+     28.335
+    ],
+    "para": [
+     84.8958,
+     28.3514
+    ]
+   },
    {
     "linhas": [
      "A rota do sal do Budhi Gandaki",
@@ -2746,7 +2544,6 @@
    "vale do Budhi Gandaki",
    "vale do Budhi Gandaki",
    "Bimthang",
-   "Jagat",
    "Mu Gompa"
   ],
   "_chaves": [
@@ -2808,10 +2605,10 @@
   "tipo": "destinos",
   "estado": "pronta",
   "cap": {
-   "pt": "Em vermelho, as rotas ao cume: a do sul, pelo Colo Sul, e a do norte, pelo Tibete. Em linha clara, o caminho do trekking de Lukla ao campo-base sul. Em 2026 a China manteve o lado norte fechado a equipes estrangeiras. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the summit routes: the southern one, via the South Col, and the northern one, through Tibet. In a light line, the trekking path from Lukla to South Base Camp. In 2026 China kept the north side closed to foreign teams. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, las rutas a la cumbre: la del sur, por el Collado Sur, y la del norte, por el Tíbet. En línea clara, el camino del trekking de Lukla al campo base sur. En 2026 China mantuvo el lado norte cerrado a equipos extranjeros. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, les voies vers le sommet : celle du sud, par le col Sud, et celle du nord, par le Tibet. En trait clair, le tracé du trek de Lukla au camp de base sud. En 2026, la Chine a gardé le versant nord fermé aux équipes étrangères. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "Em linha clara, o trekking de Lukla ao campo-base sul. Em vermelho, duas expedições históricas: a de 1953, pelo Colo Sul, e a de 1960, pelo Tibete. O lado norte entra só como história: em 2026 a China o manteve fechado a equipes estrangeiras. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "The light line shows the trek from Lukla to South Base Camp. In red, two historic expeditions: 1953, via the South Col, and 1960, through Tibet. The north side appears only as history: in 2026 China kept it closed to foreign teams. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
+   "es": "En línea clara, el trekking de Lukla al campo base sur. En rojo, dos expediciones históricas: la de 1953, por el Collado Sur, y la de 1960, por el Tíbet. El lado norte aparece solo como historia: en 2026 China lo mantuvo cerrado a equipos extranjeros. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "En trait clair, le trek de Lukla au camp de base sud. En rouge, deux expéditions historiques : celle de 1953, par le col Sud, et celle de 1960, par le Tibet. Le versant nord n’est là que pour l’histoire : en 2026, la Chine l’a gardé fermé aux équipes étrangères. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
   },
   "px": 1,
   "entra": {
@@ -3002,6 +2799,21 @@
    "es": "Trazado aproximado, no sirve para la navegación.",
    "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
   },
+  "trocas": [
+   {
+    "ponto": "Gokyo",
+    "de": [
+     86.684,
+     27.953
+    ],
+    "para": [
+     86.694,
+     27.953
+    ],
+    "motivo": "",
+    "fonte": "https://en.wikipedia.org/wiki/Gokyo"
+   }
+  ],
   "sem_fonte_aberta": [],
   "_chaves": [
    "colonorte",
@@ -3011,6 +2823,7 @@
    "ebc",
    "erongbuk",
    "everest",
+   "gokyo",
    "gorakshep",
    "lobuche",
    "lukla",
@@ -3213,110 +3026,20 @@
  },
  "nanga-parbat": {
   "tipo": "destinos",
-  "estado": "pronta, decidir",
+  "estado": "pronta, sem rota por segurança",
   "cap": {
-   "pt": "Em vermelho, o caminho da ponte Raikot, na Karakoram Highway, a Tato, Fairy Meadows e o campo-base da face Rakhiot. O tracejado mostra o caminho de Astore a Tarishing e ao campo-base Rupal. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
-   "en": "In red, the route from Raikot Bridge, on the Karakoram Highway, to Tato, Fairy Meadows and the base camp of the Rakhiot face. The dashed line shows the route from Astore to Tarishing and Rupal base camp. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation. Map: WAS, on Natural Earth.",
-   "es": "En rojo, el camino del puente Raikot, en la Karakoram Highway, a Tato, Fairy Meadows y el campo base de la cara Rakhiot. La línea punteada muestra el camino de Astore a Tarishing y al campo base Rupal. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
-   "fr": "En rouge, le chemin du pont de Raikot, sur la Karakoram Highway, à Tato, Fairy Meadows et le camp de base de la face Rakhiot. Les pointillés montrent le chemin d’Astore à Tarishing et au camp de base Rupal. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+   "pt": "As linhas mostram expedições históricas: Mummery em 1895, os alemães e Hermann Buhl de 1932 a 1953 e os irmãos Messner em 1970. O mapa não mostra o caminho de acesso, de propósito: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido desaconselha qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas (avisos lidos em 26/12/2026). Traçado aproximado, não serve para navegação. Mapa: WAS, sobre Natural Earth.",
+   "en": "The lines show historic expeditions: Mummery in 1895, the Germans and Hermann Buhl from 1932 to 1953 and the Messner brothers in 1970. The map leaves out the access route on purpose: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom advises against all travel on the Karakoram Highway between Mansehra and Chilas (advice read on 26 December 2026). Approximate route, not for navigation. Map: WAS, on Natural Earth.",
+   "es": "Las líneas muestran expediciones históricas: Mummery en 1895, los alemanes y Hermann Buhl de 1932 a 1953 y los hermanos Messner en 1970. El mapa no muestra el camino de acceso, a propósito: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido desaconseja todo viaje por la carretera del Karakórum entre Mansehra y Chilas (avisos leídos el 26/12/2026). Trazado aproximado, no sirve para la navegación. Mapa: WAS, sobre Natural Earth.",
+   "fr": "Les lignes montrent des expéditions historiques : Mummery en 1895, les Allemands et Hermann Buhl de 1932 à 1953 et les frères Messner en 1970. La carte ne montre pas le chemin d’accès, et c’est voulu : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni déconseille tout voyage sur la route du Karakoram entre Mansehra et Chilas (avis lus le 26/12/2026). Tracé approximatif, à ne pas utiliser pour la navigation. Carte : WAS, sur fond Natural Earth."
+  },
+  "alt": {
+   "pt": "Mapa do Nanga Parbat com as três faces, os campos-base e as linhas das expedições de 1895, de 1932 a 1953 e de 1970. Sem rota de acesso.",
+   "en": "Map of Nanga Parbat with its three faces, the base camps and the lines of the expeditions of 1895, 1932 to 1953 and 1970. No access route.",
+   "es": "Mapa del Nanga Parbat con las tres caras, los campos base y las líneas de las expediciones de 1895, de 1932 a 1953 y de 1970. Sin ruta de acceso.",
+   "fr": "Carte du Nanga Parbat avec ses trois faces, les camps de base et les lignes des expéditions de 1895, de 1932 à 1953 et de 1970. Sans voie d’accès."
   },
   "px": 1,
-  "entra": {
-   "lin": [
-    {
-     "n": {
-      "pt": "Da ponte Raikot a Fairy Meadows e ao campo-base Rakhiot",
-      "en": "From Raikot Bridge to Fairy Meadows and Rakhiot base camp",
-      "es": "Del puente Raikot a Fairy Meadows y al campo base Rakhiot",
-      "fr": "Du pont de Raikot à Fairy Meadows et au camp de base Rakhiot"
-     },
-     "lg": {
-      "pt": "Fairy Meadows",
-      "en": "Fairy Meadows",
-      "es": "Fairy Meadows",
-      "fr": "Fairy Meadows"
-     },
-     "c": "#ff5a4a",
-     "t": "line",
-     "p": [
-      [
-       74.592,
-       35.493
-      ],
-      [
-       74.6,
-       35.43
-      ],
-      [
-       74.584,
-       35.387
-      ],
-      [
-       74.6,
-       35.33
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "Da ponte Raikot, jipes de moradores sobem uma estrada estreita, de uns 15 km, até Tato. Dali são cerca de 5 km a pé até Fairy Meadows, e a trilha continua até o campo-base. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação.",
-      "en": "From Raikot Bridge, local jeeps climb a narrow road of about 15 km to Tato. From there it is about 5 km on foot to Fairy Meadows, and the trail goes on to base camp. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation.",
-      "es": "Desde el puente Raikot, jeeps de vecinos suben una carretera estrecha, de unos 15 km, hasta Tato. De allí son unos 5 km a pie hasta Fairy Meadows, y el sendero sigue hasta el campo base. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación.",
-      "fr": "Du pont de Raikot, des jeeps d’habitants montent une route étroite d’environ 15 km jusqu’à Tato. De là, il faut environ 5 km à pied jusqu’à Fairy Meadows, et le sentier continue jusqu’au camp de base. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    },
-    {
-     "n": {
-      "pt": "De Astore a Tarishing e ao campo-base Rupal",
-      "en": "From Astore to Tarishing and Rupal base camp",
-      "es": "De Astore a Tarishing y al campo base Rupal",
-      "fr": "D’Astore à Tarishing et au camp de base Rupal"
-     },
-     "lg": {
-      "pt": "Face Rupal",
-      "en": "Rupal face",
-      "es": "Cara Rupal",
-      "fr": "Face Rupal"
-     },
-     "c": "#ff5a4a",
-     "t": "dash",
-     "p": [
-      [
-       74.856,
-       35.347
-      ],
-      [
-       74.8478,
-       35.2861
-      ],
-      [
-       74.728,
-       35.238
-      ],
-      [
-       74.7028,
-       35.2189
-      ],
-      [
-       74.66,
-       35.2
-      ]
-     ],
-     "cru": 1,
-     "d": {
-      "pt": "De Astore uma estrada leva a Tarishing. A caminhada segue pelo vale de Rupal até a base da face sul. Antes de pensar em ir, leia os avisos oficiais: o Canadá diz para não ir por estrada a Gilgit-Baltistan, e o Reino Unido e o Canadá desaconselham qualquer viagem pela estrada do Caracórum entre Mansehra e Chilas. Traçado aproximado, não serve para navegação.",
-      "en": "From Astore a road leads to Tarishing. The walk follows the Rupal valley to the foot of the south face. Before you think of going, read the official advice: Canada says not to travel by road to Gilgit-Baltistan, and the United Kingdom and Canada advise against all travel on the Karakoram Highway between Mansehra and Chilas. Approximate route, not for navigation.",
-      "es": "De Astore una carretera lleva a Tarishing. La caminata sigue por el valle de Rupal hasta la base de la cara sur. Antes de pensar en ir, lee los avisos oficiales: Canadá pide no ir por carretera a Gilgit-Baltistán, y el Reino Unido y Canadá desaconsejan todo viaje por la carretera del Karakórum entre Mansehra y Chilas. Trazado aproximado, no sirve para la navegación.",
-      "fr": "D’Astore, une route mène à Tarishing. La marche suit la vallée de Rupal jusqu’au pied de la face sud. Avant d’envisager d’y aller, lisez les avis officiels : le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan, et le Royaume-Uni et le Canada déconseillent tout voyage sur la route du Karakoram entre Mansehra et Chilas. Tracé approximatif, à ne pas utiliser pour la navigation."
-     }
-    }
-   ]
-  },
-  "aviso": {
-   "pt": "Traçado aproximado, não serve para navegação.",
-   "en": "Approximate route, not for navigation.",
-   "es": "Trazado aproximado, no sirve para la navegación.",
-   "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
-  },
   "trocas": [
    {
     "linhas": [
@@ -3328,22 +3051,10 @@
     "motivo": "a suavização para rotas longas tirava estas linhas do lugar"
    }
   ],
-  "sem_fonte_aberta": [
-   "Astore",
-   "Campo-base Rakhiot",
-   "Campo-base Rupal",
-   "Tato"
-  ],
-  "_chaves": [
-   "astore",
-   "fairy",
-   "gorikot",
-   "raikot",
-   "rakhiotbc",
-   "rupal",
-   "rupalbc",
-   "tarishing",
-   "tato"
+  "sem_fonte_aberta": [],
+  "_chaves": [],
+  "fora": [
+   "Rota de acesso e de caminhada até o campo-base: não desenhada, por decisão da conversa principal (26/12/2026). Avisos: https://travel.gc.ca/destinations/pakistan e https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks"
   ]
  },
  "ojos-del-salado": {
@@ -3958,11 +3669,7 @@
    "es": "Trazado aproximado, no sirve para la navegación.",
    "fr": "Tracé approximatif, à ne pas utiliser pour la navigation."
   },
-  "sem_fonte_aberta": [
-   "Campo-base do Vinson",
-   "Campo alto",
-   "Campo baixo"
-  ],
+  "sem_fonte_aberta": [],
   "_chaves": [
    "branscomb",
    "vbc",

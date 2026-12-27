@@ -172,7 +172,7 @@
    "n": 16,
    "foco": [
     0.7,
-    0.2
+    0.36
    ],
    "alt": {
     "pt": "Lobos-marinhos sobre as rochas e uma gaivota na pedra mais alta, em Cabo Polonio",
@@ -661,7 +661,7 @@
    "h": 2398,
    "n": 8,
    "foco": [
-    0.9,
+    0.98,
     0.3
    ],
    "alt": {
@@ -865,7 +865,7 @@
    "h": 1920,
    "n": 18,
    "foco": [
-    0.45,
+    0.72,
     0.5
    ],
    "alt": {
@@ -885,8 +885,8 @@
    "h": 3456,
    "n": 3,
    "foco": [
-    0.3,
-    0.4
+    0.85,
+    0.1
    ],
    "alt": {
     "pt": "Dunas de terra marrom e avermelhada nas Terras das Sete Cores, em Chamarel, Maurício",
@@ -1355,7 +1355,7 @@
    "h": 1773,
    "n": 34,
    "foco": [
-    0.6,
+    0.85,
     0.05
    ],
    "alt": {
@@ -1724,7 +1724,7 @@
    "n": 28,
    "foco": [
     0.5,
-    0.35
+    0.9
    ],
    "alt": {
     "pt": "Coqueiros na areia branca diante do mar azul-claro, em Aitutaki, Ilhas Cook",
@@ -1804,7 +1804,7 @@
    "n": 19,
    "foco": [
     0.5,
-    0.85
+    1
    ],
    "alt": {
     "pt": "Praia de pedaços de coral com um tronco seco, na costa norte de Aitutaki",
@@ -2029,7 +2029,7 @@
    "h": 2304,
    "n": 8,
    "foco": [
-    0.77,
+    0.3,
     0.5
    ],
    "alt": {
@@ -2478,7 +2478,7 @@
    "n": 31,
    "foco": [
     0.5,
-    0.62
+    0.8
    ],
    "alt": {
     "pt": "Pilha de pedras com um T vermelho que marca a trilha, num vale verde de Jotunheimen",
@@ -2563,10 +2563,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Tronco caído com musgo entre árvores altas e plantas rasteiras, na reserva estrita de Białowieża",
-    "en": "Mossy fallen trunk among tall trees and ground plants, in the strict reserve of Białowieża",
-    "es": "Tronco caído con musgo entre árboles altos y plantas bajas, en la reserva estricta de Białowieża",
-    "fr": "Tronc moussu tombé entre de grands arbres et des plantes basses, dans la réserve intégrale de Białowieża"
+    "pt": "Tronco quebrado e coberto de musgo entre plantas rasteiras e árvores altas, na reserva estrita de Białowieża",
+    "en": "Broken, moss-covered trunk among ground plants and tall trees, in the strict reserve of Białowieża",
+    "es": "Tronco roto y cubierto de musgo entre plantas bajas y árboles altos, en la reserva estricta de Białowieża",
+    "fr": "Tronc brisé et couvert de mousse entre des plantes basses et de grands arbres, dans la réserve intégrale de Białowieża"
    },
    "motivo": "a mata da reserva estrita"
   },
@@ -2685,10 +2685,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Escadaria de pedra subindo a encosta verde de Skellig Michael, com visitantes de costas e ao longe",
-    "en": "Stone stairway climbing the green slope of Skellig Michael, with visitors seen from behind and far off",
-    "es": "Escalera de piedra que sube la ladera verde de Skellig Michael, con visitantes de espaldas y a lo lejos",
-    "fr": "Escalier de pierre montant le versant vert de Skellig Michael, avec des visiteurs de dos et au loin"
+    "pt": "Escadaria de pedra na encosta verde de Skellig Michael, com um visitante de costas subindo e outros ao longe",
+    "en": "Stone stairway on the green slope of Skellig Michael, with a visitor seen from behind climbing and others far off",
+    "es": "Escalera de piedra en la ladera verde de Skellig Michael, con un visitante de espaldas que sube y otros a lo lejos",
+    "fr": "Escalier de pierre sur le versant vert de Skellig Michael, avec un visiteur de dos qui monte et d'autres au loin"
    },
    "motivo": "a escadaria"
   },
@@ -2845,7 +2845,7 @@
    "h": 2389,
    "n": 1,
    "foco": [
-    0.66,
+    0.83,
     0.5
    ],
    "alt": {
@@ -2926,7 +2926,7 @@
    "n": 2,
    "foco": [
     0.4,
-    0.35
+    0.15
    ],
    "alt": {
     "pt": "Escultura de bronze esverdeado em duas partes, sobre um deque de madeira, em L'Anse aux Meadows",
@@ -2968,13 +2968,13 @@
    "n": 26,
    "foco": [
     0.5,
-    0.5
+    0.68
    ],
    "alt": {
-    "pt": "Draga nº 4, usada na mineração de ouro, com peças enferrujadas à frente, em Dawson City",
-    "en": "Dredge No. 4, used in gold mining, with rusted parts in front, in Dawson City",
-    "es": "Draga n.º 4, usada en la minería de oro, con piezas oxidadas delante, en Dawson City",
-    "fr": "Drague n° 4, utilisée pour extraire l'or, avec des pièces rouillées au premier plan, à Dawson City"
+    "pt": "Draga nº 4, usada na mineração de ouro, com peças enferrujadas à frente, perto de Dawson City",
+    "en": "Dredge No. 4, used in gold mining, with rusted parts in front, near Dawson City",
+    "es": "Draga n.º 4, usada en la minería de oro, con piezas oxidadas delante, cerca de Dawson City",
+    "fr": "Drague n° 4, utilisée pour extraire l'or, avec des pièces rouillées au premier plan, près de Dawson City"
    },
    "motivo": "mineração do ouro"
   },
@@ -3191,7 +3191,7 @@
    "h": 3432,
    "n": 12,
    "foco": [
-    0.61,
+    0.74,
     0.5
    ],
    "alt": {
@@ -3232,7 +3232,7 @@
    "n": 5,
    "foco": [
     0.5,
-    0.2
+    0.8
    ],
    "alt": {
     "pt": "Camadas de rocha dobradas acima de um riacho, no Val Trupchun, Parque Nacional Suíço",
@@ -3297,10 +3297,10 @@
     0.48
    ],
    "alt": {
-    "pt": "Salgueiro-anão Salix reticulata, de folhas verdes, visto de perto no Parque Nacional de Abisko",
-    "en": "Close view of net-leaved willow, Salix reticulata, with green leaves, in Abisko National Park",
-    "es": "Sauce enano Salix reticulata, de hojas verdes, visto de cerca en el Parque Nacional de Abisko",
-    "fr": "Saule réticulé, Salix reticulata, aux feuilles vertes, vu de près dans le parc national d'Abisko"
+    "pt": "Salgueiro-anão Salix reticulata, com espiga de flores avermelhada e folhas verdes, no Parque Nacional de Abisko",
+    "en": "Net-leaved willow, Salix reticulata, with a reddish flower spike and green leaves, in Abisko National Park",
+    "es": "Sauce enano Salix reticulata, con espiga de flores rojiza y hojas verdes, en el Parque Nacional de Abisko",
+    "fr": "Saule réticulé, Salix reticulata, à l'épi de fleurs rougeâtre et aux feuilles vertes, dans le parc national d'Abisko"
    },
    "motivo": "planta ártica"
   },
@@ -3334,7 +3334,7 @@
    "n": 18,
    "foco": [
     0.1,
-    0.65
+    0.8
    ],
    "alt": {
     "pt": "Árvores cobertas de neve e cabana de madeira, com o lago Torneträsk ao fundo e céu rosado, em Abisko",
@@ -3721,7 +3721,7 @@
    "h": 3456,
    "n": 13,
    "foco": [
-    0.22,
+    0.24,
     0.35
    ],
    "alt": {
@@ -3741,7 +3741,7 @@
    "h": 2736,
    "n": 11,
    "foco": [
-    0.32,
+    0.18,
     0.87
    ],
    "alt": {
@@ -3871,7 +3871,7 @@
    "alt": {
     "pt": "Cabeça de baleia-cinzenta com cracas grudadas na pele, na superfície da água verde, na Baixa Califórnia",
     "en": "Head of a gray whale with barnacles on its skin, at the surface of green water, in Baja California",
-    "es": "Cabeza de ballena gris con percebes pegados a la piel, en la superficie del agua verde, en Baja California",
+    "es": "Cabeza de ballena gris con balanos pegados a la piel, en la superficie del agua verde, en Baja California",
     "fr": "Tête de baleine grise aux balanes collées à la peau, à la surface d'une eau verte, en Basse-Californie"
    },
    "motivo": "baleia de perto"
@@ -3946,7 +3946,7 @@
    "n": 13,
    "foco": [
     0.5,
-    0.98
+    0.6
    ],
    "alt": {
     "pt": "Esqueleto de baleia junto ao mar, com montanhas ao fundo no fim do dia, na Laguna San Ignacio",
