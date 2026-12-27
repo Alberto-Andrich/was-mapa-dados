@@ -1,182 +1,152 @@
 [
  {
-  "q": "白瀬矗",
-  "k": "31ab1f4be8",
-  "t": "File:Le Temple Shintô Semon-jinja - Le monument de pierre.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 4128,
-  "h": 3096,
-  "autor": "Yanajin33",
-  "desc": "瀬門神社 石碑（白瀬南極探検隊長墓碑建立の由来）"
- },
- {
-  "q": "白瀬矗",
-  "k": "0cec876b72",
-  "t": "File:Le Temple Shintô Semon-jinja - Le tombeau de capitaine Shirase.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 4128,
-  "h": 3096,
-  "autor": "Yanajin33",
-  "desc": "瀬門神社 白瀬南極探検隊長の墓"
- },
- {
-  "q": "白瀬矗",
-  "k": "ed6326b513",
-  "t": "File:Maeda Park Triangular Prism ac (3).jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 5613,
-  "h": 3732,
-  "autor": "Asturio Cantabrio",
-  "desc": "愛知県豊田市平戸橋町波岩の前田公園にある「三角柱の碑」。「南極探検の白瀬中尉」（白瀬矗）。"
- },
- {
-  "q": "植村直己",
-  "k": "58a56c0d08",
-  "t": "File:130914 Uemura Naomi Memorial Museum Toyooka Hyogo pref Japan01s3.jpg",
-  "lic": "CC BY 2.5",
-  "w": 4650,
-  "h": 3100,
-  "autor": "663highland",
-  "desc": "Uemura Naomi Memorial Museum in Kannabe highlands, Toyooka, Hyogo prefecture, Japan."
- },
- {
-  "q": "植村直己",
-  "k": "f6361d5167",
-  "t": "File:1978 with Naomi Uemura a Japanese explorer who went solo to the pole (7).jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 1457,
-  "h": 1019,
-  "autor": "RobertTheRed",
-  "desc": "Photo of the sled used by Naomi Uemure during his solo trek to the Pole in June 1978. I met Mr. Uemura and tea and Seal stew with him before he started his trek from Alert, Nunavut, Canada."
- },
- {
-  "q": "植村直己",
-  "k": "9f948e0f5e",
-  "t": "File:Dog sled 1974 of Naomi Uemura.jpg",
-  "lic": "CC BY 3.0",
-  "w": 3008,
-  "h": 2000,
-  "autor": "hashi photo",
-  "desc": "This is a dog sled that \"Naomi Uemura\" used in the arctic circle."
- },
- {
-  "q": "植村直己",
-  "k": "909ad2d614",
-  "t": "File:Grave of Uemura Naomi.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 3264,
-  "h": 2448,
-  "autor": "李桃桃内",
-  "desc": "Grave of Naomi Uemura."
- },
- {
-  "q": "植村直己",
-  "k": "6e0d2f8b53",
-  "t": "File:Uemura museum tokyo itabashi 2014.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 2641,
-  "h": 3556,
-  "autor": "Kentin",
-  "desc": "A photo of an overview of Uemura Bokenkan(Uemura Museum Tokyo)Hasune,Itabashi-ku,Tokyo,Japan."
- },
- {
-  "q": "植村直己",
-  "k": "3fdd04e96c",
-  "t": "File:Uemura plaque Narsarsuaq.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 4032,
-  "h": 2268,
-  "autor": "ThatGuyOnline",
-  "desc": "A commemorative plaque of Naomi Uemura in Narsarsuaq, Greenland."
- },
- {
-  "q": "植村直己",
-  "k": "92aa0fb497",
-  "t": "File:Unknown - Handprints in Ueno Park, Tokyo - DSC07976.JPG",
-  "lic": "CC0",
-  "w": 3648,
-  "h": 5472,
-  "autor": "Daderot",
-  "desc": "Handprints (and a few other memorials) in Ueno Park, Tokyo, Japan. This memorial is a public monument with no restrictions on photography, as far as I could tell."
- },
- {
-  "q": "Enrique de Malaca",
-  "k": "cba0c0ab67",
-  "t": "File:Casa de Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (4912087983).jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 1365,
-  "h": 2048,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
- },
- {
-  "q": "Enrique de Malaca",
-  "k": "0e8d8ae688",
-  "t": "File:Casa de Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (7156906769).jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 7694,
-  "h": 5152,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
- },
- {
-  "q": "Enrique de Malaca",
-  "k": "b41b873ceb",
-  "t": "File:Enrique melaka.png",
+  "q": "intitle:\"Lewis and Clark Reach Shoshone Camp Led by Sacajawea\"",
+  "k": "1485fdcb0f",
+  "t": "File:Lewis and Clark Reach Shoshone Camp Led by Sacajawea.jpg",
   "lic": "Public domain",
-  "w": 1425,
-  "h": 625,
-  "autor": "File:BlankMap-World-1985.png und Spqr2072",
-  "desc": "Enrique Melaka"
+  "w": 4000,
+  "h": 2451,
+  "autor": "Charles Marion Russell",
+  "desc": "0137.2267 Lewis and Clark Expedition 1918 Charles Marion Russell, 1864 - 1926 (Artist)"
  },
  {
-  "q": "Enrique de Malaca",
-  "k": "e316f9ae1d",
-  "t": "File:HenriqueofMalacca.jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 1559,
-  "h": 2141,
-  "autor": "abdullatif hamidin",
-  "desc": "Statue of Panglima Awang a.k.a Henrique of Malacca in the Maritime Museum of Malacca, Malaysia"
+  "q": "intitle:\"Laguna Diamante. al fondo Volcán Maipú\"",
+  "k": "b4b4a3c65c",
+  "t": "File:Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 2112,
+  "h": 1344,
+  "autor": "rodoluca",
+  "desc": "Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina"
  },
  {
-  "q": "Enrique de Malaca",
-  "k": "23c7721a94",
-  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (10043008665).jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 5685,
-  "h": 3789,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+  "q": "intitle:\"Volcan Maipo et sa Lagune\"",
+  "k": "f64ecce6d3",
+  "t": "File:Volcan Maipo et sa Lagune.JPG",
+  "lic": "CC BY-SA 3.0",
+  "w": 2816,
+  "h": 1584,
+  "autor": "Fortunat",
+  "desc": "Diamond Lake and Maipo volcano"
  },
  {
-  "q": "Enrique de Malaca",
-  "k": "acac09fe75",
-  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (5076058187).jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 5184,
-  "h": 7776,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+  "q": "intitle:\"Laguna del Diamante desde el aire\"",
+  "k": "50fb74f46f",
+  "t": "File:Laguna del Diamante desde el aire.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 4320,
+  "h": 3240,
+  "autor": "Diode",
+  "desc": "Laguna del Diamante, Argentina tomada desde un vuelo en avión."
  },
  {
-  "q": "Enrique de Malaca",
-  "k": "fcc7b466c7",
-  "t": "File:Monumento a Fernão de Magalhães ( Fernando de Magallanes Ferdinand Magellan ) - Sabrosa - Portugal (8776986878).jpg",
-  "lic": "CC BY-SA 2.0",
+  "q": "intitle:\"Potez 25 2 (MAE)\"",
+  "k": "fb22ab16e0",
+  "t": "File:Potez 25 2 (MAE).JPG",
+  "lic": "CC BY-SA 3.0",
+  "w": 3872,
+  "h": 2592,
+  "autor": "Duch.seb",
+  "desc": "Cutaway of a Potez 25 TOE exhibited at the Air &amp; Space Museum of Le Bourget, France."
+ },
+ {
+  "q": "intitle:\"AP-3 Orion with bomb bay doors open 2010\"",
+  "k": "92f09d0842",
+  "t": "File:AP-3 Orion with bomb bay doors open 2010.jpg",
+  "lic": "CC BY 2.0",
   "w": 3888,
-  "h": 5832,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+  "h": 2592,
+  "autor": "Jason B from Australia",
+  "desc": "A Royal Australian Air Force (A9-658) AP-3C Orion maritime patrol aircraft in flight with its bomb bay doors open"
  },
  {
-  "q": "Enrique de Malaca",
-  "k": "57da6460b4",
-  "t": "File:Monumento a Fernão de Magalhães - Sabrosa (cropped).jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 5662,
-  "h": 3601,
-  "autor": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-  "desc": "QUANDO TUDO ACONTECEU...\n1480: Data provável do nascimento de Fernão de Magalhães, talvez em Trás-os-Montes. - 1505: Parte para a Índia na armada de D. Francisco de Almeida. - 1509: Sob o comando de L"
+  "q": "intitle:\"Dinelli-skipper\"",
+  "k": "ad88880742",
+  "t": "File:Dinelli-skipper.jpg",
+  "lic": "Public domain",
+  "w": 3456,
+  "h": 2304,
+  "autor": "Bpat85",
+  "desc": "Raphaël Dinelli sur \"Fondation Océan Vital\" au départ du Vendée Globe 2008/2009"
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "1754d24c6c",
+  "t": "File:A stunning panoramic view of Abeokuta from the top of Olumo Rock. 01.jpg",
+  "lic": "CC BY 4.0",
+  "w": 3024,
+  "h": 4032,
+  "autor": "Vwrho",
+  "desc": "A stunning view of Abeokuta from Olumo Rock, featuring the Central Mosque Abeokuta and Baptist Boys’ High School, alma mater of Olusegun Obasanjo and Fela Kuti."
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "11b7776dae",
+  "t": "File:A stunning panoramic view of Abeokuta from the top of Olumo Rock. 02.jpg",
+  "lic": "CC BY 4.0",
+  "w": 3024,
+  "h": 4032,
+  "autor": "Vwrho",
+  "desc": "A stunning view of Abeokuta from Olumo Rock, featuring the Central Mosque Abeokuta and Baptist Boys’ High School, alma mater of Olusegun Obasanjo and Fela Kuti."
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "3e624b6841",
+  "t": "File:Aerial view of Abeokuta from Olumo rock.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2100,
+  "h": 1400,
+  "autor": "Agbebiyi Adekunle (Tadek Photography)",
+  "desc": ""
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "0a2942118b",
+  "t": "File:An overview of Abeokuta from the top of Olumo rock.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2448,
+  "h": 3264,
+  "autor": "Jotmax",
+  "desc": "This is a view of the city of Abeokuta from the top of Olumo Rock. The first mosque in the town can be seen on the far right."
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "ebdb5eb911",
+  "t": "File:New Olumo Rock, Abeokuta.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 3456,
+  "h": 2304,
+  "autor": "'Yemi King",
+  "desc": "A picture of the legendary Olumo Rock that provided refuge for the fleeing war-ravaged Egba people of Yoruba race in 1830"
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "970213a899",
+  "t": "File:OLUMO ROCK, ABEOKUTA.jpg",
+  "lic": "CC0",
+  "w": 3000,
+  "h": 4000,
+  "autor": "Addjimedu",
+  "desc": "OLUMO ROCK, ABEOKUTA"
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "c259c487e0",
+  "t": "File:Olumo Rock Cervices.jpg",
+  "lic": "CC BY 4.0",
+  "w": 3024,
+  "h": 4032,
+  "autor": "Vwrho",
+  "desc": "The Cervices served as a major source of water for the people of Egba during the wars when they used the rock as a fortress"
+ },
+ {
+  "q": "intitle:\"Olumo Rock\" Abeokuta",
+  "k": "1856f39048",
+  "t": "File:Olumo Rock in Abeokuta, Ogun State-Nigeria.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2250,
+  "h": 1500,
+  "autor": "Omoeko Media",
+  "desc": "Olumo Rock in Abeokuta, Ogun State-Nigeria"
  }
 ]
