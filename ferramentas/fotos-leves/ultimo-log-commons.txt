@@ -1,39 +1,11 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2088 erros: 0
-lista: 538; faltam: 33
-ok 1978_with_Naomi_Uemura_a_Japanese_explorer_who_went_solo_to_-4fb7255b (1457, 1019)
-ok 2016_Malakka__A_Famosa__02_-8efb01aa (1920, 1280)
-ok 321_of__Meine_Reise_in_den_brasilianischen_Tropen_____Mit_zw-c0e0470e (1708, 2496)
-ok Abhayagiri_Dagoba_in_Anuradhapura__Sri_Lanka-a767ca18 (1920, 1059)
-ok Albert_Einstein_no_Museu_Nacional__1925-12367f32 (1920, 1420)
-ok Barth_1858_Timbuktu_from_terrace-d97dca92 (1920, 1229)
-ok Bolghar_Cathedral_Mosque_2024-07-12_1056-7afe1c59 (1920, 1280)
-ok Crules__i_e__Cruls__-_btv1b53100783s-1a30a718 (1920, 2767)
+novas: 0 prontas: 2125 erros: 0
+lista: 542; faltam: 5
+ok AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dog_sled_1974_of_Naomi_Uemura-4596966 (1920, 1277)
-ok ESC_large_ISS006_ISS006-E-40027-cfcad9d5 (1920, 1272)
-ok Fa_Hsien_at_the_ruins_of_Asoka_s_palace-8bd33ad8 (1133, 1745)
-ok Fon_grafo_-_Cole__o_Roquette-Pinto_MN_01-51105c79 (1920, 1439)
-ok Frederick_Buxton_Abbega_and_James_Henry_Dorugu-4650f3e0 (1025, 1557)
-ok F_rsta_svenska_Antarktisexpeditionen_1901-1904-__vervintrarn-5128938 (1920, 1354)
-ok H__Barth_-_Otto_Speckter_lith__-_btv1b105015633-408db55d (1920, 2609)
-ok Ibn_fadlan__Bnf_ms_arabe_6600-29426861 (1920, 3338)
-ok Jose_Maria_Sobral_1905-d4d6a560 (1342, 1790)
-ok Le_Temple_Shint__Semon-jinja_-_Le_tombeau_de_capitaine_Shira-d82ce2f3 (1920, 1440)
-ok Marianne_North__1830-1890__-_View_of_the_Old_Gold_Works_at_M-73c6e22d (1200, 830)
-ok Marianne_North_in_Mrs_Cameron_s_house_in_Ceylon__by_Julia_Ma-fcf58e4c (1920, 2285)
-ok Martorana_Palermo_msu2017-0166-486d6044 (1920, 2652)
-ok Messina_Strait-1d4d2e (1920, 578)
-ok Morize_-_Comiss_o_Cruls-ac855cbd (1920, 1186)
-ok Pardo_y_los_brit_nicos_rescatados-5bec2248 (1815, 1207)
-ok Plaza_Sugbu_and_the_Magellan_s_Cross_Pavilion_in_Cebu_City-2229afdb (1920, 1331)
-ok Qasr_Ibrim_02-7877c5f8 (1920, 1440)
-ok Rio_Doce__Itapina-ES___4613101780_-69c612ad (1920, 1279)
-ok Seyahatname_C1_Evliya__elebi-37c98ac1 (1374, 2252)
-ok Shackleton-Pardo-Yelcho-8a6d1ea4 (1020, 804)
-ok Shirase_Antaractic_Expedition_Memorial_Museum_20180401-3-686dec89 (1920, 1440)
-ok Tahuata_CoteHapatoni_20061113-1151c2d5 (1920, 599)
-ok Travels_and_discoveries_in_North_and_Central_Africa__From_th-aa451bab (1684, 1968)
-novas: 32 prontas: 2120 erros: 1
+ok Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1 (1920, 1222)
+ok Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779 (1920, 1176)
+ok Potez_25_2__MAE_-859d5180 (1920, 1285)
+novas: 4 prontas: 2129 erros: 1
