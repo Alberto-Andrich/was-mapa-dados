@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T06:27:25Z",
+ "atualizado": "2026-12-27T13:55:41Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -347,6 +347,21 @@
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/kenya"
+    }
+   ]
+  },
+  {
+   "p": "lb",
+   "nome": "Líbano",
+   "porque": "fonte mudou em 2026-12-27",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
     }
    ]
   },
