@@ -12,8 +12,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | pirireis | 2 | enviado (RETORNO-2) |
 | gusmao | 2 | enviado (RETORNO-2) |
 | cerrotorre | 2 | enviado (RETORNO-2) |
-| mapavinland | 3 | pronto |
-| primeirosamericanos | 3 | em conferência |
+| mapavinland | 3 | enviado (RETORNO-3) |
+| primeirosamericanos | 3 | enviado (RETORNO-3) |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
 
 ## Pedidos para a Conta 1
@@ -77,3 +77,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h04: RETORNO-2 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 4cc96085d.
 - 27/12 13h05: primeirosamericanos escrito por R, monta.py OK. Achado: a idade de Monte Verde está em disputa desde março de 2026 (pedido 10 à Conta 1). Confere: T.
 - 27/12 13h07: mapavinland: segunda leitura feita por S, veredito PODE. Um erro corrigido (o "mil vezes" é sobre ferro e cobre nos livros que acompanham o mapa). Entrou a objeção à acusação contra Josef Fischer. Corpo com 821 palavras. A conversa principal leu o texto em português.
+- 27/12 13h13: primeirosamericanos: segunda leitura feita por T, veredito PODE. Entrou a escavação de setembro de 2026 em Monte Verde, que o caso não tinha. Corrigidos: a posição de Eduardo Góes Neves, a data da separação genética e a crítica dos macacos-prego. A conversa principal leu o texto em português.
+- 27/12 13h13: complemento ao pedido 10: DADOS-VELHOS-2026-12-24.md para em agosto (falta a escavação de setembro) e a carta de 5/5/2026 é encabeçada por Michael Waters, não por Davis e Holliday.
+- 27/12 13h13: conferência final: os 10 casos com monta.py OK, nenhum título ou descrição repetido, nenhum endereço já em uso, nenhum contato pessoal na pasta. Lote 3 pronto. Tarefa A terminada.

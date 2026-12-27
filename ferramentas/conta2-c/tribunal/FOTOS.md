@@ -624,7 +624,7 @@ Gerado por fotos.py a partir de casos/*.py. A Conta 1 baixa e sobe. Nenhuma foto
 ### corpo 1
 - Arquivo: `Andrea Bianco, Planisferio antico di Andrea Bianco (FL147421120 3532287).jpg`
 - Página: https://commons.wikimedia.org/wiki/File:Andrea_Bianco,_Planisferio_antico_di_Andrea_Bianco_(FL147421120_3532287).jpg
-- Autor: Vincenzio Formaleoni, 1783, a partir de Andrea Bianco, 1436 (Biblioteca Nacional de Israel)
+- Autor: Vincenzio Formaleoni, 1783, a partir de Andrea Bianco, 1436 (Biblioteca Nacional de Israel; o Commons traz 1785 num campo e 1783 na nota)
 - Licença: domínio público (obra do século 18; no Commons falta a etiqueta dos EUA)
 - Tamanho: 2842 x 2482
 - Vista: True
@@ -720,7 +720,7 @@ Gerado por fotos.py a partir de casos/*.py. A Conta 1 baixa e sobe. Nenhuma foto
 - Alt es: Agua tranquila entre un prado verde y un pasto con árboles jóvenes.
 - Alt fr: Eau calme entre une pelouse verte et un pré planté de jeunes arbres.
 
-### corpo 2
+### reserva do corpo 2
 - Arquivo: `Passarela do Sítio Arqueológico Boqueirão da Pedra Furada.jpg`
 - Página: https://commons.wikimedia.org/wiki/File:Passarela_do_S%C3%ADtio_Arqueol%C3%B3gico_Boqueir%C3%A3o_da_Pedra_Furada.jpg
 - Autor: Diego Rego Monteiro
@@ -736,7 +736,7 @@ Gerado por fotos.py a partir de casos/*.py. A Conta 1 baixa e sobe. Nenhuma foto
 - Alt es: Una pasarela de madera con barandas bordea una pared de roca anaranjada, con árboles al lado.
 - Alt fr: Une passerelle en bois à garde-corps longe une paroi de roche orangée, bordée d’arbres.
 
-### reserva do corpo 2
+### corpo 2
 - Arquivo: `Boqueirão da Pedra Furada (8011676855).jpg`
 - Página: https://commons.wikimedia.org/wiki/File:Boqueir%C3%A3o_da_Pedra_Furada_(8011676855).jpg
 - Autor: Otávio Nogueira
