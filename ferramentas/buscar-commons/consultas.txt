@@ -1,14 +1,5 @@
-incategory:"Nenets people"
-incategory:"Nenets reindeer herders"
-incategory:"Reindeer herding in Russia"
-incategory:"Nature of Yamalo-Nenets Autonomous Okrug"
-incategory:"Yamalsky District"
-incategory:"Kolyma Highway"
-incategory:"R504 Kolyma Highway"
-incategory:"Tiksi"
-incategory:"Verkhoyansk"
-incategory:"Verkhoyansky District"
-incategory:"Batagay"
-incategory:"Thermokarst in Russia"
-Batagaika
-Nenets
+intitle:"Batagaika Crater"
+intitle:"Gateway to Hell"
+intitle:"Batagaika"
+intitle:"No-nb bldsa 3f044"
+intitle:"After sunset" Oymyakon

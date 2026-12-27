@@ -4,7 +4,7 @@ Só guarda licenças livres (domínio público, CC0, CC BY, CC BY-SA). Desfazer:
 import json, os, re, urllib.error, urllib.parse, urllib.request, hashlib, time
 UA = 'WAS-buscar-commons/1.0 (https://github.com/Alberto-Andrich/was-mapa-dados; https://worldadventuresociety.org) python-urllib'
 D = os.path.dirname(os.path.abspath(__file__))
-OK = re.compile(r'(public domain|^pd|cc0|cc by(-sa)? [0-9.]+( igo)?$|cc by(-sa)?$|no restrictions)', re.I)
+OK = re.compile(r'(public domain|^pd|cc0|cc by(-sa)?( igo)? [0-9.]+( igo)?$|cc by(-sa)?$|no restrictions)', re.I)
 def get(u):
     # 23/12/2026: o Commons devolve 429 quando há muitos pedidos seguidos; espera e tenta de novo
     for n in range(5):
