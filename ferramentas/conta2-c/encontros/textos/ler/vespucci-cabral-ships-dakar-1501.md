@@ -20,7 +20,7 @@ Três caravelas portuguesas pararam na baía de Bezeguiche, onde hoje fica Dacar
 
 ### A carta de 4 de junho
 
-Numa das caravelas viajava [Américo Vespúcio](/explorers/amerigo-vespucci), de Florença. O grupo tinha saído de Lisboa em maio de 1501 e avistado a península do Cabo Verde no dia 27. O que sabemos da conversa na baía vem de uma carta assinada por ele, de 4 de junho, para Lorenzo di Pierfrancesco de’ Medici.
+Numa das caravelas viajava [Américo Vespúcio](/explorers/amerigo-vespucci), de Florença. O grupo tinha saído de Lisboa em maio de 1501 e avistado a península do Cabo Verde no dia 27. O que sabemos da conversa na baía vem de uma carta com o nome dele, de 4 de junho, para Lorenzo di Pierfrancesco de’ Medici.
 
 O primeiro navio era a caravela de Diogo Dias. O outro era a Anunciada, comandada por Nicolau Coelho. Os marinheiros contaram as perdas da viagem. A carta faz a lista da carga: canela, gengibre, pimenta, cravo, noz-moscada, almíscar, cânfora.
 
@@ -50,7 +50,7 @@ Vespúcio seguiu para o Brasil. Em outra carta, escreveu que aquela terra nova e
 
 Gaspar voltou à Índia em 1502 e em 1505. Não se sabe ao certo quando morreu. Em 1536, os portugueses já usavam a ilha de Gorée, na mesma baía, como base para embarcar pessoas escravizadas.
 
-> **O que ainda se discute.** A carta só existe em cópia, e nós lemos trechos dela em estudos, não o texto inteiro. Alberto Magnaghi defendeu, em 1924, que as cartas manuscritas, como esta, são de Vespúcio, e que as duas publicadas em vida dele não são. Luciano Formisano rejeita essa divisão. A carta diz que Cabral chegou à mesma terra que Vespúcio visitara para Castela, só que mais a leste. Thomaz Marcondes de Souza usou a frase para pôr Vespúcio no Brasil antes de Cabral, e isso é disputado. Também não há acordo sobre quem comandava as três caravelas. Nos trechos que lemos, ninguém da costa africana aparece.
+> **O que ainda se discute.** A carta só existe em cópia, e nós lemos trechos dela em estudos, não o texto inteiro. Alberto Magnaghi defendeu, em 1924, que as cartas manuscritas, como esta, são de Vespúcio, e que as duas publicadas em vida dele não são. Luciano Formisano rejeita essa divisão. A carta diz que Cabral chegou à mesma terra que Vespúcio visitara para Castela, só que mais a leste. Thomaz Marcondes de Souza usou a frase para pôr Vespúcio no Brasil antes de Cabral, e isso é disputado. Também não há acordo sobre quem comandava as três caravelas. Há quem ponha a chegada dos lebu à península bem mais tarde, até 1700. Nos trechos da carta que lemos, ninguém da costa africana aparece.
 
 ---
 
@@ -76,7 +76,7 @@ The man Vespucci listened to most was Gaspar da Gama, the interpreter. With the 
 
 Gaspar was Jewish, and his origins are uncertain. The historian Pietro Omodeo says he came from Goa. The chronicler João de Barros wrote that his parents were from Poznań, in Poland, and that he was born in Alexandria.
 
-In 1498 he approached [Vasco da Gama](/explorers/vasco-da-gama)’s fleet at an island near Goa. Gama took him for a spy and had him whipped and tortured with hot oil. He then carried him off to Portugal. Gaspar was baptised, and his godfather, Gama himself, gave him his surname.
+In 1498 he approached [Vasco da Gama](/explorers/vasco-da-gama)’s fleet at an island near Goa. Gama took him for a spy and had him whipped and tortured with hot oil. He then took him to Portugal. Gaspar was baptised, and his godfather, Gama himself, gave him his surname.
 
 In 1500 the king sent him out as interpreter with [Cabral’s fleet](/historic-expeditions/cabral-armada-1500). By the time he spoke to Vespucci, Gaspar had already called at Brazil and was on his way back from India.
 
@@ -96,7 +96,7 @@ Vespucci went on to Brazil. In another letter he wrote that this new land was a 
 
 Gaspar went back to India in 1502 and again in 1505. Nobody knows for certain when he died. By 1536 the Portuguese were using the island of Gorée, in the same bay, as a base for shipping enslaved people.
 
-> **What is still debated.** The letter survives only as a copy, and we have read passages of it in scholarly studies, not the whole text. Alberto Magnaghi argued in 1924 that the manuscript letters, this one among them, are Vespucci’s, and that the two published in his lifetime are not. Luciano Formisano rejects that division. The letter says Cabral reached the same land that Vespucci had visited for Castile, only further east. Thomaz Marcondes de Souza used that sentence to place Vespucci in Brazil before Cabral, which is disputed. Nor is there agreement on who commanded the three caravels. In the passages we read, nobody from the African coast appears.
+> **What is still debated.** The letter survives only as a copy, and we have read passages of it in scholarly studies, not the whole text. Alberto Magnaghi argued in 1924 that the manuscript letters, this one among them, are Vespucci’s, and that the two published in his lifetime are not. Luciano Formisano rejects that division. The letter says Cabral reached the same land that Vespucci had visited for Castile, only further east. Thomaz Marcondes de Souza used that sentence to place Vespucci in Brazil before Cabral, which is disputed. Nor is there agreement on who commanded the three caravels. Some date the arrival of the Lebu on the peninsula much later, as late as 1700. In the passages of the letter we read, nobody from the African coast appears.
 
 ---
 
@@ -112,7 +112,7 @@ Tres carabelas portuguesas pararon en la bahía de Bezeguiche, donde hoy está D
 
 ### La carta del 4 de junio
 
-En una de las carabelas viajaba [Américo Vespucio](/explorers/amerigo-vespucci), de Florencia. Habían salido de Lisboa en mayo de 1501 y avistado la península de Cabo Verde el día 27. Lo que sabemos de la conversación en la bahía viene de una carta firmada con su nombre, del 4 de junio, dirigida a Lorenzo di Pierfrancesco de’ Medici.
+En una de las carabelas viajaba [Américo Vespucio](/explorers/amerigo-vespucci), de Florencia. Habían salido de Lisboa en mayo de 1501 y avistado la península de Cabo Verde el día 27. Lo que sabemos de la conversación en la bahía viene de una carta que lleva su nombre, del 4 de junio, dirigida a Lorenzo di Pierfrancesco de’ Medici.
 
 El primer barco era la carabela de Diogo Dias. El otro era la Anunciada, al mando de Nicolau Coelho. Los marineros contaron las pérdidas del viaje. La carta enumera la carga: canela, jengibre, pimienta, clavo, nuez moscada, almizcle, alcanfor.
 
@@ -142,7 +142,7 @@ Vespucio siguió hacia Brasil. En otra carta escribió que aquella tierra nueva 
 
 Gaspar volvió a la India en 1502 y en 1505. No se sabe con certeza cuándo murió. En 1536, los portugueses ya usaban la isla de Gorea, en la misma bahía, como base para embarcar a personas esclavizadas.
 
-> **Lo que aún se discute.** La carta solo se conserva en copia, y nosotros hemos leído pasajes en estudios, no el texto entero. Alberto Magnaghi sostuvo en 1924 que las cartas manuscritas, como esta, son de Vespucio, y que las dos publicadas en vida suya no lo son. Luciano Formisano rechaza esa división. La carta dice que Cabral llegó a la misma tierra que Vespucio había visitado para Castilla, solo que más al este. Thomaz Marcondes de Souza usó la frase para situar a Vespucio en Brasil antes que Cabral, y eso se discute. Tampoco hay acuerdo sobre quién mandaba las tres carabelas. En los pasajes que leímos no aparece nadie de la costa africana.
+> **Lo que aún se discute.** La carta solo se conserva en copia, y nosotros hemos leído pasajes en estudios, no el texto entero. Alberto Magnaghi sostuvo en 1924 que las cartas manuscritas, como esta, son de Vespucio, y que las dos publicadas en vida suya no lo son. Luciano Formisano rechaza esa división. La carta dice que Cabral llegó a la misma tierra que Vespucio había visitado para Castilla, solo que más al este. Thomaz Marcondes de Souza usó la frase para situar a Vespucio en Brasil antes que Cabral, y eso se discute. Tampoco hay acuerdo sobre quién mandaba las tres carabelas. Hay quien sitúa la llegada de los lebu a la península mucho más tarde, hasta 1700. En los pasajes de la carta que leímos no aparece nadie de la costa africana.
 
 ---
 
@@ -188,7 +188,7 @@ Vespucci poursuivit vers le Brésil. Dans une autre lettre, il écrivit que cett
 
 Gaspar retourna en Inde en 1502 et en 1505. On ne sait pas avec certitude quand il mourut. En 1536, les Portugais utilisaient déjà l’île de Gorée, dans la même baie, comme base pour embarquer des personnes réduites en esclavage.
 
-> **Ce qui fait encore débat.** La lettre n’existe qu’en copie, et nous en avons lu des passages dans des études, pas le texte entier. Alberto Magnaghi a soutenu en 1924 que les lettres manuscrites, comme celle-ci, sont de Vespucci, et que les deux publiées de son vivant ne le sont pas. Luciano Formisano rejette ce partage. La lettre dit que Cabral atteignit la même terre que Vespucci avait visitée pour la Castille, mais plus à l’est. Thomaz Marcondes de Souza s’est servi de cette phrase pour placer Vespucci au Brésil avant Cabral, ce qui est contesté. On ne s’accorde pas non plus sur le commandant des trois caravelles. Dans les passages que nous avons lus, personne de la côte africaine n’apparaît.
+> **Ce qui fait encore débat.** La lettre n’existe qu’en copie, et nous en avons lu des passages dans des études, pas le texte entier. Alberto Magnaghi a soutenu en 1924 que les lettres manuscrites, comme celle-ci, sont de Vespucci, et que les deux publiées de son vivant ne le sont pas. Luciano Formisano rejette ce partage. La lettre dit que Cabral atteignit la même terre que Vespucci avait visitée pour la Castille, mais plus à l’est. Thomaz Marcondes de Souza s’est servi de cette phrase pour placer Vespucci au Brésil avant Cabral, ce qui est contesté. On ne s’accorde pas non plus sur le commandant des trois caravelles. Certains datent l’arrivée des Lébous sur la presqu’île de bien plus tard, jusqu’en 1700. Dans les passages de la lettre que nous avons lus, personne de la côte africaine n’apparaît.
 
 ---
 

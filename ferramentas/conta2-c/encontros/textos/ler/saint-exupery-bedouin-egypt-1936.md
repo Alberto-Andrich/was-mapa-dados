@@ -44,7 +44,7 @@ No jornal, o carro os leva à casa do engenheiro suíço Raccaud, que dirigia um
 
 ### O rosto que ele não guardou
 
-A história saiu em seis partes no jornal, entre 30 de janeiro e 4 de fevereiro. Em 1939, virou um capítulo de *Terra dos Homens*. No jornal, ele se dirige ao beduíno: “Nunca me lembrarei do seu rosto.” Diz também que viu nele o rosto de todos os homens.
+A história saiu em seis partes no jornal, entre 30 de janeiro e 4 de fevereiro. Em 1939, virou um capítulo de *Terra dos Homens*. No jornal, ele se dirige ao beduíno: “Nunca me lembrarei do seu rosto.”
 
 Prévot voltou a voar com ele. Em 1938, os dois caíram na Cidade da Guatemala, e o mecânico ficou gravemente ferido. Não voou mais por profissão. Trabalhou em terra, na Air France, e morreu em 1947. Saint-Exupéry desapareceu num voo de guerra em 31 de julho de 1944.
 
@@ -90,7 +90,7 @@ In the newspaper, the car takes them to the house of a Swiss engineer, Raccaud, 
 
 ### The face he did not keep
 
-The story ran in six parts in the newspaper, from 30 January to 4 February. In 1939 it became a chapter of *Wind, Sand and Stars*. In the newspaper he speaks to the Bedouin directly: “I shall never remember your face.” He also says he saw in him the face of all men.
+The story ran in six parts in the newspaper, from 30 January to 4 February. In 1939 it became a chapter of *Wind, Sand and Stars*. In the newspaper he speaks to the Bedouin directly: “I shall never remember your face.”
 
 Prévot flew with him again. In 1938 the two crashed in Guatemala City, and the mechanic was badly injured. His flying career was over. He worked on the ground for Air France and died in 1947. Saint-Exupéry disappeared on a wartime flight on 31 July 1944.
 
@@ -136,7 +136,7 @@ En el diario, el coche los lleva a casa del ingeniero suizo Raccaud, que dirigí
 
 ### La cara que no guardó
 
-La historia salió en seis entregas en el diario, del 30 de enero al 4 de febrero. En 1939 se convirtió en un capítulo de *Tierra de hombres*. En el diario le habla al beduino: “Nunca me acordaré de tu cara”. Dice también que vio en él la cara de todos los hombres.
+La historia salió en seis entregas en el diario, del 30 de enero al 4 de febrero. En 1939 se convirtió en un capítulo de *Tierra de hombres*. En el diario le habla al beduino: “Nunca me acordaré de tu cara”.
 
 Prévot volvió a volar con él. En 1938 los dos se estrellaron en Ciudad de Guatemala y el mecánico quedó malherido. No volvió a volar como profesional. Trabajó en tierra, en Air France, y murió en 1947. Saint-Exupéry desapareció en un vuelo de guerra el 31 de julio de 1944.
 
@@ -182,7 +182,7 @@ Dans le journal, la voiture les mène chez l’ingénieur suisse Raccaud, qui di
 
 ### Le visage qu’il n’a pas gardé
 
-L’histoire parut en six épisodes dans le journal, du 30 janvier au 4 février. En 1939, elle devint un chapitre de *Terre des hommes*. Dans le journal, il s’adresse au Bédouin : « Je ne me souviendrai jamais de ton visage. » Il dit aussi avoir vu en lui le visage de tous les hommes.
+L’histoire parut en six épisodes dans le journal, du 30 janvier au 4 février. En 1939, elle devint un chapitre de *Terre des hommes*. Dans le journal, il s’adresse au Bédouin : « Je ne me souviendrai jamais de ton visage. »
 
 Prévot revola avec lui. En 1938, ils s’écrasèrent à Guatemala, la capitale du pays, et le mécanicien fut gravement blessé. Sa carrière en vol était finie. Il travailla au sol, à Air France, et mourut en 1947. Saint-Exupéry disparut lors d’un vol de guerre le 31 juillet 1944.
 
