@@ -36,19 +36,19 @@ Em 1971, ele e Kubasov iam voar na Soyuz 11. Quatro dias antes, um raio X mostro
 
 Stafford tinha comandado a [Apollo 10](/historic-expeditions/apollo-10), que foi até perto da Lua sem pousar. Para a nova missão, pediu professores de russo em tempo integral. Queria falar russo tão bem quanto Leonov falava inglês. No treino, cada lado passou a usar a língua do outro. Leonov brincava que Stafford falava “oklahomski”, por causa do sotaque de Oklahoma.
 
-Slayton era astronauta do projeto Mercury. Em 1962, os médicos acharam uma irregularidade no coração dele e o proibiram de voar. A proibição durou dez anos. Aquela era sua primeira viagem ao espaço.
+Slayton era astronauta do projeto Mercury. Em 1962, os médicos acharam uma irregularidade no coração dele, e ele foi proibido de ir ao espaço. A proibição durou dez anos. Aquela era sua primeira viagem ao espaço.
 
 ### Gás na cabine
 
 As tripulações se visitaram por dois dias. Brand almoçou na Soyuz e Leonov, na Apollo. As naves se separaram em 19 de julho. A Soyuz pousou no Cazaquistão no dia 21.
 
-A Apollo voltou no dia 24, perto do Havaí. Na descida, um gás tóxico dos propulsores entrou na cabine por uma válvula de ar. Brand estava ao lado da entrada e desmaiou por um momento, já na água. Stafford distribuiu as máscaras de oxigênio. Os três foram para o hospital, em Honolulu, e se recuperaram.
+A Apollo voltou no dia 24, perto do Havaí. Na descida, um gás tóxico dos propulsores entrou na cabine por uma válvula de ar. Brand estava ao lado da entrada e desmaiou por um momento, já na água. Stafford distribuiu as máscaras de oxigênio. Os três passaram duas semanas no hospital, em Honolulu, e se recuperaram.
 
-Meses depois, os cinco viajaram juntos pelos dois países. Stafford e Leonov nunca mais perderam o contato. Caçavam juntos. Falavam por telefone a cada duas ou três semanas, contou Stafford em 2015. Ele adotou dois meninos russos, e Leonov foi testemunha a favor dele diante do juiz. “Ele é como um irmão para mim”, disse Stafford à NASA.
+Em setembro e outubro, os cinco viajaram juntos pelos dois países. Stafford e Leonov nunca mais perderam o contato. Caçavam juntos. Falavam por telefone a cada duas ou três semanas, contou Stafford em 2015. Ele adotou dois meninos russos, e Leonov foi testemunha a favor dele diante do juiz. “Ele é como um irmão para mim”, disse Stafford à NASA.
 
 Slayton morreu em 1993, e Kubasov, em 2014. Em outubro de 2019, Stafford foi a Mytishchi, perto de Moscou, para o enterro de Leonov, e falou na cerimônia. Morreu em março de 2024, aos 93 anos.
 
-> **O que ainda se discute.** Sobre que lugar eles estavam? Leonov dizia que foi sobre o rio Elba, na Alemanha, onde soldados soviéticos e americanos se encontraram em 1945. Ele falava do acoplamento, que veio antes da hora. A história oficial da NASA põe o aperto de mão, três horas depois, sobre Metz, na França, e dá as coordenadas. O site russo Meduza põe o próprio aperto de mão sobre o Elba. As palavras do encontro também mudam: há pelo menos três versões, e seguimos a da NASA. Sobre os tubos, a NASA diz que alguns tinham suco de groselha. A revista *Astronomy* diz que Brand desmaiou duas vezes; ele fala de uma.
+> **O que ainda se discute.** Sobre que lugar eles estavam? Leonov dizia que foi sobre o rio Elba, na Alemanha, onde soldados soviéticos e americanos se encontraram em 1945, porque as naves estavam adiantadas. O *Moscow Times* liga a frase ao acoplamento; o site russo Meduza, ao aperto de mão. A NASA conta outra coisa: o acoplamento foi sobre o Atlântico, e o aperto de mão, três horas depois, sobre Metz, na França. Desse ponto ela dá as coordenadas. As palavras do encontro também mudam: há pelo menos três versões, e seguimos a da NASA. Sobre os tubos, a NASA diz que alguns tinham suco de groselha. A revista *Astronomy* diz que Brand desmaiou duas vezes; ele fala de uma.
 
 ---
 
@@ -68,7 +68,7 @@ It was 17 July 1975. The two spacecraft had left two days earlier, one from Kaza
 
 A handmade sign in English welcomed the visitors to Soyuz. Stafford and Deke Slayton went in. Vance Brand stayed behind to look after Apollo. Valeri Kubasov was waiting with Leonov.
 
-When it was time for a toast, Leonov handed round tubes with vodka labels. He said later that the Americans refused, because of NASA’s rules. Leonov insisted. Inside was borscht, beetroot soup. As he told it, Slayton grumbled: “Better if it had been vodka!”
+When it was time for a toast, Leonov handed round tubes with vodka labels. He said later that the Americans refused, because of NASA’s rules. Leonov insisted. Inside was borscht, beetroot soup. As he told it, Slayton grumbled: “Vodka would have been better!”
 
 ### The two from Baikonur
 
@@ -86,13 +86,13 @@ Slayton was a Mercury astronaut. In 1962 doctors were worried by an irregular he
 
 For two days the crews visited each other. Brand had lunch in Soyuz, and Leonov in Apollo. The ships parted on 19 July. Soyuz landed in Kazakhstan on the 21st.
 
-Apollo came down on the 24th, near Hawaii. During the descent, toxic gas from the thrusters got into the cabin through an air valve. Brand was next to the vent and passed out for a moment once they were on the water. Stafford handed out the oxygen masks. All three went to hospital in Honolulu, and recovered.
+Apollo came down on the 24th, near Hawaii. During the descent, toxic gas from the thrusters got into the cabin through an air valve. Brand was next to the vent and passed out for a moment once they were on the water. Stafford handed out the oxygen masks. All three spent two weeks in hospital in Honolulu, and recovered.
 
-Months later the five men toured both countries together. Stafford and Leonov never lost touch. They went hunting together. They spoke by phone every two or three weeks, Stafford said in 2015. He adopted two Russian boys, and Leonov vouched for him before the judge. “He’s like a brother to me now,” Stafford told NASA.
+In September and October the five men toured both countries together. Stafford and Leonov never lost touch. They went hunting together. They spoke by phone every two or three weeks, Stafford said in 2015. He adopted two Russian boys, and Leonov vouched for him before the judge. “He’s like a brother to me now,” Stafford told NASA.
 
 Slayton died in 1993 and Kubasov in 2014. In October 2019 Stafford went to Mytishchi, near Moscow, for Leonov’s funeral, and spoke at the ceremony. He died in March 2024, aged 93.
 
-> **What is still debated.** What were they flying over? Leonov used to say it was the River Elbe, in Germany, where Soviet and American soldiers met in 1945. He was talking about the docking, which came ahead of time. NASA’s official history puts the handshake, three hours later, above Metz, in France, and gives the coordinates. The Russian site Meduza puts the handshake itself over the Elbe. The words they exchanged vary too: there are at least three versions, and we have followed NASA’s. As for the tubes, NASA says some held blackcurrant juice. *Astronomy* magazine says Brand passed out twice; he speaks of once.
+> **What is still debated.** What were they flying over? Leonov used to say it was the River Elbe, in Germany, where Soviet and American soldiers met in 1945, because the ships were ahead of schedule. *The Moscow Times* ties this to the docking; the Russian site Meduza, to the handshake. NASA tells it differently: the docking was over the Atlantic and the handshake, three hours later, above Metz, in France. For that spot it gives the coordinates. The words they exchanged vary too: there are at least three versions, and we have followed NASA’s. As for the tubes, NASA says some held blackcurrant juice. *Astronomy* magazine says Brand passed out twice; he speaks of once.
 
 ---
 
@@ -112,7 +112,7 @@ Era el 17 de julio de 1975. Las dos naves habían salido dos días antes, una de
 
 Un cartel hecho a mano daba la bienvenida a la Soyuz, en inglés. Entraron Stafford y Deke Slayton. Vance Brand se quedó al cuidado de la Apolo. Valeri Kubásov esperaba junto a Leónov.
 
-A la hora del brindis, Leónov repartió tubos con etiquetas de vodka. Contó después que los estadounidenses dijeron que no, por las normas de la NASA. Leónov insistió. Dentro había borsch, la sopa de remolacha. Según él, Slayton protestó: “¡Mejor si fuera vodka!”
+A la hora del brindis, Leónov repartió tubos con etiquetas de vodka. Contó después que los estadounidenses dijeron que no, por las normas de la NASA. Leónov insistió. Dentro había borsch, la sopa de remolacha. Según él, Slayton protestó: “¡Mejor habría sido vodka!”
 
 ### Los que venían de Baikonur
 
@@ -130,13 +130,13 @@ Slayton era astronauta del proyecto Mercury. En 1962, los médicos le vieron una
 
 Durante dos días, las tripulaciones se visitaron. Brand almorzó en la Soyuz, y Leónov, en la Apolo. Las naves se separaron el 19 de julio. La Soyuz aterrizó en Kazajistán el día 21.
 
-La Apolo volvió el 24, cerca de Hawái. En el descenso, un gas tóxico de los propulsores entró en la cabina por una válvula de aire. Brand estaba al lado de la entrada y se desmayó un momento, ya en el agua. Stafford repartió las máscaras de oxígeno. Los tres acabaron en un hospital de Honolulu y se recuperaron.
+La Apolo volvió el 24, cerca de Hawái. En el descenso, un gas tóxico de los propulsores entró en la cabina por una válvula de aire. Brand estaba al lado de la entrada y se desmayó un momento, ya en el agua. Stafford repartió las máscaras de oxígeno. Los tres pasaron dos semanas en un hospital de Honolulu y se recuperaron.
 
-Meses después, los cinco recorrieron juntos los dos países. Stafford y Leónov no volvieron a perder el contacto. Iban juntos de caza. Hablaban por teléfono cada dos o tres semanas, contó Stafford en 2015. Adoptó a dos niños rusos, y Leónov declaró en su favor ante el juez. “Ahora es como un hermano para mí”, dijo Stafford a la NASA.
+En septiembre y octubre, los cinco recorrieron juntos los dos países. Stafford y Leónov no volvieron a perder el contacto. Iban juntos de caza. Hablaban por teléfono cada dos o tres semanas, contó Stafford en 2015. Adoptó a dos niños rusos, y Leónov declaró en su favor ante el juez. “Ahora es como un hermano para mí”, dijo Stafford a la NASA.
 
 Slayton murió en 1993, y Kubásov, en 2014. En octubre de 2019, Stafford fue a Mytishchi, cerca de Moscú, al entierro de Leónov, y habló en la ceremonia. Murió en marzo de 2024, a los 93 años.
 
-> **Lo que aún se discute.** ¿Sobre qué lugar estaban? Leónov decía que fue sobre el río Elba, en Alemania, donde soldados soviéticos y estadounidenses se encontraron en 1945. Hablaba del acoplamiento, que llegó antes de hora. La historia oficial de la NASA sitúa el apretón de manos, tres horas después, sobre Metz, en Francia, y da las coordenadas. El sitio ruso Meduza pone el propio apretón de manos sobre el Elba. También cambian las palabras: hay al menos tres versiones, y seguimos la de la NASA. En cuanto a los tubos, la NASA dice que algunos llevaban zumo de grosella negra. La revista *Astronomy* dice que Brand se desmayó dos veces; él habla de una.
+> **Lo que aún se discute.** ¿Sobre qué lugar estaban? Leónov decía que fue sobre el río Elba, en Alemania, donde soldados soviéticos y estadounidenses se encontraron en 1945, porque las naves iban adelantadas. *The Moscow Times* relaciona la frase con el acoplamiento; el sitio ruso Meduza, con el apretón de manos. La NASA cuenta otra cosa: el acoplamiento fue sobre el Atlántico, y el apretón de manos, tres horas después, sobre Metz, en Francia. De ese punto da las coordenadas. También cambian las palabras: hay al menos tres versiones, y seguimos la de la NASA. En cuanto a los tubos, la NASA dice que algunos llevaban zumo de grosella negra. La revista *Astronomy* dice que Brand se desmayó dos veces; él habla de una.
 
 ---
 
@@ -156,7 +156,7 @@ C’était le 17 juillet 1975. Les deux vaisseaux étaient partis deux jours plu
 
 Une pancarte faite à la main souhaitait la bienvenue à bord de Soyouz, en anglais. Stafford et Deke Slayton entrèrent. Vance Brand resta veiller sur Apollo. Valeri Koubassov attendait avec Leonov.
 
-Au moment de trinquer, Leonov distribua des tubes étiquetés vodka. Il raconta plus tard que les Américains refusèrent, à cause du règlement de la NASA. Leonov insista. Dedans, il y avait du bortsch, la soupe de betterave. À l’en croire, Slayton bougonna : « Mieux si ç’avait été de la vodka ! »
+Au moment de trinquer, Leonov distribua des tubes étiquetés vodka. Il raconta plus tard que les Américains refusèrent, à cause du règlement de la NASA. Leonov insista. Dedans, il y avait du bortsch, la soupe de betterave. À l’en croire, Slayton bougonna : « De la vodka, ç’aurait été mieux ! »
 
 ### Ceux de Baïkonour
 
@@ -174,13 +174,13 @@ Slayton était un astronaute du programme Mercury. En 1962, une irrégularité c
 
 Pendant deux jours, les équipages se rendirent visite. Brand déjeuna dans Soyouz, et Leonov dans Apollo. Les vaisseaux se séparèrent le 19 juillet. Soyouz se posa au Kazakhstan le 21.
 
-Apollo revint le 24, près d’Hawaï. Pendant la descente, un gaz toxique venu des propulseurs entra dans la cabine par une valve d’aération. Brand était juste à côté et perdit connaissance un instant, une fois sur l’eau. Stafford distribua les masques à oxygène. Les trois hommes furent hospitalisés à Honolulu et se rétablirent.
+Apollo revint le 24, près d’Hawaï. Pendant la descente, un gaz toxique venu des propulseurs entra dans la cabine par une valve d’aération. Brand était juste à côté et perdit connaissance un instant, une fois sur l’eau. Stafford distribua les masques à oxygène. Les trois hommes passèrent deux semaines à l’hôpital, à Honolulu, et se rétablirent.
 
-Quelques mois plus tard, les cinq hommes parcoururent ensemble les deux pays. Stafford et Leonov ne se perdirent plus de vue. Ils chassaient ensemble. Ils se téléphonaient toutes les deux ou trois semaines, racontait Stafford en 2015. Il adopta deux garçons russes, et Leonov témoigna en sa faveur devant le juge. « Il est comme un frère pour moi, maintenant », dit Stafford à la NASA.
+En septembre et octobre, les cinq hommes parcoururent ensemble les deux pays. Stafford et Leonov ne se perdirent plus de vue. Ils chassaient ensemble. Ils se téléphonaient toutes les deux ou trois semaines, racontait Stafford en 2015. Il adopta deux garçons russes, et Leonov témoigna en sa faveur devant le juge. « Il est comme un frère pour moi, maintenant », dit Stafford à la NASA.
 
 Slayton mourut en 1993, et Koubassov en 2014. En octobre 2019, Stafford se rendit à Mytichtchi, près de Moscou, pour l’enterrement de Leonov, et prit la parole à la cérémonie. Il mourut en mars 2024, à 93 ans.
 
-> **Ce qui fait encore débat.** Que survolaient-ils ? Leonov disait que c’était l’Elbe, en Allemagne, où des soldats soviétiques et américains s’étaient rencontrés en 1945. Il parlait de l’amarrage, qui eut lieu en avance. L’histoire officielle de la NASA situe la poignée de main, trois heures plus tard, au-dessus de Metz, en France, et donne les coordonnées. Le site russe Meduza place la poignée de main elle-même au-dessus de l’Elbe. Les mots échangés varient aussi : il en existe au moins trois versions, et nous suivons celle de la NASA. Quant aux tubes, la NASA dit que certains contenaient du jus de cassis. La revue *Astronomy* dit que Brand s’évanouit deux fois ; lui parle d’une seule.
+> **Ce qui fait encore débat.** Que survolaient-ils ? Leonov disait que c’était l’Elbe, en Allemagne, où des soldats soviétiques et américains s’étaient rencontrés en 1945, parce que les vaisseaux étaient en avance. Le *Moscow Times* rattache cette phrase à l’amarrage ; le site russe Meduza, à la poignée de main. La NASA dit autre chose : l’amarrage eut lieu au-dessus de l’Atlantique et la poignée de main, trois heures plus tard, au-dessus de Metz, en France. Pour ce point, elle donne les coordonnées. Les mots échangés varient aussi : il en existe au moins trois versions, et nous suivons celle de la NASA. Quant aux tubes, la NASA dit que certains contenaient du jus de cassis. La revue *Astronomy* dit que Brand s’évanouit deux fois ; lui parle d’une seule.
 
 ---
 
@@ -194,6 +194,8 @@ Slayton mourut en 1993, et Koubassov en 2014. En octobre 2019, Stafford se rendi
 | [NASA, história oral de Vance Brand (25/7/2000)](https://historycollection.jsc.nasa.gov/JSCHistoryPortal/history/oral_histories/BrandVD/BrandVD_7-25-00.htm) | cada lado na língua do outro; o desmaio; as máscaras |
 | [NASA SP-4209, The Partnership, cap. 11 (cópia em Apollo Explorer)](https://apolloexplorer.co.uk/books/sp-4209/ch11-3.htm) | aperto de mão sobre Metz, com coordenadas; cartaz em inglês; acoplamento adiantado |
 | [NASA SP-4209, The Partnership, cap. 11, continuação](https://apolloexplorer.co.uk/books/sp-4209/ch11-4.htm) | almoços trocados em 18/7; visitas |
+| [NASA SP-4209, The Partnership, cap. 11, descida](https://apolloexplorer.co.uk/books/sp-4209/ch11-9.htm) | gás na cabine; Brand inconsciente uma vez; máscaras; duas semanas no hospital, em Honolulu |
+| [NASA, The Apollo-Soyuz Mission](https://www.nasa.gov/missions/apollo-soyuz/the-apollo-soyuz-mission/?linkId=837959099) | acoplamento firme às 12h12 (hora do leste dos EUA) sobre o Atlântico; escotilhas; pousos |
 | [Rossiyskaya Gazeta, entrevista com Leonov (15/7/2015)](https://rg.ru/2015/07/15/kosmos-site.html) | rótulos de vodca, a frase de Slayton, o acoplamento sobre o Elba |
 | [The Moscow Times, 40 anos do encontro (16/7/2015)](https://www.themoscowtimes.com/2015/07/16/russian-and-us-space-legends-meet-40-years-after-handshake-in-space-video-a48224) | recusa por regra da NASA; Elba; caça, telefonemas, adoção e juiz |
 | [Meduza, 45 anos do acoplamento (17/7/2020)](https://meduza.io/feature/2020/07/17/rovno-45-let-nazad-sostoyalas-stykovka-soyuza-i-apollona-kak-eto-bylo) | 19h12 de Moscou; aperto de mão sobre o Elba |
@@ -222,7 +224,7 @@ Slayton mourut en 1993, et Koubassov en 2014. En octobre 2019, Stafford se rendi
 
 ## Notas para a redação
 
-- O lugar: Leonov fala do acoplamento sobre o Elba, 20 minutos antes da hora (Moscow Times) ou cerca de 30 (Rossiyskaya Gazeta). A NASA fala do aperto de mão sobre Metz. São dois momentos, separados por três horas. Só a Meduza junta os dois. Não achei registro com a posição do acoplamento.
+- O lugar: Leonov fala do encontro sobre o Elba, 20 minutos antes da hora (Moscow Times) ou cerca de 30 (Rossiyskaya Gazeta). A NASA põe o acoplamento sobre o Atlântico e o aperto de mão sobre Metz, três horas depois. A Meduza põe o aperto de mão sobre o Elba. A Wikipédia diz que o plano era Bognor Regis, na Inglaterra, e que um atraso levou a Metz.
 - Só Leonov conta a recusa dos americanos e a frase de Slayton. O texto diz isso.
 - As frases em português são tradução nossa. A de Slayton foi vertida do russo de Leonov, não é o original em inglês. No texto em inglês também é tradução.
 - “Muito feliz, meu amigo” (Stafford, em russo) só aparece traduzida na página da NASA, por isso ficou em discurso indireto.
@@ -231,3 +233,4 @@ Slayton mourut en 1993, et Koubassov en 2014. En octobre 2019, Stafford se rendi
 - Brand: não achei fonte aberta que diga se está vivo hoje. O texto não fala disso.
 - O artigo do The Register, citado na lista, mandou para uma página de cobrança. Não foi aberto nem usado. A segunda entrevista de Brand (2002) também não abriu.
 - A cópia de The Partnership usada está em apolloexplorer.co.uk; o endereço antigo da NASA não abriu.
+- Segunda leitura: reabertas as fontes principais. Mudou: entrou o acoplamento sobre o Atlântico, segundo a NASA, que contradiz o Elba de Leonov, e saiu a certeza de que ele só falava do acoplamento; duas semanas de hospital; viagem dos cinco em setembro e outubro; frase de Slayton refeita em inglês, espanhol e francês, mais perto do russo (“Лучше бы была водка!”). Conferidos: horários, “Very good to see you!”, “like a brother”, o gás e o desmaio de Brand (ele e a história oficial falam de uma vez). Em dúvida: 19h12 de Moscou é o engate firme; o primeiro contato foi às 19h09. O enterro em Mytishchi é confirmado por jornais russos, e a fala de Stafford ali, pela AFP. Veredito: PODE.
