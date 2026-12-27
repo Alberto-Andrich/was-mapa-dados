@@ -64,7 +64,7 @@ R79 é o próprio arquivo da linha do tempo: ver T1 a T12. T9 (farol) usa R58, d
 
 ## 2. Correções no texto
 1. **Hoje:** Foi com a mãe viúva e a irmã menor. A irmã mais velha, Mary, tinha morrido no mês anterior.
-   **Nova:** Foi com os pais e a irmã, Kate. Da casa 14 saiu Annie Gillies, viúva, com duas filhas. A mais velha, Mary, tinha morrido no mês anterior.
+   **Nova:** Foi com os pais e a irmã, Kate. Da casa 14 saiu Annie Gillies, viúva, com duas filhas. Outra filha, Mary, tinha morrido no mês anterior.
    **Fonte:** R69, R71. ERRO GRAVE: o texto misturou duas Rachel. A da mãe viúva é Rachel Annie Gillies, de 19 anos.
 2. **Hoje:** Os jovens já tinham ido embora, e faltavam braços.
    **Nova:** O número de homens caía havia anos, e vários iam partir.
