@@ -1,12 +1,10 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2129 erros: 0
-lista: 547; faltam: 6
-ok A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8 (1600, 1075)
-ok Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720 (1920, 1369)
+novas: 0 prontas: 2132 erros: 0
+lista: 550; faltam: 4
+ok Bonacca_AKA_Guanaja_1842-169c0879 (824, 542)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Gagarin_Capsule-ec7bb761 (800, 600)
-ok Matthew_Flinders_-_General_chart_of_Terra_Australis_or_Austr-8ab613d3 (1920, 1352)
-ok Victor_Harbor_and_Encounter_Bay_as_viewed_from_Rosetta_Head--700786b9 (1920, 1280)
-novas: 5 prontas: 2132 erros: 1
+ok First_Fleet_1788-f9d382d4 (1920, 1356)
+ok Guanaja-c3083ec1 (1000, 750)
+novas: 3 prontas: 2135 erros: 1
