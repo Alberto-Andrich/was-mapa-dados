@@ -1,0 +1,109 @@
+{
+ "colecao": "6b0a4414927d38441aee179b",
+ "itens": [
+  {
+   "id": "6b1ee46d2e6bf904e6d52091",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ada-blackjack-wrangel",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "rumo à Sibéria e nunca mais foram vistos.",
+     "depois": "rumo à Sibéria e nunca mais foram vistos. Um deles, Fred Maurer, já tinha passado meses nessa ilha em 1914, <a href=\"/survivors/karluk-wrangel-island\" class=\"dw-link\">depois do naufrágio do Karluk</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee46d2e6bf904e6d52091",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ada-blackjack-wrangel",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "towards Siberia and were never seen again.",
+     "depois": "towards Siberia and were never seen again. One of them, Fred Maurer, had already spent months on that island in 1914, <a href=\"/en/survivors/karluk-wrangel-island\" class=\"dw-link\">after the loss of the Karluk</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee46d2e6bf904e6d52091",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ada-blackjack-wrangel",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "hacia Siberia y nunca más se supo de ellos.",
+     "depois": "hacia Siberia y nunca más se supo de ellos. Uno de ellos, Fred Maurer, ya había pasado meses en esa isla en 1914, <a href=\"/es/survivors/karluk-wrangel-island\" class=\"dw-link\">tras el naufragio del Karluk</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee46d2e6bf904e6d52091",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ada-blackjack-wrangel",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "vers la Sibérie et disparaissent.",
+     "depois": "vers la Sibérie et disparaissent. L’un d’eux, Fred Maurer, avait déjà passé des mois sur cette île en 1914, <a href=\"/fr/survivors/karluk-wrangel-island\" class=\"dw-link\">après le naufrage du Karluk</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee5a8c854890e51b8437b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "manjiro-castaway",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "voltar para casa seria um risco.",
+     "depois": "voltar para casa seria um risco. Quase 50 anos antes, <a href=\"/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a> tinha voltado, pela Rússia."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee5a8c854890e51b8437b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "manjiro-castaway",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "going home would be a risk.",
+     "depois": "going home would be a risk. Almost 50 years earlier, <a href=\"/en/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a> had come back, by way of Russia."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee5a8c854890e51b8437b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "manjiro-castaway",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "volver a casa sería un riesgo.",
+     "depois": "volver a casa sería un riesgo. Casi 50 años antes, <a href=\"/es/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a> había vuelto, por Rusia."
+    }
+   ]
+  },
+  {
+   "id": "6b1ee5a8c854890e51b8437b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "manjiro-castaway",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "rentrer serait un risque.",
+     "depois": "rentrer serait un risque. Près de 50 ans plus tôt, <a href=\"/fr/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a> était revenu, par la Russie."
+    }
+   ]
+  }
+ ]
+}

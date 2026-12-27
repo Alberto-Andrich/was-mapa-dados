@@ -1,0 +1,125 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b13ee38f60a8893715ea827",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wrangel-island",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ia a pé até a Sibéria buscar socorro.",
+     "depois": "ia a pé até a Sibéria buscar socorro. Três morreram na ilha e 12 foram resgatados: leia <a href=\"/survivors/karluk-wrangel-island\" class=\"dw-link\">a história do Karluk</a>."
+    },
+    {
+     "antes": "passaram nove meses na ilha",
+     "depois": "passaram quase seis meses na ilha"
+    }
+   ]
+  },
+  {
+   "id": "6b13ee38f60a8893715ea827",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "wrangel-island",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "walked to Siberia to get help.",
+     "depois": "walked to Siberia to get help. Three died on the island and 12 were rescued: read <a href=\"/en/survivors/karluk-wrangel-island\" class=\"dw-link\">the story of the Karluk</a>."
+    },
+    {
+     "antes": "spent nine months on the island",
+     "depois": "spent almost six months on the island"
+    }
+   ]
+  },
+  {
+   "id": "6b13ee38f60a8893715ea827",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "wrangel-island",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "iba a pie hasta Siberia a buscar ayuda.",
+     "depois": "iba a pie hasta Siberia a buscar ayuda. Tres murieron en la isla y 12 fueron rescatados: lee <a href=\"/es/survivors/karluk-wrangel-island\" class=\"dw-link\">la historia del Karluk</a>."
+    },
+    {
+     "antes": "pasaron nueve meses en la isla",
+     "depois": "pasaron casi seis meses en la isla"
+    }
+   ]
+  },
+  {
+   "id": "6b13ee38f60a8893715ea827",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "wrangel-island",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "partait à pied chercher du secours en Sibérie.",
+     "depois": "partait à pied chercher du secours en Sibérie. Trois sont morts sur l’île et 12 ont été secourus : lire <a href=\"/fr/survivors/karluk-wrangel-island\" class=\"dw-link\">l’histoire du Karluk</a>."
+    },
+    {
+     "antes": "ont passé neuf mois sur l’île",
+     "depois": "ont passé près de six mois sur l’île"
+    }
+   ]
+  },
+  {
+   "id": "6b09b2f93727a24864ca7886",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aleutian-islands",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "forçaram os aleútes a caçar lontras para eles.",
+     "depois": "forçaram os aleútes a caçar lontras para eles. De 1783 a 1787, náufragos japoneses viveram em Amchitka e contaram o que viram: leia <a href=\"/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b09b2f93727a24864ca7886",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aleutian-islands",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "forcing the Aleuts to hunt otters for them.",
+     "depois": "forcing the Aleuts to hunt otters for them. From 1783 to 1787, Japanese castaways lived on Amchitka and told what they saw: read <a href=\"/en/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b09b2f93727a24864ca7886",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aleutian-islands",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "obligaron a los aleutianos a cazar nutrias para ellos.",
+     "depois": "obligaron a los aleutianos a cazar nutrias para ellos. De 1783 a 1787, unos náufragos japoneses vivieron en Amchitka y contaron lo que vieron: lee <a href=\"/es/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b09b2f93727a24864ca7886",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aleutian-islands",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ont forcé les Aléoutes à chasser la loutre pour eux.",
+     "depois": "ont forcé les Aléoutes à chasser la loutre pour eux. De 1783 à 1787, des naufragés japonais ont vécu à Amchitka et raconté ce qu’ils avaient vu : lire <a href=\"/fr/survivors/daikokuya-kodayu\" class=\"dw-link\">Daikokuya Kōdayū</a>."
+    }
+   ]
+  }
+ ]
+}
