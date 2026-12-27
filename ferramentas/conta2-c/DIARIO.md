@@ -4,10 +4,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 ## Situação
 | Item | Lote | Situação |
 |---|---|---|
-| scott | 1 | pronto |
-| nilo | 1 | pronto |
-| machupicchu | 1 | pronto |
-| evolucao | 1 | pronto |
+| scott | 1 | enviado (RETORNO-1) |
+| nilo | 1 | enviado (RETORNO-1) |
+| machupicchu | 1 | enviado (RETORNO-1) |
+| evolucao | 1 | enviado (RETORNO-1) |
 | voltaaomundo | 2 | escrevendo |
 | pirireis | 2 | escrevendo |
 | gusmao | 2 | escrevendo |
@@ -53,3 +53,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h36: machupicchu: segunda leitura feita por H, veredito PODE. Entraram Toribio Richarte, Anacleto Álvarez, Béjar Ugarte e a chegada do último lote de Yale; foto de Arteaga trocada (direito da original não declarado). Corpo com 837 palavras, o maior; o modelo brasil.py tem 773.
 - 27/12 12h36: a conversa principal leu os 4 casos em português e trechos em en, es e fr. Trocou uma citação de Burton não vista no original por paráfrase (nilo, en) e uma frase torta em inglês (evolucao).
 - 27/12 12h36: criados junta.py, SEGUNDA-LEITURA.md e FOTOS.md. Lote 1 pronto. cerrotorre: escreve L.
+- 27/12 12h37: RETORNO-1 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 57262efde.
