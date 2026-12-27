@@ -676,3 +676,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 20h35: **ACESSO AO COMPUTADOR DELE:** quer que o próximo chat trabalhe também com o Mac (entra no prompt do WAS Inicial 80). O vínculo depende de abrir o chat no aplicativo do Mac e adicionar a pasta; o texto do prompt sozinho não liga. Continua valendo: perguntar antes de apagar, enviar, pagar ou mexer em senha. VALE POR ENQUANTO.
 - 26/12, 20h40 (chat WAS Inicial 80 aberto): **Flávio Leão: pôr as etapas no mapa da WAS: SIM** (sai o infográfico com traçado). Mapas, lote a lote, em andamento. O Mac dele está vinculado ao chat 80, ainda sem pasta adicionada.
 - 26/12, 20h45: prévia particular do Léo com o texto atual do perfil e as perguntas novas. FEITA. Falta ele mandar o link ao Léo.
+- 26/12, 20h48: pasta "WAS Inicial 80" do Mac ligada ao chat 80 (só ela). Entregas e originais ficam ali.
+- 26/12, 21h18: **Aconcágua: não há registro da altitude do voo de 2013; foi o piloto, Horacio Freschi, quem falou em 7.000 m.** Ele viu o helicóptero passar acima do cume e tem fotos quase à altura do cume, e filmagem. Solução: o texto diz "segundo o piloto". Se as imagens provarem que passou acima do cume, o texto ganha essa prova. A FAZER.
+- 26/12, 21h18: Marcos Palhares: ele vai perguntar o lugar da foto das ruínas (mensagem escrita). Conselho: ele vai se lembrar e falar depois.
