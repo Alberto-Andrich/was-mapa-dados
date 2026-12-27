@@ -271,7 +271,7 @@ export function completa(r, url, ensaio, rss) {
     return comLd(new HTMLRewriter(), ld)
       .on('link[rel="canonical"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\/+$/, '') !== canon.replace(/\/+$/, '')) outro = true; } })
       .on('link[type="application/rss+xml"]', { element(e) { if (rss) e.remove(); } }).on('link[rel="alternate"][hreflang]', { element() { linguas = true; } }).on('meta[name="robots"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })
-      .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST)
+      .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST).on('a[href*="/aventureiros-e-exploradores/"], a[href*="/explorers/"]', TIRA_PERFIL)
       .on('nav a[href*="itineraries"], nav a[href*="roteiros"], footer a[href*="itineraries"], footer a[href*="roteiros"], [class*="menu"] a[href*="itineraries"], [class*="menu"] a[href*="roteiros"], [class*="footer"] a[href*="itineraries"], [class*="footer"] a[href*="roteiros"]', TIRA_ROT).on('a[href*="itineraries"], a[href*="roteiros"]', MUDA_ROT) // esta ordem: a segunda troca o endereço
       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd(ld)) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
       .on('a[data-was-rss]', { element(e) { if (!rss) { e.remove(); return; } const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); e.setAttribute('href', (m ? '/' + m[1] : '') + '/rss.xml'); } }) // 26/12/2026: ícone do RSS no rodapé leva ao da língua da página; com o RSS desligado, o ícone some
@@ -338,6 +338,15 @@ const VELHOS = [
   [/^aventureiros-e-exploradores\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/, () => '/world/explorers-and-adventurers'],
 ];
 const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z0-9-]+(?:\/[a-z0-9-]+)?)\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; }, null);
+// 26/12/2026, 22h21, pedido do Alberto: no lançamento só ficam os perfis completos. Estes ficam fora do ar (texto guardado no CMS): quem chega é desviado, e somem do mapa do site, do RSS e dos cartões e links das páginas.
+// O perfil ficou completo? Apagar a linha dele e subir. Todos de volta: deixar a lista vazia, {}. Guia: ferramentas/perfis-lancamento-2026-12-26/ESCONDER.md
+const PERFIS_FORA = new Map(Object.entries({
+  'aventureiros-e-exploradores/karina-oliani': '/world/explorers-and-adventurers',
+}));
+const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && PERFIS_FORA.get(m[2].toLowerCase()); return d ? (m[1] || '') + d : null; };
+const semPerfis = p => rede(() => { const d = perfilFora(p); return d ? vai(d, 302, { 'cache-control': 'no-store' }) : null; }, null);
+const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
+// fim de PERFIS_FORA
 // 26/12/2026: páginas de modelo e de teste que ainda abriam (loja com checkout pedindo CPF, departamentos em construção, teaser antigo). Desvio provisório; desfazer: esvaziar FECHADAS. /contact/members-area espera resposta do Alberto.
 const FECHADAS = [
   [/^(?:product|category|checkout|paypal-checkout|order-confirmation|site-styles|reframe|em-breve-[a-z0-9]+)(?:\/|$)/, ''],
@@ -347,7 +356,7 @@ const FECHADAS = [
 const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
 // o que não pode aparecer no mapa do site nem no RSS (worker/rss.js)
-export const escondida = p => SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
+export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
 export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
 async function sitemap(req) {
   const r = await fetch(req); if (r.status !== 200) return r;
@@ -390,7 +399,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss) {
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
     const feed = rss && rede(() => rss.responde(req, url, escondida), null); if (feed) return feed;
-    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false, rss), p), p), req, url);
+    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false, rss), p), p), req, url);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -402,7 +411,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss) {
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
     const feed = rss && rede(() => rss.responde(req, url, escondida, true), null); if (feed) return feed; // ensaio do RSS
-    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p); if (d) return d;
+    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
     const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país
     const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true, rss), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
