@@ -1,12 +1,7 @@
-Chelonia mydas swimming
-green sea turtle Philippines
-Sibuyan island Romblon
-SS United States ocean liner
-SS United States Philadelphia pier
-SS United States 1952
-Cape Trafalgar Barbate
-Cabo de Trafalgar faro
-Barbate Cádiz dunes
-Apollo lunar regolith footprint
-Apollo 17 lunar surface sample
-Apollo 15 Hadley lunar soil
+intitle:"SS United States"
+SS United States liner Philadelphia
+SS United States ship 1950s
+Chelonia mydas
+green turtle underwater
+sea turtle Philippines
+pawikan
