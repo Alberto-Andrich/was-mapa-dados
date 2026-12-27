@@ -14,7 +14,13 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | cerrotorre | 2 | enviado (RETORNO-2) |
 | mapavinland | 3 | enviado (RETORNO-3) |
 | primeirosamericanos | 3 | enviado (RETORNO-3) |
-| Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
+| Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
+| grafton | B | na fila |
+| polaris | B | na fila |
+| kodayu | B | na fila |
+| wager | B | na fila |
+| karluk | B | na fila |
+| jessop | B | na fila |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -81,3 +87,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h13: complemento ao pedido 10: DADOS-VELHOS-2026-12-24.md para em agosto (falta a escavação de setembro) e a carta de 5/5/2026 é encabeçada por Michael Waters, não por Davis e Holliday.
 - 27/12 13h13: conferência final: os 10 casos com monta.py OK, nenhum título ou descrição repetido, nenhum endereço já em uso, nenhum contato pessoal na pasta. Lote 3 pronto. Tarefa A terminada.
 - 27/12 13h13: RETORNO-3 gravado, enviado ao GitHub e mostrado ao Alberto. Commit do lote: 9d6a8ca27. Fila parada só à espera do sim do Alberto para os Sobreviventes.
+- 27/12 13h17: Alberto respondeu: pode escrever as 6 histórias dos Sobreviventes; a acusação do Cerro Torre fica fora. Sobre o tamanho dos casos, pediu explicação; sugeri manter cerca de 800 palavras.
+- 27/12 13h17: novo jeito de fechar, pedido por ele: primeiro tudo pronto, depois as perguntas, depois UM prompt de retorno só. Os RETORNO-1, 2 e 3 não foram colados na Conta 1 e serão substituídos por um único.
