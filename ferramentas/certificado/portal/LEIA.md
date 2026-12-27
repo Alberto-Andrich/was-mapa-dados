@@ -7,6 +7,7 @@ Worker **separado** do site (`was-certificados`). Nome, e-mail, telefone, PDF, a
 - Segredos: `SENHA_PAINEL` e `BREVO_API_KEY`. Trocar a senha derruba todas as sessões.
 - Limite de e-mails por dia: 290 (o grátis da Brevo é 300), ajustável no painel. A newsletter gasta a mesma cota.
 - Nome novo ou corrigido: `lista-de-pessoas.json` (n, nome, lingua, apelido, mem, lista, porque) + PDF com o mesmo número, em Arquivos. Importar não apaga registros; o link da pessoa não muda.
+- Bloqueio por pessoa (`trava`): não recebe e-mail, some o botão do WhatsApp, e o pedido pela página fica em Pedidos. O link de quem já o tem continua abrindo.
 - In Memoriam: fora da busca pública e dos envios em grupo.
 - `keep_names: false` no wrangler.jsonc é obrigatório: o programa do painel vai como texto para o navegador.
 - Não apagar o binding `COFRE` nem a migração: é onde estão os dados.

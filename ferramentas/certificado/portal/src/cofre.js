@@ -32,6 +32,7 @@ export class Cofre extends DurableObject {
       CREATE TABLE IF NOT EXISTS sessao(h TEXT PRIMARY KEY, fim INT);
       CREATE TABLE IF NOT EXISTS ajuste(k TEXT PRIMARY KEY, v TEXT);
       CREATE TABLE IF NOT EXISTS correio(d TEXT PRIMARY KEY, q INT);`);
+    if (!this.um("SELECT 1 x FROM pragma_table_info('pessoa') WHERE name='trava'")) this.sql.exec('ALTER TABLE pessoa ADD COLUMN trava INT DEFAULT 0'); // 27/12/2026: envio bloqueado, pessoa por pessoa
   }
   um(q, ...a) { return this.sql.exec(q, ...a).toArray()[0] || null; }
   conta(n, o, d = '') { this.sql.exec('INSERT INTO historia(t,n,o,d) VALUES(?,?,?,?)', Date.now(), n, o, d); }
@@ -59,7 +60,7 @@ export class Cofre extends DurableObject {
     if (!this.passa('i' + ip, 12, 36e5) || !this.passa('e' + email, 4, 864e5) || !this.passa('todos', 400, 36e5)) return;
     const t = Date.now(), n = acha(this.sql.exec('SELECT n,nome FROM pessoa').toArray(), nome), p = n && this.um('SELECT * FROM pessoa WHERE n=?', n);
     let motivo = '';
-    if (!p) motivo = 'nome não achado'; else if (p.mem) motivo = 'In Memoriam'; else if (p.email && p.email !== email) motivo = 'outro e-mail já cadastrado'; else if (!p.pdf) motivo = 'falta o PDF';
+    if (!p) motivo = 'nome não achado'; else if (p.mem) motivo = 'In Memoriam'; else if (p.trava) motivo = 'envio bloqueado para esta pessoa'; else if (p.email && p.email !== email) motivo = 'outro e-mail já cadastrado'; else if (!p.pdf) motivo = 'falta o PDF';
     const id = this.um('INSERT INTO pedido(t,tipo,n,nome,email,estado,motivo,lingua,news) VALUES(?,?,?,?,?,?,?,?,?) RETURNING id', t, 'busca', n, nome, email, motivo ? 'conferir' : 'enviando', motivo, lingua, news ? 1 : 0).id;
     if (motivo) return;
     this.conta(n, 'pediu pelo site', email); await this.entrega(id, n, email, news, base);
@@ -90,6 +91,7 @@ export class Cofre extends DurableObject {
   // ---------- correio (Brevo) ----------
   async manda(n, tipo, base) {
     const p = this.um('SELECT * FROM pessoa WHERE n=?', n);
+    if (p?.trava) return { erro: 'o envio para esta pessoa está bloqueado' };
     if (!p?.email) return { erro: 'sem e-mail' }; if (p.mem) return { erro: 'In Memoriam: entregue à família pessoalmente' }; if (!p.pdf) return { erro: 'falta o PDF' };
     if (!this.env.BREVO_API_KEY) return { erro: 'falta a chave da Brevo na Cloudflare' };
     if (this.hoje() >= this.limite()) return { erro: 'limite de e-mails de hoje', cheio: true };
@@ -146,12 +148,13 @@ export class Cofre extends DurableObject {
     else if (k === 'nota') this.sql.exec('UPDATE pessoa SET nota=? WHERE n=?', corta(v, 400) || null, n);
     else if (k === 'lingua' && ['pt', 'en', 'es'].includes(v)) this.sql.exec('UPDATE pessoa SET lingua=? WHERE n=?', v, n);
     else if (k === 'lista' && [1, 2].includes(Number(v))) { this.sql.exec('UPDATE pessoa SET lista=? WHERE n=?', Number(v), n); this.conta(n, 'foi para a lista ' + v); }
+    else if (k === 'trava') { this.sql.exec('UPDATE pessoa SET trava=? WHERE n=?', v ? 1 : 0, n); this.conta(n, v ? 'envio bloqueado' : 'envio liberado'); }
     else if (k === 'avisado') { this.sql.exec('UPDATE pessoa SET avisado=?,canal=? WHERE n=?', v ? t : null, v ? 'WhatsApp' : null, n); this.conta(n, v ? 'avisado por WhatsApp' : 'marca de aviso tirada'); }
     else throw new Error('campo desconhecido');
   }
   async resolve(id, como, n, base) {
     const p = this.um('SELECT * FROM pedido WHERE id=?', id); if (!p) throw new Error('pedido não achado');
-    if (como === 'entregar') { const q = this.um('SELECT mem FROM pessoa WHERE n=?', n); if (!q) throw new Error('escolha a pessoa'); if (q.mem) throw new Error('In Memoriam: entregue à família pessoalmente'); return this.entrega(id, n, p.email, p.news, base); }
+    if (como === 'entregar') { const q = this.um('SELECT mem,trava FROM pessoa WHERE n=?', n); if (!q) throw new Error('escolha a pessoa'); if (q.mem) throw new Error('In Memoriam: entregue à família pessoalmente'); if (q.trava) throw new Error('o envio para esta pessoa está bloqueado'); return this.entrega(id, n, p.email, p.news, base); }
     if (como === 'feito') this.sql.exec("UPDATE pedido SET estado='resolvido',fim=? WHERE id=?", Date.now(), id);
     else if (como === 'reabrir') this.sql.exec("UPDATE pedido SET estado=?,fim=NULL WHERE id=?", p.tipo === 'nome' ? 'aberto' : 'conferir', id);
     else if (como === 'recusar') this.sql.exec("UPDATE pedido SET estado='recusado',fim=? WHERE id=?", Date.now(), id);
