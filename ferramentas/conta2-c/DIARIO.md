@@ -19,7 +19,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | polaris | B | pronto |
 | kodayu | B | em conferência |
 | wager | B | em conferência |
-| karluk | B | escrevendo |
+| karluk | B | em conferência |
 | jessop | B | em conferência |
 
 ## Pedidos para a Conta 1
@@ -97,3 +97,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h36: grafton: segunda leitura por CC, PODE. Conselho de segurança errado corrigido (distâncias dos animais no DOC, nov. 2026). Lista de mortos reduzida aos nomes confirmados. A conversa principal conferiu a foto de abertura no Commons. Decisão: o relato de canibalismo, de fonte secundária, fica fora, pela mesma razão do Cerro Torre.
 - 27/12 13h36: polaris: segunda leitura por DD, PODE. Quem costurava para os homens era Mequ, não Taqulittuq. Nomes postos na forma que a WAS já usa nos perfis (Ipiirvik, Mequ), com a outra forma ao lado.
 - 27/12 13h36: jessop escrita por BB, OK. Conferem: EE = kodayu, FF = wager, GG = jessop.
+- 27/12 13h40: karluk escrita por AA, OK. Confere: HH. O leitor FF (wager) parou à espera de permissão do Alberto. Avisado. A conversa principal leu karluk e jessop em português.
