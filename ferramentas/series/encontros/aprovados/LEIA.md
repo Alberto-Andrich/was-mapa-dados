@@ -1,5 +1,5 @@
 # Encontros: 31 histórias no molde (27/12/2026)
-**No espelho (27/12, 20h): 1.2.0, com as 31 histórias; o CSS é o 1.2.1 (só a altura da caixa do mapa, já corrigida em `gera.py`). O oficial espera o sim do Alberto.** Mudou texto depois disso: leva nova, 1.3.0. Nunca regravar `v1/series/encontros/*-1.0.0*`: os arquivos da 1.1.0 têm outro nome e convivem com os antigos.
+**No espelho (27/12, 20h): 1.2.2, com as 31 histórias. O oficial espera o sim do Alberto.** Mudou texto depois disso: leva nova, 1.3.0. Nunca regravar `v1/series/encontros/*-1.0.0*`: os arquivos da 1.1.0 têm outro nome e convivem com os antigos.
 
 **Ligar uma história.** Em `molde/gera.py`, tirar o `#` da linha dela em `PRONTAS` e rodar o passo 3. Se a 1.1.0 já estiver no ar, mudar também `VER`, aqui e no `corpos.js`. Pôr `#` tira a história de tudo; ligação de uma irmã para ela vira texto simples. As cinco desligadas (Rondon, Mackenzie, La Pérouse, Orundellico, Panará) esperam só a decisão: a leitura por alguém do povo é recomendada, mas não trava (Alberto, 27/12).
 

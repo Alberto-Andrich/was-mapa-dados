@@ -1,0 +1,1542 @@
+{
+ "leia": "Nada foi gravado. Passos em ../LEIA.md. O mapa não pede linha nova: encontros-VER.js carrega o mini-mapa da WAS sozinho.",
+ "colecao": {
+  "displayName": "Encontros",
+  "singularName": "Encontro",
+  "slug": "encounters",
+  "campos (todos PlainText)": [
+   "chapeu",
+   "resumo",
+   "titulo-seo",
+   "descricao-seo",
+   "quando",
+   "onde",
+   "foto-de-compartilhamento-worker"
+  ],
+  "sem": "corpo: o texto vem do Worker"
+ },
+ "modelo": {
+  "head": "<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/encontros/encontros-1.2.2.css\">",
+  "footer": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/encontros/encontros-1.2.2.js\" defer></script>"
+ },
+ "entrada": {
+  "title": "Encontros",
+  "slug": "encounters",
+  "h1": {
+   "pt": "Encontros: quando dois caminhos se cruzam",
+   "en": "Encounters: when two paths cross",
+   "es": "Encuentros: cuando dos caminos se cruzan",
+   "fr": "Rencontres : quand deux chemins se croisent"
+  },
+  "seo": {
+   "pt": {
+    "title": "Encontros: quando dois caminhos se cruzam | WAS",
+    "description": "Duas pessoas, ou dois povos, se cruzam longe de casa. Histórias reais no mar, no gelo, na montanha e no espaço, contadas pelos dois lados, com fontes."
+   },
+   "en": {
+    "title": "Encounters: when two paths cross | WAS",
+    "description": "Two people, or two peoples, meet far from home. True stories from the sea, the ice, the mountains and space, told from both sides, with sources."
+   },
+   "es": {
+    "title": "Encuentros: cuando dos caminos se cruzan | WAS",
+    "description": "Dos personas, o dos pueblos, se cruzan lejos de casa. Historias reales del mar, el hielo, la montaña y el espacio, contadas desde los dos lados."
+   },
+   "fr": {
+    "title": "Rencontres : quand deux chemins se croisent | WAS",
+    "description": "Deux personnes, ou deux peuples, se croisent loin de chez eux. Des histoires vraies, en mer, sur la glace, en montagne, vues des deux côtés."
+   }
+  },
+  "head": "<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/encontros/encontros-1.2.2.css\">",
+  "footer": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/encontros/encontros-1.2.2.js\" defer></script>"
+ },
+ "itens": [
+  {
+   "fieldData": {
+    "name": "Chamaram a intérprete para falar com o chefe. Era o irmão dela",
+    "slug": "sacagawea-cameahwait"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Chamaram a intérprete para falar com o chefe. Era o irmão dela",
+     "chapeu": "Encontros · Camp Fortunate, Montana, Estados Unidos",
+     "resumo": "Em 1805, Sacagawea foi chamada para traduzir a conversa com um chefe shoshone. Era o irmão dela, dizem os diários. Os Hidatsa contam outra história.",
+     "titulo-seo": "Sacagawea e Cameahwait: o reencontro de 1805 | WAS",
+     "descricao-seo": "Em 17/8/1805, Sacagawea reconheceu o chefe Cameahwait. O que está nos diários de Lewis e Clark, o que veio depois e o que contam Agaidika e Hidatsa.",
+     "quando": "17 de agosto de 1805",
+     "onde": "Camp Fortunate, Montana, Estados Unidos",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
+    },
+    "en": {
+     "name": "They sent for the interpreter. The chief was her brother",
+     "chapeu": "Encounters · Camp Fortunate, Montana, United States",
+     "resumo": "In 1805 Sacagawea was called in to interpret for a Shoshone chief. The journals say he was her brother. The Hidatsa tell another story.",
+     "titulo-seo": "Sacagawea and Cameahwait: the 1805 reunion | WAS",
+     "descricao-seo": "On 17 August 1805 Sacagawea recognised the chief Cameahwait. What the Lewis and Clark journals say, and what the Agaidika and Hidatsa tell.",
+     "quando": "17 August 1805",
+     "onde": "Camp Fortunate, Montana, United States",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
+    },
+    "es": {
+     "name": "Llamaron a la intérprete para hablar con el jefe. Era su hermano",
+     "chapeu": "Encuentros · Camp Fortunate, Montana, Estados Unidos",
+     "resumo": "En 1805 llamaron a Sacagawea para traducir a un jefe shoshone. Era su hermano, dicen los diarios. Los hidatsa cuentan otra historia.",
+     "titulo-seo": "Sacagawea y Cameahwait: el reencuentro de 1805 | WAS",
+     "descricao-seo": "El 17 de agosto de 1805, Sacagawea reconoció al jefe Cameahwait. Lo que dicen los diarios de Lewis y Clark y lo que cuentan agaidika e hidatsa.",
+     "quando": "17 de agosto de 1805",
+     "onde": "Camp Fortunate, Montana, Estados Unidos",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
+    },
+    "fr": {
+     "name": "On fit venir l’interprète pour parler au chef. C’était son frère",
+     "chapeu": "Rencontres · Camp Fortunate, Montana, États-Unis",
+     "resumo": "En 1805, Sacagawea est appelée pour traduire les paroles d’un chef shoshone. Son frère, disent les journaux. Les Hidatsas racontent autre chose.",
+     "titulo-seo": "Sacagawea et Cameahwait : les retrouvailles de 1805 | WAS",
+     "descricao-seo": "Le 17 août 1805, Sacagawea reconnut le chef Cameahwait. Ce que disent les journaux de Lewis et Clark, et ce que racontent Agaidika et Hidatsas.",
+     "quando": "17 août 1805",
+     "onde": "Camp Fortunate, Montana, États-Unis",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Ele deu meia-volta na tempestade para buscar um rival",
+    "slug": "goss-dinelli-southern-ocean"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Ele deu meia-volta na tempestade para buscar um rival",
+     "chapeu": "Encontros · Oceano Austral, no sul do Índico",
+     "resumo": "No Natal de 1996, Pete Goss largou a regata e voltou contra o vento por Raphaël Dinelli. Um avião australiano mostrou o caminho.",
+     "titulo-seo": "Pete Goss e Raphaël Dinelli: o resgate de 1996 | WAS",
+     "descricao-seo": "Na Vendée Globe de 1996, Pete Goss voltou contra a tempestade para salvar Raphaël Dinelli. A cena, os dois lados e a amizade que dura 30 anos.",
+     "quando": "Natal de 1996",
+     "onde": "Oceano Austral, no sul do Índico",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
+    },
+    "en": {
+     "name": "He turned back into the storm to fetch a rival",
+     "chapeu": "Encounters · Southern Ocean, south of the Indian Ocean",
+     "resumo": "At Christmas 1996 Pete Goss left his race and sailed back into the wind for Raphaël Dinelli. An Australian aircraft showed him the way.",
+     "titulo-seo": "Pete Goss and Raphaël Dinelli: the 1996 rescue | WAS",
+     "descricao-seo": "In the 1996 Vendée Globe, Pete Goss turned back into a storm to save Raphaël Dinelli. The scene, both sides and a friendship of 30 years.",
+     "quando": "Christmas 1996",
+     "onde": "Southern Ocean, south of the Indian Ocean",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
+    },
+    "es": {
+     "name": "Dio media vuelta en la tormenta para buscar a un rival",
+     "chapeu": "Encuentros · Océano Austral, al sur del Índico",
+     "resumo": "En la Navidad de 1996, Pete Goss dejó la regata y volvió contra el viento por Raphaël Dinelli. Un avión australiano le mostró el camino.",
+     "titulo-seo": "Pete Goss y Raphaël Dinelli: el rescate de 1996 | WAS",
+     "descricao-seo": "En la Vendée Globe de 1996, Pete Goss volvió contra la tormenta para salvar a Raphaël Dinelli. La escena, los dos lados y 30 años de amistad.",
+     "quando": "Navidad de 1996",
+     "onde": "Océano Austral, al sur del Índico",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
+    },
+    "fr": {
+     "name": "Il a fait demi-tour dans la tempête pour aller chercher un rival",
+     "chapeu": "Rencontres · Océan Austral, au sud de l’océan Indien",
+     "resumo": "À Noël 1996, Pete Goss quitta la course et remonta au vent pour sauver Raphaël Dinelli. Un avion australien lui montra le chemin.",
+     "titulo-seo": "Pete Goss et Raphaël Dinelli : le sauvetage de 1996 | WAS",
+     "descricao-seo": "Vendée Globe 1996 : Pete Goss fait demi-tour dans la tempête pour sauver Raphaël Dinelli. La scène, les deux récits et 30 ans d’amitié.",
+     "quando": "Noël 1996",
+     "onde": "Océan Austral, au sud de l’océan Indien",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/AP-3_Orion_with_bomb_bay_doors_open_2010-9d682cbb-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Eles esperavam o tempo no Ártico. Chegou um barco da Bahia",
+    "slug": "cambridge-bay-igloo-fraternidade"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Eles esperavam o tempo no Ártico. Chegou um barco da Bahia",
+     "chapeu": "Encontros · Cambridge Bay, Nunavut, Canadá",
+     "resumo": "Em agosto de 2022, um catamarã sem motor e um veleiro-escola de Salvador se encontraram numa vila do Ártico canadense.",
+     "titulo-seo": "Pandiani e Belov: o encontro em Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani e Igor Bely esperavam o vento em Cambridge Bay quando chegou o Fraternidade, de Aleixo Belov. A história de dois barcos na Passagem Noroeste.",
+     "quando": "Agosto de 2022",
+     "onde": "Cambridge Bay, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+    },
+    "en": {
+     "name": "They were waiting out the weather in the Arctic. A boat from Bahia sailed in",
+     "chapeu": "Encounters · Cambridge Bay, Nunavut, Canada",
+     "resumo": "In August 2022 a catamaran with no engine and a training yacht from Salvador, Brazil, met in a village in the Canadian Arctic.",
+     "titulo-seo": "Pandiani and Belov: a meeting in Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani and Igor Bely were stuck in Cambridge Bay when Aleixo Belov’s Fraternidade came in. The story of two boats in the Northwest Passage.",
+     "quando": "August 2022",
+     "onde": "Cambridge Bay, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+    },
+    "es": {
+     "name": "Esperaban buen tiempo en el Ártico. Llegó un barco de Bahía",
+     "chapeu": "Encuentros · Cambridge Bay, Nunavut, Canadá",
+     "resumo": "En agosto de 2022, un catamarán sin motor y un velero escuela de Salvador de Bahía se encontraron en un pueblo del Ártico canadiense.",
+     "titulo-seo": "Pandiani y Belov: el encuentro en Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani e Igor Bely esperaban en Cambridge Bay cuando llegó el Fraternidade, de Aleixo Belov. Historia de dos barcos en el Paso del Noroeste.",
+     "quando": "Agosto de 2022",
+     "onde": "Cambridge Bay, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+    },
+    "fr": {
+     "name": "Ils attendaient une éclaircie dans l’Arctique. Un voilier de Bahia est arrivé",
+     "chapeu": "Rencontres · Cambridge Bay, Nunavut, Canada",
+     "resumo": "En août 2022, un catamaran sans moteur et un voilier-école de Salvador se sont croisés dans un village de l’Arctique canadien.",
+     "titulo-seo": "Pandiani et Belov : la rencontre de Cambridge Bay, 2022 | WAS",
+     "descricao-seo": "Beto Pandiani et Igor Bely attendaient à Cambridge Bay quand est arrivé le Fraternidade d’Aleixo Belov. Deux bateaux dans le passage du Nord-Ouest.",
+     "quando": "Août 2022",
+     "onde": "Cambridge Bay, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O menino achou que era um louco. Era o piloto perdido",
+    "slug": "guillaumet-juan-garcia"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O menino achou que era um louco. Era o piloto perdido",
+     "chapeu": "Encontros · Arroio Yaucha, Mendoza, Argentina",
+     "resumo": "Em 1930, um menino fugiu de um homem que gritava na montanha. A mãe mandou voltar. Era Guillaumet, o piloto procurado nos Andes.",
+     "titulo-seo": "Guillaumet e Juan García: o menino que o achou | WAS",
+     "descricao-seo": "Em 19/6/1930, Juan García, de 14 anos, e a mãe, Manuela, salvaram o piloto Henri Guillaumet nos Andes. A cena contada pelos dois lados.",
+     "quando": "19 de junho de 1930",
+     "onde": "Arroio Yaucha, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
+    },
+    "en": {
+     "name": "The boy thought he was a madman. He was the lost pilot",
+     "chapeu": "Encounters · Yaucha stream, Mendoza, Argentina",
+     "resumo": "In 1930 a boy ran from a man shouting in the mountains. His mother sent him back. It was Guillaumet, the pilot missing in the Andes.",
+     "titulo-seo": "Guillaumet and Juan García, the boy who found him | WAS",
+     "descricao-seo": "On 19 June 1930 Juan García, 14, and his mother Manuela saved the pilot Henri Guillaumet in the Andes. The meeting, told from both sides.",
+     "quando": "19 June 1930",
+     "onde": "Yaucha stream, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
+    },
+    "es": {
+     "name": "El chico creyó que era un loco. Era el piloto perdido",
+     "chapeu": "Encuentros · Arroyo Yaucha, Mendoza, Argentina",
+     "resumo": "En 1930, un chico huyó de un hombre que gritaba en la montaña. Su madre lo mandó volver. Era Guillaumet, el piloto buscado en los Andes.",
+     "titulo-seo": "Guillaumet y Juan García, el chico que lo encontró | WAS",
+     "descricao-seo": "El 19 de junio de 1930, Juan García, de 14 años, y su madre, Manuela, salvaron al piloto Henri Guillaumet en los Andes. La escena, desde los dos lados.",
+     "quando": "19 de junio de 1930",
+     "onde": "Arroyo Yaucha, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
+    },
+    "fr": {
+     "name": "Le garçon le prit pour un fou. C’était le pilote perdu",
+     "chapeu": "Rencontres · Ruisseau Yaucha, Mendoza, Argentine",
+     "resumo": "En 1930, un garçon s’enfuit devant un homme qui criait dans la montagne. Sa mère le renvoya. C’était Guillaumet, le pilote perdu des Andes.",
+     "titulo-seo": "Guillaumet et Juan García, l’enfant qui le trouva | WAS",
+     "descricao-seo": "Le 19 juin 1930, Juan García, 14 ans, et sa mère Manuela sauvèrent le pilote Henri Guillaumet dans les Andes. La rencontre, vue des deux côtés.",
+     "quando": "19 juin 1930",
+     "onde": "Ruisseau Yaucha, Mendoza, Argentine",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O navio era inglês. Quem falou foi o homem de Ra‘iātea",
+    "slug": "tupaia-turanganui-uawa"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O navio era inglês. Quem falou foi o homem de Ra‘iātea",
+     "chapeu": "Encontros · Tūranganui-a-Kiwa (Gisborne) e Ūawa (Tolaga Bay), Nova Zelândia",
+     "resumo": "Em 1769, um sacerdote polinésio falou na língua dele com os maori e foi entendido. Isso não impediu as mortes dos primeiros dias.",
+     "titulo-seo": "Tupaia e os maori, 1769: Gisborne e Tolaga Bay | WAS",
+     "descricao-seo": "Outubro de 1769: Tupaia desce do Endeavour e fala com os maori. As mortes de Te Maro e Te Rakau, a caverna de Ūawa e o lamento de 1773.",
+     "quando": "Outubro de 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) e Ūawa (Tolaga Bay), Nova Zelândia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "en": {
+     "name": "The ship was English. The man who spoke came from Ra‘iātea",
+     "chapeu": "Encounters · Tūranganui-a-Kiwa (Gisborne) and Ūawa (Tolaga Bay), New Zealand",
+     "resumo": "In 1769 a Polynesian priest spoke to Māori in his own tongue and was understood. It did not prevent the deaths of the first days.",
+     "titulo-seo": "Tupaia and Māori, 1769: Gisborne and Tolaga Bay | WAS",
+     "descricao-seo": "October 1769: Tupaia comes ashore from the Endeavour and speaks with Māori. The deaths of Te Maro and Te Rakau, the cave at Ūawa and the lament of 1773.",
+     "quando": "October 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) and Ūawa (Tolaga Bay), New Zealand",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "es": {
+     "name": "El barco era inglés. Quien habló fue el hombre de Ra‘iātea",
+     "chapeu": "Encuentros · Tūranganui-a-Kiwa (Gisborne) y Ūawa (Tolaga Bay), Nueva Zelanda",
+     "resumo": "En 1769, un sacerdote polinesio habló a los maoríes en su propia lengua y lo entendieron. Eso no evitó las muertes de los primeros días.",
+     "titulo-seo": "Tupaia y los maoríes, 1769: Gisborne y Tolaga Bay | WAS",
+     "descricao-seo": "Octubre de 1769: Tupaia baja del Endeavour y habla con los maoríes. Las muertes de Te Maro y Te Rakau, la cueva de Ūawa y el lamento de 1773.",
+     "quando": "Octubre de 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) y Ūawa (Tolaga Bay), Nueva Zelanda",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    },
+    "fr": {
+     "name": "Le navire était anglais. Celui qui parla venait de Ra‘iātea",
+     "chapeu": "Rencontres · Tūranganui-a-Kiwa (Gisborne) et Ūawa (Tolaga Bay), Nouvelle-Zélande",
+     "resumo": "En 1769, un prêtre polynésien parla aux Maoris dans sa propre langue et fut compris. Cela n’empêcha pas les morts des premiers jours.",
+     "titulo-seo": "Tupaia et les Maoris, 1769 : Gisborne et Tolaga Bay | WAS",
+     "descricao-seo": "Octobre 1769 : Tupaia descend de l’Endeavour et parle aux Maoris. La mort de Te Maro et de Te Rakau, la grotte d’Ūawa et la complainte de 1773.",
+     "quando": "Octobre 1769",
+     "onde": "Tūranganui-a-Kiwa (Gisborne) et Ūawa (Tolaga Bay), Nouvelle-Zélande",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Ela tremeu quando viu o filho, 25 anos depois",
+    "slug": "crowther-afala-abeokuta"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Ela tremeu quando viu o filho, 25 anos depois",
+     "chapeu": "Encontros · Abeokuta, atual Nigéria",
+     "resumo": "Captores de escravos separaram Ajayi da mãe em 1821. Em 1846, ela soube que ele estava em Abeokuta. Não acreditou, mas foi ver.",
+     "titulo-seo": "Samuel Ajayi Crowther e a mãe, Afala: 1846 | WAS",
+     "descricao-seo": "Separados por captores de escravos em 1821, Samuel Ajayi Crowther e a mãe, Afala, se reencontraram em Abeokuta em 1846. A história dos dois.",
+     "quando": "21 de agosto de 1846",
+     "onde": "Abeokuta, atual Nigéria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp"
+    },
+    "en": {
+     "name": "She trembled when she saw her son, 25 years on",
+     "chapeu": "Encounters · Abeokuta, in what is now Nigeria",
+     "resumo": "Slave raiders parted Ajayi from his mother in 1821. In 1846 she heard he was in Abeokuta. She did not believe it, but she went to see.",
+     "titulo-seo": "Samuel Ajayi Crowther and his mother, Afala, 1846 | WAS",
+     "descricao-seo": "Parted by slave raiders in 1821, Samuel Ajayi Crowther and his mother, Afala, met again in Abeokuta in 1846. The story of both of them.",
+     "quando": "21 August 1846",
+     "onde": "Abeokuta, in what is now Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp"
+    },
+    "es": {
+     "name": "Tembló al ver a su hijo, 25 años después",
+     "chapeu": "Encuentros · Abeokuta, actual Nigeria",
+     "resumo": "Cazadores de esclavos separaron a Ajayi de su madre en 1821. En 1846, ella supo que él estaba en Abeokuta. No lo creyó, pero fue a ver.",
+     "titulo-seo": "Samuel Ajayi Crowther y su madre, Afala, 1846 | WAS",
+     "descricao-seo": "Separados por cazadores de esclavos en 1821, Samuel Ajayi Crowther y su madre, Afala, se reencontraron en Abeokuta en 1846. La historia de los dos.",
+     "quando": "21 de agosto de 1846",
+     "onde": "Abeokuta, actual Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp"
+    },
+    "fr": {
+     "name": "Elle trembla en voyant son fils, 25 ans après",
+     "chapeu": "Rencontres · Abeokuta, dans l’actuel Nigeria",
+     "resumo": "Des chasseurs d’esclaves séparèrent Ajayi de sa mère en 1821. En 1846, elle apprit qu’il était à Abeokuta. Elle n’y crut pas, mais alla voir.",
+     "titulo-seo": "Samuel Ajayi Crowther et sa mère, Afala, 1846 | WAS",
+     "descricao-seo": "Séparés par des chasseurs d’esclaves en 1821, Samuel Ajayi Crowther et sa mère, Afala, se retrouvèrent à Abeokuta en 1846. Leur histoire à tous deux.",
+     "quando": "21 août 1846",
+     "onde": "Abeokuta, dans l’actuel Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Ele caiu do céu no meio das batatas",
+    "slug": "gagarin-smelovka-potato-field"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Ele caiu do céu no meio das batatas",
+     "chapeu": "Encontros · Smelovka, região de Saratov, Rússia",
+     "resumo": "O primeiro humano a voltar do espaço foi recebido por uma avó e uma menina que plantavam batatas. Elas correram dele.",
+     "titulo-seo": "Gagarin e a avó do campo de batatas, 1961 | WAS",
+     "descricao-seo": "Em 12/4/1961, Yuri Gagarin pousou perto de Smelovka e assustou Anikhayat Takhtarova e a neta Rumiya. O que elas contaram e o que ficou em segredo.",
+     "quando": "12 de abril de 1961",
+     "onde": "Smelovka, região de Saratov, Rússia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Gagarin_Capsule-ec7bb761-1600.webp"
+    },
+    "en": {
+     "name": "He fell from the sky into the potato field",
+     "chapeu": "Encounters · Smelovka, Saratov region, Russia",
+     "resumo": "The first human to come back from space was met by a grandmother and a little girl planting potatoes. They ran from him.",
+     "titulo-seo": "Gagarin and the grandmother in the potato field, 1961 | WAS",
+     "descricao-seo": "On 12 April 1961 Yuri Gagarin landed near Smelovka and frightened Anikhayat Takhtarova and her granddaughter Rumiya. Their story, and what was kept secret.",
+     "quando": "12 April 1961",
+     "onde": "Smelovka, Saratov region, Russia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Gagarin_Capsule-ec7bb761-1600.webp"
+    },
+    "es": {
+     "name": "Cayó del cielo en medio de las patatas",
+     "chapeu": "Encuentros · Smelovka, región de Sarátov, Rusia",
+     "resumo": "Al primer humano que volvió del espacio lo recibieron una abuela y una niña que sembraban patatas. Salieron corriendo.",
+     "titulo-seo": "Gagarin y la abuela del campo de patatas, 1961 | WAS",
+     "descricao-seo": "El 12 de abril de 1961, Yuri Gagarin aterrizó cerca de Smelovka y asustó a Anikhayat Tajtárova y a su nieta Rumiya. Qué contaron y qué se ocultó.",
+     "quando": "12 de abril de 1961",
+     "onde": "Smelovka, región de Sarátov, Rusia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Gagarin_Capsule-ec7bb761-1600.webp"
+    },
+    "fr": {
+     "name": "Il tomba du ciel au milieu des pommes de terre",
+     "chapeu": "Rencontres · Smelovka, région de Saratov, Russie",
+     "resumo": "Le premier humain revenu de l’espace fut accueilli par une grand-mère et une fillette qui plantaient des pommes de terre. Elles s’enfuirent.",
+     "titulo-seo": "Gagarine et la grand-mère du champ de Smelovka, 1961 | WAS",
+     "descricao-seo": "Le 12 avril 1961, Youri Gagarine atterrit près de Smelovka et effraya Anikhaïat Takhtarova et sa petite-fille. Leur récit, et ce qui resta secret.",
+     "quando": "12 avril 1961",
+     "onde": "Smelovka, région de Saratov, Russie",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Gagarin_Capsule-ec7bb761-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Eles se achavam em guerra. Tomaram café juntos",
+    "slug": "flinders-baudin-encounter-bay"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Eles se achavam em guerra. Tomaram café juntos",
+     "chapeu": "Encontros · Encounter Bay, sul da Austrália",
+     "resumo": "Um inglês e um francês mapeavam a mesma costa, um de cada lado. Em abril de 1802, deram de cara um com o outro.",
+     "titulo-seo": "Flinders e Baudin em Encounter Bay, 1802 | WAS",
+     "descricao-seo": "Em 8/4/1802, Matthew Flinders e Nicolas Baudin se cruzaram no sul da Austrália achando que seus países estavam em guerra. Os relatos dos dois não batem.",
+     "quando": "8 e 9 de abril de 1802",
+     "onde": "Encounter Bay, sul da Austrália",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Victor_Harbor_and_Encounter_Bay_as_viewed_from_Rosetta_Head--700786b9-1600.webp"
+    },
+    "en": {
+     "name": "They believed they were at war. They had breakfast together",
+     "chapeu": "Encounters · Encounter Bay, South Australia",
+     "resumo": "An Englishman and a Frenchman were charting the same coast from opposite ends. In April 1802 they came face to face.",
+     "titulo-seo": "Flinders and Baudin at Encounter Bay, 1802 | WAS",
+     "descricao-seo": "On 8 April 1802 Matthew Flinders and Nicolas Baudin met off South Australia, believing their countries were at war. Their two accounts do not agree.",
+     "quando": "8 and 9 April 1802",
+     "onde": "Encounter Bay, South Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Victor_Harbor_and_Encounter_Bay_as_viewed_from_Rosetta_Head--700786b9-1600.webp"
+    },
+    "es": {
+     "name": "Se creían en guerra. Desayunaron juntos",
+     "chapeu": "Encuentros · Encounter Bay, sur de Australia",
+     "resumo": "Un inglés y un francés cartografiaban la misma costa, cada uno desde un extremo. En abril de 1802 se vieron las caras.",
+     "titulo-seo": "Flinders y Baudin en Encounter Bay, 1802 | WAS",
+     "descricao-seo": "El 8 de abril de 1802, Matthew Flinders y Nicolas Baudin se cruzaron en el sur de Australia creyendo que había guerra. Sus relatos no coinciden.",
+     "quando": "8 y 9 de abril de 1802",
+     "onde": "Encounter Bay, sur de Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Victor_Harbor_and_Encounter_Bay_as_viewed_from_Rosetta_Head--700786b9-1600.webp"
+    },
+    "fr": {
+     "name": "Ils se croyaient en guerre. Ils prirent le petit déjeuner ensemble",
+     "chapeu": "Rencontres · Encounter Bay, Australie-Méridionale",
+     "resumo": "Un Anglais et un Français cartographiaient la même côte, chacun par un bout. En avril 1802, ils se trouvèrent face à face.",
+     "titulo-seo": "Flinders et Baudin à Encounter Bay, 1802 | WAS",
+     "descricao-seo": "Le 8 avril 1802, Matthew Flinders et Nicolas Baudin se croisent au sud de l’Australie, croyant leurs pays en guerre. Leurs récits divergent.",
+     "quando": "8 et 9 avril 1802",
+     "onde": "Encounter Bay, Australie-Méridionale",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Victor_Harbor_and_Encounter_Bay_as_viewed_from_Rosetta_Head--700786b9-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Achou um vizinho na China. Anos depois, dormiu na casa do irmão dele",
+    "slug": "ibn-battuta-al-bushri-brothers"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Achou um vizinho na China. Anos depois, dormiu na casa do irmão dele",
+     "chapeu": "Encontros · Qanjanfu (talvez Fuzhou), China, e Sijilmasa, Marrocos",
+     "resumo": "No século 14, Ibn Battuta conta que achou na China um homem quase da sua terra. Anos depois, à beira do Saara, ficou na casa do irmão dele.",
+     "titulo-seo": "Ibn Battuta e os irmãos al-Bushri: China e Saara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tânger, achou na China um homem de Ceuta. Cinco anos depois, em Sijilmasa, hospedou-se com o irmão dele. A cena e as dúvidas sobre ela.",
+     "quando": "Por volta de 1346 e de 1351",
+     "onde": "Qanjanfu (talvez Fuzhou), China, e Sijilmasa, Marrocos",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720-1600.webp"
+    },
+    "en": {
+     "name": "He met a neighbour in China. Years later he lodged with the man’s brother",
+     "chapeu": "Encounters · Qanjanfu (perhaps Fuzhou), China, and Sijilmasa, Morocco",
+     "resumo": "In the 14th century Ibn Battuta says he met a man from near his home town in China. Years later, by the Sahara, he stayed with his brother.",
+     "titulo-seo": "Ibn Battuta and the al-Bushri brothers: China, Sahara | WAS",
+     "descricao-seo": "Ibn Battuta, of Tangier, met a man from Ceuta in China. Five years on, in Sijilmasa, he stayed with the man’s brother. The scene, and the doubts about it.",
+     "quando": "Around 1346 and 1351",
+     "onde": "Qanjanfu (perhaps Fuzhou), China, and Sijilmasa, Morocco",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720-1600.webp"
+    },
+    "es": {
+     "name": "Encontró a un vecino en China. Años después durmió en casa de su hermano",
+     "chapeu": "Encuentros · Qanjanfu (quizá Fuzhou), China, y Sijilmasa, Marruecos",
+     "resumo": "En el siglo XIV, Ibn Battuta cuenta que halló en China a un hombre de cerca de su tierra. Años después, junto al Sáhara, se alojó con su hermano.",
+     "titulo-seo": "Ibn Battuta y los hermanos al-Bushri: China y Sáhara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tánger, encontró en China a un hombre de Ceuta. Cinco años después, en Sijilmasa, se alojó con su hermano. La escena y sus dudas.",
+     "quando": "Hacia 1346 y 1351",
+     "onde": "Qanjanfu (quizá Fuzhou), China, y Sijilmasa, Marruecos",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720-1600.webp"
+    },
+    "fr": {
+     "name": "Il retrouva un voisin en Chine. Des années après, il logea chez son frère",
+     "chapeu": "Rencontres · Qanjanfu (peut-être Fuzhou), Chine, et Sijilmassa, Maroc",
+     "resumo": "Au XIVe siècle, Ibn Battuta dit avoir croisé en Chine un homme presque de chez lui. Des années plus tard, au bord du Sahara, il logea chez son frère.",
+     "titulo-seo": "Ibn Battuta et les frères al-Bushri : Chine et Sahara | WAS",
+     "descricao-seo": "Ibn Battuta, de Tanger, croisa en Chine un homme de Ceuta. Cinq ans plus tard, à Sijilmassa, il logea chez son frère. La scène, et les doutes.",
+     "quando": "Vers 1346 et 1351",
+     "onde": "Qanjanfu (peut-être Fuzhou), Chine, et Sijilmassa, Maroc",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Catalan_Atlas_BNF_Sheet_6_Mansa_Musa-18a14720-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Os rivais do Polo Sul almoçaram juntos",
+    "slug": "fram-terra-nova-bay-of-whales"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Os rivais do Polo Sul almoçaram juntos",
+     "chapeu": "Encontros · Baía das Baleias, Antártica",
+     "resumo": "O navio de Scott entrou numa baía da Antártica e achou ali o de Amundsen. Houve pragas a bordo, café da manhã na cabana e almoço no navio.",
+     "titulo-seo": "Fram e Terra Nova: o encontro dos rivais, 1911 | WAS",
+     "descricao-seo": "Em 4/2/1911, os homens de Scott acharam o navio de Amundsen na Baía das Baleias. O que cada lado contou, quem almoçou com quem e o que se discute.",
+     "quando": "4 de fevereiro de 1911",
+     "onde": "Baía das Baleias, Antártica",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06e3722d94958b7ad12618_amundsen-fram-1911-1600.webp"
+    },
+    "en": {
+     "name": "The South Pole rivals sat down to lunch",
+     "chapeu": "Encounters · Bay of Whales, Antarctica",
+     "resumo": "Scott’s ship steamed into an Antarctic bay and found Amundsen’s already there. There was cursing on board, then breakfast in a hut and lunch on a ship.",
+     "titulo-seo": "Fram and Terra Nova: the day the rivals met, 1911 | WAS",
+     "descricao-seo": "On 4 February 1911 Scott’s men found Amundsen’s ship in the Bay of Whales. What each side wrote, who had lunch with whom, and what is still argued over.",
+     "quando": "4 February 1911",
+     "onde": "Bay of Whales, Antarctica",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06e3722d94958b7ad12618_amundsen-fram-1911-1600.webp"
+    },
+    "es": {
+     "name": "Los rivales del Polo Sur almorzaron juntos",
+     "chapeu": "Encuentros · Bahía de las Ballenas, Antártida",
+     "resumo": "El barco de Scott entró en una bahía de la Antártida y encontró allí el de Amundsen. Hubo maldiciones a bordo, desayuno en la cabaña y almuerzo en el barco.",
+     "titulo-seo": "Fram y Terra Nova: el encuentro de los rivales, 1911 | WAS",
+     "descricao-seo": "El 4/2/1911, los hombres de Scott encontraron el barco de Amundsen en la Bahía de las Ballenas. Qué contó cada lado y qué se discute todavía.",
+     "quando": "4 de febrero de 1911",
+     "onde": "Bahía de las Ballenas, Antártida",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06e3722d94958b7ad12618_amundsen-fram-1911-1600.webp"
+    },
+    "fr": {
+     "name": "Les rivaux du pôle Sud déjeunèrent ensemble",
+     "chapeu": "Rencontres · Baie des Baleines, Antarctique",
+     "resumo": "Le navire de Scott entra dans une baie de l’Antarctique et y trouva celui d’Amundsen. On jura à bord, puis on partagea deux repas.",
+     "titulo-seo": "Fram et Terra Nova : la rencontre des rivaux, 1911 | WAS",
+     "descricao-seo": "Le 4 février 1911, les hommes de Scott trouvèrent le navire d’Amundsen dans la baie des Baleines. Ce que chacun raconta, et ce qui fait débat.",
+     "quando": "4 février 1911",
+     "onde": "Baie des Baleines, Antarctique",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06e3722d94958b7ad12618_amundsen-fram-1911-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Quatro pararam por um homem dado por morto",
+    "slug": "lincoln-hall-everest-2006"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Quatro pararam por um homem dado por morto",
+     "chapeu": "Encontros · Crista nordeste do Everest, lado do Tibete",
+     "resumo": "Lincoln Hall passou a noite sozinho perto do cume do Everest, dado por morto. De manhã, quatro pessoas desistiram da subida para ficar com ele.",
+     "titulo-seo": "Lincoln Hall e quem parou por ele, Everest, 2006 | WAS",
+     "descricao-seo": "Em 26/5/2006, Mazur, Brash, Osborne e Jangbu Sherpa acharam Lincoln Hall vivo no Everest. A manhã, os sherpas pelo nome e a morte de David Sharp.",
+     "quando": "26 de maio de 2006",
+     "onde": "Crista nordeste do Everest, lado do Tibete",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b09b2259f2f2472f5201692_mp-everest-face-norte-1600.webp"
+    },
+    "en": {
+     "name": "Four people stopped for a man reported dead",
+     "chapeu": "Encounters · North-east ridge of Everest, Tibetan side",
+     "resumo": "Lincoln Hall spent the night alone near the top of Everest, reported dead. In the morning four people gave up their climb to stay with him.",
+     "titulo-seo": "Lincoln Hall and those who stopped, Everest, 2006 | WAS",
+     "descricao-seo": "On 26 May 2006 Mazur, Brash, Osborne and Jangbu Sherpa found Lincoln Hall alive on Everest. That morning, the Sherpas by name, and David Sharp’s death.",
+     "quando": "26 May 2006",
+     "onde": "North-east ridge of Everest, Tibetan side",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b09b2259f2f2472f5201692_mp-everest-face-norte-1600.webp"
+    },
+    "es": {
+     "name": "Cuatro se detuvieron por un hombre dado por muerto",
+     "chapeu": "Encuentros · Arista nordeste del Everest, lado del Tíbet",
+     "resumo": "Lincoln Hall pasó la noche solo cerca de la cima del Everest, dado por muerto. Por la mañana, cuatro personas dejaron la subida para quedarse con él.",
+     "titulo-seo": "Lincoln Hall y quienes pararon por él, Everest, 2006 | WAS",
+     "descricao-seo": "El 26/5/2006, Mazur, Brash, Osborne y Jangbu Sherpa hallaron vivo a Lincoln Hall en el Everest. Aquella mañana, los sherpas y la muerte de David Sharp.",
+     "quando": "26 de mayo de 2006",
+     "onde": "Arista nordeste del Everest, lado del Tíbet",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b09b2259f2f2472f5201692_mp-everest-face-norte-1600.webp"
+    },
+    "fr": {
+     "name": "Quatre s’arrêtèrent pour un homme donné pour mort",
+     "chapeu": "Rencontres · Arête nord-est de l’Everest, côté Tibet",
+     "resumo": "Lincoln Hall passa la nuit seul près du sommet de l’Everest, donné pour mort. Au matin, quatre personnes renoncèrent au sommet pour rester avec lui.",
+     "titulo-seo": "Lincoln Hall et ceux qui s’arrêtèrent, Everest, 2006 | WAS",
+     "descricao-seo": "Le 26 mai 2006, Mazur, Brash, Osborne et Jangbu Sherpa trouvèrent Lincoln Hall vivant sur l’Everest. Ce matin-là, les Sherpas, la mort de David Sharp.",
+     "quando": "26 mai 2006",
+     "onde": "Arête nord-est de l’Everest, côté Tibet",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b09b2259f2f2472f5201692_mp-everest-face-norte-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Rivais na Terra, eles brindaram com sopa de beterraba",
+    "slug": "apollo-soyuz-handshake"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Rivais na Terra, eles brindaram com sopa de beterraba",
+     "chapeu": "Encontros · Em órbita da Terra, sobre a Europa",
+     "resumo": "Em plena Guerra Fria, soviéticos e americanos abriram uma porta entre duas naves. Havia rótulo de vodca nos tubos. Dentro, borsch.",
+     "titulo-seo": "Apollo e Soyuz: o aperto de mão no espaço, 1975 | WAS",
+     "descricao-seo": "Em 17/7/1975, Stafford e Leonov apertaram as mãos em órbita. Os tubos de falsa vodca, o gás tóxico na volta e uma amizade de mais de 40 anos.",
+     "quando": "17 de julho de 1975",
+     "onde": "Em órbita da Terra, sobre a Europa",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp"
+    },
+    "en": {
+     "name": "Rivals on Earth, they drank a toast in beetroot soup",
+     "chapeu": "Encounters · In Earth orbit, above Europe",
+     "resumo": "In the middle of the Cold War, Soviets and Americans opened a door between two spacecraft. The tubes said vodka. Inside was borscht.",
+     "titulo-seo": "Apollo and Soyuz: the handshake in space, 1975 | WAS",
+     "descricao-seo": "On 17 July 1975 Stafford and Leonov shook hands in orbit. The fake vodka, the toxic gas on the way home and a friendship of more than 40 years.",
+     "quando": "17 July 1975",
+     "onde": "In Earth orbit, above Europe",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp"
+    },
+    "es": {
+     "name": "Rivales en la Tierra, brindaron con sopa de remolacha",
+     "chapeu": "Encuentros · En órbita terrestre, sobre Europa",
+     "resumo": "En plena Guerra Fría, soviéticos y estadounidenses abrieron una puerta entre dos naves. Los tubos decían vodka. Dentro había borsch.",
+     "titulo-seo": "Apolo y Soyuz: el apretón de manos en el espacio, 1975 | WAS",
+     "descricao-seo": "El 17 de julio de 1975, Stafford y Leónov se dieron la mano en órbita. El falso vodka, el gas tóxico del regreso y una amistad de más de 40 años.",
+     "quando": "17 de julio de 1975",
+     "onde": "En órbita terrestre, sobre Europa",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp"
+    },
+    "fr": {
+     "name": "Rivaux sur Terre, ils trinquèrent à la soupe de betterave",
+     "chapeu": "Rencontres · En orbite terrestre, au-dessus de l’Europe",
+     "resumo": "En pleine guerre froide, Soviétiques et Américains ouvrirent une porte entre deux vaisseaux. Les tubes annonçaient de la vodka. C’était du bortsch.",
+     "titulo-seo": "Apollo et Soyouz : la poignée de main dans l’espace, 1975 | WAS",
+     "descricao-seo": "Le 17 juillet 1975, Stafford et Leonov se serrèrent la main en orbite. La fausse vodka, le gaz toxique du retour et une amitié de plus de 40 ans.",
+     "quando": "17 juillet 1975",
+     "onde": "En orbite terrestre, au-dessus de l’Europe",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b234375865cf81cb30f2e09_leonov-retrato-1974-1600-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Vieram do mar, a pé, com um mapa do Nilo",
+    "slug": "speke-baker-gondokoro"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Vieram do mar, a pé, com um mapa do Nilo",
+     "chapeu": "Encontros · Gondokoro, Nilo Branco, atual Sudão do Sul",
+     "resumo": "Baker subia o Nilo à procura de Speke. Achou-o magro, a pé, com Bombay e os outros. Ganhou um mapa e a pista de mais um lago.",
+     "titulo-seo": "Speke, Bombay e Baker em Gondokoro, 1863 | WAS",
+     "descricao-seo": "Em 15/2/1863, a caravana de Speke, Grant e Bombay encontrou Samuel Baker em Gondokoro, porto do tráfico de gente no Nilo. A cena, o mapa e as dúvidas.",
+     "quando": "15 de fevereiro de 1863",
+     "onde": "Gondokoro, Nilo Branco, atual Sudão do Sul",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e95d6ec9dfc1df8acc89_speke-cataratas-ripon-1600.webp"
+    },
+    "en": {
+     "name": "They came from the sea, on foot, with a map of the Nile",
+     "chapeu": "Encounters · Gondokoro, White Nile, present-day South Sudan",
+     "resumo": "Baker was going up the Nile to look for Speke. He met him thin and on foot, with Bombay and the others, and was given a map and word of another lake.",
+     "titulo-seo": "Speke, Bombay and Baker at Gondokoro, 1863 | WAS",
+     "descricao-seo": "On 15 February 1863 Speke, Grant and Bombay’s caravan met Samuel Baker at Gondokoro, a slave-trading port on the Nile. The scene, the map and the doubts.",
+     "quando": "15 February 1863",
+     "onde": "Gondokoro, White Nile, present-day South Sudan",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e95d6ec9dfc1df8acc89_speke-cataratas-ripon-1600.webp"
+    },
+    "es": {
+     "name": "Vinieron del mar, a pie, con un mapa del Nilo",
+     "chapeu": "Encuentros · Gondokoro, Nilo Blanco, actual Sudán del Sur",
+     "resumo": "Baker remontaba el Nilo en busca de Speke. Lo encontró flaco y a pie, con Bombay y los demás. Recibió un mapa y la pista de otro lago.",
+     "titulo-seo": "Speke, Bombay y Baker en Gondokoro, 1863 | WAS",
+     "descricao-seo": "El 15/2/1863, la caravana de Speke, Grant y Bombay encontró a Samuel Baker en Gondokoro, puerto de la trata de personas en el Nilo. Escena, mapa y dudas.",
+     "quando": "15 de febrero de 1863",
+     "onde": "Gondokoro, Nilo Blanco, actual Sudán del Sur",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e95d6ec9dfc1df8acc89_speke-cataratas-ripon-1600.webp"
+    },
+    "fr": {
+     "name": "Venus de la mer, à pied, avec une carte du Nil",
+     "chapeu": "Rencontres · Gondokoro, Nil Blanc, actuel Soudan du Sud",
+     "resumo": "Baker remontait le Nil à la recherche de Speke. Il le trouva amaigri, à pied, avec Bombay et les autres. Il reçut une carte et la piste d’un autre lac.",
+     "titulo-seo": "Speke, Bombay et Baker à Gondokoro, 1863 | WAS",
+     "descricao-seo": "Le 15 février 1863, la caravane de Speke, Grant et Bombay rencontra Samuel Baker à Gondokoro, port de la traite sur le Nil. La scène, la carte, les doutes.",
+     "quando": "15 février 1863",
+     "onde": "Gondokoro, Nil Blanc, actuel Soudan du Sud",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e95d6ec9dfc1df8acc89_speke-cataratas-ripon-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Ele procurava o amigo nos Andes. A notícia entrou pela porta",
+    "slug": "saint-exupery-guillaumet-andes"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Ele procurava o amigo nos Andes. A notícia entrou pela porta",
+     "chapeu": "Encontros · San Carlos, Mendoza, Argentina",
+     "resumo": "Saint-Exupéry voou cinco dias sobre os Andes sem achar Guillaumet. No sétimo dia, pousou ao lado de uma estrada e o abraçou.",
+     "titulo-seo": "Saint-Exupéry e Guillaumet: o reencontro nos Andes | WAS",
+     "descricao-seo": "Em junho de 1930, Saint-Exupéry procurou Guillaumet de avião por cinco dias. Como veio a notícia, onde se abraçaram e o que se discute até hoje.",
+     "quando": "20 de junho de 1930",
+     "onde": "San Carlos, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+    },
+    "en": {
+     "name": "He was searching the Andes for his friend. The news came through the door",
+     "chapeu": "Encounters · San Carlos, Mendoza, Argentina",
+     "resumo": "Saint-Exupéry flew over the Andes for five days and did not find Guillaumet. On the seventh day he landed by a road and hugged him.",
+     "titulo-seo": "Saint-Exupéry and Guillaumet: reunion in the Andes | WAS",
+     "descricao-seo": "In June 1930 Saint-Exupéry searched for Guillaumet by plane for five days. How the news came, where they met and what is still debated.",
+     "quando": "20 June 1930",
+     "onde": "San Carlos, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+    },
+    "es": {
+     "name": "Buscaba a su amigo en los Andes. La noticia entró por la puerta",
+     "chapeu": "Encuentros · San Carlos, Mendoza, Argentina",
+     "resumo": "Saint-Exupéry voló cinco días sobre los Andes sin hallar a Guillaumet. Al séptimo día, aterrizó junto a un camino y lo abrazó.",
+     "titulo-seo": "Saint-Exupéry y Guillaumet: reencuentro en los Andes | WAS",
+     "descricao-seo": "En junio de 1930, Saint-Exupéry buscó a Guillaumet en avión durante cinco días. Cómo llegó la noticia, dónde se abrazaron y qué se discute aún.",
+     "quando": "20 de junio de 1930",
+     "onde": "San Carlos, Mendoza, Argentina",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+    },
+    "fr": {
+     "name": "Il cherchait son ami dans les Andes. La nouvelle entra par la porte",
+     "chapeu": "Rencontres · San Carlos, Mendoza, Argentine",
+     "resumo": "Saint-Exupéry survola les Andes cinq jours sans trouver Guillaumet. Le septième jour, il se posa au bord d’une route et le serra dans ses bras.",
+     "titulo-seo": "Saint-Exupéry et Guillaumet, retrouvailles des Andes | WAS",
+     "descricao-seo": "En juin 1930, Saint-Exupéry chercha Guillaumet en avion pendant cinq jours. Comment vint la nouvelle, où ils se retrouvèrent, ce qui fait débat.",
+     "quando": "20 juin 1930",
+     "onde": "San Carlos, Mendoza, Argentine",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O caçador de focas que falou dos mortos",
+    "slug": "john-rae-inuit-franklin-1854"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O caçador de focas que falou dos mortos",
+     "chapeu": "Encontros · Perto da baía Pelly (hoje Kugaaruk), Nunavut, Canadá",
+     "resumo": "Londres procurava Franklin havia anos. Em 1854, um inuk contou a John Rae o que tinha acontecido. Charles Dickens não quis acreditar.",
+     "titulo-seo": "John Rae, os Inuit e o fim de Franklin, 1854 | WAS",
+     "descricao-seo": "Em abril de 1854, John Rae e William Ouligbuck ouviram dos Inuit o destino da expedição de Franklin. O relato, o ataque de Dickens e o que os ossos mostram.",
+     "quando": "21 de abril de 1854",
+     "onde": "Perto da baía Pelly (hoje Kugaaruk), Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+    },
+    "en": {
+     "name": "The seal hunter who told of the dead",
+     "chapeu": "Encounters · Near Pelly Bay (now Kugaaruk), Nunavut, Canada",
+     "resumo": "London had been searching for Franklin for years. In 1854 an Inuk told John Rae what had happened. Charles Dickens refused to believe it.",
+     "titulo-seo": "John Rae, the Inuit and Franklin’s fate, 1854 | WAS",
+     "descricao-seo": "In April 1854 John Rae and William Ouligbuck heard from Inuit what became of Franklin’s expedition. The account, Dickens’s attack and what the bones show.",
+     "quando": "21 April 1854",
+     "onde": "Near Pelly Bay (now Kugaaruk), Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+    },
+    "es": {
+     "name": "El cazador de focas que habló de los muertos",
+     "chapeu": "Encuentros · Cerca de la bahía Pelly (hoy Kugaaruk), Nunavut, Canadá",
+     "resumo": "Londres llevaba años buscando a Franklin. En 1854, un inuk contó a John Rae lo que había pasado. Charles Dickens no quiso creerlo.",
+     "titulo-seo": "John Rae, los inuit y el fin de Franklin, 1854 | WAS",
+     "descricao-seo": "En abril de 1854, John Rae y William Ouligbuck oyeron de los inuit el destino de la expedición de Franklin. El relato, el ataque de Dickens y los huesos.",
+     "quando": "21 de abril de 1854",
+     "onde": "Cerca de la bahía Pelly (hoy Kugaaruk), Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+    },
+    "fr": {
+     "name": "Le chasseur de phoques qui parla des morts",
+     "chapeu": "Rencontres · Près de la baie Pelly (aujourd’hui Kugaaruk), Nunavut, Canada",
+     "resumo": "Londres cherchait Franklin depuis des années. En 1854, un Inuk raconta à John Rae ce qui s’était passé. Charles Dickens refusa d’y croire.",
+     "titulo-seo": "John Rae, les Inuit et la fin de Franklin, 1854 | WAS",
+     "descricao-seo": "En avril 1854, John Rae et William Ouligbuck apprirent des Inuit le sort de l’expédition Franklin. Le récit, l’attaque de Dickens et ce que disent les os.",
+     "quando": "21 avril 1854",
+     "onde": "Près de la baie Pelly (aujourd’hui Kugaaruk), Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O homem que lhes deu água não deixou o nome",
+    "slug": "saint-exupery-bedouin-egypt-1936"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O homem que lhes deu água não deixou o nome",
+     "chapeu": "Encontros · Deserto a oeste do delta do Nilo, Egito",
+     "resumo": "Saint-Exupéry e André Prévot estavam sem água no deserto do Egito. Um beduíno os viu, deu de beber e saiu da história sem nome.",
+     "titulo-seo": "Saint-Exupéry e o beduíno que o salvou, 1936 | WAS",
+     "descricao-seo": "Janeiro de 1936: Saint-Exupéry e André Prévot, perdidos no deserto do Egito, são salvos por um beduíno. O que se sabe dele e o que ninguém anotou.",
+     "quando": "Primeiros dias de janeiro de 1936",
+     "onde": "Deserto a oeste do delta do Nilo, Egito",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+    },
+    "en": {
+     "name": "The man who gave them water left no name",
+     "chapeu": "Encounters · Desert west of the Nile Delta, Egypt",
+     "resumo": "Saint-Exupéry and André Prévot had run out of water in the Egyptian desert. A Bedouin saw them, gave them a drink and left the story without a name.",
+     "titulo-seo": "Saint-Exupéry and the Bedouin who saved him, 1936 | WAS",
+     "descricao-seo": "January 1936: Saint-Exupéry and André Prévot, lost in the Egyptian desert, are saved by a Bedouin. What is known of him, and what nobody wrote down.",
+     "quando": "First days of January 1936",
+     "onde": "Desert west of the Nile Delta, Egypt",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+    },
+    "es": {
+     "name": "El hombre que les dio agua no dejó su nombre",
+     "chapeu": "Encuentros · Desierto al oeste del delta del Nilo, Egipto",
+     "resumo": "Saint-Exupéry y André Prévot se habían quedado sin agua en el desierto de Egipto. Un beduino los vio, les dio de beber y salió de la historia sin nombre.",
+     "titulo-seo": "Saint-Exupéry y el beduino que lo salvó, 1936 | WAS",
+     "descricao-seo": "Enero de 1936: un beduino salva a Saint-Exupéry y André Prévot, perdidos en el desierto de Egipto. Qué se sabe de él y qué no anotó nadie.",
+     "quando": "Primeros días de enero de 1936",
+     "onde": "Desierto al oeste del delta del Nilo, Egipto",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+    },
+    "fr": {
+     "name": "L’homme qui leur donna de l’eau n’a pas laissé de nom",
+     "chapeu": "Rencontres · Désert à l’ouest du delta du Nil, Égypte",
+     "resumo": "Saint-Exupéry et André Prévot n’avaient plus d’eau dans le désert d’Égypte. Un Bédouin les vit, leur donna à boire et sortit de l’histoire sans nom.",
+     "titulo-seo": "Saint-Exupéry et le Bédouin qui le sauva, 1936 | WAS",
+     "descricao-seo": "Janvier 1936 : perdus dans le désert d’Égypte, Saint-Exupéry et André Prévot sont sauvés par un Bédouin. Ce qu’on sait de lui, ce que nul n’a noté.",
+     "quando": "Premiers jours de janvier 1936",
+     "onde": "Désert à l’ouest du delta du Nil, Égypte",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Dois rivais do Grande Jogo jantaram na mesma tenda",
+    "slug": "younghusband-grombchevsky-raskam-1889"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Dois rivais do Grande Jogo jantaram na mesma tenda",
+     "chapeu": "Encontros · Khaian-aksai, perto do rio Yarkand, hoje na China",
+     "resumo": "Um oficial russo e um britânico disputavam as mesmas montanhas. Jantaram e riram juntos. Historiadores dizem que um armou contra o outro.",
+     "titulo-seo": "Younghusband e Grombchevsky, o jantar de 1889 | WAS",
+     "descricao-seo": "Outubro de 1889: rivais do Grande Jogo jantam perto do rio Yarkand. Os cossacos, os gurkhas, os quirguizes e a acusação de um conselho perigoso.",
+     "quando": "23 a 25 de outubro de 1889",
+     "onde": "Khaian-aksai, perto do rio Yarkand, hoje na China",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+    },
+    "en": {
+     "name": "Two rivals of the Great Game dined in the same tent",
+     "chapeu": "Encounters · Khaian-aksai, near the Yarkand River, now in China",
+     "resumo": "A Russian officer and a British one were rivals for the same mountains. They dined and laughed together. Historians say one plotted against the other.",
+     "titulo-seo": "Younghusband and Grombchevsky, the 1889 dinner | WAS",
+     "descricao-seo": "October 1889: two Great Game rivals dine near the Yarkand River. The Cossacks, the Gurkhas, the Kirghiz, and the charge of dangerous advice.",
+     "quando": "23 to 25 October 1889",
+     "onde": "Khaian-aksai, near the Yarkand River, now in China",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+    },
+    "es": {
+     "name": "Dos rivales del Gran Juego cenaron en la misma tienda",
+     "chapeu": "Encuentros · Khaian-aksai, cerca del río Yarkand, hoy en China",
+     "resumo": "Un oficial ruso y uno británico rivalizaban por las mismas montañas. Cenaron y rieron juntos. Según historiadores, uno conspiró contra el otro.",
+     "titulo-seo": "Younghusband y Grombchevski, la cena de 1889 | WAS",
+     "descricao-seo": "Octubre de 1889: dos rivales del Gran Juego cenan cerca del río Yarkand. Cosacos, gurkhas, kirguises y la acusación de un consejo peligroso.",
+     "quando": "Del 23 al 25 de octubre de 1889",
+     "onde": "Khaian-aksai, cerca del río Yarkand, hoy en China",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+    },
+    "fr": {
+     "name": "Deux rivaux du Grand Jeu dînèrent sous la même tente",
+     "chapeu": "Rencontres · Khaian-aksai, près de la rivière Yarkand, aujourd’hui en Chine",
+     "resumo": "Un officier russe et un britannique se disputaient les mêmes montagnes. Ils dînèrent et rirent ensemble. Selon des historiens, l’un complota contre l’autre.",
+     "titulo-seo": "Younghusband et Grombtchevski, le dîner de 1889 | WAS",
+     "descricao-seo": "Octobre 1889 : deux rivaux du Grand Jeu dînent près de la Yarkand. Cosaques, Gurkhas, Kirghizes, et l’accusation d’un conseil dangereux.",
+     "quando": "Du 23 au 25 octobre 1889",
+     "onde": "Khaian-aksai, près de la rivière Yarkand, aujourd’hui en Chine",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
+    "slug": "bar-sauma-edward-gascony"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
+     "chapeu": "Encontros · Gasconha, França; talvez em Bordeaux ou em Saint-Sever",
+     "resumo": "Um enviado dos mongóis chegou à Gasconha e o rei Eduardo I pediu a ele uma missa. Os dois queriam Jerusalém.",
+     "titulo-seo": "Bar Sauma e Eduardo I na Gasconha, 1287 | WAS",
+     "descricao-seo": "Rabban Bar Sauma, monge nascido perto de Pequim, celebrou a missa para Eduardo I na Gasconha. O que diz o relato siríaco e o que falta saber.",
+     "quando": "Outono de 1287, pela ordem do relato",
+     "onde": "Gasconha, França; talvez em Bordeaux ou em Saint-Sever",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+    },
+    "en": {
+     "name": "A monk from Beijing gave communion to the king of England",
+     "chapeu": "Encounters · Gascony, France; perhaps Bordeaux or Saint-Sever",
+     "resumo": "An envoy of the Mongols reached Gascony, and King Edward I asked him to say mass. Both men had Jerusalem in mind.",
+     "titulo-seo": "Bar Sauma and Edward I in Gascony, 1287 | WAS",
+     "descricao-seo": "Rabban Bar Sauma, a monk born near Beijing, celebrated mass for Edward I in Gascony. What the Syriac account says, and what is still unknown.",
+     "quando": "Autumn 1287, going by the order of the account",
+     "onde": "Gascony, France; perhaps Bordeaux or Saint-Sever",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+    },
+    "es": {
+     "name": "Un monje de Pekín dio la comunión al rey de Inglaterra",
+     "chapeu": "Encuentros · Gascuña, Francia; quizá en Burdeos o en Saint-Sever",
+     "resumo": "Un enviado de los mongoles llegó a Gascuña y el rey Eduardo I le pidió una misa. Los dos pensaban en Jerusalén.",
+     "titulo-seo": "Bar Sauma y Eduardo I en Gascuña, 1287 | WAS",
+     "descricao-seo": "Rabban Bar Sauma, monje nacido cerca de Pekín, celebró misa para Eduardo I en Gascuña. Qué dice el relato siríaco y qué falta por saber.",
+     "quando": "Otoño de 1287, según el orden del relato",
+     "onde": "Gascuña, Francia; quizá en Burdeos o en Saint-Sever",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+    },
+    "fr": {
+     "name": "Un moine de Pékin donna la communion au roi d’Angleterre",
+     "chapeu": "Rencontres · Gascogne, France ; peut-être à Bordeaux ou à Saint-Sever",
+     "resumo": "Un envoyé des Mongols arriva en Gascogne et le roi Édouard Ier lui demanda une messe. Tous deux pensaient à Jérusalem.",
+     "titulo-seo": "Bar Sauma et Édouard Ier en Gascogne, 1287 | WAS",
+     "descricao-seo": "Rabban Bar Sauma, moine né près de Pékin, célébra la messe pour Édouard Ier en Gascogne. Ce que dit le récit syriaque et ce qu’on ignore.",
+     "quando": "Automne 1287, d’après l’ordre du récit",
+     "onde": "Gascogne, France ; peut-être à Bordeaux ou à Saint-Sever",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "A canoa seguiu viagem sem o velho Yumbe",
+    "slug": "columbus-yumbe-trading-canoe-guanaja"
+   },
+   "linguas": {
+    "pt": {
+     "name": "A canoa seguiu viagem sem o velho Yumbe",
+     "chapeu": "Encontros · Ilha de Guanaja, Honduras",
+     "resumo": "Em 1502, uma canoa cheia de cacau e panos cruzou com os navios de Colombo. Ele a deixou partir, mas ficou com o velho Yumbe.",
+     "titulo-seo": "Colombo, Yumbe e a grande canoa de Guanaja, 1502 | WAS",
+     "descricao-seo": "Em 1502, Colombo parou uma canoa de comércio em Guanaja e reteve o velho Yumbe. O que contam Fernando Colombo, Las Casas e Pedro Mártir.",
+     "quando": "Fim de julho ou começo de agosto de 1502",
+     "onde": "Ilha de Guanaja, Honduras",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+    },
+    "en": {
+     "name": "The canoe went on without old Yumbe",
+     "chapeu": "Encounters · Island of Guanaja, Honduras",
+     "resumo": "In 1502 a canoe full of cacao and cloth met Columbus’s ships. He let it go, but he kept old Yumbe.",
+     "titulo-seo": "Columbus, Yumbe and the great canoe of Guanaja, 1502 | WAS",
+     "descricao-seo": "In 1502 Columbus stopped a trading canoe at Guanaja and held old Yumbe. What Ferdinand Columbus, Las Casas and Peter Martyr each say.",
+     "quando": "Late July or early August 1502",
+     "onde": "Island of Guanaja, Honduras",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+    },
+    "es": {
+     "name": "La canoa siguió su viaje sin el viejo Yumbe",
+     "chapeu": "Encuentros · Isla de Guanaja, Honduras",
+     "resumo": "En 1502, una canoa llena de cacao y telas se cruzó con los barcos de Colón. Él la dejó marchar, pero se quedó con el viejo Yumbe.",
+     "titulo-seo": "Colón, Yumbe y la gran canoa de Guanaja, 1502 | WAS",
+     "descricao-seo": "En 1502, Colón detuvo una canoa de comercio en Guanaja y retuvo al viejo Yumbe. Qué cuentan Hernando Colón, Las Casas y Pedro Mártir.",
+     "quando": "Finales de julio o principios de agosto de 1502",
+     "onde": "Isla de Guanaja, Honduras",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+    },
+    "fr": {
+     "name": "La pirogue repartit sans le vieux Yumbe",
+     "chapeu": "Rencontres · Île de Guanaja, Honduras",
+     "resumo": "En 1502, une pirogue chargée de cacao et d’étoffes croisa les navires de Colomb. Il la laissa partir, mais garda le vieux Yumbe.",
+     "titulo-seo": "Colomb, Yumbe et la grande pirogue de Guanaja, 1502 | WAS",
+     "descricao-seo": "En 1502, Colomb arrêta une pirogue de commerce à Guanaja et retint le vieux Yumbe. Ce qu’en disent Fernand Colomb, Las Casas et Pierre Martyr.",
+     "quando": "Fin juillet ou début août 1502",
+     "onde": "Île de Guanaja, Honduras",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Três navios iam para o Brasil. Dois voltavam da Índia",
+    "slug": "vespucci-cabral-ships-dakar-1501"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Três navios iam para o Brasil. Dois voltavam da Índia",
+     "chapeu": "Encontros · Baía de Bezeguiche, hoje Dacar, Senegal",
+     "resumo": "A caminho do Brasil, Vespúcio parou onde hoje é Dacar e ouviu um homem que vinha da Índia com a armada de Cabral.",
+     "titulo-seo": "Vespúcio e os navios de Cabral em Dacar, 1501 | WAS",
+     "descricao-seo": "Em 1501, Américo Vespúcio encontrou dois navios de Cabral na baía de Bezeguiche. O que diz a carta de 4 de junho e o que se discute sobre ela.",
+     "quando": "Fim de maio e começo de junho de 1501; a carta é de 4 de junho",
+     "onde": "Baía de Bezeguiche, hoje Dacar, Senegal",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+    },
+    "en": {
+     "name": "Three ships were bound for Brazil. Two were coming back from India",
+     "chapeu": "Encounters · Bay of Bezeguiche, now Dakar, Senegal",
+     "resumo": "On his way to Brazil, Vespucci stopped where Dakar now stands and listened to a man coming back from India with Cabral’s fleet.",
+     "titulo-seo": "Vespucci meets Cabral’s ships at Dakar, 1501 | WAS",
+     "descricao-seo": "In 1501 Amerigo Vespucci met two of Cabral’s ships in the bay of Bezeguiche. What the letter of 4 June says, and what is debated about it.",
+     "quando": "Late May and early June 1501; the letter is dated 4 June",
+     "onde": "Bay of Bezeguiche, now Dakar, Senegal",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+    },
+    "es": {
+     "name": "Tres barcos iban a Brasil. Dos volvían de la India",
+     "chapeu": "Encuentros · Bahía de Bezeguiche, hoy Dakar, Senegal",
+     "resumo": "Camino de Brasil, Vespucio paró donde hoy está Dakar y escuchó a un hombre que volvía de la India con la armada de Cabral.",
+     "titulo-seo": "Vespucio y los barcos de Cabral en Dakar, 1501 | WAS",
+     "descricao-seo": "En 1501, Américo Vespucio encontró dos barcos de Cabral en la bahía de Bezeguiche. Qué dice la carta del 4 de junio y qué se discute de ella.",
+     "quando": "Finales de mayo y principios de junio de 1501; la carta es del 4 de junio",
+     "onde": "Bahía de Bezeguiche, hoy Dakar, Senegal",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+    },
+    "fr": {
+     "name": "Trois navires allaient au Brésil. Deux revenaient de l’Inde",
+     "chapeu": "Rencontres · Baie de Bezeguiche, aujourd’hui Dakar, Sénégal",
+     "resumo": "En route vers le Brésil, Vespucci fit escale là où se trouve Dakar et écouta un homme qui revenait de l’Inde avec la flotte de Cabral.",
+     "titulo-seo": "Vespucci et les navires de Cabral à Dakar, 1501 | WAS",
+     "descricao-seo": "En 1501, Amerigo Vespucci croisa deux navires de Cabral dans la baie de Bezeguiche. Ce que dit la lettre du 4 juin et ce qu’on en discute.",
+     "quando": "Fin mai et début juin 1501 ; la lettre est datée du 4 juin",
+     "onde": "Baie de Bezeguiche, aujourd’hui Dakar, Sénégal",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Tocaram trombeta dos dois lados e ninguém se entendeu",
+    "slug": "tasman-ngati-tumatakokiri-mohua"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Tocaram trombeta dos dois lados e ninguém se entendeu",
+     "chapeu": "Encontros · Mohua (Golden Bay), Nova Zelândia",
+     "resumo": "O primeiro encontro conhecido entre maori e europeus começou com música, à noite. De manhã, quatro marinheiros foram mortos e um maori foi baleado.",
+     "titulo-seo": "Tasman e os Ngāti Tūmatakōkiri em Mohua, 1642 | WAS",
+     "descricao-seo": "Em dezembro de 1642, os Ngāti Tūmatakōkiri e os navios de Abel Tasman se encontraram em Mohua. O que diz o diário e o que contam os maori.",
+     "quando": "18 e 19 de dezembro de 1642",
+     "onde": "Mohua (Golden Bay), Nova Zelândia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+    },
+    "en": {
+     "name": "Trumpets sounded on both sides, and no one understood",
+     "chapeu": "Encounters · Mohua (Golden Bay), New Zealand",
+     "resumo": "The first known meeting between Māori and Europeans began with music in the dark. Next morning four sailors were killed and a Māori man was shot.",
+     "titulo-seo": "Tasman and the Ngāti Tūmatakōkiri at Mohua, 1642 | WAS",
+     "descricao-seo": "In December 1642 the Ngāti Tūmatakōkiri met Abel Tasman’s ships at Mohua. What the ship’s journal says, and what Māori accounts tell.",
+     "quando": "18 and 19 December 1642",
+     "onde": "Mohua (Golden Bay), New Zealand",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+    },
+    "es": {
+     "name": "Sonaron trompetas en los dos lados y nadie se entendió",
+     "chapeu": "Encuentros · Mohua (Golden Bay), Nueva Zelanda",
+     "resumo": "El primer encuentro conocido entre maoríes y europeos empezó con música, de noche. Al día siguiente murieron cuatro marineros y un maorí fue baleado.",
+     "titulo-seo": "Tasman y los ngāti tūmatakōkiri en Mohua, 1642 | WAS",
+     "descricao-seo": "En diciembre de 1642, los ngāti tūmatakōkiri y los barcos de Abel Tasman se encontraron en Mohua. Qué dice el diario y qué cuentan los maoríes.",
+     "quando": "18 y 19 de diciembre de 1642",
+     "onde": "Mohua (Golden Bay), Nueva Zelanda",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+    },
+    "fr": {
+     "name": "Les trompettes sonnèrent des deux côtés et nul ne se comprit",
+     "chapeu": "Rencontres · Mohua (Golden Bay), Nouvelle-Zélande",
+     "resumo": "La première rencontre connue entre Maoris et Européens commença en musique, la nuit. Au matin, quatre marins furent tués et un Maori fut touché.",
+     "titulo-seo": "Tasman et les Ngāti Tūmatakōkiri à Mohua, 1642 | WAS",
+     "descricao-seo": "En décembre 1642, les Ngāti Tūmatakōkiri et les navires d’Abel Tasman se rencontrèrent à Mohua. Ce que dit le journal, ce que racontent les Maoris.",
+     "quando": "18 et 19 décembre 1642",
+     "onde": "Mohua (Golden Bay), Nouvelle-Zélande",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "A flecha ficou presa no couro",
+    "slug": "rondon-nambikwara-juruena"
+   },
+   "linguas": {
+    "pt": {
+     "name": "A flecha ficou presa no couro",
+     "chapeu": "Encontros · Rio Juruena, Mato Grosso, Brasil",
+     "resumo": "Rondon levou uma flechada e proibiu a perseguição. Os Nambikwara contam a chegada dele, e o que veio depois: sarampo, gripe e trabalho forçado.",
+     "titulo-seo": "Rondon e os Nambikwara no rio Juruena, 1907 | WAS",
+     "descricao-seo": "Em outubro de 1907, os Nambikwara atacaram a expedição de Rondon no Juruena. O relato dele, a memória deles e as epidemias depois da linha do telégrafo.",
+     "quando": "22 de outubro de 1907",
+     "onde": "Rio Juruena, Mato Grosso, Brasil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+    },
+    "en": {
+     "name": "The arrow stuck in the leather",
+     "chapeu": "Encounters · Juruena River, Mato Grosso, Brazil",
+     "resumo": "Rondon was shot with an arrow and forbade any pursuit. The Nambikwara tell of his coming, and of what followed: measles, flu and forced labour.",
+     "titulo-seo": "Rondon and the Nambikwara on the Juruena, 1907 | WAS",
+     "descricao-seo": "In October 1907 the Nambikwara attacked Rondon’s expedition on the Juruena. His account, their memory, and the epidemics that followed the telegraph line.",
+     "quando": "22 October 1907",
+     "onde": "Juruena River, Mato Grosso, Brazil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+    },
+    "es": {
+     "name": "La flecha se quedó clavada en el cuero",
+     "chapeu": "Encuentros · Río Juruena, Mato Grosso, Brasil",
+     "resumo": "A Rondon le dieron un flechazo y prohibió la persecución. Los nambikwara cuentan su llegada y lo que vino después: sarampión, gripe y trabajo forzado.",
+     "titulo-seo": "Rondon y los nambikwara en el río Juruena, 1907 | WAS",
+     "descricao-seo": "En octubre de 1907, los nambikwara atacaron la expedición de Rondon en el Juruena. Su relato, la memoria de ellos y las epidemias que siguieron.",
+     "quando": "22 de octubre de 1907",
+     "onde": "Río Juruena, Mato Grosso, Brasil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+    },
+    "fr": {
+     "name": "La flèche resta plantée dans le cuir",
+     "chapeu": "Rencontres · Rivière Juruena, Mato Grosso, Brésil",
+     "resumo": "Touché par une flèche, Rondon interdit la poursuite. Les Nambikwara racontent son arrivée et la suite : rougeole, grippe et travail forcé.",
+     "titulo-seo": "Rondon et les Nambikwara au bord du Juruena, 1907 | WAS",
+     "descricao-seo": "En octobre 1907, les Nambikwara attaquèrent l’expédition de Rondon au bord du Juruena. Son récit, leur mémoire et les épidémies qui suivirent.",
+     "quando": "22 octobre 1907",
+     "onde": "Rivière Juruena, Mato Grosso, Brésil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b19502e013addbd5e35a567_rondon-cachoeira-planalto-v2-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias",
+    "slug": "mackenzie-vancouver-dean-channel"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Um veio pelo mar, o outro por terra. Desencontraram-se por 48 dias",
+     "chapeu": "Encontros · Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
+     "resumo": "Vancouver e Mackenzie passaram pelo mesmo braço de mar no mesmo verão, sem se ver. Quem viu os dois foi quem morava ali.",
+     "titulo-seo": "Mackenzie e Vancouver: o quase encontro de 1793 | WAS",
+     "descricao-seo": "Em 1793, Vancouver e Mackenzie passaram pelo canal Dean com 48 dias de diferença. Os Nuxalk e os Heiltsuk viram os dois. O que cada lado contou.",
+     "quando": "Junho e julho de 1793",
+     "onde": "Canal Dean, perto de Bella Coola, Colúmbia Britânica, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+    },
+    "en": {
+     "name": "One came by sea, the other by land. They missed each other by 48 days",
+     "chapeu": "Encounters · Dean Channel, near Bella Coola, British Columbia, Canada",
+     "resumo": "Vancouver and Mackenzie came to the same arm of the sea in the same summer and never met. The people who lived there saw them both.",
+     "titulo-seo": "Mackenzie and Vancouver: the near miss of 1793 | WAS",
+     "descricao-seo": "In 1793 Vancouver and Mackenzie reached Dean Channel 48 days apart. The Nuxalk and the Heiltsuk met them both. What each side said about it.",
+     "quando": "June and July 1793",
+     "onde": "Dean Channel, near Bella Coola, British Columbia, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+    },
+    "es": {
+     "name": "Uno llegó por mar, el otro por tierra. Pasaron con 48 días de diferencia",
+     "chapeu": "Encuentros · Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
+     "resumo": "Vancouver y Mackenzie pasaron por el mismo brazo de mar el mismo verano, sin verse. Quienes vivían allí vieron a los dos.",
+     "titulo-seo": "Mackenzie y Vancouver: el casi encuentro de 1793 | WAS",
+     "descricao-seo": "En 1793, Vancouver y Mackenzie pasaron por el canal Dean con 48 días de diferencia. Los nuxalk y los heiltsuk vieron a ambos. Qué contó cada parte.",
+     "quando": "Junio y julio de 1793",
+     "onde": "Canal Dean, cerca de Bella Coola, Columbia Británica, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+    },
+    "fr": {
+     "name": "L’un vint par la mer, l’autre par la terre. Ils se manquèrent de 48 jours",
+     "chapeu": "Rencontres · Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
+     "resumo": "Vancouver et Mackenzie passèrent par le même bras de mer, le même été, sans se voir. Les gens du lieu, eux, virent les deux.",
+     "titulo-seo": "Mackenzie et Vancouver : la rencontre manquée de 1793 | WAS",
+     "descricao-seo": "En 1793, Vancouver et Mackenzie passèrent par le chenal Dean à 48 jours d’écart. Nuxalk et Heiltsuk virent les deux. Ce que chacun en a dit.",
+     "quando": "Juin et juillet 1793",
+     "onde": "Chenal Dean, près de Bella Coola, Colombie-Britannique, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0a4650163a21575e7b313f_livro-vancouver-discovery-rochas-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Dois impérios chegaram à mesma baía na mesma semana",
+    "slug": "la-perouse-first-fleet-kamay"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Dois impérios chegaram à mesma baía na mesma semana",
+     "chapeu": "Encontros · Kamay (Botany Bay), Austrália",
+     "resumo": "Os ingleses se achavam sozinhos em Botany Bay quando surgiram dois navios franceses. Mas a baía já tinha moradores, e eles também viram tudo.",
+     "titulo-seo": "La Pérouse e a Primeira Frota em Botany Bay, 1788 | WAS",
+     "descricao-seo": "Em janeiro de 1788, ingleses e franceses se cruzaram em Kamay, a Botany Bay. As visitas, os tiros, as últimas cartas e a voz dos povos da baía.",
+     "quando": "24 de janeiro a 10 de março de 1788",
+     "onde": "Kamay (Botany Bay), Austrália",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+    },
+    "en": {
+     "name": "Two empires reached the same bay in the same week",
+     "chapeu": "Encounters · Kamay (Botany Bay), Australia",
+     "resumo": "The British thought they were alone in Botany Bay when two French ships appeared. But people already lived there, and they saw it all too.",
+     "titulo-seo": "La Pérouse and the First Fleet at Botany Bay, 1788 | WAS",
+     "descricao-seo": "In January 1788 the British and the French met in Kamay, or Botany Bay. The visits, the shots, the last letters and the voice of the peoples of the bay.",
+     "quando": "24 January to 10 March 1788",
+     "onde": "Kamay (Botany Bay), Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+    },
+    "es": {
+     "name": "Dos imperios llegaron a la misma bahía en la misma semana",
+     "chapeu": "Encuentros · Kamay (Botany Bay), Australia",
+     "resumo": "Los ingleses se creían solos en Botany Bay cuando aparecieron dos barcos franceses. Pero la bahía ya tenía habitantes, y ellos también lo vieron.",
+     "titulo-seo": "La Pérouse y la Primera Flota en Botany Bay, 1788 | WAS",
+     "descricao-seo": "En enero de 1788, ingleses y franceses se cruzaron en Kamay, la Botany Bay. Las visitas, los disparos, las últimas cartas y la voz de los pueblos.",
+     "quando": "del 24 de enero al 10 de marzo de 1788",
+     "onde": "Kamay (Botany Bay), Australia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+    },
+    "fr": {
+     "name": "Deux empires arrivèrent dans la même baie la même semaine",
+     "chapeu": "Rencontres · Kamay (Botany Bay), Australie",
+     "resumo": "Les Anglais se croyaient seuls à Botany Bay quand parurent deux navires français. Mais la baie avait ses habitants, qui virent tout eux aussi.",
+     "titulo-seo": "La Pérouse et la Première Flotte à Botany Bay, 1788 | WAS",
+     "descricao-seo": "En janvier 1788, Anglais et Français se croisent à Kamay, ou Botany Bay. Les visites, les tirs, les dernières lettres et la voix des peuples de la baie.",
+     "quando": "du 24 janvier au 10 mars 1788",
+     "onde": "Kamay (Botany Bay), Australie",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/First_Fleet_1788-f9d382d4-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "O navio voltou. Orundellico ficou",
+    "slug": "orundellico-fitzroy-darwin-wulaia"
+   },
+   "linguas": {
+    "pt": {
+     "name": "O navio voltou. Orundellico ficou",
+     "chapeu": "Encontros · Wulaia, ilha Navarino, Chile",
+     "resumo": "FitzRoy levou Orundellico, um menino yagán, para a Inglaterra. Quando voltou a vê-lo, em 1834, ele disse que estava bem onde estava.",
+     "titulo-seo": "Orundellico, FitzRoy e Darwin em Wulaia, 1834 | WAS",
+     "descricao-seo": "Orundellico, que os ingleses apelidaram de Jemmy Button, foi tomado como refém em 1830. Em 1834, reencontrou FitzRoy e Darwin em Wulaia. O que veio depois.",
+     "quando": "5 e 6 de março de 1834",
+     "onde": "Wulaia, ilha Navarino, Chile",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+    },
+    "en": {
+     "name": "The ship came back. Orundellico stayed",
+     "chapeu": "Encounters · Wulaia, Navarino Island, Chile",
+     "resumo": "FitzRoy took Orundellico, a Yagán boy, to England. When he saw him again in 1834, Orundellico said he was well where he was.",
+     "titulo-seo": "Orundellico, FitzRoy and Darwin at Wulaia, 1834 | WAS",
+     "descricao-seo": "Orundellico, nicknamed Jemmy Button by the English, was taken hostage in 1830. In 1834 he met FitzRoy and Darwin again at Wulaia. What came later.",
+     "quando": "5 and 6 March 1834",
+     "onde": "Wulaia, Navarino Island, Chile",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+    },
+    "es": {
+     "name": "El barco volvió. Orundellico se quedó",
+     "chapeu": "Encuentros · Wulaia, isla Navarino, Chile",
+     "resumo": "FitzRoy se llevó a Orundellico, un niño yagán, a Inglaterra. Cuando volvió a verlo, en 1834, él dijo que estaba bien donde estaba.",
+     "titulo-seo": "Orundellico, FitzRoy y Darwin en Wulaia, 1834 | WAS",
+     "descricao-seo": "Orundellico, a quien los ingleses apodaron Jemmy Button, fue tomado como rehén en 1830. En 1834 volvió a ver a FitzRoy y Darwin en Wulaia. Qué pasó después.",
+     "quando": "5 y 6 de marzo de 1834",
+     "onde": "Wulaia, isla Navarino, Chile",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+    },
+    "fr": {
+     "name": "Le navire revint. Orundellico resta",
+     "chapeu": "Rencontres · Wulaia, île Navarino, Chili",
+     "resumo": "FitzRoy emmena Orundellico, un garçon yagán, en Angleterre. Quand il le revit en 1834, celui-ci dit qu’il était bien où il était.",
+     "titulo-seo": "Orundellico, FitzRoy et Darwin à Wulaia, 1834 | WAS",
+     "descricao-seo": "Orundellico, que les Anglais surnommèrent Jemmy Button, fut pris en otage en 1830. En 1834, il revit FitzRoy et Darwin à Wulaia. Et ensuite.",
+     "quando": "5 et 6 mars 1834",
+     "onde": "Wulaia, île Navarino, Chili",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06de8809d6e08ce14ed6ae_darwin-hms-beagle-martens-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Os velhos diziam que os brancos matavam",
+    "slug": "panara-villas-boas-1973"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Os velhos diziam que os brancos matavam",
+     "chapeu": "Encontros · Rio Peixoto de Azevedo, Mato Grosso, Brasil",
+     "resumo": "Em 1973, um abraço selou o contato entre os Panará e os Villas-Bôas. Dois anos depois, restavam 79 pessoas. Em 1997, elas estavam de volta à floresta.",
+     "titulo-seo": "Os Panará e os irmãos Villas-Bôas, 1973 | WAS",
+     "descricao-seo": "O contato de 4/2/1973 contado a partir dos Panará: o jovem Sokriti, a estrada, as mortes por doença, a ida para o Xingu e a volta para casa em 1997.",
+     "quando": "4 de fevereiro de 1973",
+     "onde": "Rio Peixoto de Azevedo, Mato Grosso, Brasil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+    },
+    "en": {
+     "name": "The elders said that white men killed",
+     "chapeu": "Encounters · Peixoto de Azevedo River, Mato Grosso, Brazil",
+     "resumo": "In 1973 a hug sealed contact between the Panará and the Villas-Bôas brothers. Two years later 79 people were left. By 1997 they were back in the forest.",
+     "titulo-seo": "The Panará and the Villas-Bôas brothers, 1973 | WAS",
+     "descricao-seo": "The contact of 4 February 1973 from the Panará side: young Sokriti, the road, the deaths from disease, the move to the Xingu and the return home in 1997.",
+     "quando": "4 February 1973",
+     "onde": "Peixoto de Azevedo River, Mato Grosso, Brazil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+    },
+    "es": {
+     "name": "Los viejos decían que los blancos mataban",
+     "chapeu": "Encuentros · Río Peixoto de Azevedo, Mato Grosso, Brasil",
+     "resumo": "En 1973, un abrazo selló el contacto entre los panará y los Villas-Bôas. Dos años después quedaban 79 personas. En 1997 ya estaban de vuelta en la selva.",
+     "titulo-seo": "Los panará y los hermanos Villas-Bôas, 1973 | WAS",
+     "descricao-seo": "El contacto del 4/2/1973 desde el lado de los panará: el joven Sokriti, la carretera, las muertes por enfermedad, el traslado al Xingu y la vuelta en 1997.",
+     "quando": "4 de febrero de 1973",
+     "onde": "Río Peixoto de Azevedo, Mato Grosso, Brasil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+    },
+    "fr": {
+     "name": "Les anciens disaient que les Blancs tuaient",
+     "chapeu": "Rencontres · Rivière Peixoto de Azevedo, Mato Grosso, Brésil",
+     "resumo": "En 1973, une accolade scella le contact entre les Panará et les Villas-Bôas. Deux ans après, ils étaient 79. En 1997, ils avaient retrouvé la forêt.",
+     "titulo-seo": "Les Panará et les frères Villas-Bôas, 1973 | WAS",
+     "descricao-seo": "Le contact du 4 février 1973 vu par les Panará : le jeune Sokriti, la route, les morts de maladie, le départ pour le Xingu et le retour en 1997.",
+     "quando": "4 février 1973",
+     "onde": "Rivière Peixoto de Azevedo, Mato Grosso, Brésil",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/DeforestationBR163-f0541717-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Na casa de neve, o novato era Hall",
+    "slug": "taqulittuq-ipiirvik-hall-baffin-1861"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Na casa de neve, o novato era Hall",
+     "chapeu": "Encontros · Sudeste da ilha de Baffin, Nunavut, Canadá",
+     "resumo": "Taqulittuq e Ipiirvik tinham sido exibidos em Londres. Em 1861, na neve, foi a vez de um americano depender deles para comer e se aquecer.",
+     "titulo-seo": "Taqulittuq, Ipiirvik e Charles Francis Hall, 1861 | WAS",
+     "descricao-seo": "A primeira viagem de trenó de Hall com Taqulittuq e Ipiirvik, em 1861: a exibição em Londres, o almoço em Windsor e o preço que o casal pagou.",
+     "quando": "Janeiro de 1861",
+     "onde": "Sudeste da ilha de Baffin, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+    },
+    "en": {
+     "name": "In the snow house, Hall was the beginner",
+     "chapeu": "Encounters · South-east Baffin Island, Nunavut, Canada",
+     "resumo": "Taqulittuq and Ipiirvik had been put on show in London. In 1861, in the snow, an American depended on them for food and warmth.",
+     "titulo-seo": "Taqulittuq, Ipiirvik and Charles Francis Hall, 1861 | WAS",
+     "descricao-seo": "Hall’s first sledge journey with Taqulittuq and Ipiirvik, in 1861: the London show, the lunch at Windsor and the price the couple paid.",
+     "quando": "January 1861",
+     "onde": "South-east Baffin Island, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+    },
+    "es": {
+     "name": "En la casa de nieve, el novato era Hall",
+     "chapeu": "Encuentros · Sureste de la isla de Baffin, Nunavut, Canadá",
+     "resumo": "Taqulittuq e Ipiirvik habían sido exhibidos en Londres. En 1861, en la nieve, un estadounidense dependió de ellos para comer y calentarse.",
+     "titulo-seo": "Taqulittuq, Ipiirvik y Charles Francis Hall, 1861 | WAS",
+     "descricao-seo": "El primer viaje en trineo de Hall con Taqulittuq e Ipiirvik, en 1861: la exhibición en Londres, el almuerzo en Windsor y el precio que pagó la pareja.",
+     "quando": "Enero de 1861",
+     "onde": "Sureste de la isla de Baffin, Nunavut, Canadá",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+    },
+    "fr": {
+     "name": "Dans la maison de neige, le débutant, c’était Hall",
+     "chapeu": "Rencontres · Sud-est de l’île de Baffin, Nunavut, Canada",
+     "resumo": "Taqulittuq et Ipiirvik avaient été exhibés à Londres. En 1861, dans la neige, un Américain dépendit d’eux pour manger et se réchauffer.",
+     "titulo-seo": "Taqulittuq, Ipiirvik et Charles Francis Hall, 1861 | WAS",
+     "descricao-seo": "Le premier voyage en traîneau de Hall avec Taqulittuq et Ipiirvik, en 1861 : l’exhibition à Londres, le déjeuner à Windsor et le prix payé par le couple.",
+     "quando": "Janvier 1861",
+     "onde": "Sud-est de l’île de Baffin, Nunavut, Canada",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b0890c5f44f0f6a61547f7f_ebierbing-tookoolito-ferrotipo-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Verne duvidou. Honorine, não",
+    "slug": "jules-honorine-verne-nellie-bly-amiens"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Verne duvidou. Honorine, não",
+     "chapeu": "Encontros · Amiens, França",
+     "resumo": "Nellie Bly queria ganhar dos 80 dias de Phileas Fogg. Em Amiens, o autor do livro duvidou. A mulher dele, não.",
+     "titulo-seo": "Júlio Verne, Honorine e Nellie Bly em Amiens, 1889 | WAS",
+     "descricao-seo": "A visita de Nellie Bly a Júlio e Honorine Verne vista de Amiens: a perna ferida, o mapa no corredor, o que disseram à imprensa e o telegrama do fim.",
+     "quando": "22 de novembro de 1889",
+     "onde": "Amiens, França",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+    },
+    "en": {
+     "name": "Verne had his doubts. Honorine had none",
+     "chapeu": "Encounters · Amiens, France",
+     "resumo": "Nellie Bly wanted to beat Phileas Fogg’s 80 days. In Amiens the author of the book was not so sure. His wife was.",
+     "titulo-seo": "Jules Verne, Honorine and Nellie Bly in Amiens, 1889 | WAS",
+     "descricao-seo": "Nellie Bly’s visit to Jules and Honorine Verne, seen from Amiens: his wounded leg, the map in the hall, what they told the press and the final cable.",
+     "quando": "22 November 1889",
+     "onde": "Amiens, France",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+    },
+    "es": {
+     "name": "Verne dudó. Honorine, no",
+     "chapeu": "Encuentros · Amiens, Francia",
+     "resumo": "Nellie Bly quería superar los 80 días de Phileas Fogg. En Amiens, el autor del libro dudó. Su mujer, no.",
+     "titulo-seo": "Julio Verne, Honorine y Nellie Bly en Amiens, 1889 | WAS",
+     "descricao-seo": "La visita de Nellie Bly a Julio y Honorine Verne vista desde Amiens: la pierna herida, el mapa del pasillo, lo que dijeron a la prensa y el telegrama.",
+     "quando": "22 de noviembre de 1889",
+     "onde": "Amiens, Francia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+    },
+    "fr": {
+     "name": "Verne doutait. Honorine, non",
+     "chapeu": "Rencontres · Amiens, France",
+     "resumo": "Nellie Bly voulait battre les 80 jours de Phileas Fogg. À Amiens, l’auteur du livre en doutait. Sa femme, non.",
+     "titulo-seo": "Jules Verne, Honorine et Nellie Bly à Amiens, 1889 | WAS",
+     "descricao-seo": "La visite de Nellie Bly à Jules et Honorine Verne, vue d’Amiens : la jambe blessée, la carte du couloir, leurs mots à la presse et le télégramme final.",
+     "quando": "22 novembre 1889",
+     "onde": "Amiens, France",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b2299fb98b8a080f4066ea9_bly-retrato-1890-1600-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "No segundo exílio, ele recebeu uma francesa",
+    "slug": "david-neel-dalai-lama-kalimpong-1912"
+   },
+   "linguas": {
+    "pt": {
+     "name": "No segundo exílio, ele recebeu uma francesa",
+     "chapeu": "Encontros · Bhutan House, Kalimpong, Índia",
+     "resumo": "Em 1912, o Dalai Lama exilado recebeu Alexandra David-Néel na Índia. Ela contou a cena de um jeito. A biografia tibetana dele conta de outro.",
+     "titulo-seo": "David-Néel e o 13º Dalai Lama, Kalimpong, 1912 | WAS",
+     "descricao-seo": "Em 15/4/1912, Alexandra David-Néel foi recebida pelo 13º Dalai Lama em Kalimpong. A carta dela, a biografia tibetana e o policial que sumiu do livro.",
+     "quando": "15 de abril de 1912",
+     "onde": "Bhutan House, Kalimpong, Índia",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+    },
+    "en": {
+     "name": "Twice an exile, he received a Frenchwoman",
+     "chapeu": "Encounters · Bhutan House, Kalimpong, India",
+     "resumo": "In 1912 the exiled Dalai Lama received Alexandra David-Néel in India. She told the scene one way. His Tibetan biography tells it another.",
+     "titulo-seo": "David-Néel and the 13th Dalai Lama, Kalimpong, 1912 | WAS",
+     "descricao-seo": "On 15 April 1912 the 13th Dalai Lama received Alexandra David-Néel in Kalimpong. Her letter, his Tibetan biography and the officer her book left out.",
+     "quando": "15 April 1912",
+     "onde": "Bhutan House, Kalimpong, India",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+    },
+    "es": {
+     "name": "En su segundo exilio, recibió a una francesa",
+     "chapeu": "Encuentros · Bhutan House, Kalimpong, India",
+     "resumo": "En 1912, el Dalái Lama exiliado recibió a Alexandra David-Néel en la India. Ella contó la escena de un modo. La biografía tibetana, de otro.",
+     "titulo-seo": "David-Néel y el 13.º Dalái Lama, Kalimpong, 1912 | WAS",
+     "descricao-seo": "El 15 de abril de 1912, el 13.º Dalái Lama recibió a Alexandra David-Néel en Kalimpong. La carta de ella, la biografía tibetana y el policía omitido.",
+     "quando": "15 de abril de 1912",
+     "onde": "Bhutan House, Kalimpong, India",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+    },
+    "fr": {
+     "name": "Deux fois exilé, il reçut une Française",
+     "chapeu": "Rencontres · Bhutan House, Kalimpong, Inde",
+     "resumo": "En 1912, le dalaï-lama en exil reçut Alexandra David-Néel en Inde. Elle raconta la scène à sa façon. La biographie tibétaine en donne une autre.",
+     "titulo-seo": "David-Néel et le 13e dalaï-lama, Kalimpong, 1912 | WAS",
+     "descricao-seo": "Le 15 avril 1912, le 13e dalaï-lama reçut Alexandra David-Néel à Kalimpong. Sa lettre, la biographie tibétaine et le policier absent du livre.",
+     "quando": "15 avril 1912",
+     "onde": "Bhutan House, Kalimpong, Inde",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Alexandra_David-Neel_in_Lhassa_1924-11f2d82-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Duas Marys conversaram até tarde em Okoyong",
+    "slug": "mary-kingsley-mary-slessor-okoyong-1895"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Duas Marys conversaram até tarde em Okoyong",
+     "chapeu": "Encontros · Ekenge, Okoyong, atual Nigéria",
+     "resumo": "Uma criticava as missões. A outra era missionária. No dia em que se conheceram, chegou à casa Iye, com a filha recém-nascida.",
+     "titulo-seo": "Mary Kingsley e Mary Slessor em Okoyong, 1895 | WAS",
+     "descricao-seo": "Em abril de 1895, Mary Kingsley visitou Mary Slessor em Okoyong, na atual Nigéria. A amizade, o império, Iye e o que dizem historiadores nigerianos.",
+     "quando": "Abril de 1895",
+     "onde": "Ekenge, Okoyong, atual Nigéria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+    },
+    "en": {
+     "name": "Two Marys sat up late in Okoyong",
+     "chapeu": "Encounters · Ekenge, Okoyong, in present-day Nigeria",
+     "resumo": "One criticised missions. The other was a missionary. On the day they met, Iye came to the house with her newborn daughter.",
+     "titulo-seo": "Mary Kingsley and Mary Slessor in Okoyong, 1895 | WAS",
+     "descricao-seo": "In April 1895 Mary Kingsley visited Mary Slessor in Okoyong, in today’s Nigeria. Their friendship, the empire, Iye, and what Nigerian historians say.",
+     "quando": "April 1895",
+     "onde": "Ekenge, Okoyong, in present-day Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+    },
+    "es": {
+     "name": "Dos Marys conversaron hasta tarde en Okoyong",
+     "chapeu": "Encuentros · Ekenge, Okoyong, actual Nigeria",
+     "resumo": "Una criticaba las misiones. La otra era misionera. El día en que se conocieron llegó a la casa Iye, con su hija recién nacida.",
+     "titulo-seo": "Mary Kingsley y Mary Slessor en Okoyong, 1895 | WAS",
+     "descricao-seo": "En abril de 1895, Mary Kingsley visitó a Mary Slessor en Okoyong, en la actual Nigeria. La amistad, el imperio, Iye y qué dicen historiadores nigerianos.",
+     "quando": "Abril de 1895",
+     "onde": "Ekenge, Okoyong, actual Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+    },
+    "fr": {
+     "name": "Deux Mary veillèrent tard à Okoyong",
+     "chapeu": "Rencontres · Ekenge, Okoyong, actuel Nigeria",
+     "resumo": "L’une critiquait les missions. L’autre était missionnaire. Le jour de leur rencontre, Iye arriva à la maison avec sa fille nouveau-née.",
+     "titulo-seo": "Mary Kingsley et Mary Slessor à Okoyong, 1895 | WAS",
+     "descricao-seo": "En avril 1895, Mary Kingsley rendit visite à Mary Slessor à Okoyong. Leur amitié, l’empire, Iye, et ce que disent des historiens nigérians.",
+     "quando": "Avril 1895",
+     "onde": "Ekenge, Okoyong, actuel Nigeria",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1080700df22ea67453dbd2_6b107ee7970fa9137dd8f885_perrengue-mary-kingsley-retrato-1600.webp"
+    }
+   }
+  },
+  {
+   "fieldData": {
+    "name": "Dois amadores, um explorador e dois colchões de ar",
+    "slug": "newby-carless-thesiger-panjshir-1956"
+   },
+   "linguas": {
+    "pt": {
+     "name": "Dois amadores, um explorador e dois colchões de ar",
+     "chapeu": "Encontros · Alto vale do Panjshir, Afeganistão",
+     "resumo": "Newby e Carless voltavam de uma montanha que não conseguiram subir. No caminho estava Wilfred Thesiger, que dormia no chão.",
+     "titulo-seo": "Newby, Carless e Thesiger no Panjshir, 1956 | WAS",
+     "descricao-seo": "Em 1956, Eric Newby e Hugh Carless acamparam com Wilfred Thesiger no Afeganistão. O que cada um contou, e quem eram os afegãos da viagem.",
+     "quando": "Verão de 1956",
+     "onde": "Alto vale do Panjshir, Afeganistão",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+    },
+    "en": {
+     "name": "Two amateurs, one explorer and a pair of airbeds",
+     "chapeu": "Encounters · Upper Panjshir valley, Afghanistan",
+     "resumo": "Newby and Carless were coming back from a mountain they had failed to climb. In their path was Wilfred Thesiger, who slept on the ground.",
+     "titulo-seo": "Newby, Carless and Thesiger in the Panjshir, 1956 | WAS",
+     "descricao-seo": "In 1956 Eric Newby and Hugh Carless camped with Wilfred Thesiger in Afghanistan. What each man told, and who the Afghans on the journey were.",
+     "quando": "Summer 1956",
+     "onde": "Upper Panjshir valley, Afghanistan",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+    },
+    "es": {
+     "name": "Dos aficionados, un explorador y dos colchones de aire",
+     "chapeu": "Encuentros · Alto valle del Panjshir, Afganistán",
+     "resumo": "Newby y Carless volvían de una montaña que no lograron subir. En el camino estaba Wilfred Thesiger, que dormía en el suelo.",
+     "titulo-seo": "Newby, Carless y Thesiger en el Panjshir, 1956 | WAS",
+     "descricao-seo": "En 1956, Eric Newby y Hugh Carless acamparon con Wilfred Thesiger en Afganistán. Qué contó cada uno y quiénes eran los afganos del viaje.",
+     "quando": "Verano de 1956",
+     "onde": "Alto valle del Panjshir, Afganistán",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+    },
+    "fr": {
+     "name": "Deux amateurs, un explorateur et deux matelas pneumatiques",
+     "chapeu": "Rencontres · Haute vallée du Panjshir, Afghanistan",
+     "resumo": "Newby et Carless revenaient d’une montagne qu’ils n’avaient pas pu gravir. Sur leur chemin, Wilfred Thesiger, qui dormait par terre.",
+     "titulo-seo": "Newby, Carless et Thesiger au Panjshir, 1956 | WAS",
+     "descricao-seo": "En 1956, Eric Newby et Hugh Carless campèrent avec Wilfred Thesiger en Afghanistan. Ce que chacun raconta, et qui étaient les Afghans du voyage.",
+     "quando": "Été 1956",
+     "onde": "Haute vallée du Panjshir, Afghanistan",
+     "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07886824dcb7cb00fc0080_wt-retrato-1600.webp"
+    }
+   }
+  }
+ ]
+}

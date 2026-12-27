@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Molde da série Encontros (27/12/2026). O texto mora no Worker; o Webflow guarda só o endereço, o título, o SEO e o cartão.
-Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9] [--leva=1.2.0]
+Uso (na raiz): python3 -B ferramentas/series/encontros/aprovados/molde/gera.py [--teste] [--quantas=9] [--leva=1.2.2]
 Lê ../historias/*.py, na ordem de PRONTAS.
 Escreve em ../v1-novos/series/encontros/ (corpo de cada história e da entrada, css, js), webflow.json e, com --teste, teste/*.html.
 Foto que ainda não tem versão leve fica fora da página (nunca quebra). Já publicado? Mudar VER; nunca reescrever."""
@@ -46,7 +46,7 @@ PRONTAS=[
  'orundellico_wulaia',       # leitura recomendada: Comunidade Indígena Yagán de Bahía Mejillones
  'panara_villas_boas',       # leitura recomendada: Associação Iakiô, do povo Panará (a WAS não conhece ninguém)
 ]
-LEVAS={'1.2.0':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.0 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.0/, sem tocar na 1.1.0
+LEVAS={'1.2.2':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.2 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.2/, sem tocar na 1.1.0
 LEVA=next((a.split('=')[1] for a in sys.argv if a.startswith('--leva=')),'')
 if LEVA: PRONTAS+=LEVAS[LEVA]; VER=LEVA; SAI=f'{B}/v1-novos-{LEVA}/series/encontros'
 PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]
@@ -110,7 +110,7 @@ def entrada(l,todas):
     h=f'<section id="inicio" class="dw-section"><div class="dw-wrap"><p class="dw-lead">{LEAD[l]}</p>{fatos(FATOS[l])}</div></section>'
     h+=f'<section id="casos" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_LISTA[l]}</h2><div class="dw-cards">'
     for d in todas:
-        f=d.get('foto'); im=f'<img class="ds-card-img" src="{W}{base(f)}-{menor(f) or 1600}.webp" width="800" height="450" alt="" loading="lazy" decoding="async"'+(f' style="object-position:{f["pos"]}"' if f.get('pos') else '')+'>' if tem(f) else ''
+        f=d.get('foto'); im=f'<img class="ds-card-img" src="{W}{f.get("cartao") or f"{base(f)}-{menor(f) or 1600}.webp"}" width="800" height="450" alt="" loading="lazy" decoding="async"'+(f' style="object-position:{f["pos"]}"' if f.get('pos') else '')+'>' if tem(f) else ''
         h+=f'<a class="ds-card{"" if im else " sr-sem"}" data-slug="{d["slug"]}" href="{PRE[l]}/encounters/{d["slug"]}">{im}<div class="ds-card-body"><div>{selo(d,l)}</div><div class="ds-meta">{d["onde"][l]} · {d["quando"][l]}</div><h3 class="dw-card-h">{d["nome"][l]}</h3><p class="dw-card-p">{d["resumo"][l]}</p></div></a>'
     h+=f'</div></div></section><section id="outras" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_OUTRAS[l]}</h2><p class="dw-p">{P_OUTRAS[l]}</p><ul class="en-mais">'
     for p in OUTRAS: h+=f'<li><a class="dw-link" href="{PRE[l]}{p}">{E(nome_antigo(p,l),quote=False)}</a></li>'
@@ -126,7 +126,7 @@ html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-s
 #was-encontros .en-selos{margin:0 0 6px}
 #was-encontros .en-fatos{margin:22px 0}
 #was-encontros .en-casa{margin-top:20px}
-#was-encontros .en-mais{margin:0 0 28px;padding-left:20px;line-height:1.5}
+#was-encontros .en-mais{max-width:820px;box-sizing:border-box;margin:0 auto 28px;padding-left:20px;line-height:1.5}
 #was-encontros .en-mais li{margin:0 0 4px;color:inherit}
 #was-encontros .en-mais a{display:inline-block;padding:9px 0}
 /* mapa: a caixa de espera tem as medidas do mapa pronto (mini-mapa v8): largura do bloco, 2/1 até 61.5vh (regra do site, medida na tela em 27/12); no celular, borda a borda, 4/5 até 78vh e a ficha embaixo.
