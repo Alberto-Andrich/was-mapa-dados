@@ -1,11 +1,10 @@
-fotos por guia: {'3 ou mais': 339, '1 ou 2': 169}
-publicados 509 | no mapa 508 | fora do mapa 1
-alerta 2 (não viaje): 49 | alerta 1 (cautela): 12
-{'sem foto com crédito': 0, 'no mar, perto da costa': 76, 'a menos de 25 km da fronteira': 14}
+fotos por guia: {'3 ou mais': 340, '1 ou 2': 169}
+publicados 509 | no mapa 509 | fora do mapa 0
+alerta 2 (não viaje): 49 | alerta 1 (cautela): 13
+{'sem foto com crédito': 0, 'no mar, perto da costa': 76, 'a menos de 25 km da fronteira': 12}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
 fichas do mapa: 539 | com guia: 207 | áreas protegidas com guia: 139
 fora do mapa:
-  batagaika-crater: ponto (134.8, 67.6) a 378 km de ['ru'], no mar
 atenção:
   atenção cameroon: ponto do Google e centro do mini mapa a 526 km
   atenção central-suriname-nature-reserve: ponto do Google e centro do mini mapa a 85 km
