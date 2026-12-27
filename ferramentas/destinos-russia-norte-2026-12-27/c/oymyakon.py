@@ -204,7 +204,7 @@ D['fr'] = dict(
         ('/destinations/song-kul', 'Kirghizistan · Asie', 'Song-Kul', 'Un lac d’altitude où la vie tourne encore autour des chevaux et des yourtes.'),
         ('/destinations/kingston-norfolk-island', 'Île Norfolk · Océanie', 'Kingston', 'Les ruines d’une colonie pénitentiaire, au bord de la mer : un autre lieu bâti par des prisonniers.')],
  src=_src('fr'))
-_A = s4('Oymyakon no inverno, em fevereiro de 2019', 'Oymyakon in winter, in February 2019', 'Oymyakon en invierno, en febrero de 2019', 'Oïmiakon en hiver, en février 2019')
+_A = s4('Estrada coberta de neve entre árvores geladas, sob céu azul, em Oymyakon', 'Snow-covered road between frosted trees under a blue sky, in Oymyakon', 'Carretera cubierta de nieve entre árboles helados, bajo un cielo azul, en Oymyakon', 'Route enneigée entre des arbres givrés, sous un ciel bleu, à Oïmiakon')
 _C = s4('Oymyakon em 28 de fevereiro de 2019, quando o inverno ainda está no auge.', 'Oymyakon on 28 February 2019, with winter still at full strength.', 'Oymyakon el 28 de febrero de 2019, con el invierno todavía en su apogeo.', 'Oïmiakon le 28 février 2019, quand l’hiver bat encore son plein.')
 for _l in LG: D[_l].update(alt=_A[_l], cap=_C[_l])
 # Situação atual: {local} = acesso e permissão; riscos = o que o próprio lugar tem de perigoso
