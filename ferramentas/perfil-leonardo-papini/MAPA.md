@@ -29,3 +29,6 @@ Ficha de ponto: até 280 letras, porque o mapa corta o resto. O gerador recusa t
 ## 5. Teste
 `teste-mapa.py` (MapLibre real, Chrome sem tela): 390 e 1400 px, claro e escuro, em português; en, es e fr a 1400 claro. Satélite imitado com cor lisa. Não testado: espelho, satélite real, celular de verdade, e en, es, fr no celular e no escuro.
 Os SVG (`mapas/` e `v1/exploradores/mapas/`) ficam sem uso.
+
+## 6. Mapa completo (26/12/2026, à noite): v7, ainda não publicada
+Pedido do Alberto: todas as viagens grandes. Rotas em `mapas/rotas_viagens.py` (`rotas-viagens.json`): 7 rotas de mar calculadas só pela água, conferidas na curva que o mapa desenha (0 pontos em terra, fora o canal do Panamá, a Lagoa dos Patos e até cerca de 40 km dos portos), e 1 ligação reta por terra (Atibaia a Uyuni, caminho não conhecido). Todas tracejadas: o trajeto entre as paradas é aproximado. Textos e gerador ficam com a conversa principal até a revisão do Léo.

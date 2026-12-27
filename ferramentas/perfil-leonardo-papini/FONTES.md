@@ -43,3 +43,26 @@ FAAP, Senac e Curso Abril; caixas estanques; as datas na Folha (2002 a 2005), as
 - 22 meses embarcado: a viagem mais longa de Belov que achei, de 3/12/2016 a 4/8/2018, durou 20 meses ([Jornal Grande Bahia, 4/2025](https://jornalgrandebahia.com.br/2025/04/o-cisne-branco-lanca-belov-ao-mar-por-luiz-holanda/)).
 - Lula em Tóquio em 2008: a visita oficial ao Japão foi em maio de 2005 ([Itamaraty](https://www.gov.br/mre/en/subjects/bilateral-relations/all-countries/japan)); em julho de 2008 ele foi ao G8, em Hokkaido ([EFE / El Mostrador](https://www.elmostrador.cl/noticias/mundo/2008/07/06/lula-aprovechara-su-viaje-a-japon-para-intensificar-relaciones-con-asia/)). Se o encontro foi em 2005, bate com guias de 2005 a 2009.
 - "Os dois polos", 1995 ou 1998, e entregas de veleiros até o Rio ou Paraty.
+
+## Viagens do mapa completo (abertas em 26/12/2026)
+| Afirmação | Fonte | Leitura |
+|---|---|---|
+| Volta ao mundo: saída em 3/12/2016; Natal, Granada, Panamá, Ilha de Cocos, Galápagos, Honolulu, Seward em 16/6/2017; fotos e vídeos de Léo | [Edgardigital, UFBA](https://www.edgardigital.ufba.br/?p=3237) | Aberta |
+| Galápagos em fevereiro de 2017 | [Náutica, 21/2/2017](https://nautica.com.br/aleixo-belov-chega-em-galapagos-seu-destino-final-e-o-alasca/) | Aberta |
+| Honolulu a Seward, 2.400 milhas; imagens de Léo | [Náutica, 22/6/2017](https://nautica.com.br/aleixo-belov-chega-ao-alasca-assista-ao-video/) | Aberta |
+| Seward, Aialik, Elfin Cove, Sitka; imagens de Léo | [Náutica, 11/7/2017](https://nautica.com.br/novo-video-e-depoimento-do-mestre-aleixo-belov-no-alasca-veja-aqui/) | Aberta |
+| Marquesas; volta por Ilhas Marshall, Micronésia, Bali, Durban e Cidade do Cabo; chegada em 4/8/2018 | [Correio, 4/8/2018](https://www.correio24horas.com.br/noticia/nid/velejador-aleixo-belov-retorna-a-salvador-apos-quinta-volta-ao-mundo/) | Aberta |
+| México, Havaí, Majuro, Pohnpei, Lamotrek, Díli, Bali, Durban, Mossel Bay, Cape Town | [Jornal Grande Bahia, 4/2025](https://jornalgrandebahia.com.br/2025/04/o-cisne-branco-lanca-belov-ao-mar-por-luiz-holanda/) | Aberta |
+| Lamotrek; foto de Belov e Papini | [Mar Bahia, 23/1/2018](https://www.marbahia.com.br/post/aleixo-belov-segue-volta-ao-mundo-pela-micronesia) | Aberta |
+| Cidade do Cabo, saída prevista em 23/6/2018 | [Mar Bahia, 23/6/2018](https://www.marbahia.com.br/post/aleixo-belov-a-volta-para-casa) | Aberta |
+| Antártica: saída em outubro de 2013, cabo Horn em 9/1/2014, base ucraniana; Timor-Leste na volta de 2018 | [A Tarde, 19/11/2026](https://atarde.com.br/esportes/fico-zangado-pelo-planeta-ser-tao-pequeno-a-nova-viagem-de-belov-1409975) | Aberta |
+| Melchior, Port Lockroy, encontro com Skip Novak | [Wikipédia, Aleixo Belov](https://pt.wikipedia.org/wiki/Aleixo_Belov) | Aberta (cópia de 4/2025) |
+| 2026: cabo Horn, Puerto Williams, Ilhabela | [A Tarde, 23/11/2026](https://atarde.com.br/entrevistas/o-mar-e-o-reino-da-incerteza-mas-na-siberia-ela-e-ainda-maior-diz-aleixo-belov-1410365) | Aberta |
+| Ilhabela em 30/1/2026, escolta até o Rio | [Náutica, 2/2026](https://nautica.com.br/veleiro-fraternidade-escoltado-cisne-branco-sp-rj/) | Aberta |
+| Chegada a Salvador em 28/2/2026 | [Jornal Grande Bahia, 3/2026](https://jornalgrandebahia.com.br/2026/03/navegador-aleixo-belov-retorna-a-salvador-apos-travessia-historica-da-passagem-nordeste-na-siberia-aos-83-anos/) | Trecho |
+| Pakin: cerca de 30 a 33 km a oeste e noroeste de Pohnpei | [Micronesica, Buden, 1996](https://www.micronesica.org/sites/default/files/3_-_buden2ocr.pdf) | Trecho |
+| Busto de Amundsen em Nome | [Alaska.org](https://www.alaska.org/detail/roald-amundsen) | Trecho |
+| *Lobodon carcinophaga*, a foca mais numerosa, em volta de toda a Antártica | [Australian Antarctic Program](https://www.antarctica.gov.au/about-antarctica/animals/seals/crabeater-seal/) | Trecho |
+| Vmax3 é um Fast 500 e correu a Eldorado-Brasilis (outra edição) | [veleiro.net](http://www.veleiro.net/livrodebordo/trindade.htm) | Trecho |
+
+**Procurei e não achei:** o resultado da Eldorado-Brasilis de 2002; a grafia de Kan Chuh; o porto do México em 2017.

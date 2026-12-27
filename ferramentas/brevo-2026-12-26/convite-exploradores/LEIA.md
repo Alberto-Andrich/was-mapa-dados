@@ -87,7 +87,7 @@ A prévia do assunto 1 **já está dentro do código**. Deixe vazio o campo **Pr
 | Imagem | Origem em `v1/` | Crédito |
 |---|---|---|
 | Abertura | `leves/…capa-home-aconcagua-alberto-andrich-1600.webp` | Alberto Andrich / WAS. Aconcágua, 2013 |
-| Fecho | `leves/…rp-igloo-1600.webp` | Igor Bely / Rota Polar / WAS |
+| Fecho | `leves/5cfc7664…WAS_EXPOMETRO_AL_ANDRICH_-_01-1600.webp` (La Payunia, 2010) | Alberto Andrich / WAS |
 | Igor Bely | `leves/…ib-retrato-3-960.webp` | Alberto Andrich / WAS (igor-foto-2026-12-13) |
 | Beto Pandiani, Marcos Palhares | `leves/…bp-retrato-2`, `leves/…Marcos_Palhares` | acervo pessoal, como no site |
 | Heyerdahl, Amundsen, Gagarin | `leves-c/ThorHeyerdahl`, `leves-c/Amundsen_in_fur_skins`, `teaser/ex/yuri-gagarin` | domínio público, via Wikimedia Commons, como registrado no site |

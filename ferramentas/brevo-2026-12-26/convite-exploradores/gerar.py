@@ -169,7 +169,7 @@ def html(t):
     <p class="tx" style="{F}margin:0;font-size:17px;line-height:27px;color:#3a3a3d;">{e(t['p_dono'])}</p>
   </td></tr>
 
-  <tr><td bgcolor="{P}" style="background-color:{P};">{img('fecho-igloo.jpg', 600, 342, t['alt_fecho'])}</td></tr>
+  <tr><td bgcolor="{P}" style="background-color:{P};">{img('fecho-la-payunia.jpg', 600, 385, t['alt_fecho'])}</td></tr>
   <tr><td class="pd" bgcolor="{P}" style="background-color:{P};padding:8px 32px 40px;">
     <p style="{G}margin:0 0 10px;font-size:20px;line-height:29px;color:#c9c9cd;">{e(t['fecho'][0])}</p>
     <p class="hf" style="{G}margin:0 0 28px;font-size:42px;line-height:49px;letter-spacing:-0.4px;color:#ffffff;">{e(t['fecho'][1])}</p>

@@ -73,7 +73,7 @@ async function cruzamento(token) {
 const ROTA_AVC = '/v1/cms/aventureiros-cards-1.json';
 async function aventureirosCards(token) {
   const it = await todosPublicados(COLECOES.aventureiros, token, LOCALES.pt);
-  return { v: 1, itens: it.filter(x => x.fieldData && x.fieldData.publicar !== false && x.fieldData.foto && x.fieldData.foto.url).map(x => ({ s: x.fieldData.slug, n: x.fieldData.name, f: x.fieldData.foto.url })) };
+  return { v: 1, itens: it.filter(x => x.fieldData && x.fieldData.publicar !== false && x.fieldData.foto && x.fieldData.foto.url).map(x => ({ s: x.fieldData.slug, n: x.fieldData.name, f: x.fieldData.foto.url.includes('6b0958f0403e40f0086938cc') ? 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-retrato-960.webp' : x.fieldData.foto.url })) };
 }
 // 14/12 22h55: resumo compacto dos aventureiros (Laços de aventura), sem abrir paginas
 const ROTA_AVR = '/v1/cms/aventureiros-resumo-1.json';

@@ -29,8 +29,8 @@ def funde(im, inicio):
 # Abertura e fecho: 600 px na tela, 1200 px no arquivo
 a = abre('leves/6b1041965a4f728c258e53dd_capa-home-aconcagua-alberto-andrich-1600.webp')   # Alberto Andrich / WAS
 salva(funde(recorta(a, (60, 0, 1500, 900), (1200, 750)), .60), 'abertura-aconcagua.jpg')
-g = abre('leves/6b086b182e177d6e40daf412_rp-igloo-1600.webp')                              # Igor Bely / Rota Polar / WAS
-salva(funde(recorta(g, (90, 60, 1500, 864), (1200, 684)), .70), 'fecho-igloo.jpg')
+g = abre('leves/5cfc766471000ae19450a75f_WAS_EXPOMETRO_AL_ANDRICH_-_01-1600.webp')         # Alberto Andrich / WAS (pedido dele, 26/12, 23h44)
+salva(funde(recorta(g, (0, 40, 1600, 1067), (1200, 770)), .80), 'fecho-la-payunia.jpg')
 
 # Retratos 4:5
 R = (360, 450)
