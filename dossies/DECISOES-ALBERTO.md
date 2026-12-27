@@ -694,3 +694,14 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 22h10: **formulários de colaboradores vão só para quem já combinou com a WAS de colaborar.** O jurídico (Eduardo Nery) lê a autorização antes; ele manda na SEGUNDA, 28/12 (lembrete marcado, 9h), porque não gosta de mandar trabalho a ele no fim de semana. Com colaboradores e exploradores não tem problema. Documento e mensagem guardados.
 - 26/12, 22h12: Plantão: a volta na ilha de Baffin (Caleb McDaniels e Henry Penfold, 145 dias) vira DESTAQUE, com texto original da WAS; ele revisa antes de sair. NA FILA, não começada. Perguntou pela reportagem do Heinz Stücke (não feita, R17) e por outra, que não identificou.
 - 26/12, 22h15: **Thistlegorm precisa de uma foto de abertura nova.** Pediu para ser lembrado. A FAZER.
+- 26/12, 22h17 a 22h26: **REPORTAGENS DESTA NOITE, em ordem:** Baffin (texto pronto, ele revisa), Heinz Stücke (sai da reserva R17), aventura, deficiência e neurodivergência (R23), comida dos aventureiros (R15; depende de histórias dele). Aurora boreal e astrofotografia já foram feitas.
+- 22h21: formulários de colaboradores fora do menu e do Google: SIM. Sơn Đoòng pelo centro de turismo, sem a entrada exata: SIM. Vivos de fora da WAS só com o ano de nascimento: SIM.
+- 22h21: **PERFIS NO LANÇAMENTO: só os que estiverem COMPLETOS; nada pela metade.** Karina Oliani: ESCONDER já. Outros serão escondidos: quer a lista com o nome de todos para decidir. RESERVA: voltam quando ficarem completos.
+- 22h21: "Uma foto, uma história" abre com "exploradores e aventureiros", SEM "da WAS", porque virão fotos de gente de fora, pelo diferencial da foto.
+- 22h21: Léo Papini já recebeu a prévia e trabalha nas respostas hoje à noite; esperar amanhã.
+- 22h21: **limpeza do histórico do GitHub: segunda, 28/12, de manhã** (lembrete 9h20). Só depois de ele escrever que a outra conta está parada.
+- 22h21: lembrete de 2099 APAGADO (texto "placeholder", sem conteúdo). O lembrete de 1/1, 10h10 (perfil no Google) estava desligado e foi refeito.
+- 22h21: painel com as visitas do site: SIM, construir e testar já. EM ANDAMENTO.
+- 22h22: ele não tem fotos do Thistlegorm: usar de licença livre; mostrar opções. 22h23: refazer os dois assistentes parados: FEITO.
+- 22h24: Neste dia na aventura: pelo menos 3 por dia. Estado: 1.141 fatos, 363 de 366 dias; faltam 8/10, 13/11 e 20/12. EM ANDAMENTO.
+- 22h26: **HOME, Plantão: em cima sempre os DOIS últimos destaques; embaixo, um de cada um dos 6 temas. Quem diz o que é destaque é só ele.** EM ANDAMENTO. Destaques até agora: Saqqara e Baffin (falta a revisão).

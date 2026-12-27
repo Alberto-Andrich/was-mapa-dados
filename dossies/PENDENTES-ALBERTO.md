@@ -15,7 +15,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se (e-mail retirado) é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
-| 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
 | 62 | Média | 23/12 12h11 | Menu novo de pesquisa, antes de Acervo; sugestão de nome: "Ciência". Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos | Nome; mandar datas, medidas, participantes e fotos |
 | 63 | Baixa | 23/12 12h22 | Fotógrafos, em janeiro: Gorana Gomirac hoje assina Cerovac (qual nome no certificado?); três autores passaram a foto para "todos os direitos reservados" no Flickr (Darvaza, Tavurvur e baleia de Tonga): manter ou trocar? | Decidir em janeiro |
 | 64 | Média | 23/12 13h14 | Post de 29/12 (livros): ele não lembra quais são os outros 4 livros. São da nossa Biblioteca, de outras editoras: Rota Polar (Pandiani e Bely), Mundo por Terra (Rudnick e Weiss), De Volta à Estrada Real e Caminho do Ouro, Caminho do Mar (Flávio Leão). Pode mostrar as capas? Resposta já dada: Diamante é o único livro da wasBOOKS | Sim ou não, até 28/12  **RESPONDIDO 23/12 18h16: as 4 capas estão aprovadas** |
@@ -36,15 +35,15 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
 | 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
-| 96 | **Alta** | 26/12 18h31 | Léo Papini: prévia com as fotos e legendas | Mandar o link a ele e trazer as respostas |
+| 96 | **Alta** | 26/12 22h21 | Léo Papini: prévia enviada; ele responde amanhã, 27/12 | Trazer as respostas |
 | 97 | **Alta** (28/12) | 26/12 16h28 | Endereço da WAS na newsletter (Coworka) | Ligar, contratar e mandar o endereço |
 | 99 | Média | 26/12 19h44 | Valter Patrial e o Instituto Passo da Panthera | Trazer a resposta dele |
 | 102 | Média | 26/12 21h10 | Marcos Palhares não aparece no Conselho em Quem somos. Mostrar o Conselho Técnico, com ele? | Ele disse em 26/12, 21h18: "vou ter que me lembrar para te falar sobre conselho". Lembrar |
 | 103 | **Alta** (até 29/12) | 26/12 21h18 | Marcos Palhares: lugar da foto das ruínas, foto certa do submergível, autor das duas | Mandar a mensagem (já escrita) e trazer a resposta |
 | 107 | **Alta** (até 29/12) | 26/12 22h10 | Arthur Simões: mensagem enviada. Falta a resposta (texto de "Um Amigo na Fronteira", data de "As Aparências Enganam", quem apertou o botão em "Nos Trilhos da Vida") | Trazer a resposta |
 | 108 | **Alta** (segunda, 28/12, 9h) | 26/12 22h10 | Eduardo Nery: mandar a autorização de uso de fotos e textos, para leitura jurídica (documento e mensagem prontos, no chat 80) | Mandar na segunda e trazer a resposta |
-| 109 | Média | 26/12 22h16 | Perguntas rápidas do chat 80, 22h16: Heinz Stücke, a outra reportagem, formulários fora do menu, Sơn Đoòng, vivos de fora da WAS, idade da Karina, abertura de Uma foto, dia da limpeza do histórico, lembrete de 2099, painel de visitas | Sim ou não |
 | 110 | **Alta** | 26/12 22h15 | Thistlegorm: foto de abertura nova | Escolher entre as opções, ou mandar uma dele |
+| 111 | **Alta** | 26/12 22h35 | Reportagem de Baffin: revisar o texto e dizer se pede fotos aos dois | Ler o documento e responder |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
