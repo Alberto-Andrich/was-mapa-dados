@@ -1,0 +1,524 @@
+{
+ "gerado": "2026-12-27",
+ "nota": "Pontos para o mapa da WAS, um só na página. Nada desenhado aqui. Coordenadas públicas, a conferir no mapa base. Vale do Javari e Sentinela do Norte ficam FORA de propósito: não acrescentar. Rótulos em inglês, espanhol e francês são primeira tradução.",
+ "total": 27,
+ "pontos": [
+  {
+   "id": "tristao",
+   "capitulo": 1,
+   "lat": -37.067,
+   "lon": -12.311,
+   "nome": {
+    "pt": "Tristão da Cunha",
+    "en": "Tristan da Cunha",
+    "es": "Tristán de Acuña",
+    "fr": "Tristan da Cunha"
+   },
+   "ficha": {
+    "pt": "A ilha habitada mais isolada: 221 moradores, 9 navios previstos em 2026, nenhuma pista.",
+    "en": "The most isolated inhabited island: 221 residents, 9 ships scheduled for 2026, no airstrip.",
+    "es": "La isla habitada más aislada: 221 habitantes, 9 barcos previstos en 2026, ninguna pista.",
+    "fr": "L’île habitée la plus isolée : 221 habitants, 9 navires prévus en 2026, aucune piste."
+   },
+   "guia": null
+  },
+  {
+   "id": "bouvet",
+   "capitulo": 1,
+   "lat": -54.42,
+   "lon": 3.36,
+   "nome": {
+    "pt": "Ilha Bouvet",
+    "en": "Bouvet Island",
+    "es": "Isla Bouvet",
+    "fr": "Île Bouvet"
+   },
+   "ficha": {
+    "pt": "Ilha norueguesa sem moradores, quase toda de gelo. As pessoas mais próximas estão em Tristão da Cunha, a 2.260 km.",
+    "en": "Uninhabited Norwegian island, almost all ice. The nearest people are on Tristan da Cunha, 2,260 km away.",
+    "es": "Isla noruega sin habitantes, casi toda de hielo. Las personas más cercanas están en Tristán de Acuña, a 2.260 km.",
+    "fr": "Île norvégienne inhabitée, presque toute de glace. Les gens les plus proches sont à Tristan da Cunha, à 2 260 km."
+   },
+   "guia": null
+  },
+  {
+   "id": "ponto-nemo",
+   "capitulo": 1,
+   "lat": -48.877,
+   "lon": -123.393,
+   "nome": {
+    "pt": "Ponto Nemo",
+    "en": "Point Nemo",
+    "es": "Punto Nemo",
+    "fr": "Point Nemo"
+   },
+   "ficha": {
+    "pt": "O ponto do oceano mais longe de qualquer terra: 2.688 km. Perto dali caem as naves aposentadas.",
+    "en": "The spot in the ocean farthest from any land: 2,688 km. Retired spacecraft are brought down in this region.",
+    "es": "El punto del océano más lejano de cualquier tierra: 2.688 km. En esa región caen las naves retiradas.",
+    "fr": "Le point de l’océan le plus éloigné de toute terre : 2 688 km. Les engins spatiaux en fin de vie retombent dans cette région."
+   },
+   "guia": null
+  },
+  {
+   "id": "havai",
+   "capitulo": 2,
+   "lat": 21.325,
+   "lon": -157.92,
+   "nome": {
+    "pt": "Havaí",
+    "en": "Hawaii",
+    "es": "Hawái",
+    "fr": "Hawaï"
+   },
+   "ficha": {
+    "pt": "O vizinho habitado está a 2.140 km, mas há aeroporto: 9,6 milhões de visitantes em 2025.",
+    "en": "The nearest inhabited neighbour is 2,140 km away, but there is an airport: 9.6 million visitors in 2025.",
+    "es": "El vecino habitado está a 2.140 km, pero hay aeropuerto: 9,6 millones de visitantes en 2025.",
+    "fr": "Le voisin habité est à 2 140 km, mais il y a un aéroport : 9,6 millions de visiteurs en 2025."
+   },
+   "guia": null
+  },
+  {
+   "id": "rapa-nui",
+   "capitulo": 2,
+   "lat": -27.15,
+   "lon": -109.43,
+   "nome": {
+    "pt": "Rapa Nui (Ilha de Páscoa)",
+    "en": "Rapa Nui (Easter Island)",
+    "es": "Rapa Nui (Isla de Pascua)",
+    "fr": "Rapa Nui (île de Pâques)"
+   },
+   "ficha": {
+    "pt": "Cinco horas e meia de voo desde Santiago. Quase tudo o que se consome chega de navio, em barcaças.",
+    "en": "Five and a half hours by air from Santiago. Almost everything consumed here arrives by ship, on barges.",
+    "es": "Cinco horas y media de vuelo desde Santiago. Casi todo lo que se consume llega en barco, en barcazas.",
+    "fr": "Cinq heures et demie de vol depuis Santiago. Presque tout ce qui s’y consomme arrive par bateau, sur des barges."
+   },
+   "guia": "/destinations/rapa-nui-easter-island"
+  },
+  {
+   "id": "supai",
+   "capitulo": 3,
+   "lat": 36.237,
+   "lon": -112.689,
+   "nome": {
+    "pt": "Supai",
+    "en": "Supai",
+    "es": "Supai",
+    "fr": "Supai"
+   },
+   "ficha": {
+    "pt": "Vila do povo havasupai, no fundo de um cânion do Arizona. O correio chega de mula, cinco dias por semana.",
+    "en": "Village of the Havasupai people, deep in an Arizona canyon. The mail arrives by mule, five days a week.",
+    "es": "Pueblo de los havasupai, en el fondo de un cañón de Arizona. El correo llega en mula, cinco días por semana.",
+    "fr": "Village du peuple havasupai, au fond d’un canyon de l’Arizona. Le courrier arrive à dos de mule, cinq jours par semaine."
+   },
+   "guia": null
+  },
+  {
+   "id": "medog",
+   "capitulo": 3,
+   "lat": 29.325,
+   "lon": 95.333,
+   "nome": {
+    "pt": "Medog",
+    "en": "Medog",
+    "es": "Medog",
+    "fr": "Medog"
+   },
+   "ficha": {
+    "pt": "O último condado da China sem estrada, até 2013. Hoje recebe 777 mil visitantes por ano e está fechado a estrangeiros.",
+    "en": "The last county in China without a road, until 2013. Today it gets 777,000 visitors a year and is closed to foreigners.",
+    "es": "El último condado de China sin carretera, hasta 2013. Hoy recibe 777 mil visitantes al año y está cerrado a extranjeros.",
+    "fr": "Le dernier comté de Chine sans route, jusqu’en 2013. Il reçoit 777 000 visiteurs par an et reste fermé aux étrangers."
+   },
+   "guia": null
+  },
+  {
+   "id": "pico-da-neblina",
+   "capitulo": 3,
+   "lat": 0.8,
+   "lon": -66.007,
+   "nome": {
+    "pt": "Pico da Neblina (Yaripo)",
+    "en": "Pico da Neblina (Yaripo)",
+    "es": "Pico da Neblina (Yaripo)",
+    "fr": "Pico da Neblina (Yaripo)"
+   },
+   "ficha": {
+    "pt": "O ponto mais alto do Brasil, na terra dos Yanomami. Só se sobe com eles, em cerca de 15 dias, ida e volta.",
+    "en": "Brazil’s highest point, on Yanomami land. It can only be climbed with them, in about 15 days, there and back.",
+    "es": "El punto más alto de Brasil, en tierra yanomami. Solo se sube con ellos, en unos 15 días, ida y vuelta.",
+    "fr": "Le point culminant du Brésil, en terre yanomami. On n’y monte qu’avec eux, en une quinzaine de jours aller-retour."
+   },
+   "guia": "/destinations/pico-da-neblina-national-park"
+  },
+  {
+   "id": "tibete-tempo",
+   "capitulo": 3,
+   "lat": 34.7,
+   "lon": 85.7,
+   "nome": {
+    "pt": "O ponto mais demorado do planeta",
+    "en": "The slowest place on Earth to reach",
+    "es": "El punto más lento de alcanzar del planeta",
+    "fr": "Le point le plus long à atteindre de la planète"
+   },
+   "ficha": {
+    "pt": "Num mapa de 2009, este ponto do Tibete ficava a três semanas da cidade mais próxima: um dia de carro e 20 a pé.",
+    "en": "On a 2009 map, this spot in Tibet was three weeks from the nearest city: one day by car and 20 on foot.",
+    "es": "En un mapa de 2009, este punto del Tíbet quedaba a tres semanas de la ciudad más cercana: un día en coche y 20 a pie.",
+    "fr": "Sur une carte de 2009, ce point du Tibet était à trois semaines de la ville la plus proche : un jour en voiture et 20 à pied."
+   },
+   "guia": null
+  },
+  {
+   "id": "oymyakon",
+   "capitulo": 4,
+   "lat": 63.4608,
+   "lon": 142.7858,
+   "nome": {
+    "pt": "Oymyakon",
+    "en": "Oymyakon",
+    "es": "Oymyakon",
+    "fr": "Oïmiakon"
+   },
+   "ficha": {
+    "pt": "Vila da Yakutia que marcou −67,8 °C em 1933. Há avisos oficiais contra viajar à Rússia.",
+    "en": "Village in Yakutia that recorded −67.8 °C in 1933. Official advisories warn against travel to Russia.",
+    "es": "Aldea de Yakutia que marcó −67,8 °C en 1933. Hay avisos oficiales contra viajar a Rusia.",
+    "fr": "Village de Iakoutie où l’on a relevé −67,8 °C en 1933. Des avis officiels déconseillent les voyages en Russie."
+   },
+   "guia": "/destinations/oymyakon"
+  },
+  {
+   "id": "delta-do-lena",
+   "capitulo": 4,
+   "lat": 72.965,
+   "lon": 126.185,
+   "nome": {
+    "pt": "Delta do Lena",
+    "en": "Lena Delta",
+    "es": "Delta del Lena",
+    "fr": "Delta de la Léna"
+   },
+   "ficha": {
+    "pt": "Aqui o caçador Ossip Shumakhov achou, em 1799, um mamute inteiro no gelo. Há avisos oficiais contra viajar à Rússia.",
+    "en": "Here, in 1799, the hunter Ossip Shumakhov found a whole mammoth in the ice. Official advisories warn against travel to Russia.",
+    "es": "Aquí el cazador Ossip Shumájov halló, en 1799, un mamut entero en el hielo. Hay avisos oficiales contra viajar a Rusia.",
+    "fr": "Ici, en 1799, le chasseur Ossip Choumakhov trouva un mammouth entier dans la glace. Des avis officiels déconseillent les voyages en Russie."
+   },
+   "guia": "/destinations/lena-delta"
+  },
+  {
+   "id": "terra-de-francisco-jose",
+   "capitulo": 4,
+   "lat": 80.7,
+   "lon": 55.0,
+   "nome": {
+    "pt": "Terra de Francisco José",
+    "en": "Franz Josef Land",
+    "es": "Tierra de Francisco José",
+    "fr": "Terre François-Joseph"
+   },
+   "ficha": {
+    "pt": "Arquipélago sem moradores. Em 1930, um radiotelegrafista daqui falou com a Antártica. Há avisos oficiais contra viajar à Rússia.",
+    "en": "Archipelago with no residents. In 1930, a radio operator here talked to Antarctica. Official advisories warn against travel to Russia.",
+    "es": "Archipiélago sin habitantes. En 1930, un radiotelegrafista habló desde aquí con la Antártida. Hay avisos oficiales contra viajar a Rusia.",
+    "fr": "Archipel sans habitants. En 1930, un opérateur radio y a parlé avec l’Antarctique. Des avis officiels déconseillent les voyages en Russie."
+   },
+   "guia": "/destinations/franz-josef-land"
+  },
+  {
+   "id": "ittoqqortoormiit",
+   "capitulo": 4,
+   "lat": 70.485,
+   "lon": -21.967,
+   "nome": {
+    "pt": "Ittoqqortoormiit",
+    "en": "Ittoqqortoormiit",
+    "es": "Ittoqqortoormiit",
+    "fr": "Ittoqqortoormiit"
+   },
+   "ficha": {
+    "pt": "Cidade de 328 habitantes na costa leste da Groenlândia. O navio de carga só passa no verão.",
+    "en": "A town of 328 people on Greenland’s east coast. The cargo ship only comes in summer.",
+    "es": "Pueblo de 328 habitantes en la costa este de Groenlandia. El barco de carga solo pasa en verano.",
+    "fr": "Ville de 328 habitants sur la côte est du Groenland. Le cargo ne passe qu’en été."
+   },
+   "guia": null
+  },
+  {
+   "id": "concordia",
+   "capitulo": 4,
+   "lat": -75.1,
+   "lon": 123.333,
+   "nome": {
+    "pt": "Estação Concordia",
+    "en": "Concordia Station",
+    "es": "Estación Concordia",
+    "fr": "Station Concordia"
+   },
+   "ficha": {
+    "pt": "Base franco-italiana na Antártica. No inverno, uma dúzia de pessoas fica meses sem socorro possível.",
+    "en": "French-Italian base in Antarctica. In winter, a dozen people spend months beyond the reach of rescue.",
+    "es": "Base franco-italiana en la Antártida. En invierno, una docena de personas pasa meses sin rescate posible.",
+    "fr": "Base franco-italienne en Antarctique. L’hiver, une douzaine de personnes y passent des mois sans secours possible."
+   },
+   "guia": null
+  },
+  {
+   "id": "polo-america-do-sul",
+   "capitulo": 5,
+   "lat": -14.05,
+   "lon": -56.85,
+   "nome": {
+    "pt": "Polo de inacessibilidade da América do Sul",
+    "en": "South American pole of inaccessibility",
+    "es": "Polo de inaccesibilidad de América del Sur",
+    "fr": "Pôle d’inaccessibilité de l’Amérique du Sud"
+   },
+   "ficha": {
+    "pt": "O ponto da América do Sul mais longe do mar fica em Mato Grosso, a cerca de 1.510 km da costa.",
+    "en": "The point in South America farthest from the sea is in Mato Grosso, Brazil, about 1,510 km from the coast.",
+    "es": "El punto de América del Sur más lejano del mar está en Mato Grosso, Brasil, a unos 1.510 km de la costa.",
+    "fr": "Le point d’Amérique du Sud le plus éloigné de la mer se trouve au Mato Grosso, au Brésil, à environ 1 510 km de la côte."
+   },
+   "guia": null
+  },
+  {
+   "id": "polo-eurasia",
+   "capitulo": 5,
+   "lat": 45.28,
+   "lon": 88.14,
+   "nome": {
+    "pt": "Polo de inacessibilidade da Eurásia",
+    "en": "Eurasian pole of inaccessibility",
+    "es": "Polo de inaccesibilidad de Eurasia",
+    "fr": "Pôle d’inaccessibilité de l’Eurasie"
+   },
+   "ficha": {
+    "pt": "O ponto de terra mais longe do mar no planeta: cerca de 2.510 km.",
+    "en": "The point on land farthest from the sea anywhere on Earth: about 2,510 km.",
+    "es": "El punto de tierra más lejano del mar en el planeta: unos 2.510 km.",
+    "fr": "Le point terrestre le plus éloigné de la mer sur la planète : environ 2 510 km."
+   },
+   "guia": null,
+   "obs": "Há dois candidatos; o outro é 44,29 N, 82,19 L."
+  },
+  {
+   "id": "polo-antartica",
+   "capitulo": 5,
+   "lat": -82.11,
+   "lon": 55.03,
+   "nome": {
+    "pt": "Polo de inacessibilidade da Antártica (histórico)",
+    "en": "Antarctic pole of inaccessibility (historic)",
+    "es": "Polo de inaccesibilidad de la Antártida (histórico)",
+    "fr": "Pôle d’inaccessibilité de l’Antarctique (historique)"
+   },
+   "ficha": {
+    "pt": "Estação soviética de 1958, engolida pela neve. Só o busto de Lenin continua de fora.",
+    "en": "Soviet station of 1958, swallowed by snow. Only the bust of Lenin still shows.",
+    "es": "Estación soviética de 1958, tragada por la nieve. Solo asoma el busto de Lenin.",
+    "fr": "Station soviétique de 1958, engloutie par la neige. Seul le buste de Lénine dépasse encore."
+   },
+   "guia": null,
+   "obs": "Ponto do busto. O cálculo atual dá 83,90 S, 64,89 L."
+  },
+  {
+   "id": "polo-artico",
+   "capitulo": 5,
+   "lat": 85.8,
+   "lon": 176.15,
+   "nome": {
+    "pt": "Polo de inacessibilidade do Ártico",
+    "en": "Arctic pole of inaccessibility",
+    "es": "Polo de inaccesibilidad del Ártico",
+    "fr": "Pôle d’inaccessibilité de l’Arctique"
+   },
+   "ficha": {
+    "pt": "No mar congelado, a 1.008 km da terra mais próxima. O primeiro navio chegou em setembro de 2024.",
+    "en": "On the frozen sea, 1,008 km from the nearest land. The first ship got there in September 2024.",
+    "es": "En el mar helado, a 1.008 km de la tierra más cercana. El primer barco llegó en septiembre de 2024.",
+    "fr": "Sur la mer gelée, à 1 008 km de la terre la plus proche. Le premier navire l’a atteint en septembre 2024."
+   },
+   "guia": null,
+   "obs": "Longitude leste, conforme o artigo de Rees e outros; a Wikipédia escreve oeste."
+  },
+  {
+   "id": "ushuaia",
+   "capitulo": 7,
+   "lat": -54.8019,
+   "lon": -68.3031,
+   "nome": {
+    "pt": "Ushuaia",
+    "en": "Ushuaia",
+    "es": "Ushuaia",
+    "fr": "Ushuaia"
+   },
+   "ficha": {
+    "pt": "Cerca de 90 mil habitantes e o fim do mundo na placa. No índice da WAS, nota zero.",
+    "en": "About 90,000 people, and “the end of the world” on the sign. It scores zero on the WAS index.",
+    "es": "Unos 90 mil habitantes y el fin del mundo en el cartel. En el índice de la WAS, nota cero.",
+    "fr": "Environ 90 000 habitants et le bout du monde sur le panneau. Note zéro à l’indice de la WAS."
+   },
+   "guia": "/destinations/ushuaia"
+  },
+  {
+   "id": "san-juan-de-salvamento",
+   "capitulo": 7,
+   "lat": -54.7833,
+   "lon": -64.25,
+   "nome": {
+    "pt": "Farol de San Juan de Salvamento",
+    "en": "San Juan de Salvamento Lighthouse",
+    "es": "Faro de San Juan de Salvamento",
+    "fr": "Phare de San Juan de Salvamento"
+   },
+   "ficha": {
+    "pt": "O farol do romance de Júlio Verne, na Ilha dos Estados. Funcionou de 1884 a 1902; há uma réplica desde 1998.",
+    "en": "The lighthouse of Jules Verne’s novel, on Isla de los Estados. It worked from 1884 to 1902; a replica has stood there since 1998.",
+    "es": "El faro de la novela de Julio Verne, en la Isla de los Estados. Funcionó de 1884 a 1902; hay una réplica desde 1998.",
+    "fr": "Le phare du roman de Jules Verne, sur l’île des États. Il a fonctionné de 1884 à 1902 ; une réplique s’y dresse depuis 1998."
+   },
+   "guia": null,
+   "obs": "Coordenada do centro da ilha; acertar no farol."
+  },
+  {
+   "id": "puerto-williams",
+   "capitulo": 7,
+   "lat": -54.9333,
+   "lon": -67.6167,
+   "nome": {
+    "pt": "Puerto Williams",
+    "en": "Puerto Williams",
+    "es": "Puerto Williams",
+    "fr": "Puerto Williams"
+   },
+   "ficha": {
+    "pt": "O Chile a chama de cidade mais ao sul do mundo. Tem menos de 2 mil moradores.",
+    "en": "Chile calls it the southernmost city in the world. It has fewer than 2,000 residents.",
+    "es": "Chile la llama la ciudad más austral del mundo. Tiene menos de 2 mil habitantes.",
+    "fr": "Le Chili l’appelle la ville la plus australe du monde. Elle compte moins de 2 000 habitants."
+   },
+   "guia": null
+  },
+  {
+   "id": "puerto-toro",
+   "capitulo": 7,
+   "lat": -55.0833,
+   "lon": -67.075,
+   "nome": {
+    "pt": "Puerto Toro",
+    "en": "Puerto Toro",
+    "es": "Puerto Toro",
+    "fr": "Puerto Toro"
+   },
+   "ficha": {
+    "pt": "Povoado de 22 moradores, mais ao sul que Ushuaia e que Puerto Williams.",
+    "en": "A settlement of 22 people, farther south than both Ushuaia and Puerto Williams.",
+    "es": "Poblado de 22 habitantes, más al sur que Ushuaia y que Puerto Williams.",
+    "fr": "Hameau de 22 habitants, plus au sud qu’Ushuaïa et que Puerto Williams."
+   },
+   "guia": null
+  },
+  {
+   "id": "finisterra",
+   "capitulo": 7,
+   "lat": 42.8825,
+   "lon": -9.2719,
+   "nome": {
+    "pt": "Finisterra",
+    "en": "Finisterre",
+    "es": "Finisterre",
+    "fr": "Cap Finisterre"
+   },
+   "ficha": {
+    "pt": "O nome quer dizer fim da terra. O cabo Touriñán, ao norte, avança mais para oeste.",
+    "en": "The name means end of the land. Cape Touriñán, to the north, reaches farther west.",
+    "es": "El nombre quiere decir fin de la tierra. El cabo Touriñán, al norte, avanza más hacia el oeste.",
+    "fr": "Son nom veut dire fin de la terre. Le cap Touriñán, au nord, s’avance plus à l’ouest."
+   },
+   "guia": null
+  },
+  {
+   "id": "cabo-norte",
+   "capitulo": 7,
+   "lat": 71.1725,
+   "lon": 25.7844,
+   "nome": {
+    "pt": "Cabo Norte",
+    "en": "North Cape",
+    "es": "Cabo Norte",
+    "fr": "Cap Nord"
+   },
+   "ficha": {
+    "pt": "Tem estrada e ingresso. O cabo ao lado, Knivskjellodden, fica 1.450 m mais ao norte e só se alcança a pé.",
+    "en": "It has a road and a ticket. The cape next door, Knivskjellodden, is 1,450 m farther north and reached only on foot.",
+    "es": "Tiene carretera y entrada. El cabo de al lado, Knivskjellodden, está 1.450 m más al norte y solo se llega a pie.",
+    "fr": "Il a une route et un billet d’entrée. Le cap voisin, Knivskjellodden, est 1 450 m plus au nord et ne s’atteint qu’à pied."
+   },
+   "guia": "/destinations/nordkapp-north-cape"
+  },
+  {
+   "id": "st-kilda",
+   "capitulo": 8,
+   "lat": 57.813,
+   "lon": -8.587,
+   "nome": {
+    "pt": "St. Kilda",
+    "en": "St. Kilda",
+    "es": "St. Kilda",
+    "fr": "St. Kilda"
+   },
+   "ficha": {
+    "pt": "Os 36 últimos moradores pediram para sair e partiram em 29 de agosto de 1930.",
+    "en": "The last 36 residents asked to leave and sailed away on 29 August 1930.",
+    "es": "Los últimos 36 habitantes pidieron salir y partieron el 29 de agosto de 1930.",
+    "fr": "Les 36 derniers habitants ont demandé à partir et ont quitté l’île le 29 août 1930."
+   },
+   "guia": null
+  },
+  {
+   "id": "trindade",
+   "capitulo": 9,
+   "lat": -20.508,
+   "lon": -29.317,
+   "nome": {
+    "pt": "Ilha da Trindade",
+    "en": "Trindade Island",
+    "es": "Isla Trindade",
+    "fr": "Île de Trindade"
+   },
+   "ficha": {
+    "pt": "Parte do município de Vitória, a 1.140 km. Só militares e pesquisadores, em navio da Marinha.",
+    "en": "Part of the city of Vitória, 1,140 km away. Only military personnel and researchers, by Navy ship.",
+    "es": "Parte del municipio de Vitória, a 1.140 km. Solo militares e investigadores, en barco de la Marina.",
+    "fr": "Rattachée à la commune de Vitória, à 1 140 km. Uniquement des militaires et des chercheurs, par navire de la Marine."
+   },
+   "guia": null
+  },
+  {
+   "id": "sao-pedro-e-sao-paulo",
+   "capitulo": 9,
+   "lat": 0.91694,
+   "lon": -29.34583,
+   "nome": {
+    "pt": "São Pedro e São Paulo",
+    "en": "Saint Peter and Saint Paul Archipelago",
+    "es": "San Pedro y San Pablo",
+    "fr": "Saint-Pierre-et-Saint-Paul"
+   },
+   "ficha": {
+    "pt": "Rochedos sem planta e sem água doce, com quatro pesquisadores trocados a cada 15 dias desde 1998.",
+    "en": "Rocks with no plants and no fresh water, where four researchers have taken 15-day turns since 1998.",
+    "es": "Peñones sin plantas ni agua dulce, con cuatro investigadores relevados cada 15 días desde 1998.",
+    "fr": "Rochers sans plantes ni eau douce, où quatre chercheurs se relaient tous les 15 jours depuis 1998."
+   },
+   "guia": null
+  }
+ ]
+}
