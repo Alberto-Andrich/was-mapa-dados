@@ -1,42 +1,572 @@
 [
  {
-  "q": "intitle:\"Vinland Map HiRes\"",
-  "k": "e3ac4c2b52",
-  "t": "File:Vinland Map HiRes.jpg",
-  "lic": "Public domain",
-  "w": 3038,
-  "h": 2103,
-  "autor": "Yale University Press",
-  "desc": "The Vinland map / chart is purportedly a 15th century Mappa Mundi, redrawn from a 13th century original. Drawn with black ink on animal skin, if authentic the map is the first known depiction of the N"
+  "q": "Edinburgh of the Seven Seas",
+  "k": "4d319a7f2c",
+  "t": "File:Edinburgh-Tristan.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 2386,
+  "h": 1790,
+  "autor": "michael clarke stuff",
+  "desc": "Edinburgh of the Seven Seas, Tristan da Cunha, South Atlantic Ocean"
  },
  {
-  "q": "intitle:\"Ausschnitt der Vinland-Karte\"",
-  "k": "78336aea3d",
-  "t": "File:Ausschnitt der Vinland-Karte.jpg",
-  "lic": "Public domain",
-  "w": 1216,
-  "h": 824,
-  "autor": "Yale University Press",
-  "desc": "Ausschnitt der Vinland-Karte oben links"
+  "q": "Edinburgh of the Seven Seas",
+  "k": "d1eb1643ab",
+  "t": "File:Edinburgh of the Seven Seas 01.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "michael clarke stuff",
+  "desc": "View of Edinburgh of the Seven Seas, Tristan da Cunha"
  },
  {
-  "q": "intitle:\"Archeologists Uncover Ice Age Footprints\"",
-  "k": "fb20826b96",
-  "t": "File:Archeologists Uncover Ice Age Footprints (7970cc77-e177-4e4f-a8dd-2ec1289d14fe).JPG",
-  "lic": "Public domain",
-  "w": 4011,
-  "h": 2416,
-  "autor": "NPS",
-  "desc": "Two researchers using two different methods to uncover footprints.\nResearchers must be careful to protect each archeological find whilst finding ways to best uncover their discoveries. Two methods  in"
+  "q": "Edinburgh of the Seven Seas",
+  "k": "712166b287",
+  "t": "File:Edinburgh of the Seven Seas 02.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "michael clarke stuff",
+  "desc": "The harbour of Edinburgh of the Seven Seas, Tristan da Cunha"
  },
  {
-  "q": "intitle:\"Footprints at the Trench\"",
-  "k": "7b3d9a485f",
-  "t": "File:Footprints at the Trench (5f00efce-524f-4981-9286-8d2a83af5fa8).JPG",
+  "q": "Edinburgh of the Seven Seas",
+  "k": "912035ae4f",
+  "t": "File:Edinburgh of the Seven Seas 03.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "michael clarke stuff",
+  "desc": "View of Edinburgh of the Seven Seas, Tristan da Cunha"
+ },
+ {
+  "q": "Edinburgh of the Seven Seas",
+  "k": "370a634274",
+  "t": "File:Edinburgh of the Seven Seas map.png",
+  "lic": "CC BY-SA 2.0",
+  "w": 1600,
+  "h": 1685,
+  "autor": "Peter Fitzgerald, OpenStreetMap",
+  "desc": "Travel map of Edinburgh of the Seven Seas"
+ },
+ {
+  "q": "Edinburgh of the Seven Seas",
+  "k": "0a4e93570e",
+  "t": "File:Surroundings of Infrasound Station IS49 Tristan de Cunha, UK (13288640063).jpg",
+  "lic": "CC BY 2.0",
+  "w": 2400,
+  "h": 1600,
+  "autor": "The Official CTBTO Photostream",
+  "desc": "Surroundings of Infrasound Station IS49 Tristan de Cunha, UK: view of Edinburgh of the Seven Seas, the only settlement on the island."
+ },
+ {
+  "q": "Havasupai mail mules",
+  "k": "367b7b1d2f",
+  "t": "File:USMC-111214-M-SP892-060.jpg",
   "lic": "Public domain",
-  "w": 4592,
-  "h": 3448,
-  "autor": "NPS",
-  "desc": "A trench dug-out to demonstrate the sedimentary layers on the side walls. Perspective taken from inside the trench shows footprints found on multiple levels of trench floor.\nTrenches are a common prac"
+  "w": 5616,
+  "h": 3744,
+  "autor": "Sgt. Alvin D. Parson Jr",
+  "desc": "The Havasupai, a Native American tribe living at the bottom of the Grand Canyon, use mules to pickup and deliver mail to the rest of the United States. The route is eight miles long and takes five hou"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "4250898680",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (07).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 3264,
+  "h": 2448,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "8be247af7b",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (10).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "2f4f911c82",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (11).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "615bb97199",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (17).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 3264,
+  "h": 2448,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "96d8670d85",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (18).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "96b8acc896",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (19).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "6f327870ba",
+  "t": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (27).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Cesar Augusto Chirosa Horie",
+  "desc": "Parque Nacional do Pico da Neblina de nível Federal, localizado (a) em São Gabriel da Cachoeira (AM), Santa Isabel do Rio Negro (AM)"
+ },
+ {
+  "q": "Pico da Neblina Amazonas",
+  "k": "a8368f8f04",
+  "t": "File:Pico da Neblina - Amazonas - Brasil.JPG",
+  "lic": "CC BY-SA 3.0",
+  "w": 2560,
+  "h": 1920,
+  "autor": "Michellblind",
+  "desc": "A imponência do Pico da Neblina - Estado do Amazonas - Brasil"
+ },
+ {
+  "q": "Lena Delta Landsat",
+  "k": "5144564650",
+  "t": "File:Lena Delta Shakes off Winter (51283979975).jpg",
+  "lic": "CC BY 2.0",
+  "w": 6267,
+  "h": 6039,
+  "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "desc": "In September, Landsat 9 is scheduled to launch and continue this legacy. In honor of the launch, we invite you to get creative and show us what Landsat means to you! Create art or make a craft that’s "
+ },
+ {
+  "q": "Lena Delta Landsat",
+  "k": "953f58effb",
+  "t": "File:Lena River Delta - Landsat 2000.jpg",
+  "lic": "Public domain",
+  "w": 3100,
+  "h": 3100,
+  "autor": "none (Landsat)",
+  "desc": "Lena River Delta. False-color composite image made using shortwave infrared, infrared, and red wavelengths."
+ },
+ {
+  "q": "Lena Delta Landsat",
+  "k": "52094ac22b",
+  "t": "File:Share Your Space Crafts with -LandsatCraft (51282222964).jpg",
+  "lic": "CC BY 2.0",
+  "w": 3000,
+  "h": 1080,
+  "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "desc": "Image details: “Last year for the 50th Earth Day, I created this poster, inspired by our views of river deltas -- many captured by Landsat satellites -- which are particularly beautiful and evocative "
+ },
+ {
+  "q": "Lena Delta Landsat",
+  "k": "fe16fe7fa7",
+  "t": "File:Share Your Space Crafts with -LandsatCraft (51282512100).jpg",
+  "lic": "CC BY 2.0",
+  "w": 3000,
+  "h": 1080,
+  "autor": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+  "desc": "In September, Landsat 9 is scheduled to launch and continue this legacy. In honor of the launch, we invite you to get creative and show us what Landsat means to you! Create art or make a craft that’s "
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "894304617d",
+  "t": "File:A Proliferation of Lakes on the Tibetan Plateau (154011 - oli2 20240811 lrg).jpg",
+  "lic": "Public domain",
+  "w": 3008,
+  "h": 2005,
+  "autor": "NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Adam Voi",
+  "desc": "Today’s story is the answer to the February 2025 puzzler.\nWhen researchers look to satellite data for insight into how the world’s lakes have fluctuated in recent decades, there’s one region that stan"
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "b9ffc6cad0",
+  "t": "File:A Proliferation of Lakes on the Tibetan Plateau (154011 - tm5 19940801 lrg).jpg",
+  "lic": "Public domain",
+  "w": 3008,
+  "h": 2005,
+  "autor": "NASA Earth Observatory images by Michala Garrison, using Landsat data from the U.S. Geological Survey. Story by Adam Voi",
+  "desc": "Today’s story is the answer to the February 2025 puzzler.\nWhen researchers look to satellite data for insight into how the world’s lakes have fluctuated in recent decades, there’s one region that stan"
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "18a9a31e69",
+  "t": "File:Changpas nomadic people - Changtang - Tibet.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2034,
+  "h": 1165,
+  "autor": "6-A04-W96-K38-S41-V38",
+  "desc": "Changpas nomadic people - Changtang - Tibet"
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "c579711199",
+  "t": "File:Ladakh, Aksai Chin, Lanak La, Dongri La, Lungnak La, Tolgun La, Demjor La, Ning Rhi La- The great plateau; being an account of exploration in Central Tibet, 1903, and of the Gartok expedition, 1904-1905 (1905) (14796674583) (cropped).jpg",
+  "lic": "No restrictions",
+  "w": 1812,
+  "h": 1450,
+  "autor": "Rawling, Cecil Godfrey 1870-",
+  "desc": "\nIdentifier: cu31924023224599 (find matches)\nTitle: The great plateau; being an account of exploration in Central Tibet, 1903, and of the Gartok expedition, 1904-1905\nYear: 1905 (1900s)\nAuthors:  Rawl"
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "c028adfcc8",
+  "t": "File:The great plateau; being an account of exploration in Central Tibet, 1903, and of the Gartok expedition, 1904-1905 (1905) (14796674583).jpg",
+  "lic": "No restrictions",
+  "w": 2920,
+  "h": 3708,
+  "autor": "Rawling, Cecil Godfrey 1870-",
+  "desc": "\nIdentifier: cu31924023224599 (find matches)\nTitle: The great plateau; being an account of exploration in Central Tibet, 1903, and of the Gartok expedition, 1904-1905\nYear: 1905 (1900s)\nAuthors:  Rawl"
+ },
+ {
+  "q": "Changtang plateau",
+  "k": "586e757d01",
+  "t": "File:Tibetischer Kulturraum Karte 2.png",
+  "lic": "CC BY-SA 3.0",
+  "w": 1500,
+  "h": 951,
+  "autor": "Lencer",
+  "desc": "Karte des Tibetischen Kulturraums"
+ },
+ {
+  "q": "Faro San Juan de Salvamento",
+  "k": "b11c43c848",
+  "t": "File:El Faro \"Les Eclaireurs\" (3529699628).jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 1722,
+  "h": 1139,
+  "autor": "Leonora (Ellie) Enking from East Preston, United Kingdom",
+  "desc": "On board \"Luciana Beta\"\nFrom Wikipedia -\nLes Eclaireurs Lighthouse (the French name \"Les Éclaireurs\" means \"the Enlighteners\" or \"the Scouts\") is a slightly conically shaped lighthouse standing on the"
+ },
+ {
+  "q": "Faro San Juan de Salvamento",
+  "k": "0c50310713",
+  "t": "File:Farodelfindelmundo-2022-lethalcrysis.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 3000,
+  "h": 3000,
+  "autor": "Lethal Crysis",
+  "desc": "Faro de San Juan de Salvamento conocido culturalmente como Faro del Fin del Mundo declarado Monumento Histórico Nacional en el año 1976, construido en La Isla de Los Estados, Tierra del Fuego, Argenti"
+ },
+ {
+  "q": "Faro San Juan de Salvamento",
+  "k": "57173f1914",
+  "t": "File:Replica del Faro de San Juan de Salvamento.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 1511,
+  "h": 804,
+  "autor": "JIB60",
+  "desc": "Replica of The Lighthouse of the End of the World"
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "3e87079bcb",
+  "t": "File:-00 2289 Puerto Williams - Chile.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2409,
+  "h": 1600,
+  "autor": "W. Bulach",
+  "desc": "Puerto Williams ist eine chilenische Ortschaft  mit etwa 2.400 Einwohnern. Der Ort liegt auf der Feuerland-Insel Navarino direkt am Beagle-Kanal und gilt als die südlichste Ortschaft der Welt (Lage: 5"
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "2cc63a9ae0",
+  "t": "File:.00 0499 City of Puerto Williams in Tierra del Fuego (Chile).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2168,
+  "h": 1440,
+  "autor": "W. Bulach",
+  "desc": "Schiff im Hafen von Puerto Williams. Die chilenische Stadt liegt auf der Insel Navarino (eine Feuerland-Insel) am Beagle-Kanal. Puerto Williams gilt als die südlichste Stadt der Welt."
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "4531c95d2e",
+  "t": "File:00 124 2490 Puerto Williams - Südamerika (Feuerland - Tierra del Fuego).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2168,
+  "h": 1440,
+  "autor": "W. Bulach",
+  "desc": "Puerto Williams is a Chilean town (about 2400 inhabitants) on the Navarino Island (Tierra del Fuego). Puerto Williams was founded by the Chileans in 1953 as a naval base for strategic reasons."
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "a29ba94685",
+  "t": "File:00 124 2492 Puerto Williams - Südamerika (Feuerland - Tierra del Fuego).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2168,
+  "h": 1440,
+  "autor": "W. Bulach",
+  "desc": "Puerto Williams is a Chilean town (about 2400 inhabitants) on the Navarino Island (Tierra del Fuego). Puerto Williams was founded by the Chileans in 1953 as a naval base for strategic reasons."
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "9ee2ed300c",
+  "t": "File:00 124 2494 Puerto Williams - Südamerika (Feuerland - Tierra del Fuego).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2170,
+  "h": 1441,
+  "autor": "W. Bulach",
+  "desc": "Puerto Williams is a Chilean town (about 2400 inhabitants) on the Navarino Island (Tierra del Fuego). Puerto Williams was founded by the Chileans in 1953 as a naval base for strategic reasons."
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "7636541358",
+  "t": "File:00 124 2497 Puerto Williams - Südamerika (Feuerland - Tierra del Fuego).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2168,
+  "h": 1440,
+  "autor": "W. Bulach",
+  "desc": "Puerto Williams, a Chilean village on the Navarino Island (Tierra del Fuego). The small marina with a bar (former Rhine steamer) is the last stop for the skippers, who are sailing on the way around Ca"
+ },
+ {
+  "q": "Puerto Williams Navarino",
+  "k": "5e92d0ab70",
+  "t": "File:Puerto Williams, Navarino Island.jpg",
+  "lic": "CC0",
+  "w": 4032,
+  "h": 3024,
+  "autor": "Morhua",
+  "desc": "Background, city, port and airport of Puerto Williams seen from the slope of a nearby mountain. Foreground, flag of Chile."
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "083e42e901",
+  "t": "File:Cabo Knivskjelodden, Noruega, 2019-09-03, DD 27.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 7722,
+  "h": 5148,
+  "autor": "Diego Delso",
+  "desc": "Knivskjelodden Cape, Norway"
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "ed6dde5d19",
+  "t": "File:Hiking trail Knivskjellodden Magerøya 2022-09-10 08.jpg",
+  "lic": "CC0",
+  "w": 8384,
+  "h": 5612,
+  "autor": "Leonhard Lenz",
+  "desc": "Hiking trail from the street to the Knivskjellodden on Magerøya."
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "5e20ae3ddf",
+  "t": "File:Knivskjellodden 2021, DJI 0167-2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 2048,
+  "h": 1534,
+  "autor": "Clementp.fr",
+  "desc": "Photo du Cap Nord Géographique qui ce trouve etre le point le plus haut nord d'europe Knivskjellodden"
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "3504d95794",
+  "t": "File:Knivskjellodden box.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 1620,
+  "h": 1080,
+  "autor": "Adam Destro",
+  "desc": "A box with trinkets and a keepsake book"
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "4dd126746a",
+  "t": "File:Lighthouse Knivskjellodden Magerøya 2022-09-10 01.jpg",
+  "lic": "CC0",
+  "w": 8384,
+  "h": 5612,
+  "autor": "Leonhard Lenz",
+  "desc": "Lighthouse at the Knivskjellodden point on Magerøya in the Finnmark."
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "cd2ed9f167",
+  "t": "File:Lighthouse Knivskjellodden Magerøya 2022-09-10 02.jpg",
+  "lic": "CC0",
+  "w": 8384,
+  "h": 5612,
+  "autor": "Leonhard Lenz",
+  "desc": "Lighthouse at the Knivskjellodden point on Magerøya in the Finnmark."
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "3fcf2714d4",
+  "t": "File:Przylądek Knivskjellodden, Mageroya.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 1620,
+  "h": 1080,
+  "autor": "Adam Destro",
+  "desc": "Knivskjellodden na Mageroya is the farthest point to the north, further than Nordkapp"
+ },
+ {
+  "q": "Knivskjellodden",
+  "k": "5c972bfafa",
+  "t": "File:Widok na Nordkapp z przylądka Knivskjellodden.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 1918,
+  "h": 1080,
+  "autor": "Adam Destro",
+  "desc": "Widok na Nordkapp z przylądka Knivskjellodden"
+ },
+ {
+  "q": "Village Bay Hirta St Kilda",
+  "k": "f8758fdcdc",
+  "t": "File:St Kilda - Hirta - Coastline east of Village Bay - geograph.org.uk - 6892289.jpg",
+  "lic": "CC BY-SA 2.0",
+  "w": 2480,
+  "h": 2616,
+  "autor": "Rob Farrow ",
+  "desc": "St Kilda - Hirta - Coastline east of Village Bay "
+ },
+ {
+  "q": "Village Bay Hirta St Kilda",
+  "k": "88e67c9881",
+  "t": "File:St Kilda - Hirta - panorama of Dùn and Village Bay (52093829772).jpg",
+  "lic": "CC BY 2.0",
+  "w": 13624,
+  "h": 3456,
+  "autor": "Chris Lloyd",
+  "desc": "Panorama of Dùn (right) and Village Bay on the island of Hirta, St Kilda, in 2022."
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "55558696c7",
+  "t": "File:Hereford-Karte.jpg",
+  "lic": "Public domain",
+  "w": 4606,
+  "h": 5355,
+  "autor": "Unknown authorUnknown author",
+  "desc": "Hereford Mappa Mundi (world map), displayed at the Hereford Cathedral, England."
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "8c41365834",
+  "t": "File:Hereford Mappa Mundi.jpg",
+  "lic": "Public domain",
+  "w": 4200,
+  "h": 4989,
+  "autor": "Richard of Haldingham",
+  "desc": "Hereford Mappa Mundi"
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "03c29cb6fe",
+  "t": "File:Hereford mappa mundi 14th cent repro IMG 3895.JPG",
+  "lic": "CC BY-SA 3.0",
+  "w": 2721,
+  "h": 3174,
+  "autor": "Bjoertvedt",
+  "desc": "The Hereford map is a mappa mundi, or world map, from the 1300s. It is found above the altar in Hereford cathedral, England. The letters M-O-R-S (\"death\") are encircling the map, reminding the viewer "
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "5c4997c5e6",
+  "t": "File:Image of the texture of the Mappa Mundi in Hereford.jpg",
+  "lic": "CC0",
+  "w": 2736,
+  "h": 3648,
+  "autor": "Rupertmaesglas",
+  "desc": "Image of the texture of the Mappa Mundi"
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "417ac745f7",
+  "t": "File:Manyllion Mappa Mundi, Henffordd Hereford Mappa Mundi detail.jpg",
+  "lic": "CC0",
+  "w": 2736,
+  "h": 3648,
+  "autor": "Rupertmaesglas",
+  "desc": "This detail reportedly depicts an Ethiopian maritime navigator, whose skills were so renowned that they were portrayed with four eyes, reminiscent of the 'second-sight' idea."
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "9fa537202f",
+  "t": "File:Sketch of the Triptych containing the Hereford Mappa Mundi.png",
+  "lic": "Public domain",
+  "w": 1513,
+  "h": 1215,
+  "autor": "John Carter",
+  "desc": "Sketch of the Triptych containing the Hereford Mappa Mundi, cropped from File:Triptych containing the Hereford Mappa Mundi.png Drawn circa. 1784 Image in the British Library Add. MS 29942, fol. 148r"
+ },
+ {
+  "q": "Hereford Mappa Mundi",
+  "k": "359a85e46b",
+  "t": "File:Triptych containing the Hereford Mappa Mundi.png",
+  "lic": "Public domain",
+  "w": 1744,
+  "h": 2467,
+  "autor": "John Carter",
+  "desc": "Triptych containing the Hereford Mappa Mundi, drawn circa. 1784 Image in the British Library Add. MS 29942, fol. 148r"
+ },
+ {
+  "q": "Hunt-Lenox Globe",
+  "k": "45cf89f453",
+  "t": "File:Hunt-Lenox globe - Full view of globe with stand in color.tif",
+  "lic": "CC0",
+  "w": 3511,
+  "h": 5075,
+  "autor": "Unknown authorUnknown author",
+  "desc": "Full view of of the Hunt–Lenox Globe with stand in color"
+ },
+ {
+  "q": "Hunt-Lenox Globe",
+  "k": "4e5b9e1887",
+  "t": "File:Hunt-Lenox globe - Full view of globe with stand in color - cropped.jpg",
+  "lic": "CC0",
+  "w": 3016,
+  "h": 4538,
+  "autor": "Unknown authorUnknown author",
+  "desc": "Full view of of the Hunt-Lenox Globe with stand in color"
+ },
+ {
+  "q": "Hunt-Lenox Globe",
+  "k": "8b124dadcf",
+  "t": "File:Lenox Globe.png",
+  "lic": "CC0",
+  "w": 2400,
+  "h": 2393,
+  "autor": "Rare Book Division, The New York Public Library",
+  "desc": "The w:Hunt–Lenox Globe, a copper globe created around 1510, and held by the Rare Book Division of w:New York Public Library.  General view."
+ },
+ {
+  "q": "Hunt-Lenox Globe",
+  "k": "b901aff899",
+  "t": "File:Lenox Globe Asia.png",
+  "lic": "CC0",
+  "w": 2387,
+  "h": 2386,
+  "autor": "Rare Book Division, The New York Public Library",
+  "desc": "The w:Hunt–Lenox Globe, a copper globe created around 1510, and held by the Rare Book Division of w:New York Public Library.  View of the side depicting Asia."
+ },
+ {
+  "q": "Hunt-Lenox Globe",
+  "k": "ef0c813b9b",
+  "t": "File:The Lenox Globe Magazine of American History 1879.jpg",
+  "lic": "Public domain",
+  "w": 1332,
+  "h": 1535,
+  "autor": "Benjamin Franklin DeCosta",
+  "desc": "Illustration of the Hunt–Lenox globe (ca. 1510)"
  }
 ]
