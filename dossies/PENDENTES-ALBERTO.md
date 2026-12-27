@@ -35,17 +35,15 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
 | 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
 | 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
-| 87 | Média | 25/12 11h | Arthur Simões: texto certo de "Um Amigo na Fronteira" (o que está lá é o de "Nos Trilhos da Vida") | Pedir ao Arthur |
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
-| 94 | **Alta** (até 30/12) | 26/12 19h20 | O quadro no fim das páginas diz que "o Conselho Editorial revisa por amostragem" | Já acontece hoje? Se não, trocar por "Conferimos por amostragem"? |
 | 95 | **Alta** (até 30/12) | 26/12 17h59 | Explorador WAS ou aventureiro, um a um (dossies/LISTA-EXPLORADORES-AVENTUREIROS.md) | Decidir os nomes que faltam |
 | 96 | **Alta** | 26/12 18h31 | Léo Papini: prévia com as fotos e legendas | Mandar o link a ele e trazer as respostas |
 | 97 | **Alta** (28/12) | 26/12 16h28 | Endereço da WAS na newsletter (Coworka) | Ligar, contratar e mandar o endereço |
-| 98 | **Alta** (até 30/12) | 26/12 13h54 | Formulários de colaboradores: prazos, live e parceiro, leitura do jurídico | Responder; sem o jurídico, abre só "Quero colaborar" |
 | 99 | Média | 26/12 19h44 | Valter Patrial e o Instituto Passo da Panthera | Trazer a resposta dele |
-| 101 | Média | 26/12 20h50 | Fotos: 10 guias de países em nível 3 dos EUA (caño Cristales, Kaieteur, Antigua, Palenque, Copán, Amboseli, Volcanoes, Hunza, Macau, Jebel Shams) | Podem ganhar galeria, mantendo o aviso na página? Sim ou não |
 | 102 | Média | 26/12 21h10 | Marcos Palhares não aparece no Conselho em Quem somos. Mostrar o Conselho Técnico, com ele? | Ele disse em 26/12, 21h18: "vou ter que me lembrar para te falar sobre conselho". Lembrar |
 | 103 | **Alta** (até 29/12) | 26/12 21h18 | Marcos Palhares: lugar da foto das ruínas, foto certa do submergível, autor das duas | Mandar a mensagem (já escrita) e trazer a resposta |
+| 107 | **Alta** (até 29/12) | 26/12 21h59 | Arthur Simões: texto certo de "Um Amigo na Fronteira", data de "As Aparências Enganam", quem apertou o botão em "Nos Trilhos da Vida" | Mandar a mensagem (já escrita) e trazer a resposta |
+| 108 | **Alta** (até 30/12) | 26/12 21h59 | Autorização de uso de fotos e textos: leitura do jurídico (Eduardo Nery). Sem resposta até 30/12, abre só "Quero colaborar"? | Sim ou não; mandar o documento ao Eduardo |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
