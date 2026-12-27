@@ -21,3 +21,6 @@ Guias da casa para ligar: ushuaia, franz-josef-land, oymyakon, lena-delta, rapa-
 
 ## Pedido do Alberto, 27/12, 13h56
 Capítulo 5 (polos de inacessibilidade) liga com **Mike O'Shea**, da WAS (/aventureiros-e-exploradores/mike-oshea, /galerias/mike-oshea-explorador-polar). Conferido em busca: tentou ir a pé ao Polo Norte em 2012 e 2014, com Clare O'Leary (Ice Project), e voltou nas duas; atravessou o Baikal, a Groenlândia e o Campo de Gelo Norte da Patagônia. NÃO achei fonte de que tenha ido ou tentado ir a um polo de inacessibilidade: não escrever isso; perguntar ao Alberto. Somar também o polo de inacessibilidade do Ártico, no mar gelado, que falta na pesquisa (projeto Ice Warrior, de Jim McNeill: conferir se alguém já chegou lá).
+
+## Do Alberto, 27/12, 14h23: Mike O'Shea ESTEVE em polos de inacessibilidade, inclusive no de Mato Grosso
+Ele alugou um carro (o Alberto acha que no Rio de Janeiro), subiu, passou pela casa do Alberto em Minas Gerais e seguiu para o ponto. Há foto dos dois. Falta: o ano, a foto, a lista dos polos e uma frase do Mike. NÃO publicar o nome do condomínio. No texto, o relato entra como lembrança do Alberto até haver confirmação do Mike. Isto corrige a nota das 13h56 ("não achei fonte").

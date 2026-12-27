@@ -786,3 +786,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 27/12, 13h56: polos de inacessibilidade ligam com o Mike O'Shea (na pauta do "fim do mundo").
 - 27/12, 13h59: FOTOS da reportagem "Onde é o fim do mundo?": usar Wikimedia Commons e domínio público agora; as dos fotógrafos da WAS entram depois, porque é preciso falar com cada um.
 - 27/12, 14h12: colou o retorno único da Conta 2 C (14h09): 6 histórias dos Sobreviventes prontas para publicar (Grafton, Polaris, Kōdayū, Wager, Karluk, Violet Jessop). Decisões dele lá: a foto do grupo do Polaris (1873), com crianças, PODE; ficam fora o relato de canibalismo no Invercauld e a acusação de Byron contra Martín Olleta. A Conta 2 está parada, à espera de prompt.
+- 27/12, 14h23: contou que Mike O'Shea já esteve em pontos de inacessibilidade, inclusive o de Mato Grosso, e passou pela casa dele em Minas no caminho; tem foto com ele. Entra na reportagem "Onde é o fim do mundo?" (sem endereço).

@@ -1,0 +1,3 @@
+# 27/12/2026: reportagem "Onde é o fim do mundo?". Juntar a ferramentas/fotos-leves/commons-recortes.txt (gera -1600 e -960).
+USMC-111214-M-SP892-060.jpg | 0.465,0.36,1,0.895 | fim-do-mundo-supai-mulas
+St Kilda - Hirta - panorama of Dùn and Village Bay (52093829772).jpg | 0,0,0.45,1 | fim-do-mundo-st-kilda-baia

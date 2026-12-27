@@ -2,6 +2,7 @@
 Uso: python3 ferramentas/series/monta.py sobreviventes ata [pasta de saída, para teste]
 Mistérios: o caso precisa de D['selo'] = 'aberto', 'quase' ou 'disputa' (ou um texto pronto por língua).
 Opcional nas duas séries: D['publicado'] = '2026-12-26' (sem ele, 24/12/2026) e D['atualizado'].
+27/12/2026: D['hora'] = '12:05' (sem ela, 12:00), para a ordem da lista no mesmo dia: a mais nova abre.
 24/12/2026: grava também foto-de-compartilhamento-worker (texto; o cartão e o og:image leem daqui). O campo tem de existir nas duas coleções ANTES de gravar: dossies/series/APLICAR-2026-12-24.md, passo 1."""
 import importlib, json, os, sys, urllib.parse
 R=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,R)
@@ -49,7 +50,7 @@ if __name__=='__main__':
     it=[]
     for l in L:
         assert len(d['seo_t'][l])<=65,(l,len(d['seo_t'][l])); assert len(d['seo_d'][l])<=160,(l,len(d['seo_d'][l])); assert len(d['resumo'][l])<=300,(l,len(d['resumo'][l]))
-        fd={'name':d['nome'][l],'slug':d['slug'],'chapeu':f"{s['nome'][l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'corpo':corpo(d,l,s),'quando':d['quando'][l],'onde':d['onde'][l],'foto-do-worker':W+d['foto']['chave']+'-1600.webp','foto-de-compartilhamento-worker':W+d['foto']['chave']+'-1600.webp','atualizado-em':(d.get('atualizado') or d.get('publicado','2026-12-24'))+'T12:00:00.000Z'}
+        fd={'name':d['nome'][l],'slug':d['slug'],'chapeu':f"{s['nome'][l]} · {d['onde'][l]}",'resumo':d['resumo'][l],'titulo-seo':d['seo_t'][l],'descricao-seo':d['seo_d'][l],'corpo':corpo(d,l,s),'quando':d['quando'][l],'onde':d['onde'][l],'foto-do-worker':W+d['foto']['chave']+'-1600.webp','foto-de-compartilhamento-worker':W+d['foto']['chave']+'-1600.webp','atualizado-em':(d.get('atualizado') or d.get('publicado','2026-12-24'))+'T'+d.get('hora','12:00')+':00.000Z'}
         if S=='misterios': fd['selo']=selo(d,l)
         it.append({'id':d['id'],'cmsLocaleId':LOC[l],'fieldData':fd}); print(l,len(fd['corpo']))
     json.dump({'colecao':s['col'],'itens':it},open(f'{SAI}/serie-{n}.json','w'),ensure_ascii=False)

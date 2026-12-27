@@ -1,28 +1,22 @@
-Edinburgh of the Seven Seas
-Tristan da Cunha Potato Patches
-Bouvetøya
-Hokulea canoe
-Rano Raraku moai
-Havasupai mail mules
-Supai village Arizona
-Medog Yarlung Tsangpo
-Pico da Neblina Amazonas
-Tikhaya Bay Hooker Island
-Oymyakon
-Lena Delta Landsat
-Ittoqqortoormiit
-Concordia Station Dome C
-Pole of Inaccessibility Lenin bust
-Changtang plateau
-Les Eclaireurs Lighthouse Beagle Channel
-Faro San Juan de Salvamento
-Phare du bout du monde
-Puerto Williams Navarino
-Faro de Fisterra
-Knivskjellodden
-Village Bay Hirta St Kilda
-St Kilda mailboat
-Ilha da Trindade
-Arquipélago de São Pedro e São Paulo
-Hereford Mappa Mundi
-Hunt-Lenox Globe
+intitle:"HMHS Britannic" "Allan C. Green"
+intitle:"HMHS Britannic" intitle:/HMHS Britannic\.jpg/
+intitle:"SS Polaris crew"
+intitle:"ISS064-E-44399"
+intitle:"MA I263888 TePapa Wreck-of-Grafton-Epigwaitt"
+intitle:"2010-10-07 20-26-46 Wrangel Boris"
+intitle:"Captain Daikokuya Kodayu and crewmate Isokichi 1792"
+intitle:"Daikokoya Kodayu - Landkarte von Japan"
+intitle:"Olympic Hawke collision damage"
+intitle:"Tintype of Ebierbing"
+intitle:"Hans Hendrik 1883"
+intitle:"John Byron-Joshua Reynolds-1759"
+incategory:"Trindade and Martim Vaz"
+Trindade Martim Vaz ilha
+Ilha da Trindade Marinha do Brasil
+incategory:"Saint Peter and Saint Paul Archipelago"
+Arquipélago São Pedro São Paulo estação científica
+intitle:"Arquipélago de São Pedro e São Paulo"
+incategory:"Concordia Station"
+Concordia station Antarctica
+Dome C Antarctica
+incategory:"Ittoqqortoormiit"

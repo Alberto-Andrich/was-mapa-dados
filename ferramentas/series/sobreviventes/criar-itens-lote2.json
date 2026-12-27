@@ -1,0 +1,55 @@
+{
+ "collection_id": "6b2c800d7b43ded2a36bdc8b",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Violet Jessop",
+     "slug": "violet-jessop"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "A deriva do Polaris",
+     "slug": "polaris-ice-floe-drift"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Os náufragos do Wager",
+     "slug": "hms-wager"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "O Grafton e o Invercauld",
+     "slug": "grafton-and-invercauld"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "O Karluk",
+     "slug": "karluk-wrangel-island"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Daikokuya Kōdayū",
+     "slug": "daikokuya-kodayu"
+    }
+   }
+  ]
+ }
+}

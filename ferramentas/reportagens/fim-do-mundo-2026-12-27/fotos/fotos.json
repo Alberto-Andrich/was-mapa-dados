@@ -1,0 +1,1127 @@
+{
+ "reportagem": "fim-do-mundo",
+ "data": "2026-12-27",
+ "obs": "Chave: commons.chave() (djb2). Recortes: chave própria, feitos por recortes.py. Vistas só em miniatura de 480 px, salvo as que já estão em v1/leves-h.",
+ "fotos": [
+  {
+   "n": 1,
+   "capitulo": "Capa",
+   "uso": "principal",
+   "lugar": "Tristão da Cunha",
+   "arquivo": "File:Surroundings of Infrasound Station IS49 Tristan de Cunha, UK (13288640063).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha%2C_UK_%2813288640063%29.jpg",
+   "autor": "The Official CTBTO Photostream",
+   "licenca": "CC BY 2.0",
+   "original": [
+    2400,
+    1600
+   ],
+   "chave": "Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha__UK-7e89a48a",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Surroundings_of_Infrasound_Station_IS49_Tristan_de_Cunha__UK-7e89a48a-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "52% 70%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Edinburgh of the Seven Seas, a única vila de Tristão da Cunha, vista da encosta. Depois dela, só mar.",
+    "en-GB": "Edinburgh of the Seven Seas, the only settlement on Tristan da Cunha, seen from the slopes above. Beyond it, only sea.",
+    "es": "Edinburgh of the Seven Seas, el único pueblo de Tristán de Acuña, visto desde la ladera. Más allá, solo mar.",
+    "fr": "Edinburgh of the Seven Seas, l’unique village de Tristan da Cunha, vu depuis les pentes. Au-delà, rien que la mer."
+   },
+   "alt": {
+    "pt-BR": "Vila pequena numa planície verde, vista do alto entre duas encostas, com o oceano aberto até o horizonte",
+    "en-GB": "Small village on a green plain, seen from above between two slopes, with open ocean to the horizon",
+    "es": "Pueblo pequeño en una llanura verde, visto desde lo alto entre dos laderas, con el océano abierto hasta el horizonte",
+    "fr": "Petit village sur une plaine verte, vu d’en haut entre deux versants, avec l’océan ouvert jusqu’à l’horizon"
+   },
+   "credito": {
+    "pt-BR": "Foto: The Official CTBTO Photostream, CC BY 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: The Official CTBTO Photostream, CC BY 2.0, via Wikimedia Commons.",
+    "es": "Foto: The Official CTBTO Photostream, CC BY 2.0, via Wikimedia Commons.",
+    "fr": "Photo : The Official CTBTO Photostream, CC BY 2.0, via Wikimedia Commons."
+   },
+   "porque": "É a resposta da reportagem numa imagem só: casas minúsculas e oceano até o fim. O céu largo aceita o título.",
+   "conferir": "Escolhida na miniatura de 480 px: abrir em 1600 e ver a nitidez da vila. As bordas de baixo são escuras."
+  },
+  {
+   "n": 2,
+   "capitulo": "1",
+   "uso": "principal",
+   "lugar": "Tristão da Cunha",
+   "arquivo": "File:Edinburgh-Tristan.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Edinburgh-Tristan.jpg",
+   "autor": "michael clarke stuff",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    2386,
+    1790
+   ],
+   "chave": "Edinburgh-Tristan-729b8f70",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Edinburgh-Tristan-729b8f70-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "45% 90%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Tristão da Cunha vista do mar. A vila é a linha clara ao pé do paredão.",
+    "en-GB": "Tristan da Cunha from the sea. The village is the pale line at the foot of the cliff.",
+    "es": "Tristán de Acuña vista desde el mar. El pueblo es la línea clara al pie del acantilado.",
+    "fr": "Tristan da Cunha vue de la mer. Le village est la ligne claire au pied de la falaise."
+   },
+   "alt": {
+    "pt-BR": "Paredão escuro de um vulcão sob nuvens, com uma fileira de casas numa faixa verde rente ao mar",
+    "en-GB": "Dark volcanic cliff under cloud, with a row of houses on a green strip beside the sea",
+    "es": "Paredón oscuro de un volcán bajo las nubes, con una hilera de casas en una franja verde junto al mar",
+    "fr": "Haute paroi sombre d’un volcan sous les nuages, avec une rangée de maisons sur une bande verte au bord de la mer"
+   },
+   "credito": {
+    "pt-BR": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "Dá a escala: paredão enorme, vila mínima. É o que se vê do navio.",
+   "conferir": "A vila fica rente à base: não cortar embaixo."
+  },
+  {
+   "n": 3,
+   "capitulo": "1",
+   "uso": "reserva",
+   "lugar": "Tristão da Cunha",
+   "arquivo": "File:Edinburgh of the Seven Seas 02.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Edinburgh_of_the_Seven_Seas_02.jpg",
+   "autor": "michael clarke stuff",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    2560,
+    1920
+   ],
+   "chave": "Edinburgh_of_the_Seven_Seas_02-92eb2698",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Edinburgh_of_the_Seven_Seas_02-92eb2698-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "40% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "O pequeno porto de Edinburgh of the Seven Seas, em Tristão da Cunha.",
+    "en-GB": "The small harbour of Edinburgh of the Seven Seas, Tristan da Cunha.",
+    "es": "El pequeño puerto de Edinburgh of the Seven Seas, en Tristán de Acuña.",
+    "fr": "Le petit port d’Edinburgh of the Seven Seas, à Tristan da Cunha."
+   },
+   "alt": {
+    "pt-BR": "Quebra-mar pequeno ao pé de uma falésia baixa, com um galpão em cima e mar azul na frente",
+    "en-GB": "Small breakwater below a low cliff, with a shed on top and blue sea in front",
+    "es": "Espigón pequeño al pie de un acantilado bajo, con un galpón arriba y mar azul delante",
+    "fr": "Petite digue au pied d’une falaise basse, avec un hangar au-dessus et la mer bleue devant"
+   },
+   "credito": {
+    "pt-BR": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "Mostra a única porta de entrada da ilha. Bonita, mas menos forte.",
+   "conferir": "Nada em especial."
+  },
+  {
+   "n": 4,
+   "capitulo": "2",
+   "uso": "principal",
+   "lugar": "Havaí (Hōkūleʻa)",
+   "arquivo": "File:Hokule'a.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hokule%27a.jpg",
+   "autor": "Phil Uhl",
+   "licenca": "CC BY-SA 3.0",
+   "original": [
+    null,
+    null
+   ],
+   "chave": "Hokule_a-cdf28120",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Hokule_a-cdf28120-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "45% 55%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "A Hōkūleʻa chega a Honolulu, de volta do Taiti, em 1976. Mau Piailug guiou a ida e não fez a volta.",
+    "en-GB": "Hōkūleʻa arrives in Honolulu on her return from Tahiti in 1976. Mau Piailug guided the outward voyage and did not make the return.",
+    "es": "La Hōkūleʻa llega a Honolulu, de vuelta de Tahití, en 1976. Mau Piailug guio la ida y no hizo el regreso.",
+    "fr": "Hōkūleʻa arrive à Honolulu, de retour de Tahiti, en 1976. Mau Piailug a guidé l’aller et n’a pas fait le retour."
+   },
+   "alt": {
+    "pt-BR": "Canoa de casco duplo com duas velas altas, bandeiras e tripulantes no convés, cercada de barcos diante de uma costa montanhosa",
+    "en-GB": "Double-hulled canoe with two tall sails, flags and crew on deck, surrounded by boats off a mountainous coast",
+    "es": "Canoa de doble casco con dos velas altas, banderas y tripulantes en cubierta, rodeada de barcos frente a una costa montañosa",
+    "fr": "Pirogue à double coque avec deux hautes voiles, des drapeaux et l’équipage sur le pont, entourée de bateaux devant une côte montagneuse"
+   },
+   "credito": {
+    "pt-BR": "Foto: Phil Uhl, CC BY-SA 3.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Phil Uhl, CC BY-SA 3.0, via Wikimedia Commons.",
+    "es": "Foto: Phil Uhl, CC BY-SA 3.0, via Wikimedia Commons.",
+    "fr": "Photo : Phil Uhl, CC BY-SA 3.0, via Wikimedia Commons."
+   },
+   "porque": "É a própria canoa da história, no ano da viagem.",
+   "conferir": "Já no site (perfil de Mau Piailug); a legenda vem de lá. Conferir o tamanho do original no Commons."
+  },
+  {
+   "n": 5,
+   "capitulo": "2",
+   "uso": "apoio",
+   "lugar": "Rapa Nui",
+   "arquivo": "File:Ahu Tongariki - Easter Island (5956406190).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ahu_Tongariki_-_Easter_Island_%285956406190%29.jpg",
+   "autor": "TravelingOtter",
+   "licenca": "CC BY 2.0",
+   "original": [
+    null,
+    null
+   ],
+   "chave": "Ahu_Tongariki_-_Easter_Island__5956406190_-67cd50bf",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Ahu_Tongariki_-_Easter_Island__5956406190_-67cd50bf-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "75% 30%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Os moais de Ahu Tongariki, em Rapa Nui.",
+    "en-GB": "The moai of Ahu Tongariki, Rapa Nui.",
+    "es": "Los moáis de Ahu Tongariki, en Rapa Nui.",
+    "fr": "Les moaï de l’Ahu Tongariki, à Rapa Nui."
+   },
+   "alt": {
+    "pt-BR": "Fileira de estátuas de pedra sobre uma plataforma, contra um céu azul, com campo seco na frente",
+    "en-GB": "Row of stone statues on a platform against a blue sky, with a dry field in front",
+    "es": "Hilera de estatuas de piedra sobre una plataforma, contra un cielo azul, con un campo seco delante",
+    "fr": "Rangée de statues de pierre sur une plateforme, sous un ciel bleu, avec un champ sec devant"
+   },
+   "credito": {
+    "pt-BR": "Foto: TravelingOtter, CC BY 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: TravelingOtter, CC BY 2.0, via Wikimedia Commons.",
+    "es": "Foto: TravelingOtter, CC BY 2.0, via Wikimedia Commons.",
+    "fr": "Photo : TravelingOtter, CC BY 2.0, via Wikimedia Commons."
+   },
+   "porque": "Diz \"Rapa Nui\" sem legenda.",
+   "conferir": "Já no site (capa do guia de Rapa Nui). O texto fala do porto que falta: se vier foto das barcaças em Hanga Piko, trocar. Conferir o tamanho do original."
+  },
+  {
+   "n": 6,
+   "capitulo": "2",
+   "uso": "reserva",
+   "lugar": "Rapa Nui",
+   "arquivo": "File:Easter Island 5.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Easter_Island_5.jpg",
+   "autor": "kallerna",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    null,
+    null
+   ],
+   "chave": "Easter_Island_5-711edaea",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Easter_Island_5-711edaea-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "30% 40%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Um moai perto da costa de pedra, em Rapa Nui.",
+    "en-GB": "A moai near the rocky shore of Rapa Nui.",
+    "es": "Un moái cerca de la costa de piedra, en Rapa Nui.",
+    "fr": "Un moaï près de la côte rocheuse de Rapa Nui."
+   },
+   "alt": {
+    "pt-BR": "Moai solitário num campo verde à beira de rochas escuras, com ondas batendo ao fundo",
+    "en-GB": "Lone moai in a green field beside dark rocks, with waves breaking behind",
+    "es": "Moái solitario en un campo verde junto a rocas oscuras, con olas que rompen al fondo",
+    "fr": "Moaï solitaire dans un pré vert au bord de rochers sombres, avec des vagues à l’arrière-plan"
+   },
+   "credito": {
+    "pt-BR": "Foto: kallerna, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: kallerna, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : kallerna, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "O moai e o mar bravo que atrapa o desembarque.",
+   "conferir": "Já no site (guia de Rapa Nui). Conferir o tamanho do original."
+  },
+  {
+   "n": 7,
+   "capitulo": "3",
+   "uso": "principal",
+   "lugar": "Supai",
+   "arquivo": "File:USMC-111214-M-SP892-060.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:USMC-111214-M-SP892-060.jpg",
+   "autor": "Sgt. Alvin D. Parson Jr., U.S. Marine Corps",
+   "licenca": "domínio público",
+   "original": [
+    5616,
+    3744
+   ],
+   "chave": "fim-do-mundo-supai-mulas",
+   "recorte": "0.465,0.36,1,0.895",
+   "larguras": [
+    960,
+    1600
+   ],
+   "src": "v1/leves-h/fim-do-mundo-supai-mulas-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "40% 35%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "As mulas do correio de Supai, carregadas com caixas, em dezembro de 2011.",
+    "en-GB": "The Supai mail mules, loaded with boxes, in December 2011.",
+    "es": "Las mulas del correo de Supai, cargadas con cajas, en diciembre de 2011.",
+    "fr": "Les mules du courrier de Supai, chargées de cartons, en décembre 2011."
+   },
+   "alt": {
+    "pt-BR": "Mulas amarradas em fila num pátio de terra vermelha, com caixas presas por cordas no lombo",
+    "en-GB": "Mules roped in line in a red-earth yard, with boxes tied to their backs",
+    "es": "Mulas atadas en fila en un patio de tierra roja, con cajas sujetas con cuerdas al lomo",
+    "fr": "Mules attachées en file dans une cour de terre rouge, des cartons ficelés sur le dos"
+   },
+   "credito": {
+    "pt-BR": "Foto: Sgt. Alvin D. Parson Jr., U.S. Marine Corps, domínio público, via Wikimedia Commons. Imagem recortada.",
+    "en-GB": "Photo: Sgt. Alvin D. Parson Jr., U.S. Marine Corps, public domain, via Wikimedia Commons. Image cropped.",
+    "es": "Foto: Sgt. Alvin D. Parson Jr., U.S. Marine Corps, dominio público, via Wikimedia Commons. Imagen recortada.",
+    "fr": "Photo : Sgt. Alvin D. Parson Jr., U.S. Marine Corps, domaine public, via Wikimedia Commons. Image recadrée."
+   },
+   "porque": "É a cena de abertura do capítulo. O recorte tira o homem do primeiro plano: morador havasupai sem nome nem consentimento registrado (regra de a/FOTOS.md).",
+   "conferir": "Usar SÓ o recorte, nunca a foto inteira. Ver no arquivo grande se não sobrou nem o boné nem a mão dele. A data vem do nome do arquivo (111214): confirmar na página, e também se são cavalos e mulas juntos."
+  },
+  {
+   "n": 8,
+   "capitulo": "3",
+   "uso": "apoio",
+   "lugar": "Pico da Neblina (Yaripo)",
+   "arquivo": "File:Pico da Neblina - Amazonas - Brasil.JPG",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_-_Amazonas_-_Brasil.JPG",
+   "autor": "Michellblind",
+   "licenca": "CC BY-SA 3.0",
+   "original": [
+    2560,
+    1920
+   ],
+   "chave": "Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "85% 65%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "O Pico da Neblina, que os Yanomami chamam de Yaripo, acima das nuvens.",
+    "en-GB": "Pico da Neblina, which the Yanomami call Yaripo, above the clouds.",
+    "es": "El Pico da Neblina, que los yanomami llaman Yaripo, por encima de las nubes.",
+    "fr": "Le Pico da Neblina, que les Yanomami appellent Yaripo, au-dessus des nuages."
+   },
+   "alt": {
+    "pt-BR": "Cume rochoso de topo recortado sobre uma serra escura, com nuvens brancas ao lado e céu azul",
+    "en-GB": "Jagged rocky summit above a dark range, with white cloud beside it and blue sky",
+    "es": "Cumbre rocosa de perfil recortado sobre una sierra oscura, con nubes blancas al lado y cielo azul",
+    "fr": "Sommet rocheux découpé au-dessus d’une crête sombre, avec des nuages blancs à côté et un ciel bleu"
+   },
+   "credito": {
+    "pt-BR": "Foto: Michellblind, CC BY-SA 3.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Michellblind, CC BY-SA 3.0, via Wikimedia Commons.",
+    "es": "Foto: Michellblind, CC BY-SA 3.0, via Wikimedia Commons.",
+    "fr": "Photo : Michellblind, CC BY-SA 3.0, via Wikimedia Commons."
+   },
+   "porque": "Mostra a montanha de verdade, com luz boa.",
+   "conferir": "É a capa do guia do parque: a repetição é aceitável, com link. O cume está na direita: em tela estreita, não centralizar."
+  },
+  {
+   "n": 9,
+   "capitulo": "3",
+   "uso": "apoio",
+   "lugar": "Planalto do Tibete",
+   "arquivo": "File:A Proliferation of Lakes on the Tibetan Plateau (154011 - oli2 20240811 lrg).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_Proliferation_of_Lakes_on_the_Tibetan_Plateau_%28154011_-_oli2_20240811_lrg%29.jpg",
+   "autor": "NASA Earth Observatory, Michala Garrison",
+   "licenca": "domínio público",
+   "original": [
+    3008,
+    2005
+   ],
+   "chave": "A_Proliferation_of_Lakes_on_the_Tibetan_Plateau__154011_-_ol-4e5f270a",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/A_Proliferation_of_Lakes_on_the_Tibetan_Plateau__154011_-_ol-4e5f270a-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "60% 50%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Lagos no planalto do Tibete, vistos por satélite em 11 de agosto de 2024. É nesse planalto que fica o ponto mais demorado do planeta.",
+    "en-GB": "Lakes on the Tibetan Plateau, seen by satellite on 11 August 2024. The slowest place on Earth to reach lies on this plateau.",
+    "es": "Lagos en la meseta tibetana, vistos por satélite el 11 de agosto de 2024. En esta meseta está el punto del planeta al que más se tarda en llegar.",
+    "fr": "Des lacs sur le plateau tibétain, vus par satellite le 11 août 2024. C’est sur ce plateau que se trouve le point le plus long à atteindre de la planète."
+   },
+   "alt": {
+    "pt-BR": "Imagem de satélite de um planalto bege, seco, com lagos escuros espalhados e nenhum sinal de cidade",
+    "en-GB": "Satellite image of a dry, beige plateau with scattered dark lakes and no sign of a town",
+    "es": "Imagen de satélite de una meseta beige y seca, con lagos oscuros dispersos y ninguna señal de ciudad",
+    "fr": "Image satellite d’un plateau beige et sec, parsemé de lacs sombres, sans trace de ville"
+   },
+   "credito": {
+    "pt-BR": "Imagem: NASA Earth Observatory, Michala Garrison, domínio público, via Wikimedia Commons.",
+    "en-GB": "Image: NASA Earth Observatory, Michala Garrison, public domain, via Wikimedia Commons.",
+    "es": "Imagen: NASA Earth Observatory, Michala Garrison, dominio público, via Wikimedia Commons.",
+    "fr": "Image : NASA Earth Observatory, Michala Garrison, domaine public, via Wikimedia Commons."
+   },
+   "porque": "O vazio sem ninguém por perto. Vai no trecho \"O ponto mais demorado do planeta\".",
+   "conferir": "A legenda não diz que o ponto está dentro da imagem, porque não sabemos. A data vem do nome do arquivo."
+  },
+  {
+   "n": 10,
+   "capitulo": "3",
+   "uso": "reserva",
+   "lugar": "Parque do Pico da Neblina",
+   "arquivo": "File:PARNA Pico da Neblina Cesar Augusto Chirosa Horie (27).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie_%2827%29.jpg",
+   "autor": "Cesar Augusto Chirosa Horie",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    2560,
+    1920
+   ],
+   "chave": "PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "50% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Mata fechada e serras ao longe, no Parque Nacional do Pico da Neblina.",
+    "en-GB": "Dense forest and distant ranges in Pico da Neblina National Park.",
+    "es": "Selva cerrada y sierras a lo lejos, en el Parque Nacional do Pico da Neblina.",
+    "fr": "Forêt dense et montagnes au loin, dans le parc national du Pico da Neblina."
+   },
+   "alt": {
+    "pt-BR": "Floresta verde e contínua até serras azuladas no horizonte, sob nuvens",
+    "en-GB": "Unbroken green forest stretching to bluish ranges on the horizon, under cloud",
+    "es": "Selva verde y continua hasta unas sierras azuladas en el horizonte, bajo las nubes",
+    "fr": "Forêt verte et continue jusqu’à des montagnes bleutées à l’horizon, sous les nuages"
+   },
+   "credito": {
+    "pt-BR": "Foto: Cesar Augusto Chirosa Horie, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Cesar Augusto Chirosa Horie, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Cesar Augusto Chirosa Horie, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Cesar Augusto Chirosa Horie, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "Mostra o caminho: dias de mata até a serra. Nova no site.",
+   "conferir": "Nada em especial."
+  },
+  {
+   "n": 11,
+   "capitulo": "4",
+   "uso": "principal",
+   "lugar": "Oymyakon",
+   "arquivo": "File:20190228 Oymyakon Russia.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:20190228_Oymyakon_Russia.jpg",
+   "autor": "Ilya Varlamov",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    3000,
+    1500
+   ],
+   "chave": "20190228_Oymyakon_Russia-9350c332",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/20190228_Oymyakon_Russia-9350c332-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "52% 70%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "A estrada em Oymyakon, em 28 de fevereiro de 2019.",
+    "en-GB": "The road at Oymyakon, 28 February 2019.",
+    "es": "La carretera en Oymyakon, el 28 de febrero de 2019.",
+    "fr": "La route à Oïmiakon, le 28 février 2019."
+   },
+   "alt": {
+    "pt-BR": "Estrada coberta de neve fazendo curva entre árvores brancas de gelo, sob céu azul",
+    "en-GB": "Snow-covered road curving between frosted trees under a blue sky",
+    "es": "Carretera cubierta de nieve que hace una curva entre árboles blancos de hielo, bajo un cielo azul",
+    "fr": "Route enneigée en courbe entre des arbres blancs de givre, sous un ciel bleu"
+   },
+   "credito": {
+    "pt-BR": "Foto: Ilya Varlamov, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Ilya Varlamov, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Ilya Varlamov, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Ilya Varlamov, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "O texto diz que a vila tem \"estrada na porta\": aqui está ela, e o frio também.",
+   "conferir": "É a capa do guia de Oymyakon. Se vier uma boa foto da Concordia no escuro, ela passa a principal. Cor bem saturada na origem."
+  },
+  {
+   "n": 12,
+   "capitulo": "4",
+   "uso": "apoio",
+   "lugar": "Terra de Francisco José",
+   "arquivo": "File:FRANZ JOSEF LAND- NEAR CAPE FLORA (19001494964).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FRANZ_JOSEF_LAND-_NEAR_CAPE_FLORA_%2819001494964%29.jpg",
+   "autor": "Christopher Michel",
+   "licenca": "CC BY 2.0",
+   "original": [
+    7360,
+    4912
+   ],
+   "chave": "FRANZ_JOSEF_LAND-_NEAR_CAPE_FLORA__19001494964_-b1afb42b",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/FRANZ_JOSEF_LAND-_NEAR_CAPE_FLORA__19001494964_-b1afb42b-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "75% 60%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Perto do cabo Flora, na Terra de Francisco José.",
+    "en-GB": "Near Cape Flora, Franz Josef Land.",
+    "es": "Cerca del cabo Flora, en la Tierra de Francisco José.",
+    "fr": "Près du cap Flora, dans l’archipel François-Joseph."
+   },
+   "alt": {
+    "pt-BR": "Montanha escura com faixas de neve e topo coberto por nuvem, refletida num mar parado",
+    "en-GB": "Dark mountain with streaks of snow and its top in cloud, reflected in a still sea",
+    "es": "Montaña oscura con franjas de nieve y la cima cubierta por una nube, reflejada en un mar quieto",
+    "fr": "Montagne sombre striée de neige, au sommet pris dans les nuages, reflétée dans une mer immobile"
+   },
+   "credito": {
+    "pt-BR": "Foto: Christopher Michel, CC BY 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Christopher Michel, CC BY 2.0, via Wikimedia Commons.",
+    "es": "Foto: Christopher Michel, CC BY 2.0, via Wikimedia Commons.",
+    "fr": "Photo : Christopher Michel, CC BY 2.0, via Wikimedia Commons."
+   },
+   "porque": "Lugar sem morador, mar vazio. Muito bonita.",
+   "conferir": "É a capa do guia. O AVISO russia deve ficar perto."
+  },
+  {
+   "n": 13,
+   "capitulo": "4",
+   "uso": "apoio",
+   "lugar": "Delta do Lena",
+   "arquivo": "File:Lena River Delta - Landsat 2000.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg",
+   "autor": "NASA, Landsat",
+   "licenca": "domínio público",
+   "original": [
+    3100,
+    3100
+   ],
+   "chave": "Lena_River_Delta_-_Landsat_2000-175cd0c3",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Lena_River_Delta_-_Landsat_2000-175cd0c3-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "50% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "O delta do rio Lena numa imagem de satélite de 2000. As cores são falsas: ajudam a separar a água, as plantas e a areia.",
+    "en-GB": "The Lena Delta in a satellite image from 2000. The colours are false: they help tell water, plants and sand apart.",
+    "es": "El delta del río Lena en una imagen de satélite de 2000. Los colores son falsos: ayudan a distinguir el agua, las plantas y la arena.",
+    "fr": "Le delta de la Léna sur une image satellite de 2000. Les couleurs sont fausses : elles aident à distinguer l’eau, les plantes et le sable."
+   },
+   "alt": {
+    "pt-BR": "Delta em leque visto do espaço, com centenas de braços de rio, em verde, roxo e azul",
+    "en-GB": "Fan-shaped delta seen from space, with hundreds of channels, in green, purple and blue",
+    "es": "Delta en abanico visto desde el espacio, con cientos de brazos de río, en verde, morado y azul",
+    "fr": "Delta en éventail vu de l’espace, avec des centaines de bras, en vert, violet et bleu"
+   },
+   "credito": {
+    "pt-BR": "Imagem: NASA, Landsat, domínio público, via Wikimedia Commons.",
+    "en-GB": "Image: NASA, Landsat, public domain, via Wikimedia Commons.",
+    "es": "Imagen: NASA, Landsat, dominio público, via Wikimedia Commons.",
+    "fr": "Image : NASA, Landsat, domaine public, via Wikimedia Commons."
+   },
+   "porque": "A imagem mais marcante do lote, para a história do mamute.",
+   "conferir": "Já no guia do Lena. É quadrada."
+  },
+  {
+   "n": 14,
+   "capitulo": "4",
+   "uso": "reserva",
+   "lugar": "Perto de Oymyakon",
+   "arquivo": "File:After sunset ... near Oymyakon in Yakutia .. - Flickr - Maarten Takens.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:After_sunset_..._near_Oymyakon_in_Yakutia_.._-_Flickr_-_Maarten_Takens.jpg",
+   "autor": "Maarten Takens",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    1500,
+    990
+   ],
+   "chave": "After_sunset_____near_Oymyakon_in_Yakutia____-_Flickr_-_Maar-d67c3d25",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/After_sunset_____near_Oymyakon_in_Yakutia____-_Flickr_-_Maar-d67c3d25-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "55% 40%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Um vale perto de Oymyakon, depois do pôr do sol.",
+    "en-GB": "A valley near Oymyakon after sunset.",
+    "es": "Un valle cerca de Oymyakon, después de la puesta del sol.",
+    "fr": "Une vallée près d’Oïmiakon, après le coucher du soleil."
+   },
+   "alt": {
+    "pt-BR": "Vale coberto por névoa gelada e azul, com montanhas nevadas e céu rosado ao fundo",
+    "en-GB": "Valley filled with blue freezing mist, with snowy mountains and a pink sky behind",
+    "es": "Valle cubierto de niebla helada y azul, con montañas nevadas y cielo rosado al fondo",
+    "fr": "Vallée noyée dans une brume glacée et bleue, avec des montagnes enneigées et un ciel rosé"
+   },
+   "credito": {
+    "pt-BR": "Foto: Maarten Takens, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Maarten Takens, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: Maarten Takens, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : Maarten Takens, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "O frio em cor, sem gente. Nova no site.",
+   "conferir": "Só 1500 px de largura: boa para apoio, curta para abertura."
+  },
+  {
+   "n": 15,
+   "capitulo": "5",
+   "uso": "principal",
+   "lugar": "Polo Norte geográfico",
+   "arquivo": "File:North Pole, Arctic Ocean, sea ice 04.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:North_Pole%2C_Arctic_Ocean%2C_sea_ice_04.jpg",
+   "autor": "Lorenz King (Matti&Keti)",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    null,
+    null
+   ],
+   "chave": "North_Pole__Arctic_Ocean__sea_ice_04-7c3ab8db",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/North_Pole__Arctic_Ocean__sea_ice_04-7c3ab8db-1600.webp",
+   "ja_no_repo": true,
+   "posicao": "70% 40%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "O mar congelado no Polo Norte geográfico, em abril de 1990. O polo de inacessibilidade é outro ponto deste mesmo oceano.",
+    "en-GB": "The frozen sea at the geographic North Pole, April 1990. The pole of inaccessibility is another point in this same ocean.",
+    "es": "El mar helado en el Polo Norte geográfico, en abril de 1990. El polo de inaccesibilidad es otro punto de este mismo océano.",
+    "fr": "La mer gelée au pôle Nord géographique, en avril 1990. Le pôle d’inaccessibilité est un autre point de ce même océan."
+   },
+   "alt": {
+    "pt-BR": "Blocos de gelo levantados pela pressão até o horizonte, com uma barraca escura e uma pessoa minúsculas à direita",
+    "en-GB": "Ice blocks pushed up by pressure as far as the horizon, with a tiny dark tent and a tiny figure on the right",
+    "es": "Bloques de hielo levantados por la presión hasta el horizonte, con una tienda oscura y una persona diminutas a la derecha",
+    "fr": "Blocs de glace soulevés par la pression jusqu’à l’horizon, avec une tente sombre et une silhouette minuscules à droite"
+   },
+   "credito": {
+    "pt-BR": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "Mostra o gelo que barra quem vai a pé, com uma barraca que dá a escala.",
+   "conferir": "Já no site (Plaisted e Herbert). Manter a barraca, à direita, no corte. Se vier o busto de Lenin, ele abre o capítulo e esta vira apoio. Conferir o tamanho do original."
+  },
+  {
+   "n": 16,
+   "capitulo": "5",
+   "uso": "apoio",
+   "lugar": "Cabo Columbia, Canadá",
+   "arquivo": "File:90 sea-ice pressure ridge, detail, Cape Columbia.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:90_sea-ice_pressure_ridge%2C_detail%2C_Cape_Columbia.jpg",
+   "autor": "Lorenz King (Matti&Keti)",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    3298,
+    2215
+   ],
+   "chave": "90_sea-ice_pressure_ridge__detail__Cape_Columbia-74e56f26",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/90_sea-ice_pressure_ridge__detail__Cape_Columbia-74e56f26-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "62% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Uma crista de gelo no cabo Columbia, no norte do Canadá, em abril de 1990. As pessoas dão o tamanho.",
+    "en-GB": "A pressure ridge at Cape Columbia, northern Canada, in April 1990. The people give the scale.",
+    "es": "Una cresta de hielo en el cabo Columbia, en el norte de Canadá, en abril de 1990. Las personas dan la escala.",
+    "fr": "Une crête de glace au cap Columbia, dans le nord du Canada, en avril 1990. Les personnes donnent l’échelle."
+   },
+   "alt": {
+    "pt-BR": "Parede de blocos de gelo muito mais alta que uma pessoa parada no meio, sob céu escuro",
+    "en-GB": "Wall of ice blocks far taller than a person standing in the middle, under a dark sky",
+    "es": "Pared de bloques de hielo mucho más alta que una persona parada en el medio, bajo un cielo oscuro",
+    "fr": "Paroi de blocs de glace bien plus haute qu’une personne debout au milieu, sous un ciel sombre"
+   },
+   "credito": {
+    "pt-BR": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "Explica o bloco que se mexe e o trenó que cai, na história de Mike O'Shea.",
+   "conferir": "Não é foto da expedição dele: a legenda não pode sugerir isso."
+  },
+  {
+   "n": 17,
+   "capitulo": "5",
+   "uso": "reserva",
+   "lugar": "Polo Norte",
+   "arquivo": "File:North Pole, Arctic Ocean, sea ice 03.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:North_Pole%2C_Arctic_Ocean%2C_sea_ice_03.jpg",
+   "autor": "Lorenz King (Matti&Keti)",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    3259,
+    2136
+   ],
+   "chave": "North_Pole__Arctic_Ocean__sea_ice_03-7c8fd0dc",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/North_Pole__Arctic_Ocean__sea_ice_03-7c8fd0dc-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "65% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Cristas de gelo no Polo Norte geográfico, em 17 de abril de 1990.",
+    "en-GB": "Pressure ridges at the geographic North Pole, 17 April 1990.",
+    "es": "Crestas de hielo en el Polo Norte geográfico, el 17 de abril de 1990.",
+    "fr": "Crêtes de glace au pôle Nord géographique, le 17 avril 1990."
+   },
+   "alt": {
+    "pt-BR": "Blocos de gelo claros e irregulares sobre a neve, com o horizonte plano ao fundo",
+    "en-GB": "Pale, jagged ice blocks on the snow, with a flat horizon behind",
+    "es": "Bloques de hielo claros e irregulares sobre la nieve, con el horizonte plano al fondo",
+    "fr": "Blocs de glace clairs et irréguliers sur la neige, avec un horizon plat au fond"
+   },
+   "credito": {
+    "pt-BR": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Lorenz King (Matti&Keti), CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "Mesma série, sem gente. Entra se a principal cansar por já estar no site.",
+   "conferir": "Nada em especial."
+  },
+  {
+   "n": 18,
+   "capitulo": "7",
+   "uso": "principal",
+   "lugar": "Ushuaia, Les Éclaireurs",
+   "arquivo": "File:El Faro \"Les Eclaireurs\" (3529699628).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:El_Faro_%22Les_Eclaireurs%22_%283529699628%29.jpg",
+   "autor": "Leonora (Ellie) Enking",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    1722,
+    1139
+   ],
+   "chave": "El_Faro__Les_Eclaireurs___3529699628_-c8831518",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/El_Faro__Les_Eclaireurs___3529699628_-c8831518-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "55% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "O farol Les Éclaireurs, no Canal Beagle. Não é o de Júlio Verne.",
+    "en-GB": "Les Éclaireurs lighthouse in the Beagle Channel. It is not the one in Jules Verne’s book.",
+    "es": "El faro Les Éclaireurs, en el canal Beagle. No es el de Julio Verne.",
+    "fr": "Le phare Les Éclaireurs, dans le canal Beagle. Ce n’est pas celui de Jules Verne."
+   },
+   "alt": {
+    "pt-BR": "Farol com faixas escuras e branca sobre uma ilhota, em contraluz, com nuvens baixas e montanhas atrás",
+    "en-GB": "Lighthouse with dark and white bands on an islet, backlit, with low cloud and mountains behind",
+    "es": "Faro con franjas oscuras y blanca sobre un islote, a contraluz, con nubes bajas y montañas detrás",
+    "fr": "Phare à bandes sombres et blanche sur un îlot, à contre-jour, avec des nuages bas et des montagnes derrière"
+   },
+   "credito": {
+    "pt-BR": "Foto: Leonora (Ellie) Enking, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Leonora (Ellie) Enking, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: Leonora (Ellie) Enking, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : Leonora (Ellie) Enking, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "É o farol que engana, tema do capítulo, e a foto tem clima.",
+   "conferir": "1722 px: justa para a abertura. Em contraluz: ver se o vermelho das faixas aparece no arquivo grande."
+  },
+  {
+   "n": 19,
+   "capitulo": "7",
+   "uso": "apoio",
+   "lugar": "Ilha dos Estados (farol)",
+   "arquivo": "File:Farodelfindelmundo-2022-lethalcrysis.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Farodelfindelmundo-2022-lethalcrysis.jpg",
+   "autor": "Lethal Crysis",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    3000,
+    3000
+   ],
+   "chave": "Farodelfindelmundo-2022-lethalcrysis-b1dfcc4b",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Farodelfindelmundo-2022-lethalcrysis-b1dfcc4b-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "45% 60%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "A réplica do farol de San Juan de Salvamento, na Ilha dos Estados, em 2022.",
+    "en-GB": "The replica of the San Juan de Salvamento lighthouse, Isla de los Estados, in 2022.",
+    "es": "La réplica del faro de San Juan de Salvamento, en la Isla de los Estados, en 2022.",
+    "fr": "La réplique du phare de San Juan de Salvamento, sur l’île des États, en 2022."
+   },
+   "alt": {
+    "pt-BR": "Casa baixa de madeira branca, de vários lados, com telhado cinza e um globo de metal no alto, atrás de capim",
+    "en-GB": "Low white wooden building with many sides, a grey roof and a metal globe on top, behind tall grass",
+    "es": "Casa baja de madera blanca, de varios lados, con techo gris y un globo de metal en lo alto, detrás de pastos",
+    "fr": "Maison basse en bois blanc à plusieurs pans, au toit gris surmonté d’un globe de métal, derrière de hautes herbes"
+   },
+   "credito": {
+    "pt-BR": "Foto: Lethal Crysis, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Lethal Crysis, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Lethal Crysis, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Lethal Crysis, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "É o farol do fim do mundo de verdade, e quase ninguém o viu.",
+   "conferir": "CONFERIR o lugar na página: a descrição fala da Ilha dos Estados, mas há outra réplica no museu de Ushuaia (telhado vermelho, com prédios em volta; esta não parece ser aquela). Ler a placa no arquivo grande."
+  },
+  {
+   "n": 20,
+   "capitulo": "7",
+   "uso": "apoio",
+   "lugar": "Knivskjellodden, Noruega",
+   "arquivo": "File:Knivskjellodden 2021, DJI 0167-2.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Knivskjellodden_2021%2C_DJI_0167-2.jpg",
+   "autor": "Clementp.fr",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    2048,
+    1534
+   ],
+   "chave": "Knivskjellodden_2021__DJI_0167-2-ae11c3b5",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Knivskjellodden_2021__DJI_0167-2-ae11c3b5-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "50% 50%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Knivskjellodden, a ponta que passa do Cabo Norte e aonde só se chega a pé.",
+    "en-GB": "Knivskjellodden, the point that reaches further north than the North Cape and can only be reached on foot.",
+    "es": "Knivskjellodden, la punta que llega más al norte que el Cabo Norte y a la que solo se llega a pie.",
+    "fr": "Knivskjellodden, la pointe qui s’avance plus au nord que le cap Nord et que l’on n’atteint qu’à pied."
+   },
+   "alt": {
+    "pt-BR": "Ponta de rocha avermelhada vista do alto, entrando no mar escuro, com espuma em volta",
+    "en-GB": "Reddish rocky point seen from above, running into a dark sea edged with foam",
+    "es": "Punta de roca rojiza vista desde lo alto, que entra en el mar oscuro, con espuma alrededor",
+    "fr": "Pointe de roche rougeâtre vue d’en haut, avançant dans une mer sombre bordée d’écume"
+   },
+   "credito": {
+    "pt-BR": "Foto: Clementp.fr, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Clementp.fr, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: Clementp.fr, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : Clementp.fr, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "A foto mais forte do capítulo. O fim da Europa visto do alto. Serve de reserva para a capa.",
+   "conferir": "Foto de drone de 2021. Conferir na página se há aviso de edição pesada."
+  },
+  {
+   "n": 21,
+   "capitulo": "7",
+   "uso": "reserva",
+   "lugar": "Puerto Williams",
+   "arquivo": "File:00 124 2490 Puerto Williams - Südamerika (Feuerland - Tierra del Fuego).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:00_124_2490_Puerto_Williams_-_S%C3%BCdamerika_%28Feuerland_-_Tierra_del_Fuego%29.jpg",
+   "autor": "W. Bulach",
+   "licenca": "CC BY-SA 4.0",
+   "original": [
+    2168,
+    1440
+   ],
+   "chave": "00_124_2490_Puerto_Williams_-_S_damerika__Feuerland_-_Tierra-d7508b2e",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/00_124_2490_Puerto_Williams_-_S_damerika__Feuerland_-_Tierra-d7508b2e-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "45% 60%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Puerto Williams, no Chile, com os Dientes de Navarino ao fundo.",
+    "en-GB": "Puerto Williams, Chile, with the Dientes de Navarino behind.",
+    "es": "Puerto Williams, en Chile, con los Dientes de Navarino al fondo.",
+    "fr": "Puerto Williams, au Chili, avec les Dientes de Navarino en arrière-plan."
+   },
+   "alt": {
+    "pt-BR": "Casas e um cais à beira da água, com montanhas pontudas e nevadas atrás",
+    "en-GB": "Houses and a jetty by the water, with jagged snowy mountains behind",
+    "es": "Casas y un muelle a la orilla del agua, con montañas puntiagudas y nevadas detrás",
+    "fr": "Maisons et quai au bord de l’eau, avec des montagnes pointues et enneigées derrière"
+   },
+   "credito": {
+    "pt-BR": "Foto: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons.",
+    "en-GB": "Photo: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons.",
+    "es": "Foto: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons.",
+    "fr": "Photo : W. Bulach, CC BY-SA 4.0, via Wikimedia Commons."
+   },
+   "porque": "A rival de Ushuaia, com a serra ao fundo. É a primeira reserva a subir, se couber mais uma.",
+   "conferir": "O nome Dientes de Navarino é leitura nossa da foto: confirmar."
+  },
+  {
+   "n": 22,
+   "capitulo": "8",
+   "uso": "principal",
+   "lugar": "St. Kilda, Village Bay",
+   "arquivo": "File:St Kilda - Hirta - panorama of Dùn and Village Bay (52093829772).jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:St_Kilda_-_Hirta_-_panorama_of_D%C3%B9n_and_Village_Bay_%2852093829772%29.jpg",
+   "autor": "Chris Lloyd",
+   "licenca": "CC BY 2.0",
+   "original": [
+    13624,
+    3456
+   ],
+   "chave": "fim-do-mundo-st-kilda-baia",
+   "recorte": "0,0,0.45,1",
+   "larguras": [
+    960,
+    1600
+   ],
+   "src": "v1/leves-h/fim-do-mundo-st-kilda-baia-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "55% 45%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "Village Bay, em Hirta, a baía onde ficava a vila de St. Kilda, em 2022.",
+    "en-GB": "Village Bay on Hirta, the bay where the village of St Kilda stood, in 2022.",
+    "es": "Village Bay, en Hirta, la bahía donde estaba el pueblo de St. Kilda, en 2022.",
+    "fr": "Village Bay, à Hirta, la baie où se trouvait le village de St Kilda, en 2022."
+   },
+   "alt": {
+    "pt-BR": "Encosta verde e vazia que desce até uma baía azul, com um morro arredondado atrás e um navio parado",
+    "en-GB": "Empty green slope running down to a blue bay, with a rounded hill behind and a ship at anchor",
+    "es": "Ladera verde y vacía que baja hasta una bahía azul, con un cerro redondeado detrás y un barco detenido",
+    "fr": "Pente verte et vide descendant vers une baie bleue, avec une colline arrondie derrière et un navire à l’arrêt"
+   },
+   "credito": {
+    "pt-BR": "Foto: Chris Lloyd, CC BY 2.0, via Wikimedia Commons. Imagem recortada.",
+    "en-GB": "Photo: Chris Lloyd, CC BY 2.0, via Wikimedia Commons. Image cropped.",
+    "es": "Foto: Chris Lloyd, CC BY 2.0, via Wikimedia Commons. Imagen recortada.",
+    "fr": "Photo : Chris Lloyd, CC BY 2.0, via Wikimedia Commons. Image recadrée."
+   },
+   "porque": "A encosta sem ninguém e o navio ao largo contam o capítulo. O original é um panorama de 4 por 1: por isso o recorte da esquerda, com 6.131 px.",
+   "conferir": "A rua de casas vazias não aparece. Se ela vier na nova busca, passa a principal. As construções claras na praia devem ser da base: não chamar de vila antiga."
+  },
+  {
+   "n": 23,
+   "capitulo": "8",
+   "uso": "reserva",
+   "lugar": "St. Kilda, Hirta",
+   "arquivo": "File:St Kilda - Hirta - Coastline east of Village Bay - geograph.org.uk - 6892289.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:St_Kilda_-_Hirta_-_Coastline_east_of_Village_Bay_-_geograph.org.uk_-_6892289.jpg",
+   "autor": "Rob Farrow",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    2480,
+    2616
+   ],
+   "chave": "St_Kilda_-_Hirta_-_Coastline_east_of_Village_Bay_-_geograph_-7b9532f8",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/St_Kilda_-_Hirta_-_Coastline_east_of_Village_Bay_-_geograph_-7b9532f8-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "40% 60%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "A costa de Hirta a leste de Village Bay, em St. Kilda.",
+    "en-GB": "The coast of Hirta east of Village Bay, St Kilda.",
+    "es": "La costa de Hirta al este de Village Bay, en St. Kilda.",
+    "fr": "La côte de Hirta à l’est de Village Bay, à St Kilda."
+   },
+   "alt": {
+    "pt-BR": "Encostas altas e verdes salpicadas de pequenas construções de pedra, acima de rochas escuras e do mar",
+    "en-GB": "High green slopes dotted with small stone structures, above dark rocks and the sea",
+    "es": "Laderas altas y verdes salpicadas de pequeñas construcciones de piedra, sobre rocas oscuras y el mar",
+    "fr": "Hautes pentes vertes parsemées de petites constructions de pierre, au-dessus de rochers sombres et de la mer"
+   },
+   "credito": {
+    "pt-BR": "Foto: Rob Farrow, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: Rob Farrow, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: Rob Farrow, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : Rob Farrow, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "Os pontos na encosta parecem ser os cleits, as cabanas de pedra do texto.",
+   "conferir": "Quase quadrada. Ver no arquivo grande se os pontos são mesmo cleits (e não ovelhas)."
+  },
+  {
+   "n": 24,
+   "capitulo": "Onde ficava o fim do mundo",
+   "uso": "principal",
+   "lugar": "Mapa-múndi de Hereford",
+   "arquivo": "File:Hereford-Karte.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hereford-Karte.jpg",
+   "autor": "autor desconhecido, Catedral de Hereford",
+   "licenca": "domínio público",
+   "original": [
+    4606,
+    5355
+   ],
+   "chave": "Hereford-Karte-e525cd7",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Hereford-Karte-e525cd7-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "50% 50%",
+   "ajuste": "contain",
+   "legenda": {
+    "pt-BR": "O mapa-múndi de Hereford, na Inglaterra, de cerca de 1300. Jerusalém está no centro, e o oceano dá a volta na borda.",
+    "en-GB": "The Hereford Mappa Mundi, England, c. 1300. Jerusalem is at the centre and the ocean runs around the edge.",
+    "es": "El mapamundi de Hereford, en Inglaterra, de hacia 1300. Jerusalén está en el centro y el océano rodea el borde.",
+    "fr": "La mappemonde de Hereford, en Angleterre, vers 1300. Jérusalem est au centre et l’océan fait le tour du bord."
+   },
+   "alt": {
+    "pt-BR": "Mapa medieval redondo desenhado em pergaminho escuro, com a ponta de cima em triângulo e um anel de mar em volta das terras",
+    "en-GB": "Round medieval map drawn on dark parchment with a triangular top, and a ring of sea around the lands",
+    "es": "Mapa medieval redondo dibujado en pergamino oscuro, con la parte superior en triángulo y un anillo de mar alrededor de las tierras",
+    "fr": "Carte médiévale ronde dessinée sur un parchemin sombre à la pointe triangulaire, avec un anneau de mer autour des terres"
+   },
+   "credito": {
+    "pt-BR": "Imagem: autor desconhecido, Catedral de Hereford, domínio público, via Wikimedia Commons.",
+    "en-GB": "Image: autor desconhecido, Catedral de Hereford, public domain, via Wikimedia Commons.",
+    "es": "Imagen: autor desconhecido, Catedral de Hereford, dominio público, via Wikimedia Commons.",
+    "fr": "Image : autor desconhecido, Catedral de Hereford, domaine public, via Wikimedia Commons."
+   },
+   "porque": "O fim do mundo como borda, no próprio desenho.",
+   "conferir": "Mostrar inteira (object-fit: contain, fundo escuro); não cortar. Em pé: melhor ao lado do infográfico 9. Data e autoria: confirmar na página."
+  },
+  {
+   "n": 25,
+   "capitulo": "Onde ficava o fim do mundo",
+   "uso": "reserva",
+   "lugar": "Globo Hunt-Lenox",
+   "arquivo": "File:Hunt-Lenox globe - Full view of globe with stand in color - cropped.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hunt-Lenox_globe_-_Full_view_of_globe_with_stand_in_color_-_cropped.jpg",
+   "autor": "autor desconhecido, Biblioteca Pública de Nova York",
+   "licenca": "CC0",
+   "original": [
+    3016,
+    4538
+   ],
+   "chave": "Hunt-Lenox_globe_-_Full_view_of_globe_with_stand_in_color_-_-b5cc2f50",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Hunt-Lenox_globe_-_Full_view_of_globe_with_stand_in_color_-_-b5cc2f50-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "50% 45%",
+   "ajuste": "contain",
+   "legenda": {
+    "pt-BR": "O globo Hunt-Lenox, de cobre, feito por volta de 1510.",
+    "en-GB": "The Hunt–Lenox Globe, made of copper around 1510.",
+    "es": "El globo Hunt-Lenox, de cobre, hecho hacia 1510.",
+    "fr": "Le globe Hunt-Lenox, en cuivre, fabriqué vers 1510."
+   },
+   "alt": {
+    "pt-BR": "Pequeno globo de cobre gravado, sobre um suporte de várias colunas, em fundo claro",
+    "en-GB": "Small engraved copper globe on a stand with several columns, against a pale background",
+    "es": "Pequeño globo de cobre grabado, sobre un soporte de varias columnas, en fondo claro",
+    "fr": "Petit globe de cuivre gravé, sur un support à plusieurs colonnes, sur fond clair"
+   },
+   "credito": {
+    "pt-BR": "Foto: autor desconhecido, Biblioteca Pública de Nova York, CC0, via Wikimedia Commons.",
+    "en-GB": "Photo: autor desconhecido, Biblioteca Pública de Nova York, CC0, via Wikimedia Commons.",
+    "es": "Foto: autor desconhecido, Biblioteca Pública de Nova York, CC0, via Wikimedia Commons.",
+    "fr": "Photo : autor desconhecido, Biblioteca Pública de Nova York, CC0, via Wikimedia Commons."
+   },
+   "porque": "Objeto bonito, para o caso de a linha do tempo citar o globo.",
+   "conferir": "Em pé: mostrar inteiro."
+  },
+  {
+   "n": 26,
+   "capitulo": "Quem mora lá",
+   "uso": "principal",
+   "lugar": "Tristão da Cunha, a vila",
+   "arquivo": "File:Edinburgh of the Seven Seas 01.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Edinburgh_of_the_Seven_Seas_01.jpg",
+   "autor": "michael clarke stuff",
+   "licenca": "CC BY-SA 2.0",
+   "original": [
+    2560,
+    1920
+   ],
+   "chave": "Edinburgh_of_the_Seven_Seas_01-92da2e9b",
+   "larguras": [
+    800,
+    1600
+   ],
+   "src": "v1/leves-h/Edinburgh_of_the_Seven_Seas_01-92da2e9b-1600.webp",
+   "ja_no_repo": false,
+   "posicao": "50% 40%",
+   "ajuste": "cover",
+   "legenda": {
+    "pt-BR": "As casas de Edinburgh of the Seven Seas, em Tristão da Cunha. Na frente, um campo de rocha escura.",
+    "en-GB": "The houses of Edinburgh of the Seven Seas, Tristan da Cunha. In front, a field of dark rock.",
+    "es": "Las casas de Edinburgh of the Seven Seas, en Tristán de Acuña. Delante, un campo de roca oscura.",
+    "fr": "Les maisons d’Edinburgh of the Seven Seas, à Tristan da Cunha. Devant, un champ de roche sombre."
+   },
+   "alt": {
+    "pt-BR": "Casas brancas com telhados vermelhos e verdes numa encosta de capim, atrás de uma faixa de rocha escura",
+    "en-GB": "White houses with red and green roofs on a grassy slope, behind a band of dark rock",
+    "es": "Casas blancas con techos rojos y verdes en una ladera de hierba, detrás de una franja de roca oscura",
+    "fr": "Maisons blanches aux toits rouges et verts sur une pente herbeuse, derrière une bande de roche sombre"
+   },
+   "credito": {
+    "pt-BR": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "en-GB": "Photo: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "es": "Foto: michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons.",
+    "fr": "Photo : michael clarke stuff, CC BY-SA 2.0, via Wikimedia Commons."
+   },
+   "porque": "Fecha o círculo: a capa mostra a vila de longe, e o fim chega perto das casas.",
+   "conferir": "A rocha escura parece ser a lava de 1961; só dizer isso na legenda depois de confirmar. A foto pedida (campos de batata) não veio: se vier, é ela."
+  }
+ ]
+}
