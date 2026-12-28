@@ -1,5 +1,5 @@
 # "A morte mais perto do céu" (grande reportagem). Pauta em construção com o Alberto
-Pedido em 28/12/2026, 12h37. Título dele: "A Morte Mais Próxima do Céu" ou "A Morte Mais Perto do Céu". Foco: alta montanha; entram também montanhas mais baixas e "fáceis"; todos os tipos de morte (hipotermia, queda etc.).
+Pedido em 28/12/2026, 12h37. **Título fechado (28/12, 12h50): "A Morte Mais Perto do Céu".** Foco: alta montanha; entram também montanhas mais baixas e "fáceis"; todos os tipos de morte (hipotermia, queda etc.).
 **Tese sugerida:** a montanha raramente mata no lugar e do jeito que a gente imagina. Mata na descida, na montanha comum, e mata quem trabalha nela.
 ## Capítulos sugeridos
 1. Llullaillaco, 6.700 m: a morte mais antiga perto do céu (crianças incas; comunidades pedem a volta dos corpos). Contraponto: Ötzi (/accidental-discoveries/otzi-iceman).
@@ -9,7 +9,7 @@ Pedido em 28/12/2026, 12h37. Título dele: "A Morte Mais Próxima do Céu" ou "A
 5. Nem a mais alta, nem a mais famosa: Annapurna x Everest x K2; por que "taxa de morte" engana (mortes por cume, por escalador, por ano).
 6. As montanhas "fáceis": Monte Branco, Matterhorn, Mount Washington, Hakkōda 1902 (199 mortos), Serra Fina e Pico Paraná (levantar casos e dados de resgate).
 7. Quem carrega a montanha: sherpas e carregadores; 2014; seguro e família.
-8. Os brasileiros: Mozart Catão, Alexandre Oliveira e Othon Leonardos (Aconcágua, 3/2/1998); Vitor Negrete (Everest, 2006); Bernardo Collares (Fitz Roy, 2011); Edson Vandeira e Rodrigo Raineri (2025). Confirmar cada um, com as famílias.
+8. Os brasileiros: Mozart Catão, Alexandre Oliveira e Othon Leonardos (Aconcágua, 3/2/1998); Vitor Negrete (Everest, 2006); Bernardo Collares (Fitz Roy, 2011); Leandro Iannotta, o "Mr. Bean" (mineiro; Lagoa Santa, segundo o Alberto, conferir), e Fabrício Amaral (capixaba, professor do Ifes, 42 anos), vistos pela última vez em 18/1/2019 na via Franco-Argentina do Fitz Roy, buscas encerradas (bemparana.com.br, agazeta.com.br, planetmountain.com 27/1/2019). O Alberto não conhece as famílias: chegar pela CBME e pela Femerj; Edson Vandeira e Rodrigo Raineri (2025). Confirmar cada um, com as famílias.
 9. Ficar lá em cima: corpos que não descem, o gelo que devolve, quem busca, o que cada povo pensa.
 10. Por que ir mesmo assim; e o que salva vidas (hora de virar, clima, seguro, avisar rota).
 ## Regras
