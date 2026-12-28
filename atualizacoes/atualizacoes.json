@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T23:21:44Z",
+ "at": "2026-12-28T00:39:20Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-27": 71,
+  "2026-12-27": 92,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -20,6 +20,174 @@
   "2026-12-14": 34
  },
  "itens": [
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Faxian",
+   "link": "https://was-mirror.webflow.io/explorers/faxian",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ibn Fadlan",
+   "link": "https://was-mirror.webflow.io/explorers/ibn-fadlan",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ibn Jubayr",
+   "link": "https://was-mirror.webflow.io/explorers/ibn-jubayr",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Enrique de Malaca",
+   "link": "https://was-mirror.webflow.io/explorers/enrique-of-malacca",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Isabel Barreto",
+   "link": "https://was-mirror.webflow.io/explorers/isabel-barreto",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nobu Shirase",
+   "link": "https://was-mirror.webflow.io/explorers/nobu-shirase",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Naomi Uemura",
+   "link": "https://was-mirror.webflow.io/explorers/naomi-uemura",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Teresa da Baviera",
+   "link": "https://was-mirror.webflow.io/explorers/therese-of-bavaria",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "João Ribeiro de Barros",
+   "link": "https://was-mirror.webflow.io/explorers/joao-ribeiro-de-barros",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Aida de Acosta",
+   "link": "https://was-mirror.webflow.io/explorers/aida-de-acosta",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Tom Crean",
+   "link": "https://was-mirror.webflow.io/explorers/tom-crean",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Octavie Coudreau",
+   "link": "https://was-mirror.webflow.io/explorers/octavie-coudreau",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Curt Nimuendajú",
+   "link": "https://was-mirror.webflow.io/explorers/curt-nimuendaju",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Manuel Urbano da Encarnação",
+   "link": "https://was-mirror.webflow.io/explorers/manuel-urbano-da-encarnacao",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Luiz Thomaz Reis",
+   "link": "https://was-mirror.webflow.io/explorers/luiz-thomaz-reis",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Felipe Guaman Poma de Ayala",
+   "link": "https://was-mirror.webflow.io/explorers/felipe-guaman-poma-de-ayala",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Amir Mehdi",
+   "link": "https://was-mirror.webflow.io/explorers/amir-mehdi",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Agustín Lizárraga",
+   "link": "https://was-mirror.webflow.io/explorers/agustin-lizarraga",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maria Reiche",
+   "link": "https://was-mirror.webflow.io/explorers/maria-reiche",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Katia Krafft",
+   "link": "https://was-mirror.webflow.io/explorers/katia-krafft",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maurice Krafft",
+   "link": "https://was-mirror.webflow.io/explorers/maurice-krafft",
+   "publicado": false
+  },
   {
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
@@ -170,174 +338,6 @@
    "secao": "Encontros",
    "titulo": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
    "link": "https://was-mirror.webflow.io/encounters/bar-sauma-edward-gascony",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "A canoa seguiu viagem sem o velho Yumbe",
-   "link": "https://was-mirror.webflow.io/encounters/columbus-yumbe-trading-canoe-guanaja",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Três navios iam para o Brasil",
-   "link": "https://was-mirror.webflow.io/encounters/vespucci-cabral-ships-dakar-1501",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Tocaram trombeta dos dois lados e ninguém se entendeu",
-   "link": "https://was-mirror.webflow.io/encounters/tasman-ngati-tumatakokiri-mohua",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "A flecha ficou presa no couro",
-   "link": "https://was-mirror.webflow.io/encounters/rondon-nambikwara-juruena",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Um veio pelo mar, o outro por terra",
-   "link": "https://was-mirror.webflow.io/encounters/mackenzie-vancouver-dean-channel",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Dois impérios chegaram à mesma baía na mesma semana",
-   "link": "https://was-mirror.webflow.io/encounters/la-perouse-first-fleet-kamay",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "O navio voltou",
-   "link": "https://was-mirror.webflow.io/encounters/orundellico-fitzroy-darwin-wulaia",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Os velhos diziam que os brancos matavam",
-   "link": "https://was-mirror.webflow.io/encounters/panara-villas-boas-1973",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Na casa de neve, o novato era Hall",
-   "link": "https://was-mirror.webflow.io/encounters/taqulittuq-ipiirvik-hall-baffin-1861",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Verne duvidou",
-   "link": "https://was-mirror.webflow.io/encounters/jules-honorine-verne-nellie-bly-amiens",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "No segundo exílio, ele recebeu uma francesa",
-   "link": "https://was-mirror.webflow.io/encounters/david-neel-dalai-lama-kalimpong-1912",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Duas Marys conversaram até tarde em Okoyong",
-   "link": "https://was-mirror.webflow.io/encounters/mary-kingsley-mary-slessor-okoyong-1895",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Dois amadores, um explorador e dois colchões de ar",
-   "link": "https://was-mirror.webflow.io/encounters/newby-carless-thesiger-panjshir-1956",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Reportagens",
-   "titulo": "Onde é o fim do mundo?",
-   "link": "https://was-mirror.webflow.io/world/where-is-the-end-of-the-world",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Histórias",
-   "titulo": "As Aparências Enganam",
-   "link": "https://was-mirror.webflow.io/historias/escoltado-no-iemen",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Terra de Francisco José",
-   "link": "https://was-mirror.webflow.io/destinations/franz-josef-land",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Manpupuner",
-   "link": "https://was-mirror.webflow.io/destinations/manpupuner",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Península de Yamal",
-   "link": "https://was-mirror.webflow.io/destinations/yamal-peninsula",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Delta do Lena",
-   "link": "https://was-mirror.webflow.io/destinations/lena-delta",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Cratera de Batagaika",
-   "link": "https://was-mirror.webflow.io/destinations/batagaika-crater",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Oymyakon",
-   "link": "https://was-mirror.webflow.io/destinations/oymyakon",
    "publicado": false
   }
  ]
