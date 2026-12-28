@@ -38,6 +38,7 @@ export class Cofre extends DurableObject {
     if (!this.um("SELECT 1 x FROM pragma_table_info('pessoa') WHERE name='trava'")) this.sql.exec('ALTER TABLE pessoa ADD COLUMN trava INT DEFAULT 0'); // 27/12/2026: envio bloqueado, pessoa por pessoa
     // 28/12/2026: conselhos. g = sigla do conselho ('' = Gratidão); o PDF assinado e a imagem de prévia ficam em tabelas próprias
     if (!this.um("SELECT 1 x FROM pragma_table_info('pessoa') WHERE name='g'")) this.sql.exec("ALTER TABLE pessoa ADD COLUMN g TEXT DEFAULT ''; ALTER TABLE pessoa ADD COLUMN assinado INT;");
+    if (!this.um("SELECT 1 x FROM pragma_table_info('pessoa') WHERE name='enviado'")) this.sql.exec('ALTER TABLE pessoa ADD COLUMN enviado INT'); // conselhos: o Alberto mandou o certificado por e-mail, da caixa dele; guarda o dia da anotação
     this.sql.exec('CREATE TABLE IF NOT EXISTS assinado(n TEXT PRIMARY KEY, pdf BLOB); CREATE TABLE IF NOT EXISTS imagem(n TEXT PRIMARY KEY, jpg BLOB); CREATE TABLE IF NOT EXISTS conselho(g TEXT PRIMARY KEY, nomes TEXT);');
   }
   um(q, ...a) { return this.sql.exec(q, ...a).toArray()[0] || null; }
@@ -67,8 +68,9 @@ export class Cofre extends DurableObject {
     if (oque === 'lista') return this.importa((Array.isArray(x) ? x : []).map(({ n, nome, lingua, apelido, mem, lista, porque }) => ({ n, nome, lingua, apelido, mem, lista, porque })));
     if (oque === 'pdf' || oque === 'assinado') return this.guardaPdf(n, x, oque === 'assinado');
     if (oque === 'imagem') return this.guardaImagem(n, x); if (oque === 'conselho') return this.criaConselho(x);
+    if (oque === 'enviado') { let q = 0; for (const i of Array.isArray(x) ? x.slice(0, 500) : []) if (this.um("SELECT 1 x FROM pessoa WHERE n=? AND g<>'' AND enviado IS NULL", String(i))) { this.muda(String(i), 'enviado', true); q++; } return { marcados: q }; }
     if (oque === 'mensagem') return this.mensagem(n, x); // 28/12/2026: o Alberto pede no chat a mensagem de uma pessoa
-    return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,g,pdf IS NOT NULL pdf,assinado IS NOT NULL assinado FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
+    return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,g,pdf IS NOT NULL pdf,assinado IS NOT NULL assinado,enviado IS NOT NULL enviado FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
   }
 
   mensagem(n, base) {
@@ -195,6 +197,7 @@ export class Cofre extends DurableObject {
     else if (k === 'lingua' && ['pt', 'en', 'es'].includes(v)) this.sql.exec('UPDATE pessoa SET lingua=? WHERE n=?', v, n);
     else if (k === 'lista' && [1, 2].includes(Number(v))) { this.sql.exec('UPDATE pessoa SET lista=? WHERE n=?', Number(v), n); this.conta(n, 'foi para a lista ' + v); }
     else if (k === 'trava') { this.sql.exec('UPDATE pessoa SET trava=? WHERE n=?', v ? 1 : 0, n); this.conta(n, v ? 'envio bloqueado' : 'envio liberado'); }
+    else if (k === 'enviado') { this.sql.exec('UPDATE pessoa SET enviado=? WHERE n=?', v ? t : null, n); this.conta(n, v ? 'anotado: certificado enviado por e-mail' : 'marca de e-mail enviado tirada'); }
     else if (k === 'avisado') { this.sql.exec('UPDATE pessoa SET avisado=?,canal=? WHERE n=?', v ? t : null, v ? v === 'mensagem' ? 'mensagem' : 'WhatsApp' : null, n); this.conta(n, v ? v === 'mensagem' ? 'avisado por mensagem copiada' : 'avisado por WhatsApp' : 'marca de aviso tirada'); }
     else throw new Error('campo desconhecido');
   }

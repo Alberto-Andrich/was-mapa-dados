@@ -1788,7 +1788,8 @@
    "img": "ha-2026-12-25-2021",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/James_Webb_Space_Telescope_Launch_%28NHQ202112250006%29.jpg/1920px-James_Webb_Space_Telescope_Launch_%28NHQ202112250006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Chris Gunn, Wikimedia Commons, Public domain"
+   "img_credito": "Chris Gunn, Wikimedia Commons, Public domain",
+   "foco": 12
   },
   {
    "id": "ha-2026-12-25-1492",
@@ -3537,7 +3538,8 @@
    "img": "ha-2026-12-22-1938",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Coelancant.jpg/1920px-Coelancant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Renegade at Dutch Wikipedia, Wikimedia Commons, Public domain"
+   "img_credito": "Renegade at Dutch Wikipedia, Wikimedia Commons, Public domain",
+   "foco": 35
   },
   {
    "id": "14b5009013",
