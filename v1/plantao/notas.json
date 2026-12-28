@@ -1,6 +1,183 @@
 {
- "atualizado": "2026-12-28T07:07+00:00",
+ "atualizado": "2026-12-28T12:40+00:00",
  "notas": [
+  {
+   "id": "h-serpapinto-1900",
+   "cat": "historia",
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n730",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-28T11:45:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 126 anos morria Serpa Pinto, o português que atravessou a África de costa a costa",
+     "resumo": [
+      "O explorador português Alexandre de Serpa Pinto morreu em Lisboa em 28 de dezembro de 1900, aos 54 anos.",
+      "Entre 1877 e 1879 cruzou a África do Atlântico ao Índico, partindo de Benguela, em Angola, e chegando à costa de Natal. Contou a viagem no livro “Como eu atravessei a África”. Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Retrato de Alexandre de Serpa Pinto"
+    },
+    "en": {
+     "titulo": "126 years ago: death of Serpa Pinto, the Portuguese who crossed Africa coast to coast",
+     "resumo": [
+      "Portuguese explorer Alexandre de Serpa Pinto died in Lisbon on 28 December 1900, aged 54.",
+      "Between 1877 and 1879 he crossed Africa from the Atlantic to the Indian Ocean, setting out from Benguela, in Angola, and reaching the coast of Natal. He told the story in his book “How I Crossed Africa”. This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "Portrait of Alexandre de Serpa Pinto"
+    },
+    "es": {
+     "titulo": "Hace 126 años moría Serpa Pinto, el portugués que cruzó África de costa a costa",
+     "resumo": [
+      "El explorador portugués Alexandre de Serpa Pinto murió en Lisboa el 28 de diciembre de 1900, a los 54 años.",
+      "Entre 1877 y 1879 cruzó África del Atlántico al Índico: salió de Benguela, en Angola, y llegó a la costa de Natal. Contó el viaje en el libro “Cómo atravesé África”. Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Retrato de Alexandre de Serpa Pinto"
+    },
+    "fr": {
+     "titulo": "Il y a 126 ans mourait Serpa Pinto, le Portugais qui a traversé l’Afrique d’une côte à l’autre",
+     "resumo": [
+      "L’explorateur portugais Alexandre de Serpa Pinto est mort à Lisbonne le 28 décembre 1900, à 54 ans.",
+      "Entre 1877 et 1879, il a traversé l’Afrique de l’Atlantique à l’océan Indien, parti de Benguela, en Angola, jusqu’à la côte du Natal. Il a raconté le voyage dans son livre « Comment j’ai traversé l’Afrique ». Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Portrait d’Alexandre de Serpa Pinto"
+    }
+   }
+  },
+  {
+   "id": "h-tournefort-1708",
+   "cat": "historia",
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#12-28-1708",
+   "int": "nd",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-28T11:40:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 318 anos morria Tournefort, o botânico que definiu o gênero das plantas e subiu o Ararat",
+     "resumo": [
+      "O botânico francês Joseph Pitton de Tournefort morreu em Paris em 28 de dezembro de 1708. Foi o primeiro a definir com clareza o que é um gênero de plantas.",
+      "Entre 1700 e 1702 viajou pela Grécia, pela Turquia e pela Armênia coletando plantas e subiu as encostas do monte Ararat. O relato ilustrado da viagem foi um dos grandes livros científicos da época. Mais fatos deste dia em Neste dia na aventura, da WAS."
+     ],
+     "alt": "Retrato gravado de Joseph Pitton de Tournefort"
+    },
+    "en": {
+     "titulo": "318 years ago: death of Tournefort, the botanist who defined the plant genus and climbed Ararat",
+     "resumo": [
+      "French botanist Joseph Pitton de Tournefort died in Paris on 28 December 1708. He was the first to define clearly what a plant genus is.",
+      "Between 1700 and 1702 he travelled through Greece, Turkey and Armenia collecting plants and climbed the slopes of Mount Ararat. His illustrated account of the journey was one of the great scientific books of its time. More events from this day in On this day in adventure, by WAS."
+     ],
+     "alt": "Engraved portrait of Joseph Pitton de Tournefort"
+    },
+    "es": {
+     "titulo": "Hace 318 años moría Tournefort, el botánico que definió el género de las plantas y subió al Ararat",
+     "resumo": [
+      "El botánico francés Joseph Pitton de Tournefort murió en París el 28 de diciembre de 1708. Fue el primero en definir con claridad qué es un género de plantas.",
+      "Entre 1700 y 1702 viajó por Grecia, Turquía y Armenia recolectando plantas y subió las laderas del monte Ararat. El relato ilustrado del viaje fue uno de los grandes libros científicos de la época. Más hechos de este día en Este día en la aventura, de la WAS."
+     ],
+     "alt": "Retrato grabado de Joseph Pitton de Tournefort"
+    },
+    "fr": {
+     "titulo": "Il y a 318 ans mourait Tournefort, le botaniste qui a défini le genre des plantes et gravi l’Ararat",
+     "resumo": [
+      "Le botaniste français Joseph Pitton de Tournefort est mort à Paris le 28 décembre 1708. Il fut le premier à définir clairement ce qu’est un genre de plantes.",
+      "Entre 1700 et 1702, il a parcouru la Grèce, la Turquie et l’Arménie pour récolter des plantes et gravi les pentes du mont Ararat. Le récit illustré de ce voyage fut l’un des grands livres scientifiques de l’époque. D’autres faits de ce jour dans « Ce jour-là dans l’aventure », de la WAS."
+     ],
+     "alt": "Portrait gravé de Joseph Pitton de Tournefort"
+    }
+   }
+  },
+  {
+   "id": "d3n1s0v4n1",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily / Academia Chinesa de Ciências",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-28T10:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Caverna na China revela o primeiro osso de braço de um denisovano",
+     "resumo": [
+      "Uma equipe liderada por Qiaomei Fu, do Instituto de Paleontologia de Vertebrados e Paleoantropologia da Academia Chinesa de Ciências, identificou cinco fósseis de denisovanos na caverna de Bianfu, em Yunnan, no sudoeste da China. Entre eles está o primeiro rádio, osso do antebraço, confirmado dessa espécie.",
+      "Os fósseis têm entre cerca de 134 mil e 167 mil anos e foram reconhecidos pelas proteínas, numa triagem de mais de 60 mil fragmentos de osso. O antebraço mistura traços de neandertais e de humanos modernos. O estudo saiu na revista Nature, e Bianfu passa a ser a maior fonte conhecida de fósseis denisovanos fora da caverna de Denisova."
+     ],
+     "alt": "Caverna de Bianfu, em Yunnan, na China"
+    },
+    "en": {
+     "titulo": "Chinese cave yields the first Denisovan arm bone",
+     "resumo": [
+      "A team led by Qiaomei Fu of the Institute of Vertebrate Paleontology and Paleoanthropology, Chinese Academy of Sciences, has identified five Denisovan fossils in Bianfu Cave, Yunnan, in southwest China. They include the first confirmed Denisovan radius, a forearm bone.",
+      "The fossils are roughly 134,000 to 167,000 years old and were recognised from their proteins after screening more than 60,000 bone fragments. The forearm mixes Neanderthal and modern human traits. The study appeared in Nature, and Bianfu is now the richest known source of Denisovan fossils outside Denisova Cave."
+     ],
+     "alt": "Bianfu Cave, Yunnan, China"
+    },
+    "es": {
+     "titulo": "Una cueva de China revela el primer hueso de brazo de un denisovano",
+     "resumo": [
+      "Un equipo dirigido por Qiaomei Fu, del Instituto de Paleontología de Vertebrados y Paleoantropología de la Academia China de Ciencias, identificó cinco fósiles de denisovanos en la cueva de Bianfu, en Yunnan, en el suroeste de China. Entre ellos está el primer radio, hueso del antebrazo, confirmado de esta especie.",
+      "Los fósiles tienen entre unos 134.000 y 167.000 años y se reconocieron por sus proteínas, tras revisar más de 60.000 fragmentos de hueso. El antebrazo combina rasgos de neandertales y de humanos modernos. El estudio salió en la revista Nature, y Bianfu pasa a ser la mayor fuente conocida de fósiles denisovanos fuera de la cueva de Denísova."
+     ],
+     "alt": "Cueva de Bianfu, en Yunnan, China"
+    },
+    "fr": {
+     "titulo": "Une grotte chinoise livre le premier os de bras d’un Dénisovien",
+     "resumo": [
+      "Une équipe dirigée par Qiaomei Fu, de l’Institut de paléontologie des vertébrés et de paléoanthropologie de l’Académie chinoise des sciences, a identifié cinq fossiles de Dénisoviens dans la grotte de Bianfu, au Yunnan, dans le sud-ouest de la Chine. Parmi eux figure le premier radius, un os de l’avant-bras, confirmé pour cette espèce.",
+      "Les fossiles ont entre environ 134 000 et 167 000 ans et ont été reconnus grâce à leurs protéines, après le tri de plus de 60 000 fragments d’os. L’avant-bras mêle des traits néandertaliens et d’humains modernes. L’étude est parue dans Nature, et Bianfu devient la plus riche source connue de fossiles dénisoviens hors de la grotte de Denisova."
+     ],
+     "alt": "Grotte de Bianfu, au Yunnan, en Chine"
+    }
+   }
+  },
+  {
+   "id": "0ef8fb451a",
+   "cat": "terra",
+   "fonte": "NASA Earth Observatory",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-28T05:01:00+00:00",
+   "img_src": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/utahbearriver_oli2_20260925.jpg",
+   "img_credito": "NASA Earth Observatory / Michala Garrison, dados Landsat do USGS",
+   "t": {
+    "pt": {
+     "titulo": "O rio Bear desenha um “4” na fronteira entre Utah e Wyoming",
+     "resumo": [
+      "Uma imagem do satélite Landsat 9, feita em 25 de setembro de 2026 e publicada pela NASA na contagem regressiva para 2027, mostra o vale do alto rio Bear, cujas curvas e afluentes formam um “4” na divisa entre Utah e Wyoming.",
+      "O rio nasce nos montes Uinta, cruza fronteiras estaduais cinco vezes, passa também por Idaho e faz uma volta em U: termina a cerca de 150 km de onde nasce. Há uns 55 mil anos, derrames de lava desviaram seu curso. Hoje é uma fonte importante de água do Grande Lago Salgado e o rio mais longo da América do Norte, de fluxo contínuo, que não chega ao mar."
+     ],
+     "alt": "O vale do rio Bear, entre Utah e Wyoming, em imagem de falsa cor do satélite Landsat 9"
+    },
+    "en": {
+     "titulo": "The Bear River draws a “4” on the Utah–Wyoming border",
+     "resumo": [
+      "A Landsat 9 image taken on 25 September 2026, published by NASA in its countdown to 2027, shows the upper Bear River valley, whose bends and tributaries form a “4” along the Utah–Wyoming border.",
+      "The river rises in the Uinta Mountains, crosses state lines five times, also runs through Idaho and makes a U-turn: it ends about 150 km from its source. Some 55,000 years ago lava flows diverted its course. Today it is a major water source for the Great Salt Lake and the longest continuously flowing river in North America that never reaches the ocean."
+     ],
+     "alt": "The Bear River valley between Utah and Wyoming in a false-colour Landsat 9 image"
+    },
+    "es": {
+     "titulo": "El río Bear dibuja un “4” en la frontera entre Utah y Wyoming",
+     "resumo": [
+      "Una imagen del satélite Landsat 9, tomada el 25 de septiembre de 2026 y publicada por la NASA en su cuenta regresiva hacia 2027, muestra el valle del alto río Bear, cuyas curvas y afluentes forman un “4” en el límite entre Utah y Wyoming.",
+      "El río nace en los montes Uinta, cruza fronteras estatales cinco veces, pasa también por Idaho y da una vuelta en U: termina a unos 150 km de su nacimiento. Hace unos 55.000 años, coladas de lava desviaron su curso. Hoy es una fuente importante de agua del Gran Lago Salado y el río más largo de América del Norte, de flujo continuo, que no llega al mar."
+     ],
+     "alt": "El valle del río Bear, entre Utah y Wyoming, en una imagen de falso color del satélite Landsat 9"
+    },
+    "fr": {
+     "titulo": "La rivière Bear dessine un « 4 » à la frontière entre l’Utah et le Wyoming",
+     "resumo": [
+      "Une image du satellite Landsat 9, prise le 25 septembre 2026 et publiée par la NASA pour son compte à rebours vers 2027, montre la vallée de la haute rivière Bear, dont les méandres et les affluents forment un « 4 » à la limite entre l’Utah et le Wyoming.",
+      "La rivière naît dans les monts Uinta, franchit cinq fois des frontières d’États, traverse aussi l’Idaho et fait demi-tour : elle finit à environ 150 km de sa source. Il y a quelque 55 000 ans, des coulées de lave ont dévié son cours. Elle est aujourd’hui une source d’eau majeure du Grand Lac Salé et la plus longue rivière d’Amérique du Nord, à écoulement continu, qui n’atteint jamais l’océan."
+     ],
+     "alt": "La vallée de la rivière Bear, entre l’Utah et le Wyoming, en fausses couleurs vue par Landsat 9"
+    }
+   },
+   "img": "0ef8fb451a"
+  },
   {
    "id": "ha-2026-12-28-1893",
    "cat": "historia",
@@ -2465,6 +2642,49 @@
    "img_ilustr": true,
    "img_credito": "Arturo de Frias Marques, Wikimedia Commons, CC BY-SA 4.0",
    "foco": 50
+  },
+  {
+   "id": "5ir4cu54sl",
+   "cat": "oceanos",
+   "fonte": "ZooKeys / Universidade do Salento",
+   "link": "https://www.sciencenewstoday.org/sea-slug-apparently-unseen-since-1864-turns-up-in-a-busy-sicilian-port",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-23T12:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Lesma-do-mar não vista desde 1864 reaparece num porto movimentado da Sicília",
+     "resumo": [
+      "Pesquisadores da Universidade do Salento, na Itália, raspando paredes artificiais do porto de Siracusa, a até meio metro de profundidade, registraram 34 espécies de lesmas-do-mar em 89 exemplares, entre novembro de 2024 e janeiro de 2025.",
+      "Uma delas, Alderella comosa, só era conhecida por dois exemplares coletados no golfo de Nápoles em 1864. Outra, Phidiana viatrix, é nova para a ciência e a primeira do seu gênero no Mediterrâneo. O estudo saiu na revista ZooKeys."
+     ],
+     "alt": "Porto de Siracusa, na Sicília"
+    },
+    "en": {
+     "titulo": "Sea slug unseen since 1864 turns up in a busy Sicilian port",
+     "resumo": [
+      "Researchers from Italy’s University of Salento scraped artificial walls in the port of Syracuse, down to half a metre deep, and recorded 34 sea slug species in 89 specimens between November 2024 and January 2025.",
+      "One of them, Alderella comosa, was known only from two specimens collected in the Gulf of Naples in 1864. Another, Phidiana viatrix, is new to science and the first of its genus in the Mediterranean. The study appeared in ZooKeys."
+     ],
+     "alt": "The port of Syracuse, Sicily"
+    },
+    "es": {
+     "titulo": "Una babosa marina no vista desde 1864 reaparece en un concurrido puerto de Sicilia",
+     "resumo": [
+      "Investigadores de la Universidad del Salento, en Italia, rasparon paredes artificiales del puerto de Siracusa, hasta medio metro de profundidad, y registraron 34 especies de babosas marinas en 89 ejemplares, entre noviembre de 2024 y enero de 2025.",
+      "Una de ellas, Alderella comosa, solo se conocía por dos ejemplares recogidos en el golfo de Nápoles en 1864. Otra, Phidiana viatrix, es nueva para la ciencia y la primera de su género en el Mediterráneo. El estudio salió en la revista ZooKeys."
+     ],
+     "alt": "Puerto de Siracusa, en Sicilia"
+    },
+    "fr": {
+     "titulo": "Une limace de mer invisible depuis 1864 réapparaît dans un port animé de Sicile",
+     "resumo": [
+      "Des chercheurs de l’université du Salento, en Italie, ont gratté les parois artificielles du port de Syracuse, jusqu’à un demi-mètre de profondeur, et recensé 34 espèces de limaces de mer sur 89 spécimens, entre novembre 2024 et janvier 2025.",
+      "L’une d’elles, Alderella comosa, n’était connue que par deux spécimens récoltés dans le golfe de Naples en 1864. Une autre, Phidiana viatrix, est nouvelle pour la science et la première de son genre en Méditerranée. L’étude est parue dans ZooKeys."
+     ],
+     "alt": "Le port de Syracuse, en Sicile"
+    }
+   }
   },
   {
    "id": "h-voyager-1986",
