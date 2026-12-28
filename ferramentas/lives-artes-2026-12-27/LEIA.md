@@ -49,3 +49,10 @@ Vídeo pronto: pôr o código em `p` e tirar o 1 da coluna `gravacao`; hoje `mon
 ## Conferido
 Chromium local, página simulada, com cópias leves das artes: pt e fr em 1440 e 390, claro e escuro; en em 820; es em 320; dois casos com o `tema-1.1.45.js`. As 124 abertas de uma vez: 63 imagens 4:5, nenhum id repetido, 11 avisos. Menor contraste 6,86. Sem erro no console e sem rolagem lateral. Busca, âncora e "Mostrar mais" funcionam.
 **Não conferido:** a página real no Webflow; as imagens feitas dos originais; Safari e Firefox; leitor de tela; en, es e fr por outra pessoa.
+
+## 1.3.0 (28/12/2026, pedido do Alberto às 01h00): 78 conversas com arte (eram 63)
+- As 15 novas estavam como capa dos vídeos no Instagram da WAS (27/6 a 7/8/2020); no computador não há arte montada depois de 1/7. São cortes 9:16 da arte de feed: algumas têm letra cortada na borda direita. Se aparecerem os originais, trocar (nome novo de arquivo).
+- Vieram junto 9 temas e 6 nomes impressos nas artes. Feito por `versao-1.3.0.py`, a partir da 1.2.0. O CSS continua `lives-1.2.0.css`.
+- E-mail: até 24/5/2020 só há as FOTOS mandadas a quem fazia as artes; as artes prontas não voltaram por e-mail.
+- Continuam sem arte 46: 1 tem arte pronta com um bebê (espera autorização dos pais) e 45 só têm, no Instagram, foto ou quadro do vídeo.
+- Dúvida: na arte de 9/7 está "Jean Ouriques"; na página e no Conselho está "Gean".
