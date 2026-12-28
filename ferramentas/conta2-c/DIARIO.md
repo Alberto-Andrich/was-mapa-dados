@@ -32,6 +32,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | encontros: lote C | P4 | enviado (RETORNO-11); 27 fora |
 | encontros: lote D | P4 | enviado (RETORNO-12). PROMPT-4 terminado |
 | perfil de Silvio Martins | P5 | enviado (RETORNO-13). PROMPT-5 terminado |
+| perfil de Chicco Mattos | P6 | em pesquisa |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -151,3 +152,4 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 28/12 12h12: PROMPT-5 começado: perfil de Silvio Martins. Pesquisa.
 - 28/12 12h51: Silvio: corpo em 4 línguas, campos, fontes e fotos prontos. Vai para a segunda leitura.
 - 28/12 12h57: Silvio: segunda leitura PODE, trocas aplicadas. RETORNO-13. Terminei. Nada pendente de push.
+- 28/12 15h21: PROMPT-6 começado: perfil de Chicco Mattos. Pesquisa.
