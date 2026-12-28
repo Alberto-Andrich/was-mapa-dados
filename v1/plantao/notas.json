@@ -45,7 +45,8 @@
     }
    },
    "img": "h-serpapinto-1900",
-   "img_credito": "Unidentified photographer · Public domain · Wikimedia Commons"
+   "img_credito": "Unidentified photographer · Public domain · Wikimedia Commons",
+   "foco": 0
   },
   {
    "id": "h-tournefort-1708",
@@ -210,7 +211,8 @@
      "ilustr": true,
      "arquivo": "File:The Uinta Mountains. A distance view from the foothills bordering the Bear River. Summit County, Utah. - NARA - 516930.jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "ha-2026-12-28-1893",
@@ -2743,7 +2745,8 @@
      "ilustr": true,
      "arquivo": "File:Porto di Siracusa, tramonto.jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "h-voyager-1986",
