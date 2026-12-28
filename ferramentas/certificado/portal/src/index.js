@@ -16,7 +16,7 @@ const semAcento = s => s.normalize('NFD').replace(/[^\w\s-]/g, '').trim().replac
 const lingua = (req, url) => { const l = url.searchParams.get('l'); if (LINGUAS.includes(l)) return l; for (const x of (req.headers.get('accept-language') || '').toLowerCase().split(',')) { const k = x.trim().slice(0, 2); if (LINGUAS.includes(k)) return k; } return 'en'; };
 // o certificado é uma imagem JPEG dentro do PDF: mostra a própria imagem, sem converter
 function foto(pdf) { const b = new Uint8Array(pdf); let i = 0; while (i < b.length - 2 && !(b[i] === 0xff && b[i + 1] === 0xd8 && b[i + 2] === 0xff)) i++; let f = b.length - 2; while (f > i && !(b[f] === 0xff && b[f + 1] === 0xd9)) f--; return f > i ? b.slice(i, f + 2) : null; }
-const doPdf = (a, baixar) => new Response(a.pdf, { headers: { ...CAB, 'content-type': 'application/pdf', 'content-length': String(a.pdf.byteLength), 'content-disposition': (baixar ? 'attachment' : 'inline') + `; filename="WAS-Certificado-de-Gratidao-${a.n}-${semAcento(a.nome)}.pdf"` } });
+const doPdf = (a, baixar) => new Response(a.pdf, { headers: { ...CAB, 'content-type': 'application/pdf', 'content-length': String(a.pdf.byteLength), 'content-disposition': (baixar ? 'attachment' : 'inline') + `; filename="${/^\d/.test(a.n) ? 'WAS-Certificado-de-Gratidao-' : 'WAS-'}${a.n}-${semAcento(a.nome)}${a.assinado ? '-assinado' : ''}.pdf"` } });
 
 export default {
   async fetch(req, env, ctx) {
@@ -35,20 +35,20 @@ export default {
         // resposta sempre igual e imediata: ninguém descobre por aqui quem está na lista
         if (!f.site) ctx.waitUntil(cofre.pede({ nome: f.nome, email: f.email, news: f.news === true, ip, lingua: String(f.l || '').slice(0, 2), base })); return js({ ok: 1 });
       }
-      const c = p.match(/^\/c\/([a-z0-9]{18})(?:\/(pdf|imagem|abriu|corrigir))?$/);
+      const c = p.match(/^\/c\/([a-z0-9]{18})(?:\/(pdf|original|imagem|abriu|corrigir))?$/);
       if (c) {
         const [, cod, parte] = c;
         if (!parte && get) { const v = await cofre.ve(cod); return v ? pagina(k => certificado(v, cod, k, url.searchParams.get('l'))) : pagina(k => naoHa(lingua(req, url), k), 404); }
-        if (parte === 'pdf' && get) { const a = await cofre.pega(cod, m === 'GET'); return a ? doPdf(a, true) : pagina(k => naoHa(lingua(req, url), k), 404); }
-        if (parte === 'imagem' && get) { const a = await cofre.pega(cod, false), i = a && foto(a.pdf); return i ? new Response(i, { headers: { ...CAB, 'content-type': 'image/jpeg' } }) : js({ erro: 1 }, 404); }
+        if ((parte === 'pdf' || parte === 'original') && get) { const a = await cofre.pega(cod, m === 'GET', parte === 'original' ? 'original' : ''); return a ? doPdf(a, true) : pagina(k => naoHa(lingua(req, url), k), 404); }
+        if (parte === 'imagem' && get) { const a = await cofre.imagemDe(cod), i = a && (a.jpg || (a.pdf && foto(a.pdf))); return i ? new Response(i, { headers: { ...CAB, 'content-type': 'image/jpeg' } }) : js({ erro: 1 }, 404); }
         if (m === 'POST' && daqui && parte === 'abriu') { await cofre.abriu(cod); return js({ ok: 1 }); }
         if (m === 'POST' && daqui && parte === 'corrigir') { const t = await req.text(); if (t.length > 2000) return js({ erro: 1 }, 413); const f = JSON.parse(t), ok = await cofre.corrige({ codigo: cod, texto: f.texto, email: f.email, ip }); return js(ok ? { ok: 1 } : { erro: 1 }, ok ? 200 : 400); }
       }
-      const e = p.match(/^\/entrada\/(estado|lista|pdf|mensagem)(?:\/(\d{3,5}))?$/);
-      if (e && m === ({ estado: 'GET', mensagem: 'GET', lista: 'POST', pdf: 'PUT' })[e[1]]) {
+      const e = p.match(/^\/entrada\/(estado|lista|conselho|pdf|assinado|imagem|mensagem)(?:\/([A-Z0-9-]{3,20}))?$/);
+      if (e && m === ({ estado: 'GET', mensagem: 'GET', lista: 'POST', conselho: 'POST', pdf: 'PUT', assinado: 'PUT', imagem: 'PUT' })[e[1]]) {
         if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'grande demais' }, 413);
         const k = (req.headers.get('authorization') || '').replace(/^Bearer /, ''); if (!/^[a-f0-9]{64}$/.test(k)) return js({ erro: 'chave errada' }, 401);
-        const r = await cofre.entrada(k, e[1], e[2], e[1] === 'lista' ? await req.json() : e[1] === 'pdf' ? await req.arrayBuffer() : e[1] === 'mensagem' ? base : null); return js(r, r.erro ? r.st || 400 : 200);
+        const r = await cofre.entrada(k, e[1], e[2], m === 'POST' ? await req.json() : m === 'PUT' ? await req.arrayBuffer() : e[1] === 'mensagem' ? base : null); return js(r, r.erro ? r.st || 400 : 200);
       }
       if (p === '/painel' || p.startsWith('/painel/')) return await doPainel(req, env, cofre, url, p, m, daqui, base);
       return pagina(k => naoHa(lingua(req, url), k), 404);
@@ -67,12 +67,12 @@ async function doPainel(req, env, cofre, url, p, m, daqui, base) {
   if (p === '/painel/sair' && m === 'POST') { await cofre.sai(ficha); return vai('/painel', { 'set-cookie': biscoito('', 0) }); }
   if (p === '/painel/dados' && m === 'GET') return js(await cofre.estado(base));
   let x;
-  if ((x = p.match(/^\/painel\/pdf\/(\d{3,5})$/))) {
-    if (m === 'GET') { const a = await cofre.arquivo(x[1]); return a ? doPdf(a, false) : js({ erro: 'sem PDF' }, 404); }
-    if (m === 'PUT') { if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'PDF grande demais (limite: 1,9 MB)' }, 413); const r = await cofre.guardaPdf(x[1], await req.arrayBuffer()); return js(r, r.erro ? 400 : 200); }
+  if ((x = p.match(/^\/painel\/(pdf|assinado)\/([A-Z0-9-]{3,20})$/))) {
+    if (m === 'GET') { const a = await cofre.arquivo(x[2], x[1]); return a ? doPdf(a, false) : js({ erro: 'sem PDF' }, 404); }
+    if (m === 'PUT') { if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'PDF grande demais (limite: 1,9 MB)' }, 413); const r = await cofre.guardaPdf(x[2], await req.arrayBuffer(), x[1] === 'assinado'); return js(r, r.erro ? 400 : 200); }
   }
   // prévia do certificado no painel: não conta como visita da pessoa
-  if ((x = p.match(/^\/painel\/imagem\/(\d{3,5})$/)) && m === 'GET') { const a = await cofre.arquivo(x[1]), i = a && foto(a.pdf); return i ? new Response(i, { headers: { ...CAB, 'content-type': 'image/jpeg' } }) : js({ erro: 'sem PDF' }, 404); }
+  if ((x = p.match(/^\/painel\/imagem\/([A-Z0-9-]{3,20})$/)) && m === 'GET') { const g = await cofre.imagem(x[1]), a = g || await cofre.arquivo(x[1]), i = g || (a && foto(a.pdf)); return i ? new Response(i, { headers: { ...CAB, 'content-type': 'image/jpeg' } }) : js({ erro: 'sem PDF' }, 404); }
   if (p === '/painel/faz' && m === 'POST') {
     const f = await req.json();
     if (f.a === 'importa') return js(await cofre.importa(f.l));

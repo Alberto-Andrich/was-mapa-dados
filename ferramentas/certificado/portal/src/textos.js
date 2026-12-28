@@ -97,5 +97,47 @@ Se você participou de alguma expedição, evento, live, campanha ou projeto da 
 [portal]
 https://www.worldadventuresociety.org
 
-Um Ano Novo de paz, saúde e boas aventuras! 🎆`
+Um Ano Novo de paz, saúde e boas aventuras! 🎆`,
+  'c-pt': `Salve, [nome]! Tudo bem?
+
+É uma alegria ter você no [conselho] da World Adventure Society.
+
+O seu certificado está pronto. Você pode ver e baixar aqui quando quiser:
+[link]
+
+Veja se o seu nome está do jeito que você gosta. Se quiser mudar alguma coisa, é só pedir nessa mesma página.
+
+[portal]
+https://www.worldadventuresociety.org
+
+Obrigado por colocar a sua experiência a serviço da WAS.`,
+  'c-en': `Hi, [nome]! How are you?
+
+It is a joy to have you on the [conselho] of the World Adventure Society.
+
+Your certificate is ready. You can see it and download it here whenever you like:
+[link]
+
+Please check that your name is just the way you like it. If you would like to change anything, just ask on that same page.
+
+[portal]
+https://www.worldadventuresociety.org
+
+Thank you for putting your experience at the service of WAS.`,
+  'c-es': `¡Hola, [nome]! ¿Cómo estás?
+
+Es una alegría tenerte en el [conselho] de la World Adventure Society.
+
+Tu certificado está listo. Puedes verlo y descargarlo aquí cuando quieras:
+[link]
+
+Revisa si tu nombre está como a ti te gusta. Si quieres cambiar algo, pídelo en esa misma página.
+
+[portal]
+https://www.worldadventuresociety.org
+
+Gracias por poner tu experiencia al servicio de la WAS.`
 };
+// Conselhos: página da pessoa e e-mail. [conselho] = nome do conselho na língua da pessoa
+export const TC = {"pt": {"cert": "Certificado", "gratos": "Obrigado por fazer parte deste conselho.", "assinado": "Baixar o certificado assinado (PDF)", "original": "Baixar a versão sem assinatura digital", "confere": "A versão assinada leva a assinatura digital do gov.br. Para conferir, envie o arquivo em"}, "en": {"cert": "Certificate", "gratos": "Thank you for being part of this council.", "assinado": "Download the signed certificate (PDF)", "original": "Download the version without the digital signature", "confere": "The signed version carries a gov.br digital signature, from the Brazilian government. To verify it, upload the file at"}, "es": {"cert": "Certificado", "gratos": "Gracias por formar parte de este consejo.", "assinado": "Descargar el certificado firmado (PDF)", "original": "Descargar la versión sin firma digital", "confere": "La versión firmada lleva la firma digital de gov.br, del gobierno de Brasil. Para verificarla, sube el archivo en"}, "fr": {"cert": "Certificat", "gratos": "Merci de faire partie de ce conseil.", "assinado": "Télécharger le certificat signé (PDF)", "original": "Télécharger la version sans signature numérique", "confere": "La version signée porte la signature numérique gov.br, du gouvernement brésilien. Pour la vérifier, déposez le fichier sur"}};
+export const CARTA_CONSELHO = {"pt": ["O seu certificado do [conselho] da WAS", "Salve, [nome]!", "O seu certificado do [conselho] da World Adventure Society está pronto. No link abaixo você confere o nome, baixa o PDF e, se quiser, pede uma correção.", "Ver meu certificado", "O link é só seu. Guarde este e-mail para baixar de novo quando quiser.", "Você recebeu este e-mail porque faz parte de um conselho da WAS. Se não era para você, desculpe: pode ignorar."], "en": ["Your WAS [conselho] certificate", "Hello, [nome]!", "Your [conselho] certificate from the World Adventure Society is ready. At the link below you can check your name, download the PDF and, if you like, ask for a correction.", "See my certificate", "The link is yours alone. Keep this email so you can download it again whenever you like.", "You received this email because you are a member of a WAS council. If it was not meant for you, we are sorry: please ignore it."], "es": ["Tu certificado del [conselho] de la WAS", "¡Hola, [nome]!", "Tu certificado del [conselho] de la World Adventure Society está listo. En el enlace de abajo puedes revisar tu nombre, descargar el PDF y, si quieres, pedir una corrección.", "Ver mi certificado", "El enlace es solo tuyo. Guarda este correo para descargarlo de nuevo cuando quieras.", "Recibiste este correo porque formas parte de un consejo de la WAS. Si no era para ti, disculpa: puedes ignorarlo."]};

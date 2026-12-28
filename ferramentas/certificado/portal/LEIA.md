@@ -13,3 +13,4 @@ Worker **separado** do site (`was-certificados`). Nome, e-mail, telefone, PDF, a
 - Não apagar o binding `COFRE` nem a migração: é onde estão os dados.
 - Teste local: copiar a pasta para fora do repositório, criar `.dev.vars` com os segredos falsos e `BREVO_URL`, rodar `npx wrangler dev`.
 - Entrada automática (`/entrada/estado|lista|pdf/NNN`, cabeçalho Bearer): só com o interruptor do painel ligado. Chave perdida: gerar outra e trocar a impressão ENTRADA em cofre.js.
+- Conselhos (28/12/2026): cada conselho tem uma sigla (`ED` = Editorial) e uma página no painel (`/painel#ED`). Número `ED-2027-001`, sem o 13. Criar: POST `/entrada/conselho` `{g,pt,en,es,fr}`; pessoas entram pela mesma lista; `PUT /entrada/pdf/N` (original), depois `/entrada/assinado/N` (assinado pelo gov.br, guardado byte a byte) e `/entrada/imagem/N` (JPEG de prévia). A pessoa baixa o assinado; se o original muda depois, o painel pede nova assinatura e o link volta ao original.
