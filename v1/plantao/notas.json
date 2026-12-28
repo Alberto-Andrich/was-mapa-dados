@@ -94,19 +94,23 @@
    "galeria": [
     {
      "img": "h-tournefort-1708-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg/1920px-Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
-     "ilustr": true,
-     "arquivo": "File:Mount Ararat, Ararat Plain, Armenia-Turkey border, Armenia.jpg"
-    },
-    {
-     "img": "h-tournefort-1708-3",
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mount_Ararat_seen_from_the_Gegham_Mountains.jpg/1920px-Mount_Ararat_seen_from_the_Gegham_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "Wowan1978, Wikimedia Commons, CC BY-SA 4.0",
      "ilustr": true,
      "arquivo": "File:Mount Ararat seen from the Gegham Mountains.jpg"
+    },
+    {
+     "img": "h-tournefort-1708-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mount_Ararat_and_the_Yerevan_skyline.jpg/1920px-Mount_Ararat_and_the_Yerevan_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Սէրուժ Ուրիշեան (Serouj Ourishian), Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Mount Ararat and the Yerevan skyline.jpg"
     }
-   ]
+   ],
+   "img": "h-tournefort-1708",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg/1920px-Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "d3n1s0v4n1",
@@ -3931,11 +3935,7 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50,
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "foco": 50
   },
   {
    "id": "c2511438a5",
