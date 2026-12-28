@@ -44,8 +44,8 @@ export default {
         if (m === 'POST' && daqui && parte === 'abriu') { await cofre.abriu(cod); return js({ ok: 1 }); }
         if (m === 'POST' && daqui && parte === 'corrigir') { const t = await req.text(); if (t.length > 2000) return js({ erro: 1 }, 413); const f = JSON.parse(t), ok = await cofre.corrige({ codigo: cod, texto: f.texto, email: f.email, ip }); return js(ok ? { ok: 1 } : { erro: 1 }, ok ? 200 : 400); }
       }
-      const e = p.match(/^\/entrada\/(estado|lista|conselho|pdf|assinado|imagem|mensagem)(?:\/([A-Z0-9-]{3,20}))?$/);
-      if (e && m === ({ estado: 'GET', mensagem: 'GET', lista: 'POST', conselho: 'POST', pdf: 'PUT', assinado: 'PUT', imagem: 'PUT' })[e[1]]) {
+      const e = p.match(/^\/entrada\/(estado|lista|conselho|enviado|pdf|assinado|imagem|mensagem)(?:\/([A-Z0-9-]{3,20}))?$/);
+      if (e && m === ({ estado: 'GET', mensagem: 'GET', lista: 'POST', conselho: 'POST', enviado: 'POST', pdf: 'PUT', assinado: 'PUT', imagem: 'PUT' })[e[1]]) {
         if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'grande demais' }, 413);
         const k = (req.headers.get('authorization') || '').replace(/^Bearer /, ''); if (!/^[a-f0-9]{64}$/.test(k)) return js({ erro: 'chave errada' }, 401);
         const r = await cofre.entrada(k, e[1], e[2], m === 'POST' ? await req.json() : m === 'PUT' ? await req.arrayBuffer() : e[1] === 'mensagem' ? base : null); return js(r, r.erro ? r.st || 400 : 200);
