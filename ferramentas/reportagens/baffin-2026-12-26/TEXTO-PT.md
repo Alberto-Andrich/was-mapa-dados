@@ -75,7 +75,7 @@ A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que ter
 | **Comida na última partida** | 82 kg |
 | **"Dia" mais longo** | quase 49 horas: 25 em movimento, 24 dormindo |
 
-**Por que você pode ler outros números.** O Bowdoin College fala em 2.300 milhas (3.700 km), a distância prevista antes da partida. Várias reportagens deram 2.300 km, provável troca de milhas por quilômetros: as etapas previstas somavam 3.690 km. Ficamos com 3.262 km, o total publicado pela dupla no fim. As fontes também divergem sobre Arctic Bay: a ExplorersWeb diz que eles passaram por lá; no diário, os dois contam que cortaram a vila por falta de tempo.
+**Por que você pode ler outros números.** O Bowdoin College fala em 2.300 milhas (3.700 km), a distância prevista antes da partida. Várias reportagens deram 2.300 km, provável troca de milhas por quilômetros: as etapas previstas somavam 3.690 km. Ficamos com 3.262 km, o total publicado pela dupla no fim. E Arctic Bay, que aparece em um relato da chegada, ficou fora: no diário, os dois contam que cortaram a vila por falta de tempo, e a ExplorersWeb confirma isso na lista das dez maiores.
 
 ## De volta ao começo
 

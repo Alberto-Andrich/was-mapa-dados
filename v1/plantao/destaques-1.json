@@ -5,9 +5,6 @@
    "ligado": false,
    "noAr": false,
    "pendencias": [
-    "aprovação do Alberto",
-    "foto de capa (foto, foco, alt e crédito nas 4 línguas)",
-    "revisão dos textos en, es e fr deste cartão",
     "página publicada nas 4 línguas"
    ],
    "data": "2026-12-27T12:00:00-03:00",
@@ -18,37 +15,37 @@
    "notas": [
     "861bf1f32e"
    ],
-   "foto": "",
-   "foco": "50% 50%",
+   "foto": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Auyuittuq_ThorPeak_2007-fd7e8798",
+   "foco": "50% 60%",
    "revisor": "",
    "t": {
     "pt": {
      "assunto": "Aventura no Ártico",
      "titulo": "Em volta de Baffin, com o barco na mochila",
      "resumo": "Os americanos Caleb McDaniels, de 25 anos, e Henry Penfold, de 22, fecharam em 145 dias um circuito de 3.262 km pela quinta maior ilha do mundo, de esqui, a pé e em botes infláveis.",
-     "alt": "",
-     "credito": ""
+     "alt": "Uma pessoa de mochila caminha sozinha num vale de areia, entre paredões, com o pico Thor ao fundo",
+     "credito": "Foto: Paul Gierszewski, domínio público, via Wikimedia Commons"
     },
     "en": {
      "assunto": "Arctic adventure",
      "titulo": "Around Baffin with a boat in the backpack",
      "resumo": "Americans Caleb McDaniels, 25, and Henry Penfold, 22, closed a 3,262 km loop of the world’s fifth-largest island in 145 days, on skis, on foot and in inflatable boats.",
-     "alt": "",
-     "credito": ""
+     "alt": "A lone hiker with a backpack crosses a sandy valley between rock walls, with Thor Peak in the background",
+     "credito": "Photo: Paul Gierszewski, public domain, via Wikimedia Commons"
     },
     "es": {
      "assunto": "Aventura en el Ártico",
      "titulo": "Alrededor de Baffin, con el barco en la mochila",
      "resumo": "Los estadounidenses Caleb McDaniels, de 25 años, y Henry Penfold, de 22, cerraron en 145 días un circuito de 3.262 km por la quinta isla más grande del mundo, con esquís, a pie y en botes inflables.",
-     "alt": "",
-     "credito": ""
+     "alt": "Una persona con mochila camina sola por un valle de arena, entre paredones, con el pico Thor al fondo",
+     "credito": "Foto: Paul Gierszewski, dominio público, vía Wikimedia Commons"
     },
     "fr": {
      "assunto": "Aventure en Arctique",
      "titulo": "Autour de Baffin, le bateau dans le sac à dos",
      "resumo": "Les Américains Caleb McDaniels, 25 ans, et Henry Penfold, 22 ans, ont bouclé en 145 jours un circuit de 3 262 km sur la cinquième plus grande île du monde, à ski, à pied et en bateau gonflable.",
-     "alt": "",
-     "credito": ""
+     "alt": "Une personne seule, sac au dos, traverse une vallée de sable entre des parois, avec le pic Thor au fond",
+     "credito": "Photo : Paul Gierszewski, domaine public, via Wikimedia Commons"
     }
    }
   },
