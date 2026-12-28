@@ -1,21 +1,13 @@
-publicados 312 | no mapa 294 | sem ponto 18 | SEM REGISTRO 0
-por precisão: {'cidade': 242, 'disputado': 20, 'regiao': 34, 'pais': 14, 'desconhecido': 2}
-por confirmação: {'forte': 99, 'sem_confirmacao': 89, 'segunda': 124}
-por categoria: Oceanos e navegação 57, Polos 51, Desertos e grandes travessias 47, Ciência 32, Montanhas 31, Heróis Invisíveis 25, Aviação 17, Sertão e povos indígenas 14, Espaço e estratosfera 11, Rios e grandes descidas 11, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
-{'sem ponto': 18}
+publicados 333 | no mapa 313 | sem ponto 20 | SEM REGISTRO 0
+por precisão: {'cidade': 254, 'disputado': 23, 'regiao': 38, 'desconhecido': 4, 'pais': 14}
+por confirmação: {'forte': 113, 'segunda': 131, 'sem_confirmacao': 89}
+por categoria: Oceanos e navegação 59, Polos 54, Desertos e grandes travessias 50, Ciência 36, Montanhas 33, Heróis Invisíveis 25, Aviação 19, Sertão e povos indígenas 17, Rios e grandes descidas 13, Espaço e estratosfera 11, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
+{'sem ponto': 20}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
 ERROS de conferência (fora do mapa):
 registro pronto, perfil ainda não publicado:
-  enrique-of-malacca
-  faxian
-  ibn-fadlan
-  ibn-jubayr
-  isabel-barreto
-  naomi-uemura
-  nobu-shirase
-  therese-of-bavaria
 atenção:
   abdullah-susi: sem anos no kicker nem nos dados para o Google
   kintup: sem anos no kicker nem nos dados para o Google
 fichas, lugares da vida e teses:
-  com ficha 320 | com lugares 315 | com teses 24
+  com ficha 333 | com lugares 328 | com teses 24
