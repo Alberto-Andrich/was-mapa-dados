@@ -1,0 +1,1924 @@
+[
+ {
+  "slug": "harrison-maskelyne-longitude",
+  "ordem": 36,
+  "lugar": {
+   "pt": "Barbados",
+   "en": "Barbados",
+   "es": "Barbados",
+   "fr": "Barbade"
+  },
+  "anos": "1763-1765",
+  "area": "mapas",
+  "fim": "pedacos",
+  "titulo": {
+   "pt": "Harrison x Maskelyne: o relógio ou a Lua",
+   "en": "Harrison vs Maskelyne: the watch or the Moon",
+   "es": "Harrison x Maskelyne: el reloj o la Luna",
+   "fr": "Harrison x Maskelyne : la montre ou la Lune"
+  },
+  "pergunta": {
+   "pt": "Como saber a longitude no meio do mar?",
+   "en": "How do you find your longitude at sea?",
+   "es": "¿Cómo saber la longitud en medio del mar?",
+   "fr": "Comment connaître sa longitude en pleine mer ?"
+  },
+  "a": {
+   "nome": "John Harrison",
+   "quem": {
+    "pt": "carpinteiro inglês que virou relojoeiro",
+    "en": "English carpenter who became a clockmaker",
+    "es": "carpintero inglés que se hizo relojero",
+    "fr": "charpentier anglais devenu horloger"
+   },
+   "ideia": {
+    "pt": "Um relógio que não erra no balanço do navio diz a longitude a qualquer marinheiro.",
+    "en": "A watch that keeps time on a rolling ship gives any sailor the longitude.",
+    "es": "Un reloj que no falla con el vaivén del barco da la longitud a cualquier marinero.",
+    "fr": "Une montre qui reste juste malgré le roulis donne la longitude à tout marin."
+   }
+  },
+  "b": {
+   "nome": "Nevil Maskelyne",
+   "quem": {
+    "pt": "astrônomo e clérigo inglês",
+    "en": "English astronomer and clergyman",
+    "es": "astrónomo y clérigo inglés",
+    "fr": "astronome et homme d’Église anglais"
+   },
+   "ideia": {
+    "pt": "O céu é o relógio mais seguro: basta medir a distância entre a Lua e as estrelas.",
+    "en": "The sky is the surest clock: just measure how far the Moon stands from the stars.",
+    "es": "El cielo es el reloj más seguro: basta medir la distancia entre la Luna y las estrellas.",
+    "fr": "Le ciel est l’horloge la plus sûre : il suffit de mesurer la distance entre la Lune et les étoiles."
+   }
+  },
+  "historia": {
+   "pt": "Em maio de 1764, William Harrison desembarca em Barbados com um relógio feito pelo pai, o H4. Quem o espera para julgar a prova é Nevil Maskelyne, que defende outro método e o testou na própria viagem. William reclama: o juiz também é concorrente. Os dois acertam uma divisão das medidas.\n\nA pergunta valia vidas. Sem longitude, o navio não sabia a que distância estava das pedras. Harrison confiava na máquina. Maskelyne confiava na Lua e em boas tabelas.\n\nO resultado saiu claro. Depois de semanas no mar, o relógio errou cerca de 10 milhas. A Lua errou cerca de 30. O relógio foi mais exato. Só que era único e caríssimo, enquanto as tabelas cabiam num livro. Por isso, em 1765, a comissão aprovou os dois. James Cook usou a Lua na primeira viagem e, na segunda, uma cópia do relógio, que chamou de guia que nunca falha.",
+   "en": "In May 1764 William Harrison lands in Barbados with a watch made by his father, the H4. Nevil Maskelyne is waiting to judge the trial. He favours another method and tested it on the way out. William objects: the judge is also a rival. They agree to share the measurements.\n\nLives hung on the question. Without longitude, a ship could not tell how far it was from the rocks. Harrison trusted the machine. Maskelyne trusted the Moon and good tables.\n\nThe result was clear. After weeks at sea, the watch was out by about 10 miles. The Moon was out by about 30. The watch was more accurate. But it was unique and costly, while the tables fitted in a book. So in 1765 the board approved both. James Cook used the Moon on his first voyage and, on the second, a copy of the watch, his never-failing guide.",
+   "es": "En mayo de 1764, William Harrison desembarca en Barbados con un reloj hecho por su padre, el H4. Lo espera, para juzgar la prueba, Nevil Maskelyne, que defiende otro método y lo ensayó en su viaje. William protesta: el juez también compite. Acuerdan repartirse las medidas.\n\nDe la pregunta dependían vidas. Sin longitud, el barco no sabía a qué distancia estaban las rocas. Harrison confiaba en la máquina. Maskelyne, en la Luna y en unas buenas tablas.\n\nEl resultado fue claro. Tras semanas en el mar, el reloj se desvió unas 10 millas. La Luna, unas 30. El reloj fue más exacto. Pero era único y carísimo, y las tablas cabían en un libro. Por eso, en 1765, la comisión aprobó los dos. James Cook usó la Luna en su primer viaje y, en el segundo, una copia del reloj, a la que llamó guía que nunca falla.",
+   "fr": "En mai 1764, William Harrison débarque à la Barbade avec une montre fabriquée par son père, la H4. Pour juger l’essai, Nevil Maskelyne l’attend. Il défend une autre méthode, testée pendant sa traversée. William proteste : le juge est aussi un concurrent. Ils s’entendent sur le partage des mesures.\n\nDes vies en dépendaient. Sans longitude, un navire ignorait à quelle distance étaient les rochers. Harrison se fiait à la machine. Maskelyne, à la Lune et à de bonnes tables.\n\nLe résultat fut net. Après des semaines en mer, la montre se trompait d’environ 10 milles, la Lune d’environ 30. La montre était plus exacte. Mais elle était unique et hors de prix, alors que les tables tenaient dans un livre. En 1765, la commission approuva donc les deux. James Cook utilisa la Lune lors de son premier voyage puis, au deuxième, une copie de la montre, qu’il appelait son guide infaillible."
+  },
+  "viagem": {
+   "pt": "A travessia da Inglaterra a Barbados, com o relógio e a Lua postos à prova no mesmo porto.",
+   "en": "The crossing from England to Barbados, with watch and Moon tested in the same port.",
+   "es": "La travesía de Inglaterra a Barbados, con el reloj y la Luna puestos a prueba en el mismo puerto.",
+   "fr": "La traversée de l’Angleterre à la Barbade, avec la montre et la Lune mises à l’épreuve dans le même port."
+  },
+  "errado": {
+   "pt": "Que Maskelyne foi só o vilão que barrou o gênio. O método dele funcionava, e os navegadores o usaram enquanto os relógios eram raros e caros.",
+   "en": "That Maskelyne was merely the villain who blocked a genius. His method worked, and navigators used it while watches were rare and costly.",
+   "es": "Que Maskelyne fue solo el villano que frenó al genio. Su método funcionaba, y los navegantes lo usaron mientras los relojes eran raros y caros.",
+   "fr": "Que Maskelyne ne fut que le méchant qui barra la route au génie. Sa méthode marchait, et les marins l’utilisèrent tant que les montres étaient rares et chères."
+  },
+  "ligacoes": [
+   "/explorers/john-harrison",
+   "/indicacoes-de-literatura/longitude",
+   "/explorers/james-cook",
+   "/historic-expeditions/cook-endeavour-voyage"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Gravura de John Harrison sentado, com seus relógios ao lado",
+    "en": "Engraving of John Harrison seated beside his timekeepers",
+    "es": "Grabado de John Harrison sentado junto a sus relojes",
+    "fr": "Gravure de John Harrison assis près de ses horloges"
+   },
+   "procurar": "John Harrison's portrait.jpg: gravura de P. J. Tassaert, 1768, a partir do óleo de Thomas King. Nome visto na página de arquivo da Wikipédia em inglês; falta confirmar licença no Commons",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Royal Museums Greenwich: Harrison, o H4 e as provas no mar",
+    "url": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem"
+   },
+   {
+    "titulo": "MacTutor, Universidade de St Andrews: Nevil Maskelyne",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Maskelyne/"
+   },
+   {
+    "titulo": "Royal Museums Greenwich: de Cook ao GPS",
+    "url": "https://www.rmg.co.uk/stories/topics/navigating-captain-cook-gps"
+   }
+  ]
+ },
+ {
+  "slug": "pasteur-pouchet-spontaneous-generation",
+  "ordem": 37,
+  "lugar": {
+   "pt": "Mer de Glace, Alpes",
+   "en": "Mer de Glace, Alps",
+   "es": "Mer de Glace, Alpes",
+   "fr": "Mer de Glace, Alpes"
+  },
+  "anos": "1859-1864",
+  "area": "vida",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Pasteur x Pouchet: a vida nasce do nada?",
+   "en": "Pasteur vs Pouchet: does life come from nothing?",
+   "es": "Pasteur x Pouchet: ¿la vida nace de la nada?",
+   "fr": "Pasteur x Pouchet : la vie naît-elle de rien ?"
+  },
+  "pergunta": {
+   "pt": "Os micróbios nascem sozinhos ou chegam pelo ar?",
+   "en": "Do microbes arise by themselves or arrive in the air?",
+   "es": "¿Los microbios nacen solos o llegan por el aire?",
+   "fr": "Les microbes naissent-ils seuls ou arrivent-ils par l’air ?"
+  },
+  "a": {
+   "nome": "Louis Pasteur",
+   "quem": {
+    "pt": "químico francês",
+    "en": "French chemist",
+    "es": "químico francés",
+    "fr": "chimiste français"
+   },
+   "ideia": {
+    "pt": "Os micróbios viajam na poeira do ar. Onde o ar é limpo, o caldo não estraga.",
+    "en": "Microbes travel on dust in the air. Where the air is clean, broth does not spoil.",
+    "es": "Los microbios viajan en el polvo del aire. Donde el aire es limpio, el caldo no se estropea.",
+    "fr": "Les microbes voyagent sur les poussières de l’air. Là où l’air est pur, le bouillon ne s’altère pas."
+   }
+  },
+  "b": {
+   "nome": "Félix-Archimède Pouchet",
+   "quem": {
+    "pt": "naturalista, diretor do museu de Rouen",
+    "en": "naturalist, director of the Rouen museum",
+    "es": "naturalista, director del museo de Ruan",
+    "fr": "naturaliste, directeur du muséum de Rouen"
+   },
+   "ideia": {
+    "pt": "Seres muito simples se formam sozinhos em matéria morta. Se viessem do ar, ele seria uma névoa densa.",
+    "en": "Very simple beings form by themselves in dead matter. If they were airborne, air would be thick.",
+    "es": "Seres muy simples se forman solos en la materia muerta. Si vinieran del aire, este sería una niebla espesa.",
+    "fr": "Des êtres très simples se forment seuls dans la matière morte. S’ils venaient de l’air, il en serait épais."
+   }
+  },
+  "historia": {
+   "pt": "Setembro de 1860. Um homem sobe a trilha da Mer de Glace, em Chamonix, com um guia e uma mula carregada de frascos de vidro. É Louis Pasteur. Lá no alto, perto do gelo, ele ergue cada frasco, abre a ponta, deixa entrar o ar e fecha com fogo.\n\nDentro há um caldo fervido. Se a vida nascesse sozinha, como dizia Félix Pouchet, bastaria o ar para o caldo turvar em qualquer lugar. Se os micróbios viessem de carona na poeira, o ar da montanha daria poucos.\n\nDos 20 frascos abertos ali, só um turvou. No pátio do Observatório de Paris, tinham turvado todos os 11. Pouchet também subiu, com dois colegas, à Maladeta, nos Pireneus. Os oito frascos dele turvaram. O feno que usava guardava esporos que aguentam a fervura. Ele leu o resultado como vitória, mas estava errado: a vida que apareceu já estava lá dentro.",
+   "en": "September 1860. A man climbs the path to the Mer de Glace, at Chamonix, with a guide and a mule loaded with glass flasks. It is Louis Pasteur. High up, near the ice, he raises each flask, opens the tip, lets the air in and seals it with a flame.\n\nInside is boiled broth. If life arose by itself, as Félix Pouchet said, air alone would cloud the broth anywhere. If microbes were hitching a ride on dust, mountain air would bring few of them.\n\nOf the 20 flasks opened there, only one clouded. In the courtyard of the Paris Observatory, all 11 had. Pouchet climbed too, with two colleagues, on the Maladeta in the Pyrenees. His eight flasks all clouded. The hay he used held spores that survive boiling. He read the result as a victory, but he was wrong: the life that appeared was already inside.",
+   "es": "Septiembre de 1860. Un hombre sube por el sendero de la Mer de Glace, en Chamonix, con un guía y una mula cargada de frascos de vidrio. Es Louis Pasteur. Arriba, cerca del hielo, levanta cada frasco, abre la punta, deja entrar el aire y lo cierra al fuego.\n\nDentro hay un caldo hervido. Si la vida naciera sola, como decía Félix Pouchet, bastaría el aire para enturbiarlo en cualquier lugar. Si los microbios viajaran en el polvo, el aire de la montaña traería pocos.\n\nDe los 20 frascos abiertos allí, solo uno se enturbió. En el patio del Observatorio de París se habían enturbiado los 11. Pouchet también subió, con dos colegas, a la Maladeta, en los Pirineos. Sus ocho frascos se enturbiaron. El heno que usaba guardaba esporas que resisten el hervor. Lo leyó como una victoria, pero se equivocaba: la vida que apareció ya estaba dentro.",
+   "fr": "Septembre 1860. Un homme monte le sentier de la Mer de Glace, à Chamonix, avec un guide et une mule chargée de ballons de verre. C’est Louis Pasteur. Là-haut, près de la glace, il lève chaque ballon, ouvre la pointe, laisse entrer l’air et referme à la flamme.\n\nDedans, un bouillon bouilli. Si la vie naissait seule, comme le disait Félix Pouchet, l’air suffirait à le troubler partout. Si les microbes voyageaient sur la poussière, l’air de la montagne en apporterait peu.\n\nSur les 20 ballons ouverts là, un seul s’altéra. Dans la cour de l’Observatoire de Paris, les 11 s’étaient troublés. Pouchet monta aussi, avec deux collègues, à la Maladeta, dans les Pyrénées. Ses huit ballons se troublèrent tous. Le foin qu’il employait contenait des spores qui résistent à l’ébullition. Il y vit une victoire, mais il avait tort : la vie apparue était déjà dedans."
+  },
+  "viagem": {
+   "pt": "Vinte frascos de caldo abertos a 2.000 metros, na Mer de Glace, e comparados com os abertos em Paris.",
+   "en": "Twenty flasks of broth opened at 2,000 metres on the Mer de Glace, compared with those opened in Paris.",
+   "es": "Veinte frascos de caldo abiertos a 2.000 metros, en la Mer de Glace, comparados con los abiertos en París.",
+   "fr": "Vingt ballons de bouillon ouverts à 2 000 mètres, à la Mer de Glace, comparés à ceux ouverts à Paris."
+  },
+  "errado": {
+   "pt": "Que os frascos de Pouchet não turvavam de verdade. Turvavam. Pasteur criticou o número pequeno, e a explicação completa está nos esporos do feno, que resistem à fervura.",
+   "en": "That Pouchet’s flasks never really clouded. They did. Pasteur objected to how few there were, and the full answer lies in hay spores, which survive boiling.",
+   "es": "Que los frascos de Pouchet no se enturbiaban de verdad. Sí lo hacían. Pasteur criticó que fueran pocos, y la explicación completa son las esporas del heno, que resisten el hervor.",
+   "fr": "Que les ballons de Pouchet ne se troublaient pas vraiment. Si. Pasteur les jugea trop peu nombreux, et l’explication complète tient aux spores du foin, qui résistent à l’ébullition."
+  },
+  "ligacoes": [
+   "/destinations/mont-blanc-chamonix",
+   "/destinations/ordesa-y-monte-perdido-national-park"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "A geleira Mer de Glace, acima de Chamonix, em gravura antiga",
+    "en": "The Mer de Glace glacier above Chamonix in an old engraving",
+    "es": "El glaciar Mer de Glace, sobre Chamonix, en un grabado antiguo",
+    "fr": "La Mer de Glace, au-dessus de Chamonix, sur une gravure ancienne"
+   },
+   "procurar": "retrato de Louis Pasteur por Nadar, ou gravura do século 19 da Mer de Glace em Chamonix",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Louis Pasteur, lição de 19 de maio de 1861: Wikisource",
+    "url": "https://fr.wikisource.org/wiki/Sur_les_corpuscules_organis%C3%A9s_qui_existent_dans_l%E2%80%99atmosph%C3%A8re"
+   },
+   {
+    "titulo": "Carl Zimmer: Pasteur atrás dos germes do ar",
+    "url": "https://carlzimmer.com/louis-pasteurs-relentless-hunt-for-germs-floating-in-the-air/"
+   },
+   {
+    "titulo": "Meer: o fim da geração espontânea",
+    "url": "https://www.meer.com/fr/67428-la-fin-des-generations-spontanees"
+   },
+   {
+    "titulo": "Os heterogenistas nas geleiras da Maladeta, folheto da época: National Library of Medicine",
+    "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101638708-bk"
+   }
+  ]
+ },
+ {
+  "slug": "buache-humboldt-casiquiare",
+  "ordem": 38,
+  "lugar": {
+   "pt": "Alto Orinoco, Venezuela",
+   "en": "Upper Orinoco, Venezuela",
+   "es": "Alto Orinoco, Venezuela",
+   "fr": "Haut-Orénoque, Venezuela"
+  },
+  "anos": "1744-1800",
+  "area": "mapas",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Buache x Humboldt: o rio que liga dois rios",
+   "en": "Buache vs Humboldt: the river that joins two rivers",
+   "es": "Buache x Humboldt: el río que une dos ríos",
+   "fr": "Buache x Humboldt : la rivière qui relie deux fleuves"
+  },
+  "pergunta": {
+   "pt": "O Orinoco e o Amazonas se encontram?",
+   "en": "Do the Orinoco and the Amazon connect?",
+   "es": "¿Se comunican el Orinoco y el Amazonas?",
+   "fr": "L’Orénoque et l’Amazone communiquent-ils ?"
+  },
+  "a": {
+   "nome": "Philippe Buache",
+   "quem": {
+    "pt": "geógrafo da Academia de Ciências, em Paris",
+    "en": "geographer at the Academy of Sciences in Paris",
+    "es": "geógrafo de la Academia de Ciencias de París",
+    "fr": "géographe à l’Académie des sciences de Paris"
+   },
+   "ideia": {
+    "pt": "Montanhas separam as grandes bacias. Um rio que ligasse duas delas seria uma monstruosidade geográfica.",
+    "en": "Mountains separate the great basins. A river joining two of them would be a geographical monstrosity.",
+    "es": "Las montañas separan las grandes cuencas. Un río que uniera dos sería una monstruosidad geográfica.",
+    "fr": "Les montagnes séparent les grands bassins. Une rivière qui en relierait deux serait une monstruosité géographique."
+   }
+  },
+  "b": {
+   "nome": "Alexander von Humboldt",
+   "quem": {
+    "pt": "naturalista e viajante prussiano",
+    "en": "Prussian naturalist and traveller",
+    "es": "naturalista y viajero prusiano",
+    "fr": "naturaliste et voyageur prussien"
+   },
+   "ideia": {
+    "pt": "Rio não se decide na mesa. É preciso descer de canoa e medir a posição pelas estrelas.",
+    "en": "Rivers are not settled at a desk. You must go by canoe and fix your position by the stars.",
+    "es": "Los ríos no se deciden en un escritorio. Hay que ir en canoa y medir la posición por las estrellas.",
+    "fr": "Un fleuve ne se décide pas au bureau. Il faut y aller en canoë et mesurer sa position aux étoiles."
+   }
+  },
+  "historia": {
+   "pt": "Em Paris, Philippe Buache desenha uma cadeia de montanhas entre o Orinoco e o Rio Negro. Ele nunca esteve ali. Sua teoria pede que toda grande bacia seja cercada por serras. Os indígenas falam de um caminho por água? Para ele, só carregavam a canoa por um trecho curto de terra.\n\nEm maio de 1800, Alexander von Humboldt e Aimé Bonpland entram de canoa no Casiquiare, vindos do Rio Negro. Remam cerca de dez dias e saem no Orinoco. A serra do mapa não existe. Humboldt brinca que passou de noite, embarcado, por cima dela.\n\nBuache já tinha morrido, e estava errado. O Casiquiare é um canal natural de uns 350 quilômetros. Leva ao Rio Negro, e dali ao Amazonas, de 20% a 30% da água do alto Orinoco. Quem morava ali sabia disso havia muito tempo. Em Paris, faltou acreditar neles.",
+   "en": "In Paris, Philippe Buache draws a chain of mountains between the Orinoco and the Rio Negro. He has never been there. His theory requires every great basin to be ringed by ranges. Indigenous people speak of a way by water? He thinks they merely carried canoes over a short stretch of land.\n\nIn May 1800 Alexander von Humboldt and Aimé Bonpland enter the Casiquiare by canoe from the Rio Negro. They travel for about ten days and come out on the Orinoco. The range on the map does not exist. Humboldt jokes that he crossed it at night, afloat.\n\nBuache was dead by then, and he was wrong. The Casiquiare is a natural channel some 350 kilometres long. It carries 20% to 30% of the upper Orinoco’s water to the Rio Negro, and so to the Amazon. The people living there had long known it. Paris had not believed them.",
+   "es": "En París, Philippe Buache dibuja una cadena de montañas entre el Orinoco y el Río Negro. Nunca ha estado allí. Su teoría exige que toda gran cuenca esté rodeada de sierras. ¿Los indígenas hablan de un camino por agua? Según él, solo cargaban la canoa por un corto tramo de tierra.\n\nEn mayo de 1800, Alexander von Humboldt y Aimé Bonpland entran en canoa en el Casiquiare desde el Río Negro. Navegan unos diez días y salen al Orinoco. La sierra del mapa no existe. Humboldt bromea con que la cruzó de noche, embarcado.\n\nBuache ya había muerto, y estaba equivocado. El Casiquiare es un canal natural de unos 350 kilómetros. Lleva al Río Negro, y de ahí al Amazonas, entre el 20% y el 30% del agua del alto Orinoco. Quienes vivían allí lo sabían desde hacía mucho. En París no les creyeron.",
+   "fr": "À Paris, Philippe Buache dessine une chaîne de montagnes entre l’Orénoque et le Rio Negro. Il n’y est jamais allé. Sa théorie veut que chaque grand bassin soit entouré de reliefs. Les Autochtones parlent d’un passage par eau ? Selon lui, ils portaient simplement leur canoë sur une courte distance.\n\nEn mai 1800, Alexander von Humboldt et Aimé Bonpland s’engagent en canoë sur le Casiquiare depuis le Rio Negro. Ils naviguent une dizaine de jours et débouchent sur l’Orénoque. La chaîne de la carte n’existe pas. Humboldt plaisante : il l’a franchie de nuit, en bateau.\n\nBuache était déjà mort, et il avait tort. Le Casiquiare est un canal naturel d’environ 350 kilomètres. Il porte au Rio Negro, puis à l’Amazone, de 20 % à 30 % des eaux du haut Orénoque. Ceux qui vivaient là le savaient depuis longtemps. À Paris, on ne les avait pas crus."
+  },
+  "viagem": {
+   "pt": "Dez dias de canoa pelo Casiquiare, em maio de 1800, com a posição medida pelos astros.",
+   "en": "Ten days by canoe on the Casiquiare in May 1800, with positions fixed by the stars.",
+   "es": "Diez días en canoa por el Casiquiare, en mayo de 1800, con la posición medida por los astros.",
+   "fr": "Dix jours en canoë sur le Casiquiare, en mai 1800, avec la position mesurée aux astres."
+  },
+  "errado": {
+   "pt": "Que Humboldt descobriu o Casiquiare. Os indígenas já o usavam, traficantes portugueses também, e o jesuíta Manuel Román o registrou em 1744. Humboldt mediu e encerrou a dúvida.",
+   "en": "That Humboldt discovered the Casiquiare. Indigenous people already used it, so did Portuguese traders, and the Jesuit Manuel Román recorded it in 1744. Humboldt measured it and ended the doubt.",
+   "es": "Que Humboldt descubrió el Casiquiare. Los indígenas ya lo usaban, también traficantes portugueses, y el jesuita Manuel Román lo registró en 1744. Humboldt lo midió y cerró la duda.",
+   "fr": "Que Humboldt a découvert le Casiquiare. Les Autochtones l’utilisaient déjà, des trafiquants portugais aussi, et le jésuite Manuel Román le signala en 1744. Humboldt le mesura et leva le doute."
+  },
+  "ligacoes": [
+   "/explorers/alexander-von-humboldt",
+   "/explorers/aime-bonpland",
+   "/explorers/charles-marie-de-la-condamine",
+   "/historic-expeditions/humboldt-bonpland-americas",
+   "/indicacoes-de-literatura/personal-narrative-humboldt"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Mapa antigo do canal Casiquiare, entre o Orinoco e o Rio Negro",
+    "en": "Old map of the Casiquiare channel between the Orinoco and the Rio Negro",
+    "es": "Mapa antiguo del canal Casiquiare, entre el Orinoco y el Río Negro",
+    "fr": "Carte ancienne du canal du Casiquiare, entre l’Orénoque et le Rio Negro"
+   },
+   "procurar": "retrato de Humboldt por Friedrich Georg Weitsch, ou mapa do Casiquiare feito por Humboldt",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Bernard Debarbieux: Buache e Humboldt, Universidade de Genebra",
+    "url": "https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download"
+   },
+   {
+    "titulo": "O canal Casiquiare, revista Water, 2019",
+    "url": "https://mdpi-res.com/d_attachment/water/water-11-02068/article_deploy/water-11-02068-v2.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "shipton-hunt-everest-style",
+  "ordem": 39,
+  "lugar": {
+   "pt": "Everest, Himalaia",
+   "en": "Everest, Himalaya",
+   "es": "Everest, Himalaya",
+   "fr": "Everest, Himalaya"
+  },
+  "anos": "1935-1953",
+  "area": "terra",
+  "fim": "pedacos",
+  "titulo": {
+   "pt": "Shipton x Hunt: poucos amigos ou um exército?",
+   "en": "Shipton vs Hunt: a few friends or an army?",
+   "es": "Shipton x Hunt: ¿pocos amigos o un ejército?",
+   "fr": "Shipton x Hunt : quelques amis ou une armée ?"
+  },
+  "pergunta": {
+   "pt": "Montanha grande pede expedição grande?",
+   "en": "Does a big mountain need a big expedition?",
+   "es": "¿Una montaña grande pide una expedición grande?",
+   "fr": "Une grande montagne exige-t-elle une grande expédition ?"
+  },
+  "a": {
+   "nome": "Eric Shipton",
+   "quem": {
+    "pt": "alpinista e explorador britânico",
+    "en": "British mountaineer and explorer",
+    "es": "alpinista y explorador británico",
+    "fr": "alpiniste et explorateur britannique"
+   },
+   "ideia": {
+    "pt": "Um grupo pequeno, leve e bem alimentado com comida local vai mais longe que uma caravana.",
+    "en": "A small, light party, fed on local food, goes farther than a caravan.",
+    "es": "Un grupo pequeño, ligero y alimentado con comida local llega más lejos que una caravana.",
+    "fr": "Un petit groupe léger, nourri de produits locaux, va plus loin qu’une caravane."
+   }
+  },
+  "b": {
+   "nome": "John Hunt",
+   "quem": {
+    "pt": "coronel britânico, chefe da expedição de 1953",
+    "en": "British colonel, leader of the 1953 expedition",
+    "es": "coronel británico, jefe de la expedición de 1953",
+    "fr": "colonel britannique, chef de l’expédition de 1953"
+   },
+   "ideia": {
+    "pt": "Para pôr alguém no cume do Everest é preciso plano, oxigênio e uma equipe grande atrás.",
+    "en": "Putting someone on top of Everest takes a plan, oxygen and a large team behind them.",
+    "es": "Para poner a alguien en la cima del Everest hacen falta plan, oxígeno y un gran equipo detrás.",
+    "fr": "Pour mener quelqu’un au sommet de l’Everest, il faut un plan, de l’oxygène et une grande équipe."
+   }
+  },
+  "historia": {
+   "pt": "Em 1935, Eric Shipton chefia no Everest um grupo de sete, com 15 carregadores sherpas e bhotias. Entre os estreantes, Tenzing Norgay. Compram carneiro e ovos pelo caminho e, em alguns dias, comem mais de cem ovos. A missão é estudar a montanha. De quebra, pelas contas de Shipton, sobem 26 picos com mais de 6 mil metros.\n\nShipton volta convencido de que o grupo leve funciona. O Comitê do Everest pensa diferente. Em 1953, quer chegar ao cume e põe no comando o coronel John Hunt, com uma equipe numerosa, oxigênio e mais de uma dupla para o ataque final. Shipton sai do projeto.\n\nO plano de Hunt deu certo: Tenzing e Edmund Hillary chegaram ao topo em 29 de maio. Mas a rota tinha sido achada em 1951, num reconhecimento chefiado por Shipton. Hunt acertou sobre aquele cume. Shipton acertou sobre como explorar gastando e pesando pouco.",
+   "en": "In 1935 Eric Shipton leads a party of seven to Everest, with 15 Sherpa and Bhutia porters. One of the newcomers is Tenzing Norgay. They buy sheep and eggs along the way and on some days eat more than a hundred eggs. The job is to study the mountain. By Shipton’s count, they climb 26 peaks above 20,000 feet.\n\nHe comes home sure that a light party works. The Everest committee thinks otherwise. In 1953 it wants the summit and gives command to Colonel John Hunt, with a large team, oxygen and more than one pair for the final push. Shipton leaves the project.\n\nHunt’s plan worked: Tenzing and Edmund Hillary reached the top on 29 May. But the route had been found in 1951, on a reconnaissance led by Shipton. Hunt was right about that summit. Shipton was right about exploring at low cost and with little weight.",
+   "es": "En 1935, Eric Shipton dirige en el Everest un grupo de siete, con 15 porteadores sherpas y bhotias. Uno de los novatos es Tenzing Norgay. Compran cordero y huevos por el camino y algunos días comen más de cien huevos. La misión es estudiar la montaña. De paso, según Shipton, suben 26 picos de más de 6.000 metros.\n\nShipton vuelve convencido de que el grupo ligero funciona. El Comité del Everest piensa distinto. En 1953 quiere la cima y pone al mando al coronel John Hunt, con un equipo numeroso, oxígeno y más de una pareja para el asalto final. Shipton deja el proyecto.\n\nEl plan de Hunt salió bien: Tenzing y Edmund Hillary llegaron arriba el 29 de mayo. Pero la ruta se había hallado en 1951, en un reconocimiento dirigido por Shipton. Hunt acertó sobre aquella cima. Shipton acertó sobre cómo explorar con poco gasto y poco peso.",
+   "fr": "En 1935, Eric Shipton mène à l’Everest un groupe de sept, avec 15 porteurs sherpas et bhotias. Parmi les débutants, Tenzing Norgay. Ils achètent moutons et œufs en route et mangent certains jours plus de cent œufs. La mission est d’étudier la montagne. Au passage, selon Shipton, ils gravissent 26 sommets de plus de 6 000 mètres.\n\nShipton rentre convaincu qu’un groupe léger suffit. Le comité de l’Everest pense autrement. En 1953, il veut le sommet et confie le commandement au colonel John Hunt, avec une équipe nombreuse, de l’oxygène et plus d’une cordée pour l’assaut final. Shipton quitte le projet.\n\nLe plan de Hunt réussit : Tenzing et Edmund Hillary arrivent en haut le 29 mai. Mais la voie avait été trouvée en 1951, lors d’une reconnaissance menée par Shipton. Hunt avait raison pour ce sommet. Shipton avait raison sur l’art d’explorer à peu de frais et sans poids."
+  },
+  "viagem": {
+   "pt": "O reconhecimento leve de 1935 e a grande expedição de 1953, na mesma montanha.",
+   "en": "The light reconnaissance of 1935 and the big expedition of 1953, on the same mountain.",
+   "es": "El reconocimiento ligero de 1935 y la gran expedición de 1953, en la misma montaña.",
+   "fr": "La reconnaissance légère de 1935 et la grande expédition de 1953, sur la même montagne."
+  },
+  "errado": {
+   "pt": "Que Shipton não teve parte na vitória. Foi ele quem chefiou, em 1951, o grupo que achou a rota pelo sul, e chamou Hillary de última hora.",
+   "en": "That Shipton had no part in the victory. In 1951 he led the party that found the southern route, and he added Hillary at the last moment.",
+   "es": "Que Shipton no tuvo parte en la victoria. En 1951 dirigió el grupo que halló la ruta del sur, y sumó a Hillary a última hora.",
+   "fr": "Que Shipton n’eut aucune part à la victoire. En 1951, il dirigeait le groupe qui trouva la voie sud, et il y ajouta Hillary au dernier moment."
+  },
+  "ligacoes": [
+   "/explorers/eric-shipton",
+   "/explorers/tenzing-norgay",
+   "/explorers/edmund-hillary",
+   "/historic-expeditions/everest-1953",
+   "/indicacoes-de-literatura/the-ascent-of-everest-hunt",
+   "/indicacoes-de-literatura/blank-on-the-map"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "A face norte do Everest vista do Tibete",
+    "en": "The north face of Everest seen from Tibet",
+    "es": "La cara norte del Everest vista desde el Tíbet",
+    "fr": "La face nord de l’Everest vue du Tibet"
+   },
+   "procurar": "vista da face norte do Everest a partir do Tibete, foto com licença CC; os retratos de Shipton e Hunt podem ter direitos",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Eric Shipton: o reconhecimento de 1935, Himalayan Journal",
+    "url": "https://www.himalayanclub.org/hj/8/1/the-mount-everest-reconnaissance-1935/"
+   },
+   {
+    "titulo": "American Alpine Club: Eric Shipton, 1907 a 1977",
+    "url": "https://americanalpineclub.org/publications/aaj/eric-e-shipton-1907-1977/"
+   },
+   {
+    "titulo": "NOVA, PBS: o primeiro cume",
+    "url": "https://www.pbs.org/wgbh/nova/everest/history/firstsummit.html"
+   },
+   {
+    "titulo": "Poverty Bay Herald, 21/1/1936: os 26 picos",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19360121.2.62"
+   }
+  ]
+ },
+ {
+  "slug": "evans-wace-knossos-mycenae",
+  "ordem": 40,
+  "lugar": {
+   "pt": "Creta e Micenas, Grécia",
+   "en": "Crete and Mycenae, Greece",
+   "es": "Creta y Micenas, Grecia",
+   "fr": "Crète et Mycènes, Grèce"
+  },
+  "anos": "1920-1952",
+  "area": "povos",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Evans x Wace: Creta mandava em Micenas?",
+   "en": "Evans vs Wace: did Crete rule Mycenae?",
+   "es": "Evans x Wace: ¿Creta mandaba en Micenas?",
+   "fr": "Evans x Wace : la Crète dominait-elle Mycènes ?"
+  },
+  "pergunta": {
+   "pt": "Quem mandava no Egeu antes dos gregos clássicos?",
+   "en": "Who ruled the Aegean before the classical Greeks?",
+   "es": "¿Quién mandaba en el Egeo antes de los griegos clásicos?",
+   "fr": "Qui dominait l’Égée avant les Grecs classiques ?"
+  },
+  "a": {
+   "nome": "Arthur Evans",
+   "quem": {
+    "pt": "arqueólogo inglês, escavador de Cnossos",
+    "en": "English archaeologist, excavator of Knossos",
+    "es": "arqueólogo inglés, excavador de Cnosos",
+    "fr": "archéologue anglais, fouilleur de Cnossos"
+   },
+   "ideia": {
+    "pt": "A civilização nasceu em Creta. Micenas foi terra de senhores cretenses.",
+    "en": "Civilisation was born in Crete. Mycenae was a land of Cretan lords.",
+    "es": "La civilización nació en Creta. Micenas fue tierra de señores cretenses.",
+    "fr": "La civilisation est née en Crète. Mycènes était une terre de seigneurs crétois."
+   }
+  },
+  "b": {
+   "nome": "Alan Wace",
+   "quem": {
+    "pt": "arqueólogo inglês, escavador de Micenas",
+    "en": "English archaeologist, excavator of Mycenae",
+    "es": "arqueólogo inglés, excavador de Micenas",
+    "fr": "archéologue anglais, fouilleur de Mycènes"
+   },
+   "ideia": {
+    "pt": "O continente tinha cultura própria e, no fim, foi ele que mandou em Cnossos.",
+    "en": "The mainland had its own culture and, in the end, it was the one ruling Knossos.",
+    "es": "El continente tenía cultura propia y, al final, fue él quien mandó en Cnosos.",
+    "fr": "Le continent avait sa propre culture et, à la fin, c’est lui qui dominait Cnossos."
+   }
+  },
+  "historia": {
+   "pt": "Micenas, 1922. Winifred Lamb escava uma das grandes tumbas redondas do lugar, na equipe de Alan Wace. As camadas de terra mostram que as tumbas foram ficando maiores e melhores com o tempo, ali mesmo. Parece obra de gente da terra.\n\nIsso contraria Arthur Evans, o homem mais ouvido do ramo. Para ele, tudo de grande vinha de Creta, onde tinha achado o palácio de Cnossos e muitas placas de barro com uma escrita que ninguém lia. Em 1923, Wace perdeu o cargo de diretor da Escola Britânica em Atenas.\n\nA resposta veio do barro. Em 1939, Carl Blegen, amigo de Wace, achou placas com a mesma escrita em Pilos, no continente. Em 1952, Michael Ventris conseguiu lê-las: era grego. Então havia gregos no palácio de Cnossos, escrevendo as contas. Evans, já morto, errou sobre quem mandava no fim.",
+   "en": "Mycenae, 1922. Winifred Lamb digs one of the site’s great round tombs, on Alan Wace’s team. The layers of soil show the tombs growing larger and finer over time, right there. It looks like the work of local people.\n\nThat goes against Arthur Evans, the most respected voice in the field. For him everything great came from Crete, where he had found the palace of Knossos and many clay tablets in a script no one could read. In 1923 Wace lost his post as director of the British School at Athens.\n\nThe answer came from the clay. In 1939 Carl Blegen, Wace’s friend, found tablets in the same script at Pylos, on the mainland. In 1952 Michael Ventris read them: they were in Greek. So Greeks were in the palace of Knossos, writing up the accounts. Evans, by then dead, was wrong about who ruled at the end.",
+   "es": "Micenas, 1922. Winifred Lamb excava una de las grandes tumbas redondas del lugar, en el equipo de Alan Wace. Las capas de tierra muestran que las tumbas se hicieron mayores y mejores con el tiempo, allí mismo. Parece obra de gente de la tierra.\n\nEso contradice a Arthur Evans, la voz más escuchada del ramo. Para él, todo lo grande venía de Creta, donde había hallado el palacio de Cnosos y muchas tablillas de barro con una escritura que nadie leía. En 1923, Wace perdió su puesto de director de la Escuela Británica de Atenas.\n\nLa respuesta vino del barro. En 1939, Carl Blegen, amigo de Wace, halló tablillas con la misma escritura en Pilos, en el continente. En 1952, Michael Ventris logró leerlas: era griego. Así que había griegos en el palacio de Cnosos, llevando las cuentas. Evans, ya muerto, se equivocó sobre quién mandaba al final.",
+   "fr": "Mycènes, 1922. Winifred Lamb fouille l’une des grandes tombes rondes du site, dans l’équipe d’Alan Wace. Les couches de terre montrent que les tombes ont grandi sur place, avec le temps. Cela ressemble à l’œuvre de gens du pays.\n\nVoilà qui contredit Arthur Evans, la voix la plus écoutée du métier. Pour lui, tout ce qui était grand venait de Crète, où il avait trouvé le palais de Cnossos et quantité de tablettes d’argile dans une écriture que nul ne lisait. En 1923, Wace perdit son poste de directeur de l’École britannique d’Athènes.\n\nLa réponse vint de l’argile. En 1939, Carl Blegen, ami de Wace, trouva des tablettes de la même écriture à Pylos, sur le continent. En 1952, Michael Ventris parvint à les lire : c’était du grec. Il y avait donc des Grecs au palais de Cnossos, tenant les comptes. Evans, déjà mort, s’était trompé sur les derniers maîtres."
+  },
+  "viagem": {
+   "pt": "As escavações de Micenas e Pilos, e as placas de barro que Ventris leu em 1952.",
+   "en": "The digs at Mycenae and Pylos, and the clay tablets Ventris read in 1952.",
+   "es": "Las excavaciones de Micenas y Pilos, y las tablillas que Ventris leyó en 1952.",
+   "fr": "Les fouilles de Mycènes et de Pylos, et les tablettes d’argile lues par Ventris en 1952."
+  },
+  "errado": {
+   "pt": "Que os cretenses de Cnossos sempre falaram grego. A escrita mais antiga da ilha, a Linear A, é de outra língua, e Creta influenciou muito o continente antes da virada.",
+   "en": "That the people of Knossos always spoke Greek. The island’s older script, Linear A, records another language, and Crete strongly influenced the mainland before the tables turned.",
+   "es": "Que los cretenses de Cnosos siempre hablaron griego. La escritura más antigua de la isla, la Lineal A, es de otra lengua, y Creta influyó mucho en el continente antes del cambio.",
+   "fr": "Que les Crétois de Cnossos ont toujours parlé grec. L’écriture plus ancienne de l’île, le linéaire A, note une autre langue, et la Crète influença beaucoup le continent auparavant."
+  },
+  "ligacoes": [
+   "/destinations/knossos-minoan-crete"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Placa de barro com sinais da escrita Linear B",
+    "en": "Clay tablet with signs of the Linear B script",
+    "es": "Tablilla de barro con signos de la escritura Lineal B",
+    "fr": "Tablette d’argile portant des signes en linéaire B"
+   },
+   "procurar": "placa de barro com escrita Linear B, de Cnossos ou Pilos, com licença CC; ou a Porta dos Leões, em Micenas",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Revista Antiquity, 1954: carta de Alan Wace sobre Micenas e Cnossos",
+    "url": "https://cambridge.org/core/services/aop-cambridge-core/content/view/B0205AC4BAF2AE8480991571F22D7479/S0003598X00021372a.pdf/editorial-notes.pdf"
+   },
+   {
+    "titulo": "Revista Antiquity, 1953: a leitura de Ventris",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16FC6303F5E40C08D626B8D040BE469C/S0003598X00025047a.pdf/editorial-notes.pdf"
+   },
+   {
+    "titulo": "Universidade de Cambridge: arquivo das escavações de Micenas",
+    "url": "https://cudl.lib.cam.ac.uk/collections/mycenae"
+   },
+   {
+    "titulo": "Alan Wace: verbete com bibliografia",
+    "url": "https://en.wikipedia.org/wiki/Alan_Wace"
+   }
+  ]
+ },
+ {
+  "slug": "thompson-knorozov-maya-writing",
+  "ordem": 41,
+  "lugar": {
+   "pt": "Terras maias, México e Guatemala",
+   "en": "Maya lands, Mexico and Guatemala",
+   "es": "Tierras mayas, México y Guatemala",
+   "fr": "Pays maya, Mexique et Guatemala"
+  },
+  "anos": "1952-1973",
+  "area": "povos",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Thompson x Knorozov: as pedras maias falam?",
+   "en": "Thompson vs Knorozov: do the Maya stones speak?",
+   "es": "Thompson x Knórosov: ¿hablan las piedras mayas?",
+   "fr": "Thompson x Knorozov : les pierres mayas parlent-elles ?"
+  },
+  "pergunta": {
+   "pt": "A escrita maia registra sons ou só ideias?",
+   "en": "Does Maya writing record sounds or only ideas?",
+   "es": "¿La escritura maya registra sonidos o solo ideas?",
+   "fr": "L’écriture maya note-t-elle des sons ou seulement des idées ?"
+  },
+  "a": {
+   "nome": "Eric Thompson",
+   "quem": {
+    "pt": "arqueólogo inglês, maior autoridade em glifos maias",
+    "en": "English archaeologist, leading authority on Maya glyphs",
+    "es": "arqueólogo inglés, máxima autoridad en glifos mayas",
+    "fr": "archéologue anglais, grande autorité sur les glyphes mayas"
+   },
+   "ideia": {
+    "pt": "Cada sinal vale uma palavra ou uma ideia. Os textos falam de tempo e de deuses.",
+    "en": "Each sign stands for a word or an idea. The texts speak of time and gods.",
+    "es": "Cada signo vale una palabra o una idea. Los textos hablan del tiempo y de los dioses.",
+    "fr": "Chaque signe vaut un mot ou une idée. Les textes parlent du temps et des dieux."
+   }
+  },
+  "b": {
+   "nome": "Yuri Knorozov",
+   "quem": {
+    "pt": "linguista soviético, nascido na Ucrânia",
+    "en": "Soviet linguist, born in Ukraine",
+    "es": "lingüista soviético, nacido en Ucrania",
+    "fr": "linguiste soviétique, né en Ukraine"
+   },
+   "ideia": {
+    "pt": "Muitos sinais são sílabas. Dá para ler a língua maia em voz alta.",
+    "en": "Many signs are syllables. The Maya language can be read aloud.",
+    "es": "Muchos signos son sílabas. La lengua maya se puede leer en voz alta.",
+    "fr": "Beaucoup de signes sont des syllabes. On peut lire la langue maya à voix haute."
+   }
+  },
+  "historia": {
+   "pt": "Em 1952, um jovem linguista publica em Moscou uma ideia ousada. Yuri Knorozov nunca viu uma cidade maia. Trabalha com cópias de livros antigos e com o “alfabeto” anotado pelo frade Diego de Landa, o mesmo que mandou queimar livros maias.\n\nPara Knorozov, aqueles sinais eram sílabas. Eric Thompson, que conhecia as ruínas como poucos, respondeu com dureza. Quase ninguém quis contrariá-lo.\n\nAs pedras decidiram. Tatiana Proskouriakoff, arquiteta que desenhou Piedras Negras, na Guatemala, notou um padrão nas datas das estelas. Cabiam na vida de uma pessoa: nascimento, posse, morte. Eram reis, e não deuses. Em 1973, num encontro sobre Palenque, a história de quase toda uma dinastia foi lida. Thompson errou no principal, embora seu catálogo de sinais tenha servido a todos. Hoje, crianças maias aprendem na escola a ler os antepassados.",
+   "en": "In 1952 a young linguist publishes a bold idea in Moscow. Yuri Knorozov has never seen a Maya city. He works from copies of old books and from the “alphabet” noted down by the friar Diego de Landa, the same man who had Maya books burned.\n\nFor Knorozov, those signs were syllables. Eric Thompson, who knew the ruins as few others did, answered harshly. Hardly anyone dared to contradict him.\n\nThe stones decided. Tatiana Proskouriakoff, an architect who had drawn Piedras Negras, in Guatemala, noticed a pattern in the dates on its monuments. They fitted a human life: birth, accession, death. These were kings, where Thompson had seen gods. In 1973, at a meeting on Palenque, the story of almost a whole dynasty was read out. Thompson was wrong on the main point, though his catalogue of signs served everyone. Today Maya children learn at school to read their ancestors.",
+   "es": "En 1952, un joven lingüista publica en Moscú una idea audaz. Yuri Knórosov nunca ha visto una ciudad maya. Trabaja con copias de libros antiguos y con el “alfabeto” anotado por fray Diego de Landa, el mismo que mandó quemar libros mayas.\n\nPara Knórosov, aquellos signos eran sílabas. Eric Thompson, que conocía las ruinas como pocos, respondió con dureza. Casi nadie quiso contradecirlo.\n\nDecidieron las piedras. Tatiana Proskouriakoff, arquitecta que había dibujado Piedras Negras, en Guatemala, notó un patrón en las fechas de las estelas. Cabían en la vida de una persona: nacimiento, entronización, muerte. Eran reyes, donde Thompson veía dioses. En 1973, en un encuentro sobre Palenque, se leyó la historia de casi toda una dinastía. Thompson erró en lo principal, aunque su catálogo de signos sirvió a todos. Hoy, niños mayas aprenden en la escuela a leer a sus antepasados.",
+   "fr": "En 1952, un jeune linguiste publie à Moscou une idée audacieuse. Iouri Knorozov n’a jamais vu une cité maya. Il travaille sur des copies de livres anciens et sur l’« alphabet » noté par le frère Diego de Landa, celui-là même qui fit brûler des livres mayas.\n\nPour Knorozov, ces signes étaient des syllabes. Eric Thompson, qui connaissait les ruines comme peu de gens, répondit durement. Presque personne n’osa le contredire.\n\nLes pierres ont tranché. Tatiana Proskouriakoff, architecte qui avait dessiné Piedras Negras, au Guatemala, remarqua un motif dans les dates des stèles. Elles tenaient dans une vie : naissance, avènement, mort. C’étaient des rois, là où Thompson voyait des dieux. En 1973, lors d’une rencontre sur Palenque, on lut l’histoire de presque toute une dynastie. Thompson se trompait sur l’essentiel, même si son catalogue de signes a servi à tous. Aujourd’hui, des enfants mayas apprennent à l’école à lire leurs ancêtres."
+  },
+  "viagem": {
+   "pt": "As datas nas estelas de Piedras Negras, estudadas por Tatiana Proskouriakoff, e a leitura dos reis de Palenque.",
+   "en": "The dates on the Piedras Negras monuments, studied by Tatiana Proskouriakoff, and the reading of Palenque’s kings.",
+   "es": "Las fechas de las estelas de Piedras Negras, estudiadas por Tatiana Proskouriakoff, y la lectura de los reyes de Palenque.",
+   "fr": "Les dates des stèles de Piedras Negras, étudiées par Tatiana Proskouriakoff, et la lecture des rois de Palenque."
+  },
+  "errado": {
+   "pt": "Que Knorozov salvou um livro maia de uma biblioteca em chamas, em Berlim. Ele mesmo desmentiu: não houve fogo, os livros estavam em caixas. E só foi à Guatemala em 1990.",
+   "en": "That Knorozov saved a Maya book from a burning Berlin library. He denied it himself: there was no fire, the books were in boxes. He first reached Guatemala in 1990.",
+   "es": "Que Knórosov salvó un libro maya de una biblioteca en llamas en Berlín. Él mismo lo desmintió: no hubo fuego, los libros estaban en cajas. Solo fue a Guatemala en 1990.",
+   "fr": "Que Knorozov sauva un livre maya d’une bibliothèque en feu à Berlin. Il l’a démenti : pas d’incendie, les livres étaient en caisses. Il n’alla au Guatemala qu’en 1990."
+  },
+  "ligacoes": [
+   "/destinations/palenque",
+   "/destinations/tikal",
+   "/destinations/chichen-itza-and-yucatan-cenotes"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Glifos maias em relevo, em Palenque",
+    "en": "Maya glyphs in relief at Palenque",
+    "es": "Glifos mayas en relieve, en Palenque",
+    "fr": "Glyphes mayas en relief, à Palenque"
+   },
+   "procurar": "glifos maias em estuque do museu de Palenque",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "NOVA, PBS: a linha do tempo da decifração",
+    "url": "https://www.pbs.org/wgbh/nova/mayacode/time-nf.html"
+   },
+   {
+    "titulo": "Knórosov nas terras maias, 1990 e 1992: Redalyc",
+    "url": "https://www.redalyc.org/journal/7238/723880323016/723880323016.pdf"
+   },
+   {
+    "titulo": "Universidade da Carolina do Norte: Yuri Knorozov",
+    "url": "https://exhibits.lib.unc.edu/exhibits/show/maya/decipherment/sistema-pisma-drevnikh-maiia"
+   },
+   {
+    "titulo": "Yuri Knorozov: verbete, com a entrevista de 1998",
+    "url": "https://en.wikipedia.org/wiki/Yuri_Knorozov"
+   }
+  ]
+ },
+ {
+  "slug": "stefansson-amundsen-friendly-arctic",
+  "ordem": 42,
+  "lugar": {
+   "pt": "Ilha Wrangel, Ártico",
+   "en": "Wrangel Island, Arctic",
+   "es": "Isla de Wrangel, Ártico",
+   "fr": "Île Wrangel, Arctique"
+  },
+  "anos": "1921-1923",
+  "area": "gelo",
+  "fim": "pedacos",
+  "titulo": {
+   "pt": "Stefansson x Amundsen: o Ártico é amigo?",
+   "en": "Stefansson vs Amundsen: is the Arctic friendly?",
+   "es": "Stefansson x Amundsen: ¿el Ártico es amigo?",
+   "fr": "Stefansson x Amundsen : l’Arctique est-il amical ?"
+  },
+  "pergunta": {
+   "pt": "Dá para viver no Ártico só do que ele oferece?",
+   "en": "Can you live in the Arctic on what it provides?",
+   "es": "¿Se puede vivir en el Ártico de lo que ofrece?",
+   "fr": "Peut-on vivre en Arctique de ce qu’il offre ?"
+  },
+  "a": {
+   "nome": "Vilhjalmur Stefansson",
+   "quem": {
+    "pt": "explorador canadense, viveu entre os Inuit",
+    "en": "Canadian explorer who lived among the Inuit",
+    "es": "explorador canadiense, vivió entre los inuit",
+    "fr": "explorateur canadien, vécut parmi les Inuits"
+   },
+   "ideia": {
+    "pt": "O Ártico é farto. Quem se adapta e caça vive ali com conforto.",
+    "en": "The Arctic is bountiful. Anyone who adapts and hunts can live there in comfort.",
+    "es": "El Ártico es generoso. Quien se adapta y caza vive allí con comodidad.",
+    "fr": "L’Arctique est généreux. Qui s’adapte et chasse peut y vivre confortablement."
+   }
+  },
+  "b": {
+   "nome": "Roald Amundsen",
+   "quem": {
+    "pt": "explorador polar norueguês",
+    "en": "Norwegian polar explorer",
+    "es": "explorador polar noruego",
+    "fr": "explorateur polaire norvégien"
+   },
+   "ideia": {
+    "pt": "Essa conversa só convence quem nunca esteve lá. No gelo, quem confia na sorte morre.",
+    "en": "That talk convinces only those who have never been there. On the ice, trusting to luck kills.",
+    "es": "Eso solo convence a quien nunca ha estado allí. En el hielo, confiar en la suerte mata.",
+    "fr": "Ce discours ne convainc que ceux qui n’y sont jamais allés. Sur la glace, compter sur la chance tue."
+   }
+  },
+  "historia": {
+   "pt": "Setembro de 1921. Quatro homens e uma costureira iñupiaq, Ada Blackjack, desembarcam na ilha Wrangel, ao norte da Sibéria. Levam comida para seis meses. O autor da ideia, Vilhjalmur Stefansson, não foi. Ele tinha escrito que o Ártico é amigo e que caça não faltaria.\n\nRoald Amundsen, veterano do gelo, chamou aquele livro de besteira fantástica.\n\nA caça sumiu. O gelo barrou o navio de socorro em 1922. Em janeiro de 1923, três homens partiram com os cães pelo mar gelado e nunca mais foram vistos. O quarto morreu de escorbuto em junho. Ada, que aprendeu a atirar e a armar armadilhas ali mesmo, foi resgatada em agosto, sozinha.\n\nStefansson culpou acidentes e erros dos outros. A ilha mostrou o contrário. Ele tinha razão em um ponto: os Inuit vivem no Ártico há muito tempo. Mas com saber, família e gerações de prática, que seis meses de mantimentos não compram.",
+   "en": "September 1921. Four men and an Iñupiaq seamstress, Ada Blackjack, land on Wrangel Island, north of Siberia. They carry food for six months. The man behind the idea, Vilhjalmur Stefansson, did not go. He had written that the Arctic is friendly and that game would be plentiful.\n\nRoald Amundsen, a veteran of the ice, called that book fantastic rot.\n\nThe game vanished. Ice stopped the relief ship in 1922. In January 1923 three of the men set out with the dogs over the frozen sea and were never seen again. The fourth died of scurvy in June. Ada, who learned to shoot and trap right there, was rescued in August, alone.\n\nStefansson blamed accidents and others’ mistakes. The island showed otherwise. He was right on one point: the Inuit have long lived in the Arctic. But with knowledge, family and generations of practice, which six months of supplies cannot buy.",
+   "es": "Septiembre de 1921. Cuatro hombres y una costurera iñupiaq, Ada Blackjack, desembarcan en la isla de Wrangel, al norte de Siberia. Llevan comida para seis meses. El autor de la idea, Vilhjalmur Stefansson, no fue. Había escrito que el Ártico es amigo y que no faltaría caza.\n\nRoald Amundsen, veterano del hielo, llamó a aquel libro un disparate fantástico.\n\nLa caza desapareció. El hielo frenó el barco de socorro en 1922. En enero de 1923, tres hombres salieron por el mar helado y desaparecieron. El cuarto murió de escorbuto en junio. Ada, que aprendió allí a disparar y a poner trampas, fue rescatada en agosto, sola.\n\nStefansson culpó a los accidentes y a los errores ajenos. La isla mostró otra cosa. Tenía razón en algo: los inuit viven en el Ártico desde hace mucho. Pero con saber, familia y generaciones de práctica, que seis meses de víveres no compran.",
+   "fr": "Septembre 1921. Quatre hommes et une couturière iñupiaq, Ada Blackjack, débarquent sur l’île Wrangel, au nord de la Sibérie. Ils ont six mois de vivres. L’auteur de l’idée, Vilhjalmur Stefansson, n’est pas venu. Il avait écrit que l’Arctique est amical et que le gibier ne manquerait pas.\n\nRoald Amundsen, vétéran des glaces, qualifia ce livre de sottise fantastique.\n\nLe gibier disparut. La glace arrêta le navire de secours en 1922. En janvier 1923, trois hommes partirent sur la mer gelée et disparurent. Le quatrième mourut du scorbut en juin. Ada, qui apprit sur place à tirer et à piéger, fut secourue en août, seule.\n\nStefansson accusa les accidents et les erreurs des autres. L’île montra le contraire. Il avait raison sur un point : les Inuits vivent en Arctique depuis longtemps. Mais avec un savoir et des générations de pratique, que six mois de vivres n’achètent pas."
+  },
+  "viagem": {
+   "pt": "Dois anos na ilha Wrangel: cinco pessoas chegaram em 1921, uma voltou em 1923.",
+   "en": "Two years on Wrangel Island: five people arrived in 1921, one came back in 1923.",
+   "es": "Dos años en la isla de Wrangel: cinco personas llegaron en 1921, una volvió en 1923.",
+   "fr": "Deux ans sur l’île Wrangel : cinq personnes arrivées en 1921, une revenue en 1923."
+  },
+  "errado": {
+   "pt": "Que Ada sobreviveu porque já sabia viver no gelo. Ela cresceu numa escola de missão, onde aprendeu a costurar e cozinhar. Atirar, caçar e fazer um barco de pele, aprendeu na ilha.",
+   "en": "That Ada survived because she already knew how to live on the ice. Schooled at a mission, she could sew and cook. Shooting, hunting and building a skin boat she learned on the island.",
+   "es": "Que Ada sobrevivió porque ya sabía vivir en el hielo. Se educó en una misión, donde aprendió a coser y cocinar. Disparar, cazar y hacer un bote de piel lo aprendió en la isla.",
+   "fr": "Qu’Ada survécut parce qu’elle savait déjà vivre sur la glace. Élevée dans une mission, elle savait coudre et cuisiner. Tirer, chasser, construire un bateau de peau, elle l’apprit sur l’île."
+  },
+  "ligacoes": [
+   "/explorers/ada-blackjack",
+   "/explorers/roald-amundsen",
+   "/destinations/wrangel-island",
+   "/survivors/karluk-wrangel-island",
+   "/world/inuit",
+   "/indicacoes-de-literatura/the-adventure-of-wrangel-island"
+  ],
+  "imagem": {
+   "arquivo": "1921 Wrangel Island Expedition team.jpg",
+   "autor": "autor não identificado, 1921",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "Ada Blackjack, os quatro homens da expedição à ilha Wrangel e a gata Vic, em 1921",
+    "en": "Ada Blackjack, the four men of the Wrangel Island expedition and Vic the cat, 1921",
+    "es": "Ada Blackjack, los cuatro hombres de la expedición a la isla de Wrangel y la gata Vic, 1921",
+    "fr": "Ada Blackjack, les quatre hommes de l’expédition de l’île Wrangel et la chatte Vic, 1921"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista"
+  },
+  "fontes": [
+   {
+    "titulo": "Dartmouth College: o “Ártico amigo” e seus críticos",
+    "url": "https://www.dartmouth.edu/library/digital/collections/photographs/ocn237336112/friendlyarctic.html"
+   },
+   {
+    "titulo": "National Park Service: Ada Blackjack na ilha Wrangel",
+    "url": "https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm"
+   }
+  ]
+ },
+ {
+  "slug": "takaki-mori-beriberi",
+  "ordem": 43,
+  "lugar": {
+   "pt": "Japão e oceano Pacífico",
+   "en": "Japan and the Pacific Ocean",
+   "es": "Japón y océano Pacífico",
+   "fr": "Japon et océan Pacifique"
+  },
+  "anos": "1882-1905",
+  "area": "corpo",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Takaki x Mori: o arroz branco adoece?",
+   "en": "Takaki vs Mori: does white rice make you ill?",
+   "es": "Takaki x Mori: ¿enferma el arroz blanco?",
+   "fr": "Takaki x Mori : le riz blanc rend-il malade ?"
+  },
+  "pergunta": {
+   "pt": "O beribéri vem de um micróbio ou do prato?",
+   "en": "Does beriberi come from a germ or from the plate?",
+   "es": "¿El beriberi viene de un microbio o del plato?",
+   "fr": "Le béribéri vient-il d’un microbe ou de l’assiette ?"
+  },
+  "a": {
+   "nome": "Takaki Kanehiro",
+   "quem": {
+    "pt": "médico da Marinha japonesa, formado em Londres",
+    "en": "Japanese navy doctor, trained in London",
+    "es": "médico de la Marina japonesa, formado en Londres",
+    "fr": "médecin de la marine japonaise, formé à Londres"
+   },
+   "ideia": {
+    "pt": "A doença segue a comida. Mude o cardápio do navio e os marinheiros param de morrer.",
+    "en": "The disease follows the food. Change the ship’s menu and sailors stop dying.",
+    "es": "La enfermedad sigue a la comida. Cambie el menú del barco y los marineros dejan de morir.",
+    "fr": "La maladie suit la nourriture. Changez le menu du bord et les marins cessent de mourir."
+   }
+  },
+  "b": {
+   "nome": "Mori Ōgai",
+   "quem": {
+    "pt": "médico do Exército japonês e grande escritor",
+    "en": "Japanese army doctor and a great writer",
+    "es": "médico del Ejército japonés y gran escritor",
+    "fr": "médecin de l’armée japonaise et grand écrivain"
+   },
+   "ideia": {
+    "pt": "Estatística não prova causa. A dieta de arroz é saudável, e a doença deve ser contagiosa.",
+    "en": "Statistics do not prove a cause. The rice diet is healthy, and the disease must be contagious.",
+    "es": "La estadística no prueba la causa. La dieta de arroz es sana y la enfermedad debe de ser contagiosa.",
+    "fr": "La statistique ne prouve pas la cause. Le régime au riz est sain et la maladie doit être contagieuse."
+   }
+  },
+  "historia": {
+   "pt": "Em outubro de 1883, o navio-escola Ryujo volta ao Japão. Dos 376 homens a bordo, 169 tiveram beribéri, doença que incha as pernas e pode parar o coração. Vinte e cinco morreram.\n\nO médico Takaki Kanehiro tinha visto que os oficiais, que comiam mais variado, quase não adoeciam. Pediu uma prova no mar. Em fevereiro de 1884, o Tsukuba parte com outro cardápio, com menos arroz branco e mais proteína. São 333 homens. Catorze adoecem, e nenhum morre. A Marinha muda a comida.\n\nNo Exército, a chefia médica recusa a ideia. Mori Ōgai, formado na Alemanha, diz que uma coisa vir depois da outra não prova nada, e defende o arroz. Na guerra contra a Rússia, em 1904 e 1905, mais de 27 mil soldados morrem de beribéri.\n\nMori fazia uma pergunta justa sobre provas. Mas errou a resposta, e errou junto com toda uma instituição.",
+   "en": "In October 1883 the training ship Ryujo returns to Japan. Of the 376 men aboard, 169 had suffered from beriberi, a disease that swells the legs and can stop the heart. Twenty-five died.\n\nThe doctor Takaki Kanehiro had noticed that officers, who ate a more varied diet, seldom fell ill. He asked for a trial at sea. In February 1884 the Tsukuba sails with a different menu, with less white rice and more protein. It carries 333 men. Fourteen fall ill; none dies. The navy changes its food.\n\nIn the army, the medical chiefs reject the idea. Mori Ōgai, trained in Germany, says that one thing following another proves nothing, and he defends rice. In the war against Russia, in 1904 and 1905, more than 27,000 soldiers die of beriberi.\n\nMori was asking a fair question about proof. But he got the answer wrong, along with a whole institution.",
+   "es": "En octubre de 1883, el buque escuela Ryujo vuelve a Japón. De los 376 hombres a bordo, 169 tuvieron beriberi, una enfermedad que hincha las piernas y puede parar el corazón. Veinticinco murieron.\n\nEl médico Takaki Kanehiro había visto que los oficiales, que comían más variado, casi no enfermaban. Pidió una prueba en el mar. En febrero de 1884, el Tsukuba zarpa con otro menú, con menos arroz blanco y más proteína. Son 333 hombres. Enferman catorce y no muere ninguno. La Marina cambia la comida.\n\nEn el Ejército, los jefes médicos rechazan la idea. Mori Ōgai, formado en Alemania, dice que el que una cosa siga a otra no prueba nada, y defiende el arroz. En la guerra contra Rusia, en 1904 y 1905, más de 27.000 soldados mueren de beriberi.\n\nMori hacía una pregunta justa sobre las pruebas. Pero erró la respuesta, junto con toda una institución.",
+   "fr": "En octobre 1883, le navire-école Ryujo rentre au Japon. Sur 376 hommes à bord, 169 ont eu le béribéri, maladie qui fait gonfler les jambes et peut arrêter le cœur. Vingt-cinq sont morts.\n\nLe médecin Takaki Kanehiro avait remarqué que les officiers, mieux nourris, tombaient rarement malades. Il demande un essai en mer. En février 1884, le Tsukuba part avec un autre menu, moins de riz blanc et plus de protéines. Ils sont 333. Quatorze tombent malades, aucun ne meurt. La marine change sa cuisine.\n\nDans l’armée, les chefs du service médical refusent l’idée. Mori Ōgai, formé en Allemagne, répond qu’une chose qui en suit une autre ne prouve rien, et il défend le riz. Pendant la guerre contre la Russie, en 1904 et 1905, plus de 27 000 soldats meurent du béribéri.\n\nMori posait une question juste sur les preuves. Mais il se trompa, avec toute une institution."
+  },
+  "viagem": {
+   "pt": "Duas viagens de navio-escola, com cardápios diferentes: o Ryujo em 1883 e o Tsukuba em 1884.",
+   "en": "Two training voyages with different menus: the Ryujo in 1883 and the Tsukuba in 1884.",
+   "es": "Dos viajes de buque escuela con menús distintos: el Ryujo en 1883 y el Tsukuba en 1884.",
+   "fr": "Deux voyages de navire-école aux menus différents : le Ryujo en 1883 et le Tsukuba en 1884."
+  },
+  "errado": {
+   "pt": "Que Takaki descobriu a vitamina. Ele achava que faltava proteína. Acertou o remédio e errou a explicação: o que faltava era a vitamina B1, reconhecida no Japão só nos anos 1920.",
+   "en": "That Takaki discovered the vitamin. He thought protein was missing. He had the right cure and the wrong explanation: the lack was of vitamin B1, accepted in Japan only in the 1920s.",
+   "es": "Que Takaki descubrió la vitamina. Creía que faltaba proteína. Acertó el remedio y erró la explicación: faltaba vitamina B1, aceptada en Japón solo en los años 1920.",
+   "fr": "Que Takaki découvrit la vitamine. Il croyait à un manque de protéines. Bon remède, mauvaise explication : il manquait la vitamine B1, admise au Japon seulement dans les années 1920."
+  },
+  "ligacoes": [
+   "/paises/japao"
+  ],
+  "imagem": {
+   "arquivo": "Takaki Kanehiro.jpg",
+   "autor": "autor não identificado, arquivo da Universidade Jikei",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "Retrato de Takaki Kanehiro, médico da Marinha japonesa",
+    "en": "Portrait of Takaki Kanehiro, Japanese navy doctor",
+    "es": "Retrato de Takaki Kanehiro, médico de la Marina japonesa",
+    "fr": "Portrait de Takaki Kanehiro, médecin de la marine japonaise"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista",
+   "nota": "Tem só 312 x 431"
+  },
+  "fontes": [
+   {
+    "titulo": "James Lind Library: Takaki e o beribéri na Marinha",
+    "url": "https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/"
+   },
+   {
+    "titulo": "Alexander Bay: beribéri e medicina militar, Japan Review, 2008",
+    "url": "https://nichibun.repo.nii.ac.jp/record/227/files/JN2004.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "darwin-murray-coral-atolls",
+  "ordem": 44,
+  "lugar": {
+   "pt": "Funafuti e Enewetak, Pacífico",
+   "en": "Funafuti and Enewetak, Pacific",
+   "es": "Funafuti y Enewetak, Pacífico",
+   "fr": "Funafuti et Enewetak, Pacifique"
+  },
+  "anos": "1842-1952",
+  "area": "mar",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Darwin x Murray: como nasce um atol",
+   "en": "Darwin vs Murray: how an atoll is born",
+   "es": "Darwin x Murray: cómo nace un atolón",
+   "fr": "Darwin x Murray : comment naît un atoll"
+  },
+  "pergunta": {
+   "pt": "O que existe embaixo de um anel de coral?",
+   "en": "What lies beneath a ring of coral?",
+   "es": "¿Qué hay debajo de un anillo de coral?",
+   "fr": "Qu’y a-t-il sous un anneau de corail ?"
+  },
+  "a": {
+   "nome": "Charles Darwin",
+   "quem": {
+    "pt": "naturalista inglês, viajante do Beagle",
+    "en": "English naturalist who sailed on the Beagle",
+    "es": "naturalista inglés, viajero del Beagle",
+    "fr": "naturaliste anglais, voyageur du Beagle"
+   },
+   "ideia": {
+    "pt": "O atol é a coroa de um vulcão que afundou devagar, enquanto o coral crescia para cima.",
+    "en": "An atoll crowns a volcano that slowly sank while the coral kept growing upwards.",
+    "es": "El atolón corona un volcán que se hundió despacio mientras el coral crecía hacia arriba.",
+    "fr": "L’atoll couronne un volcan qui s’est enfoncé lentement pendant que le corail poussait vers le haut."
+   }
+  },
+  "b": {
+   "nome": "John Murray",
+   "quem": {
+    "pt": "oceanógrafo da expedição do Challenger",
+    "en": "oceanographer on the Challenger expedition",
+    "es": "oceanógrafo de la expedición del Challenger",
+    "fr": "océanographe de l’expédition du Challenger"
+   },
+   "ideia": {
+    "pt": "Nada precisa afundar. Restos do mar se empilham num monte submerso, e o coral cresce em cima.",
+    "en": "Nothing needs to sink. Marine debris piles up on a submerged bank, and coral grows on top.",
+    "es": "Nada tiene que hundirse. Restos marinos se apilan en un monte sumergido y el coral crece encima.",
+    "fr": "Rien n’a besoin de s’enfoncer. Des débris marins s’empilent sur un mont sous-marin, et le corail pousse dessus."
+   }
+  },
+  "historia": {
+   "pt": "Charles Darwin teve a ideia na costa da América do Sul, antes de ver um atol. Se as ilhas vulcânicas afundam devagar, o coral em volta sobe para não perder a luz, e no fim sobra só o anel. John Murray, que navegou no Challenger, achava que não era preciso afundar nada.\n\nComo saber? Furando. Darwin sonhou com um milionário que pagasse a obra. Entre 1896 e 1898, três expedições perfuraram o atol de Funafuti, hoje em Tuvalu. Numa delas, a broca só voltou a girar graças a uma peça guardada por um morador. Chegaram a 340 metros, e ainda era coral.\n\nEm 1952, em Enewetak, nas ilhas Marshall, a sonda passou de 1.200 metros de calcário e bateu em rocha de vulcão. Darwin estava certo. Quem pagou o furo foi o programa nuclear americano. O povo do atol, levado dali em 1947, só pôde voltar em 1980.",
+   "en": "Charles Darwin had the idea on the coast of South America, before he had seen an atoll. If volcanic islands slowly sink, the coral around them grows up to keep its light, until only the ring is left. John Murray, who sailed on the Challenger, thought nothing had to sink.\n\nHow could anyone tell? By drilling. Darwin dreamed of a millionaire who would pay for it. Between 1896 and 1898 three expeditions drilled the atoll of Funafuti, now in Tuvalu. One was saved by a spare part an islander had kept. They reached 340 metres, and it was still coral.\n\nIn 1952, at Enewetak in the Marshall Islands, the drill went through more than 1,200 metres of limestone and struck volcanic rock. Darwin was right. The American nuclear programme had paid for the hole. The atoll’s people had been taken away in 1947, and could return only in 1980.",
+   "es": "Charles Darwin tuvo la idea en la costa de América del Sur, antes de ver un atolón. Si las islas volcánicas se hunden despacio, el coral que las rodea sube para no perder la luz, y al final solo queda el anillo. John Murray, que navegó en el Challenger, creía que nada tenía que hundirse.\n\n¿Cómo saberlo? Perforando. Darwin soñó con un millonario que pagara la obra. Entre 1896 y 1898, tres expediciones perforaron el atolón de Funafuti, hoy en Tuvalu. En una, la broca volvió a girar gracias a una pieza guardada por un isleño. Llegaron a 340 metros, y seguía siendo coral.\n\nEn 1952, en Enewetak, islas Marshall, la sonda atravesó más de 1.200 metros de caliza y dio con roca volcánica. Darwin tenía razón. Pagó el pozo el programa nuclear estadounidense. Al pueblo del atolón se lo habían llevado en 1947, y solo pudo volver en 1980.",
+   "fr": "Charles Darwin eut l’idée sur la côte d’Amérique du Sud, avant d’avoir vu un atoll. Si les îles volcaniques s’enfoncent lentement, le corail qui les entoure monte pour garder la lumière, et il ne reste que l’anneau. John Murray, qui navigua sur le Challenger, pensait que rien ne devait s’enfoncer.\n\nComment savoir ? En forant. Darwin rêvait d’un millionnaire pour payer les travaux. De 1896 à 1898, trois expéditions forèrent l’atoll de Funafuti, aujourd’hui aux Tuvalu. Lors de l’une d’elles, le foret ne repartit que grâce à une pièce gardée par un habitant. On atteignit 340 mètres : encore du corail.\n\nEn 1952, à Enewetak, aux îles Marshall, la sonde traversa plus de 1 200 mètres de calcaire et toucha la roche volcanique. Darwin avait raison. Le programme nucléaire américain avait payé le forage. Les habitants de l’atoll, emmenés en 1947, ne purent revenir qu’en 1980."
+  },
+  "viagem": {
+   "pt": "Os furos de sonda em Funafuti, de 1896 a 1898, e em Enewetak, em 1952.",
+   "en": "The boreholes at Funafuti, from 1896 to 1898, and at Enewetak in 1952.",
+   "es": "Las perforaciones de Funafuti, de 1896 a 1898, y de Enewetak, en 1952.",
+   "fr": "Les forages de Funafuti, de 1896 à 1898, et d’Enewetak en 1952."
+  },
+  "errado": {
+   "pt": "Que Darwin explicou tudo. Ele não contou com o sobe e desce do nível do mar nas eras do gelo, que mexeu bastante na parte de cima dos recifes.",
+   "en": "That Darwin explained everything. He did not reckon with sea level rising and falling in the ice ages, which greatly altered the upper part of reefs.",
+   "es": "Que Darwin lo explicó todo. No contó con las subidas y bajadas del mar en las eras glaciales, que alteraron mucho la parte alta de los arrecifes.",
+   "fr": "Que Darwin a tout expliqué. Il n’avait pas prévu les hausses et baisses du niveau marin des glaciations, qui ont beaucoup modifié le haut des récifs."
+  },
+  "ligacoes": [
+   "/explorers/charles-darwin",
+   "/historic-expeditions/beagle-voyage",
+   "/destinations/bikini-atoll",
+   "/destinations/great-barrier-reef-marine-park"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "O anel de coral de um atol do Pacífico visto do alto",
+    "en": "The coral ring of a Pacific atoll seen from above",
+    "es": "El anillo de coral de un atolón del Pacífico visto desde lo alto",
+    "fr": "L’anneau de corail d’un atoll du Pacifique vu du ciel"
+   },
+   "procurar": "atol de Funafuti visto do alto ou do espaço (NASA), ou foto da perfuração de 1897 no relatório da Royal Society de 1904",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Brian Rosen: Darwin e os recifes, Darwin Online",
+    "url": "https://darwin-online.org.uk/converted/Ancillary/1982_Rosen_A320.html"
+   },
+   {
+    "titulo": "Royal Society: a perfuração de Funafuti",
+    "url": "https://royalsociety.org/blog/2024/09/boring-old-coral"
+   },
+   {
+    "titulo": "Hydro International: Darwin, Murray e os furos",
+    "url": "https://hydro-international.com/content/article/as-it-was-3"
+   },
+   {
+    "titulo": "Governo dos Estados Unidos: ficha sobre Enewetak",
+    "url": "https://www.dtra.mil/Portals/125/Documents/NTPR/newDocs/DTRA%20ECUP%20Fact%20Sheet_Mar2017-Final.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "vital-brazil-calmette-antivenom",
+  "ordem": 45,
+  "lugar": {
+   "pt": "São Paulo, Brasil",
+   "en": "São Paulo, Brazil",
+   "es": "São Paulo, Brasil",
+   "fr": "São Paulo, Brésil"
+  },
+  "anos": "1896-1911",
+  "area": "corpo",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Vital Brazil x Calmette: um soro para cada cobra",
+   "en": "Vital Brazil vs Calmette: one serum for each snake",
+   "es": "Vital Brazil x Calmette: un suero para cada serpiente",
+   "fr": "Vital Brazil x Calmette : un sérum pour chaque serpent"
+  },
+  "pergunta": {
+   "pt": "O mesmo soro cura a picada de qualquer cobra?",
+   "en": "Can one serum cure any snakebite?",
+   "es": "¿El mismo suero cura la mordedura de cualquier serpiente?",
+   "fr": "Un même sérum guérit-il toutes les morsures de serpent ?"
+  },
+  "a": {
+   "nome": "Vital Brazil",
+   "quem": {
+    "pt": "médico mineiro, primeiro diretor do Butantan",
+    "en": "Brazilian doctor, first director of the Butantan",
+    "es": "médico brasileño, primer director del Butantan",
+    "fr": "médecin brésilien, premier directeur du Butantan"
+   },
+   "ideia": {
+    "pt": "Cada veneno pede o seu soro. O da naja não salva quem foi picado por jararaca.",
+    "en": "Each venom needs its own serum. Cobra serum will not save someone bitten by a jararaca.",
+    "es": "Cada veneno pide su suero. El de cobra no salva a quien mordió una yarará.",
+    "fr": "Chaque venin exige son sérum. Celui du cobra ne sauve pas d’une morsure de jararaca."
+   }
+  },
+  "b": {
+   "nome": "Albert Calmette",
+   "quem": {
+    "pt": "médico francês, do Instituto Pasteur",
+    "en": "French doctor at the Pasteur Institute",
+    "es": "médico francés, del Instituto Pasteur",
+    "fr": "médecin français, de l’Institut Pasteur"
+   },
+   "ideia": {
+    "pt": "Os venenos se parecem tanto que o soro feito contra a naja protege contra todos.",
+    "en": "Venoms are so alike that a serum made against the cobra protects against them all.",
+    "es": "Los venenos se parecen tanto que el suero contra la cobra protege contra todos.",
+    "fr": "Les venins se ressemblent tant que le sérum contre le cobra protège contre tous."
+   }
+  },
+  "historia": {
+   "pt": "Em Botucatu, no interior paulista, o médico Vital Brazil via chegar lavradores picados por cobra e quase nada podia fazer. Então soube que, na França, Albert Calmette tinha criado um soro contra o veneno da naja, uma cobra da Ásia. Calmette dizia que servia para qualquer serpente.\n\nVital Brazil foi testar com as cobras daqui. O soro francês não protegia contra jararaca nem cascavel. Ele fez então dois soros, um para cada veneno, e viu que nem esses se substituíam. Escreveu a Calmette, e os dois discutiram por carta durante anos.\n\nEm 1901, já no Butantan, saíram as primeiras ampolas. Para ter veneno, ele propôs uma troca: o fazendeiro mandava cobras vivas de trem, em caixas de madeira, e recebia soro e seringa. Em 1911, na França, Maurice Arthus repetiu a prova e confirmou. Calmette abriu o caminho, mas errou no ponto principal.",
+   "en": "In Botucatu, inland from São Paulo, the doctor Vital Brazil saw farm workers arrive with snakebites and could do little. He learned that in France Albert Calmette had made a serum against the venom of the cobra, a snake from Asia. Calmette said it worked for any snake.\n\nVital Brazil tested it on Brazilian snakes. The French serum gave no protection against the jararaca or the rattlesnake. So he made two, one for each venom, and saw that not even these were interchangeable. He wrote to Calmette, and the two argued by letter for years.\n\nIn 1901, now at the Butantan, the first ampoules came out. To obtain venom he offered a trade: farmers sent live snakes by train, in wooden boxes, and received serum and a syringe. In 1911, in France, Maurice Arthus repeated the test and confirmed it. Calmette opened the way but erred on the main point.",
+   "es": "En Botucatu, en el interior de São Paulo, el médico Vital Brazil veía llegar a campesinos mordidos por serpientes y casi nada podía hacer. Supo entonces que, en Francia, Albert Calmette había creado un suero contra el veneno de la cobra, una serpiente de Asia. Calmette decía que servía para cualquiera.\n\nVital Brazil lo probó con las serpientes de Brasil. El suero francés no protegía contra la yarará ni la cascabel. Hizo entonces dos sueros, uno por veneno, y vio que ni esos se sustituían. Escribió a Calmette, y los dos discutieron por carta durante años.\n\nEn 1901, ya en el Butantan, salieron las primeras ampollas. Para tener veneno propuso un trueque: el hacendado mandaba serpientes vivas en tren, en cajas de madera, y recibía suero y jeringa. En 1911, en Francia, Maurice Arthus repitió la prueba y la confirmó. Calmette abrió el camino, pero erró en lo principal.",
+   "fr": "À Botucatu, dans la campagne de São Paulo, le médecin Vital Brazil voyait arriver des paysans mordus par des serpents et ne pouvait presque rien faire. Il apprit qu’en France Albert Calmette avait créé un sérum contre le venin du cobra, un serpent d’Asie. Calmette le disait bon pour tous les serpents.\n\nVital Brazil l’essaya au Brésil. Le sérum français ne protégeait ni du jararaca ni du crotale. Il en fit donc deux, un par venin, et vit que même ceux-là ne se remplaçaient pas. Il écrivit à Calmette, et ils débattirent des années par lettres.\n\nEn 1901, au Butantan, sortirent les premières ampoules. Pour avoir du venin, il proposa un échange : les fermiers envoyaient des serpents vivants par train, dans des caisses en bois, et recevaient sérum et seringue. En 1911, en France, Maurice Arthus refit l’essai et confirma. Calmette ouvrit la voie, mais se trompa sur l’essentiel."
+  },
+  "viagem": {
+   "pt": "Cobras vivas mandadas de trem pelos fazendeiros paulistas, e cada veneno testado contra cada soro.",
+   "en": "Live snakes sent by train by São Paulo farmers, and every venom tested against every serum.",
+   "es": "Serpientes vivas enviadas en tren por hacendados paulistas, y cada veneno probado contra cada suero.",
+   "fr": "Des serpents vivants envoyés par train par les fermiers, et chaque venin testé contre chaque sérum."
+  },
+  "errado": {
+   "pt": "Que Vital Brazil inventou o soro antiofídico. Franceses já o tinham feito, desde 1894. A descoberta dele foi que cada soro só vale para o seu grupo de serpentes.",
+   "en": "That Vital Brazil invented antivenom. The French had already made it, from 1894. His discovery was that each serum works only for its own group of snakes.",
+   "es": "Que Vital Brazil inventó el suero antiofídico. Franceses ya lo habían hecho, desde 1894. Su descubrimiento fue que cada suero vale solo para su grupo de serpientes.",
+   "fr": "Que Vital Brazil inventa le sérum antivenimeux. Des Français en avaient déjà fait, dès 1894. Sa découverte : chaque sérum ne vaut que pour son groupe de serpents."
+  },
+  "ligacoes": [
+   "/explorers/carlos-chagas",
+   "/world/great-explorers-science"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Vital Brazil no Instituto Butantan, em São Paulo",
+    "en": "Vital Brazil at the Butantan Institute, São Paulo",
+    "es": "Vital Brazil en el Instituto Butantan, São Paulo",
+    "fr": "Vital Brazil à l’Institut Butantan, São Paulo"
+   },
+   "procurar": "retrato de Vital Brazil, ou Vital Brazil extraindo veneno no Butantan, começo do século 20",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Pesquisa Fapesp: Veneno contra veneno",
+    "url": "https://revistapesquisa.fapesp.br/veneno-contra-veneno/"
+   },
+   {
+    "titulo": "Pesquisa Fapesp: Metamorfoses contínuas",
+    "url": "https://revistapesquisa.fapesp.br/metamorfoses-continuas/"
+   },
+   {
+    "titulo": "Instituto Butantan, história: PLOS, 2014",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4080994/"
+   },
+   {
+    "titulo": "Vital Brazil, A defesa contra o ophidismo, 1911: Internet Archive",
+    "url": "https://www.archive.org/download/defesacontraoop00Braz/defesacontraoop00Braz_bw.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "goodall-oakley-tool-makers",
+  "ordem": 46,
+  "lugar": {
+   "pt": "Gombe, Tanzânia",
+   "en": "Gombe, Tanzania",
+   "es": "Gombe, Tanzania",
+   "fr": "Gombe, Tanzanie"
+  },
+  "anos": "1949-1964",
+  "area": "vida",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Goodall x Oakley: só gente faz ferramenta?",
+   "en": "Goodall vs Oakley: do only humans make tools?",
+   "es": "Goodall x Oakley: ¿solo la gente hace herramientas?",
+   "fr": "Goodall x Oakley : seul l’humain fait-il des outils ?"
+  },
+  "pergunta": {
+   "pt": "O que separa a gente dos outros animais?",
+   "en": "What sets us apart from other animals?",
+   "es": "¿Qué nos separa de los otros animales?",
+   "fr": "Qu’est-ce qui nous sépare des autres animaux ?"
+  },
+  "a": {
+   "nome": "Jane Goodall",
+   "quem": {
+    "pt": "jovem inglesa, sem diploma, em Gombe",
+    "en": "young Englishwoman, without a degree, at Gombe",
+    "es": "joven inglesa, sin título, en Gombe",
+    "fr": "jeune Anglaise, sans diplôme, à Gombe"
+   },
+   "ideia": {
+    "pt": "Observe com paciência, e verá um chimpanzé preparar a própria ferramenta.",
+    "en": "Watch patiently, and you will see a chimpanzee prepare its own tool.",
+    "es": "Observa con paciencia y verás a un chimpancé preparar su propia herramienta.",
+    "fr": "Observez patiemment, et vous verrez un chimpanzé préparer son propre outil."
+   }
+  },
+  "b": {
+   "nome": "Kenneth Oakley",
+   "quem": {
+    "pt": "antropólogo do museu de história natural, em Londres",
+    "en": "anthropologist at the natural history museum, London",
+    "es": "antropólogo del museo de historia natural de Londres",
+    "fr": "anthropologue au musée d’histoire naturelle de Londres"
+   },
+   "ideia": {
+    "pt": "Fazer ferramentas é a marca do ser humano, e a arqueologia pode provar isso.",
+    "en": "Making tools is the mark of humankind, and archaeology can prove it.",
+    "es": "Hacer herramientas es la marca del ser humano, y la arqueología puede probarlo.",
+    "fr": "Fabriquer des outils est la marque de l’humain, et l’archéologie peut le prouver."
+   }
+  },
+  "historia": {
+   "pt": "Fim de 1960, em Gombe, à beira do lago Tanganica. Jane Goodall, de 26 anos, vê no capim um chimpanzé que ela chama de David Greybeard. Ele enfia um talo no cupinzeiro, espera e tira o talo coberto de cupins. Come um por um. Em outras vezes, arranca as folhas de um galhinho antes de usar.\n\nParece pouco. Mas, naquele tempo, muita gente aprendia que o ser humano é o animal que faz ferramentas. O antropólogo Kenneth Oakley tinha escrito um livro com esse título. Era uma boa ideia, porque pedra lascada se acha em escavação, e linguagem, não.\n\nGoodall avisou o chefe, Louis Leakey. Ele respondeu que seria preciso redefinir ferramenta, redefinir homem ou aceitar os chimpanzés como humanos. Em 1964, ela publicou os dados na revista Nature. A definição de Oakley caiu. A paciência de meses no mato tinha visto o que o museu não podia ver.",
+   "en": "Late 1960, at Gombe, on the shore of Lake Tanganyika. Jane Goodall, aged 26, spots in the grass a chimpanzee she calls David Greybeard. He pushes a stem into a termite mound, waits and draws it out covered in termites. He eats them one by one. At other times he strips the leaves off a twig before using it.\n\nIt seems a small thing. But in those days many people were taught that humans are the animal that makes tools. The anthropologist Kenneth Oakley had written a book with that title. It was a sensible idea: digs turn up chipped stone, never language.\n\nGoodall told her boss, Louis Leakey. He replied that we would have to redefine tool, redefine man or accept chimpanzees as humans. In 1964 she published her data in the journal Nature. Oakley’s definition fell. Months in the forest had seen what a museum could not.",
+   "es": "Finales de 1960, en Gombe, a orillas del lago Tanganica. Jane Goodall, de 26 años, ve entre la hierba a un chimpancé al que llama David Greybeard. Mete un tallo en el termitero, espera y lo saca cubierto de termitas. Otras veces arranca las hojas de una ramita antes de usarla.\n\nParece poco. Pero entonces mucha gente aprendía que el ser humano es el animal que hace herramientas. El antropólogo Kenneth Oakley había escrito un libro con ese título. Era una idea sensata, porque en una excavación se halla piedra tallada, y lenguaje no.\n\nGoodall avisó a su jefe, Louis Leakey. Él respondió que habría que redefinir herramienta, redefinir hombre o aceptar a los chimpancés como humanos. En 1964, ella publicó sus datos en la revista Nature. La definición de Oakley cayó. Meses en el bosque habían visto lo que un museo no podía.",
+   "fr": "Fin 1960, à Gombe, au bord du lac Tanganyika. Jane Goodall, 26 ans, aperçoit dans l’herbe un chimpanzé qu’elle appelle David Greybeard. Il enfonce une tige dans une termitière, attend, puis la retire couverte de termites. Il les mange une à une. D’autres fois, il arrache les feuilles d’un rameau avant de s’en servir.\n\nC’est peu de chose, en apparence. Mais on apprenait alors que l’humain est l’animal qui fabrique des outils. L’anthropologue Kenneth Oakley avait écrit un livre portant ce titre. L’idée était sensée : une fouille livre des pierres taillées, jamais du langage.\n\nGoodall prévint son patron, Louis Leakey. Il répondit qu’il faudrait redéfinir l’outil, redéfinir l’homme ou accepter les chimpanzés comme humains. En 1964, elle publia ses données dans la revue Nature. La définition d’Oakley tomba. Des mois de patience en forêt avaient vu ce qu’un musée ne pouvait pas voir."
+  },
+  "viagem": {
+   "pt": "Meses de observação em Gombe, em 1960, com binóculo, caderno e distância respeitosa.",
+   "en": "Months of watching at Gombe in 1960, with binoculars, a notebook and a respectful distance.",
+   "es": "Meses de observación en Gombe, en 1960, con prismáticos, cuaderno y distancia respetuosa.",
+   "fr": "Des mois d’observation à Gombe, en 1960, avec jumelles, carnet et distance respectueuse."
+  },
+  "errado": {
+   "pt": "Que ninguém sabia de chimpanzés com ferramentas. Darwin já citava os que quebram frutos com pedra. Goodall foi a primeira a documentar bem que eles também preparam o que usam.",
+   "en": "That nobody knew of chimpanzees using tools. Darwin already mentioned them cracking fruit with stones. Goodall was the first to document thoroughly that they also prepare what they use.",
+   "es": "Que nadie sabía de chimpancés con herramientas. Darwin ya citaba a los que parten frutos con piedras. Goodall fue la primera en documentar bien que también preparan lo que usan.",
+   "fr": "Que nul ne savait que des chimpanzés utilisent des outils. Darwin citait déjà ceux qui cassent des fruits à la pierre. Goodall fut la première à bien documenter qu’ils les préparent."
+  },
+  "ligacoes": [
+   "/explorers/jane-goodall",
+   "/indicacoes-de-literatura/in-the-shadow-of-man",
+   "/indicacoes-de-literatura/o-livro-da-esperanca",
+   "/explorers/charles-darwin"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Chimpanzé usa um talo para pescar cupins",
+    "en": "A chimpanzee uses a stem to fish for termites",
+    "es": "Un chimpancé usa un tallo para pescar termitas",
+    "fr": "Un chimpanzé pêche des termites avec une tige"
+   },
+   "procurar": "chimpanzé pescando cupins com um talo, foto com licença CC, ou retrato de Jane Goodall com licença CC",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Scientific American: quando começaram as ferramentas",
+    "url": "https://www.scientificamerican.com/article/when-did-human-ancestors-start-using-tools/"
+   },
+   {
+    "titulo": "History: as pesquisas de Jane Goodall",
+    "url": "https://www.history.com/articles/jane-goodall-research"
+   },
+   {
+    "titulo": "Universidade do Estado de Washington: Goodall e os chimpanzés",
+    "url": "https://www.wsu.edu/goodall/bio2.html"
+   },
+   {
+    "titulo": "Instituto Jane Goodall: a definição de homem",
+    "url": "https://news.janegoodall.org/2016/11/04/how-a-woman-changed-the-definition-of-man-and-defined-what-is-human"
+   }
+  ]
+ },
+ {
+  "slug": "leopold-leopold-wolves",
+  "ordem": 47,
+  "lugar": {
+   "pt": "Arizona e Sierra Madre, México",
+   "en": "Arizona and Sierra Madre, Mexico",
+   "es": "Arizona y Sierra Madre, México",
+   "fr": "Arizona et Sierra Madre, Mexique"
+  },
+  "anos": "1909-1944",
+  "area": "natureza-protegida",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Leopold x Leopold: menos lobos, mais veados?",
+   "en": "Leopold vs Leopold: fewer wolves, more deer?",
+   "es": "Leopold x Leopold: ¿menos lobos, más ciervos?",
+   "fr": "Leopold x Leopold : moins de loups, plus de cerfs ?"
+  },
+  "pergunta": {
+   "pt": "Matar os lobos faz bem para a caça?",
+   "en": "Does killing wolves help the game?",
+   "es": "¿Matar a los lobos favorece la caza?",
+   "fr": "Tuer les loups profite-t-il au gibier ?"
+  },
+  "a": {
+   "nome": "Aldo Leopold, aos 22 anos",
+   "quem": {
+    "pt": "guarda florestal americano, caçador",
+    "en": "American forester and hunter",
+    "es": "guarda forestal estadounidense, cazador",
+    "fr": "forestier américain, chasseur"
+   },
+   "ideia": {
+    "pt": "Lobo come veado. Sem nenhum lobo, a serra vira o paraíso do caçador.",
+    "en": "Wolves eat deer. With no wolves at all, the hills become a hunter’s paradise.",
+    "es": "El lobo come ciervos. Sin ningún lobo, la sierra será el paraíso del cazador.",
+    "fr": "Le loup mange le cerf. Sans aucun loup, la montagne devient le paradis du chasseur."
+   }
+  },
+  "b": {
+   "nome": "Aldo Leopold, aos 57 anos",
+   "quem": {
+    "pt": "professor universitário em Wisconsin, ainda caçador",
+    "en": "university professor in Wisconsin, still a hunter",
+    "es": "profesor universitario en Wisconsin, todavía cazador",
+    "fr": "professeur d’université au Wisconsin, toujours chasseur"
+   },
+   "ideia": {
+    "pt": "Sem lobo, o veado se multiplica, come a mata inteira e depois passa fome.",
+    "en": "Without wolves, deer multiply, strip the forest bare and then starve.",
+    "es": "Sin lobos, los ciervos se multiplican, devoran el bosque y luego pasan hambre.",
+    "fr": "Sans loups, les cerfs pullulent, dévorent la forêt, puis meurent de faim."
+   }
+  },
+  "historia": {
+   "pt": "Arizona, setembro de 1909. Aldo Leopold, guarda florestal de 22 anos, atira numa loba do alto do barranco, com um colega. Fazia o que todos faziam. Durante anos, ele defendeu que era preciso acabar com os lobos até o último, para sobrar mais veado.\n\nEste duelo é de um homem com ele mesmo, e quem julgou foram duas viagens. Em 1935, na Alemanha, Leopold viu florestas sem lobos, cheias de veados e roídas por eles. Em 1936 e 1937, foi caçar na Sierra Madre, no norte do México. Ali havia lobos, pumas, muito veado e rios limpos. Ele escreveu que só então percebeu que, a vida toda, tinha visto terra doente.\n\nEm 1944, contou a morte da loba no ensaio “Pensar como uma montanha” e se deu por errado. O velho Leopold venceu o jovem. Mas, nos Estados Unidos, estado após estado já tinha acabado com os seus lobos.",
+   "en": "Arizona, September 1909. Aldo Leopold, a forester of 22, and a companion shoot a wolf from a high rimrock. Everyone did it. For years he wanted wolves wiped out to the last, to leave more deer.\n\nThis is a man’s duel with himself, and two journeys were the judge. In 1935, in Germany, Leopold saw forests without wolves, full of deer and gnawed bare by them. In 1936 and 1937 he went hunting in the Sierra Madre, in northern Mexico. It had wolves, mountain lions, plenty of deer and clear rivers. Only then, he wrote, did he see that all his life he had known only sick land.\n\nIn 1944 he told the story of the wolf’s death in the essay “Thinking Like a Mountain” and admitted his mistake. The older Leopold beat the younger. But in the United States, state after state had already lost its wolves.",
+   "es": "Arizona, septiembre de 1909. Aldo Leopold, guarda forestal de 22 años, dispara a una loba desde un risco, con un compañero. Hacía lo que todos hacían. Durante años defendió que había que acabar con los lobos hasta el último, para que hubiera más ciervos.\n\nEste duelo es de un hombre consigo mismo, y juzgaron dos viajes. En 1935, en Alemania, Leopold vio bosques sin lobos, llenos de ciervos y roídos por ellos. En 1936 y 1937 fue a cazar a la Sierra Madre, en el norte de México. Allí había lobos, pumas, muchos ciervos y ríos limpios. Escribió que solo entonces comprendió que toda su vida había visto tierra enferma.\n\nEn 1944 contó la muerte de la loba en el ensayo “Pensar como una montaña” y reconoció su error. El viejo Leopold venció al joven. Pero en Estados Unidos, estado tras estado ya había acabado con sus lobos.",
+   "fr": "Arizona, septembre 1909. Aldo Leopold, forestier de 22 ans, tire avec un collègue sur une louve. Il faisait comme tout le monde. Pendant des années, il voulut éliminer les loups jusqu’au dernier, pour avoir plus de cerfs.\n\nC’est le duel d’un homme avec lui-même, et deux voyages l’ont jugé. En 1935, en Allemagne, Leopold vit des forêts sans loups, pleines de cerfs et rongées par eux. En 1936 et 1937, il alla chasser dans la Sierra Madre, au nord du Mexique. Il y trouva des loups, des pumas, beaucoup de cerfs et des rivières claires. Alors seulement, écrivit-il, il comprit que toute sa vie il n’avait vu que des terres malades.\n\nEn 1944, il raconta la mort de la louve dans l’essai « Penser comme une montagne » et reconnut son erreur. Le vieux Leopold l’emporta sur le jeune. Mais aux États-Unis, un État après l’autre avait déjà perdu ses loups."
+  },
+  "viagem": {
+   "pt": "Uma ida à Alemanha, em 1935, e duas à Sierra Madre mexicana, em 1936 e 1937.",
+   "en": "A journey to Germany in 1935 and two to Mexico’s Sierra Madre in 1936 and 1937.",
+   "es": "Un viaje a Alemania, en 1935, y dos a la Sierra Madre mexicana, en 1936 y 1937.",
+   "fr": "Un voyage en Allemagne, en 1935, et deux dans la Sierra Madre mexicaine, en 1936 et 1937."
+  },
+  "errado": {
+   "pt": "Que ele mudou na hora, ao ver a loba morrer. Levou décadas. E que lobo de volta conserta tudo: em Yellowstone, um estudo de 20 anos mostrou que só isso não basta.",
+   "en": "That he changed on the spot as the wolf died. It took decades. And that returning wolves fix everything: in Yellowstone, a 20-year study found they are not enough alone.",
+   "es": "Que cambió al instante, al ver morir a la loba. Tardó décadas. Y que el lobo devuelto lo arregla todo: en Yellowstone, un estudio de 20 años mostró que no basta.",
+   "fr": "Qu’il changea aussitôt, en voyant mourir la louve. Il lui fallut des décennies. Et que le retour du loup répare tout : à Yellowstone, une étude de 20 ans montre que cela ne suffit pas."
+  },
+  "ligacoes": [
+   "/destinations/yellowstone-national-park",
+   "/indicacoes-de-literatura/decade-of-the-wolf",
+   "/world/yellowstone",
+   "/duel-of-ideas/muir-pinchot-hetch-hetchy"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Aldo Leopold na viagem ao rio Gavilán, no México, por volta de 1936",
+    "en": "Aldo Leopold on the trip to the Rio Gavilán, Mexico, around 1936",
+    "es": "Aldo Leopold en el viaje al río Gavilán, México, hacia 1936",
+    "fr": "Aldo Leopold lors du voyage au río Gavilán, Mexique, vers 1936"
+   },
+   "procurar": "Aldo Leopold na viagem ao rio Gavilán, México, cerca de 1936, foto do Serviço Florestal dos Estados Unidos (domínio público a confirmar)",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Susan Flader: em busca do fogo verde de Leopold, 2012",
+    "url": "https://foresthistory.org/wp-content/uploads/2016/12/2012-Fall_Flader_AldoLeopold-green-fire.pdf"
+   },
+   {
+    "titulo": "The Paris Review: Thinking Like a Mountain",
+    "url": "https://www.theparisreview.org/blog/2015/07/30/thinking-like-a-mountain/"
+   },
+   {
+    "titulo": "Curt Meine: Leopold na Sierra Madre, 1936",
+    "url": "https://muse.jhu.edu/books/9780299165536/9780299165536-29.pdf"
+   },
+   {
+    "titulo": "Ecological Society of America: 20 anos de estudo em Yellowstone",
+    "url": "https://esa.org/blog/2024/02/07/apex-predators-not-a-quick-fix-for-restoring-ecosystems-20-year-csu-study-finds/"
+   }
+  ]
+ },
+ {
+  "slug": "carson-white-stevens-ddt",
+  "ordem": 48,
+  "lugar": {
+   "pt": "Rio Miramichi, Canadá",
+   "en": "Miramichi River, Canada",
+   "es": "Río Miramichi, Canadá",
+   "fr": "Rivière Miramichi, Canada"
+  },
+  "anos": "1954-1972",
+  "area": "natureza-protegida",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Carson x White-Stevens: o DDT era inofensivo?",
+   "en": "Carson vs White-Stevens: was DDT harmless?",
+   "es": "Carson x White-Stevens: ¿era inofensivo el DDT?",
+   "fr": "Carson x White-Stevens : le DDT était-il inoffensif ?"
+  },
+  "pergunta": {
+   "pt": "Veneno para inseto mata só inseto?",
+   "en": "Does insect poison kill only insects?",
+   "es": "¿El veneno para insectos mata solo insectos?",
+   "fr": "Un poison pour insectes ne tue-t-il que des insectes ?"
+  },
+  "a": {
+   "nome": "Rachel Carson",
+   "quem": {
+    "pt": "bióloga marinha e escritora americana",
+    "en": "American marine biologist and writer",
+    "es": "bióloga marina y escritora estadounidense",
+    "fr": "biologiste marine et écrivaine américaine"
+   },
+   "ideia": {
+    "pt": "O veneno que cai na mata desce ao rio, entra no peixe e segue adiante.",
+    "en": "Poison sprayed on a forest reaches the river, enters the fish and travels on.",
+    "es": "El veneno que cae en el bosque baja al río, entra en el pez y sigue adelante.",
+    "fr": "Le poison tombé sur la forêt gagne la rivière, entre dans le poisson et poursuit sa route."
+   }
+  },
+  "b": {
+   "nome": "Robert White-Stevens",
+   "quem": {
+    "pt": "bioquímico e porta-voz da American Cyanamid",
+    "en": "biochemist and spokesman for American Cyanamid",
+    "es": "bioquímico y portavoz de American Cyanamid",
+    "fr": "biochimiste et porte-parole d’American Cyanamid"
+   },
+   "ideia": {
+    "pt": "Usado conforme o rótulo, não há perigo. Sem ele, voltam as pragas e as doenças.",
+    "en": "Used as the label says, there is no danger. Without it, pests and disease return.",
+    "es": "Usado según la etiqueta, no hay peligro. Sin él, vuelven las plagas y las enfermedades.",
+    "fr": "Utilisé selon l’étiquette, il est sans danger. Sans lui, insectes et maladies reviennent."
+   }
+  },
+  "historia": {
+   "pt": "Primavera de 1954, no leste do Canadá. Aviões soltam DDT sobre a floresta do rio Miramichi para matar uma lagarta que come as árvores. Embaixo, na água, estão os filhotes de salmão que acabaram de nascer.\n\nBiólogos do governo canadense foram contar. Dos salmões nascidos naquela primavera, no braço noroeste, não sobrou nenhum. Dos mais velhos, um em cada seis.\n\nRachel Carson pôs essa contagem no livro Primavera Silenciosa, de 1962. A indústria reagiu com força. Na televisão, de jaleco, Robert White-Stevens disse que as ideias dela levariam o mundo de volta à Idade das Trevas. Em maio de 1963, os cientistas do presidente Kennedy deram razão a Carson. Ela morreu no ano seguinte. O DDT foi proibido nos Estados Unidos em 1972. White-Stevens estava errado: o veneno matava muito além do alvo.",
+   "en": "Spring 1954, in eastern Canada. Planes release DDT over the forest of the Miramichi River to kill a caterpillar that eats the trees. Below, in the water, are newly hatched salmon.\n\nCanadian government biologists went to count them. Of the salmon hatched that spring in the northwest branch, not one was left. Of the older ones, one in six.\n\nRachel Carson put that count in her book Silent Spring, in 1962. The industry hit back hard. On television, in a lab coat, Robert White-Stevens said her ideas would take the world back to the Dark Ages. In May 1963 President Kennedy’s scientists backed Carson. She died the following year. DDT was banned in the United States in 1972. White-Stevens was wrong: the poison was killing far beyond its target.",
+   "es": "Primavera de 1954, en el este de Canadá. Unos aviones sueltan DDT sobre el bosque del río Miramichi para matar una oruga que se come los árboles. Abajo, en el agua, están los salmones recién nacidos.\n\nBiólogos del gobierno canadiense fueron a contar. De los salmones nacidos esa primavera en el brazo noroeste no quedó ninguno. De los mayores, uno de cada seis.\n\nRachel Carson puso esa cuenta en su libro Primavera silenciosa, de 1962. La industria respondió con fuerza. En televisión, con bata blanca, Robert White-Stevens dijo que las ideas de ella devolverían el mundo a la Edad Oscura. En mayo de 1963, los científicos del presidente Kennedy dieron la razón a Carson. Ella murió al año siguiente. El DDT se prohibió en Estados Unidos en 1972. White-Stevens se equivocaba: el veneno mataba mucho más allá del blanco.",
+   "fr": "Printemps 1954, dans l’est du Canada. Des avions répandent du DDT sur la forêt de la rivière Miramichi pour tuer une chenille qui dévore les arbres. En dessous, dans l’eau, il y a de jeunes saumons tout juste éclos.\n\nDes biologistes du gouvernement canadien allèrent compter. Des saumons nés ce printemps-là dans la branche nord-ouest, il n’en restait aucun. Des plus âgés, un sur six.\n\nRachel Carson mit ce compte dans son livre Printemps silencieux, en 1962. L’industrie riposta durement. À la télévision, en blouse blanche, Robert White-Stevens affirma que ses idées ramèneraient le monde à l’âge des ténèbres. En mai 1963, les scientifiques du président Kennedy donnèrent raison à Carson. Elle mourut l’année suivante. Le DDT fut interdit aux États-Unis en 1972. White-Stevens avait tort : le poison tuait bien au-delà de sa cible."
+  },
+  "viagem": {
+   "pt": "A contagem dos salmões que sobraram no rio Miramichi depois da nuvem de DDT de 1954.",
+   "en": "The count of salmon left in the Miramichi after the DDT cloud of 1954.",
+   "es": "El recuento de los salmones que quedaron en el Miramichi tras la nube de DDT de 1954.",
+   "fr": "Le comptage des saumons restés dans la Miramichi après le nuage de DDT de 1954."
+  },
+  "errado": {
+   "pt": "Que o livro causou milhões de mortes por malária. Historiadores rebatem: o combate à doença já perdia força porque os mosquitos ficavam resistentes, sobretudo pelo uso exagerado do DDT na lavoura.",
+   "en": "That the book caused millions of malaria deaths. Historians reject this: malaria control was already faltering as mosquitoes grew resistant, largely because farms overused DDT.",
+   "es": "Que el libro causó millones de muertes por malaria. Los historiadores lo rebaten: el control ya flaqueaba porque los mosquitos se volvían resistentes, sobre todo por el abuso agrícola del DDT.",
+   "fr": "Que le livre causa des millions de morts du paludisme. Des historiens le réfutent : la lutte faiblissait déjà, car les moustiques devenaient résistants, surtout à cause des excès agricoles."
+  },
+  "ligacoes": [
+   "/indicacoes-de-literatura/primavera-silenciosa",
+   "/paises/canada"
+  ],
+  "imagem": {
+   "arquivo": "Rachel Carson w.jpg",
+   "autor": "U.S. Fish and Wildlife Service",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "Retrato da bióloga Rachel Carson",
+    "en": "Portrait of the biologist Rachel Carson",
+    "es": "Retrato de la bióloga Rachel Carson",
+    "fr": "Portrait de la biologiste Rachel Carson"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista"
+  },
+  "fontes": [
+   {
+    "titulo": "NB Media Co-op: o salmão do Miramichi e o DDT",
+    "url": "https://nbmediacoop.org/2015/11/13/wild-salmons-knock-out-blow/"
+   },
+   {
+    "titulo": "NiCHE: a ciência antes de Primavera Silenciosa",
+    "url": "https://niche-canada.org/?p=17741"
+   },
+   {
+    "titulo": "Environment & Society Portal: a reação da indústria",
+    "url": "https://www.environmentandsociety.org/exhibitions/rachel-carsons-silent-spring/industrial-and-agricultural-interests-fight-back"
+   },
+   {
+    "titulo": "PBS Frontline: Primavera Silenciosa",
+    "url": "https://www.pbs.org/wgbh/pages/frontline/shows/nature/disrupt/sspring.html"
+   }
+  ]
+ },
+ {
+  "slug": "newton-einstein-sobral-eclipse",
+  "ordem": 49,
+  "lugar": {
+   "pt": "Sobral, Ceará, e ilha do Príncipe",
+   "en": "Sobral, Brazil, and the island of Príncipe",
+   "es": "Sobral, Brasil, e isla de Príncipe",
+   "fr": "Sobral, Brésil, et île de Principe"
+  },
+  "anos": "1919",
+  "area": "ceu",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Newton x Einstein: o eclipse de Sobral",
+   "en": "Newton vs Einstein: the Sobral eclipse",
+   "es": "Newton x Einstein: el eclipse de Sobral",
+   "fr": "Newton x Einstein : l’éclipse de Sobral"
+  },
+  "pergunta": {
+   "pt": "Quanto o Sol entorta a luz das estrelas?",
+   "en": "How much does the Sun bend starlight?",
+   "es": "¿Cuánto desvía el Sol la luz de las estrellas?",
+   "fr": "De combien le Soleil dévie-t-il la lumière des étoiles ?"
+  },
+  "a": {
+   "nome": "Isaac Newton",
+   "quem": {
+    "pt": "físico inglês do século 17",
+    "en": "English physicist of the 17th century",
+    "es": "físico inglés del siglo XVII",
+    "fr": "physicien anglais du XVIIe siècle"
+   },
+   "ideia": {
+    "pt": "A gravidade é uma força. Pela conta dos seus seguidores, a luz se desviaria 0,87 segundo de arco.",
+    "en": "Gravity is a force. By his followers’ reckoning, light would bend by 0.87 arcseconds.",
+    "es": "La gravedad es una fuerza. Según sus seguidores, la luz se desviaría 0,87 segundos de arco.",
+    "fr": "La gravité est une force. Selon ses successeurs, la lumière dévierait de 0,87 seconde d’arc."
+   }
+  },
+  "b": {
+   "nome": "Albert Einstein",
+   "quem": {
+    "pt": "físico alemão, autor da relatividade",
+    "en": "German physicist, author of relativity",
+    "es": "físico alemán, autor de la relatividad",
+    "fr": "physicien allemand, auteur de la relativité"
+   },
+   "ideia": {
+    "pt": "O Sol curva o próprio espaço. O desvio tem de ser o dobro: 1,75 segundo de arco.",
+    "en": "The Sun curves space itself. The shift must be double: 1.75 arcseconds.",
+    "es": "El Sol curva el propio espacio. El desvío ha de ser el doble: 1,75 segundos de arco.",
+    "fr": "Le Soleil courbe l’espace lui-même. L’écart doit être du double : 1,75 seconde d’arc."
+   }
+  },
+  "historia": {
+   "pt": "Sobral, sertão do Ceará, manhã de 29 de maio de 1919. O céu está nublado, e Charles Davidson e Andrew Crommelin, que vieram da Inglaterra, esperam. Pouco antes do eclipse, as nuvens se abrem. O dia vira noite por cinco minutos.\n\nEles fotografam as estrelas que aparecem ao lado do Sol escondido. Se a luz delas passa perto do Sol e entorta, as estrelas saem um pouco fora do lugar. Newton e Einstein davam números diferentes.\n\nNa ilha do Príncipe, na África, Arthur Eddington teve nuvens e salvou poucas fotos. As melhores foram as de Sobral, cidade indicada pelo Observatório Nacional, de Henrique Morize. Em novembro, em Londres, saiu a conta: desvio de 1,98 no Ceará e de 1,61 no Príncipe. Einstein estava certo. A conta de Newton perdeu ali, mas segue boa para pontes, marés e quase tudo no nosso dia.",
+   "en": "Sobral, in the dry backlands of Ceará, Brazil, on the morning of 29 May 1919. The sky is cloudy, and Charles Davidson and Andrew Crommelin, who have come from England, are waiting. Shortly before the eclipse the clouds part. Day turns to night for five minutes.\n\nThey photograph the stars that appear beside the hidden Sun. If their light bends as it passes the Sun, the stars show up slightly out of place. Newton and Einstein gave different figures.\n\nOn the African island of Príncipe, Arthur Eddington had clouds and saved few pictures. The best came from Sobral, a town recommended by Brazil’s National Observatory under Henrique Morize. In November, in London, the result came out: a shift of 1.98 in Ceará and 1.61 in Príncipe. Einstein was right. Newton’s sum lost there, but it still serves for bridges, tides and most of daily life.",
+   "es": "Sobral, sertón de Ceará, en Brasil, mañana del 29 de mayo de 1919. El cielo está nublado, y Charles Davidson y Andrew Crommelin, llegados de Inglaterra, esperan. Poco antes del eclipse, las nubes se abren. El día se hace noche durante cinco minutos.\n\nFotografían las estrellas que aparecen junto al Sol oculto. Si su luz se dobla al pasar cerca del Sol, las estrellas salen un poco fuera de sitio. Newton y Einstein daban cifras distintas.\n\nEn la isla africana de Príncipe, Arthur Eddington tuvo nubes y salvó pocas fotos. Las mejores fueron las de Sobral, ciudad indicada por el Observatorio Nacional de Brasil, de Henrique Morize. En noviembre, en Londres, salió la cuenta: un desvío de 1,98 en Ceará y de 1,61 en Príncipe. Einstein tenía razón. La cuenta de Newton perdió allí, pero sigue sirviendo para puentes, mareas y casi todo en la vida diaria.",
+   "fr": "Sobral, dans l’arrière-pays aride du Ceará, au Brésil, le matin du 29 mai 1919. Le ciel est couvert, et Charles Davidson et Andrew Crommelin, venus d’Angleterre, attendent. Peu avant l’éclipse, les nuages s’ouvrent. Le jour devient nuit pendant cinq minutes.\n\nIls photographient les étoiles qui apparaissent près du Soleil caché. Si leur lumière se courbe en le frôlant, elles semblent un peu déplacées. Newton et Einstein donnaient des chiffres différents.\n\nSur l’île africaine de Principe, Arthur Eddington eut des nuages et sauva peu d’images. Les meilleures vinrent de Sobral, ville recommandée par l’Observatoire national du Brésil, dirigé par Henrique Morize. En novembre, à Londres, le résultat tomba : un écart de 1,98 au Ceará et de 1,61 à Principe. Einstein avait raison. Le calcul de Newton perdit là, mais il sert encore pour les ponts, les marées et presque toute la vie courante."
+  },
+  "viagem": {
+   "pt": "Duas expedições para fotografar o mesmo eclipse, uma no Ceará e outra na ilha do Príncipe.",
+   "en": "Two expeditions to photograph the same eclipse, one in Ceará and one on Príncipe.",
+   "es": "Dos expediciones para fotografiar el mismo eclipse, una en Ceará y otra en Príncipe.",
+   "fr": "Deux expéditions pour photographier la même éclipse, l’une au Ceará, l’autre à Principe."
+  },
+  "errado": {
+   "pt": "Que Eddington esteve em Sobral, ou que forçou o resultado. Ele estava no Príncipe, e as placas de Sobral foram analisadas em Greenwich, pela equipe de Frank Dyson.",
+   "en": "That Eddington was in Sobral, or that he forced the result. He was on Príncipe, and the Sobral plates were analysed at Greenwich by Frank Dyson’s team.",
+   "es": "Que Eddington estuvo en Sobral, o que forzó el resultado. Estaba en Príncipe, y las placas de Sobral las analizó en Greenwich el equipo de Frank Dyson.",
+   "fr": "Qu’Eddington était à Sobral, ou qu’il força le résultat. Il était à Principe, et les plaques de Sobral furent analysées à Greenwich par l’équipe de Frank Dyson."
+  },
+  "ligacoes": [
+   "/duel-of-ideas/newton-cassini-shape-of-the-earth",
+   "/explorers/luiz-cruls",
+   "/world/astrophotography",
+   "/destinations/jericoacoara-national-park"
+  ],
+  "imagem": {
+   "arquivo": "1919 eclipse positive.jpg",
+   "autor": "F. W. Dyson, A. S. Eddington e C. Davidson, 1920",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "O Sol eclipsado em Sobral, em 29 de maio de 1919, com as posições das estrelas marcadas",
+    "en": "The eclipsed Sun at Sobral on 29 May 1919, with the positions of the stars marked",
+    "es": "El Sol eclipsado en Sobral, el 29 de mayo de 1919, con las posiciones de las estrellas marcadas",
+    "fr": "Le Soleil éclipsé à Sobral, le 29 mai 1919, avec la position des étoiles indiquée"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista",
+   "nota": "Tem só 490 x 533. Outra opção maior: \"Eclipse instruments at Sobral.jpg\", C. Davidson, 3.052 x 1.948, domínio público nos Estados Unidos"
+  },
+  "fontes": [
+   {
+    "titulo": "Pesquisa Fapesp: Quando a luz se curvou",
+    "url": "https://revistapesquisa.fapesp.br/quando-a-luz-se-curvou/"
+   },
+   {
+    "titulo": "CBPF: o eclipse de Sobral",
+    "url": "https://www.gov.br/cbpf/pt-br/assuntos/noticias/o-eclipse-de-sobral-o-brasil-no-mapa-da-teoria-da-relatividade"
+   },
+   {
+    "titulo": "Observatório Nacional: livro do centenário",
+    "url": "https://www.gov.br/observatorio/pt-br/assuntos/biblioteca/imagem/OEclipsede1919_ON.pdf/@@download/file"
+   }
+  ]
+ },
+ {
+  "slug": "lutz-gildersleeve-un-charter",
+  "ordem": 50,
+  "lugar": {
+   "pt": "São Francisco, Estados Unidos",
+   "en": "San Francisco, United States",
+   "es": "San Francisco, Estados Unidos",
+   "fr": "San Francisco, États-Unis"
+  },
+  "anos": "1945",
+  "area": "povos",
+  "fim": "valores",
+  "titulo": {
+   "pt": "Bertha Lutz x Gildersleeve: a palavra “mulheres”",
+   "en": "Bertha Lutz vs Gildersleeve: the word “women”",
+   "es": "Bertha Lutz x Gildersleeve: la palabra “mujeres”",
+   "fr": "Bertha Lutz x Gildersleeve : le mot « femmes »"
+  },
+  "pergunta": {
+   "pt": "A Carta da ONU precisava dizer “mulheres”?",
+   "en": "Did the UN Charter need to say “women”?",
+   "es": "¿Debía la Carta de la ONU decir “mujeres”?",
+   "fr": "La Charte de l’ONU devait-elle dire « femmes » ?"
+  },
+  "a": {
+   "nome": "Bertha Lutz",
+   "quem": {
+    "pt": "zoóloga brasileira e líder do voto feminino",
+    "en": "Brazilian zoologist and women’s suffrage leader",
+    "es": "zoóloga brasileña y líder del voto femenino",
+    "fr": "zoologiste brésilienne, meneuse du vote des femmes"
+   },
+   "ideia": {
+    "pt": "Quando a lei diz “homens”, a mulher fica de fora. É preciso escrever o nome dela.",
+    "en": "When the law says “men”, women are left out. They have to be named.",
+    "es": "Cuando la ley dice “hombres”, la mujer queda fuera. Hay que nombrarla.",
+    "fr": "Quand la loi dit « hommes », les femmes restent dehors. Il faut les nommer."
+   }
+  },
+  "b": {
+   "nome": "Virginia Gildersleeve",
+   "quem": {
+    "pt": "diretora de faculdade e delegada dos Estados Unidos",
+    "en": "college dean and United States delegate",
+    "es": "decana universitaria y delegada de Estados Unidos",
+    "fr": "doyenne d’université et déléguée des États-Unis"
+   },
+   "ideia": {
+    "pt": "Direitos humanos já valem para todos. Pedir algo só para as mulheres não cabe na Carta.",
+    "en": "Human rights already cover everyone. Asking for something just for women has no place in the Charter.",
+    "es": "Los derechos humanos ya valen para todos. Pedir algo solo para las mujeres no cabe en la Carta.",
+    "fr": "Les droits humains valent déjà pour tous. Demander quelque chose pour les seules femmes n’a pas sa place ici."
+   }
+  },
+  "historia": {
+   "pt": "Abril de 1945. A guerra na Europa está acabando, e delegados de 50 países chegam a São Francisco para escrever a Carta das Nações Unidas. Entre 850 delegados há seis mulheres. Uma é Bertha Lutz, do Brasil, zoóloga e estudiosa de rãs.\n\nEla conta em suas memórias que Virginia Gildersleeve, dos Estados Unidos, logo pediu que não reclamasse nada para as mulheres. Seria muito vulgar. Para Gildersleeve, falar em direitos humanos bastava.\n\nBertha não concordou. Com Minerva Bernardino, da República Dominicana, Isabel Pinto de Vidal, do Uruguai, e o apoio da Austrália, insistiu em cada comissão. Não havia medida que decidisse, porque era uma escolha sobre quem conta. A Carta saiu com “direitos iguais de homens e mulheres” no começo e com cargos abertos aos dois. Em 1946 nasceu a Comissão sobre a Situação da Mulher, ideia que Bertha defendera ali.",
+   "en": "April 1945. The war in Europe is ending, and delegates from 50 countries arrive in San Francisco to write the Charter of the United Nations. Among 850 delegates there are six women. One is Bertha Lutz of Brazil, a zoologist who studied frogs.\n\nShe tells in her memoirs that Virginia Gildersleeve, of the United States, soon asked her not to request anything for women. It would be very vulgar. For Gildersleeve, speaking of human rights was enough.\n\nBertha disagreed. With Minerva Bernardino of the Dominican Republic, Isabel Pinto de Vidal of Uruguay and support from Australia, she pressed the point everywhere. No measurement could settle it, because it was a choice about who counts. The Charter came out with “equal rights of men and women” near the start and posts open to both. In 1946 came the Commission on the Status of Women, an idea Bertha had defended there.",
+   "es": "Abril de 1945. La guerra en Europa termina, y delegados de 50 países llegan a San Francisco para escribir la Carta de las Naciones Unidas. Entre 850 delegados hay seis mujeres. Una es Bertha Lutz, de Brasil, zoóloga y estudiosa de las ranas.\n\nCuenta en sus memorias que Virginia Gildersleeve, de Estados Unidos, pronto le pidió que no reclamara nada para las mujeres. Sería muy vulgar. Para Gildersleeve, bastaba hablar de derechos humanos.\n\nBertha no estuvo de acuerdo. Con Minerva Bernardino, de la República Dominicana, Isabel Pinto de Vidal, de Uruguay, y el apoyo de Australia, insistió en cada comisión. Ninguna medida podía decidirlo, porque era una elección sobre quién cuenta. La Carta salió con la “igualdad de derechos de hombres y mujeres” al comienzo y con cargos abiertos a ambos. En 1946 nació la Comisión sobre la Condición de la Mujer, idea que Bertha había defendido allí.",
+   "fr": "Avril 1945. La guerre s’achève en Europe, et des délégués de 50 pays arrivent à San Francisco pour écrire la Charte des Nations unies. Sur 850 délégués, il y a six femmes. L’une est Bertha Lutz, du Brésil, zoologiste et spécialiste des grenouilles.\n\nElle raconte dans ses mémoires que Virginia Gildersleeve, des États-Unis, la pria vite de ne rien réclamer pour les femmes. Ce serait très vulgaire. Pour Gildersleeve, parler de droits humains suffisait.\n\nBertha n’était pas d’accord. Avec Minerva Bernardino, de République dominicaine, Isabel Pinto de Vidal, d’Uruguay, et l’appui de l’Australie, elle insista dans chaque commission. Aucune mesure ne pouvait trancher : il s’agissait de choisir qui compte. La Charte affirma dès le début « l’égalité de droits des hommes et des femmes » et ouvrit les postes aux deux. En 1946 naquit la Commission de la condition de la femme, idée que Bertha y avait défendue."
+  },
+  "viagem": {
+   "pt": "A ida de delegadas latino-americanas a São Francisco e dois meses de discussão entre 50 países.",
+   "en": "The journey of Latin American women delegates to San Francisco, and two months of debate among 50 countries.",
+   "es": "El viaje de delegadas latinoamericanas a San Francisco y dos meses de debate entre 50 países.",
+   "fr": "Le voyage de déléguées latino-américaines à San Francisco et deux mois de débats entre 50 pays."
+  },
+  "errado": {
+   "pt": "Que os direitos das mulheres na ONU vieram dos países ricos. Quem puxou foram latino-americanas, contra delegadas dos Estados Unidos e do Reino Unido.",
+   "en": "That women’s rights at the UN came from the rich countries. Latin American women led the way, against delegates from the United States and the United Kingdom.",
+   "es": "Que los derechos de las mujeres en la ONU vinieron de los países ricos. Los impulsaron latinoamericanas, contra delegadas de Estados Unidos y del Reino Unido.",
+   "fr": "Que les droits des femmes à l’ONU sont venus des pays riches. Des Latino-Américaines les ont portés, contre des déléguées des États-Unis et du Royaume-Uni."
+  },
+  "ligacoes": [
+   "/explorers/emilie-snethlage"
+  ],
+  "imagem": {
+   "arquivo": "Bertha Lutz 1925.jpg",
+   "autor": "National Photo Company, 1925, Biblioteca do Congresso",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "Retrato de Bertha Lutz, zoóloga e delegada do Brasil",
+    "en": "Portrait of Bertha Lutz, zoologist and delegate for Brazil",
+    "es": "Retrato de Bertha Lutz, zoóloga y delegada de Brasil",
+    "fr": "Portrait de Bertha Lutz, zoologiste et déléguée du Brésil"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista",
+   "nota": "Outra opção, mais no tema: \"Bertha Lutz na Conferência de São Francisco 02.jpg\", 1945, Arquivo Nacional; falta ler a licença"
+  },
+  "fontes": [
+   {
+    "titulo": "National Park Service: as feministas pan-americanas em São Francisco",
+    "url": "https://nps.gov/articles/000/places-of-pan-american-feminism-and-international-organizations.htm"
+   },
+   {
+    "titulo": "ONU Brasil: Bertha Lutz e a Carta",
+    "url": "https://brasil.un.org/pt-br/node/74852"
+   },
+   {
+    "titulo": "Rebecca Adami: as mulheres que assinaram a Carta",
+    "url": "https://www.taylorfrancis.com/chapters/oa-mono/10.4324/9780429437939-3/charter-signed-women-rebecca-adami"
+   },
+   {
+    "titulo": "Wilson Center: as latino-americanas e os direitos humanos",
+    "url": "https://www.wilsoncenter.org/blog-post/how-latin-american-women-shaped-human-rights"
+   }
+  ]
+ },
+ {
+  "slug": "alvarez-officer-dinosaurs",
+  "ordem": 51,
+  "lugar": {
+   "pt": "Yucatán, México",
+   "en": "Yucatán, Mexico",
+   "es": "Yucatán, México",
+   "fr": "Yucatán, Mexique"
+  },
+  "anos": "1980-2021",
+  "area": "terra",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Alvarez x Officer: o que matou os dinossauros?",
+   "en": "Alvarez vs Officer: what killed the dinosaurs?",
+   "es": "Alvarez x Officer: ¿qué mató a los dinosaurios?",
+   "fr": "Alvarez x Officer : qu’est-ce qui a tué les dinosaures ?"
+  },
+  "pergunta": {
+   "pt": "Foi um asteroide ou foram os vulcões?",
+   "en": "Was it an asteroid or volcanoes?",
+   "es": "¿Fue un asteroide o fueron los volcanes?",
+   "fr": "Était-ce un astéroïde ou des volcans ?"
+  },
+  "a": {
+   "nome": "Luis e Walter Alvarez",
+   "quem": {
+    "pt": "pai físico e filho geólogo, da Califórnia",
+    "en": "physicist father and geologist son, from California",
+    "es": "padre físico e hijo geólogo, de California",
+    "fr": "père physicien et fils géologue, de Californie"
+   },
+   "ideia": {
+    "pt": "Uma camada fina de irídio no mundo inteiro mostra que caiu um asteroide enorme.",
+    "en": "A thin layer of iridium all over the world shows that a huge asteroid struck.",
+    "es": "Una capa fina de iridio en todo el mundo muestra que cayó un asteroide enorme.",
+    "fr": "Une fine couche d’iridium dans le monde entier montre qu’un énorme astéroïde est tombé."
+   }
+  },
+  "b": {
+   "nome": "Charles Officer e Charles Drake",
+   "quem": {
+    "pt": "geólogos do Dartmouth College, nos Estados Unidos",
+    "en": "geologists at Dartmouth College",
+    "es": "geólogos del Dartmouth College, en Estados Unidos",
+    "fr": "géologues au Dartmouth College, aux États-Unis"
+   },
+   "ideia": {
+    "pt": "A extinção foi aos poucos. Erupções enormes esfriaram o clima e trouxeram chuva ácida.",
+    "en": "The extinction was gradual. Vast eruptions cooled the climate and brought acid rain.",
+    "es": "La extinción fue gradual. Erupciones enormes enfriaron el clima y trajeron lluvia ácida.",
+    "fr": "L’extinction fut graduelle. D’immenses éruptions refroidirent le climat et apportèrent des pluies acides."
+   }
+  },
+  "historia": {
+   "pt": "Os cenotes do Yucatán, onde tanta gente mergulha, formam em parte um grande arco. Durante muito tempo, ninguém soube por quê.\n\nEm 1980, Luis e Walter Alvarez publicaram uma ideia que parecia de cinema. Uma camada fina de argila, na Itália, na Dinamarca e na Nova Zelândia, tinha irídio demais, metal comum em asteroides. Charles Officer e Charles Drake discordaram: vulcões também explicariam o metal e as mortes, sem pressa. E onde estava a cratera?\n\nEstava debaixo do México. Em 1978, Antonio Camargo e Glen Penfield, que procuravam petróleo de avião, já tinham visto um círculo enorme sob Chicxulub. Em 1991, as rochas confirmaram: era cratera, e o arco de cenotes marca a borda. Em 2016, uma sonda furou o fundo do mar e achou ali o mesmo irídio. Officer errou sobre Chicxulub. O papel dos vulcões da Índia ainda se discute.",
+   "en": "The cenotes of Yucatán, where so many people dive, partly form a great arc. For a long time nobody knew why.\n\nIn 1980 Luis and Walter Alvarez published an idea that sounded like a film. A thin layer of clay in Italy, Denmark and New Zealand held too much iridium, a metal common in asteroids. Charles Officer and Charles Drake disagreed: volcanoes could also explain the metal and the deaths, without any rush. And where was the crater?\n\nIt was under Mexico. In 1978 Antonio Camargo and Glen Penfield, looking for oil by plane, had already seen a huge circle beneath Chicxulub. In 1991 the rocks confirmed it: this was a crater, and the arc of cenotes marks its rim. In 2016 a drill went through the seabed and found the same iridium there. Officer was wrong about Chicxulub. The part played by India’s volcanoes is still debated.",
+   "es": "Los cenotes de Yucatán, donde tanta gente bucea, forman en parte un gran arco. Durante mucho tiempo nadie supo por qué.\n\nEn 1980, Luis y Walter Alvarez publicaron una idea que parecía de cine. Una capa fina de arcilla, en Italia, Dinamarca y Nueva Zelanda, tenía demasiado iridio, un metal común en los asteroides. Charles Officer y Charles Drake no estaban de acuerdo: los volcanes también explicarían el metal y las muertes, sin prisa. ¿Y dónde estaba el cráter?\n\nEstaba bajo México. En 1978, Antonio Camargo y Glen Penfield, que buscaban petróleo en avión, ya habían visto un círculo enorme bajo Chicxulub. En 1991, las rocas lo confirmaron: era un cráter, y el arco de cenotes marca el borde. En 2016, una sonda perforó el fondo del mar y halló allí el mismo iridio. Officer se equivocó sobre Chicxulub. El papel de los volcanes de la India aún se discute.",
+   "fr": "Les cénotes du Yucatán, où tant de gens plongent, forment en partie un grand arc. Longtemps, personne ne sut pourquoi.\n\nEn 1980, Luis et Walter Alvarez publièrent une idée digne du cinéma. Une fine couche d’argile, en Italie, au Danemark et en Nouvelle-Zélande, contenait trop d’iridium, métal courant dans les astéroïdes. Charles Officer et Charles Drake n’étaient pas d’accord : des volcans pouvaient aussi expliquer le métal et les morts, sans hâte. Et où était le cratère ?\n\nIl était sous le Mexique. En 1978, Antonio Camargo et Glen Penfield, qui cherchaient du pétrole en avion, avaient déjà repéré un cercle immense sous Chicxulub. En 1991, les roches confirmèrent : c’était un cratère, et l’arc de cénotes en marque le bord. En 2016, une sonde perça le fond marin et y trouva le même iridium. Officer eut tort sur Chicxulub. Le rôle des volcans de l’Inde se discute encore."
+  },
+  "viagem": {
+   "pt": "O voo de 1978 sobre o golfo do México e a perfuração da cratera no mar, em 2016.",
+   "en": "The 1978 flight over the Gulf of Mexico and the drilling of the crater at sea in 2016.",
+   "es": "El vuelo de 1978 sobre el golfo de México y la perforación del cráter en el mar, en 2016.",
+   "fr": "Le vol de 1978 au-dessus du golfe du Mexique et le forage du cratère en mer, en 2016."
+  },
+  "errado": {
+   "pt": "Que a cratera foi achada por quem buscava dinossauros. Foi por geofísicos da empresa mexicana de petróleo, Pemex. E que todos os dinossauros morreram: as aves descendem deles.",
+   "en": "That the crater was found by dinosaur hunters. It was found by geophysicists working for Pemex, Mexico’s oil company. And that every dinosaur died: birds descend from them.",
+   "es": "Que el cráter lo halló gente que buscaba dinosaurios. Fueron geofísicos de la petrolera mexicana Pemex. Y que murieron todos los dinosaurios: las aves descienden de ellos.",
+   "fr": "Que le cratère fut trouvé par des chasseurs de dinosaures. Ce furent des géophysiciens de Pemex, la compagnie pétrolière mexicaine. Et que tous les dinosaures sont morts : les oiseaux en descendent."
+  },
+  "ligacoes": [
+   "/destinations/chichen-itza-and-yucatan-cenotes"
+  ],
+  "imagem": {
+   "arquivo": "",
+   "autor": "",
+   "licenca": "",
+   "alt": {
+    "pt": "Mapa da cratera de Chicxulub com o arco de cenotes no Yucatán",
+    "en": "Map of the Chicxulub crater with the arc of cenotes in Yucatán",
+    "es": "Mapa del cráter de Chicxulub con el arco de cenotes en Yucatán",
+    "fr": "Carte du cratère de Chicxulub avec l’arc de cénotes au Yucatán"
+   },
+   "procurar": "mapa de gravidade da cratera de Chicxulub com o anel de cenotes, NASA ou USGS (domínio público a confirmar)",
+   "estado": "falta escolher e conferir no Commons"
+  },
+  "fontes": [
+   {
+    "titulo": "Dartmouth, 1986: a tese dos vulcões",
+    "url": "https://archive.dartmouthalumnimagazine.com/article/1986/3/1/dartmouth-profs-propose-new-theory-on-dinosaur-extinction"
+   },
+   {
+    "titulo": "Physics World: de volta à cratera",
+    "url": "https://physicsworld.com/a/chicxulub-scientists-revisit-the-crater-of-doom/"
+   },
+   {
+    "titulo": "Universidade do Texas, 2021: o pó do asteroide na cratera",
+    "url": "https://ig.utexas.edu/news/2021/asteroid-dust-found-in-crater-closes-case-of-dinosaur-extinction/"
+   },
+   {
+    "titulo": "NASA: o anel de cenotes",
+    "url": "https://ntrs.nasa.gov/citations/19980211540"
+   }
+  ]
+ },
+ {
+  "slug": "rayleigh-raman-blue-sea",
+  "ordem": 52,
+  "lugar": {
+   "pt": "Mediterrâneo e mar Vermelho",
+   "en": "Mediterranean and Red Sea",
+   "es": "Mediterráneo y mar Rojo",
+   "fr": "Méditerranée et mer Rouge"
+  },
+  "anos": "1899-1921",
+  "area": "mar",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Rayleigh x Raman: por que o mar é azul?",
+   "en": "Rayleigh vs Raman: why is the sea blue?",
+   "es": "Rayleigh x Raman: ¿por qué el mar es azul?",
+   "fr": "Rayleigh x Raman : pourquoi la mer est-elle bleue ?"
+  },
+  "pergunta": {
+   "pt": "O mar é azul só porque reflete o céu?",
+   "en": "Is the sea blue only because it reflects the sky?",
+   "es": "¿El mar es azul solo porque refleja el cielo?",
+   "fr": "La mer est-elle bleue seulement parce qu’elle reflète le ciel ?"
+  },
+  "a": {
+   "nome": "Lord Rayleigh",
+   "quem": {
+    "pt": "físico inglês que explicou o azul do céu",
+    "en": "English physicist who explained the blue sky",
+    "es": "físico inglés que explicó el azul del cielo",
+    "fr": "physicien anglais qui expliqua le bleu du ciel"
+   },
+   "ideia": {
+    "pt": "O azul do mar fundo é o do céu, visto por reflexo. A água não tem parte nisso.",
+    "en": "The blue of the deep sea is the sky’s, seen by reflection. The water has no part in it.",
+    "es": "El azul del mar profundo es el del cielo, visto por reflejo. El agua no interviene.",
+    "fr": "Le bleu de la mer profonde est celui du ciel, vu par reflet. L’eau n’y est pour rien."
+   }
+  },
+  "b": {
+   "nome": "C. V. Raman",
+   "quem": {
+    "pt": "físico indiano, professor em Calcutá",
+    "en": "Indian physicist, professor in Calcutta",
+    "es": "físico indio, profesor en Calcuta",
+    "fr": "physicien indien, professeur à Calcutta"
+   },
+   "ideia": {
+    "pt": "Tire o reflexo do céu e olhe de novo. O azul continua ali, e é da água.",
+    "en": "Take away the sky’s reflection and look again. The blue is still there, and it is the water’s.",
+    "es": "Quite el reflejo del cielo y mire otra vez. El azul sigue ahí, y es del agua.",
+    "fr": "Ôtez le reflet du ciel et regardez encore. Le bleu est toujours là, et il vient de l’eau."
+   }
+  },
+  "historia": {
+   "pt": "Setembro de 1921. O navio Narkunda leva passageiros da Inglaterra para Bombaim. No convés, em vez de descansar, C. V. Raman aponta para a água um tubo com um prisma na ponta e vai girando.\n\nO prisma de Nicol tem uma qualidade útil: no ângulo certo, ele apaga a luz refletida na superfície. Se Lord Rayleigh tivesse razão, sem o reflexo do céu o mar perderia o azul.\n\nO azul ficou. Raman testou no Mediterrâneo e no mar Vermelho e escreveu à revista Nature ainda a bordo. Rayleigh, que já tinha morrido, errou nessa. O azul é da própria água. Raman achou que vinha sobretudo da luz espalhada pelas moléculas. Hoje se sabe que o principal é outro: a água engole o vermelho. Mas a pergunta feita no navio o levou longe, até o efeito que tem seu nome e o Nobel de 1930.",
+   "en": "September 1921. The liner Narkunda is carrying passengers from England to Bombay. On deck, instead of resting, C. V. Raman points a tube with a prism at the water and slowly turns it.\n\nA Nicol prism has a useful gift: at the right angle it cuts out light reflected off the surface. If Lord Rayleigh was right, the sea without the sky’s reflection would lose its blue.\n\nThe blue stayed. Raman tested it on the Mediterranean and the Red Sea and wrote to the journal Nature while still aboard. Rayleigh, by then dead, was wrong on this. The blue belongs to the water. Raman thought it came mostly from light scattered by the molecules. We now know the main cause is another: water swallows red light. But the question asked on that ship took him far, to the effect that bears his name and the 1930 Nobel Prize.",
+   "es": "Septiembre de 1921. El barco Narkunda lleva pasajeros de Inglaterra a Bombay. En cubierta, en vez de descansar, C. V. Raman apunta al agua un tubo con un prisma y lo va girando.\n\nEl prisma de Nicol tiene una virtud útil: en el ángulo justo, apaga la luz reflejada en la superficie. Si Lord Rayleigh tenía razón, sin el reflejo del cielo el mar perdería el azul.\n\nEl azul siguió. Raman lo probó en el Mediterráneo y el mar Rojo y escribió a la revista Nature aún a bordo. Rayleigh, ya muerto, se equivocó en esto. El azul es del agua. Raman creyó que venía sobre todo de la luz dispersada por las moléculas. Hoy se sabe que lo principal es otra cosa: el agua se traga el rojo. Pero la pregunta de aquel barco lo llevó lejos, hasta el efecto que lleva su nombre y el Nobel de 1930.",
+   "fr": "Septembre 1921. Le paquebot Narkunda emmène des passagers d’Angleterre à Bombay. Sur le pont, au lieu de se reposer, C. V. Raman pointe vers l’eau un tube muni d’un prisme et le fait tourner.\n\nLe prisme de Nicol a une qualité utile : au bon angle, il éteint la lumière reflétée par la surface. Si Lord Rayleigh avait raison, la mer sans le reflet du ciel perdrait son bleu.\n\nLe bleu resta. Raman fit l’essai en Méditerranée et en mer Rouge, et écrivit à la revue Nature encore à bord. Rayleigh, déjà mort, s’était trompé. Le bleu vient de l’eau. Raman l’attribuait surtout à la lumière diffusée par les molécules. On sait aujourd’hui que la cause principale est autre : l’eau avale le rouge. Mais la question posée sur ce navire le mena loin, jusqu’à l’effet qui porte son nom et au Nobel de 1930."
+  },
+  "viagem": {
+   "pt": "A volta de navio da Inglaterra à Índia, em 1921, com um prisma de bolso.",
+   "en": "The voyage home from England to India in 1921, with a pocket prism.",
+   "es": "El regreso en barco de Inglaterra a la India, en 1921, con un prisma de bolsillo.",
+   "fr": "Le retour en bateau d’Angleterre en Inde, en 1921, avec un prisme de poche."
+  },
+  "errado": {
+   "pt": "Que o mar é azul porque espelha o céu. O reflexo ajuda na superfície, mas mesmo sem ele a água funda é azul, como sabe quem mergulha.",
+   "en": "That the sea is blue because it mirrors the sky. Reflection helps at the surface, but deep water is blue without it, as any diver knows.",
+   "es": "Que el mar es azul porque refleja el cielo. El reflejo ayuda en la superficie, pero aun sin él el agua profunda es azul, como sabe quien bucea.",
+   "fr": "Que la mer est bleue parce qu’elle reflète le ciel. Le reflet joue en surface, mais sans lui l’eau profonde reste bleue, comme le savent les plongeurs."
+  },
+  "ligacoes": [
+   "/paises/india",
+   "/world/science-ships"
+  ],
+  "imagem": {
+   "arquivo": "Sir CV Raman.JPG",
+   "autor": "autor não identificado, publicada na Suécia em 1930",
+   "licenca": "domínio público",
+   "alt": {
+    "pt": "Retrato do físico indiano C. V. Raman",
+    "en": "Portrait of the Indian physicist C. V. Raman",
+    "es": "Retrato del físico indio C. V. Raman",
+    "fr": "Portrait du physicien indien C. V. Raman"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista"
+  },
+  "fontes": [
+   {
+    "titulo": "C. V. Raman, A cor do mar, 1921: Nature",
+    "url": "https://www.nature.com/articles/108367a0"
+   },
+   {
+    "titulo": "Public Domain Review: por que o mar é azul",
+    "url": "https://publicdomainreview.org/collection/raman-sea/"
+   },
+   {
+    "titulo": "Braun e Smirnov: por que a água é azul, 1993",
+    "url": "https://www.webexhibits.org/causesofcolor/ref/Braun-Smirnov.html"
+   }
+  ]
+ },
+ {
+  "slug": "wu-mesny-plague-masks",
+  "ordem": 53,
+  "lugar": {
+   "pt": "Harbin, nordeste da China",
+   "en": "Harbin, north-east China",
+   "es": "Harbin, noreste de China",
+   "fr": "Harbin, nord-est de la Chine"
+  },
+  "anos": "1910-1911",
+  "area": "corpo",
+  "fim": "prova",
+  "titulo": {
+   "pt": "Wu Lien-teh x Mesny: a peste vinha pelo ar?",
+   "en": "Wu Lien-teh vs Mesny: was the plague airborne?",
+   "es": "Wu Lien-teh x Mesny: ¿la peste venía por el aire?",
+   "fr": "Wu Lien-teh x Mesny : la peste venait-elle par l’air ?"
+  },
+  "pergunta": {
+   "pt": "A máscara protege contra a peste?",
+   "en": "Does a mask protect against plague?",
+   "es": "¿La mascarilla protege contra la peste?",
+   "fr": "Le masque protège-t-il de la peste ?"
+  },
+  "a": {
+   "nome": "Wu Lien-teh",
+   "quem": {
+    "pt": "médico nascido em Penang, filho de imigrantes chineses",
+    "en": "doctor born in Penang to Chinese immigrants",
+    "es": "médico nacido en Penang, hijo de inmigrantes chinos",
+    "fr": "médecin né à Penang, fils d’immigrés chinois"
+   },
+   "ideia": {
+    "pt": "Esta peste ataca o pulmão e passa pela tosse. Todos precisam de máscara.",
+    "en": "This plague attacks the lungs and spreads by coughing. Everyone needs a mask.",
+    "es": "Esta peste ataca el pulmón y pasa con la tos. Todos necesitan mascarilla.",
+    "fr": "Cette peste attaque les poumons et passe par la toux. Il faut un masque pour tous."
+   }
+  },
+  "b": {
+   "nome": "Gérald Mesny",
+   "quem": {
+    "pt": "médico francês, com experiência em peste",
+    "en": "French doctor with experience of plague",
+    "es": "médico francés con experiencia en peste",
+    "fr": "médecin français, expérimenté en matière de peste"
+   },
+   "ideia": {
+    "pt": "Peste vem de rato e de pulga. Foi assim nas outras, e será assim nesta.",
+    "en": "Plague comes from rats and fleas. So it was before, and so it will be now.",
+    "es": "La peste viene de ratas y pulgas. Así fue en las otras y así será en esta.",
+    "fr": "La peste vient des rats et des puces. Ce fut ainsi avant, ce sera ainsi cette fois."
+   }
+  },
+  "historia": {
+   "pt": "Véspera de Natal de 1910. O doutor Wu Lien-teh, de 31 anos, desce do trem em Harbin, no frio do norte da China. Gente morre em poucos dias, tossindo. Ele examina um corpo e acha o bacilo da peste. Conclui que a doença passa de pessoa a pessoa, pelo ar, e pede máscaras de gaze e algodão.\n\nGérald Mesny, francês e mais velho, chega para tomar o comando. Não acredita. Em vez de discutir as provas, ofende Wu por ser chinês. Era racismo.\n\nNo começo de janeiro, Mesny visita doentes sem máscara. Morre no dia 11. As máscaras se espalham. Wu isola os doentes em vagões de trem, barra viagens e obtém licença do imperador para queimar mais de 2 mil corpos. Em 1º de março vem o último caso. A epidemia tinha matado cerca de 60 mil pessoas.",
+   "en": "Christmas Eve 1910. Dr Wu Lien-teh, aged 31, steps off the train at Harbin, in the cold of northern China. People are dying within days, coughing. He examines a body and finds the plague bacillus. He concludes that the disease passes from person to person through the air, and calls for masks of gauze and cotton.\n\nGérald Mesny, French and older, arrives to take command. He does not believe it. Instead of discussing the evidence, he insults Wu for being Chinese. It was racism.\n\nIn early January Mesny visits patients without a mask. He dies on the 11th. Masks spread. Wu isolates the sick in railway carriages, stops travel and obtains the emperor’s leave to burn more than 2,000 bodies. On 1 March comes the last case. The epidemic had killed about 60,000 people.",
+   "es": "Nochebuena de 1910. El doctor Wu Lien-teh, de 31 años, baja del tren en Harbin, en el frío del norte de China. La gente muere en pocos días, tosiendo. Examina un cuerpo y halla el bacilo de la peste. Concluye que la enfermedad pasa de persona a persona, por el aire, y pide mascarillas de gasa y algodón.\n\nGérald Mesny, francés y mayor que él, llega para tomar el mando. No lo cree. En vez de discutir las pruebas, ofende a Wu por ser chino. Era racismo.\n\nA comienzos de enero, Mesny visita enfermos sin mascarilla. Muere el día 11. Las mascarillas se extienden. Wu aísla a los enfermos en vagones de tren, frena los viajes y obtiene permiso del emperador para quemar más de 2.000 cuerpos. El 1 de marzo llega el último caso. La epidemia había matado a unas 60.000 personas.",
+   "fr": "Veille de Noël 1910. Le docteur Wu Lien-teh, 31 ans, descend du train à Harbin, dans le froid du nord de la Chine. Les gens meurent en quelques jours, en toussant. Il examine un corps et trouve le bacille de la peste. Il conclut que la maladie passe d’une personne à l’autre par l’air, et réclame des masques de gaze et de coton.\n\nGérald Mesny, français et plus âgé, arrive pour prendre le commandement. Il n’y croit pas. Au lieu de discuter les preuves, il insulte Wu parce qu’il est chinois. C’était du racisme.\n\nDébut janvier, Mesny visite des malades sans masque. Il meurt le 11. Les masques se répandent. Wu isole les malades dans des wagons, bloque les voyages et obtient de l’empereur l’autorisation de brûler plus de 2 000 corps. Le 1er mars vient le dernier cas. L’épidémie avait tué environ 60 000 personnes."
+  },
+  "viagem": {
+   "pt": "A viagem de Wu a Harbin, no inverno de 1910, e o exame dos doentes e dos mortos.",
+   "en": "Wu’s journey to Harbin in the winter of 1910, and his examination of the sick and the dead.",
+   "es": "El viaje de Wu a Harbin, en el invierno de 1910, y el examen de enfermos y muertos.",
+   "fr": "Le voyage de Wu à Harbin, à l’hiver 1910, et l’examen des malades et des morts."
+  },
+  "errado": {
+   "pt": "Que Wu inventou a máscara sozinho. Equipes chinesas em Harbin já faziam máscaras de gaze e algodão quando ele chegou. Wu melhorou o modelo e o levou a todos.",
+   "en": "That Wu invented the mask on his own. Chinese teams in Harbin were already making gauze and cotton masks when he arrived. Wu improved the design and spread its use.",
+   "es": "Que Wu inventó solo la mascarilla. Equipos chinos en Harbin ya hacían mascarillas de gasa y algodón cuando llegó. Wu mejoró el modelo y extendió su uso.",
+   "fr": "Que Wu inventa seul le masque. Des équipes chinoises de Harbin fabriquaient déjà des masques de gaze et de coton à son arrivée. Wu améliora le modèle et en répandit l’usage."
+  },
+  "ligacoes": [
+   "/paises/malasia"
+  ],
+  "imagem": {
+   "arquivo": "Wu Lien-teh - c. 1910–1915.jpg",
+   "autor": "Bain News Service, Biblioteca do Congresso",
+   "licenca": "sem restrição conhecida (Biblioteca do Congresso)",
+   "alt": {
+    "pt": "Retrato do médico Wu Lien-teh",
+    "en": "Portrait of the doctor Wu Lien-teh",
+    "es": "Retrato del médico Wu Lien-teh",
+    "fr": "Portrait du médecin Wu Lien-teh"
+   },
+   "estado": "dados e licença lidos na busca do Commons em 28/12/2026; a imagem não foi vista",
+   "nota": "O nome do arquivo no Commons leva um traço médio entre os anos: não trocar"
+  },
+  "fontes": [
+   {
+    "titulo": "Wu Lien-teh e a peste da Manchúria: PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4291938"
+   },
+   {
+    "titulo": "The World of Chinese: o médico por trás da máscara",
+    "url": "https://www.theworldofchinese.com/2020/06/masked-warrior/"
+   },
+   {
+    "titulo": "Universidade de Hong Kong: a história das duas máscaras",
+    "url": "https://mmea.hku.hk/a-tale-of-two-covers/"
+   },
+   {
+    "titulo": "Ma e Li, sobre Wu e Mesny, 2016: PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791421"
+   }
+  ]
+ }
+]
