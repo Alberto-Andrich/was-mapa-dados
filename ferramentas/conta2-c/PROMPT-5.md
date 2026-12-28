@@ -6,10 +6,10 @@ Anexei o **MANDATO** do perfil. Ele é a sua base de pesquisa. **Onde o mandato 
 
 Valem as regras do PROMPT-1: escrever só em `ferramentas/conta2-c/`, nunca publicar nem usar o Webflow, só a conversa principal faz push, `git pull --rebase` antes de cada push, commit começando com "Conta 2 C:", diário a cada passo, quem confere não é quem escreveu. **A Conta 1 confere, grava e publica.**
 
-## Hora de parar: hoje, 28/12, às 22h de Brasília
-Amanhã de manhã o repositório passa por uma manutenção, com tudo parado.
-1. Às 22h, mesmo no meio: último push e o aviso "Parei. Nada pendente de push."
-2. Não abra outro chat, não faça pull nem push até eu avisar que acabou.
+## Sem hora para parar
+Trabalhe até terminar, com qualidade. Amanhã, 29/12, o repositório passa por uma manutenção, e ela **só começa depois que você acabar**.
+1. Quando terminar, faça o último push e escreva: **"Terminei. Nada pendente de push."** Depois disso, não faça mais pull nem push até eu avisar.
+2. Se às 15h de amanhã ainda faltar algo, me diga o que falta, para eu decidir.
 3. Depois da manutenção, a sua cópia antiga não serve mais: apague a pasta e clone de novo. Nunca use `git pull` nem `--force` na antiga.
 
 ## O que já existe (não comece do zero)
