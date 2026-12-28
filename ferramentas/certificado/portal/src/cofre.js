@@ -63,7 +63,14 @@ export class Cofre extends DurableObject {
     if (await sha(String(k || '')) !== ENTRADA) return { erro: 'chave errada', st: 401 };
     if (oque === 'lista') return this.importa((Array.isArray(x) ? x : []).map(({ n, nome, lingua, apelido, mem, lista, porque }) => ({ n, nome, lingua, apelido, mem, lista, porque })));
     if (oque === 'pdf') return this.guardaPdf(n, x);
+    if (oque === 'mensagem') return this.mensagem(n, x); // 28/12/2026: o Alberto pede no chat a mensagem de uma pessoa
     return { pessoas: this.sql.exec('SELECT n,nome,lingua,lista,pdf IS NOT NULL pdf FROM pessoa ORDER BY n').toArray(), correcoes: this.sql.exec("SELECT id,n,nome,texto,t FROM pedido WHERE tipo='nome' AND estado='aberto' ORDER BY id").toArray() };
+  }
+
+  mensagem(n, base) {
+    const p = this.um('SELECT nome,apelido,lingua,codigo,mem,trava,pdf FROM pessoa WHERE n=?', n); if (!p) return { erro: 'número fora da lista', st: 404 };
+    if (p.trava) return { erro: 'envio bloqueado para esta pessoa' }; if (!p.pdf) return { erro: 'falta o PDF' };
+    const link = base + '/c/' + p.codigo; return { nome: p.nome, mem: p.mem, link, texto: (this.ajuste('zap-' + p.lingua, '') || ZAP[p.lingua]).replaceAll('[nome]', p.apelido || p.nome.split(' ')[0]).replaceAll('[link]', link).replaceAll('[portal]', PORTAL[p.lingua][Date.now() >= ABERTURA ? 1 : 0]) };
   }
 
   // ---------- página pública ----------
@@ -162,7 +169,7 @@ export class Cofre extends DurableObject {
     else if (k === 'lingua' && ['pt', 'en', 'es'].includes(v)) this.sql.exec('UPDATE pessoa SET lingua=? WHERE n=?', v, n);
     else if (k === 'lista' && [1, 2].includes(Number(v))) { this.sql.exec('UPDATE pessoa SET lista=? WHERE n=?', Number(v), n); this.conta(n, 'foi para a lista ' + v); }
     else if (k === 'trava') { this.sql.exec('UPDATE pessoa SET trava=? WHERE n=?', v ? 1 : 0, n); this.conta(n, v ? 'envio bloqueado' : 'envio liberado'); }
-    else if (k === 'avisado') { this.sql.exec('UPDATE pessoa SET avisado=?,canal=? WHERE n=?', v ? t : null, v ? 'WhatsApp' : null, n); this.conta(n, v ? 'avisado por WhatsApp' : 'marca de aviso tirada'); }
+    else if (k === 'avisado') { this.sql.exec('UPDATE pessoa SET avisado=?,canal=? WHERE n=?', v ? t : null, v ? v === 'mensagem' ? 'mensagem' : 'WhatsApp' : null, n); this.conta(n, v ? v === 'mensagem' ? 'avisado por mensagem copiada' : 'avisado por WhatsApp' : 'marca de aviso tirada'); }
     else throw new Error('campo desconhecido');
   }
   async resolve(id, como, n, base) {
