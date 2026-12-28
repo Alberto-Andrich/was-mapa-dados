@@ -909,3 +909,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 16h30: perfis de **Vicente Albanez** e **João Allievi** (item 6b32b75f48b51d207023a650) prontos nas 4 línguas, com segunda leitura. Retrato do João tirado do filme Brejões Connection. Perguntas em `ferramentas/perfis-novos-2026-12-28/*/PERGUNTAS.md`.
 - 28/12, 17h00: Alberto trouxe o RETORNO-15: perfil de **Cristian Dimitrius** da Conta 2 D (que terminou). Conferido, com a foto da baleia-sei (CC0) somada, gravado e publicado pela Conta 1. Os erros sobre Cousteau e Ana Júlia não existem em outras páginas do repositório.
 - 28/12, 17h04: **parar aqui e abrir o WAS Inicial 81.** Dossiê, relatório e prompt refeitos (1720).
+- 28/12, 17h21: aberto o **WAS Inicial 81**. Repositório anexado com push. Lembretes de 29/12 (8h30 e 10h), 1/1 e 7/1 refeitos no 81.
+- 28/12, 17h24: **próximo perfil da Conta 2: Vicente Albanez**, aprofundar o que está no ar, com o dossiê que ele trouxe do ChatGPT (particular). Conversa nova, "Conta 2 E", PROMPT-8, retorno RETORNO-16. A limpeza do GitHub volta a esperar a Conta 2: "Terminei. Nada pendente de push."
+- 28/12, 17h24, A DECIDIR POR ELE: título "Mestre da Aventura Inclusiva" e a categoria "Mestres da Aventura" (sugestão do ChatGPT). Fora da página até ele aprovar.

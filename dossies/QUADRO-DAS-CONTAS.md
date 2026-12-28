@@ -13,6 +13,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
+| Perfil de Vicente Albanez, aprofundar (PROMPT-8, retorno 16) | 2 E | 28/12, quando o Alberto abrir a conversa | `ferramentas/conta2-c/vicente/` |
 | Encontros: ligações de volta nos perfis e guias | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Perfis de João Allievi e Vicente Albanez: PRONTOS, 28/12 16h30 | 1 | 28/12 16h | `/home/claude/w80/perfis-novos/`, depois `ferramentas/perfis-novos/` |
 
