@@ -71,6 +71,8 @@ async function doPainel(req, env, cofre, url, p, m, daqui, base) {
     if (m === 'GET') { const a = await cofre.arquivo(x[1]); return a ? doPdf(a, false) : js({ erro: 'sem PDF' }, 404); }
     if (m === 'PUT') { if (Number(req.headers.get('content-length')) > 2e6) return js({ erro: 'PDF grande demais (limite: 1,9 MB)' }, 413); const r = await cofre.guardaPdf(x[1], await req.arrayBuffer()); return js(r, r.erro ? 400 : 200); }
   }
+  // prévia do certificado no painel: não conta como visita da pessoa
+  if ((x = p.match(/^\/painel\/imagem\/(\d{3,5})$/)) && m === 'GET') { const a = await cofre.arquivo(x[1]), i = a && foto(a.pdf); return i ? new Response(i, { headers: { ...CAB, 'content-type': 'image/jpeg' } }) : js({ erro: 'sem PDF' }, 404); }
   if (p === '/painel/faz' && m === 'POST') {
     const f = await req.json();
     if (f.a === 'importa') return js(await cofre.importa(f.l));
