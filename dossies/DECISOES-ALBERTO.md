@@ -884,3 +884,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 14h20: as fotos com prefixo "mb" são de Marco Brotto (no horário do Brasil).
 - 28/12, 14h33: **reportagem de Uyuni:** ordem da noite, parágrafo do frio do chão e fecho aprovados na ideia; foto do Salar ele escolhe por folha de contato; a foto de Marco Brotto pode ser usada (autorizada). Vídeo: citar, nunca mostrar.
 - 28/12, 14h33: confirmado o ícone das bandeirinhas (nº 2) no Duelo de ideias.
+- 28/12, 14h43: mensagem ao Beto Pavani **fica para depois** (WhatsApp bloqueado pelo volume de certificados): pendência 160. Conector do Dropbox ligado por ele.
