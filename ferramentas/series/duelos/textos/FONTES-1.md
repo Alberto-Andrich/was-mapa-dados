@@ -1,11 +1,17 @@
 # Fontes dos duelos 1, 2 e 3 (28/12/2026)
 Textos: `haeckel-maclay-human-races.pt.md`, `wallace-hampden-flat-earth.pt.md`, `agassiz-hartt-muller-amazon-glacier.pt.md`.
-**Como li.** "Aberta" = página aberta hoje com o WebFetch, que devolve um resumo com trechos, não o texto inteiro. "Do perfil" = aberta por quem fez ou leu os perfis (`exploradores-novos-2026-12-28/`), não por mim. Wikipédia só para achar. **Falta a leitura de quem não escreveu.**
+**Como li.** "Aberta" = página aberta hoje com o WebFetch, que devolve um resumo com trechos, não o texto inteiro. "Do perfil" = aberta por quem fez ou leu os perfis (`exploradores-novos-2026-12-28/`), não por mim. Wikipédia só para achar. **Segunda leitura feita em 28/12/2026:** correções e dúvidas em `LEITURA-1.md`.
 
 ## 1. Haeckel x Miklouho-Maclay
 | Fonte | Como | O que sustenta |
 |---|---|---|
-| [Levit e Hossfeld, 2020](https://frontiersinzoology.biomedcentral.com/articles/10.1186/s12983-020-00358-w) | aberta, nas duas cópias | dez e doze espécies, tronco único, tufos, cabelo, pele, cabeças, 148 pessoas e 23 crânios, fim do contato em 1871, 1915, Blumenbach e Humboldt |
+| Levit e Hossfeld, *Frontiers in Zoology*, 2020. **Sem ligação de propósito:** a figura 8 é a foto de um menino e há dúvida (ver Cuidados) | reaberta, só o texto | só aqui: 148 pessoas e 23 crânios, dezenas de cabeças curtas, fim do contato em 1871, livro de 1915 |
+| [Venkataraman, 2023](https://univerlag.uni-goettingen.de/bitstream/handle/3/eissn-2512-5923_annals27.4/Annals27_04_venkataraman.pdf?sequence=1&isAllowed=y) | aberta na segunda leitura | tufos, pele, cabeças longas e curtas, 15 meses, esponjas, crítica de Haeckel, corpo de Boy (p. 73 a 88) |
+| [Haeckel, The History of Creation, v. 2](https://www.gutenberg.org/files/40473/40473-h/40473-h.htm) | aberta na segunda leitura, p. 307 a 326 | tufos, papuas perto da raiz, doze espécies, tronco único, indo-europeus no alto, comparação com macacos |
+| [Sommer, 2024](https://books.openbookpublishers.com/10.11647/obp.0396.11.pdf) | aberta na segunda leitura | dez espécies em 1868, doze a partir de 1870 |
+| [Govor e Howes, 2020](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/a34a896f-e5b6-4cd4-8880-334d88916691/content) | aberta na segunda leitura | crânios trocados por garrafas e pano, 16 da segunda estadia, medidas de cabeças |
+| [Blumenbach, Göttingen](https://uni-goettingen.de/en/650077.html) e [Humboldt, 1849](https://humboldt.unibe.ch/text/1845-Alex_v_Humboldt-05-neu) | abertas na segunda leitura | uma só espécie; contra raças superiores e inferiores |
+| [Egerton, 2013](https://esapubs.org/bulletin/current/history_list/history47.pdf) | aberta na segunda leitura | palavra ecologia, 1866; radiolários, 1862 |
 | [Sapiens, 2023](https://www.sapiens.org/biology/haeckel-race-science/) | aberta | Haeckel nunca reconheceu em público o trabalho de Maclay; motivo do rompimento não é claro |
 | [Troolin, 2015](https://eres.library.adelaide.edu.au/dspace/bitstream/2440/101716/3/hdl_101716.pdf) | aberta | relato de Asel Tui: sal, "não é inimigo", "é dos nossos" |
 | [Declaração de Jena, 2019](https://www.shh.mpg.de/1464654/jenaer-erklaerung) | aberta | sem base biológica para raças; variação dentro das populações; quatro autores |
@@ -17,9 +23,9 @@ Textos: `haeckel-maclay-human-races.pt.md`, `wallace-hampden-flat-earth.pt.md`, 
 **Cuidados**
 - O texto não diz "Maclay provou". Diz que conferiu, mediu e contestou, como pede a LEITURA dos perfis. Quem fecha a questão é a genética.
 - O diário diz que Kolle era de Bongu e veio com Siroya. Não diz que o menino era de lá, como está no perfil ("um menino de Bongu"). O duelo conta como o diário.
-- Fica fora o corpo de Boy: está no perfil e não cabe em 700 palavras sem parecer nota de rodapé. Se o leitor de fora achar que falta, incluir.
+- O corpo de Boy entrou na segunda leitura, em uma frase: “guardou partes do corpo para estudo”. As fontes não concordam sobre quais partes.
 - O artigo de 2020 cita um "Fritz Müller" entre os teóricos das raças. Não é o de Santa Catarina, pelo contexto (parece ser Friedrich Müller, não confirmei). Não juntar os dois.
-- **Olhar antes de publicar:** a figura 8 desse artigo é a foto de um menino feita na viagem de Maclay às Molucas. Não abri a imagem. Se ele estiver nu, trocar a ligação por referência sem link, aqui e nos perfis.
+- **Figura 8 do artigo de Levit e Hossfeld:** a legenda diz que é um menino de uns oito anos e meio, na ilha de Tidore, entre 1873 e 1875. Não diz como ele aparece. A imagem não foi aberta. Pela dúvida, a ligação saiu daqui e dos textos. As cópias (PubMed Central, Springer, Universidade de Jena, ResearchGate) são o mesmo artigo. **Falta ver os perfis:** a ligação está no `FONTES.md` deles, não nos arquivos `.py`.
 
 ## 2. Wallace x Hampden
 | Fonte | Como | O que sustenta |
@@ -31,8 +37,9 @@ Textos: `haeckel-maclay-human-races.pt.md`, `wallace-hampden-flat-earth.pt.md`, 
 | [Relato de 1871](https://people.wku.edu/charles.smith/wallace/zAnon1871AprilIllustratedRev.pdf) | aberta | decisão de Walsh, 5,5 pés, desvio da luz |
 | [Hampden v. Walsh, 17/1/1876](https://people.wku.edu/charles.smith/wallace/zAnon1877ReportsCases.pdf) | aberta | aposta nula, depósito devolvido, o tribunal não julga a física |
 | [Chelmsford Chronicle, 1875](https://people.wku.edu/charles.smith/wallace/S248A.htm) e [Law Gazette](https://lawgazette.co.uk/commentary-and-opinion/lord-chief-justice-and-the-flat-earth-libel/5121935.article) | abertas | 12 meses de prisão, condenações anteriores |
-| [Rowbotham, experiência 1](https://sacred-texts.com/book/zetetic-astronomy-earth-not-a-globe/experiment-1) | aberta | luneta a 8 polegadas da água, barco visível até o fim |
-| [Haverford College](https://dhayton.haverford.edu/blog/2014/12/02/washington-irvings-columbus-and-the-flat-earth/) | aberta | Irving, 1828; os letrados sabiam |
+| [Rowbotham, experiência 1](https://sacred-texts.com/book/zetetic-astronomy-earth-not-a-globe/experiment-1) | aberta | olho a 8 polegadas da água, barco visível até o fim; não dá o ano |
+| [“Parallax” (Rowbotham), 1870](https://people.wku.edu/charles.smith/wallace/zParallax1870ExperimentalProofs.pdf) | aberta na segunda leitura | ano de 1838 |
+| [Haverford College](https://dhayton.haverford.edu/blog/2014/12/02/washington-irvings-columbus-and-the-flat-earth/) | aberta | Irving enfeitou em 1828; Whewell, Draper e White completaram; os letrados sabiam |
 
 **Onde as fontes não concordam**
 - Altura das marcas: 13 pés e 3 polegadas (My Life) ou 13 e 4 (relatos de 1870 e 1871). O texto diz "uns quatro metros".
@@ -51,6 +58,8 @@ Textos: `haeckel-maclay-human-races.pt.md`, `wallace-hampden-flat-earth.pt.md`, 
 | [Hartt, 1874](https://www.archive.org/download/morganexpedition00hart/morganexpedition00hart_bw.pdf) | aberta | blocos de diorito (p. 221), fósseis, serra (p. 218), senhor Liberato (p. 222) |
 | [Wallace, 1870](https://people.wku.edu/charles.smith/wallace/S172.htm) e [1893](https://people.wku.edu/charles.smith/wallace/S480.htm) | abertas | Hartt negava a geleira da Amazônia e aceitava gelo no litoral; Branner; Wallace se corrige |
 | [Kury, SciELO, 2001](https://www.scielo.br/j/rbh/a/gLSbT884tq5WjQsYrmTBszP/?lang=pt) | aberta; não lista figuras | objetivos da viagem, raças, nudez, apoio de Dom Pedro II |
+| [Dictionary of Canadian Biography](https://www.biographi.ca/en/bio/hartt_charles_frederick_10E.html) | aberta na segunda leitura | Hartt aluno de Agassiz, 1861 a 1864 |
+| [Rocha, Silveira e Barbosa, SciELO, 2019](https://scielo.br/j/bjgeo/a/bVvQ7sTsxRM6nJK3DksNrJL/?lang=en) | aberta na segunda leitura | gelo do Siluriano e do Devoniano na Bacia do Amazonas |
 | [Nature, 1876](https://www.nature.com/articles/013383a0.pdf) | aberta | Agassiz e o gelo do norte |
 | [Fapesp, Hartt](https://revistapesquisa.fapesp.br/o-cientista-multiplo/) | aberta | Taperinha e Anna Roosevelt |
 | [WBUR, 12/3/2026](https://www.wbur.org/news/2026/03/12/enslaved-people-photos-harvard-returned) | aberta; não mostra os daguerreótipos | entrega ao museu de Charleston |

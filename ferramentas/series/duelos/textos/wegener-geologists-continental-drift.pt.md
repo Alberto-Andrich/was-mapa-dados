@@ -1,7 +1,7 @@
 ---
 slug: wegener-geologists-continental-drift
 idioma: pt
-estado: rascunho, não publicado, falta a leitura de quem não escreveu
+estado: segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2.md), não publicado
 escrito: 2026-12-28
 titulo: "Alfred Wegener x os geólogos: os continentes se movem?"
 pergunta: "A África e a América do Sul já estiveram juntas?"
@@ -18,7 +18,7 @@ anos: "1912 a 1968"
 o-que-decidiu: "O magnetismo das rochas e o mapa do fundo do mar"
 linha-do-tempo:
   - "1912: em 6 de janeiro, Wegener apresenta a ideia em Frankfurt"
-  - "1926: em 15 de novembro, geólogos discutem a teoria em Nova York, sem Wegener"
+  - "1926: em 15 de novembro, geólogos discutem a teoria em Nova York; segundo a associação que organizou, sem Wegener"
   - "1930: Wegener e Rasmus Villumsen morrem no gelo da Groenlândia"
   - "1952: Marie Tharp vê um vale no meio da cordilheira do Atlântico"
   - "1963: Vine e Matthews leem as listras magnéticas do fundo do mar como sinal de que ele se abre"
@@ -28,7 +28,7 @@ imagens:
     uso: "abertura e cartão: Wegener, à esquerda, e Rasmus Villumsen em Eismitte, a última foto dos dois"
     autor: "Fritz Loewe, Johannes Georgi, Ernst Sorge e Alfred Wegener; Arquivo do Instituto Alfred Wegener; retoque de MagentaGreen"
     data: "1 ou 2 de novembro de 1930 (as fontes divergem)"
-    licenca: "domínio público no Commons; ATENÇÃO: a NASA credita a mesma foto como copyright do Instituto Alfred Wegener, conferir antes de publicar"
+    licenca: "domínio público no Commons; o Rachel Carson Center também a dá como domínio público, do livro de Johannes Georgi; a NASA a credita ao Instituto Alfred Wegener com direitos. Decidir antes de publicar"
     tamanho: "1624 x 2136"
     conferida: "sim, imagem vista e página aberta em 28/12/2026; citar sempre o nome de Villumsen na legenda"
   - arquivo: "De Wegener Kontinente 018.jpg"
@@ -36,7 +36,7 @@ imagens:
     autor: "Alfred Wegener"
     licenca: "domínio público"
     tamanho: "712 x 1200"
-    conferida: "dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
+    conferida: "dados do Commons lidos em 28/12/2026; imagem vista na segunda leitura"
   - arquivo: "Alfred Wegener ca.1924-30.jpg"
     uso: "retrato do lado A"
     autor: "desconhecido, entre 1924 e 1930"
@@ -47,11 +47,11 @@ imagens:
 
 *A prova decidiu · Groenlândia e fundo do Atlântico · 1912 a 1968*
 
-Nova York, 15 de novembro de 1926. Num auditório de engenheiros, geólogos se reuniram para discutir uma ideia estranha: a de que os continentes andam. Seis pessoas falaram. Só uma, o holandês Willem van der Gracht, que tinha organizado o encontro, defendeu a hipótese. As outras cinco falaram contra.
+Nova York, 15 de novembro de 1926. Num auditório de engenheiros, geólogos se reuniram para discutir uma ideia estranha: a de que os continentes andam. A associação que fez o encontro conta seis falas. Cinco foram contra. A favor, só a do holandês Willem van der Gracht, o organizador.
 
-Faltava alguém na sala. O dono da ideia, [Alfred Wegener](/explorers/alfred-wegener), não estava lá. Mandou um texto curto para o livro que saiu dois anos depois.
+E o dono da ideia, [Alfred Wegener](/explorers/alfred-wegener)? Aqui as fontes brigam. A NASA o põe na sala, calado. A associação diz que ele não foi e que só mandou um texto para o livro, publicado dois anos depois. Ficamos com a associação, e explicamos por quê mais abaixo.
 
-Ele era meteorologista, tinha passado um inverno sobre o gelo e ganhava a vida medindo o ar. O que um homem do tempo tinha a dizer sobre o chão?
+Wegener era meteorologista, tinha passado um inverno sobre o gelo e ganhava a vida medindo o ar. O que um homem do tempo tinha a dizer sobre o chão?
 
 ## Os dois lados
 
@@ -63,7 +63,7 @@ Wegener contou isso em Frankfurt, em 6 de janeiro de 1912. O encaixe da África 
 ### Os geólogos
 **Costas que se encaixam não bastam. Sem uma força capaz de mover um continente, isso não é geologia.**
 
-Charles Schuchert explicava os fósseis com pontes de terra que teriam afundado. Chester Longwell fez a pergunta mais dura: o que empurra? As forças que Wegener propunha, vindas do giro da Terra e das marés, eram fracas demais. E Rollin Chamberlin avisou o preço: seria preciso esquecer setenta anos de ciência e recomeçar. A desconfiança tinha motivo. Wegener chegava com a conclusão, e eles queriam primeiro os dados.
+Charles Schuchert explicava os fósseis com pontes de terra que teriam afundado. Chester Longwell fez a pergunta mais dura: o que empurra? As forças que Wegener propunha, vindas do giro da Terra e das marés, eram fracas demais. No livro do encontro, Rollin Chamberlin repetiu o que tinha ouvido de um colega em 1922: aceitar Wegener era jogar fora setenta anos de geologia. A desconfiança tinha motivo. Wegener chegava com a conclusão, e eles queriam primeiro os dados.
 
 ## O que decidiu
 
@@ -77,15 +77,15 @@ Os geólogos estavam errados: os continentes se movem.
 
 ## O que sobrou da briga
 
-Os críticos acertaram numa coisa. A força que Wegener propôs não serve. Ele sabia, e escreveu em 1929 que o Newton da teoria ainda não tinha aparecido. Também errou a velocidade. Achava que a Groenlândia se afastava da Europa uns dois metros por ano, cerca de cem vezes mais do que o real.
+Os críticos acertaram numa coisa. A força que Wegener propôs não serve. Ele sabia, e escreveu em 1929 que o Newton da teoria ainda não tinha aparecido. Também errou a velocidade. Em 1912, calculou que a Groenlândia se afastava da Europa uns dois metros por ano, cerca de cem vezes mais do que o real.
 
-Em novembro de 1930, ele morreu no gelo da Groenlândia, depois de levar ajuda a colegas isolados. Com ele ia Rasmus Villumsen, [inuíte](/world/inuit) de Ukkusissat, de pouco mais de 20 anos. Villumsen enterrou Wegener com cuidado, seguiu sozinho e nunca foi achado. Uma placa na igreja da sua aldeia guarda o nome dele.
+Em novembro de 1930, ele morreu no gelo da Groenlândia, depois de levar ajuda a colegas isolados. Com ele ia Rasmus Villumsen, [inuíte](/world/inuit) de Ukkusissat, de uns 20 anos. Villumsen embrulhou o corpo, fez a cova na neve e seguiu sozinho. Nunca foi achado. Uma placa na igreja da sua aldeia guarda o nome dele.
 
 O corpo de Wegener ficou lá. Hoje viaja devagar para oeste, com o gelo e com a placa da América do Norte.
 
 ## O que se conta errado
 
-**Que Wegener ouviu tudo calado em Nova York, fumando cachimbo.** Até a NASA conta assim. A associação que fez o encontro diz que ele não foi.
+**Que Wegener ouviu tudo calado em Nova York, fumando cachimbo.** É a versão da NASA, muito repetida. A associação que fez o encontro diz que ele não foi. O geólogo Allan Krill diz que ele nunca visitou a América do Norte e que o cachimbo é enfeite. Krill também avisa: não achou registro de quem estava na sala. A ausência é o mais provável, não uma certeza.
 
 **Que todos riram dele.** Du Toit e o britânico Arthur Holmes o apoiaram. Em 1928, Holmes já propunha que o calor de dentro da Terra move as rochas.
 
@@ -99,10 +99,11 @@ O corpo de Wegener ficou lá. Hoje viaja devagar para oeste, com o gelo e com a 
 ## Fontes
 
 - O encontro de 1926, quem falou e a ausência de Wegener: [AAPG Explorer](https://www.aapg.org/news-and-media/explorer/the-day-the-continents-stood-still/)
+- Wegener fora do encontro, o cachimbo e a frase dos setenta anos: [Allan Krill, *Fixists vs. Mobilists*, p. 143 e capítulo 8, PDF](https://krill.folk.ntnu.no/fixists.pdf)
 - Robert Newman, 1995, sobre a recusa americana (só o resumo): [Earth Sciences History](https://esh.kglmeridian.com/view/journals/eshi/14/1/article-p62.xml)
 - Naomi Oreskes, *The Rejection of Continental Drift*, 1999 (só o resumo): [Harvard](https://histsci.fas.harvard.edu/publications/rejection-continental-drift-theory-and-method-american-earth-science)
 - Paul Hoffman, as provas e os erros de Wegener, 2012: [Geoscience Canada, PDF](https://releve.erudit.org/fr/revues/geocan/2012-v39-n3-geocan39_3/geocan39_3col01.pdf)
-- Vida, frase de 1929 e a versão do cachimbo: [NASA](https://science.nasa.gov/earth/earth-observatory/alfred-wegener/)
+- Vida, frase de 1929 e a versão contrária, com Wegener na sala: [NASA](https://science.nasa.gov/earth/earth-observatory/alfred-wegener/)
 - Alexander du Toit: [Western Kentucky University](https://people.wku.edu/charles.smith/chronob/DUTO1878.htm)
 - A palestra de Holmes em 1928: [Geological Society of Glasgow](https://geologyglasgow.org.uk/?p=1094)
 - O magnetismo das rochas: [LibreTexts](https://geo.libretexts.org/Bookshelves/Oceanography/Introduction_to_Oceanography_(Webb)/04:_Plate_Tectonics_and_Marine_Geology/4.02:_Paleomagnetic_Evidence_for_Plate_Tectonics)

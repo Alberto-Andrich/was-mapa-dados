@@ -1,0 +1,91 @@
+"""3 livros para a Biblioteca (28/12/2026): De Angola à contra-costa, De Benguela às terras de Iaca, Como eu atravessei a África.
+Mesmo formato de ferramentas/livros/livros_lancamento_2026_12_24.py. Nada aqui grava no Webflow nem usa rede. Uso, em qualquer pasta:
+  python3 -B livros_africa_2026_12_28.py            -> confere e escreve livros-4-linguas.json e fila-modelo.json nesta pasta
+Marcadores a trocar antes de gravar: ID:<slug> (itens dos exploradores e dos livros) e ORDEM (próxima ordem livre da estante, a ler na API).
+Fontes, imagens e dúvidas: LEIA.md, nesta pasta."""
+import hashlib, json, os, re, urllib.parse
+B0 = os.path.dirname(os.path.abspath(__file__))
+COL = '64deae254b5dc28b318043cb'
+LOC = {'pt': '64deae2f4b5dc28b318084c2', 'en': '6b084c5316d65d07bf2c66dc', 'es': '6b084c5316d65d07bf2c66dd', 'fr': '6b0db0cbbd280a2da6c9d11f'}
+DES = 'cbc2c6ded2213135bd532655de6e64ca'  # Desertos e grandes travessias (ferramentas/rss-2026-12-26/worker/index.js)
+LANG = ['pt', 'en', 'es', 'fr']; PFX = ['', '/en', '/es', '/fr']
+SP, CA, IV = '/explorers/alexandre-de-serpa-pinto', '/explorers/hermenegildo-capelo', '/explorers/roberto-ivens'
+def pagina(f, p, w=960):  # imagem de uma página de PDF do Commons
+    n = f.replace(' ', '_'); h = hashlib.md5(n.encode()).hexdigest(); q = urllib.parse.quote(n)
+    return f'https://upload.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/page{p}-{w}px-{q}.jpg'
+PD = ['Domínio público, via Wikimedia Commons.', 'Public domain, via Wikimedia Commons.', 'Dominio público, vía Wikimedia Commons.', 'Domaine public, via Wikimedia Commons.']
+P = lambda *a: list(a)
+EXP = P('expedição', 'expedition', 'expedición', 'expédition')
+def ler(*vol): return [f'<p><strong>{t}</strong> ' + ', '.join(f'<a href="{u}" target="_blank" rel="noopener">{v} {k + 1}</a>' for k, u in enumerate(vol)) + f' ({o}).</p>'
+                       for t, v, o in (('Leia de graça:', 'volume', 'em português'), ('Read it free:', 'volume', 'in Portuguese'), ('Léelo gratis:', 'volumen', 'en portugués'), ('À lire gratuitement :', 'volume', 'en portugais'))]
+IA = 'https://archive.org/details/'
+B = [
+ dict(slug='de-angola-a-contra-costa', name='De Angola à contra-costa', completo='De Angola á contra-costa: descripção de uma viagem atravez do continente africano', autor='Hermenegildo Capelo e Roberto Ivens', ano='1886', sel='pt*', ex=[CA, IV], card=CA,
+  foto=dict(u=pagina('De Angola á contra-costa; descripção de uma viagem atravez do continente africano (IA deangolacontrac02cape).pdf', 1), arquivo='De Angola á contra-costa; descripção de uma viagem atravez do continente africano (IA deangolacontrac02cape).pdf', pagina=1,
+   alt=P('Capa do livro De Angola á Contra Costa, com um elefante e uma palmeira diante de um sol vermelho', 'Cover of the book De Angola á Contra Costa, with an elephant and a palm tree against a red sun', 'Cubierta del libro De Angola á Contra Costa, con un elefante y una palmera ante un sol rojo', 'Couverture du livre De Angola á Contra Costa, avec un éléphant et un palmier devant un soleil rouge'),
+   cr=P('Capa da edição de 1886, Imprensa Nacional.', 'Cover of the 1886 edition, Imprensa Nacional.', 'Cubierta de la edición de 1886, Imprensa Nacional.', 'Couverture de l’édition de 1886, Imprensa Nacional.')),
+  pq=P('Capelo e Ivens contam a travessia de Angola a Moçambique, em 1884 e 1885: fome, mosca tsé-tsé, a corte de Msiri e os carregadores que fugiram ou morreram.',
+       'Capelo and Ivens recount their crossing from Angola to Mozambique in 1884 and 1885: hunger, tsetse flies, Msiri’s court and the porters who fled or died. In Portuguese.',
+       'Capelo e Ivens cuentan la travesía de Angola a Mozambique, en 1884 y 1885: hambre, mosca tsé-tsé, la corte de Msiri y los porteadores que huyeron o murieron. En portugués.',
+       'Capelo et Ivens racontent la traversée de l’Angola au Mozambique, en 1884 et 1885 : faim, mouche tsé-tsé, cour de Msiri, porteurs en fuite ou morts. En portugais.'),
+  an=P('<p>O governo português queria um caminho de comércio entre as duas costas e um argumento na disputa pela África. [[Hermenegildo Capelo|CA]] e [[Roberto Ivens|IV]] entregaram os dois em forma de livro. A narrativa vai de Moçâmedes a Quelimane, com mapas, tabelas do tempo, listas de aves e gravuras tiradas dos desenhos de Ivens.</p><p>É um relato vivo e parcial. Os autores condenam a escravidão dos mercadores do leste e contam, sem ver problema, que mandaram amarrar homens da própria caravana. Também é ali que Mupei, levado de casa quando menino, reencontra a mãe. Leia como documento de história natural, de viagem e de colonização ao mesmo tempo.</p>',
+       '<p>The Portuguese government wanted a trade route between the two coasts and an argument in the contest for Africa. [[Hermenegildo Capelo|CA]] and [[Roberto Ivens|IV]] delivered both in the form of a book. The story runs from Moçâmedes to Quelimane, with maps, weather tables, lists of birds and engravings taken from Ivens’s drawings.</p><p>It is a lively and one-sided account. The authors condemn slavery among the traders of the east and report, seeing nothing wrong, that they had men of their own caravan tied up. It is also here that Mupei, taken from home as a boy, finds his mother again. Read it as a document of natural history, of travel and of colonisation all at once.</p>',
+       '<p>El gobierno portugués quería un camino de comercio entre las dos costas y un argumento en la disputa por África. [[Hermenegildo Capelo|CA]] y [[Roberto Ivens|IV]] entregaron ambos en forma de libro. La narración va de Moçâmedes a Quelimane, con mapas, tablas del tiempo, listas de aves y grabados sacados de los dibujos de Ivens.</p><p>Es un relato vivo y parcial. Los autores condenan la esclavitud de los mercaderes del este y cuentan, sin ver problema, que mandaron atar a hombres de su propia caravana. También es allí donde Mupei, arrancado de su casa de niño, reencuentra a su madre. Léelo como documento de historia natural, de viaje y de colonización al mismo tiempo.</p>',
+       '<p>Le gouvernement portugais voulait une route de commerce entre les deux côtes et un argument dans la course à l’Afrique. [[Hermenegildo Capelo|CA]] et [[Roberto Ivens|IV]] livrèrent les deux sous forme de livre. Le récit va de Moçâmedes à Quelimane, avec des cartes, des relevés météorologiques, des listes d’oiseaux et des gravures tirées des dessins d’Ivens.</p><p>C’est un récit vivant et partial. Les auteurs condamnent l’esclavage pratiqué par les marchands de l’est et racontent, sans y voir de mal, qu’ils firent attacher des hommes de leur propre caravane. C’est aussi là que Mupei, enlevé enfant, retrouve sa mère. À lire à la fois comme un document d’histoire naturelle, de voyage et de colonisation.</p>'),
+  ler=ler(IA + 'deangolacontraco01cape', IA + 'deangolacontraco02cape')),
+ dict(slug='de-benguela-as-terras-de-iaca', name='De Benguela às terras de Iaca', completo='De Benguella ás terras de Iácca: descripção de uma viagem na Africa central e occidental', autor='Hermenegildo Capelo e Roberto Ivens', ano='1881', sel='pt* en', ex=[CA, IV], card=IV,
+  foto=dict(u=pagina('De Benguella ás terras de Iácca (IA debenguellasterr01cape).pdf', 15), arquivo='De Benguella ás terras de Iácca (IA debenguellasterr01cape).pdf', pagina=15,
+   alt=P('Folha de rosto de De Benguella ás terras de Iácca, volume 1, Lisboa, 1881', 'Title page of De Benguella ás terras de Iácca, volume 1, Lisbon, 1881', 'Portada interior de De Benguella ás terras de Iácca, volumen 1, Lisboa, 1881', 'Page de titre de De Benguella ás terras de Iácca, volume 1, Lisbonne, 1881'),
+   cr=P('Folha de rosto da edição de 1881, Imprensa Nacional.', 'Title page of the 1881 edition, Imprensa Nacional.', 'Portada de la edición de 1881, Imprensa Nacional.', 'Page de titre de l’édition de 1881, Imprensa Nacional.')),
+  pq=P('De 1877 a 1880, Capelo e Ivens seguiram os rios de Angola até o Cuango. O livro traz também a resposta deles a Serpa Pinto, que os acusou de abandono.',
+       'From 1877 to 1880 Capelo and Ivens followed the rivers of Angola to the Cuango. The book also holds their reply to Serpa Pinto, who accused them of deserting him.',
+       'De 1877 a 1880, Capelo e Ivens siguieron los ríos de Angola hasta el Cuango. El libro trae también su respuesta a Serpa Pinto, que los acusó de abandono. En portugués e inglés.',
+       'De 1877 à 1880, Capelo et Ivens suivirent les rivières d’Angola jusqu’au Cuango. On y lit aussi leur réponse à Serpa Pinto, qui les accusait d’abandon.'),
+  an=P('<p>A expedição tinha uma ordem: entender o rio Cuango. [[Capelo|CA]] e [[Ivens|IV]] partiram de Benguela com [[Serpa Pinto|SP]], separaram-se dele no Bié e subiram para o norte. O livro descreve feiras, chefes, abelhas, enterros e febres, e para no ponto em que a comida e a saúde acabaram. No diário, a decisão cabe em poucas palavras.</p><p>Os dois volumes se leem bem ao lado do livro de Serpa Pinto, do mesmo ano, porque contam os mesmos meses de outro jeito. A nota de 12 de junho de 1881 responde a ele. Há uma tradução inglesa de Alfred Elwes, de 1882.</p>',
+       '<p>The expedition had one order: to understand the Cuango River. [[Capelo|CA]] and [[Ivens|IV]] left Benguela with [[Serpa Pinto|SP]], parted from him in Bié and went north. The book describes fairs, chiefs, bees, burials and fevers, and stops at the point where food and health ran out. In the diary the decision takes only a few words.</p><p>The two volumes read well beside Serpa Pinto’s book, from the same year, because they tell the same months in another way. The note of 12 June 1881 replies to him. There is an English translation by Alfred Elwes, from 1882.</p>',
+       '<p>La expedición tenía una orden: entender el río Cuango. [[Capelo|CA]] e [[Ivens|IV]] partieron de Benguela con [[Serpa Pinto|SP]], se separaron de él en Bié y subieron hacia el norte. El libro describe ferias, jefes, abejas, entierros y fiebres, y se detiene donde se acabaron la comida y la salud. En el diario, la decisión cabe en pocas palabras.</p><p>Los dos volúmenes se leen bien junto al libro de Serpa Pinto, del mismo año, porque cuentan los mismos meses de otra manera. La nota del 12 de junio de 1881 le responde. Hay una traducción inglesa de Alfred Elwes, de 1882.</p>',
+       '<p>L’expédition avait un ordre : comprendre la rivière Cuango. [[Capelo|CA]] et [[Ivens|IV]] quittèrent Benguela avec [[Serpa Pinto|SP]], se séparèrent de lui au Bié et montèrent vers le nord. Le livre décrit foires, chefs, abeilles, enterrements et fièvres, et s’arrête là où manquèrent les vivres et la santé. Dans le journal, la décision tient en peu de mots.</p><p>Les deux volumes se lisent bien à côté du livre de Serpa Pinto, de la même année, car ils racontent autrement les mêmes mois. La note du 12 juin 1881 lui répond. Il existe une traduction anglaise d’Alfred Elwes, de 1882.</p>'),
+  ler=ler(IA + 'debenguellasterr01cape', IA + 'debenguellasterr02cape')),
+ dict(slug='como-eu-atravessei-a-africa', name='Como eu atravessei a África', completo='Como eu atravessei Àfrica do Atlantico ao mar Indico: viagem de Benguella á contra-costa', autor='Alexandre de Serpa Pinto', ano='1881', sel='pt* en es fr', ex=[SP], card=SP,
+  foto=dict(u=pagina('How I crossed Africa- from the Atlantic to the Indian Ocean, through unknown countries; discovery of the great Zambesi affluents, &c (IA howicrossedafric01serp).pdf', 9), arquivo='How I crossed Africa- from the Atlantic to the Indian Ocean, through unknown countries; discovery of the great Zambesi affluents, &c (IA howicrossedafric01serp).pdf', pagina=9,
+   alt=P('Folha de rosto da edição inglesa do livro de Serpa Pinto, How I Crossed Africa, Londres, 1881', 'Title page of the English edition of Serpa Pinto’s book, How I Crossed Africa, London, 1881', 'Portada interior de la edición inglesa del libro de Serpa Pinto, How I Crossed Africa, Londres, 1881', 'Page de titre de l’édition anglaise du livre de Serpa Pinto, How I Crossed Africa, Londres, 1881'),
+   cr=P('Folha de rosto da edição inglesa de 1881, Sampson Low.', 'Title page of the 1881 English edition, Sampson Low.', 'Portada de la edición inglesa de 1881, Sampson Low.', 'Page de titre de l’édition anglaise de 1881, Sampson Low.')),
+  pq=P('De Benguela a Durban, de 1877 a 1879, contado por Serpa Pinto. Augusto, Mariana, Catraio e outros africanos que o salvaram têm nome e papel na história.',
+       'From Benguela to Durban, 1877 to 1879, told by Serpa Pinto. Augusto, Mariana, Catraio and other Africans who saved him have names and a part in the story.',
+       'De Benguela a Durban, de 1877 a 1879, contado por Serpa Pinto. Augusto, Mariana, Catraio y otros africanos que lo salvaron tienen nombre y papel en la historia.',
+       'De Benguela à Durban, de 1877 à 1879, par Serpa Pinto. Augusto, Mariana, Catraio et d’autres Africains qui le sauvèrent y ont un nom et un rôle.'),
+  an=P('<p>[[Serpa Pinto|SP]] escreve como quem conta a história na varanda: fala do medo, da febre, das próprias fúrias e da cabra e do papagaio que viajavam com ele. A primeira parte leva o nome da carabina que ganhou do rei. A segunda, o da família Coillard, que o acolheu perto das Cataratas Vitória.</p><p>O livro saiu em Londres em 1881, em português, inglês e outras línguas, com 133 gravuras tiradas dos desenhos do autor. Ele trata os africanos como inferiores e, ao mesmo tempo, deve a vida a eles e diz isso. Vale ler junto a versão de [[Capelo|CA]] e [[Ivens|IV]] sobre a separação de 1878.</p>',
+       '<p>[[Serpa Pinto|SP]] writes like someone telling the story on a veranda: he speaks of fear, fever, his own rages, and the goat and the parrot that travelled with him. The first part is named after the rifle the king gave him. The second is named after the Coillard family, who took him in near Victoria Falls.</p><p>The book came out in London in 1881, in Portuguese, English and other languages, with 133 engravings from the author’s drawings. He treats Africans as inferior and, at the same time, owes them his life and says so. It is worth reading beside the version [[Capelo|CA]] and [[Ivens|IV]] gave of the split of 1878.</p>',
+       '<p>[[Serpa Pinto|SP]] escribe como quien cuenta la historia en la terraza: habla del miedo, de la fiebre, de sus propias furias y de la cabra y el loro que viajaban con él. La primera parte lleva el nombre de la carabina que le regaló el rey. La segunda, el de la familia Coillard, que lo acogió cerca de las cataratas Victoria.</p><p>El libro salió en Londres en 1881, en portugués, inglés y otras lenguas, con 133 grabados sacados de los dibujos del autor. Trata a los africanos como inferiores y, al mismo tiempo, les debe la vida y lo dice. Vale la pena leer al lado la versión de [[Capelo|CA]] e [[Ivens|IV]] sobre la separación de 1878.</p>',
+       '<p>[[Serpa Pinto|SP]] écrit comme on raconte une histoire le soir, sur la véranda : il parle de la peur, de la fièvre, de ses propres colères, de la chèvre et du perroquet qui voyageaient avec lui. La première partie porte le nom de la carabine offerte par le roi. La seconde, celui de la famille Coillard, qui l’accueillit près des chutes Victoria.</p><p>Le livre parut à Londres en 1881, en portugais, en anglais et en d’autres langues, avec 133 gravures tirées des dessins de l’auteur. Il traite les Africains en inférieurs et, en même temps, leur doit la vie et le dit. À lire à côté de la version de [[Capelo|CA]] et d’[[Ivens|IV]] sur la séparation de 1878.</p>'),
+  ler=ler('https://www.gutenberg.org/ebooks/20508', 'https://www.gutenberg.org/ebooks/20783')),
+]
+def esp(t, i):
+    if i == 3: t = re.sub(r' (?=[:;?!»])', '\u00a0', t).replace('« ', '«\u00a0')
+    return re.sub(r'(?<=\d) (?=\d{3}\b)', '\u00a0', t) if i > 1 else t
+def liga(t, i): return re.sub(r'\[\[([^|\]]+)\|(SP|CA|IV)\]\]', lambda m: f'<a href="{PFX[i]}{dict(SP=SP, CA=CA, IV=IV)[m[2]]}">{m[1]}</a>', t)
+def fd(b, i):
+    a = b['autor'].replace(' e ', [' e ', ' and ', ' y ', ' et '][i])
+    return {'name': b['name'], 'slug': b['slug'], 'publicar': True, 'nome-completo': b['completo'], 'autor-es': a, 'ano': b['ano'], 'indicado-por': 'WAS', 'estante': DES,
+            'por-que-ler': esp(b['pq'][i], i), 'edicao-em-portugues': b['sel'], 'foto-do-card-livre': {'url': b['foto']['u'], 'alt': esp(b['foto']['alt'][i], i)},
+            'credito-da-foto-do-card': b['foto']['cr'][i] + ' ' + PD[i], 'ordem-na-estante': 'ORDEM', 'analise': esp(liga(b['an'][i], i) + b['ler'][i], i), 'tem-capa-do-livro': False,
+            'exploradores-ligados': ['ID:' + x.rsplit('/', 1)[1] for x in b['ex']], 'link-do-card': b['card'], 'atividades': EXP[i]}
+def confere():
+    er = []
+    for b in B:
+        for c in ('pq', 'an', 'ler'):
+            if len(b[c]) != 4: er.append((b['slug'], c, 'línguas'))
+        for i, l in enumerate(LANG):
+            t = b['pq'][i] + b['an'][i] + b['ler'][i] + b['foto']['alt'][i] + b['foto']['cr'][i]; limpo = re.sub(r'<[^>]+>', '', t)
+            if len(b['pq'][i]) > 200: er.append((b['slug'], l, 'por que ler', len(b['pq'][i])))
+            if re.search("—|  | – |'", limpo) or '[[' in liga(b['an'][i], i) or t.count('<') != t.count('>'): er.append((b['slug'], l, 'texto'))
+            if l == 'fr' and re.search(r'[^\s\u00a0][;:?!»]', limpo): er.append((b['slug'], l, 'espaço antes de sinal'))
+            an = lambda s: sorted(set(re.findall(r'1[5-9]\d\d', s)))
+            if an(limpo) != an(re.sub(r'<[^>]+>', '', b['pq'][0] + b['an'][0] + b['ler'][0] + b['foto']['alt'][0] + b['foto']['cr'][0])): er.append((b['slug'], l, 'anos'))
+    return er
+if __name__ == '__main__':
+    er = confere(); d = {l: [fd(b, i) for b in B] for i, l in enumerate(LANG)}
+    json.dump(d, open(os.path.join(B0, 'livros-4-linguas.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'colecao': COL, 'aviso': 'MODELO: trocar ID: e ORDEM antes de copiar para ferramentas/cms/fila. Só com segunda leitura.', 'itens': [{'id': 'ID:' + f['slug'], 'cmsLocaleId': LOC[l], 'fieldData': f} for l in LANG for f in d[l]]},
+              open(os.path.join(B0, 'fila-modelo.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(len(B), 'livros;', 'erros:', er or 'nenhum', {b['slug']: [len(x) for x in b['pq']] for b in B})

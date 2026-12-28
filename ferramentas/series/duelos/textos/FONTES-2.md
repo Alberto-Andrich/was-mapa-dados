@@ -1,5 +1,6 @@
 # Fontes e conferência: Newton x Cassini, Wegener x geólogos, Muir x Pinchot (28/12/2026)
 Três textos em português. Nada no Webflow, nada publicado.
+**Segunda leitura feita em 28/12/2026: ver `LEITURA-2.md`.** Onde os dois arquivos discordam, vale o LEITURA-2.
 **Como conferi.** Abri cada página por uma ferramenta que devolve um resumo, não o texto inteiro. As citações curtas vieram desse resumo. Falta a leitura de quem não escreveu, com as páginas abertas.
 **Marcas:** [aberta] = página aberta. [resumo] = só o resumo do livro ou artigo está aberto ao público. [recusou] = o site não deixou, e não insisti.
 

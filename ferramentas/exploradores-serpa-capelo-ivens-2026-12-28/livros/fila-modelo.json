@@ -1,0 +1,362 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "MODELO: trocar ID: e ORDEM antes de copiar para ferramentas/cms/fila. Só com segunda leitura.",
+ "itens": [
+  {
+   "id": "ID:de-angola-a-contra-costa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "name": "De Angola à contra-costa",
+    "slug": "de-angola-a-contra-costa",
+    "publicar": true,
+    "nome-completo": "De Angola á contra-costa: descripção de uma viagem atravez do continente africano",
+    "autor-es": "Hermenegildo Capelo e Roberto Ivens",
+    "ano": "1886",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "Capelo e Ivens contam a travessia de Angola a Moçambique, em 1884 e 1885: fome, mosca tsé-tsé, a corte de Msiri e os carregadores que fugiram ou morreram.",
+    "edicao-em-portugues": "pt*",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf/page1-960px-De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf.jpg",
+     "alt": "Capa do livro De Angola á Contra Costa, com um elefante e uma palmeira diante de um sol vermelho"
+    },
+    "credito-da-foto-do-card": "Capa da edição de 1886, Imprensa Nacional. Domínio público, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>O governo português queria um caminho de comércio entre as duas costas e um argumento na disputa pela África. <a href=\"/explorers/hermenegildo-capelo\">Hermenegildo Capelo</a> e <a href=\"/explorers/roberto-ivens\">Roberto Ivens</a> entregaram os dois em forma de livro. A narrativa vai de Moçâmedes a Quelimane, com mapas, tabelas do tempo, listas de aves e gravuras tiradas dos desenhos de Ivens.</p><p>É um relato vivo e parcial. Os autores condenam a escravidão dos mercadores do leste e contam, sem ver problema, que mandaram amarrar homens da própria caravana. Também é ali que Mupei, levado de casa quando menino, reencontra a mãe. Leia como documento de história natural, de viagem e de colonização ao mesmo tempo.</p><p><strong>Leia de graça:</strong> <a href=\"https://archive.org/details/deangolacontraco01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/deangolacontraco02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (em português).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/hermenegildo-capelo",
+    "atividades": "expedição"
+   }
+  },
+  {
+   "id": "ID:de-benguela-as-terras-de-iaca",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "name": "De Benguela às terras de Iaca",
+    "slug": "de-benguela-as-terras-de-iaca",
+    "publicar": true,
+    "nome-completo": "De Benguella ás terras de Iácca: descripção de uma viagem na Africa central e occidental",
+    "autor-es": "Hermenegildo Capelo e Roberto Ivens",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De 1877 a 1880, Capelo e Ivens seguiram os rios de Angola até o Cuango. O livro traz também a resposta deles a Serpa Pinto, que os acusou de abandono.",
+    "edicao-em-portugues": "pt* en",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf/page15-960px-De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf.jpg",
+     "alt": "Folha de rosto de De Benguella ás terras de Iácca, volume 1, Lisboa, 1881"
+    },
+    "credito-da-foto-do-card": "Folha de rosto da edição de 1881, Imprensa Nacional. Domínio público, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>A expedição tinha uma ordem: entender o rio Cuango. <a href=\"/explorers/hermenegildo-capelo\">Capelo</a> e <a href=\"/explorers/roberto-ivens\">Ivens</a> partiram de Benguela com <a href=\"/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a>, separaram-se dele no Bié e subiram para o norte. O livro descreve feiras, chefes, abelhas, enterros e febres, e para no ponto em que a comida e a saúde acabaram. No diário, a decisão cabe em poucas palavras.</p><p>Os dois volumes se leem bem ao lado do livro de Serpa Pinto, do mesmo ano, porque contam os mesmos meses de outro jeito. A nota de 12 de junho de 1881 responde a ele. Há uma tradução inglesa de Alfred Elwes, de 1882.</p><p><strong>Leia de graça:</strong> <a href=\"https://archive.org/details/debenguellasterr01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/debenguellasterr02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (em português).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/roberto-ivens",
+    "atividades": "expedição"
+   }
+  },
+  {
+   "id": "ID:como-eu-atravessei-a-africa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "name": "Como eu atravessei a África",
+    "slug": "como-eu-atravessei-a-africa",
+    "publicar": true,
+    "nome-completo": "Como eu atravessei Àfrica do Atlantico ao mar Indico: viagem de Benguella á contra-costa",
+    "autor-es": "Alexandre de Serpa Pinto",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De Benguela a Durban, de 1877 a 1879, contado por Serpa Pinto. Augusto, Mariana, Catraio e outros africanos que o salvaram têm nome e papel na história.",
+    "edicao-em-portugues": "pt* en es fr",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf/page9-960px-How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf.jpg",
+     "alt": "Folha de rosto da edição inglesa do livro de Serpa Pinto, How I Crossed Africa, Londres, 1881"
+    },
+    "credito-da-foto-do-card": "Folha de rosto da edição inglesa de 1881, Sampson Low. Domínio público, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p><a href=\"/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a> escreve como quem conta a história na varanda: fala do medo, da febre, das próprias fúrias e da cabra e do papagaio que viajavam com ele. A primeira parte leva o nome da carabina que ganhou do rei. A segunda, o da família Coillard, que o acolheu perto das Cataratas Vitória.</p><p>O livro saiu em Londres em 1881, em português, inglês e outras línguas, com 133 gravuras tiradas dos desenhos do autor. Ele trata os africanos como inferiores e, ao mesmo tempo, deve a vida a eles e diz isso. Vale ler junto a versão de <a href=\"/explorers/hermenegildo-capelo\">Capelo</a> e <a href=\"/explorers/roberto-ivens\">Ivens</a> sobre a separação de 1878.</p><p><strong>Leia de graça:</strong> <a href=\"https://www.gutenberg.org/ebooks/20508\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://www.gutenberg.org/ebooks/20783\" target=\"_blank\" rel=\"noopener\">volume 2</a> (em português).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:alexandre-de-serpa-pinto"
+    ],
+    "link-do-card": "/explorers/alexandre-de-serpa-pinto",
+    "atividades": "expedição"
+   }
+  },
+  {
+   "id": "ID:de-angola-a-contra-costa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "name": "De Angola à contra-costa",
+    "slug": "de-angola-a-contra-costa",
+    "publicar": true,
+    "nome-completo": "De Angola á contra-costa: descripção de uma viagem atravez do continente africano",
+    "autor-es": "Hermenegildo Capelo and Roberto Ivens",
+    "ano": "1886",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "Capelo and Ivens recount their crossing from Angola to Mozambique in 1884 and 1885: hunger, tsetse flies, Msiri’s court and the porters who fled or died. In Portuguese.",
+    "edicao-em-portugues": "pt*",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf/page1-960px-De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf.jpg",
+     "alt": "Cover of the book De Angola á Contra Costa, with an elephant and a palm tree against a red sun"
+    },
+    "credito-da-foto-do-card": "Cover of the 1886 edition, Imprensa Nacional. Public domain, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>The Portuguese government wanted a trade route between the two coasts and an argument in the contest for Africa. <a href=\"/en/explorers/hermenegildo-capelo\">Hermenegildo Capelo</a> and <a href=\"/en/explorers/roberto-ivens\">Roberto Ivens</a> delivered both in the form of a book. The story runs from Moçâmedes to Quelimane, with maps, weather tables, lists of birds and engravings taken from Ivens’s drawings.</p><p>It is a lively and one-sided account. The authors condemn slavery among the traders of the east and report, seeing nothing wrong, that they had men of their own caravan tied up. It is also here that Mupei, taken from home as a boy, finds his mother again. Read it as a document of natural history, of travel and of colonisation all at once.</p><p><strong>Read it free:</strong> <a href=\"https://archive.org/details/deangolacontraco01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/deangolacontraco02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (in Portuguese).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/hermenegildo-capelo",
+    "atividades": "expedition"
+   }
+  },
+  {
+   "id": "ID:de-benguela-as-terras-de-iaca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "name": "De Benguela às terras de Iaca",
+    "slug": "de-benguela-as-terras-de-iaca",
+    "publicar": true,
+    "nome-completo": "De Benguella ás terras de Iácca: descripção de uma viagem na Africa central e occidental",
+    "autor-es": "Hermenegildo Capelo and Roberto Ivens",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "From 1877 to 1880 Capelo and Ivens followed the rivers of Angola to the Cuango. The book also holds their reply to Serpa Pinto, who accused them of deserting him.",
+    "edicao-em-portugues": "pt* en",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf/page15-960px-De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf.jpg",
+     "alt": "Title page of De Benguella ás terras de Iácca, volume 1, Lisbon, 1881"
+    },
+    "credito-da-foto-do-card": "Title page of the 1881 edition, Imprensa Nacional. Public domain, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>The expedition had one order: to understand the Cuango River. <a href=\"/en/explorers/hermenegildo-capelo\">Capelo</a> and <a href=\"/en/explorers/roberto-ivens\">Ivens</a> left Benguela with <a href=\"/en/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a>, parted from him in Bié and went north. The book describes fairs, chiefs, bees, burials and fevers, and stops at the point where food and health ran out. In the diary the decision takes only a few words.</p><p>The two volumes read well beside Serpa Pinto’s book, from the same year, because they tell the same months in another way. The note of 12 June 1881 replies to him. There is an English translation by Alfred Elwes, from 1882.</p><p><strong>Read it free:</strong> <a href=\"https://archive.org/details/debenguellasterr01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/debenguellasterr02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (in Portuguese).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/roberto-ivens",
+    "atividades": "expedition"
+   }
+  },
+  {
+   "id": "ID:como-eu-atravessei-a-africa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "name": "Como eu atravessei a África",
+    "slug": "como-eu-atravessei-a-africa",
+    "publicar": true,
+    "nome-completo": "Como eu atravessei Àfrica do Atlantico ao mar Indico: viagem de Benguella á contra-costa",
+    "autor-es": "Alexandre de Serpa Pinto",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "From Benguela to Durban, 1877 to 1879, told by Serpa Pinto. Augusto, Mariana, Catraio and other Africans who saved him have names and a part in the story.",
+    "edicao-em-portugues": "pt* en es fr",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf/page9-960px-How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf.jpg",
+     "alt": "Title page of the English edition of Serpa Pinto’s book, How I Crossed Africa, London, 1881"
+    },
+    "credito-da-foto-do-card": "Title page of the 1881 English edition, Sampson Low. Public domain, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p><a href=\"/en/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a> writes like someone telling the story on a veranda: he speaks of fear, fever, his own rages, and the goat and the parrot that travelled with him. The first part is named after the rifle the king gave him. The second is named after the Coillard family, who took him in near Victoria Falls.</p><p>The book came out in London in 1881, in Portuguese, English and other languages, with 133 engravings from the author’s drawings. He treats Africans as inferior and, at the same time, owes them his life and says so. It is worth reading beside the version <a href=\"/en/explorers/hermenegildo-capelo\">Capelo</a> and <a href=\"/en/explorers/roberto-ivens\">Ivens</a> gave of the split of 1878.</p><p><strong>Read it free:</strong> <a href=\"https://www.gutenberg.org/ebooks/20508\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://www.gutenberg.org/ebooks/20783\" target=\"_blank\" rel=\"noopener\">volume 2</a> (in Portuguese).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:alexandre-de-serpa-pinto"
+    ],
+    "link-do-card": "/explorers/alexandre-de-serpa-pinto",
+    "atividades": "expedition"
+   }
+  },
+  {
+   "id": "ID:de-angola-a-contra-costa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "name": "De Angola à contra-costa",
+    "slug": "de-angola-a-contra-costa",
+    "publicar": true,
+    "nome-completo": "De Angola á contra-costa: descripção de uma viagem atravez do continente africano",
+    "autor-es": "Hermenegildo Capelo y Roberto Ivens",
+    "ano": "1886",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "Capelo e Ivens cuentan la travesía de Angola a Mozambique, en 1884 y 1885: hambre, mosca tsé-tsé, la corte de Msiri y los porteadores que huyeron o murieron. En portugués.",
+    "edicao-em-portugues": "pt*",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf/page1-960px-De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf.jpg",
+     "alt": "Cubierta del libro De Angola á Contra Costa, con un elefante y una palmera ante un sol rojo"
+    },
+    "credito-da-foto-do-card": "Cubierta de la edición de 1886, Imprensa Nacional. Dominio público, vía Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>El gobierno portugués quería un camino de comercio entre las dos costas y un argumento en la disputa por África. <a href=\"/es/explorers/hermenegildo-capelo\">Hermenegildo Capelo</a> y <a href=\"/es/explorers/roberto-ivens\">Roberto Ivens</a> entregaron ambos en forma de libro. La narración va de Moçâmedes a Quelimane, con mapas, tablas del tiempo, listas de aves y grabados sacados de los dibujos de Ivens.</p><p>Es un relato vivo y parcial. Los autores condenan la esclavitud de los mercaderes del este y cuentan, sin ver problema, que mandaron atar a hombres de su propia caravana. También es allí donde Mupei, arrancado de su casa de niño, reencuentra a su madre. Léelo como documento de historia natural, de viaje y de colonización al mismo tiempo.</p><p><strong>Léelo gratis:</strong> <a href=\"https://archive.org/details/deangolacontraco01cape\" target=\"_blank\" rel=\"noopener\">volumen 1</a>, <a href=\"https://archive.org/details/deangolacontraco02cape\" target=\"_blank\" rel=\"noopener\">volumen 2</a> (en portugués).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/hermenegildo-capelo",
+    "atividades": "expedición"
+   }
+  },
+  {
+   "id": "ID:de-benguela-as-terras-de-iaca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "name": "De Benguela às terras de Iaca",
+    "slug": "de-benguela-as-terras-de-iaca",
+    "publicar": true,
+    "nome-completo": "De Benguella ás terras de Iácca: descripção de uma viagem na Africa central e occidental",
+    "autor-es": "Hermenegildo Capelo y Roberto Ivens",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De 1877 a 1880, Capelo e Ivens siguieron los ríos de Angola hasta el Cuango. El libro trae también su respuesta a Serpa Pinto, que los acusó de abandono. En portugués e inglés.",
+    "edicao-em-portugues": "pt* en",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf/page15-960px-De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf.jpg",
+     "alt": "Portada interior de De Benguella ás terras de Iácca, volumen 1, Lisboa, 1881"
+    },
+    "credito-da-foto-do-card": "Portada de la edición de 1881, Imprensa Nacional. Dominio público, vía Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>La expedición tenía una orden: entender el río Cuango. <a href=\"/es/explorers/hermenegildo-capelo\">Capelo</a> e <a href=\"/es/explorers/roberto-ivens\">Ivens</a> partieron de Benguela con <a href=\"/es/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a>, se separaron de él en Bié y subieron hacia el norte. El libro describe ferias, jefes, abejas, entierros y fiebres, y se detiene donde se acabaron la comida y la salud. En el diario, la decisión cabe en pocas palabras.</p><p>Los dos volúmenes se leen bien junto al libro de Serpa Pinto, del mismo año, porque cuentan los mismos meses de otra manera. La nota del 12 de junio de 1881 le responde. Hay una traducción inglesa de Alfred Elwes, de 1882.</p><p><strong>Léelo gratis:</strong> <a href=\"https://archive.org/details/debenguellasterr01cape\" target=\"_blank\" rel=\"noopener\">volumen 1</a>, <a href=\"https://archive.org/details/debenguellasterr02cape\" target=\"_blank\" rel=\"noopener\">volumen 2</a> (en portugués).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/roberto-ivens",
+    "atividades": "expedición"
+   }
+  },
+  {
+   "id": "ID:como-eu-atravessei-a-africa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "name": "Como eu atravessei a África",
+    "slug": "como-eu-atravessei-a-africa",
+    "publicar": true,
+    "nome-completo": "Como eu atravessei Àfrica do Atlantico ao mar Indico: viagem de Benguella á contra-costa",
+    "autor-es": "Alexandre de Serpa Pinto",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De Benguela a Durban, de 1877 a 1879, contado por Serpa Pinto. Augusto, Mariana, Catraio y otros africanos que lo salvaron tienen nombre y papel en la historia.",
+    "edicao-em-portugues": "pt* en es fr",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf/page9-960px-How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf.jpg",
+     "alt": "Portada interior de la edición inglesa del libro de Serpa Pinto, How I Crossed Africa, Londres, 1881"
+    },
+    "credito-da-foto-do-card": "Portada de la edición inglesa de 1881, Sampson Low. Dominio público, vía Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p><a href=\"/es/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a> escribe como quien cuenta la historia en la terraza: habla del miedo, de la fiebre, de sus propias furias y de la cabra y el loro que viajaban con él. La primera parte lleva el nombre de la carabina que le regaló el rey. La segunda, el de la familia Coillard, que lo acogió cerca de las cataratas Victoria.</p><p>El libro salió en Londres en 1881, en portugués, inglés y otras lenguas, con 133 grabados sacados de los dibujos del autor. Trata a los africanos como inferiores y, al mismo tiempo, les debe la vida y lo dice. Vale la pena leer al lado la versión de <a href=\"/es/explorers/hermenegildo-capelo\">Capelo</a> e <a href=\"/es/explorers/roberto-ivens\">Ivens</a> sobre la separación de 1878.</p><p><strong>Léelo gratis:</strong> <a href=\"https://www.gutenberg.org/ebooks/20508\" target=\"_blank\" rel=\"noopener\">volumen 1</a>, <a href=\"https://www.gutenberg.org/ebooks/20783\" target=\"_blank\" rel=\"noopener\">volumen 2</a> (en portugués).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:alexandre-de-serpa-pinto"
+    ],
+    "link-do-card": "/explorers/alexandre-de-serpa-pinto",
+    "atividades": "expedición"
+   }
+  },
+  {
+   "id": "ID:de-angola-a-contra-costa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "name": "De Angola à contra-costa",
+    "slug": "de-angola-a-contra-costa",
+    "publicar": true,
+    "nome-completo": "De Angola á contra-costa: descripção de uma viagem atravez do continente africano",
+    "autor-es": "Hermenegildo Capelo et Roberto Ivens",
+    "ano": "1886",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "Capelo et Ivens racontent la traversée de l’Angola au Mozambique, en 1884 et 1885 : faim, mouche tsé-tsé, cour de Msiri, porteurs en fuite ou morts. En portugais.",
+    "edicao-em-portugues": "pt*",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf/page1-960px-De_Angola_%C3%A1_contra-costa%3B_descrip%C3%A7%C3%A3o_de_uma_viagem_atravez_do_continente_africano_%28IA_deangolacontrac02cape%29.pdf.jpg",
+     "alt": "Couverture du livre De Angola á Contra Costa, avec un éléphant et un palmier devant un soleil rouge"
+    },
+    "credito-da-foto-do-card": "Couverture de l’édition de 1886, Imprensa Nacional. Domaine public, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>Le gouvernement portugais voulait une route de commerce entre les deux côtes et un argument dans la course à l’Afrique. <a href=\"/fr/explorers/hermenegildo-capelo\">Hermenegildo Capelo</a> et <a href=\"/fr/explorers/roberto-ivens\">Roberto Ivens</a> livrèrent les deux sous forme de livre. Le récit va de Moçâmedes à Quelimane, avec des cartes, des relevés météorologiques, des listes d’oiseaux et des gravures tirées des dessins d’Ivens.</p><p>C’est un récit vivant et partial. Les auteurs condamnent l’esclavage pratiqué par les marchands de l’est et racontent, sans y voir de mal, qu’ils firent attacher des hommes de leur propre caravane. C’est aussi là que Mupei, enlevé enfant, retrouve sa mère. À lire à la fois comme un document d’histoire naturelle, de voyage et de colonisation.</p><p><strong>À lire gratuitement :</strong> <a href=\"https://archive.org/details/deangolacontraco01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/deangolacontraco02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (en portugais).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/hermenegildo-capelo",
+    "atividades": "expédition"
+   }
+  },
+  {
+   "id": "ID:de-benguela-as-terras-de-iaca",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "name": "De Benguela às terras de Iaca",
+    "slug": "de-benguela-as-terras-de-iaca",
+    "publicar": true,
+    "nome-completo": "De Benguella ás terras de Iácca: descripção de uma viagem na Africa central e occidental",
+    "autor-es": "Hermenegildo Capelo et Roberto Ivens",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De 1877 à 1880, Capelo et Ivens suivirent les rivières d’Angola jusqu’au Cuango. On y lit aussi leur réponse à Serpa Pinto, qui les accusait d’abandon.",
+    "edicao-em-portugues": "pt* en",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf/page15-960px-De_Benguella_%C3%A1s_terras_de_I%C3%A1cca_%28IA_debenguellasterr01cape%29.pdf.jpg",
+     "alt": "Page de titre de De Benguella ás terras de Iácca, volume 1, Lisbonne, 1881"
+    },
+    "credito-da-foto-do-card": "Page de titre de l’édition de 1881, Imprensa Nacional. Domaine public, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p>L’expédition avait un ordre : comprendre la rivière Cuango. <a href=\"/fr/explorers/hermenegildo-capelo\">Capelo</a> et <a href=\"/fr/explorers/roberto-ivens\">Ivens</a> quittèrent Benguela avec <a href=\"/fr/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a>, se séparèrent de lui au Bié et montèrent vers le nord. Le livre décrit foires, chefs, abeilles, enterrements et fièvres, et s’arrête là où manquèrent les vivres et la santé. Dans le journal, la décision tient en peu de mots.</p><p>Les deux volumes se lisent bien à côté du livre de Serpa Pinto, de la même année, car ils racontent autrement les mêmes mois. La note du 12 juin 1881 lui répond. Il existe une traduction anglaise d’Alfred Elwes, de 1882.</p><p><strong>À lire gratuitement :</strong> <a href=\"https://archive.org/details/debenguellasterr01cape\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://archive.org/details/debenguellasterr02cape\" target=\"_blank\" rel=\"noopener\">volume 2</a> (en portugais).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:hermenegildo-capelo",
+     "ID:roberto-ivens"
+    ],
+    "link-do-card": "/explorers/roberto-ivens",
+    "atividades": "expédition"
+   }
+  },
+  {
+   "id": "ID:como-eu-atravessei-a-africa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "name": "Como eu atravessei a África",
+    "slug": "como-eu-atravessei-a-africa",
+    "publicar": true,
+    "nome-completo": "Como eu atravessei Àfrica do Atlantico ao mar Indico: viagem de Benguella á contra-costa",
+    "autor-es": "Alexandre de Serpa Pinto",
+    "ano": "1881",
+    "indicado-por": "WAS",
+    "estante": "cbc2c6ded2213135bd532655de6e64ca",
+    "por-que-ler": "De Benguela à Durban, de 1877 à 1879, par Serpa Pinto. Augusto, Mariana, Catraio et d’autres Africains qui le sauvèrent y ont un nom et un rôle.",
+    "edicao-em-portugues": "pt* en es fr",
+    "foto-do-card-livre": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf/page9-960px-How_I_crossed_Africa-_from_the_Atlantic_to_the_Indian_Ocean%2C_through_unknown_countries%3B_discovery_of_the_great_Zambesi_affluents%2C_%26c_%28IA_howicrossedafric01serp%29.pdf.jpg",
+     "alt": "Page de titre de l’édition anglaise du livre de Serpa Pinto, How I Crossed Africa, Londres, 1881"
+    },
+    "credito-da-foto-do-card": "Page de titre de l’édition anglaise de 1881, Sampson Low. Domaine public, via Wikimedia Commons.",
+    "ordem-na-estante": "ORDEM",
+    "analise": "<p><a href=\"/fr/explorers/alexandre-de-serpa-pinto\">Serpa Pinto</a> écrit comme on raconte une histoire le soir, sur la véranda : il parle de la peur, de la fièvre, de ses propres colères, de la chèvre et du perroquet qui voyageaient avec lui. La première partie porte le nom de la carabine offerte par le roi. La seconde, celui de la famille Coillard, qui l’accueillit près des chutes Victoria.</p><p>Le livre parut à Londres en 1881, en portugais, en anglais et en d’autres langues, avec 133 gravures tirées des dessins de l’auteur. Il traite les Africains en inférieurs et, en même temps, leur doit la vie et le dit. À lire à côté de la version de <a href=\"/fr/explorers/hermenegildo-capelo\">Capelo</a> et d’<a href=\"/fr/explorers/roberto-ivens\">Ivens</a> sur la séparation de 1878.</p><p><strong>À lire gratuitement :</strong> <a href=\"https://www.gutenberg.org/ebooks/20508\" target=\"_blank\" rel=\"noopener\">volume 1</a>, <a href=\"https://www.gutenberg.org/ebooks/20783\" target=\"_blank\" rel=\"noopener\">volume 2</a> (en portugais).</p>",
+    "tem-capa-do-livro": false,
+    "exploradores-ligados": [
+     "ID:alexandre-de-serpa-pinto"
+    ],
+    "link-do-card": "/explorers/alexandre-de-serpa-pinto",
+    "atividades": "expédition"
+   }
+  }
+ ]
+}

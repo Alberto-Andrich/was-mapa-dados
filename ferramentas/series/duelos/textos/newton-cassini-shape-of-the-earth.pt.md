@@ -1,7 +1,7 @@
 ---
 slug: newton-cassini-shape-of-the-earth
 idioma: pt
-estado: rascunho, não publicado, falta a leitura de quem não escreveu
+estado: segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2.md), não publicado
 escrito: 2026-12-28
 titulo: "Newton x os Cassini: achatada ou alongada?"
 pergunta: "A Terra é achatada nos polos ou esticada como um limão?"
@@ -21,7 +21,7 @@ linha-do-tempo:
   - "1718: Jacques Cassini completa a medida de Dunquerque a Perpignan e conclui o contrário; o livro traz a data de 1720"
   - "1735: a expedição de Godin, Bouguer e La Condamine parte para os Andes"
   - "1736: Maupertuis chega ao vale do Torne, em junho, e mede a base sobre o gelo, em dezembro"
-  - "1737: em 13 de novembro, Maupertuis anuncia em Paris que a Terra é achatada"
+  - "1737: Maupertuis mostra a medida à Academia em agosto e, em 13 de novembro, anuncia em sessão pública que a Terra é achatada"
   - "1744: Cassini de Thury, filho de Jacques, publica a correção da medida francesa, e os resultados dos Andes chegam à Academia"
 imagens:
   - arquivo: "PierreLouisMaupertuis.jpg"
@@ -42,24 +42,24 @@ imagens:
     autor: "La Condamine, gravura publicada em 1751"
     licenca: "domínio público"
     tamanho: "1234 x 705"
-    conferida: "sim, dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
-imagem-que-falta: "Não há retrato verdadeiro de Jacques Cassini. NÃO usar 'Jacques Cassini.png' do Commons: segundo a Linda Hall Library, copia um quadro do pai. No cartão, usar Newton de um lado e a gravura de Maupertuis do outro, com legenda."
+    conferida: "sim, dados do Commons lidos em 28/12/2026; imagem vista na segunda leitura"
+imagem-que-falta: "Não há retrato verdadeiro de Jacques Cassini. NÃO usar 'Jacques Cassini.png' do Commons (gravura de L. Coquin, 1854): segundo a Linda Hall Library, copia um quadro do pai. Para o lado B, usar a vinheta do Observatório de Paris que abre as Tables astronomiques do próprio Jacques, de 1740, mostrada pela Linda Hall Library, com a legenda dizendo que ele não deixou retrato. Falta achar o arquivo livre e conferir a licença. Sem ela, a página sai sem retratos nos dois lados."
 ---
 
 *A prova decidiu · Lapônia e Andes · 1687 a 1744*
 
-Em 21 de dezembro de 1736, um grupo de homens saiu para medir um rio congelado na Lapônia. O sol mal aparecia ao meio-dia. Sobravam quatro ou cinco horas de luz, entre o crepúsculo, a neve e a aurora boreal.
+Lapônia, 21 de dezembro de 1736, o dia mais curto do ano. Um grupo de homens começou a medir um rio congelado. Quase não havia sol. O que salvava era o crepúsculo longo, o branco da neve e a aurora boreal. Dava para trabalhar umas quatro ou cinco horas.
 
-Eles se dividiram em duas equipes. Cada uma deitava quatro varas de madeira na neve, uma depois da outra, levantava tudo e recomeçava adiante. Suavam do esforço e tinham os dedos queimados de frio. Só a aguardente não congelava, e o copo grudava na boca.
+Eram duas equipes. Cada uma tinha quatro varas de madeira, de quase dez metros. Punha as varas em fila na neve funda, levantava tudo e recomeçava adiante. O corpo suava, e os dedos queimavam de frio. A água virava gelo antes de matar a sede. A aguardente, não, mas grudava a boca no copo.
 
-No fim, tinham mais de 14 quilômetros medidos. As duas equipes diferiam em cerca de 11 centímetros. O chefe era [Pierre-Louis de Maupertuis](/explorers/pierre-louis-maupertuis). Ele queria saber a forma da Terra.
+No fim, cada equipe tinha medido mais de 14 quilômetros. Entre uma conta e outra, a diferença era de uns 11 centímetros. O chefe era [Pierre-Louis de Maupertuis](/explorers/pierre-louis-maupertuis). Ele queria saber a forma da Terra.
 
 ## Os dois lados
 
 ### Isaac Newton
 **A Terra gira. Por isso é mais larga no equador e achatada nos polos.**
 
-Newton chegou a isso com contas, não com viagens. Nos *Principia*, de 1687, tratou a Terra como um corpo que já foi fluido: o giro empurra a matéria para fora, e mais no equador. Tinha uma pista trazida de uma viagem. Em Caiena, perto do equador, o relógio de pêndulo do francês Jean Richer atrasava dois minutos e meio por dia. Ali a gravidade era mais fraca. Numa edição seguinte do livro, Newton deu até o tamanho do achatamento: uma parte em 230.
+Newton chegou a isso com contas, não com viagens. Nos *Principia*, de 1687, tratou a Terra como um corpo que já foi fluido: o giro empurra a matéria para fora, e mais no equador. Tinha uma pista trazida de uma viagem. Em Caiena, perto do equador, o relógio de pêndulo do francês Jean Richer atrasava dois minutos e meio por dia. Ali a gravidade era mais fraca. Newton deu até o tamanho do achatamento: cerca de uma parte em 230.
 
 ### Jacques Cassini
 **Medimos a França de ponta a ponta. Os graus encurtam para o norte, então a Terra é alongada nos polos.**
@@ -70,17 +70,17 @@ Jacques herdou do pai, Jean-Dominique, a direção do Observatório de Paris e u
 
 A França era pequena demais para resolver a dúvida. Era preciso medir um grau perto do polo e outro perto do equador. Se a Terra fosse achatada, o grau do norte seria o mais longo.
 
-A Academia de Ciências de Paris mandou duas expedições. Em 1735, Louis Godin, Pierre Bouguer e [Charles-Marie de La Condamine](/explorers/charles-marie-de-la-condamine) partiram para os Andes, com os espanhóis Jorge Juan e Antonio de Ulloa. Em 1736, Maupertuis foi para a [Lapônia](/destinations/rovaniemi-finnish-lapland). Voltou primeiro. Em 13 de novembro de 1737, anunciou o resultado: a Terra é achatada.
+A Academia de Ciências de Paris mandou duas expedições. Em 1735, Louis Godin, Pierre Bouguer e [Charles-Marie de La Condamine](/explorers/charles-marie-de-la-condamine) partiram para os Andes, com os espanhóis Jorge Juan e Antonio de Ulloa. Em 1736, Maupertuis foi para a [Lapônia](/destinations/rovaniemi-finnish-lapland). Voltou primeiro. Em 13 de novembro de 1737, leu o resultado em sessão pública da Academia: a Terra é achatada.
 
-Nos Andes, o trabalho levou até 1743. O grau deu cerca de 110,6 quilômetros, contra 111,9 na Lapônia. E veio a prova de dentro de casa: Cassini de Thury, filho de Jacques, mediu a França de novo e achou o erro.
+Nos Andes, o trabalho levou até 1743. O grau deu cerca de 110,6 quilômetros, contra 111,9 na Lapônia. E veio a prova de dentro de casa: Cassini de Thury, filho de Jacques, mediu a França de novo com o abade La Caille e achou o erro.
 
 Jacques Cassini estava errado, e nunca aceitou isso.
 
 ## O que sobrou da briga
 
-Newton acertou a forma e exagerou no número: hoje o achatamento é de uma parte em 298. Maupertuis também acertou o lado e errou a conta. Em 1801, o sueco Jöns Svanberg refez a medida, e o grau da Lapônia encolheu uns 400 metros.
+Newton acertou a forma e exagerou no número: hoje o achatamento é de uma parte em 298. Maupertuis também acertou o lado e errou a conta. A partir de 1801, o sueco Jöns Svanberg refez a medida, e o grau da Lapônia encolheu mais de 400 metros.
 
-Nos Andes, o jovem Couplet morreu de febre, e o cirurgião Senièrgues foi morto em Cuenca. Sem carregadores, guias e pessoas escravizadas não haveria expedição, e quase nenhum deles tem o nome registrado. Não achamos o testemunho de nenhum deles. Na Lapônia, ao menos um nome ficou: Anders Hellant, de Pello, o intérprete.
+Nos Andes, o jovem Couplet morreu de febre, e o cirurgião Senièrgues foi morto em Cuenca, em 1739. Sem carregadores, guias e pessoas escravizadas não haveria expedição, e quase nenhum deles tem o nome registrado. Não achamos o testemunho de nenhum deles. Na Lapônia, soldados levaram os barcos e os instrumentos, também sem nome nos relatos que lemos. Um homem do vale ficou na história: Anders Hellant, nascido em Pello, o intérprete.
 
 A barriga da Terra ainda prega peças. Por causa dela, o ponto mais longe do centro do planeta não é o Everest. É o [Chimborazo](/destinations/chimborazo).
 
@@ -88,7 +88,7 @@ A barriga da Terra ainda prega peças. Por causa dela, o ponto mais longe do cen
 
 **Que os Cassini eram teimosos sem método.** Eles mediam bem. A diferença que viram é que cabia no erro dos instrumentos, como Giovanni Poleni avisou já em 1733.
 
-**Que aquele é o retrato de Jacques.** Ele não deixou retrato. A gravura que circula copia um quadro do pai.
+**Que existe um retrato de Jacques Cassini.** Ele não deixou nenhum. A gravura que circula na internet com o nome dele copia um quadro do pai.
 
 ## Para ir mais longe
 
@@ -101,12 +101,14 @@ A barriga da Terra ainda prega peças. Por causa dela, o ponto mais longe do cen
 - James Lequeux, história dos arcos de meridiano, *Journal of Astronomical History and Heritage*, 2020: [PDF](https://old.narit.or.th/files/JAHH/2020JAHHvol23/2020JAHH...23..297L.pdf)
 - Relato da expedição de Maupertuis, tradução inglesa antiga, p. 244 e 245: [Projekt Runeberg](https://runeberg.org/genvoyages/1/0278.html)
 - Miljenko e Nikola Solarić, a expedição à Lapônia, 2014: [Hrčak](https://hrcak.srce.hr/file/209815)
-- Rovaniemi, as medidas de Maupertuis e a revisão de Svanberg: [Lapinkävijät](https://lapinkavijat.rovaniemi.fi/maupertuis/research.html)
+- Rovaniemi, as medidas de Maupertuis e a revisão de Svanberg: [Lapinkävijät](https://lapinkavijat.rovaniemi.fi/maupertuis/research.html). Os soldados e o intérprete: [a expedição](https://lapinkavijat.rovaniemi.fi/maupertuis/expedition.html) e [Anders Hellant](https://lapinkavijat.rovaniemi.fi/maupertuis/hellant_eng.html)
 - Athanase Papadopoulos, Newton, Huygens e a figura da Terra, 2022: [arXiv](https://arxiv.org/pdf/2208.12757)
-- Newton, Richer e as duas edições dos *Principia*: [American Physical Society](https://aps.org/apsnews/2022/10/newton-earth-shape)
+- Newton, Richer e o tamanho do achatamento nas edições dos *Principia*: [American Physical Society](https://aps.org/apsnews/2022/10/newton-earth-shape)
 - Jacques Cassini: [MacTutor, Universidade de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Cassini_Jacques/) e [Linda Hall Library](https://lindahall.org/about/news/scientist-of-the-day/jacques-cassini)
 - Jorge Juan e a expedição aos Andes: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/jorge-juan-y-santacilia/)
 - Os trabalhadores e as mortes nos Andes: [History News Network](https://historynewsnetwork.org/article/181436)
+- A morte de Senièrgues em Cuenca: [Raúl Hernández Asensio, *Procesos*, 2011](https://repositorio.uasb.edu.ec/bitstream/10644/3044/1/02-ES-Hernandez.pdf) (só o resumo)
+- O Chimborazo e o centro da Terra: [NOAA](https://oceanservice.noaa.gov/facts/highestpoint.html)
 
 ## Ligações internas
 
