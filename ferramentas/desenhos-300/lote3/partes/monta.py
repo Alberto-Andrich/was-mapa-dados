@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 import json,base,re
-import p1,p2,p3,p4
+import p1,p2,p3,p4,imagens  # imagens: correções depois de olhar cada imagem
 C={
 "elefante-rembrandt":["o desenho do elefante e quem era Hansken","as datas e viagens do elefante"],
 "concha-rembrandt":["a gravura, a data e a concha"],
@@ -33,6 +33,7 @@ OB=sorted(base.OB,key=lambda x:x["ano"]); F=["# Fontes do lote 3 (48 obras, 1600
 for x in OB:
     f=x["fontes"]
     if isinstance(f[0],str): assert len(f)==len(C[x["id"]]),x["id"]; f=list(zip(f,C[x["id"]]))
+    f=list(f)+imagens.EXTRA.get(x["id"],[])
     x["fontes"]=[u for u,_ in f]
     F.append(f"## {x['titulo']['pt']} (`{x['id']}`)\n- Arquivo: {x['pagina']} ({x['w']} x {x['h']} px). Licença: {x['licenca']}.")
     F+= [f"- {u} : {c}" for u,c in f]; F.append("")
@@ -51,6 +52,11 @@ for x in OB:
     if set(R[0])-set(x)-{"chave","imagem1600","imagem800","fontes_importa"}: e.append((x["id"],set(R[0])-set(x)))
 c=Counter(x["artista"] for x in OB); e+=[a for a in c.items() if a[1]>4]
 print("erros",e); print(c.most_common(4),Counter(x["regiao"] for x in OB),Counter(x["tema"] for x in OB),Counter(x["povo"] for x in OB),Counter(x["licenca"] for x in OB),sep="\n")
+for x in OB:
+    r=x.get("recorte")
+    if r and not (len(r)==4 and min(r)>=0 and r[0]+r[2]<=1 and r[1]+r[3]<=1): e.append((x["id"],"recorte"))
+    if x.get("fora") and not x.get("motivo"): e.append((x["id"],"motivo"))
+if e: print("ERROS",e); raise SystemExit(1)
 json.dump(OB,open("../obras.json","w"),ensure_ascii=False,indent=1)
 open("../lista-commons.txt","w").write("\n".join(x["arquivo"] for x in OB)+"\n")
 open("../FONTES.md","w").write("\n".join(F))

@@ -1,13 +1,19 @@
-pt: 439 KB, 109.7 KB em gzip; título 44, descrição 130, abertura 108 palavras
-en: 435 KB, 107.6 KB em gzip; título 43, descrição 145, abertura 115 palavras
-es: 444 KB, 110.3 KB em gzip; título 45, descrição 141, abertura 111 palavras
-fr: 455 KB, 112.7 KB em gzip; título 45, descrição 146, abertura 121 palavras
-242 obras na página
+pt: 510 KB, 127.4 KB em gzip; título 44, descrição 130, abertura 108 palavras
+en: 506 KB, 125.0 KB em gzip; título 43, descrição 145, abertura 115 palavras
+es: 516 KB, 128.1 KB em gzip; título 45, descrição 141, abertura 111 palavras
+fr: 529 KB, 131.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
+284 obras na página
 
-com "fora": true: 9
+com "fora": true: 15
   altamira-bisao
   ventos-de-hildegarda
   guerreiro-benin
+  mercado-recife-wagener
+  capivara-post
+  lua-hevelius
+  fogo-da-terra-kircher
+  eclipse-no-siao
+  papagaio-catesby
   tana-hodges
   matavai-hodges
   kalaniopuu-webber
@@ -20,19 +26,19 @@ repetidas: 0
 licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 0
 
 PROBLEMAS: 14
-  complemento cita siapo-samoa, que não existe
-  complemento cita bolsa-tuaregue, que não existe
-  complemento cita tunica-inca, que não existe
-  complemento cita manto-paracas, que não existe
   complemento cita marfim-angokwazhuk, que não existe
-  complemento cita contas-borneu, que não existe
-  complemento cita quipu-inca, que não existe
   complemento cita masi-fiji, que não existe
-  complemento cita liteira-chimu, que não existe
-  complemento cita kinzembe-kongo, que não existe
   complemento cita tampan-lampung, que não existe
-  complemento cita rafia-kuba, que não existe
+  complemento cita manto-paracas, que não existe
   complemento cita manta-dine, que não existe
+  complemento cita bolsa-tuaregue, que não existe
+  complemento cita quipu-inca, que não existe
+  complemento cita contas-borneu, que não existe
+  complemento cita rafia-kuba, que não existe
+  complemento cita kinzembe-kongo, que não existe
+  complemento cita tunica-inca, que não existe
+  complemento cita liteira-chimu, que não existe
+  complemento cita siapo-samoa, que não existe
   complemento cita manto-ainu, que não existe
 
 sem imagem em v1/leves-h: 1

@@ -89,6 +89,7 @@
 ## As orelhas de Saturno (`saturno-huygens`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Huygens_Saturn.jpg (1896 x 2586 px). Licença: Domínio público.
 - https://galileo.ou.edu/exhibits/system-saturn : o anel, a lua Titã e o que Galileu tinha visto
+- https://dbnl.org/tekst/huyg003oeuv15_01/huyg003oeuv15_01_0064.php : Obras completas de Huygens: a folha em que ele copiou as figuras de Saturno de Gassendi, com as datas
 
 ## O fogo dentro da Terra (`fogo-da-terra-kircher`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Kircher,_Athanasius_%E2%80%94_Mundus_Subterraneus_%E2%80%94_Subterraneus_Pyrophylaciorum_-_(colored_%C2%B7_cropped-out_lower_text)_%E2%80%94_1664.jpg (2400 x 1986 px). Licença: Domínio público.
@@ -106,10 +107,11 @@
 - https://www.rijksmuseum.nl/en/collection/object/Trading-posts-of-the-Dutch-East-India-Company-VOC--3d3aefe49fae4f8a28626787b5f0ec9e : a embaixada de 1655 a 1657 e o livro de 1665
 - https://www.britishmuseum.org/collection/object/P_1855-0512-222 : a torre de Nanquim na gravura
 
-## A Paraíba vista de cima (`paraiba-vingboons`)
+## A Paraíba vista do rio (`paraiba-vingboons`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Johannes_Vingboons_-_Paraijba_(1665).jpg (7504 x 5088 px). Licença: Domínio público.
 - https://www.atlasofmutualheritage.nl/page/7380/joao-pessoa : conquista em 1634, nome Frederikstad, engenhos e três fortes
 - https://hdl.loc.gov/loc.gmd/g3300.lh000029 : Vingboons: mais de 30 anos de mapas para a navegação holandesa, a serviço da Companhia das Índias Ocidentais
+- https://www.atlasofmutualheritage.nl/page/7381/view-of-paraiba : a ficha desta vista: cidade, convento de São Francisco, forte junto ao rio e armazém
 
 ## A primeira vista do Potala na Europa (`potala-grueber`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Athanasii_Kircheri..._China_monumentis_(1667)_%22Archis_Bietala_in_qua_habitat_magnus_Lama%22_(22033792703).jpg (2820 x 2241 px). Licença: Domínio público.
@@ -147,12 +149,6 @@
 - Arquivo: https://commons.wikimedia.org/wiki/File:Piri_Reis_-_Map_of_the_City_of_Constantinople_-_Walters_W658370B_-_Full_Page.jpg (1235 x 1800 px). Licença: Domínio público.
 - https://art.thewalters.org/detail/19195/book-on-navigation/ : cópia do fim do século 17, dedicação de 1525 a Suleiman, cerca de 240 mapas
 
-## A cidade das peles no fim do mundo (`mangazeia-witsen`)
-- Arquivo: https://commons.wikimedia.org/wiki/File:Witsen_-_Nova_Mangazeia.jpg (3047 x 2580 px). Licença: Domínio público.
-- https://informahealthcare.com/doi/abs/10.1080/10889377709388630 : Mangazeia e a rota do Ártico
-- https://tourism.arctic-russia.ru/en/articles/gold-boiling-mangazeya/ : a cidade das peles, datas
-- https://www.gw2ru.com/history/891-why-did-mangazeya-disappear : a proibição da rota e o fim da cidade
-
 ## O barquinho e o penhasco (`barco-shitao`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Shitao_-_Reminiscences_of_Qinhuai_River_-_1966.31.8_-_Cleveland_Museum_of_Art.tiff (3727 x 4172 px). Licença: CC0.
 - https://www.clevelandart.org/art/1966.31.8 : o álbum, a data e o rio Qinhuai
@@ -161,6 +157,7 @@
 - Arquivo: https://commons.wikimedia.org/wiki/File:Bacteria_from_Leeuwenhoek,_Arcana_naturae,_1695_Wellcome_M0010661.jpg (3300 x 3273 px). Licença: CC BY 4.0.
 - https://ucmp.berkeley.edu/history/leeuwenhoek.html : a carta de 1683, a placa dos dentes e o desenhista contratado
 - https://royalsocietypublishing.org/doi/10.1098/rstb.2013.0376 : a primeira descrição de bactérias
+- https://dbnl.org/tekst/leeu027alle09_01/leeu027alle09_01_0005.php : a carta de 16 de setembro de 1692 e o que cada figura desta prancha mostra
 
 ## Amic, nika: o castor e a lontra (`castor-codex-canadensis`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Codex_canadensis,_p._37.jpg (2049 x 3197 px). Licença: Domínio público.
@@ -199,6 +196,8 @@
 - https://www.livius.org/articles/person/bruijn/bruijn-13/ : qualidade dos desenhos até a fotografia
 - https://www.iranicaonline.org/articles/de-bruin/ : a viagem, o nome gravado, o livro de 1711
 - https://www.livius.org/articles/place/persepolis/persepolis-photos/persepolis-apadana : as cegonhas e as 13 colunas de pé
+- https://www.cabinet.ox.ac.uk/node/5844 : os relevos: um funcionário leva pela mão o chefe de cada delegação; a identificação nem sempre é certa
+- https://doi.org/10.46535/ca.30.1.03 : a delegação lídia: ânforas, tigelas, braceletes, cavalos e carro
 
 ## A aranha que comeu um beija-flor (`aranhas-merian`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Metamorphosis_insectorum_surinamensium_(Pl._18)_BHL41398715.jpg (4049 x 6117 px). Licença: Domínio público.
@@ -210,6 +209,13 @@
 - Arquivo: https://commons.wikimedia.org/wiki/File:Samuel_Fallours_watercolour_of_a_mermaid.png (2657 x 1199 px). Licença: Domínio público.
 - https://collections.sea.museum/objects/44896/mermaid : Fallours, Ambon, Renard e a história da sereia
 - https://www.uu.nl/en/special-collections/the-treasury/early-and-rare-prints/natuurlyke-historie-by-renard : quatro dias e sete horas, o guincho, o livro de Renard
+
+## A cidade das peles no fim do mundo (`mangazeia-witsen`)
+- Arquivo: https://commons.wikimedia.org/wiki/File:Witsen_-_Nova_Mangazeia.jpg (3047 x 2580 px). Licença: Domínio público.
+- https://informahealthcare.com/doi/abs/10.1080/10889377709388630 : Mangazeia e a rota do Ártico
+- https://tourism.arctic-russia.ru/en/articles/gold-boiling-mangazeya/ : a cidade das peles, datas
+- https://www.gw2ru.com/history/891-why-did-mangazeya-disappear : a proibição da rota e o fim da cidade
+- https://resources.huygens.knaw.nl/retroboeken/witsen/english_illustrations.html : lista das pranchas do livro de Witsen: Turgansk ou Nova Mangazeia (nº 106) só na edição de 1785; pranchas encomendadas para a terceira edição
 
 ## O espião que voltou com morangos (`santiago-frezier`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Plan_de_la_ville_de_Santiago_capitale_du_Royaume_de_Chili_scitu%C3%A9e_par_33d._40'de_lati.de_australe_a_28_lieues_du_port_de_Valparaisso_dans_la_Mer_du_Sud_-_Fr%C3%A9zier_-_btv1b8596605s.jpg (5209 x 3578 px). Licença: Domínio público.
@@ -244,7 +250,7 @@
 - https://www.lindahall.org/about/news/scientist-of-the-day/charles-marie-de-la-condamine/ : a expedição: três anos previstos, mais de nove no fim, a Terra achatada, a descida do Amazonas
 - https://commons.wikimedia.org/wiki/File:Mapa_la_Condamine.jpg : título do mapa, com a data da viagem (1743 e 1744)
 
-## Clara, a rinoceronte que viajou a Europa (`clara-oudry`)
+## Clara, a rinoceronte que percorreu a Europa (`clara-oudry`)
 - Arquivo: https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Oudry_-_Rhinozeros_Clara_(1749).jpg (9043 x 6113 px). Licença: Domínio público.
 - https://www.rijksmuseum.nl/en/stories/exhibitions/clara-and-crawly-creatures/story/10-things-to-know-about-clara-the-rhinoceros : chegada em 1741, 17 anos de viagem, o que comia
 - https://www.rijksmuseum.nl/en/whats-on/exhibitions/clara-the-rhinoceros : antes dela, a imagem vinha da gravura de 1515

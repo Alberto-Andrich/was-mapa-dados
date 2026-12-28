@@ -46,10 +46,10 @@
    "fr": "Un toucan parmi les étoiles"
   },
   "legenda": {
-   "pt": "O pavão, o tucano, o grou e a fênix voam num céu que a Europa não enxerga. As estrelas foram medidas no mar pelo piloto holandês Pieter Keyser, que partiu para as Índias em 1595 com essa tarefa. Ele anotou cerca de 130 e morreu antes de voltar. Bayer pôs as novas figuras no seu atlas em 1603.",
-   "en": "The peacock, the toucan, the crane and the phoenix fly in a sky Europe cannot see. Their stars were measured at sea by the Dutch pilot Pieter Keyser, who sailed for the Indies in 1595 with that task. He recorded about 130 and died before returning. Bayer put the new figures in his atlas in 1603.",
-   "es": "El pavo real, el tucán, la grulla y el fénix vuelan en un cielo que Europa no ve. Sus estrellas las midió en el mar el piloto holandés Pieter Keyser, que zarpó hacia las Indias en 1595 con esa tarea. Anotó unas 130 y murió antes de volver. Bayer puso las nuevas figuras en su atlas en 1603.",
-   "fr": "Le paon, le toucan, la grue et le phénix volent dans un ciel que l’Europe ne voit pas. Leurs étoiles furent mesurées en mer par le pilote hollandais Pieter Keyser, parti pour les Indes en 1595 avec cette mission. Il en nota environ 130 et mourut avant le retour. Bayer plaça ces figures dans son atlas en 1603."
+   "pt": "O pavão, o tucano, o grou e a fênix em chamas dividem um pedaço de céu que mal se vê da Europa. As estrelas foram medidas no mar pelo piloto holandês Pieter Keyser, que partiu para as Índias em 1595 com essa tarefa. Ele anotou cerca de 130 e morreu antes de voltar. Bayer as pôs no atlas em 1603.",
+   "en": "The peacock, the toucan, the crane and the burning phoenix share a patch of sky that is hard to see from Europe. Their stars were measured at sea by the Dutch pilot Pieter Keyser, who sailed for the Indies in 1595 with that task. He recorded about 130 and died before returning. Bayer put them in his atlas in 1603.",
+   "es": "El pavo real, el tucán, la grulla y el fénix en llamas comparten un cielo que apenas se ve desde Europa. Sus estrellas las midió en el mar el piloto holandés Pieter Keyser, que zarpó hacia las Indias en 1595 con esa tarea. Anotó unas 130 y murió antes de volver. Bayer las llevó a su atlas en 1603.",
+   "fr": "Le paon, le toucan, la grue et le phénix en flammes partagent un coin de ciel qu’on voit à peine d’Europe. Leurs étoiles furent mesurées en mer par le pilote hollandais Pieter Keyser, parti pour les Indes en 1595 avec cette mission. Il en nota environ 130 et mourut avant le retour. Bayer les mit dans son atlas en 1603."
   },
   "importa": {
    "pt": "Essas constelações continuam nos mapas do céu de hoje. Quem mora no Brasil pode procurar o Tucano à noite e lembrar do piloto que o mediu e não voltou para contar.",
@@ -58,10 +58,10 @@
    "fr": "Ces constellations figurent toujours sur les cartes du ciel. Au sud du monde, on peut chercher le Toucan la nuit et penser au pilote qui le mesura et ne revint pas le raconter."
   },
   "alt": {
-   "pt": "Gravura de mapa celeste com aves desenhadas sobre as estrelas, entre elas um pavão, um tucano, um grou e uma fênix",
-   "en": "Engraved star map with birds drawn over the stars, among them a peacock, a toucan, a crane and a phoenix",
-   "es": "Grabado de un mapa celeste con aves dibujadas sobre las estrellas, entre ellas un pavo real, un tucán, una grulla y un fénix",
-   "fr": "Carte du ciel gravée, avec des oiseaux dessinés sur les étoiles, dont un paon, un toucan, une grue et un phénix"
+   "pt": "Gravura de mapa celeste com estrelas sobre figuras: um grou, um pavão, um tucano de cabeça para baixo, uma fênix em chamas, uma cobra-d’água e um homem com flechas",
+   "en": "Engraved star map with stars set on figures: a crane, a peacock, an upside-down toucan, a phoenix in flames, a water snake and a man with arrows",
+   "es": "Grabado de un mapa celeste con estrellas sobre figuras: una grulla, un pavo real, un tucán cabeza abajo, un fénix en llamas, una serpiente de agua y un hombre con flechas",
+   "fr": "Carte du ciel gravée, étoiles posées sur des figures : une grue, un paon, un toucan tête en bas, un phénix en flammes, un serpent d’eau et un homme tenant des flèches"
   },
   "aviso": "",
   "link": "",
@@ -129,10 +129,10 @@
    "fr": "C’était l’explosion d’une étoile, la dernière vue à l’œil nu dans notre galaxie. Le dessin marqua l’endroit exact, et les télescopes d’aujourd’hui y trouvent les restes."
   },
   "alt": {
-   "pt": "Gravura de mapa do céu com a figura de um homem segurando uma serpente e uma estrela marcada com N no pé dele",
-   "en": "Engraved star map with the figure of a man holding a serpent and a star marked N at his foot",
-   "es": "Grabado de un mapa del cielo con la figura de un hombre que sujeta una serpiente y una estrella marcada con N en su pie",
-   "fr": "Carte du ciel gravée avec la figure d’un homme tenant un serpent et une étoile marquée N à son pied"
+   "pt": "Gravura de mapa do céu com um homem barbudo segurando uma serpente, um escorpião e um arqueiro ao lado, e uma estrela marcada com N no pé do homem",
+   "en": "Engraved star map with a bearded man holding a serpent, a scorpion and an archer beside him, and a star marked N at the man’s foot",
+   "es": "Grabado de un mapa del cielo con un hombre barbudo que sujeta una serpiente, un escorpión y un arquero al lado, y una estrella marcada con N en el pie del hombre",
+   "fr": "Carte du ciel gravée : un homme barbu tenant un serpent, un scorpion et un archer à côté, et une étoile marquée N au pied de l’homme"
   },
   "aviso": "",
   "link": "",
@@ -140,6 +140,12 @@
    "https://www.nasa.gov/history/420-years-ago-astronomer-johannes-kepler-observes-a-supernova/",
    "https://www.jpl.nasa.gov/news/the-history-of-johannes-kepler/",
    "https://www.lindahall.org/about/news/scientist-of-the-day/johannes-kepler-3/"
+  ],
+  "recorte": [
+   0,
+   0,
+   1,
+   0.965
   ]
  },
  {
@@ -191,7 +197,7 @@
   "legenda": {
    "pt": "Champlain percorreu a costa até o cabo Cod e fundou Quebec em 1608. No primeiro inverno, 16 dos 25 homens morreram de escorbuto. O mapa, gravado por David Pelletier, vai da Terra Nova aos Grandes Lagos e traz embaixo plantas do Canadá e casais dos povos innu, então chamado montagnais, e almouchiquois.",
    "en": "Champlain sailed the coast as far as Cape Cod and founded Quebec in 1608. In the first winter, 16 of the 25 men died of scurvy. The map, engraved by David Pelletier, runs from Newfoundland to the Great Lakes and shows Canadian plants and couples of the Innu, then called Montagnais, and the Almouchiquois.",
-   "es": "Champlain recorrió la costa hasta el cabo Cod y fundó Quebec en 1608. En el primer invierno, 16 de los 25 hombres murieron de escorbuto. El mapa, grabado por David Pelletier, va de Terranova a los Grandes Lagos y muestra plantas de Canadá y parejas de los pueblos innu, entonces llamado montañés, y almouchiquois.",
+   "es": "Champlain recorrió la costa hasta el cabo Cod y fundó Quebec en 1608. En el primer invierno, 16 de los 25 hombres murieron de escorbuto. El mapa, grabado por David Pelletier, va de Terranova a los Grandes Lagos y muestra plantas de Canadá y parejas de los pueblos innu, entonces llamados montagnais, y almouchiquois.",
    "fr": "Champlain longea la côte jusqu’au cap Cod et fonda Québec en 1608. Le premier hiver, 16 des 25 hommes moururent du scorbut. La carte, gravée par David Pelletier, va de Terre-Neuve aux Grands Lacs et montre des plantes du Canada et des couples innus, alors appelés montagnais, et almouchiquois."
   },
   "importa": {
@@ -201,10 +207,10 @@
    "fr": "Champlain réunit sur le papier ce qu’il avait mesuré et ce que les peuples de la région lui avaient dit. Bien des lacs et des rivières y figurent parce que quelqu’un qui vivait là a décrit le chemin."
   },
   "alt": {
-   "pt": "Mapa gravado do leste do Canadá com rios, lagos e navios, e embaixo desenhos de plantas e de casais indígenas",
-   "en": "Engraved map of eastern Canada with rivers, lakes and ships, and drawings of plants and Indigenous couples below",
-   "es": "Mapa grabado del este de Canadá con ríos, lagos y barcos, y abajo dibujos de plantas y de parejas indígenas",
-   "fr": "Carte gravée de l’est du Canada avec rivières, lacs et navires, et en bas des dessins de plantes et de couples autochtones"
+   "pt": "Mapa gravado do leste do Canadá com rios, lagos, navios e animais do mar; embaixo, à esquerda, dois casais indígenas e uma faixa de plantas e frutos",
+   "en": "Engraved map of eastern Canada with rivers, lakes, ships and sea animals; at lower left, two Indigenous couples above a strip of plants and fruit",
+   "es": "Mapa grabado del este de Canadá con ríos, lagos, barcos y animales marinos; abajo a la izquierda, dos parejas indígenas y una franja de plantas y frutos",
+   "fr": "Carte gravée de l’est du Canada avec rivières, lacs, navires et animaux marins ; en bas à gauche, deux couples autochtones et une bande de plantes et de fruits"
   },
   "aviso": "",
   "link": "",
@@ -273,10 +279,10 @@
    "fr": "Ici, c’est un homme des Andes qui raconte les Andes. Il a noté le calendrier, les outils et le nom quechua du mois, des choses que les chroniqueurs espagnols voyaient de l’extérieur."
   },
   "alt": {
-   "pt": "Desenho a tinta de camponeses andinos plantando batatas com ferramentas de cavar, com o sol e a lua no céu",
-   "en": "Ink drawing of Andean farmers planting potatoes with digging tools, with the sun and the moon in the sky",
-   "es": "Dibujo a tinta de campesinos andinos que siembran papas con herramientas de cavar, con el sol y la luna en el cielo",
-   "fr": "Dessin à l’encre de paysans andins plantant des pommes de terre avec des outils à bêcher, le soleil et la lune dans le ciel"
+   "pt": "Desenho a tinta de um homem andino que abre a terra com um arado de pé, uma mulher curvada que põe a batata na cova e outra com um malho, sob o sol e a lua",
+   "en": "Ink drawing of an Andean man opening the soil with a foot plough, a woman bending to place a potato and another holding a mallet, under the sun and the moon",
+   "es": "Dibujo a tinta de un hombre andino que abre la tierra con un arado de pie, una mujer agachada que coloca la papa y otra con un mazo, bajo el sol y la luna",
+   "fr": "Dessin à l’encre d’un homme andin ouvrant la terre avec une bêche à pied, d’une femme penchée qui pose la pomme de terre et d’une autre tenant un maillet, sous le soleil et la lune"
   },
   "aviso": "",
   "link": "",
@@ -332,10 +338,10 @@
    "fr": "La carte des marchands de la mer de Chine"
   },
   "legenda": {
-   "pt": "No centro deste mapa está o mar. A China ocupa menos da metade, e as linhas finas são rotas de navio que saem do porto de Quanzhou, com o rumo da bússola anotado. O autor era provavelmente um chinês do Sudeste Asiático. Está em Oxford desde 1659, e só em 2008 notaram o que ele era.",
-   "en": "At the centre of this map lies the sea. China fills less than half of it, and the fine lines are shipping routes leaving the port of Quanzhou, with compass bearings noted. Its maker was probably a Chinese living in Southeast Asia. The map has been in Oxford since 1659, and only in 2008 did someone notice what it was.",
-   "es": "En el centro de este mapa está el mar. China ocupa menos de la mitad, y las líneas finas son rutas de barcos que salen del puerto de Quanzhou, con el rumbo de la brújula anotado. Su autor era probablemente un chino del Sudeste Asiático. Está en Oxford desde 1659, y solo en 2008 notaron lo que era.",
-   "fr": "Au centre de cette carte, il y a la mer. La Chine en occupe moins de la moitié, et les fines lignes sont des routes de navires partant du port de Quanzhou, cap de boussole noté. L’auteur était sans doute un Chinois d’Asie du Sud-Est. Elle est à Oxford depuis 1659 ; on n’a compris sa valeur qu’en 2008."
+   "pt": "Este é um pedaço do mapa, com o mar bem no meio. As linhas finas são rotas de navio, com o rumo da bússola anotado; no mapa inteiro elas saem do porto de Quanzhou, na China. O autor era provavelmente um chinês do Sudeste Asiático. Está em Oxford desde 1659, e só em 2008 notaram o que ele era.",
+   "en": "This is one part of the map, with the sea right in the middle. The fine lines are shipping routes with compass bearings noted; on the whole map they leave the port of Quanzhou. Its maker was probably a Chinese living in Southeast Asia. It has been in Oxford since 1659, and its nature was noticed only in 2008.",
+   "es": "Este es un trozo del mapa, con el mar justo en medio. Las líneas finas son rutas de barcos con el rumbo de la brújula anotado; en el mapa entero salen del puerto de Quanzhou, en China. Su autor era probablemente un chino del Sudeste Asiático. Está en Oxford desde 1659, y solo en 2008 notaron lo que era.",
+   "fr": "Voici une partie de la carte, avec la mer en plein milieu. Les fines lignes sont des routes de navires, cap de boussole noté ; sur la carte entière, elles partent du port de Quanzhou, en Chine. L’auteur était sans doute un Chinois d’Asie du Sud-Est. Elle est à Oxford depuis 1659 ; on n’a compris sa valeur qu’en 2008."
   },
   "importa": {
    "pt": "É o exemplo mais antigo conhecido de mapa feito por mercadores chineses, sem mão da burocracia imperial. Mostra uma Ásia ligada por navegadores próprios, com rotas bem conhecidas, enquanto os europeus chegavam.",
@@ -344,10 +350,10 @@
    "fr": "C’est le plus ancien exemple connu de carte faite par des marchands chinois, hors de la bureaucratie impériale. Elle montre une Asie reliée par ses propres marins, sur des routes bien connues, alors qu’arrivaient les Européens."
   },
   "alt": {
-   "pt": "Mapa vertical pintado em cores suaves, com o mar no centro, montanhas e plantas nas terras e linhas finas de rotas entre os portos",
-   "en": "Upright map painted in soft colours, with the sea at the centre, mountains and plants on the land and fine route lines between ports",
-   "es": "Mapa vertical pintado en colores suaves, con el mar en el centro, montañas y plantas en las tierras y líneas finas de rutas entre puertos",
-   "fr": "Carte verticale aux couleurs douces, la mer au centre, montagnes et plantes sur les terres, fines lignes de routes entre les ports"
+   "pt": "Trecho de um mapa pintado, gasto pelo tempo, com o mar no centro, montanhas e árvores nas terras, nomes chineses em círculos e linhas finas de rotas",
+   "en": "Part of a painted, time-worn map with the sea at the centre, mountains and trees on the land, Chinese names in circles and fine route lines",
+   "es": "Parte de un mapa pintado, gastado por el tiempo, con el mar en el centro, montañas y árboles en las tierras, nombres chinos en círculos y líneas finas de rutas",
+   "fr": "Partie d’une carte peinte, usée par le temps, la mer au centre, montagnes et arbres sur les terres, noms chinois dans des cercles et fines lignes de routes"
   },
   "aviso": "",
   "link": "",
@@ -414,10 +420,10 @@
    "fr": "Quand bien des livres européens se recopiaient encore les bêtes, la cour moghole faisait de l’histoire naturelle devant l’animal vivant. L’empereur donna à Mansur le titre de rareté de l’époque."
   },
   "alt": {
-   "pt": "Pintura de um antílope cinza-azulado de perfil, com barbicha e manchas brancas, dentro de uma moldura decorada",
-   "en": "Painting of a blue-grey antelope in profile, with a tuft on the throat and white markings, inside a decorated border",
-   "es": "Pintura de un antílope gris azulado de perfil, con mechón en la garganta y manchas blancas, dentro de un marco decorado",
-   "fr": "Peinture d’une antilope gris-bleu de profil, touffe à la gorge et taches blanches, dans une bordure décorée"
+   "pt": "Pintura de um antílope cinza-escuro de perfil, com chifres curtos, garganta branca e um tufo de pelo no pescoço, dentro de uma moldura de flores coloridas",
+   "en": "Painting of a dark grey antelope in profile, with short horns, a white throat and a tuft of hair on the neck, inside a border of colourful flowers",
+   "es": "Pintura de un antílope gris oscuro de perfil, con cuernos cortos, garganta blanca y un mechón de pelo en el cuello, dentro de un marco de flores de colores",
+   "fr": "Peinture d’une antilope gris foncé de profil, à cornes courtes, gorge blanche et touffe de poils au cou, dans une bordure de fleurs colorées"
   },
   "aviso": "",
   "link": "",
@@ -486,10 +492,10 @@
    "fr": "Il reste peu de vestiges de dodos, et les savants étudient donc aussi des peintures comme celle-ci. C’est le portrait le plus copié d’un animal que les voyages firent connaître au monde et aidèrent à faire disparaître."
   },
   "alt": {
-   "pt": "Pintura de um dodô grande e cinzento no centro, com araras coloridas, patos e outras aves em volta",
-   "en": "Painting of a large grey dodo at the centre, with colourful macaws, ducks and other birds around it",
-   "es": "Pintura de un dodo grande y gris en el centro, con guacamayos de colores, patos y otras aves alrededor",
-   "fr": "Peinture d’un grand dodo gris au centre, entouré d’aras colorés, de canards et d’autres oiseaux"
+   "pt": "Pintura de um dodô grande e cinzento no centro, com uma arara vermelha à esquerda, uma arara azul e amarela num galho à direita e patos no chão",
+   "en": "Painting of a large grey dodo at the centre, with a red macaw on the left, a blue and yellow macaw on a branch on the right and ducks on the ground",
+   "es": "Pintura de un dodo grande y gris en el centro, con un guacamayo rojo a la izquierda, otro azul y amarillo en una rama a la derecha y patos en el suelo",
+   "fr": "Peinture d’un grand dodo gris au centre, avec un ara rouge à gauche, un ara bleu et jaune sur une branche à droite et des canards au sol"
   },
   "aviso": "",
   "link": "",
@@ -628,10 +634,10 @@
    "fr": "Certaines gravures prêtèrent à Hansken de longues défenses qu’elle n’eut jamais. Rembrandt dessina ce qu’il avait sous les yeux, et la feuille garde la rencontre d’un homme qui voyagea peu et d’un animal qui avait traversé le monde."
   },
   "alt": {
-   "pt": "Desenho a giz preto de um elefante asiático de pé, com a pele cheia de rugas e a tromba enrolada",
-   "en": "Black chalk drawing of a standing Asian elephant with heavily wrinkled skin and curled trunk",
-   "es": "Dibujo a tiza negra de un elefante asiático de pie, con la piel muy arrugada y la trompa enrollada",
-   "fr": "Dessin à la craie noire d’un éléphant d’Asie debout, à la peau très ridée et à la trompe enroulée"
+   "pt": "Desenho a giz preto de um elefante asiático de lado, com a pele cheia de rugas e a tromba dobrada, assinado e datado de 1637",
+   "en": "Black chalk drawing of an Asian elephant seen from the side, with heavily wrinkled skin and folded trunk, signed and dated 1637",
+   "es": "Dibujo a tiza negra de un elefante asiático de lado, con la piel muy arrugada y la trompa doblada, firmado y fechado en 1637",
+   "fr": "Dessin à la craie noire d’un éléphant d’Asie vu de côté, à la peau très ridée et à la trompe repliée, signé et daté de 1637"
   },
   "aviso": "",
   "link": "",
@@ -699,10 +705,10 @@
    "fr": "Les peintres officiels de Nassau montrèrent un Brésil paisible. Le soldat montra d’où venait la richesse : environ 24 000 Africains furent emmenés de force dans la colonie en ces années-là."
   },
   "alt": {
-   "pt": "Aquarela de uma rua larga com sobrados, vista do alto, com grupos de pessoas africanas reunidas no centro e compradores em volta",
-   "en": "Watercolour of a wide street of tall houses, seen from above, with groups of African people gathered in the middle and buyers around them",
-   "es": "Acuarela de una calle ancha con casas altas, vista desde arriba, con grupos de africanos reunidos en el centro y compradores alrededor",
-   "fr": "Aquarelle d’une large rue bordée de hautes maisons, vue d’en haut, avec des groupes d’Africains rassemblés au centre et des acheteurs autour"
+   "pt": "Aquarela de uma rua larga com sobrados, vista do alto: grupos de africanos escravizados, quase sem roupa, sentados e de pé, entre homens europeus de chapéu, dois cavalos e moradores nas sacadas",
+   "en": "Watercolour of a wide street of tall houses, seen from above: groups of enslaved Africans, almost unclothed, sitting and standing, among European men in hats, two horses and residents on balconies",
+   "es": "Acuarela de una calle ancha con casas altas, vista desde arriba: grupos de africanos esclavizados, casi sin ropa, sentados y de pie, entre hombres europeos con sombrero, dos caballos y vecinos en los balcones",
+   "fr": "Aquarelle d’une large rue bordée de hautes maisons, vue d’en haut : des groupes d’Africains réduits en esclavage, presque nus, assis et debout, parmi des Européens en chapeau, deux chevaux et des habitants aux balcons"
   },
   "aviso": {
    "pt": "Mostra a venda de pessoas escravizadas",
@@ -715,7 +721,9 @@
    "https://enciclopedia.itaucultural.org.br/pessoas/1680-zacharias-wagener",
    "https://www.scielo.br/j/anaismp/a/4q5sg6mqVbZXptpQGRMjcTR/?format=html&lang=pt",
    "https://www.mauritshuis.nl/en/what-s-on/always-on-show/welcome-to-the-mauritshuis/history-of-the-building"
-  ]
+  ],
+  "fora": true,
+  "motivo": "esperar o Alberto"
  },
  {
   "id": "capivara-post",
@@ -764,10 +772,10 @@
    "fr": "Le capybara du São Francisco"
   },
   "legenda": {
-   "pt": "Uma capivara pasta ao lado de um cacto, e o rio São Francisco passa largo atrás dela. Na outra margem está o forte Maurício, erguido pelos holandeses em 1637, em Alagoas. Post pintou no Brasil, a serviço de Maurício de Nassau. No século 19 o Louvre registrou a tela como paisagem do Senegal.",
-   "en": "A capybara grazes beside a cactus, with the São Francisco river running wide behind it. On the far bank stands Fort Maurits, built by the Dutch in 1637, in Alagoas. Post was painting in Brazil, in the service of Johan Maurits. In the 19th century the Louvre listed the canvas as a landscape of Senegal.",
-   "es": "Un capibara pasta junto a un cactus, y detrás corre ancho el río São Francisco. En la otra orilla está el fuerte Mauricio, levantado por los holandeses en 1637, en Alagoas. Post pintaba en Brasil, al servicio de Mauricio de Nassau. En el siglo XIX el Louvre registró el cuadro como paisaje de Senegal.",
-   "fr": "Un capybara broute près d’un cactus, et le fleuve São Francisco coule, large, derrière lui. Sur l’autre rive se dresse le fort Maurice, bâti par les Hollandais en 1637, en Alagoas. Post peignait au Brésil, au service de Jean-Maurice de Nassau. Au XIXe siècle, le Louvre l’inventoria comme un paysage du Sénégal."
+   "pt": "Uma capivara para numa pedra à beira do rio São Francisco, perto de um cacto alto. Na outra margem está o forte Maurício, erguido pelos holandeses em 1637, em Alagoas. Post pintou no Brasil, a serviço de Maurício de Nassau. No século 19 o Louvre registrou a tela como paisagem do Senegal.",
+   "en": "A capybara stands on a rock at the edge of the São Francisco river, near a tall cactus. On the far bank stands Fort Maurits, built by the Dutch in 1637, in Alagoas. Post was painting in Brazil, in the service of Johan Maurits. In the 19th century the Louvre listed the canvas as a landscape of Senegal.",
+   "es": "Un capibara se detiene en una piedra a la orilla del río São Francisco, cerca de un cactus alto. En la otra orilla está el fuerte Mauricio, levantado por los holandeses en 1637, en Alagoas. Post pintaba en Brasil, al servicio de Mauricio de Nassau. En el siglo XIX el Louvre registró el cuadro como paisaje de Senegal.",
+   "fr": "Un capybara se tient sur un rocher au bord du fleuve São Francisco, près d’un grand cactus. Sur l’autre rive se dresse le fort Maurice, bâti par les Hollandais en 1637, dans l’Alagoas. Post peignait au Brésil, au service de Jean-Maurice de Nassau. Au XIXe siècle, le Louvre inventoria la toile comme un paysage du Sénégal."
   },
   "importa": {
    "pt": "Post foi com a comitiva para registrar a terra, e aqui deu o primeiro plano a um animal que a Holanda mal conhecia. É uma das poucas telas que ele pintou no Brasil.",
@@ -776,16 +784,24 @@
    "fr": "Post suivit la cour du gouverneur pour décrire le pays, et il donna ici le premier plan à un animal que la Hollande connaissait à peine. C’est l’une des rares toiles qu’il peignit au Brésil."
   },
   "alt": {
-   "pt": "Pintura de um rio largo sob céu claro, com uma capivara e um cacto alto em primeiro plano e um forte na outra margem",
-   "en": "Painting of a wide river under a pale sky, with a capybara and a tall cactus in the foreground and a fort on the far bank",
-   "es": "Pintura de un río ancho bajo un cielo claro, con un capibara y un cactus alto en primer plano y un fuerte en la otra orilla",
-   "fr": "Peinture d’un large fleuve sous un ciel clair, avec un capybara et un grand cactus au premier plan et un fort sur l’autre rive"
+   "pt": "Pintura de um rio largo sob céu nublado, com um cacto alto e uma capivara sobre pedras em primeiro plano e um forte no morro da outra margem",
+   "en": "Painting of a wide river under a cloudy sky, with a tall cactus and a capybara on rocks in the foreground and a fort on the hill across the water",
+   "es": "Pintura de un río ancho bajo un cielo nublado, con un cactus alto y un capibara sobre piedras en primer plano y un fuerte en el cerro de la otra orilla",
+   "fr": "Peinture d’un large fleuve sous un ciel nuageux, avec un grand cactus et un capybara sur des rochers au premier plan et un fort sur la colline d’en face"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://collections.louvre.fr/en/ark:/53355/cl010062029",
    "https://www.rijksmuseum.nl/en/collection/object/Brazilian-Landscape--5564c15a85d5598a7b833e450d1e4dbb"
+  ],
+  "fora": true,
+  "motivo": "licença da foto não confirmada: a foto mostra a moldura e foi feita por um visitante (nota do lote: Sailko, conferir); a página do Commons não abriu. Confirmada a licença e o crédito, volta com o recorte",
+  "recorte": [
+   0.099,
+   0.137,
+   0.812,
+   0.728
   ]
  },
  {
@@ -847,10 +863,10 @@
    "fr": "C’est l’une des premières images européennes des Māori, née d’un mauvais jour. Vue d’un seul côté, elle aida à répandre l’idée d’un peuple agressif, que les historiens discutent aujourd’hui."
   },
   "alt": {
-   "pt": "Desenho antigo com canoas maoris cheias de remadores em primeiro plano e dois navios holandeses na baía",
-   "en": "Old drawing with Māori canoes full of paddlers in the foreground and two Dutch ships in the bay",
-   "es": "Dibujo antiguo con canoas maoríes llenas de remeros en primer plano y dos barcos holandeses en la bahía",
-   "fr": "Dessin ancien avec des pirogues māori pleines de pagayeurs au premier plan et deux navires hollandais dans la baie"
+   "pt": "Desenho a tinta com uma canoa maori cheia de remadores em primeiro plano; ao fundo, dois navios holandeses que atiram, cercados de canoas, e montanhas em volta da baía",
+   "en": "Ink drawing with a Māori canoe full of paddlers in the foreground; behind, two Dutch ships firing, surrounded by canoes, and mountains around the bay",
+   "es": "Dibujo a tinta con una canoa maorí llena de remeros en primer plano; al fondo, dos barcos holandeses que disparan, rodeados de canoas, y montañas alrededor de la bahía",
+   "fr": "Dessin à l’encre avec une pirogue māori pleine de pagayeurs au premier plan ; derrière, deux navires hollandais qui tirent, entourés de pirogues, et des montagnes autour de la baie"
   },
   "aviso": {
    "pt": "Só o lado dos holandeses",
@@ -863,6 +879,12 @@
    "https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans",
    "https://nzhistory.govt.nz/page/early-meetings-between-peoples",
    "https://teara.govt.nz/en/artwork/37092/conflict-in-golden-bay"
+  ],
+  "recorte": [
+   0.005,
+   0.025,
+   0.985,
+   0.955
   ]
  },
  {
@@ -918,16 +940,16 @@
    "fr": "Eckhout vécut sept ans au Brésil hollandais, de 1637 à 1644, dans la suite du gouverneur Jean-Maurice de Nassau. Il peignit des gens, des bêtes et ces fruits énormes, posés devant un ciel nuageux. La toile fait partie d’un groupe de douze natures mortes que Nassau offrit au roi du Danemark en 1654."
   },
   "importa": {
-   "pt": "Para quase todo europeu, abacaxi era notícia de viajante. Eckhout mostrou a fruta inteira e aberta, do jeito que se via no Recife, e a série virou um inventário pintado do que crescia na colônia.",
-   "en": "To almost every European, a pineapple was a traveller’s tale. Eckhout showed the fruit whole and cut open, as it looked in Recife, and the series became a painted inventory of what grew in the colony.",
-   "es": "Para casi todo europeo, la piña era cosa de viajeros. Eckhout mostró la fruta entera y abierta, tal como se veía en Recife, y la serie quedó como un inventario pintado de lo que crecía en la colonia.",
-   "fr": "Pour presque tous les Européens, l’ananas était un récit de voyageur. Eckhout montra le fruit entier et ouvert, comme on le voyait à Recife, et la série devint un inventaire peint de ce qui poussait dans la colonie."
+   "pt": "Para quase todo europeu, abacaxi, caju e maracujá eram notícia de viajante. Eckhout mostrou as frutas inteiras e cortadas, com folha e flor, e a série virou um inventário pintado do que crescia na colônia.",
+   "en": "To almost every European, pineapple, cashew and passion fruit were travellers’ tales. Eckhout showed fruit whole and cut open, with leaf and flower, and the series became a painted inventory of what grew in the colony.",
+   "es": "Para casi todo europeo, piña, marañón y maracuyá eran cosa de viajeros. Eckhout mostró las frutas enteras y cortadas, con hoja y flor, y la serie quedó como inventario pintado de lo que crecía en la colonia.",
+   "fr": "Pour les Européens, ananas, cajou et fruit de la passion étaient des récits de voyageurs. Eckhout montra les fruits entiers et coupés, avec feuille et fleur, et la série devint un inventaire peint de la colonie."
   },
   "alt": {
-   "pt": "Pintura com melancias, abacaxi e outras frutas tropicais sobre uma mureta, diante de um céu nublado",
-   "en": "Painting of watermelons, a pineapple and other tropical fruit on a ledge, against a cloudy sky",
-   "es": "Pintura con sandías, una piña y otras frutas tropicales sobre un muro bajo, ante un cielo nublado",
-   "fr": "Peinture de pastèques, d’un ananas et d’autres fruits tropicaux sur un muret, devant un ciel nuageux"
+   "pt": "Pintura com melancia cortada, abacaxi, cajus, maracujás com a flor e um cesto de laranjas sobre uma mureta, diante de um céu nublado",
+   "en": "Painting of a cut watermelon, a pineapple, cashew apples, passion fruit with its flower and a basket of oranges on a ledge, against a cloudy sky",
+   "es": "Pintura con una sandía cortada, una piña, marañones, maracuyás con su flor y una cesta de naranjas sobre un muro bajo, ante un cielo nublado",
+   "fr": "Peinture d’une pastèque coupée, d’un ananas, de pommes de cajou, de fruits de la passion avec leur fleur et d’un panier d’oranges sur un muret, devant un ciel nuageux"
   },
   "aviso": "",
   "link": "",
@@ -951,10 +973,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "1647",
-   "en": "1647",
-   "es": "1647",
-   "fr": "1647"
+   "pt": "1645, publicado em 1647",
+   "en": "1645, published in 1647",
+   "es": "1645, publicado en 1647",
+   "fr": "1645, publiée en 1647"
   },
   "ano": 1647,
   "seculo": "Século 17",
@@ -984,10 +1006,10 @@
    "fr": "Un atlas pour la Lune"
   },
   "legenda": {
-   "pt": "Hevelius era de Gdansk e passou anos olhando a Lua do telhado de casa. Desenhou à noite o que via no telescópio e publicou, em 1647, um livro inteiro dedicado a ela, a Selenographia. As manchas escuras parecem mares e as claras, terra firme, e por muito tempo se pensou que fossem isso mesmo.",
-   "en": "Hevelius came from Gdansk and spent years watching the Moon from the roof of his house. By night he drew what he saw through the telescope, and in 1647 he published a whole book about it, the Selenographia. The dark patches look like seas and the pale ones like land, and for a long time people took them for that.",
-   "es": "Hevelius era de Gdansk y pasó años mirando la Luna desde el tejado de su casa. De noche dibujó lo que veía en el telescopio y publicó, en 1647, un libro entero dedicado a ella, la Selenographia. Las manchas oscuras parecen mares y las claras, tierra firme, y durante mucho tiempo se creyó que lo eran.",
-   "fr": "Hevelius était de Gdansk et passa des années à regarder la Lune depuis le toit de sa maison. La nuit, il dessina ce qu’il voyait au télescope et publia en 1647 un livre entier sur elle, la Selenographia. Les taches sombres ressemblent à des mers, les claires à des terres, et longtemps on les prit pour telles."
+   "pt": "Hevelius era de Gdansk e passou anos olhando a Lua do telhado de casa. Em 1647 publicou um livro inteiro sobre ela, a Selenographia. Neste mapa ele a tratou como um país: serras, ilhas e mares, com nomes tirados da Terra, como Sicília e Mar Mediterrâneo. Hoje se sabe que ali não há água.",
+   "en": "Hevelius came from Gdansk and spent years watching the Moon from the roof of his house. In 1647 he published a whole book about it, the Selenographia. On this map he treated it like a country: ranges, islands and seas, with names taken from the Earth, such as Sicily and the Mediterranean. We now know there is no sea there.",
+   "es": "Hevelius era de Gdansk y pasó años mirando la Luna desde el tejado de su casa. En 1647 publicó un libro entero sobre ella, la Selenographia. En este mapa la trató como un país: sierras, islas y mares, con nombres tomados de la Tierra, como Sicilia y mar Mediterráneo. Hoy se sabe que allí no hay mares.",
+   "fr": "Hevelius était de Gdansk et passa des années à regarder la Lune depuis le toit de sa maison. En 1647 il publia un livre entier sur elle, la Selenographia. Sur cette carte, il la traita comme un pays : montagnes, îles et mers, aux noms pris à la Terre, comme Sicile et Méditerranée. Il n’y a pourtant pas de mer."
   },
   "importa": {
    "pt": "Galileu mostrou que a Lua tinha relevo. Hevelius fez dela um lugar com mapa, que se podia percorrer com o dedo, mais de três séculos antes de alguém pisar lá.",
@@ -996,16 +1018,18 @@
    "fr": "Galilée montra que la Lune avait un relief. Hevelius en fit un lieu avec sa carte, qu’on pouvait parcourir du doigt, plus de trois siècles avant qu’on y pose le pied."
   },
   "alt": {
-   "pt": "Mapa gravado da Lua cheia, um disco com manchas escuras, áreas claras e muitas crateras",
-   "en": "Engraved map of the full Moon, a disc with dark patches, pale areas and many craters",
-   "es": "Mapa grabado de la Luna llena, un disco con manchas oscuras, zonas claras y muchos cráteres",
-   "fr": "Carte gravée de la pleine Lune, disque aux taches sombres, zones claires et nombreux cratères"
+   "pt": "Mapa gravado da Lua como se fosse um país, com serras, ilhas e mares com nomes em latim, e anjinhos segurando faixas nos cantos",
+   "en": "Engraved map of the Moon drawn like a country, with ranges, islands and seas named in Latin, and cherubs holding banners in the corners",
+   "es": "Mapa grabado de la Luna como si fuera un país, con sierras, islas y mares con nombres en latín, y angelitos con telas en las esquinas",
+   "fr": "Carte gravée de la Lune dessinée comme un pays, avec montagnes, îles et mers nommées en latin, et des angelots tenant des draperies dans les coins"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.lindahall.org/about/news/scientist-of-the-day/johannes-hevelius/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "anjinhos nus de frente nos quatro cantos da prancha; as regras vetam nudez de criança e o recorte cortaria a Lua. Trocar por outra prancha do mesmo livro, ou o Alberto decide"
  },
  {
   "id": "concha-rembrandt",
@@ -1054,7 +1078,7 @@
    "fr": "Le coquillage imprimé à l’envers"
   },
   "legenda": {
-   "pt": "Um cone-marmoreado, concha de mares tropicais, posa sozinho sobre o fundo escuro. Era da coleção de Rembrandt, que juntava curiosidades da natureza como muita gente em Amsterdã. Ao imprimir, a imagem se inverte, e a espiral ficou girando para o lado errado. A assinatura, que ele escreveu ao contrário na chapa, saiu certa.",
+   "pt": "Um cone marmóreo, concha de mares tropicais, posa sozinho sobre o fundo escuro. Era da coleção de Rembrandt, que juntava curiosidades da natureza como muita gente em Amsterdã. Ao imprimir, a imagem se inverte, e a espiral ficou girando para o lado errado. A assinatura, que ele escreveu ao contrário na chapa, saiu certa.",
    "en": "A marbled cone, a shell from tropical seas, poses alone against the dark. It belonged to Rembrandt, who collected natural curiosities as many people did in Amsterdam. Printing reverses an image, so the spiral ended up turning the wrong way. The signature, which he wrote backwards on the plate, came out right.",
    "es": "Un cono marmóreo, caracola de mares tropicales, posa solo sobre el fondo oscuro. Era de la colección de Rembrandt, que reunía curiosidades de la naturaleza como mucha gente en Ámsterdam. Al imprimir, la imagen se invierte, y la espiral quedó girando hacia el lado equivocado. La firma, que grabó al revés en la plancha, salió bien.",
    "fr": "Un cône marbré, coquillage des mers tropicales, pose seul sur un fond sombre. Il appartenait à Rembrandt, qui collectionnait les curiosités naturelles comme beaucoup de gens à Amsterdam. L’impression inverse l’image, et la spirale tourne donc du mauvais côté. La signature, écrite à l’envers sur la plaque, est sortie à l’endroit."
@@ -1066,10 +1090,10 @@
    "fr": "Un si petit coquillage dit jusqu’où allaient les navires de ce siècle. Il vint d’eaux lointaines jusqu’à la table d’un graveur, qui le regarda avec l’attention qu’il donnait à un visage."
   },
   "alt": {
-   "pt": "Gravura de uma concha em forma de cone, com manchas claras sobre fundo preto, deitada numa superfície escura",
-   "en": "Etching of a cone-shaped shell with pale spots on black, lying on a dark surface",
-   "es": "Grabado de una caracola en forma de cono, con manchas claras sobre negro, tendida en una superficie oscura",
-   "fr": "Gravure d’un coquillage en forme de cône, à taches claires sur noir, posé sur une surface sombre"
+   "pt": "Gravura de uma concha em forma de cone, com manchas claras separadas por linhas escuras, deitada diante de um fundo preto",
+   "en": "Etching of a cone-shaped shell with pale spots divided by dark lines, lying in front of a black background",
+   "es": "Grabado de una caracola en forma de cono, con manchas claras separadas por líneas oscuras, tendida ante un fondo negro",
+   "fr": "Gravure d’un coquillage en forme de cône, à taches claires séparées par des lignes sombres, posé devant un fond noir"
   },
   "aviso": "",
   "link": "",
@@ -1136,10 +1160,10 @@
    "fr": "On voit d’habitude l’Europe apprendre au reste du monde à peindre. Ici l’élève est Rembrandt, et les maîtres sont des peintres de la cour moghole dont il ignorait sans doute les noms."
   },
   "alt": {
-   "pt": "Desenho a pena e aguada marrom de um homem de barba e turbante, com traje da corte indiana",
-   "en": "Pen and brown wash drawing of a bearded man in a turban and Indian court dress",
-   "es": "Dibujo a pluma y aguada marrón de un hombre con barba, turbante y traje de la corte india",
-   "fr": "Dessin à la plume et au lavis brun d’un homme barbu, en turban et habit de la cour indienne"
+   "pt": "Desenho a pena e aguada marrom de um homem de barba e turbante com pluma, de pé e de perfil, apoiado numa espada, com um segundo estudo dos sapatos ao lado",
+   "en": "Pen and brown wash drawing of a bearded man in a plumed turban, standing in profile and resting on a sword, with a second study of his shoes beside him",
+   "es": "Dibujo a pluma y aguada marrón de un hombre con barba y turbante con pluma, de pie y de perfil, apoyado en una espada, con un segundo estudio de los zapatos al lado",
+   "fr": "Dessin à la plume et au lavis brun d’un homme barbu au turban à plume, debout de profil, appuyé sur une épée, avec une seconde étude de ses chaussures à côté"
   },
   "aviso": "",
   "link": "",
@@ -1194,10 +1218,10 @@
    "fr": "Par la Volga jusqu’en Perse"
   },
   "legenda": {
-   "pt": "Em 1635 o duque de Holstein, na Alemanha, mandou uma embaixada à Pérsia. O caminho passava por Moscou e descia o Volga inteiro até Astracã, perto do mar Cáspio. Adam Olearius foi junto, anotou a viagem e pôs o rio no papel. A embaixada voltou em 1639, sem resultado.",
-   "en": "In 1635 the Duke of Holstein, in Germany, sent an embassy to Persia. The route went through Moscow and down the whole Volga to Astrakhan, near the Caspian Sea. Adam Olearius went along, kept notes and put the river on paper. The embassy returned in 1639 with nothing to show for it.",
-   "es": "En 1635 el duque de Holstein, en Alemania, envió una embajada a Persia. La ruta pasaba por Moscú y bajaba todo el Volga hasta Astracán, cerca del mar Caspio. Adam Olearius fue con ella, anotó el viaje y puso el río en el papel. La embajada volvió en 1639, sin resultado.",
-   "fr": "En 1635, le duc de Holstein, en Allemagne, envoya une ambassade en Perse. La route passait par Moscou et descendait toute la Volga jusqu’à Astrakhan, près de la mer Caspienne. Adam Olearius en était, prit des notes et coucha le fleuve sur le papier. L’ambassade revint en 1639, sans résultat."
+   "pt": "Em 1635 o duque de Holstein, na Alemanha, mandou uma embaixada à Pérsia. O caminho passava por Moscou e descia o Volga até Astracã, perto do mar Cáspio. Adam Olearius foi junto, anotou a viagem e pôs o rio no papel. A embaixada voltou em 1639, sem resultado.",
+   "en": "In 1635 the Duke of Holstein, in Germany, sent an embassy to Persia. The route went through Moscow and down the Volga to Astrakhan, near the Caspian Sea. Adam Olearius went along, kept notes and put the river on paper. The embassy returned in 1639 with nothing to show for it.",
+   "es": "En 1635 el duque de Holstein, en Alemania, envió una embajada a Persia. La ruta pasaba por Moscú y bajaba por el Volga hasta Astracán, cerca del mar Caspio. Adam Olearius fue con ella, anotó el viaje y puso el río en el papel. La embajada volvió en 1639, sin resultado.",
+   "fr": "En 1635, le duc de Holstein, en Allemagne, envoya une ambassade en Perse. La route passait par Moscou et descendait la Volga jusqu’à Astrakhan, près de la mer Caspienne. Adam Olearius en était, prit des notes et coucha le fleuve sur le papier. L’ambassade revint en 1639, sans résultat."
   },
   "importa": {
    "pt": "O negócio fracassou e o livro ficou. O relato de Olearius saiu em 1647, cresceu em 1656, e deu aos europeus um Volga descrito por alguém que o tinha navegado.",
@@ -1206,15 +1230,21 @@
    "fr": "L’affaire échoua et le livre resta. Le récit d’Olearius parut en 1647, s’étoffa en 1656 et donna aux Européens une Volga décrite par quelqu’un qui l’avait descendue."
   },
   "alt": {
-   "pt": "Mapa antigo impresso com o curso do rio Volga, suas curvas, ilhas e cidades",
-   "en": "Old printed map showing the course of the Volga River, with its bends, islands and towns",
-   "es": "Mapa antiguo impreso con el curso del río Volga, sus curvas, islas y ciudades",
-   "fr": "Carte ancienne imprimée du cours de la Volga, avec ses méandres, ses îles et ses villes"
+   "pt": "Mapa impresso e colorido à mão do rio Volga em dois trechos, com um quadro da foz em Astracã e uma cena de mercadores com camelos no alto",
+   "en": "Printed, hand-coloured map of the Volga River in two sections, with an inset of its mouth at Astrakhan and a scene of merchants with camels at the top",
+   "es": "Mapa impreso y coloreado a mano del río Volga en dos tramos, con un recuadro de la desembocadura en Astracán y una escena de mercaderes con camellos arriba",
+   "fr": "Carte imprimée et coloriée à la main de la Volga en deux tronçons, avec un encadré de son embouchure à Astrakhan et une scène de marchands et de chameaux en haut"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.iranicaonline.org/articles/olearius-adam/"
+  ],
+  "recorte": [
+   0.012,
+   0.012,
+   0.972,
+   0.968
   ]
  },
  {
@@ -1264,27 +1294,34 @@
    "fr": "Les oreilles de Saturne"
   },
   "legenda": {
-   "pt": "Galileu tinha visto Saturno com duas orelhas, que depois sumiram, e ninguém entendia por quê. Neste manuscrito, Huygens desenhou as formas do planeta uma por uma. A resposta dele foi um anel inclinado, que da Terra se vê ora aberto, ora de lado. Ele publicou a explicação em 1659.",
-   "en": "Galileo had seen Saturn with two ears that later vanished, and nobody understood why. In this manuscript Huygens drew the planet’s shapes one by one. His answer was a tilted ring, seen from Earth now open, now edge-on. He published the explanation in 1659.",
-   "es": "Galileo había visto a Saturno con dos orejas que luego desaparecieron, y nadie entendía por qué. En este manuscrito, Huygens dibujó las formas del planeta una por una. Su respuesta fue un anillo inclinado, que desde la Tierra se ve a veces abierto y a veces de canto. Publicó la explicación en 1659.",
-   "fr": "Galilée avait vu Saturne avec deux oreilles, qui disparurent ensuite, et personne ne comprenait pourquoi. Dans ce manuscrit, Huygens dessina une à une les formes de la planète. Sa réponse fut un anneau incliné, vu de la Terre tantôt ouvert, tantôt par la tranche. Il publia l’explication en 1659."
+   "pt": "Galileu tinha visto Saturno com duas orelhas, que depois sumiram, e ninguém entendia por quê. Nesta folha, Huygens copiou à mão os desenhos que o francês Gassendi fez do planeta entre 1633 e 1645, com as datas. A resposta dele foi um anel inclinado, que da Terra se vê ora aberto, ora de lado. Publicou em 1659.",
+   "en": "Galileo had seen Saturn with two ears that later vanished, and nobody understood why. On this sheet Huygens copied by hand the drawings that the Frenchman Gassendi made of the planet between 1633 and 1645, with their dates. His answer was a tilted ring, seen from Earth now open, now edge-on. He published it in 1659.",
+   "es": "Galileo había visto a Saturno con dos orejas que luego desaparecieron, y nadie entendía por qué. En esta hoja, Huygens copió a mano los dibujos que el francés Gassendi hizo del planeta entre 1633 y 1645, con sus fechas. Su respuesta fue un anillo inclinado, que desde la Tierra se ve abierto o de canto. La publicó en 1659.",
+   "fr": "Galilée avait vu Saturne avec deux oreilles, qui disparurent ensuite, et personne ne comprenait pourquoi. Sur cette feuille, Huygens copia les dessins que le Français Gassendi fit de la planète entre 1633 et 1645, avec leurs dates. Sa réponse fut un anneau incliné, vu de la Terre tantôt ouvert, tantôt par la tranche. Il la publia en 1659."
   },
   "importa": {
-   "pt": "Aqui se vê alguém pensando com a pena. Um mistério de mais de quarenta anos se resolveu comparando desenhos, e a sonda que pousou em Titã, em 2005, levou o nome de Huygens.",
-   "en": "Here we watch someone thinking with a pen. A puzzle more than forty years old was solved by comparing drawings, and the probe that landed on Titan in 2005 carried Huygens’s name.",
-   "es": "Aquí se ve a alguien pensando con la pluma. Un misterio de más de cuarenta años se resolvió comparando dibujos, y la sonda que se posó en Titán en 2005 llevaba el nombre de Huygens.",
-   "fr": "On voit ici quelqu’un penser la plume à la main. Une énigme de plus de quarante ans se résolut en comparant des dessins, et la sonde posée sur Titan en 2005 portait le nom de Huygens."
+   "pt": "Aqui se vê alguém pensando com a pena. Um mistério de mais de quarenta anos se resolveu comparando o que outros tinham visto, e a sonda que pousou em Titã, em 2005, levou o nome de Huygens.",
+   "en": "Here we watch someone thinking with a pen. A puzzle more than forty years old was solved by comparing what others had seen, and the probe that landed on Titan in 2005 carried Huygens’s name.",
+   "es": "Aquí se ve a alguien pensando con la pluma. Un misterio de más de cuarenta años se resolvió comparando lo que otros habían visto, y la sonda que se posó en Titán en 2005 llevaba el nombre de Huygens.",
+   "fr": "On voit ici quelqu’un penser la plume à la main. Une énigme de plus de quarante ans se résolut en comparant ce que d’autres avaient vu, et la sonde posée sur Titan en 2005 portait le nom de Huygens."
   },
   "alt": {
-   "pt": "Página de manuscrito com desenhos a tinta do planeta Saturno em formas diferentes",
-   "en": "Manuscript page with ink drawings of the planet Saturn in different shapes",
-   "es": "Página de manuscrito con dibujos a tinta del planeta Saturno en distintas formas",
-   "fr": "Page de manuscrit avec des dessins à l’encre de la planète Saturne sous diverses formes"
+   "pt": "Folha manuscrita com um canto queimado e desenhos de Saturno a tinta: um disco com duas bolinhas, uma elipse, um disco com alças",
+   "en": "Handwritten sheet with one burnt corner and ink drawings of Saturn: a disc with two small balls, an ellipse, a disc with handles",
+   "es": "Hoja manuscrita con una esquina quemada y dibujos de Saturno a tinta: un disco con dos bolitas, una elipse, un disco con asas",
+   "fr": "Feuille manuscrite au coin brûlé avec des dessins de Saturne à l’encre : un disque et deux petites boules, une ellipse, un disque à anses"
   },
   "aviso": "",
   "link": "",
   "fontes": [
-   "https://galileo.ou.edu/exhibits/system-saturn"
+   "https://galileo.ou.edu/exhibits/system-saturn",
+   "https://dbnl.org/tekst/huyg003oeuv15_01/huyg003oeuv15_01_0064.php"
+  ],
+  "recorte": [
+   0.015,
+   0.01,
+   0.97,
+   0.98
   ]
  },
  {
@@ -1346,10 +1383,10 @@
    "fr": "Kircher se trompa sur le détail et posa la bonne question. Il vit dans les volcans les parties d’une même planète et donna à des générations de lecteurs une image de l’intérieur de la Terre à discuter."
   },
   "alt": {
-   "pt": "Gravura colorida da Terra em corte, com um fogo no centro e canais de chamas até vulcões na superfície",
-   "en": "Coloured engraving of the Earth in section, with a fire at the centre and channels of flame reaching volcanoes on the surface",
-   "es": "Grabado coloreado de la Tierra en corte, con un fuego en el centro y canales de llamas hasta los volcanes de la superficie",
-   "fr": "Gravure coloriée de la Terre en coupe, un feu au centre et des canaux de flammes jusqu’aux volcans de la surface"
+   "pt": "Gravura com cores modernas da Terra em corte, com um fogo no centro, canais de água que se ramificam até o mar e cabeças que sopram ventos nos cantos",
+   "en": "Engraving with modern colours of the Earth in section, with a fire at the centre, water channels branching out to the sea and heads blowing winds in the corners",
+   "es": "Grabado con colores modernos de la Tierra en corte, con un fuego en el centro, canales de agua que se ramifican hasta el mar y cabezas que soplan vientos en las esquinas",
+   "fr": "Gravure aux couleurs modernes de la Terre en coupe, un feu au centre, des canaux d’eau ramifiés jusqu’à la mer et des têtes soufflant les vents dans les coins"
   },
   "aviso": {
    "pt": "Imagem inventada, não observada",
@@ -1361,7 +1398,9 @@
   "fontes": [
    "https://vulcan.lindahall.org/2.shtml",
    "https://www.lindahall.org/about/news/scientist-of-the-day/athanasius-kircher/"
-  ]
+  ],
+  "fora": true,
+  "motivo": "o arquivo não é a prancha do fogo: o letreiro diz que é o sistema das águas subterrâneas; as cores são modernas e há marca-d’água apagada de banco de imagens. Trocar por uma digitalização limpa do Pyrophylaciorum"
  },
  {
   "id": "vesuvio-kircher",
@@ -1422,10 +1461,10 @@
    "fr": "Bien avant la volcanologie, un savant quitta sa bibliothèque pour le bord d’un cratère, regarda le feu de près et en revint avec un dessin."
   },
   "alt": {
-   "pt": "Gravura do Vesúvio em corte, com fogo e fumaça saindo da cratera",
-   "en": "Engraving of Vesuvius cut open, with fire and smoke pouring from the crater",
-   "es": "Grabado del Vesubio en corte, con fuego y humo que salen del cráter",
-   "fr": "Gravure du Vésuve en coupe, feu et fumée sortant du cratère"
+   "pt": "Gravura do Vesúvio aberto em corte, com fogo no fundo e três colunas de fumaça saindo da cratera, e embaixo árvores, o povoado de Portici e o mar",
+   "en": "Engraving of Vesuvius cut open, with fire at the bottom and three columns of smoke leaving the crater, and below it trees, the village of Portici and the sea",
+   "es": "Grabado del Vesubio abierto en corte, con fuego en el fondo y tres columnas de humo que salen del cráter, y abajo árboles, el pueblo de Portici y el mar",
+   "fr": "Gravure du Vésuve ouvert en coupe, du feu au fond et trois colonnes de fumée sortant du cratère, avec en bas des arbres, le village de Portici et la mer"
   },
   "aviso": "",
   "link": "",
@@ -1494,16 +1533,22 @@
    "fr": "La tour fut détruite au XIXe siècle. Le livre de Nieuhof répandit son image en Europe et apprit à beaucoup à imaginer la Chine, entre détails justes et ornements."
   },
   "alt": {
-   "pt": "Gravura de um pagode alto de muitos andares, com pátio, prédios baixos e montanhas ao fundo",
-   "en": "Engraving of a tall many-storeyed pagoda, with a courtyard, low buildings and mountains behind",
-   "es": "Grabado de una pagoda alta de muchos pisos, con patio, edificios bajos y montañas al fondo",
-   "fr": "Gravure d’une haute pagode à nombreux étages, avec cour, bâtiments bas et montagnes au fond"
+   "pt": "Gravura de um pagode alto de muitos andares, com sinos nas pontas dos telhados, entre pátios murados cheios de gente miúda e montanhas pontudas ao fundo",
+   "en": "Engraving of a tall many-storeyed pagoda with bells on the roof tips, among walled courtyards full of tiny people, with sharp mountains behind",
+   "es": "Grabado de una pagoda alta de muchos pisos, con campanas en las puntas de los tejados, entre patios amurallados llenos de gente diminuta y montañas puntiagudas al fondo",
+   "fr": "Gravure d’une haute pagode à nombreux étages, des cloches au bout des toits, entre des cours murées pleines de petits personnages et des montagnes pointues au fond"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.rijksmuseum.nl/en/collection/object/Trading-posts-of-the-Dutch-East-India-Company-VOC--3d3aefe49fae4f8a28626787b5f0ec9e",
    "https://www.britishmuseum.org/collection/object/P_1855-0512-222"
+  ],
+  "recorte": [
+   0.03,
+   0.13,
+   0.942,
+   0.83
   ]
  },
  {
@@ -1529,15 +1574,15 @@
   "seculo": "Século 17",
   "epoca": "s17",
   "regiao": "americas",
-  "tema": "lugares",
+  "tema": "navios",
   "tecnica": "aquarela",
   "artista": "johannes-vingboons",
   "povo": "",
   "lugar": {
-   "pt": "Foz do rio Paraíba, Brasil",
-   "en": "Mouth of the Paraíba River, Brazil",
-   "es": "Desembocadura del río Paraíba, Brasil",
-   "fr": "Embouchure du Paraíba, Brésil"
+   "pt": "Rio Paraíba e João Pessoa, Brasil",
+   "en": "Paraíba River and João Pessoa, Brazil",
+   "es": "Río Paraíba y João Pessoa, Brasil",
+   "fr": "Fleuve Paraíba et João Pessoa, Brésil"
   },
   "acervo": {
    "pt": "Nationaal Archief, Haia",
@@ -1547,16 +1592,16 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "A Paraíba vista de cima",
-   "en": "Paraíba seen from above",
-   "es": "Paraíba vista desde arriba",
-   "fr": "Le Paraíba vu d’en haut"
+   "pt": "A Paraíba vista do rio",
+   "en": "Paraíba seen from the river",
+   "es": "Paraíba vista desde el río",
+   "fr": "La Paraíba vue du fleuve"
   },
   "legenda": {
-   "pt": "Os holandeses tomaram a Paraíba em 1634 e deram à cidade o nome de Frederikstad. É a João Pessoa de hoje. A região tinha muitos engenhos de açúcar, e três fortes guardavam a boca do rio. Vingboons pintou esta aquarela em Amsterdã, cerca de trinta anos depois da conquista.",
-   "en": "The Dutch took Paraíba in 1634 and named its town Frederikstad. It is today’s João Pessoa. The region had many sugar mills, and three forts guarded the mouth of the river. Vingboons painted this watercolour in Amsterdam, some thirty years after the conquest.",
-   "es": "Los holandeses tomaron Paraíba en 1634 y llamaron a la ciudad Frederikstad. Es la actual João Pessoa. La región tenía muchos ingenios de azúcar, y tres fuertes guardaban la boca del río. Vingboons pintó esta acuarela en Ámsterdam, unos treinta años después de la conquista.",
-   "fr": "Les Hollandais prirent le Paraíba en 1634 et donnèrent à la ville le nom de Frederikstad. C’est João Pessoa aujourd’hui. La région comptait beaucoup de moulins à sucre, et trois forts gardaient l’embouchure. Vingboons peignit cette aquarelle à Amsterdam, une trentaine d’années après la conquête."
+   "pt": "Os holandeses tomaram a Paraíba em 1634 e deram à cidade o nome de Frederikstad. É a João Pessoa de hoje. As letras na paisagem mostram a cidade no alto, o convento de São Francisco, o forte e o armazém junto ao rio. Vingboons pintou a vista em Amsterdã, cerca de trinta anos depois da conquista.",
+   "en": "The Dutch took Paraíba in 1634 and named its town Frederikstad. It is today’s João Pessoa. Letters in the landscape point out the town on the hill, the convent of Saint Francis, the fort and the warehouse by the river. Vingboons painted the view in Amsterdam, some thirty years after the conquest.",
+   "es": "Los holandeses tomaron Paraíba en 1634 y llamaron a la ciudad Frederikstad. Es la actual João Pessoa. Las letras del paisaje señalan la ciudad en lo alto, el convento de San Francisco, el fuerte y el almacén junto al río. Vingboons pintó la vista en Ámsterdam, unos treinta años después de la conquista.",
+   "fr": "Les Hollandais prirent la Paraíba en 1634 et donnèrent à la ville le nom de Frederikstad. C’est João Pessoa aujourd’hui. Des lettres dans le paysage signalent la ville sur la hauteur, le couvent Saint-François, le fort et l’entrepôt au bord du fleuve. Vingboons peignit la vue à Amsterdam, une trentaine d’années après la conquête."
   },
   "importa": {
    "pt": "Por mais de trinta anos Vingboons fez mapas para os navios holandeses. Suas vistas juntavam o que os outros traziam do mar, e por elas quem ficava em Amsterdã conhecia portos do Brasil.",
@@ -1565,16 +1610,17 @@
    "fr": "Pendant plus de trente ans, Vingboons fit des cartes pour les navires hollandais. Ses vues réunissaient ce que d’autres rapportaient de la mer, et ceux qui restaient à Amsterdam découvraient par elles les ports du Brésil."
   },
   "alt": {
-   "pt": "Aquarela da foz do rio Paraíba, com a costa, o rio e as fortificações",
-   "en": "Watercolour of the mouth of the Paraíba River, with the coast, the river and the forts",
-   "es": "Acuarela de la desembocadura del río Paraíba, con la costa, el río y los fuertes",
-   "fr": "Aquarelle de l’embouchure du Paraíba, avec la côte, le fleuve et les forts"
+   "pt": "Aquarela de um rio largo com navios e barcos a vela, uma palmeira à direita e, na outra margem, uma cidade baixa entre a mata",
+   "en": "Watercolour of a wide river with ships and sailing boats, a palm tree on the right and, on the far bank, a low town among the woods",
+   "es": "Acuarela de un río ancho con navíos y barcos de vela, una palmera a la derecha y, en la otra orilla, una ciudad baja entre el bosque",
+   "fr": "Aquarelle d’un large fleuve avec navires et voiliers, un palmier à droite et, sur l’autre rive, une ville basse au milieu des bois"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.atlasofmutualheritage.nl/page/7380/joao-pessoa",
-   "https://hdl.loc.gov/loc.gmd/g3300.lh000029"
+   "https://hdl.loc.gov/loc.gmd/g3300.lh000029",
+   "https://www.atlasofmutualheritage.nl/page/7381/view-of-paraiba"
   ]
  },
  {
@@ -1630,16 +1676,16 @@
    "fr": "Deux jésuites, Johann Grueber et Albert Dorville, quittèrent Pékin en avril 1661 pour gagner l’Inde par voie de terre. En route ils s’arrêtèrent à Lhassa, où Grueber dessina le palais du dalaï-lama, encore en chantier. Dorville mourut à Agra, épuisé. Un graveur qui n’avait jamais vu le Tibet fit cette version."
   },
   "importa": {
-   "pt": "Por muito tempo, quem na Europa quis imaginar Lhasa teve só esta folha. Ela resume 214 dias de travessia pelo Himalaia, pagos com a vida de um dos dois.",
-   "en": "For a long time, anyone in Europe who wanted to picture Lhasa had this sheet. It sums up 214 days of travel across the Himalaya, paid for with the life of one of the two men.",
-   "es": "Durante mucho tiempo, quien en Europa quiso imaginar Lhasa tuvo esta hoja. Resume 214 días de travesía por el Himalaya, pagados con la vida de uno de los dos.",
-   "fr": "Longtemps, qui voulait en Europe imaginer Lhassa n’eut que cette feuille. Elle résume 214 jours de traversée par l’Himalaya, payés de la vie de l’un des deux hommes."
+   "pt": "Por muito tempo, quem na Europa quis imaginar Lhasa recorreu a esta folha. Por trás dela há 214 dias de estrada entre Pequim e Agra, por cima do Himalaia, pagos com a vida de um dos dois.",
+   "en": "For a long time, Europeans who wanted to picture Lhasa turned to this sheet. Behind it lie 214 days on the road from Beijing to Agra, over the Himalaya, which cost one of the two his life.",
+   "es": "Durante mucho tiempo, quien en Europa quiso imaginar Lhasa recurrió a esta hoja. Detrás de ella hay 214 días de camino entre Pekín y Agra, por encima del Himalaya, pagados con la vida de uno de los dos.",
+   "fr": "Longtemps, qui voulait en Europe imaginer Lhassa se tourna vers cette feuille. Derrière elle, il y a 214 jours de route entre Pékin et Agra, par-dessus l’Himalaya, payés de la vie de l’un des deux hommes."
   },
   "alt": {
-   "pt": "Gravura de um palácio fortificado no alto de um morro, com pessoas e animais no caminho embaixo",
-   "en": "Engraving of a fortified palace on top of a hill, with people and animals on the road below",
-   "es": "Grabado de un palacio fortificado en lo alto de un cerro, con personas y animales en el camino de abajo",
-   "fr": "Gravure d’un palais fortifié au sommet d’une colline, avec des gens et des bêtes sur le chemin en contrebas"
+   "pt": "Gravura de um palácio fortificado no alto de um morro rochoso, com gente a pé e a cavalo e uma carruagem no caminho embaixo",
+   "en": "Engraving of a fortified palace on top of a rocky hill, with people on foot and on horseback and a carriage on the road below",
+   "es": "Grabado de un palacio fortificado en lo alto de un cerro rocoso, con gente a pie y a caballo y un carruaje en el camino de abajo",
+   "fr": "Gravure d’un palais fortifié au sommet d’une colline rocheuse, avec des gens à pied et à cheval et une voiture sur le chemin en contrebas"
   },
   "aviso": "",
   "link": "",
@@ -1647,6 +1693,12 @@
    "https://exhibitions.library.maastrichtuniversity.nl/?p=14512",
    "https://dsr.nii.ac.jp/toyobunko/VII-1-62/V-3/page/0024.html.en",
    "https://www.catholic.com/encyclopedia/johann-grueber"
+  ],
+  "recorte": [
+   0.035,
+   0.03,
+   0.945,
+   0.94
   ]
  },
  {
@@ -1708,10 +1760,10 @@
    "fr": "Elle montrait aux lecteurs de 1668 une grande capitale africaine, avec une cour et un palais. Les historiens lisent le texte avec prudence et l’image avec plus de prudence encore, car le graveur en imagina une bonne part."
   },
   "alt": {
-   "pt": "Gravura de um cortejo real com um rei a cavalo, músicos e felinos, diante de uma cidade murada com torres",
-   "en": "Engraving of a royal procession with a king on horseback, musicians and big cats, in front of a walled city with towers",
-   "es": "Grabado de un cortejo real con un rey a caballo, músicos y felinos, ante una ciudad amurallada con torres",
-   "fr": "Gravure d’un cortège royal avec un roi à cheval, des musiciens et des fauves, devant une ville fortifiée à tours"
+   "pt": "Gravura de um cortejo com um rei a cavalo, músicos, felinos presos por correntes e guerreiros com lanças, diante de um palácio com torres de pássaros no topo",
+   "en": "Engraving of a procession with a king on horseback, musicians, big cats on chains and warriors with spears, in front of a palace whose towers are topped with birds",
+   "es": "Grabado de un cortejo con un rey a caballo, músicos, felinos con cadenas y guerreros con lanzas, ante un palacio con torres rematadas por pájaros",
+   "fr": "Gravure d’un cortège avec un roi à cheval, des musiciens, des fauves enchaînés et des guerriers à lances, devant un palais aux tours surmontées d’oiseaux"
   },
   "aviso": {
    "pt": "Feito de relatos, por quem não esteve lá",
@@ -1784,10 +1836,10 @@
    "fr": "Les Anglais ne restèrent pas longtemps à Tanger. Les vues de Hollar, dessinées sur place, sont un rare portrait de la ville en ces années-là et montrent un artiste au travail comme reporter de voyage."
   },
   "alt": {
-   "pt": "Gravura da parte interna de Tânger, com casas e fortificações espalhadas pelo terreno em declive",
-   "en": "Etching of the inner part of Tangier, with houses and fortifications spread over sloping ground",
-   "es": "Grabado de la parte interior de Tánger, con casas y fortificaciones repartidas por el terreno en pendiente",
-   "fr": "Gravure de l’intérieur de Tanger, avec maisons et fortifications réparties sur un terrain en pente"
+   "pt": "Gravura de Tânger vista de dentro, com casas de telhado bem juntas, cavalos numa rua e, no alto do morro, a muralha e o castelo",
+   "en": "Etching of Tangier seen from inside, with tiled houses close together, horses in a street and, on top of the hill, the wall and the castle",
+   "es": "Grabado de Tánger vista desde dentro, con casas de tejado muy juntas, caballos en una calle y, en lo alto del cerro, la muralla y el castillo",
+   "fr": "Gravure de Tanger vue de l’intérieur, avec des maisons à toit de tuiles serrées, des chevaux dans une rue et, en haut de la colline, le rempart et le château"
   },
   "aviso": "",
   "link": "",
@@ -1843,10 +1895,10 @@
    "fr": "L’homme qui voyageait sur la carte"
   },
   "legenda": {
-   "pt": "Com o compasso na mão, ele acaba de medir uma distância e levanta os olhos para a janela. Na parede há uma carta das costas da Europa, e o globo sobre o armário mostra o oceano Índico, caminho dos navios holandeses. O roupão veio do Japão. Vermeer assinou a tela em 1669.",
-   "en": "Compass in hand, he has just measured a distance and looks up towards the window. On the wall hangs a chart of the coasts of Europe, and the globe on the cupboard shows the Indian Ocean, the route of Dutch ships. His robe came from Japan. Vermeer dated the canvas 1669.",
-   "es": "Con el compás en la mano, acaba de medir una distancia y levanta la vista hacia la ventana. En la pared hay una carta de las costas de Europa, y el globo sobre el armario muestra el océano Índico, ruta de los barcos holandeses. La bata vino de Japón. Vermeer fechó el cuadro en 1669.",
-   "fr": "Compas en main, il vient de mesurer une distance et lève les yeux vers la fenêtre. Au mur, une carte des côtes de l’Europe ; sur l’armoire, un globe montre l’océan Indien, route des navires hollandais. Sa robe vient du Japon. Vermeer data la toile de 1669."
+   "pt": "Com o compasso na mão, ele acaba de medir uma distância e levanta os olhos para a janela. Na parede há uma carta das costas da Europa, e o globo sobre o armário mostra o oceano Índico, caminho dos navios holandeses. O roupão veio do Japão. A tela traz a data de 1669.",
+   "en": "Compass in hand, he has just measured a distance and looks up towards the window. On the wall hangs a chart of the coasts of Europe, and the globe on the cupboard shows the Indian Ocean, the route of Dutch ships. His robe came from Japan. The canvas bears the date 1669.",
+   "es": "Con el compás en la mano, acaba de medir una distancia y levanta la vista hacia la ventana. En la pared hay una carta de las costas de Europa, y el globo sobre el armario muestra el océano Índico, ruta de los barcos holandeses. La bata vino de Japón. El cuadro lleva la fecha de 1669.",
+   "fr": "Compas en main, il vient de mesurer une distance et lève les yeux vers la fenêtre. Au mur, une carte des côtes de l’Europe ; sur l’armoire, un globe montre l’océan Indien, route des navires hollandais. Sa robe vient du Japon. La toile porte la date de 1669."
   },
   "importa": {
    "pt": "Toda viagem longa daquele século dependia de alguém que ficava em terra, juntando relatos e corrigindo mapas. Esta tela dá rosto a esse trabalho, feito com mapas, livros e um compasso.",
@@ -1926,10 +1978,10 @@
    "fr": "Naraï aimait l’astronomie et accueillait les jésuites mathématiciens venus de France. Quelques semaines après l’éclipse, un coup d’État le renversa, et la plupart des missionnaires furent expulsés. L’aquarelle garde les derniers jours de cette conversation sur le ciel."
   },
   "alt": {
-   "pt": "Aquarela de uma corte asiática com o rei e missionários observando um eclipse do Sol",
-   "en": "Watercolour of an Asian court with the king and missionaries watching an eclipse of the Sun",
-   "es": "Acuarela de una corte asiática con el rey y misioneros que observan un eclipse de Sol",
-   "fr": "Aquarelle d’une cour asiatique où le roi et des missionnaires observent une éclipse de Soleil"
+   "pt": "Aquarela com o rei do Sião numa janela, jesuítas de preto sentados em roda, cortesãos curvados até o chão e uma luneta que projeta o Sol meio coberto",
+   "en": "Watercolour with the king of Siam at a window, Jesuits in black seated in a circle, courtiers bowing to the ground and a telescope projecting the half-covered Sun",
+   "es": "Acuarela con el rey de Siam en una ventana, jesuitas de negro sentados en corro, cortesanos inclinados hasta el suelo y un telescopio que proyecta el Sol medio cubierto",
+   "fr": "Aquarelle avec le roi de Siam à une fenêtre, des jésuites en noir assis en cercle, des courtisans prosternés et une lunette qui projette le Soleil à demi couvert"
   },
   "aviso": {
    "pt": "Cena provavelmente imaginada",
@@ -1942,7 +1994,9 @@
    "http://old.narit.or.th/en/index.php/public-outreach/articles-for-public/357-solar-eclipses-in-siam-thailand",
    "https://thesiamsociety.org/knowledge-hub/research/233?lang=en",
    "https://research.usq.edu.au/item/q7725/showcasing-seventeenth-century-jesuit-astronomy-in-asia-the-lead-up-to-the-first-scientific-observations-of-a-solar-eclipse-carried-out-in-siam"
-  ]
+  ],
+  "fora": true,
+  "motivo": "licença da foto não confirmada: a página do Commons não abriu e a busca não achou prova. Se for mesmo CC BY-SA 4.0, com crédito a Françoise Foliot, volta como está"
  },
  {
   "id": "baleeiros-storck",
@@ -2003,16 +2057,22 @@
    "fr": "L’Arctique entra dans la vie des villes par la lumière des lampes. Ce tableau montre jusqu’où les marins allaient la chercher, et ce qu’était le travail en canot, dans la glace, près d’un animal énorme."
   },
   "alt": {
-   "pt": "Pintura de veleiros holandeses entre blocos de gelo, com botes caçando baleias e montanhas nevadas ao fundo",
-   "en": "Painting of Dutch sailing ships among ice floes, with boats hunting whales and snowy mountains behind",
-   "es": "Pintura de veleros holandeses entre bloques de hielo, con botes que cazan ballenas y montañas nevadas al fondo",
-   "fr": "Peinture de voiliers hollandais entre les glaces, avec des canots chassant la baleine et des montagnes enneigées au fond"
+   "pt": "Pintura de uma baleia grande e escura na água, com um bote de arpoadores ao lado, um navio holandês atrás e montanhas nevadas com cabanas na praia",
+   "en": "Painting of a large dark whale in the water, with a boat of harpooners beside it, a Dutch ship behind and snowy mountains with huts on the shore",
+   "es": "Pintura de una ballena grande y oscura en el agua, con un bote de arponeros al lado, un barco holandés detrás y montañas nevadas con cabañas en la playa",
+   "fr": "Peinture d’une grande baleine sombre dans l’eau, avec un canot de harponneurs à côté, un navire hollandais derrière et des montagnes enneigées avec des cabanes sur le rivage"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.jeanmoust.com/categories/maritime-subjects/unidentified-dutch-painter-middle-17th-century-whalers-2025/item-5886486",
    "https://www.rijksmuseum.nl/en/collection/SK-A-4102"
+  ],
+  "recorte": [
+   0.012,
+   0.02,
+   0.98,
+   0.953
   ]
  },
  {
@@ -2074,87 +2134,21 @@
    "fr": "Il montre la Méditerranée du côté ottoman, avec des ports décrits par un marin qui les connaissait. Qu’on l’ait encore copié au XVIIe siècle en dit long sur le respect qu’inspirait ce livre."
   },
   "alt": {
-   "pt": "Mapa manuscrito colorido de Constantinopla, com a cidade, as mesquitas e a água em volta",
-   "en": "Coloured manuscript map of Constantinople, with the city, its mosques and the water around it",
-   "es": "Mapa manuscrito coloreado de Constantinopla, con la ciudad, las mezquitas y el agua alrededor",
-   "fr": "Carte manuscrite en couleurs de Constantinople, avec la ville, ses mosquées et l’eau tout autour"
+   "pt": "Mapa manuscrito de Constantinopla, com milhares de casinhas a tinta dos dois lados da água, ilhas de contorno colorido e uma rosa dos ventos no centro",
+   "en": "Manuscript map of Constantinople, with thousands of tiny houses in ink on both sides of the water, islands outlined in colour and a compass rose at the centre",
+   "es": "Mapa manuscrito de Constantinopla, con miles de casitas a tinta a ambos lados del agua, islas de contorno coloreado y una rosa de los vientos en el centro",
+   "fr": "Carte manuscrite de Constantinople, avec des milliers de petites maisons à l’encre des deux côtés de l’eau, des îles au contour coloré et une rose des vents au centre"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://art.thewalters.org/detail/19195/book-on-navigation/"
-  ]
- },
- {
-  "id": "mangazeia-witsen",
-  "arquivo": "Witsen - Nova Mangazeia.jpg",
-  "w": 3047,
-  "h": 2580,
-  "pagina": "https://commons.wikimedia.org/wiki/File:Witsen_-_Nova_Mangazeia.jpg",
-  "autor": {
-   "pt": "No livro de Nicolaas Witsen, gravador desconhecido",
-   "en": "In Nicolaas Witsen’s book, engraver unknown",
-   "es": "En el libro de Nicolaas Witsen, grabador desconocido",
-   "fr": "Dans le livre de Nicolaas Witsen, graveur inconnu"
-  },
-  "foto": "",
-  "data": {
-   "pt": "fim do século 17",
-   "en": "late 17th century",
-   "es": "finales del siglo XVII",
-   "fr": "fin du XVIIe siècle"
-  },
-  "ano": 1692,
-  "seculo": "Século 17",
-  "epoca": "s17",
-  "regiao": "artico",
-  "tema": "lugares",
-  "tecnica": "gravura",
-  "artista": "nicolaas-witsen",
-  "povo": "",
-  "lugar": {
-   "pt": "Nova Mangazeia, depois Turukhansk, Sibéria, Rússia",
-   "en": "New Mangazeya, later Turukhansk, Siberia, Russia",
-   "es": "Nueva Mangazeya, luego Turujansk, Siberia, Rusia",
-   "fr": "Nouvelle Mangazeïa, puis Touroukhansk, Sibérie, Russie"
-  },
-  "acervo": {
-   "pt": "Livro Noord en Oost Tartarye, Amsterdã",
-   "en": "Book Noord en Oost Tartarye, Amsterdam",
-   "es": "Libro Noord en Oost Tartarye, Ámsterdam",
-   "fr": "Livre Noord en Oost Tartarye, Amsterdam"
-  },
-  "licenca": "Domínio público",
-  "titulo": {
-   "pt": "A cidade das peles no fim do mundo",
-   "en": "The fur town at the end of the world",
-   "es": "La ciudad de las pieles en el fin del mundo",
-   "fr": "La ville des fourrures au bout du monde"
-  },
-  "legenda": {
-   "pt": "Mangazeia enriqueceu no norte da Sibéria vendendo zibelina e marfim de morsa. Em 1619 o czar proibiu o caminho pelo mar gelado, com medo dos estrangeiros, e a cidade definhou. O povo se mudou para uma nova Mangazeia, no rio Ienissei, que é a desta gravura. Witsen a publicou em Amsterdã.",
-   "en": "Mangazeya grew rich in northern Siberia selling sable and walrus ivory. In 1619 the tsar banned the route through the frozen sea, fearing foreigners, and the town withered. Its people moved to a new Mangazeya on the Yenisei river, the one in this print. Witsen published it in Amsterdam.",
-   "es": "Mangazeya se enriqueció en el norte de Siberia vendiendo marta cibelina y marfil de morsa. En 1619 el zar prohibió la ruta por el mar helado, por miedo a los extranjeros, y la ciudad decayó. Su gente se mudó a una nueva Mangazeya, en el río Yeniséi, la de este grabado. Witsen la publicó en Ámsterdam.",
-   "fr": "Mangazeïa s’enrichit au nord de la Sibérie en vendant zibeline et ivoire de morse. En 1619 le tsar interdit la route de la mer glacée, par crainte des étrangers, et la ville dépérit. Ses habitants gagnèrent une nouvelle Mangazeïa, sur l’Ienisseï, celle de cette gravure. Witsen la publia à Amsterdam."
-  },
-  "importa": {
-   "pt": "A primeira Mangazeia ficou tão esquecida que virou lenda, e só escavações do século 20 a trouxeram de volta. O livro de Witsen foi uma das janelas da Europa para o norte da Ásia.",
-   "en": "The first Mangazeya was so forgotten that it became a legend, until 20th-century digs brought it back. Witsen’s book was one of Europe’s windows onto northern Asia.",
-   "es": "La primera Mangazeya quedó tan olvidada que se volvió leyenda, hasta que unas excavaciones del siglo XX la trajeron de vuelta. El libro de Witsen fue una de las ventanas de Europa al norte de Asia.",
-   "fr": "La première Mangazeïa fut si bien oubliée qu’elle devint légende, jusqu’aux fouilles du XXe siècle. Le livre de Witsen fut l’une des fenêtres de l’Europe sur le nord de l’Asie."
-  },
-  "alt": {
-   "pt": "Gravura de uma pequena cidade de madeira cercada por paliçada, com torres e igrejas, à beira de um rio",
-   "en": "Engraving of a small wooden town within a palisade, with towers and churches, beside a river",
-   "es": "Grabado de una pequeña ciudad de madera rodeada por una empalizada, con torres e iglesias, junto a un río",
-   "fr": "Gravure d’une petite ville de bois entourée d’une palissade, avec tours et églises, au bord d’un fleuve"
-  },
-  "aviso": "",
-  "link": "",
-  "fontes": [
-   "https://informahealthcare.com/doi/abs/10.1080/10889377709388630",
-   "https://tourism.arctic-russia.ru/en/articles/gold-boiling-mangazeya/",
-   "https://www.gw2ru.com/history/891-why-did-mangazeya-disappear"
+  ],
+  "recorte": [
+   0.045,
+   0.083,
+   0.872,
+   0.852
   ]
  },
  {
@@ -2216,15 +2210,21 @@
    "fr": "Qui a pagayé au pied d’une grande paroi connaît cette sensation d’être petit. Shitao peignit le souvenir d’un voyage, avec la montagne à la taille qu’elle avait en lui."
   },
   "alt": {
-   "pt": "Pintura a tinta e cores leves de um barco com uma pessoa, sob uma montanha enorme que se inclina sobre a água",
-   "en": "Painting in ink and light colours of a boat with one person beneath a huge mountain leaning over the water",
-   "es": "Pintura a tinta y colores suaves de una barca con una persona, bajo una montaña enorme que se inclina sobre el agua",
-   "fr": "Peinture à l’encre et couleurs légères d’une barque avec une personne, sous une énorme montagne penchée sur l’eau"
+   "pt": "Pintura a tinta e cores leves de uma pessoa de pé num barco pequeno, sob uma montanha enorme e inclinada, com um poema em chinês no alto",
+   "en": "Painting in ink and light colours of a person standing in a small boat beneath a huge leaning mountain, with a poem in Chinese at the top",
+   "es": "Pintura a tinta y colores suaves de una persona de pie en una barca pequeña, bajo una montaña enorme e inclinada, con un poema en chino arriba",
+   "fr": "Peinture à l’encre et couleurs légères d’une personne debout dans une petite barque, sous une énorme montagne penchée, avec un poème en chinois en haut"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.clevelandart.org/art/1966.31.8"
+  ],
+  "recorte": [
+   0.023,
+   0.022,
+   0.84,
+   0.953
   ]
  },
  {
@@ -2241,10 +2241,10 @@
   },
   "foto": "Wellcome Collection",
   "data": {
-   "pt": "1695, observação de 1683",
-   "en": "1695, observed in 1683",
-   "es": "1695, observación de 1683",
-   "fr": "1695, observation de 1683"
+   "pt": "1695, observação de 1692",
+   "en": "1695, observed in 1692",
+   "es": "1695, observación de 1692",
+   "fr": "1695, observation de 1692"
   },
   "ano": 1695,
   "seculo": "Século 17",
@@ -2274,28 +2274,29 @@
    "fr": "Petites bêtes grattées sur une dent"
   },
   "legenda": {
-   "pt": "Um morador de Delft, sem diploma, raspou a crosta branca entre os próprios dentes e pôs no microscópio que ele mesmo fez. Viu coisas vivas se mexendo. Como desenhava mal, contratou um desenhista. Em 1683 contou tudo por carta à Royal Society, em Londres. Os riscos e bolinhas da gravura são bactérias.",
-   "en": "A man from Delft with no degree scraped the white matter from between his own teeth and put it under a microscope he had made himself. He saw living things moving. As he drew poorly, he hired a draughtsman. In 1683 he reported it all by letter to the Royal Society in London. The dashes and dots are bacteria.",
-   "es": "Un vecino de Delft, sin título, raspó la costra blanca de entre sus propios dientes y la puso en un microscopio hecho por él. Vio cosas vivas que se movían. Como dibujaba mal, contrató a un dibujante. En 1683 lo contó todo por carta a la Royal Society, en Londres. Las rayas y puntos son bacterias.",
-   "fr": "Un habitant de Delft, sans diplôme, gratta la matière blanche entre ses propres dents et la mit sous un microscope de sa fabrication. Il vit des choses vivantes bouger. Dessinant mal, il engagea un dessinateur. En 1683 il raconta tout par lettre à la Royal Society, à Londres. Les traits et les points sont des bactéries."
+   "pt": "Procure as figuras A, B, C e D, embaixo à direita: os risquinhos são bactérias. Leeuwenhoek, morador de Delft, sem diploma, as tirou de entre os próprios molares em 1692 e olhou com lente sua. Estavam no fundo da boca, onde, segundo ele, o café quente não chegava. O resto da prancha é o estudo de uma enguia.",
+   "en": "Look for figures A to D at lower right: the little strokes are bacteria. Leeuwenhoek, a Delft man with no degree, took them from between his own molars in 1692 and used a lens he had made. They lived at the back, where, he said, hot coffee did not reach. The rest of the plate studies an eel.",
+   "es": "Busque las figuras A a D, abajo a la derecha: las rayitas son bacterias. Leeuwenhoek, un vecino de Delft sin título, las sacó de entre sus propias muelas en 1692 y las miró con una lente suya. Estaban al fondo de la boca, donde, según él, no llegaba el café caliente. El resto de la lámina estudia una anguila.",
+   "fr": "Cherchez les figures A à D, en bas à droite : les petits traits sont des bactéries. Leeuwenhoek, un habitant de Delft sans diplôme, les prit entre ses propres molaires en 1692 et les regarda avec une lentille de sa fabrication. Elles vivaient au fond, où, disait-il, le café chaud n’arrivait pas. Le reste de la planche étudie une anguille."
   },
   "importa": {
-   "pt": "O microscópio abriu um mundo que cabia dentro da boca. Esta é a primeira descrição de bactérias que ninguém contesta, feita quase dois séculos antes de se saber que elas causam doenças.",
-   "en": "The microscope opened a world that fitted inside the mouth. This is the first undisputed description of bacteria, made almost two centuries before anyone knew they could cause disease.",
-   "es": "El microscopio abrió un mundo que cabía en la boca. Es la primera descripción de bacterias que nadie discute, hecha casi dos siglos antes de saberse que causan enfermedades.",
-   "fr": "Le microscope ouvrit un monde qui tenait dans la bouche. C’est la première description incontestée de bactéries, près de deux siècles avant qu’on sache qu’elles causent des maladies."
+   "pt": "O microscópio abriu um mundo que cabia dentro da boca. Numa carta de 1683 ele fez a primeira descrição de bactérias que ninguém contesta; aqui, nove anos depois, voltou aos mesmos dentes para conferir.",
+   "en": "The microscope opened a world that fitted inside the mouth. In a letter of 1683 he gave the first undisputed description of bacteria; here, nine years later, he went back to the same teeth to check.",
+   "es": "El microscopio abrió un mundo que cabía en la boca. En una carta de 1683 hizo la primera descripción de bacterias que nadie discute; aquí, nueve años después, volvió a los mismos dientes para comprobar.",
+   "fr": "Le microscope ouvrit un monde qui tenait dans la bouche. Dans une lettre de 1683, il donna la première description incontestée de bactéries ; ici, neuf ans plus tard, il revint aux mêmes dents pour vérifier."
   },
   "alt": {
-   "pt": "Gravura com pequenas formas soltas no papel: bastões, pontos, fios curvos e uma linha pontilhada que mostra o movimento",
-   "en": "Engraving with small shapes scattered on the paper: rods, dots, curved threads and a dotted line showing movement",
-   "es": "Grabado con pequeñas formas sueltas en el papel: bastones, puntos, hilos curvos y una línea de puntos que muestra el movimiento",
-   "fr": "Gravure de petites formes éparses : bâtonnets, points, fils courbes et une ligne pointillée qui montre le mouvement"
+   "pt": "Prancha gravada com várias figuras numeradas: um verme com ganchos, partes de uma enguia, uma seringa de vidro e, embaixo à direita, risquinhos marcados A, B, C e D",
+   "en": "Engraved plate with several numbered figures: a worm with hooks, parts of an eel, a glass syringe and, at lower right, little strokes marked A, B, C and D",
+   "es": "Lámina grabada con varias figuras numeradas: un gusano con ganchos, partes de una anguila, una jeringa de vidrio y, abajo a la derecha, rayitas marcadas A, B, C y D",
+   "fr": "Planche gravée avec plusieurs figures numérotées : un ver à crochets, des parties d’anguille, une seringue de verre et, en bas à droite, de petits traits marqués A, B, C et D"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
-   "https://royalsocietypublishing.org/doi/10.1098/rstb.2013.0376"
+   "https://royalsocietypublishing.org/doi/10.1098/rstb.2013.0376",
+   "https://dbnl.org/tekst/leeu027alle09_01/leeu027alle09_01_0005.php"
   ]
  },
  {
@@ -2345,10 +2346,10 @@
    "fr": "Amic, nika : le castor et la loutre"
   },
   "legenda": {
-   "pt": "O jesuíta Louis Nicolas passou onze anos na Nova França e aprendeu algonquino. Andou do lago Superior até Sept-Îles, no golfo do São Lourenço. Nesta página estão a lontra, o castor e a foca, com nomes que ouviu lá. Desenhou de volta à França, de memória e com a ajuda de gravuras.",
-   "en": "The Jesuit Louis Nicolas spent eleven years in New France and learned Algonquin. He travelled from Lake Superior to Sept-Îles, on the Gulf of Saint Lawrence. This page has the otter, the beaver and the seal, with names he heard there. He drew them back in France, from memory and with the help of prints.",
-   "es": "El jesuita Louis Nicolas pasó once años en la Nueva Francia y aprendió algonquino. Anduvo del lago Superior hasta Sept-Îles, en el golfo de San Lorenzo. En esta página están la nutria, el castor y la foca, con nombres que oyó allí. Los dibujó de vuelta en Francia, de memoria y con ayuda de grabados.",
-   "fr": "Le jésuite Louis Nicolas passa onze ans en Nouvelle-France et apprit l’algonquin. Il alla du lac Supérieur à Sept-Îles, sur le golfe du Saint-Laurent. On voit ici la loutre, le castor et le phoque, avec des noms entendus sur place. Il les dessina de retour en France, de mémoire et à l’aide de gravures."
+   "pt": "O jesuíta Louis Nicolas passou onze anos na Nova França e aprendeu algonquino. Andou do lago Superior até Sept-Îles, no golfo do São Lourenço. No alto da página estão a lontra, nika, e o castor, amic, com os nomes que ouviu lá; embaixo, duas focas. Desenhou de volta à França, de memória e com a ajuda de gravuras.",
+   "en": "The Jesuit Louis Nicolas spent eleven years in New France and learned Algonquin. He travelled from Lake Superior to Sept-Îles, on the Gulf of Saint Lawrence. At the top of the page are the otter, nika, and the beaver, amic, with the names he heard there; below, two seals. He drew them back in France, from memory and from prints.",
+   "es": "El jesuita Louis Nicolas pasó once años en la Nueva Francia y aprendió algonquino. Anduvo del lago Superior hasta Sept-Îles, en el golfo de San Lorenzo. Arriba en la página están la nutria, nika, y el castor, amic, con los nombres que oyó allí; abajo, dos focas. Los dibujó de vuelta en Francia, de memoria y con ayuda de grabados.",
+   "fr": "Le jésuite Louis Nicolas passa onze ans en Nouvelle-France et apprit l’algonquin. Il alla du lac Supérieur à Sept-Îles, sur le golfe du Saint-Laurent. En haut de la page, la loutre, nika, et le castor, amic, avec les noms entendus sur place ; en bas, deux phoques. Il les dessina de retour en France, de mémoire et à l’aide de gravures."
   },
   "importa": {
    "pt": "A ordem não quis publicar o trabalho dele, e Nicolas a deixou em 1678. Os desenhos sobraram e guardam bichos do Canadá ao lado dos nomes que os algonquinos lhes davam.",
@@ -2357,15 +2358,21 @@
    "fr": "Son ordre refusa de publier son travail, et Nicolas le quitta en 1678. Les dessins sont restés, et gardent les bêtes du Canada à côté des noms que leur donnaient les Algonquins."
   },
   "alt": {
-   "pt": "Página de manuscrito com desenhos a tinta de lontra, castor, foca e outros animais, com os nomes escritos ao lado",
-   "en": "Manuscript page with ink drawings of an otter, a beaver, a seal and other animals, with names written beside them",
-   "es": "Página de manuscrito con dibujos a tinta de nutria, castor, foca y otros animales, con los nombres escritos al lado",
-   "fr": "Page de manuscrit avec des dessins à l’encre d’une loutre, d’un castor, d’un phoque et d’autres animaux, leurs noms écrits à côté"
+   "pt": "Página de manuscrito com desenhos a tinta e aguada azul: uma lontra comendo um peixe, um castor de dentes grandes e duas focas pintadas, com os nomes ao lado",
+   "en": "Manuscript page with drawings in ink and blue wash: an otter eating a fish, a beaver with big teeth and two spotted seals, with their names beside them",
+   "es": "Página de manuscrito con dibujos a tinta y aguada azul: una nutria que come un pez, un castor de dientes grandes y dos focas moteadas, con los nombres al lado",
+   "fr": "Page de manuscrit avec des dessins à l’encre et au lavis bleu : une loutre mangeant un poisson, un castor aux grandes dents et deux phoques tachetés, leurs noms à côté"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.aci-iac.ca/art-books/louis-nicolas/biography/"
+  ],
+  "recorte": [
+   0,
+   0,
+   0.972,
+   1
   ]
  },
  {
@@ -2415,28 +2422,34 @@
    "fr": "La Sibérie racontée par ses rivières"
   },
   "legenda": {
-   "pt": "Remezov vivia em Tobolsk, na Sibéria. Era arquiteto e pintava ícones. Em 1696 veio a ordem do czar Pedro para mapear aquela terra enorme. Ele seguiu os rios, que eram as estradas dali, e foi pondo ao longo deles matas, minas, bichos e caminhos. Este é o Selenga, que corre para o lago Baikal.",
-   "en": "Remezov lived in Tobolsk, in Siberia. He was an architect and painted icons. In 1696 came Tsar Peter’s order to map that vast land. He followed the rivers, which were its roads, and set down along them forests, mines, animals and routes. This is the Selenga, which flows into Lake Baikal.",
-   "es": "Remezov vivía en Tobolsk, en Siberia. Era arquitecto y pintaba iconos. En 1696 llegó la orden del zar Pedro de levantar mapas de aquella tierra enorme. Siguió los ríos, que eran sus caminos, y fue poniendo a lo largo de ellos bosques, minas, animales y rutas. Este es el Selenga, que corre hacia el lago Baikal.",
-   "fr": "Remezov vivait à Tobolsk, en Sibérie. Il était architecte et peignait des icônes. En 1696 vint l’ordre du tsar Pierre de cartographier cette terre immense. Il suivit les rivières, qui en étaient les routes, et y plaça forêts, mines, bêtes et chemins. Voici la Selenga, qui se jette dans le lac Baïkal."
+   "pt": "Remezov vivia em Tobolsk, na Sibéria. Era arquiteto e pintava ícones. Em 1696 veio a ordem do czar Pedro para mapear aquela terra enorme. Ele seguiu os rios, que eram as estradas dali. Este é o Selenga, que corre para o lago Baikal, com os afluentes, os fortes, as tendas em vermelho e os caminhos pontilhados.",
+   "en": "Remezov lived in Tobolsk, in Siberia. He was an architect and painted icons. In 1696 came Tsar Peter’s order to map that vast land. He followed the rivers, which were its roads. This is the Selenga, which flows into Lake Baikal, with its tributaries, the forts, the tents in red and the dotted trails.",
+   "es": "Remezov vivía en Tobolsk, en Siberia. Era arquitecto y pintaba iconos. En 1696 llegó la orden del zar Pedro de levantar mapas de aquella tierra enorme. Siguió los ríos, que eran sus caminos. Este es el Selenga, que corre hacia el lago Baikal, con los afluentes, los fuertes, las tiendas en rojo y las rutas punteadas.",
+   "fr": "Remezov vivait à Tobolsk, en Sibérie. Il était architecte et peignait des icônes. En 1696 vint l’ordre du tsar Pierre de cartographier cette terre immense. Il suivit les rivières, qui en étaient les routes. Voici la Selenga, qui se jette dans le lac Baïkal, avec ses affluents, les forts, les tentes en rouge et les pistes en pointillé."
   },
   "importa": {
-   "pt": "Um homem que vivia na Sibéria a desenhou por dentro, do jeito de quem viaja de barco. Em vez de paralelos e meridianos, o livro dele tem cotovelos de rio, afluentes e lugares onde parar.",
-   "en": "A man who lived in Siberia drew it from the inside, as someone who travels by boat. In place of parallels and meridians, his book has river bends, tributaries and places to stop.",
-   "es": "Un hombre que vivía en Siberia la dibujó por dentro, como quien viaja en barco. En lugar de paralelos y meridianos, su libro tiene recodos de río, afluentes y lugares donde parar.",
-   "fr": "Un homme qui vivait en Sibérie la dessina de l’intérieur, comme quelqu’un qui voyage en bateau. À la place des parallèles et des méridiens, son livre a des coudes de rivière, des affluents et des lieux où s’arrêter."
+   "pt": "Um homem que vivia na Sibéria a desenhou por dentro, do jeito de quem viaja de barco. O rio atravessa a folha de ponta a ponta, e tudo o mais, afluente, forte ou acampamento, se acha a partir dele.",
+   "en": "A man who lived in Siberia drew it from the inside, as someone who travels by boat. The river crosses the sheet from end to end, and everything else, tributary, fort or camp, is found by starting from it.",
+   "es": "Un hombre que vivía en Siberia la dibujó por dentro, como quien viaja en barco. El río cruza la hoja de punta a punta, y todo lo demás, afluente, fuerte o campamento, se encuentra a partir de él.",
+   "fr": "Un homme qui vivait en Sibérie la dessina de l’intérieur, comme quelqu’un qui voyage en bateau. La rivière traverse la feuille de bout en bout, et tout le reste, affluent, fort ou campement, se trouve à partir d’elle."
   },
   "alt": {
-   "pt": "Mapa manuscrito colorido com o rio Selenga e seus afluentes, com anotações em russo antigo",
-   "en": "Coloured manuscript map of the Selenga River and its tributaries, with notes in old Russian",
-   "es": "Mapa manuscrito coloreado del río Selenga y sus afluentes, con notas en ruso antiguo",
-   "fr": "Carte manuscrite en couleurs de la Selenga et de ses affluents, avec des notes en russe ancien"
+   "pt": "Mapa manuscrito num livro, com o rio Selenga em azul-escuro cruzando a página, muitos afluentes, lagos, tendas em vermelho e nomes em russo antigo",
+   "en": "Manuscript map in a book, with the Selenga River in dark blue crossing the page, many tributaries, lakes, tents in red and names in old Russian",
+   "es": "Mapa manuscrito en un libro, con el río Selenga en azul oscuro que cruza la página, muchos afluentes, lagos, tiendas en rojo y nombres en ruso antiguo",
+   "fr": "Carte manuscrite dans un livre, avec la Selenga en bleu foncé traversant la page, de nombreux affluents, des lacs, des tentes en rouge et des noms en russe ancien"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://imperiia.scalar.fas.harvard.edu/imperiia/the-chorographic-sketchbook",
    "https://daviscenter.fas.harvard.edu/insights/siberia-through-17th-century-eyes"
+  ],
+  "recorte": [
+   0.03,
+   0.025,
+   0.935,
+   0.91
   ]
  },
  {
@@ -2453,10 +2466,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "por volta de 1697",
-   "en": "c. 1697",
-   "es": "hacia 1697",
-   "fr": "vers 1697"
+   "pt": "1697",
+   "en": "1697",
+   "es": "1697",
+   "fr": "1697"
   },
   "ano": 1697,
   "seculo": "Século 17",
@@ -2488,7 +2501,7 @@
   "legenda": {
    "pt": "Em 1694 o Ridderschap van Holland sumiu depois do cabo da Boa Esperança, com 325 pessoas. Willem de Vlamingh foi procurá-lo na costa da Austrália, com três navios. Não achou ninguém, mas percorreu o litoral em janeiro e fevereiro de 1697. O mapa traz a ilha Rottnest num quadro e a ilha de Dirk Hartog no centro.",
    "en": "In 1694 the Ridderschap van Holland vanished after the Cape of Good Hope with 325 people. Willem de Vlamingh went to look for it on the coast of Australia, with three ships. He found no one, but followed the shore in January and February 1697. The map shows Rottnest in an inset and Dirk Hartog Island in the centre.",
-   "es": "En 1694 el Ridderschap van Holland desapareció tras el cabo de Buena Esperanza con 325 personas. Willem de Vlamingh fue a buscarlo a la costa de Australia, con tres barcos. No halló a nadie, pero recorrió el litoral en enero y febrero de 1697. En el mapa, Rottnest en un recuadro y la isla de Dirk Hartog al centro.",
+   "es": "En 1694 el Ridderschap van Holland desapareció tras el cabo de Buena Esperanza con 325 personas. Willem de Vlamingh fue a buscarlo a la costa de Australia, con tres barcos. No halló a nadie, pero recorrió el litoral en enero y febrero de 1697. El mapa trae Rottnest en un recuadro y la isla de Dirk Hartog al centro.",
    "fr": "En 1694, le Ridderschap van Holland disparut après le cap de Bonne-Espérance avec 325 personnes. Willem de Vlamingh alla le chercher sur la côte de l’Australie, avec trois navires. Il ne trouva personne, mais suivit le rivage en janvier et février 1697. La carte montre Rottnest dans un encadré et l’île Dirk Hartog au centre."
   },
   "importa": {
@@ -2498,10 +2511,10 @@
    "fr": "Une recherche de naufragés laissa la côte ouest de l’Australie dessinée. Au même voyage, ils trouvèrent l’assiette d’étain que Hartog y avait clouée en 1616, et virent des cygnes noirs."
   },
   "alt": {
-   "pt": "Mapa manuscrito comprido da costa oeste da Austrália, com ilhas e um quadro menor no alto à esquerda",
-   "en": "Long manuscript chart of the west coast of Australia, with islands and a smaller inset at top left",
-   "es": "Mapa manuscrito alargado de la costa oeste de Australia, con islas y un recuadro arriba a la izquierda",
-   "fr": "Longue carte manuscrite de la côte ouest de l’Australie, avec des îles et un encadré en haut à gauche"
+   "pt": "Mapa manuscrito comprido da costa oeste da Austrália, deitada, com navios, uma faixa com o nome Terra do Sul em holandês e a ilha Rottnest num quadro à esquerda",
+   "en": "Long manuscript chart of the west coast of Australia, laid on its side, with ships, a banner reading South Land in Dutch and Rottnest Island in an inset on the left",
+   "es": "Mapa manuscrito alargado de la costa oeste de Australia, tumbada, con barcos, una cinta con el nombre Tierra del Sur en holandés y la isla Rottnest en un recuadro a la izquierda",
+   "fr": "Longue carte manuscrite de la côte ouest de l’Australie, couchée, avec des navires, une banderole portant Terre du Sud en néerlandais et l’île Rottnest dans un encadré à gauche"
   },
   "aviso": "",
   "link": "",
@@ -2509,6 +2522,12 @@
    "https://www.atlasofmutualheritage.nl/en/id/8061",
    "https://www.atlasofmutualheritage.nl/page/11316/the-voyage-of-willem-de-vlamingh-to-the-south-land",
    "https://museum.wa.gov.au/explore/dirk-hartog/voc-united-dutch-east-india-company/"
+  ],
+  "recorte": [
+   0.017,
+   0.015,
+   0.966,
+   0.965
   ]
  },
  {
@@ -2570,10 +2589,10 @@
    "fr": "Un rouleau se lit en marchant, un tronçon après l’autre, comme la route elle-même. Le voyage eut lieu en février, mais Wang Hui remplaça l’hiver par le bleu et le vert, couleurs d’un royaume en paix."
   },
   "alt": {
-   "pt": "Trecho de rolo de seda pintado, com montanhas em azul e verde e pequenas figuras no caminho",
-   "en": "Section of a painted silk scroll with mountains in blue and green and tiny figures on the road",
-   "es": "Tramo de un rollo de seda pintado, con montañas en azul y verde y figuras diminutas en el camino",
-   "fr": "Passage d’un rouleau de soie peint, avec des montagnes bleues et vertes et de minuscules figures sur la route"
+   "pt": "Trecho de rolo de seda pintado, com montanhas esverdeadas, um rio, cavaleiros numa trilha à beira do penhasco e uma aldeia à direita",
+   "en": "Section of a painted silk scroll with greenish mountains, a river, riders on a cliffside trail and a village on the right",
+   "es": "Tramo de un rollo de seda pintado, con montañas verdosas, un río, jinetes en un sendero junto al precipicio y una aldea a la derecha",
+   "fr": "Passage d’un rouleau de soie peint, avec des montagnes verdâtres, une rivière, des cavaliers sur un sentier à flanc de falaise et un village à droite"
   },
   "aviso": "",
   "link": "",
@@ -2748,7 +2767,7 @@
   "seculo": "Século 18",
   "epoca": "s18",
   "regiao": "oriente",
-  "tema": "lugares",
+  "tema": "gente",
   "tecnica": "gravura",
   "artista": "cornelis-de-bruijn",
   "povo": "",
@@ -2772,10 +2791,10 @@
    "fr": "Onze semaines dans les ruines de Persépolis"
   },
   "legenda": {
-   "pt": "De Bruijn chegou a Persépolis em 8 de novembro de 1704 e ficou até 23 de janeiro. Desenhou as colunas da Apadana, a sala de audiências dos reis persas, onde cegonhas faziam ninho. Como outros visitantes, gravou o nome numa porta de pedra. Hoje restam 13 colunas em pé.",
-   "en": "De Bruijn reached Persepolis on 8 November 1704 and stayed until 23 January. He drew the columns of the Apadana, the audience hall of the Persian kings, where storks made their nests. Like other visitors, he carved his name on a stone gate. Today 13 columns are still standing.",
-   "es": "De Bruijn llegó a Persépolis el 8 de noviembre de 1704 y se quedó hasta el 23 de enero. Dibujó las columnas de la Apadana, la sala de audiencias de los reyes persas, donde anidaban cigüeñas. Como otros visitantes, grabó su nombre en una puerta de piedra. Hoy quedan 13 columnas en pie.",
-   "fr": "De Bruijn arriva à Persépolis le 8 novembre 1704 et resta jusqu’au 23 janvier. Il dessina les colonnes de l’Apadana, la salle d’audience des rois perses, où nichaient des cigognes. Comme d’autres visiteurs, il grava son nom sur une porte de pierre. Il reste aujourd’hui 13 colonnes debout."
+   "pt": "De Bruijn passou onze semanas em Persépolis, de novembro de 1704 a janeiro de 1705. Este é um relevo da escadaria da Apadana, a sala de audiências: um funcionário leva pela mão o chefe de um povo do império, e os outros trazem tigelas, braceletes, cavalos e um carro. Hoje costumam ser identificados como lídios, da atual Turquia.",
+   "en": "De Bruijn spent eleven weeks in Persepolis, from November 1704 to January 1705. This is a relief from the stairway of the Apadana, the audience hall: an official leads by the hand the chief of one of the empire’s peoples, and the others bring bowls, bracelets, horses and a chariot. They are usually identified today as Lydians, from present-day Turkey.",
+   "es": "De Bruijn pasó once semanas en Persépolis, entre 1704 y 1705. Este es un relieve de la escalinata de la Apadana, la sala de audiencias: un funcionario lleva de la mano al jefe de un pueblo del imperio, y los demás traen cuencos, brazaletes, caballos y un carro. Se les suele identificar como lidios, de la actual Turquía.",
+   "fr": "De Bruijn passa onze semaines à Persépolis, de novembre 1704 à janvier 1705. Voici un relief de l’escalier de l’Apadana, la salle d’audience : un officier mène par la main le chef d’un peuple de l’empire, et les autres apportent des bols, des bracelets, des chevaux et un char. On y voit d’ordinaire des Lydiens, de l’actuelle Turquie."
   },
   "importa": {
    "pt": "Ele teve paciência para olhar pedra por pedra, coisa que os viajantes apressados não faziam. Seus desenhos deram à Europa uma imagem confiável de Persépolis, bem antes da fotografia.",
@@ -2784,10 +2803,10 @@
    "fr": "Il eut la patience de regarder pierre par pierre, ce que les voyageurs pressés ne faisaient pas. Ses dessins donnèrent à l’Europe une image fiable de Persépolis, bien avant la photographie."
   },
   "alt": {
-   "pt": "Gravura larga das ruínas de Persépolis, com colunas altas e soltas numa planície e montanhas ao fundo",
-   "en": "Wide engraving of the ruins of Persepolis, with tall isolated columns on a plain and mountains behind",
-   "es": "Grabado ancho de las ruinas de Persépolis, con columnas altas y aisladas en una llanura y montañas al fondo",
-   "fr": "Large gravure des ruines de Persépolis, avec de hautes colonnes isolées dans une plaine et des montagnes au fond"
+   "pt": "Gravura de um relevo persa com uma fila de homens de perfil: o primeiro, de chapéu alto, conduz os outros, que levam tigelas, um bracelete, cavalos e um carro de duas rodas",
+   "en": "Engraving of a Persian relief with a row of men in profile: the first, in a tall hat, leads the others, who bring bowls, a bracelet, horses and a two-wheeled chariot",
+   "es": "Grabado de un relieve persa con una fila de hombres de perfil: el primero, de sombrero alto, guía a los demás, que llevan cuencos, un brazalete, caballos y un carro de dos ruedas",
+   "fr": "Gravure d’un relief perse avec une file d’hommes de profil : le premier, à haute coiffe, conduit les autres, qui portent des bols, un bracelet, des chevaux et un char à deux roues"
   },
   "aviso": "",
   "link": "",
@@ -2795,7 +2814,15 @@
    "https://www.livius.org/articles/person/bruijn/bruijn-10/",
    "https://www.livius.org/articles/person/bruijn/bruijn-13/",
    "https://www.iranicaonline.org/articles/de-bruin/",
-   "https://www.livius.org/articles/place/persepolis/persepolis-photos/persepolis-apadana"
+   "https://www.livius.org/articles/place/persepolis/persepolis-photos/persepolis-apadana",
+   "https://www.cabinet.ox.ac.uk/node/5844",
+   "https://doi.org/10.46535/ca.30.1.03"
+  ],
+  "recorte": [
+   0.055,
+   0.013,
+   0.856,
+   0.937
   ]
  },
  {
@@ -2847,7 +2874,7 @@
   "legenda": {
    "pt": "Num galho de goiabeira, uma caranguejeira come um beija-flor, formigas atacam uma barata e aranhas tecem. Merian tinha 52 anos quando foi ao Suriname, em 1699, para ver os bichos vivos. As formigas que fazem ponte com o corpo existem. Que a aranha cace aves é discutido até hoje.",
    "en": "On a guava branch a tarantula eats a hummingbird, ants attack a cockroach and spiders spin. Merian was 52 when she went to Suriname in 1699 to see the animals alive. The ants that build bridges with their bodies are real. Whether the spider hunts birds is still debated.",
-   "es": "En una rama de guayabo, una tarántula come un colibrí, unas hormigas atacan una cucaracha y unas arañas tejen. Merian tenía 52 años cuando fue a Surinam, en 1699, para ver a los animales vivos. Las hormigas que hacen puentes con el cuerpo existen. Que la araña cace aves se discute todavía.",
+   "es": "En una rama de guayabo, una tarántula se come un colibrí, unas hormigas atacan una cucaracha y unas arañas tejen. Merian tenía 52 años cuando fue a Surinam, en 1699, para ver a los animales vivos. Las hormigas que hacen puentes con el cuerpo existen. Que la araña cace aves se discute todavía.",
    "fr": "Sur une branche de goyavier, une mygale mange un colibri, des fourmis attaquent un cafard et des araignées tissent. Merian avait 52 ans quand elle partit au Suriname, en 1699, voir les bêtes vivantes. Les fourmis qui font des ponts de leur corps existent. Que l’araignée chasse des oiseaux se discute encore."
   },
   "importa": {
@@ -2857,10 +2884,10 @@
    "fr": "La scène marqua tant qu’elle se cache dans le nom de ces araignées, Avicularia, de petit oiseau. Elle montra aussi la nature comme un tissu de relations : qui mange, qui est mangé, et sur quelle plante."
   },
   "alt": {
-   "pt": "Gravura de um galho de goiabeira com aranhas grandes, formigas, uma barata e uma aranha peluda sobre um beija-flor",
-   "en": "Engraving of a guava branch with large spiders, ants, a cockroach and a hairy spider on top of a hummingbird",
-   "es": "Grabado de una rama de guayabo con arañas grandes, hormigas, una cucaracha y una araña peluda sobre un colibrí",
-   "fr": "Gravure d’une branche de goyavier avec de grandes araignées, des fourmis, un cafard et une araignée velue sur un colibri"
+   "pt": "Gravura colorida de uma goiabeira com duas caranguejeiras pretas, uma delas sobre um beija-flor caído ao lado do ninho, formigas em cadeia, uma barata e teias com aranhas menores",
+   "en": "Coloured engraving of a guava tree with two black tarantulas, one of them on a fallen hummingbird beside its nest, a chain of ants, a cockroach and webs with smaller spiders",
+   "es": "Grabado coloreado de un guayabo con dos tarántulas negras, una de ellas sobre un colibrí caído junto a su nido, hormigas en cadena, una cucaracha y telas con arañas más pequeñas",
+   "fr": "Gravure coloriée d’un goyavier avec deux mygales noires, dont une sur un colibri tombé près de son nid, une chaîne de fourmis, un cafard et des toiles avec des araignées plus petites"
   },
   "aviso": "",
   "link": "",
@@ -2868,6 +2895,12 @@
    "https://www.nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html",
    "https://www.rct.uk/collection/exhibitions/amazing-rare-things/the-queens-gallery-buckingham-palace/branch-of-guava-tree-with-army-ants-pink-toe-tarantulas-huntsman-spiders-and-ruby-topaz-hummingbird",
    "https://www.getty.edu/news/maria-sibylla-merian-trailblazing-artist-scientist-of-the-seventeenth-century/"
+  ],
+  "recorte": [
+   0.008,
+   0.085,
+   0.965,
+   0.835
   ]
  },
  {
@@ -2912,15 +2945,15 @@
   "licenca": "Domínio público",
   "titulo": {
    "pt": "A sereia que guinchava como rato",
-   "en": "The mermaid that squeaked like a mouse",
-   "es": "La sirena que chillaba como un ratón",
-   "fr": "La sirène qui couinait comme une souris"
+   "en": "The mermaid that squeaked like a rat",
+   "es": "La sirena que chillaba como una rata",
+   "fr": "La sirène qui couinait comme un rat"
   },
   "legenda": {
-   "pt": "Fallours serviu à Companhia holandesa das Índias em Ambon, onde desenhava os peixes coloridos dos recifes. No meio deles pôs esta sereia. Disse que a pegaram perto da ilha Buru, que viveu quatro dias e sete horas numa tina e que guinchava como um rato. Louis Renard publicou tudo em Amsterdã.",
-   "en": "Fallours served the Dutch East India Company on Ambon, where he drew the bright fish of the reefs. Among them he put this mermaid. He said she was caught near the island of Buru, lived four days and seven hours in a tub, and squeaked like a mouse. Louis Renard published it all in Amsterdam.",
-   "es": "Fallours sirvió a la Compañía holandesa de las Indias en Ambon, donde dibujaba los peces de colores de los arrecifes. Entre ellos puso esta sirena. Dijo que la pescaron cerca de la isla Buru, que vivió cuatro días y siete horas en una tina y que chillaba como un ratón. Louis Renard lo publicó todo en Ámsterdam.",
-   "fr": "Fallours servit la Compagnie hollandaise des Indes à Ambon, où il dessinait les poissons colorés des récifs. Parmi eux, il glissa cette sirène. Il la dit prise près de l’île de Buru, vivante quatre jours et sept heures dans une cuve, et couinant comme une souris. Louis Renard publia le tout à Amsterdam."
+   "pt": "Fallours serviu à Companhia holandesa das Índias em Ambon, onde desenhava os peixes coloridos dos recifes. No meio deles pôs esta sereia. O texto ao lado diz que ela veio da ilha Buru, viveu quatro dias numa tina de água na casa dele e soltava gritinhos de rato. Louis Renard publicou a história em Amsterdã.",
+   "en": "Fallours served the Dutch East India Company on Ambon, where he drew the bright fish of the reefs. Among them he put this mermaid. The text beside her says she came from the island of Buru, lived four days in a tub at his house and gave little cries like a rat. Louis Renard published the story in Amsterdam.",
+   "es": "Fallours sirvió a la Compañía holandesa de las Indias en Ambon, donde dibujaba los peces de colores de los arrecifes. Entre ellos puso esta sirena. El texto de al lado dice que vino de la isla Buru, vivió cuatro días en una tina de agua en su casa y daba grititos de rata. Louis Renard publicó la historia en Ámsterdam.",
+   "fr": "Fallours servit la Compagnie hollandaise des Indes à Ambon, où il dessinait les poissons colorés des récifs. Parmi eux, il glissa cette sirène. Le texte à côté la dit venue de l’île de Buru, vivante quatre jours dans une cuve d’eau chez lui, et poussant de petits cris de rat. Louis Renard publia l’histoire à Amsterdam."
   },
   "importa": {
    "pt": "Peixe de verdade e bicho inventado saíram no mesmo livro, com a mesma cara séria. Lembra que relato de viagem também se confere, ontem e hoje.",
@@ -2929,10 +2962,10 @@
    "fr": "De vrais poissons et une créature inventée parurent dans le même livre, avec le même sérieux. Cela rappelle que les récits de voyage se vérifient, hier comme aujourd’hui."
   },
   "alt": {
-   "pt": "Aquarela de uma sereia deitada, com corpo de mulher e cauda comprida de peixe",
-   "en": "Watercolour of a mermaid lying down, with a woman’s body and a long fish tail",
-   "es": "Acuarela de una sirena tendida, con cuerpo de mujer y larga cola de pez",
-   "fr": "Aquarelle d’une sirène allongée, au corps de femme et à longue queue de poisson"
+   "pt": "Aquarela de uma sereia de cabelo cacheado e peito nu, com nadadeiras na cintura e uma cauda muito comprida de peixe, ao lado de um texto em francês",
+   "en": "Watercolour of a mermaid with curly hair and bare chest, fins at her waist and a very long fish tail, beside a text in French",
+   "es": "Acuarela de una sirena de pelo rizado y pecho desnudo, con aletas en la cintura y una cola de pez muy larga, junto a un texto en francés",
+   "fr": "Aquarelle d’une sirène aux cheveux bouclés et à la poitrine nue, des nageoires à la taille et une très longue queue de poisson, à côté d’un texte en français"
   },
   "aviso": {
    "pt": "Animal inventado",
@@ -2944,6 +2977,79 @@
   "fontes": [
    "https://collections.sea.museum/objects/44896/mermaid",
    "https://www.uu.nl/en/special-collections/the-treasury/early-and-rare-prints/natuurlyke-historie-by-renard"
+  ]
+ },
+ {
+  "id": "mangazeia-witsen",
+  "arquivo": "Witsen - Nova Mangazeia.jpg",
+  "w": 3047,
+  "h": 2580,
+  "pagina": "https://commons.wikimedia.org/wiki/File:Witsen_-_Nova_Mangazeia.jpg",
+  "autor": {
+   "pt": "Gravador desconhecido, para o livro de Nicolaas Witsen",
+   "en": "Unknown engraver, for Nicolaas Witsen’s book",
+   "es": "Grabador desconocido, para el libro de Nicolaas Witsen",
+   "fr": "Graveur inconnu, pour le livre de Nicolaas Witsen"
+  },
+  "foto": "",
+  "data": {
+   "pt": "início do século 18, publicada em 1785",
+   "en": "early 18th century, published in 1785",
+   "es": "comienzos del siglo XVIII, publicado en 1785",
+   "fr": "début du XVIIIe siècle, publiée en 1785"
+  },
+  "ano": 1710,
+  "seculo": "Século 18",
+  "epoca": "s18",
+  "regiao": "artico",
+  "tema": "lugares",
+  "tecnica": "gravura",
+  "artista": "nicolaas-witsen",
+  "povo": "",
+  "lugar": {
+   "pt": "Nova Mangazeia, depois Turukhansk, Sibéria, Rússia",
+   "en": "New Mangazeya, later Turukhansk, Siberia, Russia",
+   "es": "Nueva Mangazeya, luego Turujansk, Siberia, Rusia",
+   "fr": "Nouvelle Mangazeïa, puis Touroukhansk, Sibérie, Russie"
+  },
+  "acervo": {
+   "pt": "Livro Noord en Oost Tartarye, Amsterdã",
+   "en": "Book Noord en Oost Tartarye, Amsterdam",
+   "es": "Libro Noord en Oost Tartarye, Ámsterdam",
+   "fr": "Livre Noord en Oost Tartarye, Amsterdam"
+  },
+  "licenca": "Domínio público",
+  "titulo": {
+   "pt": "A cidade das peles no fim do mundo",
+   "en": "The fur town at the end of the world",
+   "es": "La ciudad de las pieles en el fin del mundo",
+   "fr": "La ville des fourrures au bout du monde"
+  },
+  "legenda": {
+   "pt": "Mangazeia enriqueceu no norte da Sibéria vendendo zibelina e marfim de morsa. Em 1619 o czar proibiu o caminho pelo mar gelado, e a cidade definhou. O povo se mudou para uma nova Mangazeia, no rio Ienissei, que é a desta gravura. Witsen encomendou pranchas para reeditar o livro, mas esta só saiu em 1785, depois da morte dele.",
+   "en": "Mangazeya grew rich in northern Siberia selling sable and walrus ivory. In 1619 the tsar banned the route through the frozen sea, and the town withered. Its people moved to a new Mangazeya on the Yenisei river, the one in this print. Witsen ordered plates for a new edition, but this one came out only in 1785, after his death.",
+   "es": "Mangazeya se enriqueció en el norte de Siberia vendiendo marta cibelina y marfil de morsa. En 1619 el zar prohibió la ruta por el mar helado, y la ciudad decayó. Su gente se mudó a una nueva Mangazeya, en el río Yeniséi, la de este grabado. Witsen encargó láminas para reeditar su libro; esta salió en 1785, tras su muerte.",
+   "fr": "Mangazeïa s’enrichit au nord de la Sibérie en vendant zibeline et ivoire de morse. En 1619 le tsar interdit la route de la mer glacée, et la ville dépérit. Ses habitants gagnèrent une nouvelle Mangazeïa, sur l’Ienisseï, celle de cette gravure. Witsen commanda des planches pour rééditer son livre, mais celle-ci ne parut qu’en 1785, après sa mort."
+  },
+  "importa": {
+   "pt": "A primeira Mangazeia ficou tão esquecida que virou lenda, e só escavações do século 20 a trouxeram de volta. O livro de Witsen foi uma das janelas da Europa para o norte da Ásia.",
+   "en": "The first Mangazeya was so forgotten that it became a legend, until 20th-century digs brought it back. Witsen’s book was one of Europe’s windows onto northern Asia.",
+   "es": "La primera Mangazeya quedó tan olvidada que se volvió leyenda, hasta que unas excavaciones del siglo XX la trajeron de vuelta. El libro de Witsen fue una de las ventanas de Europa al norte de Asia.",
+   "fr": "La première Mangazeïa fut si bien oubliée qu’elle devint légende, jusqu’aux fouilles du XXe siècle. Le livre de Witsen fut l’une des fenêtres de l’Europe sur le nord de l’Asie."
+  },
+  "alt": {
+   "pt": "Gravura de uma vila na Sibéria: um forte quadrado de madeira com torres, casas espalhadas, um rio largo com um veleiro e, na outra margem, um mosteiro cercado",
+   "en": "Engraving of a town in Siberia: a square wooden fort with towers, scattered houses, a wide river with a sailing boat and, on the other bank, a fenced monastery",
+   "es": "Grabado de una villa en Siberia: un fuerte cuadrado de madera con torres, casas dispersas, un río ancho con un velero y, en la otra orilla, un monasterio cercado",
+   "fr": "Gravure d’une bourgade de Sibérie : un fort carré en bois avec des tours, des maisons éparses, un large fleuve avec un voilier et, sur l’autre rive, un monastère enclos"
+  },
+  "aviso": "",
+  "link": "",
+  "fontes": [
+   "https://informahealthcare.com/doi/abs/10.1080/10889377709388630",
+   "https://tourism.arctic-russia.ru/en/articles/gold-boiling-mangazeya/",
+   "https://www.gw2ru.com/history/891-why-did-mangazeya-disappear",
+   "https://resources.huygens.knaw.nl/retroboeken/witsen/english_illustrations.html"
   ]
  },
  {
@@ -2996,7 +3102,7 @@
    "pt": "O engenheiro francês Frézier foi ao Chile e ao Peru em 1712 para estudar, em segredo, os fortes espanhóis. Passava por comerciante. Fez esta planta de Santiago e mapas do litoral. Na volta, cuidou durante seis meses de mudas do morango chileno, que mapuches e huilliches cultivavam havia muito tempo.",
    "en": "The French engineer Frézier went to Chile and Peru in 1712 to study the Spanish forts in secret. He passed as a merchant. He made this plan of Santiago and maps of the coast. On the way back he spent six months tending plants of the Chilean strawberry, long grown by the Mapuche and Huilliche.",
    "es": "El ingeniero francés Frézier fue a Chile y Perú en 1712 para estudiar, en secreto, los fuertes españoles. Se hacía pasar por comerciante. Hizo este plano de Santiago y mapas de la costa. A la vuelta cuidó durante seis meses plantas de la frutilla chilena, que mapuches y huilliches cultivaban desde hacía mucho.",
-   "fr": "L’ingénieur français Frézier partit au Chili et au Pérou en 1712 pour étudier en secret les forts espagnols. Il se faisait passer pour un marchand. Il fit ce plan de Santiago et des cartes de la côte. Au retour, il soigna six mois des plants de la fraise chilienne, cultivée de longue date par les Mapuche et les Huilliche."
+   "fr": "L’ingénieur français Frézier partit au Chili et au Pérou en 1712 pour étudier en secret les forts espagnols. Il se faisait passer pour un marchand. Il fit ce plan de Santiago et des cartes de la côte. Au retour, il soigna six mois des plants de fraisier du Chili, cultivé de longue date par les Mapuche et les Huilliche."
   },
   "importa": {
    "pt": "Os mapas dele serviram depois a Bougainville e a La Pérouse. E o morango grande que se come hoje descende do encontro, na França, daquela planta chilena com outra da América do Norte.",
@@ -3005,10 +3111,10 @@
    "fr": "Ses cartes servirent ensuite à Bougainville et à La Pérouse. Et la grosse fraise que l’on mange aujourd’hui descend de la rencontre, en France, de cette plante chilienne avec une autre d’Amérique du Nord."
   },
   "alt": {
-   "pt": "Planta impressa da cidade de Santiago, com quarteirões em xadrez, o rio e o morro ao lado",
-   "en": "Printed plan of the city of Santiago, with blocks in a grid, the river and the hill beside it",
-   "es": "Plano impreso de la ciudad de Santiago, con manzanas en damero, el río y el cerro al lado",
-   "fr": "Plan imprimé de la ville de Santiago, avec ses îlots en damier, la rivière et la colline voisine"
+   "pt": "Planta impressa de Santiago, com quarteirões em xadrez, o rio Mapocho, o morro de Santa Lucía e a lista de igrejas no alto à esquerda",
+   "en": "Printed plan of Santiago, with blocks in a grid, the Mapocho river, Santa Lucía hill and a list of churches at top left",
+   "es": "Plano impreso de Santiago, con manzanas en damero, el río Mapocho, el cerro Santa Lucía y la lista de iglesias arriba a la izquierda",
+   "fr": "Plan imprimé de Santiago, avec ses îlots en damier, le fleuve Mapocho, la colline Santa Lucía et la liste des églises en haut à gauche"
   },
   "aviso": "",
   "link": "",
@@ -3016,6 +3122,12 @@
    "https://plants.jstor.org/stable/10.5555/al.ap.person.bm000002730",
    "https://corpora.tika.apache.org/base/docs/govdocs1/356/356969.html",
    "https://www.cambridge.org/core/product/identifier/9781107447363/type/book"
+  ],
+  "recorte": [
+   0.058,
+   0.08,
+   0.878,
+   0.845
   ]
  },
  {
@@ -3077,15 +3189,21 @@
    "fr": "Une carte européenne montrerait des fleuves et des lieues. Celle-ci montre qui est lié à qui, et les colons y figurent comme un voisin de plus. C’est une géographie pensée par ceux qui habitaient déjà là."
   },
   "alt": {
-   "pt": "Mapa com círculos de vários tamanhos, cada um com o nome de um povo indígena, ligados por linhas duplas",
-   "en": "Map with circles of various sizes, each bearing the name of a Native nation, joined by double lines",
-   "es": "Mapa con círculos de varios tamaños, cada uno con el nombre de un pueblo indígena, unidos por líneas dobles",
-   "fr": "Carte faite de cercles de tailles diverses, chacun portant le nom d’une nation autochtone, reliés par des lignes doubles"
+   "pt": "Mapa com o contorno de uma pele de veado: círculos com nomes de povos indígenas, ligados por linhas duplas, a cidade de Charleston em quadrados à esquerda e um caçador com um veado",
+   "en": "Map in the outline of a deerskin: circles with the names of Native nations joined by double lines, the town of Charleston in squares on the left and a hunter with a deer",
+   "es": "Mapa con el contorno de una piel de ciervo: círculos con nombres de pueblos indígenas unidos por líneas dobles, la ciudad de Charleston en cuadros a la izquierda y un cazador con un ciervo",
+   "fr": "Carte au contour d’une peau de cerf : des cercles portant les noms de nations autochtones, reliés par des lignes doubles, la ville de Charleston en carrés à gauche et un chasseur avec un cerf"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.loc.gov/item/2005625337/"
+  ],
+  "recorte": [
+   0.01,
+   0.008,
+   0.978,
+   0.96
   ]
  },
  {
@@ -3135,10 +3253,10 @@
    "fr": "Un Italien peint des chevaux pour la Chine"
   },
   "legenda": {
-   "pt": "Castiglione, jesuíta de Milão, chegou a Pequim no fim de 1715 e nunca mais saiu. Virou Lang Shining e serviu a três imperadores por 51 anos. Este é um trecho do rolo dos cem cavalos, de quase 8 metros: os animais são levados ao pasto, e depois ao rio.",
-   "en": "Castiglione, a Jesuit from Milan, reached Beijing at the end of 1715 and never left. He became Lang Shining and served three emperors for 51 years. This is a section of the hundred horses scroll, almost 8 metres long: the animals are taken out to graze, and then to the river.",
-   "es": "Castiglione, jesuita de Milán, llegó a Pekín a finales de 1715 y nunca se fue. Se volvió Lang Shining y sirvió a tres emperadores durante 51 años. Este es un tramo del rollo de los cien caballos, de casi 8 metros: llevan los animales a pastar, y después al río.",
-   "fr": "Castiglione, jésuite de Milan, arriva à Pékin à la fin de 1715 et n’en repartit plus. Il devint Lang Shining et servit trois empereurs pendant 51 ans. Voici une partie du rouleau des cent chevaux, long de près de 8 mètres : on mène les bêtes au pré, puis à la rivière."
+   "pt": "Castiglione, jesuíta de Milão, chegou a Pequim no fim de 1715 e nunca mais saiu. Virou Lang Shining e serviu a três imperadores por 51 anos. Este é um trecho do rolo dos cem cavalos, de quase 8 metros: aqui a tropa atravessa o rio, com um tratador montado dentro da água.",
+   "en": "Castiglione, a Jesuit from Milan, reached Beijing at the end of 1715 and never left. He became Lang Shining and served three emperors for 51 years. This is a section of the hundred horses scroll, almost 8 metres long: here the herd crosses the river, with one keeper riding in the water.",
+   "es": "Castiglione, jesuita de Milán, llegó a Pekín a finales de 1715 y nunca se fue. Se volvió Lang Shining y sirvió a tres emperadores durante 51 años. Este es un tramo del rollo de los cien caballos, de casi 8 metros: aquí la manada cruza el río, con un cuidador montado dentro del agua.",
+   "fr": "Castiglione, jésuite de Milan, arriva à Pékin à la fin de 1715 et n’en repartit plus. Il devint Lang Shining et servit trois empereurs pendant 51 ans. Voici une partie du rouleau des cent chevaux, long de près de 8 mètres : ici, le troupeau traverse la rivière, un gardien à cheval dans l’eau."
   },
   "importa": {
    "pt": "O sombreado vem da Itália, e a seda, os pigmentos e o rolo vêm da China. É o que acontece quando um viajante fica tempo bastante para aprender o ofício do outro lado.",
@@ -3147,10 +3265,10 @@
    "fr": "Le modelé vient d’Italie ; la soie, les pigments et le rouleau viennent de Chine. C’est ce qui arrive quand un voyageur reste assez longtemps pour apprendre le métier de l’autre côté."
   },
   "alt": {
-   "pt": "Trecho de um rolo pintado com cavalos soltos num campo, tratadores e grandes pinheiros",
-   "en": "Section of a painted scroll with horses loose in a field, their keepers and large pine trees",
-   "es": "Tramo de un rollo pintado con caballos sueltos en un campo, cuidadores y grandes pinos",
-   "fr": "Partie d’un rouleau peint avec des chevaux en liberté dans un pré, leurs gardiens et de grands pins"
+   "pt": "Trecho de um rolo pintado com cavalos de várias cores atravessando um rio, dois tratadores montados, uma árvore retorcida em primeiro plano e montanhas ao fundo",
+   "en": "Section of a painted scroll with horses of several colours crossing a river, two mounted keepers, a twisted tree in the foreground and mountains behind",
+   "es": "Tramo de un rollo pintado con caballos de varios colores que cruzan un río, dos cuidadores montados, un árbol retorcido en primer plano y montañas al fondo",
+   "fr": "Partie d’un rouleau peint avec des chevaux de plusieurs couleurs traversant une rivière, deux gardiens à cheval, un arbre tordu au premier plan et des montagnes au fond"
   },
   "aviso": "",
   "link": "",
@@ -3218,10 +3336,10 @@
    "fr": "Il dessina l’animal avec la plante dont il vivait, une façon de voir qui aida d’autres naturalistes. La dernière conure de Caroline mourut en captivité en 1918, et les dessins sont restés."
   },
   "alt": {
-   "pt": "Gravura colorida de um papagaio verde de cabeça amarela e laranja num galho de cipreste com frutos",
-   "en": "Coloured etching of a green parrot with a yellow and orange head on a cypress branch with cones",
-   "es": "Grabado coloreado de un loro verde de cabeza amarilla y naranja en una rama de ciprés con frutos",
-   "fr": "Eau-forte coloriée d’un perroquet vert à tête jaune et orange sur une branche de cyprès portant des fruits"
+   "pt": "Gravura colorida de um papagaio verde de cabeça amarela e laranja, com uma semente no bico, num galho de cipreste com pinhas redondas",
+   "en": "Coloured etching of a green parrot with a yellow and orange head, a seed in its beak, on a cypress branch with round cones",
+   "es": "Grabado coloreado de un loro verde de cabeza amarilla y naranja, con una semilla en el pico, en una rama de ciprés con piñas redondas",
+   "fr": "Eau-forte coloriée d’un perroquet vert à tête jaune et orange, une graine dans le bec, sur une branche de cyprès aux cônes ronds"
   },
   "aviso": "",
   "link": "",
@@ -3230,7 +3348,9 @@
    "https://www.amphilsoc.org/exhibits/nature/carolina.htm",
    "https://blogs.lib.unc.edu/ncm/?p=17330",
    "https://exhibits.lib.lehigh.edu/exhibits/show/feathers/extinction/parakeet"
-  ]
+  ],
+  "fora": true,
+  "motivo": "licença da foto não confirmada: a página do Commons não abriu e a busca não achou a ficha L0035347 da Wellcome. A obra é de 1731; confirmada a licença, volta como está"
  },
  {
   "id": "montanhas-de-diamante-jeong-seon",
@@ -3291,10 +3411,10 @@
    "fr": "Jeong Seon peignit des montagnes coréennes qu’il avait foulées, à une époque où beaucoup copiaient des paysages de Chine. Le massif est aujourd’hui en Corée du Nord, et bien des gens du Sud ne le connaissent qu’en peinture."
   },
   "alt": {
-   "pt": "Pintura vertical de um conjunto redondo de picos claros e pontudos ao lado de morros escuros com mata",
-   "en": "Tall painting of a rounded cluster of pale, pointed peaks beside dark wooded hills",
-   "es": "Pintura vertical de un conjunto redondo de picos claros y puntiagudos junto a cerros oscuros con bosque",
-   "fr": "Peinture verticale d’un ensemble arrondi de pics clairs et pointus à côté de collines sombres et boisées"
+   "pt": "Pintura vertical de uma serra vista do alto, com dezenas de picos claros e pontudos à direita, morros escuros com mata à esquerda e um poema no canto",
+   "en": "Tall painting of a mountain range seen from above, with dozens of pale, pointed peaks on the right, dark wooded hills on the left and a poem in the corner",
+   "es": "Pintura vertical de una sierra vista desde arriba, con decenas de picos claros y puntiagudos a la derecha, cerros oscuros con bosque a la izquierda y un poema en la esquina",
+   "fr": "Peinture verticale d’un massif vu d’en haut, avec des dizaines de pics clairs et pointus à droite, des collines sombres et boisées à gauche et un poème dans le coin"
   },
   "aviso": "",
   "link": "",
@@ -3373,6 +3493,12 @@
   "fontes": [
    "https://www.lindahall.org/about/news/scientist-of-the-day/charles-marie-de-la-condamine/",
    "https://commons.wikimedia.org/wiki/File:Mapa_la_Condamine.jpg"
+  ],
+  "recorte": [
+   0.01,
+   0.02,
+   0.975,
+   0.955
   ]
  },
  {
@@ -3416,10 +3542,10 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "Clara, a rinoceronte que viajou a Europa",
+   "pt": "Clara, a rinoceronte que percorreu a Europa",
    "en": "Clara, the rhino who toured Europe",
    "es": "Clara, la rinoceronte que recorrió Europa",
-   "fr": "Clara, la rhinocéros qui parcourut l’Europe"
+   "fr": "Clara, le rhinocéros qui parcourut l’Europe"
   },
   "legenda": {
    "pt": "Clara nasceu na Índia e chegou à Holanda em 1741 com o capitão Douwe Mout van der Meer. Passou 17 anos de cidade em cidade, mostrada a pagantes. Comia por dia 30 quilos de feno e 10 de pão, com 14 baldes de água. Oudry a pintou em tamanho natural.",
@@ -3434,10 +3560,10 @@
    "fr": "Pendant plus de deux siècles, l’Europe imagina le rhinocéros d’après la gravure de Dürer, qui n’en vit jamais. Avec Clara, artistes et savants purent enfin regarder l’animal et corriger le dessin."
   },
   "alt": {
-   "pt": "Pintura grande de uma rinoceronte de perfil, com pele cinzenta em dobras, diante de uma paisagem",
-   "en": "Large painting of a rhinoceros in profile, with folded grey skin, in front of a landscape",
-   "es": "Pintura grande de una rinoceronte de perfil, con piel gris en pliegues, ante un paisaje",
-   "fr": "Grande peinture d’une rhinocéros de profil, à la peau grise et plissée, devant un paysage"
+   "pt": "Pintura grande de uma rinoceronte de perfil, com um chifre e pele marrom-escura em dobras, diante de colinas e de um rochedo",
+   "en": "Large painting of a rhinoceros in profile, with one horn and dark brown skin in folds, in front of hills and a cliff",
+   "es": "Pintura grande de una rinoceronte de perfil, con un cuerno y piel marrón oscura en pliegues, ante colinas y un peñasco",
+   "fr": "Grande peinture d’un rhinocéros de profil, avec une corne et une peau brun foncé à plis, devant des collines et un rocher"
   },
   "aviso": "",
   "link": "",
