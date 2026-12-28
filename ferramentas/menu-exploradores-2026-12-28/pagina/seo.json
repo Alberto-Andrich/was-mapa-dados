@@ -1,0 +1,30 @@
+{
+ "pt": {
+  "endereco": "/world/explorers-today",
+  "h1": "Exploradores de hoje",
+  "titulo": "Exploradores de hoje: quem são e o que fizeram | WAS",
+  "descricao": "25 exploradores vivos do nosso tempo, do fundo do mar ao espaço, com foto, uma frase e a história completa de cada um. Escolha por área.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1ee8704d8162bf8033ec7a_6b1ee1c54c22920a9afbb2f2_explorador-buzz-aldrin-lua-1600.webp"
+ },
+ "en": {
+  "endereco": "/en/world/explorers-today",
+  "h1": "Today’s explorers",
+  "titulo": "Today’s explorers: who they are, what they did | WAS",
+  "descricao": "25 living explorers of our time, from the bottom of the sea to space, each with a photo, a line and the full story. Browse by field.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1ee8704d8162bf8033ec7a_6b1ee1c54c22920a9afbb2f2_explorador-buzz-aldrin-lua-1600.webp"
+ },
+ "es": {
+  "endereco": "/es/world/explorers-today",
+  "h1": "Exploradores de hoy",
+  "titulo": "Exploradores de hoy: quiénes son y qué hicieron | WAS",
+  "descricao": "25 exploradores vivos de nuestro tiempo, del fondo del mar al espacio, con foto, una frase y la historia completa. Elija por área.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1ee8704d8162bf8033ec7a_6b1ee1c54c22920a9afbb2f2_explorador-buzz-aldrin-lua-1600.webp"
+ },
+ "fr": {
+  "endereco": "/fr/world/explorers-today",
+  "h1": "Explorateurs d’aujourd’hui",
+  "titulo": "Explorateurs d’aujourd’hui : qui sont-ils ? | WAS",
+  "descricao": "25 explorateurs vivants de notre temps, du fond des mers à l’espace, avec une photo, une phrase et leur histoire. Choisissez par domaine.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b1ee8704d8162bf8033ec7a_6b1ee1c54c22920a9afbb2f2_explorador-buzz-aldrin-lua-1600.webp"
+ }
+}

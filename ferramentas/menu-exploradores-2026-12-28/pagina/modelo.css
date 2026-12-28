@@ -1,0 +1,54 @@
+/* WAS · Exploradores > Exploradores de hoje 1.0.0 · 28/12/2026. Mesmas cores de Desenhos e ilustrações 2.0.0. Escuro por padrão; claro com html[data-tema="claro"]. Gerado por ferramentas/menu-exploradores-2026-12-28/pagina/gerar.py */
+#was-exploradores-hoje{background:#0b0f14}
+#was-exploradores-hoje>.eh{max-width:1280px;margin:0 auto;padding:34px 20px 80px}
+.eh{--pn:#11161d;--ln:#262d37;--bd:#4a5563;--tx:#e6e6e6;--ti:#fff;--mu:#a3acb6;--pa:#e9dfc8;--r:#b90000;--lk:#8fc0ff;color:var(--tx);font-family:Lato,Arial,sans-serif;font-size:16px;line-height:1.6}
+.eh *{box-sizing:border-box}
+.eh h2,.eh h3{font-family:Montserrat,Arial,sans-serif;color:var(--ti);text-transform:none;letter-spacing:-.01em;margin:0}
+.eh a{color:var(--lk);text-decoration:underline;text-underline-offset:3px}
+.eh :focus-visible{outline:3px solid #ffb400;outline-offset:3px}
+.eh-ab{max-width:760px;margin:0;padding:8px 0 28px;font-size:clamp(17px,1.4vw,20px);line-height:1.65}
+.eh-fl{display:none;padding:18px 0;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);margin:0 0 28px}
+.eh-js .eh-fl{display:block}
+.eh-gr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px;border:0;padding:0;min-width:0}
+.eh-gr legend{float:left;width:72px;padding:0;margin:0;border:0;font:700 13px/1.3 Montserrat,Arial,sans-serif;color:var(--mu)}
+.eh-gr button{min-height:44px;margin:0;padding:0 14px;border:1px solid var(--bd);border-radius:999px;background:none;color:var(--ti);font:600 13px/1.2 Montserrat,Arial,sans-serif;cursor:pointer}
+.eh-gr button:hover{border-color:var(--ti)}
+.eh-gr button[aria-pressed="true"]{background:var(--r);border-color:var(--r);color:#fff}
+.eh-ct{margin:0;font-size:15px;color:var(--mu)}
+.eh-h{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.eh-gd{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px 24px}
+.eh-c{position:relative;display:flex;flex-direction:column;margin:0;padding:0;background:var(--pn);border:1px solid var(--ln);border-radius:4px;overflow:hidden}
+.eh-c[hidden]{display:none}
+.eh-c img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#1a2029}
+.eh-tx{padding:18px 18px 18px;display:flex;flex-direction:column;flex:1}
+.eh-ar{margin:0 0 6px;font:700 13px/1.4 Montserrat,Arial,sans-serif;color:var(--pa)}
+.eh-c h3{font-size:21px;line-height:1.25;font-weight:700;margin:0 0 8px}
+.eh .eh-c h3 a{color:inherit;text-decoration:none}
+.eh-c h3 a::after{content:"";position:absolute;inset:0}
+.eh-c:hover{border-color:var(--bd)}
+.eh-c:hover h3 a{text-decoration:underline;text-decoration-color:#d41a1a;text-underline-offset:4px}
+.eh-c h3 a:focus-visible{outline:0}.eh-c:focus-within:has(a:focus-visible){outline:3px solid #ffb400;outline-offset:3px}
+.eh-fr{margin:0 0 14px}
+.eh-cr{margin:auto 0 0;padding:10px 0 0;border-top:1px solid var(--ln);font-size:13px;line-height:1.45;color:var(--mu)}
+.eh-fm{margin:56px 0 0;padding:28px 0 0;border-top:1px solid var(--ln);max-width:760px}
+.eh-fm h2{font-size:24px;line-height:1.25;font-weight:700;margin:0 0 10px}
+.eh-fm p{margin:0 0 8px}
+.eh-fm a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.eh-fm .eh-cf{margin:12px 0 0;font-size:15px;color:var(--mu)}
+@media (min-width:768px){.eh-gr{padding-left:80px}.eh-gr legend{margin-left:-80px}}
+@media (max-width:767px){#was-exploradores-hoje>.eh{padding:24px 16px 60px}.eh-gr{flex-wrap:nowrap;overflow-x:auto;padding:4px 0;scrollbar-width:none}.eh-gr::-webkit-scrollbar{display:none}.eh-gr button{flex:none}.eh-gr legend{float:none;flex:none;width:auto;padding-right:6px}}
+@media print{.eh-fl{display:none!important}}
+/* tema claro: as mesmas cores aprovadas em Desenhos e ilustrações */
+CLARO #was-exploradores-hoje{background:#ddd7ca!important}
+CLARO #was-exploradores-hoje .eh{--ln:#d9d4ca;--bd:#8b8372;--tx:#333b45;--ti:#1a1d21;--mu:#4a5361;--pa:#a3180f;--r:#a3180f;--lk:#0b4f96;background:transparent!important;color:#333b45!important}
+CLARO #was-exploradores-hoje .eh-ab,CLARO #was-exploradores-hoje .eh-fm p{color:#333b45!important}
+CLARO #was-exploradores-hoje h2,CLARO #was-exploradores-hoje h3,CLARO #was-exploradores-hoje h3 a{color:#1a1d21!important}
+CLARO #was-exploradores-hoje .eh-c{background:#fff!important;border-color:#b3ab9a!important;box-shadow:0 2px 10px rgba(40,32,16,.13)}
+CLARO #was-exploradores-hoje .eh-fr{color:#333b45!important}
+CLARO #was-exploradores-hoje .eh-ar{color:#a3180f!important}
+CLARO #was-exploradores-hoje .eh-cr{color:#4a5361!important;border-color:#d9d4ca!important}
+CLARO #was-exploradores-hoje .eh-fl,CLARO #was-exploradores-hoje .eh-fm{border-color:#a89f8d!important;background:transparent!important}
+CLARO #was-exploradores-hoje .eh-gr legend,CLARO #was-exploradores-hoje .eh-ct,CLARO #was-exploradores-hoje .eh-fm .eh-cf{color:#3d4550!important}
+CLARO #was-exploradores-hoje .eh-gr button[aria-pressed="false"]{background:#fff!important;border-color:#8b8372!important;color:#1a1d21!important}
+CLARO #was-exploradores-hoje .eh-gr button[aria-pressed="true"]{background:#a3180f!important;border-color:#a3180f!important;color:#fff!important}
+CLARO #was-exploradores-hoje .eh-fm a{color:#0b4f96!important}
