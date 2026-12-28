@@ -1,5 +1,5 @@
 # Pauta: "Conservar não é preservar: seis palavras que a gente confunde" (título provisório)
-Pedida pelo Alberto em 28/12/2026, 11h25. À espera do sim para a pauta. Conferir cada data e lei na fonte antes de escrever.
+Pedida pelo Alberto em 28/12/2026, 11h25. PAUTA E TÍTULO APROVADOS em 28/12, 11h32. Conferir cada data e lei na fonte antes de escrever.
 1. Abertura: uma trilha, um rio e uma placa. Quem cuida dali conserva ou preserva?
 2. Natureza: o ser humano está dentro ou fora dela?
 3. História natural: dos cadernos de Humboldt, Bates e Wallace aos museus de hoje.
