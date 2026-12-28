@@ -26,7 +26,7 @@ SESSENTA = {
 AJUSTES = {
 # 28/12/2026: mulher com o peito nu e bebê, em ponto pequeno; fora por cautela, até o Alberto decidir
 'cratera-nasmyth':{'fora':False,'chave_propria':'desenho-cratera-nasmyth'},'londres-trem-dore':{'chave_propria':'desenho-londres-trem-dore'},
-'matavai-hodges':{'fora':True},'atol-choris':{'fora':True},
+'ceramica-cabila':{'fora':True},'matavai-hodges':{'fora':True},'atol-choris':{'fora':True},
 # regiões e temas das 60 no padrão novo
 'lua-galileu':{'regiao':'ceu'},'mapa-estelar-dunhuang':{'regiao':'ceu'},'eclipse-trouvelot':{'regiao':'ceu'},
 'relogio-elefante':{'tema':'maquinas'},'telescopio-hevelius':{'tema':'maquinas'},

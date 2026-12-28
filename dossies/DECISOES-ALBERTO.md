@@ -937,3 +937,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 20h20: "Mais exploradores" está ruim: usar as três colunas aprovadas às 18h.
 - 28/12, 20h22: **Duelos: página inteira para TODOS, com a mesma qualidade.** Nada de só cartão curto. Limpeza do GitHub: trabalhar em 29/12.
 - 28/12, 20h23: **Filmes, vídeos e séries: pôr no site o que já tem qualidade e continuar a pesquisa intensa.** Muita quantidade, com qualidade.
+- 28/12, 20h35: a história "Vestidos e Tubarões" e o perfil do Socci ficam como estão. Menu "Filmes e vídeos", página "Filmes, séries e vídeos": SIM. Páginas de autor de Allan Piccinin, Alvanir, Fernando Barros e Tatiana Zanardi: TIRAR (a página de autores vai ser toda renovada). Leitor da reportagem dos elementos: tentar Marcos Palhares.

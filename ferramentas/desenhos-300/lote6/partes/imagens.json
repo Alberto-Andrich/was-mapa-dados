@@ -1,0 +1,362 @@
+{
+ "navio-qalaherriaq": {
+  "chave": "Anchor_Ship__Qalaherriaq-fe8e0c08",
+  "w": 1600,
+  "h": 1032
+ },
+ "marfim-angokwazhuk": {
+  "chave": "Engraved_walrus_tusk_by_Angokwazhuk__Happy_Jack_-d9120b96",
+  "w": 1600,
+  "h": 293
+ },
+ "renas-turi": {
+  "chave": "Johan_Turi_Rajd-20bcac53",
+  "w": 1600,
+  "h": 1102
+ },
+ "cavaleiro-arapaho": {
+  "chave": "Horse_and_Rider__Henderson_Ledger_Artist_A__MET_DP258293-ca3d078f",
+  "w": 1600,
+  "h": 745
+ },
+ "codice-nuttall": {
+  "chave": "Codex_Zouche-Nuttall_02-f9a59d18",
+  "w": 1600,
+  "h": 1067,
+  "recorte": [
+   0,
+   0.07,
+   1,
+   0.88
+  ]
+ },
+ "mapa-quetzalecatzin": {
+  "chave": "Codex_Quetzalecatzin-cd0ce390",
+  "w": 1600,
+  "h": 1972
+ },
+ "codice-dresden": {
+  "chave": "Dresden_Codex_pp_58-62_78-67db1bd6",
+  "w": 1600,
+  "h": 605
+ },
+ "quipu-inca": {
+  "chave": "Fragmentary_quipu__khipu___a_main_cord_with_top__subsidiary_-bd4e5363",
+  "w": 1600,
+  "h": 1132
+ },
+ "tunica-inca": {
+  "chave": "Inca_Tunic-d8d5ab09",
+  "w": 1600,
+  "h": 1814
+ },
+ "quero-inca": {
+  "chave": "Quero_con_la_representaci_n_del_Inca_en_majestad__1400-1533_-81ea650b",
+  "w": 1600,
+  "h": 1821
+ },
+ "prato-marajoara": {
+  "chave": "Plate_MET_2005_461_a-923d01a2",
+  "w": 1600,
+  "h": 1067
+ },
+ "livro-aron": {
+  "chave": "Kaladlit_okalluktualliait__kal_dlisut_kablunatudlo__by_Aron_-d2c4a54a",
+  "w": 1600,
+  "h": 1950,
+  "recorte": [
+   0.07,
+   0.1,
+   0.86,
+   0.42
+  ]
+ },
+ "contagem-invernos": {
+  "chave": "South_dakota__lakota__autore_orso_nero__mato_sapo__da_cane_s-33bc26ae",
+  "w": 1600,
+  "h": 965,
+  "fora": true,
+  "motivo": "Licença sem prova: outras fotos de Sailko no mesmo museu são CC BY 3.0, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "mapa-campos-nippur": {
+  "chave": "Babylonian_cuneiform_tablet_with_a_map_from_Nippur_1550-1450-849075f3",
+  "w": 1200,
+  "h": 1600
+ },
+ "taca-fenicia": {
+  "chave": "Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705-55031771",
+  "w": 1600,
+  "h": 1622
+ },
+ "jardim-ninive": {
+  "chave": "Lush_orchards_and_garderns_of_Ashurbanipal_s_palace_with_irr-818b9ec0",
+  "w": 1600,
+  "h": 2372
+ },
+ "camelo-persepolis": {
+  "chave": "Persepolis_relief_with_camel-3eec8b44",
+  "w": 1600,
+  "h": 1063
+ },
+ "bolsa-tuaregue": {
+  "chave": "Dromedary_saddle_bag_Quai_Branly_71_1895_46_5-ba67db35",
+  "w": 1600,
+  "h": 2398,
+  "fora": true,
+  "motivo": "Licença sem prova: a ficha dizia CC BY-SA 4.0, e uma foto irmã do mesmo museu é CC BY 4.0. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "ceramica-cabila": {
+  "chave": "Poterie_kabyle_4-78208f8a",
+  "w": 1600,
+  "h": 2133,
+  "recorte": [
+   0.19,
+   0.21,
+   0.54,
+   0.375
+  ]
+ },
+ "navio-san": {
+  "chave": "San_Rock_art__tall_ship-793d77a3",
+  "w": 1600,
+  "h": 1200,
+  "fora": true,
+  "motivo": "Licença e fotógrafo sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "placa-benin": {
+  "chave": "Plaque-_Two_Portuguese_with_Manillas_MET_DT6559-82ca077e",
+  "w": 1488,
+  "h": 1861
+ },
+ "evangelho-etiopia": {
+  "chave": "Illuminated_Gospel_MET_DP109449-36cb4f20",
+  "w": 1600,
+  "h": 2202,
+  "recorte": [
+   0.09,
+   0.02,
+   0.9,
+   0.96
+  ]
+ },
+ "porta-kilwa": {
+  "chave": "Kilwa_door_in_National_Museum_Tanzania-72ea812e",
+  "w": 1600,
+  "h": 2133
+ },
+ "corroboree-barak": {
+  "chave": "William_BARAK_-_Wurundjeri_people_-_Corroboree_-_Google_Art_-766df724",
+  "w": 1600,
+  "h": 1242,
+  "fora": true,
+  "motivo": "Respeito à comunidade: cena de cerimônia, e não achei palavra dos wurundjeri sobre esta folha. Na dúvida, fora."
+ },
+ "emas-mcrae": {
+  "chave": "Tommy_McRAE_-_Kwatkwat_people_-_Black_fellow_emu_hunting-Ske-4fc000c1",
+  "w": 1600,
+  "h": 1072,
+  "fora": true,
+  "motivo": "O termo colonial ofensivo está escrito à mão na folha e não sai inteiro com recorte; o caçador está nu, em silhueta; não achei palavra da comunidade."
+ },
+ "caixa-papahou": {
+  "chave": "Treasure_Box__Papahou__MET_DP140637-eb959c4c",
+  "w": 1600,
+  "h": 1104,
+  "fora": true,
+  "motivo": "O museu Te Papa diz que estas caixas são tapu, sagradas, por contato com o dono. Na dúvida, fora."
+ },
+ "hana-maui": {
+  "chave": "Hana_Ma_Maui-2569a82c",
+  "w": 1600,
+  "h": 1318
+ },
+ "mapa-mattang": {
+  "chave": "_Marshall_Islands_stick_chart__Mattang_type___LOC_2010586180-269c2eb7",
+  "w": 1600,
+  "h": 1279
+ },
+ "mapa-rebbelib": {
+  "chave": "Marshall_Islands_stick_chart__Rebbelib_type__LOC_2010586182-fd8e5a85",
+  "w": 1600,
+  "h": 1485
+ },
+ "tabua-mamari": {
+  "chave": "Rongorongo_C-a_Mamari-9da2af42",
+  "w": 1600,
+  "h": 1117
+ },
+ "macaco-nasca": {
+  "chave": "Bottle__Monkey_MET_DP234684-a634a53d",
+  "w": 1600,
+  "h": 1412
+ },
+ "manto-paracas": {
+  "chave": "Paracas_style_-_Ceremonial_mantle_with_representations_of_su-178c373e",
+  "w": 1600,
+  "h": 852
+ },
+ "tigela-kadiweu": {
+  "chave": "Paraguay__caduveos_o_mbayas__scodella_emisferica__in_argilla-f18995c3",
+  "w": 1600,
+  "h": 1703,
+  "fora": true,
+  "motivo": "Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "proa-massim": {
+  "chave": "Canoe_splashboard_carving__Massim_area__Otago_Museum__2016-0-b22f961e",
+  "w": 1600,
+  "h": 1238,
+  "fora": true,
+  "motivo": "Licença sem prova: fotos irmãs do mesmo dia e museu são de Szilas, em domínio público, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "siapo-samoa": {
+  "chave": "Siapo_mamanu__tapa_cloth__-_Google_Art_Project-e82604b9",
+  "w": 1600,
+  "h": 1517
+ },
+ "navio-ryukyu": {
+  "chave": "Ryukyu_Tribute_Ship_Folding_Screen_Kyoto_University_Museum-e9e4fe26",
+  "w": 1600,
+  "h": 589
+ },
+ "manto-ainu": {
+  "chave": "Coat__Ainu__Hokkaido__1800s_AD__attus__bast_fiber__-_Tokyo_N-b4e6ec3a",
+  "w": 1600,
+  "h": 1862
+ },
+ "mapa-tuden": {
+  "chave": "SetsenHanAimagTudenBanner-a5d9a1d2",
+  "w": 1600,
+  "h": 1413
+ },
+ "arjuna-ketut-gede": {
+  "chave": "Arjuna_shoots_from_his_chariot_which_is_driven_by_Kresna__Th-e4e23f5e",
+  "w": 1600,
+  "h": 1312,
+  "fora": true,
+  "motivo": "Um homem nu, com o sexo à mostra, queima numa fogueira em cima dos cavalos; o recorte cortaria os cavalos. A autoria de I Ketut Gedé também não foi confirmada."
+ },
+ "tampan-lampung": {
+  "chave": "_Tampan___ship_cloth__from_Lampung__Sumatra__Indonesia__19th-3820500f",
+  "w": 1600,
+  "h": 1754
+ },
+ "mapa-ciela": {
+  "chave": "Facsimile_of_the_Ci_la_Map-c605dfa7",
+  "w": 1600,
+  "h": 827,
+  "fora": true,
+  "motivo": "Ilegível a 800 px: linhas muito finas e claras em papel bege, com marca do Google no canto. Volta se houver versão com mais contraste."
+ },
+ "rei-ur-nanshe": {
+  "chave": "Relief_Ur-Nanshe_Louvre_AO2344-153d1b35",
+  "w": 1600,
+  "h": 1280
+ },
+ "caca-sakcagozu": {
+  "chave": "Hittite_lion-hunt_scene_from_Sak_ag_z___Turkey__C__750_BCE__-435a2ba9",
+  "w": 1600,
+  "h": 981
+ },
+ "prato-edenshaw": {
+  "chave": "Charles_Edenshaw_platter_01-19a37b67",
+  "w": 1600,
+  "h": 1062,
+  "fora": true,
+  "motivo": "Versão da licença sem prova. A imagem não mostra nada impróprio e serve para crianças; a história haida fala das partes do corpo da mulher."
+ },
+ "mapa-cuauhtinchan": {
+  "chave": "Mapa_de_Cuautinchan_II-12b29305",
+  "w": 1600,
+  "h": 819,
+  "fora": true,
+  "motivo": "Não serve para crianças: a 1600 px já se veem cenas de sacrifício, com gente flechada e sangue. A 800 px as figuras não se leem."
+ },
+ "expedicao-punt": {
+  "chave": "Relief_of_Hatshepsut_s_expedition_to_the_Land_of_Punt_by____-1f16aa2d",
+  "w": 1600,
+  "h": 1084
+ },
+ "mestre-shantarakshita": {
+  "chave": "Shantirakshita_-_Google_Art_Project-5fd437f6",
+  "w": 1600,
+  "h": 2308,
+  "fora": true,
+  "motivo": "Pintura de devoção budista, com mestres e Buda. Imagem sagrada: na dúvida, fora."
+ },
+ "caca-marfim-alasca": {
+  "chave": "Alaska__eschimesi__lastra_di_zanna_di_tricheco_con_incisioni-a22125ff",
+  "w": 1600,
+  "h": 429,
+  "fora": true,
+  "motivo": "Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "tabriz-matrakci": {
+  "chave": "Matrak___Nasuh_Map_of_Tabriz-67d1ff62",
+  "w": 1600,
+  "h": 1112
+ },
+ "kinzembe-kongo": {
+  "chave": "Kinzembe_or_Zamba_kya_Mfumu__Kongo-related_people__Democrati-7f249d82",
+  "w": 1600,
+  "h": 1322
+ },
+ "rafia-kuba": {
+  "chave": "Fabric__raffia_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DS-c55493ac",
+  "w": 1600,
+  "h": 935,
+  "recorte": [
+   0.07,
+   0.04,
+   0.93,
+   0.81
+  ]
+ },
+ "pedra-tjangvide": {
+  "chave": "Tj_ngvide-4a0941bb",
+  "w": 1600,
+  "h": 2133
+ },
+ "pente-kandy": {
+  "chave": "Ceylon__17th-18th_century_-_Comb_with_Devi_and_Attendants_-_-3e5f0553",
+  "w": 1600,
+  "h": 1507
+ },
+ "contas-borneu": {
+  "chave": "Beadwork_panel_from_a_baby_carrier__Borneo__Kalimantan__Apo--4b94d656",
+  "w": 1600,
+  "h": 708
+ },
+ "tigela-yupik": {
+  "chave": "1883_Bemalte_Essschale_der_Yupik-Eskimo_anagoria-bfd60042",
+  "w": 1600,
+  "h": 781,
+  "fora": true,
+  "motivo": "Licença sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
+ },
+ "liteira-chimu": {
+  "chave": "Chim__style_-_Detail_of_Chim__mantle_-_Google_Art_Project-447e7c1d",
+  "w": 1600,
+  "h": 1067
+ },
+ "kailua-kepohoni": {
+  "chave": "View_of_the_countryback_of_Kailua__ca__1836__Drawn_by_Miss_T-a83b60da",
+  "w": 1600,
+  "h": 1166
+ },
+ "masi-fiji": {
+  "chave": "Tapa_Cloth__Fiji___19th_century__CH_18344477_-1a5b4bdd",
+  "w": 1600,
+  "h": 2096
+ },
+ "manta-dine": {
+  "chave": "Chief_s_blanket_MET_DP-17955-001-15ae6ca1",
+  "w": 1600,
+  "h": 1240
+ },
+ "mapa-meddo": {
+  "chave": "_Marshall_Islands_stick_chart__Meddo_type___LOC_2010586181-2f997a35",
+  "w": 1600,
+  "h": 1004
+ }
+}

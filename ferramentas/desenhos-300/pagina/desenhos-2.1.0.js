@@ -1,4 +1,4 @@
-/* WAS · Acervo > Desenhos e ilustrações 2.0.0 · 28/12/2026. Índice por época, busca, seis filtros e zoom. O texto todo já vem no HTML; sem este script a página continua inteira. A roda do mouse não mexe no zoom (pedido do Alberto, 28/12) */
+/* WAS · Acervo > Desenhos e ilustrações 2.1.0 · 28/12/2026. Índice por época, busca, seis filtros e zoom. O texto todo já vem no HTML; sem este script a página continua inteira. A roda do mouse não mexe no zoom (pedido do Alberto, 28/12) */
 function monta(){
 var R=document.querySelector('.di');if(!R||R.classList.contains('di-js'))return;R.classList.add('di-js');
 function qa(s){return[].slice.call(R.querySelectorAll(s))}
@@ -71,7 +71,7 @@ var s=document.currentScript,B=(s&&s.src||'').split('/v1/')[0]||'https://was-map
 function vai(){
  if(document.getElementById('was-desenhos'))return monta();
  var h=document.querySelector('header.pg-avex-section,.pg-avex-section');if(!h)return;
- fetch(B+'/v1/acervo/desenhos/corpo-2.0.0-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
+ fetch(B+'/v1/acervo/desenhos/corpo-2.1.0-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
   if(!document.getElementById('was-desenhos'))h.insertAdjacentHTML('afterend',B===W?t:t.split(W).join(B));monta()}).catch(function(){if(!n++)setTimeout(vai,1500)})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vai);else vai();
 })();

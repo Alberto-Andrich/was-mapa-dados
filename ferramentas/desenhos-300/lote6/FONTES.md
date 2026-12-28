@@ -1,6 +1,6 @@
 # Fontes do lote 6
 
-Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O Commons não abre nesta sessão: nome e tamanho vieram do resultado da busca; as imagens não foram olhadas.
+Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O Commons não abre nesta sessão: nome, tamanho e licença vieram do resultado da busca. As imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md); o tamanho abaixo é o do arquivo original.
 
 ## navio-qalaherriaq
 - Arquivo: https://commons.wikimedia.org/wiki/File:Anchor_Ship,_Qalaherriaq.jpg
@@ -117,7 +117,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: as figuras dos dois primeiros volumes e a prensa de Godthåb
 - https://firstamericanartmagazine.com/greenland-art-history-timeline/
   confirma: a devolução de 204 aquarelas em 1982
-- A conferir: qual página do livro a foto mostra; o texto alternativo está genérico de propósito
+- Dúvidas e conferência (28/12): a cena é jogo de bola pela legenda impressa em groenlandês (arssautut) e pela ficha da Inuit Art Foundation sobre a gravura Ak’igssiamik; falta um leitor de groenlandês confirmar. O recorte tira a gravura de baixo, em que um homem é morto
 
 ## contagem-invernos
 - Arquivo: https://commons.wikimedia.org/wiki/File:South_dakota,_lakota,_autore_orso_nero_(mato_sapo)_da_cane_solitario_(lone_dog),_conta_degli_inverni,_1900_ca.jpg
@@ -130,7 +130,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: Lone Dog, nakota, 1800 a 1871
 - https://en.wikipedia.org/wiki/Winter_count
   confirma: a ligação com as Leônidas de 1833
-- A conferir: licença exata da foto de Sailko
+- Dúvidas e conferência (28/12): fora: Licença sem prova: outras fotos de Sailko no mesmo museu são CC BY 3.0, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## mapa-campos-nippur
 - Arquivo: https://commons.wikimedia.org/wiki/File:Babylonian_cuneiform_tablet_with_a_map_from_Nippur_1550-1450_BCE.jpg
@@ -141,7 +141,11 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a planta da cidade em escala
 - https://www.csmc.uni-hamburg.de/publications/mesopotamia/2024-05-27.html
   confirma: os mapas de barro e as portas de Nippur
-- A conferir: em que museu está a placa fotografada (a foto é de Mary Harrsch); a licença é CC BY, falta a versão
+- https://www.penn.museum/collections/object/98408
+  confirma: o museu, o número CBS 13885, as medidas e a data de cerca de 1500 a.C.
+- https://www.penn.museum/sites/journal/530/
+  confirma: os canais, as aldeias e os campos do mapa
+- Dúvidas e conferência (28/12): resolvido: é a placa CBS 13885 do Penn Museum (12,5 x 11 cm), fotografada numa exposição em Washington; CC BY 2.0 confirmada na página do arquivo. A ligação entre foto e ficha é pela descrição igual
 
 ## taca-fenicia
 - Arquivo: https://commons.wikimedia.org/wiki/File:Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705.jpg
@@ -164,7 +168,9 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: os canais e as três filas de elamitas
 - https://archaeology.org/issues/online/collection/hanging-garden/secrets-of-the-seven-wonders-hanging-garden/
   confirma: a hipótese de Dalley sobre os Jardins Suspensos
-- A conferir: nome do fotógrafo e versão da licença (o arquivo vem da série da exposição de 2018, no Flickr)
+- https://www.britishmuseum.org/blog/historical-city-travel-guide-nineveh-7th-century-bc
+  confirma: que as cores mostram como os relevos teriam sido
+- Dúvidas e conferência (28/12): resolvido: Carole Raddato, CC BY-SA 2.0, confirmados na busca. As cores são a reconstituição mostrada na exposição de 2018
 
 ## camelo-persepolis
 - Arquivo: https://commons.wikimedia.org/wiki/File:Persepolis_relief_with_camel.jpg
@@ -187,7 +193,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o preparo do couro e os desenhos pintados e recortados
 - https://learner.org/?p=2085
   confirma: os artesãos inadan e o papel das mulheres
-- A conferir: fotógrafo e licença do arquivo
+- Dúvidas e conferência (28/12): fora: Licença sem prova: a ficha dizia CC BY-SA 4.0, e uma foto irmã do mesmo museu é CC BY 4.0. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## ceramica-cabila
 - Arquivo: https://commons.wikimedia.org/wiki/File:Poterie_kabyle_4.jpg
@@ -198,7 +204,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a mão das mulheres, de mãe para filha, e os pratos de cuscuz
 - https://web.prm.ox.ac.uk/LGweb/pottery/1900_38_34.htm
   confirma: a cerâmica cabila feita por mulheres, antes de 1900
-- A conferir: que forma tem a peça da foto (jarra ou prato) e a data que o Museu Britânico dá
+- Dúvidas e conferência (28/12): resolvido pela etiqueta da foto: tigela de Maatka, Argélia, século 20. Peça anônima do século 20, sem ano exato: a regra pede obra até 1930, decisão da coordenação
 
 ## navio-san
 - Arquivo: https://commons.wikimedia.org/wiki/File:San_Rock_art,_tall_ship.jpg
@@ -207,7 +213,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o navio, os mastros, os 100 km do mar, as mãos e as ovelhas, a leitura de Parkington
 - https://hakaimagazine.com/article-short/south-africa-colonialism-was-written-stone/
   confirma: o registro indígena raro da época colonial
-- A conferir: fotógrafo e licença; e que esta foto é mesmo a da pintura de Porterville (o arquivo está na categoria Groot Winterhoek, ali perto)
+- Dúvidas e conferência (28/12): fora: Licença e fotógrafo sem prova. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## placa-benin
 - Arquivo: https://commons.wikimedia.org/wiki/File:Plaque-_Two_Portuguese_with_Manillas_MET_DT6559.jpg
@@ -220,7 +226,9 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o latão trazido pelos navios
 - https://www.metmuseum.org/art/collection/search/316490
   confirma: o saque de 1897
-- A conferir: o pedido de devolução da Nigéria é fato conhecido, mas não abri uma fonte sobre isso
+- https://www.metmuseum.org/press-releases/the-met-and-ncmm-mou-2021-news
+  confirma: a devolução de duas placas do Benim à Nigéria em 2021 e a retirada do palácio em 1897
+- Dúvidas e conferência (28/12): resolvido: em 2021 o Met devolveu duas placas do Benim à Nigéria; esta não estava entre elas
 
 ## evangelho-etiopia
 - Arquivo: https://commons.wikimedia.org/wiki/File:Illuminated_Gospel_MET_DP109449.jpg
@@ -231,7 +239,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: ficha da mesma peça
 - https://smarthistory.org/illuminated-gospel
   confirma: tradução para o ge’ez e uso em procissão
-- A conferir: qual fólio o arquivo DP109449 mostra; o texto alternativo está genérico
+- Dúvidas e conferência (28/12): o arquivo mostra uma página de texto emoldurada por arco, sem cena sagrada; a ficha do Met não diz o número do fólio
 
 ## porta-kilwa
 - Arquivo: https://commons.wikimedia.org/wiki/File:Kilwa_door_in_National_Museum_Tanzania.jpg
@@ -242,7 +250,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a porta vir antes da casa
 - https://www.metmuseum.org/art/collection/search/930571
   confirma: madeira e influências do Índico
-- A conferir: se a porta fotografada é a mesma datada de meados do século 18 no artigo
+- Dúvidas e conferência (28/12): a data de meados do século 18 que o artigo dá é de outra porta, a da entrada do primeiro prédio do museu; para esta não há data em fonte. O ano 1750 ficou só para a ordem na lista. Licença CC BY-SA 4.0 confirmada
 
 ## corroboree-barak
 - Arquivo: https://commons.wikimedia.org/wiki/File:William_BARAK_-_Wurundjeri_people_-_Corroboree_-_Google_Art_Project.jpg
@@ -253,7 +261,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: os anos em que desenhou e o ponto de vista de dentro
 - https://www.agsa.sa.gov.au/collection-publications/collection/works/ceremony/22907/
   confirma: quem foi Barak e a proibição das cerimônias
-- A conferir: data exata desta folha; que a proibição era na reserva; vale perguntar à comunidade wurundjeri antes de dar destaque
+- Dúvidas e conferência (28/12): data resolvida: 1895, à mão na folha. A corporação wurundjeri expôs outro corroboree de Barak na Biblioteca Estadual de Victoria, sinal favorável, mas sobre esta folha não achei palavra da comunidade
 
 ## emas-mcrae
 - Arquivo: https://commons.wikimedia.org/wiki/File:Tommy_McRAE_-_Kwatkwat_people_-_Black_fellow_emu_hunting-Sketchbook_of_Aboriginal_activities_-_Google_Art_Project.jpg
@@ -264,7 +272,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: quem foi McRae e o trabalho como vaqueiro
 - https://library.unimelb.edu.au/asc/whats-on/exhibitions/primary-sources-50-years-of-the-archives/the_stories/drawing_our_history
   confirma: os temas e o jeito de desenhar
-- A conferir: data exata desta folha
+- Dúvidas e conferência (28/12): data exata não encontrada; os cadernos conhecidos vão de 1875 a cerca de 1891. O termo colonial está escrito à mão na própria folha, sob o desenho
 
 ## caixa-papahou
 - Arquivo: https://commons.wikimedia.org/wiki/File:Treasure_Box_(Papahou)_MET_DP140637.jpg
@@ -273,6 +281,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: data, região, material, uso e figuras de antepassados
 - https://collections.tepapa.govt.nz/object/147565
   confirma: para que serviam essas caixas e o cuidado com a cabeça
+- Dúvidas e conferência (28/12): fora: O museu Te Papa diz que estas caixas são tapu, sagradas, por contato com o dono. Na dúvida, fora.
 
 ## hana-maui
 - Arquivo: https://commons.wikimedia.org/wiki/File:Hana_Ma_Maui.jpg
@@ -283,7 +292,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o título, a data e a falta de assinatura
 - https://www.americanantiquarian.org/hawaiian-language-printing/early-printing-hawaiian
   confirma: a imprensa em língua havaiana
-- A conferir: se a cena mostra mesmo casas e montanhas, como diz o texto alternativo
+- Dúvidas e conferência (28/12): resolvido ao ver a imagem: há casas e um morro; o texto alternativo foi corrigido
 
 ## mapa-mattang
 - Arquivo: https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Mattang_type)._LOC_2010586180.jpg
@@ -302,6 +311,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: as conchas, as varetas, os nomes colados e as duas cadeias
 - https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/
   confirma: os três tipos de carta, Majuro e a década
+- Dúvidas e conferência (28/12): os nomes colados estão na ficha da Biblioteca do Congresso, mas não aparecem na foto
 
 ## tabua-mamari
 - Arquivo: https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg
@@ -312,23 +322,25 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a hipótese de escrita inventada na ilha
 - https://quaibranly.fr/en/collections/living-collections/news/new-display-cases/tresors-de-rapa-nui-lile-de-paques
   confirma: quantos objetos restam
-- A conferir: datação de 2024: uma das quatro tábuas de Roma deu século 15, mas a busca não diz qual
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10837134/
+  confirma: que a tábua do estudo de 2024 em destaque é a D, Échancrée
+- Dúvidas e conferência (28/12): resolvido: a tábua do século 15 é a D, Échancrée; as outras três de Roma, entre elas a Mamari, deram madeira dos séculos 18 ou 19
 
 ## macaco-nasca
 - Arquivo: https://commons.wikimedia.org/wiki/File:Bottle,_Monkey_MET_DP234684.jpg
 - CC0, 4000 x 3532
-- https://www.metmuseum.org/art/collection/search/308354
-  confirma: peça, data e cultura
 - https://album-online.com/detail/en/ZTdhNWE5MA/bottle-monkey-culture-nasca-alb3646352
-  confirma: a descrição do macaco mítico e da pintura antes da queima
-- A conferir: se a cauda aparece enrolada na foto; a ideia de trocas com a floresta é leitura geral, não está na ficha
+  confirma: a data, a cultura, o relevo do macaco deitado, as folhas, o macaco mítico, a costa sem macacos e a ligação com a água (texto do Met reproduzido no banco de imagens)
+- Dúvidas e conferência (28/12): resolvido ao ver a imagem: o macaco é em relevo, deitado, sem cauda enrolada clara. A página 308354 do Met é de outra garrafa e saiu das fontes
 
 ## manto-paracas
 - Arquivo: https://commons.wikimedia.org/wiki/File:Paracas_style_-_Ceremonial_mantle_with_representations_of_supernatural_beings_with_appendages_emerging_from_their_bo..._-_Google_Art_Project.jpg
 - Domínio público, 9512 x 5069
 - https://artsandculture.google.com/asset/ceremonial-mantle-with-representations-of-supernatural-beings-with-appendages-emerging-from-their-bodies/pgFczVZz8utc-g
   confirma: a peça, os seres bordados, Wari Kayan, Tello e o número de fardos
-- A conferir: data exata dada pelo MALI; peça de contexto funerário, sem corpo à mostra
+- https://digital.nga.gov.au/archive/exhibition/incas/default.cfm%3firn=236017&bioartistirn=41270&mnuid=srch&viewid=2.html
+  confirma: a data de 100 a.C. a 200 d.C. de um manto do mesmo cemitério
+- Dúvidas e conferência (28/12): a ficha do MALI não dá ano na parte lida; mantos do mesmo cemitério são datados de 100 a.C. a 200 d.C.
 
 ## tigela-kadiweu
 - Arquivo: https://commons.wikimedia.org/wiki/File:Paraguay,_caduveos_o_mbayas,_scodella_emisferica,_in_argilla_e_conterie,_xix_secolo.jpg
@@ -339,7 +351,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o nome Ejiwajegi e as ceramistas
 - https://core.ac.uk/download/268341662.pdf
   confirma: Boggiani, o livro de 1895 e a visita de Darcy Ribeiro
-- A conferir: foto, licença e museu (o arquivo não diz no resultado; peças de Boggiani estão no Pigorini, em Roma)
+- Dúvidas e conferência (28/12): fora: Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## proa-massim
 - Arquivo: https://commons.wikimedia.org/wiki/File:Canoe_splashboard_carving,_Massim_area,_Otago_Museum,_2016-01-29.jpg
@@ -350,7 +362,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o encanto que amolece os parceiros do kula
 - https://www.brooklynmuseum.org/objects/106422
   confirma: a função de barrar as ondas
-- A conferir: data da peça, autor da foto e licença
+- Dúvidas e conferência (28/12): fora: Licença sem prova: fotos irmãs do mesmo dia e museu são de Szilas, em domínio público, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## siapo-samoa
 - Arquivo: https://commons.wikimedia.org/wiki/File:Siapo_mamanu_(tapa_cloth)_-_Google_Art_Project.jpg
@@ -371,7 +383,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o biombo na Universidade de Kyoto e os navios de tributo
 - https://digital.library.manoa.hawaii.edu/items/show/31874
   confirma: as relações com a China desde 1372
-- A conferir: se o pintor era mesmo de Ryukyu
+- Dúvidas e conferência (28/12): nenhuma fonte lida diz se o pintor era de Ryukyu; o campo autor ficou só com pintor sem nome
 
 ## manto-ainu
 - Arquivo: https://commons.wikimedia.org/wiki/File:Coat,_Ainu,_Hokkaido,_1800s_AD,_attus_(bast_fiber)_-_Tokyo_National_Museum_-_Ueno_Park,_Tokyo,_Japan_-_DSC09077.jpg
@@ -392,7 +404,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: os dez anos, o envio à corte e os ovoos
 - https://boris.unibe.ch/20520/1/From_political_report.pdf
   confirma: o papel dos mapas mongóis
-- A conferir: se o arquivo é o exemplar de Tóquio (M010) ou uma cópia de 1907 ou 1910 de Berlim
+- Dúvidas e conferência (28/12): deve ser o M010 de Tóquio: o selo, o templo no centro e a proporção da folha (55 x 63 cm) batem com a ficha. Não há prova escrita de que não seja uma das cópias de Berlim, de 1907 e 1910
 
 ## arjuna-ketut-gede
 - Arquivo: https://commons.wikimedia.org/wiki/File:Arjuna_shoots_from_his_chariot_which_is_driven_by_Kresna._The_chariot_is_drawn_by_the_horses_S%C3%A9nya_and_Ibrapuspa,_Or._3390_174.tiff
@@ -403,7 +415,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: quem foi o pintor
 - https://digitalcollections.universiteitleiden.nl/view/item/230801
   confirma: as datas e o lugar dados por Leiden para os desenhos dele
-- A conferir: se o desenho Or. 3390:174 é mesmo de I Ketut Gedé (a autoria vem das notas; o título do arquivo não traz o nome)
+- Dúvidas e conferência (28/12): fora: Um homem nu, com o sexo à mostra, queima numa fogueira em cima dos cavalos; o recorte cortaria os cavalos. A autoria de I Ketut Gedé também não foi confirmada.
 
 ## tampan-lampung
 - Arquivo: https://commons.wikimedia.org/wiki/File:'Tampan'_(ship_cloth)_from_Lampung,_Sumatra,_Indonesia,_19th_century,_Honolulu_Museum_of_Art,_9744.1.JPG
@@ -422,18 +434,18 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o fac-símile, o autor da cópia e a revista
 - https://www.youscribe.com/catalogue/documents/savoirs/holle-van-der-tuuk-and-old-sundanese-epigraphy-the-cikajang-and-958582
   confirma: o pano, a região mostrada e a arca na casa de Ciela
-- A conferir: se o original ainda está em Ciela hoje; data do original
+- Dúvidas e conferência (28/12): fora: Ilegível a 800 px: linhas muito finas e claras em papel bege, com marca do Google no canto. Volta se houver versão com mais contraste.
 
 ## rei-ur-nanshe
 - Arquivo: https://commons.wikimedia.org/wiki/File:Relief_Ur-Nanshe_Louvre_AO2344.jpg
-- CC BY, 2100 x 1680, foto de Jastrow
+- CC BY 2.5, 2100 x 1680, foto de Jastrow
 - https://smarthistory.org/perforated-relief-of-ur-nanshe
   confirma: as duas cenas, a data e o achado
 - https://cdli.mpiwg-berlin.mpg.de/artifacts/431038
   confirma: a frase sobre os barcos de Dilmun e a madeira, noutra inscrição do rei
 - https://commons.wikimedia.org/wiki/Category:Relief_of_Ur-Nanshe-AO_2344
   confirma: medidas e número no Louvre
-- A conferir: versão exata da licença CC BY; a falta de madeira grande na Suméria é dado geral
+- Dúvidas e conferência (28/12): licença resolvida: CC BY 2.5 na página do arquivo; a falta de madeira grande na Suméria é dado geral
 
 ## caca-sakcagozu
 - Arquivo: https://commons.wikimedia.org/wiki/File:Hittite_lion-hunt_scene_from_Sak%C3%A7ag%C3%B6z%C3%BC,_Turkey._C._750_BCE._Pergamon_Museum.jpg
@@ -454,7 +466,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: os três pratos com a mesma cena
 - https://www.royalbcmuseum.bc.ca/100/object/haida-argillite-chest-by-charles-edenshaw/
   confirma: quem foi Edenshaw e a venda a colecionadores
-- A conferir: versão da licença; no mito, o Corvo busca as partes femininas que faltavam: a cena pode trazer esse desenho, olhar antes de mostrar a crianças
+- Dúvidas e conferência (28/12): fora: Versão da licença sem prova. A imagem não mostra nada impróprio e serve para crianças; a história haida fala das partes do corpo da mulher.
 
 ## mapa-cuauhtinchan
 - Arquivo: https://commons.wikimedia.org/wiki/File:Mapa_de_Cuautinchan_II.jpeg
@@ -465,11 +477,11 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a saída de Chicomoztoc no alto à esquerda e Cholula
 - https://hnn.us/article/115868
   confirma: os quinze estudiosos, os cinco anos e a migração
-- A conferir: onde está hoje; a obra tem cenas de sacrifício em tamanho miúdo, segundo a resenha de Harvard: olhar antes de ampliar
+- Dúvidas e conferência (28/12): fora: Não serve para crianças: a 1600 px já se veem cenas de sacrifício, com gente flechada e sangue. A 800 px as figuras não se leem.
 
 ## expedicao-punt
 - Arquivo: https://commons.wikimedia.org/wiki/File:Relief_of_Hatshepsut's_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg
-- A conferir no Commons, 3264 x 2211, foto de Σταύρος
+- CC BY 2.0, 3264 x 2211, foto de Σταύρος
 - https://commons.wikimedia.org/wiki/File:Relief_of_Hatshepsut's_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg
   confirma: os soldados com ramos e machados
 - https://egyptianmuseumcairo.eg/artefacts/wall-reliefs-with-scenes-of-an-expedition-to-punti
@@ -478,7 +490,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a carga: árvores de mirra e um babuíno
 - https://scalar.usc.edu/works/marvels-of-materials/punt-1
   confirma: as plantas e os bichos como pista do lugar
-- A conferir: licença da foto; restos de cor no relevo
+- Dúvidas e conferência (28/12): resolvido: CC BY 2.0, confirmada na página do arquivo; o relevo tem cor
 
 ## mestre-shantarakshita
 - Arquivo: https://commons.wikimedia.org/wiki/File:Shantirakshita_-_Google_Art_Project.jpg
@@ -487,7 +499,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: as cenas da vida, o rei e Samye
 - https://artsandculture.google.com/asset/wd/5wH9zu7ONK1z0w
   confirma: a data, o material e a chegada com ouro e presentes
-- A conferir: pintura religiosa budista, exposta ao público pelo museu
+- Dúvidas e conferência (28/12): fora: Pintura de devoção budista, com mestres e Buda. Imagem sagrada: na dúvida, fora.
 
 ## caca-marfim-alasca
 - Arquivo: https://commons.wikimedia.org/wiki/File:Alaska,_eschimesi,_lastra_di_zanna_di_tricheco_con_incisioni_di_caccia,_dal_nord-ovest_01_slitta_con_renne_e_caccia_ai_tricheci.jpg
@@ -498,7 +510,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a gravação inupiat e seus temas
 - https://www.spri.cam.ac.uk/museum/catalogue/article/y2018.3.5/
   confirma: um arco de broca com aldeia, dança e caçadas
-- A conferir: data, museu, fotógrafo e licença; se a peça é inupiat ou iupique; a introdução das renas (relatórios do governo dos EUA de 1894 citados no Commons)
+- Dúvidas e conferência (28/12): fora: Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## tabriz-matrakci
 - Arquivo: https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_Map_of_Tabriz.JPG
@@ -509,7 +521,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a marcha de Istambul a Bagdá e Tabriz
 - https://www.facsimiles.com/facsimiles/menazilname
   confirma: a data de 1537 e a campanha de 1533 a 1536
-- A conferir: o lote 2 tem Istambul e Bagdá do mesmo livro; esta é outra página
+- Dúvidas e conferência (28/12): resolvido: a página é a de Tabriz, diferente das que estão no lote 2
 
 ## kinzembe-kongo
 - Arquivo: https://commons.wikimedia.org/wiki/File:Kinzembe_or_Zamba_kya_Mfumu,_Kongo-related_people,_Democratic_Republic_of_Congo,_or_Angola,_possibly_19th_century_AD,_raffia_palm_fiber_-_Textile_Museum,_George_Washington_University_-_DSC09766.JPG
@@ -522,7 +534,11 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: as etapas do trabalho
 - https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/patterns-without-end
   confirma: o uso como dinheiro
-- A conferir: o que é e como se usava a peça; os fatos citados são sobre a ráfia kongo em geral
+- https://collectionstories.museum.gwu.edu/?p=3894
+  confirma: que é uma capa de homens kongo de alta posição, usada sobre a pele, com borlas na frente e atrás, e o busto em Roma
+- https://en.wikipedia.org/wiki/Kongo_textiles
+  confirma: a morte do embaixador Antonio Manuel em 1608 e o retrato com a capa
+- Dúvidas e conferência (28/12): resolvido: é capa de homem de alta posição
 
 ## rafia-kuba
 - Arquivo: https://commons.wikimedia.org/wiki/File:Fabric,_raffia_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DSC05968.JPG
@@ -535,18 +551,18 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o uso em funerais
 - https://exchange.umma.umich.edu/system/local_files/files/000/000/222/original/Adams_Kuba_Embroidered_Cloth.pdf
   confirma: as dezessete maneiras de repetir um desenho (Monni Adams)
-- A conferir: data da peça; quantas das dezessete o artigo atribui aos kuba
+- Dúvidas e conferência (28/12): data da peça não encontrada; o artigo de Monni Adams cita o matemático Donald Crowe sobre os padrões, e o texto diz boa parte, sem número
 
 ## pedra-tjangvide
 - Arquivo: https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide.jpg
-- CC BY-SA 4.0, 2448 x 3264, foto de Berig
+- CC BY-SA 1.0, 2448 x 3264, foto de Berig
 - https://en.wikipedia.org/wiki/Tj%C3%A4ngvide_image_stone
   confirma: medidas, achado em 1844, museu, runas e navio
 - https://www.worldtreeproject.org/document/777
   confirma: o cavalo, o navio e a mulher com o chifre
 - https://www.worldtreeproject.org/document/121
   confirma: a data de 700 a 800 e outra leitura possível, a do herói Sigurd
-- A conferir: as fontes divergem na data: 700-800 ou 800-1099 (museu)
+- Dúvidas e conferência (28/12): licença corrigida: a busca mostra CC BY-SA 1.0 e GFDL na página do arquivo, e não 4.0. As fontes divergem na data, e o texto diz isso
 
 ## pente-kandy
 - Arquivo: https://commons.wikimedia.org/wiki/File:Ceylon,_17th-18th_century_-_Comb_with_Devi_and_Attendants_-_1966.148_-_Cleveland_Museum_of_Art.tif
@@ -559,18 +575,20 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o uso no penteado de mulheres da elite
 - https://www.michaelbackmanltd.com/archived_objects/sri-lankan-ivory-comb-kotte
   confirma: o pente no inventário dinamarquês de 1690 (página de antiquário)
-- A conferir: se este pente tem dentes nos dois lados; confirmar o dado de 1690 em fonte de museu
+- Dúvidas e conferência (28/12): resolvido ao ver a imagem: há tocos de dentes em cima e embaixo, e a figura central está em pé. O dado de 1690 segue só em página de antiquário, que cita o catálogo da Kunstkammer dinamarquesa
 
 ## contas-borneu
 - Arquivo: https://commons.wikimedia.org/wiki/File:Beadwork_panel_from_a_baby_carrier,_Borneo,_Kalimantan,_Apo-Kayan_Dayak,_19th_century,_HAA.JPG
-- A conferir no Commons, 2985 x 1320, foto de a conferir no Commons
+- CC0, 2985 x 1320, foto de Hiart
 - https://penn.museum/sites/expedition/baby-carriers
   confirma: o ba’, os materiais e os motivos por posição social
 - https://metmuseum.org/art/collection/search/754956
   confirma: a proteção quando a mãe sai com o bebê nas costas
 - https://www.roots.gov.sg/Collection-Landing/listing/1456626
   confirma: o painel virado para trás como proteção
-- A conferir: licença e autor da foto
+- https://free-images.com/display/beadwork_panel_from_baby.html
+  confirma: a licença CC0, o tamanho, o fotógrafo Hiart e o museu (cópia da ficha do Commons)
+- Dúvidas e conferência (28/12): resolvido: foto de Hiart, CC0
 
 ## tigela-yupik
 - Arquivo: https://commons.wikimedia.org/wiki/File:1883_Bemalte_Essschale_der_Yupik-Eskimo_anagoria.JPG
@@ -581,7 +599,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: quem fazia, para que servia e os desenhos de família
 - https://artsandculture.google.com/asset/wooden-dish/QQHnP1t5NB1SNQ
   confirma: a peça do Smithsonian com o caribu e o seu espírito
-- A conferir: o que está pintado e se a pintura é mesmo no fundo; licença; museu (o fotógrafo Anagoria registra o Museu Etnológico de Berlim)
+- Dúvidas e conferência (28/12): fora: Licença sem prova. A página do arquivo não apareceu na busca e o Commons não abriu.
 
 ## liteira-chimu
 - Arquivo: https://commons.wikimedia.org/wiki/File:Chim%C3%BA_style_-_Detail_of_Chim%C3%BA_mantle_-_Google_Art_Project.jpg
@@ -600,7 +618,11 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: outras gravuras de Kepohoni
 - https://www.americanantiquarian.org/hawaiian-language-engravings
   confirma: os alunos de Lahainaluna e o cobre
-- A conferir: qual instituição guarda a folha; se há casas na cena
+- https://www.americanantiquarian.org/node/12835
+  confirma: a encosta do Hualalai, a casa de Asa Thurston e o acervo
+- https://hyperallergic.com/845194/tracing-the-colonial-causes-of-mauis-wildfires-through-19th-century-engravings/
+  confirma: quem era Persis Thurston, filha de missionário e professora de desenho
+- Dúvidas e conferência (28/12): resolvido: há exemplar na American Antiquarian Society, e a casa é a do missionário Asa Thurston. O inventário diz cerca de 1836; a lista digital diz 1839
 
 ## masi-fiji
 - Arquivo: https://commons.wikimedia.org/wiki/File:Tapa_Cloth_(Fiji),_19th_century_(CH_18344477).jpg
@@ -611,7 +633,9 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: o trabalho das mulheres
 - https://artistproject.metmuseum.org/art/collection/search/316402
   confirma: os presentes, as alianças e os cortejos
-- A conferir: licença exata do arquivo do Cooper Hewitt
+- https://collection.cooperhewitt.org/objects/18344477/
+  confirma: a peça, a origem em Fiji, a data e a imagem em domínio público
+- Dúvidas e conferência (28/12): resolvido: domínio público na página do Cooper Hewitt
 
 ## manta-dine
 - Arquivo: https://commons.wikimedia.org/wiki/File:Chief's_blanket_MET_DP-17955-001.jpg
@@ -622,7 +646,7 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: por que se chama de chefe e a trama quase impermeável
 - https://www.metmuseum.org/art/collection/search/823659
   confirma: as mantas do Met e suas datas
-- A conferir: qual das mantas do Met (1855-60, cerca de 1865 ou 1865-70) o arquivo mostra; o transporte a cavalo é leitura geral
+- Dúvidas e conferência (28/12): pelos losangos é uma manta da terceira fase, que o Met situa entre 1860 e 1880; o número da peça não foi confirmado, e a data larga ficou. O transporte a cavalo é leitura geral
 
 ## mapa-meddo
 - Arquivo: https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Meddo_type)._LOC_2010586181.jpg
@@ -631,4 +655,4 @@ Tudo por busca na internet: "confirma" é o que o trecho lido da página diz. O 
   confirma: a cadeia Ralik, Kwajalein, Jaluit e o tempo de viagem no lugar da escala
 - https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/
   confirma: os três tipos de carta, Majuro e a década
-- A conferir: se o arquivo .jpg existe com este nome (a busca mostrou o .tif de mesmo tamanho)
+- Dúvidas e conferência (28/12): resolvido: o arquivo .jpg existe e foi baixado

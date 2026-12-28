@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Página Desenhos e ilustrações 2.0.0, nas 4 línguas. Um comando só: python3 -B gera.py
+"""Página Desenhos e ilustrações 2.1.0, nas 4 línguas. Um comando só: python3 -B gera.py
 Junta as 60 e os lotes 1 a 6, aplica complemento.py, tira repetidas e obras sem imagem em v1/leves-h ou sem licença certa, e grava aqui
-corpo-2.0.0-XX.html, cabeca-XX.html e relatorio.txt. Não escreve em v1/ nem em worker/.
+corpo-2.1.0-XX.html, cabeca-XX.html e relatorio.txt. Não escreve em v1/ nem em worker/.
 --todas PASTA : põe também as obras sem imagem, só para medir o tamanho; grava em PASTA (nunca publicar)."""
 import gzip, html, json, os, re, sys, unicodedata, urllib.parse
 sys.dont_write_bytecode = True
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__)); L300 = os.path.dirname(D); R = os.path.dirname(os.path.dirname(L300)); sys.path.insert(0, D)
 import complemento as C, textos as P
-V = '2.0.0'; DATA = '2026-12-28'; LG = ['pt', 'en', 'es', 'fr']; LIMITE = 260 * 1024
+V = '2.1.0'; DATA = '2026-12-28'; LG = ['pt', 'en', 'es', 'fr']; LIMITE = 260 * 1024
 TODAS = '--todas' in sys.argv; SAI = sys.argv[sys.argv.index('--todas') + 1] if TODAS else D; os.makedirs(SAI, exist_ok=True)
 T = P.T; e = lambda s: html.escape(s, quote=True)
 WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'; SITE = 'https://www.worldadventuresociety.org'; CAM = '/content/drawings-and-illustrations'

@@ -2,8 +2,8 @@
  {
   "id": "navio-qalaherriaq",
   "arquivo": "Anchor Ship, Qalaherriaq.jpg",
-  "w": 1611,
-  "h": 1039,
+  "w": 1600,
+  "h": 1032,
   "pagina": "https://commons.wikimedia.org/wiki/File:Anchor_Ship,_Qalaherriaq.jpg",
   "autor": {
    "pt": "Qalaherriaq (Erasmus Augustine Kallihirua)",
@@ -59,22 +59,23 @@
    "fr": "Les livres sur la recherche de Franklin ont été écrits par les officiers. Ici, c’est le guide qui dessine le navire, un des hommes qui connaissaient cette côte et payèrent cher leur aide. Il mourut de tuberculose en 1856."
   },
   "alt": {
-   "pt": "Desenho de um navio a vela com a âncora, em traço simples sobre papel",
-   "en": "Drawing of a sailing ship with its anchor, in simple lines on paper",
-   "es": "Dibujo de un barco de vela con su ancla, en trazo sencillo sobre papel",
-   "fr": "Dessin d’un voilier avec son ancre, au trait simple sur papier"
+   "pt": "Desenho a tinta de um navio de três mastros ancorado, de velas recolhidas e com gente no convés; ao longe, outro navio, pequeno",
+   "en": "Ink drawing of a three-masted ship at anchor, sails furled and people on deck; in the distance, another small ship",
+   "es": "Dibujo a tinta de un barco de tres mástiles anclado, con las velas recogidas y gente en cubierta; a lo lejos, otro barco pequeño",
+   "fr": "Dessin à l’encre d’un trois-mâts à l’ancre, voiles serrées, avec du monde sur le pont ; au loin, un autre petit navire"
   },
   "aviso": "",
   "fontes": [
    "https://artsandculture.google.com/asset/drawing-of-a-ship-with-its-anchor-erasmus-augustine-kallihirua-qalasirssuaq/awHZRrRCyCMNFw",
    "https://www.rmg.co.uk/collections/objects/rmgc-object-14286"
-  ]
+  ],
+  "chave": "Anchor_Ship__Qalaherriaq-fe8e0c08"
  },
  {
   "id": "marfim-angokwazhuk",
   "arquivo": "Engraved walrus tusk by Angokwazhuk (Happy Jack).JPG",
-  "w": 4974,
-  "h": 912,
+  "w": 1600,
+  "h": 293,
   "pagina": "https://commons.wikimedia.org/wiki/File:Engraved_walrus_tusk_by_Angokwazhuk_(Happy_Jack).JPG",
   "autor": {
    "pt": "Angokwazhuk (Happy Jack)",
@@ -118,10 +119,10 @@
    "fr": "Angokwazhuk dessine sur l’ivoire"
   },
   "legenda": {
-   "pt": "Uma presa de morsa inteira, riscada com ponta fina e escurecida com grafite. Angokwazhuk era um caçador iñupiaq da península de Seward. Uma caçada no inverno de 1891 terminou mal: os pés congelaram e ele os perdeu. Passou a viver da gravura e, em 1900, foi para Nome, cidade cheia de gente de fora.",
-   "en": "A whole walrus tusk, incised with a fine point and darkened with graphite. Angokwazhuk was an Iñupiaq hunter from the Seward Peninsula. A hunt in the winter of 1891 went wrong: his feet froze and he lost them both. He turned to engraving for a living and in 1900 moved to Nome, a town full of newcomers.",
-   "es": "Un colmillo de morsa entero, grabado con punta fina y oscurecido con grafito. Angokwazhuk era un cazador iñupiaq de la península de Seward. Una cacería en el invierno de 1891 acabó mal: se le congelaron los pies y los perdió. Pasó a vivir del grabado y en 1900 se fue a Nome, ciudad llena de forasteros.",
-   "fr": "Une défense de morse entière, incisée à la pointe fine et noircie au graphite. Angokwazhuk était un chasseur iñupiaq de la péninsule de Seward. Une chasse de l’hiver 1891 tourna mal : ses pieds gelèrent et il les perdit. Il vécut dès lors de la gravure et partit en 1900 pour Nome, ville pleine de nouveaux venus."
+   "pt": "Presa de morsa riscada com ponta fina e escurecida com grafite. Traz dois retratos, o nome Happy Jack, apelido inglês de Angokwazhuk, e uma aldeia de casas redondas. Caçador iñupiaq da península de Seward, ele perdeu os pés, congelados, numa caçada do inverno de 1891. Passou a viver da gravura e em 1900 foi para Nome.",
+   "en": "A walrus tusk incised with a fine point and darkened with graphite. It carries two portraits, the name Happy Jack, Angokwazhuk’s English nickname, and a village of rounded houses. An Iñupiaq hunter from the Seward Peninsula, he lost his frozen feet on a hunt in the winter of 1891. He then lived by engraving and in 1900 moved to Nome.",
+   "es": "Colmillo de morsa grabado con punta fina y oscurecido con grafito. Lleva dos retratos, el nombre Happy Jack, apodo inglés de Angokwazhuk, y una aldea de casas redondas. Cazador iñupiaq de la península de Seward, perdió los pies, congelados, en una cacería del invierno de 1891. Pasó a vivir del grabado y en 1900 se fue a Nome.",
+   "fr": "Défense de morse incisée à la pointe fine et noircie au graphite. Elle porte deux portraits, le nom Happy Jack, surnom anglais d’Angokwazhuk, et un village de maisons rondes. Chasseur iñupiaq de la péninsule de Seward, il perdit ses pieds gelés lors d’une chasse, l’hiver 1891. Il vécut ensuite de la gravure et partit pour Nome en 1900."
   },
   "importa": {
    "pt": "Gravar marfim é costume antigo no Ártico. Angokwazhuk levou esse saber para um comércio novo e ensinou outros. Assinava o nome, coisa rara, e por isso a história guardou quem ele era.",
@@ -130,23 +131,24 @@
    "fr": "Graver l’ivoire est une vieille coutume de l’Arctique. Angokwazhuk porta ce savoir dans un commerce nouveau et l’enseigna à d’autres. Il signait, chose rare, et l’histoire a donc gardé son nom."
   },
   "alt": {
-   "pt": "Presa de morsa comprida e curva, clara, com desenhos finos gravados em cinza ao longo da superfície",
-   "en": "Long curved pale walrus tusk with fine grey engraved drawings along its surface",
-   "es": "Colmillo de morsa largo y curvo, claro, con dibujos finos grabados en gris a lo largo de la superficie",
-   "fr": "Longue défense de morse courbe et claire, couverte de fins dessins gravés en gris"
+   "pt": "Presa de morsa clara e curva, com dois retratos em medalhão e uma aldeia de casas redondas gravados em cinza",
+   "en": "Pale curved walrus tusk engraved in grey with two portraits in ovals and a village of rounded houses",
+   "es": "Colmillo de morsa claro y curvo, con dos retratos en medallón y una aldea de casas redondas grabados en gris",
+   "fr": "Défense de morse claire et courbe, gravée en gris de deux portraits en médaillon et d’un village de maisons rondes"
   },
   "aviso": "",
   "fontes": [
    "https://lam.alaska.gov/press/releases/Sheldon-Jackson-Museum-August-2021-Artifacts-of-the-Month-are-Walrus-Ivory-Artifacts",
    "https://portal.hearstmuseum.berkeley.edu/catalog/7795ba75-cc68-4971-98e5-5669abf4dac9",
    "https://b.asp.si.edu/exhibitions/infinityofnations/arctic-subarctic/053086.html"
-  ]
+  ],
+  "chave": "Engraved_walrus_tusk_by_Angokwazhuk__Happy_Jack_-d9120b96"
  },
  {
   "id": "renas-turi",
   "arquivo": "Johan Turi Rajd.jpg",
-  "w": 2503,
-  "h": 1724,
+  "w": 1600,
+  "h": 1102,
   "pagina": "https://commons.wikimedia.org/wiki/File:Johan_Turi_Rajd.jpg",
   "autor": {
    "pt": "Johan Turi",
@@ -190,10 +192,10 @@
    "fr": "La file de rennes de Johan Turi"
   },
   "legenda": {
-   "pt": "Renas em fila, na mudança de acampamento: em sueco essa caravana se chama rajd. O desenho é de Johan Turi, sámi, caçador de lobos e criador de renas. Num trem, em 1904, ele contou à artista dinamarquesa Emilie Demant que queria escrever sobre seu povo. O livro saiu em 1910, em sámi e em dinamarquês.",
-   "en": "Reindeer in single file, moving camp: in Swedish this caravan is called a rajd. The drawing is by Johan Turi, a Sámi wolf hunter and reindeer herder. On a train in 1904 he told the Danish artist Emilie Demant that he wanted to write about his people. The book came out in 1910, in Sámi and Danish.",
-   "es": "Renos en fila, en plena mudanza de campamento: en sueco esa caravana se llama rajd. El dibujo es de Johan Turi, sami, cazador de lobos y criador de renos. En un tren, en 1904, le contó a la artista danesa Emilie Demant que quería escribir sobre su pueblo. El libro salió en 1910, en sami y en danés.",
-   "fr": "Des rennes en file, lors d’un changement de campement : en suédois, cette caravane s’appelle un rajd. Le dessin est de Johan Turi, Sámi, chasseur de loups et éleveur de rennes. Dans un train, en 1904, il confia à l’artiste danoise Emilie Demant qu’il voulait écrire sur son peuple. Le livre parut en 1910, en sámi et en danois."
+   "pt": "Em cima, o rebanho guiado por gente de esqui; embaixo, renas em fila puxam trenós, caravana que em sueco se chama rajd. O desenho é de Johan Turi, sámi, caçador de lobos e criador de renas. Num trem, em 1904, ele contou à artista dinamarquesa Emilie Demant que queria escrever sobre seu povo. O livro saiu em 1910.",
+   "en": "Above, the herd led by people on skis; below, reindeer in single file pull sleds, a caravan called rajd in Swedish. The drawing is by Johan Turi, a Sámi wolf hunter and reindeer herder. On a train in 1904 he told the Danish artist Emilie Demant he wanted to write about his people. The book came out in 1910.",
+   "es": "Arriba, el rebaño guiado por gente en esquís; abajo, renos en fila tiran de trineos, caravana que en sueco se llama rajd. El dibujo es de Johan Turi, sami, cazador de lobos y criador de renos. En un tren, en 1904, contó a la artista danesa Emilie Demant que quería escribir sobre su pueblo. El libro salió en 1910.",
+   "fr": "En haut, un troupeau mené par des skieurs ; en bas, des rennes en file tirent des traîneaux, caravane appelée rajd en suédois. Le dessin est de Johan Turi, Sámi, chasseur de loups et éleveur de rennes. En 1904, dans un train, il dit à la Danoise Emilie Demant qu’il voulait écrire sur son peuple. Le livre parut en 1910."
   },
   "importa": {
    "pt": "É tido como o primeiro livro não religioso escrito em língua sámi por um sámi. Até então, quem descrevia o povo das renas eram viajantes e padres. Turi desenhou o caminho por dentro, com quem anda nele.",
@@ -202,23 +204,24 @@
    "fr": "On le tient pour le premier livre non religieux écrit en langue sámie par un Sámi. Jusque-là, voyageurs et pasteurs décrivaient le peuple des rennes. Turi dessina la piste de l’intérieur, en homme qui la suit."
   },
   "alt": {
-   "pt": "Desenho em traço simples de renas em fila, conduzidas numa caravana",
-   "en": "Simple line drawing of reindeer walking in single file in a caravan",
-   "es": "Dibujo de trazo sencillo de renos en fila, conducidos en caravana",
-   "fr": "Dessin au trait simple de rennes marchant en file dans une caravane"
+   "pt": "Desenho em traço simples: em cima, um grande rebanho de renas com gente de esqui e cães; embaixo, renas em fila puxando trenós",
+   "en": "Simple line drawing: above, a large reindeer herd with people on skis and dogs; below, reindeer in single file pulling sleds",
+   "es": "Dibujo de trazo sencillo: arriba, un gran rebaño de renos con gente en esquís y perros; abajo, renos en fila que tiran de trineos",
+   "fr": "Dessin au trait simple : en haut, un grand troupeau de rennes avec des gens à ski et des chiens ; en bas, des rennes en file tirant des traîneaux"
   },
   "aviso": "",
   "fontes": [
    "https://link.springer.com/doi/10.1186/1746-4269-9-57",
    "https://muse.jhu.edu/article/471323/pdf",
    "https://www.laits.utexas.edu/sami/diehtu/giella/folk/turi.htm"
-  ]
+  ],
+  "chave": "Johan_Turi_Rajd-20bcac53"
  },
  {
   "id": "cavaleiro-arapaho",
   "arquivo": "Horse and Rider (Henderson Ledger Artist A) MET DP258293.jpg",
-  "w": 3774,
-  "h": 1757,
+  "w": 1600,
+  "h": 745,
   "pagina": "https://commons.wikimedia.org/wiki/File:Horse_and_Rider_(Henderson_Ledger_Artist_A)_MET_DP258293.jpg",
   "autor": {
    "pt": "Artista A do livro de Frank Henderson, arapaho",
@@ -274,23 +277,24 @@
    "fr": "Autrefois, les exploits se peignaient sur peau de bison. Les troupeaux détruits et la vie enfermée dans la réserve, les guerriers dessinèrent sur du papier de bureau. La mémoire du cheval et de la plaine a tenu sur ces pages."
   },
   "alt": {
-   "pt": "Desenho colorido de um cavalo com seu cavaleiro, de lado, em folha larga e baixa de papel antigo",
-   "en": "Coloured drawing of a horse and its rider in profile, on a wide, low sheet of old paper",
-   "es": "Dibujo en color de un caballo con su jinete, de perfil, en una hoja ancha y baja de papel antiguo",
-   "fr": "Dessin en couleur d’un cheval et de son cavalier, de profil, sur une feuille ancienne large et basse"
+   "pt": "Desenho a lápis de cor de um cavaleiro de chapéu, com lança vermelha e escudo redondo, num cavalo branco a galope, em papel pautado",
+   "en": "Coloured pencil drawing of a rider in a hat, with a red lance and round shield, on a galloping white horse, on ruled paper",
+   "es": "Dibujo a lápiz de color de un jinete con sombrero, lanza roja y escudo redondo, en un caballo blanco al galope, sobre papel rayado",
+   "fr": "Dessin au crayon de couleur d’un cavalier coiffé d’un chapeau, avec lance rouge et bouclier rond, sur un cheval blanc au galop, papier réglé"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/318361",
    "https://www.cowboysindians.com/?p=235022",
    "https://hoodmuseum.dartmouth.edu/objects/2007.65.50"
-  ]
+  ],
+  "chave": "Horse_and_Rider__Henderson_Ledger_Artist_A__MET_DP258293-ca3d078f"
  },
  {
   "id": "codice-nuttall",
   "arquivo": "Codex Zouche-Nuttall 02.jpg",
-  "w": 3888,
-  "h": 2592,
+  "w": 1600,
+  "h": 1067,
   "pagina": "https://commons.wikimedia.org/wiki/File:Codex_Zouche-Nuttall_02.jpg",
   "autor": {
    "pt": "Pintores mixtecos (ñuu savi)",
@@ -346,22 +350,29 @@
    "fr": "C’est l’un des rares livres du Mexique antérieurs à l’arrivée des Espagnols encore conservés. Il rapporte alliances, voyages et guerres avec noms et dates, racontés par le peuple qui les vécut, sans interprète européen."
   },
   "alt": {
-   "pt": "Duas páginas dobradas de um manuscrito pintado, com figuras de perfil, sinais e bolinhas em cores vivas sobre fundo claro",
-   "en": "Two folded pages of a painted manuscript with figures in profile, signs and dots in bright colours on a pale ground",
-   "es": "Dos páginas plegadas de un manuscrito pintado, con figuras de perfil, signos y puntos en colores vivos sobre fondo claro",
-   "fr": "Deux pages pliées d’un manuscrit peint, avec des figures de profil, des signes et des points aux couleurs vives sur fond clair"
+   "pt": "Livro pintado aberto em sanfona, com duas páginas cheias de figuras de perfil, templos e bolinhas em vermelho, amarelo e azul",
+   "en": "Painted book opened like a concertina, two pages full of figures in profile, temples and dots in red, yellow and blue",
+   "es": "Libro pintado abierto en acordeón, con dos páginas llenas de figuras de perfil, templos y puntos en rojo, amarillo y azul",
+   "fr": "Livre peint ouvert en accordéon, deux pages pleines de figures de profil, de temples et de points rouges, jaunes et bleus"
   },
   "aviso": "",
   "fontes": [
    "https://artsandculture.google.com/asset/codex-zouche-nuttall/pwE84y1jATj0zw?hl=en",
    "https://library.ucdavis.edu/?p=12991"
+  ],
+  "chave": "Codex_Zouche-Nuttall_02-f9a59d18",
+  "recorte": [
+   0,
+   0.07,
+   1,
+   0.88
   ]
  },
  {
   "id": "mapa-quetzalecatzin",
   "arquivo": "Codex Quetzalecatzin.jpg",
-  "w": 11749,
-  "h": 14482,
+  "w": 1600,
+  "h": 1972,
   "pagina": "https://commons.wikimedia.org/wiki/File:Codex_Quetzalecatzin.jpg",
   "autor": {
    "pt": "Pintores nahuas",
@@ -417,23 +428,24 @@
    "fr": "Il reste moins de cent cartes de cette époque faites par des autochtones des Amériques. Celle-ci servait à prouver à qui était la terre, quand un dessin bien fait pouvait défendre une communauté devant la Couronne."
   },
   "alt": {
-   "pt": "Mapa pintado em tons de verde, azul e vermelho, com figuras humanas sentadas, rios, caminhos e igrejas",
-   "en": "Painted map in greens, blues and reds with seated human figures, rivers, roads and churches",
-   "es": "Mapa pintado en tonos verdes, azules y rojos, con figuras humanas sentadas, ríos, caminos e iglesias",
-   "fr": "Carte peinte en verts, bleus et rouges, avec des figures humaines assises, des rivières, des chemins et des églises"
+   "pt": "Mapa pintado em tons de areia e verde-escuro: à esquerda, fileiras de figuras sentadas; à direita, rios, estradas, árvores e igrejas",
+   "en": "Map painted in sand and dark green: on the left, rows of seated figures; on the right, rivers, roads, trees and churches",
+   "es": "Mapa pintado en tonos de arena y verde oscuro: a la izquierda, filas de figuras sentadas; a la derecha, ríos, caminos, árboles e iglesias",
+   "fr": "Carte peinte dans des tons de sable et de vert sombre : à gauche, des rangées de figures assises ; à droite, rivières, routes, arbres et églises"
   },
   "aviso": "",
   "fontes": [
    "https://blogs.loc.gov/maps/2017/11/the-codex-quetzelecatzin/",
    "https://www.nationalgeographic.com/history/article/rare-aztec-map-mexico-codex-quetzalecatzin",
    "https://www.livescience.com/61004-rare-mexico-map.html"
-  ]
+  ],
+  "chave": "Codex_Quetzalecatzin-cd0ce390"
  },
  {
   "id": "codice-dresden",
   "arquivo": "Dresden Codex pp.58-62 78.jpg",
-  "w": 2667,
-  "h": 1008,
+  "w": 1600,
+  "h": 605,
   "pagina": "https://commons.wikimedia.org/wiki/File:Dresden_Codex_pp.58-62_78.jpg",
   "autor": {
    "pt": "Escribas maias",
@@ -489,23 +501,24 @@
    "fr": "Quatre livres mayas seulement ont échappé à la destruction. Celui-ci montre des générations scrutant le ciel et prenant note, jusqu’à suivre Vénus et les éclipses en chiffres. Il a aussi aidé à déchiffrer l’écriture maya."
   },
   "alt": {
-   "pt": "Seis páginas estreitas lado a lado, cheias de glifos, pontos, barras e pequenas figuras em preto, vermelho e azul",
-   "en": "Six narrow pages side by side, full of glyphs, dots, bars and small figures in black, red and blue",
-   "es": "Seis páginas estrechas una al lado de otra, llenas de glifos, puntos, barras y pequeñas figuras en negro, rojo y azul",
-   "fr": "Six pages étroites côte à côte, remplies de glyphes, de points, de barres et de petites figures en noir, rouge et bleu"
+   "pt": "Seis páginas estreitas lado a lado, com glifos, pontos e barras em preto e vermelho; na última, água azul cai sobre fundo vermelho-escuro",
+   "en": "Six narrow pages side by side, with glyphs, dots and bars in black and red; on the last, blue water falls against a dark red ground",
+   "es": "Seis páginas estrechas, una al lado de otra, con glifos, puntos y barras en negro y rojo; en la última, agua azul cae sobre fondo rojo oscuro",
+   "fr": "Six pages étroites côte à côte, avec glyphes, points et barres en noir et rouge ; sur la dernière, de l’eau bleue tombe sur fond rouge sombre"
   },
   "aviso": "",
   "fontes": [
    "https://www.loc.gov/item/2021667917/",
    "https://www.csmc.uni-hamburg.de/publications/aom/023-en.html",
    "https://en.wikipedia.org/wiki/Dresden_Codex"
-  ]
+  ],
+  "chave": "Dresden_Codex_pp_58-62_78-67db1bd6"
  },
  {
   "id": "quipu-inca",
   "arquivo": "Fragmentary quipu (khipu), a main cord with top, subsidiary, & tertiary cords, Inca, Peru, Late Horizon, 1476-1534 AD, cotton, plant & camelid fiber, indigo & red dye - Dallas Museum of Art - DSC04704.jpg",
-  "w": 5015,
-  "h": 3548,
+  "w": 1600,
+  "h": 1132,
   "pagina": "https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_(khipu),_a_main_cord_with_top,_subsidiary,_%26_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_%26_camelid_fiber,_indigo_%26_red_dye_-_Dallas_Museum_of_Art_-_DSC04704.jpg",
   "autor": {
    "pt": "Quipucamayoc incas",
@@ -561,10 +574,10 @@
    "fr": "Les Incas ont gouverné un territoire de milliers de kilomètres sans papier ni lettres. En 1912, Leland Locke montra que les nœuds étaient des nombres décimaux. Certains quipus gardent-ils aussi des récits ? On l’ignore encore."
   },
   "alt": {
-   "pt": "Cordão horizontal com muitos fios pendentes, em tons de bege, marrom, azul e vermelho, com nós em várias alturas",
-   "en": "Horizontal cord with many hanging strings in beige, brown, blue and red, knotted at different heights",
-   "es": "Cordón horizontal con muchos hilos colgantes, en tonos beige, marrón, azul y rojo, con nudos a varias alturas",
-   "fr": "Cordon horizontal d’où pendent de nombreux fils beiges, bruns, bleus et rouges, noués à diverses hauteurs"
+   "pt": "Cordão horizontal com dezenas de fios pendentes cheios de nós, em tons de bege e marrom, sobre fundo cinza",
+   "en": "Horizontal cord with dozens of hanging strings full of knots, in beige and brown, against a grey background",
+   "es": "Cordón horizontal con decenas de hilos colgantes llenos de nudos, en tonos beige y marrón, sobre fondo gris",
+   "fr": "Cordon horizontal d’où pendent des dizaines de fils pleins de nœuds, beiges et bruns, sur fond gris"
   },
   "aviso": "",
   "fontes": [
@@ -572,13 +585,14 @@
    "https://www.si.edu/object/nmah_1590977",
    "https://artsandculture.google.com/story/9AXRnol-w-3crQ",
    "https://smarthistory.org/?p=62478"
-  ]
+  ],
+  "chave": "Fragmentary_quipu__khipu___a_main_cord_with_top__subsidiary_-bd4e5363"
  },
  {
   "id": "tunica-inca",
   "arquivo": "Inca Tunic.jpg",
-  "w": 3527,
-  "h": 4000,
+  "w": 1600,
+  "h": 1814,
   "pagina": "https://commons.wikimedia.org/wiki/File:Inca_Tunic.jpg",
   "autor": {
    "pt": "Tecelões incas",
@@ -643,13 +657,14 @@
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/751901",
    "https://digital.nga.gov.au/archive/exhibition/incas/default.cfm%3firn=236005&bioartistirn=91406&mnuid=3&galid=10&viewid=2.html"
-  ]
+  ],
+  "chave": "Inca_Tunic-d8d5ab09"
  },
  {
   "id": "quero-inca",
   "arquivo": "Quero con la representación del Inca en majestad. 1400-1533 d. C. Museo de América.jpg",
-  "w": 3515,
-  "h": 4000,
+  "w": 1600,
+  "h": 1821,
   "pagina": "https://commons.wikimedia.org/wiki/File:Quero_con_la_representaci%C3%B3n_del_Inca_en_majestad._1400-1533_d._C._Museo_de_Am%C3%A9rica.jpg",
   "autor": {
    "pt": "Artesãos dos Andes",
@@ -705,23 +720,24 @@
    "fr": "Boire ensemble, c’était faire de la politique dans les Andes : le toast créait dette, alliance et respect. L’empire tombé, l’Inca resta peint sur les gobelets, et son souvenir passa de main en main."
   },
   "alt": {
-   "pt": "Copo alto de madeira escura, com a figura do Inca em cores na parede externa",
-   "en": "Tall dark wooden cup with the figure of the Inca in colour on its outer wall",
-   "es": "Vaso alto de madera oscura, con la figura del Inca en colores en la pared exterior",
-   "fr": "Haut gobelet de bois sombre, avec la figure de l’Inca en couleurs sur la paroi"
+   "pt": "Copo alto de madeira escura, com uma rachadura costurada, e a figura do Inca em pé sob um arco vermelho",
+   "en": "Tall dark wooden cup, with a stitched crack, and the figure of the Inca standing under a red arch",
+   "es": "Vaso alto de madera oscura, con una grieta cosida, y la figura del Inca de pie bajo un arco rojo",
+   "fr": "Haut gobelet de bois sombre, à la fente recousue, avec la figure de l’Inca debout sous un arc rouge"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/collection/the-collection-online/search/313267",
    "https://www.metmuseum.org/art/collection/search/319487",
    "https://revistas.ucm.es/index.php/REAA/article/download/REAA0606120083A/23288/24449"
-  ]
+  ],
+  "chave": "Quero_con_la_representaci_n_del_Inca_en_majestad__1400-1533_-81ea650b"
  },
  {
   "id": "prato-marajoara",
   "arquivo": "Plate MET 2005.461 a.jpg",
-  "w": 3137,
-  "h": 2091,
+  "w": 1600,
+  "h": 1067,
   "pagina": "https://commons.wikimedia.org/wiki/File:Plate_MET_2005.461_a.jpg",
   "autor": {
    "pt": "Ceramistas marajoaras",
@@ -777,23 +793,24 @@
    "fr": "Au début du XXe siècle, on affirmait qu’aucune société complexe n’avait pu naître là. Les tertres et la céramique ont montré l’inverse : l’Amazonie avait une vie organisée des siècles avant les Portugais."
   },
   "alt": {
-   "pt": "Prato de cerâmica clara coberto de linhas e curvas incisas e pintadas",
-   "en": "Pale ceramic plate covered in incised and painted lines and curves",
-   "es": "Plato de cerámica clara cubierto de líneas y curvas incisas y pintadas",
-   "fr": "Plat de céramique claire couvert de lignes et de courbes incisées et peintes"
+   "pt": "Prato oval de cerâmica clara, coberto por um labirinto de linhas vermelhas, com dois botões de barro na borda",
+   "en": "Oval dish of pale clay covered with a maze of red lines, with two clay knobs on the rim",
+   "es": "Plato ovalado de cerámica clara, cubierto por un laberinto de líneas rojas, con dos botones de barro en el borde",
+   "fr": "Plat ovale de céramique claire, couvert d’un labyrinthe de lignes rouges, avec deux boutons d’argile sur le bord"
   },
   "aviso": "",
   "fontes": [
    "https://www.worddisk.com/wiki/File:Plate_MET_2005.461_a.jpg",
    "https://denverartmuseum.org/object/2006.11",
    "https://orias.berkeley.edu/resources-teachers/societies-americas/ancient-maraj%C3%B3"
-  ]
+  ],
+  "chave": "Plate_MET_2005_461_a-923d01a2"
  },
  {
   "id": "livro-aron",
   "arquivo": "Kaladlit okalluktualliait, kalâdlisut kablunatudlo, by Aron of Kangeq, L. Møller, Godthaab, Greenland, 1859-1863 - Peabody Museum, Harvard University - DSC06069.jpg",
-  "w": 3548,
-  "h": 4325,
+  "w": 1600,
+  "h": 1950,
   "pagina": "https://commons.wikimedia.org/wiki/File:Kaladlit_okalluktualliait,_kal%C3%A2dlisut_kablunatudlo,_by_Aron_of_Kangeq,_L._M%C3%B8ller,_Godthaab,_Greenland,_1859-1863_-_Peabody_Museum,_Harvard_University_-_DSC06069.jpg",
   "autor": {
    "pt": "Aron de Kangeq",
@@ -837,10 +854,10 @@
    "fr": "Le livre qu’Aron illustra alité"
   },
   "legenda": {
-   "pt": "Um livro de histórias da Groenlândia, contadas e desenhadas por gente de lá e impressas em Nuuk. Quase todas as figuras dos primeiros volumes são de Aron, caçador da aldeia de Kangeq. Doente de tuberculose, ele já não podia caçar como antes. Em 1858 o inspetor Hinrich Rink pediu relatos, mapas e desenhos, e Aron respondeu.",
-   "en": "A book of stories from Greenland, told and drawn by people from there and printed in Nuuk. Most pictures in the first volumes are by Aron, a hunter from the village of Kangeq. Ill with tuberculosis, he could no longer hunt regularly. In 1858 the inspector Hinrich Rink asked for tales, maps and drawings, and Aron answered.",
-   "es": "Un libro de historias de Groenlandia, contadas y dibujadas por gente de allí e impresas en Nuuk. Casi todas las figuras de los primeros volúmenes son de Aron, cazador de la aldea de Kangeq. Enfermo de tuberculosis, ya no podía cazar como antes. En 1858 el inspector Hinrich Rink pidió relatos, mapas y dibujos, y Aron respondió.",
-   "fr": "Un livre d’histoires du Groenland, racontées et dessinées par des gens du pays et imprimées à Nuuk. La plupart des images des premiers volumes sont d’Aron, chasseur du village de Kangeq. Atteint de tuberculose, il ne pouvait plus chasser comme avant. En 1858, l’inspecteur Hinrich Rink demanda récits, cartes et dessins, et Aron répondit."
+   "pt": "Página de um livro de histórias da Groenlândia, contadas e desenhadas por gente de lá e impressas em Nuuk. Na neve, um grupo parece disputar uma bola de pele de foca recheada. Quase todas as figuras dos primeiros volumes são de Aron, caçador de Kangeq. Doente de tuberculose, ele respondeu ao inspetor Hinrich Rink, que em 1858 pediu relatos.",
+   "en": "A page from a book of Greenland stories, told and drawn by people from there and printed in Nuuk. On the snow, a group seems to be playing with a stuffed sealskin ball. Almost all the pictures in the first volumes are by Aron, a hunter from Kangeq. Ill with tuberculosis, he answered inspector Hinrich Rink’s 1858 call for stories.",
+   "es": "Página de un libro de historias de Groenlandia, contadas y dibujadas por gente de allí e impresas en Nuuk. En la nieve, un grupo parece disputar una pelota de piel de foca rellena. Casi todas las figuras de los primeros volúmenes son de Aron, cazador de Kangeq. Enfermo de tuberculosis, en 1858 respondió al inspector Hinrich Rink, que pedía relatos.",
+   "fr": "Page d’un livre d’histoires du Groenland, contées et dessinées par des gens du pays et imprimées à Nuuk. Sur la neige, un groupe semble jouer avec un ballon en peau de phoque. Presque toutes les images des premiers volumes sont d’Aron, chasseur de Kangeq. Atteint de tuberculose, il répondit en 1858 à l’inspecteur Hinrich Rink, qui demandait récits et dessins."
   },
   "importa": {
    "pt": "Aqui os kalaallit contam a própria história, inclusive o encontro com os nórdicos, na língua deles. Em 1982, a Dinamarca devolveu à Groenlândia mais de duzentas aquarelas de Aron e de Jens Kreutzmann.",
@@ -849,23 +866,30 @@
    "fr": "Ici, les Kalaallit racontent leur propre histoire, y compris la rencontre avec les Scandinaves, dans leur langue. En 1982, le Danemark rendit au Groenland plus de deux cents aquarelles d’Aron et de Jens Kreutzmann."
   },
   "alt": {
-   "pt": "Livro antigo de histórias da Groenlândia, impresso no século 19, exposto em museu",
-   "en": "Old book of Greenlandic stories, printed in the 19th century, on display in a museum",
-   "es": "Libro antiguo de historias de Groenlandia, impreso en el siglo XIX, expuesto en un museo",
-   "fr": "Livre ancien d’histoires groenlandaises, imprimé au XIXe siècle, exposé dans un musée"
+   "pt": "Página de livro com gravura colorida: na neve, um grupo de pele e bota disputa uma bola comprida; três pessoas estão caídas",
+   "en": "Book page with a coloured print: on the snow, a group in furs struggles over a long ball; three people have fallen",
+   "es": "Página de libro con un grabado en color: en la nieve, un grupo vestido de pieles disputa una pelota alargada; tres personas están caídas",
+   "fr": "Page de livre avec une gravure en couleurs : sur la neige, un groupe vêtu de peaux se dispute un ballon allongé ; trois personnes sont tombées"
   },
   "aviso": "",
   "fontes": [
    "https://www.inuitartfoundation.org/profiles/artist/Aron-of-Kangeq",
    "https://en.wikipedia.org/wiki/Aron_of_Kangeq",
    "https://firstamericanartmagazine.com/greenland-art-history-timeline/"
+  ],
+  "chave": "Kaladlit_okalluktualliait__kal_dlisut_kablunatudlo__by_Aron_-d2c4a54a",
+  "recorte": [
+   0.07,
+   0.1,
+   0.86,
+   0.42
   ]
  },
  {
   "id": "contagem-invernos",
   "arquivo": "South dakota, lakota, autore orso nero (mato sapo) da cane solitario (lone dog), conta degli inverni, 1900 ca.jpg",
-  "w": 2984,
-  "h": 1800,
+  "w": 1600,
+  "h": 965,
   "pagina": "https://commons.wikimedia.org/wiki/File:South_dakota,_lakota,_autore_orso_nero_(mato_sapo)_da_cane_solitario_(lone_dog),_conta_degli_inverni,_1900_ca.jpg",
   "autor": {
    "pt": "Mato Sapa (Urso Negro), a partir de Cão Solitário",
@@ -932,7 +956,10 @@
    "https://www.speedmuseum.org/?p=17612",
    "https://www.monah.org/lone-dogs-winter-count",
    "https://en.wikipedia.org/wiki/Winter_count"
-  ]
+  ],
+  "chave": "South_dakota__lakota__autore_orso_nero__mato_sapo__da_cane_s-33bc26ae",
+  "fora": true,
+  "motivo": "Licença sem prova: outras fotos de Sailko no mesmo museu são CC BY 3.0, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "mapa-campos-nippur",
@@ -968,10 +995,10 @@
    "fr": "Nippur, Irak"
   },
   "acervo": {
-   "pt": "Nippur, período cassita; museu a conferir",
-   "en": "Nippur, Kassite period; museum to be confirmed",
-   "es": "Nippur, período casita; museo por confirmar",
-   "fr": "Nippur, période kassite ; musée à confirmer"
+   "pt": "Museu da Universidade da Pensilvânia, Filadélfia",
+   "en": "Penn Museum, Philadelphia",
+   "es": "Museo de la Universidad de Pensilvania, Filadelfia",
+   "fr": "Musée de l’université de Pennsylvanie, Philadelphie"
   },
   "licenca": "CC BY 2.0",
   "link": "",
@@ -994,23 +1021,26 @@
    "fr": "Savoir à qui est la terre et par où coule l’eau fut une des raisons d’inventer les cartes. Nippur a aussi donné au monde un plan de la ville entière, remparts et portes compris, tracé à l’échelle."
   },
   "alt": {
-   "pt": "Pequena placa de barro com linhas riscadas que formam lotes e palavras em escrita cuneiforme",
-   "en": "Small clay tablet with incised lines forming plots and words in cuneiform writing",
-   "es": "Pequeña tablilla de barro con líneas grabadas que forman parcelas y palabras en escritura cuneiforme",
-   "fr": "Petite tablette d’argile aux lignes incisées formant des parcelles, avec des mots en cunéiforme"
+   "pt": "Placa de barro com um canto quebrado, riscada com linhas que formam lotes e canais e palavras em escrita cuneiforme, sobre fundo preto",
+   "en": "Clay tablet with a broken corner, incised with lines forming plots and canals and words in cuneiform, on a black background",
+   "es": "Tablilla de barro con una esquina rota, con líneas que forman parcelas y canales y palabras en escritura cuneiforme, sobre fondo negro",
+   "fr": "Tablette d’argile au coin brisé, incisée de lignes formant parcelles et canaux et de mots en cunéiforme, sur fond noir"
   },
   "aviso": "",
   "fontes": [
    "https://www.worldhistory.org/image/14134",
    "https://www.nationalgeographic.com/history/article/nippur-oldest-known-city-map",
-   "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2024-05-27.html"
-  ]
+   "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2024-05-27.html",
+   "https://www.penn.museum/collections/object/98408",
+   "https://www.penn.museum/sites/journal/530/"
+  ],
+  "chave": "Babylonian_cuneiform_tablet_with_a_map_from_Nippur_1550-1450-849075f3"
  },
  {
   "id": "taca-fenicia",
   "arquivo": "Phoenician - Bowl with Hunting Scene - Walters 57705.jpg",
-  "w": 1776,
-  "h": 1800,
+  "w": 1600,
+  "h": 1622,
   "pagina": "https://commons.wikimedia.org/wiki/File:Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705.jpg",
   "autor": {
    "pt": "Ourives fenício",
@@ -1077,13 +1107,14 @@
    "https://art.thewalters.org/search/?q=bowl",
    "https://wikiwand.com/en/articles/Phoenician_metal_bowls",
    "https://artsandculture.google.com/asset/phoenician-silver-dish/MgFU8Y4Jk89LFA"
-  ]
+  ],
+  "chave": "Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705-55031771"
  },
  {
   "id": "jardim-ninive",
   "arquivo": "Lush orchards and garderns of Ashurbanipal's palace with irrigation canals fed from an aqueduct, North Palace, Nineveh, 645-640 BC, Exhibition- I am Ashurbanipal king of the world, king of Assyria.jpg",
-  "w": 2980,
-  "h": 4419,
+  "w": 1600,
+  "h": 2372,
   "pagina": "https://commons.wikimedia.org/wiki/File:Lush_orchards_and_garderns_of_Ashurbanipal's_palace_with_irrigation_canals_fed_from_an_aqueduct,_North_Palace,_Nineveh,_645-640_BC,_Exhibition-_I_am_Ashurbanipal_king_of_the_world,_king_of_Assyria.jpg",
   "autor": {
    "pt": "Escultores assírios",
@@ -1127,10 +1158,10 @@
    "fr": "Le jardin qui buvait à un aqueduc"
   },
   "legenda": {
-   "pt": "No alto do painel, um morro cheio de árvores, regado por canais que descem de um aqueduto de arcos. Lá em cima há um pavilhão com colunas e um monumento do rei. É o parque de Nínive, capital da Assíria, obra começada por Senaqueribe, avô de Assurbanípal. Embaixo, fileiras de elamitas seguem apressados.",
-   "en": "At the top of the panel, a hill full of trees is watered by channels running down from an arched aqueduct. On the summit stand a pavilion with columns and a monument to the king. This is the park of Nineveh, capital of Assyria, begun by Sennacherib, Ashurbanipal’s grandfather. Below, rows of Elamites hurry along.",
-   "es": "En lo alto del panel, una colina llena de árboles se riega con canales que bajan de un acueducto de arcos. Arriba hay un pabellón con columnas y un monumento del rey. Es el parque de Nínive, capital de Asiria, obra iniciada por Senaquerib, abuelo de Asurbanipal. Abajo, filas de elamitas avanzan deprisa.",
-   "fr": "En haut du panneau, une colline boisée est arrosée par des canaux qui descendent d’un aqueduc à arches. Au sommet, un pavillon à colonnes et un monument du roi. C’est le parc de Ninive, capitale de l’Assyrie, commencé par Sennachérib, grand-père d’Assurbanipal. En bas, des rangées d’Élamites se hâtent."
+   "pt": "No alto do painel, um morro cheio de árvores, regado por canais que descem de um aqueduto de arcos, com um pavilhão de colunas e um monumento do rei. É o parque de Nínive, capital da Assíria. Embaixo, elamitas seguem a pé e em carros. As cores são uma reconstituição mostrada na exposição de 2018.",
+   "en": "At the top of the panel, a hill full of trees, watered by channels running from an arched aqueduct, with a columned pavilion and a monument to the king. This is the park of Nineveh, capital of Assyria. Below, Elamites go by on foot and in carts. The colours are a reconstruction shown at the 2018 exhibition.",
+   "es": "En lo alto del panel, una colina llena de árboles, regada por canales que bajan de un acueducto de arcos, con un pabellón de columnas y un monumento del rey. Es el parque de Nínive, capital de Asiria. Abajo, elamitas avanzan a pie y en carros. Los colores son una reconstrucción mostrada en la exposición de 2018.",
+   "fr": "En haut du panneau, une colline boisée, arrosée par des canaux venus d’un aqueduc à arches, avec un pavillon à colonnes et un monument du roi. C’est le parc de Ninive, capitale de l’Assyrie. En bas, des Élamites avancent à pied et en char. Les couleurs sont une reconstitution montrée à l’exposition de 2018."
   },
   "importa": {
    "pt": "Restos de aquedutos assírios existem até hoje no norte do Iraque. Há quem pense que a lenda dos Jardins Suspensos nasceu aqui, e não em Babilônia. A pedra não resolve a dúvida, mas mostra a engenharia.",
@@ -1139,23 +1170,25 @@
    "fr": "Des restes d’aqueducs assyriens subsistent dans le nord de l’Irak. Certains pensent que la légende des Jardins suspendus est née ici, et non à Babylone. La pierre ne tranche pas, mais elle montre l’ingénierie."
   },
   "alt": {
-   "pt": "Painel de pedra em relevo: em cima, morro com árvores, canais e um aqueduto de arcos; embaixo, fileiras de homens andando",
-   "en": "Stone relief panel: above, a hill with trees, channels and an arched aqueduct; below, rows of men walking",
-   "es": "Panel de piedra en relieve: arriba, una colina con árboles, canales y un acueducto de arcos; abajo, filas de hombres caminando",
-   "fr": "Panneau de pierre en relief : en haut, une colline avec arbres, canaux et aqueduc à arches ; en bas, des rangées d’hommes en marche"
+   "pt": "Painel de pedra em relevo: em cima, em cores, morro verde com canais azuis e um aqueduto de arcos; embaixo, homens a pé e em carros",
+   "en": "Carved stone panel: above, in colour, a green hill with blue canals and an arched aqueduct; below, men on foot and in carts",
+   "es": "Panel de piedra en relieve: arriba, en color, una colina verde con canales azules y un acueducto de arcos; abajo, hombres a pie y en carros",
+   "fr": "Panneau de pierre en relief : en haut, en couleurs, une colline verte, des canaux bleus et un aqueduc à arches ; en bas, des hommes à pied et en char"
   },
   "aviso": "",
   "fontes": [
    "https://artsandculture.google.com/asset/stone-panel-from-the-north-palace-of-ashurbanipal-room-h-nos-7-9/UgGGQsj4sI6Xig",
    "https://www.britishmuseum.org/collection/object/W_1856-0909-36",
-   "https://archaeology.org/issues/online/collection/hanging-garden/secrets-of-the-seven-wonders-hanging-garden/"
-  ]
+   "https://archaeology.org/issues/online/collection/hanging-garden/secrets-of-the-seven-wonders-hanging-garden/",
+   "https://www.britishmuseum.org/blog/historical-city-travel-guide-nineveh-7th-century-bc"
+  ],
+  "chave": "Lush_orchards_and_garderns_of_Ashurbanipal_s_palace_with_irr-818b9ec0"
  },
  {
   "id": "camelo-persepolis",
   "arquivo": "Persepolis relief with camel.jpg",
-  "w": 4372,
-  "h": 2906,
+  "w": 1600,
+  "h": 1063,
   "pagina": "https://commons.wikimedia.org/wiki/File:Persepolis_relief_with_camel.jpg",
   "autor": {
    "pt": "Escultores do Império Aquemênida",
@@ -1211,10 +1244,10 @@
    "fr": "C’est un portrait des peuples d’un empire allant de la Méditerranée à l’Inde, avec les bêtes, les étoffes et les vases de chaque pays. Nul n’est enchaîné : le roi voulait se montrer accueillant le monde."
   },
   "alt": {
-   "pt": "Relevo em pedra cinzenta com um camelo de perfil conduzido por homens de túnica",
-   "en": "Grey stone relief with a camel in profile led by men in tunics",
-   "es": "Relieve en piedra gris con un camello de perfil conducido por hombres con túnica",
-   "fr": "Relief en pierre grise montrant un chameau de profil mené par des hommes en tunique"
+   "pt": "Relevo em pedra cinzenta: um camelo de duas corcovas, com um sino no pescoço, puxado por um homem de túnica e calça",
+   "en": "Grey stone relief: a two-humped camel with a bell at its neck, led by a man in tunic and trousers",
+   "es": "Relieve en piedra gris: un camello de dos jorobas, con una campana al cuello, llevado por un hombre de túnica y pantalón",
+   "fr": "Relief de pierre grise : un chameau à deux bosses, une cloche au cou, mené par un homme en tunique et pantalon"
   },
   "aviso": "",
   "fontes": [
@@ -1222,13 +1255,14 @@
    "https://isac.uchicago.edu/node/2874",
    "https://smarthistory.org/?p=10627",
    "https://livius.org/articles/place/persepolis/persepolis-photos/persepolis-apadana-east-stairs"
-  ]
+  ],
+  "chave": "Persepolis_relief_with_camel-3eec8b44"
  },
  {
   "id": "bolsa-tuaregue",
   "arquivo": "Dromedary saddle bag Quai Branly 71.1895.46.5.jpg",
-  "w": 4640,
-  "h": 6952,
+  "w": 1600,
+  "h": 2398,
   "pagina": "https://commons.wikimedia.org/wiki/File:Dromedary_saddle_bag_Quai_Branly_71.1895.46.5.jpg",
   "autor": {
    "pt": "Artesãs tuaregues",
@@ -1284,23 +1318,26 @@
    "fr": "Qui vit en voyage emporte son art avec soi. Les cartes d’Europe montraient le Sahara vide, mais ce sac dit autre chose : des routes, du commerce et le goût sûr de gens dont la maison était le chemin."
   },
   "alt": {
-   "pt": "Bolsa comprida de couro com faixas de desenhos geométricos coloridos e muitas franjas penduradas",
-   "en": "Long leather bag with bands of coloured geometric designs and many hanging fringes",
-   "es": "Bolsa larga de cuero con franjas de dibujos geométricos de colores y muchos flecos colgantes",
-   "fr": "Long sac de cuir à bandes de motifs géométriques colorés et nombreuses franges pendantes"
+   "pt": "Bolsa comprida de couro verde com desenhos geométricos marrons e muitas franjas penduradas",
+   "en": "Long green leather bag with brown geometric designs and many hanging fringes",
+   "es": "Bolsa larga de cuero verde con dibujos geométricos marrones y muchos flecos colgantes",
+   "fr": "Long sac de cuir vert à motifs géométriques bruns, avec de nombreuses franges"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/760047",
    "https://muzeum.zory.pl/traveling-bagtehaihait-1-1/",
    "https://learner.org/?p=2085"
-  ]
+  ],
+  "chave": "Dromedary_saddle_bag_Quai_Branly_71_1895_46_5-ba67db35",
+  "fora": true,
+  "motivo": "Licença sem prova: a ficha dizia CC BY-SA 4.0, e uma foto irmã do mesmo museu é CC BY 4.0. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "ceramica-cabila",
   "arquivo": "Poterie kabyle 4.jpg",
-  "w": 3060,
-  "h": 4080,
+  "w": 1600,
+  "h": 2133,
   "pagina": "https://commons.wikimedia.org/wiki/File:Poterie_kabyle_4.jpg",
   "autor": {
    "pt": "Oleiras cabilas",
@@ -1310,13 +1347,13 @@
   },
   "foto": "Waran18",
   "data": {
-   "pt": "séculos 19 a 20",
-   "en": "19th to 20th century",
-   "es": "siglos XIX a XX",
-   "fr": "XIXe-XXe siècle"
+   "pt": "século 20",
+   "en": "20th century",
+   "es": "siglo XX",
+   "fr": "XXe siècle"
   },
   "ano": 1900,
-  "seculo": "Séculos 19 e 20",
+  "seculo": "Século 20",
   "epoca": "s20",
   "regiao": "africa",
   "tema": "gente",
@@ -1344,10 +1381,10 @@
    "fr": "Des dessins transmis de mère en fille"
   },
   "legenda": {
-   "pt": "Cerâmica das montanhas da Cabília, na Argélia, feita à mão por mulheres amazigh, o povo que os de fora chamaram de berbere. Triângulos, xadrez e linhas em preto e vermelho cobrem o barro claro. Os mesmos sinais aparecem nos tapetes, nas joias e nas tatuagens. Cada oleira aprende com a mãe e combina a seu jeito.",
-   "en": "Pottery from the mountains of Kabylia in Algeria, made by hand by Amazigh women, the people outsiders called Berbers. Triangles, checks and lines in black and red cover the pale clay. The same signs appear on rugs, jewellery and tattoos. Each potter learns from her mother and combines them in her own way.",
-   "es": "Cerámica de las montañas de Cabilia, en Argelia, hecha a mano por mujeres amazigh, el pueblo que los de fuera llamaron bereber. Triángulos, cuadros y líneas en negro y rojo cubren el barro claro. Los mismos signos aparecen en alfombras, joyas y tatuajes. Cada alfarera aprende de su madre y combina a su manera.",
-   "fr": "Une poterie des montagnes de Kabylie, en Algérie, faite à la main par des femmes amazighes, le peuple que les étrangers ont appelé berbère. Triangles, damiers et lignes noirs et rouges couvrent l’argile claire. Les mêmes signes ornent tapis, bijoux et tatouages. Chaque potière apprend de sa mère et compose à sa façon."
+   "pt": "Tigela da aldeia de Maatka, nas montanhas da Cabília, na Argélia. É trabalho amazigh, o povo que os de fora chamaram de berbere, e ali quem faz a cerâmica são as mulheres. Zigue-zagues, losangos e cruzes enchem o barro vermelho e branco. Sinais assim aparecem nos tapetes, nas joias e nas tatuagens, e passam de mãe para filha.",
+   "en": "A bowl from Maatka, in the mountains of Kabylia, Algeria. It is Amazigh work, by the people outsiders called Berbers, and there it is the women who make the pottery. Zigzags, diamonds and crosses fill the red and white clay. Signs like these appear on rugs, jewellery and tattoos, and pass from mother to daughter.",
+   "es": "Cuenco de Maatka, en las montañas de Cabilia, en Argelia. Es trabajo amazigh, el pueblo que los de fuera llamaron bereber, y allí son las mujeres quienes hacen la cerámica. Zigzags, rombos y cruces llenan el barro rojo y blanco. Signos así aparecen en alfombras, joyas y tatuajes, y pasan de madre a hija.",
+   "fr": "Un bol de Maatka, dans les montagnes de Kabylie, en Algérie. C’est un travail amazigh, le peuple que les étrangers ont appelé berbère ; là-bas, ce sont les femmes qui font la poterie. Zigzags, losanges et croix couvrent l’argile rouge et blanche. Ces signes ornent aussi tapis, bijoux et tatouages, et passent de mère en fille."
   },
   "importa": {
    "pt": "É uma arte de desenho sem papel e sem assinatura, guardada em potes de água e pratos de cuscuz. Quem quiser conhecer os povos antigos do norte da África pode começar por estes sinais.",
@@ -1356,23 +1393,30 @@
    "fr": "C’est un art du dessin sans papier ni signature, gardé sur des jarres à eau et des plats à couscous. Qui veut connaître les anciens peuples d’Afrique du Nord peut commencer par ces signes."
   },
   "alt": {
-   "pt": "Peça de cerâmica clara pintada com triângulos, xadrez e linhas em preto e vermelho",
-   "en": "Pale ceramic piece painted with triangles, checks and lines in black and red",
-   "es": "Pieza de cerámica clara pintada con triángulos, cuadros y líneas en negro y rojo",
-   "fr": "Pièce de céramique claire peinte de triangles, de damiers et de lignes noirs et rouges"
+   "pt": "Tigela redonda de cerâmica vermelha e branca, com quadros, zigue-zagues, losangos e cruzes pintados por dentro",
+   "en": "Round red and white pottery bowl, painted inside with panels, zigzags, diamonds and crosses",
+   "es": "Cuenco redondo de cerámica roja y blanca, con cuadros, zigzags, rombos y cruces pintados por dentro",
+   "fr": "Bol rond en céramique rouge et blanche, peint à l’intérieur de cadres, zigzags, losanges et croix"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/635686",
    "https://www.metmuseum.org/art/collection/search/635678",
    "https://web.prm.ox.ac.uk/LGweb/pottery/1900_38_34.htm"
+  ],
+  "chave": "Poterie_kabyle_4-78208f8a",
+  "recorte": [
+   0.19,
+   0.21,
+   0.54,
+   0.375
   ]
  },
  {
   "id": "navio-san",
   "arquivo": "San Rock art, tall ship.jpg",
-  "w": 4608,
-  "h": 3456,
+  "w": 1600,
+  "h": 1200,
   "pagina": "https://commons.wikimedia.org/wiki/File:San_Rock_art,_tall_ship.jpg",
   "autor": {
    "pt": "Pintor san ou khoe",
@@ -1428,16 +1472,19 @@
    "fr": "Presque tout ce qu’on sait de la rencontre entre Européens et peuples du Cap fut écrit par ceux qui venaient en bateau. Voici un rare regard de l’autre côté, au moment où la terre était déjà prise à ses habitants."
   },
   "alt": {
-   "pt": "Pintura vermelha de um navio de velas com mastros e cordas sobre rocha clara e irregular",
-   "en": "Red painting of a sailing ship with masts and rigging on pale, uneven rock",
-   "es": "Pintura roja de un barco de vela con mástiles y cuerdas sobre roca clara e irregular",
-   "fr": "Peinture rouge d’un voilier avec mâts et cordages sur une roche claire et inégale"
+   "pt": "Pintura vermelha, já gasta, de um navio com mastros altos sobre rocha clara e rachada",
+   "en": "Worn red painting of a ship with tall masts on pale, cracked rock",
+   "es": "Pintura roja, ya gastada, de un barco con mástiles altos sobre roca clara y agrietada",
+   "fr": "Peinture rouge usée d’un navire aux hauts mâts sur une roche claire et fissurée"
   },
   "aviso": "",
   "fontes": [
    "https://hakaimagazine.com/?p=17088",
    "https://hakaimagazine.com/article-short/south-africa-colonialism-was-written-stone/"
-  ]
+  ],
+  "chave": "San_Rock_art__tall_ship-793d77a3",
+  "fora": true,
+  "motivo": "Licença e fotógrafo sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "placa-benin",
@@ -1493,30 +1540,32 @@
    "fr": "Deux Portugais au nez pointu, aux cheveux longs et à l’habit étrange, avec des anneaux de laiton, les manilles, qui servaient de monnaie. L’artiste est edo et fondit la plaque pour les piliers du palais du roi, l’oba. Le métal venait sur des navires étrangers et devenait le portrait des visiteurs eux-mêmes."
   },
   "importa": {
-   "pt": "Mostra o encontro atlântico pelo olhar africano: os exóticos aqui são os europeus. Em 1897, tropas britânicas saquearam o palácio e espalharam as placas pelo mundo, e a Nigéria pede que voltem.",
-   "en": "It shows the Atlantic encounter through African eyes: here the exotic ones are the Europeans. In 1897 British troops plundered the palace and scattered the plaques around the world, and Nigeria asks for their return.",
-   "es": "Muestra el encuentro atlántico con ojos africanos: aquí los exóticos son los europeos. En 1897, tropas británicas saquearon el palacio y dispersaron las placas por el mundo, y Nigeria pide que vuelvan.",
-   "fr": "Elle montre la rencontre atlantique par des yeux africains : ici, les exotiques sont les Européens. En 1897, des troupes britanniques pillèrent le palais et dispersèrent les plaques, dont le Nigeria demande le retour."
+   "pt": "Mostra o encontro atlântico pelo olhar africano: os exóticos aqui são os europeus. Em 1897, tropas britânicas saquearam o palácio e espalharam as placas pelo mundo. Em 2021, o museu de Nova York devolveu duas delas à Nigéria.",
+   "en": "It shows the Atlantic encounter through African eyes: here the exotic ones are the Europeans. In 1897 British troops plundered the palace and scattered the plaques around the world. In 2021 the New York museum returned two to Nigeria.",
+   "es": "Muestra el encuentro atlántico con ojos africanos: aquí los exóticos son los europeos. En 1897, tropas británicas saquearon el palacio y dispersaron las placas por el mundo. En 2021, el museo de Nueva York devolvió dos de ellas a Nigeria.",
+   "fr": "Elle montre la rencontre atlantique par des yeux africains : ici, les exotiques sont les Européens. En 1897, des troupes britanniques pillèrent le palais et dispersèrent les plaques. En 2021, le musée de New York en rendit deux au Nigeria."
   },
   "alt": {
-   "pt": "Placa de latão em relevo com dois homens de barba e cabelo comprido, em traje europeu, junto de argolas de metal",
-   "en": "Brass relief plaque with two long-haired men in European dress beside metal rings",
-   "es": "Placa de latón en relieve con dos hombres de pelo largo y traje europeo junto a aros de metal",
-   "fr": "Plaque de laiton en relief montrant deux hommes aux cheveux longs, en costume européen, près d’anneaux de métal"
+   "pt": "Placa comprida de latão escuro: no alto, dois homens de barba, cabelo comprido e chapéu; abaixo de cada um, uma fileira de argolas",
+   "en": "Tall plaque of dark brass: at the top, two men with beards, long hair and hats; below each one, a row of metal rings",
+   "es": "Placa alargada de latón oscuro: arriba, dos hombres con barba, pelo largo y sombrero; debajo de cada uno, una fila de argollas",
+   "fr": "Haute plaque de laiton sombre : en haut, deux hommes à barbe, cheveux longs et chapeau ; sous chacun, une rangée d’anneaux"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/316486",
    "https://www.metmuseum.org/toah/works-of-art/1991.17.13",
    "https://artsandculture.google.com/asset/brass-plaque-oba-with-europeans/7AHb7Irko7spNA",
-   "https://www.metmuseum.org/art/collection/search/316490"
-  ]
+   "https://www.metmuseum.org/art/collection/search/316490",
+   "https://www.metmuseum.org/press-releases/the-met-and-ncmm-mou-2021-news"
+  ],
+  "chave": "Plaque-_Two_Portuguese_with_Manillas_MET_DT6559-82ca077e"
  },
  {
   "id": "evangelho-etiopia",
   "arquivo": "Illuminated Gospel MET DP109449.jpg",
-  "w": 2677,
-  "h": 3683,
+  "w": 1600,
+  "h": 2202,
   "pagina": "https://commons.wikimedia.org/wiki/File:Illuminated_Gospel_MET_DP109449.jpg",
   "autor": {
    "pt": "Artistas etíopes, sem nome registrado",
@@ -1560,10 +1609,10 @@
    "fr": "Un évangile peint en Éthiopie"
   },
   "legenda": {
-   "pt": "Página de um livro dos quatro Evangelhos feito num mosteiro do norte da Etiópia, com texto em ge’ez, a língua antiga da igreja etíope. O volume tem vinte pinturas de página inteira, em vermelho, amarelo, verde e azul fortes, além dos retratos dos evangelistas. Dois artistas trabalharam nele.",
-   "en": "A page from a book of the four Gospels made in a monastery in northern Ethiopia, with its text in Ge’ez, the old language of the Ethiopian church. The volume has twenty full-page paintings in strong red, yellow, green and blue, as well as portraits of the evangelists. Two artists worked on it.",
-   "es": "Página de un libro de los cuatro Evangelios hecho en un monasterio del norte de Etiopía, con texto en ge’ez, la lengua antigua de la iglesia etíope. El volumen tiene veinte pinturas a página entera, en rojo, amarillo, verde y azul intensos, además de los retratos de los evangelistas. Trabajaron en él dos artistas.",
-   "fr": "Page d’un livre des quatre Évangiles réalisé dans un monastère du nord de l’Éthiopie, avec un texte en guèze, la langue ancienne de l’Église éthiopienne. Le volume compte vingt peintures en pleine page, aux rouges, jaunes, verts et bleus vifs, et les portraits des évangélistes. Deux artistes y ont travaillé."
+   "pt": "Página de um livro dos quatro Evangelhos feito num mosteiro do norte da Etiópia. Um arco pintado, cheio de pássaros e ramos, emoldura o texto em ge’ez, a língua antiga da igreja etíope. O volume tem ainda vinte pinturas de página inteira e os retratos dos evangelistas. Dois artistas trabalharam nele.",
+   "en": "A page from a book of the four Gospels made in a monastery in northern Ethiopia. A painted arch, full of birds and branches, frames the text in Ge’ez, the old language of the Ethiopian church. The volume also has twenty full-page paintings and portraits of the evangelists. Two artists worked on it.",
+   "es": "Página de un libro de los cuatro Evangelios hecho en un monasterio del norte de Etiopía. Un arco pintado, lleno de pájaros y ramas, enmarca el texto en ge’ez, la lengua antigua de la iglesia etíope. El volumen tiene además veinte pinturas a página entera y los retratos de los evangelistas. Trabajaron en él dos artistas.",
+   "fr": "Page d’un livre des quatre Évangiles réalisé dans un monastère du nord de l’Éthiopie. Un arc peint, plein d’oiseaux et de branches, encadre le texte en guèze, la langue ancienne de l’Église éthiopienne. Le volume compte aussi vingt peintures en pleine page et les portraits des évangélistes. Deux artistes y ont travaillé."
   },
   "importa": {
    "pt": "As terras altas da Etiópia já liam os Evangelhos na própria língua no século 6. Nos dias de festa, livros assim saíam em procissão, abertos para que todos vissem as pinturas.",
@@ -1572,23 +1621,30 @@
    "fr": "Les hauts plateaux d’Éthiopie lisaient déjà les Évangiles dans leur langue au VIe siècle. Les jours de fête, des livres comme celui-ci sortaient en procession, ouverts pour que tous voient les peintures."
   },
   "alt": {
-   "pt": "Página de manuscrito etíope com pintura de cores fortes e contornos escuros",
-   "en": "Page of an Ethiopian manuscript painted in strong colours with dark outlines",
-   "es": "Página de un manuscrito etíope con pintura de colores intensos y contornos oscuros",
-   "fr": "Page d’un manuscrit éthiopien peinte de couleurs vives aux contours sombres"
+   "pt": "Página de manuscrito etíope: um arco colorido, com pássaros e ramos em cima, apoiado em colunas vermelhas, e texto em ge’ez no meio",
+   "en": "Ethiopian manuscript page: a coloured arch, topped by birds and branches, on red columns, with text in Ge’ez in the middle",
+   "es": "Página de manuscrito etíope: un arco de colores, con pájaros y ramas arriba, sobre columnas rojas, y texto en ge’ez en el centro",
+   "fr": "Page de manuscrit éthiopien : un arc coloré, surmonté d’oiseaux et de branches, sur des colonnes rouges, avec un texte en guèze au milieu"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/317618",
    "https://www.metmuseum.org/art/collection/search/50010287",
    "https://smarthistory.org/illuminated-gospel"
+  ],
+  "chave": "Illuminated_Gospel_MET_DP109449-36cb4f20",
+  "recorte": [
+   0.09,
+   0.02,
+   0.9,
+   0.96
   ]
  },
  {
   "id": "porta-kilwa",
   "arquivo": "Kilwa door in National Museum Tanzania.jpg",
-  "w": 3024,
-  "h": 4032,
+  "w": 1600,
+  "h": 2133,
   "pagina": "https://commons.wikimedia.org/wiki/File:Kilwa_door_in_National_Museum_Tanzania.jpg",
   "autor": {
    "pt": "Entalhador da costa suaíli, sem nome registrado",
@@ -1598,10 +1654,10 @@
   },
   "foto": "Halidtz",
   "data": {
-   "pt": "meados do século 18",
-   "en": "mid-18th century",
-   "es": "mediados del siglo XVIII",
-   "fr": "milieu du XVIIIe siècle"
+   "pt": "sem data confirmada",
+   "en": "date not confirmed",
+   "es": "sin fecha confirmada",
+   "fr": "date non confirmée"
   },
   "ano": 1750,
   "seculo": "Século 18",
@@ -1632,10 +1688,10 @@
    "fr": "La porte de Kilwa, tournée vers l’océan"
   },
   "legenda": {
-   "pt": "Porta de madeira entalhada da costa suaíli, levada de Kilwa para o Museu Nacional. Numa casa de gente rica, a porta era encomendada antes de tudo, e a casa crescia em volta dela. Entre os desenhos comuns estão a flor de lótus e a corrente, que cada autor explica de um jeito.",
-   "en": "A carved wooden door from the Swahili coast, brought from Kilwa to the National Museum. In a wealthy house the door was ordered before anything else, and the house grew around it. Common designs include the lotus flower and the chain, which each writer explains in a different way.",
-   "es": "Puerta de madera tallada de la costa suajili, llevada de Kilwa al Museo Nacional. En una casa rica, la puerta se encargaba antes que nada, y la casa crecía a su alrededor. Entre los dibujos habituales están la flor de loto y la cadena, que cada autor explica a su manera.",
-   "fr": "Porte de bois sculpté de la côte swahilie, apportée de Kilwa au Musée national. Dans une maison riche, la porte était commandée avant tout le reste, et la maison grandissait autour d’elle. Parmi les motifs courants figurent la fleur de lotus et la chaîne, que chaque auteur explique à sa façon."
+   "pt": "Moldura de porta em madeira entalhada da costa suaíli, no Museu Nacional da Tanzânia, apresentada como porta de Kilwa. Numa casa rica, a porta era encomendada antes de tudo, e a casa crescia em volta dela. Corrente, folhas enroladas e flores cobrem a madeira, sinais que cada autor explica de um jeito.",
+   "en": "Carved wooden door frame from the Swahili coast, in the National Museum of Tanzania and labelled as a door from Kilwa. In a wealthy house the door was ordered before anything else, and the house grew around it. A chain, curling leaves and flowers cover the wood, signs that each author explains in a different way.",
+   "es": "Marco de puerta en madera tallada de la costa suajili, en el Museo Nacional de Tanzania, presentado como puerta de Kilwa. En una casa rica, la puerta se encargaba antes que nada, y la casa crecía a su alrededor. Cadena, hojas enrolladas y flores cubren la madera, signos que cada autor explica a su manera.",
+   "fr": "Cadre de porte en bois sculpté de la côte swahilie, au Musée national de Tanzanie, présenté comme une porte de Kilwa. Dans une maison riche, on commandait la porte avant tout le reste, et la maison grandissait autour. Chaîne, feuilles enroulées et fleurs couvrent le bois, des signes que chaque auteur explique à sa façon."
   },
   "importa": {
    "pt": "Navios que cruzavam o Índico com os ventos traziam madeira, mestres e modelos da Arábia e da Índia. Na porta, essas viagens viraram um estilo próprio da costa africana.",
@@ -1644,23 +1700,24 @@
    "fr": "Les navires qui traversaient l’océan Indien au gré des vents apportaient du bois, des artisans et des modèles d’Arabie et d’Inde. Sur la porte, ces voyages sont devenus un style propre à la côte africaine."
   },
   "alt": {
-   "pt": "Porta alta de madeira escura, com moldura coberta de desenhos entalhados, exposta em museu",
-   "en": "Tall dark wooden door with a frame covered in carved patterns, on display in a museum",
-   "es": "Puerta alta de madera oscura, con el marco cubierto de dibujos tallados, expuesta en un museo",
-   "fr": "Haute porte de bois sombre au cadre couvert de motifs sculptés, exposée dans un musée"
+   "pt": "Moldura de porta em madeira escura, vista de lado numa sala de museu, com corrente, folhas enroladas e flores entalhadas",
+   "en": "Dark wooden door frame seen at an angle in a museum room, carved with a chain, curling leaves and flowers",
+   "es": "Marco de puerta de madera oscura, visto de lado en una sala de museo, con cadena, hojas enrolladas y flores talladas",
+   "fr": "Cadre de porte en bois sombre, vu de biais dans une salle de musée, sculpté d’une chaîne, de feuilles enroulées et de fleurs"
   },
   "aviso": "",
   "fontes": [
    "https://sanaajournal.ac.tz/index.php/sanaa/article/download/33/10/",
    "https://en.wikipedia.org/wiki/Swahili_door",
    "https://www.metmuseum.org/art/collection/search/930571"
-  ]
+  ],
+  "chave": "Kilwa_door_in_National_Museum_Tanzania-72ea812e"
  },
  {
   "id": "corroboree-barak",
   "arquivo": "William BARAK - Wurundjeri people - Corroboree - Google Art Project.jpg",
-  "w": 4248,
-  "h": 3296,
+  "w": 1600,
+  "h": 1242,
   "pagina": "https://commons.wikimedia.org/wiki/File:William_BARAK_-_Wurundjeri_people_-_Corroboree_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "William Barak",
@@ -1670,10 +1727,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "entre 1880 e 1903",
-   "en": "between 1880 and 1903",
-   "es": "entre 1880 y 1903",
-   "fr": "entre 1880 et 1903"
+   "pt": "1895, data escrita na folha",
+   "en": "1895, date written on the sheet",
+   "es": "1895, fecha escrita en la hoja",
+   "fr": "1895, date écrite sur la feuille"
   },
   "ano": 1895,
   "seculo": "Século 19",
@@ -1716,23 +1773,26 @@
    "fr": "Quand Barak dessinait, ces cérémonies étaient interdites dans la réserve où il vivait. Le dessin fut sa façon d’enseigner à ceux qui viendraient après ce qu’on ne pouvait plus danser."
   },
   "alt": {
-   "pt": "Desenho em tons de terra: pessoas sentadas com mantos listrados e, acima, uma fila de dançarinos",
-   "en": "Drawing in earth tones: people seated in striped cloaks and, above them, a row of dancers",
-   "es": "Dibujo en tonos tierra: personas sentadas con mantos rayados y, arriba, una fila de bailarines",
-   "fr": "Dessin aux tons de terre : personnes assises en manteaux rayés et, au-dessus, une rangée de danseurs"
+   "pt": "Desenho em ocre e preto: em cima, dançarinos com bumerangues; embaixo, pessoas sentadas com mantos batem palmas",
+   "en": "Drawing in ochre and black: above, dancers with boomerangs; below, seated people in cloaks clap",
+   "es": "Dibujo en ocre y negro: arriba, bailarines con bumeranes; abajo, personas sentadas con mantos dan palmas",
+   "fr": "Dessin à l’ocre et au noir : en haut, des danseurs avec des boomerangs ; en bas, des gens assis en manteau tapent des mains"
   },
   "aviso": "",
   "fontes": [
    "https://artsandculture.google.com/asset/corroboree/VAFbv6kjLHJayQ",
    "https://www.ngv.vic.gov.au/essay/important-drawing-by-william-barak/",
    "https://www.agsa.sa.gov.au/collection-publications/collection/works/ceremony/22907/"
-  ]
+  ],
+  "chave": "William_BARAK_-_Wurundjeri_people_-_Corroboree_-_Google_Art_-766df724",
+  "fora": true,
+  "motivo": "Respeito à comunidade: cena de cerimônia, e não achei palavra dos wurundjeri sobre esta folha. Na dúvida, fora."
  },
  {
   "id": "emas-mcrae",
   "arquivo": "Tommy McRAE - Kwatkwat people - Black fellow emu hunting-Sketchbook of Aboriginal activities - Google Art Project.jpg",
-  "w": 4570,
-  "h": 3064,
+  "w": 1600,
+  "h": 1072,
   "pagina": "https://commons.wikimedia.org/wiki/File:Tommy_McRAE_-_Kwatkwat_people_-_Black_fellow_emu_hunting-Sketchbook_of_Aboriginal_activities_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Tommy McRae (Yackaduna)",
@@ -1803,13 +1863,16 @@
    "https://ia.anu.edu.au/biography/mcrae-tommy-13074",
    "https://nga.gov.au/exhibitions/aboriginal-artists-of-the-nineteenth-century",
    "https://library.unimelb.edu.au/asc/whats-on/exhibitions/primary-sources-50-years-of-the-archives/the_stories/drawing_our_history"
-  ]
+  ],
+  "chave": "Tommy_McRAE_-_Kwatkwat_people_-_Black_fellow_emu_hunting-Ske-4fc000c1",
+  "fora": true,
+  "motivo": "O termo colonial ofensivo está escrito à mão na folha e não sai inteiro com recorte; o caçador está nu, em silhueta; não achei palavra da comunidade."
  },
  {
   "id": "caixa-papahou",
   "arquivo": "Treasure Box (Papahou) MET DP140637.jpg",
-  "w": 3887,
-  "h": 2683,
+  "w": 1600,
+  "h": 1104,
   "pagina": "https://commons.wikimedia.org/wiki/File:Treasure_Box_(Papahou)_MET_DP140637.jpg",
   "autor": {
    "pt": "Entalhador maori, sem nome registrado",
@@ -1874,13 +1937,16 @@
   "fontes": [
    "https://metmuseum.org/art/collection/search/311197",
    "https://collections.tepapa.govt.nz/object/147565"
-  ]
+  ],
+  "chave": "Treasure_Box__Papahou__MET_DP140637-eb959c4c",
+  "fora": true,
+  "motivo": "O museu Te Papa diz que estas caixas são tapu, sagradas, por contato com o dono. Na dúvida, fora."
  },
  {
   "id": "hana-maui",
   "arquivo": "Hana Ma Maui.jpg",
-  "w": 4000,
-  "h": 3294,
+  "w": 1600,
+  "h": 1318,
   "pagina": "https://commons.wikimedia.org/wiki/File:Hana_Ma_Maui.jpg",
   "autor": {
    "pt": "Estudante havaiano de Lahainaluna, sem nome registrado",
@@ -1936,23 +2002,24 @@
    "fr": "Presque toutes les images anciennes d’Hawaï vinrent de navires de passage. Celle-ci fut faite par quelqu’un qui vivait là, pour des livres lus en hawaïen, avec le nom du lieu écrit à leur manière."
   },
   "alt": {
-   "pt": "Gravura em preto e branco de um povoado na costa de Maui, com montanhas ao fundo",
-   "en": "Black and white engraving of a settlement on the Maui coast with mountains behind",
-   "es": "Grabado en blanco y negro de un poblado en la costa de Maui, con montañas al fondo",
-   "fr": "Gravure en noir et blanc d’un village sur la côte de Maui, montagnes à l’arrière-plan"
+   "pt": "Gravura em preto e branco: uma casa grande dentro de um muro, uma casa de palha, um morro alto e o mar ao fundo",
+   "en": "Black and white print: a large house inside a wall, a thatched house, a high hill and the sea beyond",
+   "es": "Grabado en blanco y negro: una casa grande dentro de un muro, una casa de paja, un cerro alto y el mar al fondo",
+   "fr": "Gravure en noir et blanc : une grande maison entourée d’un mur, une maison de chaume, une haute colline et la mer au fond"
   },
   "aviso": "",
   "fontes": [
    "https://www.americanantiquarian.org/hawaiian-language-engravings",
    "https://devel.americanantiquarian.org/hawaiian-engravings-collection-inventory",
    "https://www.americanantiquarian.org/hawaiian-language-printing/early-printing-hawaiian"
-  ]
+  ],
+  "chave": "Hana_Ma_Maui-2569a82c"
  },
  {
   "id": "mapa-mattang",
   "arquivo": "(Marshall Islands stick chart, Mattang type). LOC 2010586180.jpg",
-  "w": 14174,
-  "h": 11334,
+  "w": 1600,
+  "h": 1279,
   "pagina": "https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Mattang_type)._LOC_2010586180.jpg",
   "autor": {
    "pt": "Navegador das Ilhas Marshall, sem nome registrado",
@@ -2008,23 +2075,24 @@
    "fr": "Les cartes européennes dessinaient la terre. Le navigateur des Marshall dessina la mer en mouvement et trouvait des îles basses, hors de portée du regard, au balancement de la coque."
   },
   "alt": {
-   "pt": "Armação quadrada de varetas claras, com curvas cruzadas e pequenas conchas amarradas",
-   "en": "Square frame of pale sticks with crossing curves and small shells tied on",
-   "es": "Armazón cuadrado de varillas claras, con curvas cruzadas y pequeñas conchas atadas",
-   "fr": "Cadre carré de baguettes claires, avec des courbes croisées et de petits coquillages attachés"
+   "pt": "Armação retangular de varetas claras, com curvas cruzadas e conchinhas amarradas, sobre pano azul-escuro",
+   "en": "Rectangular frame of pale sticks, with crossing curves and small shells tied on, against dark blue cloth",
+   "es": "Armazón rectangular de varillas claras, con curvas cruzadas y conchitas atadas, sobre tela azul oscuro",
+   "fr": "Cadre rectangulaire de baguettes claires, avec des courbes croisées et de petits coquillages noués, sur toile bleu foncé"
   },
   "aviso": "",
   "fontes": [
    "https://www.loc.gov/item/2010586180",
    "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/",
    "https://daily.jstor.org/marshall-islands-wave-charts/"
-  ]
+  ],
+  "chave": "_Marshall_Islands_stick_chart__Mattang_type___LOC_2010586180-269c2eb7"
  },
  {
   "id": "mapa-rebbelib",
   "arquivo": "Marshall Islands stick chart, Rebbelib type. LOC 2010586182.jpg",
-  "w": 10966,
-  "h": 10176,
+  "w": 1600,
+  "h": 1485,
   "pagina": "https://commons.wikimedia.org/wiki/File:Marshall_Islands_stick_chart,_Rebbelib_type._LOC_2010586182.jpg",
   "autor": {
    "pt": "Navegador das Ilhas Marshall, sem nome registrado",
@@ -2068,10 +2136,10 @@
    "fr": "Toutes les îles Marshall dans un cadre"
   },
   "legenda": {
-   "pt": "Este é um rebbelib, a carta geral: cada concha é um atol ou ilha das duas cadeias do arquipélago, Ratak, a leste, e Ralik, a oeste. As varetas retas mostram correntes e ondas; as curvas, a ondulação do oceano. Os nomes, à máquina, foram colados em tirinhas de papel.",
-   "en": "This is a rebbelib, the general chart: each shell is an atoll or island in the two chains of the archipelago, Ratak to the east and Ralik to the west. Straight sticks show currents and waves; curved ones, the ocean swell. The names, typed, were glued on in small strips of paper.",
-   "es": "Este es un rebbelib, la carta general: cada concha es un atolón o isla de las dos cadenas del archipiélago, Ratak, al este, y Ralik, al oeste. Las varillas rectas muestran corrientes y olas; las curvas, el oleaje del océano. Los nombres, a máquina, se pegaron en tiritas de papel.",
-   "fr": "Voici un rebbelib, la carte générale : chaque coquillage est un atoll ou une île des deux chaînes de l’archipel, Ratak à l’est et Ralik à l’ouest. Les baguettes droites montrent courants et vagues ; les courbes, la houle. Les noms, tapés à la machine, sont collés sur des bandes de papier."
+   "pt": "Este é um rebbelib, a carta geral: cada concha é um atol ou ilha das duas cadeias do arquipélago, Ratak, a leste, e Ralik, a oeste. As varetas retas mostram correntes e ondas; as curvas, a ondulação do oceano. A ficha da biblioteca fala em nomes à máquina, em tirinhas de papel, que não aparecem nesta foto.",
+   "en": "This is a rebbelib, the general chart: each shell is an atoll or island in the two chains of the archipelago, Ratak to the east and Ralik to the west. Straight sticks show currents and waves; curved ones, the ocean swell. The library record mentions typed names on strips of paper, not visible in this photo.",
+   "es": "Este es un rebbelib, la carta general: cada concha es un atolón o isla de las dos cadenas del archipiélago, Ratak, al este, y Ralik, al oeste. Las varillas rectas muestran corrientes y olas; las curvas, el oleaje del océano. La ficha de la biblioteca habla de nombres a máquina, en tiritas de papel, que aquí no se ven.",
+   "fr": "Voici un rebbelib, la carte générale : chaque coquillage est un atoll ou une île des deux chaînes de l’archipel, Ratak à l’est et Ralik à l’ouest. Les baguettes droites montrent courants et vagues ; les courbes, la houle. La notice cite des noms tapés sur des bandes de papier, invisibles sur cette photo."
   },
   "importa": {
    "pt": "As canoas a vela ligavam atóis espalhados por centenas de quilômetros de água. Os nomes datilografados mostram outro encontro: o saber dos navegadores sendo explicado a quem lia só no papel.",
@@ -2080,22 +2148,23 @@
    "fr": "Les pirogues à voile reliaient des atolls dispersés sur des centaines de kilomètres d’eau. Les noms dactylographiés montrent une autre rencontre : le savoir des navigateurs expliqué à ceux qui ne lisaient que sur papier."
   },
   "alt": {
-   "pt": "Armação de varetas com muitas conchas e pequenas etiquetas de papel com nomes de ilhas",
-   "en": "Frame of sticks with many shells and small paper labels bearing island names",
-   "es": "Armazón de varillas con muchas conchas y pequeñas etiquetas de papel con nombres de islas",
-   "fr": "Cadre de baguettes avec de nombreux coquillages et de petites étiquettes portant des noms d’îles"
+   "pt": "Armação de varetas claras cruzadas em muitas direções, com mais de vinte conchas amarradas, sobre pano azul-escuro",
+   "en": "Frame of pale sticks crossing in many directions, with more than twenty shells tied on, against dark blue cloth",
+   "es": "Armazón de varillas claras cruzadas en muchas direcciones, con más de veinte conchas atadas, sobre tela azul oscuro",
+   "fr": "Cadre de baguettes claires croisées en tous sens, avec plus de vingt coquillages noués, sur toile bleu foncé"
   },
   "aviso": "",
   "fontes": [
    "https://www.loc.gov/item/2010586182",
    "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/"
-  ]
+  ],
+  "chave": "Marshall_Islands_stick_chart__Rebbelib_type__LOC_2010586182-fd8e5a85"
  },
  {
   "id": "tabua-mamari",
   "arquivo": "Rongorongo C-a Mamari.jpg",
-  "w": 2040,
-  "h": 1424,
+  "w": 1600,
+  "h": 1117,
   "pagina": "https://commons.wikimedia.org/wiki/File:Rongorongo_C-a_Mamari.jpg",
   "autor": {
    "pt": "Escriba rapanui, sem nome registrado",
@@ -2160,14 +2229,16 @@
   "fontes": [
    "https://en.wikipedia.org/wiki/Rongorongo_text_C",
    "https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/",
-   "https://quaibranly.fr/en/collections/living-collections/news/new-display-cases/tresors-de-rapa-nui-lile-de-paques"
-  ]
+   "https://quaibranly.fr/en/collections/living-collections/news/new-display-cases/tresors-de-rapa-nui-lile-de-paques",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10837134/"
+  ],
+  "chave": "Rongorongo_C-a_Mamari-9da2af42"
  },
  {
   "id": "macaco-nasca",
   "arquivo": "Bottle, Monkey MET DP234684.jpg",
-  "w": 4000,
-  "h": 3532,
+  "w": 1600,
+  "h": 1412,
   "pagina": "https://commons.wikimedia.org/wiki/File:Bottle,_Monkey_MET_DP234684.jpg",
   "autor": {
    "pt": "Ceramista nasca, sem nome registrado",
@@ -2211,34 +2282,34 @@
    "fr": "Un singe dans le désert nasca"
   },
   "legenda": {
-   "pt": "Garrafa de cerâmica com um macaco pintado, de corpo coberto de folhas, bicho que o museu chama de macaco mítico. Os oleiros nascas pintavam com argilas coloridas antes de queimar a peça, e por isso a cor ficou presa ao barro e chegou viva até aqui, dois mil anos depois.",
-   "en": "A ceramic bottle painted with a monkey whose body is covered in leaves, a creature the museum calls a mythical monkey. Nasca potters painted with coloured clays before firing, so the colour was fixed to the clay and has come down to us still bright, two thousand years later.",
-   "es": "Botella de cerámica con un mono pintado, de cuerpo cubierto de hojas, criatura que el museo llama mono mítico. Los alfareros nascas pintaban con arcillas de colores antes de cocer la pieza, y por eso el color quedó fijado al barro y llegó vivo hasta hoy, dos mil años después.",
-   "fr": "Bouteille de céramique peinte d’un singe au corps couvert de feuilles, créature que le musée appelle singe mythique. Les potiers nascas peignaient avec des argiles colorées avant la cuisson ; la couleur, fixée à la terre, nous est ainsi parvenue encore vive, deux mille ans plus tard."
+   "pt": "Garrafa de cerâmica com um macaco em relevo, deitado, de cabeça saliente e corpo coberto de folhas. O museu vê nele o macaco mítico, que também aparece em bordados da mesma época. Os oleiros nascas pintavam com argilas coloridas antes de queimar a peça, e por isso a cor chegou viva até aqui, dois mil anos depois.",
+   "en": "A ceramic bottle with a monkey in relief, lying down, its head jutting out and its body covered in leaves. The museum sees in it the mythical monkey that also appears in embroideries of the same period. Nasca potters painted with coloured clays before firing, so the colour has come down to us still bright, two thousand years later.",
+   "es": "Botella de cerámica con un mono en relieve, tumbado, de cabeza saliente y cuerpo cubierto de hojas. El museo ve en él al mono mítico, que también aparece en bordados de la misma época. Los alfareros nascas pintaban con arcillas de colores antes de cocer la pieza, y por eso el color llegó vivo hasta hoy, dos mil años después.",
+   "fr": "Bouteille de céramique ornée d’un singe en relief, couché, la tête saillante et le corps couvert de feuilles. Le musée y voit le singe mythique, présent aussi sur des broderies de la même époque. Les potiers nascas peignaient avec des argiles colorées avant la cuisson ; la couleur nous est ainsi parvenue encore vive, deux mille ans plus tard."
   },
   "importa": {
-   "pt": "Macacos vivem na floresta, do outro lado dos Andes, e os nascas moravam num deserto à beira-mar. O bicho no barro conta de caminhos, trocas e histórias que cruzavam a cordilheira.",
-   "en": "Monkeys live in the forest, on the far side of the Andes, and the Nasca lived in a desert by the sea. The animal on the clay speaks of paths, exchanges and stories that crossed the mountains.",
-   "es": "Los monos viven en la selva, al otro lado de los Andes, y los nascas habitaban un desierto junto al mar. El animal en el barro habla de caminos, trueques e historias que cruzaban la cordillera.",
-   "fr": "Les singes vivent dans la forêt, de l’autre côté des Andes, et les Nascas habitaient un désert au bord de la mer. L’animal peint parle de chemins, d’échanges et d’histoires qui franchissaient la cordillère."
+   "pt": "Não há macacos na costa do Peru. Mesmo assim, este bicho aparece muito na arte nasca, muitas vezes ligado à água: gente de um deserto à beira-mar punha no barro um animal que vivia longe dali.",
+   "en": "There are no native monkeys on the coast of Peru. Even so, this creature appears often in Nasca art, frequently linked to water: people of a seaside desert put into clay an animal that lived far away.",
+   "es": "No hay monos en la costa del Perú. Aun así, este animal aparece mucho en el arte nasca, a menudo ligado al agua: gente de un desierto junto al mar ponía en el barro un animal que vivía lejos.",
+   "fr": "Il n’y a pas de singes sur la côte du Pérou. Pourtant, cet animal revient souvent dans l’art nasca, fréquemment lié à l’eau : les gens d’un désert côtier modelaient dans l’argile une bête qui vivait loin de là."
   },
   "alt": {
-   "pt": "Garrafa de barro colorida, com um macaco de cauda enrolada pintado na lateral",
-   "en": "Coloured clay bottle with a curly-tailed monkey painted on its side",
-   "es": "Botella de barro de colores, con un mono de cola enroscada pintado en el costado",
-   "fr": "Bouteille de terre colorée, avec un singe à la queue enroulée peint sur le côté"
+   "pt": "Garrafa de barro claro com dois gargalos e alça; um macaco vermelho em relevo, deitado, estende a cabeça para fora do bojo",
+   "en": "Pale clay bottle with two spouts and a handle; a red monkey in relief, lying down, pushes its head out from the side",
+   "es": "Botella de barro claro con dos golletes y asa; un mono rojo en relieve, tumbado, saca la cabeza fuera del cuerpo de la vasija",
+   "fr": "Bouteille d’argile claire à deux goulots et anse ; un singe rouge en relief, couché, avance la tête hors de la panse"
   },
   "aviso": "",
   "fontes": [
-   "https://www.metmuseum.org/art/collection/search/308354",
    "https://album-online.com/detail/en/ZTdhNWE5MA/bottle-monkey-culture-nasca-alb3646352"
-  ]
+  ],
+  "chave": "Bottle__Monkey_MET_DP234684-a634a53d"
  },
  {
   "id": "manto-paracas",
   "arquivo": "Paracas style - Ceremonial mantle with representations of supernatural beings with appendages emerging from their bo... - Google Art Project.jpg",
-  "w": 9512,
-  "h": 5069,
+  "w": 1600,
+  "h": 852,
   "pagina": "https://commons.wikimedia.org/wiki/File:Paracas_style_-_Ceremonial_mantle_with_representations_of_supernatural_beings_with_appendages_emerging_from_their_bo..._-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Tecelãs ou tecelões de Paracas, sem nome registrado",
@@ -2294,21 +2365,23 @@
    "fr": "Le sable sec a gardé la couleur du fil pendant vingt siècles. Sans écriture, ce peuple laissa dans l’étoffe ce qu’il imaginait de l’autre monde, et un chercheur du pays le rendit à l’histoire."
   },
   "alt": {
-   "pt": "Tecido escuro antigo com fileiras de figuras coloridas bordadas, todas parecidas",
-   "en": "Ancient dark cloth with rows of similar embroidered figures in many colours",
-   "es": "Tejido oscuro antiguo con hileras de figuras bordadas de colores, todas parecidas",
-   "fr": "Étoffe sombre ancienne ornée de rangées de figures brodées colorées, toutes semblables"
+   "pt": "Tecido azul quase preto, já gasto, com fileiras de pequenas figuras coloridas bordadas, umas de cabeça para baixo",
+   "en": "Worn, almost black blue cloth with rows of small colourful embroidered figures, some of them upside down",
+   "es": "Tela azul casi negra, ya gastada, con filas de pequeñas figuras de colores bordadas, algunas cabeza abajo",
+   "fr": "Étoffe bleue presque noire, usée, aux rangées de petites figures colorées brodées, certaines tête en bas"
   },
   "aviso": "",
   "fontes": [
-   "https://artsandculture.google.com/asset/ceremonial-mantle-with-representations-of-supernatural-beings-with-appendages-emerging-from-their-bodies/pgFczVZz8utc-g"
-  ]
+   "https://artsandculture.google.com/asset/ceremonial-mantle-with-representations-of-supernatural-beings-with-appendages-emerging-from-their-bodies/pgFczVZz8utc-g",
+   "https://digital.nga.gov.au/archive/exhibition/incas/default.cfm%3firn=236017&bioartistirn=41270&mnuid=srch&viewid=2.html"
+  ],
+  "chave": "Paracas_style_-_Ceremonial_mantle_with_representations_of_su-178c373e"
  },
  {
   "id": "tigela-kadiweu",
   "arquivo": "Paraguay, caduveos o mbayas, scodella emisferica, in argilla e conterie, xix secolo.jpg",
-  "w": 3208,
-  "h": 3416,
+  "w": 1600,
+  "h": 1703,
   "pagina": "https://commons.wikimedia.org/wiki/File:Paraguay,_caduveos_o_mbayas,_scodella_emisferica,_in_argilla_e_conterie,_xix_secolo.jpg",
   "autor": {
    "pt": "Ceramista kadiwéu, sem nome registrado",
@@ -2364,23 +2437,26 @@
    "fr": "Boggiani publia ses images en 1895. Un demi-siècle plus tard, Darcy Ribeiro porta le livre aux villages, et une photo montre les femmes penchées sur ses images. Elles peignent et vivent encore de cet art."
   },
   "alt": {
-   "pt": "Tigela redonda de barro, com desenhos geométricos e miçangas",
-   "en": "Round clay bowl with geometric designs and beads",
-   "es": "Cuenco redondo de barro, con dibujos geométricos y cuentas",
-   "fr": "Bol rond en terre, avec des motifs géométriques et des perles"
+   "pt": "Tigela de barro emborcada, com curvas marcadas em branco sobre vermelho, rosa e preto e borda de miçangas azuis e brancas",
+   "en": "Upturned clay bowl, with white-outlined curves in red, pink and black and a rim of blue and white beads",
+   "es": "Cuenco de barro boca abajo, con curvas marcadas en blanco sobre rojo, rosa y negro y borde de cuentas azules y blancas",
+   "fr": "Bol d’argile retourné, aux courbes cernées de blanc sur rouge, rose et noir, bordé de perles bleues et blanches"
   },
   "aviso": "",
   "fontes": [
    "https://juniperpublishers.com/gjaa/GJAA.MS.ID.555826.php",
    "https://artsandculture.google.com/story/WAWBp-7XIpm9KQ",
    "https://core.ac.uk/download/268341662.pdf"
-  ]
+  ],
+  "chave": "Paraguay__caduveos_o_mbayas__scodella_emisferica__in_argilla-f18995c3",
+  "fora": true,
+  "motivo": "Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "proa-massim",
   "arquivo": "Canoe splashboard carving, Massim area, Otago Museum, 2016-01-29.jpg",
-  "w": 3935,
-  "h": 3044,
+  "w": 1600,
+  "h": 1238,
   "pagina": "https://commons.wikimedia.org/wiki/File:Canoe_splashboard_carving,_Massim_area,_Otago_Museum,_2016-01-29.jpg",
   "autor": {
    "pt": "Mestre entalhador massim, sem nome registrado",
@@ -2436,23 +2512,26 @@
    "fr": "Dans la kula, les insulaires traversaient la haute mer pour échanger colliers et brassards de coquillage avec des partenaires d’autres îles. La proue devait éblouir ceux qui attendaient sur la plage, et attendrir leur esprit au moment de l’échange."
   },
   "alt": {
-   "pt": "Prancha de madeira em forma de leque, coberta de espirais entalhadas",
-   "en": "Fan-shaped wooden board covered with carved spirals",
-   "es": "Tabla de madera en forma de abanico, cubierta de espirales talladas",
-   "fr": "Planche de bois en éventail, couverte de spirales sculptées"
+   "pt": "Prancha de madeira com base reta e grandes espirais vazadas no alto, maiores à direita",
+   "en": "Wooden board with a straight base and large openwork spirals above, bigger on the right",
+   "es": "Tabla de madera con base recta y grandes espirales caladas arriba, mayores a la derecha",
+   "fr": "Planche de bois à base droite, surmontée de grandes spirales ajourées, plus grandes à droite"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/319841",
    "https://www.metmuseum.org/art/collection/search/311225",
    "https://www.brooklynmuseum.org/objects/106422"
-  ]
+  ],
+  "chave": "Canoe_splashboard_carving__Massim_area__Otago_Museum__2016-0-b22f961e",
+  "fora": true,
+  "motivo": "Licença sem prova: fotos irmãs do mesmo dia e museu são de Szilas, em domínio público, mas a desta não foi vista. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "siapo-samoa",
   "arquivo": "Siapo mamanu (tapa cloth) - Google Art Project.jpg",
-  "w": 2964,
-  "h": 2809,
+  "w": 1600,
+  "h": 1517,
   "pagina": "https://commons.wikimedia.org/wiki/File:Siapo_mamanu_(tapa_cloth)_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Artista samoana, sem nome registrado",
@@ -2508,29 +2587,30 @@
    "fr": "Cette étoffe relie des îles éloignées : Fidji, Tonga et Samoa partagent la même technique. Aux Samoa, elle passe encore de main en main aux mariages, aux funérailles et aux cérémonies, comme il y a plus d’un siècle."
   },
   "alt": {
-   "pt": "Pano claro de casca com desenhos geométricos em marrom e preto",
-   "en": "Pale bark cloth with geometric designs in brown and black",
-   "es": "Tela clara de corteza con dibujos geométricos en marrón y negro",
-   "fr": "Étoffe d’écorce claire aux motifs géométriques bruns et noirs"
+   "pt": "Pano claro de casca dividido em quadros, com folhas cruzadas em marrom e preto e faixas de triângulos amarelos",
+   "en": "Pale barkcloth divided into panels, with crossed leaves in brown and black and bands of yellow triangles",
+   "es": "Tela clara de corteza dividida en cuadros, con hojas cruzadas en marrón y negro y franjas de triángulos amarillos",
+   "fr": "Étoffe d’écorce claire divisée en cadres, avec des feuilles croisées brunes et noires et des bandes de triangles jaunes"
   },
   "aviso": "",
   "fontes": [
    "https://collections.tepapa.govt.nz/object/162815",
    "https://collections.tepapa.govt.nz/object/87265",
    "https://artsandculture.google.com/asset/siapo-mamanu-tapa-cloth-unknown/jAHb3apLE1qMIw"
-  ]
+  ],
+  "chave": "Siapo_mamanu__tapa_cloth__-_Google_Art_Project-e82604b9"
  },
  {
   "id": "navio-ryukyu",
   "arquivo": "Ryukyu Tribute Ship Folding Screen Kyoto University Museum.png",
-  "w": 3962,
-  "h": 1459,
+  "w": 1600,
+  "h": 589,
   "pagina": "https://commons.wikimedia.org/wiki/File:Ryukyu_Tribute_Ship_Folding_Screen_Kyoto_University_Museum.png",
   "autor": {
-   "pt": "Pintor de Ryukyu, sem nome registrado",
-   "en": "Ryukyuan painter, name not recorded",
-   "es": "Pintor de Ryukyu, sin nombre registrado",
-   "fr": "Peintre des Ryukyu, nom non consigné"
+   "pt": "Pintor sem nome registrado",
+   "en": "Painter, name not recorded",
+   "es": "Pintor sin nombre registrado",
+   "fr": "Peintre, nom non consigné"
   },
   "foto": "",
   "data": {
@@ -2580,23 +2660,24 @@
    "fr": "Le petit royaume des Ryukyu vécut de la mer entre deux géants. Dès 1372, il envoyait des ambassades en Chine, par Fuzhou, et le retour de chaque navire apportait nouvelles, marchandises et soulagement."
   },
   "alt": {
-   "pt": "Biombo largo com um grande navio colorido no porto, barcos menores e gente na margem",
-   "en": "Wide folding screen with a large colourful ship in port, smaller boats and people on shore",
-   "es": "Biombo ancho con un gran barco de colores en el puerto, barcas menores y gente en la orilla",
-   "fr": "Large paravent avec un grand navire coloré au port, de petites barques et des gens sur la rive"
+   "pt": "Biombo em três partes: navios à vela e barcos a remo numa baía verde-escura, com casas e gente nas margens",
+   "en": "Folding screen in three parts: sailing ships and rowing boats in a dark green bay, with houses and people on the shores",
+   "es": "Biombo en tres partes: veleros y botes de remo en una bahía verde oscuro, con casas y gente en las orillas",
+   "fr": "Paravent en trois parties : voiliers et barques à rames dans une baie vert sombre, avec maisons et gens sur les rives"
   },
   "aviso": "",
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:Ryukyu_Tribute_Ship_Folding_Screen_Kyoto_University_Museum.png",
    "https://kansai-u.repo.nii.ac.jp/record/2278/files/1-1_TOMIYAMA%20Kazuyuki.pdf",
    "https://digital.library.manoa.hawaii.edu/items/show/31874"
-  ]
+  ],
+  "chave": "Ryukyu_Tribute_Ship_Folding_Screen_Kyoto_University_Museum-e9e4fe26"
  },
  {
   "id": "manto-ainu",
   "arquivo": "Coat, Ainu, Hokkaido, 1800s AD, attus (bast fiber) - Tokyo National Museum - Ueno Park, Tokyo, Japan - DSC09077.jpg",
-  "w": 3635,
-  "h": 4232,
+  "w": 1600,
+  "h": 1862,
   "pagina": "https://commons.wikimedia.org/wiki/File:Coat,_Ainu,_Hokkaido,_1800s_AD,_attus_(bast_fiber)_-_Tokyo_National_Museum_-_Ueno_Park,_Tokyo,_Japan_-_DSC09077.jpg",
   "autor": {
    "pt": "Tecelã ainu, sem nome registrado",
@@ -2652,23 +2733,24 @@
    "fr": "Le motif protégeait : la brodeuse demandait aux kamuy, les esprits du monde, de veiller sur celui qui partait en forêt ou en mer. Chaque famille avait ses tracés, transmis de mère en fille."
   },
   "alt": {
-   "pt": "Casaco aberto de fibra bege com faixas escuras e linhas curvas bordadas",
-   "en": "Open beige fibre coat with dark bands and curving embroidered lines",
-   "es": "Abrigo abierto de fibra beige con franjas oscuras y líneas curvas bordadas",
-   "fr": "Manteau ouvert en fibre beige, à bandes sombres et lignes courbes brodées"
+   "pt": "Casaco aberto de fibra dourada, com faixas azul-escuras na gola, nos punhos e na barra, bordadas com linhas curvas claras",
+   "en": "Open coat of golden fibre, with dark blue bands at collar, cuffs and hem, embroidered with pale curving lines",
+   "es": "Abrigo abierto de fibra dorada, con franjas azul oscuro en cuello, puños y bajo, bordadas con líneas curvas claras",
+   "fr": "Manteau ouvert en fibre dorée, avec des bandes bleu foncé au col, aux poignets et à l’ourlet, brodées de lignes courbes claires"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/en/art/collection/search/53902",
    "https://www.cooperhewitt.org/2013/08/16/protecting-your-back",
    "https://www.mlit.go.jp/tagengo-db/common/001928281.pdf"
-  ]
+  ],
+  "chave": "Coat__Ainu__Hokkaido__1800s_AD__attus__bast_fiber__-_Tokyo_N-b4e6ec3a"
  },
  {
   "id": "mapa-tuden",
   "arquivo": "SetsenHanAimagTudenBanner.jpg",
-  "w": 5551,
-  "h": 4902,
+  "w": 1600,
+  "h": 1413,
   "pagina": "https://commons.wikimedia.org/wiki/File:SetsenHanAimagTudenBanner.jpg",
   "autor": {
    "pt": "Cartógrafo mongol, sem nome registrado",
@@ -2724,23 +2806,24 @@
    "fr": "La frontière était marquée par des ovoos, tas de pierres au sommet des collines, que le cavalier reconnaît de loin. La carte apprend à parcourir la steppe comme ceux qui y vivent."
   },
   "alt": {
-   "pt": "Mapa pintado com morros coloridos em volta de um templo e nomes em escrita vertical",
-   "en": "Painted map with coloured hills around a temple and names in vertical script",
-   "es": "Mapa pintado con colinas de colores en torno a un templo y nombres en escritura vertical",
-   "fr": "Carte peinte avec des collines colorées autour d’un temple et des noms en écriture verticale"
+   "pt": "Mapa em papel amarelado: uma linha vermelha cerca morros, rios e um templo no centro, com textos em escrita mongol vertical em volta",
+   "en": "Map on yellowed paper: a red line encloses hills, rivers and a temple in the centre, with vertical Mongolian writing all around",
+   "es": "Mapa en papel amarillento: una línea roja rodea cerros, ríos y un templo en el centro, con textos en escritura mongola vertical alrededor",
+   "fr": "Carte sur papier jauni : une ligne rouge entoure collines, rivières et un temple au centre, avec des textes en écriture mongole verticale autour"
   },
   "aviso": "",
   "fontes": [
    "https://mongol.tufs.ac.jp/landmaps/docs/des_m010.html",
    "https://en.wikipedia.org/wiki/Mongolian_manuscript_maps",
    "https://boris.unibe.ch/20520/1/From_political_report.pdf"
-  ]
+  ],
+  "chave": "SetsenHanAimagTudenBanner-a5d9a1d2"
  },
  {
   "id": "arjuna-ketut-gede",
   "arquivo": "Arjuna shoots from his chariot which is driven by Kresna. The chariot is drawn by the horses Sénya and Ibrapuspa, Or. 3390 174.tiff",
-  "w": 5037,
-  "h": 4132,
+  "w": 1600,
+  "h": 1312,
   "pagina": "https://commons.wikimedia.org/wiki/File:Arjuna_shoots_from_his_chariot_which_is_driven_by_Kresna._The_chariot_is_drawn_by_the_horses_S%C3%A9nya_and_Ibrapuspa,_Or._3390_174.tiff",
   "autor": {
    "pt": "I Ketut Gedé",
@@ -2806,13 +2889,16 @@
    "https://digitalcollections.universiteitleiden.nl/balinesenarrativedrawings",
    "https://en.wikipedia.org/wiki/I_Ketut_Ged%C3%A9",
    "https://digitalcollections.universiteitleiden.nl/view/item/230801"
-  ]
+  ],
+  "chave": "Arjuna_shoots_from_his_chariot_which_is_driven_by_Kresna__Th-e4e23f5e",
+  "fora": true,
+  "motivo": "Um homem nu, com o sexo à mostra, queima numa fogueira em cima dos cavalos; o recorte cortaria os cavalos. A autoria de I Ketut Gedé também não foi confirmada."
  },
  {
   "id": "tampan-lampung",
   "arquivo": "'Tampan' (ship cloth) from Lampung, Sumatra, Indonesia, 19th century, Honolulu Museum of Art, 9744.1.JPG",
-  "w": 2440,
-  "h": 2675,
+  "w": 1600,
+  "h": 1754,
   "pagina": "https://commons.wikimedia.org/wiki/File:'Tampan'_(ship_cloth)_from_Lampung,_Sumatra,_Indonesia,_19th_century,_Honolulu_Museum_of_Art,_9744.1.JPG",
   "autor": {
    "pt": "Tecelã de Lampung, sem nome registrado",
@@ -2856,10 +2942,10 @@
    "fr": "L’étoffe au navire, pour chaque passage de la vie"
   },
   "legenda": {
-   "pt": "Pequeno pano quadrado do sul de Sumatra, tecido por mulheres, com um navio como desenho principal. Chama-se tampan. Quase toda família tinha os seus: embrulhavam a comida da festa e eram trocados em nascimentos, casamentos e enterros, quando alguém passava de uma fase da vida a outra.",
-   "en": "A small square cloth from southern Sumatra, woven by women, with a ship as its main design. It is called a tampan. Almost every family owned some: they wrapped the festive food and were exchanged at births, weddings and funerals, when someone passed from one stage of life to the next.",
-   "es": "Pequeña tela cuadrada del sur de Sumatra, tejida por mujeres, con un barco como dibujo principal. Se llama tampan. Casi toda familia tenía las suyas: envolvían la comida de la fiesta y se intercambiaban en nacimientos, bodas y funerales, cuando alguien pasaba de una etapa de la vida a otra.",
-   "fr": "Petite étoffe carrée du sud de Sumatra, tissée par des femmes, avec un navire pour motif principal. On l’appelle tampan. Presque chaque famille en avait : elles enveloppaient les mets de fête et s’échangeaient aux naissances, aux mariages et aux funérailles, quand on passait d’une étape de la vie à l’autre."
+   "pt": "Pequeno pano quadrado do sul de Sumatra, tecido por mulheres, com dois navios espelhados como desenho principal. Chama-se tampan. Quase toda família tinha os seus: embrulhavam a comida da festa e eram trocados em nascimentos, casamentos e enterros, quando alguém passava de uma fase da vida a outra.",
+   "en": "A small square cloth from southern Sumatra, woven by women, with two mirrored ships as its main design. It is called a tampan. Almost every family owned some: they wrapped the festive food and were exchanged at births, weddings and funerals, when someone passed from one stage of life to the next.",
+   "es": "Pequeña tela cuadrada del sur de Sumatra, tejida por mujeres, con dos barcos en espejo como dibujo principal. Se llama tampan. Casi toda familia tenía las suyas: envolvían la comida de la fiesta y se intercambiaban en nacimientos, bodas y funerales, cuando alguien pasaba de una etapa de la vida a otra.",
+   "fr": "Petite étoffe carrée du sud de Sumatra, tissée par des femmes, avec deux navires en miroir pour motif principal. On l’appelle tampan. Presque chaque famille en avait : elles enveloppaient les mets de fête et s’échangeaient aux naissances, aux mariages et aux funérailles, quand on passait d’une étape de la vie à l’autre."
   },
   "importa": {
    "pt": "Lampung fica no estreito de Sunda, por onde a pimenta corria o mundo. A erupção do Krakatoa, em 1883, arrasou essa costa e levou com ela muito da história destes panos.",
@@ -2868,23 +2954,24 @@
    "fr": "Lampung borde le détroit de la Sonde, par où le poivre courait le monde. L’éruption du Krakatoa, en 1883, ravagea cette côte et emporta une grande part de l’histoire de ces étoffes."
   },
   "alt": {
-   "pt": "Pano quadrado antigo com a figura de um navio em fios de cor sobre fundo claro",
-   "en": "Old square cloth with a ship figure in coloured threads on a pale ground",
-   "es": "Tela cuadrada antigua con la figura de un barco en hilos de color sobre fondo claro",
-   "fr": "Étoffe carrée ancienne montrant un navire en fils de couleur sur fond clair"
+   "pt": "Pano quadrado vermelho e dourado, com dois navios espelhados cheios de gente, árvores e bichos",
+   "en": "Square red and gold cloth with two mirrored ships full of people, trees and animals",
+   "es": "Tela cuadrada roja y dorada, con dos barcos en espejo llenos de gente, árboles y animales",
+   "fr": "Étoffe carrée rouge et or, avec deux navires en miroir pleins de gens, d’arbres et d’animaux"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/316415",
    "https://www.metmuseum.org/art/collection/search/771334",
    "https://australian.museum/learn/news/blog/our-global-neighbours-a-ship-cloth-in-life-cycle-transitions/"
-  ]
+  ],
+  "chave": "_Tampan___ship_cloth__from_Lampung__Sumatra__Indonesia__19th-3820500f"
  },
  {
   "id": "mapa-ciela",
   "arquivo": "Facsimile of the Ciéla Map.jpg",
-  "w": 4527,
-  "h": 2338,
+  "w": 1600,
+  "h": 827,
   "pagina": "https://commons.wikimedia.org/wiki/File:Facsimile_of_the_Ci%C3%A9la_Map.jpg",
   "autor": {
    "pt": "Cartógrafo sundanês, sem nome registrado, em cópia de K. F. Holle",
@@ -2949,13 +3036,16 @@
   "fontes": [
    "https://commons.wikimedia.org/wiki/File:Facsimile_of_the_Ci%C3%A9la_Map.jpg",
    "https://www.youscribe.com/catalogue/documents/savoirs/holle-van-der-tuuk-and-old-sundanese-epigraphy-the-cikajang-and-958582"
-  ]
+  ],
+  "chave": "Facsimile_of_the_Ci_la_Map-c605dfa7",
+  "fora": true,
+  "motivo": "Ilegível a 800 px: linhas muito finas e claras em papel bege, com marca do Google no canto. Volta se houver versão com mais contraste."
  },
  {
   "id": "rei-ur-nanshe",
   "arquivo": "Relief Ur-Nanshe Louvre AO2344.jpg",
-  "w": 2100,
-  "h": 1680,
+  "w": 1600,
+  "h": 1280,
   "pagina": "https://commons.wikimedia.org/wiki/File:Relief_Ur-Nanshe_Louvre_AO2344.jpg",
   "autor": {
    "pt": "Escultor sumério, sem nome registrado",
@@ -2990,7 +3080,7 @@
    "es": "Museo del Louvre, París",
    "fr": "Musée du Louvre, Paris"
   },
-  "licenca": "CC BY",
+  "licenca": "CC BY 2.5",
   "link": "",
   "titulo": {
    "pt": "O rei que carregava tijolos",
@@ -3011,23 +3101,24 @@
    "fr": "Un texte de ce roi raconte que des bateaux de Dilmun, pays du golfe Persique, lui apportèrent du bois. La plaine sumérienne manquait de grands arbres, et bâtir dépendait de ceux qui naviguaient loin."
   },
   "alt": {
-   "pt": "Placa de pedra com um rei maior que os outros, de saia de lã, com um cesto na cabeça",
-   "en": "Stone plaque with a king larger than the others, in a woollen skirt, with a basket on his head",
-   "es": "Placa de piedra con un rey más grande que los demás, con falda de lana y un cesto en la cabeza",
-   "fr": "Plaque de pierre avec un roi plus grand que les autres, en jupe de laine, un panier sur la tête"
+   "pt": "Placa de pedra clara com um furo no meio: o rei leva um cesto na cabeça e, embaixo, bebe sentado, diante de figuras menores",
+   "en": "Pale stone plaque with a hole in the middle: the king carries a basket on his head and, below, sits drinking before smaller figures",
+   "es": "Placa de piedra clara con un agujero en el centro: el rey lleva un cesto en la cabeza y, abajo, bebe sentado ante figuras menores",
+   "fr": "Plaque de pierre claire percée au milieu : le roi porte un panier sur la tête et, en bas, boit assis devant des figures plus petites"
   },
   "aviso": "",
   "fontes": [
    "https://smarthistory.org/perforated-relief-of-ur-nanshe",
    "https://cdli.mpiwg-berlin.mpg.de/artifacts/431038",
    "https://commons.wikimedia.org/wiki/Category:Relief_of_Ur-Nanshe-AO_2344"
-  ]
+  ],
+  "chave": "Relief_Ur-Nanshe_Louvre_AO2344-153d1b35"
  },
  {
   "id": "caca-sakcagozu",
   "arquivo": "Hittite lion-hunt scene from Sakçagözü, Turkey. C. 750 BCE. Pergamon Museum.jpg",
-  "w": 5771,
-  "h": 3538,
+  "w": 1600,
+  "h": 981,
   "pagina": "https://commons.wikimedia.org/wiki/File:Hittite_lion-hunt_scene_from_Sak%C3%A7ag%C3%B6z%C3%BC,_Turkey._C._750_BCE._Pergamon_Museum.jpg",
   "autor": {
    "pt": "Escultor neo-hitita, sem nome registrado",
@@ -3071,10 +3162,10 @@
    "fr": "La chasse qui était dans le mur d’une cour"
   },
   "legenda": {
-   "pt": "Um arqueiro, talvez o próprio governante, atira de um carro de guerra, com o disco alado do Sol acima da cabeça. À frente, um homem a pé enfrenta o leão. São três blocos de basalto de uma cidade neo-hitita, herdeira do antigo império da Anatólia. Homem e cavalo usam couraça.",
-   "en": "An archer, perhaps the ruler himself, shoots from a chariot, with the winged disc of the Sun above his head. In front, a man on foot faces the lion. These are three basalt blocks from a Neo-Hittite city, heir to the old empire of Anatolia. Both man and horse wear armour.",
-   "es": "Un arquero, quizá el propio gobernante, dispara desde un carro, con el disco alado del Sol sobre la cabeza. Delante, un hombre a pie se enfrenta al león. Son tres bloques de basalto de una ciudad neohitita, heredera del antiguo imperio de Anatolia. Hombre y caballo llevan coraza.",
-   "fr": "Un archer, peut-être le souverain lui-même, tire depuis un char, le disque ailé du Soleil au-dessus de la tête. Devant, un homme à pied affronte le lion. Ce sont trois blocs de basalte d’une cité néo-hittite, héritière de l’ancien empire d’Anatolie. Homme et cheval portent une cuirasse."
+   "pt": "Um arqueiro, talvez o próprio governante, atira de um carro de guerra, com o disco alado do Sol acima da cabeça. À frente, dois homens a pé enfrentam o leão. São três blocos de basalto de uma cidade neo-hitita, herdeira do antigo império da Anatólia. Homem e cavalo usam couraça.",
+   "en": "An archer, perhaps the ruler himself, shoots from a chariot, with the winged disc of the Sun above his head. In front, two men on foot face the lion. These are three basalt blocks from a Neo-Hittite city, heir to the old empire of Anatolia. Both man and horse wear armour.",
+   "es": "Un arquero, quizá el propio gobernante, dispara desde un carro, con el disco alado del Sol sobre la cabeza. Delante, dos hombres a pie se enfrentan al león. Son tres bloques de basalto de una ciudad neohitita, heredera del antiguo imperio de Anatolia. Hombre y caballo llevan coraza.",
+   "fr": "Un archer, peut-être le souverain lui-même, tire depuis un char, le disque ailé du Soleil au-dessus de la tête. Devant, deux hommes à pied affrontent le lion. Ce sont trois blocs de basalte d’une cité néo-hittite, héritière de l’ancien empire d’Anatolie. Homme et cheval portent une cuirasse."
   },
   "importa": {
    "pt": "Em 1880 estas pedras foram notadas servindo de parede no pátio de uma casa de aldeia. O nome antigo da cidade se perdeu, e estas figuras contam quase tudo o que se sabe dela.",
@@ -3083,23 +3174,24 @@
    "fr": "En 1880, on remarqua ces pierres dans le mur de la cour d’une maison de village. Le nom antique de la cité est perdu, et des reliefs comme ceux-ci disent une bonne part de ce qu’on sait d’elle."
   },
   "alt": {
-   "pt": "Relevo de pedra escura com um carro puxado por cavalo, um arqueiro e um leão",
-   "en": "Dark stone relief with a horse-drawn chariot, an archer and a lion",
-   "es": "Relieve de piedra oscura con un carro tirado por un caballo, un arquero y un león",
-   "fr": "Relief de pierre sombre avec un char attelé, un archer et un lion"
+   "pt": "Relevo de pedra escura em três blocos: um carro a cavalo com dois homens, um deles com arco, e dois homens a pé que cercam um leão",
+   "en": "Dark stone relief in three blocks: a horse-drawn chariot with two men, one with a bow, and two men on foot closing in on a lion",
+   "es": "Relieve de piedra oscura en tres bloques: un carro a caballo con dos hombres, uno con arco, y dos hombres a pie que rodean a un león",
+   "fr": "Relief de pierre sombre en trois blocs : un char attelé avec deux hommes, dont un archer, et deux hommes à pied qui cernent un lion"
   },
   "aviso": "",
   "fontes": [
    "https://www.hittitemonuments.com/sakcagozu/sakcagozu01.htm",
    "https://hittitemonuments.com/sakcagozu/",
    "https://worldhistory.org/image/7158"
-  ]
+  ],
+  "chave": "Hittite_lion-hunt_scene_from_Sak_ag_z___Turkey__C__750_BCE__-435a2ba9"
  },
  {
   "id": "prato-edenshaw",
   "arquivo": "Charles Edenshaw platter 01.jpg",
-  "w": 4288,
-  "h": 2848,
+  "w": 1600,
+  "h": 1062,
   "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Edenshaw_platter_01.jpg",
   "autor": {
    "pt": "Charles Edenshaw (Da.a xiigang)",
@@ -3165,13 +3257,16 @@
    "https://art.seattleartmuseum.org/objects/7918/platter-qwaa-qiihlaa",
    "https://thebcreview.ca/?p=34597",
    "https://www.royalbcmuseum.bc.ca/100/object/haida-argillite-chest-by-charles-edenshaw/"
-  ]
+  ],
+  "chave": "Charles_Edenshaw_platter_01-19a37b67",
+  "fora": true,
+  "motivo": "Versão da licença sem prova. A imagem não mostra nada impróprio e serve para crianças; a história haida fala das partes do corpo da mulher."
  },
  {
   "id": "mapa-cuauhtinchan",
   "arquivo": "Mapa de Cuautinchan II.jpeg",
-  "w": 1920,
-  "h": 983,
+  "w": 1600,
+  "h": 819,
   "pagina": "https://commons.wikimedia.org/wiki/File:Mapa_de_Cuautinchan_II.jpeg",
   "autor": {
    "pt": "Pintores de Cuauhtinchan, sem nome registrado",
@@ -3237,13 +3332,16 @@
    "https://digitalcommons.usf.edu/kip_articles/703",
    "https://muse.jhu.edu/books/9780826350084/9780826350084-8.pdf",
    "https://hnn.us/article/115868"
-  ]
+  ],
+  "chave": "Mapa_de_Cuautinchan_II-12b29305",
+  "fora": true,
+  "motivo": "Não serve para crianças: a 1600 px já se veem cenas de sacrifício, com gente flechada e sangue. A 800 px as figuras não se leem."
  },
  {
   "id": "expedicao-punt",
   "arquivo": "Relief of Hatshepsut's expedition to the Land of Punt by Σταύρος.jpg",
-  "w": 3264,
-  "h": 2211,
+  "w": 1600,
+  "h": 1084,
   "pagina": "https://commons.wikimedia.org/wiki/File:Relief_of_Hatshepsut's_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg",
   "autor": {
    "pt": "Escultores egípcios, sem nome registrado",
@@ -3278,7 +3376,7 @@
    "es": "Templo de Hatshepsut, Deir el-Bahari",
    "fr": "Temple d’Hatchepsout, Deir el-Bahari"
   },
-  "licenca": "A conferir no Commons",
+  "licenca": "CC BY 2.0",
   "link": "",
   "titulo": {
    "pt": "A volta dos que foram a Punt",
@@ -3299,10 +3397,10 @@
    "fr": "C’est un voyage d’exploration raconté dans la pierre il y a près de 3 500 ans, avec navires, cargaison et équipage. Les plantes et les animaux sculptés aident à chercher Pount, sans doute dans la Corne de l’Afrique."
   },
   "alt": {
-   "pt": "Relevo com restos de cor: fila de soldados que levam ramos de árvore e machados",
-   "en": "Relief with traces of colour: a line of soldiers carrying tree branches and axes",
-   "es": "Relieve con restos de color: fila de soldados que llevan ramas de árbol y hachas",
-   "fr": "Relief aux traces de couleur : file de soldats portant des rameaux et des haches"
+   "pt": "Relevo colorido: fila de soldados de pele avermelhada que marcham com ramos de árvore e machados",
+   "en": "Coloured relief: a line of reddish-skinned soldiers marching with tree branches and axes",
+   "es": "Relieve en color: fila de soldados de piel rojiza que marchan con ramas de árbol y hachas",
+   "fr": "Relief coloré : file de soldats à la peau rougeâtre qui marchent avec des branches et des haches"
   },
   "aviso": "",
   "fontes": [
@@ -3310,13 +3408,14 @@
    "https://egyptianmuseumcairo.eg/artefacts/wall-reliefs-with-scenes-of-an-expedition-to-punti",
    "https://vmfa.museum/wp-subsite/?p=370758",
    "https://scalar.usc.edu/works/marvels-of-materials/punt-1"
-  ]
+  ],
+  "chave": "Relief_of_Hatshepsut_s_expedition_to_the_Land_of_Punt_by____-1f16aa2d"
  },
  {
   "id": "mestre-shantarakshita",
   "arquivo": "Shantirakshita - Google Art Project.jpg",
-  "w": 4702,
-  "h": 6781,
+  "w": 1600,
+  "h": 2308,
   "pagina": "https://commons.wikimedia.org/wiki/File:Shantirakshita_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Pintor tibetano, sem nome registrado",
@@ -3381,13 +3480,16 @@
   "fontes": [
    "https://collection.rubinmuseum.org/objects/2481/",
    "https://artsandculture.google.com/asset/wd/5wH9zu7ONK1z0w"
-  ]
+  ],
+  "chave": "Shantirakshita_-_Google_Art_Project-5fd437f6",
+  "fora": true,
+  "motivo": "Pintura de devoção budista, com mestres e Buda. Imagem sagrada: na dúvida, fora."
  },
  {
   "id": "caca-marfim-alasca",
   "arquivo": "Alaska, eschimesi, lastra di zanna di tricheco con incisioni di caccia, dal nord-ovest 01 slitta con renne e caccia ai tricheci.jpg",
-  "w": 2960,
-  "h": 794,
+  "w": 1600,
+  "h": 429,
   "pagina": "https://commons.wikimedia.org/wiki/File:Alaska,_eschimesi,_lastra_di_zanna_di_tricheco_con_incisioni_di_caccia,_dal_nord-ovest_01_slitta_con_renne_e_caccia_ai_tricheci.jpg",
   "autor": {
    "pt": "Gravador inupiat, sem nome registrado",
@@ -3443,23 +3545,26 @@
    "fr": "Les rennes de trait vinrent en Alaska du dehors, à la fin du XIXe siècle. Le graveur mit la nouveauté à côté de la chasse ancienne, et la plaque devint la nouvelle d’un monde qui changeait."
   },
   "alt": {
-   "pt": "Placa comprida de marfim com pequenas figuras escuras de trenó, renas, caçadores e morsas",
-   "en": "Long ivory plaque with small dark figures of a sled, reindeer, hunters and walruses",
-   "es": "Placa alargada de marfil con pequeñas figuras oscuras de trineo, renos, cazadores y morsas",
-   "fr": "Longue plaque d’ivoire avec de petites figures sombres de traîneau, rennes, chasseurs et morses"
+   "pt": "Presa de morsa gravada em preto: duas pessoas, um trenó com vela listrada puxado por renas, caçadores em barcos e morsas",
+   "en": "Walrus tusk engraved in black: two people, a sled with a striped sail pulled by reindeer, hunters in boats and walruses",
+   "es": "Colmillo de morsa grabado en negro: dos personas, un trineo con vela rayada tirado por renos, cazadores en botes y morsas",
+   "fr": "Défense de morse gravée en noir : deux personnes, un traîneau à voile rayée tiré par des rennes, des chasseurs en bateau et des morses"
   },
   "aviso": "",
   "fontes": [
    "https://commons.wikimedia.org/wiki/Category:Inuit_art",
    "https://britishmuseum.github.io/inupiat/bkgrnd_info/art_of_engraving/art_of_engraving_ld01.htm",
    "https://www.spri.cam.ac.uk/museum/catalogue/article/y2018.3.5/"
-  ]
+  ],
+  "chave": "Alaska__eschimesi__lastra_di_zanna_di_tricheco_con_incisioni-a22125ff",
+  "fora": true,
+  "motivo": "Licença, fotógrafo e museu sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "tabriz-matrakci",
   "arquivo": "Matrakçı Nasuh Map of Tabriz.JPG",
-  "w": 2312,
-  "h": 1608,
+  "w": 1600,
+  "h": 1112,
   "pagina": "https://commons.wikimedia.org/wiki/File:Matrak%C3%A7%C4%B1_Nasuh_Map_of_Tabriz.JPG",
   "autor": {
    "pt": "Matrakçı Nasuh",
@@ -3515,23 +3620,24 @@
    "fr": "C’était un livre de guerre, et le peintre choisit de montrer des lieux : quelque 130 peintures de villes, de ponts et de relais. Il n’en existe qu’un exemplaire, où plusieurs villes d’Orient paraissent telles qu’au XVIe siècle."
   },
   "alt": {
-   "pt": "Miniatura colorida de uma cidade com cúpulas, casas, jardins e um rio",
-   "en": "Colourful miniature of a city with domes, houses, gardens and a river",
-   "es": "Miniatura en color de una ciudad con cúpulas, casas, jardines y un río",
-   "fr": "Miniature en couleurs d’une ville avec coupoles, maisons, jardins et rivière"
+   "pt": "Vista pintada de uma cidade dentro de muralha oval, com mesquitas, casas, jardins e rios, em tons de laranja e verde",
+   "en": "Painted view of a city within an oval wall, with mosques, houses, gardens and rivers, in orange and green",
+   "es": "Vista pintada de una ciudad dentro de una muralla ovalada, con mezquitas, casas, jardines y ríos, en tonos naranja y verde",
+   "fr": "Vue peinte d’une ville dans une muraille ovale, avec mosquées, maisons, jardins et rivières, dans des tons orange et verts"
   },
   "aviso": "",
   "fontes": [
    "https://www-current.chs.harvard.edu/chapter/3-cartography-and-the-ottoman-imperial-project-in-the-sixteenth-century-pinar-emiralioglu",
    "https://publicdomainreview.org/collection/the-maps-of-matrakci-nasuh-ottoman-polymath",
    "https://www.facsimiles.com/facsimiles/menazilname"
-  ]
+  ],
+  "chave": "Matrak___Nasuh_Map_of_Tabriz-67d1ff62"
  },
  {
   "id": "kinzembe-kongo",
   "arquivo": "Kinzembe or Zamba kya Mfumu, Kongo-related people, Democratic Republic of Congo, or Angola, possibly 19th century AD, raffia palm fiber - Textile Museum, George Washington University - DSC09766.JPG",
-  "w": 4175,
-  "h": 3448,
+  "w": 1600,
+  "h": 1322,
   "pagina": "https://commons.wikimedia.org/wiki/File:Kinzembe_or_Zamba_kya_Mfumu,_Kongo-related_people,_Democratic_Republic_of_Congo,_or_Angola,_possibly_19th_century_AD,_raffia_palm_fiber_-_Textile_Museum,_George_Washington_University_-_DSC09766.JPG",
   "autor": {
    "pt": "Artista do povo kongo ou vizinho, sem nome registrado",
@@ -3575,10 +3681,10 @@
    "fr": "Le raphia que les rois offraient"
   },
   "legenda": {
-   "pt": "Trabalho em fibra de palmeira ráfia, que o museu chama de kinzembe ou zamba kya mfumu, feito entre os povos kongo. Preparar um pano pedia subir na palmeira, escolher a folha, pentear os fios e só então tecer. Peças finas assim eram sinal de prestígio e também serviam de dinheiro.",
-   "en": "Work in raffia palm fibre, which the museum calls a kinzembe or zamba kya mfumu, made among the Kongo peoples. Preparing a cloth meant climbing the palm, choosing the leaf, combing the threads and only then weaving. Fine raffia was a sign of prestige and also served as money.",
-   "es": "Trabajo en fibra de palma rafia, que el museo llama kinzembe o zamba kya mfumu, hecho entre los pueblos kongo. Preparar una tela pedía subir a la palma, escoger la hoja, peinar los hilos y solo entonces tejer. La rafia fina era señal de prestigio y también servía de dinero.",
-   "fr": "Ouvrage en fibre de palmier raphia, que le musée nomme kinzembe ou zamba kya mfumu, fait chez les peuples kongo. Préparer une étoffe demandait de grimper au palmier, de choisir la feuille, de peigner les fils, puis de tisser. Le raphia fin était signe de prestige et servait aussi de monnaie."
+   "pt": "Capa curta de ráfia em rede aberta, usada sobre a pele por homens kongo de alta posição, com uma borla na frente e outra nas costas. O museu a chama de kinzembe ou zamba kya mfumu. O modelo atravessou séculos: Antonio Manuel, embaixador do Congo morto em Roma em 1608, foi retratado com uma.",
+   "en": "A short cape of openwork raffia, worn next to the skin by Kongo men of high rank, with one tassel in front and another down the back. The museum calls it a kinzembe or zamba kya mfumu. The design lasted for centuries: Antonio Manuel, the Kongo ambassador who died in Rome in 1608, was portrayed wearing one.",
+   "es": "Capa corta de rafia en red abierta, que hombres kongo de alto rango llevaban sobre la piel, con una borla delante y otra en la espalda. El museo la llama kinzembe o zamba kya mfumu. El modelo atravesó siglos: Antonio Manuel, embajador del Congo muerto en Roma en 1608, fue retratado con una.",
+   "fr": "Courte cape de raphia ajouré, portée à même la peau par des hommes kongo de haut rang, avec un gland devant et un autre dans le dos. Le musée l’appelle kinzembe ou zamba kya mfumu. Le modèle a traversé les siècles : Antonio Manuel, ambassadeur du Kongo mort à Rome en 1608, fut représenté avec une telle cape."
   },
   "importa": {
    "pt": "Por volta de 1500, o navegador português Duarte Pacheco Pereira escreveu que nem na Itália se fazia pano melhor. O rei do Congo mandava essas peças ao rei de Portugal, de igual para igual.",
@@ -3587,24 +3693,27 @@
    "fr": "Vers 1500, le navigateur portugais Duarte Pacheco Pereira écrivit que même l’Italie ne faisait pas mieux. Le roi du Kongo envoyait de telles pièces au roi du Portugal, d’égal à égal."
   },
   "alt": {
-   "pt": "Peça de fibra de ráfia trançada, em tom de palha, com desenho geométrico",
-   "en": "Piece of worked raffia fibre, straw-coloured, with a geometric design",
-   "es": "Pieza de fibra de rafia trenzada, en tono paja, con dibujo geométrico",
-   "fr": "Pièce en fibre de raphia travaillée, couleur paille, à motif géométrique"
+   "pt": "Capa curta de ráfia dourada em rede aberta, com gola em V e uma borla comprida na frente",
+   "en": "Short cape of golden raffia in open netting, with a V neck and a long tassel in front",
+   "es": "Capa corta de rafia dorada en red abierta, con cuello en V y una borla larga delante",
+   "fr": "Courte cape de raphia doré en filet ajouré, à col en V, avec un long gland devant"
   },
   "aviso": "",
   "fontes": [
    "https://www.metmuseum.org/exhibitions/listings/2015/kongo/exhibition-galleries/gallery-one",
    "https://www.metmuseum.org/art/collection/search/632122",
    "https://www.metmuseum.org/art/collection/search/321193",
-   "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/patterns-without-end"
-  ]
+   "https://www.metmuseum.org/exhibitions/listings/2015/kongo/blog/posts/patterns-without-end",
+   "https://collectionstories.museum.gwu.edu/?p=3894",
+   "https://en.wikipedia.org/wiki/Kongo_textiles"
+  ],
+  "chave": "Kinzembe_or_Zamba_kya_Mfumu__Kongo-related_people__Democrati-7f249d82"
  },
  {
   "id": "rafia-kuba",
   "arquivo": "Fabric, raffia - Kuba - Royal Museum for Central Africa - DSC05968.JPG",
-  "w": 5472,
-  "h": 3198,
+  "w": 1600,
+  "h": 935,
   "pagina": "https://commons.wikimedia.org/wiki/File:Fabric,_raffia_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DSC05968.JPG",
   "autor": {
    "pt": "Tecelão e bordadeira kuba, sem nome registrado",
@@ -3660,10 +3769,10 @@
    "fr": "Les mathématiciens comptent dix-sept façons de répéter un motif sur une surface, et les brodeuses kuba en ont exploré une bonne part. Au royaume, ces étoffes habillaient les fêtes et accompagnaient les funérailles des gens importants."
   },
   "alt": {
-   "pt": "Pano de ráfia em tons de palha e marrom, com linhas geométricas que se cruzam",
-   "en": "Raffia cloth in straw and brown tones with crossing geometric lines",
-   "es": "Tela de rafia en tonos paja y marrón, con líneas geométricas que se cruzan",
-   "fr": "Étoffe de raphia aux tons paille et bruns, à lignes géométriques entrecroisées"
+   "pt": "Pano comprido de ráfia amarela, com losangos de um lado e faixas trançadas do outro, em traços escuros",
+   "en": "Long yellow raffia cloth, with diamonds on one side and interlaced bands on the other, in dark lines",
+   "es": "Tela larga de rafia amarilla, con rombos de un lado y franjas entrelazadas del otro, en trazos oscuros",
+   "fr": "Longue étoffe de raphia jaune, avec des losanges d’un côté et des bandes entrelacées de l’autre, en traits sombres"
   },
   "aviso": "",
   "fontes": [
@@ -3671,13 +3780,20 @@
    "https://www.metmuseum.org/art/collection/search/318398",
    "https://umma.umich.edu/objects/raffia-textile-panel-1986-2-105",
    "https://exchange.umma.umich.edu/system/local_files/files/000/000/222/original/Adams_Kuba_Embroidered_Cloth.pdf"
+  ],
+  "chave": "Fabric__raffia_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DS-c55493ac",
+  "recorte": [
+   0.07,
+   0.04,
+   0.93,
+   0.81
   ]
  },
  {
   "id": "pedra-tjangvide",
   "arquivo": "Tjängvide.jpg",
-  "w": 2448,
-  "h": 3264,
+  "w": 1600,
+  "h": 2133,
   "pagina": "https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide.jpg",
   "autor": {
    "pt": "Entalhador de Gotland, sem nome registrado",
@@ -3712,7 +3828,7 @@
    "es": "Museo Histórico, Estocolmo",
    "fr": "Musée historique, Stockholm"
   },
-  "licenca": "CC BY-SA 4.0",
+  "licenca": "CC BY-SA 1.0",
   "link": "",
   "titulo": {
    "pt": "O navio e o cavalo de oito patas",
@@ -3733,23 +3849,24 @@
    "fr": "Le cheval évoque Sleipnir, monture du dieu Odin, et la scène serait l’arrivée au Valhalla. Pour un peuple de marins, le navire et le dernier voyage tenaient sur la même pierre."
   },
   "alt": {
-   "pt": "Pedra alta e arredondada no topo, com um navio a vela embaixo e um cavaleiro em cima",
-   "en": "Tall stone with a rounded top, a sailing ship below and a horseman above",
-   "es": "Piedra alta de cima redondeada, con un barco de vela abajo y un jinete arriba",
-   "fr": "Haute pierre au sommet arrondi, avec un voilier en bas et un cavalier en haut"
+   "pt": "Pedra alta de topo arredondado e fundo vermelho: embaixo, um navio à vela cheio de gente; em cima, um cavaleiro num cavalo de oito patas",
+   "en": "Tall stone with a rounded top and red ground: below, a sailing ship full of people; above, a rider on an eight-legged horse",
+   "es": "Piedra alta de cima redondeada y fondo rojo: abajo, un velero lleno de gente; arriba, un jinete en un caballo de ocho patas",
+   "fr": "Haute pierre au sommet arrondi et au fond rouge : en bas, un voilier plein de monde ; en haut, un cavalier sur un cheval à huit pattes"
   },
   "aviso": "",
   "fontes": [
    "https://en.wikipedia.org/wiki/Tj%C3%A4ngvide_image_stone",
    "https://www.worldtreeproject.org/document/777",
    "https://www.worldtreeproject.org/document/121"
-  ]
+  ],
+  "chave": "Tj_ngvide-4a0941bb"
  },
  {
   "id": "pente-kandy",
   "arquivo": "Ceylon, 17th-18th century - Comb with Devi and Attendants - 1966.148 - Cleveland Museum of Art.tif",
-  "w": 4611,
-  "h": 4342,
+  "w": 1600,
+  "h": 1507,
   "pagina": "https://commons.wikimedia.org/wiki/File:Ceylon,_17th-18th_century_-_Comb_with_Devi_and_Attendants_-_1966.148_-_Cleveland_Museum_of_Art.tif",
   "autor": {
    "pt": "Entalhador do Sri Lanka, sem nome registrado",
@@ -3793,10 +3910,10 @@
    "fr": "Un peigne qui traversa l’océan"
   },
   "legenda": {
-   "pt": "Pente de marfim um pouco maior que a palma da mão, com dentes dos dois lados. No meio, uma figura feminina sentada, que o museu chama de Devi, entre duas acompanhantes. Não servia para o dia a dia: enfeitava o penteado das mulheres ricas do Sri Lanka e muitas vezes fazia parte do dote.",
-   "en": "An ivory comb a little larger than the palm of a hand, with teeth on two sides. In the middle, a seated female figure, whom the museum calls Devi, between two attendants. It was not for daily use: it adorned the hair of wealthy women in Sri Lanka and was often part of a dowry.",
-   "es": "Peine de marfil algo mayor que la palma de la mano, con dientes a los dos lados. En el centro, una figura femenina sentada, que el museo llama Devi, entre dos acompañantes. No servía para el día a día: adornaba el peinado de las mujeres ricas de Sri Lanka y a menudo formaba parte de la dote.",
-   "fr": "Peigne d’ivoire un peu plus grand que la paume, à dents des deux côtés. Au milieu, une figure féminine assise, que le musée nomme Devi, entre deux suivantes. Il n’était pas d’usage quotidien : il ornait la coiffure des femmes riches du Sri Lanka et faisait souvent partie de la dot."
+   "pt": "Pente de marfim um pouco maior que a palma da mão, que perdeu os dentes dos dois lados. No meio, uma figura feminina em pé, que o museu chama de Devi, entre duas acompanhantes. Não servia para o dia a dia: enfeitava o penteado das mulheres ricas do Sri Lanka e muitas vezes fazia parte do dote.",
+   "en": "An ivory comb a little larger than the palm of a hand, which has lost its teeth on both sides. In the middle, a standing female figure, whom the museum calls Devi, between two attendants. It was not for daily use: it adorned the hair of wealthy women in Sri Lanka and was often part of a dowry.",
+   "es": "Peine de marfil algo mayor que la palma de la mano, que perdió los dientes de los dos lados. En el centro, una figura femenina de pie, que el museo llama Devi, entre dos acompañantes. No servía para el día a día: adornaba el peinado de las mujeres ricas de Sri Lanka y a menudo formaba parte de la dote.",
+   "fr": "Peigne d’ivoire un peu plus grand que la paume, qui a perdu ses dents des deux côtés. Au milieu, une figure féminine debout, que le musée nomme Devi, entre deux suivantes. Il n’était pas d’usage quotidien : il ornait la coiffure des femmes riches du Sri Lanka et faisait souvent partie de la dot."
   },
   "importa": {
    "pt": "Portugueses e holandeses que navegavam até a ilha levaram pentes assim para a Europa; um já estava no gabinete do rei da Dinamarca em 1690. Hoje a beleza da peça lembra também o preço pago pelos elefantes.",
@@ -3805,10 +3922,10 @@
    "fr": "Portugais et Hollandais qui naviguaient jusqu’à l’île rapportèrent de tels peignes en Europe ; l’un était déjà au cabinet du roi de Danemark en 1690. Aujourd’hui, la beauté de l’objet rappelle aussi le prix payé par les éléphants."
   },
   "alt": {
-   "pt": "Pente quadrado de marfim com três figuras femininas entalhadas entre duas fileiras de dentes",
-   "en": "Square ivory comb with three carved female figures between two rows of teeth",
-   "es": "Peine cuadrado de marfil con tres figuras femeninas talladas entre dos hileras de dientes",
-   "fr": "Peigne carré d’ivoire avec trois figures féminines sculptées entre deux rangées de dents"
+   "pt": "Placa quadrada de marfim entalhado, com três figuras femininas em pé entre flores e pares de aves, e dentes quebrados em cima e embaixo",
+   "en": "Square carved ivory panel with three standing female figures among flowers and paired birds, and broken teeth above and below",
+   "es": "Placa cuadrada de marfil tallado, con tres figuras femeninas de pie entre flores y parejas de aves, y dientes rotos arriba y abajo",
+   "fr": "Plaque carrée d’ivoire sculpté, avec trois figures féminines debout parmi des fleurs et des couples d’oiseaux, et des dents brisées en haut et en bas"
   },
   "aviso": "",
   "fontes": [
@@ -3816,13 +3933,14 @@
    "https://philamuseum.org/collection/object/114226",
    "https://asianart.emuseum.com/objects/10892/comb-with-dancing-woman",
    "https://www.michaelbackmanltd.com/archived_objects/sri-lankan-ivory-comb-kotte"
-  ]
+  ],
+  "chave": "Ceylon__17th-18th_century_-_Comb_with_Devi_and_Attendants_-_-3e5f0553"
  },
  {
   "id": "contas-borneu",
   "arquivo": "Beadwork panel from a baby carrier, Borneo, Kalimantan, Apo-Kayan Dayak, 19th century, HAA.JPG",
-  "w": 2985,
-  "h": 1320,
+  "w": 1600,
+  "h": 708,
   "pagina": "https://commons.wikimedia.org/wiki/File:Beadwork_panel_from_a_baby_carrier,_Borneo,_Kalimantan,_Apo-Kayan_Dayak,_19th_century,_HAA.JPG",
   "autor": {
    "pt": "Artista kenyah ou kayan, sem nome registrado",
@@ -3830,7 +3948,7 @@
    "es": "Artista kenyah o kayan, sin nombre registrado",
    "fr": "Artiste kenyah ou kayan, nom non consigné"
   },
-  "foto": "a conferir no Commons",
+  "foto": "Hiart",
   "data": {
    "pt": "século 19",
    "en": "19th century",
@@ -3857,7 +3975,7 @@
    "es": "Museo de Arte de Honolulu",
    "fr": "Honolulu Museum of Art"
   },
-  "licenca": "A conferir no Commons",
+  "licenca": "CC0",
   "link": "",
   "titulo": {
    "pt": "Contas para proteger quem vai nas costas",
@@ -3878,23 +3996,25 @@
    "fr": "Quand la mère quittait la maison longue pour le champ ou la rivière, elle ne pouvait surveiller l’enfant sur son dos. Le panneau veillait pour elle, tourné vers l’arrière, contre les esprits du chemin."
   },
   "alt": {
-   "pt": "Faixa larga de miçangas coloridas com figuras em curvas entrelaçadas",
-   "en": "Wide band of coloured beads with figures in interlaced curves",
-   "es": "Banda ancha de cuentas de colores con figuras en curvas entrelazadas",
-   "fr": "Large bande de perles colorées aux figures en courbes entrelacées"
+   "pt": "Faixa de miçangas pretas, amarelas, vermelhas e azuis, com um rosto no centro, curvas nos lados e franja embaixo",
+   "en": "Band of black, yellow, red and blue beads, with a face in the centre, curves at the sides and a fringe below",
+   "es": "Franja de cuentas negras, amarillas, rojas y azules, con un rostro en el centro, curvas a los lados y flecos abajo",
+   "fr": "Bande de perles noires, jaunes, rouges et bleues, avec un visage au centre, des courbes sur les côtés et une frange en bas"
   },
   "aviso": "",
   "fontes": [
    "https://penn.museum/sites/expedition/baby-carriers",
    "https://metmuseum.org/art/collection/search/754956",
-   "https://www.roots.gov.sg/Collection-Landing/listing/1456626"
-  ]
+   "https://www.roots.gov.sg/Collection-Landing/listing/1456626",
+   "https://free-images.com/display/beadwork_panel_from_baby.html"
+  ],
+  "chave": "Beadwork_panel_from_a_baby_carrier__Borneo__Kalimantan__Apo--4b94d656"
  },
  {
   "id": "tigela-yupik",
   "arquivo": "1883 Bemalte Essschale der Yupik-Eskimo anagoria.JPG",
-  "w": 4196,
-  "h": 2048,
+  "w": 1600,
+  "h": 781,
   "pagina": "https://commons.wikimedia.org/wiki/File:1883_Bemalte_Essschale_der_Yupik-Eskimo_anagoria.JPG",
   "autor": {
    "pt": "Artista iupique, sem nome registrado",
@@ -3950,23 +4070,26 @@
    "fr": "Dans un pays de longs voyages et de grand froid, nourrir le visiteur était une question de vie. La peinture du fond apparaissait quand le repas s’achevait et rappelait d’où il venait."
   },
   "alt": {
-   "pt": "Tigela rasa de madeira com pintura escura e avermelhada",
-   "en": "Shallow wooden bowl with dark and reddish painting",
-   "es": "Cuenco poco profundo de madera con pintura oscura y rojiza",
-   "fr": "Bol de bois peu profond à peinture sombre et rougeâtre"
+   "pt": "Tigela oval de madeira avermelhada, pintada em preto com um caribu, caçadores e um homem com espingarda num apoio",
+   "en": "Oval reddish wooden bowl painted in black with a caribou, hunters and a man with a gun on a rest",
+   "es": "Cuenco ovalado de madera rojiza, pintado en negro con un caribú, cazadores y un hombre con escopeta en un apoyo",
+   "fr": "Bol ovale en bois rougeâtre, peint en noir d’un caribou, de chasseurs et d’un homme au fusil posé sur un appui"
   },
   "aviso": "",
   "fontes": [
    "https://commons.wikimedia.org/wiki/Category:Yupik_artefacts",
    "https://scalar.oberlincollegelibrary.org/arctic-ethnology/object-23",
    "https://artsandculture.google.com/asset/wooden-dish/QQHnP1t5NB1SNQ"
-  ]
+  ],
+  "chave": "1883_Bemalte_Essschale_der_Yupik-Eskimo_anagoria-bfd60042",
+  "fora": true,
+  "motivo": "Licença sem prova. A página do arquivo não apareceu na busca e o Commons não abriu."
  },
  {
   "id": "liteira-chimu",
   "arquivo": "Chimú style - Detail of Chimú mantle - Google Art Project.jpg",
-  "w": 5617,
-  "h": 3745,
+  "w": 1600,
+  "h": 1067,
   "pagina": "https://commons.wikimedia.org/wiki/File:Chim%C3%BA_style_-_Detail_of_Chim%C3%BA_mantle_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Tecelãs ou tecelões chimús, sem nome registrado",
@@ -4022,22 +4145,23 @@
    "fr": "Dans un royaume sans roue ni cheval, voyager assis était le privilège de quelques-uns. Le manteau montre comment le pouvoir se déplaçait sur la côte du Pérou avant la prise de Chimor par les Incas, dans les années 1460."
   },
   "alt": {
-   "pt": "Tecido com figuras bordadas angulosas: dois homens carregam um terceiro numa liteira",
-   "en": "Cloth with angular embroidered figures: two men carry a third on a litter",
-   "es": "Tejido con figuras bordadas angulosas: dos hombres llevan a un tercero en una litera",
-   "fr": "Étoffe aux figures brodées anguleuses : deux hommes en portent un troisième sur une litière"
+   "pt": "Tecido marrom com três figuras angulosas em amarelo e vermelho: duas levam nos ombros a liteira da terceira",
+   "en": "Brown cloth with three angular figures in yellow and red: two carry the third in a litter on their shoulders",
+   "es": "Tela marrón con tres figuras angulosas en amarillo y rojo: dos llevan a hombros la litera de la tercera",
+   "fr": "Étoffe brune avec trois figures anguleuses en jaune et rouge : deux portent sur l’épaule la litière de la troisième"
   },
   "aviso": "",
   "fontes": [
    "https://artsandculture.google.com/asset/HwHcohY_cDeNVw",
    "https://www.clevelandart.org/art/164419"
-  ]
+  ],
+  "chave": "Chim__style_-_Detail_of_Chim__mantle_-_Google_Art_Project-447e7c1d"
  },
  {
   "id": "kailua-kepohoni",
   "arquivo": "View of the countryback of Kailua, ca. 1836. Drawn by Miss Thurston, engraved by Kepohoni.jpg",
-  "w": 4000,
-  "h": 2915,
+  "w": 1600,
+  "h": 1166,
   "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_countryback_of_Kailua,_ca._1836._Drawn_by_Miss_Thurston,_engraved_by_Kepohoni.jpg",
   "autor": {
    "pt": "Kepohoni, a partir de desenho da senhorita Thurston",
@@ -4067,10 +4191,10 @@
    "fr": "Kailua, île d’Hawaï"
   },
   "acervo": {
-   "pt": "Reprodução no Wikimedia Commons",
-   "en": "Reproduction on Wikimedia Commons",
-   "es": "Reproducción en Wikimedia Commons",
-   "fr": "Reproduction sur Wikimedia Commons"
+   "pt": "Sociedade Americana de Antiquários, Worcester",
+   "en": "American Antiquarian Society, Worcester",
+   "es": "Sociedad Americana de Anticuarios, Worcester",
+   "fr": "American Antiquarian Society, Worcester"
   },
   "licenca": "Domínio público",
   "link": "",
@@ -4081,10 +4205,10 @@
    "fr": "Kepohoni grave l’arrière-pays de Kailua"
   },
   "legenda": {
-   "pt": "A terra que sobe atrás de Kailua, na ilha do Havaí, por volta de 1836. O desenho é da senhorita Thurston; a placa de cobre foi aberta por Kepohoni, havaiano da escola de Lahainaluna. Ele gravou também Hilo, a própria escola, plantas, um retrato do rei Kamehameha e mapas.",
-   "en": "The land rising behind Kailua, on the island of Hawai‘i, about 1836. The drawing is by Miss Thurston; the copper plate was cut by Kepohoni, a Hawaiian from the Lahainaluna school. He also engraved Hilo, the school itself, plants, a portrait of King Kamehameha and maps.",
-   "es": "La tierra que sube detrás de Kailua, en la isla de Hawái, hacia 1836. El dibujo es de la señorita Thurston; la plancha de cobre la abrió Kepohoni, hawaiano de la escuela de Lahainaluna. Grabó también Hilo, la propia escuela, plantas, un retrato del rey Kamehameha y mapas.",
-   "fr": "La terre qui monte derrière Kailua, sur l’île d’Hawaï, vers 1836. Le dessin est de Mlle Thurston ; la plaque de cuivre fut gravée par Kepohoni, Hawaïen de l’école de Lahainaluna. Il grava aussi Hilo, l’école elle-même, des plantes, un portrait du roi Kamehameha et des cartes."
+   "pt": "A encosta do Hualālai atrás de Kailua, na ilha do Havaí, por volta de 1836. Na frente fica a casa do missionário Asa Thurston. O desenho é da senhorita Thurston; a placa de cobre foi aberta por Kepohoni, havaiano da escola de Lahainaluna, que gravou também Hilo, plantas, mapas e um retrato do rei Kamehameha.",
+   "en": "The slope of Hualālai behind Kailua, on the island of Hawaii, around 1836. In front stands the house of the missionary Asa Thurston. The drawing is by Miss Thurston; the copper plate was cut by Kepohoni, a Hawaiian from the Lahainaluna school, who also engraved Hilo, plants, maps and a portrait of King Kamehameha.",
+   "es": "La ladera del Hualālai detrás de Kailua, en la isla de Hawái, hacia 1836. Delante está la casa del misionero Asa Thurston. El dibujo es de la señorita Thurston; la plancha de cobre la abrió Kepohoni, hawaiano de la escuela de Lahainaluna, que también grabó Hilo, plantas, mapas y un retrato del rey Kamehameha.",
+   "fr": "La pente du Hualālai derrière Kailua, sur l’île d’Hawaï, vers 1836. Devant se trouve la maison du missionnaire Asa Thurston. Le dessin est de Mlle Thurston ; la plaque de cuivre fut gravée par Kepohoni, Hawaïen de l’école de Lahainaluna, qui grava aussi Hilo, des plantes, des cartes et un portrait du roi Kamehameha."
   },
   "importa": {
    "pt": "Entre os alunos gravadores, Kepohoni é dos poucos que assinam. Dá para seguir o olhar de um havaiano com nome, de uma ilha a outra: da baía de Hilo à escola em Maui.",
@@ -4093,23 +4217,26 @@
    "fr": "Parmi les élèves graveurs, Kepohoni est l’un des rares à signer. On peut suivre le regard d’un Hawaïen nommé, d’une île à l’autre : de la baie de Hilo à l’école de Maui."
   },
   "alt": {
-   "pt": "Gravura em preto e branco de encostas e casas perto da costa do Havaí",
-   "en": "Black and white engraving of slopes and houses near the coast of Hawai‘i",
-   "es": "Grabado en blanco y negro de laderas y casas cerca de la costa de Hawái",
-   "fr": "Gravure en noir et blanc de pentes et de maisons près de la côte d’Hawaï"
+   "pt": "Gravura em preto e branco: uma encosta cheia de árvores e pedras e, embaixo, uma casa de dois andares, casas de palha e muros",
+   "en": "Black and white print: a slope full of trees and rocks and, below, a two-storey house, thatched houses and walls",
+   "es": "Grabado en blanco y negro: una ladera llena de árboles y piedras y, abajo, una casa de dos pisos, casas de paja y muros",
+   "fr": "Gravure en noir et blanc : une pente couverte d’arbres et de rochers et, en bas, une maison à étage, des maisons de chaume et des murs"
   },
   "aviso": "",
   "fontes": [
    "https://commons.wikimedia.org/wiki/Category:Historical_images_of_Kailua-Kona,_Hawaii",
    "https://commons.wikimedia.org/wiki/Category:Drawings_of_Hawaii",
-   "https://www.americanantiquarian.org/hawaiian-language-engravings"
-  ]
+   "https://www.americanantiquarian.org/hawaiian-language-engravings",
+   "https://www.americanantiquarian.org/node/12835",
+   "https://hyperallergic.com/845194/tracing-the-colonial-causes-of-mauis-wildfires-through-19th-century-engravings/"
+  ],
+  "chave": "View_of_the_countryback_of_Kailua__ca__1836__Drawn_by_Miss_T-a83b60da"
  },
  {
   "id": "masi-fiji",
   "arquivo": "Tapa Cloth (Fiji), 19th century (CH 18344477).jpg",
-  "w": 3126,
-  "h": 4095,
+  "w": 1600,
+  "h": 2096,
   "pagina": "https://commons.wikimedia.org/wiki/File:Tapa_Cloth_(Fiji),_19th_century_(CH_18344477).jpg",
   "autor": {
    "pt": "Artista de Fiji, sem nome registrado",
@@ -4165,23 +4292,25 @@
    "fr": "En 1845, on mesura un masi de 540 pieds, plus de 160 mètres. Ces pièces immenses allaient en cortège, portées par bien des mains. Offrir une telle étoffe faisait la paix, unissait les familles et accueillait les chefs."
   },
   "alt": {
-   "pt": "Pano de casca com desenhos geométricos repetidos em tons escuros",
-   "en": "Bark cloth with repeated geometric designs in dark tones",
-   "es": "Tela de corteza con dibujos geométricos repetidos en tonos oscuros",
-   "fr": "Étoffe d’écorce aux motifs géométriques répétés dans des tons sombres"
+   "pt": "Pano de casca com quadros de flores e linhas em marrom claro, riscos diagonais escuros e borda de folhas em trio",
+   "en": "Barkcloth with panels of flowers and lines in light brown, dark diagonal strokes and a border of three-part leaves",
+   "es": "Tela de corteza con cuadros de flores y líneas en marrón claro, trazos diagonales oscuros y borde de hojas de tres en tres",
+   "fr": "Étoffe d’écorce à cadres de fleurs et de lignes brun clair, traits obliques sombres et bordure de feuilles par trois"
   },
   "aviso": "",
   "fontes": [
    "https://www.lacma.org/node/39212",
    "https://maa.cam.ac.uk/masi",
-   "https://artistproject.metmuseum.org/art/collection/search/316402"
-  ]
+   "https://artistproject.metmuseum.org/art/collection/search/316402",
+   "https://collection.cooperhewitt.org/objects/18344477/"
+  ],
+  "chave": "Tapa_Cloth__Fiji___19th_century__CH_18344477_-1a5b4bdd"
  },
  {
   "id": "manta-dine",
   "arquivo": "Chief's blanket MET DP-17955-001.jpg",
-  "w": 4000,
-  "h": 3099,
+  "w": 1600,
+  "h": 1240,
   "pagina": "https://commons.wikimedia.org/wiki/File:Chief's_blanket_MET_DP-17955-001.jpg",
   "autor": {
    "pt": "Tecelã diné (navajo), sem nome registrado",
@@ -4237,23 +4366,24 @@
    "fr": "Ces couvertures allaient à cheval du désert aux plaines, de main en main. En langue lakota, le nom des Dinés signifie ceux qui font des couvertures rayées : leur dessin les fit connaître au loin."
   },
   "alt": {
-   "pt": "Manta larga de lã com faixas horizontais escuras e claras e formas geométricas",
-   "en": "Wide wool blanket with dark and light horizontal bands and geometric shapes",
-   "es": "Manta ancha de lana con franjas horizontales oscuras y claras y formas geométricas",
-   "fr": "Large couverture de laine à bandes horizontales sombres et claires et formes géométriques"
+   "pt": "Manta de lã com faixas pretas, brancas, azuis e vermelhas e losangos em degraus, inteiro no centro e cortados nas bordas",
+   "en": "Wool blanket with black, white, blue and red bands and stepped diamonds, whole in the centre and cut off at the edges",
+   "es": "Manta de lana con franjas negras, blancas, azules y rojas y rombos escalonados, entero en el centro y cortados en los bordes",
+   "fr": "Couverture de laine à bandes noires, blanches, bleues et rouges et losanges à degrés, entier au centre et coupés sur les bords"
   },
   "aviso": "",
   "fontes": [
    "https://maxwellmuseum.unm.edu/node/600",
    "https://www.colorado.edu/cumuseum/2021/01/20/chief-blanket",
    "https://www.metmuseum.org/art/collection/search/823659"
-  ]
+  ],
+  "chave": "Chief_s_blanket_MET_DP-17955-001-15ae6ca1"
  },
  {
   "id": "mapa-meddo",
   "arquivo": "(Marshall Islands stick chart, Meddo type). LOC 2010586181.jpg",
-  "w": 16518,
-  "h": 10364,
+  "w": 1600,
+  "h": 1004,
   "pagina": "https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Meddo_type)._LOC_2010586181.jpg",
   "autor": {
    "pt": "Navegador das Ilhas Marshall, sem nome registrado",
@@ -4297,10 +4427,10 @@
    "fr": "Kwajalein est le grand coquillage"
   },
   "legenda": {
-   "pt": "Um meddo, a carta de um trecho do arquipélago: aqui, a cadeia Ralik, no oeste das Marshall. A concha grande, perto do centro, é o atol de Kwajalein. Embaixo, um desenho em espinha de peixe mostra a ondulação dos ventos alísios depois que ela passa pelo atol de Jaluit.",
-   "en": "A meddo, the chart of one part of the archipelago: here, the Ralik chain, in the west of the Marshalls. The large shell near the centre is Kwajalein Atoll. Below, a herringbone design shows the swell raised by the trade winds after it has passed around Jaluit Atoll.",
-   "es": "Un meddo, la carta de un tramo del archipiélago: aquí, la cadena Ralik, en el oeste de las Marshall. La concha grande, cerca del centro, es el atolón de Kwajalein. Abajo, un dibujo en espina de pez muestra el oleaje de los vientos alisios después de pasar por el atolón de Jaluit.",
-   "fr": "Un meddo, la carte d’une partie de l’archipel : ici, la chaîne Ralik, à l’ouest des Marshall. Le grand coquillage, près du centre, est l’atoll de Kwajalein. En bas, un motif en arête de poisson montre la houle des alizés après son passage autour de l’atoll de Jaluit."
+   "pt": "Um meddo, a carta de um trecho do arquipélago: aqui, a cadeia Ralik, no oeste das Marshall. A concha grande, perto do centro, é o atol de Kwajalein. À direita na foto, um desenho em espinha de peixe mostra a ondulação dos ventos alísios depois que ela passa pelo atol de Jaluit.",
+   "en": "A meddo, the chart of one part of the archipelago: here, the Ralik chain, in the west of the Marshalls. The large shell near the centre is Kwajalein Atoll. On the right of the photo, a herringbone design shows the swell raised by the trade winds after it has passed around Jaluit Atoll.",
+   "es": "Un meddo, la carta de un tramo del archipiélago: aquí, la cadena Ralik, en el oeste de las Marshall. La concha grande, cerca del centro, es el atolón de Kwajalein. A la derecha de la foto, un dibujo en espina de pez muestra el oleaje de los vientos alisios después de pasar por el atolón de Jaluit.",
+   "fr": "Un meddo, la carte d’une partie de l’archipel : ici, la chaîne Ralik, à l’ouest des Marshall. Le grand coquillage, près du centre, est l’atoll de Kwajalein. À droite sur la photo, un motif en arête de poisson montre la houle des alizés après son passage autour de l’atoll de Jaluit."
   },
   "importa": {
    "pt": "A distância entre as conchas não segue escala: ela mede o tempo de viagem de uma canoa a vela de ilha a ilha. É um mapa que conta em horas de mar, do ponto de vista de quem navega.",
@@ -4309,15 +4439,16 @@
    "fr": "La distance entre les coquillages ne suit pas d’échelle : elle mesure le temps qu’une pirogue à voile met d’île en île. C’est une carte comptée en heures de mer, du point de vue de celui qui navigue."
   },
   "alt": {
-   "pt": "Armação alongada de varetas com conchas, a maior delas perto do centro",
-   "en": "Elongated frame of sticks with shells, the largest near the centre",
-   "es": "Armazón alargado de varillas con conchas, la mayor cerca del centro",
-   "fr": "Cadre allongé de baguettes avec des coquillages, le plus grand près du centre"
+   "pt": "Armação larga de varetas claras com conchas, a maior delas branca, e um desenho em espinha de peixe à direita, sobre pano azul",
+   "en": "Wide frame of pale sticks with shells, the largest one white, and a herringbone design on the right, against blue cloth",
+   "es": "Armazón ancho de varillas claras con conchas, la mayor de ellas blanca, y un dibujo en espina de pez a la derecha, sobre tela azul",
+   "fr": "Large cadre de baguettes claires avec des coquillages, le plus grand blanc, et un motif en arête de poisson à droite, sur toile bleue"
   },
   "aviso": "",
   "fontes": [
    "https://www.loc.gov/resource/g9461p.ct003134/",
    "https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/"
-  ]
+  ],
+  "chave": "_Marshall_Islands_stick_chart__Meddo_type___LOC_2010586181-2f997a35"
  }
 ]

@@ -1,10 +1,10 @@
-pt: 510 KB, 127.4 KB em gzip; título 44, descrição 130, abertura 108 palavras
-en: 506 KB, 125.0 KB em gzip; título 43, descrição 145, abertura 115 palavras
-es: 516 KB, 128.1 KB em gzip; título 45, descrição 141, abertura 111 palavras
-fr: 529 KB, 131.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
-284 obras na página
+pt: 584 KB, 145.9 KB em gzip; título 44, descrição 130, abertura 108 palavras
+en: 580 KB, 143.1 KB em gzip; título 43, descrição 145, abertura 115 palavras
+es: 592 KB, 146.5 KB em gzip; título 45, descrição 141, abertura 111 palavras
+fr: 607 KB, 150.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
+328 obras na página
 
-com "fora": true: 15
+com "fora": true: 31
   altamira-bisao
   ventos-de-hildegarda
   guerreiro-benin
@@ -20,26 +20,28 @@ com "fora": true: 15
   atol-choris
   ursos-payer
   nora-dore
+  contagem-invernos
+  bolsa-tuaregue
+  ceramica-cabila
+  navio-san
+  corroboree-barak
+  emas-mcrae
+  caixa-papahou
+  tigela-kadiweu
+  proa-massim
+  arjuna-ketut-gede
+  mapa-ciela
+  prato-edenshaw
+  mapa-cuauhtinchan
+  mestre-shantarakshita
+  caca-marfim-alasca
+  tigela-yupik
 
 repetidas: 0
 
-licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 0
+licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 1
+  pedra-tjangvide (CC BY-SA 1.0)
 
-PROBLEMAS: 14
-  complemento cita marfim-angokwazhuk, que não existe
-  complemento cita masi-fiji, que não existe
-  complemento cita tampan-lampung, que não existe
-  complemento cita manto-paracas, que não existe
-  complemento cita manta-dine, que não existe
-  complemento cita bolsa-tuaregue, que não existe
-  complemento cita quipu-inca, que não existe
-  complemento cita contas-borneu, que não existe
-  complemento cita rafia-kuba, que não existe
-  complemento cita kinzembe-kongo, que não existe
-  complemento cita tunica-inca, que não existe
-  complemento cita liteira-chimu, que não existe
-  complemento cita siapo-samoa, que não existe
-  complemento cita manto-ainu, que não existe
+PROBLEMAS: 0
 
-sem imagem em v1/leves-h: 1
-  lote 2: tenochtitlan-mendoza | CodexMendoza01.jpg
+sem imagem em v1/leves-h: 0

@@ -13,11 +13,12 @@ def carrega(p):
     s=importlib.util.spec_from_file_location('m',p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.OBRAS
 # trocadas porque os lotes 1 e 2 já trazem a mesma obra (mapa da Babilônia, papiro de Turim, fólio 1 do Mendoza, corredores moches)
 FORA={'corredores-moche','mapa-mundi-babilonico','mapa-minas-turim','fundacao-tenochtitlan'}
+IM=json.load(open(os.path.join(D,'partes/imagens.json'),encoding='utf8'))  # chave, w e h da imagem 1600; fora e motivo; recorte = x, y, largura e altura em fração
 def main():
     ent=[]; av=[]
     for p in sorted(glob.glob(os.path.join(D,'partes/p*.py')), key=lambda x:int(re.search(r'p(\d+)\.py',x).group(1))): ent+=carrega(p)
     ent=[o for o in ent if o['id'] not in FORA]
-    out=[]; md=['# Fontes do lote 6\n\nTudo por busca na internet: "confirma" é o que o trecho lido da página diz. O Commons não abre nesta sessão: nome e tamanho vieram do resultado da busca; as imagens não foram olhadas.\n']
+    out=[]; md=['# Fontes do lote 6\n\nTudo por busca na internet: "confirma" é o que o trecho lido da página diz. O Commons não abre nesta sessão: nome, tamanho e licença vieram do resultado da busca. As imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md); o tamanho abaixo é o do arquivo original.\n']
     for o in ent:
         i=o['id']
         for k in ('autor','data','lugar','acervo','t','c','i','a')+(('aviso',) if o.get('aviso') else ()):
@@ -38,7 +39,16 @@ def main():
         L4=lambda v: dict(zip(LG,v))
         pg='https://commons.wikimedia.org/wiki/File:'+urllib.parse.quote(o['arq'].replace(' ','_'),safe="(),!:'")
         out.append({'id':i,'arquivo':o['arq'],'w':o['w'],'h':o['h'],'pagina':pg,'autor':L4(o['autor']),'foto':o['foto'],'data':L4(o['data']),'ano':o['ano'],'seculo':o['sec'],'epoca':o['epoca'],'regiao':o['regiao'],'tema':o['tema'],'tecnica':o['tecnica'],'artista':o['artista'],'povo':o['povo'],'lugar':L4(o['lugar']),'acervo':L4(o['acervo']),'licenca':o['lic'],'link':'','titulo':L4(o['t']),'legenda':L4(o['c']),'importa':L4(o['i']),'alt':L4(o['a']),'aviso':L4(o['aviso']) if o.get('aviso') else '','fontes':o['fontes']})
-        md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- A conferir: {o['conferir']}" if o.get('conferir') else '')+'\n')
+        g=IM.get(i)
+        if not g: av.append(f'{i}: sem imagem em partes/imagens.json')
+        else:
+            out[-1].update(g)
+            for z in ('1600','800'):
+                if not os.path.exists(os.path.join(D,'../../../v1/leves-h/%s-%s.webp'%(g['chave'],z))): av.append(f'{i}: falta a imagem {z}')
+            r=g.get('recorte')
+            if r and not(len(r)==4 and all(0<=x<=1 for x in r) and r[0]+r[2]<=1.0001 and r[1]+r[3]<=1.0001): av.append(f'{i}: recorte')
+            if not g.get('fora') and 'onferir' in o['lic']: av.append(f'{i}: licença sem prova')
+        md.append(f"## {i}\n- Arquivo: {pg}\n- {o['lic']}, {o['w']} x {o['h']}"+(f", foto de {o['foto']}" if o['foto'] else '')+'\n'+'\n'.join(f'- {f}\n  confirma: {c}' for f,c in zip(o['fontes'],o['conf']))+(f"\n- Dúvidas e conferência (28/12): {o['conferir']}" if o.get('conferir') else '')+'\n')
     ids=[x['id'] for x in out]; velhas=json.load(open(os.path.join(D,'../../desenhos-ilustracoes-2026-12-28/obras.json'),encoding='utf8'))['obras']
     vi={x['id'] for x in velhas}; va={x['arquivo'] for x in velhas}
     for x in out:
@@ -54,5 +64,5 @@ def main():
     json.dump(out,open(os.path.join(D,'obras.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1)
     open(os.path.join(D,'lista-commons.txt'),'w',encoding='utf8').write('\n'.join(x['arquivo'] for x in out)+'\n')
     open(os.path.join(D,'FONTES.md'),'w',encoding='utf8').write('\n'.join(md))
-    print(len(out),'obras'); print('\n'.join(av) or 'sem avisos')
+    print(len(out),'obras,',sum(1 for x in out if x.get('fora')),'fora'); print('\n'.join(av) or 'sem avisos')
 main()

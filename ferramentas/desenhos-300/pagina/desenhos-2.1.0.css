@@ -1,4 +1,4 @@
-/* WAS · Acervo > Desenhos e ilustrações 2.0.0 · 28/12/2026. É a 1.1.0 mais: índice por época, busca, três listas, botão Filtrar no celular e content-visibility nos cartões. Escuro por padrão; claro com html[data-tema="claro"] */
+/* WAS · Acervo > Desenhos e ilustrações 2.1.0 · 28/12/2026. É a 1.1.0 mais: índice por época, busca, três listas, botão Filtrar no celular e content-visibility nos cartões. Escuro por padrão; claro com html[data-tema="claro"] */
 .di{--bg:#0b0f14;--pn:#11161d;--ln:#262d37;--bd:#4a5563;--tx:#e6e6e6;--ti:#fff;--mu:#a3acb6;--pa:#e9dfc8;--r:#b90000;--lk:#8fc0ff;--mat:#1a2029;color:var(--tx);font-family:Lato,Arial,sans-serif;font-size:16px;line-height:1.6}
 html[data-tema="claro"] .di{--bg:#f7f5f0;--pn:#fff;--ln:#d9d4ca;--bd:#8b8577;--tx:#333b45;--ti:#1a1d21;--mu:#59626d;--pa:#7a5a14;--r:#a3180f;--lk:#0b57a4;--mat:#ece8de}
 .di *{box-sizing:border-box}
@@ -74,7 +74,7 @@ html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #w
 html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-fm{border-color:#a89f8d!important}
 html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos>.di,html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-ep,html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-fm,html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-ab,html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-fl{background:transparent!important}
 
-/* 2.0.0 */
+/* 2.1.0 */
 .di-c{content-visibility:auto;contain-intrinsic-size:auto 900px}
 .di-c.di-w{contain-intrinsic-size:auto 620px}
 .di-gd{grid-auto-flow:dense}
@@ -109,7 +109,7 @@ html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #w
 .di-ok{width:100%;margin:2px 0 14px}
 }
 @media print{.di-c{content-visibility:visible}.di-ix{display:none}}
-/* 2.0.0, tema claro */
+/* 2.1.0, tema claro */
 html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-ix a{color:#1a1d21!important;border-color:#a89f8d!important}
 html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-ix b{color:#a3180f!important}
 html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-bu label,html[data-tema="claro"]:not(#d1):not(#d2):not(#d3):not(#d4):not(#d5):not(#d6) #was-desenhos .di-sl label{color:#3d4550!important}
