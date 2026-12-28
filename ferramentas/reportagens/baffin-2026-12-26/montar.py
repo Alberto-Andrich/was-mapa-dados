@@ -12,6 +12,7 @@ VOLTA = L('Voltar ao Plantão WAS', 'Back to the WAS Newswire', 'Volver al Plant
 ASS = L('Aventura no Ártico', 'Arctic adventure', 'Aventura en el Ártico', 'Aventure en Arctique')
 DATA = L('28 de dezembro de 2026', '28 December 2026', '28 de diciembre de 2026', '28 décembre 2026')
 IA = L('Escrito com IA, com fontes citadas', 'Written with AI, with sources cited', 'Escrito con IA, con fuentes citadas', 'Écrit avec l’IA, sources citées')
+REV = L('Revisado por {} em 28 de dezembro de 2026, às 11h21 (Brasília)', 'Reviewed by {} on 28 December 2026, at 11:21 a.m. (Brasília time)', 'Revisado por {} el 28 de diciembre de 2026, a las 11:21 (Brasilia)', 'Relu par {} le 28 décembre 2026 à 11\u00a0h\u00a021 (Brasília)'); ALB = lambda l: f'<a href="{pre(l)}/aventureiros-e-exploradores/al-andrich" class="dw-link">Alberto Andrich</a>'
 FOTO = L('Foto: ', 'Photo: ', 'Foto: ', 'Photo\u00a0: '); VIA = L('via', 'via', 'vía', 'via'); LEIA = L('Leia também', 'Read also', 'Lee también', 'À lire aussi')
 CONS = L('Fontes consultadas em 26 e 28 de dezembro de 2026.', 'Sources consulted on 26 and 28 December 2026.', 'Fuentes consultadas el 26 y el 28 de diciembre de 2026.', 'Sources consultées les 26 et 28 décembre 2026.')
 ARQ = L('Foto de arquivo, não é da expedição.', 'Archive photo, not from the expedition.', 'Foto de archivo, no es de la expedición.', 'Photo d’archives, elle ne vient pas de l’expédition.')
@@ -59,7 +60,7 @@ def fig(f, l, capa=False):
     im = f'<img src="{b}-1600.webp" srcset="{b}-800.webp 800w, {b}-1600.webp 1600w" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img" ' + ('fetchpriority="high" style="object-position:50% 60%">' if capa else 'loading="lazy" decoding="async">')
     return f'<figure class="dw-fig{" rd-abertura" if capa else ""}" style="max-width:820px;margin-left:auto;margin-right:auto">{im}<figcaption class="dw-cap">{E(f["leg"][l], quote=False)} {ARQ[l]} {FOTO[l]}{f["a"]}, {lic}, {VIA[l]} <a href="{f["p"]}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>'
 def mapa(l):
-    cfg = {'k': 'X', 'so': 1, 'ord': 1, 'nm': 1, 'sel': -1, 'kt': MK[l], 'alt': MA[l], 'pts': [[x, y, n[l], 'poi', None, t[l]] for x, y, n, t in P], 'lin': [{'n': ML[l], 'c': '#e0452c', 't': 'dash', 'p': ROTA}]}
+    cfg = {'k': 'X', 'so': 1, 'ord': 1, 'nm': 1, 'sel': 0, 'kt': MK[l], 'alt': MA[l], 'pts': [[x, y, n[l], 'poi', None, t[l]] for x, y, n, t in P], 'lin': [{'n': ML[l], 'c': '#e0452c', 't': 'dash', 'p': ROTA}]}
     return f'<div id="mapa" style="margin-top:44px"><h2 class="dw-h2">{MT[l]}</h2></div><figure class="ds-fig-map" data-mm="{E(json.dumps(cfg, ensure_ascii=False, separators=(",", ":")))}"><figcaption class="dw-cap">{MC[l]}</figcaption></figure>'
 
 def le(l):
@@ -77,22 +78,22 @@ def le(l):
 def corpo(d, l):
     pr = lambda p: '<p class="dw-p">' + inl(p, l) + '</p>'
     o = [f'<div data-rt-embed-type="true"><style>.ds-head-icon{{content:url("{W}icones-cabecalho/explorar-polos-1.svg")}}</style><section id="inicio" class="dw-section"><div class="dw-wrap"><nav aria-label="{TRI[l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{PL[l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', fig(F['capa'], l, True),
-         f'<div class="dw-kicker">{NOME[l]} · {ASS[l]}</div><p class="dw-lead">{inl(d["linha"], l)}</p><p class="dw-small">{DATA[l]} · {IA[l]}</p>'] + [pr(p) for p in d['abre']]
+         f'<div class="dw-kicker">{NOME[l]} · {ASS[l]}</div><p class="dw-lead">{inl(d["linha"], l)}</p><p class="dw-small">{DATA[l]} · {IA[l]} · {REV[l].format(ALB(l))}</p>'] + [pr(p) for p in d['abre']]
     for i, (t, ps) in enumerate(d['secs'], 1):
         o.append(f'<div id="s{i}" style="margin-top:44px"><h2 class="dw-h2">{inl(t, l)}</h2></div>')
         for n, p in enumerate(ps):
             if p.startswith('|'):
                 li = [[c.strip() for c in r.strip().strip('|').split('|')] for r in p.split('\n')][2:]; assert len(li) == 6 and all(len(r) == 2 for r in li), (l, li)
-                o.append('<ul class="ds-list">' + ''.join(f'<li class="ds-li">{inl(a, l)}{chr(160) + ":" if l == "fr" else ":"} {inl(b, l)}</li>' for a, b in li) + '</ul>')
+                o.append('<ul class="ds-list" style="margin-bottom:26px">' + ''.join(f'<li class="ds-li">{inl(a, l)}{chr(160) + ":" if l == "fr" else ":"} {inl(b, l)}</li>' for a, b in li) + '</ul>')
             else: o.append(pr(p))
             if n == 0 and i in F: o.append(fig(F[i], l))
         if i == 3: o.append(mapa(l))
     o.append(f'</div></section><section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><div class="ds-note" style="max-width:820px;margin-left:auto;margin-right:auto;box-sizing:border-box"><strong>{inl(d["risco"][0], l)}.</strong> ' + '<br><br>'.join(inl(p, l) for p in d['risco'][1]) + f'</div><h2 class="dw-h2">{LEIA[l]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li"><a href="{pre(l)}{u}" class="dw-link">{t[l]}</a></li>' for u, t in LEI) + f'</ul><div class="dw-btns"><a href="{pre(l)}/news-now" class="dw-btn">{VOLTA[l]}</a></div>')
-    o.append(f'<h2 class="dw-h2">{d["fontes"][0]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li">{inl(x, l)}</li>' for x in d['fontes'][1]) + f'</ul><p class="dw-small">{CONS[l]}</p></div></section>')
+    o.append(f'<h2 class="dw-h2" style="margin-top:44px">{d["fontes"][0]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li">{inl(x, l)}</li>' for x in d['fontes'][1]) + f'</ul><p class="dw-small">{CONS[l]}</p></div></section>')
     url = f'{SITE}{pre(l)}/news-features/{SLUG}'; org = {'@type': 'Organization', 'name': 'World Adventure Society', 'url': SITE}; lang = 'pt-BR' if l == 'pt' else l; img = W + 'leves-h/' + F['capa']['k'] + '-1600.webp'
     ld = {'@context': 'https://schema.org', '@graph': [{'@type': 'NewsArticle', '@id': url + '#article', 'headline': d['titulo'], 'description': d['seo_d'], 'image': [img], 'datePublished': HORA, 'dateModified': HORA, 'inLanguage': lang, 'articleSection': NOME[l], 'author': org, 'publisher': org, 'mainEntityOfPage': {'@id': url + '#webpage'},
         'citation': re.findall(r'\((https?://[^)\s]+)\)', ' '.join(d['fontes'][1])), 'about': [{'@type': 'Person', 'name': 'Caleb McDaniels'}, {'@type': 'Person', 'name': 'Henry Penfold'}], 'contentLocation': {'@type': 'Place', 'name': 'Baffin Island', 'geo': {'@type': 'GeoCoordinates', 'latitude': 68.5, 'longitude': -70.0}}},
-      {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': d['seo_t'], 'inLanguage': lang}, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'WAS', 'item': SITE + pre(l)}, {'@type': 'ListItem', 'position': 2, 'name': PL[l], 'item': f'{SITE}{pre(l)}/news-now'}, {'@type': 'ListItem', 'position': 3, 'name': d['titulo']}]}]}
+      {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': d['seo_t'], 'inLanguage': lang, **({'reviewedBy': {'@type': 'Person', 'name': 'Alberto Andrich'}, 'lastReviewed': '2026-12-28'} if l == 'pt' else {})}, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'WAS', 'item': SITE + pre(l)}, {'@type': 'ListItem', 'position': 2, 'name': PL[l], 'item': f'{SITE}{pre(l)}/news-now'}, {'@type': 'ListItem', 'position': 3, 'name': d['titulo']}]}]}
     return ''.join(o) + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + f'</script><script defer src="{W}mini/mini-mapa-reportagens-v8.js"></script></div>'
 
 if __name__ == '__main__':
@@ -101,11 +102,11 @@ if __name__ == '__main__':
     assert len({tuple(re.findall(r'\((https?://[^)\s]+)\)', ' '.join(D[l]['fontes'][1]))) for l in LG}) == 1, 'fontes diferentes'
     for l in LG:
         d = D[l]; c = corpo(d, l); assert '—' not in c and '**' not in c and '](' not in c, l
-        its.append({'id': idi, 'cmsLocaleId': LOC[l], 'fieldData': {'name': d['titulo'], 'chapeu': f'{NOME[l]} · {ASS[l]}', 'resumo': d['linha'], 'titulo-seo': d['seo_t'], 'descricao-seo': d['seo_d'], 'corpo': c, 'icone-do-worker': W + 'icones-cabecalho/explorar-polos-1.svg', 'foto-do-worker': img, 'foto-de-compartilhamento-worker': img, 'publicado-em': '2026-12-28T15:00:00.000Z', 'atualizado-em': '2026-12-28T15:00:00.000Z'}})
+        its.append({'id': idi, 'cmsLocaleId': LOC[l], 'fieldData': {'name': d['titulo'], 'chapeu': f'{NOME[l]} · {ASS[l]}', 'resumo': d['linha'], 'titulo-seo': d['seo_t'], 'descricao-seo': d['seo_d'], 'corpo': c, 'revisado-por': REV[l].format('Alberto Andrich'), 'icone-do-worker': W + 'icones-cabecalho/explorar-polos-1.svg', 'foto-do-worker': img, 'foto-de-compartilhamento-worker': img, 'publicado-em': '2026-12-28T15:00:00.000Z', 'atualizado-em': '2026-12-28T15:00:00.000Z'}})
         open(f'/tmp/baffin-{l}.html', 'w').write(f'<!doctype html><html lang="{l}"><meta charset="utf8"><title>{d["titulo"]}</title><h1>{d["titulo"]}</h1>{c}')
     json.dump({'colecao': COL, 'itens': its}, open(R + '/ferramentas/cms/fila/destaque-baffin-1.json', 'w'), ensure_ascii=False, indent=1)
     p = R + '/v1/plantao/destaques-1.json'; j = json.load(open(p)); x = next(a for a in j['destaques'] if a['slug'] == SLUG)
-    x['foto'] = W + 'leves-h/' + F['capa']['k']; x['foco'] = '50% 60%'
+    x['foto'] = W + 'leves-h/' + F['capa']['k']; x['foco'] = '50% 60%'; x['revisor'] = 'Alberto Andrich'
     if x.get('pendencias'): x['pendencias'] = ['página publicada nas 4 línguas']
     for l in LG: x['t'][l].update(titulo=D[l]['titulo'], alt=F['capa']['alt'][l], credito=f'{FOTO[l]}{F["capa"]["a"]}, {F["capa"]["lic"][l]}, {VIA[l]} Wikimedia Commons')
     json.dump(j, open(p, 'w'), ensure_ascii=False, indent=1); open(p, 'a').write('\n'); print('ok', [len(i['fieldData']['corpo']) for i in its])

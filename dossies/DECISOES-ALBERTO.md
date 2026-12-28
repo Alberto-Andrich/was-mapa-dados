@@ -845,3 +845,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 01h30 (feito): ranking de páginas no painel de visitas (Hoje, 7 dias, 30 dias, desde o início); lives com 78 artes no oficial. Perguntas 149 e 150.
 
 - 28/12, 07h57: **ORDEM DOS IDIOMAS na página de espera (porteiro): inglês, português, espanhol, francês.** Mais nova que a de 26/12, 22h36 (inglês, francês, espanhol, português, "por enquanto", só para textos e mensagens). No portal (menu) não mudou: perguntar.
+- 28/12, 10h38: **REGRA: "Nunca vamos deixar nada sem imagem, tá?"** Toda nota do Plantão leva foto livre (lugar, região ou assunto). Feito: 6 notas ganharam foto; a História automática só usa fato com foto; `ferramentas/plantao/sem-foto.py` barra o envio do notas.json com nota sem imagem.
+- 28/12, 11h05: **Baffin: publicar** (leu 1/3, "muito bom"); fotos livres enquanto os dois não respondem (ele já escreveu pelo site deles).
+- 28/12, 11h06: perguntou o que é a limpeza do GitHub, por que e quanto demora; quer parar os processos quando eu terminar e fazer, com cópia de segurança. Só começa com a frase dele de que está tudo parado.
+- 28/12, 11h21: **Baffin: texto aprovado inteiro.** Links para Beto Pandiani e Igor Bely; "revisado por mim, na data de hoje, nesse horário" (28/12/2026, 11h21); traduzir e publicar.

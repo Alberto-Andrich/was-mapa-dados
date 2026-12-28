@@ -62,7 +62,7 @@ São marcos de expedição, não de descoberta. Os inuítes cruzam a ilha e o ge
 
 No caminho para Clyde River, a dupla passou por mais de uma dúzia de ruínas de casas de pedra, algumas com a entrada ainda coberta por lajes. Alguém já morou ali, onde eles só estavam de passagem.
 
-A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que terminou em 2022 a [Rota Polar](/world/polar-route), a travessia da Passagem Noroeste de Beto Pandiani e Igor Bely num catamarã sem motor.
+A WAS também tem laço com Baffin. Foi em Arctic Bay, no norte da ilha, que terminou em 2022 a [Rota Polar](/world/polar-route), a travessia da Passagem Noroeste de [Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) e [Igor Bely](/aventureiros-e-exploradores/igor-bely) num catamarã sem motor.
 
 ## A volta em números
 

@@ -62,7 +62,7 @@ Ce sont des jalons d’expédition, pas de découverte. Les Inuits sillonnent l�
 
 Sur le chemin de Clyde River, le duo est passé devant plus d’une douzaine de ruines de maisons de pierre, certaines avec l’entrée encore couverte de dalles. Quelqu’un a vécu là, où eux n’étaient que de passage.
 
-La WAS a elle aussi un lien avec Baffin. C’est à Arctic Bay, dans le nord de l’île, que s’est achevée en 2022 la [Route polaire](/world/polar-route), la traversée du passage du Nord-Ouest par Beto Pandiani et Igor Bely sur un catamaran sans moteur.
+La WAS a elle aussi un lien avec Baffin. C’est à Arctic Bay, dans le nord de l’île, que s’est achevée en 2022 la [Route polaire](/world/polar-route), la traversée du passage du Nord-Ouest par [Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) et [Igor Bely](/aventureiros-e-exploradores/igor-bely) sur un catamaran sans moteur.
 
 ## Le tour en chiffres
 

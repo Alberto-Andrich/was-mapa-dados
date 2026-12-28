@@ -62,7 +62,7 @@ These are milestones of expedition, not of discovery. Inuit have been crossing t
 
 On the way to Clyde River, the pair passed more than a dozen ruins of stone houses, some with the entrance still roofed by slabs. Someone once lived there, where they were only passing through.
 
-WAS has a tie to Baffin too. It was in Arctic Bay, in the north of the island, that the [Polar Route](/world/polar-route) ended in 2022: Beto Pandiani and Igor Bely’s crossing of the Northwest Passage in a catamaran with no engine.
+WAS has a tie to Baffin too. It was in Arctic Bay, in the north of the island, that the [Polar Route](/world/polar-route) ended in 2022: [Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) and [Igor Bely](/aventureiros-e-exploradores/igor-bely)’s crossing of the Northwest Passage in a catamaran with no engine.
 
 ## The loop in numbers
 

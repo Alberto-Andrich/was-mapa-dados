@@ -62,7 +62,7 @@ Son hitos de expedición, no de descubrimiento. Los inuit cruzan la isla y el hi
 
 Camino a Clyde River, la dupla pasó junto a más de una docena de ruinas de casas de piedra, algunas con la entrada todavía cubierta por lajas. Alguien vivió allí, donde ellos solo estaban de paso.
 
-La WAS también tiene un lazo con Baffin. Fue en Arctic Bay, en el norte de la isla, donde terminó en 2022 la [Ruta Polar](/world/polar-route), la travesía del Paso del Noroeste de Beto Pandiani e Igor Bely en un catamarán sin motor.
+La WAS también tiene un lazo con Baffin. Fue en Arctic Bay, en el norte de la isla, donde terminó en 2022 la [Ruta Polar](/world/polar-route), la travesía del Paso del Noroeste de [Beto Pandiani](/aventureiros-e-exploradores/beto-pandiani) e [Igor Bely](/aventureiros-e-exploradores/igor-bely) en un catamarán sin motor.
 
 ## La vuelta en números
 

@@ -1,5 +1,8 @@
 # Plantão WAS / Notícias de agora: projeto (20/12/2026, chat "WAS Inicial 61")
 
+> **REGRA DO ALBERTO (28/12/2026, 10h38): "Nunca vamos deixar nada sem imagem."** Toda nota sai com foto livre (Creative Commons ou domínio público): do lugar, da região ou do assunto. Sem foto da fonte, pôr `"<id>": "File:Nome exato.jpg"` em `ilustrar-termos.json`, com alt honesto nas 4 línguas, e enviar junto com o `notas.json`. Conferir: `python3 ferramentas/plantao/sem-foto.py`.
+
+
 Pedido do Alberto (20/12, 20h06): prompt completo em `dossies/PEDIDO-PLANTAO-WAS-2026-12-20.md`.
 Página no espelho: https://was-mirror.webflow.io/news-now (EN /en/news-now, ES /es/news-now, FR /fr/news-now). **Fora do menu.**
 

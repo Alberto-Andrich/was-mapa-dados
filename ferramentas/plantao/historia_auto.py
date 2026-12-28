@@ -58,6 +58,9 @@ for f in ND:
     if lt and lt['t'][0][:25].lower() != f['t'][0][:25].lower():
         # ano igual, fato diferente: só aproveita o item se o texto bater em parte
         if not any(w in f['t'][0] for w in lt['t'][0].split()[:6] if len(w) > 5): lt = None
+    # 28/12/2026 (regra do Alberto, 10h38): "Nunca vamos deixar nada sem imagem". Fato sem foto livre pronta não vira nota.
+    _p = f.get('p') or {}; _k = lvck(_p['f']) if _p.get('f') else None
+    if not (_k and _k in LVC and os.path.exists(os.path.join(V, f'leves-c/{_k}-960.webp'))): continue
     s = PESO.get(f['k'], 2) + (3 if X % 50 == 0 else 2 if X % 25 == 0 else 1 if X % 10 == 0 else 0) + (lt['imp'] if lt else 0) * 0.5
     cands.append((s, f, lt, X))
 cands.sort(key=lambda c: (-c[0], c[1]['y']))
@@ -143,6 +146,11 @@ mudou = False
 for n in novas:
     if n['id'] in ja:
         velho = next(x for x in notas if x['id'] == n['id'])
+        if not n.get('img') and velho.get('img'):  # 28/12: foto posta à mão não se perde
+            for c in ('img', 'img_src', 'img_credito', 'img_ilustr'):
+                if c in velho: n[c] = velho[c]
+            for lg in n['t']:
+                if velho['t'].get(lg, {}).get('alt'): n['t'][lg]['alt'] = velho['t'][lg]['alt']
         if 'foco' in velho: n['foco'] = velho['foco']  # 25/12: o foco da foto vem de foco.py
         if velho != n: notas = [n if x['id'] == n['id'] else x for x in notas]; mudou = True
     else: notas.append(n); mudou = True
