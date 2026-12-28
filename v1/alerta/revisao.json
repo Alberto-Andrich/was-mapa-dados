@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T12:21:51Z",
+ "atualizado": "2026-12-28T22:56:33Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -68,6 +68,16 @@
     {
      "n": "UK FCDO",
      "u": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
+    }
+   ]
+  },
+  {
+   "p": "cu",
+   "nome": "Cuba",
+   "fontes": [
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/cuba"
     }
    ]
   },
