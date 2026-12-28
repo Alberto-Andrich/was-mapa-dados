@@ -1,6 +1,6 @@
 fotos por guia: {'3 ou mais': 340, '1 ou 2': 169}
 publicados 509 | no mapa 509 | fora do mapa 0
-alerta 2 (não viaje): 49 | alerta 1 (cautela): 13
+alerta 2 (não viaje): 53 | alerta 1 (cautela): 9
 {'sem foto com crédito': 0, 'no mar, perto da costa': 76, 'a menos de 25 km da fronteira': 12}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
 fichas do mapa: 539 | com guia: 207 | áreas protegidas com guia: 139
@@ -8,10 +8,13 @@ fora do mapa:
 atenção:
   atenção cameroon: ponto do Google e centro do mini mapa a 526 km
   atenção central-suriname-nature-reserve: ponto do Google e centro do mini mapa a 85 km
+  atenção franz-josef-land: o guia diz para não ir, mas não está em FORA (coleta.py)
   atenção great-barrier-reef-marine-park: ponto do Google e centro do mini mapa a 256 km
   atenção kaziranga-national-park: ponto do Google e centro do mini mapa a 84 km
+  atenção lena-delta: o guia diz para não ir, mas não está em FORA (coleta.py)
   atenção libya: ponto do Google e centro do mini mapa a 687 km
   atenção mali: ponto do Google e centro do mini mapa a 298 km
+  atenção manpupuner: o guia diz para não ir, mas não está em FORA (coleta.py)
   atenção new-caledonia: ponto do Google e centro do mini mapa a 150 km
   atenção niger: ponto do Google e centro do mini mapa a 173 km
   atenção nigeria: ponto do Google e centro do mini mapa a 161 km
@@ -20,6 +23,7 @@ atenção:
   atenção tassili-n-ajjer-national-park: ponto do Google e centro do mini mapa a 116 km
   atenção virunga-national-park: ponto do Google e centro do mini mapa a 89 km
   atenção western-sahara: ponto do Google e centro do mini mapa a 317 km
+  atenção yamal-peninsula: o guia diz para não ir, mas não está em FORA (coleta.py)
   atenção yemen: ponto do Google e centro do mini mapa a 460 km
 ligações das fichas:
   B acores-pico -> azores
