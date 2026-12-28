@@ -1,6 +1,349 @@
 {
- "atualizado": "2026-12-28T12:40+00:00",
+ "atualizado": "2026-12-28T21:30+00:00",
  "notas": [
+  {
+   "id": "bece170f3a",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-28T15:13:01+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Webb revela estrelas escondidas no aglomerado NGC 602",
+     "resumo": [
+      "A última “imagem do mês” de 2026 do telescópio James Webb mostra o NGC 602, um aglomerado jovem na borda da Pequena Nuvem de Magalhães, a cerca de 200 mil anos-luz.",
+      "A formação de estrelas ali deve ter começado há uns 8 milhões de anos, quando duas cascas de hidrogênio colidiram; as primeiras estrelas acenderam há 4 ou 5 milhões de anos. No infravermelho médio, o Webb mostra gás brilhante, cristas de poeira e centenas de estrelas ainda em formação."
+     ],
+     "alt": "Nuvens de gás e poeira em volta do aglomerado NGC 602, vistas pelo Webb"
+    },
+    "en": {
+     "titulo": "Webb brings hidden stars to light in the NGC 602 cluster",
+     "resumo": [
+      "The James Webb Space Telescope’s last “Picture of the Month” of 2026 shows NGC 602, a young cluster at the edge of the Small Magellanic Cloud, about 200,000 light-years away.",
+      "Star formation there probably began some 8 million years ago, when two shells of hydrogen gas collided; the first stars lit up 4 or 5 million years ago. In mid-infrared light, Webb reveals glowing gas, dust ridges and hundreds of stars still forming."
+     ],
+     "alt": "Gas and dust clouds around the NGC 602 cluster, seen by Webb"
+    },
+    "es": {
+     "titulo": "Webb saca a la luz estrellas ocultas en el cúmulo NGC 602",
+     "resumo": [
+      "La última “imagen del mes” de 2026 del telescopio James Webb muestra NGC 602, un cúmulo joven en el borde de la Pequeña Nube de Magallanes, a unos 200 000 años luz.",
+      "La formación de estrellas allí habría empezado hace unos 8 millones de años, cuando chocaron dos capas de hidrógeno; las primeras estrellas se encendieron hace 4 o 5 millones de años. En el infrarrojo medio, el Webb muestra gas brillante, crestas de polvo y cientos de estrellas aún en formación."
+     ],
+     "alt": "Nubes de gas y polvo alrededor del cúmulo NGC 602, vistas por el Webb"
+    },
+    "fr": {
+     "titulo": "Webb dévoile des étoiles cachées dans l’amas NGC 602",
+     "resumo": [
+      "La dernière « image du mois » de 2026 du télescope James Webb montre NGC 602, un amas jeune au bord du Petit Nuage de Magellan, à environ 200 000 années-lumière.",
+      "La formation d’étoiles y aurait commencé il y a quelque 8 millions d’années, quand deux coquilles d’hydrogène sont entrées en collision ; les premières étoiles se sont allumées il y a 4 ou 5 millions d’années. Dans l’infrarouge moyen, Webb révèle du gaz lumineux, des crêtes de poussière et des centaines d’étoiles encore en formation."
+     ],
+     "alt": "Nuages de gaz et de poussière autour de l’amas NGC 602, vus par Webb"
+    }
+   },
+   "img": "bece170f3a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "bece170f3a-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/NGC_602_NIRCam_%28crop%29_%28potm2612b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg"
+    },
+    {
+     "img": "bece170f3a-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/NGC_602_MIRI_%28crop%29_%28potm2612c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg"
+    },
+    {
+     "img": "bece170f3a-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NGC_602_%28Webb_image%29_%28weic2425c%29.jpg/1920px-NGC_602_%28Webb_image%29_%28weic2425c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg"
+    }
+   ]
+  },
+  {
+   "id": "f228ba2f64",
+   "cat": "espaco",
+   "fonte": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "lic": "cc-by-sa-igo",
+   "lang_fonte": "en",
+   "data": "2026-12-28T12:30:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Vega-C leva seis satélites de radar para a constelação italiana IRIDE",
+     "resumo": [
+      "Um foguete Vega-C decolou da Guiana Francesa nesta segunda-feira, 28 de dezembro, às 6h44 no horário local, com seis satélites de radar Nimbus SAR. Foi o 31º voo da família Vega.",
+      "Os satélites ficam a cerca de 550 km de altura e fazem parte do IRIDE, programa italiano de observação da Terra, com a ESA coordenando esta etapa. Quando completa, a parte de radar terá 12 satélites para acompanhar mudanças no solo da Itália em alta resolução."
+     ],
+     "alt": "Imagem ilustrativa: lançamento de um foguete Vega em Kourou, na Guiana Francesa"
+    },
+    "en": {
+     "titulo": "Vega-C carries six radar satellites into Italy’s IRIDE constellation",
+     "resumo": [
+      "A Vega-C rocket lifted off from French Guiana on Monday, 28 December, at 06:44 local time, carrying six Nimbus SAR radar satellites. It was the 31st flight of the Vega family.",
+      "The satellites orbit at about 550 km and belong to IRIDE, an Italian Earth-observation programme, with ESA coordinating this stage. Once complete, the radar segment will have 12 satellites to track changes on the ground across Italy in high resolution."
+     ],
+     "alt": "Illustrative image: a Vega rocket launch in Kourou, French Guiana"
+    },
+    "es": {
+     "titulo": "Un Vega-C lleva seis satélites de radar a la constelación italiana IRIDE",
+     "resumo": [
+      "Un cohete Vega-C despegó de la Guayana Francesa el lunes 28 de diciembre, a las 6:44 hora local, con seis satélites de radar Nimbus SAR. Fue el 31.º vuelo de la familia Vega.",
+      "Los satélites orbitan a unos 550 km de altura y forman parte de IRIDE, programa italiano de observación de la Tierra, con la ESA coordinando esta etapa. Cuando esté completa, la parte de radar tendrá 12 satélites para seguir en alta resolución los cambios del suelo en Italia."
+     ],
+     "alt": "Imagen ilustrativa: lanzamiento de un cohete Vega en Kurú, Guayana Francesa"
+    },
+    "fr": {
+     "titulo": "Vega-C emporte six satellites radar pour la constellation italienne IRIDE",
+     "resumo": [
+      "Une fusée Vega-C a décollé de Guyane le lundi 28 décembre, à 6 h 44 heure locale, avec six satellites radar Nimbus SAR. C’était le 31e vol de la famille Vega.",
+      "Les satellites orbitent à environ 550 km d’altitude et font partie d’IRIDE, programme italien d’observation de la Terre, l’ESA coordonnant cette étape. Une fois complet, le volet radar comptera 12 satellites pour suivre en haute résolution les changements du sol en Italie."
+     ],
+     "alt": "Image d’illustration : lancement d’une fusée Vega à Kourou, en Guyane"
+    }
+   },
+   "img": "f228ba2f64",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+   "galeria": [
+    {
+     "img": "f228ba2f64-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sentinel-2_liftoff_%2818487014764%29.jpg/1920px-Sentinel-2_liftoff_%2818487014764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg"
+    },
+    {
+     "img": "f228ba2f64-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vega_VV05_assembled_in_ELV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Vega VV05 assembled in ELV.jpg"
+    }
+   ]
+  },
+  {
+   "id": "1a69f42bad",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-28T08:00:10+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Primeira subida do Jugal II, no Nepal, é a 3ª maior expedição de 2026",
+     "resumo": [
+      "Os espanhóis Mikel Zabalza, Rubén Pérez e Mikel Sáez de Urabain fizeram em 29 de outubro a primeira ascensão do Jugal II (6.518 m), na fronteira do Nepal com o Tibete, a nordeste de Katmandu.",
+      "Subiram em estilo alpino a face leste-sudeste, de cerca de 2.000 m, com três bivaques e escalada mista quase vertical até 50 m do cume. O site ExplorersWeb pôs a escalada em 3º lugar na sua lista das 10 melhores expedições do ano."
+     ],
+     "alt": "Imagem ilustrativa: montanhas do Himalaia de Jugal, no Nepal"
+    },
+    "en": {
+     "titulo": "First ascent of Jugal II, in Nepal, ranks as 2026’s No. 3 expedition",
+     "resumo": [
+      "Spaniards Mikel Zabalza, Rubén Pérez and Mikel Sáez de Urabain made the first ascent of Jugal II (6,518 m) on 29 October, on the Nepal–Tibet border northeast of Kathmandu.",
+      "They climbed the roughly 2,000 m east-southeast face in alpine style, with three bivouacs and near-vertical mixed climbing until 50 m below the summit. ExplorersWeb ranked the climb third on its list of the year’s 10 best expeditions."
+     ],
+     "alt": "Illustrative image: the Jugal Himal mountains, in Nepal"
+    },
+    "es": {
+     "titulo": "La primera ascensión del Jugal II, en Nepal, es la 3.ª mejor expedición de 2026",
+     "resumo": [
+      "Los españoles Mikel Zabalza, Rubén Pérez y Mikel Sáez de Urabain hicieron el 29 de octubre la primera ascensión del Jugal II (6518 m), en la frontera entre Nepal y el Tíbet, al noreste de Katmandú.",
+      "Subieron en estilo alpino la cara este-sureste, de unos 2000 m, con tres vivacs y escalada mixta casi vertical hasta 50 m de la cima. El sitio ExplorersWeb puso la escalada en el 3.er lugar de su lista de las 10 mejores expediciones del año."
+     ],
+     "alt": "Imagen ilustrativa: montañas del Jugal Himal, en Nepal"
+    },
+    "fr": {
+     "titulo": "La première ascension du Jugal II, au Népal, 3e expédition de 2026",
+     "resumo": [
+      "Les Espagnols Mikel Zabalza, Rubén Pérez et Mikel Sáez de Urabain ont réussi le 29 octobre la première ascension du Jugal II (6 518 m), à la frontière du Népal et du Tibet, au nord-est de Katmandou.",
+      "Ils ont gravi en style alpin la face est-sud-est, haute d’environ 2 000 m, avec trois bivouacs et une escalade mixte presque verticale jusqu’à 50 m du sommet. Le site ExplorersWeb a placé l’ascension au 3e rang de sa liste des 10 meilleures expéditions de l’année."
+     ],
+     "alt": "Image d’illustration : les montagnes du Jugal Himal, au Népal"
+    }
+   },
+   "img": "1a69f42bad",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Suman greenheart, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "1a69f42bad-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jugal_Himal_01.jpg/1920px-Jugal_Himal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Milan Paudyal, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Himal 01.jpg"
+    },
+    {
+     "img": "1a69f42bad-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg/1920px-View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Shadow Ayush, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg"
+    },
+    {
+     "img": "1a69f42bad-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jugal_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Ananda Raj Devkota, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Range.JPG"
+    }
+   ]
+  },
+  {
+   "id": "02d5d4f36d",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/oswald-pereira-launches-surprise-solo-attempt-on-winter-broad-peak/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-28T18:19:34+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Atualização do Broad Peak: o polonês Oswald Pereira tenta subir sozinho no inverno",
+     "resumo": [
+      "O alpinista polonês Oswald Rodrigo Pereira lançou uma tentativa solo de inverno no Broad Peak (8.051 m), no Paquistão, a mesma montanha que Denis Urubko e Vitaly Shkel tentam nesta temporada.",
+      "Pereira tem uma definição rígida de escalada solo, e a presença de Urubko na montanha complica o plano dele. São as primeiras expedições estrangeiras de inverno no Paquistão depois de duas temporadas sem nenhuma."
+     ],
+     "alt": "Imagem ilustrativa: o Broad Peak, no Caracórum"
+    },
+    "en": {
+     "titulo": "Broad Peak update: Poland’s Oswald Pereira tries a solo winter climb",
+     "resumo": [
+      "Polish climber Oswald Rodrigo Pereira has launched a solo winter attempt on Broad Peak (8,051 m), in Pakistan, the same mountain Denis Urubko and Vitaly Shkel are trying this season.",
+      "Pereira holds a strict definition of a solo climb, and Urubko’s presence on the mountain complicates his plan. These are the first foreign winter expeditions in Pakistan after two seasons with none."
+     ],
+     "alt": "Illustrative image: Broad Peak, in the Karakoram"
+    },
+    "es": {
+     "titulo": "Novedades del Broad Peak: el polaco Oswald Pereira intenta subir solo en invierno",
+     "resumo": [
+      "El alpinista polaco Oswald Rodrigo Pereira lanzó un intento invernal en solitario al Broad Peak (8051 m), en Pakistán, la misma montaña que Denis Urubko y Vitaly Shkel intentan esta temporada.",
+      "Pereira tiene una definición estricta de escalada en solitario, y la presencia de Urubko en la montaña complica su plan. Son las primeras expediciones extranjeras de invierno en Pakistán tras dos temporadas sin ninguna."
+     ],
+     "alt": "Imagen ilustrativa: el Broad Peak, en el Karakórum"
+    },
+    "fr": {
+     "titulo": "Broad Peak, du nouveau : le Polonais Oswald Pereira tente l’ascension en solo, en hiver",
+     "resumo": [
+      "L’alpiniste polonais Oswald Rodrigo Pereira s’est lancé dans une tentative hivernale en solo au Broad Peak (8 051 m), au Pakistan, la même montagne que Denis Urubko et Vitaly Shkel tentent cette saison.",
+      "Pereira a une définition stricte de l’ascension en solo, et la présence d’Urubko sur la montagne complique son projet. Ce sont les premières expéditions étrangères hivernales au Pakistan après deux saisons sans aucune."
+     ],
+     "alt": "Image d’illustration : le Broad Peak, dans le Karakoram"
+    }
+   },
+   "img": "02d5d4f36d",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Broad_Peak_from_Concordia.jpg/1920px-Broad_Peak_from_Concordia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "02d5d4f36d-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Broad_Peak_and_K2.jpg/1920px-Broad_Peak_and_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Broad Peak and K2.jpg"
+    },
+    {
+     "img": "02d5d4f36d-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/BP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Svy123, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:BP 1.jpg"
+    },
+    {
+     "img": "02d5d4f36d-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Broad_Peak_and_Gasherbrum_IV.jpg/1920px-Broad_Peak_and_Gasherbrum_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Black Zero, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Broad Peak and Gasherbrum IV.jpg"
+    }
+   ]
+  },
+  {
+   "id": "dcf6298e6f",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-28T13:51:10+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Agricultoras do Himalaia indiano cultivam ervas medicinais ameaçadas",
+     "resumo": [
+      "No estado de Uttarakhand, no norte da Índia, mulheres agricultoras plantam ervas raras que crescem nos prados alpinos, os bugyals, acima de 2.000 m, como a kutki (Picrorhiza kurroa), usada contra febre. Essas plantas sumiram da natureza pela coleta excessiva.",
+      "Só no vilarejo de Ramni e arredores, 23 agricultores já entregaram 150 mil mudas de kutki, e espécies foram replantadas em seis prados degradados. O trabalho tem apoio de institutos de pesquisa e de uma ONG que distribui mudas."
+     ],
+     "alt": "Imagem ilustrativa: a erva kutki, do Himalaia"
+    },
+    "en": {
+     "titulo": "Women farmers in the Indian Himalayas grow threatened medicinal herbs",
+     "resumo": [
+      "In Uttarakhand, northern India, women farmers are growing rare herbs from the alpine meadows, or bugyals, above 2,000 m, such as kutki (Picrorhiza kurroa), used against fever. These plants have vanished from the wild through overharvesting.",
+      "In Ramni village and nearby alone, 23 farmers have already supplied 150,000 kutki cuttings, and species have been replanted in six degraded meadows. The work is backed by research institutes and an NGO that hands out seedlings."
+     ],
+     "alt": "Illustrative image: the Himalayan herb kutki"
+    },
+    "es": {
+     "titulo": "Agricultoras del Himalaya indio cultivan hierbas medicinales amenazadas",
+     "resumo": [
+      "En el estado de Uttarakhand, en el norte de la India, mujeres agricultoras cultivan hierbas raras de los prados alpinos, los bugyals, por encima de 2000 m, como la kutki (Picrorhiza kurroa), usada contra la fiebre. Estas plantas desaparecieron de la naturaleza por la recolección excesiva.",
+      "Solo en la aldea de Ramni y alrededores, 23 agricultores ya entregaron 150 000 esquejes de kutki, y se replantaron especies en seis prados degradados. El trabajo cuenta con el apoyo de institutos de investigación y de una ONG que reparte plántulas."
+     ],
+     "alt": "Imagen ilustrativa: la hierba kutki, del Himalaya"
+    },
+    "fr": {
+     "titulo": "Dans l’Himalaya indien, des agricultrices cultivent des plantes médicinales menacées",
+     "resumo": [
+      "Dans l’État d’Uttarakhand, au nord de l’Inde, des agricultrices cultivent des herbes rares des prairies alpines, les bugyals, au-dessus de 2 000 m, comme la kutki (Picrorhiza kurroa), utilisée contre la fièvre. Ces plantes ont disparu de la nature à cause de la cueillette excessive.",
+      "Rien qu’au village de Ramni et alentour, 23 agriculteurs ont déjà fourni 150 000 boutures de kutki, et des espèces ont été replantées dans six prairies dégradées. Le travail est soutenu par des instituts de recherche et une ONG qui distribue des plants."
+     ],
+     "alt": "Image d’illustration : l’herbe kutki, de l’Himalaya"
+    }
+   },
+   "img": "dcf6298e6f",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Picrorhiza_kurroa_kz01.jpg/1920px-Picrorhiza_kurroa_kz01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Krzysztof Ziarnek, Kenraiz, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "dcf6298e6f-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Women_near_Messarkund_Bugyal_Meadow_near_Munsiyari%2C_in_the_Pithoragarh_District_of_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "anurag agnihotri from India, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Women near Messarkund Bugyal Meadow near Munsiyari, in the Pithoragarh District of Uttarakhand, India.jpg"
+    },
+    {
+     "img": "dcf6298e6f-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/En_route_to_Dayara_Bugyal_at_Gui_camp_01.jpg/1920px-En_route_to_Dayara_Bugyal_at_Gui_camp_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Satdeep Gill, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:En route to Dayara Bugyal at Gui camp 01.jpg"
+    },
+    {
+     "img": "dcf6298e6f-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gidara_Bugyal_Trek.jpg/1920px-Gidara_Bugyal_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Himalayan Dream Treks, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Gidara Bugyal Trek.jpg"
+    }
+   ]
+  },
   {
    "id": "h-serpapinto-1900",
    "cat": "historia",

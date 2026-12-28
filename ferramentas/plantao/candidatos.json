@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T19:18+00:00",
+ "gerado": "2026-12-28T21:21+00:00",
  "status": {
   "sd-sci": "ok 35 de 60",
   "sd-env": "ok 25 de 60",
@@ -16,10 +16,34 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 16 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "7a31939b71",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "data": "2026-12-28T20:58:44+00:00",
+   "desc": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+   "img": ""
+  },
+  {
+   "id": "74ff34d002",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "15-Year-Old Bayes Wilder Climbs 5.15a in Utah",
+   "link": "https://gripped.com/news/15-year-old-bayes-wilder-climbs-5-15a-in-utah/",
+   "data": "2026-12-28T19:07:08+00:00",
+   "desc": "The young American climber ticks his hardest sport climb yet The post 15-Year-Old Bayes Wilder Climbs 5.15a in Utah appeared first on Gripped Magazine .",
+   "img": ""
+  },
   {
    "id": "02d5d4f36d",
    "feed": "explorersweb",
@@ -78,6 +102,18 @@
    "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
    "data": "2026-12-28T15:13:01+00:00",
    "desc": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+   "img": ""
+  },
+  {
+   "id": "6cd406074f",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Cuba’s Hidden Rock Climbing Paradise",
+   "link": "https://gripped.com/profiles/cubas-hidden-rock-climbing-paradise/",
+   "data": "2026-12-28T15:00:27+00:00",
+   "desc": "The following story appeared in Gripped magazine in April 2025 The post Cuba’s Hidden Rock Climbing Paradise appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -825,18 +861,6 @@
    "img": ""
   },
   {
-   "id": "904a9c6ad9",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-   "data": "2026-12-23T22:42:08+00:00",
-   "desc": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-   "img": ""
-  },
-  {
    "id": "faa1a98e82",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1137,18 +1161,6 @@
    "img": ""
   },
   {
-   "id": "90fa984280",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Old Slovakia Mixed Route Freed with M9 Pitch",
-   "link": "https://gripped.com/news/old-slovakia-mixed-route-freed-with-m9-pitch/",
-   "data": "2026-12-22T16:27:12+00:00",
-   "desc": "Dane Steadman unlocked a pitch that climbers have been trying to free for decades The post Old Slovakia Mixed Route Freed with M9 Pitch appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "4e0405e7b4",
    "feed": "nasa-iotd",
    "fonte": "NASA Image of the Day",
@@ -1159,18 +1171,6 @@
    "data": "2026-12-22T15:57:00+00:00",
    "desc": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
-  },
-  {
-   "id": "b88b9ccb04",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Brent Barghahn Climbs Magic Line 5.14c in Yosemite",
-   "link": "https://gripped.com/news/brent-barghahn-climbs-magic-line-5-14c-in-yosemite/",
-   "data": "2026-12-22T15:45:17+00:00",
-   "desc": "Brent Barghahn makes the ninth known ascent of the splitter test-piece The post Brent Barghahn Climbs Magic Line 5.14c in Yosemite appeared first on Gripped Magazine .",
-   "img": ""
   },
   {
    "id": "5b236d5999",

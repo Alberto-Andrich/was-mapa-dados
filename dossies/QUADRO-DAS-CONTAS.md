@@ -13,13 +13,13 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Perfil de Vicente Albanez, aprofundar (PROMPT-8, retorno 16) | 2 E | 28/12 17h27 | `ferramentas/conta2-c/vicente/` |
 | Encontros: ligações de volta nos perfis e guias | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Perfis de João Allievi e Vicente Albanez: PRONTOS, 28/12 16h30 | 1 | 28/12 16h | `/home/claude/w80/perfis-novos/`, depois `ferramentas/perfis-novos/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
+| Perfil de Vicente Albanez (RETORNO-16), pronto para gravar por cima do atual; antes, ouvir 3 trechos de vídeo | 2 E | 1 | `ferramentas/conta2-c/vicente/` |
 | Perfil de Cristian Dimitrius (RETORNO-15), pronto para gravar por cima do atual | 2 D | 1 | `ferramentas/conta2-c/cristian/` |
 | Perfil de Chicco Mattos (RETORNO-14), rascunho, falta o retrato | 2 | 1 | `ferramentas/conta2-c/chicco/` |
 
