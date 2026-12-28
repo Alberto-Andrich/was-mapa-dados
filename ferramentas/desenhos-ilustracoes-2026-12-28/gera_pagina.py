@@ -46,7 +46,7 @@ for i, L in enumerate(['pt', 'en', 'es', 'fr']):
             cred = o['acervo'][L] + '. ' + (f'{t("foto")}{" :" if L == "fr" else ":"} {o["foto"]}. ' if o['foto'] else '')
             c.append(f'<p class="di-cr">{e(cred)}<a href="{lurl}" rel="license noopener" target="_blank">{e(lic[i])}</a>. <a href="{e(o["pagina"])}" rel="noopener" target="_blank">{e(t("commons"))}</a></p></div></article>')
             h.append(''.join(c)); prim = False
-            ld.append({'@type': 'ImageObject', 'name': o['titulo'][L], 'contentUrl': u16, 'license': lurl, 'acquireLicensePage': o['pagina'], 'creditText': (o['foto'] or o['acervo'][L]), 'creator': {'@type': 'Person' if isinstance(o['autor'], dict) and len(set(o['autor'].values())) == 1 else 'Organization', 'name': o['autor'][L]}})
+            ld.append({'@type': 'ImageObject', 'name': o['titulo'][L], 'contentUrl': u16, 'license': lurl, 'acquireLicensePage': o['pagina'], 'creditText': (o['foto'] or o['acervo'][L]), 'creator': {'@type': 'Organization' if re.match('Pintor|Escultor|Astr|Povos|Pastores|Gravador', o['autor']['pt']) else 'Person', 'name': o['autor'][L]}})
         h.append('</div></section>')
     h.append(f'<div class="di-fm"><h2>{e(t("fim_t"))}</h2>' + ''.join(f'<p>{e(x)}</p>' for x in T['fim'][i]) + '</div></div>')
     corpo = '\n'.join(h)

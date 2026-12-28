@@ -18,7 +18,7 @@ um=['{n} obra','{n} work','{n} obra','{n} œuvre'], varios=['{n} obras','{n} wor
 ampliar=['Ampliar','Enlarge','Ampliar','Agrandir'], foto=['Foto','Photo','Foto','Photo'],
 sem=['Imagem a caminho','Image on its way','Imagen en camino','Image à venir'],
 commons=['Arquivo no Wikimedia Commons','File on Wikimedia Commons','Archivo en Wikimedia Commons','Fichier sur Wikimedia Commons'],
-inventada=['Imagem em grande parte inventada: leia a legenda','Largely invented image: read the caption','Imagen en buena parte inventada: lea el texto','Image en grande partie inventée : lisez la légende'],
+inventada=['Imagem pouco fiel aos fatos: leia a legenda','Image not faithful to the facts: read the caption','Imagen poco fiel a los hechos: lea el texto','Image peu fidèle aux faits : lisez la légende'],
 zoom=['Imagem ampliada','Enlarged image','Imagen ampliada','Image agrandie'], menos=['Afastar','Zoom out','Alejar','Dézoomer'], mais=['Aproximar','Zoom in','Acercar','Zoomer'],
 ajusta=['Ajustar à tela','Fit to screen','Ajustar a la pantalla','Ajuster à l’écran'], fecha=['Fechar','Close','Cerrar','Fermer'], ant=['Anterior','Previous','Anterior','Précédente'], prox=['Próxima','Next','Siguiente','Suivante'],
 acervo=['Acervo','Archive','Archivo','Archives'],
