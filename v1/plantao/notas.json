@@ -1784,7 +1784,11 @@
      ],
      "alt": "La fusée Ariane 5 décolle de Guyane française avec le télescope James Webb, le 25 décembre 2021"
     }
-   }
+   },
+   "img": "ha-2026-12-25-2021",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/James_Webb_Space_Telescope_Launch_%28NHQ202112250006%29.jpg/1920px-James_Webb_Space_Telescope_Launch_%28NHQ202112250006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Chris Gunn, Wikimedia Commons, Public domain"
   },
   {
    "id": "ha-2026-12-25-1492",
@@ -3529,7 +3533,11 @@
      ],
      "alt": "Un cœlacanthe conservé et exposé, ses nageoires charnues bien visibles"
     }
-   }
+   },
+   "img": "ha-2026-12-22-1938",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Coelancant.jpg/1920px-Coelancant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Renegade at Dutch Wikipedia, Wikimedia Commons, Public domain"
   },
   {
    "id": "14b5009013",
@@ -3857,7 +3865,11 @@
      "alt": "Une musaraigne cendrée (Sorex cinereus), parente de la nouvelle espèce, sur un sol de sable et de graviers"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "187348d20a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Masked_shrew_%28Sorex_cinereus%29_%2855367343774%29.jpg/1920px-Masked_shrew_%28Sorex_cinereus%29_%2855367343774%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "YellowstoneNPS, Wikimedia Commons, Public domain"
   },
   {
    "id": "42169fb50a",
@@ -3949,7 +3961,11 @@
      "alt": "L’Everest, à gauche, éclairé par le soleil couchant"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Alpenglow_on_Everest.jpg/1920px-Alpenglow_on_Everest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA Goddard Space Flight Center, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "c2511438a5",
@@ -4729,9 +4745,9 @@
    },
    "foco": 50,
    "img": "5f1627b64b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Diplodus_sargus_%28Linnaeus%2C_1758%29.jpg/1920px-Diplodus_sargus_%28Linnaeus%2C_1758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Parent Géry, Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "f6aa6395ef",
