@@ -1,9 +1,54 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2351 erros: 0
-lista: 716; faltam: 3
+novas: 0 prontas: 2353 erros: 0
+lista: 762; faltam: 48
+ok _Composite__Panorama_From_Point_Sublime___Parts_I-III___W_H_-7c6177f1 (1920, 403)
+ok 20000_squid_Nautilus_viewbay-496c14bb (1447, 2087)
+ok A_large_male_gorilla__Coloured_lithograph_by_J_Wolf__Wellcom-30918974 (1920, 2488)
+ok Albert_Bierstadt_-_The_Rocky_Mountains__Lander_s_Peak-454bda18 (1920, 1150)
+ok An_Arctic_Summer-_Boring_Through_the_Pack_in_Melville_Bay_ME-ef07d15d (1920, 1279)
+ok Barth_1857_Kano_from_Mount_Dala-374bb337 (1920, 1210)
+ok Beargrass__Xerophyllum_tenax__by_Mary_Vaux_Walcott-saam1970_-ed30be6b (1920, 2783)
+ok Cape_Crozier_-_Watercolor_by_Wilson-a3ad941a (1824, 1144)
+ok Cotopaxi_church-f87506f9 (1920, 1136)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Maresias_1-3ffee54b (1920, 1081)
+ok Eugene_VON_GU_Rard_-_North-east_view_from_the_northern_top_o-5b287378 (1920, 1110)
+ok Flammarion-8a6bf046 (1920, 1608)
+ok Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project-96baa27b (1920, 1292)
+ok Gaurisankar_or_Mount_Everest__Himalayas__Nepal_Wellcome_L003-287f79a3 (1920, 1581)
+ok HMS_Investigator__Banks_Island__1851_-8db9047d (1920, 1406)
+ok Hiroshige__Sudden_shower_over_Shin-_hashi_bridge_and_Atake__-d125de8e (1920, 2909)
+ok Ichthyosaur_and_Plesiosaur_1863-2ab485ea (1640, 1040)
+ok Jos__Mar_a_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isa-ec6e96d2 (1920, 1318)
+ok Julius_Payer_B_renjagd_auf_Franz-Josef-Land-eb0dfc83 (1920, 1399)
+ok La_noria__19749434148_-8b411e1d (1920, 1294)
+ok Lake_Ngami__Africans_and_European_explorers_on_its_bank__Etc-1bebe3f (1920, 1210)
+ok Line_drawing_of_the_retina_Wellcome_L0040596-c91e8d89 (1920, 1547)
+ok Maffet_Ledger-_Drawing_MET_DP318427-159e4e58 (1920, 1070)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 1 prontas: 2352 erros: 2
+ok Mars_Atlas_by_Giovanni_Schiaparelli_1888-83de215d (1920, 1303)
+ok Nansen_-_Nord_i_T_keheimen__woodcut_3-e365020b (1920, 1011)
+ok Naturalist_on_the_River_Amazons_figure_4-e125494 (1920, 1322)
+ok Nicholas_Roerich__Guests_from_Overseas-9eab6750 (1920, 1448)
+ok Normal_lunar_crater_-_J__Nasmyth__LCCN2001700463-dff54d86 (1920, 1550)
+ok Piaractus_brachypomus__Teffe__Brazil__4_October_1865_-cce4a51c (1920, 1799)
+ok Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi__by_-438145c8 (1920, 1139)
+ok Radiolaria__Challenger__Plate_063-2c3e0de6 (1920, 2400)
+ok Sargent_-_Study_of_Two_Bedouins__1905-6__1996_447-ec758453 (1920, 1596)
+ok Speke_and_Grant_at_Ripon_Falls__from_1892_book_The_Story_of_-5ff190e (1920, 2836)
+ok TIMBUKTU-EINZUG-49ac0d3c (1920, 1179)
+ok The_Malay_Archipelago__Fig__29___7402228922_-3b33c2a4 (1817, 3017)
+ok Thomas_Baines_c_1855_Aboriginal_Canoes-b0d40043 (1920, 1331)
+ok Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian-3cf6678 (1920, 1098)
+ok Through_the_dark_continent_-_or__The_sources_of_the_Nile_aro-ed37ae7e (1888, 1376)
+ok Trouvelot_-_Group_of_sun_spots_-_1875-f3ad0d2f (1920, 1498)
+ok Trouvelot_-_The_planet_Saturn_-_1874-27aa5010 (1920, 1502)
+ok Wallace-line1-d82c8355 (1920, 1208)
+ok Wild_animals_I_Have_Known_-_Lobo_and_Blanca-dab9103a (1920, 1488)
+ok Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project-723b5f85 (1920, 1201)
+ok Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art-b6f6d979 (1920, 1155)
+ok YCBA_London_a_Pilgrimage_06-c916e07 (1920, 1571)
+ok Yoshida_Komagatake-3c360ebd (1920, 1242)
+ok Zanjueelah__the_boatman_of_the_rapids__The_Victoria_Falls__Z-c9c13710 (1920, 1357)
+novas: 46 prontas: 2399 erros: 2
