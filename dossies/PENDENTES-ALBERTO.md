@@ -169,6 +169,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 149 | Média | 28/12 01h25 | Lives sem arte: 46 de 124. Usar nelas a capa que o próprio vídeo já tem no Instagram da WAS (foto ou quadro da conversa)? Ou esperar as artes originais de quem as fazia | Sim, não ou esperar |
 | 150 | Baixa | 28/12 01h25 | Nome: "Gean" (página e Conselho) ou "Jean" Ouriques (arte de 9/7/2020 e perfil dele no Instagram)? | Gean ou Jean |
 | 151 | Média | 28/12 08h08 | Ordem dos idiomas: a página de espera já está em inglês, português, espanhol, francês. Mesma ordem no menu do portal, nos textos e nas mensagens (que hoje seguem inglês, francês, espanhol, português)? | Sim ou não |
+| 152 | Média | 28/12 11h30 | Matéria "Conservar não é preservar: seis palavras que a gente confunde" (natureza, história natural, ecologia, conservação, preservação, sustentabilidade): pauta entregue | Dizer se gostou da pauta e do título |
+| 153 | Média | 28/12 11h40 | Perfil do Silvio Martins: data de nascimento completa ou só o ano; perguntas para ele virão da outra conta | Perguntar ao Silvio |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
