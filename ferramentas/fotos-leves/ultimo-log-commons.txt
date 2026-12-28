@@ -1,9 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2244 erros: 0
-lista: 649; faltam: 3
-ok Commissao_de_cartographia_junto_do_ministerio_de_marinha_e_u-a17fb396 (1920, 1182)
+novas: 0 prontas: 2245 erros: 0
+lista: 650; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Fritz_M_ller_1891-2f543de2 (1408, 2008)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 1 prontas: 2245 erros: 2
+novas: 1 prontas: 2246 erros: 2
