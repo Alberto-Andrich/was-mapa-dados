@@ -1,29 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2332 erros: 0
-lista: 715; faltam: 23
-ok _South_Wind__Clear_Sky__by_Hokusai__Honolulu_Museum_of_Art-dce13697 (1920, 1318)
-ok 431_American_Flamingo-1b68c677 (1920, 2749)
-ok Awa_no_Naruto-___________-The_Whirlpools_of_Awa_MET_DP146864-2cd80d84 (1920, 954)
-ok Baines_Falls_by_Sunrise_col_print-fb0bfce0 (1920, 1363)
-ok Caboclo_by_Jean-Baptiste_Debret_1834-2588988d (1920, 1317)
-ok Catherwood_s_views_of_ancient_monuments_in_Central_America__-de338ef5 (1920, 1328)
-ok David_Roberts_-_El_Deir_Petra_-_1927_141_-_Cleveland_Museum_-5ef4389a (1920, 1350)
+novas: 0 prontas: 2351 erros: 0
+lista: 716; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok For_t_Vi_rge_Pr_s_Manqueritipa_dans_la_province_de_Rio_de_Ja-85a54f11 (1920, 1278)
-ok G_ographie_des_plantes__quinoxiales_-_tableau_physique_des_A-e0a6085b (1920, 1341)
-ok Hercule_Florence___Langsdorff___1827_-c7ad73d2 (1920, 2156)
-ok MN561_A_New_Pitcher_Plant_from_the_Limestone_Mountains_of_Sa-be6ee3c8 (1920, 2706)
+ok Maresias_1-3ffee54b (1920, 1081)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Metamorphosis_insectorum_Surinamensium_-_KW_1792_A_19_-_plaa-f8b4c05c (1920, 2821)
-ok P__de_Te_Puta_o_te_Paretauhinu_sobre_o_arco_natural_de_Mercu-f2ee8103 (1920, 1299)
-ok Tableau_31_Indians_hunting_the_bison_by_Karl_Bodmer-a38fc2d3 (1920, 1450)
-ok The_Ascent_of_the_Matterhorn_-_A_Cannonade_on_the_Matterhorn-219dda91 (1585, 2395)
-ok The_rhododendrons_of_Sikkim-Himalaya__Tab__I___8221577520_-3aa3cb43 (1920, 2755)
-ok TheBeagleLaidAshore-29cbd7e1 (1920, 1252)
-ok Thomas_Ender_Campo_de_Santana-b0390715 (1920, 1261)
-ok Trouvelot_-_Total_eclipse_of_the_sun_-_1878-22f18b77 (1920, 1495)
-ok Vila_de_Barcelos__Rio_Negro-ea3a014b (1920, 475)
-ok Voyage_de_d_couvertes_aux_terres_australes__Pl__XXIX___79797-78f8b9dd (1920, 2755)
-novas: 21 prontas: 2351 erros: 2
+novas: 1 prontas: 2352 erros: 2
