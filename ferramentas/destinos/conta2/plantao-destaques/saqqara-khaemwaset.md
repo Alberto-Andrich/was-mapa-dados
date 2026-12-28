@@ -284,7 +284,7 @@ Nota curta: **Saqqarah : trois sarcophages liés à la famille de Ramsès II** L
 
 ---
 
-Última checagem: 2026-12-24T18:48:00-03:00. 24/12/2026, 18h48: sem notícia da abertura dos sarcófagos. Próximas buscas: 28 e 30/12.
+Última checagem: 2026-12-28T09:30:00-03:00. 28/12/2026, 9h30: buscas em inglês e árabe. Sem notícia da abertura dos sarcófagos, de restos humanos dentro deles, de estudo publicado ou de visita ao poço. O texto continua certo. A abertura estava prevista para esta semana (Ibrahem Badr, Scientific American, 22/12). Um site italiano (Fanpage, citado por outro) diz que o terceiro sarcófago é de granodiorito e continua fechado; não confirmado. A página no ar tem a versão da Conta 1 sobre o sarcófago sob a rampa, mais nova que esta. Próxima busca: 30/12.
 
 Coordenadas: 29.8713, 31.2164. Ponto da necrópole, na Pirâmide de Degraus de Djoser. NÃO é o do poço, que está fechado.
 
