@@ -82,9 +82,15 @@ CERTO: a frase bate. MUDAR: a frase não batia ou dizia mais do que a página; j
 | [Servicio Meteorológico Nacional](<https://www.smn.gob.ar/>) | O site recusou. | sem cópia | NÃO CONSEGUI ABRIR |
 | [Senamhi Perú](<https://www.gob.pe/senamhi>) | O site recusou. | sem cópia | NÃO CONSEGUI ABRIR |
 
+## Segunda leitura (28/12/2026, noite)
+
+Textos relidos nas 4 línguas (`segunda_leitura.py`). Reabertos nesta leitura: Animais Peçonhentos, Snakebite envenoming, Rip Current Safety, Severe Weather Information Centre, Travel in Svalbard, Heat exhaustion and heatstroke, Cold water shock e Leave No Trace (en, pt já conferido, es e fr). O que mudou por causa da fonte: Animais Peçonhentos agora manda ao pronto-socorro e dá os telefones 192 e 193, como a página; Snakebite envenoming diz para levar a pessoa logo a um serviço de saúde; os vulcões do Chile não citam mais a Conaf; a frase das baleias só fala da mudança de agosto de 2026.
+
+A página de parques da Conaf (Chile) saiu até alguém confirmar: abriu com a lista vazia e as áreas protegidas estão mudando de órgão.
+
 ## Baleias
 
-O texto da Portaria Conjunta Ibama/ICMBio 4, de 7 de agosto de 2026, não foi lido: o Diário Oficial não permite leitura automática e a página de legislação do ICMBio (cópia de 01/12/2026) ainda mostra a regra de 1996. A lista de leis de fauna da Secretaria de Meio Ambiente de Mato Grosso, aberta hoje, confirma que a portaria existe e diz que foi alterada pela Portaria Conjunta 6, de 17 de setembro de 2026: <https://www.sema.mt.gov.br/site/phocadownload/Fauna_RecursosPesqueiros/FAUNA%20e%20PESCA%20-%20Legislacao%20Federal.pdf>. Por isso a página não dá distância nenhuma.
+O texto da Portaria Conjunta Ibama/ICMBio 4, de 7 de agosto de 2026, não foi lido: o Diário Oficial não permite leitura automática e a página de legislação do ICMBio (cópia de 01/12/2026) ainda mostra a regra de 1996. A lista de leis de fauna da Secretaria de Meio Ambiente de Mato Grosso, aberta hoje, confirma que a portaria existe e diz que foi alterada pela Portaria Conjunta 6, de 17 de setembro de 2026: <https://www.sema.mt.gov.br/site/phocadownload/Fauna_RecursosPesqueiros/FAUNA%20e%20PESCA%20-%20Legislacao%20Federal.pdf>. Uma segunda fonte, o Atlas Público, também noticia a portaria de agosto e a troca da regra de 1996: <https://atlaspublico.com.br/noticias/ibama-e-icmbio-editam-nova-regra-para-observacao-de-78988>. Por isso a página não dá distância nenhuma.
 
 ## Aurora
 
@@ -92,4 +98,4 @@ O endereço antigo, <https://www.swpc.noaa.gov/products/aurora-30-minute-forecas
 
 ## O que não foi reaberto hoje por mim
 
-Os outros links da página (tempo, parques, mapas, céu, plantas) ficaram com a leitura da rodada anterior, do mesmo dia. São 66 dos 119.
+Os outros links da página (tempo, parques, mapas, céu, plantas) ficaram com a leitura da rodada anterior, do mesmo dia. São 65 dos 118.

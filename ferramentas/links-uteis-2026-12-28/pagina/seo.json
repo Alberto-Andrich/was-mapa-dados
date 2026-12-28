@@ -2,18 +2,18 @@
  "en": {
   "endereco": "/en/useful-links",
   "h1": "Useful links",
-  "abertura": "119 links to official and well respected sites, to check before and during a trip. Choose how you want to search.",
+  "abertura": "118 links to official and highly respected sites, to check before and during a trip. Choose how you want to search.",
   "titulo": "Useful links for travel and adventure | WAS",
   "titulo_letras": 43,
-  "descricao": "Official links for before and during your trip: travel advice, vaccines, weather, sea, rescue and low impact, sorted in 6 ways.",
-  "descricao_letras": 127,
+  "descricao": "Official links for before and during your trip: travel advice, vaccines, weather, sea, rescue and respect for nature, sorted in 6 ways.",
+  "descricao_letras": 135,
   "dados_estruturados": {
    "@context": "https://schema.org",
    "@type": "CollectionPage",
    "@id": "https://www.worldadventuresociety.org/en/useful-links#webpage",
    "url": "https://www.worldadventuresociety.org/en/useful-links",
    "name": "Useful links",
-   "description": "Official links for before and during your trip: travel advice, vaccines, weather, sea, rescue and low impact, sorted in 6 ways.",
+   "description": "Official links for before and during your trip: travel advice, vaccines, weather, sea, rescue and respect for nature, sorted in 6 ways.",
    "inLanguage": "en",
    "lastReviewed": "2026-12-28",
    "publisher": {
@@ -196,7 +196,7 @@
       "@type": "ListItem",
       "position": 26,
       "name": "Leave No Trace: 7 Principles",
-      "url": "https://lnt.org/pt/why/7-principles/"
+      "url": "https://lnt.org/why/7-principles/"
      },
      {
       "@type": "ListItem",
@@ -247,7 +247,7 @@
  "pt": {
   "endereco": "/useful-links",
   "h1": "Links úteis",
-  "abertura": "119 links de sites oficiais e de grande reputação, para consultar antes e durante a viagem. Escolha o seu jeito de procurar.",
+  "abertura": "118 links de sites oficiais e de grande reputação, para consultar antes e durante a viagem. Escolha o seu jeito de procurar.",
   "titulo": "Links úteis para viagem e aventura | WAS",
   "titulo_letras": 40,
   "descricao": "Links oficiais para antes e durante a viagem: avisos, vacinas, tempo, mar, resgate e mínimo impacto, com 6 jeitos de procurar.",
@@ -492,18 +492,18 @@
  "es": {
   "endereco": "/es/useful-links",
   "h1": "Enlaces útiles",
-  "abertura": "119 enlaces de sitios oficiales y de gran reputación, para consultar antes y durante el viaje. Elige tu manera de buscar.",
-  "titulo": "Enlaces útiles para viaje y aventura | WAS",
-  "titulo_letras": 42,
-  "descricao": "Enlaces oficiales para antes y durante el viaje: avisos, vacunas, tiempo, mar, rescate y mínimo impacto, con 6 maneras de buscar.",
-  "descricao_letras": 129,
+  "abertura": "118 enlaces de sitios oficiales y de gran reputación, para consultar antes y durante el viaje. Elige cómo quieres buscar.",
+  "titulo": "Enlaces útiles para viajes y aventura | WAS",
+  "titulo_letras": 43,
+  "descricao": "Enlaces oficiales para antes y durante el viaje: avisos, vacunas, tiempo, mar, rescate y mínimo impacto, con 6 formas de buscar.",
+  "descricao_letras": 128,
   "dados_estruturados": {
    "@context": "https://schema.org",
    "@type": "CollectionPage",
    "@id": "https://www.worldadventuresociety.org/es/useful-links#webpage",
    "url": "https://www.worldadventuresociety.org/es/useful-links",
    "name": "Enlaces útiles",
-   "description": "Enlaces oficiales para antes y durante el viaje: avisos, vacunas, tiempo, mar, rescate y mínimo impacto, con 6 maneras de buscar.",
+   "description": "Enlaces oficiales para antes y durante el viaje: avisos, vacunas, tiempo, mar, rescate y mínimo impacto, con 6 formas de buscar.",
    "inLanguage": "es",
    "lastReviewed": "2026-12-28",
    "publisher": {
@@ -686,7 +686,7 @@
       "@type": "ListItem",
       "position": 26,
       "name": "Leave No Trace: 7 Principles",
-      "url": "https://lnt.org/pt/why/7-principles/"
+      "url": "https://lnt.org/es/why/7-principles/"
      },
      {
       "@type": "ListItem",
@@ -737,18 +737,18 @@
  "fr": {
   "endereco": "/fr/useful-links",
   "h1": "Liens utiles",
-  "abertura": "119 liens vers des sites officiels ou très réputés, à consulter avant et pendant le voyage. Choisissez votre façon de chercher.",
+  "abertura": "118 liens vers des sites officiels ou très réputés, à consulter avant et pendant le voyage. Choisissez votre façon de chercher.",
   "titulo": "Liens utiles pour le voyage et l’aventure | WAS",
   "titulo_letras": 47,
-  "descricao": "Liens officiels avant et pendant le voyage : conseils, vaccins, météo, mer, secours et impact minimal, avec 6 façons de chercher.",
-  "descricao_letras": 129,
+  "descricao": "Liens officiels à consulter avant et pendant le voyage : conseils, vaccins, météo, mer, secours et respect de la nature, triés de 6 façons.",
+  "descricao_letras": 139,
   "dados_estruturados": {
    "@context": "https://schema.org",
    "@type": "CollectionPage",
    "@id": "https://www.worldadventuresociety.org/fr/useful-links#webpage",
    "url": "https://www.worldadventuresociety.org/fr/useful-links",
    "name": "Liens utiles",
-   "description": "Liens officiels avant et pendant le voyage : conseils, vaccins, météo, mer, secours et impact minimal, avec 6 façons de chercher.",
+   "description": "Liens officiels à consulter avant et pendant le voyage : conseils, vaccins, météo, mer, secours et respect de la nature, triés de 6 façons.",
    "inLanguage": "fr",
    "lastReviewed": "2026-12-28",
    "publisher": {
@@ -931,7 +931,7 @@
       "@type": "ListItem",
       "position": 26,
       "name": "Leave No Trace: 7 Principles",
-      "url": "https://lnt.org/pt/why/7-principles/"
+      "url": "https://lnt.org/fr/why/7-principles/"
      },
      {
       "@type": "ListItem",
