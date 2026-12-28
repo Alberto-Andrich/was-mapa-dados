@@ -1,47 +1,9 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2205 erros: 0
-lista: 648; faltam: 41
-ok Alexandre_de_Serpa_Pinto_with_the_survivors_of_his_expeditio-e33e5b58 (1362, 2000)
-ok Burian_urn__AD_1000-1250__Marajoara_culture_-_AMNH_-_DSC0617-c215e79c (1920, 2560)
-ok CH-NB_-_Grafiken_Orts-_und_Landschaftsansichten_-_GS-GRAF-AN-53a4b88e (1920, 1419)
-ok Cais_de_madeira_engalanado_para_a_recep__o_a_Capelo_e_Ivens_-b7148f89 (1920, 1440)
-ok Carlos_Chagas-61ff7192 (659, 772)
-ok Carlos_chagas_e_albert_einstein-6294a2e7 (364, 300)
-ok Carmontelle__Monsieur_de_la_Condamine__1760__d_tail_-7dbb3512 (400, 446)
-ok Comissao-Geologica-do-Imperio-Album2-Foto082-Getty__cropped_-b031c6b (1647, 1256)
-ok Cultura_Marajoara_-_Urna_funer_ria_MN_01-8d536da0 (1739, 2116)
+novas: 0 prontas: 2244 erros: 0
+lista: 649; faltam: 3
+ok Commissao_de_cartographia_junto_do_ministerio_de_marinha_e_u-a17fb396 (1920, 1182)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dr__Fritz_M_ller_1892-db0b1c06 (700, 900)
-ok Dry_Falls__near_Coulee_City__Washington_-_NARA_-_294037-abc34897 (1920, 1352)
-ok Elisha_Kane-75ca6712 (560, 741)
-ok FMIB_46550_Abandoning_the_Jeannette-3eb3dbf (1147, 732)
-ok Great_Zimbabwe__Donjon_-ef88a8d1 (1800, 2700)
-ok Hermenegildo_Carlos_de_Brito_Capello_-_A__Fillon_-_btv1b8453-22d3d9cb (1920, 2838)
-ok Hokule_aSailing2009-bc163f3c (955, 716)
-ok Hokulea_deck_and_sleeping_area-ebc8825d (1920, 1283)
-ok Hooker_Frank_Stone-b5a66771 (512, 606)
-ok Image_from_page_74_of__Mount_Everest__the_reconnaissance__19-66568634 (1374, 2126)
-ok Isaac_Hayes_Church_Peak-56d9b34e (944, 591)
-ok Isaac_Israel_Hayes3-fb27105a (1920, 2578)
-ok Joseph_Dalton_Hooker_by_William_Kilburn_c1852-9461d43d (328, 454)
-ok Le_major_Serpa_Pinto__PA04981-61c68754 (1657, 1738)
-ok Life_in_the_brig-c0e262f (1200, 887)
-ok Mapa_la_Condamine-e1043eee (1920, 966)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Max_Uhle-c9dfd69 (835, 982)
-ok Monte_Alegre-f322180c (1920, 1440)
-ok Mountain_Range_in_Northern_Sikkim-6efee60d (1886, 805)
-ok North_face-268aa4a7 (1400, 922)
-ok PSM_V13_D140_Charles_Frederic_Hartt-f2be8f93 (1861, 2257)
-ok Pachacamac_Templo_del_Sol_2-630ac080 (1920, 1440)
-ok Parque_Nacional_da_Serra_do_Itaja_-7be7e281 (1920, 1285)
-ok Peter_Habeler-31ca68aa (1024, 752)
-ok Pierre-Louis_Moreau_de_Maupertuis__Levrac-Tourni_res_-9054879f (1283, 1764)
-ok Portrait_of_George_Washington_De_Long-de1c9ebd (1548, 1785)
-ok Rio_Arari-7ac510f4 (1920, 1080)
-ok Roberto_Ivens__SGL_-c0e1ee1f (1504, 2120)
-ok Stanley__Serpa_Pinto__Roberto_Ivens___Brito_Capello_-_btv1b1-e5c6ab6a (1920, 1391)
-ok View_showing_the_successive_lava_flows_making_up_the_escarpm-6f93ed6 (1920, 1377)
-novas: 39 prontas: 2244 erros: 2
+novas: 1 prontas: 2245 erros: 2
