@@ -263,6 +263,26 @@ export async function semCartoes(r, url) {
   } catch (e) { return r; }
 }
 
+// 28/12/2026, 16h12, pedido do Alberto: Flávio Leão é explorador da WAS, mas o perfil dele mora na coleção dos Grandes exploradores (/explorers/). O cartão entra aqui, na ordem do alfabeto. Mais alguém: outra linha. Desfazer: esvaziar a lista.
+const CARTOES_A_MAIS = [['Flávio Leão', '/explorers/flavio-leao', 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b13f1a925a2f752e609a1c3_6b13f023d289021ffbb566a5_flavio-leao-retrato-960.webp']];
+const PG_EXPLORADORES = /^(?:\/(en|es|fr))?\/world\/explorers-and-adventurers\/?$/;
+export const comCartoes = (t, lingua) => {
+  for (const [nome, end, foto] of CARTOES_A_MAIS) {
+    const chave = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), itens = [...t.matchAll(/<div role="listitem" class="pg-avex-item w-dyn-item">[\s\S]*?class="pg-avex-avexdiv-nome">([^<]*)<\/div><\/a><\/div>/g)];
+    if (!itens.length || t.includes('href="' + lingua + end + '"')) continue;
+    const cartao = '<div role="listitem" class="pg-avex-item w-dyn-item"><a href="' + lingua + end + '" class="pg-avex-link w-inline-block"><div style="background-image:url(&quot;' + foto + '&quot;)" class="pg-avex-img"></div><div class="pg-avex-avexdiv-nome">' + nome + '</div></a></div>';
+    const antes = itens.find(m => chave(m[1]) > chave(nome)), u = itens[itens.length - 1], onde = antes ? antes.index : u.index + u[0].length;
+    t = t.slice(0, onde) + cartao + t.slice(onde);
+  }
+  return t;
+};
+export async function maisCartoes(r, url) {
+  const m = url.pathname.match(PG_EXPLORADORES);
+  if (!m || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
+  const copia = r.clone();
+  try { const h = new Headers(r.headers); h.delete('content-length'); h.delete('content-encoding'); return new Response(comCartoes(await r.text(), m[1] ? '/' + m[1] : ''), { status: r.status, headers: h }); } catch (e) { return copia; }
+}
+
 // 26/12/2026: retratos novos servidos pelo Worker no lugar da foto do CMS (nada novo no CDN do Webflow). Chave: id do arquivo no campo "foto" do aventureiro. Desfazer: apagar a linha.
 const RETRATOS = { '6b0958f0403e40f0086938cc': 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/lp-retrato' }; // Leonardo Papini
 const poeRetrato = (e, atr, t) => { const v = e.getAttribute(atr) || ''; for (const id in RETRATOS) if (v.includes(id)) { e.setAttribute(atr, v.replace(new RegExp('https?://[^\\s"\')&]*' + id + '[^\\s"\')&]*', 'g'), RETRATOS[id] + t)); return true; } return false; };
@@ -464,7 +484,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = 
     const d = entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
     let veio; try { veio = await pagina(req, url, ctx); } catch (e) {}
     if (!veio || veio.status >= 500 || veio.status === 429) return espera(req, url, false, agora); // sem resposta boa e sem cópia guardada
-    return soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(veio, url), url), url, false, rss), p), p), req, url);
+    return soDele(marcaFicha(marcaGuia(completa(await maisCartoes(await semCartoes(await umH1(veio, url), url), url), url, false, rss), p), p), req, url);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -478,7 +498,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = 
     const feed = rss && rede(() => rss.responde(req, url, escondida, true), null); if (feed) return feed; // ensaio do RSS
     const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
     const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país
-    const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true, rss), s = new Response(r.body, r);
+    const r = completa(await maisCartoes(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url), url, true, rss), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
     return s;
