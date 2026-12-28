@@ -1,10 +1,12 @@
-pt: 361 KB, 90.6 KB em gzip; título 44, descrição 130, abertura 108 palavras
-en: 359 KB, 88.9 KB em gzip; título 43, descrição 145, abertura 115 palavras
-es: 366 KB, 91.0 KB em gzip; título 45, descrição 141, abertura 111 palavras
-fr: 375 KB, 93.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
-196 obras na página
+pt: 439 KB, 109.7 KB em gzip; título 44, descrição 130, abertura 108 palavras
+en: 435 KB, 107.6 KB em gzip; título 43, descrição 145, abertura 115 palavras
+es: 444 KB, 110.3 KB em gzip; título 45, descrição 141, abertura 111 palavras
+fr: 455 KB, 112.7 KB em gzip; título 45, descrição 146, abertura 121 palavras
+242 obras na página
 
-com "fora": true: 7
+com "fora": true: 9
+  altamira-bisao
+  ventos-de-hildegarda
   guerreiro-benin
   tana-hodges
   matavai-hodges
@@ -17,26 +19,21 @@ repetidas: 0
 
 licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 0
 
-PROBLEMAS: 19
-  complemento cita contas-borneu, que não existe
-  complemento cita marfim-angokwazhuk, que não existe
-  complemento cita estandarte-de-ur, que não existe
+PROBLEMAS: 14
   complemento cita siapo-samoa, que não existe
-  complemento cita cometa-de-bayeux, que não existe
-  complemento cita liteira-chimu, que não existe
-  complemento cita codice-de-dresden, que não existe
-  complemento cita tampan-lampung, que não existe
-  complemento cita manta-dine, que não existe
-  complemento cita tunica-inca, que não existe
-  complemento cita masi-fiji, que não existe
-  complemento cita peixes-de-pompeia, que não existe
-  complemento cita manto-ainu, que não existe
-  complemento cita manto-paracas, que não existe
-  complemento cita rafia-kuba, que não existe
-  complemento cita quipu-inca, que não existe
-  complemento cita mosaico-do-nilo, que não existe
-  complemento cita kinzembe-kongo, que não existe
   complemento cita bolsa-tuaregue, que não existe
+  complemento cita tunica-inca, que não existe
+  complemento cita manto-paracas, que não existe
+  complemento cita marfim-angokwazhuk, que não existe
+  complemento cita contas-borneu, que não existe
+  complemento cita quipu-inca, que não existe
+  complemento cita masi-fiji, que não existe
+  complemento cita liteira-chimu, que não existe
+  complemento cita kinzembe-kongo, que não existe
+  complemento cita tampan-lampung, que não existe
+  complemento cita rafia-kuba, que não existe
+  complemento cita manta-dine, que não existe
+  complemento cita manto-ainu, que não existe
 
 sem imagem em v1/leves-h: 1
   lote 2: tenochtitlan-mendoza | CodexMendoza01.jpg

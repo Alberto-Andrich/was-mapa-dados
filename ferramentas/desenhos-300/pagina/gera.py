@@ -45,6 +45,12 @@ for o in todas:
     if ruins: erro.append(f'{i}: ' + ', '.join(ruins)); continue
     vistos.add(i); arqs.add(arq)
     if o['licenca'] not in P.LIC: lic.append(f'{i} ({o["licenca"]})'); continue
+    if o.get('recorte') and not o.get('chave_propria'):  # recorte [x,y,w,h] em fração da imagem 1600: grava um arquivo nosso, nunca a imagem inteira
+        o['chave_propria'] = 'desenho-' + o['id']; _b = os.path.join(R, 'v1/leves-h', chave(o['arquivo']) + '-1600.webp'); _d = os.path.join(R, 'v1/leves-h', o['chave_propria'])
+        if os.path.exists(_b) and not os.path.exists(_d + '-1600.webp'):
+            from PIL import Image as _I
+            _i = _I.open(_b).convert('RGB'); _x, _y, _w, _h = o['recorte']; _W, _H = _i.size
+            _c = _i.crop((round(_x*_W), round(_y*_H), round(min(1, _x+_w)*_W), round(min(1, _y+_h)*_H))); _c.save(_d + '-1600.webp', quality=84); _c.thumbnail((800, 800)); _c.save(_d + '-800.webp', quality=82)
     o['k'] = 'v1/leves-h/' + (o.get('chave_propria') or chave(o['arquivo'])); f8, f16 = (os.path.join(R, o['k'] + s) for s in ('-800.webp', '-1600.webp'))
     if os.path.exists(f8) and os.path.exists(f16):
         with Image.open(f16) as im: o['w'], o['h'] = im.size

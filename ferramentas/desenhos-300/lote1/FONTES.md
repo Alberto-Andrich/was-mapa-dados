@@ -32,6 +32,7 @@ Arquivos: nome, tamanho e licença lidos na base do Wikimedia Commons em 28/12/2
 
 ## cavalos-cosquer
 - Arquivo: Panneau des chevaux - Cosquer Méditerranée.jpg (CC BY-SA 4.0, 5184 x 3888, foto: Kleber Rossillon e Região Provence-Alpes-Côte d’Azur, fontes 3D do Ministério da Cultura)
+- https://www.iflscience.com/cosquer-cave-is-filled-with-paintings-but-the-only-entrance-is-deep-underwater-68285 : confirma o crédito e a licença CC BY-SA 4.0 do painel dos cavalos no Wikimedia Commons
 - https://www.culture.gouv.fr/actualites/Lascaux-Chauvet-Cosquer-comment-ces-decouvertes-ont-change-notre-regard-sur-la-prehistoire : 37 metros, descoberta, três mortes, praia a 12 km, réplica de 2022
 - https://calanques-parcnational.fr/fr/la-grotte-cosquer : cavalos e réplica
 - https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2022-05-31/63467-course-contre-la-montre-pour-sauver-la-grotte-cosquer-dans-les-calanques-de-marseille : datas de 33 mil a 18.500 anos
@@ -46,6 +47,7 @@ Arquivos: nome, tamanho e licença lidos na base do Wikimedia Commons em 28/12/2
 
 ## estandarte-de-ur
 - Arquivo: Standard of Ur - Peace.jpg (CC BY-SA 3.0, 4312 x 1975, foto: LeastCommonAncestor)
+- https://en.wikipedia.org/wiki/Standard_of_Ur : seis convidados sentados diante do rei (conferido também na imagem)
 - https://www.britishmuseum.org/collection/object/W_1928-1010-3 : data, materiais, tumba, as duas cenas e uso desconhecido
 
 ## leoes-de-assurbanipal
@@ -92,6 +94,7 @@ Arquivos: nome, tamanho e licença lidos na base do Wikimedia Commons em 28/12/2
 
 ## nubios-de-huy
 - Arquivo: Nubian Tribute Presented to King Tutankhamun, Tomb of Huy MET DT221112.jpg (CC0, 3811 x 2857)
+- https://metmuseum.org/art/collection/search/548571 : o Metropolitan marca a imagem da cópia como domínio público, uso livre (Open Access)
 - https://www.metmuseum.org/art/collection/search/548571 : título, copista, datas e número
 - https://isac.uchicago.edu/node/2812 : Universidade de Chicago: Hekanefer, roupas, tons de pele, mulher no carro, Huy governador
 

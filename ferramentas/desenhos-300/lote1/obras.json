@@ -68,7 +68,9 @@
   "fontes": [
    "https://whc.unesco.org/en/list/310",
    "https://en.wikipedia.org/wiki/Cave_of_Altamira"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Licença CC BY 4.0 não confirmada: a página do arquivo no Commons não abriu e a busca não trouxe prova. A imagem é boa e bate com o texto; volta assim que alguém confirmar."
  },
  {
   "id": "elandes-drakensberg",
@@ -490,6 +492,7 @@
   "aviso": "",
   "link": "",
   "fontes": [
+   "https://www.iflscience.com/cosquer-cave-is-filled-with-paintings-but-the-only-entrance-is-deep-underwater-68285",
    "https://www.culture.gouv.fr/actualites/Lascaux-Chauvet-Cosquer-comment-ces-decouvertes-ont-change-notre-regard-sur-la-prehistoire",
    "https://calanques-parcnational.fr/fr/la-grotte-cosquer",
    "https://figaronautisme.meteoconsult.fr/actus-nautisme-flash/2022-05-31/63467-course-contre-la-montre-pour-sauver-la-grotte-cosquer-dans-les-calanques-de-marseille"
@@ -532,10 +535,10 @@
    "fr": "L’équipage de Tanum"
   },
   "legenda": {
-   "pt": "Um barco grande leva gente sentada em fila, e um menor segue embaixo com três pessoas. As figuras foram cavadas no granito há cerca de 3 mil anos. A cor vermelha é nova: durante décadas pintaram os desenhos para serem vistos, e hoje só alguns recebem tinta. A região tem mais de 1.500 lugares com gravuras.",
-   "en": "A large boat carries people seated in a row, and a smaller one follows below with three on board. The figures were carved into granite some 3,000 years ago. The red is new: for decades the carvings were painted so they could be seen, and today only a few are. The region has over 1,500 known carving sites.",
-   "es": "Un barco grande lleva gente sentada en fila, y uno menor lo sigue debajo con tres personas. Las figuras se tallaron en el granito hace unos 3000 años. El rojo es nuevo: durante décadas se pintaron para que se vieran, y hoy solo algunas reciben pintura. En la región hay más de 1500 lugares con grabados.",
-   "fr": "Un grand bateau porte des gens assis en file, et un plus petit suit au-dessous avec trois passagers. Les figures furent taillées dans le granit il y a environ 3 000 ans. Le rouge est récent : on les a longtemps peintes pour les rendre visibles. La région compte plus de 1 500 sites gravés."
+   "pt": "Dois barcos grandes, um colado no outro, levam gente em fila, e um menor segue embaixo com três pessoas. As figuras foram cavadas no granito há cerca de 3 mil anos. A cor vermelha é nova: durante décadas pintaram os desenhos para serem vistos, e hoje só alguns recebem tinta. A região tem mais de 1.500 lugares com gravuras.",
+   "en": "Two large boats, one above the other, carry people in a row, and a smaller one follows with three on board. The figures were carved into granite some 3,000 years ago. The red is new: for decades the carvings were painted so they could be seen, and today only a few are. The region has over 1,500 known carving sites.",
+   "es": "Dos barcos grandes, uno pegado al otro, llevan gente en fila, y uno menor los sigue debajo con tres personas. Las figuras se tallaron en el granito hace unos 3000 años. El rojo es nuevo: durante décadas se pintaron para que se vieran, y hoy solo algunas reciben pintura. En la región hay más de 1500 lugares con grabados.",
+   "fr": "Deux grands bateaux, l’un juste au-dessus de l’autre, portent des gens en file, et un plus petit suit au-dessous avec trois passagers. Les figures furent taillées dans le granit il y a environ 3 000 ans. Le rouge est récent : on les a longtemps peintes pour les rendre visibles. La région compte plus de 1 500 sites gravés."
   },
   "importa": {
    "pt": "Muito antes dos vikings, a gente do norte já se via como gente de barco. A madeira daqueles cascos quase toda se perdeu; na pedra, eles seguem navegando com tripulação e tudo.",
@@ -544,10 +547,10 @@
    "fr": "Bien avant les Vikings, les gens du Nord se voyaient déjà comme un peuple de bateaux. Le bois de ces coques a presque entièrement disparu ; sur la pierre, elles naviguent encore, équipage compris."
   },
   "alt": {
-   "pt": "Dois barcos com tripulantes, pintados de vermelho sobre granito cinza",
-   "en": "Two boats with their crews, painted red on grey granite",
-   "es": "Dos barcos con tripulantes, pintados de rojo sobre granito gris",
-   "fr": "Deux bateaux avec leur équipage, peints en rouge sur du granit gris"
+   "pt": "Dois barcos grandes sobrepostos e um pequeno embaixo, com tripulantes, em vermelho sobre granito cinza",
+   "en": "Two large overlapping boats and a small one below, with their crews, in red on grey granite",
+   "es": "Dos barcos grandes superpuestos y uno pequeño debajo, con tripulantes, en rojo sobre granito gris",
+   "fr": "Deux grands bateaux superposés et un petit au-dessous, avec leur équipage, en rouge sur du granit gris"
   },
   "foto": "Boberger",
   "ano": -1000,
@@ -672,10 +675,10 @@
    "fr": "La fête des Sumériens"
   },
   "legenda": {
-   "pt": "Conchas, calcário vermelho e lápis-lazúli, a pedra azul, formam as figuras deste mosaico. No alto, sete convidados bebem com o rei enquanto alguém toca lira. Embaixo, gente traz bois, cabras, peixes e fardos. A caixa saiu de uma tumba escavada por Leonard Woolley. Do outro lado há uma cena de guerra. Ninguém sabe para que ela servia.",
-   "en": "Shell, red limestone and lapis lazuli, the blue stone, make up this mosaic. At the top, seven guests drink with the king while someone plays a lyre. Below, people bring oxen, goats, fish and bundles. The box came from a tomb excavated by Leonard Woolley. The other side shows a war. Nobody knows what it was for.",
-   "es": "Conchas, caliza roja y lapislázuli, la piedra azul, forman este mosaico. Arriba, siete invitados beben con el rey mientras alguien toca la lira. Abajo, la gente trae bueyes, cabras, peces y fardos. La caja salió de una tumba excavada por Leonard Woolley. En el otro lado hay una guerra. Nadie sabe para qué servía.",
-   "fr": "Coquillage, calcaire rouge et lapis-lazuli, la pierre bleue, composent cette mosaïque. En haut, sept convives boivent avec le roi au son d’une lyre. En bas, on apporte bœufs, chèvres, poissons et ballots. La boîte vient d’une tombe fouillée par Leonard Woolley. L’autre face montre une guerre. Nul ne sait à quoi elle servait."
+   "pt": "Conchas, calcário vermelho e lápis-lazúli, a pedra azul, formam as figuras deste mosaico. No alto, seis convidados bebem com o rei enquanto alguém toca lira. Embaixo, gente traz bois, cabras, peixes e fardos. A caixa saiu de uma tumba escavada por Leonard Woolley. Do outro lado há uma cena de guerra. Ninguém sabe para que ela servia.",
+   "en": "Shell, red limestone and lapis lazuli, the blue stone, make up this mosaic. At the top, six guests drink with the king while someone plays a lyre. Below, people bring oxen, goats, fish and bundles. The box came from a tomb excavated by Leonard Woolley. The other side shows a war. Nobody knows what it was for.",
+   "es": "Conchas, caliza roja y lapislázuli, la piedra azul, forman este mosaico. Arriba, seis invitados beben con el rey mientras alguien toca la lira. Abajo, la gente trae bueyes, cabras, peces y fardos. La caja salió de una tumba excavada por Leonard Woolley. En el otro lado hay una guerra. Nadie sabe para qué servía.",
+   "fr": "Coquillage, calcaire rouge et lapis-lazuli, la pierre bleue, composent cette mosaïque. En haut, six convives boivent avec le roi au son d’une lyre. En bas, on apporte bœufs, chèvres, poissons et ballots. La boîte vient d’une tombe fouillée par Leonard Woolley. L’autre face montre une guerre. Nul ne sait à quoi elle servait."
   },
   "importa": {
    "pt": "É um retrato raro de uma das primeiras cidades, feito por quem vivia nela. Mostra roupa, música, rebanhos e quem mandava em quem, há mais de 4 mil anos.",
@@ -702,6 +705,7 @@
   "aviso": "",
   "link": "",
   "fontes": [
+   "https://en.wikipedia.org/wiki/Standard_of_Ur",
    "https://www.britishmuseum.org/collection/object/W_1928-1010-3"
   ]
  },
@@ -769,7 +773,12 @@
   "artista": "anonimo",
   "povo": "assirio",
   "licenca": "CC BY-SA 4.0",
-  "aviso": "",
+  "aviso": {
+   "pt": "Cena de caça com animais feridos",
+   "en": "Hunting scene with wounded animals",
+   "es": "Escena de caza con animales heridos",
+   "fr": "Scène de chasse avec des animaux blessés"
+  },
   "link": "",
   "fontes": [
    "https://www.britishmuseum.org/blog/introducing-assyrians",
@@ -845,6 +854,12 @@
   "fontes": [
    "https://www.britishmuseum.org/collection/object/W_1882-0714-509",
    "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World"
+  ],
+  "recorte": [
+   0.12,
+   0,
+   0.62,
+   1
   ]
  },
  {
@@ -917,6 +932,12 @@
    "https://ancmed.ulb.be/details.php?row=22",
    "https://library.biblicalarchaeology.org/images/bsba210103300ljpg/",
    "https://artsandculture.google.com/asset/bronze-band-from-the-gates-of-the-palace-of-shalmaneser-iii/WgHjfxwHblxlNg"
+  ],
+  "recorte": [
+   0,
+   0.055,
+   1,
+   0.945
   ]
  },
  {
@@ -1133,6 +1154,12 @@
    "https://collezioni.museoegizio.it/en-GB/material/Cat_1899",
    "https://archaeology.org/issues/may-june-2019/collection/maps-egypt-new-kingdom-goldmine-papyrus/mapping-the-past/",
    "https://www.nationalgeographic.com/history/article/gold-mining-egypt-turin-papyrus-map-archaeology"
+  ],
+  "recorte": [
+   0.018,
+   0.045,
+   0.966,
+   0.925
   ]
  },
  {
@@ -1273,6 +1300,12 @@
   "link": "",
   "fontes": [
    "https://collections.louvre.fr/en/ark:/53355/cl010028871"
+  ],
+  "recorte": [
+   0.005,
+   0.01,
+   0.93,
+   0.98
   ]
  },
  {
@@ -1324,10 +1357,10 @@
    "fr": "La scène réunit des Nubiens aux vêtements, coiffures et teints variés, et donne le nom de l’un d’eux. Le peintre servait l’Égypte, qui dominait la Nubie : la fête ne raconte donc qu’un côté."
   },
   "alt": {
-   "pt": "Pintura em três fileiras com homens e mulheres núbios, bois malhados, um carro e pilhas de ouro",
-   "en": "Painting in three rows with Nubian men and women, spotted oxen, a cart and heaps of gold",
-   "es": "Pintura en tres filas con hombres y mujeres nubios, bueyes manchados, un carro y montones de oro",
-   "fr": "Peinture en trois rangées avec des Nubiens et Nubiennes, des bœufs tachetés, un char et des tas d’or"
+   "pt": "Pintura em fileiras com núbios de trajes variados, bois malhados, uma girafa, uma dama num carro e pilhas de anéis de ouro",
+   "en": "Painting in rows with Nubians in varied dress, spotted oxen, a giraffe, a lady in a cart and piles of gold rings",
+   "es": "Pintura en filas con nubios de trajes variados, bueyes manchados, una jirafa, una dama en un carro y montones de anillos de oro",
+   "fr": "Peinture en rangées avec des Nubiens aux tenues variées, des bœufs tachetés, une girafe, une dame dans un char et des tas d’anneaux d’or"
   },
   "foto": "",
   "ano": -1330,
@@ -1347,9 +1380,17 @@
   },
   "link": "",
   "fontes": [
+   "https://metmuseum.org/art/collection/search/548571",
    "https://www.metmuseum.org/art/collection/search/548571",
    "https://isac.uchicago.edu/node/2812"
-  ]
+  ],
+  "recorte": [
+   0.13,
+   0.02,
+   0.87,
+   0.96
+  ],
+  "recorte_obrigatorio": "Na ponta esquerda há duas crianças nuas, bem pequenas. Só pode entrar com o recorte."
  },
  {
   "id": "salto-do-touro",
@@ -1420,6 +1461,12 @@
   "fontes": [
    "https://olympicgames.culture.gov.gr/en/aparxes/toixografia_twn_tavrokathapsion.html",
    "https://en.wikipedia.org/wiki/Bull-Leaping_Fresco"
+  ],
+  "recorte": [
+   0.06,
+   0.1,
+   0.88,
+   0.795
   ]
  },
  {
@@ -2064,6 +2111,12 @@
    "https://ox.ac.uk/node/514019",
    "https://www.medievalists.net/2010/07/garima-gospels-found-to-be-oldest-surviving-christian-illustrated-manuscripts/",
    "https://en.wikipedia.org/wiki/Garima_Gospels"
+  ],
+  "recorte": [
+   0,
+   0,
+   0.99,
+   0.955
   ]
  },
  {
@@ -2208,6 +2261,12 @@
    "https://www.tcd.ie/library/research-collections/book-of-kells.php",
    "https://artsandculture.google.com/asset/the-book-of-kells-f-5v/SwFIvxXDBcUgaQ",
    "https://en.wikipedia.org/wiki/Book_of_Kells"
+  ],
+  "recorte": [
+   0.022,
+   0.025,
+   0.955,
+   0.965
   ]
  },
  {
@@ -2405,10 +2464,10 @@
    "fr": "Pendant des siècles, l’histoire naturelle d’Europe fut copiée de livre en livre, sans que personne n’aille vérifier. Ce dragon aide à comprendre pourquoi les voyages d’observation ont tout changé."
   },
   "alt": {
-   "pt": "Página de manuscrito com um elefante cinzento na água diante de um dragão verde alado",
-   "en": "Manuscript page with a grey elephant in water facing a winged green dragon",
-   "es": "Página de manuscrito con un elefante gris en el agua frente a un dragón verde alado",
-   "fr": "Page de manuscrit avec un éléphant gris dans l’eau face à un dragon vert ailé"
+   "pt": "Detalhe de página de manuscrito com um elefante cinzento na água diante de um dragão verde alado que cospe fogo",
+   "en": "Detail of a manuscript page with a grey elephant in water facing a winged green dragon that breathes fire",
+   "es": "Detalle de una página de manuscrito con un elefante gris en el agua frente a un dragón verde alado que escupe fuego",
+   "fr": "Détail d’une page de manuscrit avec un éléphant gris dans l’eau face à un dragon vert ailé qui crache le feu"
   },
   "foto": "",
   "ano": 1240,
@@ -2426,6 +2485,12 @@
    "https://searcharchives.bl.uk/catalog/041-002199134",
    "https://britishlibrary.typepad.co.uk/digitisedmanuscripts/2012/10/elephants-on-parade.html",
    "https://bridgemanimages.com/en-US/noartistknown/harley-ms-3244-f-39-bestiary-from-a-theological-miscellany-c-1236-50-ink-colour-on-vellum/ink-colour-and-gold-on-vellum/asset/3714473"
+  ],
+  "recorte": [
+   0.28,
+   0.36,
+   0.63,
+   0.3
   ]
  },
  {
@@ -2499,7 +2564,9 @@
    "https://www.hildegard-society.org/p/liber-divinorum-operum.html",
    "https://nathaniel-campbell.blogspot.com/2013/06/text-vs-image-in-lucca-illustration-of-liber-divinorum-operum-I-2.html?m=0",
    "https://archive.org/download/studiesinhistory01sing_0/studiesinhistory01sing_0.pdf"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Reprodução fraca em preto e branco, de livro de 1917: Hildegarda e os ventos mal se leem. Traz também nu frontal e a legenda impressa da estampa."
  },
  {
   "id": "ursa-maior-de-al-sufi",
@@ -2643,6 +2710,12 @@
    "https://collections.mfa.org/objects/155817?image=1",
    "https://www.metmuseum.org/en/art/collection/search/322585",
    "https://bible-history.com/babylonia/the-striding-lion"
+  ],
+  "recorte": [
+   0.018,
+   0.045,
+   0.965,
+   0.925
   ]
  },
  {
@@ -2787,6 +2860,12 @@
    "https://www.medievalists.net/?p=76825",
    "https://static1.squarespace.com/static/5b9827fe9772ae1db162b6c3/t/5c87c2f40d92971c1d054f44/1552401142292/Swenson.pdf",
    "https://projects.mcah.columbia.edu/medieval-architecture/htm/sw/ma_sw_prim_villard_dehonne.htm"
+  ],
+  "recorte": [
+   0.262,
+   0.093,
+   0.455,
+   0.828
   ]
  },
  {
@@ -2826,10 +2905,10 @@
    "fr": "Lapins et singes au bain"
   },
   "legenda": {
-   "pt": "Coelhos e macacos nadam, se lavam e brincam num rio de montanha. É o começo de um rolo comprido, feito só com pincel e tinta preta. Mais adiante, sapos e coelhos disputam arco e flecha e lutam. Não há uma palavra escrita. Talvez seja uma brincadeira com os monges e os nobres da época. Lê-se da direita para a esquerda.",
-   "en": "Rabbits and monkeys swim, wash and play in a mountain river. So begins a long scroll, made only with brush and black ink. Further on, frogs and rabbits compete at archery and wrestle. There is no text. It may poke fun at the monks and nobles of the time. It reads from right to left.",
-   "es": "Conejos y monos nadan, se lavan y juegan en un río de montaña. Así empieza un rollo largo, solo de pincel y tinta negra. Más adelante, ranas y conejos compiten con arco y flecha y luchan. No hay texto. Quizá sea una burla de los monjes y nobles de la época. Se lee de derecha a izquierda.",
-   "fr": "Lapins et singes nagent, se lavent et jouent dans une rivière de montagne. C’est le début d’un long rouleau, fait au seul pinceau et à l’encre noire. Plus loin, grenouilles et lapins tirent à l’arc et luttent. Aucun texte. On s’y moque peut-être des moines et des nobles du temps. Il se lit de droite à gauche."
+   "pt": "Coelhos, macacos e um veado tomam banho num rio de montanha. É o começo de um rolo comprido, só de pincel e tinta preta. Mais adiante, sapos e coelhos disputam arco e flecha e lutam. Não há uma palavra escrita. Talvez seja uma brincadeira com os monges e os nobres da época. Lê-se da direita para a esquerda.",
+   "en": "Rabbits, monkeys and a deer bathe in a mountain river. So begins a long scroll, made only with brush and black ink. Further on, frogs and rabbits compete at archery and wrestle. There is no text. It may poke fun at the monks and nobles of the time. It reads from right to left.",
+   "es": "Conejos, monos y un ciervo se bañan en un río de montaña. Así empieza un rollo largo, solo de pincel y tinta negra. Más adelante, ranas y conejos compiten con arco y flecha y luchan. No hay texto. Quizá sea una burla de los monjes y nobles de la época. Se lee de derecha a izquierda.",
+   "fr": "Des lapins, des singes et un cerf se baignent dans une rivière de montagne. C’est le début d’un long rouleau, fait au seul pinceau et à l’encre noire. Plus loin, grenouilles et lapins tirent à l’arc et luttent. Aucun texte. On s’y moque peut-être des moines et des nobles du temps. Il se lit de droite à gauche."
   },
   "importa": {
    "pt": "O humor daqui depende de olhar bem: cada bicho mantém o corpo e os modos da sua espécie, mesmo agindo como gente. Muitos japoneses veem neste rolo um avô dos quadrinhos.",
@@ -2838,10 +2917,10 @@
    "fr": "L’humour tient ici à un regard attentif : chaque animal garde le corps et les manières de son espèce, même en jouant les humains. Beaucoup de Japonais voient dans ce rouleau un aïeul de la bande dessinée."
   },
   "alt": {
-   "pt": "Rolo comprido em preto e branco com coelhos e macacos num rio cercado de pedras, morros e árvores",
-   "en": "Long black and white scroll with rabbits and monkeys in a river among rocks, hills and trees",
-   "es": "Rollo largo en blanco y negro con conejos y monos en un río rodeado de rocas, cerros y árboles",
-   "fr": "Long rouleau en noir et blanc avec lapins et singes dans une rivière entre rochers, collines et arbres"
+   "pt": "Trecho de rolo em preto e branco com coelhos, macacos e um veado malhado num rio entre pedras",
+   "en": "Section of a black and white scroll with rabbits, monkeys and a spotted deer in a river among rocks",
+   "es": "Tramo de un rollo en blanco y negro con conejos, monos y un ciervo moteado en un río entre rocas",
+   "fr": "Partie d’un rouleau en noir et blanc avec des lapins, des singes et un cerf tacheté dans une rivière entre des rochers"
   },
   "foto": "",
   "ano": 1150,
@@ -2859,6 +2938,12 @@
    "https://www.mlit.go.jp/tagengo-db/en/R1-00419.html",
    "https://umma.umich.edu/objects/kozan-ji-makimono-scroll-with-animal-caricatures-hares-and-frogs-facsimile-1948-1-120",
    "https://en.wikipedia.org/wiki/Ch%C5%8Dj%C5%AB-jinbutsu-giga"
+  ],
+  "recorte": [
+   0.34,
+   0,
+   0.46,
+   1
   ]
  },
  {
@@ -3147,6 +3232,12 @@
    "https://en.wikipedia.org/wiki/T%C3%A4ngelg%C3%A5rda_stones",
    "https://www.arild-hauge.com/PDF/Archaeological_Excavations_of_Picture_St.pdf",
    "https://EN.wikipedia.com/wiki/Image_stone"
+  ],
+  "recorte": [
+   0.165,
+   0.02,
+   0.66,
+   0.97
   ]
  },
  {
@@ -3186,10 +3277,10 @@
    "fr": "Le livre qui garda le voyage vers l’Amérique"
   },
   "legenda": {
-   "pt": "Um rei no trono, um servo e um bicho vermelho dentro de uma letra; na margem, um caçador, feras e folhas. A página faz parte do Livro de Flatey, o maior manuscrito medieval da Islândia, com 225 folhas de couro. Dois padres o copiaram. Depois de séculos em Copenhague, voltou para casa em 1971, recebido com festa no porto.",
-   "en": "A king on his throne, a servant and a red beast inside a letter; in the margin, a hunter, wild animals and leaves. The page belongs to the Book of Flatey, the largest medieval manuscript from Iceland, with 225 leaves of skin. Two priests copied it. After centuries in Copenhagen it came home in 1971, welcomed by crowds.",
-   "es": "Un rey en el trono, un criado y una bestia roja dentro de una letra; en el margen, un cazador, fieras y hojas. La página es del Libro de Flatey, el mayor manuscrito medieval de Islandia, con 225 hojas de piel. Lo copiaron dos sacerdotes. Tras siglos en Copenhague, volvió a casa en 1971, recibido por la gente.",
-   "fr": "Un roi sur son trône, un serviteur et une bête rouge dans une lettre ; en marge, un chasseur, des fauves et des feuilles. La page vient du Livre de Flatey, le plus grand manuscrit médiéval d’Islande, 225 feuilles de peau. Deux prêtres le copièrent. Après des siècles à Copenhague, il rentra en 1971, accueilli par la foule."
+   "pt": "Um rei no trono e um servo dentro de uma letra, com um bicho vermelho ao lado; embaixo, gente, feras e folhas. A página faz parte do Livro de Flatey, o maior manuscrito medieval da Islândia, com 225 folhas de couro. Dois padres o copiaram. Depois de séculos em Copenhague, voltou para casa em 1971, recebido com festa no porto.",
+   "en": "A king on his throne and a servant inside a letter, with a red beast beside it; below, people, beasts and leaves. The page belongs to the Book of Flatey, the largest medieval manuscript from Iceland, with 225 leaves of skin. Two priests copied it. After centuries in Copenhagen it came home in 1971, welcomed by crowds.",
+   "es": "Un rey en el trono y un criado dentro de una letra, con una bestia roja al lado; abajo, gente, fieras y hojas. La página es del Libro de Flatey, el mayor manuscrito medieval de Islandia, con 225 hojas de piel. Lo copiaron dos sacerdotes. Tras siglos en Copenhague, volvió a casa en 1971, recibido por la gente.",
+   "fr": "Un roi sur son trône et un serviteur dans une lettre, une bête rouge à côté ; en bas, personnages, bêtes et feuilles. La page vient du Livre de Flatey, le plus grand manuscrit médiéval d’Islande, 225 feuilles de peau. Deux prêtres le copièrent. Après des siècles à Copenhague, il rentra en 1971, accueilli par la foule."
   },
   "importa": {
    "pt": "Neste livro está a Saga dos Groenlandeses, que conta a chegada dos nórdicos a Vinlândia, na América do Norte, cerca de quinhentos anos antes de Colombo. Sem ele, saberíamos bem menos dessa viagem.",
@@ -3198,10 +3289,10 @@
    "fr": "Ce livre contient la Saga des Groenlandais, qui raconte l’arrivée des Nordiques au Vinland, en Amérique du Nord, quelque cinq cents ans avant Colomb. Sans lui, nous saurions bien moins de ce voyage."
   },
   "alt": {
-   "pt": "Página de pergaminho em duas colunas, com um rei pintado numa inicial e animais e folhagens na margem",
-   "en": "Parchment page in two columns, with a king painted in an initial and animals and foliage in the margin",
-   "es": "Página de pergamino a dos columnas, con un rey pintado en una inicial y animales y follaje en el margen",
-   "fr": "Page de parchemin à deux colonnes, avec un roi peint dans une initiale, des animaux et des feuillages en marge"
+   "pt": "Página de pergaminho em duas colunas, com um rei e um servo pintados numa inicial e figuras, animais e folhagens na margem de baixo",
+   "en": "Parchment page in two columns, with a king and a servant painted in an initial and figures, animals and foliage in the lower margin",
+   "es": "Página de pergamino a dos columnas, con un rey y un criado pintados en una inicial y figuras, animales y follaje en el margen inferior",
+   "fr": "Page de parchemin à deux colonnes, avec un roi et un serviteur peints dans une initiale, des figures, des animaux et des feuillages dans la marge du bas"
   },
   "foto": "",
   "ano": 1387,
@@ -3219,6 +3310,12 @@
    "https://nors.ku.dk/english/research/collections/arnamagnaean_collection/transfer_iceland/",
    "https://en.wikipedia.org/wiki/Flateyjarb%C3%B3k",
    "https://timarit.is/page/3139104?lang=en"
+  ],
+  "recorte": [
+   0.045,
+   0.045,
+   0.905,
+   0.915
   ]
  },
  {
@@ -3342,10 +3439,10 @@
    "fr": "Seuls quatre livres mayas ont échappé. Dans celui-ci, le bibliothécaire Ernst Förstemann a trouvé la clé des nombres et du calendrier. Les Mayas suivaient Vénus sans télescope, par des générations d’observation patiente."
   },
   "alt": {
-   "pt": "Página vertical em três faixas com deuses maias desenhados em linha preta, hieróglifos, pontos e barras",
-   "en": "Tall page in three bands with Maya gods drawn in black line, hieroglyphs, dots and bars",
-   "es": "Página vertical en tres franjas con dioses mayas dibujados en línea negra, jeroglíficos, puntos y barras",
-   "fr": "Page verticale en trois bandes avec des dieux mayas tracés en noir, des hiéroglyphes, des points et des barres"
+   "pt": "Página vertical em três faixas com deuses maias em linha preta, dois deles sobre fundo verde e vermelho, hieróglifos, pontos e barras",
+   "en": "Tall page in three bands with Maya gods in black line, two of them on green and red grounds, hieroglyphs, dots and bars",
+   "es": "Página vertical en tres franjas con dioses mayas en línea negra, dos de ellos sobre fondo verde y rojo, jeroglíficos, puntos y barras",
+   "fr": "Page verticale en trois bandes avec des dieux mayas tracés en noir, dont deux sur fond vert et rouge, des hiéroglyphes, des points et des barres"
   },
   "foto": "",
   "ano": 1250,

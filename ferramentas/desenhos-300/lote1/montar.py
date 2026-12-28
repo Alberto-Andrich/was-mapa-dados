@@ -6,6 +6,7 @@ L=('pt','en','es','fr'); M=('autor','data','lugar','acervo','titulo','legenda','
 V=dict(epoca='rupestre antiguidade medieval s15 s16 s17 s18 s19 s20',regiao='americas africa europa oriente asia oceania artico antartica ceu',
 tema='gente animais plantas lugares montanha gelo mar navios ceu corpo maquinas mitos',
 tecnica='pintura-rupestre relevo mural iluminura desenho aquarela pintura xilogravura gravura litografia rolo ceramica mapa')
+IM=json.load(open(A+'/textos/imagens.json',encoding='utf8'))  # fora e motivo; recorte = x, y, largura e altura em fração da imagem
 P=[]
 for f in sorted(glob.glob(A+'/textos/parte*.py')): P+=importlib.import_module(os.path.basename(f)[:-3]).O
 e=[]; R=[]
@@ -40,12 +41,18 @@ for x in P:
     if (x['ano']<0)!=(x['epoca']=='rupestre' or 'a.C.' in x['seculo']): e.append((i,'ano x seculo'))
     if x['epoca']=='medieval' and not 500<=x['ano']<=1399: e.append((i,'ano medieval'))
     if x['epoca']=='antiguidade' and x['ano']>499: e.append((i,'ano antigo'))
+    r.update(IM.get(i,{}))
+    if r.get('fora') and not r.get('motivo'): e.append((i,'fora sem motivo'))
+    c=r.get('recorte')
+    if c and not (len(c)==4 and min(c)>=0 and c[2]>0 and c[3]>0 and c[0]+c[2]<=1.0001 and c[1]+c[3]<=1.0001): e.append((i,'recorte',c))
     R.append(r)
 if len(R)!=48 and '--parcial' not in sys.argv: e.append(('total',len(R)))
+for k in IM:
+    if k not in vistos: e.append((k,'imagens.json sem obra'))
 json.dump(R,open(A+'/obras.json','w'),ensure_ascii=False,indent=1)
 open(A+'/lista-commons.txt','w').write(''.join(x['arquivo']+'\n' for x in R))
 F=['# Fontes do lote 1','','Arquivos: nome, tamanho e licença lidos na base do Wikimedia Commons em 28/12/2026. Fatos: páginas abertas ou trechos devolvidos pela busca, no mesmo dia.','']
 for x in P:
     F+=['## '+x['id'],'- Arquivo: '+x['arquivo']+f" ({x['licenca']}, {x['w']} x {x['h']}"+(f", foto: {x['foto']}" if x['foto'] else '')+')']+[f'- {u} : {c}' for u,c in x['fontes']]+['']
 open(A+'/FONTES.md','w').write('\n'.join(F))
-print(len(R),'obras;',len(e),'erros'); [print(z) for z in e]
+print(len(R),'obras;',sum(1 for x in R if x.get('fora')),'fora;',len(e),'erros'); [print(z) for z in e]

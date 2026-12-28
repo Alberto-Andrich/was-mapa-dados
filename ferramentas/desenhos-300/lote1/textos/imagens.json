@@ -1,0 +1,123 @@
+{
+ "altamira-bisao": {
+  "fora": true,
+  "motivo": "Licença CC BY 4.0 não confirmada: a página do arquivo no Commons não abriu e a busca não trouxe prova. A imagem é boa e bate com o texto; volta assim que alguém confirmar."
+ },
+ "ventos-de-hildegarda": {
+  "fora": true,
+  "motivo": "Reprodução fraca em preto e branco, de livro de 1917: Hildegarda e os ventos mal se leem. Traz também nu frontal e a legenda impressa da estampa."
+ },
+ "mapa-babilonico": {
+  "recorte": [
+   0.12,
+   0,
+   0.62,
+   1
+  ]
+ },
+ "tributo-de-tiro": {
+  "recorte": [
+   0,
+   0.055,
+   1,
+   0.945
+  ]
+ },
+ "mapa-das-minas-de-ouro": {
+  "recorte": [
+   0.018,
+   0.045,
+   0.966,
+   0.925
+  ]
+ },
+ "zodiaco-de-dendera": {
+  "recorte": [
+   0.005,
+   0.01,
+   0.93,
+   0.98
+  ]
+ },
+ "nubios-de-huy": {
+  "recorte": [
+   0.13,
+   0.02,
+   0.87,
+   0.96
+  ],
+  "recorte_obrigatorio": "Na ponta esquerda há duas crianças nuas, bem pequenas. Só pode entrar com o recorte."
+ },
+ "salto-do-touro": {
+  "recorte": [
+   0.06,
+   0.1,
+   0.88,
+   0.795
+  ]
+ },
+ "evangelhos-de-garima": {
+  "recorte": [
+   0,
+   0,
+   0.99,
+   0.955
+  ]
+ },
+ "livro-de-kells": {
+  "recorte": [
+   0.022,
+   0.025,
+   0.955,
+   0.965
+  ]
+ },
+ "elefante-e-dragao": {
+  "recorte": [
+   0.28,
+   0.36,
+   0.63,
+   0.3
+  ]
+ },
+ "leao-da-babilonia": {
+  "recorte": [
+   0.018,
+   0.045,
+   0.965,
+   0.925
+  ]
+ },
+ "leao-de-villard": {
+  "recorte": [
+   0.262,
+   0.093,
+   0.455,
+   0.828
+  ]
+ },
+ "coelhos-e-macacos-de-kozanji": {
+  "recorte": [
+   0.34,
+   0,
+   0.46,
+   1
+  ]
+ },
+ "navio-de-tangelgarda": {
+  "recorte": [
+   0.165,
+   0.02,
+   0.66,
+   0.97
+  ]
+ },
+ "livro-de-flatey": {
+  "recorte": [
+   0.045,
+   0.045,
+   0.905,
+   0.915
+  ]
+ }
+}
