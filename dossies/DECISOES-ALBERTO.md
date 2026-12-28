@@ -890,3 +890,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 14h57: Dropbox ligado e conferido (uso só para procurar, ler e baixar).
 - 28/12, 14h58: **REGRA: as perguntas ficam SEMPRE juntas no fim da resposta mais nova.** Ele não quer subir a conversa para achar o que responder. Lista única, numerada, só com o que está aberto; o que ele responde sai da lista. Vale para os próximos chats.
 - 28/12, 15h05: **Silvio Martins: "ficou excelente".** A primeira foto (retrato) é do ACERVO PESSOAL dele, não da WAS. Corrigido nas 4 línguas. Pediu para passar ao chat 81 (prompt depois do Duelo no ar) e o material do Chicco Mattos para a Conta 2 (mandado de novo).
+- 28/12, 15h24: **LINKS ÚTEIS: SIM, com 5 ou 6 critérios de organização** ("cada cabeça pensa de um jeito"): por momento (antes, na véspera, durante, sempre, para curiosos), por assunto, "links que salvam a viagem", "onde os profissionais olham" e outros. Nome da página: Links úteis. Fazer no chat 81.
+- 28/12, 15h24: **Uyuni: foto 8 na abertura, SIM** ("belíssima"); mostrar também as barracas com o carro.
+- 28/12, 15h24: **REGRA: tudo o que ele der retorno sai com "revisado por Alberto Andrich"** na publicação (com data e hora, como no Baffin).
+- 28/12, 15h24: Montanha para Todos: ele vai pedir a autorização da capa com o bebê. Silvio Martins: mensagem preparada no chat; as outras fotos, perguntar a ele de quem são. Léo Papini e Marcos Palhares ainda não responderam. Marrakech: hoje, mais tarde. Coworka: vai ligar. Conta 2 já trabalha no Chicco Mattos (15h20).
+- 28/12, 15h24: ao terminar o Duelo, gerar o relatório, o dossiê e o prompt do WAS Inicial 81. O retorno do Chicco vai para o 81.
