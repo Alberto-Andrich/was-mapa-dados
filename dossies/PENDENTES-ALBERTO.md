@@ -173,7 +173,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 148 | Ideia | 27/12 23h25 | **Página de downloads da WAS**: logos e outros materiais. Já existe `/downloads/was-logo`; ele vai organizar a ideia. Não perguntar com pressa | Ele diz quais materiais entram e quem pode usar |
 | 153 | Média | 28/12 11h40 | Perfil do Silvio Martins: data de nascimento completa ou só o ano; perguntas para ele virão da outra conta | Perguntar ao Silvio |
 | 154 | **Alta** | 28/12 13h10 | Ícone do Duelo de ideias: 1 (setas) ou 2 (bandeirinhas)? Sugestão: 2 | Escolher |
-| 155 | Média | 28/12 13h10 | Seis lives com arte e sem vídeo achado (26, 27, 29, 30 e 31/5/2020, e Rota Polar 31/5/2022): aconteceram mesmo? | Sim ou não, uma a uma |
+| 155 | Resolvida | 28/12 13h16 | Todas as lives aconteceram: as seis entram na página | Nada |
 | 156 | Média | 28/12 13h10 | Os pais autorizam a arte de 14/5/2020 (Montanhismo com criança) e a capa de 28/6 (Montanha para Todos, bebê)? | Perguntar aos pais |
 | 157 | Média | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
 | 158 | Baixa | 28/12 13h10 | Breno: artes originais das lives de 30/6 a 7/8/2020 (o vídeo cortou as laterais) e a de 30/4 com Valter Patrial | Pedir ao Breno |
