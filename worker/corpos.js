@@ -1,7 +1,7 @@
 // 27/12/2026: a reportagem inteira sai no código da página no domínio oficial (bom para busca e para quem lê sem script).
 // O texto continua só no Worker. Sem isto a página funciona igual: o fim-do-mundo-1.0.3.js põe o mesmo corpo no navegador.
 // Página nova servida assim: mais uma linha em CORPOS. Desfazer: tirar a linha.
-const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/v1/reportagens/fim-do-mundo/corpo-1.0.3-'] };
+const CORPOS = { '/world/where-is-the-end-of-the-world': ['was-fim-do-mundo', '/v1/reportagens/fim-do-mundo/corpo-1.0.3-'], '/content/drawings-and-illustrations': ['was-desenhos', '/v1/acervo/desenhos/corpo-1.0.0-'] };
 // Série inteira: /<pasta> é a entrada e /<pasta>/<história> é o arquivo de mesmo nome. História nova: só subir os 4 arquivos. Guia: ferramentas/series/encontros/aprovados.
 const SERIES = { encounters: ['was-encontros', '/v1/series/encontros/', '1.3.0'], 'duel-of-ideas': ['was-duelos', '/v1/series/duelos/', '1.0.0'] };
 // Bloco "No Duelo de ideias" no fim das páginas do Tribunal: [id, começo do arquivo, versão, depois de quê na entrada, depois de quê no caso]. O texto do caso continua no CMS. Desfazer: tirar a linha. Guia: ferramentas/series/duelos/estrutura.
@@ -10,7 +10,7 @@ const CABECA = 'header.pg-avex-section';
 const tem = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 function acha(p) {
   p = p.replace(/\/+$/, '');
-  let m = p.match(/^(?:\/(en|es|fr))?(\/world\/[a-z0-9-]+)$/);
+  let m = p.match(/^(?:\/(en|es|fr))?(\/(?:world|content)\/[a-z0-9-]+)$/);
   if (m) return tem(CORPOS, m[2]) ? [CORPOS[m[2]][0], CORPOS[m[2]][1] + (m[1] || 'pt') + '.html', CABECA] : null;
   m = p.match(/^(?:\/(en|es|fr))?\/([a-z-]+)(?:\/([a-z0-9-]+))?$/);
   const T = m && [SERIES, VOLTA].find(o => tem(o, m[2])); if (!T) return null;
