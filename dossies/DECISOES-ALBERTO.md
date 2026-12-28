@@ -882,3 +882,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 14h08 a 14h10: Conta 2 terminou o Silvio Martins (RETORNO-13). **Próximo perfil: Chicco Mattos (dois C, dois T), pela Conta 2**, com o texto-guia que ele escreveu. Nada do perfil vai ao ar sem a autorização dele.
 - 28/12, 14h18: **IDEIA/PEDIDO: página de serviço com LINKS ÚTEIS** (clima, água, floresta, animais peçonhentos, resgate, Leave No Trace e mais) para antes e durante a viagem, com uma seção na home; "somente sites oficiais ou de altíssima reputação". Proposta entregue: organizar pelo momento (posso ir, devo ir, e se der errado, como não deixar marca, para curiosos). Espera o sim dele para a organização e o nome. Base em `ferramentas/links-uteis-2026-12-28/`.
 - 28/12, 14h20: as fotos com prefixo "mb" são de Marco Brotto (no horário do Brasil).
+- 28/12, 14h33: **reportagem de Uyuni:** ordem da noite, parágrafo do frio do chão e fecho aprovados na ideia; foto do Salar ele escolhe por folha de contato; a foto de Marco Brotto pode ser usada (autorizada). Vídeo: citar, nunca mostrar.
+- 28/12, 14h33: confirmado o ícone das bandeirinhas (nº 2) no Duelo de ideias.
