@@ -7,7 +7,7 @@ const k = process.argv.indexOf('--repo'), R = path.resolve(k > 0 ? process.argv[
 const P = (...a) => path.join(R, ...a), le = f => JSON.parse(fs.readFileSync(P(f), 'utf8')), LG = ['pt', 'en', 'es', 'fr'];
 const DATAS = 'ferramentas/rss/datas.json', SAIDA = 'worker/rss-dados.js';
 const MAX = 40, TETO = { guia: 12, explorador: 10, reportagem: 8, historia: 10, galeria: 5, filme: 5 }; // teto por assunto: um dia com 100 guias novos não expulsa o resto
-const TIPO = { destinations: 'guia', explorers: 'explorador', world: 'reportagem', 'news-features': 'reportagem', historias: 'historia', 'historic-expeditions': 'historia', mishaps: 'historia', 'accidental-discoveries': 'historia', survivors: 'historia', 'unsolved-mysteries': 'historia', 'court-of-history': 'historia', galerias: 'galeria', films: 'filme' };
+const TIPO = { destinations: 'guia', explorers: 'explorador', world: 'reportagem', 'news-features': 'reportagem', historias: 'historia', 'historic-expeditions': 'historia', mishaps: 'historia', 'accidental-discoveries': 'historia', survivors: 'historia', 'unsolved-mysteries': 'historia', 'court-of-history': 'historia', 'duel-of-ideas': 'historia', encounters: 'historia', galerias: 'galeria', films: 'filme' };
 // páginas de lista e ferramentas dentro de /world: não são reportagens
 const LISTA = /^\/world\/(?:adventure-map|adventure-territories|expeditions|partner-expeditions|explorers-and-adventurers|great-explorers(?:-.*)?|highlight-of-the-day|historic-expeditions|one-photo-one-story|routes-and-trails|unsung-heroes|itineraries)$/;
 const morre = m => { console.error('RSS não gerado: ' + m); process.exit(1); };
