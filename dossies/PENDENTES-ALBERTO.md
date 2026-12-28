@@ -716,3 +716,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Lives: Beto Pandiani em 18/4/2020 aconteceu?
 - (27/12, 17h32) Cambridge Bay: o segundo encontro com o Belov, em setembro de 2022, foi em Gjoa Haven? Ele e o Socci estavam na reunião a bordo do Fraternidade? Há foto do dia? Pode citar o primeiro nome da brasileira da vila (já saiu na imprensa)? Ano do curso com Roy e Michelle?
 - (27/12, 17h32) Oito exploradores (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique, Isabel Barreto, Shirase, Uemura, Teresa da Baviera) podem ir ao ar sem retrato, com foto do lugar, se não houver retrato livre?
+- 28/12, 19h50: filmes, séries e vídeos: pesquisa pronta (120 títulos, 26 séries; `ferramentas/filmes-videos-series-2026-12-28/`). Falta: ele aprovar o título "Filmes, séries e vídeos" e alguém tocar os 15 primeiros no Brasil.
+- 28/12, 19h50: páginas de autor de Allan Piccinin, Alvanir, Fernando Barros e Tatiana Zanardi seguem no ar: ficam?
