@@ -176,6 +176,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 155 | Resolvida | 28/12 13h16 | Todas as lives aconteceram: as seis entram na página | Nada |
 | 156 | Média | 28/12 14h14 | Arte de 14/5: autorizada. Falta: os pais autorizam a capa de 28/6/2020 (Montanha para Todos, bebê), ou há outra arte? | Perguntar aos pais ou achar a arte |
 | 157 | Média | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
+| 159 | Média | 28/12 14h22 | Página de links úteis: organização por momento e nome ("Onde os profissionais olham", "Links que salvam a viagem" ou "Links úteis")? | Sim e o nome |
 | 158 | Média | 28/12 14h13 | Lives: 85 conversas fora do portal por falta de capa em formato de post ou de vídeo. Ele vai pedir ao Breno Takahashi e à Marcella Montenegro e olhar outras pastas | Mandar o que achar |
 
 ## 22/12, 12h: domínio no Cloudflare
