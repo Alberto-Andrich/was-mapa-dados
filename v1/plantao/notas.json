@@ -1,6 +1,54 @@
 {
- "atualizado": "2026-12-27T21:42+00:00",
+ "atualizado": "2026-12-28T07:07+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-28-1893",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n729",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-28T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 133 anos: Morre Richard Spruce, botânico da Amazônia e dos Andes",
+     "resumo": [
+      "28 de dezembro de 1893. Morre Richard Spruce, botânico da Amazônia e dos Andes.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 133 anos: Morre Richard Spruce, botânico da Amazônia e dos Andes"
+    },
+    "en": {
+     "titulo": "133 years ago: Richard Spruce, botanist of the Amazon and the Andes, dies",
+     "resumo": [
+      "28 December 1893. Richard Spruce, botanist of the Amazon and the Andes, dies.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "133 years ago: Richard Spruce, botanist of the Amazon and the Andes, dies"
+    },
+    "es": {
+     "titulo": "Hace 133 años: Muere Richard Spruce, botánico de la Amazonia y los Andes",
+     "resumo": [
+      "28 de diciembre de 1893. Muere Richard Spruce, botánico de la Amazonia y los Andes.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 133 años: Muere Richard Spruce, botánico de la Amazonia y los Andes"
+    },
+    "fr": {
+     "titulo": "Il y a 133 ans : Mort de Richard Spruce, botaniste de l’Amazonie et des Andes",
+     "resumo": [
+      "28 décembre 1893. Mort de Richard Spruce, botaniste de l’Amazonie et des Andes.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 133 ans : Mort de Richard Spruce, botaniste de l’Amazonie et des Andes"
+    }
+   },
+   "img": "ha-2026-12-28-1893",
+   "img_credito": "Public domain · Wikimedia Commons",
+   "foco": 5
+  },
   {
    "id": "397a9a2893",
    "cat": "oceanos",
@@ -75,63 +123,6 @@
      "credito": "Brocken Inaglory, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
      "arquivo": "File:Underwater portrait of green turtle.jpg"
-    }
-   ],
-   "foco": 50
-  },
-  {
-   "id": "803f2e0a0b",
-   "cat": "oceanos",
-   "fonte": "DeeperBlue",
-   "link": "https://www.deeperblue.com/ss-united-states-eight-hours-photo-essay/",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-22T14:00:00+00:00",
-   "t": {
-    "pt": {
-     "titulo": "O SS United States, recordista do Atlântico, vira o maior recife artificial do mundo",
-     "resumo": [
-      "O transatlântico SS United States, construído na Virgínia em 1950–1951 e famoso pelas travessias recordes do Atlântico, foi afundado de propósito em 11 de novembro, a cerca de 20 milhas náuticas de Destin, na Flórida. Sem explosivos: tirados os tampões do casco, ele encheu de água e desceu em cerca de cinco horas.",
-      "Pousou de pé num fundo de 55 metros, com os conveses de cima a uns 18 metros da superfície, ao alcance de mergulhadores iniciantes. Com 33 metros a mais que o Titanic, o navio fez mais de 800 viagens transatlânticas até 1969 e foi comprado pelo condado de Okaloosa em 2024."
-     ],
-     "alt": "O transatlântico SS United States"
-    },
-    "en": {
-     "titulo": "SS United States, the Atlantic speed champion, becomes the world’s largest artificial reef",
-     "resumo": [
-      "The liner SS United States, built in Virginia in 1950–1951 and famous for record Atlantic crossings, was deliberately sunk on 11 November about 20 nautical miles off Destin, Florida. No explosives were used: with the hull plugs removed, she flooded and went down in about five hours.",
-      "She landed upright on a 180-foot (55 m) seabed, with her upper decks about 60 feet (18 m) below the surface, within reach of novice divers. Longer than the Titanic by 108 feet, the ship made more than 800 transatlantic voyages until 1969 and was bought by Okaloosa County in 2024."
-     ],
-     "alt": "The liner SS United States"
-    },
-    "es": {
-     "titulo": "El SS United States, récord del Atlántico, se convierte en el mayor arrecife artificial del mundo",
-     "resumo": [
-      "El trasatlántico SS United States, construido en Virginia en 1950–1951 y famoso por sus cruces récord del Atlántico, fue hundido a propósito el 11 de noviembre, a unas 20 millas náuticas de Destin, Florida. Sin explosivos: al retirar los tapones del casco, se llenó de agua y bajó en unas cinco horas.",
-      "Quedó en pie sobre un fondo de 55 metros, con las cubiertas superiores a unos 18 metros de la superficie, al alcance de buceadores principiantes. Con 33 metros más que el Titanic, el barco hizo más de 800 viajes transatlánticos hasta 1969 y lo compró el condado de Okaloosa en 2024."
-     ],
-     "alt": "El trasatlántico SS United States"
-    },
-    "fr": {
-     "titulo": "Le SS United States, champion de vitesse de l’Atlantique, devient le plus grand récif artificiel du monde",
-     "resumo": [
-      "Le paquebot SS United States, construit en Virginie en 1950–1951 et célèbre pour ses traversées record de l’Atlantique, a été coulé volontairement le 11 novembre, à environ 20 milles nautiques de Destin, en Floride. Sans explosifs : une fois les bouchons de la coque retirés, il s’est rempli d’eau et a sombré en cinq heures environ.",
-      "Il s’est posé droit sur un fond de 55 mètres, ses ponts supérieurs à quelque 18 mètres de la surface, à la portée des plongeurs débutants. Plus long que le Titanic de 33 mètres, le navire a fait plus de 800 traversées jusqu’en 1969 et a été acheté par le comté d’Okaloosa en 2024."
-     ],
-     "alt": "Le paquebot SS United States"
-    }
-   },
-   "img": "803f2e0a0b",
-   "img_src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/StateLibQld_1_169487_United_States_%28ship%29_%28colorized%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_ilustr": true,
-   "img_credito": "Unknown author, Wikimedia Commons, Public domain",
-   "galeria": [
-    {
-     "img": "803f2e0a0b-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg/1920px-Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "WSRower, Wikimedia Commons, CC0",
-     "ilustr": true,
-     "arquivo": "File:Tugboat alongside the SS United States in the morning of her tow.jpg"
     }
    ],
    "foco": 50
@@ -2805,6 +2796,63 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
+  },
+  {
+   "id": "803f2e0a0b",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/ss-united-states-eight-hours-photo-essay/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-22T14:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "O SS United States, recordista do Atlântico, vira o maior recife artificial do mundo",
+     "resumo": [
+      "O transatlântico SS United States, construído na Virgínia em 1950–1951 e famoso pelas travessias recordes do Atlântico, foi afundado de propósito em 11 de novembro, a cerca de 20 milhas náuticas de Destin, na Flórida. Sem explosivos: tirados os tampões do casco, ele encheu de água e desceu em cerca de cinco horas.",
+      "Pousou de pé num fundo de 55 metros, com os conveses de cima a uns 18 metros da superfície, ao alcance de mergulhadores iniciantes. Com 33 metros a mais que o Titanic, o navio fez mais de 800 viagens transatlânticas até 1969 e foi comprado pelo condado de Okaloosa em 2024."
+     ],
+     "alt": "O transatlântico SS United States"
+    },
+    "en": {
+     "titulo": "SS United States, the Atlantic speed champion, becomes the world’s largest artificial reef",
+     "resumo": [
+      "The liner SS United States, built in Virginia in 1950–1951 and famous for record Atlantic crossings, was deliberately sunk on 11 November about 20 nautical miles off Destin, Florida. No explosives were used: with the hull plugs removed, she flooded and went down in about five hours.",
+      "She landed upright on a 180-foot (55 m) seabed, with her upper decks about 60 feet (18 m) below the surface, within reach of novice divers. Longer than the Titanic by 108 feet, the ship made more than 800 transatlantic voyages until 1969 and was bought by Okaloosa County in 2024."
+     ],
+     "alt": "The liner SS United States"
+    },
+    "es": {
+     "titulo": "El SS United States, récord del Atlántico, se convierte en el mayor arrecife artificial del mundo",
+     "resumo": [
+      "El trasatlántico SS United States, construido en Virginia en 1950–1951 y famoso por sus cruces récord del Atlántico, fue hundido a propósito el 11 de noviembre, a unas 20 millas náuticas de Destin, Florida. Sin explosivos: al retirar los tapones del casco, se llenó de agua y bajó en unas cinco horas.",
+      "Quedó en pie sobre un fondo de 55 metros, con las cubiertas superiores a unos 18 metros de la superficie, al alcance de buceadores principiantes. Con 33 metros más que el Titanic, el barco hizo más de 800 viajes transatlánticos hasta 1969 y lo compró el condado de Okaloosa en 2024."
+     ],
+     "alt": "El trasatlántico SS United States"
+    },
+    "fr": {
+     "titulo": "Le SS United States, champion de vitesse de l’Atlantique, devient le plus grand récif artificiel du monde",
+     "resumo": [
+      "Le paquebot SS United States, construit en Virginie en 1950–1951 et célèbre pour ses traversées record de l’Atlantique, a été coulé volontairement le 11 novembre, à environ 20 milles nautiques de Destin, en Floride. Sans explosifs : une fois les bouchons de la coque retirés, il s’est rempli d’eau et a sombré en cinq heures environ.",
+      "Il s’est posé droit sur un fond de 55 mètres, ses ponts supérieurs à quelque 18 mètres de la surface, à la portée des plongeurs débutants. Plus long que le Titanic de 33 mètres, le navire a fait plus de 800 traversées jusqu’en 1969 et a été acheté par le comté d’Okaloosa en 2024."
+     ],
+     "alt": "Le paquebot SS United States"
+    }
+   },
+   "img": "803f2e0a0b",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/StateLibQld_1_169487_United_States_%28ship%29_%28colorized%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Unknown author, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "803f2e0a0b-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg/1920px-Tugboat_alongside_the_SS_United_States_in_the_morning_of_her_tow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "WSRower, Wikimedia Commons, CC0",
+     "ilustr": true,
+     "arquivo": "File:Tugboat alongside the SS United States in the morning of her tow.jpg"
+    }
+   ],
    "foco": 50
   },
   {

@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-27T21:59+00:00",
+ "gerado": "2026-12-28T07:07+00:00",
  "status": {
-  "sd-sci": "ok 39 de 60",
-  "sd-env": "ok 29 de 60",
-  "conv": "ok 3 de 25",
-  "mongabay": "ok 26 de 32",
+  "sd-sci": "ok 37 de 60",
+  "sd-env": "ok 27 de 60",
+  "conv": "ok 2 de 25",
+  "mongabay": "ok 25 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 23 de 30",
+  "deeperblue": "ok 22 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "1445880b7e",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+   "data": "2026-12-28T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+   "img": ""
+  },
+  {
+   "id": "0ef8fb451a",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Counting Down to 2027: Four",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+   "data": "2026-12-28T05:01:00+00:00",
+   "desc": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+   "img": ""
+  },
   {
    "id": "f56b8a75c1",
    "feed": "conv",
@@ -741,18 +765,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
   },
   {
-   "id": "9a7fbc32d1",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Christmas in Low Earth Orbit",
-   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-   "data": "2026-12-23T15:53:02+00:00",
-   "desc": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
-   "img": ""
-  },
-  {
    "id": "fff2a78ede",
    "feed": "esa-eo",
    "fonte": "ESA",
@@ -898,14 +910,14 @@
   },
   {
    "id": "8270e0a4d3",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "titulo": "The Missing Corpse in SNR G156.2+5.7",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "data": "2026-12-23T05:05:00+00:00",
-   "desc": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
+   "desc": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required over 100 hours of exposure. Glowing hydrogen creates ",
    "img": ""
   },
   {
@@ -978,18 +990,6 @@
    "link": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
    "data": "2026-12-22T21:15:13+00:00",
    "desc": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
-   "img": ""
-  },
-  {
-   "id": "abb45cfb54",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "What’s in a name? For little-known kelp forests, the chance at protection",
-   "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
-   "data": "2026-12-22T21:08:05+00:00",
-   "desc": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one of only a few named kelp forests […]",
    "img": ""
   },
   {
@@ -1806,78 +1806,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
    "data": "2026-12-17T08:16:48+00:00",
    "desc": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the young Universe.",
-   "img": ""
-  },
-  {
-   "id": "688ab9bdf0",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Sea Turtle Deaths In Philippine Waters Reach 159",
-   "link": "https://www.deeperblue.com/sea-turtle-deaths-in-philippine-waters-reach-159/",
-   "data": "2026-12-17T06:00:00+00:00",
-   "desc": "Dead sea turtles recovered in Romblon province in the central Philippines have climbed to 159 as of Wednesday afternoon (December 16), with investigators still searching for the cause.",
-   "img": ""
-  },
-  {
-   "id": "eb90202683",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-   "data": "2026-12-17T05:57:12+00:00",
-   "desc": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
-   "img": ""
-  },
-  {
-   "id": "b520a24ca3",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-   "data": "2026-12-17T05:50:58+00:00",
-   "desc": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
-   "img": ""
-  },
-  {
-   "id": "a424d72a9e",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Geminids Between Winter Walnut Trees",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "data": "2026-12-17T05:05:00+00:00",
-   "desc": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approachin",
-   "img": ""
-  },
-  {
-   "id": "3cc2202b04",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Ancient cave walls have been hiding human DNA for thousands of years",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-   "data": "2026-12-17T02:04:31+00:00",
-   "desc": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
-   "img": ""
-  },
-  {
-   "id": "14150ff8c0",
-   "feed": "conv",
-   "fonte": "The Conversation",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "NZ companies have big climate ambitions. How many match what science demands?",
-   "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
-   "data": "2026-12-16T22:36:10+00:00",
-   "desc": "New research explores why some of NZ’s largest companies embrace ambitious emissions reduction targets while others are reluctant to commit to them.",
    "img": ""
   },
   {
