@@ -14,22 +14,23 @@ Conta 2 C, 28/12/2026. Páginas abertas nesse dia. Uso interno, não vai para o 
 | Operação Antártica XXXI: equipe, rota, estação Escudero | A | UERJ, notícia 662 (18/03/2013): antigo.uerj.br/lendo_noticia.php?id=662 |
 | Volta em 29 de março | A | IBRAG/UERJ (29/03/2013): ibrag.uerj.br/index.php/noticias/102-... ; UERJ em Questão, nº 98, p. 8 |
 | Expedições só são autorizadas com alpinistas; lagos entre a geleira Collins e o estreito; colunas de sedimento | A | UERJ em Questão, nº 98, p. 8 e 9: antigo.uerj.br/publicacoes/emquestao/98/uerjemquestao98.pdf |
-| **Segunda equipe em março de 2013** (UFF, UFRGS, UFFS), com Silvio como alpinista; gás carbônico e recuo de geleiras | A | INCT da Criosfera, UFRGS: ufrgs.br/inctcriosfera/noticias2abril2013.html (com foto e legenda) ; LAPSA, UFF: lapsa.uff.br/equipe-2/ e /operantar-xxxi/ |
+| **Segunda equipe em março de 2013** (UFF, UFRGS, UFFS), com Silvio como alpinista; gás carbônico e recuo de geleiras | A | INCT da Criosfera, UFRGS: ufrgs.br/inctcriosfera/noticias2abril2013.html (aberta no navegador, com foto e legenda; a ferramenta comum não abre) ; LAPSA, UFF: lapsa.uff.br/equipe-2/ e /operantar-xxxi/ |
 | Climb fundada em 1985; "frescuras de lado", rios e cavernas | B | Página 22, nº 53, p. 39 e 40 |
 | Orgulho de ser pioneiro | B | Afinaidade (fala dele, atribuída no texto) |
 | Em 2007, levava brasileiros à Antártica todos os anos, de navio | B | Rádio Câmara |
 | Espaço de escalada em Moema, junho de 2019 | B | Moema e Região, 20/07/2019 |
 | Trilha Inca, centenas de viagens; Antares no Pantanal; lema | B | perfil anterior da WAS (mantido) |
 | Chuva, 20 pessoas, caverna perto de Runkurakay, jantar quente | B | Afinaidade |
-| Documentário de 1990: produção, coordenação e imagens de Silvio, texto de Ana Lúcia Martins, roteiro da viagem, VHS; duração 47min57 | B | ficha técnica na descrição do vídeo, youtube.com/watch?v=sEm07aaB9I0. Os créditos na tela não foram vistos: o vídeo não tocou no nosso navegador |
-| A ideia do filme surgiu com a câmera de uma passageira | B | Press Club, press kit do Peru (declaração dele). **Só vimos o trecho na busca**: a página não abriu |
-| Refúgio Agulhas Negras Silvio Martins, em Itatiaia; "o meu refúgio"; cabana para dez; 2 km | B | Afinaidade. O nome também está no Wikiloc e na Cria Outdoor (vistos na busca) |
+| Documentário de 1990: produção, coordenação e imagens de Silvio, texto de Ana Lúcia Martins, roteiro da viagem, VHS; duração 47min57 | B | ficha técnica na descrição do vídeo, youtube.com/watch?v=sEm07aaB9I0. A descrição foi lida por inteiro no navegador. O vídeo não tocou lá, então os créditos na tela não foram vistos |
+| Refúgio Agulhas Negras Silvio Martins, em Itatiaia; "o meu refúgio"; cabana para dez; 2 km | B | Afinaidade. |
+| A revitalização é projeto do Clube Alpino Brasileiro; fica dentro do parque | A | clubealpinobrasileiro.org/doacoes |
 | Embaixador da WAS para a Antártica e o Peru | A | perfil da WAS; Afinaidade |
 
 ## O que não abriu
 - **Folha de S.Paulo, 29/04/1994** (cursos de escalada): o acesso foi recusado. Não contornamos. Ficou fora do texto.
 - **São Paulo Notícias, nº 78, 1995**: o PDF abre sem texto legível. A identidade do "alpinista Sílvio" segue sem prova. Fora.
 - **LinkedIn**: não foi aberto. A recuperação do refúgio por voluntários e a concessão ao Clube Alpino Brasileiro só aparecem lá. Fora do texto.
+- **Press Club** (declaração dele sobre o filme): só vimos um trecho na busca. A frase saiu do texto.
 - **Livrozilla** e **all.biz**: deram erro.
 
 ## O que ficou fora, e por quê
