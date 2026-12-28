@@ -1,13 +1,31 @@
-# WAS Conta 2 C: prompt 7 (28/12/2026) · Perfil de Cristian Dimitrius
+# WAS Conta 2 D: perfil de Cristian Dimitrius (28/12/2026, 16h)
 
-Eu, Alberto, autorizo anexar o repositório Alberto-Andrich/was-mapa-dados nesta sessão, com permissão de push (add_repo com access "push"). Autorizo o uso de assistentes em segundo plano, até 4 ao mesmo tempo. Autorizo abrir todos os links de que você precisar para pesquisar e conferir. Site que recusa: não contorne, use outra fonte.
+1) Renomeie este chat para **"WAS Conta 2 D · Cristian Dimitrius"**.
+2) Eu, Alberto, autorizo anexar o repositório Alberto-Andrich/was-mapa-dados nesta sessão, com permissão de push (add_repo com access "push"). Autorizo o uso de assistentes em segundo plano, até 3 ao mesmo tempo. Autorizo abrir todos os links de que você precisar para pesquisar e conferir. Site que recusa: não contorne, use outra fonte.
 
-Anexei o **texto-guia** do Cristian Dimitrius (Cristian sem H, Dimitrius com S). Ele é a sua base de pesquisa. **Onde ele e este prompt discordarem, vale este prompt.**
+Anexei o **texto-guia** do Cristian Dimitrius (Cristian sem H, Dimitrius com S), com a pesquisa que eu já tinha. Ele é a sua base. **Onde ele e este prompt discordarem, vale este prompt.** Se ele não chegou, me peça.
 
-## Ordem do trabalho
-1. **Primeiro termine o Chicco Mattos** (PROMPT-6) e faça o push. Só depois comece este.
-2. Valem as regras do PROMPT-1 e do PROMPT-6: escrever só em `ferramentas/conta2-c/`, nunca publicar nem usar o Webflow, só a conversa principal faz push, `git pull --rebase` antes, commit começando com "Conta 2 C:", diário a cada passo, quem confere não é quem escreveu.
-3. **A frase "Terminei. Nada pendente de push." agora vale para os dois perfis juntos.** Escreva só quando os dois estiverem enviados. Se às **13h de amanhã, 29/12**, este ainda não tiver acabado, faça o push do que está pronto, escreva "Parei. Nada pendente de push." e diga o que falta. Continua depois da manutenção, com um clone novo.
+## Quem é quem
+- **Conta 1** (chats "WAS Inicial 80" e "81"): a única que mexe no Webflow e no site, e a única que publica.
+- **Conta 2 C:** outra conversa desta mesma conta, que está fazendo o perfil do Chicco Mattos AGORA, ao mesmo tempo que você. Não toque na pasta `chicco/` nem no `DIARIO.md` dela.
+- **Conta 2 D (você):** só o Cristian Dimitrius. Pesquisa, escreve, confere e sobe no GitHub. Não publica nada.
+
+## Regras que não mudam
+1. Escreva só em `ferramentas/conta2-c/cristian/`. Fora dela, só o seu `ferramentas/conta2-c/RETORNO-15.md` e a sua linha no `dossies/QUADRO-DAS-CONTAS.md`.
+2. Nunca use o Webflow, nunca publique, nunca rode os fluxos do GitHub (Actions).
+3. Só a conversa principal faz commit e push, só com os arquivos seus, pelo nome (nunca `git add -A`). `git pull --rebase` antes de cada push. Se o push for recusado porque a outra conversa subiu algo, puxe de novo e repita; nunca `--force`. Todo commit começa com "Conta 2 D:".
+4. O repositório é público: nada de senha, link secreto, telefone, e-mail, endereço ou nascimento inteiro.
+5. Diário em `ferramentas/conta2-c/cristian/DIARIO.md`, uma linha por passo, com a hora de Brasília (`TZ=America/Sao_Paulo date`).
+6. Quem confere não é quem escreveu. O que uma só fonte diz vem atribuído a ela. A Wikipédia serve para achar, não para provar.
+7. Trabalhe sem parar e me responda na hora, em poucas linhas. As perguntas para mim vêm juntas e numeradas, no fim da sua resposta mais nova.
+
+**Leia antes:** `dossies/REGRA-QUALIDADE.md`, `dossies/MISSAO-TRAFEGO-SEO.md`, `ferramentas/conta2-c/silvio/` inteira (é o modelo, com fontes e segunda leitura) e `ferramentas/conta2-c/RETORNO-13.md`.
+
+## Hora de parar
+Amanhã, 29/12, o repositório passa por uma manutenção, que só começa depois que as duas conversas acabarem.
+1. Quando terminar, faça o último push e escreva: **"Terminei. Nada pendente de push."** Depois, nem pull nem push até eu avisar.
+2. Se às **13h de 29/12** faltar algo, suba o que está pronto, escreva "Parei. Nada pendente de push." e diga o que falta.
+3. Depois da manutenção, a sua cópia não serve mais: apague a pasta e clone de novo. Nunca use a antiga.
 
 ## O que já existe: é para aprofundar, não para começar do zero
 - O perfil está no portal, em 4 línguas: `/aventureiros-e-exploradores/cristian-dimitrius`. O corpo de hoje está em `ferramentas/conta2-c/cristian/atual-pt.html`, `-en`, `-es` e `-fr`. O que ele tem de bom fica.
@@ -52,11 +70,11 @@ De 1.200 a 1.600 palavras em português, para ser lido com gosto:
 ## Entrega, em `ferramentas/conta2-c/cristian/`
 - `corpo-pt.html`, `corpo-en.html`, `corpo-es.html`, `corpo-fr.html`, inteiros, com mapa, linha do tempo, créditos e dados estruturados. As outras línguas escritas como um nativo escreveria.
 - `campos.json`: resumo, título de busca (até 60 letras) e descrição (até 155), nas 4 línguas.
-- `FONTES.md`, `FOTOS.md`, `MUDANCAS.md` (o que mudou em relação à página de hoje e por quê) e `SEGUNDA-LEITURA.md` (outro assistente, que reabriu as fontes, com PODE ou NÃO PODE).
+- `FONTES.md` (cada fato com a fonte que você abriu e a data), `FOTOS.md`, `MUDANCAS.md` (o que mudou em relação à página de hoje e por quê) e `SEGUNDA-LEITURA.md` (outro assistente, que reabriu as fontes, com PODE ou NÃO PODE).
 - Uma linha no `dossies/QUADRO-DAS-CONTAS.md` e o `RETORNO-15.md`.
 
 ## Perguntas para o Cristian
 Escreva para mim, **aqui na conversa e não no repositório**, até 8 perguntas curtas, por ordem de importância: um retrato grande e 5 fotos que ele autoriza, com o crédito; as datas que não batem; o que ele quer destacar; o que está fazendo agora; e a história que mais gosta de contar.
 
 ## No fim
-Um prompt de retorno curto para a Conta 1: o que está pronto, o que ficou de fora e por quê, e o que depende do Cristian.
+O `RETORNO-15.md` e, na conversa, um prompt de retorno curto para eu colar na Conta 1: o que está pronto, o que ficou de fora e por quê, e o que depende do Cristian.
