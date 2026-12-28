@@ -172,11 +172,11 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 147 | Baixa | 27/12 21h40 | Desenhos para quem não tem retrato (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique de Malaca, Isabel Barreto, Shirase, Uemura, Nimuendajú, Manuel Urbano, Thomaz Reis, Maria Reiche): ele disse que pede ao ChatGPT; preparar os textos dos pedidos, sempre com legenda "ilustração" | Dizer quando |
 | 148 | Ideia | 27/12 23h25 | **Página de downloads da WAS**: logos e outros materiais. Já existe `/downloads/was-logo`; ele vai organizar a ideia. Não perguntar com pressa | Ele diz quais materiais entram e quem pode usar |
 | 153 | Média | 28/12 11h40 | Perfil do Silvio Martins: data de nascimento completa ou só o ano; perguntas para ele virão da outra conta | Perguntar ao Silvio |
-| 154 | **Alta** | 28/12 13h10 | Ícone do Duelo de ideias: 1 (setas) ou 2 (bandeirinhas)? Sugestão: 2 | Escolher |
+| 154 | Resolvida | 28/12 14h13 | Ícone do Duelo de ideias: o 2 (bandeirinhas) | Nada |
 | 155 | Resolvida | 28/12 13h16 | Todas as lives aconteceram: as seis entram na página | Nada |
-| 156 | Média | 28/12 13h10 | Os pais autorizam a arte de 14/5/2020 (Montanhismo com criança) e a capa de 28/6 (Montanha para Todos, bebê)? | Perguntar aos pais |
+| 156 | Média | 28/12 14h14 | Arte de 14/5: autorizada. Falta: os pais autorizam a capa de 28/6/2020 (Montanha para Todos, bebê), ou há outra arte? | Perguntar aos pais ou achar a arte |
 | 157 | Média | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
-| 158 | Baixa | 28/12 13h10 | Breno: artes originais das lives de 30/6 a 7/8/2020 (o vídeo cortou as laterais) e a de 30/4 com Valter Patrial | Pedir ao Breno |
+| 158 | Média | 28/12 14h13 | Lives: 85 conversas fora do portal por falta de capa em formato de post ou de vídeo. Ele vai pedir ao Breno Takahashi e à Marcella Montenegro e olhar outras pastas | Mandar o que achar |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
