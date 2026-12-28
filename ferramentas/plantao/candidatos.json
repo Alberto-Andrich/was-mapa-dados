@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-28T14:24+00:00",
+ "gerado": "2026-12-28T19:18+00:00",
  "status": {
-  "sd-sci": "ok 34 de 60",
-  "sd-env": "ok 24 de 60",
+  "sd-sci": "ok 35 de 60",
+  "sd-env": "ok 25 de 60",
   "conv": "ok 2 de 25",
   "mongabay": "ok 25 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 22 de 30",
+  "deeperblue": "ok 21 de 30",
   "divemag": "ok 8 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -15,11 +15,71 @@
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 18 de 63",
-  "gripped": "ok 10 de 10",
+  "explorersweb": "ok 16 de 63",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "02d5d4f36d",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Oswald Pereira Launches Surprise Solo Attempt on Winter Broad Peak",
+   "link": "https://explorersweb.com/oswald-pereira-launches-surprise-solo-attempt-on-winter-broad-peak/",
+   "data": "2026-12-28T18:19:34+00:00",
+   "desc": "Oswald Pereira's definition of a solo climb is as strict as Urubko's definition of winter. Urubko's presence puts a crimp on Pereira's planned climb.",
+   "img": ""
+  },
+  {
+   "id": "f3b11a6e9c",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Four stories of elephants in 2026 and their conservation challenges",
+   "link": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+   "data": "2026-12-28T16:10:56+00:00",
+   "desc": "In 2026 Mongabay reported extensively on Earth’s largest land mammals across Africa and Asia, with a focus on their conservation challenges and conflicts with people. African elephant genomes reveal ancient mixing — and modern pressures A continent-wide genomic study of savanna and forest elephants in Africa has found that both species of African elephants once roamed widely, […]",
+   "img": ""
+  },
+  {
+   "id": "04c35f8375",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Webb Telescope Brings Hidden Stars to Light",
+   "link": "https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/",
+   "data": "2026-12-28T15:33:00+00:00",
+   "desc": "This year’s final NASA/ESA/CSA James Webb Space Telescope Picture of the Month features a glowing cloudscape from 200,000 light-years away.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
+  },
+  {
+   "id": "1f716324e2",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+   "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "data": "2026-12-28T15:25:51+00:00",
+   "desc": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+   "img": ""
+  },
+  {
+   "id": "bece170f3a",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Webb Telescope Brings Hidden Stars to Light",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "data": "2026-12-28T15:13:01+00:00",
+   "desc": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+   "img": ""
+  },
   {
    "id": "dcf6298e6f",
    "feed": "mongabay",
@@ -93,6 +153,18 @@
    "img": ""
   },
   {
+   "id": "ee7c27b3d6",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "data": "2026-12-28T09:53:23+00:00",
+   "desc": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+   "img": ""
+  },
+  {
    "id": "1a69f42bad",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -102,18 +174,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/",
    "data": "2026-12-28T08:00:10+00:00",
    "desc": "Three Spaniards completed the first ascent of a technical peak near Kathmandu, where the near-vertical climbing didn't stop until 50m before the summit.",
-   "img": ""
-  },
-  {
-   "id": "464911864b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
-   "link": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
-   "data": "2026-12-28T07:46:41+00:00",
-   "desc": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped the migration routes of dozens of likely pregnant scalloped hammerhead sharks (Sphyrna lewini) in the eastern tropical Pacific Ocean, from protected areas in the region’s outer […]",
    "img": ""
   },
   {
@@ -810,30 +870,6 @@
    "link": "https://www.deeperblue.com/autonomous-vessel-to-patrol-australian-marine-parks/",
    "data": "2026-12-23T18:00:00+00:00",
    "desc": "Parks Australia and the Reef Authority have launched a joint operation using an autonomous vessel to monitor the Coral Sea and Great Barrier Reef marine parks.",
-   "img": ""
-  },
-  {
-   "id": "3697408abb",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "data": "2026-12-23T17:00:09+00:00",
-   "desc": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
-   "img": ""
-  },
-  {
-   "id": "8599d39819",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "data": "2026-12-23T16:02:41+00:00",
-   "desc": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
    "img": ""
   },
   {
@@ -1710,66 +1746,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
    "data": "2026-12-18T02:54:17+00:00",
    "desc": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-   "img": ""
-  },
-  {
-   "id": "80d651fe19",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "French Navy Recovers Diver’s Body",
-   "link": "https://www.deeperblue.com/french-navy-recovers-divers-body/",
-   "data": "2026-12-17T18:00:00+00:00",
-   "desc": "The body of a French Navy diver was recovered today after he had gone missing during a training exercise off the coast of Corsica.",
-   "img": ""
-  },
-  {
-   "id": "80795a4d96",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Northern Coalsack Nebula",
-   "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
-   "data": "2026-12-17T17:15:00+00:00",
-   "desc": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg"
-  },
-  {
-   "id": "4436ce95d6",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New Japanese Route on 6,000m Peak Near Kangchenjunga",
-   "link": "https://explorersweb.com/new-japanese-route-on-6000m-peak-near-kangchenjunga/",
-   "data": "2026-12-17T17:01:47+00:00",
-   "desc": "Despite an unplanned bivy and some frostbite, two Japanese have made a first ascent of 6,300m Kyabura Peak in eastern Nepal.",
-   "img": ""
-  },
-  {
-   "id": "de39b53619",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Dane Steadman Frees Difficult Winter Route in the High Tatras",
-   "link": "https://explorersweb.com/dane-steadman-frees-difficult-winter-route-in-the-high-tatras/",
-   "data": "2026-12-17T15:28:02+00:00",
-   "desc": "American Dane Steadman made the first winter free ascent of 'Orient Express' in Slovakia's High Tatras. It had resisted a complete free ascent for 23 years.",
-   "img": ""
-  },
-  {
-   "id": "eb32caf762",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Polish Rescuers Warn About Using Third-Party Avalanche Apps",
-   "link": "https://explorersweb.com/the-debate-over-third-party-avalanche-apps/",
-   "data": "2026-12-17T14:32:45+00:00",
-   "desc": "The Polish Tatra Mountain Rescue Service (TOPR) issued an unusual statement today warning mountain users against relying on unofficial versions of its avalanche bulletins. TOPR is concerned about the growing number of websites and applications that reproduce official forecasts but redesign their graphics, change how information is presented, or introduce their own interpretations. The organization believes these modi",
    "img": ""
   },
   {
