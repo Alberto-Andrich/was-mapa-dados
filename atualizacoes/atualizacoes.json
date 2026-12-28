@@ -1,9 +1,10 @@
 {
- "at": "2026-12-28T00:39:20Z",
+ "at": "2026-12-28T17:53:20Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 40,
+ "hoje": 24,
  "dias": {
+  "2026-12-28": 24,
   "2026-12-27": 92,
   "2026-12-26": 0,
   "2026-12-25": 2,
@@ -16,10 +17,201 @@
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
-  "2026-12-15": 30,
-  "2026-12-14": 34
+  "2026-12-15": 30
  },
  "itens": [
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ernst Haeckel",
+   "link": "https://was-mirror.webflow.io/explorers/ernst-haeckel",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nikolai Miklouho-Maclay",
+   "link": "https://was-mirror.webflow.io/explorers/nikolai-miklouho-maclay",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Serpa Pinto",
+   "link": "https://was-mirror.webflow.io/explorers/alexandre-de-serpa-pinto",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Hermenegildo Capelo",
+   "link": "https://was-mirror.webflow.io/explorers/hermenegildo-capelo",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Roberto Ivens",
+   "link": "https://was-mirror.webflow.io/explorers/roberto-ivens",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "La Condamine",
+   "link": "https://was-mirror.webflow.io/explorers/charles-marie-de-la-condamine",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Maupertuis",
+   "link": "https://was-mirror.webflow.io/explorers/pierre-louis-maupertuis",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Joseph Dalton Hooker",
+   "link": "https://was-mirror.webflow.io/explorers/joseph-dalton-hooker",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Gertrude Caton-Thompson",
+   "link": "https://was-mirror.webflow.io/explorers/gertrude-caton-thompson",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Louis Agassiz",
+   "link": "https://was-mirror.webflow.io/explorers/louis-agassiz",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Charles Frederick Hartt",
+   "link": "https://was-mirror.webflow.io/explorers/charles-frederick-hartt",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Fritz Müller",
+   "link": "https://was-mirror.webflow.io/explorers/fritz-muller",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Carlos Chagas",
+   "link": "https://was-mirror.webflow.io/explorers/carlos-chagas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Peter Habeler",
+   "link": "https://was-mirror.webflow.io/explorers/peter-habeler",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Alexander Kellas",
+   "link": "https://was-mirror.webflow.io/explorers/alexander-kellas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Anna Curtenius Roosevelt",
+   "link": "https://was-mirror.webflow.io/explorers/anna-curtenius-roosevelt",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Betty Meggers",
+   "link": "https://was-mirror.webflow.io/explorers/betty-meggers",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Max Uhle",
+   "link": "https://was-mirror.webflow.io/explorers/max-uhle",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Elisha Kent Kane",
+   "link": "https://was-mirror.webflow.io/explorers/elisha-kent-kane",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Isaac Israel Hayes",
+   "link": "https://was-mirror.webflow.io/explorers/isaac-israel-hayes",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "George W",
+   "link": "https://was-mirror.webflow.io/explorers/george-w-de-long",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ben Finney",
+   "link": "https://was-mirror.webflow.io/explorers/ben-finney",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "J Harlen Bretz",
+   "link": "https://was-mirror.webflow.io/explorers/j-harlen-bretz",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-28T12:00-03:00",
+   "hora": false,
+   "secao": "Aventureiros WAS",
+   "titulo": "Silvio Martins",
+   "link": "https://was-mirror.webflow.io/aventureiros-e-exploradores/silvio-martins",
+   "publicado": false
+  },
   {
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
@@ -146,198 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Felipe Guaman Poma de Ayala",
    "link": "https://was-mirror.webflow.io/explorers/felipe-guaman-poma-de-ayala",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Amir Mehdi",
-   "link": "https://was-mirror.webflow.io/explorers/amir-mehdi",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Agustín Lizárraga",
-   "link": "https://was-mirror.webflow.io/explorers/agustin-lizarraga",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Maria Reiche",
-   "link": "https://was-mirror.webflow.io/explorers/maria-reiche",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Katia Krafft",
-   "link": "https://was-mirror.webflow.io/explorers/katia-krafft",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Maurice Krafft",
-   "link": "https://was-mirror.webflow.io/explorers/maurice-krafft",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Encontros",
-   "link": "https://was-mirror.webflow.io/encounters",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Chamaram a intérprete para falar com o chefe",
-   "link": "https://was-mirror.webflow.io/encounters/sacagawea-cameahwait",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Ele deu meia-volta na tempestade para buscar um rival",
-   "link": "https://was-mirror.webflow.io/encounters/goss-dinelli-southern-ocean",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Eles esperavam o tempo no Ártico",
-   "link": "https://was-mirror.webflow.io/encounters/cambridge-bay-igloo-fraternidade",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "O menino achou que era um louco",
-   "link": "https://was-mirror.webflow.io/encounters/guillaumet-juan-garcia",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "O navio era inglês",
-   "link": "https://was-mirror.webflow.io/encounters/tupaia-turanganui-uawa",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Ela tremeu quando viu o filho, 25 anos depois",
-   "link": "https://was-mirror.webflow.io/encounters/crowther-afala-abeokuta",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Ele caiu do céu no meio das batatas",
-   "link": "https://was-mirror.webflow.io/encounters/gagarin-smelovka-potato-field",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Eles se achavam em guerra",
-   "link": "https://was-mirror.webflow.io/encounters/flinders-baudin-encounter-bay",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Achou um vizinho na China",
-   "link": "https://was-mirror.webflow.io/encounters/ibn-battuta-al-bushri-brothers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Os rivais do Polo Sul almoçaram juntos",
-   "link": "https://was-mirror.webflow.io/encounters/fram-terra-nova-bay-of-whales",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Quatro pararam por um homem dado por morto",
-   "link": "https://was-mirror.webflow.io/encounters/lincoln-hall-everest-2006",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Rivais na Terra, eles brindaram com sopa de beterraba",
-   "link": "https://was-mirror.webflow.io/encounters/apollo-soyuz-handshake",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Vieram do mar, a pé, com um mapa do Nilo",
-   "link": "https://was-mirror.webflow.io/encounters/speke-baker-gondokoro",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Ele procurava o amigo nos Andes",
-   "link": "https://was-mirror.webflow.io/encounters/saint-exupery-guillaumet-andes",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "O caçador de focas que falou dos mortos",
-   "link": "https://was-mirror.webflow.io/encounters/john-rae-inuit-franklin-1854",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "O homem que lhes deu água não deixou o nome",
-   "link": "https://was-mirror.webflow.io/encounters/saint-exupery-bedouin-egypt-1936",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Dois rivais do Grande Jogo jantaram na mesma tenda",
-   "link": "https://was-mirror.webflow.io/encounters/younghusband-grombchevsky-raskam-1889",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Encontros",
-   "titulo": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
-   "link": "https://was-mirror.webflow.io/encounters/bar-sauma-edward-gascony",
    "publicado": false
   }
  ]
