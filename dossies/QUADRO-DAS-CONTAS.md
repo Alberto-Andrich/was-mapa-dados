@@ -13,8 +13,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Série Encontros: **31 histórias no espelho** (1.2.2), com foto, mapa e frases entre aspas conferidas; falta só o sim do Alberto para o oficial (depois: menu, busca, ENTRADAS) | 1 | 27/12 20h10 | `ferramentas/series/encontros/aprovados/` |
-| 16 perfis de exploradores: 8 no ar (27/12, 18h35); 8 sem retrato esperam o Alberto | 1 | 27/12 18h35 | `ferramentas/exploradores-16-2026-12-27/` |
+| Encontros: ligações de volta nos perfis e guias, foto do Dinelli, faixa na home (à espera do Alberto) | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
 
 ## Entregue, à espera de conferência
@@ -31,6 +30,9 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 | Encontros, lote C: 21, 22, 23 e 24 (RETORNO-11); o 27 ficou fora | 2 | 1, 27/12 20h10: no molde, com foto e mapa; citações conferidas |
 | Encontros, lote D: 30, 31, 32, 33 e 34 (RETORNO-12) | 2 | 1, 27/12 20h10: no molde, com foto e mapa; citações conferidas, uma trocada (Bly) |
 | Encontro novo: Saint-Exupéry e Guillaumet, 1930 (escrito pela Conta 1) | 1 | no molde e no espelho, 27/12 |
+| Encontros: 31 histórias no oficial (27/12, 20h38), menu e busca | 1 | no ar |
+| 21 exploradores: os 8 do lote B e 13 novos (lista dos 12, com o casal Krafft em dois) | 1 e 2 | 1, no ar em 27/12, 21h40 |
+| Baikal, Kola e aviso em mais 6 guias russos; fichas de 60 parques russos | 1 | no ar em 27/12 |
 | Tribunal, 10 casos; Sobreviventes, 6; Onde é o fim do mundo? | 2 | 1, no ar em 27/12 |
 
 ## Aprovações que valem para as duas contas

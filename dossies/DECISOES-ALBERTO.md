@@ -834,3 +834,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 27/12, 20h17: **Roy e Michelle:** o curso foi JÁ NA ESTRADA. Saíram de São Bento do Sul, passaram (se não se engana) pelo interior de São Paulo para pegar o paramotor, vieram para Minas Gerais e ficaram na casa dele entre 1 e 2 semanas; fizeram o curso e saíram, ele acha que para o Pantanal.
 - 27/12, 20h17: **Fotos de drone da Rota Polar:** são do **Igor (Bely)**. Enquanto ele e o Ale Socci estavam lá, o Socci fez algumas e ele, umas poucas. A partir de 11/8/2022 ("talvez antes, 8 de agosto, por aí"), só o Igor.
 - 27/12, 20h17: Léo Papini ainda não respondeu sobre as fotos de 17/8. Proteção da abertura e foto do Dinelli: pediu explicação (dada às 20h25).
+- 27/12, 21h40 (feito): Encontros no oficial (20h38); ficha da Karina escondida; Baikal, Kola e 6 guias russos sem viagem; 8 exploradores do lote B (Teresa da Baviera com busto em domínio público) e 13 novos no oficial.

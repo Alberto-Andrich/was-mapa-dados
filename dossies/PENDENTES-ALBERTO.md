@@ -157,17 +157,14 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
 | 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
 | 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
-| 134 | **Alta** | 27/12 17h55 | 8 exploradores sem retrato livre (Enrique, Isabel Barreto, Faxian, Shirase, Uemura e outros): podem ir ao ar com foto de lugar? | Sim ou não |
-| 135 | Média | 27/12 17h55 | Curso com Roy e Michelle: antes da partida da Latitude 70 (17/8/2014) ou já na estrada? | Dizer |
 | 136 | **Alta** | 27/12 18h00 | Ícone da série Encontros: 1 (ponto) ou 2 (setas)? Imagem enviada no chat | Escolher |
-| 137 | Média | 27/12 18h00 | Lago Baikal e Poço de Kola: também no modelo de Yamal (sem roteiro, sem custos)? E as fichas de parques russos, sem sugestão de esqui e trilha? | Sim ou não |
-| 138 | Baixa | 27/12 18h00 | Encontro Goss e Dinelli: usar a foto livre de Dinelli na largada de 2008? | Sim ou não |
-| 139 | **Alta** (até 29/12) | 27/12 18h10 | Proteção da abertura: instalar a página "Estamos nos últimos ajustes" e a chave de emergência (testadas)? | Sim ou não |
-| 140 | **Alta** | 27/12 18h43 | Encontros no espelho (/encounters): publicar todas as histórias prontas? (a leitura pelos povos indígenas não trava: ele respondeu às 18h38) | Sim ou não |
-| 141 | Média | 27/12 18h10 | Um perfil escondido por decisão dele ainda tem a ficha de equipe, só com o nome, aberta: esconder também? | Sim ou não |
+| 138 | Média | 27/12 21h | Encontro Goss e Dinelli: usar a foto de Dinelli na largada de 2008 (domínio público; imagem foto-dinelli-2008 enviada às 20h46)? | Sim ou não |
+| 139 | **Alta** (até 29/12) | 27/12 20h25 | Proteção da abertura (página de espera e chave para segurar): explicada; instalar? Sugestão: sim | Sim ou não |
 | 142 | Média | até 30/12 | Conferir se a assinatura do Workers pago (Cloudflare) está em dia | Olhar no painel |
 | 143 | **Alta** | 27/12 18h40 | Fotos de Cambridge Bay (1 a 9) e de Gjoa Haven em 17/8 (A a I, de Leonardo Papini, com mensagem pronta para pedir autorização): quais usar, autor de cada uma, quem é o senhor da foto 5 e se autoriza | Responder |
-| 144 | Média | 27/12 18h45 | Quais dos 12 exploradores novos escrever (LISTA.md)? Sugestão: todos | Responder |
+| 145 | Média | 27/12 21h40 | Faixa dos Encontros na home, como a do Tribunal e a dos Sobreviventes? | Sim ou não |
+| 146 | Baixa | 27/12 21h40 | Foto de Amir Mehdi: no Commons, com licença livre, mas marcada como "obra própria" de 2017 (ele morreu em 1999). Está no ar com crédito; manter? | Sim ou não |
+| 147 | Baixa | 27/12 21h40 | Desenhos para quem não tem retrato (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique de Malaca, Isabel Barreto, Shirase, Uemura, Nimuendajú, Manuel Urbano, Thomaz Reis, Maria Reiche): ele disse que pede ao ChatGPT; preparar os textos dos pedidos, sempre com legenda "ilustração" | Dizer quando |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".

@@ -188,6 +188,33 @@
    "fr": "Commander la première expédition à hiverner en Antarctique, en 1898"
   }
  },
+ "agustin-lizarraga": {
+  "nasc_ano": 1865,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1912,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio Vilcanota, Cusco",
+    "en": "Vilcanota River, Cusco",
+    "es": "Río Vilcanota, Cusco",
+    "fr": "Rivière Vilcanota, Cusco"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Visitou Machu Picchu nove anos antes de Bingham e deixou o nome escrito",
+   "en": "Visited Machu Picchu nine years before Bingham and left his name in writing",
+   "es": "Visitó Machu Picchu nueve años antes que Bingham y dejó su nombre escrito",
+   "fr": "Visita le Machu Picchu neuf ans avant Bingham et y laissa son nom écrit"
+  }
+ },
  "ahmad-ibn-majid": {
   "nasc_ano": 1432,
   "nasc_aprox": true,
@@ -242,6 +269,33 @@
    "en": "Crossed the Libyan Desert in 1923 and put the mountains of Arkenu and Uweinat on the map",
    "es": "Cruzó el desierto de Libia en 1923 y puso en el mapa las montañas de Arkenu y Uweinat",
    "fr": "Traversa le désert de Libye en 1923 et porta sur la carte les monts Arkenou et Ouweinat"
+  }
+ },
+ "aida-de-acosta": {
+  "nasc_ano": 1884,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1962,
+   "aprox": false,
+   "lugar": {
+    "pt": "Bedford, Nova York",
+    "en": "Bedford, New York",
+    "es": "Bedford, Nueva York",
+    "fr": "Bedford, New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Pilotou sozinha o dirigível nº 9 de Santos-Dumont, em Paris, em junho de 1903",
+   "en": "Piloted Santos-Dumont’s airship No. 9 alone in Paris in June 1903",
+   "es": "Pilotó sola el dirigible n.º 9 de Santos-Dumont, en París, en junio de 1903",
+   "fr": "Pilota seule le dirigeable nº 9 de Santos-Dumont, à Paris, en juin 1903"
   }
  },
  "aime-bonpland": {
@@ -739,6 +793,33 @@
    "en": "Sailed the coast of Brazil and showed that America was a new continent",
    "es": "Recorrió la costa de Brasil y mostró que América era un nuevo continente",
    "fr": "Il longea la côte du Brésil et montra que l’Amérique était un nouveau continent"
+  }
+ },
+ "amir-mehdi": {
+  "nasc_ano": 1913,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1999,
+   "aprox": false,
+   "lugar": {
+    "pt": "Hassanabad, Hunza",
+    "en": "Hassanabad, Hunza",
+    "es": "Hassanabad, Hunza",
+    "fr": "Hassanabad, Hunza"
+   },
+   "pais": {
+    "pt": "Paquistão",
+    "en": "Pakistan",
+    "es": "Pakistán",
+    "fr": "Pakistan"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Levou, com Bonatti, o oxigênio da primeira subida do K2",
+   "en": "Carried, with Bonatti, the oxygen for the first ascent of K2",
+   "es": "Llevó, con Bonatti, el oxígeno de la primera ascensión del K2",
+   "fr": "Porta, avec Bonatti, l’oxygène de la première ascension du K2"
   }
  },
  "amyr-klink": {
@@ -1549,6 +1630,33 @@
    "en": "Steam navigation on the Araguaia, in 1868, and O Selvagem, in 1876",
    "es": "Navegación a vapor en el Araguaia, en 1868, y O Selvagem, en 1876",
    "fr": "Navigation à vapeur sur l’Araguaia, en 1868, et O Selvagem, en 1876"
+  }
+ },
+ "curt-nimuendaju": {
+  "nasc_ano": 1883,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1945,
+   "aprox": false,
+   "lugar": {
+    "pt": "Alto Solimões, Amazonas",
+    "en": "Upper Solimões, Amazonas",
+    "es": "Alto Solimões, Amazonas",
+    "fr": "Haut Solimões, Amazonas"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez o Mapa Etno-Histórico do Brasil, em três versões, de 1942 a 1944",
+   "en": "Made the Ethno-Historical Map of Brazil, in three versions, 1942 to 1944",
+   "es": "Hizo el Mapa Etnohistórico de Brasil, en tres versiones, de 1942 a 1944",
+   "fr": "Dressa la Carte ethno-historique du Brésil, en trois versions, de 1942 à 1944"
   }
  },
  "daniel-boone": {
@@ -2388,6 +2496,33 @@
    "en": "Crossed Antarctica alone, on skis, using only her own muscle power, in 2011–2012",
    "es": "Cruzó la Antártida sola, esquiando solo con su propia fuerza, en 2011–2012",
    "fr": "Traversa l’Antarctique seule, à ski, à la seule force de ses muscles, en 2011–2012"
+  }
+ },
+ "felipe-guaman-poma-de-ayala": {
+  "nasc_ano": {
+   "pt": "entre os anos 1530 e 1550",
+   "en": "between the 1530s and 1550s",
+   "es": "entre los años 1530 y 1550",
+   "fr": "entre les années 1530 et 1550"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "depois de 1615",
+    "en": "after 1615",
+    "es": "después de 1615",
+    "fr": "après 1615"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu a Primer nueva corónica, com 398 desenhos e um mapa-múndi",
+   "en": "Wrote the Primer nueva corónica, with 398 drawings and a world map",
+   "es": "Escribió la Primer nueva corónica, con 398 dibujos y un mapamundi",
+   "fr": "Écrivit la Primer nueva corónica, avec 398 dessins et une mappemonde"
   }
  },
  "ferdinand-hayden": {
@@ -4133,6 +4268,33 @@
    "fr": "Les 14 montagnes de plus de 8 000 mètres, de 1979 à 1987"
   }
  },
+ "joao-ribeiro-de-barros": {
+  "nasc_ano": 1900,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1947,
+   "aprox": false,
+   "lugar": {
+    "pt": "Jaú",
+    "en": "Jaú",
+    "es": "Jaú",
+    "fr": "Jaú"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou o Jahú na travessia do Atlântico Sul, em 28 de abril de 1927",
+   "en": "Commanded the Jahú across the South Atlantic on 28 April 1927",
+   "es": "Mandó el Jahú en la travesía del Atlántico Sur, el 28 de abril de 1927",
+   "fr": "Commanda le Jahú lors de la traversée de l’Atlantique Sud, le 28 avril 1927"
+  }
+ },
  "johannes-rebmann": {
   "nasc_ano": 1820,
   "nasc_aprox": false,
@@ -4631,6 +4793,33 @@
    "fr": "Commanda le Tegetthoff dans les glaces et imagina la première Année polaire internationale"
   }
  },
+ "katia-krafft": {
+  "nasc_ano": 1942,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1991,
+   "aprox": false,
+   "lugar": {
+    "pt": "Monte Unzen",
+    "en": "Mount Unzen",
+    "es": "Monte Unzen",
+    "fr": "Mont Unzen"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Analisou gases na cratera e documentou mais de 150 erupções",
+   "en": "Analysed gases at the crater and documented more than 150 eruptions",
+   "es": "Analizó gases en el cráter y documentó más de 150 erupciones",
+   "fr": "Analysa les gaz au cratère et documenta plus de 150 éruptions"
+  }
+ },
  "keish-skookum-jim": {
   "nasc_ano": 1855,
   "nasc_aprox": true,
@@ -4934,6 +5123,33 @@
    "fr": "Dirigea la commission qui délimita la zone du futur District fédéral, de 1892 à 1893"
   }
  },
+ "luiz-thomaz-reis": {
+  "nasc_ano": 1878,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1940,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Filmou Rituais e Festas Bororo, em 1916",
+   "en": "Filmed Rituais e Festas Bororo, in 1916",
+   "es": "Filmó Rituais e Festas Bororo, en 1916",
+   "fr": "Filma Rituais e Festas Bororo, en 1916"
+  }
+ },
  "lynne-cox": {
   "nasc_ano": 1957,
   "nasc_aprox": false,
@@ -4973,6 +5189,33 @@
    "fr": "Fut le pont linguistique entre les Espagnols et les peuples du Mexique, de 1519 à 1524"
   }
  },
+ "manuel-urbano-da-encarnacao": {
+  "nasc_ano": 1805,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1897,
+   "aprox": false,
+   "lugar": {
+    "pt": "Manaus",
+    "en": "Manaus",
+    "es": "Manaos",
+    "fr": "Manaus"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Subiu o Purus e navegou 20 dias pelo rio Acre, em 1861",
+   "en": "Went up the Purus and 20 days along the Acre River, in 1861",
+   "es": "Remontó el Purus y navegó 20 días por el río Acre, en 1861",
+   "fr": "Remonta le Purus et navigua 20 jours sur le rio Acre, en 1861"
+  }
+ },
  "marco-polo": {
   "nasc_ano": 1254,
   "nasc_aprox": true,
@@ -5010,6 +5253,33 @@
    "en": "First Brazilian in space, aboard the International Space Station, in 2006",
    "es": "Primer brasileño en el espacio, en la Estación Espacial Internacional, en 2006",
    "fr": "Premier Brésilien dans l’espace, à bord de la Station spatiale internationale, en 2006"
+  }
+ },
+ "maria-reiche": {
+  "nasc_ano": 1903,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1998,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lima",
+    "en": "Lima",
+    "es": "Lima",
+    "fr": "Lima"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mapeou as linhas de Nazca e conseguiu que fossem protegidas",
+   "en": "Mapped the Nazca Lines and secured their protection",
+   "es": "Cartografió las líneas de Nazca y logró que se protegieran",
+   "fr": "Cartographia les lignes de Nazca et obtint leur protection"
   }
  },
  "maria-sibylla-merian": {
@@ -5351,6 +5621,33 @@
    "en": "Leader of the French Annapurna expedition (1950) and first ascent of an 8,000er, with Louis Lachenal",
    "es": "Jefe de la expedición francesa al Annapurna (1950) y primer ascenso a un ochomil, con Louis Lachenal",
    "fr": "Chef de l’expédition française à l’Annapurna (1950) et première ascension d’un 8 000, avec Louis Lachenal"
+  }
+ },
+ "maurice-krafft": {
+  "nasc_ano": 1946,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1991,
+   "aprox": false,
+   "lugar": {
+    "pt": "Monte Unzen",
+    "en": "Mount Unzen",
+    "es": "Monte Unzen",
+    "fr": "Mont Unzen"
+   },
+   "pais": {
+    "pt": "Japão",
+    "en": "Japan",
+    "es": "Japón",
+    "fr": "Japon"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez o filme que ajudou a convencer as Filipinas do perigo do Pinatubo",
+   "en": "Made the film that helped to convince the Philippines of the danger of Pinatubo",
+   "es": "Hizo la película que ayudó a convencer a Filipinas del peligro del Pinatubo",
+   "fr": "Réalisa le film qui aida à convaincre les Philippines du danger du Pinatubo"
   }
  },
  "maya-gabeira": {
@@ -5822,6 +6119,33 @@
    "en": "Discovered the prehistoric sculptures of Montespan and explored the great chasms of the Pyrenees",
    "es": "Descubrió las esculturas prehistóricas de Montespan y exploró las grandes simas de los Pirineos",
    "fr": "Il découvrit les sculptures préhistoriques de Montespan et explora les grands gouffres des Pyrénées"
+  }
+ },
+ "octavie-coudreau": {
+  "nasc_ano": 1867,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1938,
+   "aprox": false,
+   "lugar": {
+    "pt": "Sonnac",
+    "en": "Sonnac",
+    "es": "Sonnac",
+    "fr": "Sonnac"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou cinco expedições a rios da Amazônia entre 1900 e 1906",
+   "en": "Led five expeditions to rivers of the Amazon between 1900 and 1906",
+   "es": "Dirigió cinco expediciones a ríos de la Amazonia entre 1900 y 1906",
+   "fr": "Dirigea cinq expéditions sur des rivières d’Amazonie entre 1900 et 1906"
   }
  },
  "odoric-of-pordenone": {
@@ -7214,6 +7538,33 @@
    "en": "The voyage of the raft Kon-Tiki, with five companions, from Peru to Polynesia, in 1947",
    "es": "El viaje de la balsa Kon-Tiki, con cinco compañeros, de Perú a Polinesia, en 1947",
    "fr": "Le voyage du radeau Kon-Tiki, avec cinq compagnons, du Pérou à la Polynésie, en 1947"
+  }
+ },
+ "tom-crean": {
+  "nasc_ano": 1877,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1938,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cork",
+    "en": "Cork",
+    "es": "Cork",
+    "fr": "Cork"
+   },
+   "pais": {
+    "pt": "Irlanda",
+    "en": "Ireland",
+    "es": "Irlanda",
+    "fr": "Irlande"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Andou 56 km sozinho no gelo para salvar Edward Evans, em fevereiro de 1912",
+   "en": "Walked 56 km alone over the ice to save Edward Evans in February 1912",
+   "es": "Caminó 56 km solo sobre el hielo para salvar a Edward Evans, en febrero de 1912",
+   "fr": "Marcha 56 km seul sur la glace pour sauver Edward Evans, en février 1912"
   }
  },
  "tupaia": {

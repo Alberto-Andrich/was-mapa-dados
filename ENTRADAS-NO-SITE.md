@@ -7,6 +7,27 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 27/12 · Grandes exploradores · Faxian · /explorers/faxian · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Ibn Fadlan · /explorers/ibn-fadlan · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Ibn Jubayr · /explorers/ibn-jubayr · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Enrique de Malaca · /explorers/enrique-of-malacca · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Isabel Barreto · /explorers/isabel-barreto · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Nobu Shirase · /explorers/nobu-shirase · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Naomi Uemura · /explorers/naomi-uemura · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Teresa da Baviera · /explorers/therese-of-bavaria · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · João Ribeiro de Barros · /explorers/joao-ribeiro-de-barros · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Aida de Acosta · /explorers/aida-de-acosta · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Tom Crean · /explorers/tom-crean · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Octavie Coudreau · /explorers/octavie-coudreau · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Curt Nimuendajú · /explorers/curt-nimuendaju · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Manuel Urbano da Encarnação · /explorers/manuel-urbano-da-encarnacao · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Luiz Thomaz Reis · /explorers/luiz-thomaz-reis · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Felipe Guaman Poma de Ayala · /explorers/felipe-guaman-poma-de-ayala · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Amir Mehdi · /explorers/amir-mehdi · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Agustín Lizárraga · /explorers/agustin-lizarraga · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Maria Reiche · /explorers/maria-reiche · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Katia Krafft · /explorers/katia-krafft · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
+- 27/12 · Grandes exploradores · Maurice Krafft · /explorers/maurice-krafft · alimenta: categorias, mini-mapa, mapa dos exploradores, linha do tempo, Neste dia, busca, guias
 - 27/12 · Encontros · Encontros: quando dois caminhos se cruzam (série nova, entrada) · /encounters · alimenta: menu Histórias, busca; falta: faixa da home (decisão do Alberto)
 - 27/12 · Encontros · Chamaram a intérprete para falar com o chefe. Era o irmão dela · /encounters/sacagawea-cameahwait · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias
 - 27/12 · Encontros · Ele deu meia-volta na tempestade para buscar um rival · /encounters/goss-dinelli-southern-ocean · alimenta: página de entrada, busca; falta: ligações de volta nos perfis e guias

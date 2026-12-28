@@ -232,6 +232,106 @@
   "/explorers/evliya-celebi": [
    "Evliya Celebi",
    "Evliya"
+  ],
+  "/explorers/faxian": [
+   "Fa-Hien",
+   "Fa Hien",
+   "Fa-hsien",
+   "Fa Hsien",
+   "Fah-Hian"
+  ],
+  "/explorers/ibn-fadlan": [
+   "Ahmad ibn Fadlan",
+   "Ibn Fadhlan",
+   "Ibn Faḍlān"
+  ],
+  "/explorers/ibn-jubayr": [
+   "Ibn Jubair",
+   "Ibn Yubair",
+   "Ibn Djubayr"
+  ],
+  "/explorers/enrique-of-malacca": [
+   "Enrique de Malaca",
+   "Enrique of Malacca",
+   "Enrique de Malacca",
+   "Henrique de Malaca",
+   "Panglima Awang"
+  ],
+  "/explorers/isabel-barreto": [
+   "Isabel Barreto de Castro"
+  ],
+  "/explorers/nobu-shirase": [
+   "Shirase Nobu",
+   "Shirase"
+  ],
+  "/explorers/naomi-uemura": [
+   "Uemura Naomi",
+   "Uemura"
+  ],
+  "/explorers/therese-of-bavaria": [
+   "Therese von Bayern",
+   "Teresa da Baviera",
+   "Therese da Baviera",
+   "Therese of Bavaria",
+   "Princess Therese of Bavaria",
+   "Teresa de Baviera",
+   "Thérèse de Bavière"
+  ],
+  "/explorers/joao-ribeiro-de-barros": [
+   "Ribeiro de Barros",
+   "Comandante João Ribeiro de Barros"
+  ],
+  "/explorers/aida-de-acosta": [
+   "Aida D’Acosta",
+   "Aida de Acosta Root",
+   "Aida Breckinridge",
+   "Aida de Acosta Breckinridge"
+  ],
+  "/explorers/tom-crean": [
+   "Thomas Crean"
+  ],
+  "/explorers/octavie-coudreau": [
+   "Marie Octavie Coudreau",
+   "Octavie Renard-Coudreau",
+   "Madame Coudreau"
+  ],
+  "/explorers/curt-nimuendaju": [
+   "Curt Unckel",
+   "Nimuendajú",
+   "Curt Nimuendaju",
+   "Nimuendaju"
+  ],
+  "/explorers/manuel-urbano-da-encarnacao": [
+   "Manoel Urbano da Encarnação"
+  ],
+  "/explorers/luiz-thomaz-reis": [
+   "Thomaz Reis",
+   "Major Thomaz Reis",
+   "Luiz Tomás Reis",
+   "Major Reis"
+  ],
+  "/explorers/felipe-guaman-poma-de-ayala": [
+   "Guaman Poma",
+   "Guamán Poma",
+   "Guaman Poma de Ayala",
+   "Guamán Poma de Ayala",
+   "Huamán Poma",
+   "Waman Puma"
+  ],
+  "/explorers/amir-mehdi": [
+   "Amir Mahdi",
+   "Hunza Mehdi"
+  ],
+  "/explorers/agustin-lizarraga": [
+   "Agustín Lizárraga Ruiz",
+   "Agustin Lizarraga"
+  ],
+  "/explorers/maria-reiche": [
+   "María Reiche",
+   "Maria Reiche-Grosse"
+  ],
+  "/explorers/katia-krafft": [
+   "Katia Conrad"
   ]
  },
  "o": {
