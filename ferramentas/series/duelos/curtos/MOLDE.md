@@ -1,0 +1,6 @@
+# Duelo curto (28/12/2026, 19h45: o Alberto quer 50 cartões na abertura)
+O cartão abre ali mesmo e conta o duelo em pouco texto, nas 4 línguas. Os melhores ganham página inteira depois. Valem todas as regras do `../LEIA.md` (sem falso empate, racismo às claras, frase justa, ouvir quem era o assunto).
+Um arquivo por grupo, `grupoX.json`, lista de objetos:
+slug (inglês, com hífens), ordem, lugar{pt,en,es,fr}, anos, area (terra, ceu, vida, povos, mar, gelo, corpo, mapas, natureza-protegida, tecnica), fim ("prova" | "pedacos" | "valores" | "aberto"),
+titulo{4} ("Fulano x Beltrano: tema"), pergunta{4} (até 12 palavras), a{nome, quem{4} até 10 palavras, ideia{4} até 20 palavras}, b{idem}, historia{4} (110 a 150 palavras: a cena, o que cada um defendia, o que decidiu), viagem{4} (até 25 palavras: a viagem, medida ou experiência que foi a juíza), errado{4} (até 35 palavras: o que se conta errado), ligacoes (endereços nossos conferidos em v1/busca/indice.json), imagem{arquivo exato no Commons, autor, licenca, alt{4}} (domínio público ou CC; nada de gente nua ou medida), fontes[{titulo,url}] (2 a 4, abertas agora; não basta a LISTA).
+Português do Brasil simples e caloroso, sem travessão, sem frase de efeito, sem "não é só X, é Y". en, es e fr naturais. Todo duelo tem de ter viagem, expedição, medida em campo ou contato entre povos.
