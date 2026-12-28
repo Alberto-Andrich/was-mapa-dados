@@ -15,10 +15,12 @@
 ## 0. Antes
 1. Alberto escolhe o ícone (`icone/opcoes-icone.png`).
 2. Os textos nas 4 línguas em `../textos/`, lidos por quem não escreveu.
-3. **Fotos:** `imagens.json`. O rascunho `imagens-RASCUNHO.json` traz os nomes que os textos pedem (só pt). Papéis: `abertura`, `a`, `b`, `corpo`. Cada uma com `arquivo`, `leg` e `alt` nas 4 línguas; `pos` se o corte do rosto precisar. Enquanto houver `@` na legenda ou no alt, a foto não entra. Passar os nomes por "Fotos leves" (`ferramentas/fotos-leves/commons-capas-2.txt`). **O retrato só aparece se houver o dos dois lados.**
-4. **Mapas:** `mapas.json`, um por duelo. Formato na função `mapa` de `montar.py`; exemplo em `teste/mapas.json`. Coordenada só com fonte.
-5. `ORDEM` e `DATA` em `montar.py`.
-6. Foto de compartilhamento da entrada: `og-entrada-1.0.0.jpg`, 1200 x 630, em `v1-novos/series/duelos/`. **Ainda não existe.** Cabeças inteiras.
+3. **Fotos:** `imagens.json`, pronto em 28/12/2026, nas 4 línguas. Papéis: `abertura`, `a`, `b`, `corpo`. `pos` acerta o corte no retrato e no cartão. `casa` = arquivo nosso; `reserva` = foto usada enquanto a principal não chega. **O retrato só aparece se houver o dos dois lados:** hoje, Haeckel e Agassiz.
+   - Pedir as de `FOTOS-A-PEDIR.txt` em "Fotos leves". Quando chegarem: `recorta.py` (corta o retrato de Muir; olhar), depois `--gera`. Muir x Pinchot ganha os retratos e o canal ganha foto grande, sem mexer em mais nada.
+   - Não usar: Wegener com Villumsen (direitos em dúvida), "Jacques Cassini.png" (é o pai), Blount 1904 (pode não ser livre fora dos Estados Unidos).
+4. **Mapas:** `mapas.json`, um por duelo, pronto. Fontes em `MAPAS-FONTES.md`.
+5. `ORDEM` está posta; conferir `DATA` em `montar.py`.
+6. Foto de compartilhamento da entrada: `og-entrada-1.0.0.jpg`, pronta em `v1-novos/series/duelos/`.
 ```
 python3 -B ferramentas/series/duelos/estrutura/montar.py            # confere; tem de dizer OK
 python3 -B ferramentas/series/duelos/estrutura/montar.py --gera     # páginas, css, js e webflow.json
@@ -28,7 +30,7 @@ MF=/tmp/mf PG=ferramentas/series/duelos/estrutura/v1-novos/series/duelos/ DUELO=
 Ligação para perfil que ainda não está no ar vira texto simples, com aviso. Quando o perfil entrar na busca, gerar versão nova.
 
 ## 1. Arquivos
-1. `v1-novos/series/duelos/` → `v1/series/duelos/`. Conferir que lá ainda não há nada com o mesmo número.
+1. `v1-novos/series/duelos/` → `v1/series/duelos/`. Conferir que lá ainda não há nada com o mesmo número. **E `v1-novos/leves-h/` → `v1/leves-h/`** (recortes e o desenho do canal, de `desenho-canal.svg`): sem eles, há foto quebrada em Haeckel, Wallace e Agassiz.
 2. O ícone escolhido → `v1/icones-cabecalho/duelos-1.svg` (o nome final é este, mesmo se for a opção 2).
 3. `git status` antes de enviar: `roda.sh` e `sobe.sh` levam trabalho dos outros.
 4. `bash ferramentas/cms/espera-worker.sh` até PRONTO. **`worker/corpos.js` ainda não:** é o passo 6.

@@ -1,0 +1,41 @@
+{
+ "data": "2026-12-28",
+ "hora": 15,
+ "lotes": {
+  "N": ["haeckel", "maclay", "serpa", "capelo", "ivens", "lacondamine", "maupertuis", "hooker", "catonthompson"],
+  "A": ["agassiz", "hartt", "muller", "chagas"],
+  "C": ["habeler", "kellas", "roosevelt", "meggers", "uhle"],
+  "D": ["kane", "hayes", "delong", "finney", "bretz"]
+ },
+ "pastas": {
+  "haeckel": "exploradores-novos-2026-12-28", "maclay": "exploradores-novos-2026-12-28",
+  "serpa": "exploradores-serpa-capelo-ivens-2026-12-28", "capelo": "exploradores-serpa-capelo-ivens-2026-12-28", "ivens": "exploradores-serpa-capelo-ivens-2026-12-28",
+  "lacondamine": "exploradores-duelos-b-2026-12-28", "maupertuis": "exploradores-duelos-b-2026-12-28", "hooker": "exploradores-duelos-b-2026-12-28", "catonthompson": "exploradores-duelos-b-2026-12-28",
+  "agassiz": "exploradores-duelos-a-2026-12-28", "hartt": "exploradores-duelos-a-2026-12-28", "muller": "exploradores-duelos-a-2026-12-28", "chagas": "exploradores-duelos-a-2026-12-28",
+  "habeler": "exploradores-duelos-c-2026-12-28", "kellas": "exploradores-duelos-c-2026-12-28", "roosevelt": "exploradores-duelos-c-2026-12-28", "meggers": "exploradores-duelos-c-2026-12-28", "uhle": "exploradores-duelos-c-2026-12-28",
+  "kane": "exploradores-duelos-d-2026-12-28", "hayes": "exploradores-duelos-d-2026-12-28", "delong": "exploradores-duelos-d-2026-12-28", "finney": "exploradores-duelos-d-2026-12-28", "bretz": "exploradores-duelos-d-2026-12-28"
+ },
+ "fotos_antigas": [],
+ "lugares": {
+  "haeckel": {"sri-lanka": "6b09a7ea7c49f3e171b5d53f", "mount-teide": "6b08657cb212b4f6a934c20e", "timanfaya-national-park": "6b0873f650c94a87454de9dc"},
+  "maclay": {"timanfaya-national-park": "6b0873f650c94a87454de9dc"},
+  "serpa": {"victoria-falls": "6b26c06b39313c73143abb66"},
+  "capelo": {"kalandula-falls": "6b26e801148ae582fbe084f1"},
+  "ivens": {"kalandula-falls": "6b26e801148ae582fbe084f1"},
+  "lacondamine": {"manaus-meeting-of-waters": "6b2ce5128252e34827017d67"},
+  "maupertuis": {"rovaniemi-finnish-lapland": "6b2c4dafb44bdc67fadbe90f"},
+  "hooker": {"kangchenjunga": "6b09a1ca6c30278462327eb3"},
+  "catonthompson": {"great-zimbabwe": "6b2d5d5a6c83cbee27e502e3"},
+  "agassiz": {"jungfrau-lauterbrunnen": "6b2c2d71c8e43fc494562812", "manaus-meeting-of-waters": "6b2ce5128252e34827017d67", "tijuca-national-park": "6b16679458273d45b9576a80"},
+  "hartt": {"abrolhos-marine-national-park": "6b1668f9a34a2763fac51eac"},
+  "chagas": {"manaus-meeting-of-waters": "6b2ce5128252e34827017d67"},
+  "habeler": {"mount-everest": "6b098113de100dd4fdedcf01", "gasherbrum-i": "6b09d920111c6a49eae32b66", "kangchenjunga": "6b09a1ca6c30278462327eb3", "nanga-parbat": "6b09ce93565d53af104406b6"},
+  "kellas": {"kangchenjunga": "6b09a1ca6c30278462327eb3"},
+  "roosevelt": {"marajo-island": "6b245236c639fe16007245c6"},
+  "meggers": {"marajo-island": "6b245236c639fe16007245c6"},
+  "uhle": {"tiwanaku": "6b2ce5128252e34827017d58"},
+  "delong": {"lena-delta": "6b30b6bdf320c61ed94d0aac", "bering-strait": "6b09b77c43430a9928f77a63"},
+  "finney": {"tahiti": "6b09894e05f96e428b8de995"},
+  "bretz": {"carlsbad-caverns": "6b1457d8d30efcd557876f00"}
+ }
+}

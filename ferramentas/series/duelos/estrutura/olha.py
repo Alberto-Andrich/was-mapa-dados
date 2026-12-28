@@ -18,7 +18,8 @@ def arq(u):   # endereço do Worker -> arquivo do disco. Primeiro o que está ne
     p=urllib.parse.unquote(u); 
     if p.startswith('v1/series/duelos/'): return PG+'/'+p.split('/')[-1]
     if p=='v1/icones-cabecalho/duelos-1.svg': return f"{A}/icone/duelos-{os.environ.get('ICONE','1')}.svg"
-    return R+'/'+p
+    n=A+'/v1-novos/'+p[3:]   # recorte ou desenho nosso que ainda não subiu
+    return n if p.startswith('v1/leves-h/') and not os.path.isfile(R+'/'+p) and os.path.isfile(n) else R+'/'+p
 perdidos=set()
 def rota(tema,corpo):
     def f(r):

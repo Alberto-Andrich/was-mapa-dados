@@ -1,1 +1,812 @@
-{}
+{
+ "haeckel-maclay-human-races": {
+  "v": {
+   "globo": [
+    90,
+    30
+   ],
+   "gz": 0.3
+  },
+  "cap": {
+   "pt": "Da universidade de Haeckel, na Alemanha, à costa onde Maclay foi viver.",
+   "en": "From Haeckel’s university in Germany to the coast where Maclay went to live.",
+   "es": "De la universidad de Haeckel, en Alemania, a la costa donde Maclay fue a vivir.",
+   "fr": "De l’université de Haeckel, en Allemagne, à la côte où Maclay alla vivre."
+  },
+  "pts": [
+   [
+    -5.4894,
+    145.8138,
+    "poi",
+    {
+     "pt": "Bongu, baía Astrolabe",
+     "en": "Bongu, Astrolabe Bay",
+     "es": "Bongu, bahía Astrolabe",
+     "fr": "Bongu, baie de l’Astrolabe"
+    },
+    {
+     "pt": "1871 a 1877",
+     "en": "1871 to 1877",
+     "es": "1871 a 1877",
+     "fr": "1871 à 1877"
+    },
+    {
+     "pt": "Aldeia de Kolle, que levou o menino Siroya até Maclay. Foi nesta costa que Maclay viveu 15 meses, a partir de 20 de setembro de 1871, e voltou em 1876.",
+     "en": "Village of Kolle, who brought the boy Siroya to Maclay. On this coast Maclay lived for 15 months from 20 September 1871, and he came back in 1876.",
+     "es": "Aldea de Kolle, que llevó al niño Siroya hasta Maclay. En esta costa vivió Maclay 15 meses, desde el 20 de septiembre de 1871, y volvió en 1876.",
+     "fr": "Village de Kolle, qui amena le garçon Siroya à Maclay. Sur cette côte, Maclay vécut 15 mois à partir du 20 septembre 1871, puis revint en 1876."
+    }
+   ],
+   [
+    50.9272,
+    11.5861,
+    "cid",
+    {
+     "pt": "Jena, Alemanha",
+     "en": "Jena, Germany",
+     "es": "Jena, Alemania",
+     "fr": "Iéna, Allemagne"
+    },
+    {
+     "pt": "1868 e 2019",
+     "en": "1868 and 2019",
+     "es": "1868 y 2019",
+     "fr": "1868 et 2019"
+    },
+    {
+     "pt": "Onde Haeckel ensinava e onde Maclay estudou. Em 2019, na mesma cidade, quatro cientistas declararam que raças humanas não têm base biológica.",
+     "en": "Where Haeckel taught and Maclay studied. In 2019, in the same city, four scientists declared that human races have no biological basis.",
+     "es": "Donde Haeckel enseñaba y donde estudió Maclay. En 2019, en la misma ciudad, cuatro científicos declararon que las razas humanas no tienen base biológica.",
+     "fr": "Là où Haeckel enseignait et où Maclay étudia. En 2019, dans la même ville, quatre scientifiques déclarèrent que les races humaines n’ont pas de base biologique."
+    }
+   ],
+   [
+    28.0,
+    -16.0,
+    "poi",
+    {
+     "pt": "Ilhas Canárias",
+     "en": "Canary Islands",
+     "es": "Islas Canarias",
+     "fr": "Îles Canaries"
+    },
+    {
+     "pt": "1866",
+     "en": "1866",
+     "es": "1866",
+     "fr": "1866"
+    },
+    {
+     "pt": "Maclay foi com Haeckel, como assistente, e estudou esponjas. O ponto marca o arquipélago, não uma ilha.",
+     "en": "Maclay went with Haeckel as his assistant and studied sponges. The point marks the archipelago, not one island.",
+     "es": "Maclay fue con Haeckel, como asistente, y estudió esponjas. El punto marca el archipiélago, no una isla.",
+     "fr": "Maclay y accompagna Haeckel comme assistant et étudia les éponges. Le point marque l’archipel, pas une île."
+    }
+   ]
+  ]
+ },
+ "wallace-hampden-flat-earth": {
+  "v": {
+   "globo": [
+    0.2954,
+    52.5556
+   ],
+   "gz": 5.0,
+   "mz": 12
+  },
+  "cap": {
+   "pt": "O trecho reto do canal Old Bedford, com seis milhas entre as duas pontes. As posições são aproximadas.",
+   "en": "The straight stretch of the Old Bedford River, six miles between the two bridges. The positions are approximate.",
+   "es": "El tramo recto del canal Old Bedford, con seis millas entre los dos puentes. Las posiciones son aproximadas.",
+   "fr": "Le tronçon rectiligne du canal Old Bedford, six milles entre les deux ponts. Les positions sont approximatives."
+  },
+  "pts": [
+   [
+    52.5556,
+    0.2954,
+    "poi",
+    {
+     "pt": "O mastro do meio (aprox.)",
+     "en": "The middle mast (approx.)",
+     "es": "El mástil del medio (aprox.)",
+     "fr": "Le mât du milieu (approx.)"
+    },
+    {
+     "pt": "5 de março de 1870",
+     "en": "5 March 1870",
+     "es": "5 de marzo de 1870",
+     "fr": "5 mars 1870"
+    },
+    {
+     "pt": "A três milhas de cada ponte, um mastro com dois discos vermelhos. Pela luneta grande, os dois apareceram acima da ponte distante. O ponto é o meio da linha entre as pontes.",
+     "en": "Three miles from each bridge stood a mast with two red discs. Through the large telescope, both appeared above the distant bridge. The point is the middle of the line between the bridges.",
+     "es": "A tres millas de cada puente, un mástil con dos discos rojos. Por el telescopio grande, los dos aparecieron por encima del puente lejano. El punto es la mitad de la línea entre los puentes.",
+     "fr": "À trois milles de chaque pont, un mât portait deux disques rouges. Dans la grande lunette, tous deux apparurent au-dessus du pont lointain. Le point est le milieu de la ligne entre les ponts."
+    }
+   ],
+   [
+    52.521,
+    0.2527,
+    "poi",
+    {
+     "pt": "Ponte de Welney (aprox.)",
+     "en": "Welney Bridge (approx.)",
+     "es": "Puente de Welney (aprox.)",
+     "fr": "Pont de Welney (approx.)"
+    },
+    null,
+    {
+     "pt": "Uma das duas pontas da experiência.",
+     "en": "One of the two ends of the experiment.",
+     "es": "Uno de los dos extremos del experimento.",
+     "fr": "L’une des deux extrémités de l’expérience."
+    }
+   ],
+   [
+    52.5903,
+    0.338,
+    "poi",
+    {
+     "pt": "Ponte Old Bedford (aprox.)",
+     "en": "Old Bedford Bridge (approx.)",
+     "es": "Puente Old Bedford (aprox.)",
+     "fr": "Pont Old Bedford (approx.)"
+    },
+    null,
+    {
+     "pt": "A outra ponta. O ponto marca o lugarejo de Salters Lode, junto ao fim do canal.",
+     "en": "The other end. The point marks the hamlet of Salters Lode, near the end of the canal.",
+     "es": "El otro extremo. El punto marca el caserío de Salters Lode, junto al final del canal.",
+     "fr": "L’autre extrémité. Le point marque le hameau de Salters Lode, près du bout du canal."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      0.2527,
+      52.521
+     ],
+     [
+      0.2954,
+      52.5556
+     ],
+     [
+      0.338,
+      52.5903
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A linha de visão (aproximada)",
+     "en": "The line of sight (approximate)",
+     "es": "La línea de visión (aproximada)",
+     "fr": "La ligne de visée (approximative)"
+    },
+    {
+     "pt": "Seis milhas, quase dez quilômetros, de uma ponte à outra.",
+     "en": "Six miles, almost ten kilometres, from one bridge to the other.",
+     "es": "Seis millas, casi diez kilómetros, de un puente al otro.",
+     "fr": "Six milles, près de dix kilomètres, d’un pont à l’autre."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "agassiz-hartt-muller-amazon-glacier": {
+  "v": {
+   "globo": [
+    -52,
+    -14
+   ],
+   "gz": 1.35
+  },
+  "cap": {
+   "pt": "Os dois lugares do Brasil onde a tese de Agassiz caiu, um no Pará e outro em Santa Catarina.",
+   "en": "The two places in Brazil where Agassiz’s thesis fell, one in Pará and one in Santa Catarina.",
+   "es": "Los dos lugares de Brasil donde cayó la tesis de Agassiz, uno en Pará y otro en Santa Catarina.",
+   "fr": "Les deux lieux du Brésil où tomba la thèse d’Agassiz, l’un au Pará, l’autre à Santa Catarina."
+  },
+  "pts": [
+   [
+    -2.0022,
+    -54.181,
+    "poi",
+    {
+     "pt": "Ererê, Monte Alegre",
+     "en": "Ererê, Monte Alegre",
+     "es": "Ererê, Monte Alegre",
+     "fr": "Ererê, Monte Alegre"
+    },
+    {
+     "pt": "1870 e 1871",
+     "en": "1870 and 1871",
+     "es": "1870 y 1871",
+     "fr": "1870 et 1871"
+    },
+    {
+     "pt": "Agassiz viu aqui blocos trazidos pelo gelo. Hartt voltou com guias do lugar e achou diorito apodrecido no próprio chão. O ponto marca o povoado.",
+     "en": "Here Agassiz saw boulders carried by ice. Hartt came back with local guides and found diorite that had rotted in place. The point marks the village.",
+     "es": "Aquí Agassiz vio bloques traídos por el hielo. Hartt volvió con guías del lugar y halló diorita descompuesta en el propio suelo. El punto marca el poblado.",
+     "fr": "Ici, Agassiz vit des blocs apportés par la glace. Hartt revint avec des guides du lieu et trouva de la diorite décomposée sur place. Le point marque le village."
+    }
+   ],
+   [
+    -27.5969,
+    -48.5489,
+    "cid",
+    {
+     "pt": "Desterro, hoje Florianópolis",
+     "en": "Desterro, now Florianópolis",
+     "es": "Desterro, hoy Florianópolis",
+     "fr": "Desterro, aujourd’hui Florianópolis"
+    },
+    {
+     "pt": "1863",
+     "en": "1863",
+     "es": "1863",
+     "fr": "1863"
+    },
+    {
+     "pt": "Fritz Müller achou no mar a larva de camarão que combinava com Darwin. Em 7 de setembro de 1863, assinou aqui o prefácio de Für Darwin.",
+     "en": "In the sea here Fritz Müller found the shrimp larva that agreed with Darwin. On 7 September 1863 he signed the preface of Für Darwin in this town.",
+     "es": "Fritz Müller halló en el mar la larva de camarón que concordaba con Darwin. El 7 de septiembre de 1863 firmó aquí el prólogo de Für Darwin.",
+     "fr": "Fritz Müller trouva en mer la larve de crevette qui s’accordait avec Darwin. Le 7 septembre 1863, il signa ici la préface de Für Darwin."
+    }
+   ],
+   [
+    -26.9089,
+    -49.0722,
+    "cid",
+    {
+     "pt": "Blumenau",
+     "en": "Blumenau",
+     "es": "Blumenau",
+     "fr": "Blumenau"
+    },
+    {
+     "pt": "1852",
+     "en": "1852",
+     "es": "1852",
+     "fr": "1852"
+    },
+    {
+     "pt": "A colônia onde Müller chegou em 1852.",
+     "en": "The colony where Müller arrived in 1852.",
+     "es": "La colonia a la que Müller llegó en 1852.",
+     "fr": "La colonie où Müller arriva en 1852."
+    }
+   ]
+  ]
+ },
+ "newton-cassini-shape-of-the-earth": {
+  "v": {
+   "globo": [
+    -38,
+    40
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "As três medidas da briga: a França, a Lapônia e os Andes. As linhas ligam as pontas de cada medida.",
+   "en": "The three measurements behind the quarrel: France, Lapland and the Andes. The lines join the two ends of each one.",
+   "es": "Las tres medidas de la disputa: Francia, Laponia y los Andes. Las líneas unen los extremos de cada una.",
+   "fr": "Les trois mesures de la querelle : la France, la Laponie et les Andes. Les lignes relient les deux bouts de chacune."
+  },
+  "pts": [
+   [
+    66.8075,
+    24.007,
+    "poi",
+    {
+     "pt": "Kittisvaara, Lapônia",
+     "en": "Kittisvaara, Lapland",
+     "es": "Kittisvaara, Laponia",
+     "fr": "Kittisvaara, Laponie"
+    },
+    {
+     "pt": "1736 e 1737",
+     "en": "1736 and 1737",
+     "es": "1736 y 1737",
+     "fr": "1736 et 1737"
+    },
+    {
+     "pt": "A ponta norte da medida de Maupertuis. O grau daqui deu cerca de 111,9 quilômetros, mais longo que o dos Andes.",
+     "en": "The northern end of Maupertuis’s measurement. A degree here came to about 111.9 kilometres, longer than in the Andes.",
+     "es": "El extremo norte de la medida de Maupertuis. El grado aquí dio unos 111,9 kilómetros, más largo que el de los Andes.",
+     "fr": "L’extrémité nord de la mesure de Maupertuis. Le degré y donna environ 111,9 kilomètres, plus long que celui des Andes."
+    }
+   ],
+   [
+    65.85,
+    24.1438,
+    "cid",
+    {
+     "pt": "Tornio",
+     "en": "Tornio",
+     "es": "Tornio",
+     "fr": "Tornio"
+    },
+    {
+     "pt": "1736 e 1737",
+     "en": "1736 and 1737",
+     "es": "1736 y 1737",
+     "fr": "1736 et 1737"
+    },
+    {
+     "pt": "A ponta sul: a torre da igreja da cidade.",
+     "en": "The southern end: the tower of the town’s church.",
+     "es": "El extremo sur: la torre de la iglesia de la ciudad.",
+     "fr": "L’extrémité sud : le clocher de l’église de la ville."
+    }
+   ],
+   [
+    51.0383,
+    2.3775,
+    "cid",
+    {
+     "pt": "Dunquerque",
+     "en": "Dunkirk",
+     "es": "Dunkerque",
+     "fr": "Dunkerque"
+    },
+    {
+     "pt": "1718",
+     "en": "1718",
+     "es": "1718",
+     "fr": "1718"
+    },
+    {
+     "pt": "A ponta norte da linha dos Cassini, que atravessa a França.",
+     "en": "The northern end of the Cassinis’ line, which crosses France.",
+     "es": "El extremo norte de la línea de los Cassini, que cruza Francia.",
+     "fr": "L’extrémité nord de la ligne des Cassini, qui traverse la France."
+    }
+   ],
+   [
+    42.6986,
+    2.8956,
+    "cid",
+    {
+     "pt": "Perpignan",
+     "en": "Perpignan",
+     "es": "Perpignan",
+     "fr": "Perpignan"
+    },
+    {
+     "pt": "1718",
+     "en": "1718",
+     "es": "1718",
+     "fr": "1718"
+    },
+    {
+     "pt": "A ponta sul. O grau do norte saiu mais curto que o do sul, e Jacques Cassini concluiu que a Terra era alongada.",
+     "en": "The southern end. The northern degree came out shorter than the southern one, and Jacques Cassini concluded that the Earth was elongated.",
+     "es": "El extremo sur. El grado del norte salió más corto que el del sur, y Jacques Cassini concluyó que la Tierra era alargada.",
+     "fr": "L’extrémité sud. Le degré du nord parut plus court que celui du sud, et Jacques Cassini conclut que la Terre était allongée."
+    }
+   ],
+   [
+    -0.22,
+    -78.5125,
+    "cid",
+    {
+     "pt": "Quito",
+     "en": "Quito",
+     "es": "Quito",
+     "fr": "Quito"
+    },
+    {
+     "pt": "1735 a 1743",
+     "en": "1735 to 1743",
+     "es": "1735 a 1743",
+     "fr": "1735 à 1743"
+    },
+    {
+     "pt": "O norte da medida dos Andes. Um grau perto do equador deu cerca de 110,6 quilômetros.",
+     "en": "The north of the Andes measurement. A degree near the equator came to about 110.6 kilometres.",
+     "es": "El norte de la medida de los Andes. Un grado cerca del ecuador dio unos 110,6 kilómetros.",
+     "fr": "Le nord de la mesure des Andes. Un degré près de l’équateur donna environ 110,6 kilomètres."
+    }
+   ],
+   [
+    -2.8974,
+    -79.0045,
+    "cid",
+    {
+     "pt": "Cuenca",
+     "en": "Cuenca",
+     "es": "Cuenca",
+     "fr": "Cuenca"
+    },
+    {
+     "pt": "1739",
+     "en": "1739",
+     "es": "1739",
+     "fr": "1739"
+    },
+    {
+     "pt": "O sul da medida. Foi nesta cidade que mataram o cirurgião da expedição, Senièrgues.",
+     "en": "The south of the measurement. In this city the expedition’s surgeon, Senièrgues, was killed.",
+     "es": "El sur de la medida. En esta ciudad mataron al cirujano de la expedición, Senièrgues.",
+     "fr": "Le sud de la mesure. C’est dans cette ville que fut tué le chirurgien de l’expédition, Senièrgues."
+    }
+   ],
+   [
+    4.9372,
+    -52.326,
+    "cid",
+    {
+     "pt": "Caiena",
+     "en": "Cayenne",
+     "es": "Cayena",
+     "fr": "Cayenne"
+    },
+    null,
+    {
+     "pt": "Aqui o relógio de pêndulo de Jean Richer atrasava dois minutos e meio por dia, uma pista para Newton.",
+     "en": "Here Jean Richer’s pendulum clock lost two and a half minutes a day, a clue for Newton.",
+     "es": "Aquí el reloj de péndulo de Jean Richer se atrasaba dos minutos y medio al día, una pista para Newton.",
+     "fr": "Ici, l’horloge à balancier de Jean Richer retardait de deux minutes et demie par jour, un indice pour Newton."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      24.007,
+      66.8075
+     ],
+     [
+      24.1438,
+      65.85
+     ]
+    ],
+    "#ff5a4a",
+    "line",
+    {
+     "pt": "A medida da Lapônia",
+     "en": "The Lapland measurement",
+     "es": "La medida de Laponia",
+     "fr": "La mesure de Laponie"
+    },
+    {
+     "pt": "Maupertuis, 1736 e 1737.",
+     "en": "Maupertuis, 1736 and 1737.",
+     "es": "Maupertuis, 1736 y 1737.",
+     "fr": "Maupertuis, 1736 et 1737."
+    },
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      2.3775,
+      51.0383
+     ],
+     [
+      2.8956,
+      42.6986
+     ]
+    ],
+    "#3d9be0",
+    "dash",
+    {
+     "pt": "A medida dos Cassini",
+     "en": "The Cassinis’ measurement",
+     "es": "La medida de los Cassini",
+     "fr": "La mesure des Cassini"
+    },
+    {
+     "pt": "De Dunquerque a Perpignan, completada em 1718. A linha é simplificada.",
+     "en": "From Dunkirk to Perpignan, completed in 1718. The line is simplified.",
+     "es": "De Dunkerque a Perpignan, completada en 1718. La línea es simplificada.",
+     "fr": "De Dunkerque à Perpignan, achevée en 1718. La ligne est simplifiée."
+    },
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      -78.5125,
+      -0.22
+     ],
+     [
+      -79.0045,
+      -2.8974
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A medida dos Andes",
+     "en": "The Andes measurement",
+     "es": "La medida de los Andes",
+     "fr": "La mesure des Andes"
+    },
+    {
+     "pt": "Bouguer, La Condamine e Godin, de Quito a Cuenca. A linha é simplificada.",
+     "en": "Bouguer, La Condamine and Godin, from Quito to Cuenca. The line is simplified.",
+     "es": "Bouguer, La Condamine y Godin, de Quito a Cuenca. La línea es simplificada.",
+     "fr": "Bouguer, La Condamine et Godin, de Quito à Cuenca. La ligne est simplifiée."
+    },
+    [
+     4,
+     5
+    ]
+   ]
+  ]
+ },
+ "wegener-geologists-continental-drift": {
+  "v": {
+   "globo": [
+    -32,
+    28
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "Da palestra em Frankfurt ao chão do Atlântico, onde veio a resposta.",
+   "en": "From the lecture in Frankfurt to the floor of the Atlantic, where the answer came from.",
+   "es": "De la conferencia en Fráncfort al fondo del Atlántico, de donde vino la respuesta.",
+   "fr": "De la conférence de Francfort au fond de l’Atlantique, d’où vint la réponse."
+  },
+  "pts": [
+   [
+    50.1106,
+    8.6822,
+    "cid",
+    {
+     "pt": "Frankfurt, Alemanha",
+     "en": "Frankfurt, Germany",
+     "es": "Fráncfort, Alemania",
+     "fr": "Francfort, Allemagne"
+    },
+    {
+     "pt": "6 de janeiro de 1912",
+     "en": "6 January 1912",
+     "es": "6 de enero de 1912",
+     "fr": "6 janvier 1912"
+    },
+    {
+     "pt": "Wegener apresenta a ideia de que os continentes já foram um só.",
+     "en": "Wegener presents the idea that the continents were once one.",
+     "es": "Wegener presenta la idea de que los continentes fueron uno solo.",
+     "fr": "Wegener présente l’idée que les continents n’en faisaient qu’un."
+    }
+   ],
+   [
+    40.7128,
+    -74.0061,
+    "cid",
+    {
+     "pt": "Nova York",
+     "en": "New York",
+     "es": "Nueva York",
+     "fr": "New York"
+    },
+    {
+     "pt": "15 de novembro de 1926",
+     "en": "15 November 1926",
+     "es": "15 de noviembre de 1926",
+     "fr": "15 novembre 1926"
+    },
+    {
+     "pt": "Geólogos discutem a teoria. Segundo a associação que organizou o encontro, cinco das seis falas foram contra.",
+     "en": "Geologists discuss the theory. According to the association that organised the meeting, five of the six talks were against it.",
+     "es": "Los geólogos discuten la teoría. Según la asociación que organizó el encuentro, cinco de las seis intervenciones fueron en contra.",
+     "fr": "Des géologues débattent de la théorie. Selon l’association organisatrice, cinq des six interventions furent contre."
+    }
+   ],
+   [
+    71.1667,
+    -39.9333,
+    "poi",
+    {
+     "pt": "Eismitte, Groenlândia",
+     "en": "Eismitte, Greenland",
+     "es": "Eismitte, Groenlandia",
+     "fr": "Eismitte, Groenland"
+    },
+    {
+     "pt": "novembro de 1930",
+     "en": "November 1930",
+     "es": "noviembre de 1930",
+     "fr": "novembre 1930"
+    },
+    {
+     "pt": "A base no meio do gelo. Wegener e Rasmus Villumsen morreram no caminho de volta para a costa.",
+     "en": "The base in the middle of the ice. Wegener and Rasmus Villumsen died on the way back to the coast.",
+     "es": "La base en medio del hielo. Wegener y Rasmus Villumsen murieron en el camino de vuelta a la costa.",
+     "fr": "La base au milieu des glaces. Wegener et Rasmus Villumsen moururent sur le chemin du retour vers la côte."
+    }
+   ],
+   [
+    71.0492,
+    -51.8875,
+    "cid",
+    {
+     "pt": "Ukkusissat",
+     "en": "Ukkusissat",
+     "es": "Ukkusissat",
+     "fr": "Ukkusissat"
+    },
+    null,
+    {
+     "pt": "A aldeia de Rasmus Villumsen. Uma placa na igreja guarda o nome dele.",
+     "en": "Rasmus Villumsen’s village. A plaque in the church keeps his name.",
+     "es": "La aldea de Rasmus Villumsen. Una placa en la iglesia guarda su nombre.",
+     "fr": "Le village de Rasmus Villumsen. Une plaque dans l’église garde son nom."
+    }
+   ],
+   [
+    37.0,
+    -32.0,
+    "poi",
+    {
+     "pt": "O vale no meio do Atlântico (aprox.)",
+     "en": "The valley in the middle of the Atlantic (approx.)",
+     "es": "El valle en medio del Atlántico (aprox.)",
+     "fr": "La vallée au milieu de l’Atlantique (approx.)"
+    },
+    {
+     "pt": "1952",
+     "en": "1952",
+     "es": "1952",
+     "fr": "1952"
+    },
+    {
+     "pt": "Marie Tharp viu o vale ao desenhar perfis do Atlântico Norte. Ele corre por milhares de quilômetros: o ponto marca só um trecho.",
+     "en": "Marie Tharp saw the valley while drawing profiles of the North Atlantic. It runs for thousands of kilometres: the point marks only one stretch.",
+     "es": "Marie Tharp vio el valle al dibujar perfiles del Atlántico Norte. Recorre miles de kilómetros: el punto marca solo un tramo.",
+     "fr": "Marie Tharp vit la vallée en dessinant des profils de l’Atlantique Nord. Elle court sur des milliers de kilomètres : le point n’en marque qu’un tronçon."
+    }
+   ],
+   [
+    -28.3315,
+    -20.941,
+    "poi",
+    {
+     "pt": "Perfuração do Glomar Challenger",
+     "en": "Glomar Challenger drill site",
+     "es": "Perforación del Glomar Challenger",
+     "fr": "Forage du Glomar Challenger"
+    },
+    {
+     "pt": "dezembro de 1968",
+     "en": "December 1968",
+     "es": "diciembre de 1968",
+     "fr": "décembre 1968"
+    },
+    {
+     "pt": "Um dos dez pontos perfurados naquela viagem, de Dacar ao Rio de Janeiro. A idade das amostras confirmou que o fundo do mar se abre.",
+     "en": "One of the ten sites drilled on that voyage, from Dakar to Rio de Janeiro. The age of the samples confirmed that the sea floor spreads.",
+     "es": "Uno de los diez puntos perforados en aquel viaje, de Dakar a Río de Janeiro. La edad de las muestras confirmó que el fondo del mar se abre.",
+     "fr": "L’un des dix sites forés pendant ce voyage, de Dakar à Rio de Janeiro. L’âge des échantillons confirma que le fond de la mer s’ouvre."
+    }
+   ]
+  ]
+ },
+ "muir-pinchot-hetch-hetchy": {
+  "v": {
+   "globo": [
+    -117.3,
+    37.2
+   ],
+   "gz": 3.1
+  },
+  "cap": {
+   "pt": "O vale, a cidade que queria a água e o lugar da fogueira de 1896.",
+   "en": "The valley, the city that wanted the water and the place of the 1896 campfire.",
+   "es": "El valle, la ciudad que quería el agua y el lugar de la fogata de 1896.",
+   "fr": "La vallée, la ville qui voulait l’eau et le lieu du feu de camp de 1896."
+  },
+  "pts": [
+   [
+    37.9481,
+    -119.7881,
+    "poi",
+    {
+     "pt": "Hetch Hetchy",
+     "en": "Hetch Hetchy",
+     "es": "Hetch Hetchy",
+     "fr": "Hetch Hetchy"
+    },
+    {
+     "pt": "1913 a 1923",
+     "en": "1913 to 1923",
+     "es": "1913 a 1923",
+     "fr": "1913 à 1923"
+    },
+    {
+     "pt": "O vale que Muir queria intocado. A represa O’Shaughnessy ficou pronta em 1923, e ele virou lago.",
+     "en": "The valley Muir wanted left untouched. The O’Shaughnessy Dam was finished in 1923, and the valley became a lake.",
+     "es": "El valle que Muir quería intacto. La presa O’Shaughnessy se terminó en 1923, y se convirtió en lago.",
+     "fr": "La vallée que Muir voulait intacte. Le barrage O’Shaughnessy fut achevé en 1923, et elle devint un lac."
+    }
+   ],
+   [
+    37.7775,
+    -122.4164,
+    "cid",
+    {
+     "pt": "San Francisco",
+     "en": "San Francisco",
+     "es": "San Francisco",
+     "fr": "San Francisco"
+    },
+    {
+     "pt": "1906",
+     "en": "1906",
+     "es": "1906",
+     "fr": "1906"
+    },
+    {
+     "pt": "O terremoto e o incêndio de 1906 deram força ao pedido de água. Ela chegou à cidade em 1934.",
+     "en": "The earthquake and fire of 1906 strengthened the city’s request for water. It arrived in 1934.",
+     "es": "El terremoto y el incendio de 1906 dieron fuerza al pedido de agua. Llegó a la ciudad en 1934.",
+     "fr": "Le séisme et l’incendie de 1906 renforcèrent la demande d’eau. Elle arriva en ville en 1934."
+    }
+   ],
+   [
+    37.7217,
+    -119.6464,
+    "poi",
+    {
+     "pt": "Vale de Yosemite",
+     "en": "Yosemite Valley",
+     "es": "Valle de Yosemite",
+     "fr": "Vallée de Yosemite"
+    },
+    {
+     "pt": "1851 e 1969",
+     "en": "1851 and 1969",
+     "es": "1851 y 1969",
+     "fr": "1851 et 1969"
+    },
+    {
+     "pt": "Famílias foram expulsas daqui em 1851, e os últimos moradores da aldeia Wahhoga, em 1969. A aldeia está sendo refeita.",
+     "en": "Families were driven out of here in 1851, and the last residents of Wahhoga village in 1969. The village is being rebuilt.",
+     "es": "De aquí expulsaron a familias en 1851 y a los últimos habitantes de la aldea Wahhoga en 1969. La aldea se está rehaciendo.",
+     "fr": "Des familles furent chassées d’ici en 1851, et les derniers habitants du village de Wahhoga en 1969. Le village est en reconstruction."
+    }
+   ],
+   [
+    36.0492,
+    -112.1567,
+    "poi",
+    {
+     "pt": "Borda do Grand Canyon (aprox.)",
+     "en": "Grand Canyon rim (approx.)",
+     "es": "Borde del Gran Cañón (aprox.)",
+     "fr": "Bord du Grand Canyon (approx.)"
+    },
+    {
+     "pt": "1896",
+     "en": "1896",
+     "es": "1896",
+     "fr": "1896"
+    },
+    {
+     "pt": "Muir e Pinchot conversaram até meia-noite em volta de uma fogueira. A fonte não diz o ponto da borda: a marca é a vila do parque.",
+     "en": "Muir and Pinchot talked until midnight around a campfire. The source does not say where on the rim: the mark is the park village.",
+     "es": "Muir y Pinchot conversaron hasta medianoche junto a una fogata. La fuente no dice en qué punto del borde: la marca es la villa del parque.",
+     "fr": "Muir et Pinchot parlèrent jusqu’à minuit autour d’un feu de camp. La source ne dit pas où sur le bord : la marque est le village du parc."
+    }
+   ]
+  ]
+ }
+}

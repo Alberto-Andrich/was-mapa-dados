@@ -17,7 +17,7 @@ from commons import chave
 opt=lambda k,d='':next((a.split('=',1)[1] for a in sys.argv if a.startswith(f'--{k}=')),d)
 VER='1.0.0'; DATA='2026-12-28'          # dia da publicação: conferir antes de gerar
 DATAS={}                                 # leva nova: DATA novo, e aqui o dia dos que já estavam no ar, ex.: 'slug':'2026-12-28'
-ORDEM=[]                                 # ordem da entrada (slugs). O que não estiver aqui entra depois, em ordem de nome
+ORDEM=['haeckel-maclay-human-races','wallace-hampden-flat-earth','agassiz-hartt-muller-amazon-glacier','newton-cassini-shape-of-the-earth','wegener-geologists-continental-drift','muir-pinchot-hetch-hetchy']                                 # ordem da entrada (slugs). O que não estiver aqui entra depois, em ordem de nome
 TX=opt('textos',A+'/../textos'); SAI=opt('sai',A+'/v1-novos/series/duelos')
 L=opt('linguas','pt,en,es,fr').split(','); N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en','es':'es','fr':'fr'}
 LOC={'pt':'64deae2f4b5dc28b318084c2','en':'6b084c5316d65d07bf2c66dc','es':'6b084c5316d65d07bf2c66dd','fr':'6b0db0cbbd280a2da6c9d11f'}   # línguas do CMS
@@ -121,7 +121,10 @@ def nbsp(x,l):
 limpo=lambda h:unescape(re.sub(r'<[^>]+>','',h))
 def um(d,k): return aspas(' '.join(tira(x) if len(d.get(k,[]))>1 else x for x in d.get(k,[])))
 def dupla(x):
-    """'Isaac Newton (1642 a 1727), matemático inglês' -> ('Isaac Newton','Matemático inglês, 1642 a 1727'). Aceita também | e ;"""
+    """'Isaac Newton (1642 a 1727), matemático inglês' -> ('Isaac Newton','Matemático inglês, 1642 a 1727'). Aceita também | e ;. Duas pessoas no mesmo lado: 'Hartt (1840 a 1878), geólogo, e Müller (1822 a 1897), naturalista' -> uma frase para cada uma"""
+    v=re.split(r',?\s+(?:e|and|y|et)\s+(?=[A-ZÀ-Ý][^,()]*\([^)]*\d)',x)
+    if len(v)>1 and all(re.match(r'^[^(,]+\([^)]*\d[^)]*\)\s*,',i) for i in v):
+        g=[re.match(r'^([^(]+?)\s*\(([^)]*)\)\s*,\s*(.+)$',i).groups() for i in v]; return ' + '.join(a for a,_,_ in g),'; '.join(f"{a.split()[-1]}, {c.strip(' *.')}, {b.replace(' ',N)}" for a,b,c in g)
     m=re.match(r'^([^(,|;]+?)\s*\(([^)]*\d[^)]*)\)\s*[,;|]\s*(.+)$',x)
     if m: return m[1].strip(' *'),m[3][0].upper()+m[3][1:].strip(' *.')+', '+m[2].replace(' ',N)
     for s in ('|',';',' · ',', '):
@@ -196,29 +199,36 @@ def parte(d,l):
 
 # ---------- fotos e mapas (escolhidos e conferidos à mão) ----------
 FOTOS=json.load(open(opt('imagens',A+'/imagens.json'),encoding='utf8')); MAPAS=json.load(open(opt('mapas',A+'/mapas.json'),encoding='utf8'))
+def acha(base,w):
+    """a foto leve no disco: em v1/ ou, se for recorte ou desenho nosso que ainda não subiu, em v1-novos/"""
+    return next((x for x in (f'{R}/v1/{base}-{w}.webp',f'{A}/v1-novos/{base}-{w}.webp') if os.path.exists(x)),None)
 def foto(d,papel):
-    f=FOTOS.get(d['slug'],{}).get(papel)
+    """'casa' = arquivo nosso (recorte, desenho); com 'arquivo' junto, a legenda leva a ligação do original. 'reserva' = ficha usada enquanto a principal não tem versão leve"""
+    return ficha(d,papel,FOTOS.get(d['slug'],{}).get(papel))
+def ficha(d,papel,f):
     if not f: return None
     f=dict(f); f['base']=f.get('casa') or 'leves-h/'+chave(f['arquivo'])
     if f.get('teste'): return f
-    if not os.path.exists(f"{R}/v1/{f['base']}-1600.webp"): av(d['slug'],papel,'foto sem versão leve ainda:',f['base']); return None
+    x=acha(f['base'],1600)
+    if not x: av(d['slug'],papel,'foto sem versão leve ainda:',f['base'],'(usei a reserva)' if f.get('reserva') else ''); return ficha(d,papel,f.get('reserva'))
+    if 'v1-novos' in x: av(d['slug'],papel,'foto só em v1-novos/, copiar para v1/ junto com as páginas:',f['base'])
     if '@' in json.dumps([f['leg'],f['alt']],ensure_ascii=False): av(d['slug'],papel,'legenda com marca @ por resolver'); return None
     return f
 def tam(f):
     from PIL import Image
-    return Image.open(f['teste'].replace('@',A) if f.get('teste') else f"{R}/v1/{f['base']}-1600.webp").size
+    return Image.open(f['teste'].replace('@',A) if f.get('teste') else acha(f['base'],1600)).size
 def url_foto(f,w=1600): return f['teste'].replace('@/','https://teste.local/') if f.get('teste') else f"{W}{f['base']}-{w}.webp"
-def menor(f): return None if f.get('teste') else next((w for w in (800,960) if os.path.exists(f"{R}/v1/{f['base']}-{w}.webp")),None)
+def menor(f): return None if f.get('teste') else next((w for w in (800,960) if acha(f['base'],w)),None)
 def srcset(f,sizes):
     m=menor(f); w,h=tam(f)
     if not m or m>=w: return f'src="{url_foto(f)}" width="{w}" height="{h}"'
     return f'src="{url_foto(f)}" srcset="{url_foto(f,m)} {m}w, {url_foto(f)} {w}w" sizes="{sizes}" width="{w}" height="{h}"'
-def commons(f): return '' if f.get('casa') or f.get('teste') else f' <a href="https://commons.wikimedia.org/wiki/File:{urllib.parse.quote(f["arquivo"].replace(" ","_"))}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'
+def commons(f): return '' if not f.get('arquivo') or f.get('teste') else f' <a href="https://commons.wikimedia.org/wiki/File:{urllib.parse.quote(f["arquivo"].replace(" ","_"))}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'
 def abertura(d,l):
     f=foto(d,'abertura')
     if not f: return ''
-    w,h=tam(f); alta=h>w*.8   # em pé ou quase quadrada: inteira, sem ocupar a tela toda
-    return f'<figure class="dw-fig rd-abertura{" du-alta" if alta else ""}"><img {srcset(f,"(max-width:820px) 100vw, "+("820px" if alta else "1220px"))} alt="{E(f["alt"][l])}" class="dw-img" fetchpriority="high"><figcaption class="dw-cap">{nbsp(f["leg"][l],l)}{commons(f)}</figcaption></figure>'
+    w,h=tam(f); alta=h>w*.8; peq=w<1000   # em pé ou quase quadrada: inteira, sem ocupar a tela toda
+    return f'<figure class="dw-fig rd-abertura{" du-alta" if alta else " du-pequena" if peq else ""}"><img {srcset(f,"(max-width:820px) 100vw, "+("820px" if alta or peq else "1220px"))} alt="{E(f["alt"][l])}" class="dw-img" fetchpriority="high"><figcaption class="dw-cap">{nbsp(f["leg"][l],l)}{commons(f)}</figcaption></figure>'
 SETAS='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 32h17M9 17l13 15L9 47M60 32H43M55 17 42 32l13 15"/><circle cx="32" cy="32" r="5" fill="currentColor" stroke="none"/></svg>'
 def html(b,l,sl): 
     o=''

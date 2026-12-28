@@ -71,6 +71,43 @@
  "criar_itens": {
   "cmsLocaleIds": "todas",
   "isDraft": true,
-  "items": []
+  "items": [
+   {
+    "fieldData": {
+     "name": "Haeckel x Miklouho-Maclay: o assistente foi ver",
+     "slug": "haeckel-maclay-human-races"
+    }
+   },
+   {
+    "fieldData": {
+     "name": "Wallace x Hampden: a aposta da Terra plana",
+     "slug": "wallace-hampden-flat-earth"
+    }
+   },
+   {
+    "fieldData": {
+     "name": "Agassiz x Hartt e Fritz Müller: a geleira que não houve",
+     "slug": "agassiz-hartt-muller-amazon-glacier"
+    }
+   },
+   {
+    "fieldData": {
+     "name": "Newton x os Cassini: achatada ou alongada?",
+     "slug": "newton-cassini-shape-of-the-earth"
+    }
+   },
+   {
+    "fieldData": {
+     "name": "Alfred Wegener x os geólogos: os continentes se movem?",
+     "slug": "wegener-geologists-continental-drift"
+    }
+   },
+   {
+    "fieldData": {
+     "name": "John Muir x Gifford Pinchot: preservar ou conservar?",
+     "slug": "muir-pinchot-hetch-hetchy"
+    }
+   }
+  ]
  }
 }

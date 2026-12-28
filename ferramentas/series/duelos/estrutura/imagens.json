@@ -1,1 +1,351 @@
-{}
+{
+ "haeckel-maclay-human-races": {
+  "abertura": {
+   "arquivo": "Ernst Haeckel and von Miclucho-Maclay 1866.jpg",
+   "leg": {
+    "pt": "Haeckel, sentado, e Maclay, de pé, em 1866, na época da viagem às Canárias. O Commons situa a foto nas ilhas; a revista Sapiens diz que foi feita antes da partida. Autor não identificado, domínio público, via",
+    "en": "Haeckel, seated, and Maclay, standing, in 1866, around the time of the voyage to the Canary Islands. Commons places the photo on the islands; the magazine Sapiens says it was taken before they left. Unknown author, public domain, via",
+    "es": "Haeckel, sentado, y Maclay, de pie, en 1866, en la época del viaje a las Canarias. Commons sitúa la foto en las islas; la revista Sapiens dice que se hizo antes de la partida. Autor no identificado, dominio público, vía",
+    "fr": "Haeckel, assis, et Maclay, debout, en 1866, à l’époque du voyage aux Canaries. Commons situe la photo dans les îles ; la revue Sapiens dit qu’elle fut prise avant le départ. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto antiga de estúdio: um homem de bigode sentado, com um chapéu na mão, e outro de barba e boina, de pé, com uma rede de coleta; no chão, frascos e uma estrela-do-mar grande",
+    "en": "Old studio photograph: a man with a moustache seated, hat in hand, and a bearded man in a beret standing with a collecting net; on the floor, jars and a large starfish",
+    "es": "Foto antigua de estudio: un hombre con bigote sentado, con un sombrero en la mano, y otro con barba y boina, de pie, con una red de recolección; en el suelo, frascos y una estrella de mar grande",
+    "fr": "Photo ancienne de studio : un homme à moustache assis, un chapeau à la main, et un autre, barbu, coiffé d’un béret, debout avec un filet de collecte ; au sol, des bocaux et une grande étoile de mer"
+   }
+  },
+  "a": {
+   "arquivo": "Ernst Haeckel 1882.jpg",
+   "leg": {
+    "pt": "Ernst Haeckel, xilogravura colorida em parte, publicada em 1882. Autor não identificado, domínio público, via",
+    "en": "Ernst Haeckel, partly coloured wood engraving, published in 1882. Unknown author, public domain, via",
+    "es": "Ernst Haeckel, xilografía coloreada en parte, publicada en 1882. Autor no identificado, dominio público, vía",
+    "fr": "Ernst Haeckel, gravure sur bois en partie coloriée, publiée en 1882. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de Ernst Haeckel, de barba grisalha e gravata de laço, sobre fundo verde",
+    "en": "Engraving of Ernst Haeckel with a greying beard and a bow tie, on a green background",
+    "es": "Grabado de Ernst Haeckel, con barba canosa y corbata de lazo, sobre fondo verde",
+    "fr": "Gravure d’Ernst Haeckel, barbe grisonnante et nœud de cravate, sur fond vert"
+   }
+  },
+  "b": {
+   "arquivo": "Nicholai Miklukho-Maklai-1880.jpg",
+   "casa": "leves-h/maclay-1880-recorte",
+   "leg": {
+    "pt": "Nikolai Miklouho-Maclay em Queensland, Austrália, por volta de 1880 (recorte). Autor não identificado, Biblioteca John Oxley, Biblioteca Estadual de Queensland, domínio público, via",
+    "en": "Nikolai Miklouho-Maclay in Queensland, Australia, around 1880 (cropped). Unknown author, John Oxley Library, State Library of Queensland, public domain, via",
+    "es": "Nikolai Miklouho-Maclay en Queensland, Australia, hacia 1880 (recorte). Autor no identificado, Biblioteca John Oxley, Biblioteca Estatal de Queensland, dominio público, vía",
+    "fr": "Nikolaï Miklouho-Maclay dans le Queensland, en Australie, vers 1880 (recadrage). Auteur non identifié, bibliothèque John Oxley, State Library of Queensland, domaine public, via"
+   },
+   "alt": {
+    "pt": "Nikolai Miklouho-Maclay de pé, de barba escura e roupa listrada, apoiado num tronco, com folhas de eucalipto atrás",
+    "en": "Nikolai Miklouho-Maclay standing, dark-bearded, in striped clothes, leaning on a tree trunk with eucalyptus leaves behind him",
+    "es": "Nikolai Miklouho-Maclay de pie, con barba oscura y ropa a rayas, apoyado en un tronco, con hojas de eucalipto detrás",
+    "fr": "Nikolaï Miklouho-Maclay debout, barbe foncée et vêtements rayés, appuyé sur un tronc, des feuilles d’eucalyptus derrière lui"
+   }
+  },
+  "corpo": {
+   "arquivo": "Haeckel Discomedusae 8.jpg",
+   "leg": {
+    "pt": "O outro lado de Haeckel: medusas, prancha 8 do livro Kunstformen der Natur, de 1904. Desenho de Ernst Haeckel, domínio público, via",
+    "en": "Haeckel’s other side: jellyfish, plate 8 of his book Kunstformen der Natur, 1904. Drawing by Ernst Haeckel, public domain, via",
+    "es": "El otro lado de Haeckel: medusas, lámina 8 del libro Kunstformen der Natur, de 1904. Dibujo de Ernst Haeckel, dominio público, vía",
+    "fr": "L’autre visage de Haeckel : des méduses, planche 8 du livre Kunstformen der Natur, 1904. Dessin d’Ernst Haeckel, domaine public, via"
+   },
+   "alt": {
+    "pt": "Prancha colorida com quatro desenhos de medusas azuis e amarelas, com longos tentáculos vermelhos enrolados",
+    "en": "Colour plate with four drawings of blue and yellow jellyfish with long, curling red tentacles",
+    "es": "Lámina en color con cuatro dibujos de medusas azules y amarillas, con largos tentáculos rojos enroscados",
+    "fr": "Planche en couleurs avec quatre dessins de méduses bleues et jaunes, aux longs tentacules rouges enroulés"
+   }
+  }
+ },
+ "wallace-hampden-flat-earth": {
+  "abertura": {
+   "arquivo": "Old Bedford River - geograph.org.uk - 590010.jpg",
+   "reserva": {
+    "arquivo": "Old Bedford River near Welney - geograph.org.uk - 1120540.jpg",
+    "leg": {
+     "pt": "O canal Old Bedford perto de Welney, em janeiro de 2009. Foi neste canal, em 1870, que se fez a experiência. Bob Jones, geograph.org.uk, CC BY-SA 2.0, via",
+     "en": "The Old Bedford River near Welney in January 2009. The 1870 experiment took place on this canal. Bob Jones, geograph.org.uk, CC BY-SA 2.0, via",
+     "es": "El canal Old Bedford cerca de Welney, en enero de 2009. En este canal se hizo el experimento de 1870. Bob Jones, geograph.org.uk, CC BY-SA 2.0, vía",
+     "fr": "Le canal Old Bedford près de Welney, en janvier 2009. C’est sur ce canal qu’eut lieu l’expérience de 1870. Bob Jones, geograph.org.uk, CC BY-SA 2.0, via"
+    },
+    "alt": {
+     "pt": "Canal reto e calmo sob céu nublado, com um arbusto sem folhas refletido na água e capim seco na margem",
+     "en": "Straight, calm canal under a cloudy sky, a leafless bush reflected in the water and dry reeds on the bank",
+     "es": "Canal recto y tranquilo bajo un cielo nublado, con un arbusto sin hojas reflejado en el agua y hierba seca en la orilla",
+     "fr": "Canal droit et calme sous un ciel nuageux, un arbuste sans feuilles reflété dans l’eau et des herbes sèches sur la rive"
+    }
+   },
+   "leg": {
+    "pt": "O canal Old Bedford perto de Salters Lode, em outubro de 2007. Foi neste canal, em 1870, que se fez a experiência. Ben Harris, geograph.org.uk, CC BY-SA 2.0, via",
+    "en": "The Old Bedford River near Salters Lode in October 2007. The 1870 experiment took place on this canal. Ben Harris, geograph.org.uk, CC BY-SA 2.0, via",
+    "es": "El canal Old Bedford cerca de Salters Lode, en octubre de 2007. En este canal se hizo el experimento de 1870. Ben Harris, geograph.org.uk, CC BY-SA 2.0, vía",
+    "fr": "Le canal Old Bedford près de Salters Lode, en octobre 2007. C’est sur ce canal qu’eut lieu l’expérience de 1870. Ben Harris, geograph.org.uk, CC BY-SA 2.0, via"
+   },
+   "alt": {
+    "pt": "Canal largo e calmo num campo plano, com capim verde nas margens e o céu claro refletido na água",
+    "en": "Wide, calm canal in flat countryside, green grass on its banks and a bright sky reflected in the water",
+    "es": "Canal ancho y tranquilo en un campo llano, con hierba verde en las orillas y el cielo claro reflejado en el agua",
+    "fr": "Large canal calme dans une plaine, herbe verte sur les rives et ciel clair reflété dans l’eau"
+   }
+  },
+  "b": {
+   "arquivo": "Alfred Russel Wallace engraving.jpg",
+   "leg": {
+    "pt": "Alfred Russel Wallace, gravura da edição russa de 1878 de seu livro sobre a seleção natural. Gravador não identificado, domínio público, via",
+    "en": "Alfred Russel Wallace, engraving from the 1878 Russian edition of his book on natural selection. Unknown engraver, public domain, via",
+    "es": "Alfred Russel Wallace, grabado de la edición rusa de 1878 de su libro sobre la selección natural. Grabador no identificado, dominio público, vía",
+    "fr": "Alfred Russel Wallace, gravure de l’édition russe de 1878 de son livre sur la sélection naturelle. Graveur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de Alfred Russel Wallace, de óculos pequenos e barba longa e clara",
+    "en": "Engraving of Alfred Russel Wallace with small spectacles and a long, pale beard",
+    "es": "Grabado de Alfred Russel Wallace, con gafas pequeñas y barba larga y clara",
+    "fr": "Gravure d’Alfred Russel Wallace, petites lunettes et longue barbe claire"
+   }
+  },
+  "corpo": {
+   "casa": "leves-h/duelo-canal-old-bedford",
+   "leg": {
+    "pt": "A experiência, fora de escala. 1: como seria se a água fosse plana, com a luneta, o disco de cima e a faixa preta alinhados. 2: o que a luneta grande mostrou, com os dois discos acima da faixa. Desenho da WAS, a partir dos relatos de 1870.",
+    "en": "The experiment, not to scale. 1: what flat water would show, with the telescope, the upper disc and the black band in line. 2: what the large telescope showed, with both discs above the band. Drawing by the WAS, based on the 1870 reports.",
+    "es": "El experimento, sin escala. 1: lo que se vería si el agua fuera plana, con el telescopio, el disco de arriba y la franja negra alineados. 2: lo que mostró el telescopio grande, con los dos discos por encima de la franja. Dibujo de la WAS, a partir de los relatos de 1870.",
+    "fr": "L’expérience, sans échelle. 1 : ce que montrerait une eau plate, avec la lunette, le disque du haut et la bande noire alignés. 2 : ce que montra la grande lunette, avec les deux disques au-dessus de la bande. Dessin de la WAS, d’après les récits de 1870."
+   },
+   "alt": {
+    "pt": "Dois desenhos do canal, um com a água plana e outro com a água curva, e ao lado de cada um a vista pela luneta",
+    "en": "Two drawings of the canal, one with flat water and one with curved water, each with the view through the telescope beside it",
+    "es": "Dos dibujos del canal, uno con el agua plana y otro con el agua curva, y al lado de cada uno la vista por el telescopio",
+    "fr": "Deux dessins du canal, l’un avec l’eau plate, l’autre avec l’eau courbe, et à côté de chacun la vue dans la lunette"
+   }
+  }
+ },
+ "agassiz-hartt-muller-amazon-glacier": {
+  "abertura": {
+   "arquivo": "Maruim SE 1870.jpg",
+   "leg": {
+    "pt": "Maruim, em Sergipe: gravura do livro de Hartt sobre a geologia do Brasil, resultado da expedição de Agassiz e publicado em 1870. Charles Frederick Hartt, Biblioteca Britânica, domínio público, via",
+    "en": "Maruim, in Sergipe: engraving from Hartt’s 1870 book on the geology of Brazil, a result of the Agassiz expedition. Charles Frederick Hartt, British Library, public domain, via",
+    "es": "Maruim, en Sergipe: grabado del libro de Hartt sobre la geología de Brasil, resultado de la expedición de Agassiz y publicado en 1870. Charles Frederick Hartt, Biblioteca Británica, dominio público, vía",
+    "fr": "Maruim, dans le Sergipe : gravure du livre de Hartt sur la géologie du Brésil, issu de l’expédition d’Agassiz et publié en 1870. Charles Frederick Hartt, British Library, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de uma cidade pequena à beira de um rio, com casas de telhado, palmeiras e uma igreja de duas torres ao fundo",
+    "en": "Engraving of a small riverside town with tiled houses, palm trees and a church with two towers in the background",
+    "es": "Grabado de una ciudad pequeña a orillas de un río, con casas de tejas, palmeras y una iglesia de dos torres al fondo",
+    "fr": "Gravure d’une petite ville au bord d’une rivière, avec des maisons à toits de tuiles, des palmiers et une église à deux tours au fond"
+   }
+  },
+  "a": {
+   "arquivo": "Louis Agassiz H6.jpg",
+   "pos": "50% 25%",
+   "leg": {
+    "pt": "Louis Agassiz, por volta de 1865. Foto de William Shaw Warren, domínio público, via",
+    "en": "Louis Agassiz, around 1865. Photo by William Shaw Warren, public domain, via",
+    "es": "Louis Agassiz, hacia 1865. Foto de William Shaw Warren, dominio público, vía",
+    "fr": "Louis Agassiz, vers 1865. Photo de William Shaw Warren, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato em preto e branco de Louis Agassiz, sem barba, de cabelo até a nuca, paletó escuro e gravata-borboleta",
+    "en": "Black-and-white portrait of Louis Agassiz, clean-shaven, hair to the nape, in a dark jacket and bow tie",
+    "es": "Retrato en blanco y negro de Louis Agassiz, sin barba, con el pelo hasta la nuca, chaqueta oscura y pajarita",
+    "fr": "Portrait en noir et blanc de Louis Agassiz, sans barbe, cheveux jusqu’à la nuque, veste sombre et nœud papillon"
+   }
+  },
+  "b": {
+   "casa": "leves-h/hartt-muller-recorte",
+   "leg": {
+    "pt": "Charles Hartt, à esquerda, em gravura da Popular Science Monthly de 1878, e Fritz Müller, à direita, em 1877, quando morava em Blumenau (recortes). Autores não identificados, domínio público, via Wikimedia Commons: <a href=\"https://commons.wikimedia.org/wiki/File:PSM_V13_D140_Charles_Frederic_Hartt.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">1</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Fritz_M%C3%BCller.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">2</a>.",
+    "en": "Charles Hartt, left, in an engraving from Popular Science Monthly, 1878, and Fritz Müller, right, in 1877, when he lived in Blumenau (cropped). Unknown authors, public domain, via Wikimedia Commons: <a href=\"https://commons.wikimedia.org/wiki/File:PSM_V13_D140_Charles_Frederic_Hartt.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">1</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Fritz_M%C3%BCller.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">2</a>.",
+    "es": "Charles Hartt, a la izquierda, en un grabado de Popular Science Monthly de 1878, y Fritz Müller, a la derecha, en 1877, cuando vivía en Blumenau (recortes). Autores no identificados, dominio público, vía Wikimedia Commons: <a href=\"https://commons.wikimedia.org/wiki/File:PSM_V13_D140_Charles_Frederic_Hartt.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">1</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Fritz_M%C3%BCller.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">2</a>.",
+    "fr": "Charles Hartt, à gauche, gravure de Popular Science Monthly, 1878, et Fritz Müller, à droite, en 1877, quand il vivait à Blumenau (recadrages). Auteurs non identifiés, domaine public, via Wikimedia Commons : <a href=\"https://commons.wikimedia.org/wiki/File:PSM_V13_D140_Charles_Frederic_Hartt.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">1</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Fritz_M%C3%BCller.jpg\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">2</a>."
+   },
+   "alt": {
+    "pt": "Dois retratos lado a lado: Charles Hartt, de cabelo penteado para trás e barba cheia, e Fritz Müller, calvo e de barba longa",
+    "en": "Two portraits side by side: Charles Hartt, hair combed back and full beard, and Fritz Müller, bald with a long beard",
+    "es": "Dos retratos lado a lado: Charles Hartt, con el pelo peinado hacia atrás y barba poblada, y Fritz Müller, calvo y con barba larga",
+    "fr": "Deux portraits côte à côte : Charles Hartt, cheveux peignés en arrière et barbe fournie, et Fritz Müller, chauve, à la longue barbe"
+   }
+  },
+  "corpo": {
+   "arquivo": "PSM V13 D140 Charles Frederic Hartt.jpg",
+   "leg": {
+    "pt": "Charles Hartt, gravura da revista Popular Science Monthly, 1878. Autor não identificado, domínio público, via",
+    "en": "Charles Hartt, engraving from Popular Science Monthly, 1878. Unknown author, public domain, via",
+    "es": "Charles Hartt, grabado de la revista Popular Science Monthly, 1878. Autor no identificado, dominio público, vía",
+    "fr": "Charles Hartt, gravure de la revue Popular Science Monthly, 1878. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de Charles Hartt, de cabelo penteado para trás e barba cheia, com paletó e gravata",
+    "en": "Engraving of Charles Hartt, hair combed back and full beard, in jacket and tie",
+    "es": "Grabado de Charles Hartt, con el pelo peinado hacia atrás y barba poblada, con chaqueta y corbata",
+    "fr": "Gravure de Charles Hartt, cheveux peignés en arrière et barbe fournie, en veste et cravate"
+   }
+  }
+ },
+ "newton-cassini-shape-of-the-earth": {
+  "abertura": {
+   "arquivo": "PierreLouisMaupertuis.jpg",
+   "pos": "50% 36%",
+   "leg": {
+    "pt": "Maupertuis, com roupa da Lapônia, apoia a mão no globo, como quem o achata. Embaixo, uma rena puxa um trenó. Gravura de 1741. Jean Daullé, a partir de pintura de Robert Levrac-Tournières, Wellcome Collection, domínio público, via",
+    "en": "Maupertuis, in Lapland dress, rests his hand on the globe as if flattening it. Below, a reindeer pulls a sledge. Engraving of 1741. Jean Daullé, after a painting by Robert Levrac-Tournières, Wellcome Collection, public domain, via",
+    "es": "Maupertuis, con ropa de Laponia, apoya la mano en el globo, como si lo achatara. Abajo, un reno tira de un trineo. Grabado de 1741. Jean Daullé, a partir de una pintura de Robert Levrac-Tournières, Wellcome Collection, dominio público, vía",
+    "fr": "Maupertuis, en costume de Laponie, pose la main sur le globe comme pour l’aplatir. En bas, un renne tire un traîneau. Gravure de 1741. Jean Daullé, d’après une peinture de Robert Levrac-Tournières, Wellcome Collection, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de um homem com gorro e gola de pele, que aponta para fora com uma das mãos e apoia a outra num globo",
+    "en": "Engraving of a man in a fur hat and collar, pointing outwards with one hand and resting the other on a globe",
+    "es": "Grabado de un hombre con gorro y cuello de piel, que señala hacia fuera con una mano y apoya la otra en un globo",
+    "fr": "Gravure d’un homme en bonnet et col de fourrure, qui pointe une main vers l’extérieur et pose l’autre sur un globe"
+   }
+  },
+  "a": {
+   "arquivo": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
+   "leg": {
+    "pt": "Isaac Newton em 1689. Pintura de Godfrey Kneller, domínio público, via",
+    "en": "Isaac Newton in 1689. Painting by Godfrey Kneller, public domain, via",
+    "es": "Isaac Newton en 1689. Pintura de Godfrey Kneller, dominio público, vía",
+    "fr": "Isaac Newton en 1689. Peinture de Godfrey Kneller, domaine public, via"
+   },
+   "alt": {
+    "pt": "Pintura de Isaac Newton, de cabelo grisalho até os ombros e manto escuro",
+    "en": "Painting of Isaac Newton with shoulder-length grey hair and a dark robe",
+    "es": "Pintura de Isaac Newton, con el pelo canoso hasta los hombros y manto oscuro",
+    "fr": "Peinture d’Isaac Newton, cheveux gris aux épaules et manteau sombre"
+   }
+  },
+  "corpo": {
+   "arquivo": "Mesure au secteur La condamine 1740.jpg",
+   "leg": {
+    "pt": "A medida de uma estrela com o setor, na linha de Quito: um observador deitado sob a luneta e outro atento ao relógio. Gravura do livro de La Condamine, 1751. Biblioteca Nacional da França, domínio público, via",
+    "en": "Measuring a star with the sector on the Quito line: one observer lies under the telescope, another watches the clock. Engraving from La Condamine’s book, 1751. National Library of France, public domain, via",
+    "es": "La medida de una estrella con el sector, en la línea de Quito: un observador tendido bajo el telescopio y otro atento al reloj. Grabado del libro de La Condamine, 1751. Biblioteca Nacional de Francia, dominio público, vía",
+    "fr": "La mesure d’une étoile au secteur, sur la méridienne de Quito : un observateur couché sous la lunette, un autre attentif à l’horloge. Gravure du livre de La Condamine, 1751. Bibliothèque nationale de France, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de uma sala fechada à noite: um homem deitado olha por uma luneta comprida, outro segura uma vela diante de um relógio de pêndulo e alguém espia pela porta",
+    "en": "Engraving of a closed room at night: a man lying down looks through a long telescope, another holds a candle before a pendulum clock and someone peers round the door",
+    "es": "Grabado de una sala cerrada de noche: un hombre tendido mira por un telescopio largo, otro sostiene una vela ante un reloj de péndulo y alguien se asoma por la puerta",
+    "fr": "Gravure d’une pièce fermée, la nuit : un homme couché regarde dans une longue lunette, un autre tient une bougie devant une horloge à balancier et quelqu’un regarde par la porte"
+   }
+  }
+ },
+ "wegener-geologists-continental-drift": {
+  "abertura": {
+   "arquivo": "De Wegener Kontinente 018.jpg",
+   "pos": "50% 2%",
+   "leg": {
+    "pt": "A Terra em três épocas, segundo Wegener: os continentes juntos, no alto, e cada vez mais separados. Mapas do livro dele sobre a origem dos continentes e oceanos. Alfred Wegener, domínio público, via",
+    "en": "The Earth at three moments, according to Wegener: the continents together, at the top, then further and further apart. Maps from his book on the origin of continents and oceans. Alfred Wegener, public domain, via",
+    "es": "La Tierra en tres épocas, según Wegener: los continentes juntos, arriba, y cada vez más separados. Mapas de su libro sobre el origen de los continentes y océanos. Alfred Wegener, dominio público, vía",
+    "fr": "La Terre à trois époques, selon Wegener : les continents réunis, en haut, puis de plus en plus séparés. Cartes de son livre sur la genèse des continents et des océans. Alfred Wegener, domaine public, via"
+   },
+   "alt": {
+    "pt": "Três mapas ovais do mundo, um sobre o outro, com legendas em alemão: no primeiro, América, África, Índia e Antártica formam um bloco só; no último, estão separadas",
+    "en": "Three oval world maps, one above the other, with German labels: in the first, America, Africa, India and Antarctica form a single block; in the last, they are apart",
+    "es": "Tres mapas ovalados del mundo, uno sobre otro, con leyendas en alemán: en el primero, América, África, la India y la Antártida forman un solo bloque; en el último, están separadas",
+    "fr": "Trois cartes ovales du monde, l’une au-dessus de l’autre, légendées en allemand : sur la première, Amérique, Afrique, Inde et Antarctique forment un seul bloc ; sur la dernière, elles sont séparées"
+   }
+  },
+  "a": {
+   "arquivo": "Alfred Wegener ca.1924-30.jpg",
+   "leg": {
+    "pt": "Alfred Wegener, entre 1924 e 1930. Autor não identificado, domínio público, via",
+    "en": "Alfred Wegener, between 1924 and 1930. Unknown author, public domain, via",
+    "es": "Alfred Wegener, entre 1924 y 1930. Autor no identificado, dominio público, vía",
+    "fr": "Alfred Wegener, entre 1924 et 1930. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato em preto e branco de Alfred Wegener, de cabelo curto, sem barba, de paletó e gravata",
+    "en": "Black-and-white portrait of Alfred Wegener, short-haired and clean-shaven, in jacket and tie",
+    "es": "Retrato en blanco y negro de Alfred Wegener, con el pelo corto, sin barba, con chaqueta y corbata",
+    "fr": "Portrait en noir et blanc d’Alfred Wegener, cheveux courts, sans barbe, en veste et cravate"
+   }
+  },
+  "corpo": {
+   "arquivo": "Bruce Heezen and Marie Tharp working with fathometer record.jpg",
+   "casa": "leves-h/tharp-heezen-kane-1968",
+   "leg": {
+    "pt": "Marie Tharp e Bruce Heezen acompanham um registro da profundidade do mar, a bordo do navio USNS Kane, em 1968. AIP Emilio Segrè Visual Archives, coleção USNS Kane, doação de Bill Woodward, CC0, via",
+    "en": "Marie Tharp and Bruce Heezen follow a record of the sea’s depth aboard the USNS Kane, 1968. AIP Emilio Segrè Visual Archives, USNS Kane Collection, gift of Bill Woodward, CC0, via",
+    "es": "Marie Tharp y Bruce Heezen siguen un registro de la profundidad del mar, a bordo del buque USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, colección USNS Kane, donación de Bill Woodward, CC0, vía",
+    "fr": "Marie Tharp et Bruce Heezen suivent un relevé de la profondeur de la mer, à bord du navire USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, collection USNS Kane, don de Bill Woodward, CC0, via"
+   },
+   "alt": {
+    "pt": "Sala cheia de aparelhos num navio: uma mulher de óculos e um homem de camisa xadrez olham para um registro sobre a máquina",
+    "en": "Ship’s room packed with instruments: a woman in glasses and a man in a checked shirt look at a record on the machine",
+    "es": "Sala llena de aparatos en un barco: una mujer con gafas y un hombre con camisa a cuadros miran un registro sobre la máquina",
+    "fr": "Salle remplie d’appareils sur un navire : une femme à lunettes et un homme en chemise à carreaux regardent un relevé sur la machine"
+   }
+  }
+ },
+ "muir-pinchot-hetch-hetchy": {
+  "abertura": {
+   "arquivo": "Hetch Hetchy Valley.jpg",
+   "leg": {
+    "pt": "O vale de Hetch Hetchy antes da represa, com o rio Tuolumne. Foto publicada no boletim do Sierra Club em janeiro de 1908. Isaiah West Taber, domínio público, via",
+    "en": "Hetch Hetchy Valley before the dam, with the Tuolumne River. Photo published in the Sierra Club Bulletin in January 1908. Isaiah West Taber, public domain, via",
+    "es": "El valle de Hetch Hetchy antes de la presa, con el río Tuolumne. Foto publicada en el boletín del Sierra Club en enero de 1908. Isaiah West Taber, dominio público, vía",
+    "fr": "La vallée de Hetch Hetchy avant le barrage, avec la rivière Tuolumne. Photo publiée dans le bulletin du Sierra Club en janvier 1908. Isaiah West Taber, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto em preto e branco de um vale largo e plano, com um rio entre árvores, paredões de rocha e uma cachoeira alta à esquerda",
+    "en": "Black-and-white photo of a wide, flat valley with a river among trees, rock walls and a tall waterfall on the left",
+    "es": "Foto en blanco y negro de un valle ancho y llano, con un río entre árboles, paredes de roca y una cascada alta a la izquierda",
+    "fr": "Photo en noir et blanc d’une vallée large et plate, avec une rivière entre les arbres, des parois rocheuses et une haute cascade à gauche"
+   }
+  },
+  "a": {
+   "arquivo": "John Muir, three-quarter length portrait, seated, facing front LCCN93505505.jpg",
+   "casa": "leves-h/john-muir-1909-recorte",
+   "leg": {
+    "pt": "John Muir em 1909 (recorte). Biblioteca do Congresso dos Estados Unidos, domínio público, via",
+    "en": "John Muir in 1909 (cropped). Library of Congress, public domain, via",
+    "es": "John Muir en 1909 (recorte). Biblioteca del Congreso de Estados Unidos, dominio público, vía",
+    "fr": "John Muir en 1909 (recadrage). Bibliothèque du Congrès des États-Unis, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato em preto e branco de John Muir sentado, de barba longa e branca, com paletó escuro, colete e corrente de relógio",
+    "en": "Black-and-white portrait of John Muir seated, with a long white beard, dark jacket, waistcoat and watch chain",
+    "es": "Retrato en blanco y negro de John Muir sentado, con barba larga y blanca, chaqueta oscura, chaleco y cadena de reloj",
+    "fr": "Portrait en noir et blanc de John Muir assis, longue barbe blanche, veste sombre, gilet et chaîne de montre"
+   }
+  },
+  "b": {
+   "arquivo": "Gifford Pinchot 3c03915u.jpg",
+   "pos": "50% 15%",
+   "leg": {
+    "pt": "Gifford Pinchot em 1909, quando chefiava o Serviço Florestal. Foto de Pirie MacDonald, Biblioteca do Congresso dos Estados Unidos, domínio público, via",
+    "en": "Gifford Pinchot in 1909, when he headed the Forest Service. Photo by Pirie MacDonald, Library of Congress, public domain, via",
+    "es": "Gifford Pinchot en 1909, cuando dirigía el Servicio Forestal. Foto de Pirie MacDonald, Biblioteca del Congreso de Estados Unidos, dominio público, vía",
+    "fr": "Gifford Pinchot en 1909, quand il dirigeait le Service des forêts. Photo de Pirie MacDonald, Bibliothèque du Congrès des États-Unis, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato em preto e branco de Gifford Pinchot, de bigode grande, com paletó escuro e gravata-borboleta",
+    "en": "Black-and-white portrait of Gifford Pinchot with a large moustache, dark jacket and bow tie",
+    "es": "Retrato en blanco y negro de Gifford Pinchot, con bigote grande, chaqueta oscura y pajarita",
+    "fr": "Portrait en noir et blanc de Gifford Pinchot, grande moustache, veste sombre et nœud papillon"
+   }
+  },
+  "corpo": {
+   "arquivo": "Hetch-Hetchy-dam-site.jpg",
+   "leg": {
+    "pt": "A saída do vale de Hetch Hetchy, lugar escolhido para a represa, por volta de 1914. Foto de F. E. Matthes, Serviço Geológico dos Estados Unidos, domínio público, via",
+    "en": "The outlet of Hetch Hetchy Valley, the site chosen for the dam, around 1914. Photo by F. E. Matthes, U.S. Geological Survey, public domain, via",
+    "es": "La salida del valle de Hetch Hetchy, el lugar elegido para la presa, hacia 1914. Foto de F. E. Matthes, Servicio Geológico de Estados Unidos, dominio público, vía",
+    "fr": "La sortie de la vallée de Hetch Hetchy, le site choisi pour le barrage, vers 1914. Photo de F. E. Matthes, Service géologique des États-Unis, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto em preto e branco, vista do alto, do fim de um vale plano, com encostas de mata fechada e uma estrada na montanha",
+    "en": "Black-and-white photo, seen from above, of the end of a flat valley with densely wooded slopes and a road on the mountainside",
+    "es": "Foto en blanco y negro, vista desde lo alto, del final de un valle llano, con laderas de bosque cerrado y un camino en la montaña",
+    "fr": "Photo en noir et blanc, vue d’en haut, du bout d’une vallée plate, avec des versants très boisés et une route à flanc de montagne"
+   }
+  }
+ }
+}

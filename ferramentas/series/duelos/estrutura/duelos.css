@@ -11,6 +11,8 @@ html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-duelos .sr-selo
 #was-duelos .rd-abertura img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
 #was-duelos .rd-abertura.du-alta{max-width:820px;margin-left:auto;margin-right:auto}
 #was-duelos .rd-abertura.du-alta img{width:auto;max-width:100%;max-height:min(720px,86vh);margin:0}
+/* foto com menos de 1000 px: não estica pela página toda */
+#was-duelos .rd-abertura.du-pequena{max-width:820px;margin-left:auto;margin-right:auto}
 #was-duelos .du-foto{max-width:820px;margin:28px auto 34px}
 #was-duelos .du-foto img{width:auto;max-width:100%;height:auto;max-height:min(720px,86vh)}
 /* foto em pé, no computador: a foto de um lado, a pergunta e a cena do outro */
