@@ -931,3 +931,9 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 19h38: complemento do RETORNO-16: as 3 perguntas sobre o Vicente não travam a publicação. Perfil novo do Vicente GRAVADO e publicado (sem Alcatrazes, com a foto de Maresias). O próximo perfil vem do ChatGPT por ele; a Conta 1 prepara o prompt da Conta 2.
 - 28/12, 19h45: **Duelo de ideias: pelo menos 50 cartões na abertura.** EM ANDAMENTO: duelos curtos em `ferramentas/series/duelos/curtos/`.
 - 28/12, 19h50: 8 perfis fora do ar FEITO (espelho e oficial); lista com 26 cartões. Links úteis e Desenhos no ar no portal. Menu 3.75.
+- 28/12, 20h14: tema claro dos desenhos: "tá linda", APROVADO. Seguir buscando desenhos.
+- 28/12, 20h17: **Conhecimento, grandes reportagens, nesta ordem:** (1) Dos primeiros elementos às estrelas (origem do universo), com desdobramentos; (2) A origem da vida: seres de uma célula, multicelulares, animais aquáticos, répteis, dinossauros; (3) As grandes extinções e a sexta; (4) Física e matemática da viagem; (5) Línguas em contato.
+- 28/12, 20h19: **REGRA DE FOTO: a foto da pessoa que já estava no site fica.** Só sai para entrar outra melhor da mesma pessoa. Nunca pôr cartaz de live no lugar. Vicente: voltou a foto dele.
+- 28/12, 20h20: "Mais exploradores" está ruim: usar as três colunas aprovadas às 18h.
+- 28/12, 20h22: **Duelos: página inteira para TODOS, com a mesma qualidade.** Nada de só cartão curto. Limpeza do GitHub: trabalhar em 29/12.
+- 28/12, 20h23: **Filmes, vídeos e séries: pôr no site o que já tem qualidade e continuar a pesquisa intensa.** Muita quantidade, com qualidade.
