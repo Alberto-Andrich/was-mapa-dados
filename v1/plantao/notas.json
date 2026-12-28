@@ -42,7 +42,34 @@
      ],
      "alt": "Nuages de gaz et de poussière autour de l’amas NGC 602, vus par Webb"
     }
-   }
+   },
+   "img": "bece170f3a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "bece170f3a-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/NGC_602_NIRCam_%28crop%29_%28potm2612b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg"
+    },
+    {
+     "img": "bece170f3a-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/NGC_602_MIRI_%28crop%29_%28potm2612c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg"
+    },
+    {
+     "img": "bece170f3a-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NGC_602_%28Webb_image%29_%28weic2425c%29.jpg/1920px-NGC_602_%28Webb_image%29_%28weic2425c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg"
+    }
+   ]
   },
   {
    "id": "f228ba2f64",
@@ -85,7 +112,27 @@
      ],
      "alt": "Image d’illustration : lancement d’une fusée Vega à Kourou, en Guyane"
     }
-   }
+   },
+   "img": "f228ba2f64",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+   "galeria": [
+    {
+     "img": "f228ba2f64-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sentinel-2_liftoff_%2818487014764%29.jpg/1920px-Sentinel-2_liftoff_%2818487014764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg"
+    },
+    {
+     "img": "f228ba2f64-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vega_VV05_assembled_in_ELV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Vega VV05 assembled in ELV.jpg"
+    }
+   ]
   },
   {
    "id": "1a69f42bad",
@@ -128,7 +175,34 @@
      ],
      "alt": "Image d’illustration : les montagnes du Jugal Himal, au Népal"
     }
-   }
+   },
+   "img": "1a69f42bad",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Suman greenheart, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "1a69f42bad-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jugal_Himal_01.jpg/1920px-Jugal_Himal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Milan Paudyal, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Himal 01.jpg"
+    },
+    {
+     "img": "1a69f42bad-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg/1920px-View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Shadow Ayush, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg"
+    },
+    {
+     "img": "1a69f42bad-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jugal_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Ananda Raj Devkota, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Range.JPG"
+    }
+   ]
   },
   {
    "id": "02d5d4f36d",
@@ -171,7 +245,34 @@
      ],
      "alt": "Image d’illustration : le Broad Peak, dans le Karakoram"
     }
-   }
+   },
+   "img": "02d5d4f36d",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Broad_Peak_from_Concordia.jpg/1920px-Broad_Peak_from_Concordia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "02d5d4f36d-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Broad_Peak_and_K2.jpg/1920px-Broad_Peak_and_K2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Broad Peak and K2.jpg"
+    },
+    {
+     "img": "02d5d4f36d-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/BP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Svy123, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:BP 1.jpg"
+    },
+    {
+     "img": "02d5d4f36d-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Broad_Peak_and_Gasherbrum_IV.jpg/1920px-Broad_Peak_and_Gasherbrum_IV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Black Zero, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Broad Peak and Gasherbrum IV.jpg"
+    }
+   ]
   },
   {
    "id": "dcf6298e6f",
@@ -214,7 +315,34 @@
      ],
      "alt": "Image d’illustration : l’herbe kutki, de l’Himalaya"
     }
-   }
+   },
+   "img": "dcf6298e6f",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Picrorhiza_kurroa_kz01.jpg/1920px-Picrorhiza_kurroa_kz01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Krzysztof Ziarnek, Kenraiz, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "dcf6298e6f-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Women_near_Messarkund_Bugyal_Meadow_near_Munsiyari%2C_in_the_Pithoragarh_District_of_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "anurag agnihotri from India, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Women near Messarkund Bugyal Meadow near Munsiyari, in the Pithoragarh District of Uttarakhand, India.jpg"
+    },
+    {
+     "img": "dcf6298e6f-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/En_route_to_Dayara_Bugyal_at_Gui_camp_01.jpg/1920px-En_route_to_Dayara_Bugyal_at_Gui_camp_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Satdeep Gill, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:En route to Dayara Bugyal at Gui camp 01.jpg"
+    },
+    {
+     "img": "dcf6298e6f-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gidara_Bugyal_Trek.jpg/1920px-Gidara_Bugyal_Trek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Himalayan Dream Treks, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Gidara Bugyal Trek.jpg"
+    }
+   ]
   },
   {
    "id": "h-serpapinto-1900",
