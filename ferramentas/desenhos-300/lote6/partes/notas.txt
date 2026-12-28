@@ -1,0 +1,131 @@
+METODO: Commons so via WebSearch allowed_domains commons.wikimedia.org. curl bloqueado. Sem ver as imagens: alt vem da descricao do museu. Chamadas web ate aqui: 8
+ARQUIVOS (id | nome | w | h | licenca)
+aron | Kaladlit okalluktualliait, kalâdlisut kablunatudlo, by Aron of Kangeq, L. Møller, Godthaab, Greenland, 1859-1863 - Peabody Museum, Harvard University - DSC06069.jpg | 3548x4325 (nao sei a cena) (foto Daderot CC0)
+ammassalik: Holm1887p250 Trækort.png 800x1440 -> PEQUENO; tentar outro
+angokwazhuk | Engraved walrus tusk by Angokwazhuk (Happy Jack).JPG | 4974x912 foto Wmpearl, Fenimore c1900-04
+mapa babilonico | Babylonian Map of the World, 700-500 BC.jpg 2857x3777 (lic?) | The Babylonian map of the world, from Sippar, Mesopotamia..JPG 4288x2848 (Osama Amin CC BY-SA 4.0)
+marshall | (Marshall Islands stick chart, Mattang type). LOC 2010586180.jpg 14174x11334 | Meddo type LOC 2010586181.jpg 16518x10364 | Rebbelib LOC 2010586182 
+howling wolf: so 1540x966 / 800 PEQUENO. ledger: Horse and Rider (Henderson Ledger Artist A) MET DP258293.jpg 3774x1757 (arapaho)
+qalaherriaq | Anchor Ship, Qalaherriaq.jpg | 1611x1039 (inughuit) 
+bad heart bull | Schlacht am Little Bighorn - Kampfszene mit Crazy Horse dargestellt von Amos Bad Heart Bull.jpg | 1600x959 (batalha com mortos?) ; Krieger zu Pferde - Bild von Amos Bad Heart Bull.jpg | 1600x1077
+maffet | Maffet Ledger- Drawing MET DP318427.jpg | 3958x2205 CC0 (MET 1978.412.207)
+barak | William Barak - Figures in possum skin cloaks - Google Art Project.jpg | 5995x3841 (NGV 1898) 
+mcrae | Tommy McRAE - Kwatkwat people - Black fellow emu hunting-Sketchbook of Aboriginal activities - Google Art Project.jpg | 4570x3064 ; (Emus) Sketchbook mainly... - Google Art Project.jpg 3277x4271
+boggiani | 273 of 'Viaggi d'un artista nell'America Meridionale. I Caduvei, Mbayá o Guaycurú. Con prefazione ed uno studio storico ed etnografico del Dott. G. A. Colini. 112 figure, etc' (11233665283).jpg | 2284x3321 (ver o que mostra; ha 272 tb)
+koch-grunberg: Category:Anfänge der Kunst im Urwald (1905) 153 F (buscar nomes)
+kaladlit assilialiait 1860: categoria 45 F (buscar nomes) ; Walrus hunting.jpg 2690x1442?
+njoya: nada de desenho com tamanho; Shumom-text.jpg?
+bleek lloyd: Category:ǀXam people 6 F (buscar)
+CHAMADAS: 17
+aron SMK | Aron fra Kangeq, Nordbosagaerne Fortællingen om Oungortok- Kasape dræber høvdingen Oungortok, 1857-1861, KKS13358h, Statens Museum for Kunst.jpg (mata chefe nordico: violento) ; outros 28 em "Prints by Aron of Kangeq in Statens Museum for Kunst": buscar
+quipu | Fragmentary quipu (khipu), a main cord with top, subsidiary, & tertiary cords, Inca, Peru, Late Horizon, 1476-1534 AD, cotton, plant & camelid fiber, indigo & red dye - Dallas Museum of Art - DSC04704.jpg | 5015x3548 foto Daderot CC0 ; 52 Quipu Inca Larco Museum Lima Peru 1840.jpg 3201x3236 bobistraveling CC BY 2.0
+nuttall | Codex Zouche-Nuttall 02.jpg / 01.jpg | 3888x2592 foto Michel wal CC BY-SA 3.0 ; CNuttall16.jpg 3939x2882 HJPD
+nazca | Bottle, Monkey MET DP234684.jpg | 4000x3532 CC0 ; Bowl MET DP227403.jpg 4000x3000 ; Bowl, Scorpions MET DP-16341-001.jpg | 4000x3000 CC0
+ainu | Ainu-iomante-...Hirasawa-Byozan-1875.png 2400x1368 (cerimonia sagrada: evitar) ; Ezo Shima Kikan so 1536: nao
+koch-grunberg: nomes nao achados (1 busca)
+CHAMADAS: 25
+aron: usar Peabody DSC06069 (pagina do livro impresso); foto Daderot CC0
+marajo | Burian urn, AD 1000-1250, Marajoara culture - AMNH - DSC06177 b.jpg | 3240x4320 Daderot CC0 (urna funeraria!) ; Plate MET 2005.461 a.jpg | 3137x2091 CC0 (PREFERIR: prato, nao funerario)
+inca tunica | Inca Tunic.jpg | 3527x4000 CC0 MET (xadrez, Jerez 1532) ; quero | Quero con la representación del Inca en majestad. 1400-1533 d. C. Museo de América.jpg | 3515x4000 foto Dorieo CC BY-SA 4.0 (Museo America Madrid)
+haida | Charles Edenshaw platter 01.jpg | 4288x2848 foto Joe Mabel CC BY-SA (ver) ; Feast platter by Tom Price 1854x3228
+chukchi | A bowl... nao ; 0440Ga1. Гравильный клык.jpg | 4608x3456 (Museu Etnografico Russo; "0440Ga2. ..." 4116x2784) ; PolarBearWalrusTuskCarving.jpg 2046x686
+turi | Johan Turi Rajd.jpg | 2503x1724 PD (1907/1910)
+tenochca/tlaxcala: Codex Quetzalecatzin.jpg | 11749x14482 (LOC, 1593) ; Mapa de Cuautinchan II.jpeg 1920x983 ; Lienzo de tlaxcala full SD.jpg 2459x5400
+CHAMADAS: 33
+fenicio | Phoenician - Bowl with Hunting Scene - Walters 57705.jpg | 1776x1800 Walters (CC0/PD) legenda: homem apunhala leao no centro, patos voando, cavalos; arqueiros a pe e lanceiros montados atras de carro, entre arvores; serpente ; alt: AssyrianWarship.jpg
+sumerio | Standard of Ur - Peace Panel - Sumer.jpg | 3526x2221 foto Juan Carlos Fonseca Mata CC BY-SA 4.0 ; Standard of Ur BM U.11164.jpg 4256x2825 (lote1 pode usar!) 
+assirio | Gardens of Ashurbanipal.jpg | 5974x2101 ; Britishmuseumhorsesandgroomsreliefnineveh.jpg 3501x2052
+hitita: Category South Gate Orthostats of Alacahöyük (buscar) ; Hittite lion-hunt scene from Sakçagözü, Turkey. C. 750 BCE. Pergamon Museum.jpg | 5771x3538
+persa | Persepolis relief with camel.jpg | 4372x2906 foto Nick Taylor CC BY 2.0 ; Bactrian Tribute Bearers on the Apadana Staircase 9 (Best Viewed Size "Large") (4687986033).jpg 3371x1940
+egipcio | Turin Papyrus (geological map) - Museo Egizio Turin C 1879 1969 1899 p01.jpg | 15000x2712 ; TurinPapyrus1.jpg 2846x1121 PD
+nippur | Babylonian cuneiform tablet with a map from Nippur 1550-1450 BCE.jpg | 1200x1600 foto Mary Harrsch CC BY 2.0? 
+tuaregue | Dromedary saddle bag Quai Branly 71.1895.46.5.jpg | 4640x6952 ; Shield, Tuareg, North Africa, oryx hide - Peabody Museum, Harvard University - DSC05994.jpg | 3614x5258 Daderot CC0
+mbuti: so tanga de rito nkumbi (iniciacao) -> NAO usar. POVO SEM IMAGEM
+CHAMADAS: 41
+hitita: Category "Relief showing the jugglers and acrobats" (7 F) sem nomes; usar Sakçagözü Pergamon 5771x3538 (neo-hitita/arameu; foto? Osama?) ou Alacahöyük Sphinxtor 04.jpg 5184x3456 (aguia dupla; replica) foto Ingeborg Simon CC BY-SA
+san | San Rock art, tall ship.jpg | 4608x3456 (navio alto! ver local/foto) ; San Painting, Ukalamba Drakensberge 1.JPG 2986x1494
+benin | Plaque- Two Portuguese with Manillas MET DT6559.jpg | 1488x1861 CC0 MET 1991.17.13 
+congo | Congolese - Elephant Tusk with Scenes of African life - Walters 71586 - View D.jpg | 1304x1799 Walters
+etiopia | Illuminated Gospel MET DP109449.jpg | 2677x3683 CC0 MET 1998.66 (qual folio?)
+suaili | An ornate carved doorway in Zanzibar, with an enormous pair Wellcome V0048591.jpg 2376x3240 CC BY 4.0 (foto antiga) ; Swahili door at Chunguu..2440x3252
+rapanui | Rongorongo C-a Mamari.jpg | 2040x1424 PD (foto viuva Hoare, Papeete, sec 19) 
+maori: nada ainda
+CHAMADAS: 49
+san navio: Category Groot Winterhoek (Porterville, Cabo Ocidental) ; foto autor? 
+maori | Treasure Box (Papahou) MET DP140637.jpg | 3887x2683 CC0 MET 1978.412.755 sec 18
+havai | Hana Ma Maui.jpg | 4000x3294 (gravura de Lahainaluna, 1840s, ver gravador) ; Kaluaaha Ma Molokai.jpg | 4000x3518 ; Hilo, Hawaii, ca. 1837. Drawn by Edward Bailey, engraved by Kepohoni.jpg 4000x? ; Animal Skeletons, engraved by Pikao.jpg 2465x4000
+trobriand | Canoe splashboard carving, Massim area, Otago Museum, 2016-01-29.jpg | 3935x3044 ; Shield, Trobriand Islands, Papua New Guinea - Peabody Museum, Harvard University - DSC06014.jpg | 3601x5292 Daderot CC0
+ryukyu | Ryukyu Tribute Ship Folding Screen Kyoto University Museum.png | 3962x1459 (c1830)
+mongol | SetsenHanAimagTudenBanner.jpg | 5551x4902 ; AltaiUrianhai7Hoshuu.jpg 8681x6585 ; Tagna-Urianhai map 1907.JPG
+tibete: nada bom ainda (Bhaisajyaguru Wellcome L0015305.jpg 2850x3719: religioso)
+bali | Arjuna shoots from his chariot which is driven by Kresna. The chariot is drawn by the horses Sénya and Ibrapuspa, Or. 3390 174.tiff | 5037x4132 (I Ketut Gedé, Leiden) ; "(a) A procession (makiis) to the sea ... Or. 3390 51.tiff" 4159x5181
+CHAMADAS: 57
+lakota | South dakota, lakota, autore orso nero (mato sapo) da cane solitario (lone dog), conta degli inverni, 1900 ca.jpg | 2984x1800 foto Sailko (CC BY 3.0?) copia de Mato Sapa segundo Lone Dog
+lampung | 'Tampan' (ship cloth) from Lampung, Sumatra, Indonesia, 19th century, Honolulu Museum of Art, 9744.1.JPG | 2440x2675 hiart ; Ceremonial Textile (Tampan) LACMA M.77.143.1.jpg 1794x2100 PD
+borneu | Calendrical panel, Indonesia, Borneo, Dyak people, 19th century, wood - De Young Museum - DSC01119.JPG | 2103x4861 Daderot CC0 ; pua kumbu = pano ritual (evitar)
+otomano | Baghdad, Folios 47b-48a, Beyan-ı Menazil by Matrakçı Nasuh, 944 AH 1537 CE. Istanbul University Library, Ms. No. 5964.jpg | 1896x1262 ; Matrakçı Nasuh Map of Tabriz.JPG 2312x1608 ; Matrakçı Nasuh - İstanbul.jpg 1454x2098
+viking | Bildsten 800 - 1099 i Tjängvide, Gotland.jpg | 1627x2000 Historiska museet CC BY 2.5? ; Tjängvide.jpg 2448x3264 Berig ; Tjängvide bildsten - Historiska museet - 108203 HST - 14081.jpg 3181x2208
+mexica | CodexMendoza01.jpg | 2541x3706 (f.2r fundacao)
+kanak: nada (bambu gravado sem arquivo). srilanka: nada ainda.
+CHAMADAS: 65
+maia | Dresden Codex pp.58-62 78.jpg | 2667x1008 (6 folhas: eclipses 55-57, multiplicacao 58-59, diluvio 74) PD
+sunda/java | Facsimile of the Ciéla Map.jpg | 4527x2338 (mapa sundanes, faksimile K.F.Holle 1877) ; Wayang Beber Scroll.jpg 2268x1781
+piri reis | Piri reis world map 01.jpg | 1964x2619 PD 1513 Topkapi
+kabyle | Poterie kabyle 4.jpg | 3060x4080 foto Waran18 CC BY-SA 4.0 (Maatka; British Museum)
+kuba | Fabric, raffia - Kuba - Royal Museum for Central Africa - DSC05968.JPG | 5472x3198 Daderot CC0
+kongo | Kinzembe or Zamba kya Mfumu, Kongo-related people, Democratic Republic of Congo, or Angola, possibly 19th century AD, raffia palm fiber - Textile Museum, George Washington University - DSC09766.JPG | 4175x3448 
+samoa | Siapo mamanu (tapa cloth) - Google Art Project.jpg | 2964x2809 Te Papa FE000825 1890s ; Tapa Cloth (Samoa), 1800–1850 (CH 18563805).jpg 2340x4096
+ainu | Coat, Ainu, Hokkaido, 1800s AD, attus (bast fiber) - Tokyo National Museum - Ueno Park, Tokyo, Japan - DSC09077.jpg | 3635x4232 Daderot CC0
+srilanka: 2 buscas sem nada
+CHAMADAS: 73
+muisca: so ouro 3D (Bandeja Muisca BOG 04 2012 Museo de Oro 1229.jpg 2400x1600) -> sem desenho livre bom
+paracas | Paracas style - Ceremonial mantle - Google Art Project.jpg | 10489x5477 MALI
+koch-grunberg: 3 buscas, sem nome de arquivo -> desistir; povos do rio Negro sem imagem conferida
+tibete: so religiosos -> sem mapa livre; reserva Eight Mahasiddhas - Google Art Project.jpg 3176x4610
+suaili | Kilwa door in National Museum Tanzania.jpg | 3024x4032 ; Five Century Old Lamu Swahili Door.jpg 3456x4608 ; Swahili door, national museum, Tanzania.jpg 2427x3236
+srilanka | Ceylon, 17th-18th century - Comb with Devi and Attendants - 1966.148 - Cleveland Museum of Art.tif | 4611x4342 CC0
+CHAMADAS: 81. AGORA: FATOS
+FATOS
+aron: 1822-1869, kalaallit; cacador de Kangeq; tuberculose, acamado; 1858 Rink (inspetor) pediu lendas, mapas, desenhos aos proprios groenlandeses; xilos na prensa de Godthab (Nuuk); Markus Lynge cortou outras; Kaladlit Assilialiait 1860; 1982 Dinamarca devolveu 204 aquarelas de Aron e Jens Kreutzmann. fontes: https://www.inuitartfoundation.org/profiles/artist/Aron-of-Kangeq ; https://blogs.loc.gov/international-collections/2016/11/atuagagdliutit-the-first-inuit-newspaper-published-in-greenland-kaltdlit-nunt/ ; https://firstamericanartmagazine.com/greenland-art-history-timeline/ . NAO usar Kasape/Oungortok (braco cortado)
+angokwazhuk: Iñupiaq c1870-1918 peninsula Seward; congelou os pes numa cacada (inverno 1891) e perdeu os dois; Nome 1900; tabuleiros de cribbage; presas para vender a forasteiros da corrida do ouro. fontes: https://lam.alaska.gov/press/releases/Sheldon-Jackson-Museum-August-2021-Artifacts-of-the-Month-are-Walrus-Ivory-Artifacts ; https://b.asp.si.edu/exhibitions/infinityofnations/arctic-subarctic/053086.html ; https://britishmuseum.github.io/inupiat/bkgrnd_info/art_of_engraving/art_of_engraving_pt03_d.htm
+turi: 1854-1936; livro 1910 Muitalus samiid birra, 1o livro secular em sami; conheceu Emilie Demant num trem 1904; escreveu 1908 numa cabana; cacador de lobos. "rajd"=fila de renas de carga. fontes: https://link.springer.com/doi/10.1186/1746-4269-9-57 ; https://muse.jhu.edu/article/471323/pdf ; https://snl.no/Johan_Turi
+lone dog: Yanktonai Nakota; Shunka Ishnala; 1800-1871; 1 desenho por inverno; espiral do centro p/ fora; 1833 estrelas cairam=Leonidas; original queimou, ha copias. foto = copia de Mato Sapa (Black Bear) c1900. fontes: https://americanindian.si.edu/collections-search/object/NMAI_11377 ; https://sd4history.sd.gov/Unit1/wintercountlonedog.htm ; https://www.monah.org/lone-dogs-winter-count
+maffet: 105 desenhos, ate 22 guerreiros cheyenne do norte e sul, c1874-81; juntados por George Maffet, editor do Cheyenne Transporter; livro contabil. fonte https://www.metmuseum.org/art/collection/search/310365 (cena do DP318427 desconhecida)
+bad heart bull: EXCLUIDO (livro enterrado com a irma em 1947; publicado so 1938/1967: direito autoral incerto)
+CHAMADAS: 87
+kaladlit 1860: arquivos "GR page61 (No39).jpg" 2062x1402 ; "GR page11 (No1).jpg" 1692x2598 ; "GR page15 (No2).jpg" 1488x2418 ; Walrus hunting.jpg 2690x1442 (ver)
+qalaherriaq: Inughuit c1834-1856, noroeste Groenlandia (Cape York); 1850 guia/interprete do HMS Assistance (Ommanney) na busca de Franklin; levado p/ Inglaterra 1851 sem ser devolvido; St Augustine's College Canterbury; desenho 1853 enviado a madrinha Eleanor Gell; Derbyshire Record Office; morreu 1856 St John's, tuberculose. fontes: https://artsandculture.google.com/asset/drawing-of-a-ship-with-its-anchor-erasmus-augustine-kallihirua-qalasirssuaq/awHZRrRCyCMNFw ; https://www.rmg.co.uk/collections/objects/rmgc-object-14286
+henderson: Frank Henderson 1862-1885, Hinono'eiteen (Arapaho); c1882; lapis e lapis de cor; 13.7x30.2; carta 1882 a Martha K. Underwood "I try hard to make you Indian picture". Artist A = outro artista? Met: "Horse and Rider (Henderson Ledger Artist A)". fontes: https://www.metmuseum.org/art/collection/search/318361 (Met 1999.484.18) ; https://www.cowboysindians.com/?p=235022 ; https://hoodmuseum.dartmouth.edu/objects/2007.65.50
+nuttall: 1200-1521, 47 folhas de couro de veado; BM desde 1917; lado: Tilantongo/Teozacoalco, outro: Oito Veado Garra de Jaguar; Zelia Nuttall 1902; mixtecos = Ñudzavui (Met). fontes: https://artsandculture.google.com/asset/codex-zouche-nuttall/pwE84y1jATj0zw?hl=en ; https://smarthistory.org/codex-zouche-nuttall
+mendoza: c1541-42, vicerrei Mendoza; escribas indigenas; f.2r fundacao 1325; aguia no nopal, lago, canais em 4 partes, 10 fundadores, Tenoch; suporte de cranios; piratas franceses, Thevet, Hakluyt; Bodleian. fontes: https://smarthistory.org/?p=1640 ; https://vistasgallery.ace.fordham.edu/items/show/1690 ; https://about.jstor.org/blog/reading-the-codex-mendoza/
+quetzalecatzin: 1593; nahua; Mapa de Ecatepec-Huitziltepec; familia de Leon descende de Lord-11 Quetzalecatzin 1480; do norte da Cidade do Mexico ao sul de Puebla; menos de 100 mapas indigenas; LOC 2017; 90x73cm. fontes https://blogs.loc.gov/maps/2017/11/the-codex-quetzelecatzin/ ; https://www.nationalgeographic.com/history/article/rare-aztec-map-mexico-codex-quetzalecatzin
+dresden: um de 4 codices maias; comprado Viena 1739; papel de casca de figueira c/ gesso; 1853 identificado maia; Venus, eclipses; Museu SLUB Dresden; data sec 11-12 ou 1200-1345. fontes https://www.loc.gov/item/2021667917/ ; https://www.csmc.uni-hamburg.de/publications/aom/023-en.html
+CHAMADAS: 94
+quipu: DMA: especialistas quipucamayoc; censo, impostos, milho e batata estocados; decimal; Wari antes; Locke 1912 decifrou numeros; https://artsandculture.google.com/asset/khipu-fragments/KQEXzUEQsVQ44Q?hl=en ; https://smarthistory.org/?p=62478 ; https://www.si.edu/object/nmah_1590977
+tunica: https://www.metmuseum.org/art/collection/search/751901
+quero: pares, chicha; https://www.metmuseum.org/collection/the-collection-online/search/313267 ; https://www.metmuseum.org/art/collection/search/319487 (inca=geometrico) ; https://revistas.ucm.es/index.php/REAA/article/download/REAA0606120083A/23288/24449
+nasca macaco: Met: Mythical Monkey, corpo com folhas, sec 1 aC-1 dC, 16,5 cm; engobe antes da queima; https://album-online.com/detail/en/ZTdhNWE5MA/bottle-monkey-culture-nasca-alb3646352 ; https://www.metmuseum.org/art/collection/search/308354
+paracas MALI: 420+ fardos Wari Kayan, Tello 1925-30; seres sobrenaturais; colecao Javier Prado; https://artsandculture.google.com/asset/ceremonial-mantle-with-representations-of-supernatural-beings-with-appendages-emerging-from-their-bodies/pgFczVZz8utc-g
+marajo prato: Met 2005.461 sec 8-12, 23,5x26 cm; https://denverartmuseum.org/object/2006.11 ; https://www.worddisk.com/wiki/File:Plate_MET_2005.461_a.jpg ; https://orias.berkeley.edu/resources-teachers/societies-americas/ancient-maraj%C3%B3
+kadiweu: Ejiwajegi; Boggiani 1892 e 1897; livro 1895; aquarelas; mulheres; em 1947-48 mulheres olham as figuras do livro de Boggiani que Darcy Ribeiro levou, foto. https://artsandculture.google.com/story/WAWBp-7XIpm9KQ ; https://seer.ufrgs.br/index.php/EspacoAmerindio/article/download/9238/8257/49591 ; https://core.ac.uk/download/268341662.pdf
+CHAMADAS: 102. Tecnica "tecido" nao existe na lista: usar desenho/pintura e avisar
+p1.py feito (12 obras)
+Walrus hunting.jpg = de Kane 1856, NAO serve. Aron: usar foto do livro (Peabody), alt = livro exposto; conferir a imagem.
+lone dog foto: Speed Art Museum, Louisville; Winter Count, about 1900, couro; Black Bear (Mato Sapo), after Lone Dog; Colecao Frederick Weygold 1937.68.210; comeca no centro com linhas paralelas, espiral anti-horaria; 1o neve = ano. https://www.speedmuseum.org/art/collections/winter-count/ . Lakota (Speed)
+mapa babilonico: BM 92687, sec 6 aC (BM) nao antes do sec 9; achado Sippar, Rassam 1882; disco, anel de agua "Rio Amargo"; Babilonia retangulo; Eufrates; pantano; Assiria, Der, Urartu; oito regioes (nagu). https://www.britishmuseum.org/collection/image/419307001 ; https://www.britishmuseum.org/collection/image/404485001 ; https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World
+nippur: 21,5x17cm; Colecao Hilprecht, Jena; 1500-1300 aC; muralha, 7 portas, Eufrates, 2 canais, templos (Ekur); em escala; achado 1899-1900 Univ Pensilvania. https://www.nationalgeographic.com/history/article/nippur-oldest-known-city-map ; https://www.csmc.uni-hamburg.de/publications/mesopotamia/2024-05-27.html ; https://thue.museum-digital.de/pdf/object/3111.pdf?lang=en (foto Mary Harrsch: Penn Museum? "mapa dos campos em volta de Nippur" = OUTRO tablete! campos, cidades e palacios em volta de Nippur 1550-1450) -> tablete de campos: https://www.worldhistory.org/image/14134
+fenicio: sec 7 aC (Walters hoje); https://art.thewalters.org/detail/32063 ; achada na tumba Barberini (Palestrina) segundo wikiwand
+assirio: BM 124939 645-635 aC jardim com aqueduto de arcos ogivais, canais, pavilhao com colunas, estela do rei; parque de Senaqueribe; https://artsandculture.google.com/asset/stone-panel-from-the-north-palace-of-ashurbanipal-room-h-nos-7-9/UgGGQsj4sI6Xig ; https://archaeology.org/issues/online/collection/hanging-garden/secrets-of-the-seven-wonders-hanging-garden/ (CHECAR se Gardens of Ashurbanipal.jpg = esse painel e nao o Garden Party c/ cabeca cortada)
+CHAMADAS: 108. LISTA 60 planejada: p1 (12) + aron, lone-dog, babilonia, nippur, fenicio, assirio, sumerio, persa, turim, hitita?, paracas, nasca, kadiweu, haida, chukchi, cuauhtinchan, tuaregue, kabyle, san, benin, loango, kinzembe, etiopia, suaili, kuba, barak, mcrae, maori, havai, marshall x2, rongorongo, trobriand, samoa, ryukyu, ainu, mongol, bali, ciela, wayang beber, lampung, borneu, srilanka, matrakci, piri, tjangvide
+CHAMADAS: 116. Loango tusk: DESCARTADO (cenas de execucao e escravizados). assirio: usar "Lush orchards and garderns..." 2980x4419
+p2.py feito (12)
+CHAMADAS: 124. FATOS p3:
+etiopia: Met 1998.66 livro dos 4 Evangelhos; mosteiro, lago Tana/Dabra Hayq; 20 pinturas de pagina inteira + 4 evangelistas; vermelho amarelo verde azul; geez; mostrado em procissoes; 41,9x28,6. https://www.metmuseum.org/art/collection/search/317618 ; https://www.metmuseum.org/art/collection/search/50010287 (folio do arquivo DP109449 desconhecido)
+suaili: porta de Kilwa, Museu Nacional da Tanzania, meados sec 18 (sanaajournal); lotus, corrente; porta feita antes da casa; madeira da India; https://sanaajournal.ac.tz/index.php/sanaa/article/download/33/10/ ; https://en.wikipedia.org/wiki/Swahili_door ; https://www.metmuseum.org/art/collection/search/930571 ; https://www.archdaily.com/992378/...
+barak: NAO usar Figures in possum skin cloaks (NGV: "men's business"). Usar William BARAK - Wurundjeri people - Corroboree - Google Art Project.jpg 4248x3296 (NGA Canberra; carvao e pigmentos sobre lapis). Barak ngurungaeta, c1824-1903, Coranderrk 1863 com Simon Wonga; desenhou desde 1880s cerimonias proibidas; plateia com mantos de gamba, bate-palmas de madeira. https://www.agsa.sa.gov.au/collection-publications/collection/works/ceremony/22907/ ; https://www.ngv.vic.gov.au/essay/important-drawing-by-william-barak/ ; https://www.ngv.vic.gov.au/wp-content/uploads/2014/10/ngv_edu_edres_barak.pdf
+mcrae: Kwatkwat c1835-1901, Yackaduna; Wahgunyah; desenhava com vara na lama do Murray; Kilborn; dez xelins por caderno; cliente trazia papel e tinta; processou fotografo. https://ia.anu.edu.au/biography/mcrae-tommy-13074 ; https://library.unimelb.edu.au/asc/whats-on/exhibitions/primary-sources-50-years-of-the-archives/the_stories/drawing_our_history ; https://mgnsw.org.au/?p=3624 ; https://www.ngv.vic.gov.au/explore/collection/work/60815
+maori papahou: Bay of Plenty, sec 18; madeira e paua; penas, enfeites; pendurada nos caibros; tiki ancestrais; tapu cabeca. https://metmuseum.org/art/collection/search/311197 ; https://collections.tepapa.govt.nz/object/147565
+havai: Hana Ma Maui 1843, sem nome; AAS Worcester; alunos havaianos 1834-44 cobre, quase autodidatas; https://www.americanantiquarian.org/hawaiian-language-engravings ; https://www.americanantiquarian.org/hawaiian-language-printing/early-printing-hawaiian ; https://devel.americanantiquarian.org/hawaiian-engravings-collection-inventory ; https://shop.missionhouses.org/products/engraved-at-lahainaluna-...
+marshall: LOC decada 1920, Majuro; mattang treino 74x91 cm; rebbelib todo o arquipelago Ratak/Ralik, nomes em tiras de papel; decorada, nao ia a bordo; https://blogs.loc.gov/maps/2021/11/the-unique-seafaring-charts-of-the-marshall-islands/ ; https://www.loc.gov/item/2010586180 ; https://www.loc.gov/item/2010586182 ; https://artsandculture.google.com/asset/navigation-chart-mattang/TAFXqC4q1R6xJw
+rongorongo: 27 objetos; nenhum na ilha; Mamari texto C, 1870 Zumbohm->Jaussen Tahiti; trecho calendario lunar; 2024 outra tabua datada sec 15; https://en.wikipedia.org/wiki/Rongorongo_text_C ; https://archaeology.org/news/2024/02/09/240212-rongorongo-tablet-glyph/ ; https://quaibranly.fr/en/collections/living-collections/news/new-display-cases/tresors-de-rapa-nui-lile-de-paques ; Decipherment
+CHAMADAS: 200 de 200 (fim). p3/p4/p5 escritos a partir das buscas; fontes nos proprios p*.py. Descartados: wayang beber (rolo sem data, foto de 2010), chukchi (so presas dos anos 1930-40 em diante, fora da regra de 1930), calendario dayak (so sites de venda), shipibo (sem data), mapa de Teozacoalco (nao esta no Commons).
