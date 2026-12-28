@@ -14,14 +14,13 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
 | Encontros: ligações de volta nos perfis e guias | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
-| Perfil de Chicco Mattos (PROMPT-6) | 2 | 28/12 15h20 | `ferramentas/conta2-c/chicco/` |
 | Perfil de Cristian Dimitrius, aprofundar (PROMPT-7), em conversa própria, ao mesmo tempo que o Chicco | 2 D | 28/12 16h | `ferramentas/conta2-c/cristian/` |
 | Perfis de João Allievi (novo) e Vicente Albanez (rascunho sem texto) | 1 | 28/12 16h | `/home/claude/w80/perfis-novos/`, depois `ferramentas/perfis-novos/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Nada no momento | | | |
+| Perfil de Chicco Mattos (RETORNO-14), rascunho, falta o retrato | 2 | 1 | `ferramentas/conta2-c/chicco/` |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
