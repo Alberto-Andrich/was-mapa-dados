@@ -56,6 +56,16 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 
 ## Resolvidas
 
+- 28/12: 136 resolvida: ícone 1.
+- 28/12: 138 resolvida: sim (12h32), no ar.
+- 28/12: 139 resolvida: pode instalar (12h31).
+- 28/12: 145 resolvida: sim, no ar.
+- 28/12: 146 resolvida: tirada (12h32).
+- 28/12: 149 resolvida: capa do Instagram, no ar.
+- 28/12: 150 resolvida: Jean.
+- 28/12: 151 resolvida: inglês, português, espanhol, francês, em tudo.
+- 28/12: 152 resolvida: os cinco (Haeckel, Maclay, Serpa Pinto, Capelo, Ivens).
+
 - 132: 27/12: resolvida pelas fotos: Gjoa Haven, 18 a 25/8/2022.
 - 133: 27/12, 18h29: ele mandou a pasta.
 - 120: 27/12: sim; galeria pronta, em gravação.
@@ -157,20 +167,16 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
 | 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
 | 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
-| 136 | **Alta** | 27/12 18h00 | Ícone da série Encontros: 1 (ponto) ou 2 (setas)? Imagem enviada no chat | Escolher |
-| 138 | Média | 27/12 21h | Encontro Goss e Dinelli: usar a foto de Dinelli na largada de 2008 (domínio público; imagem foto-dinelli-2008 enviada às 20h46)? | Sim ou não |
-| 139 | **Alta** (até 29/12) | 27/12 20h25 | Proteção da abertura (página de espera e chave para segurar): explicada; instalar? Sugestão: sim | Sim ou não |
 | 142 | Média | até 30/12 | Conferir se a assinatura do Workers pago (Cloudflare) está em dia | Olhar no painel |
 | 143 | **Alta** | 27/12 18h40 | Fotos de Cambridge Bay (1 a 9) e de Gjoa Haven em 17/8 (A a I, de Leonardo Papini, com mensagem pronta para pedir autorização): quais usar, autor de cada uma, quem é o senhor da foto 5 e se autoriza | Responder |
-| 145 | Média | 27/12 21h40 | Faixa dos Encontros na home, como a do Tribunal e a dos Sobreviventes? | Sim ou não |
-| 146 | Baixa | 27/12 21h40 | Foto de Amir Mehdi: no Commons, com licença livre, mas marcada como "obra própria" de 2017 (ele morreu em 1999). Está no ar com crédito; manter? | Sim ou não |
 | 147 | Baixa | 27/12 21h40 | Desenhos para quem não tem retrato (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique de Malaca, Isabel Barreto, Shirase, Uemura, Nimuendajú, Manuel Urbano, Thomaz Reis, Maria Reiche): ele disse que pede ao ChatGPT; preparar os textos dos pedidos, sempre com legenda "ilustração" | Dizer quando |
 | 148 | Ideia | 27/12 23h25 | **Página de downloads da WAS**: logos e outros materiais. Já existe `/downloads/was-logo`; ele vai organizar a ideia. Não perguntar com pressa | Ele diz quais materiais entram e quem pode usar |
-| 149 | Média | 28/12 01h25 | Lives sem arte: 46 de 124. Usar nelas a capa que o próprio vídeo já tem no Instagram da WAS (foto ou quadro da conversa)? Ou esperar as artes originais de quem as fazia | Sim, não ou esperar |
-| 150 | Baixa | 28/12 01h25 | Nome: "Gean" (página e Conselho) ou "Jean" Ouriques (arte de 9/7/2020 e perfil dele no Instagram)? | Gean ou Jean |
-| 151 | Média | 28/12 08h08 | Ordem dos idiomas: a página de espera já está em inglês, português, espanhol, francês. Mesma ordem no menu do portal, nos textos e nas mensagens (que hoje seguem inglês, francês, espanhol, português)? | Sim ou não |
-| 152 | Média | 28/12 11h40 | Perfis novos entre os Grandes exploradores: Serpa Pinto (com ou sem Capelo e Ivens), Haeckel e Miklouho-Maclay | Dizer quais entram |
 | 153 | Média | 28/12 11h40 | Perfil do Silvio Martins: data de nascimento completa ou só o ano; perguntas para ele virão da outra conta | Perguntar ao Silvio |
+| 154 | **Alta** | 28/12 13h10 | Ícone do Duelo de ideias: 1 (setas) ou 2 (bandeirinhas)? Sugestão: 2 | Escolher |
+| 155 | Média | 28/12 13h10 | Seis lives com arte e sem vídeo achado (26, 27, 29, 30 e 31/5/2020, e Rota Polar 31/5/2022): aconteceram mesmo? | Sim ou não, uma a uma |
+| 156 | Média | 28/12 13h10 | Os pais autorizam a arte de 14/5/2020 (Montanhismo com criança) e a capa de 28/6 (Montanha para Todos, bebê)? | Perguntar aos pais |
+| 157 | Média | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
+| 158 | Baixa | 28/12 13h10 | Breno: artes originais das lives de 30/6 a 7/8/2020 (o vídeo cortou as laterais) e a de 30/4 com Valter Patrial | Pedir ao Breno |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
