@@ -73,3 +73,4 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 - 27/12, 18h45: série Encontros nasce leve: o texto das histórias mora no Worker, no Webflow só cartão e SEO; no domínio oficial o texto sai no código da página, para o buscador ler.
 
 - 27/12/2026, 23h27 (painel do Webflow, print do Alberto): total do ciclo 266 GB (limite 50); pico 37,72 GB em 15/12; **27/12: 341 MB**. Curva reta desde 23/12 (fotos e cópia das páginas na Cloudflare). Neste ritmo, ~10 GB por mês. Pedir novo print em 2/1.
+- 28/12, 15h30: Duelo de ideias entrou com texto servido pelo Worker, 4 línguas, título e descrição próprios, imagem de compartilhamento, busca, RSS e ligação nos dois sentidos com o Tribunal. Amostra da mesma categoria: Encontros (faltava na busca e no RSS; corrigido) e Tribunal.

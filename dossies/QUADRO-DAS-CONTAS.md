@@ -13,18 +13,19 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Encontros: ligações de volta nos perfis e guias, foto do Dinelli, faixa na home (à espera do Alberto) | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
-| Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
+| Encontros: ligações de volta nos perfis e guias | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Perfil de Chicco Mattos (PROMPT-6) | 2 | 28/12 15h20 | `ferramentas/conta2-c/chicco/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Perfil de Silvio Martins, aprofundado (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-13.md` |
+| Nada no momento | | | |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
 |---|---|---|
+| Perfil de Silvio Martins (RETORNO-13) | 2 | 1, no oficial em 28/12, 15h02 |
+| 23 exploradores novos; Duelo de ideias, 6 textos | 1 | 1, segunda leitura por outro; no oficial em 28/12 |
 | Avisos de segurança (115 trocas) | 2 | 1, 27/12 17h20 (amostra em fonte oficial; o resto na trava do gravador) |
 | Leitura cruzada dos 5 Encontros da Conta 1 (22 trocas, RETORNO-8) | 2 | 1, 27/12 17h50: trocas sendo aplicadas em `aprovados/` |
 | Encontros, lote A: 8, 12, 13, 14, 15 e 25 | 2 | 1, 27/12 18h10: no molde, com foto; saíram três frases de fonte única |

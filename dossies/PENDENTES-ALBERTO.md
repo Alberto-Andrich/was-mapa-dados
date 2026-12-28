@@ -175,11 +175,11 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 154 | Resolvida | 28/12 14h13 | Ícone do Duelo de ideias: o 2 (bandeirinhas) | Nada |
 | 155 | Resolvida | 28/12 13h16 | Todas as lives aconteceram: as seis entram na página | Nada |
 | 156 | Média | 28/12 14h14 | Arte de 14/5: autorizada. Falta: os pais autorizam a capa de 28/6/2020 (Montanha para Todos, bebê), ou há outra arte? | Perguntar aos pais ou achar a arte |
-| 157 | Resolvida (respondida 28/12 14h33 e 14h56) | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
+| 157 | Resolvida (28/12 14h56) | 28/12 13h10 | Uyuni: ano e mês, equipamento, onde estava o Coronel Leite, como amanheceu, se o vídeo de despedida existe e se a família viu | Contar por voz |
 | 162 | Média | 28/12 15h05 | Gravações de lives sem nome no arquivo (5/5, 7/5, 8/5 e 12/5/2020): confirmar quem é o convidado de cada uma | Os nomes |
-| 161 | Alta | 28/12 14h38 | Foto de abertura do capítulo de Uyuni (folha de contato, sugestão 8) e se a barraca da foto 6 é a dele | O número e o sim |
+| 161 | Resolvida (28/12 15h24) | 28/12 14h38 | Foto de abertura do capítulo de Uyuni (folha de contato, sugestão 8) e se a barraca da foto 6 é a dele | O número e o sim |
 | 160 | Média | 28/12 14h43 | Mandar a mensagem ao Beto Pavani (texto na pasta do Mac, arquivo Entrevista-Beto-Pavani): o WhatsApp bloqueou os envios por causa dos certificados. Lembrar quando voltar | Mandar quando liberar |
-| 159 | Média | 28/12 14h22 | Página de links úteis: organização por momento e nome ("Onde os profissionais olham", "Links que salvam a viagem" ou "Links úteis")? | Sim e o nome |
+| 159 | Resolvida (28/12 15h24: vários critérios) | 28/12 14h22 | Página de links úteis: organização por momento e nome ("Onde os profissionais olham", "Links que salvam a viagem" ou "Links úteis")? | Sim e o nome |
 | 158 | Média | 28/12 14h13 | Lives: 85 conversas fora do portal por falta de capa em formato de post ou de vídeo. Ele vai pedir ao Breno Takahashi e à Marcella Montenegro e olhar outras pastas | Mandar o que achar |
 
 ## 22/12, 12h: domínio no Cloudflare

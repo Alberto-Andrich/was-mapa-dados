@@ -1118,3 +1118,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 28/12 · Grandes exploradores · Ben Finney · /explorers/ben-finney · perfil novo, 4 línguas, lido por segunda pessoa; já em: guias, mini-mapa v153, categorias (cat-9), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 28/12 · Grandes exploradores · J Harlen Bretz · /explorers/j-harlen-bretz · perfil novo, 4 línguas, lido por segunda pessoa; já em: guias, mini-mapa v153, categorias (cat-9), mapa dos exploradores, linha do tempo, Neste dia, ligador
 - 28/12 · Aventureiros WAS · Silvio Martins · /aventureiros-e-exploradores/silvio-martins · perfil refeito, 4 línguas (Conta 2)
+- 28/12 · Duelo de ideias · entrada e 6 duelos (haeckel-maclay, wallace-hampden, agassiz-hartt-muller, newton-cassini, wegener, muir-pinchot) · /duel-of-ideas · 4 línguas; já em: menu 3.70, busca, RSS, Tribunal; falta: ligação de volta nos perfis e guias, faixa na home (com 9)
