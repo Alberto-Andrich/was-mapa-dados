@@ -1,0 +1,23 @@
+import json, os
+D = os.path.dirname(os.path.abspath(__file__)); O = json.load(open(os.path.join(D, 'obras.json'), encoding='utf8'))['obras']
+M = {
+'chauvet':'opinião da nossa parte: "esfumavam o traço" (a página do Commons confirma o carvão esfumado)','nebamun':'"ninguém caçava assim vestido" é leitura nossa','akrotiri':'golfinhos e remadores: vistos na imagem; que cobria a parede de uma casa: conhecimento geral',
+'cedro-khorsabad':'que a madeira do relevo é cedro do Líbano vem do nome do arquivo; que restam poucas imagens fenícias de navios: conhecimento geral','mapa-estelar-dunhuang':'que está na Biblioteca Britânica: conhecimento geral',
+'caravana-al-wasiti':'a leitura como caravana de peregrinos a Meca: conhecimento geral','relogio-elefante':'Síria ou Iraque; réplicas modernas (vistas na busca do Commons, em Dubai)','marco-polo-partida':'data "século e meio depois" e pintor em Paris: conhecimento geral (o Commons diz só século 15)',
+'girafa-yongle':'o presente de Bengala em 1414 e Shen Du: página do Commons; qilin: página de Zheng He','arco-durer':'a viagem pelos Alpes, as vinhas e oliveiras e o castelo de hoje: conhecimento geral (o Commons confirma autor, data e lugar)',
+'baleia-coenen':'peixeiro, datas de vida (1514 a 1587) e do livro: página do Commons; o modo de trabalhar: conhecimento geral','rua-de-goa':'o leilão diário vem do nome de outro arquivo da mesma gravura no Commons; a venda de pessoas escravizadas: conhecimento geral',
+'tres-sois-barents':'explicação dos cristais de gelo: conhecimento geral','biombo-namban':'calções e narizes: vistos na obra e conhecimento geral','grou-mansur':'ave ameaçada: conhecimento geral, conferir na IUCN',
+'baleeiros-smeerenburg':'autor Cornelis de Man: nome de outro arquivo da mesma pintura; baleias quase sumidas: conhecimento geral','jabutis-eckhout':'"parece estudo do animal vivo" é leitura nossa','mandioca-eckhout':'acervo em Copenhague, mandioca na África e número de pessoas: conhecimento geral',
+'caranguejos-marcgraf':'que Marcgraf já tinha morrido em 1648: conhecimento geral','telescopio-hevelius':'cervejeiro, vento e ajudantes: conhecimento geral','bananeira-merian':'lagarta e ovo citados como método dela, não como desta prancha',
+'arco-parkinson':'que o navio é o Endeavour: leitura nossa da gravura','troca-tupaia':'autoria: o Commons registra a atribuição a Tupaia e a dúvida sobre ser Banks; acervo na Biblioteca Britânica: conhecimento geral','barcelos-viagem-filosofica':'o desenhista exato (Freire ou Codina) não está dito no Commons',
+'andes-humboldt':'"um dos primeiros infográficos" é avaliação corrente, não conferida','mar-lesueur':'a caravela-portuguesa (Physalia) está no texto da prancha; postos dos artistas: página aberta','campo-de-santana-ender':'igreja e morro mudaram: conhecimento geral',
+'floresta-rugendas':'situação atual da Mata Atlântica: conhecimento geral','arqueiro-debret':'aldeia de São Lourenço e a leitura da cena: página do Commons','flamingo-audubon':'que baixa o pescoço para caber: conhecimento geral',
+'beagle-martens':'data e gravador: página do Commons','bisoes-bodmer':'Wied no Brasil e o fim dos rebanhos: conhecimento geral','petra-roberts':'cenários de teatro: conhecimento geral','labna-catherwood':'a data 1844 é a do livro; esta folha pode ser outra tiragem',
+'rododendro-hooker':'que as flores são o rododendro que cresce sobre árvores: visto na prancha','fuji-hokusai':'idade: das datas de vida','cataratas-baines':'a cena e os 1.200 pés: página do Commons','nepenthes-north':'viajava quase sempre só: conhecimento geral',
+'eclipse-trouvelot':'comparação com as fotos da época: conhecimento geral','pedras-whymper':'autoria de Doré: página do Commons','medusas-haeckel':'ecologia e racismo: já estão no perfil dele no portal'}
+s = ['# Fontes', '', 'Lidas em 28/12/2026. **Commons:** o WebFetch não abriu nenhuma página do Commons nesse dia. Nome, autor, data, licença e tamanho de cada arquivo foram lidos na própria base do Commons (API), pelo navegador na nuvem, e as imagens foram olhadas em miniatura. **Fatos:** Wikipédia em inglês, por WebFetch (cópias guardadas de 7/2026 a 12/2026). Não foram abertas páginas de museus.', '', '"Conhecimento geral" = não achei em página aberta. É o que a segunda leitura deve conferir primeiro.', '']
+for o in O:
+    s += [f"## {o['id']}", f"- Arquivo: {o['pagina']}", f"- {o['licenca']}, {o['w']} x {o['h']}"] + [f'- {f}' for f in o['fontes'] if f != o['pagina'] and 'commons.wikimedia' not in f]
+    if o['id'] in M: s.append('- A conferir ou origem do fato: ' + M[o['id']])
+    s.append('')
+open(os.path.join(D, 'FONTES.md'), 'w', encoding='utf8').write('\n'.join(s)); print(len(M), set(M) - {o['id'] for o in O})

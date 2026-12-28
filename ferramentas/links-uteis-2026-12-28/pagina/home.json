@@ -1,0 +1,168 @@
+[
+ {
+  "id": "uk-fcdo",
+  "nome": "Foreign travel advice",
+  "url": "https://www.gov.uk/foreign-travel-advice",
+  "linguas": [
+   "en"
+  ],
+  "dono": {
+   "en": "Foreign, Commonwealth & Development Office (United Kingdom)",
+   "pt": "Foreign, Commonwealth & Development Office (Reino Unido)",
+   "es": "Foreign, Commonwealth & Development Office (Reino Unido)",
+   "fr": "Foreign, Commonwealth & Development Office (Royaume-Uni)"
+  },
+  "frase": {
+   "en": "Shows risks, entry rules and areas to avoid in more than 200 countries and territories; it is written for British travellers and does not replace advice from your own government.",
+   "pt": "Mostra riscos, regras de entrada e áreas a evitar em mais de 200 países e territórios; é escrito para britânicos e não substitui o aviso do seu próprio governo.",
+   "es": "Muestra riesgos, reglas de entrada y zonas que conviene evitar en más de 200 países y territorios; está escrito para británicos y no sustituye el aviso de tu propio gobierno.",
+   "fr": "Indique les risques, les règles d’entrée et les zones à éviter dans plus de 200 pays et territoires ; il est écrit pour les Britanniques et ne remplace pas l’avis de votre propre gouvernement."
+  }
+ },
+ {
+  "id": "br-inmet",
+  "nome": "Inmet",
+  "url": "https://portal.inmet.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "dono": {
+   "en": "National Institute of Meteorology, Ministry of Agriculture (Brazil)",
+   "pt": "Instituto Nacional de Meteorologia, Ministério da Agricultura e Pecuária (Brasil)",
+   "es": "Instituto Nacional de Meteorología, Ministerio de Agricultura (Brasil)",
+   "fr": "Institut national de météorologie, ministère de l’Agriculture (Brésil)"
+  },
+  "frase": {
+   "en": "Gives Brazil’s official forecast and weather warnings, with satellite and radar; a warning covers a large area and does not show the rain on your mountain.",
+   "pt": "Traz a previsão e os avisos oficiais de tempo do Brasil, com satélite e radar; o aviso cobre uma área grande e não mostra a chuva na sua serra.",
+   "es": "Trae el pronóstico y los avisos oficiales de tiempo de Brasil, con satélite y radar; el aviso cubre un área grande y no muestra la lluvia en tu sierra.",
+   "fr": "Donne la prévision et les avis officiels de météo du Brésil, avec satellite et radar ; l’avis couvre une grande zone et ne montre pas la pluie sur votre montagne."
+  }
+ },
+ {
+  "id": "br-marinha-avisos",
+  "nome": "Avisos de Mau Tempo",
+  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
+  "linguas": [
+   "pt",
+   "en"
+  ],
+  "dono": {
+   "en": "Navy Hydrographic Centre (Brazil)",
+   "pt": "Centro de Hidrografia da Marinha (Brasil)",
+   "es": "Centro de Hidrografía de la Marina (Brasil)",
+   "fr": "Centre hydrographique de la Marine (Brésil)"
+  },
+  "frase": {
+   "en": "Lists the warnings of strong wind, waves and heavy surf in force on Brazil’s coast and high seas; no warning does not guarantee a calm sea at your beach.",
+   "pt": "Lista os avisos de vento forte, ondas e ressaca em vigor na costa e no alto-mar do Brasil; a falta de aviso não garante mar calmo na sua praia.",
+   "es": "Lista los avisos de viento fuerte, olas y marejada vigentes en la costa y en alta mar de Brasil; la falta de aviso no garantiza mar tranquilo en tu playa.",
+   "fr": "Liste les avis de vent fort, de vagues et de forte houle en vigueur sur la côte et au large du Brésil ; l’absence d’avis ne garantit pas une mer calme sur votre plage."
+  }
+ },
+ {
+  "id": "gdacs",
+  "nome": "GDACS",
+  "url": "https://www.gdacs.org/",
+  "linguas": [
+   "en"
+  ],
+  "dono": {
+   "en": "United Nations and European Commission",
+   "pt": "Nações Unidas e Comissão Europeia",
+   "es": "Naciones Unidas y Comisión Europea",
+   "fr": "Nations unies et Commission européenne"
+  },
+  "frase": {
+   "en": "Shows current earthquakes, cyclones, floods, volcanoes and droughts worldwide on one map; the colour measures expected human impact, not the risk on your trail.",
+   "pt": "Mostra em um mapa terremotos, ciclones, cheias, vulcões e secas em curso no mundo; a cor mede o impacto humano esperado, não o risco na sua trilha.",
+   "es": "Muestra en un mapa terremotos, ciclones, crecidas, volcanes y sequías en curso en el mundo; el color mide el impacto humano esperado, no el riesgo en tu sendero.",
+   "fr": "Montre sur une carte séismes, cyclones, crues, volcans et sécheresses en cours dans le monde ; la couleur mesure l’impact humain attendu, pas le risque sur votre sentier."
+  }
+ },
+ {
+  "id": "br-peconhentos",
+  "nome": "Animais Peçonhentos",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos",
+  "linguas": [
+   "pt"
+  ],
+  "dono": {
+   "en": "Ministry of Health (Brazil)",
+   "pt": "Ministério da Saúde (Brasil)",
+   "es": "Ministerio de Salud (Brasil)",
+   "fr": "Ministère de la Santé (Brésil)"
+  },
+  "frase": {
+   "en": "Says what to do and what not to do after a snake, scorpion, spider, caterpillar or jellyfish sting; reading does not treat it: go to hospital at once.",
+   "pt": "Diz o que fazer e o que não fazer em picada de cobra, escorpião, aranha, lagarta e água-viva; ler não trata: procure o hospital na hora.",
+   "es": "Dice qué hacer y qué no hacer ante picadura de serpiente, escorpión, araña, oruga o medusa; leer no cura: ve al hospital de inmediato.",
+   "fr": "Dit que faire et ne pas faire en cas de morsure ou piqûre de serpent, scorpion, araignée, chenille ou méduse ; lire ne soigne pas : allez tout de suite à l’hôpital."
+  }
+ },
+ {
+  "id": "dan-contato",
+  "nome": "DAN World: Contact",
+  "url": "https://world.dan.org/about-dan/contact/",
+  "linguas": [
+   "en",
+   "pt",
+   "es",
+   "fr"
+  ],
+  "dono": {
+   "en": "Divers Alert Network (DAN)",
+   "pt": "Divers Alert Network (DAN)",
+   "es": "Divers Alert Network (DAN)",
+   "fr": "Divers Alert Network (DAN)"
+  },
+  "frase": {
+   "en": "Gathers the 24 hour diving emergency numbers for each region, with a Portuguese line for Brazil; call local emergency services first and then DAN.",
+   "pt": "Reúne os telefones de emergência de mergulho de cada região, 24 horas, com linha em português para o Brasil; ligue primeiro para o socorro local e depois para a DAN.",
+   "es": "Reúne los teléfonos de emergencia de buceo de cada región, 24 horas, con línea en portugués para Brasil; llama primero al socorro local y después a DAN.",
+   "fr": "Rassemble les numéros d’urgence plongée de chaque région, 24 heures sur 24, avec une ligne en portugais pour le Brésil ; appelez d’abord les secours locaux, puis DAN."
+  }
+ },
+ {
+  "id": "lnt",
+  "nome": "Leave No Trace: 7 Principles",
+  "url": "https://lnt.org/pt/why/7-principles/",
+  "linguas": [
+   "pt",
+   "en",
+   "es"
+  ],
+  "dono": {
+   "en": "Leave No Trace (United States)",
+   "pt": "Leave No Trace (Estados Unidos)",
+   "es": "Leave No Trace (Estados Unidos)",
+   "fr": "Leave No Trace (États-Unis)"
+  },
+  "frase": {
+   "en": "Gathers the seven principles for passing through nature without leaving a mark, here in Portuguese and also in English; park rules come first.",
+   "pt": "Reúne os sete princípios para passar pela natureza sem deixar marca, em português; a regra do parque vale acima deles.",
+   "es": "Reúne los siete principios para pasar por la naturaleza sin dejar huella, aquí en portugués y también en español; la regla del parque está por encima.",
+   "fr": "Rassemble les sept principes pour traverser la nature sans laisser de trace, ici en portugais et aussi en anglais ; la règle du parc passe avant."
+  }
+ },
+ {
+  "id": "nasa-worldview",
+  "nome": "Worldview",
+  "url": "https://worldview.earthdata.nasa.gov/",
+  "linguas": [
+   "en"
+  ],
+  "dono": {
+   "en": "NASA (United States)",
+   "pt": "NASA (Estados Unidos)",
+   "es": "NASA (Estados Unidos)",
+   "fr": "NASA (États-Unis)"
+  },
+  "frase": {
+   "en": "Shows the Earth seen by satellite day by day, with cloud, smoke, snow and ice; the image is hours old and is no use as a trail map.",
+   "pt": "Mostra a Terra vista por satélite dia a dia, com nuvem, fumaça, neve e gelo; a imagem é de horas atrás e não serve de mapa de trilha.",
+   "es": "Muestra la Tierra vista por satélite día a día, con nubes, humo, nieve y hielo; la imagen es de horas atrás y no sirve de mapa de sendero.",
+   "fr": "Montre la Terre vue par satellite jour après jour, avec nuages, fumée, neige et glace ; l’image date de quelques heures et ne sert pas de carte de sentier."
+  }
+ }
+]
