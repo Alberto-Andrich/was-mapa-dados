@@ -18,3 +18,8 @@ Famílias avisadas antes; nenhum corpo em foto; sem apelido de corpo como atraç
 /explorers/george-mallory, /explorers/andrew-irvine, /unsolved-mysteries/mallory-irvine-everest-1924, /encounters/lincoln-hall-everest-2006, /destinations/annapurna-i, /destinations/k2, /destinations/nanga-parbat, /destinations/matterhorn-zermatt, /destinations/mont-blanc-chamonix, /destinations/aconcagua, /accidental-discoveries/otzi-iceman. Liga com a pesquisa `../everest-sem-oxigenio-2026-12-28/`.
 ## Fontes vistas (abrir inteiras antes de escrever)
 BMJ 2008, PMC2602730; Dodge et al., 1921-2024 (Lancashire 59218); PMC3374484; himalayandatabase.org; alanarnette.com 12/12/2026; Guinness 782287; INAI/Llullaillaco (lacapitalmdp.com); mochileiros.com 4182; American Alpine Club, Aconcágua 1998; Carta Capital (Collares).
+
+## Depoimento do Alberto (28/12/2026, 12h51): abertura ou fecho
+Ele nunca perdeu ninguém na montanha. Mas achou que ia morrer no Salar de Uyuni, na expedição **Travessias Extremas**, com o **Coronel Leite**: passou uma noite no meio do deserto com o equipamento errado, com muito frio, e **gravou vídeo de despedida para a família**. Autorizou contar ("esse é um caso que eu posso contar").
+Perguntar: ano e mês; o que tinha e o que faltava; temperatura, se mediram; onde estava o Coronel Leite; o que o fez gravar; como amanheceu; se guarda o vídeo e se a família sabe dele. **O vídeo é íntimo: só citar ou usar com o sim dele, e da família.** Conferir com o Coronel Leite.
+Uyuni fica a cerca de 3.650 m: alto, plano, sem escalada. Serve à tese: não é preciso subir para estar perto.
