@@ -71,3 +71,5 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 - 27/12, 15h46 (print do Alberto, painel do Webflow): tráfego do dia 150,54 MB até aquela hora, com 3 publicações do espelho, 2 do oficial e os testes; acumulado do período 265,79 GB, com a curva quase plana nos últimos dias. Referência para comparar com a abertura de 31/12.
 - 27/12, 18h35: **FEITO: a home não pede mais as 3 páginas ao Webflow.** serie-home 1.5.0 lê `v1/series/listas-home-1.json` do Worker, refeito todo dia às 6h47 pela rotina "Listas da home". Conferido no espelho em francês: zero pedido às páginas de entrada. Galeria do Thistlegorm: capas e fotos novas todas no Worker.
 - 27/12, 18h45: série Encontros nasce leve: o texto das histórias mora no Worker, no Webflow só cartão e SEO; no domínio oficial o texto sai no código da página, para o buscador ler.
+
+- 27/12/2026, 23h27 (painel do Webflow, print do Alberto): total do ciclo 266 GB (limite 50); pico 37,72 GB em 15/12; **27/12: 341 MB**. Curva reta desde 23/12 (fotos e cópia das páginas na Cloudflare). Neste ritmo, ~10 GB por mês. Pedir novo print em 2/1.
