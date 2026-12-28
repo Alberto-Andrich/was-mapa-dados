@@ -1,13 +1,24 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2183 erros: 0
-lista: 593; faltam: 7
+novas: 0 prontas: 2189 erros: 0
+lista: 609; faltam: 18
+ok Alfred_Russel_Wallace_engraving-81672507 (1355, 1707)
+ok Alfred_Wegener_ca_1924-30-dea551ab (1224, 1480)
+ok Blount-photo-bedford-level-5515bb53 (724, 526)
+ok De_Wegener_Kontinente_018-fbbddb5b (712, 1200)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Ernst_Haeckel_1882-19a71446 (770, 1121)
-ok Ernst_Haeckel_and_von_Miclucho-Maclay_1866-df77c603 (888, 1000)
-ok Ernst_Haeckel_by_Nicola_Perscheid_c1910-a9fb51a (819, 1024)
-ok Haeckel_Discomedusae_8-a045d91f (1920, 2755)
+ok Fritz_M_ller-b841775c (1199, 1718)
+ok Gifford_Pinchot_3c03915u-6fdfaafd (1920, 2509)
+ok Hetch_Hetchy_Valley-6700a804 (1920, 1368)
+ok Hetch-Hetchy-dam-site-ac89441 (1920, 1348)
+ok Louis_Agassiz_H6-71a3a510 (1920, 2468)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Nicholai_Miklukho-Maklai-1880-76be5b6 (650, 1000)
-novas: 5 prontas: 2188 erros: 2
+ok Maruim_SE_1870-28f597e1 (1051, 795)
+ok Mesure_au_secteur_La_condamine_1740-13085ce0 (1234, 705)
+ok Muir_and_Roosevelt_restored-9004d862 (956, 1146)
+ok Old_Bedford_River_near_Welney_-_geograph_org_uk_-_1120540-61cc3e15 (640, 427)
+ok PierreLouisMaupertuis-8aba51e6 (1920, 2784)
+ok Portrait_of_Sir_Isaac_Newton__1689__brightened_-d8c02373 (1920, 2312)
+ok Wegener_Expedition-1930_026__retuschiert_-2a5c1c0e (1624, 2136)
+novas: 16 prontas: 2205 erros: 2

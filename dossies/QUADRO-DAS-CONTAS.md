@@ -15,11 +15,11 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 |---|---|---|---|
 | Encontros: ligações de volta nos perfis e guias, foto do Dinelli, faixa na home (à espera do Alberto) | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
-| Perfil de Silvio Martins, aprofundar (PROMPT-5) | 2 | 28/12 12h12 | `ferramentas/conta2-c/silvio/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
+| Perfil de Silvio Martins, aprofundado (4 línguas) | 2 | 1 | `ferramentas/conta2-c/RETORNO-13.md` |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
