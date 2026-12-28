@@ -20,3 +20,9 @@ Perfil atual: /aventureiros-e-exploradores/vicente-albanez (coleção Aventureir
 - "Reportagem Vicente Albanez SPTV" (mergulho inclusivo), canal Luleh. https://www.youtube.com/watch?v=uLYCq7f2m0I
 - "Mergulho Adaptado com Vicente Albanez #LIVE", canal QueroMergulho. https://www.youtube.com/watch?v=F-cqIC2BGOQ
 Os vídeos não têm descrição nem legenda/transcrição; a data de exibição original e o conteúdo falado precisam ser confirmados (por quem assistiu ou pelo próprio Vicente).
+
+## Conferido em 28/12/2026, 16h20 (vídeos vistos sem som)
+- Jornal Nacional (7YoHJQN0N0I): apresentação de William Bonner; na tela, "VICENTE ALBANEZ, instrutor de mergulho". Piscina e barco.
+- SPTV (uLYCq7f2m0I, 5min19): "Mergulho inclusivo"; ele ensina na piscina.
+- Jô Soares (4UJNHwrNyjA, 20min49): camiseta "Mergulhe com a gente, Vida Mares".
+- Faltam as datas de exibição.

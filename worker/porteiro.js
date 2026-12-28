@@ -342,7 +342,7 @@ const VELHOS = [
   [/^(?:videos|galerias-de-videos|canal-was)(?:\/[a-z0-9-]+)?$/, () => '/content/film-library'],
   [/^(?:conteudo|content)\/(?:autores|authors)$/, () => '/world/one-photo-one-story'],
   [/^aventureiros-e-exploradores\/marlon-macarini$/, () => '/autores/marlon-macarini'],
-  [/^aventureiros-e-exploradores\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/, () => '/world/explorers-and-adventurers'],
+  [/^aventureiros-e-exploradores\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta)$/, () => '/world/explorers-and-adventurers'],
 ];
 const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z0-9-]+(?:\/[a-z0-9-]+)?)\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; }, null);
 // 26/12/2026, 22h21, pedido do Alberto: no lançamento só ficam os perfis completos. Estes ficam fora do ar (texto guardado no CMS): quem chega é desviado, e somem do mapa do site, do RSS e dos cartões e links das páginas.
