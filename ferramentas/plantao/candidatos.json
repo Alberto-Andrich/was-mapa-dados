@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T13:53+00:00",
+ "gerado": "2026-12-28T14:07+00:00",
  "status": {
   "sd-sci": "ok 34 de 60",
   "sd-env": "ok 24 de 60",
@@ -20,6 +20,18 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "dcf6298e6f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Women farmers in India revive threatened Himalayan medicinal plants",
+   "link": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+   "data": "2026-12-28T13:51:10+00:00",
+   "desc": "In the Indian Himalayas, some women farmers are cultivating rare and threatened medicinal herbs to restore high-elevation species that are declining in the wild, reports contributor Swati Thapa for Mongabay. In the northern state of Uttarakhand, herbs like kutki (Picrorhiza kurroa) grow in alpine meadows (bugyals) at elevations of 2,000 meters (about 6,600 feet) or […]",
+   "img": ""
+  },
   {
    "id": "8365dbce00",
    "feed": "mongabay",
@@ -1002,18 +1014,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "data": "2026-12-23T05:05:00+00:00",
    "desc": "Explanation: What is at the center of this supernova remnant? Typically, a nearby supernova remnant (SNR) is discovered with radio . When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’s visible-light image of SNR G156.2+5.7 required over 100 hours of exposure. Glowing hydrogen creates ",
-   "img": ""
-  },
-  {
-   "id": "4dc686ddb6",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
-   "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
-   "data": "2026-12-23T03:00:21+00:00",
-   "desc": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Workin",
    "img": ""
   },
   {
