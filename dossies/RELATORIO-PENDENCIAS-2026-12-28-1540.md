@@ -30,10 +30,10 @@ Este arquivo é público: sem nomes de contato, sem link secreto, sem alvo da li
 ## C. Espera outras pessoas
 Eduardo Nery (até 30/12), Léo Papini, Marcos Palhares, Arthur Simões, Mike O'Shea, Breno Takahashi (capas), Silvio Martins, pais da capa de 28/6.
 
-## D. Perguntas abertas ao Alberto
-1. Quem são os convidados A, B, C e D das lives de 5, 7, 8 e 12/5/2020?
-2. A grafia de Wiulder Copa está certa?
-3. Anna Roosevelt: citar o parentesco com Theodore Roosevelt, com fonte segura?
-4. Mais algum perfil sai no lançamento?
-5. Hoje: Marrakech, 4 reportagens, Coworka.
-6. Senhas num PDF do Dropbox: tirar dali e trocar.
+## D. Perguntas abertas ao Alberto (atualizado às 15h50)
+1. Dos 8 perfis que estão no portal e não estão na lista dele, quais ficam? Alcides Falanghe e Tatiana Zanardi, Allan Piccinin, Alvanir "Jornada" Oliveira, Carolina Schrappe, Fernando Barros, Gustavo Ziller, Liz Parkinson, Madhusudan "Deepak" Patidar.
+2. Hoje: Marrakech, 4 reportagens, Coworka.
+3. Senhas num PDF do Dropbox: tirar dali e trocar.
+
+## E. Os 23 perfis do lançamento: o que faltava em 26/12 (`ferramentas/perfis-lancamento-2026-12-26/LISTA.md`)
+Retrato pequeno: Ale Dupont, Celso Cavallini, Coronel Leite, Cristian Dimitrius, Marcio Lisa, Marco Brotto, Marcos Palhares, Mike O'Shea, Valter Patrial. Sem retrato: Guilherme Kodja, Leonardo Papini. Poucas fotos próprias: Celso Cavallini, Cristian Dimitrius, Danilo España e Luah Galvão, Marcio Lisa, Marco Brotto, Waldemar Niclevicz. Perfil novo: Chicco Mattos (Conta 2). Refazer a medida antes de pedir foto a alguém.

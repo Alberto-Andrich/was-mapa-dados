@@ -895,3 +895,9 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 15h24: **REGRA: tudo o que ele der retorno sai com "revisado por Alberto Andrich"** na publicação (com data e hora, como no Baffin).
 - 28/12, 15h24: Montanha para Todos: ele vai pedir a autorização da capa com o bebê. Silvio Martins: mensagem preparada no chat; as outras fotos, perguntar a ele de quem são. Léo Papini e Marcos Palhares ainda não responderam. Marrakech: hoje, mais tarde. Coworka: vai ligar. Conta 2 já trabalha no Chicco Mattos (15h20).
 - 28/12, 15h24: ao terminar o Duelo, gerar o relatório, o dossiê e o prompt do WAS Inicial 81. O retorno do Chicco vai para o 81.
+- 28/12, 15h37: o motorista e guia de Uyuni é **Wuilder Copa** (grafia certa, corrige 15h24).
+- 28/12, 15h37: gravações guardadas, reconhecidas por ele: 5/5/2020 Allan Piccinin; 7/5 Karina Oliani (não é a do Cristian Dimitrius, que segue sem vídeo); 8/5 Rapha Raine; 12/5 Laila Galetti.
+- 28/12, 15h37: mensagem ao Silvio Martins ENVIADA por ele. Espera a resposta.
+- 28/12, 15h37: Anna Roosevelt e o parentesco: "somente com fontes seguras".
+- 28/12, 15h37: **PERFIS QUE PRECISAM FICAR PRONTOS PARA O LANÇAMENTO (23):** Alberto Andrich, Alexandre Socci, Ale Dupont, Arthur Simões, Beto Pandiani, Celso Cavallini, Chicco Mattos, Coronel Leite, Cristian Dimitrius, Danilo España e Luah Galvão, Guilherme Kodja, Igor Bely, Leonardo Papini, Marcio Lisa, Marco Brotto, Marcos Palhares, Mike O'Shea, Roy Rudnick e Michelle Weiss, Ruver Bandeira, Sanner Moraes, Silvio Martins, Valter Patrial, Waldemar Niclevicz. Pediu a lista dos outros para conferir (mostrada: 8 no portal, 9 fora do ar).
+- 28/12, 15h41: **próximo perfil da Conta 2: Cristian Dimitrius**, com o texto-guia dele. É aprofundar o que existe. PROMPT-7.
