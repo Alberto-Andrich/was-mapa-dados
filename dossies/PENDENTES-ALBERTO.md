@@ -166,6 +166,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 146 | Baixa | 27/12 21h40 | Foto de Amir Mehdi: no Commons, com licença livre, mas marcada como "obra própria" de 2017 (ele morreu em 1999). Está no ar com crédito; manter? | Sim ou não |
 | 147 | Baixa | 27/12 21h40 | Desenhos para quem não tem retrato (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique de Malaca, Isabel Barreto, Shirase, Uemura, Nimuendajú, Manuel Urbano, Thomaz Reis, Maria Reiche): ele disse que pede ao ChatGPT; preparar os textos dos pedidos, sempre com legenda "ilustração" | Dizer quando |
 | 148 | Ideia | 27/12 23h25 | **Página de downloads da WAS**: logos e outros materiais. Já existe `/downloads/was-logo`; ele vai organizar a ideia. Não perguntar com pressa | Ele diz quais materiais entram e quem pode usar |
+| 149 | Média | 28/12 01h25 | Lives sem arte: 46 de 124. Usar nelas a capa que o próprio vídeo já tem no Instagram da WAS (foto ou quadro da conversa)? Ou esperar as artes originais de quem as fazia | Sim, não ou esperar |
+| 150 | Baixa | 28/12 01h25 | Nome: "Gean" (página e Conselho) ou "Jean" Ouriques (arte de 9/7/2020 e perfil dele no Instagram)? | Gean ou Jean |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".

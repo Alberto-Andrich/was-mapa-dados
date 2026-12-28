@@ -842,3 +842,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 27/12, 23h42 (feito): staff e parceiros fora do ar no oficial, conferido por amostra (4 línguas, desvio para Quem somos); busca com 1.875 páginas, nenhuma dessas.
 - 28/12, 01h00: olhando /lives no celular: faltam muitas capas; pediu para procurar as artes no computador. 01h01: procurar também no e-mail, nas conversas com quem fazia as artes e com quem coordenava. FEITO em parte: 15 artes achadas no Instagram da WAS (página 1.3.0, 78 de 124 com arte).
 - 28/12, 01h04: PEDIU no painel de visitas um **ranking das páginas mais acessadas** do domínio. EM ANDAMENTO.
+- 28/12, 01h30 (feito): ranking de páginas no painel de visitas (Hoje, 7 dias, 30 dias, desde o início); lives com 78 artes no oficial. Perguntas 149 e 150.
