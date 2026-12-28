@@ -2,12 +2,9 @@
  "destaques": [
   {
    "slug": "baffin-island-loop-ski-foot-packraft",
-   "ligado": false,
-   "noAr": false,
-   "pendencias": [
-    "página publicada nas 4 línguas"
-   ],
-   "data": "2026-12-27T12:00:00-03:00",
+   "ligado": true,
+   "noAr": true,
+   "data": "2026-12-28T11:29:22-03:00",
    "cats": [
     "aventura",
     "terra"

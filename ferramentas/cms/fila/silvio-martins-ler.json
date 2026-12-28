@@ -1,0 +1,45 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "corpo": "x",
+    "resumo": "x",
+    "titulo-seo": "x",
+    "descricao-seo": "x"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "corpo": "x",
+    "resumo": "x",
+    "titulo-seo": "x",
+    "descricao-seo": "x"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "corpo": "x",
+    "resumo": "x",
+    "titulo-seo": "x",
+    "descricao-seo": "x"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "corpo": "x",
+    "resumo": "x",
+    "titulo-seo": "x",
+    "descricao-seo": "x"
+   }
+  }
+ ]
+}
