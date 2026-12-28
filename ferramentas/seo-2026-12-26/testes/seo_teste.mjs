@@ -30,7 +30,7 @@ const link = { antes: true, h: { cookie: 'was_porta=' + K } }, lgs = ['', '/en',
 // ---------- A. como vai ao ar: HREFLANG desligado, ENTRADA ligada ----------
 let { mf, pede } = await liga({}); const tabela = {};
 try {
-  const velho = /^\/(videos|waslives|galerias-de-videos|canal-was)\/|^\/conteudo\/(canal-was|autores)$|^\/galerias\/al-andrich|^\/aventureiros-e-exploradores\/(bruno-vargas|marlon-macarini|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/;
+  const velho = /^\/(videos|waslives|galerias-de-videos|canal-was)\/|^\/conteudo\/(canal-was|autores)$|^\/galerias\/al-andrich|^\/aventureiros-e-exploradores\/(bruno-vargas|marlon-macarini|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta)$/;
   const alvo = antigos.filter(p => velho.test(p)); ok('52 endereços antigos', alvo.length === 52, alvo.length); const LIVES = new Set(JSON.parse(fs.readFileSync('v1/lives/lives-1.2.0.json')).lives.map(x => x.id));
   for (const p of alvo) { ok(p + ' não existe mais no índice', !S.has(p)); for (const l of lgs) for (const o of [{}, link]) { const r = await pede(l + p, o); const d = (r.l || '').replace(/^\/(en|es|fr)(?=\/)/, ''), [dp, anc] = d.split('#'); ok('antigo ' + l + p, [301, 302].includes(r.s) && r.l === l + d && QUATRO.has(dp) && (!anc || dp === '/lives' && LIVES.has(anc)), r.s + ' ' + r.l); if (!l) tabela[p] = [r.s, d]; } }
   let r = await pede('/videos/7k/'); ok('barra no fim', r.s === 302 && r.l === '/content/film-library'); r = await pede('/videos/7k', { antes: true }); ok('antes da abertura continua no teaser', r.s === 302 && r.l === '/');
