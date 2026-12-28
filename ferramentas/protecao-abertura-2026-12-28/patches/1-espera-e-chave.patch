@@ -1,0 +1,89 @@
+diff --git a/worker/index.js b/worker/index.js
+index bb06ca9..713b163 100644
+--- a/worker/index.js
++++ b/worker/index.js
+@@ -252,7 +252,7 @@ export default {
+     const url = new URL(req.url);
+     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
+       if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada });
+-      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss), url, env);  // 27/12: corpo das reportagens do Worker no código da página
++      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1'), url, env);  // 27/12: corpo das reportagens do Worker no código da página
+       contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
+       return r;
+     }
+diff --git a/worker/porteiro.js b/worker/porteiro.js
+index 1cc0f3d..cef446e 100644
+--- a/worker/porteiro.js
++++ b/worker/porteiro.js
+@@ -372,7 +372,9 @@ const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''
+ export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
+ export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
+ async function sitemap(req) {
+-  const r = await fetch(req); if (r.status !== 200) return r;
++  let r; try { r = await fetch(req); } catch (e) {}
++  if (!r || r.status >= 500 || r.status === 429) return texto('503', 503, { 'cache-control': 'no-store', 'retry-after': '120' });
++  if (r.status !== 200) return r;
+   return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
+ }
+ // Cópia das páginas na borda da Cloudflare (23/12/2026, missão tráfego): o visitante recebe a cópia guardada e o Webflow só é consultado de novo a cada 10 minutos por página.
+@@ -399,20 +401,49 @@ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalTh
+   return marca(r, 'nova');
+ }
+ 
++// Página de espera nas 4 línguas (proteção da abertura, 28/12/2026). Aparece em dois casos: (1) o Webflow falhou, recusou ou demorou e não há cópia guardada da página; (2) a chave WAS_SEGURAR está ligada depois da hora da abertura.
++// 503 + Retry-After + no-store: nada fica guardado, e o Google ignora o conteúdo e volta depois. NÃO pôr noindex aqui: são os endereços de verdade do portal. Guia: ferramentas/protecao-abertura-2026-12-28/LEIA.md
++// Ordem: língua, título, texto da inauguração, texto depois da festa, título e texto da chave, botão.
++const ESPERA = {
++  en: ['en', 'We are so glad you came!', 'Many people are arriving at the same time for the opening of our portal, and this page could not open just now. You can leave it here: it keeps trying on its own.', 'This page could not open just now. Sometimes many people arrive at the same time. You can leave it here: it keeps trying on its own.', 'We are making the final adjustments', 'The World Adventure Society portal opens as soon as everything is ready. You can leave this page here: it keeps trying on its own.', 'Try now'],
++  pt: ['pt-BR', 'Que bom que você veio!', 'Muita gente está chegando ao mesmo tempo para a inauguração do portal, e esta página não conseguiu abrir agora. Pode deixá-la aqui: ela tenta de novo sozinha.', 'Esta página não conseguiu abrir agora. Às vezes, muita gente chega ao mesmo tempo. Pode deixá-la aqui: ela tenta de novo sozinha.', 'Estamos nos últimos ajustes', 'O portal da World Adventure Society abre assim que tudo estiver pronto. Pode deixar esta página aqui: ela tenta de novo sozinha.', 'Tentar agora'],
++  es: ['es', '¡Qué alegría recibir tu visita!', 'Mucha gente está llegando al mismo tiempo a la inauguración del portal, y esta página no pudo abrirse ahora. Puedes dejarla aquí: vuelve a intentarlo sola.', 'Esta página no pudo abrirse ahora. A veces, mucha gente llega al mismo tiempo. Puedes dejarla aquí: vuelve a intentarlo sola.', 'Estamos con los últimos ajustes', 'El portal de la World Adventure Society abre en cuanto todo esté listo. Puedes dejar esta página aquí: vuelve a intentarlo sola.', 'Intentar ahora'],
++  fr: ['fr', 'Quel plaisir de vous accueillir !', 'Beaucoup de monde arrive en même temps pour l’inauguration du portail, et cette page n’a pas pu s’ouvrir. Vous pouvez la laisser ici : elle réessaie toute seule.', 'Cette page n’a pas pu s’ouvrir. Parfois, beaucoup de monde arrive en même temps. Vous pouvez la laisser ici : elle réessaie toute seule.', 'Nous faisons les derniers réglages', 'Le portail de la World Adventure Society ouvre dès que tout est prêt. Vous pouvez laisser cette page ici : elle réessaie toute seule.', 'Réessayer'],
++};
++const FIM_DA_FESTA = Date.UTC(2027, 0, 2, 3, 0, 0); // 2/1/2027, 0h de Brasília: daqui em diante o texto não fala em inauguração
++const LOGO_ESPERA = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/img/5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-480.webp';
++// Cada nova tentativa espera mais, num segundo sorteado: 10 a 20 s, 20 a 40, 40 a 80, 80 a 160 e, daí em diante, 90 a 180 s. A conta recomeça depois de 10 minutos sem ver esta página.
++const TENTA = "(function(){var K='was_espera',n=0,t=Date.now();try{var s=JSON.parse(sessionStorage.getItem(K)||'{}');if(t-s.t<6e5)n=s.n;sessionStorage.setItem(K,JSON.stringify({n:n+1,t:t}))}catch(e){}var m=Math.min(180,20*Math.pow(2,n));setTimeout(function(){location.reload()},(m+Math.random()*m)*500)})()";
++const TEMA_ESPERA = "try{var v=localStorage.getItem('wasTema');if(v==='claro'||v==='escuro')document.documentElement.setAttribute('data-tema',v)}catch(e){}"; // quem já escolheu claro ou escuro no portal
++const CLARO = 'background:#f7f5f0;color:#1b222b';
++export function espera(req, url, segura = false, agora = Date.now()) {
++  const t = ESPERA[(url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'], tit = t[segura ? 4 : 1], txt = t[segura ? 5 : agora < FIM_DA_FESTA ? 2 : 3];
++  const h = '<!doctype html><html lang="' + t[0] + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + tit + ' · World Adventure Society</title><meta name="color-scheme" content="dark light"><script>' + TEMA_ESPERA + '</script><noscript><meta http-equiv="refresh" content="' + (45 + Math.floor(Math.random() * 60)) + '"></noscript>'
++    + '<style>html{background:#0b1017;color:#e6e6e6}body{margin:0;min-height:100vh;display:grid;place-items:center;font:400 18px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;text-align:center}main{max-width:560px;padding:32px 24px;box-sizing:border-box}img{width:128px;height:128px}h1,p{text-wrap:balance}h1{font-size:30px;line-height:1.25;margin:24px 0 12px}p{margin:0 0 28px}a{display:inline-block;padding:13px 28px;border-radius:4px;background:#b90000;color:#fff;font-weight:700;text-decoration:none;user-select:none;-webkit-user-select:none}a:hover{background:#8a140c}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}'
++    + '@media(prefers-color-scheme:light){html:not([data-tema=escuro]){' + CLARO + '}}html[data-tema=claro]{' + CLARO + '}</style></head>'
++    + '<body class="was-espera"><main><img src="' + LOGO_ESPERA + '" alt="World Adventure Society" width="128" height="128"><h1>' + tit + '</h1><p>' + txt + '</p><a href="">' + t[6] + '</a></main><script>' + TENTA + '</script></body></html>';
++  return new Response(req.method === 'HEAD' ? null : h, { status: 503, headers: { 'content-type': 'text/html; charset=utf-8', 'content-language': t[0], 'cache-control': 'no-store', 'retry-after': '60', 'x-content-type-options': 'nosniff' } });
++}
++
+ // rss: o módulo worker/rss.js, que o index.js entrega. Sem ele, tudo funciona como antes do RSS.
+-export async function porteiro(req, url, agora = Date.now(), ctx, rss) {
++// segura: a chave WAS_SEGURAR da Cloudflare (Settings > Variables and Secrets, tipo Secret, valor 1). Ligada, o portal NÃO abre na hora; se já abriu, dá lugar à página de espera. O link secreto continua mostrando o portal. Apagar a chave: abre.
++export async function porteiro(req, url, agora = Date.now(), ctx, rss, segura = false) {
+   const p = url.pathname;
+   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
+   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
+   if (url.hostname in ANTIGOS) return vai('https://' + OFICIAL + ((ANTIGOS[url.hostname] + p).replace(/\/+$/, '') || '/') + url.search, 301, { 'cache-control': 'public, max-age=3600' });
+   if (url.protocol === 'http:') return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
+   if (url.hostname === RAIZ) return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
+-  if (agora >= ABERTURA) {
++  if (agora >= ABERTURA && !segura) {
++    if (p.startsWith('/porta/')) return vai('/', 302); // quem guardou o link secreto cai no portal, e a chave não segue para o Webflow
+     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
+     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
+     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
+     const feed = rss && rede(() => rss.responde(req, url, escondida), null); if (feed) return feed;
+-    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false, rss), p), p), req, url);
++    const d = entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semPerfis(p) || semFechadas(p) || semVelhos(p); if (d) return d;
++    let veio; try { veio = await pagina(req, url, ctx); } catch (e) {}
++    if (!veio || veio.status >= 500 || veio.status === 429) return espera(req, url, false, agora); // sem resposta boa e sem cópia guardada
++    return soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(veio, url), url), url, false, rss), p), p), req, url);
+   }
+ 
+   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
+@@ -434,6 +465,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx, rss) {
+ 
+   if (req.method !== 'GET' && req.method !== 'HEAD') return texto('405', 405, { allow: 'GET, HEAD' });
+   if (p === '/robots.txt') return texto('User-agent: *\nAllow: /\n\nSitemap: https://' + OFICIAL + '/sitemap.xml\n', 200, { 'cache-control': 'public, max-age=600' });
++  if (segura && agora >= ABERTURA) return entrada(req, url, req.cf && req.cf.country) || espera(req, url, true); // em / quem chega de fora vai para a sua língua, como no portal
+   if (p === '/sitemap.xml') return new Response('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ['/', ...LINGUAS.map(l => '/' + l)].map(x => `<url><loc>https://${OFICIAL}${x}</loc></url>`).join('') + '</urlset>\n', { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=600' } });
+   if (p === '/favicon.ico') return vai('https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/img/5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-480.webp', 302, { 'cache-control': 'public, max-age=86400' });
+   const lg = linguaDoTeaser(p);

@@ -1,0 +1,17 @@
+diff --git a/worker/index.js b/worker/index.js
+index 713b163..9a598e0 100644
+--- a/worker/index.js
++++ b/worker/index.js
+@@ -130,9 +130,11 @@ const CACHE_S = 600;
+ async function todosPublicados(colId, token, loc) {
+   const itens = [];
+   for (let off = 0; off < 5000; off += 100) {
+-    const r = await fetch(`https://api.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
++    // endereço com cópia do próprio Webflow (até 5 minutos): resposta guardada não gasta o limite de pedidos por minuto. Se falhar, o endereço de sempre.
++    const pega = casa => fetch(`https://${casa}.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
+       headers: { authorization: `Bearer ${token}`, accept: 'application/json' }
+     });
++    let r = await pega('api-cdn').catch(() => null); if (!r || !r.ok) r = await pega('api');
+     if (!r.ok) throw new Error(`webflow ${r.status} em ${colId}`);
+     const j = await r.json();
+     itens.push(...(j.items || []));

@@ -130,9 +130,11 @@ const CACHE_S = 600;
 async function todosPublicados(colId, token, loc) {
   const itens = [];
   for (let off = 0; off < 5000; off += 100) {
-    const r = await fetch(`https://api.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
+    // endereço com cópia do próprio Webflow (até 5 minutos): resposta guardada não gasta o limite de pedidos por minuto. Se falhar, o endereço de sempre.
+    const pega = casa => fetch(`https://${casa}.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
       headers: { authorization: `Bearer ${token}`, accept: 'application/json' }
     });
+    let r = await pega('api-cdn').catch(() => null); if (!r || !r.ok) r = await pega('api');
     if (!r.ok) throw new Error(`webflow ${r.status} em ${colId}`);
     const j = await r.json();
     itens.push(...(j.items || []));
@@ -252,7 +254,7 @@ export default {
     const url = new URL(req.url);
     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) {
       if (ehDoPainel(url)) return painel(req, url, env, { confere, html: PAINEL_HTML, entrada });
-      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss), url, env);  // 27/12: corpo das reportagens do Worker no código da página
+      const r = await comCorpo(await porteiro(req, url, Date.now(), ctx, rss, String(env.WAS_SEGURAR || '').trim() === '1'), url, env);  // 27/12: corpo das reportagens do Worker no código da página
       contaVisita(req, url, r, env, ctx, ABERTURA); // não espera nem lança erro: a página já está pronta
       return r;
     }
