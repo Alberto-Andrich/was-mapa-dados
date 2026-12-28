@@ -27,6 +27,8 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 | Heinz Stücke; Carnê ATA; widget do Plantão | fim da fila, sem data |
 | Trilhas (Huayhuash, EUA); mapas do espaço; Voyager | sem data |
 | 38 exploradores sugeridos (ver quais já entraram); 6 aventureiros fora do ar | sem data |
+| Páginas de staff (159) e parceiros institucionais (13), fora do ar desde 27/12 | sem data; algumas voltam, outras não |
+| Página de downloads (logos e materiais da WAS) | quando ele organizar a ideia |
 | Aventura e deficiência; imagens da Gallica; ideias sem prazo | sem data |
 
 ## Como usar
@@ -836,3 +838,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 27/12, 20h17: Léo Papini ainda não respondeu sobre as fotos de 17/8. Proteção da abertura e foto do Dinelli: pediu explicação (dada às 20h25).
 - 27/12, 21h40 (feito): Encontros no oficial (20h38); ficha da Karina escondida; Baikal, Kola e 6 guias russos sem viagem; 8 exploradores do lote B (Teresa da Baviera com busto em domínio público) e 13 novos no oficial.
 - 27/12, 23h20 e 23h21: **EM RESERVA: todas as páginas de staff (159, `/staff/…`) e todos os parceiros institucionais (13, `/parceiros-institucionais/…`) FORA DO AR**, inclusive a dele e as de A Liga Animal e Adventure Sports Fair. "Para depois voltar… Algumas vão voltar, outras não"; "Pode eliminar todas. Mas faz um backup… E guarde os dados". Como foi feito: fichas em rascunho no CMS (nada apagado); desvio para Quem somos (`FAMILIAS_FORA` em worker/porteiro.js); fora da busca (`EXCL` em ferramentas/busca/gerar_indice.py). Cópia completa nas 4 línguas em pacote PARTICULAR dele (tem contatos: nunca pôr aqui). Para voltar uma: tirar o rascunho dela no CMS, exceção em FAMILIAS_FORA e em EXCL, gerar a busca. Ele avisou que ainda vai pedir para tirar outras páginas.
+- 27/12, 23h25: **Página de download de logos e outros materiais da WAS: temos que ter.** "Nós já temos, eu só preciso organizar essa ideia." (existe `/downloads/was-logo`; pendência 148).

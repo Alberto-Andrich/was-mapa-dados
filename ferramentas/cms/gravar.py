@@ -25,7 +25,31 @@ def api(metodo, caminho, corpo=None, falta_ok=False):
     raise SystemExit('muitas tentativas: ' + caminho)
 
 if not TOK: raise SystemExit('falta o segredo WEBFLOW_TOKEN_CMS')
-d = json.load(open(arq)); col = d['colecao']; itens = d['itens']
+d = json.load(open(arq)); col = d['colecao']
+if d.get('tirar_do_ar'):  # 27/12/2026: fila {"colecao", "tirar_do_ar": [ids]}: tira do ar nas 4 linguas e deixa em rascunho (nada se apaga). So conta, nao guarda copia aqui: faca antes uma copia PARTICULAR.
+    LINGUAS = ['64deae2f4b5dc28b318084c2', '6b084c5316d65d07bf2c66dc', '6b084c5316d65d07bf2c66dd', '6b0db0cbbd280a2da6c9d11f']
+    ids = d['tirar_do_ar']; from collections import Counter
+    def conta():
+        c = Counter(); alvo = set(ids)
+        for l in LINGUAS:
+            o = 0
+            while True:
+                r = api('GET', f'/collections/{col}/items?cmsLocaleId={l}&limit=100&offset={o}'); time.sleep(1.1)
+                for i in r['items']:
+                    if i['id'] in alvo: c['rascunho' if i.get('isDraft') else 'no ar'] += 1
+                o += 100
+                if o >= r['pagination']['total']: break
+        return dict(c)
+    print('antes', conta(), flush=True)
+    if modo == 'gravar':
+        for l in LINGUAS:
+            for i in range(0, len(ids), 50):
+                lote = {'items': [{'id': x, 'cmsLocaleIds': [l]} for x in ids[i:i + 50]]}
+                r = api('DELETE', f'/collections/{col}/items/live', lote, falta_ok=True)
+                print('tirados', l[-4:], len(lote['items']), 'ja estavam fora' if r is None else 'ok', flush=True); time.sleep(1.5)
+        print('conferido depois', conta(), flush=True)
+    print('fim', modo, len(ids)); raise SystemExit(0)
+itens = d['itens']
 reservada.confere_formato(itens)  # fila mal montada para aqui, antes de ler o CMS
 PESSOAIS = {'e-mail', 'email', 'e-mail-2', 'telefone', 'celular', 'whatsapp', 'endereco', 'data-de-nascimento', 'cpf', 'rg'}  # campos de pessoas: nunca entram na copia de seguranca
 import re as _re

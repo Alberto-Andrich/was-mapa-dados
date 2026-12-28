@@ -165,6 +165,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 | 145 | Média | 27/12 21h40 | Faixa dos Encontros na home, como a do Tribunal e a dos Sobreviventes? | Sim ou não |
 | 146 | Baixa | 27/12 21h40 | Foto de Amir Mehdi: no Commons, com licença livre, mas marcada como "obra própria" de 2017 (ele morreu em 1999). Está no ar com crédito; manter? | Sim ou não |
 | 147 | Baixa | 27/12 21h40 | Desenhos para quem não tem retrato (Faxian, Ibn Fadlan, Ibn Jubayr, Enrique de Malaca, Isabel Barreto, Shirase, Uemura, Nimuendajú, Manuel Urbano, Thomaz Reis, Maria Reiche): ele disse que pede ao ChatGPT; preparar os textos dos pedidos, sempre com legenda "ilustração" | Dizer quando |
+| 148 | Ideia | 27/12 23h25 | **Página de downloads da WAS**: logos e outros materiais. Já existe `/downloads/was-logo`; ele vai organizar a ideia. Não perguntar com pressa | Ele diz quais materiais entram e quem pode usar |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
