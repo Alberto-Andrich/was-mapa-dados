@@ -353,7 +353,9 @@ const PERFIS_FORA = new Map(Object.entries({
   'aventureiros-e-exploradores/maximo-kausch': '/world/explorers-and-adventurers',
   'aventureiros-e-exploradores/max-fercondini': '/world/explorers-and-adventurers',
 }));
-const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers|staff)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && PERFIS_FORA.get(m[2].toLowerCase()); return d ? (m[1] || '') + d : null; };
+// 27/12/2026, 23h20, pedido do Alberto: todas as páginas de staff e de parceiros institucionais fora do ar (guardadas no CMS, em rascunho; cópia particular com ele). Algumas podem voltar: para voltar uma família, tirar o nome dela daqui; para uma página só, pôr uma exceção, ex.: /^(?:staff|parceiros-institucionais\/(?!day-off$))/i
+const FAMILIAS_FORA = /^(?:staff|parceiros-institucionais)\//i;
+const perfilFora = h => { const m = /^(?:https?:\/\/(?:www\.)?worldadventuresociety\.org)?(\/(?:en|es|fr))?\/((?:aventureiros-e-exploradores|explorers|staff|parceiros-institucionais)\/[^\/?#]+)\/?(?:[?#]|$)/i.exec(h || ''), d = m && (PERFIS_FORA.get(m[2].toLowerCase()) || (FAMILIAS_FORA.test(m[2]) && '/about/who-we-are')); return d ? (m[1] || '') + d : null; };
 const semPerfis = p => rede(() => { const d = perfilFora(p); return d ? vai(d, 302, { 'cache-control': 'no-store' }) : null; }, null);
 const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href')); if (!d) return; if (d.includes('/aventureiros-e-exploradores/')) e.setAttribute('href', d); else if (/card-link|btn/.test(e.getAttribute('class') || '')) e.remove(); else e.removeAndKeepContent(); } };
 // fim de PERFIS_FORA
@@ -361,6 +363,7 @@ const TIRA_PERFIL = { element(e) { const d = perfilFora(e.getAttribute('href'));
 const FECHADAS = [
   [/^(?:product|category|checkout|paypal-checkout|order-confirmation|site-styles|reframe|em-breve-[a-z0-9]+)(?:\/|$)/, ''],
   [/^(?:departamentos|especialidades-do-staff)(?:\/|$)/, '/about/who-we-are'],
+  [/^(?:staff|parceiros-institucionais)\/?$/, '/about/who-we-are'], // 27/12/2026: ver FAMILIAS_FORA
   [/^historico-de-atividades\/edital-de-convocacao(?:\/|$)/, '/about/activity-history'], // 26/12/2026, 18h04, pedido do Alberto: convocação de 2022 fora do site; o texto fica guardado no CMS, em rascunho
 ];
 const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
