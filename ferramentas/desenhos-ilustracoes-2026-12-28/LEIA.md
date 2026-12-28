@@ -3,7 +3,7 @@ Nada foi publicado, gravado no Webflow nem enviado ao GitHub. 60 obras, 4 língu
 
 ## O que tem aqui
 - `obras.json`: as 60 obras, com textos, crédito, licença, link interno e o endereço final das fotos. `lista-commons.txt`: os nomes para o robô.
-- `textos/`: onde se corrige texto (`lote1.py` a `lote6.py` e `pagina.py`). Depois rodar `python3 -B gera_pagina.py`: ele confere (4 línguas, 40 a 70 palavras, tamanho, travessão, link no índice da busca) e refaz tudo. `python3 -B fontes_md.py` refaz o `FONTES.md`.
+- `textos/`: onde se corrige texto (`lote1.py` a `lote6.py` e `pagina.py`; o "Por que importa" de cada obra fica em `importa.py`, de 20 a 40 palavras). Depois rodar `python3 -B gera_pagina.py`: ele confere (4 línguas, 40 a 70 palavras, tamanho, travessão, link no índice da busca) e refaz tudo. `python3 -B fontes_md.py` refaz o `FONTES.md`.
 - `pagina/`: `corpo-XX.html` (o texto inteiro no HTML), `cabeca-XX.html` (título, descrição, og, dados estruturados), `previa-XX.html` (para olhar; `?claro` mostra o tema claro), o script e o estilo 1.0.0.
 - `icones/`: 3 propostas (1 desenho e lápis, 2 lápis e onda, 3 mão das cavernas). Sugestão: a 1.
 

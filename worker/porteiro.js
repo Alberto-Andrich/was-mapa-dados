@@ -372,6 +372,14 @@ const PERFIS_FORA = new Map(Object.entries({
   'staff/karina-oliani': '/world/explorers-and-adventurers',   // 27/12/2026, 20h17: ficha escondida a pedido do Alberto
   'aventureiros-e-exploradores/maximo-kausch': '/world/explorers-and-adventurers',
   'aventureiros-e-exploradores/max-fercondini': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi': '/world/explorers-and-adventurers',   // 28/12/2026, pedido do Alberto: esta linha e as 7 seguintes não ficam no lançamento
+  'aventureiros-e-exploradores/allan-piccinin': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/alvanir-jornada-oliveira': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/carolina-schrappe': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/fernando-barros': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/gustavo-ziller': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/liz-parkinson': '/world/explorers-and-adventurers',
+  'aventureiros-e-exploradores/madhusudan-deepak-patidar': '/world/explorers-and-adventurers',
   'explorers/igor-bely': '/aventureiros-e-exploradores/igor-bely',   // 28/12/2026, pedido do Alberto: ficam só em Exploradores WAS; os links das páginas passam a levar ao perfil da WAS
   'explorers/beto-pandiani': '/aventureiros-e-exploradores/beto-pandiani',
 }));

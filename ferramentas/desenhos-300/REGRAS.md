@@ -17,3 +17,8 @@ Só fato que esteja numa fonte aberta agora (museu, biblioteca, universidade, ar
 ## Licença e cuidado
 Só obra em domínio público (autor morto até 1955, e publicada até 1930) com reprodução livre no Wikimedia Commons (PD-Art, CC0, CC BY, CC BY-SA). Arquivo com pelo menos 1600 px no lado maior. Nada de nudez de criança, castigo, corpo mutilado, imagem de povo indígena sagrada ou que a comunidade pede para não mostrar. Nudez artística adulta: evitar; se for essencial (Homem Vitruviano), pode. Site que recusa: não contornar, usar outra fonte.
 Não repetir obra que já está nas 60. O mesmo artista pode ter mais de uma obra, no máximo 4 por lote.
+
+## A REGRA PRINCIPAL (Alberto, 28/12, 19h26): cada obra tem um porquê de estar no site da WAS
+Nenhuma obra entra só porque o pintor é famoso. Ela entra se contar aventura, exploração, descoberta, viagem, história natural, ciência de campo ou a cultura de um povo. Teste: "o que esta imagem conta sobre alguém que foi, viu, mediu, navegou, caçou, cruzou, sonhou com o céu ou viveu num lugar?" Sem resposta clara, trocar a obra (mesmo de Leonardo ou Rembrandt). O "importa" responde a isso.
+Prioridade, nesta ordem: (1) desenhistas que foram nas expedições (Darwin e o Beagle, Humboldt, Cook, Langsdorff, Spix e Martius, Lewis e Clark, Barth no Saara, Livingstone e Baines, Speke e Grant, Burton, Stanley, Schweinfurth, Ártico e Antártica); (2) arte própria de cada povo e região, feita por eles; (3) grandes artistas, só na obra que viaja, observa ou explora.
+Campo novo **povo** (apelido curto, sem acento: inuit, inca, tuaregue, sumerio, ou vazio). Para arte de povos vivos: dizer o nome do povo como ele se chama, quem fez se se souber, e nunca usar objeto ou imagem sagrada ou restrita.

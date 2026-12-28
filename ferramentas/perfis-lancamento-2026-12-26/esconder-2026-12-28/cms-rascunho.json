@@ -1,0 +1,186 @@
+[
+ {
+  "perfil": "alcides-falanghe-e-tatiana-zanardi",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b31804768",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "allan-piccinin",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b318047da",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "alvanir-jornada-oliveira",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b31804736",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "carolina-schrappe",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b318047a5",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "fernando-barros",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b3180479c",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "gustavo-ziller",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b318046d0",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "liz-parkinson",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b31804777",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ },
+ {
+  "perfil": "madhusudan-deepak-patidar",
+  "colecao": "64deae254b5dc28b3180428d",
+  "id": "64deae264b5dc28b3180478c",
+  "linguas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "mudar": {
+   "isDraft": true,
+   "fieldData": {
+    "publicar": false
+   }
+  },
+  "desfazer": {
+   "isDraft": false,
+   "fieldData": {
+    "publicar": true
+   }
+  }
+ }
+]

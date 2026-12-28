@@ -1,0 +1,72 @@
+[
+ {
+  "novo": "v1/sugestoes/wassugestoes09.json",
+  "sai": "wassugestoes08.json",
+  "onde": "wascontinue-1.1.10.js",
+  "muda": "saem dos cartões: alcides-falanghe-e-tatiana-zanardi, allan-piccinin, alvanir-jornada-oliveira, carolina-schrappe, fernando-barros, gustavo-ziller, liz-parkinson, madhusudan-deepak-patidar",
+  "sha384": "sha384-btl8FMLPMs6tuVHtSnHMZTy0B/m/1wNTsi5OOelBRoe6jFrgttbfcw3N+mDZGJ6w"
+ },
+ {
+  "novo": "v1/sugestoes/wascontinue-1.1.10.js",
+  "sai": "wascontinue-1.1.9.js",
+  "onde": "script registrado wascontinue, modelos Aventureiros e Grandes exploradores",
+  "muda": "chama os dados novos",
+  "sha384": "sha384-V/S4a5XZIf+goQjEktdqYH/xO1AblzDLx4tSxu8LoIR5RGAnFxBjUF/bCm1FBXnL"
+ },
+ {
+  "novo": "v1/destinos/wasdestav-dados-8.json",
+  "sai": "wasdestav-dados-7.json",
+  "onde": "wasdestav-1.0.8.js",
+  "muda": "saem ou voltam cartões dos guias",
+  "sha384": "sha384-OZ0sZh0NmlF3JzSgpJDxe/icqJezuE+PYc2Ww9oOeK/PH3iBxDmHMHTkoVNg6lE4"
+ },
+ {
+  "novo": "v1/destinos/wasdestav-1.0.8.js",
+  "sai": "wasdestav-1.0.7.js",
+  "onde": "script registrado wasdestav, modelo Destinos",
+  "muda": "tira de: aconcagua, alaska, denali-national-park-and-preserve, fernando-de-noronha-marine-national-park, galapagos-national-park, kilimanjaro-national-park, mount-elbrus, mount-everest, sagarmatha-national-park, serra-dos-orgaos-national-park, vinson-massif",
+  "sha384": "sha384-Xrf//o7NlSWcqN77lnA1YdwI5f2JbpNgiEv4o60i4neHnAEDDEwBmPqiYzBbPlCs"
+ },
+ {
+  "novo": "v1/lives/lives-1.7.1.js",
+  "sai": "lives-1.7.0.js",
+  "onde": "chamado pelos pagina-1.7.1",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-glrOsbvZiWrHah+7gF6Dqo+fCj3DLRG2g2ygZEVIki+lBzOuC7nAnoRRsVgXXhs3"
+ },
+ {
+  "novo": "v1/lives/lives-1.7.1.json",
+  "sai": "lives-1.7.0.json",
+  "onde": "lives-1.7.1.js",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-GBKCm9haMpbwmbfsU/cWfl/5XDoHXgGq0HkoH8EGJ9+jH0topXLAmnljDyk0m79z"
+ },
+ {
+  "novo": "v1/lives/pagina-1.7.1-en.js",
+  "sai": "pagina-1.7.0-en.js",
+  "onde": "página /lives",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-7uQdaFCv1wadfmYOXFPFmcQpujCF7Xx4UESyeC+TQaDxDEu2uZzd/Gim1oA9J8jV"
+ },
+ {
+  "novo": "v1/lives/pagina-1.7.1-es.js",
+  "sai": "pagina-1.7.0-es.js",
+  "onde": "página /lives",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-XBLB4IkKT06gphUyTe2JmpacmzHbBUcLXuU+hzt2S4S8Ua8GM4KvSRkGwudUWp5u"
+ },
+ {
+  "novo": "v1/lives/pagina-1.7.1-fr.js",
+  "sai": "pagina-1.7.0-fr.js",
+  "onde": "página /lives",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-AI+elNFatv+iSG5osWjEDjBveZbAI7BVMJfwaYhUwLTGwqA6xp3q78o9I+kRH6ca"
+ },
+ {
+  "novo": "v1/lives/pagina-1.7.1-pt.js",
+  "sai": "pagina-1.7.0-pt.js",
+  "onde": "página /lives",
+  "muda": "sai o botão \"Perfil no portal\" de quem está escondido",
+  "sha384": "sha384-Qy4w28o3+GbzMeh7+H34v8AxFUxPfzwOu9RdC0INKCjWhGBjQ/LHivTFg9c5+HpP"
+ }
+]

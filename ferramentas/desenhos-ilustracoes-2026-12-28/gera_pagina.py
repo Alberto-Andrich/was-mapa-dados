@@ -12,6 +12,7 @@ O = json.load(open(os.path.join(D, 'obras.json'), encoding='utf8'))['obras']; N 
 IDX = {i['p']: i['l'] for i in json.load(open(os.path.join(R, 'v1/busca/indice.json'), encoding='utf8'))['itens']}
 os.makedirs(os.path.join(D, 'pagina'), exist_ok=True)
 VEJA = {'/explorers/': ['Conheça', 'Meet', 'Conozca', 'Découvrir'], '/destinations/': ['Guia', 'Guide', 'Guía', 'Guide'], '/historic-expeditions/': ['Leia também', 'Read also', 'Lea también', 'À lire aussi']}
+PQ = ['Por que importa', 'Why it matters', 'Por qué importa', 'Pourquoi c’est important']
 def rotulo(link, i, L):
     nome = (IDX[link].get(L) or IDX[link]['pt'])[0]
     nome = re.split(r' \| ', nome)[0]
@@ -42,11 +43,12 @@ for i, L in enumerate(['pt', 'en', 'es', 'fr']):
             c.append(f'<div class="di-tx"><p class="di-da">{e(o["data"][L])} · {e(o["lugar"][L])}</p><h3>{e(o["titulo"][L])}</h3><p class="di-au">{e(o["autor"][L])}</p>')
             if o['aviso']: c.append(f'<p class="di-av">{e(t("inventada"))}</p>')
             c.append(f'<p class="di-le">{e(o["legenda"][L])}</p>')
+            c.append(f'<p class="di-pq"><strong>{PQ[i]}</strong> {e(o["importa"][L])}</p>')
             if o['link']: c.append(f'<p class="di-lk"><a href="{pre}{o["link"]}">{e(rotulo(o["link"], i, L))}</a></p>')
             cred = o['acervo'][L] + '. ' + (f'{t("foto")}{" :" if L == "fr" else ":"} {o["foto"]}. ' if o['foto'] else '')
             c.append(f'<p class="di-cr">{e(cred)}<a href="{lurl}" rel="license noopener" target="_blank">{e(lic[i])}</a>. <a href="{e(o["pagina"])}" rel="noopener" target="_blank">{e(t("commons"))}</a></p></div></article>')
             h.append(''.join(c)); prim = False
-            ld.append({'@type': 'ImageObject', 'name': o['titulo'][L], 'contentUrl': u16, 'license': lurl, 'acquireLicensePage': o['pagina'], 'creditText': (o['foto'] or o['acervo'][L]), 'creator': {'@type': 'Organization' if re.match('Pintor|Escultor|Astr|Povos|Pastores|Gravador', o['autor']['pt']) else 'Person', 'name': o['autor'][L]}})
+            ld.append({'@type': 'ImageObject', 'name': o['titulo'][L], 'description': o['importa'][L], 'contentUrl': u16, 'license': lurl, 'acquireLicensePage': o['pagina'], 'creditText': (o['foto'] or o['acervo'][L]), 'creator': {'@type': 'Organization' if re.match('Pintor|Escultor|Astr|Povos|Pastores|Gravador', o['autor']['pt']) else 'Person', 'name': o['autor'][L]}})
         h.append('</div></section>')
     h.append(f'<div class="di-fm"><h2>{e(t("fim_t"))}</h2>' + ''.join(f'<p>{e(x)}</p>' for x in T['fim'][i]) + '</div></div>')
     corpo = '\n'.join(h)
@@ -60,4 +62,5 @@ for i, L in enumerate(['pt', 'en', 'es', 'fr']):
     g(f'previa-{L}.html', f'<!doctype html>\n<html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">\n{cab}\n<link rel="stylesheet" href="desenhos-pagina-1.0.0.css"><style>body{{margin:0;background:#0b0f14}}html[data-tema="claro"] body{{background:#f7f5f0}}main{{max-width:1240px;margin:0 auto;padding:28px 20px 80px}}h1{{font:800 clamp(34px,4.6vw,64px)/1.05 Montserrat,Arial,sans-serif;color:#fff;margin:0 0 18px}}html[data-tema="claro"] h1{{color:#1a1d21}}</style></head>\n<body><main><h1>{e(t("h1"))}</h1>\n{corpo}</main>\n<script>if(/[?&]claro/.test(location.search))document.documentElement.setAttribute("data-tema","claro")</script><script src="desenhos-pagina-1.0.0.js"></script></body></html>\n')
     nt, nd, na = len(t('titulo')), len(t('desc')), len(t('abertura').split())
     print(L, 'título', nt, 'descrição', nd, 'abertura', na, 'palavras; corpo', len(corpo.encode()) // 1024, 'KB; cabeça', len(cab.encode()) // 1024, 'KB', '' if nt <= 60 and nd <= 155 and 80 <= na <= 120 else '<<< FORA DO LIMITE')
+    if corpo.count('class="di-pq"') != N: print('  por que importa: faltam cartões em', L)
     if '—' in corpo + cab or '–' in corpo: print('  travessão em', L)
