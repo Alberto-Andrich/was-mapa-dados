@@ -2,6 +2,8 @@
   python3 -B montar.py <id-do-item>     (sem id: usa __ID__ só para ver)
 Não grava no Webflow, não publica, não usa git. Ligar: ferramentas/home-destaques-2026-12-26/destaque.py liga <slug>, só com a página no ar."""
 import html, json, os, re, sys
+sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import info
 A = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(A + '/../../..')
 LG = ('pt', 'en', 'es', 'fr'); LOC = {'pt': '64deae2f4b5dc28b318084c2', 'en': '6b084c5316d65d07bf2c66dc', 'es': '6b084c5316d65d07bf2c66dd', 'fr': '6b0db0cbbd280a2da6c9d11f'}
 COL = '6b2dbfd092479ff5b0b93380'; SLUG = 'baffin-island-loop-ski-foot-packraft'; W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/'; SITE = 'https://www.worldadventuresociety.org'
@@ -42,11 +44,14 @@ P = [(-68.52167, 63.74944, L(*['Iqaluit'] * 4), L('Partida em 28 de maio e chega
  (-77.96111, 72.7, L(*['Pond Inlet'] * 4), L('Mittimatalik, “onde Mittima está enterrado”.', 'Mittimatalik, “where Mittima is buried”.', 'Mittimatalik, “donde está enterrado Mittima”.', 'Mittimatalik, «\u00a0là où Mittima est enterré\u00a0».')),
  (-81.8, 69.383, L(*['Igloolik'] * 4), L('Última vila antes de 40 dias sem reabastecer.', 'The last community before 40 days with no resupply.', 'El último pueblo antes de 40 días sin reabastecerse.', 'Le dernier village avant 40 jours sans ravitaillement.')),
  (-70.333, 66.483, L('Lago Nettilling', 'Nettilling Lake', 'Lago Nettilling', 'Lac Nettilling'), L('O maior lago do mundo dentro de uma ilha.', 'The largest lake in the world on an island.', 'El lago más grande del mundo dentro de una isla.', 'Le plus grand lac du monde situé sur une île.'))]
-ROTA = [[-68.52, 63.75], [-65.72, 66.14], [-65.32, 66.53], [-64.03, 67.55], [-68.59, 70.47], [-70.73, 70.73], [-77.96, 72.7], [-79.21, 71.32], [-83.0, 69.83], [-81.8, 69.38], [-70.33, 66.48], [-68.52, 63.75]]
+ROTA = [[round(b, 3), round(a, 3)] for a, b, _ in info.PTS]  # 110 pontos do rastreador deles
 MT = L('O caminho no mapa', 'The route on the map', 'El camino en el mapa', 'Le parcours sur la carte')
-MC = L('A linha é aproximada: liga as vilas na ordem da viagem. O traçado exato ainda não foi publicado.', 'The line is approximate: it links the communities in the order of the journey. The exact track has not been published yet.', 'La línea es aproximada: une los pueblos en el orden del viaje. El trazado exacto aún no se ha publicado.', 'La ligne est approximative\u00a0: elle relie les villages dans l’ordre du voyage. Le tracé exact n’a pas encore été publié.')
-ML = L('Rota aproximada', 'Approximate route', 'Ruta aproximada', 'Parcours approximatif'); MK = L('Lugar da rota', 'Place on the route', 'Lugar de la ruta', 'Lieu du parcours')
-MA = L('Mapa da ilha de Baffin com a rota aproximada da volta, que sai de Iqaluit e passa por Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet e Igloolik', 'Map of Baffin Island with the approximate loop, from Iqaluit through Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet and Igloolik', 'Mapa de la isla de Baffin con la ruta aproximada de la vuelta, desde Iqaluit por Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet e Igloolik', 'Carte de l’île de Baffin avec le parcours approximatif, d’Iqaluit à Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet et Igloolik')
+MC = L('A linha liga os 110 pontos que a dupla registrou, quase um por acampamento. Entre um ponto e outro, o caminho real faz mais curvas. Dados da rota: {}.', 'The line links the 110 points the pair recorded, almost one per camp. Between points, the real path winds more. Route data: {}.', 'La línea une los 110 puntos que registró la dupla, casi uno por campamento. Entre un punto y otro, el camino real tiene más curvas. Datos de la ruta: {}.', 'La ligne relie les 110 points enregistrés par le duo, presque un par campement. Entre deux points, le vrai chemin est plus sinueux. Données du parcours\u00a0: {}.')
+MC = {l: v.format(f'<a href="{info.RAST}" class="dw-link" target="_blank" rel="noopener">Caleb McDaniels, Henry Penfold</a>') for l, v in MC.items()}
+PES = [(-122.4567, 37.8735, L('Tiburon, Califórnia', 'Tiburon, California', 'Tiburon, California', 'Tiburon, Californie'), 'Caleb McDaniels'), (-68.6776, 44.2242, L(*['Deer Isle, Maine'] * 4), 'Henry Penfold')]
+CID = L('Cidade de origem', 'Home town', 'Ciudad de origen', 'Ville d’origine'); CIT = L('Cidade de origem de {}, segundo a universidade dele, o Bowdoin College.', 'Home town of {}, according to his university, Bowdoin College.', 'Ciudad de origen de {}, según su universidad, el Bowdoin College.', 'Ville d’origine de {}, selon son université, le Bowdoin College.'); VS = L('Ilha de Baffin', 'Baffin Island', 'Isla de Baffin', 'Île de Baffin'), L('De onde eles vêm', 'Where they come from', 'De dónde vienen', 'D’où ils viennent')
+ML = L('Rota da expedição', 'Expedition route', 'Ruta de la expedición', 'Parcours de l’expédition'); MK = L('Lugar da rota', 'Place on the route', 'Lugar de la ruta', 'Lieu du parcours')
+MA = L('Mapa da ilha de Baffin com a rota da volta, que sai de Iqaluit e passa por Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet e Igloolik', 'Map of Baffin Island with the loop, from Iqaluit through Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet and Igloolik', 'Mapa de la isla de Baffin con la ruta de la vuelta, desde Iqaluit por Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet e Igloolik', 'Carte de l’île de Baffin avec le parcours, d’Iqaluit à Pangnirtung, Qikiqtarjuaq, Clyde River, Pond Inlet et Igloolik')
 E = html.escape
 
 def inl(s, l):
@@ -60,7 +65,7 @@ def fig(f, l, capa=False):
     im = f'<img src="{b}-1600.webp" srcset="{b}-800.webp 800w, {b}-1600.webp 1600w" sizes="(max-width:820px) 100vw, 820px" alt="{E(f["alt"][l])}" class="dw-img" ' + ('fetchpriority="high" style="object-position:50% 60%">' if capa else 'loading="lazy" decoding="async">')
     return f'<figure class="dw-fig{" rd-abertura" if capa else ""}" style="max-width:820px;margin-left:auto;margin-right:auto">{im}<figcaption class="dw-cap">{E(f["leg"][l], quote=False)} {ARQ[l]} {FOTO[l]}{f["a"]}, {lic}, {VIA[l]} <a href="{f["p"]}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>'
 def mapa(l):
-    cfg = {'k': 'X', 'so': 1, 'ord': 1, 'nm': 1, 'sel': 0, 'kt': MK[l], 'alt': MA[l], 'pts': [[x, y, n[l], 'poi', None, t[l]] for x, y, n, t in P], 'lin': [{'n': ML[l], 'c': '#e0452c', 't': 'dash', 'p': ROTA}]}
+    cfg = {'k': 'X', 'so': 1, 'ord': 1, 'nm': 1, 'sel': 0, 'kt': MK[l], 'alt': MA[l], 'tk': CID[l], 'bb': [-83.5, -62.5, 63.0, 73.3], 'pts': [[x, y, n[l], 'poi', None, t[l]] for x, y, n, t in P] + [[x, y, n[l], 'cid', None, CIT[l].format(q)] for x, y, n, q in PES], 'lin': [{'n': ML[l], 'c': '#ff5a4a', 'p': ROTA, 'cru': 1}], 'vs': [{'n': VS[0][l], 'bb': [-83.5, -62.5, 63.0, 73.3]}, {'n': VS[1][l], 'bb': [-125, -60, 36, 72]}]}
     return f'<div id="mapa" style="margin-top:44px"><h2 class="dw-h2">{MT[l]}</h2></div><figure class="ds-fig-map" data-mm="{E(json.dumps(cfg, ensure_ascii=False, separators=(",", ":")))}"><figcaption class="dw-cap">{MC[l]}</figcaption></figure>'
 
 def le(l):
@@ -77,7 +82,7 @@ def le(l):
 
 def corpo(d, l):
     pr = lambda p: '<p class="dw-p">' + inl(p, l) + '</p>'
-    o = [f'<div data-rt-embed-type="true"><style>.ds-head-icon{{content:url("{W}icones-cabecalho/explorar-polos-1.svg")}}</style><section id="inicio" class="dw-section"><div class="dw-wrap"><nav aria-label="{TRI[l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{PL[l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', fig(F['capa'], l, True),
+    o = [f'<div data-rt-embed-type="true"><style>.ds-head-icon{{content:url("{W}icones-cabecalho/explorar-polos-1.svg")}}</style>{info.CSS}<section id="inicio" class="dw-section"><div class="dw-wrap"><nav aria-label="{TRI[l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{PL[l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', fig(F['capa'], l, True),
          f'<div class="dw-kicker">{NOME[l]} · {ASS[l]}</div><p class="dw-lead">{inl(d["linha"], l)}</p><p class="dw-small">{DATA[l]} · {IA[l]} · {REV[l].format(ALB(l))}</p>'] + [pr(p) for p in d['abre']]
     for i, (t, ps) in enumerate(d['secs'], 1):
         o.append(f'<div id="s{i}" style="margin-top:44px"><h2 class="dw-h2">{inl(t, l)}</h2></div>')
@@ -87,7 +92,9 @@ def corpo(d, l):
                 o.append('<ul class="ds-list" style="margin-bottom:26px">' + ''.join(f'<li class="ds-li">{inl(a, l)}{chr(160) + ":" if l == "fr" else ":"} {inl(b, l)}</li>' for a, b in li) + '</ul>')
             else: o.append(pr(p))
             if n == 0 and i in F: o.append(fig(F[i], l))
-        if i == 3: o.append(mapa(l))
+            g = {(1, 1): info.modos, (3, 2): info.dia49, (4, 0): info.comida, (4, len(ps) - 1 if i == 4 else -1): info.claridade}.get((i, n))
+            if g: o.append(g(l))
+        if i == 3: o.append(mapa(l) + info.etapas(l))
     o.append(f'</div></section><section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><div class="ds-note" style="max-width:820px;margin-left:auto;margin-right:auto;box-sizing:border-box"><strong>{inl(d["risco"][0], l)}.</strong> ' + '<br><br>'.join(inl(p, l) for p in d['risco'][1]) + f'</div><h2 class="dw-h2">{LEIA[l]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li"><a href="{pre(l)}{u}" class="dw-link">{t[l]}</a></li>' for u, t in LEI) + f'</ul><div class="dw-btns"><a href="{pre(l)}/news-now" class="dw-btn">{VOLTA[l]}</a></div>')
     o.append(f'<h2 class="dw-h2" style="margin-top:44px">{d["fontes"][0]}</h2><ul class="ds-list">' + ''.join(f'<li class="ds-li">{inl(x, l)}</li>' for x in d['fontes'][1]) + f'</ul><p class="dw-small">{CONS[l]}</p></div></section>')
     url = f'{SITE}{pre(l)}/news-features/{SLUG}'; org = {'@type': 'Organization', 'name': 'World Adventure Society', 'url': SITE}; lang = 'pt-BR' if l == 'pt' else l; img = W + 'leves-h/' + F['capa']['k'] + '-1600.webp'
