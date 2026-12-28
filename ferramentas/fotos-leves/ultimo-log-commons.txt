@@ -1,9 +1,13 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2245 erros: 0
-lista: 650; faltam: 3
+novas: 0 prontas: 2246 erros: 0
+lista: 655; faltam: 7
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Fritz_M_ller_1891-2f543de2 (1408, 2008)
+ok John_Muir__three-quarter_length_portrait__seated__facing_fro-ea987389 (1920, 2399)
+ok Joseph_Dalton_Hooker_by_George_Richmond_1855-8a702bc6 (1837, 2496)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 1 prontas: 2246 erros: 2
+ok Mol_stia__Carlos_Chagas_-4fb41 (1123, 719)
+ok Old_Bedford_River_-_geograph_org_uk_-_590010-86ae3cdf (1920, 1277)
+ok Sir_Joseph_Dalton_Hooker__Wood_engraving_by_Butterworth___He-d297fb2e (1920, 2660)
+novas: 5 prontas: 2251 erros: 2
