@@ -1,0 +1,126 @@
+METODO: Commons so via WebSearch allowed_domains commons.wikimedia.org (da nome exato+px). WebFetch Commons nao funciona. Fatos: WebFetch museu.
+ARQUIVOS OK (nome | w | h)
+vitruviano | Da Vinci Vitruve Luc Viatour.jpg | 2258 | 3070 (foto Luc Viatour; lei italiana de bens culturais = duvida)
+leo-agua | Leonardo da Vinci - RCIN 912660, v, Studies of water c.1510-12.jpg | 1461 | 2000
+leo-helice | Vis aerienne Luc Viatour.jpg | 1683 | 2303 (Ms B 83v, 1486-90)
+leo-planta | Leonardo da Vinci - A star-of-Bethlehem and other plants, c.1506-12.jpg | 1690 | 2000 (RCIN 912424)
+lebre | Albrecht Dürer - Hare, 1502 - Google Art Project.jpg | 3731 | 4123
+tufo | Albrecht Dürer - The Large Piece of Turf, 1503 - Google Art Project.jpg | 3037 | 3901
+trento | Albrecht Dürer - Trient, von Norden gesehen (1495).jpg | 4557 | 3020
+durer-ceu | Albrecht Dürer, The Northern Celestial Hemisphere, 1515, NGA 43181.jpg | ? | ? (verificar)
+michelangelo | Studies for the Libyan Sibyl (recto); Studies for the Libyan Sibyl and a small Sketch for a Seated Figure (verso) MET DP826907.jpg | 2661 | 3609 (recto? conferir)
+hanno | Raffael - Schule - Der Elefant Hanno, KdZ 17949.jpg | 3500 | 3411 (oficina de Rafael, c.1516; Kupferstichkabinett Berlim) alt: Der Elefant Hanno, um 1516.jpg 3101x3000
+bosch | Jheronimus Bosch - The Owl's Nest - Google Art Project.jpg | 3517 | 2568 (Boijmans)
+bruegel-navio | Armed Three-master with Daedalus and Icarus in the Sky from The Sailing Vessels MET DP818239.jpg | 3730 | 2862
+bruegel-alpes | Large Alpine Landscape MET DP826010.jpg | 3697 | 2749
+durer-ceu tamanho 3588 x 3822; fonte nga.gov/artworks/43181-northern-celestial-hemisphere ; cantos: Arato, Ptolomeu, Manilio, al-Sufi (RMG A8201)
+FATOS
+vitruviano: gallerieaccademia.it/en/study-proportions-human-body-known-vitruvian-man : anos de Milao; duas posicoes; medidas seguem Alberti De statua mais que Vitruvio; raramente exposto
+helice: en.wikipedia Leonardo's_aerial_screw : Ms B f.83v Institut de France, linho engomado, raio ~5m, sem contra-rotacao nao funcionaria; Univ Maryland drone 2022
+michelangelo: metmuseum search/337497 c.1510-11; reto giz vermelho; modelo rapaz de costas (prov. ajudante); cabeca, mao, pe
+hanno: wiki Hanno_(elephant): Cochim->Lisboa->Roma 1514, ~4 anos, morreu 8/6/1516 purgante com ouro; Rafael fez afresco perdido
+bosch: boijmans.nl/en/collection/artworks/64404/the-owl-s-nest c.1505-1515, pena; um de 3 desenhos autonomos; 3 corujas; aldeias, cavaleiros
+tufo: wiki Great_Piece_of_Turf 1503, fim abril-comeco maio; aquarela guache; raizes; Albertina
+lebre: artsandculture asset/hase/1QHEnzUGYMDG_w 1502; janela no olho; proveniencia ate a oficina; exposta a cada poucos anos
+bruegel-alpes: metmuseum search/415680 c.1555-56, Doetecum, Cock; BM P_1933-1209-16 cavaleiro sob arvores a direita, vale, rio, aldeia
+pisanello-poupa | Pisanello, disegni, louvre 2467.jpg | 1883 | 1380 (poupa; Codex Vallardi, Louvre)
+van-eyck | Heilige Barbara van Nicomedië, Jan van Eyck, 1437, Koninklijk Museum voor Schone Kunsten Antwerpen, 410.jpg | 3816 | 6696
+botticelli | Sandro Botticelli - La Carte de l'Enfer.jpg | 2735 | 1910
+limbourg-outubro | Les Très Riches Heures du duc de Berry octobre.jpg | 1140 | 1900 (f.10v, Louvre ao fundo)
+schedel | Nuremberg chronicles - Nuremberga.png | 2064 | 1372 (ff.99v-100r, Wolgemut e Pleydenwurff; cor? nao sei)
+vesalius | Skeleton contemplating a skull Wellcome L0034065.jpg | 2916 | 4026 (CC BY 4.0 Wellcome)
+fuchs-milho | Turcicum plant from 'De historia...' Wellcome L0051255.jpg | 3906 | 6430 (CC BY 4.0)
+fuchs-tres | Portraits of the three engravers of Fuchs' 'De Historia...' Wellcome L0035316.jpg | 2508 | 3860 (CC BY 4.0) 
+ligozzi-agave | Agave americana00a.jpg | 1684 | 2476
+hoefnagel | Joris Hoefnagel, Animalia Rationalia et Insecta (Ignis) - Plate LIV, c. 1575-1580, NGA 69719.jpg | 4000 | 3088 (libelulas; CC0)
+gessner: porco-espinho so 1340px; procurar outro
+REGRA NOVA: cada obra com porque de aventura/viagem/historia natural/cultura de povo; campo "povo". CORTADAS: vitruviano, michelangelo, botticelli, van-eyck, limbourg, bosch, vesalius, schedel.
+PLANO: leo-agua, leo-helice, leo-planta, leo-montanha; lebre, tufo, trento, durer-ceu; hanno; bruegel-navio, bruegel-alpes; pisanello; fuchs-milho; (fuchs-tres reserva); gessner; aldrovandi; ligozzi; hoefnagel; braun; olaus; munster; staden; lery; thevet; mendoza; florentino; armadas; piri; matrakci; taqi; akbarnama; baburnama; alexandre no mar (Met 13.228.27); ming; sesshu amanohashidate; kangnido; cantino; atlas miller; fra mauro; badianus; viladestes 1413; juan de la cosa; tenochtitlan 1524; boxer codex; casanatense; benin; drake ms; teozacoalco; nuttall; aribalo inca; ortelius islandia
+SEM ARQUIVO BOM: gessner, aldrovandi
+cairo | Braun Cairo UBHD.jpg | 2111 | 1508 (1572; Heidelberg, ed. alema)
+carta-marina | Carta Marina.jpeg | 5016 | 3715 (1539)
+munster-monstros | 1570 edition of Sebastian Münster's Chart of Sea Monsters.jpg | 9043 | 7034
+SEM ARQUIVO BOM: staden, lery (nu)
+mendoza | CodexMendoza01.jpg | 2541 | 3706 (f.2r; Bodleian)
+florentino-plumas | Chapter on feather work (amantecayotl) in Book 9 of the Florentine Codex, 1577.jpg | 2000 | 1475
+armadas-cabral | Pedro Alvares Cabral fleet.jpg | 1296 | 2040 (Academia das Ciencias de Lisboa)
+thevet-abacaxi | Nana Thevet 1557 89v.png | 3433 | 5075 (Singularitez 1557 f.89v)
+piri-reis | Piri reis world map 01.jpg | 1964 | 2619
+matrakci-istambul | Matrakçı Nasuh - İstanbul.jpg | 1454 | 2098 (1537); alt bagda "Baghdad, Folios 47b-48a, Beyan-ı Menazil by Matrakçı Nasuh, 944 AH 1537 CE. Istanbul University Library, Ms. No. 5964.jpg" 1896x1262
+taqi | Taqi al din.jpg | 1348 | 1965 (Univ Istambul FY1404 f.57a, Ala ad-Din Mansur-Shirazi)
+atlas-miller | Brazil 16thc map.jpg | 0 | 0 (tamanho nao mostrado; BnF; Lopo Homem e Reinel, Antonio de Holanda, atrib.)
+akbar-hawai | Akbar domptant l'éléphant Hawai.jpg | 1804 | 2900 (V&A IS.2:22-1896, Basawan e Chitra)
+baburnama | Zahir al-Din Muhammad Babur - Birds of Hindustan - Bats and Ducks - Walters W59629A - Full Page.jpg | 1201 | 1799 (Walters W.596)
+alexandre-mar | Alexander is Lowered into the Sea.jpg | 2597 | 3854 (Met 13.228.27, atrib. Mukunda)
+sesshu | Sesshu - View of Ama-no-Hashidate.jpg | 4035 | 2132
+kangnido | GeneralMapOfDistancesAndHistoricCapitals.jpg | ? (copia Honkoji; tamanho a ver). NAO usar a do Kyujanggak = copia moderna do prof. Lee Chan
+SEM: badianus (so facsimile)
+cantino | Cantino planisphere (1502).jpg | 10643 | 4998
+fra-mauro | (Venice) Fra'Mauro's World Map - Biblioteca Nazionale Marciana.jpg | 8028 | 8354
+viladestes | Mecia de Viladestes. Carte marine de l'océan Atlantique Nord-Est, de la mer Méditerranée, de la mer Noire, de la mer Rouge. 1413.jpg | 6441 | 5000 (camelo, Mussa Melli, baleia na Islandia)
+la-cosa | 1500 map by Juan de la Cosa rotated.jpg | 2127 | 1163
+SEM: boxer codex (pequeno), drake ms (folio nao identificado)
+tenochtitlan | Map of Tenochtitlan and Gulf of Mexico, 1524.jpg | 5000 | 3168
+casanatense-malaios | Malays from the Malacca Sultanate Codice Casanatense.jpg | 1930 | 1383
+casanatense-naires | Codice Casanatense Nayars.jpg | 1896 | 1360 ; casanatense judeus malabar: Codice Casanatense Jews of Malabar.jpg 1913x1389
+benin | Plaque- Warrior and Attendants MET DT1231.jpg | 2978 | 3722 (CC0)
+nuttall | CNuttall16.jpg 3939x2882 (HJPD) ou Codex Zouche-Nuttall 02.jpg 3888x2592 (Michel wal) : qual pagina? conferir
+inca | Storage Jar (Aryballus) MET DP-13440-011.jpg | 4000 | 3990 (CC0)
+ortelius-islandia | Island 1590 Theatrum Orbis Terrarum Ortelius.jpg | 9843 | 6681 (Gudbrandur Thorlaksson; Vedel)
+leo-tempestade | Leonardo da Vinci - A storm over a valley, c.1506-10.jpg | 1580 | 2000 (RCIN 912409)
+ming-daijin | Dai Jin-Traveling in Spring Returning at Night.jpg | 1521 | 3057 (Taipei)
+SEM: teozacoalco. 43 ate aqui. A PROCURAR +5: codice boturini, al-sufi de Ulugh Beg BnF 5036, burgkmair 1508 rei de cochim, waldseemuller 1507, nuttall/etiope
+boturini | Tira-1.jpg | 3648 | 2627 (foto El Comandante, CC BY-SA 3.0?; folha 1, Aztlan e canoa)
+waldseemuller | Waldseemuller map 2.jpg | 13708 | 7590 (LoC, compra 2001 US$10 mi)
+al-sufi | Kitab suwar al-kawakib al-thabita (Book of the Images of the Fixed Stars) of al-Sufi MET DP232478 illustration only).jpg | 2008 | 2620 (Met 13.160.10, obj 446297) CC0
+etiope | Saint Mark from MS 105 (Getty museum) - Ethiopian Gospel Book FOL. 82V.jpg | 3180 | 4402 (c.1480-1520)
+burgkmair | Der König von Gutzin.jpg | 6937 | 2259 (1508, rei de Cochim)
+= 48 com fuchs-tres e os dois casanatense. FALTA: fatos por WebFetch, depois escrever.
+FATOS 2
+al-sufi: metmuseum 446297 fim sec 15, atrib Ira; 48 constelacoes, cada uma 2x (da Terra e do ceu, espelhada); al-Sufi 903-986
+boturini: wiki Codex_Boturini: amate 549cm x 19,8; 21,5 folhas; 1 so tlacuilo; inicio sec16; sacerdote e Chimalma saem de Aztlan de barco; pegadas; inacabado; MNA Mexico
+kangnido: wiki: 1402 Kwon Kun, Yi Hoe; copia Honkoji 220x280 achada 1988 Shimabara; prov. feita no Japao periodo Edo, nomes c.1560; ~35 nomes africanos; ponta sul da Africa; antes de Gama
+fra-mauro: wiki: c.1450; 2,4m; sul em cima; de Conti, Marco Polo, portugueses, etiopes; junco 1420 Cabo de Diab; copia p/ Afonso V 1459 perdida; Marciana
+piri: wiki: 1513, ~20 cartas, 4 portuguesas, uma de Colombo; 1929 Topkapi; 1/3 resta; pele de gazela; mito Antartida falso
+cantino: wiki: 12 ducados; Cantino carta 19/11/1502; acougue Modena 1859 Giuseppe Boni; Estense
+la-cosa: wiki: 1500 Porto Sta Maria; 96x183; America verde; S Cristovao; Walckenaer, Humboldt 1832; Museu Naval 1853
+waldseemuller: wiki: abril 1507; 12 folhas; America na America do Sul; achado 1901 Wolfegg; LoC 2001 10mi; copia impressa depois de 1516
+FATOS 3
+leo-agua: rct.uk/collection/912660/studies-of-water c.1510-12; queria tratado da agua; agua contra obstaculo e queda num poco; escrita espelhada; central: redemoinhos e bolhas de comporta (rct 912661 page)
+leo-planta: rct.uk/collection/912424/a-star-of-bethlehem-wood-anemone-and-spurge c.1506-12; anemona, eufórbia; p/ quadro perdido Leda; plantas observadas ao natural; Ornithogalum
+leo-tempestade: rct.uk/.../the-queens-gallery-palace-of/a-storm-over-a-valley RCIN 912409 c.1506-10 giz vermelho; subiu Monte Rosa no verao, neve e ceu escuro; feito de memoria ou imaginacao; picos ao sol acima das nuvens
+alexandre: metmuseum 446561 1597-98 atrib Mukunda; sino de vidro; 100 dias; Aristoteles, Khizr, Elias; anjo anuncia morte; Khamsa de Amir Khusrau p/ Akbar
+benin: metmuseum.org/toah/works-of-art/1990.332 c.1540-70; guilda Igun Eronwwon; chefe guerreiro, leque, trombeta, caixa de nozes de cola p/ oba; palacio; levado 1897 ocupacao britanica
+inca: metmuseum 310520/313287 urpu 1400-1535; aqha chicha; base pontuda no chao; cordas nas alcas, ressalto cabeca animal; 10cm a 1,2m
+akbar: collections.vam.ac.uk/item/O9408 (Basawan, Chatr c.1590-95) 1561, Hawa'i persegue Ran Bagha ponte de barcos rio Yamuna, criados pulam; O9403 outra metade; primeiro-ministro Ataga Khan
+FATOS 4: trento wga.hu/html_m/d/durer/2/16/1/05trento.html (lugar exato na margem do Adige, 1494); hanno artsandculture zQHcX5AvA-lSjA (nascido Cochim 1510; 1514 papa; um dos primeiros do natural; diz morte 1518, outros 1516) + SMB Raffael_Katalog pdf (copia fiel de um desenho de Rafael por colaborador); bruegel serie de dez navios metmuseum 338712 e 338707; pisanello duas poupas INV 2467 arts-graphiques.louvre.fr expo 1996 (uma de perfil p/ esquerda, outra de frente), vendido 1856 como Leonardo; fuchs special.lib.gla.ac.uk oct2002 e huntbotanical (497 plantas, 511 xilos, Meyer desenhou, Fullmaurer passou, Speckle gravou), circulatingnow.nlm
+PARTES: p1.py..p4.py (12 cada) + base.py + montar.py
+p1.py PRONTO E VALIDADO (12).
+FATOS 5
+bruegel italia: metmuseum.org/essays/pieter-bruegel-the-elder-ca-1525-1569 (viagem a Italia, depois Cock)
+hoefnagel: nga.gov/artworks/69719-plate-54-hairy-dragonfly-and-two-darters c.1575/1590s aquarela, ASAS REAIS de libelula coladas nas duas de baixo; nga.gov/stories/articles/marvelous-details-joris-hoefnagels-animal-and-insect-studies: Quatro Elementos ~300 aquarelas 4 livros, Ignis=insetos, nao se sabe por que; libelula-peluda e duas menores (vermelha, amarela)
+ligozzi: euploos.uffizi.it scheda 1973 O : em Florenca desde 1577, em ~10 anos tavolas p/ Francesco I, do natural, especies de todo mundo; Aldrovandi. Agave acervo: Uffizi GDSU
+cairo: historic-cities.huji.ac.il/egypt/cairo/maps/braun_hogenberg_I_55.html (vem de Pagano 1549); loc.gov/resource/g3200m.gct00128a ; sanderusmaps: casas cubicas, minaretes, jardins, vista da margem direita do Nilo, piramides e Esfinge a direita; LoC: apos conquista otomana 1517, figuras em traje local
+carta-marina: uu.se/en/library/visit-and-contact/exhibitions/carta-marina: Veneza 1539, 12 anos, 9 folhas 125x170cm, achada Munique 1886, 2a copia Uppsala 1962 (Suica); apps.lib.umn.edu/bell/map/OLAUS/MAP
+munster: publicdomainreview.org/essay/olaus-magnus-sea-serpent (quadro de monstros copia vinhetas da Carta Marina; 1544+)
+FATOS 6 (~125 chamadas usadas)
+fuchs: gla.ac.uk/myglasgow/library/files/special/exhibns/month/oct2002.html: 5 plantas do Novo Mundo; retrato dos tres no fim do livro; saiu colorido e sem cor
+mendoza: smarthistory.org/frontispiece-of-the-codex-mendoza c.1541-42; digital.bodleian.ox.ac.uk 2fea788e: encomenda do vice-rei "plausivel"; pintado por artistas indigenas, glosado as pressas; navio capturado por franceses; Thevet 1553; Bodleian 1659; f.2r aguia no nopal, encruzilhada de agua; INAH: mestre Francisco Gualpuyoguacal (hipotese)
+florentino: florentinecodex.getty.edu/resources/1_Richter_Houtrouw 1575-77; cap 18-21 amantecah; coluna espanhola vazia preenchida por imagens; Tlatelolco; escribas Diego de Grado, Bonifacio Maximiliano, Mateo Severino; smarthistory hearst-chalice: bairro proprio; Laurenziana. mexicolore book9: folha de maguey, cola, algodao
+armadas: ap1.sib.uc.pt/bitstream/10316.2/46315/1 (Academia tem Livro das Armadas com representacoes a cores de cada frota); artsandculture 0gH1blu1bM2eMw (c.1567, Academia das Ciencias de Lisboa); repositorioaberto.uab.pt bitstreams/56359e04 (9 marco 1500, 13 velas, Restelo)
+miller: loc.gov/item/2021668719 ; gallica.bnf.fr/accueil/fr/html/latlas-miller-le-monde-avant-magellan ; essentiels.bnf.fr portulans-veritables-compositions-picturales : indios com penas, papagaios, dragoes; pau-brasil cortado; p/ Manuel I; 1519
+FATOS 7 (~131 chamadas)
+thevet: wiki: chegou 10/11/1555, ~10 semanas; capelao de Villegagnon; 1as descricoes europeias mandioca, abacaxi, amendoim, tabaco; erros
+matrakci: islamansiklopedisi.org.tr/matrakci-nasuh (foi na campanha 1533-36, pintou cada parada Istambul-Tabriz-Bagda); dergipark 567719 (sem pessoas; de cima com predios de frente); dergipark 401659 (107 pag miniatura; Istambul comparada c/ Google Earth: topologia boa); f.8b-9a IUK TY 5964
+taqi: muslimheritage.com/taqi-al-din-bio-essay (Damasco 1526, observatorio 1577, destruido 22/1/1580, argumentos religiosos, causa politica); /ottoman-contributions-to-science-and-technology (fol 57a, F1404)
+baburnama: manuscripts.thewalters.org/viewer.php?id=W.596 ; art.thewalters.org/detail/1759 (Babur 1483-1530, turco chagatai, traduzido p/ persa) ; "bats and ducks"
+sesshu: kyohaku.go.jp/eng/collection/meihin/suibokuga/item01 (1501-1506; pagode 1501, templo queimou 1507; mais de 80 anos; vista do alto); emuseum 100950 (21 pedacos de papel colados, esboço; nomes dos lugares escritos; atribuido)
+FALTAM FATOS: kangnido(univ), cantino, viladestes, fra mauro(museu), la cosa, tenochtitlan, casanatense, etiope, burgkmair, daijin, ortelius, piri(museu), waldseemuller(LoC), boturini(INAH); tamanhos Brazil 16thc map e GeneralMap
+p2.py ESCRITO (24)
+FATOS 8 (~137 chamadas)
+Brazil 16thc map 14028x9829; GeneralMap (kangnido Honkoji) 3493x2814
+viladestes: essentiels.bnf.fr/fr/focus/93914727-... (1413 Maiorca, convertido, viajou Sicilia; "Sarraceno" de turbante como os tuaregues em camelo rumo a Meca; rei do Mali com coroa e globo de ouro); image/7560c415 (baleia perto Islandia: caca a baleia ou Sao Brandao); image/1f032634 (encomenda do prior de Valldemossa; rotas de ouro, marfim, perolas, especiarias)
+casanatense: revistas.rcaap.pt/aham/article/download/37152 (Losty, artista indiano); en.wikipedia Códice_Casanatense (76 aquarelas, c.1540, Goa; Joao da Costa 1627 Lisboa; malaios "gentios de Malaca"; naires)
+etiope: getty.edu/art/collection/objects/249741 (Gunda Gunde, estilo cores primarias, olhos amendoados; monasterio estefanita); getty.edu/news/living-languages (ge'ez, Getatchew Haile leu em voz alta 2014)
+burgkmair CORTADO (risco de crianca nua) -> entra matrakci-bagda
+FATOS 9 (~145 chamadas): cantino edl.cultura.gov.it/item/yzjge1e57d ; fra mauro bibliotecanazionalemarciana..., www2.museogalileo.it teche/2207 (3000+ cartigli) ; la cosa ign.es delacosa.html, armada cartografia ; tenochtitlan loc.gov exhibits cortes-and-the-aztecs, publications.newberry.org/aztecs/s2i1 ; ortelius islandskort.is/map/2, blogs.loc.gov/maps/2022/05 ; daijin catalog.digitalarchives.tw/item/00/08/39/67.html (1388-1462) ; boturini repositorio.inah.gob.mx/o-43905, codiceboturini.inah.gob.mx, difusion.inah 5218 (c.1540, BNAH 35-38), codices.inah.gob.mx id=6
