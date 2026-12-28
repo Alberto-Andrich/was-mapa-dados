@@ -87,7 +87,23 @@
      ],
      "alt": "Portrait gravé de Joseph Pitton de Tournefort"
     }
-   }
+   },
+   "galeria": [
+    {
+     "img": "h-tournefort-1708-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg/1920px-Mount_Ararat%2C_Ararat_Plain%2C_Armenia-Turkey_border%2C_Armenia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Mount Ararat, Ararat Plain, Armenia-Turkey border, Armenia.jpg"
+    },
+    {
+     "img": "h-tournefort-1708-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mount_Ararat_seen_from_the_Gegham_Mountains.jpg/1920px-Mount_Ararat_seen_from_the_Gegham_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Wowan1978, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Mount Ararat seen from the Gegham Mountains.jpg"
+    }
+   ]
   },
   {
    "id": "d3n1s0v4n1",
@@ -176,7 +192,23 @@
      "alt": "La vallée de la rivière Bear, entre l’Utah et le Wyoming, en fausses couleurs vue par Landsat 9"
     }
    },
-   "img": "0ef8fb451a"
+   "img": "0ef8fb451a",
+   "galeria": [
+    {
+     "img": "0ef8fb451a-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Upper_Bear_River%2C_Wyoming_%2849749892723%29.jpg/1920px-Upper_Bear_River%2C_Wyoming_%2849749892723%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "USFWS Mountain Prairie, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Upper Bear River, Wyoming (49749892723).jpg"
+    },
+    {
+     "img": "0ef8fb451a-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Uinta_Mountains._A_distance_view_from_the_foothills_bordering_the_Bear_River._Summit_County%2C_Utah._-_NARA_-_516930.jpg/1920px-The_Uinta_Mountains._A_distance_view_from_the_foothills_bordering_the_Bear_River._Summit_County%2C_Utah._-_NARA_-_516930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "William Henry Jackson, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:The Uinta Mountains. A distance view from the foothills bordering the Bear River. Summit County, Utah. - NARA - 516930.jpg"
+    }
+   ]
   },
   {
    "id": "ha-2026-12-28-1893",
@@ -1009,8 +1041,7 @@
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg/1920px-Sabal_palmetto_%28cabbage_palm_tree%29_%28Sanibel_Island%2C_Florida%2C_USA%29_6_%2825762970725%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "credito": "James St. John, Wikimedia Commons, CC BY 2.0",
      "ilustr": true,
-     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg",
-     "foco": 15
+     "arquivo": "File:Sabal palmetto (cabbage palm tree) (Sanibel Island, Florida, USA) 6 (25762970725).jpg"
     }
    ]
   },
@@ -1629,8 +1660,7 @@
      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Barren_Ground_Caribou_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "credito": "bottomdollar, Wikimedia Commons, CC BY-SA 3.0",
      "ilustr": true,
-     "arquivo": "File:Barren Ground Caribou - panoramio.jpg",
-     "foco": 10
+     "arquivo": "File:Barren Ground Caribou - panoramio.jpg"
     },
     {
      "img": "7908311827-3",
@@ -2684,7 +2714,34 @@
      ],
      "alt": "Le port de Syracuse, en Sicile"
     }
-   }
+   },
+   "img": "5ir4cu54sl",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Porto_Grande_Siracusa.jpg/1920px-Porto_Grande_Siracusa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "weisserstier, Wikimedia Commons, CC BY 2.0",
+   "galeria": [
+    {
+     "img": "5ir4cu54sl-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Porto_di_Siracusa_06.jpg/1920px-Porto_di_Siracusa_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Davide Mauro, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Porto di Siracusa 06.jpg"
+    },
+    {
+     "img": "5ir4cu54sl-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Il_Porto_Grande_di_Siracusa.jpg/1920px-Il_Porto_Grande_di_Siracusa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Maarten Sepp, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Il Porto Grande di Siracusa.jpg"
+    },
+    {
+     "img": "5ir4cu54sl-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Porto_di_Siracusa%2C_tramonto.jpg/1920px-Porto_di_Siracusa%2C_tramonto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Fred Bigio, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Porto di Siracusa, tramonto.jpg"
+    }
+   ]
   },
   {
    "id": "h-voyager-1986",
@@ -3063,7 +3120,7 @@
    "img": "803f2e0a0b",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/StateLibQld_1_169487_United_States_%28ship%29_%28colorized%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Unknown author, Wikimedia Commons, Public domain",
+   "img_credito": "Unknown authorUnknown author, Wikimedia Commons, Public domain",
    "galeria": [
     {
      "img": "803f2e0a0b-2",
@@ -3869,7 +3926,11 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "c2511438a5",
