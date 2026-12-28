@@ -5,7 +5,7 @@ Bonjour {{ contact.FIRSTNAME|default:"explorateur" }},
 
 Les photos restent sur un disque dur. Le carnet, dans un tiroir. Et ce que vous avez vécu ne se raconte encore qu’à vos proches.
 
-La World Adventure Society veut changer cela. Nous offrons à chaque explorateur un lieu permanent pour son histoire, en anglais, en français, en espagnol et en portugais.
+La World Adventure Society veut changer cela. Nous offrons à chaque explorateur un lieu permanent pour son histoire, en anglais, en portugais, en espagnol et en français.
 
 Voici votre invitation à rejoindre l’équipe des Explorateurs WAS.
 

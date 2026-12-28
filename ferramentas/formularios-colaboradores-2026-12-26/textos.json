@@ -966,26 +966,26 @@
     "ajuda": null,
     "opcoes": {
      "pt": [
-      "Português",
       "Inglês",
+      "Português",
       "Espanhol",
       "Francês"
      ],
      "en": [
-      "Portuguese",
       "English",
+      "Portuguese",
       "Spanish",
       "French"
      ],
      "es": [
-      "Portugués",
       "Inglés",
+      "Portugués",
       "Español",
       "Francés"
      ],
      "fr": [
-      "Portugais",
       "Anglais",
+      "Portugais",
       "Espagnol",
       "Français"
      ]

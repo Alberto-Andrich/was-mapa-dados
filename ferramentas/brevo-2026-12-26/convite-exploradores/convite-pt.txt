@@ -5,7 +5,7 @@ Olá, {{ contact.FIRSTNAME|default:"explorador" }},
 
 As fotos ficam num disco. O diário, na gaveta. E o que você viveu continua sendo contado só para quem está por perto.
 
-A World Adventure Society quer mudar isso. Damos a cada explorador um lugar permanente para a sua história, em inglês, francês, espanhol e português.
+A World Adventure Society quer mudar isso. Damos a cada explorador um lugar permanente para a sua história, em inglês, português, espanhol e francês.
 
 Este é o convite para você entrar no time de Exploradores WAS.
 

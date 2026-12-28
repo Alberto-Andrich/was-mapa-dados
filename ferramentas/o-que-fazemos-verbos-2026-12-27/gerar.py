@@ -13,7 +13,7 @@ CSS = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/site/o-que-fazemos-1
 LIGADOS = json.load(open(os.path.join(AQUI, 'programas-ligados.json'), encoding='utf-8'))
 falta = set(T.PROGRAMAS) - set(LIGADOS)
 if falta: sys.exit('programas-ligados.json: falta ' + ', '.join(sorted(falta)))
-VERSAO = '1.1.0'
+VERSAO = '1.1.1'
 MOLDE = """/* WAS o-que-fazemos %V% (27/12/2026): a página /about/what-we-do em cinco verbos, 4 línguas. O texto mora aqui, e não no Webflow. Nomes dos programas separados (WAS Lives, WAS Culture, WAS Conservation) e o programa de segurança com o nome WAS Sentinel.
    Usa a mesma folha o-que-fazemos-1.0.0.css. Gerado por ferramentas/o-que-fazemos-verbos-2026-12-27/gerar.py. Nunca editar: versão nova. Desfazer: voltar a linha do rodapé da página para a versão anterior. */
 (function(){if(document.getElementById('was-verbos'))return;var H=%H%,

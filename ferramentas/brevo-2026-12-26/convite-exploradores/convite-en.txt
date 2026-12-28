@@ -5,7 +5,7 @@ Hello, {{ contact.FIRSTNAME|default:"explorer" }},
 
 The photos sit on a hard drive. The journal, in a drawer. And what you lived is still told only to the people close to you.
 
-The World Adventure Society wants to change that. We give every explorer a permanent place for their story, in English, French, Spanish and Portuguese.
+The World Adventure Society wants to change that. We give every explorer a permanent place for their story, in English, Portuguese, Spanish and French.
 
 This is your invitation to join the WAS Explorers team.
 
