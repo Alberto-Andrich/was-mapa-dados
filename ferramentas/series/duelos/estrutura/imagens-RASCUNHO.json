@@ -1,0 +1,204 @@
+{
+ "agassiz-hartt-muller-amazon-glacier": {
+  "a": {
+   "arquivo": "Louis Agassiz H6.jpg",
+   "leg": {
+    "pt": "@retrato do lado A e cartão. William Shaw Warren, cerca de 1865, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "sim, vista em miniatura no Commons em 28/12/2026: retrato de meio corpo. Não cortar a cabeça"
+  },
+  "b": {
+   "arquivo": "Fritz Müller.jpg",
+   "leg": {
+    "pt": "@retrato do lado B e cartão. autor não identificado, 1877, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista. Não cortar a cabeça"
+  },
+  "corpo": {
+   "arquivo": "Maruim SE 1870.jpg",
+   "leg": {
+    "pt": "@corpo, opcional: ilustração do livro de Hartt de 1870. Charles Frederick Hartt, 1870, p. 432, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista"
+  }
+ },
+ "haeckel-maclay-human-races": {
+  "abertura": {
+   "arquivo": "Ernst Haeckel and von Miclucho-Maclay 1866.jpg",
+   "leg": {
+    "pt": "@abertura e cartão: Haeckel sentado e Maclay de pé, em 1866. fotógrafo não identificado, 1866, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista, olhar antes de usar"
+  },
+  "a": {
+   "arquivo": "Ernst Haeckel 1882.jpg",
+   "leg": {
+    "pt": "@retrato do lado A. gravura de autor não identificado, publicada em 1882, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista. Não cortar a cabeça"
+  },
+  "b": {
+   "arquivo": "Nicholai Miklukho-Maklai-1880.jpg",
+   "leg": {
+    "pt": "@retrato do lado B. autor não identificado, cerca de 1880, Queensland, Austrália, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista. Não cortar a cabeça"
+  }
+ },
+ "muir-pinchot-hetch-hetchy": {
+  "abertura": {
+   "arquivo": "Hetch Hetchy Valley.jpg",
+   "leg": {
+    "pt": "@abertura e cartão: o vale antes da represa. Isaiah West Taber, publicada no Sierra Club Bulletin de janeiro de 1908, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
+  },
+  "a": {
+   "arquivo": "Muir and Roosevelt restored.jpg",
+   "leg": {
+    "pt": "@retrato do lado A: Muir (à direita) com Theodore Roosevelt em Glacier Point, 1903. Underwood & Underwood; Biblioteca do Congresso, cph.3g04698, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026"
+  },
+  "b": {
+   "arquivo": "Gifford Pinchot 3c03915u.jpg",
+   "leg": {
+    "pt": "@retrato do lado B. Pirie MacDonald, 1909; Biblioteca do Congresso, 3c03915, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026"
+  },
+  "corpo": {
+   "arquivo": "Hetch-Hetchy-dam-site.jpg",
+   "leg": {
+    "pt": "@corpo: a garganta onde a represa seria feita, por volta de 1914. F. E. Matthes, Serviço Geológico dos Estados Unidos, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
+  }
+ },
+ "newton-cassini-shape-of-the-earth": {
+  "abertura": {
+   "arquivo": "PierreLouisMaupertuis.jpg",
+   "leg": {
+    "pt": "@abertura e cartão: Maupertuis, em roupa da Lapônia, achata o globo com a mão. Jean Daullé, 1741, a partir de pintura de Robert Levrac-Tournières, domínio público (marca de domínio público no Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "sim, página do arquivo aberta em 28/12/2026"
+  },
+  "a": {
+   "arquivo": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
+   "leg": {
+    "pt": "@retrato do lado A. Godfrey Kneller, 1689, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "sim, dados do Commons lidos em 28/12/2026"
+  },
+  "corpo": {
+   "arquivo": "Mesure au secteur La condamine 1740.jpg",
+   "leg": {
+    "pt": "@corpo: a medida de uma estrela com o setor, na linha de Quito. La Condamine, gravura publicada em 1751, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "sim, dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
+  }
+ },
+ "wallace-hampden-flat-earth": {
+  "abertura": {
+   "arquivo": "Old Bedford River near Welney - geograph.org.uk - 1120540.jpg",
+   "leg": {
+    "pt": "@abertura: o canal hoje, perto de Welney, uma das pontas da experiência. Bob Jones, 13 de janeiro de 2009, geograph.org.uk, CC BY-SA 2.0 (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista, olhar antes de usar"
+  },
+  "b": {
+   "arquivo": "Alfred Russel Wallace engraving.jpg",
+   "leg": {
+    "pt": "@retrato do lado B e cartão. gravura, anterior a 1878, gravador a identificar, domínio público (dados do Commons)."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista. Não cortar a cabeça"
+  },
+  "corpo": {
+   "arquivo": "Blount-photo-bedford-level.jpg",
+   "leg": {
+    "pt": "@corpo, opcional: outra tentativa dos defensores da Terra plana no mesmo canal. Edgar Clifton, 11 de maio de 1904, domínio público (dados do Commons); a página avisa que pode não ser livre fora dos Estados Unidos."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; a imagem não foi vista"
+  }
+ },
+ "wegener-geologists-continental-drift": {
+  "abertura": {
+   "arquivo": "Wegener Expedition-1930 026 (retuschiert).jpg",
+   "leg": {
+    "pt": "@abertura e cartão: Wegener, à esquerda, e Rasmus Villumsen em Eismitte, a última foto dos dois. Fritz Loewe, Johannes Georgi, Ernst Sorge e Alfred Wegener; Arquivo do Instituto Alfred Wegener; retoque de MagentaGreen, domínio público no Commons; ATENÇÃO: a NASA credita a mesma foto como copyright do Instituto Alfred Wegener, conferir antes de publicar."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "sim, imagem vista e página aberta em 28/12/2026; citar sempre o nome de Villumsen na legenda"
+  },
+  "corpo": {
+   "arquivo": "De Wegener Kontinente 018.jpg",
+   "leg": {
+    "pt": "@corpo: os mapas de Wegener com os continentes juntos. Alfred Wegener, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026; olhar a imagem antes de usar"
+  },
+  "a": {
+   "arquivo": "Alfred Wegener ca.1924-30.jpg",
+   "leg": {
+    "pt": "@retrato do lado A. desconhecido, entre 1924 e 1930, domínio público."
+   },
+   "alt": {
+    "pt": "@"
+   },
+   "conferida": "dados do Commons lidos em 28/12/2026"
+  }
+ }
+}

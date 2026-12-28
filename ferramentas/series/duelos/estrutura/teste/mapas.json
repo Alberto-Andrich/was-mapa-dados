@@ -1,0 +1,60 @@
+{
+ "teste-haeckel-maclay": {
+  "v": {
+   "globo": [
+    80,
+    20
+   ],
+   "gz": 0.7
+  },
+  "cap": {
+   "pt": "De Jena à Nova Guiné. MAPA DE TESTE, pontos aproximados.",
+   "en": "From Jena to New Guinea. TEST MAP, approximate points.",
+   "es": "De Jena a Nueva Guinea. MAPA DE PRUEBA, puntos aproximados.",
+   "fr": "D’Iéna à la Nouvelle-Guinée. CARTE D’ESSAI, points approximatifs."
+  },
+  "pts": [
+   [
+    -5.45,
+    145.9,
+    "poi",
+    {
+     "pt": "Costa da Nova Guiné (aprox.)",
+     "en": "New Guinea coast (approx.)",
+     "es": "Costa de Nueva Guinea (aprox.)",
+     "fr": "Côte de Nouvelle-Guinée (approx.)"
+    },
+    {
+     "pt": "1871 e 1872",
+     "en": "1871 and 1872",
+     "es": "1871 y 1872",
+     "fr": "1871 et 1872"
+    },
+    {
+     "pt": "Onde Maclay viveu uns 15 meses, perto das aldeias.",
+     "en": "Where Maclay lived for some 15 months, near the villages.",
+     "es": "Donde Maclay vivió unos 15 meses, cerca de las aldeas.",
+     "fr": "Là où Maclay vécut une quinzaine de mois, près des villages."
+    }
+   ],
+   [
+    50.927,
+    11.586,
+    "cid",
+    {
+     "pt": "Jena",
+     "en": "Jena",
+     "es": "Jena",
+     "fr": "Iéna"
+    },
+    null,
+    {
+     "pt": "A universidade onde Haeckel ensinava.",
+     "en": "The university where Haeckel taught.",
+     "es": "La universidad donde Haeckel enseñaba.",
+     "fr": "L’université où Haeckel enseignait."
+    }
+   ]
+  ]
+ }
+}

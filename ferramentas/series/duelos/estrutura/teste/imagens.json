@@ -1,0 +1,50 @@
+{
+ "teste-haeckel-maclay": {
+  "abertura": {
+   "arquivo": "Ernst Haeckel and von Miclucho-Maclay 1866.jpg",
+   "leg": {
+    "pt": "Haeckel, sentado, e Maclay, em 1866, antes da viagem às Canárias. LEGENDA DE TESTE, autor e licença por conferir, via",
+    "en": "Haeckel, seated, and Maclay in 1866, before the voyage to the Canary Islands. TEST CAPTION, author and licence to be checked, via",
+    "es": "Haeckel, sentado, y Maclay, en 1866, antes del viaje a las Canarias. LEYENDA DE PRUEBA, autor y licencia por comprobar, vía",
+    "fr": "Haeckel, assis, et Maclay, en 1866, avant le voyage aux Canaries. LÉGENDE D’ESSAI, auteur et licence à vérifier, via"
+   },
+   "alt": {
+    "pt": "Foto antiga de dois homens num estúdio: um sentado, com chapéu no joelho, e outro de pé, com uma rede",
+    "en": "Old studio photograph of two men: one seated, hat on his knee, the other standing with a net",
+    "es": "Foto antigua de dos hombres en un estudio: uno sentado, con un sombrero en la rodilla, y otro de pie, con una red",
+    "fr": "Photo ancienne de deux hommes en studio : l’un assis, un chapeau sur le genou, l’autre debout, un filet à la main"
+   }
+  },
+  "a": {
+   "arquivo": "Ernst Haeckel 1882.jpg",
+   "leg": {
+    "pt": "Haeckel em 1882, gravura.",
+    "en": "Haeckel in 1882, engraving.",
+    "es": "Haeckel en 1882, grabado.",
+    "fr": "Haeckel en 1882, gravure."
+   },
+   "alt": {
+    "pt": "Retrato de Ernst Haeckel, de barba, em gravura colorida",
+    "en": "Coloured engraving of a bearded Ernst Haeckel",
+    "es": "Retrato de Ernst Haeckel, con barba, en un grabado en color",
+    "fr": "Portrait d’Ernst Haeckel, barbu, gravure en couleurs"
+   }
+  },
+  "b": {
+   "arquivo": "recorte",
+   "teste": "@/teste/img/maclay-recorte-teste.webp",
+   "leg": {
+    "pt": "Maclay em 1866, recorte só para esta prévia.",
+    "en": "Maclay in 1866, cropped for this preview only.",
+    "es": "Maclay en 1866, recorte solo para esta muestra.",
+    "fr": "Maclay en 1866, recadrage pour cet essai seulement."
+   },
+   "alt": {
+    "pt": "Retrato de Nikolai Miklouho-Maclay, jovem, de barba e boné",
+    "en": "Portrait of a young, bearded Nikolai Miklouho-Maclay in a cap",
+    "es": "Retrato de Nikolai Miklouho-Maclay, joven, con barba y gorra",
+    "fr": "Portrait de Nikolaï Miklouho-Maclay, jeune, barbu, coiffé d’une casquette"
+   }
+  }
+ }
+}

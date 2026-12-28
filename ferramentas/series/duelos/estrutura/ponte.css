@@ -1,0 +1,10 @@
+/* ponte com a outra série: o ícone dela, a pergunta dela e as ligações */
+@@ID .du-ponte{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:24px;max-width:820px;box-sizing:border-box;margin:52px auto;padding:28px 0 18px;border-top:1px solid var(--du-l);border-bottom:1px solid var(--du-l)}
+@@ID .du-ponte>img{display:block;width:72px;height:72px;box-sizing:border-box;padding:12px;background:#b90000}
+@@ID .du-ponte p:not(#du_a):not(#du_b):not(#du_c){max-width:none;margin:0 0 8px;color:var(--du-s)!important;font:400 17px/1.55 Lato,system-ui,sans-serif}
+@@ID .du-ponte ul{margin:0;padding:0;list-style:none}
+@@ID .du-ponte li{margin:0;color:inherit;font:400 18px/1.4 Lato,system-ui,sans-serif}
+@@ID .du-ponte a{display:inline-block;padding:10px 0;color:var(--du-a)!important;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+@@ID .du-ponte a:hover{text-decoration-thickness:2px}
+@@ID .du-ponte .du-todos{font-weight:700}
+@media(max-width:520px){@@ID .du-ponte{grid-template-columns:1fr;row-gap:16px}@@ID .du-ponte>img{width:60px;height:60px;padding:10px}}
