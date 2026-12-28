@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28T12:37+00:00",
+ "gerado": "2026-12-28T13:53+00:00",
  "status": {
   "sd-sci": "ok 34 de 60",
   "sd-env": "ok 24 de 60",
@@ -14,12 +14,36 @@
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
-  "esa-eo": "ok 1 de 15",
+  "esa-eo": "ok 2 de 15",
   "explorersweb": "ok 18 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "8365dbce00",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+   "link": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+   "data": "2026-12-28T13:30:36+00:00",
+   "desc": "Environmental groups have criticized Royal Golden Eagle (RGE) Pte. Ltd., one of the world’s largest manufacturers of the popular plant-based textile viscose rayon, after one of its subsidiaries was found working with suppliers who deforested parts of Indonesia. A Mongabay review of import records, company websites and corporate sustainability documents shows major brands including Old […]",
+   "img": ""
+  },
+  {
+   "id": "f228ba2f64",
+   "feed": "esa-eo",
+   "fonte": "ESA",
+   "cat": "espaco",
+   "lic": "cc-by-sa-igo",
+   "titulo": "Six radar satellites join Italy’s IRIDE",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "data": "2026-12-28T12:30:00+00:00",
+   "desc": "Six Nimbus SAR satellites have joined the IRIDE constellation. The satellites were launched on Vega-C from Europe’s Spaceport in French Guiana.",
+   "img": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__fit_large/six-iride-satellites-lift-off-on-vega-c.95bab323.webp"
+  },
   {
    "id": "42145b34e8",
    "feed": "mongabay",
@@ -990,18 +1014,6 @@
    "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
    "data": "2026-12-23T03:00:21+00:00",
    "desc": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Workin",
-   "img": ""
-  },
-  {
-   "id": "39b5c6ab6a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-   "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-   "data": "2026-12-23T02:41:29+00:00",
-   "desc": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of […]",
    "img": ""
   },
   {
