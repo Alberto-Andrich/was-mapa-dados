@@ -3,6 +3,7 @@
 const GERACAO = 1; // esqueceu a senha? Somar 1 e subir: o painel volta a pedir para criar uma, só a quem tem o link secreto. Os números ficam.
 const BRT = 3, SESSAO = 30 * 86400000, JANELA = 900000, MAX_TENTA = 20, MAX_INSCRITO_MIN = 60;
 const LIMITE = { pagina: 3000, origem: 300, robo: 60, pais: 260, cidade: 400, aparelho: 5, lingua: 5, total: 20 }; // nomes diferentes por hora; o resto vira "outras"
+const RANKING = 50, GUARDA_RANKING = 60000; // 28/12/2026: ranking de páginas. 7 dias, 30 dias e desde o início são refeitos no máximo uma vez por minuto
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
 const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
 const aleatorio = n => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
@@ -14,9 +15,17 @@ const igual = (a, b) => { if (a.length !== b.length) return false; let d = 0; fo
 const j = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
 const diaDe = hora => new Date((hora - BRT) * 3600000).toISOString().slice(0, 10); // dia de Brasília
 
+// 28/12/2026: junta [página, aberturas] num ranking. A página de espera e os endereços fora do padrão saem à parte, para não esconder as páginas de verdade
+function ranking(pares) {
+  let espera = 0, fora = 0, total = 0; const l = [];
+  for (const [k, n] of pares) { if (k === 'teaser') { espera += n; continue; } total += n; if (k === 'outras') fora += n; else l.push({ k, n }); }
+  l.sort((a, b) => b.n - a.n || (a.k < b.k ? -1 : 1));
+  return { itens: l.slice(0, RANKING), quantos: l.length, total, espera, fora }; // total: sem a página de espera
+}
+
 export class ContagemWAS {
   constructor(state) {
-    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.podou = 0;
+    this.sql = state.storage.sql; this.guardado = null; this.inscritos = [0, 0]; this.podou = 0; this.bases = {}; this.longos = null;
     this.sql.exec('CREATE TABLE IF NOT EXISTS horas(hora INTEGER, dim TEXT, chave TEXT, n INTEGER NOT NULL, PRIMARY KEY(hora, dim, chave)) WITHOUT ROWID');
     this.sql.exec('CREATE TABLE IF NOT EXISTS minutos(t INTEGER PRIMARY KEY, paginas INTEGER NOT NULL, visitas INTEGER NOT NULL)');
     this.sql.exec('CREATE TABLE IF NOT EXISTS cfg(k TEXT PRIMARY KEY, v TEXT)');
@@ -71,6 +80,18 @@ export class ContagemWAS {
     if (agora - this.podou > 3600000) { this.podou = agora; this.sql.exec('DELETE FROM minutos WHERE t<?', Math.floor(agora / 60000) - 2880); }
     return j({ ok: true });
   }
+  // soma por página da hora `ini` até agora. soma() só aceita a hora atual e as vizinhas: as mais antigas não mudam mais, então ficam somadas na memória e só as últimas são lidas de novo
+  paginas(nome, ini, agora) {
+    const corte = Math.floor(agora / 3600000) - 1, junta = (m, a, z) => { for (const r of this.sql.exec("SELECT chave, SUM(n) AS n FROM horas WHERE dim='pagina' AND hora>=? AND hora<? GROUP BY chave", a, z)) m.set(r.chave, (m.get(r.chave) || 0) + r.n); return m; };
+    let b = this.bases[nome]; if (!b || b.ini !== ini || b.ate > corte) b = this.bases[nome] = { ini, ate: ini, m: new Map() };
+    if (corte > b.ate) { junta(b.m, b.ate, corte); b.ate = corte; }
+    return junta(new Map(b.m), b.ate, 9e9);
+  }
+  rankings(hoje, h1, agora) { // h1: a meia-noite de hoje em Brasília
+    const g = this.longos; if (g && g.hoje === hoje && agora - g.agora >= 0 && agora - g.agora < GUARDA_RANKING) return g;
+    const r = (nome, ini) => ranking(this.paginas(nome, ini, agora));
+    return this.longos = { agora, hoje, d7: r('d7', h1 - 24 * 6), d30: r('d30', h1 - 24 * 29), tudo: r('tudo', 0) };
+  }
   dados(dia, agora) {
     const hoje = diaDe(Math.floor(agora / 3600000)); if (!/^\d{4}-\d\d-\d\d$/.test(dia || '') || isNaN(Date.parse(dia))) dia = hoje;
     if (this.guardado && this.guardado.dia === dia && agora - this.guardado.agora < 5000) return this.guardado; // várias abas abertas leem a mesma conta
@@ -83,7 +104,9 @@ export class ContagemWAS {
     const minutos = Array.from({ length: 60 }, (_, i) => { const t = t0 - 59 + i, r = min.get(t); return { t: t * 60000, paginas: r ? r.paginas : 0, visitas: r ? r.visitas : 0 }; });
     const h1 = Date.parse(hoje + 'T00:00:00Z') / 3600000 + BRT, dias = new Map(Array.from({ length: 14 }, (_, i) => [diaDe(h1 - 24 * (13 - i)), { visitas: 0, paginas: 0, inscritos: 0 }]));
     for (const r of this.sql.exec("SELECT hora, chave, n FROM horas WHERE dim='total' AND hora>=?", h1 - 24 * 13)) { const o = dias.get(diaDe(r.hora)); if (!o) continue; if (r.chave === 'visitas' || r.chave === 'paginas') o[r.chave] += r.n; else if (r.chave.startsWith('inscrito')) o.inscritos += r.n; }
+    const doDia = this.sql.exec("SELECT chave, SUM(n) AS n FROM horas WHERE dim='pagina' AND hora>=? AND hora<? GROUP BY chave", ini, fim), longos = this.rankings(hoje, h1, agora);
     return this.guardado = { v: 1, agora, dia, hoje, desde: +this.cfg('desde') || null, total: totais(ini, fim), vespera: totais(ini - 24, ini), tudo: totais(0, 9e9), horas, minutos,
-      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { pagina: topo('pagina', 12), pais: topo('pais', 10), cidade: topo('cidade', 12), lingua: topo('lingua', 4), origem: topo('origem', 10), aparelho: topo('aparelho', 3), robo: topo('robo', 8) } };
+      dias: [...dias].map(([d, o]) => ({ dia: d, ...o })), topos: { pagina: topo('pagina', 12), pais: topo('pais', 10), cidade: topo('cidade', 12), lingua: topo('lingua', 4), origem: topo('origem', 10), aparelho: topo('aparelho', 3), robo: topo('robo', 8) },
+      ranking: { dia: ranking([...doDia].map(r => [r.chave, r.n])), d7: longos.d7, d30: longos.d30, tudo: longos.tudo } };
   }
 }

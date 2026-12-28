@@ -73,3 +73,13 @@ Telas em `telas/`: exemplo (computador, tablet, celular; claro e escuro), entrad
 - O cofre é o mesmo: nenhuma tabela, senha ou número antigo mudou. Dias antes de 27/12 não têm cidade (data fixa em `DIA_CIDADE`, no `painel.html`).
 - **Mudar o painel:** editar `painel.html` e rodar `node testes/gera-painel.mjs`. A pasta `proposta/` ficou como estava em 26/12; o código que vale é o de `worker/`.
 - **Testes:** `sh testes/monta.sh` (não usa mais o `aplicar.mjs`), depois `teste.mjs` (28), `atalho.mjs` (7) e `cidades.mjs` (19).
+
+## 28/12/2026: ranking de páginas (pedido do Alberto)
+- O bloco "Páginas mais vistas" virou "Ranking de páginas", logo depois do gráfico por hora: posição, nome, endereço clicável, aberturas, porcentagem e barra. Mostra 10; "Mostrar mais" vai a 30 e a 50.
+- Períodos: o dia escolhido, 7 dias, 30 dias (os dois contam hoje) e desde o início. Tudo sai da tabela `horas` (dim `pagina`): nenhuma tabela nova, nenhum número antigo mudou.
+- Custo: os 3 períodos longos são refeitos no máximo a cada 60 s, só com o painel aberto. As horas já fechadas ficam somadas na memória; a cada vez só as últimas 2 horas são lidas de novo. Por isso "Desde o início" pode ficar até 1 minuto atrás de "Hoje".
+- A porcentagem é sobre as páginas do portal. A página de espera (`teaser`) e os endereços fora do padrão (`outras`) aparecem numa linha à parte. Robôs e equipe (cookie do link secreto) não entram.
+- Antes da abertura (31/12, 20h59) o ranking fica vazio, com uma frase explicando.
+- **Nomes:** `v1/painel/nomes-1.0.0.json`, feito por `node testes/gera-nomes.mjs` a partir de `v1/busca/indice.json`. Rodar de novo quando o índice da busca mudar. Página sem nome, ou arquivo fora do ar: aparece o endereço.
+- "Línguas" e "Aparelhos" subiram para o lado de "De onde vieram"; "Países" e "Cidades" continuam lado a lado.
+- **Testes:** `sh testes/monta.sh`, depois `ranking.mjs` (23), `teste.mjs` (28), `atalho.mjs` (7) e `cidades.mjs` (19).
