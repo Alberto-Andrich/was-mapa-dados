@@ -889,3 +889,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 28/12, 14h56: **capítulo de Uyuni aprovado** com 4 correções (versão 4, particular, na pasta do Mac). Falta foto e caixa de segurança com fonte oficial. Só entra no ar com a reportagem.
 - 28/12, 14h57: Dropbox ligado e conferido (uso só para procurar, ler e baixar).
 - 28/12, 14h58: **REGRA: as perguntas ficam SEMPRE juntas no fim da resposta mais nova.** Ele não quer subir a conversa para achar o que responder. Lista única, numerada, só com o que está aberto; o que ele responde sai da lista. Vale para os próximos chats.
+- 28/12, 15h05: **Silvio Martins: "ficou excelente".** A primeira foto (retrato) é do ACERVO PESSOAL dele, não da WAS. Corrigido nas 4 línguas. Pediu para passar ao chat 81 (prompt depois do Duelo no ar) e o material do Chicco Mattos para a Conta 2 (mandado de novo).
