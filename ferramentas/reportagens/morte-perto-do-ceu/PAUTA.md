@@ -23,3 +23,8 @@ BMJ 2008, PMC2602730; Dodge et al., 1921-2024 (Lancashire 59218); PMC3374484; hi
 Ele nunca perdeu ninguém na montanha. Mas achou que ia morrer no Salar de Uyuni, na expedição **Travessias Extremas**, com o **Coronel Leite**: passou uma noite no meio do deserto com o equipamento errado, com muito frio, e **gravou vídeo de despedida para a família**. Autorizou contar ("esse é um caso que eu posso contar").
 Perguntar: ano e mês; o que tinha e o que faltava; temperatura, se mediram; onde estava o Coronel Leite; o que o fez gravar; como amanheceu; se guarda o vídeo e se a família sabe dele. **O vídeo é íntimo: só citar ou usar com o sim dele, e da família.** Conferir com o Coronel Leite.
 Uyuni fica a cerca de 3.650 m: alto, plano, sem escalada. Serve à tese: não é preciso subir para estar perto.
+
+### Capítulo novo (28/12, 12h52), sugestão de título: "A noite em que a barraca virou um freezer"
+Nas palavras dele, resumido: a situação piorava a cada minuto. Ele estava dentro da barraca, congelada por dentro. Sucessão de erros: equipamento errado; fez um chá dentro da barraca; o vapor subiu, encostou na lona e congelou com o frio de fora. De repente saiu, e **lá fora estava menos frio do que dentro**.
+Fio para a reportagem: não foi um grande desastre, foi uma soma de coisas pequenas. É o padrão de quase todo acidente.
+Conferir com fonte: condensação e gelo dentro da barraca, perda de isolamento do saco de dormir úmido, hipotermia e percepção de frio; temperatura do Salar na data. **Aviso de segurança obrigatório:** fogareiro aceso dentro de barraca fechada traz risco de fogo e de monóxido de carbono (fonte oficial). Perguntar como o chá foi feito.
