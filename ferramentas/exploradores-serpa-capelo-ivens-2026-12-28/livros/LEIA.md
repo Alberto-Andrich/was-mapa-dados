@@ -22,4 +22,4 @@ Modelo seguido: `ferramentas/livros/livros_lancamento_2026_12_24.py`, a leva mai
 6. Não há ISBN: são edições do século XIX.
 
 A Biblioteca Nacional de Portugal foi tentada (permalink 91104), mas a página abriu vazia e não entrou.
-Edições em outras línguas, só vistas em catálogo: inglês dos dois livros de 1881, francês e espanhol (F. Nacente, 1890) do de Serpa Pinto.
+Edições em outras línguas, vistas em catálogo ou em folha de rosto na segunda leitura: inglês dos dois livros (Sampson Low, 1881 e 1882, tradução de Alfred Elwes); do de Serpa Pinto, também francês (Hachette, 1881), alemão (Hirt, 1881) e espanhol (F. Nacente, 1890, e Ediciones del Viento, ISBN 9788494788055).

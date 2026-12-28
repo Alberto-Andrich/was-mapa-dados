@@ -1,5 +1,7 @@
 # Fontes de Serpa Pinto, Capelo e Ivens
 
+**Atualizado na segunda leitura (28/12/2026). Onde este arquivo e LEITURA.md divergirem, vale LEITURA.md.**
+
 Lidas em 28/12/2026. "Aberta" = página aberta com o WebFetch, que devolve resumo e trechos, não o texto inteiro; os livros foram lidos em janelas de 100 mil caracteres, com lacunas. Wikipédia serviu para achar e, onde está dito, é a única fonte.
 
 **Correção ao pedido:** a separação dos três é de 1878, não de 1877. Em 1877 (12/11) eles saíram juntos de Benguela. As cartas são de 10 e 14/2/1878, e a separação definitiva foi em Belmonte, no Bié, a partir de março. Os textos dizem isso.
@@ -32,13 +34,13 @@ Lidas em 28/12/2026. "Aberta" = página aberta com o WebFetch, que devolve resum
 
 ## As fontes não concordam
 - **Quem deixou quem.** Serpa Pinto acusa; Capelo e Ivens negam. O perfil dele traz a versão dele, o de Capelo a resposta, e nenhum texto decide.
-- **Quelimane.** 26/6/1885 no livro; 21/6 na dissertação. Usamos o livro e dizemos a diferença.
-- **Fugas do começo.** 42 no livro, 41 na dissertação. Os 68 não têm fonte indicada na dissertação; no livro não achamos a conta.
+- **Quelimane.** 26/6/1885 no livro (vol. 2, p. 325, imagem vista); 21/6 na dissertação e na página da Marinha. Usamos o livro e dizemos a diferença.
+- **Fugas do começo.** 42 no livro, 41 na dissertação. A conta das perdas está no livro: vol. 1, p. XI e XII, 53 linhas, uma delas com 17 homens. Soma 69 (37 fugidos, 22 mortos, 8 perdidos, 1 preso, 1 no hospital). A dissertação dá 68.
 - **Distância.** 4.500 milhas geográficas no livro; 4.200 na dissertação.
 - **Mlauri** aparece como Mlauli, M'lauri e Miauli. Msiri, no livro, é Musiri.
 
 ## Uma fonte só, ou fraca
-- Só na Wikipédia ou no Commons: medalha de 1881, Colégio Militar, visconde, saída de Capelo da Marinha em 1910 e o dia 4/2/1841 do nascimento dele.
+- Confirmados fora da Wikipédia na segunda leitura: medalha de 1881 (rgs.org), título de visconde (ArTravel), 4/2/1841 e saída da Marinha em 24/10/1910 (Câmara Municipal de Palmela). Colégio Militar não se confirmou e saiu.
 - Mupei como chefe da cozinha depois de Peonga: conferido duas vezes no livro de 1886, vol. 1 ("o chefe de cozimha", casado com uma mulher de Novo Redondo).
 - Que os desenhos de Ivens viraram as gravuras de caça: o artigo de 2021 diz que serviram às ilustrações; as gravuras do búfalo e da zebra, assinadas Girardet, foram vistas no Commons. A ligação peça a peça não foi conferida.
 - As linhas dos mapas são aproximadas; as coordenadas são nossas.
@@ -47,3 +49,11 @@ Lidas em 28/12/2026. "Aberta" = página aberta com o WebFetch, que devolve resum
 - Identificar as sete pessoas da foto de 1879 (ver FOTOS.md).
 - A repatriação dos carregadores a Angola: há um capítulo com esse título no livro de 1886, com texto ilegível no arquivo.
 - O suicídio de Silva Porto em 1890: não abrimos fonte.
+
+## Abertas na segunda leitura
+- [Lista dos perdidos da expedição, De Angola á contra-costa, vol. 1](https://archive.org/details/deangolacontraco01cape), p. XI e XII; p. 233 a 235 (Mupei) e 274 (homens amarrados, floresta incendiada).
+- [Oliveira e Diniz, Carregadores, guias e caçadores, Revista de Ciências Sociais, 2015](https://dialnet.unirioja.es/descarga/articulo/8421184.pdf): 124 pessoas, libambo, fugas.
+- [Câmara Municipal de Palmela, caderno sobre Capelo](https://www.cm-palmela.pt/cmpalmela/uploads/writer_file/document/16618/professores_web.PDF).
+- [Academia de Marinha, Viagens e Operações Navais 1824-1974](https://academia.marinha.pt/pt/edicoes/historiadamarinha/Livro%20VIAGENS%20E%20OPERAC%CC%A7O%CC%83ES%20NAVAIS%201824-1974%20Final.pdf), em parte.
+- [Escola Roberto Ivens, Ponta Delgada](https://edu.azores.gov.pt/wp-content/uploads/sites/28/2019/09/PEE.pdf) e [Portugal, Dicionário Histórico](https://www.arqnet.pt/dicionario/ivensroberto.html).
+- [Royal Geographical Society, medalhas de ouro](https://www.rgs.org/media/glmb2es0/gold-medalists-1832-2026.pdf).
