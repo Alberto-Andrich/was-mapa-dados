@@ -1,0 +1,140 @@
+[
+ {
+  "novo": "v1/menu/menu-3.69.js",
+  "sai": "v1/menu/menu-3.68.js",
+  "integrity": "sha384-zejZ7CxPFFcCGWYRsVhkF8Tzzng34ZlLgevw9kjRmUg/98oXAJBLGNdcdqe7nAmM",
+  "trocas": [
+   [
+    "var LS=['pt','en','es','fr'],",
+    "var LS=['en','pt','es','fr'],"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/busca/wasbusca-1.1.6.js",
+  "sai": "v1/busca/wasbusca-1.1.5.js",
+  "integrity": "sha384-v2lEXL5uHUHHPLtUzRVX8POJIt896n6uKlGvg+FTmBRXFt8kURuEwtSJTRy874tA",
+  "trocas": [
+   [
+    "em português, inglês, espanhol e francês ao mesmo tempo",
+    "em inglês, português, espanhol e francês ao mesmo tempo"
+   ],
+   [
+    "en español, portugués, inglés y francés a la vez",
+    "en inglés, portugués, español y francés a la vez"
+   ],
+   [
+    "sur le français, le portugais, l’anglais et l’espagnol",
+    "sur l’anglais, le portugais, l’espagnol et le français"
+   ],
+   [
+    "var other = Object.keys(x.lg || {}).filter(function (lg) { return lg !== L; });",
+    "var other = ['en', 'pt', 'es', 'fr'].filter(function (lg) { return lg !== L && x.lg && x.lg[lg]; });"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/literatura/busca-assunto-1.2.4.js",
+  "sai": "v1/literatura/busca-assunto-1.2.3.js",
+  "integrity": "sha384-boD9UZ56XOBx/kiHfY8xH+UhBajJX0iOXiDZeOGIu8RQ9BROkr+QJ/zyXfbX0x0E",
+  "trocas": [
+   [
+    "var LG=[['pt','Português','Portuguese','Portugués','Portugais'],['en','Inglês','English','Inglés','Anglais'],",
+    "var LG=[['en','Inglês','English','Inglés','Anglais'],['pt','Português','Portuguese','Portugués','Portugais'],"
+   ],
+   [
+    "i==L||i==1)",
+    "g[0]==['pt','en','es','fr'][L]||g[0]=='en')"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/site/o-que-fazemos-1.1.1.js",
+  "sai": "v1/site/o-que-fazemos-1.1.0.js",
+  "integrity": "sha384-jAp8zQCDh+ZhlZ+dofgAUN2y6bFDXOQJ5OVAOaoBFDB2ccsbcL306JqHvZj92y6M",
+  "trocas": [
+   [
+    "em português, inglês, espanhol e francês.",
+    "em inglês, português, espanhol e francês."
+   ],
+   [
+    "in Portuguese, English, Spanish and French.",
+    "in English, Portuguese, Spanish and French."
+   ],
+   [
+    "en portugués, inglés, español y francés.",
+    "en inglés, portugués, español y francés."
+   ],
+   [
+    "en portugais, anglais, espagnol et français.",
+    "en anglais, portugais, espagnol et français."
+   ]
+  ]
+ },
+ {
+  "novo": "v1/site/wasidiomas-1.0.3.js",
+  "sai": "v1/site/wasidiomas-1.0.2.js",
+  "integrity": "sha384-pERylJ10rdadSNmKfrstCA9kKUwv94djjXTV9bM2YdSn0RR1UwFR8LrQ0cDlI0Bp",
+  "trocas": [
+   [
+    "O=K.slice(0,9);",
+    "O='en pt es fr'.split(' ').concat(K.slice(4,9));"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/livros/perfil-livros-1.0.9.js",
+  "sai": "v1/livros/perfil-livros-1.0.8.js",
+  "integrity": "sha384-ra34MK7jfrvIvCF1eYbORu5heHG25yYjq+32Cyj6Nwqz2NQFj/cNlg2R/uKfHpxk",
+  "trocas": [
+   [
+    "v1/site/wasidiomas-1.0.2.js'",
+    "v1/site/wasidiomas-1.0.3.js'"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/livros/perfil-livros-explorador-1.0.6.js",
+  "sai": "v1/livros/perfil-livros-explorador-1.0.5.js",
+  "integrity": "sha384-IMISfszlOYmn28CKz3Wiiz69MOw/itHMNW2A63YhMvBWY+uxKtLMWBaFMCpTosJB",
+  "trocas": [
+   [
+    "v1/site/wasidiomas-1.0.2.js'",
+    "v1/site/wasidiomas-1.0.3.js'"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/livros/reportagem-livros-1.0.5.js",
+  "sai": "v1/livros/reportagem-livros-1.0.4.js",
+  "integrity": "sha384-YVrFTthIfkI92AK+YCLhybwowE3GaLK85rJ8hflLhzJAUlVn4rayT7rLPLUeEuBL",
+  "trocas": [
+   [
+    "v1/site/wasidiomas-1.0.2.js'",
+    "v1/site/wasidiomas-1.0.3.js'"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/biblioteca/bib-complemento-1.0.5.js",
+  "sai": "v1/biblioteca/bib-complemento-1.0.4.js",
+  "integrity": "sha384-RJfEu7H5eijXHYLi7lxvk5wSWjVBhRHgGLAvn421r5FWA42c6KGufR5srtYnFNUL",
+  "trocas": [
+   [
+    "v1/site/wasidiomas-1.0.2.js'",
+    "v1/site/wasidiomas-1.0.3.js'"
+   ]
+  ]
+ },
+ {
+  "novo": "v1/home/livros-home-1.0.6.js",
+  "sai": "v1/home/livros-home-1.0.5.js",
+  "integrity": "sha384-HEYDCYOQNZgwAmKfJ5nsur6I/W2fHEL8dG5KGjSEICcoG6K8Z/ZPzd9WQRoLowqm",
+  "trocas": [
+   [
+    "v1/site/wasidiomas-1.0.2.js'",
+    "v1/site/wasidiomas-1.0.3.js'"
+   ]
+  ]
+ }
+]

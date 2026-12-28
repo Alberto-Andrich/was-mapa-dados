@@ -1,0 +1,14 @@
+{
+  "leia": "As 9 histórias dos Encontros na home: as 3 primeiras saem com foto, as 6 seguintes só com texto. Para trocar: mudar esta lista e rodar gera_lista.mjs. Nas 3 primeiras, olhar o corte da foto (16:10) e, se precisar, pôr o endereço na lista TP de uma versão nova do serie-home.",
+  "nove": [
+    "sacagawea-cameahwait",
+    "tupaia-turanganui-uawa",
+    "cambridge-bay-igloo-fraternidade",
+    "crowther-afala-abeokuta",
+    "gagarin-smelovka-potato-field",
+    "david-neel-dalai-lama-kalimpong-1912",
+    "guillaumet-juan-garcia",
+    "ibn-battuta-al-bushri-brothers",
+    "fram-terra-nova-bay-of-whales"
+  ]
+}

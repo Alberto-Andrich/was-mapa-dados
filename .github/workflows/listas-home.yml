@@ -1,4 +1,4 @@
-# PROPOSTA (27/12/2026). Para ligar: copiar para .github/workflows/listas-home.yml
+# 28/12/2026: + a lista dos Encontros (v1/series/lista-encontros-home-1.json). Guia: ferramentas/home-encontros-2026-12-28/LEIA.md
 # Refaz v1/series/listas-home-1.json (Tribunal, Mistérios e Sobreviventes da home) uma vez por dia, ou à mão. Não lê o Webflow e não usa segredo.
 # Guia: ferramentas/cabecalhos-e-home-2026-12-27/LEIA.md. Desfazer: apagar este arquivo; a última lista continua no ar.
 name: Listas da home
@@ -25,7 +25,8 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             node ferramentas/cabecalhos-e-home-2026-12-27/gera_listas.mjs --confere https://www.worldadventuresociety.org || exit 1
-            git add v1/series/listas-home-1.json
+            node ferramentas/home-encontros-2026-12-28/gera_lista.mjs || echo "::warning::lista dos Encontros não refeita; vale a que está no ar"
+            git add v1/series/listas-home-1.json v1/series/lista-encontros-home-1.json
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
             git commit -q -m "Listas da home: $(date -u +%F)"
             git push -q origin HEAD:main && exit 0
