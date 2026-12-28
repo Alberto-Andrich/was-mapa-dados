@@ -1,6 +1,6 @@
 # Fontes do lote 5
 
-Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que a busca devolve (o site não abriu nesta sessão). As páginas de museu também foram lidas pelo trecho da busca, sem abrir a página inteira. As imagens não foram olhadas uma a uma.
+Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que a busca devolve (o site não abriu nesta sessão). As páginas de museu também foram lidas pelo trecho da busca, sem abrir a página inteira. As imagens foram olhadas uma a uma em 28/12/2026 (ver IMAGENS.md). O tamanho abaixo é o do arquivo original.
 
 ## investigator-cresswell
 - Arquivo: https://commons.wikimedia.org/wiki/File:HMS_Investigator_(Banks_Island,_1851).jpg
@@ -154,7 +154,7 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 - https://www.nobelprize.org/prizes/medicine/1906/cajal/article/
 - https://www.smithsonianmag.com/arts-culture/revel-these-wondrous-drawings-father-neuroscience-180961881/
 - https://csic.es/en/cajal-legacy
-- Confirma: Nobel: método de Golgi, estudos da retina, prêmio dividido e discordância. Smithsonian: retina, células separadas, desenhos como síntese. CSIC: legado. Data exata deste desenho: não achada.
+- Confirma: Nobel: método de Golgi, estudos da retina, prêmio dividido e discordância. Smithsonian: retina, células separadas, desenhos como síntese. CSIC: legado. National Library of Medicine: livro de 1894, sete pranchas, editora Bergmann, Wiesbaden, a mesma impressa no rodapé desta “Tafel III”.
 
 ## saturno-trouvelot
 - Arquivo: https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_planet_Saturn_-_1874.jpg
@@ -270,7 +270,7 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 - https://www.fujibi.or.jp/en/collection/artwork/06846/
 - https://ukiyo-e.org/image/mfa/sc206952
 - https://www.Wikipedia.com/wiki/Yoshida_Hiroshi
-- Confirma: Tokyo Fuji Art Museum: 1928, 52 anos, série de seis, mar de nuvens, frase do artista. Wikipédia: montanhista, subidas de verão. Falta conferir na imagem se o arquivo é a vista do cume.
+- Confirma: Tokyo Fuji Art Museum: título “From the Summit of Komagatake”, 1928, 52 anos, série de seis, mar de nuvens, frase do artista. Annex Galleries: vista acima das nuvens, do cume. Wikipédia: montanhista, subidas de verão.
 
 ## ripon-speke
 - Arquivo: https://commons.wikimedia.org/wiki/File:Speke_and_Grant_at_Ripon_Falls,_from_1892_book_The_Story_of_Africa_and_its_Explorers.jpg
@@ -293,7 +293,7 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 - Domínio público, 1888 x 1376
 - https://gutenberg.org/cache/epub/76825/pg76825-images.html
 - https://en.wikipedia.com/wiki/Morton_Stanley%27s_first_trans-Africa_exploration
-- Confirma: Livro de Stanley (Projeto Gutenberg): 75 pés, 25/3/1877, Manwa Sera, cinquenta homens, morte de Kalulu, foto das mulheres da expedição. Commons: legenda com a canoa London Town.
+- Confirma: Livro de Stanley (Projeto Gutenberg): título da gravura, “View of the right branch, First Cataract, of the Livingstone Falls, from four miles below Juemba Island”; canoa London Town, 75 pés, 25/3/1877, cinquenta homens; foto das mulheres da expedição.
 
 ## merapi-raden-saleh
 - Arquivo: https://commons.wikimedia.org/wiki/File:Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi,_by_Day_(1865).jpg
@@ -309,7 +309,7 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 - CC0, 3958 x 2205
 - https://www.metmuseum.org/art/collection/search/310365
 - https://amhistory.si.edu/documentsgallery/exhibitions/ledger_drawing_1.html
-- Confirma: Met: 105 desenhos, até 22 artistas, Maffet, datas e materiais. Smithsonian: da pintura em couro ao papel, num tempo de ameaça. O cavaleiro foi lido na categoria do Commons, sem ver a imagem.
+- Confirma: Met: 105 desenhos, até 22 artistas, Maffet, datas e materiais. Smithsonian: da pintura em couro ao papel, num tempo de ameaça.
 
 ## visitantes-roerich
 - Arquivo: https://commons.wikimedia.org/wiki/File:Nicholas_Roerich,_Guests_from_Overseas.jpg
@@ -348,10 +348,11 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 - Arquivo: https://commons.wikimedia.org/wiki/File:Gaurisankar_or_Mount_Everest,_Himalayas,_Nepal_Wellcome_L0038491.jpg
 - CC BY 4.0, 4763 x 3922
 - https://www.himalayanclub.org/hj/17/14/mount-everest-its-name-and-height/
-- https://www.himalayanclub.org/hj/36/29/three-pioneers-the-schlagint-weit-brothers/
+- https://www.alpinejournal.org.uk/Contents/Contents_1994_files/AJ%201994%2097-108%20Ward%20Everest%20Mapping.pdf
+- https://www.himalayanclub.org/hj/53/3/the-name-of-the-worlds-highest-peak/
 - https://digi.ub.uni-heidelberg.de/diglit/schlagintweit1861atlas/0001/info,thumbs,image
 - https://wellcomecollection.org/works/r7p2tx52
-- Confirma: Himalayan Journal: confusão vista de Kaulia, 36 milhas de distância, capitão Wood em 1904; os três irmãos. Biblioteca de Heidelberg: atlas de 1861 e título da prancha. Wellcome: a imagem.
+- Confirma: Himalayan Journal: de Phalut ele observou o Makalu, 11 milhas a leste do Everest; de Kaulia, o Gauri Sankar, 36 milhas a oeste; capitão Wood. Alpine Journal de 1994 (Ward): a pintura de 1855 feita em Phalut mostra o Makalu; Wood em 1903 (o Himalayan Journal dá 1904, por isso o texto diz “começo do século 20”). A própria prancha traz “Original Aquarell by Hermann de Schlagintweit, June 1855”. Biblioteca de Heidelberg: atlas de 1861. Wellcome: a imagem.
 
 ## canoas-estreito-torres-baines
 - Arquivo: https://commons.wikimedia.org/wiki/File:Thomas_Baines_c.1855_Aboriginal_Canoes.jpg
@@ -374,10 +375,11 @@ Nome, tamanho e licença dos arquivos: Wikimedia Commons, lidos pelo trecho que 
 ## vale-mexico-velasco
 - Arquivo: https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg
 - Domínio público, 8856 x 6081
-- https://www.nationalgallery.org.uk/exhibitions/past/velasco/introduction-to-jos%C3%A9-mar%C3%ADa-velasco
-- https://new.artsmia.org/hub/programming-events/three-insights-jose-maria-velasco-curator-talk
+- https://human.libretexts.org/Bookshelves/Art/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIc_-_Latin_America_1500_to_1900/04%3A_Latin_America_c._18001900/4.02%3A_Mexico_in_the_19th_century/4.2.05%3A_Jose_Maria_Velasco/4.2.5.01%3A_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range
+- https://artsandculture.google.com/usergallery/kgLSBftzOUyiLA
+- https://en.wikipedia.org/wiki/The_Valley_of_Mexico
 - https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Velasco_G%C3%B3mez
-- Confirma: National Gallery de Londres: 1877, águia, nopal, bandeira, estudos de plantas e rochas. Minneapolis Institute of Art: cidade ao fundo, naturalista. Wikipédia: a espécie de Ambystoma e o vale antes da mudança.
+- Confirma: Smarthistory e Google Arts & Culture: tela de 1875, Museo Nacional de Arte, vulcões Popocatépetl e Iztaccíhuatl. Wikipédia: na versão de 1877 a águia substitui a mulher e as crianças da de 1875; a espécie de Ambystoma e o vale antes da mudança.
 
 ## borda-do-ceu-flammarion
 - Arquivo: https://commons.wikimedia.org/wiki/File:Flammarion.jpg

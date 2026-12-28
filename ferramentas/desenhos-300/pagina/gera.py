@@ -24,6 +24,7 @@ def sem_acento(s): return re.sub('[^a-z0-9]+', '-', unicodedata.normalize('NFD',
 todas = [dict(o, principal=True) for o in le(os.path.join(R, 'ferramentas/desenhos-ilustracoes-2026-12-28/obras.json'))['obras']]
 for o in todas: o['tecnica'], o['artista'], o['povo'] = C.SESSENTA[o['id']]
 for n in range(1, 7):
+    if str(n) not in open(os.path.join(D, 'lotes-conferidos.txt')).read().split(): continue  # só entra lote com as imagens olhadas por alguém
     j = le(os.path.join(L300, f'lote{n}/obras.json')); todas += [dict(o, lote=n) for o in (j if isinstance(j, list) else j['obras'])]
 for o in todas:
     o.update(C.AJUSTES.get(o['id'], {}))
@@ -44,7 +45,7 @@ for o in todas:
     if ruins: erro.append(f'{i}: ' + ', '.join(ruins)); continue
     vistos.add(i); arqs.add(arq)
     if o['licenca'] not in P.LIC: lic.append(f'{i} ({o["licenca"]})'); continue
-    o['k'] = 'v1/leves-h/' + chave(o['arquivo']); f8, f16 = (os.path.join(R, o['k'] + s) for s in ('-800.webp', '-1600.webp'))
+    o['k'] = 'v1/leves-h/' + (o.get('chave_propria') or chave(o['arquivo'])); f8, f16 = (os.path.join(R, o['k'] + s) for s in ('-800.webp', '-1600.webp'))
     if os.path.exists(f8) and os.path.exists(f16):
         with Image.open(f16) as im: o['w'], o['h'] = im.size
     else:

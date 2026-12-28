@@ -8,7 +8,7 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 - https://www.rct.uk/collection/themes/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of-holyroodhouse/studies-of-water : levantamento do Arno e canal planejado
 
 ## helice-leonardo: A máquina para subir girando
-- Arquivo: https://commons.wikimedia.org/wiki/File:Vis_aerienne_Luc_Viatour.jpg (1683 x 2303, Domínio público)
+- Arquivo: https://commons.wikimedia.org/wiki/File:Vis_aerienne_Luc_Viatour.jpg (1683 x 2303, CC BY-SA 2.5)
 - https://en.wikipedia.org/wiki/Leonardo%27s_aerial_screw : manuscrito, fólio 83 verso, materiais, medidas, limites e drone de 2022
 
 ## planta-leonardo: A planta de folhas em redemoinho
@@ -21,7 +21,7 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 - https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/the-queens-gallery-palace-of/a-storm-over-a-valley : data, Monte Rosa, neve, céu escuro, feito de memória ou imaginação
 - https://www.rct.uk/collection/exhibitions/leonardo-da-vinci-a-life-in-drawing/a-storm-over-a-valley : giz vermelho e conhecimento dos Alpes
 
-## lebre-durer: A lebre que olha para nós
+## lebre-durer: A lebre com uma janela nos olhos
 - Arquivo: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg (3731 x 4123, Domínio público)
 - https://artsandculture.google.com/asset/hase/1QHEnzUGYMDG_w : data, técnica, janelas da oficina refletidas nos olhos, acervo (texto do Albertina)
 - https://en.wikipedia.org/wiki/Young_Hare : assinatura e data na folha
@@ -135,7 +135,7 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 
 ## akbar-hawai: O imperador no elefante mais bravo
 - Arquivo: https://commons.wikimedia.org/wiki/File:Akbar_domptant_l'%C3%A9l%C3%A9phant_Hawai.jpg (1804 x 2900, Domínio público)
-- https://collections.vam.ac.uk/item/O9408/akbar-painting-basawan/ : cena, artistas, data, criados na água (V&A)
+- https://collections.vam.ac.uk/item/O9408/akbar-painting-basawan/ : cena, artistas, data, criados na água; metade esquerda, IS.2:22-1896 (V&A)
 - https://collections.vam.ac.uk/item/O9403/akbar-painting-basawan/ : ano de 1561, temperamento do elefante, outra metade da composição
 
 ## alexandre-mar: Alexandre desce ao fundo do mar
@@ -146,7 +146,8 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 
 ## morcegos-babur: Os bichos que Babur viu na Índia
 - Arquivo: https://commons.wikimedia.org/wiki/File:Zahir_al-Din_Muhammad_Babur_-_Birds_of_Hindustan_-_Bats_and_Ducks_-_Walters_W59629A_-_Full_Page.jpg (1201 x 1799, Domínio público)
-- https://manuscripts.thewalters.org/viewer.php?id=W.596 : fólio com morcegos e patos entre as aves do Hindustão
+- https://art.thewalters.org/object/W.596.29A : ficha do fólio, CC0; o museu diz morcegos e patos, a imagem mostra morcegos e dois pares de pássaros
+- https://scroll.in/article/1054424/illustrations-birds-and-animals-of-hindustan-from-the-pages-of-baburnama : morcego grande com cabeça de cachorrinho, pendurado de cabeça para baixo (Biblioteca Britânica)
 - https://art.thewalters.org/detail/1759 : Babur, texto em turco traduzido ao persa, uma das grandes autobiografias
 - https://collections.vam.ac.uk/item/O434236/painting-unknown/ : Babur descreve a flora e a fauna das terras conquistadas
 
@@ -160,7 +161,7 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 - https://www.metmuseum.org/art/collection/search/310520 : forma, uso, corda, ressalto em forma de cabeça, medidas
 - https://www.metmuseum.org/art/collection/search/313287 : aqha nas festas do Estado, estilo imperial
 
-## estrelas-al-sufi: As estrelas de al-Sufi
+## estrelas-al-sufi: A Ursa Menor no livro de al-Sufi
 - Arquivo: https://commons.wikimedia.org/wiki/File:Kitab_suwar_al-kawakib_al-thabita_(Book_of_the_Images_of_the_Fixed_Stars)_of_al-Sufi_MET_DP232478_illustration_only).jpg (2008 x 2620, CC0)
 - https://www.metmuseum.org/art/collection/search/446297 : data, Irã, al-Sufi, 48 constelações em duas vistas, tinta e ouro
 - https://blog.sciencemuseum.org.uk/updating-stars-and-observing-the-andromeda-galaxy : livro de cerca de 964 e nomes de estrelas vindos do árabe
@@ -278,20 +279,20 @@ Nome e tamanho dos arquivos: ficha do Commons lida pela busca. Licença: ver as 
 
 ## Dúvidas e o que falta conferir
 
-- **Imagens não vistas.** O Commons não abriu para baixar nem para ver. Nomes e tamanhos vieram da busca no Commons; os textos de "alt" foram escritos a partir das descrições dos museus. Antes de publicar, abrir cada imagem e comparar com o "alt", sobretudo: malaios-casanatense, naires-casanatense (o homem e a mulher podem estar de peito nu, são adultos), bagda-matrakci, estrelas-al-sufi, boturini, urpu-inca, akbar-hawai, islandia-ortelius.
-- **Licenças.** Só a da folha Boturini foi lida na página do Commons (domínio público, foto de El Comandante). As outras foram deduzidas da origem do arquivo (obra antiga em domínio público, CC0 do Met e da National Gallery, CC BY 4.0 da Wellcome). Conferir as 47 na página do arquivo, com atenção à foto de Luc Viatour (hélice).
+- **Imagens vistas em 28/12/2026.** Foram abertas 47 das 48 (ver `IMAGENS.md`). Falta só tenochtitlan-mendoza (CodexMendoza01.jpg), que ainda não chegou a v1/leves-h.
+- **Licenças.** A página do Commons não abriu por aqui. Lidas antes ou pela busca: boturini (domínio público, foto de El Comandante) e fra-mauro (reprodução fiel de obra em domínio público). helice-leonardo passou a CC BY-SA 2.5, com crédito a Luc Viatour, porque um site que reusa a foto (editions.covecollective.org) cita essa licença. morcegos-babur: o museu Walters diz CC0. As outras continuam deduzidas da origem do arquivo; falta a conferência na página de cada uma.
 - **Imagens mais estreitas.** Menos de 1600 px de largura, embora passem na altura: agua-leonardo (1461 x 2000), tempestade-leonardo (1580 x 2000), frota-cabral (1296 x 2040), morcegos-babur (1201 x 1799), istambul-matrakci (1454 x 2098), observatorio-taqi (1348 x 1965), volta-dai-jin (1521 x 3057).
-- **tenochtitlan-mendoza repete o lote 6.** O arquivo CodexMendoza01.jpg também está no lote 6, com o id fundacao-tenochtitlan. É preciso tirar um dos dois.
+- **tenochtitlan-mendoza:** a repetição está resolvida; o lote 6 tirou fundacao-tenochtitlan, e a obra fica aqui. Falta só a imagem.
 - **kangnido:** o desenho é de 1402, mas a imagem é a cópia posterior do templo Honkō-ji, feita no Japão. O texto diz isso. O ano 1402 serve só para ordenar.
-- **akbar-hawai:** é metade de uma página dupla do V&A. Falta confirmar qual das duas metades está no arquivo.
-- **estrelas-al-sufi:** a constelação do arquivo não foi identificada; o texto não a nomeia.
+- **akbar-hawai:** resolvido. É a metade esquerda da página dupla, IS.2:22-1896, com Akbar no elefante (V&A).
+- **estrelas-al-sufi:** resolvido. É a Ursa Menor, escrita em árabe nos dois títulos da folha.
 - **urpu-inca:** falta o número de inventário exato da peça fotografada.
 - **elefante-hanno:** as fontes divergem sobre a morte do elefante (1516 ou 1518); o texto diz "poucos anos depois".
 - **trento-durer:** as fontes dão 1494 ou 1495; as duas datas aparecem.
 - **boturini:** o Commons data de cerca de 1556; o texto segue o INAH, cerca de 1540.
 - **agave-ligozzi:** data exata e número de inventário não aparecem na página do museu.
 - **islandia-ortelius:** falta saber de que biblioteca é o exemplar digitalizado.
-- **guerreiro-benin:** peça levada na ocupação britânica de 1897, ainda no Met. O texto conta isso.
+- **guerreiro-benin:** FORA por enquanto (dois ajudantes de aparência jovem estão nus). Peça levada na ocupação britânica de 1897, ainda no Met; o texto conta isso.
 - **Apoio só ou quase só na Wikipedia:** alguns dados da hélice de Leonardo, da cópia de Honkō-ji do Kangnido, do mito da Antártica em Piri Reis e do papel militar dos naires.
 
 ## Ficaram de fora, e por quê

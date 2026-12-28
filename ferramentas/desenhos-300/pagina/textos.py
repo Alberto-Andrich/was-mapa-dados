@@ -134,7 +134,7 @@ wurundjeri|Wurundjeri|Wurundjeri|Wurundjeri|Wurundjeri
 yupik|Yupik|Yup’ik|Yupik|Yupik'''
 POVOS = {l.split('|')[0]: l.split('|')[1:] for l in _P.split('\n')}
 # Nomes de artista: o gerador tira do campo autor. Aqui só os que ele não acha sozinho ou que mudam de língua.
-ARTISTAS = {'anonimo':['Sem nome registrado','No recorded name','Sin nombre registrado','Sans nom connu'],
+ARTISTAS = {'johannes-hevelius':['Johannes Hevelius']*4,'anonimo':['Sem nome registrado','No recorded name','Sin nombre registrado','Sans nom connu'],
 'pintor-das-sereias':['Pintor das Sereias','Siren Painter','Pintor de las Sirenas','Peintre des Sirènes'],'exequias':['Exéquias','Exekias','Exequias','Exékias'],
 'rafael':['Rafael (oficina)','Raphael (workshop)','Rafael (taller)','Raphaël (atelier)'],'galileu':['Galileu Galilei','Galileo Galilei','Galileo Galilei','Galilée'],
 'leonardo-da-vinci':['Leonardo da Vinci','Leonardo da Vinci','Leonardo da Vinci','Léonard de Vinci'],'hildegarda-de-bingen':['Hildegarda de Bingen','Hildegard of Bingen','Hildegarda de Bingen','Hildegarde de Bingen'],

@@ -27,6 +27,7 @@ for o in base.OBRAS:
     for k in ('titulo','legenda','importa','alt'): r[k]=l4(o[k],i,k)
     r['aviso']=l4(o['aviso'],i,'aviso') if o['aviso'] else ''
     r['link']=''; r['fontes']=o['fontes']
+    if o['fora']: r['fora']=True; r['motivo']=o['fora']
     if not 1750<=o['ano']<=1849: av.append(f'{i}: ano')
     if max(o['w'],o['h'])<1600: av.append(f'{i}: tamanho')
     if o['regiao'] not in REG or o['tema'] not in TEM or o['tecnica'] not in TEC: av.append(f'{i}: valor fora da lista')

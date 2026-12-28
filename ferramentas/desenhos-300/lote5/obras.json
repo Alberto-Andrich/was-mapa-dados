@@ -2,8 +2,8 @@
  {
   "id": "investigator-cresswell",
   "arquivo": "HMS Investigator (Banks Island, 1851).jpg",
-  "w": 2000,
-  "h": 1465,
+  "w": 1600,
+  "h": 1172,
   "pagina": "https://commons.wikimedia.org/wiki/File:HMS_Investigator_(Banks_Island,_1851).jpg",
   "autor": {
    "pt": "Samuel Gurney Cresswell, litografia de William Simpson",
@@ -58,10 +58,10 @@
    "fr": "Ces planches furent publiées avec une carte du passage du Nord-Ouest, que les Européens cherchaient depuis des siècles. Avant la photographie de voyage, c’est le dessin d’un officier du bord qui montrait au public comment la glace menace un navire."
   },
   "alt": {
-   "pt": "Navio de três mastros muito inclinado, encalhado entre blocos altos de gelo",
-   "en": "Three-masted ship leaning steeply, stranded among tall blocks of ice",
-   "es": "Barco de tres mástiles muy inclinado, varado entre bloques altos de hielo",
-   "fr": "Navire à trois mâts très incliné, échoué entre de hauts blocs de glace"
+   "pt": "Navio de três mastros muito inclinado entre blocos altos de gelo, com homens no convés e sobre o gelo",
+   "en": "Three-masted ship tilted steeply among high blocks of ice, with men on deck and on the ice",
+   "es": "Barco de tres mástiles muy inclinado entre bloques altos de hielo, con hombres en cubierta y sobre el hielo",
+   "fr": "Trois-mâts très incliné entre de hauts blocs de glace, avec des hommes sur le pont et sur la glace"
   },
   "aviso": "",
   "link": "",
@@ -69,13 +69,14 @@
    "https://www.rmg.co.uk/collections/objects/rmgc-object-137972",
    "https://digitalarchive.tpl.ca/internal/media/dispatcher/2119828",
    "https://www.cambridge.org/core/product/96520C08FABA4AB745C4E6E3BD0BE41B/core-reader"
-  ]
+  ],
+  "chave": "HMS_Investigator__Banks_Island__1851_-8db9047d"
  },
  {
   "id": "cabo-crozier-wilson",
   "arquivo": "Cape Crozier - Watercolor by Wilson.jpg",
-  "w": 1824,
-  "h": 1144,
+  "w": 1600,
+  "h": 1004,
   "pagina": "https://commons.wikimedia.org/wiki/File:Cape_Crozier_-_Watercolor_by_Wilson.jpg",
   "autor": {
    "pt": "Edward Adrian Wilson",
@@ -130,10 +131,10 @@
    "fr": "Six mois plus tard, dans la nuit polaire, Wilson revint au cap avec deux compagnons chercher des œufs de manchot empereur. Ses croquis aidèrent à cartographier la région, quand les photos ne gardaient pas les couleurs."
   },
   "alt": {
-   "pt": "Aquarela de um longo paredão de gelo à beira do mar, sob céu claro",
-   "en": "Watercolour of a long ice cliff at the edge of the sea under a pale sky",
-   "es": "Acuarela de un largo acantilado de hielo junto al mar, bajo un cielo claro",
-   "fr": "Aquarelle d’une longue falaise de glace au bord de la mer, sous un ciel clair"
+   "pt": "Aquarela de um longo paredão de gelo à beira do mar escuro, com pinguins no gelo e aves no céu",
+   "en": "Watercolour of a long ice cliff beside a dark sea, with penguins on the ice and birds in the sky",
+   "es": "Acuarela de un largo acantilado de hielo junto al mar oscuro, con pingüinos en el hielo y aves en el cielo",
+   "fr": "Aquarelle d’une longue falaise de glace au bord d’une mer sombre, avec des manchots sur la glace et des oiseaux dans le ciel"
   },
   "aviso": "",
   "link": "",
@@ -142,13 +143,14 @@
    "https://computer-arts-society.com/evaarchive/documents/2024/146_MacDonald_EVA24.pdf",
    "https://eclecticlight.co/2021/01/21/painting-within-tent-penguins-by-edward-adrian-wilson/",
    "https://archiveshub.ac.uk/search/archives/bfc8eb4d-005b-36dc-9a2c-67a7e0546cac"
-  ]
+  ],
+  "chave": "Cape_Crozier_-_Watercolor_by_Wilson-a3ad941a"
  },
  {
   "id": "ursos-payer",
   "arquivo": "Julius Payer Bärenjagd auf Franz-Josef-Land.jpg",
-  "w": 4974,
-  "h": 3623,
+  "w": 1600,
+  "h": 1166,
   "pagina": "https://commons.wikimedia.org/wiki/File:Julius_Payer_B%C3%A4renjagd_auf_Franz-Josef-Land.jpg",
   "autor": {
    "pt": "Julius von Payer",
@@ -191,10 +193,10 @@
    "fr": "L’explorateur qui peignit les ours"
   },
   "legenda": {
-   "pt": "Homens da expedição austro-húngara caçam um urso no arquipélago que eles mesmos puseram no mapa. Em agosto de 1873, depois de um ano presos no gelo com o navio Tegetthoff, viram terra desconhecida: era a atual Terra de Francisco José. Julius Payer chefiava as jornadas de trenó. Mais tarde deixou o exército e virou pintor.",
-   "en": "Men of the Austro-Hungarian expedition hunt a bear in the archipelago they themselves put on the map. In August 1873, after a year locked in the ice with the ship Tegetthoff, they sighted unknown land: today’s Franz Josef Land. Julius Payer led the sledge journeys. He later left the army and became a painter.",
-   "es": "Hombres de la expedición austrohúngara cazan un oso en el archipiélago que ellos mismos pusieron en el mapa. En agosto de 1873, tras un año presos en el hielo con el barco Tegetthoff, vieron tierra desconocida: la actual Tierra de Francisco José. Julius Payer dirigía las jornadas en trineo. Más tarde dejó el ejército y se hizo pintor.",
-   "fr": "Des hommes de l’expédition austro-hongroise chassent un ours dans l’archipel qu’ils ont eux-mêmes mis sur la carte. En août 1873, après un an pris dans la glace avec le navire Tegetthoff, ils virent une terre inconnue : l’actuelle Terre François-Joseph. Julius Payer menait les courses en traîneau. Il quitta ensuite l’armée et devint peintre."
+   "pt": "Três ursos no gelo, sob um sol baixo, no arquipélago que a expedição austro-húngara pôs no mapa. Em agosto de 1873, depois de um ano presos no gelo com o navio Tegetthoff, viram terra desconhecida: era a atual Terra de Francisco José. Julius Payer chefiava as jornadas de trenó. Mais tarde deixou o exército e virou pintor.",
+   "en": "Three bears on the ice, under a low sun, in the archipelago the Austro-Hungarian expedition put on the map. In August 1873, after a year locked in the ice with the ship Tegetthoff, they sighted unknown land: today’s Franz Josef Land. Julius Payer led the sledge journeys. He later left the army and became a painter.",
+   "es": "Tres osos en el hielo, bajo un sol bajo, en el archipiélago que la expedición austrohúngara puso en el mapa. En agosto de 1873, tras un año presos en el hielo con el barco Tegetthoff, vieron tierra desconocida: la actual Tierra de Francisco José. Julius Payer dirigía las jornadas en trineo. Más tarde dejó el ejército y se hizo pintor.",
+   "fr": "Trois ours sur la glace, sous un soleil bas, dans l’archipel que l’expédition austro-hongroise mit sur la carte. En août 1873, après un an pris dans la glace avec le navire Tegetthoff, ils virent une terre inconnue : l’actuelle Terre François-Joseph. Julius Payer menait les courses en traîneau. Il quitta ensuite l’armée et devint peintre."
   },
   "importa": {
    "pt": "Payer pintou o frio, a luz e o medo que ele mesmo viveu, o que era raro entre os pintores do Ártico. A tripulação largou o navio, voltou em botes e trenós, e quase todos se salvaram.",
@@ -203,10 +205,10 @@
    "fr": "Payer peignit le froid, la lumière et la peur qu’il avait vécus lui-même, chose rare chez les peintres de l’Arctique. L’équipage quitta le navire, revint en canots et traîneaux, et presque tous furent sauvés."
   },
   "alt": {
-   "pt": "Pintura de homens agasalhados caçando um urso-polar sobre a neve e o gelo",
-   "en": "Painting of men in heavy clothes hunting a polar bear on snow and ice",
-   "es": "Pintura de hombres abrigados cazando un oso polar sobre la nieve y el hielo",
-   "fr": "Peinture d’hommes emmitouflés chassant un ours polaire sur la neige et la glace"
+   "pt": "Pintura escura de três ursos no gelo, sob um sol baixo e avermelhado, com um vulto agachado na sombra",
+   "en": "Dark painting of three bears on the ice under a low reddish sun, with a crouching figure in the shadow",
+   "es": "Pintura oscura de tres osos en el hielo, bajo un sol bajo y rojizo, con una figura agachada en la sombra",
+   "fr": "Peinture sombre de trois ours sur la glace, sous un soleil bas et rougeâtre, avec une silhouette accroupie dans l’ombre"
   },
   "aviso": "",
   "link": "",
@@ -214,13 +216,16 @@
    "https://snl.no/Julius_von_Payer",
    "https://www.habsburger.net/en/locations/franz-josef-land",
    "https://austria-forum.org/af/AustriaWiki/%C3%96sterreichisch-Ungarische_Nordpolexpedition"
-  ]
+  ],
+  "chave": "Julius_Payer_B_renjagd_auf_Franz-Josef-Land-eb0dfc83",
+  "fora": true,
+  "motivo": "Tela escura e pouco legível a 800 px, sem data nem acervo em fonte; a cena de caça descrita não se confirma."
  },
  {
   "id": "aurora-nansen",
   "arquivo": "Nansen - Nord i Tåkeheimen, woodcut 3.png",
-  "w": 3076,
-  "h": 1620,
+  "w": 1600,
+  "h": 842,
   "pagina": "https://commons.wikimedia.org/wiki/File:Nansen_-_Nord_i_T%C3%A5keheimen,_woodcut_3.png",
   "autor": {
    "pt": "Fridtjof Nansen",
@@ -286,13 +291,14 @@
    "https://www.biodiversitylibrary.org/bibliography/6529",
    "https://septentrio.uit.no/index.php/nordlit/article/view/2304",
    "https://pdimagearchive.org/images/a739b63d-bbf4-46da-b968-11ef2c262836"
-  ]
+  ],
+  "chave": "Nansen_-_Nord_i_T_keheimen__woodcut_3-e365020b"
  },
  {
   "id": "panther-bradford",
   "arquivo": "An Arctic Summer- Boring Through the Pack in Melville Bay MET DT2101.jpg",
-  "w": 3811,
-  "h": 2538,
+  "w": 1600,
+  "h": 1066,
   "pagina": "https://commons.wikimedia.org/wiki/File:An_Arctic_Summer-_Boring_Through_the_Pack_in_Melville_Bay_MET_DT2101.jpg",
   "autor": {
    "pt": "William Bradford",
@@ -347,10 +353,10 @@
    "fr": "Bradford montre une expédition sans drapeau à planter : le but était de regarder. Aujourd’hui, ses toiles et les photographies du voyage sont aussi une trace de la glace du Groenland il y a plus de 150 ans."
   },
   "alt": {
-   "pt": "Navio a vela e a vapor entre placas de gelo e icebergs, sob luz dourada",
-   "en": "Sailing steamer among ice floes and icebergs in golden light",
-   "es": "Barco de vela y vapor entre placas de hielo e icebergs, con luz dorada",
-   "fr": "Navire à voile et à vapeur entre des plaques de glace et des icebergs, dans une lumière dorée"
+   "pt": "Veleiro de três mastros perto de um grande iceberg, com um urso-polar e destroços de madeira no gelo",
+   "en": "Three-masted ship near a large iceberg, with a polar bear and wooden wreckage on the ice",
+   "es": "Velero de tres mástiles cerca de un gran iceberg, con un oso polar y restos de madera en el hielo",
+   "fr": "Trois-mâts près d’un grand iceberg, avec un ours polaire et des débris de bois sur la glace"
   },
   "aviso": "",
   "link": "",
@@ -358,13 +364,14 @@
    "https://www.metmuseum.org/art/collection/search/10207",
    "https://clarkart.edu/microsites/arctic-diary/the-1869-expedition",
    "https://marco.ox.ac.uk/ark:29072/x05m60qs74mr"
-  ]
+  ],
+  "chave": "An_Arctic_Summer-_Boring_Through_the_Pack_in_Melville_Bay_ME-ef07d15d"
  },
  {
   "id": "aurora-church",
   "arquivo": "Frederic Edwin Church - Aurora Borealis - Google Art Project.jpg",
-  "w": 4001,
-  "h": 2692,
+  "w": 1600,
+  "h": 1077,
   "pagina": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Frederic Edwin Church",
@@ -430,13 +437,14 @@
    "https://americanart.si.edu/node/16207",
    "https://eos.org/features/aurora-painting-pays-tribute-to-civil-wars-end",
    "https://www.smithsonianmag.com/smithsonian-institution/crazy-superstitions-and-real-life-science-northern-lights-180972779/"
-  ]
+  ],
+  "chave": "Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project-96baa27b"
  },
  {
   "id": "cotopaxi-church",
   "arquivo": "Cotopaxi church.jpg",
-  "w": 5076,
-  "h": 2874,
+  "w": 1600,
+  "h": 947,
   "pagina": "https://commons.wikimedia.org/wiki/File:Cotopaxi_church.jpg",
   "autor": {
    "pt": "Frederic Edwin Church",
@@ -491,10 +499,10 @@
    "fr": "Church voyagea parce qu’il avait lu un scientifique. Il tente ici de montrer, en une seule vue, les forces qui façonnaient la Terre : feu, eau et roche. C’est la géologie de son temps racontée avec la lumière."
   },
   "alt": {
-   "pt": "Vulcão nevado solta fumaça escura diante do sol, com lago e cachoeira em primeiro plano",
-   "en": "Snowy volcano pours dark smoke across the sun, with a lake and waterfall in the foreground",
-   "es": "Volcán nevado lanza humo oscuro ante el sol, con lago y cascada en primer plano",
-   "fr": "Volcan enneigé crachant une fumée sombre devant le soleil, avec un lac et une cascade au premier plan"
+   "pt": "Vulcão nevado solta fumaça escura, com o sol vermelho sobre um lago e uma cachoeira entre rochas",
+   "en": "Snowy volcano pours out dark smoke, with a red sun over a lake and a waterfall among rocks",
+   "es": "Volcán nevado lanza humo oscuro, con un sol rojo sobre un lago y una cascada entre rocas",
+   "fr": "Volcan enneigé crachant une fumée sombre, soleil rouge au-dessus d’un lac et cascade entre les rochers"
   },
   "aviso": "",
   "link": "",
@@ -502,13 +510,14 @@
    "https://dia.org/collection/cotopaxi/37907",
    "https://dia.org/about/media-room/news/detroit-institute-arts-presents-guests-honor-frederic-churchs-cotopaxi",
    "https://interactive.britishart.yale.edu/critique-of-reason/389/view-of-cotopaxi"
-  ]
+  ],
+  "chave": "Cotopaxi_church-f87506f9"
  },
  {
   "id": "rochosas-bierstadt",
   "arquivo": "Albert Bierstadt - The Rocky Mountains, Lander's Peak.jpg",
-  "w": 3789,
-  "h": 2269,
+  "w": 1600,
+  "h": 958,
   "pagina": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_The_Rocky_Mountains,_Lander's_Peak.jpg",
   "autor": {
    "pt": "Albert Bierstadt",
@@ -574,13 +583,14 @@
    "https://metmuseum.org/toah/works-of-art/07.123",
    "https://customprints.metmuseum.org/detail/488824/bierstadt-the-rocky-mountains-landers-peak",
    "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi:image-5026"
-  ]
+  ],
+  "chave": "Albert_Bierstadt_-_The_Rocky_Mountains__Lander_s_Peak-454bda18"
  },
  {
   "id": "yellowstone-moran",
   "arquivo": "Thomas Moran - Grand Canyon of the Yellowstone - Smithsonian.jpg",
-  "w": 4000,
-  "h": 2287,
+  "w": 1600,
+  "h": 915,
   "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian.jpg",
   "autor": {
    "pt": "Thomas Moran",
@@ -617,10 +627,10 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "As aquarelas que ajudaram a criar um parque",
-   "en": "The watercolours that helped create a park",
-   "es": "Las acuarelas que ayudaron a crear un parque",
-   "fr": "Les aquarelles qui aidèrent à créer un parc"
+   "pt": "O cânion que virou parque",
+   "en": "The canyon that became a park",
+   "es": "El cañón que se volvió parque",
+   "fr": "Le canyon devenu parc"
   },
   "legenda": {
    "pt": "O cânion amarelo do rio Yellowstone, com a cachoeira ao fundo. Thomas Moran foi lá em 1871 com a expedição do geólogo Ferdinand Hayden e trabalhou lado a lado com o fotógrafo William Jackson. Este quadro, de mais de quatro metros de largura, é a segunda versão, feita vinte anos depois. A primeira, de 1872, foi comprada pelo Congresso.",
@@ -646,13 +656,14 @@
    "https://www.nps.gov/museum/exhibits/moran/expedition.html",
    "https://americanart.si.edu/node/4489",
    "https://www.smithsonianmag.com/smithsonian-institution/a-thomas-moran-masterpiece-returns-to-american-art-104035246/"
-  ]
+  ],
+  "chave": "Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian-3cf6678"
  },
  {
   "id": "grand-canyon-holmes",
   "arquivo": "(Composite) Panorama From Point Sublime. （Parts I-III.） W.H. Holmes. Atlas Sheets XV-XVII. Julius Bien & Co. lith. U.S. (IA dr composite-panorama-from-point-sublime-parts-i-iii-wh-holmes-atlas-00094159).jpg",
-  "w": 28070,
-  "h": 5892,
+  "w": 1600,
+  "h": 336,
   "pagina": "https://commons.wikimedia.org/wiki/File:(Composite)_Panorama_From_Point_Sublime._%EF%BC%88Parts_I-III.%EF%BC%89_W.H._Holmes._Atlas_Sheets_XV-XVII._Julius_Bien_%26_Co._lith._U.S._(IA_dr_composite-panorama-from-point-sublime-parts-i-iii-wh-holmes-atlas-00094159).jpg",
   "autor": {
    "pt": "William Henry Holmes",
@@ -719,13 +730,14 @@
    "https://davidrumsey.com/maps146.html",
    "https://blogs.loc.gov/maps/2022/06/a-landmark-atlas-of-the-grand-canyon/",
    "https://www.arizonahighways.com/archive/issues/chapter/Doc.550.Chapter.1"
-  ]
+  ],
+  "chave": "_Composite__Panorama_From_Point_Sublime___Parts_I-III___W_H_-7c6177f1"
  },
  {
   "id": "floresta-bates",
   "arquivo": "Naturalist on the River Amazons figure 4.png",
-  "w": 3909,
-  "h": 2691,
+  "w": 1600,
+  "h": 1102,
   "pagina": "https://commons.wikimedia.org/wiki/File:Naturalist_on_the_River_Amazons_figure_4.png",
   "autor": {
    "pt": "Ilustrador não identificado, do livro de Henry Walter Bates",
@@ -768,10 +780,10 @@
    "fr": "Au cœur de la forêt de Bates"
   },
   "legenda": {
-   "pt": "O interior da floresta amazônica, com troncos altos e cipós, numa gravura do livro de Henry Walter Bates. Ele chegou ao Pará em 1848 com o amigo Alfred Wallace e ficou onze anos coletando insetos. O Museu de História Natural lembra que, sem guias locais, a viagem não teria sido possível.",
-   "en": "The interior of the Amazon forest, with tall trunks and lianas, in an engraving from Henry Walter Bates’s book. He reached Pará in 1848 with his friend Alfred Wallace and stayed eleven years collecting insects. The Natural History Museum notes that, without local guides, the journey would not have been possible.",
-   "es": "El interior de la selva amazónica, con troncos altos y lianas, en un grabado del libro de Henry Walter Bates. Llegó a Pará en 1848 con Alfred Wallace y se quedó once años recolectando insectos. El Museo de Historia Natural recuerda que, sin guías locales, el viaje no habría sido posible.",
-   "fr": "L’intérieur de la forêt amazonienne, avec de hauts troncs et des lianes, dans une gravure du livre de Henry Walter Bates. Il arriva au Pará en 1848 avec son ami Alfred Wallace et resta onze ans à récolter des insectes. Le Muséum d’histoire naturelle de Londres rappelle que, sans guides locaux, le voyage n’aurait pas été possible."
+   "pt": "Dois caçadores quase somem entre as folhas da floresta amazônica, e um deles aponta uma zarabatana para o alto. A gravura é do livro de Henry Walter Bates, que chegou ao Pará em 1848 com o amigo Alfred Wallace e ficou onze anos coletando insetos. Sem guias locais, lembra o Museu de História Natural, a viagem não teria sido possível.",
+   "en": "Two hunters almost vanish among the leaves of the Amazon forest, and one aims a blowpipe upwards. The engraving is from the book by Henry Walter Bates, who reached Pará in 1848 with his friend Alfred Wallace and stayed eleven years collecting insects. Without local guides, the Natural History Museum notes, the journey would not have been possible.",
+   "es": "Dos cazadores casi desaparecen entre las hojas de la selva amazónica, y uno apunta una cerbatana hacia lo alto. El grabado es del libro de Henry Walter Bates, que llegó a Pará en 1848 con Alfred Wallace y se quedó once años recolectando insectos. Sin guías locales, recuerda el Museo de Historia Natural, el viaje no habría sido posible.",
+   "fr": "Deux chasseurs disparaissent presque parmi les feuilles de la forêt amazonienne ; l’un pointe une sarbacane vers le haut. La gravure vient du livre de Henry Walter Bates, arrivé au Pará en 1848 avec Alfred Wallace et resté onze ans à récolter des insectes. Sans guides locaux, rappelle le Muséum de Londres, le voyage aurait été impossible."
   },
   "importa": {
    "pt": "Bates voltou com cerca de 14 mil espécies de insetos, umas 8 mil desconhecidas da ciência europeia. Olhando borboletas nessa floresta, percebeu que uma espécie pode imitar outra para escapar dos predadores, uma prova forte da seleção natural.",
@@ -780,10 +792,10 @@
    "fr": "Bates revint avec environ 14 000 espèces d’insectes, dont quelque 8 000 inconnues de la science européenne. En observant ses papillons, il comprit qu’une espèce peut en imiter une autre pour échapper aux prédateurs, preuve forte de la sélection naturelle."
   },
   "alt": {
-   "pt": "Gravura do interior de uma floresta densa, com troncos altos, cipós e folhas grandes",
-   "en": "Engraving of the interior of a dense forest, with tall trunks, lianas and large leaves",
-   "es": "Grabado del interior de una selva densa, con troncos altos, lianas y hojas grandes",
-   "fr": "Gravure de l’intérieur d’une forêt dense, avec de hauts troncs, des lianes et de grandes feuilles"
+   "pt": "Gravura de uma floresta densa à beira d’água, com cipós e palmeiras e dois caçadores entre as folhas",
+   "en": "Engraving of a dense forest by the water, with lianas and palms and two hunters among the leaves",
+   "es": "Grabado de una selva densa junto al agua, con lianas y palmeras y dos cazadores entre las hojas",
+   "fr": "Gravure d’une forêt dense au bord de l’eau, avec lianes et palmiers et deux chasseurs parmi les feuilles"
   },
   "aviso": "",
   "link": "",
@@ -791,13 +803,14 @@
    "https://nhm.ac.uk/discover/henry-walter-bates-amazon-butterflies.html",
    "https://artsandculture.google.com/story/fwVBWouywPSfIQ",
    "https://en.wikipedia.org/wiki/The_Naturalist_on_the_River_Amazons"
-  ]
+  ],
+  "chave": "Naturalist_on_the_River_Amazons_figure_4-e125494"
  },
  {
   "id": "linha-wallace",
   "arquivo": "Wallace-line1.jpg",
-  "w": 3685,
-  "h": 2318,
+  "w": 1600,
+  "h": 1007,
   "pagina": "https://commons.wikimedia.org/wiki/File:Wallace-line1.jpg",
   "autor": {
    "pt": "Alfred Russel Wallace",
@@ -852,10 +865,10 @@
    "fr": "La ligne Wallace a réuni voyage, animaux et géologie : les espèces de chaque côté ont longtemps vécu séparées et ont des histoires différentes. La carte aida à fonder l’étude des raisons pour lesquelles chaque animal vit là où il vit."
   },
   "alt": {
-   "pt": "Mapa antigo do Sudeste Asiático com uma linha entre as ilhas de Bali e Lombok",
-   "en": "Old map of Southeast Asia with a line between the islands of Bali and Lombok",
-   "es": "Mapa antiguo del Sudeste Asiático con una línea entre las islas de Bali y Lombok",
-   "fr": "Carte ancienne de l’Asie du Sud-Est avec une ligne entre les îles de Bali et Lombok"
+   "pt": "Mapa antigo do Sudeste Asiático e da Austrália, com uma linha vermelha que passa entre Bali e Lombok",
+   "en": "Old map of Southeast Asia and Australia, with a red line passing between Bali and Lombok",
+   "es": "Mapa antiguo del Sudeste Asiático y Australia, con una línea roja que pasa entre Bali y Lombok",
+   "fr": "Carte ancienne de l’Asie du Sud-Est et de l’Australie, avec une ligne rouge entre Bali et Lombok"
   },
   "aviso": "",
   "link": "",
@@ -863,13 +876,14 @@
    "https://darwin-online.org.uk/converted/manuscripts/Wallace_A_R_CUL-DAR133.10.1.html",
    "https://artsandculture.google.com/asset/wallace-line/pQHuY3XRwXTcTQ",
    "https://hist1952.omeka.fas.harvard.edu/items/show/181?page=11"
-  ]
+  ],
+  "chave": "Wallace-line1-d82c8355"
  },
  {
   "id": "pirapitinga-burkhardt",
   "arquivo": "Piaractus brachypomus (Teffe, Brazil, 4 October 1865).jpg",
-  "w": 2400,
-  "h": 2249,
+  "w": 1600,
+  "h": 1499,
   "pagina": "https://commons.wikimedia.org/wiki/File:Piaractus_brachypomus_(Teffe,_Brazil,_4_October_1865).jpg",
   "autor": {
    "pt": "Jacques Burkhardt",
@@ -912,10 +926,10 @@
    "fr": "Le pirapitinga peint à Tefé"
   },
   "legenda": {
-   "pt": "Uma pirapitinga, peixe parente do tambaqui, pintada numa casa simples de Tefé, à beira do Solimões. O suíço Jacques Burkhardt, já doente, era o desenhista da expedição de Louis Agassiz ao Brasil. Havia dias em que pintava até vinte peixes, com pressa, antes que as cores sumissem. A data está anotada: 4 de outubro de 1865.",
-   "en": "A pirapitinga, a relative of the tambaqui fish, painted in a simple house in Tefé, on the banks of the Solimões. The Swiss Jacques Burkhardt, already ill, was the artist of Louis Agassiz’s expedition to Brazil. On some days he painted as many as twenty fish, in haste, before the colours faded. The date is noted: 4 October 1865.",
-   "es": "Una pirapitinga, pez pariente del tambaquí, pintada en una casa sencilla de Tefé, a orillas del Solimões. El suizo Jacques Burkhardt, ya enfermo, era el dibujante de la expedición de Louis Agassiz a Brasil. Algunos días pintaba hasta veinte peces, con prisa, antes de que se fueran los colores. La fecha está anotada: 4 de octubre de 1865.",
-   "fr": "Un pirapitinga, poisson parent du tambaqui, peint dans une maison simple de Tefé, au bord du Solimões. Le Suisse Jacques Burkhardt, déjà malade, était le dessinateur de l’expédition de Louis Agassiz au Brésil. Certains jours, il peignait jusqu’à vingt poissons, en hâte, avant que les couleurs ne s’effacent. La date est notée : 4 octobre 1865."
+   "pt": "Uma pirapitinga jovem, peixe parente do tambaqui, pintada numa casa simples de Tefé, à beira do Solimões. O suíço Jacques Burkhardt, já doente, era o desenhista da expedição de Louis Agassiz ao Brasil. Havia dias em que pintava até vinte peixes, com pressa, antes que as cores sumissem. No papel ele anotou o lugar e o dia: “Taffé 4 Octobre”.",
+   "en": "A young pirapitinga, a relative of the tambaqui fish, painted in a simple house in Tefé, by the Solimões. The Swiss Jacques Burkhardt, already ill, was the artist of Louis Agassiz’s expedition to Brazil. On some days he painted as many as twenty fish, in haste, before the colours faded. He noted place and day: “Taffé 4 Octobre”.",
+   "es": "Una pirapitinga joven, pez pariente del tambaquí, pintada en una casa sencilla de Tefé, a orillas del Solimões. El suizo Jacques Burkhardt, ya enfermo, dibujaba para la expedición de Louis Agassiz a Brasil. Algunos días pintaba hasta veinte peces, con prisa, antes de que se fueran los colores. Anotó el lugar y el día: “Taffé 4 Octobre”.",
+   "fr": "Un jeune pirapitinga, poisson parent du tambaqui, peint dans une maison simple de Tefé, au bord du Solimões. Le Suisse Jacques Burkhardt, déjà malade, dessinait pour l’expédition de Louis Agassiz au Brésil. Certains jours, il peignait jusqu’à vingt poissons, en hâte, avant que les couleurs ne s’effacent. Il nota le lieu et le jour : « Taffé 4 Octobre »."
   },
   "importa": {
    "pt": "A expedição Thayer levou cerca de 80 mil exemplares do Brasil para Harvard, quase todos peixes. No álcool eles perdem a cor. As aquarelas de Burkhardt guardam como eram vivos, e só saíram em livro no Brasil em 2019.",
@@ -924,10 +938,10 @@
    "fr": "L’expédition Thayer emporta quelque 80 000 spécimens du Brésil à Harvard, surtout des poissons. Dans l’alcool, ils perdent leur couleur. Les aquarelles de Burkhardt gardent leur aspect vivant, et ne furent réunies en livre au Brésil qu’en 2019."
   },
   "alt": {
-   "pt": "Aquarela de um peixe alto e arredondado, visto de lado, sobre papel claro com anotações",
-   "en": "Watercolour of a deep, rounded fish seen from the side, on pale paper with notes",
-   "es": "Acuarela de un pez alto y redondeado, visto de lado, sobre papel claro con anotaciones",
-   "fr": "Aquarelle d’un poisson haut et arrondi, vu de profil, sur papier clair annoté"
+   "pt": "Aquarela de um peixe visto de lado, de dorso cinza, ventre amarelo e nadadeiras vermelhas, com anotações à mão",
+   "en": "Watercolour of a fish seen from the side, with grey back, yellow belly and red fins, and handwritten notes",
+   "es": "Acuarela de un pez visto de lado, de lomo gris, vientre amarillo y aletas rojas, con anotaciones a mano",
+   "fr": "Aquarelle d’un poisson de profil, au dos gris, au ventre jaune et aux nageoires rouges, avec des notes manuscrites"
   },
   "aviso": "",
   "link": "",
@@ -935,7 +949,8 @@
    "https://library.harvard.edu/collections/jacques-burkhardt-scientific-drawings",
    "https://revistapesquisa.fapesp.br/en/rescuing-the-watercolors/",
    "https://revistapesquisa.fapesp.br/es/el-rescate-de-las-acuarelas/"
-  ]
+  ],
+  "chave": "Piaractus_brachypomus__Teffe__Brazil__4_October_1865_-cce4a51c"
  },
  {
   "id": "arvore-darwin",
@@ -1007,13 +1022,14 @@
    "https://www.cam.ac.uk/stories/darwins-tree-of-life",
    "https://cam.ac.uk/node/231251",
    "https://www.smithsonianmag.com/smart-news/stolen-charles-darwin-notebooks-returned-after-22-years-180979878/"
-  ]
+  ],
+  "chave": "Darwin_Tree_1837-a225bb7e"
  },
  {
   "id": "gorila-wolf",
   "arquivo": "A large male gorilla. Coloured lithograph by J Wolf. Wellcome V0021468.jpg",
-  "w": 2405,
-  "h": 3117,
+  "w": 1600,
+  "h": 2073,
   "pagina": "https://commons.wikimedia.org/wiki/File:A_large_male_gorilla._Coloured_lithograph_by_J_Wolf._Wellcome_V0021468.jpg",
   "autor": {
    "pt": "Joseph Wolf",
@@ -1068,10 +1084,10 @@
    "fr": "Les récits de voyage peignaient le gorille en bête meurtrière. Wolf le dessina aussi en chef de famille, avec femelle et petit. C’est le début d’un changement : voir le grand singe comme un parent, et non un monstre."
   },
   "alt": {
-   "pt": "Gorila macho adulto de corpo inteiro, em meio a plantas da floresta",
-   "en": "Full-length adult male gorilla among forest plants",
-   "es": "Gorila macho adulto de cuerpo entero, entre plantas de la selva",
-   "fr": "Gorille mâle adulte en pied, parmi des plantes de la forêt"
+   "pt": "Gorila macho de corpo inteiro, de perfil, com a boca aberta e os dentes à mostra, apoiado num tronco",
+   "en": "Full-length male gorilla in profile, mouth open and teeth showing, leaning on a tree trunk",
+   "es": "Gorila macho de cuerpo entero, de perfil, con la boca abierta y los dientes a la vista, apoyado en un tronco",
+   "fr": "Gorille mâle en pied, de profil, gueule ouverte et dents visibles, appuyé sur un tronc"
   },
   "aviso": "",
   "link": "",
@@ -1079,13 +1095,14 @@
    "https://pictures.royalsociety.org/image-rs-11857",
    "https://www.lindahall.org/experience/digital-exhibitions/blade-and-bone/iii-the-tantalizing-gorilla/16-a-gorilla-family-1866/",
    "https://wellcomecollection.org/concepts/hbbpza5t"
-  ]
+  ],
+  "chave": "A_large_male_gorilla__Coloured_lithograph_by_J_Wolf__Wellcom-30918974"
  },
  {
   "id": "kano-barth",
   "arquivo": "Barth 1857 Kano from Mount Dala.jpg",
-  "w": 3239,
-  "h": 2041,
+  "w": 1600,
+  "h": 1008,
   "pagina": "https://commons.wikimedia.org/wiki/File:Barth_1857_Kano_from_Mount_Dala.jpg",
   "autor": {
    "pt": "Heinrich Barth, desenho final de Johann Martin Bernatz",
@@ -1128,10 +1145,10 @@
    "fr": "Kano vue du mont Dala"
   },
   "legenda": {
-   "pt": "A cidade haussa de Kano, com casas de barro, árvores e campos, vista do monte Dala. O alemão Heinrich Barth subiu ali em fevereiro de 1851 e fez um esboço. Falava árabe e viajava como sábio muçulmano. Em Londres, o pintor Johann Bernatz transformou o rascunho na prancha do livro.",
-   "en": "The Hausa city of Kano, with mud houses, trees and fields, seen from Mount Dala. The German Heinrich Barth climbed up there in February 1851 and made a sketch. He spoke Arabic and travelled as a Muslim scholar. The painter Johann Bernatz later turned the draft into the plate for the book published in London.",
-   "es": "La ciudad hausa de Kano, con casas de barro, árboles y campos, vista desde el monte Dala. El alemán Heinrich Barth subió allí en febrero de 1851 e hizo un boceto. Hablaba árabe y viajaba como sabio musulmán. El pintor Johann Bernatz convirtió después el borrador en la lámina del libro publicado en Londres.",
-   "fr": "La ville haoussa de Kano, avec ses maisons de terre, ses arbres et ses champs, vue du mont Dala. L’Allemand Heinrich Barth y monta en février 1851 et fit un croquis. Il parlait arabe et voyageait en savant musulman. Le peintre Johann Bernatz tira ensuite de l’ébauche la planche du livre publié à Londres."
+   "pt": "A cidade haussa de Kano, com casas de barro, camelos e gente junto à água, vista do monte Dala. O alemão Heinrich Barth subiu ali em fevereiro de 1851 e fez um esboço. Falava árabe e viajava como sábio muçulmano. Em Londres, o pintor Johann Bernatz transformou o rascunho na prancha do livro.",
+   "en": "The Hausa city of Kano, with mud houses, camels and people by the water, seen from Mount Dala. The German Heinrich Barth climbed up there in February 1851 and made a sketch. He spoke Arabic and travelled as a Muslim scholar. The painter Johann Bernatz later turned the draft into the plate for the book published in London.",
+   "es": "La ciudad hausa de Kano, con casas de barro, camellos y gente junto al agua, vista desde el monte Dala. El alemán Heinrich Barth subió allí en febrero de 1851 e hizo un boceto. Hablaba árabe y viajaba como sabio musulmán. El pintor Johann Bernatz convirtió después el borrador en la lámina del libro publicado en Londres.",
+   "fr": "La ville haoussa de Kano, avec ses maisons de terre, ses chameaux et des gens au bord de l’eau, vue du mont Dala. L’Allemand Heinrich Barth y monta en février 1851 et fit un croquis. Il parlait arabe et voyageait en savant musulman. Le peintre Johann Bernatz tira ensuite de l’ébauche la planche du livre publié à Londres."
   },
   "importa": {
    "pt": "Muitos europeus imaginavam o interior da África vazio. Barth mostrou cidades grandes, com comércio e história, e perguntou aos moradores pelo passado deles. Quem estuda o norte da Nigéria ainda usa seus cinco volumes.",
@@ -1140,10 +1157,10 @@
    "fr": "Beaucoup d’Européens imaginaient l’intérieur de l’Afrique vide. Barth montra de grandes villes, avec leur commerce et leur histoire, et interrogea les habitants sur leur passé. Ceux qui étudient le nord du Nigeria utilisent encore ses cinq volumes."
   },
   "alt": {
-   "pt": "Vista do alto de uma cidade africana de casas de barro, com árvores espalhadas até o horizonte",
-   "en": "View from above of an African city of mud houses, with trees scattered to the horizon",
-   "es": "Vista desde lo alto de una ciudad africana de casas de barro, con árboles hasta el horizonte",
-   "fr": "Vue d’en haut d’une ville africaine aux maisons de terre, avec des arbres jusqu’à l’horizon"
+   "pt": "Cidade africana de casas de barro até o horizonte, com camelos na rua e pessoas à beira da água",
+   "en": "African city of mud houses stretching to the horizon, with camels on the road and people at the water’s edge",
+   "es": "Ciudad africana de casas de barro hasta el horizonte, con camellos en el camino y gente a la orilla del agua",
+   "fr": "Ville africaine aux maisons de terre jusqu’à l’horizon, avec des chameaux sur la route et des gens au bord de l’eau"
   },
   "aviso": "",
   "link": "",
@@ -1151,13 +1168,14 @@
    "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/barth/barth.html",
    "https://gutenberg.org/cache/epub/76317/pg76317-images.html",
    "https://nigeriareposit.nln.gov.ng/bitstreams/8d9fc4b2-7267-4b81-8418-ec60298851b0/download"
-  ]
+  ],
+  "chave": "Barth_1857_Kano_from_Mount_Dala-374bb337"
  },
  {
   "id": "chegada-timbuktu-barth",
   "arquivo": "TIMBUKTU-EINZUG.jpg",
-  "w": 3594,
-  "h": 2207,
+  "w": 1600,
+  "h": 982,
   "pagina": "https://commons.wikimedia.org/wiki/File:TIMBUKTU-EINZUG.jpg",
   "autor": {
    "pt": "Heinrich Barth, desenho final de Johann Martin Bernatz",
@@ -1212,10 +1230,10 @@
    "fr": "En Europe, Tombouctou était presque une légende d’or. Barth rapporta la ville réelle, avec ses rues, ses savants et ses querelles politiques. Il ne le put qu’avec l’aide de guides et de protecteurs africains tout au long du voyage."
   },
   "alt": {
-   "pt": "Cavaleiros e camelos em terreno arenoso, com uma cidade baixa e torres no horizonte",
-   "en": "Riders and camels on sandy ground, with a low city and towers on the horizon",
-   "es": "Jinetes y camellos en terreno arenoso, con una ciudad baja y torres en el horizonte",
-   "fr": "Cavaliers et chameaux sur un sol sableux, avec une ville basse et des tours à l’horizon"
+   "pt": "Caravana a cavalo, a pé e num camelo segue por terreno arenoso rumo a uma cidade baixa com três torres",
+   "en": "Caravan on horseback, on foot and on a camel crosses sandy ground towards a low city with three towers",
+   "es": "Caravana a caballo, a pie y en un camello avanza por terreno arenoso hacia una ciudad baja con tres torres",
+   "fr": "Caravane à cheval, à pied et à dos de chameau sur un terrain sableux, vers une ville basse aux trois tours"
   },
   "aviso": "",
   "link": "",
@@ -1223,13 +1241,14 @@
    "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/barth/barth.html",
    "https://ugresearchjournals.illinois.edu/index.php/IUJH/article/download/1139/996/3054",
    "https://heinrich-barth.ub.uni-due.de/receive/barth_mods_00000176?lang=en"
-  ]
+  ],
+  "chave": "TIMBUKTU-EINZUG-49ac0d3c"
  },
  {
   "id": "radiolarios-haeckel",
   "arquivo": "Radiolaria (Challenger) Plate 063.jpg",
-  "w": 2560,
-  "h": 3200,
+  "w": 1600,
+  "h": 2000,
   "pagina": "https://commons.wikimedia.org/wiki/File:Radiolaria_(Challenger)_Plate_063.jpg",
   "autor": {
    "pt": "Ernst Haeckel, litografia de Adolf Giltsch",
@@ -1295,13 +1314,14 @@
    "https://19thcenturyscience.org/HMSC/HMSC-Reports/Zool-40/preface.htm",
    "https://www.kahaku.go.jp/research/db/botany/ehrenberg/pdf/35-46.pdf",
    "https://www.gutenberg.org/files/44527/44527-h/44527-h.htm"
-  ]
+  ],
+  "chave": "Radiolaria__Challenger__Plate_063-2c3e0de6"
  },
  {
   "id": "retina-cajal",
   "arquivo": "Line drawing of the retina Wellcome L0040596.jpg",
-  "w": 3256,
-  "h": 2624,
+  "w": 1600,
+  "h": 1289,
   "pagina": "https://commons.wikimedia.org/wiki/File:Line_drawing_of_the_retina_Wellcome_L0040596.jpg",
   "autor": {
    "pt": "Santiago Ramón y Cajal",
@@ -1311,12 +1331,12 @@
   },
   "foto": "",
   "data": {
-   "pt": "fim do século 19",
-   "en": "late 19th century",
-   "es": "finales del siglo XIX",
-   "fr": "fin du XIXe siècle"
+   "pt": "1894",
+   "en": "1894",
+   "es": "1894",
+   "fr": "1894"
   },
-  "ano": 1892,
+  "ano": 1894,
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "europa",
@@ -1344,10 +1364,10 @@
    "fr": "L’explorateur qui entra dans l’œil"
   },
   "legenda": {
-   "pt": "As camadas da retina, a parede do olho que recebe a luz, com as células nervosas uma a uma. O espanhol Santiago Ramón y Cajal tingia fatias finas de tecido com prata, um método do italiano Camillo Golgi, olhava ao microscópio e desenhava à mão. Cada desenho juntava muitas observações numa só figura.",
-   "en": "The layers of the retina, the wall of the eye that receives light, with its nerve cells one by one. The Spaniard Santiago Ramón y Cajal stained thin slices of tissue with silver, a method of the Italian Camillo Golgi, looked through the microscope and drew by hand. Each drawing joined many observations in one figure.",
-   "es": "Las capas de la retina, la pared del ojo que recibe la luz, con las células nerviosas una por una. El español Santiago Ramón y Cajal teñía láminas finas de tejido con plata, un método del italiano Camillo Golgi, miraba al microscopio y dibujaba a mano. Cada dibujo reunía muchas observaciones en una sola figura.",
-   "fr": "Les couches de la rétine, la paroi de l’œil qui reçoit la lumière, avec ses cellules nerveuses une à une. L’Espagnol Santiago Ramón y Cajal colorait de fines tranches de tissu à l’argent, une méthode de l’Italien Camillo Golgi, regardait au microscope et dessinait à la main. Chaque dessin réunissait de nombreuses observations."
+   "pt": "As camadas da retina, a parede do olho que recebe a luz, com as células nervosas uma a uma. O espanhol Santiago Ramón y Cajal tingia fatias finas de tecido com prata, um método do italiano Camillo Golgi, olhava ao microscópio e desenhava à mão. Esta prancha saiu em 1894, na edição alemã de seu estudo.",
+   "en": "The layers of the retina, the wall of the eye that receives light, with its nerve cells one by one. The Spaniard Santiago Ramón y Cajal stained thin slices of tissue with silver, a method of the Italian Camillo Golgi, looked through the microscope and drew by hand. This plate came out in 1894, in a German edition.",
+   "es": "Las capas de la retina, la pared del ojo que recibe la luz, con las células nerviosas una por una. El español Santiago Ramón y Cajal teñía láminas finas de tejido con plata, un método del italiano Camillo Golgi, miraba al microscopio y dibujaba a mano. Esta lámina salió en 1894, en la edición alemana de su estudio.",
+   "fr": "Les couches de la rétine, la paroi de l’œil qui reçoit la lumière, avec ses cellules nerveuses une à une. L’Espagnol Santiago Ramón y Cajal colorait de fines tranches de tissu à l’argent, une méthode de l’Italien Camillo Golgi, regardait au microscope et dessinait à la main. Cette planche parut en 1894, dans l’édition allemande."
   },
   "importa": {
    "pt": "Cajal foi a um território que ninguém tinha mapeado: o sistema nervoso. Descobriu que o cérebro é feito de células separadas que passam sinais numa direção. Dividiu o Nobel de 1906 com Golgi, que não concordava com ele.",
@@ -1356,10 +1376,10 @@
    "fr": "Cajal explora un territoire que personne n’avait cartographié : le système nerveux. Il découvrit que le cerveau est fait de cellules séparées qui transmettent des signaux dans une direction. Il partagea le Nobel de 1906 avec Golgi, son contradicteur."
   },
   "alt": {
-   "pt": "Desenho a traço das camadas da retina, com células nervosas ramificadas",
-   "en": "Line drawing of the layers of the retina with branching nerve cells",
-   "es": "Dibujo de línea de las capas de la retina, con células nerviosas ramificadas",
-   "fr": "Dessin au trait des couches de la rétine, avec des cellules nerveuses ramifiées"
+   "pt": "Prancha em preto e branco com várias figuras das camadas da retina e células nervosas ramificadas",
+   "en": "Black and white plate with several figures of the layers of the retina and branching nerve cells",
+   "es": "Lámina en blanco y negro con varias figuras de las capas de la retina y células nerviosas ramificadas",
+   "fr": "Planche en noir et blanc avec plusieurs figures des couches de la rétine et des cellules nerveuses ramifiées"
   },
   "aviso": "",
   "link": "",
@@ -1367,13 +1387,14 @@
    "https://www.nobelprize.org/prizes/medicine/1906/cajal/article/",
    "https://www.smithsonianmag.com/arts-culture/revel-these-wondrous-drawings-father-neuroscience-180961881/",
    "https://csic.es/en/cajal-legacy"
-  ]
+  ],
+  "chave": "Line_drawing_of_the_retina_Wellcome_L0040596-c91e8d89"
  },
  {
   "id": "saturno-trouvelot",
   "arquivo": "Trouvelot - The planet Saturn - 1874.jpg",
-  "w": 9305,
-  "h": 7280,
+  "w": 1600,
+  "h": 1252,
   "pagina": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_planet_Saturn_-_1874.jpg",
   "autor": {
    "pt": "Étienne Léopold Trouvelot",
@@ -1428,10 +1449,10 @@
    "fr": "Les photos d’alors ne montraient pas encore les détails des planètes. L’œil exercé et la main étaient le meilleur instrument. Les dessins de Trouvelot firent entrer dans les maisons un monde que seuls quelques astronomes connaissaient."
   },
   "alt": {
-   "pt": "Planeta Saturno com anéis largos e inclinados, em tons dourados sobre fundo preto",
-   "en": "The planet Saturn with wide tilted rings, in golden tones on a black ground",
-   "es": "Planeta Saturno con anillos anchos e inclinados, en tonos dorados sobre fondo negro",
-   "fr": "La planète Saturne avec de larges anneaux inclinés, en tons dorés sur fond noir"
+   "pt": "Planeta Saturno com anéis largos e inclinados, em tons de bege e cinza sobre fundo preto",
+   "en": "The planet Saturn with wide tilted rings, in beige and grey on a black background",
+   "es": "Planeta Saturno con anillos anchos e inclinados, en tonos beige y gris sobre fondo negro",
+   "fr": "La planète Saturne aux larges anneaux inclinés, en tons beiges et gris sur fond noir"
   },
   "aviso": "",
   "link": "",
@@ -1439,13 +1460,14 @@
    "https://gutenberg.org/files/68394/old/68394-h/68394-h.htm",
    "https://www.airandspace.si.edu/air-and-space-quarterly/issue-9/etienne-trouvelot-astronomy-art",
    "https://www.huntington.org/trouvelots-astronomical-drawings"
-  ]
+  ],
+  "chave": "Trouvelot_-_The_planet_Saturn_-_1874-27aa5010"
  },
  {
   "id": "manchas-solares-trouvelot",
   "arquivo": "Trouvelot - Group of sun spots - 1875.jpg",
-  "w": 9295,
-  "h": 7253,
+  "w": 1600,
+  "h": 1248,
   "pagina": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Group_of_sun_spots_-_1875.jpg",
   "autor": {
    "pt": "Étienne Léopold Trouvelot",
@@ -1500,10 +1522,10 @@
    "fr": "Le dessin garde une forme qui changerait en quelques jours et ne reviendrait plus. Plus d’un siècle après, la bibliothèque de New York a placé ces planches à côté de photos de la NASA, et la ressemblance surprend encore."
   },
   "alt": {
-   "pt": "Superfície granulada do Sol, amarela, com manchas pretas cercadas de fios claros",
-   "en": "Grainy yellow surface of the Sun with black spots ringed by pale threads",
-   "es": "Superficie granulada del Sol, amarilla, con manchas negras rodeadas de hilos claros",
-   "fr": "Surface granuleuse du Soleil, jaune, avec des taches noires entourées de filaments clairs"
+   "pt": "Superfície granulada do Sol, em bege acinzentado, com manchas pretas cercadas de fios claros",
+   "en": "Grainy surface of the Sun in greyish beige, with black spots ringed by pale threads",
+   "es": "Superficie granulada del Sol, en beige grisáceo, con manchas negras rodeadas de hilos claros",
+   "fr": "Surface granuleuse du Soleil, en beige grisâtre, avec des taches noires entourées de filaments clairs"
   },
   "aviso": "",
   "link": "",
@@ -1512,13 +1534,14 @@
    "https://live-legacy-admin.nypl.org/blog/2016/08/19/1800s-astronomical-drawings",
    "https://publicdomainreview.org/collections/the-trouvelot-astronomical-drawings-1882/",
    "https://www.aps.org/apsnews/2021/03/this-month-in-physics-history"
-  ]
+  ],
+  "chave": "Trouvelot_-_Group_of_sun_spots_-_1875-f3ad0d2f"
  },
  {
   "id": "flor-das-rochosas-walcott",
   "arquivo": "Beargrass (Xerophyllum tenax) by Mary Vaux Walcott-saam1970.355.639.jpg",
-  "w": 2070,
-  "h": 3000,
+  "w": 1600,
+  "h": 2319,
   "pagina": "https://commons.wikimedia.org/wiki/File:Beargrass_(Xerophyllum_tenax)_by_Mary_Vaux_Walcott-saam1970.355.639.jpg",
   "autor": {
    "pt": "Mary Vaux Walcott",
@@ -1528,10 +1551,10 @@
   },
   "foto": "",
   "data": {
-   "pt": "1924",
-   "en": "1924",
-   "es": "1924",
-   "fr": "1924"
+   "pt": "29 de junho de 1924",
+   "en": "29 June 1924",
+   "es": "29 de junio de 1924",
+   "fr": "29 juin 1924"
   },
   "ano": 1924,
   "seculo": "Século 20",
@@ -1542,10 +1565,10 @@
   "artista": "mary-vaux-walcott",
   "povo": "",
   "lugar": {
-   "pt": "Montanhas Rochosas, América do Norte",
-   "en": "Rocky Mountains, North America",
-   "es": "Montañas Rocosas, América del Norte",
-   "fr": "Montagnes Rocheuses, Amérique du Nord"
+   "pt": "Monte Rainier, estado de Washington, Estados Unidos",
+   "en": "Mount Rainier, Washington State, United States",
+   "es": "Monte Rainier, estado de Washington, Estados Unidos",
+   "fr": "Mont Rainier, État de Washington, États-Unis"
   },
   "acervo": {
    "pt": "Smithsonian American Art Museum, Washington",
@@ -1561,10 +1584,10 @@
    "fr": "L’alpiniste qui peignait des fleurs"
   },
   "legenda": {
-   "pt": "Um pé de Xerophyllum tenax, flor branca das montanhas do oeste da América do Norte. Mary Vaux Walcott pintava as plantas no lugar em que cresciam. Desde 1887 ela voltava quase todo verão às Rochosas canadenses, onde escalava, fotografava e media geleiras com os irmãos. Fez centenas de aquarelas como esta.",
-   "en": "A stalk of Xerophyllum tenax, a white flower from the mountains of western North America. Mary Vaux Walcott painted plants where they grew. From 1887 she returned almost every summer to the Canadian Rockies, where she climbed, took photographs and recorded glaciers with her brothers. She made hundreds of watercolours like this one.",
-   "es": "Una vara de Xerophyllum tenax, flor blanca de las montañas del oeste de América del Norte. Mary Vaux Walcott pintaba las plantas donde crecían. Desde 1887 volvía casi cada verano a las Rocosas canadienses, donde escalaba, fotografiaba y registraba glaciares con sus hermanos. Hizo cientos de acuarelas como esta.",
-   "fr": "Une tige de Xerophyllum tenax, fleur blanche des montagnes de l’ouest de l’Amérique du Nord. Mary Vaux Walcott peignait les plantes là où elles poussaient. Dès 1887, elle revint presque chaque été dans les Rocheuses canadiennes, où elle grimpait, photographiait et suivait les glaciers avec ses frères. Elle fit des centaines d’aquarelles comme celle-ci."
+   "pt": "Um pé de Xerophyllum tenax, flor branca das montanhas do oeste da América do Norte. No canto, Mary Vaux Walcott anotou o lugar e o dia: “Reynier Park”, o parque do monte Rainier, 29 de junho de 1924. Desde 1887 ela passava quase todo verão nas montanhas, onde escalava e fotografava, e fez centenas de aquarelas como esta.",
+   "en": "A stalk of Xerophyllum tenax, a white flower from the mountains of western North America. In the corner, Mary Vaux Walcott noted the place and day: “Reynier Park”, the park at Mount Rainier, 29 June 1924. From 1887 she spent almost every summer in the mountains, climbing and taking photographs, and she made hundreds of watercolours like this one.",
+   "es": "Una vara de Xerophyllum tenax, flor blanca de las montañas del oeste de América del Norte. En la esquina, Mary Vaux Walcott anotó el lugar y el día: “Reynier Park”, el parque del monte Rainier, 29 de junio de 1924. Desde 1887 pasaba casi cada verano en la montaña, e hizo cientos de acuarelas como esta.",
+   "fr": "Une tige de Xerophyllum tenax, fleur blanche des montagnes de l’ouest de l’Amérique du Nord. Dans le coin, Mary Vaux Walcott nota le lieu et le jour : « Reynier Park », le parc du mont Rainier, 29 juin 1924. Dès 1887, elle passa presque chaque été en montagne et fit des centaines d’aquarelles comme celle-ci."
   },
   "importa": {
    "pt": "Numa época em que se esperava que mulheres pintassem flores em casa, ela subiu a serra para encontrá-las. Doou as aquarelas ao Smithsonian, e sua família registrou também o movimento das geleiras em desenhos e fotografias.",
@@ -1573,10 +1596,10 @@
    "fr": "À une époque où l’on attendait des femmes qu’elles peignent des fleurs chez elles, elle gravit la montagne pour les trouver. Elle donna ses aquarelles au Smithsonian, et sa famille suivit aussi la marche des glaciers en dessins et photographies."
   },
   "alt": {
-   "pt": "Aquarela de uma haste alta com cacho denso de flores brancas e folhas finas",
-   "en": "Watercolour of a tall stalk with a dense cluster of white flowers and thin leaves",
-   "es": "Acuarela de una vara alta con un racimo denso de flores blancas y hojas finas",
-   "fr": "Aquarelle d’une haute tige avec une grappe dense de fleurs blanches et de fines feuilles"
+   "pt": "Aquarela de duas hastes verdes, uma com um grande cacho de flores claras e outra em botão, entre folhas finas",
+   "en": "Watercolour of two green stalks, one with a large cluster of pale flowers and one in bud, among thin leaves",
+   "es": "Acuarela de dos tallos verdes, uno con un gran racimo de flores claras y otro en capullo, entre hojas finas",
+   "fr": "Aquarelle de deux tiges vertes, l’une à grosse grappe de fleurs claires, l’autre en bouton, parmi de fines feuilles"
   },
   "aviso": "",
   "link": "",
@@ -1584,13 +1607,14 @@
    "https://americanart.si.edu/artwork/beargrass-xerophyllum-tenax-25870",
    "https://americanart.si.edu/node/6016",
    "https://www.si.edu/newsdesk/snapshot/mary-vaux-walcott-natural-artist"
-  ]
+  ],
+  "chave": "Beargrass__Xerophyllum_tenax__by_Mary_Vaux_Walcott-saam1970_-ed30be6b"
  },
  {
   "id": "cratera-nasmyth",
   "arquivo": "Normal lunar crater - J. Nasmyth. LCCN2001700463.jpg",
-  "w": 4521,
-  "h": 3650,
+  "w": 1600,
+  "h": 1292,
   "pagina": "https://commons.wikimedia.org/wiki/File:Normal_lunar_crater_-_J._Nasmyth._LCCN2001700463.jpg",
   "autor": {
    "pt": "James Nasmyth",
@@ -1645,10 +1669,10 @@
    "fr": "Près de cent ans avant Apollo, il donna au public l’impression de survoler la Lune. Il se trompait sur des points importants : il prenait les cratères pour des volcans, et ses modèles rendaient les reliefs plus hauts et plus pointus."
   },
   "alt": {
-   "pt": "Cratera lunar redonda com um pico no centro e sombras fortes, em preto e branco",
-   "en": "Round lunar crater with a central peak and strong shadows, in black and white",
-   "es": "Cráter lunar redondo con un pico en el centro y sombras fuertes, en blanco y negro",
-   "fr": "Cratère lunaire rond avec un pic central et des ombres fortes, en noir et blanc"
+   "pt": "Modelo de cratera lunar redonda com um pico no centro, sombras fortes e céu preto com estrelas",
+   "en": "Model of a round lunar crater with a central peak, strong shadows and a black starry sky",
+   "es": "Modelo de cráter lunar redondo con un pico en el centro, sombras fuertes y cielo negro con estrellas",
+   "fr": "Modèle de cratère lunaire rond avec un pic central, des ombres fortes et un ciel noir étoilé"
   },
   "aviso": "",
   "link": "",
@@ -1656,13 +1680,22 @@
    "https://www.metmuseum.org/art/collection/search/789779",
    "https://collection.sciencemuseum.org.uk/objects/co497446/lunar-craters-drawing",
    "https://www.astronomy.com/science/the-moon-as-it-never-was/"
+  ],
+  "chave": "Normal_lunar_crater_-_J__Nasmyth__LCCN2001700463-dff54d86",
+  "fora": true,
+  "motivo": "O arquivo mostra o livro aberto, com barra de cores e borda de filme Kodak. Volta se for recortado à gravura.",
+  "recorte": [
+   0.213,
+   0.208,
+   0.605,
+   0.541
   ]
  },
  {
   "id": "marte-schiaparelli",
   "arquivo": "Mars Atlas by Giovanni Schiaparelli 1888.jpg",
-  "w": 2000,
-  "h": 1357,
+  "w": 1600,
+  "h": 1086,
   "pagina": "https://commons.wikimedia.org/wiki/File:Mars_Atlas_by_Giovanni_Schiaparelli_1888.jpg",
   "autor": {
    "pt": "Giovanni Schiaparelli",
@@ -1717,10 +1750,10 @@
    "fr": "Les lignes étaient une illusion d’optique, mais bien des gens imaginèrent des Martiens creusant pour trouver de l’eau. L’erreur montre combien il est difficile d’explorer à l’œil un monde si lointain, à la limite de la lentille."
   },
   "alt": {
-   "pt": "Mapa de Marte com manchas escuras ligadas por uma rede de linhas finas",
-   "en": "Map of Mars with dark patches joined by a web of thin lines",
-   "es": "Mapa de Marte con manchas oscuras unidas por una red de líneas finas",
-   "fr": "Carte de Mars avec des taches sombres reliées par un réseau de lignes fines"
+   "pt": "Mapa de Marte em dois círculos, com áreas cinzentas e amarelas cortadas por uma rede de linhas finas",
+   "en": "Map of Mars in two circles, with grey and yellow areas crossed by a network of thin lines",
+   "es": "Mapa de Marte en dos círculos, con zonas grises y amarillas cruzadas por una red de líneas finas",
+   "fr": "Carte de Mars en deux cercles, avec des zones grises et jaunes traversées par un réseau de lignes fines"
   },
   "aviso": "",
   "link": "",
@@ -1729,13 +1762,14 @@
    "https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/life-on-other-worlds/seeing-and-interpreting-martian-oceans-and-canals/",
    "https://arxiv.org/pdf/0811.2700",
    "https://daily.jstor.org/water-on-mars-canals"
-  ]
+  ],
+  "chave": "Mars_Atlas_by_Giovanni_Schiaparelli_1888-83de215d"
  },
  {
   "id": "londres-trem-dore",
   "arquivo": "YCBA London a Pilgrimage 06.jpg",
-  "w": 6165,
-  "h": 5044,
+  "w": 1600,
+  "h": 1309,
   "pagina": "https://commons.wikimedia.org/wiki/File:YCBA_London_a_Pilgrimage_06.jpg",
   "autor": {
    "pt": "Gustave Doré, gravura de Adolphe François Pannemaker",
@@ -1790,23 +1824,30 @@
    "fr": "Explorer, c’est aussi entrer dans les quartiers de son temps que les guides laissent de côté. Doré et Jerrold appelèrent leur livre un pèlerinage et y réunirent la fête des riches et la vie des pauvres."
   },
   "alt": {
-   "pt": "Casas geminadas em curva com quintais e roupas no varal, vistas sob os arcos de um viaduto de trem",
-   "en": "Curving terraced houses with back yards and washing lines, seen beneath the arches of a railway viaduct",
-   "es": "Casas adosadas en curva con patios y ropa tendida, vistas bajo los arcos de un viaducto",
-   "fr": "Maisons mitoyennes en courbe avec cours et linge étendu, vues sous les arches d’un viaduc"
+   "pt": "Fileiras de casas iguais com quintais apertados e gente, vistas por baixo de um arco, com um trem ao fundo",
+   "en": "Rows of identical houses with cramped, crowded back yards, seen beneath an arch, with a train in the distance",
+   "es": "Hileras de casas iguales con patios estrechos y gente, vistas bajo un arco, con un tren al fondo",
+   "fr": "Rangées de maisons identiques aux cours étroites et peuplées, vues sous une arche, avec un train au loin"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.londonmuseum.org.uk/collections/london-stories/gustave-dores-london-pilgrimage/",
    "https://collection.sciencemuseumgroup.org.uk/objects/co8014229/over-london-by-rail-engraving-london-england-1872-print"
+  ],
+  "chave": "YCBA_London_a_Pilgrimage_06-c916e07",
+  "recorte": [
+   0.206,
+   0.137,
+   0.591,
+   0.583
   ]
  },
  {
   "id": "nora-dore",
   "arquivo": "La noria (19749434148).jpg",
-  "w": 2706,
-  "h": 1824,
+  "w": 1600,
+  "h": 1078,
   "pagina": "https://commons.wikimedia.org/wiki/File:La_noria_(19749434148).jpg",
   "autor": {
    "pt": "Gustave Doré",
@@ -1861,10 +1902,10 @@
    "fr": "Doré voulait illustrer Don Quichotte et tenait à connaître d’abord le pays du héros. Il partit, regarda et dessina le travail quotidien. Ainsi fait le bon voyageur : fouler un lieu avant de le raconter."
   },
   "alt": {
-   "pt": "Gravura de uma roda de tirar água no campo espanhol",
-   "en": "Engraving of a water-raising wheel in the Spanish countryside",
-   "es": "Grabado de una rueda para sacar agua en el campo español",
-   "fr": "Gravure d’une roue à eau dans la campagne espagnole"
+   "pt": "Gravura de uma roda de tirar água movida por um burro, com uma família camponesa e crianças em volta",
+   "en": "Engraving of a water-lifting wheel turned by a donkey, with a peasant family and children around it",
+   "es": "Grabado de una noria movida por un burro, con una familia campesina y niños alrededor",
+   "fr": "Gravure d’une noria actionnée par un âne, avec une famille paysanne et des enfants autour"
   },
   "aviso": "",
   "link": "",
@@ -1872,13 +1913,16 @@
    "https://dialnet.unirioja.es/descarga/articulo/7591333.pdf",
    "https://carmenthyssenmalaga.org/uploads/publicacion-pdf/folleto_dore_1.pdf",
    "https://www.meer.com/es/76050-el-recorrido-por-espana-del-baron-davillier-y-gustave-dore"
-  ]
+  ],
+  "chave": "La_noria__19749434148_-8b411e1d",
+  "fora": true,
+  "motivo": "Menino nu de costas em primeiro plano; as regras vetam nudez de criança."
  },
  {
   "id": "ictiossauro-riou",
   "arquivo": "Ichthyosaur and Plesiosaur 1863.jpg",
-  "w": 1640,
-  "h": 1040,
+  "w": 1600,
+  "h": 1015,
   "pagina": "https://commons.wikimedia.org/wiki/File:Ichthyosaur_and_Plesiosaur_1863.jpg",
   "autor": {
    "pt": "Édouard Riou, gravura de Laurent Hotelin e Alexandre Hurel",
@@ -1933,10 +1977,10 @@
    "fr": "L’année suivante, Jules Verne mit un combat semblable dans Voyage au centre de la Terre. Des falaises où Mary Anning trouvait des fossiles jusqu’au roman, on voit une découverte devenir aventure pour bien des lecteurs."
   },
   "alt": {
-   "pt": "Dois répteis marinhos gigantes, um de focinho longo e outro de pescoço comprido, no mar agitado",
-   "en": "Two giant marine reptiles, one long-snouted and one long-necked, in a rough sea",
-   "es": "Dos reptiles marinos gigantes, uno de hocico largo y otro de cuello largo, en el mar agitado",
-   "fr": "Deux reptiles marins géants, l’un au long museau, l’autre au long cou, dans une mer agitée"
+   "pt": "Dois répteis marinhos se encaram no mar agitado, um de focinho longo que solta jatos de água e outro de pescoço comprido",
+   "en": "Two marine reptiles face each other in rough sea, one long-snouted and spouting water, the other long-necked",
+   "es": "Dos reptiles marinos se miran en un mar agitado, uno de hocico largo que lanza chorros de agua y otro de cuello largo",
+   "fr": "Deux reptiles marins face à face dans une mer agitée, l’un au long museau crachant de l’eau, l’autre au long cou"
   },
   "aviso": "",
   "link": "",
@@ -1945,7 +1989,8 @@
    "https://ocean.si.edu/node/107803",
    "https://library.si.edu/exhibition/fantastic-worlds/underworlds",
    "https://www.ibiblio.org/julesverne/articles/nothing.pdf"
-  ]
+  ],
+  "chave": "Ichthyosaur_and_Plesiosaur_1863-2ab485ea"
  },
  {
   "id": "lula-nautilus-neuville",
@@ -2006,10 +2051,10 @@
    "fr": "Les marins parlaient de la bête depuis des siècles et peu les croyaient. La rencontre de l’Alecton fit passer l’histoire du port au livre. La vitre du Nautilus ouvrit au lecteur une mer encore presque inconnue."
   },
   "alt": {
-   "pt": "Três homens de costas diante de uma grande janela redonda, com uma lula gigante do lado de fora",
-   "en": "Three men seen from behind at a large round window, with a giant squid outside",
-   "es": "Tres hombres de espaldas ante una gran ventana redonda, con un calamar gigante afuera",
-   "fr": "Trois hommes de dos devant une grande vitre ronde, un calmar géant au-dehors"
+   "pt": "Um homem em pé, de braços cruzados, e dois ao lado olham uma lula gigante por uma grande janela redonda",
+   "en": "A man standing with folded arms and two others beside him watch a giant squid through a large round window",
+   "es": "Un hombre de pie, con los brazos cruzados, y dos a su lado miran un calamar gigante por una gran ventana redonda",
+   "fr": "Un homme debout, bras croisés, et deux autres à côté regardent un calmar géant par une grande vitre ronde"
   },
   "aviso": "",
   "link": "",
@@ -2017,13 +2062,14 @@
    "https://www.lindahall.org/about/news/scientist-of-the-day/alphonse-de-neuville/",
    "https://www.marinersmuseum.org/?p=10769",
    "https://www.oldbookillustrations.com/illustrations/squid-colossal/"
-  ]
+  ],
+  "chave": "20000_squid_Nautilus_viewbay-496c14bb"
  },
  {
   "id": "lago-ngami-ryder",
   "arquivo": "Lake Ngami; Africans and European explorers on its bank. Etc Wellcome V0018832.jpg",
-  "w": 3719,
-  "h": 2344,
+  "w": 1600,
+  "h": 1008,
   "pagina": "https://commons.wikimedia.org/wiki/File:Lake_Ngami;_Africans_and_European_explorers_on_its_bank._Etc_Wellcome_V0018832.jpg",
   "autor": {
    "pt": "Alfred Ryder, gravura de Josiah Wood Whymper",
@@ -2078,10 +2124,10 @@
    "fr": "La gravure unit deux vérités qui ne se croisèrent pas : le paysage de Ryder et la famille, ajoutée à Londres pour le livre. Des enfants aussi traversèrent le Kalahari, et y tombèrent malades de fièvre."
   },
   "alt": {
-   "pt": "Lago largo com árvores na margem, onde estão uma família europeia e moradores africanos",
-   "en": "Wide lake with trees on the shore, where a European family and African residents stand",
-   "es": "Lago ancho con árboles en la orilla, donde hay una familia europea y habitantes africanos",
-   "fr": "Large lac bordé d’arbres, avec une famille européenne et des habitants africains sur la rive"
+   "pt": "Família europeia e homens africanos na margem de um lago, com carroça de bois, fogueira e canoas",
+   "en": "European family and African men on a lake shore, with an ox wagon, a fire and canoes",
+   "es": "Familia europea y hombres africanos a la orilla de un lago, con carreta de bueyes, fogata y canoas",
+   "fr": "Famille européenne et hommes africains au bord d’un lac, avec un chariot à bœufs, un feu et des pirogues"
   },
   "aviso": {
    "pt": "A legenda da época diz que o lago foi “descoberto”. Os povos da região já viviam ali.",
@@ -2095,13 +2141,14 @@
    "https://electricscotland.com/history/africa/chap4.htm",
    "https://sahris.org.za/node/355310/objectpdf",
    "https://en.wikipedia.org/wiki/Lake_Ngami"
-  ]
+  ],
+  "chave": "Lake_Ngami__Africans_and_European_explorers_on_its_bank__Etc-1bebe3f"
  },
  {
   "id": "beduinos-sargent",
   "arquivo": "Sargent - Study of Two Bedouins, 1905-6, 1996.447.jpg",
-  "w": 3000,
-  "h": 2493,
+  "w": 1600,
+  "h": 1330,
   "pagina": "https://commons.wikimedia.org/wiki/File:Sargent_-_Study_of_Two_Bedouins,_1905-6,_1996.447.jpg",
   "autor": {
    "pt": "John Singer Sargent",
@@ -2144,22 +2191,22 @@
    "fr": "Deux Bédouins et un voyage pour un mural"
   },
   "legenda": {
-   "pt": "Estudo a óleo de dois beduínos, pintado com pressa e poucas pinceladas. John Singer Sargent, conhecido pelos retratos de gente rica, viajou pela Síria e pela Palestina entre 1905 e 1906. Foi pesquisar para os murais sobre a história das religiões que fazia para a Biblioteca Pública de Boston. A ficha do museu não traz os nomes dos dois homens.",
-   "en": "An oil study of two Bedouins, painted quickly with few strokes. John Singer Sargent, known for portraits of the wealthy, travelled through Syria and Palestine in 1905 and 1906. He went to do research for the murals on the history of religion he was making for the Boston Public Library. The museum record does not name the two men.",
+   "pt": "Estudo a óleo de dois beduínos, pintado com pressa e poucas pinceladas. John Singer Sargent, conhecido pelos retratos de gente rica, viajou pela Síria e pela Palestina entre 1905 e 1906. Foi pesquisar para os murais sobre a história das religiões que fazia para a Biblioteca Pública de Boston. A ficha do museu não traz os nomes das duas pessoas.",
+   "en": "An oil study of two Bedouins, painted quickly with few strokes. John Singer Sargent, known for portraits of the wealthy, travelled through Syria and Palestine in 1905 and 1906. He went to do research for the murals on the history of religion he was making for the Boston Public Library. The museum record does not name the two people.",
    "es": "Estudio al óleo de dos beduinos, pintado deprisa y con pocas pinceladas. John Singer Sargent, conocido por sus retratos de gente rica, viajó por Siria y Palestina entre 1905 y 1906. Fue a investigar para los murales sobre la historia de las religiones que hacía para la Biblioteca Pública de Boston. El museo no da sus nombres.",
    "fr": "Étude à l’huile de deux Bédouins, peinte vite, en peu de touches. John Singer Sargent, connu pour ses portraits de gens riches, voyagea en Syrie et en Palestine en 1905 et 1906. Il préparait les peintures murales sur l’histoire des religions de la bibliothèque publique de Boston. Le musée ne donne pas leurs noms."
   },
   "importa": {
-   "pt": "Sargent podia ter copiado roupas de estúdio. Preferiu ir ver quem vivia no deserto, com seus panos, seu jeito e sua luz. Fora da encomenda, sobraram estudos em que os beduínos são gente, com rosto próprio.",
-   "en": "Sargent could have copied studio costumes. He chose to go and see the people of the desert, with their cloth, their bearing and their light. Beyond the commission, studies remain in which Bedouins are people, each with a face.",
-   "es": "Sargent podía haber copiado ropa de estudio. Prefirió ir a ver a quienes vivían en el desierto, con sus telas, su porte y su luz. Más allá del encargo, quedaron estudios donde los beduinos son personas, con rostro propio.",
-   "fr": "Sargent aurait pu copier des costumes d’atelier. Il préféra aller voir ceux qui vivaient au désert, avec leurs étoffes, leur port et leur lumière. Au-delà de la commande restent des études où les Bédouins sont des personnes."
+   "pt": "Sargent podia ter copiado roupas de estúdio. Preferiu ir ver quem vivia no deserto, com seus panos, seu jeito e sua luz. Os rostos ficaram em branco: aqui ele estudava o caimento do tecido e o porte de cada um.",
+   "en": "Sargent could have copied studio costumes. He chose to go and see the people of the desert, with their cloth, their bearing and their light. The faces were left blank: here he was studying how fabric falls.",
+   "es": "Sargent podía haber copiado ropa de estudio. Prefirió ir a ver a quienes vivían en el desierto, con sus telas, su porte y su luz. Los rostros quedaron sin pintar: aquí estudiaba la caída de la tela y la postura.",
+   "fr": "Sargent aurait pu copier des costumes d’atelier. Il préféra aller voir ceux qui vivaient au désert, avec leurs étoffes et leur lumière. Les visages sont restés vides : il étudiait ici le tombé du tissu et le port de chacun."
   },
   "alt": {
-   "pt": "Dois homens beduínos com lenços na cabeça, em pinceladas largas",
-   "en": "Two Bedouin men in headscarves, painted in broad strokes",
-   "es": "Dos hombres beduinos con pañuelos en la cabeza, en pinceladas anchas",
-   "fr": "Deux hommes bédouins coiffés de foulards, en larges touches"
+   "pt": "Duas pessoas em pé, uma de manto branco e outra de manto azul-escuro e lenço, com os rostos sem detalhe",
+   "en": "Two standing figures, one in a white cloak and one in a dark blue cloak and headscarf, their faces without detail",
+   "es": "Dos personas de pie, una con manto blanco y otra con manto azul oscuro y pañuelo, con los rostros sin detalle",
+   "fr": "Deux personnes debout, l’une en manteau blanc, l’autre en manteau bleu sombre et foulard, visages sans détail"
   },
   "aviso": "",
   "link": "",
@@ -2168,13 +2215,14 @@
    "https://www.metmuseum.org/art/collection/search/12443",
    "https://metmuseum.org/en/art/collection/search/12122",
    "https://brooklynmuseum.org/objects/20367"
-  ]
+  ],
+  "chave": "Sargent_-_Study_of_Two_Bedouins__1905-6__1996_447-ec758453"
  },
  {
   "id": "corrente-do-golfo-homer",
   "arquivo": "Winslow Homer - The Gulf Stream - Metropolitan Museum of Art.jpg",
-  "w": 5886,
-  "h": 3540,
+  "w": 1600,
+  "h": 962,
   "pagina": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
   "autor": {
    "pt": "Winslow Homer",
@@ -2229,10 +2277,10 @@
    "fr": "Le courant qui pousse les navires reliait aussi le sucre des Caraïbes à la traite des esclaves. Homer mit tout cela dans la même eau et plaça au centre un marin noir qui ne cède pas à la peur."
   },
   "alt": {
-   "pt": "Homem negro deitado num pequeno barco sem mastro, cercado de tubarões em mar agitado",
-   "en": "Black man lying on a small dismasted boat, surrounded by sharks in a rough sea",
-   "es": "Hombre negro recostado en un pequeño barco sin mástil, rodeado de tiburones en mar agitado",
-   "fr": "Homme noir allongé sur un petit bateau démâté, entouré de requins dans une mer agitée"
+   "pt": "Homem negro recostado num pequeno barco de mastro quebrado, cercado de tubarões, com uma tromba-d’água ao longe",
+   "en": "Black man reclining in a small boat with a broken mast, surrounded by sharks, with a waterspout in the distance",
+   "es": "Hombre negro recostado en un pequeño barco de mástil roto, rodeado de tiburones, con una tromba marina a lo lejos",
+   "fr": "Homme noir allongé dans un petit bateau au mât brisé, entouré de requins, avec une trombe marine au loin"
   },
   "aviso": "",
   "link": "",
@@ -2240,13 +2288,14 @@
    "https://www.metmuseum.org/art/collection/search/11122",
    "https://metmuseum.org/toah/works-of-art/06.1234",
    "https://www.metmuseum.org/exhibitions/winslow-homer/visiting-guide"
-  ]
+  ],
+  "chave": "Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art-b6f6d979"
  },
  {
   "id": "aviso-de-nevoeiro-homer",
   "arquivo": "Winslow Homer - The Fog Warning - Google Art Project.jpg",
-  "w": 5675,
-  "h": 3550,
+  "w": 1600,
+  "h": 1001,
   "pagina": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Winslow Homer",
@@ -2312,13 +2361,14 @@
    "https://collections.mfa.org/objects/31042",
    "https://www.mfa.org/node/65066",
    "https://artsandculture.google.com/asset/GAEcgEvHorgctQ"
-  ]
+  ],
+  "chave": "Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project-723b5f85"
  },
  {
   "id": "komagatake-yoshida",
   "arquivo": "Yoshida Komagatake.jpg",
-  "w": 2912,
-  "h": 1883,
+  "w": 1600,
+  "h": 1035,
   "pagina": "https://commons.wikimedia.org/wiki/File:Yoshida_Komagatake.jpg",
   "autor": {
    "pt": "Hiroshi Yoshida",
@@ -2361,10 +2411,10 @@
    "fr": "La mer de nuages vue du Komagatake"
   },
   "legenda": {
-   "pt": "Do alto do Komagatake, as nuvens cobrem os vales e só as montanhas aparecem. Hiroshi Yoshida fez a xilogravura em 1928, aos 52 anos, para uma série de seis vistas dos Alpes do Sul do Japão. Era pintor e montanhista: subia aos Alpes japoneses no verão e gravava ao voltar para casa.",
-   "en": "From the top of Komagatake, clouds fill the valleys and only the mountains show. Hiroshi Yoshida made the woodblock print in 1928, aged 52, for a series of six views of Japan’s Southern Alps. He was a painter and a mountaineer: he climbed in the Japanese Alps in summer and made his prints back home.",
-   "es": "Desde lo alto del Komagatake, las nubes cubren los valles y solo asoman las montañas. Hiroshi Yoshida hizo la xilografía en 1928, a los 52 años, para una serie de seis vistas de los Alpes del Sur de Japón. Era pintor y montañista: subía en verano y grababa al volver a casa.",
-   "fr": "Du sommet du Komagatake, les nuages couvrent les vallées et seules les montagnes dépassent. Hiroshi Yoshida fit cette estampe en 1928, à 52 ans, pour une série de six vues des Alpes du Sud japonaises. Peintre et alpiniste, il grimpait l’été et gravait une fois rentré chez lui."
+   "pt": "Do cume pedregoso do Komagatake, com sua casinha de madeira, vê-se um mar de nuvens e, ao longe, o monte Fuji. Hiroshi Yoshida fez a xilogravura em 1928, aos 52 anos, para uma série de seis vistas dos Alpes do Sul do Japão. Era pintor e montanhista: subia no verão e gravava ao voltar para casa.",
+   "en": "From the stony summit of Komagatake, with its small wooden hut, a sea of clouds stretches out to Mount Fuji in the distance. Hiroshi Yoshida made the woodblock print in 1928, aged 52, for a series of six views of Japan’s Southern Alps. He was a painter and a mountaineer: he climbed in summer and made his prints back home.",
+   "es": "Desde la cumbre pedregosa del Komagatake, con su casita, se ve un mar de nubes y, a lo lejos, el monte Fuji. Hiroshi Yoshida hizo la xilografía en 1928, a los 52 años, para una serie de seis vistas de los Alpes del Sur de Japón. Era pintor y montañista: subía en verano y grababa al volver a casa.",
+   "fr": "Du sommet pierreux du Komagatake, avec sa maisonnette de bois, on voit une mer de nuages et, au loin, le mont Fuji. Hiroshi Yoshida fit cette estampe en 1928, à 52 ans, pour une série de six vues des Alpes du Sud japonaises. Peintre et alpiniste, il grimpait l’été et gravait une fois rentré chez lui."
   },
   "importa": {
    "pt": "Esta é uma vista de quem subiu. Yoshida dizia que as montanhas ficavam mais belas quanto mais ele as conhecia, e pôs na madeira o que só se aprende lá em cima: como a nuvem se mexe.",
@@ -2373,10 +2423,10 @@
    "fr": "C’est la vue de quelqu’un qui est monté. Yoshida disait que les montagnes devenaient plus belles à mesure qu’il les connaissait, et il grava ce qui s’apprend là-haut : comment bouge un nuage."
   },
   "alt": {
-   "pt": "Xilogravura de picos de montanha acima de um mar de nuvens",
-   "en": "Woodblock print of mountain peaks above a sea of clouds",
-   "es": "Xilografía de picos de montaña sobre un mar de nubes",
-   "fr": "Estampe de sommets au-dessus d’une mer de nuages"
+   "pt": "Xilogravura de um cume de pedras com uma casinha, diante de um mar de nuvens com o monte Fuji ao fundo",
+   "en": "Woodblock print of a stony summit with a small hut, before a sea of clouds with Mount Fuji beyond",
+   "es": "Xilografía de una cumbre de piedras con una casita, ante un mar de nubes con el monte Fuji al fondo",
+   "fr": "Estampe d’un sommet pierreux avec une maisonnette, devant une mer de nuages et le mont Fuji au loin"
   },
   "aviso": "",
   "link": "",
@@ -2384,19 +2434,20 @@
    "https://www.fujibi.or.jp/en/collection/artwork/06846/",
    "https://ukiyo-e.org/image/mfa/sc206952",
    "https://www.Wikipedia.com/wiki/Yoshida_Hiroshi"
-  ]
+  ],
+  "chave": "Yoshida_Komagatake-3c360ebd"
  },
  {
   "id": "ripon-speke",
   "arquivo": "Speke and Grant at Ripon Falls, from 1892 book The Story of Africa and its Explorers.jpg",
-  "w": 1944,
-  "h": 2871,
+  "w": 1600,
+  "h": 2363,
   "pagina": "https://commons.wikimedia.org/wiki/File:Speke_and_Grant_at_Ripon_Falls,_from_1892_book_The_Story_of_Africa_and_its_Explorers.jpg",
   "autor": {
-   "pt": "Ilustrador não identificado",
-   "en": "Unidentified illustrator",
-   "es": "Ilustrador no identificado",
-   "fr": "Illustrateur non identifié"
+   "pt": "Robert Atkinson (assinatura na gravura)",
+   "en": "Robert Atkinson (signed on the print)",
+   "es": "Robert Atkinson (firma en el grabado)",
+   "fr": "Robert Atkinson (signature sur la gravure)"
   },
   "foto": "",
   "data": {
@@ -2411,7 +2462,7 @@
   "regiao": "africa",
   "tema": "lugares",
   "tecnica": "gravura",
-  "artista": "anonimo",
+  "artista": "robert-atkinson",
   "povo": "",
   "lugar": {
    "pt": "Quedas Ripon, lago Vitória, Uganda",
@@ -2445,10 +2496,10 @@
    "fr": "Trente ans plus tard, l’illustrateur réunit les amis dans un moment qu’un seul vécut. Méfions-nous des scènes parfaites de découverte, et pensons aux porteurs et guides africains qui rendirent le voyage possible."
   },
   "alt": {
-   "pt": "Gravura de dois exploradores diante de uma queda-d’água larga",
-   "en": "Engraving of two explorers before a wide waterfall",
-   "es": "Grabado de dos exploradores ante una catarata ancha",
-   "fr": "Gravure de deux explorateurs devant une large chute d’eau"
+   "pt": "Dois exploradores de costas, um sentado e outro com luneta, entre homens africanos, diante de uma queda-d’água larga",
+   "en": "Two explorers seen from behind, one seated and one with a telescope, among African men before a wide waterfall",
+   "es": "Dos exploradores de espaldas, uno sentado y otro con catalejo, entre hombres africanos, ante una catarata ancha",
+   "fr": "Deux explorateurs de dos, l’un assis, l’autre à la longue-vue, parmi des hommes africains devant une large chute d’eau"
   },
   "aviso": {
    "pt": "Cena imaginada. Grant não estava ali naquele dia.",
@@ -2461,13 +2512,14 @@
    "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/speke/speke.html",
    "https://www.lindahall.org/about/news/scientist-of-the-day/james-augustus-grant/",
    "https://en.wikipedia.org/wiki/James_Augustus_Grant"
-  ]
+  ],
+  "chave": "Speke_and_Grant_at_Ripon_Falls__from_1892_book_The_Story_of_-5ff190e"
  },
  {
   "id": "chuva-edo-hiroshige",
   "arquivo": "Hiroshige, Sudden shower over Shin-Ōhashi bridge and Atake, 1857.jpg",
-  "w": 5357,
-  "h": 8117,
+  "w": 1600,
+  "h": 2424,
   "pagina": "https://commons.wikimedia.org/wiki/File:Hiroshige,_Sudden_shower_over_Shin-%C5%8Chashi_bridge_and_Atake,_1857.jpg",
   "autor": {
    "pt": "Utagawa Hiroshige",
@@ -2522,10 +2574,10 @@
    "fr": "Deux ans plus tôt, un séisme et le feu avaient ravagé Edo, et le pont venait d’être refait. La série est une promenade dans une ville qui se relève, racontée par le temps qu’il fait et les passants."
   },
   "alt": {
-   "pt": "Pessoas com guarda-chuvas e chapéus atravessam uma ponte de madeira sob chuva forte, com um barqueiro no rio",
-   "en": "People with umbrellas and hats cross a wooden bridge in heavy rain, with a raftsman on the river",
-   "es": "Personas con paraguas y sombreros cruzan un puente de madera bajo lluvia fuerte, con un balsero en el río",
-   "fr": "Des gens avec parapluies et chapeaux traversent un pont de bois sous une forte pluie, un batelier sur la rivière"
+   "pt": "Pessoas com guarda-chuvas e chapéus atravessam uma ponte de madeira sob chuva forte, com um homem numa jangada no rio",
+   "en": "People with umbrellas and hats cross a wooden bridge in heavy rain, with a man on a raft in the river",
+   "es": "Personas con paraguas y sombreros cruzan un puente de madera bajo lluvia fuerte, con un hombre en una balsa en el río",
+   "fr": "Des passants avec parapluies et chapeaux traversent un pont de bois sous une forte pluie, un homme sur un radeau dans le fleuve"
   },
   "aviso": "",
   "link": "",
@@ -2533,13 +2585,14 @@
    "https://www.clevelandart.org/print/art/1921.318",
    "https://www.slam.org/collection/objects/1446/",
    "https://www.brooklynmuseum.org/opencollection/objects/121666"
-  ]
+  ],
+  "chave": "Hiroshige__Sudden_shower_over_Shin-_hashi_bridge_and_Atake__-d125de8e"
  },
  {
   "id": "canoa-stanley",
   "arquivo": "Through the dark continent - or, The sources of the Nile around the great lakes of equatorial Africa and down the Livingstone River to the Atlantic Ocean (1899) (14781910631).jpg",
-  "w": 1888,
-  "h": 1376,
+  "w": 1600,
+  "h": 1166,
   "pagina": "https://commons.wikimedia.org/wiki/File:Through_the_dark_continent_-_or,_The_sources_of_the_Nile_around_the_great_lakes_of_equatorial_Africa_and_down_the_Livingstone_River_to_the_Atlantic_Ocean_(1899)_(14781910631).jpg",
   "autor": {
    "pt": "Ilustrador não identificado, do livro de Henry M. Stanley",
@@ -2558,7 +2611,7 @@
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "africa",
-  "tema": "navios",
+  "tema": "lugares",
   "tecnica": "gravura",
   "artista": "anonimo",
   "povo": "",
@@ -2576,28 +2629,28 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "A canoa que cinquenta homens não seguraram",
-   "en": "The canoe fifty men could not hold",
-   "es": "La canoa que cincuenta hombres no pudieron sujetar",
-   "fr": "La pirogue que cinquante hommes ne purent retenir"
+   "pt": "Diante das quedas Livingstone",
+   "en": "Facing the Livingstone Falls",
+   "es": "Ante las cataratas Livingstone",
+   "fr": "Face aux chutes Livingstone"
   },
   "legenda": {
-   "pt": "A melhor canoa da expedição de Henry Stanley nas corredeiras do Congo. Tinha uns 23 metros e se chamava London Town, comandada por Manwa Sera. Em 25 de março de 1877, a correnteza a arrancou das mãos de cinquenta homens. Dias depois, o jovem Kalulu e os companheiros morreram em outra canoa.",
-   "en": "The best canoe of Henry Stanley’s expedition in the rapids of the Congo. It was some 23 metres long and was called London Town, under the command of Manwa Sera. On 25 March 1877 the current tore it from the hands of fifty men. Days later, young Kalulu and his companions died in another canoe.",
-   "es": "La mejor canoa de la expedición de Henry Stanley en los rápidos del Congo. Medía unos 23 metros y se llamaba London Town, al mando de Manwa Sera. El 25 de marzo de 1877, la corriente la arrancó de las manos de cincuenta hombres. Días después, el joven Kalulu y sus compañeros murieron en otra canoa.",
-   "fr": "La meilleure pirogue de l’expédition de Henry Stanley dans les rapides du Congo. Longue d’environ 23 mètres, elle s’appelait London Town, sous les ordres de Manwa Sera. Le 25 mars 1877, le courant l’arracha des mains de cinquante hommes. Quelques jours plus tard, le jeune Kalulu et ses compagnons périrent dans une autre pirogue."
+   "pt": "Ondas altas, pedras enormes e duas pessoas pequenas na margem. É o braço direito da primeira catarata das quedas Livingstone, no rio Congo, numa gravura do livro de Henry Stanley. Foi nessa descida, em 25 de março de 1877, que a correnteza arrancou a canoa London Town, de uns 23 metros, das mãos de cinquenta homens.",
+   "en": "High waves, huge rocks and two small figures on the bank. This is the right branch of the first cataract of the Livingstone Falls, on the Congo River, in an engraving from Henry Stanley’s book. On this descent, on 25 March 1877, the current tore the canoe London Town, some 23 metres long, from the hands of fifty men.",
+   "es": "Olas altas, piedras enormes y dos figuras en la orilla. Es el brazo derecho de la primera catarata de las cataratas Livingstone, en el río Congo, en un grabado del libro de Henry Stanley. En ese descenso, el 25 de marzo de 1877, la corriente arrancó la canoa London Town, de unos 23 metros, de las manos de cincuenta hombres.",
+   "fr": "De hautes vagues, d’énormes rochers et deux petites silhouettes sur la rive. C’est le bras droit de la première cataracte des chutes Livingstone, sur le fleuve Congo, dans une gravure du livre de Henry Stanley. Lors de cette descente, le 25 mars 1877, le courant arracha la pirogue London Town, longue d’environ 23 mètres, des mains de cinquante hommes."
   },
   "importa": {
-   "pt": "O livro levou o nome de Stanley, mas quem segurou as cordas e enfrentou o rio foram os africanos da expedição, que levava também mulheres. Esta gravura deixa ver o preço da travessia, e quem o pagou.",
-   "en": "The book carried Stanley’s name, but those who held the ropes and faced the river were the Africans of the expedition, women among them. This print shows the price of the crossing, and who paid it.",
-   "es": "El libro llevó el nombre de Stanley, pero quienes sujetaron las cuerdas y enfrentaron el río fueron los africanos de la expedición, que llevaba también mujeres. Este grabado deja ver el precio de la travesía y quién lo pagó.",
-   "fr": "Le livre porta le nom de Stanley, mais ceux qui tinrent les cordes et affrontèrent le fleuve étaient les Africains de l’expédition, femmes comprises. Cette gravure montre le prix de la traversée, et qui le paya."
+   "pt": "O livro levou o nome de Stanley, mas quem segurou as cordas e enfrentou o rio foram os africanos da expedição, que levava também mulheres. A gravura mostra o tamanho da água que eles tinham pela frente.",
+   "en": "The book carried Stanley’s name, but those who held the ropes and faced the river were the Africans of the expedition, women among them. This print shows the scale of the water that lay ahead of them.",
+   "es": "El libro llevó el nombre de Stanley, pero quienes sujetaron las cuerdas y enfrentaron el río fueron los africanos de la expedición, que llevaba también mujeres. El grabado muestra el tamaño del agua que tenían por delante.",
+   "fr": "Le livre porta le nom de Stanley, mais ceux qui tinrent les cordes et affrontèrent le fleuve étaient les Africains de l’expédition, femmes comprises. La gravure montre l’ampleur des eaux qui les attendaient."
   },
   "alt": {
-   "pt": "Gravura de uma canoa muito comprida nas águas do rio Congo",
-   "en": "Engraving of a very long canoe on the waters of the Congo River",
-   "es": "Grabado de una canoa muy larga en las aguas del río Congo",
-   "fr": "Gravure d’une très longue pirogue sur les eaux du fleuve Congo"
+   "pt": "Gravura de corredeiras com ondas altas num rio largo, com grandes pedras e duas pessoas pequenas na margem",
+   "en": "Engraving of rapids with high waves on a wide river, with large boulders and two small figures on the bank",
+   "es": "Grabado de rápidos con olas altas en un río ancho, con grandes piedras y dos personas pequeñas en la orilla",
+   "fr": "Gravure de rapides aux hautes vagues sur un large fleuve, avec de gros rochers et deux petites silhouettes sur la rive"
   },
   "aviso": {
    "pt": "O livro chama a África de “continente escuro”, expressão da época que apagava seus povos.",
@@ -2609,13 +2662,14 @@
   "fontes": [
    "https://gutenberg.org/cache/epub/76825/pg76825-images.html",
    "https://en.wikipedia.com/wiki/Morton_Stanley%27s_first_trans-Africa_exploration"
-  ]
+  ],
+  "chave": "Through_the_dark_continent_-_or__The_sources_of_the_Nile_aro-ed37ae7e"
  },
  {
   "id": "merapi-raden-saleh",
   "arquivo": "Raden Sarief Bustaman Saleh - The Eruption of Mt Merapi, by Day (1865).jpg",
-  "w": 7685,
-  "h": 4560,
+  "w": 1600,
+  "h": 949,
   "pagina": "https://commons.wikimedia.org/wiki/File:Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi,_by_Day_(1865).jpg",
   "autor": {
    "pt": "Raden Saleh",
@@ -2670,10 +2724,10 @@
    "fr": "Bien des images anciennes de Java sont d’Européens. Celle-ci est d’un homme de l’île, où le Merapi est montagne sacrée et voisine. En 1933, un géologue étudiait encore l’éruption à l’aide des deux tableaux."
   },
   "alt": {
-   "pt": "Vulcão em erupção com uma grande coluna de fumaça sob céu claro",
-   "en": "Erupting volcano with a great column of smoke under a light sky",
-   "es": "Volcán en erupción con una gran columna de humo bajo cielo claro",
-   "fr": "Volcan en éruption avec une grande colonne de fumée sous un ciel clair"
+   "pt": "Vulcão em erupção de dia, com fumaça escura e pedras rolando pela encosta, e pessoas pequenas embaixo",
+   "en": "Volcano erupting by day, with dark smoke and rocks rolling down the slope, and small figures below",
+   "es": "Volcán en erupción de día, con humo oscuro y piedras rodando por la ladera, y personas pequeñas abajo",
+   "fr": "Volcan en éruption de jour, fumée sombre et rochers dévalant la pente, avec de petites silhouettes en bas"
   },
   "aviso": "",
   "link": "",
@@ -2682,13 +2736,14 @@
    "https://qantara.de/en/photo-essay/father-indonesian-painting",
    "https://scholarhub.ui.ac.id/wacana/vol23/iss1/3",
    "https://www.christies.com.cn/zh-cn/lot/lot-4835358"
-  ]
+  ],
+  "chave": "Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi__by_-438145c8"
  },
  {
   "id": "cavaleiro-cheyenne",
   "arquivo": "Maffet Ledger- Drawing MET DP318427.jpg",
-  "w": 3958,
-  "h": 2205,
+  "w": 1600,
+  "h": 892,
   "pagina": "https://commons.wikimedia.org/wiki/File:Maffet_Ledger-_Drawing_MET_DP318427.jpg",
   "autor": {
    "pt": "Artista cheyenne não identificado",
@@ -2731,10 +2786,10 @@
    "fr": "Un Cheyenne raconte sa propre histoire"
   },
   "legenda": {
-   "pt": "Desenho a lápis, giz de cera e aquarela, feito em papel por um guerreiro cheyenne. É um dos 105 desenhos do Maffet Ledger, obra de até 22 artistas cheyennes do norte e do sul, que registraram ali seus feitos em batalha. Um jornalista de Oklahoma, George Maffet, reuniu e encadernou as folhas.",
-   "en": "A drawing in pencil, crayon and watercolour, made on paper by a Cheyenne warrior. It is one of the 105 drawings of the Maffet Ledger, the work of as many as 22 Northern and Southern Cheyenne artists, who recorded their deeds in battle there. An Oklahoma newspaperman, George Maffet, gathered and bound the sheets.",
-   "es": "Dibujo a lápiz, crayón y acuarela, hecho en papel por un guerrero cheyene. Es uno de los 105 dibujos del Maffet Ledger, obra de hasta 22 artistas cheyenes del norte y del sur, que registraron allí sus hazañas en batalla. Un periodista de Oklahoma, George Maffet, reunió y encuadernó las hojas.",
-   "fr": "Dessin au crayon, à la craie grasse et à l’aquarelle, fait sur papier par un guerrier cheyenne. C’est l’un des 105 dessins du Maffet Ledger, œuvre d’au plus 22 artistes cheyennes du Nord et du Sud, qui y consignèrent leurs faits de guerre. Un journaliste d’Oklahoma, George Maffet, réunit et relia les feuilles."
+   "pt": "Um cavaleiro cheyenne, com escudo e penas, avança contra um homem a pé que aponta um rifle, e a lança o fere. É um dos 105 desenhos do Maffet Ledger, em que até 22 guerreiros cheyennes do norte e do sul registraram seus feitos em batalha. Um jornalista de Oklahoma, George Maffet, reuniu e encadernou as folhas.",
+   "en": "A Cheyenne rider with shield and feathers charges a man on foot who aims a rifle, and the lance wounds him. It is one of the 105 drawings of the Maffet Ledger, in which as many as 22 Northern and Southern Cheyenne warriors recorded their deeds in battle. An Oklahoma newspaperman, George Maffet, gathered and bound the sheets.",
+   "es": "Un jinete cheyene, con escudo y plumas, avanza contra un hombre a pie que apunta un rifle, y la lanza lo hiere. Es uno de los 105 dibujos del Maffet Ledger, donde hasta 22 guerreros cheyenes del norte y del sur registraron sus hazañas en batalla. Un periodista de Oklahoma, George Maffet, reunió y encuadernó las hojas.",
+   "fr": "Un cavalier cheyenne, avec bouclier et plumes, charge un homme à pied qui pointe un fusil, et sa lance le blesse. C’est l’un des 105 dessins du Maffet Ledger, où jusqu’à 22 guerriers cheyennes du Nord et du Sud consignèrent leurs faits de guerre. Un journaliste d’Oklahoma, George Maffet, réunit et relia les feuilles."
   },
   "importa": {
    "pt": "Antes, essas histórias eram pintadas em couro. Quando a vida nas planícies foi ameaçada, os guerreiros passaram a contá-las em papel. Aqui quem narra é quem viveu, e não o viajante que passou e desenhou de fora.",
@@ -2743,23 +2798,24 @@
    "fr": "Auparavant, ces histoires se peignaient sur peau. Quand la vie des Plaines fut menacée, les guerriers se mirent à les raconter sur papier. Ici, celui qui raconte a vécu la scène, au lieu du voyageur de passage."
   },
   "alt": {
-   "pt": "Desenho colorido de cavaleiro cheyenne em papel antigo",
-   "en": "Coloured drawing of a Cheyenne rider on old paper",
-   "es": "Dibujo en color de un jinete cheyene en papel antiguo",
-   "fr": "Dessin en couleur d’un cavalier cheyenne sur papier ancien"
+   "pt": "Desenho em papel pautado de um cavaleiro cheyenne com lança e escudo diante de um homem a pé com rifle",
+   "en": "Drawing on ruled paper of a Cheyenne rider with lance and shield facing a man on foot with a rifle",
+   "es": "Dibujo en papel rayado de un jinete cheyene con lanza y escudo frente a un hombre a pie con rifle",
+   "fr": "Dessin sur papier ligné d’un cavalier cheyenne avec lance et bouclier face à un homme à pied armé d’un fusil"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.metmuseum.org/art/collection/search/310365",
    "https://amhistory.si.edu/documentsgallery/exhibitions/ledger_drawing_1.html"
-  ]
+  ],
+  "chave": "Maffet_Ledger-_Drawing_MET_DP318427-159e4e58"
  },
  {
   "id": "visitantes-roerich",
   "arquivo": "Nicholas Roerich, Guests from Overseas.jpg",
-  "w": 2048,
-  "h": 1545,
+  "w": 1600,
+  "h": 1207,
   "pagina": "https://commons.wikimedia.org/wiki/File:Nicholas_Roerich,_Guests_from_Overseas.jpg",
   "autor": {
    "pt": "Nicholas Roerich",
@@ -2814,10 +2870,10 @@
    "fr": "Les fleuves furent les routes des Vikings partis vers l’est. Roerich, aussi archéologue et voyageur, imagina cette arrivée comme une fête, vue par ceux qui attendaient les étrangers sur la rive."
   },
   "alt": {
-   "pt": "Barcos de madeira pintados, com velas e escudos, num rio azul entre colinas verdes",
-   "en": "Painted wooden boats with sails and shields on a blue river between green hills",
-   "es": "Barcos de madera pintados, con velas y escudos, en un río azul entre colinas verdes",
-   "fr": "Bateaux de bois peints, avec voiles et boucliers, sur un fleuve bleu entre des collines vertes"
+   "pt": "Barcos de madeira com velas listradas, proa entalhada e escudos, em água azul entre colinas verdes, com gaivotas",
+   "en": "Wooden boats with striped sails, carved prow and shields, on blue water between green hills, with gulls",
+   "es": "Barcos de madera con velas a rayas, proa tallada y escudos, en agua azul entre colinas verdes, con gaviotas",
+   "fr": "Bateaux de bois aux voiles rayées, proue sculptée et boucliers, sur une eau bleue entre des collines vertes, avec des mouettes"
   },
   "aviso": "",
   "link": "",
@@ -2825,13 +2881,14 @@
    "https://rusmuseumvrm.ru/data/collections/painting/19_20/rerih_n_zamorskie_gosti_1902/index.php?lang=en",
    "https://rusmuseumvrm.ru/data/collections/painting/19_20/zh_1974/index.php?lang=en",
    "https://www.Wikipedia.org/wiki/Roerichs"
-  ]
+  ],
+  "chave": "Nicholas_Roerich__Guests_from_Overseas-9eab6750"
  },
  {
   "id": "lobo-blanca-seton",
   "arquivo": "Wild animals I Have Known - Lobo and Blanca.png",
-  "w": 2027,
-  "h": 1571,
+  "w": 1600,
+  "h": 1240,
   "pagina": "https://commons.wikimedia.org/wiki/File:Wild_animals_I_Have_Known_-_Lobo_and_Blanca.png",
   "autor": {
    "pt": "Ernest Thompson Seton",
@@ -2886,10 +2943,10 @@
    "fr": "Seton le regretta. Il raconta l’histoire avec les loups au centre, prit la défense des animaux et aida à créer les scouts des États-Unis. Parfois, le voyage qui apprend le plus est celui dont on a honte."
   },
   "alt": {
-   "pt": "Desenho de dois lobos, um grande e escuro e outro claro",
-   "en": "Drawing of two wolves, one large and dark and the other pale",
-   "es": "Dibujo de dos lobos, uno grande y oscuro y otro claro",
-   "fr": "Dessin de deux loups, l’un grand et sombre, l’autre clair"
+   "pt": "Dois lobos lado a lado, um claro e outro grande e escuro, com outros lobos da alcateia ao fundo",
+   "en": "Two wolves side by side, one pale and one large and dark, with other wolves of the pack behind",
+   "es": "Dos lobos lado a lado, uno claro y otro grande y oscuro, con otros lobos de la manada al fondo",
+   "fr": "Deux loups côte à côte, l’un clair, l’autre grand et sombre, avec d’autres loups de la meute derrière"
   },
   "aviso": "",
   "link": "",
@@ -2897,13 +2954,14 @@
    "https://www.nps.gov/cavo/learn/historyculture/ernest-thompson-seton.htm",
    "https://www.legendsofamerica.com/lobo-king-of-the-corrumpa/",
    "https://www.pbs.org/wnet/nature/the-wolf-that-changed-america-whats-your-connection-to-nature/4394"
-  ]
+  ],
+  "chave": "Wild_animals_I_Have_Known_-_Lobo_and_Blanca-dab9103a"
  },
  {
   "id": "barqueiro-zambeze-baines",
   "arquivo": "Zanjueelah, the boatman of the rapids (The Victoria Falls, Zambezi River, Sketched on the Spot) (1865) — Thomas Baines.jpg",
-  "w": 4755,
-  "h": 3361,
+  "w": 1600,
+  "h": 1131,
   "pagina": "https://commons.wikimedia.org/wiki/File:Zanjueelah,_the_boatman_of_the_rapids_(The_Victoria_Falls,_Zambezi_River,_Sketched_on_the_Spot)_(1865)_%E2%80%94_Thomas_Baines.jpg",
   "autor": {
    "pt": "Thomas Baines, litografia de Day & Son",
@@ -2946,10 +3004,10 @@
    "fr": "Zanjueelah, le batelier des rapides"
   },
   "legenda": {
-   "pt": "O velho Zanjueelah conduz a canoa pelas corredeiras do Zambeze, logo acima das Cataratas Vitória. Vai de pé na proa, com a vara na mão, equilibrando o barco estreito. Os passageiros são Thomas Baines e James Chapman, que chegaram ali em julho de 1862. Baines desenhou no local e pintou o quadro depois.",
-   "en": "Old Zanjueelah steers the canoe through the rapids of the Zambezi, just above Victoria Falls. He stands in the bow, pole in hand, balancing the narrow boat. His passengers are Thomas Baines and James Chapman, who arrived there in July 1862. Baines sketched on the spot and painted the picture later.",
-   "es": "El viejo Zanjueelah guía la canoa por los rápidos del Zambeze, justo antes de las cataratas Victoria. Va de pie en la proa, con la pértiga en la mano, equilibrando el barco estrecho. Los pasajeros son Thomas Baines y James Chapman, que llegaron allí en julio de 1862. Baines dibujó en el lugar y pintó el cuadro después.",
-   "fr": "Le vieux Zanjueelah mène la pirogue dans les rapides du Zambèze, juste en amont des chutes Victoria. Debout à la proue, perche en main, il équilibre l’étroite embarcation. Ses passagers sont Thomas Baines et James Chapman, arrivés là en juillet 1862. Baines dessina sur place et peignit le tableau plus tard."
+   "pt": "O barqueiro Zanjueelah conduz a canoa pelas corredeiras do Zambeze, logo acima das Cataratas Vitória. Vai de pé na proa, com a vara na mão, equilibrando o barco estreito. Os passageiros são Thomas Baines e James Chapman, que chegaram ali em julho de 1862. Baines desenhou no local e pintou o quadro depois.",
+   "en": "The boatman Zanjueelah steers the canoe through the rapids of the Zambezi, just above Victoria Falls. He stands in the bow, pole in hand, balancing the narrow boat. His passengers are Thomas Baines and James Chapman, who arrived there in July 1862. Baines sketched on the spot and painted the picture later.",
+   "es": "El barquero Zanjueelah guía la canoa por los rápidos del Zambeze, justo antes de las cataratas Victoria. Va de pie en la proa, con la pértiga en la mano, equilibrando el barco estrecho. Los pasajeros son Thomas Baines y James Chapman, que llegaron allí en julio de 1862. Baines dibujó en el lugar y pintó el cuadro después.",
+   "fr": "Le batelier Zanjueelah mène la pirogue dans les rapides du Zambèze, juste en amont des chutes Victoria. Debout à la proue, perche en main, il équilibre l’étroite embarcation. Ses passagers sont Thomas Baines et James Chapman, arrivés là en juillet 1862. Baines dessina sur place et peignit le tableau plus tard."
   },
   "importa": {
    "pt": "Poucas gravuras de exploração dão nome ao guia africano. Esta dá, já no título. Baines escreveu que ele era prudente e sabia o que o rio permitia. Sem Zanjueelah, os visitantes não teriam cruzado.",
@@ -2970,13 +3028,14 @@
    "https://zimfieldguide.com/matabeleland-north/victoria-falls-zambesi-river-sketched-spot-thomas-baines-frgs",
    "https://prints.aap.com.au/heritage-images/zanjueelah-boatman-rapids-pub-1865-18269576.html",
    "https://www.sil.si.edu/exhibitions/ArtofAfricanExploration/victoria.cfm"
-  ]
+  ],
+  "chave": "Zanjueelah__the_boatman_of_the_rapids__The_Victoria_Falls__Z-c9c13710"
  },
  {
   "id": "terraco-timbuktu-barth",
   "arquivo": "Barth 1858 Timbuktu from terrace.jpg",
-  "w": 3263,
-  "h": 2088,
+  "w": 1600,
+  "h": 1024,
   "pagina": "https://commons.wikimedia.org/wiki/File:Barth_1858_Timbuktu_from_terrace.jpg",
   "autor": {
    "pt": "Heinrich Barth, desenho final de Johann Martin Bernatz",
@@ -3031,10 +3090,10 @@
    "fr": "C’est le dessin d’un habitant plutôt que d’un passant. L’amitié entre un savant allemand et un sage musulman sauva la vie du voyageur et donna à l’Europe un portrait honnête de Tombouctou."
   },
   "alt": {
-   "pt": "Vista de casas de barro com telhados planos e uma torre de mesquita ao fundo",
-   "en": "View of flat-roofed mud houses with a mosque tower in the distance",
-   "es": "Vista de casas de barro con techos planos y una torre de mezquita al fondo",
-   "fr": "Vue de maisons de terre à toits plats avec une tour de mosquée au loin"
+   "pt": "Quatro homens num terraço diante de casas de barro com telhados planos e uma torre de mesquita ao fundo",
+   "en": "Four men on a terrace before mud houses with flat roofs, with a mosque tower beyond",
+   "es": "Cuatro hombres en una terraza ante casas de barro de techos planos, con una torre de mezquita al fondo",
+   "fr": "Quatre hommes sur une terrasse devant des maisons de terre aux toits plats, avec une tour de mosquée au loin"
   },
   "aviso": "",
   "link": "",
@@ -3042,26 +3101,27 @@
    "https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/barth/barth-images.html",
    "https://ugresearchjournals.illinois.edu/index.php/IUJH/article/download/1139/996/3054",
    "https://gutenberg.org/files/76319/76319-h/76319-h.htm"
-  ]
+  ],
+  "chave": "Barth_1858_Timbuktu_from_terrace-d97dca92"
  },
  {
   "id": "everest-schlagintweit",
   "arquivo": "Gaurisankar or Mount Everest, Himalayas, Nepal Wellcome L0038491.jpg",
-  "w": 4763,
-  "h": 3922,
+  "w": 1600,
+  "h": 1318,
   "pagina": "https://commons.wikimedia.org/wiki/File:Gaurisankar_or_Mount_Everest,_Himalayas,_Nepal_Wellcome_L0038491.jpg",
   "autor": {
-   "pt": "Irmãos Schlagintweit",
-   "en": "Schlagintweit brothers",
-   "es": "Hermanos Schlagintweit",
-   "fr": "Frères Schlagintweit"
+   "pt": "Hermann Schlagintweit",
+   "en": "Hermann Schlagintweit",
+   "es": "Hermann Schlagintweit",
+   "fr": "Hermann Schlagintweit"
   },
   "foto": "",
   "data": {
-   "pt": "Viagem de 1854 a 1858, atlas de 1861",
-   "en": "Journey of 1854 to 1858, atlas of 1861",
-   "es": "Viaje de 1854 a 1858, atlas de 1861",
-   "fr": "Voyage de 1854 à 1858, atlas de 1861"
+   "pt": "Aquarela de 1855, atlas de 1861",
+   "en": "Watercolour of 1855, atlas of 1861",
+   "es": "Acuarela de 1855, atlas de 1861",
+   "fr": "Aquarelle de 1855, atlas de 1861"
   },
   "ano": 1861,
   "seculo": "Século 19",
@@ -3072,10 +3132,10 @@
   "artista": "schlagintweit",
   "povo": "",
   "lugar": {
-   "pt": "Himalaia, Nepal",
-   "en": "Himalayas, Nepal",
-   "es": "Himalaya, Nepal",
-   "fr": "Himalaya, Népal"
+   "pt": "Himalaia, visto de Phalut, na divisa do Nepal com a Índia",
+   "en": "Himalayas, seen from Phalut, on the border of Nepal and India",
+   "es": "Himalaya, visto desde Phalut, en la frontera de Nepal con la India",
+   "fr": "Himalaya, vu de Phalut, à la frontière du Népal et de l’Inde"
   },
   "acervo": {
    "pt": "Wellcome Collection, Londres",
@@ -3085,43 +3145,45 @@
   },
   "licenca": "CC BY 4.0",
   "titulo": {
-   "pt": "O Everest com o nome trocado",
-   "en": "Everest under the wrong name",
-   "es": "El Everest con el nombre cambiado",
-   "fr": "L’Everest sous un faux nom"
+   "pt": "O Everest que era outra montanha",
+   "en": "The Everest that was another mountain",
+   "es": "El Everest que era otra montaña",
+   "fr": "L’Everest qui était une autre montagne"
   },
   "legenda": {
-   "pt": "“Gaurisankar, ou Monte Everest”, diz o atlas dos irmãos Schlagintweit. Hermann, Adolf e Robert, alemães, percorreram a Índia e a alta Ásia de 1854 a 1858 medindo e desenhando. Do Nepal, um deles confundiu o Gauri Sankar, bem visível, com o Everest, escondido atrás de outras serras. São duas montanhas, a quase 60 quilômetros uma da outra.",
-   "en": "“Gaurisankar, or Mount Everest”, says the atlas of the Schlagintweit brothers. Hermann, Adolf and Robert, Germans, crossed India and High Asia from 1854 to 1858, measuring and drawing. From Nepal, one of them confused Gauri Sankar, in plain view, with Everest, hidden behind other ranges. They are two mountains, nearly 60 kilometres apart.",
-   "es": "“Gaurisankar, o Monte Everest”, dice el atlas de los hermanos Schlagintweit. Hermann, Adolf y Robert, alemanes, recorrieron la India y la alta Asia de 1854 a 1858 midiendo y dibujando. Desde Nepal, uno de ellos confundió el Gauri Sankar, bien visible, con el Everest, oculto tras otras sierras. Son dos montañas, a casi 60 kilómetros una de otra.",
-   "fr": "« Gaurisankar, ou mont Everest », dit l’atlas des frères Schlagintweit. Hermann, Adolf et Robert, allemands, parcoururent l’Inde et la haute Asie de 1854 à 1858, mesurant et dessinant. Du Népal, l’un d’eux confondit le Gauri Sankar, bien visible, avec l’Everest, caché par d’autres chaînes. Ce sont deux montagnes, distantes de près de 60 kilomètres."
+   "pt": "“Gaurisankar, ou Monte Everest”, diz a prancha. O alemão Hermann Schlagintweit pintou a vista em junho de 1855, de Phalut, na divisa do Nepal com a Índia, e pensou ter visto o Everest. Quem conferiu depois concluiu que o pico é o Makalu, a uns 18 quilômetros dele. Já Gauri Sankar é uma terceira montanha.",
+   "en": "“Gaurisankar, or Mount Everest”, says the plate. The German Hermann Schlagintweit painted the view in June 1855 from Phalut, on the border of Nepal and India, and thought he had seen Everest. Those who checked later concluded that the peak is Makalu, some 18 kilometres away from it. Gauri Sankar is a third mountain.",
+   "es": "“Gaurisankar, o Monte Everest”, dice la lámina. El alemán Hermann Schlagintweit pintó la vista en junio de 1855, desde Phalut, en la frontera de Nepal con la India, y creyó haber visto el Everest. Quienes lo revisaron después concluyeron que el pico es el Makalu, a unos 18 kilómetros de él. Gauri Sankar es una tercera montaña.",
+   "fr": "« Gaurisankar, ou mont Everest », dit la planche. L’Allemand Hermann Schlagintweit peignit la vue en juin 1855 depuis Phalut, à la frontière du Népal et de l’Inde, et crut avoir vu l’Everest. Ceux qui vérifièrent ensuite conclurent que ce sommet est le Makalu, à quelque 18 kilomètres de lui. Le Gauri Sankar est une troisième montagne."
   },
   "importa": {
-   "pt": "O engano só foi resolvido em 1904, quando o capitão Wood refez as medições no Nepal. Antes de alguém pisar no topo do mundo, foi preciso saber qual das montanhas ele era, e isso levou meio século.",
-   "en": "The mistake was settled only in 1904, when Captain Wood took new measurements in Nepal. Before anyone could stand on top of the world, people had to know which mountain it was, and that took half a century.",
-   "es": "El error solo se resolvió en 1904, cuando el capitán Wood repitió las mediciones en Nepal. Antes de pisar el techo del mundo, hubo que saber cuál de las montañas era, y eso llevó medio siglo.",
-   "fr": "L’erreur ne fut levée qu’en 1904, quand le capitaine Wood refit les mesures au Népal. Avant de fouler le toit du monde, il fallut savoir quelle montagne c’était, et cela prit un demi-siècle."
+   "pt": "A confusão dos nomes só foi resolvida no começo do século 20, quando o capitão Wood refez as medições no Nepal. Antes de alguém pisar no topo do mundo, foi preciso saber qual montanha ele era. Levou meio século.",
+   "en": "The muddle over names was settled only in the early 20th century, when Captain Wood took new measurements in Nepal. Before standing on top of the world, people had to know which mountain it was. It took half a century.",
+   "es": "La confusión de nombres solo se resolvió a comienzos del siglo XX, cuando el capitán Wood repitió las mediciones en Nepal. Antes de pisar el techo del mundo, hubo que saber qué montaña era. Llevó medio siglo.",
+   "fr": "La confusion des noms ne fut levée qu’au début du XXe siècle, quand le capitaine Wood refit les mesures au Népal. Avant de fouler le toit du monde, il fallut savoir quelle montagne c’était, et cela prit un demi-siècle."
   },
   "alt": {
-   "pt": "Vista colorida de picos nevados do Himalaia acima de serras mais baixas",
-   "en": "Coloured view of snowy Himalayan peaks above lower ridges",
-   "es": "Vista en color de picos nevados del Himalaya sobre sierras más bajas",
-   "fr": "Vue en couleur de pics enneigés de l’Himalaya au-dessus de crêtes plus basses"
+   "pt": "Vista colorida de um maciço nevado do Himalaia acima de serras escuras, com um pequeno acampamento em primeiro plano",
+   "en": "Coloured view of a snowy Himalayan massif above dark ridges, with a small camp in the foreground",
+   "es": "Vista en color de un macizo nevado del Himalaya sobre sierras oscuras, con un pequeño campamento en primer plano",
+   "fr": "Vue en couleur d’un massif enneigé de l’Himalaya au-dessus de crêtes sombres, avec un petit camp au premier plan"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.himalayanclub.org/hj/17/14/mount-everest-its-name-and-height/",
-   "https://www.himalayanclub.org/hj/36/29/three-pioneers-the-schlagint-weit-brothers/",
+   "https://www.alpinejournal.org.uk/Contents/Contents_1994_files/AJ%201994%2097-108%20Ward%20Everest%20Mapping.pdf",
+   "https://www.himalayanclub.org/hj/53/3/the-name-of-the-worlds-highest-peak/",
    "https://digi.ub.uni-heidelberg.de/diglit/schlagintweit1861atlas/0001/info,thumbs,image",
    "https://wellcomecollection.org/works/r7p2tx52"
-  ]
+  ],
+  "chave": "Gaurisankar_or_Mount_Everest__Himalayas__Nepal_Wellcome_L003-287f79a3"
  },
  {
   "id": "canoas-estreito-torres-baines",
   "arquivo": "Thomas Baines c.1855 Aboriginal Canoes.jpg",
-  "w": 2800,
-  "h": 1941,
+  "w": 1600,
+  "h": 1109,
   "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_Baines_c.1855_Aboriginal_Canoes.jpg",
   "autor": {
    "pt": "Thomas Baines",
@@ -3176,10 +3238,10 @@
    "fr": "L’expédition venait explorer le nord, avec moutons et chevaux. Ceux qui vivaient là vinrent à sa rencontre sur leurs propres bateaux, connaissant cette mer. Le tableau garde l’instant où chacun observe encore l’autre."
   },
   "alt": {
-   "pt": "Canoa com vários tripulantes junto à popa de um veleiro, com outro navio no horizonte",
-   "en": "Canoe with several crew beside the stern of a sailing ship, with another ship on the horizon",
-   "es": "Canoa con varios tripulantes junto a la popa de un velero, con otro barco en el horizonte",
-   "fr": "Pirogue avec plusieurs occupants près de la poupe d’un voilier, un autre navire à l’horizon"
+   "pt": "Canoa com flutuador e sete tripulantes, um com arco erguido, junto à popa de um veleiro, com outro navio ao fundo",
+   "en": "Outrigger canoe with seven crew, one raising a bow, beside the stern of a sailing ship, with another ship beyond",
+   "es": "Canoa con balancín y siete tripulantes, uno con un arco en alto, junto a la popa de un velero, con otro barco al fondo",
+   "fr": "Pirogue à balancier avec sept occupants, l’un levant un arc, près de la poupe d’un voilier, un autre navire au fond"
   },
   "aviso": "",
   "link": "",
@@ -3188,13 +3250,14 @@
    "https://artuk.org/discover/artworks/aboriginal-canoes-communicating-with-the-monarch-and-the-tom-tough-28-august-1855-172559/search/actor:baines-thomas-18201875-67788/page/1/view_as/grid",
    "https://openpolar.no/Record/ftnlaustralia:oai:nla.gov.au:nla.pic-an2678978/Details",
    "https://antiqueprintmaproom.com/product/an-explorers-camp/"
-  ]
+  ],
+  "chave": "Thomas_Baines_c_1855_Aboriginal_Canoes-b0d40043"
  },
  {
   "id": "kosciuszko-von-guerard",
   "arquivo": "Eugene VON GUÉRard - North-east view from the northern top of Mount Kosciusko - Google Art Project.jpg",
-  "w": 4922,
-  "h": 2845,
+  "w": 1600,
+  "h": 925,
   "pagina": "https://commons.wikimedia.org/wiki/File:Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "Eugene von Guérard",
@@ -3249,10 +3312,10 @@
    "fr": "L’art et la science montèrent ensemble. Neumayer mit plus de six ans à relever le Victoria à pied et avec des chevaux de bât, et son assistant Edward Brinkmann échappa de peu à la mort sur cette montagne."
   },
   "alt": {
-   "pt": "Cume rochoso com pequenas figuras humanas e cadeias de montanhas até o horizonte",
-   "en": "Rocky summit with tiny human figures and mountain ranges to the horizon",
-   "es": "Cumbre rocosa con pequeñas figuras humanas y cadenas de montañas hasta el horizonte",
-   "fr": "Sommet rocheux avec de petites figures humaines et des chaînes jusqu’à l’horizon"
+   "pt": "Cume rochoso com manchas de neve e pequenas figuras humanas, diante de serras até o horizonte e nuvens escuras",
+   "en": "Rocky summit with patches of snow and small human figures, before ranges to the horizon and dark clouds",
+   "es": "Cumbre rocosa con manchas de nieve y pequeñas figuras humanas, ante sierras hasta el horizonte y nubes oscuras",
+   "fr": "Sommet rocheux avec plaques de neige et petites silhouettes, devant des chaînes jusqu’à l’horizon et des nuages sombres"
   },
   "aviso": "",
   "link": "",
@@ -3261,13 +3324,14 @@
    "https://www.ngv.vic.gov.au/school_resource/mount-kosciusko/",
    "https://printsandprintmaking.gov.au/impressions/28128",
    "https://essentialsmagazine.com.au/?p=4443"
-  ]
+  ],
+  "chave": "Eugene_VON_GU_Rard_-_North-east_view_from_the_northern_top_o-5b287378"
  },
  {
   "id": "vale-mexico-velasco",
   "arquivo": "José María Velasco - The Valley of Mexico from the Santa Isabel Mountain Range - Google Art Project.jpg",
-  "w": 8856,
-  "h": 6081,
+  "w": 1600,
+  "h": 1098,
   "pagina": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg",
   "autor": {
    "pt": "José María Velasco",
@@ -3277,12 +3341,12 @@
   },
   "foto": "",
   "data": {
-   "pt": "1877",
-   "en": "1877",
-   "es": "1877",
-   "fr": "1877"
+   "pt": "1875",
+   "en": "1875",
+   "es": "1875",
+   "fr": "1875"
   },
-  "ano": 1877,
+  "ano": 1875,
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "americas",
@@ -3310,10 +3374,10 @@
    "fr": "La vallée de Mexico peinte par un naturaliste"
   },
   "legenda": {
-   "pt": "Do morro de Santa Isabel, o olhar desce até a Cidade do México e segue para as montanhas nevadas. Na frente, uma águia com sua presa e um cacto nopal lembram a lenda da fundação da cidade pelos mexicas. José María Velasco pintou a tela em 1877. Os dois sinais estão hoje na bandeira do México.",
-   "en": "From the hill of Santa Isabel, the eye drops to Mexico City and travels on to the snowy mountains. In the foreground, an eagle with its prey and a nopal cactus recall the legend of the city’s founding by the Mexica. José María Velasco painted the canvas in 1877. Both signs are on Mexico’s flag today.",
-   "es": "Desde el cerro de Santa Isabel, la mirada baja hasta la Ciudad de México y sigue hacia las montañas nevadas. Delante, un águila con su presa y un nopal recuerdan la leyenda de la fundación de la ciudad por los mexicas. José María Velasco pintó la tela en 1877. Ambos signos están hoy en la bandera de México.",
-   "fr": "Depuis la colline de Santa Isabel, le regard descend vers Mexico et file jusqu’aux montagnes enneigées. Devant, un aigle avec sa proie et un nopal rappellent la légende de la fondation de la ville par les Mexicas. José María Velasco peignit la toile en 1877. Ces deux signes figurent aujourd’hui sur le drapeau du Mexique."
+   "pt": "Do morro de Santa Isabel, o olhar passa pelos lagos e pela Cidade do México até os vulcões nevados Popocatépetl e Iztaccíhuatl. Na frente, uma mulher leva uma criança no colo e um menino brinca com dois cachorros. José María Velasco pintou esta tela em 1875. Em 1877 refez a vista, com uma águia no lugar das pessoas.",
+   "en": "From the hill of Santa Isabel, the eye crosses the lakes and Mexico City to the snowy volcanoes Popocatépetl and Iztaccíhuatl. In front, a woman carries a child in her arms and a boy plays with two dogs. José María Velasco painted this in 1875. In 1877 he returned to the view, with an eagle in place of the people.",
+   "es": "Desde el cerro de Santa Isabel, la mirada pasa por los lagos y la Ciudad de México hasta los volcanes nevados Popocatépetl e Iztaccíhuatl. Delante, una mujer lleva a un niño en brazos y otro juega con dos perros. José María Velasco pintó esta tela en 1875. En 1877 rehízo la vista, con un águila en lugar de las personas.",
+   "fr": "Depuis la colline de Santa Isabel, le regard passe des lacs et de Mexico aux volcans enneigés Popocatépetl et Iztaccíhuatl. Devant, une femme porte un enfant dans ses bras et un garçon joue avec deux chiens. José María Velasco peignit cette toile en 1875. En 1877, il reprit la vue, avec un aigle à la place des personnages."
   },
   "importa": {
    "pt": "Velasco estudou botânica, zoologia e geologia, e chegou a descrever uma nova espécie de anfíbio. Pintava subindo morro e olhando de perto. Suas telas mostram como era o vale antes de a cidade crescer sobre ele.",
@@ -3322,24 +3386,26 @@
    "fr": "Velasco étudia la botanique, la zoologie et la géologie, et décrivit même une nouvelle espèce d’amphibien. Il peignait en gravissant les collines et en regardant de près. Ses toiles montrent la vallée avant que la ville ne la recouvre."
   },
   "alt": {
-   "pt": "Vale amplo com lagos, cidade ao longe e vulcões nevados, visto de um morro com pedras e cactos",
-   "en": "Wide valley with lakes, a distant city and snowy volcanoes, seen from a hill with rocks and cacti",
-   "es": "Valle amplio con lagos, ciudad a lo lejos y volcanes nevados, visto desde un cerro con rocas y cactus",
-   "fr": "Vaste vallée avec lacs, ville au loin et volcans enneigés, vue d’une colline de rochers et de cactus"
+   "pt": "Vale amplo com lagos e vulcões nevados ao longe, visto de um morro de pedras com uma mulher, crianças e cães",
+   "en": "Broad valley with lakes and distant snowy volcanoes, seen from a rocky hill with a woman, children and dogs",
+   "es": "Valle amplio con lagos y volcanes nevados a lo lejos, visto desde un cerro de piedras con una mujer, niños y perros",
+   "fr": "Large vallée avec lacs et volcans enneigés au loin, vue d’une colline rocheuse avec une femme, des enfants et des chiens"
   },
   "aviso": "",
   "link": "",
   "fontes": [
-   "https://www.nationalgallery.org.uk/exhibitions/past/velasco/introduction-to-jos%C3%A9-mar%C3%ADa-velasco",
-   "https://new.artsmia.org/hub/programming-events/three-insights-jose-maria-velasco-curator-talk",
+   "https://human.libretexts.org/Bookshelves/Art/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIc_-_Latin_America_1500_to_1900/04%3A_Latin_America_c._18001900/4.02%3A_Mexico_in_the_19th_century/4.2.05%3A_Jose_Maria_Velasco/4.2.5.01%3A_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range",
+   "https://artsandculture.google.com/usergallery/kgLSBftzOUyiLA",
+   "https://en.wikipedia.org/wiki/The_Valley_of_Mexico",
    "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Velasco_G%C3%B3mez"
-  ]
+  ],
+  "chave": "Jos__Mar_a_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isa-ec6e96d2"
  },
  {
   "id": "borda-do-ceu-flammarion",
   "arquivo": "Flammarion.jpg",
-  "w": 3614,
-  "h": 3027,
+  "w": 1600,
+  "h": 1340,
   "pagina": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
   "autor": {
    "pt": "Artista desconhecido, livro de Camille Flammarion",
@@ -3405,13 +3471,14 @@
    "https://publicdomainreview.org/collection/flammarion-engraving/",
    "https://www.historyofinformation.com/detail.php?id=3329",
    "https://en.wikipedia.org/wiki/Flammarion_engraving"
-  ]
+  ],
+  "chave": "Flammarion-8a6bf046"
  },
  {
   "id": "ave-de-ali-keulemans",
   "arquivo": "The Malay Archipelago (Fig. 29) (7402228922).jpg",
-  "w": 1817,
-  "h": 3017,
+  "w": 1600,
+  "h": 2657,
   "pagina": "https://commons.wikimedia.org/wiki/File:The_Malay_Archipelago_(Fig._29)_(7402228922).jpg",
   "autor": {
    "pt": "John Gerrard Keulemans",
@@ -3466,10 +3533,10 @@
    "fr": "L’oiseau reçut le nom de Wallace, et celui d’Ali fut oublié. Il réunit environ cinq mil des huit mille oiseaux de la collection. Le dire, c’est rendre la découverte à celui qui la tint en main."
   },
   "alt": {
-   "pt": "Duas aves num galho, o macho com plumas brancas compridas nas asas",
-   "en": "Two birds on a branch, the male with long white plumes on its wings",
-   "es": "Dos aves en una rama, el macho con largas plumas blancas en las alas",
-   "fr": "Deux oiseaux sur une branche, le mâle avec de longues plumes blanches aux ailes"
+   "pt": "Duas aves grandes em galhos na mata, a da frente com penas brancas compridas nas asas, e uma terceira ao fundo",
+   "en": "Two large birds on branches in the forest, the front one with long white wing plumes, and a third behind",
+   "es": "Dos aves grandes en ramas del bosque, la de delante con plumas blancas largas en las alas, y una tercera al fondo",
+   "fr": "Deux grands oiseaux sur des branches en forêt, celui de devant avec de longues plumes blanches aux ailes, un troisième au fond"
   },
   "aviso": "",
   "link": "",
@@ -3478,6 +3545,7 @@
    "https://daily.jstor.org/ali-alfred-russel-wallaces-right-hand-gun",
    "https://wallacefund.myspecies.info/node/2585",
    "https://lbry-web-007.amnh.org/digital/items/show/26517"
-  ]
+  ],
+  "chave": "The_Malay_Archipelago__Fig__29___7402228922_-3b33c2a4"
  }
 ]

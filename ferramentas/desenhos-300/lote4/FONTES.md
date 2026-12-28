@@ -69,11 +69,14 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 - https://older.minpaku.ac.jp/node/13473 | B: doze retratos, 1790, estudos
 - https://artscape.jp/artscape/eng/focus/1601_01.html | B: Matsumae, quadros de Besançon
 - https://nichibun.repo.nii.ac.jp/record/7799/files/jare_036_089.pdf | B: chefes que colaboraram, tecidos, revolta
+- https://online.bunka.go.jp/heritages/detail/190749 | B: estudos guardados em Hakodate, 1790
+- https://www.teikokushoin.co.jp/files/news2/common/%E5%BA%83%E5%A0%B1%E5%AE%A4/ChiReKo/2024/2024-3/09_hsggbl_2025_01_p30_31.pdf | B: Ikotoi de casaco, roupa de dragões, descalço, com lança
 
 ## taj-mahal-daniell
 - Arquivo: Oriental Scenery Fig 18.jpg (Domínio público, 2961 x 2171)
 - https://dpul.princeton.edu/picturesque/catalog/k0698d881 | A: viagens de 1785 a 1794, 144 estampas
-- https://royalacademy.org.uk/art-artists/work-of-art/the-taje-mahel-at-agra | B: edição de 1795
+- https://royalacademy.org.uk/art-artists/work-of-art/the-taje-mahel-at-agra | B: prancha 18, julho de 1796
+- https://dagworld.com/daniell-the-taje-mahal-at-agra.html | B: portão sul na frente, túmulo ao fundo
 
 ## emus-lesueur
 - Arquivo: Baudin emus.jpg (Domínio público, 1814 x 1291)
@@ -82,7 +85,7 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 
 ## angra-westall
 - Arquivo: Part of King George III Sound, on the South Coast of New Holland, December 1801.jpg (Domínio público, 4238 x 2998)
-- https://rmg.co.uk/collections/objects/rmgc-object-15624 | B: quatro semanas ali, lugar difícil de reconhecer
+- https://rmg.co.uk/collections/objects/rmgc-object-15624 | B: quatro semanas ali, casal junto ao fogo, terra noongar, figuras que não são retratos
 - https://www.rmg.co.uk/stories/art-culture/who-was-william-westall-artist-profile | B: primeira volta europeia à Austrália
 
 ## chimborazo-humboldt
@@ -99,8 +102,11 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 
 ## atol-choris
 - Arquivo: Choris, Krusenstern Islands.jpg (Domínio público, 1803 x 946)
-- https://c.enwp.org/wiki/File:Choris,_Krusenstern_Islands.jpg | B: ilhas Krusenstern, hoje Tikehau
-- https://en.wikipedia.org/wiki/Rurik_expedition | A: mais de 400 ilhas mapeadas
+- https://c.enwp.org/wiki/File:Choris,_Krusenstern_Islands.jpg | B: arquivo; a ficha diz Tikehau, por engano
+- https://nla.gov.au/nla.obj-136173266/view | B: título original da estampa
+- https://bridgemanimages.com/fr/noartistknown/title/notechnique/asset/5911583 | B: atol de Ailuk, canoa e praia
+- https://micronesia.csu.edu.au/Marshalls/html/Shiplist/Ailuk.html | B: Rurik em Ailuk em 1817
+- https://micsem.org/media/photos/europeans/12.htm | B: Choris nas Marshall em 1817, riqueza das imagens
 
 ## obelisco-fayoum
 - Arquivo: Fayoum (Fayyûm). Vue et détails de l'obélisque de Begyg (Begig) (NYPL b14212718-1268166).jpg (Domínio público, 5013 x 3736)
@@ -145,6 +151,7 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 ## presidio-choris
 - Arquivo: Victor Adam after Louis Choris - Vue du Presidio san Francisco, 1822.jpg (Domínio público, 4504 x 2928)
 - https://www.americanjourneys.org/aj-087/summary | B: outubro de 1816 na baía
+- https://californiahistoricalsociety.blogspot.com/2017/09/meanwhile-out-west-el-presidio-de-san.html | B: soldados a cavalo, com lanças, conduzem indígenas
 - https://en.wikipedia.org/wiki/Louis_Choris | B: ohlone nas missões
 - https://en.wikipedia.org/wiki/Rurik_expedition | A: navio, objetivo
 
@@ -189,7 +196,7 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 - https://download.osmand.net/wiki/File:Festa_de_Santa_Ros%C3%A1lia_AN.tif | A: título, livro, acervo
 - https://digitalcollections.nypl.org/items/e8272ad0-c5f4-012f-af98-58d385a7bc34 | B: mesmo título em outra coleção
 - https://periodicos.ufes.br/dimensoes/article/download/16804/11594/46406 | B: coroação de reis negros, raízes centro-africanas
-- Sem fonte aberta: a data de chegada de Rugendas e a briga (já conferidas nas 60); a corte coroada na prancha: ver na imagem
+- Sem fonte aberta: a data de chegada de Rugendas e a briga (já conferidas nas 60)
 
 ## arau-gigante-audubon
 - Arquivo: 341 Great Auk.jpg (Domínio público, 15984 x 11104)
@@ -204,8 +211,9 @@ A = página aberta em 28/12/2026. B = trecho da página devolvido pela busca, se
 
 ## karnak-roberts
 - Arquivo: Karnacs2.jpg (Domínio público, 4040 x 5908)
-- https://c.enwp.org/wiki/File:Karnacs2.jpg | A: primeiro pátio, 1838, 1846-1849, Haghe
-- https://wellcomecollection.org/works/crae82fe | B: série de litografias
+- https://c.enwp.org/wiki/File:Karnacs2.jpg | A: arquivo, 1838, 1846-1849, Haghe; a ficha diz primeiro pátio, por engano
+- https://wellcomecollection.org/works/mfjqc5he | A: inscrição Karnac, 27 de novembro de 1838, prancha 57 do volume 2
+- https://www.oldbookillustrations.com/illustrations/great-hall-karnak/ | B: sala hipostila, colunas com cor
 
 ## raposa-de-darwin
 - Arquivo: The zoology of the voyage of H.M.S. Beagle (Pl. 6) white background.jpg (Domínio público, 2245 x 953)

@@ -1,261 +1,42 @@
-pt: 225 KB, 58.0 KB em gzip; título 44, descrição 130, abertura 108 palavras
-en: 224 KB, 56.8 KB em gzip; título 43, descrição 145, abertura 115 palavras
-es: 227 KB, 58.2 KB em gzip; título 45, descrição 141, abertura 111 palavras
-fr: 233 KB, 59.3 KB em gzip; título 45, descrição 146, abertura 121 palavras
-114 obras na página
+pt: 361 KB, 90.6 KB em gzip; título 44, descrição 130, abertura 108 palavras
+en: 359 KB, 88.9 KB em gzip; título 43, descrição 145, abertura 115 palavras
+es: 366 KB, 91.0 KB em gzip; título 45, descrição 141, abertura 111 palavras
+fr: 375 KB, 93.0 KB em gzip; título 45, descrição 146, abertura 121 palavras
+196 obras na página
 
-com "fora": true: 0
+com "fora": true: 7
+  guerreiro-benin
+  tana-hodges
+  matavai-hodges
+  kalaniopuu-webber
+  atol-choris
+  ursos-payer
+  nora-dore
 
 repetidas: 0
 
-licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 10
-  eclipse-no-siao (CC BY-SA 4.0 (foto; conferir))
-  papagaio-catesby (CC BY 4.0 (foto; conferir))
-  tigela-kadiweu (A conferir no Commons)
-  proa-massim (A conferir no Commons)
-  rei-ur-nanshe (CC BY)
-  prato-edenshaw (CC BY-SA (versão a conferir))
-  expedicao-punt (A conferir no Commons)
-  caca-marfim-alasca (A conferir no Commons)
-  contas-borneu (A conferir no Commons)
-  tigela-yupik (A conferir no Commons)
+licença por conferir no Commons (ficam fora; quando souber, pôr {"licenca": "...", "foto": "..."} em AJUSTES): 0
 
-PROBLEMAS: 0
+PROBLEMAS: 19
+  complemento cita contas-borneu, que não existe
+  complemento cita marfim-angokwazhuk, que não existe
+  complemento cita estandarte-de-ur, que não existe
+  complemento cita siapo-samoa, que não existe
+  complemento cita cometa-de-bayeux, que não existe
+  complemento cita liteira-chimu, que não existe
+  complemento cita codice-de-dresden, que não existe
+  complemento cita tampan-lampung, que não existe
+  complemento cita manta-dine, que não existe
+  complemento cita tunica-inca, que não existe
+  complemento cita masi-fiji, que não existe
+  complemento cita peixes-de-pompeia, que não existe
+  complemento cita manto-ainu, que não existe
+  complemento cita manto-paracas, que não existe
+  complemento cita rafia-kuba, que não existe
+  complemento cita quipu-inca, que não existe
+  complemento cita mosaico-do-nilo, que não existe
+  complemento cita kinzembe-kongo, que não existe
+  complemento cita bolsa-tuaregue, que não existe
 
-sem imagem em v1/leves-h: 236
-  lote 1: altamira-bisao | Bisonte en el Techo de Policromos, Neocueva de Altamira.jpg
-  lote 1: elandes-drakensberg | ELANDS - Eland figures in San rock art at Eland Cave, South Africa, 2017.jpg
-  lote 1: laas-geel-vaca | ASC Leiden - van de Bruinhorst Collection - Somaliland 2019 - 4584 - Red and white rock paintings of a stylized cow and a human figure in the caves of Laas Geel.jpg
-  lote 1: peruacu-geometricas | Parque Nacional Cavernas do Peruaçu Vania Passos009.png
-  lote 1: naquane-valcamonica | Capo di Ponte - Parco nazionale delle incisioni rupestri di Naquane - 2023-09-27 14-52-04 012.JPG
-  lote 1: renas-de-alta | Reinsdyr helleristninger i alta.jpg
-  lote 1: cavalos-cosquer | Panneau des chevaux - Cosquer Méditerranée.jpg
-  lote 1: barcos-de-tanum | Rock carving Vitlycke Tanum.JPG
-  lote 1: leao-twyfelfontein | Twyfelfontein-Gravure rupestre-Girafe et lion.jpg
-  lote 1: estandarte-de-ur | Standard of Ur - Peace.jpg
-  lote 1: leoes-de-assurbanipal | Lion Hunt of Ashurbanipal - dying lions.jpg
-  lote 1: mapa-babilonico | The Babylonian map of the world, from Sippar, Mesopotamia..JPG
-  lote 1: tributo-de-tiro | Balawat gate, detail of one of the bands, from Balawat.jpg
-  lote 1: navio-de-karatepe | Karatepe North Gate Nkr galley 5286 edit.jpg
-  lote 1: gansos-de-meidum | Ocas de Meidum (completo en alta resolución).jpg
-  lote 1: mapa-das-minas-de-ouro | TurinPapyrus1.jpg
-  lote 1: livro-dos-mortos-hunefer | The judgement of the dead in the presence of Osiris.jpg
-  lote 1: zodiaco-de-dendera | Zodiaque de Dendéra - Musée du Louvre Antiquités Egyptiennes D 38 ; E 13482.jpg
-  lote 1: nubios-de-huy | Nubian Tribute Presented to King Tutankhamun, Tomb of Huy MET DT221112.jpg
-  lote 1: salto-do-touro | Bull leaping minoan fresco archmus Heraklion.jpg
-  lote 1: polvo-de-palaikastro | AMI - Oktopusvase.jpg
-  lote 1: dioniso-de-exequias | Exekias Dionysos Staatliche Antikensammlungen 2044 n2.jpg
-  lote 1: ulisses-e-as-sereias | Odysseus Sirens BM E440 n2.jpg
-  lote 1: peixes-de-pompeia | Fish Catalogue MAN Napoli Inv120177 n01.jpg
-  lote 1: mosaico-do-nilo | Mosaïque nilotique, Praeneste, Italie.jpg
-  lote 1: estandarte-de-mawangdui | Mawangdui painted silk funeral banner.jpg
-  lote 1: padmapani-ajanta | Bodhisattva Padmapani, cave 1, Ajanta, India.jpg
-  lote 1: corredores-moche | Bottle, Warriors MET 64.228.4.jpeg
-  lote 1: evangelhos-de-garima | Garima-Gospels-1.jpg
-  lote 1: dioscorides-de-viena | Wiener Dioskurides Staphis agria.jpg
-  lote 1: livro-de-kells | Book of Kells fol 32v - Faksimile Verlag.jpg
-  lote 1: santana-de-faras | Faras - Saint Anne - Google Art Project.jpg
-  lote 1: cometa-de-bayeux | Bayeux Tapestry scene32 Halley comet.jpg
-  lote 1: elefante-e-dragao | Elephant-and-dragon-from-bl-harley-3244-f-39v-206e31.jpg
-  lote 1: ventos-de-hildegarda | Studies in the history and method of science (1917) (14788701323).jpg
-  lote 1: ursa-maior-de-al-sufi | Al Sufi - Book of Fixed Stars - Ursa Major (The Great Bear) - Bodleian Library - Marsh 144(illustrationonly).jpg
-  lote 1: leao-da-babilonia | Striding Lion 2 from Processional Way in Babylon, Neo-Babylonian Period, c. 604-562 BC, molded and glazed brick - Oriental Institute Museum, University of Chicago - DSC07258.JPG
-  lote 1: mapa-de-al-idrisi | Tabula Rogeriana 1929 copy by Konrad Miller.jpg
-  lote 1: leao-de-villard | Villard de Honnecourt. Schetsboek Leeuw (Fol. 24v.), GD017299.jpg
-  lote 1: coelhos-e-macacos-de-kozanji | Chouju 1st scroll-01.jpg
-  lote 1: viajantes-de-fan-kuan | Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg
-  lote 1: grous-de-huizong | 瑞鹤图（亮版）.jpg
-  lote 1: leoes-de-maragha | Ibn Bukhtishu - Manafi' al-Hayawan - Folio II Recto.png
-  lote 1: navio-de-tangelgarda | Vikings Tängelgårda image stone Gotland - 25901894206 Swedish History Museum (Historiska museet) MuseumsPartner exhibition "Vikings Beyond the legend" Australian National Maritime Museum Sydney 2013.jpg
-  lote 1: livro-de-flatey | GKS 1005 fol., 0005v - 15.jpg
-  lote 1: codice-de-dresden | Dresden Codex p09.jpg
-  lote 1: navio-de-borobudur | Borobudur Ship - relief.JPG
-  lote 2: agua-leonardo | Leonardo da Vinci - RCIN 912660, v, Studies of water c.1510-12.jpg
-  lote 2: helice-leonardo | Vis aerienne Luc Viatour.jpg
-  lote 2: planta-leonardo | Leonardo da Vinci - A star-of-Bethlehem and other plants, c.1506-12.jpg
-  lote 2: tempestade-leonardo | Leonardo da Vinci - A storm over a valley, c.1506-10.jpg
-  lote 2: lebre-durer | Albrecht Dürer - Hare, 1502 - Google Art Project.jpg
-  lote 2: tufo-durer | Albrecht Dürer - The Large Piece of Turf, 1503 - Google Art Project.jpg
-  lote 2: trento-durer | Albrecht Dürer - Trient, von Norden gesehen (1495).jpg
-  lote 2: ceu-durer | Albrecht Dürer, The Northern Celestial Hemisphere, 1515, NGA 43181.jpg
-  lote 2: elefante-hanno | Raffael - Schule - Der Elefant Hanno, KdZ 17949.jpg
-  lote 2: navio-bruegel | Armed Three-master with Daedalus and Icarus in the Sky from The Sailing Vessels MET DP818239.jpg
-  lote 2: alpes-bruegel | Large Alpine Landscape MET DP826010.jpg
-  lote 2: poupas-pisanello | Pisanello, disegni, louvre 2467.jpg
-  lote 2: milho-fuchs | Turcicum plant from 'De historia...' Wellcome L0051255.jpg
-  lote 2: tres-artistas-fuchs | Portraits of the three engravers of Fuchs' 'De Historia...' Wellcome L0035316.jpg
-  lote 2: agave-ligozzi | Agave americana00a.jpg
-  lote 2: libelulas-hoefnagel | Joris Hoefnagel, Animalia Rationalia et Insecta (Ignis) - Plate LIV, c. 1575-1580, NGA 69719.jpg
-  lote 2: cairo-braun | Braun Cairo UBHD.jpg
-  lote 2: carta-marina-olaus | Carta Marina.jpeg
-  lote 2: monstros-munster | 1570 edition of Sebastian Münster's Chart of Sea Monsters.jpg
+sem imagem em v1/leves-h: 1
   lote 2: tenochtitlan-mendoza | CodexMendoza01.jpg
-  lote 2: plumas-florentino | Chapter on feather work (amantecayotl) in Book 9 of the Florentine Codex, 1577.jpg
-  lote 2: brasil-atlas-miller | Brazil 16thc map.jpg
-  lote 2: abacaxi-thevet | Nana Thevet 1557 89v.png
-  lote 2: akbar-hawai | Akbar domptant l'éléphant Hawai.jpg
-  lote 2: alexandre-mar | Alexander is Lowered into the Sea.jpg
-  lote 2: morcegos-babur | Zahir al-Din Muhammad Babur - Birds of Hindustan - Bats and Ducks - Walters W59629A - Full Page.jpg
-  lote 2: guerreiro-benin | Plaque- Warrior and Attendants MET DT1231.jpg
-  lote 2: urpu-inca | Storage Jar (Aryballus) MET DP-13440-011.jpg
-  lote 2: estrelas-al-sufi | Kitab suwar al-kawakib al-thabita (Book of the Images of the Fixed Stars) of al-Sufi MET DP232478 illustration only).jpg
-  lote 2: marcos-etiopia | Saint Mark from MS 105 (Getty museum) - Ethiopian Gospel Book FOL. 82V.jpg
-  lote 2: istambul-matrakci | Matrakçı Nasuh - İstanbul.jpg
-  lote 2: bagda-matrakci | Baghdad, Folios 47b-48a, Beyan-ı Menazil by Matrakçı Nasuh, 944 AH 1537 CE. Istanbul University Library, Ms. No. 5964.jpg
-  lote 2: observatorio-taqi | Taqi al din.jpg
-  lote 2: amanohashidate-sesshu | Sesshu - View of Ama-no-Hashidate.jpg
-  lote 2: volta-dai-jin | Dai Jin-Traveling in Spring Returning at Night.jpg
-  lote 2: malaios-casanatense | Malays from the Malacca Sultanate Codice Casanatense.jpg
-  lote 2: naires-casanatense | Codice Casanatense Nayars.jpg
-  lote 2: fra-mauro | (Venice) Fra'Mauro's World Map - Biblioteca Nazionale Marciana.jpg
-  lote 2: viladestes | Mecia de Viladestes. Carte marine de l'océan Atlantique Nord-Est, de la mer Méditerranée, de la mer Noire, de la mer Rouge. 1413.jpg
-  lote 2: la-cosa | 1500 map by Juan de la Cosa rotated.jpg
-  lote 2: waldseemuller | Waldseemuller map 2.jpg
-  lote 2: kangnido | GeneralMapOfDistancesAndHistoricCapitals.jpg
-  lote 2: tenochtitlan-1524 | Map of Tenochtitlan and Gulf of Mexico, 1524.jpg
-  lote 2: islandia-ortelius | Island 1590 Theatrum Orbis Terrarum Ortelius.jpg
-  lote 2: boturini | Tira-1.jpg
-  lote 3: passaros-do-sul-bayer | Johann Bayer - Uraniometria - Southern Birds.jpg
-  lote 3: estrela-kepler | Kepler 1606 De Stella nova in pede serpentarii.png
-  lote 3: nova-franca-champlain | Samuel de Champlain Carte geographique de la Nouvelle France.jpg
-  lote 3: plantio-guaman-poma | Guamán Poma 1615 1165 diciembre.png
-  lote 3: mapa-selden | SeldenMap1624.jpg
-  lote 3: nilgai-mansur | "Study of a Nilgai (Blue Bull)", Folio from the Shah Jahan Album MET DP240655.jpg
-  lote 3: dodo-savery | Edwards' Dodo.jpg
-  lote 3: matsushima-sotatsu | Tawaraya Sotatsu - Waves at Matsushima - Google Art Project.jpg
-  lote 3: elefante-rembrandt | Rembrandt Harmenszoon van Rijn - An Elephant, 1637 - Google Art Project.jpg
-  lote 3: mercado-recife-wagener | Zacharias Wagner - Mercado de escravos no Recife.jpg
-  lote 3: capivara-post | Frans post, rio san francisco e forte maurizio con un cabiai in primo piano, 1639.JPG
-  lote 3: mohua-gilsemans | Gilsemans 1642.jpg
-  lote 3: frutas-do-brasil-eckhout | Albert Eckhout 1610-1666 Brazilian fruits.jpg
-  lote 3: lua-hevelius | Hevelius Map of the Moon 1647.jpg
-  lote 3: concha-rembrandt | B159 Rembrandt.jpg
-  lote 3: shah-jahan-rembrandt | Rembrandt van Rijn - Shah Jahan - 1978.38 - Cleveland Museum of Art.tif
-  lote 3: volga-olearius | "Nova & Accurata Wolgae Fluminis, olim Rha dicti, delineatio - Auctore Adamo Oleario." (22073331369).jpg
-  lote 3: saturno-huygens | Huygens Saturn.jpg
-  lote 3: fogo-da-terra-kircher | Kircher, Athanasius — Mundus Subterraneus — Subterraneus Pyrophylaciorum - (colored · cropped-out lower text) — 1664.jpg
-  lote 3: vesuvio-kircher | "Typus Montis Vesuvii Prout ab Authore Aº 1638 visus fuit" (22204638506).jpg
-  lote 3: torre-de-porcelana-nieuhof | Nieuhof-Ambassade-vers-la-Chine-1665 0789.tif
-  lote 3: paraiba-vingboons | Johannes Vingboons - Paraijba (1665).jpg
-  lote 3: potala-grueber | Athanasii Kircheri... China monumentis (1667) "Archis Bietala in qua habitat magnus Lama" (22033792703).jpg
-  lote 3: benin-dapper | AMH-6859-KB View of the city of Benin.jpg
-  lote 3: tanger-hollar | Prospect of the inner part of Tangier MET DP823355.jpg
-  lote 3: geografo-vermeer | Johannes Vermeer - The Geographer - Google Art Project.jpg
-  lote 3: baleeiros-storck | Walvisvangst bij de kust van Spitsbergen - Dutch whalers near Spitsbergen (Abraham Storck, 1690) - Original colors image.jpg
-  lote 3: constantinopla-piri-reis | Piri Reis - Map of the City of Constantinople - Walters W658370B - Full Page.jpg
-  lote 3: mangazeia-witsen | Witsen - Nova Mangazeia.jpg
-  lote 3: barco-shitao | Shitao - Reminiscences of Qinhuai River - 1966.31.8 - Cleveland Museum of Art.tiff
-  lote 3: bichinhos-leeuwenhoek | Bacteria from Leeuwenhoek, Arcana naturae, 1695 Wellcome M0010661.jpg
-  lote 3: castor-codex-canadensis | Codex canadensis, p. 37.jpg
-  lote 3: selenga-remezov | Карта Селенги, Ремезов С. У..JPG
-  lote 3: terra-do-sul-vlamingh | AMH-6616-NA Map of the South Land, that is Australia.jpg
-  lote 3: kangxi-monte-tai | 清 王翬 等 康熙南巡圖 （卷三- 濟南至泰山） 卷-The Kangxi Emperor's Southern Inspection Tour, Scroll Three- Jinan to Mount Tai MET DP105297.jpg
-  lote 3: bussola-halley | Halley isogonic 1701.jpg
-  lote 3: iris-de-korin | KORIN-Irises-R.jpg
-  lote 3: persepolis-de-bruijn | Cornelis de Bruijn apadana.png
-  lote 3: aranhas-merian | Metamorphosis insectorum surinamensium (Pl. 18) BHL41398715.jpg
-  lote 3: sereia-de-ambon-fallours | Samuel Fallours watercolour of a mermaid.png
-  lote 3: santiago-frezier | Plan de la ville de Santiago capitale du Royaume de Chili scituée par 33d. 40'de lati.de australe a 28 lieues du port de Valparaisso dans la Mer du Sud - Frézier - btv1b8596605s.jpg
-  lote 3: mapa-catawba | (Map of the several nations of Indians to the Northwest of South Carolina). LOC 2005625337.jpg
-  lote 3: cem-cavalos-castiglione | One Hundred Horses (part1).jpg
-  lote 3: montanhas-de-diamante-jeong-seon | Geumgangjeondo.jpg
-  lote 3: clara-oudry | Jean-Baptiste Oudry - Rhinozeros Clara (1749).jpg
-  lote 4: cabo-hodges | Hodges cape-good-hope.jpg
-  lote 4: canguru-stubbs | The Kongouro from New Holland (Kangaroo) NMM ZBA5754 (cropped).jpg
-  lote 4: ganso-forster | Forster Chloephaga picta.jpg
-  lote 4: marreca-forster | Forster Anas georgica.jpg
-  lote 4: tana-hodges | The Landing at Tana one of the New Hebrides, by William Hodges.jpg
-  lote 4: matavai-hodges | Hodges, Resolution and Adventure in Matavai Bay.jpg
-  lote 4: cameta-freire | Cametá (PA).jpg
-  lote 4: kalaniopuu-webber | Tereoboo, King of Owyhee, bringing presents to Captain Cook by John Webber.jpg
-  lote 4: lontra-webber | Sea Otter.png
-  lote 4: ilha-de-pascoa-laperouse | Plan de l'Isle de Paque (1797).jpg
-  lote 4: franklinia-bartram | Franklinia alatamaha Bartram.jpg
-  lote 4: ikotoi-kakizaki | Ishu Retsuzo by Kakizaki Hakyo.jpg
-  lote 4: taj-mahal-daniell | Oriental Scenery Fig 18.jpg
-  lote 4: emus-lesueur | Baudin emus.jpg
-  lote 4: angra-westall | Part of King George III Sound, on the South Coast of New Holland, December 1801.jpg
-  lote 4: chimborazo-humboldt | Vues des Cordilleres; planches Wellcome L0016378.jpg
-  lote 4: mapa-lewis-clark | Map of Lewis and Clark's Track, Across the Western Portion of North America, published 1814.jpg
-  lote 4: atol-choris | Choris, Krusenstern Islands.jpg
-  lote 4: obelisco-fayoum | Fayoum (Fayyûm). Vue et détails de l'obélisque de Begyg (Begig) (NYPL b14212718-1268166).jpg
-  lote 4: abu-simbel-belzoni | Abu Simbel; two temples seen from across the Nile river. Col Wellcome V0014703.jpg
-  lote 4: navio-holandes-nagasaki | Dutch ship in Nagasaki c 1820.jpg
-  lote 4: ombos-belzoni | View of the ruins of Ombos and adjacent country illustration from the kings tombs in Thebes by Giovanni Battista Belzoni (1778-1823) from Plates illustrative of the researches and operations in Egypt and Nubia (1820).jpg
-  lote 4: tuaregues-lyon | Tuarick in a Shirt of Leather, Tuarick of Aghades.jpg
-  lote 4: nuvens-constable | John Constable - Cloud Study - Google Art Project.jpg
-  lote 4: presidio-choris | Victor Adam after Louis Choris - Vue du Presidio san Francisco, 1822.jpg
-  lote 4: mar-de-gelo-friedrich | Caspar David Friedrich - Das Eismeer - Hamburger Kunsthalle - 02.jpg
-  lote 4: peixes-keiga | Naturalis Biodiversity Center - RMNH.ART.309-Anguilla japonica-Silurus asotus-Plecoglossus altivelis-Salanx-Neosalanx-Carassius sp.-Kawahara Keiga-1823-1829-Siebold Collection-pencil drawing-water colour.jpeg
-  lote 4: periquito-carolina-audubon | 26 Carolina Parrot.jpg
-  lote 4: grande-onda-hokusai | Tsunami by hokusai 19th century.jpg
-  lote 4: nagasaki-keiga | Kawahara Nagasaki.jpg
-  lote 4: arara-de-lear | Anodorhynchus leari by Edward Lear.jpg
-  lote 4: catlin-stumickosucks | George Catlin - Buffalo Bulls Back Fat - Smithsonian.jpg
-  lote 4: santa-rosalia-rugendas | Festa de Santa Rosália AN.tif
-  lote 4: arau-gigante-audubon | 341 Great Auk.jpg
-  lote 4: banquisa-dumont-durville | Atlas pittoresque pl 025.jpg
-  lote 4: karnak-roberts | Karnacs2.jpg
-  lote 4: raposa-de-darwin | The zoology of the voyage of H.M.S. Beagle (Pl. 6) white background.jpg
-  lote 4: esfinge-roberts | The Great Sphinx, Pyramids of Gizeh-1839) by David Roberts, RA.jpg
-  lote 4: temeraire-turner | The Fighting Temeraire, JMW Turner, National Gallery.jpg
-  lote 4: tentilhao-do-cacto-gould | Cactornis assimilis.jpg
-  lote 4: terra-adelia-lebreton | Reconnaissance de la Terre Adelie, le 20 Janvier 1840.jpg
-  lote 4: mauna-loa-agate | Wilkes campsite.jpg
-  lote 4: nevasca-turner | Joseph Mallord William Turner - Snow Storm - Steam-Boat off a Harbour's Mouth - WGA23178.jpg
-  lote 4: tulum-catherwood | TulumCatherwood1844.jpg
-  lote 4: tentilhoes-gould | Darwin's finches by Gould.jpg
-  lote 4: vincennes-wilkes | Vincennes.png
-  lote 4: erebus-terror-carmichael | 'Erebus' and 'Terror' in the Antarctic RMG BHC1215.tiff
-  lote 6: navio-qalaherriaq | Anchor Ship, Qalaherriaq.jpg
-  lote 6: marfim-angokwazhuk | Engraved walrus tusk by Angokwazhuk (Happy Jack).JPG
-  lote 6: renas-turi | Johan Turi Rajd.jpg
-  lote 6: cavaleiro-arapaho | Horse and Rider (Henderson Ledger Artist A) MET DP258293.jpg
-  lote 6: codice-nuttall | Codex Zouche-Nuttall 02.jpg
-  lote 6: mapa-quetzalecatzin | Codex Quetzalecatzin.jpg
-  lote 6: codice-dresden | Dresden Codex pp.58-62 78.jpg
-  lote 6: quipu-inca | Fragmentary quipu (khipu), a main cord with top, subsidiary, & tertiary cords, Inca, Peru, Late Horizon, 1476-1534 AD, cotton, plant & camelid fiber, indigo & red dye - Dallas Museum of Art - DSC04704.jpg
-  lote 6: tunica-inca | Inca Tunic.jpg
-  lote 6: quero-inca | Quero con la representación del Inca en majestad. 1400-1533 d. C. Museo de América.jpg
-  lote 6: prato-marajoara | Plate MET 2005.461 a.jpg
-  lote 6: livro-aron | Kaladlit okalluktualliait, kalâdlisut kablunatudlo, by Aron of Kangeq, L. Møller, Godthaab, Greenland, 1859-1863 - Peabody Museum, Harvard University - DSC06069.jpg
-  lote 6: contagem-invernos | South dakota, lakota, autore orso nero (mato sapo) da cane solitario (lone dog), conta degli inverni, 1900 ca.jpg
-  lote 6: mapa-campos-nippur | Babylonian cuneiform tablet with a map from Nippur 1550-1450 BCE.jpg
-  lote 6: taca-fenicia | Phoenician - Bowl with Hunting Scene - Walters 57705.jpg
-  lote 6: jardim-ninive | Lush orchards and garderns of Ashurbanipal's palace with irrigation canals fed from an aqueduct, North Palace, Nineveh, 645-640 BC, Exhibition- I am Ashurbanipal king of the world, king of Assyria.jpg
-  lote 6: camelo-persepolis | Persepolis relief with camel.jpg
-  lote 6: bolsa-tuaregue | Dromedary saddle bag Quai Branly 71.1895.46.5.jpg
-  lote 6: ceramica-cabila | Poterie kabyle 4.jpg
-  lote 6: navio-san | San Rock art, tall ship.jpg
-  lote 6: placa-benin | Plaque- Two Portuguese with Manillas MET DT6559.jpg
-  lote 6: evangelho-etiopia | Illuminated Gospel MET DP109449.jpg
-  lote 6: porta-kilwa | Kilwa door in National Museum Tanzania.jpg
-  lote 6: corroboree-barak | William BARAK - Wurundjeri people - Corroboree - Google Art Project.jpg
-  lote 6: emas-mcrae | Tommy McRAE - Kwatkwat people - Black fellow emu hunting-Sketchbook of Aboriginal activities - Google Art Project.jpg
-  lote 6: caixa-papahou | Treasure Box (Papahou) MET DP140637.jpg
-  lote 6: hana-maui | Hana Ma Maui.jpg
-  lote 6: mapa-mattang | (Marshall Islands stick chart, Mattang type). LOC 2010586180.jpg
-  lote 6: mapa-rebbelib | Marshall Islands stick chart, Rebbelib type. LOC 2010586182.jpg
-  lote 6: tabua-mamari | Rongorongo C-a Mamari.jpg
-  lote 6: macaco-nasca | Bottle, Monkey MET DP234684.jpg
-  lote 6: manto-paracas | Paracas style - Ceremonial mantle with representations of supernatural beings with appendages emerging from their bo... - Google Art Project.jpg
-  lote 6: siapo-samoa | Siapo mamanu (tapa cloth) - Google Art Project.jpg
-  lote 6: navio-ryukyu | Ryukyu Tribute Ship Folding Screen Kyoto University Museum.png
-  lote 6: manto-ainu | Coat, Ainu, Hokkaido, 1800s AD, attus (bast fiber) - Tokyo National Museum - Ueno Park, Tokyo, Japan - DSC09077.jpg
-  lote 6: mapa-tuden | SetsenHanAimagTudenBanner.jpg
-  lote 6: arjuna-ketut-gede | Arjuna shoots from his chariot which is driven by Kresna. The chariot is drawn by the horses Sénya and Ibrapuspa, Or. 3390 174.tiff
-  lote 6: tampan-lampung | 'Tampan' (ship cloth) from Lampung, Sumatra, Indonesia, 19th century, Honolulu Museum of Art, 9744.1.JPG
-  lote 6: mapa-ciela | Facsimile of the Ciéla Map.jpg
-  lote 6: caca-sakcagozu | Hittite lion-hunt scene from Sakçagözü, Turkey. C. 750 BCE. Pergamon Museum.jpg
-  lote 6: mapa-cuauhtinchan | Mapa de Cuautinchan II.jpeg
-  lote 6: mestre-shantarakshita | Shantirakshita - Google Art Project.jpg
-  lote 6: tabriz-matrakci | Matrakçı Nasuh Map of Tabriz.JPG
-  lote 6: kinzembe-kongo | Kinzembe or Zamba kya Mfumu, Kongo-related people, Democratic Republic of Congo, or Angola, possibly 19th century AD, raffia palm fiber - Textile Museum, George Washington University - DSC09766.JPG
-  lote 6: rafia-kuba | Fabric, raffia - Kuba - Royal Museum for Central Africa - DSC05968.JPG
-  lote 6: pedra-tjangvide | Tjängvide.jpg
-  lote 6: pente-kandy | Ceylon, 17th-18th century - Comb with Devi and Attendants - 1966.148 - Cleveland Museum of Art.tif
-  lote 6: liteira-chimu | Chimú style - Detail of Chimú mantle - Google Art Project.jpg
-  lote 6: kailua-kepohoni | View of the countryback of Kailua, ca. 1836. Drawn by Miss Thurston, engraved by Kepohoni.jpg
-  lote 6: masi-fiji | Tapa Cloth (Fiji), 19th century (CH 18344477).jpg
-  lote 6: manta-dine | Chief's blanket MET DP-17955-001.jpg
-  lote 6: mapa-meddo | (Marshall Islands stick chart, Meddo type). LOC 2010586181.jpg

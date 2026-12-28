@@ -1,0 +1,260 @@
+{
+ "investigator-cresswell": {
+  "chave": "HMS_Investigator__Banks_Island__1851_-8db9047d",
+  "w": 1600,
+  "h": 1172
+ },
+ "cabo-crozier-wilson": {
+  "chave": "Cape_Crozier_-_Watercolor_by_Wilson-a3ad941a",
+  "w": 1600,
+  "h": 1004
+ },
+ "ursos-payer": {
+  "chave": "Julius_Payer_B_renjagd_auf_Franz-Josef-Land-eb0dfc83",
+  "w": 1600,
+  "h": 1166,
+  "fora": true,
+  "motivo": "Tela escura e pouco legível a 800 px, sem data nem acervo em fonte; a cena de caça descrita não se confirma."
+ },
+ "aurora-nansen": {
+  "chave": "Nansen_-_Nord_i_T_keheimen__woodcut_3-e365020b",
+  "w": 1600,
+  "h": 842
+ },
+ "panther-bradford": {
+  "chave": "An_Arctic_Summer-_Boring_Through_the_Pack_in_Melville_Bay_ME-ef07d15d",
+  "w": 1600,
+  "h": 1066
+ },
+ "aurora-church": {
+  "chave": "Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project-96baa27b",
+  "w": 1600,
+  "h": 1077
+ },
+ "cotopaxi-church": {
+  "chave": "Cotopaxi_church-f87506f9",
+  "w": 1600,
+  "h": 947
+ },
+ "rochosas-bierstadt": {
+  "chave": "Albert_Bierstadt_-_The_Rocky_Mountains__Lander_s_Peak-454bda18",
+  "w": 1600,
+  "h": 958
+ },
+ "yellowstone-moran": {
+  "chave": "Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian-3cf6678",
+  "w": 1600,
+  "h": 915
+ },
+ "grand-canyon-holmes": {
+  "chave": "_Composite__Panorama_From_Point_Sublime___Parts_I-III___W_H_-7c6177f1",
+  "w": 1600,
+  "h": 336
+ },
+ "floresta-bates": {
+  "chave": "Naturalist_on_the_River_Amazons_figure_4-e125494",
+  "w": 1600,
+  "h": 1102
+ },
+ "linha-wallace": {
+  "chave": "Wallace-line1-d82c8355",
+  "w": 1600,
+  "h": 1007
+ },
+ "pirapitinga-burkhardt": {
+  "chave": "Piaractus_brachypomus__Teffe__Brazil__4_October_1865_-cce4a51c",
+  "w": 1600,
+  "h": 1499
+ },
+ "arvore-darwin": {
+  "chave": "Darwin_Tree_1837-a225bb7e",
+  "w": 1390,
+  "h": 2265
+ },
+ "gorila-wolf": {
+  "chave": "A_large_male_gorilla__Coloured_lithograph_by_J_Wolf__Wellcom-30918974",
+  "w": 1600,
+  "h": 2073
+ },
+ "kano-barth": {
+  "chave": "Barth_1857_Kano_from_Mount_Dala-374bb337",
+  "w": 1600,
+  "h": 1008
+ },
+ "chegada-timbuktu-barth": {
+  "chave": "TIMBUKTU-EINZUG-49ac0d3c",
+  "w": 1600,
+  "h": 982
+ },
+ "radiolarios-haeckel": {
+  "chave": "Radiolaria__Challenger__Plate_063-2c3e0de6",
+  "w": 1600,
+  "h": 2000
+ },
+ "retina-cajal": {
+  "chave": "Line_drawing_of_the_retina_Wellcome_L0040596-c91e8d89",
+  "w": 1600,
+  "h": 1289
+ },
+ "saturno-trouvelot": {
+  "chave": "Trouvelot_-_The_planet_Saturn_-_1874-27aa5010",
+  "w": 1600,
+  "h": 1252
+ },
+ "manchas-solares-trouvelot": {
+  "chave": "Trouvelot_-_Group_of_sun_spots_-_1875-f3ad0d2f",
+  "w": 1600,
+  "h": 1248
+ },
+ "flor-das-rochosas-walcott": {
+  "chave": "Beargrass__Xerophyllum_tenax__by_Mary_Vaux_Walcott-saam1970_-ed30be6b",
+  "w": 1600,
+  "h": 2319
+ },
+ "cratera-nasmyth": {
+  "chave": "Normal_lunar_crater_-_J__Nasmyth__LCCN2001700463-dff54d86",
+  "w": 1600,
+  "h": 1292,
+  "fora": true,
+  "motivo": "O arquivo mostra o livro aberto, com barra de cores e borda de filme Kodak. Volta se for recortado à gravura.",
+  "recorte": [
+   0.213,
+   0.208,
+   0.605,
+   0.541
+  ]
+ },
+ "marte-schiaparelli": {
+  "chave": "Mars_Atlas_by_Giovanni_Schiaparelli_1888-83de215d",
+  "w": 1600,
+  "h": 1086
+ },
+ "londres-trem-dore": {
+  "chave": "YCBA_London_a_Pilgrimage_06-c916e07",
+  "w": 1600,
+  "h": 1309,
+  "recorte": [
+   0.206,
+   0.137,
+   0.591,
+   0.583
+  ]
+ },
+ "nora-dore": {
+  "chave": "La_noria__19749434148_-8b411e1d",
+  "w": 1600,
+  "h": 1078,
+  "fora": true,
+  "motivo": "Menino nu de costas em primeiro plano; as regras vetam nudez de criança."
+ },
+ "ictiossauro-riou": {
+  "chave": "Ichthyosaur_and_Plesiosaur_1863-2ab485ea",
+  "w": 1600,
+  "h": 1015
+ },
+ "lula-nautilus-neuville": {
+  "chave": "20000_squid_Nautilus_viewbay-496c14bb",
+  "w": 1447,
+  "h": 2087
+ },
+ "lago-ngami-ryder": {
+  "chave": "Lake_Ngami__Africans_and_European_explorers_on_its_bank__Etc-1bebe3f",
+  "w": 1600,
+  "h": 1008
+ },
+ "beduinos-sargent": {
+  "chave": "Sargent_-_Study_of_Two_Bedouins__1905-6__1996_447-ec758453",
+  "w": 1600,
+  "h": 1330
+ },
+ "corrente-do-golfo-homer": {
+  "chave": "Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art-b6f6d979",
+  "w": 1600,
+  "h": 962
+ },
+ "aviso-de-nevoeiro-homer": {
+  "chave": "Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project-723b5f85",
+  "w": 1600,
+  "h": 1001
+ },
+ "komagatake-yoshida": {
+  "chave": "Yoshida_Komagatake-3c360ebd",
+  "w": 1600,
+  "h": 1035
+ },
+ "ripon-speke": {
+  "chave": "Speke_and_Grant_at_Ripon_Falls__from_1892_book_The_Story_of_-5ff190e",
+  "w": 1600,
+  "h": 2363
+ },
+ "chuva-edo-hiroshige": {
+  "chave": "Hiroshige__Sudden_shower_over_Shin-_hashi_bridge_and_Atake__-d125de8e",
+  "w": 1600,
+  "h": 2424
+ },
+ "canoa-stanley": {
+  "chave": "Through_the_dark_continent_-_or__The_sources_of_the_Nile_aro-ed37ae7e",
+  "w": 1600,
+  "h": 1166
+ },
+ "merapi-raden-saleh": {
+  "chave": "Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi__by_-438145c8",
+  "w": 1600,
+  "h": 949
+ },
+ "cavaleiro-cheyenne": {
+  "chave": "Maffet_Ledger-_Drawing_MET_DP318427-159e4e58",
+  "w": 1600,
+  "h": 892
+ },
+ "visitantes-roerich": {
+  "chave": "Nicholas_Roerich__Guests_from_Overseas-9eab6750",
+  "w": 1600,
+  "h": 1207
+ },
+ "lobo-blanca-seton": {
+  "chave": "Wild_animals_I_Have_Known_-_Lobo_and_Blanca-dab9103a",
+  "w": 1600,
+  "h": 1240
+ },
+ "barqueiro-zambeze-baines": {
+  "chave": "Zanjueelah__the_boatman_of_the_rapids__The_Victoria_Falls__Z-c9c13710",
+  "w": 1600,
+  "h": 1131
+ },
+ "terraco-timbuktu-barth": {
+  "chave": "Barth_1858_Timbuktu_from_terrace-d97dca92",
+  "w": 1600,
+  "h": 1024
+ },
+ "everest-schlagintweit": {
+  "chave": "Gaurisankar_or_Mount_Everest__Himalayas__Nepal_Wellcome_L003-287f79a3",
+  "w": 1600,
+  "h": 1318
+ },
+ "canoas-estreito-torres-baines": {
+  "chave": "Thomas_Baines_c_1855_Aboriginal_Canoes-b0d40043",
+  "w": 1600,
+  "h": 1109
+ },
+ "kosciuszko-von-guerard": {
+  "chave": "Eugene_VON_GU_Rard_-_North-east_view_from_the_northern_top_o-5b287378",
+  "w": 1600,
+  "h": 925
+ },
+ "vale-mexico-velasco": {
+  "chave": "Jos__Mar_a_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isa-ec6e96d2",
+  "w": 1600,
+  "h": 1098
+ },
+ "borda-do-ceu-flammarion": {
+  "chave": "Flammarion-8a6bf046",
+  "w": 1600,
+  "h": 1340
+ },
+ "ave-de-ali-keulemans": {
+  "chave": "The_Malay_Archipelago__Fig__29___7402228922_-3b33c2a4",
+  "w": 1600,
+  "h": 2657
+ }
+}

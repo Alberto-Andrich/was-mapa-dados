@@ -58,10 +58,10 @@
    "fr": "Hodges fut embarqué pour relever des côtes utiles à la navigation, et il s’intéresse déjà au temps et à la lumière. C’est la peinture de quelqu’un qui est sur place, loin de l’atelier londonien."
   },
   "alt": {
-   "pt": "Pintura de uma baía com navio ancorado, mar escuro, montanhas e grandes nuvens de tempestade",
-   "en": "Painting of a bay with a ship at anchor, dark sea, mountains and large storm clouds",
-   "es": "Pintura de una bahía con un barco anclado, mar oscuro, montañas y grandes nubes de tormenta",
-   "fr": "Peinture d’une baie avec un navire à l’ancre, mer sombre, montagnes et grands nuages d’orage"
+   "pt": "Pintura da montanha da Mesa e da Cidade do Cabo vistas do mar, com um navio à esquerda e nuvens de tempestade",
+   "en": "Painting of Table Mountain and Cape Town seen from the sea, with a ship on the left and storm clouds",
+   "es": "Pintura de la montaña de la Mesa y Ciudad del Cabo vistas desde el mar, con un barco a la izquierda y nubes de tormenta",
+   "fr": "Peinture de la montagne de la Table et du Cap vus de la mer, avec un navire à gauche et des nuages d’orage"
   },
   "aviso": "",
   "link": "",
@@ -271,10 +271,10 @@
    "fr": "Elle fait partie de l’inventaire de la vie aux marges de l’Antarctique dressé pendant ce voyage, quand nul ne savait ce qu’il y avait plus au sud. Le dessinateur était un jeune homme, et on consulte encore son travail."
   },
   "alt": {
-   "pt": "Aquarela de uma marreca parda vista de lado, com bico amarelo e penas manchadas",
-   "en": "Watercolour of a brown duck in profile, with a yellow bill and mottled feathers",
-   "es": "Acuarela de un pato pardo visto de lado, con pico amarillo y plumas moteadas",
-   "fr": "Aquarelle d’un canard brun vu de profil, au bec jaune et au plumage tacheté"
+   "pt": "Aquarela de uma marreca parda nadando, vista de lado, com bico amarelo e penas manchadas",
+   "en": "Watercolour of a brown duck swimming, in profile, with a yellow bill and mottled feathers",
+   "es": "Acuarela de un pato pardo nadando, visto de lado, con pico amarillo y plumas moteadas",
+   "fr": "Aquarelle d’un canard brun qui nage, vu de profil, au bec jaune et au plumage tacheté"
   },
   "aviso": "",
   "link": "",
@@ -358,7 +358,9 @@
   "fontes": [
    "https://www.rmg.co.uk/collections/objects/rmgc-object-13383",
    "https://www.rmg.co.uk/collections/objects/rmgc-object-152048"
-  ]
+  ],
+  "fora": true,
+  "motivo": "Nudez frontal adulta visível em vários moradores de Tanna, em primeiro plano; a regra é evitar, e a obra não é essencial (Hodges tem outras duas no lote)."
  },
  {
   "id": "matavai-hodges",
@@ -490,10 +492,10 @@
    "fr": "Mi-carte, mi-peinture, elle permettait au Portugal de connaître et de contrôler des bourgs lointains. Elle aide aujourd’hui à étudier les villes amazoniennes et rappelle les rameurs et pilotes autochtones qui menaient les bateaux."
   },
   "alt": {
-   "pt": "Vista panorâmica de uma vila colonial na margem de um rio largo",
-   "en": "Panoramic view of a colonial town on the bank of a wide river",
-   "es": "Vista panorámica de una villa colonial en la orilla de un río ancho",
-   "fr": "Vue panoramique d’un bourg colonial au bord d’un large fleuve"
+   "pt": "Aquarela de um rio largo com veleiros e canoas e, na outra margem, a fileira de casas de uma vila colonial",
+   "en": "Watercolour of a wide river with sailing boats and canoes and, on the far bank, the row of houses of a colonial town",
+   "es": "Acuarela de un río ancho con veleros y canoas y, en la otra orilla, la hilera de casas de una villa colonial",
+   "fr": "Aquarelle d’un large fleuve avec voiliers et pirogues et, sur l’autre rive, la rangée de maisons d’un bourg colonial"
   },
   "aviso": "",
   "link": "",
@@ -572,7 +574,9 @@
   "fontes": [
    "https://Www.wikipedia.org/wiki/File:Tereoboo,_King_of_Owyhee,_bringing_presents_to_Captain_Cook_by_John_Webber.jpg",
    "https://www.rmg.co.uk/collections/objects/rmgc-object-154134"
-  ]
+  ],
+  "fora": true,
+  "motivo": "A canoa da direita leva quatro cabeças de deuses feitas de penas (akua hulu manu), imagens sagradas dos havaianos; a regra do acervo é não mostrar imagem sagrada."
  },
  {
   "id": "lontra-webber",
@@ -621,10 +625,10 @@
    "fr": "La loutre qui valait un voyage"
   },
   "legenda": {
-   "pt": "Uma lontra-marinha estendida na margem, com o pelo desenhado fio a fio. John Webber era o artista da terceira viagem de Cook e deve tê-la desenhado em Nootka, na primavera de 1778. O bicho parece um pouco duro, de olhar assustado: no mar ele passa quase o dia todo boiando de costas.",
-   "en": "A sea otter stretched out on the shore, its fur drawn hair by hair. John Webber was the artist on Cook’s third voyage and probably drew it at Nootka in the spring of 1778. The animal looks a little stiff and startled: at sea it spends much of its day floating on its back.",
-   "es": "Una nutria marina tendida en la orilla, con el pelo dibujado hebra a hebra. John Webber era el artista del tercer viaje de Cook y debió de dibujarla en Nutka, en la primavera de 1778. El animal parece algo rígido y asustado: en el mar pasa buena parte del día flotando boca arriba.",
-   "fr": "Une loutre de mer étendue sur le rivage, au pelage dessiné poil par poil. John Webber était l’artiste du troisième voyage de Cook et l’a sans doute dessinée à Nootka, au printemps 1778. L’animal paraît un peu raide et effrayé : en mer, il passe une bonne partie du jour à flotter sur le dos."
+   "pt": "Uma lontra-marinha estendida na margem, com o pelo desenhado fio a fio. John Webber era o artista da terceira viagem de Cook e deve tê-la desenhado em Nootka, na primavera de 1778. O bicho parece um pouco duro e pesado: no mar ele passa quase o dia todo boiando de costas.",
+   "en": "A sea otter stretched out on the shore, its fur drawn hair by hair. John Webber was the artist on Cook’s third voyage and probably drew it at Nootka in the spring of 1778. The animal looks a little stiff and heavy: at sea it spends much of its day floating on its back.",
+   "es": "Una nutria marina tendida en la orilla, con el pelo dibujado hebra a hebra. John Webber era el artista del tercer viaje de Cook y debió de dibujarla en Nutka, en la primavera de 1778. El animal parece algo rígido y pesado: en el mar pasa buena parte del día flotando boca arriba.",
+   "fr": "Une loutre de mer étendue sur le rivage, au pelage dessiné poil par poil. John Webber était l’artiste du troisième voyage de Cook et l’a sans doute dessinée à Nootka, au printemps 1778. L’animal paraît un peu raide et lourd : en mer, il passe une bonne partie du jour à flotter sur le dos."
   },
   "importa": {
    "pt": "O relato da viagem contou à Europa que essas peles valiam fortunas na Ásia, e começou uma corrida de navios àquela costa. A caça quase acabou com as lontras-marinhas do Pacífico Norte.",
@@ -692,10 +696,10 @@
    "fr": "La carte revenue sans ses marins"
   },
   "legenda": {
-   "pt": "Um mapa da ilha de Páscoa, com o detalhe da baía de Cook. Foi levantado em abril de 1786 a bordo das fragatas Boussole e Astrolabe, na volta ao mundo de La Pérouse. A escala na ilha foi muito curta. Dois anos depois os dois navios se perderam no Pacífico, com suas tripulações.",
-   "en": "A map of Easter Island, with a detail of Cook’s Bay. It was surveyed in April 1786 from the frigates Boussole and Astrolabe, on La Pérouse’s voyage around the world. The stop at the island was very short. Two years later both ships were lost in the Pacific with their crews.",
-   "es": "Un mapa de la isla de Pascua, con el detalle de la bahía de Cook. Se levantó en abril de 1786 desde las fragatas Boussole y Astrolabe, en la vuelta al mundo de La Pérouse. La escala en la isla fue muy corta. Dos años después los dos barcos se perdieron en el Pacífico con sus tripulaciones.",
-   "fr": "Un plan de l’île de Pâques, avec le détail de la baie de Cook. Il fut levé en avril 1786 depuis les frégates la Boussole et l’Astrolabe, pendant le tour du monde de La Pérouse. L’escale fut très courte. Deux ans plus tard, les deux navires se perdirent dans le Pacifique avec leurs équipages."
+   "pt": "Um mapa da ilha de Páscoa, com quatro vistas da costa como se via do mar. Foi levantado em abril de 1786 a bordo das fragatas Boussole e Astrolabe, na volta ao mundo de La Pérouse. A escala na ilha foi muito curta. Dois anos depois os dois navios se perderam no Pacífico, com suas tripulações.",
+   "en": "A map of Easter Island, with four views of the coast as seen from the sea. It was surveyed in April 1786 from the frigates Boussole and Astrolabe, on La Pérouse’s voyage around the world. The stop at the island was very short. Two years later both ships were lost in the Pacific with their crews.",
+   "es": "Un mapa de la isla de Pascua, con cuatro vistas de la costa desde el mar. Se levantó en abril de 1786 desde las fragatas Boussole y Astrolabe, en la vuelta al mundo de La Pérouse. La escala en la isla fue muy corta. Dos años después los dos barcos se perdieron en el Pacífico con sus tripulaciones.",
+   "fr": "Un plan de l’île de Pâques, avec quatre vues de la côte depuis la mer. Il fut levé en avril 1786 depuis les frégates la Boussole et l’Astrolabe, pendant le tour du monde de La Pérouse. L’escale fut très courte. Deux ans plus tard, les deux navires se perdirent dans le Pacifique avec leurs équipages."
   },
   "importa": {
    "pt": "Os mapas chegaram à França porque La Pérouse mandava os papéis para casa no caminho. Publicados em 1797, são o que restou do trabalho de uma expedição inteira perdida no mar.",
@@ -704,10 +708,10 @@
    "fr": "Les cartes parvinrent en France parce que La Pérouse envoyait ses papiers en chemin. Publiées en 1797, elles sont ce qui reste du travail d’une expédition entière perdue en mer."
   },
   "alt": {
-   "pt": "Mapa antigo gravado de uma ilha triangular, com relevo sombreado e o plano de uma baía",
-   "en": "Old engraved map of a triangular island, with shaded relief and the plan of a bay",
-   "es": "Mapa antiguo grabado de una isla triangular, con relieve sombreado y el plano de una bahía",
-   "fr": "Carte ancienne gravée d’une île triangulaire, avec relief ombré et plan d’une baie"
+   "pt": "Mapa antigo gravado de uma ilha triangular, com relevo sombreado e, embaixo, quatro perfis da costa",
+   "en": "Old engraved map of a triangular island, with shaded relief and four coastal profiles below",
+   "es": "Mapa antiguo grabado de una isla triangular, con relieve sombreado y, abajo, cuatro perfiles de la costa",
+   "fr": "Carte ancienne gravée d’une île triangulaire, avec relief ombré et, en bas, quatre profils de la côte"
   },
   "aviso": "",
   "link": "",
@@ -776,10 +780,10 @@
    "fr": "Le Franklinia a disparu à l’état sauvage. Tous ceux qui vivent aujourd’hui descendent des graines rapportées par Bartram. Le dessin garde la trace de la rencontre, et la collecte a sauvé l’espèce."
   },
   "alt": {
-   "pt": "Aquarela botânica de um ramo com flores brancas de centro amarelo e folhas verdes compridas",
-   "en": "Botanical watercolour of a branch with white, yellow-centred flowers and long green leaves",
-   "es": "Acuarela botánica de una rama con flores blancas de centro amarillo y hojas verdes alargadas",
-   "fr": "Aquarelle botanique d’un rameau aux fleurs blanches à cœur jaune et aux longues feuilles vertes"
+   "pt": "Aquarela botânica de um ramo com uma grande flor branca de centro amarelo, folhas verdes, frutos e sementes",
+   "en": "Botanical watercolour of a branch with a large white, yellow-centred flower, green leaves, fruit and seeds",
+   "es": "Acuarela botánica de una rama con una gran flor blanca de centro amarillo, hojas verdes, frutos y semillas",
+   "fr": "Aquarelle botanique d’un rameau à grande fleur blanche au cœur jaune, avec feuilles vertes, fruits et graines"
   },
   "aviso": "",
   "link": "",
@@ -836,10 +840,10 @@
    "fr": "Ikotoi, chef des Aïnous d’Akkeshi"
   },
   "legenda": {
-   "pt": "Ikotoi, chefe ainu de Akkeshi, no norte do Japão, com roupa de tecido bordado. É o estudo para uma série de doze retratos. Quem pintou, em 1790, foi Kakizaki Hakyō, samurai do domínio de Matsumae, que acabara de sufocar uma revolta ainu. Os doze retratados tinham colaborado com o domínio.",
-   "en": "Ikotoi, Ainu chief of Akkeshi, in northern Japan, in richly patterned cloth. This is a study for a series of twelve portraits. The painter, in 1790, was Kakizaki Hakyō, a samurai of the Matsumae domain, which had just put down an Ainu uprising. The twelve sitters had cooperated with the domain.",
-   "es": "Ikotoi, jefe ainu de Akkeshi, en el norte de Japón, con ropa de tela bordada. Es el estudio para una serie de doce retratos. Lo pintó, en 1790, Kakizaki Hakyō, samurái del dominio de Matsumae, que acababa de sofocar una rebelión ainu. Los doce retratados habían colaborado con el dominio.",
-   "fr": "Ikotoi, chef aïnou d’Akkeshi, au nord du Japon, vêtu d’étoffes richement ornées. C’est une étude pour une série de douze portraits. Le peintre, en 1790, était Kakizaki Hakyō, samouraï du domaine de Matsumae, qui venait d’écraser une révolte aïnoue. Les douze modèles avaient coopéré avec le domaine."
+   "pt": "Ikotoi, chefe ainu de Akkeshi, no norte do Japão, com casaco aberto, roupa de dragões bordados e uma lança comprida. É o estudo a tinta para uma série de doze retratos. Quem desenhou, em 1790, foi Kakizaki Hakyō, do domínio de Matsumae, que acabara de sufocar uma revolta ainu. Os retratados tinham colaborado com o domínio.",
+   "en": "Ikotoi, Ainu chief of Akkeshi, in northern Japan, in an open coat over a robe embroidered with dragons, holding a long spear. This is an ink study for a series of twelve portraits. It was drawn in 1790 by Kakizaki Hakyō, of the Matsumae domain, which had just put down an Ainu uprising. The sitters had cooperated with the domain.",
+   "es": "Ikotoi, jefe ainu de Akkeshi, en el norte de Japón, con abrigo abierto, ropa de dragones bordados y una lanza larga. Es el estudio a tinta para una serie de doce retratos. Lo dibujó en 1790 Kakizaki Hakyō, del dominio de Matsumae, que acababa de sofocar una rebelión ainu. Los retratados habían colaborado con el dominio.",
+   "fr": "Ikotoi, chef aïnou d’Akkeshi, au nord du Japon, en manteau ouvert sur une robe brodée de dragons, une longue lance à la main. C’est une étude à l’encre pour une série de douze portraits. Elle fut dessinée en 1790 par Kakizaki Hakyō, du domaine de Matsumae, qui venait d’écraser une révolte aïnoue. Les modèles avaient coopéré avec le domaine."
   },
   "importa": {
    "pt": "O retrato dá nome e rosto a um líder ainu e mostra tecidos vindos de longe, pelo comércio do norte. Também mostra quem mandava pintar: a série servia para o domínio exibir seus aliados.",
@@ -848,10 +852,10 @@
    "fr": "Le portrait donne un nom et un visage à un chef aïnou et montre des étoffes venues de loin par le commerce du Nord. Il dit aussi qui commandait : la série permettait au domaine d’exhiber ses alliés."
   },
   "alt": {
-   "pt": "Desenho colorido de um chefe ainu com roupa longa e bordada",
-   "en": "Coloured drawing of an Ainu chief in long, patterned robes",
-   "es": "Dibujo en color de un jefe ainu con ropa larga y bordada",
-   "fr": "Dessin en couleurs d’un chef aïnou en longs vêtements ornés"
+   "pt": "Desenho a tinta, em papel rosado, de um chefe ainu de barba longa, descalço, com casaco largo, roupa bordada e lança",
+   "en": "Ink drawing on pinkish paper of a long-bearded Ainu chief, barefoot, in a loose coat and embroidered robe, with a spear",
+   "es": "Dibujo a tinta, en papel rosado, de un jefe ainu de barba larga, descalzo, con abrigo amplio, ropa bordada y lanza",
+   "fr": "Dessin à l’encre, sur papier rosé, d’un chef aïnou à longue barbe, pieds nus, en large manteau et robe brodée, avec une lance"
   },
   "aviso": {
    "pt": "Retrato feito por quem dominava o povo ainu",
@@ -863,7 +867,9 @@
   "fontes": [
    "https://older.minpaku.ac.jp/node/13473",
    "https://artscape.jp/artscape/eng/focus/1601_01.html",
-   "https://nichibun.repo.nii.ac.jp/record/7799/files/jare_036_089.pdf"
+   "https://nichibun.repo.nii.ac.jp/record/7799/files/jare_036_089.pdf",
+   "https://online.bunka.go.jp/heritages/detail/190749",
+   "https://www.teikokushoin.co.jp/files/news2/common/%E5%BA%83%E5%A0%B1%E5%AE%A4/ChiReKo/2024/2024-3/09_hsggbl_2025_01_p30_31.pdf"
   ]
  },
  {
@@ -880,12 +886,12 @@
   },
   "foto": "",
   "data": {
-   "pt": "1795",
-   "en": "1795",
-   "es": "1795",
-   "fr": "1795"
+   "pt": "1796",
+   "en": "1796",
+   "es": "1796",
+   "fr": "1796"
   },
-  "ano": 1795,
+  "ano": 1796,
   "seculo": "Século 18",
   "epoca": "s18",
   "regiao": "asia",
@@ -907,16 +913,16 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "O Taj Mahal, na bagagem de um tio e um sobrinho",
-   "en": "The Taj Mahal, brought home by an uncle and nephew",
-   "es": "El Taj Mahal, en el equipaje de un tío y su sobrino",
-   "fr": "Le Taj Mahal dans les bagages d’un oncle et de son neveu"
+   "pt": "O Taj Mahal atrás do grande portão",
+   "en": "The Taj Mahal behind its great gate",
+   "es": "El Taj Mahal detrás del gran portal",
+   "fr": "Le Taj Mahal derrière sa grande porte"
   },
   "legenda": {
-   "pt": "O túmulo de Mumtaz Mahal, mulher do imperador mogol Shah Jahan, em Agra. Thomas Daniell e o sobrinho William chegaram à Índia em 1785 e viajaram pelo país até 1794, em três longas voltas. De volta a Londres, passaram anos transformando os desenhos em 144 estampas coloridas.",
-   "en": "The tomb of Mumtaz Mahal, wife of the Mughal emperor Shah Jahan, at Agra. Thomas Daniell and his nephew William reached India in 1785 and travelled the country until 1794, on three long tours. Back in London, they spent years turning their drawings into 144 coloured prints.",
-   "es": "La tumba de Mumtaz Mahal, esposa del emperador mogol Shah Jahan, en Agra. Thomas Daniell y su sobrino William llegaron a la India en 1785 y recorrieron el país hasta 1794, en tres largos viajes. De vuelta en Londres, pasaron años convirtiendo los dibujos en 144 láminas en color.",
-   "fr": "Le tombeau de Mumtaz Mahal, épouse de l’empereur moghol Shah Jahan, à Agra. Thomas Daniell et son neveu William arrivèrent en Inde en 1785 et parcoururent le pays jusqu’en 1794, en trois longues tournées. Rentrés à Londres, ils mirent des années à tirer de leurs dessins 144 planches en couleurs."
+   "pt": "Na frente está o grande portão de pedra vermelha e mármore. O Taj Mahal, túmulo de Mumtaz Mahal, aparece menor, à esquerda, com a cúpula branca. Thomas Daniell e o sobrinho William viajaram pela Índia de 1785 a 1794. De volta a Londres, passaram anos transformando os desenhos em 144 estampas coloridas.",
+   "en": "In front stands the great gate of red stone and marble. The Taj Mahal, tomb of Mumtaz Mahal, looks smaller, on the left, with its white dome. Thomas Daniell and his nephew William travelled through India from 1785 to 1794. Back in London, they spent years turning their drawings into 144 coloured prints.",
+   "es": "Delante está el gran portal de piedra roja y mármol. El Taj Mahal, tumba de Mumtaz Mahal, aparece más pequeño, a la izquierda, con la cúpula blanca. Thomas Daniell y su sobrino William viajaron por la India de 1785 a 1794. De vuelta en Londres, pasaron años convirtiendo los dibujos en 144 láminas en color.",
+   "fr": "Au premier plan se dresse la grande porte de pierre rouge et de marbre. Le Taj Mahal, tombeau de Mumtaz Mahal, paraît plus petit, à gauche, avec son dôme blanc. Thomas Daniell et son neveu William voyagèrent en Inde de 1785 à 1794. Rentrés à Londres, ils tirèrent de leurs dessins 144 planches en couleurs."
   },
   "importa": {
    "pt": "Por estas folhas muitos europeus viram a arquitetura da Índia com alguma exatidão. Elas também servem a quem estuda os monumentos, porque mostram como estavam no fim do século 18.",
@@ -925,16 +931,17 @@
    "fr": "Par ces feuilles, beaucoup d’Européens virent l’architecture de l’Inde avec une certaine exactitude. Elles servent aussi à ceux qui étudient les monuments, car elles montrent leur état à la fin du XVIIIe siècle."
   },
   "alt": {
-   "pt": "Gravura colorida do Taj Mahal, com a cúpula branca e os minaretes",
-   "en": "Coloured print of the Taj Mahal, with its white dome and minarets",
-   "es": "Lámina en color del Taj Mahal, con la cúpula blanca y los minaretes",
-   "fr": "Planche en couleurs du Taj Mahal, avec son dôme blanc et ses minarets"
+   "pt": "Gravura colorida do grande portão do Taj Mahal, com arcos e torres, e o túmulo de cúpula branca ao fundo, à esquerda",
+   "en": "Coloured print of the great gate of the Taj Mahal, with arches and turrets, and the white-domed tomb behind on the left",
+   "es": "Lámina en color del gran portal del Taj Mahal, con arcos y torres, y la tumba de cúpula blanca al fondo, a la izquierda",
+   "fr": "Planche en couleurs de la grande porte du Taj Mahal, avec arcs et tourelles, et le tombeau au dôme blanc au fond à gauche"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://dpul.princeton.edu/picturesque/catalog/k0698d881",
-   "https://royalacademy.org.uk/art-artists/work-of-art/the-taje-mahel-at-agra"
+   "https://royalacademy.org.uk/art-artists/work-of-art/the-taje-mahel-at-agra",
+   "https://dagworld.com/daniell-the-taje-mahal-at-agra.html"
   ]
  },
  {
@@ -996,10 +1003,10 @@
    "fr": "Les deux émeus nains disparurent en quelques années. Les derniers de l’île King moururent à Paris en 1822, loin de chez eux. Des dessins comme celui-ci comptent parmi leurs rares portraits."
   },
   "alt": {
-   "pt": "Gravura colorida de dois emus adultos de tamanhos diferentes com filhotes listrados",
-   "en": "Coloured engraving of two adult emus of different sizes with striped chicks",
-   "es": "Grabado en color de dos emúes adultos de distinto tamaño con crías rayadas",
-   "fr": "Gravure en couleurs de deux émeus adultes de tailles différentes avec des poussins rayés"
+   "pt": "Gravura colorida de dois emus adultos, um em pé e outro deitado, com três filhotes, dois deles listrados",
+   "en": "Coloured engraving of two adult emus, one standing and one lying down, with three young, two of them striped",
+   "es": "Grabado en color de dos emúes adultos, uno de pie y otro echado, con tres crías, dos de ellas rayadas",
+   "fr": "Gravure en couleurs de deux émeus adultes, l’un debout et l’autre couché, avec trois petits, dont deux rayés"
   },
   "aviso": "",
   "link": "",
@@ -1055,10 +1062,10 @@
    "fr": "La première escale de Flinders en Australie"
   },
   "legenda": {
-   "pt": "Uma baía do sudoeste da Austrália, vista por entre as árvores. William Westall tinha 20 anos quando chegou ali, em dezembro de 1801, no Investigator de Matthew Flinders. Pintou a tela em Londres, anos depois, a partir dos esboços. O museu avisa que é difícil achar no terreno o ponto exato que ela mostra.",
-   "en": "A bay in south-western Australia, seen through trees. William Westall was twenty when he arrived there in December 1801, on Matthew Flinders’s Investigator. He painted the canvas in London years later, from his sketches. The museum warns that it is hard to find on the ground the exact spot it shows.",
-   "es": "Una bahía del suroeste de Australia, vista entre los árboles. William Westall tenía 20 años cuando llegó allí, en diciembre de 1801, en el Investigator de Matthew Flinders. Pintó el lienzo en Londres, años después, a partir de sus bocetos. El museo advierte que es difícil hallar en el terreno el punto exacto.",
-   "fr": "Une baie du sud-ouest de l’Australie, vue à travers les arbres. William Westall avait vingt ans quand il y arriva, en décembre 1801, sur l’Investigator de Matthew Flinders. Il peignit la toile à Londres, des années plus tard, d’après ses croquis. Le musée prévient qu’il est difficile de retrouver l’endroit exact."
+   "pt": "Junto ao fogo, um homem e uma mulher noongar, e atrás deles uma baía do sudoeste da Austrália. William Westall tinha 20 anos quando chegou ali, em dezembro de 1801, no Investigator de Matthew Flinders. Pintou a tela em Londres, anos depois. O museu avisa que as figuras não são retratos de pessoas conhecidas.",
+   "en": "A Noongar man and woman tend a fire, and behind them lies a bay in south-western Australia. William Westall was twenty when he arrived there in December 1801, on Matthew Flinders’s Investigator. He painted the canvas in London years later. The museum warns that the figures are not portraits of known people.",
+   "es": "Junto al fuego, un hombre y una mujer noongar, y detrás de ellos una bahía del suroeste de Australia. William Westall tenía 20 años cuando llegó allí, en diciembre de 1801, en el Investigator de Matthew Flinders. Pintó el lienzo en Londres, años después. El museo advierte que las figuras no son retratos de personas conocidas.",
+   "fr": "Un homme et une femme noongar près d’un feu et, derrière eux, une baie du sud-ouest de l’Australie. William Westall avait vingt ans quand il y arriva, en décembre 1801, sur l’Investigator de Matthew Flinders. Il peignit la toile à Londres, des années plus tard. Le musée prévient que ces figures ne sont pas des portraits."
   },
   "importa": {
    "pt": "O Investigator foi o primeiro navio europeu a dar a volta completa à Austrália, segundo o museu de Greenwich. Esta é uma das dez telas que o Almirantado quis para contar a viagem.",
@@ -1067,10 +1074,10 @@
    "fr": "L’Investigator fut le premier navire européen à faire le tour complet de l’Australie, selon le musée de Greenwich. C’est l’une des dix toiles voulues par l’Amirauté pour raconter le voyage."
   },
   "alt": {
-   "pt": "Pintura de paisagem costeira australiana, com árvores em primeiro plano e uma baía ao fundo",
-   "en": "Painting of an Australian coastal landscape, with trees in the foreground and a bay beyond",
-   "es": "Pintura de un paisaje costero australiano, con árboles en primer plano y una bahía al fondo",
-   "fr": "Peinture d’un paysage côtier australien, arbres au premier plan et baie au fond"
+   "pt": "Pintura em tons dourados de um homem e uma mulher noongar junto ao fogo, entre árvores, com uma baía ao fundo",
+   "en": "Painting in golden tones of a Noongar man and woman beside a fire, among trees, with a bay beyond",
+   "es": "Pintura en tonos dorados de un hombre y una mujer noongar junto al fuego, entre árboles, con una bahía al fondo",
+   "fr": "Peinture aux tons dorés d’un homme et d’une femme noongar près d’un feu, parmi les arbres, avec une baie au fond"
   },
   "aviso": "",
   "link": "",
@@ -1237,24 +1244,24 @@
   },
   "foto": "",
   "data": {
-   "pt": "1816",
-   "en": "1816",
-   "es": "1816",
-   "fr": "1816"
+   "pt": "1817 (publicado em 1822)",
+   "en": "1817 (published 1822)",
+   "es": "1817 (publicado en 1822)",
+   "fr": "1817 (publié en 1822)"
   },
-  "ano": 1816,
+  "ano": 1817,
   "seculo": "Século 19",
   "epoca": "s19",
   "regiao": "oceania",
-  "tema": "mar",
+  "tema": "navios",
   "tecnica": "litografia",
   "artista": "louis-choris",
-  "povo": "",
+  "povo": "marshalles",
   "lugar": {
-   "pt": "Tikehau, Polinésia Francesa",
-   "en": "Tikehau, French Polynesia",
-   "es": "Tikehau, Polinesia Francesa",
-   "fr": "Tikehau, Polynésie française"
+   "pt": "Atol de Ailuk, ilhas Marshall",
+   "en": "Ailuk Atoll, Marshall Islands",
+   "es": "Atolón de Ailuk, islas Marshall",
+   "fr": "Atoll d’Ailuk, îles Marshall"
   },
   "acervo": {
    "pt": "Livro de viagem de Choris (1822)",
@@ -1264,34 +1271,37 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "Um anel de coral no meio do Pacífico",
-   "en": "A ring of coral in mid-Pacific",
-   "es": "Un anillo de coral en medio del Pacífico",
-   "fr": "Un anneau de corail au milieu du Pacifique"
+   "pt": "Uma canoa à vela nas ilhas Marshall",
+   "en": "A sailing canoe in the Marshall Islands",
+   "es": "Una canoa de vela en las islas Marshall",
+   "fr": "Une pirogue à voile aux îles Marshall"
   },
   "legenda": {
-   "pt": "Uma faixa de terra rasa no horizonte: é um atol, visto pela gente do navio russo Rurik em 1816. O capitão Kotzebue o chamou de ilhas Krusenstern. O lugar já tinha nome, Tikehau, e o mundo voltou a usá-lo. Louis Choris desenhava tudo o que a viagem encontrava.",
-   "en": "A strip of low land on the horizon: an atoll, seen by the people on the Russian ship Rurik in 1816. Captain Kotzebue called it the Krusenstern Islands. The place already had a name, Tikehau, and the world has gone back to using it. Louis Choris drew everything the voyage came across.",
-   "es": "Una franja de tierra baja en el horizonte: es un atolón, visto por la gente del barco ruso Rurik en 1816. El capitán Kotzebue lo llamó islas Krusenstern. El lugar ya tenía nombre, Tikehau, y el mundo ha vuelto a usarlo. Louis Choris dibujaba todo lo que el viaje encontraba.",
-   "fr": "Une bande de terre basse à l’horizon : un atoll, vu par les gens du navire russe Rurik en 1816. Le capitaine Kotzebue le nomma îles Krusenstern. Le lieu avait déjà un nom, Tikehau, et le monde l’a repris. Louis Choris dessinait tout ce que le voyage rencontrait."
+   "pt": "Uma canoa com flutuador lateral passa com a vela triangular aberta, diante de uma praia com casas de palha e coqueiros. É o atol de Ailuk, nas ilhas Marshall, onde o navio russo Rurik esteve em 1817. O capitão Kotzebue chamou o lugar de ilhas Krusenstern. Louis Choris era o desenhista da expedição.",
+   "en": "An outrigger canoe goes by under a triangular sail, off a beach with thatched houses and coconut palms. This is Ailuk Atoll, in the Marshall Islands, where the Russian ship Rurik called in 1817. Captain Kotzebue named the place the Krusenstern Islands. Louis Choris was the expedition’s artist.",
+   "es": "Una canoa con balancín pasa con la vela triangular desplegada, frente a una playa con casas de paja y cocoteros. Es el atolón de Ailuk, en las islas Marshall, donde estuvo el barco ruso Rurik en 1817. El capitán Kotzebue llamó al lugar islas Krusenstern. Louis Choris era el dibujante de la expedición.",
+   "fr": "Une pirogue à balancier passe sous sa voile triangulaire, devant une plage bordée de maisons de paille et de cocotiers. C’est l’atoll d’Ailuk, aux îles Marshall, où le navire russe Rurik fit escale en 1817. Le capitaine Kotzebue nomma le lieu îles Krusenstern. Louis Choris était le dessinateur de l’expédition."
   },
   "importa": {
-   "pt": "Para um navio de vela, um atol era um perigo quase invisível. Desenhar o perfil da ilha ajudava os próximos a reconhecê-la. O Rurik mapeou centenas de ilhas nesta parte do oceano.",
-   "en": "For a sailing ship, an atoll was an almost invisible danger. Drawing the island’s profile helped the next crews recognise it. The Rurik mapped hundreds of islands in this part of the ocean.",
-   "es": "Para un barco de vela, un atolón era un peligro casi invisible. Dibujar el perfil de la isla ayudaba a los siguientes a reconocerla. El Rurik cartografió cientos de islas en esta parte del océano.",
-   "fr": "Pour un voilier, un atoll était un danger presque invisible. Dessiner le profil de l’île aidait les suivants à la reconnaître. Le Rurik cartographia des centaines d’îles dans cette partie de l’océan."
+   "pt": "Os desenhos de Choris estão entre os retratos mais ricos da vida nas Marshall antes da influência ocidental. Aqui os navegadores do atol aparecem na própria canoa, e o navio europeu fica fora da cena.",
+   "en": "Choris’s drawings are among the richest pictures of life in the Marshalls before Western influence. Here the sailors of the atoll appear in their own canoe, and the European ship stays out of the scene.",
+   "es": "Los dibujos de Choris están entre los retratos más ricos de la vida en las Marshall antes de la influencia occidental. Aquí los navegantes del atolón aparecen en su propia canoa, y el barco europeo queda fuera de la escena.",
+   "fr": "Les dessins de Choris comptent parmi les images les plus riches de la vie aux Marshall avant l’influence occidentale. Ici, les marins de l’atoll sont dans leur propre pirogue, et le navire européen reste hors de la scène."
   },
   "alt": {
-   "pt": "Estampa larga do mar aberto com uma ilha baixa de coral",
-   "en": "Wide print of open sea with a low coral island",
-   "es": "Lámina apaisada del mar abierto con una isla baja de coral",
-   "fr": "Planche en largeur de la haute mer avec une île basse de corail"
+   "pt": "Litografia colorida de uma canoa com vela triangular e seis pessoas a bordo, perto de uma praia com gente, casas de palha e coqueiros",
+   "en": "Coloured lithograph of a canoe with a triangular sail and six people aboard, near a beach with people, thatched houses and coconut palms",
+   "es": "Litografía en color de una canoa con vela triangular y seis personas a bordo, cerca de una playa con gente, casas de paja y cocoteros",
+   "fr": "Lithographie en couleurs d’une pirogue à voile triangulaire avec six personnes à bord, près d’une plage avec des gens, des maisons de paille et des cocotiers"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://c.enwp.org/wiki/File:Choris,_Krusenstern_Islands.jpg",
-   "https://en.wikipedia.org/wiki/Rurik_expedition"
+   "https://nla.gov.au/nla.obj-136173266/view",
+   "https://bridgemanimages.com/fr/noartistknown/title/notechnique/asset/5911583",
+   "https://micronesia.csu.edu.au/Marshalls/html/Shiplist/Ailuk.html",
+   "https://micsem.org/media/photos/europeans/12.htm"
   ]
  },
  {
@@ -1353,10 +1363,10 @@
    "fr": "Les intempéries et l’abandon ont effacé presque tout ce qui était gravé, et des dessins comme celui-ci gardent une part de ce qui est perdu. Restauré dans les années 1970, l’obélisque se dresse sur un rond-point."
   },
   "alt": {
-   "pt": "Gravura em preto e branco de um obelisco de granito caído e partido, com detalhes dos relevos",
-   "en": "Black-and-white engraving of a fallen, broken granite obelisk, with details of its reliefs",
-   "es": "Grabado en blanco y negro de un obelisco de granito caído y partido, con detalles de los relieves",
-   "fr": "Gravure en noir et blanc d’un obélisque de granit tombé et brisé, avec le détail des reliefs"
+   "pt": "Gravura em preto e branco: um obelisco caído entre palmeiras e, em volta, desenhos das faces e detalhes dele",
+   "en": "Black-and-white engraving: a fallen obelisk among palm trees and, around it, drawings of its faces and details",
+   "es": "Grabado en blanco y negro: un obelisco caído entre palmeras y, alrededor, dibujos de sus caras y detalles",
+   "fr": "Gravure en noir et blanc : un obélisque tombé parmi des palmiers et, autour, des dessins de ses faces et de ses détails"
   },
   "aviso": "",
   "link": "",
@@ -1555,10 +1565,10 @@
    "fr": "Le navire de Batavia arrive à Nagasaki"
   },
   "legenda": {
-   "pt": "Um grande navio holandês entra em Nagasaki, pintado num rolo de seda por um artista japonês. A inscrição informa que o barco vinha de Batávia, hoje Jacarta, em 1818. Pelas regras do Japão da época, os holandeses eram os únicos europeus com licença para comerciar, e cada chegada era um acontecimento.",
-   "en": "A large Dutch ship enters Nagasaki, painted on a silk scroll by a Japanese artist. The inscription says it came from Batavia, now Jakarta, in 1818. Under Japan’s rules at the time, the Dutch were the only Europeans allowed to trade, and every arrival was an event.",
-   "es": "Un gran barco holandés entra en Nagasaki, pintado en un rollo de seda por un artista japonés. La inscripción informa que venía de Batavia, hoy Yakarta, en 1818. Según las reglas del Japón de entonces, los holandeses eran los únicos europeos con permiso para comerciar, y cada llegada era un acontecimiento.",
-   "fr": "Un grand navire hollandais entre à Nagasaki, peint sur un rouleau de soie par un artiste japonais. L’inscription dit qu’il venait de Batavia, aujourd’hui Jakarta, en 1818. Selon les règles du Japon d’alors, les Hollandais étaient les seuls Européens autorisés à commercer, et chaque arrivée était un événement."
+   "pt": "Um navio holandês de velas abertas, pintado num rolo de seda por um artista japonês. A inscrição em holandês conta que ele saiu de Batávia, hoje Jacarta, e chegou a Nagasaki em 1818. Pelas regras do Japão da época, os holandeses eram os únicos europeus com licença para comerciar, e cada chegada era um acontecimento.",
+   "en": "A Dutch ship under sail, painted on a silk scroll by a Japanese artist. The Dutch inscription says it left Batavia, now Jakarta, and reached Nagasaki in 1818. Under Japan’s rules at the time, the Dutch were the only Europeans allowed to trade, and every arrival was an event.",
+   "es": "Un barco holandés con las velas desplegadas, pintado en un rollo de seda por un artista japonés. La inscripción en holandés cuenta que salió de Batavia, hoy Yakarta, y llegó a Nagasaki en 1818. Según las reglas del Japón de entonces, los holandeses eran los únicos europeos con permiso para comerciar, y cada llegada era un acontecimiento.",
+   "fr": "Un navire hollandais toutes voiles dehors, peint sur un rouleau de soie par un artiste japonais. L’inscription en néerlandais dit qu’il quitta Batavia, aujourd’hui Jakarta, et atteignit Nagasaki en 1818. Selon les règles du Japon d’alors, les Hollandais étaient les seuls Européens autorisés à commercer, et chaque arrivée était un événement."
   },
   "importa": {
    "pt": "Quase toda imagem de viagem dessa época mostra o mundo visto do convés. Aqui é o contrário: quem está em terra observa, com curiosidade e minúcia, os estrangeiros que chegam.",
@@ -1567,10 +1577,10 @@
    "fr": "Presque toutes les images de voyage de l’époque montrent le monde vu du pont. Ici, c’est l’inverse : ceux qui sont à terre observent, avec curiosité et minutie, les étrangers qui arrivent."
   },
   "alt": {
-   "pt": "Trecho de rolo de seda japonês com um grande veleiro holandês no mar",
-   "en": "Section of a Japanese silk scroll with a large Dutch sailing ship at sea",
-   "es": "Fragmento de un rollo de seda japonés con un gran velero holandés en el mar",
-   "fr": "Fragment d’un rouleau de soie japonais avec un grand voilier hollandais en mer"
+   "pt": "Pintura japonesa em seda de um veleiro holandês de três mastros no mar, com inscrições em holandês dos dois lados",
+   "en": "Japanese painting on silk of a three-masted Dutch sailing ship at sea, with Dutch inscriptions on both sides",
+   "es": "Pintura japonesa en seda de un velero holandés de tres mástiles en el mar, con inscripciones en holandés a ambos lados",
+   "fr": "Peinture japonaise sur soie d’un trois-mâts hollandais en mer, avec des inscriptions en néerlandais des deux côtés"
   },
   "aviso": "",
   "link": "",
@@ -1638,10 +1648,10 @@
    "fr": "Avant la photographie, de telles planches prouvaient ce qui tenait encore debout en Égypte. Belzoni emportait aussi des pièces pour les vendre et les envoyer à Londres : celui qui décrivait ces lieux aidait à les vider."
   },
   "alt": {
-   "pt": "Gravura colorida de ruínas de um templo egípcio em campo aberto perto do Nilo",
-   "en": "Coloured print of the ruins of an Egyptian temple in open country near the Nile",
-   "es": "Lámina en color de las ruinas de un templo egipcio en campo abierto cerca del Nilo",
-   "fr": "Planche en couleurs des ruines d’un temple égyptien en pleine campagne près du Nil"
+   "pt": "Gravura colorida das ruínas de um templo egípcio num morro junto ao Nilo, com pessoas sentadas nas pedras",
+   "en": "Coloured print of the ruins of an Egyptian temple on a hill by the Nile, with people sitting on the rocks",
+   "es": "Lámina en color de las ruinas de un templo egipcio en un cerro junto al Nilo, con personas sentadas en las piedras",
+   "fr": "Planche en couleurs des ruines d’un temple égyptien sur une butte au bord du Nil, avec des gens assis sur les rochers"
   },
   "aviso": "",
   "link": "",
@@ -1709,10 +1719,10 @@
    "fr": "Les Touaregs étaient les maîtres des routes caravanières du désert. Lyon les montre immobiles, attentif à leurs vêtements, plutôt qu’à l’attaque, comme l’Europe aimait les imaginer."
   },
   "alt": {
-   "pt": "Gravura colorida de dois homens tuaregues em pé, com túnicas, no deserto",
-   "en": "Coloured print of two Tuareg men standing, in tunics, in the desert",
-   "es": "Lámina en color de dos hombres tuaregs de pie, con túnicas, en el desierto",
-   "fr": "Planche en couleurs de deux hommes touaregs debout, en tunique, dans le désert"
+   "pt": "Gravura colorida de dois homens tuaregues em pé, de rosto velado, com túnicas e lanças, no deserto",
+   "en": "Coloured print of two Tuareg men standing, faces veiled, in tunics and holding spears, in the desert",
+   "es": "Lámina en color de dos hombres tuaregs de pie, con el rostro velado, túnicas y lanzas, en el desierto",
+   "fr": "Planche en couleurs de deux hommes touaregs debout, visage voilé, en tunique et tenant une lance, dans le désert"
   },
   "aviso": "",
   "link": "",
@@ -1841,10 +1851,10 @@
    "fr": "San Francisco quand ce n’était qu’un fort"
   },
   "legenda": {
-   "pt": "O quartel espanhol de São Francisco, baixo e isolado diante da baía, em outubro de 1816. Louis Choris, desenhista de uns 20 anos, chegou no navio russo Rurik, que procurava a passagem do Noroeste. Ele também retratou os ohlone, povo da região que vivia preso ao trabalho das missões.",
-   "en": "The Spanish fort of San Francisco, low and alone beside the bay, in October 1816. Louis Choris, an artist of about twenty, came on the Russian ship Rurik, which was looking for the Northwest Passage. He also portrayed the Ohlone, the people of the area, who were bound to labour in the missions.",
-   "es": "El cuartel español de San Francisco, bajo y aislado ante la bahía, en octubre de 1816. Louis Choris, dibujante de unos 20 años, llegó en el barco ruso Rurik, que buscaba el paso del Noroeste. También retrató a los ohlone, pueblo de la región sometido al trabajo de las misiones.",
-   "fr": "Le fort espagnol de San Francisco, bas et isolé devant la baie, en octobre 1816. Louis Choris, dessinateur d’une vingtaine d’années, arriva sur le navire russe Rurik, qui cherchait le passage du Nord-Ouest. Il fit aussi le portrait des Ohlones, peuple de la région soumis au travail des missions."
+   "pt": "O quartel espanhol de São Francisco, baixo e comprido, com a baía à direita, em outubro de 1816. Na frente, um homem a cavalo, de lança, conduz um grupo de indígenas a pé. Louis Choris chegou no navio russo Rurik, que procurava a passagem do Noroeste, e retratou também os ohlone, presos ao trabalho das missões.",
+   "en": "The Spanish fort of San Francisco, long and low, with the bay on the right, in October 1816. In front, a horseman with a lance drives a group of Native people on foot. Louis Choris came on the Russian ship Rurik, which was looking for the Northwest Passage, and also portrayed the Ohlone, bound to labour in the missions.",
+   "es": "El cuartel español de San Francisco, bajo y alargado, con la bahía a la derecha, en octubre de 1816. Delante, un hombre a caballo, con lanza, conduce a un grupo de indígenas a pie. Louis Choris llegó en el barco ruso Rurik, que buscaba el paso del Noroeste, y retrató también a los ohlone, sometidos al trabajo de las misiones.",
+   "fr": "Le fort espagnol de San Francisco, long et bas, avec la baie à droite, en octobre 1816. Devant, un cavalier armé d’une lance mène un groupe d’Autochtones à pied. Louis Choris arriva sur le navire russe Rurik, qui cherchait le passage du Nord-Ouest, et fit aussi le portrait des Ohlones, soumis au travail des missions."
   },
   "importa": {
    "pt": "Hoje há uma metrópole neste lugar. A estampa deixa ver o ponto de partida: um posto pequeno, terra de outro povo, e russos, espanhóis e indígenas disputando a mesma costa.",
@@ -1853,15 +1863,16 @@
    "fr": "Une métropole occupe aujourd’hui ce lieu. La planche montre le point de départ : un petit poste, la terre d’un autre peuple, et Russes, Espagnols et Autochtones sur une même côte disputée."
   },
   "alt": {
-   "pt": "Litografia de um forte baixo de adobe junto a uma baía, com cavaleiros e pessoas a pé em terreno aberto",
-   "en": "Lithograph of a low adobe fort beside a bay, with riders and people on foot on open ground",
-   "es": "Litografía de un fuerte bajo de adobe junto a una bahía, con jinetes y personas a pie en terreno abierto",
-   "fr": "Lithographie d’un fort bas en adobe près d’une baie, avec cavaliers et gens à pied en terrain ouvert"
+   "pt": "Litografia colorida de um forte baixo entre morros e baía; na frente, um cavaleiro com lança conduz indígenas a pé",
+   "en": "Coloured lithograph of a low fort between hills and a bay; in front, a horseman with a lance drives Native people on foot",
+   "es": "Litografía en color de un fuerte bajo entre cerros y bahía; delante, un jinete con lanza conduce a indígenas a pie",
+   "fr": "Lithographie en couleurs d’un fort bas entre collines et baie ; devant, un cavalier armé d’une lance mène des Autochtones à pied"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://www.americanjourneys.org/aj-087/summary",
+   "https://californiahistoricalsociety.blogspot.com/2017/09/meanwhile-out-west-el-presidio-de-san.html",
    "https://en.wikipedia.org/wiki/Louis_Choris",
    "https://en.wikipedia.org/wiki/Rurik_expedition"
   ]
@@ -1989,10 +2000,10 @@
    "fr": "Les poissons commandés par Siebold"
   },
   "legenda": {
-   "pt": "Enguia, bagre, carpa pequena e outros peixes de rio do Japão, reunidos numa folha só. Kawahara Keiga os pintou em Nagasaki para Philipp Franz von Siebold, médico da feitoria holandesa, entre 1823 e 1829. Siebold não podia viajar à vontade pelo país, e os olhos de Keiga trabalhavam por ele.",
-   "en": "Eel, catfish, a small carp and other Japanese river fish, gathered on a single sheet. Kawahara Keiga painted them in Nagasaki for Philipp Franz von Siebold, physician at the Dutch trading post, between 1823 and 1829. Siebold could not travel freely in the country, so Keiga’s eyes did the work for him.",
-   "es": "Anguila, siluro, una carpa pequeña y otros peces de río de Japón, reunidos en una sola hoja. Kawahara Keiga los pintó en Nagasaki para Philipp Franz von Siebold, médico de la factoría holandesa, entre 1823 y 1829. Siebold no podía viajar a su gusto por el país, y los ojos de Keiga trabajaban por él.",
-   "fr": "Anguille, silure, petite carpe et autres poissons de rivière du Japon, réunis sur une seule feuille. Kawahara Keiga les peignit à Nagasaki pour Philipp Franz von Siebold, médecin du comptoir hollandais, entre 1823 et 1829. Siebold ne pouvait voyager librement dans le pays, et les yeux de Keiga travaillaient pour lui."
+   "pt": "Enguia, bagre, carpa e outros peixes de rio do Japão, cada um com o nome em letras japonesas e latinas. Kawahara Keiga os pintou em Nagasaki para Philipp Franz von Siebold, médico da feitoria holandesa, entre 1823 e 1829. Siebold não podia viajar à vontade pelo país, e os olhos de Keiga trabalhavam por ele.",
+   "en": "Eel, catfish, carp and other Japanese river fish, each with its name in Japanese and Latin letters. Kawahara Keiga painted them in Nagasaki for Philipp Franz von Siebold, physician at the Dutch trading post, between 1823 and 1829. Siebold could not travel freely in the country, so Keiga’s eyes did the work for him.",
+   "es": "Anguila, siluro, carpa y otros peces de río de Japón, cada uno con su nombre en letras japonesas y latinas. Kawahara Keiga los pintó en Nagasaki para Philipp Franz von Siebold, médico de la factoría holandesa, entre 1823 y 1829. Siebold no podía viajar a su gusto por el país, y los ojos de Keiga trabajaban por él.",
+   "fr": "Anguille, silure, carpe et autres poissons de rivière du Japon, chacun avec son nom en lettres japonaises et latines. Kawahara Keiga les peignit à Nagasaki pour Philipp Franz von Siebold, médecin du comptoir hollandais, entre 1823 et 1829. Siebold ne pouvait voyager librement dans le pays, et les yeux de Keiga travaillaient pour lui."
   },
   "importa": {
    "pt": "Destas folhas nasceu a Fauna Japonica, livro que apresentou os bichos do Japão à ciência europeia. Keiga juntou o pincel japonês à exatidão que os naturalistas pediam, e seu nome merece ficar ao lado do de Siebold.",
@@ -2001,10 +2012,10 @@
    "fr": "De ces feuilles naquit la Fauna Japonica, livre qui présenta les animaux du Japon à la science européenne. Keiga unit le pinceau japonais à l’exactitude voulue par les naturalistes, et son nom mérite d’être à côté de celui de Siebold."
   },
   "alt": {
-   "pt": "Aquarela de vários peixes de água doce, entre eles uma enguia e um bagre, dispostos numa folha clara",
-   "en": "Watercolour of several freshwater fish, among them an eel and a catfish, arranged on a pale sheet",
-   "es": "Acuarela de varios peces de agua dulce, entre ellos una anguila y un siluro, dispuestos en una hoja clara",
-   "fr": "Aquarelle de plusieurs poissons d’eau douce, dont une anguille et un silure, disposés sur une feuille claire"
+   "pt": "Aquarela de seis peixes de rio, entre eles uma enguia e um bagre, com etiquetas escritas à mão",
+   "en": "Watercolour of six river fish, among them an eel and a catfish, with handwritten labels",
+   "es": "Acuarela de seis peces de río, entre ellos una anguila y un siluro, con etiquetas escritas a mano",
+   "fr": "Aquarelle de six poissons de rivière, dont une anguille et un silure, avec des étiquettes manuscrites"
   },
   "aviso": "",
   "link": "",
@@ -2132,10 +2143,10 @@
    "fr": "Les rameurs sous la Grande Vague"
   },
   "legenda": {
-   "pt": "Olhe primeiro para os barcos: há gente agarrada aos remos, encolhida debaixo da onda que vai quebrar. No fundo, pequeno, está o monte Fuji, a montanha mais alta do Japão. Hokusai tinha cerca de 70 anos quando desenhou esta folha para a série das vistas do Fuji. O nome do arquivo fala em tsunami, mas é onda de mar bravo.",
-   "en": "Look at the boats first: people cling to the oars, crouched under a wave about to break. Far behind, tiny, stands Mount Fuji, the highest mountain in Japan. Hokusai was about seventy when he designed this sheet for his series of views of Fuji. The file name says tsunami, but this is a wave of rough open sea.",
-   "es": "Mire primero los barcos: hay gente aferrada a los remos, encogida bajo la ola que va a romper. Al fondo, pequeño, está el monte Fuji, la montaña más alta de Japón. Hokusai tenía unos 70 años cuando dibujó esta hoja para la serie de vistas del Fuji. El archivo dice tsunami, pero es una ola de mar bravo.",
-   "fr": "Regardez d’abord les barques : des hommes agrippés aux rames se tassent sous la vague qui va déferler. Au fond, tout petit, le mont Fuji, plus haute montagne du Japon. Hokusai avait environ 70 ans quand il dessina cette feuille pour la série des vues du Fuji. Le nom du fichier parle de tsunami, mais c’est une vague de gros temps."
+   "pt": "Olhe primeiro para os barcos: há gente agarrada aos remos, encolhida debaixo da onda que vai quebrar. No fundo, pequeno, está o monte Fuji, a montanha mais alta do Japão. Hokusai tinha cerca de 70 anos quando desenhou esta folha para a série das vistas do Fuji.",
+   "en": "Look at the boats first: people cling to the oars, crouched under a wave about to break. Far behind, tiny, stands Mount Fuji, the highest mountain in Japan. Hokusai was about seventy when he designed this sheet for his series of views of Fuji.",
+   "es": "Mire primero los barcos: hay gente aferrada a los remos, encogida bajo la ola que va a romper. Al fondo, pequeño, está el monte Fuji, la montaña más alta de Japón. Hokusai tenía unos 70 años cuando dibujó esta hoja para la serie de vistas del Fuji.",
+   "fr": "Regardez d’abord les barques : des hommes agrippés aux rames se tassent sous la vague qui va déferler. Au fond, tout petit, le mont Fuji, plus haute montagne du Japon. Hokusai avait environ 70 ans quand il dessina cette feuille pour la série des vues du Fuji."
   },
   "importa": {
    "pt": "Vista daqui, a grande montanha cabe no vão de uma onda, e o trabalho no mar vem para a frente. A estampa atravessou o mundo e mudou o jeito de artistas de muitos países desenharem a água.",
@@ -2215,10 +2226,10 @@
    "fr": "Par cet îlot passèrent livres, remèdes, télescopes et plantes, dans les deux sens. Keiga paya cher d’en avoir trop vu : arrêté, il fut chassé de la ville à cause d’une vue du port."
   },
   "alt": {
-   "pt": "Vista aérea pintada de uma baía com uma ilhota em forma de leque, muitos barcos e montanhas verdes",
-   "en": "Painted bird’s-eye view of a bay with a fan-shaped islet, many boats and green mountains",
-   "es": "Vista aérea pintada de una bahía con un islote en forma de abanico, muchos barcos y montañas verdes",
-   "fr": "Vue à vol d’oiseau peinte d’une baie avec un îlot en éventail, de nombreux bateaux et des montagnes vertes"
+   "pt": "Vista aérea pintada de uma baía com uma ilhota em forma de leque, navios holandeses, juncos e morros verdes",
+   "en": "Painted bird’s-eye view of a bay with a fan-shaped islet, Dutch ships, junks and green hills",
+   "es": "Vista aérea pintada de una bahía con un islote en forma de abanico, barcos holandeses, juncos y cerros verdes",
+   "fr": "Vue à vol d’oiseau peinte d’une baie avec un îlot en éventail, des navires hollandais, des jonques et des collines vertes"
   },
   "aviso": "",
   "link": "",
@@ -2357,10 +2368,10 @@
    "fr": "Catlin a noté le visage, le nom et le rang de centaines de personnes, car il croyait ces peuples voués à disparaître. Il se trompait : les Kainai vivent toujours, dans le sud de l’Alberta, au Canada."
   },
   "alt": {
-   "pt": "Retrato pintado de um chefe kainai, de frente, com camisa ornamentada e um cachimbo na mão",
-   "en": "Painted portrait of a Kainai chief, facing forward, in an ornamented shirt with a pipe in his hand",
-   "es": "Retrato pintado de un jefe kainai, de frente, con camisa ornamentada y una pipa en la mano",
-   "fr": "Portrait peint d’un chef kainai, de face, en chemise ornée, une pipe à la main"
+   "pt": "Retrato pintado de um chefe kainai, de frente, com penas no cabelo, pintura vermelha no rosto, camisa ornamentada e cachimbo",
+   "en": "Painted portrait of a Kainai chief, facing forward, with feathers in his hair, red face paint, an ornamented shirt and a pipe",
+   "es": "Retrato pintado de un jefe kainai, de frente, con plumas en el pelo, pintura roja en el rostro, camisa ornamentada y pipa",
+   "fr": "Portrait peint d’un chef kainai, de face, avec plumes dans les cheveux, peinture rouge au visage, chemise ornée et pipe"
   },
   "aviso": "",
   "link": "",
@@ -2428,10 +2439,10 @@
    "fr": "Dans un pays d’esclavage, des Africains et leurs enfants élisaient leurs rois et défilaient avec eux. La coutume a ses racines en Afrique centrale, a traversé la mer et vit encore dans les congados et reinados du Brésil."
   },
   "alt": {
-   "pt": "Litografia de um cortejo de pessoas negras em trajes de festa, com músicos e figuras coroadas ao ar livre",
-   "en": "Lithograph of a procession of Black people in festive dress, with musicians and crowned figures outdoors",
-   "es": "Litografía de un cortejo de personas negras en traje de fiesta, con músicos y figuras coronadas al aire libre",
-   "fr": "Lithographie d’un cortège de personnes noires en habits de fête, avec musiciens et figures couronnées en plein air"
+   "pt": "Litografia de uma festa de rua: rei e rainha negros, coroados, no meio de músicos, bandeiras e muita gente",
+   "en": "Lithograph of a street festival: a crowned Black king and queen among musicians, banners and a large crowd",
+   "es": "Litografía de una fiesta en la calle: rey y reina negros, coronados, entre músicos, banderas y mucha gente",
+   "fr": "Lithographie d’une fête de rue : un roi et une reine noirs, couronnés, parmi musiciens, bannières et foule"
   },
   "aviso": "",
   "link": "",
@@ -2571,10 +2582,10 @@
    "fr": "Les récits polaires montrent volontiers des drapeaux et des arrivées. Cette feuille montre la retraite, qui fait aussi partie de l’exploration. Deux ans plus tard, les mêmes navires repartirent au sud et trouvèrent une terre."
   },
   "alt": {
-   "pt": "Litografia de dois veleiros saindo de um campo de gelo partido",
-   "en": "Lithograph of two sailing ships leaving a field of broken ice",
-   "es": "Litografía de dos veleros que salen de un campo de hielo roto",
-   "fr": "Lithographie de deux voiliers sortant d’un champ de glace brisée"
+   "pt": "Litografia de um veleiro cercado de gelo, com marinheiros a pé na banquisa, e outro navio já em mar aberto",
+   "en": "Lithograph of a sailing ship hemmed in by ice, with sailors on foot on the pack, and another ship already in open water",
+   "es": "Litografía de un velero rodeado de hielo, con marineros a pie sobre la banquisa, y otro barco ya en mar abierto",
+   "fr": "Lithographie d’un voilier pris dans la glace, avec des marins à pied sur la banquise, et un autre navire déjà en mer libre"
   },
   "aviso": "",
   "link": "",
@@ -2625,16 +2636,16 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "No primeiro pátio de Karnak",
-   "en": "In the first court of Karnak",
-   "es": "En el primer patio de Karnak",
-   "fr": "Dans la première cour de Karnak"
+   "pt": "Na sala das colunas de Karnak",
+   "en": "In the hall of columns at Karnak",
+   "es": "En la sala de las columnas de Karnak",
+   "fr": "Dans la salle des colonnes de Karnak"
   },
   "legenda": {
-   "pt": "O primeiro pátio do templo de Karnak, com colunas enormes e blocos caídos. As pessoas foram postas ali para dar a medida das pedras. David Roberts desenhou no lugar, em 1838. Louis Haghe passou os desenhos para a pedra litográfica, e o livro sobre o Egito e a Núbia saiu em Londres até 1849.",
-   "en": "The first court of the temple of Karnak, with enormous columns and fallen blocks. The people were put there to give the measure of the stones. David Roberts drew on the spot in 1838. Louis Haghe transferred the drawings to the lithographic stone, and the book on Egypt and Nubia came out in London up to 1849.",
-   "es": "El primer patio del templo de Karnak, con columnas enormes y bloques caídos. Las personas están ahí para dar la medida de las piedras. David Roberts dibujó en el lugar, en 1838. Louis Haghe pasó los dibujos a la piedra litográfica, y el libro sobre Egipto y Nubia salió en Londres hasta 1849.",
-   "fr": "La première cour du temple de Karnak, avec d’énormes colonnes et des blocs tombés. Les personnages donnent la mesure des pierres. David Roberts dessina sur place en 1838. Louis Haghe reporta les dessins sur la pierre lithographique, et le livre sur l’Égypte et la Nubie parut à Londres jusqu’en 1849."
+   "pt": "A grande sala das colunas do templo de Karnak, ainda com restos de cor e com um bloco enorme caído. As pessoas, pequeninas, dão a medida das pedras. No canto está a data do desenho: 27 de novembro de 1838. David Roberts trabalhou no lugar, e Louis Haghe passou os desenhos para a pedra litográfica.",
+   "en": "The great hall of columns in the temple of Karnak, with traces of colour still on it and one enormous fallen block. The tiny people give the measure of the stones. The date of the drawing is in the corner: 27 November 1838. David Roberts worked on the spot, and Louis Haghe transferred the drawings to the lithographic stone.",
+   "es": "La gran sala de las columnas del templo de Karnak, todavía con restos de color y con un bloque enorme caído. Las personas, diminutas, dan la medida de las piedras. En la esquina está la fecha del dibujo: 27 de noviembre de 1838. David Roberts trabajó en el lugar, y Louis Haghe pasó los dibujos a la piedra litográfica.",
+   "fr": "La grande salle des colonnes du temple de Karnak, avec des restes de couleur et un énorme bloc tombé. Les personnages, minuscules, donnent la mesure des pierres. La date du dessin est dans le coin : 27 novembre 1838. David Roberts travailla sur place, et Louis Haghe reporta les dessins sur la pierre lithographique."
   },
   "importa": {
    "pt": "Mostra Karnak antes das grandes limpezas e restaurações. Quem visita hoje pode comparar coluna por coluna o que estava de pé, o que estava no chão e o que foi remontado depois.",
@@ -2643,16 +2654,17 @@
    "fr": "Elle montre Karnak avant les grands déblaiements et restaurations. Le visiteur d’aujourd’hui peut comparer, colonne par colonne, ce qui était debout, ce qui gisait au sol et ce qui a été remonté."
   },
   "alt": {
-   "pt": "Litografia colorida de um pátio de templo egípcio em ruínas, com colunas gigantes e figuras pequenas",
-   "en": "Coloured lithograph of a ruined Egyptian temple court, with giant columns and small figures",
-   "es": "Litografía en color de un patio de templo egipcio en ruinas, con columnas gigantes y figuras pequeñas",
-   "fr": "Lithographie en couleurs d’une cour de temple égyptien en ruine, avec colonnes géantes et petites figures"
+   "pt": "Litografia colorida de uma sala de templo egípcio com colunas gigantes pintadas, um bloco caído e pessoas pequenas",
+   "en": "Coloured lithograph of an Egyptian temple hall with giant painted columns, a fallen block and small figures",
+   "es": "Litografía en color de una sala de templo egipcio con columnas gigantes pintadas, un bloque caído y personas pequeñas",
+   "fr": "Lithographie en couleurs d’une salle de temple égyptien aux colonnes géantes peintes, avec un bloc tombé et de petits personnages"
   },
   "aviso": "",
   "link": "",
   "fontes": [
    "https://c.enwp.org/wiki/File:Karnacs2.jpg",
-   "https://wellcomecollection.org/works/crae82fe"
+   "https://wellcomecollection.org/works/mfjqc5he",
+   "https://www.oldbookillustrations.com/illustrations/great-hall-karnak/"
   ]
  },
  {
@@ -2768,16 +2780,16 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "A Esfinge com areia até o pescoço",
-   "en": "The Sphinx up to its neck in sand",
-   "es": "La Esfinge con arena hasta el cuello",
-   "fr": "Le Sphinx enfoui jusqu’au cou"
+   "pt": "A Esfinge com areia até o peito",
+   "en": "The Sphinx up to its chest in sand",
+   "es": "La Esfinge con arena hasta el pecho",
+   "fr": "Le Sphinx enfoui jusqu’à la poitrine"
   },
   "legenda": {
-   "pt": "Só a cabeça e as costas da Esfinge aparecem fora da areia, com as pirâmides atrás e gente minúscula em volta. O escocês David Roberts viajou pelo Egito e pelo Oriente Próximo em 1838 e 1839 e desenhou sem parar. Tinha sido pintor de cenários de teatro, e a escala dramática vem daí.",
-   "en": "Only the head and back of the Sphinx show above the sand, with the pyramids behind and tiny people around it. The Scotsman David Roberts travelled through Egypt and the Near East in 1838 and 1839, drawing all the way. He had been a painter of theatre scenery, and the dramatic scale owes something to that.",
-   "es": "Solo la cabeza y el lomo de la Esfinge asoman de la arena, con las pirámides detrás y gente minúscula alrededor. El escocés David Roberts viajó por Egipto y Oriente Próximo en 1838 y 1839 y dibujó sin parar. Había sido pintor de decorados de teatro, y la escala dramática viene de ahí.",
-   "fr": "Seuls la tête et le dos du Sphinx sortent du sable, les pyramides derrière et des gens minuscules autour. L’Écossais David Roberts parcourut l’Égypte et le Proche-Orient en 1838 et 1839 en dessinant sans cesse. Il avait été peintre de décors de théâtre, d’où cette échelle dramatique."
+   "pt": "Só a cabeça e o alto do peito da Esfinge aparecem fora da areia, com as pirâmides atrás e gente minúscula em volta. O escocês David Roberts viajou pelo Egito e pelo Oriente Próximo em 1838 e 1839 e desenhou sem parar. Tinha sido pintor de cenários de teatro, e a escala dramática vem daí.",
+   "en": "Only the head and upper chest of the Sphinx show above the sand, with the pyramids behind and tiny people around it. The Scotsman David Roberts travelled through Egypt and the Near East in 1838 and 1839, drawing all the way. He had been a painter of theatre scenery, and the dramatic scale owes something to that.",
+   "es": "Solo la cabeza y lo alto del pecho de la Esfinge asoman de la arena, con las pirámides detrás y gente minúscula alrededor. El escocés David Roberts viajó por Egipto y Oriente Próximo en 1838 y 1839 y dibujó sin parar. Había sido pintor de decorados de teatro, y la escala dramática viene de ahí.",
+   "fr": "Seuls la tête et le haut du poitrail du Sphinx sortent du sable, les pyramides derrière et des gens minuscules autour. L’Écossais David Roberts parcourut l’Égypte et le Proche-Orient en 1838 et 1839 en dessinant sans cesse. Il avait été peintre de décors de théâtre, d’où cette échelle dramatique."
   },
   "importa": {
    "pt": "Durante séculos a Esfinge foi vista assim, meio engolida pelo deserto. O corpo só ficou livre de vez no século 20. O desenho mostra o que os viajantes de fato encontravam.",
@@ -2786,10 +2798,10 @@
    "fr": "Pendant des siècles, on vit le Sphinx ainsi, à demi avalé par le désert. Son corps ne fut entièrement dégagé qu’au XXe siècle. Le dessin montre ce que les voyageurs trouvaient vraiment."
   },
   "alt": {
-   "pt": "Vista da cabeça da Esfinge saindo da areia, com pirâmides ao fundo e pequenas figuras humanas",
-   "en": "View of the head of the Sphinx rising from the sand, with pyramids behind and small human figures",
-   "es": "Vista de la cabeza de la Esfinge que sale de la arena, con pirámides al fondo y pequeñas figuras humanas",
-   "fr": "Vue de la tête du Sphinx sortant du sable, avec pyramides au fond et petites figures humaines"
+   "pt": "Vista de frente da Esfinge com areia até o peito, entre duas grandes pirâmides, com pessoas minúsculas ao lado",
+   "en": "Front view of the Sphinx with sand up to its chest, between two large pyramids, with tiny people beside it",
+   "es": "Vista de frente de la Esfinge con arena hasta el pecho, entre dos grandes pirámides, con personas minúsculas al lado",
+   "fr": "Vue de face du Sphinx enfoui jusqu’à la poitrine, entre deux grandes pyramides, avec des gens minuscules à côté"
   },
   "aviso": "",
   "link": "",
@@ -2915,10 +2927,10 @@
    "fr": "Le pinson des cactus et l’artiste oubliée"
   },
   "legenda": {
-   "pt": "Tentilhões-do-cacto das Galápagos, com o bico comprido próprio para comer flores e frutos de cacto. As aves vieram na coleção que Darwin trouxe do Beagle. John Gould descreveu as espécies, e quem desenhou as pranchas do livro foi Elizabeth Gould, sua mulher. O nome dela não aparece nas folhas.",
-   "en": "Cactus finches from the Galápagos, with the long bill suited to feeding on cactus flowers and fruit. The birds came in the collection Darwin brought back on the Beagle. John Gould described the species, and the plates of the book were drawn by Elizabeth Gould, his wife. Her name does not appear on them.",
-   "es": "Pinzones del cactus de las Galápagos, con el pico largo propio para comer flores y frutos de cactus. Las aves vinieron en la colección que Darwin trajo del Beagle. John Gould describió las especies, y quien dibujó las láminas del libro fue Elizabeth Gould, su esposa. Su nombre no aparece en ellas.",
-   "fr": "Des pinsons des cactus des Galápagos, au long bec fait pour se nourrir de fleurs et de fruits de cactus. Les oiseaux venaient de la collection rapportée par Darwin sur le Beagle. John Gould décrivit les espèces, et c’est Elizabeth Gould, sa femme, qui dessina les planches. Son nom n’y figure pas."
+   "pt": "Um tentilhão-do-cacto das Galápagos, com o bico comprido próprio para comer flores e frutos de cacto. A ave veio na coleção que Darwin trouxe do Beagle. John Gould descreveu as espécies, e quem desenhou as pranchas do livro foi Elizabeth Gould, sua mulher. O nome dela não aparece nas folhas.",
+   "en": "A cactus finch from the Galápagos, with the long bill suited to feeding on cactus flowers and fruit. It came in the collection Darwin brought back on the Beagle. John Gould described the species, and the plates of the book were drawn by Elizabeth Gould, his wife. Her name does not appear on them.",
+   "es": "Un pinzón del cactus de las Galápagos, con el pico largo propio para comer flores y frutos de cactus. El ave vino en la colección que Darwin trajo del Beagle. John Gould describió las especies, y quien dibujó las láminas del libro fue Elizabeth Gould, su esposa. Su nombre no aparece en ellas.",
+   "fr": "Un pinson des cactus des Galápagos, au long bec fait pour se nourrir de fleurs et de fruits de cactus. L’oiseau venait de la collection rapportée par Darwin sur le Beagle. John Gould décrivit les espèces, et c’est Elizabeth Gould, sa femme, qui dessina les planches. Son nom n’y figure pas."
   },
   "importa": {
    "pt": "Elizabeth deu forma às aves que ajudaram Darwin a pensar a evolução. Pesquisadores e museus têm devolvido a ela o crédito que ficou, por muito tempo, só com o marido.",
@@ -2927,10 +2939,10 @@
    "fr": "Elizabeth a donné forme aux oiseaux qui ont aidé Darwin à penser l’évolution. Chercheurs et musées lui rendent aujourd’hui le crédit longtemps laissé à son seul mari."
   },
   "alt": {
-   "pt": "Litografia colorida de tentilhões escuros pousados num cacto",
-   "en": "Coloured lithograph of dark finches perched on a cactus",
-   "es": "Litografía en color de pinzones oscuros posados en un cactus",
-   "fr": "Lithographie en couleurs de pinsons sombres perchés sur un cactus"
+   "pt": "Litografia colorida de um tentilhão escuro e pintado, de bico amarelo, pousado num cacto com flor amarela",
+   "en": "Coloured lithograph of a dark, spotted finch with a yellow bill, perched on a cactus with a yellow flower",
+   "es": "Litografía en color de un pinzón oscuro y moteado, de pico amarillo, posado en un cactus con flor amarilla",
+   "fr": "Lithographie en couleurs d’un pinson sombre et tacheté, au bec jaune, perché sur un cactus à fleur jaune"
   },
   "aviso": "",
   "link": "",
@@ -2999,10 +3011,10 @@
    "fr": "Elle garde l’une des premières observations sûres du continent antarctique. Un groupe débarqua sur un îlot, ramassa des échantillons et trinqua au vin de Bordeaux. Le nom d’Adélie passa aussi au manchot le plus connu du lieu."
   },
   "alt": {
-   "pt": "Litografia colorida de dois veleiros entre icebergs, diante de uma costa coberta de gelo",
-   "en": "Coloured lithograph of two sailing ships among icebergs, off an ice-covered coast",
-   "es": "Litografía en color de dos veleros entre icebergs, ante una costa cubierta de hielo",
-   "fr": "Lithographie en couleurs de deux voiliers parmi les icebergs, devant une côte couverte de glace"
+   "pt": "Litografia colorida de dois veleiros diante de paredões de gelo, com pinguins em blocos de gelo na frente",
+   "en": "Coloured lithograph of two sailing ships off cliffs of ice, with penguins on ice floes in front",
+   "es": "Litografía en color de dos veleros ante paredes de hielo, con pingüinos sobre bloques de hielo delante",
+   "fr": "Lithographie en couleurs de deux voiliers devant des falaises de glace, avec des manchots sur des glaçons au premier plan"
   },
   "aviso": "",
   "link": "",
@@ -3071,10 +3083,10 @@
    "fr": "Hisser tant d’instruments sur la lave ne fut possible qu’avec de nombreux porteurs hawaïens. La feuille montre une science faite dans le froid, le vent et l’air rare, bien loin du laboratoire."
   },
   "alt": {
-   "pt": "Gravura em preto e branco de um acampamento com barracas em terreno de lava no alto de uma montanha",
-   "en": "Black-and-white engraving of a camp with tents on lava ground at the top of a mountain",
-   "es": "Grabado en blanco y negro de un campamento con tiendas en terreno de lava en lo alto de una montaña",
-   "fr": "Gravure en noir et blanc d’un campement de tentes sur un sol de lave au sommet d’une montagne"
+   "pt": "Gravura em preto e branco de um acampamento com barracas, muro de pedras e bandeira, em terreno de lava",
+   "en": "Black-and-white engraving of a camp with tents, a stone wall and a flag, on lava ground",
+   "es": "Grabado en blanco y negro de un campamento con tiendas, muro de piedras y bandera, en terreno de lava",
+   "fr": "Gravure en noir et blanc d’un campement avec tentes, mur de pierres et drapeau, sur un sol de lave"
   },
   "aviso": "",
   "link": "",
@@ -3214,10 +3226,10 @@
    "fr": "Les livres des deux hommes montrèrent au monde que ces villes étaient l’œuvre des Mayas, ancêtres de ceux qui vivaient encore là. Tulum, vide sur le dessin, est aujourd’hui l’un des lieux les plus visités du Mexique."
   },
   "alt": {
-   "pt": "Litografia de um templo maia de pedra com escadaria, cercado e coberto por vegetação",
-   "en": "Lithograph of a stone Maya temple with a stairway, surrounded and covered by vegetation",
-   "es": "Litografía de un templo maya de piedra con escalinata, rodeado y cubierto de vegetación",
-   "fr": "Lithographie d’un temple maya en pierre avec escalier, entouré et couvert de végétation"
+   "pt": "Litografia de um templo maia no alto de uma escadaria, tomado pelo mato, com homens cortando árvores",
+   "en": "Lithograph of a Maya temple at the top of a stairway, overgrown by forest, with men cutting trees",
+   "es": "Litografía de un templo maya en lo alto de una escalinata, invadido por el monte, con hombres cortando árboles",
+   "fr": "Lithographie d’un temple maya en haut d’un escalier, envahi par la forêt, avec des hommes qui abattent des arbres"
   },
   "aviso": "",
   "link": "",

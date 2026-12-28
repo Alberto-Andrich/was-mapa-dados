@@ -109,7 +109,7 @@
    "es": "Instituto de Francia, París, Manuscrito B",
    "fr": "Institut de France, Paris, Manuscrit B"
   },
-  "licenca": "Domínio público",
+  "licenca": "CC BY-SA 2.5",
   "titulo": {
    "pt": "A máquina para subir girando",
    "en": "The machine that would spin its way up",
@@ -270,10 +270,10 @@
    "fr": "Léonard monta au mont Rose un été, trouva de la neige en haut et remarqua que le ciel s’assombrit avec l’altitude. Le dessin garde ce que seul voit celui qui monte : le temps change d’un étage à l’autre."
   },
   "alt": {
-   "pt": "Desenho em giz vermelho de um vale sob chuva forte, com nuvens escuras e picos altos ao fundo",
-   "en": "Red chalk drawing of a valley under heavy rain, with dark clouds and high peaks beyond",
-   "es": "Dibujo con tiza roja de un valle bajo lluvia fuerte, con nubes oscuras y picos altos al fondo",
-   "fr": "Dessin à la sanguine d’une vallée sous une forte pluie, avec des nuages sombres et de hautes cimes au fond"
+   "pt": "Desenho em giz vermelho de um vale com uma cidade sob chuva forte, com nuvens escuras no meio e picos claros acima delas",
+   "en": "Red chalk drawing of a valley with a town under heavy rain, with dark clouds across the middle and bright peaks above them",
+   "es": "Dibujo con tiza roja de un valle con una ciudad bajo lluvia fuerte, con nubes oscuras en el centro y picos claros por encima",
+   "fr": "Dessin à la sanguine d’une vallée et d’une ville sous une forte pluie, avec des nuages sombres au milieu et des cimes claires au-dessus"
   },
   "aviso": "",
   "link": "",
@@ -323,10 +323,10 @@
   },
   "licenca": "Domínio público",
   "titulo": {
-   "pt": "A lebre que olha para nós",
-   "en": "The hare that looks back at us",
-   "es": "La liebre que nos mira",
-   "fr": "Le lièvre qui nous regarde"
+   "pt": "A lebre com uma janela nos olhos",
+   "en": "The hare with a window in its eyes",
+   "es": "La liebre con una ventana en los ojos",
+   "fr": "Le lièvre et la fenêtre dans ses yeux"
   },
   "legenda": {
    "pt": "Uma lebre parada, de orelhas em pé, pronta para fugir. Dürer pintou o pelo fio por fio, com aquarela e guache, e assinou a folha com a data de 1502. Nos olhos do bicho aparece o reflexo de uma janela, provavelmente a da oficina, em Nuremberg. O caminho da folha é conhecido desde a oficina até o museu.",
@@ -626,10 +626,10 @@
    "fr": "C’est l’un des premiers éléphants dessinés d’après nature en Europe, avec une anatomie juste. Il dit aussi ce que les grandes navigations coûtèrent à un animal : de longs voyages, deux maîtres et une vie courte loin de chez lui."
   },
   "alt": {
-   "pt": "Desenho a tinta de um elefante asiático de lado, com um homem que cuida dele",
-   "en": "Ink drawing of an Asian elephant in side view, with the man who tends it",
-   "es": "Dibujo a tinta de un elefante asiático de lado, con el hombre que lo cuida",
-   "fr": "Dessin à l’encre d’un éléphant d’Asie vu de côté, avec l’homme qui s’en occupe"
+   "pt": "Desenho a tinta de um elefante de lado, com um homem montado no pescoço e outro de pé junto à tromba",
+   "en": "Ink drawing of an elephant in side view, with one man riding on its neck and another standing by its trunk",
+   "es": "Dibujo a tinta de un elefante de lado, con un hombre montado en el cuello y otro de pie junto a la trompa",
+   "fr": "Dessin à l’encre d’un éléphant vu de côté, avec un homme monté sur le cou et un autre debout près de la trompe"
   },
   "aviso": "",
   "link": "",
@@ -829,10 +829,10 @@
    "fr": "Deux huppes au repos"
   },
   "legenda": {
-   "pt": "Duas poupas pousadas, uma de lado e outra de frente, com a crista e as faixas das asas bem marcadas. Pisanello, pintor das cortes do norte da Itália, encheu folhas com aves, cavalos, cães e lobos. O álbum foi vendido ao Louvre em 1856, e por muito tempo se pensou que fosse de Leonardo.",
-   "en": "Two hoopoes at rest, one in profile and one from the front, with crest and barred wings clearly marked. Pisanello, a painter at the courts of northern Italy, filled sheets with birds, horses, dogs and wolves. The album was sold to the Louvre in 1856, and for a long time it was thought to be by Leonardo.",
-   "es": "Dos abubillas posadas, una de perfil y otra de frente, con la cresta y las franjas de las alas bien marcadas. Pisanello, pintor de las cortes del norte de Italia, llenó hojas con aves, caballos, perros y lobos. El álbum se vendió al Louvre en 1856, y durante mucho tiempo se creyó de Leonardo.",
-   "fr": "Deux huppes posées, l’une de profil et l’autre de face, la crête et les bandes des ailes bien marquées. Pisanello, peintre des cours du nord de l’Italie, remplit des feuilles d’oiseaux, de chevaux, de chiens et de loups. L’album fut vendu au Louvre en 1856, et on le crut longtemps de Léonard."
+   "pt": "Uma poupa de perfil, pintada pena por pena, com a crista e as faixas das asas bem marcadas. Ao lado, outra vista de frente, que ficou só no contorno. Pisanello, pintor das cortes do norte da Itália, encheu folhas com aves, cavalos e cães. O álbum chegou ao Louvre em 1856 como se fosse de Leonardo.",
+   "en": "A hoopoe in profile, painted feather by feather, with crest and barred wings clearly marked. Beside it another, seen from the front, was left in outline. Pisanello, a painter at the courts of northern Italy, filled sheets with birds, horses and dogs. The album reached the Louvre in 1856 as a work by Leonardo.",
+   "es": "Una abubilla de perfil, pintada pluma a pluma, con la cresta y las franjas de las alas bien marcadas. Al lado, otra vista de frente, que quedó solo en contorno. Pisanello, pintor de las cortes del norte de Italia, llenó hojas con aves, caballos y perros. El álbum llegó al Louvre en 1856 como obra de Leonardo.",
+   "fr": "Une huppe de profil, peinte plume à plume, la crête et les bandes des ailes bien marquées. À côté, une autre, vue de face, est restée au simple contour. Pisanello, peintre des cours du nord de l’Italie, remplit des feuilles d’oiseaux, de chevaux et de chiens. L’album arriva au Louvre en 1856 sous le nom de Léonard."
   },
   "importa": {
    "pt": "A ave aparece como um observador a vê, de dois ângulos e sem lenda em volta. Folhas assim, guardadas como modelo na oficina, são parentes antigas dos guias de aves de hoje.",
@@ -841,10 +841,10 @@
    "fr": "L’oiseau apparaît tel que le voit un observateur, sous deux angles et sans légende autour. De telles feuilles, gardées comme modèles à l’atelier, sont de lointaines parentes de nos guides d’oiseaux."
   },
   "alt": {
-   "pt": "Estudo de duas aves de crista e bico fino, uma de perfil e outra de frente, sobre papel antigo",
-   "en": "Study of two crested birds with slender bills, one in profile and one from the front, on old paper",
-   "es": "Estudio de dos aves con cresta y pico fino, una de perfil y otra de frente, sobre papel antiguo",
-   "fr": "Étude de deux oiseaux à crête et au bec fin, l’un de profil et l’autre de face, sur papier ancien"
+   "pt": "Poupa de perfil, com crista e asas listradas, pintada em marrom e branco; à direita, outra poupa de frente, só em contorno",
+   "en": "Hoopoe in profile, with crest and barred wings, painted in brown and white; on the right, another hoopoe from the front, in outline only",
+   "es": "Abubilla de perfil, con cresta y alas a franjas, pintada en marrón y blanco; a la derecha, otra abubilla de frente, solo en contorno",
+   "fr": "Huppe de profil, à crête et ailes barrées, peinte en brun et blanc ; à droite, une autre huppe de face, au simple contour"
   },
   "aviso": "",
   "link": "",
@@ -1127,10 +1127,10 @@
    "fr": "De petites bêtes, presque toujours ignorées, eurent un livre rien que pour elles. La page tient du dessin et de la boîte de collection, et révèle un naturaliste qui regardait les insectes de très près."
   },
   "alt": {
-   "pt": "Três libélulas em página cor de palha, a do centro maior e azulada, com duas menores embaixo",
-   "en": "Three dragonflies on a straw-coloured page, the central one larger and bluish, with two smaller ones below",
-   "es": "Tres libélulas en una página color paja, la del centro mayor y azulada, con dos menores abajo",
-   "fr": "Trois libellules sur une page couleur paille, celle du centre plus grande et bleutée, deux plus petites en dessous"
+   "pt": "Três libélulas dentro de uma linha oval: a de cima maior, marrom com manchas azuis; embaixo, uma vermelha e uma amarela",
+   "en": "Three dragonflies within an oval line: the upper one larger, brown with blue spots; below, one red and one yellow",
+   "es": "Tres libélulas dentro de una línea ovalada: la de arriba mayor, marrón con manchas azules; abajo, una roja y una amarilla",
+   "fr": "Trois libellules dans un tracé ovale : celle du haut plus grande, brune à taches bleues ; en bas, une rouge et une jaune"
   },
   "aviso": "",
   "link": "",
@@ -1186,10 +1186,10 @@
    "fr": "Le Caire pour qui n’irait jamais"
   },
   "legenda": {
-   "pt": "O Cairo visto de cima, da margem direita do Nilo, com ruas, minaretes, hortas e barcos. Ao fundo, em morros que não são assim, estão as pirâmides e a Esfinge. Os editores não viajaram: usaram uma grande vista veneziana de 1549, atribuída a Matteo Pagano, e juntaram pessoas em trajes locais.",
-   "en": "Cairo seen from above, from the right bank of the Nile, with streets, minarets, gardens and boats. Beyond, on hills that do not look like this, stand the pyramids and the Sphinx. The publishers did not travel: they used a large Venetian view of 1549, attributed to Matteo Pagano, and added people in local dress.",
-   "es": "El Cairo visto desde arriba, desde la orilla derecha del Nilo, con calles, minaretes, huertos y barcos. Al fondo, en cerros que no son así, están las pirámides y la Esfinge. Los editores no viajaron: usaron una gran vista veneciana de 1549, atribuida a Matteo Pagano, y añadieron personas con trajes locales.",
-   "fr": "Le Caire vu d’en haut, depuis la rive droite du Nil, avec ses rues, ses minarets, ses jardins et ses barques. Au loin, sur des collines qui ne sont pas ainsi, se dressent les pyramides et le Sphinx. Les éditeurs reprirent une grande vue vénitienne de 1549, attribuée à Matteo Pagano, et ajoutèrent des gens en costume local."
+   "pt": "O Cairo visto de cima, na margem direita do Nilo, com ruas, minaretes, hortas e barcos. À direita, em morros que não são assim, estão as pirâmides e a Esfinge. Os editores não viajaram: usaram uma grande vista veneziana de 1549, atribuída a Matteo Pagano, e juntaram pessoas em trajes locais.",
+   "en": "Cairo seen from above, on the right bank of the Nile, with streets, minarets, gardens and boats. On the right, on hills that do not look like this, stand the pyramids and the Sphinx. The publishers did not travel: they used a large Venetian view of 1549, attributed to Matteo Pagano, and added people in local dress.",
+   "es": "El Cairo visto desde arriba, en la orilla derecha del Nilo, con calles, minaretes, huertos y barcos. A la derecha, en cerros que no son así, están las pirámides y la Esfinge. Los editores no viajaron: usaron una gran vista veneciana de 1549, atribuida a Matteo Pagano, y añadieron personas con trajes locales.",
+   "fr": "Le Caire vu d’en haut, sur la rive droite du Nil, avec ses rues, ses minarets, ses jardins et ses barques. À droite, sur des collines qui ne sont pas ainsi, les pyramides et le Sphinx. Les éditeurs reprirent une grande vue vénitienne de 1549, attribuée à Matteo Pagano, et ajoutèrent des gens en costume local."
   },
   "importa": {
    "pt": "A folha saiu num atlas só de cidades do mundo, que reuniu centenas delas ao longo de décadas. Para muitos leitores, uma metrópole africana cheia de vida entrou em casa pela primeira vez assim.",
@@ -1198,10 +1198,10 @@
    "fr": "La feuille parut dans un atlas consacré aux villes du monde, qui en réunit des centaines au fil des décennies. Pour bien des lecteurs, une métropole africaine pleine de vie entra ainsi pour la première fois chez eux."
   },
   "alt": {
-   "pt": "Vista aérea de uma cidade grande à beira de um rio, com torres finas, barcos e pirâmides ao fundo",
-   "en": "Bird’s-eye view of a large city beside a river, with slender towers, boats and pyramids beyond",
-   "es": "Vista aérea de una gran ciudad junto a un río, con torres finas, barcos y pirámides al fondo",
-   "fr": "Vue à vol d’oiseau d’une grande ville au bord d’un fleuve, avec de fines tours, des bateaux et des pyramides au loin"
+   "pt": "Vista aérea colorida de uma cidade grande de telhados vermelhos junto a um rio, com pirâmides em morros à direita e gente e cavalos na frente",
+   "en": "Coloured bird’s-eye view of a large red-roofed city beside a river, with pyramids on hills to the right and people and horses in front",
+   "es": "Vista aérea en color de una gran ciudad de tejados rojos junto a un río, con pirámides en cerros a la derecha y gente y caballos delante",
+   "fr": "Vue à vol d’oiseau en couleurs d’une grande ville aux toits rouges au bord d’un fleuve, avec des pyramides sur des collines à droite et des gens et des chevaux devant"
   },
   "aviso": "",
   "link": "",
@@ -1473,10 +1473,10 @@
    "fr": "Les maîtres de la plume"
   },
   "legenda": {
-   "pt": "Quadrinho a quadrinho, os amantecas colam penas coloridas até formar uma imagem. Tinham bairro próprio em Tenochtitlan, e a sua arte estava entre as mais prezadas. A página é do Códice Florentino, feito por escritores e artistas nahuas com o frade Bernardino de Sahagún, em tempo de epidemias.",
-   "en": "Scene by scene, the amanteca glue coloured feathers until they form a picture. They had their own quarter in Tenochtitlan, and their art was among the most highly prized. The page comes from the Florentine Codex, made by Nahua writers and artists with the friar Bernardino de Sahagún, in a time of epidemics.",
-   "es": "Cuadro a cuadro, los amantecas pegan plumas de colores hasta formar una imagen. Tenían barrio propio en Tenochtitlan, y su arte estaba entre los más apreciados. La página es del Códice Florentino, hecho por escritores y artistas nahuas con el fraile Bernardino de Sahagún, en tiempos de epidemia.",
-   "fr": "Case après case, les amantecas collent des plumes de couleur jusqu’à former une image. Ils avaient leur quartier à Tenochtitlan, et leur art comptait parmi les plus prisés. La page vient du Codex de Florence, réalisé par des écrivains et artistes nahuas avec le frère Bernardino de Sahagún, en un temps d’épidémies."
+   "pt": "Quadrinho a quadrinho, os amantecas, mestres da arte das plumas, montam peças com penas coloridas. Tinham bairro próprio em Tenochtitlan, e a sua arte estava entre as mais prezadas. A página é do Códice Florentino, feito por escritores e artistas nahuas com o frade Bernardino de Sahagún, em tempo de epidemias.",
+   "en": "Scene by scene, the amanteca, masters of featherwork, put together pieces made of coloured feathers. They had their own quarter in Tenochtitlan, and their art was among the most highly prized. The page comes from the Florentine Codex, made by Nahua writers and artists with the friar Bernardino de Sahagún, in a time of epidemics.",
+   "es": "Cuadro a cuadro, los amantecas, maestros del arte plumario, montan piezas con plumas de colores. Tenían barrio propio en Tenochtitlan, y su arte estaba entre los más apreciados. La página es del Códice Florentino, hecho por escritores y artistas nahuas con el fraile Bernardino de Sahagún, en tiempos de epidemia.",
+   "fr": "Case après case, les amantecas, maîtres de la plume, assemblent des pièces en plumes de couleur. Ils avaient leur quartier à Tenochtitlan, et leur art comptait parmi les plus prisés. La page vient du Codex de Florence, réalisé par des écrivains et artistes nahuas avec le frère Bernardino de Sahagún, en un temps d’épidémies."
   },
   "importa": {
    "pt": "Nesta parte, os desenhos tomam a coluna que devia trazer o texto em espanhol: a explicação fica toda com a imagem e com o náuatle. É um povo ensinando, com as suas palavras, como se faz.",
@@ -1557,10 +1557,10 @@
    "fr": "Pour les Portugais, c’était un voyage parmi d’autres ; pour les peuples de la côte, le début d’une invasion. La page rappelle que l’histoire du Brésil passe aussi par un registre de navires."
   },
   "alt": {
-   "pt": "Página pintada com várias naus de velas abertas, algumas com cruz vermelha, e nomes escritos ao lado",
-   "en": "Painted page with several ships under sail, some with a red cross, and names written beside them",
-   "es": "Página pintada con varias naos de velas abiertas, algunas con cruz roja, y nombres escritos al lado",
-   "fr": "Page peinte avec plusieurs nefs toutes voiles dehors, certaines à croix rouge, et des noms écrits à côté"
+   "pt": "Página manuscrita com os navios de uma frota, velas com cruz vermelha, alguns afundando, e o nome do capitão embaixo de cada um",
+   "en": "Handwritten page with the ships of a fleet, sails with red crosses, some of them sinking, and the captain’s name below each one",
+   "es": "Página manuscrita con los barcos de una flota, velas con cruz roja, algunos hundiéndose, y el nombre del capitán debajo de cada uno",
+   "fr": "Page manuscrite avec les navires d’une flotte, voiles à croix rouge, certains en train de sombrer, et le nom du capitaine sous chacun"
   },
   "aviso": "",
   "link": "",
@@ -1695,10 +1695,10 @@
    "fr": "Nana, l’ananas de Rio de Janeiro"
   },
   "legenda": {
-   "pt": "Um pé de abacaxi, com a coroa e as folhas de espinho, ao lado do nome que os tupinambás lhe davam: nana. André Thevet foi capelão da expedição francesa que tentou fundar uma colônia na baía de Guanabara. Ficou cerca de dez semanas, entre 1555 e 1556. Gravadores de Paris fizeram a figura.",
-   "en": "A pineapple plant, with its crown and spiny leaves, beside the name the Tupinambá gave it: nana. André Thevet was chaplain to the French expedition that tried to found a colony in Guanabara Bay. He stayed about ten weeks, in 1555 and 1556. The picture was made by engravers in Paris.",
-   "es": "Una planta de piña, con la corona y las hojas espinosas, junto al nombre que le daban los tupinambás: nana. André Thevet fue capellán de la expedición francesa que intentó fundar una colonia en la bahía de Guanabara. Se quedó unas diez semanas, entre 1555 y 1556. Grabadores de París hicieron la figura.",
-   "fr": "Un pied d’ananas, avec sa couronne et ses feuilles épineuses, près du nom que lui donnaient les Tupinambas : nana. André Thevet fut l’aumônier de l’expédition française qui tenta de fonder une colonie dans la baie de Guanabara. Il y resta une dizaine de semaines, en 1555 et 1556. Des graveurs parisiens firent l’image."
+   "pt": "Um abacaxi enorme, com folhas de espinho e três brotinhos no lugar da coroa. Os tupinambás o chamavam de nana. André Thevet foi capelão da expedição francesa que tentou fundar uma colônia na baía de Guanabara. Ficou cerca de dez semanas, entre 1555 e 1556. Gravadores de Paris fizeram a figura.",
+   "en": "A huge pineapple, with spiny leaves and three small shoots in place of the crown. The Tupinambá called it nana. André Thevet was chaplain to the French expedition that tried to found a colony in Guanabara Bay. He stayed about ten weeks, in 1555 and 1556. The picture was made by engravers in Paris.",
+   "es": "Una piña enorme, con hojas espinosas y tres brotes en lugar de la corona. Los tupinambás la llamaban nana. André Thevet fue capellán de la expedición francesa que intentó fundar una colonia en la bahía de Guanabara. Se quedó unas diez semanas, entre 1555 y 1556. Grabadores de París hicieron la figura.",
+   "fr": "Un ananas énorme, aux feuilles épineuses, avec trois petites pousses en guise de couronne. Les Tupinambas l’appelaient nana. André Thevet fut l’aumônier de l’expédition française qui tenta de fonder une colonie dans la baie de Guanabara. Il y resta une dizaine de semaines, en 1555 et 1556. Des graveurs parisiens firent l’image."
   },
   "importa": {
    "pt": "A palavra ananas, usada hoje em muitas línguas, vem desse nome indígena. O livro de Thevet tem muitos erros, mas foi por ele que leitores franceses conheceram o abacaxi, a mandioca e o amendoim.",
@@ -1707,10 +1707,10 @@
    "fr": "Le mot ananas, employé aujourd’hui dans bien des langues, vient de ce nom amérindien. Le livre de Thevet contient beaucoup d’erreurs, mais il fit connaître aux lecteurs français l’ananas, le manioc et l’arachide."
   },
   "alt": {
-   "pt": "Página de livro antigo com a gravura de um pé de abacaxi com fruto, coroa e folhas pontudas",
-   "en": "Page from an old book with a print of a pineapple plant with fruit, crown and pointed leaves",
-   "es": "Página de un libro antiguo con el grabado de una planta de piña con fruto, corona y hojas puntiagudas",
-   "fr": "Page d’un livre ancien avec la gravure d’un pied d’ananas, son fruit, sa couronne et ses feuilles pointues"
+   "pt": "Gravura em preto e branco de um abacaxi muito grande sobre um caule fino, com três brotos no topo e folhas compridas cheias de espinhos",
+   "en": "Black and white print of a very large pineapple on a thin stem, with three shoots on top and long leaves full of spines",
+   "es": "Grabado en blanco y negro de una piña muy grande sobre un tallo fino, con tres brotes arriba y hojas largas llenas de espinas",
+   "fr": "Gravure en noir et blanc d’un très gros ananas sur une tige fine, avec trois pousses au sommet et de longues feuilles couvertes d’épines"
   },
   "aviso": "",
   "link": "",
@@ -1766,10 +1766,10 @@
    "fr": "L’empereur sur l’éléphant le plus farouche"
   },
   "legenda": {
-   "pt": "Em 1561, o jovem imperador Akbar monta Hawa’i, elefante de mau gênio, e persegue outro por uma ponte feita de barcos no rio Yamuna. A ponte afunda com o peso, e os criados pulam na água. Basawan desenhou e Chatr pintou. O livro foi encomendado pelo próprio Akbar, e a história está do lado dele.",
-   "en": "In 1561 the young emperor Akbar rides Hawa’i, a bad-tempered elephant, and chases another across a bridge of boats on the river Yamuna. The bridge sinks under the weight, and servants jump into the water. Basawan drew it and Chatr painted it. Akbar himself ordered the book, so the story is on his side.",
-   "es": "En 1561, el joven emperador Akbar monta a Hawa’i, elefante de mal genio, y persigue a otro por un puente de barcas en el río Yamuna. El puente se hunde con el peso, y los criados saltan al agua. Basawan lo dibujó y Chatr lo pintó. El libro lo encargó el propio Akbar, y la historia está de su lado.",
-   "fr": "En 1561, le jeune empereur Akbar monte Hawa’i, éléphant au mauvais caractère, et en poursuit un autre sur un pont de bateaux de la Yamuna. Le pont s’enfonce sous le poids et des serviteurs sautent à l’eau. Basawan dessina, Chatr peignit. Akbar commanda lui-même le livre, et l’histoire est de son côté."
+   "pt": "Em 1561, o jovem imperador Akbar monta Hawa’i, elefante de mau gênio, e persegue outro por uma ponte de barcos no rio Yamuna. A ponte cede com o peso, e os criados pulam na água. Basawan desenhou e Chatr pintou, num livro encomendado pelo próprio Akbar. É a metade esquerda de uma página dupla.",
+   "en": "In 1561 the young emperor Akbar rides Hawa’i, a bad-tempered elephant, and chases another across a bridge of boats on the river Yamuna. The bridge gives way under the weight, and servants jump into the water. Basawan drew it and Chatr painted it, for a book ordered by Akbar himself. This is the left half of a double page.",
+   "es": "En 1561, el joven emperador Akbar monta a Hawa’i, elefante de mal genio, y persigue a otro por un puente de barcas en el río Yamuna. El puente cede con el peso, y los criados saltan al agua. Basawan lo dibujó y Chatr lo pintó, en un libro encargado por Akbar. Es la mitad izquierda de una doble página.",
+   "fr": "En 1561, le jeune empereur Akbar monte Hawa’i, éléphant au mauvais caractère, et en poursuit un autre sur un pont de bateaux de la Yamuna. Le pont cède sous le poids et des serviteurs sautent à l’eau. Basawan dessina, Chatr peignit, pour un livre commandé par Akbar. C’est la moitié gauche d’une double page."
   },
   "importa": {
    "pt": "Cada tábua que cede e cada rosto assustado contam a força do animal melhor do que um texto. Mostra também como homens e elefantes viviam juntos na Índia mogol, no rio, na guerra e na festa.",
@@ -1909,10 +1909,10 @@
    "fr": "Les bêtes que Babur vit en Inde"
   },
   "legenda": {
-   "pt": "Morcegos e patos numa página das memórias de Babur, o príncipe da Ásia Central que fundou o império mogol. Ele conquistou o norte da Índia e, no meio das batalhas, anotou árvores, frutas e animais que não conhecia. Os morcegos entraram na lista das aves. O texto passou do turco ao persa e foi pintado para os seus herdeiros.",
-   "en": "Bats and ducks on a page from the memoirs of Babur, the Central Asian prince who founded the Mughal empire. He conquered northern India and, between battles, noted trees, fruits and animals he had never known. The bats went on the list of birds. The text passed from Turkic to Persian and was painted for his heirs.",
-   "es": "Murciélagos y patos en una página de las memorias de Babur, el príncipe de Asia Central que fundó el imperio mogol. Conquistó el norte de la India y, entre batallas, anotó árboles, frutas y animales que no conocía. Los murciélagos entraron en la lista de las aves. El texto pasó del turco al persa y se pintó para sus herederos.",
-   "fr": "Des chauves-souris et des canards sur une page des mémoires de Babur, prince d’Asie centrale et fondateur de l’Empire moghol. Il conquit le nord de l’Inde et, entre deux batailles, nota arbres, fruits et animaux inconnus de lui. Les chauves-souris figurent parmi les oiseaux. Le texte passa du turc au persan et fut peint pour ses héritiers."
+   "pt": "Dois morcegos pendurados numa árvore e dois pares de pássaros, numa página das memórias de Babur, fundador do império mogol. Entre as batalhas no norte da Índia, ele anotou árvores, frutas e bichos que não conhecia. Do morcego grande, disse que tem cabeça de cachorrinho e fica pendurado de cabeça para baixo. Entrou na lista das aves.",
+   "en": "Two bats hanging in a tree and two pairs of birds, on a page from the memoirs of Babur, founder of the Mughal empire. Between battles in northern India he noted trees, fruits and animals new to him. The great bat, he wrote, has a puppy’s head and hangs upside down. It went on the list of birds.",
+   "es": "Dos murciélagos colgados de un árbol y dos parejas de pájaros, en una página de las memorias de Babur, fundador del imperio mogol. Entre batallas en el norte de la India, anotó árboles, frutas y animales que no conocía. Del murciélago grande dijo que tiene cabeza de cachorro y cuelga boca abajo. Entró en la lista de las aves.",
+   "fr": "Deux chauves-souris pendues à un arbre et deux couples d’oiseaux, sur une page des mémoires de Babur, fondateur de l’Empire moghol. Entre deux batailles, il nota arbres, fruits et bêtes inconnus de lui. De la grande chauve-souris, il dit qu’elle a une tête de chiot et pend la tête en bas. Elle figure parmi les oiseaux."
   },
   "importa": {
    "pt": "Um conquistador com olhos de naturalista: Babur descreveu a fauna de um país novo bicho por bicho. É uma das grandes autobiografias do mundo e também um inventário de história natural da Índia.",
@@ -1921,15 +1921,16 @@
    "fr": "Un conquérant à l’œil de naturaliste : Babur décrivit la faune d’un pays nouveau bête par bête. C’est l’une des grandes autobiographies du monde, et aussi un inventaire de l’histoire naturelle de l’Inde."
   },
   "alt": {
-   "pt": "Página pintada com morcegos e patos numa paisagem, entre linhas de texto em persa",
-   "en": "Painted page with bats and ducks in a landscape, between lines of Persian text",
-   "es": "Página pintada con murciélagos y patos en un paisaje, entre líneas de texto en persa",
-   "fr": "Page peinte avec des chauves-souris et des canards dans un paysage, entre des lignes de texte persan"
+   "pt": "Página pintada com dois morcegos numa árvore, dois pássaros de cauda longa e dois pássaros pretos e brancos, entre linhas de texto em persa",
+   "en": "Painted page with two bats in a tree, two long-tailed birds and two black and white birds, between lines of Persian text",
+   "es": "Página pintada con dos murciélagos en un árbol, dos pájaros de cola larga y dos pájaros blancos y negros, entre líneas de texto en persa",
+   "fr": "Page peinte avec deux chauves-souris dans un arbre, deux oiseaux à longue queue et deux oiseaux noir et blanc, entre des lignes de texte persan"
   },
   "aviso": "",
   "link": "",
   "fontes": [
-   "https://manuscripts.thewalters.org/viewer.php?id=W.596",
+   "https://art.thewalters.org/object/W.596.29A",
+   "https://scroll.in/article/1054424/illustrations-birds-and-animals-of-hindustan-from-the-pages-of-baburnama",
    "https://art.thewalters.org/detail/1759",
    "https://collections.vam.ac.uk/item/O434236/painting-unknown/"
   ]
@@ -2003,7 +2004,9 @@
   "fontes": [
    "https://metmuseum.org/toah/works-of-art/1990.332",
    "https://www.metmuseum.org/art/collection/search/316486"
-  ]
+  ],
+  "fora": true,
+  "fora_motivo": "Os dois ajudantes de baixo, com cara de jovens, aparecem nus. O Met não diz a idade deles. Pela regra do lote (nada de nudez de criança), fica fora até o Alberto decidir."
  },
  {
   "id": "urpu-inca",
@@ -2052,22 +2055,22 @@
    "fr": "La jarre qui voyageait à dos d’homme"
   },
   "legenda": {
-   "pt": "Um urpu, o vaso mais conhecido dos incas, com desenhos geométricos pintados. O fundo pontudo firmava o vaso na terra. Uma corda passava pelas alças e pelo ressalto em forma de cabeça de bicho, para carregar os grandes. Dentro ia a aqha, bebida de milho que o Estado servia nas festas.",
-   "en": "An urpu, the best-known Inca vessel, painted with geometric designs. The pointed base held it firm in the ground. A rope passed through the handles and over the lug shaped like an animal’s head, so that large ones could be carried. Inside went aqha, the maize beer the state served at festivals.",
-   "es": "Un urpu, la vasija más conocida de los incas, con dibujos geométricos pintados. El fondo puntiagudo la afirmaba en la tierra. Una cuerda pasaba por las asas y por el saliente en forma de cabeza de animal, para cargar las grandes. Dentro iba la aqha, bebida de maíz que el Estado servía en las fiestas.",
-   "fr": "Un urpu, le vase le plus connu des Incas, peint de motifs géométriques. Le fond pointu le calait dans la terre. Une corde passait par les anses et par le tenon en forme de tête d’animal, pour porter les plus grands. On y mettait l’aqha, bière de maïs que l’État servait lors des fêtes."
+   "pt": "Um urpu, o vaso mais conhecido dos incas. Este é liso e escuro; muitos traziam desenhos geométricos pintados. O fundo pontudo firmava o vaso na terra. Nos grandes, uma corda passava pelas alças e por um ressalto em forma de cabeça de bicho. Dentro ia a aqha, bebida de milho que o Estado servia nas festas.",
+   "en": "An urpu, the best-known Inca vessel. This one is plain and dark; many were painted with geometric designs. The pointed base held it firm in the ground. On large ones, a rope passed through the handles and over a lug shaped like an animal’s head. Inside went aqha, the maize beer the state served at festivals.",
+   "es": "Un urpu, la vasija más conocida de los incas. Esta es lisa y oscura; muchas llevaban dibujos geométricos pintados. El fondo puntiagudo la afirmaba en la tierra. En las grandes, una cuerda pasaba por las asas y por un saliente en forma de cabeza de animal. Dentro iba la aqha, bebida de maíz de las fiestas del Estado.",
+   "fr": "Un urpu, le vase le plus connu des Incas. Celui-ci est uni et sombre ; beaucoup portaient des motifs géométriques peints. Le fond pointu le calait dans la terre. Sur les grands, une corde passait par les anses et par un tenon en forme de tête d’animal. On y mettait l’aqha, bière de maïs des fêtes de l’État."
   },
   "importa": {
-   "pt": "O mesmo formato aparece por todo o império, em peças de dez centímetros a mais de um metro. Era arte, transporte e política: pelo desenho, o vaso dizia de longe que era dos incas.",
-   "en": "The same shape appears throughout the empire, in pieces from ten centimetres to more than a metre high. It was art, transport and politics: from its design alone, the jar said from afar that it was Inca.",
-   "es": "La misma forma aparece en todo el imperio, en piezas de diez centímetros a más de un metro. Era arte, transporte y política: por su dibujo, la vasija decía desde lejos que era de los incas.",
-   "fr": "La même forme se retrouve dans tout l’empire, en pièces de dix centimètres à plus d’un mètre. C’était de l’art, du transport et de la politique : par son décor, le vase disait de loin qu’il était inca."
+   "pt": "O mesmo formato aparece por todo o império, em peças de dez centímetros a mais de um metro. Era arte, transporte e política: pela forma, o vaso dizia de longe que era dos incas.",
+   "en": "The same shape appears throughout the empire, in pieces from ten centimetres to more than a metre high. It was art, transport and politics: from its shape alone, the jar said from afar that it was Inca.",
+   "es": "La misma forma aparece en todo el imperio, en piezas de diez centímetros a más de un metro. Era arte, transporte y política: por su forma, la vasija decía desde lejos que era de los incas.",
+   "fr": "La même forme se retrouve dans tout l’empire, en pièces de dix centimètres à plus d’un mètre. C’était de l’art, du transport et de la politique : par sa forme, le vase disait de loin qu’il était inca."
   },
   "alt": {
-   "pt": "Vaso de cerâmica com corpo redondo, gargalo alto, duas alças e pintura geométrica",
-   "en": "Ceramic jar with a round body, tall neck, two handles and geometric painting",
-   "es": "Vasija de cerámica con cuerpo redondo, cuello alto, dos asas y pintura geométrica",
-   "fr": "Vase en céramique au corps rond, au col haut, à deux anses et au décor géométrique peint"
+   "pt": "Vaso de cerâmica escura e lisa, de corpo redondo, gargalo alto, duas alças baixas e fundo pontudo",
+   "en": "Plain dark ceramic jar with a round body, tall neck, two low handles and a pointed base",
+   "es": "Vasija de cerámica oscura y lisa, de cuerpo redondo, cuello alto, dos asas bajas y fondo puntiagudo",
+   "fr": "Vase en céramique sombre et unie, au corps rond, au col haut, à deux anses basses et au fond pointu"
   },
   "aviso": "",
   "link": "",
@@ -2117,16 +2120,16 @@
   },
   "licenca": "CC0",
   "titulo": {
-   "pt": "As estrelas de al-Sufi",
-   "en": "The stars of al-Sufi",
-   "es": "Las estrellas de al-Sufi",
-   "fr": "Les étoiles d’al-Sufi"
+   "pt": "A Ursa Menor no livro de al-Sufi",
+   "en": "The Little Bear in al-Sufi’s book",
+   "es": "La Osa Menor en el libro de al-Sufi",
+   "fr": "La Petite Ourse dans le livre d’al-Sufi"
   },
   "legenda": {
-   "pt": "Uma constelação desenhada a tinta, com as estrelas marcadas em ouro. O livro foi escrito no século 10 pelo astrônomo al-Sufi, nascido em Rey, no Irã, que reviu o catálogo do grego Ptolomeu. São 48 constelações, cada uma mostrada duas vezes: como se vê da Terra e como se veria do outro lado do céu.",
-   "en": "A constellation drawn in ink, with its stars marked in gold. The book was written in the tenth century by the astronomer al-Sufi, born in Rey, Iran, who revised the catalogue of the Greek Ptolemy. There are 48 constellations, each shown twice: as seen from Earth and as it would look from the other side of the sky.",
-   "es": "Una constelación dibujada a tinta, con las estrellas marcadas en oro. El libro lo escribió en el siglo X el astrónomo al-Sufi, nacido en Rey, Irán, que revisó el catálogo del griego Ptolomeo. Son 48 constelaciones, cada una mostrada dos veces: como se ve desde la Tierra y como se vería desde el otro lado del cielo.",
-   "fr": "Une constellation dessinée à l’encre, ses étoiles marquées à l’or. Le livre fut écrit au Xe siècle par l’astronome al-Sufi, né à Rey, en Iran, qui révisa le catalogue du Grec Ptolémée. On y compte 48 constellations, chacune montrée deux fois : vue de la Terre, puis comme de l’autre côté du ciel."
+   "pt": "A Ursa Menor, duas vezes, com as estrelas em ouro. Em cima, como aparece num globo celeste; embaixo, como se vê no céu. O livro foi escrito no século 10 pelo astrônomo al-Sufi, nascido em Rey, no Irã, que reviu o catálogo do grego Ptolomeu. As 48 constelações são mostradas assim, aos pares.",
+   "en": "The Little Bear, twice, with its stars in gold. Above, as it appears on a celestial globe; below, as it is seen in the sky. The book was written in the tenth century by the astronomer al-Sufi, born in Rey, Iran, who revised the catalogue of the Greek Ptolemy. All 48 constellations are shown like this, in pairs.",
+   "es": "La Osa Menor, dos veces, con las estrellas en oro. Arriba, como aparece en un globo celeste; abajo, como se ve en el cielo. El libro lo escribió en el siglo X el astrónomo al-Sufi, nacido en Rey, Irán, que revisó el catálogo del griego Ptolomeo. Las 48 constelaciones se muestran así, en parejas.",
+   "fr": "La Petite Ourse, deux fois, avec ses étoiles à l’or. En haut, telle que sur un globe céleste ; en bas, telle qu’on la voit dans le ciel. Le livre fut écrit au Xe siècle par l’astronome al-Sufi, né à Rey, en Iran, qui révisa le catalogue du Grec Ptolémée. Les 48 constellations y vont ainsi, par paires."
   },
   "importa": {
    "pt": "Cinco séculos depois, o livro continuava a ser copiado, porque servia para achar estrelas de verdade. Muitos nomes que ainda usamos, como Aldebarã e Rigel, vieram da astronomia em árabe.",
@@ -2135,10 +2138,10 @@
    "fr": "Cinq siècles plus tard, on copiait encore ce livre, parce qu’il servait à trouver de vraies étoiles. Bien des noms que nous employons, comme Aldébaran et Rigel, viennent de l’astronomie en arabe."
   },
   "alt": {
-   "pt": "Desenho a tinta de uma figura de constelação com pontos dourados numerados, em página de manuscrito",
-   "en": "Ink drawing of a constellation figure with numbered gold dots on a manuscript page",
-   "es": "Dibujo a tinta de una figura de constelación con puntos dorados numerados, en página de manuscrito",
-   "fr": "Dessin à l’encre d’une figure de constellation aux points dorés numérotés, sur une page de manuscrit"
+   "pt": "Dois desenhos a tinta de um urso de cauda comprida, um virado para cada lado, com estrelas douradas no corpo e títulos em árabe em vermelho",
+   "en": "Two ink drawings of a long-tailed bear, facing opposite ways, with gold stars on the body and titles in Arabic in red",
+   "es": "Dos dibujos a tinta de un oso de cola larga, cada uno mirando a un lado, con estrellas doradas en el cuerpo y títulos en árabe en rojo",
+   "fr": "Deux dessins à l’encre d’un ours à longue queue, tournés en sens opposés, avec des étoiles dorées sur le corps et des titres en arabe à l’encre rouge"
   },
   "aviso": "",
   "link": "",
@@ -2195,10 +2198,10 @@
    "fr": "Saint Marc aux yeux d’Éthiopie"
   },
   "legenda": {
-   "pt": "O evangelista Marcos ocupa a página inteira, com cores fortes, contornos redondos e grandes olhos amendoados. É o estilo de Gunda Gunde, mosteiro nas montanhas da Etiópia. O livro foi escrito em ge’ez, língua antiga que hoje vive nas igrejas do país, e servia para a leitura em voz alta.",
-   "en": "The evangelist Mark fills the whole page, in strong colours, with rounded outlines and large almond-shaped eyes. This is the style of Gunda Gunde, a monastery in the highlands of Ethiopia. The book was written in Ge’ez, an ancient language that lives on in the country’s churches, and was meant to be read aloud.",
-   "es": "El evangelista Marcos ocupa la página entera, con colores fuertes, contornos redondos y grandes ojos almendrados. Es el estilo de Gunda Gunde, monasterio en las montañas de Etiopía. El libro se escribió en ge’ez, lengua antigua que hoy vive en las iglesias del país, y servía para leer en voz alta.",
-   "fr": "L’évangéliste Marc occupe toute la page, en couleurs vives, aux contours ronds et aux grands yeux en amande. C’est le style de Gunda Gunde, monastère des hauts plateaux d’Éthiopie. Le livre fut écrit en guèze, langue ancienne qui vit encore dans les églises du pays, et servait à la lecture à voix haute."
+   "pt": "O evangelista Marcos escreve, com o tinteiro, as facas e as penas à sua frente. As cores são fortes, os contornos redondos e os olhos grandes, no estilo de Gunda Gunde, mosteiro nas montanhas da Etiópia. O livro está em ge’ez, língua antiga que hoje vive nas igrejas do país, e servia para a leitura em voz alta.",
+   "en": "The evangelist Mark is writing, with inkpot, knives and pens before him. The colours are strong, the outlines rounded and the eyes large, in the style of Gunda Gunde, a monastery in the highlands of Ethiopia. The book is in Ge’ez, an ancient language that lives on in the country’s churches, and was meant to be read aloud.",
+   "es": "El evangelista Marcos escribe, con el tintero, los cuchillos y las plumas delante. Los colores son fuertes, los contornos redondos y los ojos grandes, al estilo de Gunda Gunde, monasterio en las montañas de Etiopía. El libro está en ge’ez, lengua antigua que hoy vive en las iglesias del país, y servía para leer en voz alta.",
+   "fr": "L’évangéliste Marc écrit, l’encrier, les couteaux et les plumes devant lui. Les couleurs sont vives, les contours ronds et les yeux grands, dans le style de Gunda Gunde, monastère des hauts plateaux d’Éthiopie. Le livre est en guèze, langue ancienne qui vit encore dans les églises du pays, et servait à la lecture à voix haute."
   },
   "importa": {
    "pt": "Mostra uma África que há muitos séculos escreve, pinta e lê os seus próprios livros, na sua própria língua. Um estudioso etíope leu este volume em voz alta em 2014, e as palavras soaram de novo.",
@@ -2207,10 +2210,10 @@
    "fr": "On y voit une Afrique qui, depuis des siècles, écrit, peint et lit ses propres livres, dans sa propre langue. En 2014, un savant éthiopien lut ce volume à voix haute, et ses mots résonnèrent de nouveau."
   },
   "alt": {
-   "pt": "Página pintada com um santo de olhos grandes e auréola, em cores vivas, dentro de moldura entrelaçada",
-   "en": "Painted page with a large-eyed saint with a halo, in bright colours, within an interlaced frame",
-   "es": "Página pintada con un santo de ojos grandes y aureola, en colores vivos, dentro de un marco entrelazado",
-   "fr": "Page peinte avec un saint aux grands yeux, auréolé, en couleurs vives, dans un cadre d’entrelacs"
+   "pt": "Página pintada com um santo barbudo de auréola amarela, sentado, escrevendo numa folha, com tinteiro e facas ao lado, dentro de moldura entrelaçada",
+   "en": "Painted page with a bearded saint with a yellow halo, seated and writing on a sheet, with inkpot and knives beside him, within an interlaced frame",
+   "es": "Página pintada con un santo barbudo de aureola amarilla, sentado, que escribe en una hoja, con tintero y cuchillos al lado, dentro de un marco entrelazado",
+   "fr": "Page peinte avec un saint barbu à l’auréole jaune, assis, écrivant sur une feuille, encrier et couteaux à côté, dans un cadre d’entrelacs"
   },
   "aviso": "",
   "link": "",
@@ -2339,10 +2342,10 @@
    "fr": "Bagdad au bout de la route"
   },
   "legenda": {
-   "pt": "Bagdá em página dupla, às margens do Tigre, com muralhas brancas, jardins e palmeiras. Nasuh acompanhou o exército otomano de Istambul a Tabriz e dali a Bagdá, entre 1533 e 1536, e pintou os lugares onde se acampava. São mais de cem páginas com imagens: rios, pontes, castelos e morros, na ordem do caminho.",
-   "en": "Baghdad across a double page, by the Tigris, with white walls, gardens and palm trees. Nasuh went with the Ottoman army from Istanbul to Tabriz and on to Baghdad, between 1533 and 1536, and painted the places where it camped. More than a hundred pages carry images: rivers, bridges, castles and hills, in the order of the route.",
-   "es": "Bagdad a doble página, a orillas del Tigris, con murallas blancas, jardines y palmeras. Nasuh acompañó al ejército otomano de Estambul a Tabriz y de allí a Bagdad, entre 1533 y 1536, y pintó los lugares donde se acampaba. Son más de cien páginas con imágenes: ríos, puentes, castillos y cerros, en el orden del camino.",
-   "fr": "Bagdad en double page, sur les rives du Tigre, avec murailles blanches, jardins et palmiers. Nasuh suivit l’armée ottomane d’Istanbul à Tabriz, puis à Bagdad, entre 1533 et 1536, et peignit les lieux où elle campait. Plus de cent pages portent des images : rivières, ponts, châteaux et collines, dans l’ordre de la route."
+   "pt": "O Tigre corta a página dupla ao meio, com uma ponte entre as margens. De um lado está Bagdá, cercada de muralhas claras; do outro, casas, hortas e palmeiras. Os prédios deitam para os dois lados, como se a cidade se abrisse. Nasuh seguiu o exército otomano de Istambul a Tabriz e Bagdá, entre 1533 e 1536.",
+   "en": "The Tigris cuts the double page in half, with a bridge between the banks. On one side is Baghdad, ringed by pale walls; on the other, houses, gardens and palm trees. The buildings lie down to both sides, as if the city were opening out. Nasuh followed the Ottoman army from Istanbul to Tabriz and Baghdad, between 1533 and 1536.",
+   "es": "El Tigris corta la doble página por la mitad, con un puente entre las orillas. De un lado está Bagdad, rodeada de murallas claras; del otro, casas, huertos y palmeras. Los edificios se tumban hacia los dos lados, como si la ciudad se abriera. Nasuh siguió al ejército otomano de Estambul a Tabriz y Bagdad, entre 1533 y 1536.",
+   "fr": "Le Tigre coupe la double page en deux, un pont reliant les rives. D’un côté Bagdad, ceinte de murailles claires ; de l’autre, des maisons, des jardins et des palmiers. Les bâtiments se couchent des deux côtés, comme si la ville s’ouvrait. Nasuh suivit l’armée ottomane d’Istanbul à Tabriz et Bagdad, entre 1533 et 1536."
   },
   "importa": {
    "pt": "É um diário de estrada em imagens, feito etapa por etapa. Graças a ele se conhece como eram, há quase quinhentos anos, dezenas de cidades e pousos entre a Turquia, o Irã e o Iraque.",
@@ -2351,10 +2354,10 @@
    "fr": "C’est un journal de route en images, fait étape par étape. Grâce à lui, on sait à quoi ressemblaient, il y a près de cinq cents ans, des dizaines de villes et de haltes entre la Turquie, l’Iran et l’Irak."
   },
   "alt": {
-   "pt": "Miniatura em página dupla de uma cidade murada junto a um rio, com jardins e palmeiras, e bichos em volta",
-   "en": "Double-page miniature of a walled city by a river, with gardens and palm trees, and animals around it",
-   "es": "Miniatura a doble página de una ciudad amurallada junto a un río, con jardines y palmeras, y animales alrededor",
-   "fr": "Miniature en double page d’une ville fortifiée au bord d’un fleuve, avec jardins, palmiers et animaux alentour"
+   "pt": "Miniatura em página dupla: um rio azul desce pelo meio, com uma cidade murada à direita, casas e palmeiras à esquerda e caminhos claros no deserto",
+   "en": "Double-page miniature: a blue river runs down the middle, with a walled city on the right, houses and palm trees on the left and pale tracks across the desert",
+   "es": "Miniatura a doble página: un río azul baja por el centro, con una ciudad amurallada a la derecha, casas y palmeras a la izquierda y caminos claros en el desierto",
+   "fr": "Miniature en double page : un fleuve bleu descend au milieu, avec une ville fortifiée à droite, des maisons et des palmiers à gauche et des chemins clairs dans le désert"
   },
   "aviso": "",
   "link": "",
@@ -2568,10 +2571,10 @@
    "fr": "Tout voyage a aussi son retour, et peu de tableaux le racontent aussi bien. On y voit la campagne chinoise du XVe siècle : maisons, ponts, outils, et l’heure où riches et pauvres rentrent chez eux."
   },
   "alt": {
-   "pt": "Pintura vertical chinesa com casas, árvores e montes ao escurecer, um homem ao portão e lavradores no caminho",
-   "en": "Tall Chinese painting with houses, trees and hills at dusk, a man at a gate and farmers on the path",
-   "es": "Pintura vertical china con casas, árboles y montes al anochecer, un hombre ante la puerta y labradores en el camino",
-   "fr": "Peinture verticale chinoise avec maisons, arbres et monts au crépuscule, un homme au portail et des paysans sur le chemin"
+   "pt": "Pintura vertical chinesa ao escurecer: montanha com árvores no alto; embaixo, um homem bate a um portão, com um burro ao lado, perto de uma ponte e de pinheiros",
+   "en": "Tall Chinese painting at dusk: a wooded mountain above; below, a man knocks at a gate, a donkey beside him, near a bridge and pine trees",
+   "es": "Pintura vertical china al anochecer: arriba, una montaña con árboles; abajo, un hombre llama a una puerta, con un burro al lado, cerca de un puente y de pinos",
+   "fr": "Peinture verticale chinoise au crépuscule : en haut, une montagne boisée ; en bas, un homme frappe à un portail, un âne près de lui, non loin d’un pont et de pins"
   },
   "aviso": "",
   "link": "",
@@ -2639,10 +2642,10 @@
    "fr": "Une grande part de ce que l’Europe vit de l’Asie fut dessinée par des Européens. Ici, c’est un Asiatique qui regarde ses voisins de l’océan Indien, avec les couleurs et les habitudes de dessin de son pays."
   },
   "alt": {
-   "pt": "Aquarela de um homem e uma mulher de pé, com panos estampados, sobre fundo liso com legenda manuscrita",
-   "en": "Watercolour of a man and a woman standing, in patterned cloth, on a plain ground with a handwritten caption",
-   "es": "Acuarela de un hombre y una mujer de pie, con telas estampadas, sobre fondo liso con leyenda manuscrita",
-   "fr": "Aquarelle d’un homme et d’une femme debout, en étoffes à motifs, sur fond uni avec une légende manuscrite"
+   "pt": "Aquarela de um homem de faixa na cabeça e casaco amarelo aberto, de frente para uma mulher de blusa vermelha e pano quadriculado, com plantas floridas em volta",
+   "en": "Watercolour of a man with a headband and an open yellow jacket, facing a woman in a red blouse and checked cloth, with flowering plants around them",
+   "es": "Acuarela de un hombre con cinta en la cabeza y chaqueta amarilla abierta, frente a una mujer con blusa roja y tela a cuadros, con plantas floridas alrededor",
+   "fr": "Aquarelle d’un homme au bandeau et à la veste jaune ouverte, face à une femme en corsage rouge et étoffe à carreaux, parmi des plantes en fleur"
   },
   "aviso": "",
   "link": "",
@@ -2710,10 +2713,10 @@
    "fr": "Les livres d’école racontent l’arrivée en Inde du côté du navire. Ce dessin montre qui se tenait sur le rivage : un peuple avec son armée, ses rois et ses coutumes, vu par un peintre indien."
   },
   "alt": {
-   "pt": "Aquarela de um guerreiro indiano com armas ao lado da mulher, os dois com panos na cintura, com legenda manuscrita",
-   "en": "Watercolour of an Indian warrior with weapons beside his wife, both with cloth at the waist, with a handwritten caption",
-   "es": "Acuarela de un guerrero indio con armas junto a su mujer, los dos con paños en la cintura, con leyenda manuscrita",
-   "fr": "Aquarelle d’un guerrier indien en armes près de sa femme, tous deux un pagne à la taille, avec une légende manuscrite"
+   "pt": "Aquarela de um guerreiro naire de espada erguida e escudo vermelho redondo, diante de uma mulher de pano listrado de vermelho, com plantas floridas em volta",
+   "en": "Watercolour of a Nair warrior with a raised sword and round red shield, facing a woman in a red-striped cloth, with flowering plants around them",
+   "es": "Acuarela de un guerrero nair con la espada en alto y un escudo rojo redondo, frente a una mujer con tela de rayas rojas, con plantas floridas alrededor",
+   "fr": "Aquarelle d’un guerrier naïr, épée levée et bouclier rouge rond, face à une femme drapée d’une étoffe à rayures rouges, parmi des plantes en fleur"
   },
   "aviso": "",
   "link": "",
@@ -2926,10 +2929,10 @@
    "fr": "Près de cinquante ans avant Vasco de Gama, le moine dessinait déjà la mer libre au sud de l’Afrique. Quand les auteurs anciens contredisaient les voyageurs, il l’écrivait sur la carte même."
   },
   "alt": {
-   "pt": "Mapa-múndi redondo em azul, branco e ouro, coberto de pequenos textos, castelos e navios",
-   "en": "Round world map in blue, white and gold, covered with small texts, castles and ships",
-   "es": "Mapamundi redondo en azul, blanco y oro, cubierto de pequeños textos, castillos y barcos",
-   "fr": "Mappemonde ronde en bleu, blanc et or, couverte de petits textes, de châteaux et de navires"
+   "pt": "Mapa-múndi redondo em azul e branco, coberto de pequenos textos, castelos e navios, em moldura dourada, com quatro círculos menores nos cantos",
+   "en": "Round world map in blue and white, covered with small texts, castles and ships, in a gilded frame, with four smaller circles in the corners",
+   "es": "Mapamundi redondo en azul y blanco, cubierto de pequeños textos, castillos y barcos, en marco dorado, con cuatro círculos menores en las esquinas",
+   "fr": "Mappemonde ronde en bleu et blanc, couverte de petits textes, de châteaux et de navires, dans un cadre doré, avec quatre cercles plus petits aux coins"
   },
   "aviso": "",
   "link": "",
@@ -3060,10 +3063,10 @@
    "fr": "L’Amérique dessinée par un homme qui y était allé"
   },
   "legenda": {
-   "pt": "Juan de la Cosa navegou com Colombo e pintou este mapa em dois couros emendados. À esquerda, em verde, está a terra nova, ainda sem fim nem nome. No alto dela, São Cristóvão atravessa a água com o Menino nos ombros. O mapa sumiu por séculos e reapareceu em Paris, onde Humboldt entendeu o que era.",
-   "en": "Juan de la Cosa sailed with Columbus and painted this map on two joined skins. On the left, in green, is the new land, still without end or name. At the top of it, Saint Christopher crosses the water with the Child on his shoulders. The map vanished for centuries and resurfaced in Paris, where Humboldt recognised it.",
-   "es": "Juan de la Cosa navegó con Colón y pintó este mapa en dos cueros unidos. A la izquierda, en verde, está la tierra nueva, aún sin fin ni nombre. En lo alto, San Cristóbal cruza el agua con el Niño a hombros. El mapa se perdió durante siglos y reapareció en París, donde Humboldt entendió qué era.",
-   "fr": "Juan de la Cosa navigua avec Colomb et peignit cette carte sur deux peaux cousues. À gauche, en vert, la terre nouvelle, encore sans fin ni nom. Tout en haut, saint Christophe passe l’eau, l’Enfant sur les épaules. La carte disparut des siècles et refit surface à Paris, où Humboldt la reconnut."
+   "pt": "Juan de la Cosa navegou com Colombo e pintou este mapa em dois couros emendados. À esquerda, em verde, está a terra nova, ainda sem fim nem nome. Na ponta, deitado de lado, São Cristóvão atravessa a água com o Menino nos ombros. O mapa sumiu por séculos e reapareceu em Paris, onde Humboldt entendeu o que era.",
+   "en": "Juan de la Cosa sailed with Columbus and painted this map on two joined skins. On the left, in green, is the new land, still without end or name. At the edge, lying sideways, Saint Christopher crosses the water with the Child on his shoulders. The map vanished for centuries and resurfaced in Paris, where Humboldt recognised it.",
+   "es": "Juan de la Cosa navegó con Colón y pintó este mapa en dos cueros unidos. A la izquierda, en verde, está la tierra nueva, aún sin fin ni nombre. En la punta, tumbado, San Cristóbal cruza el agua con el Niño a hombros. El mapa se perdió durante siglos y reapareció en París, donde Humboldt entendió qué era.",
+   "fr": "Juan de la Cosa navigua avec Colomb et peignit cette carte sur deux peaux cousues. À gauche, en vert, la terre nouvelle, encore sans fin ni nom. Au bord, couché sur le côté, saint Christophe passe l’eau, l’Enfant sur les épaules. La carte disparut des siècles et refit surface à Paris, où Humboldt la reconnut."
   },
   "importa": {
    "pt": "É o mapa mais antigo conservado em que a América aparece. Foi feito com a memória do convés, oito anos depois da primeira viagem de Colombo, por um piloto que morreria naquela mesma costa.",
@@ -3438,10 +3441,10 @@
    "fr": "C’est la migration contée par ses propres descendants. Chaque trace de pas est un bout de chemin, et chaque petit carré une année : un journal de voyage qui se lit sans connaître un seul mot."
   },
   "alt": {
-   "pt": "Desenho a tinta em papel antigo: uma ilha com um templo, uma pessoa numa canoa, pegadas e um sinal de data",
-   "en": "Ink drawing on old paper: an island with a temple, a person in a canoe, footprints and a date sign",
-   "es": "Dibujo a tinta en papel antiguo: una isla con un templo, una persona en una canoa, huellas y un signo de fecha",
-   "fr": "Dessin à l’encre sur papier ancien : une île avec un temple, une personne en pirogue, des traces de pas et un signe de date"
+   "pt": "Desenho a tinta em papel antigo: numa ilha, um templo e duas pessoas sentadas; ao lado, alguém rema numa canoa, e pegadas seguem até um monte de ponta curva",
+   "en": "Ink drawing on old paper: on an island, a temple and two seated people; beside it someone paddles a canoe, and footprints lead to a hill with a curled top",
+   "es": "Dibujo a tinta en papel antiguo: en una isla, un templo y dos personas sentadas; al lado, alguien rema en una canoa, y unas huellas van hasta un cerro de punta curva",
+   "fr": "Dessin à l’encre sur papier ancien : sur une île, un temple et deux personnes assises ; à côté, quelqu’un pagaie en pirogue, et des traces de pas mènent à un mont à la pointe recourbée"
   },
   "aviso": "",
   "link": "",
