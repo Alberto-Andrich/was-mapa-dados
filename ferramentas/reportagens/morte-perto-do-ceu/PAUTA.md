@@ -1,0 +1,20 @@
+# "A morte mais perto do céu" (grande reportagem). Pauta em construção com o Alberto
+Pedido em 28/12/2026, 12h37. Título dele: "A Morte Mais Próxima do Céu" ou "A Morte Mais Perto do Céu". Foco: alta montanha; entram também montanhas mais baixas e "fáceis"; todos os tipos de morte (hipotermia, queda etc.).
+**Tese sugerida:** a montanha raramente mata no lugar e do jeito que a gente imagina. Mata na descida, na montanha comum, e mata quem trabalha nela.
+## Capítulos sugeridos
+1. Llullaillaco, 6.700 m: a morte mais antiga perto do céu (crianças incas; comunidades pedem a volta dos corpos). Contraponto: Ötzi (/accidental-discoveries/otzi-iceman).
+2. O que o corpo faz lá em cima: hipóxia, edema, hipotermia, a decisão ruim.
+3. A morte está na descida (BMJ 2008: 53 de 94 que passaram de 8.000 m).
+4. De que se morre: queda, avalanche, exposição, exaustão (infográfico; Windsor/Westhoff, Himalaia do Nepal: queda 42%, avalanche 28,5%, exposição 9,8%).
+5. Nem a mais alta, nem a mais famosa: Annapurna x Everest x K2; por que "taxa de morte" engana (mortes por cume, por escalador, por ano).
+6. As montanhas "fáceis": Monte Branco, Matterhorn, Mount Washington, Hakkōda 1902 (199 mortos), Serra Fina e Pico Paraná (levantar casos e dados de resgate).
+7. Quem carrega a montanha: sherpas e carregadores; 2014; seguro e família.
+8. Os brasileiros: Mozart Catão, Alexandre Oliveira e Othon Leonardos (Aconcágua, 3/2/1998); Vitor Negrete (Everest, 2006); Bernardo Collares (Fitz Roy, 2011); Edson Vandeira e Rodrigo Raineri (2025). Confirmar cada um, com as famílias.
+9. Ficar lá em cima: corpos que não descem, o gelo que devolve, quem busca, o que cada povo pensa.
+10. Por que ir mesmo assim; e o que salva vidas (hora de virar, clima, seguro, avisar rota).
+## Regras
+Famílias avisadas antes; nenhum corpo em foto; sem apelido de corpo como atração ("Botas Verdes" só com nome e contexto); sem detalhe da agonia; quem morreu aparece primeiro pelo que viveu; a WAS não julga; fonte oficial em toda regra de segurança.
+## Já temos no portal
+/explorers/george-mallory, /explorers/andrew-irvine, /unsolved-mysteries/mallory-irvine-everest-1924, /encounters/lincoln-hall-everest-2006, /destinations/annapurna-i, /destinations/k2, /destinations/nanga-parbat, /destinations/matterhorn-zermatt, /destinations/mont-blanc-chamonix, /destinations/aconcagua, /accidental-discoveries/otzi-iceman. Liga com a pesquisa `../everest-sem-oxigenio-2026-12-28/`.
+## Fontes vistas (abrir inteiras antes de escrever)
+BMJ 2008, PMC2602730; Dodge et al., 1921-2024 (Lancashire 59218); PMC3374484; himalayandatabase.org; alanarnette.com 12/12/2026; Guinness 782287; INAI/Llullaillaco (lacapitalmdp.com); mochileiros.com 4182; American Alpine Club, Aconcágua 1998; Carta Capital (Collares).

@@ -46,7 +46,7 @@ PRONTAS=[
  'orundellico_wulaia',       # leitura recomendada: Comunidade Indígena Yagán de Bahía Mejillones
  'panara_villas_boas',       # leitura recomendada: Associação Iakiô, do povo Panará (a WAS não conhece ninguém)
 ]
-LEVAS={'1.2.3':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.3 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.3/, sem tocar na 1.1.0
+LEVAS={'1.3.0':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger'],'1.2.3':['taqulittuq_hall','bly_verne','david_neel_dalai_lama','kingsley_slessor','newby_thesiger']}   # --leva=1.2.3 junta estas às de PRONTAS e escreve em ../v1-novos-1.2.3/, sem tocar na 1.1.0
 LEVA=next((a.split('=')[1] for a in sys.argv if a.startswith('--leva=')),'')
 if LEVA: PRONTAS+=LEVAS[LEVA]; VER=LEVA; SAI=f'{B}/v1-novos-{LEVA}/series/encontros'
 PRONTAS=PRONTAS[:next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--quantas=')),None)]

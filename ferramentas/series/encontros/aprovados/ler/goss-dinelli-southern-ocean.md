@@ -56,6 +56,8 @@ Dinelli diz que aqueles dias a bordo foram difíceis, mas formidáveis, e que al
 
 Dinelli voltou a largar na Vendée Globe três vezes. Em 2024, foi apresentado como chefe da construção do Climate Impulse, o avião a hidrogênio de [Bertrand Piccard](/explorers/bertrand-piccard). Em julho de 2026, trinta anos depois, os dois correram de novo no mesmo barco, na Drheam Cup, na França. Ficaram em segundo na classe.
 
+*[foto] Raphaël Dinelli na largada da Vendée Globe de 2008, doze anos depois do resgate. Foto: Bpat85, domínio público, via Wikimedia Commons.*
+
 > **Onde os relatos não combinam.** Dinelli disse em 2012 que o barco virou em 23 de dezembro; outras fontes põem a virada ou o pedido de socorro no dia de Natal. O resgate foi às 23h40 do dia 26 pela hora de Greenwich, já dia 27 naquele mar. Goss fala em 160 milhas de distância; o arquivo da regata, em 150. Dinelli conta doze horas de busca; o Cruising Club of America, vinte. E a viagem até Hobart durou dez dias para Goss e quinze para Dinelli; pelos jornais da época, foram doze. Na mesma regata, dias depois, os Orion acharam também [Tony Bullimore](/survivors/tony-bullimore).
 
 ---
@@ -107,6 +109,8 @@ After putting Dinelli ashore on 8 January, Goss went back to the race and finish
 Dinelli says those days on board were hard but wonderful, and that the friendship began there. Goss says the Frenchman gets too little credit: staying alive was a large part of why the rescue worked.
 
 Dinelli started the Vendée Globe three more times. In 2024 he was presented as head of construction of Climate Impulse, the hydrogen aircraft of [Bertrand Piccard](/explorers/bertrand-piccard). In July 2026, thirty years on, the two men raced on the same boat again, in the Drheam Cup in France. They came second in their class.
+
+*[foto] Raphaël Dinelli at the start of the 2008 Vendée Globe, twelve years after the rescue. Photo: Bpat85, public domain, via Wikimedia Commons.*
 
 > **Where the accounts differ.** In 2012 Dinelli said his boat went over on 23 December; other sources put the capsize or the distress call on Christmas Day. The rescue came at 11:40 pm on the 26th by Greenwich time, already the 27th in those waters. Goss gives the distance as 160 miles, the race archive as 150. Dinelli speaks of a twelve-hour search, the Cruising Club of America of twenty. And the passage to Hobart took ten days for Goss and fifteen for Dinelli; going by the newspapers of the time, it was twelve. In the same race, days later, Orions also found [Tony Bullimore](/survivors/tony-bullimore).
 
@@ -160,6 +164,8 @@ Dinelli dice que aquellos días a bordo fueron difíciles, pero formidables, y q
 
 Dinelli volvió a tomar la salida de la Vendée Globe tres veces. En 2024 lo presentaron como jefe de construcción del Climate Impulse, el avión de hidrógeno de [Bertrand Piccard](/explorers/bertrand-piccard). En julio de 2026, treinta años después, los dos corrieron otra vez en el mismo barco, en la Drheam Cup, en Francia. Quedaron segundos en su clase.
 
+*[foto] Raphaël Dinelli en la salida de la Vendée Globe de 2008, doce años después del rescate. Foto: Bpat85, dominio público, vía Wikimedia Commons.*
+
 > **En qué no coinciden los relatos.** Dinelli dijo en 2012 que el barco volcó el 23 de diciembre; otras fuentes sitúan el vuelco o la llamada de socorro el día de Navidad. El rescate fue a las 23:40 del día 26, hora de Greenwich, ya día 27 en aquellas aguas. Goss habla de 160 millas de distancia; el archivo de la regata, de 150. Dinelli cuenta doce horas de búsqueda; el Cruising Club of America, veinte. Y el viaje a Hobart duró diez días para Goss y quince para Dinelli; según la prensa de la época, fueron doce. En la misma regata, días después, los Orion encontraron también a [Tony Bullimore](/survivors/tony-bullimore).
 
 ---
@@ -211,6 +217,8 @@ Après avoir déposé Dinelli à terre, le 8 janvier, Goss reprit la course et l
 Dinelli dit que ces jours à bord furent durs, mais formidables, et que l’amitié est née là. Goss trouve qu’on ne rend pas assez justice au Français : avoir tenu vivant, c’est une grande part de la réussite du sauvetage.
 
 Dinelli a repris le départ du Vendée Globe trois fois. En 2024, il a été présenté comme responsable de la construction de Climate Impulse, l’avion à hydrogène de [Bertrand Piccard](/explorers/bertrand-piccard). En juillet 2026, trente ans après, les deux hommes ont couru de nouveau sur le même bateau, à la Drheam Cup, en France. Ils ont fini deuxièmes de leur classe.
+
+*[foto] Raphaël Dinelli au départ du Vendée Globe 2008, douze ans après le sauvetage. Photo : Bpat85, domaine public, via Wikimedia Commons.*
 
 > **Là où les récits divergent.** En 2012, Dinelli a dit que son bateau s’était retourné le 23 décembre ; d’autres sources placent le chavirage ou l’appel de détresse le jour de Noël. Le sauvetage eut lieu à 23 h 40 le 26, heure de Greenwich, donc déjà le 27 sur ces eaux. Goss parle de 160 milles de distance, les archives de la course de 150. Dinelli compte douze heures de recherche, le Cruising Club of America vingt. Et la route jusqu’à Hobart dura dix jours pour Goss, quinze pour Dinelli ; d’après la presse de l’époque, ce fut douze. Dans la même course, quelques jours plus tard, les Orion retrouvèrent aussi [Tony Bullimore](/survivors/tony-bullimore).
 
@@ -273,5 +281,5 @@ Dinelli a repris le départ du Vendée Globe trois fois. En 2024, il a été pr�
 ## Imagens
 
 - **TEMOS** File:AP-3 Orion with bomb bay doors open 2010.jpg: Orion da Força Aérea australiana, com o compartimento aberto. Autor Jason B, 3.888 x 2.592. CC BY 2.0. Vista: avião inteiro, sem corte. É o avião modernizado, de 2010, e a legenda diz isso.
-- **PEDIR** File:Dinelli-skipper.jpg: Dinelli na largada de 2008. Foto de Bpat85, enviada por quem a fez; domínio público no Commons. Fica fora até o Alberto responder.
+- **TEMOS** File:Dinelli-skipper.jpg: Dinelli na largada de 2008. Foto de Bpat85, enviada por quem a fez; domínio público no Commons. SIM do Alberto em 28/12/2026, 12h32: entra no corpo.
 - **NÃO USAR** As fotos do resgate são da AFP e da Força Aérea, vendidas pela Getty.
