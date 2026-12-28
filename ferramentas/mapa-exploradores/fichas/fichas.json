@@ -474,6 +474,33 @@
    "fr": "Le premier à traverser l’Atlantique en kayak dans les deux sens (2011, 2014 et 2017)"
   }
  },
+ "alexander-kellas": {
+  "nasc_ano": 1868,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1921,
+   "aprox": false,
+   "lugar": {
+    "pt": "Perto de Kampa Dzong, Tibete",
+    "en": "Near Kampa Dzong, Tibet",
+    "es": "Cerca de Kampa Dzong, Tíbet",
+    "fr": "Près de Kampa Dzong, Tibet"
+   },
+   "pais": {
+    "pt": "China",
+    "en": "China",
+    "es": "China",
+    "fr": "Chine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Previu, em 1920, que uma pessoa podia chegar ao cume do Everest",
+   "en": "Predicted, in 1920, that a person could reach the summit of Everest",
+   "es": "Previó, en 1920, que una persona podía llegar a la cumbre del Everest",
+   "fr": "Prédit, en 1920, qu’on pouvait atteindre le sommet de l’Everest"
+  }
+ },
  "alexander-von-frantzius": {
   "nasc_ano": 1821,
   "nasc_aprox": false,
@@ -553,6 +580,33 @@
    "en": "The first European woman to enter Lhasa, in 1924",
    "es": "La primera mujer europea en entrar en Lhasa, en 1924",
    "fr": "La première femme européenne à entrer à Lhassa, en 1924"
+  }
+ },
+ "alexandre-de-serpa-pinto": {
+  "nasc_ano": 1846,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1900,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lisboa",
+    "en": "Lisbon",
+    "es": "Lisboa",
+    "fr": "Lisbonne"
+   },
+   "pais": {
+    "pt": "Portugal",
+    "en": "Portugal",
+    "es": "Portugal",
+    "fr": "Portugal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi de Benguela a Durban, de 1877 a 1879",
+   "en": "Went from Benguela to Durban, from 1877 to 1879",
+   "es": "Fue de Benguela a Durban, de 1877 a 1879",
+   "fr": "Alla de Benguela à Durban, de 1877 à 1879"
   }
  },
  "alexandre-rodrigues-ferreira": {
@@ -888,6 +942,18 @@
    "fr": "La Nanda Devi en 1934, l’Annapurna en 1950 et la voie sud de l’Everest en 1951"
   }
  },
+ "anna-curtenius-roosevelt": {
+  "nasc_ano": 1946,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": true,
+  "feito": {
+   "pt": "Datou, na Pedra Pintada, gente que vivia da floresta amazônica no fim da era do gelo",
+   "en": "Dated, at Pedra Pintada, people who lived off the Amazon forest at the end of the ice age",
+   "es": "Dató, en Pedra Pintada, gente que vivía de la selva amazónica al final de la era del hielo",
+   "fr": "Data, à Pedra Pintada, des gens qui vivaient de la forêt amazonienne à la fin de l’âge glaciaire"
+  }
+ },
  "annette-laming-emperaire": {
   "nasc_ano": 1917,
   "nasc_aprox": false,
@@ -1202,6 +1268,33 @@
    "fr": "Premier Européen à contourner l’extrémité sud de l’Afrique"
   }
  },
+ "ben-finney": {
+  "nasc_ano": 1933,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2017,
+   "aprox": false,
+   "lugar": {
+    "pt": "Honolulu",
+    "en": "Honolulu",
+    "es": "Honolulu",
+    "fr": "Honolulu"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Ajudou a criar a canoa Hōkūleʻa e foi nela de Maui ao Taiti, em 1976",
+   "en": "Helped to create the canoe Hōkūleʻa and sailed in her from Maui to Tahiti, in 1976",
+   "es": "Ayudó a crear la canoa Hōkūleʻa y fue en ella de Maui a Tahití, en 1976",
+   "fr": "Aida à créer la pirogue Hōkūleʻa et alla à son bord de Maui à Tahiti, en 1976"
+  }
+ },
  "bertrand-piccard": {
   "nasc_ano": 1958,
   "nasc_aprox": false,
@@ -1278,6 +1371,23 @@
    "en": "Crossed the Drake Passage in an open boat, with Duncan Ross, in 2003",
    "es": "Cruzó el pasaje de Drake en un barco abierto, con Duncan Ross, en 2003",
    "fr": "Traversa le passage de Drake sur un bateau non ponté, avec Duncan Ross, en 2003"
+  }
+ },
+ "betty-meggers": {
+  "nasc_ano": 1921,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2012,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fez, com Clifford Evans, a primeira cronologia da foz do Amazonas",
+   "en": "Drew up, with Clifford Evans, the first chronology of the mouth of the Amazon",
+   "es": "Hizo, con Clifford Evans, la primera cronología de la desembocadura del Amazonas",
+   "fr": "Établit, avec Clifford Evans, la première chronologie de l’embouchure de l’Amazone"
   }
  },
  "bill-stone": {
@@ -1431,6 +1541,33 @@
    "fr": "Voyagea au Brésil avec Spix, de 1817 à 1820, et coordonna la Flora Brasiliensis"
   }
  },
+ "carlos-chagas": {
+  "nasc_ano": 1879,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1934,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descobriu, no sertão de Minas, uma doença, o seu parasita e o inseto que a transmite",
+   "en": "Discovered, in the backlands of Minas, a disease, its parasite and the insect that spreads it",
+   "es": "Descubrió, en el interior de Minas, una enfermedad, su parásito y el insecto que la transmite",
+   "fr": "Découvrit, dans l’intérieur du Minas, une maladie, son parasite et l’insecte qui la transmet"
+  }
+ },
  "carsten-borchgrevink": {
   "nasc_ano": 1864,
   "nasc_aprox": false,
@@ -1512,6 +1649,33 @@
    "fr": "Il conduisit le Polaris à 82°29′ N, record pour un navire à l’époque, et montra la valeur du savoir inuit"
   }
  },
+ "charles-frederick-hartt": {
+  "nasc_ano": 1840,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1878,
+   "aprox": false,
+   "lugar": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Río de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou que a geleira que Agassiz via na Amazônia não existiu",
+   "en": "Showed that the glacier Agassiz saw in the Amazon never existed",
+   "es": "Mostró que el glaciar que Agassiz veía en la Amazonia no existió",
+   "fr": "Montra que le glacier qu’Agassiz voyait en Amazonie n’a pas existé"
+  }
+ },
  "charles-lindbergh": {
   "nasc_ano": 1902,
   "nasc_aprox": false,
@@ -1537,6 +1701,33 @@
    "en": "First solo nonstop flight between New York and Paris, on May 20 and 21, 1927",
    "es": "Primer vuelo en solitario y sin escalas entre Nueva York y París, el 20 y 21 de mayo de 1927",
    "fr": "Premier vol en solitaire et sans escale entre New York et Paris, les 20 et 21 mai 1927"
+  }
+ },
+ "charles-marie-de-la-condamine": {
+  "nasc_ano": 1701,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1774,
+   "aprox": false,
+   "lugar": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu o meridiano nos Andes e desceu o Amazonas em 1743",
+   "en": "Measured the meridian in the Andes and went down the Amazon in 1743",
+   "es": "Midió el meridiano en los Andes y bajó el Amazonas en 1743",
+   "fr": "Mesura le méridien dans les Andes et descendit l’Amazone en 1743"
   }
  },
  "chris-bonington": {
@@ -2098,6 +2289,33 @@
    "fr": "Trouva le message de Mylius-Erichsen et survécut deux hivers dans les glaces avec Iver Iversen"
   }
  },
+ "elisha-kent-kane": {
+  "nasc_ano": 1820,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1857,
+   "aprox": false,
+   "lugar": {
+    "pt": "Havana",
+    "en": "Havana",
+    "es": "La Habana",
+    "fr": "La Havane"
+   },
+   "pais": {
+    "pt": "Cuba",
+    "en": "Cuba",
+    "es": "Cuba",
+    "fr": "Cuba"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Abriu para os americanos o caminho do estreito de Smith rumo ao norte",
+   "en": "Opened for the Americans the way north through Smith Sound",
+   "es": "Abrió para los estadounidenses el camino del estrecho de Smith hacia el norte",
+   "fr": "Ouvrit aux Américains la voie du détroit de Smith vers le nord"
+  }
+ },
  "ella-maillart": {
   "nasc_ano": 1903,
   "nasc_aprox": false,
@@ -2285,6 +2503,33 @@
    "en": "Brought all 28 men of the Endurance back alive, in 1916, with Worsley, Crean and Wild",
    "es": "Trajo de vuelta con vida a los 28 hombres del Endurance, en 1916, con Worsley, Crean y Wild",
    "fr": "Ramena vivants les 28 hommes de l’Endurance, en 1916, avec Worsley, Crean et Wild"
+  }
+ },
+ "ernst-haeckel": {
+  "nasc_ano": 1834,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1919,
+   "aprox": false,
+   "lugar": {
+    "pt": "Jena",
+    "en": "Jena",
+    "es": "Jena",
+    "fr": "Iéna"
+   },
+   "pais": {
+    "pt": "Alemanha",
+    "en": "Germany",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Descreveu milhares de radiolários e criou a palavra ecologia; foi também racista",
+   "en": "Described thousands of radiolarians and coined the word ecology; he was also a racist",
+   "es": "Describió miles de radiolarios y creó la palabra ecología; fue también racista",
+   "fr": "Décrivit des milliers de radiolaires et créa le mot écologie ; il fut aussi raciste"
   }
  },
  "estevanico": {
@@ -2976,6 +3221,33 @@
    "fr": "Traversa le Groenland à ski avec cinq compagnons, en 1888, et dériva dans l’Arctique à bord du Fram"
   }
  },
+ "fritz-muller": {
+  "nasc_ano": 1822,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1897,
+   "aprox": false,
+   "lugar": {
+    "pt": "Blumenau",
+    "en": "Blumenau",
+    "es": "Blumenau",
+    "fr": "Blumenau"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Testou as ideias de Darwin no litoral de Santa Catarina e lhes deu provas",
+   "en": "Tested Darwin’s ideas on the coast of Santa Catarina and gave them evidence",
+   "es": "Probó las ideas de Darwin en la costa de Santa Catarina y les dio pruebas",
+   "fr": "Mit à l’épreuve les idées de Darwin sur la côte du Santa Catarina et leur apporta des preuves"
+  }
+ },
  "gago-coutinho": {
   "nasc_ano": 1869,
   "nasc_aprox": false,
@@ -3079,6 +3351,33 @@
    "fr": "Relevé de la côte nord-ouest de l’Amérique du Nord, de 1791 à 1795"
   }
  },
+ "george-w-de-long": {
+  "nasc_ano": 1844,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1881,
+   "aprox": false,
+   "lugar": {
+    "pt": "Delta do Lena, Sibéria",
+    "en": "Lena Delta, Siberia",
+    "es": "Delta del Lena, Siberia",
+    "fr": "Delta de la Léna, Sibérie"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou a deriva do Jeannette, de 1879 a 1881",
+   "en": "Commanded the drift of the Jeannette, from 1879 to 1881",
+   "es": "Comandó la deriva del Jeannette, de 1879 a 1881",
+   "fr": "Commanda la dérive de la Jeannette, de 1879 à 1881"
+  }
+ },
  "gerardus-mercator": {
   "nasc_ano": 1512,
   "nasc_aprox": false,
@@ -3131,6 +3430,33 @@
    "en": "Crossed the Arabian desert to Ha’il in 1914",
    "es": "Atravesó el desierto de Arabia hasta Ha’il en 1914",
    "fr": "Elle traversa le désert d’Arabie jusqu’à Haïl en 1914"
+  }
+ },
+ "gertrude-caton-thompson": {
+  "nasc_ano": 1888,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1985,
+   "aprox": false,
+   "lugar": {
+    "pt": "Broadway",
+    "en": "Broadway",
+    "es": "Broadway",
+    "fr": "Broadway"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Confirmou em 1929, camada por camada, que o Grande Zimbábue é obra africana",
+   "en": "Confirmed in 1929, layer by layer, that Great Zimbabwe is an African work",
+   "es": "Confirmó en 1929, capa por capa, que el Gran Zimbabue es obra africana",
+   "fr": "Confirma en 1929, couche par couche, que le Grand Zimbabwe est une œuvre africaine"
   }
  },
  "gertrude-ederle": {
@@ -3513,6 +3839,33 @@
    "fr": "Première ascension du Nanga Parbat, seul, en 1953, et du Broad Peak, avec trois Autrichiens, en 1957"
   }
  },
+ "hermenegildo-capelo": {
+  "nasc_ano": 1841,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1917,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lisboa",
+    "en": "Lisbon",
+    "es": "Lisboa",
+    "fr": "Lisbonne"
+   },
+   "pais": {
+    "pt": "Portugal",
+    "en": "Portugal",
+    "es": "Portugal",
+    "fr": "Portugal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou o rio Cuango e foi com Ivens de Angola a Moçambique, em 1884 e 1885",
+   "en": "Studied the Cuango River and went with Ivens from Angola to Mozambique, in 1884 and 1885",
+   "es": "Estudió el río Cuango y fue con Ivens de Angola a Mozambique, en 1884 y 1885",
+   "fr": "Étudia le Cuango et alla avec Ivens d’Angola au Mozambique, en 1884 et 1885"
+  }
+ },
  "hernando-de-soto": {
   "nasc_ano": 1500,
   "nasc_aprox": true,
@@ -3775,6 +4128,33 @@
    "fr": "Mesura le littoral du Japon en dix voyages ; son équipe acheva la carte en 1821"
   }
  },
+ "isaac-israel-hayes": {
+  "nasc_ano": 1832,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1881,
+   "aprox": false,
+   "lugar": {
+    "pt": "Nova York",
+    "en": "New York",
+    "es": "Nueva York",
+    "fr": "New York"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Buscou o mar aberto do polo numa expedição própria, de 1860 a 1861",
+   "en": "Sought the open polar sea on his own expedition, from 1860 to 1861",
+   "es": "Buscó el mar abierto del polo en una expedición propia, de 1860 a 1861",
+   "fr": "Chercha la mer libre du pôle lors de sa propre expédition, de 1860 à 1861"
+  }
+ },
  "isabel-barreto": {
   "nasc_ano": 1567,
   "nasc_aprox": true,
@@ -3881,6 +4261,33 @@
    "en": "Lived and traveled alone in the Algerian Sahara, where no European woman went",
    "es": "Vivió y viajó sola por el Sáhara argelino, adonde no iba ninguna europea",
    "fr": "Elle vécut et voyagea seule dans le Sahara algérien, où aucune Européenne n’allait"
+  }
+ },
+ "j-harlen-bretz": {
+  "nasc_ano": 1882,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1981,
+   "aprox": false,
+   "lugar": {
+    "pt": "Homewood, Illinois",
+    "en": "Homewood, Illinois",
+    "es": "Homewood, Illinois",
+    "fr": "Homewood, Illinois"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mostrou que enchentes gigantescas esculpiram o leste do estado de Washington",
+   "en": "Showed that gigantic floods carved the east of Washington State",
+   "es": "Mostró que inundaciones gigantescas esculpieron el este del estado de Washington",
+   "fr": "Montra que des crues gigantesques sculptèrent l’est de l’État de Washington"
   }
  },
  "jackey-jackey": {
@@ -4533,6 +4940,33 @@
    "fr": "Naturaliste du premier voyage de James Cook, de 1768 à 1771"
   }
  },
+ "joseph-dalton-hooker": {
+  "nasc_ano": 1817,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1911,
+   "aprox": false,
+   "lugar": {
+    "pt": "Sunningdale",
+    "en": "Sunningdale",
+    "es": "Sunningdale",
+    "fr": "Sunningdale"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou plantas da beira da Antártica ao Himalaia, com coletores Lepcha",
+   "en": "Studied plants from the edge of Antarctica to the Himalaya, with Lepcha collectors",
+   "es": "Estudió plantas del borde de la Antártida al Himalaya, con recolectores lepcha",
+   "fr": "Étudia les plantes du bord de l’Antarctique à l’Himalaya, avec des collecteurs lepcha"
+  }
+ },
  "joshua-slocum": {
   "nasc_ano": 1844,
   "nasc_aprox": false,
@@ -4974,6 +5408,33 @@
    "en": "First crossing of Antarctica by air, with the pilot Herbert Hollick-Kenyon, in 1935",
    "es": "Primera travesía aérea de la Antártida, con el piloto Herbert Hollick-Kenyon, en 1935",
    "fr": "Première traversée aérienne de l’Antarctique, avec le pilote Herbert Hollick-Kenyon, en 1935"
+  }
+ },
+ "louis-agassiz": {
+  "nasc_ano": 1807,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1873,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cambridge, Massachusetts",
+    "en": "Cambridge, Massachusetts",
+    "es": "Cambridge, Massachusetts",
+    "fr": "Cambridge, Massachusetts"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Tornou conhecida a ideia da era do gelo; foi também um racista declarado",
+   "en": "Made the idea of the ice age known; he was also an avowed racist",
+   "es": "Dio a conocer la idea de la edad de hielo; fue también un racista declarado",
+   "fr": "Fit connaître l’idée de l’âge de glace ; il fut aussi un raciste déclaré"
   }
  },
  "louis-bleriot": {
@@ -5650,6 +6111,33 @@
    "fr": "Réalisa le film qui aida à convaincre les Philippines du danger du Pinatubo"
   }
  },
+ "max-uhle": {
+  "nasc_ano": 1856,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1944,
+   "aprox": false,
+   "lugar": {
+    "pt": "Loben, hoje Lubliniec",
+    "en": "Loben, now Lubliniec",
+    "es": "Loben, hoy Lubliniec",
+    "fr": "Loben, aujourd’hui Lubliniec"
+   },
+   "pais": {
+    "pt": "Polônia",
+    "en": "Poland",
+    "es": "Polonia",
+    "fr": "Pologne"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Montou a primeira cronologia do Peru antes dos incas",
+   "en": "Built the first chronology of Peru before the Incas",
+   "es": "Montó la primera cronología del Perú antes de los incas",
+   "fr": "Établit la première chronologie du Pérou avant les Incas"
+  }
+ },
  "maya-gabeira": {
   "nasc_ano": 1987,
   "nasc_aprox": false,
@@ -6011,6 +6499,33 @@
    "en": "Brought to light and protected the rock art of the Serra da Capivara",
    "es": "Dio a conocer y protegió el arte rupestre de la Serra da Capivara",
    "fr": "Fit connaître et protégea l’art rupestre de la Serra da Capivara"
+  }
+ },
+ "nikolai-miklouho-maclay": {
+  "nasc_ano": 1846,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1888,
+   "aprox": false,
+   "lugar": {
+    "pt": "São Petersburgo",
+    "en": "St Petersburg",
+    "es": "San Petersburgo",
+    "fr": "Saint-Pétersbourg"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viveu perto dos papuas da baía Astrolabe e contestou que fossem outra espécie",
+   "en": "Lived near the Papuans of Astrolabe Bay and disputed that they were another species",
+   "es": "Vivió cerca de los papúes de la bahía Astrolabe y rebatió que fueran otra especie",
+   "fr": "Vécut près des Papous de la baie de l’Astrolabe et contesta qu’ils fussent une autre espèce"
   }
  },
  "nikolai-przhevalsky": {
@@ -6488,6 +7003,18 @@
    "fr": "Il traversa l’inlandsis du Groenland avec Knud Rasmussen en 1912"
   }
  },
+ "peter-habeler": {
+  "nasc_ano": 1942,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": true,
+  "feito": {
+   "pt": "Chegou ao cume do Everest em 1978, com Messner, sem oxigênio engarrafado",
+   "en": "Reached the summit of Everest in 1978, with Messner, without bottled oxygen",
+   "es": "Llegó a la cumbre del Everest en 1978, con Messner, sin oxígeno embotellado",
+   "fr": "Atteignit le sommet de l’Everest en 1978, avec Messner, sans oxygène en bouteille"
+  }
+ },
  "peter-wilhelm-lund": {
   "nasc_ano": 1801,
   "nasc_aprox": false,
@@ -6513,6 +7040,33 @@
    "en": "Exploring some 200 caves in the Lagoa Santa region, from 1835 to the mid-1840s",
    "es": "La exploración de unas 200 cuevas de la región de Lagoa Santa, de 1835 a mediados de la década de 1840",
    "fr": "L’exploration de quelque 200 grottes de la région de Lagoa Santa, de 1835 au milieu des années 1840"
+  }
+ },
+ "pierre-louis-maupertuis": {
+  "nasc_ano": 1698,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1759,
+   "aprox": false,
+   "lugar": {
+    "pt": "Basileia",
+    "en": "Basel",
+    "es": "Basilea",
+    "fr": "Bâle"
+   },
+   "pais": {
+    "pt": "Suíça",
+    "en": "Switzerland",
+    "es": "Suiza",
+    "fr": "Suisse"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a expedição que mediu um grau do meridiano na Lapônia, em 1736 e 1737",
+   "en": "Led the expedition that measured a degree of the meridian in Lapland, in 1736 and 1737",
+   "es": "Dirigió la expedición que midió un grado del meridiano en Laponia, en 1736 y 1737",
+   "fr": "Dirigea l’expédition qui mesura un degré du méridien en Laponie, en 1736 et 1737"
   }
  },
  "piri-reis": {
@@ -6898,6 +7452,33 @@
    "en": "Explored the interior of the Guianas from 1835 to 1839 and reached Mount Roraima and the upper Orinoco",
    "es": "Exploró el interior de las Guayanas de 1835 a 1839 y llegó al monte Roraima y al alto Orinoco",
    "fr": "Explora l’intérieur des Guyanes de 1835 à 1839 et atteignit le mont Roraima et le haut Orénoque"
+  }
+ },
+ "roberto-ivens": {
+  "nasc_ano": 1850,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1898,
+   "aprox": false,
+   "lugar": {
+    "pt": "Oeiras",
+    "en": "Oeiras",
+    "es": "Oeiras",
+    "fr": "Oeiras"
+   },
+   "pais": {
+    "pt": "Portugal",
+    "en": "Portugal",
+    "es": "Portugal",
+    "fr": "Portugal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desenhou a travessia de Angola a Moçambique, feita com Capelo em 1884 e 1885",
+   "en": "Drew the crossing from Angola to Mozambique, made with Capelo in 1884 and 1885",
+   "es": "Dibujó la travesía de Angola a Mozambique, hecha con Capelo en 1884 y 1885",
+   "fr": "Dessina la traversée de l’Angola au Mozambique, faite avec Capelo en 1884 et 1885"
   }
  },
  "sacadura-cabral": {
