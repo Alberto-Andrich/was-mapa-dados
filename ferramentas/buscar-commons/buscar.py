@@ -15,8 +15,10 @@ def get(u):
 res = []; os.makedirs(os.path.join(D, 'mini'), exist_ok=True)
 for q in [l.strip() for l in open(os.path.join(D, 'consultas.txt'), encoding='utf8') if l.strip()]:
     u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': 8, 'prop': 'imageinfo', 'iiprop': 'extmetadata|size|url', 'iiurlwidth': 480, 'iiextmetadatafilter': 'LicenseShortName|Artist|ImageDescription', 'format': 'json'})
+    # 28/12/2026: linha que começa com "Category:" lista a categoria (não depende da busca, que às vezes sai do ar)
+    if q.startswith('Category:'): u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'categorymembers', 'gcmtype': 'file', 'gcmtitle': q, 'gcmlimit': 14, 'prop': 'imageinfo', 'iiprop': 'extmetadata|size|url', 'iiurlwidth': 480, 'iiextmetadatafilter': 'LicenseShortName|Artist|ImageDescription', 'format': 'json'})
     try:
-        for n in range(5): # 28/12/2026: a busca do Commons às vezes responde "ocupada" em vez de dar erro; espera e tenta de novo
+        for n in range(3): # 28/12/2026: a busca do Commons às vezes responde "ocupada" em vez de dar erro; espera e tenta de novo
             d = json.loads(get(u))
             if 'error' not in d: break
             print('ocupado', q, str(d['error'])[:120]); time.sleep(8 * (n + 1))
