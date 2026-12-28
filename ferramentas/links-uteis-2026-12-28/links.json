@@ -1,0 +1,3905 @@
+[
+ {
+  "id": "uk-fcdo",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Foreign travel advice",
+  "dono": "Foreign, Commonwealth & Development Office (Reino Unido)",
+  "url": "https://www.gov.uk/foreign-travel-advice",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra riscos, regras de entrada e áreas a evitar em mais de 200 países e territórios; é escrito para britânicos e não substitui o aviso do seu próprio governo.",
+  "frase_en": "Shows risks, entry rules and areas to avoid in more than 200 countries and territories; it is written for British travellers and does not replace advice from your own government.",
+  "frase_es": "Muestra riesgos, reglas de entrada y zonas que conviene evitar en más de 200 países y territorios; está escrito para británicos y no sustituye el aviso de tu propio gobierno.",
+  "frase_fr": "Indique les risques, les règles d’entrée et les zones à éviter dans plus de 200 pays et territoires ; il est écrit pour les Britanniques et ne remplace pas l’avis de votre propre gouvernement.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "us-state",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Travel Advisories",
+  "dono": "Department of State (Estados Unidos)",
+  "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Dá a cada destino um nível de risco e o motivo; a visão é a do governo dos Estados Unidos e o nível do país pode esconder diferenças entre regiões.",
+  "frase_en": "Gives each destination a risk level and the reason for it; the view is that of the United States government and a country level can hide differences between regions.",
+  "frase_es": "Da a cada destino un nivel de riesgo y el motivo; la visión es la del gobierno de Estados Unidos y el nivel del país puede ocultar diferencias entre regiones.",
+  "frase_fr": "Donne à chaque destination un niveau de risque et sa raison ; le point de vue est celui du gouvernement des États-Unis et le niveau d’un pays peut cacher des différences entre régions.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ca-travel",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Travel advice and advisories",
+  "dono": "Governo do Canadá",
+  "url": "https://travel.gc.ca/travelling/advisories",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Lista países com nível de risco e data da última mudança, em inglês e francês; as regras de entrada descritas valem para canadenses.",
+  "frase_en": "Lists countries with a risk level and the date of the last change, in English and French; the entry rules described apply to Canadians.",
+  "frase_es": "Lista países con nivel de riesgo y fecha del último cambio, en inglés y francés; las reglas de entrada descritas valen para canadienses.",
+  "frase_fr": "Liste les pays avec leur niveau de risque et la date du dernier changement, en anglais et en français ; les règles d’entrée décrites valent pour les Canadiens.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "A cópia lida estava em inglês; a versão francesa (voyage.gc.ca) é conhecida, mas não foi aberta.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "au-smartraveller",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Smartraveller",
+  "dono": "Department of Foreign Affairs and Trade (Austrália)",
+  "url": "https://www.smartraveller.gov.au/destinations",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne avisos por destino, com boa cobertura da Ásia e do Pacífico; é feito para australianos.",
+  "frase_en": "Gathers advice by destination, with good coverage of Asia and the Pacific; it is made for Australians.",
+  "frase_es": "Reúne avisos por destino, con buena cobertura de Asia y del Pacífico; está hecho para australianos.",
+  "frase_fr": "Rassemble les avis par destination, avec une bonne couverture de l’Asie et du Pacifique ; il est fait pour les Australiens.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "O site tem páginas de apoio em outras línguas; os avisos são em inglês.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nz-safetravel",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "SafeTravel",
+  "dono": "Ministry of Foreign Affairs and Trade (Nova Zelândia)",
+  "url": "https://www.safetravel.govt.nz/destinations",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Dá avisos por destino e contatos de embaixadas, com atenção às ilhas do Pacífico; é feito para neozelandeses.",
+  "frase_en": "Gives advice by destination and embassy contacts, with attention to the Pacific islands; it is made for New Zealanders.",
+  "frase_es": "Da avisos por destino y contactos de embajadas, con atención a las islas del Pacífico; está hecho para neozelandeses.",
+  "frase_fr": "Donne des avis par destination et les contacts des ambassades, avec une attention aux îles du Pacifique ; il est fait pour les Néo-Zélandais.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "fr-conseils",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Conseils aux voyageurs",
+  "dono": "Ministère de l’Europe et des Affaires étrangères (França)",
+  "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/",
+  "linguas": [
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz mapas que separam por cor as zonas de cada país, úteis para ver diferenças dentro do mesmo país; o texto é para franceses.",
+  "frase_en": "Has maps that colour the zones of each country, useful for seeing differences inside one country; the text is for French travellers.",
+  "frase_es": "Trae mapas que separan por color las zonas de cada país, útiles para ver diferencias dentro del mismo país; el texto es para franceses.",
+  "frase_fr": "Propose des cartes qui distinguent par couleur les zones de chaque pays, utiles pour voir les différences au sein d’un même pays ; le texte s’adresse aux Français.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "es-recomendaciones",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Recomendaciones de viaje",
+  "dono": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (Espanha)",
+  "url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx",
+  "linguas": [
+   "es",
+   "en",
+   "fr",
+   "ca",
+   "eu",
+   "gl"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne em espanhol os avisos por país e os contatos das embaixadas; as regras de entrada são para espanhóis.",
+  "frase_en": "Gathers advice by country and embassy contacts in Spanish; the entry rules are for Spanish citizens.",
+  "frase_es": "Reúne en español los avisos por país y los contactos de las embajadas; las reglas de entrada son para españoles.",
+  "frase_fr": "Rassemble en espagnol les avis par pays et les contacts des ambassades ; les règles d’entrée sont pour les Espagnols.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-civp",
+  "momento": "antes",
+  "tema": "vacinas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Certificado Internacional de Vacinação e Profilaxia (CIVP)",
+  "dono": "Anvisa, no portal gov.br",
+  "url": "https://www.gov.br/pt-br/servicos/obter-o-certificado-internacional-de-vacinacao-e-profilaxia",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Explica como pedir de graça o certificado de febre amarela exigido por alguns países; não diz quais países exigem na sua data.",
+  "frase_en": "Explains how to request, free of charge, the yellow fever certificate some countries require; it does not say which countries require it on your dates.",
+  "frase_es": "Explica cómo pedir gratis el certificado de fiebre amarilla que exigen algunos países; no dice qué países lo exigen en tu fecha.",
+  "frase_fr": "Explique comment demander gratuitement le certificat de fièvre jaune exigé par certains pays ; il ne dit pas quels pays l’exigent à vos dates.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-saude-viajante",
+  "momento": "antes",
+  "tema": "vacinas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Saúde do Viajante",
+  "dono": "Ministério da Saúde (Brasil)",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-do-viajante",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Orienta quem viaja pelo Brasil ou sai dele sobre vacinas e cuidados; não substitui a consulta antes da viagem.",
+  "frase_en": "Guides people travelling in or out of Brazil on vaccines and precautions; it does not replace a medical visit before the trip.",
+  "frase_es": "Orienta a quien viaja por Brasil o sale de él sobre vacunas y cuidados; no sustituye la consulta médica antes del viaje.",
+  "frase_fr": "Conseille ceux qui voyagent au Brésil ou en sortent sur les vaccins et les précautions ; il ne remplace pas la consultation avant le voyage.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-05",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "cdc-travel",
+  "momento": "antes",
+  "tema": "vacinas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Travelers’ Health",
+  "dono": "Centers for Disease Control and Prevention, CDC (Estados Unidos)",
+  "url": "https://wwwnc.cdc.gov/travel",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra vacinas recomendadas e alertas de saúde por destino; a recomendação parte do calendário de vacinas dos Estados Unidos.",
+  "frase_en": "Shows recommended vaccines and health notices by destination; the advice starts from the United States vaccine schedule.",
+  "frase_es": "Muestra vacunas recomendadas y alertas de salud por destino; la recomendación parte del calendario de vacunas de Estados Unidos.",
+  "frase_fr": "Indique les vaccins recommandés et les alertes de santé par destination ; le conseil part du calendrier vaccinal des États-Unis.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "uk-travelhealthpro",
+  "momento": "antes",
+  "tema": "vacinas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "TravelHealthPro: Country Information",
+  "dono": "NaTHNaC, com a UK Health Security Agency (Reino Unido)",
+  "url": "https://travelhealthpro.org.uk/countries",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz por país vacinas, malária, altitude e surtos recentes; é escrito para profissionais e viajantes do Reino Unido.",
+  "frase_en": "Gives vaccines, malaria, altitude and recent outbreaks by country; it is written for professionals and travellers in the United Kingdom.",
+  "frase_es": "Trae por país vacunas, malaria, altitud y brotes recientes; está escrito para profesionales y viajeros del Reino Unido.",
+  "frase_fr": "Donne par pays les vaccins, le paludisme, l’altitude et les épidémies récentes ; il est écrit pour les professionnels et voyageurs du Royaume-Uni.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Mesmo site já usado na página Saúde.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "who-travel",
+  "momento": "antes",
+  "tema": "vacinas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Travel advice",
+  "dono": "Organização Mundial da Saúde (OMS)",
+  "url": "https://www.who.int/travel-advice",
+  "linguas": [
+   "en",
+   "ar",
+   "zh",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne as recomendações da OMS para quem viaja, inclusive exigências de vacina; não trata do caso médico de cada pessoa.",
+  "frase_en": "Gathers WHO recommendations for travellers, including vaccine requirements; it does not address each person’s medical case.",
+  "frase_es": "Reúne las recomendaciones de la OMS para quien viaja, incluidas las exigencias de vacunas; no trata el caso médico de cada persona.",
+  "frase_fr": "Rassemble les recommandations de l’OMS aux voyageurs, y compris les vaccins exigés ; il ne traite pas le cas médical de chacun.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-26",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-icmbio",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "caverna",
+   "mergulho",
+   "bicicleta"
+  ],
+  "nome": "ICMBio",
+  "dono": "Instituto Chico Mendes de Conservação da Biodiversidade (Brasil)",
+  "url": "https://www.gov.br/icmbio/pt-br",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "É a casa dos parques nacionais e das outras unidades de conservação federais do Brasil, com normas de visita e avisos; as unidades estaduais ficam em outros órgãos.",
+  "frase_en": "It is the home of Brazil’s national parks and other federal protected areas, with visiting rules and notices; state parks belong to other agencies.",
+  "frase_es": "Es la casa de los parques nacionales y demás áreas protegidas federales de Brasil, con normas de visita y avisos; las áreas estatales dependen de otros organismos.",
+  "frase_fr": "C’est la maison des parcs nationaux et autres aires protégées fédérales du Brésil, avec règles de visite et avis ; les parcs des États relèvent d’autres organismes.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Endereço já usado no site.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-visitar-uc",
+  "momento": "antes",
+  "tema": "licenças",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "caverna",
+   "mergulho"
+  ],
+  "nome": "Visitar unidades de conservação federais",
+  "dono": "ICMBio, no portal gov.br",
+  "url": "https://www.gov.br/pt-br/servicos/visitar-unidades-de-conservacao-federais",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Mostra como agendar a visita em algumas unidades federais; para as que não estão ali, confirme a regra com o próprio parque.",
+  "frase_en": "Shows how to book a visit to some federal protected areas; for those not listed there, check the rule with the park itself.",
+  "frase_es": "Muestra cómo reservar la visita en algunas áreas federales; para las que no están allí, confirma la regla con el propio parque.",
+  "frase_fr": "Montre comment réserver la visite de certaines aires fédérales ; pour celles qui n’y sont pas, vérifiez la règle auprès du parc.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-11-15",
+  "estado": "ok",
+  "nota": "A cópia de novembro listava oito unidades: conferir se mudou.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ar-parques",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "rio"
+  ],
+  "nome": "Parques Nacionales",
+  "dono": "Administración de Parques Nacionales (Argentina)",
+  "url": "https://www.argentina.gob.ar/interior/ambiente/parquesnacionales",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Argentina",
+  "frase_pt": "Reúne os parques nacionais da Argentina, com ingressos, regras e avisos; confira o estado das trilhas na página de cada parque.",
+  "frase_en": "Gathers Argentina’s national parks, with tickets, rules and notices; check trail status on each park’s own page.",
+  "frase_es": "Reúne los parques nacionales de Argentina, con entradas, reglas y avisos; revisa el estado de los senderos en la página de cada parque.",
+  "frase_fr": "Rassemble les parcs nationaux d’Argentine, avec billets, règles et avis ; vérifiez l’état des sentiers sur la page de chaque parc.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "A página também leva à compra oficial de ingressos dos parques.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "cl-conaf",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve"
+  ],
+  "nome": "Parques Nacionales",
+  "dono": "CONAF, Corporación Nacional Forestal (Chile)",
+  "url": "https://www.conaf.cl/parques-nacionales/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Chile",
+  "frase_pt": "Permite achar os parques do Chile por região e ver as regras de uso; confirme com o parque se a trilha está aberta.",
+  "frase_en": "Lets you find Chile’s parks by region and see the rules of use; confirm with the park that the trail is open.",
+  "frase_es": "Permite encontrar los parques de Chile por región y ver las reglas de uso; confirma con el parque si el sendero está abierto.",
+  "frase_fr": "Permet de trouver les parcs du Chili par région et de voir les règles d’usage ; vérifiez auprès du parc que le sentier est ouvert.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "duvida",
+  "nota": "a lista de parques veio vazia. Além disso o Chile está passando as áreas protegidas para o novo serviço SBAP; confirmar quem responde pela página.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-nps",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "caverna",
+   "rio",
+   "neve",
+   "bicicleta"
+  ],
+  "nome": "Find a Park",
+  "dono": "National Park Service (Estados Unidos)",
+  "url": "https://www.nps.gov/findapark/index.htm",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Estados Unidos",
+  "frase_pt": "Leva à página de cada parque nacional dos Estados Unidos, onde ficam avisos, licenças e trilhas fechadas.",
+  "frase_en": "Leads to the page of each United States national park, where alerts, permits and closed trails are listed.",
+  "frase_es": "Lleva a la página de cada parque nacional de Estados Unidos, donde están los avisos, permisos y senderos cerrados.",
+  "frase_fr": "Mène à la page de chaque parc national des États-Unis, où figurent avis, permis et sentiers fermés.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-20",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ca-parks",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "rio"
+  ],
+  "nome": "National Parks",
+  "dono": "Parks Canada",
+  "url": "https://parks.canada.ca/pn-np",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "Canadá",
+  "frase_pt": "Apresenta os parques nacionais do Canadá, com planejamento, taxas e reservas; os avisos ficam na página de cada parque.",
+  "frase_en": "Presents Canada’s national parks, with planning, fees and reservations; alerts are on each park’s page.",
+  "frase_es": "Presenta los parques nacionales de Canadá, con planificación, tarifas y reservas; los avisos están en la página de cada parque.",
+  "frase_fr": "Présente les parcs nationaux du Canada, avec préparation, tarifs et réservations ; les avis sont sur la page de chaque parc.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-10-16",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nz-doc-alerts",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "neve"
+  ],
+  "nome": "Alerts",
+  "dono": "Department of Conservation, DOC (Nova Zelândia)",
+  "url": "https://www.doc.govt.nz/parks-and-recreation/know-before-you-go/alerts/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Nova Zelândia",
+  "frase_pt": "Mostra trilhas, abrigos e pontes fechados nas áreas de conservação da Nova Zelândia; lugar sem alerta não é lugar sem risco.",
+  "frase_en": "Shows closed tracks, huts and bridges in New Zealand’s conservation areas; a place with no alert is not a place with no risk.",
+  "frase_es": "Muestra senderos, refugios y puentes cerrados en las áreas de conservación de Nueva Zelanda; un lugar sin alerta no es un lugar sin riesgo.",
+  "frase_fr": "Montre les sentiers, refuges et ponts fermés dans les aires de conservation de Nouvelle-Zélande ; un lieu sans alerte n’est pas un lieu sans risque.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "eaws",
+  "momento": "antes",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha"
+  ],
+  "nome": "European Avalanche Warning Services (EAWS)",
+  "dono": "União dos serviços de alerta de avalanche da Europa",
+  "url": "https://www.avalanches.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Europa",
+  "frase_pt": "Reúne os serviços oficiais de avalanche da Europa e explica a escala de perigo de 1 a 5; o grau é regional e não diz se uma encosta é segura.",
+  "frase_en": "Brings together Europe’s official avalanche services and explains the 1 to 5 danger scale; the level is regional and does not say whether a slope is safe.",
+  "frase_es": "Reúne los servicios oficiales de avalanchas de Europa y explica la escala de peligro de 1 a 5; el grado es regional y no dice si una ladera es segura.",
+  "frase_fr": "Réunit les services officiels d’avalanche d’Europe et explique l’échelle de danger de 1 à 5 ; le degré est régional et ne dit pas si une pente est sûre.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-avalanche",
+  "momento": "antes",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha"
+  ],
+  "nome": "Avalanche.org",
+  "dono": "American Avalanche Association e National Avalanche Center do US Forest Service (Estados Unidos)",
+  "url": "https://avalanche.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Estados Unidos",
+  "frase_pt": "Junta em um mapa as previsões dos centros de avalanche dos Estados Unidos; área sem previsão não quer dizer área segura.",
+  "frase_en": "Puts the forecasts of United States avalanche centers on one map; an area with no forecast does not mean a safe area.",
+  "frase_es": "Junta en un mapa los pronósticos de los centros de avalanchas de Estados Unidos; una zona sin pronóstico no significa zona segura.",
+  "frase_fr": "Réunit sur une carte les prévisions des centres d’avalanche des États-Unis ; une zone sans prévision ne veut pas dire zone sûre.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nz-avalanche",
+  "momento": "antes",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha"
+  ],
+  "nome": "New Zealand Avalanche Advisory",
+  "dono": "New Zealand Mountain Safety Council",
+  "url": "https://www.avalanche.net.nz/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Nova Zelândia",
+  "frase_pt": "Dá a previsão de avalanche por região na Nova Zelândia; não cobre todas as montanhas nem avalia a sua rota.",
+  "frase_en": "Gives the avalanche forecast by region in New Zealand; it does not cover every mountain or assess your route.",
+  "frase_es": "Da el pronóstico de avalanchas por región en Nueva Zelanda; no cubre todas las montañas ni evalúa tu ruta.",
+  "frase_fr": "Donne la prévision d’avalanche par région en Nouvelle-Zélande ; elle ne couvre pas toutes les montagnes et n’évalue pas votre itinéraire.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ca-adventuresmart",
+  "momento": "antes",
+  "tema": "rotas",
+  "atividades": [
+   "trilha",
+   "neve",
+   "rio",
+   "montanha"
+  ],
+  "nome": "AdventureSmart",
+  "dono": "Programa nacional canadense, com apoio de Parks Canada e das equipes de busca",
+  "url": "https://www.adventuresmart.ca/",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "Canadá",
+  "frase_pt": "Ensina a planejar a saída, treinar e levar o essencial em terra, água e neve; não dá a condição do dia.",
+  "frase_en": "Teaches you to plan the trip, train and take the essentials on land, water and snow; it does not give the day’s conditions.",
+  "frase_es": "Enseña a planificar la salida, entrenar y llevar lo esencial en tierra, agua y nieve; no da la condición del día.",
+  "frase_fr": "Apprend à préparer la sortie, s’entraîner et emporter l’essentiel sur terre, sur l’eau et dans la neige ; il ne donne pas les conditions du jour.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "O dono formal não aparece na página lida; os logotipos são de Parks Canada, SARVAC e governo do Canadá. Tem uma área de loja: ligar só a página inicial.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nz-msc",
+  "momento": "antes",
+  "tema": "rotas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "rio"
+  ],
+  "nome": "Mountain Safety Council: Plan My Walk",
+  "dono": "New Zealand Mountain Safety Council",
+  "url": "https://www.mountainsafety.org.nz/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Nova Zelândia",
+  "frase_pt": "Ajuda a preparar caminhadas na Nova Zelândia, com lições sobre rios, tempo e equipamento; a decisão no local continua sendo sua.",
+  "frase_en": "Helps you prepare walks in New Zealand, with lessons on rivers, weather and gear; the decision on the spot is still yours.",
+  "frase_es": "Ayuda a preparar caminatas en Nueva Zelanda, con lecciones sobre ríos, tiempo y equipo; la decisión en el lugar sigue siendo tuya.",
+  "frase_fr": "Aide à préparer des marches en Nouvelle-Zélande, avec des leçons sur les rivières, la météo et le matériel ; la décision sur place reste la vôtre.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Mesmo site já usado na página Se eu não voltar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "co-parques",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "mergulho",
+   "rio"
+  ],
+  "nome": "Parques Nacionales Naturales de Colombia",
+  "dono": "Governo da Colômbia",
+  "url": "https://www.parquesnacionales.gov.co/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Colômbia",
+  "frase_pt": "Mostra os parques da Colômbia e como planejar a visita; vários fecham em certas épocas, por isso confirme as datas antes de comprar passagem.",
+  "frase_en": "Shows Colombia’s parks and how to plan a visit; several close at certain times, so confirm dates before buying a ticket.",
+  "frase_es": "Muestra los parques de Colombia y cómo planificar la visita; varios cierran en ciertas épocas, así que confirma las fechas antes de comprar el pasaje.",
+  "frase_fr": "Montre les parcs de Colombie et comment préparer la visite ; plusieurs ferment à certaines périodes, confirmez donc les dates avant d’acheter un billet.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Site já citado em páginas do site. O fechamento por época vem das páginas dos parques já usadas pela WAS.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "no-svalbard",
+  "momento": "antes",
+  "tema": "licenças",
+  "atividades": [
+   "trilha",
+   "neve",
+   "mar",
+   "montanha"
+  ],
+  "nome": "Travel in Svalbard",
+  "dono": "Governador de Svalbard, Sysselmesteren (Noruega)",
+  "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/",
+  "linguas": [
+   "en",
+   "no",
+   "ru"
+  ],
+  "regiao": "Svalbard (Ártico)",
+  "frase_pt": "Explica o que precisa de aviso ou licença em Svalbard e a proteção contra ursos-polares; sair dos povoados sem preparo pode custar a vida.",
+  "frase_en": "Explains what needs notice or a permit in Svalbard and protection against polar bears; leaving the settlements unprepared can cost your life.",
+  "frase_es": "Explica qué exige aviso o permiso en Svalbard y la protección contra osos polares; salir de los poblados sin preparación puede costar la vida.",
+  "frase_fr": "Explique ce qui exige une déclaration ou un permis au Svalbard et la protection contre les ours polaires ; quitter les localités sans préparation peut coûter la vie.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-itamaraty",
+  "momento": "antes",
+  "tema": "conselhos de viagem",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Portal Consular: alertas",
+  "dono": "Ministério das Relações Exteriores (Brasil)",
+  "url": "https://www.gov.br/mre/pt-br/assuntos/portal-consular/alertas-e-noticias/alertas",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve trazer os alertas do governo brasileiro para quem viaja ao exterior.",
+  "frase_en": "Should carry the Brazilian government’s alerts for people travelling abroad.",
+  "frase_es": "Debe traer las alertas del gobierno brasileño para quien viaja al exterior.",
+  "frase_fr": "Devrait donner les alertes du gouvernement brésilien aux voyageurs à l’étranger.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Mostrou teste de \"não sou robô\" em vez do conteúdo. Não contornei. Abrir no navegador antes de usar. É a falta mais importante da lista: já é usada no site e deve entrar na primeira versão assim que alguém abrir.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ca-avalanche",
+  "momento": "antes",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha"
+  ],
+  "nome": "Avalanche Canada",
+  "dono": "Avalanche Canada",
+  "url": "https://avalanche.ca/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Canadá",
+  "frase_pt": "Deve trazer a previsão oficial de avalanche do Canadá.",
+  "frase_en": "Should carry Canada’s public avalanche forecast.",
+  "frase_es": "Debe traer el pronóstico público de avalanchas de Canadá.",
+  "frase_fr": "Devrait donner la prévision publique d’avalanche du Canada.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "A página só abre com JavaScript: o conteúdo não pôde ser lido.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-anac-drones",
+  "momento": "antes",
+  "tema": "licenças",
+  "atividades": [
+   "voo"
+  ],
+  "nome": "Drones",
+  "dono": "Anac (Brasil)",
+  "url": "https://www.gov.br/anac/pt-br/assuntos/drones",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve trazer as regras da Anac para drone no Brasil.",
+  "frase_en": "Should carry the Anac rules for drones in Brazil.",
+  "frase_es": "Debe traer las reglas de la Anac para drones en Brasil.",
+  "frase_fr": "Devrait donner les règles de l’Anac pour les drones au Brésil.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Mostrou teste de \"não sou robô\" em vez do conteúdo. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "pe-sernanp",
+  "momento": "antes",
+  "tema": "parques",
+  "atividades": [
+   "trilha",
+   "montanha"
+  ],
+  "nome": "Sernanp",
+  "dono": "Servicio Nacional de Áreas Naturales Protegidas (Peru)",
+  "url": "https://www.gob.pe/sernanp",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Peru",
+  "frase_pt": "Deve trazer as áreas protegidas do Peru.",
+  "frase_en": "Should carry Peru’s protected areas.",
+  "frase_es": "Debe traer las áreas protegidas de Perú.",
+  "frase_fr": "Devrait présenter les aires protégées du Pérou.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Recusou ou não respondeu à leitura em 28/12/2026. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-inmet",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "rio",
+   "mar",
+   "voo"
+  ],
+  "nome": "Inmet",
+  "dono": "Instituto Nacional de Meteorologia, Ministério da Agricultura e Pecuária (Brasil)",
+  "url": "https://portal.inmet.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Traz a previsão e os avisos oficiais de tempo do Brasil, com satélite e radar; o aviso cobre uma área grande e não mostra a chuva na sua serra.",
+  "frase_en": "Gives Brazil’s official forecast and weather warnings, with satellite and radar; a warning covers a large area and does not show the rain on your mountain.",
+  "frase_es": "Trae el pronóstico y los avisos oficiales de tiempo de Brasil, con satélite y radar; el aviso cubre un área grande y no muestra la lluvia en tu sierra.",
+  "frase_fr": "Donne la prévision et les avis officiels de météo du Brésil, avec satellite et radar ; l’avis couvre une grande zone et ne montre pas la pluie sur votre montagne.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "br-cptec",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "rio",
+   "mar",
+   "voo"
+  ],
+  "nome": "CPTEC",
+  "dono": "Instituto Nacional de Pesquisas Espaciais, INPE (Brasil)",
+  "url": "https://www.cptec.inpe.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Mostra previsão por cidade, satélite e boletins de clima, como o de El Niño; serve para comparar com o Inmet, que emite o aviso oficial.",
+  "frase_en": "Shows city forecasts, satellite images and climate bulletins, such as the one on El Niño; use it to compare with Inmet, which issues the official warning.",
+  "frase_es": "Muestra pronóstico por ciudad, satélite y boletines de clima, como el de El Niño; sirve para comparar con Inmet, que emite el aviso oficial.",
+  "frase_fr": "Montre la prévision par ville, le satellite et des bulletins de climat, comme celui d’El Niño ; il sert à comparer avec l’Inmet, qui émet l’avis officiel.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Na visita, um quadro de previsão da página inicial deu erro de carga.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-marinha-avisos",
+  "momento": "vespera",
+  "tema": "mar",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "Avisos de Mau Tempo",
+  "dono": "Centro de Hidrografia da Marinha (Brasil)",
+  "url": "https://www.marinha.mil.br/chm/dados-do-smm-avisos-de-mau-tempo/avisos-de-mau-tempo",
+  "linguas": [
+   "pt",
+   "en"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Lista os avisos de vento forte, ondas e ressaca em vigor na costa e no alto-mar do Brasil; a falta de aviso não garante mar calmo na sua praia.",
+  "frase_en": "Lists the warnings of strong wind, waves and heavy surf in force on Brazil’s coast and high seas; no warning does not guarantee a calm sea at your beach.",
+  "frase_es": "Lista los avisos de viento fuerte, olas y marejada vigentes en la costa y en alta mar de Brasil; la falta de aviso no garantiza mar tranquilo en tu playa.",
+  "frase_fr": "Liste les avis de vent fort, de vagues et de forte houle en vigueur sur la côte et au large du Brésil ; l’absence d’avis ne garantit pas une mer calme sur votre plage.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "br-marinha-mares",
+  "momento": "vespera",
+  "tema": "maré",
+  "atividades": [
+   "mar",
+   "mergulho",
+   "trilha"
+  ],
+  "nome": "Dados de Maré",
+  "dono": "Centro de Hidrografia da Marinha (Brasil)",
+  "url": "https://www.marinha.mil.br/chm/dados-do-segnav/dados-de-mare-mapa",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Dá hora e altura das marés nos portos do Brasil; são previsões astronômicas e não contam o efeito do vento, da chuva e da ressaca.",
+  "frase_en": "Gives the time and height of tides at Brazilian ports; these are astronomical predictions and do not count the effect of wind, rain and surf.",
+  "frase_es": "Da la hora y la altura de las mareas en los puertos de Brasil; son predicciones astronómicas y no cuentan el efecto del viento, la lluvia y la marejada.",
+  "frase_fr": "Donne l’heure et la hauteur des marées dans les ports du Brésil ; ce sont des prévisions astronomiques qui ne comptent pas l’effet du vent, de la pluie et de la houle.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Troquei o endereço: a página antiga (/chm/tabuas-de-mare) mostra as tabelas de 2025; esta leva às de cada ano, e a lista de 2027 (/chm/tabuas-de-mare-2027) foi aberta e tem PDF por porto.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-cemaden",
+  "momento": "vespera",
+  "tema": "rio",
+  "atividades": [
+   "rio",
+   "trilha",
+   "montanha",
+   "caverna"
+  ],
+  "nome": "Cemaden",
+  "dono": "Centro Nacional de Monitoramento e Alertas de Desastres Naturais, MCTI (Brasil)",
+  "url": "https://www.gov.br/cemaden/pt-br",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Acompanha risco de deslizamento, enchente e seca no Brasil; vigia municípios selecionados e não cada trilha ou cachoeira.",
+  "frase_en": "Tracks the risk of landslides, floods and drought in Brazil; it watches selected municipalities, not each trail or waterfall.",
+  "frase_es": "Sigue el riesgo de deslizamientos, crecidas y sequía en Brasil; vigila municipios seleccionados y no cada sendero o cascada.",
+  "frase_fr": "Suit le risque de glissement de terrain, de crue et de sécheresse au Brésil ; il surveille certaines communes, et non chaque sentier ou cascade.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-ana-situacao",
+  "momento": "vespera",
+  "tema": "rio",
+  "atividades": [
+   "rio"
+  ],
+  "nome": "Sala de Situação",
+  "dono": "Agência Nacional de Águas e Saneamento Básico, ANA (Brasil)",
+  "url": "https://www.gov.br/ana/pt-br/sala-de-situacao",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Reúne o acompanhamento de bacias e reservatórios do Brasil; ajuda a entender se o rio está cheio ou baixo, mas não prevê cabeça d’água.",
+  "frase_en": "Gathers the monitoring of river basins and reservoirs in Brazil; it helps you see if a river is high or low, but does not predict flash floods.",
+  "frase_es": "Reúne el seguimiento de cuencas y embalses de Brasil; ayuda a saber si el río está crecido o bajo, pero no predice crecidas repentinas.",
+  "frase_fr": "Rassemble le suivi des bassins et réservoirs du Brésil ; il aide à savoir si la rivière est haute ou basse, mais ne prévoit pas les crues soudaines.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-10-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-queimadas",
+  "momento": "vespera",
+  "tema": "fogo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta"
+  ],
+  "nome": "Programa Queimadas",
+  "dono": "Instituto Nacional de Pesquisas Espaciais, INPE (Brasil)",
+  "url": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Mostra focos de calor vistos por satélite no Brasil e na América do Sul; foco de calor não é o contorno do incêndio e fogo pequeno pode não aparecer.",
+  "frase_en": "Shows hot spots seen by satellite in Brazil and South America; a hot spot is not the outline of a fire and small fires may not appear.",
+  "frase_es": "Muestra focos de calor vistos por satélite en Brasil y América del Sur; un foco de calor no es el contorno del incendio y un fuego pequeño puede no aparecer.",
+  "frase_fr": "Montre les points chauds vus par satellite au Brésil et en Amérique du Sud ; un point chaud n’est pas le contour de l’incendie et un petit feu peut ne pas apparaître.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Só os títulos da página foram lidos; o mapa carrega à parte.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-sismologia",
+  "momento": "vespera",
+  "tema": "terremoto",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "caverna"
+  ],
+  "nome": "Centro de Sismologia da USP",
+  "dono": "Universidade de São Paulo (Brasil)",
+  "url": "https://moho.iag.usp.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Registra os tremores no Brasil e no mundo e recebe relatos de quem sentiu; terremoto não se prevê, e esta página não tenta prever.",
+  "frase_en": "Records tremors in Brazil and the world and takes reports from people who felt them; earthquakes cannot be predicted and this page does not try to.",
+  "frase_es": "Registra los temblores en Brasil y el mundo y recibe relatos de quienes los sintieron; un terremoto no se predice, y esta página no intenta hacerlo.",
+  "frase_fr": "Enregistre les secousses au Brésil et dans le monde et reçoit les témoignages ; un séisme ne se prévoit pas, et cette page n’essaie pas de le faire.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "bo-senamhi",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "rio",
+   "bicicleta"
+  ],
+  "nome": "Senamhi Bolivia",
+  "dono": "Servicio Nacional de Meteorología e Hidrología (Bolívia)",
+  "url": "https://senamhi.gob.bo/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Bolívia",
+  "frase_pt": "Dá previsão, alertas de tempo e nível dos rios na Bolívia; a previsão de cidade não vale para o alto da cordilheira.",
+  "frase_en": "Gives forecasts, weather alerts and river levels in Bolivia; a city forecast does not apply to the high range.",
+  "frase_es": "Da pronóstico, alertas de tiempo y nivel de los ríos en Bolivia; el pronóstico de ciudad no vale para lo alto de la cordillera.",
+  "frase_fr": "Donne la prévision, les alertes météo et le niveau des rivières en Bolivie ; la prévision d’une ville ne vaut pas pour la haute cordillère.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "wmo-severe",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "rio",
+   "mar",
+   "voo"
+  ],
+  "nome": "Severe Weather Information Centre",
+  "dono": "Organização Meteorológica Mundial (OMM), operado pelo Observatório de Hong Kong",
+  "url": "https://severeweather.wmo.int/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Junta em um mapa os avisos oficiais de tempo severo dos serviços de cada país; país sem aviso no mapa pode ser só um país que não envia dados.",
+  "frase_en": "Puts official severe weather warnings from each country’s service on one map; a country with no warning may simply be one that sends no data.",
+  "frase_es": "Junta en un mapa los avisos oficiales de tiempo severo de los servicios de cada país; un país sin aviso puede ser solo un país que no envía datos.",
+  "frase_fr": "Réunit sur une carte les avis officiels de temps violent des services de chaque pays ; un pays sans avis peut être un pays qui n’envoie pas de données.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Tem seletor de línguas, mas a cópia lida não dizia quais.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-nws",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "rio",
+   "mar",
+   "voo",
+   "neve"
+  ],
+  "nome": "National Weather Service",
+  "dono": "NOAA (Estados Unidos)",
+  "url": "https://www.weather.gov/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Estados Unidos",
+  "frase_pt": "Dá previsão, radar e alertas oficiais em todo o território dos Estados Unidos; a previsão do ponto é uma média da área.",
+  "frase_en": "Gives forecasts, radar and official alerts across the United States; the point forecast is an average for the area.",
+  "frase_es": "Da pronóstico, radar y alertas oficiales en todo el territorio de Estados Unidos; el pronóstico del punto es un promedio del área.",
+  "frase_fr": "Donne la prévision, le radar et les alertes officielles sur tout le territoire des États-Unis ; la prévision du point est une moyenne de la zone.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-nhc",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "mar",
+   "mergulho",
+   "voo",
+   "trilha"
+  ],
+  "nome": "National Hurricane Center",
+  "dono": "NOAA (Estados Unidos)",
+  "url": "https://www.nhc.noaa.gov/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Atlântico e Pacífico leste",
+  "frase_pt": "Mostra ciclones e furacões no Atlântico e no Pacífico leste, com rota provável; o cone indica onde o centro pode passar, não até onde vão vento e chuva.",
+  "frase_en": "Shows cyclones and hurricanes in the Atlantic and eastern Pacific, with likely track; the cone shows where the centre may pass, not how far wind and rain reach.",
+  "frase_es": "Muestra ciclones y huracanes en el Atlántico y el Pacífico este, con ruta probable; el cono indica por dónde puede pasar el centro, no hasta dónde llegan viento y lluvia.",
+  "frase_fr": "Montre cyclones et ouragans dans l’Atlantique et le Pacifique est, avec trajectoire probable ; le cône indique où peut passer le centre, pas jusqu’où vont vent et pluie.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "Fonte já usada no Alerta.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ca-weather",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "rio",
+   "mar",
+   "voo",
+   "neve"
+  ],
+  "nome": "Weather",
+  "dono": "Environment and Climate Change Canada",
+  "url": "https://weather.gc.ca/",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "Canadá",
+  "frase_pt": "Dá previsão, radar, avisos marítimos e qualidade do ar em todo o Canadá; a previsão é da região e pode falhar no seu vale.",
+  "frase_en": "Gives forecasts, radar, marine warnings and air quality across Canada; the forecast is for the region and may miss your valley.",
+  "frase_es": "Da pronóstico, radar, avisos marítimos y calidad del aire en todo Canadá; el pronóstico es de la región y puede fallar en tu valle.",
+  "frase_fr": "Donne la prévision, le radar, les avis maritimes et la qualité de l’air dans tout le Canada ; la prévision vaut pour la région et peut se tromper dans votre vallée.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "A cópia lida tinha seletor de língua; o francês é a outra língua oficial.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "au-bom",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "mar",
+   "rio",
+   "bicicleta",
+   "mergulho"
+  ],
+  "nome": "Bureau of Meteorology",
+  "dono": "Governo da Austrália",
+  "url": "https://www.bom.gov.au/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Austrália",
+  "frase_pt": "Traz previsão, avisos de tempo severo, cheias e mar na Austrália; para fogo, veja também o serviço de bombeiros do estado.",
+  "frase_en": "Gives forecasts, severe weather warnings, floods and sea conditions in Australia; for fire, also check the state fire service.",
+  "frase_es": "Trae pronóstico, avisos de tiempo severo, crecidas y mar en Australia; para fuego, mira también el servicio de bomberos del estado.",
+  "frase_fr": "Donne la prévision, les avis de temps violent, les crues et la mer en Australie ; pour le feu, voyez aussi les pompiers de l’État.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "pt-ipma",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "mar",
+   "trilha",
+   "mergulho",
+   "montanha"
+  ],
+  "nome": "IPMA",
+  "dono": "Instituto Português do Mar e da Atmosfera (Portugal)",
+  "url": "https://www.ipma.pt/pt/",
+  "linguas": [
+   "pt",
+   "en"
+  ],
+  "regiao": "Portugal",
+  "frase_pt": "Reúne tempo, mar, avisos e sismos de Portugal, com Açores e Madeira.",
+  "frase_en": "Gathers weather, sea, warnings and earthquakes for Portugal, including the Azores and Madeira.",
+  "frase_es": "Reúne tiempo, mar, avisos y sismos de Portugal, con Azores y Madeira.",
+  "frase_fr": "Rassemble météo, mer, avis et séismes du Portugal, avec les Açores et Madère.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "pt-hidrografico",
+  "momento": "vespera",
+  "tema": "maré",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "Instituto Hidrográfico",
+  "dono": "Marinha Portuguesa",
+  "url": "https://www.hidrografico.pt/",
+  "linguas": [
+   "pt",
+   "en"
+  ],
+  "regiao": "Portugal",
+  "frase_pt": "Dá marés, estado do mar e avisos à navegação na costa portuguesa; é previsão, e a onda na praia pode ser maior.",
+  "frase_en": "Gives tides, sea state and navigation warnings on the Portuguese coast; it is a forecast, and the wave at the beach may be larger.",
+  "frase_es": "Da mareas, estado del mar y avisos a la navegación en la costa portuguesa; es pronóstico, y la ola en la playa puede ser mayor.",
+  "frase_fr": "Donne marées, état de la mer et avis à la navigation sur la côte portugaise ; c’est une prévision, et la vague sur la plage peut être plus haute.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "fr-meteo-montagne",
+  "momento": "vespera",
+  "tema": "neve",
+  "atividades": [
+   "montanha",
+   "neve",
+   "trilha"
+  ],
+  "nome": "Météo montagne",
+  "dono": "Météo-France",
+  "url": "https://meteofrance.com/meteo-montagne",
+  "linguas": [
+   "fr"
+  ],
+  "regiao": "França",
+  "frase_pt": "Dá previsão por maciço, altura da neve e boletim de avalanche nos Alpes, Pireneus e Córsega; o risco é por maciço, não por encosta.",
+  "frase_en": "Gives forecasts by massif, snow depth and avalanche bulletins for the Alps, Pyrenees and Corsica; the risk is by massif, not by slope.",
+  "frase_es": "Da pronóstico por macizo, altura de la nieve y boletín de avalanchas en los Alpes, Pirineos y Córcega; el riesgo es por macizo, no por ladera.",
+  "frase_fr": "Donne la prévision par massif, la hauteur de neige et le bulletin d’avalanche dans les Alpes, les Pyrénées et la Corse ; le risque est par massif, pas par pente.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "uk-metoffice-mountain",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Mountain weather forecast",
+  "dono": "Met Office (Reino Unido)",
+  "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Reino Unido",
+  "frase_pt": "Traz vento, temperatura e visibilidade no alto das montanhas britânicas; o tempo pode mudar entre o vale e o cume.",
+  "frase_en": "Gives wind, temperature and visibility high on British mountains; the weather can change between valley and summit.",
+  "frase_es": "Trae viento, temperatura y visibilidad en lo alto de las montañas británicas; el tiempo puede cambiar entre el valle y la cumbre.",
+  "frase_fr": "Donne vent, température et visibilité en haut des montagnes britanniques ; le temps peut changer entre la vallée et le sommet.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ch-slf",
+  "momento": "vespera",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha"
+  ],
+  "nome": "Avalanche bulletin and snow situation",
+  "dono": "WSL Institute for Snow and Avalanche Research SLF (Suíça)",
+  "url": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
+  "linguas": [
+   "en",
+   "de",
+   "fr",
+   "it"
+  ],
+  "regiao": "Suíça",
+  "frase_pt": "Publica o boletim de avalanche e os mapas de neve da Suíça; o boletim informa, mas quem avalia a encosta é você.",
+  "frase_en": "Publishes Switzerland’s avalanche bulletin and snow maps; the bulletin informs, but it is you who must judge the slope.",
+  "frase_es": "Publica el boletín de avalanchas y los mapas de nieve de Suiza; el boletín informa, pero quien evalúa la ladera eres tú.",
+  "frase_fr": "Publie le bulletin d’avalanche et les cartes de neige de Suisse ; le bulletin informe, mais c’est à vous de juger la pente.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "no-varsom",
+  "momento": "vespera",
+  "tema": "avalanche",
+  "atividades": [
+   "neve",
+   "montanha",
+   "rio",
+   "trilha"
+  ],
+  "nome": "Varsom",
+  "dono": "Norwegian Water Resources and Energy Directorate, NVE (Noruega)",
+  "url": "https://www.varsom.no/en/",
+  "linguas": [
+   "en",
+   "no"
+  ],
+  "regiao": "Noruega",
+  "frase_pt": "Reúne avisos de avalanche, cheia e deslizamento na Noruega; vale para a região inteira, não para um ponto.",
+  "frase_en": "Gathers avalanche, flood and landslide warnings for Norway; it applies to a whole region, not to one spot.",
+  "frase_es": "Reúne avisos de avalancha, crecida y deslizamiento en Noruega; vale para toda la región, no para un punto.",
+  "frase_fr": "Rassemble les avis d’avalanche, de crue et de glissement en Norvège ; ils valent pour toute une région, pas pour un point.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "no-yr",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "mar",
+   "neve",
+   "bicicleta"
+  ],
+  "nome": "Yr",
+  "dono": "NRK e Norwegian Meteorological Institute (Noruega)",
+  "url": "https://www.yr.no/en",
+  "linguas": [
+   "en",
+   "no",
+   "se"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Dá previsão hora a hora e de longo prazo, com mapas de chuva e avisos; em montanha qualquer previsão perde precisão, por isso compare com o serviço do país.",
+  "frase_en": "Gives an hourly forecast and long range, with rain maps and warnings; in mountains any forecast loses precision, so compare it with the country’s own service.",
+  "frase_es": "Da pronóstico hora a hora y de largo plazo, con mapas de lluvia y avisos; en montaña todo pronóstico pierde precisión, así que compáralo con el servicio del país.",
+  "frase_fr": "Donne une prévision heure par heure et à long terme, avec cartes de pluie et avis ; en montagne toute prévision perd en précision, comparez donc avec le service du pays.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "is-vedur",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "voo"
+  ],
+  "nome": "Icelandic Meteorological Office",
+  "dono": "Veðurstofa Íslands (Islândia)",
+  "url": "https://en.vedur.is/",
+  "linguas": [
+   "en",
+   "is"
+  ],
+  "regiao": "Islândia",
+  "frase_pt": "Junta tempo, avisos, terremotos, vulcões e avalanches da Islândia em um só lugar.",
+  "frase_en": "Brings together weather, warnings, earthquakes, volcanoes and avalanches in Iceland in one place.",
+  "frase_es": "Junta tiempo, avisos, terremotos, volcanes y avalanchas de Islandia en un solo lugar.",
+  "frase_fr": "Réunit météo, avis, séismes, volcans et avalanches d’Islande en un seul endroit.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "is-safetravel",
+  "momento": "vespera",
+  "tema": "rotas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "rio"
+  ],
+  "nome": "SafeTravel Iceland",
+  "dono": "ICE-SAR, associação islandesa de busca e resgate",
+  "url": "https://safetravel.is/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Islândia",
+  "frase_pt": "Mostra as condições do dia na Islândia e recebe seu plano de viagem; o plano ajuda a busca, mas não substitui avisar alguém de confiança.",
+  "frase_en": "Shows the day’s conditions in Iceland and takes your travel plan; the plan helps a search, but does not replace telling someone you trust.",
+  "frase_es": "Muestra las condiciones del día en Islandia y recibe tu plan de viaje; el plan ayuda en la búsqueda, pero no sustituye avisar a alguien de confianza.",
+  "frase_fr": "Montre les conditions du jour en Islande et reçoit votre plan de voyage ; le plan aide la recherche, mais ne remplace pas le fait de prévenir un proche.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "O site oferece também um aplicativo.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ioc-sealevel",
+  "momento": "vespera",
+  "tema": "mar",
+  "atividades": [
+   "mar"
+  ],
+  "nome": "Sea Level Station Monitoring Facility",
+  "dono": "VLIZ (Bélgica) para a COI/UNESCO",
+  "url": "https://www.ioc-sealevelmonitoring.org/map.php",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra em tempo real o nível do mar em estações do mundo; é leitura de instrumento e não aviso de tsunami.",
+  "frase_en": "Shows real time sea level at stations around the world; it is an instrument reading, not a tsunami warning.",
+  "frase_es": "Muestra en tiempo real el nivel del mar en estaciones del mundo; es lectura de instrumento y no aviso de tsunami.",
+  "frase_fr": "Montre en temps réel le niveau de la mer dans des stations du monde ; c’est une lecture d’instrument, pas une alerte de tsunami.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-ripcurrent",
+  "momento": "vespera",
+  "tema": "mar",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "Rip Current Safety",
+  "dono": "National Weather Service, NOAA (Estados Unidos)",
+  "url": "https://www.weather.gov/safety/ripcurrent",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Ensina a reconhecer a corrente de retorno e a sair dela, em qualquer praia do mundo; a previsão ligada a ela cobre só os Estados Unidos.",
+  "frase_en": "Teaches how to spot a rip current and get out of it, on any beach in the world; the linked forecast covers only the United States.",
+  "frase_es": "Enseña a reconocer la corriente de retorno y a salir de ella, en cualquier playa del mundo; el pronóstico enlazado cubre solo Estados Unidos.",
+  "frase_fr": "Apprend à reconnaître le courant d’arrachement et à en sortir, sur toute plage du monde ; la prévision liée ne couvre que les États-Unis.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-24",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-lightning",
+  "momento": "vespera",
+  "tema": "raios",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "mar",
+   "bicicleta",
+   "voo"
+  ],
+  "nome": "Lightning Safety",
+  "dono": "National Weather Service, NOAA (Estados Unidos)",
+  "url": "https://www.weather.gov/safety/lightning",
+  "linguas": [
+   "en",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica o que fazer quando há raios e por que nenhum lugar ao ar livre é seguro na tempestade; não mostra onde o raio vai cair.",
+  "frase_en": "Explains what to do when there is lightning and why no place outdoors is safe in a storm; it does not show where lightning will strike.",
+  "frase_es": "Explica qué hacer cuando hay rayos y por qué ningún lugar al aire libre es seguro en la tormenta; no muestra dónde caerá el rayo.",
+  "frase_fr": "Explique que faire en cas de foudre et pourquoi aucun lieu en plein air n’est sûr pendant l’orage ; il ne montre pas où elle tombera.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-26",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "gdacs",
+  "momento": "vespera",
+  "tema": "desastres",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "GDACS",
+  "dono": "Nações Unidas e Comissão Europeia",
+  "url": "https://www.gdacs.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra em um mapa terremotos, ciclones, cheias, vulcões e secas em curso no mundo; a cor mede o impacto humano esperado, não o risco na sua trilha.",
+  "frase_en": "Shows current earthquakes, cyclones, floods, volcanoes and droughts worldwide on one map; the colour measures expected human impact, not the risk on your trail.",
+  "frase_es": "Muestra en un mapa terremotos, ciclones, crecidas, volcanes y sequías en curso en el mundo; el color mide el impacto humano esperado, no el riesgo en tu sendero.",
+  "frase_fr": "Montre sur une carte séismes, cyclones, crues, volcans et sécheresses en cours dans le monde ; la couleur mesure l’impact humain attendu, pas le risque sur votre sentier.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Fonte já usada no Alerta.",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "usgs-earthquakes",
+  "momento": "vespera",
+  "tema": "terremoto",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Latest Earthquakes",
+  "dono": "U.S. Geological Survey, USGS (Estados Unidos)",
+  "url": "https://earthquake.usgs.gov/earthquakes/map/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra no mapa os terremotos dos últimos dias no mundo; conta o que já aconteceu e não prevê o próximo.",
+  "frase_en": "Shows on a map the earthquakes of the last few days worldwide; it tells what has happened and does not predict the next one.",
+  "frase_es": "Muestra en el mapa los terremotos de los últimos días en el mundo; cuenta lo que ya pasó y no predice el próximo.",
+  "frase_fr": "Montre sur la carte les séismes des derniers jours dans le monde ; elle dit ce qui s’est passé et ne prévoit pas le prochain.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Fonte já usada no Alerta.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "emsc",
+  "momento": "vespera",
+  "tema": "terremoto",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "EMSC",
+  "dono": "European-Mediterranean Seismological Centre",
+  "url": "https://www.emsc-csem.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Dá terremotos em tempo real, com relatos de quem sentiu; os primeiros números são automáticos e podem mudar.",
+  "frase_en": "Gives earthquakes in real time, with reports from people who felt them; the first figures are automatic and may change.",
+  "frase_es": "Da terremotos en tiempo real, con relatos de quienes los sintieron; los primeros números son automáticos y pueden cambiar.",
+  "frase_fr": "Donne les séismes en temps réel, avec des témoignages ; les premiers chiffres sont automatiques et peuvent changer.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-tsunami",
+  "momento": "vespera",
+  "tema": "tsunami",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "U.S. Tsunami Warning System",
+  "dono": "NOAA (Estados Unidos)",
+  "url": "https://www.tsunami.gov/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Pacífico, Caribe e América do Norte",
+  "frase_pt": "Publica avisos e boletins de tsunami; no litoral, se a terra tremer forte ou por muito tempo, suba para o alto sem esperar o aviso.",
+  "frase_en": "Publishes tsunami warnings and bulletins; on the coast, if the ground shakes hard or for long, go to high ground without waiting for the warning.",
+  "frase_es": "Publica avisos y boletines de tsunami; en la costa, si la tierra tiembla fuerte o mucho tiempo, sube a lo alto sin esperar el aviso.",
+  "frase_fr": "Publie les alertes et bulletins de tsunami ; sur la côte, si la terre tremble fort ou longtemps, montez en hauteur sans attendre l’alerte.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "O conselho de subir é regra geral de segurança, não estava no trecho lido.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "gvp-semanal",
+  "momento": "vespera",
+  "tema": "vulcão",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "voo"
+  ],
+  "nome": "Weekly Volcanic Activity Report",
+  "dono": "Smithsonian Institution e USGS",
+  "url": "https://volcano.si.edu/reports_weekly.cfm",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Resume uma vez por semana os vulcões em atividade no mundo; por ser semanal, confirme no observatório do país antes de subir.",
+  "frase_en": "Sums up once a week the volcanoes active around the world; because it is weekly, check with the country’s observatory before climbing.",
+  "frase_es": "Resume una vez por semana los volcanes en actividad en el mundo; como es semanal, confirma con el observatorio del país antes de subir.",
+  "frase_fr": "Résume une fois par semaine les volcans actifs dans le monde ; comme il est hebdomadaire, vérifiez auprès de l’observatoire du pays avant de monter.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Fonte já usada no Alerta.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "cl-rnvv",
+  "momento": "vespera",
+  "tema": "vulcão",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Red Nacional de Vigilancia Volcánica",
+  "dono": "Sernageomin (Chile)",
+  "url": "https://www.sernageomin.cl/red-nacional-de-vigilancia-volcanica/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Chile",
+  "frase_pt": "Dá o nível de alerta dos vulcões do Chile e mapas de perigo; o acesso ao vulcão depende também da CONAF e das autoridades locais.",
+  "frase_en": "Gives the alert level of Chile’s volcanoes and hazard maps; access to a volcano also depends on CONAF and local authorities.",
+  "frase_es": "Da el nivel de alerta de los volcanes de Chile y mapas de peligro; el acceso al volcán depende también de CONAF y de las autoridades locales.",
+  "frase_fr": "Donne le niveau d’alerte des volcans du Chili et des cartes de danger ; l’accès au volcan dépend aussi de la CONAF et des autorités locales.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ar-oavv",
+  "momento": "vespera",
+  "tema": "vulcão",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Observatorio Argentino de Vigilancia Volcánica",
+  "dono": "SEGEMAR (Argentina)",
+  "url": "https://oavv.segemar.gob.ar/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Argentina",
+  "frase_pt": "Mostra o alerta e o mapa dos vulcões ativos da Argentina; vulcões de fronteira devem ser vistos também na página do Chile.",
+  "frase_en": "Shows the alert level and map of Argentina’s active volcanoes; border volcanoes should also be checked on Chile’s page.",
+  "frase_es": "Muestra la alerta y el mapa de los volcanes activos de Argentina; los volcanes de frontera deben verse también en la página de Chile.",
+  "frase_fr": "Montre l’alerte et la carte des volcans actifs d’Argentine ; pour les volcans frontaliers, voyez aussi la page du Chili.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ec-igepn",
+  "momento": "vespera",
+  "tema": "vulcão",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Instituto Geofísico",
+  "dono": "Escuela Politécnica Nacional (Equador)",
+  "url": "https://www.igepn.edu.ec/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Equador",
+  "frase_pt": "Publica informes dos vulcões e sismos do Equador; informa o estado do vulcão, não se a subida está aberta.",
+  "frase_en": "Publishes reports on Ecuador’s volcanoes and earthquakes; it gives the state of the volcano, not whether the climb is open.",
+  "frase_es": "Publica informes de los volcanes y sismos de Ecuador; informa el estado del volcán, no si la subida está abierta.",
+  "frase_fr": "Publie des rapports sur les volcans et séismes de l’Équateur ; il donne l’état du volcan, pas si la montée est ouverte.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Já citado em páginas do site.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nasa-firms",
+  "momento": "vespera",
+  "tema": "fogo",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "bicicleta",
+   "voo"
+  ],
+  "nome": "FIRMS",
+  "dono": "NASA (Estados Unidos)",
+  "url": "https://firms.modaps.eosdis.nasa.gov/map/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra pontos de calor vistos por satélite nas últimas horas em todo o mundo; nuvem e fumaça podem esconder o fogo.",
+  "frase_en": "Shows hot spots seen by satellite in the last few hours all over the world; cloud and smoke can hide a fire.",
+  "frase_es": "Muestra puntos de calor vistos por satélite en las últimas horas en todo el mundo; nubes y humo pueden ocultar el fuego.",
+  "frase_fr": "Montre les points chauds vus par satellite ces dernières heures dans le monde entier ; nuages et fumée peuvent cacher le feu.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "eu-air",
+  "momento": "vespera",
+  "tema": "qualidade do ar",
+  "atividades": [
+   "bicicleta",
+   "trilha",
+   "montanha"
+  ],
+  "nome": "European Air Quality Index",
+  "dono": "European Environment Agency",
+  "url": "https://airindex.eea.europa.eu/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Europa",
+  "frase_pt": "Mostra hora a hora a qualidade do ar na Europa, com previsão de 48 horas; quem tem asma ou doença do coração deve seguir o conselho do médico.",
+  "frase_en": "Shows air quality in Europe hour by hour, with a 48 hour forecast; people with asthma or heart disease should follow their doctor’s advice.",
+  "frase_es": "Muestra hora a hora la calidad del aire en Europa, con pronóstico de 48 horas; quien tiene asma o enfermedad del corazón debe seguir el consejo de su médico.",
+  "frase_fr": "Montre heure par heure la qualité de l’air en Europe, avec une prévision de 48 heures ; en cas d’asthme ou de maladie du cœur, suivez l’avis du médecin.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-11-08",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "who-uv",
+  "momento": "vespera",
+  "tema": "UV",
+  "atividades": [
+   "montanha",
+   "mar",
+   "trilha",
+   "neve",
+   "bicicleta",
+   "rio"
+  ],
+  "nome": "The ultraviolet (UV) index",
+  "dono": "Organização Mundial da Saúde (OMS)",
+  "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-ultraviolet-(uv)-index",
+  "linguas": [
+   "en",
+   "ar",
+   "zh",
+   "fr",
+   "ru",
+   "es",
+   "pt"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica o índice UV e a proteção indicada em cada faixa; lembre que altitude, neve e água aumentam a dose, mesmo com nuvem.",
+  "frase_en": "Explains the UV index and the protection advised at each level; remember that altitude, snow and water increase the dose, even with cloud.",
+  "frase_es": "Explica el índice UV y la protección indicada en cada nivel; recuerda que altitud, nieve y agua aumentan la dosis, incluso con nubes.",
+  "frase_fr": "Explique l’indice UV et la protection conseillée à chaque niveau ; l’altitude, la neige et l’eau augmentent la dose, même avec des nuages.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nsidc",
+  "momento": "vespera",
+  "tema": "neve",
+  "atividades": [
+   "mar",
+   "neve"
+  ],
+  "nome": "Sea Ice Today",
+  "dono": "National Snow and Ice Data Center (Estados Unidos)",
+  "url": "https://nsidc.org/arcticseaicenews/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Ártico e Antártida",
+  "frase_pt": "Mostra todo dia a extensão do gelo marinho nos polos; serve para entender a estação, não para navegar no gelo.",
+  "frase_en": "Shows every day the extent of sea ice at the poles; it helps you understand the season, not navigate in ice.",
+  "frase_es": "Muestra cada día la extensión del hielo marino en los polos; sirve para entender la temporada, no para navegar en el hielo.",
+  "frase_fr": "Montre chaque jour l’étendue de la glace de mer aux pôles ; elle aide à comprendre la saison, pas à naviguer dans la glace.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Conferir na tela o nome atual da seção.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ar-smn",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "mar",
+   "neve"
+  ],
+  "nome": "Servicio Meteorológico Nacional",
+  "dono": "SMN (Argentina)",
+  "url": "https://www.smn.gob.ar/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Argentina",
+  "frase_pt": "Deve trazer a previsão e os alertas oficiais da Argentina.",
+  "frase_en": "Should carry Argentina’s official forecast and alerts.",
+  "frase_es": "Debe traer el pronóstico y las alertas oficiales de Argentina.",
+  "frase_fr": "Devrait donner la prévision et les alertes officielles d’Argentine.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Recusou ou não respondeu à leitura em 28/12/2026. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "cl-meteochile",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "mar",
+   "neve"
+  ],
+  "nome": "Dirección Meteorológica de Chile",
+  "dono": "Meteochile (Chile)",
+  "url": "https://www.meteochile.gob.cl/",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Chile",
+  "frase_pt": "Deve trazer a previsão e os avisos oficiais do Chile.",
+  "frase_en": "Should carry Chile’s official forecast and warnings.",
+  "frase_es": "Debe traer el pronóstico y los avisos oficiales de Chile.",
+  "frase_fr": "Devrait donner la prévision et les avis officiels du Chili.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Ficou parado em uma tela de verificação do navegador. Não contornei.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "pe-senamhi",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "rio"
+  ],
+  "nome": "Senamhi Perú",
+  "dono": "Servicio Nacional de Meteorología e Hidrología (Peru)",
+  "url": "https://www.gob.pe/senamhi",
+  "linguas": [
+   "es"
+  ],
+  "regiao": "Peru",
+  "frase_pt": "Deve trazer a previsão e os avisos oficiais do Peru.",
+  "frase_en": "Should carry Peru’s official forecast and warnings.",
+  "frase_es": "Debe traer el pronóstico y los avisos oficiales de Perú.",
+  "frase_fr": "Devrait donner la prévision et les avis officiels du Pérou.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Recusou ou não respondeu à leitura em 28/12/2026. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "eu-meteoalarm",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "mar",
+   "neve",
+   "bicicleta"
+  ],
+  "nome": "Meteoalarm",
+  "dono": "EUMETNET, serviços meteorológicos da Europa",
+  "url": "https://www.meteoalarm.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Europa",
+  "frase_pt": "Deve juntar os avisos de tempo severo dos países da Europa.",
+  "frase_en": "Should bring together severe weather warnings from European countries.",
+  "frase_es": "Debe juntar los avisos de tiempo severo de los países de Europa.",
+  "frase_fr": "Devrait réunir les avis de temps violent des pays d’Europe.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "A resposta veio em formato ilegível. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-sace",
+  "momento": "vespera",
+  "tema": "rio",
+  "atividades": [
+   "rio"
+  ],
+  "nome": "SACE: Sistema de Alerta de Eventos Críticos",
+  "dono": "Serviço Geológico do Brasil (SGB)",
+  "url": "https://www.sgb.gov.br/sace/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve mostrar o nível dos rios com alerta de cheia no Brasil.",
+  "frase_en": "Should show river levels with flood alerts in Brazil.",
+  "frase_es": "Debe mostrar el nivel de los ríos con alerta de crecida en Brasil.",
+  "frase_fr": "Devrait montrer le niveau des fleuves avec alerte de crue au Brésil.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "Recusou ou não respondeu à leitura em 28/12/2026. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-redemet",
+  "momento": "vespera",
+  "tema": "tempo",
+  "atividades": [
+   "voo"
+  ],
+  "nome": "REDEMET",
+  "dono": "Comando da Aeronáutica (Brasil)",
+  "url": "https://redemet.decea.mil.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve trazer a meteorologia aeronáutica do Brasil.",
+  "frase_en": "Should carry aviation weather for Brazil.",
+  "frase_es": "Debe traer la meteorología aeronáutica de Brasil.",
+  "frase_fr": "Devrait donner la météo aéronautique du Brésil.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "A página só abre com JavaScript: o conteúdo não pôde ser lido.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-salvamar",
+  "momento": "durante",
+  "tema": "resgate",
+  "atividades": [
+   "mar",
+   "mergulho",
+   "rio"
+  ],
+  "nome": "Salvamar Brasil: contatos",
+  "dono": "Marinha do Brasil",
+  "url": "https://www.marinha.mil.br/salvamarbrasil/node/74",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Traz o telefone 185, de emergência no mar e nos rios, e os contatos de cada região; em perigo, ligue ou use o rádio antes de abrir qualquer página.",
+  "frase_en": "Has the number 185, for emergencies at sea and on rivers in Brazil, and contacts for each region; in danger, call or use the radio before opening any page.",
+  "frase_es": "Trae el teléfono 185, de emergencia en el mar y los ríos de Brasil, y los contactos de cada región; en peligro, llama o usa la radio antes de abrir cualquier página.",
+  "frase_fr": "Donne le 185, numéro d’urgence en mer et sur les fleuves du Brésil, et les contacts de chaque région ; en danger, appelez ou utilisez la radio avant d’ouvrir une page.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Endereço já usado no site. Lista também o Salvaero, da Força Aérea.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-peconhentos",
+  "momento": "durante",
+  "tema": "animais peçonhentos",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Animais Peçonhentos",
+  "dono": "Ministério da Saúde (Brasil)",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Diz o que fazer e o que não fazer em picada de cobra, escorpião, aranha, lagarta e água-viva; ler não trata: procure o hospital na hora.",
+  "frase_en": "Says what to do and what not to do after a snake, scorpion, spider, caterpillar or jellyfish sting; reading does not treat it: go to hospital at once.",
+  "frase_es": "Dice qué hacer y qué no hacer ante picadura de serpiente, escorpión, araña, oruga o medusa; leer no cura: ve al hospital de inmediato.",
+  "frase_fr": "Dit que faire et ne pas faire en cas de morsure ou piqûre de serpent, scorpion, araignée, chenille ou méduse ; lire ne soigne pas : allez tout de suite à l’hôpital.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "br-soro",
+  "momento": "durante",
+  "tema": "animais peçonhentos",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Hospitais de referência: Pontos Estratégicos de Soro Antiveneno",
+  "dono": "Ministério da Saúde (Brasil)",
+  "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Lista por estado os hospitais que têm soro; baixe a do seu destino antes de sair e ligue para confirmar, porque a lista muda.",
+  "frase_en": "Lists by state the hospitals that hold antivenom in Brazil; download the one for your destination before leaving and call to confirm, because the list changes.",
+  "frase_es": "Lista por estado los hospitales que tienen suero en Brasil; baja la de tu destino antes de salir y llama para confirmar, porque la lista cambia.",
+  "frase_fr": "Liste par État les hôpitaux qui ont du sérum au Brésil ; téléchargez celle de votre destination avant de partir et appelez pour confirmer, car la liste change.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-11-27",
+  "estado": "ok",
+  "nota": "Página atualizada em 24/07/2026 segundo ela mesma. Já usada no site (páginas por estado).",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-disque-intox",
+  "momento": "durante",
+  "tema": "animais peçonhentos",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Disque-Intoxicação",
+  "dono": "Anvisa (Brasil)",
+  "url": "https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Dá o 0800 722 6001, gratuito e 24 horas, que liga a um centro de toxicologia em caso de veneno ou planta tóxica; não substitui o Samu, 192.",
+  "frase_en": "Gives 0800 722 6001, free and open 24 hours in Brazil, which connects to a toxicology centre for venom or toxic plants; it does not replace the ambulance, 192.",
+  "frase_es": "Da el 0800 722 6001, gratuito y 24 horas en Brasil, que conecta con un centro de toxicología por veneno o planta tóxica; no sustituye a la ambulancia, 192.",
+  "frase_fr": "Donne le 0800 722 6001, gratuit et ouvert 24 heures au Brésil, relié à un centre de toxicologie en cas de venin ou de plante toxique ; il ne remplace pas l’ambulance, 192.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Conferir o número por telefone antes de publicar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "who-snakebite",
+  "momento": "durante",
+  "tema": "animais peçonhentos",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Snakebite envenoming",
+  "dono": "Organização Mundial da Saúde (OMS)",
+  "url": "https://www.who.int/health-topics/snakebite",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica os sinais e o tratamento da picada de cobra no mundo; não informa onde há soro no país em que você está.",
+  "frase_en": "Explains the signs and treatment of snakebite around the world; it does not say where antivenom is held in the country you are in.",
+  "frase_es": "Explica los signos y el tratamiento de la mordedura de serpiente en el mundo; no informa dónde hay suero en el país donde estás.",
+  "frase_fr": "Explique les signes et le traitement des morsures de serpent dans le monde ; elle ne dit pas où trouver du sérum dans le pays où vous êtes.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Tem seletor de línguas; a página lida estava em inglês.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "who-rabies",
+  "momento": "durante",
+  "tema": "animais peçonhentos",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Rabies",
+  "dono": "Organização Mundial da Saúde (OMS)",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+  "linguas": [
+   "en",
+   "ar",
+   "zh",
+   "fr",
+   "ru",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra o que fazer depois de mordida ou arranhão de cão, morcego ou outro mamífero; a vacina precisa vir antes dos sintomas, então vá logo ao médico.",
+  "frase_en": "Shows what to do after a bite or scratch from a dog, bat or other mammal; the vaccine must come before symptoms, so see a doctor quickly.",
+  "frase_es": "Muestra qué hacer tras mordedura o arañazo de perro, murciélago u otro mamífero; la vacuna debe llegar antes de los síntomas, así que ve pronto al médico.",
+  "frase_fr": "Montre que faire après une morsure ou griffure de chien, de chauve-souris ou d’autre mammifère ; le vaccin doit précéder les symptômes, consultez donc vite.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "dan-contato",
+  "momento": "durante",
+  "tema": "mergulho",
+  "atividades": [
+   "mergulho",
+   "mar"
+  ],
+  "nome": "DAN World: linhas de emergência",
+  "dono": "Divers Alert Network (DAN)",
+  "url": "https://world.dan.org/about-dan/contact/",
+  "linguas": [
+   "en",
+   "pt",
+   "es",
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne os telefones de emergência de mergulho de cada região, 24 horas, com linha em português para o Brasil; ligue primeiro para o socorro local e depois para a DAN.",
+  "frase_en": "Gathers the 24 hour diving emergency numbers for each region, with a Portuguese line for Brazil; call local emergency services first and then DAN.",
+  "frase_es": "Reúne los teléfonos de emergencia de buceo de cada región, 24 horas, con línea en portugués para Brasil; llama primero al socorro local y después a DAN.",
+  "frase_fr": "Rassemble les numéros d’urgence plongée de chaque région, 24 heures sur 24, avec une ligne en portugais pour le Brésil ; appelez d’abord les secours locaux, puis DAN.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "ATENÇÃO: a DAN vende seguro e filiação. Ligar só esta página de telefones e as médicas, nunca as de seguro. Já usada na página Saúde.",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "dan-voar",
+  "momento": "durante",
+  "tema": "mergulho",
+  "atividades": [
+   "mergulho",
+   "voo"
+  ],
+  "nome": "Guidelines for flying after diving",
+  "dono": "Divers Alert Network (DAN)",
+  "url": "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/",
+  "linguas": [
+   "en",
+   "pt",
+   "es",
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Diz quanto esperar entre o último mergulho e o voo; são tempos mínimos que reduzem o risco, sem garantir que não haverá doença descompressiva.",
+  "frase_en": "Says how long to wait between the last dive and a flight; these are minimum times that lower the risk, with no guarantee against decompression sickness.",
+  "frase_es": "Dice cuánto esperar entre el último buceo y el vuelo; son tiempos mínimos que reducen el riesgo, sin garantizar que no habrá enfermedad descompresiva.",
+  "frase_fr": "Dit combien attendre entre la dernière plongée et un vol ; ce sont des délais minimaux qui réduisent le risque, sans garantir l’absence d’accident de décompression.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Já usada no site. Mesma atenção: a DAN vende seguro.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "dan-descompressao",
+  "momento": "durante",
+  "tema": "mergulho",
+  "atividades": [
+   "mergulho"
+  ],
+  "nome": "Decompression illness",
+  "dono": "Divers Alert Network (DAN)",
+  "url": "https://dan.org/health-medicine/health-resources/diseases-conditions/decompression-illness/",
+  "linguas": [
+   "en",
+   "pt",
+   "es",
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica os sinais da doença descompressiva e os primeiros socorros; diante da suspeita, peça ajuda médica na hora, sem esperar passar.",
+  "frase_en": "Explains the signs of decompression illness and first aid; if you suspect it, get medical help at once, without waiting for it to pass.",
+  "frase_es": "Explica los signos de la enfermedad descompresiva y los primeros auxilios; ante la sospecha, pide ayuda médica de inmediato, sin esperar a que pase.",
+  "frase_fr": "Explique les signes de l’accident de décompression et les premiers secours ; en cas de doute, demandez tout de suite une aide médicale, sans attendre.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Já usada no site. Mesma atenção: a DAN vende seguro.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-sarsat",
+  "momento": "durante",
+  "tema": "balizas",
+  "atividades": [
+   "mar",
+   "montanha",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Emergency 406 MHz beacons",
+  "dono": "NOAA SARSAT (Estados Unidos)",
+  "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica as balizas de satélite para barco, avião e pessoa, e por que registrar a sua; o registro é feito no país do dono da baliza.",
+  "frase_en": "Explains satellite beacons for boats, aircraft and people, and why to register yours; registration is done in the beacon owner’s country.",
+  "frase_es": "Explica las balizas satelitales para barco, avión y persona, y por qué registrar la tuya; el registro se hace en el país del dueño de la baliza.",
+  "frase_fr": "Explique les balises satellite pour bateau, avion et personne, et pourquoi enregistrer la vôtre ; l’enregistrement se fait dans le pays du propriétaire.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-24",
+  "estado": "ok",
+  "nota": "Já usada em Resgate e emergência. No Brasil, o registro de baliza de barco está no Salvamar.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "nz-beacons",
+  "momento": "durante",
+  "tema": "balizas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "mar",
+   "neve"
+  ],
+  "nome": "Beacons",
+  "dono": "Rescue Coordination Centre New Zealand, RCCNZ",
+  "url": "https://beacons.org.nz/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Nova Zelândia",
+  "frase_pt": "Ensina a escolher, alugar, usar e registrar de graça a baliza na Nova Zelândia; ligue a baliza só em perigo real.",
+  "frase_en": "Teaches how to choose, hire, use and register a beacon for free in New Zealand; switch it on only in real danger.",
+  "frase_es": "Enseña a elegir, alquilar, usar y registrar gratis la baliza en Nueva Zelanda; actívala solo en peligro real.",
+  "frase_fr": "Apprend à choisir, louer, utiliser et enregistrer gratuitement une balise en Nouvelle-Zélande ; ne la déclenchez qu’en danger réel.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "uk-sinais",
+  "momento": "durante",
+  "tema": "sinais de socorro",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "Life Saving Signals",
+  "dono": "Maritime and Coastguard Agency (Reino Unido)",
+  "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1035412/Life_Saving_Signals.pdf",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra em desenhos os sinais internacionais entre quem pede socorro, navios e aeronaves; guarde uma cópia no celular antes de ficar sem sinal.",
+  "frase_en": "Shows in drawings the international signals between people in distress, ships and aircraft; keep a copy on your phone before you lose coverage.",
+  "frase_es": "Muestra en dibujos las señales internacionales entre quien pide socorro, barcos y aeronaves; guarda una copia en el móvil antes de quedarte sin señal.",
+  "frase_fr": "Montre en dessins les signaux internationaux entre personnes en détresse, navires et aéronefs ; gardez une copie sur le téléphone avant de perdre le réseau.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "PDF já usado em Resgate e emergência.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "eena-112",
+  "momento": "durante",
+  "tema": "resgate",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "What’s 112 all about?",
+  "dono": "European Emergency Number Association (EENA)",
+  "url": "https://eena.org/about-112/whats-112-all-about/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Europa",
+  "frase_pt": "Explica onde vale o 112 na Europa e o que dizer ao ligar; fora dela, veja o número do país na página de emergência da WAS.",
+  "frase_en": "Explains where 112 works in Europe and what to say when you call; elsewhere, check the country’s number on the WAS emergency page.",
+  "frase_es": "Explica dónde vale el 112 en Europa y qué decir al llamar; fuera de ella, mira el número del país en la página de emergencia de la WAS.",
+  "frase_fr": "Explique où le 112 fonctionne en Europe et que dire en appelant ; ailleurs, voyez le numéro du pays sur la page d’urgence de la WAS.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Já usada em Resgate e emergência.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "icar",
+  "momento": "durante",
+  "tema": "resgate",
+  "atividades": [
+   "montanha",
+   "neve",
+   "caverna",
+   "trilha"
+  ],
+  "nome": "International Commission for Alpine Rescue (ICAR)",
+  "dono": "Comissão internacional de resgate alpino",
+  "url": "https://www.alpine-rescue.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Publica recomendações e alertas de equipamento das equipes de resgate em montanha; não atende chamados de socorro.",
+  "frase_en": "Publishes recommendations and equipment warnings from mountain rescue teams; it does not answer calls for help.",
+  "frase_es": "Publica recomendaciones y alertas de equipo de los grupos de rescate en montaña; no atiende llamados de socorro.",
+  "frase_fr": "Publie des recommandations et des alertes de matériel des équipes de secours en montagne ; elle ne répond pas aux appels de détresse.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "uiaa-medico",
+  "momento": "durante",
+  "tema": "altitude",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Mountain Medical Papers",
+  "dono": "UIAA, federação internacional de montanhismo",
+  "url": "https://www.theuiaa.org/mountain-medicine/medical-advice/",
+  "linguas": [
+   "en",
+   "es",
+   "de",
+   "it",
+   "zh",
+   "ja",
+   "pl",
+   "ru",
+   "cs"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne textos da comissão médica sobre altitude, água, remédios e expedições, em várias línguas; não substitui o médico que conhece você.",
+  "frase_en": "Gathers papers from the medical commission on altitude, water, medicines and expeditions, in several languages; it does not replace a doctor who knows you.",
+  "frase_es": "Reúne textos de la comisión médica sobre altitud, agua, medicamentos y expediciones, en varios idiomas; no sustituye al médico que te conoce.",
+  "frase_fr": "Rassemble les textes de la commission médicale sur l’altitude, l’eau, les médicaments et les expéditions, en plusieurs langues ; il ne remplace pas votre médecin.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "cdc-altitude",
+  "momento": "durante",
+  "tema": "altitude",
+  "atividades": [
+   "montanha",
+   "trilha",
+   "neve",
+   "bicicleta"
+  ],
+  "nome": "High-altitude travel and altitude illness (Yellow Book)",
+  "dono": "CDC (Estados Unidos)",
+  "url": "https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica como subir devagar e reconhecer o mal de altitude; se os sintomas piorarem, desça, porque nenhuma página nem remédio substitui descer.",
+  "frase_en": "Explains how to ascend slowly and recognise altitude illness; if symptoms get worse, go down, because no page or medicine replaces descent.",
+  "frase_es": "Explica cómo subir despacio y reconocer el mal de altura; si los síntomas empeoran, baja, porque ninguna página ni medicamento sustituye bajar.",
+  "frase_fr": "Explique comment monter lentement et reconnaître le mal des montagnes ; si les symptômes s’aggravent, descendez, car aucune page ni médicament ne remplace la descente.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Escrito para profissionais de saúde. Já usado em Saúde e Calculadoras.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "cdc-agua",
+  "momento": "durante",
+  "tema": "água",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "bicicleta"
+  ],
+  "nome": "Water disinfection for travelers (Yellow Book)",
+  "dono": "CDC (Estados Unidos)",
+  "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Compara fervura, filtro, cloro, iodo e luz UV para tratar água; matar micróbios não tira metais nem produtos químicos, para isso o texto cita o carvão ativado.",
+  "frase_en": "Compares boiling, filters, chlorine, iodine and UV light for treating water; killing germs does not remove metals or chemicals, for which the text cites activated carbon.",
+  "frase_es": "Compara hervor, filtro, cloro, yodo y luz UV para tratar el agua; matar microbios no quita metales ni productos químicos, para eso el texto cita el carbón activado.",
+  "frase_fr": "Compare ébullition, filtre, chlore, iode et lumière UV pour traiter l’eau ; tuer les microbes n’enlève ni métaux ni produits chimiques, pour lesquels le texte cite le charbon actif.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "nhs-hipotermia",
+  "momento": "durante",
+  "tema": "frio",
+  "atividades": [
+   "montanha",
+   "neve",
+   "trilha",
+   "mar",
+   "rio",
+   "caverna"
+  ],
+  "nome": "Hypothermia",
+  "dono": "NHS (Reino Unido)",
+  "url": "https://www.nhs.uk/conditions/hypothermia/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra os sinais de hipotermia e como aquecer a pessoa sem piorar o quadro; os telefones da página são britânicos, use os do país onde você está.",
+  "frase_en": "Shows the signs of hypothermia and how to warm a person without making it worse; the phone numbers are British, use those of the country you are in.",
+  "frase_es": "Muestra los signos de hipotermia y cómo calentar a la persona sin empeorar el cuadro; los teléfonos son británicos, usa los del país donde estás.",
+  "frase_fr": "Montre les signes de l’hypothermie et comment réchauffer la personne sans aggraver son état ; les numéros sont britanniques, utilisez ceux du pays où vous êtes.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "nhs-congelamento",
+  "momento": "durante",
+  "tema": "frio",
+  "atividades": [
+   "montanha",
+   "neve",
+   "trilha"
+  ],
+  "nome": "Frostbite",
+  "dono": "NHS (Reino Unido)",
+  "url": "https://www.nhs.uk/conditions/frostbite/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Ensina a reconhecer e cuidar do congelamento de dedos, nariz e orelhas; não esfregue nem aqueça no fogo, e procure atendimento.",
+  "frase_en": "Teaches how to recognise and care for frostbite on fingers, toes, nose and ears; do not rub it or warm it by a fire, and get medical help.",
+  "frase_es": "Enseña a reconocer y cuidar el congelamiento de dedos, nariz y orejas; no frotes ni calientes al fuego, y busca atención médica.",
+  "frase_fr": "Apprend à reconnaître et soigner les gelures des doigts, du nez et des oreilles ; ne frottez pas, ne chauffez pas au feu, et consultez.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nhs-calor",
+  "momento": "durante",
+  "tema": "calor",
+  "atividades": [
+   "trilha",
+   "bicicleta",
+   "montanha",
+   "rio",
+   "mar"
+  ],
+  "nome": "Heat exhaustion and heatstroke",
+  "dono": "NHS (Reino Unido)",
+  "url": "https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra a diferença entre exaustão pelo calor e insolação e como resfriar a pessoa; insolação é emergência e pede socorro na hora.",
+  "frase_en": "Shows the difference between heat exhaustion and heatstroke and how to cool a person; heatstroke is an emergency and needs help at once.",
+  "frase_es": "Muestra la diferencia entre agotamiento por calor y golpe de calor y cómo enfriar a la persona; el golpe de calor es una emergencia y exige ayuda inmediata.",
+  "frase_fr": "Montre la différence entre épuisement par la chaleur et coup de chaleur, et comment refroidir la personne ; le coup de chaleur est une urgence.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Já usado na página Saúde.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "rnli-agua-fria",
+  "momento": "durante",
+  "tema": "frio",
+  "atividades": [
+   "mar",
+   "rio",
+   "mergulho"
+  ],
+  "nome": "Cold water shock",
+  "dono": "RNLI, salva-vidas do Reino Unido e da Irlanda",
+  "url": "https://rnli.org/safety/know-the-risks/cold-water-shock",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica o choque de quem cai em água fria e como agir nos primeiros minutos; nadar bem não protege desse choque.",
+  "frase_en": "Explains the shock of falling into cold water and how to act in the first minutes; being a good swimmer does not protect you from it.",
+  "frase_es": "Explica el choque de caer en agua fría y cómo actuar en los primeros minutos; nadar bien no protege de ese choque.",
+  "frase_fr": "Explique le choc d’une chute dans l’eau froide et comment agir dans les premières minutes ; bien nager n’en protège pas.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "A RNLI é uma instituição que recebe doações; a página ligada é só de segurança.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ifrc-socorros",
+  "momento": "durante",
+  "tema": "primeiros socorros",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "First aid",
+  "dono": "Federação Internacional da Cruz Vermelha e do Crescente Vermelho (IFRC)",
+  "url": "https://www.ifrc.org/our-work/health-and-care/first-aid",
+  "linguas": [
+   "en",
+   "fr",
+   "es",
+   "ar"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Leva a cursos gratuitos e guias de primeiros socorros; aprenda antes de sair, porque ler na hora do acidente é tarde.",
+  "frase_en": "Leads to free first aid courses and guides; learn before you leave, because reading at the time of the accident is too late.",
+  "frase_es": "Lleva a cursos gratuitos y guías de primeros auxilios; aprende antes de salir, porque leer en el momento del accidente es tarde.",
+  "frase_fr": "Mène à des cours gratuits et des guides de premiers secours ; apprenez avant de partir, car lire au moment de l’accident, c’est trop tard.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "cospas-sarsat",
+  "momento": "durante",
+  "tema": "balizas",
+  "atividades": [
+   "mar",
+   "montanha",
+   "voo"
+  ],
+  "nome": "Cospas-Sarsat",
+  "dono": "Programa internacional Cospas-Sarsat",
+  "url": "https://www.cospas-sarsat.int/en/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Deve explicar o sistema mundial de satélites que recebe as balizas de socorro.",
+  "frase_en": "Should explain the global satellite system that receives distress beacons.",
+  "frase_es": "Debe explicar el sistema mundial de satélites que recibe las balizas de socorro.",
+  "frase_fr": "Devrait expliquer le système mondial de satellites qui reçoit les balises de détresse.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "O site não permite leitura automática. Não contornei. A NOAA SARSAT cobre o tema enquanto isso.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "lnt",
+  "momento": "sempre",
+  "tema": "mínimo impacto",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "Os 7 princípios Leave No Trace",
+  "dono": "Leave No Trace (Estados Unidos)",
+  "url": "https://lnt.org/pt/why/7-principles/",
+  "linguas": [
+   "pt",
+   "en",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne os sete princípios para passar pela natureza sem deixar marca, em português; a regra do parque vale acima deles.",
+  "frase_en": "Gathers the seven principles for passing through nature without leaving a mark, here in Portuguese and also in English; park rules come first.",
+  "frase_es": "Reúne los siete principios para pasar por la naturaleza sin dejar huella, aquí en portugués y también en español; la regla del parque está por encima.",
+  "frase_fr": "Rassemble les sept principes pour traverser la nature sans laisser de trace, ici en portugais et aussi en anglais ; la règle du parc passe avant.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "O texto usa português de Portugal. A organização também oferece curso pago e loja: ligar só a página dos princípios. Versão inglesa conferida: https://lnt.org/why/7-principles/",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "ca-lnt",
+  "momento": "sempre",
+  "tema": "mínimo impacto",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "The Seven Principles",
+  "dono": "Leave No Trace Canada, Sans trace Canada",
+  "url": "https://www.leavenotrace.ca/principles",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "Canadá",
+  "frase_pt": "Explica os mesmos sete princípios em inglês e francês, com exemplos do Canadá.",
+  "frase_en": "Explains the same seven principles in English and French, with examples from Canada.",
+  "frase_es": "Explica los mismos siete principios en inglés y francés, con ejemplos de Canadá.",
+  "frase_fr": "Explique les mêmes sept principes en anglais et en français, avec des exemples du Canada.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Serve de versão em francês do Leave No Trace.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "iucn-lista",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "IUCN Red List of Threatened Species",
+  "dono": "União Internacional para a Conservação da Natureza (IUCN)",
+  "url": "https://www.iucnredlist.org/",
+  "linguas": [
+   "en",
+   "fr",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra o risco de extinção de animais e plantas do mundo; espécie não avaliada não quer dizer espécie segura.",
+  "frase_en": "Shows the extinction risk of the world’s animals and plants; a species not assessed does not mean a safe species.",
+  "frase_es": "Muestra el riesgo de extinción de animales y plantas del mundo; una especie no evaluada no significa una especie segura.",
+  "frase_fr": "Montre le risque d’extinction des animaux et plantes du monde ; une espèce non évaluée n’est pas une espèce sûre.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-salve",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "SALVE: Sistema de Avaliação do Risco de Extinção da Biodiversidade",
+  "dono": "ICMBio (Brasil)",
+  "url": "https://salve.icmbio.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Traz as fichas oficiais do risco de extinção da fauna brasileira; a situação no Brasil pode ser diferente da lista mundial.",
+  "frase_en": "Has the official records on extinction risk for Brazilian fauna; the status in Brazil can differ from the world list.",
+  "frase_es": "Trae las fichas oficiales del riesgo de extinción de la fauna brasileña; la situación en Brasil puede ser distinta de la lista mundial.",
+  "frase_fr": "Contient les fiches officielles du risque d’extinction de la faune brésilienne ; la situation au Brésil peut différer de la liste mondiale.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Só a descrição da página foi lida; a busca carrega à parte.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "cites",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "CITES",
+  "dono": "Secretariado da Convenção sobre o Comércio Internacional das Espécies Ameaçadas",
+  "url": "https://cites.org/eng",
+  "linguas": [
+   "en",
+   "fr",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica quais animais, plantas e lembranças feitas deles não podem cruzar fronteira sem licença; na dúvida, não compre.",
+  "frase_en": "Explains which animals, plants and souvenirs made from them cannot cross borders without a permit; if in doubt, do not buy.",
+  "frase_es": "Explica qué animales, plantas y recuerdos hechos con ellos no pueden cruzar fronteras sin permiso; en la duda, no compres.",
+  "frase_fr": "Explique quels animaux, plantes et souvenirs issus d’eux ne peuvent passer la frontière sans permis ; dans le doute, n’achetez pas.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "Página lida em inglês; francês e espanhol são as outras línguas de trabalho da convenção.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-mamiferos-aquaticos",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "mar",
+   "mergulho",
+   "rio"
+  ],
+  "nome": "Orientações sobre interações com mamíferos aquáticos",
+  "dono": "ICMBio, Centro de Mamíferos Aquáticos (Brasil)",
+  "url": "https://www.gov.br/icmbio/pt-br/assuntos/centros-de-pesquisa/mamiferos-aquaticos/orientacoes-sobre-interacoes-com-pessoas/orientacoes-sobre-interacoes-com-mamiferos-aquaticos",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Ensina a se portar perto de baleias, golfinhos e peixes-boi; as distâncias legais mudaram em agosto de 2026, então confira também a portaria em vigor.",
+  "frase_en": "Teaches how to behave near whales, dolphins and manatees; the legal distances in Brazil changed in August 2026, so also check the rule in force.",
+  "frase_es": "Enseña cómo comportarse cerca de ballenas, delfines y manatíes; las distancias legales en Brasil cambiaron en agosto de 2026, así que revisa también la norma vigente.",
+  "frase_fr": "Apprend à se comporter près des baleines, dauphins et lamantins ; les distances légales au Brésil ont changé en août 2026, vérifiez donc aussi la règle en vigueur.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-10-15",
+  "estado": "ok",
+  "nota": "A página é de abril de 2025 e não cita portaria. A Portaria Conjunta Ibama/ICMBio 4/2026 teria revogado a 117/1996; li isso em notícia, não no Diário Oficial, que não abriu.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "br-guia-aves",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "trilha"
+  ],
+  "nome": "Guia Vem Passarinhar",
+  "dono": "ICMBio (Brasil)",
+  "url": "https://www.gov.br/icmbio/pt-br/assuntos/observacao-de-aves/Guia_Vem_Passarinhar_20251.pdf",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Traz as regras para observar aves nas unidades federais, inclusive o uso de canto gravado; ninho ativo nunca se perturba.",
+  "frase_en": "Has the rules for birdwatching in federal protected areas in Brazil, including the use of recorded song; an active nest is never disturbed.",
+  "frase_es": "Trae las reglas para observar aves en las áreas federales de Brasil, incluido el uso de canto grabado; un nido activo nunca se perturba.",
+  "frase_fr": "Donne les règles pour observer les oiseaux dans les aires fédérales du Brésil, y compris l’usage de chants enregistrés ; un nid actif ne se dérange jamais.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-vida-marinha",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "Marine life viewing guidelines",
+  "dono": "NOAA Fisheries (Estados Unidos)",
+  "url": "https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Estados Unidos",
+  "frase_pt": "Dá distâncias e conduta para ver baleias, focas e tartarugas; as distâncias são da lei dos Estados Unidos, outros países têm as suas.",
+  "frase_en": "Gives distances and conduct for watching whales, seals and turtles; the distances follow United States law, other countries have their own.",
+  "frase_es": "Da distancias y conducta para ver ballenas, focas y tortugas; las distancias son de la ley de Estados Unidos, otros países tienen las suyas.",
+  "frase_fr": "Donne distances et conduite pour observer baleines, phoques et tortues ; les distances sont celles de la loi des États-Unis, d’autres pays ont les leurs.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-19",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "us-vida-silvestre",
+  "momento": "sempre",
+  "tema": "fauna",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio"
+  ],
+  "nome": "7 ways to safely watch wildlife",
+  "dono": "National Park Service (Estados Unidos)",
+  "url": "https://www.nps.gov/subjects/watchingwildlife/7ways.htm",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Estados Unidos",
+  "frase_pt": "Resume em sete passos como ver animais sem perturbar nem se ferir; a distância certa muda com a espécie e com o parque.",
+  "frase_en": "Sums up in seven steps how to watch animals without disturbing them or getting hurt; the right distance varies by species and park.",
+  "frase_es": "Resume en siete pasos cómo ver animales sin molestarlos ni herirse; la distancia correcta cambia con la especie y el parque.",
+  "frase_fr": "Résume en sept étapes comment observer les animaux sans les déranger ni se blesser ; la bonne distance varie selon l’espèce et le parc.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-26",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ats-antartida",
+  "momento": "sempre",
+  "tema": "polos",
+  "atividades": [
+   "mar",
+   "neve",
+   "montanha",
+   "trilha"
+  ],
+  "nome": "Visitor site guidelines",
+  "dono": "Secretariado do Tratado da Antártida",
+  "url": "https://www.ats.aq/devAS/Ats/VisitorSiteGuidelines?lang=e",
+  "linguas": [
+   "en",
+   "es",
+   "fr",
+   "ru"
+  ],
+  "regiao": "Antártida",
+  "frase_pt": "Traz as regras de cada ponto de visita da Antártida, com limites de grupo e distância dos animais; a viagem ainda depende de autorização do seu país.",
+  "frase_en": "Has the rules for each visitor site in Antarctica, with group limits and distances from animals; the trip still depends on authorisation from your country.",
+  "frase_es": "Trae las reglas de cada sitio de visita de la Antártida, con límites de grupo y distancia de los animales; el viaje aún depende de la autorización de tu país.",
+  "frase_fr": "Donne les règles de chaque site de visite de l’Antarctique, avec limites de groupe et distances aux animaux ; le voyage dépend encore de l’autorisation de votre pays.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "A frase sobre autorização vem do sistema do Tratado, não do trecho lido.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "uis-etica",
+  "momento": "sempre",
+  "tema": "caverna",
+  "atividades": [
+   "caverna"
+  ],
+  "nome": "Code of Ethics",
+  "dono": "União Internacional de Espeleologia (UIS)",
+  "url": "http://uis-speleo.org/wp-content/uploads/2020/03/Code-of-Ethics-of-the-UIS-English-Language.pdf",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Orienta quem entra em caverna, sobretudo em outro país, a causar o menor dano e respeitar quem vive ali; não ensina técnica nem segurança.",
+  "frase_en": "Guides those who enter caves, above all in another country, to do the least harm and respect local people; it does not teach technique or safety.",
+  "frase_es": "Orienta a quien entra en cuevas, sobre todo en otro país, a causar el menor daño y respetar a la gente del lugar; no enseña técnica ni seguridad.",
+  "frase_fr": "Guide ceux qui entrent dans une grotte, surtout à l’étranger, pour faire le moins de dégâts et respecter les habitants ; il n’enseigne ni technique ni sécurité.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "Endereço em http, sem s. Conferir se abre também em https.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-sbe",
+  "momento": "sempre",
+  "tema": "caverna",
+  "atividades": [
+   "caverna"
+  ],
+  "nome": "Sociedade Brasileira de Espeleologia",
+  "dono": "SBE (Brasil)",
+  "url": "https://www.cavernas.org.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Reúne a espeleologia brasileira, com formação, cadastro de cavernas e espeleorresgate; entrar em caverna pede autorização do órgão responsável e gente treinada.",
+  "frase_en": "Brings together Brazilian caving, with training, a cave register and cave rescue; entering a cave needs permission from the responsible body and trained people.",
+  "frase_es": "Reúne la espeleología brasileña, con formación, registro de cuevas y espeleorrescate; entrar en una cueva exige permiso del organismo responsable y gente entrenada.",
+  "frase_fr": "Réunit la spéléologie brésilienne, avec formation, registre des grottes et spéléo-secours ; entrer dans une grotte exige l’accord de l’organisme responsable et des gens formés.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "A página inicial também fala de filiação e doações.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-funai-ingresso",
+  "momento": "sempre",
+  "tema": "povos indígenas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Solicitar autorização para ingresso em Terra Indígena",
+  "dono": "Funai, no portal gov.br",
+  "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-para-ingresso-em-terra-indigena",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Explica como pedir autorização para entrar em terra indígena no Brasil; sem ela e sem o aceite da comunidade, não se entra.",
+  "frase_en": "Explains how to request permission to enter Indigenous land in Brazil; without it and without the community’s agreement, you do not enter.",
+  "frase_es": "Explica cómo pedir autorización para entrar en tierra indígena en Brasil; sin ella y sin la aceptación de la comunidad, no se entra.",
+  "frase_fr": "Explique comment demander l’autorisation d’entrer en terre autochtone au Brésil ; sans elle et sans l’accord de la communauté, on n’entre pas.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-17",
+  "estado": "ok",
+  "nota": "Já usada no site. O serviço descrito é para pesquisa, estudo e casos parecidos; o turismo segue norma própria da Funai.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "onu-indigenas",
+  "momento": "sempre",
+  "tema": "povos indígenas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Declaration on the Rights of Indigenous Peoples",
+  "dono": "Alto Comissariado das Nações Unidas para os Direitos Humanos",
+  "url": "https://www.ohchr.org/en/indigenous-peoples/un-declaration-rights-indigenous-peoples",
+  "linguas": [
+   "en",
+   "ar",
+   "zh",
+   "fr",
+   "ru",
+   "es"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz a declaração da ONU sobre os direitos dos povos indígenas, base do respeito à terra, à imagem e ao consentimento de cada povo.",
+  "frase_en": "Has the UN declaration on the rights of Indigenous peoples, the basis of respect for each people’s land, image and consent.",
+  "frase_es": "Trae la declaración de la ONU sobre los derechos de los pueblos indígenas, base del respeto a la tierra, la imagen y el consentimiento de cada pueblo.",
+  "frase_fr": "Contient la déclaration de l’ONU sur les droits des peuples autochtones, base du respect de la terre, de l’image et du consentement de chaque peuple.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "O texto existe em mais de 60 línguas, segundo a página.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nz-check-clean-dry",
+  "momento": "sempre",
+  "tema": "espécies invasoras",
+  "atividades": [
+   "rio",
+   "mergulho",
+   "bicicleta",
+   "trilha"
+  ],
+  "nome": "Check, Clean, Dry",
+  "dono": "Ministry for Primary Industries (Nova Zelândia)",
+  "url": "https://www.mpi.govt.nz/outdoor-activities/boating-and-watersports-tips-to-prevent-spread-of-pests/check-clean-dry/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Nova Zelândia",
+  "frase_pt": "Ensina a conferir, limpar e secar barco, bota e equipamento para não levar pragas de um rio a outro; o hábito vale no mundo todo.",
+  "frase_en": "Teaches how to check, clean and dry boats, boots and gear so as not to carry pests from one river to another; the habit is good anywhere.",
+  "frase_es": "Enseña a revisar, limpiar y secar bote, botas y equipo para no llevar plagas de un río a otro; el hábito vale en todo el mundo.",
+  "frase_fr": "Apprend à vérifier, nettoyer et sécher bateau, bottes et matériel pour ne pas porter de nuisibles d’une rivière à l’autre ; le geste vaut partout.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "unesco-subaquatico",
+  "momento": "sempre",
+  "tema": "mergulho",
+  "atividades": [
+   "mergulho",
+   "mar"
+  ],
+  "nome": "Underwater Cultural Heritage",
+  "dono": "UNESCO",
+  "url": "https://www.unesco.org/en/underwater-heritage",
+  "linguas": [
+   "en",
+   "fr",
+   "es",
+   "zh"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Explica por que naufrágios e sítios submersos com mais de cem anos são patrimônio; olhe, fotografe e não retire nada.",
+  "frase_en": "Explains why shipwrecks and submerged sites over a hundred years old are heritage; look, photograph and take nothing.",
+  "frase_es": "Explica por qué los naufragios y sitios sumergidos de más de cien años son patrimonio; mira, fotografía y no retires nada.",
+  "frase_fr": "Explique pourquoi épaves et sites submergés de plus de cent ans sont un patrimoine ; regardez, photographiez et ne prenez rien.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-21",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-pega-leve",
+  "momento": "sempre",
+  "tema": "mínimo impacto",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna"
+  ],
+  "nome": "Pega Leve!",
+  "dono": "Programa Pega Leve (Brasil)",
+  "url": "https://www.pegaleve.org.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve trazer os princípios brasileiros de mínimo impacto.",
+  "frase_en": "Should carry the Brazilian minimum impact principles.",
+  "frase_es": "Debe traer los principios brasileños de mínimo impacto.",
+  "frase_fr": "Devrait donner les principes brésiliens de moindre impact.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "O endereço foi tentado de memória e não abriu; a busca não achou o site oficial. Confirmar com o dono se o programa ainda tem página. Leave No Trace em português cobre o tema.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "nasa-worldview",
+  "momento": "curiosos",
+  "tema": "satélite",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Worldview",
+  "dono": "NASA (Estados Unidos)",
+  "url": "https://worldview.earthdata.nasa.gov/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra a Terra vista por satélite dia a dia, com nuvem, fumaça, neve e gelo; a imagem é de horas atrás e não serve de mapa de trilha.",
+  "frase_en": "Shows the Earth seen by satellite day by day, with cloud, smoke, snow and ice; the image is hours old and is no use as a trail map.",
+  "frase_es": "Muestra la Tierra vista por satélite día a día, con nubes, humo, nieve y hielo; la imagen es de horas atrás y no sirve de mapa de sendero.",
+  "frase_fr": "Montre la Terre vue par satellite jour après jour, avec nuages, fumée, neige et glace ; l’image date de quelques heures et ne sert pas de carte de sentier.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-18",
+  "estado": "ok",
+  "nota": "Só a descrição foi lida; o mapa carrega à parte.",
+  "primeira_versao": true,
+  "home": true
+ },
+ {
+  "id": "copernicus-browser",
+  "momento": "curiosos",
+  "tema": "satélite",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Copernicus Browser",
+  "dono": "União Europeia e ESA, programa Copernicus",
+  "url": "https://browser.dataspace.copernicus.eu/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Permite ver de graça as imagens dos satélites Sentinel e comparar datas do mesmo lugar; a imagem não diz se o caminho está aberto.",
+  "frase_en": "Lets you see Sentinel satellite images for free and compare dates of the same place; the image does not say whether a route is open.",
+  "frase_es": "Permite ver gratis las imágenes de los satélites Sentinel y comparar fechas del mismo lugar; la imagen no dice si el camino está abierto.",
+  "frase_fr": "Permet de voir gratuitement les images des satellites Sentinel et de comparer les dates d’un même lieu ; l’image ne dit pas si le chemin est ouvert.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "É um aplicativo de página: só a descrição foi lida.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "gebco",
+  "momento": "curiosos",
+  "tema": "mapas",
+  "atividades": [
+   "mar",
+   "mergulho"
+  ],
+  "nome": "GEBCO",
+  "dono": "Carta Batimétrica Geral dos Oceanos, com a OHI e a COI/UNESCO",
+  "url": "https://www.gebco.net/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Oferece de graça o mapa do fundo de todos os oceanos; não serve para navegar.",
+  "frase_en": "Offers for free the map of the floor of all the oceans; it is not to be used for navigation.",
+  "frase_es": "Ofrece gratis el mapa del fondo de todos los océanos; no sirve para navegar.",
+  "frase_fr": "Offre gratuitement la carte du fond de tous les océans ; elle ne sert pas à naviguer.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "O vínculo com OHI e COI é conhecimento geral; a cópia lida citava o British Oceanographic Data Centre como hospedeiro.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "protected-planet",
+  "momento": "curiosos",
+  "tema": "mapas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "Protected Planet",
+  "dono": "UNEP-WCMC e IUCN",
+  "url": "https://www.protectedplanet.net/en",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra no mapa as áreas protegidas do mundo e quem cuida de cada uma; não diz se estão abertas à visita.",
+  "frase_en": "Shows on a map the world’s protected areas and who manages each one; it does not say whether they are open to visitors.",
+  "frase_es": "Muestra en el mapa las áreas protegidas del mundo y quién cuida cada una; no dice si están abiertas a la visita.",
+  "frase_fr": "Montre sur la carte les aires protégées du monde et qui gère chacune ; elle ne dit pas si elles sont ouvertes aux visiteurs.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Já citado em páginas do site.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "unesco-lista",
+  "momento": "curiosos",
+  "tema": "mapas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "World Heritage List",
+  "dono": "UNESCO",
+  "url": "https://whc.unesco.org/en/list/",
+  "linguas": [
+   "en",
+   "fr"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Lista todos os lugares do Patrimônio Mundial, com mapa e história de cada um; as regras de visita ficam com o país.",
+  "frase_en": "Lists every World Heritage place, with a map and the story of each; visiting rules are up to the country.",
+  "frase_es": "Lista todos los lugares del Patrimonio Mundial, con mapa e historia de cada uno; las reglas de visita dependen del país.",
+  "frase_fr": "Liste tous les lieux du Patrimoine mondial, avec carte et histoire de chacun ; les règles de visite dépendent du pays.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-28",
+  "estado": "ok",
+  "nota": "Muito usado nas páginas de destinos.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "unesco-geoparques",
+  "momento": "curiosos",
+  "tema": "geologia",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "caverna"
+  ],
+  "nome": "UNESCO Global Geoparks",
+  "dono": "UNESCO",
+  "url": "https://www.unesco.org/en/iggp/geoparks",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne no mapa os geoparques do mundo, lugares onde a história da Terra pode ser vista e visitada.",
+  "frase_en": "Gathers on a map the world’s geoparks, places where the story of the Earth can be seen and visited.",
+  "frase_es": "Reúne en el mapa los geoparques del mundo, lugares donde la historia de la Tierra se puede ver y visitar.",
+  "frase_fr": "Rassemble sur une carte les géoparcs du monde, des lieux où l’histoire de la Terre se voit et se visite.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-24",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-geosgb",
+  "momento": "curiosos",
+  "tema": "geologia",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "caverna",
+   "rio"
+  ],
+  "nome": "GeoSGB",
+  "dono": "Serviço Geológico do Brasil (SGB)",
+  "url": "https://geosgb.sgb.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "É o banco de dados da geologia do Brasil, com mapas, rochas e fósseis; é técnico e feito para consulta, não para achar trilha.",
+  "frase_en": "It is Brazil’s geology database, with maps, rocks and fossils; it is technical and made for reference, not for finding trails.",
+  "frase_es": "Es la base de datos de la geología de Brasil, con mapas, rocas y fósiles; es técnica y hecha para consulta, no para hallar senderos.",
+  "frase_fr": "C’est la base de données de la géologie du Brésil, avec cartes, roches et fossiles ; elle est technique et sert à consulter, pas à trouver un sentier.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "noaa-aurora",
+  "momento": "curiosos",
+  "tema": "aurora",
+  "atividades": [
+   "trilha",
+   "neve",
+   "voo"
+  ],
+  "nome": "Aurora 30 minute forecast",
+  "dono": "NOAA, Space Weather Prediction Center (Estados Unidos)",
+  "url": "https://www.spaceweather.gov/products/aurora-30-minute-forecast",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "Ártico e Antártida",
+  "frase_pt": "Mostra onde a aurora pode aparecer nos próximos 30 a 90 minutos, nos dois polos; não conta nuvem, lua nem luz de cidade.",
+  "frase_en": "Shows where the aurora may appear in the next 30 to 90 minutes, at both poles; it does not count cloud, moon or city light.",
+  "frase_es": "Muestra dónde puede aparecer la aurora en los próximos 30 a 90 minutos, en los dos polos; no cuenta nubes, luna ni luz de ciudad.",
+  "frase_fr": "Montre où l’aurore peut apparaître dans les 30 à 90 prochaines minutes, aux deux pôles ; elle ne compte ni nuages, ni lune, ni lumière des villes.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "O endereço antigo (swpc.noaa.gov), usado na reportagem Auroras, agora leva a este.",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "nasa-ceu",
+  "momento": "curiosos",
+  "tema": "estrelas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve",
+   "mar"
+  ],
+  "nome": "Skywatching",
+  "dono": "NASA (Estados Unidos)",
+  "url": "https://science.nasa.gov/skywatching/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Conta o que há para ver no céu de cada mês; muitas dicas partem do hemisfério norte, então confira a visão do seu lugar.",
+  "frase_en": "Tells what there is to see in the sky each month; many tips start from the northern hemisphere, so check the view from your place.",
+  "frase_es": "Cuenta qué hay para ver en el cielo de cada mes; muchos consejos parten del hemisferio norte, así que comprueba la vista desde tu lugar.",
+  "frase_fr": "Raconte ce qu’il y a à voir dans le ciel chaque mois ; beaucoup de conseils partent de l’hémisphère nord, vérifiez donc la vue depuis chez vous.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-20",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": true,
+  "home": false
+ },
+ {
+  "id": "nasa-eclipses",
+  "momento": "curiosos",
+  "tema": "estrelas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "mar"
+  ],
+  "nome": "NASA Eclipse Web Site",
+  "dono": "NASA, Goddard Space Flight Center (Estados Unidos)",
+  "url": "https://eclipse.gsfc.nasa.gov/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Reúne mapas e datas de eclipses do Sol e da Lua ao longo de milhares de anos; olhar o Sol exige filtro próprio, óculos escuros não bastam.",
+  "frase_en": "Gathers maps and dates of solar and lunar eclipses over thousands of years; looking at the Sun needs a proper filter, sunglasses are not enough.",
+  "frase_es": "Reúne mapas y fechas de eclipses de Sol y de Luna a lo largo de miles de años; mirar el Sol exige un filtro propio, las gafas oscuras no bastan.",
+  "frase_fr": "Rassemble cartes et dates des éclipses de Soleil et de Lune sur des milliers d’années ; regarder le Soleil exige un filtre adapté, des lunettes de soleil ne suffisent pas.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-22",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "imo",
+  "momento": "curiosos",
+  "tema": "estrelas",
+  "atividades": [
+   "trilha",
+   "montanha"
+  ],
+  "nome": "International Meteor Organization",
+  "dono": "Organização Internacional de Meteoros",
+  "url": "https://www.imo.net/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz o calendário das chuvas de meteoros e recebe relatos de bolas de fogo; o número anunciado vale para céu perfeito, você verá menos.",
+  "frase_en": "Has the meteor shower calendar and takes fireball reports; the announced rate is for a perfect sky, you will see fewer.",
+  "frase_es": "Trae el calendario de las lluvias de meteoros y recibe relatos de bolas de fuego; el número anunciado vale para un cielo perfecto, verás menos.",
+  "frase_fr": "Donne le calendrier des pluies de météores et reçoit les témoignages de bolides ; le nombre annoncé vaut pour un ciel parfait, vous en verrez moins.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "darksky",
+  "momento": "curiosos",
+  "tema": "estrelas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "neve"
+  ],
+  "nome": "International Dark Sky Places",
+  "dono": "DarkSky International",
+  "url": "https://darksky.org/places/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Mostra parques e reservas do mundo com céu escuro certificado; há muitos lugares escuros que não estão na lista.",
+  "frase_en": "Shows parks and reserves around the world with a certified dark sky; many dark places are not on the list.",
+  "frase_es": "Muestra parques y reservas del mundo con cielo oscuro certificado; hay muchos lugares oscuros que no están en la lista.",
+  "frase_fr": "Montre les parcs et réserves du monde au ciel noir certifié ; beaucoup de lieux sombres ne sont pas sur la liste.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "Site já citado na página de astrofotografia.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "birdlife",
+  "momento": "curiosos",
+  "tema": "aves",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "mar"
+  ],
+  "nome": "BirdLife DataZone",
+  "dono": "BirdLife International",
+  "url": "https://datazone.birdlife.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz ficha, mapa e situação de cada ave do mundo, com as áreas mais importantes para elas.",
+  "frase_en": "Has a record, map and status for every bird in the world, with the most important areas for them.",
+  "frase_es": "Trae ficha, mapa y situación de cada ave del mundo, con las áreas más importantes para ellas.",
+  "frase_fr": "Donne fiche, carte et statut de chaque oiseau du monde, avec les zones les plus importantes pour eux.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "2026-12-27",
+  "estado": "ok",
+  "nota": "Já citado em páginas do site.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "kew-plantas",
+  "momento": "curiosos",
+  "tema": "plantas",
+  "atividades": [
+   "trilha",
+   "montanha"
+  ],
+  "nome": "Plants of the World Online",
+  "dono": "Royal Botanic Gardens, Kew (Reino Unido)",
+  "url": "https://powo.science.kew.org/",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Dá nome, distribuição e imagem de plantas do mundo todo; não diz com segurança o que se pode comer.",
+  "frase_en": "Gives the name, distribution and image of plants from all over the world; it does not safely tell you what can be eaten.",
+  "frase_es": "Da nombre, distribución e imagen de plantas de todo el mundo; no dice con seguridad qué se puede comer.",
+  "frase_fr": "Donne le nom, la répartition et l’image de plantes du monde entier ; il ne dit pas avec certitude ce qui se mange.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "inaturalist",
+  "momento": "curiosos",
+  "tema": "plantas",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "rio",
+   "caverna",
+   "bicicleta",
+   "mar",
+   "neve"
+  ],
+  "nome": "iNaturalist",
+  "dono": "iNaturalist, organização sem fins lucrativos",
+  "url": "https://www.inaturalist.org/",
+  "linguas": [
+   "en",
+   "es",
+   "fr",
+   "ja"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Ajuda a dar nome a bichos e plantas pela foto e vira dado aberto para a ciência; o nome pode estar errado, nunca use para comer ou tocar.",
+  "frase_en": "Helps name animals and plants from a photo and turns it into open data for science; the name may be wrong, never use it to eat or touch.",
+  "frase_es": "Ayuda a poner nombre a animales y plantas por la foto y se vuelve dato abierto para la ciencia; el nombre puede estar mal, nunca lo uses para comer o tocar.",
+  "frase_fr": "Aide à nommer animaux et plantes d’après photo et devient une donnée ouverte pour la science ; le nom peut être faux, ne vous y fiez jamais pour manger ou toucher.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "O site existe em dezenas de línguas; o português não foi confirmado na cópia lida.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-sibbr",
+  "momento": "curiosos",
+  "tema": "plantas",
+  "atividades": [
+   "montanha",
+   "mar",
+   "rio",
+   "caverna",
+   "mergulho",
+   "bicicleta",
+   "voo",
+   "trilha",
+   "neve"
+  ],
+  "nome": "SiBBr",
+  "dono": "Sistema de Informação sobre a Biodiversidade Brasileira",
+  "url": "https://sibbr.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Junta milhões de registros de animais, plantas e fungos do Brasil em um mapa; falta de registro não prova ausência da espécie.",
+  "frase_en": "Brings together millions of records of animals, plants and fungi in Brazil on one map; no record does not prove the species is absent.",
+  "frase_es": "Junta millones de registros de animales, plantas y hongos de Brasil en un mapa; la falta de registro no prueba la ausencia de la especie.",
+  "frase_fr": "Réunit sur une carte des millions de données sur les animaux, plantes et champignons du Brésil ; l’absence de donnée ne prouve pas l’absence de l’espèce.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "sem data",
+  "estado": "ok",
+  "nota": "O dono não aparece na cópia lida (é do governo federal, pelo endereço gov.br).",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "fishbase",
+  "momento": "curiosos",
+  "tema": "peixes",
+  "atividades": [
+   "mergulho",
+   "rio",
+   "mar"
+  ],
+  "nome": "FishBase",
+  "dono": "Consórcio FishBase, hospedado pelo Museu Sueco de História Natural",
+  "url": "https://www.fishbase.se/search.php",
+  "linguas": [
+   "en",
+   "es",
+   "pt",
+   "fr",
+   "de",
+   "it"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Traz ficha de quase todos os peixes conhecidos, com nome em português; o tamanho e o perigo podem variar no lugar.",
+  "frase_en": "Has a record for almost all known fish, with names in many languages; size and danger may vary from place to place.",
+  "frase_es": "Trae ficha de casi todos los peces conocidos, con nombre en español; el tamaño y el peligro pueden variar según el lugar.",
+  "frase_fr": "Donne une fiche pour presque tous les poissons connus, avec leurs noms en français ; taille et danger peuvent varier selon le lieu.",
+  "aberto_em": "2026-12-28",
+  "copia_lida": "ao vivo",
+  "estado": "ok",
+  "nota": "",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "ebird",
+  "momento": "curiosos",
+  "tema": "aves",
+  "atividades": [
+   "trilha",
+   "montanha",
+   "mar"
+  ],
+  "nome": "eBird",
+  "dono": "Cornell Lab of Ornithology (Estados Unidos)",
+  "url": "https://ebird.org/home",
+  "linguas": [
+   "en"
+  ],
+  "regiao": "mundo",
+  "frase_pt": "Deve mostrar onde e quando cada ave foi vista no mundo.",
+  "frase_en": "Should show where and when each bird was seen around the world.",
+  "frase_es": "Debe mostrar dónde y cuándo se vio cada ave en el mundo.",
+  "frase_fr": "Devrait montrer où et quand chaque oiseau a été vu dans le monde.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "O site tomou a leitura por robô e recusou. Não contornei. Abrir no navegador antes de usar.",
+  "primeira_versao": false,
+  "home": false
+ },
+ {
+  "id": "br-flora",
+  "momento": "curiosos",
+  "tema": "plantas",
+  "atividades": [
+   "trilha",
+   "montanha"
+  ],
+  "nome": "Flora e Funga do Brasil",
+  "dono": "Jardim Botânico do Rio de Janeiro (Brasil)",
+  "url": "https://floradobrasil.jbrj.gov.br/",
+  "linguas": [
+   "pt"
+  ],
+  "regiao": "Brasil",
+  "frase_pt": "Deve trazer a lista oficial de plantas e fungos do Brasil.",
+  "frase_en": "Should carry the official list of plants and fungi of Brazil.",
+  "frase_es": "Debe traer la lista oficial de plantas y hongos de Brasil.",
+  "frase_fr": "Devrait donner la liste officielle des plantes et champignons du Brésil.",
+  "aberto_em": null,
+  "copia_lida": null,
+  "estado": "nao_aberto",
+  "nota": "O site não permite leitura automática. Não contornei.",
+  "primeira_versao": false,
+  "home": false
+ }
+]
