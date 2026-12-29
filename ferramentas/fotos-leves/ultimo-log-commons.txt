@@ -1,11 +1,52 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2841 erros: 0
-lista: 1166; faltam: 5
-ok Bathyscaphe_Trieste-ef2f14b (1920, 1545)
+novas: 0 prontas: 2842 erros: 0
+lista: 1210; faltam: 46
+ok A_chameleon_by_Ustad_Mansur-b881bf27 (1920, 1533)
+ok Abies_fraseri_by_Ellis_Rowan_1901-e7a8d125 (1920, 2920)
+ok Aglaosoma_lauta___Cerura_Australis_1864_Scott_a705020-e0187ea7 (1920, 1491)
+ok Amgueddfa_Cymru_-_Red_Poppy_-_88236-74e03d7d (1920, 2847)
+ok An_Orange-Headed_Ground_Thrush_and_a_Death_s-Head_Moth_on_a_-ab94855e (1920, 1396)
+ok Animals_and_plants_of_Dorset_in_the_Liassic_period__Wellcome-85d774c7 (1920, 1559)
+ok Banksia_sessilis__Bauer_-b5dd5c02 (1071, 1606)
+ok Beija-flor_AN-4e7acb9f (1920, 1398)
+ok Cacao__Theobroma_cacao_L____fruiting_and_flowering_branch_wi-5e80e9e5 (1920, 2653)
+ok Calomeria_amaranthoides_by_P_J_Redout___Ventenat__E_P___Jard-67679b54 (1920, 3068)
+ok Cebus_macrocephalus_Spix__1823-fa28c4fa (1920, 2592)
+ok Chochungdo_05-9c8c7f14 (1913, 2202)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Eratosthenes_Teaching_in_Alexandria__Bernardo_Strozzi__Montr-234a8b0b (1070, 856)
-ok Katherine_Johnson_at_NASA__in_1966-3aecafd0 (1920, 2420)
+ok Giraffa_camelopardalis__Giraf___RP-T-1914-17-149-5e44ca3b (1920, 2430)
+ok Gleichenia_dicarpa__Sydney_Parkinson_illustration-11a2d2ec (1667, 2500)
+ok Helena_Forde_-_Death_Adder__Acanthophis_antarctica_-_Google_-3df20d32 (1920, 1339)
+ok Huang-Quan-Xie-sheng-zhen-qin-tu-3b35bc45 (1920, 1125)
+ok Huia_pair_illustration-ad914bfd (1569, 2235)
+ok It__Jakuch__-_Animals_in_the_Flower_garden__Right-hand_scree-a2fe9617 (1920, 768)
+ok Iwasaki_Tsunemasa_Water_Lily_Flower_1820s-5d253f19 (1920, 2774)
+ok John_White_-_Magnificent_frigate_bird__1906_0509_1_62-3e981d00 (1920, 1330)
+ok Laelaps-Charles_Knight-1897-dc98c13d (1920, 1303)
+ok Large-white-billed-woodpecker-d2e28f12 (1920, 2702)
+ok Lobelia_trigona_Rungiah-ddf58d70 (1920, 2667)
+ok Luigi_Balugani_-_Caracal_caracal__desert_lynx__-_B1977_14_84-9f0c0a44 (1920, 1406)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-novas: 3 prontas: 2842 erros: 2
+ok Marianne_North_-_Indisch_bloemriet__Canna_indica_-d2125abc (1920, 2717)
+ok Mark_Catesby__The_Hooping_Crane__Ardea_Americana___published-ee03250f (1920, 1446)
+ok Mary_Anning__1799-1847___letter_with_dinosau_Wellcome_L00317-1a13f7e9 (1920, 2726)
+ok Mary_Anning_painting-18456fb2 (1920, 2482)
+ok Megatherium_cuvierii_-_skelet_-_1700-1880_-_Print_-_Iconogra-d11a0917 (1920, 1224)
+ok Musa_uranoscopos_Rumphius-21406c75 (1920, 2500)
+ok Palm_species_-_scenic_lithographs__3769285464_-e67c6f5 (1500, 2044)
+ok Pionites_leucogaster_-Psittacus_badiceps_Bay-headed_parrot_--406d13e3 (1920, 3058)
+ok Plantae_Asiaticae_Rariores_-_plate_001_-_Amherstia_nobilis-b5a30bab (1845, 2847)
+ok Psophia_leucoptera_Spix_Avium_Species_Novae-54d6486a (1810, 2439)
+ok Ram_Das_-_Grey_Heron_-_2018_53_11_-_Minneapolis_Institute_of-2326ae28 (1920, 2590)
+ok Rambutan__Nephelium_lappaceum_L____fruiting_branch_and_separ-305c7f9c (1920, 2542)
+ok Sarah_Stone_-_A_Scarlet_Ibis_-_B2006_14_31_-_Yale_Center_for-d36c3938 (1367, 1920)
+ok Shaikh_Zain_ud-Din_-_Brahminy_Starling_with_Two_Antheraea_Mo-f787912c (1920, 1402)
+ok Snake__boldly_cross-banded__Watercolour_by_Bhawani_Das_Wellc-a57dab89 (1114, 1820)
+ok Tenga__Hortus_Indicus_Malabaricus_Wellcome_L0038484-2b7d0da1 (1920, 1558)
+ok The_flower_of_a_giant_water_lily__Victoria_amazonica___Colou-d55e1e8f (1920, 1316)
+ok Thylacineprint-b683d7ee (1920, 1218)
+ok Welwitschia_mirabilis00-7e9abf67 (1705, 2074)
+ok __________________-Mole_Cricket__Kera___Earwig___Hasami-mush-20b49a79 (1920, 1312)
+novas: 44 prontas: 2886 erros: 2
