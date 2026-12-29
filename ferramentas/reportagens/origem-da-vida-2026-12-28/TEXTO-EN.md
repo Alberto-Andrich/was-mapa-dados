@@ -121,7 +121,6 @@ Some 250 million years ago, a great extinction emptied seas and continents. That
 
 Some of the oldest in the world are in the centre of Rio Grande do Sul, Brazil’s southernmost state. In 1936, Llewellyn Ivor Price, born in Santa Maria, and Theodore White [collected there](#price) the bones of *Staurikosaurus*, the first Brazilian dinosaur described by science. Today the neighbouring area is the [Quarta Colônia Geopark](#geo), with nine municipalities. Fossils turn up in road cuts, ponds and fields, and [help from local people](#agri) counts for a lot. The Buriol family, who grow soya and rice in São João do Polêsine, have a dinosaur that carries their name, *Buriolestes*. In May 2024, the rains that devastated the state uncovered [another skeleton, almost complete](#cheia).
 
-[FOTO buriolestes]
 
 How old are they? Crystals in the Santa Maria rocks give, at most, [233 million years](#langer). Those of Ischigualasto, in Argentina, came out 1.5 million years younger, and Max Langer, of the University of São Paulo, calls that a technical draw. In Tanzania, bones some 243 million years old may belong to a dinosaur or to a cousin: too many pieces are missing to decide. In those days [the continents were joined](/duel-of-ideas/wegener-geologists-continental-drift), and you could have walked from southern Brazil to Africa.
 
@@ -142,7 +141,6 @@ After the asteroid, mammals grew larger, and before long the first relatives [of
 
 The rest takes place in Africa. In 1978, at Laetoli in Tanzania, [Paul Abell](#abell), of Mary Leakey’s team, found a trail of [footprints 3.6 million years old](#laetoli): someone was already walking on two feet. In 1984, near Lake Turkana in Kenya, Kamoya Kimeu saw a small piece of dark bone on a slope of black stones. It was the start of an [almost complete skeleton](#kimeu) of a *Homo erectus* boy, about 1.5 million years old. Kamoya, who was Kamba, had learned to read the land as a boy, looking for water and food for the animals.
 
-[FOTO turkana]
 
 Our species is [about 300,000 years old](#sapiens), if we accept the fossils from Jebel Irhoud in Morocco. Chris Stringer prefers those from Omo Kibish in Ethiopia, about 230,000 years old. There were other human species, such as [*Homo naledi*](/accidental-discoveries/homo-naledi-rising-star), found at the bottom of a crevice in South Africa. From that continent our people walked as far as [Serra da Capivara](/explorers/niede-guidon) and [Lagoa Santa](/explorers/peter-wilhelm-lund), in Brazil.
 

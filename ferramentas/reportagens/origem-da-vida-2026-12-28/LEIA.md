@@ -65,3 +65,6 @@ Página em rascunho e tirar a linha de `CORPOS`. Os arquivos podem ficar.
 - 23 páginas foram abertas, e lidas em resumo automático. As outras 49 foram lidas só no trecho que a busca mostra. A lista está em `fontes.json`, campo `lida`.
 - Não abriram: UFRGS (Brasilodon), Bristol (LUCA), Conicet (esporos), UFSM (dinossauros mais antigos) e uma página do Woods Hole. Os mesmos fatos foram apoiados em outra página ou no trecho; a da UFRGS segue na lista, lida pelo trecho.
 - Pontos do mapa: posição aproximada, sem fonte própria.
+
+## 28/12, 21h45 (conversa principal)
+Fotos vistas uma a uma. Tiradas do texto: a escultura do Buriolestes (obra moderna de outro artista, em exposição) e o esqueleto do menino de Turkana (não mostramos restos humanos). As outras oito estão boas.

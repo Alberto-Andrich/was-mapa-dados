@@ -121,7 +121,6 @@ Há uns 250 milhões de anos, uma grande extinção esvaziou mares e continentes
 
 Alguns dos mais antigos do mundo estão no centro do Rio Grande do Sul. Em 1936, Llewellyn Ivor Price, nascido em Santa Maria, e Theodore White [recolheram ali](#price) os ossos do *Staurikosaurus*, primeiro dinossauro brasileiro descrito pela ciência. Hoje a área vizinha é o [Geoparque Quarta Colônia](#geo), com nove municípios. Os fósseis surgem em barrancos, açudes e lavouras, e [a ajuda dos moradores](#agri) conta muito. Os Buriol, que plantam soja e arroz em São João do Polêsine, têm um dinossauro com o nome da família, o *Buriolestes*. Em maio de 2024, a chuva que arrasou o estado descobriu [outro esqueleto, quase inteiro](#cheia).
 
-[FOTO buriolestes]
 
 Quão antigos? Os cristais das rochas de Santa Maria dão, no máximo, [233 milhões de anos](#langer). As de Ischigualasto, na Argentina, saíram 1,5 milhão de anos mais novas, e Max Langer, da USP, chama isso de empate técnico. Na Tanzânia, ossos de uns 243 milhões podem ser de um dinossauro ou de um primo: faltam pedaços para decidir. Naquele tempo [os continentes estavam juntos](/duel-of-ideas/wegener-geologists-continental-drift), e dava para ir a pé do Rio Grande do Sul à África.
 
@@ -142,7 +141,6 @@ Depois do asteroide, os mamíferos cresceram, e logo aparecem os primeiros paren
 
 O resto se passa na África. Em 1978, em Laetoli, na Tanzânia, [Paul Abell](#abell), da equipe de Mary Leakey, achou um rastro de [pegadas de 3,6 milhões de anos](#laetoli): já se andava sobre dois pés. Em 1984, perto do lago Turkana, no Quênia, Kamoya Kimeu viu um pedacinho de osso escuro numa encosta de pedras pretas. Era o começo de um [esqueleto quase completo](#kimeu) de um menino *Homo erectus*, de uns 1,5 milhão de anos. Kamoya, do povo kamba, tinha aprendido a ler o terreno quando garoto, procurando água e comida para os animais.
 
-[FOTO turkana]
 
 A nossa espécie tem [cerca de 300 mil anos](#sapiens), se valerem os fósseis de Jebel Irhoud, no Marrocos. Chris Stringer prefere os de Omo Kibish, na Etiópia, de uns 230 mil. Outras espécies humanas existiram, como o [*Homo naledi*](/accidental-discoveries/homo-naledi-rising-star), achado no fundo de uma fenda na África do Sul. De lá, nossa gente andou até [a Serra da Capivara](/explorers/niede-guidon) e [Lagoa Santa](/explorers/peter-wilhelm-lund).
 

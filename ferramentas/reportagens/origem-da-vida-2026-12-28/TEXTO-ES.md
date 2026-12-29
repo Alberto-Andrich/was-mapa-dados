@@ -121,7 +121,6 @@ Hace unos 250 millones de años, una gran extinción vació mares y continentes.
 
 Algunos de los más antiguos del mundo están en el centro de Rio Grande do Sul, el estado más austral de Brasil. En 1936, Llewellyn Ivor Price, nacido en Santa Maria, y Theodore White [recogieron allí](#price) los huesos del *Staurikosaurus*, el primer dinosaurio brasileño descrito por la ciencia. Hoy la zona vecina es el [Geoparque Quarta Colônia](#geo), con nueve municipios. Los fósiles asoman en taludes, estanques y campos de cultivo, y [la ayuda de los vecinos](#agri) cuenta mucho. Los Buriol, que siembran soja y arroz en São João do Polêsine, tienen un dinosaurio con el nombre de la familia, el *Buriolestes*. En mayo de 2024, las lluvias que arrasaron el estado descubrieron [otro esqueleto, casi entero](#cheia).
 
-[FOTO buriolestes]
 
 ¿Cuán antiguos son? Los cristales de las rocas de Santa Maria dan, como máximo, [233 millones de años](#langer). Las de Ischigualasto, en Argentina, salieron 1,5 millones de años más jóvenes, y Max Langer, de la Universidad de São Paulo, lo llama empate técnico. En Tanzania, unos huesos de unos 243 millones pueden ser de un dinosaurio o de un primo: faltan piezas para decidir. En aquel tiempo [los continentes estaban juntos](/duel-of-ideas/wegener-geologists-continental-drift), y se podía ir a pie del sur de Brasil a África.
 
@@ -142,7 +141,6 @@ Después del asteroide, los mamíferos crecieron, y pronto aparecen los primeros
 
 El resto ocurre en África. En 1978, en Laetoli, Tanzania, [Paul Abell](#abell), del equipo de Mary Leakey, halló un rastro de [huellas de 3,6 millones de años](#laetoli): ya se andaba sobre dos pies. En 1984, cerca del lago Turkana, en Kenia, Kamoya Kimeu vio un trocito de hueso oscuro en una ladera de piedras negras. Era el comienzo de un [esqueleto casi completo](#kimeu) de un niño *Homo erectus*, de cerca de 1,5 millones de años. Kamoya, del pueblo kamba, había aprendido a leer el terreno de chico, buscando agua y comida para los animales.
 
-[FOTO turkana]
 
 Nuestra especie tiene [unos 300.000 años](#sapiens), si valen los fósiles de Jebel Irhoud, en Marruecos. Chris Stringer prefiere los de Omo Kibish, en Etiopía, de unos 230.000. Existieron otras especies humanas, como el [*Homo naledi*](/accidental-discoveries/homo-naledi-rising-star), hallado en el fondo de una grieta en Sudáfrica. Desde aquel continente, nuestra gente caminó hasta [la Serra da Capivara](/explorers/niede-guidon) y [Lagoa Santa](/explorers/peter-wilhelm-lund), en Brasil.
 

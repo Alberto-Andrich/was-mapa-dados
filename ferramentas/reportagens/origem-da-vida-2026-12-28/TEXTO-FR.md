@@ -121,7 +121,6 @@ Il y a quelque 250 millions d’années, une grande extinction a vidé mers et c
 
 Certains des plus anciens du monde se trouvent au centre du Rio Grande do Sul, l’État le plus méridional du Brésil. En 1936, Llewellyn Ivor Price, né à Santa Maria, et Theodore White [y ont recueilli](#price) les os du *Staurikosaurus*, premier dinosaure brésilien décrit par la science. La région voisine est aujourd’hui le [géoparc Quarta Colônia](#geo), avec neuf communes. Les fossiles affleurent dans les talus, les étangs et les champs, et [l’aide des habitants](#agri) compte beaucoup. Les Buriol, qui cultivent du soja et du riz à São João do Polêsine, ont un dinosaure à leur nom, le *Buriolestes*. En mai 2024, les pluies qui ont ravagé l’État ont mis au jour [un autre squelette, presque entier](#cheia).
 
-[FOTO buriolestes]
 
 De quel âge ? Les cristaux des roches de Santa Maria donnent, au maximum, [233 millions d’années](#langer). Celles d’Ischigualasto, en Argentine, sont ressorties plus jeunes de 1,5 million d’années, et Max Langer, de l’université de São Paulo, parle d’égalité technique. En Tanzanie, des os d’environ 243 millions d’années sont peut-être ceux d’un dinosaure, ou d’un cousin : il manque des morceaux pour trancher. À cette époque [les continents étaient réunis](/duel-of-ideas/wegener-geologists-continental-drift), et l’on pouvait aller à pied du sud du Brésil à l’Afrique.
 
@@ -142,7 +141,6 @@ Après l’astéroïde, les mammifères ont grandi, et bientôt apparaissent les
 
 La suite se passe en Afrique. En 1978, à Laetoli, en Tanzanie, [Paul Abell](#abell), de l’équipe de Mary Leakey, a trouvé une piste [d’empreintes de 3,6 millions d’années](#laetoli) : on marchait déjà sur deux pieds. En 1984, près du lac Turkana, au Kenya, Kamoya Kimeu a vu un petit bout d’os sombre sur une pente de pierres noires. C’était le début d’un [squelette presque complet](#kimeu) de garçon *Homo erectus*, vieux d’environ 1,5 million d’années. Kamoya, du peuple kamba, avait appris à lire le terrain dans son enfance, en cherchant de l’eau et de la nourriture pour les bêtes.
 
-[FOTO turkana]
 
 Notre espèce a [environ 300 000 ans](#sapiens), si l’on retient les fossiles de Jebel Irhoud, au Maroc. Chris Stringer préfère ceux d’Omo Kibish, en Éthiopie, vieux d’environ 230 000 ans. D’autres espèces humaines ont existé, comme [*Homo naledi*](/accidental-discoveries/homo-naledi-rising-star), trouvé au fond d’une faille en Afrique du Sud. De ce continent, les nôtres ont marché jusqu’à [la Serra da Capivara](/explorers/niede-guidon) et à [Lagoa Santa](/explorers/peter-wilhelm-lund), au Brésil.
 
