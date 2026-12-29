@@ -1,0 +1,33 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "resumo": "Nascido em Furnas (MG), Sanner Moraes de Oliveira é canionista profissional formado pela escola francesa, conquistou cânions na região e ajudou a organizar um encontro internacional do esporte no Brasil."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "resumo": "Born in Furnas, Minas Gerais, Sanner Moraes de Oliveira is a professional canyoneer trained by the French school who opened canyons in his region and helped organise an international canyoning meeting in Brazil."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "resumo": "Nacido en Furnas (Minas Gerais), Sanner Moraes de Oliveira es barranquista profesional formado en la escuela francesa, abrió cañones en su región y ayudó a organizar un encuentro internacional del deporte en Brasil."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "resumo": "Né à Furnas (Minas Gerais), Sanner Moraes de Oliveira est canyoniste professionnel formé par l’école française ; il a ouvert des canyons dans sa région et aidé à organiser une rencontre internationale au Brésil."
+   }
+  }
+ ]
+}
