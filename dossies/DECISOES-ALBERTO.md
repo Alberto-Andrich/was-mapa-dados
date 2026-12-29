@@ -968,3 +968,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Filmes: imagem do próprio filme quando livre; a ilustrativa deve ter o estilo da época do filme (preto e branco se for antigo). Preparar os pedidos às emissoras.
 - Trabalhar a noite toda sem parar; o que depender dele vai para o fim da fila com pergunta anotada. Acessos a sites pré-aprovados; se o aplicativo pedir algo, anotar e seguir.
 - Celso Cavallini: publicar o perfil assim que a Conta 2 devolver.
+- 28/12, 23h43: voltam os relatos de blog, por pessoa. O primeiro é um relato em áudio do Silvio Martins (Antártica, 1986), a virar narração em primeira pessoa, para a página de autor dele. Também os dois relatos do Alberto (barraca que congelou no Salar de Uyuni; fotografia do Aconcágua a 7.000 m). Lugar provável no menu: Histórias, Séries. Ele pediu opinião.
