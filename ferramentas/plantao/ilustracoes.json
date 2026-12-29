@@ -1,45 +1,15 @@
 {
- "bece170f3a": {
-  "termo": "File:Bringing hidden stars to light (potm2612a).jpg",
+ "9dbf9ecb5c": {
+  "termo": "File:Holuhraun Natural Color OLI Landsat 8.jpg",
   "candidatas": [
    {
-    "titulo": "File:Bringing hidden stars to light (potm2612a).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Bringing_hidden_stars_to_light_(potm2612a).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
-    "w": 2016,
-    "h": 1323
-   }
-  ],
-  "recusadas": []
- },
- "f228ba2f64": {
-  "termo": "File:Sentinel-2 liftoff (18487016324).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Sentinel-2 liftoff (18487016324).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sentinel-2_liftoff_(18487016324).jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "ESA_events",
-    "w": 2336,
-    "h": 3500
-   }
-  ],
-  "recusadas": []
- },
- "1a69f42bad": {
-  "termo": "File:Jugal Himal Nepal.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Jugal Himal Nepal.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Jugal_Himal_Nepal.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Suman greenheart",
-    "w": 4032,
-    "h": 3024
+    "titulo": "File:Holuhraun Natural Color OLI Landsat 8.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Holuhraun_Natural_Color_OLI_Landsat_8.jpg/1920px-Holuhraun_Natural_Color_OLI_Landsat_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Holuhraun_Natural_Color_OLI_Landsat_8.jpg",
+    "lic": "Public domain",
+    "autor": "Operational Land Imager",
+    "w": 4800,
+    "h": 3600
    }
   ],
   "recusadas": []
@@ -59,6 +29,21 @@
   ],
   "recusadas": []
  },
+ "bece170f3a": {
+  "termo": "File:Bringing hidden stars to light (potm2612a).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Bringing hidden stars to light (potm2612a).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bringing_hidden_stars_to_light_(potm2612a).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+    "w": 2016,
+    "h": 1323
+   }
+  ],
+  "recusadas": []
+ },
  "dcf6298e6f": {
   "termo": "File:Picrorhiza kurroa kz01.jpg",
   "candidatas": [
@@ -70,6 +55,21 @@
     "autor": "Krzysztof Ziarnek, Kenraiz",
     "w": 3788,
     "h": 5304
+   }
+  ],
+  "recusadas": []
+ },
+ "f228ba2f64": {
+  "termo": "File:Sentinel-2 liftoff (18487016324).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Sentinel-2 liftoff (18487016324).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sentinel-2_liftoff_(18487016324).jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "ESA_events",
+    "w": 2336,
+    "h": 3500
    }
   ],
   "recusadas": []
@@ -100,6 +100,21 @@
     "autor": "Демин Алексей Барнаул",
     "w": 2272,
     "h": 1704
+   }
+  ],
+  "recusadas": []
+ },
+ "1a69f42bad": {
+  "termo": "File:Jugal Himal Nepal.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Jugal Himal Nepal.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Jugal_Himal_Nepal.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Suman greenheart",
+    "w": 4032,
+    "h": 3024
    }
   ],
   "recusadas": []

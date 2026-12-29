@@ -42,7 +42,34 @@
      ],
      "alt": "Bord de la calotte du Vatnajökull et champ de lave d’Holuhraun, Islande"
     }
-   }
+   },
+   "img": "9dbf9ecb5c",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Holuhraun_Natural_Color_OLI_Landsat_8.jpg/1920px-Holuhraun_Natural_Color_OLI_Landsat_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Operational Land Imager, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "9dbf9ecb5c-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg/1920px-Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA Johnson Space Center / ROBERT MARKOWITZ NASA-JSC, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Artemis II Crew geology training in Iceland - jsc2024e055198.jpg"
+    },
+    {
+     "img": "9dbf9ecb5c-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg/1920px-B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "peterhartree, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Bárðarbunga Volcano, September 4 2014 - 15145848192.jpg"
+    },
+    {
+     "img": "9dbf9ecb5c-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg/1920px-Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Rémih, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Dyngjujökull @ Kverkjökull 01.jpg"
+    }
+   ]
   },
   {
    "id": "ha-2026-12-29-1836",
