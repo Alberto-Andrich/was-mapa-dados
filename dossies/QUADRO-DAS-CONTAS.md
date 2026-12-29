@@ -13,6 +13,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
+| Segurança para a abertura, 8 possíveis erros, vivos e mortos (PROMPT-9) | 2 G | 29/12 14h12 | `ferramentas/conta2-c/passada-final/` |
 | Encontros: ligações de volta nos perfis e guias | 1 | 27/12 21h40 | `ferramentas/series/encontros/aprovados/` |
 | Perfis de João Allievi e Vicente Albanez: PRONTOS, 28/12 16h30 | 1 | 28/12 16h | `/home/claude/w80/perfis-novos/`, depois `ferramentas/perfis-novos/` |
 
