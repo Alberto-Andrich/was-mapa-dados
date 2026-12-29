@@ -996,3 +996,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 10h34: Grandes exploradores: faltam as fotos de Elizabeth Gould e Gertrude Caton-Thompson; a de Maria Reiche mostra uma estátua: se for dela, pode ficar.
 - 29/12, 10h39: Silvio Martins já deu o sim (conversa com o Alberto em 28/12): pode usar o rosto dele e ilustrar o relato da melhor forma.
 - 29/12, 11h: fotos: Elizabeth Gould ganhou retrato livre (óleo de autor desconhecido) no índice dos Grandes exploradores e em Heróis Invisíveis. Gertrude Caton-Thompson: não há retrato livre; o cartão segue com o Grande Zimbábue. Maria Reiche: a estátua é dela (fonte em Vista Alegre).
+- 29/12, 11h41: REGRA "REORGANIZAR O FLUXO": quando ele disser isso, juntar tudo o que ainda não foi resolvido, tirar o que já foi, pôr os itens novos e mostrar na tela, em ordem, para ele responder. Levar para todos os prompts.
+- 29/12, 11h41: prioridade: terminar o relato do Silvio (desenhos e página); depois o relato do Aconcágua, com as perguntas que faltam e os desenhos.
+- 29/12, 11h41: Aconcágua: ele respondeu às perguntas 1 e 2 e a parte da 3. O texto dele está no pacote particular, até ele aprovar o relato.
