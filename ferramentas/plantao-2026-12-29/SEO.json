@@ -1,0 +1,46 @@
+{
+ "/world/news-highlights": {
+  "pt": {
+   "h1": "Destaques do Plantão",
+   "titulo": "Destaques do Plantão WAS: aventura, ciência e história",
+   "descricao": "Todos os destaques do Plantão WAS: expedições, descobertas, arqueologia e história natural, com fotos, fontes e textos revisados."
+  },
+  "en": {
+   "h1": "Newswire Features",
+   "titulo": "WAS Newswire Features: adventure, science and history",
+   "descricao": "All the features from the WAS Newswire: expeditions, discoveries, archaeology and natural history, with photos, sources and reviewed texts."
+  },
+  "es": {
+   "h1": "Destacados del Plantão",
+   "titulo": "Destacados del Plantão WAS: aventura, ciencia e historia",
+   "descricao": "Todos los destacados del Plantão WAS: expediciones, descubrimientos, arqueología e historia natural, con fotos, fuentes y textos revisados."
+  },
+  "fr": {
+   "h1": "À la une du Fil WAS",
+   "titulo": "À la une du Fil WAS : aventure, science et histoire",
+   "descricao": "Tous les articles à la une du Fil WAS : expéditions, découvertes, archéologie et histoire naturelle, avec photos, sources et textes relus."
+  }
+ },
+ "/world/news-archive": {
+  "pt": {
+   "h1": "Notícias anteriores",
+   "titulo": "Notícias anteriores do Plantão WAS: busca por tema e data",
+   "descricao": "Procure nas notícias do Plantão WAS por tema, período ou palavra: exploração, oceanos, espaço, ciência, história e aventura, com link da fonte."
+  },
+  "en": {
+   "h1": "Earlier news",
+   "titulo": "Earlier news from the WAS Newswire: search by topic",
+   "descricao": "Search the WAS Newswire by topic, period or word: exploration, oceans, space, science, history and adventure, each story with a link to its source."
+  },
+  "es": {
+   "h1": "Noticias anteriores",
+   "titulo": "Noticias anteriores del Plantão WAS: por tema y fecha",
+   "descricao": "Busque en las noticias del Plantão WAS por tema, período o palabra: exploración, océanos, espacio, ciencia, historia y aventura, con su fuente."
+  },
+  "fr": {
+   "h1": "Nouvelles précédentes",
+   "titulo": "Nouvelles précédentes du Fil WAS : par thème et date",
+   "descricao": "Cherchez dans les nouvelles du Fil WAS par thème, période ou mot : exploration, océans, espace, science, histoire et aventure, avec la source."
+  }
+ }
+}
