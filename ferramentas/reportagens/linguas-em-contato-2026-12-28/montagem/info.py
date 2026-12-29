@@ -1,0 +1,89 @@
+"""Os 3 infográficos da reportagem "Línguas em contato", desenhados aqui (SVG e HTML próprios). Cores e tamanhos em base.css (.wnel-i). Costa: terra.json (Natural Earth, domínio público), feito por costa.py."""
+import json,os
+from html import escape as E
+L=['pt','en','es','fr']
+def q(*a): return dict(zip(L,a))
+FUNDO='#0b1020'
+def cena(x): return f'<svg viewBox="0 0 160 100" aria-hidden="true" focusable="false"><rect width="160" height="100" fill="{FUNDO}"/>{x}</svg>'
+def moldura(i,k,t,s,corpo,nota,fontes,rf):
+    fs='; '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n,quote=False)}</a>' for n,u in fontes)
+    return f'<figure class="wnel-i" id="wnel-{i}" role="group" aria-labelledby="wnel-{i}-t"><p class="wnel-ik">{E(k)}</p><h3 id="wnel-{i}-t">{E(t,quote=False)}</h3><p class="wnel-is">{E(s,quote=False)}</p>{corpo}<p class="wnel-in">{E(nota,quote=False)}</p><div class="wnel-ir"><details><summary>{rf}</summary>{fs}.</details><strong>World Adventure Society</strong></div></figure>'
+K=q('Infográfico','Infographic','Infografía','Infographie'); RF=q('Fontes','Sources','Fuentes','Sources')
+
+# ---- 1. o caminho da palavra chá ----
+TE=json.load(open(os.path.dirname(os.path.abspath(__file__))+'/terra.json'))
+def P(x,y): return round((x+22)*1000/168),round((66-y)*1000/168*1.15)
+AM,AZ='#ffb347','#7fc4ff'
+CHINA=(108,31)
+# número, lon, lat do ponto, deslocamento do número, rota
+PT=[(1,54,34,0,0,'c'),(2,38,56,0,0,'c'),(3,77,26,0,0,'c'),(4,39,-5,0,0,'c'),(5,113.5,22.2,-34,44,'m'),(6,-9,38.7,0,0,'m'),(7,118,24.5,52,-10,'m'),(8,5,52,0,-6,'m'),(9,108,-7,0,0,'m')]
+def curva(pts,c,t=''):
+    p=[P(*a) for a in pts]; d=f'M{p[0][0]} {p[0][1]}'
+    for i in range(1,len(p)-1):
+        mx,my=((p[i][0]+p[i+1][0])/2,(p[i][1]+p[i+1][1])/2) if i<len(p)-2 else p[i+1]
+        d+=f'Q{p[i][0]} {p[i][1]} {mx:.0f} {my:.0f}'
+    if len(p)==2: d+=f'L{p[1][0]} {p[1][1]}'
+    return f'<path d="{d}" fill="none" stroke="{c}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"{t}/>'
+def mapacha(alt):
+    tr=' stroke-dasharray="1 15"'
+    x=curva([CHINA,(92,41),(72,41),(54,34)],AM)+curva([(82,41),(66,43),(54,55),(38,56)],AM)+curva([(82,41),(73,38),(77,26)],AM)+curva([(54,34),(50,20),(48,6),(39,-5)],AM)
+    vol=[(112,14),(106,2),(98,3),(84,3),(66,-4),(50,-9),(43,-14)]
+    x+=curva([(113.5,22.2)]+vol,AZ,tr)+curva([(-15,-14),(-21,6),(-18,28),(-11,34),(-9,38.7)],AZ,tr)+curva([(118,24.5),(116,15),(112,5),(108,-7)],AZ,tr)+curva([(-12,-14),(-18,8),(-15,30),(-12,44),(-3,49.5),(5,52)],AZ,tr)
+    cx,cy=P(*CHINA); x+=f'<circle cx="{cx}" cy="{cy}" r="13" fill="{AM}"/>'
+    for n,lo,la,dx,dy,r in PT:
+        a,b=P(lo,la); c=AM if r=='c' else AZ
+        if dx or abs(dy)>10: x+=f'<path d="M{a} {b}L{a+dx} {b+dy}" stroke="{c}" stroke-width="4"/><circle cx="{a}" cy="{b}" r="8" fill="{c}"/>'
+        x+=f'<circle cx="{a+dx}" cy="{b+dy}" r="25" fill="{c}" stroke="{FUNDO}" stroke-width="3"/><text x="{a+dx}" y="{b+dy}" dy=".35em" text-anchor="middle">{n}</text>'
+    return f'<svg class="wnel-ch" viewBox="0 0 1000 {TE["h"]}" role="img" aria-label="{E(alt)}"><rect width="1000" height="{TE["h"]}" fill="#3b4557"/><path d="{TE["mar"]}" fill="#101a2e" stroke="#101a2e" stroke-width="1.6" fill-rule="evenodd"/>{x}</svg>'
+TERRA=[(1,q('Pérsia','Persia','Persia','Perse'),'chay'),(2,q('Rússia','Russia','Rusia','Russie'),'chay'),(3,q('Hindi, na Índia','Hindi, in India','Hindi, en la India','Hindi, en Inde'),'chay'),(4,q('Suaíli, na África','Swahili, in Africa','Suajili, en África','Swahili, en Afrique'),'chai')]
+MAR=[(5,q('Macau, onde se fala cantonês','Macau, where people speak Cantonese','Macao, donde se habla cantonés','Macao, où l’on parle cantonais'),'cha'),(6,q('Lisboa, vindo de Macau','Lisbon, by way of Macau','Lisboa, desde Macao','Lisbonne, depuis Macao'),'chá'),(7,q('Amoy, onde se fala min nan','Amoy, where people speak Min Nan','Amoy, donde se habla min nan','Amoy, où l’on parle min nan'),'te'),(8,q('Holanda, vindo de Amoy','Holland, by way of Amoy','Holanda, desde Amoy','Hollande, depuis Amoy'),'thee'),(9,q('Java, com os holandeses','Java, with the Dutch','Java, con los holandeses','Java, avec les Hollandais'),'teh')]
+def cha(l,fo):
+    li=lambda z:''.join(f'<li><b>{n}</b><span>{E(a[l],quote=False)}</span><em>{w}</em></li>' for n,a,w in z)
+    x=mapacha(q('Mapa da Ásia, da África e da Europa com o caminho da palavra chá. As paradas estão na lista abaixo.','Map of Asia, Africa and Europe showing the path of the word for tea. The stops are listed below.','Mapa de Asia, África y Europa con el camino de la palabra té. Las paradas están en la lista de abajo.','Carte de l’Asie, de l’Afrique et de l’Europe avec le chemin du mot thé. Les étapes sont dans la liste ci-dessous.')[l])
+    x+=f'<div class="wnel-ro"><div><h4>{E(q("Por terra: a família do cha","By land: the cha family","Por tierra: la familia de cha","Par la terre : la famille de cha")[l])}</h4><ol>{li(TERRA)}</ol></div><div class="m"><h4>{E(q("Por mar: de dois portos, duas palavras","By sea: two ports, two words","Por mar: dos puertos, dos palabras","Par la mer : deux ports, deux mots")[l])}</h4><ol>{li(MAR)}</ol></div></div>'
+    return moldura('cha',K[l],q('O caminho da palavra chá','The path of the word tea','El camino de la palabra té','Le chemin du mot thé')[l],q('Em laranja, o que foi por terra, pela Ásia. Em azul pontilhado, o que foi de navio.','In orange, what went overland across Asia. In dotted blue, what went by ship.','En naranja, lo que fue por tierra, por Asia. En azul punteado, lo que fue en barco.','En orange, ce qui est passé par la terre, à travers l’Asie. En pointillé bleu, ce qui est parti en bateau.')[l],x,
+      q('Linhas esquemáticas, não rotas exatas. Do holandês *thee* vêm o *tea* inglês, o *thé* francês e o *té* espanhol. As palavras estão em letra latina. Costa: Natural Earth.','Schematic lines, not exact routes. English tea, French thé and Spanish té come through Dutch thee. Words are given in Latin letters. Coastline: Natural Earth.','Líneas esquemáticas, no rutas exactas. Del holandés thee vienen el tea inglés, el thé francés y el té español. Las palabras van en letra latina. Costa: Natural Earth.','Lignes schématiques, pas des routes exactes. Du néerlandais thee viennent le tea anglais, le thé français et le té espagnol. Les mots sont en lettres latines. Côtes : Natural Earth.')[l].replace('*',''),[fo[i] for i in('wals','quartz')],RF[l])
+
+# ---- 2. seis pessoas, cinco línguas ----
+CL=dict(en='#ff9d8a',fr='#ffd166',hi='#8fe3b0',sh='#8ecbff',sa='#d9b3ff')
+def gente(a,b):
+    """uma pessoa e as línguas que ela ouve e fala: um balão de cada lado"""
+    bal=lambda x,c,p:f'<path d="M{x} 12h46a7 7 0 0 1 7 7v20a7 7 0 0 1 -7 7h-{20 if p else 34}l-8 10v-10h-{18 if p else 4}a7 7 0 0 1 -7 -7v-20a7 7 0 0 1 7 -7z" fill="{c}"/><path d="M{x+6} 24h34M{x+6} 34h22" stroke="{FUNDO}" stroke-width="3" stroke-linecap="round"/>'
+    cor='#e8ecf4'
+    return cena(f'<circle cx="80" cy="66" r="13" fill="{cor}"/><path d="M52 100c2 -14 14 -18 28 -18s26 4 28 18z" fill="{cor}"/>'+(bal(12,a,0) if a else '')+(bal(100,b,1) if b else ''))
+CAD=[(None,'en',q('Lewis ou Clark','Lewis or Clark','Lewis o Clark','Lewis ou Clark'),q('Capitães. Só falam inglês.','Captains. They speak only English.','Capitanes. Solo hablan inglés.','Capitaines. Ils ne parlent qu’anglais.')),
+('en','fr','Labiche',q('Soldado. Às vezes, Drouillard faz esse papel.','Private. Sometimes Drouillard takes this part.','Soldado. A veces lo hace Drouillard.','Soldat. Parfois, c’est Drouillard.')),
+('fr','hi','Charbonneau',q('Comerciante, marido de Sacagawea.','Trader, Sacagawea’s husband.','Comerciante, marido de Sacagawea.','Marchand, mari de Sacagawea.')),
+('hi','sh','Sacagawea',q('A mais jovem do grupo, com o filho nas costas.','The youngest of the group, with her baby on her back.','La más joven del grupo, con su hijo a la espalda.','La plus jeune du groupe, son bébé sur le dos.')),
+('sh','sa',q('O guia shoshone','The Shoshone guide','El guía shoshone','Le guide shoshone'),q('Mostra o caminho nas montanhas.','He shows the way through the mountains.','Muestra el camino en las montañas.','Il montre le chemin dans les montagnes.')),
+('sa',None,q('Os salish','The Salish','Los salish','Les Salish'),q('Ouvem, pensam e respondem. Tudo volta pelo mesmo caminho.','They listen, think and answer. It all goes back the same way.','Escuchan, piensan y responden. Todo vuelve por el mismo camino.','Ils écoutent, réfléchissent et répondent. Tout repart par le même chemin.'))]
+LI=[('en',q('inglês','English','inglés','anglais')),('fr',q('francês','French','francés','français')),('hi',q('hidatsa','Hidatsa','hidatsa','hidatsa')),('sh',q('shoshone','Shoshone','shoshone','shoshone')),('sa',q('salish','Salish','salish','salish'))]
+def cadeia(l,fo):
+    v=lambda t:E(t[l] if isinstance(t,dict) else t,quote=False)
+    x='<ol class="wnel-ct">'+''.join(f'<li>{gente(CL.get(a),CL.get(b))}<b>{v(n)}</b><span>{v(t)}</span></li>' for a,b,n,t in CAD)+'</ol><ul class="wnel-li">'+''.join(f'<li style="background:{CL[k]}">{v(t)}</li>' for k,t in LI)+'</ul>'
+    return moldura('cadeia',K[l],q('Seis pessoas, cinco línguas, uma pergunta','Six people, five languages, one question','Seis personas, cinco lenguas, una pregunta','Six personnes, cinq langues, une question')[l],q('A tradução nas montanhas, em 1805. Cada pessoa ouve na cor de um balão e fala na cor do outro.','Translation in the mountains, 1805. Each person hears in the colour of one bubble and speaks in the colour of the other.','La traducción en las montañas, en 1805. Cada persona oye en el color de un globo y habla en el color del otro.','La traduction dans les montagnes, en 1805. Chacun entend dans la couleur d’une bulle et parle dans celle de l’autre.')[l],x,
+      q('Com os shoshone bastavam quatro línguas. Uma conversa simples podia levar horas.','With the Shoshone, four languages were enough. A simple conversation could take hours.','Con los shoshone bastaban cuatro lenguas. Una conversación sencilla podía llevar horas.','Avec les Shoshones, quatre langues suffisaient. Une conversation simple pouvait prendre des heures.')[l],[fo['npschain']],RF[l])
+
+# ---- 3. como nasce um crioulo ----
+CO=['#ff9d8a','#ffd166','#8fe3b0','#8ecbff','#d9b3ff']
+def pt(x,y,r,c): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
+def pes(x,y,c,e=1): return f'<circle cx="{x}" cy="{y}" r="{7*e}" fill="{c}"/><path d="M{x-12*e} {y+24*e}c0 {-11*e} {5*e} {-15*e} {12*e} {-15*e}s{12*e} {4*e} {12*e} {15*e}z" fill="{c}"/>'
+G1=cena('<path d="M4 74h152" stroke="#33507c" stroke-width="3"/>'+''.join(pes(x,40,c) for x,c in((24,CO[0]),(52,CO[1]),(80,CO[2]),(108,CO[3]),(136,CO[4]))))
+G2=cena(''.join(f'<path d="M{a} {b}L{c} {d}" stroke="#56607a" stroke-width="3"/>' for a,b,c,d in((30,28,80,50),(130,28,80,50),(30,74,80,50),(130,74,80,50),(30,28,30,74),(130,28,130,74)))+pt(30,28,13,CO[0])+pt(130,28,13,CO[1])+pt(30,74,13,CO[2])+pt(130,74,13,CO[3])+pt(80,50,18,'#e8ecf4')+pt(74,46,5,CO[0])+pt(86,46,5,CO[1])+pt(74,56,5,CO[2])+pt(86,56,5,CO[3]))
+G3=cena(pes(54,34,'#e8ecf4',1.5)+pes(100,50,CO[2],.95)+'<path d="M116 16h30a5 5 0 0 1 5 5v14a5 5 0 0 1 -5 5h-18l-7 8v-8h-5a5 5 0 0 1 -5 -5v-14a5 5 0 0 1 5 -5z" fill="'+CO[1]+'"/>')
+T1=cena(pes(44,46,CO[2],1.05)+pes(80,40,CO[2],1.2)+pes(116,46,CO[2],1.05))
+T2=cena(''.join(f'<rect x="{x}" y="{100-h-14}" width="20" height="{h}" rx="2" fill="{CO[0]}"/>' for x,h in((26,14),(52,26),(78,42),(104,58)))+'<path d="M20 86h122" stroke="#e8ecf4" stroke-width="3"/>')
+T3=cena(''.join(f'<path d="M80 92C80 70 {x} 66 {x} {y}" fill="none" stroke="{c}" stroke-width="7" stroke-linecap="round"/>' for x,y,c in((36,26,CO[4]),(66,16,CO[4]),(96,16,CO[4]),(124,26,CO[4])))+'<path d="M80 96V64" stroke="#e8ecf4" stroke-width="9" stroke-linecap="round"/>')
+T4=cena(''.join(f'<path d="M8 {20+i*13}C50 {20+i*13} 60 {38+i*5} 80 {38+i*5}S120 {38+i*5} 152 {38+i*5}" fill="none" stroke="{c}" stroke-width="6"/>' for i,c in enumerate(CO)))
+PASSOS=[(G1,q('Gente de muitas línguas','People with many languages','Gente de muchas lenguas','Des gens de langues diverses'),q('Tiradas de casa e postas a trabalhar juntas, as pessoas não têm uma língua em comum.','Taken from home and made to work together, people have no language in common.','Sacadas de su casa y puestas a trabajar juntas, las personas no tienen una lengua en común.','Arrachés à leur maison et mis au travail ensemble, ils n’ont pas de langue commune.')),
+(G2,q('A mistura','The mixing','La mezcla','Le mélange'),q('As palavras vêm mais da língua de quem manda. Sons e jeitos de dizer vêm também das outras.','Words come mostly from the language of those in power. Sounds and turns of phrase come from the others too.','Las palabras vienen más de la lengua de quien manda. Sonidos y giros vienen también de las otras.','Les mots viennent surtout de la langue de ceux qui commandent. Les sons et les tournures viennent aussi des autres.')),
+(G3,q('Uma língua de casa','A home language','Una lengua de casa','Une langue de la maison'),q('Crianças crescem com ela. Serve para tudo: brigar, rezar, contar piada, fazer lei.','Children grow up with it. It does everything: quarrel, pray, joke, make laws.','Los niños crecen con ella. Sirve para todo: pelear, rezar, contar chistes, hacer leyes.','Des enfants grandissent avec elle. Elle sert à tout : se disputer, prier, plaisanter, faire des lois.'))]
+IDEIAS=[(T1,q('As crianças a criaram','Children created it','La crearon los niños','Les enfants l’ont créée'),q('Ouvindo uma fala pobre em casa, elas a completaram com uma gramática que já nasce com a gente.','Hearing a thin kind of speech, they filled it out with a grammar we are born with.','Oyendo un habla pobre, la completaron con una gramática que nace con nosotros.','Entendant un parler pauvre, ils l’ont complété avec une grammaire innée.'),q('Derek Bickerton, 1981. Hoje pouca gente a aceita inteira.','Derek Bickerton, 1981. Few accept it whole today.','Derek Bickerton, 1981. Hoy pocos la aceptan entera.','Derek Bickerton, 1981. Peu l’acceptent entière aujourd’hui.')),
+(T2,q('Cresceu de um pidgin','It grew from a pidgin','Creció de un pidgin','Elle vient d’un pidgin'),q('Adultos fizeram uma fala simples, que depois ganhou corpo. Isso faria dos crioulos um tipo próprio.','Adults made a simple speech that later filled out. That would make creoles a type of their own.','Los adultos hicieron un habla simple que luego creció. Eso haría de los criollos un tipo propio.','Des adultes ont fait un parler simple, qui s’est étoffé. Les créoles seraient alors un type à part.'),q('John McWhorter, Peter Bakker.','John McWhorter, Peter Bakker.','John McWhorter, Peter Bakker.','John McWhorter, Peter Bakker.')),
+(T3,q('Mudou como toda língua','It changed as all languages do','Cambió como toda lengua','Elle a changé comme les autres'),q('Foi se afastando aos poucos da língua europeia, sob o peso das africanas. Não seria um caso à parte.','It drifted away from the European language little by little, under the weight of the African ones. It would not be a special case.','Se fue alejando poco a poco de la lengua europea, bajo el peso de las africanas. No sería un caso aparte.','Elle s’est éloignée peu à peu de la langue européenne, sous le poids des langues africaines. Ce ne serait pas un cas à part.'),q('Salikoko Mufwene, Michel DeGraff.','Salikoko Mufwene, Michel DeGraff.','Salikoko Mufwene, Michel DeGraff.','Salikoko Mufwene, Michel DeGraff.')),
+(T4,q('Adultos vestiram a própria língua','Adults dressed up their own language','Los adultos vistieron su propia lengua','Des adultes ont habillé leur langue'),q('Mantiveram a gramática de casa e trocaram as palavras pelas do senhor.','They kept the grammar from home and swapped in the master’s words.','Mantuvieron la gramática de casa y cambiaron las palabras por las del amo.','Ils ont gardé la grammaire de chez eux et pris les mots du maître.'),q('A ideia da relexificação, defendida por John Lumsden.','The idea of relexification, argued by John Lumsden.','La idea de la relexificación, defendida por John Lumsden.','L’idée de relexification, défendue par John Lumsden.'))]
+def crioulo(l,fo):
+    e=lambda t:E(t[l],quote=False)
+    x='<ol class="wnel-tp">'+''.join(f'<li>{c}<b>{e(a)}</b><span>{e(b)}</span></li>' for c,a,b in PASSOS)+f'</ol><h4>{e(q("Como se passa de um quadro ao outro? Quatro ideias em debate","How do you get from one picture to the next? Four ideas in debate","¿Cómo se pasa de un cuadro al otro? Cuatro ideas en debate","Comment passe-t-on d’une image à l’autre ? Quatre idées en débat"))}</h4><ul class="wnel-cc">'+''.join(f'<li>{c}<b>{e(a)}</b><span>{e(b)}</span><em>{e(d)}</em></li>' for c,a,b,d in IDEIAS)+'</ul>'
+    return moldura('crioulo',K[l],q('Como nasce um crioulo','How a creole is born','Cómo nace una lengua criolla','Comment naît un créole')[l],q('Três momentos em que quase todos concordam, e a parte em que discordam.','Three moments nearly everyone agrees on, and the part where they disagree.','Tres momentos en los que casi todos coinciden, y la parte en la que discrepan.','Trois moments sur lesquels presque tous s’accordent, et la partie où ils divergent.')[l],x,
+      q('Resumo nosso, muito curto, de obras longas. Muitos linguistas juntam mais de uma ideia, e um crioulo pode ter nascido de um jeito e outro, de outro.','Our own, very short summary of long works. Many linguists combine more than one idea, and one creole may have been born one way and another differently.','Resumen nuestro, muy corto, de obras largas. Muchos lingüistas juntan más de una idea, y un criollo puede haber nacido de un modo y otro, de otro.','Résumé très court, fait par nous, d’ouvrages longs. Beaucoup de linguistes combinent plusieurs idées, et un créole a pu naître d’une façon et un autre, d’une autre.')[l],[fo[i] for i in('mcw','mufwene','core','muse')],RF[l])

@@ -1,0 +1,66 @@
+# Fotos da reportagem (28/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Todas livres; a página de cada arquivo foi lida em 28/12/2026. Só os nomes, para a fila: montagem/lista-leves.txt
+
+[capa]
+arquivo: Lewis and Clark Reach Shoshone Camp Led by Sacajawea.jpg
+página: https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea.jpg
+crédito: Charles Marion Russell, 1918 / Wikimedia Commons, domínio público
+original: 4000 x 2451
+chave: Lewis_and_Clark_Reach_Shoshone_Camp_Led_by_Sacajawea-f96a779
+já no repositório: 1600, 800
+
+[malinche]
+arquivo: Malinche Tlaxcala.jpg
+página: https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.jpg
+crédito: autor desconhecido / Wikimedia Commons, domínio público
+original: 2741 x 2225
+chave: Malinche_Tlaxcala-85cec1ae
+já no repositório: 1600
+
+[tupaia]
+arquivo: A Maori man and Joseph Banks exchanging a crayfish for a piece of cloth, c. 1769.jpg
+página: https://commons.wikimedia.org/wiki/File:A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_piece_of_cloth,_c._1769.jpg
+crédito: Tupaia, c. 1769 / Wikimedia Commons, domínio público
+original: 1600 x 1075
+chave: A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_pie-791a04b8
+já no repositório: 1600, 800
+
+[columbia]
+arquivo: Lewis and clark-expedition.jpg
+página: https://commons.wikimedia.org/wiki/File:Lewis_and_clark-expedition.jpg
+crédito: Charles Marion Russell, 1905 / Wikimedia Commons, domínio público
+original: 3000 x 2346
+chave: Lewis_and_clark-expedition-dc66a67a
+já no repositório: não, gerar
+
+[barcelos]
+arquivo: Vila de Barcelos, Rio Negro.jpg
+página: https://commons.wikimedia.org/wiki/File:Vila_de_Barcelos,_Rio_Negro.jpg
+crédito: expedição de Alexandre Rodrigues Ferreira / Wikimedia Commons, domínio público
+original: 3340 x 826
+chave: Vila_de_Barcelos__Rio_Negro-ea3a014b
+já no repositório: 1600, 800
+
+[silbo]
+arquivo: Demostración de silbo gomero, La Gomera, España, 2012-12-14, DD 01.jpg
+página: https://commons.wikimedia.org/wiki/File:Demostraci%C3%B3n_de_silbo_gomero,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_01.jpg
+crédito: Diego Delso / Wikimedia Commons, CC BY-SA 3.0
+original: 2451 x 4017
+chave: Demostraci_n_de_silbo_gomero__La_Gomera__Espa_a__2012-12-14_-100fd0e1
+já no repositório: não, gerar
+
+[eliot]
+arquivo: Houghton AC6 Eℓ452 663m - John Eliot, 1663, title.jpg
+página: https://commons.wikimedia.org/wiki/File:Houghton_AC6_E%E2%84%93452_663m_-_John_Eliot,_1663,_title.jpg
+crédito: John Eliot, 1663, Houghton Library, Harvard / Wikimedia Commons, domínio público
+original: 2397 x 3161
+chave: Houghton_AC6_E_452_663m_-_John_Eliot__1663__title-3a5d49e6
+já no repositório: não, gerar
+
+[crowther]
+arquivo: Bishop Samuel Ajayi Crowther.png
+página: https://commons.wikimedia.org/wiki/File:Bishop_Samuel_Ajayi_Crowther.png
+crédito: autor desconhecido / Wikimedia Commons, domínio público
+original: 1335 x 1704
+chave: Bishop_Samuel_Ajayi_Crowther-b743a559
+já no repositório: 1600, 800

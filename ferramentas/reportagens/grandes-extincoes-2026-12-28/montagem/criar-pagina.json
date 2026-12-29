@@ -1,0 +1,54 @@
+{
+ "leia": "Página fixa em /world/, como \"Onde é o fim do mundo?\". Guia: ../LEIA.md. H1: conferir o id do elemento na cópia.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "As grandes extinções, e a sexta",
+  "slug": "the-great-extinctions",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "6b315ecd7763a844f1d0e099",
+  "draft": true,
+  "seo": {
+   "title": "As grandes extinções, e a sexta | WAS",
+   "description": "As cinco grandes extinções, quem foi ler essa história nas pedras e o que se sabe da perda de hoje, com as espécies que voltaram. Com mapa e infográficos."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "h1": {
+  "pt": "As grandes extinções, e a sexta",
+  "en": "The great extinctions, and the sixth",
+  "es": "Las grandes extinciones, y la sexta",
+  "fr": "Les grandes extinctions, et la sixième"
+ },
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Plato_Putorana_01-ec4b1db3-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/grandes-extincoes/grandes-extincoes-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/grandes-extincoes/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"As grandes extinções\" (2026-12-28). Guia: ferramentas/reportagens/grandes-extincoes-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/grandes-extincoes/grandes-extincoes-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "The great extinctions, and the sixth",
+   "seo": {
+    "title": "The great extinctions, and the sixth | WAS",
+    "description": "The five great extinctions, the people who read them in the rocks, what is known about today’s losses, and the species that came back. Map and infographics."
+   }
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "Las grandes extinciones, y la sexta",
+   "seo": {
+    "title": "Las grandes extinciones, y la sexta | WAS",
+    "description": "Las cinco grandes extinciones, quién las leyó en las piedras, qué se sabe de la pérdida de hoy y las especies que volvieron. Con mapa e infografías."
+   }
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "Les grandes extinctions, et la sixième",
+   "seo": {
+    "title": "Les grandes extinctions, et la sixième | WAS",
+    "description": "Les cinq grandes extinctions, ceux qui les ont lues dans les pierres, ce que l’on sait des pertes d’aujourd’hui et les espèces revenues. Avec carte."
+   }
+  }
+ }
+}

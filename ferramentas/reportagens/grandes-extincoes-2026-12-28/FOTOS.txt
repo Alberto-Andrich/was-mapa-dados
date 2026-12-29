@@ -1,0 +1,66 @@
+# Fotos da reportagem (28/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Autor, licença e tamanho lidos na página de cada arquivo, pelo trecho que a busca mostra (28/12/2026): o Commons não abriu daqui. As de Gubbio, de Chicxulub e do dodô já estão no site. Só os nomes, para a fila: montagem/lista-leves.txt
+
+[capa]
+arquivo: Plato Putorana 01.jpg
+página: https://commons.wikimedia.org/wiki/File:Plato_Putorana_01.jpg
+crédito: jxandreani / Wikimedia Commons, CC BY 2.0
+original: 2791 x 1676
+chave: Plato_Putorana_01-ec4b1db3
+já no repositório: não, gerar
+
+[dunk]
+arquivo: Dunkleosteus terrelli - Cleveland Museum of Natural History - 2014-12-26 (21137540331).jpg
+página: https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_-_Cleveland_Museum_of_Natural_History_-_2014-12-26_(21137540331).jpg
+crédito: Tim Evanson / Wikimedia Commons, CC BY-SA 2.0
+original: 2500 x 1667
+chave: Dunkleosteus_terrelli_-_Cleveland_Museum_of_Natural_History_-11330d8
+já no repositório: não, gerar
+
+[gubbio]
+arquivo: LWA with Walt.JPG
+página: https://commons.wikimedia.org/wiki/File:LWA_with_Walt.JPG
+crédito: Lawrence Berkeley Laboratory / Wikimedia Commons, domínio público
+original: 1566 x 2100
+chave: LWA_with_Walt-1f8fc320
+já no repositório: 1600, 800
+
+[chix]
+arquivo: Yucatan chix crater.jpg
+página: https://commons.wikimedia.org/wiki/File:Yucatan_chix_crater.jpg
+crédito: NASA/JPL-Caltech, David Fuchs / Wikimedia Commons, domínio público
+original: 715 x 799
+chave: Yucatan_chix_crater-b0924a
+já no repositório: 1600, 800
+
+[dodo]
+arquivo: Edwards' Dodo.jpg
+página: https://commons.wikimedia.org/wiki/File:Edwards'_Dodo.jpg
+crédito: Atribuído a Roelandt Savery / Wikimedia Commons, domínio público
+original: 2000 x 1605
+chave: Edwards__Dodo-add3e2fc
+já no repositório: 1600, 800
+
+[moa]
+arquivo: Dinornis1387.jpg
+página: https://commons.wikimedia.org/wiki/File:Dinornis1387.jpg
+crédito: autor desconhecido / Wikimedia Commons, domínio público
+original: 2268 x 2820
+chave: Dinornis1387-ca79131
+já no repositório: não, gerar
+
+[tilacino]
+arquivo: Thylacinus.jpg
+página: https://commons.wikimedia.org/wiki/File:Thylacinus.jpg
+crédito: Baker; E.J. Keller / Wikimedia Commons, domínio público
+original: 728 x 486
+chave: Thylacinus-fc44627c
+já no repositório: não, gerar
+
+[ball]
+arquivo: Ball's Pyramid North.jpg
+página: https://commons.wikimedia.org/wiki/File:Ball's_Pyramid_North.jpg
+crédito: Fanny Schertzer / Wikimedia Commons, CC BY-SA 4.0
+original: 1992 x 1992
+chave: Ball_s_Pyramid_North-bfd30854
+já no repositório: não, gerar
