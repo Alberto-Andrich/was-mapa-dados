@@ -1,0 +1,4237 @@
+{
+ "feito": "2026-12-29",
+ "fonte_da_lista": "v1/exploradores/cat-11/",
+ "leia": "vivo: true, false ou null (sem certeza). morte: ano, ou null se não se sabe o ano. Sem data de nascimento de quem está vivo.",
+ "itens": [
+  {
+   "endereco": "/explorers/abdullah-susi",
+   "nome": "Abdullah Susi",
+   "vivo": false,
+   "morte": 1891,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/abel-tasman",
+   "nome": "Abel Tasman",
+   "vivo": false,
+   "morte": 1659,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/ada-blackjack",
+   "nome": "Ada Blackjack",
+   "vivo": false,
+   "morte": 1983,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/ada-rogato",
+   "nome": "Ada Rogato",
+   "vivo": false,
+   "morte": 1986,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/adrien-de-gerlache",
+   "nome": "Adrien de Gerlache",
+   "vivo": false,
+   "morte": 1934,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/agustin-lizarraga",
+   "nome": "Agustín Lizárraga",
+   "vivo": false,
+   "morte": 1912,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/ahmed-gabr",
+   "nome": "Ahmed Gabr",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://redseacreatures.com/blog/2025/12/08/join-the-december-19-2025-magawish-island-red-sea-cleanup-protect-egypts-underwater-paradise-with-ahmed-gabr-and-nbe"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/ahmed-hassanein",
+   "nome": "Ahmed Hassanein",
+   "vivo": false,
+   "morte": 1946,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/aida-de-acosta",
+   "nome": "Aida de Acosta",
+   "vivo": false,
+   "morte": 1962,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/aime-bonpland",
+   "nome": "Aimé Bonpland",
+   "vivo": false,
+   "morte": 1858,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/alan-eustace",
+   "nome": "Alan Eustace",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.corememory.com/p/the-google-engineer-who-set-the-skydiving-record-alan-eustace"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/alberto-de-agostini",
+   "nome": "Alberto María De Agostini",
+   "vivo": false,
+   "morte": 1960,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/alberto-santos-dumont",
+   "nome": "Alberto Santos-Dumont",
+   "vivo": false,
+   "morte": 1932,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/al-biruni",
+   "nome": "Al-Biruni",
+   "vivo": false,
+   "morte": 1050,
+   "morte_texto": "c. 1050",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/aleixo-belov",
+   "nome": "Aleixo Belov",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.brasildefato.com.br/2026/02/28/celebrando-o-brics-veleiro-russo-brasileiro-chega-a-salvador-apos-completar-feito-inedito-no-artico/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/aleksander-doba",
+   "nome": "Aleksander Doba",
+   "vivo": false,
+   "morte": 2021,
+   "fontes": [
+    "https://www.guinnessworldrecords.com/news/2021/2/record-breaking-kayaker-aleksander-doba-dies-after-summiting-kilimanjaro-650254"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexander-kellas",
+   "nome": "Alexander Kellas",
+   "vivo": false,
+   "morte": 1921,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexander-von-frantzius",
+   "nome": "Alexander von Frantzius",
+   "vivo": false,
+   "morte": 1877,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexander-von-humboldt",
+   "nome": "Alexander von Humboldt",
+   "vivo": false,
+   "morte": 1859,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexandra-david-neel",
+   "nome": "Alexandra David-Néel",
+   "vivo": false,
+   "morte": 1969,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexandre-de-serpa-pinto",
+   "nome": "Alexandre de Serpa Pinto",
+   "vivo": false,
+   "morte": 1900,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexandre-rodrigues-ferreira",
+   "nome": "Alexandre Rodrigues Ferreira",
+   "vivo": false,
+   "morte": 1815,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexei-leonov",
+   "nome": "Alexei Leonov",
+   "vivo": false,
+   "morte": 2019,
+   "fontes": [
+    "https://www.esa.int/About_Us/ESA_history/Alexei_Leonov_the_first_spacewalker_passes_away"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/alexey-molchanov",
+   "nome": "Alexey Molchanov",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://cyprus-mail.com/2026/10/09/molchanov-sets-new-record-at-apnea-world-championships-in-limassol"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/alfred-russel-wallace",
+   "nome": "Alfred Russel Wallace",
+   "vivo": false,
+   "morte": 1913,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/alfred-wegener",
+   "nome": "Alfred Wegener",
+   "vivo": false,
+   "morte": 1930,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/ali-wallace",
+   "nome": "Ali, assistente de Wallace",
+   "vivo": false,
+   "morte": 1862,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/alonso-de-hojeda",
+   "nome": "Alonso de Hojeda",
+   "vivo": false,
+   "morte": 1515,
+   "morte_texto": "c. 1515",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/alvar-nunez-cabeza-de-vaca",
+   "nome": "Álvar Núñez Cabeza de Vaca",
+   "vivo": false,
+   "morte": 1559,
+   "morte_texto": "c. 1559",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/amelia-earhart",
+   "nome": "Amelia Earhart",
+   "vivo": false,
+   "morte": 1937,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/amerigo-vespucci",
+   "nome": "Américo Vespúcio",
+   "vivo": false,
+   "morte": 1512,
+   "fontes": [
+    "https://www.universalis.fr/encyclopedie/amerigo-vespucci/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/amir-mehdi",
+   "nome": "Amir Mehdi",
+   "vivo": false,
+   "morte": 1999,
+   "fontes": [
+    "https://karakorumbasecamp.com/2025/03/24/the-k2-betrayal-when-hunza-tigers-missed-the-first-ascent-of-k2-2/"
+   ],
+   "nota": "1999 só em fonte fraca, além do cartão",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/amyr-klink",
+   "nome": "Amyr Klink",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://mais.opovo.com.br/colunistas/clovis-holanda/2026/11/03/coluna-terca.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/andrew-irvine",
+   "nome": "Andrew Irvine",
+   "vivo": false,
+   "morte": 1924,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ang-rita-sherpa",
+   "nome": "Ang Rita Sherpa",
+   "vivo": false,
+   "morte": 2020,
+   "fontes": [
+    "https://guinnessworldrecords.com/news/2020/9/record-breaking-mountaineer-ang-rita-sherpa-dies-aged-72-632142"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ang-tharkay",
+   "nome": "Ang Tharkay",
+   "vivo": false,
+   "morte": 1981,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/anna-curtenius-roosevelt",
+   "nome": "Anna Curtenius Roosevelt",
+   "vivo": null,
+   "morte": null,
+   "fontes": [
+    "https://anth.uic.edu/profiles/roosevelt-anna-c/"
+   ],
+   "nota": "sem fonte recente; nenhuma notícia de morte achada",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/annette-laming-emperaire",
+   "nome": "Annette Laming-Emperaire",
+   "vivo": false,
+   "morte": 1977,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/annie-smith-peck",
+   "nome": "Annie Smith Peck",
+   "vivo": false,
+   "morte": 1935,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/antoine-de-saint-exupery",
+   "nome": "Antoine de Saint-Exupéry",
+   "vivo": false,
+   "morte": 1944,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/arnarulunnguaq",
+   "nome": "Arnarulunnguaq",
+   "vivo": false,
+   "morte": 1933,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/auda-abu-tayi",
+   "nome": "Auda abu Tayi",
+   "vivo": false,
+   "morte": 1924,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/auguste-mariette",
+   "nome": "Auguste Mariette",
+   "vivo": false,
+   "morte": 1881,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/auguste-piccard",
+   "nome": "Auguste Piccard",
+   "vivo": false,
+   "morte": 1962,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "espaco-e-estratosfera",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/augusto-ruschi",
+   "nome": "Augusto Ruschi",
+   "vivo": false,
+   "morte": 1986,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/aurel-stein",
+   "nome": "Aurel Stein",
+   "vivo": false,
+   "morte": 1943,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/barao-de-langsdorff",
+   "nome": "Barão de Langsdorff",
+   "vivo": false,
+   "morte": 1852,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/barnum-brown",
+   "nome": "Barnum Brown",
+   "vivo": false,
+   "morte": 1963,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/bartolomeu-dias",
+   "nome": "Bartolomeu Dias",
+   "vivo": false,
+   "morte": 1500,
+   "fontes": [
+    "https://exploration.marinersmuseum.org/subject/bartolomeu-dias/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/ben-finney",
+   "nome": "Ben Finney",
+   "vivo": false,
+   "morte": 2017,
+   "fontes": [
+    "https://www.rnz.co.nz/international/pacific-news/331580/voyaging-canoe-legend-dies-in-hawaii"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/bertrand-piccard",
+   "nome": "Bertrand Piccard",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://de.euronews.com/next/2026/06/23/von-wasserstoffflugzeugen-bis-ki-rechenzentren-piccards-plan-fur-grune-tech-zukunft"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/beryl-markham",
+   "nome": "Beryl Markham",
+   "vivo": false,
+   "morte": 1986,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/bessie-coleman",
+   "nome": "Bessie Coleman",
+   "vivo": false,
+   "morte": 1926,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/beto-pandiani",
+   "nome": "Beto Pandiani",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://grupoahora.net.br/conteudos/2026/08/06/o-mar-ensina-o-que-a-cidade-faz-esquecer-diz-beto-pandiani/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/betty-meggers",
+   "nome": "Betty Meggers",
+   "vivo": false,
+   "morte": 2012,
+   "fontes": [
+    "https://siarchives.si.edu/blog/betty-j-meggers-pioneer-environmental-archaeology"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/bill-stone",
+   "nome": "Bill Stone",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://usdct.stoneaerospace.com/sistemacheve_2026_results.php"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia",
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/borge-ousland",
+   "nome": "Børge Ousland",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://explorersweb.com/top-expeditions-of-2025-4-first-unsupported-crossing-of-ellesmere-island/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/brian-jones",
+   "nome": "Brian Jones",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.guinnessworldrecords.com/news/2026/5/men-who-beat-billionaire-richard-branson-in-race-around-the-world-celebrated-in-new-doc"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/bruce-heezen",
+   "nome": "Bruce Heezen",
+   "vivo": false,
+   "morte": 1977,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/buzz-aldrin",
+   "nome": "Buzz Aldrin",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.aol.com/news/buzz-aldrin-2nd-person-walk-173042086.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/carlos-chagas",
+   "nome": "Carlos Chagas",
+   "vivo": false,
+   "morte": 1934,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "rios-e-grandes-descidas",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/carl-von-martius",
+   "nome": "Carl von Martius",
+   "vivo": false,
+   "morte": 1868,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/carsten-borchgrevink",
+   "nome": "Carsten Borchgrevink",
+   "vivo": false,
+   "morte": 1934,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-darwin",
+   "nome": "Charles Darwin",
+   "vivo": false,
+   "morte": 1882,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-doolittle-walcott",
+   "nome": "Charles Doolittle Walcott",
+   "vivo": false,
+   "morte": 1927,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-francis-hall",
+   "nome": "Charles Francis Hall",
+   "vivo": false,
+   "morte": 1871,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-frederick-hartt",
+   "nome": "Charles Frederick Hartt",
+   "vivo": false,
+   "morte": 1878,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-lindbergh",
+   "nome": "Charles Lindbergh",
+   "vivo": false,
+   "morte": 1974,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/charles-marie-de-la-condamine",
+   "nome": "Charles-Marie de La Condamine",
+   "vivo": false,
+   "morte": 1774,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/chris-bonington",
+   "nome": "Chris Bonington",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.swoop-patagonia.com/blog/remember-the-summit-chris-bonington-torres-del-paine/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/couto-de-magalhaes",
+   "nome": "Couto de Magalhães",
+   "vivo": false,
+   "morte": 1898,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/christopher-columbus",
+   "nome": "Cristóvão Colombo",
+   "vivo": false,
+   "morte": 1506,
+   "fontes": [
+    "https://historytoday.com/node/48757"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/curt-nimuendaju",
+   "nome": "Curt Nimuendajú",
+   "vivo": false,
+   "morte": 1945,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/daniel-boone",
+   "nome": "Daniel Boone",
+   "vivo": false,
+   "morte": 1820,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/daniel-janzen",
+   "nome": "Daniel Janzen",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://news.mongabay.com/2026/08/daniel-janzen-and-the-long-work-of-bringing-back-a-forest/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/david-livingstone",
+   "nome": "David Livingstone",
+   "vivo": false,
+   "morte": 1873,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/dersu-uzala",
+   "nome": "Dersu Uzala",
+   "vivo": false,
+   "morte": 1908,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/didier-daurat",
+   "nome": "Didier Daurat",
+   "vivo": false,
+   "morte": 1969,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/don-walsh",
+   "nome": "Don Walsh",
+   "vivo": false,
+   "morte": 2023,
+   "fontes": [
+    "https://www.onr.navy.mil/media-center/news-releases/history-making-oceanographer-and-ret-navy-captain-dies-92"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/dorothy-garrod",
+   "nome": "Dorothy Garrod",
+   "vivo": false,
+   "morte": 1968,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/dorugu",
+   "nome": "Dorugu",
+   "vivo": false,
+   "morte": 1912,
+   "morte_texto": "c. 1912",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/douglas-mawson",
+   "nome": "Douglas Mawson",
+   "vivo": false,
+   "morte": 1958,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/duarte-pacheco-pereira",
+   "nome": "Duarte Pacheco Pereira",
+   "vivo": false,
+   "morte": 1533,
+   "morte_texto": "c. 1533",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/edgard-roquette-pinto",
+   "nome": "Edgard Roquette-Pinto",
+   "vivo": false,
+   "morte": 1954,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/edmund-hillary",
+   "nome": "Edmund Hillary",
+   "vivo": false,
+   "morte": 2008,
+   "fontes": [
+    "https://www.rnz.co.nz/collections/siredmundhillary/sir-edmund-hillary-obituary"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/edouard-alfred-martel",
+   "nome": "Édouard-Alfred Martel",
+   "vivo": false,
+   "morte": 1938,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo"
+   ]
+  },
+  {
+   "endereco": "/explorers/edward-bransfield",
+   "nome": "Edward Bransfield",
+   "vivo": false,
+   "morte": 1852,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/edward-whymper",
+   "nome": "Edward Whymper",
+   "vivo": false,
+   "morte": 1911,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/edward-wilson",
+   "nome": "Edward Wilson",
+   "vivo": false,
+   "morte": 1912,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/ejnar-mikkelsen",
+   "nome": "Ejnar Mikkelsen",
+   "vivo": false,
+   "morte": 1971,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/elisha-kent-kane",
+   "nome": "Elisha Kent Kane",
+   "vivo": false,
+   "morte": 1857,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/ella-maillart",
+   "nome": "Ella Maillart",
+   "vivo": false,
+   "morte": 1997,
+   "fontes": [
+    "https://hls-dhs-dss.ch/fr/articles/007912"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/emilie-snethlage",
+   "nome": "Emilie Snethlage",
+   "vivo": false,
+   "morte": 1929,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/emil-racovita",
+   "nome": "Emil Racoviță",
+   "vivo": false,
+   "morte": 1947,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/enrique-of-malacca",
+   "nome": "Enrique de Malaca",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; ativo até 1521",
+   "base": "época em que viveu",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/eric-shipton",
+   "nome": "Eric Shipton",
+   "vivo": false,
+   "morte": 1977,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ernest-shackleton",
+   "nome": "Ernest Shackleton",
+   "vivo": false,
+   "morte": 1922,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/ernst-haeckel",
+   "nome": "Ernst Haeckel",
+   "vivo": false,
+   "morte": 1919,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/estevanico",
+   "nome": "Estevanico",
+   "vivo": false,
+   "morte": 1539,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/euclides-da-cunha",
+   "nome": "Euclides da Cunha",
+   "vivo": false,
+   "morte": 1909,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/evliya-celebi",
+   "nome": "Evliya Çelebi",
+   "vivo": false,
+   "morte": null,
+   "nota": "depois de 1683",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/fabian-von-bellingshausen",
+   "nome": "Fabian von Bellingshausen",
+   "vivo": false,
+   "morte": 1852,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/faisal-i",
+   "nome": "Faisal I",
+   "vivo": false,
+   "morte": 1933,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/fanny-bullock-workman",
+   "nome": "Fanny Bullock Workman",
+   "vivo": false,
+   "morte": 1925,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/faxian",
+   "nome": "Faxian",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; viagem de 399 a 412",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/felicity-aston",
+   "nome": "Felicity Aston",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://felicityaston.co.uk/news"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/felipe-guaman-poma-de-ayala",
+   "nome": "Felipe Guaman Poma de Ayala",
+   "vivo": false,
+   "morte": null,
+   "nota": "depois de 1615",
+   "base": "época em que viveu",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ferdinand-hayden",
+   "nome": "Ferdinand Hayden",
+   "vivo": false,
+   "morte": 1887,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/ferdinand-magellan",
+   "nome": "Fernão de Magalhães",
+   "vivo": false,
+   "morte": 1521,
+   "fontes": [
+    "https://exploration.marinersmuseum.org/subject/ferdinand-magellan/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/fernao-dias-pais",
+   "nome": "Fernão Dias Pais",
+   "vivo": false,
+   "morte": 1681,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/fernao-mendes-pinto",
+   "nome": "Fernão Mendes Pinto",
+   "vivo": false,
+   "morte": 1583,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/flavio-leao",
+   "nome": "Flávio Leão",
+   "vivo": null,
+   "morte": null,
+   "fontes": [],
+   "nota": "sem fonte recente; nenhuma notícia de morte achada",
+   "base": "a confirmar",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/florence-dixie",
+   "nome": "Florence Dixie",
+   "vivo": false,
+   "morte": 1905,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/francisco-de-orellana",
+   "nome": "Francisco de Orellana",
+   "vivo": false,
+   "morte": 1546,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/francisco-moreno",
+   "nome": "Francisco Moreno",
+   "vivo": false,
+   "morte": 1919,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/francisco-pizarro",
+   "nome": "Francisco Pizarro",
+   "vivo": false,
+   "morte": 1541,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/francis-drake",
+   "nome": "Francis Drake",
+   "vivo": false,
+   "morte": 1596,
+   "fontes": [
+    "https://www.rmg.co.uk/stories/maritime-history/sir-francis-drake-facts"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/francois-gabart",
+   "nome": "François Gabart",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://lestransitions.fr/2026/05/13/le-voilier-qui-ambitionne-de-concurrencer-les-cargos-au-diesel/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/frank-hurley",
+   "nome": "Frank Hurley",
+   "vivo": false,
+   "morte": 1962,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/frank-wild",
+   "nome": "Frank Wild",
+   "vivo": false,
+   "morte": 1939,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/frank-worsley",
+   "nome": "Frank Worsley",
+   "vivo": false,
+   "morte": 1943,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/frederick-cook",
+   "nome": "Frederick Cook",
+   "vivo": false,
+   "morte": 1940,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/freya-stark",
+   "nome": "Freya Stark",
+   "vivo": false,
+   "morte": 1993,
+   "fontes": [
+    "https://www.upi.com/Archives/1993/05/10/British-travel-writer-Dame-Freya-Stark-dead-at-100/5751737006400/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/fridtjof-nansen",
+   "nome": "Fridtjof Nansen",
+   "vivo": false,
+   "morte": 1930,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/fritz-muller",
+   "nome": "Fritz Müller",
+   "vivo": false,
+   "morte": 1897,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/gago-coutinho",
+   "nome": "Gago Coutinho",
+   "vivo": false,
+   "morte": 1959,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/jackey-jackey",
+   "nome": "Galmahra (Jackey Jackey)",
+   "vivo": false,
+   "morte": 1854,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/gaspar-corte-real",
+   "nome": "Gaspar Corte-Real",
+   "vivo": false,
+   "morte": 1501,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/george-mallory",
+   "nome": "George Mallory",
+   "vivo": false,
+   "morte": 1924,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/george-vancouver",
+   "nome": "George Vancouver",
+   "vivo": false,
+   "morte": 1798,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/george-w-de-long",
+   "nome": "George W. De Long",
+   "vivo": false,
+   "morte": 1881,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/gertrude-bell",
+   "nome": "Gertrude Bell",
+   "vivo": false,
+   "morte": 1926,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/gertrude-caton-thompson",
+   "nome": "Gertrude Caton-Thompson",
+   "vivo": false,
+   "morte": 1985,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/gertrude-ederle",
+   "nome": "Gertrude Ederle",
+   "vivo": false,
+   "morte": 2003,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/ghulam-rassul-galwan",
+   "nome": "Ghulam Rassul Galwan",
+   "vivo": false,
+   "morte": 1925,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/gil-gonzalez-davila",
+   "nome": "Gil González Dávila",
+   "vivo": false,
+   "morte": 1526,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/john-cabot",
+   "nome": "Giovanni Caboto",
+   "vivo": false,
+   "morte": 1498,
+   "fontes": [
+    "https://www.biographi.ca/en/bio/cabot_john_1E.html"
+   ],
+   "nota": "a fonte escreve \"1498?\": desapareceu na viagem",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/hans-meyer",
+   "nome": "Hans Meyer",
+   "vivo": false,
+   "morte": 1929,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/hasekura-tsunenaga",
+   "nome": "Hasekura Tsunenaga",
+   "vivo": false,
+   "morte": 1622,
+   "fontes": [
+    "https://memorials.rmg.co.uk/m2772"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/heinrich-barth",
+   "nome": "Heinrich Barth",
+   "vivo": false,
+   "morte": 1865,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/henri-coudreau",
+   "nome": "Henri Coudreau",
+   "vivo": false,
+   "morte": 1899,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/henri-guillaumet",
+   "nome": "Henri Guillaumet",
+   "vivo": false,
+   "morte": 1940,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/henri-pittier",
+   "nome": "Henri Pittier",
+   "vivo": false,
+   "morte": 1950,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/henrique-morize",
+   "nome": "Henrique Morize",
+   "vivo": false,
+   "morte": 1930,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/henry-hudson",
+   "nome": "Henry Hudson",
+   "vivo": false,
+   "morte": 1611,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/henry-morton-stanley",
+   "nome": "Henry Morton Stanley",
+   "vivo": false,
+   "morte": 1904,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/henry-walter-bates",
+   "nome": "Henry Walter Bates",
+   "vivo": false,
+   "morte": 1892,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/hercule-florence",
+   "nome": "Hercule Florence",
+   "vivo": false,
+   "morte": 1879,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/hermann-buhl",
+   "nome": "Hermann Buhl",
+   "vivo": false,
+   "morte": 1957,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/hermenegildo-capelo",
+   "nome": "Hermenegildo Capelo",
+   "vivo": false,
+   "morte": 1917,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/hernando-de-soto",
+   "nome": "Hernando de Soto",
+   "vivo": false,
+   "morte": 1542,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/hiram-bingham",
+   "nome": "Hiram Bingham",
+   "vivo": false,
+   "morte": 1956,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/hjalmar-johansen",
+   "nome": "Hjalmar Johansen",
+   "vivo": false,
+   "morte": 1913,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/hudson-stuck",
+   "nome": "Hudson Stuck",
+   "vivo": false,
+   "morte": 1920,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/hyecho",
+   "nome": "Hyecho",
+   "vivo": false,
+   "morte": null,
+   "nota": "século 8, sem ano no cartão",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/ibn-battuta",
+   "nome": "Ibn Battuta",
+   "vivo": false,
+   "morte": 1369,
+   "morte_texto": "c. 1369",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/ibn-fadlan",
+   "nome": "Ibn Fadlan",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; viagem de 921 e 922",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/ibn-jubayr",
+   "nome": "Ibn Jubayr",
+   "vivo": false,
+   "morte": 1217,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/ida-pfeiffer",
+   "nome": "Ida Pfeiffer",
+   "vivo": false,
+   "morte": 1858,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/igor-bely",
+   "nome": "Igor Bely",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://marsemfim.com.br/sophie-bely-morte-de-navegadora/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/prince-henry-the-navigator",
+   "nome": "Infante Dom Henrique",
+   "vivo": false,
+   "morte": 1460,
+   "fontes": [
+    "https://www.ebiografia.com/infante_d_henrique/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/villas-boas-brothers",
+   "nome": "Irmãos Villas-Bôas",
+   "vivo": false,
+   "morte": 2002,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/wright-brothers",
+   "nome": "Irmãos Wright",
+   "vivo": false,
+   "morte": 1948,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/isaac-israel-hayes",
+   "nome": "Isaac Israel Hayes",
+   "vivo": false,
+   "morte": 1881,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/isabel-barreto",
+   "nome": "Isabel Barreto",
+   "vivo": false,
+   "morte": 1612,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/isabel-godin-des-odonais",
+   "nome": "Isabel Godin des Odonais",
+   "vivo": false,
+   "morte": 1792,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/isabella-bird",
+   "nome": "Isabella Bird",
+   "vivo": false,
+   "morte": 1904,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/isabelle-eberhardt",
+   "nome": "Isabelle Eberhardt",
+   "vivo": false,
+   "morte": 1904,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/jacques-cartier",
+   "nome": "Jacques Cartier",
+   "vivo": false,
+   "morte": 1557,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/jacques-piccard",
+   "nome": "Jacques Piccard",
+   "vivo": false,
+   "morte": 2008,
+   "fontes": [
+    "https://www.irishtimes.com/news/death-of-intrepid-explorer-who-opened-up-the-oceans-depths-1.905043"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/jacques-cousteau",
+   "nome": "Jacques-Yves Cousteau",
+   "vivo": false,
+   "morte": 1997,
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ],
+   "fontes": [
+    "https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/jacques-cousteau"
+   ]
+  },
+  {
+   "endereco": "/explorers/james-bruce",
+   "nome": "James Bruce",
+   "vivo": false,
+   "morte": 1794,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/james-chuma",
+   "nome": "James Chuma",
+   "vivo": false,
+   "morte": 1882,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/james-clark-ross",
+   "nome": "James Clark Ross",
+   "vivo": false,
+   "morte": 1862,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/james-cook",
+   "nome": "James Cook",
+   "vivo": false,
+   "morte": 1779,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/james-weddell",
+   "nome": "James Weddell",
+   "vivo": false,
+   "morte": 1834,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/jane-goodall",
+   "nome": "Jane Goodall",
+   "vivo": false,
+   "morte": 2025,
+   "fontes": [
+    "https://janegoodall.org/?p=24571",
+    "https://www.pbs.org/newshour/science/conservationist-jane-goodall-renowned-for-chimpanzee-research-dies-at-91"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/jean-mermoz",
+   "nome": "Jean Mermoz",
+   "vivo": false,
+   "morte": 1936,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/jean-philippe-lauer",
+   "nome": "Jean-Philippe Lauer",
+   "vivo": false,
+   "morte": 2001,
+   "fontes": [
+    "https://www.universalis.fr/encyclopedie/jean-philippe-lauer/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/jennifer-clack",
+   "nome": "Jennifer Clack",
+   "vivo": false,
+   "morte": 2020,
+   "fontes": [
+    "https://www.zoo.cam.ac.uk/node/5232"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/jerzy-kukuczka",
+   "nome": "Jerzy Kukuczka",
+   "vivo": false,
+   "morte": 1989,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/j-harlen-bretz",
+   "nome": "J Harlen Bretz",
+   "vivo": false,
+   "morte": 1981,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/joao-ribeiro-de-barros",
+   "nome": "João Ribeiro de Barros",
+   "vivo": false,
+   "morte": 1947,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/juan-rodriguez-cabrillo",
+   "nome": "João Rodrigues Cabrilho",
+   "vivo": false,
+   "morte": 1543,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/johannes-rebmann",
+   "nome": "Johannes Rebmann",
+   "vivo": false,
+   "morte": 1876,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/john-franklin",
+   "nome": "John Franklin",
+   "vivo": false,
+   "morte": 1847,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/john-hanning-speke",
+   "nome": "John Hanning Speke",
+   "vivo": false,
+   "morte": 1864,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/john-muir",
+   "nome": "John Muir",
+   "vivo": false,
+   "morte": 1914,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/john-rae",
+   "nome": "John Rae",
+   "vivo": false,
+   "morte": 1893,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/jose-maria-sobral",
+   "nome": "José María Sobral",
+   "vivo": false,
+   "morte": 1961,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/joseph-banks",
+   "nome": "Joseph Banks",
+   "vivo": false,
+   "morte": 1820,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/joseph-dalton-hooker",
+   "nome": "Joseph Dalton Hooker",
+   "vivo": false,
+   "morte": 1911,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/joshua-slocum",
+   "nome": "Joshua Slocum",
+   "vivo": false,
+   "morte": 1909,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/juan-sebastian-elcano",
+   "nome": "Juan Sebastián Elcano",
+   "vivo": false,
+   "morte": 1526,
+   "fontes": [
+    "https://www.lindahall.org/about/news/scientist-of-the-day/juan-elcano/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/juan-vazquez-de-coronado",
+   "nome": "Juan Vázquez de Coronado",
+   "vivo": false,
+   "morte": 1565,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/jules-dumont-durville",
+   "nome": "Jules Dumont d'Urville",
+   "vivo": false,
+   "morte": 1842,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/jules-janssen",
+   "nome": "Jules Janssen",
+   "vivo": false,
+   "morte": 1907,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/julio-c-tello",
+   "nome": "Julio C. Tello",
+   "vivo": false,
+   "morte": 1947,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/julius-payer",
+   "nome": "Julius Payer",
+   "vivo": false,
+   "morte": 1915,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/junko-tabei",
+   "nome": "Junko Tabei",
+   "vivo": false,
+   "morte": 2016,
+   "fontes": [
+    "https://www.nationalgeographic.com/adventure/article/first-woman-to-climb-everest-junko-tabei-dies"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/kalpana-chawla",
+   "nome": "Kalpana Chawla",
+   "vivo": false,
+   "morte": 2003,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/kamoya-kimeu",
+   "nome": "Kamoya Kimeu",
+   "vivo": false,
+   "morte": 2022,
+   "fontes": [
+    "https://www.the-star.co.ke/news/2022-07-25-kenyan-who-discovered-turkana-boy-is-dead"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/karl-weyprecht",
+   "nome": "Karl Weyprecht",
+   "vivo": false,
+   "morte": 1881,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/kathryn-sullivan",
+   "nome": "Kathryn Sullivan",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.wosu.org/show/all-sides/2026-03-31/tech-tuesday-former-astronaut-kathryn-sullivan-the-first-american-woman-to-walk-in-space"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/katia-krafft",
+   "nome": "Katia Krafft",
+   "vivo": false,
+   "morte": 1991,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/keish-skookum-jim",
+   "nome": "Keish (Skookum Jim)",
+   "vivo": false,
+   "morte": 1916,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/khaemwaset",
+   "nome": "Khaemwaset",
+   "vivo": false,
+   "morte": null,
+   "nota": "século 13 a.C.",
+   "base": "época em que viveu",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/kintup",
+   "nome": "Kintup",
+   "vivo": false,
+   "morte": 1884,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/knud-rasmussen",
+   "nome": "Knud Rasmussen",
+   "vivo": false,
+   "morte": 1933,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/kristin-harila",
+   "nome": "Kristin Harila",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://outdoormagazine.it/2026/11/25/intervista-kristin-harila/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/leo-africanus",
+   "nome": "Leão, o Africano",
+   "vivo": false,
+   "morte": null,
+   "nota": "depois de 1527",
+   "base": "época em que viveu",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/leif-erikson",
+   "nome": "Leif Eriksson",
+   "vivo": false,
+   "morte": 1020,
+   "morte_texto": "c. 1020",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/lincoln-ellsworth",
+   "nome": "Lincoln Ellsworth",
+   "vivo": false,
+   "morte": 1951,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/llewellyn-ivor-price",
+   "nome": "Llewellyn Ivor Price",
+   "vivo": false,
+   "morte": 1980,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/louis-agassiz",
+   "nome": "Louis Agassiz",
+   "vivo": false,
+   "morte": 1873,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/louis-bleriot",
+   "nome": "Louis Blériot",
+   "vivo": false,
+   "morte": 1936,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/louis-lachenal",
+   "nome": "Louis Lachenal",
+   "vivo": false,
+   "morte": 1955,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ludvig-mylius-erichsen",
+   "nome": "Ludvig Mylius-Erichsen",
+   "vivo": false,
+   "morte": 1907,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/luis-pardo",
+   "nome": "Luis Pardo",
+   "vivo": false,
+   "morte": 1935,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/luis-vaz-de-torres",
+   "nome": "Luís Vaz de Torres",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano conhecido (séculos XVI e XVII)",
+   "base": "época em que viveu",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/luiz-cruls",
+   "nome": "Luiz Cruls",
+   "vivo": false,
+   "morte": 1908,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/luiz-thomaz-reis",
+   "nome": "Luiz Thomaz Reis",
+   "vivo": false,
+   "morte": 1940,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/lynne-cox",
+   "nome": "Lynne Cox",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.iheart.com/podcast/269-swim-chats-268901095/episode/lynne-cox-on-the-50th-anniversary-of-her-cook-strait-swim-swimming-to-antarctica-and-building-global-connections-297987944"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/manuel-urbano-da-encarnacao",
+   "nome": "Manuel Urbano da Encarnação",
+   "vivo": false,
+   "morte": 1897,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/marco-polo",
+   "nome": "Marco Polo",
+   "vivo": false,
+   "morte": 1324,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/marcos-pontes",
+   "nome": "Marcos Pontes",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www12.senado.leg.br/noticias/materias/2026/03/30/senado-celebra-32-anos-da-agencia-espacial-brasileira-e-20-anos-da-missao-centenario"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/candido-rondon",
+   "nome": "Marechal Rondon",
+   "vivo": false,
+   "morte": 1958,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/marianne-north",
+   "nome": "Marianne North",
+   "vivo": false,
+   "morte": 1890,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/maria-reiche",
+   "nome": "Maria Reiche",
+   "vivo": false,
+   "morte": 1998,
+   "fontes": [
+    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/reiche-maria-1903-1998"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/marie-tharp",
+   "nome": "Marie Tharp",
+   "vivo": false,
+   "morte": 2006,
+   "fontes": [
+    "https://news.climate.columbia.edu/2006/08/24/remembered-marie-tharp-pioneering-mapmaker-of-the-ocean-floor"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/martin-alonso-pinzon",
+   "nome": "Martín Alonso Pinzón",
+   "vivo": false,
+   "morte": 1493,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/martin-frobisher",
+   "nome": "Martin Frobisher",
+   "vivo": false,
+   "morte": 1594,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/mary-kingsley",
+   "nome": "Mary Kingsley",
+   "vivo": false,
+   "morte": 1900,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/mary-leakey",
+   "nome": "Mary Leakey",
+   "vivo": false,
+   "morte": 1996,
+   "fontes": [
+    "https://www.npr.org/1996/12/09/1041639/mary-leakey-obit"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/matonabbee",
+   "nome": "Matonabbee",
+   "vivo": false,
+   "morte": 1782,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/matthew-henson",
+   "nome": "Matthew Henson",
+   "vivo": false,
+   "morte": 1955,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/matthias-zurbriggen",
+   "nome": "Matthias Zurbriggen",
+   "vivo": false,
+   "morte": 1917,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/mau-piailug",
+   "nome": "Mau Piailug",
+   "vivo": false,
+   "morte": 2010,
+   "fontes": [
+    "https://doi.gov/oia/press/2010/Pacific-Giant-Mau-Piailug-Dies-on-Satawal"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/maurice-herzog",
+   "nome": "Maurice Herzog",
+   "vivo": false,
+   "morte": 2012,
+   "fontes": [
+    "https://www.dawn.com/2012/12/14/french-conqueror-of-annapurna-dead-at-93"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/maurice-krafft",
+   "nome": "Maurice Krafft",
+   "vivo": false,
+   "morte": 1991,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/max-uhle",
+   "nome": "Max Uhle",
+   "vivo": false,
+   "morte": 1944,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/maya-gabeira",
+   "nome": "Maya Gabeira",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.nationalgeographic.com/culture/article/maya-gabeira-nat-geo-33-2025"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/meriwether-lewis",
+   "nome": "Meriwether Lewis",
+   "vivo": false,
+   "morte": 1809,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/michael-collins",
+   "nome": "Michael Collins",
+   "vivo": false,
+   "morte": 2021,
+   "fontes": [
+    "https://www.pbs.org/newshour/science/astronaut-michael-collins-apollo-11-pilot-dies-of-cancer"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/michel-siffre",
+   "nome": "Michel Siffre",
+   "vivo": false,
+   "morte": 2024,
+   "fontes": [
+    "https://artdaily.com/news/174152/images/close.gif",
+    "https://www.futura-sciences.com/en/in-1962-a-geologist-lived-two-months-in-a-cave-with-no-clock-he-came-out-thinking-it-was-august-c1_904483/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "cavernas-e-mundo-subterraneo"
+   ]
+  },
+  {
+   "endereco": "/explorers/mikhail-lazarev",
+   "nome": "Mikhail Lazarev",
+   "vivo": false,
+   "morte": 1851,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/mungo-park",
+   "nome": "Mungo Park",
+   "vivo": false,
+   "morte": 1806,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/nain-singh",
+   "nome": "Nain Singh",
+   "vivo": false,
+   "morte": 1882,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/nakahama-manjiro",
+   "nome": "Nakahama Manjirō",
+   "vivo": false,
+   "morte": 1898,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/naomi-uemura",
+   "nome": "Naomi Uemura",
+   "vivo": false,
+   "morte": 1984,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/nasib-al-bakri",
+   "nome": "Nasib al-Bakri",
+   "vivo": false,
+   "morte": 1966,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/nathaniel-palmer",
+   "nome": "Nathaniel Palmer",
+   "vivo": false,
+   "morte": 1877,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/neil-armstrong",
+   "nome": "Neil Armstrong",
+   "vivo": false,
+   "morte": 2012,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/nellie-bly",
+   "nome": "Nellie Bly",
+   "vivo": false,
+   "morte": 1922,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/niede-guidon",
+   "nome": "Niède Guidon",
+   "vivo": false,
+   "morte": 2025,
+   "fontes": [
+    "https://revistapesquisa.fapesp.br/niede-guidon-trabalhou-pela-valorizacao-e-preservacao-dos-sitios-de-arte-rupestre-na-serra-da-capivara/",
+    "https://www.correiobraziliense.com.br/brasil/2025/06/amp/7164426-piaui-decreta-tres-dias-de-luto-pela-morte-de-niede-guidon.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/nikolai-miklouho-maclay",
+   "nome": "Nikolai Miklouho-Maclay",
+   "vivo": false,
+   "morte": 1888,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/nikolai-przhevalsky",
+   "nome": "Nikolai Przhevalsky",
+   "vivo": false,
+   "morte": 1888,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/nirmal-purja",
+   "nome": "Nirmal Purja",
+   "vivo": false,
+   "morte": 2026,
+   "fontes": [
+    "https://www.abc.net.au/news/2026-08-01/nirmal-purja-avalanche-pakistan-broad-peak/106986366",
+    "https://www.euronews.com/my-europe/2026/08/01/mountaineer-nirmal-purja-killed-with-all-members-of-expedition-in-pakistan-avalanche"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/nobu-shirase",
+   "nome": "Nobu Shirase",
+   "vivo": false,
+   "morte": 1946,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/norbert-casteret",
+   "nome": "Norbert Casteret",
+   "vivo": false,
+   "morte": 1987,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo"
+   ]
+  },
+  {
+   "endereco": "/explorers/octavie-coudreau",
+   "nome": "Octavie Coudreau",
+   "vivo": false,
+   "morte": 1938,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/odoric-of-pordenone",
+   "nome": "Odorico de Pordenone",
+   "vivo": false,
+   "morte": 1331,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/oleg-and-sophie-belly",
+   "nome": "Oleg e Sophie Bely",
+   "vivo": null,
+   "morte": null,
+   "nota": "Cartão de duas pessoas. Oleg: morto em 2016, duas fontes. Sophie: desaparecida no mar em março de 2019, sem confirmação formal de morte aberta. Decidir com o Alberto",
+   "base": "a confirmar",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/oleg-kononenko",
+   "nome": "Oleg Kononenko",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://prensamercosur.org/2026/03/23/roscosmos-designa-a-kononenko-director-del-centro-de-preparacion-de-cosmonautas-gagarin/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/ootah-egingwah-seegloo-ooqueah",
+   "nome": "Ootah, Egingwah, Seegloo e Ooqueah",
+   "vivo": false,
+   "morte": null,
+   "nota": "quatro homens de 1909, um cartão só; sem ano no cartão",
+   "base": "época em que viveu",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/otto-nordenskjold",
+   "nome": "Otto Nordenskjöld",
+   "vivo": false,
+   "morte": 1928,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/pasang-lhamu-sherpa",
+   "nome": "Pasang Lhamu Sherpa",
+   "vivo": false,
+   "morte": 1993,
+   "fontes": [
+    "https://www.pbs.org/frontlineworld/stories/nepal/lhamu.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/paul-pelliot",
+   "nome": "Paul Pelliot",
+   "vivo": false,
+   "morte": 1945,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/pedro-alvares-cabral",
+   "nome": "Pedro Álvares Cabral",
+   "vivo": false,
+   "morte": 1520,
+   "fontes": [
+    "https://www.universalis.fr/encyclopedie/pedro-alvarez-cabral/"
+   ],
+   "nota": "ano aproximado: a fonte diz c. 1520, talvez até 1525",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/pedro-joao-baptista",
+   "nome": "Pedro João Baptista",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; ativo até 1815",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/pedro-teixeira",
+   "nome": "Pedro Teixeira",
+   "vivo": false,
+   "morte": 1641,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas",
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/percy-fawcett",
+   "nome": "Percy Fawcett",
+   "vivo": false,
+   "morte": 1925,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "selvas-e-florestas-tropicais",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/pero-da-covilha",
+   "nome": "Pero da Covilhã",
+   "vivo": false,
+   "morte": 1530,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/peter-freuchen",
+   "nome": "Peter Freuchen",
+   "vivo": false,
+   "morte": 1957,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/peter-habeler",
+   "nome": "Peter Habeler",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://abenteuer-berg.de/en/2026-piolets-dor-for-first-ascents-in-pakistan-nepal-and-peru/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/peter-wilhelm-lund",
+   "nome": "Peter Wilhelm Lund",
+   "vivo": false,
+   "morte": 1880,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/pierre-louis-maupertuis",
+   "nome": "Pierre Louis Maupertuis",
+   "vivo": false,
+   "morte": 1759,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/rabban-bar-sauma",
+   "nome": "Rabban Bar Sauma",
+   "vivo": false,
+   "morte": 1294,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/radhanath-sikdar",
+   "nome": "Radhanath Sikdar",
+   "vivo": false,
+   "morte": 1870,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ralph-plaisted",
+   "nome": "Ralph Plaisted",
+   "vivo": false,
+   "morte": 2008,
+   "fontes": [
+    "https://www.mprnews.org/story/2008/09/10/plaistedobit"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/reinhold-messner",
+   "nome": "Reinhold Messner",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://web.de/magazine/reise/reinhold-messner-reservierungssystem-dolomiten-42838608"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/richard-burton",
+   "nome": "Richard Burton",
+   "vivo": false,
+   "morte": 1890,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/richard-byrd",
+   "nome": "Richard Byrd",
+   "vivo": false,
+   "morte": 1957,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/richard-spruce",
+   "nome": "Richard Spruce",
+   "vivo": false,
+   "morte": 1893,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/roald-amundsen",
+   "nome": "Roald Amundsen",
+   "vivo": false,
+   "morte": 1928,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/robert-falcon-scott",
+   "nome": "Robert Falcon Scott",
+   "vivo": false,
+   "morte": 1912,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/robert-fitzroy",
+   "nome": "Robert FitzRoy",
+   "vivo": false,
+   "morte": 1865,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/roberto-ivens",
+   "nome": "Roberto Ivens",
+   "vivo": false,
+   "morte": 1898,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/robert-peary",
+   "nome": "Robert Peary",
+   "vivo": false,
+   "morte": 1920,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/robert-schomburgk",
+   "nome": "Robert Schomburgk",
+   "vivo": false,
+   "morte": 1865,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/sacadura-cabral",
+   "nome": "Sacadura Cabral",
+   "vivo": false,
+   "morte": 1924,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/sally-ride",
+   "nome": "Sally Ride",
+   "vivo": false,
+   "morte": 2012,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/salomon-august-andree",
+   "nome": "Salomon August Andrée",
+   "vivo": false,
+   "morte": 1897,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/samuel-ajayi-crowther",
+   "nome": "Samuel Ajayi Crowther",
+   "vivo": false,
+   "morte": 1891,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/samuel-de-champlain",
+   "nome": "Samuel de Champlain",
+   "vivo": false,
+   "morte": 1635,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/semyon-dezhnev",
+   "nome": "Semyon Dejnev",
+   "vivo": false,
+   "morte": 1673,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/shoqan-walikhanov",
+   "nome": "Shoqan Walikhanov",
+   "vivo": false,
+   "morte": 1865,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/sidi-mubarak-bombay",
+   "nome": "Sidi Mubarak Bombay",
+   "vivo": false,
+   "morte": 1885,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/stephen-bishop",
+   "nome": "Stephen Bishop",
+   "vivo": false,
+   "morte": 1857,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo"
+   ]
+  },
+  {
+   "endereco": "/explorers/steve-fossett",
+   "nome": "Steve Fossett",
+   "vivo": false,
+   "morte": 2007,
+   "fontes": [
+    "https://www.nbcnews.com/id/wbna23190782"
+   ],
+   "nota": "desapareceu em 2007; declarado morto em 2008",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "aviacao",
+    "espaco-e-estratosfera",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/hans-hendrik",
+   "nome": "Suersaq (Hans Hendrik)",
+   "vivo": false,
+   "morte": 1889,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/sven-hedin",
+   "nome": "Sven Hedin",
+   "vivo": false,
+   "morte": 1952,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/sydney-possuelo",
+   "nome": "Sydney Possuelo",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.correiobraziliense.com.br/brasil/2025/10/7276806-a-funai-nao-sabe-a-que-veio-diz-sydney-possuelo.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/sylvia-earle",
+   "nome": "Sylvia Earle",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.weforum.org/stories/nature-and-biodiversity/ocean-explorer-sylvia-earle-gives-message-of-hope-ahead-of-blue-davos/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/taqulittuq",
+   "nome": "Taqulittuq",
+   "vivo": false,
+   "morte": 1876,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/t-e-lawrence",
+   "nome": "T. E. Lawrence",
+   "vivo": false,
+   "morte": 1935,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/tenjen-lama-sherpa",
+   "nome": "Tenjen Lama Sherpa",
+   "vivo": false,
+   "morte": 2023,
+   "fontes": [
+    "https://english.onlinekhabar.com/tenjen-sherpa-dies-shishapangma.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/tenzing-norgay",
+   "nome": "Tenzing Norgay",
+   "vivo": false,
+   "morte": 1986,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/teodoro-sampaio",
+   "nome": "Teodoro Sampaio",
+   "vivo": false,
+   "morte": 1937,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "rios-e-grandes-descidas",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/te-rangi-hiroa",
+   "nome": "Te Rangi Hīroa (Peter Buck)",
+   "vivo": false,
+   "morte": 1951,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/therese-of-bavaria",
+   "nome": "Teresa da Baviera",
+   "vivo": false,
+   "morte": 1925,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/thanadelthur",
+   "nome": "Thanadelthur",
+   "vivo": false,
+   "morte": 1717,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/theodore-roosevelt",
+   "nome": "Theodore Roosevelt",
+   "vivo": false,
+   "morte": 1919,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/thor-heyerdahl",
+   "nome": "Thor Heyerdahl",
+   "vivo": false,
+   "morte": 2002,
+   "fontes": [
+    "https://snl.no/Thor_Heyerdahl"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/tom-crean",
+   "nome": "Tom Crean",
+   "vivo": false,
+   "morte": 1938,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/umberto-nobile",
+   "nome": "Umberto Nobile",
+   "vivo": false,
+   "morte": 1978,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "aviacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/valentina-tereshkova",
+   "nome": "Valentina Tereshkova",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://www.bluewin.ch/en/news/international/first-woman-in-space-wants-to-return-to-the-duma-at-li.3193139"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/vasco-da-gama",
+   "nome": "Vasco da Gama",
+   "vivo": false,
+   "morte": 1524,
+   "fontes": [
+    "https://www.thelatinlibrary.com/imperialism/notes/gama.html"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/vasco-nunez-de-balboa",
+   "nome": "Vasco Núñez de Balboa",
+   "vivo": false,
+   "morte": 1519,
+   "fontes": [
+    "https://www.universalis.fr/encyclopedie/vasco-nunez-de-balboa/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/vicente-yanez-pinzon",
+   "nome": "Vicente Yáñez Pinzón",
+   "vivo": false,
+   "morte": 1514,
+   "morte_texto": "c. 1514",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/victor-vescovo",
+   "nome": "Victor Vescovo",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://thoughteconomics.com/victor-vescovo/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "espaco-e-estratosfera",
+    "montanhas",
+    "oceanos-e-navegacao",
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/vitus-bering",
+   "nome": "Vitus Bering",
+   "vivo": false,
+   "morte": 1741,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/vivian-fuchs",
+   "nome": "Vivian Fuchs",
+   "vivo": false,
+   "morte": 1999,
+   "fontes": [
+    "https://falklandsbiographies.org/biographies/fuchs_sir"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/wally-herbert",
+   "nome": "Wally Herbert",
+   "vivo": false,
+   "morte": 2007,
+   "fontes": [
+    "https://www.upi.com/Top_News/2007/06/13/Wally-Herbert-polar-explorer-dies/75011181769327/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/walter-bonatti",
+   "nome": "Walter Bonatti",
+   "vivo": false,
+   "morte": 2011,
+   "fontes": [
+    "https://thebmc.co.uk/walter-bonatti-1930-2011"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/walter-harper",
+   "nome": "Walter Harper",
+   "vivo": false,
+   "morte": 1918,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/wanda-rutkiewicz",
+   "nome": "Wanda Rutkiewicz",
+   "vivo": false,
+   "morte": 1992,
+   "fontes": [
+    "https://explorersweb.com/kangchenjunga-1992-wanda-rutkiewicz/"
+   ],
+   "nota": "desaparecida em 1992; corpo não encontrado, segundo a fonte aberta",
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/wilfred-thesiger",
+   "nome": "Wilfred Thesiger",
+   "vivo": false,
+   "morte": 2003,
+   "fontes": [
+    "https://www.irishtimes.com/news/latter-day-lawrence-of-arabia-and-famed-explorer-1.372318"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/willem-barentsz",
+   "nome": "Willem Barentsz",
+   "vivo": false,
+   "morte": 1597,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "polos"
+   ]
+  },
+  {
+   "endereco": "/explorers/william-beebe",
+   "nome": "William Beebe",
+   "vivo": false,
+   "morte": 1962,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "oceanos-e-navegacao",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/william-bligh",
+   "nome": "William Bligh",
+   "vivo": false,
+   "morte": 1817,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "oceanos-e-navegacao"
+   ]
+  },
+  {
+   "endereco": "/explorers/william-clark",
+   "nome": "William Clark",
+   "vivo": false,
+   "morte": 1838,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/william-lambton",
+   "nome": "William Lambton",
+   "vivo": false,
+   "morte": 1823,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/william-more-gabb",
+   "nome": "William More Gabb",
+   "vivo": false,
+   "morte": 1878,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/xuanzang",
+   "nome": "Xuanzang",
+   "vivo": false,
+   "morte": 664,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/xu-xiake",
+   "nome": "Xu Xiake",
+   "vivo": false,
+   "morte": 1641,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia",
+    "montanhas"
+   ]
+  },
+  {
+   "endereco": "/explorers/yeda-pessoa-de-castro",
+   "nome": "Yeda Pessoa de Castro",
+   "vivo": true,
+   "morte": null,
+   "fontes": [
+    "https://aloalobahia.com/noticias/2025/12/13/etnolinguista-e-professora-yeda-pessoa-de-castro-recebera-titulo-de-doutora-honoris-causa-da-uneb/"
+   ],
+   "base": "fonte aberta em 29/12/2026",
+   "area": [
+    "ciencia",
+    "sertao-e-povos-indigenas"
+   ]
+  },
+  {
+   "endereco": "/explorers/ynes-mexia",
+   "nome": "Ynés Mexía",
+   "vivo": false,
+   "morte": 1938,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "ciencia",
+    "selvas-e-florestas-tropicais"
+   ]
+  },
+  {
+   "endereco": "/explorers/york",
+   "nome": "York (Lewis e Clark)",
+   "vivo": false,
+   "morte": null,
+   "nota": "depois de 1815, segundo o cartão",
+   "base": "época em que viveu",
+   "area": [
+    "desertos-e-grandes-travessias",
+    "rios-e-grandes-descidas"
+   ]
+  },
+  {
+   "endereco": "/explorers/yuri-gagarin",
+   "nome": "Yuri Gagarin",
+   "vivo": false,
+   "morte": 1968,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "espaco-e-estratosfera"
+   ]
+  },
+  {
+   "endereco": "/explorers/zakaria-goneim",
+   "nome": "Zakaria Goneim",
+   "vivo": false,
+   "morte": 1959,
+   "nota": "1959, segundo o cartão e o guia de Saqqara",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "cavernas-e-mundo-subterraneo",
+    "ciencia"
+   ]
+  },
+  {
+   "endereco": "/explorers/zhang-qian",
+   "nome": "Zhang Qian",
+   "vivo": false,
+   "morte": null,
+   "nota": "ano antes de Cristo em morte_texto",
+   "morte_texto": "c. 114 a.C.",
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  },
+  {
+   "endereco": "/explorers/zheng-he",
+   "nome": "Zheng He",
+   "vivo": false,
+   "morte": 1433,
+   "base": "ano do cartão da WAS",
+   "area": [
+    "desertos-e-grandes-travessias"
+   ]
+  }
+ ],
+ "so_em_herois_invisiveis": [
+  {
+   "endereco": "/explorers/abraham-zacuto",
+   "nome": "Abraão Zacuto",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1515,
+   "morte_texto": "c. 1515",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/abraham-ortelius",
+   "nome": "Abraham Ortelius",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1598,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/adela-breton",
+   "nome": "Adela Breton",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1923,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/ahmad-ibn-majid",
+   "nome": "Ahmad ibn Majid",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1500,
+   "morte_texto": "c. 1500",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/al-idrisi",
+   "nome": "Al-Idrisi",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1165,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/bartolomeu-de-gusmao",
+   "nome": "Bartolomeu de Gusmão",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1724,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/bungaree",
+   "nome": "Bungaree",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1830,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/colin-archer",
+   "nome": "Colin Archer",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1921,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/elizabeth-gould",
+   "nome": "Elizabeth Gould",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1841,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/eratosthenes",
+   "nome": "Eratóstenes",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": null,
+   "morte_texto": "194 a.C.",
+   "nota": "ano antes de Cristo em morte_texto",
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/frances-anne-hopkins",
+   "nome": "Frances Anne Hopkins",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1919,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/francis-beaufort",
+   "nome": "Francis Beaufort",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1857,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/gerardus-mercator",
+   "nome": "Gerardus Mercator",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1594,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/govindoo",
+   "nome": "Govindoo",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; ativo até a década de 1850",
+   "base": "época em que viveu",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/ino-tadataka",
+   "nome": "Inō Tadataka",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1818,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/jeanne-baret",
+   "nome": "Jeanne Baret",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1807,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/john-harrison",
+   "nome": "John Harrison",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1776,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/john-sakeouse",
+   "nome": "John Sakeouse",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1819,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/jose-joaquim-freire",
+   "nome": "José Joaquim Freire",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1847,
+   "fontes": [
+    "https://webpages.ciencias.ulisboa.pt/~ajalmeida/Museu%20Bocage.pdf"
+   ],
+   "nota": "o cartão diz \"1840s\"; uma fonte dá 1847",
+   "base": "fonte aberta em 29/12/2026",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/kawahara-keiga",
+   "nome": "Kawahara Keiga",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1860,
+   "morte_texto": "c. 1860",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/jane-franklin",
+   "nome": "Lady Jane Franklin",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1875,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/luigi-balugani",
+   "nome": "Luigi Balugani",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1771,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/malinche",
+   "nome": "Malinche (Doña Marina)",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1529,
+   "morte_texto": "c. 1529",
+   "nota": "ano aproximado",
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/maria-sibylla-merian",
+   "nome": "Maria Sibylla Merian",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1717,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/martin-waldseemuller",
+   "nome": "Martin Waldseemüller",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1520,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/matteo-ricci",
+   "nome": "Matteo Ricci",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1610,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/pedro-nunes",
+   "nome": "Pedro Nunes",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1578,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/pei-xiu",
+   "nome": "Pei Xiu",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 271,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/piri-reis",
+   "nome": "Piri Reis",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1553,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/ptolemy",
+   "nome": "Ptolomeu",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 170,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/sacagawea",
+   "nome": "Sacagawea",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1812,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/samuel-fritz",
+   "nome": "Samuel Fritz",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1725,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/shaikh-zain-ud-din",
+   "nome": "Shaikh Zain ud-Din",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": null,
+   "nota": "sem ano no cartão; ativo até 1782",
+   "base": "época em que viveu",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/sydney-parkinson",
+   "nome": "Sydney Parkinson",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1771,
+   "base": "ano do cartão da WAS",
+   "area": []
+  },
+  {
+   "endereco": "/explorers/tupaia",
+   "nome": "Tupaia",
+   "tambem_em": "herois-invisiveis",
+   "vivo": false,
+   "morte": 1770,
+   "base": "ano do cartão da WAS",
+   "area": []
+  }
+ ]
+}
