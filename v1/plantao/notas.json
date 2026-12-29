@@ -1,6 +1,49 @@
 {
- "atualizado": "2026-12-29T14:01+00:00",
+ "atualizado": "2026-12-29T17:10+00:00",
  "notas": [
+  {
+   "id": "d2b4c222e4",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-2-kayaking-solo-kamchatka-bering-strait/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T08:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Russo rema cerca de 3.830 km de caiaque da Kamchatka ao estreito de Bering e fica em 2º no top 10 de 2026",
+     "resumo": [
+      "O guia de caiaque russo Ivan Klochkov remou 124 dias pela costa selvagem do Pacífico Norte, de Petropavlovsk-Kamchatsky, na Kamchatka, até Uelen, na Chukotka, logo depois do cabo Dejniov, no estreito de Bering. O ExplorersWeb pôs a viagem em 2º lugar entre as expedições de 2026.",
+      "O pai o acompanhou nos primeiros cerca de 630 km; o resto, mais de 3.000 km, ele fez sozinho, entre falésias sem lugar para desembarcar, neblina e mar grosso. Muitos ursos-pardos rondaram seus acampamentos, e ele cercou a barraca com uma cerca elétrica; na Chukotka encontrou também ursos-polares."
+     ],
+     "alt": "Costa da Kamchatka, no extremo leste da Rússia"
+    },
+    "en": {
+     "titulo": "Russian paddles about 3,830 km by kayak from Kamchatka to the Bering Strait, ranked #2 of 2026",
+     "resumo": [
+      "Russian kayak guide Ivan Klochkov paddled for 124 days along the wild North Pacific coast, from Petropavlovsk-Kamchatsky, in Kamchatka, to Uelen, in Chukotka, just past Cape Dezhnev on the Bering Strait. ExplorersWeb ranked the journey second among the expeditions of 2026.",
+      "His father joined him for the first 630 km or so; he paddled the remaining 3,000-plus km alone, past cliffs with nowhere to land, through fog and rough seas. Many brown bears investigated his camps, so he ringed his tent with an electric fence; in Chukotka he also met polar bears."
+     ],
+     "alt": "Coast of Kamchatka, in Russia’s far east"
+    },
+    "es": {
+     "titulo": "Un ruso rema unos 3830 km en kayak de Kamchatka al estrecho de Bering y queda 2.º en el top 10 de 2026",
+     "resumo": [
+      "El guía de kayak ruso Ivan Klochkov remó 124 días por la costa salvaje del Pacífico Norte, desde Petropávlovsk-Kamchatski, en Kamchatka, hasta Uelen, en Chukotka, justo después del cabo Dezhnev, en el estrecho de Bering. ExplorersWeb puso el viaje en el 2.º lugar entre las expediciones de 2026.",
+      "Su padre lo acompañó los primeros 630 km, más o menos; el resto, más de 3000 km, lo hizo solo, entre acantilados sin lugar para desembarcar, niebla y mar agitado. Muchos osos pardos rondaron sus campamentos y rodeó la tienda con una cerca eléctrica; en Chukotka también se cruzó con osos polares."
+     ],
+     "alt": "Costa de Kamchatka, en el extremo oriental de Rusia"
+    },
+    "fr": {
+     "titulo": "Un Russe pagaie environ 3 830 km en kayak du Kamtchatka au détroit de Béring, 2ᵉ du top 10 de 2026",
+     "resumo": [
+      "Le guide de kayak russe Ivan Klochkov a pagayé 124 jours le long de la côte sauvage du Pacifique Nord, de Petropavlovsk-Kamtchatski, au Kamtchatka, jusqu’à Ouelen, en Tchoukotka, juste après le cap Dejnev, sur le détroit de Béring. ExplorersWeb a classé le voyage 2ᵉ parmi les expéditions de 2026.",
+      "Son père l’a accompagné sur les quelque 630 premiers kilomètres ; il a fait seul les plus de 3 000 km restants, le long de falaises sans endroit où accoster, dans le brouillard et une mer forte. De nombreux ours bruns ont rôdé autour de ses camps, et il a entouré sa tente d’une clôture électrique ; en Tchoukotka, il a aussi croisé des ours polaires."
+     ],
+     "alt": "Côte du Kamtchatka, dans l’Extrême-Orient russe"
+    }
+   }
+  },
   {
    "id": "9dbf9ecb5c",
    "cat": "terra",

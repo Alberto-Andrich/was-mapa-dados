@@ -1,0 +1,46 @@
+{
+ "slug": "kamchatka-bering-strait-solo-kayak",
+ "ligado": false,
+ "noAr": false,
+ "data": "2026-12-29T14:02:00-03:00",
+ "cats": [
+  "aventura",
+  "oceanos"
+ ],
+ "notas": [
+  "d2b4c222e4"
+ ],
+ "foto": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Kap_Deschnjow_4_2014-08-17-10b4a76b",
+ "foco": "50% 55%",
+ "revisor": "Alberto Andrich",
+ "t": {
+  "pt": {
+   "assunto": "Aventura no mar",
+   "titulo": "Da Kamchatka ao fim da Ásia, sozinho num caiaque",
+   "resumo": "O guia russo Ivan Klochkov remou cerca de 3.830 km em 124 dias, de Petropavlovsk-Kamchatsky até Uelen, junto ao cabo Dejniov, no estreito de Bering. Passou por neblina, ressaca, gelo e uns 150 ursos-pardos. O ExplorersWeb pôs a viagem em 2º lugar entre as expedições de 2026.",
+   "alt": "Morros verdes e encostas claras descem até o mar azul no cabo Dejniov, sob um céu com poucas nuvens",
+   "credito": "Foto: Ansgar Walk, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "en": {
+   "assunto": "Sea adventure",
+   "titulo": "From Kamchatka to the end of Asia, alone in a kayak",
+   "resumo": "Russian guide Ivan Klochkov paddled about 3,830 km in 124 days, from Petropavlovsk-Kamchatsky to Uelen, next to Cape Dezhnev on the Bering Strait. He came through fog, surf, ice and some 150 brown bears. ExplorersWeb ranked the journey second among the expeditions of 2026.",
+   "alt": "Green hills and pale slopes run down to the blue sea at Cape Dezhnev, under a sky with a few clouds",
+   "credito": "Photo: Ansgar Walk, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  "es": {
+   "assunto": "Aventura en el mar",
+   "titulo": "De Kamchatka al fin de Asia, solo en un kayak",
+   "resumo": "El guía ruso Ivan Klochkov remó unos 3830 km en 124 días, de Petropávlovsk-Kamchatski a Uelen, junto al cabo Dezhnev, en el estrecho de Bering. Pasó por niebla, resaca, hielo y unos 150 osos pardos. ExplorersWeb puso el viaje en el 2.º lugar entre las expediciones de 2026.",
+   "alt": "Colinas verdes y laderas claras bajan hasta el mar azul en el cabo Dezhnev, bajo un cielo con pocas nubes",
+   "credito": "Foto: Ansgar Walk, CC BY-SA 3.0, vía Wikimedia Commons"
+  },
+  "fr": {
+   "assunto": "Aventure en mer",
+   "titulo": "Du Kamtchatka au bout de l’Asie, seul en kayak",
+   "resumo": "Le guide russe Ivan Klochkov a pagayé environ 3 830 km en 124 jours, de Petropavlovsk-Kamtchatski à Ouelen, près du cap Dejnev, sur le détroit de Béring. Il a traversé le brouillard, le ressac, la glace et quelque 150 ours bruns. ExplorersWeb a classé le voyage 2ᵉ parmi les expéditions de 2026.",
+   "alt": "Des collines vertes et des pentes claires descendent vers la mer bleue au cap Dejnev, sous un ciel peu nuageux",
+   "credito": "Photo : Ansgar Walk, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ }
+}
