@@ -7,7 +7,7 @@
 | Rio na floresta amazônica | Um civil entre militares | James Martins, CC BY 3.0 |
 | Ilha do Cardoso (1600 x 1200) | A floresta na sala de casa | Douglas Felix, CC BY-SA 4.0 |
 | Caverna Temimina (1600 x 1063), `Caverna_Temimina_por_D_bora_Ponce__31_` | Ensinar a ir para o mato | Débora Ponce, CC BY-SA 4.0 |
-| Cume do Aconcágua | cartão | Alberto Andrich / WAS, março de 2013 |
+| Aconcágua, capa da galeria aérea | cartão | Alberto Andrich / WAS |
 | Caverna de Santana | cartão | Jader Vinícius da Silva Pereira, CC BY-SA 4.0 |
 | Vila do Abraão | cartão | Zezinho68, CC BY-SA 4.0 |
 

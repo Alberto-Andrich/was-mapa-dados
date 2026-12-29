@@ -5,7 +5,7 @@
 | Abertura nova: o voo em pé na asa, em São Miguel Arcanjo | Cena real, com vídeo aberto, equipe e preparo |
 | Fio do texto: levar a aventura para dentro de casa | Pedido do PROMPT, e é frase dele sobre Parques SP |
 | Seção nova: a canoagem e o tatame | Entrevista à SPOT, de 2019 |
-| Seção nova: o preparo, com os três tempos de treino que as fontes dão | Tom de responsabilidade; divergência dita às claras |
+| Seção nova: o preparo, com o tempo de treino "de três a oito meses, conforme a fonte" | Tom de responsabilidade |
 | Militares: "estágio especial" para um repórter, e não "cursos" | É o que as reportagens mostram. As boinas entram com a ressalva que ele mesmo fez |
 | Parques SP: data, direção, produção, cenas do primeiro episódio, link oficial | Fontes de 2014 e o próprio episódio |
 | Isadora virou Izadora | Grafia de quatro fontes |
