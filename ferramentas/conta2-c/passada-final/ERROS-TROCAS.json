@@ -1,0 +1,326 @@
+[
+ {
+  "tema": "Deriva do Polaris",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "cms:charles-francis-hall:corpo",
+  "onde": "CMS exploradores: charles-francis-hall, campo corpo",
+  "motivo": "As contas vão de 1.200 a 1.800 milhas",
+  "fonte": "https://assets.atlasobscura.com/articles/tookoolito-inuit-explorer-arctic (1.200 milhas); https://blogs.cardiff.ac.uk/arctic-relations/the-polaris-expedition-and-the-problem-of-bias-in-arctic-exploration-history (1.500); https://www.nationalgeographic.com/history/history-magazine/article/murder-mystery-ship-polaris-arctic-north-pole (1.800)",
+  "antes": {
+   "pt": "derivaram cerca de 2.900 quilômetros durante seis meses",
+   "en": "drifted about 2,900 kilometres over six months",
+   "es": "derivaron unos 2.900 kilómetros durante seis meses",
+   "fr": "dérivèrent sur environ 2 900 kilomètres pendant six mois"
+  },
+  "depois": {
+   "pt": "derivaram durante seis meses, por uma distância que as fontes põem entre cerca de 1.900 e 2.900 quilômetros",
+   "en": "drifted for six months, over a distance that sources put at between about 1,900 and 2,900 kilometres",
+   "es": "derivaron durante seis meses, a lo largo de una distancia que las fuentes sitúan entre unos 1.900 y 2.900 kilómetros",
+   "fr": "dérivèrent pendant six mois, sur une distance que les sources situent entre environ 1 900 et 2 900 kilomètres"
+  }
+ },
+ {
+  "tema": "Deriva do Polaris",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "cms:charles-francis-hall:corpo",
+  "onde": "CMS exploradores: charles-francis-hall, campo corpo (número em destaque)",
+  "motivo": "O destaque dava um número só; conferir no celular se cabe na caixa",
+  "fonte": "https://assets.atlasobscura.com/articles/tookoolito-inuit-explorer-arctic (1.200 milhas); https://blogs.cardiff.ac.uk/arctic-relations/the-polaris-expedition-and-the-problem-of-bias-in-arctic-exploration-history (1.500); https://www.nationalgeographic.com/history/history-magazine/article/murder-mystery-ship-polaris-arctic-north-pole (1.800)",
+  "antes": {
+   "pt": "<div class='dw-stat-n'>2.900 km</div>",
+   "en": "<div class='dw-stat-n'>2,900 km</div>",
+   "es": "<div class='dw-stat-n'>2.900 km</div>",
+   "fr": "<div class='dw-stat-n'>2 900 km</div>"
+  },
+  "depois": {
+   "pt": "<div class='dw-stat-n'>1.900 a 2.900 km</div>",
+   "en": "<div class='dw-stat-n'>1,900 to 2,900 km</div>",
+   "es": "<div class='dw-stat-n'>1.900 a 2.900 km</div>",
+   "fr": "<div class='dw-stat-n'>1 900 à 2 900 km</div>"
+  }
+ },
+ {
+  "tema": "Deriva do Polaris",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/mini/mini-mapa-v154.js",
+   "v1/mini/mini-mapa-destinos-v93.js",
+   "v1/mini/mini-mapa-aventureiros-v9.js",
+   "v1/mapa-rotas-v5.json",
+   "v1/rotas-indice-v2.json",
+   "v1/rotas-indice.json",
+   "v1/globo-tempo/globo-tempo-dados.json",
+   "v1/linha-do-tempo/linha-do-tempo-detalhes.json",
+   "v1/linha-do-tempo/linha-do-tempo-fr.json"
+  ],
+  "motivo": "Mapas, índice de rotas, globo e linha do tempo",
+  "fonte": "https://assets.atlasobscura.com/articles/tookoolito-inuit-explorer-arctic (1.200 milhas); https://blogs.cardiff.ac.uk/arctic-relations/the-polaris-expedition-and-the-problem-of-bias-in-arctic-exploration-history (1.500); https://www.nationalgeographic.com/history/history-magazine/article/murder-mystery-ship-polaris-arctic-north-pole (1.800)",
+  "antes": {
+   "pt": "derivaram cerca de 2.900 km em seis meses",
+   "en": "drifted some 2,900 km in six months",
+   "es": "derivaron unos 2.900 km en seis meses",
+   "fr": "dérivent sur environ 2 900 km en six mois"
+  },
+  "depois": {
+   "pt": "derivaram de 1.900 a 2.900 km, conforme a fonte, em seis meses",
+   "en": "drifted 1,900 to 2,900 km, depending on the source, in six months",
+   "es": "derivaron de 1.900 a 2.900 km, según la fuente, en seis meses",
+   "fr": "dérivent sur 1 900 à 2 900 km, selon les sources, en six mois"
+  },
+  "contagem": {
+   "v1/mini/mini-mapa-v154.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/mini/mini-mapa-destinos-v93.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/mini/mini-mapa-aventureiros-v9.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/mapa-rotas-v5.json": {
+    "pt": 1,
+    "en": 0,
+    "es": 0,
+    "fr": 0
+   },
+   "v1/rotas-indice-v2.json": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/rotas-indice.json": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/globo-tempo/globo-tempo-dados.json": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/linha-do-tempo/linha-do-tempo-detalhes.json": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 0
+   },
+   "v1/linha-do-tempo/linha-do-tempo-fr.json": {
+    "pt": 0,
+    "en": 0,
+    "es": 0,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Deriva do Polaris",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/linha-do-tempo/linha-do-tempo-detalhes.json"
+  ],
+  "motivo": "Texto longo da linha do tempo, achado na segunda leitura",
+  "fonte": "https://assets.atlasobscura.com/articles/tookoolito-inuit-explorer-arctic (1.200 milhas); https://blogs.cardiff.ac.uk/arctic-relations/the-polaris-expedition-and-the-problem-of-bias-in-arctic-exploration-history (1.500); https://www.nationalgeographic.com/history/history-magazine/article/murder-mystery-ship-polaris-arctic-north-pole (1.800)",
+  "antes": {
+   "pt": "depois de cerca de seis meses e uns 2.900 quilômetros",
+   "en": "after about six months and some 2,900 kilometres",
+   "es": "tras unos seis meses y unos 2.900 kilómetros",
+   "fr": "après environ six mois et quelque 2 900 kilomètres"
+  },
+  "depois": {
+   "pt": "depois de cerca de seis meses e uma deriva de 1.900 a 2.900 quilômetros, conforme a fonte",
+   "en": "after about six months and a drift of 1,900 to 2,900 kilometres, depending on the source",
+   "es": "tras unos seis meses y una deriva de 1.900 a 2.900 kilómetros, según la fuente",
+   "fr": "après environ six mois et une dérive de 1 900 à 2 900 kilomètres, selon les sources"
+  },
+  "contagem": {
+   "v1/linha-do-tempo/linha-do-tempo-detalhes.json": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Datas de Zhang Qian",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/mini/mini-mapa-expedicoes-v2.js",
+   "v1/site/wasexphistmapas-1.11.0.js"
+  ],
+  "motivo": "título do mapa",
+  "fonte": "https://research-bulletin.chs.harvard.edu/2014/10/03/hellenistic-information-in-china/ (139 e 126 a.C.); https://snl.no/Zhang_Qian (138 e 125 a.C.)",
+  "antes": {
+   "pt": "As viagens de Zhang Qian, 138–126 a.C.",
+   "en": "Zhang Qian’s journeys, 138–126 BC",
+   "es": "Los viajes de Zhang Qian, 138–126 a. C.",
+   "fr": "Les voyages de Zhang Qian, 138–126 av. J.-C."
+  },
+  "depois": {
+   "pt": "As viagens de Zhang Qian, de 139 ou 138 a 126 ou 125 a.C.",
+   "en": "Zhang Qian’s journeys, 139 or 138 to 126 or 125 BC",
+   "es": "Los viajes de Zhang Qian, de 139 o 138 a 126 o 125 a. C.",
+   "fr": "Les voyages de Zhang Qian, de 139 ou 138 à 126 ou 125 av. J.-C."
+  },
+  "contagem": {
+   "v1/mini/mini-mapa-expedicoes-v2.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/site/wasexphistmapas-1.11.0.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Datas de Zhang Qian",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/mini/mini-mapa-expedicoes-v2.js",
+   "v1/site/wasexphistmapas-1.11.0.js"
+  ],
+  "motivo": "ponto Chang’an",
+  "fonte": "https://research-bulletin.chs.harvard.edu/2014/10/03/hellenistic-information-in-china/ (139 e 126 a.C.); https://snl.no/Zhang_Qian (138 e 125 a.C.)",
+  "antes": {
+   "pt": "De onde Zhang Qian partiu em 138 a.C. e aonde voltou em 126 a.C., perto da atual Xi’an.",
+   "en": "Where Zhang Qian set out in 138 BC and returned in 126 BC, near today’s Xi’an.",
+   "es": "De donde Zhang Qian partió en 138 a. C. y adonde volvió en 126 a. C., cerca de la actual Xi’an.",
+   "fr": "D’où Zhang Qian partit en 138 av. J.-C. et où il revint en 126 av. J.-C., près de l’actuelle Xi’an."
+  },
+  "depois": {
+   "pt": "De onde Zhang Qian partiu, em 139 ou 138 a.C., e aonde voltou, em 126 ou 125 a.C., conforme a fonte. Chang’an fica perto da atual Xi’an.",
+   "en": "Where Zhang Qian set out, in 139 or 138 BC, and returned, in 126 or 125 BC, depending on the source. Chang’an is near today’s Xi’an.",
+   "es": "De donde Zhang Qian partió, en 139 o 138 a. C., y adonde volvió, en 126 o 125 a. C., según la fuente. Chang’an está cerca de la actual Xi’an.",
+   "fr": "D’où Zhang Qian partit, en 139 ou 138 av. J.-C., et où il revint, en 126 ou 125 av. J.-C., selon les sources. Chang’an se trouve près de l’actuelle Xi’an."
+  },
+  "contagem": {
+   "v1/mini/mini-mapa-expedicoes-v2.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/site/wasexphistmapas-1.11.0.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Datas de Zhang Qian",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/mini/mini-mapa-expedicoes-v2.js",
+   "v1/site/wasexphistmapas-1.11.0.js"
+  ],
+  "motivo": "linha da ida",
+  "fonte": "https://research-bulletin.chs.harvard.edu/2014/10/03/hellenistic-information-in-china/ (139 e 126 a.C.); https://snl.no/Zhang_Qian (138 e 125 a.C.)",
+  "antes": {
+   "pt": "Ida, pelo norte do Taklamakan, 138–c. 128 a.C.",
+   "en": "Outward, north of the Taklamakan, 138–c. 128 BC",
+   "es": "Ida, por el norte del Taklamakán, 138–c. 128 a. C.",
+   "fr": "Aller, au nord du Taklamakan, 138–v. 128 av. J.-C."
+  },
+  "depois": {
+   "pt": "Ida, pelo norte do Taklamakan, 139/138–c. 128 a.C.",
+   "en": "Outward, north of the Taklamakan, 139/138–c. 128 BC",
+   "es": "Ida, por el norte del Taklamakán, 139/138–c. 128 a. C.",
+   "fr": "Aller, au nord du Taklamakan, 139/138–v. 128 av. J.-C."
+  },
+  "contagem": {
+   "v1/mini/mini-mapa-expedicoes-v2.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/site/wasexphistmapas-1.11.0.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Datas de Zhang Qian",
+  "veredito": "FONTES DIVERGEM",
+  "tipo": "arquivo",
+  "onde": [
+   "v1/mini/mini-mapa-expedicoes-v2.js",
+   "v1/site/wasexphistmapas-1.11.0.js"
+  ],
+  "motivo": "linha da volta",
+  "fonte": "https://research-bulletin.chs.harvard.edu/2014/10/03/hellenistic-information-in-china/ (139 e 126 a.C.); https://snl.no/Zhang_Qian (138 e 125 a.C.)",
+  "antes": {
+   "pt": "Volta, pelo sul do Taklamakan, até 126 a.C.",
+   "en": "Return, south of the Taklamakan, to 126 BC",
+   "es": "Vuelta, por el sur del Taklamakán, hasta 126 a. C.",
+   "fr": "Retour, au sud du Taklamakan, jusqu’en 126 av. J.-C."
+  },
+  "depois": {
+   "pt": "Volta, pelo sul do Taklamakan, até 126 ou 125 a.C.",
+   "en": "Return, south of the Taklamakan, to 126 or 125 BC",
+   "es": "Vuelta, por el sur del Taklamakán, hasta 126 o 125 a. C.",
+   "fr": "Retour, au sud du Taklamakan, jusqu’en 126 ou 125 av. J.-C."
+  },
+  "contagem": {
+   "v1/mini/mini-mapa-expedicoes-v2.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   },
+   "v1/site/wasexphistmapas-1.11.0.js": {
+    "pt": 1,
+    "en": 1,
+    "es": 1,
+    "fr": 1
+   }
+  }
+ },
+ {
+  "tema": "Xu Xiake",
+  "veredito": "ERRO (pequeno, de busca)",
+  "tipo": "cms:xu-xiake:descricao-seo+corpo",
+  "onde": "CMS exploradores: xu-xiake, campo descricao-seo, e a mesma frase nos dados schema.org dentro do corpo",
+  "motivo": "A descrição sugere que ele chegou à nascente; ele apontou o braço certo",
+  "fonte": "https://www.chinadaily.com.cn/a/202506/26/WS685c989ba310a04af22c8884_4.html; perfil da WAS em /explorers/xu-xiake, que diz que ele quase com certeza nunca foi à nascente",
+  "antes": {
+   "pt": "Lijiang, a nascente do Yangtze e o diário.",
+   "en": "Lijiang, the Yangtze source, the diary.",
+   "es": "Lijiang, el origen del Yangtsé y el diario.",
+   "fr": "Lijiang, la source du Yangzi, le journal."
+  },
+  "depois": {
+   "pt": "Lijiang, o braço principal do Yangtze e o diário.",
+   "en": "Lijiang, the main branch of the Yangtze, the diary.",
+   "es": "Lijiang, el brazo principal del Yangtsé y el diario.",
+   "fr": "Lijiang, le bras principal du Yangzi, le journal."
+  }
+ }
+]
