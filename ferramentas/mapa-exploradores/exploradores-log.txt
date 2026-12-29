@@ -1,13 +1,15 @@
-publicados 356 | no mapa 335 | sem ponto 21 | SEM REGISTRO 0
-por precisão: {'cidade': 275, 'regiao': 39, 'pais': 15, 'disputado': 23, 'desconhecido': 4}
-por confirmação: {'forte': 136, 'segunda': 131, 'sem_confirmacao': 89}
-por categoria: Oceanos e navegação 60, Polos 57, Desertos e grandes travessias 53, Ciência 49, Montanhas 35, Heróis Invisíveis 25, Aviação 19, Sertão e povos indígenas 17, Rios e grandes descidas 14, Espaço e estratosfera 11, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
-{'sem ponto': 21}
+publicados 376 | no mapa 352 | sem ponto 24 | SEM REGISTRO 0
+por precisão: {'pais': 16, 'cidade': 289, 'desconhecido': 6, 'regiao': 40, 'disputado': 25}
+por confirmação: {'forte': 156, 'segunda': 133, 'sem_confirmacao': 87}
+por categoria: Ciência 59, Oceanos e navegação 58, Polos 57, Desertos e grandes travessias 53, Montanhas 36, Heróis Invisíveis 35, Aviação 19, Sertão e povos indígenas 17, Rios e grandes descidas 14, Espaço e estratosfera 12, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
+{'sem ponto': 24}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
 ERROS de conferência (fora do mapa):
 registro pronto, perfil ainda não publicado:
+  beto-pandiani
+  igor-bely
 atenção:
   abdullah-susi: sem anos no kicker nem nos dados para o Google
   kintup: sem anos no kicker nem nos dados para o Google
 fichas, lugares da vida e teses:
-  com ficha 356 | com lugares 351 | com teses 24
+  com ficha 378 | com lugares 373 | com teses 24
