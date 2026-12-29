@@ -15,7 +15,7 @@ página: https://commons.wikimedia.org/wiki/File:Eratosthenes_Teaching_in_Alexan
 crédito: Bernardo Strozzi, 1635 / Wikimedia Commons, domínio público
 original: 1070 x 856
 chave: Eratosthenes_Teaching_in_Alexandria__Bernardo_Strozzi__Montr-234a8b0b
-já no repositório: 1600
+já no repositório: 1600, 800
 
 [h4]
 arquivo: Harrison H4 chronometer.jpg
@@ -47,7 +47,7 @@ página: https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg
 crédito: autor desconhecido, 1958 ou 1959 / Wikimedia Commons, domínio público
 original: 5665 x 4560
 chave: Bathyscaphe_Trieste-ef2f14b
-já no repositório: 1600
+já no repositório: 1600, 800
 
 [14bis]
 arquivo: 14-bis de Alberto Santos Dumont.jpg
@@ -71,4 +71,4 @@ página: https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1
 crédito: NASA, 1966, restauração de Adam Cuerden / Wikimedia Commons, domínio público
 original: 3173 x 4000
 chave: Katherine_Johnson_at_NASA__in_1966-3aecafd0
-já no repositório: não, gerar
+já no repositório: 1600, 800
