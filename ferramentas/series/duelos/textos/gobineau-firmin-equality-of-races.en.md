@@ -1,11 +1,11 @@
 ---
 slug: gobineau-firmin-equality-of-races
 idioma: en
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Gobineau v Firmin: the equality of human races"
+titulo: "Gobineau vs. Firmin: the equality of human races"
 pergunta: "Are some human races superior to others?"
-titulo-seo: "Are some races superior? Gobineau v Firmin | WAS"
+titulo-seo: "Are some races superior? Gobineau vs. Firmin | WAS"
 descricao-seo: "Gobineau wrote that races were unequal and Brazilians would vanish. In Paris, the Haitian Anténor Firmin checked the measurements and proved him wrong."
 chapeu: "Duel of Ideas · Rio de Janeiro and Paris"
 lado-a: "Arthur de Gobineau (1816 to 1882), French writer and diplomat"
@@ -59,12 +59,12 @@ He thinks of opening the debate. But would they not see him as “an intruder”
 ### Arthur de Gobineau
 **Human races are unequal, and mixture leads peoples into decline.**
 
-Gobineau published his *Essay on the Inequality of the Human Races* in four volumes, from 1853 to 1855. In 1869 he was sent to Rio as France’s minister, against his will. He stayed 14 months. He saw Emperor Pedro II at least twice a week, and the two became friends. The people he did not like: everyone there, he wrote to his sister, was more or less mulatto. In an article of 1874 he predicted that Brazilians, being mixed, would vanish in under 200 years. The cure would be to bring in Europeans. This has a name: racism, dressed as science.
+Gobineau published his *Essay on the Inequality of the Human Races* in four volumes, from 1853 to 1855. In 1869 he was sent to Rio as France’s minister, against his will. He stayed 14 months. He saw Emperor Pedro II at least twice a week, and the two became friends. The people he did not like: everyone there, he wrote to his sister, was more or less mulatto. In an article of 1874 he predicted that Brazilians, being mixed, would vanish in under 200 years. The cure would be to bring in Europeans. It was racism dressed as science.
 
 ### Anténor Firmin
 **The races are equal, and the measurements used to deny it prove nothing.**
 
-Firmin was born in Cap-Haïtien in 1850, into a working-class family. He was a school inspector and represented Haiti in Caracas and in Paris. His country had been born from a revolt of enslaved people. In the preface to his book he asks whether it is natural to see, seated in the same society, men whom its science declares unequal. The reply he prepared was one of method: he took the anthropologists’ own tables and checked them. The book came out in Paris in 1885, under the title *De l’égalité des races humaines*.
+Firmin was born in Cap-Haïtien in 1850, into a working-class family. He was a school inspector and represented Haiti in Caracas and in Paris. His country had been born from a revolution of enslaved people. In the preface to his book he asks whether it is natural to see, seated in the same society, men whom its science declares unequal. The reply he prepared was one of method: he took the anthropologists’ own tables and checked them. The book came out in Paris in 1885, under the title *De l’égalité des races humaines*.
 
 ## What settled it
 
@@ -93,7 +93,7 @@ Firmin had limits too. He wrote a great deal about ancient Egypt and little abou
 ## Read on
 
 - Near the city where Firmin was born, the fortress of independent Haiti: [Citadelle Laferrière](/destinations/citadelle-laferriere).
-- Another duel over the same falsehood, in New Guinea: [Haeckel v Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Another duel over the same falsehood, in New Guinea: [Haeckel vs. Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - A naturalist who had already rejected the idea of superior races: [Alexander von Humboldt](/explorers/alexander-von-humboldt).
 
 ## Sources

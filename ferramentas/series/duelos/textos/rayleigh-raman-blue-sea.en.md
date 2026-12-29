@@ -1,11 +1,11 @@
 ---
 slug: rayleigh-raman-blue-sea
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Rayleigh v Raman: why is the sea blue?"
+titulo: "Rayleigh vs. Raman: why is the sea blue?"
 pergunta: "Is the sea blue only because it reflects the sky?"
-titulo-seo: "Why is the sea blue? Rayleigh v Raman | WAS"
+titulo-seo: "Why is the sea blue? Rayleigh vs. Raman | WAS"
 descricao-seo: "Lord Rayleigh said the blue of the sea was only the sky reflected. In 1921 C. V. Raman switched off the reflection with a prism, on a ship’s deck."
 chapeu: "Duel of Ideas · Mediterranean and Red Sea"
 lado-a: "Lord Rayleigh (1842 to 1919), English physicist"

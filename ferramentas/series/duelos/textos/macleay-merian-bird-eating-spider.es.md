@@ -1,7 +1,7 @@
 ---
 slug: macleay-merian-bird-eating-spider
 idioma: es
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "MacLeay contra Merian: la araña que come pájaros"
 pergunta: "¿Existe una araña que come pájaros?"
@@ -63,7 +63,7 @@ Sabe lo que eso significa. Casi 150 años antes, una mujer había dibujado esa e
 ### William Sharp MacLeay
 **La tarántula vive bajo tierra y no teje red. No tiene cómo atrapar un pájaro.**
 
-MacLeay era zoólogo y sirvió como diplomático en La Habana. En Cuba observó tarántulas e hizo una prueba: puso un colibrí herido en la madriguera de una de ellas. La araña retrocedió, como si tuviera miedo. Para él, bastaba. No era el único que dudaba. El [barón de Langsdorff](/explorers/barao-de-langsdorff) preguntó en Brasil y le dijeron que la araña comía moscas, hormigas, abejas, avispas y escarabajos.
+MacLeay era zoólogo y sirvió como diplomático en La Habana. En Cuba observó tarántulas e hizo una prueba: hirió a un colibrí y lo metió en la madriguera de una de ellas. La araña no atrapó al ave. Salió del agujero, como si tuviera miedo. Para él, bastaba. No era el único que dudaba. El [barón de Langsdorff](/explorers/barao-de-langsdorff) preguntó en Brasil y le dijeron que la araña comía moscas, hormigas, abejas, avispas y escarabajos.
 
 ### Maria Sibylla Merian
 **En Surinam hay arañas grandes que comen hormigas y, cuando faltan, pajaritos del nido.**
@@ -101,7 +101,7 @@ La araña guardó la disputa en el nombre. El género se llama *Avicularia*, de 
 - El libro que empezó la disputa: [Metamorphosis insectorum Surinamensium](/indicacoes-de-literatura/metamorphosis-insectorum-surinamensium).
 - La selva de allí, hoy: [Reserva Natural de Surinam Central](/destinations/central-suriname-nature-reserve).
 - Un brasileño que dedicó la vida a los colibríes: [Augusto Ruschi](/explorers/augusto-ruschi).
-- Otro sabio de lejos desmentido por quien miró de cerca: [Haeckel x Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Otro sabio de lejos desmentido por quien miró de cerca: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **En el Tribunal de la Historia:** Wallace, que fue con Bates a la Amazonia, tiene su propio proceso. [Darwin o Wallace: ¿de quién fue la idea de la evolución?](/court-of-history/darwin-or-wallace-evolution)
 
 ## Fuentes

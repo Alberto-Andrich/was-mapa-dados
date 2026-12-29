@@ -1,7 +1,7 @@
 ---
 slug: darwin-murray-coral-atolls
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Darwin vs. Murray: how an atoll is born"
 pergunta: "What lies beneath a ring of coral?"
@@ -87,9 +87,9 @@ Murray was wrong on the main point. The ground does sink.
 
 The Enewetak hole was paid for by the United States nuclear weapons programme. The people of the atoll, about 150 of them, had been moved in December 1947 to Ujelang, a far smaller one. One of the 1952 holes was drilled on Elugelab. On 1 November of that year, the first hydrogen bomb wiped that island off the map.
 
-There were 43 tests up to 1958. About 500 people returned in April 1980, to the southern islands. Runit Island is still off limits.
+There were 43 tests up to 1958. As many as 500 people returned in April 1980, to the southern islands. Runit Island is still off limits.
 
-Darwin did not explain everything either. He did not know that in the ice ages the sea falls and rises by more than a hundred metres. In 2020 the geologists André Droxler and Stéphan Jorry proposed that the ring shape comes from this: when the sea is low, rain hollows out the top of the reef, and coral grows back around the rim as the water rises. They would like Darwin’s model taken out of the textbooks. The debate about the ring is still open. The one about whether the volcano sank is not.
+Darwin did not explain everything either. He did not know that in the ice ages the sea falls and rises by more than a hundred metres. In 2020 the geologists André Droxler and Stéphan Jorry proposed that the ring shape comes from this: when the sea is low, rain hollows out the top of the reef, and coral grows back around the rim as the water rises. For them, Darwin’s model is wrong on this point, though every introductory book still carries it. The debate about the ring is still open. The one about whether the volcano sank is not.
 
 ## What people get wrong
 

@@ -1,11 +1,11 @@
 ---
 slug: cuvier-lamarck-ibis-mummies
 idioma: es
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Cuvier x Lamarck: las momias de ibis"
+titulo: "Cuvier contra Lamarck: las momias de ibis"
 pergunta: "¿Cambian las especies con el tiempo?"
-titulo-seo: "¿Cambian las especies? Cuvier x Lamarck y las momias | WAS"
+titulo-seo: "¿Cambian las especies? Cuvier y Lamarck y las momias | WAS"
 descricao-seo: "Momias de ibis traídas de Egipto iguales a las aves de hoy. Para Cuvier, prueba de que las especies no cambian. Para Lamarck, 3.000 años eran poco."
 chapeu: "Duelo de ideas · Egipto y París"
 lado-a: "Georges Cuvier (1769 a 1832), naturalista francés, maestro en comparar esqueletos"
@@ -52,7 +52,7 @@ París, 1802. Tres profesores del Museo de Historia Natural presentan un informe
 
 El informe dice que esos animales son “perfectamente semejantes” a los de hoy. Entre los tres que lo presentan están Georges Cuvier y Jean-Baptiste Lamarck.
 
-Sobre los huesos, los dos están de acuerdo. Sobre lo que quieren decir, discreparán durante más de veinte años. En medio de la disputa queda un ave: el ibis sagrado.
+Sobre los huesos, los dos están de acuerdo. Sobre lo que quieren decir, discreparán hasta la muerte de Lamarck, en 1829. En medio de la disputa queda un ave: el ibis sagrado.
 
 ## Los dos lados
 
@@ -72,7 +72,7 @@ Cuvier tenía la respuesta lista. Un tiempo largo es solo la suma de tiempos cor
 
 El viaje a Egipto trajo una buena prueba, y la época la leyó mal. Cuvier era famoso, hablaba bien y convenció. Para los autores de un estudio de 2018, su peso ayudó a retrasar unas cinco décadas la aceptación de la evolución. En 1859, [Darwin](/explorers/charles-darwin) publicó *El origen de las especies*. Citó a Lamarck entre quienes lo precedieron, aunque consideraba erradas muchas de sus ideas.
 
-La datación por carbono, en 2015, confirmó la edad de las momias: de 2.000 a 3.000 años. Cuvier acertó con el ave, la medida y la edad. Se equivocó en lo principal. Las especies cambian.
+La datación por carbono, en 2015, dio la razón a Cuvier sobre la edad de las momias: de 2.000 a 3.000 años, como máximo. Cuvier acertó con el ave, la medida y la edad. Se equivocó en lo principal. Las especies cambian.
 
 ## Qué quedó de la disputa
 

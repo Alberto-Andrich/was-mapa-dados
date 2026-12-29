@@ -1,11 +1,11 @@
 ---
 slug: kehl-roquette-pinto-mixed-brazil
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Kehl vs Roquette-Pinto: does mixing harm Brazil?"
+titulo: "Kehl vs. Roquette-Pinto: does mixing harm Brazil?"
 pergunta: "Was Brazil’s problem race or disease?"
-titulo-seo: "Eugenics in Brazil: Kehl vs Roquette-Pinto, 1929 | WAS"
+titulo-seo: "Eugenics in Brazil: Kehl vs. Roquette-Pinto, 1929 | WAS"
 descricao-seo: "Renato Kehl said race was Brazil’s trouble. Roquette-Pinto travelled with Rondon, measured 1,700 people and answered: what is missing is health and school."
 chapeu: "Duel of Ideas · Rondônia and Rio de Janeiro"
 lado-a: "Renato Kehl (1889 to 1974), physician, leader of the eugenics movement in Brazil"
@@ -94,7 +94,7 @@ In the sources we read, we found neither the names nor the words of the people w
 - The 1912 journey, the songs on wax and the radio: [Edgard Roquette-Pinto](/explorers/edgard-roquette-pinto).
 - The route he followed, opened by the telegraph: [Cândido Rondon](/explorers/candido-rondon).
 - Five years earlier, in the same backlands: [Rondon and the Nambikwara on the Juruena](/encounters/rondon-nambikwara-juruena).
-- The same argument, in the Pacific: [Haeckel v Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- The same argument, in the Pacific: [Haeckel vs. Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **In the Court of History:** Indigenous people were left out of the 1929 count. They were the ones who had been here longest. [When Did the First People Reach the Americas?](/court-of-history/when-did-the-first-people-reach-the-americas)
 
 ## Sources

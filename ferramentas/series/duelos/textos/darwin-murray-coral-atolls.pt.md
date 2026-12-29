@@ -1,7 +1,7 @@
 ---
 slug: darwin-murray-coral-atolls
 idioma: pt
-estado: "escrito em 28/12/2026, falta a segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Darwin x Murray: como nasce um atol"
 pergunta: "O que existe embaixo de um anel de coral?"
@@ -87,9 +87,9 @@ Murray estava errado no ponto principal. O chão afunda.
 
 Quem pagou o furo de Enewetak foi o programa de armas nucleares dos Estados Unidos. O povo do atol, perto de 150 pessoas, tinha sido levado para Ujelang em dezembro de 1947, uma ilha muito menor. Um dos furos de 1952 foi feito em Elugelab. Em 1º de novembro do mesmo ano, a primeira bomba de hidrogênio apagou essa ilha do mapa.
 
-Foram 43 testes até 1958. Umas 500 pessoas voltaram em abril de 1980, para as ilhas do sul. A ilha de Runit continua proibida.
+Foram 43 testes até 1958. Até 500 pessoas voltaram em abril de 1980, para as ilhas do sul. A ilha de Runit continua proibida.
 
-Darwin também não explicou tudo. Ele não sabia que, nas eras do gelo, o mar desce e sobe mais de cem metros. Em 2020, os geólogos André Droxler e Stéphan Jorry propuseram que a forma de anel vem daí: com o mar baixo, a chuva escava o topo do recife, e o coral volta pelas bordas quando a água sobe. Para eles, o modelo de Darwin deveria sair dos livros. A discussão sobre o anel segue aberta. A de que o vulcão afundou, não.
+Darwin também não explicou tudo. Ele não sabia que, nas eras do gelo, o mar desce e sobe mais de cem metros. Em 2020, os geólogos André Droxler e Stéphan Jorry propuseram que a forma de anel vem daí: com o mar baixo, a chuva escava o topo do recife, e o coral volta pelas bordas quando a água sobe. Para eles, o modelo de Darwin está errado nesse ponto, embora todo livro de introdução ainda o traga. A discussão sobre o anel segue aberta. A de que o vulcão afundou, não.
 
 ## O que se conta errado
 

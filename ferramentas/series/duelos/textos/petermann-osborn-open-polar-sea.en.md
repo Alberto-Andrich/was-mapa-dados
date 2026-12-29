@@ -1,7 +1,7 @@
 ---
 slug: petermann-osborn-open-polar-sea
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "August Petermann vs. Sherard Osborn: was there open sea at the North Pole?"
 pergunta: "Was there an ice-free sea at the North Pole?"

@@ -15,10 +15,11 @@ A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'
 from textos import *
 from commons import chave
 opt=lambda k,d='':next((a.split('=',1)[1] for a in sys.argv if a.startswith(f'--{k}=')),d)
-VER='1.0.0'; DATA='2026-12-28'          # dia da publicação: conferir antes de gerar
-DATAS={}                                 # leva nova: DATA novo, e aqui o dia dos que já estavam no ar, ex.: 'slug':'2026-12-28'
-ORDEM=['haeckel-maclay-human-races','wallace-hampden-flat-earth','agassiz-hartt-muller-amazon-glacier','newton-cassini-shape-of-the-earth','wegener-geologists-continental-drift','muir-pinchot-hetch-hetchy']                                 # ordem da entrada (slugs). O que não estiver aqui entra depois, em ordem de nome
-TX=opt('textos',A+'/../textos'); SAI=opt('sai',A+'/v1-novos/series/duelos')
+VER=opt('ver','1.1.0'); DATA=opt('data','2026-12-28')          # dia da publicação: conferir antes de gerar (--data=AAAA-MM-DD)
+DATAS={s:'2026-12-28' for s in ('haeckel-maclay-human-races','wallace-hampden-flat-earth','agassiz-hartt-muller-amazon-glacier','newton-cassini-shape-of-the-earth','wegener-geologists-continental-drift','muir-pinchot-hetch-hetchy')}   # o dia dos que já estavam no ar
+ORDEM=list(CLASSE)                       # ordem da entrada: a de CLASSE, em textos.py. O que não estiver lá entra depois, em ordem de nome
+OG='1.0.0'                               # número da foto de compartilhamento da entrada, que não mudou
+TX=opt('textos',A+'/../textos'); NOVO=f'{A}/v1-novos/{VER}'; SAI=opt('sai',NOVO+'/series/duelos')
 L=opt('linguas','pt,en,es,fr').split(','); N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en','es':'es','fr':'fr'}
 LOC={'pt':'64deae2f4b5dc28b318084c2','en':'6b084c5316d65d07bf2c66dc','es':'6b084c5316d65d07bf2c66dd','fr':'6b0db0cbbd280a2da6c9d11f'}   # línguas do CMS
 LOCP={'en':'6b084c5316d65d07bf2c66d0','es':'6b084c5316d65d07bf2c66d1','fr':'6b0db0cbbd280a2da6c9d11a'}                              # línguas das páginas
@@ -140,7 +141,7 @@ def fonte(x):
     if not m: return x,''
     return (x[:m.start()].strip(' |:·,<(') or urllib.parse.urlparse(m[1]).netloc),m[1].rstrip('.,;)')
 def fim_de(x):
-    r=raso(x); o=[k for k,p in (('valores','valor|value|valeur'),('pedacos','pedaco|parte|partly|partie|piece|part of|raison|razon'),('prova','prova|prueba|preuve|evidence|proof')) if re.search(p,r)]
+    r=raso(x); o=[k for k,p in (('aberto','abert|abiert|open|ouvert'),('valores','valor|value|valeur'),('pedacos','pedaco|parte|partly|partie|piece|part of|raison|razon'),('prova','prova|prueba|preuve|evidence|proof')) if re.search(p,r)]
     return o[0] if o else None
 
 # ---------- juntar as 4 línguas ----------
@@ -149,7 +150,7 @@ def carrega():
     for a in sorted(os.listdir(TX)) if os.path.isdir(TX) else []:
         m=re.match(r'^([a-z0-9-]+)\.(pt|en|es|fr)\.md$',a)
         if m: G.setdefault(m[1],{})[m[2]]=le_um(f'{TX}/{a}')
-    so=[x for x in opt('so').split(',') if x]; ordem=so or [s for s in ORDEM if s in G]+[s for s in sorted(G) if s not in ORDEM]; D=[]
+    so=[x for x in opt('so').split(',') if x]; ordem=so or [s for s in ORDEM if s in G]+[s for s in sorted(G) if s not in ORDEM]; ordem=[s for s in ordem if s in so or s not in SEGURADOS]; D=[]
     for s in ordem:
         if s not in G: er(s,'não achei os textos'); continue
         falta=[l for l in L if l not in G[s]]
@@ -201,7 +202,7 @@ def parte(d,l):
 FOTOS=json.load(open(opt('imagens',A+'/imagens.json'),encoding='utf8')); MAPAS=json.load(open(opt('mapas',A+'/mapas.json'),encoding='utf8'))
 def acha(base,w):
     """a foto leve no disco: em v1/ ou, se for recorte ou desenho nosso que ainda não subiu, em v1-novos/"""
-    return next((x for x in (f'{R}/v1/{base}-{w}.webp',f'{A}/v1-novos/{base}-{w}.webp') if os.path.exists(x)),None)
+    return next((x for x in (f'{R}/v1/{base}-{w}.webp',f'{NOVO}/{base}-{w}.webp') if os.path.exists(x)),None)
 def foto(d,papel):
     """'casa' = arquivo nosso (recorte, desenho); com 'arquivo' junto, a legenda leva a ligação do original. 'reserva' = ficha usada enquanto a principal não tem versão leve"""
     return ficha(d,papel,FOTOS.get(d['slug'],{}).get(papel))
@@ -288,7 +289,7 @@ def rico(x,l,sl):
 def casos(d,todos):
     o=[p for p in d['tribunal'] if p in IDX]+[c(x) for r,v in PAR if re.search(r,d['slug']) for x in v]; o=[p for p in dict.fromkeys(o) if p in IDX]
     i=[x['slug'] for x in todos].index(d['slug']); resto=[p for p in CASOS if p not in o]
-    return (o+[resto[(i*3+k)%len(resto)] for k in range(max(0,2-len(o)))])[:3]
+    return (o+[resto[(i*3+k)%len(resto)] for k in range(0 if o else 2)])[:3]
 def h1(p,l): return nbsp(E((IDX[p]['l'].get(l) or IDX[p]['l']['pt'])[2] or IDX[p]['l'][l][0],quote=False).replace(N,' '),l)
 def ponte(l,icone,h,p,itens,todos_t,todos_u,idd): return f'<aside class="du-ponte" id="{idd}"><img src="{W}icones-cabecalho/{icone}-1.svg" width="72" height="72" alt="" loading="lazy" decoding="async"><div><h2>{h}</h2><p>{p}</p><ul>'+''.join(f'<li><a href="{PRE[l]}{u}">{t}</a></li>' for u,t in itens)+f'<li><a class="du-todos" href="{PRE[l]}{todos_u}">{todos_t}</a></li></ul></div></aside>'
 def para_tribunal(l,ps,d=None):
@@ -319,7 +320,7 @@ def duelo(d,l,todos):
     h+=f'<h2 class="dw-h2" id="tempo">{TEMPO[l]}</h2><ol class="du-tl">'+''.join(f'<li><b>{linha(a,l)}</b><span>{linha(b,l,sl)}</span></li>' for a,b in filter(None,d['tempo'][l]))+'</ol><!--MAPA-->'
     if d['longe'][l]: h+=f'<h2 class="dw-h2">{LONGE[l]}</h2><ul class="du-mais du-longe">'+''.join(f'<li>{rico(x,l,sl)}</li>' for x in d['longe'][l])+'</ul>'
     h+=para_tribunal(l,casos(d,todos),d)
-    i=sl.index(d['slug']); o=(todos[i+1:]+todos[:i])[:3]
+    i=sl.index(d['slug']); r=todos[i+1:]+todos[:i]; ar=set(CLASSE.get(d['slug'],([],))[0]); o=r[:2]; o+=[x for x in r[2:] if ar&set(CLASSE.get(x['slug'],([],))[0])][:2]
     if o: h+=f'<h2 class="dw-h2">{MAIS[l]}</h2><ul class="du-mais">'+''.join(f'<li><a class="dw-link" href="{PRE[l]}{PASTA}/{x["slug"]}">{linha(x["titulo"][l],l)}</a></li>' for x in o)+'</ul>'
     h+=f'<h2 class="dw-h2" id="fontes">{FONTES[l]}</h2><ul class="du-fontes">'+''.join(f'<li>{linha(x,l,sl) if "](" in x else (lambda n,u:f"<a href={chr(34)}{E(u)}{chr(34)} class={chr(34)}dw-link{chr(34)} target={chr(34)}_blank{chr(34)} rel={chr(34)}noopener{chr(34)}>{linha(n,l)}</a>" if u else linha(n,l))(*fonte(x))}</li>' for x in d['fontes'][l])+'</ul>'
     h+=f'<p class="dw-small">World Adventure Society · {AS[l].format(dia(l,d["slug"]))}</p>'
@@ -328,15 +329,32 @@ def duelo(d,l,todos):
     if m: a['contentLocation']={'@type':'Place','name':d['lugar'][l],'geo':{'@type':'GeoCoordinates','latitude':m['pts'][0][0],'longitude':m['pts'][0][1]}}
     if f and not f.get('teste'): a['image']=url_foto(f)
     return f'<article id="was-duelos" lang="{BCP[l]}">{h}</div></section>{ld(a)}{ld({"@context":"https://schema.org",**migalha(l,(a["headline"],url(l,d["slug"])))})}</article>'
+def mini(d,z,f):
+    """miniatura do cartão (webp de 384x480 para retrato, 768x480 para a foto): já no corte de 'pos', sem subir a foto grande na entrada"""
+    from PIL import Image
+    n=f'cartao-{d["slug"]}-{z}-{VER}.webp'; x=f'{SAI}/{n}'
+    if '--gera' in sys.argv and n not in MINIS:
+        MINIS.add(n); os.makedirs(SAI,exist_ok=True); im=Image.open(acha(f['base'],1600)).convert('RGB'); w,h=im.size; W_,H_=(768,480) if z=='abertura' else (384,480)
+        px,py=[float(v)/100 for v in re.findall(r'[\d.]+',f.get('pos') or '50% 0%' )][:2]; k=max(W_/w,H_/h); cw,ch=W_/k,H_/k; X,Y=(w-cw)*px,(h-ch)*py
+        im.resize((W_,H_),Image.LANCZOS,box=(X,Y,X+cw,Y+ch)).save(x,quality=72,method=6)
+    return f'{W}series/duelos/{n}'
+MINIS=set()
 def cartao(d,l):
-    f={z:foto(d,z) for z in ('a','b','abertura')}; im=lambda x,cl='':f'<img{cl} src="{url_foto(x,menor(x) or 1600)}" alt="" loading="lazy" decoding="async"'+(f' style="object-position:{x["pos"]}"' if x.get('pos') else '')+'>'
-    if f['a'] and f['b']: return '<div class="du-par">'+im(f['a'])+im(f['b'])+'</div>'
-    return im(f['abertura'],' class="ds-card-img"') if f['abertura'] else ''
+    f={z:foto(d,z) for z in ('a','b','abertura')}; teste=any(x and x.get('teste') for x in f.values())
+    im=lambda z,cl='':f'<img{cl} src="{url_foto(f[z]) if teste else mini(d,z,f[z])}" width="{768 if z=="abertura" else 384}" height="480" alt="" loading="lazy" decoding="async">'
+    if f['a'] and f['b']: return '<div class="du-par">'+im('a')+im('b')+'</div>'
+    return im('abertura',' class="ds-card-img"') if f['abertura'] else ''
+def filtros(l,todos):
+    """a barra só aparece com script (hidden). As opções são só as que existem"""
+    o=lambda k,T,i:f'<label><span>{FILTRO[k][l]}</span><select data-k="{k}"><option value="">{FILTRO["todos"][l]}</option>'+''.join(f'<option value="{v}">{n[l]}</option>' for v,n in T.items() if any(v in (CLASSE.get(d["slug"],([],[],[]))[i] if i<3 else [d["fim"]]) for d in todos))+'</select></label>'
+    dd=E(json.dumps({k:FILTRO[k][l] for k in ('conta','conta1','nada')},ensure_ascii=False))
+    return f'<form id="du-filtro" class="du-filtro" role="search" hidden data-t="{dd}"><label class="du-busca"><span>{FILTRO["busca"][l]}</span><input type="search" autocomplete="off" enterkeyhint="search"></label><details class="du-mf"><summary>{FILTRO["mais"][l]}</summary><div class="du-sel">{o("area",AREA,0)}{o("epoca",EPOCA,1)}{o("lugar",ONDE,2)}{o("final",{k:v[0] for k,v in FIM.items()},3)}</div></details><p class="du-conta"><output aria-live="polite"></output><button type="button" hidden>{FILTRO["limpa"][l]}</button></p></form>'
 def entrada(l,todos):
     h=f'<section id="inicio" class="dw-section"><div class="dw-wrap"><p class="du-pergunta">{SUB[l]}</p><p class="dw-lead">{LEAD[l]}</p></div></section>'
-    h+=f'<section id="casos" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_LISTA[l]}</h2><div class="dw-cards">'
+    h+=f'<section id="casos" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_LISTA[l]}</h2>{filtros(l,todos)}<div class="dw-cards">'
     for d in todos:
-        im=cartao(d,l); h+=f'<a class="ds-card{"" if "ds-card-img" in im else " sr-sem"}" data-slug="{d["slug"]}" href="{PRE[l]}{PASTA}/{d["slug"]}">{im}<div class="ds-card-body"><div>{selo(d["fim"],l)}</div><div class="ds-meta">{linha(d["lugar"][l],l)} · {linha(d["anos"][l],l)}</div><h3 class="dw-card-h">{linha(d["titulo"][l],l)}</h3><p class="du-q">{linha(d["pergunta"][l],l)}</p><p class="dw-card-p">{linha(d["resumo"][l],l)}</p></div></a>'
+        im=cartao(d,l); C=CLASSE.get(d['slug'],([],[],[])); tx=' '.join(dict.fromkeys(re.sub(r'[^a-z0-9]+',' ',raso(' '.join([d['nome-a'][l],d['nome-b'][l],d['papel-a'][l],d['papel-b'][l]]+[AREA[x][l] for x in C[0]]+[ONDE[x][l] for x in C[2]]))).split()))
+        h+=f'<a class="ds-card{"" if "ds-card-img" in im else " sr-sem"}" data-slug="{d["slug"]}" data-area="{" ".join(C[0])}" data-epoca="{" ".join(C[1])}" data-lugar="{" ".join(C[2])}" data-final="{d["fim"]}" data-b="{tx}" href="{PRE[l]}{PASTA}/{d["slug"]}">{im}<div class="ds-card-body"><div>{selo(d["fim"],l)}</div><div class="ds-meta">{linha(d["lugar"][l],l)} · {linha(d["anos"][l],l)}</div><h3 class="dw-card-h">{linha(d["titulo"][l],l)}</h3><p class="du-q">{linha(d["pergunta"][l],l)}</p><p class="dw-card-p">{linha(d["resumo"][l],l)}</p></div></a>'
     h+=f'</div></div></section><section id="finais" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{H_FINS[l]}</h2><ul class="du-fins">'+''.join(f'<li>{selo(k,l,False)}<br>{FIM[k][1][l]}</li>' for k in FIM)+'</ul>'
     ps=list(dict.fromkeys(x for i in range(3) for d in todos for x in casos(d,todos)[i:i+1]))[:3]
     h+=para_tribunal(l,ps)+f'<h2 class="dw-h2">{H_OUTRAS[l]}</h2><ul class="du-mais">'+''.join(f'<li><a class="dw-link" href="{PRE[l]}{p}">{n[l]}</a></li>' for p,n in SERIES.items())+'</ul></div></section>'
@@ -386,8 +404,8 @@ def confere(D,P):
         d['palavras']=n
         if not 600<=n<=900: av(s,f'{n} palavras em português (o molde pede de 600 a 900)')
         if s not in MAPAS: av(s,'falta o mapa em mapas.json')
-        ft=[z for z in ('abertura','a','b') if z not in FOTOS.get(s,{})]
-        if ft: av(s,'faltam em imagens.json:',', '.join(ft)+'. O texto pede:',' / '.join(d['imagens_pedidas']) or 'nada')
+        ft=[z for z in ('abertura',) if not foto(d,z)]; s in CLASSE or er(s,'sem linha em CLASSE, em textos.py')
+        if ft: av(s,'falta foto em imagens.json:',', '.join(ft)+'. O texto pede:',' / '.join(d['imagens_pedidas']) or 'nada')
     for (n,l),h in P.items():
         t=re.sub(r'<script.*?</script>|<style.*?</style>',' ',h,flags=re.S); v=re.sub(r'<[^>]+>','\n',t)
         if re.search('[\u2013\u2014]',v): er(n,l,'travessão:',re.search('.{0,30}[\u2013\u2014].{0,30}',v)[0])
@@ -416,11 +434,16 @@ def webflow(D):
     og='<meta property="og:image" content="{{wf {&quot;path&quot;:&quot;foto-de-compartilhamento-worker&quot;,&quot;type&quot;:&quot;PlainText&quot;\\} }}">'
     return {'leia':'Nada foi gravado. Passos em WEBFLOW.md.','colecao':{'displayName':'Duelo de ideias','singularName':'Duelo','slug':'duel-of-ideas','campos (todos PlainText)':['chapeu','resumo','titulo-seo','descricao-seo','quando','onde','foto-de-compartilhamento-worker']},
      'modelo':{'head':css_+'\n'+og,'footer':js_},
-     'entrada':{'criar':{'site_id':'5c8fb586e1e6032286bcf1ef','title':NOME['pt'],'slug':'duel-of-ideas','duplicateOf':'6b317b7d564f46cadb4c9b90','draft':True,'seo':{'title':SEO_T['pt'],'description':SEO_D['pt']},'openGraph':{'titleCopied':True,'descriptionCopied':True,'imageUrl':None}},'h1':NOME['pt'],'head':css_+f'\n<meta property="og:image" content="{p}og-entrada-{VER}.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">','footer':js_,
+     'entrada':{'criar':{'site_id':'5c8fb586e1e6032286bcf1ef','title':NOME['pt'],'slug':'duel-of-ideas','duplicateOf':'6b317b7d564f46cadb4c9b90','draft':True,'seo':{'title':SEO_T['pt'],'description':SEO_D['pt']},'openGraph':{'titleCopied':True,'descriptionCopied':True,'imageUrl':None}},'h1':NOME['pt'],'head':css_+f'\n<meta property="og:image" content="{p}og-entrada-{OG}.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">','footer':js_,
       'linguas':{l:{'localeId':LOCP[l],'title':NOME[l],'seo':{'title':SEO_T[l],'description':SEO_D[l]},'h1':f'<h1 class="pg-avex-head-title">{NOME[l]}</h1>'} for l in ('en','es','fr')}},
-     'criar_itens':{'cmsLocaleIds':'todas','isDraft':True,'items':[{'fieldData':{'name':campos_cms(d,'pt')['name'],'slug':d['slug']}} for d in D]}}
+     'criar_itens':{'cmsLocaleIds':'todas','isDraft':True,'items':[{'fieldData':{'name':campos_cms(d,'pt')['name'],'slug':d['slug']}} for d in novos(D)]},
+     'cartoes':{d['slug']:{'novo':d in novos(D),'linguas':{l:campos_cms(d,l) for l in L}} for d in D}}
+def novos(D):
+    ids=json.load(open(A+'/ids.json')) if os.path.exists(A+'/ids.json') else {}; f=R+'/ferramentas/cms/fila/duelos-1.json'; ja={i['slug'] for i in json.load(open(f))['itens']} if os.path.exists(f) else set()
+    return [d for d in D if d['slug'] not in ja]   # os seis da primeira leva já estão no CMS e na fila 1
 def fila(D,n):
     ids=json.load(open(A+'/ids.json')); col=ids.pop('colecao'); it=[]
+    if n!='1': D=novos(D)
     for d in D:
         if not ids.get(d['slug']): er('sem id em ids.json:',d['slug']); continue
         for l in L:
@@ -440,7 +463,7 @@ if __name__=='__main__':
     P=paginas(D); confere(D,P); testando=any(f.get('teste') for v in FOTOS.values() for f in v.values())
     if '--gera' in sys.argv:
         if os.path.exists(f'{R}/v1/series/duelos/duelos-{VER}.css') and not opt('sai'): sys.exit(f'{VER} já está em v1/: mudar VER')
-        os.makedirs(SAI,exist_ok=True); [os.remove(f'{SAI}/{x}') for x in os.listdir(SAI) if x.endswith('.html')]
+        os.makedirs(SAI,exist_ok=True); [os.remove(f'{SAI}/{x}') for x in os.listdir(SAI) if x.endswith('.html') and f'-{VER}-' in x]
         for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
         open(f'{SAI}/duelos-{VER}.css','w',encoding='utf8').write(css()); open(f'{SAI}/duelos-{VER}.js','w',encoding='utf8').write(js())
         if not testando: json.dump(webflow(D),open(A+'/webflow.json','w',encoding='utf8'),ensure_ascii=False,indent=1)

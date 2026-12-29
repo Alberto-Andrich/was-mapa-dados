@@ -156,21 +156,21 @@
     }
    ],
    [
-    -41.0,
-    174.0,
+    -41.29,
+    174.78,
     "poi",
     {
-     "pt": "Nova Zelândia (aprox.)",
-     "en": "New Zealand (approx.)",
-     "es": "Nueva Zelanda (aprox.)",
-     "fr": "Nouvelle-Zélande (approx.)"
+     "pt": "Wellington, Nova Zelândia",
+     "en": "Wellington, New Zealand",
+     "es": "Wellington, Nueva Zelanda",
+     "fr": "Wellington, Nouvelle-Zélande"
     },
     null,
     {
-     "pt": "Escala dos dois navios. O ponto marca o país, não o porto.",
-     "en": "A stop for both ships. The point marks the country, not the port.",
-     "es": "Escala de los dos barcos. El punto marca el país, no el puerto.",
-     "fr": "Escale des deux navires. Le point marque le pays, pas le port."
+     "pt": "Escala dos dois navios. O Tsukuba parou antes em Auckland, em março de 1884, e seguiu para o Chile no fim de abril.",
+     "en": "A stop for both ships. The Tsukuba had called at Auckland first, in March 1884, and left for Chile in late April.",
+     "es": "Escala de los dos barcos. El Tsukuba paró antes en Auckland, en marzo de 1884, y siguió hacia Chile a fines de abril.",
+     "fr": "Escale des deux navires. Le Tsukuba s’était d’abord arrêté à Auckland, en mars 1884, et partit pour le Chili fin avril."
     }
    ],
    [
@@ -241,12 +241,24 @@
       35.68
      ],
      [
-      174.0,
-      -41.0
+      174.78,
+      -36.84
+     ],
+     [
+      178.8,
+      -37.4
+     ],
+     [
+      177.6,
+      -40.6
+     ],
+     [
+      174.78,
+      -41.29
      ],
      [
       180,
-      -40.6
+      -41.6
      ]
     ],
     "#e0a01c",
@@ -272,7 +284,7 @@
     [
      [
       -180,
-      -40.6
+      -41.6
      ],
      [
       -71.63,

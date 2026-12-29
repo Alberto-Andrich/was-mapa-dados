@@ -1,7 +1,7 @@
 ---
 slug: thompson-knorozov-maya-writing
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Thompson vs. Knorozov: do Maya stones speak?"
 pergunta: "Does Maya writing record sounds or only ideas?"

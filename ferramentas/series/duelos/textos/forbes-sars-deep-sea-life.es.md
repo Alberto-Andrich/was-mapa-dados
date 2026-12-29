@@ -1,11 +1,11 @@
 ---
 slug: forbes-sars-deep-sea-life
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Forbes x Sars: ¿hay vida en el fondo del mar?"
+titulo: "Forbes contra Sars: ¿hay vida en el fondo del mar?"
 pergunta: "¿Hay un punto del mar donde se acaba la vida?"
-titulo-seo: "¿Hay vida en el fondo del mar? Forbes x Sars | WAS"
+titulo-seo: "¿Hay vida en el fondo del mar? Forbes y Sars | WAS"
 descricao-seo: "Edward Forbes creía que la vida acababa a 550 metros. Michael Sars listó 427 especies en Noruega, y el barco Porcupine fue a ver más abajo."
 chapeu: "Duelo de ideas · Mar Egeo, Noruega y Atlántico Norte"
 lado-a: "Edward Forbes (1815 a 1854), naturalista británico, nacido en la isla de Man"

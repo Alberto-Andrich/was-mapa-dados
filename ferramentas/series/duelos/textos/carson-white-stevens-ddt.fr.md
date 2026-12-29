@@ -1,7 +1,7 @@
 ---
 slug: carson-white-stevens-ddt
 idioma: fr
-estado: "écrit avec le portugais le 2026-12-28 ; non publié ; pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Carson contre White-Stevens : le DDT était-il inoffensif ?"
 pergunta: "Un poison pour insectes ne tue-t-il que des insectes ?"
@@ -43,7 +43,7 @@ imagem-que-falta: "Portrait de Robert White-Stevens : aucun trouvé sous licence
 
 Printemps 1954, dans l’est du Canada. Des avions survolent la forêt de la Miramichi et lâchent du DDT mêlé à de l’huile. La cible est une chenille qui dévore les arbres et coûte cher à l’industrie du bois. En dessous, dans la branche nord-ouest de la rivière, les jeunes saumons viennent d’éclore.
 
-Il y avait là des biologistes, de l’Office canadien des recherches sur les pêcheries. Ils étudiaient déjà les saumons de cette rivière, et purent donc comparer. De ceux qui étaient nés ce printemps-là, il n’en resta aucun. De ceux qui avaient un an ou plus, il en resta un sur six. Et un tiers des saumons prêts à descendre vers la mer mourut.
+Il y avait là des biologistes, de l’Office canadien des recherches sur les pêcheries. Ils étudiaient les saumons de cette rivière depuis 1950, et purent donc comparer. De ceux qui étaient nés ce printemps-là, il n’en resta aucun. De ceux qui avaient un an ou plus, il en resta un sur six. Et un tiers des saumons prêts à descendre vers la mer mourut.
 
 Personne n’avait visé les poissons.
 
@@ -52,7 +52,7 @@ Personne n’avait visé les poissons.
 ### Rachel Carson
 **Le poison tombé sur la forêt gagne la rivière, entre dans le poisson et poursuit sa route.**
 
-Carson était biologiste marine et avait travaillé pour le gouvernement américain. Pour la Miramichi, elle s’appuya sur le travail de ceux qui étaient sur place, comme les biologistes C. J. Kerswill et P. F. Elson, et rapprocha cette rivière de bien d’autres cas. Dans *Printemps silencieux*, en 1962, elle ouvre le chapitre sur les rivières de la mort. L’idée centrale était simple : en histoire naturelle, rien ne reste en place, et ce qu’on jette ici réapparaît ailleurs.
+Carson était biologiste marine et avait travaillé pour le gouvernement américain. Pour la Miramichi, elle s’appuya sur le travail de ceux qui étaient sur place, comme les biologistes C. J. Kerswill et P. F. Elson, et rapprocha cette rivière de bien d’autres cas. Dans *Printemps silencieux*, en 1962, elle ouvre le chapitre sur les rivières de la mort. L’idée centrale était simple : dans la nature, rien ne reste en place, et ce qu’on jette ici réapparaît ailleurs.
 
 ### Robert White-Stevens
 **Sans ces poisons, les insectes et les maladies s’empareront de nouveau du monde.**

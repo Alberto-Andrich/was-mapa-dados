@@ -1,7 +1,7 @@
 ---
 slug: alden-bretz-ice-age-floods
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "William Alden vs. J Harlen Bretz: can a flood carve canyons?"
 pergunta: "Can a flood carve canyons all at once?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1927: on 12 January, six geologists challenge him in Washington, D.C."
   - "1940: Joseph Pardee presents the Lake Missoula ripples in Seattle"
   - "1952: Bretz goes back to the field and finds more giant ripples"
-  - "1979: he receives the Penrose Medal, the highest honour in geology"
+  - "1979: he receives the Penrose Medal, the highest honour of the Geological Society of America"
 imagens:
   - arquivo: "Dry Falls, near Coulee City, Washington - NARA - 294037.jpg"
     uso: "opening and card: Dry Falls, the waterfall without water, in 1935"
@@ -77,11 +77,11 @@ Alden and the other critics were wrong: the flood happened.
 
 ## What was left of the argument
 
-The critics had asked the right question, about the source of the water. Bretz was slow to answer it. He thought first of a volcano under the ice, and he even doubted that Missoula could supply enough. He only fully embraced the lake in 1956.
+The critics had asked the right question, about the source of the water. Bretz was slow to answer it. He thought first of a volcano under the ice. Around 1928 he began to point to Lake Missoula, though he still doubted that it could supply enough. He only fully embraced the idea in 1956.
 
 And time, which Alden had asked for, had its place too. The ice would close the valley, the lake would fill and the dam would break again. Dozens of floods are counted today, perhaps more than a hundred, between 20,000 and 14,000 years ago.
 
-Peoples of the Columbia River tell how Coyote, in anger, turned the river aside and left Dry Falls dry. The Nez Perce speak of people who took refuge from great floods on top of Steptoe Butte. Whether those stories hold a memory of the Missoula waters, nobody knows for certain.
+The peoples of the river have stories of their own. In the book of legends of the Confederated Tribes of the Colville Reservation, Clara Moore, who was Sanpoil, tells how two girls turned Coyote down at Dry Falls. In his anger he broke up the river and gave it the course it has today. To the tribes this is no fairy tale. The Nez Perce keep a story in which their people climb Steptoe Butte to escape the waters, alongside cougars and bears. Whether these stories hold a memory of the Missoula floods, we do not know.
 
 In 1965, geologists visiting the plateau sent Bretz a telegram: they were all catastrophists now.
 
@@ -104,7 +104,8 @@ In 1965, geologists visiting the plateau sent Bretz a telegram: they were all ca
 - Bretz’s life, the summers in the field and the telegram: [HistoryLink](https://www.historylink.org/file/8382)
 - The Camas Prairie ripples, Lake Missoula and Bretz’s words: [United States National Park Service](https://www.nps.gov/iceagefloods/d.htm)
 - How many floods there were, and when: [United States Geological Survey, 2020](https://www.usgs.gov/publications/missoula-and-bonneville-floods-a-review-ice-age-megafloods-columbia-river-basin)
-- Coyote, Dry Falls and Steptoe Butte (letter from a reader who worked with the Colville Tribes’ history department): [*The Spokesman-Review*, 2009](https://www.spokesman.com/stories/2009/aug/22/first-americans-saw-flood)
+- Coyote and the Columbia River, as told by Clara Moore, in the book of legends compiled by the tribes themselves, item 40: [Confederated Tribes of the Colville Reservation, PDF](https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/book-of-legends-2024.pdf)
+- The Nez Perce story of Steptoe Butte, filmed with permission for an exhibition: [ICT News, 2026](https://ictnews.org/news/geology-with-a-soul-new-omsi-exhibit-highlights-indigenous-storytelling-and-geology/)
 
 ## Internal links
 

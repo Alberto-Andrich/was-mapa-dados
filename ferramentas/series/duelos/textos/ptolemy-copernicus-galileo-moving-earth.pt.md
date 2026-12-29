@@ -1,7 +1,7 @@
 ---
 slug: ptolemy-copernicus-galileo-moving-earth
 idioma: pt
-estado: "escrito em 28/12/2026, parte B1; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Ptolomeu x Copérnico e Galileu: a Terra se move?"
 pergunta: "Quem gira em torno de quem, a Terra ou o Sol?"
@@ -89,7 +89,7 @@ A objeção das estrelas era boa. Elas mudam mesmo de lugar, só que tão pouco 
 
 Copérnico também devia muito a outros. Partes das suas contas seguem soluções de astrônomos do mundo islâmico, como al-Tusi e Ibn al-Shatir, que já tinham mexido em Ptolomeu.
 
-A discussão custou caro. Em 1616, a Igreja Católica proibiu a ideia e o livro de Copérnico. Em 1633, julgou Galileu, que passou o resto da vida preso em casa. A proibição só acabou de vez no século 19, entre 1820 e 1835.
+A discussão custou caro. Em 1616, a Igreja Católica proibiu a ideia e suspendeu o livro de Copérnico até que fosse corrigido. Em 1633, julgou Galileu, que passou o resto da vida preso em casa. A proibição só acabou de vez no século 19, entre 1820 e 1835.
 
 ## O que se conta errado
 
@@ -113,6 +113,7 @@ A discussão custou caro. Em 1616, a Igreja Católica proibiu a ideia e o livro 
 - Vida de Ptolomeu e o Almagesto: [MacTutor, Universidade de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/)
 - Copérnico, o livro e os astrônomos do mundo islâmico: [Enciclopédia de Filosofia de Stanford](https://plato.stanford.edu/ENTRiES/copernicus/)
 - Vida de Galileu, as marés e o julgamento: [MacTutor, Universidade de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
+- O livro de Copérnico suspenso em 1616: [Enciclopédia de Filosofia de Stanford](https://plato.stanford.edu/entries/galileo/)
 - A proibição de 1616 e o fim dela: [Universidade Estadual de Ohio](https://origins.osu.edu/milestones/february-2016-400-years-ago-catholic-church-prohibited-copernicanism)
 - James Bradley, a estrela de Kew e o passeio no Tâmisa: [MacTutor, Universidade de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Bradley/)
 - Tycho, Bradley, Bessel e o tamanho dos ângulos: [Universidade Estadual da Califórnia em Fresno, PDF](https://zimmer.fresnostate.edu/~fringwal/Ch01-Why-Copernicus-was-right.pdf)

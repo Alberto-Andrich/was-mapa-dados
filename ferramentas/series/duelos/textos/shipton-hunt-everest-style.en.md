@@ -1,12 +1,12 @@
 ---
 slug: shipton-hunt-everest-style
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Shipton vs. Hunt: a few friends or an army?"
 pergunta: "Does a big mountain need a big expedition?"
 titulo-seo: "Everest: light party or army? Shipton vs. Hunt | WAS"
-descricao-seo: "Eric Shipton explored Everest with seven Europeans and a hundred eggs a day. John Hunt took 362 porters and reached the top. See what each man got right."
+descricao-seo: "Eric Shipton explored Everest with seven Europeans and a lot of eggs. John Hunt took 362 porters and reached the top. See what each man got right."
 chapeu: "Duel of Ideas · Everest"
 lado-a: "Eric Shipton (1907 to 1977), British mountaineer and explorer"
 frase-a: "A small, light party that lives off the land goes farther than a caravan."
@@ -42,7 +42,7 @@ imagem-que-falta: "No free portrait of Shipton or Hunt found. No portraits on ei
 
 Tibet, 1935. Karma Paul, the interpreter, walks into camp with the shopping: two sheep, a little rancid butter and 21 dozen eggs. This is the expedition’s larder. On some days the party eats more than a hundred eggs. Once, four men got through 140.
 
-There are seven Europeans and 15 Sherpa and Bhutia porters. Some are already veterans, such as Ang Tharkay. One is a newcomer of about 19 with no mountain experience, taken on because Ang Tharkay spoke up for him. His name is [Tenzing Norgay](/explorers/tenzing-norgay).
+There are seven Europeans and 15 Sherpa and Bhutia porters. Some are already veterans, such as Ang Tharkay. One is a newcomer of about 20 with no mountain experience, taken on because Ang Tharkay spoke up for him. His name is [Tenzing Norgay](/explorers/tenzing-norgay).
 
 The leader, [Eric Shipton](/explorers/eric-shipton), is happy. This is how he thinks people ought to travel in the Himalaya.
 

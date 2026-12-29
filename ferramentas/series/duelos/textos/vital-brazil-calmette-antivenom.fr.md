@@ -1,7 +1,7 @@
 ---
 slug: vital-brazil-calmette-antivenom
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Vital Brazil contre Calmette : à chaque serpent son sérum"
 pergunta: "Un même sérum guérit-il toutes les morsures de serpent ?"
@@ -20,7 +20,7 @@ linha-do-tempo:
   - "1894 : Phisalix et Bertrand d’un côté, Calmette de l’autre, présentent à Paris le sérum contre le venin de serpent"
   - "1898 : à São Paulo, les animaux traités avec le sérum de Calmette meurent"
   - "1901 : l’institut de Butantan est créé, dirigé par Vital Brazil, et les premiers sérums brésiliens sont produits"
-  - "1911 : Vital Brazil publie A defesa contra o ofidismo ; Maurice Arthus refait l’essai en France et le confirme"
+  - "1911 : Vital Brazil publie A defesa contra o ofidismo ; le Français Maurice Arthus refait l’essai et le confirme"
   - "1916 : à New York, le sérum brésilien soigne un employé du zoo mordu par un serpent à sonnette"
 imagens:
   - arquivo: "Jararaca - Bothrops jararaca - Sibilando.jpg"
@@ -52,7 +52,7 @@ L’idée du troc est du médecin Vital Brazil. Sans serpent, pas de venin, et s
 
 Si le sérum français valait contre tous les serpents, rien de cela ne serait nécessaire. Il suffirait de le commander.
 
-## Les deux côtés
+## Les deux camps
 
 ### Vital Brazil
 **Chaque venin exige son sérum. Celui du cobra ne sauve pas d’une morsure de jararaca.**
@@ -70,7 +70,7 @@ En 1898, à São Paulo, Vital Brazil injecta à des animaux le venin de serpents
 
 Il fit alors les siens. Certains animaux reçurent du venin de jararaca, d’autres du venin de crotale, à doses croissantes. Chaque sérum protégeait contre son venin et échouait contre l’autre. Le remède suivait le groupe du serpent.
 
-En Australie et en Inde, d’autres médecins arrivèrent au même résultat : le sérum du cobra n’arrêtait pas le venin de plusieurs serpents de là-bas. En 1911, en France, Maurice Arthus refit l’essai et donna raison au Brésilien.
+En Australie et en Inde, d’autres médecins arrivèrent au même résultat : le sérum du cobra n’arrêtait pas le venin de plusieurs serpents de là-bas. En 1911, le Français Maurice Arthus, professeur à Lausanne, en Suisse, refit l’essai et donna raison au Brésilien.
 
 Calmette avait tort sur le point principal. Un seul sérum ne suffit pas.
 
@@ -106,6 +106,7 @@ Des chiens, des chevreaux et des chevaux en payèrent aussi le prix. Et ceux qui
 - L’autre camp, Albert Calmette, *Venoms*, édition anglaise de 1908 : [Project Gutenberg](https://gutenberg.org/files/51078/51078-h/51078-h.htm)
 - Le sérum de Calmette en Inde et en Australie : [National Library of Scotland](https://deriv.nls.uk/dcn9/7502/75026396.9.htm)
 - Vital Brazil et la création de l’institut, 2014 : [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4080994/)
+- Maurice Arthus, professeur à Lausanne de 1907 à 1932 : [Dictionnaire historique de la Suisse](https://hls-dhs-dss.ch/fr/articles/014275)
 
 ## Liens internes
 

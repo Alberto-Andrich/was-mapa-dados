@@ -1,12 +1,12 @@
 ---
 slug: vercoutter-diop-ancient-egypt-africa
 idioma: en
-estado: "segurar até leitor africano; translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segurar até leitor africano; second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Vercoutter v Diop: who were the ancient Egyptians?"
+titulo: "Vercoutter vs. Diop: who were the ancient Egyptians?"
 pergunta: "Were the ancient Egyptians Black?"
-titulo-seo: "Were the ancient Egyptians Black? Diop v Vercoutter | WAS"
-descricao-seo: "In Cairo in 1974 Cheikh Anta Diop argued that ancient Egypt was a Black people. Jean Vercoutter spoke of mixture. What we know, and what is missing."
+titulo-seo: "Were the ancient Egyptians Black? Diop vs. Vercoutter | WAS"
+descricao-seo: "In Cairo in 1974 Cheikh Anta Diop argued that the ancient Egyptians were Black. Jean Vercoutter spoke of mixture. What we know, and what is missing."
 chapeu: "Duel of Ideas · Egypt"
 lado-a: "Jean Vercoutter (1911 to 2000), French Egyptologist"
 frase-a: "The people of the Nile valley were always mixed, and race is not the same as culture."
@@ -15,7 +15,7 @@ frase-b: "The ancient Egyptians were Black, and their language and culture are A
 fim: "Still open"
 lugar: "Cairo, Egypt"
 anos: "1974"
-o-que-decidiu: "Nothing yet, not in full: data are missing for many periods and parts of the Nile valley"
+o-que-decidiu: "Nothing in full yet: data are missing for many periods and parts of the Nile valley"
 linha-do-tempo:
   - "1954: Diop publishes Nations nègres et culture in Paris"
   - "1974: from 28 January to 3 February, specialists meet in Cairo at Unesco’s invitation"
@@ -66,7 +66,7 @@ Diop came to Paris at 23. He studied mathematics, philosophy, chemistry and lang
 
 ## What settled it
 
-Nothing was resolved that week about skin colour. The report calls the disagreement “profound”. It also says something seldom found in minutes: Diop and Théophile Obenga, from Congo, had prepared with a care the others did not match, and this unbalanced the discussion.
+Nothing was resolved that week about skin colour. The report calls the disagreement “profound”, though not always clearly voiced. It also says something seldom found in minutes: Diop and Théophile Obenga, from Congo, had prepared with a care the others did not match, and this unbalanced the discussion.
 
 There was progress. The old theory of a white Egypt was dropped, though nobody said so in as many words. On language, many thought the path the two men proposed was a good one. Abdelgadir Abdalla, from Sudan, was not persuaded. Abu Bakr, an Egyptian, pointed out that his country had never lived in isolation.
 
@@ -93,7 +93,7 @@ The question carries weight because for a long time it was asked by people who w
 - A burial ground of ancient Egypt, seen up close: [Saqqara](/destinations/saqqara).
 - The temple saved from the water in Nubia, and the story of the Nubian people: [Abu Simbel](/destinations/abu-simbel).
 - The country next door, with pyramids of its own: [Sudan](/destinations/sudan).
-- Another duel about race and science, in New Guinea: [Haeckel v Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Another duel about race and science, in New Guinea: [Haeckel vs. Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **In the Court of History:** the river that fed all these people. [Who found the source of the Nile?](/court-of-history/who-found-the-source-of-the-nile)
 
 ## Sources

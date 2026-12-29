@@ -1,7 +1,7 @@
 ---
 slug: heezen-cousteau-tharp-atlantic-rift
 idioma: en
-estado: "written from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Heezen and Cousteau vs. Marie Tharp: the valley under the sea"
 pergunta: "Is the floor of the Atlantic opening up?"

@@ -1,9 +1,9 @@
 ---
 slug: sternberg-finlay-yellow-fever
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Sternberg x Finlay: el mosquito de la fiebre amarilla"
+titulo: "Sternberg contra Finlay: el mosquito de la fiebre amarilla"
 pergunta: "¿Cómo pasa la fiebre amarilla de una persona a otra?"
 titulo-seo: "¿Quién descubrió el mosquito de la fiebre amarilla? | WAS"
 descricao-seo: "En 1881, el cubano Carlos Finlay culpó a un mosquito de la fiebre amarilla. George Sternberg halló un fallo en la prueba. Un campamento en Cuba decidió."
@@ -79,7 +79,7 @@ La clave vino de lejos. En 1898, en granjas aisladas de Misisipi, el médico Hen
 
 En 1900, Sternberg, ya jefe de la sanidad del ejército, envió a Cuba una comisión dirigida por Walter Reed. Finlay les dio huevos de su mosquito. En agosto, nueve picaduras no dieron nada. A fin de mes, dos sí. El mosquito tiene que picar al enfermo en los tres primeros días y esperar unos 12 para transmitir. Finlay no esperaba tanto.
 
-Faltaba el aislamiento que Sternberg pedía. El 20 de noviembre se abrió el campamento Lazear, vigilado. En una barraca cerrada y caliente, tres hombres durmieron veinte noches entre sábanas y ropa sucia de enfermos. Salieron sanos. En la otra, la de los mosquitos, Moran y otros cinco enfermaron.
+Faltaba el aislamiento que Sternberg pedía. El 20 de noviembre se abrió el campamento Lazear, vigilado. En una barraca cerrada y caliente, tres hombres durmieron veinte noches entre sábanas y ropa sucia de enfermos. Salieron sanos. En la otra, Moran enfermó por las picaduras, y quienes dormían detrás de la tela siguieron bien. Contando las tiendas del campamento, diez de los 12 voluntarios picados contrajeron la fiebre.
 
 Finlay tenía razón. Quienes culpaban al aire y a la ropa sucia estaban equivocados, y Sternberg se equivocó al dar tan poco peso al mosquito.
 
@@ -108,6 +108,7 @@ Después vino la guerra al mosquito en La Habana, y la enfermedad casi desaparec
 
 - Carlos Finlay, la academia y las pruebas: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay)
 - El campamento Lazear, día a día: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-camp-lazear)
+- Walter Reed, la barraca de los mosquitos y los 12 voluntarios picados, 1902: [Journal of Hygiene, Cambridge](https://doi.org/10.1017/S0022172400001856)
 - La crítica de Sternberg y la carta de Reed: [Universidad de Virginia](https://exhibits.hsl.virginia.edu/yellowfever/carlos-juan-finlay-1833-1915)
 - Vida de George Miller Sternberg: [Universidad de Virginia](https://exhibits.hsl.virginia.edu/yellowfever/george-miller-sternberg-1838-1915)
 - Los voluntarios, los contratos y la muerte de Lazear: [Universidad de Virginia](https://exhibits.hsl.virginia.edu/yellowfever/yellow-fever-commission-work/)

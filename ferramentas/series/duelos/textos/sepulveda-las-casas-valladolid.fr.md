@@ -1,7 +1,7 @@
 ---
 slug: sepulveda-las-casas-valladolid
 idioma: fr
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Sepúlveda contre Las Casas : la conquête en procès"
 pergunta: "Était-il juste de faire la guerre aux peuples d’Amérique ?"
@@ -15,7 +15,7 @@ frase-b: "Tous les peuples du monde sont des humains, et la foi ne s’enseigne 
 fim: "Une question de valeurs"
 lugar: "Collège de San Gregorio, Valladolid, Espagne"
 anos: "1550 et 1551"
-o-que-decidiu: "Deux sessions à Valladolid, sans verdict que nous ayons trouvé ; la conquête continua"
+o-que-decidiu: "Deux sessions à Valladolid, sans avis final ; la conquête continua"
 linha-do-tempo:
   - "Vers 1545 : Sepúlveda écrit le dialogue qui défend la conquête"
   - "1550 : le 16 avril, le roi suspend les conquêtes ; le 15 août s’ouvre la première session"
@@ -59,7 +59,7 @@ En avril, le roi Charles Quint avait fait arrêter les conquêtes en Amérique, 
 ### Juan Ginés de Sepúlveda
 **La guerre contre ces peuples est licite, car elle ouvre la voie à la foi et à un meilleur gouvernement.**
 
-Sepúlveda était prêtre, humaniste et homme de cour. Vers 1545, il écrivit un dialogue pour défendre la conquête. En s’appuyant sur Aristote, il soutenait que les peuples d’Amérique étaient nés pour servir. Il compara la distance entre eux et les Espagnols à celle qui sépare les singes des hommes. La guerre, à ses yeux, pouvait même être charité : sans soumettre d’abord, comment prêcher ? Cela porte un nom : le racisme, en latin élégant. Salamanque et Alcalá rendirent un avis défavorable, et l’autorisation d’imprimer le livre fut refusée. Dans les sources que nous avons lues, aucun voyage de lui en Amérique n’apparaît.
+Sepúlveda était prêtre, humaniste et homme de cour. Vers 1545, il écrivit un dialogue pour défendre la conquête. En s’appuyant sur Aristote, il soutenait que les peuples d’Amérique étaient nés pour servir. Il compara la distance entre eux et les Espagnols à celle qui sépare les singes des hommes. La guerre, à ses yeux, pouvait même être charité : sans soumettre d’abord, comment prêcher ? C’est du racisme, écrit dans un latin élégant. Salamanque et Alcalá rendirent un avis défavorable, et l’autorisation d’imprimer le livre fut refusée. Il n’était jamais allé en Amérique.
 
 ### Bartolomé de las Casas
 **Tous les peuples du monde sont des humains, et la foi ne s’enseigne que dans la paix.**
@@ -70,9 +70,9 @@ Las Casas avait passé des décennies en Amérique. Il parlait de ce qu’il ava
 
 Le frère Domingo de Soto, l’un des juges, résuma par écrit ce que chacun avait dit. Sepúlveda lut ce résumé et répondit à douze objections. Las Casas répliqua aux douze. Une autre session eut lieu en avril et mai 1551.
 
-Nous n’avons trouvé aucune trace d’un verdict. L’assemblée n’appuya pas la thèse de Sepúlveda, mais elle n’arrêta pas non plus ce qui se passait outre-mer. L’un des juges ne rendit son avis qu’en 1557. La conquête continua, la cruauté aussi. En 1573, le roi Philippe II fit retirer des textes le mot « conquête ». « Pacification » prit sa place.
+L’assemblée ne rendit jamais d’avis final. Elle n’appuya pas la thèse de Sepúlveda, mais elle n’arrêta pas non plus ce qui se passait outre-mer. L’un des juges ne rendit son avis qu’en 1557. La conquête continua, la cruauté aussi. En 1573, le roi Philippe II fit retirer des textes le mot « conquête ». « Pacification » prit sa place.
 
-C’était une question de valeurs, ce qui ne veut pas dire match nul. Sepúlveda défendait la domination de peuples entiers par la guerre. Il avait tort, et des gens de son temps le lui dirent par écrit.
+Aucune mesure ne dit si une guerre est juste. Les deux camps ne se valent pas pour autant. Sepúlveda défendait la domination de peuples entiers par la guerre. Il avait tort, et des gens de son temps le lui dirent par écrit.
 
 ## Ceux que l’on n’a pas écoutés
 
@@ -82,7 +82,7 @@ Dans les sources que nous avons lues, aucun Autochtone ne prend la parole dans c
 
 Las Casas aussi a failli, et d’autres l’ont payé cher. Dans les années 1510, il proposa que les colons amènent dans les îles des Africains réduits en esclavage, pour délivrer les Taïnos du travail forcé. Le conseil du roi autorisa 4 000 personnes. Plus tard, il s’en repentit et l’écrivit : la captivité des Noirs était aussi injuste que celle des Autochtones.
 
-La question de Valladolid est toujours là. Pour *History Today*, cette dispute marque un tournant dans l’histoire des droits humains. Les peuples qu’elle jugeait ont continué d’écrire au roi pour réclamer la réponse.
+La question de Valladolid est toujours là. Pour *History Today*, cette dispute marque un tournant dans l’histoire des droits humains. Les peuples qu’elle jugeait ont continué d’écrire au roi.
 
 ## Ce que l’on raconte de travers
 
@@ -104,6 +104,7 @@ La question de Valladolid est toujours là. Pour *History Today*, cette dispute 
 - Les dates, les trois heures et les cinq jours, et les règles de 1573 (en anglais): [History Today](https://www.historytoday.com/node/56797)
 - Les juges, la suspension d’avril 1550 et le veto au livre (en espagnol): [Université Complutense de Madrid](https://revistas.ucm.es/index.php/ASHF/article/download/ASHF0404110091A/4728/5655)
 - Sepúlveda, extraits du dialogue d’environ 1545 (en anglais): [Miami University](https://sites.miamioh.edu/empire/files/2026/01/1545-Sepulveda-On-the-Just-Causes-for-War-against-the-Indians.pdf)
+- Sepúlveda n’alla jamais en Amérique, et l’assemblée ne rendit pas d’avis final (en anglais): [Encyclopedia.com](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sepulveda-juan-gines-de-1490-1574)
 - Les deux hommes ne se firent jamais face (en anglais): [Cambridge University Press](https://www.cambridge.org/core/books/versions-of-blackness/democrates-secundus/6BC2A277162710A5187F6657FF24C960)
 - Las Casas et l’humanité de tous les peuples (en anglais): [PBS](https://www.pbs.org/conquistadors/devaca/lascasas_04.html)
 - La lettre des nobles nahuas à Philippe II, 11 mai 1556, dans Miguel León-Portilla (en espagnol): [UNAM](https://historicas.unam.mx/publicaciones/publicadigital/libros/obras_leon_portilla/599/599_05_20_siguio.pdf)

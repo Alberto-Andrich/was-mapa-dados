@@ -1,7 +1,7 @@
 ---
 slug: newton-einstein-sobral-eclipse
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Newton contre Einstein : l’éclipse de Sobral"
 pergunta: "De combien le Soleil dévie-t-il la lumière des étoiles ?"
@@ -60,7 +60,7 @@ Environ une minute avant, une trouée s’ouvre dans les nuages, juste devant le
 
 Ce qui se joue sur ces plaques est un écart minuscule, de la taille d’une pièce de monnaie vue à deux kilomètres.
 
-## Les deux côtés
+## Les deux camps
 
 ### Isaac Newton
 **La gravité est une force qui attire de loin. Peut-être les corps plient-ils aussi les rayons de lumière.**

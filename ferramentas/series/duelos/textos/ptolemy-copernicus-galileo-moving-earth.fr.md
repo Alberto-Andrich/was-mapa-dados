@@ -1,7 +1,7 @@
 ---
 slug: ptolemy-copernicus-galileo-moving-earth
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Ptolémée contre Copernic et Galilée : la Terre bouge-t-elle ?"
 pergunta: "Qui tourne autour de l’autre, la Terre ou le Soleil ?"
@@ -89,7 +89,7 @@ L’objection des étoiles était bonne. Elles changent bel et bien de place, ma
 
 Copernic devait beaucoup à d’autres, lui aussi. Des parties de ses calculs suivent des solutions d’astronomes du monde islamique, comme al-Tusi et Ibn al-Shatir, qui avaient déjà remanié Ptolémée.
 
-La dispute coûta cher. En 1616, l’Église catholique interdit l’idée et le livre de Copernic. En 1633, elle jugea Galilée, qui passa le reste de sa vie enfermé chez lui. L’interdiction ne fut entièrement levée qu’au XIXe siècle, entre 1820 et 1835.
+La dispute coûta cher. En 1616, l’Église catholique interdit l’idée et suspendit le livre de Copernic jusqu’à correction. En 1633, elle jugea Galilée, qui passa le reste de sa vie enfermé chez lui. L’interdiction ne fut entièrement levée qu’au XIXe siècle, entre 1820 et 1835.
 
 ## Ce que l’on raconte de travers
 
@@ -113,6 +113,7 @@ La dispute coûta cher. En 1616, l’Église catholique interdit l’idée et le
 - Vie de Ptolémée et l’Almageste: [MacTutor, Université de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/)
 - Copernic, le livre et les astronomes du monde islamique: [Encyclopédie de philosophie de Stanford](https://plato.stanford.edu/ENTRiES/copernicus/)
 - Vie de Galilée, les marées et le procès: [MacTutor, Université de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
+- Le livre de Copernic suspendu en 1616: [Encyclopédie de philosophie de Stanford](https://plato.stanford.edu/entries/galileo/)
 - L’interdiction de 1616 et sa fin: [Université d’État de l’Ohio](https://origins.osu.edu/milestones/february-2016-400-years-ago-catholic-church-prohibited-copernicanism)
 - James Bradley, l’étoile de Kew et la promenade sur la Tamise: [MacTutor, Université de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Bradley/)
 - Tycho, Bradley, Bessel et la taille des angles: [Université d’État de Californie à Fresno, PDF](https://zimmer.fresnostate.edu/~fringwal/Ch01-Why-Copernicus-was-right.pdf)

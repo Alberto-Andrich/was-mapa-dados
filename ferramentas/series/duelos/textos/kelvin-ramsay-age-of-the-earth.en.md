@@ -1,11 +1,11 @@
 ---
 slug: kelvin-ramsay-age-of-the-earth
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Kelvin v the geologists: the age of the Earth"
+titulo: "Kelvin vs. the geologists: the age of the Earth"
 pergunta: "How old is the Earth?"
-titulo-seo: "How old is the Earth? Kelvin v the geologists | WAS"
+titulo-seo: "How old is the Earth? Kelvin vs. the geologists | WAS"
 descricao-seo: "Lord Kelvin allowed the Earth 400 million years at most. Geologists wanted far more. A meteorite from Arizona gave the figure: 4.55 billion years."
 chapeu: "Duel of Ideas · Scotland and Arizona"
 lado-a: "William Thomson, the future Lord Kelvin (1824 to 1907), British physicist"
@@ -88,7 +88,7 @@ Kelvin was right about something important: the Earth’s age has a limit, and i
 
 Perry’s idea came back later by another road. The heat that stirs the inside of the Earth is the same heat that moves the continents. Had geologists listened to him in 1895, [Alfred Wegener](/duel-of-ideas/wegener-geologists-continental-drift) might have met less resistance.
 
-Patterson, too, found something he was not looking for. There was lead in everything, even mountain snow, and it spoiled his measurements. Much of it came from petrol. He spent years sounding the alarm. In 1986 the United States banned that lead from petrol.
+Patterson, too, found something he was not looking for. There was lead in everything, even mountain snow, and it spoiled his measurements. Much of it came from petrol. He spent years sounding the alarm. The United States cut out most of that lead in 1986 and banned it from motor fuel in 1996.
 
 ## What people get wrong
 
@@ -98,7 +98,7 @@ Patterson, too, found something he was not looking for. There was lead in everyt
 
 ## Read on
 
-- The Scot who taught geologists to think in vast stretches of time: [Werner v Hutton](/duel-of-ideas/werner-hutton-basalt-water-or-fire).
+- The Scot who taught geologists to think in vast stretches of time: [Werner vs. Hutton](/duel-of-ideas/werner-hutton-basalt-water-or-fire).
 - Someone else whose theory needed plenty of time: [Charles Darwin](/explorers/charles-darwin).
 - Another stone from the sky, in the backlands of Bahia, Brazil: [the Bendegó meteorite](/accidental-discoveries/bendego-meteorite).
 - **In the Court of History:** dates that shift when the measuring changes. [When did the first people reach the Americas?](/court-of-history/when-did-the-first-people-reach-the-americas)
@@ -110,6 +110,7 @@ Patterson, too, found something he was not looking for. There was lead in everyt
 - The same authors, for general readers: [American Scientist](https://www.americanscientist.org/node/1947)
 - Paul Braterman, Kelvin, Rutherford and the radioactivity myth: [3 Quarks Daily](https://3quarksdaily.com/?p=16026)
 - Clair Patterson, the meteorite and the lead in petrol: [Caltech](https://www.caltech.edu/news/getting-lead-out-47935)
+- The end of lead in petrol, 1996: [U.S. Environmental Protection Agency](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)
 
 ## Internal links
 

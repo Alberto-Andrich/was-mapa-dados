@@ -1,7 +1,7 @@
 ---
 slug: sternberg-finlay-yellow-fever
 idioma: pt
-estado: "escrito em 28/12/2026, parte B1; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Sternberg x Finlay: o mosquito da febre amarela"
 pergunta: "Como a febre amarela passa de uma pessoa a outra?"
@@ -79,7 +79,7 @@ A chave veio de longe. Em 1898, em fazendas isoladas do Mississippi, o médico H
 
 Em 1900, Sternberg, já chefe da saúde do exército, mandou uma comissão a Cuba, com Walter Reed à frente. Finlay deu a eles ovos do seu mosquito. Em agosto, nove picadas não deram em nada. No fim do mês, duas deram. O mosquito precisa picar o doente nos três primeiros dias e esperar uns 12 para transmitir. Finlay não esperava tanto.
 
-Faltava o isolamento que Sternberg cobrava. Em 20 de novembro abriu o acampamento Lazear, vigiado. Num barracão fechado e quente, três homens dormiram vinte noites entre lençóis e roupas sujos de doentes. Saíram bem. No outro, o dos mosquitos, Moran e mais cinco adoeceram.
+Faltava o isolamento que Sternberg cobrava. Em 20 de novembro abriu o acampamento Lazear, vigiado. Num barracão fechado e quente, três homens dormiram vinte noites entre lençóis e roupas sujos de doentes. Saíram bem. No outro, Moran adoeceu com as picadas, e quem dormia atrás da tela continuou bem. Contando as tendas do acampamento, dez de 12 voluntários picados pegaram a febre.
 
 Finlay tinha razão. Quem culpava o ar e a roupa suja estava errado, e Sternberg errou ao dar tão pouco peso ao mosquito.
 
@@ -108,6 +108,7 @@ Depois veio a guerra ao mosquito em Havana, e a doença quase sumiu da cidade.
 
 - Carlos Finlay, a academia e os testes: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay)
 - O acampamento Lazear, dia a dia: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-camp-lazear)
+- Walter Reed, o barracão dos mosquitos e os 12 voluntários picados, 1902: [Journal of Hygiene, Cambridge](https://doi.org/10.1017/S0022172400001856)
 - A crítica de Sternberg e a carta de Reed: [Universidade da Virgínia](https://exhibits.hsl.virginia.edu/yellowfever/carlos-juan-finlay-1833-1915)
 - Vida de George Miller Sternberg: [Universidade da Virgínia](https://exhibits.hsl.virginia.edu/yellowfever/george-miller-sternberg-1838-1915)
 - Os voluntários, os contratos e a morte de Lazear: [Universidade da Virgínia](https://exhibits.hsl.virginia.edu/yellowfever/yellow-fever-commission-work/)

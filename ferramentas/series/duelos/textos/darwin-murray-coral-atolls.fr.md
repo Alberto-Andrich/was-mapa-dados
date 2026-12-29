@@ -1,7 +1,7 @@
 ---
 slug: darwin-murray-coral-atolls
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Darwin contre Murray : comment naît un atoll"
 pergunta: "Qu’y a-t-il sous un anneau de corail ?"
@@ -61,7 +61,7 @@ Un habitant de l’île arrive alors avec une pièce semblable à celle qui a ca
 
 Tout cela pour éprouver une idée de [Charles Darwin](/explorers/charles-darwin), mort depuis 15 ans.
 
-## Les deux côtés
+## Les deux camps
 
 ### Charles Darwin
 **L’atoll couronne un volcan qui s’est enfoncé lentement pendant que le corail poussait vers le haut.**
@@ -87,9 +87,9 @@ Murray avait tort sur le point principal. Le sol s’enfonce.
 
 Le forage d’Enewetak fut payé par le programme d’armes nucléaires des États-Unis. Les habitants de l’atoll, environ 150 personnes, avaient été déplacés en décembre 1947 vers Ujelang, bien plus petit. L’un des forages de 1952 fut creusé à Elugelab. Le 1er novembre de la même année, la première bombe à hydrogène raya cette île de la carte.
 
-Il y eut 43 essais jusqu’en 1958. Environ 500 personnes revinrent en avril 1980, dans les îles du sud. L’île de Runit reste interdite.
+Il y eut 43 essais jusqu’en 1958. Jusqu’à 500 personnes revinrent en avril 1980, dans les îles du sud. L’île de Runit reste interdite.
 
-Darwin n’a pas tout expliqué non plus. Il ignorait que, pendant les ères glaciaires, la mer descend et remonte de plus de cent mètres. En 2020, les géologues André Droxler et Stéphan Jorry ont proposé que la forme en anneau vienne de là : quand la mer est basse, la pluie creuse le sommet du récif, et le corail repousse sur les bords quand l’eau remonte. Ils voudraient voir le modèle de Darwin sortir des manuels. Le débat sur l’anneau reste ouvert. Celui de savoir si le volcan s’est enfoncé est clos.
+Darwin n’a pas tout expliqué non plus. Il ignorait que, pendant les ères glaciaires, la mer descend et remonte de plus de cent mètres. En 2020, les géologues André Droxler et Stéphan Jorry ont proposé que la forme en anneau vienne de là : quand la mer est basse, la pluie creuse le sommet du récif, et le corail repousse sur les bords quand l’eau remonte. Pour eux, le modèle de Darwin est faux sur ce point, même si tous les manuels d’introduction le donnent encore. Le débat sur l’anneau reste ouvert. Celui de savoir si le volcan s’est enfoncé est clos.
 
 ## Ce que l’on raconte de travers
 

@@ -267,14 +267,14 @@
     }
    ],
    [
-    -38.983,
-    -61.3,
+    -38.99,
+    -61.68,
     "poi",
     {
-     "pt": "Monte Hermoso (aprox.)",
-     "en": "Monte Hermoso (approx.)",
-     "es": "Monte Hermoso (aprox.)",
-     "fr": "Monte Hermoso (approx.)"
+     "pt": "Farola Monte Hermoso (aprox.)",
+     "en": "Farola Monte Hermoso (approx.)",
+     "es": "Farola Monte Hermoso (aprox.)",
+     "fr": "Farola Monte Hermoso (approx.)"
     },
     {
      "pt": "1907 e 1910",
@@ -283,10 +283,10 @@
      "fr": "1907 et 1910"
     },
     {
-     "pt": "Ameghino atribuiu ossos desta costa a um ancestral humano muito antigo. O ponto marca a cidade; o barranco estudado, Farola Monte Hermoso, fica mais a oeste.",
-     "en": "Ameghino assigned bones from this coast to a very ancient human ancestor. The point marks the town; the cliff he studied, Farola Monte Hermoso, lies further west.",
-     "es": "Ameghino atribuyó huesos de esta costa a un antepasado humano muy antiguo. El punto marca la ciudad; el barranco estudiado, Farola Monte Hermoso, queda más al oeste.",
-     "fr": "Ameghino attribua des os de cette côte à un ancêtre humain très ancien. Le point marque la ville ; la falaise étudiée, Farola Monte Hermoso, est plus à l’ouest."
+     "pt": "Ameghino atribuiu ossos deste barranco a um ancestral humano muito antigo. A cidade de Monte Hermoso fica mais a leste.",
+     "en": "Ameghino assigned bones from this cliff to a very ancient human ancestor. The town of Monte Hermoso lies further east.",
+     "es": "Ameghino atribuyó huesos de este barranco a un antepasado humano muy antiguo. La ciudad de Monte Hermoso queda más al este.",
+     "fr": "Ameghino attribua des os de cette falaise à un ancêtre humain très ancien. La ville de Monte Hermoso est plus à l’est."
     }
    ]
   ],
@@ -298,8 +298,8 @@
       -38.0
      ],
      [
-      -61.3,
-      -38.983
+      -61.68,
+      -38.99
      ]
     ],
     "#ff5a4a",

@@ -1,7 +1,7 @@
 ---
 slug: petermann-osborn-open-polar-sea
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "August Petermann contra Sherard Osborn: ¿había mar abierto en el Polo Norte?"
 pergunta: "¿Había un mar sin hielo en el Polo Norte?"

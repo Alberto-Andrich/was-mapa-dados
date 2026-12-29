@@ -1,9 +1,9 @@
 ---
 slug: ptolemy-copernicus-galileo-moving-earth
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Ptolemy vs Copernicus and Galileo: does the Earth move?"
+titulo: "Ptolemy vs. Copernicus and Galileo: does the Earth move?"
 pergunta: "Which circles which, the Earth or the Sun?"
 titulo-seo: "Who proved that the Earth goes round the Sun? | WAS"
 descricao-seo: "Ptolemy kept the Earth still at the centre. Copernicus and Galileo put the Sun there. The telescope felled one side, but the final proof came in 1838."
@@ -89,7 +89,7 @@ The objection about the stars was a good one. They do change place, only by so l
 
 Copernicus owed a great deal to others too. Parts of his calculations follow solutions by astronomers of the Islamic world, such as al-Tusi and Ibn al-Shatir, who had already reworked Ptolemy.
 
-The argument had a high cost. In 1616 the Catholic Church banned the idea and Copernicus’s book. In 1633 it tried Galileo, who spent the rest of his life confined to his home. The ban was fully lifted only in the 19th century, between 1820 and 1835.
+The argument had a high cost. In 1616 the Catholic Church banned the idea and suspended Copernicus’s book until it was corrected. In 1633 it tried Galileo, who spent the rest of his life confined to his home. The ban was fully lifted only in the 19th century, between 1820 and 1835.
 
 ## What people get wrong
 
@@ -113,6 +113,7 @@ The argument had a high cost. In 1616 the Catholic Church banned the idea and Co
 - Ptolemy’s life and the Almagest: [MacTutor, University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/)
 - Copernicus, the book and the astronomers of the Islamic world: [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/ENTRiES/copernicus/)
 - Galileo’s life, the tides and the trial: [MacTutor, University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
+- Copernicus’s book suspended in 1616: [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/galileo/)
 - The ban of 1616 and its end: [Ohio State University](https://origins.osu.edu/milestones/february-2016-400-years-ago-catholic-church-prohibited-copernicanism)
 - James Bradley, the star at Kew and the boat on the Thames: [MacTutor, University of St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Bradley/)
 - Tycho, Bradley, Bessel and the size of the angles: [California State University, Fresno, PDF](https://zimmer.fresnostate.edu/~fringwal/Ch01-Why-Copernicus-was-right.pdf)

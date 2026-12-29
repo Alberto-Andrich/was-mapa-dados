@@ -1,7 +1,7 @@
 ---
 slug: evans-wace-knossos-mycenae
 idioma: pt
-estado: "escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Evans x Wace: Creta mandava em Micenas?"
 pergunta: "Quem mandava no Egeu antes dos gregos clássicos?"
@@ -69,7 +69,7 @@ Wace dirigia a Escola Britânica em Atenas. Em 1918, com o amigo americano Carl 
 
 Evans reagiu mal. Numa carta, escreveu que nunca tinha visto um trabalho tão sistematicamente errado. Em 1923, a Escola não renovou o cargo de Wace. O motivo ainda se discute: uma historiadora fala em gente do comitê que preferia lugares clássicos, outra vê a mão de Evans.
 
-A resposta estava no barro. Em 1939, placas com a escrita de Cnossos começaram a aparecer em Pilos, no continente, na escavação de Blegen. O que aquilo fazia ali?
+A resposta estava no barro. Em 1939, placas com a escrita de Cnossos começaram a aparecer em Pilos, no continente, na escavação de Blegen e do grego Konstantinos Kourouniotis. O que aquilo fazia ali?
 
 A americana Alice Kober mostrou que as palavras mudavam de final, como numa língua com declinação. Ela morreu em 1950. Michael Ventris, um arquiteto, experimentou nomes de lugares de Creta. Saíram Amniso e Cnossos. Em 1º de julho de 1952, contou no rádio: era grego, muito antigo. No ano seguinte, uma placa de Pilos confirmou. Trazia a palavra para trípodes ao lado do desenho deles.
 
@@ -104,6 +104,7 @@ As placas não trazem poemas. Trazem listas: gente, bichos, comida, óleo, merca
 - A carta de Wace em 1954: [Antiquity](https://cambridge.org/core/services/aop-cambridge-core/content/view/B0205AC4BAF2AE8480991571F22D7479/S0003598X00021372a.pdf/editorial-notes.pdf)
 - Kalokairinos, Evans, Kober e a leitura da Linear B: [Faculdade de Clássicos de Cambridge, PDF](https://www.classics.cam.ac.uk/system/files/documents/process.pdf)
 - Ventris, o encontro com Evans e a ideia do etrusco: [Faculdade de Clássicos de Cambridge](https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris)
+- Pilos, 1939, Blegen e Kourouniotis: [Karadimas, 2015, em inglês, PDF](https://www.aegeussociety.org/wp-content/uploads/2021/11/Karadimas-2015-Blegen.pdf)
 
 ## Ligações internas
 

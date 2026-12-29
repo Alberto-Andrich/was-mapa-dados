@@ -1,7 +1,7 @@
 ---
 slug: alden-bretz-ice-age-floods
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "William Alden contra J Harlen Bretz: ¿puede una inundación excavar cañones?"
 pergunta: "¿Puede una inundación excavar cañones de una vez?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1927: el 12 de enero, seis geólogos lo cuestionan en Washington"
   - "1940: Joseph Pardee muestra las ondulaciones del lago Missoula, en Seattle"
   - "1952: Bretz vuelve al campo y halla más ondulaciones gigantes"
-  - "1979: recibe la medalla Penrose, la más alta de la geología"
+  - "1979: recibe la medalla Penrose, la más alta de la Sociedad Geológica de América"
 imagens:
   - arquivo: "Dry Falls, near Coulee City, Washington - NARA - 294037.jpg"
     uso: "apertura y tarjeta: Dry Falls, la cascada sin agua, en 1935"
@@ -77,11 +77,11 @@ Alden y los otros críticos estaban equivocados: la inundación ocurrió.
 
 ## Qué quedó de la disputa
 
-Los críticos habían hecho la pregunta correcta, la del origen del agua. Bretz tardó en responderla. Pensó primero en un volcán bajo el hielo y llegó a dudar de que el Missoula bastara. Solo abrazó del todo la idea del lago en 1956.
+Los críticos habían hecho la pregunta correcta, la del origen del agua. Bretz tardó en responderla. Pensó primero en un volcán bajo el hielo. Hacia 1928 empezó a señalar el lago Missoula, aunque todavía dudaba de que bastara. Solo abrazó del todo la idea en 1956.
 
 Y el tiempo, que Alden pedía, también tenía su lugar. El hielo cerraba el valle, el lago se llenaba y la barrera se rompía otra vez. Hoy se cuentan decenas de inundaciones, quizá más de cien, hace entre 20.000 y 14.000 años.
 
-Pueblos del río Columbia cuentan que Coyote, enojado, desvió el río y dejó seca Dry Falls. Los nez percé hablan de gente que se salvó de grandes inundaciones en lo alto de Steptoe Butte. Si esas historias guardan la memoria de las aguas del Missoula, nadie lo sabe con certeza.
+Los pueblos del río tienen sus propias historias. En el libro de leyendas de las Tribus Confederadas de Colville, Clara Moore, del pueblo sanpoil, cuenta que dos muchachas rechazaron a Coyote en Dry Falls. Enojado, rompió el río y le dio el curso de hoy. Para las tribus, eso no es un cuento de hadas. Los nez percé guardan un relato en el que su pueblo sube a lo alto de Steptoe Butte para huir de las aguas, junto a pumas y osos. Si esas historias guardan la memoria de las inundaciones del Missoula, no lo sabemos.
 
 En 1965, unos geólogos que visitaban la meseta le mandaron un telegrama a Bretz: ahora todos eran catastrofistas.
 
@@ -104,7 +104,8 @@ En 1965, unos geólogos que visitaban la meseta le mandaron un telegrama a Bretz
 - La vida de Bretz, los veranos en el campo y el telegrama: [HistoryLink](https://www.historylink.org/file/8382)
 - Las ondulaciones de Camas Prairie, el lago Missoula y las palabras de Bretz: [Servicio de Parques de Estados Unidos](https://www.nps.gov/iceagefloods/d.htm)
 - Cuántas inundaciones hubo, y cuándo: [Servicio Geológico de Estados Unidos, 2020](https://www.usgs.gov/publications/missoula-and-bonneville-floods-a-review-ice-age-megafloods-columbia-river-basin)
-- Coyote, Dry Falls y Steptoe Butte (carta de un lector que trabajó con el departamento de historia de las Tribus Colville): [*The Spokesman-Review*, 2009](https://www.spokesman.com/stories/2009/aug/22/first-americans-saw-flood)
+- Coyote y el río Columbia, contado por Clara Moore, en el libro de leyendas hecho por las propias tribus, n.º 40 (en inglés): [Tribus Confederadas de Colville, PDF](https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/book-of-legends-2024.pdf)
+- El relato nez percé de Steptoe Butte, filmado con permiso para una exposición (en inglés): [ICT News, 2026](https://ictnews.org/news/geology-with-a-soul-new-omsi-exhibit-highlights-indigenous-storytelling-and-geology/)
 
 ## Enlaces internos
 

@@ -1,7 +1,7 @@
 ---
 slug: wu-mesny-plague-masks
 idioma: fr
-estado: "écrit avec le portugais le 2026-12-28 ; non publié ; pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Wu Lien-teh contre Mesny : la peste venait-elle par l’air ?"
 pergunta: "La peste passe-t-elle par la toux ? Le masque protège-t-il ?"
@@ -47,7 +47,7 @@ imagem-que-falta: "Un portrait de Gérald Mesny sous licence libre. NE PAS utili
 
 *La preuve a tranché · Harbin, nord-est de la Chine · 1910 à 1911*
 
-Veille de Noël 1910. Le docteur Wu Lien-teh, 31 ans, descend du train à Harbin, dans le froid du nord-est de la Chine. Le gouvernement impérial l’a envoyé en toute hâte. La ville perd plus de cinquante personnes par jour, et le pire est à Fujiadian, le quartier chinois. La plupart s’en vont en quelques jours, en toussant.
+Veille de Noël 1910. Le docteur Wu Lien-teh, 31 ans, descend du train à Harbin, dans le froid du nord-est de la Chine. Le gouvernement impérial l’a envoyé en toute hâte. L’épidémie emporte, en moyenne, plus de cinquante personnes par jour, et le pire est à Fujiadian, le quartier chinois. La plupart s’en vont en quelques jours, en toussant.
 
 Trois jours plus tard, Wu apprend la mort de la patronne d’une auberge, une Japonaise mariée à un Chinois. Ouvrir un corps était tabou et contraire à la loi. Il fait l’examen en secret. Au microscope apparaît le bacille de la peste.
 
@@ -71,7 +71,7 @@ Le 5 janvier 1911, Mesny alla à l’hôpital voir des malades. Il ne portait pa
 
 La mort d’un homme n’est pas une preuve, et ce n’est pas un châtiment. Elle fit peur, et l’on commença à écouter Wu. La preuve se construisit peu à peu : le bacille dans les corps, les rats indemnes, qui tombait malade et où.
 
-Wu isola des quartiers, plaça les cas suspects dans 120 wagons et distribua des masques de gaze et de coton. Des trains s’arrêtèrent. Dans l’hiver glacé, plus de 2 000 corps attendaient d’être enterrés. Avec l’autorisation de l’empereur, on les brûla à partir du 31 janvier. Le 1er mars vint le dernier cas.
+Wu isola des quartiers, plaça les cas suspects dans 120 wagons et distribua des masques de gaze et de coton. Des trains s’arrêtèrent. Dans l’hiver glacé, plus de 2 000 corps attendaient d’être enterrés. Avec l’autorisation impériale, on les brûla à partir du 31 janvier. Le 1er mars vint le dernier cas.
 
 Mesny avait tort. La peste venait par l’air.
 
@@ -79,19 +79,19 @@ Mesny avait tort. La peste venait par l’air.
 
 Environ 60 000 personnes moururent dans le nord-est de la Chine. Rien qu’à Fujiadian, il y en eut près de 7 000, entre un quart et un tiers du quartier.
 
-Les mesures eurent aussi un prix. Des habitants protestèrent contre le bûcher. Jamais une crémation de cette ampleur n’avait eu lieu en Chine, selon le *Singapore Medical Journal*. Des quartiers entiers furent fermés en plein hiver. Nous n’avons pas trouvé, dans les sources ouvertes, la parole d’un habitant de Fujiadian.
+Les mesures eurent aussi un prix. Des habitants protestèrent contre la crémation des corps. Brûler les morts y était vu comme une profanation, rappelle le *Singapore Medical Journal*. Des quartiers entiers furent fermés en plein hiver. Nous n’avons pas trouvé, dans les sources ouvertes, la parole d’un habitant de Fujiadian.
 
 Et le masque, qu’a-t-il apporté ? On ne peut pas le séparer du reste. Des années plus tard, Wu lui-même le mit à l’épreuve, sans obtenir de confirmation complète. C’est l’ensemble qui arrêta la peste. En avril, des médecins de 11 pays vinrent à Shenyang étudier ce qui s’était passé, sous la présidence de Wu.
 
 ## Ce que l’on raconte de travers
 
-**Que Wu inventa seul le masque.** À son arrivée, des équipes chinoises de Harbin cousaient déjà des masques de gaze et de coton, car on manquait de modèles tout faits. Le médecin Fang Qin présenta le masque à la réunion d’avril comme l’œuvre de tous. Il coûtait environ un cent. Le japonais en coûtait douze. Wu en répandit l’usage, améliora la coupe et lui laissa son nom.
+**Que Wu inventa seul le masque.** À son arrivée, des équipes chinoises de Harbin cousaient déjà des masques de gaze et de coton, car on manquait de modèles tout faits. Le médecin Fang Qin présenta le masque à la réunion d’avril comme l’œuvre de tous. Il coûtait environ un cent. Le japonais en coûtait douze. Wu en répandit l’usage, améliora la coupe, et le masque garda son nom.
 
 ## Pour aller plus loin
 
 - Un autre médecin parti vivre près de la maladie pour la comprendre : [Carlos Chagas](/explorers/carlos-chagas).
 - La terre où naquit Wu : [Malaisie](/paises/malasia).
-- Quand le préjugé s’habilla en science : [Haeckel contre Mikloukho-Maklaï](/duel-of-ideas/haeckel-maclay-human-races).
+- Quand le préjugé s’habilla en science : [Haeckel contre Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Sources
 

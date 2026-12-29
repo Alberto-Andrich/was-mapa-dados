@@ -1,7 +1,7 @@
 ---
 slug: alden-bretz-ice-age-floods
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "William Alden contre J Harlen Bretz : une crue peut-elle creuser des canyons ?"
 pergunta: "Une inondation peut-elle creuser des canyons d’un coup ?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1927 : le 12 janvier, six géologues le contestent à Washington"
   - "1940 : Joseph Pardee présente à Seattle les rides du lac Missoula"
   - "1952 : Bretz retourne sur le terrain et trouve d’autres rides géantes"
-  - "1979 : il reçoit la médaille Penrose, la plus haute de la géologie"
+  - "1979 : il reçoit la médaille Penrose, la plus haute de la Société géologique d’Amérique"
 imagens:
   - arquivo: "Dry Falls, near Coulee City, Washington - NARA - 294037.jpg"
     uso: "ouverture et carte : Dry Falls, la cascade sans eau, en 1935"
@@ -77,11 +77,11 @@ Alden et les autres critiques avaient tort : la crue a bien eu lieu.
 
 ## Ce qu’il reste de la querelle
 
-Les critiques avaient posé la bonne question, celle de l’origine de l’eau. Bretz tarda à y répondre. Il pensa d’abord à un volcan sous la glace et douta même que le Missoula suffise. Il n’adopta pleinement l’idée du lac qu’en 1956.
+Les critiques avaient posé la bonne question, celle de l’origine de l’eau. Bretz tarda à y répondre. Il pensa d’abord à un volcan sous la glace. Vers 1928, il se mit à désigner le lac Missoula, tout en doutant encore qu’il suffise. Il n’adopta pleinement l’idée qu’en 1956.
 
 Et le temps, que réclamait Alden, avait aussi sa place. La glace fermait la vallée, le lac se remplissait et le barrage cédait de nouveau. On compte aujourd’hui des dizaines de crues, peut-être plus de cent, il y a entre 20 000 et 14 000 ans.
 
-Des peuples du fleuve Columbia racontent que Coyote, en colère, détourna le fleuve et laissa Dry Falls à sec. Les Nez-Percés parlent de gens réfugiés au sommet de Steptoe Butte pendant de grandes crues. Ces récits gardent-ils la mémoire des eaux du Missoula ? Personne ne le sait avec certitude.
+Les peuples du fleuve ont leurs propres récits. Dans le livre de légendes des Tribus confédérées de Colville, Clara Moore, du peuple sanpoil, raconte que deux jeunes filles repoussèrent Coyote à Dry Falls. En colère, il brisa le fleuve et lui donna son cours actuel. Pour les tribus, ce n’est pas un conte de fées. Les Nez-Percés gardent un récit où leur peuple monte au sommet de Steptoe Butte pour fuir les eaux, avec des pumas et des ours. Ces récits gardent-ils la mémoire des crues du Missoula ? Nous ne le savons pas.
 
 En 1965, des géologues en visite sur le plateau envoyèrent un télégramme à Bretz : ils étaient désormais tous catastrophistes.
 
@@ -104,7 +104,8 @@ En 1965, des géologues en visite sur le plateau envoyèrent un télégramme à 
 - La vie de Bretz, les étés de terrain et le télégramme: [HistoryLink](https://www.historylink.org/file/8382)
 - Les rides de Camas Prairie, le lac Missoula et les mots de Bretz: [Service des parcs des États-Unis](https://www.nps.gov/iceagefloods/d.htm)
 - Combien de crues, et quand: [Service géologique des États-Unis, 2020](https://www.usgs.gov/publications/missoula-and-bonneville-floods-a-review-ice-age-megafloods-columbia-river-basin)
-- Coyote, Dry Falls et Steptoe Butte (lettre d’un lecteur qui a travaillé avec le service d’histoire des Tribus Colville): [*The Spokesman-Review*, 2009](https://www.spokesman.com/stories/2009/aug/22/first-americans-saw-flood)
+- Coyote et le fleuve Columbia, raconté par Clara Moore, dans le livre de légendes établi par les tribus elles-mêmes, no 40 (en anglais): [Tribus confédérées de Colville, PDF](https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/book-of-legends-2024.pdf)
+- Le récit nez-percé de Steptoe Butte, filmé avec autorisation pour une exposition (en anglais): [ICT News, 2026](https://ictnews.org/news/geology-with-a-soul-new-omsi-exhibit-highlights-indigenous-storytelling-and-geology/)
 
 ## Liens internes
 

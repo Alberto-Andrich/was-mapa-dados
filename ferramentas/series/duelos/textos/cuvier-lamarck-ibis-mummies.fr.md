@@ -1,7 +1,7 @@
 ---
 slug: cuvier-lamarck-ibis-mummies
 idioma: fr
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier contre Lamarck : les momies d’ibis"
 pergunta: "Les espèces changent-elles avec le temps ?"
@@ -52,7 +52,7 @@ Paris, 1802. Trois professeurs du Muséum d’histoire naturelle présentent un 
 
 Selon le rapport, ces animaux sont « parfaitement semblables » à ceux d’aujourd’hui. Parmi les trois hommes qui le présentent figurent Georges Cuvier et Jean-Baptiste Lamarck.
 
-Sur les os, tous deux sont d’accord. Sur ce que ces os veulent dire, ils s’opposeront pendant plus de vingt ans. Au milieu de la querelle, un oiseau : l’ibis sacré.
+Sur les os, tous deux sont d’accord. Sur ce que ces os veulent dire, ils s’opposeront jusqu’à la mort de Lamarck, en 1829. Au milieu de la querelle, un oiseau : l’ibis sacré.
 
 ## Les deux camps
 
@@ -72,7 +72,7 @@ Cuvier avait sa réponse. Un temps long n’est que la somme de temps courts. S�
 
 Le voyage d’Égypte rapporta une bonne preuve, et l’époque la lut mal. Cuvier était célèbre, parlait bien et l’emporta. Selon les auteurs d’une étude de 2018, son influence contribua à retarder d’environ cinq décennies l’acceptation de l’évolution. En 1859, [Darwin](/explorers/charles-darwin) publia *L’Origine des espèces*. Il cita Lamarck parmi ses devanciers, tout en jugeant fausses beaucoup de ses idées.
 
-En 2015, la datation au carbone confirma l’âge des momies : de 2 000 à 3 000 ans. Cuvier avait raison sur l’oiseau, la mesure et l’âge. Il se trompait sur l’essentiel. Les espèces changent.
+En 2015, la datation au carbone donna raison à Cuvier sur l’âge des momies : de 2 000 à 3 000 ans au plus. Cuvier avait raison sur l’oiseau, la mesure et l’âge. Il se trompait sur l’essentiel. Les espèces changent.
 
 ## Ce qu’il reste de la querelle
 

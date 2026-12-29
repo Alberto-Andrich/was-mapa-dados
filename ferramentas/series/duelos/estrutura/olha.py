@@ -4,7 +4,7 @@ Uso, na raiz: python3 -B ferramentas/series/duelos/estrutura/olha.py <pasta das 
 Variáveis: LG='pt en es fr', LARG='1440 390', TEMA='claro escuro', MAPA=1 (espera o mapa), PRE=nome no começo do arquivo. Mapa: MapLibre em MLIB (npm pack maplibre-gl@5). Letra Lato em LATO (npm pack @fontsource/lato)."""
 import json,mimetypes,os,re,sys,urllib.parse
 from playwright.sync_api import sync_playwright
-A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'); PG,SAI=map(os.path.abspath,sys.argv[1:3]); ALVO=sys.argv[3:] or ['']; VER='1.0.0'; MLIB=os.environ.get('MLIB','/tmp/fdm/npm/package/dist'); LATO=os.environ.get('LATO','/tmp/lato/package/files'); W='https://was-mapa-dados.albertoandrich.workers.dev/v1/'
+A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'); PG,SAI=map(os.path.abspath,sys.argv[1:3]); ALVO=sys.argv[3:] or ['']; VER=os.environ.get('VER','1.1.0'); MLIB=os.environ.get('MLIB','/tmp/fdm/npm/package/dist'); LATO=os.environ.get('LATO','/tmp/lato/package/files'); W='https://was-mapa-dados.albertoandrich.workers.dev/v1/'
 CL=re.sub(r'body\{[^}]*\}','',open(R+'/ferramentas/livros/teste-pagina/classes.css',encoding='utf8').read(),count=1)
 TIT=lambda h:(re.search(r'"headline": "([^"]+)"',h) or re.search(r'"@type": "CollectionPage".*?"name": "([^"]+)"',h) or [0,'O Tribunal da História'])[1]
 BASE=''.join(f"@font-face{{font-family:Lato;font-weight:{w};src:url(https://teste.local/lato-{w}.woff2)}}" for w in (300,400,700))+'body{margin:0;background:#000;color:#fff;font:14px/20px Lato,Arial,sans-serif}.pg-avex-section{background:#000;padding:110px 0 34px}.pg-avex-container-a{max-width:1280px;margin:0 auto;padding:0 30px}.pg-avex-head-div{display:flex;align-items:center;gap:22px}.ds-head-icon{order:-1;flex:none;width:96px;height:96px;padding:18px;background:#b90000}.pg-avex-head-title{margin:0;color:#fff;font:700 clamp(27px,4.2vw,56px)/1.12 Montserrat,Arial}.ds-note{padding:20px 24px;border-top:4px solid #b90000;background:#11161d;font:400 17px/1.55 Lato}.ds-list{padding-left:20px;font:400 18px/1.55 Lato}.ds-card{border-top:4px solid #b90000;background:#11161d;color:inherit}.ds-card-img{display:block;width:100%;height:220px;object-fit:cover}.ds-card-body{padding:20px}.ds-meta{margin-bottom:8px;color:#9aa3ad;font:400 14px/1.45 Lato}@media(max-width:767px){.pg-avex-section{padding-top:84px}.pg-avex-container-a{padding:0 20px}.ds-head-icon{width:66px;height:66px;padding:12px}.pg-avex-head-div{gap:14px}}'
@@ -18,7 +18,7 @@ def arq(u):   # endereço do Worker -> arquivo do disco. Primeiro o que está ne
     p=urllib.parse.unquote(u); 
     if p.startswith('v1/series/duelos/'): return PG+'/'+p.split('/')[-1]
     if p=='v1/icones-cabecalho/duelos-1.svg': return f"{A}/icone/duelos-{os.environ.get('ICONE','1')}.svg"
-    n=A+'/v1-novos/'+p[3:]   # recorte ou desenho nosso que ainda não subiu
+    n=A+'/v1-novos/'+VER+'/'+p[3:]   # recorte ou desenho nosso que ainda não subiu
     return n if p.startswith('v1/leves-h/') and not os.path.isfile(R+'/'+p) and os.path.isfile(n) else R+'/'+p
 perdidos=set()
 def rota(tema,corpo):

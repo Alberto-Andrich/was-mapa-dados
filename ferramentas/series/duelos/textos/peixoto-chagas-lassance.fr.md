@@ -1,7 +1,7 @@
 ---
 slug: peixoto-chagas-lassance
 idioma: fr
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Peixoto contre Chagas : la maladie de Lassance"
 pergunta: "La maladie de Chagas : rare, ou ignorée du Brésil ?"

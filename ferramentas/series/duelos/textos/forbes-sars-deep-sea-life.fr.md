@@ -1,7 +1,7 @@
 ---
 slug: forbes-sars-deep-sea-life
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Forbes contre Sars : y a-t-il de la vie au fond des mers ?"
 pergunta: "Y a-t-il une profondeur où la vie s’arrête ?"

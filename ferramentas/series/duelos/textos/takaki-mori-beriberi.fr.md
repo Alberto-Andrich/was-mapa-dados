@@ -1,7 +1,7 @@
 ---
 slug: takaki-mori-beriberi
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Takaki contre Mori : le riz blanc rend-il malade ?"
 pergunta: "Le béribéri vient-il d’un microbe ou de l’assiette ?"
@@ -52,7 +52,7 @@ Le Ryujo était rentré en octobre avec de mauvaises nouvelles. Sur 376 hommes, 
 
 C’est le médecin Takaki Kanehiro qui a demandé ce nouveau voyage. Si les marins retombent malades, son idée tombe aussi.
 
-## Les deux côtés
+## Les deux camps
 
 ### Takaki Kanehiro
 **La maladie suit la nourriture. Changez le menu du bord et les marins cessent de mourir.**

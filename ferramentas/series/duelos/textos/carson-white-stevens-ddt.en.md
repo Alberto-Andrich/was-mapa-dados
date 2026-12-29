@@ -1,11 +1,11 @@
 ---
 slug: carson-white-stevens-ddt
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Carson v White-Stevens: was DDT harmless?"
+titulo: "Carson vs. White-Stevens: was DDT harmless?"
 pergunta: "Does insect poison kill only insects?"
-titulo-seo: "Was DDT harmless? Carson v White-Stevens | WAS"
+titulo-seo: "Was DDT harmless? Carson vs. White-Stevens | WAS"
 descricao-seo: "DDT sprayed on a forest killed the salmon of a Canadian river. Rachel Carson told the world. Industry said she would drag it back to the Dark Ages."
 chapeu: "Duel of Ideas · Miramichi River, Canada"
 lado-a: "Rachel Carson (1907 to 1964), American marine biologist and writer"
@@ -43,7 +43,7 @@ imagem-que-falta: "Portrait of Robert White-Stevens: none found under a free lic
 
 Spring 1954, in eastern Canada. Planes fly over the forest of the Miramichi River, releasing DDT mixed with oil. The target is a caterpillar that eats the trees and costs the timber industry money. Below, in the river’s northwest branch, young salmon have just hatched.
 
-There were biologists there, from Canada’s Fisheries Research Board. They were already studying the salmon of that river, so they could compare. Of the fish hatched that spring, none was left. Of those hatched a year or more before, one in six survived. And a third of the salmon that were ready to go down to the sea died.
+There were biologists there, from Canada’s Fisheries Research Board. They had been studying the salmon of that river since 1950, so they could compare. Of the fish hatched that spring, none was left. Of those hatched a year or more before, one in six survived. And a third of the salmon that were ready to go down to the sea died.
 
 Nobody had been aiming at the fish.
 
@@ -52,7 +52,7 @@ Nobody had been aiming at the fish.
 ### Rachel Carson
 **Poison sprayed on a forest reaches the river, enters the fish and travels on.**
 
-Carson was a marine biologist who had worked for the American government. For the Miramichi, she relied on the work of people who were there, such as the biologists C. J. Kerswill and P. F. Elson, and set that river beside many other cases. In *Silent Spring*, in 1962, it opens the chapter called “Rivers of Death”. Her central idea was simple: in natural history nothing stays put, and what is dumped in one place turns up in another.
+Carson was a marine biologist who had worked for the American government. For the Miramichi, she relied on the work of people who were there, such as the biologists C. J. Kerswill and P. F. Elson, and set that river beside many other cases. In *Silent Spring*, in 1962, it opens the chapter called “Rivers of Death”. Her central idea was simple: in nature nothing stays put, and what is dumped in one place turns up in another.
 
 ### Robert White-Stevens
 **Without these chemicals, insects and disease will take over the world again.**
@@ -86,7 +86,7 @@ The Miramichi is Mi’kmaq land. In 2026 the biologist Ethan Augustine, of the r
 - The book that changed the conversation: [Silent Spring](/indicacoes-de-literatura/primavera-silenciosa).
 - Another biologist who speaks for the sea: [Sylvia Earle](/explorers/sylvia-earle).
 - The country of this river: [Canada](/paises/canada).
-- Before Carson, the quarrel was over a valley: [Muir v Pinchot](/duel-of-ideas/muir-pinchot-hetch-hetchy).
+- Before Carson, the quarrel was over a valley: [Muir vs. Pinchot](/duel-of-ideas/muir-pinchot-hetch-hetchy).
 
 ## Sources
 

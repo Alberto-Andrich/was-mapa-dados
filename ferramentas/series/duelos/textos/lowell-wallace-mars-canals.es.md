@@ -1,11 +1,11 @@
 ---
 slug: lowell-wallace-mars-canals
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Lowell x Wallace: los canales de Marte"
+titulo: "Lowell contra Wallace: los canales de Marte"
 pergunta: "¿Alguien construyó canales en Marte?"
-titulo-seo: "¿Existen los canales de Marte? Lowell x Wallace | WAS"
+titulo-seo: "¿Existen los canales de Marte? Lowell y Wallace | WAS"
 descricao-seo: "Percival Lowell vio canales en Marte e imaginó ingenieros. A los 84 años, Alfred Russel Wallace respondió con cuentas. En 1965, una sonda fue a mirar."
 chapeu: "Duelo de ideas · Arizona y Marte"
 lado-a: "Percival Lowell (1855 a 1916), escritor de viajes que montó un observatorio en Arizona"
@@ -109,7 +109,7 @@ Las cuentas de Wallace hablaban de animales y de personas. Si Marte tuvo alguna 
 - Percival Lowell, los 183 canales y el telescopio de Antoniadi, 2001: [Nature](https://www.nature.com/articles/35084148)
 - La historia de los canales, de Schiaparelli a la Mariner 4: [The Skeptic](https://www.skeptic.org.uk/?p=49912)
 - La Mariner 4 y la foto pintada a mano: [NASA](https://science.nasa.gov/mars/triumph-of-mariner-4)
-- El observatorio de Flagstaff hoy: [Wikipedia, en inglés](https://en.wikipedia.org/wiki/Lowell_Observatory)
+- El observatorio de Flagstaff, de 1894 a hoy: [Sky & Telescope](https://skyandtelescope.org/astronomy-news/people-places-and-events/happy-birthday-lowell-observatory/)
 
 ## Enlaces internos
 

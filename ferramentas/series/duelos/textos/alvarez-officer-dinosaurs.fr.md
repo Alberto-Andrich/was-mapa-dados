@@ -1,7 +1,7 @@
 ---
 slug: alvarez-officer-dinosaurs
 idioma: fr
-estado: "écrit avec le portugais le 2026-12-28 ; non publié ; pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Alvarez contre Officer : qu’est-ce qui a tué les dinosaures ?"
 pergunta: "Était-ce un astéroïde ou des volcans ?"

@@ -1,7 +1,7 @@
 ---
 slug: ameghino-hrdlicka-cradle-of-humanity
 idioma: es
-estado: "traducido del portugués el 28/12/2026; ningún hablante nativo lo ha leído; no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Ameghino contra Hrdlička: ¿la humanidad nació en las Pampas?"
 pergunta: "¿El primer ser humano era argentino?"

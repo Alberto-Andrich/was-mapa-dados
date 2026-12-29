@@ -1,7 +1,7 @@
 ---
 slug: alden-bretz-ice-age-floods
 idioma: pt
-estado: "escrito em 2026-12-28, falta a segunda leitura por quem não escreveu, não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "William Alden x J Harlen Bretz: uma enchente pode cavar cânions?"
 pergunta: "Uma enchente pode rasgar cânions de uma vez?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1927: em 12 de janeiro, seis geólogos o contestam em Washington"
   - "1940: Joseph Pardee mostra as ondulações do lago Missoula, em Seattle"
   - "1952: Bretz volta ao campo e acha mais ondulações gigantes"
-  - "1979: recebe a medalha Penrose, a mais alta da geologia"
+  - "1979: recebe a medalha Penrose, a mais alta da Sociedade Geológica da América"
 imagens:
   - arquivo: "Dry Falls, near Coulee City, Washington - NARA - 294037.jpg"
     uso: "abertura e cartão: Dry Falls, a cachoeira sem água, em 1935"
@@ -49,7 +49,7 @@ imagem-que-falta: "Não há retrato livre e seguro de Bretz (ver FOTOS.md do per
 
 Washington, a capital, 12 de janeiro de 1927. No Cosmos Club, [J Harlen Bretz](/explorers/j-harlen-bretz) falou por duas horas. Contou que o leste do estado de Washington, do outro lado do país, tinha sido rasgado por uma enchente sem igual. Quando parou, os outros abriram fogo. A expressão é dele.
 
-Eram geólogos, quase todos do Serviço Geológico do governo. Um depois do outro, seis deles levantaram objeções. William Alden achou o caso muito sério. E admitiu que nunca tinha pisado lá.
+Eram geólogos, quase todos do Serviço Geológico do governo. Um depois do outro, seis deles levantaram objeções. William Alden achava as dificuldades muito sérias. E admitiu que nunca tinha pisado lá.
 
 Na plateia estava Joseph Pardee, colega deles. Dois anos antes, tinha escrito a Bretz com um palpite sobre a origem da água. Naquele dia, a pista não entrou no debate. O que havia naquele planalto para dividir tanta gente?
 
@@ -77,11 +77,11 @@ Alden e os outros críticos estavam errados: a enchente aconteceu.
 
 ## O que sobrou da briga
 
-Os críticos tinham feito a pergunta certa, a da origem da água. Bretz demorou a responder. Pensou primeiro num vulcão sob o gelo e chegou a duvidar que o Missoula bastasse. Só abraçou de vez a ideia do lago em 1956.
+Os críticos tinham feito a pergunta certa, a da origem da água. Bretz demorou a responder. Pensou primeiro num vulcão sob o gelo. Por volta de 1928 passou a apontar o lago Missoula, mas ainda duvidava que ele bastasse. Só abraçou de vez a ideia em 1956.
 
 E o tempo, que Alden pedia, também tinha o seu lugar. O gelo fechava o vale, o lago enchia e a barragem se rompia de novo. Hoje se contam dezenas de enchentes, talvez mais de cem, entre 20 mil e 14 mil anos atrás.
 
-Povos do rio Columbia contam que Coiote, zangado, desviou o rio e deixou Dry Falls seca. Os Nez Perce falam de gente que se salvou de grandes enchentes no alto de Steptoe Butte. Se essas histórias guardam a memória das águas do Missoula, ninguém sabe ao certo.
+Os povos do rio têm as suas próprias histórias. No livro de lendas das Tribos Confederadas Colville, Clara Moore, do povo Sanpoil, conta que duas moças recusaram Coiote em Dry Falls. Zangado, ele quebrou o rio e lhe deu o curso de hoje. Para a tribo, isso não é conto de fadas. Os Nez Perce guardam um relato em que o seu povo sobe ao alto de Steptoe Butte para fugir das águas, junto com pumas e ursos. Se essas histórias guardam a memória das enchentes do Missoula, não sabemos.
 
 Em 1965, geólogos em visita ao planalto mandaram um telegrama a Bretz: agora eram todos catastrofistas.
 
@@ -104,7 +104,8 @@ Em 1965, geólogos em visita ao planalto mandaram um telegrama a Bretz: agora er
 - A vida de Bretz, os verões no campo e o telegrama: [HistoryLink](https://www.historylink.org/file/8382)
 - As ondulações de Camas Prairie, o lago Missoula e a fala de Bretz: [Serviço de Parques dos Estados Unidos](https://www.nps.gov/iceagefloods/d.htm)
 - Quantas enchentes foram, e quando: [Serviço Geológico dos Estados Unidos, 2020](https://www.usgs.gov/publications/missoula-and-bonneville-floods-a-review-ice-age-megafloods-columbia-river-basin)
-- Coiote, Dry Falls e Steptoe Butte (carta de um leitor que trabalhou com o departamento de história das Tribos Colville): [*The Spokesman-Review*, 2009](https://www.spokesman.com/stories/2009/aug/22/first-americans-saw-flood)
+- Coiote e o rio Columbia, contado por Clara Moore, no livro de lendas feito pelas próprias tribos, item 40: [Tribos Confederadas Colville, PDF](https://www.bpa.gov/-/media/Aep/environmental-initiatives/cultural-resources/book-of-legends-2024.pdf)
+- O relato Nez Perce de Steptoe Butte, filmado com licença da tribo para uma exposição: [ICT News, 2026](https://ictnews.org/news/geology-with-a-soul-new-omsi-exhibit-highlights-indigenous-storytelling-and-geology/)
 
 ## Ligações internas
 

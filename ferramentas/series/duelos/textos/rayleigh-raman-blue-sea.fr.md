@@ -1,7 +1,7 @@
 ---
 slug: rayleigh-raman-blue-sea
 idioma: fr
-estado: "écrit avec le portugais le 2026-12-28 ; non publié ; pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Rayleigh contre Raman : pourquoi la mer est-elle bleue ?"
 pergunta: "La mer n’est-elle bleue que parce qu’elle reflète le ciel ?"

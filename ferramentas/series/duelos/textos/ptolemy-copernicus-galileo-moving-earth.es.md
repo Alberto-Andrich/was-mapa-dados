@@ -1,9 +1,9 @@
 ---
 slug: ptolemy-copernicus-galileo-moving-earth
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Ptolomeo x Copérnico y Galileo: ¿se mueve la Tierra?"
+titulo: "Ptolomeo contra Copérnico y Galileo: ¿se mueve la Tierra?"
 pergunta: "¿Quién gira alrededor de quién, la Tierra o el Sol?"
 titulo-seo: "¿Quién probó que la Tierra gira alrededor del Sol? | WAS"
 descricao-seo: "Ptolomeo puso la Tierra quieta en el centro. Copérnico y Galileo pusieron el Sol. El telescopio derribó un lado, pero la prueba final llegó en 1838."
@@ -89,7 +89,7 @@ La objeción de las estrellas era buena. Sí cambian de lugar, pero tan poco que
 
 Copérnico también debía mucho a otros. Partes de sus cálculos siguen soluciones de astrónomos del mundo islámico, como al-Tusi e Ibn al-Shatir, que ya habían retocado a Ptolomeo.
 
-La discusión costó cara. En 1616, la Iglesia católica prohibió la idea y el libro de Copérnico. En 1633 juzgó a Galileo, que pasó el resto de su vida encerrado en casa. La prohibición solo terminó del todo en el siglo XIX, entre 1820 y 1835.
+La discusión costó cara. En 1616, la Iglesia católica prohibió la idea y suspendió el libro de Copérnico hasta que se corrigiera. En 1633 juzgó a Galileo, que pasó el resto de su vida encerrado en casa. La prohibición solo terminó del todo en el siglo XIX, entre 1820 y 1835.
 
 ## Lo que se cuenta mal
 
@@ -113,6 +113,7 @@ La discusión costó cara. En 1616, la Iglesia católica prohibió la idea y el 
 - Vida de Ptolomeo y el Almagesto: [MacTutor, Universidad de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Ptolemy/)
 - Copérnico, el libro y los astrónomos del mundo islámico: [Enciclopedia de Filosofía de Stanford](https://plato.stanford.edu/ENTRiES/copernicus/)
 - Vida de Galileo, las mareas y el juicio: [MacTutor, Universidad de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Galileo/)
+- El libro de Copérnico suspendido en 1616: [Enciclopedia de Filosofía de Stanford](https://plato.stanford.edu/entries/galileo/)
 - La prohibición de 1616 y su final: [Universidad Estatal de Ohio](https://origins.osu.edu/milestones/february-2016-400-years-ago-catholic-church-prohibited-copernicanism)
 - James Bradley, la estrella de Kew y el paseo por el Támesis: [MacTutor, Universidad de St Andrews](https://mathshistory.st-andrews.ac.uk/Biographies/Bradley/)
 - Tycho, Bradley, Bessel y el tamaño de los ángulos: [Universidad Estatal de California en Fresno, PDF](https://zimmer.fresnostate.edu/~fringwal/Ch01-Why-Copernicus-was-right.pdf)

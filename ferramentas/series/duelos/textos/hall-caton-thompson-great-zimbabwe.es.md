@@ -1,7 +1,7 @@
 ---
 slug: hall-caton-thompson-great-zimbabwe
 idioma: es
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Hall contra Caton-Thompson: quién construyó el Gran Zimbabue"
 pergunta: "¿Quién construyó la ciudad de piedra del Gran Zimbabue?"
@@ -52,7 +52,7 @@ El alemán Leo Frobenius había llevado diapositivas para refutarla. Ella ya ha 
 ### Richard Hall
 **Los muros más antiguos no son obra de los pueblos de aquí. Los levantó gente de fuera, mucho antes.**
 
-En 1902, la compañía británica que gobernaba la colonia nombró a Hall para cuidar las ruinas. Debía conservarlas, no investigar. Cavó. Buscaba señales de constructores blancos y decía que limpiaba la “suciedad” de la ocupación africana. Tiró entre uno y casi cuatro metros de tierra, con los restos de quienes habían vivido allí. Eso tiene nombre: racismo. Y le servía a la colonia, porque una ciudad sin dueño africano ayudaba a justificar que se tomara la tierra.
+En 1902, la compañía británica que gobernaba la colonia nombró a Hall para cuidar las ruinas. Debía conservarlas, no investigar. Cavó. Buscaba señales de constructores blancos y decía que limpiaba la “suciedad” de la ocupación africana. Tiró entre uno y casi cuatro metros de tierra, con los restos de quienes habían vivido allí. Era una idea racista, y la colonia sacaba provecho de ella: una ciudad sin dueño africano ayudaba a justificar que se tomara la tierra.
 
 ### Gertrude Caton-Thompson
 **Capa por capa, lo que sale de la tierra es africano, y la loza de fuera da la fecha: la Edad Media.**
@@ -89,7 +89,7 @@ Shadreck Chirikure, también zimbabuense, hace otra cuenta. La excavación prepa
 
 - Su vida, del Fayum al sur de Arabia: [Gertrude Caton-Thompson](/explorers/gertrude-caton-thompson).
 - Cómo visitar la ciudad: [Gran Zimbabue](/destinations/great-zimbabwe), y el país, [Zimbabue](/paises/zimbabwe).
-- Otra teoría de razas que cayó cuando alguien fue a ver: [Haeckel x Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Otra teoría de razas que cayó cuando alguien fue a ver: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **En el Tribunal de la Historia:** otra ciudad de piedra que quienes vivían cerca ya conocían. [¿Quién “descubrió” Machu Picchu?](/court-of-history/who-discovered-machu-picchu)
 
 ## Fuentes

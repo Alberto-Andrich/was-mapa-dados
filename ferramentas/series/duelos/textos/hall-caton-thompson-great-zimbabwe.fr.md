@@ -1,7 +1,7 @@
 ---
 slug: hall-caton-thompson-great-zimbabwe
 idioma: fr
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Hall contre Caton-Thompson : qui a bâti le Grand Zimbabwe"
 pergunta: "Qui a bâti la cité de pierre du Grand Zimbabwe ?"
@@ -52,7 +52,7 @@ Qu’y avait-il de si irritant ? Une phrase simple : ceux qui ont fait ces murs 
 ### Richard Hall
 **Les murs les plus anciens ne sont pas l’œuvre des peuples d’ici. Des étrangers les ont élevés, bien avant.**
 
-En 1902, la compagnie britannique qui dirigeait la colonie nomma Hall pour veiller sur les ruines. Il devait les conserver, non les étudier. Il creusa. Il cherchait des traces de bâtisseurs blancs et disait nettoyer la « saleté » de l’occupation africaine. Il jeta entre un et presque quatre mètres de terre, avec les restes de ceux qui avaient vécu là. Cela a un nom : le racisme. Et la colonie y trouvait son compte, car une ville sans maître africain aidait à justifier la prise des terres.
+En 1902, la compagnie britannique qui dirigeait la colonie nomma Hall pour veiller sur les ruines. Il devait les conserver, non les étudier. Il creusa. Il cherchait des traces de bâtisseurs blancs et disait nettoyer la « saleté » de l’occupation africaine. Il jeta entre un et presque quatre mètres de terre, avec les restes de ceux qui avaient vécu là. L’idée était raciste, et la colonie y trouvait son compte : une ville sans maître africain aidait à justifier la prise des terres.
 
 ### Gertrude Caton-Thompson
 **Couche après couche, ce qui sort de terre est africain, et la vaisselle importée donne la date : le Moyen Âge.**

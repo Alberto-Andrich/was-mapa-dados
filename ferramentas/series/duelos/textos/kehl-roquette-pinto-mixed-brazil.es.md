@@ -1,11 +1,11 @@
 ---
 slug: kehl-roquette-pinto-mixed-brazil
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Kehl x Roquette-Pinto: ¿la mezcla daña a Brasil?"
+titulo: "Kehl contra Roquette-Pinto: ¿la mezcla daña a Brasil?"
 pergunta: "¿El problema de Brasil era la raza o la enfermedad?"
-titulo-seo: "Eugenesia en Brasil: Kehl x Roquette-Pinto, 1929 | WAS"
+titulo-seo: "Eugenesia en Brasil: Kehl y Roquette-Pinto, 1929 | WAS"
 descricao-seo: "Renato Kehl decía que la raza era el mal de Brasil. Roquette-Pinto viajó con Rondon, midió a 1.700 personas y respondió: faltan salud y escuela."
 chapeu: "Duelo de ideas · Rondônia y Río de Janeiro"
 lado-a: "Renato Kehl (1889 a 1974), médico, líder de la eugenesia en Brasil"
@@ -94,7 +94,7 @@ En las fuentes que leímos no encontramos el nombre ni la palabra de quienes fue
 - El viaje de 1912, los cantos en cera y la radio: [Edgard Roquette-Pinto](/explorers/edgard-roquette-pinto).
 - El camino que siguió, abierto por el telégrafo: [Cândido Rondon](/explorers/candido-rondon).
 - Cinco años antes, en el mismo sertón: [Rondon y los nambikwara en el río Juruena](/encounters/rondon-nambikwara-juruena).
-- La misma discusión, en el Pacífico: [Haeckel x Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- La misma discusión, en el Pacífico: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **En el Tribunal de la Historia:** los indígenas quedaron fuera de la cuenta de 1929. Eran los que llevaban más tiempo aquí. [¿Cuándo llegaron los primeros humanos a América?](/court-of-history/when-did-the-first-people-reach-the-americas)
 
 ## Fuentes

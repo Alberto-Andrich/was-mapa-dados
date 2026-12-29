@@ -1,7 +1,7 @@
 ---
 slug: lutz-gildersleeve-un-charter
 idioma: fr
-estado: "écrit avec le portugais le 2026-12-28 ; non publié ; pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Bertha Lutz contre Gildersleeve : le mot « femmes »"
 pergunta: "La Charte de l’ONU devait-elle dire « femmes » ?"
@@ -90,7 +90,7 @@ Toutes deux avaient leurs angles morts. Gildersleeve est restée connue pour son
 
 - Une autre femme de la zoologie au Brésil, qui traversa la forêt à pied : [Emilie Snethlage](/explorers/emilie-snethlage).
 - Quand une femme dut s’habiller en homme pour embarquer : [Jeanne Baret](/explorers/jeanne-baret).
-- Une autre idée sur qui compte comme être humain, et celui qui alla voir : [Haeckel contre Mikloukho-Maklaï](/duel-of-ideas/haeckel-maclay-human-races).
+- Une autre idée sur qui compte comme être humain, et celui qui alla voir : [Haeckel contre Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Sources
 

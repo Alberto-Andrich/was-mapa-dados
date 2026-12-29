@@ -1,7 +1,7 @@
 ---
 slug: vital-brazil-calmette-antivenom
 idioma: pt
-estado: "escrito em 28/12/2026, falta a segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Vital Brazil x Calmette: um soro para cada cobra"
 pergunta: "O mesmo soro cura a picada de qualquer cobra?"
@@ -20,7 +20,7 @@ linha-do-tempo:
   - "1894: Phisalix e Bertrand, de um lado, e Calmette, do outro, apresentam em Paris o soro contra veneno de cobra"
   - "1898: em São Paulo, os animais tratados com o soro de Calmette morrem"
   - "1901: nasce o instituto do Butantan, com Vital Brazil na direção, e saem os primeiros soros brasileiros"
-  - "1911: Vital Brazil publica A defesa contra o ofidismo; Maurice Arthus repete a prova na França e confirma"
+  - "1911: Vital Brazil publica A defesa contra o ofidismo; o francês Maurice Arthus repete a prova e confirma"
   - "1916: em Nova York, o soro brasileiro trata um funcionário do zoológico picado por cascavel"
 imagens:
   - arquivo: "Jararaca - Bothrops jararaca - Sibilando.jpg"
@@ -70,7 +70,7 @@ Em 1898, em São Paulo, Vital Brazil injetou veneno de cobras brasileiras em ani
 
 Então fez os seus. Um grupo de animais recebeu veneno de jararaca, outro de cascavel, em doses crescentes. O soro de um protegia contra aquele veneno e falhava contra o outro. O remédio seguia o grupo da cobra.
 
-Na Austrália e na Índia, outros médicos chegaram ao mesmo resultado: o soro da naja não segurava o veneno de várias cobras de lá. Em 1911, na França, Maurice Arthus repetiu a prova e deu razão ao brasileiro.
+Na Austrália e na Índia, outros médicos chegaram ao mesmo resultado: o soro da naja não segurava o veneno de várias cobras de lá. Em 1911, o francês Maurice Arthus, professor em Lausanne, na Suíça, repetiu a prova e deu razão ao brasileiro.
 
 Calmette errou no ponto principal. Um soro só não basta.
 
@@ -106,6 +106,7 @@ O preço foi pago também por cães, cabritos e cavalos. E por quem laçava cobr
 - O outro lado, Albert Calmette, *Venoms*, edição inglesa de 1908: [Project Gutenberg](https://gutenberg.org/files/51078/51078-h/51078-h.htm)
 - O soro de Calmette na Índia e na Austrália: [National Library of Scotland](https://deriv.nls.uk/dcn9/7502/75026396.9.htm)
 - Vital Brazil e a criação do instituto, 2014: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4080994/)
+- Maurice Arthus, professor em Lausanne de 1907 a 1932: [Dicionário Histórico da Suíça, em francês](https://hls-dhs-dss.ch/fr/articles/014275)
 
 ## Ligações internas
 

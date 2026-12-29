@@ -1,7 +1,7 @@
 ---
 slug: werner-hutton-basalt-water-or-fire
 idioma: pt
-estado: "escrito em 28/12/2026, sem segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Werner x Hutton: rocha de água ou de fogo?"
 pergunta: "O basalto nasceu no mar ou no fogo?"
@@ -49,7 +49,7 @@ imagem-que-falta: "O mapa da Auvergne de Desmarest, de 1771, seria ótimo no cor
 
 Primavera de 1787, nas montanhas da Saxônia. Abraham Werner examina o morro de Scheibenberg. No alto, uma massa escura de basalto. Embaixo dela, camadas de areia, de argila e de uma rocha macia. Areia e argila se assentam na água, isso ninguém discute. Werner olha a pilha inteira e tira a conclusão: o basalto também.
 
-Em Edimburgo, outro homem olha outro morro. James Hutton acha, nos rochedos de Salisbury, a mesma rocha escura encostada em calcário. Onde as duas se tocam, o calcário parece ter derretido. Para ele, aquilo entrou ali quente.
+Em Edimburgo, outro homem olha outro morro. James Hutton acha, nos rochedos de Salisbury, a mesma rocha escura encostada em camadas de arenito. Onde as duas se tocam, as camadas estão tortas e quebradas. Para ele, aquilo entrou ali à força, derretido.
 
 Os dois foram ver. Os dois viram basalto junto de camadas. Saíram com ideias opostas.
 
@@ -99,7 +99,7 @@ Hutton também teve a sua teimosia. Não queria saber de forno: achava que uma f
 ## Fontes
 
 - Abraham Werner, vida, basalto e alunos: [Encyclopedia.com](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/abraham-gottlob-werner)
-- James Hutton, o basalto de Edimburgo: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/james-hutton/)
+- James Hutton, o basalto de Edimburgo: [Historic Environment Scotland](https://www.historicenvironment.scot/about-us/news/new-digital-models-of-salisbury-crags-hutton-section-and-hutton-s-rock/)
 - As viagens de Hutton: Glen Tilt, Arran, Siccar Point: [Instituto James Hutton](https://james-hutton.hutton.ac.uk/geologist/journeys)
 - Siccar Point e a frase de John Playfair: [NASA](https://science.nasa.gov/earth/earth-observatory/the-abyss-of-time-92598)
 - Nicolas Desmarest e o mapa da Auvergne: [Linda Hall Library](https://www.lindahall.org/nicolas-desmarest/)

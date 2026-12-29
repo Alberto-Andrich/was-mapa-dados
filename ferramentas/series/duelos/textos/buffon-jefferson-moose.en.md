@@ -1,7 +1,7 @@
 ---
 slug: buffon-jefferson-moose
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Buffon vs. Jefferson: were American animals smaller?"
 pergunta: "Were American animals really smaller and weaker?"

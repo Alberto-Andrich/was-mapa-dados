@@ -1,11 +1,11 @@
 ---
 slug: sepulveda-las-casas-valladolid
 idioma: es
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Sepúlveda x Las Casas: la conquista a juicio"
+titulo: "Sepúlveda contra Las Casas: la conquista a juicio"
 pergunta: "¿Era justo hacer la guerra a los pueblos de América?"
-titulo-seo: "Sepúlveda x Las Casas: ¿fue justa la conquista? | WAS"
+titulo-seo: "Sepúlveda y Las Casas: ¿fue justa la conquista? | WAS"
 descricao-seo: "En 1550, el rey de España paró las conquistas para saber si eran justas. Sepúlveda defendió la guerra. Las Casas habló cinco días contra ella."
 chapeu: "Duelo de ideas · España y América"
 lado-a: "Juan Ginés de Sepúlveda (hacia 1490 a 1573), humanista español cercano a la corte"
@@ -15,7 +15,7 @@ frase-b: "Todos los pueblos del mundo son gente, y la fe solo se enseña en paz.
 fim: "Cuestión de valores"
 lugar: "Colegio de San Gregorio, Valladolid, España"
 anos: "1550 y 1551"
-o-que-decidiu: "Dos sesiones en Valladolid, sin sentencia que hayamos encontrado; la conquista siguió"
+o-que-decidiu: "Dos sesiones en Valladolid, sin dictamen final; la conquista siguió"
 linha-do-tempo:
   - "Hacia 1545: Sepúlveda escribe el diálogo que defiende la conquista"
   - "1550: el 16 de abril, el rey suspende las conquistas; el 15 de agosto se abre la primera sesión"
@@ -59,7 +59,7 @@ En abril, el rey Carlos V había mandado parar las conquistas en América hasta 
 ### Juan Ginés de Sepúlveda
 **La guerra contra esos pueblos es lícita, porque abre el camino a la fe y a un gobierno mejor.**
 
-Sepúlveda era sacerdote, humanista y hombre de la corte. Hacia 1545 escribió un diálogo para defender la conquista. Apoyado en Aristóteles, decía que los pueblos de América habían nacido para servir. Comparó la distancia entre ellos y los españoles con la que separa a los monos de los hombres. La guerra, para él, llegaba a ser caridad: sin dominar primero, ¿cómo predicar? Eso tiene nombre: racismo, en latín elegante. Salamanca y Alcalá dieron un dictamen contrario al libro, y se le negó la licencia de impresión. En las fuentes que leímos no aparece ningún viaje suyo a América.
+Sepúlveda era sacerdote, humanista y hombre de la corte. Hacia 1545 escribió un diálogo para defender la conquista. Apoyado en Aristóteles, decía que los pueblos de América habían nacido para servir. Comparó la distancia entre ellos y los españoles con la que separa a los monos de los hombres. La guerra, para él, llegaba a ser caridad: sin dominar primero, ¿cómo predicar? Es racismo, escrito en latín elegante. Salamanca y Alcalá dieron un dictamen contrario al libro, y se le negó la licencia de impresión. Nunca había ido a América.
 
 ### Bartolomé de las Casas
 **Todos los pueblos del mundo son gente, y la fe solo se enseña en paz.**
@@ -70,9 +70,9 @@ Las Casas había pasado décadas en América. Hablaba de lo que vio: guerras que
 
 El fraile Domingo de Soto, uno de los jueces, resumió por escrito lo que había dicho cada uno. Sepúlveda leyó el resumen y respondió a doce objeciones. Las Casas replicó a las doce. Hubo otra sesión en abril y mayo de 1551.
 
-No encontramos registro de una sentencia. La junta no respaldó la tesis de Sepúlveda, pero tampoco paró lo que ocurría al otro lado del mar. Uno de los jueces no entregó su dictamen hasta 1557. La conquista siguió, y la crueldad también. En 1573, el rey Felipe II mandó quitar de los papeles la palabra “conquista”. Entró “pacificación”.
+La junta nunca entregó un dictamen final. No respaldó la tesis de Sepúlveda, pero tampoco paró lo que ocurría al otro lado del mar. Uno de los jueces no entregó su dictamen hasta 1557. La conquista siguió, y la crueldad también. En 1573, el rey Felipe II mandó quitar de los papeles la palabra “conquista”. Entró “pacificación”.
 
-Era una cuestión de valores, y eso no quiere decir empate. Sepúlveda defendía dominar a pueblos enteros por la guerra. Se equivocaba, y gente de su tiempo se lo dijo por escrito.
+Ninguna medida dice si una guerra es justa. No por eso los dos lados valen lo mismo. Sepúlveda defendía dominar a pueblos enteros por la guerra. Se equivocaba, y gente de su tiempo se lo dijo por escrito.
 
 ## A quién no se escuchó
 
@@ -82,7 +82,7 @@ En las fuentes que leímos, ningún indígena aparece hablando en aquella sala. 
 
 Las Casas también falló, y su falta les costó cara a otros. En la década de 1510 propuso que los colonos llevaran africanos esclavizados a las islas, para librar a los taínos del trabajo forzado. El consejo del rey autorizó 4.000 personas. Más tarde se arrepintió y lo dejó escrito: el cautiverio de los negros era tan injusto como el de los indígenas.
 
-La pregunta de Valladolid sigue con nosotros. Para *History Today*, aquella disputa fue un hito en la historia de los derechos humanos. Los pueblos a los que juzgó siguieron escribiendo al rey para reclamar la respuesta.
+La pregunta de Valladolid sigue con nosotros. Para *History Today*, aquella disputa fue un hito en la historia de los derechos humanos. Los pueblos a los que juzgó siguieron escribiendo al rey.
 
 ## Lo que se cuenta mal
 
@@ -104,6 +104,7 @@ La pregunta de Valladolid sigue con nosotros. Para *History Today*, aquella disp
 - Las fechas, las tres horas y los cinco días, y las normas de 1573 (en inglés): [History Today](https://www.historytoday.com/node/56797)
 - Los jueces, la suspensión de abril de 1550 y el veto al libro: [Universidad Complutense de Madrid](https://revistas.ucm.es/index.php/ASHF/article/download/ASHF0404110091A/4728/5655)
 - Sepúlveda, fragmentos del diálogo de hacia 1545 (en inglés): [Miami University](https://sites.miamioh.edu/empire/files/2026/01/1545-Sepulveda-On-the-Just-Causes-for-War-against-the-Indians.pdf)
+- Sepúlveda nunca fue a América, y la junta no dio dictamen final (en inglés): [Encyclopedia.com](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sepulveda-juan-gines-de-1490-1574)
 - Los dos nunca se enfrentaron en persona (en inglés): [Cambridge University Press](https://www.cambridge.org/core/books/versions-of-blackness/democrates-secundus/6BC2A277162710A5187F6657FF24C960)
 - Las Casas y la humanidad de todos los pueblos (en inglés): [PBS](https://www.pbs.org/conquistadors/devaca/lascasas_04.html)
 - La carta de los nobles nahuas a Felipe II, 11 de mayo de 1556, en Miguel León-Portilla: [UNAM](https://historicas.unam.mx/publicaciones/publicadigital/libros/obras_leon_portilla/599/599_05_20_siguio.pdf)

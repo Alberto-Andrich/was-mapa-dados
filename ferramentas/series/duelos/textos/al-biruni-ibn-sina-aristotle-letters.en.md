@@ -1,11 +1,11 @@
 ---
 slug: al-biruni-ibn-sina-aristotle-letters
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Al-Biruni v Ibn Sina: eighteen questions about Aristotle"
+titulo: "Al-Biruni vs. Ibn Sina: eighteen questions about Aristotle"
 pergunta: "Was Aristotle right about the sky and about ice?"
-titulo-seo: "Al-Biruni v Ibn Sina (Avicenna): letters on Aristotle | WAS"
+titulo-seo: "Al-Biruni vs. Ibn Sina (Avicenna): letters on Aristotle | WAS"
 descricao-seo: "Around the year 1000, al-Biruni sent eighteen questions to Ibn Sina, or Avicenna. Why does ice float? Do the heavens have weight? It ended in a quarrel."
 chapeu: "Duel of Ideas · Central Asia"
 lado-a: "Al-Biruni (973 to about 1050), astronomer and traveller born in Khwarazm, now in Uzbekistan"
@@ -56,13 +56,13 @@ Al-Biruni measured things. While still in his teens he used the height of the Su
 ### Ibn Sina
 **Properly understood, Aristotle’s system holds, and I can show why.**
 
-Ibn Sina thought in systems. If some piece of Aristotle seemed loose, someone had misread it, and he would show how it fitted. He answered all eighteen, one by one. Ice floats, he said, because of the air trapped inside it. The jar breaks inwards. As for water growing when it freezes, he had his doubts, since Aristotle did not mention it. For a physician and philosopher so young, he knew his books astonishingly well.
+Ibn Sina thought in systems. If some piece of Aristotle seemed loose, someone had misread it, and he would show how it fitted. He answered all eighteen, one by one. Ice floats, he said, because of the air trapped inside it. The jar breaks inwards. As for water expanding when it freezes, he had his doubts, since Aristotle did not mention it. For a physician and philosopher so young, he knew his books astonishingly well.
 
 ## What settled it
 
 Al-Biruni was not satisfied, and he wrote again. The jar, he said, opens outwards, like something that has swollen. And in the ice he could see no bubbles at all. He asked for better examples and less faith in the ancients. Ibn Sina complained of the other man’s manners and handed the task to a pupil, al-Ma’sumi, whose reply was testy. After that we know of no more letters.
 
-Nobody was called in to judge. On the jar, we can say who saw correctly: water grows when it freezes, and that is what al-Biruni was describing.
+Nobody was called in to judge. On the jar, we can say who saw correctly: water expands when it freezes, and that is what al-Biruni was describing.
 
 On the heavens, there was no means of checking. Nobody had a telescope, or a way to weigh a star. Al-Biruni did not have the right answer, and he was honest enough not to pretend. Aristotle’s physics would last for many centuries yet before it fell. [That story is another duel.](/duel-of-ideas/ptolemy-copernicus-galileo-moving-earth)
 

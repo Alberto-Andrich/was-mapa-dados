@@ -1,7 +1,7 @@
 ---
 slug: meggers-roosevelt-marajo
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Betty Meggers contre Anna Roosevelt : une grande Amazonie ancienne ?"
 pergunta: "L’Amazonie ancienne pouvait-elle nourrir de grandes sociétés ?"

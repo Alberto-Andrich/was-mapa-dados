@@ -1,7 +1,7 @@
 ---
 slug: uhle-tello-andean-origins
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Uhle contre Tello : d’où vient la civilisation des Andes"
 pergunta: "La civilisation andine est-elle née sur place ou venue d’ailleurs ?"
@@ -73,7 +73,7 @@ Les dates complétèrent le tableau. L’Unesco situe Chavín entre 1500 et 300 
 
 Uhle avait tort. La civilisation des Andes est née dans les Andes.
 
-Mais Chavín n’est pas la mère de toutes. À Caral, dans une vallée sèche près de la côte, il y avait déjà des pyramides et des places entre 3000 et 1800 avant notre ère. On y a même trouvé un quipu, la cordelette à nœuds qui gardait les comptes. La racine est d’ici, comme le disait Tello, et elle est plus profonde qu’il ne le pensait.
+Mais Chavín n’est pas la mère de toutes. À Caral, dans une vallée sèche près de la côte, il y avait déjà des pyramides et des places entre 3000 et 1800 avant notre ère. On y a même trouvé un quipu, la cordelette à nœuds qui gardait les comptes. La racine est bien andine, comme le disait Tello, et elle est plus profonde qu’il ne le pensait.
 
 ## Ce qu’il reste de la querelle
 

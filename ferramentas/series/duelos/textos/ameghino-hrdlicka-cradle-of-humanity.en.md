@@ -1,11 +1,11 @@
 ---
 slug: ameghino-hrdlicka-cradle-of-humanity
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Ameghino v Hrdlička: was humanity born in the Pampas?"
+titulo: "Ameghino vs. Hrdlička: was humanity born in the Pampas?"
 pergunta: "Was the first human being Argentine?"
-titulo-seo: "Was humanity born in the Pampas? Ameghino v Hrdlička | WAS"
+titulo-seo: "Was humanity born in the Pampas? Ameghino vs. Hrdlička | WAS"
 descricao-seo: "Florentino Ameghino said humanity began in Argentina. Aleš Hrdlička went to the coast to see the bones. A century later, dating corrected both men."
 chapeu: "Duel of Ideas · Argentina"
 lado-a: "Florentino Ameghino (1853 or 1854 to 1911), Argentine naturalist"

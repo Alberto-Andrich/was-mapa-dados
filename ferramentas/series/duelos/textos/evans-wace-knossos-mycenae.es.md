@@ -1,11 +1,11 @@
 ---
 slug: evans-wace-knossos-mycenae
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Evans x Wace: ¿Creta mandaba en Micenas?"
+titulo: "Evans contra Wace: ¿Creta mandaba en Micenas?"
 pergunta: "¿Quién mandaba en el Egeo antes de los griegos clásicos?"
-titulo-seo: "¿Creta mandaba en Micenas? Evans x Wace | WAS"
+titulo-seo: "¿Creta mandaba en Micenas? Evans contra Wace | WAS"
 descricao-seo: "Arthur Evans decía que todo venía de Creta. Alan Wace excavó Micenas, discrepó y perdió el cargo. La respuesta estaba en tablillas que nadie sabía leer."
 chapeu: "Duelo de ideas · Creta y Micenas"
 lado-a: "Arthur Evans (1851 a 1941), arqueólogo inglés, excavador de Cnosos"
@@ -69,7 +69,7 @@ Wace dirigía la Escuela Británica de Atenas. En 1918, con su amigo estadounide
 
 Evans reaccionó mal. En una carta escribió que nunca había visto un trabajo tan sistemáticamente equivocado. En 1923, la Escuela no renovó el cargo de Wace. El motivo todavía se discute: una historiadora habla de miembros del comité que preferían lugares clásicos, otra ve la mano de Evans.
 
-La respuesta estaba en el barro. En 1939, empezaron a aparecer tablillas con la escritura de Cnosos en Pilos, en el continente, en la excavación de Blegen. ¿Qué hacían allí?
+La respuesta estaba en el barro. En 1939, empezaron a aparecer tablillas con la escritura de Cnosos en Pilos, en el continente, en la excavación de Blegen y del griego Konstantinos Kourouniotis. ¿Qué hacían allí?
 
 La estadounidense Alice Kober mostró que las palabras cambiaban de final, como en una lengua con declinaciones. Murió en 1950. Michael Ventris, un arquitecto, probó con nombres de lugares de Creta. Salieron Amniso y Cnosos. El 1 de julio de 1952 lo contó por la radio: era griego, muy antiguo. Al año siguiente, una tablilla de Pilos lo confirmó. Traía la palabra para trípodes junto a su dibujo.
 
@@ -95,7 +95,7 @@ Las tablillas no traen poemas. Traen listas: gente, animales, comida, aceite, me
 
 - El palacio de Evans, para visitar: [Cnosos, en Creta](/destinations/knossos-minoan-crete).
 - El volcán vecino, en el mismo mar: [Santorini](/destinations/santorini-volcano).
-- Otra escritura que esperaba a alguien que escuchara sus sonidos, en el mismo año de 1952: [Thompson x Knórozov](/duel-of-ideas/thompson-knorozov-maya-writing).
+- Otra escritura que esperaba a alguien que escuchara sus sonidos, en el mismo año de 1952: [Thompson contra Knórozov](/duel-of-ideas/thompson-knorozov-maya-writing).
 
 ## Fuentes
 
@@ -104,6 +104,7 @@ Las tablillas no traen poemas. Traen listas: gente, animales, comida, aceite, me
 - La carta de Wace de 1954: [Antiquity](https://cambridge.org/core/services/aop-cambridge-core/content/view/B0205AC4BAF2AE8480991571F22D7479/S0003598X00021372a.pdf/editorial-notes.pdf)
 - Kalokairinos, Evans, Kober y la lectura de la Lineal B: [Facultad de Clásicas de Cambridge, PDF](https://www.classics.cam.ac.uk/system/files/documents/process.pdf)
 - Ventris, el encuentro con Evans y la idea del etrusco: [Facultad de Clásicas de Cambridge](https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris)
+- Pilos, 1939, Blegen y Kourouniotis: [Karadimas, 2015, en inglés, PDF](https://www.aegeussociety.org/wp-content/uploads/2021/11/Karadimas-2015-Blegen.pdf)
 
 ## Enlaces internos
 

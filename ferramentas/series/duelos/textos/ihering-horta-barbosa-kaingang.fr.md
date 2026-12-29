@@ -1,7 +1,7 @@
 ---
 slug: ihering-horta-barbosa-kaingang
 idioma: fr
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Ihering contre Horta Barbosa : le droit de vivre des Kaingang"
 pergunta: "Un chemin de fer vaut-il plus que la vie d’un peuple ?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1908 : le 12 octobre, protestation de Sílvio de Almeida et lettre ouverte de Horta Barbosa"
   - "1910 : naissance du Service de protection des Indiens"
   - "1912 : le 19 mars, le premier groupe kaingang accepte le contact"
-  - "1916 : les survivants sont conduits à Icatu et à Vanuíre"
+  - "1916 : le camp est démantelé, et les survivants se retrouvent dans deux zones, Icatu et Vanuíre"
 imagens:
   - arquivo: "Índios Kaingangs em aldeamento - Chefe Remakê e Índia Vanuíre.jpg"
     uso: "abertura, se passar na olhada: grupo kaingang, com o chefe Remakê e Vanuíre, segundo o título do Commons"
@@ -71,7 +71,7 @@ Horta Barbosa enseignait et était l’orateur du Centre des sciences, lettres e
 
 Aucune mesure ne pouvait trancher. Ihering répondit le 20 octobre, dans le même journal : la vie de l’homme du sertão et du colon « vaut pour nous plus que celle du *bugre* ». *Bugre* était l’insulte de l’époque. Le centre de Campinas vota une protestation à l’unanimité.
 
-En 1910, le gouvernement créa le Service de protection des Indiens, avec [Rondon](/explorers/candido-rondon) à sa tête. Horta Barbosa en fut l’inspecteur à São Paulo. L’année suivante, cinq Kaingang réduits en esclavage par des accapareurs de terres furent libérés et devinrent médiateurs, aux côtés de Vanuíre. Le 19 mars 1912, le premier groupe accepta le contact.
+En 1910, le gouvernement créa le Service de protection des Indiens. [Rondon](/explorers/candido-rondon) en fut le premier directeur. Horta Barbosa en fut l’inspecteur à São Paulo. L’année suivante, cinq Kaingang réduits en esclavage par des accapareurs de terres furent libérés et devinrent médiateurs, aux côtés de Vanuíre. Le 19 mars 1912, le premier groupe accepta le contact.
 
 C’était une question de valeurs, ce qui ne veut pas dire match nul. L’extermination n’est pas une opinion. Ihering avait tort, et ce qu’il défendait se faisait déjà à coups de fusil.
 
@@ -79,7 +79,7 @@ C’était une question de valeurs, ce qui ne veut pas dire match nul. L’exter
 
 Le contact apporta la grippe et la rougeole. Horta Barbosa lui-même nota que la moitié de ces Kaingang moururent de la grippe. Une étude de 1984, de Borelli, estime leur nombre à environ 1 200 avant 1912, 700 au moment du contact et 200 en 1916. Quatre chefs avaient rejoint le camp : Congue Hui, Rugrê, Doquê et Charim. Seul Charim survécut.
 
-En 1916, sous la pression des intérêts du café, le camp fut démantelé. Ceux qui restaient partirent vers deux petites zones, Icatu et Vanuíre. L’historienne Niminon Pinheiro écrit que Horta Barbosa, comme inspecteur, favorisa des spéculateurs fonciers et que des agents amis des Indiens furent écartés. La protection sauva des gens des balles. Elle libéra aussi la terre pour le café et le chemin de fer.
+En 1916, sous la pression des intérêts du café, le camp fut démantelé. Ceux qui restaient se retrouvèrent dans deux petites zones, Icatu et Vanuíre. L’historienne Niminon Pinheiro écrit que Horta Barbosa, comme inspecteur, favorisa des spéculateurs fonciers et que des agents amis des Autochtones furent écartés. La protection sauva des gens des balles. Elle libéra aussi la terre pour le café et le chemin de fer.
 
 En 1911, Ihering qualifia de honte nationale l’extermination continue des Autochtones. Dans le même texte, il justifia les morts causées par des propriétaires terriens.
 
@@ -102,6 +102,7 @@ En 1911, Ihering qualifia de honte nationale l’extermination continue des Auto
 - David Stauffer, la réponse d’Ihering et la protestation de Campinas (en portugais): [Revista de História, 44](https://revistas.usp.br/revhistoria/article/download/120147/117348)
 - Daniel da Silva Klein, la guerre contre les Kaingang (en portugais): [Faces da História, Unesp](https://pem.assis.unesp.br/index.php/facesdahistoria/fr/article/view/4102/3341)
 - Rubens Arantes Correa, le chemin de fer et les Kaingang, 2021 (en portugais): [Unisinos](https://revistas.unisinos.br/rla/index.php/rla/article/download/1179/386671/388246)
+- Rondon, premier directeur du service créé en 1910 (en portugais): [Université fédérale d’Uberlândia](https://seer.ufu.br/index.php/cdhis/article/download/75709/40592/357744)
 - Niminon Pinheiro, sur le contact de 1912 et le rôle de Horta Barbosa (en portugais): [Unicamp](https://www.ifch.unicamp.br/ihb/Textos/NSPinheiro.pdf)
 - Niminon Pinheiro, thèse sur Vanuíre, 1999 (en portugais): [Unesp](https://repositorio.unesp.br/bitstreams/4a73b932-071c-4374-bdfc-5cbc54644efa/download)
 - Le village d’Icatu et les chiffres de population (en portugais): [Anpuh, 2024](https://anpuh.org.br/uploads/anais-simposios/pdf/2024-06/1719468000_feedf1379c5b7a6ae181d475959d97ad.pdf)

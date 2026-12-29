@@ -1,7 +1,7 @@
 ---
 slug: al-biruni-ibn-sina-aristotle-letters
 idioma: es
-estado: "traducido del portugués el 28/12/2026; ningún hablante nativo lo ha leído; no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Al-Biruni contra Ibn Sina: dieciocho preguntas sobre Aristóteles"
 pergunta: "¿Aristóteles tenía razón sobre el cielo y el hielo?"
@@ -56,13 +56,13 @@ Al-Biruni medía. Todavía adolescente, usó la altura del Sol para hallar la la
 ### Ibn Sina
 **Bien entendido, el sistema de Aristóteles se sostiene, y puedo mostrar por qué.**
 
-Ibn Sina pensaba en sistema. Si una pieza de Aristóteles parecía suelta, era porque alguien la había leído mal, y él mostraba cómo encajaba. Contestó a las dieciocho, una por una. El hielo, dijo, flota por el aire que tiene atrapado. La vasija se rompe hacia dentro. En cuanto a que el agua crezca al congelarse, desconfiaba: Aristóteles no hablaba de eso. Para un médico y filósofo tan joven, conocía los libros de manera asombrosa.
+Ibn Sina pensaba en sistema. Si una pieza de Aristóteles parecía suelta, era porque alguien la había leído mal, y él mostraba cómo encajaba. Contestó a las dieciocho, una por una. El hielo, dijo, flota por el aire que tiene atrapado. La vasija se rompe hacia dentro. En cuanto a que el agua se dilate al congelarse, desconfiaba: Aristóteles no hablaba de eso. Para un médico y filósofo tan joven, conocía los libros de manera asombrosa.
 
 ## Qué lo decidió
 
 Al-Biruni no quedó satisfecho y volvió a escribir. La vasija, dijo, se abre hacia fuera, como algo que ha crecido. Y en el hielo no veía ninguna burbuja. Pidió mejores ejemplos y menos fe en los antiguos. Ibn Sina se quejó de los modales del otro y pasó la tarea a un alumno, al-Ma’sumi, que respondió irritado. A partir de ahí no conocemos más cartas.
 
-Nadie fue llamado a juzgar. En el caso de la vasija se puede decir quién vio bien: el agua crece cuando se congela, y eso era lo que describía al-Biruni.
+Nadie fue llamado a juzgar. En el caso de la vasija se puede decir quién vio bien: el agua se dilata cuando se congela, y eso era lo que describía al-Biruni.
 
 En el caso del cielo, no había cómo comprobarlo. Nadie tenía un telescopio ni una manera de pesar un astro. Al-Biruni no tenía la respuesta correcta, y fue lo bastante honesto para no fingirla. La física de Aristóteles aún duraría muchos siglos antes de caer. [Esa historia es otro duelo.](/duel-of-ideas/ptolemy-copernicus-galileo-moving-earth)
 

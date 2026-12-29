@@ -1,7 +1,7 @@
 ---
 slug: sharp-finney-piailug-hokulea
 idioma: es
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Sharp contra Finney y Piailug: la canoa Hōkūleʻa"
 pergunta: "¿Se podía cruzar el Pacífico a propósito, sin instrumentos?"
@@ -71,13 +71,13 @@ Mau se guiaba por el punto donde nace cada estrella, por el Sol, la Luna y el ba
 
 David Lewis, que registraba el método, temía que estuvieran fuera de rumbo. Mau siguió tranquilo. El día treinta dijo que al siguiente llegarían a las primeras islas. Aparecieron charranes blancos, señal de tierra. Avistaron el atolón de Mataiva.
 
-El 4 de junio, 34 días después de partir, la Hōkūleʻa entró en Papeete. Esperaban más de 17.000 personas, más de la mitad de la isla.
+El 4 de junio, 34 días después de partir, la Hōkūleʻa entró en Papeete. Esperaban más de 17.000 personas.
 
 Sharp se equivocó en el límite que puso a los navegantes. No vio la respuesta: había muerto dos años antes.
 
 ## Qué quedó de la disputa
 
-Sharp hizo una buena pregunta: ¿cómo se sabe que alguien fue a propósito? Obligó a los demás a comprobarlo. El ordenador respondió primero. En 1973, una simulación de canoas a la deriva mostró que llegar a Hawái o a Nueva Zelanda solo con viento y corriente era casi imposible.
+Sharp hizo una buena pregunta: ¿cómo se sabe que alguien fue a propósito? Obligó a los demás a comprobarlo. El ordenador respondió primero. Una simulación de canoas a la deriva, publicada en 1973, mostró que llegar a Hawái o a Nueva Zelanda solo con viento y corriente era casi imposible.
 
 El viaje tuvo su precio. El tripulante Billy Richards contó que había dos viajes a bordo. Para unos, era un experimento científico. Para muchos hawaianos, era el reencuentro con su propia cultura. La tensión acabó en pelea después de la llegada. Mau se fue, y la canoa volvió con instrumentos modernos, en 22 días. Más tarde, los tripulantes se reconciliaron.
 
@@ -104,6 +104,7 @@ Lo que quedó fue mayor que la disputa. La canoa siguió navegando, con gente de
 - Christina Thompson, fragmento de *Sea People*, con la partida, el barco de apoyo y la llegada: [Popular Science](https://www.popsci.com/sea-people-excerpt/)
 - Cómo se hizo la canoa: [Polynesian Voyaging Society](https://archive.hokulea.com/build.html)
 - El proyecto y el método: [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian8.html)
+- Qué aceptaba Sharp y qué rechazaba (en inglés): [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian5.html)
 - Andrew Sharp, fechas e ideas: [Reed Gallery, Dunedin](https://www.reedgallery.co.nz/exhibitions/treasury-of-pacific/2)
 - Taumako y Koloso Kaveia: [Universidad de Hawái](https://hawaii.edu/malamalama/2008/05/f2-voyaging.html)
 

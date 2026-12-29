@@ -1,7 +1,7 @@
 ---
 slug: kelvin-ramsay-age-of-the-earth
 idioma: es
-estado: "traducido del portugués el 28/12/2026; ningún hablante nativo lo ha leído; no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Kelvin contra los geólogos: la edad de la Tierra"
 pergunta: "¿Cuántos años tiene la Tierra?"
@@ -88,7 +88,7 @@ Kelvin tenía razón en algo importante: la edad de la Tierra tiene un límite y
 
 La idea de Perry volvió más tarde por otro camino. El calor que mueve el interior de la Tierra es el mismo que mueve los continentes. Si los geólogos lo hubieran escuchado en 1895, quizá [Alfred Wegener](/duel-of-ideas/wegener-geologists-continental-drift) habría encontrado menos resistencia.
 
-También Patterson halló lo que no buscaba. Había plomo en todo, hasta en la nieve de las montañas, y eso le estropeaba las medidas. Buena parte venía de la gasolina. Pasó años denunciando el problema. En 1986, Estados Unidos prohibió ese plomo en la gasolina.
+También Patterson halló lo que no buscaba. Había plomo en todo, hasta en la nieve de las montañas, y eso le estropeaba las medidas. Buena parte venía de la gasolina. Pasó años denunciando el problema. Estados Unidos recortó casi todo ese plomo en 1986 y lo prohibió en la gasolina de los automóviles en 1996.
 
 ## Lo que se cuenta mal
 
@@ -110,6 +110,7 @@ También Patterson halló lo que no buscaba. Había plomo en todo, hasta en la n
 - Los mismos autores, para el público general: [American Scientist](https://www.americanscientist.org/node/1947)
 - Paul Braterman, Kelvin, Rutherford y el mito de la radiactividad: [3 Quarks Daily](https://3quarksdaily.com/?p=16026)
 - Clair Patterson, el meteorito y el plomo de la gasolina: [Caltech](https://www.caltech.edu/news/getting-lead-out-47935)
+- El fin del plomo en la gasolina, 1996: [Agencia de Protección Ambiental de Estados Unidos](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)
 
 ## Enlaces internos
 

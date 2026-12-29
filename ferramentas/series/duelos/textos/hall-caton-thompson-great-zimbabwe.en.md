@@ -1,7 +1,7 @@
 ---
 slug: hall-caton-thompson-great-zimbabwe
 idioma: en
-estado: "written from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Hall vs. Caton-Thompson: who built Great Zimbabwe"
 pergunta: "Who built the stone city of Great Zimbabwe?"
@@ -52,7 +52,7 @@ What was so irritating? One simple statement: the people who made those walls we
 ### Richard Hall
 **The oldest walls are not the work of the peoples here. Outsiders raised them, long before.**
 
-In 1902 the British company that ran the colony appointed Hall to look after the ruins. He was there to preserve them, not to do research. He dug. He was looking for signs of white builders and said he was clearing away the “filth” of the African occupation. He threw out between one and nearly four metres of soil, with the remains of the people who had lived there. This has a name: racism. And it suited the colony, because a city with no African owner helped to justify taking the land.
+In 1902 the British company that ran the colony appointed Hall to look after the ruins. He was there to preserve them, not to do research. He dug. He was looking for signs of white builders and said he was clearing away the “filth” of the African occupation. He threw out between one and nearly four metres of soil, with the remains of the people who had lived there. It was a racist idea, and the colony profited from it: a city with no African owner helped to justify taking the land.
 
 ### Gertrude Caton-Thompson
 **Layer by layer, what comes out of the ground is African, and the imported wares give the date: the Middle Ages.**

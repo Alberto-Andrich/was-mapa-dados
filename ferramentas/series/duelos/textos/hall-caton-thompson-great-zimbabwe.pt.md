@@ -1,7 +1,7 @@
 ---
 slug: hall-caton-thompson-great-zimbabwe
 idioma: pt
-estado: "primeira versão em 28/12/2026, falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Hall x Caton-Thompson: quem construiu o Grande Zimbábue"
 pergunta: "Quem construiu a cidade de pedra do Grande Zimbábue?"
@@ -52,7 +52,7 @@ O que irritava tanto? Uma frase simples: quem fez aqueles muros foram africanos.
 ### Richard Hall
 **Os muros mais antigos não são obra dos povos daqui. Gente de fora os ergueu, muito antes.**
 
-Em 1902, a companhia britânica que mandava na colônia nomeou Hall para cuidar das ruínas. Era para conservar, não para pesquisar. Ele cavou. Procurava sinais de construtores brancos e dizia que limpava a “sujeira” da ocupação africana. Jogou fora entre um e quase quatro metros de terra, com os restos de quem tinha vivido ali. Isso tem nome: racismo. E era útil à colônia, porque uma cidade sem dono africano ajudava a justificar a tomada da terra.
+Em 1902, a companhia britânica que mandava na colônia nomeou Hall para cuidar das ruínas. Era para conservar, não para pesquisar. Ele cavou. Procurava sinais de construtores brancos e dizia que limpava a “sujeira” da ocupação africana. Jogou fora entre um e quase quatro metros de terra, com os restos de quem tinha vivido ali. Era uma ideia racista, e a colônia tirava proveito dela: uma cidade sem dono africano ajudava a justificar a tomada da terra.
 
 ### Gertrude Caton-Thompson
 **Camada por camada, o que sai da terra é africano, e as louças de fora dizem a data: Idade Média.**

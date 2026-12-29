@@ -1,11 +1,11 @@
 ---
 slug: sepulveda-las-casas-valladolid
 idioma: en
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Sepúlveda v Las Casas: the conquest on trial"
+titulo: "Sepúlveda vs. Las Casas: the conquest on trial"
 pergunta: "Was it just to wage war on the peoples of the Americas?"
-titulo-seo: "Sepúlveda v Las Casas: was the conquest just? | WAS"
+titulo-seo: "Sepúlveda vs. Las Casas: was the conquest just? | WAS"
 descricao-seo: "In 1550 the king of Spain halted conquests to learn whether they were just. Sepúlveda argued for war. Las Casas spoke against it for five days."
 chapeu: "Duel of Ideas · Spain and the Americas"
 lado-a: "Juan Ginés de Sepúlveda (around 1490 to 1573), Spanish humanist close to the court"
@@ -15,7 +15,7 @@ frase-b: "All the peoples of the world are human, and the faith can only be taug
 fim: "A question of values"
 lugar: "College of San Gregorio, Valladolid, Spain"
 anos: "1550 and 1551"
-o-que-decidiu: "Two sessions in Valladolid, with no verdict that we could find; the conquest went on"
+o-que-decidiu: "Two sessions in Valladolid, with no final report; the conquest went on"
 linha-do-tempo:
   - "Around 1545: Sepúlveda writes the dialogue defending the conquest"
   - "1550: on 16 April the king suspends conquests; on 15 August the first session opens"
@@ -59,7 +59,7 @@ In April, King Charles V had ordered a halt to conquests in the Americas until l
 ### Juan Ginés de Sepúlveda
 **War against these peoples is lawful, because it opens the way to the faith and to better government.**
 
-Sepúlveda was a priest, a humanist and a man of the court. Around 1545 he wrote a dialogue in defence of the conquest. Leaning on Aristotle, he held that the peoples of the Americas were born to serve. He compared the distance between them and the Spaniards to the one between apes and men. In his eyes war could even be charity: without subduing them first, how could anyone preach? This has a name: racism, in elegant Latin. Salamanca and Alcalá advised against the book, and it was refused a licence to be printed. In the sources we read, no journey of his to the Americas appears.
+Sepúlveda was a priest, a humanist and a man of the court. Around 1545 he wrote a dialogue in defence of the conquest. Leaning on Aristotle, he held that the peoples of the Americas were born to serve. He compared the distance between them and the Spaniards to the one between apes and men. In his eyes war could even be charity: without subduing them first, how could anyone preach? It is racism, written in elegant Latin. Salamanca and Alcalá advised against the book, and it was refused a licence to be printed. He had never been to the Americas.
 
 ### Bartolomé de las Casas
 **All the peoples of the world are human, and the faith can only be taught in peace.**
@@ -70,9 +70,9 @@ Las Casas had spent decades in the Americas. He spoke of what he had seen: wars 
 
 The friar Domingo de Soto, one of the judges, wrote a summary of what each man had said. Sepúlveda read it and answered twelve objections. Las Casas replied to all twelve. Another session followed in April and May 1551.
 
-We found no record of a verdict. The panel did not back Sepúlveda’s case, but nor did it stop what was happening across the ocean. One judge handed in his opinion only in 1557. The conquest went on, and so did the cruelty. In 1573 King Philip II had the word “conquest” removed from official papers. “Pacification” took its place.
+The panel never handed in a final report. It did not back Sepúlveda’s case, but nor did it stop what was happening across the ocean. One judge handed in his opinion only in 1557. The conquest went on, and so did the cruelty. In 1573 King Philip II had the word “conquest” removed from official papers. “Pacification” took its place.
 
-This was a question of values, which does not make it a draw. Sepúlveda defended ruling entire peoples through war. He was wrong, and people of his own day told him so in writing.
+No measurement can say whether a war is just. That does not put the two sides level. Sepúlveda defended ruling entire peoples through war. He was wrong, and people of his own day told him so in writing.
 
 ## Who was not heard
 
@@ -82,7 +82,7 @@ In the sources we read, no Indigenous person is recorded speaking in that room. 
 
 Las Casas failed too, and others paid dearly for it. In the 1510s he proposed that colonists bring enslaved Africans to the islands, to free the Taíno from forced labour. The royal council authorised 4,000 people. Later he repented and left it in writing: the captivity of Black people was as unjust as that of the Indigenous peoples.
 
-The question asked in Valladolid is still with us. *History Today* calls the dispute a watershed in the history of human rights. The peoples it judged went on writing to the king to demand an answer.
+The question asked in Valladolid is still with us. *History Today* calls the dispute a watershed in the history of human rights. The peoples it judged went on writing to the king.
 
 ## What people get wrong
 
@@ -104,6 +104,7 @@ The question asked in Valladolid is still with us. *History Today* calls the dis
 - The dates, the three hours and the five days, and the rules of 1573: [History Today](https://www.historytoday.com/node/56797)
 - The judges, the suspension of April 1550 and the ban on the book (in Spanish): [Complutense University of Madrid](https://revistas.ucm.es/index.php/ASHF/article/download/ASHF0404110091A/4728/5655)
 - Sepúlveda, extracts from the dialogue of about 1545: [Miami University](https://sites.miamioh.edu/empire/files/2026/01/1545-Sepulveda-On-the-Just-Causes-for-War-against-the-Indians.pdf)
+- Sepúlveda never went to the Americas, and the panel gave no final report: [Encyclopedia.com](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sepulveda-juan-gines-de-1490-1574)
 - The two never faced each other: [Cambridge University Press](https://www.cambridge.org/core/books/versions-of-blackness/democrates-secundus/6BC2A277162710A5187F6657FF24C960)
 - Las Casas and the humanity of all peoples: [PBS](https://www.pbs.org/conquistadors/devaca/lascasas_04.html)
 - The Nahua nobles’ letter to Philip II, 11 May 1556, in Miguel León-Portilla (in Spanish): [UNAM](https://historicas.unam.mx/publicaciones/publicadigital/libros/obras_leon_portilla/599/599_05_20_siguio.pdf)

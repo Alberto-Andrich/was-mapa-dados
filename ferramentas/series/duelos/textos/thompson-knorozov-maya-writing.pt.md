@@ -1,7 +1,7 @@
 ---
 slug: thompson-knorozov-maya-writing
 idioma: pt
-estado: "escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Thompson x Knorozov: as pedras maias falam?"
 pergunta: "A escrita maia registra sons ou só ideias?"

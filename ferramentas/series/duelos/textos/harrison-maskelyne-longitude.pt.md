@@ -1,7 +1,7 @@
 ---
 slug: harrison-maskelyne-longitude
 idioma: pt
-estado: "escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Harrison x Maskelyne: o relógio ou a Lua"
 pergunta: "Como saber a longitude no meio do mar?"
@@ -83,7 +83,7 @@ Maskelyne virou Astrônomo Real no mesmo mês da decisão. O primeiro *Nautical 
 
 Harrison apelou ao rei. Em 1773, o Parlamento lhe pagou mais 8.750 libras. Morreu em 1776, no dia em que fazia 83 anos, certo de que Maskelyne tinha sido injusto.
 
-A prova também passou por um lugar que não era neutro. Entre 1627 e 1807, cerca de 387 mil africanos escravizados foram levados a Barbados. Navegar melhor servia também a esse comércio. Nos relatos da prova que lemos, eles não aparecem.
+A prova também passou por um lugar que não era neutro. Até 1807, centenas de milhares de africanos escravizados foram levados a Barbados, um dos maiores mercados desse comércio nas Américas. Navegar melhor servia também a ele. Nos relatos da prova que lemos, eles não aparecem.
 
 Os dois métodos seguiram juntos, um conferindo o outro. A Marinha britânica só deixou de levar cronômetros a bordo em 1º de novembro de 1968.
 
@@ -107,7 +107,7 @@ Os dois métodos seguiram juntos, um conferindo o outro. A Marinha britânica s�
 - O caderno de observações de Barbados e o acordo com William Harrison: [Biblioteca Digital da Universidade de Cambridge](https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00323)
 - A Jamaica, os pagamentos e o prêmio que ninguém levou: [Linda Hall Library](https://www.lindahall.org/john-harrison/)
 - Cook, a Lua, o K1 e o fim dos cronômetros na Marinha: [Royal Museums Greenwich](https://www.rmg.co.uk/stories/topics/navigating-captain-cook-gps)
-- Os africanos escravizados levados a Barbados: [Wikipédia em inglês, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
+- Os africanos escravizados levados a Barbados: [SlaveVoyages](https://legacy.slavevoyages.org/blog/the-university-of-the-west-indies-joins-slavevoyages-consortium) e [Wikipédia em inglês, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
 
 ## Ligações internas
 

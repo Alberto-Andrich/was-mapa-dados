@@ -1,7 +1,7 @@
 ---
 slug: macleay-merian-bird-eating-spider
 idioma: en
-estado: "written from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "MacLeay vs. Merian: the spider that eats birds"
 pergunta: "Is there really a spider that eats birds?"
@@ -63,7 +63,7 @@ He knows what this means. Almost 150 years earlier, a woman had drawn that scene
 ### William Sharp MacLeay
 **The tarantula lives underground and spins no net. It has no way of catching a bird.**
 
-MacLeay was a zoologist who served as a diplomat in Havana. In Cuba he watched tarantulas and ran a test: he put an injured hummingbird into the burrow of one of them. The spider backed away, as if in fear. For him that was enough. He was not the only doubter. [Baron von Langsdorff](/explorers/barao-de-langsdorff) asked about it in Brazil and was told that the spider ate flies, ants, bees, wasps and beetles.
+MacLeay was a zoologist who served as a diplomat in Havana. In Cuba he watched tarantulas and ran a test: he maimed a hummingbird and pushed it into the burrow of one of them. The spider did not seize the bird. It backed out of the hole, as if in fear. For him that was enough. He was not the only doubter. [Baron von Langsdorff](/explorers/barao-de-langsdorff) asked about it in Brazil and was told that the spider ate flies, ants, bees, wasps and beetles.
 
 ### Maria Sibylla Merian
 **In Suriname there are large spiders that eat ants and, when ants are scarce, small birds from the nest.**

@@ -1,7 +1,7 @@
 ---
 slug: goodall-oakley-tool-makers
 idioma: pt
-estado: "escrito em 28/12/2026, falta a segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Goodall x Oakley: só gente faz ferramenta?"
 pergunta: "O que separa a gente dos outros animais?"

@@ -1,7 +1,7 @@
 ---
 slug: meggers-roosevelt-marajo
 idioma: pt
-estado: "escrito em 2026-12-28, falta a segunda leitura por quem não escreveu, não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Betty Meggers x Anna Roosevelt: a Amazônia antiga podia ser grande?"
 pergunta: "A Amazônia antiga podia ter grandes sociedades?"

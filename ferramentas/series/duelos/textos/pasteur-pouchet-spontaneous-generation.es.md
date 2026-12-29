@@ -1,11 +1,11 @@
 ---
 slug: pasteur-pouchet-spontaneous-generation
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Pasteur x Pouchet: ¿la vida nace sola?"
+titulo: "Pasteur contra Pouchet: ¿la vida nace sola?"
 pergunta: "¿Los microbios nacen solos o llegan por el aire?"
-titulo-seo: "¿La vida nace sola? Pasteur x Pouchet | WAS"
+titulo-seo: "¿La vida nace sola? Pasteur contra Pouchet | WAS"
 descricao-seo: "Pasteur subió a un glaciar de los Alpes con frascos de caldo. Pouchet fue a los Pirineos y vio lo contrario. La explicación estaba en el heno. Así fue."
 chapeu: "Duelo de ideas · Alpes y Pirineos"
 lado-a: "Louis Pasteur (1822 a 1895), químico francés"
@@ -96,7 +96,7 @@ El lugar también cambió. En el siglo XIX, la Mer de Glace se veía con facilid
 
 - El glaciar y la ciudad de esta historia: [Mont Blanc y Chamonix](/destinations/mont-blanc-chamonix).
 - Otro rincón de los Pirineos, del lado español: [Ordesa y Monte Perdido](/destinations/ordesa-y-monte-perdido-national-park).
-- En los mismos años, en Brasil, una larva de camarón entraba en otra disputa sobre el origen de los seres: [Agassiz x Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
+- En los mismos años, en Brasil, una larva de camarón entraba en otra disputa sobre el origen de los seres: [Agassiz contra Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
 
 ## Fuentes
 

@@ -1,7 +1,7 @@
 ---
 slug: sternberg-finlay-yellow-fever
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Sternberg contre Finlay : le moustique de la fièvre jaune"
 pergunta: "Comment la fièvre jaune passe-t-elle d’une personne à l’autre ?"
@@ -79,7 +79,7 @@ La clé vint de loin. En 1898, dans des fermes isolées du Mississippi, le méde
 
 En 1900, Sternberg, devenu chef du service de santé de l’armée, envoya à Cuba une commission dirigée par Walter Reed. Finlay leur donna des œufs de son moustique. En août, neuf piqûres ne donnèrent rien. À la fin du mois, deux réussirent. Le moustique doit piquer le malade dans les trois premiers jours, puis attendre environ 12 jours avant de transmettre. Finlay n’attendait pas autant.
 
-Il manquait l’isolement que réclamait Sternberg. Le 20 novembre ouvrit le camp Lazear, sous surveillance. Dans une baraque fermée et chauffée, trois hommes dormirent vingt nuits parmi les draps et le linge souillé des malades. Ils en sortirent en bonne santé. Dans l’autre, celle des moustiques, Moran et cinq autres tombèrent malades.
+Il manquait l’isolement que réclamait Sternberg. Le 20 novembre ouvrit le camp Lazear, sous surveillance. Dans une baraque fermée et chauffée, trois hommes dormirent vingt nuits parmi les draps et le linge souillé des malades. Ils en sortirent en bonne santé. Dans l’autre, Moran tomba malade à cause des piqûres, et ceux qui dormaient derrière le grillage restèrent en bonne santé. En comptant les tentes du camp, dix des 12 volontaires piqués attrapèrent la fièvre.
 
 Finlay avait raison. Ceux qui accusaient l’air et le linge sale avaient tort, et Sternberg eut tort d’accorder si peu de poids au moustique.
 
@@ -108,6 +108,7 @@ Vint ensuite la guerre aux moustiques à La Havane, et la maladie disparut presq
 
 - Carlos Finlay, l’académie et les essais: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay)
 - Le camp Lazear, jour après jour: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-camp-lazear)
+- Walter Reed, la baraque aux moustiques et les 12 volontaires piqués, 1902: [Journal of Hygiene, Cambridge](https://doi.org/10.1017/S0022172400001856)
 - La critique de Sternberg et la lettre de Reed: [Université de Virginie](https://exhibits.hsl.virginia.edu/yellowfever/carlos-juan-finlay-1833-1915)
 - Vie de George Miller Sternberg: [Université de Virginie](https://exhibits.hsl.virginia.edu/yellowfever/george-miller-sternberg-1838-1915)
 - Les volontaires, les contrats et la mort de Lazear: [Université de Virginie](https://exhibits.hsl.virginia.edu/yellowfever/yellow-fever-commission-work/)

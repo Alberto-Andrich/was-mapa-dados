@@ -1,11 +1,11 @@
 ---
 slug: gobineau-firmin-equality-of-races
 idioma: es
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Gobineau x Firmin: la igualdad de las razas humanas"
+titulo: "Gobineau contra Firmin: la igualdad de las razas humanas"
 pergunta: "¿Existen razas humanas superiores?"
-titulo-seo: "¿Existen razas superiores? Gobineau x Firmin | WAS"
+titulo-seo: "¿Existen razas superiores? Gobineau y Firmin | WAS"
 descricao-seo: "Gobineau escribió que las razas eran desiguales y que los brasileños desaparecerían. El haitiano Anténor Firmin revisó las medidas y lo desmintió."
 chapeu: "Duelo de ideas · Río de Janeiro y París"
 lado-a: "Arthur de Gobineau (1816 a 1882), escritor y diplomático francés"
@@ -59,12 +59,12 @@ Allí se miden cráneos. Muchos de los colegas enseñan que la gente como él na
 ### Arthur de Gobineau
 **Las razas humanas son desiguales, y la mezcla lleva a los pueblos a la decadencia.**
 
-Gobineau publicó el *Ensayo sobre la desigualdad de las razas humanas* en cuatro volúmenes, de 1853 a 1855. En 1869 lo mandaron a Río como ministro de Francia, contra su voluntad. Se quedó 14 meses. Veía a Pedro II al menos dos veces por semana, y se hicieron amigos. El pueblo no le gustaba: le escribió a su hermana que allí todo el mundo era más o menos mulato. En 1874, en un artículo, predijo que los brasileños, por ser mestizos, desaparecerían en menos de 200 años. El remedio sería traer europeos. Eso tiene nombre: racismo, vestido de ciencia.
+Gobineau publicó el *Ensayo sobre la desigualdad de las razas humanas* en cuatro volúmenes, de 1853 a 1855. En 1869 lo mandaron a Río como ministro de Francia, contra su voluntad. Se quedó 14 meses. Veía a Pedro II al menos dos veces por semana, y se hicieron amigos. El pueblo no le gustaba: le escribió a su hermana que allí todo el mundo era más o menos mulato. En 1874, en un artículo, predijo que los brasileños, por ser mestizos, desaparecerían en menos de 200 años. El remedio sería traer europeos. Era racismo vestido de ciencia.
 
 ### Anténor Firmin
 **Las razas son iguales, y las medidas usadas para negarlo no prueban nada.**
 
-Firmin nació en Cabo Haitiano, en 1850, en una familia trabajadora. Fue inspector de escuelas y representó a Haití en Caracas y en París. Su país había nacido de una revuelta de esclavizados. En el prefacio del libro pregunta si es natural ver sentados en la misma sociedad a hombres que la ciencia de allí declara desiguales. La respuesta que preparó fue de método: tomó las tablas de los propios antropólogos y las revisó. El libro salió en París, en 1885, con el título *De l’égalité des races humaines*.
+Firmin nació en Cabo Haitiano, en 1850, en una familia trabajadora. Fue inspector de escuelas y representó a Haití en Caracas y en París. Su país había nacido de una revolución de personas esclavizadas. En el prefacio del libro pregunta si es natural ver sentados en la misma sociedad a hombres que la ciencia de allí declara desiguales. La respuesta que preparó fue de método: tomó las tablas de los propios antropólogos y las revisó. El libro salió en París, en 1885, con el título *De l’égalité des races humaines*.
 
 ## Qué lo decidió
 
@@ -93,7 +93,7 @@ Firmin también tenía límites. Escribió mucho sobre el Egipto antiguo y poco 
 ## Para seguir leyendo
 
 - Cerca de la ciudad donde nació Firmin, la fortaleza del Haití independiente: [Citadelle Laferrière](/destinations/citadelle-laferriere).
-- Otro duelo sobre la misma mentira, en Nueva Guinea: [Haeckel x Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Otro duelo sobre la misma mentira, en Nueva Guinea: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - Un naturalista que ya rechazaba la idea de razas superiores: [Alexander von Humboldt](/explorers/alexander-von-humboldt).
 
 ## Fuentes

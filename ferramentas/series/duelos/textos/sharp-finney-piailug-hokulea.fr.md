@@ -1,7 +1,7 @@
 ---
 slug: sharp-finney-piailug-hokulea
 idioma: fr
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Sharp contre Finney et Piailug : la pirogue Hōkūleʻa"
 pergunta: "Pouvait-on traverser le Pacifique exprès, sans instruments ?"
@@ -71,13 +71,13 @@ Mau se guidait sur le point où se lève chaque étoile, sur le Soleil, la Lune 
 
 David Lewis, qui notait la méthode, craignait qu’on ait dévié. Mau resta serein. Le trentième jour, il annonça les premières îles pour le lendemain. Des sternes blanches parurent, signe de terre. On aperçut l’atoll de Mataiva.
 
-Le 4 juin, 34 jours après le départ, Hōkūleʻa entra à Papeete. Plus de 17 000 personnes l’attendaient, plus de la moitié de l’île.
+Le 4 juin, 34 jours après le départ, Hōkūleʻa entra à Papeete. Plus de 17 000 personnes l’attendaient.
 
 Sharp s’était trompé sur la limite qu’il fixait aux navigateurs. Il ne vit pas la réponse : il était mort deux ans plus tôt.
 
 ## Ce qu’il reste de la querelle
 
-Sharp posa une bonne question : comment sait-on que quelqu’un est parti exprès ? Elle obligea les autres à vérifier. L’ordinateur répondit le premier. En 1973, une simulation de pirogues à la dérive montra qu’il était presque impossible d’atteindre Hawaï ou la Nouvelle-Zélande avec le vent et le courant seuls.
+Sharp posa une bonne question : comment sait-on que quelqu’un est parti exprès ? Elle obligea les autres à vérifier. L’ordinateur répondit le premier. Une simulation de pirogues à la dérive, publiée en 1973, montra qu’il était presque impossible d’atteindre Hawaï ou la Nouvelle-Zélande avec le vent et le courant seuls.
 
 Le voyage eut son prix. Billy Richards, membre de l’équipage, raconta qu’il y avait deux voyages à bord. Pour les uns, c’était une expérience scientifique. Pour beaucoup d’Hawaïens, c’étaient des retrouvailles avec leur propre culture. La tension finit en bagarre après l’arrivée. Mau s’en alla, et la pirogue rentra avec des instruments modernes, en 22 jours. Plus tard, l’équipage se réconcilia.
 
@@ -104,6 +104,7 @@ Ce qui est resté dépasse la dispute. La pirogue continua de naviguer, avec des
 - Christina Thompson, extrait de *Sea People*, avec le départ, le bateau d’escorte et l’arrivée : [Popular Science](https://www.popsci.com/sea-people-excerpt/)
 - Comment la pirogue fut faite : [Polynesian Voyaging Society](https://archive.hokulea.com/build.html)
 - Le projet et la méthode : [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian8.html)
+- Ce que Sharp admettait et ce qu’il refusait (en anglais) : [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian5.html)
 - Andrew Sharp, dates et idées : [Reed Gallery, Dunedin](https://www.reedgallery.co.nz/exhibitions/treasury-of-pacific/2)
 - Taumako et Koloso Kaveia : [Université d’Hawaï](https://hawaii.edu/malamalama/2008/05/f2-voyaging.html)
 

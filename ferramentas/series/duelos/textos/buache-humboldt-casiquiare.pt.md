@@ -1,7 +1,7 @@
 ---
 slug: buache-humboldt-casiquiare
 idioma: pt
-estado: "escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Buache x Humboldt: o rio que liga dois rios"
 pergunta: "O Orinoco e o Amazonas se encontram?"
@@ -57,7 +57,7 @@ Os viajantes são [Alexander von Humboldt](/explorers/alexander-von-humboldt) e 
 ### Philippe Buache
 **Cadeias de montanhas separam as grandes bacias. Quem fala de um rio entre elas deve ter carregado a canoa por terra.**
 
-Em 15 de novembro de 1752, Buache leu na Academia de Paris uma ideia bonita e ambiciosa. A Terra teria uma armação de montanhas, ligada de continente a continente, e cada grande bacia ficaria dentro de uma moldura. Pela regra, tinha de haver uma serra entre o Orinoco e o Amazonas. Ele a desenhou. Os relatos de uma passagem por água não o convenceram: os indígenas, dizia, levavam canoas leves nas costas de um rio a outro.
+Em 15 de novembro de 1752, Buache leu na Academia de Paris uma ideia bonita e ambiciosa. A Terra teria uma armação de montanhas, ligada de continente a continente, e cada grande bacia ficaria dentro de uma moldura. Pela regra, tinha de haver uma serra entre o Orinoco e o Amazonas. Ela aparece num mapa da Guiana com o nome Buache. Os relatos de uma passagem por água não o convenceram: os indígenas, dizia, levavam canoas leves nas costas de um rio a outro.
 
 ### Alexander von Humboldt
 **Um rio não se decide na mesa. É preciso ir de canoa e medir a posição pelas estrelas.**
@@ -76,7 +76,7 @@ Medidas de hoje dão ao Casiquiare uns 356 quilômetros. Ele sai do Orinoco logo
 
 ## O que sobrou da briga
 
-Buache tinha um motivo honesto. Procurar uma ordem no relevo da Terra é boa ciência, e o mapa em branco pedia uma hipótese. O erro foi tratar a hipótese como prova e o depoimento de quem morava ali como engano.
+Buache tinha um motivo honesto. Procurar uma ordem no relevo da Terra é boa ciência, e o mapa em branco pedia uma hipótese. O erro foi tratar a hipótese como prova e o depoimento de quem morava ali como engano. Há uma dúvida de autoria: o estudo que lemos dá a Philippe o mapa com a serra, mas o sobrinho dele, Jean-Nicolas, também mapeou a Guiana, e não conseguimos ver qual dos dois a desenhou.
 
 Humboldt também não chegou lá sozinho. Román já tinha contratado guias indígenas da região do rio Cunucunuma, que ele chamou de maquiritare. São os [ye’kuana](/paises/venezuela), navegadores e comerciantes que ainda vivem na área. O estudo que lemos os descreve como excelentes canoeiros. Para eles, a questão que ocupava Paris era caminho de viagem.
 
@@ -103,6 +103,7 @@ E o rio não parou. Um estudo de 2018 sustenta que o Casiquiare está capturando
 - Bernard Debarbieux, as teorias opostas de Buache e Humboldt sobre as montanhas: [Universidade de Genebra](https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download)
 - O canal hoje, comprimento, água e captura do Orinoco: [revista Water, 2019, PDF](https://mdpi-res.com/d_attachment/water/water-11-02068/article_deploy/water-11-02068-v2.pdf)
 - Román em 1744 e os ye’kuana: [University of California Press, no Project MUSE](https://muse.jhu.edu/books/9780520910638/9780520910638-6.pdf)
+- O mapa geral da Guiana de Jean-Nicolas Buache, o sobrinho: [Universidade da Pensilvânia](https://dia.upenn.edu/es/maps/CNT0127)
 
 ## Ligações internas
 

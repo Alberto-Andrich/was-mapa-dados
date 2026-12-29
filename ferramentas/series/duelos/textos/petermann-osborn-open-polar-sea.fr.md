@@ -1,7 +1,7 @@
 ---
 slug: petermann-osborn-open-polar-sea
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "August Petermann contre Sherard Osborn : une mer libre au pôle Nord ?"
 pergunta: "Y avait-il une mer libre de glace au pôle Nord ?"

@@ -1,7 +1,7 @@
 ---
 slug: dalrymple-cook-southern-continent
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Alexander Dalrymple vs. James Cook: was there a great southern continent?"
 pergunta: "Was there a rich, populated continent in the far south?"
@@ -62,7 +62,7 @@ Dalrymple had spent about thirteen years in Asia, working for the East India Com
 ### James Cook
 **Land is proved by sailing. If it exists, it lies near the Pole, under the ice.**
 
-The command went to Cook. His public task was to watch from Tahiti as Venus passed in front of the Sun. But he also carried secret orders to look for that land, and Dalrymple’s ideas had weighed in those orders. But old accounts were not enough for Cook: he wanted to go and see. And he listened to someone who knew that sea. [Tupaia](/explorers/tupaia), a priest and navigator from Ra‘iātea, spoke of many islands to the south. Cook noted that he had never heard of a continent.
+The command went to Cook. His public task was to watch from Tahiti as Venus passed in front of the Sun. He also carried secret orders to look for that land, and Dalrymple’s ideas had weighed in them. But old accounts were not enough for Cook: he wanted to go and see. And he listened to someone who knew that sea. [Tupaia](/explorers/tupaia), a priest and navigator from Ra‘iātea, spoke of many islands to the south. Cook noted that he had never heard of a continent.
 
 ## What settled it
 

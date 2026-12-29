@@ -1,11 +1,11 @@
 ---
 slug: wu-mesny-plague-masks
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Wu Lien-teh v Mesny: was the plague airborne?"
+titulo: "Wu Lien-teh vs. Mesny: was the plague airborne?"
 pergunta: "Does plague spread by coughing, and does a mask help?"
-titulo-seo: "Masks against plague: Wu Lien-teh v Mesny, 1911 | WAS"
+titulo-seo: "Masks against plague: Wu Lien-teh vs. Mesny, 1911 | WAS"
 descricao-seo: "In Harbin in 1910, Wu Lien-teh said the plague travelled through the air and asked for masks. Gérald Mesny disagreed and went to the wards without one."
 chapeu: "Duel of Ideas · Harbin, north-east China"
 lado-a: "Wu Lien-teh (1879 to 1960), doctor born in Penang, in today’s Malaysia"
@@ -47,7 +47,7 @@ imagem-que-falta: "A freely licensed portrait of Gérald Mesny. Do NOT use photo
 
 *The evidence decided · Harbin, north-east China · 1910 to 1911*
 
-Christmas Eve, 1910. Dr Wu Lien-teh, aged 31, steps off the train at Harbin, in the cold of north-east China. The imperial government has sent him in haste. The city is losing more than fifty people a day, and the worst is in Fujiadian, the Chinese district. Most are gone within days, coughing.
+Christmas Eve, 1910. Dr Wu Lien-teh, aged 31, steps off the train at Harbin, in the cold of north-east China. The imperial government has sent him in haste. The epidemic takes, on average, more than fifty people a day, and the worst is in Fujiadian, the Chinese district. Most are gone within days, coughing.
 
 Three days later, Wu hears of the death of a woman who kept an inn, a Japanese woman married to a Chinese man. To open a body was taboo and against the law. He does the examination in secret. Under the microscope is the plague bacillus.
 
@@ -71,7 +71,7 @@ On 5 January 1911 Mesny went to the hospital to see patients. He wore no mask. A
 
 One man’s death is not proof, and it is not a punishment. It did frighten people, and they began to listen to Wu. The proof built up piece by piece: the bacillus in the bodies, the clean rats, who fell ill and where.
 
-Wu sealed off districts, put suspected cases in 120 railway carriages and handed out masks of gauze and cotton. Trains stopped. In the freezing winter, more than 2,000 bodies lay waiting for burial. With the emperor’s permission, they were burned from 31 January. The last case came on 1 March.
+Wu sealed off districts, put suspected cases in 120 railway carriages and handed out masks of gauze and cotton. Trains stopped. In the freezing winter, more than 2,000 bodies lay waiting for burial. With imperial permission, they were burned from 31 January. The last case came on 1 March.
 
 Mesny was wrong. The plague was coming through the air.
 
@@ -79,19 +79,19 @@ Mesny was wrong. The plague was coming through the air.
 
 About 60,000 people died in north-east China. In Fujiadian alone it was some 7,000, between a quarter and a third of the district.
 
-The measures had a price too. Residents protested against the burning of the bodies. No cremation on that scale had ever been carried out in China, according to the *Singapore Medical Journal*. Whole districts were shut off in the middle of winter. In the open sources, we did not find the words of anyone who lived in Fujiadian.
+The measures had a price too. Residents protested against the burning of the bodies. Burning the dead was seen there as desecration, the *Singapore Medical Journal* recalls. Whole districts were shut off in the middle of winter. In the open sources, we did not find the words of anyone who lived in Fujiadian.
 
 And how much did the mask help? It cannot be separated from the rest. Years later Wu himself tested it, without reaching full confirmation. What stopped the plague was everything together. In April, doctors from 11 countries went to Shenyang to study what had happened, with Wu in the chair.
 
 ## What people get wrong
 
-**That Wu invented the mask on his own.** When he arrived, Chinese teams in Harbin were already sewing masks of gauze and cotton, because ready-made ones were scarce. The doctor Fang Qin presented the design at the April meeting as everybody’s work. It cost about one cent. The Japanese one cost twelve. Wu spread its use, improved the cut and got the name.
+**That Wu invented the mask on his own.** When he arrived, Chinese teams in Harbin were already sewing masks of gauze and cotton, because ready-made ones were scarce. The doctor Fang Qin presented the design at the April meeting as everybody’s work. It cost about one cent. The Japanese one cost twelve. Wu spread its use, improved the cut, and the mask took his name.
 
 ## Read on
 
 - Another doctor who went to live beside a disease in order to understand it: [Carlos Chagas](/explorers/carlos-chagas).
 - The land where Wu was born: [Malaysia](/paises/malasia).
-- When prejudice dressed up as science: [Haeckel v Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- When prejudice dressed up as science: [Haeckel vs. Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Sources
 

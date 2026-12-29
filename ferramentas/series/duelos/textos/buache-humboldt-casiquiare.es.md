@@ -1,11 +1,11 @@
 ---
 slug: buache-humboldt-casiquiare
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Buache x Humboldt: el río que une dos ríos"
+titulo: "Buache contra Humboldt: el río que une dos ríos"
 pergunta: "¿Se encuentran el Orinoco y el Amazonas?"
-titulo-seo: "¿Se unen el Orinoco y el Amazonas? Buache x Humboldt | WAS"
+titulo-seo: "¿Se unen el Orinoco y el Amazonas? Buache contra Humboldt | WAS"
 descricao-seo: "En París, el geógrafo Buache puso montañas entre el Orinoco y el Amazonas. En 1800, Humboldt pasó en canoa. Conoce el Casiquiare, el canal que los une."
 chapeu: "Duelo de ideas · Alto Orinoco"
 lado-a: "Philippe Buache (1700 a 1773), geógrafo de la Academia de Ciencias de París"
@@ -57,7 +57,7 @@ Los viajeros son [Alexander von Humboldt](/explorers/alexander-von-humboldt) y [
 ### Philippe Buache
 **Cadenas de montañas separan las grandes cuencas. Quien habla de un río entre ellas debió de cargar la canoa por tierra.**
 
-El 15 de noviembre de 1752, Buache leyó en la Academia de París una idea hermosa y ambiciosa. La Tierra tendría un armazón de montañas, unido de continente a continente, y cada gran cuenca quedaría dentro de un marco. Según esa regla, tenía que haber una sierra entre el Orinoco y el Amazonas. La dibujó. Los relatos de un paso por agua no lo convencieron: los indígenas, decía, llevaban canoas ligeras a hombros de un río a otro.
+El 15 de noviembre de 1752, Buache leyó en la Academia de París una idea hermosa y ambiciosa. La Tierra tendría un armazón de montañas, unido de continente a continente, y cada gran cuenca quedaría dentro de un marco. Según esa regla, tenía que haber una sierra entre el Orinoco y el Amazonas. Aparece en un mapa de la Guayana con el nombre Buache. Los relatos de un paso por agua no lo convencieron: los indígenas, decía, llevaban canoas ligeras a hombros de un río a otro.
 
 ### Alexander von Humboldt
 **Un río no se decide en un escritorio. Hay que ir en canoa y medir la posición por las estrellas.**
@@ -76,7 +76,7 @@ Las medidas de hoy dan al Casiquiare unos 356 kilómetros. Sale del Orinoco poco
 
 ## Qué quedó de la disputa
 
-Buache tenía un motivo honesto. Buscar un orden en el relieve de la Tierra es buena ciencia, y el mapa en blanco pedía una hipótesis. Su error fue tratar la hipótesis como prueba y la palabra de quienes vivían allí como una equivocación.
+Buache tenía un motivo honesto. Buscar un orden en el relieve de la Tierra es buena ciencia, y el mapa en blanco pedía una hipótesis. Su error fue tratar la hipótesis como prueba y la palabra de quienes vivían allí como una equivocación. Queda una duda de autoría: el estudio que leímos da a Philippe el mapa con la sierra, pero su sobrino, Jean-Nicolas, también trazó mapas de la Guayana, y no logramos ver cuál de los dos la dibujó.
 
 Humboldt tampoco llegó solo. Román ya había contratado guías indígenas de la zona del río Cunucunuma, a los que llamó maquiritare. Son los [ye’kuana](/paises/venezuela), navegantes y comerciantes que todavía viven en la región. El estudio que leímos los describe como excelentes navegantes. Para ellos, la cuestión que ocupaba a París era un camino de viaje.
 
@@ -94,7 +94,7 @@ Y el río no se ha detenido. Un estudio de 2018 sostiene que el Casiquiare está
 
 - El viaje entero: [Humboldt y Bonpland en América](/historic-expeditions/humboldt-bonpland-americas), y su propio relato, [Personal Narrative](/indicacoes-de-literatura/personal-narrative-humboldt).
 - Poco antes del Casiquiare, en el mismo viaje: [Humboldt, las anguilas eléctricas y los caballos](/mishaps/humboldt-eels-horses).
-- Otra idea de gabinete sobre la Amazonia que cayó cuando alguien fue a ver: [Agassiz x Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
+- Otra idea de gabinete sobre la Amazonia que cayó cuando alguien fue a ver: [Agassiz contra Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
 - **En el Tribunal de la Historia:** otro río que solo se resolvió viajando. [¿Quién halló la fuente del Nilo: Speke o Burton?](/court-of-history/who-found-the-source-of-the-nile)
 
 ## Fuentes
@@ -103,6 +103,7 @@ Y el río no se ha detenido. Un estudio de 2018 sostiene que el Casiquiare está
 - Bernard Debarbieux, las teorías opuestas de Buache y Humboldt sobre las montañas: [Universidad de Ginebra](https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download)
 - El canal hoy, longitud, agua y captura del Orinoco: [revista Water, 2019, PDF](https://mdpi-res.com/d_attachment/water/water-11-02068/article_deploy/water-11-02068-v2.pdf)
 - Román en 1744 y los ye’kuana: [University of California Press, en Project MUSE](https://muse.jhu.edu/books/9780520910638/9780520910638-6.pdf)
+- El mapa general de la Guayana de Jean-Nicolas Buache, el sobrino: [Universidad de Pensilvania](https://dia.upenn.edu/es/maps/CNT0127)
 
 ## Enlaces internos
 

@@ -1,9 +1,9 @@
 ---
 slug: sternberg-finlay-yellow-fever
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Sternberg vs Finlay: the yellow fever mosquito"
+titulo: "Sternberg vs. Finlay: the yellow fever mosquito"
 pergunta: "How does yellow fever pass from one person to another?"
 titulo-seo: "Who found the yellow fever mosquito? Finlay’s story | WAS"
 descricao-seo: "In 1881 the Cuban Carlos Finlay blamed a mosquito for yellow fever. George Sternberg found a flaw in his tests. A camp in Cuba settled it."
@@ -79,7 +79,7 @@ The key came from far away. In 1898, on isolated farms in Mississippi, the physi
 
 In 1900 Sternberg, by then head of the army’s medical service, sent a board to Cuba led by Walter Reed. Finlay gave them eggs of his mosquito. In August, nine bites came to nothing. At the end of the month, two took. The mosquito has to bite the patient within the first three days, then wait about 12 before it can pass the disease on. Finlay had not been waiting that long.
 
-What was still missing was the isolation Sternberg had asked for. On 20 November Camp Lazear opened, under guard. In one closed, heated hut, three men slept for twenty nights among the soiled sheets and clothes of patients. They came out well. In the other, the mosquito hut, Moran and five more fell ill.
+What was still missing was the isolation Sternberg had asked for. On 20 November Camp Lazear opened, under guard. In one closed, heated hut, three men slept for twenty nights among the soiled sheets and clothes of patients. They came out well. In the other, Moran fell ill from the bites, while those who slept behind the screen stayed well. Counting the camp’s tents, ten of the 12 volunteers who were bitten caught the fever.
 
 Finlay was right. Those who blamed the air and dirty clothes were wrong, and Sternberg was wrong to give the mosquito so little weight.
 
@@ -108,6 +108,7 @@ Then came the war on mosquitoes in Havana, and the disease all but vanished from
 
 - Carlos Finlay, the academy and the tests: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay)
 - Camp Lazear, day by day: [PBS American Experience](https://www.pbs.org/wgbh/americanexperience/features/fever-camp-lazear)
+- Walter Reed, the mosquito hut and the 12 volunteers who were bitten, 1902: [Journal of Hygiene, Cambridge](https://doi.org/10.1017/S0022172400001856)
 - Sternberg’s criticism and Reed’s letter: [University of Virginia](https://exhibits.hsl.virginia.edu/yellowfever/carlos-juan-finlay-1833-1915)
 - Life of George Miller Sternberg: [University of Virginia](https://exhibits.hsl.virginia.edu/yellowfever/george-miller-sternberg-1838-1915)
 - The volunteers, the contracts and Lazear’s death: [University of Virginia](https://exhibits.hsl.virginia.edu/yellowfever/yellow-fever-commission-work/)

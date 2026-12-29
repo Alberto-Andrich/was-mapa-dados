@@ -1,7 +1,7 @@
 ---
 slug: evans-wace-knossos-mycenae
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Evans vs. Wace: did Crete rule Mycenae?"
 pergunta: "Who ruled the Aegean before the classical Greeks?"
@@ -51,7 +51,7 @@ Mycenae, summer 1922. Winifred Lamb is running the excavation of a huge round st
 
 The work runs from 15 June to 8 July. From the broken pottery and the way the thing is built, Lamb and Wace arrive at an order: this tomb is early. The Treasury of Atreus, the finest of them all, came later.
 
-It sounds like a detail for specialists. But if the tombs got better on the spot, generation after generation, then the people who built them learned there. And that went against the most listened-to man in the field.
+It sounds like a detail for specialists. But if the tombs got better on the spot, generation after generation, then the people who built them learned there. And that went against the most influential man in the field.
 
 ## The two sides
 
@@ -69,7 +69,7 @@ Wace was director of the British School at Athens. In 1918, with his American fr
 
 Evans took it badly. In a letter he wrote that he had never seen work so systematically wrong. In 1923 the School did not renew Wace’s post. The reason is still debated: one historian points to committee members who preferred classical sites, another sees the hand of Evans.
 
-The answer was in the clay. In 1939, tablets in the script of Knossos began to turn up at Pylos, on the mainland, in Blegen’s excavation. What were they doing there?
+The answer was in the clay. In 1939, tablets in the script of Knossos began to turn up at Pylos, on the mainland, in the excavation run by Blegen and the Greek archaeologist Konstantinos Kourouniotis. What were they doing there?
 
 The American Alice Kober showed that the words changed their endings, as they do in an inflected language. She died in 1950. Michael Ventris, an architect, tried out the names of places in Crete. Amnisos and Knossos came out. On 1 July 1952 he told radio listeners that it was Greek, and very old. The next year a tablet from Pylos confirmed it. It had the word for tripods beside a drawing of them.
 
@@ -104,6 +104,7 @@ The tablets hold no poems. They hold lists: people, animals, food, oil, goods. I
 - Wace’s letter of 1954: [Antiquity](https://cambridge.org/core/services/aop-cambridge-core/content/view/B0205AC4BAF2AE8480991571F22D7479/S0003598X00021372a.pdf/editorial-notes.pdf)
 - Kalokairinos, Evans, Kober and the reading of Linear B: [Faculty of Classics, Cambridge, PDF](https://www.classics.cam.ac.uk/system/files/documents/process.pdf)
 - Ventris, the meeting with Evans and the Etruscan idea: [Faculty of Classics, Cambridge](https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris)
+- Pylos, 1939, Blegen and Kourouniotis: [Karadimas, 2015, PDF](https://www.aegeussociety.org/wp-content/uploads/2021/11/Karadimas-2015-Blegen.pdf)
 
 ## Internal links
 

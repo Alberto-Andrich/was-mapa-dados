@@ -1,7 +1,7 @@
 ---
 slug: evans-wace-knossos-mycenae
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Evans contre Wace : la Crète régnait-elle sur Mycènes ?"
 pergunta: "Qui dominait l’Égée avant les Grecs de l’époque classique ?"
@@ -69,7 +69,7 @@ Wace dirigeait l’École britannique d’Athènes. En 1918, avec son ami améri
 
 Evans le prit mal. Dans une lettre, il écrivit n’avoir jamais vu un travail aussi systématiquement faux. En 1923, l’École ne renouvela pas le poste de Wace. On discute encore du motif : une historienne évoque des membres du comité qui préféraient les sites classiques, une autre y voit la main d’Evans.
 
-La réponse était dans l’argile. En 1939, des tablettes dans l’écriture de Cnossos commencèrent à apparaître à Pylos, sur le continent, dans la fouille de Blegen. Que faisaient-elles là ?
+La réponse était dans l’argile. En 1939, des tablettes dans l’écriture de Cnossos commencèrent à apparaître à Pylos, sur le continent, dans la fouille de Blegen et du Grec Konstantinos Kourouniotis. Que faisaient-elles là ?
 
 L’Américaine Alice Kober montra que les mots changeaient de terminaison, comme dans une langue à déclinaisons. Elle mourut en 1950. Michael Ventris, un architecte, essaya des noms de lieux de Crète. Amnisos et Cnossos en sortirent. Le 1er juillet 1952, il l’annonça à la radio : c’était du grec, très ancien. L’année suivante, une tablette de Pylos le confirma. Elle portait le mot désignant des trépieds à côté de leur dessin.
 
@@ -104,6 +104,7 @@ Les tablettes ne contiennent pas de poèmes. Elles contiennent des listes : des 
 - La lettre de Wace en 1954 : [Antiquity](https://cambridge.org/core/services/aop-cambridge-core/content/view/B0205AC4BAF2AE8480991571F22D7479/S0003598X00021372a.pdf/editorial-notes.pdf)
 - Kalokairinos, Evans, Kober et la lecture du linéaire B : [Faculté de lettres classiques de Cambridge, PDF](https://www.classics.cam.ac.uk/system/files/documents/process.pdf)
 - Ventris, la rencontre avec Evans et l’idée de l’étrusque : [Faculté de lettres classiques de Cambridge](https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris)
+- Pylos, 1939, Blegen et Kourouniotis : [Karadimas, 2015, en anglais, PDF](https://www.aegeussociety.org/wp-content/uploads/2021/11/Karadimas-2015-Blegen.pdf)
 
 ## Liens internes
 

@@ -1,7 +1,7 @@
 ---
 slug: uhle-tello-andean-origins
 idioma: pt
-estado: "escrito em 28/12/2026, parte B1; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Uhle x Tello: de onde veio a civilização dos Andes"
 pergunta: "A civilização dos Andes nasceu ali ou veio de fora?"
@@ -63,7 +63,7 @@ Tello não reconhece nada daquilo nos livros. O templo é velho, e o estilo não
 ### Julio C. Tello
 **A civilização dos Andes nasceu aqui, entre a floresta e a serra, e Chavín é a mãe de todas.**
 
-Tello nasceu em Huarochirí, numa família de camponeses de língua quéchua, e chegou a Harvard. Em 1920, já de volta de Chavín, defendeu que ninguém precisou trazer a civilização aos Andes. O rio que passa pelo templo corre para o Amazonas, e nas pedras ele via a floresta. Dali, a cultura teria subido a serra e descido até a costa. Uhle chamou essa conclusão de falta de método.
+Tello nasceu em Huarochirí, numa família de camponeses de língua quéchua, e chegou a Harvard. Em 1920, já de volta de Chavín, defendeu que ninguém precisou trazer a civilização aos Andes. O rio que passa pelo templo corre para o Amazonas, e nas pedras ele via a floresta. Dali, a cultura teria subido a serra e descido até a costa. Uhle disse que faltava método a essa conclusão.
 
 ## O que decidiu
 
@@ -73,7 +73,7 @@ As datas fecharam a conta. A Unesco situa Chavín entre 1500 e 300 antes de Cris
 
 Uhle estava errado. A civilização dos Andes nasceu nos Andes.
 
-Só que Chavín não é a mãe de todas. Em Caral, num vale seco perto da costa, já havia pirâmides e praças entre 3000 e 1800 antes de Cristo. Ali se achou até um quipo, o cordão de nós que guardava contas. A raiz é daqui, como Tello dizia, e é mais funda do que ele pensava.
+Só que Chavín não é a mãe de todas. Em Caral, num vale seco perto da costa, já havia pirâmides e praças entre 3000 e 1800 antes de Cristo. Ali se achou até um quipo, o cordão de nós que guardava contas. A raiz é dali mesmo, como Tello dizia, e é mais funda do que ele pensava.
 
 ## O que sobrou da briga
 

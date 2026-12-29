@@ -1,7 +1,7 @@
 ---
 slug: wu-mesny-plague-masks
 idioma: pt
-estado: "escrito e relido por quem escreveu em 2026-12-28; falta segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Wu Lien-teh x Mesny: a peste vinha pelo ar?"
 pergunta: "A peste passa pela tosse, e a máscara protege?"
@@ -47,7 +47,7 @@ imagem-que-falta: "Retrato de Gérald Mesny com licença livre. NÃO usar fotos 
 
 *A prova decidiu · Harbin, nordeste da China · 1910 a 1911*
 
-Véspera de Natal de 1910. O doutor Wu Lien-teh, de 31 anos, desce do trem em Harbin, no frio do nordeste da China. O governo imperial o mandou às pressas. A cidade perde mais de cinquenta pessoas por dia, e o pior é em Fujiadian, o bairro chinês. A maioria se vai em poucos dias, tossindo.
+Véspera de Natal de 1910. O doutor Wu Lien-teh, de 31 anos, desce do trem em Harbin, no frio do nordeste da China. O governo imperial o mandou às pressas. A epidemia leva, em média, mais de cinquenta pessoas por dia, e o pior é em Fujiadian, o bairro chinês. A maioria se vai em poucos dias, tossindo.
 
 Três dias depois, Wu fica sabendo da morte da dona de uma hospedaria, uma japonesa casada com um chinês. Abrir um corpo era tabu e contra a lei. Ele faz o exame em segredo. No microscópio, aparece o bacilo da peste.
 
@@ -71,7 +71,7 @@ Em 5 de janeiro de 1911, Mesny foi ao hospital ver doentes. Não usou máscara. 
 
 A morte de um homem não é prova, e não é castigo. Ela assustou, e as pessoas começaram a ouvir Wu. A prova foi se juntando: o bacilo nos corpos, os ratos limpos, quem adoecia e onde.
 
-Wu isolou bairros, pôs suspeitos em 120 vagões de trem e distribuiu máscaras de gaze com algodão. Trens pararam. No inverno gelado, mais de 2 mil corpos esperavam enterro. Com licença do imperador, foram queimados a partir de 31 de janeiro. Em 1º de março veio o último caso.
+Wu isolou bairros, pôs suspeitos em 120 vagões de trem e distribuiu máscaras de gaze com algodão. Trens pararam. No inverno gelado, mais de 2 mil corpos esperavam enterro. Com autorização imperial, foram queimados a partir de 31 de janeiro. Em 1º de março veio o último caso.
 
 Mesny estava errado. A peste vinha pelo ar.
 
@@ -79,13 +79,13 @@ Mesny estava errado. A peste vinha pelo ar.
 
 Morreram cerca de 60 mil pessoas no nordeste da China. Só em Fujiadian foram uns 7 mil, entre um quarto e um terço do bairro.
 
-As medidas também custaram. Moradores protestaram contra a queima dos corpos. Uma cremação daquele tamanho nunca tinha sido feita na China, segundo o *Singapore Medical Journal*. Bairros inteiros ficaram fechados, no meio do inverno. Não achamos, nas fontes abertas, a palavra de um morador de Fujiadian.
+As medidas também custaram. Moradores protestaram contra a queima dos corpos. Queimar os mortos era visto ali como profanação, lembra o *Singapore Medical Journal*. Bairros inteiros ficaram fechados, no meio do inverno. Não achamos, nas fontes abertas, a palavra de um morador de Fujiadian.
 
 E a máscara, quanto ajudou? Não dá para separar do resto. Anos depois, o próprio Wu fez testes com ela, sem conseguir uma confirmação completa. O que parou a peste foi o conjunto. Em abril, médicos de 11 países foram a Shenyang estudar o que tinha acontecido, com Wu na presidência.
 
 ## O que se conta errado
 
-**Que Wu inventou a máscara sozinho.** Quando ele chegou, as equipes chinesas de Harbin já costuravam máscaras de gaze e algodão, porque faltavam as prontas. O médico Fang Qin apresentou o modelo na reunião de abril como trabalho de todos. Custava cerca de um centavo. A japonesa custava doze. Wu espalhou o uso, melhorou o corte e ficou com o nome.
+**Que Wu inventou a máscara sozinho.** Quando ele chegou, as equipes chinesas de Harbin já costuravam máscaras de gaze e algodão, porque faltavam as prontas. O médico Fang Qin apresentou o modelo na reunião de abril como trabalho de todos. Custava cerca de um centavo. A japonesa custava doze. Wu espalhou o uso, melhorou o corte, e a máscara ficou com o nome dele.
 
 ## Para ir mais longe
 

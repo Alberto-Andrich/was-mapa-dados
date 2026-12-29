@@ -1,7 +1,7 @@
 ---
 slug: margaria-messner-habeler-everest-without-oxygen
 idioma: fr
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Margaria contre Messner et Habeler : l’Everest sans oxygène"
 pergunta: "Peut-on atteindre le sommet de l’Everest sans oxygène ?"

@@ -1,12 +1,12 @@
 ---
 slug: vercoutter-diop-ancient-egypt-africa
 idioma: fr
-estado: "segurar até leitor africano; traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segurar até leitor africano; deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Vercoutter contre Diop : qui étaient les anciens Égyptiens ?"
 pergunta: "Les anciens Égyptiens étaient-ils noirs ?"
 titulo-seo: "Les anciens Égyptiens étaient-ils noirs ? Diop, 1974 | WAS"
-descricao-seo: "Au Caire, en 1974, Cheikh Anta Diop soutint que l’Égypte ancienne était un peuple noir. Jean Vercoutter parla de mélange. Ce que l’on sait, ce qui manque."
+descricao-seo: "Au Caire, en 1974, Cheikh Anta Diop soutint que les anciens Égyptiens étaient noirs. Jean Vercoutter parla de mélange. Ce que l’on sait, ce qui manque."
 chapeu: "Duel d’idées · Égypte"
 lado-a: "Jean Vercoutter (1911 à 2000), égyptologue français"
 frase-a: "Le peuple de la vallée du Nil a toujours été mêlé, et la race n’est pas la culture."
@@ -15,7 +15,7 @@ frase-b: "Les anciens Égyptiens étaient noirs, et leur langue et leur culture 
 fim: "Reste ouvert"
 lugar: "Le Caire, Égypte"
 anos: "1974"
-o-que-decidiu: "Rien encore, pas entièrement : il manque des données pour bien des époques et des régions de la vallée du Nil"
+o-que-decidiu: "Encore rien de complet : il manque des données pour bien des époques et des régions de la vallée du Nil"
 linha-do-tempo:
   - "1954 : Diop publie Nations nègres et culture, à Paris"
   - "1974 : du 28 janvier au 3 février, des spécialistes se réunissent au Caire à l’invitation de l’Unesco"
@@ -66,7 +66,7 @@ Diop arriva à Paris à 23 ans. Il étudia les mathématiques, la philosophie, l
 
 ## Ce qui a tranché
 
-Cette semaine-là, rien ne fut réglé sur la couleur de la peau. Selon le rapport, le désaccord est resté « profond ». On y lit aussi une chose rare dans un compte rendu : Diop et le Congolais Théophile Obenga s’étaient préparés avec un soin que les autres n’avaient pas égalé, et la discussion en fut déséquilibrée.
+Cette semaine-là, rien ne fut réglé sur la couleur de la peau. Selon le rapport, le désaccord est resté « profond », même s’il ne fut pas toujours dit clairement. On y lit aussi une chose rare dans un compte rendu : Diop et le Congolais Théophile Obenga s’étaient préparés avec un soin que les autres n’avaient pas égalé, et la discussion en fut déséquilibrée.
 
 Il y eut des avancées. La vieille thèse d’une Égypte blanche fut abandonnée, sans que personne le dise en toutes lettres. Sur la langue, beaucoup trouvèrent bonne la voie proposée par les deux hommes. Le Soudanais Abdelgadir Abdalla ne fut pas convaincu. L’Égyptien Abu Bakr rappela que son pays n’avait jamais vécu isolé.
 

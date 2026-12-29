@@ -808,5 +808,4151 @@
     }
    ]
   ]
+ },
+ "macleay-merian-bird-eating-spider": {
+  "v": {
+   "globo": [
+    -60,
+    5
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "Do Suriname de Merian a Cametá, onde Bates viu a cena, com as duas paradas de MacLeay.",
+   "en": "From Merian’s Suriname to Cametá, where Bates saw the scene, with MacLeay’s two stops.",
+   "es": "Del Surinam de Merian a Cametá, donde Bates vio la escena, con las dos paradas de MacLeay.",
+   "fr": "Du Suriname de Merian à Cametá, où Bates vit la scène, avec les deux étapes de MacLeay."
+  },
+  "pts": [
+   [
+    -2.2439,
+    -49.4958,
+    "cid",
+    {
+     "pt": "Cametá, Pará",
+     "en": "Cametá, Pará",
+     "es": "Cametá, Pará",
+     "fr": "Cametá, Pará"
+    },
+    {
+     "pt": "junho de 1849",
+     "en": "June 1849",
+     "es": "junio de 1849",
+     "fr": "juin 1849"
+    },
+    {
+     "pt": "Henry Bates vê uma caranguejeira com dois passarinhos numa teia, na fenda de um tronco. O ponto marca a cidade.",
+     "en": "Henry Bates sees a tarantula with two small birds in a web across a crack in a tree trunk. The point marks the town.",
+     "es": "Henry Bates ve una tarántula con dos pajaritos en una tela, en la grieta de un tronco. El punto marca la ciudad.",
+     "fr": "Henry Bates voit une mygale et deux petits oiseaux dans une toile, sur la fente d’un tronc. Le point marque la ville."
+    }
+   ],
+   [
+    5.852,
+    -55.204,
+    "cid",
+    {
+     "pt": "Suriname (aprox.)",
+     "en": "Suriname (approx.)",
+     "es": "Surinam (aprox.)",
+     "fr": "Suriname (approx.)"
+    },
+    {
+     "pt": "1699 a 1701",
+     "en": "1699 to 1701",
+     "es": "1699 a 1701",
+     "fr": "1699 à 1701"
+    },
+    {
+     "pt": "Merian estuda insetos com a filha Dorothea, com ajuda de indígenas e de pessoas escravizadas. O ponto marca Paramaribo, não o lugar da aranha.",
+     "en": "Merian studies insects with her daughter Dorothea, helped by Indigenous and enslaved people. The point marks Paramaribo, not where the spider was.",
+     "es": "Merian estudia insectos con su hija Dorothea, con ayuda de indígenas y de personas esclavizadas. El punto marca Paramaribo, no el lugar de la araña.",
+     "fr": "Merian étudie les insectes avec sa fille Dorothea, aidée par des Autochtones et des personnes réduites en esclavage. Le point marque Paramaribo, non le lieu de l’araignée."
+    }
+   ],
+   [
+    23.137,
+    -82.351,
+    "cid",
+    {
+     "pt": "Havana, Cuba",
+     "en": "Havana, Cuba",
+     "es": "La Habana, Cuba",
+     "fr": "La Havane, Cuba"
+    },
+    null,
+    {
+     "pt": "MacLeay foi diplomata aqui. Em Cuba, pôs um beija-flor machucado na toca de uma caranguejeira, e ela recuou. A fonte não diz em que lugar da ilha.",
+     "en": "MacLeay was a diplomat here. In Cuba he put an injured hummingbird into a tarantula’s burrow, and it backed away. The source does not say where on the island.",
+     "es": "MacLeay fue diplomático aquí. En Cuba puso un colibrí herido en la madriguera de una tarántula, y ella retrocedió. La fuente no dice en qué lugar de la isla.",
+     "fr": "MacLeay fut diplomate ici. À Cuba, il mit un colibri blessé dans le terrier d’une mygale, qui recula. La source ne dit pas où dans l’île."
+    }
+   ],
+   [
+    -33.868,
+    151.207,
+    "cid",
+    {
+     "pt": "Sydney, Austrália",
+     "en": "Sydney, Australia",
+     "es": "Sídney, Australia",
+     "fr": "Sydney, Australie"
+    },
+    {
+     "pt": "1840 e 1841",
+     "en": "1840 and 1841",
+     "es": "1840 y 1841",
+     "fr": "1840 et 1841"
+    },
+    {
+     "pt": "No jardim da família, em Elizabeth Bay, MacLeay viu outra aranha, de teia, com um filhote de pássaro. O ponto marca a cidade.",
+     "en": "In the family garden at Elizabeth Bay, MacLeay saw a different spider, a web builder, with a young bird. The point marks the city.",
+     "es": "En el jardín de la familia, en Elizabeth Bay, MacLeay vio otra araña, de tela, con una cría de pájaro. El punto marca la ciudad.",
+     "fr": "Dans le jardin familial, à Elizabeth Bay, MacLeay vit une autre araignée, une tisseuse, avec un oisillon. Le point marque la ville."
+    }
+   ]
+  ]
+ },
+ "hall-caton-thompson-great-zimbabwe": {
+  "v": {
+   "globo": [
+    29.5,
+    -23
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A cidade de pedra e o lugar onde o resultado da escavação foi contado.",
+   "en": "The stone city and the place where the result of the dig was announced.",
+   "es": "La ciudad de piedra y el lugar donde se contó el resultado de la excavación.",
+   "fr": "La cité de pierre et le lieu où le résultat de la fouille fut annoncé."
+  },
+  "pts": [
+   [
+    -20.27,
+    30.93,
+    "poi",
+    {
+     "pt": "Grande Zimbábue",
+     "en": "Great Zimbabwe",
+     "es": "Gran Zimbabue",
+     "fr": "Grand Zimbabwe"
+    },
+    {
+     "pt": "1902 a 1929",
+     "en": "1902 to 1929",
+     "es": "1902 a 1929",
+     "fr": "1902 à 1929"
+    },
+    {
+     "pt": "Hall jogou fora de um a quase quatro metros de terra. Em 1929, Caton-Thompson escavou camada por camada o que restava.",
+     "en": "Hall threw away between one and nearly four metres of soil. In 1929 Caton-Thompson excavated what was left, layer by layer.",
+     "es": "Hall tiró entre uno y casi cuatro metros de tierra. En 1929, Caton-Thompson excavó capa por capa lo que quedaba.",
+     "fr": "Hall jeta entre un et presque quatre mètres de terre. En 1929, Caton-Thompson fouilla couche après couche ce qui restait."
+    }
+   ],
+   [
+    -26.2,
+    28.05,
+    "cid",
+    {
+     "pt": "Joanesburgo",
+     "en": "Johannesburg",
+     "es": "Johannesburgo",
+     "fr": "Johannesburg"
+    },
+    {
+     "pt": "agosto de 1929",
+     "en": "August 1929",
+     "es": "agosto de 1929",
+     "fr": "août 1929"
+    },
+    {
+     "pt": "Caton-Thompson conta que a cidade é africana e medieval. Raymond Dart protesta e sai da sala.",
+     "en": "Caton-Thompson announces that the city is African and medieval. Raymond Dart protests and leaves the room.",
+     "es": "Caton-Thompson cuenta que la ciudad es africana y medieval. Raymond Dart protesta y sale de la sala.",
+     "fr": "Caton-Thompson annonce que la ville est africaine et médiévale. Raymond Dart proteste et quitte la salle."
+    }
+   ]
+  ]
+ },
+ "sharp-finney-piailug-hokulea": {
+  "v": {
+   "globo": [
+    -165,
+    3
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A viagem da Hōkūleʻa em 1976, de Maui a Papeete. A rota é simplificada.",
+   "en": "Hōkūleʻa’s 1976 voyage from Maui to Papeete. The route is simplified.",
+   "es": "El viaje de la Hōkūleʻa en 1976, de Maui a Papeete. La ruta es simplificada.",
+   "fr": "Le voyage de Hōkūleʻa en 1976, de Maui à Papeete. L’itinéraire est simplifié."
+  },
+  "pts": [
+   [
+    21.01,
+    -156.64,
+    "poi",
+    {
+     "pt": "Honolua Bay, Maui",
+     "en": "Honolua Bay, Maui",
+     "es": "Honolua Bay, Maui",
+     "fr": "Honolua Bay, Maui"
+    },
+    {
+     "pt": "1º de maio de 1976",
+     "en": "1 May 1976",
+     "es": "1 de mayo de 1976",
+     "fr": "1er mai 1976"
+    },
+    {
+     "pt": "A canoa parte guiada por Mau Piailug, sem instrumentos.",
+     "en": "The canoe leaves, guided by Mau Piailug without instruments.",
+     "es": "La canoa parte guiada por Mau Piailug, sin instrumentos.",
+     "fr": "La pirogue part, guidée par Mau Piailug sans instruments."
+    }
+   ],
+   [
+    -14.88,
+    -148.7,
+    "poi",
+    {
+     "pt": "Mataiva",
+     "en": "Mataiva",
+     "es": "Mataiva",
+     "fr": "Mataiva"
+    },
+    {
+     "pt": "1º de junho de 1976",
+     "en": "1 June 1976",
+     "es": "1 de junio de 1976",
+     "fr": "1er juin 1976"
+    },
+    {
+     "pt": "A primeira terra. As andorinhas-do-mar brancas avisaram antes que ela aparecesse.",
+     "en": "The first land. White terns gave notice before it came into view.",
+     "es": "La primera tierra. Los charranes blancos avisaron antes de que apareciera.",
+     "fr": "La première terre. Les sternes blanches l’annoncèrent avant qu’on la voie."
+    }
+   ],
+   [
+    -17.53,
+    -149.57,
+    "cid",
+    {
+     "pt": "Papeete, Taiti",
+     "en": "Papeete, Tahiti",
+     "es": "Papeete, Tahití",
+     "fr": "Papeete, Tahiti"
+    },
+    {
+     "pt": "4 de junho de 1976",
+     "en": "4 June 1976",
+     "es": "4 de junio de 1976",
+     "fr": "4 juin 1976"
+    },
+    {
+     "pt": "Chegada, 34 dias depois da partida, diante de mais de 17 mil pessoas.",
+     "en": "Arrival, 34 days after leaving, before more than 17,000 people.",
+     "es": "Llegada, 34 días después de partir, ante más de 17.000 personas.",
+     "fr": "Arrivée, 34 jours après le départ, devant plus de 17 000 personnes."
+    }
+   ],
+   [
+    7.36,
+    147.04,
+    "poi",
+    {
+     "pt": "Satawal, Micronésia",
+     "en": "Satawal, Micronesia",
+     "es": "Satawal, Micronesia",
+     "fr": "Satawal, Micronésie"
+    },
+    null,
+    {
+     "pt": "A ilha de Mau Piailug, onde a navegação à moda antiga continuava viva.",
+     "en": "Mau Piailug’s island, where the old way of navigating was still alive.",
+     "es": "La isla de Mau Piailug, donde la navegación a la antigua seguía viva.",
+     "fr": "L’île de Mau Piailug, où la navigation à l’ancienne vivait encore."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -156.64,
+      21.01
+     ],
+     [
+      -148.7,
+      -14.88
+     ],
+     [
+      -149.57,
+      -17.53
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A viagem de 1976 (simplificada)",
+     "en": "The 1976 voyage (simplified)",
+     "es": "El viaje de 1976 (simplificado)",
+     "fr": "Le voyage de 1976 (simplifié)"
+    },
+    {
+     "pt": "34 dias de Maui a Papeete, com um dia e meio de parada em Mataiva.",
+     "en": "34 days from Maui to Papeete, with a day and a half at Mataiva.",
+     "es": "34 días de Maui a Papeete, con día y medio de parada en Mataiva.",
+     "fr": "34 jours de Maui à Papeete, avec un jour et demi d’escale à Mataiva."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "peixoto-chagas-lassance": {
+  "v": {
+   "globo": [
+    -44.6,
+    -20.2
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Lassance, onde a doença foi descoberta, o Rio, onde a discutiram, e Bambuí, onde a contaram.",
+   "en": "Lassance, where the disease was discovered, Rio, where it was argued over, and Bambuí, where it was counted.",
+   "es": "Lassance, donde se descubrió la enfermedad, Río, donde la discutieron, y Bambuí, donde la contaron.",
+   "fr": "Lassance, où la maladie fut découverte, Rio, où l’on en débattit, et Bambuí, où on la compta."
+  },
+  "pts": [
+   [
+    -17.89,
+    -44.57,
+    "cid",
+    {
+     "pt": "Lassance",
+     "en": "Lassance",
+     "es": "Lassance",
+     "fr": "Lassance"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Carlos Chagas encontra o parasita no sangue de uma criança com febre. Em 1923, a Academia não aceitou o convite para voltar.",
+     "en": "Carlos Chagas finds the parasite in the blood of a child with a fever. In 1923 the Academy did not take up the invitation to return.",
+     "es": "Carlos Chagas encuentra el parásito en la sangre de una niña con fiebre. En 1923, la Academia no aceptó la invitación a volver.",
+     "fr": "Carlos Chagas trouve le parasite dans le sang d’une enfant fiévreuse. En 1923, l’Académie n’accepta pas l’invitation à y retourner."
+    }
+   ],
+   [
+    -22.91,
+    -43.2,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1922 e 1923",
+     "en": "1922 and 1923",
+     "es": "1922 y 1923",
+     "fr": "1922 et 1923"
+    },
+    {
+     "pt": "Na Academia Nacional de Medicina, Peixoto ironiza a descoberta, e a comissão deixa em aberto o número de doentes.",
+     "en": "At the National Academy of Medicine, Peixoto mocks the discovery, and the commission leaves the number of patients open.",
+     "es": "En la Academia Nacional de Medicina, Peixoto ironiza sobre el hallazgo, y la comisión deja abierto el número de enfermos.",
+     "fr": "À l’Académie nationale de médecine, Peixoto ironise sur la découverte, et la commission laisse ouvert le nombre de malades."
+    }
+   ],
+   [
+    -20.01,
+    -45.98,
+    "cid",
+    {
+     "pt": "Bambuí",
+     "en": "Bambuí",
+     "es": "Bambuí",
+     "fr": "Bambuí"
+    },
+    {
+     "pt": "1943 a 1950",
+     "en": "1943 to 1950",
+     "es": "1943 a 1950",
+     "fr": "1943 à 1950"
+    },
+    {
+     "pt": "Emmanuel Dias abre um posto. De 1.290 pessoas examinadas, seis em cada dez dão positivo.",
+     "en": "Emmanuel Dias opens a post. Of 1,290 people tested, six in ten are positive.",
+     "es": "Emmanuel Dias abre un puesto. De 1.290 personas examinadas, seis de cada diez dan positivo.",
+     "fr": "Emmanuel Dias ouvre un poste. Sur 1 290 personnes examinées, six sur dix sont positives."
+    }
+   ]
+  ]
+ },
+ "heezen-cousteau-tharp-atlantic-rift": {
+  "v": {
+   "globo": [
+    -50,
+    37
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A mesa de Marie Tharp, perto de Nova York, e o vale que ela viu no papel.",
+   "en": "Marie Tharp’s table, near New York, and the valley she saw on paper.",
+   "es": "La mesa de Marie Tharp, cerca de Nueva York, y el valle que vio en el papel.",
+   "fr": "La table de Marie Tharp, près de New York, et la vallée qu’elle vit sur le papier."
+  },
+  "pts": [
+   [
+    37.0,
+    -32.0,
+    "poi",
+    {
+     "pt": "O vale no meio do Atlântico (aprox.)",
+     "en": "The valley in the middle of the Atlantic (approx.)",
+     "es": "El valle en medio del Atlántico (aprox.)",
+     "fr": "La vallée au milieu de l’Atlantique (approx.)"
+    },
+    {
+     "pt": "1952 e 1959",
+     "en": "1952 and 1959",
+     "es": "1952 y 1959",
+     "fr": "1952 et 1959"
+    },
+    {
+     "pt": "Tharp viu o vale em seis travessias. Cousteau o filmou. Ele corre por milhares de quilômetros: o ponto marca só um trecho.",
+     "en": "Tharp saw the valley on six crossings. Cousteau filmed it. It runs for thousands of kilometres: the point marks only one stretch.",
+     "es": "Tharp vio el valle en seis travesías. Cousteau lo filmó. Recorre miles de kilómetros: el punto marca solo un tramo.",
+     "fr": "Tharp vit la vallée sur six traversées. Cousteau la filma. Elle court sur des milliers de kilomètres : le point n’en marque qu’un tronçon."
+    }
+   ],
+   [
+    40.7128,
+    -74.0061,
+    "cid",
+    {
+     "pt": "Nova York",
+     "en": "New York",
+     "es": "Nueva York",
+     "fr": "New York"
+    },
+    {
+     "pt": "1952 a 1959",
+     "en": "1952 to 1959",
+     "es": "1952 a 1959",
+     "fr": "1952 à 1959"
+    },
+    {
+     "pt": "Tharp trabalhava no Observatório Lamont, perto da cidade. Em 1959, Cousteau mostrou aqui o filme do vale.",
+     "en": "Tharp worked at the Lamont Observatory, near the city. In 1959 Cousteau showed his film of the valley here.",
+     "es": "Tharp trabajaba en el Observatorio Lamont, cerca de la ciudad. En 1959, Cousteau mostró aquí la película del valle.",
+     "fr": "Tharp travaillait à l’Observatoire Lamont, près de la ville. En 1959, Cousteau y montra le film de la vallée."
+    }
+   ]
+  ]
+ },
+ "ihering-horta-barbosa-kaingang": {
+  "v": {
+   "globo": [
+    -49,
+    -22
+   ],
+   "gz": 1.35
+  },
+  "cap": {
+   "pt": "A ferrovia Noroeste saiu de Bauru para o oeste, por dentro da terra dos Kaingang.",
+   "en": "The Noroeste railway ran west from Bauru, straight through Kaingang land.",
+   "es": "El ferrocarril Noroeste salió de Bauru hacia el oeste, por dentro de la tierra de los kaingang.",
+   "fr": "Le chemin de fer Noroeste partit de Bauru vers l’ouest, en pleine terre kaingang."
+  },
+  "pts": [
+   [
+    -22.315,
+    -49.061,
+    "cid",
+    {
+     "pt": "Bauru",
+     "en": "Bauru",
+     "es": "Bauru",
+     "fr": "Bauru"
+    },
+    {
+     "pt": "1905 a 1916",
+     "en": "1905 to 1916",
+     "es": "1905 a 1916",
+     "fr": "1905 à 1916"
+    },
+    {
+     "pt": "Daqui partiu a ferrovia, em novembro de 1905. As aldeias kaingang ficavam a oeste. O ponto marca a cidade, não uma aldeia nem o lugar do contato de 1912.",
+     "en": "The railway set out from here in November 1905. The Kaingang villages lay to the west. The point marks the town, not a village or the place of the 1912 contact.",
+     "es": "De aquí partió el ferrocarril, en noviembre de 1905. Las aldeas kaingang quedaban al oeste. El punto marca la ciudad, no una aldea ni el lugar del contacto de 1912.",
+     "fr": "Le chemin de fer partit d’ici en novembre 1905. Les villages kaingang se trouvaient à l’ouest. Le point marque la ville, pas un village ni le lieu du contact de 1912."
+    }
+   ]
+  ]
+ },
+ "sepulveda-las-casas-valladolid": {
+  "v": {
+   "globo": [
+    -45,
+    28
+   ],
+   "gz": 0.6
+  },
+  "cap": {
+   "pt": "A junta foi em Valladolid. O assunto dela estava do outro lado do Atlântico.",
+   "en": "The panel met in Valladolid. Its subject lay across the Atlantic.",
+   "es": "La junta fue en Valladolid. Su asunto estaba al otro lado del Atlántico.",
+   "fr": "L’assemblée se tint à Valladolid. Son sujet était de l’autre côté de l’Atlantique."
+  },
+  "pts": [
+   [
+    41.6523,
+    -4.7245,
+    "cid",
+    {
+     "pt": "Valladolid, Espanha",
+     "en": "Valladolid, Spain",
+     "es": "Valladolid, España",
+     "fr": "Valladolid, Espagne"
+    },
+    {
+     "pt": "1550 e 1551",
+     "en": "1550 and 1551",
+     "es": "1550 y 1551",
+     "fr": "1550 et 1551"
+    },
+    {
+     "pt": "No Colégio de San Gregorio, Sepúlveda falou três horas e Las Casas leu por cinco dias. O ponto marca a cidade.",
+     "en": "In the College of San Gregorio, Sepúlveda spoke for three hours and Las Casas read for five days. The point marks the city.",
+     "es": "En el Colegio de San Gregorio, Sepúlveda habló tres horas y Las Casas leyó durante cinco días. El punto marca la ciudad.",
+     "fr": "Au collège de San Gregorio, Sepúlveda parla trois heures et Las Casas lut pendant cinq jours. Le point marque la ville."
+    }
+   ]
+  ]
+ },
+ "gobineau-firmin-equality-of-races": {
+  "v": {
+   "globo": [
+    -35,
+    18
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Do Haiti de Firmin ao Rio de Gobineau, e a Paris, onde os livros saíram.",
+   "en": "From Firmin’s Haiti to Gobineau’s Rio, and to Paris, where the books came out.",
+   "es": "Del Haití de Firmin al Río de Gobineau, y a París, donde salieron los libros.",
+   "fr": "De l’Haïti de Firmin au Rio de Gobineau, et à Paris, où parurent les livres."
+  },
+  "pts": [
+   [
+    48.86,
+    2.35,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1853 a 1885",
+     "en": "1853 to 1885",
+     "es": "1853 a 1885",
+     "fr": "1853 à 1885"
+    },
+    {
+     "pt": "Aqui saíram o Ensaio de Gobineau e o livro de Firmin. Em 17 de julho de 1884, a Sociedade de Antropologia elegeu Firmin.",
+     "en": "Gobineau’s Essay and Firmin’s book were both published here. On 17 July 1884 the Anthropology Society elected Firmin.",
+     "es": "Aquí salieron el Ensayo de Gobineau y el libro de Firmin. El 17 de julio de 1884, la Sociedad de Antropología eligió a Firmin.",
+     "fr": "L’Essai de Gobineau et le livre de Firmin parurent ici. Le 17 juillet 1884, la Société d’anthropologie élut Firmin."
+    }
+   ],
+   [
+    -22.9,
+    -43.17,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1869 e 1870",
+     "en": "1869 and 1870",
+     "es": "1869 y 1870",
+     "fr": "1869 et 1870"
+    },
+    {
+     "pt": "Gobineau passou 14 meses aqui, como ministro da França. Em 1874, previu o fim dos brasileiros.",
+     "en": "Gobineau spent 14 months here as France’s minister. In 1874 he predicted the end of the Brazilians.",
+     "es": "Gobineau pasó aquí 14 meses, como ministro de Francia. En 1874 predijo el fin de los brasileños.",
+     "fr": "Gobineau passa ici 14 mois comme ministre de France. En 1874, il prédit la fin des Brésiliens."
+    }
+   ],
+   [
+    19.7578,
+    -72.2042,
+    "cid",
+    {
+     "pt": "Cabo Haitiano",
+     "en": "Cap-Haïtien",
+     "es": "Cabo Haitiano",
+     "fr": "Cap-Haïtien"
+    },
+    {
+     "pt": "1850",
+     "en": "1850",
+     "es": "1850",
+     "fr": "1850"
+    },
+    {
+     "pt": "Onde Firmin nasceu e foi inspetor de escolas.",
+     "en": "Where Firmin was born and worked as a school inspector.",
+     "es": "Donde Firmin nació y fue inspector de escuelas.",
+     "fr": "Où Firmin naquit et fut inspecteur des écoles."
+    }
+   ]
+  ]
+ },
+ "margaria-messner-habeler-everest-without-oxygen": {
+  "v": {
+   "globo": [
+    86.9,
+    27.99
+   ],
+   "gz": 4.0,
+   "mz": 11
+  },
+  "cap": {
+   "pt": "O Everest e o acampamento-base do lado nepalês. As posições são aproximadas.",
+   "en": "Everest and the base camp on the Nepalese side. The positions are approximate.",
+   "es": "El Everest y el campo base del lado nepalí. Las posiciones son aproximadas.",
+   "fr": "L’Everest et le camp de base côté népalais. Les positions sont approximatives."
+  },
+  "pts": [
+   [
+    27.988,
+    86.925,
+    "poi",
+    {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    {
+     "pt": "1978 e 1981",
+     "en": "1978 and 1981",
+     "es": "1978 y 1981",
+     "fr": "1978 et 1981"
+    },
+    {
+     "pt": "Em 8 de maio de 1978, Messner e Habeler chegaram aqui sem usar oxigênio de garrafa. Em 1981, Chris Pizzo mediu a pressão do ar: 253 milímetros de mercúrio.",
+     "en": "On 8 May 1978 Messner and Habeler got here without using bottled oxygen. In 1981 Chris Pizzo measured the air pressure: 253 millimetres of mercury.",
+     "es": "El 8 de mayo de 1978, Messner y Habeler llegaron aquí sin usar oxígeno embotellado. En 1981, Chris Pizzo midió la presión del aire: 253 milímetros de mercurio.",
+     "fr": "Le 8 mai 1978, Messner et Habeler arrivèrent ici sans utiliser d’oxygène en bouteille. En 1981, Chris Pizzo mesura la pression de l’air : 253 millimètres de mercure."
+    }
+   ],
+   [
+    28.0,
+    86.85,
+    "poi",
+    {
+     "pt": "Acampamento-base (aprox.)",
+     "en": "Base camp (approx.)",
+     "es": "Campo base (aprox.)",
+     "fr": "Camp de base (approx.)"
+    },
+    {
+     "pt": "março de 1978",
+     "en": "March 1978",
+     "es": "marzo de 1978",
+     "fr": "mars 1978"
+    },
+    {
+     "pt": "Daqui a expedição austríaca levou oito dias e usou 70 escadas para passar o gelo do Khumbu.",
+     "en": "From here the Austrian expedition took eight days and 70 ladders to get through the Khumbu ice.",
+     "es": "Desde aquí la expedición austriaca tardó ocho días y usó 70 escaleras para pasar el hielo del Khumbu.",
+     "fr": "D’ici, l’expédition autrichienne mit huit jours et 70 échelles pour franchir la glace du Khumbu."
+    }
+   ]
+  ]
+ },
+ "cuvier-lamarck-ibis-mummies": {
+  "v": {
+   "globo": [
+    16,
+    40
+   ],
+   "gz": 0.9
+  },
+  "cap": {
+   "pt": "Do Egito a Paris: o caminho das múmias de animais. A linha é simplificada.",
+   "en": "From Egypt to Paris: the journey of the animal mummies. The line is simplified.",
+   "es": "De Egipto a París: el camino de las momias de animales. La línea es simplificada.",
+   "fr": "De l’Égypte à Paris : le trajet des momies d’animaux. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    48.86,
+    2.35,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1802",
+     "en": "1802",
+     "es": "1802",
+     "fr": "1802"
+    },
+    {
+     "pt": "No Museu de História Natural, Lacépède, Cuvier e Lamarck apresentaram o relatório sobre os animais mumificados.",
+     "en": "At the Natural History Museum, Lacépède, Cuvier and Lamarck presented the report on the mummified animals.",
+     "es": "En el Museo de Historia Natural, Lacépède, Cuvier y Lamarck presentaron el informe sobre los animales momificados.",
+     "fr": "Au Muséum d’histoire naturelle, Lacépède, Cuvier et Lamarck présentèrent le rapport sur les animaux momifiés."
+    }
+   ],
+   [
+    30.04,
+    31.24,
+    "cid",
+    {
+     "pt": "Cairo",
+     "en": "Cairo",
+     "es": "El Cairo",
+     "fr": "Le Caire"
+    },
+    {
+     "pt": "1798 a 1801",
+     "en": "1798 to 1801",
+     "es": "1798 a 1801",
+     "fr": "1798 à 1801"
+    },
+    {
+     "pt": "Os estudiosos de Napoleão trabalharam no Egito nesses anos. O ponto marca a capital: não sabemos de que sepultura saíram as íbis de Cuvier.",
+     "en": "Napoleon’s scholars worked in Egypt in these years. The point marks the capital: we do not know which tomb Cuvier’s ibises came from.",
+     "es": "Los estudiosos de Napoleón trabajaron en Egipto en esos años. El punto marca la capital: no sabemos de qué sepultura salieron los ibis de Cuvier.",
+     "fr": "Les savants de Napoléon travaillèrent en Égypte ces années-là. Le point marque la capitale : nous ignorons de quelle sépulture venaient les ibis de Cuvier."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      31.24,
+      30.04
+     ],
+     [
+      2.35,
+      48.86
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "Do Egito a Paris (simplificada)",
+     "en": "From Egypt to Paris (simplified)",
+     "es": "De Egipto a París (simplificada)",
+     "fr": "De l’Égypte à Paris (simplifiée)"
+    },
+    {
+     "pt": "Geoffroy Saint-Hilaire levou as múmias para Paris.",
+     "en": "Geoffroy Saint-Hilaire took the mummies to Paris.",
+     "es": "Geoffroy Saint-Hilaire llevó las momias a París.",
+     "fr": "Geoffroy Saint-Hilaire rapporta les momies à Paris."
+    },
+    [
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "meggers-roosevelt-marajo": {
+  "v": {
+   "globo": [
+    -50,
+    -3
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A ilha de Marajó, na foz do Amazonas, e Belém, de onde partiam as lanchas.",
+   "en": "Marajó Island, at the mouth of the Amazon, and Belém, where the launches left from.",
+   "es": "La isla de Marajó, en la desembocadura del Amazonas, y Belém, de donde salían las lanchas.",
+   "fr": "L’île de Marajó, à l’embouchure de l’Amazone, et Belém, d’où partaient les bateaux."
+  },
+  "pts": [
+   [
+    -0.6,
+    -49.9,
+    "poi",
+    {
+     "pt": "Ilha de Marajó (aprox.)",
+     "en": "Marajó Island (approx.)",
+     "es": "Isla de Marajó (aprox.)",
+     "fr": "Île de Marajó (approx.)"
+    },
+    {
+     "pt": "1948 a 1988",
+     "en": "1948 to 1988",
+     "es": "1948 a 1988",
+     "fr": "1948 à 1988"
+    },
+    {
+     "pt": "Meggers e Evans escavaram os tesos em 1948 e 1949. Roosevelt voltou a eles de 1983 a 1988. O ponto marca a ilha, não um teso.",
+     "en": "Meggers and Evans dug the mounds in 1948 and 1949. Roosevelt went back to them from 1983 to 1988. The point marks the island, not one mound.",
+     "es": "Meggers y Evans excavaron los tesos en 1948 y 1949. Roosevelt volvió a ellos de 1983 a 1988. El punto marca la isla, no un teso.",
+     "fr": "Meggers et Evans fouillèrent les tesos en 1948 et 1949. Roosevelt y retourna de 1983 à 1988. Le point marque l’île, pas un teso."
+    }
+   ],
+   [
+    -1.4558,
+    -48.4902,
+    "cid",
+    {
+     "pt": "Belém",
+     "en": "Belém",
+     "es": "Belém",
+     "fr": "Belém"
+    },
+    {
+     "pt": "Museu Goeldi",
+     "en": "Goeldi Museum",
+     "es": "Museo Goeldi",
+     "fr": "Musée Goeldi"
+    },
+    {
+     "pt": "Peter Paul Hilbert, do Museu Goeldi, embarcou aqui em 6 de maio de 1949 para o Marajó.",
+     "en": "Peter Paul Hilbert, of the Goeldi Museum, boarded here for Marajó on 6 May 1949.",
+     "es": "Peter Paul Hilbert, del Museo Goeldi, embarcó aquí hacia Marajó el 6 de mayo de 1949.",
+     "fr": "Peter Paul Hilbert, du musée Goeldi, embarqua ici pour Marajó le 6 mai 1949."
+    }
+   ]
+  ]
+ },
+ "petermann-osborn-open-polar-sea": {
+  "v": {
+   "globo": [
+    40,
+    72
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A deriva do Fram, de 1893 a 1896, e os lugares do Jeannette. Traçado simplificado.",
+   "en": "The drift of the Fram, 1893 to 1896, and the places of the Jeannette. Simplified line.",
+   "es": "La deriva del Fram, de 1893 a 1896, y los lugares del Jeannette. Trazado simplificado.",
+   "fr": "La dérive du Fram, de 1893 à 1896, et les lieux de la Jeannette. Tracé simplifié."
+  },
+  "pts": [
+   [
+    78.8,
+    133.6,
+    "poi",
+    {
+     "pt": "O Fram entra no gelo",
+     "en": "The Fram enters the ice",
+     "es": "El Fram entra en el hielo",
+     "fr": "Le Fram entre dans la glace"
+    },
+    {
+     "pt": "setembro de 1893",
+     "en": "September 1893",
+     "es": "septiembre de 1893",
+     "fr": "septembre 1893"
+    },
+    {
+     "pt": "Nansen deixou o navio prender-se de propósito, para o gelo o levar.",
+     "en": "Nansen let the ship freeze in on purpose, so that the ice would carry it.",
+     "es": "Nansen dejó que el barco quedara atrapado a propósito, para que el hielo lo llevara.",
+     "fr": "Nansen laissa exprès la glace prendre le navire, pour qu’elle l’emporte."
+    }
+   ],
+   [
+    81.5,
+    12.3,
+    "poi",
+    {
+     "pt": "O Fram sai do gelo",
+     "en": "The Fram breaks free",
+     "es": "El Fram sale del hielo",
+     "fr": "Le Fram sort de la glace"
+    },
+    {
+     "pt": "agosto de 1896",
+     "en": "August 1896",
+     "es": "agosto de 1896",
+     "fr": "août 1896"
+    },
+    {
+     "pt": "Depois de quase três anos de deriva, o navio voltou à água aberta, ao norte de Svalbard.",
+     "en": "After almost three years adrift, the ship reached open water north of Svalbard.",
+     "es": "Tras casi tres años de deriva, el barco volvió a aguas abiertas, al norte de Svalbard.",
+     "fr": "Après près de trois ans de dérive, le navire retrouva l’eau libre au nord du Svalbard."
+    }
+   ],
+   [
+    77.25,
+    155.0,
+    "poi",
+    {
+     "pt": "Naufrágio do Jeannette (aprox.)",
+     "en": "Wreck of the Jeannette (approx.)",
+     "es": "Naufragio del Jeannette (aprox.)",
+     "fr": "Naufrage de la Jeannette (approx.)"
+    },
+    {
+     "pt": "13 de junho de 1881",
+     "en": "13 June 1881",
+     "es": "13 de junio de 1881",
+     "fr": "13 juin 1881"
+    },
+    {
+     "pt": "O gelo esmagou o navio que ia testar a ideia de Petermann. Dos 33 homens, 20 morreram.",
+     "en": "The ice crushed the ship sent to test Petermann’s idea. Of the 33 men, 20 died.",
+     "es": "El hielo aplastó el barco que iba a probar la idea de Petermann. De los 33 hombres, 20 murieron.",
+     "fr": "La glace écrasa le navire parti vérifier l’idée de Petermann. Sur les 33 hommes, 20 moururent."
+    }
+   ],
+   [
+    60.72,
+    -46.03,
+    "cid",
+    {
+     "pt": "Qaqortoq, antiga Julianehåb",
+     "en": "Qaqortoq, formerly Julianehåb",
+     "es": "Qaqortoq, antes Julianehåb",
+     "fr": "Qaqortoq, autrefois Julianehåb"
+    },
+    {
+     "pt": "1884",
+     "en": "1884",
+     "es": "1884",
+     "fr": "1884"
+    },
+    {
+     "pt": "Perto daqui, moradores inuit acharam no gelo objetos do Jeannette.",
+     "en": "Near here, Inuit residents found objects from the Jeannette in the ice.",
+     "es": "Cerca de aquí, habitantes inuit hallaron en el hielo objetos del Jeannette.",
+     "fr": "Près d’ici, des habitants inuit trouvèrent dans la glace des objets de la Jeannette."
+    }
+   ],
+   [
+    51.5074,
+    -0.1278,
+    "cid",
+    {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    {
+     "pt": "1865",
+     "en": "1865",
+     "es": "1865",
+     "fr": "1865"
+    },
+    {
+     "pt": "Na Sociedade Geográfica, Osborn e Petermann disputaram o caminho para o polo.",
+     "en": "At the Geographical Society, Osborn and Petermann argued over the route to the Pole.",
+     "es": "En la Sociedad Geográfica, Osborn y Petermann disputaron el camino al polo.",
+     "fr": "À la Société de géographie, Osborn et Petermann débattirent de la route du pôle."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      133.6,
+      78.8
+     ],
+     [
+      134.59,
+      79.22
+     ],
+     [
+      135.54,
+      79.88
+     ],
+     [
+      135.63,
+      80.56
+     ],
+     [
+      134.2,
+      81.2
+     ],
+     [
+      131.28,
+      81.73
+     ],
+     [
+      122.36,
+      82.83
+     ],
+     [
+      116.45,
+      83.44
+     ],
+     [
+      101.32,
+      84.84
+     ],
+     [
+      94.99,
+      85.27
+     ],
+     [
+      87.02,
+      85.53
+     ],
+     [
+      78.07,
+      85.59
+     ],
+     [
+      69.15,
+      85.51
+     ],
+     [
+      62.09,
+      85.36
+     ],
+     [
+      54.18,
+      85.12
+     ],
+     [
+      41.29,
+      84.58
+     ],
+     [
+      31.13,
+      84.0
+     ],
+     [
+      25.94,
+      83.59
+     ],
+     [
+      21.5,
+      83.12
+     ],
+     [
+      18.3,
+      82.69
+     ],
+     [
+      13.85,
+      81.92
+     ],
+     [
+      12.3,
+      81.5
+     ]
+    ],
+    "#3d9be0",
+    "line",
+    {
+     "pt": "A deriva do Fram",
+     "en": "The drift of the Fram",
+     "es": "La deriva del Fram",
+     "fr": "La dérive du Fram"
+    },
+    {
+     "pt": "De setembro de 1893 a agosto de 1896. A linha é simplificada.",
+     "en": "From September 1893 to August 1896. The line is simplified.",
+     "es": "De septiembre de 1893 a agosto de 1896. La línea es simplificada.",
+     "fr": "De septembre 1893 à août 1896. La ligne est simplifiée."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "dalrymple-cook-southern-continent": {
+  "v": {
+   "globo": [
+    -140,
+    -55
+   ],
+   "gz": 0.35
+  },
+  "cap": {
+   "pt": "Onde Cook procurou o continente do sul, e onde o gelo o parou.",
+   "en": "Where Cook looked for the southern continent, and where the ice stopped him.",
+   "es": "Donde Cook buscó el continente del sur, y donde el hielo lo detuvo.",
+   "fr": "Là où Cook chercha le continent austral, et là où la glace l’arrêta."
+  },
+  "pts": [
+   [
+    -71.17,
+    -106.9,
+    "poi",
+    {
+     "pt": "71°10′ sul",
+     "en": "71°10′ south",
+     "es": "71°10′ sur",
+     "fr": "71°10′ sud"
+    },
+    {
+     "pt": "30 de janeiro de 1774",
+     "en": "30 January 1774",
+     "es": "30 de enero de 1774",
+     "fr": "30 janvier 1774"
+    },
+    {
+     "pt": "O ponto mais ao sul de Cook. Ele contou 97 montanhas de gelo e deu meia-volta.",
+     "en": "Cook’s farthest south. He counted 97 ice mountains and turned back.",
+     "es": "El punto más al sur de Cook. Contó 97 montañas de hielo y dio la vuelta.",
+     "fr": "Le point le plus au sud atteint par Cook. Il compta 97 montagnes de glace et fit demi-tour."
+    }
+   ],
+   [
+    -41.0,
+    174.0,
+    "poi",
+    {
+     "pt": "Nova Zelândia",
+     "en": "New Zealand",
+     "es": "Nueva Zelanda",
+     "fr": "Nouvelle-Zélande"
+    },
+    {
+     "pt": "1769 e 1770",
+     "en": "1769 and 1770",
+     "es": "1769 y 1770",
+     "fr": "1769 et 1770"
+    },
+    {
+     "pt": "Dalrymple achava que podia ser a beira do continente. Cook deu a volta inteira: eram ilhas.",
+     "en": "Dalrymple thought it might be the edge of the continent. Cook sailed right around it: it was islands.",
+     "es": "Dalrymple creía que podía ser el borde del continente. Cook dio la vuelta entera: eran islas.",
+     "fr": "Dalrymple y voyait peut-être le bord du continent. Cook en fit tout le tour : c’étaient des îles."
+    }
+   ],
+   [
+    51.5074,
+    -0.1278,
+    "cid",
+    {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    {
+     "pt": "1768",
+     "en": "1768",
+     "es": "1768",
+     "fr": "1768"
+    },
+    {
+     "pt": "Aqui o Almirantado negou o comando a Dalrymple e o deu a Cook.",
+     "en": "Here the Admiralty refused Dalrymple the command and gave it to Cook.",
+     "es": "Aquí el Almirantazgo le negó el mando a Dalrymple y se lo dio a Cook.",
+     "fr": "Ici, l’Amirauté refusa le commandement à Dalrymple et le donna à Cook."
+    }
+   ]
+  ]
+ },
+ "buffon-jefferson-moose": {
+  "v": {
+   "globo": [
+    -36,
+    45
+   ],
+   "gz": 0.35
+  },
+  "cap": {
+   "pt": "O caminho do alce, de Vermont a Paris. A linha é só um esquema.",
+   "en": "The journey of the moose, from Vermont to Paris. The line is only a sketch.",
+   "es": "El camino del alce, de Vermont a París. La línea es solo un esquema.",
+   "fr": "Le voyage de l’élan, du Vermont à Paris. La ligne n’est qu’un schéma."
+  },
+  "pts": [
+   [
+    44.0,
+    -72.7,
+    "poi",
+    {
+     "pt": "Vermont (aprox.)",
+     "en": "Vermont (approx.)",
+     "es": "Vermont (aprox.)",
+     "fr": "Vermont (approx.)"
+    },
+    {
+     "pt": "inverno de 1786 a 1787",
+     "en": "winter of 1786 to 1787",
+     "es": "invierno de 1786 a 1787",
+     "fr": "hiver 1786 à 1787"
+    },
+    {
+     "pt": "O capitão Colburn abateu aqui o alce de sete pés. As fontes que lemos não dizem o lugar: o ponto marca o estado.",
+     "en": "Here Captain Colburn shot the seven-foot moose. The sources we read do not give the spot: the point marks the state.",
+     "es": "El capitán Colburn mató aquí el alce de siete pies. Las fuentes que leímos no dicen el lugar: el punto marca el estado.",
+     "fr": "Le capitaine Colburn abattit ici l’élan de sept pieds. Nos sources ne disent pas l’endroit : le point marque l’État."
+    }
+   ],
+   [
+    48.8566,
+    2.3522,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1º de outubro de 1787",
+     "en": "1 October 1787",
+     "es": "1 de octubre de 1787",
+     "fr": "1er octobre 1787"
+    },
+    {
+     "pt": "Jefferson mandou a caixa a Buffon. O assistente Daubenton recebeu e agradeceu.",
+     "en": "Jefferson sent the box to Buffon. His assistant Daubenton received it and sent thanks.",
+     "es": "Jefferson mandó la caja a Buffon. El asistente Daubenton la recibió y dio las gracias.",
+     "fr": "Jefferson envoya la caisse à Buffon. Son assistant Daubenton la reçut et remercia."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -72.7,
+      44.0
+     ],
+     [
+      -50,
+      48
+     ],
+     [
+      -25,
+      50
+     ],
+     [
+      -5,
+      49.5
+     ],
+     [
+      2.3522,
+      48.8566
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem do alce",
+     "en": "The journey of the moose",
+     "es": "El viaje del alce",
+     "fr": "Le voyage de l’élan"
+    },
+    {
+     "pt": "Rota desconhecida nos detalhes. A linha é só um esquema.",
+     "en": "The details of the route are unknown. The line is only a sketch.",
+     "es": "No se conocen los detalles de la ruta. La línea es solo un esquema.",
+     "fr": "Les détails du trajet sont inconnus. La ligne n’est qu’un schéma."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "alden-bretz-ice-age-floods": {
+  "v": {
+   "globo": [
+    -117,
+    47
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "O caminho geral da água, do lago Missoula ao planalto rasgado. É um esquema: a enchente se espalhou por muitos canais.",
+   "en": "The general path of the water, from Lake Missoula to the torn plateau. It is a sketch: the flood spread through many channels.",
+   "es": "El camino general del agua, del lago Missoula a la meseta rasgada. Es un esquema: la inundación se repartió por muchos canales.",
+   "fr": "Le trajet général de l’eau, du lac Missoula au plateau déchiré. C’est un schéma : la crue passa par de nombreux chenaux."
+  },
+  "pts": [
+   [
+    47.6,
+    -119.36,
+    "poi",
+    {
+     "pt": "Dry Falls",
+     "en": "Dry Falls",
+     "es": "Dry Falls",
+     "fr": "Dry Falls"
+    },
+    {
+     "pt": "1922 a 1952",
+     "en": "1922 to 1952",
+     "es": "1922 a 1952",
+     "fr": "1922 à 1952"
+    },
+    {
+     "pt": "Um degrau de rocha sem rio, no planalto que Bretz percorreu durante anos.",
+     "en": "A rock ledge without a river, on the plateau Bretz explored for years.",
+     "es": "Un escalón de roca sin río, en la meseta que Bretz recorrió durante años.",
+     "fr": "Une marche de roche sans rivière, sur le plateau que Bretz parcourut pendant des années."
+    }
+   ],
+   [
+    47.6,
+    -114.55,
+    "poi",
+    {
+     "pt": "Camas Prairie",
+     "en": "Camas Prairie",
+     "es": "Camas Prairie",
+     "fr": "Camas Prairie"
+    },
+    {
+     "pt": "1940",
+     "en": "1940",
+     "es": "1940",
+     "fr": "1940"
+    },
+    {
+     "pt": "No fundo do antigo lago, Pardee viu ondulações de cascalho de até 15 metros de altura.",
+     "en": "On the floor of the ancient lake, Pardee saw gravel ripples up to 15 metres high.",
+     "es": "En el fondo del antiguo lago, Pardee vio ondulaciones de grava de hasta 15 metros de alto.",
+     "fr": "Au fond de l’ancien lac, Pardee vit des rides de gravier atteignant 15 mètres de haut."
+    }
+   ],
+   [
+    46.87,
+    -114.0,
+    "cid",
+    {
+     "pt": "Missoula",
+     "en": "Missoula",
+     "es": "Missoula",
+     "fr": "Missoula"
+    },
+    {
+     "pt": "era do gelo",
+     "en": "Ice Age",
+     "es": "era glacial",
+     "fr": "ère glaciaire"
+    },
+    {
+     "pt": "A cidade deu nome ao lago que o gelo represou e soltou dezenas de vezes.",
+     "en": "The city gave its name to the lake that ice dammed and released dozens of times.",
+     "es": "La ciudad dio nombre al lago que el hielo represó y soltó decenas de veces.",
+     "fr": "La ville a donné son nom au lac que la glace retint et libéra des dizaines de fois."
+    }
+   ],
+   [
+    38.9072,
+    -77.0369,
+    "cid",
+    {
+     "pt": "Washington, a capital",
+     "en": "Washington, D.C.",
+     "es": "Washington, la capital",
+     "fr": "Washington, la capitale"
+    },
+    {
+     "pt": "12 de janeiro de 1927",
+     "en": "12 January 1927",
+     "es": "12 de enero de 1927",
+     "fr": "12 janvier 1927"
+    },
+    {
+     "pt": "No Cosmos Club, seis geólogos contestaram Bretz.",
+     "en": "At the Cosmos Club, six geologists challenged Bretz.",
+     "es": "En el Cosmos Club, seis geólogos cuestionaron a Bretz.",
+     "fr": "Au Cosmos Club, six géologues contestèrent Bretz."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -114.0,
+      46.87
+     ],
+     [
+      -117.43,
+      47.66
+     ],
+     [
+      -119.36,
+      47.6
+     ]
+    ],
+    "#3d9be0",
+    "line",
+    {
+     "pt": "O caminho da água (esquema)",
+     "en": "The path of the water (sketch)",
+     "es": "El camino del agua (esquema)",
+     "fr": "Le trajet de l’eau (schéma)"
+    },
+    {
+     "pt": "De Missoula a Spokane e Dry Falls.",
+     "en": "From Missoula to Spokane and Dry Falls.",
+     "es": "De Missoula a Spokane y Dry Falls.",
+     "fr": "De Missoula à Spokane et Dry Falls."
+    },
+    [
+     2,
+     0
+    ]
+   ]
+  ]
+ },
+ "kehl-roquette-pinto-mixed-brazil": {
+  "v": {
+   "globo": [
+    -53,
+    -17
+   ],
+   "gz": 1.1
+  },
+  "cap": {
+   "pt": "Da linha do telégrafo, em Mato Grosso, à mesa do congresso, no Rio. A rota é simplificada.",
+   "en": "From the telegraph line in Mato Grosso to the chair of the congress in Rio. The route is simplified.",
+   "es": "De la línea del telégrafo, en Mato Grosso, a la mesa del congreso, en Río. La ruta es simplificada.",
+   "fr": "De la ligne du télégraphe, au Mato Grosso, à la tribune du congrès, à Rio. L’itinéraire est simplifié."
+  },
+  "pts": [
+   [
+    -22.9,
+    -43.17,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1919 a 1929",
+     "en": "1919 to 1929",
+     "es": "1919 a 1929",
+     "fr": "1919 à 1929"
+    },
+    {
+     "pt": "No Museu Nacional, a equipe de Roquette-Pinto mediu mais de 1.700 pessoas. Em julho de 1929, a cidade recebeu o congresso de eugenia.",
+     "en": "At the National Museum, Roquette-Pinto’s team measured more than 1,700 people. In July 1929 the city hosted the eugenics congress.",
+     "es": "En el Museo Nacional, el equipo de Roquette-Pinto midió a más de 1.700 personas. En julio de 1929, la ciudad recibió el congreso de eugenesia.",
+     "fr": "Au Musée national, l’équipe de Roquette-Pinto mesura plus de 1 700 personnes. En juillet 1929, la ville accueillit le congrès d’eugénisme."
+    }
+   ],
+   [
+    -13.03,
+    -58.28,
+    "poi",
+    {
+     "pt": "Utiariti",
+     "en": "Utiariti",
+     "es": "Utiariti",
+     "fr": "Utiariti"
+    },
+    {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    {
+     "pt": "Parada na linha telegráfica de Rondon, no caminho da viagem de 1912.",
+     "en": "A stop on Rondon’s telegraph line, on the way in 1912.",
+     "es": "Parada en la línea telegráfica de Rondon, en el camino del viaje de 1912.",
+     "fr": "Étape sur la ligne télégraphique de Rondon, sur la route de 1912."
+    }
+   ],
+   [
+    -12.4,
+    -60.0,
+    "poi",
+    {
+     "pt": "Serra do Norte (aprox.)",
+     "en": "Serra do Norte (approx.)",
+     "es": "Serra do Norte (aprox.)",
+     "fr": "Serra do Norte (approx.)"
+    },
+    {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    {
+     "pt": "Terra dos Nambikwara, onde Roquette-Pinto gravou cantos e fez fotografias. O ponto marca a região.",
+     "en": "Nambikwara land, where Roquette-Pinto recorded songs and took photographs. The point marks the region.",
+     "es": "Tierra de los nambikwara, donde Roquette-Pinto grabó cantos e hizo fotografías. El punto marca la región.",
+     "fr": "Terre des Nambikwara, où Roquette-Pinto enregistra des chants et fit des photographies. Le point marque la région."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -43.17,
+      -22.9
+     ],
+     [
+      -57.65,
+      -19.0
+     ],
+     [
+      -57.68,
+      -16.07
+     ],
+     [
+      -57.75,
+      -14.85
+     ],
+     [
+      -58.28,
+      -13.03
+     ],
+     [
+      -60.0,
+      -12.4
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem de 1912",
+     "en": "The 1912 journey",
+     "es": "El viaje de 1912",
+     "fr": "Le voyage de 1912"
+    },
+    {
+     "pt": "Do Rio à Serra do Norte, por Corumbá, Cáceres e Tapirapuã. A linha é simplificada.",
+     "en": "From Rio to the Serra do Norte, by way of Corumbá, Cáceres and Tapirapuã. The line is simplified.",
+     "es": "De Río a la Serra do Norte, por Corumbá, Cáceres y Tapirapuã. La línea es simplificada.",
+     "fr": "De Rio à la Serra do Norte, par Corumbá, Cáceres et Tapirapuã. La ligne est simplifiée."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "sternberg-finlay-yellow-fever": {
+  "v": {
+   "globo": [
+    -82.36,
+    23.13
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Havana, a cidade de Finlay. O acampamento Lazear ficava nos arredores; não achamos o ponto exato.",
+   "en": "Havana, Finlay’s city. Camp Lazear was on the outskirts; we did not find the exact spot.",
+   "es": "La Habana, la ciudad de Finlay. El campamento Lazear estaba en las afueras; no hallamos el punto exacto.",
+   "fr": "La Havane, la ville de Finlay. Le camp Lazear se trouvait aux environs ; nous n’avons pas trouvé le point exact."
+  },
+  "pts": [
+   [
+    23.13,
+    -82.36,
+    "cid",
+    {
+     "pt": "Havana",
+     "en": "Havana",
+     "es": "La Habana",
+     "fr": "La Havane"
+    },
+    {
+     "pt": "1881 e 1900",
+     "en": "1881 and 1900",
+     "es": "1881 y 1900",
+     "fr": "1881 et 1900"
+    },
+    {
+     "pt": "Em 1881, Finlay apresentou aqui a ideia do mosquito. Em 1900, perto da cidade, o acampamento Lazear deu razão a ele.",
+     "en": "In 1881 Finlay presented the mosquito idea here. In 1900, near the city, Camp Lazear proved him right.",
+     "es": "En 1881, Finlay presentó aquí la idea del mosquito. En 1900, cerca de la ciudad, el campamento Lazear le dio la razón.",
+     "fr": "En 1881, Finlay présenta ici l’idée du moustique. En 1900, près de la ville, le camp Lazear lui donna raison."
+    }
+   ]
+  ]
+ },
+ "uhle-tello-andean-origins": {
+  "v": {
+   "globo": [
+    -77.2,
+    -10.8
+   ],
+   "gz": 2.2
+  },
+  "cap": {
+   "pt": "Do templo de Tello, na serra, às ruínas perto da costa.",
+   "en": "From Tello’s temple in the highlands to the ruins near the coast.",
+   "es": "Del templo de Tello, en la sierra, a las ruinas cerca de la costa.",
+   "fr": "Du temple de Tello, dans la montagne, aux ruines proches de la côte."
+  },
+  "pts": [
+   [
+    -9.59,
+    -77.18,
+    "poi",
+    {
+     "pt": "Chavín de Huántar",
+     "en": "Chavín de Huántar",
+     "es": "Chavín de Huántar",
+     "fr": "Chavín de Huántar"
+    },
+    {
+     "pt": "1919",
+     "en": "1919",
+     "es": "1919",
+     "fr": "1919"
+    },
+    {
+     "pt": "O templo onde Tello viu a raiz das culturas dos Andes. A Unesco o situa entre 1500 e 300 antes de Cristo.",
+     "en": "The temple where Tello saw the root of the Andean cultures. Unesco dates it to between 1500 and 300 BC.",
+     "es": "El templo donde Tello vio la raíz de las culturas andinas. La Unesco lo sitúa entre 1500 y 300 antes de Cristo.",
+     "fr": "Le temple où Tello vit la racine des cultures andines. L’Unesco le situe entre 1500 et 300 avant notre ère."
+    }
+   ],
+   [
+    -12.26,
+    -76.9,
+    "poi",
+    {
+     "pt": "Pachacamac",
+     "en": "Pachacamac",
+     "es": "Pachacamac",
+     "fr": "Pachacamac"
+    },
+    {
+     "pt": "1896",
+     "en": "1896",
+     "es": "1896",
+     "fr": "1896"
+    },
+    {
+     "pt": "Santuário onde Uhle leu as camadas da terra e começou a ordenar as épocas do Peru antigo.",
+     "en": "Sanctuary where Uhle read the layers in the ground and began to order the ages of ancient Peru.",
+     "es": "Santuario donde Uhle leyó las capas de la tierra y empezó a ordenar las épocas del Perú antiguo.",
+     "fr": "Sanctuaire où Uhle lut les couches du sol et commença à ordonner les époques du Pérou ancien."
+    }
+   ],
+   [
+    -10.8917,
+    -77.5214,
+    "poi",
+    {
+     "pt": "Caral",
+     "en": "Caral",
+     "es": "Caral",
+     "fr": "Caral"
+    },
+    {
+     "pt": "3000 a 1800 antes de Cristo",
+     "en": "3000 to 1800 BC",
+     "es": "3000 a 1800 antes de Cristo",
+     "fr": "3000 à 1800 avant notre ère"
+    },
+    {
+     "pt": "Pirâmides e praças bem mais antigas que Chavín, no vale do rio Supe.",
+     "en": "Pyramids and plazas far older than Chavín, in the Supe river valley.",
+     "es": "Pirámides y plazas mucho más antiguas que Chavín, en el valle del río Supe.",
+     "fr": "Des pyramides et des places bien plus anciennes que Chavín, dans la vallée du Supe."
+    }
+   ]
+  ]
+ },
+ "forbes-sars-deep-sea-life": {
+  "v": {
+   "globo": [
+    6,
+    52
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Do mar que enganou Forbes à lama que respondeu, a oeste da França.",
+   "en": "From the sea that misled Forbes to the mud that gave the answer, west of France.",
+   "es": "Del mar que engañó a Forbes al barro que respondió, al oeste de Francia.",
+   "fr": "De la mer qui trompa Forbes à la boue qui donna la réponse, à l’ouest de la France."
+  },
+  "pts": [
+   [
+    47.6333,
+    -12.1333,
+    "poi",
+    {
+     "pt": "A draga do Porcupine",
+     "en": "The Porcupine’s haul",
+     "es": "La draga del Porcupine",
+     "fr": "La drague du Porcupine"
+    },
+    {
+     "pt": "22 e 23 de julho de 1869",
+     "en": "22 and 23 July 1869",
+     "es": "22 y 23 de julio de 1869",
+     "fr": "22 et 23 juillet 1869"
+    },
+    {
+     "pt": "Aqui a draga desceu a uns 4.450 metros e voltou com animais. Posição do livro de Wyville Thomson.",
+     "en": "Here the dredge went down about 4,450 metres and came back with animals. Position from Wyville Thomson’s book.",
+     "es": "Aquí la draga bajó a unos 4.450 metros y volvió con animales. Posición del libro de Wyville Thomson.",
+     "fr": "Ici, la drague descendit à 4 450 mètres environ et revint avec des animaux. Position tirée du livre de Wyville Thomson."
+    }
+   ],
+   [
+    68.333,
+    14.667,
+    "poi",
+    {
+     "pt": "Ilhas Lofoten",
+     "en": "Lofoten Islands",
+     "es": "Islas Lofoten",
+     "fr": "Îles Lofoten"
+    },
+    {
+     "pt": "a partir de 1864",
+     "en": "from 1864",
+     "es": "desde 1864",
+     "fr": "à partir de 1864"
+    },
+    {
+     "pt": "Georg Ossian Sars puxou daqui muitos dos animais da lista do pai. O ponto marca o arquipélago.",
+     "en": "Georg Ossian Sars brought up many of the animals on his father’s list from here. The point marks the archipelago.",
+     "es": "Georg Ossian Sars sacó de aquí muchos de los animales de la lista de su padre. El punto marca el archipiélago.",
+     "fr": "Georg Ossian Sars remonta d’ici beaucoup des animaux de la liste de son père. Le point marque l’archipel."
+    }
+   ],
+   [
+    59.91,
+    10.75,
+    "cid",
+    {
+     "pt": "Oslo",
+     "en": "Oslo",
+     "es": "Oslo",
+     "fr": "Oslo"
+    },
+    {
+     "pt": "1854 a 1869",
+     "en": "1854 to 1869",
+     "es": "1854 a 1869",
+     "fr": "1854 à 1869"
+    },
+    {
+     "pt": "Antiga Christiania, onde Michael Sars foi professor.",
+     "en": "Formerly Christiania, where Michael Sars was a professor.",
+     "es": "Antigua Christiania, donde Michael Sars fue profesor.",
+     "fr": "Autrefois Christiania, où Michael Sars fut professeur."
+    }
+   ],
+   [
+    38.5,
+    25.0,
+    "poi",
+    {
+     "pt": "Mar Egeu (aprox.)",
+     "en": "Aegean Sea (approx.)",
+     "es": "Mar Egeo (aprox.)",
+     "fr": "Mer Égée (approx.)"
+    },
+    {
+     "pt": "1841 e 1842",
+     "en": "1841 and 1842",
+     "es": "1841 y 1842",
+     "fr": "1841 et 1842"
+    },
+    {
+     "pt": "Forbes dragou estas águas a bordo do Beacon. O ponto marca o mar, não um lugar exato.",
+     "en": "Forbes dredged these waters aboard the Beacon. The point marks the sea, not an exact place.",
+     "es": "Forbes dragó estas aguas a bordo del Beacon. El punto marca el mar, no un lugar exacto.",
+     "fr": "Forbes dragua ces eaux à bord du Beacon. Le point marque la mer, pas un lieu exact."
+    }
+   ]
+  ]
+ },
+ "ptolemy-copernicus-galileo-moving-earth": {
+  "v": {
+   "globo": [
+    14,
+    45
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Os lugares de quem olhou o céu, de Alexandria a Königsberg.",
+   "en": "The places of those who watched the sky, from Alexandria to Königsberg.",
+   "es": "Los lugares de quienes miraron el cielo, de Alejandría a Königsberg.",
+   "fr": "Les lieux de ceux qui regardèrent le ciel, d’Alexandrie à Königsberg."
+  },
+  "pts": [
+   [
+    43.7714,
+    11.2542,
+    "cid",
+    {
+     "pt": "Florença (aprox.)",
+     "en": "Florence (approx.)",
+     "es": "Florencia (aprox.)",
+     "fr": "Florence (approx.)"
+    },
+    {
+     "pt": "1610",
+     "en": "1610",
+     "es": "1610",
+     "fr": "1610"
+    },
+    {
+     "pt": "Galileu servia então ao grão-duque da Toscana, que tinha a corte aqui. As fontes que lemos não dizem de onde ele observou Vênus.",
+     "en": "Galileo was then in the service of the Grand Duke of Tuscany, whose court was here. The sources we read do not say where he observed Venus from.",
+     "es": "Galileo servía entonces al gran duque de Toscana, que tenía aquí la corte. Las fuentes que leímos no dicen desde dónde observó Venus.",
+     "fr": "Galilée était alors au service du grand-duc de Toscane, dont la cour était ici. Les sources que nous avons lues ne disent pas d’où il observa Vénus."
+    }
+   ],
+   [
+    31.1975,
+    29.8925,
+    "cid",
+    {
+     "pt": "Alexandria",
+     "en": "Alexandria",
+     "es": "Alejandría",
+     "fr": "Alexandrie"
+    },
+    {
+     "pt": "127 a 141",
+     "en": "127 to 141",
+     "es": "127 a 141",
+     "fr": "127 à 141"
+    },
+    {
+     "pt": "As observações datadas de Ptolomeu foram feitas aqui.",
+     "en": "Ptolemy’s dated observations were made here.",
+     "es": "Las observaciones fechadas de Ptolomeo se hicieron aquí.",
+     "fr": "Les observations datées de Ptolémée furent faites ici."
+    }
+   ],
+   [
+    54.35,
+    19.683,
+    "cid",
+    {
+     "pt": "Frombork",
+     "en": "Frombork",
+     "es": "Frombork",
+     "fr": "Frombork"
+    },
+    {
+     "pt": "1510 a 1543",
+     "en": "1510 to 1543",
+     "es": "1510 a 1543",
+     "fr": "1510 à 1543"
+    },
+    {
+     "pt": "Onde Copérnico viveu como cônego até morrer.",
+     "en": "Where Copernicus lived as a canon until his death.",
+     "es": "Donde Copérnico vivió como canónigo hasta su muerte.",
+     "fr": "Où Copernic vécut comme chanoine jusqu’à sa mort."
+    }
+   ],
+   [
+    51.48,
+    -0.29,
+    "poi",
+    {
+     "pt": "Kew",
+     "en": "Kew",
+     "es": "Kew",
+     "fr": "Kew"
+    },
+    {
+     "pt": "1725",
+     "en": "1725",
+     "es": "1725",
+     "fr": "1725"
+    },
+    {
+     "pt": "James Bradley começou aqui a seguir a estrela que mostrou o movimento da Terra.",
+     "en": "Here James Bradley began following the star that showed the Earth’s motion.",
+     "es": "James Bradley empezó aquí a seguir la estrella que mostró el movimiento de la Tierra.",
+     "fr": "James Bradley commença ici à suivre l’étoile qui montra le mouvement de la Terre."
+    }
+   ],
+   [
+    54.7003,
+    20.4531,
+    "cid",
+    {
+     "pt": "Königsberg (Kaliningrado)",
+     "en": "Königsberg (Kaliningrad)",
+     "es": "Königsberg (Kaliningrado)",
+     "fr": "Königsberg (Kaliningrad)"
+    },
+    {
+     "pt": "1838",
+     "en": "1838",
+     "es": "1838",
+     "fr": "1838"
+    },
+    {
+     "pt": "Friedrich Bessel mediu aqui a mudança de lugar da estrela 61 Cygni.",
+     "en": "Here Friedrich Bessel measured the change in position of the star 61 Cygni.",
+     "es": "Friedrich Bessel midió aquí el cambio de lugar de la estrella 61 Cygni.",
+     "fr": "Friedrich Bessel mesura ici le changement de place de l’étoile 61 Cygni."
+    }
+   ]
+  ]
+ },
+ "lowell-wallace-mars-canals": {
+  "v": {
+   "globo": [
+    -55,
+    42
+   ],
+   "gz": 0.3
+  },
+  "cap": {
+   "pt": "Os dois telescópios da briga, na Terra. O terceiro lugar deste duelo é Marte.",
+   "en": "The two telescopes in the quarrel, on Earth. The third place in this duel is Mars.",
+   "es": "Los dos telescopios de la disputa, en la Tierra. El tercer lugar de este duelo es Marte.",
+   "fr": "Les deux télescopes de la querelle, sur Terre. Le troisième lieu de ce duel est Mars."
+  },
+  "pts": [
+   [
+    35.2028,
+    -111.6644,
+    "poi",
+    {
+     "pt": "Observatório Lowell, Flagstaff",
+     "en": "Lowell Observatory, Flagstaff",
+     "es": "Observatorio Lowell, Flagstaff",
+     "fr": "Observatoire Lowell, Flagstaff"
+    },
+    {
+     "pt": "desde 1894",
+     "en": "since 1894",
+     "es": "desde 1894",
+     "fr": "depuis 1894"
+    },
+    {
+     "pt": "Daqui Lowell desenhou 183 canais em Marte.",
+     "en": "From here Lowell drew 183 canals on Mars.",
+     "es": "Desde aquí Lowell dibujó 183 canales en Marte.",
+     "fr": "D’ici, Lowell dessina 183 canaux sur Mars."
+    }
+   ],
+   [
+    48.8128,
+    2.2383,
+    "poi",
+    {
+     "pt": "Meudon",
+     "en": "Meudon",
+     "es": "Meudon",
+     "fr": "Meudon"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Com o grande telescópio, Eugène Antoniadi viu detalhes naturais, e nenhum canal.",
+     "en": "Through the great telescope, Eugène Antoniadi saw natural detail, and no canals.",
+     "es": "Con el gran telescopio, Eugène Antoniadi vio detalles naturales, y ningún canal.",
+     "fr": "Avec la grande lunette, Eugène Antoniadi vit des détails naturels, et aucun canal."
+    }
+   ]
+  ]
+ },
+ "yang-guangxian-verbiest-shadow-test": {
+  "v": {
+   "globo": [
+    116.4281,
+    39.9061
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "O observatório de Pequim, onde a sombra foi medida em 27 e 29 de dezembro de 1668.",
+   "en": "The Beijing observatory, where the shadow was measured on 27 and 29 December 1668.",
+   "es": "El observatorio de Pekín, donde se midió la sombra el 27 y el 29 de diciembre de 1668.",
+   "fr": "L’observatoire de Pékin, où l’ombre fut mesurée les 27 et 29 décembre 1668."
+  },
+  "pts": [
+   [
+    39.9061,
+    116.4281,
+    "poi",
+    {
+     "pt": "Antigo Observatório de Pequim",
+     "en": "Beijing Ancient Observatory",
+     "es": "Antiguo Observatorio de Pekín",
+     "fr": "Ancien observatoire de Pékin"
+    },
+    {
+     "pt": "27 e 29 de dezembro de 1668",
+     "en": "27 and 29 December 1668",
+     "es": "27 y 29 de diciembre de 1668",
+     "fr": "27 et 29 décembre 1668"
+    },
+    {
+     "pt": "Aqui foram a primeira e a terceira prova da sombra. A segunda, no dia 28, foi num pátio do palácio imperial. Os aparelhos que se veem hoje na torre são posteriores à prova.",
+     "en": "The first and third shadow tests took place here. The second, on the 28th, was in a courtyard of the imperial palace. The instruments seen on the tower today were made after the test.",
+     "es": "Aquí fueron la primera y la tercera prueba de la sombra. La segunda, el día 28, fue en un patio del palacio imperial. Los aparatos que hoy se ven en la torre son posteriores a la prueba.",
+     "fr": "Ici eurent lieu la première et la troisième épreuve de l’ombre. La deuxième, le 28, se tint dans une cour du palais impérial. Les instruments visibles aujourd’hui sur la tour sont postérieurs."
+    }
+   ]
+  ]
+ },
+ "wilberforce-huxley-oxford-1860": {
+  "v": {
+   "globo": [
+    -1.2557,
+    51.7586
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "O museu de Oxford onde o livro de Darwin foi discutido, em 30 de junho de 1860.",
+   "en": "The Oxford museum where Darwin’s book was debated on 30 June 1860.",
+   "es": "El museo de Oxford donde se discutió el libro de Darwin, el 30 de junio de 1860.",
+   "fr": "Le musée d’Oxford où l’on débattit du livre de Darwin, le 30 juin 1860."
+  },
+  "pts": [
+   [
+    51.7586,
+    -1.2557,
+    "poi",
+    {
+     "pt": "Museu da Universidade de Oxford",
+     "en": "Oxford University Museum",
+     "es": "Museo de la Universidad de Oxford",
+     "fr": "Musée de l’université d’Oxford"
+    },
+    {
+     "pt": "30 de junho de 1860",
+     "en": "30 June 1860",
+     "es": "30 de junio de 1860",
+     "fr": "30 juin 1860"
+    },
+    {
+     "pt": "Wilberforce, Huxley, FitzRoy e Hooker falaram na biblioteca do museu, que era novo. Hooker calculou o público entre 700 e mil pessoas.",
+     "en": "Wilberforce, Huxley, FitzRoy and Hooker spoke in the library of the museum, which was new. Hooker put the audience at between 700 and 1,000.",
+     "es": "Wilberforce, Huxley, FitzRoy y Hooker hablaron en la biblioteca del museo, que era nuevo. Hooker calculó el público entre 700 y mil personas.",
+     "fr": "Wilberforce, Huxley, FitzRoy et Hooker parlèrent dans la bibliothèque du musée, alors tout neuf. Hooker estima le public entre 700 et 1 000 personnes."
+    }
+   ]
+  ]
+ },
+ "kelvin-ramsay-age-of-the-earth": {
+  "v": {
+   "globo": [
+    -57,
+    50
+   ],
+   "gz": 0.6
+  },
+  "cap": {
+   "pt": "Da conversa na Escócia ao meteorito do Arizona que deu a idade da Terra.",
+   "en": "From the conversation in Scotland to the Arizona meteorite that gave the Earth’s age.",
+   "es": "De la conversación en Escocia al meteorito de Arizona que dio la edad de la Tierra.",
+   "fr": "De la conversation en Écosse à la météorite d’Arizona qui donna l’âge de la Terre."
+  },
+  "pts": [
+   [
+    56.4606,
+    -2.97,
+    "cid",
+    {
+     "pt": "Dundee, Escócia",
+     "en": "Dundee, Scotland",
+     "es": "Dundee, Escocia",
+     "fr": "Dundee, Écosse"
+    },
+    {
+     "pt": "1867",
+     "en": "1867",
+     "es": "1867",
+     "fr": "1867"
+    },
+    {
+     "pt": "Numa noite de congresso, Thomson, o futuro Lord Kelvin, e o geólogo Andrew Ramsay discutiram quanto tempo a Terra teve. O ponto marca a cidade.",
+     "en": "One evening during a congress, Thomson, the future Lord Kelvin, and the geologist Andrew Ramsay argued over how much time the Earth has had. The point marks the city.",
+     "es": "Una noche de congreso, Thomson, futuro Lord Kelvin, y el geólogo Andrew Ramsay discutieron cuánto tiempo ha tenido la Tierra. El punto marca la ciudad.",
+     "fr": "Un soir de congrès, Thomson, futur Lord Kelvin, et le géologue Andrew Ramsay discutèrent du temps dont la Terre a disposé. Le point marque la ville."
+    }
+   ],
+   [
+    35.0281,
+    -111.0233,
+    "poi",
+    {
+     "pt": "Cratera do meteoro, Arizona",
+     "en": "Meteor Crater, Arizona",
+     "es": "Cráter del Meteoro, Arizona",
+     "fr": "Meteor Crater, Arizona"
+    },
+    {
+     "pt": "1956",
+     "en": "1956",
+     "es": "1956",
+     "fr": "1956"
+    },
+    {
+     "pt": "Perto daqui, em Canyon Diablo, foi recolhido o meteorito cujo chumbo Clair Patterson mediu. Resultado: 4,55 bilhões de anos.",
+     "en": "Near here, at Canyon Diablo, was collected the meteorite whose lead Clair Patterson measured. Result: 4.55 billion years.",
+     "es": "Cerca de aquí, en Canyon Diablo, se recogió el meteorito cuyo plomo midió Clair Patterson. Resultado: 4.550 millones de años.",
+     "fr": "Près d’ici, à Canyon Diablo, fut ramassée la météorite dont Clair Patterson mesura le plomb. Résultat : 4,55 milliards d’années."
+    }
+   ]
+  ]
+ },
+ "werner-hutton-basalt-water-or-fire": {
+  "v": {
+   "globo": [
+    4,
+    50
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "O morro de Werner, os vulcões de Desmarest e a costa de Hutton.",
+   "en": "Werner’s hill, Desmarest’s volcanoes and Hutton’s coast.",
+   "es": "El cerro de Werner, los volcanes de Desmarest y la costa de Hutton.",
+   "fr": "La colline de Werner, les volcans de Desmarest et la côte de Hutton."
+  },
+  "pts": [
+   [
+    50.5408,
+    12.9125,
+    "poi",
+    {
+     "pt": "Scheibenberg, Saxônia",
+     "en": "Scheibenberg, Saxony",
+     "es": "Scheibenberg, Sajonia",
+     "fr": "Scheibenberg, Saxe"
+    },
+    {
+     "pt": "1787",
+     "en": "1787",
+     "es": "1787",
+     "fr": "1787"
+    },
+    {
+     "pt": "Werner viu basalto por cima de areia, argila e rocha macia, e concluiu que tudo tinha se depositado na água. O ponto marca a cidade.",
+     "en": "Werner saw basalt on top of sand, clay and soft rock, and concluded that all of it had settled in water. The point marks the town.",
+     "es": "Werner vio basalto encima de arena, arcilla y roca blanda, y concluyó que todo se había depositado en el agua. El punto marca la ciudad.",
+     "fr": "Werner vit du basalte au-dessus de sable, d’argile et de roche tendre, et conclut que tout s’était déposé dans l’eau. Le point marque la ville."
+    }
+   ],
+   [
+    45.7831,
+    3.0824,
+    "cid",
+    {
+     "pt": "Clermont-Ferrand, Auvergne",
+     "en": "Clermont-Ferrand, Auvergne",
+     "es": "Clermont-Ferrand, Auvernia",
+     "fr": "Clermont-Ferrand, Auvergne"
+    },
+    {
+     "pt": "1763 a 1771",
+     "en": "1763 to 1771",
+     "es": "1763 a 1771",
+     "fr": "1763 à 1771"
+    },
+    {
+     "pt": "Nesta região, Desmarest seguiu o basalto até as crateras. D’Aubuisson e von Buch, alunos de Werner, vieram depois.",
+     "en": "In this region Desmarest followed the basalt to the craters. D’Aubuisson and von Buch, pupils of Werner, came later.",
+     "es": "En esta región, Desmarest siguió el basalto hasta los cráteres. D’Aubuisson y von Buch, alumnos de Werner, vinieron después.",
+     "fr": "Dans cette région, Desmarest suivit le basalte jusqu’aux cratères. D’Aubuisson et von Buch, élèves de Werner, vinrent ensuite."
+    }
+   ],
+   [
+    55.9316,
+    -2.3012,
+    "poi",
+    {
+     "pt": "Siccar Point, Escócia",
+     "en": "Siccar Point, Scotland",
+     "es": "Siccar Point, Escocia",
+     "fr": "Siccar Point, Écosse"
+    },
+    {
+     "pt": "1788",
+     "en": "1788",
+     "es": "1788",
+     "fr": "1788"
+    },
+    {
+     "pt": "Hutton chegou de barco, com John Playfair e James Hall, e viu camadas pouco inclinadas sobre camadas em pé.",
+     "en": "Hutton came by boat, with John Playfair and James Hall, and saw gently sloping layers on top of upright ones.",
+     "es": "Hutton llegó en barca, con John Playfair y James Hall, y vio capas poco inclinadas sobre capas verticales.",
+     "fr": "Hutton vint en barque, avec John Playfair et James Hall, et vit des couches à peine inclinées sur des couches dressées."
+    }
+   ]
+  ]
+ },
+ "ameghino-hrdlicka-cradle-of-humanity": {
+  "v": {
+   "globo": [
+    -59.4,
+    -38.5
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "A costa percorrida em 1910 por Hrdlička, Willis e os irmãos Ameghino.",
+   "en": "The coast travelled in 1910 by Hrdlička, Willis and the Ameghino brothers.",
+   "es": "La costa recorrida en 1910 por Hrdlička, Willis y los hermanos Ameghino.",
+   "fr": "La côte parcourue en 1910 par Hrdlička, Willis et les frères Ameghino."
+  },
+  "pts": [
+   [
+    -38.0,
+    -57.55,
+    "cid",
+    {
+     "pt": "Mar del Plata",
+     "en": "Mar del Plata",
+     "es": "Mar del Plata",
+     "fr": "Mar del Plata"
+    },
+    {
+     "pt": "Maio de 1910",
+     "en": "May 1910",
+     "es": "Mayo de 1910",
+     "fr": "Mai 1910"
+    },
+    {
+     "pt": "Hrdlička e Willis encontraram aqui os irmãos Florentino e Carlos Ameghino.",
+     "en": "Here Hrdlička and Willis met the brothers Florentino and Carlos Ameghino.",
+     "es": "Aquí Hrdlička y Willis se encontraron con los hermanos Florentino y Carlos Ameghino.",
+     "fr": "Hrdlička et Willis retrouvèrent ici les frères Florentino et Carlos Ameghino."
+    }
+   ],
+   [
+    -38.983,
+    -61.3,
+    "poi",
+    {
+     "pt": "Monte Hermoso (aprox.)",
+     "en": "Monte Hermoso (approx.)",
+     "es": "Monte Hermoso (aprox.)",
+     "fr": "Monte Hermoso (approx.)"
+    },
+    {
+     "pt": "1907 e 1910",
+     "en": "1907 and 1910",
+     "es": "1907 y 1910",
+     "fr": "1907 et 1910"
+    },
+    {
+     "pt": "Ameghino atribuiu ossos desta costa a um ancestral humano muito antigo. O ponto marca a cidade; o barranco estudado, Farola Monte Hermoso, fica mais a oeste.",
+     "en": "Ameghino assigned bones from this coast to a very ancient human ancestor. The point marks the town; the cliff he studied, Farola Monte Hermoso, lies further west.",
+     "es": "Ameghino atribuyó huesos de esta costa a un antepasado humano muy antiguo. El punto marca la ciudad; el barranco estudiado, Farola Monte Hermoso, queda más al oeste.",
+     "fr": "Ameghino attribua des os de cette côte à un ancêtre humain très ancien. Le point marque la ville ; la falaise étudiée, Farola Monte Hermoso, est plus à l’ouest."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -57.55,
+      -38.0
+     ],
+     [
+      -61.3,
+      -38.983
+     ]
+    ],
+    "#ff5a4a",
+    "dash",
+    {
+     "pt": "A viagem de 1910 (simplificada)",
+     "en": "The 1910 journey (simplified)",
+     "es": "El viaje de 1910 (simplificado)",
+     "fr": "Le voyage de 1910 (simplifié)"
+    },
+    {
+     "pt": "Quase três semanas pela costa, com paradas em Miramar, Necochea e Arroyo del Moro. A linha só liga as duas pontas.",
+     "en": "Almost three weeks along the coast, stopping at Miramar, Necochea and Arroyo del Moro. The line only joins the two ends.",
+     "es": "Casi tres semanas por la costa, con paradas en Miramar, Necochea y Arroyo del Moro. La línea solo une los dos extremos.",
+     "fr": "Près de trois semaines sur la côte, avec des arrêts à Miramar, Necochea et Arroyo del Moro. La ligne relie seulement les deux bouts."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "al-biruni-ibn-sina-aristotle-letters": {
+  "v": {
+   "globo": [
+    68.8,
+    36.2
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "Bukhara, onde talvez as cartas tenham começado, e o forte onde al-Biruni mediu a Terra.",
+   "en": "Bukhara, where the letters may have begun, and the fort where al-Biruni measured the Earth.",
+   "es": "Bujará, donde quizá empezaron las cartas, y el fuerte donde al-Biruni midió la Tierra.",
+   "fr": "Boukhara, où les lettres commencèrent peut-être, et le fort où al-Biruni mesura la Terre."
+  },
+  "pts": [
+   [
+    39.77,
+    64.42,
+    "cid",
+    {
+     "pt": "Bukhara, Uzbequistão",
+     "en": "Bukhara, Uzbekistan",
+     "es": "Bujará, Uzbekistán",
+     "fr": "Boukhara, Ouzbékistan"
+    },
+    {
+     "pt": "Cerca do ano 1000",
+     "en": "Around the year 1000",
+     "es": "Hacia el año 1000",
+     "fr": "Vers l’an 1000"
+    },
+    {
+     "pt": "A Encyclopaedia Iranica diz que al-Biruni e Ibn Sina se corresponderam aqui. Outras fontes não dizem o lugar.",
+     "en": "The Encyclopaedia Iranica says al-Biruni and Ibn Sina corresponded here. Other sources name no place.",
+     "es": "La Encyclopaedia Iranica dice que al-Biruni e Ibn Sina se escribieron aquí. Otras fuentes no dicen el lugar.",
+     "fr": "L’Encyclopaedia Iranica dit qu’al-Biruni et Ibn Sina s’écrivirent ici. D’autres sources ne nomment aucun lieu."
+    }
+   ],
+   [
+    32.73,
+    73.23,
+    "poi",
+    {
+     "pt": "Nandana, Paquistão",
+     "en": "Nandana, Pakistan",
+     "es": "Nandana, Pakistán",
+     "fr": "Nandana, Pakistan"
+    },
+    {
+     "pt": "Século 11",
+     "en": "11th century",
+     "es": "Siglo XI",
+     "fr": "XIe siècle"
+    },
+    {
+     "pt": "Al-Biruni mediu a altura de um morro e a inclinação do horizonte, e calculou o tamanho da Terra.",
+     "en": "Al-Biruni measured the height of a hill and the dip of the horizon, and worked out the size of the Earth.",
+     "es": "Al-Biruni midió la altura de un cerro y la inclinación del horizonte, y calculó el tamaño de la Tierra.",
+     "fr": "Al-Biruni mesura la hauteur d’une colline et l’abaissement de l’horizon, et calcula la taille de la Terre."
+    }
+   ]
+  ]
+ },
+ "vercoutter-diop-ancient-egypt-africa": {
+  "v": {
+   "globo": [
+    31.24,
+    26
+   ],
+   "gz": 1.0
+  },
+  "cap": {
+   "pt": "O Cairo, onde os especialistas se reuniram em 1974.",
+   "en": "Cairo, where the specialists met in 1974.",
+   "es": "El Cairo, donde se reunieron los especialistas en 1974.",
+   "fr": "Le Caire, où les spécialistes se réunirent en 1974."
+  },
+  "pts": [
+   [
+    30.04,
+    31.24,
+    "cid",
+    {
+     "pt": "Cairo, Egito",
+     "en": "Cairo, Egypt",
+     "es": "El Cairo, Egipto",
+     "fr": "Le Caire, Égypte"
+    },
+    {
+     "pt": "28 de janeiro a 3 de fevereiro de 1974",
+     "en": "28 January to 3 February 1974",
+     "es": "28 de enero al 3 de febrero de 1974",
+     "fr": "28 janvier au 3 février 1974"
+    },
+    {
+     "pt": "A Unesco reuniu aqui especialistas para discutir de onde veio o povo do Egito antigo. O ponto marca a cidade.",
+     "en": "Here Unesco gathered specialists to discuss where the people of ancient Egypt came from. The point marks the city.",
+     "es": "Aquí la Unesco reunió a especialistas para discutir de dónde vino el pueblo del antiguo Egipto. El punto marca la ciudad.",
+     "fr": "L’Unesco réunit ici des spécialistes pour discuter de l’origine du peuple de l’Égypte ancienne. Le point marque la ville."
+    }
+   ]
+  ]
+ },
+ "harrison-maskelyne-longitude": {
+  "v": {
+   "globo": [
+    -35,
+    32
+   ],
+   "gz": 0.3
+  },
+  "cap": {
+   "pt": "A travessia do relógio H4, da Inglaterra a Barbados, em 1764. O traçado é simplificado.",
+   "en": "The voyage of the H4 watch from England to Barbados in 1764. The line is simplified.",
+   "es": "La travesía del reloj H4, de Inglaterra a Barbados, en 1764. El trazado es simplificado.",
+   "fr": "La traversée de la montre H4, d’Angleterre à la Barbade, en 1764. Le tracé est simplifié."
+  },
+  "pts": [
+   [
+    13.0969,
+    -59.6131,
+    "cid",
+    {
+     "pt": "Bridgetown, Barbados",
+     "en": "Bridgetown, Barbados",
+     "es": "Bridgetown, Barbados",
+     "fr": "Bridgetown, Barbade"
+    },
+    {
+     "pt": "13 de maio de 1764",
+     "en": "13 May 1764",
+     "es": "13 de mayo de 1764",
+     "fr": "13 mai 1764"
+    },
+    {
+     "pt": "William Harrison chega com o relógio do pai. O H4 errou cerca de 10 milhas; a Lua, cerca de 30.",
+     "en": "William Harrison arrives with his father’s watch. H4 was out by about 10 miles, the Moon by about 30.",
+     "es": "William Harrison llega con el reloj de su padre. El H4 falló por unas 10 millas; la Luna, por unas 30.",
+     "fr": "William Harrison arrive avec la montre de son père. H4 se trompa d’environ 10 milles, la Lune d’environ 30."
+    }
+   ],
+   [
+    51.4769,
+    -0.0005,
+    "poi",
+    {
+     "pt": "Observatório de Greenwich",
+     "en": "Greenwich Observatory",
+     "es": "Observatorio de Greenwich",
+     "fr": "Observatoire de Greenwich"
+    },
+    {
+     "pt": "1766",
+     "en": "1766",
+     "es": "1766",
+     "fr": "1766"
+    },
+    {
+     "pt": "Maskelyne testa o H4 por mais dez meses. O relógio vai mal, e a briga recomeça.",
+     "en": "Maskelyne tests H4 for ten more months. The watch does badly and the quarrel starts again.",
+     "es": "Maskelyne prueba el H4 otros diez meses. El reloj anda mal y la pelea vuelve a empezar.",
+     "fr": "Maskelyne teste H4 dix mois de plus. La montre se comporte mal et la dispute reprend."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -1.1,
+      50.75
+     ],
+     [
+      -16.5,
+      33.0
+     ],
+     [
+      -59.6131,
+      13.0969
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem do H4 (aproximada)",
+     "en": "The voyage of H4 (approximate)",
+     "es": "El viaje del H4 (aproximado)",
+     "fr": "Le voyage de H4 (approximatif)"
+    },
+    {
+     "pt": "De março a maio de 1764. Rota desenhada por nós, só para dar o rumo.",
+     "en": "March to May 1764. Drawn by us, only to show the direction.",
+     "es": "De marzo a mayo de 1764. Trazada por nosotros, solo para dar el rumbo.",
+     "fr": "De mars à mai 1764. Tracée par nous, pour donner la direction seulement."
+    },
+    [
+     0
+    ]
+   ]
+  ]
+ },
+ "pasteur-pouchet-spontaneous-generation": {
+  "v": {
+   "globo": [
+    3.6,
+    45.2
+   ],
+   "gz": 2.2
+  },
+  "cap": {
+   "pt": "Os lugares onde se abriram frascos de caldo, e a montanha de Pouchet.",
+   "en": "The places where flasks of broth were opened, and Pouchet’s mountain.",
+   "es": "Los lugares donde se abrieron frascos de caldo, y la montaña de Pouchet.",
+   "fr": "Les lieux où furent ouverts les ballons de bouillon, et la montagne de Pouchet."
+  },
+  "pts": [
+   [
+    45.9161,
+    6.9372,
+    "poi",
+    {
+     "pt": "Mer de Glace",
+     "en": "Mer de Glace",
+     "es": "Mer de Glace",
+     "fr": "Mer de Glace"
+    },
+    {
+     "pt": "setembro de 1860",
+     "en": "September 1860",
+     "es": "septiembre de 1860",
+     "fr": "septembre 1860"
+    },
+    {
+     "pt": "Pasteur abriu 20 frascos a uns 2.000 metros. Só um estragou.",
+     "en": "Pasteur opened 20 flasks at about 2,000 metres. Only one spoiled.",
+     "es": "Pasteur abrió 20 frascos a unos 2.000 metros. Solo uno se estropeó.",
+     "fr": "Pasteur ouvrit 20 ballons à près de 2 000 mètres. Un seul s’altéra."
+    }
+   ],
+   [
+    48.8362,
+    2.3365,
+    "poi",
+    {
+     "pt": "Observatório de Paris",
+     "en": "Paris Observatory",
+     "es": "Observatorio de París",
+     "fr": "Observatoire de Paris"
+    },
+    {
+     "pt": "1860",
+     "en": "1860",
+     "es": "1860",
+     "fr": "1860"
+    },
+    {
+     "pt": "No pátio, 11 frascos em 11 estragaram. Nos porões, um em dez.",
+     "en": "In the courtyard, 11 flasks out of 11 spoiled. In the cellars, one in ten.",
+     "es": "En el patio, 11 de 11 frascos se estropearon. En los sótanos, uno de diez.",
+     "fr": "Dans la cour, 11 ballons sur 11 s’altérèrent. Dans les caves, un sur dix."
+    }
+   ],
+   [
+    42.6322,
+    0.6578,
+    "poi",
+    {
+     "pt": "Maciço da Maladeta (aprox.)",
+     "en": "Maladeta massif (approx.)",
+     "es": "Macizo de la Maladeta (aprox.)",
+     "fr": "Massif de la Maladeta (approx.)"
+    },
+    {
+     "pt": "agosto de 1863",
+     "en": "August 1863",
+     "es": "agosto de 1863",
+     "fr": "août 1863"
+    },
+    {
+     "pt": "Pouchet, Joly e Musset levaram oito frascos com caldo de feno. Todos se encheram de vida. O ponto marca o Aneto, o pico vizinho.",
+     "en": "Pouchet, Joly and Musset took eight flasks of hay broth. All filled with life. The point marks Aneto, the neighbouring peak.",
+     "es": "Pouchet, Joly y Musset llevaron ocho frascos con caldo de heno. Todos se llenaron de vida. El punto marca el Aneto, el pico vecino.",
+     "fr": "Pouchet, Joly et Musset emportèrent huit ballons d’infusion de foin. Tous se remplirent de vie. Le point marque l’Aneto, le sommet voisin."
+    }
+   ]
+  ]
+ },
+ "buache-humboldt-casiquiare": {
+  "v": {
+   "globo": [
+    -66.5,
+    2.5
+   ],
+   "gz": 3.6
+  },
+  "cap": {
+   "pt": "O Casiquiare sai do Orinoco e corre até o Rio Negro. A linha é simplificada.",
+   "en": "The Casiquiare leaves the Orinoco and runs to the Rio Negro. The line is simplified.",
+   "es": "El Casiquiare sale del Orinoco y corre hasta el Río Negro. La línea es simplificada.",
+   "fr": "Le Casiquiare quitte l’Orénoque et coule jusqu’au Rio Negro. Le tracé est simplifié."
+  },
+  "pts": [
+   [
+    3.1403,
+    -65.8802,
+    "poi",
+    {
+     "pt": "Onde o Orinoco se divide",
+     "en": "Where the Orinoco divides",
+     "es": "Donde se divide el Orinoco",
+     "fr": "Là où l’Orénoque se divise"
+    },
+    {
+     "pt": "21 de maio de 1800",
+     "en": "21 May 1800",
+     "es": "21 de mayo de 1800",
+     "fr": "21 mai 1800"
+    },
+    {
+     "pt": "A canoa de Humboldt sai do Casiquiare e entra no Orinoco. De 20% a 30% da água do alto Orinoco vai por aqui para o Amazonas.",
+     "en": "Humboldt’s canoe leaves the Casiquiare and enters the Orinoco. Between 20% and 30% of the upper Orinoco’s water goes this way to the Amazon.",
+     "es": "La canoa de Humboldt sale del Casiquiare y entra en el Orinoco. Entre el 20% y el 30% del agua del alto Orinoco va por aquí al Amazonas.",
+     "fr": "La pirogue de Humboldt quitte le Casiquiare et entre dans l’Orénoque. De 20 % à 30 % de l’eau du haut Orénoque passe par ici vers l’Amazone."
+    }
+   ],
+   [
+    2.0012,
+    -66.5319,
+    "poi",
+    {
+     "pt": "Médio Casiquiare",
+     "en": "Middle Casiquiare",
+     "es": "Casiquiare medio",
+     "fr": "Casiquiare moyen"
+    },
+    null,
+    {
+     "pt": "Trecho do canal numa imagem de satélite de 2019. O Casiquiare tem uns 356 quilômetros.",
+     "en": "A stretch of the channel in a 2019 satellite image. The Casiquiare is about 356 kilometres long.",
+     "es": "Tramo del canal en una imagen de satélite de 2019. El Casiquiare tiene unos 356 kilómetros.",
+     "fr": "Un tronçon du canal sur une image satellite de 2019. Le Casiquiare mesure environ 356 kilomètres."
+    }
+   ],
+   [
+    1.9032,
+    -67.05,
+    "poi",
+    {
+     "pt": "San Carlos de Río Negro (aprox.)",
+     "en": "San Carlos de Río Negro (approx.)",
+     "es": "San Carlos de Río Negro (aprox.)",
+     "fr": "San Carlos de Río Negro (approx.)"
+    },
+    {
+     "pt": "10 de maio de 1800",
+     "en": "10 May 1800",
+     "es": "10 de mayo de 1800",
+     "fr": "10 mai 1800"
+    },
+    {
+     "pt": "Perto daqui, Humboldt e Bonpland seguiram para a boca do Casiquiare.",
+     "en": "Near here, Humboldt and Bonpland set off for the mouth of the Casiquiare.",
+     "es": "Cerca de aquí, Humboldt y Bonpland partieron hacia la boca del Casiquiare.",
+     "fr": "Près d’ici, Humboldt et Bonpland partirent vers l’embouchure du Casiquiare."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -67.05,
+      1.9032
+     ],
+     [
+      -66.5319,
+      2.0012
+     ],
+     [
+      -65.8802,
+      3.1403
+     ]
+    ],
+    "#3d9be0",
+    "dash",
+    {
+     "pt": "O Casiquiare (simplificado)",
+     "en": "The Casiquiare (simplified)",
+     "es": "El Casiquiare (simplificado)",
+     "fr": "Le Casiquiare (simplifié)"
+    },
+    {
+     "pt": "Humboldt subiu o canal em 11 dias. O rio de verdade faz muitas curvas.",
+     "en": "Humboldt went up the channel in 11 days. The real river winds a great deal.",
+     "es": "Humboldt remontó el canal en 11 días. El río de verdad hace muchas curvas.",
+     "fr": "Humboldt remonta le canal en 11 jours. La vraie rivière fait beaucoup de méandres."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "shipton-hunt-everest-style": {
+  "v": {
+   "globo": [
+    86.925,
+    27.988
+   ],
+   "gz": 3.4
+  },
+  "cap": {
+   "pt": "A mesma montanha, pelos dois lados: o tibetano em 1935 e o nepalês em 1953.",
+   "en": "The same mountain from both sides: the Tibetan in 1935 and the Nepalese in 1953.",
+   "es": "La misma montaña por los dos lados: el tibetano en 1935 y el nepalí en 1953.",
+   "fr": "La même montagne par ses deux versants : le tibétain en 1935, le népalais en 1953."
+  },
+  "pts": [
+   [
+    27.9883,
+    86.9253,
+    "poi",
+    {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    {
+     "pt": "1935 e 1953",
+     "en": "1935 and 1953",
+     "es": "1935 y 1953",
+     "fr": "1935 et 1953"
+    },
+    {
+     "pt": "Em 1935, Shipton parou perto dos 7.000 metros, no lado norte. Em 29 de maio de 1953, Tenzing e Hillary chegaram ao topo pelo sul, na expedição de Hunt.",
+     "en": "In 1935 Shipton stopped at about 7,000 metres on the north side. On 29 May 1953 Tenzing and Hillary reached the top from the south, on Hunt’s expedition.",
+     "es": "En 1935, Shipton se detuvo cerca de los 7.000 metros, en el lado norte. El 29 de mayo de 1953, Tenzing y Hillary llegaron a la cumbre por el sur, en la expedición de Hunt.",
+     "fr": "En 1935, Shipton s’arrêta vers 7 000 mètres, versant nord. Le 29 mai 1953, Tenzing et Hillary atteignirent le sommet par le sud, dans l’expédition de Hunt."
+    }
+   ]
+  ]
+ },
+ "evans-wace-knossos-mycenae": {
+  "v": {
+   "globo": [
+    23.6,
+    36.6
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "Os três lugares da briga: Cnossos em Creta, Micenas e Pilos no continente.",
+   "en": "The three places in the argument: Knossos on Crete, Mycenae and Pylos on the mainland.",
+   "es": "Los tres lugares de la disputa: Cnosos en Creta, Micenas y Pilos en el continente.",
+   "fr": "Les trois lieux de la querelle : Cnossos en Crète, Mycènes et Pylos sur le continent."
+  },
+  "pts": [
+   [
+    37.7303,
+    22.7575,
+    "poi",
+    {
+     "pt": "Micenas",
+     "en": "Mycenae",
+     "es": "Micenas",
+     "fr": "Mycènes"
+    },
+    {
+     "pt": "1920 a 1923",
+     "en": "1920 to 1923",
+     "es": "1920 a 1923",
+     "fr": "1920 à 1923"
+    },
+    {
+     "pt": "Wace e Winifred Lamb puseram em ordem os grandes túmulos redondos. Os mais bem-feitos eram os mais novos.",
+     "en": "Wace and Winifred Lamb put the great round tombs in order. The finest were the latest.",
+     "es": "Wace y Winifred Lamb pusieron en orden las grandes tumbas redondas. Las mejor hechas eran las más nuevas.",
+     "fr": "Wace et Winifred Lamb mirent en ordre les grandes tombes rondes. Les mieux bâties étaient les plus récentes."
+    }
+   ],
+   [
+    35.2981,
+    25.1622,
+    "poi",
+    {
+     "pt": "Cnossos",
+     "en": "Knossos",
+     "es": "Cnosos",
+     "fr": "Cnossos"
+    },
+    {
+     "pt": "1900",
+     "en": "1900",
+     "es": "1900",
+     "fr": "1900"
+    },
+    {
+     "pt": "O palácio que Evans escavou, com milhares de inscrições. Em 1952 se soube que as contas em Linear B eram em grego.",
+     "en": "The palace Evans excavated, with thousands of inscriptions. In 1952 the Linear B accounts turned out to be in Greek.",
+     "es": "El palacio que excavó Evans, con miles de inscripciones. En 1952 se supo que las cuentas en Lineal B estaban en griego.",
+     "fr": "Le palais fouillé par Evans, avec des milliers d’inscriptions. En 1952, on sut que les comptes en linéaire B étaient en grec."
+    }
+   ],
+   [
+    37.0272,
+    21.695,
+    "poi",
+    {
+     "pt": "Palácio de Nestor, Pilos",
+     "en": "Palace of Nestor, Pylos",
+     "es": "Palacio de Néstor, Pilos",
+     "fr": "Palais de Nestor, Pylos"
+    },
+    {
+     "pt": "1939",
+     "en": "1939",
+     "es": "1939",
+     "fr": "1939"
+    },
+    {
+     "pt": "Na escavação de Blegen apareceram placas com a mesma escrita de Cnossos.",
+     "en": "In Blegen’s excavation, tablets turned up in the same script as at Knossos.",
+     "es": "En la excavación de Blegen aparecieron tablillas con la misma escritura de Cnosos.",
+     "fr": "Dans la fouille de Blegen apparurent des tablettes portant la même écriture qu’à Cnossos."
+    }
+   ]
+  ]
+ },
+ "thompson-knorozov-maya-writing": {
+  "v": {
+   "globo": [
+    -90.8,
+    17.4
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "As pedras que decidiram, em Piedras Negras e Palenque, e a cidade que Knorozov visitou.",
+   "en": "The stones that settled it, at Piedras Negras and Palenque, and the city Knorozov visited.",
+   "es": "Las piedras que decidieron, en Piedras Negras y Palenque, y la ciudad que visitó Knórozov.",
+   "fr": "Les pierres qui ont tranché, à Piedras Negras et Palenque, et la cité que visita Knorozov."
+  },
+  "pts": [
+   [
+    17.1667,
+    -91.2625,
+    "poi",
+    {
+     "pt": "Piedras Negras, Guatemala",
+     "en": "Piedras Negras, Guatemala",
+     "es": "Piedras Negras, Guatemala",
+     "fr": "Piedras Negras, Guatemala"
+    },
+    {
+     "pt": "1960",
+     "en": "1960",
+     "es": "1960",
+     "fr": "1960"
+    },
+    {
+     "pt": "As datas de mais de 40 pedras cabiam em vidas humanas. Tatiana Proskouriakoff viu ali nascimentos e subidas ao trono.",
+     "en": "The dates on more than 40 stones fitted human lifetimes. Tatiana Proskouriakoff saw births and accessions there.",
+     "es": "Las fechas de más de 40 piedras cabían en vidas humanas. Tatiana Proskouriakoff vio allí nacimientos y subidas al trono.",
+     "fr": "Les dates de plus de 40 pierres tenaient dans des vies humaines. Tatiana Proskouriakoff y vit des naissances et des avènements."
+    }
+   ],
+   [
+    17.4842,
+    -92.0464,
+    "poi",
+    {
+     "pt": "Palenque, México",
+     "en": "Palenque, Mexico",
+     "es": "Palenque, México",
+     "fr": "Palenque, Mexique"
+    },
+    {
+     "pt": "dezembro de 1973",
+     "en": "December 1973",
+     "es": "diciembre de 1973",
+     "fr": "décembre 1973"
+    },
+    {
+     "pt": "Linda Schele e Peter Mathews montaram em poucas horas a sequência de seis governantes.",
+     "en": "Within hours, Linda Schele and Peter Mathews put together a sequence of six rulers.",
+     "es": "Linda Schele y Peter Mathews armaron en pocas horas la secuencia de seis gobernantes.",
+     "fr": "En quelques heures, Linda Schele et Peter Mathews reconstituèrent la suite de six souverains."
+    }
+   ],
+   [
+    17.222,
+    -89.6237,
+    "poi",
+    {
+     "pt": "Tikal, Guatemala",
+     "en": "Tikal, Guatemala",
+     "es": "Tikal, Guatemala",
+     "fr": "Tikal, Guatemala"
+    },
+    {
+     "pt": "1990 e 1991",
+     "en": "1990 and 1991",
+     "es": "1990 y 1991",
+     "fr": "1990 et 1991"
+    },
+    {
+     "pt": "Knorozov conheceu a cidade na sua primeira viagem às terras maias, quase 40 anos depois do artigo.",
+     "en": "Knorozov saw the city on his first journey to Maya country, almost 40 years after his article.",
+     "es": "Knórozov conoció la ciudad en su primer viaje a tierras mayas, casi 40 años después del artículo.",
+     "fr": "Knorozov découvrit la cité lors de son premier voyage en terre maya, près de 40 ans après son article."
+    }
+   ]
+  ]
+ },
+ "stefansson-amundsen-friendly-arctic": {
+  "v": {
+   "globo": [
+    -172,
+    68
+   ],
+   "gz": 1.0
+  },
+  "cap": {
+   "pt": "De Nome, no Alasca, à ilha Wrangel, em setembro de 1921. A linha é simplificada.",
+   "en": "From Nome, Alaska, to Wrangel Island, in September 1921. The line is simplified.",
+   "es": "De Nome, en Alaska, a la isla de Wrangel, en septiembre de 1921. La línea es simplificada.",
+   "fr": "De Nome, en Alaska, à l’île Wrangel, en septembre 1921. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    71.1,
+    -179.6,
+    "poi",
+    {
+     "pt": "Ilha Wrangel",
+     "en": "Wrangel Island",
+     "es": "Isla de Wrangel",
+     "fr": "Île Wrangel"
+    },
+    {
+     "pt": "1921 a 1923",
+     "en": "1921 to 1923",
+     "es": "1921 a 1923",
+     "fr": "1921 à 1923"
+    },
+    {
+     "pt": "Cinco pessoas chegaram com comida para seis meses. Ada Blackjack foi a única a ser resgatada, em 20 de agosto de 1923. O ponto marca a ilha, não o acampamento.",
+     "en": "Five people arrived with food for six months. Ada Blackjack was the only one rescued, on 20 August 1923. The point marks the island, not the camp.",
+     "es": "Cinco personas llegaron con comida para seis meses. Ada Blackjack fue la única rescatada, el 20 de agosto de 1923. El punto marca la isla, no el campamento.",
+     "fr": "Cinq personnes arrivèrent avec six mois de vivres. Ada Blackjack fut la seule secourue, le 20 août 1923. Le point marque l’île, pas le campement."
+    }
+   ],
+   [
+    64.5,
+    -165.4,
+    "cid",
+    {
+     "pt": "Nome, Alasca",
+     "en": "Nome, Alaska",
+     "es": "Nome, Alaska",
+     "fr": "Nome, Alaska"
+    },
+    {
+     "pt": "9 de setembro de 1921",
+     "en": "9 September 1921",
+     "es": "9 de septiembre de 1921",
+     "fr": "9 septembre 1921"
+    },
+    {
+     "pt": "De onde o grupo partiu. Ada cresceu aqui, numa escola de missão.",
+     "en": "Where the party set out. Ada grew up here, in a mission school.",
+     "es": "De donde partió el grupo. Ada creció aquí, en una escuela de misión.",
+     "fr": "D’où partit le groupe. Ada grandit ici, dans une école de mission."
+    }
+   ],
+   [
+    70.9808,
+    -178.4908,
+    "poi",
+    {
+     "pt": "Ushakovskoye",
+     "en": "Ushakovskoye",
+     "es": "Ushakovskoye",
+     "fr": "Ushakovskoye"
+    },
+    {
+     "pt": "1926",
+     "en": "1926",
+     "es": "1926",
+     "fr": "1926"
+    },
+    {
+     "pt": "A colônia soviética fundada em agosto de 1926, com umas 60 pessoas. Foi deixada nos anos 1990.",
+     "en": "The Soviet settlement founded in August 1926, with some 60 people. It was abandoned in the 1990s.",
+     "es": "La colonia soviética fundada en agosto de 1926, con unas 60 personas. Fue abandonada en los años noventa.",
+     "fr": "La colonie soviétique fondée en août 1926, avec une soixantaine de personnes. Elle fut abandonnée dans les années 1990."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -165.4,
+      64.5
+     ],
+     [
+      -179.6,
+      71.1
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem de 1921",
+     "en": "The 1921 voyage",
+     "es": "El viaje de 1921",
+     "fr": "Le voyage de 1921"
+    },
+    {
+     "pt": "Linha simplificada. O navio parou antes na costa da Sibéria.",
+     "en": "Simplified line. The ship first called on the Siberian coast.",
+     "es": "Línea simplificada. El barco paró antes en la costa de Siberia.",
+     "fr": "Ligne simplifiée. Le navire fit d’abord escale sur la côte sibérienne."
+    },
+    [
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "takaki-mori-beriberi": {
+  "v": {
+   "globo": [
+    -160,
+    0
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "A volta pelo Pacífico feita pelo Ryujo e repetida pelo Tsukuba. As fontes dão os países, não todos os portos: as posições são aproximadas.",
+   "en": "The Pacific circuit sailed by the Ryujo and repeated by the Tsukuba. The sources give the countries, not every port: the positions are approximate.",
+   "es": "La vuelta por el Pacífico del Ryujo, repetida por el Tsukuba. Las fuentes dan los países, no todos los puertos: las posiciones son aproximadas.",
+   "fr": "Le tour du Pacifique du Ryujo, refait par le Tsukuba. Les sources donnent les pays, pas tous les ports : les positions sont approximatives."
+  },
+  "pts": [
+   [
+    35.68,
+    139.77,
+    "cid",
+    {
+     "pt": "Tóquio (Shinagawa)",
+     "en": "Tokyo (Shinagawa)",
+     "es": "Tokio (Shinagawa)",
+     "fr": "Tokyo (Shinagawa)"
+    },
+    {
+     "pt": "3 de fevereiro de 1884",
+     "en": "3 February 1884",
+     "es": "3 de febrero de 1884",
+     "fr": "3 février 1884"
+    },
+    {
+     "pt": "Partida do Tsukuba, com 333 homens e outro cardápio. Voltou em 16 de novembro sem nenhuma morte por beribéri. O ponto marca o centro de Tóquio.",
+     "en": "The Tsukuba sails with 333 men and a different menu. She returned on 16 November without a single death from beriberi. The point marks central Tokyo.",
+     "es": "Salida del Tsukuba, con 333 hombres y otro menú. Volvió el 16 de noviembre sin ninguna muerte por beriberi. El punto marca el centro de Tokio.",
+     "fr": "Départ du Tsukuba, avec 333 hommes et un autre menu. Il rentra le 16 novembre sans un seul mort du béribéri. Le point marque le centre de Tokyo."
+    }
+   ],
+   [
+    -41.0,
+    174.0,
+    "poi",
+    {
+     "pt": "Nova Zelândia (aprox.)",
+     "en": "New Zealand (approx.)",
+     "es": "Nueva Zelanda (aprox.)",
+     "fr": "Nouvelle-Zélande (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto marca o país, não o porto.",
+     "en": "A stop for both ships. The point marks the country, not the port.",
+     "es": "Escala de los dos barcos. El punto marca el país, no el puerto.",
+     "fr": "Escale des deux navires. Le point marque le pays, pas le port."
+    }
+   ],
+   [
+    -33.05,
+    -71.63,
+    "poi",
+    {
+     "pt": "Chile (aprox.)",
+     "en": "Chile (approx.)",
+     "es": "Chile (aprox.)",
+     "fr": "Chili (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto fica em Valparaíso, só como referência.",
+     "en": "A stop for both ships. The point is at Valparaíso, for reference only.",
+     "es": "Escala de los dos barcos. El punto está en Valparaíso, solo como referencia.",
+     "fr": "Escale des deux navires. Le point est à Valparaíso, à titre de repère."
+    }
+   ],
+   [
+    -12.05,
+    -77.15,
+    "poi",
+    {
+     "pt": "Peru (aprox.)",
+     "en": "Peru (approx.)",
+     "es": "Perú (aprox.)",
+     "fr": "Pérou (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto fica em Callao, só como referência.",
+     "en": "A stop for both ships. The point is at Callao, for reference only.",
+     "es": "Escala de los dos barcos. El punto está en El Callao, solo como referencia.",
+     "fr": "Escale des deux navires. Le point est à Callao, à titre de repère."
+    }
+   ],
+   [
+    21.31,
+    -157.86,
+    "poi",
+    {
+     "pt": "Havaí (aprox.)",
+     "en": "Hawaii (approx.)",
+     "es": "Hawái (aprox.)",
+     "fr": "Hawaï (approx.)"
+    },
+    {
+     "pt": "1883",
+     "en": "1883",
+     "es": "1883",
+     "fr": "1883"
+    },
+    {
+     "pt": "O Ryujo parou aqui com gente demais doente para seguir. Com carne e verdura nas refeições, os homens se recuperaram.",
+     "en": "The Ryujo halted here with too many men too ill to go on. With meat and vegetables in their meals, they recovered.",
+     "es": "El Ryujo se detuvo aquí con demasiados enfermos para seguir. Con carne y verduras en las comidas, los hombres se recuperaron.",
+     "fr": "Le Ryujo s’arrêta ici avec trop de malades pour continuer. Avec de la viande et des légumes aux repas, les hommes se rétablirent."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      139.77,
+      35.68
+     ],
+     [
+      174.0,
+      -41.0
+     ],
+     [
+      180,
+      -40.6
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      -180,
+      -40.6
+     ],
+     [
+      -71.63,
+      -33.05
+     ],
+     [
+      -77.15,
+      -12.05
+     ],
+     [
+      -157.86,
+      21.31
+     ],
+     [
+      -180,
+      26.4
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      180,
+      26.4
+     ],
+     [
+      139.77,
+      35.68
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     0
+    ]
+   ]
+  ]
+ },
+ "darwin-murray-coral-atolls": {
+  "v": {
+   "globo": [
+    170,
+    2
+   ],
+   "gz": 0.9
+  },
+  "cap": {
+   "pt": "Os dois atóis perfurados e a ilha para onde o povo de Enewetak foi levado.",
+   "en": "The two atolls that were drilled, and the one where the people of Enewetak were taken.",
+   "es": "Los dos atolones perforados y el lugar adonde llevaron al pueblo de Enewetak.",
+   "fr": "Les deux atolls forés et celui où fut emmené le peuple d’Enewetak."
+  },
+  "pts": [
+   [
+    -8.5156,
+    179.2008,
+    "poi",
+    {
+     "pt": "Funafuti, Tuvalu",
+     "en": "Funafuti, Tuvalu",
+     "es": "Funafuti, Tuvalu",
+     "fr": "Funafuti, Tuvalu"
+    },
+    {
+     "pt": "1896 a 1898",
+     "en": "1896 to 1898",
+     "es": "1896 a 1898",
+     "fr": "1896 à 1898"
+    },
+    {
+     "pt": "Te Vili o Tavita, a broca de David. O furo parou a 340 metros, ainda no coral.",
+     "en": "Te Vili o Tavita, David’s Drill. The hole stopped at 340 metres, still in coral.",
+     "es": "Te Vili o Tavita, el taladro de David. La perforación se detuvo a 340 metros, aún en coral.",
+     "fr": "Te Vili o Tavita, la foreuse de David. Le forage s’arrêta à 340 mètres, toujours dans le corail."
+    }
+   ],
+   [
+    11.5,
+    162.3333,
+    "poi",
+    {
+     "pt": "Enewetak, ilhas Marshall",
+     "en": "Enewetak, Marshall Islands",
+     "es": "Enewetak, islas Marshall",
+     "fr": "Enewetak, îles Marshall"
+    },
+    {
+     "pt": "1952",
+     "en": "1952",
+     "es": "1952",
+     "fr": "1952"
+    },
+    {
+     "pt": "Sob a ilha de Parry, a sonda achou basalto depois de 1.267 metros de calcário. O ponto marca o atol.",
+     "en": "Beneath Parry Island, the drill found basalt under 1,267 metres of limestone. The point marks the atoll.",
+     "es": "Bajo la isla de Parry, la sonda encontró basalto tras 1267 metros de caliza. El punto marca el atolón.",
+     "fr": "Sous l’île de Parry, la sonde trouva du basalte après 1 267 mètres de calcaire. Le point marque l’atoll."
+    }
+   ],
+   [
+    9.8222,
+    160.9,
+    "poi",
+    {
+     "pt": "Ujelang",
+     "en": "Ujelang",
+     "es": "Ujelang",
+     "fr": "Ujelang"
+    },
+    {
+     "pt": "1947 a 1980",
+     "en": "1947 to 1980",
+     "es": "1947 a 1980",
+     "fr": "1947 à 1980"
+    },
+    {
+     "pt": "Para cá foram levadas cerca de 150 pessoas de Enewetak, em dezembro de 1947, antes das bombas.",
+     "en": "About 150 people from Enewetak were brought here in December 1947, before the bombs.",
+     "es": "Aquí llevaron a unas 150 personas de Enewetak, en diciembre de 1947, antes de las bombas.",
+     "fr": "Environ 150 personnes d’Enewetak furent amenées ici en décembre 1947, avant les bombes."
+    }
+   ]
+  ]
+ },
+ "vital-brazil-calmette-antivenom": {
+  "v": {
+   "globo": [
+    -47.6,
+    -23.2
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Do consultório no interior ao instituto na capital.",
+   "en": "From the country practice to the institute in the state capital.",
+   "es": "Del consultorio en el interior al instituto en la capital.",
+   "fr": "Du cabinet de campagne à l’institut de la capitale."
+  },
+  "pts": [
+   [
+    -23.5664,
+    -46.7187,
+    "poi",
+    {
+     "pt": "Instituto Butantan, São Paulo",
+     "en": "Butantan Institute, São Paulo",
+     "es": "Instituto Butantan, São Paulo",
+     "fr": "Institut Butantan, São Paulo"
+    },
+    {
+     "pt": "desde 1901",
+     "en": "since 1901",
+     "es": "desde 1901",
+     "fr": "depuis 1901"
+    },
+    {
+     "pt": "Vital Brazil foi o primeiro diretor. As cobras chegavam de trem, em caixas de madeira, e o soro voltava pelo mesmo caminho.",
+     "en": "Vital Brazil was the first director. Snakes arrived by train in wooden boxes, and serum went back in return.",
+     "es": "Vital Brazil fue el primer director. Las serpientes llegaban en tren, en cajas de madera, y a cambio salía el suero.",
+     "fr": "Vital Brazil en fut le premier directeur. Les serpents arrivaient par le train, dans des caisses en bois, et le sérum repartait en échange."
+    }
+   ],
+   [
+    -22.8858,
+    -48.445,
+    "cid",
+    {
+     "pt": "Botucatu",
+     "en": "Botucatu",
+     "es": "Botucatu",
+     "fr": "Botucatu"
+    },
+    {
+     "pt": "1895",
+     "en": "1895",
+     "es": "1895",
+     "fr": "1895"
+    },
+    {
+     "pt": "Aqui Vital Brazil atendia lavradores picados por cobra e montou um pequeno laboratório em casa.",
+     "en": "Here Vital Brazil treated farm workers bitten by snakes and set up a small laboratory at home.",
+     "es": "Aquí Vital Brazil atendía a campesinos mordidos por serpientes y montó un pequeño laboratorio en casa.",
+     "fr": "Ici, Vital Brazil soignait des cultivateurs mordus par des serpents et installa un petit laboratoire chez lui."
+    }
+   ]
+  ]
+ },
+ "goodall-oakley-tool-makers": {
+  "v": {
+   "globo": [
+    29.63,
+    -4.77
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Gombe, à beira do lago Tanganica, na Tanzânia.",
+   "en": "Gombe, on the shore of Lake Tanganyika, in Tanzania.",
+   "es": "Gombe, a orillas del lago Tanganica, en Tanzania.",
+   "fr": "Gombe, au bord du lac Tanganyika, en Tanzanie."
+  },
+  "pts": [
+   [
+    -4.67,
+    29.63,
+    "poi",
+    {
+     "pt": "Parque Nacional de Gombe",
+     "en": "Gombe National Park",
+     "es": "Parque Nacional de Gombe",
+     "fr": "Parc national de Gombe"
+    },
+    {
+     "pt": "1960",
+     "en": "1960",
+     "es": "1960",
+     "fr": "1960"
+    },
+    {
+     "pt": "Aqui Jane Goodall viu David Greybeard pescar cupins com uma haste de capim. O ponto marca o parque, não o cupinzeiro.",
+     "en": "Here Jane Goodall saw David Greybeard fish for termites with a stem of grass. The point marks the park, not the mound.",
+     "es": "Aquí Jane Goodall vio a David Greybeard sacar termitas con un tallo de hierba. El punto marca el parque, no el termitero.",
+     "fr": "Ici, Jane Goodall vit David Greybeard pêcher des termites avec une tige d’herbe. Le point marque le parc, pas la termitière."
+    }
+   ]
+  ]
+ },
+ "newton-einstein-sobral-eclipse": {
+  "v": {
+   "globo": [
+    -16,
+    -1
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Os dois lugares de onde os britânicos fotografaram o mesmo eclipse, em 29 de maio de 1919.",
+   "en": "The two places from which the British photographed the same eclipse, on 29 May 1919.",
+   "es": "Los dos lugares desde los que los británicos fotografiaron el mismo eclipse, el 29 de mayo de 1919.",
+   "fr": "Les deux lieux d’où les Britanniques photographièrent la même éclipse, le 29 mai 1919."
+  },
+  "pts": [
+   [
+    -3.6861,
+    -40.3497,
+    "cid",
+    {
+     "pt": "Sobral, Ceará",
+     "en": "Sobral, Brazil",
+     "es": "Sobral, Brasil",
+     "fr": "Sobral, Brésil"
+    },
+    {
+     "pt": "29 de maio de 1919",
+     "en": "29 May 1919",
+     "es": "29 de mayo de 1919",
+     "fr": "29 mai 1919"
+    },
+    {
+     "pt": "Crommelin e Davidson fizeram aqui as melhores placas. O desvio deu 1,98 segundo de arco.",
+     "en": "Crommelin and Davidson took the best plates here. The shift came to 1.98 arcseconds.",
+     "es": "Crommelin y Davidson hicieron aquí las mejores placas. El desvío dio 1,98 segundos de arco.",
+     "fr": "Crommelin et Davidson firent ici les meilleures plaques. L’écart fut de 1,98 seconde d’arc."
+    }
+   ],
+   [
+    1.617,
+    7.4,
+    "poi",
+    {
+     "pt": "Ilha do Príncipe",
+     "en": "Príncipe Island",
+     "es": "Isla de Príncipe",
+     "fr": "Île de Principe"
+    },
+    {
+     "pt": "29 de maio de 1919",
+     "en": "29 May 1919",
+     "es": "29 de mayo de 1919",
+     "fr": "29 mai 1919"
+    },
+    {
+     "pt": "Eddington pegou nuvens na fazenda Sundy, no norte da ilha. O desvio deu 1,61, com margem grande. O ponto marca a ilha.",
+     "en": "Eddington met with cloud on the Sundy estate, in the north of the island. The shift came to 1.61, with a wide margin. The point marks the island.",
+     "es": "Eddington encontró nubes en la finca Sundy, al norte de la isla. El desvío dio 1,61, con un margen grande. El punto marca la isla.",
+     "fr": "Eddington eut des nuages à la plantation Sundy, au nord de l’île. L’écart fut de 1,61, avec une grande marge. Le point marque l’île."
+    }
+   ]
+  ]
+ },
+ "leopold-leopold-wolves": {
+  "v": {
+   "globo": [
+    -109.2,
+    32.2
+   ],
+   "gz": 1.8
+  },
+  "cap": {
+   "pt": "Os lugares das duas ideias de Leopold. As posições no Arizona e na Sierra Madre são aproximadas.",
+   "en": "The places behind Leopold’s two ideas. The positions in Arizona and the Sierra Madre are approximate.",
+   "es": "Los lugares de las dos ideas de Leopold. Las posiciones en Arizona y en la Sierra Madre son aproximadas.",
+   "fr": "Les lieux des deux idées de Leopold. Les positions en Arizona et dans la Sierra Madre sont approximatives."
+  },
+  "pts": [
+   [
+    29.9,
+    -108.4,
+    "poi",
+    {
+     "pt": "Rio Gavilán, Sierra Madre (aprox.)",
+     "en": "Rio Gavilán, Sierra Madre (approx.)",
+     "es": "Río Gavilán, Sierra Madre (aprox.)",
+     "fr": "Río Gavilán, Sierra Madre (approx.)"
+    },
+    {
+     "pt": "1936",
+     "en": "1936",
+     "es": "1936",
+     "fr": "1936"
+    },
+    {
+     "pt": "Aqui Leopold caçou com arco, em setembro de 1936. Os lobos continuavam na serra. Ele escreveu que só então viu uma terra sadia.",
+     "en": "Here Leopold hunted with a bow in September 1936. The wolves were still in the hills. Only then, he wrote, did he see healthy land.",
+     "es": "Aquí Leopold cazó con arco, en septiembre de 1936. Los lobos seguían en la sierra. Escribió que solo entonces vio una tierra sana.",
+     "fr": "Ici, Leopold chassa à l’arc en septembre 1936. Les loups étaient toujours là. Il écrivit qu’il vit alors pour la première fois une terre saine."
+    }
+   ],
+   [
+    33.7,
+    -109.5,
+    "poi",
+    {
+     "pt": "Rio Black, Arizona (aprox.)",
+     "en": "Black River, Arizona (approx.)",
+     "es": "Río Black, Arizona (aprox.)",
+     "fr": "Black River, Arizona (approx.)"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Segundo a historiadora Susan Flader, foi num paredão deste rio que Leopold e o guarda Wheatley atiraram nos lobos.",
+     "en": "According to the historian Susan Flader, it was from a cliff above this river that Leopold and the ranger Wheatley shot at the wolves.",
+     "es": "Según la historiadora Susan Flader, fue desde un paredón de este río que Leopold y el guarda Wheatley dispararon a los lobos.",
+     "fr": "Selon l’historienne Susan Flader, c’est d’une falaise de cette rivière que Leopold et le garde Wheatley tirèrent sur les loups."
+    }
+   ],
+   [
+    43.0731,
+    -89.4012,
+    "cid",
+    {
+     "pt": "Madison, Wisconsin",
+     "en": "Madison, Wisconsin",
+     "es": "Madison, Wisconsin",
+     "fr": "Madison, Wisconsin"
+    },
+    {
+     "pt": "1944",
+     "en": "1944",
+     "es": "1944",
+     "fr": "1944"
+    },
+    {
+     "pt": "Leopold era professor aqui quando escreveu que estava errado.",
+     "en": "Leopold was a professor here when he wrote that he had been wrong.",
+     "es": "Leopold era profesor aquí cuando escribió que se había equivocado.",
+     "fr": "Leopold était professeur ici quand il écrivit qu’il avait eu tort."
+    }
+   ]
+  ]
+ },
+ "carson-white-stevens-ddt": {
+  "v": {
+   "globo": [
+    -65.9,
+    47.0
+   ],
+   "gz": 2.6
+  },
+  "cap": {
+   "pt": "O rio onde os biólogos contaram os salmões depois do DDT. A posição do braço noroeste é aproximada.",
+   "en": "The river where biologists counted the salmon after the DDT. The position of the northwest branch is approximate.",
+   "es": "El río donde los biólogos contaron los salmones después del DDT. La posición del brazo noroeste es aproximada.",
+   "fr": "La rivière où des biologistes comptèrent les saumons après le DDT. La position de la branche nord-ouest est approximative."
+  },
+  "pts": [
+   [
+    47.1,
+    -65.9,
+    "poi",
+    {
+     "pt": "Braço noroeste do Miramichi (aprox.)",
+     "en": "Northwest Miramichi (approx.)",
+     "es": "Brazo noroeste del Miramichi (aprox.)",
+     "fr": "Miramichi Nord-Ouest (approx.)"
+    },
+    {
+     "pt": "1954",
+     "en": "1954",
+     "es": "1954",
+     "fr": "1954"
+    },
+    {
+     "pt": "Dos salmões nascidos na primavera do DDT, nenhum sobrou. Dos mais velhos, um em cada seis.",
+     "en": "Of the salmon hatched in the spring of the DDT, none was left. Of the older ones, one in six.",
+     "es": "De los salmones nacidos en la primavera del DDT no quedó ninguno. De los mayores, uno de cada seis.",
+     "fr": "Des saumons nés le printemps du DDT, il n’en resta aucun. Des plus âgés, un sur six."
+    }
+   ]
+  ]
+ },
+ "lutz-gildersleeve-un-charter": {
+  "v": {
+   "globo": [
+    -85,
+    12
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "A cidade da conferência e os países das três latino-americanas que puxaram a palavra “mulheres”.",
+   "en": "The conference city and the countries of the three Latin American women who pushed for the word “women”.",
+   "es": "La ciudad de la conferencia y los países de las tres latinoamericanas que impulsaron la palabra “mujeres”.",
+   "fr": "La ville de la conférence et les pays des trois Latino-Américaines qui portèrent le mot « femmes »."
+  },
+  "pts": [
+   [
+    37.7793,
+    -122.4207,
+    "cid",
+    {
+     "pt": "San Francisco",
+     "en": "San Francisco",
+     "es": "San Francisco",
+     "fr": "San Francisco"
+    },
+    {
+     "pt": "1945",
+     "en": "1945",
+     "es": "1945",
+     "fr": "1945"
+    },
+    {
+     "pt": "Aqui, de abril a junho, 50 países escreveram a Carta da ONU. Ela foi assinada em 26 de junho.",
+     "en": "Here, from April to June, 50 countries wrote the UN Charter. It was signed on 26 June.",
+     "es": "Aquí, de abril a junio, 50 países escribieron la Carta de la ONU. Se firmó el 26 de junio.",
+     "fr": "Ici, d’avril à juin, 50 pays écrivirent la Charte de l’ONU. Elle fut signée le 26 juin."
+    }
+   ],
+   [
+    -22.9056,
+    -43.2261,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    null,
+    {
+     "pt": "Bertha Lutz trabalhava aqui, no Museu Nacional.",
+     "en": "Bertha Lutz worked here, at the National Museum.",
+     "es": "Bertha Lutz trabajaba aquí, en el Museo Nacional.",
+     "fr": "Bertha Lutz travaillait ici, au Musée national."
+    }
+   ],
+   [
+    18.4861,
+    -69.9312,
+    "cid",
+    {
+     "pt": "Santo Domingo",
+     "en": "Santo Domingo",
+     "es": "Santo Domingo",
+     "fr": "Saint-Domingue"
+    },
+    null,
+    {
+     "pt": "O ponto marca a capital do país de Minerva Bernardino, a República Dominicana.",
+     "en": "The point marks the capital of Minerva Bernardino’s country, the Dominican Republic.",
+     "es": "El punto marca la capital del país de Minerva Bernardino, la República Dominicana.",
+     "fr": "Le point marque la capitale du pays de Minerva Bernardino, la République dominicaine."
+    }
+   ],
+   [
+    -34.9011,
+    -56.1645,
+    "cid",
+    {
+     "pt": "Montevidéu",
+     "en": "Montevideo",
+     "es": "Montevideo",
+     "fr": "Montevideo"
+    },
+    null,
+    {
+     "pt": "O ponto marca a capital do país de Isabel Pinto de Vidal e de Paulina Luisi, o Uruguai.",
+     "en": "The point marks the capital of Uruguay, the country of Isabel Pinto de Vidal and Paulina Luisi.",
+     "es": "El punto marca la capital del país de Isabel Pinto de Vidal y de Paulina Luisi, Uruguay.",
+     "fr": "Le point marque la capitale de l’Uruguay, le pays d’Isabel Pinto de Vidal et de Paulina Luisi."
+    }
+   ]
+  ]
+ },
+ "alvarez-officer-dinosaurs": {
+  "v": {
+   "globo": [
+    -10,
+    30
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "A argila, a cratera e a lava: as três peças da briga. O ponto da Índia é aproximado.",
+   "en": "The clay, the crater and the lava: the three pieces of the argument. The point in India is approximate.",
+   "es": "La arcilla, el cráter y la lava: las tres piezas de la disputa. El punto de la India es aproximado.",
+   "fr": "L’argile, le cratère et la lave : les trois pièces de la querelle. Le point en Inde est approximatif."
+  },
+  "pts": [
+   [
+    21.4,
+    -89.5167,
+    "poi",
+    {
+     "pt": "Cratera de Chicxulub",
+     "en": "Chicxulub crater",
+     "es": "Cráter de Chicxulub",
+     "fr": "Cratère de Chicxulub"
+    },
+    {
+     "pt": "1978, 1991 e 2016",
+     "en": "1978, 1991 and 2016",
+     "es": "1978, 1991 y 2016",
+     "fr": "1978, 1991 et 2016"
+    },
+    {
+     "pt": "Vista de avião por quem buscava petróleo, ligada à extinção em 1991 e perfurada no mar em 2016. Uma parte fica em terra, com um anel de cenotes na borda.",
+     "en": "Detected from a plane by people looking for oil, linked to the extinction in 1991 and drilled at sea in 2016. Part of it lies on land, with a ring of cenotes along the rim.",
+     "es": "Detectado desde un avión por gente que buscaba petróleo, unido a la extinción en 1991 y perforado en el mar en 2016. Una parte está en tierra, con un anillo de cenotes en el borde.",
+     "fr": "Repéré d’avion par des chercheurs de pétrole, relié à l’extinction en 1991 et foré en mer en 2016. Une partie est à terre, avec un anneau de cénotes sur le bord."
+    }
+   ],
+   [
+    43.3517,
+    12.58,
+    "cid",
+    {
+     "pt": "Gubbio, Itália",
+     "en": "Gubbio, Italy",
+     "es": "Gubbio, Italia",
+     "fr": "Gubbio, Italie"
+    },
+    {
+     "pt": "1977",
+     "en": "1977",
+     "es": "1977",
+     "fr": "1977"
+    },
+    {
+     "pt": "Aqui Walter Alvarez recolheu a argila com irídio demais.",
+     "en": "Here Walter Alvarez collected the clay with too much iridium.",
+     "es": "Aquí Walter Alvarez recogió la arcilla con demasiado iridio.",
+     "fr": "Ici, Walter Alvarez préleva l’argile trop riche en iridium."
+    }
+   ],
+   [
+    18.5,
+    74.5,
+    "poi",
+    {
+     "pt": "Lavas do Decã, Índia (aprox.)",
+     "en": "Deccan lavas, India (approx.)",
+     "es": "Lavas del Decán, India (aprox.)",
+     "fr": "Laves du Deccan, Inde (approx.)"
+    },
+    null,
+    {
+     "pt": "As erupções que Officer e Drake culpavam. O papel delas ainda se discute.",
+     "en": "The eruptions blamed by Officer and Drake. Their role is still debated.",
+     "es": "Las erupciones a las que culpaban Officer y Drake. Su papel aún se discute.",
+     "fr": "Les éruptions accusées par Officer et Drake. Leur rôle se discute encore."
+    }
+   ]
+  ]
+ },
+ "rayleigh-raman-blue-sea": {
+  "v": {
+   "globo": [
+    35,
+    30
+   ],
+   "gz": 0.45
+  },
+  "cap": {
+   "pt": "A volta de Raman, de Southampton a Bombaim, em 1921. A linha é simplificada.",
+   "en": "Raman’s voyage home, from Southampton to Bombay, in 1921. The line is simplified.",
+   "es": "El regreso de Raman, de Southampton a Bombay, en 1921. La línea es simplificada.",
+   "fr": "Le retour de Raman, de Southampton à Bombay, en 1921. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    35.2,
+    20,
+    "poi",
+    {
+     "pt": "Mar Mediterrâneo",
+     "en": "Mediterranean Sea",
+     "es": "Mar Mediterráneo",
+     "fr": "Mer Méditerranée"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Aqui Raman começou a olhar a água pelo prisma. O ponto marca a rota, não um lugar exato.",
+     "en": "Here Raman began looking at the water through the prism. The point marks the route, not an exact spot.",
+     "es": "Aquí Raman empezó a mirar el agua por el prisma. El punto marca la ruta, no un lugar exacto.",
+     "fr": "Ici, Raman commença à regarder l’eau à travers le prisme. Le point marque la route, pas un lieu exact."
+    }
+   ],
+   [
+    50.9,
+    -1.4,
+    "cid",
+    {
+     "pt": "Southampton",
+     "en": "Southampton",
+     "es": "Southampton",
+     "fr": "Southampton"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Partida do Narkunda, em setembro.",
+     "en": "Departure of the Narkunda, in September.",
+     "es": "Salida del Narkunda, en septiembre.",
+     "fr": "Départ du Narkunda, en septembre."
+    }
+   ],
+   [
+    20,
+    38.5,
+    "poi",
+    {
+     "pt": "Mar Vermelho",
+     "en": "Red Sea",
+     "es": "Mar Rojo",
+     "fr": "Mer Rouge"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Mais observações com o prisma. O ponto marca a rota.",
+     "en": "More observations with the prism. The point marks the route.",
+     "es": "Más observaciones con el prisma. El punto marca la ruta.",
+     "fr": "D’autres observations au prisme. Le point marque la route."
+    }
+   ],
+   [
+    12.75,
+    45.0,
+    "cid",
+    {
+     "pt": "Áden",
+     "en": "Aden",
+     "es": "Adén",
+     "fr": "Aden"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Daqui seguiu a primeira das cartas de bordo de Raman à revista Nature, sobre outro assunto.",
+     "en": "From here went the first of Raman’s shipboard letters to Nature, on another subject.",
+     "es": "Desde aquí salió la primera de las cartas de a bordo de Raman a la revista Nature, sobre otro asunto.",
+     "fr": "D’ici partit la première des lettres de bord de Raman à la revue Nature, sur un autre sujet."
+    }
+   ],
+   [
+    18.95,
+    72.8,
+    "cid",
+    {
+     "pt": "Bombaim, hoje Mumbai",
+     "en": "Bombay, now Mumbai",
+     "es": "Bombay, hoy Mumbai",
+     "fr": "Bombay, aujourd’hui Mumbai"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "A carta “A cor do mar” leva como endereço o navio Narkunda no porto de Bombaim.",
+     "en": "The letter “The Colour of the Sea” gives as its address the ship Narkunda in Bombay harbour.",
+     "es": "La carta “El color del mar” lleva como dirección el barco Narkunda en el puerto de Bombay.",
+     "fr": "La lettre « La couleur de la mer » porte pour adresse le navire Narkunda, port de Bombay."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -1.4,
+      50.9
+     ],
+     [
+      -6.5,
+      48.5
+     ],
+     [
+      -10,
+      43
+     ],
+     [
+      -9.8,
+      37
+     ],
+     [
+      -5.6,
+      35.95
+     ],
+     [
+      3,
+      37.8
+     ],
+     [
+      11,
+      37.6
+     ],
+     [
+      20,
+      35.2
+     ],
+     [
+      30,
+      32.3
+     ],
+     [
+      32.4,
+      31.3
+     ],
+     [
+      32.55,
+      29.95
+     ],
+     [
+      34,
+      27.5
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      42.8,
+      13.6
+     ],
+     [
+      43.4,
+      12.5
+     ],
+     [
+      45.0,
+      12.75
+     ],
+     [
+      55,
+      14.5
+     ],
+     [
+      72.8,
+      18.95
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A viagem do Narkunda",
+     "en": "The voyage of the Narkunda",
+     "es": "El viaje del Narkunda",
+     "fr": "La traversée du Narkunda"
+    },
+    {
+     "pt": "Quinze dias, pelo canal de Suez. A linha é simplificada.",
+     "en": "Fifteen days, through the Suez Canal. The line is simplified.",
+     "es": "Quince días, por el canal de Suez. La línea es simplificada.",
+     "fr": "Quinze jours, par le canal de Suez. La ligne est simplifiée."
+    },
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ]
+  ]
+ },
+ "wu-mesny-plague-masks": {
+  "v": {
+   "globo": [
+    123,
+    45
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A peste entrou pela fronteira, chegou a Harbin e terminou num congresso em Shenyang.",
+   "en": "The plague came in at the border, reached Harbin and ended in a conference at Shenyang.",
+   "es": "La peste entró por la frontera, llegó a Harbin y terminó en un congreso en Shenyang.",
+   "fr": "La peste entra par la frontière, gagna Harbin et finit par un congrès à Shenyang."
+  },
+  "pts": [
+   [
+    45.79,
+    126.65,
+    "cid",
+    {
+     "pt": "Fujiadian, Harbin (aprox.)",
+     "en": "Fujiadian, Harbin (approx.)",
+     "es": "Fujiadian, Harbin (aprox.)",
+     "fr": "Fujiadian, Harbin (approx.)"
+    },
+    {
+     "pt": "1910 e 1911",
+     "en": "1910 and 1911",
+     "es": "1910 y 1911",
+     "fr": "1910 et 1911"
+    },
+    {
+     "pt": "O bairro mais atingido, hoje distrito de Daowai. Aqui Wu achou o bacilo, e aqui a cremação começou em 31 de janeiro.",
+     "en": "The hardest-hit area, now Daowai district. Here Wu found the bacillus, and here the cremation began on 31 January.",
+     "es": "El barrio más golpeado, hoy distrito de Daowai. Aquí Wu halló el bacilo, y aquí empezó la cremación el 31 de enero.",
+     "fr": "Le quartier le plus touché, aujourd’hui district de Daowai. Ici, Wu trouva le bacille, et la crémation commença le 31 janvier."
+    }
+   ],
+   [
+    49.6,
+    117.43,
+    "cid",
+    {
+     "pt": "Manzhouli",
+     "en": "Manzhouli",
+     "es": "Manzhouli",
+     "fr": "Manzhouli"
+    },
+    {
+     "pt": "1910",
+     "en": "1910",
+     "es": "1910",
+     "fr": "1910"
+    },
+    {
+     "pt": "Dois comerciantes de peles morreram numa hospedaria daqui cerca de dois meses antes da chegada de Wu a Harbin.",
+     "en": "Two fur traders died at an inn here about two months before Wu reached Harbin.",
+     "es": "Dos comerciantes de pieles murieron en una posada de aquí unos dos meses antes de que Wu llegara a Harbin.",
+     "fr": "Deux marchands de fourrures moururent dans une auberge d’ici environ deux mois avant l’arrivée de Wu à Harbin."
+    }
+   ],
+   [
+    41.8,
+    123.43,
+    "cid",
+    {
+     "pt": "Shenyang, então Mukden",
+     "en": "Shenyang, then Mukden",
+     "es": "Shenyang, entonces Mukden",
+     "fr": "Shenyang, alors Moukden"
+    },
+    {
+     "pt": "1911",
+     "en": "1911",
+     "es": "1911",
+     "fr": "1911"
+    },
+    {
+     "pt": "Em abril, médicos de 11 países estudaram aqui o que tinha acontecido.",
+     "en": "In April, doctors from 11 countries met here to study what had happened.",
+     "es": "En abril, médicos de 11 países estudiaron aquí lo ocurrido.",
+     "fr": "En avril, des médecins de 11 pays étudièrent ici ce qui s’était passé."
+    }
+   ]
+  ]
  }
 }

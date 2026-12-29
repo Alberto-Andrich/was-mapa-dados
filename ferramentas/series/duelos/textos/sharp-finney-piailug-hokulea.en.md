@@ -1,7 +1,7 @@
 ---
 slug: sharp-finney-piailug-hokulea
 idioma: en
-estado: "written from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Sharp vs. Finney and Piailug: the canoe Hōkūleʻa"
 pergunta: "Could people cross the Pacific on purpose, without instruments?"
@@ -71,13 +71,13 @@ Mau steered by the point where each star rises, by the Sun, the Moon and the rol
 
 David Lewis, who was recording the method, feared they were off course. Mau stayed calm. On the thirtieth day he said that they would reach the first islands the next day. White terns appeared, a sign of land. They sighted the atoll of Mataiva.
 
-On 4 June, 34 days after leaving, Hōkūleʻa entered Papeete. More than 17,000 people were waiting, over half the island.
+On 4 June, 34 days after leaving, Hōkūleʻa entered Papeete. More than 17,000 people were waiting.
 
 Sharp was wrong about the limit he set for navigators. He never saw the answer: he had died two years earlier.
 
 ## What was left of the argument
 
-Sharp asked a good question: how do we know that anyone went on purpose? It forced the others to test it. The computer answered first. In 1973 a simulation of drifting canoes showed that reaching Hawaiʻi or New Zealand on wind and current alone was close to impossible.
+Sharp asked a good question: how do we know that anyone went on purpose? It forced the others to test it. The computer answered first. A simulation of drifting canoes, published in 1973, showed that reaching Hawaiʻi or New Zealand on wind and current alone was close to impossible.
 
 The voyage had its price. Crew member Billy Richards said that there were two voyages on board. For some it was a scientific experiment. For many Hawaiians it was a reunion with their own culture. The tension turned into a fight after landfall. Mau left, and the canoe went home with modern instruments, in 22 days. Later the crew were reconciled.
 
@@ -104,6 +104,7 @@ What remained was bigger than the dispute. The canoe went on sailing, with peopl
 - Christina Thompson, excerpt from *Sea People*, with the departure, the escort boat and the arrival: [Popular Science](https://www.popsci.com/sea-people-excerpt/)
 - How the canoe was built: [Polynesian Voyaging Society](https://archive.hokulea.com/build.html)
 - The project and the method: [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian8.html)
+- What Sharp accepted and what he rejected: [PBS, Wayfinders](https://www.pbs.org/wayfinders/polynesian5.html)
 - Andrew Sharp, dates and ideas: [Reed Gallery, Dunedin](https://www.reedgallery.co.nz/exhibitions/treasury-of-pacific/2)
 - Taumako and Koloso Kaveia: [University of Hawaiʻi](https://hawaii.edu/malamalama/2008/05/f2-voyaging.html)
 

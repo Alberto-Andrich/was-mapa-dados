@@ -1,7 +1,7 @@
 ---
 slug: buache-humboldt-casiquiare
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Buache contre Humboldt : la rivière qui relie deux fleuves"
 pergunta: "L’Orénoque et l’Amazone se rejoignent-ils ?"
@@ -57,7 +57,7 @@ Les voyageurs sont [Alexander von Humboldt](/explorers/alexander-von-humboldt) e
 ### Philippe Buache
 **Des chaînes de montagnes séparent les grands bassins. Qui parle d’une rivière entre eux a dû porter sa pirogue par voie de terre.**
 
-Le 15 novembre 1752, Buache lut à l’Académie de Paris une idée belle et ambitieuse. La Terre aurait une charpente de montagnes, reliée d’un continent à l’autre, et chaque grand bassin tiendrait dans son cadre. Selon cette règle, il devait y avoir une chaîne entre l’Orénoque et l’Amazone. Il la dessina. Les récits d’un passage par eau ne le convainquirent pas : les habitants, disait-il, portaient de légères pirogues d’une rivière à l’autre.
+Le 15 novembre 1752, Buache lut à l’Académie de Paris une idée belle et ambitieuse. La Terre aurait une charpente de montagnes, reliée d’un continent à l’autre, et chaque grand bassin tiendrait dans son cadre. Selon cette règle, il devait y avoir une chaîne entre l’Orénoque et l’Amazone. Elle figure sur une carte de la Guyane au nom de Buache. Les récits d’un passage par eau ne le convainquirent pas : les habitants, disait-il, portaient de légères pirogues d’une rivière à l’autre.
 
 ### Alexander von Humboldt
 **Une rivière ne se décide pas dans un bureau. Il faut y aller en pirogue et relever sa position aux étoiles.**
@@ -76,7 +76,7 @@ Les mesures actuelles donnent au Casiquiare environ 356 kilomètres. Il quitte l
 
 ## Ce qu’il reste de la querelle
 
-Buache avait une raison honnête. Chercher un ordre dans le relief de la Terre, c’est de la bonne science, et la carte blanche appelait une hypothèse. Son erreur fut de traiter l’hypothèse comme une preuve, et la parole des habitants comme une méprise.
+Buache avait une raison honnête. Chercher un ordre dans le relief de la Terre, c’est de la bonne science, et la carte blanche appelait une hypothèse. Son erreur fut de traiter l’hypothèse comme une preuve, et la parole des habitants comme une méprise. Un doute demeure sur l’auteur : l’étude que nous avons lue donne à Philippe la carte où figure la chaîne, mais son neveu Jean-Nicolas cartographia aussi la Guyane, et nous n’avons pas pu établir lequel des deux l’a dessinée.
 
 Humboldt n’est pas arrivé là tout seul non plus. Román avait déjà engagé des guides autochtones de la région de la rivière Cunucunuma, qu’il appela Makiritare. Ce sont les [Ye’kuana](/paises/venezuela), navigateurs et commerçants qui vivent toujours dans la région. L’étude que nous avons lue les décrit comme d’excellents navigateurs. Pour eux, la question qui occupait Paris était une route de voyage.
 
@@ -103,6 +103,7 @@ Et la rivière ne s’est pas arrêtée. Une étude de 2018 soutient que le Casi
 - Bernard Debarbieux, les théories opposées de Buache et de Humboldt sur les montagnes : [Université de Genève](https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download)
 - Le canal aujourd’hui, sa longueur, son eau et la capture de l’Orénoque : [revue Water, 2019, PDF](https://mdpi-res.com/d_attachment/water/water-11-02068/article_deploy/water-11-02068-v2.pdf)
 - Román en 1744 et les Ye’kuana : [University of California Press, sur Project MUSE](https://muse.jhu.edu/books/9780520910638/9780520910638-6.pdf)
+- La carte générale de la Guyane de Jean-Nicolas Buache, le neveu : [université de Pennsylvanie](https://dia.upenn.edu/es/maps/CNT0127)
 
 ## Liens internes
 

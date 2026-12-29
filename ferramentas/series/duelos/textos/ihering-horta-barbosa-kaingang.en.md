@@ -1,11 +1,11 @@
 ---
 slug: ihering-horta-barbosa-kaingang
 idioma: en
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Ihering v Horta Barbosa: the Kaingang’s right to live"
+titulo: "Ihering vs. Horta Barbosa: the Kaingang’s right to live"
 pergunta: "Is a railway worth more than the life of a people?"
-titulo-seo: "Ihering v Horta Barbosa: the Kaingang and a railway | WAS"
+titulo-seo: "Ihering vs. Horta Barbosa: the Kaingang and a railway | WAS"
 descricao-seo: "In 1907 the head of São Paulo’s museum wrote of exterminating the Kaingang. Horta Barbosa answered in an open letter. What each side cost the people."
 chapeu: "Duel of Ideas · Brazil"
 lado-a: "Hermann von Ihering (1850 to 1930), German zoologist, director of the Museu Paulista"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1908: 12 October is the date of Sílvio de Almeida’s protest and Horta Barbosa’s open letter"
   - "1910: Brazil creates its Indian Protection Service"
   - "1912: on 19 March, the first Kaingang group accepts contact"
-  - "1916: the survivors are moved to Icatu and Vanuíre"
+  - "1916: the camp is broken up, and the survivors end up in two areas, Icatu and Vanuíre"
 imagens:
   - arquivo: "Índios Kaingangs em aldeamento - Chefe Remakê e Índia Vanuíre.jpg"
     uso: "abertura, se passar na olhada: grupo kaingang, com o chefe Remakê e Vanuíre, segundo o título do Commons"
@@ -71,7 +71,7 @@ Horta Barbosa was a schoolteacher and the official speaker of the Campinas Centr
 
 No measurement could settle this. Ihering replied on 20 October, in the same paper: the life of the backwoodsman and the settler “is worth more to us than that of the *bugre*”. *Bugre* was the slur of the day. The Campinas centre passed a motion of protest unanimously.
 
-In 1910 the government created the Indian Protection Service, with [Rondon](/explorers/candido-rondon) at its head. Horta Barbosa was its inspector in São Paulo. The following year five Kaingang who had been enslaved by land-grabbers were freed, and they became go-betweens alongside Vanuíre. On 19 March 1912 the first group accepted contact.
+In 1910 the government created the Indian Protection Service. [Rondon](/explorers/candido-rondon) was its first director. Horta Barbosa was its inspector in São Paulo. The following year five Kaingang who had been enslaved by land-grabbers were freed, and they became go-betweens alongside Vanuíre. On 19 March 1912 the first group accepted contact.
 
 This was a question of values, which does not make it a draw. Extermination is not an opinion. Ihering was wrong, and what he defended was already being done with guns.
 
@@ -79,7 +79,7 @@ This was a question of values, which does not make it a draw. Extermination is n
 
 Contact brought influenza and measles. Horta Barbosa himself recorded that half of those Kaingang died of influenza. A 1984 study by Borelli estimates about 1,200 people before 1912, some 700 at contact and 200 in 1916. Four chiefs had gone to the camp: Congue Hui, Rugrê, Doquê and Charim. Only Charim survived.
 
-In 1916, under pressure from coffee interests, the camp was broken up. Those who were left went to two small areas, Icatu and Vanuíre. The historian Niminon Pinheiro writes that Horta Barbosa, as inspector, favoured land speculators, and that officials who were friends of the Indians were moved away. Protection saved people from bullets. It also cleared the land for coffee and the railway.
+In 1916, under pressure from coffee interests, the camp was broken up. Those who were left ended up in two small areas, Icatu and Vanuíre. The historian Niminon Pinheiro writes that Horta Barbosa, as inspector, favoured land speculators, and that officials friendly to the Indigenous people were moved away. Protection saved people from bullets. It also cleared the land for coffee and the railway.
 
 In 1911 Ihering called the constant extermination of Indigenous people a national disgrace. In the same text he justified the killings committed by farmers.
 
@@ -102,6 +102,7 @@ In 1911 Ihering called the constant extermination of Indigenous people a nationa
 - David Stauffer, Ihering’s reply and the Campinas protest (in Portuguese): [Revista de História, 44](https://revistas.usp.br/revhistoria/article/download/120147/117348)
 - Daniel da Silva Klein, the war against the Kaingang (in Portuguese): [Faces da História, Unesp](https://pem.assis.unesp.br/index.php/facesdahistoria/fr/article/view/4102/3341)
 - Rubens Arantes Correa, the railway and the Kaingang, 2021 (in Portuguese): [Unisinos](https://revistas.unisinos.br/rla/index.php/rla/article/download/1179/386671/388246)
+- Rondon, first director of the service created in 1910 (in Portuguese): [Federal University of Uberlândia](https://seer.ufu.br/index.php/cdhis/article/download/75709/40592/357744)
 - Niminon Pinheiro, on the 1912 contact and Horta Barbosa’s role (in Portuguese): [Unicamp](https://www.ifch.unicamp.br/ihb/Textos/NSPinheiro.pdf)
 - Niminon Pinheiro, thesis on Vanuíre, 1999 (in Portuguese): [Unesp](https://repositorio.unesp.br/bitstreams/4a73b932-071c-4374-bdfc-5cbc54644efa/download)
 - The village of Icatu and the population figures (in Portuguese): [Anpuh, 2024](https://anpuh.org.br/uploads/anais-simposios/pdf/2024-06/1719468000_feedf1379c5b7a6ae181d475959d97ad.pdf)

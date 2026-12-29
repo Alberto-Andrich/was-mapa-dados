@@ -1,11 +1,11 @@
 ---
 slug: leopold-leopold-wolves
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Leopold v Leopold: fewer wolves, more deer?"
+titulo: "Leopold vs. Leopold: fewer wolves, more deer?"
 pergunta: "Is killing wolves good for hunting?"
-titulo-seo: "Does killing wolves help hunters? Leopold v Leopold | WAS"
+titulo-seo: "Does killing wolves help hunters? Leopold vs. Leopold | WAS"
 descricao-seo: "At 22, Aldo Leopold shot wolves so there would be more deer. At 57, he wrote that he had been wrong. Two journeys changed his mind."
 chapeu: "Duel of Ideas · Arizona and the Sierra Madre"
 lado-a: "Young Aldo Leopold (22 years old in 1909), forester and hunter"
@@ -89,7 +89,7 @@ The forest where they had that lunch is named after the Apache. In the open sour
 
 - The same Sierra Madre, in Chihuahua, if you want to go: [Barrancas del Cobre](/destinations/barranca-del-cobre).
 - Where the wolf came back and the sums are still being done: [Yellowstone National Park](/destinations/yellowstone-national-park) and the book [Decade of the Wolf](/indicacoes-de-literatura/decade-of-the-wolf).
-- Another quarrel over American forests in the same years: [Muir v Pinchot](/duel-of-ideas/muir-pinchot-hetch-hetchy).
+- Another quarrel over American forests in the same years: [Muir vs. Pinchot](/duel-of-ideas/muir-pinchot-hetch-hetchy).
 
 ## Sources
 

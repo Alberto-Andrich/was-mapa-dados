@@ -1,7 +1,7 @@
 ---
 slug: kelvin-ramsay-age-of-the-earth
 idioma: pt
-estado: "escrito em 28/12/2026, sem segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Kelvin x os geólogos: a idade da Terra"
 pergunta: "Quantos anos tem a Terra?"
@@ -88,7 +88,7 @@ Kelvin tinha razão numa coisa importante: a idade da Terra tem limite e pode se
 
 A ideia de Perry voltou pela porta dos fundos. O calor que move o interior da Terra é o mesmo que move os continentes. Se os geólogos tivessem dado ouvidos a ele em 1895, talvez [Alfred Wegener](/duel-of-ideas/wegener-geologists-continental-drift) encontrasse menos resistência.
 
-Patterson também achou o que não procurava. Havia chumbo em tudo, até na neve das montanhas, e isso estragava as medidas. Boa parte vinha da gasolina. Ele passou anos denunciando o problema. Em 1986, os Estados Unidos proibiram esse chumbo na gasolina.
+Patterson também achou o que não procurava. Havia chumbo em tudo, até na neve das montanhas, e isso estragava as medidas. Boa parte vinha da gasolina. Ele passou anos denunciando o problema. Os Estados Unidos cortaram quase todo esse chumbo em 1986 e o proibiram na gasolina dos carros em 1996.
 
 ## O que se conta errado
 
@@ -110,6 +110,7 @@ Patterson também achou o que não procurava. Havia chumbo em tudo, até na neve
 - Os mesmos autores, para o público geral: [American Scientist](https://www.americanscientist.org/node/1947)
 - Paul Braterman, Kelvin, Rutherford e o mito da radioatividade: [3 Quarks Daily](https://3quarksdaily.com/?p=16026)
 - Clair Patterson, o meteorito e o chumbo da gasolina: [Caltech](https://www.caltech.edu/news/getting-lead-out-47935)
+- O fim do chumbo na gasolina, 1996: [Agência de Proteção Ambiental dos Estados Unidos](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)
 
 ## Ligações internas
 

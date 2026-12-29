@@ -1,7 +1,7 @@
 ---
 slug: yang-guangxian-verbiest-shadow-test
 idioma: pt
-estado: "escrito em 28/12/2026, sem segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Yang Guangxian x Verbiest: a prova da sombra"
 pergunta: "Quem sabia prever a sombra do meio-dia na China?"
@@ -72,7 +72,7 @@ Na conta da sombra, Yang estava errado.
 
 A vitória teve remendos. Os historiadores Christopher Cullen e Catherine Jami refizeram os cálculos. Nenhum método da época, seguido à risca, dá os números do segundo e do terceiro dia. No terceiro, Verbiest parece ter ajustado a conta para a sombra cair um pouco dentro da faixa clara. Os autores acham injusto criticá-lo por isso: a astronomia da época não permitia muito mais.
 
-O preço mais alto já tinha sido pago. Em 1665, cinco chineses cristãos do Departamento foram executados: Li Zubai, Song Hecheng, Song Fa, Zhu Guangxian e Liu Youtai. Os jesuítas, condenados no mesmo processo, escaparam depois que um terremoto sacudiu Pequim e foi lido como aviso do céu.
+O preço mais alto já tinha sido pago. Em 1665, cinco astrônomos chineses cristãos do Departamento foram executados: Li Zubai, Song Fa, Zhu Guangxian, Liu Youtai e outro homem de sobrenome Song. Os jesuítas, condenados no mesmo processo, escaparam depois que um terremoto sacudiu Pequim e foi lido como aviso do céu.
 
 Yang também acabou condenado à morte, em 1669. Por causa da idade, foi mandado para casa e morreu no caminho.
 
@@ -98,6 +98,7 @@ Kangxi tirou outra lição. Contou, já mais velho, que nenhum ministro entendia
 - Li Xuetao, as razões de Yang, o processo e o fim da vida dele: [De Gruyter, 2020](https://www.degruyterbrill.com/document/doi/10.1515/jciea-2020-110103/pdf)
 - Os nomes dos cinco executados, em página de uma missão cristã: [Asia Harvest](https://www.asiaharvest.org/china-resources/beijing/jesuit-persecution)
 - Siu Man Keung, por que Kangxi foi estudar matemática: [Universidade de Hong Kong, 2012](https://hkumath.hku.hk/~mks/TextHKUFacScLect_Feb17_2012.pdf)
+- As cinco execuções e o caminho de Kangxi até a matemática: [revista *Religions*, 2026](https://www.mdpi.com/2077-1444/17/3/316)
 
 ## Ligações internas
 

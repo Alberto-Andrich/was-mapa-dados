@@ -1,7 +1,7 @@
 ---
 slug: stefansson-amundsen-friendly-arctic
 idioma: pt
-estado: "escrito em 28/12/2026, falta a segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Stefansson x Amundsen: o Ártico é amigo?"
 pergunta: "Dá para viver no Ártico só do que ele oferece?"
@@ -21,7 +21,8 @@ linha-do-tempo:
   - "1921: Stefansson publica The Friendly Arctic; em setembro, cinco pessoas chegam à ilha Wrangel"
   - "1922: o gelo impede o navio de socorro de chegar"
   - "1923: três homens somem no mar gelado em janeiro; Lorne Knight morre em 23 de junho; Ada Blackjack é resgatada em 20 de agosto"
-  - "1926: a crítica de Amundsen circula em jornais; em agosto, uma colônia soviética se instala na ilha"
+  - "1926: em agosto, uma colônia soviética se instala na ilha"
+  - "1927: na autobiografia, Amundsen volta a atacar a ideia"
 imagens:
   - arquivo: "1921 Wrangel Island Expedition team.jpg"
     uso: "abertura e cartão: Ada Blackjack, os quatro homens e a gata Vic, em 1921"
@@ -76,7 +77,7 @@ Os mantimentos acabaram ainda no primeiro inverno. No verão de 1922, o gelo bar
 
 Em janeiro de 1923, Crawford, Fred Maurer e Milton Galle saíram com os cães pelo mar gelado, rumo à Sibéria. Nunca mais foram vistos. Lorne Knight, doente de escorbuto, ficou com Ada. Ela aprendeu a atirar, pegou raposas em armadilhas, juntou ovos e fez barcos de pele. Knight morreu em 23 de junho. Em 20 de agosto, um navio a encontrou.
 
-A conta de Stefansson estava errada: seis meses de comida e um fuzil não bastam. Só que a história da ilha continuou. Em 1926, o governo soviético levou para lá umas 60 pessoas, 51 delas indígenas, com provisões para três anos. O primeiro inverno foi duro. Depois as famílias se espalharam para caçar urso, morsa e ganso. A colônia durou até os anos 1990.
+A conta de Stefansson estava errada: seis meses de comida e um fuzil não bastam. Só que a história da ilha continuou. Em 1926, o governo soviético levou para lá umas 60 pessoas, mais de 50 delas do povo yupik, da costa da Sibéria, com provisões para três anos. O primeiro inverno foi duro. Depois as famílias se espalharam para caçar urso, morsa e ganso. A colônia durou até os anos 1990.
 
 O pedaço de Amundsen é o maior: mandar novatos com pouca reserva era pôr vidas em jogo. O de Stefansson é menor, mas existe. O Ártico alimenta gente, quando essa gente traz experiência, companhia e estoque.
 
@@ -115,6 +116,7 @@ E a ilha ainda cobrou de outros. O navio que salvou Ada deixou lá Charles Wells
 - O grupo de 1923 e a prisão em 1924: [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/when-canada-invaded-russia-feature)
 - A colônia soviética: [Evening Post, 13 de fevereiro de 1930](https://dynamic-rsnz.natlib.govt.nz/newspapers/EP19300213.2.172) e [Arctic Portal](https://arcticportal.org/ap-library/news/3710-wrangel-island-land-of-mammoths-explorers-and-polar-bears)
 - Amundsen em Gjøa Haven: [revista *Arctic*](https://pubs.aina.ucalgary.ca/arctic/Arctic12-4-221.pdf)
+- As famílias yupik levadas à ilha em 1926, por uma autora yupik, Luda Kinok: [ARCUS, 2023](https://arcus.org/witness-the-arctic/2023/5/highlight/1)
 
 ## Ligações internas
 

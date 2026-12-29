@@ -1,7 +1,7 @@
 ---
 slug: gobineau-firmin-equality-of-races
 idioma: pt
-estado: escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Gobineau x Firmin: a igualdade das raças humanas"
 pergunta: "Existem raças humanas superiores?"
@@ -59,12 +59,12 @@ Ele pensa em abrir o debate. Mas não o veriam como “um intruso”? Decide ent
 ### Arthur de Gobineau
 **As raças humanas são desiguais, e a mistura leva os povos à decadência.**
 
-Gobineau publicou o *Ensaio sobre a desigualdade das raças humanas* em quatro volumes, de 1853 a 1855. Em 1869, foi mandado para o Rio como ministro da França, contra a vontade. Ficou 14 meses. Via dom Pedro II ao menos duas vezes por semana, e os dois ficaram amigos. Do povo, ele não gostava: escreveu à irmã que ali todo mundo era mais ou menos mulato. Em 1874, num artigo, previu que os brasileiros sumiriam em menos de 200 anos, por serem misturados. O remédio seria trazer europeus. Isso tem nome: racismo, vestido de ciência.
+Gobineau publicou o *Ensaio sobre a desigualdade das raças humanas* em quatro volumes, de 1853 a 1855. Em 1869, foi mandado para o Rio como ministro da França, contra a vontade. Ficou 14 meses. Via dom Pedro II ao menos duas vezes por semana, e os dois ficaram amigos. Do povo, ele não gostava: escreveu à irmã que ali todo mundo era mais ou menos mulato. Em 1874, num artigo, previu que os brasileiros sumiriam em menos de 200 anos, por serem misturados. O remédio seria trazer europeus. Era racismo com roupa de ciência.
 
 ### Anténor Firmin
 **As raças são iguais, e as medidas usadas para negar isso não provam nada.**
 
-Firmin nasceu em Cabo Haitiano, em 1850, numa família de trabalhadores. Foi inspetor de escolas e representou o Haiti em Caracas e em Paris. Seu país tinha nascido de uma revolta de escravizados. No prefácio do livro, pergunta se é natural ver sentados na mesma sociedade homens que a ciência dali declara desiguais. A resposta que preparou foi de método: pegou as tabelas dos próprios antropólogos e foi conferir. O livro saiu em Paris, em 1885, com o título *Da igualdade das raças humanas*.
+Firmin nasceu em Cabo Haitiano, em 1850, numa família de trabalhadores. Foi inspetor de escolas e representou o Haiti em Caracas e em Paris. Seu país tinha nascido de uma revolução de pessoas escravizadas. No prefácio do livro, pergunta se é natural ver sentados na mesma sociedade homens que a ciência dali declara desiguais. A resposta que preparou foi de método: pegou as tabelas dos próprios antropólogos e foi conferir. O livro saiu em Paris, em 1885, com o título *Da igualdade das raças humanas*.
 
 ## O que decidiu
 

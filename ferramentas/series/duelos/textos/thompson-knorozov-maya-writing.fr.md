@@ -1,7 +1,7 @@
 ---
 slug: thompson-knorozov-maya-writing
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Thompson contre Knorozov : les pierres mayas parlent-elles ?"
 pergunta: "L’écriture maya note-t-elle des sons ou seulement des idées ?"

@@ -1,11 +1,11 @@
 ---
 slug: margaria-messner-habeler-everest-without-oxygen
 idioma: es
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Margaria x Messner y Habeler: el Everest sin oxígeno"
+titulo: "Margaria contra Messner y Habeler: el Everest sin oxígeno"
 pergunta: "¿Se puede llegar a la cumbre del Everest sin oxígeno extra?"
-titulo-seo: "Everest sin oxígeno: Margaria x Messner y Habeler | WAS"
+titulo-seo: "Everest sin oxígeno: Margaria, Messner y Habeler | WAS"
 descricao-seo: "En 1930, la fisiología decía que nadie llegaría a la cumbre del Everest sin oxígeno extra. En 1978, Messner y Habeler subieron a revisar la cuenta."
 chapeu: "Duelo de ideas · Everest"
 lado-a: "Rodolfo Margaria, fisiólogo italiano, profesor en Milán"

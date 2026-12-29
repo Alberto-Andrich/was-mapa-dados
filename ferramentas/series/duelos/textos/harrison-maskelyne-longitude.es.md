@@ -1,11 +1,11 @@
 ---
 slug: harrison-maskelyne-longitude
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Harrison x Maskelyne: el reloj o la Luna"
+titulo: "Harrison contra Maskelyne: el reloj o la Luna"
 pergunta: "¿Cómo saber la longitud en medio del mar?"
-titulo-seo: "¿Quién resolvió la longitud? Harrison x Maskelyne | WAS"
+titulo-seo: "¿Quién resolvió la longitud? Harrison contra Maskelyne | WAS"
 descricao-seo: "En 1764, un reloj y la Luna se pusieron a prueba en Barbados. John Harrison confiaba en su máquina y Nevil Maskelyne en el cielo. Quién falló menos, y por qué."
 chapeu: "Duelo de ideas · Barbados"
 lado-a: "John Harrison (1693 a 1776), carpintero inglés que se hizo relojero"
@@ -83,7 +83,7 @@ Maskelyne fue nombrado Astrónomo Real el mismo mes de la decisión. El primer *
 
 Harrison apeló al rey. En 1773, el Parlamento le pagó otras 8.750 libras. Murió en 1776, el día en que cumplía 83 años, seguro de que Maskelyne había sido injusto con él.
 
-La prueba pasó además por un lugar que no era neutral. Entre 1627 y 1807, unos 387.000 africanos esclavizados fueron llevados a Barbados. Navegar mejor también servía a ese comercio. En los relatos de la prueba que leímos, no aparecen.
+La prueba pasó además por un lugar que no era neutral. Hasta 1807, cientos de miles de africanos esclavizados fueron llevados a Barbados, uno de los mayores mercados de ese comercio en América. Navegar mejor también le servía. En los relatos de la prueba que leímos, no aparecen.
 
 Los dos métodos siguieron juntos, uno comprobando al otro. La Marina británica no dejó de llevar cronómetros a bordo hasta el 1 de noviembre de 1968.
 
@@ -97,7 +97,7 @@ Los dos métodos siguieron juntos, uno comprobando al otro. La Marina británica
 
 - La vida del relojero: [John Harrison](/explorers/john-harrison). Y el libro que lo hizo famoso: [Longitude](/indicacoes-de-literatura/longitude).
 - El viaje en que la Luna sirvió de reloj: [Cook en el Endeavour](/historic-expeditions/cook-endeavour-voyage).
-- Otra medida que necesitó un largo viaje: [Newton x los Cassini](/duel-of-ideas/newton-cassini-shape-of-the-earth).
+- Otra medida que necesitó un largo viaje: [Newton contra los Cassini](/duel-of-ideas/newton-cassini-shape-of-the-earth).
 - **En el Tribunal de la Historia:** saber dónde se está, y poder probarlo, fue también el problema de dos hombres en el hielo. [¿Quién llegó primero al Polo Norte: Peary o Cook?](/court-of-history/peary-cook-north-pole)
 
 ## Fuentes
@@ -107,7 +107,7 @@ Los dos métodos siguieron juntos, uno comprobando al otro. La Marina británica
 - El cuaderno de observaciones de Barbados y el acuerdo con William Harrison: [Biblioteca Digital de la Universidad de Cambridge](https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00323)
 - Jamaica, los pagos y el premio que nadie ganó: [Linda Hall Library](https://www.lindahall.org/john-harrison/)
 - Cook, la Luna, el K1 y el fin de los cronómetros en la Marina: [Royal Museums Greenwich](https://www.rmg.co.uk/stories/topics/navigating-captain-cook-gps)
-- Los africanos esclavizados llevados a Barbados: [Wikipedia en inglés, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
+- Los africanos esclavizados llevados a Barbados: [SlaveVoyages](https://legacy.slavevoyages.org/blog/the-university-of-the-west-indies-joins-slavevoyages-consortium) y [Wikipedia en inglés, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
 
 ## Enlaces internos
 

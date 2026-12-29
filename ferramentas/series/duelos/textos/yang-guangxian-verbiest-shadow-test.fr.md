@@ -1,7 +1,7 @@
 ---
 slug: yang-guangxian-verbiest-shadow-test
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Yang Guangxian contre Verbiest : l’épreuve de l’ombre"
 pergunta: "Qui savait prédire l’ombre de midi en Chine ?"
@@ -72,7 +72,7 @@ Sur l’ombre, Yang avait tort.
 
 Cette victoire eut ses raccommodages. Les historiens Christopher Cullen et Catherine Jami ont refait les calculs. Aucune méthode de l’époque, suivie à la lettre, ne donne les chiffres du deuxième et du troisième jour. Le troisième jour, Verbiest semble avoir ajusté son résultat pour que l’ombre tombe un peu à l’intérieur de la bande claire. Les auteurs jugent injuste de le lui reprocher : l’astronomie de l’époque ne permettait guère mieux.
 
-Le prix le plus lourd était déjà payé. En 1665, cinq Chinois chrétiens du Bureau furent exécutés : Li Zubai, Song Hecheng, Song Fa, Zhu Guangxian et Liu Youtai. Les jésuites, condamnés dans le même procès, furent épargnés après un tremblement de terre à Pékin, compris comme un avertissement du ciel.
+Le prix le plus lourd était déjà payé. En 1665, cinq astronomes chinois chrétiens du Bureau furent exécutés : Li Zubai, Song Fa, Zhu Guangxian, Liu Youtai et un autre homme du nom de Song. Les jésuites, condamnés dans le même procès, furent épargnés après un tremblement de terre à Pékin, compris comme un avertissement du ciel.
 
 Yang fut lui aussi condamné à mort, en 1669. Vu son âge, on le renvoya chez lui, et il mourut en route.
 
@@ -98,6 +98,7 @@ Kangxi en tira une autre leçon. Plus tard, il raconta qu’aucun ministre ne co
 - Li Xuetao, les raisons de Yang, le procès et la fin de sa vie: [De Gruyter, 2020](https://www.degruyterbrill.com/document/doi/10.1515/jciea-2020-110103/pdf)
 - Les noms des cinq exécutés, sur la page d’une mission chrétienne: [Asia Harvest](https://www.asiaharvest.org/china-resources/beijing/jesuit-persecution)
 - Siu Man Keung, pourquoi Kangxi se mit aux mathématiques: [Université de Hong Kong, 2012](https://hkumath.hku.hk/~mks/TextHKUFacScLect_Feb17_2012.pdf)
+- Les cinq exécutions et le chemin de Kangxi vers les mathématiques : [revue *Religions*, 2026](https://www.mdpi.com/2077-1444/17/3/316)
 
 ## Liens internes
 

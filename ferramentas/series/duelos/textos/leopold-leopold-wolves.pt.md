@@ -1,7 +1,7 @@
 ---
 slug: leopold-leopold-wolves
 idioma: pt
-estado: "escrito e relido por quem escreveu em 2026-12-28; falta segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Leopold x Leopold: menos lobos, mais veados?"
 pergunta: "Matar os lobos faz bem para a caça?"

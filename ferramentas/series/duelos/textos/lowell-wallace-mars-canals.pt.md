@@ -1,7 +1,7 @@
 ---
 slug: lowell-wallace-mars-canals
 idioma: pt
-estado: "escrito em 28/12/2026, parte B1; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Lowell x Wallace: os canais de Marte"
 pergunta: "Alguém construiu canais em Marte?"
@@ -109,7 +109,7 @@ As contas de Wallace falavam de animais e de gente. Saber se Marte já teve micr
 - Percival Lowell, os 183 canais e o telescópio de Antoniadi, 2001: [Nature](https://www.nature.com/articles/35084148)
 - A história dos canais, de Schiaparelli à Mariner 4: [The Skeptic](https://www.skeptic.org.uk/?p=49912)
 - A Mariner 4 e a foto pintada à mão: [NASA](https://science.nasa.gov/mars/triumph-of-mariner-4)
-- O observatório de Flagstaff hoje: [Wikipédia, em inglês](https://en.wikipedia.org/wiki/Lowell_Observatory)
+- O observatório de Flagstaff, de 1894 até hoje: [Sky & Telescope](https://skyandtelescope.org/astronomy-news/people-places-and-events/happy-birthday-lowell-observatory/)
 
 ## Ligações internas
 

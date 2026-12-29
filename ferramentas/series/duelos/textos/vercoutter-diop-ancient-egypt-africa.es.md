@@ -1,12 +1,12 @@
 ---
 slug: vercoutter-diop-ancient-egypt-africa
 idioma: es
-estado: "segurar até leitor africano; traducido del portugués el 28/12/2026; ningún hablante nativo lo ha leído; no publicado"
+estado: "segurar até leitor africano; segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Vercoutter contra Diop: ¿quiénes eran los antiguos egipcios?"
 pergunta: "¿Los antiguos egipcios eran negros?"
 titulo-seo: "¿Los antiguos egipcios eran negros? Diop y Vercoutter | WAS"
-descricao-seo: "En El Cairo, en 1974, Cheikh Anta Diop defendió que el antiguo Egipto era un pueblo negro. Jean Vercoutter habló de mezcla. Qué se sabe y qué falta."
+descricao-seo: "En El Cairo, en 1974, Cheikh Anta Diop defendió que los antiguos egipcios eran negros. Jean Vercoutter habló de mezcla. Qué se sabe y qué falta."
 chapeu: "Duelo de ideas · Egipto"
 lado-a: "Jean Vercoutter (1911 a 2000), egiptólogo francés"
 frase-a: "El pueblo del valle del Nilo siempre fue mezclado, y raza no es lo mismo que cultura."
@@ -15,7 +15,7 @@ frase-b: "Los antiguos egipcios eran negros, y su lengua y su cultura son africa
 fim: "Sigue abierto"
 lugar: "El Cairo, Egipto"
 anos: "1974"
-o-que-decidiu: "Nada todavía, del todo: faltan datos de muchas épocas y regiones del valle del Nilo"
+o-que-decidiu: "Todavía nada por completo: faltan datos de muchas épocas y regiones del valle del Nilo"
 linha-do-tempo:
   - "1954: Diop publica Nations nègres et culture, en París"
   - "1974: del 28 de enero al 3 de febrero, especialistas se reúnen en El Cairo, invitados por la Unesco"
@@ -66,7 +66,7 @@ Diop llegó a París a los 23 años. Estudió matemáticas, filosofía, química
 
 ## Qué lo decidió
 
-Aquella semana no se resolvió nada sobre el color de la piel. El informe dice que el desacuerdo quedó “profundo”. Dice también algo raro en un acta: Diop y el congoleño Théophile Obenga se habían preparado con un cuidado que los demás no igualaron, y eso desequilibró la conversación.
+Aquella semana no se resolvió nada sobre el color de la piel. El informe dice que el desacuerdo quedó “profundo”, aunque no siempre se dijera con claridad. Dice también algo raro en un acta: Diop y el congoleño Théophile Obenga se habían preparado con un cuidado que los demás no igualaron, y eso desequilibró la conversación.
 
 Hubo avances. La vieja tesis de un Egipto blanco fue abandonada, aunque nadie lo dijera con todas las letras. Sobre la lengua, a muchos les pareció bueno el camino que proponían los dos. El sudanés Abdelgadir Abdalla no se convenció. El egipcio Abu Bakr recordó que su país nunca vivió aislado.
 
@@ -93,7 +93,7 @@ La pregunta pesa porque durante mucho tiempo la hicieron quienes querían sacar 
 - Una necrópolis del antiguo Egipto, para verla de cerca: [Saqqara](/destinations/saqqara).
 - El templo salvado de las aguas en Nubia, y la historia del pueblo nubio: [Abu Simbel](/destinations/abu-simbel).
 - El país vecino, con sus propias pirámides: [Sudán](/destinations/sudan).
-- Otro duelo sobre raza y ciencia, en Nueva Guinea: [Haeckel x Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Otro duelo sobre raza y ciencia, en Nueva Guinea: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 - **En el Tribunal de la Historia:** el río que alimentó a toda esa gente. [¿Quién halló las fuentes del Nilo?](/court-of-history/who-found-the-source-of-the-nile)
 
 ## Fuentes

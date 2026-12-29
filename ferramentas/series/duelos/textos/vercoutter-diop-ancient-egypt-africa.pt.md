@@ -1,12 +1,12 @@
 ---
 slug: vercoutter-diop-ancient-egypt-africa
 idioma: pt
-estado: "segurar até leitor africano; escrito em 28/12/2026, sem segunda leitura; não publicado"
+estado: "segurar até leitor africano; segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Vercoutter x Diop: quem eram os antigos egípcios?"
 pergunta: "Os antigos egípcios eram negros?"
 titulo-seo: "Os antigos egípcios eram negros? Diop x Vercoutter | WAS"
-descricao-seo: "Em 1974, no Cairo, Cheikh Anta Diop defendeu que o Egito antigo era um povo negro. Jean Vercoutter falou em mistura. O que se sabe e o que ainda falta."
+descricao-seo: "Em 1974, no Cairo, Cheikh Anta Diop defendeu que os antigos egípcios eram negros. Jean Vercoutter falou em mistura. O que se sabe e o que ainda falta."
 chapeu: "Duelo de ideias · Egito"
 lado-a: "Jean Vercoutter (1911 a 2000), egiptólogo francês"
 frase-a: "O povo do vale do Nilo sempre foi misturado, e raça não é o mesmo que cultura."
@@ -15,7 +15,7 @@ frase-b: "Os antigos egípcios eram negros, e sua língua e sua cultura são afr
 fim: "Segue em aberto"
 lugar: "Cairo, Egito"
 anos: "1974"
-o-que-decidiu: "Nada ainda, por inteiro: faltam dados de muitas épocas e regiões do vale do Nilo"
+o-que-decidiu: "Ainda nada por completo: faltam dados de muitas épocas e regiões do vale do Nilo"
 linha-do-tempo:
   - "1954: Diop publica Nations nègres et culture, em Paris"
   - "1974: de 28 de janeiro a 3 de fevereiro, especialistas se reúnem no Cairo a convite da Unesco"
@@ -66,7 +66,7 @@ Diop chegou a Paris aos 23 anos. Estudou matemática, filosofia, química e lín
 
 ## O que decidiu
 
-Naquela semana, nada foi resolvido sobre a cor da pele. O relatório diz que o desacordo ficou “profundo”. Diz também uma coisa rara em ata: Diop e o congolês Théophile Obenga tinham se preparado com um cuidado que os outros não igualaram, e isso desequilibrou a conversa.
+Naquela semana, nada foi resolvido sobre a cor da pele. O relatório diz que o desacordo ficou “profundo”, embora nem sempre dito com clareza. Diz também uma coisa rara em ata: Diop e o congolês Théophile Obenga tinham se preparado com um cuidado que os outros não igualaram, e isso desequilibrou a conversa.
 
 Houve avanços. A velha tese de um Egito branco foi abandonada, embora ninguém o dissesse com todas as letras. Sobre a língua, muitos acharam bom o caminho proposto pelos dois. O sudanês Abdelgadir Abdalla não se convenceu. O egípcio Abu Bakr lembrou que o país nunca viveu isolado.
 

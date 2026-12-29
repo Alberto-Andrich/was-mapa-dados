@@ -1,11 +1,11 @@
 ---
 slug: yang-guangxian-verbiest-shadow-test
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Yang Guangxian v Verbiest: the shadow test"
+titulo: "Yang Guangxian vs. Verbiest: the shadow test"
 pergunta: "Who could predict the noon shadow in China?"
-titulo-seo: "The shadow test in China: Yang Guangxian v Verbiest | WAS"
+titulo-seo: "The shadow test in China: Yang Guangxian vs. Verbiest | WAS"
 descricao-seo: "In 1668 the Kangxi emperor asked for proof he could see. The Jesuit Verbiest marked where the noon shadow would fall. Yang Guangxian was not convinced."
 chapeu: "Duel of Ideas · China"
 lado-a: "Yang Guangxian (1597 to 1669), Chinese scholar, director of the Astronomical Bureau"
@@ -72,7 +72,7 @@ On the shadow, Yang was wrong.
 
 The victory had some patches in it. The historians Christopher Cullen and Catherine Jami redid the sums. No method of the time, followed strictly, gives the figures for the second and third days. On the third, Verbiest seems to have adjusted his result so that the shadow would end slightly inside the pale band. The authors think it unfair to blame him: the astronomy of the day allowed little more.
 
-The highest price had already been paid. In 1665 five Chinese Christians from the Bureau were executed: Li Zubai, Song Hecheng, Song Fa, Zhu Guangxian and Liu Youtai. The Jesuits, condemned in the same case, were spared after an earthquake shook Beijing and was read as a warning from heaven.
+The highest price had already been paid. In 1665 five Chinese Christian astronomers from the Bureau were executed: Li Zubai, Song Fa, Zhu Guangxian, Liu Youtai and another man named Song. The Jesuits, condemned in the same case, were spared after an earthquake shook Beijing and was read as a warning from heaven.
 
 Yang too was sentenced to death, in 1669. Because of his age he was sent home instead, and he died on the way.
 
@@ -98,6 +98,7 @@ Kangxi drew another lesson. In later life he recalled that not one minister had 
 - Li Xuetao, Yang’s reasons, the trial and the end of his life: [De Gruyter, 2020](https://www.degruyterbrill.com/document/doi/10.1515/jciea-2020-110103/pdf)
 - The names of the five men executed, on a Christian mission’s page: [Asia Harvest](https://www.asiaharvest.org/china-resources/beijing/jesuit-persecution)
 - Siu Man Keung, why Kangxi took up mathematics: [University of Hong Kong, 2012](https://hkumath.hku.hk/~mks/TextHKUFacScLect_Feb17_2012.pdf)
+- The five executions and Kangxi’s road to mathematics: [the journal *Religions*, 2026](https://www.mdpi.com/2077-1444/17/3/316)
 
 ## Internal links
 

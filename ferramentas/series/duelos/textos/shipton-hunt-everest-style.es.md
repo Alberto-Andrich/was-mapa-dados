@@ -1,12 +1,12 @@
 ---
 slug: shipton-hunt-everest-style
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Shipton x Hunt: ¿unos pocos amigos o un ejército?"
+titulo: "Shipton contra Hunt: ¿unos pocos amigos o un ejército?"
 pergunta: "¿Una montaña grande pide una expedición grande?"
-titulo-seo: "Everest: ¿equipo ligero o ejército? Shipton x Hunt | WAS"
-descricao-seo: "Eric Shipton exploró el Everest con siete europeos y cien huevos al día. John Hunt llevó 362 porteadores y llegó a la cima. Mira en qué acertó cada uno."
+titulo-seo: "Everest: ¿equipo ligero o ejército? Shipton contra Hunt | WAS"
+descricao-seo: "Eric Shipton exploró el Everest con siete europeos y muchos huevos. John Hunt llevó 362 porteadores y llegó a la cima. Mira en qué acertó cada uno."
 chapeu: "Duelo de ideas · Everest"
 lado-a: "Eric Shipton (1907 a 1977), alpinista y explorador británico"
 frase-a: "Un grupo pequeño y ligero, que come lo que da la tierra, llega más lejos que una caravana."
@@ -42,7 +42,7 @@ imagem-que-falta: "No encontré retrato libre de Shipton ni de Hunt. Sin retrato
 
 Tíbet, 1935. Karma Paul, el intérprete, llega al campamento con la compra: dos ovejas, un poco de mantequilla rancia y 21 docenas de huevos. Es la despensa de la expedición. Algunos días el grupo come más de cien huevos. Una vez, cuatro hombres acabaron con 140.
 
-Son siete europeos y 15 porteadores sherpas y bhotias. Algunos ya son veteranos, como Ang Tharkay. Uno es novato, de unos 19 años, sin experiencia de montaña. Entró por recomendación del propio Ang Tharkay. Se llama [Tenzing Norgay](/explorers/tenzing-norgay).
+Son siete europeos y 15 porteadores sherpas y bhotias. Algunos ya son veteranos, como Ang Tharkay. Uno es novato, de unos 20 años, sin experiencia de montaña. Entró por recomendación del propio Ang Tharkay. Se llama [Tenzing Norgay](/explorers/tenzing-norgay).
 
 El jefe, [Eric Shipton](/explorers/eric-shipton), está contento. Así cree él que hay que andar por el Himalaya.
 

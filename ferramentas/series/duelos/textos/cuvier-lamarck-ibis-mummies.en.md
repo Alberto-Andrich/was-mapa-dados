@@ -1,11 +1,11 @@
 ---
 slug: cuvier-lamarck-ibis-mummies
 idioma: en
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Cuvier v Lamarck: the ibis mummies"
+titulo: "Cuvier vs. Lamarck: the ibis mummies"
 pergunta: "Do species change over time?"
-titulo-seo: "Do species change? Cuvier v Lamarck and the mummies | WAS"
+titulo-seo: "Do species change? Cuvier vs. Lamarck and the mummies | WAS"
 descricao-seo: "Ibis mummies brought from Egypt matched living birds. For Cuvier, proof that species never change. For Lamarck, three thousand years was too short."
 chapeu: "Duel of Ideas · Egypt and Paris"
 lado-a: "Georges Cuvier (1769 to 1832), French naturalist, master of comparing skeletons"
@@ -52,7 +52,7 @@ Paris, 1802. Three professors of the Natural History Museum present a report on 
 
 The report says that these animals are “perfectly similar” to those of today. Among the three men presenting it are Georges Cuvier and Jean-Baptiste Lamarck.
 
-On the bones, the two agree. On what the bones mean, they will disagree for more than twenty years. Caught in the middle is a bird: the sacred ibis.
+On the bones, the two agree. On what the bones mean, they will disagree until Lamarck’s death in 1829. Caught in the middle is a bird: the sacred ibis.
 
 ## The two sides
 
@@ -72,7 +72,7 @@ Cuvier had an answer ready. A long time is only the sum of short times. If there
 
 The journey to Egypt brought back good evidence, and the age misread it. Cuvier was famous, spoke well and carried the day. The authors of a 2018 study argue that his influence helped to delay acceptance of evolution by about five decades. In 1859 [Darwin](/explorers/charles-darwin) published *On the Origin of Species*. He named Lamarck among those who had come before him, though he thought many of his ideas mistaken.
 
-In 2015 radiocarbon dating confirmed the age of the mummies: 2,000 to 3,000 years. Cuvier was right about the bird, the measurements and the age. He was wrong about the main thing. Species do change.
+In 2015 radiocarbon dating bore out Cuvier’s figure for the age of the mummies: 2,000 to 3,000 years at most. Cuvier was right about the bird, the measurements and the age. He was wrong about the main thing. Species do change.
 
 ## What was left of the argument
 

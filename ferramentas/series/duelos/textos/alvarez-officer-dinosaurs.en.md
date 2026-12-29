@@ -1,11 +1,11 @@
 ---
 slug: alvarez-officer-dinosaurs
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Alvarez v Officer: what killed the dinosaurs?"
+titulo: "Alvarez vs. Officer: what killed the dinosaurs?"
 pergunta: "Was it an asteroid or volcanoes?"
-titulo-seo: "What killed the dinosaurs? Alvarez v Officer | WAS"
+titulo-seo: "What killed the dinosaurs? Alvarez vs. Officer | WAS"
 descricao-seo: "A finger’s width of clay in Italy pointed to an asteroid. Charles Officer blamed volcanoes and asked to see the crater. It was under Mexico."
 chapeu: "Duel of Ideas · Yucatán, Mexico"
 lado-a: "Luis Alvarez (1911 to 1988), American physicist, and Walter Alvarez (born in 1940), American geologist"
@@ -92,7 +92,7 @@ Luis Alvarez was right about the asteroid and wrong in his manners: there was a 
 - Swim on the rim of the crater: [Chichén Itzá and the cenotes of Yucatán](/destinations/chichen-itza-and-yucatan-cenotes).
 - Bones and eggs in the desert: [the first dinosaur eggs of the Gobi](/accidental-discoveries/dinosaur-eggs-gobi).
 - And the extinction happening now: [The Sixth Extinction](/indicacoes-de-literatura/the-sixth-extinction).
-- Another idea in geology that took its time to be accepted: [Wegener v the geologists](/duel-of-ideas/wegener-geologists-continental-drift).
+- Another idea in geology that took its time to be accepted: [Wegener vs. the geologists](/duel-of-ideas/wegener-geologists-continental-drift).
 
 ## Sources
 

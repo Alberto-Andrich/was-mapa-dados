@@ -1,7 +1,7 @@
 ---
 slug: macleay-merian-bird-eating-spider
 idioma: pt
-estado: "primeira versão em 28/12/2026, falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "MacLeay x Merian: a aranha que come passarinho"
 pergunta: "Existe aranha que come passarinho?"
@@ -63,7 +63,7 @@ Ele sabe o que aquilo quer dizer. Havia quase 150 anos, uma mulher tinha desenha
 ### William Sharp MacLeay
 **A caranguejeira mora debaixo da terra e não faz rede. Ela não tem como pegar um pássaro.**
 
-MacLeay era zoólogo e serviu como diplomata em Havana. Em Cuba, observou caranguejeiras e fez um teste: pôs um beija-flor machucado na toca de uma delas. A aranha recuou, como se tivesse medo. Para ele, bastava. Não era o único a duvidar. O [barão de Langsdorff](/explorers/barao-de-langsdorff) perguntou no Brasil e ouviu que a aranha comia moscas, formigas, abelhas, vespas e besouros.
+MacLeay era zoólogo e serviu como diplomata em Havana. Em Cuba, observou caranguejeiras e fez um teste: machucou um beija-flor e o enfiou na toca de uma delas. A aranha não pegou a ave. Saiu da toca, como se tivesse medo. Para ele, bastava. Não era o único a duvidar. O [barão de Langsdorff](/explorers/barao-de-langsdorff) perguntou no Brasil e ouviu que a aranha comia moscas, formigas, abelhas, vespas e besouros.
 
 ### Maria Sibylla Merian
 **No Suriname há aranhas grandes que comem formigas e, na falta delas, passarinhos do ninho.**

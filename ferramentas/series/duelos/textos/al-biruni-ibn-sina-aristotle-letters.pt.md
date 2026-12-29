@@ -1,7 +1,7 @@
 ---
 slug: al-biruni-ibn-sina-aristotle-letters
 idioma: pt
-estado: "escrito em 28/12/2026, sem segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Al-Biruni x Ibn Sina: dezoito perguntas sobre Aristóteles"
 pergunta: "Aristóteles tinha razão sobre o céu e o gelo?"

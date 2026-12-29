@@ -1,7 +1,7 @@
 ---
 slug: wilberforce-huxley-oxford-1860
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Wilberforce contre Huxley : le débat d’Oxford"
 pergunta: "Qui a gagné le débat d’Oxford sur Darwin ?"

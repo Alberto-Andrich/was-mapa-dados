@@ -1,7 +1,7 @@
 ---
 slug: lowell-wallace-mars-canals
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Lowell contre Wallace : les canaux de Mars"
 pergunta: "Quelqu’un a-t-il creusé des canaux sur Mars ?"
@@ -109,7 +109,7 @@ Les calculs de Wallace parlaient d’animaux et d’êtres humains. Savoir si Ma
 - Percival Lowell, les 183 canaux et la lunette d’Antoniadi, 2001: [Nature](https://www.nature.com/articles/35084148)
 - L’histoire des canaux, de Schiaparelli à Mariner 4: [The Skeptic](https://www.skeptic.org.uk/?p=49912)
 - Mariner 4 et la photo coloriée à la main: [NASA](https://science.nasa.gov/mars/triumph-of-mariner-4)
-- L’observatoire de Flagstaff aujourd’hui: [Wikipédia, en anglais](https://en.wikipedia.org/wiki/Lowell_Observatory)
+- L’observatoire de Flagstaff, de 1894 à aujourd’hui: [Sky & Telescope](https://skyandtelescope.org/astronomy-news/people-places-and-events/happy-birthday-lowell-observatory/)
 
 ## Liens internes
 

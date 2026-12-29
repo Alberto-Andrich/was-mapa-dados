@@ -1,7 +1,7 @@
 ---
 slug: takaki-mori-beriberi
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Takaki vs. Mori: can white rice make you ill?"
 pergunta: "Does beriberi come from a germ or from the plate?"

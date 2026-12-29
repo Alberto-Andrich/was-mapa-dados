@@ -1,11 +1,11 @@
 ---
 slug: wilberforce-huxley-oxford-1860
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Wilberforce v Huxley: the Oxford debate"
+titulo: "Wilberforce vs. Huxley: the Oxford debate"
 pergunta: "Who won the Oxford debate about Darwin?"
-titulo-seo: "The 1860 Oxford debate: Wilberforce v Huxley | WAS"
+titulo-seo: "The 1860 Oxford debate: Wilberforce vs. Huxley | WAS"
 descricao-seo: "In 1860 Bishop Wilberforce attacked Darwin and Thomas Huxley replied. Legend says one line about apes settled it. The papers of the time say otherwise."
 chapeu: "Duel of Ideas · England"
 lado-a: "Samuel Wilberforce (1805 to 1873), Bishop of Oxford, author of a review attacking Darwin"

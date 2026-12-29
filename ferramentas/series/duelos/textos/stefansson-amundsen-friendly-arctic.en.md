@@ -1,7 +1,7 @@
 ---
 slug: stefansson-amundsen-friendly-arctic
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Stefansson vs. Amundsen: is the Arctic friendly?"
 pergunta: "Can you live in the Arctic on what it provides?"
@@ -21,7 +21,8 @@ linha-do-tempo:
   - "1921: Stefansson publishes The Friendly Arctic; in September, five people reach Wrangel Island"
   - "1922: ice keeps the relief ship away"
   - "1923: three men vanish on the sea ice in January; Lorne Knight dies on 23 June; Ada Blackjack is rescued on 20 August"
-  - "1926: Amundsen’s criticism appears in the press; in August, a Soviet colony settles on the island"
+  - "1926: in August, a Soviet colony settles on the island"
+  - "1927: in his autobiography, Amundsen attacks the idea again"
 imagens:
   - arquivo: "1921 Wrangel Island Expedition team.jpg"
     uso: "opening and card: Ada Blackjack, the four men and Vic the cat, in 1921"
@@ -76,7 +77,7 @@ The groceries were gone before the first winter was over. In the summer of 1922,
 
 In January 1923, Crawford, Fred Maurer and Milton Galle set out with the dogs across the frozen sea, heading for Siberia. They were never seen again. Lorne Knight, ill with scurvy, stayed with Ada. She learned to shoot, trapped foxes, gathered eggs and built skin boats. Knight died on 23 June. On 20 August a ship found her.
 
-Stefansson had his sums wrong: six months of food and a rifle are not enough. But the island’s story went on. In 1926 the Soviet government took some 60 people there, 51 of them Indigenous, with supplies for three years. The first winter was hard. Then the families spread out to hunt bear, walrus and goose. The settlement lasted until the 1990s.
+Stefansson had his sums wrong: six months of food and a rifle are not enough. But the island’s story went on. In 1926 the Soviet government took some 60 people there, more than 50 of them Yupik from the Siberian coast, with supplies for three years. The first winter was hard. Then the families spread out to hunt bear, walrus and goose. The settlement lasted until the 1990s.
 
 Amundsen’s share of the truth is the larger one: sending beginners with so little in reserve put lives at risk. Stefansson’s is smaller, but it is there. The Arctic does feed people, when those people bring experience, company and stores.
 
@@ -115,6 +116,7 @@ And others paid for the island too. The ship that saved Ada left Charles Wells a
 - The 1923 party and the arrests of 1924: [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/when-canada-invaded-russia-feature)
 - The Soviet colony: [Evening Post, 13 February 1930](https://dynamic-rsnz.natlib.govt.nz/newspapers/EP19300213.2.172) and [Arctic Portal](https://arcticportal.org/ap-library/news/3710-wrangel-island-land-of-mammoths-explorers-and-polar-bears)
 - Amundsen at Gjøa Haven: [the journal *Arctic*](https://pubs.aina.ucalgary.ca/arctic/Arctic12-4-221.pdf)
+- The Yupik families taken to the island in 1926, by a Yupik author, Luda Kinok: [ARCUS, 2023](https://arcus.org/witness-the-arctic/2023/5/highlight/1)
 
 ## Internal links
 

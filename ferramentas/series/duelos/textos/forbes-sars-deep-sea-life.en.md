@@ -1,11 +1,11 @@
 ---
 slug: forbes-sars-deep-sea-life
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Forbes vs Sars: is there life in the deep sea?"
+titulo: "Forbes vs. Sars: is there life in the deep sea?"
 pergunta: "Is there a depth where life in the sea ends?"
-titulo-seo: "Is there life in the deep sea? Forbes vs Sars | WAS"
+titulo-seo: "Is there life in the deep sea? Forbes vs. Sars | WAS"
 descricao-seo: "Edward Forbes thought life ended 550 metres down. Michael Sars listed 427 species in Norway, and the ship Porcupine went to look deeper still."
 chapeu: "Duel of Ideas · Aegean Sea, Norway and North Atlantic"
 lado-a: "Edward Forbes (1815 to 1854), British naturalist, born on the Isle of Man"

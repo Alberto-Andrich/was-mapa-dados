@@ -1,7 +1,7 @@
 ---
 slug: sepulveda-las-casas-valladolid
 idioma: pt
-estado: escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Sepúlveda x Las Casas: a conquista em julgamento"
 pergunta: "Era justo fazer guerra aos povos da América?"
@@ -15,7 +15,7 @@ frase-b: "Todos os povos do mundo são gente, e a fé só se ensina em paz."
 fim: "Questão de valores"
 lugar: "Colégio de San Gregorio, Valladolid, Espanha"
 anos: "1550 e 1551"
-o-que-decidiu: "Duas sessões em Valladolid, sem sentença que tenhamos achado; a conquista continuou"
+o-que-decidiu: "Duas sessões em Valladolid, sem parecer final; a conquista continuou"
 linha-do-tempo:
   - "Por volta de 1545: Sepúlveda escreve o diálogo que defende a conquista"
   - "1550: em 16 de abril, o rei suspende as conquistas; em 15 de agosto, abre a primeira sessão"
@@ -59,7 +59,7 @@ Em abril, o rei Carlos V tinha mandado parar as conquistas na América até que 
 ### Juan Ginés de Sepúlveda
 **A guerra contra esses povos é lícita, porque abre o caminho para a fé e para um governo melhor.**
 
-Sepúlveda era padre, humanista e homem da corte. Por volta de 1545, escreveu um diálogo para defender a conquista. Apoiado em Aristóteles, dizia que os povos da América tinham nascido para servir. Comparou a distância entre eles e os espanhóis à que separa macacos e homens. A guerra, para ele, chegava a ser caridade: sem dominar primeiro, como pregar? Isso tem nome: racismo, em latim elegante. Salamanca e Alcalá deram parecer contra o livro, e a licença para imprimir foi negada. Nas fontes que lemos, não aparece nenhuma viagem dele à América.
+Sepúlveda era padre, humanista e homem da corte. Por volta de 1545, escreveu um diálogo para defender a conquista. Apoiado em Aristóteles, dizia que os povos da América tinham nascido para servir. Comparou a distância entre eles e os espanhóis à que separa macacos e homens. A guerra, para ele, chegava a ser caridade: sem dominar primeiro, como pregar? É racismo, escrito em latim elegante. Salamanca e Alcalá deram parecer contra o livro, e a licença para imprimir foi negada. Nunca tinha ido à América.
 
 ### Bartolomé de las Casas
 **Todos os povos do mundo são gente, e a fé só se ensina em paz.**
@@ -70,9 +70,9 @@ Las Casas tinha passado décadas na América. Falava do que viu: guerras que só
 
 O frade Domingo de Soto, um dos juízes, resumiu por escrito o que cada um tinha dito. Sepúlveda leu o resumo e respondeu a doze objeções. Las Casas replicou às doze. Houve outra sessão em abril e maio de 1551.
 
-Não achamos registro de uma sentença. A junta não deu apoio à tese de Sepúlveda, mas também não parou o que acontecia do outro lado do mar. Um dos juízes só entregou o parecer em 1557. A conquista continuou, e a crueldade também. Em 1573, o rei Filipe II mandou tirar dos papéis a palavra “conquista”. Entrou “pacificação”.
+A junta nunca entregou um parecer final. Não deu apoio à tese de Sepúlveda, mas também não parou o que acontecia do outro lado do mar. Um dos juízes só entregou o parecer em 1557. A conquista continuou, e a crueldade também. Em 1573, o rei Filipe II mandou tirar dos papéis a palavra “conquista”. Entrou “pacificação”.
 
-Era questão de valores, e isso não quer dizer empate. Sepúlveda defendia dominar povos inteiros pela guerra. Estava errado, e gente do seu tempo lhe disse isso por escrito.
+Nenhuma medida diz se uma guerra é justa. Nem por isso os dois lados se equivalem. Sepúlveda defendia dominar povos inteiros pela guerra. Estava errado, e gente do seu tempo lhe disse isso por escrito.
 
 ## Quem não foi ouvido
 
@@ -82,7 +82,7 @@ Nas fontes que lemos, nenhum indígena aparece falando naquela sala. Mas eles es
 
 Las Casas também falhou, e a falha custou caro a outros. Na década de 1510, propôs que os colonos levassem africanos escravizados para as ilhas, para livrar os taínos do trabalho forçado. O conselho do rei autorizou 4 mil pessoas. Mais tarde ele se arrependeu e deixou isso escrito: o cativeiro dos negros era tão injusto quanto o dos indígenas.
 
-A pergunta de Valladolid segue conosco. Para o historiador da *History Today*, aquela disputa foi um marco na história dos direitos humanos. Os povos que ela julgou continuaram escrevendo ao rei para cobrar a resposta.
+A pergunta de Valladolid segue conosco. Para o historiador da *History Today*, aquela disputa foi um marco na história dos direitos humanos. Os povos que ela julgou continuaram escrevendo ao rei.
 
 ## O que se conta errado
 
@@ -104,6 +104,7 @@ A pergunta de Valladolid segue conosco. Para o historiador da *History Today*, a
 - As datas, as três horas e os cinco dias, e as regras de 1573: [History Today](https://www.historytoday.com/node/56797)
 - Os juízes, a suspensão de abril de 1550 e o veto ao livro: [Universidade Complutense de Madri](https://revistas.ucm.es/index.php/ASHF/article/download/ASHF0404110091A/4728/5655)
 - Sepúlveda, trechos do diálogo de cerca de 1545, em inglês: [Miami University](https://sites.miamioh.edu/empire/files/2026/01/1545-Sepulveda-On-the-Just-Causes-for-War-against-the-Indians.pdf)
+- Sepúlveda nunca foi à América, e a junta não deu parecer final: [Encyclopedia.com](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sepulveda-juan-gines-de-1490-1574)
 - Os dois nunca se enfrentaram em pessoa: [Cambridge University Press](https://www.cambridge.org/core/books/versions-of-blackness/democrates-secundus/6BC2A277162710A5187F6657FF24C960)
 - Las Casas e a humanidade de todos os povos: [PBS](https://www.pbs.org/conquistadors/devaca/lascasas_04.html)
 - A carta dos nobres nahuas a Filipe II, 11 de maio de 1556, em Miguel León-Portilla: [UNAM](https://historicas.unam.mx/publicaciones/publicadigital/libros/obras_leon_portilla/599/599_05_20_siguio.pdf)

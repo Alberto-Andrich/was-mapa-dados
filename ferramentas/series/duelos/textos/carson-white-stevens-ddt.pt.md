@@ -1,7 +1,7 @@
 ---
 slug: carson-white-stevens-ddt
 idioma: pt
-estado: "escrito e relido por quem escreveu em 2026-12-28; falta segunda leitura; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Carson x White-Stevens: o DDT era inofensivo?"
 pergunta: "Veneno para inseto mata só inseto?"
@@ -43,7 +43,7 @@ imagem-que-falta: "Retrato de Robert White-Stevens: não achei com licença livr
 
 Primavera de 1954, no leste do Canadá. Aviões passam sobre a floresta do rio Miramichi e soltam DDT misturado com óleo. O alvo é uma lagarta que come as árvores e dá prejuízo à indústria da madeira. Embaixo, no braço noroeste do rio, os filhotes de salmão acabaram de nascer.
 
-Havia biólogos ali, do conselho de pesquisa de pesca do Canadá. Eles já estudavam os salmões daquele rio, e por isso puderam comparar. Dos que nasceram naquela primavera, não sobrou nenhum. Dos nascidos um ano antes ou mais, sobrou um em cada seis. E morreu um terço dos que já estavam prontos para descer ao mar.
+Havia biólogos ali, do conselho de pesquisa de pesca do Canadá. Eles estudavam os salmões daquele rio desde 1950, e por isso puderam comparar. Dos que nasceram naquela primavera, não sobrou nenhum. Dos nascidos um ano antes ou mais, sobrou um em cada seis. E morreu um terço dos que já estavam prontos para descer ao mar.
 
 Ninguém tinha mirado nos peixes.
 
@@ -52,7 +52,7 @@ Ninguém tinha mirado nos peixes.
 ### Rachel Carson
 **O veneno que cai na mata desce ao rio, entra no peixe e segue adiante.**
 
-Carson era bióloga marinha e tinha trabalhado para o governo americano. Para o Miramichi, apoiou-se no trabalho de quem estava lá, como os biólogos C. J. Kerswill e P. F. Elson, e juntou esse rio a muitos outros casos. Em *Primavera Silenciosa*, de 1962, ele abre o capítulo chamado “Rios da morte”. A ideia central era simples: na história natural nada fica parado, e o que se joga num lugar aparece em outro.
+Carson era bióloga marinha e tinha trabalhado para o governo americano. Para o Miramichi, apoiou-se no trabalho de quem estava lá, como os biólogos C. J. Kerswill e P. F. Elson, e juntou esse rio a muitos outros casos. Em *Primavera Silenciosa*, de 1962, ele abre o capítulo chamado “Rios da morte”. A ideia central era simples: na natureza nada fica parado, e o que se joga num lugar aparece em outro.
 
 ### Robert White-Stevens
 **Sem esses venenos, os insetos e as doenças tomam conta do mundo outra vez.**

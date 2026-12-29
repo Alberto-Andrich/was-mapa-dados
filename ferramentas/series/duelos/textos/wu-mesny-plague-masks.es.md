@@ -1,7 +1,7 @@
 ---
 slug: wu-mesny-plague-masks
 idioma: es
-estado: "escrito junto con el portugués el 2026-12-28; no publicado; falta lector nativo"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Wu Lien-teh contra Mesny: ¿la peste venía por el aire?"
 pergunta: "¿La peste pasa con la tos, y protege la mascarilla?"
@@ -47,7 +47,7 @@ imagem-que-falta: "Retrato de Gérald Mesny con licencia libre. NO usar fotos de
 
 *La prueba decidió · Harbin, noreste de China · 1910 a 1911*
 
-Nochebuena de 1910. El doctor Wu Lien-teh, de 31 años, baja del tren en Harbin, en el frío del noreste de China. El gobierno imperial lo ha enviado a toda prisa. La ciudad pierde más de cincuenta personas al día, y lo peor está en Fujiadian, el barrio chino. La mayoría se va en pocos días, tosiendo.
+Nochebuena de 1910. El doctor Wu Lien-teh, de 31 años, baja del tren en Harbin, en el frío del noreste de China. El gobierno imperial lo ha enviado a toda prisa. La epidemia se lleva, de media, más de cincuenta personas al día, y lo peor está en Fujiadian, el barrio chino. La mayoría se va en pocos días, tosiendo.
 
 Tres días después, Wu se entera de la muerte de la dueña de una posada, una japonesa casada con un chino. Abrir un cuerpo era tabú y contrario a la ley. Hace el examen en secreto. En el microscopio aparece el bacilo de la peste.
 
@@ -71,7 +71,7 @@ El 5 de enero de 1911, Mesny fue al hospital a ver enfermos. No usó mascarilla.
 
 La muerte de un hombre no es una prueba, y no es un castigo. Asustó, y la gente empezó a escuchar a Wu. La prueba se fue juntando: el bacilo en los cuerpos, las ratas limpias, quién enfermaba y dónde.
 
-Wu aisló barrios, puso a los sospechosos en 120 vagones de tren y repartió mascarillas de gasa con algodón. Se detuvieron trenes. En pleno invierno helado, más de 2.000 cuerpos esperaban entierro. Con permiso del emperador, los quemaron a partir del 31 de enero. El 1 de marzo llegó el último caso.
+Wu aisló barrios, puso a los sospechosos en 120 vagones de tren y repartió mascarillas de gasa con algodón. Se detuvieron trenes. En pleno invierno helado, más de 2.000 cuerpos esperaban entierro. Con permiso imperial, los quemaron a partir del 31 de enero. El 1 de marzo llegó el último caso.
 
 Mesny se equivocaba. La peste venía por el aire.
 
@@ -79,19 +79,19 @@ Mesny se equivocaba. La peste venía por el aire.
 
 Murieron unas 60.000 personas en el noreste de China. Solo en Fujiadian fueron unas 7.000, entre un cuarto y un tercio del barrio.
 
-Las medidas también tuvieron un precio. Hubo vecinos que protestaron contra la quema de los cuerpos. Nunca se había hecho en China una cremación de ese tamaño, según el *Singapore Medical Journal*. Barrios enteros quedaron cerrados en mitad del invierno. No encontramos, en las fuentes abiertas, las palabras de un vecino de Fujiadian.
+Las medidas también tuvieron un precio. Hubo vecinos que protestaron contra la quema de los cuerpos. Quemar a los muertos se veía allí como una profanación, recuerda el *Singapore Medical Journal*. Barrios enteros quedaron cerrados en mitad del invierno. No encontramos, en las fuentes abiertas, las palabras de un vecino de Fujiadian.
 
 ¿Y cuánto ayudó la mascarilla? No se puede separar del resto. Años después, el propio Wu la puso a prueba, sin lograr una confirmación completa. Lo que frenó la peste fue el conjunto. En abril, médicos de 11 países fueron a Shenyang a estudiar lo ocurrido, con Wu en la presidencia.
 
 ## Lo que se cuenta mal
 
-**Que Wu inventó solo la mascarilla.** Cuando llegó, los equipos chinos de Harbin ya cosían mascarillas de gasa y algodón, porque faltaban las hechas. El médico Fang Qin presentó el modelo en la reunión de abril como trabajo de todos. Costaba cerca de un centavo. La japonesa costaba doce. Wu extendió su uso, mejoró el corte y se quedó con el nombre.
+**Que Wu inventó solo la mascarilla.** Cuando llegó, los equipos chinos de Harbin ya cosían mascarillas de gasa y algodón, porque faltaban las hechas. El médico Fang Qin presentó el modelo en la reunión de abril como trabajo de todos. Costaba cerca de un centavo. La japonesa costaba doce. Wu extendió su uso, mejoró el corte, y la mascarilla se quedó con su nombre.
 
 ## Para seguir leyendo
 
 - Otro médico que se fue a vivir junto a la enfermedad para entenderla: [Carlos Chagas](/explorers/carlos-chagas).
 - La tierra donde nació Wu: [Malasia](/paises/malasia).
-- Cuando el prejuicio se vistió de ciencia: [Haeckel contra Miklujo-Maklái](/duel-of-ideas/haeckel-maclay-human-races).
+- Cuando el prejuicio se vistió de ciencia: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Fuentes
 

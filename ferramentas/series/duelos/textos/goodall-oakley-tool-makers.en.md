@@ -1,7 +1,7 @@
 ---
 slug: goodall-oakley-tool-makers
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Goodall vs. Oakley: do only humans make tools?"
 pergunta: "What sets us apart from other animals?"

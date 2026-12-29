@@ -1,7 +1,7 @@
 ---
 slug: kelvin-ramsay-age-of-the-earth
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Kelvin contre les géologues : l’âge de la Terre"
 pergunta: "Quel âge a la Terre ?"
@@ -88,7 +88,7 @@ Kelvin avait raison sur un point important : l’âge de la Terre a une limite, 
 
 L’idée de Perry revint plus tard par un autre chemin. La chaleur qui remue l’intérieur de la Terre est aussi celle qui déplace les continents. Si les géologues l’avaient écouté en 1895, [Alfred Wegener](/duel-of-ideas/wegener-geologists-continental-drift) aurait peut-être rencontré moins de résistance.
 
-Patterson aussi trouva ce qu’il ne cherchait pas. Il y avait du plomb partout, jusque dans la neige des montagnes, et ses mesures en étaient faussées. Une bonne part venait de l’essence. Il passa des années à donner l’alerte. En 1986, les États-Unis interdirent ce plomb dans l’essence.
+Patterson aussi trouva ce qu’il ne cherchait pas. Il y avait du plomb partout, jusque dans la neige des montagnes, et ses mesures en étaient faussées. Une bonne part venait de l’essence. Il passa des années à donner l’alerte. Les États-Unis supprimèrent l’essentiel de ce plomb en 1986 et l’interdirent dans le carburant des voitures en 1996.
 
 ## Ce que l’on raconte de travers
 
@@ -110,6 +110,7 @@ Patterson aussi trouva ce qu’il ne cherchait pas. Il y avait du plomb partout,
 - Les mêmes auteurs, pour le grand public: [American Scientist](https://www.americanscientist.org/node/1947)
 - Paul Braterman, Kelvin, Rutherford et le mythe de la radioactivité: [3 Quarks Daily](https://3quarksdaily.com/?p=16026)
 - Clair Patterson, la météorite et le plomb de l’essence: [Caltech](https://www.caltech.edu/news/getting-lead-out-47935)
+- La fin du plomb dans l’essence, 1996 : [Agence américaine de protection de l’environnement](https://www.epa.gov/archive/epa/aboutepa/epa-takes-final-step-phaseout-leaded-gasoline.html)
 
 ## Liens internes
 

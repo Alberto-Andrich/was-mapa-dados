@@ -1,12 +1,12 @@
 ---
 slug: shipton-hunt-everest-style
 idioma: pt
-estado: "escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 28/12/2026 por quem não escreveu (ver LEITURA-2-parte2.md); não publicado"
 escrito: 2026-12-28
 titulo: "Shipton x Hunt: poucos amigos ou um exército?"
 pergunta: "Montanha grande pede expedição grande?"
 titulo-seo: "Everest: equipe leve ou exército? Shipton x Hunt | WAS"
-descricao-seo: "Eric Shipton explorou o Everest com sete europeus e cem ovos por dia. John Hunt levou 362 carregadores e chegou ao cume. Veja o que cada um acertou."
+descricao-seo: "Eric Shipton explorou o Everest com sete europeus e muitos ovos. John Hunt levou 362 carregadores e chegou ao cume. Veja o que cada um acertou."
 chapeu: "Duelo de ideias · Everest"
 lado-a: "Eric Shipton (1907 a 1977), alpinista e explorador britânico"
 frase-a: "Um grupo pequeno e leve, que come o que a terra dá, vai mais longe que uma caravana."
@@ -42,7 +42,7 @@ imagem-que-falta: "Não achei retrato livre de Shipton nem de Hunt. Sem retratos
 
 Tibete, 1935. Karma Paul, o intérprete, chega ao acampamento com as compras: duas ovelhas, um pouco de manteiga rançosa e 21 dúzias de ovos. É a despensa da expedição. Em certos dias, o grupo come mais de cem ovos. Uma vez, quatro homens deram conta de 140.
 
-São sete europeus e 15 carregadores sherpas e bhotias. Alguns já são veteranos, como Ang Tharkay. Um é novato, de uns 19 anos, sem experiência de montanha. Entrou por indicação do próprio Ang Tharkay. Chama-se [Tenzing Norgay](/explorers/tenzing-norgay).
+São sete europeus e 15 carregadores sherpas e bhotias. Alguns já são veteranos, como Ang Tharkay. Um é novato, de uns 20 anos, sem experiência de montanha. Entrou por indicação do próprio Ang Tharkay. Chama-se [Tenzing Norgay](/explorers/tenzing-norgay).
 
 O chefe, [Eric Shipton](/explorers/eric-shipton), está feliz. É assim que ele acha que se deve andar pelo Himalaia.
 

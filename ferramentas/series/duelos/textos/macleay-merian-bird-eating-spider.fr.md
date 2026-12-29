@@ -1,7 +1,7 @@
 ---
 slug: macleay-merian-bird-eating-spider
 idioma: fr
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "MacLeay contre Merian : l’araignée qui mange des oiseaux"
 pergunta: "Existe-t-il une araignée qui mange des oiseaux ?"
@@ -63,7 +63,7 @@ Il sait ce que cela veut dire. Près de 150 ans plus tôt, une femme avait dessi
 ### William Sharp MacLeay
 **La mygale vit sous terre et ne tisse pas de filet. Elle n’a aucun moyen d’attraper un oiseau.**
 
-MacLeay était zoologiste et fut diplomate à La Havane. À Cuba, il observa des mygales et fit un essai : il mit un colibri blessé dans le terrier de l’une d’elles. L’araignée recula, comme prise de peur. Pour lui, cela suffisait. Il n’était pas seul à douter. Le [baron de Langsdorff](/explorers/barao-de-langsdorff) se renseigna au Brésil : on lui dit que l’araignée mangeait des mouches, des fourmis, des abeilles, des guêpes et des coléoptères.
+MacLeay était zoologiste et fut diplomate à La Havane. À Cuba, il observa des mygales et fit un essai : il estropia un colibri et le poussa dans le terrier de l’une d’elles. L’araignée ne prit pas l’oiseau. Elle sortit de son trou, comme prise de peur. Pour lui, cela suffisait. Il n’était pas seul à douter. Le [baron de Langsdorff](/explorers/barao-de-langsdorff) se renseigna au Brésil : on lui dit que l’araignée mangeait des mouches, des fourmis, des abeilles, des guêpes et des coléoptères.
 
 ### Maria Sibylla Merian
 **Au Suriname, de grandes araignées mangent des fourmis et, quand elles manquent, de petits oiseaux au nid.**

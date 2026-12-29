@@ -1,7 +1,7 @@
 ---
 slug: newton-einstein-sobral-eclipse
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Newton vs. Einstein: the Sobral eclipse"
 pergunta: "How much does the Sun bend starlight?"

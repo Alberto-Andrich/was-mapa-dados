@@ -1,7 +1,7 @@
 ---
 slug: darwin-murray-coral-atolls
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Darwin contra Murray: cómo nace un atolón"
 pergunta: "¿Qué hay debajo de un anillo de coral?"
@@ -87,9 +87,9 @@ Murray se equivocó en el punto principal. El suelo se hunde.
 
 La perforación de Enewetak la pagó el programa de armas nucleares de Estados Unidos. Al pueblo del atolón, unas 150 personas, lo habían llevado en diciembre de 1947 a Ujelang, mucho más pequeño. Una de las perforaciones de 1952 se hizo en Elugelab. El 1 de noviembre de ese año, la primera bomba de hidrógeno borró esa isla del mapa.
 
-Hubo 43 pruebas hasta 1958. Unas 500 personas volvieron en abril de 1980, a las islas del sur. La isla de Runit sigue prohibida.
+Hubo 43 pruebas hasta 1958. Hasta 500 personas volvieron en abril de 1980, a las islas del sur. La isla de Runit sigue prohibida.
 
-Darwin tampoco lo explicó todo. No sabía que, en las eras de hielo, el mar baja y sube más de cien metros. En 2020, los geólogos André Droxler y Stéphan Jorry propusieron que la forma de anillo viene de ahí: con el mar bajo, la lluvia excava la parte alta del arrecife, y el coral vuelve por los bordes cuando sube el agua. Para ellos, el modelo de Darwin debería salir de los libros. La discusión sobre el anillo sigue abierta. La de si el volcán se hundió, no.
+Darwin tampoco lo explicó todo. No sabía que, en las eras de hielo, el mar baja y sube más de cien metros. En 2020, los geólogos André Droxler y Stéphan Jorry propusieron que la forma de anillo viene de ahí: con el mar bajo, la lluvia excava la parte alta del arrecife, y el coral vuelve por los bordes cuando sube el agua. Para ellos, el modelo de Darwin falla en este punto, aunque todos los libros de introducción aún lo traen. La discusión sobre el anillo sigue abierta. La de si el volcán se hundió, no.
 
 ## Lo que se cuenta mal
 

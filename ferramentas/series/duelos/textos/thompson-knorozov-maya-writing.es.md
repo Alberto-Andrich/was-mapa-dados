@@ -1,11 +1,11 @@
 ---
 slug: thompson-knorozov-maya-writing
 idioma: es
-estado: "traducido del portugués el 28/12/2026, ningún hablante nativo lo ha leído, no publicado"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
-titulo: "Thompson x Knórozov: ¿hablan las piedras mayas?"
+titulo: "Thompson contra Knórozov: ¿hablan las piedras mayas?"
 pergunta: "¿La escritura maya registra sonidos o solo ideas?"
-titulo-seo: "¿Cómo se leyó la escritura maya? Thompson x Knórozov | WAS"
+titulo-seo: "¿Cómo se leyó la escritura maya? Thompson contra Knórozov | WAS"
 descricao-seo: "El mayor experto en glifos mayas decía que no tenían sonidos. Un lingüista soviético discrepó sin haber visto nunca una ruina. Las piedras respondieron."
 chapeu: "Duelo de ideas · Tierras mayas"
 lado-a: "Eric Thompson (1898 a 1975), arqueólogo inglés, la mayor autoridad de su época en glifos mayas"
@@ -100,7 +100,7 @@ Nadie perdió más que los mayas, a quienes les quemaron los libros y luego les 
 - Donde se leyeron los reyes: [Palenque](/destinations/palenque).
 - La ciudad que Knórozov visitó en 1990: [Tikal](/destinations/tikal).
 - Yucatán, la tierra de la que escribió Landa: [Chichén Itzá y los cenotes](/destinations/chichen-itza-and-yucatan-cenotes).
-- Otra escritura leída en el mismo año de 1952: [Evans x Wace](/duel-of-ideas/evans-wace-knossos-mycenae).
+- Otra escritura leída en el mismo año de 1952: [Evans contra Wace](/duel-of-ideas/evans-wace-knossos-mycenae).
 
 ## Fuentes
 

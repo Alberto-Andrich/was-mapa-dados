@@ -1,12 +1,12 @@
 ---
 slug: shipton-hunt-everest-style
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Shipton contre Hunt : quelques amis ou une armée ?"
 pergunta: "Une grande montagne demande-t-elle une grande expédition ?"
 titulo-seo: "Everest : équipe légère ou armée ? Shipton et Hunt | WAS"
-descricao-seo: "Eric Shipton explore l’Everest avec sept Européens et cent œufs par jour. John Hunt emmène 362 porteurs et atteint le sommet. Qui avait raison, et sur quoi ?"
+descricao-seo: "Eric Shipton explore l’Everest avec sept Européens et bien des œufs. John Hunt emmène 362 porteurs et atteint le sommet. Qui avait raison, et sur quoi ?"
 chapeu: "Duel d’idées · Everest"
 lado-a: "Eric Shipton (1907 à 1977), alpiniste et explorateur britannique"
 frase-a: "Un petit groupe léger, qui mange ce que donne le pays, va plus loin qu’une caravane."
@@ -42,7 +42,7 @@ imagem-que-falta: "Pas de portrait libre de Shipton ni de Hunt trouvé. Aucun po
 
 Tibet, 1935. Karma Paul, l’interprète, arrive au camp avec les courses : deux moutons, un peu de beurre rance et 21 douzaines d’œufs. C’est le garde-manger de l’expédition. Certains jours, le groupe mange plus de cent œufs. Une fois, quatre hommes en avalèrent 140.
 
-Ils sont sept Européens et 15 porteurs sherpas et bhotias. Certains sont déjà des vétérans, comme Ang Tharkay. L’un est un nouveau, de 19 ans environ, sans expérience de la montagne. On l’a pris sur la recommandation d’Ang Tharkay. Il s’appelle [Tenzing Norgay](/explorers/tenzing-norgay).
+Ils sont sept Européens et 15 porteurs sherpas et bhotias. Certains sont déjà des vétérans, comme Ang Tharkay. L’un est un nouveau, de 20 ans environ, sans expérience de la montagne. On l’a pris sur la recommandation d’Ang Tharkay. Il s’appelle [Tenzing Norgay](/explorers/tenzing-norgay).
 
 Le chef, [Eric Shipton](/explorers/eric-shipton), est heureux. C’est ainsi, pense-t-il, qu’il faut voyager dans l’Himalaya.
 

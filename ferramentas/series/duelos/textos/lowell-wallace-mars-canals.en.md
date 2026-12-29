@@ -1,11 +1,11 @@
 ---
 slug: lowell-wallace-mars-canals
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Lowell vs Wallace: the canals of Mars"
+titulo: "Lowell vs. Wallace: the canals of Mars"
 pergunta: "Did somebody build canals on Mars?"
-titulo-seo: "Are there canals on Mars? Lowell vs Wallace | WAS"
+titulo-seo: "Are there canals on Mars? Lowell vs. Wallace | WAS"
 descricao-seo: "Percival Lowell saw canals on Mars and imagined engineers. At 84, Alfred Russel Wallace answered with sums. In 1965 a space probe went to look."
 chapeu: "Duel of Ideas · Arizona and Mars"
 lado-a: "Percival Lowell (1855 to 1916), travel writer who set up an observatory in Arizona"
@@ -109,7 +109,7 @@ Wallace’s sums were about animals and people. Whether Mars ever had microbes i
 - Percival Lowell, the 183 canals and Antoniadi’s telescope, 2001: [Nature](https://www.nature.com/articles/35084148)
 - The story of the canals, from Schiaparelli to Mariner 4: [The Skeptic](https://www.skeptic.org.uk/?p=49912)
 - Mariner 4 and the picture coloured by hand: [NASA](https://science.nasa.gov/mars/triumph-of-mariner-4)
-- The Flagstaff observatory today: [Wikipedia](https://en.wikipedia.org/wiki/Lowell_Observatory)
+- The Flagstaff observatory, from 1894 to today: [Sky & Telescope](https://skyandtelescope.org/astronomy-news/people-places-and-events/happy-birthday-lowell-observatory/)
 
 ## Internal links
 

@@ -1,7 +1,7 @@
 ---
 slug: lutz-gildersleeve-un-charter
 idioma: es
-estado: "escrito junto con el portugués el 2026-12-28; no publicado; falta lector nativo"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Bertha Lutz contra Gildersleeve: la palabra “mujeres”"
 pergunta: "¿Debía la Carta de la ONU decir “mujeres”?"
@@ -90,7 +90,7 @@ Las dos tenían sus puntos ciegos. Gildersleeve quedó marcada por el antisemiti
 
 - Otra mujer de la zoología en Brasil, que cruzó la selva a pie: [Emilie Snethlage](/explorers/emilie-snethlage).
 - Cuando una mujer tuvo que vestirse de hombre para embarcar: [Jeanne Baret](/explorers/jeanne-baret).
-- Otra idea sobre quién cuenta como persona, y quién fue a ver: [Haeckel contra Miklujo-Maklái](/duel-of-ideas/haeckel-maclay-human-races).
+- Otra idea sobre quién cuenta como persona, y quién fue a ver: [Haeckel contra Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Fuentes
 

@@ -1,7 +1,7 @@
 ---
 slug: vital-brazil-calmette-antivenom
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Vital Brazil vs. Calmette: a serum for each snake"
 pergunta: "Does one serum cure every snakebite?"
@@ -20,7 +20,7 @@ linha-do-tempo:
   - "1894: Phisalix and Bertrand on one side, and Calmette on the other, present snake antivenom in Paris"
   - "1898: in São Paulo, the animals treated with Calmette’s serum die"
   - "1901: the Butantan institute is founded with Vital Brazil in charge, and the first Brazilian serums are made"
-  - "1911: Vital Brazil publishes A defesa contra o ofidismo; Maurice Arthus repeats the test in France and confirms it"
+  - "1911: Vital Brazil publishes A defesa contra o ofidismo; the Frenchman Maurice Arthus repeats the test and confirms it"
   - "1916: in New York, Brazilian serum treats a zoo worker bitten by a rattlesnake"
 imagens:
   - arquivo: "Jararaca - Bothrops jararaca - Sibilando.jpg"
@@ -70,7 +70,7 @@ In São Paulo in 1898, Vital Brazil injected animals with the venom of Brazilian
 
 So he made his own. Some animals were given jararaca venom, others rattlesnake venom, in growing doses. Each serum protected against its own venom and failed against the other. The remedy followed the group the snake belonged to.
 
-In Australia and India, other doctors reached the same result: cobra serum did not hold back the venom of several snakes there. In France in 1911, Maurice Arthus repeated the test and found for the Brazilian.
+In Australia and India, other doctors reached the same result: cobra serum did not hold back the venom of several snakes there. In 1911 the Frenchman Maurice Arthus, a professor at Lausanne in Switzerland, repeated the test and found for the Brazilian.
 
 Calmette was wrong on the main point. One serum is not enough.
 
@@ -106,6 +106,7 @@ Dogs, goats and horses paid part of the price. So did the people who noosed live
 - The other side, Albert Calmette, *Venoms*, English edition of 1908: [Project Gutenberg](https://gutenberg.org/files/51078/51078-h/51078-h.htm)
 - Calmette’s serum in India and Australia: [National Library of Scotland](https://deriv.nls.uk/dcn9/7502/75026396.9.htm)
 - Vital Brazil and the founding of the institute, 2014: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4080994/)
+- Maurice Arthus, professor at Lausanne from 1907 to 1932: [Historical Dictionary of Switzerland, in French](https://hls-dhs-dss.ch/fr/articles/014275)
 
 ## Internal links
 

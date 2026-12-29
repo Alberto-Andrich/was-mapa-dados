@@ -1,7 +1,7 @@
 ---
 slug: goodall-oakley-tool-makers
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Goodall contre Oakley : l’humain est-il seul à fabriquer des outils ?"
 pergunta: "Qu’est-ce qui nous sépare des autres animaux ?"
@@ -52,7 +52,7 @@ Il prend une tige d’herbe, l’enfonce dans un trou du monticule, attend un pe
 
 [Jane Goodall](/explorers/jane-goodall) nomma ce chimpanzé David Greybeard. Plus tard, elle verrait autre chose, de plus important : avant de se servir d’une brindille, il en ôtait les feuilles. Il préparait son outil.
 
-## Les deux côtés
+## Les deux camps
 
 ### Jane Goodall
 **Observez patiemment, et vous verrez un chimpanzé préparer son propre outil.**

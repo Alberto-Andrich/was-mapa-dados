@@ -1,7 +1,7 @@
 ---
 slug: werner-hutton-basalt-water-or-fire
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Werner contre Hutton : roche d’eau ou de feu ?"
 pergunta: "Le basalte est-il né de la mer ou du feu ?"
@@ -49,7 +49,7 @@ imagem-que-falta: "La carte d’Auvergne de Desmarest, de 1771, serait idéale d
 
 Printemps 1787, dans les montagnes de Saxe. Abraham Werner examine la colline de Scheibenberg. En haut, une masse sombre de basalte. Au-dessous, des couches de sable, d’argile et d’une roche tendre. Le sable et l’argile se déposent dans l’eau, personne n’en doute. Werner regarde l’ensemble et conclut : le basalte aussi.
 
-À Édimbourg, un autre homme regarde une autre colline. Aux Salisbury Crags, James Hutton trouve la même roche sombre contre du calcaire. Là où les deux se touchent, le calcaire semble avoir fondu. Pour lui, la roche sombre est entrée brûlante.
+À Édimbourg, un autre homme regarde une autre colline. Aux Salisbury Crags, James Hutton trouve la même roche sombre contre des couches de grès. Là où elles se touchent, les couches sont tordues et brisées. Pour lui, la roche sombre est entrée de force, en fusion.
 
 Tous deux sont allés voir. Tous deux ont vu du basalte parmi des couches. Ils en sont revenus avec des idées opposées.
 
@@ -99,7 +99,7 @@ Hutton eut lui aussi son entêtement. Il ne voulait pas entendre parler de four 
 ## Sources
 
 - Abraham Werner, sa vie, le basalte et ses élèves: [Encyclopedia.com](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/abraham-gottlob-werner)
-- James Hutton, le basalte d’Édimbourg: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/james-hutton/)
+- James Hutton, le basalte d’Édimbourg: [Historic Environment Scotland](https://www.historicenvironment.scot/about-us/news/new-digital-models-of-salisbury-crags-hutton-section-and-hutton-s-rock/)
 - Les voyages de Hutton : Glen Tilt, Arran, Siccar Point: [Institut James Hutton](https://james-hutton.hutton.ac.uk/geologist/journeys)
 - Siccar Point et la phrase de John Playfair: [NASA](https://science.nasa.gov/earth/earth-observatory/the-abyss-of-time-92598)
 - Nicolas Desmarest et la carte d’Auvergne: [Linda Hall Library](https://www.lindahall.org/nicolas-desmarest/)

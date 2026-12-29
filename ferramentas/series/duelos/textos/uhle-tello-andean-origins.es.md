@@ -1,11 +1,11 @@
 ---
 slug: uhle-tello-andean-origins
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Uhle x Tello: de dónde vino la civilización andina"
+titulo: "Uhle contra Tello: de dónde vino la civilización andina"
 pergunta: "¿La civilización andina nació allí o vino de fuera?"
-titulo-seo: "El origen de la civilización andina: Uhle x Tello | WAS"
+titulo-seo: "El origen de la civilización andina: Uhle y Tello | WAS"
 descricao-seo: "El alemán Max Uhle buscaba en Centroamérica el origen del Perú antiguo. El peruano Julio C. Tello fue a Chavín de Huántar y vio una raíz andina."
 chapeu: "Duelo de ideas · Perú"
 lado-a: "Max Uhle (1856 a 1944), arqueólogo alemán que excavó la costa del Perú"
@@ -73,7 +73,7 @@ Las fechas completaron la cuenta. La Unesco sitúa Chavín entre 1500 y 300 ante
 
 Uhle estaba equivocado. La civilización andina nació en los Andes.
 
-Pero Chavín no es la madre de todas. En Caral, en un valle seco cerca de la costa, ya había pirámides y plazas entre 3000 y 1800 antes de Cristo. Allí se halló incluso un quipu, el cordón de nudos que guardaba cuentas. La raíz es de aquí, como decía Tello, y es más honda de lo que él pensaba.
+Pero Chavín no es la madre de todas. En Caral, en un valle seco cerca de la costa, ya había pirámides y plazas entre 3000 y 1800 antes de Cristo. Allí se halló incluso un quipu, el cordón de nudos que guardaba cuentas. La raíz es de allí mismo, como decía Tello, y es más honda de lo que él pensaba.
 
 ## Qué quedó de la disputa
 

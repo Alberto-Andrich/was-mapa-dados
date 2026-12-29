@@ -1,7 +1,7 @@
 ---
 slug: harrison-maskelyne-longitude
 idioma: fr
-estado: "traduit du portugais le 2026-12-28, non publié, pas encore de lecteur natif"
+estado: "deuxième lecture faite le 28/12/2026 par une autre personne (voir LEITURA-2-parte2.md) ; non publié"
 escrito: 2026-12-28
 titulo: "Harrison contre Maskelyne : la montre ou la Lune"
 pergunta: "Comment connaître sa longitude au milieu de la mer ?"
@@ -83,7 +83,7 @@ Maskelyne devint Astronome royal le mois même de la décision. Le premier *Naut
 
 Harrison en appela au roi. En 1773, le Parlement lui versa 8 750 livres de plus. Il mourut en 1776, le jour de ses 83 ans, persuadé que Maskelyne avait été injuste.
 
-L’épreuve eut aussi lieu dans un endroit qui n’avait rien de neutre. Entre 1627 et 1807, quelque 387 000 Africains réduits en esclavage furent amenés à la Barbade. Mieux naviguer servait aussi ce commerce. Dans les récits de l’épreuve que nous avons lus, ils n’apparaissent pas.
+L’épreuve eut aussi lieu dans un endroit qui n’avait rien de neutre. Jusqu’en 1807, des centaines de milliers d’Africains réduits en esclavage furent amenés à la Barbade, l’un des plus grands marchés de cette traite aux Amériques. Mieux naviguer la servait aussi. Dans les récits de l’épreuve que nous avons lus, ils n’apparaissent pas.
 
 Les deux méthodes continuèrent côte à côte, l’une vérifiant l’autre. La marine britannique ne cessa d’embarquer des chronomètres que le 1er novembre 1968.
 
@@ -107,7 +107,7 @@ Les deux méthodes continuèrent côte à côte, l’une vérifiant l’autre. L
 - Le carnet d’observations de la Barbade et l’accord avec William Harrison : [Bibliothèque numérique de l’université de Cambridge](https://cudl.lib.cam.ac.uk/view/MS-RGO-00004-00323)
 - La Jamaïque, les paiements et le prix que personne n’a reçu : [Linda Hall Library](https://www.lindahall.org/john-harrison/)
 - Cook, la Lune, K1 et la fin des chronomètres dans la marine : [Royal Museums Greenwich](https://www.rmg.co.uk/stories/topics/navigating-captain-cook-gps)
-- Les Africains réduits en esclavage amenés à la Barbade : [Wikipédia en anglais, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
+- Les Africains réduits en esclavage amenés à la Barbade : [SlaveVoyages](https://legacy.slavevoyages.org/blog/the-university-of-the-west-indies-joins-slavevoyages-consortium) et [Wikipédia en anglais, Bridgetown](https://en.wikipedia.org/wiki/Bridgetown)
 
 ## Liens internes
 

@@ -1,7 +1,7 @@
 ---
 slug: cuvier-lamarck-ibis-mummies
 idioma: pt
-estado: escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier x Lamarck: as múmias de íbis"
 pergunta: "As espécies mudam com o tempo?"
@@ -52,7 +52,7 @@ Paris, 1802. Três professores do Museu de História Natural apresentam um relat
 
 O relatório diz que aqueles animais são “perfeitamente semelhantes” aos de hoje. Entre os três que o apresentam estão Georges Cuvier e Jean-Baptiste Lamarck.
 
-Sobre os ossos, os dois concordam. Sobre o que os ossos querem dizer, vão discordar por mais de vinte anos. No meio da briga fica uma ave: a íbis-sagrada.
+Sobre os ossos, os dois concordam. Sobre o que os ossos querem dizer, vão discordar até a morte de Lamarck, em 1829. No meio da briga fica uma ave: a íbis-sagrada.
 
 ## Os dois lados
 
@@ -72,7 +72,7 @@ Cuvier tinha uma resposta pronta. Um tempo longo é só a soma de tempos curtos.
 
 A viagem ao Egito trouxe uma prova boa, e a época a leu mal. Cuvier era famoso, falava bem e convenceu. Para os autores de um estudo de 2018, o peso dele ajudou a atrasar em umas cinco décadas a aceitação da evolução. Em 1859, [Darwin](/explorers/charles-darwin) publicou *A origem das espécies*. Citou Lamarck entre os que vieram antes, embora achasse erradas muitas das suas ideias.
 
-A datação por carbono, em 2015, confirmou a idade das múmias: de 2 a 3 mil anos. Cuvier acertou a ave, a medida e a idade. Errou no principal. As espécies mudam.
+A datação por carbono, em 2015, deu razão a Cuvier na idade das múmias: 2 a 3 mil anos, no máximo. Cuvier acertou a ave, a medida e a idade. Errou no principal. As espécies mudam.
 
 ## O que sobrou da briga
 

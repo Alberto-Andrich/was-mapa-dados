@@ -1,7 +1,7 @@
 ---
 slug: carson-white-stevens-ddt
 idioma: es
-estado: "escrito junto con el portugués el 2026-12-28; no publicado; falta lector nativo"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Carson contra White-Stevens: ¿era inofensivo el DDT?"
 pergunta: "¿El veneno para insectos mata solo insectos?"
@@ -43,7 +43,7 @@ imagem-que-falta: "Retrato de Robert White-Stevens: no hallado con licencia libr
 
 Primavera de 1954, en el este de Canadá. Unos aviones pasan sobre el bosque del río Miramichi y sueltan DDT mezclado con aceite. El blanco es una oruga que se come los árboles y causa pérdidas a la industria de la madera. Abajo, en el brazo noroeste del río, los salmones acaban de nacer.
 
-Allí había biólogos, de la junta canadiense de investigación pesquera. Ya estudiaban los salmones de aquel río, y por eso pudieron comparar. De los nacidos esa primavera no quedó ninguno. De los nacidos un año antes o más, quedó uno de cada seis. Y murió un tercio de los que ya estaban listos para bajar al mar.
+Allí había biólogos, de la junta canadiense de investigación pesquera. Estudiaban los salmones de aquel río desde 1950, y por eso pudieron comparar. De los nacidos esa primavera no quedó ninguno. De los nacidos un año antes o más, quedó uno de cada seis. Y murió un tercio de los que ya estaban listos para bajar al mar.
 
 Nadie había apuntado a los peces.
 
@@ -52,7 +52,7 @@ Nadie había apuntado a los peces.
 ### Rachel Carson
 **El veneno que cae en el bosque baja al río, entra en el pez y sigue adelante.**
 
-Carson era bióloga marina y había trabajado para el gobierno estadounidense. Para el Miramichi, se apoyó en el trabajo de quienes estaban allí, como los biólogos C. J. Kerswill y P. F. Elson, y juntó ese río con muchos otros casos. En *Primavera silenciosa*, de 1962, abre el capítulo titulado “Ríos de muerte”. La idea central era sencilla: en la historia natural nada se queda quieto, y lo que se tira en un lugar aparece en otro.
+Carson era bióloga marina y había trabajado para el gobierno estadounidense. Para el Miramichi, se apoyó en el trabajo de quienes estaban allí, como los biólogos C. J. Kerswill y P. F. Elson, y juntó ese río con muchos otros casos. En *Primavera silenciosa*, de 1962, abre el capítulo titulado “Ríos de muerte”. La idea central era sencilla: en la naturaleza nada se queda quieto, y lo que se tira en un lugar aparece en otro.
 
 ### Robert White-Stevens
 **Sin esos venenos, los insectos y las enfermedades volverán a adueñarse del mundo.**

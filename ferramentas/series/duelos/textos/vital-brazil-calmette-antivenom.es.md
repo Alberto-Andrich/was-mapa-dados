@@ -1,7 +1,7 @@
 ---
 slug: vital-brazil-calmette-antivenom
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda lectura hecha el 28/12/2026 por quien no lo escribió (ver LEITURA-2-parte2.md); no publicado"
 escrito: 2026-12-28
 titulo: "Vital Brazil contra Calmette: un suero para cada serpiente"
 pergunta: "¿El mismo suero cura la mordedura de cualquier serpiente?"
@@ -20,7 +20,7 @@ linha-do-tempo:
   - "1894: Phisalix y Bertrand, por un lado, y Calmette, por otro, presentan en París el suero contra el veneno de serpiente"
   - "1898: en São Paulo, los animales tratados con el suero de Calmette mueren"
   - "1901: nace el instituto de Butantan, con Vital Brazil al frente, y salen los primeros sueros brasileños"
-  - "1911: Vital Brazil publica A defesa contra o ofidismo; Maurice Arthus repite la prueba en Francia y la confirma"
+  - "1911: Vital Brazil publica A defesa contra o ofidismo; el francés Maurice Arthus repite la prueba y la confirma"
   - "1916: en Nueva York, el suero brasileño trata a un empleado del zoológico mordido por una cascabel"
 imagens:
   - arquivo: "Jararaca - Bothrops jararaca - Sibilando.jpg"
@@ -70,7 +70,7 @@ En 1898, en São Paulo, Vital Brazil inyectó veneno de serpientes brasileñas a
 
 Entonces hizo los suyos. Unos animales recibieron veneno de yarará, otros de cascabel, en dosis crecientes. Cada suero protegía contra su veneno y fallaba contra el otro. El remedio seguía al grupo de la serpiente.
 
-En Australia y en la India, otros médicos llegaron al mismo resultado: el suero de cobra no frenaba el veneno de varias serpientes de allí. En 1911, en Francia, Maurice Arthus repitió la prueba y dio la razón al brasileño.
+En Australia y en la India, otros médicos llegaron al mismo resultado: el suero de cobra no frenaba el veneno de varias serpientes de allí. En 1911, el francés Maurice Arthus, profesor en Lausana, en Suiza, repitió la prueba y dio la razón al brasileño.
 
 Calmette se equivocó en el punto principal. Un solo suero no basta.
 
@@ -106,6 +106,7 @@ El precio lo pagaron también perros, cabritos y caballos. Y quienes lazaban ser
 - El otro lado, Albert Calmette, *Venoms*, edición inglesa de 1908: [Project Gutenberg](https://gutenberg.org/files/51078/51078-h/51078-h.htm)
 - El suero de Calmette en la India y Australia: [National Library of Scotland](https://deriv.nls.uk/dcn9/7502/75026396.9.htm)
 - Vital Brazil y la creación del instituto, 2014: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4080994/)
+- Maurice Arthus, profesor en Lausana de 1907 a 1932: [Diccionario Histórico de Suiza, en francés](https://hls-dhs-dss.ch/fr/articles/014275)
 
 ## Enlaces internos
 

@@ -1,7 +1,7 @@
 ---
 slug: buache-humboldt-casiquiare
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
 titulo: "Buache vs. Humboldt: the river that joins two rivers"
 pergunta: "Do the Orinoco and the Amazon meet?"
@@ -57,7 +57,7 @@ The travellers are [Alexander von Humboldt](/explorers/alexander-von-humboldt) a
 ### Philippe Buache
 **Mountain chains separate the great basins. Anyone who speaks of a river between them must have carried the canoe overland.**
 
-On 15 November 1752, Buache read a handsome and ambitious idea to the Academy in Paris. The Earth had a framework of mountains, joined from continent to continent, and every great basin sat inside its own frame. By that rule there had to be a range between the Orinoco and the Amazon. He drew it. Reports of a passage by water did not persuade him: the local people, he said, carried light canoes from one river to the other.
+On 15 November 1752, Buache read a handsome and ambitious idea to the Academy in Paris. The Earth had a framework of mountains, joined from continent to continent, and every great basin sat inside its own frame. By that rule there had to be a range between the Orinoco and the Amazon. It appears on a map of Guiana bearing the name Buache. Reports of a passage by water did not persuade him: the local people, he said, carried light canoes from one river to the other.
 
 ### Alexander von Humboldt
 **A river is not settled at a desk. You must go by canoe and fix your position by the stars.**
@@ -76,7 +76,7 @@ Modern measurements make the Casiquiare about 356 kilometres long. It leaves the
 
 ## What was left of the argument
 
-Buache had an honest reason. Looking for order in the shape of the land is good science, and a blank map called for a hypothesis. His error was to treat the hypothesis as proof, and the word of the people who lived there as a mistake.
+Buache had an honest reason. Looking for order in the shape of the land is good science, and a blank map called for a hypothesis. His error was to treat the hypothesis as proof, and the word of the people who lived there as a mistake. One doubt remains about authorship: the study we read gives the map with the range to Philippe, but his nephew Jean-Nicolas also mapped Guiana, and we could not establish which of the two drew it.
 
 Nor did Humboldt get there alone. Román had already hired Indigenous guides from the Cunucunuma river area, whom he called Makiritare. They are the [Ye’kuana](/paises/venezuela), river travellers and traders who still live in the region. The study we read describes them as excellent navigators. For them, the question that occupied Paris was a travel route.
 
@@ -103,6 +103,7 @@ And the river has not stopped. A study from 2018 argues that the Casiquiare is c
 - Bernard Debarbieux, the opposing theories of Buache and Humboldt on mountains: [University of Geneva](https://access.archive-ouverte.unige.ch/access/metadata/b733953d-82ae-427b-8547-a57912fd6414/download)
 - The channel today, its length, its water and the capture of the Orinoco: [Water, 2019, PDF](https://mdpi-res.com/d_attachment/water/water-11-02068/article_deploy/water-11-02068-v2.pdf)
 - Román in 1744 and the Ye’kuana: [University of California Press, on Project MUSE](https://muse.jhu.edu/books/9780520910638/9780520910638-6.pdf)
+- The general map of Guiana by Jean-Nicolas Buache, the nephew: [University of Pennsylvania](https://dia.upenn.edu/es/maps/CNT0127)
 
 ## Internal links
 

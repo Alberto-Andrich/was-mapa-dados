@@ -1,11 +1,11 @@
 ---
 slug: werner-hutton-basalt-water-or-fire
 idioma: en
-estado: "translated from the Portuguese on 2026-12-28, not published, no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Werner v Hutton: rock from water or from fire?"
+titulo: "Werner vs. Hutton: rock from water or from fire?"
 pergunta: "Was basalt born in the sea or in fire?"
-titulo-seo: "Was basalt born in sea or fire? Werner v Hutton | WAS"
+titulo-seo: "Was basalt born in sea or fire? Werner vs. Hutton | WAS"
 descricao-seo: "Werner taught that basalt formed in water. Hutton saw once-molten rock. The answer came from people who walked the volcanoes of France and the Canaries."
 chapeu: "Duel of Ideas · Saxony, Auvergne and Scotland"
 lado-a: "Abraham Gottlob Werner (1749 to 1817), professor at the Freiberg mining academy in Germany"
@@ -49,7 +49,7 @@ imagem-que-falta: "Desmarest’s 1771 map of the Auvergne would be ideal in the 
 
 Spring 1787, in the mountains of Saxony. Abraham Werner is examining the hill of Scheibenberg. At the top is a dark mass of basalt. Beneath it lie sand, clay and a soft rock, in layers. Sand and clay settle in water, and nobody disputes that. Werner looks at the whole pile and draws his conclusion: so did the basalt.
 
-In Edinburgh another man is looking at another hill. At Salisbury Crags James Hutton finds the same dark rock lying against limestone. Where the two meet, the limestone seems to have melted. To him, the dark rock went in hot.
+In Edinburgh another man is looking at another hill. At Salisbury Crags James Hutton finds the same dark rock lying against layers of sandstone. Where the two meet, the layers are bent and broken. To him, the dark rock forced its way in, molten.
 
 Both men went to see. Both saw basalt among layers. They came away with opposite ideas.
 
@@ -93,13 +93,13 @@ Hutton had a stubborn streak of his own. He wanted nothing to do with furnaces: 
 
 - The famous basalt on the coast of Northern Ireland, which many believed was born in water: [the Giant’s Causeway](/destinations/giants-causeway).
 - A volcano in the islands that convinced von Buch: [Teide, in Tenerife](/destinations/mount-teide).
-- Hutton’s vast stretch of time started another argument: [Kelvin v the geologists](/duel-of-ideas/kelvin-ramsay-age-of-the-earth).
+- Hutton’s vast stretch of time started another argument: [Kelvin vs. the geologists](/duel-of-ideas/kelvin-ramsay-age-of-the-earth).
 - The book in which Humboldt tried to describe the whole world: [Cosmos](/indicacoes-de-literatura/cosmos-humboldt).
 
 ## Sources
 
 - Abraham Werner, his life, basalt and pupils: [Encyclopedia.com](https://www.encyclopedia.com/people/science-and-technology/geology-and-oceanography-biographies/abraham-gottlob-werner)
-- James Hutton and the basalt of Edinburgh: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/james-hutton/)
+- James Hutton and the basalt of Edinburgh: [Historic Environment Scotland](https://www.historicenvironment.scot/about-us/news/new-digital-models-of-salisbury-crags-hutton-section-and-hutton-s-rock/)
 - Hutton’s journeys: Glen Tilt, Arran, Siccar Point: [James Hutton Institute](https://james-hutton.hutton.ac.uk/geologist/journeys)
 - Siccar Point and John Playfair’s words: [NASA](https://science.nasa.gov/earth/earth-observatory/the-abyss-of-time-92598)
 - Nicolas Desmarest and the map of the Auvergne: [Linda Hall Library](https://www.lindahall.org/nicolas-desmarest/)

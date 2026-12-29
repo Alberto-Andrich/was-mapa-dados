@@ -1,9 +1,9 @@
 ---
 slug: lutz-gildersleeve-un-charter
 idioma: en
-estado: "written alongside the Portuguese on 2026-12-28; not published; no native reader yet"
+estado: "second reading done on 28/12/2026 by someone who did not write it (see LEITURA-2-parte2.md); not published"
 escrito: 2026-12-28
-titulo: "Bertha Lutz v Gildersleeve: the word “women”"
+titulo: "Bertha Lutz vs. Gildersleeve: the word “women”"
 pergunta: "Did the UN Charter need to say “women”?"
 titulo-seo: "Bertha Lutz and the UN Charter: the word “women” | WAS"
 descricao-seo: "In 1945 Bertha Lutz of Brazil wanted the word “women” in the UN Charter. The United States delegate thought it vulgar. The word went in."
@@ -90,7 +90,7 @@ Both had their blind spots. Gildersleeve became known for antisemitism in admiss
 
 - Another woman of zoology in Brazil, who crossed the forest on foot: [Emilie Snethlage](/explorers/emilie-snethlage).
 - When a woman had to dress as a man to get on board: [Jeanne Baret](/explorers/jeanne-baret).
-- Another idea about who counts as people, and the man who went to see: [Haeckel v Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
+- Another idea about who counts as people, and the man who went to see: [Haeckel vs. Miklouho-Maclay](/duel-of-ideas/haeckel-maclay-human-races).
 
 ## Sources
 

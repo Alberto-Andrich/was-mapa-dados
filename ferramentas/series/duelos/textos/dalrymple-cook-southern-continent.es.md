@@ -1,7 +1,7 @@
 ---
 slug: dalrymple-cook-southern-continent
 idioma: es
-estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nativo"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Alexander Dalrymple contra James Cook: ¿existía un gran continente en el sur?"
 pergunta: "¿Había un continente rico y poblado en el sur del mundo?"
@@ -62,7 +62,7 @@ Dalrymple había trabajado unos trece años en Asia, para la Compañía de las I
 ### James Cook
 **La tierra se prueba navegando. Si existe, está cerca del polo, bajo el hielo.**
 
-El mando fue para Cook. La tarea pública era observar desde Tahití el paso de Venus por delante del Sol. Pero llevaba también órdenes secretas de buscar esa tierra, y las ideas de Dalrymple pesaron en esas órdenes. Pero a Cook no le bastaban los relatos antiguos: quería ir a ver. Y escuchó a quien conocía aquel mar. [Tupaia](/explorers/tupaia), sacerdote y navegante de Ra‘iātea, habló de muchas islas al sur. Cook anotó que nunca había oído hablar de un continente.
+El mando fue para Cook. La tarea pública era observar desde Tahití el paso de Venus por delante del Sol. Llevaba también órdenes secretas de buscar esa tierra, y las ideas de Dalrymple pesaron en ellas. Pero a Cook no le bastaban los relatos antiguos: quería ir a ver. Y escuchó a quien conocía aquel mar. [Tupaia](/explorers/tupaia), sacerdote y navegante de Ra‘iātea, habló de muchas islas al sur. Cook anotó que nunca había oído hablar de un continente.
 
 ## Qué lo decidió
 

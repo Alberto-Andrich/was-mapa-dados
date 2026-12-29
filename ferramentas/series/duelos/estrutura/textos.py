@@ -46,3 +46,77 @@ NOMAPA={'pt':'No mapa','en':'On the map','es':'En el mapa','fr':'Sur la carte'}
 LUGAR={'pt':'Lugar deste duelo','en':'Place in this duel','es':'Lugar de este duelo','fr':'Lieu de ce duel'}
 LUGARES={'pt':'Lugares no mapa: ','en':'Places on the map: ','es':'Lugares en el mapa: ','fr':'Lieux sur la carte : '}
 CREDITO={'pt':'Mapa elaborado pela WAS sobre dados de domínio público do Natural Earth.','en':'Map made by the WAS using public domain data from Natural Earth.','es':'Mapa elaborado por la WAS con datos de dominio público de Natural Earth.','fr':'Carte réalisée par la WAS à partir de données du domaine public de Natural Earth.'}
+# ---------- 1.1.0 (28/12/2026): quarto final, filtros da entrada e a classificação de cada duelo ----------
+H_FINS={'pt':'Quatro finais possíveis','en':'Four possible endings','es':'Cuatro finales posibles','fr':'Quatre fins possibles'}
+FIM['aberto']=({'pt':'Segue em aberto','en':'Still open','es':'Sigue abierto','fr':'Reste ouvert'},
+ {'pt':'Ainda não dá para decidir. O texto diz o que se sabe e o que falta.','en':'There is no way to settle it yet. The text says what is known and what is missing.','es':'Todavía no se puede decidir. El texto dice qué se sabe y qué falta.','fr':'On ne peut pas encore trancher. Le texte dit ce que l’on sait et ce qui manque.'},'#7a4d00')
+FILTRO={
+ 'busca':{'pt':'Buscar por nome, lugar ou assunto','en':'Search by name, place or subject','es':'Buscar por nombre, lugar o tema','fr':'Chercher un nom, un lieu ou un sujet'},
+ 'area':{'pt':'Assunto','en':'Subject','es':'Tema','fr':'Sujet'},'epoca':{'pt':'Época','en':'Period','es':'Época','fr':'Époque'},'lugar':{'pt':'Lugar','en':'Place','es':'Lugar','fr':'Lieu'},'final':{'pt':'Como acabou','en':'How it ended','es':'Cómo acabó','fr':'Issue'},
+ 'todos':{'pt':'Todos','en':'All','es':'Todos','fr':'Tous'},'limpa':{'pt':'Limpar filtros','en':'Clear filters','es':'Quitar filtros','fr':'Effacer les filtres'},'mais':{'pt':'Filtros','en':'Filters','es':'Filtros','fr':'Filtres'},
+ 'conta':{'pt':'# duelos','en':'# duels','es':'# duelos','fr':'# duels'},'conta1':{'pt':'1 duelo','en':'1 duel','es':'1 duelo','fr':'1 duel'},'nada':{'pt':'Nenhum duelo com essa combinação.','en':'No duel matches this combination.','es':'Ningún duelo con esa combinación.','fr':'Aucun duel ne correspond à cette combinaison.'}}
+AREA={'terra':{'pt':'Rochas, rios e clima','en':'Rocks, rivers and climate','es':'Rocas, ríos y clima','fr':'Roches, fleuves et climat'},'mar':{'pt':'Mar e navegação','en':'Sea and navigation','es':'Mar y navegación','fr':'Mer et navigation'},
+ 'ceu':{'pt':'Céu, luz e forma da Terra','en':'Sky, light and the shape of the Earth','es':'Cielo, luz y forma de la Tierra','fr':'Ciel, lumière et forme de la Terre'},'vida':{'pt':'Animais e evolução','en':'Animals and evolution','es':'Animales y evolución','fr':'Animaux et évolution'},
+ 'saude':{'pt':'Doenças e saúde','en':'Disease and health','es':'Enfermedades y salud','fr':'Maladies et santé'},'povos':{'pt':'Povos e arqueologia','en':'Peoples and archaeology','es':'Pueblos y arqueología','fr':'Peuples et archéologie'},
+ 'direitos':{'pt':'Racismo e direitos','en':'Racism and rights','es':'Racismo y derechos','fr':'Racisme et droits'},'conserva':{'pt':'Conservação','en':'Conservation','es':'Conservación','fr':'Protection du vivant'},'altos':{'pt':'Montanha e polos','en':'Mountains and poles','es':'Montaña y polos','fr':'Montagne et pôles'}}
+EPOCA={'e1':{'pt':'Antes de 1700','en':'Before 1700','es':'Antes de 1700','fr':'Avant 1700'},'e2':{'pt':'Século 18','en':'18th century','es':'Siglo XVIII','fr':'XVIIIe siècle'},'e3':{'pt':'Século 19','en':'19th century','es':'Siglo XIX','fr':'XIXe siècle'},
+ 'e4':{'pt':'1900 a 1949','en':'1900 to 1949','es':'1900 a 1949','fr':'1900 à 1949'},'e5':{'pt':'Desde 1950','en':'Since 1950','es':'Desde 1950','fr':'Depuis 1950'}}
+ONDE={'br':{'pt':'Brasil','en':'Brazil','es':'Brasil','fr':'Brésil'},'al':{'pt':'América Latina e Caribe','en':'Latin America and Caribbean','es':'América Latina y Caribe','fr':'Amérique latine et Caraïbes'},'an':{'pt':'América do Norte','en':'North America','es':'América del Norte','fr':'Amérique du Nord'},
+ 'eu':{'pt':'Europa','en':'Europe','es':'Europa','fr':'Europe'},'af':{'pt':'África','en':'Africa','es':'África','fr':'Afrique'},'as':{'pt':'Ásia','en':'Asia','es':'Asia','fr':'Asie'},'oc':{'pt':'Oceania e Pacífico','en':'Oceania and Pacific','es':'Oceanía y Pacífico','fr':'Océanie et Pacifique'},
+ 'po':{'pt':'Ártico e Antártica','en':'Arctic and Antarctica','es':'Ártico y Antártida','fr':'Arctique et Antarctique'},'at':{'pt':'Atlântico','en':'Atlantic','es':'Atlántico','fr':'Atlantique'},'es':{'pt':'Fora da Terra','en':'Beyond the Earth','es':'Fuera de la Tierra','fr':'Hors de la Terre'}}
+# ordem da entrada: assunto(s), época(s), lugar(es). O Brasil entra também em América Latina, por programa. Vizinhos sempre de assunto, época ou lugar diferentes
+CLASSE={}
+for x in '''haeckel-maclay-human-races|direitos povos|e3|oc
+wallace-hampden-flat-earth|ceu|e3|eu
+sharp-finney-piailug-hokulea|mar povos|e5|oc
+macleay-merian-bird-eating-spider|vida|e1 e2 e3|al br
+newton-einstein-sobral-eclipse|ceu|e4|br af
+hall-caton-thompson-great-zimbabwe|povos direitos|e4|af
+heezen-cousteau-tharp-atlantic-rift|mar terra|e5|at an
+yang-guangxian-verbiest-shadow-test|ceu|e1|as
+peixoto-chagas-lassance|saude|e4|br
+margaria-messner-habeler-everest-without-oxygen|altos saude|e5|as
+newton-cassini-shape-of-the-earth|ceu|e2|eu al
+wegener-geologists-continental-drift|terra|e4 e5|eu an po at
+goodall-oakley-tool-makers|vida|e5|af
+sepulveda-las-casas-valladolid|direitos|e1|eu al
+alvarez-officer-dinosaurs|vida terra|e5|al
+agassiz-hartt-muller-amazon-glacier|terra vida|e3|br
+harrison-maskelyne-longitude|mar|e2|al eu
+wu-mesny-plague-masks|saude|e4|as
+muir-pinchot-hetch-hetchy|conserva|e4|an
+thompson-knorozov-maya-writing|povos|e5|al
+forbes-sars-deep-sea-life|mar vida|e3|eu
+ihering-horta-barbosa-kaingang|direitos povos|e4|br
+lowell-wallace-mars-canals|ceu|e3 e4 e5|es an
+buffon-jefferson-moose|vida|e2|an eu
+petermann-osborn-open-polar-sea|altos mar|e3|po
+takaki-mori-beriberi|saude|e3|as oc
+gobineau-firmin-equality-of-races|direitos|e3|br al eu
+alden-bretz-ice-age-floods|terra|e4 e5|an
+evans-wace-knossos-mycenae|povos|e4 e5|eu
+vital-brazil-calmette-antivenom|saude vida|e3 e4|br
+rayleigh-raman-blue-sea|ceu mar|e4|as eu
+carson-white-stevens-ddt|conserva saude|e5|an
+buache-humboldt-casiquiare|terra|e2|al
+stefansson-amundsen-friendly-arctic|altos|e4|po
+wilberforce-huxley-oxford-1860|vida|e3|eu
+meggers-roosevelt-marajo|povos|e5|br
+sternberg-finlay-yellow-fever|saude|e3|al
+ptolemy-copernicus-galileo-moving-earth|ceu|e1|eu
+lutz-gildersleeve-un-charter|direitos|e4|an br
+darwin-murray-coral-atolls|mar terra|e3 e5|oc
+uhle-tello-andean-origins|povos|e4|al
+pasteur-pouchet-spontaneous-generation|vida altos|e3|eu
+dalrymple-cook-southern-continent|mar|e2|oc po
+kehl-roquette-pinto-mixed-brazil|direitos saude|e4|br
+cuvier-lamarck-ibis-mummies|vida|e3|af eu
+shipton-hunt-everest-style|altos|e4 e5|as
+al-biruni-ibn-sina-aristotle-letters|ceu|e1|as
+leopold-leopold-wolves|conserva vida|e4|an al
+kelvin-ramsay-age-of-the-earth|terra|e3 e5|eu an
+ameghino-hrdlicka-cradle-of-humanity|povos vida|e4|al
+werner-hutton-basalt-water-or-fire|terra|e2|eu
+vercoutter-diop-ancient-egypt-africa|povos direitos|e5|af'''.split('\n'):
+    s,a,e,o=x.split('|'); o=o.split(); CLASSE[s]=(a.split(),e.split(),o+['al'] if 'br' in o and 'al' not in o else o)
+SEGURADOS=['vercoutter-diop-ancient-egypt-africa']   # prontos, mas fora do ar até o Alberto decidir. Para pôr no ar: tirar daqui e gerar versão nova

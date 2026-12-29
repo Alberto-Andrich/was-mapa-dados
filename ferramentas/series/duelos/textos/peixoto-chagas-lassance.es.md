@@ -1,7 +1,7 @@
 ---
 slug: peixoto-chagas-lassance
 idioma: es
-estado: "traduzido do português em 28/12/2026; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Peixoto contra Chagas: la enfermedad de Lassance"
 pergunta: "¿La enfermedad de Chagas era rara o Brasil no la veía?"
@@ -91,7 +91,7 @@ La enfermedad sigue ahí. La Organización Mundial de la Salud calcula unos 8 mi
 
 - La vida en el vagón de Lassance y el viaje por la Amazonia: [Carlos Chagas](/explorers/carlos-chagas).
 - Otro que fue a ver el interior y volvió para contarlo: [Euclides da Cunha en el Alto Purús](/explorers/euclides-da-cunha).
-- Otra teoría sobre Brasil que solo cayó cuando alguien fue a mirar: [Agassiz x Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
+- Otra teoría sobre Brasil que solo cayó cuando alguien fue a mirar: [Agassiz contra Hartt y Fritz Müller](/duel-of-ideas/agassiz-hartt-muller-amazon-glacier).
 - **En el Tribunal de la Historia:** otro hallazgo en el que pesa el orgullo nacional. [¿Santos Dumont o los hermanos Wright?](/court-of-history/first-flight-santos-dumont-wright-brothers)
 
 ## Fuentes

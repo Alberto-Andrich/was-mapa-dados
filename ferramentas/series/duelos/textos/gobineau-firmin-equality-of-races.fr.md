@@ -1,7 +1,7 @@
 ---
 slug: gobineau-firmin-equality-of-races
 idioma: fr
-estado: traduzido em 28/12/2026 do português; nenhum falante nativo leu; falta a segunda leitura; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
 titulo: "Gobineau contre Firmin : l’égalité des races humaines"
 pergunta: "Y a-t-il des races humaines supérieures ?"
@@ -59,12 +59,12 @@ Il songe à ouvrir le débat. Mais ne le verrait-on pas comme « un intrus » ? 
 ### Arthur de Gobineau
 **Les races humaines sont inégales, et le mélange mène les peuples à la décadence.**
 
-Gobineau publia l’*Essai sur l’inégalité des races humaines* en quatre volumes, de 1853 à 1855. En 1869, on l’envoya à Rio comme ministre de France, contre son gré. Il y resta 14 mois. Il voyait Pedro II au moins deux fois par semaine, et ils devinrent amis. Le peuple, il ne l’aimait pas : à sa sœur, il écrivit que tout le monde y était plus ou moins mulâtre. En 1874, dans un article, il prédit que les Brésiliens, parce que mélangés, disparaîtraient en moins de 200 ans. Le remède serait de faire venir des Européens. Cela porte un nom : le racisme, habillé en science.
+Gobineau publia l’*Essai sur l’inégalité des races humaines* en quatre volumes, de 1853 à 1855. En 1869, on l’envoya à Rio comme ministre de France, contre son gré. Il y resta 14 mois. Il voyait Pedro II au moins deux fois par semaine, et ils devinrent amis. Le peuple, il ne l’aimait pas : à sa sœur, il écrivit que tout le monde y était plus ou moins mulâtre. En 1874, dans un article, il prédit que les Brésiliens, parce que mélangés, disparaîtraient en moins de 200 ans. Le remède serait de faire venir des Européens. C’était du racisme habillé en science.
 
 ### Anténor Firmin
 **Les races sont égales, et les mesures invoquées pour le nier ne prouvent rien.**
 
-Firmin naquit au Cap-Haïtien en 1850, dans une famille de travailleurs. Il fut inspecteur des écoles et représenta Haïti à Caracas et à Paris. Son pays était né d’une révolte d’esclaves. Dans la préface de son livre, il demande s’il est naturel de voir siéger dans une même société des hommes que la science déclare inégaux. La réponse qu’il prépara fut affaire de méthode : il prit les tableaux des anthropologues eux-mêmes et les vérifia. Le livre parut à Paris en 1885, sous le titre *De l’égalité des races humaines*.
+Firmin naquit au Cap-Haïtien en 1850, dans une famille de travailleurs. Il fut inspecteur des écoles et représenta Haïti à Caracas et à Paris. Son pays était né d’une révolution de personnes réduites en esclavage. Dans la préface de son livre, il demande s’il est naturel de voir siéger dans une même société des hommes que la science déclare inégaux. La réponse qu’il prépara fut affaire de méthode : il prit les tableaux des anthropologues eux-mêmes et les vérifia. Le livre parut à Paris en 1885, sous le titre *De l’égalité des races humaines*.
 
 ## Ce qui a tranché
 

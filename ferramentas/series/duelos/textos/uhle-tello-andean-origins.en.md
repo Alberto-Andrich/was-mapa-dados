@@ -1,11 +1,11 @@
 ---
 slug: uhle-tello-andean-origins
 idioma: en
-estado: "traduzido em 28/12/2026 do português; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md); nenhum falante nativo leu; não publicado"
 escrito: 2026-12-28
-titulo: "Uhle vs Tello: where Andean civilisation came from"
+titulo: "Uhle vs. Tello: where Andean civilisation came from"
 pergunta: "Was Andean civilisation born there or brought from outside?"
-titulo-seo: "The origins of Andean civilisation: Uhle vs Tello | WAS"
+titulo-seo: "The origins of Andean civilisation: Uhle vs. Tello | WAS"
 descricao-seo: "The German Max Uhle looked to Central America for the origin of ancient Peru. The Peruvian Julio C. Tello went to Chavín de Huántar and saw an Andean root."
 chapeu: "Duel of Ideas · Peru"
 lado-a: "Max Uhle (1856 to 1944), German archaeologist who dug along the Peruvian coast"

@@ -1,7 +1,7 @@
 ---
 slug: ihering-horta-barbosa-kaingang
 idioma: pt
-estado: escrito em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado
+estado: "segunda leitura feita em 2026-12-28 por quem não escreveu (ver LEITURA-2-parte1.md), não publicado"
 escrito: 2026-12-28
 titulo: "Ihering x Horta Barbosa: o direito de viver dos Kaingang"
 pergunta: "Uma ferrovia vale mais que a vida de um povo?"
@@ -22,7 +22,7 @@ linha-do-tempo:
   - "1908: em 12 de outubro, saem o protesto de Sílvio de Almeida e a carta aberta de Horta Barbosa"
   - "1910: nasce o Serviço de Proteção aos Índios"
   - "1912: em 19 de março, o primeiro grupo kaingang aceita o contato"
-  - "1916: os sobreviventes são levados para Icatu e Vanuíre"
+  - "1916: o acampamento é desfeito, e os sobreviventes acabam em duas áreas, Icatu e Vanuíre"
 imagens:
   - arquivo: "Índios Kaingangs em aldeamento - Chefe Remakê e Índia Vanuíre.jpg"
     uso: "abertura, se passar na olhada: grupo kaingang, com o chefe Remakê e Vanuíre, segundo o título do Commons"
@@ -71,7 +71,7 @@ Horta Barbosa dava aulas e era orador do Centro de Ciências, Letras e Artes de 
 
 Nenhuma medida podia resolver isso. Ihering respondeu em 20 de outubro, no mesmo jornal: a vida do sertanejo e do colono “nos vale mais do que a do bugre”. Bugre era o insulto da época. O centro de Campinas aprovou um protesto por unanimidade.
 
-Em 1910, o governo criou o Serviço de Proteção aos Índios, com [Rondon](/explorers/candido-rondon) à frente. Horta Barbosa foi inspetor em São Paulo. No ano seguinte, cinco Kaingang escravizados por grileiros foram libertados e passaram a servir de mediadores, ao lado de Vanuíre. Em 19 de março de 1912, o primeiro grupo aceitou o contato.
+Em 1910, o governo criou o Serviço de Proteção aos Índios. [Rondon](/explorers/candido-rondon) foi o primeiro diretor. Horta Barbosa foi inspetor em São Paulo. No ano seguinte, cinco Kaingang escravizados por grileiros foram libertados e passaram a servir de mediadores, ao lado de Vanuíre. Em 19 de março de 1912, o primeiro grupo aceitou o contato.
 
 A questão era de valores, e isso não quer dizer empate. Extermínio não é opinião. Ihering errou, e o que ele defendia já estava sendo feito a tiros.
 
@@ -79,7 +79,7 @@ A questão era de valores, e isso não quer dizer empate. Extermínio não é op
 
 O contato trouxe gripe e sarampo. O próprio Horta Barbosa registrou que metade daqueles Kaingang morreu de gripe. Um estudo de 1984, de Borelli, calcula cerca de 1.200 pessoas antes de 1912, umas 700 no contato e 200 em 1916. Quatro chefes tinham ido para o acampamento: Congue Hui, Rugrê, Doquê e Charim. Só Charim sobreviveu.
 
-Em 1916, sob pressão dos interesses do café, o acampamento foi desfeito. Os que restavam foram para duas áreas pequenas, Icatu e Vanuíre. A historiadora Niminon Pinheiro escreve que Horta Barbosa, como inspetor, favoreceu especuladores de terra e que funcionários amigos dos índios foram afastados. A proteção salvou gente das balas. Também liberou a terra para o café e a ferrovia.
+Em 1916, sob pressão dos interesses do café, o acampamento foi desfeito. Os que restavam acabaram em duas áreas pequenas, Icatu e Vanuíre. A historiadora Niminon Pinheiro escreve que Horta Barbosa, como inspetor, favoreceu especuladores de terra e que funcionários amigos dos indígenas foram afastados. A proteção salvou gente das balas. Também liberou a terra para o café e a ferrovia.
 
 Em 1911, Ihering chamou de vergonha nacional o extermínio contínuo dos indígenas. No mesmo texto, justificou as mortes cometidas por fazendeiros.
 
@@ -102,6 +102,7 @@ Em 1911, Ihering chamou de vergonha nacional o extermínio contínuo dos indíge
 - David Stauffer, a resposta de Ihering e o protesto de Campinas: [Revista de História, 44](https://revistas.usp.br/revhistoria/article/download/120147/117348)
 - Daniel da Silva Klein, a guerra contra os Kaingang: [Faces da História, Unesp](https://pem.assis.unesp.br/index.php/facesdahistoria/fr/article/view/4102/3341)
 - Rubens Arantes Correa, a ferrovia e os Kaingang, 2021: [Unisinos](https://revistas.unisinos.br/rla/index.php/rla/article/download/1179/386671/388246)
+- Rondon, primeiro diretor do serviço criado em 1910: [Universidade Federal de Uberlândia](https://seer.ufu.br/index.php/cdhis/article/download/75709/40592/357744)
 - Niminon Pinheiro, sobre o contato de 1912 e o papel de Horta Barbosa: [Unicamp](https://www.ifch.unicamp.br/ihb/Textos/NSPinheiro.pdf)
 - Niminon Pinheiro, tese sobre Vanuíre, 1999: [Unesp](https://repositorio.unesp.br/bitstreams/4a73b932-071c-4374-bdfc-5cbc54644efa/download)
 - A aldeia Icatu e os números da população: [Anpuh, 2024](https://anpuh.org.br/uploads/anais-simposios/pdf/2024-06/1719468000_feedf1379c5b7a6ae181d475959d97ad.pdf)
