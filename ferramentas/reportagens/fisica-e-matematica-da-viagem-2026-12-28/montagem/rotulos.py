@@ -18,7 +18,7 @@ ROT={'pt':dict(nav='Nesta reportagem',mapa='Onde foram medir',mapac='Arraste o g
 def q(*a): return dict(zip(L,a))
 # wh = tamanho do original no Commons; sai daqui o width/height enquanto a versão leve não existe
 FOTOS={
-'capa':dict(arquivo="Hokule'a.jpg",autor='Phil Uhl, 1976',licenca='CC BY-SA 3.0',wh=(1728,1152),cls='',pos='50% 20%',
+'capa':dict(arquivo="Hokule'a.jpg",autor='Phil Uhl, 1976',licenca='CC BY-SA 3.0',wh=(1728,1152),cls='',pos='50% 75%',
  leg=q('A canoa Hōkūleʻa chega a Honolulu, de volta do Taiti, em 1976.','The canoe Hōkūleʻa arrives in Honolulu, back from Tahiti, in 1976.','La canoa Hōkūleʻa llega a Honolulu, de vuelta de Tahití, en 1976.','La pirogue Hōkūleʻa arrive à Honolulu, de retour de Tahiti, en 1976.'),alt=q('','','','')),
 'eratostenes':dict(arquivo='Eratosthenes Teaching in Alexandria (Bernardo Strozzi, Montreal).jpg',autor='Bernardo Strozzi, 1635',licenca='pd',wh=(1070,856),cls='quadrada',pos='50% 50%',
  leg=q('Eratóstenes ensina em Alexandria, imaginado por Bernardo Strozzi em 1635. Não há retrato feito em vida.','Eratosthenes teaching in Alexandria, as imagined by Bernardo Strozzi in 1635. No portrait from his lifetime is known.','Eratóstenes enseña en Alejandría, imaginado por Bernardo Strozzi en 1635. No se conoce un retrato hecho en vida.','Ératosthène enseigne à Alexandrie, imaginé par Bernardo Strozzi en 1635. On ne connaît pas de portrait fait de son vivant.'),
