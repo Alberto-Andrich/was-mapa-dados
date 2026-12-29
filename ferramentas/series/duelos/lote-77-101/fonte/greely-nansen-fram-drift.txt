@@ -1,10 +1,10 @@
 fim: prova
 class: altos mar|e3|po
-img: General A.W. Greely, half-length portrait, facing left, in uniform LCCN91786306.jpg | Coleção Bain, Biblioteca do Congresso, 1890 | Domínio público | a conferir | l
+img: General A.W. Greely, half-length portrait, facing left, in uniform LCCN91786306.jpg | Coleção Bain, Biblioteca do Congresso, 1890 | Domínio público | 1033 x 1536 | l
 uso: lado A: o general Adolphus Greely em 1890 | side A: General Adolphus Greely in 1890 | lado A: el general Adolphus Greely en 1890 | côté A : le général Adolphus Greely en 1890
-img: Fridtjof Nansen LOC 03377u.jpg | Henry van der Weyde, Coleção Bain, Biblioteca do Congresso | Domínio público | a conferir | l
+img: Fridtjof Nansen LOC 03377u.jpg | Henry van der Weyde, Coleção Bain, Biblioteca do Congresso | Domínio público | 3584 x 5200 | l
 uso: lado B: retrato de Fridtjof Nansen | side B: portrait of Fridtjof Nansen | lado B: retrato de Fridtjof Nansen | côté B : portrait de Fridtjof Nansen
-img: Fram March 1894.jpg | do livro de Nansen, 1897 | Domínio público | 1845 x 2935 | d
+img: Fram March 1894.jpg | do livro de Nansen, 1897 | Domínio público | 1845 x 2935 | l
 uso: abertura: o Fram preso no gelo, em março de 1894 | opening: the Fram held in the ice, March 1894 | apertura: el Fram atrapado en el hielo, en marzo de 1894 | ouverture : le Fram pris dans la glace, en mars 1894
 src: https://www.geology.19thcenturyscience.org/books/1897-Nansen-FarthestNorth/Vol-1/PDFpages/048.pdf | Nansen reproduz o artigo de Greely, página 48 e seguintes | Nansen quotes Greely’s article, page 48 onwards | Nansen reproduce el artículo de Greely, página 48 y siguientes | Nansen cite l’article de Greely, page 48 et suivantes | Farthest North, 1897
 src: https://www.geology.19thcenturyscience.org/books/1897-Nansen-FarthestNorth/Vol-1/PDFpages/051.pdf | O "suicídio sem lógica" e o recuo de Greely em 1896 | The harshest line, and Greely’s change of mind in 1896 | La frase más dura y el cambio de opinión de Greely en 1896 | La phrase la plus dure, et le revirement de Greely en 1896 | Farthest North, 1897

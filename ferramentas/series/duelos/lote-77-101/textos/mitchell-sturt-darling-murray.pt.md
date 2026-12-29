@@ -1,7 +1,7 @@
 ---
 slug: mitchell-sturt-darling-murray
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Mitchell x Sturt: para onde vai o rio Darling?"
 pergunta: "Existia um mar no meio da Austrália?"
@@ -27,21 +27,21 @@ imagens:
   - arquivo: "Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg"
     uso: "lado A: retrato de Thomas Mitchell"
     autor: "autor não identificado, National Library of Australia"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "709 x 886"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg"
     uso: "lado B: Charles Sturt pintado por John Michael Crossland"
     autor: "John Michael Crossland, década de 1850"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1985 x 2537"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg"
     uso: "abertura: o encontro do Darling com o Murray, em Wentworth; o Darling chega pela esquerda"
     autor: "Jjron, 2007"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3150 x 800"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *A prova decidiu · rios Darling e Murray · 1829 a 1836*
@@ -50,7 +50,7 @@ Rio Murray, janeiro de 1830. Um bote baleeiro desce a corrente com oito homens. 
 
 Numa curva, a margem se enche de gente. São centenas de aborígenes armados, pintados, cantando. Sturt aponta a arma. Nesse instante, um homem que ele conhecera rio acima se joga na água, atravessa a nado e acalma os outros. O bote passa.
 
-Logo depois, pela direita, entra outro rio, largo e verde. Sturt sobe um pedaço, prova a água e tira o chapéu. Está convencido: é o Darling, que ele tinha descoberto no ano anterior, a centenas de quilômetros dali.
+Logo depois, pela direita, entra outro rio, largo e verde. Sturt sobe um pedaço, até uma rede de pesca que fecha o rio de margem a margem. Manda içar a bandeira, e os homens dão três vivas. Está convencido: é o Darling, que ele tinha descoberto no ano anterior, a centenas de quilômetros dali.
 
 ## Os dois lados
 

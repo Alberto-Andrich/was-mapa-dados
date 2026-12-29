@@ -1,7 +1,7 @@
 ---
 slug: bell-al-husri-iraq-antiquities
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Bell x al-Husri: de quem é o que sai da terra?"
 pergunta: "Quem escava pode levar metade do que acha?"
@@ -27,21 +27,21 @@ imagens:
   - arquivo: "BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg"
     uso: "lado A: Gertrude Bell na Babilônia, em 1909"
     autor: "autor desconhecido, Gertrude Bell Archive, 1909"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "2000 x 2647"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Sati al-Husri.jpg"
     uso: "lado B: Sati al-Husri, por volta de 1919 (imagem pequena)"
     autor: "autor desconhecido, entre 1918 e 1920"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "262 x 427"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "The Great Golden Lyre from Ur, Iraq Museum.jpg"
     uso: "abertura: a grande lira de ouro de Ur, no Museu do Iraque; a cabeça do touro é uma réplica"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "Osama Shukir Muhammed Amin FRCP(Glasg)"
+    licenca: "CC BY-SA 4.0"
     tamanho: "6016 x 4016"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *Questão de valores · Bagdá, Ur e Arpachiyah · 1922 a 1936*

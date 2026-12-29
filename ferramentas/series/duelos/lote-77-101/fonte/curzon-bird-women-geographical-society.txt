@@ -1,10 +1,10 @@
 fim: prova
 class: direitos|e3 e4|eu as
-img: George Nathaniel Curzon 1st Marquess Curzon of Kedleston cabinet photograph.jpeg | Elliott & Fry | Domínio público pela idade | a conferir | d
+img: George Nathaniel Curzon 1st Marquess Curzon of Kedleston cabinet photograph.jpeg | Elliott & Fry | Domínio público | 362 x 512 | l
 uso: lado A: George Curzon, em retrato do estúdio Elliott & Fry | side A: George Curzon, in a portrait by the Elliott & Fry studio | lado A: George Curzon, en un retrato del estudio Elliott & Fry | côté A : George Curzon, portrait du studio Elliott & Fry
-img: Isabella Bird Bishop Manchurian.jpg | publicada por G. P. Putnam's Sons, 1899 | Domínio público pela idade | a conferir | d
+img: Isabella Bird Bishop Manchurian.jpg | publicada por G. P. Putnam's Sons, 1899 | Domínio público | 2680 x 4473 | l
 uso: lado B: Isabella Bird com roupa da Manchúria, em 1899 | side B: Isabella Bird in Manchurian dress, 1899 | lado B: Isabella Bird con ropa de Manchuria, en 1899 | côté B : Isabella Bird en costume mandchou, 1899
-img: Royal Geographical Society building in London.jpeg | autor na página do Commons | licença a conferir | 1920 x 1280 | n
+img: Royal Geographical Society building in London.jpeg | User:Benparf  Ben Parfitt | CC BY-SA 3.0 | 1920 x 1280 | l
 uso: abertura: a sede da Real Sociedade Geográfica, em Londres, comprada em 1913 | opening: the home of the Royal Geographical Society in London, bought in 1913 | apertura: la sede de la Real Sociedad Geográfica, en Londres, comprada en 1913 | ouverture : le siège de la Royal Geographical Society à Londres, acheté en 1913
 src: https://aim25.com/cats/10/10688.htm | A cronologia oficial, de 1887 a 1913 | The official chronology, 1887 to 1913 | La cronología oficial, de 1887 a 1913 | La chronologie officielle, de 1887 à 1913 | Arquivo da Royal Geographical Society
 src: https://www.nature.com/articles/047617b0.pdf | A votação de 1893: 147 a 105 | The 1893 vote: 147 to 105 | La votación de 1893: 147 a 105 | Le vote de 1893 : 147 contre 105 | Nature, 1893

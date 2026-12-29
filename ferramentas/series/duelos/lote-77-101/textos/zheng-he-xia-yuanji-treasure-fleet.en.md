@@ -1,7 +1,7 @@
 ---
 slug: zheng-he-xia-yuanji-treasure-fleet
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Zheng He vs. Xia Yuanji: was it worth going so far?"
 pergunta: "Why did China stop sailing?"
@@ -19,7 +19,7 @@ o-que-decidiu: "An emperor’s death: in 1424 his son agreed with the minister; 
 linha-do-tempo:
   - "1405: the first voyage sets out"
   - "1414: envoys from Bengal bring a giraffe to court"
-  - "1421: Xia Yuanji is imprisoned for criticising the emperor’s spending"
+  - "1421: Xia Yuanji is imprisoned for opposing the cost of a new war the emperor wants"
   - "1424: on 7 September the new emperor halts the voyages; the next day he frees Xia"
   - "1431: the seventh and last voyage leaves, returning in 1433"
 imagens:
@@ -32,13 +32,13 @@ imagens:
   - arquivo: "Xia Yuanji.jpg"
     uso: "side B: Xia Yuanji, in a print published in 1609"
     autor: "do livro Sancai Tuhui, 1609"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "500 x 648"
     conferida: "see the Portuguese file"
   - arquivo: "Zheng He statue.jpg"
     uso: "side A: a modern statue of Zheng He; no portrait from his lifetime is known"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "22Kartika"
+    licenca: "CC BY-SA 3.0"
     tamanho: "2423 x 3475"
     conferida: "see the Portuguese file"
 ---
@@ -75,7 +75,7 @@ So was Xia right? It depends on what you count. Trade by sea was profitable, so 
 
 Many people use the story as a ready-made moral: China shut the door and Europe opened it. That is too simple. The empire stayed rich, populous and tied to trade for centuries.
 
-Nor should Zheng He be painted as a pacifist. The fleet carried thousands of soldiers, replaced a king in Ceylon and meddled in Sumatra. But it did not found colonies by force, which sets it apart from the Portuguese who would reach the Indian Ocean seventy years later.
+Nor should Zheng He be painted as a pacifist. The fleet carried thousands of soldiers, replaced a king in Ceylon and meddled in Sumatra. But it did not found colonies by force, which sets it apart from the Portuguese who would reach the Indian Ocean some sixty-five years later.
 
 There remains the question Xia asked and every generation asks again, today in front of rockets: how much is it worth to go and see what lies on the other side, when things are lacking at home? Those who go and those who pay are hardly ever the same.
 

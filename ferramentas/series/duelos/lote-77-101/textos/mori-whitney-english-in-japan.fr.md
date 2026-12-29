@@ -1,7 +1,7 @@
 ---
 slug: mori-whitney-english-in-japan
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Mori contre Whitney : le Japon devait-il parler anglais ?"
 pergunta: "Un pays peut-il changer de langue ?"
@@ -17,7 +17,7 @@ lugar: "Washington et Tokyo"
 anos: "1872 à 1889"
 o-que-decidiu: "L’histoire du Japon : en quelques décennies, le japonais gagna des mots, une écriture plus simple et des écoles pour tous"
 linha-do-tempo:
-  - "1871 : Mori arrive à Washington, à 24 ans"
+  - "1871 : Mori arrive à Washington, à 23 ans"
   - "1872 : le 21 mai, il écrit à Whitney ; la réponse est datée du 29 juin"
   - "1873 : les lettres paraissent dans le livre « Education in Japan »"
   - "1873 : Baba Tatsui publie en anglais une grammaire du japonais"
@@ -27,13 +27,13 @@ imagens:
   - arquivo: "Mori Arinori, 1871.jpg"
     uso: "côté A : Mori Arinori en 1871"
     autor: "autor não identificado, Museum of Fine Arts, Boston, 1871"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "843 x 1124"
     conferida: "voir le fichier portugais"
   - arquivo: "William Dwight Whitney.jpg"
     uso: "côté B : William Dwight Whitney, portrait publié en 1897"
     autor: "de um livro publicado em 1897"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "933 x 1351"
     conferida: "voir le fichier portugais"
 ---
@@ -44,7 +44,7 @@ Washington, mai 1872. Un homme de 24 ans, en costume occidental, s’assoit pour
 
 La lettre s’adresse au plus grand linguiste américain, William Dwight Whitney. Mori demande : et si le Japon adoptait l’anglais ?
 
-Pas l’anglais tel qu’il est, plein de pièges. Un anglais rangé, où le passé de « think » serait « thinked » et où l’on écrirait comme on parle. Quitte à changer tout un pays, se dit Mori, pourquoi ne pas réparer la langue en chemin ?
+Pas l’anglais tel qu’il est, plein de pièges. Un anglais rangé, où le passé de « speak » serait « speaked » et où l’on écrirait comme on parle. Quitte à changer tout un pays, se dit Mori, pourquoi ne pas réparer la langue en chemin ?
 
 ## Les deux camps
 

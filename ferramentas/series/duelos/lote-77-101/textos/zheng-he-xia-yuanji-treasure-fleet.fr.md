@@ -1,7 +1,7 @@
 ---
 slug: zheng-he-xia-yuanji-treasure-fleet
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Zheng He contre Xia Yuanji : fallait-il aller si loin ?"
 pergunta: "Pourquoi la Chine a-t-elle cessé de naviguer ?"
@@ -19,7 +19,7 @@ o-que-decidiu: "La mort d’un empereur : en 1424, son fils donna raison au mini
 linha-do-tempo:
   - "1405 : départ du premier voyage"
   - "1414 : des envoyés du Bengale offrent une girafe à la cour"
-  - "1421 : Xia Yuanji est emprisonné pour avoir critiqué les dépenses de l’empereur"
+  - "1421 : Xia Yuanji est emprisonné pour s’être opposé au coût d’une nouvelle guerre de l’empereur"
   - "1424 : le 7 septembre, le nouvel empereur arrête les voyages ; le lendemain, il libère Xia"
   - "1431 : départ du septième et dernier voyage, de retour en 1433"
 imagens:
@@ -32,13 +32,13 @@ imagens:
   - arquivo: "Xia Yuanji.jpg"
     uso: "côté B : Xia Yuanji, dans une gravure publiée en 1609"
     autor: "do livro Sancai Tuhui, 1609"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "500 x 648"
     conferida: "voir le fichier portugais"
   - arquivo: "Zheng He statue.jpg"
     uso: "côté A : statue moderne de Zheng He ; on ne connaît pas de portrait fait de son vivant"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "22Kartika"
+    licenca: "CC BY-SA 3.0"
     tamanho: "2423 x 3475"
     conferida: "voir le fichier portugais"
 ---
@@ -75,7 +75,7 @@ Xia avait-il donc raison ? Tout dépend de ce que l’on compte. Le commerce mar
 
 Beaucoup se servent de cette histoire comme d’une morale toute faite : la Chine a fermé la porte, l’Europe l’a ouverte. C’est trop simple. L’empire est resté riche, peuplé et lié au commerce pendant des siècles.
 
-Il ne faut pas non plus peindre Zheng He en pacifiste. La flotte portait des milliers de soldats, remplaça un roi à Ceylan et intervint à Sumatra. Mais elle ne fonda pas de colonies par la force, ce qui la distingue des Portugais qui atteindraient l’océan Indien soixante-dix ans plus tard.
+Il ne faut pas non plus peindre Zheng He en pacifiste. La flotte portait des milliers de soldats, remplaça un roi à Ceylan et intervint à Sumatra. Mais elle ne fonda pas de colonies par la force, ce qui la distingue des Portugais qui atteindraient l’océan Indien quelque soixante-cinq ans plus tard.
 
 Reste la question de Xia, que chaque génération repose, aujourd’hui devant les fusées : combien vaut le fait d’aller voir de l’autre côté, quand il manque des choses chez soi ? Ceux qui partent et ceux qui paient sont rarement les mêmes.
 

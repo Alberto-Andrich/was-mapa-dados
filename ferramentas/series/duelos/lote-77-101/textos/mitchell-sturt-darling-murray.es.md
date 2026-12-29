@@ -1,7 +1,7 @@
 ---
 slug: mitchell-sturt-darling-murray
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Mitchell contra Sturt: ¿adónde va el río Darling?"
 pergunta: "¿Había un mar en el centro de Australia?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg"
     uso: "lado A: retrato de Thomas Mitchell"
     autor: "autor não identificado, National Library of Australia"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "709 x 886"
     conferida: "ver el archivo portugués"
   - arquivo: "J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg"
     uso: "lado B: Charles Sturt pintado por John Michael Crossland"
     autor: "John Michael Crossland, década de 1850"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1985 x 2537"
     conferida: "ver el archivo portugués"
   - arquivo: "Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg"
     uso: "apertura: el encuentro del Darling con el Murray, en Wentworth; el Darling llega por la izquierda"
     autor: "Jjron, 2007"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3150 x 800"
     conferida: "ver el archivo portugués"
 ---
@@ -50,7 +50,7 @@ Río Murray, enero de 1830. Una ballenera baja la corriente con ocho hombres. Ch
 
 En una curva, la orilla se llena de gente. Son cientos de aborígenes armados, pintados, cantando. Sturt apunta con el arma. En ese instante, un hombre al que había conocido río arriba se lanza al agua, cruza a nado y calma a los demás. El bote pasa.
 
-Poco después, por la derecha, entra otro río, ancho y verde. Sturt lo remonta un trecho, prueba el agua y se quita el sombrero. Está convencido: es el Darling, que había encontrado el año anterior, a cientos de kilómetros.
+Poco después, por la derecha, entra otro río, ancho y verde. Sturt lo remonta un trecho, hasta una red de pesca que cierra el río de orilla a orilla. Manda izar la bandera, y los hombres dan tres vivas. Está convencido: es el Darling, que había encontrado el año anterior, a cientos de kilómetros.
 
 ## Los dos lados
 

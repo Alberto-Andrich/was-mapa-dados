@@ -1,6 +1,6 @@
 fim: prova
 class: mar saude|e5|at
-img: Нептун.jpg | autor na página do Commons | licença a conferir | a conferir | n
+img: Нептун.jpg | Vitold Muratov | Domínio público | 3423 x 2248 | l
 uso: abertura: o caiaque dobrável de Hannes Lindemann, no Deutsches Museum, em Munique | opening: Hannes Lindemann’s folding kayak in the Deutsches Museum, Munich | apertura: el kayak plegable de Hannes Lindemann, en el Deutsches Museum de Múnich | ouverture : le kayak pliant de Hannes Lindemann, au Deutsches Museum de Munich
 falta: Não achei foto livre de Bombard nem do bote L'Hérétique.
 src: https://www.amusingplanet.com/2025/12/alain-bombard-biologist-who-shipwrecked.html | A viagem de Bombard e o teste de Lindemann | Bombard’s voyage and Lindemann’s test | El viaje de Bombard y la prueba de Lindemann | Le voyage de Bombard et le test de Lindemann | Amusing Planet

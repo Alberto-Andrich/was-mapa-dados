@@ -1,7 +1,7 @@
 ---
 slug: lever-cook-mass-tourism
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Lever x Cook: viajar é para todo mundo?"
 pergunta: "O turismo de massa estraga os lugares?"
@@ -17,7 +17,7 @@ lugar: "La Spezia e Leicester"
 anos: "1841 a 1872"
 o-que-decidiu: "Nenhuma medida resolve: o mundo escolheu Cook, e hoje muitos lugares fazem a pergunta de Lever"
 linha-do-tempo:
-  - "1841: Cook organiza a primeira excursão de trem"
+  - "1841: Cook organiza a sua primeira excursão de trem"
   - "1855: ele leva grupos ao continente pela primeira vez"
   - "1864: começam as viagens de Cook à Itália"
   - "1865: Lever ataca os excursionistas na Blackwood's Magazine; Cook responde"
@@ -26,21 +26,21 @@ imagens:
   - arquivo: "Charles Lever.jpg"
     uso: "lado A: Charles Lever, em gravura publicada em 1858"
     autor: "William G. Jackman, publicado em 1858"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "954 x 1523"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Portrait of Thomas Cook (4674343).jpg"
     uso: "lado B: Thomas Cook, em retrato da Biblioteca Nacional do País de Gales"
     autor: "autor desconhecido, National Library of Wales"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1067 x 1566"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Cook's Nile and Palestine Tours poster - circa 1902.jpg"
     uso: "corpo: cartaz das viagens de Cook ao Nilo e à Palestina"
     autor: "anônimo, cerca de 1902"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1000 x 1608"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *Questão de valores · La Spezia e Leicester · 1841 a 1872*

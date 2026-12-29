@@ -1,7 +1,7 @@
 ---
 slug: johnson-bruce-ethiopia-nile
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Johnson contra Bruce: ¿mintió el viajero de Etiopía?"
 pergunta: "¿Cuándo desconfiar de un viajero?"
@@ -27,13 +27,13 @@ imagens:
   - arquivo: "Samuel Johnson by Joshua Reynolds.jpg"
     uso: "lado A: Samuel Johnson pintado por Joshua Reynolds"
     autor: "Joshua Reynolds"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1252 x 1536"
     conferida: "ver el archivo portugués"
   - arquivo: "Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg"
     uso: "lado B: James Bruce pintado por Pompeo Batoni en 1762"
     autor: "Pompeo Batoni, 1762"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "600 x 727"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
@@ -61,7 +61,7 @@ Bruce había traído manuscritos, dibujos, semillas y medidas de latitud. Hablab
 
 ## Qué lo decidió
 
-La prueba llegó poco a poco, de quienes tomaron el mismo camino. El inglés Henry Salt estuvo en Etiopía en 1805 y de nuevo en 1810, y buscó a gente que había conocido a Bruce. Mucho coincidió: las personas, las fechas, los lugares, las costumbres de la corte. También la carne cruda, que todavía hoy se come en las fiestas de Etiopía. El propio Salt describió cómo cortaban un trozo de un animal vivo durante una marcha.
+La prueba llegó poco a poco, de quienes tomaron el mismo camino. El inglés Henry Salt estuvo en Etiopía en 1805 y de nuevo en 1810, y buscó a gente que había conocido a Bruce. Mucho coincidió: las personas, las fechas, los lugares, las costumbres de la corte. También la carne cruda, que todavía hoy se come en las fiestas de Etiopía. Nathaniel Pearce, un inglés que se quedó a vivir allí, contó a Salt que había visto cortar un trozo de un animal vivo durante una marcha. Otros consultados dijeron no haber visto nunca algo así.
 
 Bruce, por tanto, había estado allí y decía la verdad en lo principal. Quien se equivocó fue Johnson y, con él, los salones.
 

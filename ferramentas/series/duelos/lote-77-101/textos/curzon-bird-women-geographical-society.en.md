@@ -1,7 +1,7 @@
 ---
 slug: curzon-bird-women-geographical-society
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Curzon vs. Isabella Bird: can a woman be a geographer?"
 pergunta: "Who deserves to be called an explorer?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "George Nathaniel Curzon 1st Marquess Curzon of Kedleston cabinet photograph.jpeg"
     uso: "side A: George Curzon, in a portrait by the Elliott & Fry studio"
     autor: "Elliott & Fry"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "362 x 512"
     conferida: "see the Portuguese file"
   - arquivo: "Isabella Bird Bishop Manchurian.jpg"
     uso: "side B: Isabella Bird in Manchurian dress, 1899"
     autor: "publicada por G. P. Putnam's Sons, 1899"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "2680 x 4473"
     conferida: "see the Portuguese file"
   - arquivo: "Royal Geographical Society building in London.jpeg"
     uso: "opening: the home of the Royal Geographical Society in London, bought in 1913"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "User:Benparf  Ben Parfitt"
+    licenca: "CC BY-SA 3.0"
     tamanho: "1920 x 1280"
     conferida: "see the Portuguese file"
 ---

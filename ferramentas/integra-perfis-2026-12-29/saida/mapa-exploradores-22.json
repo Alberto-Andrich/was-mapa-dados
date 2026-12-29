@@ -1,0 +1,3214 @@
+{
+ "nasc": [
+  {
+   "slug": "henrique-morize",
+   "precisao": "cidade",
+   "pais": "fr",
+   "lon": 4.84,
+   "lat": 47.02,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Beaune, França",
+    "en": "Beaune, France",
+    "es": "Beaune, Francia",
+    "fr": "Beaune, France"
+   },
+   "frase": {
+    "pt": "Nasceu em Beaune, França.",
+    "en": "Born in Beaune, France.",
+    "es": "Nació en Beaune, Francia.",
+    "fr": "Né à Beaune, France."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "31 de dezembro de 1860, em Beaune, na França"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "llewellyn-ivor-price",
+   "precisao": "cidade",
+   "pais": "br",
+   "lon": -53.81,
+   "lat": -29.68,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Santa Maria, Rio Grande do Sul, Brasil",
+    "en": "Santa Maria, Rio Grande do Sul, Brazil",
+    "es": "Santa Maria, Rio Grande do Sul, Brasil",
+    "fr": "Santa Maria, Rio Grande do Sul, Brésil"
+   },
+   "frase": {
+    "pt": "Nasceu em Santa Maria, Rio Grande do Sul, Brasil.",
+    "en": "Born in Santa Maria, Rio Grande do Sul, Brazil.",
+    "es": "Nació en Santa Maria, Rio Grande do Sul, Brasil.",
+    "fr": "Né à Santa Maria, Rio Grande do Sul, Brésil."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "9 de outubro de 1905, em Santa Maria, Rio Grande do Sul"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "segunda"
+  },
+  {
+   "slug": "charles-doolittle-walcott",
+   "precisao": "cidade",
+   "pais": "us",
+   "lon": -75.29,
+   "lat": 43.11,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "New York Mills, estado de Nova York, Estados Unidos",
+    "en": "New York Mills, New York State, United States",
+    "es": "New York Mills, estado de Nueva York, Estados Unidos",
+    "fr": "New York Mills, État de New York, États-Unis"
+   },
+   "frase": {
+    "pt": "Nasceu em New York Mills, estado de Nova York, Estados Unidos.",
+    "en": "Born in New York Mills, New York State, United States.",
+    "es": "Nació en New York Mills, estado de Nueva York, Estados Unidos.",
+    "fr": "Né à New York Mills, État de New York, États-Unis."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "31 de março de 1850, em New York Mills, no estado de Nova York"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "barnum-brown",
+   "precisao": "cidade",
+   "pais": "us",
+   "lon": -95.69,
+   "lat": 38.82,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Carbondale, Kansas, Estados Unidos",
+    "en": "Carbondale, Kansas, United States",
+    "es": "Carbondale, Kansas, Estados Unidos",
+    "fr": "Carbondale, Kansas, États-Unis"
+   },
+   "frase": {
+    "pt": "Nasceu em Carbondale, Kansas, Estados Unidos.",
+    "en": "Born in Carbondale, Kansas, United States.",
+    "es": "Nació en Carbondale, Kansas, Estados Unidos.",
+    "fr": "Né à Carbondale, Kansas, États-Unis."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "12 de fevereiro de 1873, em Carbondale, Kansas"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "jules-janssen",
+   "precisao": "cidade",
+   "pais": "fr",
+   "lon": 2.35,
+   "lat": 48.86,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Paris, França",
+    "en": "Paris, France",
+    "es": "París, Francia",
+    "fr": "Paris, France"
+   },
+   "frase": {
+    "pt": "Nasceu em Paris, França.",
+    "en": "Born in Paris, France.",
+    "es": "Nació en París, Francia.",
+    "fr": "Né à Paris, France."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "22 de fevereiro de 1824, em Paris"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "jennifer-clack",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": -2.24,
+   "lat": 53.48,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Manchester, Inglaterra",
+    "en": "Manchester, England",
+    "es": "Mánchester, Inglaterra",
+    "fr": "Manchester, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Manchester, Inglaterra.",
+    "en": "Born in Manchester, England.",
+    "es": "Nació en Mánchester, Inglaterra.",
+    "fr": "Née à Manchester, Angleterre."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "3 de novembro de 1947, em Manchester"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "kathryn-sullivan",
+   "precisao": "cidade",
+   "pais": "us",
+   "lon": -74.17,
+   "lat": 40.92,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Paterson, Nova Jersey, Estados Unidos",
+    "en": "Paterson, New Jersey, United States",
+    "es": "Paterson, Nueva Jersey, Estados Unidos",
+    "fr": "Paterson, New Jersey, États-Unis"
+   },
+   "frase": {
+    "pt": "Nasceu em Paterson, Nova Jersey, Estados Unidos.",
+    "en": "Born in Paterson, New Jersey, United States.",
+    "es": "Nació en Paterson, Nueva Jersey, Estados Unidos.",
+    "fr": "Née à Paterson, New Jersey, États-Unis."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "3 de outubro de 1951, em Paterson, Nova Jersey"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "william-lambton",
+   "precisao": "regiao",
+   "pais": "gb",
+   "lon": -1.4,
+   "lat": 54.3,
+   "ponto": "regiao",
+   "lugar": {
+    "pt": "Crosby Grange, Yorkshire, Inglaterra",
+    "en": "Crosby Grange, Yorkshire, England",
+    "es": "Crosby Grange, Yorkshire, Inglaterra",
+    "fr": "Crosby Grange, Yorkshire, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Crosby Grange, em Yorkshire, na Inglaterra.",
+    "en": "Born at Crosby Grange, Yorkshire, England.",
+    "es": "Nació en Crosby Grange, en Yorkshire, Inglaterra.",
+    "fr": "Né à Crosby Grange, dans le Yorkshire, en Angleterre."
+   },
+   "nota": {
+    "pt": "Fazenda no norte de Yorkshire: o ponto é aproximado.",
+    "en": "A farm in north Yorkshire: the point is approximate.",
+    "es": "Granja en el norte de Yorkshire: el punto es aproximado.",
+    "fr": "Une ferme du nord du Yorkshire : le point est approximatif."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "Entre 1753 e 1756, em Crosby Grange, Yorkshire"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "ang-rita-sherpa",
+   "precisao": "disputado",
+   "pais": "np",
+   "lon": 86.65,
+   "lat": 27.83,
+   "ponto": "aproximado",
+   "lugar": {
+    "pt": "Khumbu, Nepal",
+    "en": "Khumbu, Nepal",
+    "es": "Khumbu, Nepal",
+    "fr": "Khumbu, Népal"
+   },
+   "frase": {
+    "pt": "Nasceu no Khumbu, no Nepal.",
+    "en": "Born in the Khumbu, Nepal.",
+    "es": "Nació en el Khumbu, Nepal.",
+    "fr": "Né dans le Khumbu, au Népal."
+   },
+   "nota": {
+    "pt": "As fontes dão povoados vizinhos: Yillajung, Thame ou Thamo.",
+    "en": "The sources give neighbouring villages: Yillajung, Thame or Thamo.",
+    "es": "Las fuentes dan pueblos vecinos: Yillajung, Thame o Thamo.",
+    "fr": "Les sources donnent des villages voisins : Yillajung, Thame ou Thamo."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "1948, no Khumbu, no Nepal"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "segunda"
+  },
+  {
+   "slug": "yeda-pessoa-de-castro",
+   "precisao": "cidade",
+   "pais": "br",
+   "lon": -38.48,
+   "lat": -12.97,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Salvador, Bahia, Brasil",
+    "en": "Salvador, Bahia, Brazil",
+    "es": "Salvador, Bahía, Brasil",
+    "fr": "Salvador, Bahia, Brésil"
+   },
+   "frase": {
+    "pt": "Nasceu em Salvador, Bahia, Brasil.",
+    "en": "Born in Salvador, Bahia, Brazil.",
+    "es": "Nació en Salvador, Bahía, Brasil.",
+    "fr": "Née à Salvador, Bahia, Brésil."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "3 de outubro de 1936, em Salvador"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "kamoya-kimeu",
+   "precisao": "cidade",
+   "pais": "ke",
+   "lon": 37.62,
+   "lat": -1.8,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Makueni, Quênia",
+    "en": "Makueni, Kenya",
+    "es": "Makueni, Kenia",
+    "fr": "Makueni, Kenya"
+   },
+   "frase": {
+    "pt": "Nasceu em Makueni, Quênia.",
+    "en": "Born in Makueni, Kenya.",
+    "es": "Nació en Makueni, Kenia.",
+    "fr": "Né à Makueni, Kenya."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "Por volta de 1938, em Makueni, no Quênia"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "mary-leakey",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": -0.13,
+   "lat": 51.51,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Londres, Inglaterra",
+    "en": "London, England",
+    "es": "Londres, Inglaterra",
+    "fr": "Londres, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Londres, Inglaterra.",
+    "en": "Born in London, England.",
+    "es": "Nació en Londres, Inglaterra.",
+    "fr": "Née à Londres, Angleterre."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/pessoas-das-reportagens-2026-12-29",
+     "url": "",
+     "diz": "6 de fevereiro de 1913, em Londres"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "sydney-parkinson",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": -3.19,
+   "lat": 55.95,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Edimburgo, Escócia",
+    "en": "Edinburgh, Scotland",
+    "es": "Edimburgo, Escocia",
+    "fr": "Édimbourg, Écosse"
+   },
+   "frase": {
+    "pt": "Nasceu em Edimburgo, Escócia.",
+    "en": "Born in Edinburgh, Scotland.",
+    "es": "Nació en Edimburgo, Escocia.",
+    "fr": "Né à Édimbourg, Écosse."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "Por volta de 1745, em Edimburgo, na Escócia"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "luigi-balugani",
+   "precisao": "cidade",
+   "pais": "it",
+   "lon": 11.34,
+   "lat": 44.49,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Bolonha, Itália",
+    "en": "Bologna, Italy",
+    "es": "Bolonia, Italia",
+    "fr": "Bologne, Italie"
+   },
+   "frase": {
+    "pt": "Nasceu em Bolonha, Itália.",
+    "en": "Born in Bologna, Italy.",
+    "es": "Nació en Bolonia, Italia.",
+    "fr": "Né à Bologne, Italie."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "14 de janeiro de 1737, em Bolonha, na Itália"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "shaikh-zain-ud-din",
+   "precisao": "disputado",
+   "pais": "in",
+   "lon": 85.14,
+   "lat": 25.61,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Patna, Índia",
+    "en": "Patna, India",
+    "es": "Patna, India",
+    "fr": "Patna, Inde"
+   },
+   "frase": {
+    "pt": "Nasceu provavelmente em Patna, na Índia.",
+    "en": "Born probably in Patna, India.",
+    "es": "Nació probablemente en Patna, India.",
+    "fr": "Né probablement à Patna, en Inde."
+   },
+   "nota": {
+    "pt": "Ele assinava como natural de Patna. Não há registro do nascimento.",
+    "en": "He signed himself as a native of Patna. There is no record of his birth.",
+    "es": "Firmaba como natural de Patna. No hay registro de su nacimiento.",
+    "fr": "Il signait comme natif de Patna. Il n’existe pas de trace de sa naissance."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "Data desconhecida. Assinava “natural de Patna”, no nordeste da Índia"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "govindoo",
+   "precisao": "desconhecido",
+   "lon": null,
+   "lat": null,
+   "lugar": {
+    "pt": "Sul da Índia, onde trabalhou",
+    "en": "Southern India, where he worked",
+    "es": "Sur de la India, donde trabajó",
+    "fr": "Sud de l’Inde, où il travailla"
+   },
+   "frase": {
+    "pt": "Não se sabe onde nasceu.",
+    "en": "His birthplace is unknown.",
+    "es": "No se sabe dónde nació.",
+    "fr": "On ignore où il naquit."
+   },
+   "nota": {
+    "pt": "Não se sabe onde nasceu. Falava telugo, língua do sul da Índia.",
+    "en": "His birthplace is unknown. He spoke Telugu, a language of southern India.",
+    "es": "No se sabe dónde nació. Hablaba telugu, lengua del sur de la India.",
+    "fr": "On ignore où il naquit. Il parlait télougou, langue du sud de l’Inde."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "Data e lugar desconhecidos. Falava telugo, língua do sul da Índia"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "kawahara-keiga",
+   "precisao": "cidade",
+   "pais": "jp",
+   "lon": 129.88,
+   "lat": 32.75,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Nagasaki, Japão",
+    "en": "Nagasaki, Japan",
+    "es": "Nagasaki, Japón",
+    "fr": "Nagasaki, Japon"
+   },
+   "frase": {
+    "pt": "Nasceu em Nagasaki, Japão.",
+    "en": "Born in Nagasaki, Japan.",
+    "es": "Nació en Nagasaki, Japón.",
+    "fr": "Né à Nagasaki, Japon."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "1786, em Nagasaki, no Japão"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "john-sakeouse",
+   "precisao": "regiao",
+   "pais": "gl",
+   "lon": -52.5,
+   "lat": 68.8,
+   "ponto": "regiao",
+   "lugar": {
+    "pt": "Sul da baía de Disko, Groenlândia",
+    "en": "Southern Disko Bay, Greenland",
+    "es": "Sur de la bahía de Disko, Groenlandia",
+    "fr": "Sud de la baie de Disko, Groenland"
+   },
+   "frase": {
+    "pt": "Nasceu no sul da baía de Disko, na Groenlândia.",
+    "en": "Born in southern Disko Bay, Greenland.",
+    "es": "Nació en el sur de la bahía de Disko, Groenlandia.",
+    "fr": "Né au sud de la baie de Disko, au Groenland."
+   },
+   "nota": {
+    "pt": "Só se conhece a região. O ponto é aproximado.",
+    "en": "Only the region is known. The point is approximate.",
+    "es": "Solo se conoce la región. El punto es aproximado.",
+    "fr": "On ne connaît que la région. Le point est approximatif."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "1797, no sul da baía de Disko, na Groenlândia"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "jose-joaquim-freire",
+   "precisao": "desconhecido",
+   "lon": null,
+   "lat": null,
+   "lugar": {
+    "pt": "Lisboa, onde começou a trabalhar",
+    "en": "Lisbon, where he began to work",
+    "es": "Lisboa, donde empezó a trabajar",
+    "fr": "Lisbonne, où il commença à travailler"
+   },
+   "frase": {
+    "pt": "Lugar de nascimento não encontrado.",
+    "en": "Birthplace not found.",
+    "es": "Lugar de nacimiento no encontrado.",
+    "fr": "Lieu de naissance non trouvé."
+   },
+   "nota": {
+    "pt": "Não achamos o lugar do nascimento nas fontes abertas.",
+    "en": "We did not find the place of birth in open sources.",
+    "es": "No hallamos el lugar de nacimiento en fuentes abiertas.",
+    "fr": "Nous n’avons pas trouvé le lieu de naissance dans les sources ouvertes."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "1760. Não achamos o lugar nas fontes abertas"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "elizabeth-gould",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": 1.42,
+   "lat": 51.34,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Ramsgate, Inglaterra",
+    "en": "Ramsgate, England",
+    "es": "Ramsgate, Inglaterra",
+    "fr": "Ramsgate, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Ramsgate, Inglaterra.",
+    "en": "Born in Ramsgate, England.",
+    "es": "Nació en Ramsgate, Inglaterra.",
+    "fr": "Née à Ramsgate, Angleterre."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "18 de julho de 1804, em Ramsgate, na Inglaterra"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "adela-breton",
+   "precisao": "cidade",
+   "pais": "gb",
+   "lon": -0.13,
+   "lat": 51.51,
+   "ponto": "geonames",
+   "lugar": {
+    "pt": "Londres, Inglaterra",
+    "en": "London, England",
+    "es": "Londres, Inglaterra",
+    "fr": "Londres, Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu em Londres, Inglaterra.",
+    "en": "Born in London, England.",
+    "es": "Nació en Londres, Inglaterra.",
+    "fr": "Née à Londres, Angleterre."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "31 de dezembro de 1849, em Londres, na Inglaterra"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  },
+  {
+   "slug": "frances-anne-hopkins",
+   "precisao": "pais",
+   "pais": "gb",
+   "lon": null,
+   "lat": null,
+   "lugar": {
+    "pt": "Inglaterra",
+    "en": "England",
+    "es": "Inglaterra",
+    "fr": "Angleterre"
+   },
+   "frase": {
+    "pt": "Nasceu na Inglaterra.",
+    "en": "Born in England.",
+    "es": "Nació en Inglaterra.",
+    "fr": "Née en Angleterre."
+   },
+   "nota": {
+    "pt": "As fontes que lemos não dão a cidade.",
+    "en": "The sources we read do not give the city.",
+    "es": "Las fuentes que leímos no dan la ciudad.",
+    "fr": "Les sources que nous avons lues ne donnent pas la ville."
+   },
+   "fonte": [
+    {
+     "titulo": "Perfil novo da WAS e FONTES.md, em ferramentas/herois-artistas-2026-12-29",
+     "url": "",
+     "diz": "2 de fevereiro de 1838, na Inglaterra"
+    }
+   ],
+   "consulta": "2026-12-29",
+   "confirmacao": "forte"
+  }
+ ],
+ "fichas": {
+  "henrique-morize": {
+   "nasc_ano": 1860,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1930,
+    "aprox": false,
+    "lugar": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "pais": {
+     "pt": "Brasil",
+     "en": "Brazil",
+     "es": "Brasil",
+     "fr": "Brésil"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Chefiou a comissão brasileira no eclipse de Sobral, em 1919",
+    "en": "Led the Brazilian commission at the Sobral eclipse, in 1919",
+    "es": "Dirigió la comisión brasileña en el eclipse de Sobral, en 1919",
+    "fr": "Dirigea la commission brésilienne lors de l’éclipse de Sobral, en 1919"
+   }
+  },
+  "llewellyn-ivor-price": {
+   "nasc_ano": 1905,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1980,
+    "aprox": false,
+    "lugar": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "pais": {
+     "pt": "Brasil",
+     "en": "Brazil",
+     "es": "Brasil",
+     "fr": "Brésil"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Recolheu o Staurikosaurus e reuniu uma grande coleção de dinossauros do Brasil",
+    "en": "Collected Staurikosaurus and gathered a great collection of Brazilian dinosaurs",
+    "es": "Recogió el Staurikosaurus y reunió una gran colección de dinosaurios de Brasil",
+    "fr": "Recueillit le Staurikosaurus et réunit une grande collection de dinosaures du Brésil"
+   }
+  },
+  "charles-doolittle-walcott": {
+   "nasc_ano": 1850,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1927,
+    "aprox": false,
+    "lugar": {
+     "pt": "Washington",
+     "en": "Washington",
+     "es": "Washington",
+     "fr": "Washington"
+    },
+    "pais": {
+     "pt": "Estados Unidos",
+     "en": "United States",
+     "es": "Estados Unidos",
+     "fr": "États-Unis"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Achou os fósseis de Burgess, no Canadá, em 1909",
+    "en": "Found the Burgess Shale fossils, in Canada, in 1909",
+    "es": "Halló los fósiles de Burgess, en Canadá, en 1909",
+    "fr": "Trouva les fossiles de Burgess, au Canada, en 1909"
+   }
+  },
+  "barnum-brown": {
+   "nasc_ano": 1873,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1963,
+    "aprox": false,
+    "lugar": {
+     "pt": "Nova York",
+     "en": "New York",
+     "es": "Nueva York",
+     "fr": "New York"
+    },
+    "pais": {
+     "pt": "Estados Unidos",
+     "en": "United States",
+     "es": "Estados Unidos",
+     "fr": "États-Unis"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Escavou em 1902 os ossos que deram nome ao Tyrannosaurus rex",
+    "en": "Dug up in 1902 the bones that gave Tyrannosaurus rex its name",
+    "es": "Excavó en 1902 los huesos que dieron nombre al Tyrannosaurus rex",
+    "fr": "Fouilla en 1902 les os qui donnèrent son nom au Tyrannosaurus rex"
+   }
+  },
+  "jules-janssen": {
+   "nasc_ano": 1824,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1907,
+    "aprox": false,
+    "lugar": {
+     "pt": "Meudon",
+     "en": "Meudon",
+     "es": "Meudon",
+     "fr": "Meudon"
+    },
+    "pais": {
+     "pt": "França",
+     "en": "France",
+     "es": "Francia",
+     "fr": "France"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Mostrou, em 1868, como estudar as labaredas do Sol sem esperar um eclipse",
+    "en": "Showed, in 1868, how to study the Sun’s flames without waiting for an eclipse",
+    "es": "Mostró, en 1868, cómo estudiar las llamaradas del Sol sin esperar un eclipse",
+    "fr": "Montra, en 1868, comment étudier les flammes du Soleil sans attendre une éclipse"
+   }
+  },
+  "jennifer-clack": {
+   "nasc_ano": 1947,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 2020,
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Achou na Groenlândia, em 1987, os esqueletos do Acanthostega, que tinha oito dedos",
+    "en": "Found in Greenland, in 1987, the skeletons of Acanthostega, which had eight fingers",
+    "es": "Halló en Groenlandia, en 1987, los esqueletos del Acanthostega, que tenía ocho dedos",
+    "fr": "Trouva au Groenland, en 1987, les squelettes de l’Acanthostega, qui avait huit doigts"
+   }
+  },
+  "kathryn-sullivan": {
+   "nasc_ano": 1951,
+   "nasc_aprox": false,
+   "morte": null,
+   "vivo": true,
+   "feito": {
+    "pt": "Primeira pessoa a ir ao espaço e ao ponto mais fundo do mar",
+    "en": "First person to go to space and to the deepest point of the sea",
+    "es": "Primera persona en ir al espacio y al punto más profundo del mar",
+    "fr": "Première personne à aller dans l’espace et au point le plus profond de la mer"
+   }
+  },
+  "william-lambton": {
+   "nasc_ano": 1756,
+   "nasc_aprox": true,
+   "morte": {
+    "ano": 1823,
+    "aprox": false,
+    "lugar": {
+     "pt": "Hinganghat",
+     "en": "Hinganghat",
+     "es": "Hinganghat",
+     "fr": "Hinganghat"
+    },
+    "pais": {
+     "pt": "Índia",
+     "en": "India",
+     "es": "India",
+     "fr": "Inde"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Começou em 1802 a grande triangulação da Índia",
+    "en": "Began in 1802 the great triangulation of India",
+    "es": "Empezó en 1802 la gran triangulación de la India",
+    "fr": "Commença en 1802 la grande triangulation de l’Inde"
+   }
+  },
+  "ang-rita-sherpa": {
+   "nasc_ano": 1948,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 2020,
+    "aprox": false,
+    "lugar": {
+     "pt": "Katmandu",
+     "en": "Kathmandu",
+     "es": "Katmandú",
+     "fr": "Katmandou"
+    },
+    "pais": {
+     "pt": "Nepal",
+     "en": "Nepal",
+     "es": "Nepal",
+     "fr": "Népal"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Subiu o Everest no inverno sem oxigênio engarrafado, em 1987",
+    "en": "Climbed Everest in winter without bottled oxygen, in 1987",
+    "es": "Subió el Everest en invierno sin oxígeno embotellado, en 1987",
+    "fr": "Gravit l’Everest en hiver sans oxygène en bouteille, en 1987"
+   }
+  },
+  "yeda-pessoa-de-castro": {
+   "nasc_ano": 1936,
+   "nasc_aprox": false,
+   "morte": null,
+   "vivo": true,
+   "feito": {
+    "pt": "Mostrou o peso das línguas bantas no português do Brasil",
+    "en": "Showed the weight of the Bantu languages in Brazilian Portuguese",
+    "es": "Mostró el peso de las lenguas bantúes en el portugués de Brasil",
+    "fr": "Montra le poids des langues bantoues dans le portugais du Brésil"
+   }
+  },
+  "kamoya-kimeu": {
+   "nasc_ano": 1938,
+   "nasc_aprox": true,
+   "morte": {
+    "ano": 2022,
+    "aprox": false,
+    "lugar": {
+     "pt": "Nairóbi",
+     "en": "Nairobi",
+     "es": "Nairobi",
+     "fr": "Nairobi"
+    },
+    "pais": {
+     "pt": "Quênia",
+     "en": "Kenya",
+     "es": "Kenia",
+     "fr": "Kenya"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Achou o primeiro pedaço do menino de Turkana, em 1984",
+    "en": "Found the first piece of the Turkana Boy, in 1984",
+    "es": "Halló el primer trozo del niño de Turkana, en 1984",
+    "fr": "Trouva le premier morceau du garçon du Turkana, en 1984"
+   }
+  },
+  "mary-leakey": {
+   "nasc_ano": 1913,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1996,
+    "aprox": false,
+    "lugar": {
+     "pt": "Nairóbi",
+     "en": "Nairobi",
+     "es": "Nairobi",
+     "fr": "Nairobi"
+    },
+    "pais": {
+     "pt": "Quênia",
+     "en": "Kenya",
+     "es": "Kenia",
+     "fr": "Kenya"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Dirigiu as escavações de Olduvai e o estudo das pegadas de Laetoli",
+    "en": "Directed the Olduvai excavations and the study of the Laetoli footprints",
+    "es": "Dirigió las excavaciones de Olduvai y el estudio de las huellas de Laetoli",
+    "fr": "Dirigea les fouilles d’Olduvai et l’étude des empreintes de Laetoli"
+   }
+  },
+  "sydney-parkinson": {
+   "nasc_ano": 1745,
+   "nasc_aprox": true,
+   "morte": {
+    "ano": 1771,
+    "aprox": false,
+    "lugar": {
+     "pt": "No oceano Índico, a bordo do Endeavour",
+     "en": "In the Indian Ocean, aboard the Endeavour",
+     "es": "En el océano Índico, a bordo del Endeavour",
+     "fr": "Dans l’océan Indien, à bord de l’Endeavour"
+    },
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Desenhou plantas, gente e praias do Pacífico na primeira viagem de Cook",
+    "en": "Drew the plants, people and shores of the Pacific on Cook’s first voyage",
+    "es": "Dibujó plantas, gente y playas del Pacífico en el primer viaje de Cook",
+    "fr": "Dessina plantes, gens et rivages du Pacifique lors du premier voyage de Cook"
+   }
+  },
+  "luigi-balugani": {
+   "nasc_ano": 1737,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1771,
+    "aprox": true,
+    "lugar": {
+     "pt": "Gondar",
+     "en": "Gondar",
+     "es": "Gondar",
+     "fr": "Gondar"
+    },
+    "pais": {
+     "pt": "Etiópia",
+     "en": "Ethiopia",
+     "es": "Etiopía",
+     "fr": "Éthiopie"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Desenhou a Etiópia e foi à nascente do Nilo Azul, em 1770",
+    "en": "Drew Ethiopia and went to the source of the Blue Nile, in 1770",
+    "es": "Dibujó Etiopía y fue a la fuente del Nilo Azul, en 1770",
+    "fr": "Dessina l’Éthiopie et alla à la source du Nil Bleu, en 1770"
+   }
+  },
+  "shaikh-zain-ud-din": {
+   "nasc_ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "desconhecida",
+     "en": "unknown",
+     "es": "desconocida",
+     "fr": "inconnue"
+    },
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Principal artista do álbum Impey, 326 pinturas de história natural feitas em Calcutá",
+    "en": "Leading artist of the Impey Album, 326 natural history paintings made in Calcutta",
+    "es": "Principal artista del álbum Impey, 326 pinturas de historia natural hechas en Calcuta",
+    "fr": "Principal artiste de l’album Impey, 326 peintures d’histoire naturelle faites à Calcutta"
+   }
+  },
+  "govindoo": {
+   "nasc_ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "desconhecida",
+     "en": "unknown",
+     "es": "desconocida",
+     "fr": "inconnue"
+    },
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Desenhou plantas do sul da Índia para Robert Wight, de cerca de 1845 a 1853",
+    "en": "Drew the plants of southern India for Robert Wight, from about 1845 to 1853",
+    "es": "Dibujó plantas del sur de la India para Robert Wight, de cerca de 1845 a 1853",
+    "fr": "Dessina les plantes du sud de l’Inde pour Robert Wight, de 1845 environ à 1853"
+   }
+  },
+  "kawahara-keiga": {
+   "nasc_ano": 1786,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1860,
+    "aprox": true,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Fez mais de mil desenhos da história natural e da vida do Japão para Siebold",
+    "en": "Made more than a thousand drawings of Japan’s natural history and daily life for Siebold",
+    "es": "Hizo más de mil dibujos de la historia natural y la vida de Japón para Siebold",
+    "fr": "Fit plus de mille dessins de l’histoire naturelle et de la vie du Japon pour Siebold"
+   }
+  },
+  "john-sakeouse": {
+   "nasc_ano": 1797,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1819,
+    "aprox": false,
+    "lugar": {
+     "pt": "Edimburgo ou Leith",
+     "en": "Edinburgh or Leith",
+     "es": "Edimburgo o Leith",
+     "fr": "Édimbourg ou Leith"
+    },
+    "pais": {
+     "pt": "Reino Unido",
+     "en": "United Kingdom",
+     "es": "Reino Unido",
+     "fr": "Royaume-Uni"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Abriu e desenhou o encontro da expedição de John Ross com os inughuit, em 1818",
+    "en": "Opened and drew the meeting of John Ross’s expedition with the Inughuit, in 1818",
+    "es": "Abrió y dibujó el encuentro de la expedición de John Ross con los inughuit, en 1818",
+    "fr": "Ouvrit et dessina la rencontre de l’expédition de John Ross avec les Inughuit, en 1818"
+   }
+  },
+  "jose-joaquim-freire": {
+   "nasc_ano": 1760,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": {
+     "pt": "1844 ou 1847",
+     "en": "1844 or 1847",
+     "es": "1844 o 1847",
+     "fr": "1844 ou 1847"
+    },
+    "aprox": false,
+    "lugar": null,
+    "pais": null
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Desenhou a Amazônia na Viagem Filosófica, de 1783 a 1792",
+    "en": "Drew the Amazon on the Philosophical Journey, from 1783 to 1792",
+    "es": "Dibujó la Amazonia en el Viaje Filosófico, de 1783 a 1792",
+    "fr": "Dessina l’Amazonie lors du Voyage philosophique, de 1783 à 1792"
+   }
+  },
+  "elizabeth-gould": {
+   "nasc_ano": 1804,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1841,
+    "aprox": false,
+    "lugar": {
+     "pt": "Inglaterra",
+     "en": "England",
+     "es": "Inglaterra",
+     "fr": "Angleterre"
+    },
+    "pais": {
+     "pt": "Reino Unido",
+     "en": "United Kingdom",
+     "es": "Reino Unido",
+     "fr": "Royaume-Uni"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Desenhou os tentilhões do livro do Beagle e mais de 600 pranchas de aves",
+    "en": "Drew the finches of the Beagle book and more than 600 bird plates",
+    "es": "Dibujó los pinzones del libro del Beagle y más de 600 láminas de aves",
+    "fr": "Dessina les pinsons du livre du Beagle et plus de 600 planches d’oiseaux"
+   }
+  },
+  "adela-breton": {
+   "nasc_ano": 1849,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1923,
+    "aprox": false,
+    "lugar": null,
+    "pais": {
+     "pt": "Barbados",
+     "en": "Barbados",
+     "es": "Barbados",
+     "fr": "Barbade"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Copiou em cores os murais de Chichén Itzá e de Teotihuacán",
+    "en": "Copied in colour the murals of Chichén Itzá and Teotihuacan",
+    "es": "Copió en color los murales de Chichén Itzá y de Teotihuacán",
+    "fr": "Copia en couleurs les peintures murales de Chichén Itzá et de Teotihuacán"
+   }
+  },
+  "frances-anne-hopkins": {
+   "nasc_ano": 1838,
+   "nasc_aprox": false,
+   "morte": {
+    "ano": 1919,
+    "aprox": false,
+    "lugar": {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    "pais": {
+     "pt": "Reino Unido",
+     "en": "United Kingdom",
+     "es": "Reino Unido",
+     "fr": "Royaume-Uni"
+    }
+   },
+   "vivo": false,
+   "feito": {
+    "pt": "Pintou de dentro da canoa os remadores do comércio de peles do Canadá",
+    "en": "Painted from inside the canoe the paddlers of Canada’s fur trade",
+    "es": "Pintó desde la canoa a los remeros del comercio de pieles de Canadá",
+    "fr": "Peignit depuis le canoë les pagayeurs de la traite des fourrures au Canada"
+   }
+  }
+ },
+ "vida": {
+  "henrique-morize": [
+   {
+    "lon": -43.2,
+    "lat": -22.9,
+    "nome": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "data": {
+     "pt": "Desde 1884",
+     "en": "From 1884",
+     "es": "Desde 1884",
+     "fr": "À partir de 1884"
+    },
+    "texto": {
+     "pt": "Entrou no observatório como aluno, para procurar cometas, e chegou a diretor.",
+     "en": "He joined the observatory as a student, to look for comets, and rose to be its director.",
+     "es": "Entró en el observatorio como alumno, para buscar cometas, y llegó a director.",
+     "fr": "Il entra à l’observatoire comme élève, pour chercher des comètes, et en devint le directeur."
+    }
+   },
+   {
+    "lon": -47.9,
+    "lat": -15.8,
+    "nome": {
+     "pt": "Planalto Central",
+     "en": "Central Plateau",
+     "es": "Meseta Central",
+     "fr": "Plateau central"
+    },
+    "data": {
+     "pt": "1892",
+     "en": "1892",
+     "es": "1892",
+     "fr": "1892"
+    },
+    "texto": {
+     "pt": "Chefiou uma das turmas da Comissão Cruls e foi o fotógrafo da viagem.",
+     "en": "He led one of the teams of the Cruls Commission and was the photographer of the journey.",
+     "es": "Dirigió uno de los equipos de la Comisión Cruls y fue el fotógrafo del viaje.",
+     "fr": "Il dirigea l’une des équipes de la commission Cruls et fut le photographe du voyage."
+    }
+   },
+   {
+    "lon": -44.97,
+    "lat": -22.39,
+    "nome": {
+     "pt": "Passa Quatro",
+     "en": "Passa Quatro",
+     "es": "Passa Quatro",
+     "fr": "Passa Quatro"
+    },
+    "data": {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    "texto": {
+     "pt": "Preparou tudo para um eclipse total. Choveu, e ninguém viu nada.",
+     "en": "He prepared everything for a total eclipse. It rained, and no one saw a thing.",
+     "es": "Preparó todo para un eclipse total. Llovió, y nadie vio nada.",
+     "fr": "Il prépara tout pour une éclipse totale. Il plut, et personne ne vit rien."
+    }
+   },
+   {
+    "lon": -40.84,
+    "lat": -2.9,
+    "nome": {
+     "pt": "Camocim",
+     "en": "Camocim",
+     "es": "Camocim",
+     "fr": "Camocim"
+    },
+    "data": {
+     "pt": "1919",
+     "en": "1919",
+     "es": "1919",
+     "fr": "1919"
+    },
+    "texto": {
+     "pt": "O porto do Ceará por onde a comissão passou. Na volta, de trem até aqui e de navio até o Rio.",
+     "en": "The port in Ceará the commission passed through. On the way back, by train to here and by ship to Rio.",
+     "es": "El puerto de Ceará por donde pasó la comisión. A la vuelta, en tren hasta aquí y en barco hasta Río.",
+     "fr": "Le port du Ceará par où passa la commission. Au retour, en train jusqu’ici, puis en bateau jusqu’à Rio."
+    }
+   },
+   {
+    "lon": -40.35,
+    "lat": -3.69,
+    "nome": {
+     "pt": "Sobral",
+     "en": "Sobral",
+     "es": "Sobral",
+     "fr": "Sobral"
+    },
+    "data": {
+     "pt": "29 de maio de 1919",
+     "en": "29 May 1919",
+     "es": "29 de mayo de 1919",
+     "fr": "29 mai 1919"
+    },
+    "texto": {
+     "pt": "Chefiou a comissão brasileira no eclipse. Os aparelhos ficaram na praça da igreja do Patrocínio.",
+     "en": "He led the Brazilian commission at the eclipse. The instruments stood in the square of the Patrocínio church.",
+     "es": "Dirigió la comisión brasileña en el eclipse. Los aparatos estaban en la plaza de la iglesia del Patrocínio.",
+     "fr": "Il dirigea la commission brésilienne lors de l’éclipse. Les appareils étaient sur la place de l’église du Patrocínio."
+    }
+   }
+  ],
+  "llewellyn-ivor-price": [
+   {
+    "lon": -53.8,
+    "lat": -29.7,
+    "nome": {
+     "pt": "Santa Maria",
+     "en": "Santa Maria",
+     "es": "Santa Maria",
+     "fr": "Santa Maria"
+    },
+    "data": {
+     "pt": "1905 e anos 1930",
+     "en": "1905 and the 1930s",
+     "es": "1905 y años 1930",
+     "fr": "1905 et années 1930"
+    },
+    "texto": {
+     "pt": "Nasceu aqui. Depois voltou e recolheu com Theodore White o esqueleto que receberia o nome dele, o Staurikosaurus pricei.",
+     "en": "He was born here. Later he came back and, with Theodore White, collected the skeleton that would bear his name, Staurikosaurus pricei.",
+     "es": "Nació aquí. Después volvió y recogió con Theodore White el esqueleto que llevaría su nombre, el Staurikosaurus pricei.",
+     "fr": "Il naquit ici. Plus tard, il revint et recueillit avec Theodore White le squelette qui porterait son nom, Staurikosaurus pricei."
+    }
+   },
+   {
+    "lon": -43.2,
+    "lat": -22.9,
+    "nome": {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    "data": {
+     "pt": "Desde os anos 1940",
+     "en": "From the 1940s",
+     "es": "Desde los años 1940",
+     "fr": "À partir des années 1940"
+    },
+    "texto": {
+     "pt": "Trabalhou no serviço de geologia do governo. Montou o laboratório e aumentou a coleção.",
+     "en": "He worked for the government’s geology service. He set up the laboratory and built up the collection.",
+     "es": "Trabajó en el servicio de geología del gobierno. Montó el laboratorio y amplió la colección.",
+     "fr": "Il travailla au service géologique du gouvernement. Il monta le laboratoire et agrandit la collection."
+    }
+   },
+   {
+    "lon": -47.74,
+    "lat": -19.74,
+    "nome": {
+     "pt": "Peirópolis",
+     "en": "Peirópolis",
+     "es": "Peirópolis",
+     "fr": "Peirópolis"
+    },
+    "data": {
+     "pt": "1947–1974",
+     "en": "1947–1974",
+     "es": "1947–1974",
+     "fr": "1947–1974"
+    },
+    "texto": {
+     "pt": "Escavou aqui durante anos. Saíram centenas de ossos de titanossauros, e ele desenhava a posição de cada um.",
+     "en": "He excavated here for years. Hundreds of titanosaur bones came out, and he drew the position of each one.",
+     "es": "Excavó aquí durante años. Salieron cientos de huesos de titanosaurios, y él dibujaba la posición de cada uno.",
+     "fr": "Il fouilla ici pendant des années. Des centaines d’os de titanosaures en sortirent, et il dessinait la position de chacun."
+    }
+   }
+  ],
+  "charles-doolittle-walcott": [
+   {
+    "lon": -112.1,
+    "lat": 36.1,
+    "nome": {
+     "pt": "Grand Canyon",
+     "en": "Grand Canyon",
+     "es": "Grand Canyon",
+     "fr": "Grand Canyon"
+    },
+    "data": {
+     "pt": "1879 e 1882–1883",
+     "en": "1879 and 1882–1883",
+     "es": "1879 y 1882–1883",
+     "fr": "1879 et 1882–1883"
+    },
+    "texto": {
+     "pt": "Mediu mais de 4 mil metros de camadas. Voltou e passou o inverno no fundo do vale de Nankoweap.",
+     "en": "He measured more than 4,000 metres of layers. He came back and spent the winter at the bottom of the Nankoweap valley.",
+     "es": "Midió más de 4000 metros de capas. Volvió y pasó el invierno en el fondo del valle de Nankoweap.",
+     "fr": "Il mesura plus de 4 000 mètres de couches. Il revint et passa l’hiver au fond de la vallée de Nankoweap."
+    }
+   },
+   {
+    "lon": -116.0,
+    "lat": 39.5,
+    "nome": {
+     "pt": "Eureka, Nevada",
+     "en": "Eureka, Nevada",
+     "es": "Eureka, Nevada",
+     "fr": "Eureka, Nevada"
+    },
+    "data": {
+     "pt": "Depois de 1879",
+     "en": "After 1879",
+     "es": "Después de 1879",
+     "fr": "Après 1879"
+    },
+    "texto": {
+     "pt": "Mediu camadas de rocha para o serviço geológico.",
+     "en": "He measured rock layers for the geological survey.",
+     "es": "Midió capas de roca para el servicio geológico.",
+     "fr": "Il mesura des couches de roche pour le service géologique."
+    }
+   },
+   {
+    "lon": -77.04,
+    "lat": 38.9,
+    "nome": {
+     "pt": "Washington",
+     "en": "Washington",
+     "es": "Washington",
+     "fr": "Washington"
+    },
+    "data": {
+     "pt": "1894–1927",
+     "en": "1894–1927",
+     "es": "1894–1927",
+     "fr": "1894–1927"
+    },
+    "texto": {
+     "pt": "Dirigiu o serviço geológico e, a partir de 1907, o Smithsonian, até morrer aqui.",
+     "en": "He headed the geological survey and, from 1907, the Smithsonian, until he died here.",
+     "es": "Dirigió el servicio geológico y, desde 1907, el Smithsonian, hasta morir aquí.",
+     "fr": "Il dirigea le service géologique et, à partir de 1907, le Smithsonian, jusqu’à sa mort ici."
+    }
+   },
+   {
+    "lon": -116.47,
+    "lat": 51.44,
+    "nome": {
+     "pt": "Folhelho de Burgess",
+     "en": "Burgess Shale",
+     "es": "Esquisto de Burgess",
+     "fr": "Schistes de Burgess"
+    },
+    "data": {
+     "pt": "1909–1917",
+     "en": "1909–1917",
+     "es": "1909–1917",
+     "fr": "1909–1917"
+    },
+    "texto": {
+     "pt": "Achou os bichos de corpo mole no fim de agosto de 1909 e abriu a pedreira com a família no ano seguinte.",
+     "en": "He found the soft-bodied animals in late August 1909 and opened the quarry with his family the next year.",
+     "es": "Halló los animales de cuerpo blando a fines de agosto de 1909 y abrió la cantera con su familia al año siguiente.",
+     "fr": "Il trouva les animaux à corps mou à la fin d’août 1909 et ouvrit la carrière avec sa famille l’année suivante."
+    }
+   }
+  ],
+  "barnum-brown": [
+   {
+    "lon": -73.97,
+    "lat": 40.78,
+    "nome": {
+     "pt": "Nova York",
+     "en": "New York",
+     "es": "Nueva York",
+     "fr": "New York"
+    },
+    "data": {
+     "pt": "1897–1942",
+     "en": "1897–1942",
+     "es": "1897–1942",
+     "fr": "1897–1942"
+    },
+    "texto": {
+     "pt": "Trabalhou para o museu americano de história natural. O tiranossauro de 1908 está em exposição ali.",
+     "en": "He worked for the American Museum of Natural History. The tyrannosaur of 1908 is on display there.",
+     "es": "Trabajó para el museo americano de historia natural. El tiranosaurio de 1908 está expuesto allí.",
+     "fr": "Il travailla pour le musée américain d’histoire naturelle. Le tyrannosaure de 1908 y est exposé."
+    }
+   },
+   {
+    "lon": -69.5,
+    "lat": -48.5,
+    "nome": {
+     "pt": "Patagônia",
+     "en": "Patagonia",
+     "es": "Patagonia",
+     "fr": "Patagonie"
+    },
+    "data": {
+     "pt": "A partir de 1898",
+     "en": "From 1898",
+     "es": "Desde 1898",
+     "fr": "À partir de 1898"
+    },
+    "texto": {
+     "pt": "Uma onda virou o seu barquinho, e ele chegou à praia agarrado a um barril. Mandou 4,5 toneladas de ossos.",
+     "en": "A wave overturned his small boat, and he reached the beach clinging to a barrel. He sent home 4.5 tonnes of bones.",
+     "es": "Una ola volcó su barquita, y llegó a la playa agarrado a un barril. Envió 4,5 toneladas de huesos.",
+     "fr": "Une vague retourna sa barque, et il gagna la plage accroché à un tonneau. Il expédia 4,5 tonnes d’os."
+    }
+   },
+   {
+    "lon": -107.0,
+    "lat": 47.5,
+    "nome": {
+     "pt": "Hell Creek, Montana",
+     "en": "Hell Creek, Montana",
+     "es": "Hell Creek, Montana",
+     "fr": "Hell Creek, Montana"
+    },
+    "data": {
+     "pt": "1902 e 1905",
+     "en": "1902 and 1905",
+     "es": "1902 y 1905",
+     "fr": "1902 et 1905"
+    },
+    "texto": {
+     "pt": "Escavou os ossos que deram nome ao Tyrannosaurus rex.",
+     "en": "He excavated the bones that gave Tyrannosaurus rex its name.",
+     "es": "Excavó los huesos que dieron nombre al Tyrannosaurus rex.",
+     "fr": "Il fouilla les os qui donnèrent son nom au Tyrannosaurus rex."
+    }
+   },
+   {
+    "lon": -112.7,
+    "lat": 51.5,
+    "nome": {
+     "pt": "Rio Red Deer",
+     "en": "Red Deer River",
+     "es": "Río Red Deer",
+     "fr": "Rivière Red Deer"
+    },
+    "data": {
+     "pt": "A partir de 1910",
+     "en": "From 1910",
+     "es": "Desde 1910",
+     "fr": "À partir de 1910"
+    },
+    "texto": {
+     "pt": "Desceu o rio numa balsa, parando para subir as encostas. Em 1912 achou o Corythosaurus.",
+     "en": "He went down the river on a barge, stopping to climb the slopes. In 1912 he found Corythosaurus.",
+     "es": "Bajó el río en una balsa, parando para subir las laderas. En 1912 halló el Corythosaurus.",
+     "fr": "Il descendit la rivière sur un radeau, s’arrêtant pour gravir les pentes. En 1912, il trouva le Corythosaurus."
+    }
+   },
+   {
+    "lon": -103.9,
+    "lat": 36.88,
+    "nome": {
+     "pt": "Folsom",
+     "en": "Folsom",
+     "es": "Folsom",
+     "fr": "Folsom"
+    },
+    "data": {
+     "pt": "1928",
+     "en": "1928",
+     "es": "1928",
+     "fr": "1928"
+    },
+    "texto": {
+     "pt": "Dirigiu a escavação no lugar em que uma ponta de pedra apareceu entre ossos de bisão. George McJunkin tinha notado os ossos antes.",
+     "en": "He directed the dig where a stone point had turned up among bison bones. George McJunkin had noticed the bones earlier.",
+     "es": "Dirigió la excavación donde apareció una punta de piedra entre huesos de bisonte. George McJunkin había visto antes los huesos.",
+     "fr": "Il dirigea la fouille là où une pointe de pierre était apparue parmi des os de bison. George McJunkin avait remarqué les os avant lui."
+    }
+   }
+  ],
+  "jules-janssen": [
+   {
+    "lon": -77.0,
+    "lat": -12.0,
+    "nome": {
+     "pt": "Peru",
+     "en": "Peru",
+     "es": "Perú",
+     "fr": "Pérou"
+    },
+    "data": {
+     "pt": "1857",
+     "en": "1857",
+     "es": "1857",
+     "fr": "1857"
+    },
+    "texto": {
+     "pt": "Veio estudar o campo magnético da Terra. Pegou uma disenteria grave e teve de voltar.",
+     "en": "He came to study the Earth’s magnetic field. He caught severe dysentery and had to go back.",
+     "es": "Vino a estudiar el campo magnético de la Tierra. Contrajo una disentería grave y tuvo que volver.",
+     "fr": "Il vint étudier le champ magnétique de la Terre. Une grave dysenterie l’obligea à rentrer."
+    }
+   },
+   {
+    "lon": 80.45,
+    "lat": 16.3,
+    "nome": {
+     "pt": "Guntur",
+     "en": "Guntur",
+     "es": "Guntur",
+     "fr": "Guntur"
+    },
+    "data": {
+     "pt": "18 e 19 de agosto de 1868",
+     "en": "18 and 19 August 1868",
+     "es": "18 y 19 de agosto de 1868",
+     "fr": "18 et 19 août 1868"
+    },
+    "texto": {
+     "pt": "Observou o eclipse e, na manhã seguinte, conseguiu ver as labaredas do Sol sem eclipse.",
+     "en": "He observed the eclipse and, the next morning, managed to see the Sun’s flames without one.",
+     "es": "Observó el eclipse y, a la mañana siguiente, logró ver las llamaradas del Sol sin eclipse.",
+     "fr": "Il observa l’éclipse et, le lendemain matin, parvint à voir les flammes du Soleil sans éclipse."
+    }
+   },
+   {
+    "lon": -0.64,
+    "lat": 35.7,
+    "nome": {
+     "pt": "Orã",
+     "en": "Oran",
+     "es": "Orán",
+     "fr": "Oran"
+    },
+    "data": {
+     "pt": "Dezembro de 1870",
+     "en": "December 1870",
+     "es": "Diciembre de 1870",
+     "fr": "Décembre 1870"
+    },
+    "texto": {
+     "pt": "Saiu de Paris cercada num balão para ver o eclipse daqui. No dia, as nuvens cobriram o céu.",
+     "en": "He left besieged Paris in a balloon to see the eclipse from here. On the day, clouds covered the sky.",
+     "es": "Salió del París sitiado en un globo para ver el eclipse desde aquí. Ese día, las nubes cubrieron el cielo.",
+     "fr": "Il quitta Paris assiégé en ballon pour voir l’éclipse d’ici. Le jour venu, les nuages couvrirent le ciel."
+    }
+   },
+   {
+    "lon": 129.87,
+    "lat": 32.75,
+    "nome": {
+     "pt": "Nagasaki",
+     "en": "Nagasaki",
+     "es": "Nagasaki",
+     "fr": "Nagasaki"
+    },
+    "data": {
+     "pt": "9 de dezembro de 1874",
+     "en": "9 December 1874",
+     "es": "9 de diciembre de 1874",
+     "fr": "9 décembre 1874"
+    },
+    "texto": {
+     "pt": "A passagem de Vênus, com o revólver fotográfico que ele inventou. Quem o operou foi o brasileiro Francisco Antônio de Almeida Júnior.",
+     "en": "The transit of Venus, with the photographic revolver he invented. The Brazilian Francisco Antônio de Almeida Júnior operated it.",
+     "es": "El paso de Venus, con el revólver fotográfico que él inventó. Lo manejó el brasileño Francisco Antônio de Almeida Júnior.",
+     "fr": "Le passage de Vénus, avec le revolver photographique qu’il inventa. Le Brésilien Francisco Antônio de Almeida Júnior le manœuvra."
+    }
+   },
+   {
+    "lon": 2.24,
+    "lat": 48.8,
+    "nome": {
+     "pt": "Meudon",
+     "en": "Meudon",
+     "es": "Meudon",
+     "fr": "Meudon"
+    },
+    "data": {
+     "pt": "1876–1907",
+     "en": "1876–1907",
+     "es": "1876–1907",
+     "fr": "1876–1907"
+    },
+    "texto": {
+     "pt": "O observatório dele. Fotografou o Sol por quase trinta anos e morreu aqui.",
+     "en": "His observatory. He photographed the Sun for almost thirty years and died here.",
+     "es": "Su observatorio. Fotografió el Sol durante casi treinta años y murió aquí.",
+     "fr": "Son observatoire. Il photographia le Soleil pendant près de trente ans et mourut ici."
+    }
+   },
+   {
+    "lon": 6.86,
+    "lat": 45.83,
+    "nome": {
+     "pt": "Mont Blanc",
+     "en": "Mont Blanc",
+     "es": "Mont Blanc",
+     "fr": "Mont Blanc"
+    },
+    "data": {
+     "pt": "1888–1895",
+     "en": "1888–1895",
+     "es": "1888–1895",
+     "fr": "1888–1895"
+    },
+    "texto": {
+     "pt": "Chegou ao topo em 1890, puxado num trenó por doze guias. Em 1893 ficou pronto o observatório do cume, apoiado no gelo.",
+     "en": "He reached the top in 1890, pulled on a sledge by twelve guides. In 1893 the summit observatory, resting on the ice, was finished.",
+     "es": "Llegó a la cima en 1890, en un trineo tirado por doce guías. En 1893 quedó listo el observatorio de la cumbre, apoyado en el hielo.",
+     "fr": "Il atteignit le sommet en 1890, tiré en traîneau par douze guides. En 1893, l’observatoire du sommet, posé sur la glace, fut achevé."
+    }
+   }
+  ],
+  "jennifer-clack": [
+   {
+    "lon": -1.61,
+    "lat": 54.98,
+    "nome": {
+     "pt": "Newcastle",
+     "en": "Newcastle",
+     "es": "Newcastle",
+     "fr": "Newcastle"
+    },
+    "data": {
+     "pt": "1970",
+     "en": "1970",
+     "es": "1970",
+     "fr": "1970"
+    },
+    "texto": {
+     "pt": "Formou-se em zoologia.",
+     "en": "She took her degree in zoology.",
+     "es": "Se graduó en zoología.",
+     "fr": "Elle y obtint son diplôme de zoologie."
+    }
+   },
+   {
+    "lon": 0.12,
+    "lat": 52.2,
+    "nome": {
+     "pt": "Cambridge",
+     "en": "Cambridge",
+     "es": "Cambridge",
+     "fr": "Cambridge"
+    },
+    "data": {
+     "pt": "Desde 1981",
+     "en": "From 1981",
+     "es": "Desde 1981",
+     "fr": "À partir de 1981"
+    },
+    "texto": {
+     "pt": "Trabalhou no museu de zoologia. Em 1986 viu, numa coleção guardada, vários crânios de Acanthostega.",
+     "en": "She worked at the museum of zoology. In 1986, in a stored collection, she saw several skulls of Acanthostega.",
+     "es": "Trabajó en el museo de zoología. En 1986 vio, en una colección guardada, varios cráneos de Acanthostega.",
+     "fr": "Elle travailla au musée de zoologie. En 1986, elle vit, dans une collection en réserve, plusieurs crânes d’Acanthostega."
+    }
+   },
+   {
+    "lon": -24.5,
+    "lat": 73.3,
+    "nome": {
+     "pt": "Groenlândia oriental",
+     "en": "East Greenland",
+     "es": "Groenlandia oriental",
+     "fr": "Groenland oriental"
+    },
+    "data": {
+     "pt": "1987 e 1998",
+     "en": "1987 and 1998",
+     "es": "1987 y 1998",
+     "fr": "1987 et 1998"
+    },
+    "texto": {
+     "pt": "A expedição, chefiada por Svend Bendix-Almgreen, trouxe cerca de uma tonelada de pedra com esqueletos de Acanthostega.",
+     "en": "The expedition, led by Svend Bendix-Almgreen, brought back about a tonne of rock with skeletons of Acanthostega.",
+     "es": "La expedición, dirigida por Svend Bendix-Almgreen, trajo cerca de una tonelada de piedra con esqueletos de Acanthostega.",
+     "fr": "L’expédition, dirigée par Svend Bendix-Almgreen, rapporta environ une tonne de pierre avec des squelettes d’Acanthostega."
+    }
+   },
+   {
+    "lon": -2.2,
+    "lat": 55.77,
+    "nome": {
+     "pt": "Sul da Escócia",
+     "en": "Southern Scotland",
+     "es": "Sur de Escocia",
+     "fr": "Sud de l’Écosse"
+    },
+    "data": {
+     "pt": "Últimos anos",
+     "en": "Last years",
+     "es": "Últimos años",
+     "fr": "Dernières années"
+    },
+    "texto": {
+     "pt": "Com uma equipe grande, procurou aqui os animais que faltavam num vazio de quase 30 milhões de anos.",
+     "en": "With a large team, she looked here for the animals missing from a gap of almost 30 million years.",
+     "es": "Con un equipo grande, buscó aquí los animales que faltaban en un vacío de casi 30 millones de años.",
+     "fr": "Avec une grande équipe, elle chercha ici les animaux manquants d’un vide de près de 30 millions d’années."
+    }
+   }
+  ],
+  "kathryn-sullivan": [
+   {
+    "lon": 5.32,
+    "lat": 60.39,
+    "nome": {
+     "pt": "Bergen",
+     "en": "Bergen",
+     "es": "Bergen",
+     "fr": "Bergen"
+    },
+    "data": {
+     "pt": "Anos de faculdade",
+     "en": "University years",
+     "es": "Años de universidad",
+     "fr": "Années d’université"
+    },
+    "texto": {
+     "pt": "Passou aqui um ano de estudos, já interessada no mar.",
+     "en": "She spent a year of study here, already drawn to the sea.",
+     "es": "Pasó aquí un año de estudios, ya interesada en el mar.",
+     "fr": "Elle y passa une année d’études, déjà attirée par la mer."
+    }
+   },
+   {
+    "lon": -63.6,
+    "lat": 44.64,
+    "nome": {
+     "pt": "Halifax",
+     "en": "Halifax",
+     "es": "Halifax",
+     "fr": "Halifax"
+    },
+    "data": {
+     "pt": "1978",
+     "en": "1978",
+     "es": "1978",
+     "fr": "1978"
+    },
+    "texto": {
+     "pt": "Terminou o doutorado, com viagens de navio para estudar o fundo do Atlântico. No mesmo ano a NASA a escolheu.",
+     "en": "She finished her doctorate, with voyages to study the floor of the Atlantic. The same year NASA selected her.",
+     "es": "Terminó el doctorado, con viajes en barco para estudiar el fondo del Atlántico. Ese mismo año la eligió la NASA.",
+     "fr": "Elle y termina son doctorat, avec des voyages en mer pour étudier le fond de l’Atlantique. La même année, la NASA la choisit."
+    }
+   },
+   {
+    "lon": -80.6,
+    "lat": 28.6,
+    "nome": {
+     "pt": "Cabo Canaveral",
+     "en": "Cape Canaveral",
+     "es": "Cabo Cañaveral",
+     "fr": "Cap Canaveral"
+    },
+    "data": {
+     "pt": "1984–1992",
+     "en": "1984–1992",
+     "es": "1984–1992",
+     "fr": "1984–1992"
+    },
+    "texto": {
+     "pt": "Daqui partiram os seus três voos. No primeiro, saiu ao espaço; no segundo, participou do lançamento do Hubble.",
+     "en": "Her three flights left from here. On the first she walked in space; on the second she helped to launch Hubble.",
+     "es": "De aquí partieron sus tres vuelos. En el primero salió al espacio; en el segundo participó en el lanzamiento del Hubble.",
+     "fr": "Ses trois vols partirent d’ici. Au premier, elle sortit dans l’espace ; au deuxième, elle participa au lancement de Hubble."
+    }
+   },
+   {
+    "lon": 142.2,
+    "lat": 11.37,
+    "nome": {
+     "pt": "Challenger Deep",
+     "en": "Challenger Deep",
+     "es": "Challenger Deep",
+     "fr": "Challenger Deep"
+    },
+    "data": {
+     "pt": "7 de junho de 2020",
+     "en": "7 June 2020",
+     "es": "7 de junio de 2020",
+     "fr": "7 juin 2020"
+    },
+    "texto": {
+     "pt": "Desceu com Victor Vescovo ao ponto mais fundo do mar. Levaram umas quatro horas até lá.",
+     "en": "She went down with Victor Vescovo to the deepest point of the sea. It took them about four hours.",
+     "es": "Bajó con Victor Vescovo al punto más profundo del mar. Tardaron unas cuatro horas.",
+     "fr": "Elle descendit avec Victor Vescovo au point le plus profond de la mer. Il leur fallut environ quatre heures."
+    }
+   }
+  ],
+  "william-lambton": [
+   {
+    "lon": 80.27,
+    "lat": 13.0,
+    "nome": {
+     "pt": "Madras, hoje Chennai",
+     "en": "Madras, now Chennai",
+     "es": "Madras, hoy Chennai",
+     "fr": "Madras, aujourd’hui Chennai"
+    },
+    "data": {
+     "pt": "10 de abril de 1802",
+     "en": "10 April 1802",
+     "es": "10 de abril de 1802",
+     "fr": "10 avril 1802"
+    },
+    "texto": {
+     "pt": "Começou aqui a primeira linha, com uma corrente de aço esticada no chão, à sombra de barracas.",
+     "en": "The first line began here, with a steel chain stretched on the ground in the shade of tents.",
+     "es": "Aquí empezó la primera línea, con una cadena de acero tendida en el suelo, a la sombra de tiendas.",
+     "fr": "La première ligne commença ici, avec une chaîne d’acier tendue au sol, à l’ombre de tentes."
+    }
+   },
+   {
+    "lon": 77.59,
+    "lat": 12.97,
+    "nome": {
+     "pt": "Bangalore",
+     "en": "Bangalore",
+     "es": "Bangalore",
+     "fr": "Bangalore"
+    },
+    "data": {
+     "pt": "1800 e 1804",
+     "en": "1800 and 1804",
+     "es": "1800 y 1804",
+     "fr": "1800 et 1804"
+    },
+    "texto": {
+     "pt": "A primeira tentativa de Lambton falhou por causa do calor. Depois John Warren mediu aqui outra linha, para conferir.",
+     "en": "Lambton’s first attempt failed because of the heat. Later John Warren measured another line here as a check.",
+     "es": "El primer intento de Lambton falló por el calor. Después John Warren midió aquí otra línea, para comprobar.",
+     "fr": "La première tentative de Lambton échoua à cause de la chaleur. Plus tard, John Warren y mesura une autre ligne, pour vérifier."
+    }
+   },
+   {
+    "lon": 79.13,
+    "lat": 10.78,
+    "nome": {
+     "pt": "Thanjavur",
+     "en": "Thanjavur",
+     "es": "Thanjavur",
+     "fr": "Thanjavur"
+    },
+    "data": {
+     "pt": "1807 ou 1808",
+     "en": "1807 or 1808",
+     "es": "1807 o 1808",
+     "fr": "1807 ou 1808"
+    },
+    "texto": {
+     "pt": "O teodolito caiu ao subir a torre do templo Brihadeeswara. O conserto levou quase seis semanas.",
+     "en": "The theodolite fell while being hoisted up the tower of the Brihadeeswara temple. The repair took almost six weeks.",
+     "es": "El teodolito cayó al subir por la torre del templo Brihadeeswara. La reparación llevó casi seis semanas.",
+     "fr": "Le théodolite tomba pendant qu’on le hissait sur la tour du temple de Brihadesvara. La réparation prit près de six semaines."
+    }
+   },
+   {
+    "lon": 77.55,
+    "lat": 8.08,
+    "nome": {
+     "pt": "Cabo Comorim",
+     "en": "Cape Comorin",
+     "es": "Cabo Comorín",
+     "fr": "Cap Comorin"
+    },
+    "data": {
+     "pt": "Depois da travessia",
+     "en": "After the crossing",
+     "es": "Tras la travesía",
+     "fr": "Après la traversée"
+    },
+    "texto": {
+     "pt": "Da ponta sul da Índia, a linha de triângulos seguiu para o norte.",
+     "en": "From the southern tip of India, the line of triangles ran north.",
+     "es": "Desde la punta sur de la India, la línea de triángulos siguió hacia el norte.",
+     "fr": "De la pointe sud de l’Inde, la ligne de triangles remonta vers le nord."
+    }
+   },
+   {
+    "lon": 78.84,
+    "lat": 20.55,
+    "nome": {
+     "pt": "Hinganghat",
+     "en": "Hinganghat",
+     "es": "Hinganghat",
+     "fr": "Hinganghat"
+    },
+    "data": {
+     "pt": "Janeiro de 1823",
+     "en": "January 1823",
+     "es": "Enero de 1823",
+     "fr": "Janvier 1823"
+    },
+    "texto": {
+     "pt": "Lambton morreu aqui, ainda no trabalho.",
+     "en": "Lambton died here, still at work.",
+     "es": "Lambton murió aquí, todavía en el trabajo.",
+     "fr": "Lambton mourut ici, encore au travail."
+    }
+   }
+  ],
+  "ang-rita-sherpa": [
+   {
+    "lon": 83.49,
+    "lat": 28.7,
+    "nome": {
+     "pt": "Dhaulagiri",
+     "en": "Dhaulagiri",
+     "es": "Dhaulagiri",
+     "fr": "Dhaulagiri"
+    },
+    "data": {
+     "pt": "1979",
+     "en": "1979",
+     "es": "1979",
+     "fr": "1979"
+    },
+    "texto": {
+     "pt": "O seu primeiro cume acima dos 8 mil metros.",
+     "en": "His first summit above 8,000 metres.",
+     "es": "Su primera cumbre por encima de los 8000 metros.",
+     "fr": "Son premier sommet au-dessus de 8 000 mètres."
+    }
+   },
+   {
+    "lon": 86.925,
+    "lat": 27.99,
+    "nome": {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    "data": {
+     "pt": "1983–1996",
+     "en": "1983–1996",
+     "es": "1983–1996",
+     "fr": "1983–1996"
+    },
+    "texto": {
+     "pt": "Dez cumes. Em 22 de dezembro de 1987 subiu no inverno sem oxigênio engarrafado; até hoje ninguém repetiu.",
+     "en": "Ten summits. On 22 December 1987 he climbed it in winter without bottled oxygen; no one has repeated it.",
+     "es": "Diez cumbres. El 22 de diciembre de 1987 subió en invierno sin oxígeno embotellado; nadie lo ha repetido.",
+     "fr": "Dix sommets. Le 22 décembre 1987, il monta en hiver sans oxygène en bouteille ; personne ne l’a refait."
+    }
+   },
+   {
+    "lon": 88.15,
+    "lat": 27.7,
+    "nome": {
+     "pt": "Kangchenjunga",
+     "en": "Kangchenjunga",
+     "es": "Kangchenjunga",
+     "fr": "Kangchenjunga"
+    },
+    "data": {
+     "pt": "1985",
+     "en": "1985",
+     "es": "1985",
+     "fr": "1985"
+    },
+    "texto": {
+     "pt": "Chegou ao topo.",
+     "en": "He reached the summit.",
+     "es": "Llegó a la cumbre.",
+     "fr": "Il atteignit le sommet."
+    }
+   },
+   {
+    "lon": 86.66,
+    "lat": 28.09,
+    "nome": {
+     "pt": "Cho Oyu",
+     "en": "Cho Oyu",
+     "es": "Cho Oyu",
+     "fr": "Cho Oyu"
+    },
+    "data": {
+     "pt": "Quatro vezes",
+     "en": "Four times",
+     "es": "Cuatro veces",
+     "fr": "Quatre fois"
+    },
+    "texto": {
+     "pt": "Chegou quatro vezes ao cume.",
+     "en": "He reached the summit four times.",
+     "es": "Llegó cuatro veces a la cumbre.",
+     "fr": "Il atteignit quatre fois le sommet."
+    }
+   },
+   {
+    "lon": 85.32,
+    "lat": 27.71,
+    "nome": {
+     "pt": "Katmandu",
+     "en": "Kathmandu",
+     "es": "Katmandú",
+     "fr": "Katmandou"
+    },
+    "data": {
+     "pt": "Até 2020",
+     "en": "Until 2020",
+     "es": "Hasta 2020",
+     "fr": "Jusqu’en 2020"
+    },
+    "texto": {
+     "pt": "Abriu com outros sherpas uma empresa de montanha. Morreu aqui.",
+     "en": "With other Sherpas he opened a mountain company. He died here.",
+     "es": "Abrió con otros sherpas una empresa de montaña. Murió aquí.",
+     "fr": "Il ouvrit avec d’autres sherpas une agence de montagne. Il mourut ici."
+    }
+   }
+  ],
+  "yeda-pessoa-de-castro": [
+   {
+    "lon": -38.71,
+    "lat": -12.55,
+    "nome": {
+     "pt": "Santo Amaro",
+     "en": "Santo Amaro",
+     "es": "Santo Amaro",
+     "fr": "Santo Amaro"
+    },
+    "data": {
+     "pt": "Mestrado",
+     "en": "Master’s degree",
+     "es": "Maestría",
+     "fr": "Master"
+    },
+    "texto": {
+     "pt": "Uma casa de candomblé daqui, no Recôncavo, foi o assunto do seu mestrado.",
+     "en": "A Candomblé house here, in the Recôncavo, was the subject of her master’s degree.",
+     "es": "Una casa de candomblé de aquí, en el Recôncavo, fue el tema de su maestría.",
+     "fr": "Une maison de candomblé d’ici, dans le Recôncavo, fut le sujet de son master."
+    }
+   },
+   {
+    "lon": 4.52,
+    "lat": 7.48,
+    "nome": {
+     "pt": "Ifé",
+     "en": "Ife",
+     "es": "Ifé",
+     "fr": "Ifé"
+    },
+    "data": {
+     "pt": "1972",
+     "en": "1972",
+     "es": "1972",
+     "fr": "1972"
+    },
+    "texto": {
+     "pt": "Foi para a universidade daqui, na terra do iorubá.",
+     "en": "She came to the university here, in the land of Yoruba.",
+     "es": "Fue a la universidad de aquí, en la tierra del yoruba.",
+     "fr": "Elle vint à l’université d’ici, au pays du yoruba."
+    }
+   },
+   {
+    "lon": 27.48,
+    "lat": -11.66,
+    "nome": {
+     "pt": "Lubumbashi",
+     "en": "Lubumbashi",
+     "es": "Lubumbashi",
+     "fr": "Lubumbashi"
+    },
+    "data": {
+     "pt": "1974–1976",
+     "en": "1974–1976",
+     "es": "1974–1976",
+     "fr": "1974–1976"
+    },
+    "texto": {
+     "pt": "Fez aqui o doutorado e estudou de perto as línguas bantas.",
+     "en": "She took her doctorate here and studied the Bantu languages up close.",
+     "es": "Hizo aquí el doctorado y estudió de cerca las lenguas bantúes.",
+     "fr": "Elle y fit son doctorat et étudia de près les langues bantoues."
+    }
+   },
+   {
+    "lon": 13.23,
+    "lat": -8.83,
+    "nome": {
+     "pt": "Luanda",
+     "en": "Luanda",
+     "es": "Luanda",
+     "fr": "Luanda"
+    },
+    "data": {
+     "pt": "2012",
+     "en": "2012",
+     "es": "2012",
+     "fr": "2012"
+    },
+    "texto": {
+     "pt": "Voltou à África, com mais de 70 anos, para um pós-doutorado.",
+     "en": "She returned to Africa, past the age of 70, for postdoctoral work.",
+     "es": "Volvió a África, con más de 70 años, para un posdoctorado.",
+     "fr": "Elle revint en Afrique, à plus de 70 ans, pour un postdoctorat."
+    }
+   }
+  ],
+  "kamoya-kimeu": [
+   {
+    "lon": 35.35,
+    "lat": -2.99,
+    "nome": {
+     "pt": "Olduvai",
+     "en": "Olduvai",
+     "es": "Olduvai",
+     "fr": "Olduvai"
+    },
+    "data": {
+     "pt": "1960",
+     "en": "1960",
+     "es": "1960",
+     "fr": "1960"
+    },
+    "texto": {
+     "pt": "Achou que o trabalho era abrir covas. Mary Leakey lhe ensinou a escavar.",
+     "en": "He thought the job was digging graves. Mary Leakey taught him how to excavate.",
+     "es": "Creyó que el trabajo era abrir tumbas. Mary Leakey le enseñó a excavar.",
+     "fr": "Il crut qu’il s’agissait de creuser des tombes. Mary Leakey lui apprit à fouiller."
+    }
+   },
+   {
+    "lon": 35.95,
+    "lat": -2.35,
+    "nome": {
+     "pt": "Lago Natron",
+     "en": "Lake Natron",
+     "es": "Lago Natron",
+     "fr": "Lac Natron"
+    },
+    "data": {
+     "pt": "1964",
+     "en": "1964",
+     "es": "1964",
+     "fr": "1964"
+    },
+    "texto": {
+     "pt": "O primeiro grande achado: uma mandíbula inteira de Paranthropus boisei.",
+     "en": "His first great find: a complete jaw of Paranthropus boisei.",
+     "es": "El primer gran hallazgo: una mandíbula entera de Paranthropus boisei.",
+     "fr": "Sa première grande trouvaille : une mâchoire entière de Paranthropus boisei."
+    }
+   },
+   {
+    "lon": 36.0,
+    "lat": 5.4,
+    "nome": {
+     "pt": "Omo Kibish",
+     "en": "Omo Kibish",
+     "es": "Omo Kibish",
+     "fr": "Omo Kibish"
+    },
+    "data": {
+     "pt": "1967 ou 1968",
+     "en": "1967 or 1968",
+     "es": "1967 o 1968",
+     "fr": "1967 ou 1968"
+    },
+    "texto": {
+     "pt": "Achou restos de Homo sapiens, hoje entre os mais antigos da nossa espécie.",
+     "en": "He found remains of Homo sapiens, now among the oldest of our species.",
+     "es": "Halló restos de Homo sapiens, hoy entre los más antiguos de nuestra especie.",
+     "fr": "Il trouva des restes d’Homo sapiens, aujourd’hui parmi les plus anciens de notre espèce."
+    }
+   },
+   {
+    "lon": 36.3,
+    "lat": 3.95,
+    "nome": {
+     "pt": "Koobi Fora",
+     "en": "Koobi Fora",
+     "es": "Koobi Fora",
+     "fr": "Koobi Fora"
+    },
+    "data": {
+     "pt": "1973",
+     "en": "1973",
+     "es": "1973",
+     "fr": "1973"
+    },
+    "texto": {
+     "pt": "Achou o crânio KNM-ER 1813, de quase 2 milhões de anos.",
+     "en": "He found skull KNM-ER 1813, almost 2 million years old.",
+     "es": "Halló el cráneo KNM-ER 1813, de casi 2 millones de años.",
+     "fr": "Il trouva le crâne KNM-ER 1813, vieux de près de 2 millions d’années."
+    }
+   },
+   {
+    "lon": 35.9,
+    "lat": 4.15,
+    "nome": {
+     "pt": "Nariokotome",
+     "en": "Nariokotome",
+     "es": "Nariokotome",
+     "fr": "Nariokotome"
+    },
+    "data": {
+     "pt": "Agosto de 1984",
+     "en": "August 1984",
+     "es": "Agosto de 1984",
+     "fr": "Août 1984"
+    },
+    "texto": {
+     "pt": "Viu na encosta o primeiro pedaço do menino de Turkana, um esqueleto quase completo de Homo erectus.",
+     "en": "On the slope he saw the first piece of the Turkana Boy, an almost complete skeleton of Homo erectus.",
+     "es": "Vio en la ladera el primer trozo del niño de Turkana, un esqueleto casi completo de Homo erectus.",
+     "fr": "Il vit sur la pente le premier morceau du garçon du Turkana, un squelette presque complet d’Homo erectus."
+    }
+   },
+   {
+    "lon": 36.07,
+    "lat": 2.4,
+    "nome": {
+     "pt": "Kanapoi",
+     "en": "Kanapoi",
+     "es": "Kanapoi",
+     "fr": "Kanapoi"
+    },
+    "data": {
+     "pt": "1994",
+     "en": "1994",
+     "es": "1994",
+     "fr": "1994"
+    },
+    "texto": {
+     "pt": "Encontrou dois pedaços de uma tíbia. O osso ajudou a mostrar que já se andava de pé há 4 milhões de anos.",
+     "en": "He found two pieces of a shin bone. It helped to show that walking upright goes back at least 4 million years.",
+     "es": "Encontró dos trozos de una tibia. El hueso ayudó a mostrar que ya se caminaba erguido hace 4 millones de años.",
+     "fr": "Il trouva deux morceaux d’un tibia. L’os aida à montrer qu’on marchait déjà debout il y a 4 millions d’années."
+    }
+   }
+  ],
+  "mary-leakey": [
+   {
+    "lon": 36.45,
+    "lat": -1.58,
+    "nome": {
+     "pt": "Olorgesailie",
+     "en": "Olorgesailie",
+     "es": "Olorgesailie",
+     "fr": "Olorgesailie"
+    },
+    "data": {
+     "pt": "1942",
+     "en": "1942",
+     "es": "1942",
+     "fr": "1942"
+    },
+    "texto": {
+     "pt": "Achou com Louis Leakey machados de pedra.",
+     "en": "With Louis Leakey she found stone hand axes.",
+     "es": "Halló con Louis Leakey hachas de piedra.",
+     "fr": "Elle trouva avec Louis Leakey des haches de pierre."
+    }
+   },
+   {
+    "lon": 34.15,
+    "lat": -0.4,
+    "nome": {
+     "pt": "Ilha Rusinga",
+     "en": "Rusinga Island",
+     "es": "Isla Rusinga",
+     "fr": "Île de Rusinga"
+    },
+    "data": {
+     "pt": "2 de outubro de 1948",
+     "en": "2 October 1948",
+     "es": "2 de octubre de 1948",
+     "fr": "2 octobre 1948"
+    },
+    "texto": {
+     "pt": "Encontrou o crânio de Proconsul, partido em uns trinta fragmentos, e o montou.",
+     "en": "She found the skull of Proconsul, broken into some thirty fragments, and put it together.",
+     "es": "Encontró el cráneo de Proconsul, partido en unos treinta fragmentos, y lo armó.",
+     "fr": "Elle trouva le crâne de Proconsul, brisé en une trentaine de fragments, et l’assembla."
+    }
+   },
+   {
+    "lon": 35.8,
+    "lat": -4.9,
+    "nome": {
+     "pt": "Kondoa",
+     "en": "Kondoa",
+     "es": "Kondoa",
+     "fr": "Kondoa"
+    },
+    "data": {
+     "pt": "1951",
+     "en": "1951",
+     "es": "1951",
+     "fr": "1951"
+    },
+    "texto": {
+     "pt": "Copiou durante três meses as pinturas dos abrigos de rocha.",
+     "en": "For three months she copied the paintings in the rock shelters.",
+     "es": "Copió durante tres meses las pinturas de los abrigos de roca.",
+     "fr": "Pendant trois mois, elle copia les peintures des abris rocheux."
+    }
+   },
+   {
+    "lon": 35.35,
+    "lat": -2.99,
+    "nome": {
+     "pt": "Olduvai",
+     "en": "Olduvai",
+     "es": "Olduvai",
+     "fr": "Olduvai"
+    },
+    "data": {
+     "pt": "A partir de 1935",
+     "en": "From 1935",
+     "es": "Desde 1935",
+     "fr": "À partir de 1935"
+    },
+    "texto": {
+     "pt": "Em julho de 1959 achou o crânio de um hominídeo de cerca de 1,8 milhão de anos. De 1968 em diante, morou aqui.",
+     "en": "In July 1959 she found the skull of a hominid about 1.8 million years old. From 1968 she lived here.",
+     "es": "En julio de 1959 halló el cráneo de un homínido de cerca de 1,8 millones de años. Desde 1968 vivió aquí.",
+     "fr": "En juillet 1959, elle trouva le crâne d’un hominidé vieux d’environ 1,8 million d’années. À partir de 1968, elle vécut ici."
+    }
+   },
+   {
+    "lon": 35.2,
+    "lat": -3.22,
+    "nome": {
+     "pt": "Laetoli",
+     "en": "Laetoli",
+     "es": "Laetoli",
+     "fr": "Laetoli"
+    },
+    "data": {
+     "pt": "1975–1979",
+     "en": "1975–1979",
+     "es": "1975–1979",
+     "fr": "1975–1979"
+    },
+    "texto": {
+     "pt": "Dirigiu o estudo das pegadas em cinza de vulcão, com cerca de 3,6 milhões de anos.",
+     "en": "She directed the study of the footprints in volcanic ash, about 3.6 million years old.",
+     "es": "Dirigió el estudio de las huellas en ceniza de volcán, de unos 3,6 millones de años.",
+     "fr": "Elle dirigea l’étude des empreintes dans la cendre volcanique, vieilles d’environ 3,6 millions d’années."
+    }
+   },
+   {
+    "lon": 36.8,
+    "lat": -1.3,
+    "nome": {
+     "pt": "Nairóbi",
+     "en": "Nairobi",
+     "es": "Nairobi",
+     "fr": "Nairobi"
+    },
+    "data": {
+     "pt": "Até 1996",
+     "en": "Until 1996",
+     "es": "Hasta 1996",
+     "fr": "Jusqu’en 1996"
+    },
+    "texto": {
+     "pt": "Voltou a morar aqui nos anos 1980 e aqui morreu.",
+     "en": "She came back to live here in the 1980s, and died here.",
+     "es": "Volvió a vivir aquí en los años 1980 y aquí murió.",
+     "fr": "Elle revint vivre ici dans les années 1980 et y mourut."
+    }
+   }
+  ],
+  "sydney-parkinson": [
+   {
+    "lon": -149.5,
+    "lat": -17.5,
+    "nome": {
+     "pt": "Taiti",
+     "en": "Tahiti",
+     "es": "Tahití",
+     "fr": "Tahiti"
+    },
+    "data": {
+     "pt": "1769",
+     "en": "1769",
+     "es": "1769",
+     "fr": "1769"
+    },
+    "texto": {
+     "pt": "Alexander Buchan morreu aqui, e Parkinson ficou com o trabalho dos dois. As moscas comiam a tinta do papel.",
+     "en": "Alexander Buchan died here, and Parkinson took on the work of both. The flies ate the paint off the paper.",
+     "es": "Alexander Buchan murió aquí, y Parkinson se quedó con el trabajo de los dos. Las moscas se comían la pintura del papel.",
+     "fr": "Alexander Buchan mourut ici, et Parkinson reprit le travail des deux. Les mouches mangeaient la peinture sur le papier."
+    }
+   },
+   {
+    "lon": 175.77,
+    "lat": -36.82,
+    "nome": {
+     "pt": "Mercury Bay",
+     "en": "Mercury Bay",
+     "es": "Mercury Bay",
+     "fr": "Mercury Bay"
+    },
+    "data": {
+     "pt": "1769",
+     "en": "1769",
+     "es": "1769",
+     "fr": "1769"
+    },
+    "texto": {
+     "pt": "Desenhou a aldeia maori sobre um arco de pedra. O arco desabou; o desenho ficou.",
+     "en": "He drew the Māori village on top of a rock arch. The arch has collapsed; the drawing remains.",
+     "es": "Dibujó la aldea maorí sobre un arco de piedra. El arco se derrumbó; el dibujo quedó.",
+     "fr": "Il dessina le village maori au sommet d’une arche de pierre. L’arche s’est effondrée ; le dessin est resté."
+    }
+   },
+   {
+    "lon": 145.25,
+    "lat": -15.46,
+    "nome": {
+     "pt": "Costa leste da Austrália",
+     "en": "East coast of Australia",
+     "es": "Costa este de Australia",
+     "fr": "Côte est de l’Australie"
+    },
+    "data": {
+     "pt": "1770",
+     "en": "1770",
+     "es": "1770",
+     "fr": "1770"
+    },
+    "texto": {
+     "pt": "Desenhou plantas, gente e paisagens e anotou palavras. Ponto aproximado.",
+     "en": "He drew plants, people and landscapes and wrote down words. Approximate point.",
+     "es": "Dibujó plantas, gente y paisajes y anotó palabras. Punto aproximado.",
+     "fr": "Il dessina plantes, gens et paysages et nota des mots. Point approximatif."
+    }
+   },
+   {
+    "lon": 106.83,
+    "lat": -6.13,
+    "nome": {
+     "pt": "Batávia, hoje Jacarta",
+     "en": "Batavia, now Jakarta",
+     "es": "Batavia, hoy Yakarta",
+     "fr": "Batavia, aujourd’hui Jakarta"
+    },
+    "data": {
+     "pt": "Fim de 1770",
+     "en": "Late 1770",
+     "es": "Fines de 1770",
+     "fr": "Fin 1770"
+    },
+    "texto": {
+     "pt": "O navio parou para consertos, e a tripulação adoeceu.",
+     "en": "The ship stopped for repairs, and the crew fell sick.",
+     "es": "El barco paró para repararse, y la tripulación enfermó.",
+     "fr": "Le navire s’arrêta pour des réparations, et l’équipage tomba malade."
+    }
+   },
+   {
+    "lon": 98.0,
+    "lat": -10.5,
+    "nome": {
+     "pt": "No oceano Índico",
+     "en": "In the Indian Ocean",
+     "es": "En el océano Índico",
+     "fr": "Dans l’océan Indien"
+    },
+    "data": {
+     "pt": "26 de janeiro de 1771",
+     "en": "26 January 1771",
+     "es": "26 de enero de 1771",
+     "fr": "26 janvier 1771"
+    },
+    "texto": {
+     "pt": "Morreu de disenteria e foi sepultado no mar. Ponto aproximado.",
+     "en": "He died of dysentery and was buried at sea. Approximate point.",
+     "es": "Murió de disentería y fue sepultado en el mar. Punto aproximado.",
+     "fr": "Il mourut de dysenterie et fut enseveli en mer. Point approximatif."
+    }
+   }
+  ],
+  "luigi-balugani": [
+   {
+    "lon": 12.5,
+    "lat": 41.9,
+    "nome": {
+     "pt": "Roma",
+     "en": "Rome",
+     "es": "Roma",
+     "fr": "Rome"
+    },
+    "data": {
+     "pt": "Depois de 1759",
+     "en": "After 1759",
+     "es": "Después de 1759",
+     "fr": "Après 1759"
+    },
+    "texto": {
+     "pt": "Trabalhou aqui antes de aceitar o convite de Bruce.",
+     "en": "He worked here before accepting Bruce’s offer.",
+     "es": "Trabajó aquí antes de aceptar la invitación de Bruce.",
+     "fr": "Il travailla ici avant d’accepter l’offre de Bruce."
+    }
+   },
+   {
+    "lon": 3.06,
+    "lat": 36.75,
+    "nome": {
+     "pt": "Argel",
+     "en": "Algiers",
+     "es": "Argel",
+     "fr": "Alger"
+    },
+    "data": {
+     "pt": "Julho de 1765",
+     "en": "July 1765",
+     "es": "Julio de 1765",
+     "fr": "Juillet 1765"
+    },
+    "texto": {
+     "pt": "Juntou-se a James Bruce. Passaram anos desenhando ruínas antigas no norte da África.",
+     "en": "He joined James Bruce. They spent years drawing ancient ruins in North Africa.",
+     "es": "Se unió a James Bruce. Pasaron años dibujando ruinas antiguas en el norte de África.",
+     "fr": "Il rejoignit James Bruce. Ils passèrent des années à dessiner des ruines antiques en Afrique du Nord."
+    }
+   },
+   {
+    "lon": 37.46,
+    "lat": 12.6,
+    "nome": {
+     "pt": "Gondar",
+     "en": "Gondar",
+     "es": "Gondar",
+     "fr": "Gondar"
+    },
+    "data": {
+     "pt": "1770–1771",
+     "en": "1770–1771",
+     "es": "1770–1771",
+     "fr": "1770–1771"
+    },
+    "texto": {
+     "pt": "Desenhou bichos e plantas e anotou o tempo de cada dia. Morreu aqui, depois da ida à nascente.",
+     "en": "He drew animals and plants and noted the weather each day. He died here, after the journey to the source.",
+     "es": "Dibujó animales y plantas y anotó el tiempo de cada día. Murió aquí, después del viaje a la fuente.",
+     "fr": "Il dessina animaux et plantes et nota le temps de chaque jour. Il mourut ici, après le voyage à la source."
+    }
+   },
+   {
+    "lon": 36.85,
+    "lat": 10.97,
+    "nome": {
+     "pt": "Gish, nascente do Nilo Azul",
+     "en": "Gish, source of the Blue Nile",
+     "es": "Gish, fuente del Nilo Azul",
+     "fr": "Gish, source du Nil Bleu"
+    },
+    "data": {
+     "pt": "Novembro de 1770",
+     "en": "November 1770",
+     "es": "Noviembre de 1770",
+     "fr": "Novembre 1770"
+    },
+    "texto": {
+     "pt": "Esteve aqui com Bruce, que no livro escreveu que ele já tinha morrido. Ponto aproximado.",
+     "en": "He was here with Bruce, who wrote in his book that he had already died. Approximate point.",
+     "es": "Estuvo aquí con Bruce, que en el libro escribió que ya había muerto. Punto aproximado.",
+     "fr": "Il était ici avec Bruce, qui écrivit dans son livre qu’il était déjà mort. Point approximatif."
+    }
+   }
+  ],
+  "shaikh-zain-ud-din": [
+   {
+    "lon": 88.36,
+    "lat": 22.57,
+    "nome": {
+     "pt": "Calcutá, hoje Kolkata",
+     "en": "Calcutta, now Kolkata",
+     "es": "Calcuta, hoy Kolkata",
+     "fr": "Calcutta, aujourd’hui Kolkata"
+    },
+    "data": {
+     "pt": "1777–1782",
+     "en": "1777–1782",
+     "es": "1777–1782",
+     "fr": "1777–1782"
+    },
+    "texto": {
+     "pt": "Pintou aves e outros animais para Mary Impey, com Bhawani Das e Ram Das. O conjunto tinha 326 pinturas.",
+     "en": "He painted birds and other animals for Mary Impey, with Bhawani Das and Ram Das. The set numbered 326 paintings.",
+     "es": "Pintó aves y otros animales para Mary Impey, con Bhawani Das y Ram Das. El conjunto tenía 326 pinturas.",
+     "fr": "Il peignit des oiseaux et d’autres animaux pour Mary Impey, avec Bhawani Das et Ram Das. L’ensemble comptait 326 peintures."
+    }
+   }
+  ],
+  "govindoo": [
+   {
+    "lon": 80.27,
+    "lat": 13.08,
+    "nome": {
+     "pt": "Madras, hoje Chennai",
+     "en": "Madras, now Chennai",
+     "es": "Madras, hoy Chennai",
+     "fr": "Madras, aujourd’hui Chennai"
+    },
+    "data": {
+     "pt": "Anos 1840 e 1850",
+     "en": "1840s and 1850s",
+     "es": "Años 1840 y 1850",
+     "fr": "Années 1840 et 1850"
+    },
+    "texto": {
+     "pt": "Os seus desenhos foram impressos aqui, nos livros de Robert Wight. Depois ele trabalhou para Hugh Cleghorn e recebeu menção honrosa numa exposição da cidade.",
+     "en": "His drawings were printed here, in Robert Wight’s books. Later he worked for Hugh Cleghorn and received an honourable mention at an exhibition in the city.",
+     "es": "Sus dibujos se imprimieron aquí, en los libros de Robert Wight. Después trabajó para Hugh Cleghorn y recibió una mención honrosa en una exposición de la ciudad.",
+     "fr": "Ses dessins furent imprimés ici, dans les livres de Robert Wight. Il travailla ensuite pour Hugh Cleghorn et reçut une mention honorable à une exposition."
+    }
+   }
+  ],
+  "kawahara-keiga": [
+   {
+    "lon": 129.87,
+    "lat": 32.75,
+    "nome": {
+     "pt": "Nagasaki e Dejima",
+     "en": "Nagasaki and Dejima",
+     "es": "Nagasaki y Dejima",
+     "fr": "Nagasaki et Dejima"
+    },
+    "data": {
+     "pt": "1786 a 1842",
+     "en": "1786 to 1842",
+     "es": "1786 a 1842",
+     "fr": "1786 à 1842"
+    },
+    "texto": {
+     "pt": "Nasceu aqui e pintava na ilhota dos holandeses. Fez mais de mil trabalhos para Siebold. Em 1842, foi expulso da cidade.",
+     "en": "He was born here and painted on the islet of the Dutch. He made more than a thousand works for Siebold. In 1842 he was banished from the city.",
+     "es": "Nació aquí y pintaba en el islote de los holandeses. Hizo más de mil trabajos para Siebold. En 1842 fue expulsado de la ciudad.",
+     "fr": "Il naquit ici et peignait sur l’îlot des Hollandais. Il fit plus de mille travaux pour Siebold. En 1842, il fut banni de la ville."
+    }
+   },
+   {
+    "lon": 138.73,
+    "lat": 35.36,
+    "nome": {
+     "pt": "Monte Fuji",
+     "en": "Mount Fuji",
+     "es": "Monte Fuji",
+     "fr": "Mont Fuji"
+    },
+    "data": {
+     "pt": "1826",
+     "en": "1826",
+     "es": "1826",
+     "fr": "1826"
+    },
+    "texto": {
+     "pt": "Desenhou a montanha na viagem a Edo, feita quase toda a pé.",
+     "en": "He drew the mountain on the journey to Edo, made almost entirely on foot.",
+     "es": "Dibujó la montaña en el viaje a Edo, hecho casi todo a pie.",
+     "fr": "Il dessina la montagne pendant le voyage à Edo, fait presque entièrement à pied."
+    }
+   },
+   {
+    "lon": 139.77,
+    "lat": 35.68,
+    "nome": {
+     "pt": "Edo, hoje Tóquio",
+     "en": "Edo, now Tokyo",
+     "es": "Edo, hoy Tokio",
+     "fr": "Edo, aujourd’hui Tokyo"
+    },
+    "data": {
+     "pt": "1826",
+     "en": "1826",
+     "es": "1826",
+     "fr": "1826"
+    },
+    "texto": {
+     "pt": "Acompanhou Siebold e os holandeses na visita ao xogum. O grupo andou uns 2.400 quilômetros.",
+     "en": "He went with Siebold and the Dutch on their visit to the shogun. The party covered some 2,400 kilometres.",
+     "es": "Acompañó a Siebold y a los holandeses en la visita al shogun. El grupo recorrió unos 2400 kilómetros.",
+     "fr": "Il accompagna Siebold et les Hollandais dans leur visite au shogun. Le groupe parcourut quelque 2 400 kilomètres."
+    }
+   }
+  ],
+  "john-sakeouse": [
+   {
+    "lon": -3.17,
+    "lat": 55.98,
+    "nome": {
+     "pt": "Leith",
+     "en": "Leith",
+     "es": "Leith",
+     "fr": "Leith"
+    },
+    "data": {
+     "pt": "1816–1819",
+     "en": "1816–1819",
+     "es": "1816–1819",
+     "fr": "1816–1819"
+    },
+    "texto": {
+     "pt": "Multidões iam vê-lo remar no caiaque. O pintor Alexander Nasmyth lhe deu aulas de desenho.",
+     "en": "Crowds came to watch him paddle his kayak. The painter Alexander Nasmyth gave him drawing lessons.",
+     "es": "Multitudes iban a verlo remar en su kayak. El pintor Alexander Nasmyth le dio clases de dibujo.",
+     "fr": "Des foules venaient le voir pagayer dans son kayak. Le peintre Alexander Nasmyth lui donna des leçons de dessin."
+    }
+   },
+   {
+    "lon": -66.9,
+    "lat": 75.95,
+    "nome": {
+     "pt": "Perto do cabo York",
+     "en": "Near Cape York",
+     "es": "Cerca del cabo York",
+     "fr": "Près du cap York"
+    },
+    "data": {
+     "pt": "10 de agosto de 1818",
+     "en": "10 August 1818",
+     "es": "10 de agosto de 1818",
+     "fr": "10 août 1818"
+    },
+    "texto": {
+     "pt": "Foi sozinho e desarmado falar com os inughuit. Depois desenhou a cena.",
+     "en": "He went alone and unarmed to speak with the Inughuit. Then he drew the scene.",
+     "es": "Fue solo y desarmado a hablar con los inughuit. Después dibujó la escena.",
+     "fr": "Il alla seul et sans arme parler aux Inughuit. Puis il dessina la scène."
+    }
+   }
+  ],
+  "jose-joaquim-freire": [
+   {
+    "lon": -9.2,
+    "lat": 38.71,
+    "nome": {
+     "pt": "Ajuda, Lisboa",
+     "en": "Ajuda, Lisbon",
+     "es": "Ajuda, Lisboa",
+     "fr": "Ajuda, Lisbonne"
+    },
+    "data": {
+     "pt": "1780–1783",
+     "en": "1780–1783",
+     "es": "1780–1783",
+     "fr": "1780–1783"
+    },
+    "texto": {
+     "pt": "Foi contratado na Casa do Desenho do jardim botânico e aprendeu ali história natural.",
+     "en": "He was hired at the Drawing House of the botanical garden and learned natural history there.",
+     "es": "Lo contrataron en la Casa del Dibujo del jardín botánico y allí aprendió historia natural.",
+     "fr": "Il fut engagé à la Maison du dessin du jardin botanique et y apprit l’histoire naturelle."
+    }
+   },
+   {
+    "lon": -48.5,
+    "lat": -1.46,
+    "nome": {
+     "pt": "Belém",
+     "en": "Belém",
+     "es": "Belém",
+     "fr": "Belém"
+    },
+    "data": {
+     "pt": "1783 e 1792",
+     "en": "1783 and 1792",
+     "es": "1783 y 1792",
+     "fr": "1783 et 1792"
+    },
+    "texto": {
+     "pt": "A chegada, depois de 51 dias de mar, e o fim da viagem, nove anos depois.",
+     "en": "The arrival, after 51 days at sea, and the end of the journey, nine years later.",
+     "es": "La llegada, tras 51 días de mar, y el final del viaje, nueve años después.",
+     "fr": "L’arrivée, après 51 jours de mer, et la fin du voyage, neuf ans plus tard."
+    }
+   },
+   {
+    "lon": -49.5,
+    "lat": -2.24,
+    "nome": {
+     "pt": "Cametá",
+     "en": "Cametá",
+     "es": "Cametá",
+     "fr": "Cametá"
+    },
+    "data": {
+     "pt": "Janeiro de 1784",
+     "en": "January 1784",
+     "es": "Enero de 1784",
+     "fr": "Janvier 1784"
+    },
+    "texto": {
+     "pt": "Desenhou a vila vista do rio Tocantins.",
+     "en": "He drew the town as seen from the Tocantins River.",
+     "es": "Dibujó la villa vista desde el río Tocantins.",
+     "fr": "Il dessina la ville vue du fleuve Tocantins."
+    }
+   },
+   {
+    "lon": -62.92,
+    "lat": -0.97,
+    "nome": {
+     "pt": "Barcelos",
+     "en": "Barcelos",
+     "es": "Barcelos",
+     "fr": "Barcelos"
+    },
+    "data": {
+     "pt": "A partir de 1784",
+     "en": "From 1784",
+     "es": "Desde 1784",
+     "fr": "À partir de 1784"
+    },
+    "texto": {
+     "pt": "Base da expedição no rio Negro. Dali o grupo subiu até a fronteira e entrou pelo rio Branco.",
+     "en": "The expedition’s base on the Negro River. From there the party went up to the border and into the Branco River.",
+     "es": "Base de la expedición en el río Negro. De allí el grupo subió hasta la frontera y entró por el río Branco.",
+     "fr": "Base de l’expédition sur le rio Negro. De là, le groupe remonta jusqu’à la frontière et s’engagea sur le rio Branco."
+    }
+   },
+   {
+    "lon": -59.95,
+    "lat": -15.01,
+    "nome": {
+     "pt": "Mato Grosso",
+     "en": "Mato Grosso",
+     "es": "Mato Grosso",
+     "fr": "Mato Grosso"
+    },
+    "data": {
+     "pt": "1789",
+     "en": "1789",
+     "es": "1789",
+     "fr": "1789"
+    },
+    "texto": {
+     "pt": "A expedição chegou a Mato Grosso. Todos adoeceram de malária no caminho. Ponto aproximado.",
+     "en": "The expedition reached Mato Grosso. Everyone fell ill with malaria on the way. Approximate point.",
+     "es": "La expedición llegó a Mato Grosso. Todos enfermaron de malaria en el camino. Punto aproximado.",
+     "fr": "L’expédition atteignit le Mato Grosso. Tous tombèrent malades du paludisme en route. Point approximatif."
+    }
+   }
+  ],
+  "elizabeth-gould": [
+   {
+    "lon": -0.13,
+    "lat": 51.51,
+    "nome": {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    "data": {
+     "pt": "1829 a 1838",
+     "en": "1829 to 1838",
+     "es": "1829 a 1838",
+     "fr": "1829 à 1838"
+    },
+    "texto": {
+     "pt": "Aprendeu a desenhar na pedra de impressão. Fez as 50 pranchas de aves do livro da viagem do Beagle.",
+     "en": "She learned to draw on the printing stone. She made the 50 bird plates for the book of the Beagle voyage.",
+     "es": "Aprendió a dibujar en la piedra de impresión. Hizo las 50 láminas de aves del libro del viaje del Beagle.",
+     "fr": "Elle apprit à dessiner sur la pierre d’impression. Elle fit les 50 planches d’oiseaux du livre du voyage du Beagle."
+    }
+   },
+   {
+    "lon": 147.33,
+    "lat": -42.88,
+    "nome": {
+     "pt": "Hobart",
+     "en": "Hobart",
+     "es": "Hobart",
+     "fr": "Hobart"
+    },
+    "data": {
+     "pt": "A partir de setembro de 1838",
+     "en": "From September 1838",
+     "es": "Desde septiembre de 1838",
+     "fr": "À partir de septembre 1838"
+    },
+    "texto": {
+     "pt": "Desenhava aves e plantas, grávida, na casa do governador. Ficou amiga de Jane Franklin.",
+     "en": "Pregnant, she drew birds and plants at the governor’s house. She became friends with Jane Franklin.",
+     "es": "Embarazada, dibujaba aves y plantas en la casa del gobernador. Se hizo amiga de Jane Franklin.",
+     "fr": "Enceinte, elle dessinait oiseaux et plantes dans la maison du gouverneur. Elle devint l’amie de Jane Franklin."
+    }
+   },
+   {
+    "lon": 150.85,
+    "lat": -32.03,
+    "nome": {
+     "pt": "Yarrundi",
+     "en": "Yarrundi",
+     "es": "Yarrundi",
+     "fr": "Yarrundi"
+    },
+    "data": {
+     "pt": "1839–1840",
+     "en": "1839–1840",
+     "es": "1839–1840",
+     "fr": "1839–1840"
+    },
+    "texto": {
+     "pt": "Morou com os irmãos em Nova Gales do Sul e seguiu desenhando. Ponto aproximado.",
+     "en": "She stayed with her brothers in New South Wales and went on drawing. Approximate point.",
+     "es": "Vivió con sus hermanos en Nueva Gales del Sur y siguió dibujando. Punto aproximado.",
+     "fr": "Elle vécut chez ses frères en Nouvelle-Galles du Sud et continua à dessiner. Point approximatif."
+    }
+   }
+  ],
+  "adela-breton": [
+   {
+    "lon": -104.08,
+    "lat": 20.77,
+    "nome": {
+     "pt": "Etzatlán",
+     "en": "Etzatlán",
+     "es": "Etzatlán",
+     "fr": "Etzatlán"
+    },
+    "data": {
+     "pt": "Anos 1890",
+     "en": "1890s",
+     "es": "Años 1890",
+     "fr": "Années 1890"
+    },
+    "texto": {
+     "pt": "Pablo Solorio, o seu guia, soube de um túmulo antigo que tinham acabado de abrir.",
+     "en": "Pablo Solorio, her guide, heard of an ancient tomb that had just been opened.",
+     "es": "Pablo Solorio, su guía, supo de una tumba antigua que acababan de abrir.",
+     "fr": "Pablo Solorio, son guide, apprit qu’on venait d’ouvrir une tombe ancienne."
+    }
+   },
+   {
+    "lon": -98.86,
+    "lat": 19.68,
+    "nome": {
+     "pt": "Teotihuacán",
+     "en": "Teotihuacán",
+     "es": "Teotihuacán",
+     "fr": "Teotihuacán"
+    },
+    "data": {
+     "pt": "1894",
+     "en": "1894",
+     "es": "1894",
+     "fr": "1894"
+    },
+    "texto": {
+     "pt": "Copiou os murais de Teopancaxco. Os originais se perderam depois.",
+     "en": "She copied the murals of Teopancaxco. The originals were later lost.",
+     "es": "Copió los murales de Teopancaxco. Los originales se perdieron después.",
+     "fr": "Elle copia les peintures murales de Teopancaxco. Les originaux ont ensuite été perdus."
+    }
+   },
+   {
+    "lon": -88.57,
+    "lat": 20.68,
+    "nome": {
+     "pt": "Chichén Itzá",
+     "en": "Chichén Itzá",
+     "es": "Chichén Itzá",
+     "fr": "Chichén Itzá"
+    },
+    "data": {
+     "pt": "Desde 1900",
+     "en": "From 1900",
+     "es": "Desde 1900",
+     "fr": "À partir de 1900"
+    },
+    "texto": {
+     "pt": "Copiou em tamanho natural as pinturas do Templo Superior dos Jaguares.",
+     "en": "She copied, at full size, the paintings of the Upper Temple of the Jaguars.",
+     "es": "Copió a tamaño natural las pinturas del Templo Superior de los Jaguares.",
+     "fr": "Elle copia, grandeur nature, les peintures du temple supérieur des Jaguars."
+    }
+   },
+   {
+    "lon": -89.45,
+    "lat": 20.81,
+    "nome": {
+     "pt": "Acancéh",
+     "en": "Acancéh",
+     "es": "Acancéh",
+     "fr": "Acancéh"
+    },
+    "data": {
+     "pt": "1907",
+     "en": "1907",
+     "es": "1907",
+     "fr": "1907"
+    },
+    "texto": {
+     "pt": "Passou cinco semanas pintando um friso recém-descoberto, antes que o sol e a chuva o apagassem.",
+     "en": "She spent five weeks painting a newly found frieze before sun and rain could erase it.",
+     "es": "Pasó cinco semanas pintando un friso recién descubierto, antes de que el sol y la lluvia lo borraran.",
+     "fr": "Elle passa cinq semaines à peindre une frise tout juste découverte, avant que le soleil et la pluie ne l’effacent."
+    }
+   },
+   {
+    "lon": -59.6,
+    "lat": 13.1,
+    "nome": {
+     "pt": "Barbados",
+     "en": "Barbados",
+     "es": "Barbados",
+     "fr": "Barbade"
+    },
+    "data": {
+     "pt": "Junho de 1923",
+     "en": "June 1923",
+     "es": "Junio de 1923",
+     "fr": "Juin 1923"
+    },
+    "texto": {
+     "pt": "Morreu aqui, aos 73 anos.",
+     "en": "She died here, aged 73.",
+     "es": "Murió aquí, a los 73 años.",
+     "fr": "Elle mourut ici, à 73 ans."
+    }
+   }
+  ],
+  "frances-anne-hopkins": [
+   {
+    "lon": -73.68,
+    "lat": 45.43,
+    "nome": {
+     "pt": "Lachine",
+     "en": "Lachine",
+     "es": "Lachine",
+     "fr": "Lachine"
+    },
+    "data": {
+     "pt": "1858 a 1870",
+     "en": "1858 to 1870",
+     "es": "1858 a 1870",
+     "fr": "1858 à 1870"
+    },
+    "texto": {
+     "pt": "Morava ao lado do armazém de onde partiam as canoas do comércio de peles.",
+     "en": "She lived beside the warehouse from which the canoes of the fur trade set out.",
+     "es": "Vivía junto al almacén de donde partían las canoas del comercio de pieles.",
+     "fr": "Elle vivait à côté de l’entrepôt d’où partaient les canoës de la traite des fourrures."
+    }
+   },
+   {
+    "lon": -78.72,
+    "lat": 46.32,
+    "nome": {
+     "pt": "Rios Ottawa e Mattawa",
+     "en": "Ottawa and Mattawa rivers",
+     "es": "Ríos Ottawa y Mattawa",
+     "fr": "Rivières des Outaouais et Mattawa"
+    },
+    "data": {
+     "pt": "1864, 1866 e 1869",
+     "en": "1864, 1866 and 1869",
+     "es": "1864, 1866 y 1869",
+     "fr": "1864, 1866 et 1869"
+    },
+    "texto": {
+     "pt": "O caminho das canoas até os Grandes Lagos. Ponto aproximado.",
+     "en": "The canoe route to the Great Lakes. Approximate point.",
+     "es": "El camino de las canoas hasta los Grandes Lagos. Punto aproximado.",
+     "fr": "La route des canoës vers les Grands Lacs. Point approximatif."
+    }
+   },
+   {
+    "lon": -86.5,
+    "lat": 47.8,
+    "nome": {
+     "pt": "Lago Superior",
+     "en": "Lake Superior",
+     "es": "Lago Superior",
+     "fr": "Lac Supérieur"
+    },
+    "data": {
+     "pt": "Anos 1860",
+     "en": "1860s",
+     "es": "Años 1860",
+     "fr": "Années 1860"
+    },
+    "texto": {
+     "pt": "Navegou em canoas de casca de bétula. Em 1869 pintou as canoas na neblina deste lago.",
+     "en": "She travelled in birch-bark canoes. In 1869 she painted the canoes in the fog on this lake.",
+     "es": "Navegó en canoas de corteza de abedul. En 1869 pintó las canoas en la niebla de este lago.",
+     "fr": "Elle voyagea en canoë d’écorce de bouleau. En 1869, elle peignit les canoës dans la brume de ce lac."
+    }
+   }
+  ]
+ }
+}

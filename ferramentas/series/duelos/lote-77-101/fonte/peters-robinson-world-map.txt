@@ -31,9 +31,9 @@ dec: A geometria: numa folha plana dá para guardar as áreas ou as formas, nunc
 tl: 1569: Gerardus Mercator publica um mapa feito para navegar
 tl: 1855: o pastor escocês James Gall apresenta em Glasgow a projeção que Peters usaria
 tl: 1973: Peters mostra o seu mapa em Bonn
-tl: 1986: um folheto de Robinson usa o nome "Gall-Peters"
 tl: 1989: sete entidades de geografia pedem o fim de todos os mapas-múndi retangulares
 tl: 2017: escolas públicas de Boston começam a usar o mapa de Peters
+tl: 2026: a ONU recomenda mapas de áreas iguais
 # cena
 Bonn, então capital da Alemanha Ocidental, maio de 1973. Um historiador chama a imprensa para mostrar um mapa. Os jornalistas olham e estranham. A Europa encolheu e subiu para um canto. A África desce pelo meio da folha, comprida, enorme. A América do Sul parece ter sido puxada pelos dois lados, como massa de pão.
 
@@ -53,7 +53,7 @@ Em 1989, sete entidades de geografia da América do Norte deram uma resposta que
 # sob
 Robinson venceu no debate técnico e perdeu na rua. Os cartógrafos sabiam havia muito tempo que Mercator não servia para comparar países, mas quase ninguém de fora tinha ouvido. Foi preciso um historiador teimoso, com um mapa feio e uma boa frase, para o assunto chegar às escolas. Mais de 80 milhões de cópias do mapa de Peters foram distribuídas.
 
-Hoje a conversa anda por um terceiro caminho: mapas que guardam as áreas sem esticar tanto as formas, como o Equal Earth, criado em 2018. Em 2026, a Assembleia Geral da ONU aprovou uma resolução que incentiva trocar o Mercator por mapas de áreas iguais.
+Hoje a conversa anda por um terceiro caminho: mapas que guardam as áreas sem esticar tanto as formas, como o Equal Earth, criado em 2018. Em setembro de 2026, a Assembleia Geral da ONU aprovou, por 164 votos a 1, uma resolução que incentiva o uso de mapas de áreas iguais quando o tamanho importa. Ela não obriga ninguém nem proíbe o Mercator. O voto contra foi dos Estados Unidos, que chamaram o texto de ideológico.
 
 O que segue em aberto é uma escolha, não uma conta: o que queremos que um aluno veja primeiro.
 # err
@@ -76,9 +76,9 @@ dec: Geometry: a flat sheet can keep areas or shapes, never everything at once
 tl: 1569: Gerardus Mercator publishes a map made for sailors
 tl: 1855: Scottish clergyman James Gall presents in Glasgow the projection Peters would use
 tl: 1973: Peters shows his map in Bonn
-tl: 1986: a pamphlet by Robinson uses the name “Gall-Peters”
 tl: 1989: seven geography organisations call for an end to all rectangular world maps
 tl: 2017: public schools in Boston start using the Peters map
+tl: 2026: the UN recommends equal-area maps
 # cena
 Bonn, then the capital of West Germany, May 1973. A historian has called the press to show them a map. The reporters look and frown. Europe has shrunk into a corner at the top. Africa runs down the middle of the sheet, long and enormous. South America seems to have been pulled at both ends, like dough.
 
@@ -98,7 +98,7 @@ In 1989 seven geography organisations in North America gave an answer that suite
 # sob
 Robinson won the technical debate and lost the street. Cartographers had long known that Mercator was no good for comparing countries, but hardly anyone outside had heard. It took a stubborn historian with an ugly map and a good line to carry the matter into schools. More than 80 million copies of the Peters map have been distributed.
 
-Today the conversation is taking a third road: maps that keep areas true without stretching shapes so much, such as Equal Earth, created in 2018. In 2026 the UN General Assembly passed a resolution encouraging a move from Mercator to equal-area maps.
+Today the conversation is taking a third road: maps that keep areas true without stretching shapes so much, such as Equal Earth, created in 2018. In September 2026 the UN General Assembly passed, by 164 votes to 1, a resolution encouraging the use of equal-area maps when size matters. It binds nobody and does not ban Mercator. The vote against came from the United States, which called the text ideological.
 
 What is still open is a choice, not a sum: what do we want a pupil to see first?
 # err
@@ -121,9 +121,9 @@ dec: La geometría: en una hoja plana se pueden conservar las áreas o las forma
 tl: 1569: Gerardus Mercator publica un mapa hecho para navegar
 tl: 1855: el pastor escocés James Gall presenta en Glasgow la proyección que usaría Peters
 tl: 1973: Peters muestra su mapa en Bonn
-tl: 1986: un folleto de Robinson usa el nombre “Gall-Peters”
 tl: 1989: siete entidades de geografía piden el fin de todos los mapamundis rectangulares
 tl: 2017: las escuelas públicas de Boston empiezan a usar el mapa de Peters
+tl: 2026: la ONU recomienda mapas de áreas iguales
 # cena
 Bonn, entonces capital de Alemania Occidental, mayo de 1973. Un historiador convoca a la prensa para mostrar un mapa. Los periodistas miran y se extrañan. Europa se ha encogido y ha subido a un rincón. África baja por el centro de la hoja, larga, enorme. América del Sur parece estirada por los dos extremos, como masa de pan.
 
@@ -143,7 +143,7 @@ En 1989, siete entidades de geografía de América del Norte dieron una respuest
 # sob
 Robinson ganó el debate técnico y perdió en la calle. Los cartógrafos sabían desde hacía mucho que Mercator no servía para comparar países, pero casi nadie de fuera lo había oído. Hizo falta un historiador terco, con un mapa feo y una buena frase, para que el asunto llegara a las escuelas. Se han distribuido más de 80 millones de copias del mapa de Peters.
 
-Hoy la conversación va por un tercer camino: mapas que conservan las áreas sin estirar tanto las formas, como el Equal Earth, creado en 2018. En 2026, la Asamblea General de la ONU aprobó una resolución que anima a cambiar Mercator por mapas de áreas iguales.
+Hoy la conversación va por un tercer camino: mapas que conservan las áreas sin estirar tanto las formas, como el Equal Earth, creado en 2018. En septiembre de 2026, la Asamblea General de la ONU aprobó, por 164 votos contra 1, una resolución que anima a usar mapas de áreas iguales cuando importa el tamaño. No obliga a nadie ni prohíbe Mercator. El voto en contra fue de Estados Unidos, que tachó el texto de ideológico.
 
 Lo que sigue abierto es una elección, no una cuenta: qué queremos que un alumno vea primero.
 # err
@@ -166,9 +166,9 @@ dec: La géométrie : sur une feuille plane, on peut garder les surfaces ou les 
 tl: 1569 : Gérard Mercator publie une carte faite pour naviguer
 tl: 1855 : le pasteur écossais James Gall présente à Glasgow la projection que Peters utilisera
 tl: 1973 : Peters montre sa carte à Bonn
-tl: 1986 : une brochure de Robinson emploie le nom « Gall-Peters »
 tl: 1989 : sept organisations de géographie demandent la fin de toutes les cartes du monde rectangulaires
 tl: 2017 : les écoles publiques de Boston commencent à utiliser la carte de Peters
+tl: 2026 : l’ONU recommande des cartes à surfaces égales
 # cena
 Bonn, alors capitale de l’Allemagne de l’Ouest, mai 1973. Un historien convoque la presse pour montrer une carte. Les journalistes regardent, perplexes. L’Europe a rétréci et s’est réfugiée dans un coin, en haut. L’Afrique descend au milieu de la feuille, longue, immense. L’Amérique du Sud semble avoir été tirée par les deux bouts, comme une pâte à pain.
 
@@ -188,7 +188,7 @@ En 1989, sept organisations de géographie d’Amérique du Nord donnèrent une 
 # sob
 Robinson a gagné le débat technique et perdu dans la rue. Les cartographes savaient depuis longtemps que Mercator ne valait rien pour comparer des pays, mais presque personne d’autre ne l’avait entendu. Il a fallu un historien têtu, avec une carte laide et une bonne formule, pour que le sujet arrive dans les écoles. Plus de 80 millions d’exemplaires de la carte de Peters ont été distribués.
 
-Aujourd’hui, la discussion suit une troisième voie : des cartes qui gardent les surfaces sans trop étirer les formes, comme Equal Earth, créée en 2018. En 2026, l’Assemblée générale de l’ONU a adopté une résolution qui encourage à remplacer Mercator par des cartes à surfaces égales.
+Aujourd’hui, la discussion suit une troisième voie : des cartes qui gardent les surfaces sans trop étirer les formes, comme Equal Earth, créée en 2018. En septembre 2026, l’Assemblée générale de l’ONU a adopté, par 164 voix contre 1, une résolution qui encourage l’usage de cartes à surfaces égales quand la taille compte. Elle n’oblige personne et n’interdit pas Mercator. La voix contre fut celle des États-Unis, qui ont jugé le texte idéologique.
 
 Ce qui reste ouvert, c’est un choix et non un calcul : que voulons-nous qu’un élève voie en premier ?
 # err

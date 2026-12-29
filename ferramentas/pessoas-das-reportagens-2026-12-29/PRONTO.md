@@ -5,7 +5,7 @@ Nada foi gravado no Webflow nem publicado. Na raiz, com `P=ferramentas/pessoas-d
 | Fila | Perfis | Situação |
 |---|---|---|
 | exploradores-pessoas-1.json | Morize, Price, Walcott, Brown, Janssen, Clack, Sullivan, Lambton, Ang Rita, Yeda | **prontos, menos os ids** |
-| exploradores-pessoas-2.json | Kimeu, Mary Leakey | **não prontos:** faltam 3 fotos |
+| exploradores-pessoas-2.json | Kimeu, Mary Leakey | **PODE** (29/12): as 3 fotos chegaram e foram vistas; alt e legenda acertados; licença e autor batem com o Commons (buscar-commons/resultados.json) |
 
 Price, Brown e Clack têm links entre si: subir juntos. Kimeu e Mary Leakey também.
 

@@ -1,7 +1,7 @@
 ---
 slug: greely-nansen-fram-drift
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Greely contre Nansen : prendre exprès un navire dans la glace ?"
 pergunta: "La glace arctique peut-elle porter un navire d’un bord à l’autre ?"
@@ -28,13 +28,13 @@ imagens:
     uso: "côté A : le général Adolphus Greely en 1890"
     autor: "Coleção Bain, Biblioteca do Congresso, 1890"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "1033 x 1536"
     conferida: "voir le fichier portugais"
   - arquivo: "Fridtjof Nansen LOC 03377u.jpg"
     uso: "côté B : portrait de Fridtjof Nansen"
     autor: "Henry van der Weyde, Coleção Bain, Biblioteca do Congresso"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "3584 x 5200"
     conferida: "voir le fichier portugais"
   - arquivo: "Fram March 1894.jpg"
     uso: "ouverture : le Fram pris dans la glace, en mars 1894"

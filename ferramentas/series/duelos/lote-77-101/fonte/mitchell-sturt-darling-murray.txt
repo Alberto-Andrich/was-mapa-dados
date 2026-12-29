@@ -1,10 +1,10 @@
 fim: prova
 class: terra povos|e3|oc
-img: Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg | autor não identificado, National Library of Australia | Domínio público pela idade | 709 x 886 | d
+img: Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg | autor não identificado, National Library of Australia | Domínio público | 709 x 886 | l
 uso: lado A: retrato de Thomas Mitchell | side A: portrait of Thomas Mitchell | lado A: retrato de Thomas Mitchell | côté A : portrait de Thomas Mitchell
-img: J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg | John Michael Crossland, década de 1850 | Domínio público pela idade | 1985 x 2537 | d
+img: J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg | John Michael Crossland, década de 1850 | Domínio público | 1985 x 2537 | l
 uso: lado B: Charles Sturt pintado por John Michael Crossland | side B: Charles Sturt painted by John Michael Crossland | lado B: Charles Sturt pintado por John Michael Crossland | côté B : Charles Sturt peint par John Michael Crossland
-img: Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg | Jjron, 2007 | licença a conferir | 3150 x 800 | n
+img: Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg | Jjron, 2007 | CC BY-SA 3.0 | 3150 x 800 | l
 uso: abertura: o encontro do Darling com o Murray, em Wentworth; o Darling chega pela esquerda | opening: the meeting of the Darling and the Murray at Wentworth; the Darling comes in from the left | apertura: el encuentro del Darling con el Murray, en Wentworth; el Darling llega por la izquierda | ouverture : la rencontre du Darling et du Murray, à Wentworth ; le Darling arrive par la gauche
 src: https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463 | A vida de Mitchell e as expedições de 1835 e 1836 | Mitchell’s life and the expeditions of 1835 and 1836 | La vida de Mitchell y las expediciones de 1835 y 1836 | La vie de Mitchell et les expéditions de 1835 et 1836 | Australian Dictionary of Biography
 src: https://adb.anu.edu.au/biography/sturt-charles-2712 | A vida de Sturt e a rivalidade | Sturt’s life and the rivalry | La vida de Sturt y la rivalidad | La vie de Sturt et la rivalité | Australian Dictionary of Biography
@@ -40,7 +40,7 @@ Rio Murray, janeiro de 1830. Um bote baleeiro desce a corrente com oito homens. 
 
 Numa curva, a margem se enche de gente. São centenas de aborígenes armados, pintados, cantando. Sturt aponta a arma. Nesse instante, um homem que ele conhecera rio acima se joga na água, atravessa a nado e acalma os outros. O bote passa.
 
-Logo depois, pela direita, entra outro rio, largo e verde. Sturt sobe um pedaço, prova a água e tira o chapéu. Está convencido: é o Darling, que ele tinha descoberto no ano anterior, a centenas de quilômetros dali.
+Logo depois, pela direita, entra outro rio, largo e verde. Sturt sobe um pedaço, até uma rede de pesca que fecha o rio de margem a margem. Manda içar a bandeira, e os homens dão três vivas. Está convencido: é o Darling, que ele tinha descoberto no ano anterior, a centenas de quilômetros dali.
 # a
 Mitchell era o topógrafo-chefe da colônia, e muito bom no ofício. Detestava ver um capitão sem formação levar a fama das descobertas. Tinha também um argumento honesto. Entre o ponto onde Sturt deixara o Darling e aquela curva do Murray havia um vazio enorme no mapa. O rio podia virar para o norte, sumir num deserto ou desaguar em outro mar. Uma mancha branca não se preenche com certeza de bote.
 # b
@@ -85,7 +85,7 @@ The Murray River, January 1830. A whaleboat is drifting downstream with eight me
 
 At a bend the bank fills with people. There are hundreds of Aboriginal men, armed, painted, singing. Sturt raises his gun. At that moment a man he had met upstream throws himself into the water, swims across and calms the others. The boat goes by.
 
-Soon afterwards another river comes in from the right, broad and green. Sturt goes up it a little way, tastes the water and takes off his hat. He is convinced: it is the Darling, which he had come upon the year before, hundreds of miles away.
+Soon afterwards another river comes in from the right, broad and green. Sturt goes up it a little way, as far as a fishing net that closes the river from bank to bank. He has the flag raised, and the men give three cheers. He is convinced: it is the Darling, which he had come upon the year before, hundreds of miles away.
 # a
 Mitchell was the colony’s chief surveyor, and very good at his trade. He hated to see an untrained captain carry off the fame of discovery. He also had an honest argument. Between the place where Sturt had left the Darling and that bend of the Murray lay a huge gap in the map. The river might turn north, vanish in a desert or flow into some other sea. A blank is not filled in by certainties from a boat.
 # b
@@ -130,7 +130,7 @@ Río Murray, enero de 1830. Una ballenera baja la corriente con ocho hombres. Ch
 
 En una curva, la orilla se llena de gente. Son cientos de aborígenes armados, pintados, cantando. Sturt apunta con el arma. En ese instante, un hombre al que había conocido río arriba se lanza al agua, cruza a nado y calma a los demás. El bote pasa.
 
-Poco después, por la derecha, entra otro río, ancho y verde. Sturt lo remonta un trecho, prueba el agua y se quita el sombrero. Está convencido: es el Darling, que había encontrado el año anterior, a cientos de kilómetros.
+Poco después, por la derecha, entra otro río, ancho y verde. Sturt lo remonta un trecho, hasta una red de pesca que cierra el río de orilla a orilla. Manda izar la bandera, y los hombres dan tres vivas. Está convencido: es el Darling, que había encontrado el año anterior, a cientos de kilómetros.
 # a
 Mitchell era el topógrafo jefe de la colonia, y muy bueno en su oficio. Detestaba que un capitán sin formación se llevara la fama de los descubrimientos. Tenía también un argumento honrado. Entre el punto donde Sturt había dejado el Darling y aquella curva del Murray había un vacío enorme en el mapa. El río podía girar al norte, perderse en un desierto o desembocar en otro mar. Una mancha en blanco no se rellena con certezas de bote.
 # b
@@ -175,7 +175,7 @@ Rivière Murray, janvier 1830. Une baleinière descend le courant avec huit homm
 
 Dans une courbe, la rive se couvre de monde. Des centaines d’Aborigènes armés, peints, qui chantent. Sturt lève son fusil. À cet instant, un homme rencontré en amont se jette à l’eau, traverse à la nage et calme les autres. Le bateau passe.
 
-Peu après, sur la droite, entre une autre rivière, large et verte. Sturt la remonte un peu, goûte l’eau et ôte son chapeau. Il en est sûr : c’est le Darling, qu’il avait trouvé l’année précédente, à des centaines de kilomètres.
+Peu après, sur la droite, entre une autre rivière, large et verte. Sturt la remonte un peu, jusqu’à un filet de pêche tendu d’une rive à l’autre. Il fait hisser le drapeau, et les hommes poussent trois hourras. Il en est sûr : c’est le Darling, qu’il avait trouvé l’année précédente, à des centaines de kilomètres.
 # a
 Mitchell était le géomètre en chef de la colonie, et très bon dans son métier. Il détestait voir un capitaine sans formation emporter la gloire des découvertes. Il avait aussi un argument honnête. Entre le point où Sturt avait quitté le Darling et cette courbe du Murray, il y avait un vide immense sur la carte. La rivière pouvait tourner au nord, se perdre dans un désert ou se jeter dans une autre mer. On ne remplit pas un blanc avec des certitudes prises en bateau.
 # b

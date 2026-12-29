@@ -1,7 +1,7 @@
 ---
 slug: bingham-valcarcel-machu-picchu-artifacts
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Bingham vs. Valcárcel: who owns the finds from Machu Picchu?"
 pergunta: "Does studying something give you the right to take it?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "Hiram Bingham at Machu Picchu, 1912.jpg"
     uso: "body: Hiram Bingham at the door of his tent near Machu Picchu, 1912"
     autor: "do acervo publicado de Hiram Bingham, 1912"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "500 x 806"
     conferida: "see the Portuguese file"
   - arquivo: "Machu Picchu.png"
     uso: "opening: Machu Picchu photographed by Bingham in 1912, after the vegetation was cleared"
     autor: "Hiram Bingham, 1912"
-    licenca: "Domínio público (publicada em abril de 1913)"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "3072 x 1910"
     conferida: "see the Portuguese file"
   - arquivo: "Artifact collected on Bingham's 1912 expedition to Macchu Picchu.jpg"
     uso: "body: an object from the 1912 expedition, now in the Museo Machu Picchu, Cusco"
     autor: "Pi3.124, 2018"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 4.0"
     tamanho: "2988 x 5312"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"

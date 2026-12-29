@@ -5,9 +5,11 @@
 
 **Só [trecho], com certeza:** OpenEdition (Garona), UFRGS (pós-escrito de "Iracema"), London Magazine (Stark e Caton-Thompson).
 
-**Confirmar:** fato escrito de memória, sem fonte guardada, ou com uma fonte só. A regra das duas fontes não está cumprida nesses pontos.
+**Segunda leitura (29/12/2026).** Outro leitor conferiu os fatos centrais com cerca de 74 buscas. Leu o trecho que a busca devolve, não a página inteira. O que mudou e o que ficou em dúvida, duelo a duelo, está em `LEITURA.md`.
 
-**Mapas:** pontos aproximados. **en, es, fr:** nenhum falante nativo leu. **Fotos:** ver `FOTOS-LICENCAS.md`; nenhuma imagem foi aberta.
+**Confirmar:** é a lista da primeira leitura, guardada como estava. O ponto só está resolvido se aparecer como confirmado ou corrigido em `LEITURA.md`. Os outros continuam com uma fonte só ou de memória.
+
+**Mapas:** pontos aproximados. **en, es, fr:** nenhum falante nativo leu. **Fotos:** ver `FOTOS-LICENCAS.md`; todas foram olhadas na segunda leitura.
 
 ## 1. Alencar x Pinheiro Chagas: brasileiro é uma língua?
 `alencar-pinheiro-chagas-brazilian-portuguese`
@@ -44,7 +46,7 @@
 | Os resultados discutidos na Catalunha, nos anos 1930 | [Revista Ciència, IEC](https://revistes.iec.cat/index.php/ciencia/article/view/96710/95692) |
 | As horas e a quantidade de corante, numa revista estoniana da época | [Universidade de Tartu](https://dspace.ut.ee/bitstreams/ae439371-ea09-474b-bc00-a4f980b9063e/download) |
 
-**Confirmar:** datas de Belloc (1841 a 1914); mergulhos de Casteret; tamanho do buraco. O capítulo da OpenEdition recusou a leitura: só [trecho].
+**Confirmar:** datas de Belloc (1841 a 1914, tiradas do texto na segunda leitura: não achei prova); mergulhos de Casteret; tamanho do buraco. O capítulo da OpenEdition recusou a leitura: só [trecho].
 
 ## 4. Bingham x Valcárcel: de quem são as peças de Machu Picchu?
 `bingham-valcarcel-machu-picchu-artifacts`
@@ -82,7 +84,7 @@
 | A luta de Castro contra o neomalthusianismo | [História Econômica & História de Empresas](https://hehe.org.br/index.php/rabphe/article/view/258/305) |
 | O mesmo debate, em português | [Ibict](https://omp-editora.prd.ibict.br/index.php/edibict/catalog/download/356/470/2483?inline=1) |
 
-**Confirmar:** população e comida de 1950 a 2020; esterilização forçada em vários países. O texto cita em uma linha o suicídio de Vogt: decidir se fica.
+**Confirmar:** população e comida de 1950 a 2020; esterilização forçada em vários países. A linha sobre a morte de Vogt foi tirada do texto.
 
 ## 7. Caton-Thompson x Freya Stark: escavar ou conversar?
 `caton-thompson-stark-hadhramaut`

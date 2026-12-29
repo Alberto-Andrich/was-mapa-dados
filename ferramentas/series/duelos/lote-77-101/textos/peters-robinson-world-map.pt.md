@@ -1,7 +1,7 @@
 ---
 slug: peters-robinson-world-map
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Peters x Robinson: qual mapa-múndi é justo?"
 pergunta: "O mapa da escola diminui a África?"
@@ -20,22 +20,22 @@ linha-do-tempo:
   - "1569: Gerardus Mercator publica um mapa feito para navegar"
   - "1855: o pastor escocês James Gall apresenta em Glasgow a projeção que Peters usaria"
   - "1973: Peters mostra o seu mapa em Bonn"
-  - "1986: um folheto de Robinson usa o nome ”Gall-Peters”"
   - "1989: sete entidades de geografia pedem o fim de todos os mapas-múndi retangulares"
   - "2017: escolas públicas de Boston começam a usar o mapa de Peters"
+  - "2026: a ONU recomenda mapas de áreas iguais"
 imagens:
   - arquivo: "Gall–Peters projection SW.jpg"
     uso: "lado A e abertura: o mundo na projeção de Gall e Peters, com as áreas certas e as formas esticadas"
     autor: "Strebe, 2011"
     licenca: "CC BY-SA 3.0"
     tamanho: "2058 x 1314"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Mercator projection SW.jpg"
     uso: "corpo: o mundo na projeção de Mercator, com o norte inchado"
     autor: "Strebe, 2011"
     licenca: "CC BY-SA 3.0"
     tamanho: "6930 x 5870"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não procurei retrato livre de Peters nem de Robinson. Os dois mapas, lado a lado, contam melhor a história."
 ---
 
@@ -71,7 +71,7 @@ Em 1989, sete entidades de geografia da América do Norte deram uma resposta que
 
 Robinson venceu no debate técnico e perdeu na rua. Os cartógrafos sabiam havia muito tempo que Mercator não servia para comparar países, mas quase ninguém de fora tinha ouvido. Foi preciso um historiador teimoso, com um mapa feio e uma boa frase, para o assunto chegar às escolas. Mais de 80 milhões de cópias do mapa de Peters foram distribuídas.
 
-Hoje a conversa anda por um terceiro caminho: mapas que guardam as áreas sem esticar tanto as formas, como o Equal Earth, criado em 2018. Em 2026, a Assembleia Geral da ONU aprovou uma resolução que incentiva trocar o Mercator por mapas de áreas iguais.
+Hoje a conversa anda por um terceiro caminho: mapas que guardam as áreas sem esticar tanto as formas, como o Equal Earth, criado em 2018. Em setembro de 2026, a Assembleia Geral da ONU aprovou, por 164 votos a 1, uma resolução que incentiva o uso de mapas de áreas iguais quando o tamanho importa. Ela não obriga ninguém nem proíbe o Mercator. O voto contra foi dos Estados Unidos, que chamaram o texto de ideológico.
 
 O que segue em aberto é uma escolha, não uma conta: o que queremos que um aluno veja primeiro.
 

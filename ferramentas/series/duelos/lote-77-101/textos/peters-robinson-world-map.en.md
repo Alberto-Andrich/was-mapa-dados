@@ -1,7 +1,7 @@
 ---
 slug: peters-robinson-world-map
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Peters vs. Robinson: which world map is fair?"
 pergunta: "Does the classroom map shrink Africa?"
@@ -20,9 +20,9 @@ linha-do-tempo:
   - "1569: Gerardus Mercator publishes a map made for sailors"
   - "1855: Scottish clergyman James Gall presents in Glasgow the projection Peters would use"
   - "1973: Peters shows his map in Bonn"
-  - "1986: a pamphlet by Robinson uses the name “Gall-Peters”"
   - "1989: seven geography organisations call for an end to all rectangular world maps"
   - "2017: public schools in Boston start using the Peters map"
+  - "2026: the UN recommends equal-area maps"
 imagens:
   - arquivo: "Gall–Peters projection SW.jpg"
     uso: "side A and opening: the world on the Gall-Peters projection, with true areas and stretched shapes"
@@ -71,7 +71,7 @@ In 1989 seven geography organisations in North America gave an answer that suite
 
 Robinson won the technical debate and lost the street. Cartographers had long known that Mercator was no good for comparing countries, but hardly anyone outside had heard. It took a stubborn historian with an ugly map and a good line to carry the matter into schools. More than 80 million copies of the Peters map have been distributed.
 
-Today the conversation is taking a third road: maps that keep areas true without stretching shapes so much, such as Equal Earth, created in 2018. In 2026 the UN General Assembly passed a resolution encouraging a move from Mercator to equal-area maps.
+Today the conversation is taking a third road: maps that keep areas true without stretching shapes so much, such as Equal Earth, created in 2018. In September 2026 the UN General Assembly passed, by 164 votes to 1, a resolution encouraging the use of equal-area maps when size matters. It binds nobody and does not ban Mercator. The vote against came from the United States, which called the text ideological.
 
 What is still open is a choice, not a sum: what do we want a pupil to see first?
 

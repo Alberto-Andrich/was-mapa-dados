@@ -1,7 +1,7 @@
 ---
 slug: lever-cook-mass-tourism
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Lever contra Cook: ¿viajar es para todos?"
 pergunta: "¿El turismo de masas estropea los lugares?"
@@ -17,7 +17,7 @@ lugar: "La Spezia y Leicester"
 anos: "1841 a 1872"
 o-que-decidiu: "Ninguna medida lo resuelve: el mundo eligió a Cook, y hoy muchos lugares hacen la pregunta de Lever"
 linha-do-tempo:
-  - "1841: Cook organiza la primera excursión en tren"
+  - "1841: Cook organiza su primera excursión en tren"
   - "1855: lleva grupos al continente por primera vez"
   - "1864: empiezan los viajes de Cook a Italia"
   - "1865: Lever ataca a los excursionistas en la Blackwood’s Magazine; Cook responde"
@@ -26,19 +26,19 @@ imagens:
   - arquivo: "Charles Lever.jpg"
     uso: "lado A: Charles Lever, en un grabado publicado en 1858"
     autor: "William G. Jackman, publicado em 1858"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "954 x 1523"
     conferida: "ver el archivo portugués"
   - arquivo: "Portrait of Thomas Cook (4674343).jpg"
     uso: "lado B: Thomas Cook, en un retrato de la Biblioteca Nacional de Gales"
     autor: "autor desconhecido, National Library of Wales"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1067 x 1566"
     conferida: "ver el archivo portugués"
   - arquivo: "Cook's Nile and Palestine Tours poster - circa 1902.jpg"
     uso: "cuerpo: cartel de los viajes de Cook al Nilo y Palestina"
     autor: "anônimo, cerca de 1902"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1000 x 1608"
     conferida: "ver el archivo portugués"
 ---

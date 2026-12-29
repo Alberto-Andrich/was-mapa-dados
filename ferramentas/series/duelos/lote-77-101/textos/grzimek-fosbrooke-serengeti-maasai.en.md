@@ -1,7 +1,7 @@
 ---
 slug: grzimek-fosbrooke-serengeti-maasai
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Grzimek vs. Fosbrooke: must a park be empty?"
 pergunta: "Can wildlife be protected with people living there?"
@@ -21,20 +21,20 @@ linha-do-tempo:
   - "1958: in April, twelve Maasai elders sign away residence in the park"
   - "1959: Ngorongoro is separated from the park; Michael Grzimek dies in a plane crash"
   - "1961: Fosbrooke takes over Ngorongoro; future president Nyerere signs the Arusha Manifesto"
-  - "1963: farming is banned in nearly all of the Ngorongoro area"
+  - "1975: a new law bans farming in the Ngorongoro area"
   - "1979: UNESCO lists Ngorongoro as a World Heritage site"
 imagens:
   - arquivo: "Wildebeest Migration in Serengeti National Park, Tanzania.jpg"
     uso: "opening: the wildebeest migration in the Serengeti"
     autor: "Daniel Rosengren"
     licenca: "CC BY 4.0"
-    tamanho: "a conferir"
+    tamanho: "1776 x 1080"
     conferida: "see the Portuguese file"
   - arquivo: "Grab von Michael und Bernhard Grzimek.jpg"
     uso: "body: the grave of Michael and Bernhard Grzimek on the rim of Ngorongoro Crater"
-    autor: "autor na página do Commons"
+    autor: "Chrisi1964"
     licenca: "CC BY-SA 4.0"
-    tamanho: "a conferir"
+    tamanho: "4940 x 3239"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---
@@ -63,9 +63,9 @@ Fosbrooke had known the Maasai since the 1930s, as a sociologist for the colonia
 
 Neither man came away with the whole proof.
 
-In the park without residents, the wildebeest rose from about 250,000 to more than a million. But the main cause was not that people had left. It was the end of a cattle disease, rinderpest, fought with vaccine in the cattle themselves. At Ngorongoro, with its herders, the crater remains among the places with the greatest density of large animals in the world. That speaks for Fosbrooke.
+In the park without residents, the wildebeest rose from about 250,000 in 1961 to more than a million. But the main cause was not that people had left. It was the end of a cattle disease, rinderpest, fought with vaccine in the cattle themselves. At Ngorongoro, with its herders, the crater remains among the places with the greatest density of large animals in the world. That speaks for Fosbrooke.
 
-Yet the promise made to the Maasai came undone little by little. The government banned farming, then cattle inside the crater, and the board that decided had hardly any herders on it. Fosbrooke himself signed some of those rules. Far more people live in the area now than in 1959, with fewer cattle per family, and many are in need.
+Yet the promise made to the Maasai came undone little by little. In 1958 twelve elders had signed away the park on behalf of everyone, and many still dispute that they had the right to. The government banned farming and removed the cattle from inside the crater, and the board that decided had hardly any herders on it. The first restrictions date from Fosbrooke’s own time. Far more people live in the area now than in 1959, with fewer cattle per family, and many are in need.
 
 ## What was left of the argument
 
@@ -73,7 +73,7 @@ Grzimek was right about the size of the threat and wrong about the culprit. Thos
 
 Fosbrooke was right that people and wildlife can live together. What was missing was letting the residents decide.
 
-Tanzania today protects close to a third of its territory, and part of the tourist money pays for schools and roads. The government says that Ngorongoro has too many people and wants families to move. Maasai organisations say the move is forced and have gone to court. What is needed to settle this is more than biology. It is to know how many people and how many cattle the land can bear, measured together with those who live on it, and who has the right to choose.
+Tanzania today protects close to a third of its territory, and part of the tourist money pays for schools and roads. The government says that Ngorongoro has too many people and cattle for the land, and since 2022 has offered houses and compensation to those who move to another region. It says that leaving is voluntary. Maasai organisations and human rights groups say it is not, because schooling, health care and grazing have been cut back. In March 2026 a commission set up by the government itself found that only 7 per cent of the planned households had left, and listed failings; another warned that wildlife is at risk if nothing changes. A Maasai advocacy group rejected both reports. What is needed to settle this is more than biology. It is to know how many people and how many cattle the land can bear, measured together with those who live on it, and who has the right to choose.
 
 ## What people get wrong
 
@@ -95,6 +95,8 @@ Tanzania today protects close to a third of its territory, and part of the touri
 - Historian Thomas Lekan on the Serengeti: [University of South Carolina](https://www.sc.edu/uofsc/posts/2016/02/02_lekan_serengeti_tourism.php)
 - Fosbrooke’s own account: [Oryx](https://cambridge.org/core/services/aop-cambridge-core/content/view/570599C689FE8C4BC4BF44849C24068F/S0030605300004506a.pdf/success-story-at-ngorongoro.pdf)
 - What the Maasai lost and what they were given: [Penn State University](https://courseware.e-education.psu.edu/courses/earth105new/content/lesson12/06.html)
+- The March 2026 report on the relocation of families: [The Chanzo](https://thechanzo.com/2026/03/13/only-7-of-ngorongoro-residents-have-relocated-commission-tells-president-samia-and-the-exercise-was-poorly-managed/)
+- The residents’ complaints: [Human Rights Watch, 2024](https://www.hrw.org/report/2024/07/31/its-killing-culture/human-rights-impacts-relocating-tanzanias-maasai)
 
 ## Internal links
 

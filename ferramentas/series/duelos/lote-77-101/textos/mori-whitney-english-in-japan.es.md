@@ -1,7 +1,7 @@
 ---
 slug: mori-whitney-english-in-japan
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Mori contra Whitney: ¿debía Japón hablar inglés?"
 pergunta: "¿Puede un país cambiar de lengua?"
@@ -17,7 +17,7 @@ lugar: "Washington y Tokio"
 anos: "1872 a 1889"
 o-que-decidiu: "La historia de Japón: en pocas décadas el japonés ganó palabras, una escritura más sencilla y escuelas para todos"
 linha-do-tempo:
-  - "1871: Mori llega a Washington, a los 24 años"
+  - "1871: Mori llega a Washington, a los 23 años"
   - "1872: el 21 de mayo escribe a Whitney; la respuesta llega el 29 de junio"
   - "1873: las cartas aparecen en el libro “Education in Japan”"
   - "1873: Baba Tatsui publica en inglés una gramática del japonés"
@@ -27,13 +27,13 @@ imagens:
   - arquivo: "Mori Arinori, 1871.jpg"
     uso: "lado A: Mori Arinori en 1871"
     autor: "autor não identificado, Museum of Fine Arts, Boston, 1871"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "843 x 1124"
     conferida: "ver el archivo portugués"
   - arquivo: "William Dwight Whitney.jpg"
     uso: "lado B: William Dwight Whitney, en un retrato publicado en 1897"
     autor: "de um livro publicado em 1897"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "933 x 1351"
     conferida: "ver el archivo portugués"
 ---
@@ -44,7 +44,7 @@ Washington, mayo de 1872. Un joven de 24 años, con traje occidental, se sienta 
 
 La carta va dirigida al mayor lingüista estadounidense, William Dwight Whitney. Mori pregunta: ¿y si Japón adoptara el inglés?
 
-No el inglés tal como es, lleno de trampas. Un inglés ordenado, en el que el pasado de “think” fuera “thinked” y se escribiera como se habla. Si se va a cambiar un país entero, piensa Mori, ¿por qué no arreglar la lengua por el camino?
+No el inglés tal como es, lleno de trampas. Un inglés ordenado, en el que el pasado de “speak” fuera “speaked” y se escribiera como se habla. Si se va a cambiar un país entero, piensa Mori, ¿por qué no arreglar la lengua por el camino?
 
 ## Los dos lados
 

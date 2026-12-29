@@ -1,0 +1,1915 @@
+{
+ "v": 1,
+ "feito": "2026-12-29",
+ "eventos": [
+  {
+   "id": "lt22-e01",
+   "n": "morize",
+   "d": "1860-12-31",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce em Beaune, na França, Henrique Morize, astrônomo que chefiaria a expedição brasileira ao eclipse de Sobral, em 1919.",
+    "Henrique Morize is born in Beaune, France, the astronomer who would lead the Brazilian expedition to the Sobral eclipse in 1919.",
+    "Nace en Beaune, Francia, Henrique Morize, astrónomo que dirigiría la expedición brasileña al eclipse de Sobral, en 1919.",
+    "Naissance à Beaune, en France, d’Henrique Morize, astronome qui dirigera l’expédition brésilienne à l’éclipse de Sobral, en 1919."
+   ],
+   "h": [
+    "Nasce Henrique Morize",
+    "Henrique Morize is born",
+    "Nace Henrique Morize",
+    "Naissance d’Henrique Morize"
+   ],
+   "lx": [
+    "Nasce em Beaune, na França, Henrique Morize, astrônomo que chefiaria a expedição brasileira ao eclipse de Sobral, em 1919.\n\nHenrique perdeu a mãe em 1865. A guerra de 1870 arruinou os negócios de vinho do pai, que morreu pouco depois. Os filhos ficaram com a avó e a tia, e a família veio para o Brasil. Chegou ao Rio no fim de 1874, no meio de um surto de febre amarela, e seguiu para São Paulo.\n\nO primeiro emprego dele foi de ajudante na livraria Garraux. Depois ajudou um telegrafista da estrada de ferro. Começou direito, largou, e em 1881 entrou na Escola Politécnica do Rio. A saúde o fez parar por um tempo. O diploma de engenheiro só veio em 1890.",
+    "Henrique Morize is born in Beaune, France, the astronomer who would lead the Brazilian expedition to the Sobral eclipse in 1919.\n\nHenrique lost his mother in 1865. The war of 1870 ruined his father’s wine business, and the father died soon after. The children were left with their grandmother and aunt, and the family came to Brazil. They reached Rio at the end of 1874, in the middle of an outbreak of yellow fever, and went on to São Paulo.\n\nHis first job was as an assistant at the Garraux bookshop. Then he helped a railway telegraph operator. He started law, dropped it, and in 1881 entered the Polytechnic School in Rio. Poor health made him stop for a while. The engineering degree came only in 1890.",
+    "Nace en Beaune, Francia, Henrique Morize, astrónomo que dirigiría la expedición brasileña al eclipse de Sobral, en 1919.\n\nHenrique perdió a su madre en 1865. La guerra de 1870 arruinó el negocio de vinos del padre, que murió poco después. Los hijos quedaron con la abuela y la tía, y la familia vino a Brasil. Llegó a Río a finales de 1874, en medio de un brote de fiebre amarilla, y siguió hacia São Paulo.\n\nSu primer empleo fue de ayudante en la librería Garraux. Después ayudó a un telegrafista del ferrocarril. Empezó derecho, lo dejó, y en 1881 entró en la Escuela Politécnica de Río. La salud lo obligó a parar un tiempo. El título de ingeniero solo llegó en 1890.",
+    "Naissance à Beaune, en France, d’Henrique Morize, astronome qui dirigera l’expédition brésilienne à l’éclipse de Sobral, en 1919.\n\nHenrique perdit sa mère en 1865. La guerre de 1870 ruina le commerce de vin de son père, qui mourut peu après. Les enfants restèrent avec leur grand-mère et leur tante, et la famille partit pour le Brésil. Elle atteignit Rio à la fin de 1874, en pleine flambée de fièvre jaune, et poursuivit jusqu’à São Paulo.\n\nSon premier emploi fut celui d’aide à la librairie Garraux. Puis il aida un télégraphiste du chemin de fer. Il commença le droit, abandonna, et entra en 1881 à l’École polytechnique de Rio. Sa santé l’obligea à s’arrêter un temps. Le diplôme d’ingénieur ne vint qu’en 1890."
+   ],
+   "l": [
+    {
+     "u": "/explorers/henrique-morize",
+     "n": [
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize"
+     ]
+    },
+    {
+     "u": "/explorers/luiz-cruls",
+     "n": [
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls"
+     ]
+    }
+   ],
+   "img": "Morize - Comissão Cruls.jpg",
+   "a": "Henrique Morize",
+   "c": "Public domain",
+   "alt": [
+    "Instrumentos do eclipse montados ao ar livre em Sobral, com tubos compridos deitados, saindo de um abrigo, diante de espelhos",
+    "Eclipse instruments set up outdoors at Sobral, with long tubes lying flat, coming out of a shed, in front of mirrors",
+    "Instrumentos del eclipse montados al aire libre en Sobral, con tubos largos tendidos, que salen de un cobertizo, ante espejos",
+    "Instruments de l’éclipse montés en plein air à Sobral, avec de longs tubes couchés qui sortent d’un abri, devant des miroirs"
+   ],
+   "lug": [
+    4.84,
+    47.02,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e02",
+   "n": "morize",
+   "d": "1919-05-29",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "O Sol some em Sobral, no Ceará. Os ingleses medem a posição das estrelas, e a comissão brasileira de Henrique Morize estuda a coroa do Sol.",
+    "The Sun vanishes over Sobral, Brazil. The English measure the position of the stars, and Henrique Morize’s Brazilian commission studies the Sun’s corona.",
+    "El Sol desaparece en Sobral, Brasil. Los ingleses miden la posición de las estrellas, y la comisión brasileña de Henrique Morize estudia la corona del Sol.",
+    "Le Soleil disparaît à Sobral, au Brésil. Les Anglais mesurent la position des étoiles, et la commission brésilienne d’Henrique Morize étudie la couronne solaire."
+   ],
+   "h": [
+    "O eclipse de Sobral",
+    "The Sobral eclipse",
+    "El eclipse de Sobral",
+    "L’éclipse de Sobral"
+   ],
+   "lx": [
+    "O Sol some em Sobral, no Ceará. Os ingleses medem a posição das estrelas, e a comissão brasileira de Henrique Morize estuda a coroa do Sol.\n\nA sombra seguinte passaria por Sobral, no Ceará. Morize avisou os observatórios de fora, estudou o clima e escolheu o lugar. A comissão brasileira saiu do Rio em 25 de abril no vapor João Alfredo e chegou em 9 de maio. Iam astrônomos, um matemático, um químico, um meteorologista, um mecânico e um carpinteiro. A mulher dele, Rosa, foi junto. Os dois tinham se conhecido no Ceará, no eclipse de 1893.\n\nOs ingleses mediriam a posição das estrelas. Os brasileiros queriam saber do que é feita a coroa do Sol. O maior dos três espectrógrafos não registrou nada, provavelmente porque as chapas foram mal colocadas. Os dois menores funcionaram, e as fotos mostraram uma grande labareda na borda do Sol. Já a resposta sobre Einstein veio das chapas inglesas, meses depois. O relatório britânico agradeceu a Morize pelo nome.\n\nOs brasileiros montaram os aparelhos na praça da igreja do Patrocínio. Lélio Gama avisou quando o Sol sumiu e foi contando os segundos em voz alta. Morize fez seis fotos numa luneta que tinha voltado sem uso de Passa Quatro, com o obturador falhando. Allyrio de Mattos cuidou da luneta maior. Domingos Costa e Theophilo Lee ficaram nos espectrógrafos.",
+    "The Sun vanishes over Sobral, Brazil. The English measure the position of the stars, and Henrique Morize’s Brazilian commission studies the Sun’s corona.\n\nThe next shadow would pass over Sobral, in Ceará. Morize told the observatories abroad, studied the climate and chose the place. The Brazilian commission left Rio on 25 April in the steamer João Alfredo and arrived on 9 May. It had astronomers, a mathematician, a chemist, a meteorologist, a mechanic and a carpenter. His wife, Rosa, went too. The two had met in Ceará at the eclipse of 1893.\n\nThe British would measure the position of the stars. The Brazilians wanted to know what the Sun’s corona is made of. The largest of the three spectrographs recorded nothing, probably because the plates were loaded wrongly. The two smaller ones worked, and the photographs showed a great flame on the edge of the Sun. The answer about Einstein came from the British plates, months later. The British report thanked Morize by name.\n\nThe Brazilians set up their instruments in the square of the church of Patrocínio. Lélio Gama called out when the Sun vanished and went on counting the seconds aloud. Morize took six photographs with a telescope that had come back unused from Passa Quatro, its shutter playing up. Allyrio de Mattos looked after the larger telescope. Domingos Costa and Theophilo Lee were at the spectrographs.",
+    "El Sol desaparece en Sobral, Brasil. Los ingleses miden la posición de las estrellas, y la comisión brasileña de Henrique Morize estudia la corona del Sol.\n\nLa sombra siguiente pasaría por Sobral, en Ceará. Morize avisó a los observatorios de fuera, estudió el clima y eligió el lugar. La comisión brasileña salió de Río el 25 de abril en el vapor João Alfredo y llegó el 9 de mayo. Iban astrónomos, un matemático, un químico, un meteorólogo, un mecánico y un carpintero. Su mujer, Rosa, fue también. Los dos se habían conocido en Ceará, en el eclipse de 1893.\n\nLos ingleses medirían la posición de las estrellas. Los brasileños querían saber de qué está hecha la corona del Sol. El mayor de los tres espectrógrafos no registró nada, probablemente porque las placas se colocaron mal. Los dos menores funcionaron, y las fotos mostraron una gran llamarada en el borde del Sol. La respuesta sobre Einstein vino de las placas inglesas, meses después. El informe británico agradeció a Morize por su nombre.\n\nLos brasileños montaron los aparatos en la plaza de la iglesia del Patrocínio. Lélio Gama avisó cuando el Sol desapareció y fue contando los segundos en voz alta. Morize hizo seis fotos con un anteojo que había vuelto sin uso de Passa Quatro, con el obturador fallando. Allyrio de Mattos se ocupó del anteojo mayor. Domingos Costa y Theophilo Lee estaban en los espectrógrafos.",
+    "Le Soleil disparaît à Sobral, au Brésil. Les Anglais mesurent la position des étoiles, et la commission brésilienne d’Henrique Morize étudie la couronne solaire.\n\nL’ombre suivante devait passer sur Sobral, au Ceará. Morize avertit les observatoires étrangers, étudia le climat et choisit le lieu. La commission brésilienne quitta Rio le 25 avril à bord du vapeur João Alfredo et arriva le 9 mai. Elle comptait des astronomes, un mathématicien, un chimiste, un météorologue, un mécanicien et un charpentier. Son épouse, Rosa, l’accompagnait. Tous deux s’étaient rencontrés au Ceará, à l’éclipse de 1893.\n\nLes Anglais devaient mesurer la position des étoiles. Les Brésiliens voulaient savoir de quoi est faite la couronne du Soleil. Le plus grand des trois spectrographes n’enregistra rien, sans doute parce que les plaques avaient été mal placées. Les deux petits fonctionnèrent, et les photos montrèrent une grande flamme au bord du Soleil. La réponse sur Einstein vint des plaques anglaises, des mois plus tard. Le rapport britannique remercia Morize nommément.\n\nLes Brésiliens installèrent leurs instruments sur la place de l’église du Patrocínio. Lélio Gama annonça la disparition du Soleil et compta les secondes à voix haute. Morize prit six photos avec une lunette revenue de Passa Quatro sans avoir servi, l’obturateur capricieux. Allyrio de Mattos s’occupait de la grande lunette. Domingos Costa et Theophilo Lee étaient aux spectrographes."
+   ],
+   "l": [
+    {
+     "u": "/explorers/henrique-morize",
+     "n": [
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize"
+     ]
+    },
+    {
+     "u": "/duel-of-ideas/newton-einstein-sobral-eclipse",
+     "n": [
+      "O duelo de Sobral",
+      "The Sobral duel",
+      "El duelo de Sobral",
+      "Le duel de Sobral"
+     ]
+    }
+   ],
+   "img": "Eclipse instruments at Sobral.jpg",
+   "a": "C. Davidson",
+   "c": "Public domain",
+   "alt": [
+    "Grupo de homens da Comissão Cruls em foto antiga, uns sentados e outros em pé, diante de uma árvore",
+    "Group of men of the Cruls Commission in an old photograph, some seated and others standing, in front of a tree",
+    "Grupo de hombres de la Comisión Cruls en una foto antigua, unos sentados y otros de pie, delante de un árbol",
+    "Groupe d’hommes de la commission Cruls sur une photo ancienne, certains assis et d’autres debout, devant un arbre"
+   ],
+   "lug": [
+    -40.35,
+    -3.69,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e03",
+   "n": "morize",
+   "d": "1930-03-19",
+   "k": "morte",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Morre no Rio de Janeiro Henrique Morize, primeiro presidente da Sociedade Brasileira de Ciências, hoje Academia.",
+    "Henrique Morize dies in Rio de Janeiro. He was the first president of the Brazilian Society of Sciences, now the Academy.",
+    "Muere en Río de Janeiro Henrique Morize, primer presidente de la Sociedad Brasileña de Ciencias, hoy Academia.",
+    "Mort à Rio de Janeiro d’Henrique Morize, premier président de la Société brésilienne des sciences, aujourd’hui Académie."
+   ],
+   "h": [
+    "Morre Henrique Morize",
+    "Henrique Morize dies",
+    "Muere Henrique Morize",
+    "Mort d’Henrique Morize"
+   ],
+   "lx": [
+    "Morre no Rio de Janeiro Henrique Morize, primeiro presidente da Sociedade Brasileira de Ciências, hoje Academia.\n\nMorize ensinava física experimental na Escola Politécnica e fez a sua tese de 1898 sobre os raios X, descobertos havia pouco. Em 1908, com a morte de Cruls, passou a dirigir o observatório. Cuidou de criar uma rede de estações do tempo pelo país.\n\nO observatório ficava num morro no centro do Rio e estava em mau estado. Em 1910, uma janela despencou na rua, e o susto ajudou a decidir a mudança. Na pedra fundamental da nova sede, em São Cristóvão, em 1913, Morize defendeu a ciência feita por curiosidade, sem utilidade marcada.",
+    "Henrique Morize dies in Rio de Janeiro. He was the first president of the Brazilian Society of Sciences, now the Academy.\n\nMorize taught experimental physics at the Polytechnic School, and his thesis of 1898 was on X-rays, discovered not long before. In 1908, on the death of Cruls, he became director of the observatory. He worked to set up a network of weather stations across the country.\n\nThe observatory stood on a hill in the centre of Rio and was in poor repair. In 1910 a window fell into the street, and the fright helped to settle the question of moving. In 1913, when the foundation stone of the new building was laid in São Cristóvão, Morize defended science done out of curiosity, with no use fixed in advance.",
+    "Muere en Río de Janeiro Henrique Morize, primer presidente de la Sociedad Brasileña de Ciencias, hoy Academia.\n\nMorize enseñaba física experimental en la Escuela Politécnica, y su tesis de 1898 trató de los rayos X, descubiertos poco antes. En 1908, con la muerte de Cruls, pasó a dirigir el observatorio. Se ocupó de crear una red de estaciones del tiempo por el país.\n\nEl observatorio estaba en un cerro del centro de Río y en mal estado. En 1910, una ventana se desplomó en la calle, y el susto ayudó a decidir la mudanza. En la primera piedra de la nueva sede, en São Cristóvão, en 1913, Morize defendió la ciencia hecha por curiosidad, sin utilidad fijada de antemano.",
+    "Mort à Rio de Janeiro d’Henrique Morize, premier président de la Société brésilienne des sciences, aujourd’hui Académie.\n\nMorize enseignait la physique expérimentale à l’École polytechnique, et sa thèse de 1898 porta sur les rayons X, découverts peu avant. En 1908, à la mort de Cruls, il prit la direction de l’observatoire. Il s’employa à créer un réseau de stations météorologiques dans le pays.\n\nL’observatoire se trouvait sur une colline du centre de Rio, en mauvais état. En 1910, une fenêtre tomba dans la rue, et la frayeur aida à décider le déménagement. À la pose de la première pierre du nouveau siège, à São Cristóvão, en 1913, Morize défendit la science faite par curiosité, sans utilité fixée d’avance."
+   ],
+   "l": [
+    {
+     "u": "/explorers/henrique-morize",
+     "n": [
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize",
+      "Henrique Morize"
+     ]
+    },
+    {
+     "u": "/explorers/luiz-cruls",
+     "n": [
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls",
+      "Luiz Cruls"
+     ]
+    }
+   ],
+   "img": "Eclipse instruments at Sobral.jpg",
+   "a": "C. Davidson",
+   "c": "Public domain",
+   "alt": [
+    "Grupo de homens da Comissão Cruls em foto antiga, uns sentados e outros em pé, diante de uma árvore",
+    "Group of men of the Cruls Commission in an old photograph, some seated and others standing, in front of a tree",
+    "Grupo de hombres de la Comisión Cruls en una foto antigua, unos sentados y otros de pie, delante de un árbol",
+    "Groupe d’hommes de la commission Cruls sur une photo ancienne, certains assis et d’autres debout, devant un arbre"
+   ],
+   "lug": [
+    -43.2,
+    -22.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e04",
+   "n": "walcott",
+   "d": "1850-03-31",
+   "k": "nasc",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Nasce em New York Mills, nos Estados Unidos, Charles Doolittle Walcott, que acharia os fósseis de Burgess, no Canadá.",
+    "Charles Doolittle Walcott is born in New York Mills, United States. He would find the Burgess Shale fossils in Canada.",
+    "Nace en New York Mills, Estados Unidos, Charles Doolittle Walcott, que hallaría los fósiles de Burgess, en Canadá.",
+    "Naissance à New York Mills, aux États-Unis, de Charles Doolittle Walcott, qui trouvera les fossiles de Burgess, au Canada."
+   ],
+   "h": [
+    "Nasce Charles Walcott",
+    "Charles Walcott is born",
+    "Nace Charles Walcott",
+    "Naissance de Charles Walcott"
+   ],
+   "lx": [
+    "Nasce em New York Mills, nos Estados Unidos, Charles Doolittle Walcott, que acharia os fósseis de Burgess, no Canadá.\n\nO pai morreu quando ele tinha 2 anos. Aos 13, Charles já juntava fósseis nas pedreiras em volta de Utica. Não terminou a escola. Foi trabalhar na fazenda de William Rust, que também colecionava, e casou-se com a irmã dele, Lura. Nas folgas, os dois tiravam trilobitas da rocha. Em 1873 venderam uma coleção ao naturalista Louis Agassiz. Lura morreu em 1876.\n\nAs lascas de Rust responderam a uma pergunta velha: trilobita tinha pernas? Charles cortou centenas de fatias finas da rocha e, em 1876, mostrou que sim. Eram pernas com juntas, como as de um caranguejo.",
+    "Charles Doolittle Walcott is born in New York Mills, United States. He would find the Burgess Shale fossils in Canada.\n\nHis father died when he was 2. At 13 Charles was already gathering fossils in the quarries around Utica. He did not finish school. He went to work on the farm of William Rust, who was also a collector, and married Rust’s sister, Lura. In their free time the two men took trilobites out of the rock. In 1873 they sold a collection to the naturalist Louis Agassiz. Lura died in 1876.\n\nThe chips from Rust’s farm answered an old question: did trilobites have legs? Charles cut hundreds of thin slices of the rock and in 1876 showed that they did. They were jointed legs, like those of a crab.",
+    "Nace en New York Mills, Estados Unidos, Charles Doolittle Walcott, que hallaría los fósiles de Burgess, en Canadá.\n\nSu padre murió cuando él tenía 2 años. A los 13, Charles ya juntaba fósiles en las canteras de los alrededores de Utica. No terminó la escuela. Fue a trabajar a la granja de William Rust, que también coleccionaba, y se casó con su hermana, Lura. En los ratos libres, los dos sacaban trilobites de la roca. En 1873 vendieron una colección al naturalista Louis Agassiz. Lura murió en 1876.\n\nLas lascas de la granja de Rust respondieron a una vieja pregunta: ¿tenían patas los trilobites? Charles cortó cientos de láminas finas de la roca y en 1876 mostró que sí. Eran patas con articulaciones, como las de un cangrejo.",
+    "Naissance à New York Mills, aux États-Unis, de Charles Doolittle Walcott, qui trouvera les fossiles de Burgess, au Canada.\n\nSon père mourut quand il avait 2 ans. À 13 ans, Charles ramassait déjà des fossiles dans les carrières autour d’Utica. Il ne termina pas l’école. Il alla travailler à la ferme de William Rust, lui aussi collectionneur, et épousa sa sœur, Lura. À leurs heures libres, les deux hommes dégageaient des trilobites de la roche. En 1873, ils vendirent une collection au naturaliste Louis Agassiz. Lura mourut en 1876.\n\nLes éclats de la ferme de Rust répondirent à une vieille question : les trilobites avaient-ils des pattes ? Charles tailla des centaines de lames minces dans la roche et montra en 1876 que oui. C’étaient des pattes articulées, comme celles d’un crabe."
+   ],
+   "l": [
+    {
+     "u": "/explorers/charles-doolittle-walcott",
+     "n": [
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott"
+     ]
+    },
+    {
+     "u": "/explorers/louis-agassiz",
+     "n": [
+      "Louis Agassiz",
+      "Louis Agassiz",
+      "Louis Agassiz",
+      "Louis Agassiz"
+     ]
+    }
+   ],
+   "img": "Charles Doolittle Walcott with Workers.jpg",
+   "a": "Smithsonian Institution",
+   "c": "Public domain",
+   "alt": [
+    "Charles Walcott sentado na pedreira de Burgess, à esquerda, com uma placa de xisto nas mãos, e dois homens de chapéu sentados entre as pedras",
+    "Charles Walcott seated in the Burgess quarry, on the left, with a slab of shale in his hands, and two men in hats sitting among the rocks",
+    "Charles Walcott sentado en la cantera de Burgess, a la izquierda, con una placa de esquisto en las manos, y dos hombres con sombrero sentados entre las piedras",
+    "Charles Walcott assis dans la carrière de Burgess, à gauche, une plaque de schiste dans les mains, et deux hommes en chapeau assis parmi les pierres"
+   ],
+   "lug": [
+    -75.3,
+    43.07,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e05",
+   "n": "walcott",
+   "d": "1927-02-09",
+   "k": "morte",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Morre em Washington Charles Doolittle Walcott, que dirigia o Smithsonian desde 1907 e abriu a pedreira de Burgess.",
+    "Charles Doolittle Walcott dies in Washington. He had headed the Smithsonian since 1907 and opened the Burgess quarry.",
+    "Muere en Washington Charles Doolittle Walcott, que dirigía el Smithsonian desde 1907 y abrió la cantera de Burgess.",
+    "Mort à Washington de Charles Doolittle Walcott, qui dirigeait le Smithsonian depuis 1907 et ouvrit la carrière de Burgess."
+   ],
+   "h": [
+    "Morre Charles Walcott",
+    "Charles Walcott dies",
+    "Muere Charles Walcott",
+    "Mort de Charles Walcott"
+   ],
+   "lx": [
+    "Morre em Washington Charles Doolittle Walcott, que dirigia o Smithsonian desde 1907 e abriu a pedreira de Burgess.\n\nHelena morreu em 1911, num desastre de trem. Um filho, Charles, morreu em 1913. Outro, Stuart, aviador, caiu na França em 1917. Walcott voltava às montanhas todo verão. Em 1914 casou-se com Mary Vaux, que conhecia aquelas geleiras desde moça e pintava as flores do caminho. Os dois acamparam juntos até a última temporada dele, em 1925.\n\nEle pôs os bichos de Burgess em grupos conhecidos, como camarões e vermes. A partir dos anos 1960, Harry Whittington e seus alunos, em Cambridge, abriram de novo as gavetas e viram que muitos eram bem mais estranhos do que Walcott pensara.",
+    "Charles Doolittle Walcott dies in Washington. He had headed the Smithsonian since 1907 and opened the Burgess quarry.\n\nHelena died in 1911 in a train disaster. One son, Charles, died in 1913. Another, Stuart, an airman, was killed in France in 1917. Walcott went back to the mountains every summer. In 1914 he married Mary Vaux, who had known those glaciers since her youth and painted the flowers along the way. The two camped together until his last season, in 1925.\n\nHe placed the Burgess animals in known groups, such as shrimps and worms. From the 1960s Harry Whittington and his students at Cambridge opened the drawers again and saw that many were far stranger than Walcott had thought.",
+    "Muere en Washington Charles Doolittle Walcott, que dirigía el Smithsonian desde 1907 y abrió la cantera de Burgess.\n\nHelena murió en 1911, en un accidente de tren. Un hijo, Charles, murió en 1913. Otro, Stuart, aviador, cayó en Francia en 1917. Walcott volvía a las montañas cada verano. En 1914 se casó con Mary Vaux, que conocía aquellos glaciares desde joven y pintaba las flores del camino. Los dos acamparon juntos hasta la última temporada de él, en 1925.\n\nPuso los animales de Burgess en grupos conocidos, como camarones y gusanos. Desde los años 1960, Harry Whittington y sus alumnos, en Cambridge, abrieron de nuevo los cajones y vieron que muchos eran bastante más extraños de lo que Walcott había pensado.",
+    "Mort à Washington de Charles Doolittle Walcott, qui dirigeait le Smithsonian depuis 1907 et ouvrit la carrière de Burgess.\n\nHelena mourut en 1911, dans une catastrophe ferroviaire. Un fils, Charles, mourut en 1913. Un autre, Stuart, aviateur, tomba en France en 1917. Walcott revenait à la montagne chaque été. En 1914, il épousa Mary Vaux, qui connaissait ces glaciers depuis sa jeunesse et peignait les fleurs du chemin. Tous deux campèrent ensemble jusqu’à sa dernière saison, en 1925.\n\nIl rangea les animaux de Burgess dans des groupes connus, comme les crevettes et les vers. À partir des années 1960, Harry Whittington et ses élèves, à Cambridge, rouvrirent les tiroirs et virent que beaucoup étaient bien plus étranges que Walcott ne l’avait cru."
+   ],
+   "l": [
+    {
+     "u": "/explorers/charles-doolittle-walcott",
+     "n": [
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott",
+      "Charles Doolittle Walcott"
+     ]
+    }
+   ],
+   "img": "WalcottQuarry080509.jpg",
+   "a": "Mark A. Wilson",
+   "c": "Public domain",
+   "alt": [
+    "A pedreira de Walcott numa encosta íngreme, com três pessoas junto ao paredão escuro e um pico ao fundo",
+    "The Walcott Quarry on a steep slope, with three people beside the dark wall and a peak behind",
+    "La cantera de Walcott en una ladera empinada, con tres personas junto a la pared oscura y un pico al fondo",
+    "La carrière Walcott sur une pente raide, avec trois personnes près de la paroi sombre et un pic au fond"
+   ],
+   "lug": [
+    -77.04,
+    38.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e06",
+   "n": "brown",
+   "d": "1873-02-12",
+   "k": "nasc",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Nasce em Carbondale, no Kansas, Barnum Brown, que escavaria os ossos que deram nome ao Tyrannosaurus rex.",
+    "Barnum Brown is born in Carbondale, Kansas. He would dig up the bones that gave Tyrannosaurus rex its name.",
+    "Nace en Carbondale, Kansas, Barnum Brown, que excavaría los huesos que dieron nombre al Tyrannosaurus rex.",
+    "Naissance à Carbondale, au Kansas, de Barnum Brown, qui fouillera les os ayant donné son nom au Tyrannosaurus rex."
+   ],
+   "h": [
+    "Nasce Barnum Brown",
+    "Barnum Brown is born",
+    "Nace Barnum Brown",
+    "Naissance de Barnum Brown"
+   ],
+   "lx": [
+    "Nasce em Carbondale, no Kansas, Barnum Brown, que escavaria os ossos que deram nome ao Tyrannosaurus rex.\n\nOs pais lhe deram o nome de um dono de circo, P. T. Barnum. Ele juntava conchas fósseis dos terrenos em volta e montou em casa um museu. Na Universidade do Kansas, o professor Samuel Williston o levou para o campo. Em 1896 entrou numa turma do museu americano de história natural e, no ano seguinte, foi contratado.\n\nEm dezembro de 1898 veio o convite da Patagônia. Lá, uma onda virou o barquinho em que viajava pela costa. Ele chegou à praia agarrado a um barril. Mandou para Nova York 4,5 toneladas de ossos de mamíferos.",
+    "Barnum Brown is born in Carbondale, Kansas. He would dig up the bones that gave Tyrannosaurus rex its name.\n\nHis parents named him after a circus owner, P. T. Barnum. He gathered fossil shells from the land around and set up a museum at home. At the University of Kansas, Professor Samuel Williston took him into the field. In 1896 he joined a crew of the American Museum of Natural History, and the next year he was hired.\n\nIn December 1898 came the call to Patagonia. There a wave capsized the small boat in which he was travelling along the coast. He reached the beach clinging to a barrel. He sent 4.5 tons of mammal bones to New York.",
+    "Nace en Carbondale, Kansas, Barnum Brown, que excavaría los huesos que dieron nombre al Tyrannosaurus rex.\n\nSus padres le pusieron el nombre de un dueño de circo, P. T. Barnum. Juntaba conchas fósiles de los terrenos de alrededor y montó en casa un museo. En la Universidad de Kansas, el profesor Samuel Williston lo llevó al campo. En 1896 entró en un equipo del museo estadounidense de historia natural y al año siguiente lo contrataron.\n\nEn diciembre de 1898 llegó la llamada de la Patagonia. Allí, una ola volcó el barquito en que viajaba por la costa. Llegó a la playa agarrado a un barril. Mandó a Nueva York 4,5 toneladas de huesos de mamíferos.",
+    "Naissance à Carbondale, au Kansas, de Barnum Brown, qui fouillera les os ayant donné son nom au Tyrannosaurus rex.\n\nSes parents lui donnèrent le nom d’un patron de cirque, P. T. Barnum. Il ramassait des coquillages fossiles dans les terrains alentour et monta chez lui un musée. À l’université du Kansas, le professeur Samuel Williston l’emmena sur le terrain. En 1896, il rejoignit une équipe du Muséum américain d’histoire naturelle, qui l’engagea l’année suivante.\n\nEn décembre 1898 vint l’appel de la Patagonie. Là-bas, une vague renversa la petite embarcation dans laquelle il longeait la côte. Il gagna la plage accroché à un tonneau. Il envoya à New York 4,5 tonnes d’os de mammifères."
+   ],
+   "l": [
+    {
+     "u": "/explorers/barnum-brown",
+     "n": [
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown"
+     ]
+    }
+   ],
+   "img": "Barnum Brown.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Barnum Brown de casaco de pele comprido, em pé diante de paredões de rocha, em Montana",
+    "Barnum Brown in a long fur coat, standing in front of rock walls, in Montana",
+    "Barnum Brown con un abrigo largo de piel, de pie ante paredes de roca, en Montana",
+    "Barnum Brown en long manteau de fourrure, debout devant des parois rocheuses, dans le Montana"
+   ],
+   "lug": [
+    -95.7,
+    38.8,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e07",
+   "n": "brown",
+   "d": "1902-08-12",
+   "k": "descob",
+   "th": "origens",
+   "imp": 2,
+   "x": [
+    "Do acampamento em Hell Creek, Montana, Barnum Brown conta por carta que achou um carnívoro que ninguém descrevera. Era o Tyrannosaurus rex.",
+    "From his camp at Hell Creek, Montana, Barnum Brown writes that he has found a carnivore no one had described. It was Tyrannosaurus rex.",
+    "Desde el campamento en Hell Creek, Montana, Barnum Brown cuenta por carta que halló un carnívoro que nadie había descrito. Era el Tyrannosaurus rex.",
+    "Du camp de Hell Creek, au Montana, Barnum Brown écrit qu’il a trouvé un carnivore que personne n’avait décrit. C’était le Tyrannosaurus rex."
+   ],
+   "h": [
+    "Brown escreve sobre um carnívoro enorme",
+    "Brown writes of a huge carnivore",
+    "Brown escribe sobre un carnívoro enorme",
+    "Brown écrit au sujet d’un énorme carnivore"
+   ],
+   "lx": [
+    "Do acampamento em Hell Creek, Montana, Barnum Brown conta por carta que achou um carnívoro que ninguém descrevera. Era o Tyrannosaurus rex.\n\nMontana, nos Estados Unidos, tem umas terras rasgadas e sem sombra que se chamam Hell Creek, o riacho do inferno. Brown foi até lá em 1902 e encontrou, num morro de arenito, partes de um carnívoro enorme. Para tirar a rocha de cima, a equipe usava dinamite. Os blocos saíam em carroças puxadas por cavalos.\n\nNuma carta de 12 de agosto de 1902, escrita no acampamento, Brown contou ao chefe que tinha um fêmur, a bacia e vértebras de um carnívoro grande que ninguém descrevera, e que nunca vira nada parecido. A pedra azul em volta era dura demais. Foi preciso voltar em 1905 para acabar. O maior bloco, já desbastado, pesava quase duas toneladas, e seis cavalos o arrastaram para fora da pedreira.\n\nEm 1905, o chefe dele, Henry Osborn, deu nome ao bicho: Tyrannosaurus rex, o rei dos lagartos tiranos. Em 1908, Brown achou outro, bem mais completo e com o crânio. É o que está de pé até hoje no museu de Nova York.",
+    "From his camp at Hell Creek, Montana, Barnum Brown writes that he has found a carnivore no one had described. It was Tyrannosaurus rex.\n\nIn Montana, in the United States, there is a torn, shadeless land called Hell Creek. Brown went there in 1902 and in a hill of sandstone found parts of an enormous meat-eater. To remove the rock above, the crew used dynamite. The blocks left in wagons drawn by horses.\n\nIn a letter of 12 August 1902, written in camp, Brown told his boss that he had a femur, the pelvis and vertebrae of a large meat-eater no one had described, and that he had never seen anything like it. The blue stone around it was terribly hard. He had to go back in 1905 to finish. The largest block, already trimmed, weighed almost two tons, and six horses dragged it out of the quarry.\n\nIn 1905 his boss, Henry Osborn, gave the animal its name: Tyrannosaurus rex, king of the tyrant lizards. In 1908 Brown found another, far more complete and with its skull. It still stands in the New York museum.",
+    "Desde el campamento en Hell Creek, Montana, Barnum Brown cuenta por carta que halló un carnívoro que nadie había descrito. Era el Tyrannosaurus rex.\n\nEn Montana, en los Estados Unidos, hay unas tierras rasgadas y sin sombra que se llaman Hell Creek, el arroyo del infierno. Brown fue hasta allí en 1902 y encontró, en un cerro de arenisca, partes de un carnívoro enorme. Para quitar la roca de encima, el equipo usaba dinamita. Los bloques salían en carretas tiradas por caballos.\n\nEn una carta del 12 de agosto de 1902, escrita en el campamento, Brown contó a su jefe que tenía un fémur, la cadera y vértebras de un carnívoro grande que nadie había descrito, y que nunca había visto nada parecido. La piedra azul de alrededor era durísima. Hubo que volver en 1905 para terminar. El bloque mayor, ya desbastado, pesaba casi dos toneladas, y seis caballos lo arrastraron fuera de la cantera.\n\nEn 1905, su jefe, Henry Osborn, dio nombre al animal: Tyrannosaurus rex, el rey de los lagartos tiranos. En 1908, Brown halló otro, mucho más completo y con el cráneo. Es el que sigue en pie en el museo de Nueva York.",
+    "Du camp de Hell Creek, au Montana, Barnum Brown écrit qu’il a trouvé un carnivore que personne n’avait décrit. C’était le Tyrannosaurus rex.\n\nDans le Montana, aux États-Unis, il existe des terres déchirées et sans ombre appelées Hell Creek, le ruisseau de l’enfer. Brown s’y rendit en 1902 et trouva, dans une colline de grès, des parties d’un énorme carnivore. Pour enlever la roche au-dessus, l’équipe employait la dynamite. Les blocs partaient dans des chariots tirés par des chevaux.\n\nDans une lettre du 12 août 1902, écrite au camp, Brown raconta à son chef qu’il tenait un fémur, le bassin et des vertèbres d’un grand carnivore que personne n’avait décrit, et qu’il n’avait jamais rien vu de pareil. La pierre bleue autour était terriblement dure. Il fallut revenir en 1905 pour finir. Le plus gros bloc, déjà dégrossi, pesait près de deux tonnes, et six chevaux le tirèrent hors de la carrière.\n\nEn 1905, son chef, Henry Osborn, donna son nom à l’animal : Tyrannosaurus rex, le roi des lézards tyrans. En 1908, Brown en trouva un autre, bien plus complet et avec son crâne. C’est celui qui se dresse encore au muséum de New York."
+   ],
+   "l": [
+    {
+     "u": "/explorers/barnum-brown",
+     "n": [
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown"
+     ]
+    },
+    {
+     "u": "/duel-of-ideas/alvarez-officer-dinosaurs",
+     "n": [
+      "O fim dos dinossauros",
+      "The end of the dinosaurs",
+      "El fin de los dinosaurios",
+      "La fin des dinosaures"
+     ]
+    }
+   ],
+   "img": "Tyrannosaurus rex at the American Museum of Natural History.jpg",
+   "a": "Ryan Schwark",
+   "c": "CC0",
+   "alt": [
+    "Cabeça e pescoço do esqueleto de Tyrannosaurus rex, de boca aberta, num museu",
+    "Head and neck of a Tyrannosaurus rex skeleton, jaws open, in a museum",
+    "Cabeza y cuello del esqueleto de Tyrannosaurus rex, con la boca abierta, en un museo",
+    "Tête et cou du squelette de Tyrannosaurus rex, gueule ouverte, dans un musée"
+   ],
+   "lug": [
+    -107.0,
+    47.5,
+    "a"
+   ]
+  },
+  {
+   "id": "lt22-e08",
+   "n": "brown",
+   "d": "1963-02-05",
+   "k": "morte",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Morre em Nova York Barnum Brown, caçador de fósseis do museu americano de história natural.",
+    "Barnum Brown, fossil hunter of the American Museum of Natural History, dies in New York.",
+    "Muere en Nueva York Barnum Brown, cazador de fósiles del museo americano de historia natural.",
+    "Mort à New York de Barnum Brown, chasseur de fossiles du musée américain d’histoire naturelle."
+   ],
+   "h": [
+    "Morre Barnum Brown",
+    "Barnum Brown dies",
+    "Muere Barnum Brown",
+    "Mort de Barnum Brown"
+   ],
+   "lx": [
+    "Morre em Nova York Barnum Brown, caçador de fósseis do museu americano de história natural.\n\nA partir de 1910, Brown foi para Alberta, no Canadá. O rio Red Deer corta paredões cheios de ossos. Ele desceu a água com a equipe, parando para subir as encostas. Logo apareceu um rival, Charles Sternberg, que trabalhava com os filhos para o Canadá. A disputa foi quase sempre amigável, e os dois encheram museus. Em 1912, Brown achou o Corythosaurus, um dinossauro com uma crista em forma de capacete.\n\nOs três tiranossauros dele moram longe um do outro. O de 1900 foi vendido a Londres em 1960. O de 1902, que deu nome à espécie, está em Pittsburgh desde 1941. O de 1908 ficou em Nova York.",
+    "Barnum Brown, fossil hunter of the American Museum of Natural History, dies in New York.\n\nFrom 1910 Brown went to Alberta, in Canada. The Red Deer River cuts through cliffs full of bones. He went down the water with his crew, stopping to climb the slopes. Soon a rival appeared, Charles Sternberg, who worked with his sons for Canada. The contest was mostly friendly, and the two filled museums. In 1912 Brown found Corythosaurus, a dinosaur with a crest shaped like a helmet.\n\nHis three tyrannosaurs live far apart. The one from 1900 was sold to London in 1960. The one from 1902, which gave the species its name, has been in Pittsburgh since 1941. The one from 1908 stayed in New York.",
+    "Muere en Nueva York Barnum Brown, cazador de fósiles del museo americano de historia natural.\n\nDesde 1910, Brown fue a Alberta, en Canadá. El río Red Deer corta paredones llenos de huesos. Bajó por el agua con el equipo, parando para subir las laderas. Pronto apareció un rival, Charles Sternberg, que trabajaba con sus hijos para Canadá. La disputa fue casi siempre amistosa, y los dos llenaron museos. En 1912, Brown halló el Corythosaurus, un dinosaurio con una cresta en forma de casco.\n\nSus tres tiranosaurios viven lejos unos de otros. El de 1900 se vendió a Londres en 1960. El de 1902, que dio nombre a la especie, está en Pittsburgh desde 1941. El de 1908 se quedó en Nueva York.",
+    "Mort à New York de Barnum Brown, chasseur de fossiles du musée américain d’histoire naturelle.\n\nÀ partir de 1910, Brown alla en Alberta, au Canada. La rivière Red Deer entaille des falaises pleines d’os. Il la descendit avec son équipe, s’arrêtant pour gravir les pentes. Un rival apparut bientôt, Charles Sternberg, qui travaillait avec ses fils pour le Canada. La concurrence resta le plus souvent amicale, et tous deux remplirent des musées. En 1912, Brown trouva le Corythosaurus, un dinosaure à la crête en forme de casque.\n\nSes trois tyrannosaures vivent loin les uns des autres. Celui de 1900 fut vendu à Londres en 1960. Celui de 1902, qui donna son nom à l’espèce, est à Pittsburgh depuis 1941. Celui de 1908 resta à New York."
+   ],
+   "l": [
+    {
+     "u": "/explorers/barnum-brown",
+     "n": [
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown",
+      "Barnum Brown"
+     ]
+    }
+   ],
+   "img": "Tyrannosaurus rex at the American Museum of Natural History.jpg",
+   "a": "Ryan Schwark",
+   "c": "CC0",
+   "alt": [
+    "Cabeça e pescoço do esqueleto de Tyrannosaurus rex, de boca aberta, num museu",
+    "Head and neck of a Tyrannosaurus rex skeleton, jaws open, in a museum",
+    "Cabeza y cuello del esqueleto de Tyrannosaurus rex, con la boca abierta, en un museo",
+    "Tête et cou du squelette de Tyrannosaurus rex, gueule ouverte, dans un musée"
+   ],
+   "lug": [
+    -73.97,
+    40.78,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e09",
+   "n": "janssen",
+   "d": "1824-02-22",
+   "k": "nasc",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Nasce em Paris Jules Janssen, astrônomo que correu o mundo atrás de eclipses e pôs um observatório no topo do Mont Blanc.",
+    "Jules Janssen is born in Paris, the astronomer who crossed the world after eclipses and set an observatory on top of Mont Blanc.",
+    "Nace en París Jules Janssen, astrónomo que recorrió el mundo tras los eclipses y puso un observatorio en la cima del Mont Blanc.",
+    "Naissance à Paris de Jules Janssen, astronome qui courut le monde après les éclipses et posa un observatoire au sommet du mont Blanc."
+   ],
+   "h": [
+    "Nasce Jules Janssen",
+    "Jules Janssen is born",
+    "Nace Jules Janssen",
+    "Naissance de Jules Janssen"
+   ],
+   "lx": [
+    "Nasce em Paris Jules Janssen, astrônomo que correu o mundo atrás de eclipses e pôs um observatório no topo do Mont Blanc.\n\nA primeira viagem quase o matou. Em 1857, no Peru, para estudar o campo magnético da Terra, pegou uma disenteria grave e teve de voltar. Onze anos depois estava na Índia, com um aparelho que abre a luz em cores, no telhado da casa de um comerciante de Guntur.\n\nResolveu então pôr um observatório no cume. Gustave Eiffel procurou rocha embaixo da neve, não achou e desistiu. Janssen mandou fazer uma casa de madeira, que carregadores levaram em cerca de 800 viagens. Ficou pronta em 1893, apoiada no gelo. O gelo se mexeu, a casa afundou, e em 1909 foi desmontada.",
+    "Jules Janssen is born in Paris, the astronomer who crossed the world after eclipses and set an observatory on top of Mont Blanc.\n\nHis first journey almost killed him. In 1857 in Peru, where he had gone to study the Earth’s magnetic field, he caught severe dysentery and had to return. Eleven years later he was in India, with an instrument that spreads light into colours, on the roof of a merchant’s house in Guntur.\n\nHe then decided to put an observatory on the summit. Gustave Eiffel looked for rock under the snow, found none and withdrew. Janssen ordered a wooden house, which porters carried up in some 800 loads. It was ready in 1893, resting on the ice. The ice moved, the house sank, and in 1909 it was taken down.",
+    "Nace en París Jules Janssen, astrónomo que recorrió el mundo tras los eclipses y puso un observatorio en la cima del Mont Blanc.\n\nEl primer viaje casi lo mató. En 1857, en Perú, adonde fue a estudiar el campo magnético de la Tierra, contrajo una disentería grave y tuvo que volver. Once años después estaba en la India, con un aparato que abre la luz en colores, en el tejado de la casa de un comerciante de Guntur.\n\nDecidió entonces poner un observatorio en la cumbre. Gustave Eiffel buscó roca debajo de la nieve, no la halló y desistió. Janssen encargó una casa de madera, que los porteadores subieron en unos 800 viajes. Estuvo lista en 1893, apoyada en el hielo. El hielo se movió, la casa se hundió, y en 1909 la desmontaron.",
+    "Naissance à Paris de Jules Janssen, astronome qui courut le monde après les éclipses et posa un observatoire au sommet du mont Blanc.\n\nLe premier voyage faillit le tuer. En 1857, au Pérou, où il était allé étudier le champ magnétique de la Terre, il fut atteint d’une grave dysenterie et dut rentrer. Onze ans plus tard, il était en Inde, avec un instrument qui étale la lumière en couleurs, sur le toit de la maison d’un marchand de Guntur.\n\nIl décida alors d’installer un observatoire au sommet. Gustave Eiffel chercha de la roche sous la neige, n’en trouva pas et renonça. Janssen fit faire une maison de bois, que des porteurs montèrent en quelque 800 charges. Elle fut prête en 1893, posée sur la glace. La glace bougea, la maison s’enfonça, et en 1909 on la démonta."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jules-janssen",
+     "n": [
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen"
+     ]
+    },
+    {
+     "u": "/destinations/mont-blanc-chamonix",
+     "n": [
+      "Mont Blanc e Chamonix",
+      "Mont Blanc and Chamonix",
+      "Mont Blanc y Chamonix",
+      "Mont-Blanc et Chamonix"
+     ]
+    }
+   ],
+   "img": "Jules Janssen 2.jpg",
+   "a": "Culver Pictures",
+   "c": "Public domain",
+   "alt": [
+    "Retrato de Jules Janssen já idoso, de barba branca e braços cruzados, olhando para o lado",
+    "Portrait of Jules Janssen in old age, with a white beard and folded arms, looking to one side",
+    "Retrato de Jules Janssen ya mayor, con barba blanca y brazos cruzados, mirando hacia un lado",
+    "Portrait de Jules Janssen âgé, barbe blanche et bras croisés, le regard de côté"
+   ],
+   "lug": [
+    2.35,
+    48.86,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e10",
+   "n": "janssen",
+   "d": "1868-08-18",
+   "k": "descob",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "Em Guntur, na Índia, Jules Janssen observa o eclipse total. No dia seguinte, consegue ver as labaredas do Sol sem eclipse.",
+    "At Guntur, India, Jules Janssen observes the total eclipse. The next day he manages to see the Sun’s flames without one.",
+    "En Guntur, India, Jules Janssen observa el eclipse total. Al día siguiente logra ver las llamaradas del Sol sin eclipse.",
+    "À Guntur, en Inde, Jules Janssen observe l’éclipse totale. Le lendemain, il parvient à voir les flammes du Soleil sans éclipse."
+   ],
+   "h": [
+    "O eclipse de Guntur",
+    "The Guntur eclipse",
+    "El eclipse de Guntur",
+    "L’éclipse de Guntur"
+   ],
+   "lx": [
+    "Em Guntur, na Índia, Jules Janssen observa o eclipse total. No dia seguinte, consegue ver as labaredas do Sol sem eclipse.\n\nQuando a Lua cobriu o Sol, as labaredas da borda mostraram linhas muito brilhantes. Uma era amarela. Janssen pensou que, sendo tão fortes, daria para vê-las sem eclipse. Na manhã seguinte tentou, e deu certo. Em outubro, em Londres, Norman Lockyer chegou sozinho ao mesmo método. A Academia de Paris dividiu o mérito entre os dois. A linha amarela era do hélio, nome dado por Lockyer, e o gás só foi achado na Terra em 1895.\n\nEle não estava só na Índia. O inglês James Tennant observava ali mesmo, em Guntur. Mais ao norte, em Machilipatnam, Norman Pogson, do observatório de Madras, anotou que a linha amarela não batia direito com a do sódio. O relatório dele quase ninguém leu, e só em nossos dias esse trabalho foi reconhecido. As cartas de Janssen e de Lockyer foram lidas na mesma sessão da Academia, em 26 de outubro.",
+    "At Guntur, India, Jules Janssen observes the total eclipse. The next day he manages to see the Sun’s flames without one.\n\nWhen the Moon covered the Sun, the flames at its edge showed very bright lines. One was yellow. Janssen thought that lines so strong could be seen without an eclipse. The next morning he tried, and it worked. In October, in London, Norman Lockyer reached the same method on his own. The Paris Academy shared the credit between the two. The yellow line belonged to helium, a name given by Lockyer, and the gas was found on Earth only in 1895.\n\nHe was not alone in India. The Englishman James Tennant was observing in Guntur itself. Further north, at Machilipatnam, Norman Pogson of the Madras observatory noted that the yellow line did not quite match that of sodium. Hardly anyone read his report, and only in our own day has the work been recognised. The letters of Janssen and Lockyer were read at the same session of the Academy, on 26 October.",
+    "En Guntur, India, Jules Janssen observa el eclipse total. Al día siguiente logra ver las llamaradas del Sol sin eclipse.\n\nCuando la Luna cubrió el Sol, las llamaradas del borde mostraron líneas muy brillantes. Una era amarilla. Janssen pensó que, siendo tan fuertes, se podrían ver sin eclipse. A la mañana siguiente lo intentó, y funcionó. En octubre, en Londres, Norman Lockyer llegó por su cuenta al mismo método. La Academia de París repartió el mérito entre los dos. La línea amarilla era del helio, nombre que le dio Lockyer, y el gas solo se halló en la Tierra en 1895.\n\nNo estaba solo en la India. El inglés James Tennant observaba allí mismo, en Guntur. Más al norte, en Machilipatnam, Norman Pogson, del observatorio de Madrás, anotó que la línea amarilla no coincidía del todo con la del sodio. Su informe casi nadie lo leyó, y solo en nuestros días se ha reconocido ese trabajo. Las cartas de Janssen y de Lockyer se leyeron en la misma sesión de la Academia, el 26 de octubre.",
+    "À Guntur, en Inde, Jules Janssen observe l’éclipse totale. Le lendemain, il parvient à voir les flammes du Soleil sans éclipse.\n\nQuand la Lune couvrit le Soleil, les flammes du bord montrèrent des raies très brillantes. L’une était jaune. Janssen se dit que des raies si fortes devaient se voir sans éclipse. Le lendemain matin, il essaya, et cela marcha. En octobre, à Londres, Norman Lockyer arriva seul à la même méthode. L’Académie de Paris partagea le mérite entre eux. La raie jaune était celle de l’hélium, nom donné par Lockyer, et le gaz ne fut trouvé sur Terre qu’en 1895.\n\nIl n’était pas seul en Inde. L’Anglais James Tennant observait à Guntur même. Plus au nord, à Machilipatnam, Norman Pogson, de l’observatoire de Madras, nota que la raie jaune ne coïncidait pas tout à fait avec celle du sodium. Presque personne ne lut son rapport, et ce travail n’a été reconnu que de nos jours. Les lettres de Janssen et de Lockyer furent lues à la même séance de l’Académie, le 26 octobre."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jules-janssen",
+     "n": [
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen"
+     ]
+    }
+   ],
+   "img": "Total Solar Eclipse Observed from India in 1868 - DPLA - af7b9696f192fd020cfe5701dcb4a436.jpg",
+   "a": "James Tennant",
+   "c": "Public domain",
+   "alt": [
+    "Página de livro antigo com duas imagens do eclipse de 1868: o disco preto da Lua com pontos de luz na borda",
+    "Page of an old book with two images of the 1868 eclipse: the black disc of the Moon with points of light at its edge",
+    "Página de un libro antiguo con dos imágenes del eclipse de 1868: el disco negro de la Luna con puntos de luz en el borde",
+    "Page d’un livre ancien avec deux images de l’éclipse de 1868 : le disque noir de la Lune, avec des points de lumière au bord"
+   ],
+   "lug": [
+    80.45,
+    16.3,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e11",
+   "n": "janssen",
+   "d": "1870-12-02",
+   "k": "voo",
+   "th": "ceu",
+   "imp": 3,
+   "x": [
+    "Com Paris cercada, Jules Janssen foge no balão Volta para ver um eclipse na Argélia. No dia, as nuvens cobriram o céu.",
+    "With Paris under siege, Jules Janssen escapes in the balloon Volta to see an eclipse in Algeria. On the day, clouds covered the sky.",
+    "Con París sitiada, Jules Janssen escapa en el globo Volta para ver un eclipse en Argelia. Ese día, las nubes cubrieron el cielo.",
+    "Paris étant assiégé, Jules Janssen s’échappe dans le ballon Volta pour voir une éclipse en Algérie. Le jour venu, les nuages couvrirent le ciel."
+   ],
+   "h": [
+    "Janssen sai de Paris de balão",
+    "Janssen leaves Paris by balloon",
+    "Janssen sale de París en globo",
+    "Janssen quitte Paris en ballon"
+   ],
+   "lx": [
+    "Com Paris cercada, Jules Janssen foge no balão Volta para ver um eclipse na Argélia. No dia, as nuvens cobriram o céu.\n\nEm 1870, o exército prussiano cercava Paris, e um eclipse passaria pela Argélia no dia 22 de dezembro. Os prussianos ofereceram a Janssen passagem livre. Ele preferiu não aceitar o favor. Às seis da manhã do dia 2, subiu no balão Volta com um ajudante e os instrumentos.\n\nJanssen nunca tinha pilotado. Leu o que achou sobre balões e levou um marinheiro moço como ajudante. Os alemães tinham avisado que atirariam e que, se o pegassem, o tratariam como espião.\n\nOs soldados atiraram, sem acertar. O vento o levou por uns 360 quilômetros em cinco horas, e o balão desceu num campo, já perto do Atlântico. Camponeses deram aos dois um almoço de frango. Janssen seguiu até Orã. No dia do eclipse, o céu ficou coberto de nuvens.",
+    "With Paris under siege, Jules Janssen escapes in the balloon Volta to see an eclipse in Algeria. On the day, clouds covered the sky.\n\nIn 1870 the Prussian army was besieging Paris, and an eclipse would cross Algeria on 22 December. The Prussians offered Janssen free passage. He chose not to accept the favour. At six in the morning on the 2nd he went up in the balloon Volta with one companion and his instruments.\n\nJanssen had never piloted a balloon. He read what he could find on the subject and took a young sailor as his assistant. The Germans had warned that they would shoot, and that if they caught him they would treat him as a spy.\n\nThe soldiers fired and missed. The wind carried him some 360 kilometres in five hours, and the balloon came down in a field, already near the Atlantic. Farmers gave the two men a lunch of roast chicken. Janssen went on to Oran. On the day of the eclipse the sky was covered with clouds.",
+    "Con París sitiada, Jules Janssen escapa en el globo Volta para ver un eclipse en Argelia. Ese día, las nubes cubrieron el cielo.\n\nEn 1870, el ejército prusiano cercaba París, y un eclipse pasaría por Argelia el 22 de diciembre. Los prusianos ofrecieron a Janssen paso libre. Él prefirió no aceptar el favor. A las seis de la mañana del día 2 subió en el globo Volta con un ayudante y los instrumentos.\n\nJanssen nunca había pilotado un globo. Leyó lo que encontró sobre el tema y llevó a un joven marinero como ayudante. Los alemanes habían avisado de que dispararían y de que, si lo atrapaban, lo tratarían como espía.\n\nLos soldados dispararon, sin acertar. El viento lo llevó unos 360 kilómetros en cinco horas, y el globo bajó en un campo, ya cerca del Atlántico. Unos campesinos dieron a los dos un almuerzo de pollo. Janssen siguió hasta Orán. El día del eclipse, el cielo se cubrió de nubes.",
+    "Paris étant assiégé, Jules Janssen s’échappe dans le ballon Volta pour voir une éclipse en Algérie. Le jour venu, les nuages couvrirent le ciel.\n\nEn 1870, l’armée prussienne assiégeait Paris, et une éclipse devait passer sur l’Algérie le 22 décembre. Les Prussiens offrirent à Janssen le libre passage. Il préféra ne pas accepter cette faveur. À six heures du matin, le 2, il s’éleva dans le ballon Volta avec un compagnon et ses instruments.\n\nJanssen n’avait jamais piloté. Il lut ce qu’il trouva sur les ballons et prit un jeune marin comme aide. Les Allemands avaient prévenu qu’ils tireraient et que, s’ils le prenaient, ils le traiteraient en espion.\n\nLes soldats tirèrent, sans l’atteindre. Le vent l’emporta sur quelque 360 kilomètres en cinq heures, et le ballon se posa dans un champ, déjà près de l’Atlantique. Des paysans offrirent aux deux hommes un déjeuner de poulet. Janssen poursuivit jusqu’à Oran. Le jour de l’éclipse, le ciel se couvrit de nuages."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jules-janssen",
+     "n": [
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen"
+     ]
+    },
+    {
+     "u": "/explorers/auguste-piccard",
+     "n": [
+      "Auguste Piccard",
+      "Auguste Piccard",
+      "Auguste Piccard",
+      "Auguste Piccard"
+     ]
+    }
+   ],
+   "img": "Jules Janssen 2.jpg",
+   "a": "Culver Pictures",
+   "c": "Public domain",
+   "alt": [
+    "Retrato de Jules Janssen já idoso, de barba branca e braços cruzados, olhando para o lado",
+    "Portrait of Jules Janssen in old age, with a white beard and folded arms, looking to one side",
+    "Retrato de Jules Janssen ya mayor, con barba blanca y brazos cruzados, mirando hacia un lado",
+    "Portrait de Jules Janssen âgé, barbe blanche et bras croisés, le regard de côté"
+   ],
+   "lug": [
+    2.35,
+    48.86,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e12",
+   "n": "janssen",
+   "d": "1874-12-09",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 2,
+   "x": [
+    "Em Nagasaki, a equipe de Jules Janssen fotografa a passagem de Vênus. O brasileiro Francisco Antônio de Almeida Júnior opera o revólver fotográfico.",
+    "In Nagasaki, Jules Janssen’s team photographs the transit of Venus. The Brazilian Francisco Antônio de Almeida Júnior operates the photographic revolver.",
+    "En Nagasaki, el equipo de Jules Janssen fotografía el paso de Venus. El brasileño Francisco Antônio de Almeida Júnior maneja el revólver fotográfico.",
+    "À Nagasaki, l’équipe de Jules Janssen photographie le passage de Vénus. Le Brésilien Francisco Antônio de Almeida Júnior manœuvre le revolver photographique."
+   ],
+   "h": [
+    "Vênus passa diante do Sol",
+    "Venus crosses the Sun",
+    "Venus pasa delante del Sol",
+    "Vénus passe devant le Soleil"
+   ],
+   "lx": [
+    "Em Nagasaki, a equipe de Jules Janssen fotografa a passagem de Vênus. O brasileiro Francisco Antônio de Almeida Júnior opera o revólver fotográfico.\n\nEm 1874, em Nagasaki, no Japão, fotografou a passagem de Vênus diante do Sol com um aparelho que ele mesmo inventou, o revólver fotográfico. Dois anos depois instalou-se em Meudon, perto de Paris, num observatório feito para estudar o Sol.\n\nNo Japão, em 9 de dezembro de 1874, quem trabalhou com o revólver fotográfico foi um brasileiro de 23 anos, Francisco Antônio de Almeida Júnior. Ele estudava em Paris e entrou na equipe de Janssen. A viagem de navio levou 48 dias. O aparelho girava uma placa redonda e fazia 48 fotos em 72 segundos. Almeida contou tudo num livro de 1878. É tido como o primeiro cidadão brasileiro a visitar o Japão.",
+    "In Nagasaki, Jules Janssen’s team photographs the transit of Venus. The Brazilian Francisco Antônio de Almeida Júnior operates the photographic revolver.\n\nIn 1874, at Nagasaki in Japan, he photographed the passage of Venus in front of the Sun with a device of his own invention, the photographic revolver. Two years later he settled at Meudon, near Paris, in an observatory made to study the Sun.\n\nIn Japan, on 9 December 1874, the photographic revolver was worked by a Brazilian of 23, Francisco Antônio de Almeida Júnior. He was studying in Paris and joined Janssen’s team. The voyage took 48 days. The device turned a round plate and took 48 pictures in 72 seconds. Almeida told the story in a book of 1878. He is held to be the first Brazilian citizen to visit Japan.",
+    "En Nagasaki, el equipo de Jules Janssen fotografía el paso de Venus. El brasileño Francisco Antônio de Almeida Júnior maneja el revólver fotográfico.\n\nEn 1874, en Nagasaki, Japón, fotografió el paso de Venus por delante del Sol con un aparato inventado por él mismo, el revólver fotográfico. Dos años después se instaló en Meudon, cerca de París, en un observatorio hecho para estudiar el Sol.\n\nEn Japón, el 9 de diciembre de 1874, quien manejó el revólver fotográfico fue un brasileño de 23 años, Francisco Antônio de Almeida Júnior. Estudiaba en París y entró en el equipo de Janssen. El viaje en barco llevó 48 días. El aparato giraba una placa redonda y hacía 48 fotos en 72 segundos. Almeida lo contó todo en un libro de 1878. Se le considera el primer ciudadano brasileño en visitar Japón.",
+    "À Nagasaki, l’équipe de Jules Janssen photographie le passage de Vénus. Le Brésilien Francisco Antônio de Almeida Júnior manœuvre le revolver photographique.\n\nEn 1874, à Nagasaki, au Japon, il photographia le passage de Vénus devant le Soleil avec un appareil de son invention, le revolver photographique. Deux ans plus tard, il s’installa à Meudon, près de Paris, dans un observatoire fait pour étudier le Soleil.\n\nAu Japon, le 9 décembre 1874, c’est un Brésilien de 23 ans, Francisco Antônio de Almeida Júnior, qui se servit du revolver photographique. Il étudiait à Paris et rejoignit l’équipe de Janssen. Le voyage en bateau dura 48 jours. L’appareil faisait tourner une plaque ronde et prenait 48 images en 72 secondes. Almeida raconta tout dans un livre de 1878. On le tient pour le premier citoyen brésilien à avoir visité le Japon."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jules-janssen",
+     "n": [
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen"
+     ]
+    }
+   ],
+   "img": "Jules Janssen 2.jpg",
+   "a": "Culver Pictures",
+   "c": "Public domain",
+   "alt": [
+    "Retrato de Jules Janssen já idoso, de barba branca e braços cruzados, olhando para o lado",
+    "Portrait of Jules Janssen in old age, with a white beard and folded arms, looking to one side",
+    "Retrato de Jules Janssen ya mayor, con barba blanca y brazos cruzados, mirando hacia un lado",
+    "Portrait de Jules Janssen âgé, barbe blanche et bras croisés, le regard de côté"
+   ],
+   "lug": [
+    129.87,
+    32.75,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e13",
+   "n": "janssen",
+   "d": "1907-12-23",
+   "k": "morte",
+   "th": "ciencia",
+   "imp": 1,
+   "x": [
+    "Morre em Meudon, perto de Paris, Jules Janssen, que fotografou o Sol por quase trinta anos.",
+    "Jules Janssen dies in Meudon, near Paris. He had photographed the Sun for almost thirty years.",
+    "Muere en Meudon, cerca de París, Jules Janssen, que fotografió el Sol durante casi treinta años.",
+    "Mort à Meudon, près de Paris, de Jules Janssen, qui photographia le Soleil pendant près de trente ans."
+   ],
+   "h": [
+    "Morre Jules Janssen",
+    "Jules Janssen dies",
+    "Muere Jules Janssen",
+    "Mort de Jules Janssen"
+   ],
+   "lx": [
+    "Morre em Meudon, perto de Paris, Jules Janssen, que fotografou o Sol por quase trinta anos.\n\nEm Meudon, Janssen fotografou o Sol por quase trinta anos. São umas 6 mil chapas, algumas com exposição de um milésimo de segundo ou menos. Nelas se vê a superfície granulada, como arroz cozido.\n\nJanssen queria saber se o oxigênio que via na luz do Sol era de lá ou do nosso ar. A resposta estava no alto. Em 1888 foi carregado até os Grands Mulets, a 3.050 metros, numa cadeira presa a uma escada. Em agosto de 1890, doze guias puxaram o trenó dele até o topo do Mont Blanc. Lá em cima, o sinal era mais fraco: o oxigênio, em grande parte, era do nosso ar. Como não sumia de todo, a dúvida não se fechou ali.",
+    "Jules Janssen dies in Meudon, near Paris. He had photographed the Sun for almost thirty years.\n\nAt Meudon Janssen photographed the Sun for almost thirty years. There are some 6,000 plates, some exposed for a thousandth of a second or less. They show the grainy surface, like cooked rice.\n\nJanssen wanted to know whether the oxygen he saw in sunlight came from the Sun or from our air. The answer lay higher up. In 1888 he was carried to the Grands Mulets, at 3,050 metres, in a chair fixed to a ladder. In August 1890 twelve guides pulled his sledge to the top of Mont Blanc. Up there the signal was weaker: most of the oxygen belonged to our air. As it did not vanish altogether, the doubt was not settled there.",
+    "Muere en Meudon, cerca de París, Jules Janssen, que fotografió el Sol durante casi treinta años.\n\nEn Meudon, Janssen fotografió el Sol durante casi treinta años. Son unas 6 mil placas, algunas con exposición de una milésima de segundo o menos. En ellas se ve la superficie granulada, como arroz cocido.\n\nJanssen quería saber si el oxígeno que veía en la luz del Sol era de allí o de nuestro aire. La respuesta estaba en lo alto. En 1888 lo cargaron hasta los Grands Mulets, a 3.050 metros, en una silla sujeta a una escalera. En agosto de 1890, doce guías tiraron de su trineo hasta la cima del Mont Blanc. Allá arriba, la señal era más débil: el oxígeno, en gran parte, era de nuestro aire. Como no desaparecía del todo, la duda no se cerró allí.",
+    "Mort à Meudon, près de Paris, de Jules Janssen, qui photographia le Soleil pendant près de trente ans.\n\nÀ Meudon, Janssen photographia le Soleil pendant près de trente ans. On compte environ 6 000 plaques, certaines exposées un millième de seconde ou moins. On y voit la surface granuleuse, comme du riz cuit.\n\nJanssen voulait savoir si l’oxygène visible dans la lumière du Soleil venait de l’astre ou de notre air. La réponse était en altitude. En 1888, on le porta jusqu’aux Grands Mulets, à 3 050 mètres, sur une chaise fixée à une échelle. En août 1890, douze guides tirèrent son traîneau jusqu’au sommet du mont Blanc. Là-haut, le signal était plus faible : l’oxygène était, pour l’essentiel, celui de notre air. Comme il ne disparaissait pas tout à fait, le doute ne fut pas levé là."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jules-janssen",
+     "n": [
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen",
+      "Jules Janssen"
+     ]
+    }
+   ],
+   "img": "Jules Janssen 2.jpg",
+   "a": "Culver Pictures",
+   "c": "Public domain",
+   "alt": [
+    "Retrato de Jules Janssen já idoso, de barba branca e braços cruzados, olhando para o lado",
+    "Portrait of Jules Janssen in old age, with a white beard and folded arms, looking to one side",
+    "Retrato de Jules Janssen ya mayor, con barba blanca y brazos cruzados, mirando hacia un lado",
+    "Portrait de Jules Janssen âgé, barbe blanche et bras croisés, le regard de côté"
+   ],
+   "lug": [
+    2.24,
+    48.8,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e14",
+   "n": "clack",
+   "d": "1947-11-03",
+   "k": "nasc",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Nasce em Manchester Jennifer Clack, paleontóloga que mostrou como os animais ganharam pernas ainda dentro da água.",
+    "Jennifer Clack is born in Manchester, the palaeontologist who showed that animals gained legs while still in the water.",
+    "Nace en Mánchester Jennifer Clack, paleontóloga que mostró cómo los animales tuvieron patas aún dentro del agua.",
+    "Naissance à Manchester de Jennifer Clack, paléontologue qui montra que les animaux eurent des pattes alors qu’ils vivaient encore dans l’eau."
+   ],
+   "h": [
+    "Nasce Jennifer Clack",
+    "Jennifer Clack is born",
+    "Nace Jennifer Clack",
+    "Naissance de Jennifer Clack"
+   ],
+   "lx": [
+    "Nasce em Manchester Jennifer Clack, paleontóloga que mostrou como os animais ganharam pernas ainda dentro da água.\n\nQuando menina, passava as férias procurando fósseis. Em Lyme Regis quis achar um ictiossauro e nunca achou. O doutorado, começado em 1978 com Alec Panchen, foi sobre um bicho das minas de carvão. Num ossinho do ouvido ela viu que os primeiros animais de quatro patas provavelmente não tinham tímpano.\n\nEm 1986, foi ver uma coleção guardada noutro museu da cidade, o Sedgwick. Eram pedras que uma expedição tinha trazido do leste da Groenlândia anos antes. Juntando os pedaços, viu vários crânios de Acanthostega, um animal de que só se conheciam dois tetos de crânio. Os blocos se encaixavam: os bichos tinham ficado amontoados na mesma rocha.",
+    "Jennifer Clack is born in Manchester, the palaeontologist who showed that animals gained legs while still in the water.\n\nAs a girl she spent her holidays looking for fossils. At Lyme Regis she wanted to find an ichthyosaur and never did. Her doctorate, begun in 1978 with Alec Panchen, was about an animal from the coal mines. In a tiny ear bone she saw that the first four-legged animals probably had no eardrum.\n\nIn 1986 she went to see a collection kept in another museum in the city, the Sedgwick. It held rocks that an expedition had brought from East Greenland years before. Fitting the pieces together, she saw several skulls of Acanthostega, an animal known only from two skull roofs. The blocks matched: the creatures had been packed together in the same rock.",
+    "Nace en Mánchester Jennifer Clack, paleontóloga que mostró cómo los animales tuvieron patas aún dentro del agua.\n\nDe niña pasaba las vacaciones buscando fósiles. En Lyme Regis quiso hallar un ictiosaurio y nunca lo halló. El doctorado, empezado en 1978 con Alec Panchen, trató de un animal de las minas de carbón. En un huesecillo del oído vio que los primeros animales de cuatro patas probablemente no tenían tímpano.\n\nEn 1986 fue a ver una colección guardada en otro museo de la ciudad, el Sedgwick. Eran piedras que una expedición había traído del este de Groenlandia años antes. Juntando los trozos, vio varios cráneos de Acanthostega, un animal del que solo se conocían dos techos de cráneo. Los bloques encajaban: los animales habían quedado amontonados en la misma roca.",
+    "Naissance à Manchester de Jennifer Clack, paléontologue qui montra que les animaux eurent des pattes alors qu’ils vivaient encore dans l’eau.\n\nEnfant, elle passait ses vacances à chercher des fossiles. À Lyme Regis, elle voulait trouver un ichtyosaure et n’en trouva jamais. Sa thèse, commencée en 1978 avec Alec Panchen, portait sur un animal des mines de charbon. Dans un petit os de l’oreille, elle vit que les premiers animaux à quatre pattes n’avaient sans doute pas de tympan.\n\nEn 1986, elle alla voir une collection conservée dans un autre musée de la ville, le Sedgwick. C’étaient des pierres rapportées de l’est du Groenland par une expédition, des années plus tôt. En assemblant les morceaux, elle vit plusieurs crânes d’Acanthostega, un animal dont on ne connaissait que deux toits de crâne. Les blocs s’emboîtaient : les bêtes s’étaient entassées dans la même roche."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jennifer-clack",
+     "n": [
+      "Jennifer Clack",
+      "Jennifer Clack",
+      "Jennifer Clack",
+      "Jennifer Clack"
+     ]
+    }
+   ],
+   "img": "Acanthostega gunnari - head.JPG",
+   "a": "Ghedoghedo",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Cabeça fóssil de Acanthostega, baixa e larga, num suporte de museu",
+    "Fossil head of Acanthostega, low and broad, on a museum mount",
+    "Cabeza fósil de Acanthostega, baja y ancha, en un soporte de museo",
+    "Tête fossile d’Acanthostega, basse et large, sur un support de musée"
+   ],
+   "lug": [
+    -2.24,
+    53.48,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e15",
+   "n": "clack",
+   "d": "2020-03-26",
+   "k": "morte",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Morre, aos 72 anos, Jennifer Clack, da Universidade de Cambridge. Os seus Acanthostega, da Groenlândia, tinham oito dedos.",
+    "Jennifer Clack, of the University of Cambridge, dies at 72. Her Acanthostega, from Greenland, had eight fingers.",
+    "Muere, a los 72 años, Jennifer Clack, de la Universidad de Cambridge. Sus Acanthostega, de Groenlandia, tenían ocho dedos.",
+    "Mort, à 72 ans, de Jennifer Clack, de l’université de Cambridge. Ses Acanthostega, du Groenland, avaient huit doigts."
+   ],
+   "h": [
+    "Morre Jennifer Clack",
+    "Jennifer Clack dies",
+    "Muere Jennifer Clack",
+    "Mort de Jennifer Clack"
+   ],
+   "lx": [
+    "Morre, aos 72 anos, Jennifer Clack, da Universidade de Cambridge. Os seus Acanthostega, da Groenlândia, tinham oito dedos.\n\nA expedição era dinamarquesa e britânica, e o chefe era Svend Bendix-Almgreen, de Copenhague. Procuraram uns dez dias. Chegaram a pensar que estavam na montanha errada. O lugar ficava um pouco mais baixo do que o caderno dizia, por volta dos 800 metros. A subida levava quatro horas no começo e duas e meia no fim. Trabalhavam numa encosta muito inclinada, tentando não deixar nada rolar. Trouxeram cerca de uma tonelada de pedra.\n\nUm dos esqueletos, quase completo, ganhou o apelido de Boris. Limpar a rocha levou anos. Em 1990, com Michael Coates, ela publicou a surpresa: Acanthostega tinha oito dedos, e o seu vizinho Ichthyostega, sete. Todo mundo achava que cinco era o número de sempre.",
+    "Jennifer Clack, of the University of Cambridge, dies at 72. Her Acanthostega, from Greenland, had eight fingers.\n\nThe expedition was Danish and British, and its leader was Svend Bendix-Almgreen, of Copenhagen. They searched for about ten days. At one point they thought they were on the wrong mountain. The spot was a little lower than the notebook said, at about 800 metres. The climb took four hours at first and two and a half by the end. They worked on a very steep slope, trying not to let anything roll away. They brought back about a ton of rock.\n\nOne of the skeletons, almost complete, was nicknamed Boris. Clearing the rock took years. In 1990, with Michael Coates, she published the surprise: Acanthostega had eight digits, and its neighbour Ichthyostega seven. Everyone had thought that five was the number from the start.",
+    "Muere, a los 72 años, Jennifer Clack, de la Universidad de Cambridge. Sus Acanthostega, de Groenlandia, tenían ocho dedos.\n\nLa expedición era danesa y británica, y el jefe era Svend Bendix-Almgreen, de Copenhague. Buscaron unos diez días. Llegaron a pensar que estaban en la montaña equivocada. El lugar estaba algo más abajo de lo que decía el cuaderno, hacia los 800 metros. La subida llevaba cuatro horas al principio y dos y media al final. Trabajaban en una ladera muy inclinada, procurando que nada rodara. Trajeron cerca de una tonelada de piedra.\n\nUno de los esqueletos, casi completo, recibió el apodo de Boris. Limpiar la roca llevó años. En 1990, con Michael Coates, publicó la sorpresa: Acanthostega tenía ocho dedos, y su vecino Ichthyostega, siete. Todos creían que cinco era el número de siempre.",
+    "Mort, à 72 ans, de Jennifer Clack, de l’université de Cambridge. Ses Acanthostega, du Groenland, avaient huit doigts.\n\nL’expédition était danoise et britannique, et son chef était Svend Bendix-Almgreen, de Copenhague. Ils cherchèrent une dizaine de jours. Ils crurent même s’être trompés de montagne. L’endroit se trouvait un peu plus bas que ne le disait le carnet, vers 800 mètres. La montée prenait quatre heures au début, deux heures et demie à la fin. Ils travaillaient sur une pente très raide, en tâchant de ne rien laisser rouler. Ils rapportèrent environ une tonne de roche.\n\nL’un des squelettes, presque complet, fut surnommé Boris. Dégager la roche prit des années. En 1990, avec Michael Coates, elle publia la surprise : Acanthostega avait huit doigts, et son voisin Ichthyostega, sept. Tout le monde croyait que cinq était le nombre d’origine."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jennifer-clack",
+     "n": [
+      "Jennifer Clack",
+      "Jennifer Clack",
+      "Jennifer Clack",
+      "Jennifer Clack"
+     ]
+    },
+    {
+     "u": "/destinations/northeast-greenland-national-park",
+     "n": [
+      "Nordeste da Groenlândia",
+      "Northeast Greenland",
+      "Noreste de Groenlandia",
+      "Nord-est du Groenland"
+     ]
+    }
+   ],
+   "img": "Acanthostega model.jpg",
+   "a": "Günter Bechly",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Modelo de Acanthostega nadando, com corpo de salamandra, patas com muitos dedos e cauda larga, diante de um fundo de mar",
+    "Model of Acanthostega swimming, with a salamander-like body, many-toed feet and a broad tail, against an underwater backdrop",
+    "Modelo de Acanthostega nadando, con cuerpo de salamandra, patas de muchos dedos y cola ancha, ante un fondo submarino",
+    "Modèle d’Acanthostega en train de nager, au corps de salamandre, aux pattes à nombreux doigts et à la queue large, devant un décor sous-marin"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt22-e16",
+   "n": "sullivan",
+   "d": "2020-06-07",
+   "k": "marco",
+   "th": "oceanos",
+   "imp": 3,
+   "x": [
+    "Kathryn Sullivan desce ao fundo da fossa das Marianas com Victor Vescovo. É a primeira pessoa com os dois feitos: sair ao espaço e chegar ali.",
+    "Kathryn Sullivan goes down to the bottom of the Mariana Trench with Victor Vescovo. She is the first person to walk in space and to reach that point.",
+    "Kathryn Sullivan baja al fondo de la fosa de las Marianas con Victor Vescovo. Es la primera persona que salió al espacio y llegó también hasta allí.",
+    "Kathryn Sullivan descend au fond de la fosse des Mariannes avec Victor Vescovo. Elle est la première personne à être sortie dans l’espace et à atteindre ce point."
+   ],
+   "h": [
+    "Do espaço ao fundo do mar",
+    "From space to the sea floor",
+    "Del espacio al fondo del mar",
+    "De l’espace au fond de la mer"
+   ],
+   "lx": [
+    "Kathryn Sullivan desce ao fundo da fossa das Marianas com Victor Vescovo. É a primeira pessoa com os dois feitos: sair ao espaço e chegar ali.\n\nEm junho de 2020, o explorador Victor Vescovo a convidou para descer com ele no submersível Limiting Factor. Foram quatro horas até o fundo da fossa das Marianas, onde Don Walsh e Jacques Piccard tinham chegado em 1960. Só homens tinham estado ali. De volta ao navio, eles telefonaram para a Estação Espacial.\n\nOs instrumentos marcaram 10.915 metros. Os dois ficaram cerca de uma hora e meia no fundo, fotografando, e levaram mais quatro para subir. Ela comparou a paisagem com a da Lua. Foi a oitava pessoa a chegar àquele ponto. Na conversa com a Estação Espacial, falou-se de uma coisa em comum: tanto a cápsula dos astronautas quanto o submersível eram feitos para usar muitas vezes.",
+    "Kathryn Sullivan goes down to the bottom of the Mariana Trench with Victor Vescovo. She is the first person to walk in space and to reach that point.\n\nIn June 2020 the explorer Victor Vescovo invited her to go down with him in the submersible Limiting Factor. It took four hours to reach the bottom of the Mariana Trench, where Don Walsh and Jacques Piccard had arrived in 1960. Only men had been there. Back on the ship, they telephoned the Space Station.\n\nThe gauges read 10,915 metres. The two spent about an hour and a half on the bottom taking pictures, and four more hours coming up. She compared the landscape to that of the Moon. She was the eighth person to reach that point. In the talk with the Space Station they spoke of something in common: both the astronauts’ capsule and the submersible were built to be used many times.",
+    "Kathryn Sullivan baja al fondo de la fosa de las Marianas con Victor Vescovo. Es la primera persona que salió al espacio y llegó también hasta allí.\n\nEn junio de 2020, el explorador Victor Vescovo la invitó a bajar con él en el sumergible Limiting Factor. Fueron cuatro horas hasta el fondo de la fosa de las Marianas, donde Don Walsh y Jacques Piccard habían llegado en 1960. Solo hombres habían estado allí. De vuelta en el barco, llamaron por teléfono a la Estación Espacial.\n\nLos instrumentos marcaron 10.915 metros. Los dos pasaron cerca de una hora y media en el fondo, sacando fotos, y tardaron otras cuatro en subir. Ella comparó el paisaje con el de la Luna. Fue la octava persona en llegar a ese punto. En la charla con la Estación Espacial hablaron de algo en común: tanto la cápsula de los astronautas como el sumergible estaban hechos para usarse muchas veces.",
+    "Kathryn Sullivan descend au fond de la fosse des Mariannes avec Victor Vescovo. Elle est la première personne à être sortie dans l’espace et à atteindre ce point.\n\nEn juin 2020, l’explorateur Victor Vescovo l’invita à descendre avec lui dans le submersible Limiting Factor. Il fallut quatre heures pour atteindre le fond de la fosse des Mariannes, où Don Walsh et Jacques Piccard étaient arrivés en 1960. Seuls des hommes y étaient allés. De retour à bord, ils téléphonèrent à la Station spatiale.\n\nLes instruments indiquèrent 10 915 mètres. Tous deux passèrent environ une heure et demie au fond, à prendre des photos, et mirent encore quatre heures à remonter. Elle compara le paysage à celui de la Lune. Elle fut la huitième personne à atteindre ce point. Avec la Station spatiale, on parla d’un trait commun : la capsule des astronautes et le submersible étaient tous deux faits pour servir plusieurs fois."
+   ],
+   "l": [
+    {
+     "u": "/explorers/kathryn-sullivan",
+     "n": [
+      "Kathryn Sullivan",
+      "Kathryn Sullivan",
+      "Kathryn Sullivan",
+      "Kathryn Sullivan"
+     ]
+    },
+    {
+     "u": "/explorers/victor-vescovo",
+     "n": [
+      "Victor Vescovo",
+      "Victor Vescovo",
+      "Victor Vescovo",
+      "Victor Vescovo"
+     ]
+    }
+   ],
+   "img": "Kathryn D. Sullivan.jpg",
+   "a": "NASA",
+   "c": "Public domain",
+   "alt": [
+    "Kathryn Sullivan sorrindo, de macacão azul da NASA, com um capacete de astronauta sobre a mesa",
+    "Kathryn Sullivan smiling, in a blue NASA flight suit, with an astronaut’s helmet on the table",
+    "Kathryn Sullivan sonriente, con mono azul de la NASA y un casco de astronauta sobre la mesa",
+    "Kathryn Sullivan souriante, en combinaison bleue de la NASA, un casque d’astronaute sur la table"
+   ],
+   "lug": [
+    142.2,
+    11.37,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e17",
+   "n": "lambton",
+   "d": "1802-04-10",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "Perto de Madras, William Lambton começa a medir no chão, com uma corrente de aço, a primeira linha da grande triangulação da Índia.",
+    "Near Madras, William Lambton begins to measure on the ground, with a steel chain, the first line of the great triangulation of India.",
+    "Cerca de Madras, William Lambton empieza a medir en el suelo, con una cadena de acero, la primera línea de la gran triangulación de la India.",
+    "Près de Madras, William Lambton commence à mesurer au sol, avec une chaîne d’acier, la première ligne de la grande triangulation de l’Inde."
+   ],
+   "h": [
+    "Começa a medição da Índia",
+    "The measuring of India begins",
+    "Empieza la medición de la India",
+    "Début de la mesure de l’Inde"
+   ],
+   "lx": [
+    "Perto de Madras, William Lambton começa a medir no chão, com uma corrente de aço, a primeira linha da grande triangulação da Índia.\n\nEm 10 de abril de 1802 começou a primeira linha, perto do monte de São Tomé. Uma corrente de aço de 30 metros foi posta no chão centenas de vezes, à sombra de barracas, para o calor não a esticar. Levou 57 dias para medir 12 quilômetros. Com essa linha e dois ângulos, o resto saía por conta. Doze homens carregavam o teodolito de morro em morro.\n\nO teodolito tinha um círculo de quase um metro, feito por William Cary em Londres. A cada parada, armava-se uma tenda, esperava-se o ar ficar parado e media-se o ângulo até uma bandeira ou uma luz no morro seguinte. Um triângulo levava ao outro. Pelas estrelas, Lambton sabia a latitude de cada ponto e podia comparar a curva da Terra com a conta de Newton.",
+    "Near Madras, William Lambton begins to measure on the ground, with a steel chain, the first line of the great triangulation of India.\n\nOn 10 April 1802 the first line was begun, near St Thomas Mount. A steel chain 30 metres long was laid on the ground hundreds of times, in the shade of tents so that the heat would not stretch it. It took 57 days to measure 12 kilometres. With that line and two angles, the rest came by calculation. Twelve men carried the theodolite from hill to hill.\n\nThe theodolite had a circle almost a metre across, made by William Cary in London. At each stop a tent was set up, they waited for the air to grow still, and the angle was measured to a flag or a light on the next hill. One triangle led to another. From the stars Lambton knew the latitude of each point and could compare the curve of the Earth with Newton’s reckoning.",
+    "Cerca de Madras, William Lambton empieza a medir en el suelo, con una cadena de acero, la primera línea de la gran triangulación de la India.\n\nEl 10 de abril de 1802 empezó la primera línea, cerca del monte de Santo Tomás. Una cadena de acero de 30 metros se tendió en el suelo cientos de veces, a la sombra de tiendas, para que el calor no la estirara. Llevó 57 días medir 12 kilómetros. Con esa línea y dos ángulos, lo demás salía por cálculo. Doce hombres cargaban el teodolito de cerro en cerro.\n\nEl teodolito tenía un círculo de casi un metro, hecho por William Cary en Londres. En cada parada se armaba una tienda, se esperaba a que el aire se calmara y se medía el ángulo hasta una bandera o una luz en el cerro siguiente. Un triángulo llevaba a otro. Por las estrellas, Lambton sabía la latitud de cada punto y podía comparar la curva de la Tierra con el cálculo de Newton.",
+    "Près de Madras, William Lambton commence à mesurer au sol, avec une chaîne d’acier, la première ligne de la grande triangulation de l’Inde.\n\nLe 10 avril 1802 commença la première ligne, près du mont Saint-Thomas. Une chaîne d’acier de 30 mètres fut posée au sol des centaines de fois, à l’ombre de tentes, pour que la chaleur ne l’allonge pas. Il fallut 57 jours pour mesurer 12 kilomètres. Avec cette ligne et deux angles, le reste se calculait. Douze hommes portaient le théodolite de colline en colline.\n\nLe théodolite avait un cercle de près d’un mètre, fabriqué par William Cary à Londres. À chaque halte, on dressait une tente, on attendait que l’air se calme et l’on mesurait l’angle jusqu’à un drapeau ou une lumière sur la colline suivante. Un triangle menait à l’autre. Par les étoiles, Lambton connaissait la latitude de chaque point et pouvait comparer la courbure de la Terre au calcul de Newton."
+   ],
+   "l": [
+    {
+     "u": "/explorers/william-lambton",
+     "n": [
+      "William Lambton",
+      "William Lambton",
+      "William Lambton",
+      "William Lambton"
+     ]
+    },
+    {
+     "u": "/explorers/radhanath-sikdar",
+     "n": [
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar"
+     ]
+    }
+   ],
+   "img": "Ramsden Great Theodolite.jpg",
+   "a": "",
+   "c": "Public domain",
+   "alt": [
+    "Gravura de um grande teodolito, aparelho de medir ângulos com círculo de metal e luneta",
+    "Engraving of a great theodolite, an instrument for measuring angles with a metal circle and a telescope",
+    "Grabado de un gran teodolito, aparato para medir ángulos con círculo de metal y anteojo",
+    "Gravure d’un grand théodolite, instrument à mesurer les angles avec un cercle de métal et une lunette"
+   ],
+   "lug": [
+    80.2,
+    13.0,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e18",
+   "n": "angrita",
+   "d": "1983-05-07",
+   "k": "cume",
+   "th": "montanhas",
+   "imp": 2,
+   "x": [
+    "Ang Rita Sherpa chega ao topo do Everest pela primeira vez. Voltaria outras nove vezes, até 1996.",
+    "Ang Rita Sherpa reaches the top of Everest for the first time. He would return nine more times, until 1996.",
+    "Ang Rita Sherpa llega a la cima del Everest por primera vez. Volvería otras nueve veces, hasta 1996.",
+    "Ang Rita Sherpa atteint le sommet de l’Everest pour la première fois. Il y retournera neuf autres fois, jusqu’en 1996."
+   ],
+   "h": [
+    "Primeiro Everest de Ang Rita",
+    "Ang Rita’s first Everest",
+    "Primer Everest de Ang Rita",
+    "Premier Everest d’Ang Rita"
+   ],
+   "lx": [
+    "Ang Rita Sherpa chega ao topo do Everest pela primeira vez. Voltaria outras nove vezes, até 1996.\n\nEm 7 de maio de 1983 chegou ao topo do Everest com uma equipe de alemães e americanos. No ano seguinte ajudou a abrir uma variante nova na face sul, com os eslovacos Zoltán Demján e Jozef Psotka. Psotka morreu na descida.\n\nDepois do primeiro, os outros cumes do Everest vieram em 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 e 1996. O de 1990 foi com o exército do Nepal. O de 1995 foi o único pelo lado do Tibete. Quando chegou lá pela décima vez, ninguém no mundo tinha ido tanto.",
+    "Ang Rita Sherpa reaches the top of Everest for the first time. He would return nine more times, until 1996.\n\nOn 7 May 1983 he reached the top of Everest with a team of Germans and Americans. The next year he helped to open a new variation on the south side, with the Slovaks Zoltán Demján and Jozef Psotka. Psotka died on the way down.\n\nAfter the first, his other summits of Everest came in 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 and 1996. The one in 1990 was with the Nepalese army. The one in 1995 was the only one from the Tibetan side. When he got there for the tenth time, no one in the world had been so often.",
+    "Ang Rita Sherpa llega a la cima del Everest por primera vez. Volvería otras nueve veces, hasta 1996.\n\nEl 7 de mayo de 1983 llegó a la cima del Everest con un equipo de alemanes y estadounidenses. Al año siguiente ayudó a abrir una variante nueva en el lado sur, con los eslovacos Zoltán Demján y Jozef Psotka. Psotka murió en el descenso.\n\nDespués de la primera, las otras cumbres del Everest llegaron en 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 y 1996. La de 1990 fue con el ejército de Nepal. La de 1995 fue la única por el lado del Tíbet. Cuando llegó por décima vez, nadie en el mundo había ido tanto.",
+    "Ang Rita Sherpa atteint le sommet de l’Everest pour la première fois. Il y retournera neuf autres fois, jusqu’en 1996.\n\nLe 7 mai 1983, il atteignit le sommet de l’Everest avec une équipe d’Allemands et d’Américains. L’année suivante, il aida à ouvrir une variante nouvelle du côté sud, avec les Slovaques Zoltán Demján et Jozef Psotka. Psotka mourut à la descente.\n\nAprès le premier, ses autres sommets de l’Everest vinrent en 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 et 1996. Celui de 1990 se fit avec l’armée népalaise. Celui de 1995 fut le seul par le versant tibétain. Quand il y arriva pour la dixième fois, personne au monde n’y était allé aussi souvent."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ang-rita-sherpa",
+     "n": [
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa"
+     ]
+    },
+    {
+     "u": "/destinations/mount-everest",
+     "n": [
+      "Everest",
+      "Everest",
+      "Everest",
+      "Everest"
+     ]
+    }
+   ],
+   "img": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "a": "Luca Galuzzi",
+   "c": "CC BY-SA 2.5",
+   "alt": [
+    "A face norte do Everest, do lado do Tibete, sob céu limpo",
+    "The north face of Everest, from the Tibetan side, under a clear sky",
+    "La cara norte del Everest, del lado del Tíbet, bajo un cielo despejado",
+    "La face nord de l’Everest, du côté tibétain, sous un ciel clair"
+   ],
+   "lug": [
+    86.925,
+    27.99,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e19",
+   "n": "angrita",
+   "d": "1987-12-22",
+   "k": "cume",
+   "th": "montanhas",
+   "imp": 3,
+   "x": [
+    "Ang Rita Sherpa chega ao cume do Everest no inverno sem oxigênio engarrafado, com o coreano Heo Young-ho, que usava. Ninguém repetiu o feito.",
+    "Ang Rita Sherpa reaches the summit of Everest in winter without bottled oxygen, with the Korean Heo Young-ho, who used it. No one has repeated the feat.",
+    "Ang Rita Sherpa llega a la cumbre del Everest en invierno sin oxígeno embotellado, con el coreano Heo Young-ho, que sí lo usaba. Nadie lo ha repetido.",
+    "Ang Rita Sherpa atteint le sommet de l’Everest en hiver sans oxygène en bouteille, avec le Coréen Heo Young-ho, qui en utilisait. Personne ne l’a refait."
+   ],
+   "h": [
+    "Everest no inverno, sem oxigênio",
+    "Everest in winter, without oxygen",
+    "El Everest en invierno, sin oxígeno",
+    "L’Everest en hiver, sans oxygène"
+   ],
+   "lx": [
+    "Ang Rita Sherpa chega ao cume do Everest no inverno sem oxigênio engarrafado, com o coreano Heo Young-ho, que usava. Ninguém repetiu o feito.\n\nEm dezembro de 1987 subiu com o coreano Heo Young-ho, que usava oxigênio. Chegaram ao cume no dia 22. Na volta, o tempo fechou e eles se perderam por volta dos 8.600 metros. Passaram a noite ao relento, mexendo o corpo sem parar para não congelar. De manhã, desceram. Ninguém repetiu até hoje um cume de inverno sem oxigênio.\n\nEm janeiro de 1988, Heo confirmou o relato a quem mantinha o registro das expedições em Katmandu. Contou que tinha caído uns dez metros num trecho de neve perto do topo. Disse também que, até onde sabia, Ang Rita não tinha usado oxigênio, embora ele não pudesse jurar pelas horas em que dormiu. A dúvida ficou anotada. O recorde também.",
+    "Ang Rita Sherpa reaches the summit of Everest in winter without bottled oxygen, with the Korean Heo Young-ho, who used it. No one has repeated the feat.\n\nIn December 1987 he climbed with the Korean Heo Young-ho, who was using oxygen. They reached the summit on the 22nd. On the way back the weather closed in and they lost their way at about 8,600 metres. They spent the night in the open, moving without pause so as not to freeze. In the morning they came down. No one has yet repeated a winter summit without oxygen.\n\nIn January 1988 Heo confirmed the account to those who kept the record of expeditions in Kathmandu. He said he had fallen some ten metres at a snow cornice near the top. He also said that, as far as he knew, Ang Rita had not used oxygen, though he could not swear to the hours when he himself was asleep. The doubt was written down. So was the record.",
+    "Ang Rita Sherpa llega a la cumbre del Everest en invierno sin oxígeno embotellado, con el coreano Heo Young-ho, que sí lo usaba. Nadie lo ha repetido.\n\nEn diciembre de 1987 subió con el coreano Heo Young-ho, que usaba oxígeno. Llegaron a la cumbre el día 22. A la vuelta, el tiempo se cerró y se perdieron hacia los 8.600 metros. Pasaron la noche a la intemperie, moviendo el cuerpo sin parar para no congelarse. Por la mañana bajaron. Nadie ha repetido hasta hoy una cumbre de invierno sin oxígeno.\n\nEn enero de 1988, Heo confirmó el relato a quienes llevaban el registro de las expediciones en Katmandú. Contó que había caído unos diez metros en un tramo de nieve cerca de la cima. Dijo también que, hasta donde sabía, Ang Rita no había usado oxígeno, aunque no podía jurarlo por las horas en que él durmió. La duda quedó anotada. El récord también.",
+    "Ang Rita Sherpa atteint le sommet de l’Everest en hiver sans oxygène en bouteille, avec le Coréen Heo Young-ho, qui en utilisait. Personne ne l’a refait.\n\nEn décembre 1987, il monta avec le Coréen Heo Young-ho, qui utilisait de l’oxygène. Ils atteignirent le sommet le 22. Au retour, le temps se gâta et ils se perdirent vers 8 600 mètres. Ils passèrent la nuit dehors, à bouger sans arrêt pour ne pas geler. Au matin, ils descendirent. Personne n’a encore répété un sommet hivernal sans oxygène.\n\nEn janvier 1988, Heo confirma le récit à ceux qui tenaient le registre des expéditions à Katmandou. Il raconta être tombé d’une dizaine de mètres sur un passage de neige près du sommet. Il dit aussi que, à sa connaissance, Ang Rita n’avait pas utilisé d’oxygène, même s’il ne pouvait en jurer pour les heures où lui-même dormait. Le doute fut noté. Le record aussi."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ang-rita-sherpa",
+     "n": [
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa"
+     ]
+    },
+    {
+     "u": "/destinations/mount-everest",
+     "n": [
+      "Everest",
+      "Everest",
+      "Everest",
+      "Everest"
+     ]
+    },
+    {
+     "u": "/duel-of-ideas/margaria-messner-habeler-everest-without-oxygen",
+     "n": [
+      "O duelo do ar no Everest",
+      "The duel over Everest’s air",
+      "El duelo del aire en el Everest",
+      "Le duel de l’air sur l’Everest"
+     ]
+    }
+   ],
+   "img": "Mount Everest, Nepal, Himalayas.jpg",
+   "a": "Vyacheslav Argenberg",
+   "c": "CC BY 4.0",
+   "alt": [
+    "O Everest visto do lado do Nepal, com nuvens e neve soprada no topo",
+    "Everest seen from the Nepalese side, with cloud and blown snow at the top",
+    "El Everest visto del lado de Nepal, con nubes y nieve levantada por el viento en la cima",
+    "L’Everest vu du côté népalais, avec des nuages et de la neige soufflée au sommet"
+   ],
+   "lug": [
+    86.925,
+    27.99,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e20",
+   "n": "angrita",
+   "d": "2020-09-21",
+   "k": "morte",
+   "th": "montanhas",
+   "imp": 1,
+   "x": [
+    "Morre em Katmandu Ang Rita Sherpa, que os companheiros chamavam de Leopardo-das-neves.",
+    "Ang Rita Sherpa, whom his companions called the Snow Leopard, dies in Kathmandu.",
+    "Muere en Katmandú Ang Rita Sherpa, a quien los compañeros llamaban Leopardo de las Nieves.",
+    "Mort à Katmandou d’Ang Rita Sherpa, que ses compagnons appelaient le Léopard des neiges."
+   ],
+   "h": [
+    "Morre Ang Rita Sherpa",
+    "Ang Rita Sherpa dies",
+    "Muere Ang Rita Sherpa",
+    "Mort d’Ang Rita Sherpa"
+   ],
+   "lx": [
+    "Morre em Katmandu Ang Rita Sherpa, que os companheiros chamavam de Leopardo-das-neves.\n\nAng Rita nasceu em 1948 num povoado do Khumbu, o vale dos sherpas ao pé do Everest. Não havia escola. Cuidava de iaques e levava mercadoria até o Tibete pelas passagens altas. Perdeu os pais na adolescência e foi ser carregador para ajudar em casa.\n\nEle era de poucas palavras. Os colegas o descrevem como alguém retraído. Em Katmandu, depois da morte, o corpo foi velado num mosteiro sherpa, onde muita gente foi se despedir.",
+    "Ang Rita Sherpa, whom his companions called the Snow Leopard, dies in Kathmandu.\n\nAng Rita was born in 1948 in a village of the Khumbu, the valley of the Sherpas at the foot of Everest. There was no school. He looked after yaks and took goods over the high passes to Tibet. He lost his parents in his teens and became a porter to help at home.\n\nHe was a man of few words. Colleagues describe him as rather withdrawn. After his death in Kathmandu, his body lay in a Sherpa monastery, where people came to pay their respects.",
+    "Muere en Katmandú Ang Rita Sherpa, a quien los compañeros llamaban Leopardo de las Nieves.\n\nAng Rita nació en 1948 en un pueblo del Khumbu, el valle de los sherpas al pie del Everest. No había escuela. Cuidaba yaks y llevaba mercancía hasta el Tíbet por los pasos altos. Perdió a sus padres en la adolescencia y se hizo porteador para ayudar en casa.\n\nEra de pocas palabras. Sus colegas lo describen como alguien retraído. En Katmandú, después de su muerte, lo velaron en un monasterio sherpa, adonde la gente fue a despedirse.",
+    "Mort à Katmandou d’Ang Rita Sherpa, que ses compagnons appelaient le Léopard des neiges.\n\nAng Rita naquit en 1948 dans un village du Khumbu, la vallée des Sherpas au pied de l’Everest. Il n’y avait pas d’école. Il gardait les yaks et portait des marchandises jusqu’au Tibet par les hauts cols. Il perdit ses parents à l’adolescence et devint porteur pour aider les siens.\n\nC’était un homme de peu de mots. Ses collègues le décrivent comme quelqu’un d’assez effacé. À Katmandou, après sa mort, son corps fut veillé dans un monastère sherpa, où l’on vint lui rendre hommage."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ang-rita-sherpa",
+     "n": [
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa",
+      "Ang Rita Sherpa"
+     ]
+    },
+    {
+     "u": "/destinations/kathmandu-valley",
+     "n": [
+      "Vale de Katmandu",
+      "Kathmandu Valley",
+      "Valle de Katmandú",
+      "Vallée de Katmandou"
+     ]
+    }
+   ],
+   "img": "Mount Everest, Nepal, Himalayas.jpg",
+   "a": "Vyacheslav Argenberg",
+   "c": "CC BY 4.0",
+   "alt": [
+    "O Everest visto do lado do Nepal, com nuvens e neve soprada no topo",
+    "Everest seen from the Nepalese side, with cloud and blown snow at the top",
+    "El Everest visto del lado de Nepal, con nubes y nieve levantada por el viento en la cima",
+    "L’Everest vu du côté népalais, avec des nuages et de la neige soufflée au sommet"
+   ],
+   "lug": [
+    85.32,
+    27.71,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e21",
+   "n": "maryleakey",
+   "d": "1913-02-06",
+   "k": "nasc",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Nasce em Londres Mary Leakey, arqueóloga que dirigiu as escavações de Olduvai e o estudo das pegadas de Laetoli.",
+    "Mary Leakey is born in London, the archaeologist who directed the excavations at Olduvai and the study of the Laetoli footprints.",
+    "Nace en Londres Mary Leakey, arqueóloga que dirigió las excavaciones de Olduvai y el estudio de las huellas de Laetoli.",
+    "Naissance à Londres de Mary Leakey, archéologue qui dirigea les fouilles d’Olduvai et l’étude des empreintes de Laetoli."
+   ],
+   "h": [
+    "Nasce Mary Leakey",
+    "Mary Leakey is born",
+    "Nace Mary Leakey",
+    "Naissance de Mary Leakey"
+   ],
+   "lx": [
+    "Nasce em Londres Mary Leakey, arqueóloga que dirigiu as escavações de Olduvai e o estudo das pegadas de Laetoli.\n\nO pai era pintor de paisagens e levava a família a passar temporadas na França. Com ele, Mary viu as pinturas das cavernas da Dordonha. Em 1925, em Cabrerets, o padre Lemozi, arqueólogo nas horas vagas, a guiou por outras. Quando ela tinha 13 anos, o pai morreu. Vieram os colégios de freiras, em que não parou. No segundo, provocou uma explosão no laboratório de química.\n\nAos 17 anos já escavava em Hembury, no sul da Inglaterra. Assistia a aulas em Londres sem estar matriculada. Num jantar conheceu Louis Leakey, que precisava de alguém para desenhar ferramentas de pedra. Em 1935 foi com ele a Olduvai pela primeira vez.",
+    "Mary Leakey is born in London, the archaeologist who directed the excavations at Olduvai and the study of the Laetoli footprints.\n\nHer father was a landscape painter who took the family to France for long stays. With him Mary saw the paintings in the caves of the Dordogne. In 1925, at Cabrerets, the priest Lemozi, an archaeologist in his spare time, guided her through others. When she was 13 her father died. Then came the convent schools, where she did not last. At the second she set off an explosion in the chemistry laboratory.\n\nAt 17 she was already digging at Hembury, in the south of England. She went to lectures in London without being enrolled. At a dinner she met Louis Leakey, who needed someone to draw stone tools. In 1935 she went with him to Olduvai for the first time.",
+    "Nace en Londres Mary Leakey, arqueóloga que dirigió las excavaciones de Olduvai y el estudio de las huellas de Laetoli.\n\nSu padre era pintor de paisajes y llevaba a la familia a pasar temporadas en Francia. Con él, Mary vio las pinturas de las cuevas de la Dordoña. En 1925, en Cabrerets, el padre Lemozi, arqueólogo en sus ratos libres, la guio por otras. Cuando ella tenía 13 años, su padre murió. Vinieron los colegios de monjas, en los que no duró. En el segundo provocó una explosión en el laboratorio de química.\n\nA los 17 años ya excavaba en Hembury, en el sur de Inglaterra. Asistía a clases en Londres sin estar matriculada. En una cena conoció a Louis Leakey, que necesitaba a alguien que dibujara herramientas de piedra. En 1935 fue con él a Olduvai por primera vez.",
+    "Naissance à Londres de Mary Leakey, archéologue qui dirigea les fouilles d’Olduvai et l’étude des empreintes de Laetoli.\n\nSon père était peintre de paysages et emmenait la famille faire de longs séjours en France. Avec lui, Mary vit les peintures des grottes de Dordogne. En 1925, à Cabrerets, l’abbé Lemozi, archéologue à ses heures, la guida dans d’autres. Elle avait 13 ans quand son père mourut. Vinrent les écoles de religieuses, où elle ne resta pas. Dans la seconde, elle provoqua une explosion au laboratoire de chimie.\n\nÀ 17 ans, elle fouillait déjà à Hembury, dans le sud de l’Angleterre. Elle suivait des cours à Londres sans être inscrite. Lors d’un dîner, elle rencontra Louis Leakey, qui cherchait quelqu’un pour dessiner des outils de pierre. En 1935, elle alla avec lui à Olduvai pour la première fois."
+   ],
+   "l": [
+    {
+     "u": "/explorers/mary-leakey",
+     "n": [
+      "Mary Leakey",
+      "Mary Leakey",
+      "Mary Leakey",
+      "Mary Leakey"
+     ]
+    },
+    {
+     "u": "/destinations/ngorongoro-crater",
+     "n": [
+      "Ngorongoro",
+      "Ngorongoro",
+      "Ngorongoro",
+      "Ngorongoro"
+     ]
+    }
+   ],
+   "img": "Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 56.jpg",
+   "a": "Diego Delso",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Lago raso cercado de capim e, ao fundo, uma encosta verde com nuvens no alto, em Ngorongoro",
+    "Shallow lake ringed with grass and, behind it, a green slope with clouds along the top, at Ngorongoro",
+    "Lago poco profundo rodeado de hierba y, al fondo, una ladera verde con nubes en lo alto, en Ngorongoro",
+    "Lac peu profond bordé d’herbes et, au fond, une pente verte coiffée de nuages, au Ngorongoro"
+   ],
+   "lug": [
+    -0.13,
+    51.51,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e22",
+   "n": "maryleakey",
+   "d": "1948-10-02",
+   "k": "descob",
+   "th": "origens",
+   "imp": 2,
+   "x": [
+    "Na ilha Rusinga, no lago Vitória, Mary Leakey encontra o crânio de Proconsul, um macaco de milhões de anos, partido em uns trinta pedaços.",
+    "On Rusinga Island, in Lake Victoria, Mary Leakey finds the skull of Proconsul, an ape millions of years old, broken into some thirty pieces.",
+    "En la isla Rusinga, en el lago Victoria, Mary Leakey encuentra el cráneo de Proconsul, un simio de millones de años, partido en unos treinta trozos.",
+    "Sur l’île de Rusinga, dans le lac Victoria, Mary Leakey trouve le crâne de Proconsul, un singe vieux de millions d’années, brisé en une trentaine de morceaux."
+   ],
+   "h": [
+    "Mary Leakey acha o Proconsul",
+    "Mary Leakey finds Proconsul",
+    "Mary Leakey halla el Proconsul",
+    "Mary Leakey trouve le Proconsul"
+   ],
+   "lx": [
+    "Na ilha Rusinga, no lago Vitória, Mary Leakey encontra o crânio de Proconsul, um macaco de milhões de anos, partido em uns trinta pedaços.\n\nO trabalho rendeu devagar. Em 1942, o casal achou machados de pedra em Olorgesailie, no Quênia. Em 1948, na ilha Rusinga, no lago Vitória, Mary encontrou o primeiro crânio bem conservado de Proconsul, um macaco de milhões de anos. Em 1951 passou três meses copiando pinturas em abrigos de rocha perto de Kondoa.\n\nO crânio de Rusinga apareceu em 2 de outubro de 1948, partido em uns trinta fragmentos, que Mary montou um a um. Faltava a parte de trás. Vinte anos depois, um colega achou os pedaços que faltavam no próprio museu de Nairóbi. Estavam guardados com uma etiqueta de tartaruga.",
+    "On Rusinga Island, in Lake Victoria, Mary Leakey finds the skull of Proconsul, an ape millions of years old, broken into some thirty pieces.\n\nThe work paid off slowly. In 1942 the couple found stone axes at Olorgesailie, in Kenya. In 1948, on Rusinga Island in Lake Victoria, Mary found the first well-preserved skull of Proconsul, an ape millions of years old. In 1951 she spent three months copying paintings in rock shelters near Kondoa.\n\nThe Rusinga skull turned up on 2 October 1948, broken into some thirty fragments, which Mary pieced together one by one. The back was missing. Twenty years later a colleague found the missing pieces in the Nairobi museum itself. They had been stored with a label that said tortoise.",
+    "En la isla Rusinga, en el lago Victoria, Mary Leakey encuentra el cráneo de Proconsul, un simio de millones de años, partido en unos treinta trozos.\n\nEl trabajo rindió despacio. En 1942, la pareja halló hachas de piedra en Olorgesailie, en Kenia. En 1948, en la isla Rusinga, en el lago Victoria, Mary encontró el primer cráneo bien conservado de Proconsul, un simio de millones de años. En 1951 pasó tres meses copiando pinturas en abrigos rocosos cerca de Kondoa.\n\nEl cráneo de Rusinga apareció el 2 de octubre de 1948, roto en unos treinta fragmentos, que Mary montó uno a uno. Faltaba la parte de atrás. Veinte años después, un colega halló los trozos que faltaban en el propio museo de Nairobi. Estaban guardados con una etiqueta de tortuga.",
+    "Sur l’île de Rusinga, dans le lac Victoria, Mary Leakey trouve le crâne de Proconsul, un singe vieux de millions d’années, brisé en une trentaine de morceaux.\n\nLe travail paya lentement. En 1942, le couple trouva des haches de pierre à Olorgesailie, au Kenya. En 1948, sur l’île de Rusinga, dans le lac Victoria, Mary découvrit le premier crâne bien conservé de Proconsul, un singe vieux de millions d’années. En 1951, elle passa trois mois à copier des peintures dans des abris rocheux près de Kondoa.\n\nLe crâne de Rusinga apparut le 2 octobre 1948, brisé en une trentaine de fragments, que Mary assembla un par un. L’arrière manquait. Vingt ans plus tard, un collègue retrouva les pièces absentes au musée même de Nairobi. Elles étaient rangées sous une étiquette de tortue."
+   ],
+   "l": [
+    {
+     "u": "/explorers/mary-leakey",
+     "n": [
+      "Mary Leakey",
+      "Mary Leakey",
+      "Mary Leakey",
+      "Mary Leakey"
+     ]
+    }
+   ],
+   "img": "Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 56.jpg",
+   "a": "Diego Delso",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Lago raso cercado de capim e, ao fundo, uma encosta verde com nuvens no alto, em Ngorongoro",
+    "Shallow lake ringed with grass and, behind it, a green slope with clouds along the top, at Ngorongoro",
+    "Lago poco profundo rodeado de hierba y, al fondo, una ladera verde con nubes en lo alto, en Ngorongoro",
+    "Lac peu profond bordé d’herbes et, au fond, une pente verte coiffée de nuages, au Ngorongoro"
+   ],
+   "lug": [
+    34.15,
+    -0.4,
+    "e"
+   ]
+  },
+  {
+   "id": "lt22-e23",
+   "n": "parkinson",
+   "d": "1771-01-26",
+   "k": "morte",
+   "th": "oceanos",
+   "imp": 2,
+   "x": [
+    "Morre de disenteria, a bordo do Endeavour, Sydney Parkinson, o desenhista da primeira viagem de James Cook.",
+    "Sydney Parkinson, the artist of James Cook’s first voyage, dies of dysentery aboard the Endeavour.",
+    "Muere de disentería, a bordo del Endeavour, Sydney Parkinson, el dibujante del primer viaje de James Cook.",
+    "Sydney Parkinson, le dessinateur du premier voyage de James Cook, meurt de dysenterie à bord de l’Endeavour."
+   ],
+   "h": [
+    "Morre no mar Sydney Parkinson",
+    "Sydney Parkinson dies at sea",
+    "Muere en el mar Sydney Parkinson",
+    "Sydney Parkinson meurt en mer"
+   ],
+   "lx": [
+    "Morre de disenteria, a bordo do Endeavour, Sydney Parkinson, o desenhista da primeira viagem de James Cook.\n\nO navio parou em Batávia, hoje Jacarta, para consertos. Ali a tripulação adoeceu. Quase trinta pessoas morreram de disenteria naquela parte da viagem. Parkinson foi uma delas, em 26 de janeiro de 1771, entre a ilha do Príncipe, em Java, e o cabo da Boa Esperança. Foi sepultado no mar. Tupaia, que tinha embarcado no Taiti, havia morrido pouco antes, em Batávia.\n\nEm Londres, o irmão Stanfield disputou com Banks os desenhos e o diário. Banks pagou 500 libras. Stanfield decidiu publicar o diário assim mesmo, e a justiça segurou o livro até sair o relato oficial, em 1773.",
+    "Sydney Parkinson, the artist of James Cook’s first voyage, dies of dysentery aboard the Endeavour.\n\nThe ship stopped at Batavia, now Jakarta, for repairs, and the crew fell sick. Nearly thirty people died of dysentery on that stretch of the voyage. Parkinson was one of them, on 26 January 1771, between Princes Island, off Java, and the Cape of Good Hope. He was buried at sea. Tupaia, who had joined the ship in Tahiti, had died shortly before in Batavia.\n\nIn London his brother Stanfield fought Banks over the drawings and the journal. Banks paid £500. Stanfield set out to publish the journal anyway, and the courts held it back until the official account appeared in 1773.",
+    "Muere de disentería, a bordo del Endeavour, Sydney Parkinson, el dibujante del primer viaje de James Cook.\n\nEl barco paró en Batavia, hoy Yakarta, para repararse. Allí la tripulación enfermó. Casi treinta personas murieron de disentería en esa parte del viaje. Parkinson fue una de ellas, el 26 de enero de 1771, entre la isla del Príncipe, junto a Java, y el cabo de Buena Esperanza. Lo sepultaron en el mar. Tupaia, que había embarcado en Tahití, había muerto poco antes en Batavia.\n\nEn Londres, su hermano Stanfield disputó a Banks los dibujos y el diario. Banks pagó 500 libras. Stanfield decidió publicar el diario de todos modos, y la justicia frenó el libro hasta que salió el relato oficial, en 1773.",
+    "Sydney Parkinson, le dessinateur du premier voyage de James Cook, meurt de dysenterie à bord de l’Endeavour.\n\nLe navire fit escale à Batavia, aujourd’hui Jakarta, pour des réparations. L’équipage y tomba malade. Près de trente personnes moururent de dysenterie dans cette partie du voyage. Parkinson fut du nombre, le 26 janvier 1771, entre l’île du Prince, près de Java, et le cap de Bonne-Espérance. Il fut immergé en mer. Tupaia, embarqué à Tahiti, était mort peu avant à Batavia.\n\nÀ Londres, son frère Stanfield disputa à Banks les dessins et le journal. Banks versa 500 livres. Stanfield décida de publier quand même le journal, et la justice retint le livre jusqu’à la parution du récit officiel, en 1773."
+   ],
+   "l": [
+    {
+     "u": "/explorers/sydney-parkinson",
+     "n": [
+      "Sydney Parkinson",
+      "Sydney Parkinson",
+      "Sydney Parkinson",
+      "Sydney Parkinson"
+     ]
+    },
+    {
+     "u": "/explorers/james-cook",
+     "n": [
+      "James Cook",
+      "James Cook",
+      "James Cook",
+      "James Cook"
+     ]
+    },
+    {
+     "u": "/explorers/joseph-banks",
+     "n": [
+      "Joseph Banks",
+      "Joseph Banks",
+      "Joseph Banks",
+      "Joseph Banks"
+     ]
+    }
+   ],
+   "img": "Pā de Te Puta o te Paretauhinu sobre o arco natural de Mercury Bay, Parkinson, Londres, 1773, XXIV.jpg",
+   "a": "Sydney Parkinson / James Newton",
+   "c": "Public domain",
+   "alt": [
+    "Gravura de um grande arco de rocha à beira-mar, com construções no topo e um navio à vela à direita",
+    "Engraving of a large rock arch by the sea, with buildings on top and a sailing ship on the right",
+    "Grabado de un gran arco de roca junto al mar, con construcciones en lo alto y un velero a la derecha",
+    "Gravure d’une grande arche de roche au bord de la mer, avec des constructions au sommet et un voilier à droite"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt22-e24",
+   "n": "balugani",
+   "d": "1737-01-14",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce em Bolonha Luigi Balugani, desenhista que foi com James Bruce à nascente do Nilo Azul e ficou fora do livro.",
+    "Luigi Balugani is born in Bologna, the artist who went with James Bruce to the source of the Blue Nile and was left out of the book.",
+    "Nace en Bolonia Luigi Balugani, dibujante que fue con James Bruce a la fuente del Nilo Azul y quedó fuera del libro.",
+    "Naissance à Bologne de Luigi Balugani, dessinateur qui alla avec James Bruce à la source du Nil Bleu et fut écarté du livre."
+   ],
+   "h": [
+    "Nasce Luigi Balugani",
+    "Luigi Balugani is born",
+    "Nace Luigi Balugani",
+    "Naissance de Luigi Balugani"
+   ],
+   "lx": [
+    "Nasce em Bolonha Luigi Balugani, desenhista que foi com James Bruce à nascente do Nilo Azul e ficou fora do livro.\n\nOs dois passaram anos desenhando ruínas antigas em lugares que hoje são Argélia, Tunísia e Líbia. Em 1768, partiram atrás da nascente do Nilo. Em fevereiro de 1770, chegaram a Gondar, então capital da Etiópia, em plena guerra civil.\n\nBalugani morreu em Gondar, depois da volta. Bruce, porém, escreveu que ele tinha morrido antes da ida à nascente. Assim, ficava sozinho na cena principal.\n\nOs papéis do próprio Bruce o desmentiram. Quando o editor Alexander Murray os abriu, encontrou o diário da viagem que Balugani escreveu em italiano, uma carta feita depois da volta e uma anotação do tempo, com a letra dele, de 14 de fevereiro de 1771. O viajante Henry Salt contou o caso em livro.",
+    "Luigi Balugani is born in Bologna, the artist who went with James Bruce to the source of the Blue Nile and was left out of the book.\n\nThe two men spent years drawing ancient ruins in what are now Algeria, Tunisia and Libya. In 1768 they set off to find the source of the Nile. In February 1770 they reached Gondar, then the capital of Ethiopia, in the middle of a civil war.\n\nBalugani died in Gondar after the return. Bruce, however, wrote that he had died before the trip to the source. That left him alone at centre stage.\n\nBruce’s own papers gave him away. When the editor Alexander Murray opened them, he found the travel journal Balugani had kept in Italian, a letter written after their return and a weather entry in his handwriting dated 14 February 1771. The traveller Henry Salt told the story in print.",
+    "Nace en Bolonia Luigi Balugani, dibujante que fue con James Bruce a la fuente del Nilo Azul y quedó fuera del libro.\n\nLos dos pasaron años dibujando ruinas antiguas en lo que hoy son Argelia, Túnez y Libia. En 1768 salieron en busca de la fuente del Nilo. En febrero de 1770 llegaron a Gondar, entonces capital de Etiopía, en plena guerra civil.\n\nBalugani murió en Gondar, después del regreso. Bruce, sin embargo, escribió que había muerto antes de la ida a la fuente. Así se quedaba solo en la escena principal.\n\nSus propios papeles lo desmintieron. Cuando el editor Alexander Murray los abrió, encontró el diario del viaje que Balugani escribió en italiano, una carta hecha después del regreso y una anotación del tiempo, de su puño y letra, del 14 de febrero de 1771. El viajero Henry Salt contó el caso en un libro.",
+    "Naissance à Bologne de Luigi Balugani, dessinateur qui alla avec James Bruce à la source du Nil Bleu et fut écarté du livre.\n\nLes deux hommes passèrent des années à dessiner des ruines antiques dans ce qui est aujourd’hui l’Algérie, la Tunisie et la Libye. En 1768, ils partirent chercher la source du Nil. En février 1770, ils arrivèrent à Gondar, alors capitale de l’Éthiopie, en pleine guerre civile.\n\nBalugani mourut à Gondar, après le retour. Bruce écrivit pourtant qu’il était mort avant le départ vers la source. Il restait ainsi seul au premier plan.\n\nSes propres papiers le démentirent. Quand l’éditeur Alexander Murray les ouvrit, il trouva le journal de voyage tenu en italien par Balugani, une lettre écrite après le retour et un relevé du temps, de sa main, daté du 14 février 1771. Le voyageur Henry Salt raconta l’affaire dans un livre."
+   ],
+   "l": [
+    {
+     "u": "/explorers/luigi-balugani",
+     "n": [
+      "Luigi Balugani",
+      "Luigi Balugani",
+      "Luigi Balugani",
+      "Luigi Balugani"
+     ]
+    },
+    {
+     "u": "/explorers/james-bruce",
+     "n": [
+      "James Bruce",
+      "James Bruce",
+      "James Bruce",
+      "James Bruce"
+     ]
+    }
+   ],
+   "img": "Luigi Balugani - Caracal caracal (desert lynx) - B1977.14.8488(2) - Yale Center for British Art.jpg",
+   "a": "Luigi Balugani",
+   "c": "CC0",
+   "alt": [
+    "Felino de pelo cor de areia e orelhas pontudas com tufos pretos, sentado numa pedra, em folha clara quase vazia",
+    "Sand-coloured cat with pointed ears and black tufts, sitting on a rock, on a pale, almost empty sheet",
+    "Felino color arena, de orejas puntiagudas con mechones negros, sentado en una piedra, en una hoja clara casi vacía",
+    "Félin couleur sable aux oreilles pointues à touffes noires, assis sur une pierre, sur une feuille claire presque vide"
+   ],
+   "lug": [
+    11.34,
+    44.49,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e25",
+   "n": "sakeouse",
+   "d": "1818-08-10",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Perto do cabo York, na Groenlândia, o inuíte John Sakeouse vai sozinho sobre o gelo e abre a conversa entre a expedição de John Ross e os inughuit.",
+    "Near Cape York, Greenland, the Inuk John Sakeouse walks alone over the ice and opens the talk between John Ross’s expedition and the Inughuit.",
+    "Cerca del cabo York, en Groenlandia, el inuit John Sakeouse va solo sobre el hielo y abre la conversación entre la expedición de John Ross y los inughuit.",
+    "Près du cap York, au Groenland, l’Inuit John Sakeouse avance seul sur la glace et ouvre la conversation entre l’expédition de John Ross et les Inughuit."
+   ],
+   "h": [
+    "Sakeouse fala com os inughuit",
+    "Sakeouse speaks with the Inughuit",
+    "Sakeouse habla con los inughuit",
+    "Sakeouse parle aux Inughuit"
+   ],
+   "lx": [
+    "Perto do cabo York, na Groenlândia, o inuíte John Sakeouse vai sozinho sobre o gelo e abre a conversa entre a expedição de John Ross e os inughuit.\n\nPerto do cabo York, no noroeste da Groenlândia, apareceram homens em trenós. Eram inughuit, o povo do extremo norte. Pensaram que os navios eram seres vivos, porque tinham visto as asas se mexerem. Quando criança, Sakeouse tinha ouvido que ali moravam gigantes ferozes. Foi assim mesmo, desarmado.\n\nA fala dos dois era diferente, mas aos poucos se entenderam. O pesquisador Kenn Harper lembra que aquele foi também o primeiro encontro registrado entre os inughuit e um inuíte do oeste da ilha. O desenho mostra os oficiais de farda azul trocando facas e espelhos com os caçadores.",
+    "Near Cape York, Greenland, the Inuk John Sakeouse walks alone over the ice and opens the talk between John Ross’s expedition and the Inughuit.\n\nNear Cape York, in north-western Greenland, men appeared on sledges. They were Inughuit, the people of the far north. They took the ships for living creatures, because they had seen their wings move. As a child Sakeouse had heard that fierce giants lived there. He went anyway, unarmed.\n\nTheir speech differed from his, but little by little they understood one another. The researcher Kenn Harper points out that this was also the first recorded meeting between the Inughuit and an Inuk from the west of the island. The drawing shows the officers in blue uniform exchanging knives and mirrors with the hunters.",
+    "Cerca del cabo York, en Groenlandia, el inuit John Sakeouse va solo sobre el hielo y abre la conversación entre la expedición de John Ross y los inughuit.\n\nCerca del cabo York, en el noroeste de Groenlandia, aparecieron hombres en trineos. Eran inughuit, el pueblo del extremo norte. Creyeron que los barcos eran seres vivos, porque habían visto moverse las alas. De niño, Sakeouse había oído que allí vivían gigantes feroces. Fue de todos modos, desarmado.\n\nSu habla era distinta, pero poco a poco se entendieron. El investigador Kenn Harper recuerda que aquel fue también el primer encuentro registrado entre los inughuit y un inuit del oeste de la isla. El dibujo muestra a los oficiales de uniforme azul intercambiando cuchillos y espejos con los cazadores.",
+    "Près du cap York, au Groenland, l’Inuit John Sakeouse avance seul sur la glace et ouvre la conversation entre l’expédition de John Ross et les Inughuit.\n\nPrès du cap York, au nord-ouest du Groenland, des hommes apparurent en traîneau. C’étaient des Inughuit, le peuple de l’extrême nord. Ils prirent les navires pour des êtres vivants, car ils en avaient vu bouger les ailes. Enfant, Sakeouse avait entendu dire que des géants féroces vivaient là. Il y alla quand même, sans arme.\n\nLeur parler différait du sien, mais peu à peu ils se comprirent. Le chercheur Kenn Harper rappelle que ce fut aussi la première rencontre attestée entre les Inughuit et un Inuit de l’ouest de l’île. Le dessin montre les officiers en uniforme bleu échangeant couteaux et miroirs avec les chasseurs."
+   ],
+   "l": [
+    {
+     "u": "/explorers/john-sakeouse",
+     "n": [
+      "John Sakeouse",
+      "John Sakeouse",
+      "John Sakeouse",
+      "John Sakeouse"
+     ]
+    },
+    {
+     "u": "/destinations/northwest-passage",
+     "n": [
+      "Passagem do Noroeste",
+      "Northwest Passage",
+      "Paso del Noroeste",
+      "Passage du Nord-Ouest"
+     ]
+    }
+   ],
+   "img": "First Communication with the Natives of Prince Regents Bay, as Drawn by Iohn Sackheouse, and Presented to Capt Ross, Augt 10 1818. Isabella and Alexandra RMG PW8028.tiff",
+   "a": "John Sakeouse",
+   "c": "Public domain",
+   "alt": [
+    "Gravura colorida de dois oficiais de farda azul diante de caçadores com trenós e cães no gelo, com dois navios e montanhas ao fundo",
+    "Coloured print of two officers in blue uniform facing hunters with sledges and dogs on the ice, with two ships and mountains behind",
+    "Grabado en color de dos oficiales de uniforme azul ante cazadores con trineos y perros en el hielo, con dos barcos y montañas al fondo",
+    "Gravure en couleur de deux officiers en uniforme bleu face à des chasseurs avec traîneaux et chiens sur la glace, deux navires et des montagnes au fond"
+   ],
+   "lug": [
+    -66.9,
+    75.95,
+    "a"
+   ]
+  },
+  {
+   "id": "lt22-e26",
+   "n": "sakeouse",
+   "d": "1819-02-14",
+   "k": "morte",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Morre na Escócia, com cerca de 22 anos, John Sakeouse, inuíte que foi intérprete e desenhista da expedição de John Ross.",
+    "John Sakeouse, the Inuk who was interpreter and artist of John Ross’s expedition, dies in Scotland aged about 22.",
+    "Muere en Escocia, con unos 22 años, John Sakeouse, inuit que fue intérprete y dibujante de la expedición de John Ross.",
+    "Mort en Écosse, à environ 22 ans, de John Sakeouse, Inuit qui fut interprète et dessinateur de l’expédition de John Ross."
+   ],
+   "h": [
+    "Morre John Sakeouse",
+    "John Sakeouse dies",
+    "Muere John Sakeouse",
+    "Mort de John Sakeouse"
+   ],
+   "lx": [
+    "Morre na Escócia, com cerca de 22 anos, John Sakeouse, inuíte que foi intérprete e desenhista da expedição de John Ross.\n\nSakeouse nasceu na baía de Disko, na costa oeste da Groenlândia. Em 1816, embarcou no baleeiro Thomas and Anne e foi parar em Leith, o porto de Edimburgo, com o seu caiaque. O caiaque pesava uns sete quilos. O rapaz remava tão bem que multidões iam vê-lo no porto, e o capitão Newton o acolheu em casa.\n\nRoss voltou naquele mesmo ano, sem achar a passagem. O Almirantado queria Sakeouse na expedição seguinte, a de Parry. No inverno, porém, ele adoeceu de febre tifoide. Cuidado pela família do capitão Newton, morreu em 14 de fevereiro de 1819, com cerca de 22 anos. Uma revista de Edimburgo contou que muita gente acompanhou o enterro.",
+    "John Sakeouse, the Inuk who was interpreter and artist of John Ross’s expedition, dies in Scotland aged about 22.\n\nSakeouse was born in Disko Bay, on the west coast of Greenland. In 1816 he boarded the whaler Thomas and Anne and ended up in Leith, the port of Edinburgh, kayak and all. The kayak weighed about seven kilos. He handled it so well that crowds came to watch him in the harbour, and Captain Newton took him into his home.\n\nRoss returned that same year without finding the passage. The Admiralty wanted Sakeouse on the next expedition, Parry’s. That winter, however, he caught typhoid. Nursed by Captain Newton’s family, he died on 14 February 1819, aged about 22. An Edinburgh magazine reported that a large crowd followed his funeral.",
+    "Muere en Escocia, con unos 22 años, John Sakeouse, inuit que fue intérprete y dibujante de la expedición de John Ross.\n\nSakeouse nació en la bahía de Disko, en la costa oeste de Groenlandia. En 1816 embarcó en el ballenero Thomas and Anne y fue a parar a Leith, el puerto de Edimburgo, con su kayak. El kayak pesaba unos siete kilos. Remaba tan bien que multitudes iban a verlo al puerto, y el capitán Newton lo acogió en su casa.\n\nRoss volvió ese mismo año sin hallar el paso. El Almirantazgo quería a Sakeouse en la expedición siguiente, la de Parry. Pero en el invierno enfermó de fiebre tifoidea. Cuidado por la familia del capitán Newton, murió el 14 de febrero de 1819, con unos 22 años. Una revista de Edimburgo contó que mucha gente acompañó el entierro.",
+    "Mort en Écosse, à environ 22 ans, de John Sakeouse, Inuit qui fut interprète et dessinateur de l’expédition de John Ross.\n\nSakeouse naquit dans la baie de Disko, sur la côte ouest du Groenland. En 1816, il embarqua sur le baleinier Thomas and Anne et se retrouva à Leith, le port d’Édimbourg, avec son kayak. Celui-ci pesait environ sept kilos. Il le maniait si bien que des foules venaient le voir au port, et le capitaine Newton l’accueillit chez lui.\n\nRoss rentra la même année sans avoir trouvé le passage. L’Amirauté voulait Sakeouse dans l’expédition suivante, celle de Parry. Mais, cet hiver-là, il attrapa la fièvre typhoïde. Soigné par la famille du capitaine Newton, il mourut le 14 février 1819, à environ 22 ans. Une revue d’Édimbourg raconta qu’une foule nombreuse suivit son enterrement."
+   ],
+   "l": [
+    {
+     "u": "/explorers/john-sakeouse",
+     "n": [
+      "John Sakeouse",
+      "John Sakeouse",
+      "John Sakeouse",
+      "John Sakeouse"
+     ]
+    },
+    {
+     "u": "/explorers/hans-hendrik",
+     "n": [
+      "Hans Hendrik (Suersaq)",
+      "Hans Hendrik (Suersaq)",
+      "Hans Hendrik (Suersaq)",
+      "Hans Hendrik (Suersaq)"
+     ]
+    }
+   ],
+   "img": "First Communication with the Natives of Prince Regents Bay, as Drawn by Iohn Sackheouse, and Presented to Capt Ross, Augt 10 1818. Isabella and Alexandra RMG PW8028.tiff",
+   "a": "John Sakeouse",
+   "c": "Public domain",
+   "alt": [
+    "Gravura colorida de dois oficiais de farda azul diante de caçadores com trenós e cães no gelo, com dois navios e montanhas ao fundo",
+    "Coloured print of two officers in blue uniform facing hunters with sledges and dogs on the ice, with two ships and mountains behind",
+    "Grabado en color de dos oficiales de uniforme azul ante cazadores con trineos y perros en el hielo, con dos barcos y montañas al fondo",
+    "Gravure en couleur de deux officiers en uniforme bleu face à des chasseurs avec traîneaux et chiens sur la glace, deux navires et des montagnes au fond"
+   ],
+   "lug": [
+    -3.17,
+    55.98,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e27",
+   "n": "gould",
+   "d": "1804-07-18",
+   "k": "nasc",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Nasce em Ramsgate, na Inglaterra, Elizabeth Gould, que desenhou os tentilhões do livro da viagem do Beagle.",
+    "Elizabeth Gould is born in Ramsgate, England. She drew the finches for the book of the Beagle voyage.",
+    "Nace en Ramsgate, Inglaterra, Elizabeth Gould, que dibujó los pinzones del libro del viaje del Beagle.",
+    "Naissance à Ramsgate, en Angleterre, d’Elizabeth Gould, qui dessina les pinsons du livre du voyage du Beagle."
+   ],
+   "h": [
+    "Nasce Elizabeth Gould",
+    "Elizabeth Gould is born",
+    "Nace Elizabeth Gould",
+    "Naissance d’Elizabeth Gould"
+   ],
+   "lx": [
+    "Nasce em Ramsgate, na Inglaterra, Elizabeth Gould, que desenhou os tentilhões do livro da viagem do Beagle.\n\nElizabeth Coxen vinha de uma família de militares. Trabalhava como governanta em Londres, dando aulas de latim, francês e música, quando conheceu John Gould, que empalhava animais para a Sociedade Zoológica. Casaram-se em janeiro de 1829.\n\nEm 1837, John examinou as aves que Darwin tinha trazido das Galápagos e viu que vários passarinhos diferentes eram todos tentilhões, de espécies próximas. Foi uma das pistas que levaram Darwin à evolução.\n\nElizabeth fez as 50 pranchas do volume das aves. Nos bicos dá para ver a diferença: um serve para quebrar semente, outro para furar flor de cacto. Nos livros seguintes, a assinatura passou a ser “J. e E. Gould”, mesmo quando o trabalho na pedra era dela.",
+    "Elizabeth Gould is born in Ramsgate, England. She drew the finches for the book of the Beagle voyage.\n\nElizabeth Coxen came from a military family. She was a governess in London, teaching Latin, French and music, when she met John Gould, who stuffed animals for the Zoological Society. They married in January 1829.\n\nIn 1837 John examined the birds Darwin had brought from the Galápagos and saw that several very different little birds were all finches, of closely related species. It was one of the clues that led Darwin to evolution.\n\nElizabeth made the 50 plates for the bird volume. You can see the difference in the beaks: one for cracking seeds, another for probing cactus flowers. In later books the signature became “J. & E. Gould”, even when the work on stone was hers.",
+    "Nace en Ramsgate, Inglaterra, Elizabeth Gould, que dibujó los pinzones del libro del viaje del Beagle.\n\nElizabeth Coxen venía de una familia de militares. Trabajaba como institutriz en Londres, dando clases de latín, francés y música, cuando conoció a John Gould, que disecaba animales para la Sociedad Zoológica. Se casaron en enero de 1829.\n\nEn 1837, John examinó las aves que Darwin había traído de las Galápagos y vio que varios pajaritos distintos eran todos pinzones, de especies cercanas. Fue una de las pistas que llevaron a Darwin a la evolución.\n\nElizabeth hizo las 50 láminas del volumen de las aves. En los picos se ve la diferencia: uno sirve para partir semillas, otro para hurgar en la flor del cactus. En los libros siguientes, la firma pasó a ser “J. y E. Gould”, aunque el trabajo en la piedra fuera de ella.",
+    "Naissance à Ramsgate, en Angleterre, d’Elizabeth Gould, qui dessina les pinsons du livre du voyage du Beagle.\n\nElizabeth Coxen venait d’une famille de militaires. Elle était gouvernante à Londres, où elle enseignait le latin, le français et la musique, quand elle rencontra John Gould, qui naturalisait des animaux pour la Société zoologique. Ils se marièrent en janvier 1829.\n\nEn 1837, John examina les oiseaux que Darwin avait rapportés des Galápagos et vit que plusieurs petits oiseaux très différents étaient tous des pinsons, d’espèces voisines. Ce fut l’un des indices qui menèrent Darwin à l’évolution.\n\nElizabeth réalisa les 50 planches du volume sur les oiseaux. La différence se lit dans les becs : l’un sert à casser des graines, l’autre à fouiller la fleur du cactus. Dans les livres suivants, la signature devint « J. et E. Gould », même quand le travail sur pierre était le sien."
+   ],
+   "l": [
+    {
+     "u": "/explorers/elizabeth-gould",
+     "n": [
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould"
+     ]
+    },
+    {
+     "u": "/explorers/charles-darwin",
+     "n": [
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin"
+     ]
+    }
+   ],
+   "img": "Cactornis assimilis.jpg",
+   "a": "Elizabeth Gould / John Gould",
+   "c": "Public domain",
+   "alt": [
+    "Litografia colorida de um tentilhão escuro e pintado, de bico amarelo, pousado num cacto com flor amarela",
+    "Coloured lithograph of a dark, spotted finch with a yellow bill, perched on a cactus with a yellow flower",
+    "Litografía en color de un pinzón oscuro y moteado, de pico amarillo, posado en un cactus con flor amarilla",
+    "Lithographie en couleurs d’un pinson sombre et tacheté, au bec jaune, perché sur un cactus à fleur jaune"
+   ],
+   "lug": [
+    1.42,
+    51.33,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e28",
+   "n": "gould",
+   "d": "1838-05-16",
+   "k": "exped",
+   "th": "natureza",
+   "imp": 2,
+   "x": [
+    "Elizabeth Gould embarca com John Gould para a Tasmânia, para desenhar as aves da Austrália. Três filhos pequenos ficam com a avó.",
+    "Elizabeth Gould sails with John Gould for Tasmania, to draw the birds of Australia. Three small children stay with their grandmother.",
+    "Elizabeth Gould embarca con John Gould hacia Tasmania, para dibujar las aves de Australia. Tres hijos pequeños quedan con la abuela.",
+    "Elizabeth Gould embarque avec John Gould pour la Tasmanie, afin de dessiner les oiseaux d’Australie. Trois jeunes enfants restent chez leur grand-mère."
+   ],
+   "h": [
+    "Elizabeth Gould parte para a Austrália",
+    "Elizabeth Gould sails for Australia",
+    "Elizabeth Gould parte hacia Australia",
+    "Elizabeth Gould part pour l’Australie"
+   ],
+   "lx": [
+    "Elizabeth Gould embarca com John Gould para a Tasmânia, para desenhar as aves da Austrália. Três filhos pequenos ficam com a avó.\n\nEm 16 de maio de 1838, Elizabeth embarcou com John, o filho mais velho e um sobrinho para a Tasmânia. Os três filhos pequenos ficaram com a avó. Chegaram a Hobart em setembro.\n\nEnquanto John saía para coletar, ela desenhava aves e plantas, grávida, hospedada na casa do governador. Ficou amiga de Lady Jane Franklin. O bebê, nascido ali, recebeu o nome de Franklin. Depois foram para Yarrundi, em Nova Gales do Sul, onde moravam irmãos dela. Um naturalista americano, Charles Pickering, anotou no diário que a viu trabalhar.",
+    "Elizabeth Gould sails with John Gould for Tasmania, to draw the birds of Australia. Three small children stay with their grandmother.\n\nOn 16 May 1838 Elizabeth sailed for Tasmania with John, their eldest son and a nephew. The three youngest children stayed with their grandmother. They reached Hobart in September.\n\nWhile John went out collecting, she drew birds and plants, pregnant, as a guest at Government House. She became friends with Lady Jane Franklin. The baby born there was named Franklin. Later they moved to Yarrundi, in New South Wales, where her brothers lived. The American naturalist Charles Pickering noted in his journal that he had watched her at work.",
+    "Elizabeth Gould embarca con John Gould hacia Tasmania, para dibujar las aves de Australia. Tres hijos pequeños quedan con la abuela.\n\nEl 16 de mayo de 1838, Elizabeth embarcó hacia Tasmania con John, el hijo mayor y un sobrino. Los tres hijos pequeños se quedaron con la abuela. Llegaron a Hobart en septiembre.\n\nMientras John salía a recolectar, ella dibujaba aves y plantas, embarazada, alojada en la casa del gobernador. Se hizo amiga de Lady Jane Franklin. El bebé, nacido allí, recibió el nombre de Franklin. Después fueron a Yarrundi, en Nueva Gales del Sur, donde vivían hermanos de ella. Un naturalista estadounidense, Charles Pickering, anotó en su diario que la vio trabajar.",
+    "Elizabeth Gould embarque avec John Gould pour la Tasmanie, afin de dessiner les oiseaux d’Australie. Trois jeunes enfants restent chez leur grand-mère.\n\nLe 16 mai 1838, Elizabeth embarqua pour la Tasmanie avec John, leur fils aîné et un neveu. Les trois plus jeunes enfants restèrent chez leur grand-mère. Ils arrivèrent à Hobart en septembre.\n\nPendant que John partait en collecte, elle dessinait oiseaux et plantes, enceinte, logée dans la maison du gouverneur. Elle se lia d’amitié avec Lady Jane Franklin. Le bébé né là-bas reçut le nom de Franklin. Ils gagnèrent ensuite Yarrundi, en Nouvelle-Galles du Sud, où vivaient des frères d’Elizabeth. Un naturaliste américain, Charles Pickering, nota dans son journal qu’il l’avait vue travailler."
+   ],
+   "l": [
+    {
+     "u": "/explorers/elizabeth-gould",
+     "n": [
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould"
+     ]
+    },
+    {
+     "u": "/explorers/jane-franklin",
+     "n": [
+      "Jane Franklin",
+      "Jane Franklin",
+      "Jane Franklin",
+      "Jane Franklin"
+     ]
+    }
+   ],
+   "img": "Cactornis assimilis.jpg",
+   "a": "Elizabeth Gould / John Gould",
+   "c": "Public domain",
+   "alt": [
+    "Litografia colorida de um tentilhão escuro e pintado, de bico amarelo, pousado num cacto com flor amarela",
+    "Coloured lithograph of a dark, spotted finch with a yellow bill, perched on a cactus with a yellow flower",
+    "Litografía en color de un pinzón oscuro y moteado, de pico amarillo, posado en un cactus con flor amarilla",
+    "Lithographie en couleurs d’un pinson sombre et tacheté, au bec jaune, perché sur un cactus à fleur jaune"
+   ],
+   "lug": [
+    -0.13,
+    51.51,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e29",
+   "n": "gould",
+   "d": "1841-08-15",
+   "k": "morte",
+   "th": "natureza",
+   "imp": 1,
+   "x": [
+    "Morre na Inglaterra, aos 37 anos, Elizabeth Gould, autora de pelo menos 650 desenhos e pranchas de aves.",
+    "Elizabeth Gould, who made at least 650 drawings and plates of birds, dies in England aged 37.",
+    "Muere en Inglaterra, a los 37 años, Elizabeth Gould, autora de al menos 650 dibujos y láminas de aves.",
+    "Mort en Angleterre, à 37 ans, d’Elizabeth Gould, auteure d’au moins 650 dessins et planches d’oiseaux."
+   ],
+   "h": [
+    "Morre Elizabeth Gould",
+    "Elizabeth Gould dies",
+    "Muere Elizabeth Gould",
+    "Mort d’Elizabeth Gould"
+   ],
+   "lx": [
+    "Morre na Inglaterra, aos 37 anos, Elizabeth Gould, autora de pelo menos 650 desenhos e pranchas de aves.\n\nA família voltou à Inglaterra em 1840. Um ano depois, em 15 de agosto de 1841, Elizabeth morreu de febre, após o parto do oitavo filho. Tinha 37 anos.\n\nEla deixou prontas 84 pranchas de “As Aves da Austrália”. As outras, mais de 500, foram terminadas por H. C. Richter, muitas a partir de desenhos dela, só com o nome dele. Em 1938, descendentes acharam as cartas que ela escreveu na viagem, e a história começou a ser contada de novo.",
+    "Elizabeth Gould, who made at least 650 drawings and plates of birds, dies in England aged 37.\n\nThe family returned to England in 1840. A year later, on 15 August 1841, Elizabeth died of fever after the birth of her eighth child. She was 37.\n\nShe had finished 84 plates for “The Birds of Australia”. The others, more than 500, were completed by H. C. Richter, many from her drawings, with only his name on them. In 1938 descendants found the letters she had written on the journey, and her story began to be told again.",
+    "Muere en Inglaterra, a los 37 años, Elizabeth Gould, autora de al menos 650 dibujos y láminas de aves.\n\nLa familia volvió a Inglaterra en 1840. Un año después, el 15 de agosto de 1841, Elizabeth murió de fiebre, tras el parto de su octavo hijo. Tenía 37 años.\n\nDejó listas 84 láminas de “Las aves de Australia”. Las demás, más de 500, las terminó H. C. Richter, muchas a partir de dibujos de ella, solo con el nombre de él. En 1938, sus descendientes hallaron las cartas que escribió en el viaje, y la historia empezó a contarse de nuevo.",
+    "Mort en Angleterre, à 37 ans, d’Elizabeth Gould, auteure d’au moins 650 dessins et planches d’oiseaux.\n\nLa famille rentra en Angleterre en 1840. Un an plus tard, le 15 août 1841, Elizabeth mourut de fièvre après la naissance de son huitième enfant. Elle avait 37 ans.\n\nElle laissait 84 planches achevées pour « Les Oiseaux d’Australie ». Les autres, plus de 500, furent terminées par H. C. Richter, souvent d’après ses dessins à elle, sous son seul nom à lui. En 1938, des descendants retrouvèrent les lettres écrites pendant le voyage, et l’on se remit à raconter son histoire."
+   ],
+   "l": [
+    {
+     "u": "/explorers/elizabeth-gould",
+     "n": [
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould",
+      "Elizabeth Gould"
+     ]
+    },
+    {
+     "u": "/explorers/charles-darwin",
+     "n": [
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin",
+      "Charles Darwin"
+     ]
+    }
+   ],
+   "img": "Cactornis assimilis.jpg",
+   "a": "Elizabeth Gould / John Gould",
+   "c": "Public domain",
+   "alt": [
+    "Litografia colorida de um tentilhão escuro e pintado, de bico amarelo, pousado num cacto com flor amarela",
+    "Coloured lithograph of a dark, spotted finch with a yellow bill, perched on a cactus with a yellow flower",
+    "Litografía en color de un pinzón oscuro y moteado, de pico amarillo, posado en un cactus con flor amarilla",
+    "Lithographie en couleurs d’un pinson sombre et tacheté, au bec jaune, perché sur un cactus à fleur jaune"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt22-e30",
+   "n": "breton",
+   "d": "1849-12-31",
+   "k": "nasc",
+   "th": "origens",
+   "imp": 1,
+   "x": [
+    "Nasce em Londres Adela Breton, que copiou em aquarela os murais de Chichén Itzá antes que se apagassem.",
+    "Adela Breton is born in London. She copied the murals of Chichén Itzá in watercolour before they faded.",
+    "Nace en Londres Adela Breton, que copió en acuarela los murales de Chichén Itzá antes de que se borraran.",
+    "Naissance à Londres d’Adela Breton, qui copia à l’aquarelle les peintures murales de Chichén Itzá avant qu’elles ne s’effacent."
+   ],
+   "h": [
+    "Nasce Adela Breton",
+    "Adela Breton is born",
+    "Nace Adela Breton",
+    "Naissance d’Adela Breton"
+   ],
+   "lx": [
+    "Nasce em Londres Adela Breton, que copiou em aquarela os murais de Chichén Itzá antes que se apagassem.\n\nAdela cresceu em Bath, filha de um oficial da marinha que gostava de viagens e de história. Não se casou, e cuidou dos pais por muitos anos. Quando o pai morreu, em 1887, recebeu uma herança e a liberdade de ir embora.\n\nO arqueólogo Alfred Maudslay lhe pediu que fosse a Chichén Itzá conferir os desenhos dele. Ela foi conferir e acabou fazendo o seu próprio trabalho: copiou, em tamanho natural, as pinturas e os relevos do Templo Superior dos Jaguares.",
+    "Adela Breton is born in London. She copied the murals of Chichén Itzá in watercolour before they faded.\n\nAdela grew up in Bath, the daughter of a naval officer who loved travel and history. She never married, and for many years she looked after her parents. When her father died in 1887 she received an inheritance and the freedom to leave.\n\nThe archaeologist Alfred Maudslay asked her to go to Chichén Itzá and check his drawings. She did, and ended up doing a work of her own: full-size copies of the paintings and reliefs of the Upper Temple of the Jaguars.",
+    "Nace en Londres Adela Breton, que copió en acuarela los murales de Chichén Itzá antes de que se borraran.\n\nAdela creció en Bath, hija de un oficial de la marina aficionado a los viajes y a la historia. No se casó, y cuidó de sus padres durante muchos años. Cuando murió su padre, en 1887, recibió una herencia y la libertad de marcharse.\n\nEl arqueólogo Alfred Maudslay le pidió que fuera a Chichén Itzá a comprobar sus dibujos. Fue a comprobarlos y acabó haciendo su propio trabajo: copió, a tamaño natural, las pinturas y los relieves del Templo Superior de los Jaguares.",
+    "Naissance à Londres d’Adela Breton, qui copia à l’aquarelle les peintures murales de Chichén Itzá avant qu’elles ne s’effacent.\n\nAdela grandit à Bath, fille d’un officier de marine passionné de voyages et d’histoire. Elle ne se maria pas et prit soin de ses parents pendant de longues années. À la mort de son père, en 1887, elle reçut un héritage et la liberté de partir.\n\nL’archéologue Alfred Maudslay lui demanda d’aller à Chichén Itzá vérifier ses dessins. Elle y alla, et finit par faire son propre travail : elle copia, grandeur nature, les peintures et les reliefs du Temple supérieur des Jaguars."
+   ],
+   "l": [
+    {
+     "u": "/explorers/adela-breton",
+     "n": [
+      "Adela Breton",
+      "Adela Breton",
+      "Adela Breton",
+      "Adela Breton"
+     ]
+    },
+    {
+     "u": "/destinations/chichen-itza-and-yucatan-cenotes",
+     "n": [
+      "Chichén Itzá e cenotes",
+      "Chichén Itzá and the cenotes",
+      "Chichén Itzá y los cenotes",
+      "Chichén Itzá et les cénotes"
+     ]
+    }
+   ],
+   "img": "Breton Maya Mural Chichen Itza.jpg",
+   "a": "Adela Breton",
+   "c": "Public domain",
+   "alt": [
+    "Aquarela de um disco solar com um guerreiro dentro, cercado de figuras com plumas sobre fundo verde",
+    "Watercolour of a sun disc with a warrior inside, surrounded by feathered figures on a green ground",
+    "Acuarela de un disco solar con un guerrero dentro, rodeado de figuras con plumas sobre fondo verde",
+    "Aquarelle d’un disque solaire avec un guerrier à l’intérieur, entouré de figures emplumées sur fond vert"
+   ],
+   "lug": [
+    -0.13,
+    51.51,
+    "c"
+   ]
+  },
+  {
+   "id": "lt22-e31",
+   "n": "hopkins",
+   "d": "1838-02-02",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce na Inglaterra Frances Anne Hopkins, que viajou de canoa com os remadores do comércio de peles do Canadá e os pintou.",
+    "Frances Anne Hopkins is born in England. She travelled by canoe with the paddlers of the Canadian fur trade and painted them.",
+    "Nace en Inglaterra Frances Anne Hopkins, que viajó en canoa con los remeros del comercio de pieles de Canadá y los pintó.",
+    "Naissance en Angleterre de Frances Anne Hopkins, qui voyagea en canoë avec les pagayeurs de la traite des fourrures au Canada et les peignit."
+   ],
+   "h": [
+    "Nasce Frances Anne Hopkins",
+    "Frances Anne Hopkins is born",
+    "Nace Frances Anne Hopkins",
+    "Naissance de Frances Anne Hopkins"
+   ],
+   "lx": [
+    "Nasce na Inglaterra Frances Anne Hopkins, que viajou de canoa com os remadores do comércio de peles do Canadá e os pintou.\n\nEm 1858, Frances se casou com Edward Hopkins, viúvo com três filhos, e se mudou para Lachine, perto de Montreal. Edward trabalhava para a Companhia da Baía de Hudson, a grande empresa do comércio de peles. A casa ficava ao lado do armazém de onde partiam as canoas.\n\nEdward precisava visitar os postos da companhia, e ela foi junto em 1864, 1866 e 1869. Subiram os rios Ottawa e Mattawa e navegaram nos Grandes Lagos, em canoas enormes de casca de bétula.\n\nFrances levava o caderno. Desenhava o acampamento ao amanhecer, a comida no fogo, os homens dormindo debaixo da canoa virada. Tinha então filhos pequenos, e dois morreram ainda bebês, no Canadá.",
+    "Frances Anne Hopkins is born in England. She travelled by canoe with the paddlers of the Canadian fur trade and painted them.\n\nIn 1858 Frances married Edward Hopkins, a widower with three children, and moved to Lachine, near Montreal. Edward worked for the Hudson’s Bay Company, the great fur-trading firm. Their house stood next to the warehouse from which the canoes set out.\n\nEdward had to visit the company’s posts, and she went with him in 1864, 1866 and 1869. They went up the Ottawa and Mattawa rivers and out onto the Great Lakes in huge birchbark canoes.\n\nFrances brought her sketchbook. She drew the camp at dawn, food on the fire, men asleep under the upturned canoe. She had small children at the time, and two of hers died in infancy in Canada.",
+    "Nace en Inglaterra Frances Anne Hopkins, que viajó en canoa con los remeros del comercio de pieles de Canadá y los pintó.\n\nEn 1858, Frances se casó con Edward Hopkins, viudo con tres hijos, y se mudó a Lachine, cerca de Montreal. Edward trabajaba para la Compañía de la Bahía de Hudson, la gran empresa del comercio de pieles. La casa estaba junto al almacén de donde salían las canoas.\n\nEdward tenía que visitar los puestos de la compañía, y ella fue con él en 1864, 1866 y 1869. Remontaron los ríos Ottawa y Mattawa y navegaron por los Grandes Lagos, en canoas enormes de corteza de abedul.\n\nFrances llevaba el cuaderno. Dibujaba el campamento al amanecer, la comida en el fuego, los hombres dormidos bajo la canoa volcada. Tenía entonces hijos pequeños, y dos de los suyos murieron siendo bebés, en Canadá.",
+    "Naissance en Angleterre de Frances Anne Hopkins, qui voyagea en canoë avec les pagayeurs de la traite des fourrures au Canada et les peignit.\n\nEn 1858, Frances épousa Edward Hopkins, veuf avec trois enfants, et s’installa à Lachine, près de Montréal. Edward travaillait pour la Compagnie de la Baie d’Hudson, la grande entreprise de la traite des fourrures. La maison se trouvait à côté de l’entrepôt d’où partaient les canots.\n\nEdward devait visiter les postes de la compagnie, et elle l’accompagna en 1864, 1866 et 1869. Ils remontèrent l’Outaouais et la Mattawa et naviguèrent sur les Grands Lacs, dans d’immenses canots d’écorce de bouleau.\n\nFrances emportait son carnet. Elle dessinait le campement à l’aube, le repas sur le feu, les hommes endormis sous le canot retourné. Elle avait alors de jeunes enfants, et deux des siens moururent en bas âge au Canada."
+   ],
+   "l": [
+    {
+     "u": "/explorers/frances-anne-hopkins",
+     "n": [
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins"
+     ]
+    }
+   ],
+   "img": "Canoes in a Fog, Lake Superior.jpg",
+   "a": "Frances Anne Hopkins",
+   "c": "Public domain",
+   "alt": [
+    "Canoa cheia de gente em água parada e amarelada; atrás, duas outras canoas quase apagadas pela névoa",
+    "Canoe full of people on still, yellowish water; behind, two more canoes almost erased by mist",
+    "Canoa llena de gente en agua quieta y amarillenta; detrás, otras dos canoas casi borradas por la niebla",
+    "Canot plein de monde sur une eau calme et jaunâtre ; derrière, deux autres canots presque effacés par la brume"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt22-e32",
+   "n": "hopkins",
+   "d": "1919-03-05",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre em Londres Frances Anne Hopkins, pintora das canoas do Canadá. Muita gente conhece os quadros sem saber o nome dela.",
+    "Frances Anne Hopkins, painter of Canada’s canoes, dies in London. Many people know the pictures without knowing her name.",
+    "Muere en Londres Frances Anne Hopkins, pintora de las canoas de Canadá. Mucha gente conoce los cuadros sin saber su nombre.",
+    "Mort à Londres de Frances Anne Hopkins, peintre des canoës du Canada. Beaucoup connaissent les tableaux sans connaître son nom."
+   ],
+   "h": [
+    "Morre Frances Anne Hopkins",
+    "Frances Anne Hopkins dies",
+    "Muere Frances Anne Hopkins",
+    "Mort de Frances Anne Hopkins"
+   ],
+   "lx": [
+    "Morre em Londres Frances Anne Hopkins, pintora das canoas do Canadá. Muita gente conhece os quadros sem saber o nome dela.\n\nDe volta a Londres, em 1870, Frances fez os quadros grandes. Em “Descendo a corredeira”, de 1879, dezesseis homens guiam uma canoa de onze metros entre as pedras. No meio vão quatro passageiros, e entre eles estão ela e o marido.\n\nEla expôs na Royal Academy, em Londres, de 1869 a 1902. Em Montreal, mostrou aquarelas em 1870. Mesmo assim, teve dificuldade para vender no Canadá.",
+    "Frances Anne Hopkins, painter of Canada’s canoes, dies in London. Many people know the pictures without knowing her name.\n\nBack in London in 1870, Frances made her large canvases. In “Shooting the Rapids”, of 1879, sixteen men steer an eleven-metre canoe between the rocks. In the middle sit four passengers, she and her husband among them.\n\nShe exhibited at the Royal Academy in London from 1869 to 1902. In Montreal she showed watercolours in 1870. Even so, she found it hard to sell her work in Canada.",
+    "Muere en Londres Frances Anne Hopkins, pintora de las canoas de Canadá. Mucha gente conoce los cuadros sin saber su nombre.\n\nDe vuelta en Londres, en 1870, Frances hizo los cuadros grandes. En “Bajando los rápidos”, de 1879, dieciséis hombres guían una canoa de once metros entre las rocas. En medio van cuatro pasajeros, y entre ellos están ella y su marido.\n\nExpuso en la Royal Academy, en Londres, de 1869 a 1902. En Montreal mostró acuarelas en 1870. Aun así, le costó vender en Canadá.",
+    "Mort à Londres de Frances Anne Hopkins, peintre des canoës du Canada. Beaucoup connaissent les tableaux sans connaître son nom.\n\nDe retour à Londres, en 1870, Frances fit ses grands tableaux. Dans « Descente des rapides », de 1879, seize hommes guident un canot de onze mètres entre les rochers. Au milieu sont assis quatre passagers, dont elle et son mari.\n\nElle exposa à la Royal Academy, à Londres, de 1869 à 1902. À Montréal, elle montra des aquarelles en 1870. Elle eut pourtant du mal à vendre au Canada."
+   ],
+   "l": [
+    {
+     "u": "/explorers/frances-anne-hopkins",
+     "n": [
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins",
+      "Frances Anne Hopkins"
+     ]
+    }
+   ],
+   "img": "“Shooting the Rapids” by Frances Anne Hopkins « Descente des rapides » par Frances Anne Hopkins (41994620490).jpg",
+   "a": "Frances Anne Hopkins",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Canoa comprida de proa branca, cheia de remadores, desce de frente por águas brancas entre pedras escuras",
+    "Long canoe with a white prow, full of paddlers, heads towards us through white water between dark rocks",
+    "Canoa larga de proa blanca, llena de remeros, baja de frente por aguas blancas entre piedras oscuras",
+    "Long canot à proue blanche, plein de pagayeurs, descend vers nous dans l’eau blanche entre des rochers sombres"
+   ],
+   "lug": [
+    -0.13,
+    51.51,
+    "c"
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "n": "walcott",
+   "lt": "c6",
+   "nd": "",
+   "tem": "Walcott",
+   "l": {
+    "u": "/explorers/charles-doolittle-walcott",
+    "n": [
+     "Charles Doolittle Walcott",
+     "Charles Doolittle Walcott",
+     "Charles Doolittle Walcott",
+     "Charles Doolittle Walcott"
+    ]
+   }
+  },
+  {
+   "n": "sullivan",
+   "lt": "n573",
+   "nd": "10-11 1984",
+   "tem": "Kathryn Sullivan",
+   "l": {
+    "u": "/explorers/kathryn-sullivan",
+    "n": [
+     "Kathryn Sullivan",
+     "Kathryn Sullivan",
+     "Kathryn Sullivan",
+     "Kathryn Sullivan"
+    ]
+   }
+  },
+  {
+   "n": "morize",
+   "lt": "lt-e10",
+   "nd": "",
+   "tem": "Morize",
+   "l": {
+    "u": "/explorers/henrique-morize",
+    "n": [
+     "Henrique Morize",
+     "Henrique Morize",
+     "Henrique Morize",
+     "Henrique Morize"
+    ]
+   }
+  },
+  {
+   "n": "morize",
+   "lt": "lt-e12",
+   "nd": "",
+   "tem": "Morize",
+   "l": {
+    "u": "/explorers/henrique-morize",
+    "n": [
+     "Henrique Morize",
+     "Henrique Morize",
+     "Henrique Morize",
+     "Henrique Morize"
+    ]
+   }
+  },
+  {
+   "n": "freire",
+   "lt": "n226",
+   "nd": "",
+   "tem": "José Joaquim Freire",
+   "l": {
+    "u": "/explorers/jose-joaquim-freire",
+    "n": [
+     "José Joaquim Freire",
+     "José Joaquim Freire",
+     "José Joaquim Freire",
+     "José Joaquim Freire"
+    ]
+   }
+  }
+ ]
+}

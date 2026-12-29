@@ -1,7 +1,7 @@
 ---
 slug: thevet-lery-tupinamba
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Thevet contra Léry: ¿quién contó bien el Río de 1555?"
 pergunta: "¿En qué viajero se puede confiar?"
@@ -26,13 +26,13 @@ imagens:
   - arquivo: "André Thevet.jpg"
     uso: "lado A: retrato antiguo de André Thevet"
     autor: "autor não indicado, gravura antiga"
-    licenca: "Domínio público pela idade"
-    tamanho: "309 x 357 na versão antiga; atual a conferir"
+    licenca: "Domínio público"
+    tamanho: "900 x 1144"
     conferida: "ver el archivo portugués"
   - arquivo: "LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png"
     uso: "apertura: mapa antiguo de la Francia Antártica, en la bahía de Guanabara, hecho a partir de los relatos de Villegagnon y Léry"
     autor: "autor não indicado, século 17"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "3904 x 2871"
     conferida: "ver el archivo portugués"
   - arquivo: "Nana Thevet 1557 89v.png"
@@ -50,7 +50,7 @@ Bahía de Guanabara, 1557. Un zapatero francés de veintipocos años está en un
 
 Jean de Léry pregunta el nombre de las cosas. Aprende a decir mandioca, papagayo, hamaca. Se fija en cómo las madres cuidan a sus hijos, en cómo la gente llora para recibir a un amigo. Anota lo que puede con tinta de palo de Brasil.
 
-En París, mientras tanto, ya se vende un libro sobre aquella tierra. Su autor, André Thevet, había estado allí unas diez semanas, buena parte de ellas en cama.
+En París, a finales de ese mismo año, está saliendo un libro sobre aquella tierra. Su autor, André Thevet, había estado allí unas diez semanas, buena parte de ellas en cama.
 
 ## Los dos lados
 

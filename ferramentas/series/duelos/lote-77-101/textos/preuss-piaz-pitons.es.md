@@ -1,7 +1,7 @@
 ---
 slug: preuss-piaz-pitons
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Preuss contra Piaz: ¿se puede clavar hierro en la montaña?"
 pergunta: "¿Usar pitones es escalar o hacer trampa?"
@@ -27,13 +27,13 @@ imagens:
     uso: "cuerpo: Paul Preuss, antes de 1913"
     autor: "autor desconhecido, antes de 1913"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "479 x 599"
     conferida: "ver el archivo portugués"
   - arquivo: "Dolomiti banner Brenta.jpg"
     uso: "apertura: los Dolomitas de Brenta, donde está el Campanile Basso"
-    autor: "autor indicado na página do Commons"
-    licenca: "CC0 1.0"
-    tamanho: "a conferir"
+    autor: "File:Brenta 1.jpg: it:User:Mara Ghiro  derivative work: Lkcl it"
+    licenca: "CC0"
+    tamanho: "7700 x 1100"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
 ---

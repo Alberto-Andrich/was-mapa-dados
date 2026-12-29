@@ -1,7 +1,7 @@
 ---
 slug: castro-vogt-hunger-population
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Josué de Castro contra Vogt: ¿por qué hay hambre?"
 pergunta: "¿Falta comida o sobra gente?"
@@ -17,7 +17,7 @@ lugar: "Recife, Perú y Nueva York"
 anos: "1939 a 1973"
 o-que-decidiu: "Las cifras del siglo: la población se triplicó, la comida creció más, y el hambre siguió donde había pobreza y guerra"
 linha-do-tempo:
-  - "1932: Castro estudia la alimentación de los obreros de Recife"
+  - "1932: Castro enseña en Recife y en esos años estudia la alimentación de los obreros"
   - "1939: Vogt ve morir de hambre a las aves marinas en el Perú"
   - "1946: Castro publica “Geografia da fome”"
   - "1948: sale “Road to Survival”, de Vogt"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Josué de Castro com 21 anos em sua formatura, 1929.jpg"
     uso: "lado A: Josué de Castro en 1929, año de su graduación"
     autor: "autor desconhecido, 1929"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "190 x 270"
     conferida: "ver el archivo portugués"
   - arquivo: "Caranguejo entre raízes do manguezal.jpg"
     uso: "apertura: cangrejo entre raíces de mangle, en Ilha do Cardoso, São Paulo (no es Recife)"
     autor: "Ferik80, 2025"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "CC BY 4.0"
+    tamanho: "2016 x 4480"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
 ---
@@ -52,7 +52,7 @@ Los dos pasaron la vida intentando explicar el hambre. Uno partió del manglar. 
 ### Josué de Castro
 **El hambre no viene de la naturaleza ni del número de hijos: viene de la tierra en manos de pocos.**
 
-Castro se hizo médico y en 1932 llevó a cabo una encuesta sencilla: ¿qué come un obrero de Recife? Descubrió que la comida se llevaba unas tres cuartas partes del salario y aun así era poca y mala. Los patrones lo llamaban pereza. Él lo llamó mal de hambre. En dos libros mostró que los lugares hambrientos exportaban azúcar, café y caucho. La culpa era de las grandes plantaciones de exportación y de la pobreza. Y dio la vuelta a la cuenta de su rival: los hijos no traen el hambre, el hambre trae muchos hijos.
+Castro se hizo médico y a comienzos de los años treinta llevó a cabo una encuesta sencilla (las fuentes dan 1932 o 1935): ¿qué come un obrero de Recife? Descubrió que la comida se llevaba unas tres cuartas partes del salario y aun así era poca y mala. Los patrones lo llamaban pereza. Él lo llamó mal de hambre. En dos libros mostró que los lugares hambrientos exportaban azúcar, café y caucho. La culpa era de las grandes plantaciones de exportación y de la pobreza. Y dio la vuelta a la cuenta de su rival: los hijos no traen el hambre, el hambre trae muchos hijos.
 
 ### William Vogt
 **Cada tierra sostiene un límite de vida; pasarlo destruye el suelo y trae el hambre.**
@@ -69,11 +69,11 @@ Y Vogt tenía razón en una parte que Castro trató deprisa: el suelo, el agua y
 
 ## Qué quedó de la disputa
 
-Hay un lado de Vogt que no puede quedar en una nota al pie. Escribió que la alta mortalidad de Chile era quizá la mayor riqueza del país. Propuso pagar 50 o 100 dólares a quien aceptara ser esterilizado y dijo que eso atraería a quienes llamaba los holgazanes del mundo. Hablaba de personas a las que casi no conocía. En las décadas siguientes, campañas de esterilización en varios países pasaron por encima de la voluntad de mujeres pobres.
+Hay un lado de Vogt que no puede quedar en una nota al pie. Escribió que la alta mortalidad de Chile era quizá la mayor riqueza del país. Propuso pagar 50 o 100 dólares a quien aceptara ser esterilizado y dijo que eso atraería a quienes llamaba los holgazanes del mundo. La historiadora Eve Buckley observa que trataba a esa gente como cifras, con poca experiencia directa de su vida. En las décadas siguientes, campañas de esterilización en varios países pasaron por encima de la voluntad de mujeres pobres.
 
 Castro también calló cosas. Los críticos notaron que habló poco de las hambrunas causadas por gobiernos socialistas, y casi nada de las mujeres, que cargaban con la mayor parte del problema.
 
-Ninguno acabó bien. Vogt se quitó la vida en 1968. Castro, sin poder volver a Brasil, murió en París en 1973.
+Vogt murió en Nueva York en 1968. Castro, privado de sus derechos y sin poder volver a Brasil, murió en París en 1973.
 
 ## Lo que se cuenta mal
 

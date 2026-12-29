@@ -1,7 +1,7 @@
 ---
 slug: greely-nansen-fram-drift
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Greely contra Nansen: ¿congelar el barco a propósito?"
 pergunta: "¿El hielo del Ártico lleva un barco hasta el otro lado?"
@@ -28,13 +28,13 @@ imagens:
     uso: "lado A: el general Adolphus Greely en 1890"
     autor: "Coleção Bain, Biblioteca do Congresso, 1890"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "1033 x 1536"
     conferida: "ver el archivo portugués"
   - arquivo: "Fridtjof Nansen LOC 03377u.jpg"
     uso: "lado B: retrato de Fridtjof Nansen"
     autor: "Henry van der Weyde, Coleção Bain, Biblioteca do Congresso"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "3584 x 5200"
     conferida: "ver el archivo portugués"
   - arquivo: "Fram March 1894.jpg"
     uso: "apertura: el Fram atrapado en el hielo, en marzo de 1894"

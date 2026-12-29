@@ -1,7 +1,7 @@
 ---
 slug: zheng-he-xia-yuanji-treasure-fleet
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Zheng He x Xia Yuanji: valia a pena ir tão longe?"
 pergunta: "Por que a China parou de navegar?"
@@ -19,7 +19,7 @@ o-que-decidiu: "A morte de um imperador: em 1424 o filho dele deu razão ao mini
 linha-do-tempo:
   - "1405: sai a primeira viagem"
   - "1414: enviados de Bengala trazem uma girafa à corte"
-  - "1421: Xia Yuanji é preso por criticar os gastos do imperador"
+  - "1421: Xia Yuanji é preso por se opor aos gastos de uma nova guerra do imperador"
   - "1424: em 7 de setembro, o novo imperador para as viagens; no dia seguinte, solta Xia"
   - "1431: sai a sétima e última viagem, que volta em 1433"
 imagens:
@@ -28,19 +28,19 @@ imagens:
     autor: "atribuída a Shen Du, 1414 (a autoria é discutida)"
     licenca: "Domínio público"
     tamanho: "2063 x 2528"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Xia Yuanji.jpg"
     uso: "lado B: Xia Yuanji, numa gravura publicada em 1609"
     autor: "do livro Sancai Tuhui, 1609"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "500 x 648"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Zheng He statue.jpg"
     uso: "lado A: estátua moderna de Zheng He; não há retrato dele feito em vida que se conheça"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "22Kartika"
+    licenca: "CC BY-SA 3.0"
     tamanho: "2423 x 3475"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *Questão de valores · Nanquim e oceano Índico · 1405 a 1433*
@@ -75,7 +75,7 @@ Então Xia tinha razão? Depende do que se conta. O comércio por mar era lucrat
 
 Muita gente usa essa história como moral pronta: a China fechou a porta e a Europa abriu. É simples demais. O império continuou rico, populoso e ligado ao comércio por séculos.
 
-Também não se deve pintar Zheng He como pacifista. A frota levava milhares de soldados, trocou um rei no Ceilão e interferiu em Sumatra. Mas não fundou colônias pela força, e isso a distingue dos portugueses que chegariam ao Índico setenta anos depois.
+Também não se deve pintar Zheng He como pacifista. A frota levava milhares de soldados, trocou um rei no Ceilão e interferiu em Sumatra. Mas não fundou colônias pela força, e isso a distingue dos portugueses que chegariam ao Índico uns sessenta e cinco anos depois.
 
 Fica a pergunta que Xia fez e que cada geração refaz, hoje diante dos foguetes: quanto vale ir ver o que há do outro lado, quando falta coisa em casa? Quem vai e quem paga quase nunca são os mesmos.
 

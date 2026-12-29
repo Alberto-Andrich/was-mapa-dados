@@ -1,7 +1,7 @@
 ---
 slug: dufek-jones-women-antarctica
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Dufek contre Lois Jones : une femme en Antarctique ?"
 pergunta: "Pourquoi les femmes furent-elles bannies de la glace ?"
@@ -25,21 +25,21 @@ linha-do-tempo:
 imagens:
   - arquivo: "First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg"
     uso: "côté B et corps : les six femmes au pôle Sud, le 12 novembre 1969, avec l’amiral Welch au milieu"
-    autor: "Marinha dos Estados Unidos (a conferir), 12/11/1969"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "624 x 338"
     conferida: "voir le fichier portugais"
   - arquivo: "George Dufek.jpg"
     uso: "côté A : l’amiral George Dufek"
-    autor: "Marinha dos Estados Unidos (a conferir)"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "1383 x 1645"
     conferida: "voir le fichier portugais"
   - arquivo: "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg"
     uso: "ouverture : la vallée Wright, dans les Vallées sèches, où l’équipe travailla"
-    autor: "autor na página do Commons, 2013"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    autor: "Dturme"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "3264 x 2448"
     conferida: "voir le fichier portugais"
 ---
 
@@ -61,7 +61,7 @@ Dufek était un homme de la glace. Il avait volé avec l’amiral Byrd et, en 19
 ### Lois Jones
 **Les roches que j’étudie sont là-bas, et porter des pierres dans le froid ne demande pas d’être un homme.**
 
-Jones ne cherchait pas à faire des discours. Elle préparait une thèse sur les lacs salés des Vallées sèches, un désert gelé près de McMurdo, et devait travailler sur des échantillons prélevés par des hommes. Elle voulait choisir ses propres pierres. Le directeur de l’institut, Colin Bull, demandait depuis dix ans à la Marine d’emmener une femme. La réponse était toujours non. En 1969, Jones proposa une équipe entière de femmes. L’excuse des tentes mixtes, au moins, tombait.
+Jones ne cherchait pas à faire des discours. Sa thèse, achevée en 1969, portait sur les lacs salés des Vallées sèches, un désert gelé près de McMurdo, et elle avait dû travailler sur des échantillons prélevés par des hommes. Elle voulait choisir ses propres pierres. Le directeur de l’institut, Colin Bull, demandait depuis dix ans à la Marine d’emmener une femme. La réponse était toujours non. En 1969, Jones proposa une équipe entière de femmes. L’excuse des tentes mixtes, au moins, tombait.
 
 ## Ce qui a tranché
 

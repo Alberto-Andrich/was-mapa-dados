@@ -1,7 +1,7 @@
 ---
 slug: pratt-zitkala-sa-boarding-schools
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Pratt vs. Zitkala-Ša: does schooling mean erasing a language?"
 pergunta: "May a school take away someone’s own language?"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Richard Henry Pratt 1904.jpg"
     uso: "side A: Richard Henry Pratt in 1904"
     autor: "autor não identificado, 1904"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1252 x 1616"
     conferida: "see the Portuguese file"
   - arquivo: "Zitkala-Sa, 1898.jpg"
     uso: "side B: Zitkala-Ša with her violin, 1898, photographed by Gertrude Käsebier"
     autor: "Gertrude Käsebier, 1898, Smithsonian Institution"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1457 x 1977"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---
@@ -43,9 +43,9 @@ imagem-que-falta: "see the Portuguese file"
 
 Indiana, 1884. A girl of eight is hiding under a bed. She has heard that they are going to cut her hair. Among her people, the Yankton Dakota, short hair is a sign of mourning or of cowardice. Voices call her in a language she does not understand. They drag her out and tie her to a chair. She feels the cold scissors on her neck.
 
-Fifteen years later the girl is a music teacher at a similar school, the best known of them all, in Carlisle. She plays the violin beautifully. She has chosen a name for herself in Lakota: Zitkala-Ša, red bird.
+Thirteen years later the girl starts teaching at a similar school, the best known of them all, in Carlisle. She plays the violin beautifully. She has chosen a name for herself in Lakota: Zitkala-Ša, red bird.
 
-At night, in her room, she writes down what she remembers. The head of the school does not know.
+She does not stay long. She moves to Boston to study the violin, and it is there that she puts what she remembers on paper.
 
 ## The two sides
 
@@ -61,11 +61,11 @@ Zitkala-Ša learned a great deal at boarding school and never denied it. She won
 
 ## What settled it
 
-The Carlisle paper printed an unsigned review. It called her ungrateful and said she gave a misleading idea of the school. Pratt had taken her on tour with the band to show how well his method worked. Not long afterwards she left.
+The Carlisle paper printed an unsigned review. It called her ungrateful and said she gave a misleading idea of the school. Even so, in March 1900 Pratt called her from Boston to play the violin on the school band’s tour. He told a colleague by letter that he wanted her on their side. She played, was applauded, and went on writing what she thought.
 
 Who was right cannot be measured with a telescope, but the cost can be counted. The Carlisle model spread to hundreds of boarding schools. Many children died in them, of tuberculosis, influenza and neglect, and were buried on the spot. Those who went home were often unable to talk to their grandparents. Dozens of languages were left with few speakers.
 
-Pratt sincerely believed that he was doing good. That explains it and does not excuse it. At the same time, in the same school, there was a teacher saying the opposite, in writing.
+Pratt sincerely believed that he was doing good. That explains it and does not excuse it. At the same time a woman who had taught in his school was saying the opposite, in writing.
 
 ## What was left of the argument
 

@@ -1,7 +1,7 @@
 ---
 slug: preuss-piaz-pitons
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Preuss vs. Piaz: may you hammer iron into a mountain?"
 pergunta: "Is using a piton climbing or cheating?"
@@ -27,13 +27,13 @@ imagens:
     uso: "body: Paul Preuss, before 1913"
     autor: "autor desconhecido, antes de 1913"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "479 x 599"
     conferida: "see the Portuguese file"
   - arquivo: "Dolomiti banner Brenta.jpg"
     uso: "opening: the Brenta Dolomites, home of the Campanile Basso"
-    autor: "autor indicado na página do Commons"
-    licenca: "CC0 1.0"
-    tamanho: "a conferir"
+    autor: "File:Brenta 1.jpg: it:User:Mara Ghiro  derivative work: Lkcl it"
+    licenca: "CC0"
+    tamanho: "7700 x 1100"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---

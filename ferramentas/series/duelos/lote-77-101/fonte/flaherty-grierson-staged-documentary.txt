@@ -1,10 +1,10 @@
 fim: pedacos
 class: povos|e4|an eu
-img: Portrait of Robert J. Flaherty.jpg | Arnold Genthe, 1922 | Domínio público (publicado em 1922) | 705 x 971 | d
+img: Portrait of Robert J. Flaherty.jpg | Arnold Genthe, 1922 | Domínio público | 705 x 971 | l
 uso: corpo: Robert Flaherty em 1922, ano de "Nanook" | body: Robert Flaherty in 1922, the year of “Nanook” | cuerpo: Robert Flaherty en 1922, año de “Nanook” | corps : Robert Flaherty en 1922, l’année de « Nanouk »
-img: Tournage de Nanook of the North 1922.jpg | Robert J. Flaherty, Cinémathèque québécoise | Domínio público (antes de 1931) | 900 x 684 | d
+img: Tournage de Nanook of the North 1922.jpg | Robert J. Flaherty, Cinémathèque québécoise | Domínio público | 900 x 684 | l
 uso: abertura: filmagem de "Nanook, o Esquimó" | opening: the filming of “Nanook of the North” | apertura: rodaje de “Nanuk, el esquimal” | ouverture : le tournage de « Nanouk l’Esquimau »
-img: Inishmore cliffs at Dun Aengus.jpg | Herbert Ortner, 2009 | CC BY | a conferir | l
+img: Inishmore cliffs at Dun Aengus.jpg | Herbert Ortner, 2009 | CC BY 3.0 | 3000 x 2000 | l
 uso: corpo: as falésias de Inishmore, onde Flaherty filmou "O Homem de Aran" | body: the cliffs of Inishmore, where Flaherty filmed “Man of Aran” | cuerpo: los acantilados de Inishmore, donde Flaherty filmó “Hombres de Arán” | corps : les falaises d’Inishmore, où Flaherty tourna « L’Homme d’Aran »
 falta: Não achei retrato livre de Grierson. Sem retratos dos dois lados.
 src: https://www.torch.ox.ac.uk/sitefiles/grierson-first-principles-of-documentary.pdf | O ensaio em que Grierson critica Flaherty | The essay in which Grierson criticises Flaherty | El ensayo en que Grierson critica a Flaherty | L’essai où Grierson critique Flaherty | John Grierson, Universidade de Oxford

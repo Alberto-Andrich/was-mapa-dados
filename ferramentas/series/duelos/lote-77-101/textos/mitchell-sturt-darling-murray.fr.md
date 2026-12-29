@@ -1,7 +1,7 @@
 ---
 slug: mitchell-sturt-darling-murray
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Mitchell contre Sturt : où va le Darling ?"
 pergunta: "Y avait-il une mer au centre de l’Australie ?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg"
     uso: "côté A : portrait de Thomas Mitchell"
     autor: "autor não identificado, National Library of Australia"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "709 x 886"
     conferida: "voir le fichier portugais"
   - arquivo: "J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg"
     uso: "côté B : Charles Sturt peint par John Michael Crossland"
     autor: "John Michael Crossland, década de 1850"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1985 x 2537"
     conferida: "voir le fichier portugais"
   - arquivo: "Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg"
     uso: "ouverture : la rencontre du Darling et du Murray, à Wentworth ; le Darling arrive par la gauche"
     autor: "Jjron, 2007"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3150 x 800"
     conferida: "voir le fichier portugais"
 ---
@@ -50,7 +50,7 @@ Rivière Murray, janvier 1830. Une baleinière descend le courant avec huit homm
 
 Dans une courbe, la rive se couvre de monde. Des centaines d’Aborigènes armés, peints, qui chantent. Sturt lève son fusil. À cet instant, un homme rencontré en amont se jette à l’eau, traverse à la nage et calme les autres. Le bateau passe.
 
-Peu après, sur la droite, entre une autre rivière, large et verte. Sturt la remonte un peu, goûte l’eau et ôte son chapeau. Il en est sûr : c’est le Darling, qu’il avait trouvé l’année précédente, à des centaines de kilomètres.
+Peu après, sur la droite, entre une autre rivière, large et verte. Sturt la remonte un peu, jusqu’à un filet de pêche tendu d’une rive à l’autre. Il fait hisser le drapeau, et les hommes poussent trois hourras. Il en est sûr : c’est le Darling, qu’il avait trouvé l’année précédente, à des centaines de kilomètres.
 
 ## Les deux camps
 

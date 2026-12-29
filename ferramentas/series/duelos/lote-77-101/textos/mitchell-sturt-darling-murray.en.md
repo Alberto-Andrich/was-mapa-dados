@@ -1,7 +1,7 @@
 ---
 slug: mitchell-sturt-darling-murray
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Mitchell vs. Sturt: where does the Darling River go?"
 pergunta: "Was there a sea in the middle of Australia?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg"
     uso: "side A: portrait of Thomas Mitchell"
     autor: "autor não identificado, National Library of Australia"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "709 x 886"
     conferida: "see the Portuguese file"
   - arquivo: "J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg"
     uso: "side B: Charles Sturt painted by John Michael Crossland"
     autor: "John Michael Crossland, década de 1850"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1985 x 2537"
     conferida: "see the Portuguese file"
   - arquivo: "Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg"
     uso: "opening: the meeting of the Darling and the Murray at Wentworth; the Darling comes in from the left"
     autor: "Jjron, 2007"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3150 x 800"
     conferida: "see the Portuguese file"
 ---
@@ -50,7 +50,7 @@ The Murray River, January 1830. A whaleboat is drifting downstream with eight me
 
 At a bend the bank fills with people. There are hundreds of Aboriginal men, armed, painted, singing. Sturt raises his gun. At that moment a man he had met upstream throws himself into the water, swims across and calms the others. The boat goes by.
 
-Soon afterwards another river comes in from the right, broad and green. Sturt goes up it a little way, tastes the water and takes off his hat. He is convinced: it is the Darling, which he had come upon the year before, hundreds of miles away.
+Soon afterwards another river comes in from the right, broad and green. Sturt goes up it a little way, as far as a fishing net that closes the river from bank to bank. He has the flag raised, and the men give three cheers. He is convinced: it is the Darling, which he had come upon the year before, hundreds of miles away.
 
 ## The two sides
 

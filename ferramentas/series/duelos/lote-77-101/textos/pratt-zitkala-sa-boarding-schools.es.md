@@ -1,7 +1,7 @@
 ---
 slug: pratt-zitkala-sa-boarding-schools
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Pratt contra Zitkala-Ša: ¿educar es borrar una lengua?"
 pergunta: "¿Puede la escuela quitarle a alguien su lengua?"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Richard Henry Pratt 1904.jpg"
     uso: "lado A: Richard Henry Pratt en 1904"
     autor: "autor não identificado, 1904"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1252 x 1616"
     conferida: "ver el archivo portugués"
   - arquivo: "Zitkala-Sa, 1898.jpg"
     uso: "lado B: Zitkala-Ša con el violín, en 1898, fotografiada por Gertrude Käsebier"
     autor: "Gertrude Käsebier, 1898, Smithsonian Institution"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1457 x 1977"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
 ---
@@ -43,9 +43,9 @@ imagem-que-falta: "ver el archivo portugués"
 
 Indiana, 1884. Una niña de ocho años se esconde debajo de una cama. Ha oído que van a cortarle el pelo. En su pueblo, los Yankton Dakota, el pelo corto es señal de luto o de cobardía. Unas voces la llaman en una lengua que no entiende. La sacan a rastras y la atan a una silla. Siente las tijeras frías en la nuca.
 
-Quince años después, la niña es profesora de música en una escuela igual, la más famosa de todas, en Carlisle. Toca muy bien el violín. Ha elegido para sí un nombre en lakota, Zitkala-Ša, pájaro rojo.
+Trece años después, la niña empieza a dar clases en una escuela igual, la más famosa de todas, en Carlisle. Toca muy bien el violín. Ha elegido para sí un nombre en lakota, Zitkala-Ša, pájaro rojo.
 
-Por la noche, en su cuarto, escribe lo que recuerda. El jefe de la escuela no lo sabe.
+No se queda mucho tiempo. Se muda a Boston para estudiar violín, y es allí donde pone en papel lo que recuerda.
 
 ## Los dos lados
 
@@ -61,11 +61,11 @@ Zitkala-Ša aprendió mucho en el internado y no lo negaba. Ganó un concurso de
 
 ## Qué lo decidió
 
-El periódico de Carlisle publicó una reseña sin firma. Decía que era ingrata y que daba una idea falsa de la escuela. Pratt la había llevado de gira con la banda para mostrar el éxito de su método. Poco después, ella se fue.
+El periódico de Carlisle publicó una reseña sin firma. Decía que era ingrata y que daba una idea falsa de la escuela. Aun así, en marzo de 1900 Pratt la llamó desde Boston para tocar el violín en la gira de la banda de la escuela. Escribió a un colega que la quería de su lado. Ella tocó, la aplaudieron y siguió escribiendo lo que pensaba.
 
 Quién tenía razón no se mide con un telescopio, pero el costo sí se puede contar. El modelo de Carlisle se extendió a cientos de internados. Muchos niños murieron en ellos, de tuberculosis, gripe y abandono, y fueron enterrados allí mismo. Los que volvían muchas veces ya no podían hablar con sus abuelos. Decenas de lenguas quedaron con pocos hablantes.
 
-Pratt creía de verdad que hacía el bien. Eso lo explica y no lo disculpa. En la misma época, en la misma escuela, había una profesora que decía lo contrario, por escrito.
+Pratt creía de verdad que hacía el bien. Eso lo explica y no lo disculpa. En la misma época, una mujer que había enseñado en su escuela decía lo contrario, por escrito.
 
 ## Qué quedó de la disputa
 

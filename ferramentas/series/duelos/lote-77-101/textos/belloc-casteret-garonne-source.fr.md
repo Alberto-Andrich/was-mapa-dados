@@ -1,14 +1,14 @@
 ---
 slug: belloc-casteret-garonne-source
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Belloc contre Casteret : l’eau passe-t-elle sous la montagne ?"
 pergunta: "Où naît la Garonne ?"
 titulo-seo: "Où naît la Garonne ? Le colorant de Casteret | WAS"
 descricao-seo: "Dans les Pyrénées, un torrent disparaît dans un gouffre. Belloc y verse un colorant : rien. En 1931, Casteret en verse 60 kilos, et la montagne répond."
 chapeu: "Duel d’idées · Pyrénées"
-lado-a: "Émile Belloc (1841 à 1914), spécialiste français des lacs et des eaux des Pyrénées"
+lado-a: "Émile Belloc (actif de 1886 à 1900), spécialiste français des lacs et des eaux des Pyrénées"
 frase-a: "J’ai fait l’expérience et rien n’est sorti de l’autre côté : la liaison n’est pas prouvée."
 lado-b: "Norbert Casteret (1897 à 1987), spéléologue français"
 frase-b: "L’eau se perd d’un côté et renaît de l’autre ; il suffit d’assez de colorant et d’un guet à la bonne source."
@@ -25,14 +25,14 @@ linha-do-tempo:
 imagens:
   - arquivo: "Benasque - Forau de Aigualluts 01.jpg"
     uso: "ouverture : le Forau de Aigualluts, ou Trou du Toro, où l’eau disparaît"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "Basotxerri"
+    licenca: "CC BY-SA 4.0"
     tamanho: "3190 x 4248"
     conferida: "voir le fichier portugais"
   - arquivo: "Uelhs deth Joèu.JPG"
     uso: "corps : les Uelhs deth Joèu, au val d’Aran, où l’eau ressort"
-    autor: "autor na página do Commons, 2011"
-    licenca: "licença a conferir"
+    autor: "Àlex"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3648 x 2736"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
@@ -62,7 +62,7 @@ Casteret était déjà connu pour plonger dans des grottes sans savoir où il re
 
 Il était près de huit heures du soir quand le colorant entra dans la roche. Le groupe se répartit entre les sources possibles et veilla toute la nuit.
 
-Le lendemain matin, dans le val d’Aran, la source nommée Goueil de Jouéou, l’œil de Jupiter, coulait verte. L’eau avait traversé plus de trois kilomètres à l’intérieur de la montagne, sous la ligne de partage de deux bassins, en moins de dix heures. Le vert descendit la rivière, et des gens qui n’en savaient rien virent la Garonne changer de couleur.
+Le lendemain matin, dans le val d’Aran, la source nommée Goueil de Jouéou, que Casteret traduisait par « œil de Jupiter », coulait verte. L’eau avait traversé environ quatre kilomètres à l’intérieur de la montagne, sous la ligne de partage de deux bassins, en moins de dix heures. Le vert descendit la rivière, et des gens qui n’en savaient rien virent la Garonne changer de couleur.
 
 Quatorze témoins signèrent un procès-verbal. En août, l’Académie des sciences reçut le compte rendu. Le projet d’usine fut abandonné.
 

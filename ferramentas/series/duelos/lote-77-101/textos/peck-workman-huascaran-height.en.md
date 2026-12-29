@@ -1,7 +1,7 @@
 ---
 slug: peck-workman-huascaran-height
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Peck vs. Workman: how high is Huascarán?"
 pergunta: "Who held the women’s altitude record?"
@@ -26,14 +26,14 @@ imagens:
   - arquivo: "Annie Smith Peck.jpg"
     uso: "side A: Annie Smith Peck in climbing costume"
     autor: "Gray, Lake Linden, Michigan, 1878 na ficha do Commons"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "357 x 400"
     conferida: "see the Portuguese file"
   - arquivo: "FannyBullockWorkmanVotesWomen.jpg"
     uso: "side B: Fanny Bullock Workman in the Karakoram with a “Votes for Women” placard"
     autor: "William Hunter Workman, publicada em 1917"
-    licenca: "Domínio público (antes de 1931)"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "764 x 960"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---

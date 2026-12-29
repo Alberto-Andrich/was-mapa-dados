@@ -1,7 +1,7 @@
 ---
 slug: alencar-pinheiro-chagas-brazilian-portuguese
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Alencar contre Pinheiro Chagas : le brésilien, une langue ?"
 pergunta: "Le portugais du Brésil est-il fautif ?"
@@ -27,20 +27,20 @@ imagens:
     uso: "côté A : José de Alencar vers 1870"
     autor: "Alberto Henschel, cerca de 1870"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "428 x 577"
     conferida: "voir le fichier portugais"
   - arquivo: "Manuel Pinheiro Chagas.png"
     uso: "côté B : Manuel Pinheiro Chagas"
     autor: "autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1760 x 2652"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---
 
 *Chacun avait en partie raison · Rio de Janeiro et Lisbonne · 1865 à 1874*
 
-Rio de Janeiro, 1870. José de Alencar prépare la deuxième édition d’« Iracema ». Le roman raconte la rencontre d’une femme indigène et d’un Portugais sur la côte du Ceará, et il a du succès. Il manque une chose. De l’autre côté de la mer, un critique de 25 ans avait écrit que le livre était beau et mal écrit.
+Rio de Janeiro, 1870. José de Alencar prépare la deuxième édition d’« Iracema ». Le roman raconte la rencontre d’une femme indigène et d’un Portugais sur la côte du Ceará, et il a du succès. Il manque une chose. De l’autre côté de la mer, un critique d’une vingtaine d’années avait écrit que le livre était beau et mal écrit.
 
 Alencar prend la plume. Il ne va pas corriger les phrases. Il va défendre, un par un, les mots que le critique a jugés fautifs : la place du pronom, l’emploi de l’article, l’origine de tel adjectif.
 

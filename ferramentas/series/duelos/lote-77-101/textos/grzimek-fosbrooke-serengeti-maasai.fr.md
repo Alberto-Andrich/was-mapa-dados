@@ -1,7 +1,7 @@
 ---
 slug: grzimek-fosbrooke-serengeti-maasai
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Grzimek contre Fosbrooke : un parc doit-il être vide ?"
 pergunta: "Peut-on protéger la faune avec des gens sur place ?"
@@ -21,20 +21,20 @@ linha-do-tempo:
   - "1958 : en avril, douze anciens massaïs signent leur départ du parc"
   - "1959 : le Ngorongoro est séparé du parc ; Michael Grzimek meurt dans un accident d’avion"
   - "1961 : Fosbrooke prend la tête du Ngorongoro ; le futur président Nyerere signe le Manifeste d’Arusha"
-  - "1963 : l’agriculture est interdite dans presque toute la zone du Ngorongoro"
+  - "1975 : une nouvelle loi interdit les cultures dans la zone du Ngorongoro"
   - "1979 : l’Unesco inscrit le Ngorongoro au patrimoine mondial"
 imagens:
   - arquivo: "Wildebeest Migration in Serengeti National Park, Tanzania.jpg"
     uso: "ouverture : la migration des gnous dans le Serengeti"
     autor: "Daniel Rosengren"
     licenca: "CC BY 4.0"
-    tamanho: "a conferir"
+    tamanho: "1776 x 1080"
     conferida: "voir le fichier portugais"
   - arquivo: "Grab von Michael und Bernhard Grzimek.jpg"
     uso: "corps : la tombe de Michael et Bernhard Grzimek au bord du cratère du Ngorongoro"
-    autor: "autor na página do Commons"
+    autor: "Chrisi1964"
     licenca: "CC BY-SA 4.0"
-    tamanho: "a conferir"
+    tamanho: "4940 x 3239"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---
@@ -63,9 +63,9 @@ Fosbrooke connaissait les Massaïs depuis les années 1930, comme sociologue du 
 
 Aucun des deux n’a emporté toute la preuve.
 
-Dans le parc sans habitants, les gnous sont passés d’environ 250 000 à plus d’un million. Mais la cause principale ne fut pas le départ des gens. Ce fut la fin d’une maladie du bétail, la peste bovine, combattue par la vaccination des vaches elles-mêmes. Au Ngorongoro, avec les éleveurs, le cratère reste parmi les lieux du monde où les grands animaux sont le plus denses. Voilà qui plaide pour Fosbrooke.
+Dans le parc sans habitants, les gnous sont passés d’environ 250 000, en 1961, à plus d’un million. Mais la cause principale ne fut pas le départ des gens. Ce fut la fin d’une maladie du bétail, la peste bovine, combattue par la vaccination des vaches elles-mêmes. Au Ngorongoro, avec les éleveurs, le cratère reste parmi les lieux du monde où les grands animaux sont le plus denses. Voilà qui plaide pour Fosbrooke.
 
-Pourtant, la promesse faite aux Massaïs s’est défaite peu à peu. Le gouvernement interdit les cultures, puis le bétail dans le cratère, et le conseil qui décidait ne comptait presque pas d’éleveurs. Fosbrooke lui-même signa une partie de ces règles. Bien plus de gens vivent aujourd’hui dans la zone qu’en 1959, avec moins de bétail par famille, et beaucoup sont dans le besoin.
+Pourtant, la promesse faite aux Massaïs s’est défaite peu à peu. En 1958, douze anciens avaient signé le départ du parc au nom de tous, et beaucoup contestent encore qu’ils en aient eu le droit. Le gouvernement interdit les cultures, fit sortir le bétail du cratère, et le conseil qui décidait ne comptait presque pas d’éleveurs. Les premières restrictions datent de l’époque de Fosbrooke lui-même. Bien plus de gens vivent aujourd’hui dans la zone qu’en 1959, avec moins de bétail par famille, et beaucoup sont dans le besoin.
 
 ## Ce qu’il est resté de la querelle
 
@@ -73,7 +73,7 @@ Grzimek avait vu juste sur l’ampleur de la menace et s’est trompé de coupab
 
 Fosbrooke avait raison : gens et faune peuvent vivre ensemble. Il a manqué de laisser décider les habitants.
 
-La Tanzanie protège aujourd’hui près d’un tiers de son territoire, et une part de l’argent du tourisme paie des écoles et des routes. Le gouvernement dit que le Ngorongoro compte trop de monde et veut que des familles partent. Des organisations massaïs disent que ce départ est forcé et ont saisi les tribunaux. Pour trancher, la biologie ne suffit pas. Il faut savoir combien de gens et de bétail la terre supporte, en le mesurant avec ceux qui y vivent, et qui a le droit de choisir.
+La Tanzanie protège aujourd’hui près d’un tiers de son territoire, et une part de l’argent du tourisme paie des écoles et des routes. Le gouvernement dit que le Ngorongoro compte trop de monde et de bétail pour la terre, et offre depuis 2022 une maison et une compensation à ceux qui s’installent dans une autre région. Il dit que le départ est volontaire. Des organisations massaïs et des groupes de défense des droits humains disent que non, car l’école, les soins et les pâturages ont été réduits. En mars 2026, une commission créée par le gouvernement lui-même a compté que 7 % seulement des familles prévues étaient parties et relevé des fautes ; une autre a averti que la faune est en danger si rien ne change. Un groupe de défense des Massaïs a rejeté les deux rapports. Pour trancher, la biologie ne suffit pas. Il faut savoir combien de gens et de bétail la terre supporte, en le mesurant avec ceux qui y vivent, et qui a le droit de choisir.
 
 ## Ce que l’on raconte de travers
 
@@ -95,6 +95,8 @@ La Tanzanie protège aujourd’hui près d’un tiers de son territoire, et une 
 - L’historien Thomas Lekan sur le Serengeti : [University of South Carolina](https://www.sc.edu/uofsc/posts/2016/02/02_lekan_serengeti_tourism.php)
 - Le bilan écrit par Fosbrooke lui-même : [Oryx](https://cambridge.org/core/services/aop-cambridge-core/content/view/570599C689FE8C4BC4BF44849C24068F/S0030605300004506a.pdf/success-story-at-ngorongoro.pdf)
 - Ce que les Massaïs ont perdu et reçu : [Penn State University](https://courseware.e-education.psu.edu/courses/earth105new/content/lesson12/06.html)
+- Le rapport de mars 2026 sur le départ des familles : [The Chanzo](https://thechanzo.com/2026/03/13/only-7-of-ngorongoro-residents-have-relocated-commission-tells-president-samia-and-the-exercise-was-poorly-managed/)
+- Les plaintes des habitants : [Human Rights Watch, 2024](https://www.hrw.org/report/2024/07/31/its-killing-culture/human-rights-impacts-relocating-tanzanias-maasai)
 
 ## Liens internes
 

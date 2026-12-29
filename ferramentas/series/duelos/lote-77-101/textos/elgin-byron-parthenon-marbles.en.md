@@ -1,7 +1,7 @@
 ---
 slug: elgin-byron-parthenon-marbles
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Elgin vs. Byron: saving the Parthenon or looting it?"
 pergunta: "Who should keep the Parthenon sculptures?"
@@ -17,30 +17,30 @@ lugar: "Athens and London"
 anos: "1801 to today"
 o-que-decidiu: "No measurement could answer it: in 1816 the British Parliament backed Elgin; today Greece asks for the return and British law stands in the way"
 linha-do-tempo:
-  - "1687: a Venetian shell sets off the gunpowder stored in the Parthenon"
   - "1801: Elgin’s men begin taking sculptures from the Acropolis"
   - "1812: the removal ends; Byron publishes “Childe Harold”"
   - "1816: Parliament buys the collection for 35,000 pounds"
   - "2009: the Acropolis Museum opens in Athens"
   - "2023: the Vatican returns three fragments to Athens"
+  - "2026: in September, talks between Greece and the British Museum stall"
 imagens:
   - arquivo: "7th Earl of Elgin by Anton Graff around 1788.jpg"
     uso: "side A: portrait of Thomas Bruce, 7th Earl of Elgin"
     autor: "Anton Graff, cerca de 1788"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "267 x 400"
     conferida: "see the Portuguese file"
   - arquivo: "Byron 1813 by Phillips.jpg"
     uso: "side B: portrait of Lord Byron, painted in 1813"
     autor: "Thomas Phillips, 1813"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "733 x 944"
     conferida: "see the Portuguese file"
   - arquivo: "Duveen Gallery - Parthenon marbles from the Acropolis of Athens - British Museum.jpg"
     uso: "opening: the British Museum gallery that holds the Parthenon sculptures"
     autor: "Andres Rueda, 2012"
     licenca: "CC BY 2.0"
-    tamanho: "a conferir"
+    tamanho: "5105 x 1024"
     conferida: "see the Portuguese file"
 ---
 
@@ -78,11 +78,11 @@ Elgin was right about one thing: the monument was in danger, and what stayed in 
 
 The argument that Athens had nowhere to keep the sculptures ended in 2009 with the Acropolis Museum. The parts held in London appear there as white plaster casts, so that the gap can be seen. Fragments have come back from Heidelberg, from Palermo in 2022 and from the Vatican in 2023.
 
-The largest group is still in London. A British law of 1963 bars the museum from giving up its holdings, with rare exceptions. The two countries have been talking since late 2022. What remains is to agree on a word: return, loan or exchange.
+The largest group is still in London. The museum says that people from all over the world see it there free of charge, beside other civilisations, and that a British law of 1963 allows it only to lend. Greece answers that the temple is a single work, and that it will not borrow what it regards as its own. Talks began in 2021 and stalled in September 2026. In October the museum’s chairman proposed that the pieces spend part of their time in each city. When this was written, in December 2026, there was no agreement.
 
 ## What people get wrong
 
-**That Elgin took everything.** Around half of what survives is in London; almost all the rest is in Athens, with pieces in other museums.
+**That Elgin took everything.** Around half of what survives is in London (the Greek government says 60 per cent); almost all the rest is in Athens, with pieces in other museums.
 
 **That only today’s Greeks object.** The harshest criticism came from Britain itself, at the time, and 30 members of Parliament voted against the purchase.
 
@@ -98,6 +98,7 @@ The largest group is still in London. A British law of 1963 bars the museum from
 - The story of the removal, told by a judge: [Federal Court of Australia](https://fedcourt.gov.au/digital-law-library/judges-speeches/justice-perram/20241028)
 - Byron’s criticism and the returns from Palermo and Heidelberg: [JSTOR Daily](https://daily.jstor.org/wait-why-are-the-parthenon-marbles-in-london)
 - The Vatican’s return of fragments in 2023: [Al Jazeera](https://www.aljazeera.com/news/2023/3/24/greece-welcomes-back-ancient-art-amid-pressure-on-british-museum)
+- Where the talks stood in October 2026: [The Art Newspaper](https://www.theartnewspaper.com/2026/10/15/british-museum-george-osborne-parthenon-marbles-alternating-display-athens-london)
 
 ## Internal links
 

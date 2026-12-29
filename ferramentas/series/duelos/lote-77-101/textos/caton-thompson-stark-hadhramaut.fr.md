@@ -1,7 +1,7 @@
 ---
 slug: caton-thompson-stark-hadhramaut
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Caton-Thompson contre Freya Stark : fouiller ou causer ?"
 pergunta: "Comment connaît-on un peuple du désert ?"
@@ -26,8 +26,8 @@ imagens:
   - arquivo: "Dame Freya Madeline Stark (1923).jpg"
     uso: "côté B : Freya Stark peinte par Herbert Olivier en 1923"
     autor: "Herbert Arnould Olivier, 1923"
-    licenca: "licença a conferir (o pintor morreu em 1952)"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1375 x 1536"
     conferida: "voir le fichier portugais"
   - arquivo: "Shibam Wadi Hadhramaut Yemen.jpg"
     uso: "ouverture : Shibam, la ville aux tours de terre du Hadramaout, au Yémen, non loin du lieu de l’expédition"
@@ -42,7 +42,7 @@ imagem-que-falta: "voir le fichier portugais"
 
 Hureidha, sud de l’Arabie, décembre 1937. Dans une haute maison de terre, trois Anglaises dînent de conserves. À un bout de la table, l’archéologue et la géologue parlent de pierres taillées. À l’autre, Freya Stark regarde par la fenêtre. Sur la terrasse voisine, une femme chante pour son enfant.
 
-C’est le mois de ramadan. Le jour, les hommes jeûnent et ne veulent pas creuser. Gertrude Caton-Thompson compte les semaines perdues. L’organisation revenait à Stark, qui parlait arabe, et elle n’y avait pas pensé.
+Le ramadan vient de finir. Tout le mois, les hommes jeûnaient le jour et ne voulaient pas creuser. Gertrude Caton-Thompson compte les semaines perdues. L’organisation revenait à Stark, qui parlait arabe, et elle n’y avait pas pensé.
 
 On frappe à la porte. Ce sont des gens du lieu, avec des enfants, de la curiosité et une demande. Pour l’une, c’est une interruption. Pour l’autre, c’est la raison du voyage.
 
@@ -51,7 +51,7 @@ On frappe à la porte. Ce sont des gens du lieu, avec des enfants, de la curiosi
 ### Gertrude Caton-Thompson
 **Le temps sur le terrain est court et coûteux ; ce qui compte, c’est ce que l’on mesure, couche après couche.**
 
-Caton-Thompson comptait parmi les meilleures fouilleuses de son temps. Contre bien des gens, elle avait montré que le Grand Zimbabwe était une œuvre africaine, et elle l’avait fait à la truelle et au carnet. Un mécène avait payé cette saison, et il n’y en aurait qu’une. La méthode voulait de la routine : ouvrir, mesurer, dessiner, ranger. Les longues causeries et les visites aux chefs coûtaient des jours. Elle donnait des ordres aux ouvriers et attendait qu’on les suive. La science, pour elle, ne pouvait dépendre de l’humeur du voisinage. Quand la maison devient une fête, le carnet reste blanc.
+Caton-Thompson comptait parmi les meilleures fouilleuses de son temps. Contre bien des gens, elle avait montré que le Grand Zimbabwe était une œuvre africaine, et elle l’avait fait à la truelle et au carnet. Un mécène, Lord Wakefield, avait payé cette saison, et il n’y en aurait qu’une. La méthode voulait de la routine : ouvrir, mesurer, dessiner, ranger. Les longues causeries et les visites aux chefs coûtaient des jours. Elle donnait des ordres aux ouvriers et attendait qu’on les suive. La science, pour elle, ne pouvait dépendre de l’humeur du voisinage. Quand la maison devient une fête, le carnet reste blanc.
 
 ### Freya Stark
 **On connaît un lieu par ses habitants, et avec eux on ne se presse pas.**
@@ -68,7 +68,7 @@ Dans le rapport, publié par Nature, il y a une phrase juste. Elle dit que c’e
 
 ## Ce qu’il est resté de la querelle
 
-Stark publia son journal en 1940, où ses compagnes ne sont que « l’Archéologue » et « Alinur ». Ce n’était pas aimable. L’autre ne lui pardonna jamais.
+Stark publia son journal en 1940, où ses compagnes ne sont que « l’Archéologue » et « Alinur ». Ce n’était pas aimable.
 
 Le rapport a vieilli comme vieillit la bonne science : on l’a corrigé et on le cite encore. Le livre a gardé ce qu’aucune fouille ne garde, les voix d’une vallée avant la guerre et les routes. Qui étudie le Hadramaout a besoin des deux sur son étagère. L’archéologie d’aujourd’hui essaie de réunir les deux, et travailler avec ceux qui vivent sur place n’est plus une faveur, c’est une méthode.
 

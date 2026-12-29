@@ -1,7 +1,7 @@
 ---
 slug: waugh-hodgson-naming-everest
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Waugh vs. Hodgson: why is Everest called Everest?"
 pergunta: "Who gets to name a mountain?"
@@ -32,7 +32,7 @@ imagens:
   - arquivo: "Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg"
     uso: "body: Radhanath Sikdar, the Bengali mathematician who did the calculations"
     autor: "autor desconhecido"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "490 x 763"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
@@ -51,7 +51,7 @@ Sikdar checks, and takes the result to his chief, Andrew Waugh. There is no othe
 ### Andrew Waugh
 **We looked for a local name and found none that everyone uses; so I honour the man who began the work.**
 
-The survey had a good rule: use the local name. Waugh said he had tried. Unable to enter Nepal or Tibet, he heard several names from afar and could not tell which one counted. He decided to honour George Everest, his predecessor, who had spent years measuring India. Everest himself did not like it. He said that Indians would be unable to pronounce it or write it. Waugh held firm: better a sure name from a sure man than a doubtful local one.
+The survey had a good rule: use the local name. Waugh said he had tried. Unable to enter Nepal or Tibet, he heard several names from afar and could not tell which one counted. He decided to honour George Everest, his predecessor, who had spent years measuring India. Everest himself did not like it. He said that Indians would be unable to pronounce it or write it. Waugh held firm: nobody disputed that a native name was better. The question was whether there was proof that this really was the name.
 
 ### Brian Houghton Hodgson
 **The people at the foot of the mountain have already named it, and that is the name to put on the map.**

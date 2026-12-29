@@ -2,7 +2,7 @@ fim: pedacos
 class: altos povos|e3|as
 img: Mt. Everest from Gokyo Ri November 5, 2012.jpg | Rdevany, 2012 | CC BY-SA 3.0 | 3157 x 2104 | l
 uso: abertura: o Everest visto de Gokyo Ri, no Nepal | opening: Everest seen from Gokyo Ri, Nepal | apertura: el Everest visto desde Gokyo Ri, en Nepal | ouverture : l’Everest vu du Gokyo Ri, au Népal
-img: Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg | autor desconhecido | licença a conferir | 490 x 763 | n
+img: Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg | autor desconhecido | Domínio público | 490 x 763 | l
 uso: corpo: Radhanath Sikdar, o matemático de Bengala que fez as contas | body: Radhanath Sikdar, the Bengali mathematician who did the calculations | cuerpo: Radhanath Sikdar, el matemático bengalí que hizo los cálculos | corps : Radhanath Sikdar, le mathématicien bengali qui fit les calculs
 falta: Não achei nesta busca retrato livre de Waugh nem de Hodgson.
 src: https://en.wikipedia.org/wiki/Andrew_Scott_Waugh | A carta de 1856 e as objeções ao nome | The 1856 letter and the objections to the name | La carta de 1856 y las objeciones al nombre | La lettre de 1856 et les objections au nom | Wikipedia
@@ -41,7 +41,7 @@ Na ficha, a montanha não tem nome. É o Pico XV.
 
 Sikdar confere e leva o resultado ao chefe, Andrew Waugh. Não há outra tão alta. Waugh não tem pressa. Manda refazer as contas por quatro anos. Só em março de 1856 escreve a Londres, com a altura, 8.840 metros, e um problema: como chamar aquilo?
 # a
-O serviço tinha uma regra boa: usar o nome do lugar. Waugh dizia ter tentado. Sem entrar no Nepal nem no Tibete, ouvia vários nomes de longe, e não sabia qual valia. Resolveu homenagear George Everest, seu antecessor, que passara anos medindo a Índia. O próprio Everest não gostou. Disse que os indianos não conseguiriam pronunciar nem escrever aquilo. Waugh insistiu: melhor um nome certo de um homem certo que um nome local duvidoso.
+O serviço tinha uma regra boa: usar o nome do lugar. Waugh dizia ter tentado. Sem entrar no Nepal nem no Tibete, ouvia vários nomes de longe, e não sabia qual valia. Resolveu homenagear George Everest, seu antecessor, que passara anos medindo a Índia. O próprio Everest não gostou. Disse que os indianos não conseguiriam pronunciar nem escrever aquilo. Waugh insistiu: ninguém discutia que o nome local era melhor. A questão era se havia prova de que aquele era mesmo o nome.
 # b
 Hodgson conhecia o Nepal por dentro. Fora representante britânico em Katmandu, estudara línguas, budismo, aves e bichos da montanha. Escreveu que o pico tinha, sim, nome: Devadhunga, morada dos deuses, e que aparecia também como Bhairavthan. Achava errado que um escritório a centenas de quilômetros batizasse a montanha de outros. Mandou um desenho para mostrar qual era. O serviço respondeu que aquele perfil não batia com a montanha medida.
 # dec
@@ -85,7 +85,7 @@ On the record sheet the mountain has no name. It is Peak XV.
 
 Sikdar checks, and takes the result to his chief, Andrew Waugh. There is no other so high. Waugh is in no hurry. He has the sums done again for four years. Only in March 1856 does he write to London, with the height, 29,002 feet, and a problem: what should it be called?
 # a
-The survey had a good rule: use the local name. Waugh said he had tried. Unable to enter Nepal or Tibet, he heard several names from afar and could not tell which one counted. He decided to honour George Everest, his predecessor, who had spent years measuring India. Everest himself did not like it. He said that Indians would be unable to pronounce it or write it. Waugh held firm: better a sure name from a sure man than a doubtful local one.
+The survey had a good rule: use the local name. Waugh said he had tried. Unable to enter Nepal or Tibet, he heard several names from afar and could not tell which one counted. He decided to honour George Everest, his predecessor, who had spent years measuring India. Everest himself did not like it. He said that Indians would be unable to pronounce it or write it. Waugh held firm: nobody disputed that a native name was better. The question was whether there was proof that this really was the name.
 # b
 Hodgson knew Nepal from the inside. He had been British representative in Kathmandu and had studied languages, Buddhism, birds and mountain animals. He wrote that the peak did have a name: Devadhunga, abode of the gods, and that it also appeared as Bhairavthan. He thought it wrong for an office hundreds of miles away to christen other people’s mountain. He sent a drawing to show which one it was. The survey answered that the outline did not match the mountain it had measured.
 # dec
@@ -129,7 +129,7 @@ En la ficha, la montaña no tiene nombre. Es el Pico XV.
 
 Sikdar comprueba y lleva el resultado a su jefe, Andrew Waugh. No hay otra tan alta. Waugh no tiene prisa. Manda repetir las cuentas durante cuatro años. Solo en marzo de 1856 escribe a Londres, con la altura, 8.840 metros, y un problema: ¿cómo llamarla?
 # a
-El servicio tenía una buena regla: usar el nombre del lugar. Waugh decía haberlo intentado. Sin poder entrar en Nepal ni en el Tíbet, oía varios nombres desde lejos y no sabía cuál valía. Decidió honrar a George Everest, su antecesor, que había pasado años midiendo la India. Al propio Everest no le gustó. Dijo que los indios no podrían pronunciarlo ni escribirlo. Waugh insistió: mejor un nombre seguro de un hombre seguro que un nombre local dudoso.
+El servicio tenía una buena regla: usar el nombre del lugar. Waugh decía haberlo intentado. Sin poder entrar en Nepal ni en el Tíbet, oía varios nombres desde lejos y no sabía cuál valía. Decidió honrar a George Everest, su antecesor, que había pasado años midiendo la India. Al propio Everest no le gustó. Dijo que los indios no podrían pronunciarlo ni escribirlo. Waugh insistió: nadie discutía que el nombre local era mejor. La cuestión era si había pruebas de que aquel fuera de verdad el nombre.
 # b
 Hodgson conocía Nepal por dentro. Había sido representante británico en Katmandú y estudiado lenguas, budismo, aves y animales de montaña. Escribió que el pico sí tenía nombre: Devadhunga, morada de los dioses, y que aparecía también como Bhairavthan. Le parecía mal que una oficina a cientos de kilómetros bautizara la montaña de otros. Envió un dibujo para mostrar cuál era. El servicio respondió que aquel perfil no coincidía con la montaña medida.
 # dec
@@ -173,7 +173,7 @@ Sur la fiche, la montagne n’a pas de nom. C’est le Pic XV.
 
 Sikdar vérifie et porte le résultat à son chef, Andrew Waugh. Il n’y en a pas de plus haute. Waugh n’est pas pressé. Il fait refaire les calculs pendant quatre ans. En mars 1856 seulement, il écrit à Londres, avec la hauteur, 8 840 mètres, et un problème : comment l’appeler ?
 # a
-Le service avait une bonne règle : employer le nom du lieu. Waugh disait avoir essayé. Ne pouvant entrer ni au Népal ni au Tibet, il entendait de loin plusieurs noms sans savoir lequel comptait. Il décida d’honorer George Everest, son prédécesseur, qui avait passé des années à mesurer l’Inde. Everest lui-même n’aima pas l’idée. Il dit que les Indiens ne pourraient ni le prononcer ni l’écrire. Waugh tint bon : mieux valait un nom sûr, celui d’un homme sûr, qu’un nom local douteux.
+Le service avait une bonne règle : employer le nom du lieu. Waugh disait avoir essayé. Ne pouvant entrer ni au Népal ni au Tibet, il entendait de loin plusieurs noms sans savoir lequel comptait. Il décida d’honorer George Everest, son prédécesseur, qui avait passé des années à mesurer l’Inde. Everest lui-même n’aima pas l’idée. Il dit que les Indiens ne pourraient ni le prononcer ni l’écrire. Waugh tint bon : personne ne niait qu’un nom local valait mieux. La question était de savoir s’il y avait une preuve que c’était bien le nom.
 # b
 Hodgson connaissait le Népal de l’intérieur. Il avait été représentant britannique à Katmandou et avait étudié les langues, le bouddhisme, les oiseaux et les bêtes de montagne. Il écrivit que le pic avait bel et bien un nom : Devadhunga, demeure des dieux, et qu’on le trouvait aussi sous celui de Bhairavthan. Il jugeait mauvais qu’un bureau, à des centaines de kilomètres, baptise la montagne des autres. Il envoya un dessin pour montrer laquelle c’était. Le service répondit que ce profil ne correspondait pas à la montagne mesurée.
 # dec

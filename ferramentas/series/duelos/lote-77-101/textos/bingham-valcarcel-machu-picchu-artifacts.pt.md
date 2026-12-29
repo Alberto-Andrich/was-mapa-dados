@@ -1,7 +1,7 @@
 ---
 slug: bingham-valcarcel-machu-picchu-artifacts
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Bingham x Valcárcel: de quem são as peças de Machu Picchu?"
 pergunta: "Estudar dá o direito de levar?"
@@ -27,21 +27,21 @@ imagens:
   - arquivo: "Hiram Bingham at Machu Picchu, 1912.jpg"
     uso: "corpo: Hiram Bingham na porta da sua barraca, perto de Machu Picchu, em 1912"
     autor: "do acervo publicado de Hiram Bingham, 1912"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "500 x 806"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Machu Picchu.png"
     uso: "abertura: Machu Picchu fotografada por Bingham em 1912, depois da limpeza do mato"
     autor: "Hiram Bingham, 1912"
-    licenca: "Domínio público (publicada em abril de 1913)"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "3072 x 1910"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Artifact collected on Bingham's 1912 expedition to Macchu Picchu.jpg"
     uso: "corpo: peça da expedição de 1912, hoje no Museu Machu Picchu, em Cusco"
     autor: "Pi3.124, 2018"
-    licenca: "licença a conferir"
+    licenca: "CC BY-SA 4.0"
     tamanho: "2988 x 5312"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não achei retrato livre de Valcárcel. Sem retratos dos dois lados."
 ---
 

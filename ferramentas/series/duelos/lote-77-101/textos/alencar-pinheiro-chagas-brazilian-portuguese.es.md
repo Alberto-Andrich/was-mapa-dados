@@ -1,7 +1,7 @@
 ---
 slug: alencar-pinheiro-chagas-brazilian-portuguese
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Alencar contra Pinheiro Chagas: ¿el brasileño es una lengua?"
 pergunta: "¿Está mal el portugués de Brasil?"
@@ -27,20 +27,20 @@ imagens:
     uso: "lado A: José de Alencar hacia 1870"
     autor: "Alberto Henschel, cerca de 1870"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "428 x 577"
     conferida: "ver el archivo portugués"
   - arquivo: "Manuel Pinheiro Chagas.png"
     uso: "lado B: Manuel Pinheiro Chagas"
     autor: "autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1760 x 2652"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
 ---
 
 *Cada uno tenía parte de razón · Río de Janeiro y Lisboa · 1865 a 1874*
 
-Río de Janeiro, 1870. José de Alencar prepara la segunda edición de “Iracema”. La novela cuenta el encuentro de una indígena y un portugués en la costa de Ceará, y tuvo éxito. Falta una cosa. Al otro lado del mar, un crítico de 25 años había escrito que el libro era hermoso y estaba mal escrito.
+Río de Janeiro, 1870. José de Alencar prepara la segunda edición de “Iracema”. La novela cuenta el encuentro de una indígena y un portugués en la costa de Ceará, y tuvo éxito. Falta una cosa. Al otro lado del mar, un crítico de veintitantos años había escrito que el libro era hermoso y estaba mal escrito.
 
 Alencar toma la pluma. No va a corregir las frases. Va a defender, una por una, las palabras que al crítico le parecieron erróneas: dónde puso el pronombre, por qué usó el artículo, de dónde sacó aquel adjetivo.
 

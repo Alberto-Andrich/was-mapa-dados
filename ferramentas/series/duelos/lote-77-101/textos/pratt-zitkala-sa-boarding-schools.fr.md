@@ -1,7 +1,7 @@
 ---
 slug: pratt-zitkala-sa-boarding-schools
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Pratt contre Zitkala-Ša : instruire, est-ce effacer une langue ?"
 pergunta: "L’école peut-elle ôter à quelqu’un sa langue ?"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Richard Henry Pratt 1904.jpg"
     uso: "côté A : Richard Henry Pratt en 1904"
     autor: "autor não identificado, 1904"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1252 x 1616"
     conferida: "voir le fichier portugais"
   - arquivo: "Zitkala-Sa, 1898.jpg"
     uso: "côté B : Zitkala-Ša et son violon, en 1898, photographiée par Gertrude Käsebier"
     autor: "Gertrude Käsebier, 1898, Smithsonian Institution"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1457 x 1977"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---
@@ -43,9 +43,9 @@ imagem-que-falta: "voir le fichier portugais"
 
 Indiana, 1884. Une fillette de huit ans se cache sous un lit. Elle a entendu dire qu’on allait lui couper les cheveux. Chez les siens, les Yankton Dakota, les cheveux courts sont signe de deuil ou de lâcheté. Des voix l’appellent dans une langue qu’elle ne comprend pas. On la tire de là et on l’attache à une chaise. Elle sent les ciseaux froids sur sa nuque.
 
-Quinze ans plus tard, la fillette enseigne la musique dans une école semblable, la plus célèbre de toutes, à Carlisle. Elle joue très bien du violon. Elle s’est choisi un nom en lakota, Zitkala-Ša, oiseau rouge.
+Treize ans plus tard, la fillette commence à enseigner dans une école semblable, la plus célèbre de toutes, à Carlisle. Elle joue très bien du violon. Elle s’est choisi un nom en lakota, Zitkala-Ša, oiseau rouge.
 
-Le soir, dans sa chambre, elle écrit ce dont elle se souvient. Le chef de l’école l’ignore.
+Elle n’y reste pas longtemps. Elle part à Boston étudier le violon, et c’est là qu’elle couche ses souvenirs sur le papier.
 
 ## Les deux camps
 
@@ -61,11 +61,11 @@ Zitkala-Ša apprit beaucoup au pensionnat et ne le niait pas. Elle remporta un c
 
 ## Ce qui a tranché
 
-Le journal de Carlisle publia une critique non signée. Il la disait ingrate et l’accusait de donner une idée fausse de l’école. Pratt l’avait emmenée en tournée avec la fanfare pour montrer le succès de sa méthode. Peu après, elle partit.
+Le journal de Carlisle publia une critique non signée. Il la disait ingrate et l’accusait de donner une idée fausse de l’école. Malgré cela, en mars 1900, Pratt la fit venir de Boston pour jouer du violon dans la tournée de la fanfare de l’école. Il écrivit à un collègue qu’il la voulait de leur côté. Elle joua, fut applaudie et continua d’écrire ce qu’elle pensait.
 
 Savoir qui avait raison ne se mesure pas à la lunette, mais le coût, lui, se compte. Le modèle de Carlisle s’étendit à des centaines de pensionnats. Beaucoup d’enfants y moururent, de tuberculose, de grippe et d’abandon, et furent enterrés sur place. Ceux qui rentraient ne pouvaient souvent plus parler avec leurs grands-parents. Des dizaines de langues n’eurent plus que quelques locuteurs.
 
-Pratt croyait sincèrement faire le bien. Cela explique et n’excuse pas. À la même époque, dans la même école, une enseignante disait le contraire, par écrit.
+Pratt croyait sincèrement faire le bien. Cela explique et n’excuse pas. À la même époque, une femme qui avait enseigné dans son école disait le contraire, par écrit.
 
 ## Ce qu’il est resté de la querelle
 

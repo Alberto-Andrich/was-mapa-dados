@@ -1,7 +1,7 @@
 ---
 slug: preuss-piaz-pitons
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Preuss contre Piaz : peut-on planter du fer dans la montagne ?"
 pergunta: "Utiliser un piton, est-ce grimper ou tricher ?"
@@ -27,13 +27,13 @@ imagens:
     uso: "corps : Paul Preuss, avant 1913"
     autor: "autor desconhecido, antes de 1913"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "479 x 599"
     conferida: "voir le fichier portugais"
   - arquivo: "Dolomiti banner Brenta.jpg"
     uso: "ouverture : les Dolomites de Brenta, où se dresse le Campanile Basso"
-    autor: "autor indicado na página do Commons"
-    licenca: "CC0 1.0"
-    tamanho: "a conferir"
+    autor: "File:Brenta 1.jpg: it:User:Mara Ghiro  derivative work: Lkcl it"
+    licenca: "CC0"
+    tamanho: "7700 x 1100"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---

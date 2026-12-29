@@ -1,10 +1,10 @@
 fim: valores
 class: povos|e4 e5|al an
-img: Hiram Bingham at Machu Picchu, 1912.jpg | do acervo publicado de Hiram Bingham, 1912 | Domínio público pela idade | 500 x 806 | d
+img: Hiram Bingham at Machu Picchu, 1912.jpg | do acervo publicado de Hiram Bingham, 1912 | Domínio público | 500 x 806 | l
 uso: corpo: Hiram Bingham na porta da sua barraca, perto de Machu Picchu, em 1912 | body: Hiram Bingham at the door of his tent near Machu Picchu, 1912 | cuerpo: Hiram Bingham en la puerta de su tienda, cerca de Machu Picchu, en 1912 | corps : Hiram Bingham à l’entrée de sa tente, près du Machu Picchu, en 1912
-img: Machu Picchu.png | Hiram Bingham, 1912 | Domínio público (publicada em abril de 1913) | a conferir | d
+img: Machu Picchu.png | Hiram Bingham, 1912 | Domínio público | 3072 x 1910 | l
 uso: abertura: Machu Picchu fotografada por Bingham em 1912, depois da limpeza do mato | opening: Machu Picchu photographed by Bingham in 1912, after the vegetation was cleared | apertura: Machu Picchu fotografiada por Bingham en 1912, después de quitar la vegetación | ouverture : le Machu Picchu photographié par Bingham en 1912, après le débroussaillage
-img: Artifact collected on Bingham's 1912 expedition to Macchu Picchu.jpg | Pi3.124, 2018 | licença a conferir | 2988 x 5312 | n
+img: Artifact collected on Bingham's 1912 expedition to Macchu Picchu.jpg | Pi3.124, 2018 | CC BY-SA 4.0 | 2988 x 5312 | l
 uso: corpo: peça da expedição de 1912, hoje no Museu Machu Picchu, em Cusco | body: an object from the 1912 expedition, now in the Museo Machu Picchu, Cusco | cuerpo: pieza de la expedición de 1912, hoy en el Museo Machu Picchu, en Cusco | corps : objet de l’expédition de 1912, aujourd’hui au Museo Machu Picchu, à Cusco
 falta: Não achei retrato livre de Valcárcel. Sem retratos dos dois lados.
 src: https://core.ac.uk/download/232766061.pdf | O confronto de 15 de junho de 1915, em Ollantaytambo | The confrontation of 15 June 1915 at Ollantaytambo | El enfrentamiento del 15 de junio de 1915, en Ollantaytambo | L’affrontement du 15 juin 1915, à Ollantaytambo | Yale University, trabalho de história

@@ -1,8 +1,8 @@
 fim: prova
 class: povos|e3|as an
-img: Mori Arinori, 1871.jpg | autor não identificado, Museum of Fine Arts, Boston, 1871 | Domínio público pela idade | 843 x 1124 | d
+img: Mori Arinori, 1871.jpg | autor não identificado, Museum of Fine Arts, Boston, 1871 | Domínio público | 843 x 1124 | l
 uso: lado A: Mori Arinori em 1871 | side A: Mori Arinori in 1871 | lado A: Mori Arinori en 1871 | côté A : Mori Arinori en 1871
-img: William Dwight Whitney.jpg | de um livro publicado em 1897 | Domínio público pela idade | 933 x 1351 | d
+img: William Dwight Whitney.jpg | de um livro publicado em 1897 | Domínio público | 933 x 1351 | l
 uso: lado B: William Dwight Whitney, em retrato publicado em 1897 | side B: William Dwight Whitney, in a portrait published in 1897 | lado B: William Dwight Whitney, en un retrato publicado en 1897 | côté B : William Dwight Whitney, portrait publié en 1897
 src: https://dialnet.unirioja.es/descarga/articulo/4469581.pdf | A carta de Mori, a resposta de Whitney e as reações | Mori’s letter, Whitney’s reply and the reactions | La carta de Mori, la respuesta de Whitney y las reacciones | La lettre de Mori, la réponse de Whitney et les réactions | Revista argentina de historiografía lingüística
 src: https://muse.jhu.edu/books/9780824837617/9780824837617-7.pdf | Mori, Baba Tatsui e o japonês antes da língua nacional | Mori, Baba Tatsui and Japanese before the national language | Mori, Baba Tatsui y el japonés antes de la lengua nacional | Mori, Baba Tatsui et le japonais avant la langue nationale | University of Hawai‘i Press
@@ -27,7 +27,7 @@ fb: Ensinem inglês, sim, mas um povo só se educa na língua em que ele vive.
 lugar: Washington e Tóquio
 anos: 1872 a 1889
 dec: A história do Japão: em poucas décadas o japonês ganhou palavras, uma escrita mais simples e escolas para todos
-tl: 1871: Mori chega a Washington, aos 24 anos
+tl: 1871: Mori chega a Washington, aos 23 anos
 tl: 1872: em 21 de maio, ele escreve a Whitney; a resposta vem em 29 de junho
 tl: 1873: a troca de cartas sai no livro "Education in Japan"
 tl: 1873: Baba Tatsui publica em inglês uma gramática do japonês
@@ -38,7 +38,7 @@ Washington, maio de 1872. Um rapaz de 24 anos, de terno ocidental, senta-se para
 
 A carta vai para o maior linguista americano, William Dwight Whitney. Mori pergunta: e se o Japão adotasse o inglês?
 
-Não o inglês como ele é, cheio de armadilhas. Um inglês arrumado, em que o passado de "think" fosse "thinked" e em que se escrevesse como se fala. Se é para mudar um país inteiro, pensa Mori, por que não consertar a língua no caminho?
+Não o inglês como ele é, cheio de armadilhas. Um inglês arrumado, em que o passado de "speak" fosse "speaked" e em que se escrevesse como se fala. Se é para mudar um país inteiro, pensa Mori, por que não consertar a língua no caminho?
 # a
 Mori não odiava o Japão. Tinha medo de que ele fosse engolido. Achava o japonês falado pobre para a ciência e o comércio, e a escrita, com milhares de caracteres chineses, um muro diante das crianças. Livros, tratados e máquinas chegavam em inglês. Um povo do comércio, dizia, precisa da língua do comércio. Hoje alguns estudiosos lembram que ele criticava sobretudo a mistura com o chinês escrito, e talvez não quisesse acabar com a fala do povo.
 # b
@@ -72,7 +72,7 @@ fb: Teach English, by all means, but a people can only be educated in the langua
 lugar: Washington and Tokyo
 anos: 1872 to 1889
 dec: Japan’s own history: within a few decades Japanese gained new words, simpler writing and schools for all
-tl: 1871: Mori arrives in Washington, aged 24
+tl: 1871: Mori arrives in Washington, aged 23
 tl: 1872: on 21 May he writes to Whitney; the reply comes on 29 June
 tl: 1873: the letters appear in the book “Education in Japan”
 tl: 1873: Baba Tatsui publishes a grammar of Japanese, in English
@@ -83,7 +83,7 @@ Washington, May 1872. A man of 24 in a Western suit sits down to write, in Engli
 
 The letter is addressed to America’s leading linguist, William Dwight Whitney. Mori asks: what if Japan were to adopt English?
 
-Not English as it is, full of traps. A tidied English, in which the past of “think” would be “thinked” and words would be written as they are spoken. If you are going to change a whole country, Mori reasons, why not mend the language on the way?
+Not English as it is, full of traps. A tidied English, in which the past of “speak” would be “speaked” and words would be written as they are spoken. If you are going to change a whole country, Mori reasons, why not mend the language on the way?
 # a
 Mori did not hate Japan. He was afraid that it would be swallowed up. He thought spoken Japanese too poor for science and trade, and its writing, with thousands of Chinese characters, a wall in front of children. Books, treaties and machines arrived in English. A trading people, he said, needs the language of trade. Some scholars now point out that he was criticising above all the mixture with written Chinese, and may not have wanted to do away with the people’s speech.
 # b
@@ -117,7 +117,7 @@ fb: Enseñen inglés, sí, pero un pueblo solo se educa en la lengua en la que v
 lugar: Washington y Tokio
 anos: 1872 a 1889
 dec: La historia de Japón: en pocas décadas el japonés ganó palabras, una escritura más sencilla y escuelas para todos
-tl: 1871: Mori llega a Washington, a los 24 años
+tl: 1871: Mori llega a Washington, a los 23 años
 tl: 1872: el 21 de mayo escribe a Whitney; la respuesta llega el 29 de junio
 tl: 1873: las cartas aparecen en el libro “Education in Japan”
 tl: 1873: Baba Tatsui publica en inglés una gramática del japonés
@@ -128,7 +128,7 @@ Washington, mayo de 1872. Un joven de 24 años, con traje occidental, se sienta 
 
 La carta va dirigida al mayor lingüista estadounidense, William Dwight Whitney. Mori pregunta: ¿y si Japón adoptara el inglés?
 
-No el inglés tal como es, lleno de trampas. Un inglés ordenado, en el que el pasado de “think” fuera “thinked” y se escribiera como se habla. Si se va a cambiar un país entero, piensa Mori, ¿por qué no arreglar la lengua por el camino?
+No el inglés tal como es, lleno de trampas. Un inglés ordenado, en el que el pasado de “speak” fuera “speaked” y se escribiera como se habla. Si se va a cambiar un país entero, piensa Mori, ¿por qué no arreglar la lengua por el camino?
 # a
 Mori no odiaba Japón. Temía que se lo tragaran. Le parecía que el japonés hablado era pobre para la ciencia y el comercio, y que la escritura, con miles de caracteres chinos, era un muro delante de los niños. Libros, tratados y máquinas llegaban en inglés. Un pueblo comerciante, decía, necesita la lengua del comercio. Hoy algunos estudiosos recuerdan que criticaba sobre todo la mezcla con el chino escrito, y que quizá no quería acabar con el habla del pueblo.
 # b
@@ -162,7 +162,7 @@ fb: Enseignez l’anglais, oui, mais un peuple ne s’instruit que dans la langu
 lugar: Washington et Tokyo
 anos: 1872 à 1889
 dec: L’histoire du Japon : en quelques décennies, le japonais gagna des mots, une écriture plus simple et des écoles pour tous
-tl: 1871 : Mori arrive à Washington, à 24 ans
+tl: 1871 : Mori arrive à Washington, à 23 ans
 tl: 1872 : le 21 mai, il écrit à Whitney ; la réponse est datée du 29 juin
 tl: 1873 : les lettres paraissent dans le livre « Education in Japan »
 tl: 1873 : Baba Tatsui publie en anglais une grammaire du japonais
@@ -173,7 +173,7 @@ Washington, mai 1872. Un homme de 24 ans, en costume occidental, s’assoit pour
 
 La lettre s’adresse au plus grand linguiste américain, William Dwight Whitney. Mori demande : et si le Japon adoptait l’anglais ?
 
-Pas l’anglais tel qu’il est, plein de pièges. Un anglais rangé, où le passé de « think » serait « thinked » et où l’on écrirait comme on parle. Quitte à changer tout un pays, se dit Mori, pourquoi ne pas réparer la langue en chemin ?
+Pas l’anglais tel qu’il est, plein de pièges. Un anglais rangé, où le passé de « speak » serait « speaked » et où l’on écrirait comme on parle. Quitte à changer tout un pays, se dit Mori, pourquoi ne pas réparer la langue en chemin ?
 # a
 Mori ne détestait pas le Japon. Il craignait de le voir avalé. Il trouvait le japonais parlé trop pauvre pour la science et le commerce, et l’écriture, avec ses milliers de caractères chinois, dressée comme un mur devant les enfants. Livres, traités et machines arrivaient en anglais. Un peuple de commerçants, disait-il, a besoin de la langue du commerce. Des chercheurs rappellent aujourd’hui qu’il critiquait surtout le mélange avec le chinois écrit, et qu’il ne voulait peut-être pas supprimer le parler du peuple.
 # b

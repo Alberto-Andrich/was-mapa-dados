@@ -1,7 +1,7 @@
 ---
 slug: thevet-lery-tupinamba
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Thevet contre Léry : qui a bien raconté le Rio de 1555 ?"
 pergunta: "À quel voyageur peut-on se fier ?"
@@ -26,13 +26,13 @@ imagens:
   - arquivo: "André Thevet.jpg"
     uso: "côté A : portrait ancien d’André Thevet"
     autor: "autor não indicado, gravura antiga"
-    licenca: "Domínio público pela idade"
-    tamanho: "309 x 357 na versão antiga; atual a conferir"
+    licenca: "Domínio público"
+    tamanho: "900 x 1144"
     conferida: "voir le fichier portugais"
   - arquivo: "LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png"
     uso: "ouverture : carte ancienne de la France antarctique, dans la baie de Guanabara, d’après les récits de Villegagnon et de Léry"
     autor: "autor não indicado, século 17"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "3904 x 2871"
     conferida: "voir le fichier portugais"
   - arquivo: "Nana Thevet 1557 89v.png"
@@ -50,7 +50,7 @@ Baie de Guanabara, 1557. Un cordonnier français d’une vingtaine d’années s
 
 Jean de Léry demande le nom des choses. Il apprend à dire manioc, perroquet, hamac. Il remarque comment les mères s’occupent des enfants, comment on pleure pour accueillir un ami. Il note ce qu’il peut, avec de l’encre de bois-brésil.
 
-À Paris, pendant ce temps, un livre sur cette terre est déjà en vente. Son auteur, André Thevet, y était resté une dizaine de semaines, dont une bonne part au lit.
+À Paris, à la fin de cette même année, un livre sur cette terre sort des presses. Son auteur, André Thevet, y était resté une dizaine de semaines, dont une bonne part au lit.
 
 ## Les deux camps
 

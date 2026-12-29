@@ -1,7 +1,7 @@
 ---
 slug: castro-vogt-hunger-population
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Josué de Castro vs. Vogt: why is there hunger?"
 pergunta: "Too little food, or too many people?"
@@ -17,7 +17,7 @@ lugar: "Recife, Peru and New York"
 anos: "1939 to 1973"
 o-que-decidiu: "The century’s figures: population tripled, food grew faster, and hunger stayed where there was poverty and war"
 linha-do-tempo:
-  - "1932: Castro studies what workers in Recife eat"
+  - "1932: Castro, now teaching in Recife, begins studying what workers eat in these years"
   - "1939: Vogt watches seabirds starve in Peru"
   - "1946: Castro publishes “Geografia da fome”"
   - "1948: Vogt’s “Road to Survival” appears"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Josué de Castro com 21 anos em sua formatura, 1929.jpg"
     uso: "side A: Josué de Castro in 1929, the year he graduated"
     autor: "autor desconhecido, 1929"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "190 x 270"
     conferida: "see the Portuguese file"
   - arquivo: "Caranguejo entre raízes do manguezal.jpg"
     uso: "opening: crab among mangrove roots, Ilha do Cardoso, São Paulo (not Recife)"
     autor: "Ferik80, 2025"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "CC BY 4.0"
+    tamanho: "2016 x 4480"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---
@@ -52,7 +52,7 @@ Both men spent their lives trying to explain hunger. One started from the mangro
 ### Josué de Castro
 **Hunger does not come from nature or from the number of children: it comes from land held by a few.**
 
-Castro became a doctor and in 1932 carried out a simple survey: what does a worker in Recife eat? He found that food took about three quarters of the wage and was still scarce and poor. Employers called the result laziness. He called it hunger sickness. In two books he showed that starving places exported sugar, coffee and rubber. The blame lay with big export plantations and with poverty. And he turned his rival’s sum around: children do not bring hunger, hunger brings many children.
+Castro became a doctor and in the early 1930s carried out a simple survey (sources give 1932 or 1935): what does a worker in Recife eat? He found that food took about three quarters of the wage and was still scarce and poor. Employers called the result laziness. He called it hunger sickness. In two books he showed that starving places exported sugar, coffee and rubber. The blame lay with big export plantations and with poverty. And he turned his rival’s sum around: children do not bring hunger, hunger brings many children.
 
 ### William Vogt
 **Every land can carry only so much life; going past the limit ruins the soil and brings hunger.**
@@ -69,11 +69,11 @@ And Vogt was right about a part that Castro hurried past: soil, water and forest
 
 ## What was left of the argument
 
-One side of Vogt cannot be left in a footnote. He wrote that Chile’s high death rate was perhaps the country’s greatest asset. He proposed paying 50 or 100 dollars to people who agreed to be sterilised, and said this would appeal to those he called the world’s shiftless. He was speaking of people he hardly knew. In the decades that followed, sterilisation campaigns in several countries rode over the wishes of poor women.
+One side of Vogt cannot be left in a footnote. He wrote that Chile’s high death rate was perhaps the country’s greatest asset. He proposed paying 50 or 100 dollars to people who agreed to be sterilised, and said this would appeal to those he called the world’s shiftless. Historian Eve Buckley notes that he treated these people as figures, with little direct experience of their lives. In the decades that followed, sterilisation campaigns in several countries rode over the wishes of poor women.
 
 Castro left things unsaid too. Critics noted that he had little to say about famines caused by socialist governments, and almost nothing about women, who carried most of the burden.
 
-Neither had a good end. Vogt took his own life in 1968. Castro, unable to go home to Brazil, died in Paris in 1973.
+Vogt died in New York in 1968. Castro, stripped of his rights and unable to go home to Brazil, died in Paris in 1973.
 
 ## What people get wrong
 

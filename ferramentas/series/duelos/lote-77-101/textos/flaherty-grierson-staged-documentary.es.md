@@ -1,7 +1,7 @@
 ---
 slug: flaherty-grierson-staged-documentary
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Flaherty contra Grierson: ¿puede un documental fingir?"
 pergunta: "¿Una película escenificada sigue siendo documental?"
@@ -26,20 +26,20 @@ imagens:
   - arquivo: "Portrait of Robert J. Flaherty.jpg"
     uso: "cuerpo: Robert Flaherty en 1922, año de “Nanook”"
     autor: "Arnold Genthe, 1922"
-    licenca: "Domínio público (publicado em 1922)"
+    licenca: "Domínio público"
     tamanho: "705 x 971"
     conferida: "ver el archivo portugués"
   - arquivo: "Tournage de Nanook of the North 1922.jpg"
     uso: "apertura: rodaje de “Nanuk, el esquimal”"
     autor: "Robert J. Flaherty, Cinémathèque québécoise"
-    licenca: "Domínio público (antes de 1931)"
+    licenca: "Domínio público"
     tamanho: "900 x 684"
     conferida: "ver el archivo portugués"
   - arquivo: "Inishmore cliffs at Dun Aengus.jpg"
     uso: "cuerpo: los acantilados de Inishmore, donde Flaherty filmó “Hombres de Arán”"
     autor: "Herbert Ortner, 2009"
-    licenca: "CC BY"
-    tamanho: "a conferir"
+    licenca: "CC BY 3.0"
+    tamanho: "3000 x 2000"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
 ---

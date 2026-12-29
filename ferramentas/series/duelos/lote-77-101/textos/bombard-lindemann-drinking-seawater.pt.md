@@ -1,7 +1,7 @@
 ---
 slug: bombard-lindemann-drinking-seawater
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Bombard x Lindemann: náufrago pode beber água do mar?"
 pergunta: "Beber água do mar salva ou mata?"
@@ -25,10 +25,10 @@ linha-do-tempo:
 imagens:
   - arquivo: "Нептун.jpg"
     uso: "abertura: o caiaque dobrável de Hannes Lindemann, no Deutsches Museum, em Munique"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    autor: "Vitold Muratov"
+    licenca: "Domínio público"
+    tamanho: "3423 x 2248"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não achei foto livre de Bombard nem do bote L'Hérétique."
 ---
 

@@ -1,7 +1,7 @@
 ---
 slug: peck-workman-huascaran-height
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Peck x Workman: qual a altura do Huascarán?"
 pergunta: "Quem tinha o recorde de altitude das mulheres?"
@@ -26,16 +26,16 @@ imagens:
   - arquivo: "Annie Smith Peck.jpg"
     uso: "lado A: Annie Smith Peck em roupa de escalada"
     autor: "Gray, Lake Linden, Michigan, 1878 na ficha do Commons"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "357 x 400"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "FannyBullockWorkmanVotesWomen.jpg"
     uso: "lado B: Fanny Bullock Workman no Caracórum, com um cartaz pelo voto das mulheres"
     autor: "William Hunter Workman, publicada em 1917"
-    licenca: "Domínio público (antes de 1931)"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
-imagem-que-falta: "Falta uma foto livre do Huascarán norte para a abertura; não achei nesta busca."
+    licenca: "Domínio público"
+    tamanho: "764 x 960"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
+imagem-que-falta: "Não achei foto livre do Huascarán norte. A abertura usa o Alpamayo, da mesma Cordilheira Branca, e a legenda diz isso."
 ---
 
 *A prova decidiu · Cordilheira Branca, Peru · 1908 a 1911*
@@ -72,7 +72,7 @@ A medição custou 13 mil dólares. Peck respondeu com ironia: parecia muito din
 
 O recorde apagou o que a escalada teve de grande e de triste. Peck fez a primeira ascensão de um dos picos mais altos dos Andes. E Rudolf Taugwalder perdeu quase toda uma das mãos e parte de um pé por congelamento. Ele era o homem que ganhava a vida com as mãos. Quase nenhum jornal pôs o nome dele no título.
 
-As duas queriam a mesma coisa fora da montanha. Peck levou uma bandeira pelo voto feminino a outro cume peruano, o Coropuna, em 1911. Workman posou no Caracórum, a mais de 6 mil metros, com um cartaz que pedia votos para as mulheres. Juntas teriam feito um belo retrato. Não achei sinal de que tenham tentado.
+As duas queriam a mesma coisa fora da montanha. Peck levou uma bandeira pelo voto feminino a outro cume peruano, o Coropuna, em 1911. Workman posou no Caracórum, a mais de 6 mil metros, com um cartaz que pedia votos para as mulheres. Juntas teriam feito um belo retrato. Não há sinal conhecido de que tenham tentado.
 
 ## O que se conta errado
 

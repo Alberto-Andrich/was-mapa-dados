@@ -1,7 +1,7 @@
 ---
 slug: waugh-hodgson-naming-everest
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Waugh x Hodgson: por que o Everest se chama Everest?"
 pergunta: "Quem dá nome a uma montanha?"
@@ -28,13 +28,13 @@ imagens:
     autor: "Rdevany, 2012"
     licenca: "CC BY-SA 3.0"
     tamanho: "3157 x 2104"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg"
     uso: "corpo: Radhanath Sikdar, o matemático de Bengala que fez as contas"
     autor: "autor desconhecido"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "490 x 763"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não achei nesta busca retrato livre de Waugh nem de Hodgson."
 ---
 
@@ -51,7 +51,7 @@ Sikdar confere e leva o resultado ao chefe, Andrew Waugh. Não há outra tão al
 ### Andrew Waugh
 **Procuramos um nome local e não achamos um que todos usem; então honro quem começou o trabalho.**
 
-O serviço tinha uma regra boa: usar o nome do lugar. Waugh dizia ter tentado. Sem entrar no Nepal nem no Tibete, ouvia vários nomes de longe, e não sabia qual valia. Resolveu homenagear George Everest, seu antecessor, que passara anos medindo a Índia. O próprio Everest não gostou. Disse que os indianos não conseguiriam pronunciar nem escrever aquilo. Waugh insistiu: melhor um nome certo de um homem certo que um nome local duvidoso.
+O serviço tinha uma regra boa: usar o nome do lugar. Waugh dizia ter tentado. Sem entrar no Nepal nem no Tibete, ouvia vários nomes de longe, e não sabia qual valia. Resolveu homenagear George Everest, seu antecessor, que passara anos medindo a Índia. O próprio Everest não gostou. Disse que os indianos não conseguiriam pronunciar nem escrever aquilo. Waugh insistiu: ninguém discutia que o nome local era melhor. A questão era se havia prova de que aquele era mesmo o nome.
 
 ### Brian Houghton Hodgson
 **Quem mora ao pé da montanha já deu nome a ela, e é esse que deve ficar no mapa.**

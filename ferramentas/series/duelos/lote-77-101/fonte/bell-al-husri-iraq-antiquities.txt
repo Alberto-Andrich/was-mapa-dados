@@ -1,10 +1,10 @@
 fim: valores
 class: povos|e4|as
-img: BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg | autor desconhecido, Gertrude Bell Archive, 1909 | Domínio público pela idade | 2000 x 2647 | d
+img: BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg | autor desconhecido, Gertrude Bell Archive, 1909 | Domínio público | 2000 x 2647 | l
 uso: lado A: Gertrude Bell na Babilônia, em 1909 | side A: Gertrude Bell in Babylon, 1909 | lado A: Gertrude Bell en Babilonia, en 1909 | côté A : Gertrude Bell à Babylone, en 1909
-img: Sati al-Husri.jpg | autor desconhecido, entre 1918 e 1920 | licença a conferir | 262 x 427 | n
+img: Sati al-Husri.jpg | autor desconhecido, entre 1918 e 1920 | Domínio público | 262 x 427 | l
 uso: lado B: Sati al-Husri, por volta de 1919 (imagem pequena) | side B: Sati al-Husri, about 1919 (small image) | lado B: Sati al-Husri, hacia 1919 (imagen pequeña) | côté B : Sati al-Husri, vers 1919 (petite image)
-img: The Great Golden Lyre from Ur, Iraq Museum.jpg | autor na página do Commons | licença a conferir | 6016 x 4016 | n
+img: The Great Golden Lyre from Ur, Iraq Museum.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | CC BY-SA 4.0 | 6016 x 4016 | l
 uso: abertura: a grande lira de ouro de Ur, no Museu do Iraque; a cabeça do touro é uma réplica | opening: the great golden lyre from Ur in the Iraq Museum; the bull’s head is a replica | apertura: la gran lira de oro de Ur, en el Museo de Irak; la cabeza del toro es una réplica | ouverture : la grande lyre d’or d’Ur, au musée d’Irak ; la tête de taureau est une réplique
 src: https://blog.nationalarchives.gov.uk/beginnings-iraq-museum | O começo do Museu do Iraque e a lei de 1924 | The beginnings of the Iraq Museum and the 1924 law | Los comienzos del Museo de Irak y la ley de 1924 | Les débuts du musée d’Irak et la loi de 1924 | The National Archives, Reino Unido
 src: https://blog.nationalarchives.gov.uk/decolonising-archaeology-iraq | A crise de 1933 e a lei de 1936 | The 1933 crisis and the 1936 law | La crisis de 1933 y la ley de 1936 | La crise de 1933 et la loi de 1936 | The National Archives, Reino Unido

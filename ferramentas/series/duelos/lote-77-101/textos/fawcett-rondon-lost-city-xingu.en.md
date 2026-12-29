@@ -1,7 +1,7 @@
 ---
 slug: fawcett-rondon-lost-city-xingu
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Fawcett vs. Rondon: how do you enter a forest?"
 pergunta: "Was there a lost city on the Xingu?"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "PercyFawcett.jpg"
     uso: "side A: Percy Fawcett in 1911 (small image)"
     autor: "autor desconhecido, 1911"
-    licenca: "Domínio público pela idade"
-    tamanho: "280 x 320"
+    licenca: "Domínio público"
+    tamanho: "705 x 1147"
     conferida: "see the Portuguese file"
   - arquivo: "Kuhikugu complex.png"
     uso: "body: plan of the Kuhikugu archaeological complex, Upper Xingu"
     autor: "Gargamail, 2016"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "720 x 810"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---

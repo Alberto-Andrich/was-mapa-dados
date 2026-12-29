@@ -1,7 +1,7 @@
 ---
 slug: preuss-piaz-pitons
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Preuss x Piaz: pode bater ferro na montanha?"
 pergunta: "Usar pitão é escalar ou trapacear?"
@@ -27,20 +27,20 @@ imagens:
     uso: "corpo: Paul Preuss, antes de 1913"
     autor: "autor desconhecido, antes de 1913"
     licenca: "Domínio público"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    tamanho: "479 x 599"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Dolomiti banner Brenta.jpg"
     uso: "abertura: as Dolomitas de Brenta, onde fica o Campanile Basso"
-    autor: "autor indicado na página do Commons"
-    licenca: "CC0 1.0"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    autor: "File:Brenta 1.jpg: it:User:Mara Ghiro  derivative work: Lkcl it"
+    licenca: "CC0"
+    tamanho: "7700 x 1100"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "O retrato de Piaz no Commons tem só 79 x 111 pontos. Pela regra, sem retrato dos dois lados."
 ---
 
 *Questão de valores · Dolomitas e Alpes orientais · 1911 a 1913*
 
-Verão de 1911, Dolomitas de Brenta. O Campanile Basso é uma torre de pedra solta no meio do vale, quase 2.900 metros de altitude e paredes a prumo. Paul Preuss tem 24 anos e vai completar 25 em agosto. Olha para a face leste, que ninguém subiu, e começa. Não leva corda presa a nada. Não leva martelo.
+Verão de 1911, Dolomitas de Brenta. O Campanile Basso é uma torre de rocha isolada, com quase 2.900 metros de altitude e paredes a prumo. Paul Preuss tem 24 anos e vai completar 25 em agosto. Olha para a face leste, que ninguém subiu, e começa. Não leva corda presa a nada. Não leva martelo.
 
 Dias antes, no Totenkirchl, ele fez em duas horas e meia, sozinho, uma parede que tinha tomado sete horas da primeira equipe.
 

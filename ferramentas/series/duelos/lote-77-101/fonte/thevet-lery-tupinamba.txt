@@ -1,10 +1,10 @@
 fim: pedacos
 class: povos|e1|br eu
-img: André Thevet.jpg | autor não indicado, gravura antiga | Domínio público pela idade | 309 x 357 na versão antiga; atual a conferir | d
+img: André Thevet.jpg | autor não indicado, gravura antiga | Domínio público | 900 x 1144 | l
 uso: lado A: retrato antigo de André Thevet | side A: an old portrait of André Thevet | lado A: retrato antiguo de André Thevet | côté A : portrait ancien d’André Thevet
-img: LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png | autor não indicado, século 17 | Domínio público pela idade | 3904 x 2871 | d
+img: LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png | autor não indicado, século 17 | Domínio público | 3904 x 2871 | l
 uso: abertura: mapa antigo da França Antártica, na baía de Guanabara, feito a partir dos relatos de Villegagnon e Léry | opening: an old map of France Antarctique in Guanabara Bay, drawn from the accounts of Villegagnon and Léry | apertura: mapa antiguo de la Francia Antártica, en la bahía de Guanabara, hecho a partir de los relatos de Villegagnon y Léry | ouverture : carte ancienne de la France antarctique, dans la baie de Guanabara, d’après les récits de Villegagnon et de Léry
-img: Nana Thevet 1557 89v.png | André Thevet, 1557 | Domínio público | 3433 x 5075 | d
+img: Nana Thevet 1557 89v.png | André Thevet, 1557 | Domínio público | 3433 x 5075 | l
 uso: corpo: o abacaxi no livro de Thevet | body: the pineapple in Thevet’s book | cuerpo: la piña en el libro de Thevet | corps : l’ananas dans le livre de Thevet
 falta: Não achei retrato confirmado de Léry. As gravuras com pessoas nuas ou com cenas de antropofagia não devem ser usadas.
 src: https://revistas.usp.br/opiniaes/article/download/114791/112525/208938 | A querela, as acusações e o plágio | The quarrel, the charges and the plagiarism | La disputa, las acusaciones y el plagio | La querelle, les accusations et le plagiat | Revista Opiniães, USP
@@ -39,7 +39,7 @@ Baía de Guanabara, 1557. Um sapateiro francês de vinte e poucos anos está num
 
 Jean de Léry pergunta o nome das coisas. Aprende a dizer mandioca, papagaio, rede. Repara em como as mães cuidam dos filhos, em como as pessoas choram para receber um amigo. Anota o que pode com tinta de pau-brasil.
 
-Em Paris, enquanto isso, já está à venda um livro sobre aquela terra. O autor, André Thevet, tinha ficado ali umas dez semanas, boa parte delas de cama.
+Em Paris, nesse mesmo fim de ano, está saindo um livro sobre aquela terra. O autor, André Thevet, tinha ficado ali umas dez semanas, boa parte delas de cama.
 # a
 Thevet era frade, viajado, com passagem pelo Oriente, e virou cosmógrafo do rei. Sua profissão era juntar o mundo num livro. Para isso, ouvia marinheiros, intérpretes e colonos, e um ajudante letrado polia o texto. O resultado tem fatos preciosos. Foi dos primeiros a descrever e mostrar em gravura o abacaxi, o caju, a mandioca, o tabaco e vários costumes dos Tupinambás. Para ele, pouco importava não ter visto tudo. Um cosmógrafo olha de cima, como quem desenha um mapa.
 # b
@@ -85,7 +85,7 @@ Guanabara Bay, 1557. A French shoemaker in his early twenties is in a Tupinambá
 
 Jean de Léry asks what things are called. He learns the words for manioc, parrot, hammock. He notices how mothers look after their children, and how people weep to welcome a friend. He writes down what he can in brazilwood ink.
 
-In Paris, meanwhile, a book about that land is already on sale. Its author, André Thevet, had been there for some ten weeks, a good part of them in bed.
+In Paris, at the end of that same year, a book about that land is coming off the press. Its author, André Thevet, had been there for some ten weeks, a good part of them in bed.
 # a
 Thevet was a friar, well travelled in the East, who became the king’s cosmographer. His trade was to gather the world into a book. To do so he listened to sailors, interpreters and settlers, and a learned assistant polished the text. The result holds precious facts. He was among the first to describe and picture the pineapple, the cashew, manioc, tobacco and many Tupinambá customs. That he had not seen everything himself mattered little to him. A cosmographer looks from above, like someone drawing a map.
 # b
@@ -131,7 +131,7 @@ Bahía de Guanabara, 1557. Un zapatero francés de veintipocos años está en un
 
 Jean de Léry pregunta el nombre de las cosas. Aprende a decir mandioca, papagayo, hamaca. Se fija en cómo las madres cuidan a sus hijos, en cómo la gente llora para recibir a un amigo. Anota lo que puede con tinta de palo de Brasil.
 
-En París, mientras tanto, ya se vende un libro sobre aquella tierra. Su autor, André Thevet, había estado allí unas diez semanas, buena parte de ellas en cama.
+En París, a finales de ese mismo año, está saliendo un libro sobre aquella tierra. Su autor, André Thevet, había estado allí unas diez semanas, buena parte de ellas en cama.
 # a
 Thevet era fraile, viajado, con experiencia en Oriente, y llegó a cosmógrafo del rey. Su oficio era juntar el mundo en un libro. Para eso escuchaba a marineros, intérpretes y colonos, y un ayudante letrado pulía el texto. El resultado tiene datos preciosos. Fue de los primeros en describir y mostrar en grabados la piña, el anacardo, la mandioca, el tabaco y varias costumbres de los tupinambás. Que no lo hubiera visto todo le importaba poco. Un cosmógrafo mira desde arriba, como quien dibuja un mapa.
 # b
@@ -177,7 +177,7 @@ Baie de Guanabara, 1557. Un cordonnier français d’une vingtaine d’années s
 
 Jean de Léry demande le nom des choses. Il apprend à dire manioc, perroquet, hamac. Il remarque comment les mères s’occupent des enfants, comment on pleure pour accueillir un ami. Il note ce qu’il peut, avec de l’encre de bois-brésil.
 
-À Paris, pendant ce temps, un livre sur cette terre est déjà en vente. Son auteur, André Thevet, y était resté une dizaine de semaines, dont une bonne part au lit.
+À Paris, à la fin de cette même année, un livre sur cette terre sort des presses. Son auteur, André Thevet, y était resté une dizaine de semaines, dont une bonne part au lit.
 # a
 Thevet était moine, avait voyagé en Orient et devint cosmographe du roi. Son métier était de rassembler le monde dans un livre. Il écoutait donc marins, interprètes et colons, et un aide lettré polissait le texte. Le résultat contient des faits précieux. Il fut parmi les premiers à décrire et à montrer en gravure l’ananas, l’anacarde, le manioc, le tabac et bien des coutumes tupinambas. Ne pas avoir tout vu lui importait peu. Un cosmographe regarde d’en haut, comme celui qui dessine une carte.
 # b

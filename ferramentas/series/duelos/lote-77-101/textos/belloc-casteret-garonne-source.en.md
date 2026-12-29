@@ -1,14 +1,14 @@
 ---
 slug: belloc-casteret-garonne-source
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Belloc vs. Casteret: does water run under the mountain?"
 pergunta: "Where does the Garonne begin?"
 titulo-seo: "Where does the Garonne rise? Casteret’s green dye | WAS"
 descricao-seo: "In the Pyrenees a torrent vanishes into a hole. Émile Belloc added dye and saw nothing. In 1931 Norbert Casteret poured in 60 kilos, and the mountain answered."
 chapeu: "Duel of Ideas · Pyrenees"
-lado-a: "Émile Belloc (1841 to 1914), French student of the lakes and waters of the Pyrenees"
+lado-a: "Émile Belloc (active 1886 to 1900), French student of the lakes and waters of the Pyrenees"
 frase-a: "I ran the test and nothing came out on the other side: the link has not been proved."
 lado-b: "Norbert Casteret (1897 to 1987), French cave explorer"
 frase-b: "Water disappears on one side and rises on the other; all it takes is enough dye and a watch on the right spring."
@@ -25,14 +25,14 @@ linha-do-tempo:
 imagens:
   - arquivo: "Benasque - Forau de Aigualluts 01.jpg"
     uso: "opening: the Forau de Aigualluts, or Trou du Toro, where the water disappears"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "Basotxerri"
+    licenca: "CC BY-SA 4.0"
     tamanho: "3190 x 4248"
     conferida: "see the Portuguese file"
   - arquivo: "Uelhs deth Joèu.JPG"
     uso: "body: the Uelhs deth Joèu in the Val d’Aran, where the water comes out again"
-    autor: "autor na página do Commons, 2011"
-    licenca: "licença a conferir"
+    autor: "Àlex"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3648 x 2736"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
@@ -44,7 +44,7 @@ The Spanish Pyrenees, 19 July 1931, late afternoon. Five people are standing mor
 
 The party is mostly women: Élisabeth Casteret, her mother-in-law Esther and two friends. Norbert Casteret makes up the number. They have come up with six barrels. Inside are 60 kilos of fluorescein, a powder that dyes water green.
 
-They tip the barrels. The torrent turns the colour of a traffic light. Then everyone hurries off to watch the springs.
+They tip the barrels. The torrent turns as green as a traffic light. Then everyone hurries off to watch the springs.
 
 ## The two sides
 
@@ -62,7 +62,7 @@ Casteret was already known for diving in caves without knowing where he would co
 
 It was close to eight in the evening when the dye went into the rock. The party split up among the possible springs and stayed awake all night.
 
-Next morning, in the Val d’Aran, the spring called the Goueil de Jouéou, the Eye of Jupiter, was running green. The water had crossed more than three kilometres inside the mountain, beneath the line that divides two river basins, in less than ten hours. The green went on down the river, and people who knew nothing about it saw the Garonne change colour.
+Next morning, in the Val d’Aran, the spring called the Goueil de Jouéou, which Casteret translated as the Eye of Jupiter, was running green. The water had crossed about four kilometres inside the mountain, beneath the line that divides two river basins, in less than ten hours. The green went on down the river, and people who knew nothing about it saw the Garonne change colour.
 
 Fourteen witnesses signed a statement. In August the Academy of Sciences in Paris received the report. The power station plan was dropped.
 
@@ -74,7 +74,7 @@ There is a lesson here that serves for many things: not seeing is not the same a
 
 The question in the title, though, is not finished. A river has many headwaters. People in the Val d’Aran point to another spring, on the Pla de Beret, as the true one. Others prefer the Saboredo lakes. That is choice and tradition, and no dye will settle it.
 
-The water of Aneto does have a known address. It falls in Aragon, passes under the mountain and comes out in the Atlantic, at Bordeaux.
+The water of Aneto does have a known address. It falls in Aragon, passes under the mountain and reaches the Atlantic beyond Bordeaux.
 
 ## What people get wrong
 

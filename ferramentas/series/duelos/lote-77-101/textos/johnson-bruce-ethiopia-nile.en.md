@@ -1,7 +1,7 @@
 ---
 slug: johnson-bruce-ethiopia-nile
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Johnson vs. Bruce: did the Ethiopian traveller lie?"
 pergunta: "When should you doubt a traveller?"
@@ -27,13 +27,13 @@ imagens:
   - arquivo: "Samuel Johnson by Joshua Reynolds.jpg"
     uso: "side A: Samuel Johnson painted by Joshua Reynolds"
     autor: "Joshua Reynolds"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1252 x 1536"
     conferida: "see the Portuguese file"
   - arquivo: "Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg"
     uso: "side B: James Bruce painted by Pompeo Batoni in 1762"
     autor: "Pompeo Batoni, 1762"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "600 x 727"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
@@ -61,7 +61,7 @@ Bruce had brought back manuscripts, drawings, seeds and measurements of latitude
 
 ## What settled it
 
-The proof came slowly, from those who took the same road. The Englishman Henry Salt was in Ethiopia in 1805 and again in 1810, and sought out people who had known Bruce. Much of it matched: the people, the dates, the places, the customs of the court. So did the raw meat, which is still eaten at feasts in Ethiopia. Salt himself described a piece being cut from a live animal during a march.
+The proof came slowly, from those who took the same road. The Englishman Henry Salt was in Ethiopia in 1805 and again in 1810, and sought out people who had known Bruce. Much of it matched: the people, the dates, the places, the customs of the court. So did the raw meat, which is still eaten at feasts in Ethiopia. Nathaniel Pearce, an Englishman who had stayed to live there, told Salt he had seen a piece cut from a live animal during a march. Others who were asked said they had never seen such a thing.
 
 Bruce, then, had been there and told the truth on the main points. It was Johnson who was wrong, and the drawing rooms with him.
 

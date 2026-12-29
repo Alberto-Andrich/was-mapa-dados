@@ -1,6 +1,6 @@
 fim: pedacos
 class: povos|e4|as
-img: Dame Freya Madeline Stark (1923).jpg | Herbert Arnould Olivier, 1923 | licença a conferir (o pintor morreu em 1952) | a conferir | n
+img: Dame Freya Madeline Stark (1923).jpg | Herbert Arnould Olivier, 1923 | Domínio público | 1375 x 1536 | l
 uso: lado B: Freya Stark pintada por Herbert Olivier em 1923 | side B: Freya Stark painted by Herbert Olivier in 1923 | lado B: Freya Stark pintada por Herbert Olivier en 1923 | côté B : Freya Stark peinte par Herbert Olivier en 1923
 img: Shibam Wadi Hadhramaut Yemen.jpg | Jialiang Gao, www.peace-on-earth.org | CC BY-SA 3.0 | 2000 x 1320 | l
 uso: abertura: Shibam, a cidade de torres de barro do Hadramaute, no Iêmen, perto de onde a expedição trabalhou | opening: Shibam, the mud-tower city of the Hadhramaut, Yemen, not far from where the expedition worked | apertura: Shibam, la ciudad de torres de barro de Hadramaut, en Yemen, cerca de donde trabajó la expedición | ouverture : Shibam, la ville aux tours de terre du Hadramaout, au Yémen, non loin du lieu de l’expédition
@@ -37,11 +37,11 @@ tl: 1940: Stark publica "A Winter in Arabia"
 # cena
 Hureidha, sul da Arábia, dezembro de 1937. Numa casa alta de barro, três inglesas jantam comida de lata. Numa ponta da mesa, a arqueóloga e a geóloga conversam sobre pedras lascadas. Na outra, Freya Stark olha pela janela. No terraço vizinho, uma mulher canta para o filho.
 
-É o mês do Ramadã. De dia, os homens jejuam e não querem cavar. Gertrude Caton-Thompson conta as semanas perdidas. Quem cuidava da organização era Stark, que falava árabe, e ela não tinha pensado nisso.
+O Ramadã acaba de passar. Durante o mês, os homens jejuavam de dia e não queriam cavar. Gertrude Caton-Thompson conta as semanas perdidas. Quem cuidava da organização era Stark, que falava árabe, e ela não tinha pensado nisso.
 
 Batem à porta. É gente do lugar, com crianças, curiosidade e algum pedido. Para uma, é uma interrupção. Para a outra, é o motivo da viagem.
 # a
-Caton-Thompson era das melhores escavadoras do seu tempo. Tinha mostrado, contra muita gente, que o Grande Zimbábue era obra africana, e fizera isso com colher de pedreiro e caderno. Um patrocinador pagara aquela temporada, e haveria só uma. O método pedia rotina: abrir, medir, desenhar, guardar. Conversa comprida e visita a chefe custavam dias. Dava ordens aos trabalhadores e esperava que as cumprissem. A ciência, para ela, não podia depender do humor da vizinhança. Quando a casa vira festa, a caderneta fica em branco.
+Caton-Thompson era das melhores escavadoras do seu tempo. Tinha mostrado, contra muita gente, que o Grande Zimbábue era obra africana, e fizera isso com colher de pedreiro e caderno. Um patrocinador, Lord Wakefield, pagara aquela temporada, e haveria só uma. O método pedia rotina: abrir, medir, desenhar, guardar. Conversa comprida e visita a chefe custavam dias. Dava ordens aos trabalhadores e esperava que as cumprissem. A ciência, para ela, não podia depender do humor da vizinhança. Quando a casa vira festa, a caderneta fica em branco.
 # b
 Stark aprendera árabe já adulta e viajava com pouco dinheiro, sentada no chão das casas. Achava que a pressa fechava portas. Reclamava que as companheiras tratavam o povo como mão de obra, e escreveu que detestava a arqueologia quando ela tomava a alma inteira de alguém. Tratava doentes, ouvia poemas, copiava manuscritos de família. Também se atrasava, adoecia e gostava de ser o centro da sala. Ela mesma admitia ser só uma amadora na ciência.
 # dec
@@ -51,7 +51,7 @@ Debaixo de um monte de entulho, a equipe achou um templo do deus da Lua, com ins
 
 No relatório, publicado na Nature, há uma frase justa. Diz que foi o conhecimento que Stark tinha do país e da língua que tornou possível o trabalho das outras duas, numa terra que desconfiava de europeus. Sem a conversa, não haveria buraco. Sem o buraco, a conversa não teria descoberto o templo.
 # sob
-Stark publicou o seu diário em 1940, com as companheiras chamadas apenas de "a Arqueóloga" e "Alinur". Não foi gentil. A outra nunca perdoou.
+Stark publicou o seu diário em 1940, com as companheiras chamadas apenas de "a Arqueóloga" e "Alinur". Não foi gentil.
 
 O relatório envelheceu como envelhece a boa ciência: foi corrigido e continua a ser citado. O livro guardou o que nenhuma escavação guarda, as vozes de um vale antes da guerra e das estradas. Quem estuda o Hadramaute precisa dos dois na estante. Hoje a arqueologia tenta juntar as duas coisas, e trabalhar com quem mora no lugar deixou de ser favor e virou método.
 
@@ -81,11 +81,11 @@ tl: 1940: Stark publishes “A Winter in Arabia”
 # cena
 Hureidha, southern Arabia, December 1937. In a tall mud house three Englishwomen are eating a supper of tinned food. At one end of the table the archaeologist and the geologist are discussing worked flints. At the other, Freya Stark looks out of the window. On the next terrace a woman is singing to her child.
 
-It is the month of Ramadan. By day the men are fasting and do not want to dig. Gertrude Caton-Thompson counts the lost weeks. The arrangements had been left to Stark, who spoke Arabic, and she had not thought of it.
+Ramadan is only just over. All month the men fasted by day and did not want to dig. Gertrude Caton-Thompson counts the lost weeks. The arrangements had been left to Stark, who spoke Arabic, and she had not thought of it.
 
 There is a knock at the door. It is local people, with children, curiosity and some request. To one woman it is an interruption. To the other it is the reason for the journey.
 # a
-Caton-Thompson was among the best excavators of her day. Against a good many people she had shown that Great Zimbabwe was African work, and she had done it with a trowel and a notebook. A sponsor had paid for this season, and there would be only one. Method called for routine: open, measure, draw, store. Long talks and visits to headmen cost days. She gave the workmen orders and expected them to be carried out. Science, as she saw it, could not depend on the mood of the neighbours. When the house turns into a party, the notebook stays blank.
+Caton-Thompson was among the best excavators of her day. Against a good many people she had shown that Great Zimbabwe was African work, and she had done it with a trowel and a notebook. A sponsor, Lord Wakefield, had paid for this season, and there would be only one. Method called for routine: open, measure, draw, store. Long talks and visits to headmen cost days. She gave the workmen orders and expected them to be carried out. Science, as she saw it, could not depend on the mood of the neighbours. When the house turns into a party, the notebook stays blank.
 # b
 Stark had learned Arabic as an adult and travelled on little money, sitting on the floors of houses. She thought that haste closed doors. She complained that her companions treated the people as labour, and wrote that she hated archaeology when it took over a person’s whole soul. She nursed the sick, listened to poems, copied family manuscripts. She was also late, often ill and fond of being the centre of the room. In science she admitted to being only an amateur.
 # dec
@@ -95,7 +95,7 @@ Under a heap of rubble the team found a temple of the moon god, with inscription
 
 In the report, published in Nature, there is a fair sentence. It says that Stark’s knowledge of the country and the language made the work of the other two possible, in a land suspicious of Europeans. Without the talk there would have been no trench. Without the trench, the talk would not have found the temple.
 # sob
-Stark published her diary in 1940, with her companions called only “the Archaeologist” and “Alinur”. It was not kind. The other woman never forgave her.
+Stark published her diary in 1940, with her companions called only “the Archaeologist” and “Alinur”. It was not kind.
 
 The report has aged as good science ages: it has been corrected and is still cited. The book kept what no excavation keeps, the voices of a valley before war and roads. Anyone who studies the Hadhramaut needs both on the shelf. Archaeology now tries to bring the two together, and working with the people who live in a place has stopped being a favour and become a method.
 
@@ -125,11 +125,11 @@ tl: 1940: Stark publica “A Winter in Arabia”
 # cena
 Hureidha, sur de Arabia, diciembre de 1937. En una casa alta de barro, tres inglesas cenan comida de lata. En un extremo de la mesa, la arqueóloga y la geóloga hablan de piedras talladas. En el otro, Freya Stark mira por la ventana. En la terraza vecina, una mujer canta a su hijo.
 
-Es el mes de Ramadán. De día, los hombres ayunan y no quieren cavar. Gertrude Caton-Thompson cuenta las semanas perdidas. De la organización se ocupaba Stark, que hablaba árabe, y no había pensado en eso.
+El Ramadán acaba de terminar. Durante el mes, los hombres ayunaban de día y no querían cavar. Gertrude Caton-Thompson cuenta las semanas perdidas. De la organización se ocupaba Stark, que hablaba árabe, y no había pensado en eso.
 
 Llaman a la puerta. Es gente del lugar, con niños, curiosidad y algún pedido. Para una es una interrupción. Para la otra es el motivo del viaje.
 # a
-Caton-Thompson era de las mejores excavadoras de su tiempo. Había mostrado, contra mucha gente, que el Gran Zimbabue era obra africana, y lo había hecho con paleta y cuaderno. Un patrocinador había pagado aquella temporada, y solo habría una. El método pedía rutina: abrir, medir, dibujar, guardar. Las charlas largas y las visitas a los jefes costaban días. Daba órdenes a los trabajadores y esperaba que se cumplieran. La ciencia, para ella, no podía depender del humor del vecindario. Cuando la casa se vuelve fiesta, la libreta queda en blanco.
+Caton-Thompson era de las mejores excavadoras de su tiempo. Había mostrado, contra mucha gente, que el Gran Zimbabue era obra africana, y lo había hecho con paleta y cuaderno. Un patrocinador, Lord Wakefield, había pagado aquella temporada, y solo habría una. El método pedía rutina: abrir, medir, dibujar, guardar. Las charlas largas y las visitas a los jefes costaban días. Daba órdenes a los trabajadores y esperaba que se cumplieran. La ciencia, para ella, no podía depender del humor del vecindario. Cuando la casa se vuelve fiesta, la libreta queda en blanco.
 # b
 Stark había aprendido árabe de adulta y viajaba con poco dinero, sentada en el suelo de las casas. Creía que la prisa cerraba puertas. Se quejaba de que sus compañeras trataban a la gente como mano de obra, y escribió que detestaba la arqueología cuando se apoderaba del alma entera de alguien. Atendía enfermos, escuchaba poemas, copiaba manuscritos de familia. También llegaba tarde, enfermaba y le gustaba ser el centro de la sala. En ciencia, ella misma admitía ser solo una aficionada.
 # dec
@@ -139,7 +139,7 @@ Bajo un montón de escombros, el equipo halló un templo del dios de la Luna, co
 
 En el informe, publicado en Nature, hay una frase justa. Dice que fue el conocimiento que Stark tenía del país y de la lengua lo que hizo posible el trabajo de las otras dos, en una tierra que desconfiaba de los europeos. Sin la conversación no habría habido zanja. Sin la zanja, la conversación no habría descubierto el templo.
 # sob
-Stark publicó su diario en 1940, con sus compañeras llamadas solo “la Arqueóloga” y “Alinur”. No fue amable. La otra nunca se lo perdonó.
+Stark publicó su diario en 1940, con sus compañeras llamadas solo “la Arqueóloga” y “Alinur”. No fue amable.
 
 El informe envejeció como envejece la buena ciencia: se corrigió y se sigue citando. El libro guardó lo que ninguna excavación guarda, las voces de un valle antes de la guerra y las carreteras. Quien estudia Hadramaut necesita los dos en el estante. Hoy la arqueología intenta juntar las dos cosas, y trabajar con quien vive en el lugar dejó de ser un favor y se volvió método.
 
@@ -169,11 +169,11 @@ tl: 1940 : Stark publie « A Winter in Arabia »
 # cena
 Hureidha, sud de l’Arabie, décembre 1937. Dans une haute maison de terre, trois Anglaises dînent de conserves. À un bout de la table, l’archéologue et la géologue parlent de pierres taillées. À l’autre, Freya Stark regarde par la fenêtre. Sur la terrasse voisine, une femme chante pour son enfant.
 
-C’est le mois de ramadan. Le jour, les hommes jeûnent et ne veulent pas creuser. Gertrude Caton-Thompson compte les semaines perdues. L’organisation revenait à Stark, qui parlait arabe, et elle n’y avait pas pensé.
+Le ramadan vient de finir. Tout le mois, les hommes jeûnaient le jour et ne voulaient pas creuser. Gertrude Caton-Thompson compte les semaines perdues. L’organisation revenait à Stark, qui parlait arabe, et elle n’y avait pas pensé.
 
 On frappe à la porte. Ce sont des gens du lieu, avec des enfants, de la curiosité et une demande. Pour l’une, c’est une interruption. Pour l’autre, c’est la raison du voyage.
 # a
-Caton-Thompson comptait parmi les meilleures fouilleuses de son temps. Contre bien des gens, elle avait montré que le Grand Zimbabwe était une œuvre africaine, et elle l’avait fait à la truelle et au carnet. Un mécène avait payé cette saison, et il n’y en aurait qu’une. La méthode voulait de la routine : ouvrir, mesurer, dessiner, ranger. Les longues causeries et les visites aux chefs coûtaient des jours. Elle donnait des ordres aux ouvriers et attendait qu’on les suive. La science, pour elle, ne pouvait dépendre de l’humeur du voisinage. Quand la maison devient une fête, le carnet reste blanc.
+Caton-Thompson comptait parmi les meilleures fouilleuses de son temps. Contre bien des gens, elle avait montré que le Grand Zimbabwe était une œuvre africaine, et elle l’avait fait à la truelle et au carnet. Un mécène, Lord Wakefield, avait payé cette saison, et il n’y en aurait qu’une. La méthode voulait de la routine : ouvrir, mesurer, dessiner, ranger. Les longues causeries et les visites aux chefs coûtaient des jours. Elle donnait des ordres aux ouvriers et attendait qu’on les suive. La science, pour elle, ne pouvait dépendre de l’humeur du voisinage. Quand la maison devient une fête, le carnet reste blanc.
 # b
 Stark avait appris l’arabe à l’âge adulte et voyageait avec peu d’argent, assise à même le sol des maisons. Elle pensait que la hâte ferme les portes. Elle reprochait à ses compagnes de traiter les gens en main-d’œuvre, et écrivit qu’elle détestait l’archéologie quand celle-ci prenait l’âme entière de quelqu’un. Elle soignait des malades, écoutait des poèmes, copiait des manuscrits de famille. Elle était aussi en retard, souvent malade et aimait être au centre. En science, elle avouait n’être qu’une amatrice.
 # dec
@@ -183,7 +183,7 @@ Sous un tas de décombres, l’équipe trouva un temple du dieu Lune, avec des i
 
 Dans le rapport, publié par Nature, il y a une phrase juste. Elle dit que c’est la connaissance que Stark avait du pays et de la langue qui rendit possible le travail des deux autres, sur une terre méfiante envers les Européens. Sans la causerie, pas de tranchée. Sans la tranchée, la causerie n’aurait pas découvert le temple.
 # sob
-Stark publia son journal en 1940, où ses compagnes ne sont que « l’Archéologue » et « Alinur ». Ce n’était pas aimable. L’autre ne lui pardonna jamais.
+Stark publia son journal en 1940, où ses compagnes ne sont que « l’Archéologue » et « Alinur ». Ce n’était pas aimable.
 
 Le rapport a vieilli comme vieillit la bonne science : on l’a corrigé et on le cite encore. Le livre a gardé ce qu’aucune fouille ne garde, les voix d’une vallée avant la guerre et les routes. Qui étudie le Hadramaout a besoin des deux sur son étagère. L’archéologie d’aujourd’hui essaie de réunir les deux, et travailler avec ceux qui vivent sur place n’est plus une faveur, c’est une méthode.
 

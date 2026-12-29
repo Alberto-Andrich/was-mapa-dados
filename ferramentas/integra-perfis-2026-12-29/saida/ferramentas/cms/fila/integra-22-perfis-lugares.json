@@ -1,0 +1,45 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b3328a89846ba436f5fcea6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "lugares-por-onde-passou": [
+     "6b08543d5ce36d2bad1fefbb",
+     "6b08544d559899bd7b6f90f3"
+    ]
+   }
+  },
+  {
+   "id": "6b3328a89846ba436f5fcea6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "lugares-por-onde-passou": [
+     "6b08543d5ce36d2bad1fefbb",
+     "6b08544d559899bd7b6f90f3"
+    ]
+   }
+  },
+  {
+   "id": "6b3328a89846ba436f5fcea6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "lugares-por-onde-passou": [
+     "6b08543d5ce36d2bad1fefbb",
+     "6b08544d559899bd7b6f90f3"
+    ]
+   }
+  },
+  {
+   "id": "6b3328a89846ba436f5fcea6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "lugares-por-onde-passou": [
+     "6b08543d5ce36d2bad1fefbb",
+     "6b08544d559899bd7b6f90f3"
+    ]
+   }
+  }
+ ]
+}

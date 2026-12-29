@@ -1,7 +1,7 @@
 ---
 slug: waugh-hodgson-naming-everest
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Waugh contra Hodgson: ¿por qué el Everest se llama Everest?"
 pergunta: "¿Quién le pone nombre a una montaña?"
@@ -32,7 +32,7 @@ imagens:
   - arquivo: "Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg"
     uso: "cuerpo: Radhanath Sikdar, el matemático bengalí que hizo los cálculos"
     autor: "autor desconhecido"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "490 x 763"
     conferida: "ver el archivo portugués"
 imagem-que-falta: "ver el archivo portugués"
@@ -51,7 +51,7 @@ Sikdar comprueba y lleva el resultado a su jefe, Andrew Waugh. No hay otra tan a
 ### Andrew Waugh
 **Buscamos un nombre local y no hallamos uno que todos usen; así que honro a quien empezó el trabajo.**
 
-El servicio tenía una buena regla: usar el nombre del lugar. Waugh decía haberlo intentado. Sin poder entrar en Nepal ni en el Tíbet, oía varios nombres desde lejos y no sabía cuál valía. Decidió honrar a George Everest, su antecesor, que había pasado años midiendo la India. Al propio Everest no le gustó. Dijo que los indios no podrían pronunciarlo ni escribirlo. Waugh insistió: mejor un nombre seguro de un hombre seguro que un nombre local dudoso.
+El servicio tenía una buena regla: usar el nombre del lugar. Waugh decía haberlo intentado. Sin poder entrar en Nepal ni en el Tíbet, oía varios nombres desde lejos y no sabía cuál valía. Decidió honrar a George Everest, su antecesor, que había pasado años midiendo la India. Al propio Everest no le gustó. Dijo que los indios no podrían pronunciarlo ni escribirlo. Waugh insistió: nadie discutía que el nombre local era mejor. La cuestión era si había pruebas de que aquel fuera de verdad el nombre.
 
 ### Brian Houghton Hodgson
 **Quien vive al pie de la montaña ya le puso nombre, y ese es el que debe ir en el mapa.**

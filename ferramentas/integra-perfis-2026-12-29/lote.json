@@ -1,0 +1,26 @@
+{
+ "data": "2026-12-29",
+ "lotes": {
+  "P": ["morize", "price", "walcott", "brown", "janssen", "clack", "sullivan", "lambton", "angrita", "yeda"],
+  "L": ["kimeu", "maryleakey"],
+  "H": ["parkinson", "balugani", "zain", "govindoo", "keiga", "sakeouse", "freire", "gould", "breton", "hopkins"]
+ },
+ "lugares": {
+  "walcott": ["grand-canyon-national-park", "banff-national-park"],
+  "janssen": ["mont-blanc-chamonix"],
+  "clack": ["northeast-greenland-national-park"],
+  "angrita": ["mount-everest", "dhaulagiri", "cho-oyu", "kangchenjunga", "kathmandu-valley"],
+  "yeda": ["salvador", "nigeria"],
+  "kimeu": ["ol-doinyo-lengai"],
+  "maryleakey": ["ngorongoro-crater", "vezere-valley-lascaux"],
+  "parkinson": ["tahiti"],
+  "keiga": ["mount-fuji", "kyoto-nara"],
+  "sakeouse": ["northwest-passage"],
+  "freire": ["anavilhanas"],
+  "breton": ["chichen-itza-and-yucatan-cenotes", "teotihuacan"]
+ },
+ "duvida": {
+  "morize": {"chapada-dos-veadeiros-national-park": "o perfil só diz que a Chapada era o lado norte do quadrilátero; não diz que a turma dele foi lá"},
+  "yeda": {"ouro-preto-estrada-real": "o perfil diz que ela estudou as listas escritas em Vila Rica; não diz que foi a Ouro Preto. O campo do perfil dela já traz este guia"}
+ }
+}

@@ -1,7 +1,7 @@
 ---
 slug: thevet-lery-tupinamba
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Thevet x Léry: quem contou direito o Rio de 1555?"
 pergunta: "Em qual viajante dá para confiar?"
@@ -18,29 +18,29 @@ anos: "1555 a 1578"
 o-que-decidiu: "A comparação dos dois livros: Léry observou melhor e corrigiu erros, mas também copiou, e hoje os dois são lidos juntos"
 linha-do-tempo:
   - "1555: em novembro, Thevet chega à colônia francesa na Guanabara"
-  - "1557: Léry desembarca; Thevet publica ”As singularidades da França Antártica”"
+  - "1557: Léry desembarca; Thevet publica “As singularidades da França Antártica”"
   - "1560: os portugueses tomam o forte francês"
-  - "1575: Thevet publica a ”Cosmografia universal” e culpa os calvinistas pelo fracasso"
-  - "1578: Léry responde com ”Viagem à terra do Brasil”"
+  - "1575: Thevet publica a “Cosmografia universal” e culpa os calvinistas pelo fracasso"
+  - "1578: Léry responde com “Viagem à terra do Brasil”"
 imagens:
   - arquivo: "André Thevet.jpg"
     uso: "lado A: retrato antigo de André Thevet"
     autor: "autor não indicado, gravura antiga"
-    licenca: "Domínio público pela idade"
-    tamanho: "309 x 357 na versão antiga; atual a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "900 x 1144"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png"
     uso: "abertura: mapa antigo da França Antártica, na baía de Guanabara, feito a partir dos relatos de Villegagnon e Léry"
     autor: "autor não indicado, século 17"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "3904 x 2871"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Nana Thevet 1557 89v.png"
     uso: "corpo: o abacaxi no livro de Thevet"
     autor: "André Thevet, 1557"
     licenca: "Domínio público"
     tamanho: "3433 x 5075"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não achei retrato confirmado de Léry. As gravuras com pessoas nuas ou com cenas de antropofagia não devem ser usadas."
 ---
 
@@ -50,7 +50,7 @@ Baía de Guanabara, 1557. Um sapateiro francês de vinte e poucos anos está num
 
 Jean de Léry pergunta o nome das coisas. Aprende a dizer mandioca, papagaio, rede. Repara em como as mães cuidam dos filhos, em como as pessoas choram para receber um amigo. Anota o que pode com tinta de pau-brasil.
 
-Em Paris, enquanto isso, já está à venda um livro sobre aquela terra. O autor, André Thevet, tinha ficado ali umas dez semanas, boa parte delas de cama.
+Em Paris, nesse mesmo fim de ano, está saindo um livro sobre aquela terra. O autor, André Thevet, tinha ficado ali umas dez semanas, boa parte delas de cama.
 
 ## Os dois lados
 

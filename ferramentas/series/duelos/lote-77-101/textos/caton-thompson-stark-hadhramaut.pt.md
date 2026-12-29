@@ -1,7 +1,7 @@
 ---
 slug: caton-thompson-stark-hadhramaut
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Caton-Thompson x Freya Stark: escavar ou conversar?"
 pergunta: "Como se conhece um povo do deserto?"
@@ -21,20 +21,20 @@ linha-do-tempo:
   - "1937: em novembro, as duas voam de Áden para o interior com a geóloga Elinor Gardner"
   - "1938: a equipe escava em Hureidha um templo do deus da Lua"
   - "1938: em julho, sai na Nature o primeiro relatório"
-  - "1940: Stark publica ”A Winter in Arabia”"
+  - "1940: Stark publica “A Winter in Arabia”"
 imagens:
   - arquivo: "Dame Freya Madeline Stark (1923).jpg"
     uso: "lado B: Freya Stark pintada por Herbert Olivier em 1923"
     autor: "Herbert Arnould Olivier, 1923"
-    licenca: "licença a conferir (o pintor morreu em 1952)"
-    tamanho: "a conferir"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    licenca: "Domínio público"
+    tamanho: "1375 x 1536"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Shibam Wadi Hadhramaut Yemen.jpg"
     uso: "abertura: Shibam, a cidade de torres de barro do Hadramaute, no Iêmen, perto de onde a expedição trabalhou"
     autor: "Jialiang Gao, www.peace-on-earth.org"
     licenca: "CC BY-SA 3.0"
     tamanho: "2000 x 1320"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Falta retrato livre de Caton-Thompson. Sem retratos dos dois lados, usar só a abertura."
 ---
 
@@ -42,7 +42,7 @@ imagem-que-falta: "Falta retrato livre de Caton-Thompson. Sem retratos dos dois 
 
 Hureidha, sul da Arábia, dezembro de 1937. Numa casa alta de barro, três inglesas jantam comida de lata. Numa ponta da mesa, a arqueóloga e a geóloga conversam sobre pedras lascadas. Na outra, Freya Stark olha pela janela. No terraço vizinho, uma mulher canta para o filho.
 
-É o mês do Ramadã. De dia, os homens jejuam e não querem cavar. Gertrude Caton-Thompson conta as semanas perdidas. Quem cuidava da organização era Stark, que falava árabe, e ela não tinha pensado nisso.
+O Ramadã acaba de passar. Durante o mês, os homens jejuavam de dia e não queriam cavar. Gertrude Caton-Thompson conta as semanas perdidas. Quem cuidava da organização era Stark, que falava árabe, e ela não tinha pensado nisso.
 
 Batem à porta. É gente do lugar, com crianças, curiosidade e algum pedido. Para uma, é uma interrupção. Para a outra, é o motivo da viagem.
 
@@ -51,7 +51,7 @@ Batem à porta. É gente do lugar, com crianças, curiosidade e algum pedido. Pa
 ### Gertrude Caton-Thompson
 **O tempo no campo é curto e caro; o que conta é o que se mede, camada por camada.**
 
-Caton-Thompson era das melhores escavadoras do seu tempo. Tinha mostrado, contra muita gente, que o Grande Zimbábue era obra africana, e fizera isso com colher de pedreiro e caderno. Um patrocinador pagara aquela temporada, e haveria só uma. O método pedia rotina: abrir, medir, desenhar, guardar. Conversa comprida e visita a chefe custavam dias. Dava ordens aos trabalhadores e esperava que as cumprissem. A ciência, para ela, não podia depender do humor da vizinhança. Quando a casa vira festa, a caderneta fica em branco.
+Caton-Thompson era das melhores escavadoras do seu tempo. Tinha mostrado, contra muita gente, que o Grande Zimbábue era obra africana, e fizera isso com colher de pedreiro e caderno. Um patrocinador, Lord Wakefield, pagara aquela temporada, e haveria só uma. O método pedia rotina: abrir, medir, desenhar, guardar. Conversa comprida e visita a chefe custavam dias. Dava ordens aos trabalhadores e esperava que as cumprissem. A ciência, para ela, não podia depender do humor da vizinhança. Quando a casa vira festa, a caderneta fica em branco.
 
 ### Freya Stark
 **Um lugar se conhece pelas pessoas, e com elas não se tem pressa.**
@@ -68,7 +68,7 @@ No relatório, publicado na Nature, há uma frase justa. Diz que foi o conhecime
 
 ## O que sobrou da briga
 
-Stark publicou o seu diário em 1940, com as companheiras chamadas apenas de "a Arqueóloga" e "Alinur". Não foi gentil. A outra nunca perdoou.
+Stark publicou o seu diário em 1940, com as companheiras chamadas apenas de "a Arqueóloga" e "Alinur". Não foi gentil.
 
 O relatório envelheceu como envelhece a boa ciência: foi corrigido e continua a ser citado. O livro guardou o que nenhuma escavação guarda, as vozes de um vale antes da guerra e das estradas. Quem estuda o Hadramaute precisa dos dois na estante. Hoje a arqueologia tenta juntar as duas coisas, e trabalhar com quem mora no lugar deixou de ser favor e virou método.
 

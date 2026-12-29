@@ -1,8 +1,8 @@
 fim: valores
 class: altos|e4|eu
-img: Paul Preuss.jpg | autor desconhecido, antes de 1913 | Domínio público | a conferir | l
+img: Paul Preuss.jpg | autor desconhecido, antes de 1913 | Domínio público | 479 x 599 | l
 uso: corpo: Paul Preuss, antes de 1913 | body: Paul Preuss, before 1913 | cuerpo: Paul Preuss, antes de 1913 | corps : Paul Preuss, avant 1913
-img: Dolomiti banner Brenta.jpg | autor indicado na página do Commons | CC0 1.0 | a conferir | l
+img: Dolomiti banner Brenta.jpg | File:Brenta 1.jpg: it:User:Mara Ghiro  derivative work: Lkcl it | CC0 | 7700 x 1100 | l
 uso: abertura: as Dolomitas de Brenta, onde fica o Campanile Basso | opening: the Brenta Dolomites, home of the Campanile Basso | apertura: los Dolomitas de Brenta, donde está el Campanile Basso | ouverture : les Dolomites de Brenta, où se dresse le Campanile Basso
 falta: O retrato de Piaz no Commons tem só 79 x 111 pontos. Pela regra, sem retrato dos dois lados.
 src: https://en.wikipedia.org/wiki/Paul_Preuss_(climber) | O ensaio de 1911, os seis princípios e a morte de Preuss | The 1911 essay, the six principles and Preuss’s death | El ensayo de 1911, los seis principios y la muerte de Preuss | L’essai de 1911, les six principes et la mort de Preuss | Wikipedia
@@ -34,7 +34,7 @@ tl: 1911: em setembro sai o ensaio de Preuss contra os meios artificiais; Piaz e
 tl: 1913: em 3 de outubro, Preuss cai e morre no Mandlkogel, escalando sozinho
 tl: 1948: Piaz morre num acidente de bicicleta
 # cena
-Verão de 1911, Dolomitas de Brenta. O Campanile Basso é uma torre de pedra solta no meio do vale, quase 2.900 metros de altitude e paredes a prumo. Paul Preuss tem 24 anos e vai completar 25 em agosto. Olha para a face leste, que ninguém subiu, e começa. Não leva corda presa a nada. Não leva martelo.
+Verão de 1911, Dolomitas de Brenta. O Campanile Basso é uma torre de rocha isolada, com quase 2.900 metros de altitude e paredes a prumo. Paul Preuss tem 24 anos e vai completar 25 em agosto. Olha para a face leste, que ninguém subiu, e começa. Não leva corda presa a nada. Não leva martelo.
 
 Dias antes, no Totenkirchl, ele fez em duas horas e meia, sozinho, uma parede que tinha tomado sete horas da primeira equipe.
 

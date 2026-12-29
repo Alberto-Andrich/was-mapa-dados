@@ -1,7 +1,7 @@
 ---
 slug: mori-whitney-english-in-japan
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Mori vs. Whitney: should Japan speak English?"
 pergunta: "Can a country change its language?"
@@ -17,7 +17,7 @@ lugar: "Washington and Tokyo"
 anos: "1872 to 1889"
 o-que-decidiu: "Japan’s own history: within a few decades Japanese gained new words, simpler writing and schools for all"
 linha-do-tempo:
-  - "1871: Mori arrives in Washington, aged 24"
+  - "1871: Mori arrives in Washington, aged 23"
   - "1872: on 21 May he writes to Whitney; the reply comes on 29 June"
   - "1873: the letters appear in the book “Education in Japan”"
   - "1873: Baba Tatsui publishes a grammar of Japanese, in English"
@@ -27,13 +27,13 @@ imagens:
   - arquivo: "Mori Arinori, 1871.jpg"
     uso: "side A: Mori Arinori in 1871"
     autor: "autor não identificado, Museum of Fine Arts, Boston, 1871"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "843 x 1124"
     conferida: "see the Portuguese file"
   - arquivo: "William Dwight Whitney.jpg"
     uso: "side B: William Dwight Whitney, in a portrait published in 1897"
     autor: "de um livro publicado em 1897"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "933 x 1351"
     conferida: "see the Portuguese file"
 ---
@@ -44,7 +44,7 @@ Washington, May 1872. A man of 24 in a Western suit sits down to write, in Engli
 
 The letter is addressed to America’s leading linguist, William Dwight Whitney. Mori asks: what if Japan were to adopt English?
 
-Not English as it is, full of traps. A tidied English, in which the past of “think” would be “thinked” and words would be written as they are spoken. If you are going to change a whole country, Mori reasons, why not mend the language on the way?
+Not English as it is, full of traps. A tidied English, in which the past of “speak” would be “speaked” and words would be written as they are spoken. If you are going to change a whole country, Mori reasons, why not mend the language on the way?
 
 ## The two sides
 

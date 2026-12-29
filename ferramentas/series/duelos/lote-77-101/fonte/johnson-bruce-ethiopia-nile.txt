@@ -1,10 +1,10 @@
 fim: prova
 class: povos|e2|af eu
-img: Samuel Johnson by Joshua Reynolds.jpg | Joshua Reynolds | Domínio público pela idade | a conferir | d
+img: Samuel Johnson by Joshua Reynolds.jpg | Joshua Reynolds | Domínio público | 1252 x 1536 | l
 uso: lado A: Samuel Johnson pintado por Joshua Reynolds | side A: Samuel Johnson painted by Joshua Reynolds | lado A: Samuel Johnson pintado por Joshua Reynolds | côté A : Samuel Johnson peint par Joshua Reynolds
-img: Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg | Pompeo Batoni, 1762 | Domínio público pela idade | 600 x 727 | d
+img: Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg | Pompeo Batoni, 1762 | Domínio público | 600 x 727 | l
 uso: lado B: James Bruce pintado por Pompeo Batoni em 1762 | side B: James Bruce painted by Pompeo Batoni in 1762 | lado B: James Bruce pintado por Pompeo Batoni en 1762 | côté B : James Bruce peint par Pompeo Batoni en 1762
-falta: Falta uma foto livre do castelo de Fasil, em Gondar, para a abertura.
+falta: Não achei foto livre do castelo de Fasil, em Gondar. A abertura usa as montanhas Simien, ao norte de Gondar.
 src: https://plants.jstor.org/stable/10.5555/al.ap.person.bm000001104 | A volta de Bruce e o descrédito em Londres | Bruce’s return and the disbelief in London | El regreso de Bruce y el descrédito en Londres | Le retour de Bruce et le discrédit à Londres | JSTOR Global Plants
 src: https://archive.spectator.co.uk/article/12th-february-2000/33/books | A frase de Johnson, contada por Boswell | Johnson’s remark, as told by Boswell | La frase de Johnson, contada por Boswell | Le mot de Johnson, rapporté par Boswell | The Spectator
 src: https://www.wikipedia.org/wiki/Travels_to_Discover_the_Source_of_the_Nile | O livro de 1790 e o que Henry Salt confirmou e corrigiu | The 1790 book, and what Henry Salt confirmed and corrected | El libro de 1790 y lo que Henry Salt confirmó y corrigió | Le livre de 1790, et ce que Henry Salt confirma ou corrigea | Wikipedia
@@ -45,7 +45,7 @@ Johnson tinha motivo para se achar entendido no assunto. Aos 25 anos, traduzira 
 # b
 Bruce tinha trazido manuscritos, desenhos, sementes e medidas de latitude. Falava as línguas do país. Ofendido com as risadas, recolheu-se à sua casa na Escócia e só publicou o livro dezesseis anos depois, quando Johnson já tinha morrido. Nele, repetiu tudo, inclusive a vaca. Para Bruce, os londrinos mediam o mundo pela própria sala de jantar. O que não cabia nela era mentira. E ele, que tinha passado febre, guerra e deserto, não ia pedir licença para ser acreditado.
 # dec
-A prova veio aos poucos, por quem pegou a mesma estrada. O inglês Henry Salt esteve na Etiópia em 1805 e de novo em 1810 e procurou gente que tinha conhecido Bruce. Muita coisa bateu: as pessoas, as datas, os lugares, os costumes da corte. A carne crua, que ainda hoje se come em festa na Etiópia, também. O próprio Salt descreveu o corte de um pedaço de animal vivo durante uma marcha.
+A prova veio aos poucos, por quem pegou a mesma estrada. O inglês Henry Salt esteve na Etiópia em 1805 e de novo em 1810 e procurou gente que tinha conhecido Bruce. Muita coisa bateu: as pessoas, as datas, os lugares, os costumes da corte. A carne crua, que ainda hoje se come em festa na Etiópia, também. Nathaniel Pearce, um inglês que ficou vivendo lá, contou a Salt ter visto o corte de um pedaço de animal vivo durante uma marcha. Outras pessoas ouvidas disseram nunca ter visto isso.
 
 Bruce, então, tinha estado lá e dizia a verdade no principal. Quem errou foi Johnson e, com ele, os salões.
 
@@ -90,7 +90,7 @@ Johnson had reason to think he knew the subject. At 25 he had translated the boo
 # b
 Bruce had brought back manuscripts, drawings, seeds and measurements of latitude. He spoke the languages of the country. Offended by the laughter, he withdrew to his house in Scotland and did not publish his book until sixteen years later, when Johnson was already dead. In it he repeated everything, the cow included. To Bruce, Londoners measured the world by their own dining rooms. Whatever did not fit was a lie. And he, who had been through fever, war and desert, was not going to beg to be believed.
 # dec
-The proof came slowly, from those who took the same road. The Englishman Henry Salt was in Ethiopia in 1805 and again in 1810, and sought out people who had known Bruce. Much of it matched: the people, the dates, the places, the customs of the court. So did the raw meat, which is still eaten at feasts in Ethiopia. Salt himself described a piece being cut from a live animal during a march.
+The proof came slowly, from those who took the same road. The Englishman Henry Salt was in Ethiopia in 1805 and again in 1810, and sought out people who had known Bruce. Much of it matched: the people, the dates, the places, the customs of the court. So did the raw meat, which is still eaten at feasts in Ethiopia. Nathaniel Pearce, an Englishman who had stayed to live there, told Salt he had seen a piece cut from a live animal during a march. Others who were asked said they had never seen such a thing.
 
 Bruce, then, had been there and told the truth on the main points. It was Johnson who was wrong, and the drawing rooms with him.
 
@@ -135,7 +135,7 @@ Johnson tenía motivos para creerse entendido. A los 25 años había traducido e
 # b
 Bruce había traído manuscritos, dibujos, semillas y medidas de latitud. Hablaba las lenguas del país. Ofendido por las risas, se retiró a su casa de Escocia y no publicó el libro hasta dieciséis años después, cuando Johnson ya había muerto. En él lo repitió todo, incluida la vaca. Para Bruce, los londinenses medían el mundo por su propio comedor. Lo que no cabía allí era mentira. Y él, que había pasado fiebre, guerra y desierto, no iba a pedir permiso para que lo creyeran.
 # dec
-La prueba llegó poco a poco, de quienes tomaron el mismo camino. El inglés Henry Salt estuvo en Etiopía en 1805 y de nuevo en 1810, y buscó a gente que había conocido a Bruce. Mucho coincidió: las personas, las fechas, los lugares, las costumbres de la corte. También la carne cruda, que todavía hoy se come en las fiestas de Etiopía. El propio Salt describió cómo cortaban un trozo de un animal vivo durante una marcha.
+La prueba llegó poco a poco, de quienes tomaron el mismo camino. El inglés Henry Salt estuvo en Etiopía en 1805 y de nuevo en 1810, y buscó a gente que había conocido a Bruce. Mucho coincidió: las personas, las fechas, los lugares, las costumbres de la corte. También la carne cruda, que todavía hoy se come en las fiestas de Etiopía. Nathaniel Pearce, un inglés que se quedó a vivir allí, contó a Salt que había visto cortar un trozo de un animal vivo durante una marcha. Otros consultados dijeron no haber visto nunca algo así.
 
 Bruce, por tanto, había estado allí y decía la verdad en lo principal. Quien se equivocó fue Johnson y, con él, los salones.
 
@@ -180,7 +180,7 @@ Johnson avait des raisons de se croire compétent. À 25 ans, il avait traduit l
 # b
 Bruce avait rapporté des manuscrits, des dessins, des graines et des mesures de latitude. Il parlait les langues du pays. Blessé par les rires, il se retira dans sa maison d’Écosse et ne publia son livre que seize ans plus tard, Johnson déjà mort. Il y répéta tout, la vache comprise. Pour Bruce, les Londoniens mesuraient le monde à leur salle à manger. Ce qui n’y entrait pas était mensonge. Et lui, qui avait connu la fièvre, la guerre et le désert, n’allait pas mendier qu’on le croie.
 # dec
-La preuve vint peu à peu, de ceux qui prirent la même route. L’Anglais Henry Salt fut en Éthiopie en 1805, puis en 1810, et chercha des gens qui avaient connu Bruce. Beaucoup de choses concordaient : les personnes, les dates, les lieux, les usages de la cour. La viande crue aussi, que l’on mange encore aux fêtes en Éthiopie. Salt lui-même décrivit un morceau taillé dans une bête vivante pendant une marche.
+La preuve vint peu à peu, de ceux qui prirent la même route. L’Anglais Henry Salt fut en Éthiopie en 1805, puis en 1810, et chercha des gens qui avaient connu Bruce. Beaucoup de choses concordaient : les personnes, les dates, les lieux, les usages de la cour. La viande crue aussi, que l’on mange encore aux fêtes en Éthiopie. Nathaniel Pearce, un Anglais resté vivre là-bas, raconta à Salt avoir vu tailler un morceau dans une bête vivante pendant une marche. D’autres personnes interrogées dirent n’avoir jamais vu cela.
 
 Bruce y était donc allé et disait vrai sur l’essentiel. C’est Johnson qui s’est trompé, et les salons avec lui.
 

@@ -1,7 +1,7 @@
 ---
 slug: grzimek-fosbrooke-serengeti-maasai
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Grzimek x Fosbrooke: parque precisa ser vazio?"
 pergunta: "Dá para proteger bicho com gente morando junto?"
@@ -21,21 +21,21 @@ linha-do-tempo:
   - "1958: em abril, doze anciãos maasai assinam a saída do parque"
   - "1959: Ngorongoro é separado do parque; Michael Grzimek morre num acidente de avião"
   - "1961: Fosbrooke assume Ngorongoro; o futuro presidente Nyerere assina o Manifesto de Arusha"
-  - "1963: a agricultura é proibida em quase toda a área de Ngorongoro"
+  - "1975: uma lei nova proíbe a lavoura na área de Ngorongoro"
   - "1979: a Unesco inscreve Ngorongoro como patrimônio mundial"
 imagens:
   - arquivo: "Wildebeest Migration in Serengeti National Park, Tanzania.jpg"
     uso: "abertura: a migração dos gnus no Serengeti"
     autor: "Daniel Rosengren"
     licenca: "CC BY 4.0"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    tamanho: "1776 x 1080"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Grab von Michael und Bernhard Grzimek.jpg"
     uso: "corpo: o túmulo de Michael e Bernhard Grzimek na borda da cratera de Ngorongoro"
-    autor: "autor na página do Commons"
+    autor: "Chrisi1964"
     licenca: "CC BY-SA 4.0"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    tamanho: "4940 x 3239"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Não achei nesta busca retrato livre de Grzimek nem de Fosbrooke. Seria bom ter uma foto livre de pastores maasai com gado, com autorização de imagem."
 ---
 
@@ -63,9 +63,9 @@ Fosbrooke conhecia os Maasai desde os anos 1930, como sociólogo do governo colo
 
 Nenhum dos dois ficou com a prova inteira.
 
-No parque sem moradores, os gnus passaram de umas 250 mil cabeças para mais de um milhão. Só que a causa principal não foi a saída das pessoas. Foi o fim de uma doença de boi, a peste bovina, combatida com vacina no próprio gado. Em Ngorongoro, com os pastores, a cratera continua entre os lugares de maior densidade de grandes animais do mundo. Isso favorece Fosbrooke.
+No parque sem moradores, os gnus passaram de umas 250 mil cabeças, em 1961, para mais de um milhão. Só que a causa principal não foi a saída das pessoas. Foi o fim de uma doença de boi, a peste bovina, combatida com vacina no próprio gado. Em Ngorongoro, com os pastores, a cratera continua entre os lugares de maior densidade de grandes animais do mundo. Isso favorece Fosbrooke.
 
-Mas a promessa feita aos Maasai se desfez aos poucos. O governo proibiu a lavoura, depois o gado dentro da cratera, e o conselho que decidia quase não tinha pastores. O próprio Fosbrooke assinou parte dessas regras. Hoje moram na área muito mais pessoas que em 1959, com menos gado por família, e muitas passam necessidade.
+Mas a promessa feita aos Maasai se desfez aos poucos. Em 1958, doze anciãos tinham assinado a saída do parque em nome de todos, e muitos contestam até hoje que pudessem fazer isso. O governo proibiu a lavoura, tirou o gado de dentro da cratera, e o conselho que decidia quase não tinha pastores. As primeiras restrições são do tempo do próprio Fosbrooke. Hoje moram na área muito mais pessoas que em 1959, com menos gado por família, e muitas passam necessidade.
 
 ## O que sobrou da briga
 
@@ -73,7 +73,7 @@ Grzimek acertou o tamanho da ameaça e errou o culpado. Quem mais matava animais
 
 Fosbrooke acertou que gente e fauna podem viver juntas. Faltou deixar os moradores mandarem.
 
-A Tanzânia protege hoje perto de um terço do seu território, e parte do dinheiro do turismo paga escolas e estradas. O governo diz que Ngorongoro tem gente demais e quer que famílias se mudem. Organizações maasai dizem que a mudança é forçada e foram aos tribunais. O que falta para decidir não é só biologia. É saber quanta gente e quanto gado a terra aguenta, medido junto com quem mora nela, e quem tem o direito de escolher.
+A Tanzânia protege hoje perto de um terço do seu território, e parte do dinheiro do turismo paga escolas e estradas. O governo diz que Ngorongoro tem gente e gado demais para a terra, e desde 2022 oferece casa e compensação a quem se muda para outra região. Diz que a saída é voluntária. Organizações maasai e grupos de direitos humanos dizem que não é, porque escolas, saúde e pasto foram sendo cortados. Em março de 2026, uma comissão do próprio governo contou que só 7% das famílias previstas tinham saído e apontou falhas; outra avisou que a fauna corre risco se nada mudar. Um grupo de defesa dos Maasai recusou os dois relatórios. O que falta para decidir não é só biologia. É saber quanta gente e quanto gado a terra aguenta, medido junto com quem mora nela, e quem tem o direito de escolher.
 
 ## O que se conta errado
 
@@ -95,6 +95,8 @@ A Tanzânia protege hoje perto de um terço do seu território, e parte do dinhe
 - O historiador Thomas Lekan sobre o Serengeti: [University of South Carolina](https://www.sc.edu/uofsc/posts/2016/02/02_lekan_serengeti_tourism.php)
 - O balanço escrito pelo próprio Fosbrooke: [Oryx](https://cambridge.org/core/services/aop-cambridge-core/content/view/570599C689FE8C4BC4BF44849C24068F/S0030605300004506a.pdf/success-story-at-ngorongoro.pdf)
 - O que os Maasai perderam e o que receberam: [Penn State University](https://courseware.e-education.psu.edu/courses/earth105new/content/lesson12/06.html)
+- O relatório de março de 2026 sobre a mudança das famílias: [The Chanzo](https://thechanzo.com/2026/03/13/only-7-of-ngorongoro-residents-have-relocated-commission-tells-president-samia-and-the-exercise-was-poorly-managed/)
+- As queixas dos moradores: [Human Rights Watch, 2024](https://www.hrw.org/report/2024/07/31/its-killing-culture/human-rights-impacts-relocating-tanzanias-maasai)
 
 ## Ligações internas
 

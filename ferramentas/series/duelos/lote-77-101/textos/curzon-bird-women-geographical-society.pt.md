@@ -1,7 +1,7 @@
 ---
 slug: curzon-bird-women-geographical-society
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Curzon x Isabella Bird: mulher pode ser geógrafa?"
 pergunta: "Quem merece o nome de explorador?"
@@ -27,21 +27,21 @@ imagens:
   - arquivo: "George Nathaniel Curzon 1st Marquess Curzon of Kedleston cabinet photograph.jpeg"
     uso: "lado A: George Curzon, em retrato do estúdio Elliott & Fry"
     autor: "Elliott & Fry"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "362 x 512"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Isabella Bird Bishop Manchurian.jpg"
     uso: "lado B: Isabella Bird com roupa da Manchúria, em 1899"
     autor: "publicada por G. P. Putnam's Sons, 1899"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "2680 x 4473"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Royal Geographical Society building in London.jpeg"
     uso: "abertura: a sede da Real Sociedade Geográfica, em Londres, comprada em 1913"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "User:Benparf  Ben Parfitt"
+    licenca: "CC BY-SA 3.0"
     tamanho: "1920 x 1280"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *A prova decidiu · Londres · 1892 a 1913*

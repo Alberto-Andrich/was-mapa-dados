@@ -1,7 +1,7 @@
 ---
 slug: johnson-bruce-ethiopia-nile
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Johnson x Bruce: o viajante da Etiópia mentiu?"
 pergunta: "Quando desconfiar de um viajante?"
@@ -27,16 +27,16 @@ imagens:
   - arquivo: "Samuel Johnson by Joshua Reynolds.jpg"
     uso: "lado A: Samuel Johnson pintado por Joshua Reynolds"
     autor: "Joshua Reynolds"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "1252 x 1536"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg"
     uso: "lado B: James Bruce pintado por Pompeo Batoni em 1762"
     autor: "Pompeo Batoni, 1762"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "600 x 727"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
-imagem-que-falta: "Falta uma foto livre do castelo de Fasil, em Gondar, para a abertura."
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
+imagem-que-falta: "Não achei foto livre do castelo de Fasil, em Gondar. A abertura usa as montanhas Simien, ao norte de Gondar."
 ---
 
 *A prova decidiu · Gondar e Londres · 1770 a 1810*
@@ -61,7 +61,7 @@ Bruce tinha trazido manuscritos, desenhos, sementes e medidas de latitude. Falav
 
 ## O que decidiu
 
-A prova veio aos poucos, por quem pegou a mesma estrada. O inglês Henry Salt esteve na Etiópia em 1805 e de novo em 1810 e procurou gente que tinha conhecido Bruce. Muita coisa bateu: as pessoas, as datas, os lugares, os costumes da corte. A carne crua, que ainda hoje se come em festa na Etiópia, também. O próprio Salt descreveu o corte de um pedaço de animal vivo durante uma marcha.
+A prova veio aos poucos, por quem pegou a mesma estrada. O inglês Henry Salt esteve na Etiópia em 1805 e de novo em 1810 e procurou gente que tinha conhecido Bruce. Muita coisa bateu: as pessoas, as datas, os lugares, os costumes da corte. A carne crua, que ainda hoje se come em festa na Etiópia, também. Nathaniel Pearce, um inglês que ficou vivendo lá, contou a Salt ter visto o corte de um pedaço de animal vivo durante uma marcha. Outras pessoas ouvidas disseram nunca ter visto isso.
 
 Bruce, então, tinha estado lá e dizia a verdade no principal. Quem errou foi Johnson e, com ele, os salões.
 

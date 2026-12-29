@@ -1,7 +1,7 @@
 ---
 slug: alencar-pinheiro-chagas-brazilian-portuguese
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Alencar x Pinheiro Chagas: brasileiro é uma língua?"
 pergunta: "O português do Brasil está errado?"
@@ -17,30 +17,30 @@ lugar: "Rio de Janeiro e Lisboa"
 anos: "1865 a 1874"
 o-que-decidiu: "O uso: o Brasil seguiu falando e escrevendo à sua maneira, mas continuou a se entender com Portugal"
 linha-do-tempo:
-  - "1865: sai ”Iracema”, de José de Alencar"
-  - "1867: Pinheiro Chagas critica a língua do livro nos ”Novos ensaios críticos”"
+  - "1865: sai “Iracema”, de José de Alencar"
+  - "1867: Pinheiro Chagas critica a língua do livro nos “Novos ensaios críticos”"
   - "1870: Alencar responde no pós-escrito da segunda edição"
-  - "1872: no prefácio de ”Sonhos d'ouro”, ele volta ao assunto"
-  - "1874: Alencar escreve ”Questão filológica”, que só sairia inteira em 1919"
+  - "1872: no prefácio de “Sonhos d'ouro”, ele volta ao assunto"
+  - "1874: Alencar escreve “Questão filológica”, que só sairia inteira em 1919"
 imagens:
   - arquivo: "Jose de Alencar.jpg"
     uso: "lado A: José de Alencar por volta de 1870"
     autor: "Alberto Henschel, cerca de 1870"
     licenca: "Domínio público"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    tamanho: "428 x 577"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Manuel Pinheiro Chagas.png"
     uso: "lado B: Manuel Pinheiro Chagas"
     autor: "autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
-imagem-que-falta: "A pintura ”Iracema”, de Medeiros (1884), é livre, mas mostra a personagem sem roupa: não usar. Abertura possível: praia do Ceará."
+    licenca: "Domínio público"
+    tamanho: "1760 x 2652"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
+imagem-que-falta: "A pintura “Iracema”, de Medeiros (1884), é livre, mas mostra a personagem sem roupa: não usar. Abertura possível: praia do Ceará."
 ---
 
 *Cada um tinha um pedaço da razão · Rio de Janeiro e Lisboa · 1865 a 1874*
 
-Rio de Janeiro, 1870. José de Alencar prepara a segunda edição de "Iracema". O romance conta o encontro de uma indígena e um português na costa do Ceará, e fez sucesso. Falta uma coisa. Do outro lado do mar, um crítico de 25 anos tinha escrito que o livro era lindo e estava mal escrito.
+Rio de Janeiro, 1870. José de Alencar prepara a segunda edição de "Iracema". O romance conta o encontro de uma indígena e um português na costa do Ceará, e fez sucesso. Falta uma coisa. Do outro lado do mar, um crítico de vinte e poucos anos tinha escrito que o livro era lindo e estava mal escrito.
 
 Alencar pega a pena. Não vai corrigir as frases. Vai defender, uma por uma, as palavras que o crítico achou erradas: onde pôs o pronome, por que usou o artigo, de onde tirou aquele adjetivo.
 

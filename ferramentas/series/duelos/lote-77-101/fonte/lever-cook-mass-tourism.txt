@@ -1,10 +1,10 @@
 fim: valores
 class: conserva|e3|eu
-img: Charles Lever.jpg | William G. Jackman, publicado em 1858 | Domínio público pela idade | 954 x 1523 | d
+img: Charles Lever.jpg | William G. Jackman, publicado em 1858 | Domínio público | 954 x 1523 | l
 uso: lado A: Charles Lever, em gravura publicada em 1858 | side A: Charles Lever, in an engraving published in 1858 | lado A: Charles Lever, en un grabado publicado en 1858 | côté A : Charles Lever, gravure publiée en 1858
-img: Portrait of Thomas Cook (4674343).jpg | autor desconhecido, National Library of Wales | Domínio público pela idade | 1067 x 1566 | d
+img: Portrait of Thomas Cook (4674343).jpg | autor desconhecido, National Library of Wales | Domínio público | 1067 x 1566 | l
 uso: lado B: Thomas Cook, em retrato da Biblioteca Nacional do País de Gales | side B: Thomas Cook, in a portrait from the National Library of Wales | lado B: Thomas Cook, en un retrato de la Biblioteca Nacional de Gales | côté B : Thomas Cook, portrait de la Bibliothèque nationale du pays de Galles
-img: Cook's Nile and Palestine Tours poster - circa 1902.jpg | anônimo, cerca de 1902 | Domínio público pela idade | 1000 x 1608 | d
+img: Cook's Nile and Palestine Tours poster - circa 1902.jpg | anônimo, cerca de 1902 | Domínio público | 1000 x 1608 | l
 uso: corpo: cartaz das viagens de Cook ao Nilo e à Palestina | body: poster for Cook’s tours to the Nile and Palestine | cuerpo: cartel de los viajes de Cook al Nilo y Palestina | corps : affiche des voyages Cook au Nil et en Palestine
 src: https://www.justraveling.com/explorers-voyagers/thomas-cook-impolite-visiting/ | O artigo de Lever em 1865 e a resposta de Cook | Lever’s 1865 article and Cook’s reply | El artículo de Lever de 1865 y la respuesta de Cook | L’article de Lever en 1865 et la réponse de Cook | Justraveling
 src: https://www.australianculture.org/literary-notes-charles-lever-1935/ | A história dos "condenados" e a queixa ao governo | The “convicts” story and the complaint to the government | La historia de los “convictos” y la queja al gobierno | L’histoire des « bagnards » et la plainte au gouvernement | The Australasian, 1935
@@ -29,7 +29,7 @@ fb: As montanhas e as obras de arte não pertencem aos ricos, e quem trabalha ta
 lugar: La Spezia e Leicester
 anos: 1841 a 1872
 dec: Nenhuma medida resolve: o mundo escolheu Cook, e hoje muitos lugares fazem a pergunta de Lever
-tl: 1841: Cook organiza a primeira excursão de trem
+tl: 1841: Cook organiza a sua primeira excursão de trem
 tl: 1855: ele leva grupos ao continente pela primeira vez
 tl: 1864: começam as viagens de Cook à Itália
 tl: 1865: Lever ataca os excursionistas na Blackwood's Magazine; Cook responde
@@ -117,7 +117,7 @@ fb: Las montañas y las obras de arte no son de los ricos, y quien trabaja tambi
 lugar: La Spezia y Leicester
 anos: 1841 a 1872
 dec: Ninguna medida lo resuelve: el mundo eligió a Cook, y hoy muchos lugares hacen la pregunta de Lever
-tl: 1841: Cook organiza la primera excursión en tren
+tl: 1841: Cook organiza su primera excursión en tren
 tl: 1855: lleva grupos al continente por primera vez
 tl: 1864: empiezan los viajes de Cook a Italia
 tl: 1865: Lever ataca a los excursionistas en la Blackwood’s Magazine; Cook responde

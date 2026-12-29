@@ -1,7 +1,7 @@
 ---
 slug: dufek-jones-women-antarctica
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Dufek contra Lois Jones: ¿puede ir una mujer a la Antártida?"
 pergunta: "¿Por qué se vetó a las mujeres en el hielo?"
@@ -25,21 +25,21 @@ linha-do-tempo:
 imagens:
   - arquivo: "First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg"
     uso: "lado B y cuerpo: las seis mujeres en el Polo Sur, el 12 de noviembre de 1969, con el almirante Welch en el centro"
-    autor: "Marinha dos Estados Unidos (a conferir), 12/11/1969"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "624 x 338"
     conferida: "ver el archivo portugués"
   - arquivo: "George Dufek.jpg"
     uso: "lado A: el almirante George Dufek"
-    autor: "Marinha dos Estados Unidos (a conferir)"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "1383 x 1645"
     conferida: "ver el archivo portugués"
   - arquivo: "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg"
     uso: "apertura: el valle Wright, en los Valles Secos, donde trabajó el equipo"
-    autor: "autor na página do Commons, 2013"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    autor: "Dturme"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "3264 x 2448"
     conferida: "ver el archivo portugués"
 ---
 
@@ -61,7 +61,7 @@ Dufek era un hombre del hielo. Había volado con el almirante Byrd y en 1956 fue
 ### Lois Jones
 **Las rocas que estudio están allí, y cargar piedras con frío no depende de ser hombre.**
 
-Jones no quería dar discursos. Hacía un doctorado sobre los lagos salados de los Valles Secos, un desierto helado cerca de McMurdo, y tuvo que trabajar con muestras recogidas por hombres. Quería elegir sus propias piedras. El jefe del instituto, Colin Bull, llevaba diez años pidiendo a la Marina que llevara a una mujer. La respuesta era siempre no. En 1969, Jones propuso un equipo entero de ellas. Así, por lo menos, caía la excusa de mezclar gente en la tienda.
+Jones no quería dar discursos. Su doctorado, terminado en 1969, trataba de los lagos salados de los Valles Secos, un desierto helado cerca de McMurdo, y tuvo que trabajar con muestras recogidas por hombres. Quería elegir sus propias piedras. El jefe del instituto, Colin Bull, llevaba diez años pidiendo a la Marina que llevara a una mujer. La respuesta era siempre no. En 1969, Jones propuso un equipo entero de ellas. Así, por lo menos, caía la excusa de mezclar gente en la tienda.
 
 ## Qué lo decidió
 

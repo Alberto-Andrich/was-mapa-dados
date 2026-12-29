@@ -1,7 +1,7 @@
 ---
 slug: fawcett-rondon-lost-city-xingu
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Fawcett contre Rondon : comment entre-t-on en forêt ?"
 pergunta: "Y avait-il une cité perdue sur le Xingu ?"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "PercyFawcett.jpg"
     uso: "côté A : Percy Fawcett en 1911 (petite image)"
     autor: "autor desconhecido, 1911"
-    licenca: "Domínio público pela idade"
-    tamanho: "280 x 320"
+    licenca: "Domínio público"
+    tamanho: "705 x 1147"
     conferida: "voir le fichier portugais"
   - arquivo: "Kuhikugu complex.png"
     uso: "corps : schéma de l’ensemble archéologique de Kuhikugu, Haut-Xingu"
     autor: "Gargamail, 2016"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "720 x 810"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---

@@ -117,6 +117,56 @@ leopold-leopold-wolves|conserva vida|e4|an al
 kelvin-ramsay-age-of-the-earth|terra|e3 e5|eu an
 ameghino-hrdlicka-cradle-of-humanity|povos vida|e4|al
 werner-hutton-basalt-water-or-fire|terra|e2|eu
-vercoutter-diop-ancient-egypt-africa|povos direitos|e5|af'''.split('\n'):
+vercoutter-diop-ancient-egypt-africa|povos direitos|e5|af
+airy-scoresby-iron-ship-compass|mar|e3|eu oc
+arago-dumont-durville-giant-waves|mar|e3 e5|at eu
+barcroft-monge-life-at-altitude|saude povos|e4|al eu
+barrington-collinson-where-swallows-go|vida|e2 e4|eu af
+cartailhac-sautuola-altamira|povos|e3 e4|eu
+cuvier-anning-plesiosaur-neck|vida terra|e3|eu
+douglass-onesimus-boylston-smallpox|saude direitos|e2|an af
+eddington-chandrasekhar-dying-stars|ceu|e4 e5|as eu
+fertilizer-school-dobereiner-soybean|terra vida|e5|br
+geoffroy-meckel-platypus-eggs|vida|e3|oc eu
+grandidier-ferrand-origin-of-the-malagasy|povos|e4 e5|af as
+gutenberg-lehmann-earths-core|terra|e4 e5|eu oc
+keith-dart-taung-child|povos vida|e4 e5|af eu
+koettlitz-holst-frolich-scurvy|saude altos|e4|po eu
+lavoisier-chladni-stones-from-the-sky|ceu terra|e2 e3|eu
+mangelsdorf-beadle-origin-of-maize|vida povos|e4 e5|al an
+millikan-compton-cosmic-rays|ceu|e4|an al as
+omori-imamura-tokyo-earthquake|terra|e4|as
+pettenkofer-koch-cholera|saude|e3 e5|eu af as
+ptolemy-ibn-al-haytham-how-we-see|ceu|e1|af as
+redfield-espy-storms|terra mar|e3|an at
+reiche-hawkins-nazca-lines|povos ceu|e4 e5|al
+russell-payne-what-stars-are-made-of|ceu|e4|an
+simpson-callendar-warming-air|terra|e4 e5|eu oc
+von-braun-houbolt-way-to-the-moon|ceu|e5|es an
+alencar-pinheiro-chagas-brazilian-portuguese|povos|e3|br eu
+bell-al-husri-iraq-antiquities|povos|e4|as
+belloc-casteret-garonne-source|terra altos|e4|eu
+bingham-valcarcel-machu-picchu-artifacts|povos|e4 e5|al an
+bombard-lindemann-drinking-seawater|mar saude|e5|at
+castro-vogt-hunger-population|conserva saude|e4 e5|br an
+caton-thompson-stark-hadhramaut|povos|e4|as
+curzon-bird-women-geographical-society|direitos|e3 e4|eu as
+dufek-jones-women-antarctica|altos direitos|e5|po
+elgin-byron-parthenon-marbles|povos|e3|eu
+fawcett-rondon-lost-city-xingu|povos|e4|br
+flaherty-grierson-staged-documentary|povos|e4|an eu
+greely-nansen-fram-drift|altos mar|e3|po
+grzimek-fosbrooke-serengeti-maasai|conserva povos|e5|af eu
+johnson-bruce-ethiopia-nile|povos|e2|af eu
+lever-cook-mass-tourism|conserva|e3|eu
+mitchell-sturt-darling-murray|terra povos|e3|oc
+mori-whitney-english-in-japan|povos|e3|as an
+peck-workman-huascaran-height|altos|e4|al as
+peters-robinson-world-map|mar direitos|e5|eu an
+pratt-zitkala-sa-boarding-schools|direitos povos|e3 e4|an
+preuss-piaz-pitons|altos|e4|eu
+thevet-lery-tupinamba|povos|e1|br eu
+waugh-hodgson-naming-everest|altos povos|e3|as
+zheng-he-xia-yuanji-treasure-fleet|mar|e1|as af'''.split('\n'):
     s,a,e,o=x.split('|'); o=o.split(); CLASSE[s]=(a.split(),e.split(),o+['al'] if 'br' in o and 'al' not in o else o)
-SEGURADOS=['vercoutter-diop-ancient-egypt-africa']   # prontos, mas fora do ar até o Alberto decidir. Para pôr no ar: tirar daqui e gerar versão nova
+SEGURADOS=['vercoutter-diop-ancient-egypt-africa','grzimek-fosbrooke-serengeti-maasai']   # prontos, mas fora do ar até o Alberto decidir. Para pôr no ar: tirar daqui e gerar versão nova

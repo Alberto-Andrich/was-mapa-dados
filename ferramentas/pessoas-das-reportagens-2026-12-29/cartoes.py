@@ -6,7 +6,7 @@ B = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(os.path.joi
 sys.path.insert(0, R + '/ferramentas/fotos-leves')
 import commons
 # perfil: (arquivo do Commons para o qual foi medido, 'inteira' ou 'corte', caixa na cópia de 1600 ou None, chave nova). Quem não está aqui já tem a principal em 3:2
-C = {'kimeu': ('LakeTurkanaSouthIsland.jpg', 'inteira', None, 'lago-turkana-ilha-south-cartao'),
+C = {'kimeu': ('LakeTurkanaSouthIsland.jpg', 'corte', (338, 0, 1600, 841), 'lago-turkana-ilha-south-cartao'),
  'morize': ('Eclipse instruments at Sobral.jpg', 'corte', (50, 0, 1581, 1021), 'sobral-1919-instrumentos-cartao'),
  'walcott': ('Charles Doolittle Walcott with Workers.jpg', 'inteira', None, 'charles-walcott-pedreira-cartao'),
  'janssen': ('Jules Janssen 2.jpg', 'inteira', None, 'jules-janssen-cartao'),

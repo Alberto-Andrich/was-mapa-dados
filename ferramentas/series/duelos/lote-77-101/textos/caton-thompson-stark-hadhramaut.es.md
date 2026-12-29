@@ -1,7 +1,7 @@
 ---
 slug: caton-thompson-stark-hadhramaut
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Caton-Thompson contra Freya Stark: ¿excavar o conversar?"
 pergunta: "¿Cómo se conoce a un pueblo del desierto?"
@@ -26,8 +26,8 @@ imagens:
   - arquivo: "Dame Freya Madeline Stark (1923).jpg"
     uso: "lado B: Freya Stark pintada por Herbert Olivier en 1923"
     autor: "Herbert Arnould Olivier, 1923"
-    licenca: "licença a conferir (o pintor morreu em 1952)"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1375 x 1536"
     conferida: "ver el archivo portugués"
   - arquivo: "Shibam Wadi Hadhramaut Yemen.jpg"
     uso: "apertura: Shibam, la ciudad de torres de barro de Hadramaut, en Yemen, cerca de donde trabajó la expedición"
@@ -42,7 +42,7 @@ imagem-que-falta: "ver el archivo portugués"
 
 Hureidha, sur de Arabia, diciembre de 1937. En una casa alta de barro, tres inglesas cenan comida de lata. En un extremo de la mesa, la arqueóloga y la geóloga hablan de piedras talladas. En el otro, Freya Stark mira por la ventana. En la terraza vecina, una mujer canta a su hijo.
 
-Es el mes de Ramadán. De día, los hombres ayunan y no quieren cavar. Gertrude Caton-Thompson cuenta las semanas perdidas. De la organización se ocupaba Stark, que hablaba árabe, y no había pensado en eso.
+El Ramadán acaba de terminar. Durante el mes, los hombres ayunaban de día y no querían cavar. Gertrude Caton-Thompson cuenta las semanas perdidas. De la organización se ocupaba Stark, que hablaba árabe, y no había pensado en eso.
 
 Llaman a la puerta. Es gente del lugar, con niños, curiosidad y algún pedido. Para una es una interrupción. Para la otra es el motivo del viaje.
 
@@ -51,7 +51,7 @@ Llaman a la puerta. Es gente del lugar, con niños, curiosidad y algún pedido. 
 ### Gertrude Caton-Thompson
 **El tiempo en el campo es corto y caro; lo que cuenta es lo que se mide, capa por capa.**
 
-Caton-Thompson era de las mejores excavadoras de su tiempo. Había mostrado, contra mucha gente, que el Gran Zimbabue era obra africana, y lo había hecho con paleta y cuaderno. Un patrocinador había pagado aquella temporada, y solo habría una. El método pedía rutina: abrir, medir, dibujar, guardar. Las charlas largas y las visitas a los jefes costaban días. Daba órdenes a los trabajadores y esperaba que se cumplieran. La ciencia, para ella, no podía depender del humor del vecindario. Cuando la casa se vuelve fiesta, la libreta queda en blanco.
+Caton-Thompson era de las mejores excavadoras de su tiempo. Había mostrado, contra mucha gente, que el Gran Zimbabue era obra africana, y lo había hecho con paleta y cuaderno. Un patrocinador, Lord Wakefield, había pagado aquella temporada, y solo habría una. El método pedía rutina: abrir, medir, dibujar, guardar. Las charlas largas y las visitas a los jefes costaban días. Daba órdenes a los trabajadores y esperaba que se cumplieran. La ciencia, para ella, no podía depender del humor del vecindario. Cuando la casa se vuelve fiesta, la libreta queda en blanco.
 
 ### Freya Stark
 **Un lugar se conoce por su gente, y con la gente no se tiene prisa.**
@@ -68,7 +68,7 @@ En el informe, publicado en Nature, hay una frase justa. Dice que fue el conocim
 
 ## Qué quedó de la disputa
 
-Stark publicó su diario en 1940, con sus compañeras llamadas solo “la Arqueóloga” y “Alinur”. No fue amable. La otra nunca se lo perdonó.
+Stark publicó su diario en 1940, con sus compañeras llamadas solo “la Arqueóloga” y “Alinur”. No fue amable.
 
 El informe envejeció como envejece la buena ciencia: se corrigió y se sigue citando. El libro guardó lo que ninguna excavación guarda, las voces de un valle antes de la guerra y las carreteras. Quien estudia Hadramaut necesita los dos en el estante. Hoy la arqueología intenta juntar las dos cosas, y trabajar con quien vive en el lugar dejó de ser un favor y se volvió método.
 

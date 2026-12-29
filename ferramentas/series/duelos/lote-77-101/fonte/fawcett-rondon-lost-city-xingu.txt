@@ -1,10 +1,10 @@
 fim: pedacos
 class: povos|e4|br
-img: PercyFawcett.jpg | autor desconhecido, 1911 | Domínio público pela idade | 280 x 320 | d
+img: PercyFawcett.jpg | autor desconhecido, 1911 | Domínio público | 705 x 1147 | l
 uso: lado A: Percy Fawcett em 1911 (imagem pequena) | side A: Percy Fawcett in 1911 (small image) | lado A: Percy Fawcett en 1911 (imagen pequeña) | côté A : Percy Fawcett en 1911 (petite image)
-img: Kuhikugu complex.png | Gargamail, 2016 | licença a conferir | a conferir | n
+img: Kuhikugu complex.png | Gargamail, 2016 | CC BY-SA 4.0 | 720 x 810 | l
 uso: corpo: esquema do conjunto arqueológico de Kuhikugu, no Alto Xingu | body: plan of the Kuhikugu archaeological complex, Upper Xingu | cuerpo: esquema del conjunto arqueológico de Kuhikugu, en el Alto Xingú | corps : schéma de l’ensemble archéologique de Kuhikugu, Haut-Xingu
-falta: Para o lado B, usar o retrato de Rondon que já está no site (duelo Ihering x Horta Barbosa), com licença lida em FOTOS-LICENCAS.md da montagem.
+falta: Nada. O retrato de Rondon e o rio Xingu por satélite já estavam no portal, com licença livre.
 src: https://www.em.com.br/app/noticia/cultura/2023/06/29/interna_cultura,1513752/o-ingles-que-desapareceu-no-brasil-e-inspirou-indiana-jones.shtml | A reunião de 1920, as viagens e as buscas | The 1920 meeting, the journeys and the searches | La reunión de 1920, los viajes y las búsquedas | La rencontre de 1920, les voyages et les recherches | Estado de Minas
 src: https://revistas.pucsp.br/index.php/galaxia/article/download/68744/49282/252802 | Fawcett e Rondon comparados | Fawcett and Rondon compared | Fawcett y Rondon comparados | Fawcett et Rondon comparés | Beatriz Jaguaribe, Revista Galáxia
 src: https://www.revista.ueg.br/index.php/revistahistoria/article/download/4503/3040/14900 | O que Rondon escreveu sobre Fawcett em 1943 | What Rondon wrote about Fawcett in 1943 | Lo que Rondon escribió sobre Fawcett en 1943 | Ce que Rondon écrivit sur Fawcett en 1943 | Revista de História da UEG

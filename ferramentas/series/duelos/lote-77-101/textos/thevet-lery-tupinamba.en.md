@@ -1,7 +1,7 @@
 ---
 slug: thevet-lery-tupinamba
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Thevet vs. Léry: who told the truth about Rio in 1555?"
 pergunta: "Which traveller can you trust?"
@@ -26,13 +26,13 @@ imagens:
   - arquivo: "André Thevet.jpg"
     uso: "side A: an old portrait of André Thevet"
     autor: "autor não indicado, gravura antiga"
-    licenca: "Domínio público pela idade"
-    tamanho: "309 x 357 na versão antiga; atual a conferir"
+    licenca: "Domínio público"
+    tamanho: "900 x 1144"
     conferida: "see the Portuguese file"
   - arquivo: "LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png"
     uso: "opening: an old map of France Antarctique in Guanabara Bay, drawn from the accounts of Villegagnon and Léry"
     autor: "autor não indicado, século 17"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "3904 x 2871"
     conferida: "see the Portuguese file"
   - arquivo: "Nana Thevet 1557 89v.png"
@@ -50,7 +50,7 @@ Guanabara Bay, 1557. A French shoemaker in his early twenties is in a Tupinambá
 
 Jean de Léry asks what things are called. He learns the words for manioc, parrot, hammock. He notices how mothers look after their children, and how people weep to welcome a friend. He writes down what he can in brazilwood ink.
 
-In Paris, meanwhile, a book about that land is already on sale. Its author, André Thevet, had been there for some ten weeks, a good part of them in bed.
+In Paris, at the end of that same year, a book about that land is coming off the press. Its author, André Thevet, had been there for some ten weeks, a good part of them in bed.
 
 ## The two sides
 

@@ -1,7 +1,7 @@
 ---
 slug: greely-nansen-fram-drift
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Greely vs. Nansen: freeze a ship in on purpose?"
 pergunta: "Can Arctic ice carry a ship across to the other side?"
@@ -28,13 +28,13 @@ imagens:
     uso: "side A: General Adolphus Greely in 1890"
     autor: "Coleção Bain, Biblioteca do Congresso, 1890"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "1033 x 1536"
     conferida: "see the Portuguese file"
   - arquivo: "Fridtjof Nansen LOC 03377u.jpg"
     uso: "side B: portrait of Fridtjof Nansen"
     autor: "Henry van der Weyde, Coleção Bain, Biblioteca do Congresso"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "3584 x 5200"
     conferida: "see the Portuguese file"
   - arquivo: "Fram March 1894.jpg"
     uso: "opening: the Fram held in the ice, March 1894"

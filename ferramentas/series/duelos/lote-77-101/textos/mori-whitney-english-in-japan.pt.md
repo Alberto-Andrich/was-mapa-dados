@@ -1,7 +1,7 @@
 ---
 slug: mori-whitney-english-in-japan
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Mori x Whitney: o Japão deveria falar inglês?"
 pergunta: "Um país pode trocar de língua?"
@@ -17,9 +17,9 @@ lugar: "Washington e Tóquio"
 anos: "1872 a 1889"
 o-que-decidiu: "A história do Japão: em poucas décadas o japonês ganhou palavras, uma escrita mais simples e escolas para todos"
 linha-do-tempo:
-  - "1871: Mori chega a Washington, aos 24 anos"
+  - "1871: Mori chega a Washington, aos 23 anos"
   - "1872: em 21 de maio, ele escreve a Whitney; a resposta vem em 29 de junho"
-  - "1873: a troca de cartas sai no livro ”Education in Japan”"
+  - "1873: a troca de cartas sai no livro “Education in Japan”"
   - "1873: Baba Tatsui publica em inglês uma gramática do japonês"
   - "1885: Mori torna-se ministro da Educação"
   - "1889: Mori é morto por um nacionalista"
@@ -27,15 +27,15 @@ imagens:
   - arquivo: "Mori Arinori, 1871.jpg"
     uso: "lado A: Mori Arinori em 1871"
     autor: "autor não identificado, Museum of Fine Arts, Boston, 1871"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "843 x 1124"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "William Dwight Whitney.jpg"
     uso: "lado B: William Dwight Whitney, em retrato publicado em 1897"
     autor: "de um livro publicado em 1897"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "933 x 1351"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *A prova decidiu · Washington e Tóquio · 1872 a 1889*
@@ -44,7 +44,7 @@ Washington, maio de 1872. Um rapaz de 24 anos, de terno ocidental, senta-se para
 
 A carta vai para o maior linguista americano, William Dwight Whitney. Mori pergunta: e se o Japão adotasse o inglês?
 
-Não o inglês como ele é, cheio de armadilhas. Um inglês arrumado, em que o passado de "think" fosse "thinked" e em que se escrevesse como se fala. Se é para mudar um país inteiro, pensa Mori, por que não consertar a língua no caminho?
+Não o inglês como ele é, cheio de armadilhas. Um inglês arrumado, em que o passado de "speak" fosse "speaked" e em que se escrevesse como se fala. Se é para mudar um país inteiro, pensa Mori, por que não consertar a língua no caminho?
 
 ## Os dois lados
 

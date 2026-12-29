@@ -1,7 +1,7 @@
 ---
 slug: greely-nansen-fram-drift
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Greely x Nansen: congelar o navio de propósito?"
 pergunta: "O gelo do Ártico leva um navio até o outro lado?"
@@ -28,20 +28,20 @@ imagens:
     uso: "lado A: o general Adolphus Greely em 1890"
     autor: "Coleção Bain, Biblioteca do Congresso, 1890"
     licenca: "Domínio público"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    tamanho: "1033 x 1536"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Fridtjof Nansen LOC 03377u.jpg"
     uso: "lado B: retrato de Fridtjof Nansen"
     autor: "Henry van der Weyde, Coleção Bain, Biblioteca do Congresso"
     licenca: "Domínio público"
-    tamanho: "a conferir"
-    conferida: "licença lida na página do Commons, pela busca, em 28/12/2026; imagem não vista, olhar antes de usar"
+    tamanho: "3584 x 5200"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Fram March 1894.jpg"
     uso: "abertura: o Fram preso no gelo, em março de 1894"
     autor: "do livro de Nansen, 1897"
     licenca: "Domínio público"
     tamanho: "1845 x 2935"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *A prova decidiu · oceano Ártico · 1884 a 1896*

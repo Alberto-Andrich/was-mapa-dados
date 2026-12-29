@@ -1,7 +1,7 @@
 ---
 slug: peters-robinson-world-map
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Peters contre Robinson : quelle carte du monde est juste ?"
 pergunta: "La carte de l’école rapetisse-t-elle l’Afrique ?"
@@ -20,9 +20,9 @@ linha-do-tempo:
   - "1569 : Gérard Mercator publie une carte faite pour naviguer"
   - "1855 : le pasteur écossais James Gall présente à Glasgow la projection que Peters utilisera"
   - "1973 : Peters montre sa carte à Bonn"
-  - "1986 : une brochure de Robinson emploie le nom « Gall-Peters »"
   - "1989 : sept organisations de géographie demandent la fin de toutes les cartes du monde rectangulaires"
   - "2017 : les écoles publiques de Boston commencent à utiliser la carte de Peters"
+  - "2026 : l’ONU recommande des cartes à surfaces égales"
 imagens:
   - arquivo: "Gall–Peters projection SW.jpg"
     uso: "côté A et ouverture : le monde selon la projection de Gall et Peters, aux surfaces justes et aux formes étirées"
@@ -71,7 +71,7 @@ En 1989, sept organisations de géographie d’Amérique du Nord donnèrent une 
 
 Robinson a gagné le débat technique et perdu dans la rue. Les cartographes savaient depuis longtemps que Mercator ne valait rien pour comparer des pays, mais presque personne d’autre ne l’avait entendu. Il a fallu un historien têtu, avec une carte laide et une bonne formule, pour que le sujet arrive dans les écoles. Plus de 80 millions d’exemplaires de la carte de Peters ont été distribués.
 
-Aujourd’hui, la discussion suit une troisième voie : des cartes qui gardent les surfaces sans trop étirer les formes, comme Equal Earth, créée en 2018. En 2026, l’Assemblée générale de l’ONU a adopté une résolution qui encourage à remplacer Mercator par des cartes à surfaces égales.
+Aujourd’hui, la discussion suit une troisième voie : des cartes qui gardent les surfaces sans trop étirer les formes, comme Equal Earth, créée en 2018. En septembre 2026, l’Assemblée générale de l’ONU a adopté, par 164 voix contre 1, une résolution qui encourage l’usage de cartes à surfaces égales quand la taille compte. Elle n’oblige personne et n’interdit pas Mercator. La voix contre fut celle des États-Unis, qui ont jugé le texte idéologique.
 
 Ce qui reste ouvert, c’est un choix et non un calcul : que voulons-nous qu’un élève voie en premier ?
 

@@ -1,7 +1,7 @@
 ---
 slug: dufek-jones-women-antarctica
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Dufek x Lois Jones: mulher pode ir à Antártica?"
 pergunta: "Por que as mulheres foram barradas no gelo?"
@@ -25,22 +25,22 @@ linha-do-tempo:
 imagens:
   - arquivo: "First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg"
     uso: "lado B e corpo: as seis mulheres no Polo Sul, em 12 de novembro de 1969, com o almirante Welch no meio"
-    autor: "Marinha dos Estados Unidos (a conferir), 12/11/1969"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "624 x 338"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "George Dufek.jpg"
     uso: "lado A: o almirante George Dufek"
-    autor: "Marinha dos Estados Unidos (a conferir)"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "1383 x 1645"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg"
     uso: "abertura: o vale Wright, nos Vales Secos, onde a equipe trabalhou"
-    autor: "autor na página do Commons, 2013"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    autor: "Dturme"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "3264 x 2448"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 ---
 
 *A prova decidiu · McMurdo e Vales Secos, Antártica · 1956 a 1974*
@@ -61,7 +61,7 @@ Dufek era um homem do gelo. Tinha voado com o almirante Byrd e em 1956 foi o pri
 ### Lois Jones
 **As rochas que estudo estão lá, e carregar pedra no frio não depende de ser homem.**
 
-Jones não queria fazer discurso. Fazia doutorado sobre os lagos salgados dos Vales Secos, um deserto gelado perto de McMurdo, e teve de trabalhar com amostras colhidas por homens. Queria escolher as próprias pedras. O chefe do instituto, Colin Bull, pedia havia dez anos à Marinha que levasse uma mulher. A resposta era sempre não. Em 1969, Jones propôs uma equipe inteira delas. Assim, pelo menos, caía a desculpa de mistura na barraca.
+Jones não queria fazer discurso. Seu doutorado, terminado em 1969, era sobre os lagos salgados dos Vales Secos, um deserto gelado perto de McMurdo, e ela teve de trabalhar com amostras colhidas por homens. Queria escolher as próprias pedras. O chefe do instituto, Colin Bull, pedia havia dez anos à Marinha que levasse uma mulher. A resposta era sempre não. Em 1969, Jones propôs uma equipe inteira delas. Assim, pelo menos, caía a desculpa de mistura na barraca.
 
 ## O que decidiu
 

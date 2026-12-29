@@ -1,7 +1,7 @@
 ---
 slug: elgin-byron-parthenon-marbles
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Elgin contra Byron: ¿salvar o saquear el Partenón?"
 pergunta: "¿Quién debe guardar las esculturas del Partenón?"
@@ -17,30 +17,30 @@ lugar: "Atenas y Londres"
 anos: "1801 a hoy"
 o-que-decidiu: "Ninguna medida dio la respuesta: en 1816 el Parlamento británico apoyó a Elgin; hoy Grecia pide el regreso y la ley británica lo impide"
 linha-do-tempo:
-  - "1687: una bomba veneciana hace estallar la pólvora guardada en el Partenón"
   - "1801: los hombres de Elgin empiezan a retirar esculturas de la Acrópolis"
   - "1812: termina la retirada; Byron publica “Childe Harold”"
   - "1816: el Parlamento compra la colección por 35.000 libras"
   - "2009: abre en Atenas el Museo de la Acrópolis"
   - "2023: el Vaticano devuelve tres fragmentos a Atenas"
+  - "2026: en septiembre se atascan las conversaciones entre Grecia y el Museo Británico"
 imagens:
   - arquivo: "7th Earl of Elgin by Anton Graff around 1788.jpg"
     uso: "lado A: retrato de Thomas Bruce, séptimo conde de Elgin"
     autor: "Anton Graff, cerca de 1788"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "267 x 400"
     conferida: "ver el archivo portugués"
   - arquivo: "Byron 1813 by Phillips.jpg"
     uso: "lado B: retrato de Lord Byron, pintado en 1813"
     autor: "Thomas Phillips, 1813"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "733 x 944"
     conferida: "ver el archivo portugués"
   - arquivo: "Duveen Gallery - Parthenon marbles from the Acropolis of Athens - British Museum.jpg"
     uso: "apertura: la sala del Museo Británico con las esculturas del Partenón"
     autor: "Andres Rueda, 2012"
     licenca: "CC BY 2.0"
-    tamanho: "a conferir"
+    tamanho: "5105 x 1024"
     conferida: "ver el archivo portugués"
 ---
 
@@ -78,11 +78,11 @@ Elgin tenía razón en un punto: el monumento corría peligro, y lo que quedó e
 
 El argumento de que Atenas no tenía dónde guardar las esculturas terminó en 2009, con el Museo de la Acrópolis. Las partes que están en Londres aparecen allí como copias blancas de yeso, para que se vea la falta. Han vuelto fragmentos de Heidelberg, de Palermo en 2022 y del Vaticano en 2023.
 
-La colección mayor sigue en Londres. Una ley británica de 1963 prohíbe al museo desprenderse de sus fondos, con raras excepciones. Los dos países conversan desde finales de 2022. Falta acordar la palabra: devolución, préstamo o intercambio.
+La colección mayor sigue en Londres. El museo dice que allí la ve gratis gente de todo el mundo, junto a otras civilizaciones, y que una ley británica de 1963 solo le permite prestarla. Grecia responde que el templo es uno solo y que no acepta en préstamo lo que considera suyo. Las conversaciones empezaron en 2021 y se atascaron en septiembre de 2026. En octubre, el presidente del museo propuso que las piezas pasaran parte del tiempo en cada ciudad. Cuando se escribió este texto, en diciembre de 2026, no había acuerdo.
 
 ## Lo que se cuenta mal
 
-**Que Elgin se lo llevó todo.** Cerca de la mitad de lo que sobrevive está en Londres; casi todo el resto está en Atenas, con piezas en otros museos.
+**Que Elgin se lo llevó todo.** Cerca de la mitad de lo que sobrevive está en Londres (el gobierno griego habla del 60 %); casi todo el resto está en Atenas, con piezas en otros museos.
 
 **Que solo protestan los griegos de hoy.** La crítica más dura nació en la propia Gran Bretaña, en aquella época, y 30 diputados votaron contra la compra.
 
@@ -98,6 +98,7 @@ La colección mayor sigue en Londres. Una ley británica de 1963 prohíbe al mus
 - La historia de la retirada, contada por un juez: [Federal Court of Australia](https://fedcourt.gov.au/digital-law-library/judges-speeches/justice-perram/20241028)
 - Las críticas de Byron y las devoluciones de Palermo y Heidelberg: [JSTOR Daily](https://daily.jstor.org/wait-why-are-the-parthenon-marbles-in-london)
 - La devolución del Vaticano en 2023: [Al Jazeera](https://www.aljazeera.com/news/2023/3/24/greece-welcomes-back-ancient-art-amid-pressure-on-british-museum)
+- El estado de las conversaciones en octubre de 2026: [The Art Newspaper](https://www.theartnewspaper.com/2026/10/15/british-museum-george-osborne-parthenon-marbles-alternating-display-athens-london)
 
 ## Enlaces internos
 

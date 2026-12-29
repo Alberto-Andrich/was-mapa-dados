@@ -1,7 +1,7 @@
 ---
 slug: waugh-hodgson-naming-everest
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Waugh contre Hodgson : pourquoi l’Everest s’appelle-t-il ainsi ?"
 pergunta: "Qui donne son nom à une montagne ?"
@@ -32,7 +32,7 @@ imagens:
   - arquivo: "Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg"
     uso: "corps : Radhanath Sikdar, le mathématicien bengali qui fit les calculs"
     autor: "autor desconhecido"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "490 x 763"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
@@ -51,7 +51,7 @@ Sikdar vérifie et porte le résultat à son chef, Andrew Waugh. Il n’y en a p
 ### Andrew Waugh
 **Nous avons cherché un nom local et n’en avons trouvé aucun que tous emploient ; j’honore donc celui qui a commencé le travail.**
 
-Le service avait une bonne règle : employer le nom du lieu. Waugh disait avoir essayé. Ne pouvant entrer ni au Népal ni au Tibet, il entendait de loin plusieurs noms sans savoir lequel comptait. Il décida d’honorer George Everest, son prédécesseur, qui avait passé des années à mesurer l’Inde. Everest lui-même n’aima pas l’idée. Il dit que les Indiens ne pourraient ni le prononcer ni l’écrire. Waugh tint bon : mieux valait un nom sûr, celui d’un homme sûr, qu’un nom local douteux.
+Le service avait une bonne règle : employer le nom du lieu. Waugh disait avoir essayé. Ne pouvant entrer ni au Népal ni au Tibet, il entendait de loin plusieurs noms sans savoir lequel comptait. Il décida d’honorer George Everest, son prédécesseur, qui avait passé des années à mesurer l’Inde. Everest lui-même n’aima pas l’idée. Il dit que les Indiens ne pourraient ni le prononcer ni l’écrire. Waugh tint bon : personne ne niait qu’un nom local valait mieux. La question était de savoir s’il y avait une preuve que c’était bien le nom.
 
 ### Brian Houghton Hodgson
 **Ceux qui vivent au pied de la montagne l’ont déjà nommée, et c’est ce nom qui doit figurer sur la carte.**

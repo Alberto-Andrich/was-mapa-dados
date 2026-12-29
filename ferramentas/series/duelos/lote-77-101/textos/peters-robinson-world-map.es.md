@@ -1,7 +1,7 @@
 ---
 slug: peters-robinson-world-map
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Peters contra Robinson: ¿qué mapamundi es justo?"
 pergunta: "¿El mapa de la escuela encoge África?"
@@ -20,9 +20,9 @@ linha-do-tempo:
   - "1569: Gerardus Mercator publica un mapa hecho para navegar"
   - "1855: el pastor escocés James Gall presenta en Glasgow la proyección que usaría Peters"
   - "1973: Peters muestra su mapa en Bonn"
-  - "1986: un folleto de Robinson usa el nombre “Gall-Peters”"
   - "1989: siete entidades de geografía piden el fin de todos los mapamundis rectangulares"
   - "2017: las escuelas públicas de Boston empiezan a usar el mapa de Peters"
+  - "2026: la ONU recomienda mapas de áreas iguales"
 imagens:
   - arquivo: "Gall–Peters projection SW.jpg"
     uso: "lado A y apertura: el mundo en la proyección de Gall y Peters, con áreas exactas y formas estiradas"
@@ -71,7 +71,7 @@ En 1989, siete entidades de geografía de América del Norte dieron una respuest
 
 Robinson ganó el debate técnico y perdió en la calle. Los cartógrafos sabían desde hacía mucho que Mercator no servía para comparar países, pero casi nadie de fuera lo había oído. Hizo falta un historiador terco, con un mapa feo y una buena frase, para que el asunto llegara a las escuelas. Se han distribuido más de 80 millones de copias del mapa de Peters.
 
-Hoy la conversación va por un tercer camino: mapas que conservan las áreas sin estirar tanto las formas, como el Equal Earth, creado en 2018. En 2026, la Asamblea General de la ONU aprobó una resolución que anima a cambiar Mercator por mapas de áreas iguales.
+Hoy la conversación va por un tercer camino: mapas que conservan las áreas sin estirar tanto las formas, como el Equal Earth, creado en 2018. En septiembre de 2026, la Asamblea General de la ONU aprobó, por 164 votos contra 1, una resolución que anima a usar mapas de áreas iguales cuando importa el tamaño. No obliga a nadie ni prohíbe Mercator. El voto en contra fue de Estados Unidos, que tachó el texto de ideológico.
 
 Lo que sigue abierto es una elección, no una cuenta: qué queremos que un alumno vea primero.
 

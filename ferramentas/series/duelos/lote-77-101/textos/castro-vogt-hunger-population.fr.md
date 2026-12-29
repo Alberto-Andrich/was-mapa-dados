@@ -1,7 +1,7 @@
 ---
 slug: castro-vogt-hunger-population
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Josué de Castro contre Vogt : pourquoi la faim ?"
 pergunta: "Pas assez de nourriture, ou trop de monde ?"
@@ -17,7 +17,7 @@ lugar: "Recife, Pérou et New York"
 anos: "1939 à 1973"
 o-que-decidiu: "Les chiffres du siècle : la population a triplé, la nourriture a augmenté davantage, et la faim est restée là où il y avait pauvreté et guerre"
 linha-do-tempo:
-  - "1932 : Castro étudie l’alimentation des ouvriers de Recife"
+  - "1932 : Castro enseigne à Recife et étudie, ces années-là, l’alimentation des ouvriers"
   - "1939 : Vogt voit des oiseaux de mer mourir de faim au Pérou"
   - "1946 : Castro publie « Geografia da fome »"
   - "1948 : parution de « Road to Survival », de Vogt"
@@ -27,14 +27,14 @@ imagens:
   - arquivo: "Josué de Castro com 21 anos em sua formatura, 1929.jpg"
     uso: "côté A : Josué de Castro en 1929, l’année de son diplôme"
     autor: "autor desconhecido, 1929"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "190 x 270"
     conferida: "voir le fichier portugais"
   - arquivo: "Caranguejo entre raízes do manguezal.jpg"
     uso: "ouverture : crabe parmi les racines de mangrove, Ilha do Cardoso, São Paulo (ce n’est pas Recife)"
     autor: "Ferik80, 2025"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    licenca: "CC BY 4.0"
+    tamanho: "2016 x 4480"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---
@@ -52,7 +52,7 @@ Les deux hommes passèrent leur vie à expliquer la faim. L’un partit de la ma
 ### Josué de Castro
 **La faim ne vient ni de la nature ni du nombre d’enfants : elle vient de la terre aux mains de quelques-uns.**
 
-Castro devint médecin et mena en 1932 une enquête simple : que mange un ouvrier de Recife ? Il découvrit que la nourriture prenait environ les trois quarts du salaire et restait maigre et mauvaise. Les patrons parlaient de paresse. Lui parla de mal de faim. Dans deux livres, il montra que les lieux affamés exportaient du sucre, du café et du caoutchouc. La faute revenait aux grandes plantations d’exportation et à la pauvreté. Et il retourna le calcul de son rival : ce ne sont pas les enfants qui amènent la faim, c’est la faim qui amène beaucoup d’enfants.
+Castro devint médecin et mena au début des années 1930 une enquête simple (les sources donnent 1932 ou 1935) : que mange un ouvrier de Recife ? Il découvrit que la nourriture prenait environ les trois quarts du salaire et restait maigre et mauvaise. Les patrons parlaient de paresse. Lui parla de mal de faim. Dans deux livres, il montra que les lieux affamés exportaient du sucre, du café et du caoutchouc. La faute revenait aux grandes plantations d’exportation et à la pauvreté. Et il retourna le calcul de son rival : ce ne sont pas les enfants qui amènent la faim, c’est la faim qui amène beaucoup d’enfants.
 
 ### William Vogt
 **Chaque terre ne porte qu’une quantité de vie ; dépasser cette limite ruine le sol et amène la faim.**
@@ -69,11 +69,11 @@ Et Vogt avait raison sur une part que Castro a traitée trop vite : le sol, l’
 
 ## Ce qu’il est resté de la querelle
 
-Il y a un côté de Vogt qu’on ne peut pas laisser en note de bas de page. Il écrivit que la forte mortalité du Chili était peut-être la plus grande richesse du pays. Il proposa de payer 50 ou 100 dollars à ceux qui accepteraient d’être stérilisés, et dit que cela attirerait ceux qu’il appelait les fainéants du monde. Il parlait de gens qu’il connaissait à peine. Dans les décennies suivantes, des campagnes de stérilisation dans plusieurs pays ont foulé la volonté de femmes pauvres.
+Il y a un côté de Vogt qu’on ne peut pas laisser en note de bas de page. Il écrivit que la forte mortalité du Chili était peut-être la plus grande richesse du pays. Il proposa de payer 50 ou 100 dollars à ceux qui accepteraient d’être stérilisés, et dit que cela attirerait ceux qu’il appelait les fainéants du monde. L’historienne Eve Buckley note qu’il traitait ces gens comme des chiffres, sans guère connaître leur vie. Dans les décennies suivantes, des campagnes de stérilisation dans plusieurs pays ont foulé la volonté de femmes pauvres.
 
 Castro a tu des choses, lui aussi. Des critiques ont noté qu’il parlait peu des famines causées par des gouvernements socialistes, et presque pas des femmes, qui portaient l’essentiel du fardeau.
 
-Aucun n’a bien fini. Vogt s’est donné la mort en 1968. Castro, empêché de rentrer au Brésil, est mort à Paris en 1973.
+Vogt est mort à New York en 1968. Castro, privé de ses droits et empêché de rentrer au Brésil, est mort à Paris en 1973.
 
 ## Ce que l’on raconte de travers
 

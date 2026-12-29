@@ -1,7 +1,7 @@
 ---
 slug: pratt-zitkala-sa-boarding-schools
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Pratt x Zitkala-Ša: educar é apagar uma língua?"
 pergunta: "A escola pode tirar de alguém a própria língua?"
@@ -27,25 +27,25 @@ imagens:
   - arquivo: "Richard Henry Pratt 1904.jpg"
     uso: "lado A: Richard Henry Pratt em 1904"
     autor: "autor não identificado, 1904"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "1252 x 1616"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Zitkala-Sa, 1898.jpg"
     uso: "lado B: Zitkala-Ša com o violino, em 1898, fotografada por Gertrude Käsebier"
     autor: "Gertrude Käsebier, 1898, Smithsonian Institution"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
-imagem-que-falta: "Não usar as fotos de ”antes e depois” dos alunos de Carlisle: eram propaganda da escola e mostram crianças."
+    licenca: "Domínio público"
+    tamanho: "1457 x 1977"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
+imagem-que-falta: "Não usar as fotos de “antes e depois” dos alunos de Carlisle: eram propaganda da escola e mostram crianças."
 ---
 
 *Questão de valores · Carlisle, Pensilvânia · 1879 a 1938*
 
 Indiana, 1884. Uma menina de oito anos se esconde debaixo de uma cama. Ouviu dizer que vão cortar o seu cabelo. No povo dela, os Yankton Dakota, cabelo curto é sinal de luto ou de covardia. Vozes a chamam numa língua que ela não entende. Puxam-na para fora e a amarram numa cadeira. Ela sente a tesoura fria na nuca.
 
-Quinze anos depois, a menina é professora de música numa escola igual, a mais famosa delas, em Carlisle. Toca violino muito bem. Escolheu para si um nome em lakota, Zitkala-Ša, pássaro vermelho.
+Treze anos depois, a menina começa a dar aula numa escola igual, a mais famosa delas, em Carlisle. Toca violino muito bem. Escolheu para si um nome em lakota, Zitkala-Ša, pássaro vermelho.
 
-À noite, no quarto, escreve o que lembra. O chefe da escola não sabe.
+Fica lá pouco tempo. Muda-se para Boston, para estudar violino, e é de lá que põe no papel o que lembra.
 
 ## Os dois lados
 
@@ -61,11 +61,11 @@ Zitkala-Ša aprendeu muito no internato e não negava isso. Ganhou concurso de o
 
 ## O que decidiu
 
-O jornal de Carlisle publicou uma resenha sem assinatura. Dizia que ela era ingrata e que dava uma ideia falsa da escola. Pratt a tinha levado em turnê com a banda para mostrar o sucesso do seu método. Pouco depois, ela saiu.
+O jornal de Carlisle publicou uma resenha sem assinatura. Dizia que ela era ingrata e que dava uma ideia falsa da escola. Mesmo assim, em março de 1900, Pratt a chamou de Boston para tocar violino na turnê da banda da escola. Escreveu a um colega que a queria do seu lado. Ela tocou, foi aplaudida e continuou a escrever o que pensava.
 
 Quem tinha razão não se mede com luneta, mas o custo se pode contar. O modelo de Carlisle se espalhou por centenas de internatos. Muitas crianças morreram neles, de tuberculose, gripe e abandono, e foram enterradas ali mesmo. As que voltaram muitas vezes já não conseguiam falar com os avós. Dezenas de línguas ficaram com poucos falantes.
 
-Pratt acreditava de verdade que fazia o bem. Isso explica, e não desculpa. Na mesma época, na mesma escola, havia uma professora dizendo o contrário, por escrito.
+Pratt acreditava de verdade que fazia o bem. Isso explica, e não desculpa. Na mesma época, uma mulher que tinha dado aula na escola dele dizia o contrário, por escrito.
 
 ## O que sobrou da briga
 

@@ -1,8 +1,8 @@
 fim: pedacos
 class: povos|e3|br eu
-img: Jose de Alencar.jpg | Alberto Henschel, cerca de 1870 | Domínio público | a conferir | d
+img: Jose de Alencar.jpg | Alberto Henschel, cerca de 1870 | Domínio público | 428 x 577 | l
 uso: lado A: José de Alencar por volta de 1870 | side A: José de Alencar, about 1870 | lado A: José de Alencar hacia 1870 | côté A : José de Alencar vers 1870
-img: Manuel Pinheiro Chagas.png | autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa | Domínio público pela idade | a conferir | d
+img: Manuel Pinheiro Chagas.png | autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa | Domínio público | 1760 x 2652 | l
 uso: lado B: Manuel Pinheiro Chagas | side B: Manuel Pinheiro Chagas | lado B: Manuel Pinheiro Chagas | côté B : Manuel Pinheiro Chagas
 falta: A pintura "Iracema", de Medeiros (1884), é livre, mas mostra a personagem sem roupa: não usar. Abertura possível: praia do Ceará.
 src: https://www.e-publicacoes.uerj.br/intellectus/article/download/27686/19870/88833 | O que Chagas elogiou e criticou, e a resposta de Alencar | What Chagas praised and criticised, and Alencar’s reply | Lo que Chagas elogió y criticó, y la respuesta de Alencar | Ce que Chagas loua et critiqua, et la réponse d’Alencar | Revista Intellèctus, UERJ
@@ -33,7 +33,7 @@ tl: 1870: Alencar responde no pós-escrito da segunda edição
 tl: 1872: no prefácio de "Sonhos d'ouro", ele volta ao assunto
 tl: 1874: Alencar escreve "Questão filológica", que só sairia inteira em 1919
 # cena
-Rio de Janeiro, 1870. José de Alencar prepara a segunda edição de "Iracema". O romance conta o encontro de uma indígena e um português na costa do Ceará, e fez sucesso. Falta uma coisa. Do outro lado do mar, um crítico de 25 anos tinha escrito que o livro era lindo e estava mal escrito.
+Rio de Janeiro, 1870. José de Alencar prepara a segunda edição de "Iracema". O romance conta o encontro de uma indígena e um português na costa do Ceará, e fez sucesso. Falta uma coisa. Do outro lado do mar, um crítico de vinte e poucos anos tinha escrito que o livro era lindo e estava mal escrito.
 
 Alencar pega a pena. Não vai corrigir as frases. Vai defender, uma por uma, as palavras que o crítico achou erradas: onde pôs o pronome, por que usou o artigo, de onde tirou aquele adjetivo.
 
@@ -77,7 +77,7 @@ tl: 1870: Alencar replies in the afterword to the second edition
 tl: 1872: he returns to the subject in the preface to “Sonhos d’ouro”
 tl: 1874: Alencar writes “Questão filológica”, not printed in full until 1919
 # cena
-Rio de Janeiro, 1870. José de Alencar is preparing the second edition of “Iracema”. The novel tells of an Indigenous woman and a Portuguese man who meet on the coast of Ceará, and it has done well. One thing is missing. Across the ocean, a critic of 25 had written that the book was beautiful and badly written.
+Rio de Janeiro, 1870. José de Alencar is preparing the second edition of “Iracema”. The novel tells of an Indigenous woman and a Portuguese man who meet on the coast of Ceará, and it has done well. One thing is missing. Across the ocean, a critic in his twenties had written that the book was beautiful and badly written.
 
 Alencar takes up his pen. He is not going to correct the sentences. He is going to defend, one by one, the words the critic thought wrong: where he put the pronoun, why he used the article, where he found that adjective.
 
@@ -121,7 +121,7 @@ tl: 1870: Alencar responde en el epílogo de la segunda edición
 tl: 1872: en el prefacio de “Sonhos d’ouro” vuelve sobre el asunto
 tl: 1874: Alencar escribe “Questão filológica”, que no se publicó entera hasta 1919
 # cena
-Río de Janeiro, 1870. José de Alencar prepara la segunda edición de “Iracema”. La novela cuenta el encuentro de una indígena y un portugués en la costa de Ceará, y tuvo éxito. Falta una cosa. Al otro lado del mar, un crítico de 25 años había escrito que el libro era hermoso y estaba mal escrito.
+Río de Janeiro, 1870. José de Alencar prepara la segunda edición de “Iracema”. La novela cuenta el encuentro de una indígena y un portugués en la costa de Ceará, y tuvo éxito. Falta una cosa. Al otro lado del mar, un crítico de veintitantos años había escrito que el libro era hermoso y estaba mal escrito.
 
 Alencar toma la pluma. No va a corregir las frases. Va a defender, una por una, las palabras que al crítico le parecieron erróneas: dónde puso el pronombre, por qué usó el artículo, de dónde sacó aquel adjetivo.
 
@@ -165,7 +165,7 @@ tl: 1870 : Alencar répond dans la postface de la deuxième édition
 tl: 1872 : il y revient dans la préface de « Sonhos d’ouro »
 tl: 1874 : Alencar écrit « Questão filológica », publiée en entier seulement en 1919
 # cena
-Rio de Janeiro, 1870. José de Alencar prépare la deuxième édition d’« Iracema ». Le roman raconte la rencontre d’une femme indigène et d’un Portugais sur la côte du Ceará, et il a du succès. Il manque une chose. De l’autre côté de la mer, un critique de 25 ans avait écrit que le livre était beau et mal écrit.
+Rio de Janeiro, 1870. José de Alencar prépare la deuxième édition d’« Iracema ». Le roman raconte la rencontre d’une femme indigène et d’un Portugais sur la côte du Ceará, et il a du succès. Il manque une chose. De l’autre côté de la mer, un critique d’une vingtaine d’années avait écrit que le livre était beau et mal écrit.
 
 Alencar prend la plume. Il ne va pas corriger les phrases. Il va défendre, un par un, les mots que le critique a jugés fautifs : la place du pronom, l’emploi de l’article, l’origine de tel adjectif.
 

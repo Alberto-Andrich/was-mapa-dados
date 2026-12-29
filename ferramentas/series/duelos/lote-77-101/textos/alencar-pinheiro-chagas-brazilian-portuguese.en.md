@@ -1,7 +1,7 @@
 ---
 slug: alencar-pinheiro-chagas-brazilian-portuguese
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Alencar vs. Pinheiro Chagas: is Brazilian a language?"
 pergunta: "Is the Portuguese spoken in Brazil wrong?"
@@ -27,20 +27,20 @@ imagens:
     uso: "side A: José de Alencar, about 1870"
     autor: "Alberto Henschel, cerca de 1870"
     licenca: "Domínio público"
-    tamanho: "a conferir"
+    tamanho: "428 x 577"
     conferida: "see the Portuguese file"
   - arquivo: "Manuel Pinheiro Chagas.png"
     uso: "side B: Manuel Pinheiro Chagas"
     autor: "autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1760 x 2652"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---
 
 *Each was partly right · Rio de Janeiro and Lisbon · 1865 to 1874*
 
-Rio de Janeiro, 1870. José de Alencar is preparing the second edition of “Iracema”. The novel tells of an Indigenous woman and a Portuguese man who meet on the coast of Ceará, and it has done well. One thing is missing. Across the ocean, a critic of 25 had written that the book was beautiful and badly written.
+Rio de Janeiro, 1870. José de Alencar is preparing the second edition of “Iracema”. The novel tells of an Indigenous woman and a Portuguese man who meet on the coast of Ceará, and it has done well. One thing is missing. Across the ocean, a critic in his twenties had written that the book was beautiful and badly written.
 
 Alencar takes up his pen. He is not going to correct the sentences. He is going to defend, one by one, the words the critic thought wrong: where he put the pronoun, why he used the article, where he found that adjective.
 

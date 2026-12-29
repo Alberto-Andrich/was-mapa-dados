@@ -1,8 +1,8 @@
 fim: aberto
 class: conserva povos|e5|af eu
-img: Wildebeest Migration in Serengeti National Park, Tanzania.jpg | Daniel Rosengren | CC BY 4.0 | a conferir | l
+img: Wildebeest Migration in Serengeti National Park, Tanzania.jpg | Daniel Rosengren | CC BY 4.0 | 1776 x 1080 | l
 uso: abertura: a migração dos gnus no Serengeti | opening: the wildebeest migration in the Serengeti | apertura: la migración de los ñus en el Serengueti | ouverture : la migration des gnous dans le Serengeti
-img: Grab von Michael und Bernhard Grzimek.jpg | autor na página do Commons | CC BY-SA 4.0 | a conferir | l
+img: Grab von Michael und Bernhard Grzimek.jpg | Chrisi1964 | CC BY-SA 4.0 | 4940 x 3239 | l
 uso: corpo: o túmulo de Michael e Bernhard Grzimek na borda da cratera de Ngorongoro | body: the grave of Michael and Bernhard Grzimek on the rim of Ngorongoro Crater | cuerpo: la tumba de Michael y Bernhard Grzimek en el borde del cráter del Ngorongoro | corps : la tombe de Michael et Bernhard Grzimek au bord du cratère du Ngorongoro
 falta: Não achei nesta busca retrato livre de Grzimek nem de Fosbrooke. Seria bom ter uma foto livre de pastores maasai com gado, com autorização de imagem.
 src: https://www.environmentandsociety.org/sites/default/files/key_docs/rogers_2009_4.pdf | A história dos primeiros anos de Ngorongoro | The history of Ngorongoro’s first years | La historia de los primeros años de Ngorongoro | L’histoire des premières années du Ngorongoro | Peter Rogers, Global Environment
@@ -10,6 +10,8 @@ src: https://www.historytoday.com/archive/feature/east-africas-tourist-war | Grz
 src: https://www.sc.edu/uofsc/posts/2016/02/02_lekan_serengeti_tourism.php | O historiador Thomas Lekan sobre o Serengeti | Historian Thomas Lekan on the Serengeti | El historiador Thomas Lekan sobre el Serengueti | L’historien Thomas Lekan sur le Serengeti | University of South Carolina
 src: https://cambridge.org/core/services/aop-cambridge-core/content/view/570599C689FE8C4BC4BF44849C24068F/S0030605300004506a.pdf/success-story-at-ngorongoro.pdf | O balanço escrito pelo próprio Fosbrooke | Fosbrooke’s own account | El balance escrito por el propio Fosbrooke | Le bilan écrit par Fosbrooke lui-même | Oryx
 src: https://courseware.e-education.psu.edu/courses/earth105new/content/lesson12/06.html | O que os Maasai perderam e o que receberam | What the Maasai lost and what they were given | Lo que los masáis perdieron y lo que recibieron | Ce que les Massaïs ont perdu et reçu | Penn State University
+src: https://thechanzo.com/2026/03/13/only-7-of-ngorongoro-residents-have-relocated-commission-tells-president-samia-and-the-exercise-was-poorly-managed/ | O relatório de março de 2026 sobre a mudança das famílias | The March 2026 report on the relocation of families | El informe de marzo de 2026 sobre el traslado de las familias | Le rapport de mars 2026 sur le départ des familles | The Chanzo
+src: https://www.hrw.org/report/2024/07/31/its-killing-culture/human-rights-impacts-relocating-tanzanias-maasai | As queixas dos moradores | The residents’ complaints | Las quejas de los habitantes | Les plaintes des habitants | Human Rights Watch, 2024
 go: /destinations/serengeti-national-park | O parque: [Serengeti]. | The park: [Serengeti]. | El parque: [Serengueti]. | Le parc : [Serengeti].
 go: /destinations/ngorongoro-crater | A cratera onde gente e bicho ficaram juntos: [Ngorongoro]. | The crater where people and animals stayed together: [Ngorongoro]. | El cráter donde gente y animales siguieron juntos: [Ngorongoro]. | Le cratère où gens et bêtes restèrent ensemble : [Ngorongoro].
 go: /indicacoes-de-literatura/serengeti-shall-not-die | O livro de Grzimek: [Serengeti Shall Not Die]. | Grzimek’s book: [Serengeti Shall Not Die]. | El libro de Grzimek: [Serengeti Shall Not Die]. | Le livre de Grzimek : [Serengeti Shall Not Die].
@@ -34,7 +36,7 @@ tl: 1951: nasce o Parque Nacional do Serengeti
 tl: 1958: em abril, doze anciãos maasai assinam a saída do parque
 tl: 1959: Ngorongoro é separado do parque; Michael Grzimek morre num acidente de avião
 tl: 1961: Fosbrooke assume Ngorongoro; o futuro presidente Nyerere assina o Manifesto de Arusha
-tl: 1963: a agricultura é proibida em quase toda a área de Ngorongoro
+tl: 1975: uma lei nova proíbe a lavoura na área de Ngorongoro
 tl: 1979: a Unesco inscreve Ngorongoro como patrimônio mundial
 # cena
 Planície do Serengeti, janeiro de 1958. Um avião pequeno, pintado de listras como uma zebra, voa baixo. Dentro, um pai e um filho contam em voz alta. Mil, mil e quinhentos, dois mil. São gnus, e a mancha escura não acaba nunca. Bernhard e Michael Grzimek vieram da Alemanha para contar os animais e descobrir para onde vão.
@@ -49,15 +51,15 @@ Fosbrooke conhecia os Maasai desde os anos 1930, como sociólogo do governo colo
 # dec
 Nenhum dos dois ficou com a prova inteira.
 
-No parque sem moradores, os gnus passaram de umas 250 mil cabeças para mais de um milhão. Só que a causa principal não foi a saída das pessoas. Foi o fim de uma doença de boi, a peste bovina, combatida com vacina no próprio gado. Em Ngorongoro, com os pastores, a cratera continua entre os lugares de maior densidade de grandes animais do mundo. Isso favorece Fosbrooke.
+No parque sem moradores, os gnus passaram de umas 250 mil cabeças, em 1961, para mais de um milhão. Só que a causa principal não foi a saída das pessoas. Foi o fim de uma doença de boi, a peste bovina, combatida com vacina no próprio gado. Em Ngorongoro, com os pastores, a cratera continua entre os lugares de maior densidade de grandes animais do mundo. Isso favorece Fosbrooke.
 
-Mas a promessa feita aos Maasai se desfez aos poucos. O governo proibiu a lavoura, depois o gado dentro da cratera, e o conselho que decidia quase não tinha pastores. O próprio Fosbrooke assinou parte dessas regras. Hoje moram na área muito mais pessoas que em 1959, com menos gado por família, e muitas passam necessidade.
+Mas a promessa feita aos Maasai se desfez aos poucos. Em 1958, doze anciãos tinham assinado a saída do parque em nome de todos, e muitos contestam até hoje que pudessem fazer isso. O governo proibiu a lavoura, tirou o gado de dentro da cratera, e o conselho que decidia quase não tinha pastores. As primeiras restrições são do tempo do próprio Fosbrooke. Hoje moram na área muito mais pessoas que em 1959, com menos gado por família, e muitas passam necessidade.
 # sob
 Grzimek acertou o tamanho da ameaça e errou o culpado. Quem mais matava animais eram caçadores com arma e armadilha, e doenças trazidas de fora. Os Maasai pagaram por uma ideia de paisagem vazia que nunca tinha existido.
 
 Fosbrooke acertou que gente e fauna podem viver juntas. Faltou deixar os moradores mandarem.
 
-A Tanzânia protege hoje perto de um terço do seu território, e parte do dinheiro do turismo paga escolas e estradas. O governo diz que Ngorongoro tem gente demais e quer que famílias se mudem. Organizações maasai dizem que a mudança é forçada e foram aos tribunais. O que falta para decidir não é só biologia. É saber quanta gente e quanto gado a terra aguenta, medido junto com quem mora nela, e quem tem o direito de escolher.
+A Tanzânia protege hoje perto de um terço do seu território, e parte do dinheiro do turismo paga escolas e estradas. O governo diz que Ngorongoro tem gente e gado demais para a terra, e desde 2022 oferece casa e compensação a quem se muda para outra região. Diz que a saída é voluntária. Organizações maasai e grupos de direitos humanos dizem que não é, porque escolas, saúde e pasto foram sendo cortados. Em março de 2026, uma comissão do próprio governo contou que só 7% das famílias previstas tinham saído e apontou falhas; outra avisou que a fauna corre risco se nada mudar. Um grupo de defesa dos Maasai recusou os dois relatórios. O que falta para decidir não é só biologia. É saber quanta gente e quanto gado a terra aguenta, medido junto com quem mora nela, e quem tem o direito de escolher.
 # err
 **Que o Serengeti era uma natureza sem gente.** Há sinais de pessoas ali há muitíssimo tempo, e pastores há milhares de anos.
 
@@ -79,7 +81,7 @@ tl: 1951: Serengeti National Park is created
 tl: 1958: in April, twelve Maasai elders sign away residence in the park
 tl: 1959: Ngorongoro is separated from the park; Michael Grzimek dies in a plane crash
 tl: 1961: Fosbrooke takes over Ngorongoro; future president Nyerere signs the Arusha Manifesto
-tl: 1963: farming is banned in nearly all of the Ngorongoro area
+tl: 1975: a new law bans farming in the Ngorongoro area
 tl: 1979: UNESCO lists Ngorongoro as a World Heritage site
 # cena
 The Serengeti plain, January 1958. A small plane, striped like a zebra, flies low. Inside, a father and a son are counting aloud. A thousand, fifteen hundred, two thousand. They are wildebeest. Bernhard and Michael Grzimek have come from Germany to count the animals and find out where they go.
@@ -94,15 +96,15 @@ Fosbrooke had known the Maasai since the 1930s, as a sociologist for the colonia
 # dec
 Neither man came away with the whole proof.
 
-In the park without residents, the wildebeest rose from about 250,000 to more than a million. But the main cause was not that people had left. It was the end of a cattle disease, rinderpest, fought with vaccine in the cattle themselves. At Ngorongoro, with its herders, the crater remains among the places with the greatest density of large animals in the world. That speaks for Fosbrooke.
+In the park without residents, the wildebeest rose from about 250,000 in 1961 to more than a million. But the main cause was not that people had left. It was the end of a cattle disease, rinderpest, fought with vaccine in the cattle themselves. At Ngorongoro, with its herders, the crater remains among the places with the greatest density of large animals in the world. That speaks for Fosbrooke.
 
-Yet the promise made to the Maasai came undone little by little. The government banned farming, then cattle inside the crater, and the board that decided had hardly any herders on it. Fosbrooke himself signed some of those rules. Far more people live in the area now than in 1959, with fewer cattle per family, and many are in need.
+Yet the promise made to the Maasai came undone little by little. In 1958 twelve elders had signed away the park on behalf of everyone, and many still dispute that they had the right to. The government banned farming and removed the cattle from inside the crater, and the board that decided had hardly any herders on it. The first restrictions date from Fosbrooke’s own time. Far more people live in the area now than in 1959, with fewer cattle per family, and many are in need.
 # sob
 Grzimek was right about the size of the threat and wrong about the culprit. Those who killed most were hunters with guns and snares, and diseases from outside. The Maasai paid for an idea of empty landscape that had never existed.
 
 Fosbrooke was right that people and wildlife can live together. What was missing was letting the residents decide.
 
-Tanzania today protects close to a third of its territory, and part of the tourist money pays for schools and roads. The government says that Ngorongoro has too many people and wants families to move. Maasai organisations say the move is forced and have gone to court. What is needed to settle this is more than biology. It is to know how many people and how many cattle the land can bear, measured together with those who live on it, and who has the right to choose.
+Tanzania today protects close to a third of its territory, and part of the tourist money pays for schools and roads. The government says that Ngorongoro has too many people and cattle for the land, and since 2022 has offered houses and compensation to those who move to another region. It says that leaving is voluntary. Maasai organisations and human rights groups say it is not, because schooling, health care and grazing have been cut back. In March 2026 a commission set up by the government itself found that only 7 per cent of the planned households had left, and listed failings; another warned that wildlife is at risk if nothing changes. A Maasai advocacy group rejected both reports. What is needed to settle this is more than biology. It is to know how many people and how many cattle the land can bear, measured together with those who live on it, and who has the right to choose.
 # err
 **That the Serengeti was a wilderness without people.** There are traces of people there from very far back, and of herders for thousands of years.
 
@@ -124,7 +126,7 @@ tl: 1951: nace el Parque Nacional del Serengueti
 tl: 1958: en abril, doce ancianos masáis firman la salida del parque
 tl: 1959: Ngorongoro se separa del parque; Michael Grzimek muere en un accidente de avión
 tl: 1961: Fosbrooke asume Ngorongoro; el futuro presidente Nyerere firma el Manifiesto de Arusha
-tl: 1963: se prohíbe la agricultura en casi toda el área de Ngorongoro
+tl: 1975: una nueva ley prohíbe los cultivos en el área de Ngorongoro
 tl: 1979: la Unesco inscribe Ngorongoro como patrimonio mundial
 # cena
 Llanura del Serengueti, enero de 1958. Un avión pequeño, pintado a rayas como una cebra, vuela bajo. Dentro, un padre y un hijo cuentan en voz alta. Mil, mil quinientos, dos mil. Son ñus. Bernhard y Michael Grzimek han venido de Alemania para contar los animales y averiguar adónde van.
@@ -139,15 +141,15 @@ Fosbrooke conocía a los masáis desde los años treinta, como sociólogo del go
 # dec
 Ninguno se quedó con la prueba entera.
 
-En el parque sin habitantes, los ñus pasaron de unos 250.000 a más de un millón. Pero la causa principal no fue que se marchara la gente. Fue el fin de una enfermedad del ganado, la peste bovina, combatida con vacunas en las propias vacas. En Ngorongoro, con los pastores, el cráter sigue entre los lugares con mayor densidad de grandes animales del mundo. Eso favorece a Fosbrooke.
+En el parque sin habitantes, los ñus pasaron de unos 250.000, en 1961, a más de un millón. Pero la causa principal no fue que se marchara la gente. Fue el fin de una enfermedad del ganado, la peste bovina, combatida con vacunas en las propias vacas. En Ngorongoro, con los pastores, el cráter sigue entre los lugares con mayor densidad de grandes animales del mundo. Eso favorece a Fosbrooke.
 
-Sin embargo, la promesa hecha a los masáis se deshizo poco a poco. El gobierno prohibió los cultivos, después el ganado dentro del cráter, y el consejo que decidía casi no tenía pastores. El propio Fosbrooke firmó parte de esas reglas. Hoy vive en el área mucha más gente que en 1959, con menos ganado por familia, y muchos pasan necesidad.
+Sin embargo, la promesa hecha a los masáis se deshizo poco a poco. En 1958, doce ancianos habían firmado la salida del parque en nombre de todos, y muchos discuten todavía que pudieran hacerlo. El gobierno prohibió los cultivos, sacó el ganado del cráter, y el consejo que decidía casi no tenía pastores. Las primeras restricciones son de la época del propio Fosbrooke. Hoy vive en el área mucha más gente que en 1959, con menos ganado por familia, y muchos pasan necesidad.
 # sob
 Grzimek acertó en el tamaño de la amenaza y se equivocó de culpable. Quienes más mataban eran cazadores con armas y trampas, y enfermedades traídas de fuera. Los masáis pagaron por una idea de paisaje vacío que nunca había existido.
 
 Fosbrooke acertó en que gente y fauna pueden vivir juntas. Faltó dejar que los habitantes mandaran.
 
-Tanzania protege hoy cerca de un tercio de su territorio, y parte del dinero del turismo paga escuelas y carreteras. El gobierno dice que Ngorongoro tiene demasiada gente y quiere que haya familias que se muden. Organizaciones masáis dicen que el traslado es forzado y han ido a los tribunales. Lo que falta para decidir no es solo biología. Es saber cuánta gente y cuánto ganado aguanta la tierra, medido junto con quienes viven en ella, y quién tiene derecho a elegir.
+Tanzania protege hoy cerca de un tercio de su territorio, y parte del dinero del turismo paga escuelas y carreteras. El gobierno dice que Ngorongoro tiene demasiada gente y ganado para la tierra, y desde 2022 ofrece casa y compensación a quien se muda a otra región. Dice que la salida es voluntaria. Organizaciones masáis y grupos de derechos humanos dicen que no lo es, porque se han ido recortando escuelas, salud y pastos. En marzo de 2026, una comisión del propio gobierno contó que solo el 7 % de las familias previstas se había ido y señaló fallos; otra avisó de que la fauna corre peligro si nada cambia. Un grupo de defensa de los masáis rechazó los dos informes. Lo que falta para decidir no es solo biología. Es saber cuánta gente y cuánto ganado aguanta la tierra, medido junto con quienes viven en ella, y quién tiene derecho a elegir.
 # err
 **Que el Serengueti era una naturaleza sin gente.** Hay rastros de personas allí desde hace muchísimo tiempo, y de pastores desde hace miles de años.
 
@@ -169,7 +171,7 @@ tl: 1951 : création du parc national du Serengeti
 tl: 1958 : en avril, douze anciens massaïs signent leur départ du parc
 tl: 1959 : le Ngorongoro est séparé du parc ; Michael Grzimek meurt dans un accident d’avion
 tl: 1961 : Fosbrooke prend la tête du Ngorongoro ; le futur président Nyerere signe le Manifeste d’Arusha
-tl: 1963 : l’agriculture est interdite dans presque toute la zone du Ngorongoro
+tl: 1975 : une nouvelle loi interdit les cultures dans la zone du Ngorongoro
 tl: 1979 : l’Unesco inscrit le Ngorongoro au patrimoine mondial
 # cena
 Plaine du Serengeti, janvier 1958. Un petit avion, rayé comme un zèbre, vole bas. À bord, un père et son fils comptent à voix haute. Mille, mille cinq cents, deux mille. Ce sont des gnous. Bernhard et Michael Grzimek sont venus d’Allemagne pour compter les animaux et découvrir où ils vont.
@@ -184,15 +186,15 @@ Fosbrooke connaissait les Massaïs depuis les années 1930, comme sociologue du 
 # dec
 Aucun des deux n’a emporté toute la preuve.
 
-Dans le parc sans habitants, les gnous sont passés d’environ 250 000 à plus d’un million. Mais la cause principale ne fut pas le départ des gens. Ce fut la fin d’une maladie du bétail, la peste bovine, combattue par la vaccination des vaches elles-mêmes. Au Ngorongoro, avec les éleveurs, le cratère reste parmi les lieux du monde où les grands animaux sont le plus denses. Voilà qui plaide pour Fosbrooke.
+Dans le parc sans habitants, les gnous sont passés d’environ 250 000, en 1961, à plus d’un million. Mais la cause principale ne fut pas le départ des gens. Ce fut la fin d’une maladie du bétail, la peste bovine, combattue par la vaccination des vaches elles-mêmes. Au Ngorongoro, avec les éleveurs, le cratère reste parmi les lieux du monde où les grands animaux sont le plus denses. Voilà qui plaide pour Fosbrooke.
 
-Pourtant, la promesse faite aux Massaïs s’est défaite peu à peu. Le gouvernement interdit les cultures, puis le bétail dans le cratère, et le conseil qui décidait ne comptait presque pas d’éleveurs. Fosbrooke lui-même signa une partie de ces règles. Bien plus de gens vivent aujourd’hui dans la zone qu’en 1959, avec moins de bétail par famille, et beaucoup sont dans le besoin.
+Pourtant, la promesse faite aux Massaïs s’est défaite peu à peu. En 1958, douze anciens avaient signé le départ du parc au nom de tous, et beaucoup contestent encore qu’ils en aient eu le droit. Le gouvernement interdit les cultures, fit sortir le bétail du cratère, et le conseil qui décidait ne comptait presque pas d’éleveurs. Les premières restrictions datent de l’époque de Fosbrooke lui-même. Bien plus de gens vivent aujourd’hui dans la zone qu’en 1959, avec moins de bétail par famille, et beaucoup sont dans le besoin.
 # sob
 Grzimek avait vu juste sur l’ampleur de la menace et s’est trompé de coupable. Ceux qui tuaient le plus étaient des chasseurs armés de fusils et de pièges, et des maladies venues d’ailleurs. Les Massaïs ont payé pour une idée de paysage vide qui n’avait jamais existé.
 
 Fosbrooke avait raison : gens et faune peuvent vivre ensemble. Il a manqué de laisser décider les habitants.
 
-La Tanzanie protège aujourd’hui près d’un tiers de son territoire, et une part de l’argent du tourisme paie des écoles et des routes. Le gouvernement dit que le Ngorongoro compte trop de monde et veut que des familles partent. Des organisations massaïs disent que ce départ est forcé et ont saisi les tribunaux. Pour trancher, la biologie ne suffit pas. Il faut savoir combien de gens et de bétail la terre supporte, en le mesurant avec ceux qui y vivent, et qui a le droit de choisir.
+La Tanzanie protège aujourd’hui près d’un tiers de son territoire, et une part de l’argent du tourisme paie des écoles et des routes. Le gouvernement dit que le Ngorongoro compte trop de monde et de bétail pour la terre, et offre depuis 2022 une maison et une compensation à ceux qui s’installent dans une autre région. Il dit que le départ est volontaire. Des organisations massaïs et des groupes de défense des droits humains disent que non, car l’école, les soins et les pâturages ont été réduits. En mars 2026, une commission créée par le gouvernement lui-même a compté que 7 % seulement des familles prévues étaient parties et relevé des fautes ; une autre a averti que la faune est en danger si rien ne change. Un groupe de défense des Massaïs a rejeté les deux rapports. Pour trancher, la biologie ne suffit pas. Il faut savoir combien de gens et de bétail la terre supporte, en le mesurant avec ceux qui y vivent, et qui a le droit de choisir.
 # err
 **Que le Serengeti était une nature sans hommes.** On y trouve des traces humaines depuis très longtemps, et d’éleveurs depuis des milliers d’années.
 

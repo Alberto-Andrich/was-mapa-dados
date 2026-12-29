@@ -1,10 +1,10 @@
 fim: prova
 class: altos|e4|al as
-img: Annie Smith Peck.jpg | Gray, Lake Linden, Michigan, 1878 na ficha do Commons | Domínio público pela idade | a conferir | d
+img: Annie Smith Peck.jpg | Gray, Lake Linden, Michigan, 1878 na ficha do Commons | Domínio público | 357 x 400 | l
 uso: lado A: Annie Smith Peck em roupa de escalada | side A: Annie Smith Peck in climbing costume | lado A: Annie Smith Peck con ropa de escalada | côté A : Annie Smith Peck en tenue d’escalade
-img: FannyBullockWorkmanVotesWomen.jpg | William Hunter Workman, publicada em 1917 | Domínio público (antes de 1931) | a conferir | d
+img: FannyBullockWorkmanVotesWomen.jpg | William Hunter Workman, publicada em 1917 | Domínio público | 764 x 960 | l
 uso: lado B: Fanny Bullock Workman no Caracórum, com um cartaz pelo voto das mulheres | side B: Fanny Bullock Workman in the Karakoram with a “Votes for Women” placard | lado B: Fanny Bullock Workman en el Karakórum, con un cartel por el voto de las mujeres | côté B : Fanny Bullock Workman dans le Karakoram, avec une pancarte pour le vote des femmes
-falta: Falta uma foto livre do Huascarán norte para a abertura; não achei nesta busca.
+falta: Não achei foto livre do Huascarán norte. A abertura usa o Alpamayo, da mesma Cordilheira Branca, e a legenda diz isso.
 src: https://rsaba.wescreates.wesleyan.edu/?p=2797 | Peck, nas palavras dela, sobre a conta da medição | Peck, in her own words, on the cost of the survey | Peck, en sus palabras, sobre el costo de la medición | Peck, dans ses mots, sur le coût de la mesure | Wesleyan University
 src: https://rsaba.wescreates.wesleyan.edu/?p=2904 | Workman e as cartas entre as duas | Workman and the letters between them | Workman y las cartas entre las dos | Workman et les lettres échangées | Wesleyan University
 src: https://www.ric.edu/northburialground/tours_women-peckannie.html | A escalada, o congelamento de Rudolf e o pico norte | The climb, Rudolf’s frostbite and the north peak | La escalada, la congelación de Rudolf y el pico norte | L’ascension, les gelures de Rudolf et le sommet nord | Rhode Island College
@@ -56,7 +56,7 @@ A medição custou 13 mil dólares. Peck respondeu com ironia: parecia muito din
 
 O recorde apagou o que a escalada teve de grande e de triste. Peck fez a primeira ascensão de um dos picos mais altos dos Andes. E Rudolf Taugwalder perdeu quase toda uma das mãos e parte de um pé por congelamento. Ele era o homem que ganhava a vida com as mãos. Quase nenhum jornal pôs o nome dele no título.
 
-As duas queriam a mesma coisa fora da montanha. Peck levou uma bandeira pelo voto feminino a outro cume peruano, o Coropuna, em 1911. Workman posou no Caracórum, a mais de 6 mil metros, com um cartaz que pedia votos para as mulheres. Juntas teriam feito um belo retrato. Não achei sinal de que tenham tentado.
+As duas queriam a mesma coisa fora da montanha. Peck levou uma bandeira pelo voto feminino a outro cume peruano, o Coropuna, em 1911. Workman posou no Caracórum, a mais de 6 mil metros, com um cartaz que pedia votos para as mulheres. Juntas teriam feito um belo retrato. Não há sinal conhecido de que tenham tentado.
 # err
 **Que Peck subiu a montanha mais alta do Peru.** Ela subiu o pico norte. O sul, mais de cem metros mais alto, só foi alcançado em 1932.
 

@@ -1,7 +1,7 @@
 ---
 slug: bombard-lindemann-drinking-seawater
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Bombard contre Lindemann : un naufragé peut-il boire l’eau de mer ?"
 pergunta: "Boire l’eau de mer sauve-t-il ou tue-t-il ?"
@@ -25,9 +25,9 @@ linha-do-tempo:
 imagens:
   - arquivo: "Нептун.jpg"
     uso: "ouverture : le kayak pliant de Hannes Lindemann, au Deutsches Museum de Munich"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    autor: "Vitold Muratov"
+    licenca: "Domínio público"
+    tamanho: "3423 x 2248"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---

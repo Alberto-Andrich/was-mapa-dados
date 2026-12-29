@@ -1,7 +1,7 @@
 ---
 slug: bell-al-husri-iraq-antiquities
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Bell vs. al-Husri: who owns what comes out of the ground?"
 pergunta: "Should the digger keep half of what is found?"
@@ -27,19 +27,19 @@ imagens:
   - arquivo: "BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg"
     uso: "side A: Gertrude Bell in Babylon, 1909"
     autor: "autor desconhecido, Gertrude Bell Archive, 1909"
-    licenca: "Domínio público pela idade"
+    licenca: "Domínio público"
     tamanho: "2000 x 2647"
     conferida: "see the Portuguese file"
   - arquivo: "Sati al-Husri.jpg"
     uso: "side B: Sati al-Husri, about 1919 (small image)"
     autor: "autor desconhecido, entre 1918 e 1920"
-    licenca: "licença a conferir"
+    licenca: "Domínio público"
     tamanho: "262 x 427"
     conferida: "see the Portuguese file"
   - arquivo: "The Great Golden Lyre from Ur, Iraq Museum.jpg"
     uso: "opening: the great golden lyre from Ur in the Iraq Museum; the bull’s head is a replica"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "Osama Shukir Muhammed Amin FRCP(Glasg)"
+    licenca: "CC BY-SA 4.0"
     tamanho: "6016 x 4016"
     conferida: "see the Portuguese file"
 ---

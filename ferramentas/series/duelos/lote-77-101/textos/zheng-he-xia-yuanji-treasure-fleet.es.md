@@ -1,7 +1,7 @@
 ---
 slug: zheng-he-xia-yuanji-treasure-fleet
 idioma: es
-estado: "escrito el 28/12/2026; falta segunda lectura; no publicado"
+estado: "escrito el 28/12/2026; segunda lectura hecha el 29/12/2026; no publicado"
 escrito: 2026-12-28
 titulo: "Zheng He contra Xia Yuanji: ¿valía la pena ir tan lejos?"
 pergunta: "¿Por qué China dejó de navegar?"
@@ -19,7 +19,7 @@ o-que-decidiu: "La muerte de un emperador: en 1424 su hijo dio la razón al mini
 linha-do-tempo:
   - "1405: sale el primer viaje"
   - "1414: enviados de Bengala llevan una jirafa a la corte"
-  - "1421: Xia Yuanji es encarcelado por criticar los gastos del emperador"
+  - "1421: Xia Yuanji es encarcelado por oponerse al gasto de una nueva guerra del emperador"
   - "1424: el 7 de septiembre, el nuevo emperador detiene los viajes; al día siguiente libera a Xia"
   - "1431: sale el séptimo y último viaje, que vuelve en 1433"
 imagens:
@@ -32,13 +32,13 @@ imagens:
   - arquivo: "Xia Yuanji.jpg"
     uso: "lado B: Xia Yuanji, en un grabado publicado en 1609"
     autor: "do livro Sancai Tuhui, 1609"
-    licenca: "Domínio público pela idade"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "500 x 648"
     conferida: "ver el archivo portugués"
   - arquivo: "Zheng He statue.jpg"
     uso: "lado A: estatua moderna de Zheng He; no se conoce retrato hecho en vida"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "22Kartika"
+    licenca: "CC BY-SA 3.0"
     tamanho: "2423 x 3475"
     conferida: "ver el archivo portugués"
 ---
@@ -75,7 +75,7 @@ Hongxi murió en menos de un año. Su hijo Xuande quiso ver la flota una vez má
 
 Mucha gente usa esta historia como moraleja: China cerró la puerta y Europa la abrió. Es demasiado simple. El imperio siguió siendo rico, poblado y ligado al comercio durante siglos.
 
-Tampoco hay que pintar a Zheng He como pacifista. La flota llevaba miles de soldados, cambió a un rey en Ceilán e intervino en Sumatra. Pero no fundó colonias por la fuerza, y eso la distingue de los portugueses que llegarían al Índico setenta años después.
+Tampoco hay que pintar a Zheng He como pacifista. La flota llevaba miles de soldados, cambió a un rey en Ceilán e intervino en Sumatra. Pero no fundó colonias por la fuerza, y eso la distingue de los portugueses que llegarían al Índico unos sesenta y cinco años después.
 
 Queda la pregunta que hizo Xia y que cada generación repite, hoy delante de los cohetes: ¿cuánto vale ir a ver qué hay al otro lado, cuando faltan cosas en casa? Quien va y quien paga casi nunca son los mismos.
 

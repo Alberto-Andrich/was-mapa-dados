@@ -1,8 +1,8 @@
 fim: valores
 class: direitos povos|e3 e4|an
-img: Richard Henry Pratt 1904.jpg | autor não identificado, 1904 | Domínio público pela idade | 1252 x 1616 | d
+img: Richard Henry Pratt 1904.jpg | autor não identificado, 1904 | Domínio público | 1252 x 1616 | l
 uso: lado A: Richard Henry Pratt em 1904 | side A: Richard Henry Pratt in 1904 | lado A: Richard Henry Pratt en 1904 | côté A : Richard Henry Pratt en 1904
-img: Zitkala-Sa, 1898.jpg | Gertrude Käsebier, 1898, Smithsonian Institution | Domínio público pela idade | a conferir | d
+img: Zitkala-Sa, 1898.jpg | Gertrude Käsebier, 1898, Smithsonian Institution | Domínio público | 1457 x 1977 | l
 uso: lado B: Zitkala-Ša com o violino, em 1898, fotografada por Gertrude Käsebier | side B: Zitkala-Ša with her violin, 1898, photographed by Gertrude Käsebier | lado B: Zitkala-Ša con el violín, en 1898, fotografiada por Gertrude Käsebier | côté B : Zitkala-Ša et son violon, en 1898, photographiée par Gertrude Käsebier
 falta: Não usar as fotos de "antes e depois" dos alunos de Carlisle: eram propaganda da escola e mostram crianças.
 src: https://learninglab.si.edu/cabinet/file/db07c79d-6056-4cc8-984d-f2d99feaf353/BLCS2_KilltheIndianSavetheMan.pdf | O discurso de Pratt em 1892 | Pratt’s 1892 speech | El discurso de Pratt en 1892 | Le discours de Pratt en 1892 | Smithsonian
@@ -37,19 +37,19 @@ tl: 1926: Zitkala-Ša funda o Conselho Nacional dos Índios Americanos
 # cena
 Indiana, 1884. Uma menina de oito anos se esconde debaixo de uma cama. Ouviu dizer que vão cortar o seu cabelo. No povo dela, os Yankton Dakota, cabelo curto é sinal de luto ou de covardia. Vozes a chamam numa língua que ela não entende. Puxam-na para fora e a amarram numa cadeira. Ela sente a tesoura fria na nuca.
 
-Quinze anos depois, a menina é professora de música numa escola igual, a mais famosa delas, em Carlisle. Toca violino muito bem. Escolheu para si um nome em lakota, Zitkala-Ša, pássaro vermelho.
+Treze anos depois, a menina começa a dar aula numa escola igual, a mais famosa delas, em Carlisle. Toca violino muito bem. Escolheu para si um nome em lakota, Zitkala-Ša, pássaro vermelho.
 
-À noite, no quarto, escreve o que lembra. O chefe da escola não sabe.
+Fica lá pouco tempo. Muda-se para Boston, para estudar violino, e é de lá que põe no papel o que lembra.
 # a
 Pratt se via como amigo dos indígenas, e comparado a muitos da sua época era. Generais falavam em extermínio. Ele dizia que a diferença entre as pessoas vinha da criação, e não do sangue. Mas a saída que oferecia era outra forma de fim. Em 1892, disse que era preciso "matar o índio e salvar o homem". Na escola dele, crianças perdiam o nome, a roupa e o cabelo, e eram castigadas por falar a língua da mãe. As férias em casa eram evitadas. No verão, muitos iam trabalhar em casas e fazendas de famílias brancas.
 # b
 Zitkala-Ša aprendeu muito no internato e não negava isso. Ganhou concurso de oratória, tocou para o presidente. O que recusava era o preço. Em 1900, contou numa revista lida pelo país inteiro o medo, a fome de carinho e o vazio de voltar para casa sem ser mais de lá. Escreveu que se sentia como uma árvore arrancada, sem casca. Perguntava se quem elogiava aquelas escolas tinha olhado bem para as crianças.
 # dec
-O jornal de Carlisle publicou uma resenha sem assinatura. Dizia que ela era ingrata e que dava uma ideia falsa da escola. Pratt a tinha levado em turnê com a banda para mostrar o sucesso do seu método. Pouco depois, ela saiu.
+O jornal de Carlisle publicou uma resenha sem assinatura. Dizia que ela era ingrata e que dava uma ideia falsa da escola. Mesmo assim, em março de 1900, Pratt a chamou de Boston para tocar violino na turnê da banda da escola. Escreveu a um colega que a queria do seu lado. Ela tocou, foi aplaudida e continuou a escrever o que pensava.
 
 Quem tinha razão não se mede com luneta, mas o custo se pode contar. O modelo de Carlisle se espalhou por centenas de internatos. Muitas crianças morreram neles, de tuberculose, gripe e abandono, e foram enterradas ali mesmo. As que voltaram muitas vezes já não conseguiam falar com os avós. Dezenas de línguas ficaram com poucos falantes.
 
-Pratt acreditava de verdade que fazia o bem. Isso explica, e não desculpa. Na mesma época, na mesma escola, havia uma professora dizendo o contrário, por escrito.
+Pratt acreditava de verdade que fazia o bem. Isso explica, e não desculpa. Na mesma época, uma mulher que tinha dado aula na escola dele dizia o contrário, por escrito.
 # sob
 Zitkala-Ša passou o resto da vida no trabalho que a escola queria impedir. Reuniu histórias do seu povo num livro, escreveu uma ópera com base na Dança do Sol e lutou pelo direito de voto e pela terra. Usou o inglês aprendido no internato para isso. É uma ironia que ela conhecia bem.
 
@@ -82,19 +82,19 @@ tl: 1926: Zitkala-Ša founds the National Council of American Indians
 # cena
 Indiana, 1884. A girl of eight is hiding under a bed. She has heard that they are going to cut her hair. Among her people, the Yankton Dakota, short hair is a sign of mourning or of cowardice. Voices call her in a language she does not understand. They drag her out and tie her to a chair. She feels the cold scissors on her neck.
 
-Fifteen years later the girl is a music teacher at a similar school, the best known of them all, in Carlisle. She plays the violin beautifully. She has chosen a name for herself in Lakota: Zitkala-Ša, red bird.
+Thirteen years later the girl starts teaching at a similar school, the best known of them all, in Carlisle. She plays the violin beautifully. She has chosen a name for herself in Lakota: Zitkala-Ša, red bird.
 
-At night, in her room, she writes down what she remembers. The head of the school does not know.
+She does not stay long. She moves to Boston to study the violin, and it is there that she puts what she remembers on paper.
 # a
 Pratt thought of himself as a friend of the Indians, and compared with many of his time he was. Generals talked of extermination. He said that differences between people came from upbringing and not from blood. But the way out he offered was another kind of ending. In 1892 he said: “Kill the Indian in him and save the man.” At his school children lost their names, clothes and hair, and were punished for speaking their mothers’ language. Holidays at home were discouraged. In summer many were sent to work in the homes and on the farms of white families.
 # b
 Zitkala-Ša learned a great deal at boarding school and never denied it. She won a speech contest and played for the president. What she refused was the price. In 1900, in a magazine read all over the country, she told of the fear, the hunger for affection and the emptiness of going home and no longer belonging there. She wrote that she felt like a tree torn up and stripped of its bark. She asked whether those who praised such schools had looked closely at the children.
 # dec
-The Carlisle paper printed an unsigned review. It called her ungrateful and said she gave a misleading idea of the school. Pratt had taken her on tour with the band to show how well his method worked. Not long afterwards she left.
+The Carlisle paper printed an unsigned review. It called her ungrateful and said she gave a misleading idea of the school. Even so, in March 1900 Pratt called her from Boston to play the violin on the school band’s tour. He told a colleague by letter that he wanted her on their side. She played, was applauded, and went on writing what she thought.
 
 Who was right cannot be measured with a telescope, but the cost can be counted. The Carlisle model spread to hundreds of boarding schools. Many children died in them, of tuberculosis, influenza and neglect, and were buried on the spot. Those who went home were often unable to talk to their grandparents. Dozens of languages were left with few speakers.
 
-Pratt sincerely believed that he was doing good. That explains it and does not excuse it. At the same time, in the same school, there was a teacher saying the opposite, in writing.
+Pratt sincerely believed that he was doing good. That explains it and does not excuse it. At the same time a woman who had taught in his school was saying the opposite, in writing.
 # sob
 Zitkala-Ša spent the rest of her life on the work the school had meant to prevent. She gathered her people’s stories in a book, wrote an opera based on the Sun Dance and fought for the vote and for land. She used the English learned at boarding school to do it. It was an irony she knew well.
 
@@ -127,19 +127,19 @@ tl: 1926: Zitkala-Ša funda el Consejo Nacional de Indios Americanos
 # cena
 Indiana, 1884. Una niña de ocho años se esconde debajo de una cama. Ha oído que van a cortarle el pelo. En su pueblo, los Yankton Dakota, el pelo corto es señal de luto o de cobardía. Unas voces la llaman en una lengua que no entiende. La sacan a rastras y la atan a una silla. Siente las tijeras frías en la nuca.
 
-Quince años después, la niña es profesora de música en una escuela igual, la más famosa de todas, en Carlisle. Toca muy bien el violín. Ha elegido para sí un nombre en lakota, Zitkala-Ša, pájaro rojo.
+Trece años después, la niña empieza a dar clases en una escuela igual, la más famosa de todas, en Carlisle. Toca muy bien el violín. Ha elegido para sí un nombre en lakota, Zitkala-Ša, pájaro rojo.
 
-Por la noche, en su cuarto, escribe lo que recuerda. El jefe de la escuela no lo sabe.
+No se queda mucho tiempo. Se muda a Boston para estudiar violín, y es allí donde pone en papel lo que recuerda.
 # a
 Pratt se veía como amigo de los indígenas, y comparado con muchos de su época lo era. Había generales que hablaban de exterminio. Él decía que la diferencia entre las personas venía de la crianza y no de la sangre. Pero la salida que ofrecía era otra forma de final. En 1892 dijo que había que “matar al indio y salvar al hombre”. En su escuela, los niños perdían el nombre, la ropa y el pelo, y eran castigados por hablar la lengua de su madre. Las vacaciones en casa se evitaban. En verano, muchos iban a trabajar a casas y granjas de familias blancas.
 # b
 Zitkala-Ša aprendió mucho en el internado y no lo negaba. Ganó un concurso de oratoria y tocó para el presidente. Lo que rechazaba era el precio. En 1900 contó, en una revista leída en todo el país, el miedo, el hambre de cariño y el vacío de volver a casa y no ser ya de allí. Escribió que se sentía como un árbol arrancado, sin corteza. Preguntaba si quienes elogiaban aquellas escuelas habían mirado bien a los niños.
 # dec
-El periódico de Carlisle publicó una reseña sin firma. Decía que era ingrata y que daba una idea falsa de la escuela. Pratt la había llevado de gira con la banda para mostrar el éxito de su método. Poco después, ella se fue.
+El periódico de Carlisle publicó una reseña sin firma. Decía que era ingrata y que daba una idea falsa de la escuela. Aun así, en marzo de 1900 Pratt la llamó desde Boston para tocar el violín en la gira de la banda de la escuela. Escribió a un colega que la quería de su lado. Ella tocó, la aplaudieron y siguió escribiendo lo que pensaba.
 
 Quién tenía razón no se mide con un telescopio, pero el costo sí se puede contar. El modelo de Carlisle se extendió a cientos de internados. Muchos niños murieron en ellos, de tuberculosis, gripe y abandono, y fueron enterrados allí mismo. Los que volvían muchas veces ya no podían hablar con sus abuelos. Decenas de lenguas quedaron con pocos hablantes.
 
-Pratt creía de verdad que hacía el bien. Eso lo explica y no lo disculpa. En la misma época, en la misma escuela, había una profesora que decía lo contrario, por escrito.
+Pratt creía de verdad que hacía el bien. Eso lo explica y no lo disculpa. En la misma época, una mujer que había enseñado en su escuela decía lo contrario, por escrito.
 # sob
 Zitkala-Ša pasó el resto de su vida en el trabajo que la escuela quería impedir. Reunió historias de su pueblo en un libro, escribió una ópera basada en la Danza del Sol y luchó por el derecho al voto y por la tierra. Para eso usó el inglés aprendido en el internado. Era una ironía que conocía bien.
 
@@ -172,19 +172,19 @@ tl: 1926 : Zitkala-Ša fonde le Conseil national des Indiens d’Amérique
 # cena
 Indiana, 1884. Une fillette de huit ans se cache sous un lit. Elle a entendu dire qu’on allait lui couper les cheveux. Chez les siens, les Yankton Dakota, les cheveux courts sont signe de deuil ou de lâcheté. Des voix l’appellent dans une langue qu’elle ne comprend pas. On la tire de là et on l’attache à une chaise. Elle sent les ciseaux froids sur sa nuque.
 
-Quinze ans plus tard, la fillette enseigne la musique dans une école semblable, la plus célèbre de toutes, à Carlisle. Elle joue très bien du violon. Elle s’est choisi un nom en lakota, Zitkala-Ša, oiseau rouge.
+Treize ans plus tard, la fillette commence à enseigner dans une école semblable, la plus célèbre de toutes, à Carlisle. Elle joue très bien du violon. Elle s’est choisi un nom en lakota, Zitkala-Ša, oiseau rouge.
 
-Le soir, dans sa chambre, elle écrit ce dont elle se souvient. Le chef de l’école l’ignore.
+Elle n’y reste pas longtemps. Elle part à Boston étudier le violon, et c’est là qu’elle couche ses souvenirs sur le papier.
 # a
 Pratt se voyait en ami des Indiens, et, comparé à bien des hommes de son temps, il l’était. Des généraux parlaient d’extermination. Lui disait que la différence entre les gens venait de l’éducation et non du sang. Mais l’issue qu’il offrait était une autre façon d’en finir. En 1892, il déclara qu’il fallait « tuer l’Indien et sauver l’homme ». Dans son école, les enfants perdaient leur nom, leurs habits et leurs cheveux, et on les punissait s’ils parlaient la langue de leur mère. On évitait les vacances à la maison. L’été, beaucoup partaient travailler dans des maisons et des fermes de familles blanches.
 # b
 Zitkala-Ša apprit beaucoup au pensionnat et ne le niait pas. Elle remporta un concours d’éloquence et joua devant le président. Ce qu’elle refusait, c’était le prix. En 1900, dans une revue lue dans tout le pays, elle raconta la peur, le manque de tendresse et le vide de rentrer chez soi sans plus en être. Elle écrivit qu’elle se sentait comme un arbre arraché, sans écorce. Elle demandait si ceux qui louaient ces écoles avaient bien regardé les enfants.
 # dec
-Le journal de Carlisle publia une critique non signée. Il la disait ingrate et l’accusait de donner une idée fausse de l’école. Pratt l’avait emmenée en tournée avec la fanfare pour montrer le succès de sa méthode. Peu après, elle partit.
+Le journal de Carlisle publia une critique non signée. Il la disait ingrate et l’accusait de donner une idée fausse de l’école. Malgré cela, en mars 1900, Pratt la fit venir de Boston pour jouer du violon dans la tournée de la fanfare de l’école. Il écrivit à un collègue qu’il la voulait de leur côté. Elle joua, fut applaudie et continua d’écrire ce qu’elle pensait.
 
 Savoir qui avait raison ne se mesure pas à la lunette, mais le coût, lui, se compte. Le modèle de Carlisle s’étendit à des centaines de pensionnats. Beaucoup d’enfants y moururent, de tuberculose, de grippe et d’abandon, et furent enterrés sur place. Ceux qui rentraient ne pouvaient souvent plus parler avec leurs grands-parents. Des dizaines de langues n’eurent plus que quelques locuteurs.
 
-Pratt croyait sincèrement faire le bien. Cela explique et n’excuse pas. À la même époque, dans la même école, une enseignante disait le contraire, par écrit.
+Pratt croyait sincèrement faire le bien. Cela explique et n’excuse pas. À la même époque, une femme qui avait enseigné dans son école disait le contraire, par écrit.
 # sob
 Zitkala-Ša passa le reste de sa vie au travail que l’école voulait empêcher. Elle réunit les récits de son peuple dans un livre, écrivit un opéra inspiré de la Danse du soleil et lutta pour le droit de vote et pour la terre. Elle se servit pour cela de l’anglais appris au pensionnat. C’était une ironie qu’elle connaissait bien.
 

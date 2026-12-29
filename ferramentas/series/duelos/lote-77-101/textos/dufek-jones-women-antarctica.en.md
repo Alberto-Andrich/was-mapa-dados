@@ -1,7 +1,7 @@
 ---
 slug: dufek-jones-women-antarctica
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Dufek vs. Lois Jones: can women go to Antarctica?"
 pergunta: "Why were women kept off the ice?"
@@ -25,21 +25,21 @@ linha-do-tempo:
 imagens:
   - arquivo: "First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg"
     uso: "side B and body: the six women at the South Pole on 12 November 1969, with Admiral Welch in the middle"
-    autor: "Marinha dos Estados Unidos (a conferir), 12/11/1969"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "624 x 338"
     conferida: "see the Portuguese file"
   - arquivo: "George Dufek.jpg"
     uso: "side A: Admiral George Dufek"
-    autor: "Marinha dos Estados Unidos (a conferir)"
-    licenca: "licença a conferir"
+    autor: "U.S. Navy"
+    licenca: "Domínio público"
     tamanho: "1383 x 1645"
     conferida: "see the Portuguese file"
   - arquivo: "Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg"
     uso: "opening: the Wright Valley in the Dry Valleys, where the team worked"
-    autor: "autor na página do Commons, 2013"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
+    autor: "Dturme"
+    licenca: "CC BY-SA 4.0"
+    tamanho: "3264 x 2448"
     conferida: "see the Portuguese file"
 ---
 
@@ -61,7 +61,7 @@ Dufek was a man of the ice. He had flown with Admiral Byrd, and in 1956 he was t
 ### Lois Jones
 **The rocks I study are down there, and carrying stones in the cold does not depend on being a man.**
 
-Jones had no wish to make speeches. Her doctorate was about the salty lakes of the Dry Valleys, a frozen desert near McMurdo, and she had to work on samples collected by men. She wanted to choose her own stones. The head of her institute, Colin Bull, had been asking the Navy for ten years to take a woman. The answer was always no. In 1969 Jones proposed a whole team of them. That, at least, disposed of the excuse about mixed tents.
+Jones had no wish to make speeches. Her doctorate, finished in 1969, was about the salty lakes of the Dry Valleys, a frozen desert near McMurdo, and she had to work on samples collected by men. She wanted to choose her own stones. The head of her institute, Colin Bull, had been asking the Navy for ten years to take a woman. The answer was always no. In 1969 Jones proposed a whole team of them. That, at least, disposed of the excuse about mixed tents.
 
 ## What settled it
 

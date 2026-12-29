@@ -1,7 +1,7 @@
 ---
 slug: caton-thompson-stark-hadhramaut
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Caton-Thompson vs. Freya Stark: dig or talk?"
 pergunta: "How do you get to know a desert people?"
@@ -26,8 +26,8 @@ imagens:
   - arquivo: "Dame Freya Madeline Stark (1923).jpg"
     uso: "side B: Freya Stark painted by Herbert Olivier in 1923"
     autor: "Herbert Arnould Olivier, 1923"
-    licenca: "licença a conferir (o pintor morreu em 1952)"
-    tamanho: "a conferir"
+    licenca: "Domínio público"
+    tamanho: "1375 x 1536"
     conferida: "see the Portuguese file"
   - arquivo: "Shibam Wadi Hadhramaut Yemen.jpg"
     uso: "opening: Shibam, the mud-tower city of the Hadhramaut, Yemen, not far from where the expedition worked"
@@ -42,7 +42,7 @@ imagem-que-falta: "see the Portuguese file"
 
 Hureidha, southern Arabia, December 1937. In a tall mud house three Englishwomen are eating a supper of tinned food. At one end of the table the archaeologist and the geologist are discussing worked flints. At the other, Freya Stark looks out of the window. On the next terrace a woman is singing to her child.
 
-It is the month of Ramadan. By day the men are fasting and do not want to dig. Gertrude Caton-Thompson counts the lost weeks. The arrangements had been left to Stark, who spoke Arabic, and she had not thought of it.
+Ramadan is only just over. All month the men fasted by day and did not want to dig. Gertrude Caton-Thompson counts the lost weeks. The arrangements had been left to Stark, who spoke Arabic, and she had not thought of it.
 
 There is a knock at the door. It is local people, with children, curiosity and some request. To one woman it is an interruption. To the other it is the reason for the journey.
 
@@ -51,7 +51,7 @@ There is a knock at the door. It is local people, with children, curiosity and s
 ### Gertrude Caton-Thompson
 **Time in the field is short and costly; what counts is what you measure, layer by layer.**
 
-Caton-Thompson was among the best excavators of her day. Against a good many people she had shown that Great Zimbabwe was African work, and she had done it with a trowel and a notebook. A sponsor had paid for this season, and there would be only one. Method called for routine: open, measure, draw, store. Long talks and visits to headmen cost days. She gave the workmen orders and expected them to be carried out. Science, as she saw it, could not depend on the mood of the neighbours. When the house turns into a party, the notebook stays blank.
+Caton-Thompson was among the best excavators of her day. Against a good many people she had shown that Great Zimbabwe was African work, and she had done it with a trowel and a notebook. A sponsor, Lord Wakefield, had paid for this season, and there would be only one. Method called for routine: open, measure, draw, store. Long talks and visits to headmen cost days. She gave the workmen orders and expected them to be carried out. Science, as she saw it, could not depend on the mood of the neighbours. When the house turns into a party, the notebook stays blank.
 
 ### Freya Stark
 **You know a place through its people, and with people you do not hurry.**
@@ -68,7 +68,7 @@ In the report, published in Nature, there is a fair sentence. It says that Stark
 
 ## What was left of the argument
 
-Stark published her diary in 1940, with her companions called only “the Archaeologist” and “Alinur”. It was not kind. The other woman never forgave her.
+Stark published her diary in 1940, with her companions called only “the Archaeologist” and “Alinur”. It was not kind.
 
 The report has aged as good science ages: it has been corrected and is still cited. The book kept what no excavation keeps, the voices of a valley before war and roads. Anyone who studies the Hadhramaut needs both on the shelf. Archaeology now tries to bring the two together, and working with the people who live in a place has stopped being a favour and become a method.
 

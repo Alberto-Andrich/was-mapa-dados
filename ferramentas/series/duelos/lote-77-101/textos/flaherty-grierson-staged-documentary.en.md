@@ -1,7 +1,7 @@
 ---
 slug: flaherty-grierson-staged-documentary
 idioma: en
-estado: "written on 28/12/2026; second reading still to be done; not published"
+estado: "written on 28/12/2026; second reading done on 29/12/2026; not published"
 escrito: 2026-12-28
 titulo: "Flaherty vs. Grierson: may a documentary be staged?"
 pergunta: "Is a staged film still a documentary?"
@@ -26,20 +26,20 @@ imagens:
   - arquivo: "Portrait of Robert J. Flaherty.jpg"
     uso: "body: Robert Flaherty in 1922, the year of “Nanook”"
     autor: "Arnold Genthe, 1922"
-    licenca: "Domínio público (publicado em 1922)"
+    licenca: "Domínio público"
     tamanho: "705 x 971"
     conferida: "see the Portuguese file"
   - arquivo: "Tournage de Nanook of the North 1922.jpg"
     uso: "opening: the filming of “Nanook of the North”"
     autor: "Robert J. Flaherty, Cinémathèque québécoise"
-    licenca: "Domínio público (antes de 1931)"
+    licenca: "Domínio público"
     tamanho: "900 x 684"
     conferida: "see the Portuguese file"
   - arquivo: "Inishmore cliffs at Dun Aengus.jpg"
     uso: "body: the cliffs of Inishmore, where Flaherty filmed “Man of Aran”"
     autor: "Herbert Ortner, 2009"
-    licenca: "CC BY"
-    tamanho: "a conferir"
+    licenca: "CC BY 3.0"
+    tamanho: "3000 x 2000"
     conferida: "see the Portuguese file"
 imagem-que-falta: "see the Portuguese file"
 ---

@@ -1,7 +1,7 @@
 ---
 slug: flaherty-grierson-staged-documentary
 idioma: fr
-estado: "écrit le 28/12/2026 ; deuxième lecture à faire ; non publié"
+estado: "écrit le 28/12/2026 ; deuxième lecture faite le 29/12/2026 ; non publié"
 escrito: 2026-12-28
 titulo: "Flaherty contre Grierson : un documentaire peut-il mettre en scène ?"
 pergunta: "Un film mis en scène reste-t-il un documentaire ?"
@@ -26,20 +26,20 @@ imagens:
   - arquivo: "Portrait of Robert J. Flaherty.jpg"
     uso: "corps : Robert Flaherty en 1922, l’année de « Nanouk »"
     autor: "Arnold Genthe, 1922"
-    licenca: "Domínio público (publicado em 1922)"
+    licenca: "Domínio público"
     tamanho: "705 x 971"
     conferida: "voir le fichier portugais"
   - arquivo: "Tournage de Nanook of the North 1922.jpg"
     uso: "ouverture : le tournage de « Nanouk l’Esquimau »"
     autor: "Robert J. Flaherty, Cinémathèque québécoise"
-    licenca: "Domínio público (antes de 1931)"
+    licenca: "Domínio público"
     tamanho: "900 x 684"
     conferida: "voir le fichier portugais"
   - arquivo: "Inishmore cliffs at Dun Aengus.jpg"
     uso: "corps : les falaises d’Inishmore, où Flaherty tourna « L’Homme d’Aran »"
     autor: "Herbert Ortner, 2009"
-    licenca: "CC BY"
-    tamanho: "a conferir"
+    licenca: "CC BY 3.0"
+    tamanho: "3000 x 2000"
     conferida: "voir le fichier portugais"
 imagem-que-falta: "voir le fichier portugais"
 ---

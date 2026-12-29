@@ -1,7 +1,7 @@
 ---
 slug: fawcett-rondon-lost-city-xingu
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Fawcett x Rondon: como se entra na floresta?"
 pergunta: "Havia uma cidade perdida no Xingu?"
@@ -27,16 +27,16 @@ imagens:
   - arquivo: "PercyFawcett.jpg"
     uso: "lado A: Percy Fawcett em 1911 (imagem pequena)"
     autor: "autor desconhecido, 1911"
-    licenca: "Domínio público pela idade"
-    tamanho: "280 x 320"
-    conferida: "arquivo e autor lidos no Commons, pela busca, em 28/12/2026; domínio público pela idade da obra, etiqueta não vista; olhar antes de usar"
+    licenca: "Domínio público"
+    tamanho: "705 x 1147"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Kuhikugu complex.png"
     uso: "corpo: esquema do conjunto arqueológico de Kuhikugu, no Alto Xingu"
     autor: "Gargamail, 2016"
-    licenca: "licença a conferir"
-    tamanho: "a conferir"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
-imagem-que-falta: "Para o lado B, usar o retrato de Rondon que já está no site (duelo Ihering x Horta Barbosa), com licença lida em FOTOS-LICENCAS.md da montagem."
+    licenca: "CC BY-SA 4.0"
+    tamanho: "720 x 810"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
+imagem-que-falta: "Nada. O retrato de Rondon e o rio Xingu por satélite já estavam no portal, com licença livre."
 ---
 
 *Cada um tinha um pedaço da razão · Rio de Janeiro e Alto Xingu · 1920 a 1925*

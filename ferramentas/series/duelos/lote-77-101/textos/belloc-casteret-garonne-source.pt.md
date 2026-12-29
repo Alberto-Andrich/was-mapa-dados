@@ -1,14 +1,14 @@
 ---
 slug: belloc-casteret-garonne-source
 idioma: pt
-estado: "escrito em 28/12/2026; falta segunda leitura por quem não escreveu; não publicado"
+estado: "escrito em 28/12/2026; segunda leitura feita em 29/12/2026; não publicado"
 escrito: 2026-12-28
 titulo: "Belloc x Casteret: a água passa por baixo da montanha?"
 pergunta: "Onde nasce o rio Garona?"
 titulo-seo: "Onde nasce o Garona? O corante verde de Casteret | WAS"
-descricao-seo: "Nos Pireneus, um torrente some num buraco. Émile Belloc jogou corante e nada apareceu. Em 1931, Norbert Casteret jogou 60 quilos, e a montanha respondeu."
+descricao-seo: "Nos Pireneus, uma torrente some num buraco. Émile Belloc jogou corante e nada apareceu. Em 1931, Norbert Casteret jogou 60 quilos, e a montanha respondeu."
 chapeu: "Duelo de ideias · Pireneus"
-lado-a: "Émile Belloc (1841 a 1914), pesquisador francês dos lagos e das águas dos Pireneus"
+lado-a: "Émile Belloc (ativo entre 1886 e 1900), pesquisador francês dos lagos e das águas dos Pireneus"
 frase-a: "Fiz a experiência e nada saiu do outro lado: a ligação não está provada."
 lado-b: "Norbert Casteret (1897 a 1987), explorador francês de cavernas"
 frase-b: "A água some de um lado e nasce do outro; falta só usar corante bastante e vigiar a fonte certa."
@@ -25,16 +25,16 @@ linha-do-tempo:
 imagens:
   - arquivo: "Benasque - Forau de Aigualluts 01.jpg"
     uso: "abertura: o Forau de Aigualluts, ou Trou du Toro, onde a água desaparece"
-    autor: "autor na página do Commons"
-    licenca: "licença a conferir"
+    autor: "Basotxerri"
+    licenca: "CC BY-SA 4.0"
     tamanho: "3190 x 4248"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
   - arquivo: "Uelhs deth Joèu.JPG"
     uso: "corpo: os Uelhs deth Joèu, no vale de Aran, onde a água volta a sair"
-    autor: "autor na página do Commons, 2011"
-    licenca: "licença a conferir"
+    autor: "Àlex"
+    licenca: "CC BY-SA 3.0"
     tamanho: "3648 x 2736"
-    conferida: "arquivo achado no Commons, pela busca, em 28/12/2026; etiqueta da licença NÃO vista: conferir antes de usar"
+    conferida: "livre, pela ficha do Commons em ferramentas/series/duelos/fichas-commons-2026-12-29.json; imagem olhada em 29/12/2026"
 imagem-que-falta: "Há fotos de Casteret no Commons, mas não achei Belloc. Sem retratos dos dois lados."
 ---
 
@@ -44,7 +44,7 @@ Pireneus espanhóis, 19 de julho de 1931, fim da tarde. Cinco pessoas estão a m
 
 O grupo é quase todo de mulheres: Élisabeth Casteret, a sogra dela, Esther, e duas amigas. Norbert Casteret completa a turma. Subiram com seis barris. Dentro deles há 60 quilos de fluoresceína, um pó que tinge a água de verde.
 
-Viram os barris. A torrente fica da cor de um semáforo. Aí todos correm para vigiar as fontes.
+Viram os barris. A torrente fica verde como um sinal aberto. Aí todos correm para vigiar as fontes.
 
 ## Os dois lados
 
@@ -62,7 +62,7 @@ Casteret já era conhecido por mergulhar em grutas sem saber onde ia sair. Pensa
 
 Eram perto das oito da noite quando o corante entrou na rocha. O grupo se dividiu entre as nascentes possíveis e passou a noite acordado.
 
-Na manhã seguinte, no vale de Aran, a fonte chamada Goueil de Jouéou, o Olho de Júpiter, saía verde. A água tinha atravessado mais de três quilômetros por dentro da montanha, por baixo da linha que separa duas bacias, em menos de dez horas. O verde seguiu pelo rio, e gente que não sabia de nada viu o Garona mudar de cor.
+Na manhã seguinte, no vale de Aran, a fonte chamada Goueil de Jouéou, que Casteret traduzia como Olho de Júpiter, saía verde. A água tinha atravessado cerca de quatro quilômetros por dentro da montanha, por baixo da linha que separa duas bacias, em menos de dez horas. O verde seguiu pelo rio, e gente que não sabia de nada viu o Garona mudar de cor.
 
 Catorze testemunhas assinaram uma ata. Em agosto, a Academia de Ciências de Paris recebeu o relato. O plano da usina foi deixado de lado.
 
@@ -74,7 +74,7 @@ Fica uma lição que vale para muita coisa: não ver não é o mesmo que não ex
 
 A pergunta do título, porém, não acabou. Um rio tem muitas cabeceiras. Os moradores do vale de Aran apontam outra nascente, no Pla de Beret, como a verdadeira. Há quem prefira os lagos de Saboredo. Isso é escolha e tradição, e nenhum corante resolve.
 
-A água do Aneto, essa sim, tem endereço certo. Cai em Aragão, passa por baixo da montanha e vai sair no Atlântico, em Bordeaux.
+A água do Aneto, essa sim, tem endereço certo. Cai em Aragão, passa por baixo da montanha e chega ao Atlântico, depois de Bordeaux.
 
 ## O que se conta errado
 
