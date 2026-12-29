@@ -19,39 +19,79 @@ P = {'nome': 'Jennifer Clack',
              'h2': {'pt': 'Uma moto, um museu e uma gaveta', 'en': 'A motorcycle, a museum and a drawer', 'es': 'Una moto, un museo y un cajón', 'fr': 'Une moto, un musée et un tiroir'},
              'ps': {'pt': ['Jennifer estudou zoologia em Newcastle e foi trabalhar num museu em Birmingham. Ali conheceu Rob Clack, que também gostava de motos e de fósseis. Casaram-se em 1980. Ela já tinha voltado a '
                            'estudar, e em 1981 entrou para o museu de zoologia de Cambridge.',
+                           'Quando menina, passava as férias procurando fósseis. Em Lyme Regis quis achar um ictiossauro e nunca achou. O doutorado, começado em 1978 com Alec Panchen, foi sobre um bicho das minas de '
+                           'carvão. Num ossinho do ouvido ela viu que os primeiros animais de quatro patas provavelmente não tinham tímpano.',
                            'Em 1986, foi ver uma coleção guardada noutro museu da cidade, o Sedgwick. Eram pedras que uma expedição tinha trazido do leste da Groenlândia anos antes. Juntando os pedaços, viu vários '
-                           'crânios de Acanthostega, um animal de que só se conhecia metade de uma cabeça. Os blocos se encaixavam: os bichos tinham ficado amontoados na mesma rocha.'],
+                           'crânios de Acanthostega, um animal de que só se conheciam dois tetos de crânio. Os blocos se encaixavam: os bichos tinham ficado amontoados na mesma rocha.',
+                           'Havia também um caderno de campo. O estudante John Nicholson, que recolhera as pedras, tinha anotado que ossos de teto de crânio eram comuns num certo ponto da montanha, a 820 metros. Foi '
+                           'essa linha que a fez querer ir.'],
                     'en': ['Jennifer studied zoology at Newcastle and went to work in a museum in Birmingham. There she met Rob Clack, who also liked motorcycles and fossils. They married in 1980. She had already gone '
                            'back to her studies, and in 1981 she joined the zoology museum at Cambridge.',
+                           'As a girl she spent her holidays looking for fossils. At Lyme Regis she wanted to find an ichthyosaur and never did. Her doctorate, begun in 1978 with Alec Panchen, was about an animal from '
+                           'the coal mines. In a tiny ear bone she saw that the first four-legged animals probably had no eardrum.',
                            'In 1986 she went to see a collection kept in another museum in the city, the Sedgwick. It held rocks that an expedition had brought from East Greenland years before. Fitting the pieces '
-                           'together, she saw several skulls of Acanthostega, an animal known only from half a head. The blocks matched: the creatures had been packed together in the same rock.'],
+                           'together, she saw several skulls of Acanthostega, an animal known only from two skull roofs. The blocks matched: the creatures had been packed together in the same rock.',
+                           'There was a field notebook too. The student John Nicholson, who had collected the rocks, had noted that skull roof bones were common at a certain point on the mountain, at 820 metres. It was '
+                           'that line that made her want to go.'],
                     'es': ['Jennifer estudió zoología en Newcastle y fue a trabajar a un museo de Birmingham. Allí conoció a Rob Clack, a quien también le gustaban las motos y los fósiles. Se casaron en 1980. Ella ya '
                            'había vuelto a estudiar, y en 1981 entró en el museo de zoología de Cambridge.',
+                           'De niña pasaba las vacaciones buscando fósiles. En Lyme Regis quiso hallar un ictiosaurio y nunca lo halló. El doctorado, empezado en 1978 con Alec Panchen, trató de un animal de las minas '
+                           'de carbón. En un huesecillo del oído vio que los primeros animales de cuatro patas probablemente no tenían tímpano.',
                            'En 1986 fue a ver una colección guardada en otro museo de la ciudad, el Sedgwick. Eran piedras que una expedición había traído del este de Groenlandia años antes. Juntando los trozos, vio '
-                           'varios cráneos de Acanthostega, un animal del que solo se conocía media cabeza. Los bloques encajaban: los animales habían quedado amontonados en la misma roca.'],
+                           'varios cráneos de Acanthostega, un animal del que solo se conocían dos techos de cráneo. Los bloques encajaban: los animales habían quedado amontonados en la misma roca.',
+                           'Había también un cuaderno de campo. El estudiante John Nicholson, que había recogido las piedras, anotó que los huesos de techo de cráneo eran comunes en cierto punto de la montaña, a 820 '
+                           'metros. Fue esa línea la que le dio ganas de ir.'],
                     'fr': ['Jennifer étudia la zoologie à Newcastle et alla travailler dans un musée de Birmingham. Elle y rencontra Rob Clack, qui aimait lui aussi les motos et les fossiles. Ils se marièrent en 1980. '
                            'Elle avait déjà repris ses études, et en 1981 elle entra au musée de zoologie de Cambridge.',
+                           'Enfant, elle passait ses vacances à chercher des fossiles. À Lyme Regis, elle voulait trouver un ichtyosaure et n’en trouva jamais. Sa thèse, commencée en 1978 avec Alec Panchen, portait sur '
+                           'un animal des mines de charbon. Dans un petit os de l’oreille, elle vit que les premiers animaux à quatre pattes n’avaient sans doute pas de tympan.',
                            'En 1986, elle alla voir une collection conservée dans un autre musée de la ville, le Sedgwick. C’étaient des pierres rapportées de l’est du Groenland par une expédition, des années plus tôt. '
-                           'En assemblant les morceaux, elle vit plusieurs crânes d’Acanthostega, un animal dont on ne connaissait qu’une moitié de tête. Les blocs s’emboîtaient\xa0: les bêtes s’étaient entassées dans '
-                           'la même roche.']}},
+                           'En assemblant les morceaux, elle vit plusieurs crânes d’Acanthostega, un animal dont on ne connaissait que deux toits de crâne. Les blocs s’emboîtaient\xa0: les bêtes s’étaient entassées '
+                           'dans la même roche.',
+                           'Il y avait aussi un carnet de terrain. L’étudiant John Nicholson, qui avait recueilli les pierres, avait noté que les os de toit crânien étaient communs à un certain endroit de la montagne, '
+                           'à 820 mètres. C’est cette ligne qui lui donna envie de partir.']}},
             {'id': 'groenlandia',
              'h2': {'pt': 'Groenlândia, verão de 1987', 'en': 'Greenland, summer of 1987', 'es': 'Groenlandia, verano de 1987', 'fr': 'Groenland, été 1987'},
-             'ps': {'pt': ['No verão de 1987 ela partiu para a [[Groenlândia|/destinations/northeast-greenland-national-park]] com Rob, o aluno Per Ahlberg e dois colegas de Copenhague. Acharam o lugar das pedras da '
-                           'gaveta e, nele, osso atrás de osso. Nenhuma temporada tinha rendido tanto daquela época.',
+             'ps': {'pt': ['No verão de 1987 ela partiu para a [[Groenlândia|/destinations/northeast-greenland-national-park]] com o marido, Rob, o aluno Per Ahlberg e dois colegas de Copenhague. Acharam o lugar das '
+                           'pedras da gaveta e, nele, osso atrás de osso. Nenhuma temporada tinha rendido tanto daquela época.',
+                           'A expedição era dinamarquesa e britânica, e o chefe era Svend Bendix-Almgreen, de Copenhague. Procuraram uns dez dias. Chegaram a pensar que estavam na montanha errada. O lugar ficava um '
+                           'pouco mais baixo do que o caderno dizia, por volta dos 800 metros. A subida levava quatro horas no começo e duas e meia no fim. Trabalhavam numa encosta muito inclinada, tentando não deixar '
+                           'nada rolar. Trouxeram cerca de uma tonelada de pedra.',
                            'Um dos esqueletos, quase completo, ganhou o apelido de Boris. Limpar a rocha levou anos. Em 1990, com Michael Coates, ela publicou a surpresa: Acanthostega tinha oito dedos, e o seu vizinho '
-                           'Ichthyostega, sete. Todo mundo achava que cinco era o número de sempre.'],
+                           'Ichthyostega, sete. Todo mundo achava que cinco era o número de sempre.',
+                           'Os suecos Gunnar Säve-Söderbergh e Erik Jarvik tinham estudado os bichos dali desde os anos 1930, e os desenhos deles mostravam cinco dedos. Quando o osso saiu da pedra em Cambridge, a conta '
+                           'não batia. O biólogo Stephen Jay Gould escreveu sobre o caso, e mais gente ficou sabendo.',
+                           'Para limpar os ossos, Clack chamou a Cambridge a preparadora Sarah Finney. Em 1998 ela voltou à Groenlândia com Clack, Becky Hitchin e Sally Neininger.'],
                     'en': ['In the summer of 1987 she left for [[Greenland|/destinations/northeast-greenland-national-park]] with Rob, her student Per Ahlberg and two colleagues from Copenhagen. They found the place '
                            'the rocks in the drawer had come from and, in it, bone after bone. No single season had yielded so much from that age.',
+                           'The expedition was Danish and British, and its leader was Svend Bendix-Almgreen, of Copenhagen. They searched for about ten days. At one point they thought they were on the wrong mountain. '
+                           'The spot was a little lower than the notebook said, at about 800 metres. The climb took four hours at first and two and a half by the end. They worked on a very steep slope, trying not to '
+                           'let anything roll away. They brought back about a ton of rock.',
                            'One of the skeletons, almost complete, was nicknamed Boris. Clearing the rock took years. In 1990, with Michael Coates, she published the surprise: Acanthostega had eight digits, and its '
-                           'neighbour Ichthyostega seven. Everyone had thought that five was the number from the start.'],
+                           'neighbour Ichthyostega seven. Everyone had thought that five was the number from the start.',
+                           'The Swedes Gunnar Säve-Söderbergh and Erik Jarvik had studied the animals of the place since the 1930s, and their drawings showed five digits. When the bone came out of the rock at '
+                           'Cambridge, the numbers did not agree. The biologist Stephen Jay Gould wrote about the case, and more people heard of it.',
+                           'To clean the bones, Clack brought the preparator Sarah Finney to Cambridge. In 1998 she went back to Greenland with Clack, Becky Hitchin and Sally Neininger.'],
                     'es': ['En el verano de 1987 partió hacia [[Groenlandia|/destinations/northeast-greenland-national-park]] con Rob, el alumno Per Ahlberg y dos colegas de Copenhague. Hallaron el lugar de las piedras '
                            'del cajón y, en él, hueso tras hueso. Ninguna temporada había rendido tanto de aquella época.',
+                           'La expedición era danesa y británica, y el jefe era Svend Bendix-Almgreen, de Copenhague. Buscaron unos diez días. Llegaron a pensar que estaban en la montaña equivocada. El lugar estaba '
+                           'algo más abajo de lo que decía el cuaderno, hacia los 800 metros. La subida llevaba cuatro horas al principio y dos y media al final. Trabajaban en una ladera muy inclinada, procurando que '
+                           'nada rodara. Trajeron cerca de una tonelada de piedra.',
                            'Uno de los esqueletos, casi completo, recibió el apodo de Boris. Limpiar la roca llevó años. En 1990, con Michael Coates, publicó la sorpresa: Acanthostega tenía ocho dedos, y su vecino '
-                           'Ichthyostega, siete. Todos creían que cinco era el número de siempre.'],
+                           'Ichthyostega, siete. Todos creían que cinco era el número de siempre.',
+                           'Los suecos Gunnar Säve-Söderbergh y Erik Jarvik habían estudiado los animales de allí desde los años 1930, y sus dibujos mostraban cinco dedos. Cuando el hueso salió de la piedra en '
+                           'Cambridge, la cuenta no cuadraba. El biólogo Stephen Jay Gould escribió sobre el caso, y más gente lo conoció.',
+                           'Para limpiar los huesos, Clack llevó a Cambridge a la preparadora Sarah Finney. En 1998 volvió a Groenlandia con Clack, Becky Hitchin y Sally Neininger.'],
                     'fr': ['À l’été 1987, elle partit pour le [[Groenland|/destinations/northeast-greenland-national-park]] avec Rob, son élève Per Ahlberg et deux collègues de Copenhague. Ils trouvèrent le lieu d’où '
                            'venaient les pierres du tiroir et, là, os après os. Aucune saison n’avait autant livré de cette époque.',
+                           'L’expédition était danoise et britannique, et son chef était Svend Bendix-Almgreen, de Copenhague. Ils cherchèrent une dizaine de jours. Ils crurent même s’être trompés de montagne. '
+                           'L’endroit se trouvait un peu plus bas que ne le disait le carnet, vers 800 mètres. La montée prenait quatre heures au début, deux heures et demie à la fin. Ils travaillaient sur une pente '
+                           'très raide, en tâchant de ne rien laisser rouler. Ils rapportèrent environ une tonne de roche.',
                            'L’un des squelettes, presque complet, fut surnommé Boris. Dégager la roche prit des années. En 1990, avec Michael Coates, elle publia la surprise\xa0: Acanthostega avait huit doigts, et son '
-                           'voisin Ichthyostega, sept. Tout le monde croyait que cinq était le nombre d’origine.']},
+                           'voisin Ichthyostega, sept. Tout le monde croyait que cinq était le nombre d’origine.',
+                           'Les Suédois Gunnar Säve-Söderbergh et Erik Jarvik avaient étudié les animaux du lieu depuis les années 1930, et leurs dessins montraient cinq doigts. Quand l’os sortit de la pierre à '
+                           'Cambridge, le compte n’y était pas. Le biologiste Stephen Jay Gould écrivit sur l’affaire, et davantage de gens la connurent.',
+                           'Pour dégager les os, Clack fit venir à Cambridge la préparatrice Sarah Finney. En 1998, elle retourna au Groenland avec Clack, Becky Hitchin et Sally Neininger.']},
              'foto': 1,
              'stats': 1},
             {'id': 'lacuna',
@@ -59,29 +99,55 @@ P = {'nome': 'Jennifer Clack',
              'ps': {'pt': ['As pernas do Acanthostega não aguentariam o peso do corpo em terra. Serviam para remar ou para se mexer entre plantas, na água rasa. As patas vieram primeiro, e a caminhada depois. O '
                            '[[celacanto|/accidental-discoveries/coelacanth]] é um primo vivo daqueles peixes de nadadeira carnuda.',
                            'Depois disso havia uma falha: quase 30 milhões de anos sem fósseis de animais de quatro patas. Clack desconfiava que ninguém tinha procurado direito. Com uma equipe grande, vasculhou rochas '
-                           'no sul da Escócia e no norte da Inglaterra, e os bichos começaram a aparecer. Estava nesse trabalho quando adoeceu.'],
+                           'no sul da Escócia e no norte da Inglaterra, e os bichos começaram a aparecer. Estava nesse trabalho quando adoeceu.',
+                           'Clack o chamava de peixe com dedos. A pata não tinha punho nem tornozelo de verdade e lembrava um remo. O bicho caçava, ao que parece, em água rasa e cheia de plantas, onde dedos serviam '
+                           'para se segurar e abrir caminho.'],
                     'en': ['The legs of Acanthostega would not have borne its weight on land. They served to paddle or to move among plants in shallow water. Legs came first, and walking later. The '
                            '[[coelacanth|/accidental-discoveries/coelacanth]] is a living cousin of those fleshy-finned fish.',
                            'After that came a gap: almost 30 million years without fossils of four-legged animals. Clack suspected that no one had looked properly. With a large team she combed rocks in the south of '
-                           'Scotland and the north of England, and the animals began to appear. She was at that work when she fell ill.'],
+                           'Scotland and the north of England, and the animals began to appear. She was at that work when she fell ill.',
+                           'Clack called it a fish with fingers. The foot had no true wrist or ankle and looked like a paddle. The animal seems to have hunted in shallow, weedy water, where digits were useful for '
+                           'holding on and pushing through.'],
                     'es': ['Las patas del Acanthostega no aguantarían el peso del cuerpo en tierra. Servían para remar o para moverse entre plantas, en agua poco profunda. Las patas llegaron primero, y la caminata '
                            'después. El [[celacanto|/accidental-discoveries/coelacanth]] es un primo vivo de aquellos peces de aletas carnosas.',
                            'Después había un vacío: casi 30 millones de años sin fósiles de animales de cuatro patas. Clack sospechaba que nadie había buscado bien. Con un equipo grande rastreó rocas en el sur de '
-                           'Escocia y el norte de Inglaterra, y los animales empezaron a aparecer. Estaba en ese trabajo cuando enfermó.'],
+                           'Escocia y el norte de Inglaterra, y los animales empezaron a aparecer. Estaba en ese trabajo cuando enfermó.',
+                           'Clack lo llamaba pez con dedos. La pata no tenía muñeca ni tobillo de verdad y recordaba a un remo. El animal cazaba, al parecer, en agua poco profunda y llena de plantas, donde los dedos '
+                           'servían para sujetarse y abrirse paso.'],
                     'fr': ['Les pattes de l’Acanthostega n’auraient pas porté son poids à terre. Elles servaient à pagayer ou à se déplacer entre les plantes, en eau peu profonde. Les pattes vinrent d’abord, et la '
                            'marche ensuite. Le [[cœlacanthe|/accidental-discoveries/coelacanth]] est un cousin vivant de ces poissons à nageoires charnues.',
                            'Venait ensuite un vide\xa0: près de 30 millions d’années sans fossiles d’animaux à quatre pattes. Clack soupçonnait que personne n’avait bien cherché. Avec une grande équipe, elle passa au '
-                           'peigne fin des roches du sud de l’Écosse et du nord de l’Angleterre, et les animaux commencèrent à apparaître. Elle y travaillait encore quand elle tomba malade.']}}],
- 'certezas': {'confirmado': {'pt': ['A equipe de Clack recolheu em 1987, no leste da Groenlândia, vários esqueletos de Acanthostega.',
+                           'peigne fin des roches du sud de l’Écosse et du nord de l’Angleterre, et les animaux commencèrent à apparaître. Elle y travaillait encore quand elle tomba malade.',
+                           'Clack l’appelait un poisson avec des doigts. La patte n’avait ni vrai poignet ni vraie cheville et ressemblait à une pagaie. L’animal chassait, semble-t-il, en eau peu profonde et pleine de '
+                           'plantes, où des doigts servaient à se tenir et à se frayer un passage.']}},
+            {'id': 'escocia',
+             'h2': {'pt': 'O que apareceu na Escócia', 'en': 'What turned up in Scotland', 'es': 'Lo que apareció en Escocia', 'fr': 'Ce qui apparut en Écosse'},
+             'ps': {'pt': ['A falha levava o nome de Alfred Romer, o professor de Harvard que a tinha notado, o mesmo que levou o brasileiro [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]] para Chicago. Uma '
+                           'ideia corrente dizia que faltava oxigênio no ar daquela época e que por isso quase nada vivia em terra.',
+                           'Em 2002, Clack descreveu o Pederpes, um bicho escocês bem no meio do vazio. Depois Stan Wood, um colecionador que aprendera sozinho, e Tim Smithson acharam outros num poço do rio Whiteadder '
+                           'e na praia de Burnmouth. A equipe dela contou pelo menos dez espécies novas. O buraco era, em boa parte, falta de procura.'],
+                    'en': ['The gap bore the name of Alfred Romer, the Harvard professor who had noticed it, the same man who took the Brazilian [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]] to Chicago. A '
+                           'common idea held that the air of that time lacked oxygen, and that this was why almost nothing lived on land.',
+                           'In 2002 Clack described Pederpes, a Scottish animal right in the middle of the gap. Then Stan Wood, a self-taught collector, and Tim Smithson found others in a pool of the Whiteadder river '
+                           'and on the shore at Burnmouth. Her team counted at least ten new species. The hole was, in good part, a lack of looking.'],
+                    'es': ['El vacío llevaba el nombre de Alfred Romer, el profesor de Harvard que lo había notado, el mismo que llevó al brasileño [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]] a Chicago. '
+                           'Una idea corriente decía que faltaba oxígeno en el aire de aquella época y que por eso casi nada vivía en tierra.',
+                           'En 2002, Clack describió el Pederpes, un animal escocés justo en medio del vacío. Después Stan Wood, un coleccionista autodidacta, y Tim Smithson hallaron otros en una poza del río '
+                           'Whiteadder y en la playa de Burnmouth. Su equipo contó al menos diez especies nuevas. El hueco era, en buena parte, falta de búsqueda.'],
+                    'fr': ['Ce vide portait le nom d’Alfred Romer, le professeur de Harvard qui l’avait remarqué, celui-là même qui emmena le Brésilien [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]] à '
+                           'Chicago. Une idée répandue disait que l’air de l’époque manquait d’oxygène et que presque rien ne vivait donc sur terre.',
+                           'En 2002, Clack décrivit le Pederpes, un animal écossais situé en plein milieu du vide. Puis Stan Wood, un collectionneur autodidacte, et Tim Smithson en trouvèrent d’autres dans un trou '
+                           'd’eau de la rivière Whiteadder et sur le rivage de Burnmouth. Son équipe compta au moins dix espèces nouvelles. Le vide tenait en bonne partie à ce que l’on n’avait pas cherché.']}}],
+ 'certezas': {'confirmado': {'pt': ['A expedição de Clack e Bendix-Almgreen recolheu em 1987, no leste da Groenlândia, vários esqueletos de Acanthostega.',
                                     'Em 1990, ela e Michael Coates mostraram que ele tinha oito dedos.',
                                     'Entrou para a Royal Society em 2009.'],
-                             'en': ['In 1987, in East Greenland, Clack’s team collected several skeletons of Acanthostega.',
+                             'en': ['In 1987, in East Greenland, the expedition of Clack and Bendix-Almgreen collected several skeletons of Acanthostega.',
                                     'In 1990 she and Michael Coates showed that it had eight digits.',
                                     'She was elected to the Royal Society in 2009.'],
-                             'es': ['El equipo de Clack recogió en 1987, en el este de Groenlandia, varios esqueletos de Acanthostega.',
+                             'es': ['La expedición de Clack y Bendix-Almgreen recogió en 1987, en el este de Groenlandia, varios esqueletos de Acanthostega.',
                                     'En 1990, ella y Michael Coates mostraron que tenía ocho dedos.',
                                     'Ingresó en la Royal Society en 2009.'],
-                             'fr': ['L’équipe de Clack recueillit en 1987, dans l’est du Groenland, plusieurs squelettes d’Acanthostega.',
+                             'fr': ['L’expédition de Clack et Bendix-Almgreen recueillit en 1987, dans l’est du Groenland, plusieurs squelettes d’Acanthostega.',
                                     'En 1990, elle et Michael Coates montrèrent qu’il avait huit doigts.',
                                     'Elle fut élue à la Royal Society en 2009.']},
               'nao': {'pt': ['Quando os animais de quatro patas passaram a viver em terra. Rastros mais antigos que o Acanthostega, na Polônia e na Irlanda, complicam a conta.'],
@@ -93,14 +159,14 @@ P = {'nome': 'Jennifer Clack',
                         'es': ['Cómo usaba exactamente las patas. Remar entre plantas es la idea más citada, a partir de la forma de los huesos.'],
                         'fr': ['Comment il se servait exactement de ses pattes. Pagayer entre les plantes est l’idée la plus citée, d’après la forme des os.']}},
  'nacionalidade': {'pt': 'Reino Unido', 'en': 'United Kingdom', 'es': 'Reino Unido', 'fr': 'Royaume-Uni'},
- 'resumo': {'pt': 'Paleontóloga inglesa que andava de moto e procurou os primeiros animais com patas. Em 1987, no leste da Groenlândia, sua equipe achou esqueletos de Acanthostega, um bicho com oito dedos em cada mão. '
-                  'Ele mostrou que as patas surgiram na água, antes de alguém andar em terra.',
-            'en': 'English palaeontologist and motorcyclist who searched for the first animals with legs. In 1987, in East Greenland, her team found skeletons of Acanthostega, a creature with eight fingers on each '
-                  'hand. It showed that legs arose in the water, before anyone walked on land.',
-            'es': 'Paleontóloga inglesa que andaba en moto y buscó los primeros animales con patas. En 1987, en el este de Groenlandia, su equipo halló esqueletos de Acanthostega, un animal con ocho dedos en cada mano. '
-                  'Mostró que las patas surgieron en el agua, antes de que nadie caminara en tierra.',
-            'fr': 'Paléontologue anglaise et motarde, elle chercha les premiers animaux à pattes. En 1987, dans l’est du Groenland, son équipe trouva des squelettes d’Acanthostega, un animal à huit doigts à chaque '
-                  'main. Il montra que les pattes apparurent dans l’eau, avant que quiconque ne marche sur terre.'},
+ 'resumo': {'pt': 'Paleontóloga inglesa que andava de moto e procurou os primeiros animais com patas. Em 1987, no leste da Groenlândia, ela e os colegas acharam esqueletos de Acanthostega, um bicho com oito dedos em '
+                  'cada mão. Ele mostrou que as patas surgiram na água, antes de alguém andar em terra.',
+            'en': 'English palaeontologist and motorcyclist who searched for the first animals with legs. In 1987, in East Greenland, she and her colleagues found skeletons of Acanthostega, a creature with eight '
+                  'fingers on each hand. It showed that legs arose in the water, before anyone walked on land.',
+            'es': 'Paleontóloga inglesa que andaba en moto y buscó los primeros animales con patas. En 1987, en el este de Groenlandia, ella y sus colegas hallaron esqueletos de Acanthostega, un animal con ocho dedos '
+                  'en cada mano. Mostró que las patas surgieron en el agua, antes de que nadie caminara en tierra.',
+            'fr': 'Paléontologue anglaise et motarde, elle chercha les premiers animaux à pattes. En 1987, dans l’est du Groenland, elle et ses collègues trouvèrent des squelettes d’Acanthostega, un animal à huit '
+                  'doigts à chaque main. Il montra que les pattes apparurent dans l’eau, avant que quiconque ne marche sur terre.'},
  'seo_t': {'pt': 'Jennifer Clack e os primeiros animais com patas | WAS',
            'en': 'Jennifer Clack and the first animals with legs | WAS',
            'es': 'Jennifer Clack y los primeros animales con patas | WAS',
@@ -121,19 +187,19 @@ P = {'nome': 'Jennifer Clack',
                 'Groenlandia y volvió al lugar de donde habían venido. El animal que apareció tenía patas y dedos, solo que vivía en el agua. El orden de la historia estaba al revés.',
           'fr': 'Dans les vieux livres, un poisson sortait de l’eau en se traînant, et ses nageoires devenaient des pattes à force d’essayer. Jennifer Clack alla vérifier. Dans un tiroir de Cambridge, elle trouva des '
                 'pierres oubliées du Groenland et retourna là d’où elles venaient. L’animal qui apparut avait des pattes et des doigts, mais il vivait dans l’eau. L’ordre de l’histoire était inversé.'},
- 'foto': {'alt': {'pt': 'Cabeça fóssil de Acanthostega, achatada, presa na rocha',
-                  'en': 'Fossil head of Acanthostega, flattened, set in the rock',
-                  'es': 'Cabeza fósil de Acanthostega, aplanada, incrustada en la roca',
-                  'fr': 'Tête fossile d’Acanthostega, aplatie, prise dans la roche'},
+ 'foto': {'alt': {'pt': 'Cabeça fóssil de Acanthostega, baixa e larga, num suporte de museu',
+                  'en': 'Fossil head of Acanthostega, low and broad, on a museum mount',
+                  'es': 'Cabeza fósil de Acanthostega, baja y ancha, en un soporte de museo',
+                  'fr': 'Tête fossile d’Acanthostega, basse et large, sur un support de musée'},
           'cap': {'pt': 'Cabeça de Acanthostega gunnari no museu de história natural de Bruxelas. Não achamos retrato de Clack com licença livre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                   'en': 'Head of Acanthostega gunnari at the natural history museum in Brussels. We found no freely licensed portrait of Clack. Photo by Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                   'es': 'Cabeza de Acanthostega gunnari en el museo de historia natural de Bruselas. No encontramos un retrato de Clack con licencia libre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, vía Wikimedia Commons.',
                   'fr': 'Tête d’Acanthostega gunnari au muséum d’histoire naturelle de Bruxelles. Nous n’avons pas trouvé de portrait de Clack sous licence libre. Photo de Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia '
                         'Commons.'}},
- 'foto2': {'alt': {'pt': 'Modelo de Acanthostega em tamanho natural, com corpo de salamandra e cauda larga',
-                   'en': 'Life-size model of Acanthostega, with a salamander-like body and a broad tail',
-                   'es': 'Modelo de Acanthostega a tamaño natural, con cuerpo de salamandra y cola ancha',
-                   'fr': 'Modèle d’Acanthostega grandeur nature, au corps de salamandre et à la queue large'},
+ 'foto2': {'alt': {'pt': 'Modelo de Acanthostega nadando, com corpo de salamandra, patas com muitos dedos e cauda larga, diante de um fundo de mar',
+                   'en': 'Model of Acanthostega swimming, with a salamander-like body, many-toed feet and a broad tail, against an underwater backdrop',
+                   'es': 'Modelo de Acanthostega nadando, con cuerpo de salamandra, patas de muchos dedos y cola ancha, ante un fondo submarino',
+                   'fr': 'Modèle d’Acanthostega en train de nager, au corps de salamandre, aux pattes à nombreux doigts et à la queue large, devant un décor sous-marin'},
            'cap': {'pt': 'Modelo de Acanthostega no museu de história natural de Stuttgart. Foto de Günter Bechly, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                    'en': 'Model of Acanthostega at the natural history museum in Stuttgart. Photo by Günter Bechly, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                    'es': 'Modelo de Acanthostega en el museo de historia natural de Stuttgart. Foto de Günter Bechly, 2011, CC BY-SA 3.0, vía Wikimedia Commons.',
@@ -209,8 +275,7 @@ P = {'nome': 'Jennifer Clack',
         ['1970', {'pt': 'Forma-se em zoologia em Newcastle.', 'en': 'Graduates in zoology at Newcastle.', 'es': 'Se gradúa en zoología en Newcastle.', 'fr': 'Diplômée de zoologie à Newcastle.'}],
         ['1981',
          {'pt': 'Entra para o museu de zoologia de Cambridge.', 'en': 'Joins the Cambridge zoology museum.', 'es': 'Entra en el museo de zoología de Cambridge.', 'fr': 'Entre au musée de zoologie de Cambridge.'}],
-        ['1987',
-         {'pt': 'Lidera a primeira expedição à Groenlândia.', 'en': 'Leads the first expedition to Greenland.', 'es': 'Lidera la primera expedición a Groenlandia.', 'fr': 'Dirige la première expédition au Groenland.'}],
+        ['1987', {'pt': 'Vai à Groenlândia pela primeira vez.', 'en': 'Goes to Greenland for the first time.', 'es': 'Va a Groenlandia por primera vez.', 'fr': 'Part au Groenland pour la première fois.'}],
         ['1990',
          {'pt': 'Publica os oito dedos do Acanthostega.', 'en': 'Publishes the eight digits of Acanthostega.', 'es': 'Publica los ocho dedos del Acanthostega.', 'fr': 'Publie les huit doigts de l’Acanthostega.'}],
         ['1998', {'pt': 'Volta à Groenlândia.', 'en': 'Returns to Greenland.', 'es': 'Vuelve a Groenlandia.', 'fr': 'Retourne au Groenland.'}],
@@ -230,15 +295,20 @@ P = {'nome': 'Jennifer Clack',
             'es': 'Porque abrió un cajón olvidado, fue hasta el hielo a buscar el resto de la historia y aceptó lo que dijeron las piedras.',
             'fr': 'Parce qu’elle ouvrit un tiroir oublié, alla jusqu’aux glaces chercher la suite de l’histoire et accepta ce que disaient les pierres.'},
  'botoes': [[{'pt': 'O nordeste da Groenlândia', 'en': 'Northeast Greenland', 'es': 'El nordeste de Groenlandia', 'fr': 'Le nord-est du Groenland'}, '/destinations/northeast-greenland-national-park'],
-            [{'pt': 'O celacanto, um primo vivo', 'en': 'The coelacanth, a living cousin', 'es': 'El celacanto, un primo vivo', 'fr': 'Le cœlacanthe, un cousin vivant'}, '/accidental-discoveries/coelacanth']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Nature, obituário por Per Ahlberg (2020); Departamento de Zoologia da Universidade de Cambridge; Royal Society; The Daily Telegraph, obituário (2020); '
-                  'Scientific American, Getting a Leg Up on Land.',
-            'en': 'Sources consulted on 28 December 2026: Nature, obituary by Per Ahlberg (2020); Department of Zoology, University of Cambridge; Royal Society; The Daily Telegraph, obituary (2020); Scientific '
-                  'American, Getting a Leg Up on Land.',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Nature, obituario de Per Ahlberg (2020); Departamento de Zoología de la Universidad de Cambridge; Royal Society; The Daily Telegraph, obituario (2020); '
-                  'Scientific American, Getting a Leg Up on Land.',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Nature, nécrologie par Per Ahlberg (2020)\xa0; département de zoologie de l’université de Cambridge\xa0; Royal Society\xa0; The Daily Telegraph, nécrologie '
-                  '(2020)\xa0; Scientific American, Getting a Leg Up on Land.'},
+            [{'pt': 'O celacanto, um primo vivo', 'en': 'The coelacanth, a living cousin', 'es': 'El celacanto, un primo vivo', 'fr': 'Le cœlacanthe, un cousin vivant'}, '/accidental-discoveries/coelacanth'],
+            [{'pt': 'Llewellyn Ivor Price, que trabalhou com Romer',
+              'en': 'Llewellyn Ivor Price, who worked with Romer',
+              'es': 'Llewellyn Ivor Price, que trabajó con Romer',
+              'fr': 'Llewellyn Ivor Price, qui travailla avec Romer'},
+             '/explorers/llewellyn-ivor-price']],
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Nature, obituário por Per Ahlberg (2020); Departamento de Zoologia da Universidade de Cambridge; Royal Society; The Daily Telegraph, obituário '
+                  '(2020); Scientific American, Getting a Leg Up on Land; PBS Nova, entrevista; Nature, nota sobre a expedição (1988); Museus Nacionais da Escócia, projeto TWeed.',
+            'en': 'Sources consulted on 28 and 29 December 2026: Nature, obituary by Per Ahlberg (2020); Department of Zoology, University of Cambridge; Royal Society; The Daily Telegraph, obituary (2020); Scientific '
+                  'American, Getting a Leg Up on Land; PBS Nova, interview; Nature, note on the expedition (1988); National Museums Scotland, TWeed project.',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Nature, obituario de Per Ahlberg (2020); Departamento de Zoología de la Universidad de Cambridge; Royal Society; The Daily Telegraph, obituario '
+                  '(2020); Scientific American, Getting a Leg Up on Land; PBS Nova, entrevista; Nature, nota sobre la expedición (1988); Museos Nacionales de Escocia, proyecto TWeed.',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Nature, nécrologie par Per Ahlberg (2020)\xa0; département de zoologie de l’université de Cambridge\xa0; Royal Society\xa0; The Daily Telegraph, '
+                  'nécrologie (2020)\xa0; Scientific American, Getting a Leg Up on Land\xa0; PBS Nova, entretien\xa0; Nature, note sur l’expédition (1988)\xa0; Musées nationaux d’Écosse, projet TWeed.'},
  'creditos': [{'txt': {'pt': 'Cabeça de Acanthostega gunnari no museu de história natural de Bruxelas. Não achamos retrato de Clack com licença livre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                        'en': 'Head of Acanthostega gunnari at the natural history museum in Brussels. We found no freely licensed portrait of Clack. Photo by Ghedoghedo, 2011, CC BY-SA 3.0, via Wikimedia Commons.',
                        'es': 'Cabeza de Acanthostega gunnari en el museo de historia natural de Bruselas. No encontramos un retrato de Clack con licencia libre. Foto de Ghedoghedo, 2011, CC BY-SA 3.0, vía Wikimedia '

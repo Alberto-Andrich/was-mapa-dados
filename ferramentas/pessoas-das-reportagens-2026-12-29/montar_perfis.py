@@ -6,7 +6,7 @@ B = os.path.dirname(os.path.abspath(__file__)); R = os.path.normpath(os.path.joi
 LG = ('pt', 'en', 'es', 'fr')
 CATN = {'Ciência': ('Ciência', 'Science', 'Ciencia', 'Science'), 'Montanhas': ('Montanhas', 'Mountains', 'Montañas', 'Montagnes'), 'Espaço e estratosfera': ('Espaço e estratosfera', 'Space and stratosphere', 'Espacio y estratosfera', 'Espace et stratosphère')}
 CATID = {l.rsplit(' ', 1)[0]: l.rsplit(' ', 1)[1].strip() for l in open(R + '/ferramentas/exploradores/CATEGORIAS.md', encoding='utf-8') if re.search(r' [0-9a-f]{32}\s*$', l)}
-FT = {'pt': 'Fontes consultadas em 28 de dezembro de 2026: ', 'en': 'Sources consulted on 28 December 2026: ', 'es': 'Fuentes consultadas el 28 de diciembre de 2026: ', 'fr': 'Sources consultées le 28 décembre 2026 : '}
+FT = {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: ', 'en': 'Sources consulted on 28 and 29 December 2026: ', 'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: ', 'fr': 'Sources consultées les 28 et 29 décembre 2026 : '}
 def arr(s, l):
     s = s.strip().replace("'", '’')
     if l == 'fr':

@@ -20,19 +20,49 @@ P = {'nome': 'Ang Rita Sherpa',
              'ps': {'pt': ['Ang Rita nasceu em 1948 num povoado do Khumbu, o vale dos sherpas ao pé do Everest. Não havia escola. Cuidava de iaques e levava mercadoria até o Tibete pelas passagens altas. Perdeu os pais '
                            'na adolescência e foi ser carregador para ajudar em casa.',
                            'Durante uns quinze anos, os chefes o deixaram nos trechos baixos. No Dhaulagiri, precisaram dele mais acima, e ele chegou ao terceiro acampamento, a mais de 7.000 metros. Em 1979 pisou nesse '
-                           'mesmo cume, o seu primeiro acima dos 8 mil.'],
+                           'mesmo cume, o seu primeiro acima dos 8 mil.',
+                           'A primeira escola da região só abriu em 1961, em Khumjung, construída por [[Edmund Hillary|/explorers/edmund-hillary]]. Ang Rita já tinha 13 anos. Mais tarde escreveu que foi ao chegar '
+                           'àquele terceiro acampamento que se sentiu alpinista e decidiu viver disso.',
+                           'Cedo ele notou uma coisa. Carregava as garrafas de oxigênio dos outros e não sentia falta de nenhuma para si. Os companheiros também notaram. Ang Tshering, que subiu com ele no Dhaulagiri e '
+                           'depois presidiu a associação de montanhismo do Nepal, dizia que era o sherpa mais forte do seu tempo.'],
                     'en': ['Ang Rita was born in 1948 in a village of the Khumbu, the valley of the Sherpas at the foot of Everest. There was no school. He looked after yaks and took goods over the high passes to '
                            'Tibet. He lost his parents in his teens and became a porter to help at home.',
                            'For some fifteen years the head porters kept him on the lower stretches. On Dhaulagiri they needed him higher, and he reached the third camp, above 7,000 metres. In 1979 he stood on that '
-                           'same summit, his first above 8,000.'],
+                           'same summit, his first above 8,000.',
+                           'The first school in the area opened only in 1961, at Khumjung, built by [[Edmund Hillary|/explorers/edmund-hillary]]. Ang Rita was already 13. He later wrote that it was on reaching that '
+                           'third camp that he felt himself a climber and decided to make a living from it.',
+                           'Early on he noticed something. He carried other people’s oxygen bottles and never felt the need of one himself. His companions noticed too. Ang Tshering, who climbed with him on Dhaulagiri '
+                           'and later headed the Nepal Mountaineering Association, said he was the strongest Sherpa of his time.'],
                     'es': ['Ang Rita nació en 1948 en un pueblo del Khumbu, el valle de los sherpas al pie del Everest. No había escuela. Cuidaba yaks y llevaba mercancía hasta el Tíbet por los pasos altos. Perdió a '
                            'sus padres en la adolescencia y se hizo porteador para ayudar en casa.',
                            'Durante unos quince años, los jefes lo dejaron en los tramos bajos. En el Dhaulagiri lo necesitaron más arriba, y llegó al tercer campamento, a más de 7.000 metros. En 1979 pisó esa misma '
-                           'cumbre, la primera suya por encima de los 8.000.'],
+                           'cumbre, la primera suya por encima de los 8.000.',
+                           'La primera escuela de la zona solo abrió en 1961, en Khumjung, construida por [[Edmund Hillary|/explorers/edmund-hillary]]. Ang Rita ya tenía 13 años. Más tarde escribió que fue al llegar a '
+                           'aquel tercer campamento cuando se sintió alpinista y decidió vivir de eso.',
+                           'Pronto notó una cosa. Cargaba las botellas de oxígeno de los demás y no echaba en falta ninguna para sí. Los compañeros también lo notaron. Ang Tshering, que subió con él en el Dhaulagiri y '
+                           'después presidió la asociación de montañismo de Nepal, decía que era el sherpa más fuerte de su tiempo.'],
                     'fr': ['Ang Rita naquit en 1948 dans un village du Khumbu, la vallée des Sherpas au pied de l’Everest. Il n’y avait pas d’école. Il gardait les yaks et portait des marchandises jusqu’au Tibet par '
                            'les hauts cols. Il perdit ses parents à l’adolescence et devint porteur pour aider les siens.',
                            'Pendant une quinzaine d’années, les chefs le laissèrent dans les parties basses. Au Dhaulagiri, on eut besoin de lui plus haut, et il atteignit le troisième camp, à plus de 7 000 mètres. En '
-                           '1979, il foula ce même sommet, son premier au-dessus de 8 000.']}},
+                           '1979, il foula ce même sommet, son premier au-dessus de 8 000.',
+                           'La première école de la région n’ouvrit qu’en 1961, à Khumjung, construite par [[Edmund Hillary|/explorers/edmund-hillary]]. Ang Rita avait déjà 13 ans. Il écrivit plus tard que c’est en '
+                           'arrivant à ce troisième camp qu’il se sentit alpiniste et décida d’en vivre.',
+                           'Il remarqua tôt une chose. Il portait les bouteilles d’oxygène des autres et n’en ressentait jamais le besoin pour lui-même. Ses compagnons le remarquèrent aussi. Ang Tshering, qui grimpa '
+                           'avec lui au Dhaulagiri et présida plus tard l’association d’alpinisme du Népal, disait que c’était le Sherpa le plus fort de son temps.']}},
+            {'id': 'tentativas',
+             'h2': {'pt': 'Duas vezes barrados pelo inverno', 'en': 'Twice turned back by winter', 'es': 'Dos veces frenados por el invierno', 'fr': 'Deux fois arrêtés par l’hiver'},
+             'ps': {'pt': ['Antes do inverno de 1987 houve outros. Em 21 de dezembro de 1985, com uma expedição coreana, Ang Rita passou dos 8.300 metros. A máscara de oxigênio de um dos companheiros congelou, e eles '
+                           'deram meia-volta. Um ano depois foi a vez de Heo Young-ho: chegou duas vezes ao Colo Sul, a 8.000 metros, e o vento não o deixou sair dali.',
+                           'O inverno do [[Everest|/destinations/mount-everest]] continua assim. De umas 35 expedições que tentaram, cinco puseram gente no topo, quinze pessoas ao todo.'],
+                    'en': ['Before the winter of 1987 there had been others. On 21 December 1985, with a Korean expedition, Ang Rita went above 8,300 metres. One of his companions’ oxygen masks froze, and they turned '
+                           'round. A year later it was the turn of Heo Young-ho: he twice reached the South Col, at 8,000 metres, and the wind would not let him leave it.',
+                           'Winter on [[Everest|/destinations/mount-everest]] is still like that. Of some 35 expeditions that have tried, five have put people on the top, fifteen climbers in all.'],
+                    'es': ['Antes del invierno de 1987 hubo otros. El 21 de diciembre de 1985, con una expedición coreana, Ang Rita pasó de los 8.300 metros. La máscara de oxígeno de uno de los compañeros se congeló, y '
+                           'dieron media vuelta. Un año después le tocó a Heo Young-ho: llegó dos veces al Collado Sur, a 8.000 metros, y el viento no lo dejó salir de allí.',
+                           'El invierno del [[Everest|/destinations/mount-everest]] sigue siendo así. De unas 35 expediciones que lo intentaron, cinco pusieron gente en la cima, quince personas en total.'],
+                    'fr': ['Avant l’hiver 1987, il y en eut d’autres. Le 21 décembre 1985, avec une expédition coréenne, Ang Rita dépassa 8 300 mètres. Le masque à oxygène d’un de ses compagnons gela, et ils firent '
+                           'demi-tour. Un an plus tard, ce fut le tour de Heo Young-ho\xa0: il atteignit deux fois le col Sud, à 8 000 mètres, et le vent l’empêcha d’en repartir.',
+                           'L’hiver de l’[[Everest|/destinations/mount-everest]] reste ainsi. Sur quelque 35 expéditions qui l’ont tenté, cinq ont mis des gens au sommet, quinze personnes en tout.']}},
             {'id': 'inverno',
              'h2': {'pt': '22 de dezembro de 1987: uma noite a 8.600 metros',
                     'en': '22 December 1987: a night at 8,600 metres',
@@ -41,39 +71,78 @@ P = {'nome': 'Ang Rita Sherpa',
              'ps': {'pt': ['Em 7 de maio de 1983 chegou ao topo do [[Everest|/destinations/mount-everest]] com uma equipe de alemães e americanos. No ano seguinte ajudou a abrir uma variante nova na face sul, com os '
                            'eslovacos Zoltán Demján e Jozef Psotka. Psotka morreu na descida.',
                            'Em dezembro de 1987 subiu com o coreano Heo Young-ho, que usava oxigênio. Chegaram ao cume no dia 22. Na volta, o tempo fechou e eles se perderam por volta dos 8.600 metros. Passaram a noite '
-                           'ao relento, mexendo o corpo sem parar para não congelar. De manhã, desceram. Ninguém repetiu até hoje um cume de inverno sem oxigênio.'],
+                           'ao relento, mexendo o corpo sem parar para não congelar. De manhã, desceram. Ninguém repetiu até hoje um cume de inverno sem oxigênio.',
+                           'Em janeiro de 1988, Heo confirmou o relato a quem mantinha o registro das expedições em Katmandu. Contou que tinha caído uns dez metros num trecho de neve perto do topo. Disse também que, '
+                           'até onde sabia, Ang Rita não tinha usado oxigênio, embora ele não pudesse jurar pelas horas em que dormiu. A dúvida ficou anotada. O recorde também.'],
                     'en': ['On 7 May 1983 he reached the top of [[Everest|/destinations/mount-everest]] with a team of Germans and Americans. The next year he helped to open a new variation on the south side, with the '
                            'Slovaks Zoltán Demján and Jozef Psotka. Psotka died on the way down.',
                            'In December 1987 he climbed with the Korean Heo Young-ho, who was using oxygen. They reached the summit on the 22nd. On the way back the weather closed in and they lost their way at about '
-                           '8,600 metres. They spent the night in the open, moving without pause so as not to freeze. In the morning they came down. No one has yet repeated a winter summit without oxygen.'],
+                           '8,600 metres. They spent the night in the open, moving without pause so as not to freeze. In the morning they came down. No one has yet repeated a winter summit without oxygen.',
+                           'In January 1988 Heo confirmed the account to those who kept the record of expeditions in Kathmandu. He said he had fallen some ten metres at a snow cornice near the top. He also said that, '
+                           'as far as he knew, Ang Rita had not used oxygen, though he could not swear to the hours when he himself was asleep. The doubt was written down. So was the record.'],
                     'es': ['El 7 de mayo de 1983 llegó a la cima del [[Everest|/destinations/mount-everest]] con un equipo de alemanes y estadounidenses. Al año siguiente ayudó a abrir una variante nueva en el lado '
                            'sur, con los eslovacos Zoltán Demján y Jozef Psotka. Psotka murió en el descenso.',
                            'En diciembre de 1987 subió con el coreano Heo Young-ho, que usaba oxígeno. Llegaron a la cumbre el día 22. A la vuelta, el tiempo se cerró y se perdieron hacia los 8.600 metros. Pasaron la '
-                           'noche a la intemperie, moviendo el cuerpo sin parar para no congelarse. Por la mañana bajaron. Nadie ha repetido hasta hoy una cumbre de invierno sin oxígeno.'],
+                           'noche a la intemperie, moviendo el cuerpo sin parar para no congelarse. Por la mañana bajaron. Nadie ha repetido hasta hoy una cumbre de invierno sin oxígeno.',
+                           'En enero de 1988, Heo confirmó el relato a quienes llevaban el registro de las expediciones en Katmandú. Contó que había caído unos diez metros en un tramo de nieve cerca de la cima. Dijo '
+                           'también que, hasta donde sabía, Ang Rita no había usado oxígeno, aunque no podía jurarlo por las horas en que él durmió. La duda quedó anotada. El récord también.'],
                     'fr': ['Le 7 mai 1983, il atteignit le sommet de l’[[Everest|/destinations/mount-everest]] avec une équipe d’Allemands et d’Américains. L’année suivante, il aida à ouvrir une variante nouvelle du '
                            'côté sud, avec les Slovaques Zoltán Demján et Jozef Psotka. Psotka mourut à la descente.',
                            'En décembre 1987, il monta avec le Coréen Heo Young-ho, qui utilisait de l’oxygène. Ils atteignirent le sommet le 22. Au retour, le temps se gâta et ils se perdirent vers 8 600 mètres. Ils '
-                           'passèrent la nuit dehors, à bouger sans arrêt pour ne pas geler. Au matin, ils descendirent. Personne n’a encore répété un sommet hivernal sans oxygène.']},
+                           'passèrent la nuit dehors, à bouger sans arrêt pour ne pas geler. Au matin, ils descendirent. Personne n’a encore répété un sommet hivernal sans oxygène.',
+                           'En janvier 1988, Heo confirma le récit à ceux qui tenaient le registre des expéditions à Katmandou. Il raconta être tombé d’une dizaine de mètres sur un passage de neige près du sommet. Il '
+                           'dit aussi que, à sa connaissance, Ang Rita n’avait pas utilisé d’oxygène, même s’il ne pouvait en jurer pour les heures où lui-même dormait. Le doute fut noté. Le record aussi.']},
              'stats': 1,
              'foto': 1},
             {'id': 'dezounove',
              'h2': {'pt': 'Dez ou nove?', 'en': 'Ten or nine?', 'es': '¿Diez o nueve?', 'fr': 'Dix ou neuf\xa0?'},
              'ps': {'pt': ['O Guinness registra dez cumes sem oxigênio engarrafado. O jornalista Stefan Nestler foi conferir. Em 1983, David Breashears, que dividiu a barraca com Ang Rita, contou que os dois respiraram '
                            'oxigênio para dormir no último acampamento, antes e depois do cume. Nas outras nove vezes, nem isso. A base de dados do Himalaia prefere dizer nove.',
+                           'Depois do primeiro, os outros cumes do Everest vieram em 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 e 1996. O de 1990 foi com o exército do Nepal. O de 1995 foi o único pelo lado do '
+                           'Tibete. Quando chegou lá pela décima vez, ninguém no mundo tinha ido tanto.',
                            'Ele subiu pela última vez em 23 de maio de 1996, com o sueco Göran Kropp, dias depois da tempestade que matou oito pessoas na montanha. Somou também quatro cumes no Cho Oyu, quatro no '
-                           'Dhaulagiri e o Kangchenjunga.'],
+                           'Dhaulagiri e o Kangchenjunga.',
+                           'O [[Dhaulagiri|/destinations/dhaulagiri]] ele subiu entre 1979 e 1982, e o [[Kangchenjunga|/destinations/kangchenjunga]] em 1985. Nem todas as listas batem: há quem conte três Dhaulagiris e '
+                           'some um Makalu.'],
                     'en': ['Guinness records ten summits without bottled oxygen. The journalist Stefan Nestler went to check. David Breashears, who shared a tent with Ang Rita in 1983, said that the two breathed oxygen '
                            'to sleep at the last camp, before and after the summit. On the other nine occasions, not even that. The Himalayan Database prefers to say nine.',
+                           'After the first, his other summits of Everest came in 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 and 1996. The one in 1990 was with the Nepalese army. The one in 1995 was the only one '
+                           'from the Tibetan side. When he got there for the tenth time, no one in the world had been so often.',
                            'He climbed for the last time on 23 May 1996, with the Swede Göran Kropp, days after the storm that killed eight people on the mountain. He also counted four summits of Cho Oyu, four of '
-                           'Dhaulagiri and Kangchenjunga.'],
+                           'Dhaulagiri and Kangchenjunga.',
+                           'He climbed [[Dhaulagiri|/destinations/dhaulagiri]] between 1979 and 1982, and [[Kangchenjunga|/destinations/kangchenjunga]] in 1985. The lists do not all agree: some count three Dhaulagiris '
+                           'and add a Makalu.'],
                     'es': ['El Guinness registra diez cumbres sin oxígeno embotellado. El periodista Stefan Nestler fue a comprobarlo. David Breashears, que en 1983 compartió tienda con Ang Rita, contó que los dos '
                            'respiraron oxígeno para dormir en el último campamento, antes y después de la cumbre. En las otras nueve veces, ni eso. La base de datos del Himalaya prefiere decir nueve.',
+                           'Después de la primera, las otras cumbres del Everest llegaron en 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 y 1996. La de 1990 fue con el ejército de Nepal. La de 1995 fue la única por '
+                           'el lado del Tíbet. Cuando llegó por décima vez, nadie en el mundo había ido tanto.',
                            'Subió por última vez el 23 de mayo de 1996, con el sueco Göran Kropp, días después de la tormenta que mató a ocho personas en la montaña. Sumó también cuatro cumbres en el Cho Oyu, cuatro en '
-                           'el Dhaulagiri y el Kangchenjunga.'],
+                           'el Dhaulagiri y el Kangchenjunga.',
+                           'El [[Dhaulagiri|/destinations/dhaulagiri]] lo subió entre 1979 y 1982, y el [[Kangchenjunga|/destinations/kangchenjunga]] en 1985. No todas las listas coinciden: hay quien cuenta tres '
+                           'Dhaulagiris y suma un Makalu.'],
                     'fr': ['Le Guinness enregistre dix sommets sans oxygène en bouteille. Le journaliste Stefan Nestler alla vérifier. David Breashears, qui partagea sa tente avec Ang Rita en 1983, raconta que tous '
                            'deux avaient respiré de l’oxygène pour dormir au dernier camp, avant et après le sommet. Les neuf autres fois, pas même cela. La base de données de l’Himalaya préfère dire neuf.',
+                           'Après le premier, ses autres sommets de l’Everest vinrent en 1984, 1985, 1987, 1988, 1990, 1992, 1993, 1995 et 1996. Celui de 1990 se fit avec l’armée népalaise. Celui de 1995 fut le seul '
+                           'par le versant tibétain. Quand il y arriva pour la dixième fois, personne au monde n’y était allé aussi souvent.',
                            'Il monta pour la dernière fois le 23 mai 1996, avec le Suédois Göran Kropp, quelques jours après la tempête qui tua huit personnes sur la montagne. Il comptait aussi quatre sommets au Cho '
-                           'Oyu, quatre au Dhaulagiri et le Kangchenjunga.']}}],
+                           'Oyu, quatre au Dhaulagiri et le Kangchenjunga.',
+                           'Il gravit le [[Dhaulagiri|/destinations/dhaulagiri]] entre 1979 et 1982, et le [[Kangchenjunga|/destinations/kangchenjunga]] en 1985. Les listes ne concordent pas toutes\xa0: certaines '
+                           'comptent trois Dhaulagiri et ajoutent un Makalu.']}},
+            {'id': 'depois',
+             'h2': {'pt': 'Depois do décimo', 'en': 'After the tenth', 'es': 'Después del décimo', 'fr': 'Après le dixième'},
+             'ps': {'pt': ['Ang Rita parou de subir em 1996. Trabalhou como chefe de acampamento-base e guia de caminhada e abriu com outros sherpas uma empresa em [[Katmandu|/destinations/kathmandu-valley]]. O Estado '
+                           'já lhe tinha dado uma das maiores condecorações do país. Faltava um papel que ele queria: o certificado do Guinness. Recebeu em 2017 e o segurou com orgulho.',
+                           'Ele era de poucas palavras. Os colegas o descrevem como alguém retraído. Em Katmandu, depois da morte, o corpo foi velado num mosteiro sherpa, onde muita gente foi se despedir.'],
+                    'en': ['Ang Rita stopped climbing in 1996. He worked as a base camp manager and trekking guide and set up a company with other Sherpas in [[Kathmandu|/destinations/kathmandu-valley]]. The state had '
+                           'already given him one of the country’s highest honours. One piece of paper he wanted was missing: the Guinness certificate. He received it in 2017 and held it with pride.',
+                           'He was a man of few words. Colleagues describe him as rather withdrawn. After his death in Kathmandu, his body lay in a Sherpa monastery, where people came to pay their respects.'],
+                    'es': ['Ang Rita dejó de subir en 1996. Trabajó como jefe de campamento base y guía de caminatas y abrió con otros sherpas una empresa en [[Katmandú|/destinations/kathmandu-valley]]. El Estado ya le '
+                           'había dado una de las mayores condecoraciones del país. Faltaba un papel que él quería: el certificado del Guinness. Lo recibió en 2017 y lo sostuvo con orgullo.',
+                           'Era de pocas palabras. Sus colegas lo describen como alguien retraído. En Katmandú, después de su muerte, lo velaron en un monasterio sherpa, adonde la gente fue a despedirse.'],
+                    'fr': ['Ang Rita cessa de grimper en 1996. Il travailla comme chef de camp de base et guide de randonnée et fonda avec d’autres Sherpas une société à [[Katmandou|/destinations/kathmandu-valley]]. '
+                           'L’État lui avait déjà remis l’une des plus hautes décorations du pays. Il manquait un papier qu’il désirait\xa0: le certificat du Guinness. Il le reçut en 2017 et le tint avec fierté.',
+                           'C’était un homme de peu de mots. Ses collègues le décrivent comme quelqu’un d’assez effacé. À Katmandou, après sa mort, son corps fut veillé dans un monastère sherpa, où l’on vint lui rendre '
+                           'hommage.']}}],
  'certezas': {'confirmado': {'pt': ['Chegou dez vezes ao topo do Everest entre 1983 e 1996.', 'Em 22 de dezembro de 1987 fez o único cume de inverno sem oxigênio engarrafado.'],
                              'en': ['He reached the top of Everest ten times between 1983 and 1996.', 'On 22 December 1987 he made the only winter summit without bottled oxygen.'],
                              'es': ['Llegó diez veces a la cima del Everest entre 1983 y 1996.', 'El 22 de diciembre de 1987 hizo la única cumbre de invierno sin oxígeno embotellado.'],
@@ -229,14 +298,16 @@ P = {'nome': 'Ang Rita Sherpa',
             [{'pt': 'Dá para subir o Everest sem oxigênio?', 'en': 'Can Everest be climbed without oxygen?', 'es': '¿Se puede subir el Everest sin oxígeno?', 'fr': 'Peut-on gravir l’Everest sans oxygène\xa0?'},
              '/duel-of-ideas/margaria-messner-habeler-everest-without-oxygen'],
             [{'pt': 'Pasang Lhamu Sherpa', 'en': 'Pasang Lhamu Sherpa', 'es': 'Pasang Lhamu Sherpa', 'fr': 'Pasang Lhamu Sherpa'}, '/explorers/pasang-lhamu-sherpa']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituário (2020); Adventure Journal (2024); Al Jazeera, '
-                  'obituário (2020); Himalayan Database, em consulta da nossa pesquisa sobre o Everest sem oxigênio.',
-            'en': 'Sources consulted on 28 December 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituary (2020); Adventure Journal (2024); Al Jazeera, obituary '
-                  '(2020); Himalayan Database, consulted for our research on Everest without oxygen.',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituario (2020); Adventure Journal (2024); Al Jazeera, '
-                  'obituario (2020); Himalayan Database, consultada para nuestra investigación sobre el Everest sin oxígeno.',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Guinness World Records (2020)\xa0; Abenteuer Berg, Stefan Nestler (2020)\xa0; The Daily Telegraph, nécrologie (2020)\xa0; Adventure Journal (2024)\xa0; Al '
-                  'Jazeera, nécrologie (2020)\xa0; Himalayan Database, consultée pour notre enquête sur l’Everest sans oxygène.'},
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituário (2020); Adventure Journal (2024); Al Jazeera, '
+                  'obituário (2020); Himalayan Database, em consulta da nossa pesquisa sobre o Everest sem oxigênio; American Alpine Journal, invernos de 1985 e 1986; The Kathmandu Post (2020); ExplorersWeb.',
+            'en': 'Sources consulted on 28 and 29 December 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituary (2020); Adventure Journal (2024); Al Jazeera, '
+                  'obituary (2020); Himalayan Database, consulted for our research on Everest without oxygen; American Alpine Journal, winters of 1985 and 1986; The Kathmandu Post (2020); ExplorersWeb.',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Guinness World Records (2020); Abenteuer Berg, Stefan Nestler (2020); The Daily Telegraph, obituario (2020); Adventure Journal (2024); Al '
+                  'Jazeera, obituario (2020); Himalayan Database, consultada para nuestra investigación sobre el Everest sin oxígeno; American Alpine Journal, inviernos de 1985 y 1986; The Kathmandu Post (2020); '
+                  'ExplorersWeb.',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Guinness World Records (2020)\xa0; Abenteuer Berg, Stefan Nestler (2020)\xa0; The Daily Telegraph, nécrologie (2020)\xa0; Adventure Journal '
+                  '(2024)\xa0; Al Jazeera, nécrologie (2020)\xa0; Himalayan Database, consultée pour notre enquête sur l’Everest sans oxygène\xa0; American Alpine Journal, hivers 1985 et 1986\xa0; The Kathmandu Post '
+                  '(2020)\xa0; ExplorersWeb.'},
  'creditos': [{'txt': {'pt': 'O Everest, em foto de Vyacheslav Argenberg, 2009, CC BY 4.0, via Wikimedia Commons. Não achamos retrato de Ang Rita com licença segura.',
                        'en': 'Everest, in a photo by Vyacheslav Argenberg, 2009, CC BY 4.0, via Wikimedia Commons. We found no portrait of Ang Rita with a safe licence.',
                        'es': 'El Everest, en una foto de Vyacheslav Argenberg, 2009, CC BY 4.0, vía Wikimedia Commons. No encontramos un retrato de Ang Rita con licencia segura.',

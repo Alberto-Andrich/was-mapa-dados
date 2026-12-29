@@ -21,71 +21,125 @@ P = {'nome': 'Jules Janssen',
                            'abre a luz em cores, no telhado da casa de um comerciante de Guntur.',
                            'Quando a Lua cobriu o Sol, as labaredas da borda mostraram linhas muito brilhantes. Uma era amarela. Janssen pensou que, sendo tão fortes, daria para vê-las sem eclipse. Na manhã seguinte '
                            'tentou, e deu certo. Em outubro, em Londres, Norman Lockyer chegou sozinho ao mesmo método. A Academia de Paris dividiu o mérito entre os dois. A linha amarela era do hélio, nome dado por '
-                           'Lockyer, e o gás só foi achado na Terra em 1895.'],
+                           'Lockyer, e o gás só foi achado na Terra em 1895.',
+                           'Ele não estava só na Índia. O inglês James Tennant observava ali mesmo, em Guntur. Mais ao norte, em Machilipatnam, Norman Pogson, do observatório de Madras, anotou que a linha amarela não '
+                           'batia direito com a do sódio. O relatório dele quase ninguém leu, e só em nossos dias esse trabalho foi reconhecido. As cartas de Janssen e de Lockyer foram lidas na mesma sessão da '
+                           'Academia, em 26 de outubro.'],
                     'en': ['His first journey almost killed him. In 1857 in Peru, where he had gone to study the Earth’s magnetic field, he caught severe dysentery and had to return. Eleven years later he was in India, '
                            'with an instrument that spreads light into colours, on the roof of a merchant’s house in Guntur.',
                            'When the Moon covered the Sun, the flames at its edge showed very bright lines. One was yellow. Janssen thought that lines so strong could be seen without an eclipse. The next morning he '
                            'tried, and it worked. In October, in London, Norman Lockyer reached the same method on his own. The Paris Academy shared the credit between the two. The yellow line belonged to helium, a '
-                           'name given by Lockyer, and the gas was found on Earth only in 1895.'],
+                           'name given by Lockyer, and the gas was found on Earth only in 1895.',
+                           'He was not alone in India. The Englishman James Tennant was observing in Guntur itself. Further north, at Machilipatnam, Norman Pogson of the Madras observatory noted that the yellow line '
+                           'did not quite match that of sodium. Hardly anyone read his report, and only in our own day has the work been recognised. The letters of Janssen and Lockyer were read at the same session of '
+                           'the Academy, on 26 October.'],
                     'es': ['El primer viaje casi lo mató. En 1857, en Perú, adonde fue a estudiar el campo magnético de la Tierra, contrajo una disentería grave y tuvo que volver. Once años después estaba en la India, '
                            'con un aparato que abre la luz en colores, en el tejado de la casa de un comerciante de Guntur.',
                            'Cuando la Luna cubrió el Sol, las llamaradas del borde mostraron líneas muy brillantes. Una era amarilla. Janssen pensó que, siendo tan fuertes, se podrían ver sin eclipse. A la mañana '
                            'siguiente lo intentó, y funcionó. En octubre, en Londres, Norman Lockyer llegó por su cuenta al mismo método. La Academia de París repartió el mérito entre los dos. La línea amarilla era del '
-                           'helio, nombre que le dio Lockyer, y el gas solo se halló en la Tierra en 1895.'],
+                           'helio, nombre que le dio Lockyer, y el gas solo se halló en la Tierra en 1895.',
+                           'No estaba solo en la India. El inglés James Tennant observaba allí mismo, en Guntur. Más al norte, en Machilipatnam, Norman Pogson, del observatorio de Madrás, anotó que la línea amarilla no '
+                           'coincidía del todo con la del sodio. Su informe casi nadie lo leyó, y solo en nuestros días se ha reconocido ese trabajo. Las cartas de Janssen y de Lockyer se leyeron en la misma sesión de '
+                           'la Academia, el 26 de octubre.'],
                     'fr': ['Le premier voyage faillit le tuer. En 1857, au Pérou, où il était allé étudier le champ magnétique de la Terre, il fut atteint d’une grave dysenterie et dut rentrer. Onze ans plus tard, il '
                            'était en Inde, avec un instrument qui étale la lumière en couleurs, sur le toit de la maison d’un marchand de Guntur.',
                            'Quand la Lune couvrit le Soleil, les flammes du bord montrèrent des raies très brillantes. L’une était jaune. Janssen se dit que des raies si fortes devaient se voir sans éclipse. Le '
                            'lendemain matin, il essaya, et cela marcha. En octobre, à Londres, Norman Lockyer arriva seul à la même méthode. L’Académie de Paris partagea le mérite entre eux. La raie jaune était celle '
-                           'de l’hélium, nom donné par Lockyer, et le gaz ne fut trouvé sur Terre qu’en 1895.']},
+                           'de l’hélium, nom donné par Lockyer, et le gaz ne fut trouvé sur Terre qu’en 1895.',
+                           'Il n’était pas seul en Inde. L’Anglais James Tennant observait à Guntur même. Plus au nord, à Machilipatnam, Norman Pogson, de l’observatoire de Madras, nota que la raie jaune ne coïncidait '
+                           'pas tout à fait avec celle du sodium. Presque personne ne lut son rapport, et ce travail n’a été reconnu que de nos jours. Les lettres de Janssen et de Lockyer furent lues à la même séance '
+                           'de l’Académie, le 26 octobre.']},
              'foto': 1},
             {'id': 'balao',
              'h2': {'pt': '2 de dezembro de 1870: por cima do cerco', 'en': '2 December 1870: over the siege', 'es': '2 de diciembre de 1870: por encima del cerco', 'fr': '2 décembre 1870\xa0: par-dessus le siège'},
              'ps': {'pt': ['Em 1870, o exército prussiano cercava Paris, e um eclipse passaria pela Argélia no dia 22 de dezembro. Os prussianos ofereceram a Janssen passagem livre. Ele preferiu não aceitar o favor. Às '
                            'seis da manhã do dia 2, subiu no balão Volta com um ajudante e os instrumentos.',
+                           'Janssen nunca tinha pilotado. Leu o que achou sobre balões e levou um marinheiro moço como ajudante. Os alemães tinham avisado que atirariam e que, se o pegassem, o tratariam como espião.',
                            'Os soldados atiraram, sem acertar. O vento o levou por uns 360 quilômetros em cinco horas, e o balão desceu num campo, já perto do Atlântico. Camponeses deram aos dois um almoço de frango. '
                            'Janssen seguiu até Orã. No dia do eclipse, o céu ficou coberto de nuvens.'],
                     'en': ['In 1870 the Prussian army was besieging Paris, and an eclipse would cross Algeria on 22 December. The Prussians offered Janssen free passage. He chose not to accept the favour. At six in the '
                            'morning on the 2nd he went up in the balloon Volta with one companion and his instruments.',
+                           'Janssen had never piloted a balloon. He read what he could find on the subject and took a young sailor as his assistant. The Germans had warned that they would shoot, and that if they caught '
+                           'him they would treat him as a spy.',
                            'The soldiers fired and missed. The wind carried him some 360 kilometres in five hours, and the balloon came down in a field, already near the Atlantic. Farmers gave the two men a lunch of '
                            'roast chicken. Janssen went on to Oran. On the day of the eclipse the sky was covered with clouds.'],
                     'es': ['En 1870, el ejército prusiano cercaba París, y un eclipse pasaría por Argelia el 22 de diciembre. Los prusianos ofrecieron a Janssen paso libre. Él prefirió no aceptar el favor. A las seis '
                            'de la mañana del día 2 subió en el globo Volta con un ayudante y los instrumentos.',
+                           'Janssen nunca había pilotado un globo. Leyó lo que encontró sobre el tema y llevó a un joven marinero como ayudante. Los alemanes habían avisado de que dispararían y de que, si lo atrapaban, '
+                           'lo tratarían como espía.',
                            'Los soldados dispararon, sin acertar. El viento lo llevó unos 360 kilómetros en cinco horas, y el globo bajó en un campo, ya cerca del Atlántico. Unos campesinos dieron a los dos un almuerzo '
                            'de pollo. Janssen siguió hasta Orán. El día del eclipse, el cielo se cubrió de nubes.'],
                     'fr': ['En 1870, l’armée prussienne assiégeait Paris, et une éclipse devait passer sur l’Algérie le 22 décembre. Les Prussiens offrirent à Janssen le libre passage. Il préféra ne pas accepter cette '
                            'faveur. À six heures du matin, le 2, il s’éleva dans le ballon Volta avec un compagnon et ses instruments.',
+                           'Janssen n’avait jamais piloté. Il lut ce qu’il trouva sur les ballons et prit un jeune marin comme aide. Les Allemands avaient prévenu qu’ils tireraient et que, s’ils le prenaient, ils le '
+                           'traiteraient en espion.',
                            'Les soldats tirèrent, sans l’atteindre. Le vent l’emporta sur quelque 360 kilomètres en cinq heures, et le ballon se posa dans un champ, déjà près de l’Atlantique. Des paysans offrirent aux '
                            'deux hommes un déjeuner de poulet. Janssen poursuivit jusqu’à Oran. Le jour de l’éclipse, le ciel se couvrit de nuages.']},
              'stats': 1},
-            {'id': 'montblanc',
-             'h2': {'pt': 'Um observatório em cima da neve', 'en': 'An observatory on top of the snow', 'es': 'Un observatorio encima de la nieve', 'fr': 'Un observatoire posé sur la neige'},
+            {'id': 'venus',
+             'h2': {'pt': 'Um brasileiro em Nagasaki', 'en': 'A Brazilian in Nagasaki', 'es': 'Un brasileño en Nagasaki', 'fr': 'Un Brésilien à Nagasaki'},
              'ps': {'pt': ['Em 1874, em Nagasaki, no Japão, fotografou a passagem de Vênus diante do Sol com um aparelho que ele mesmo inventou, o revólver fotográfico. Dois anos depois instalou-se em Meudon, perto de '
                            'Paris, num observatório feito para estudar o Sol.',
-                           'Queria saber se o oxigênio que via na luz do Sol era de lá ou do nosso ar. A resposta estava no alto. Em 1888 foi carregado até os Grands Mulets, a 3.050 metros, numa cadeira presa a uma '
-                           'escada. Em agosto de 1890, doze guias puxaram o trenó dele até o topo do [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Lá em cima, o sinal era mais fraco: o oxigênio era da Terra.',
-                           'Resolveu então pôr um observatório no cume. Gustave Eiffel procurou rocha embaixo da neve, não achou e desistiu. Janssen mandou fazer uma casa de madeira, que carregadores levaram em cerca '
-                           'de 800 viagens. Ficou pronta em 1893, apoiada no gelo. O gelo se mexeu, a casa afundou, e em 1909 foi desmontada.'],
+                           'No Japão, em 9 de dezembro de 1874, quem trabalhou com o revólver fotográfico foi um brasileiro de 23 anos, Francisco Antônio de Almeida Júnior. Ele estudava em Paris e entrou na equipe de '
+                           'Janssen. A viagem de navio levou 48 dias. O aparelho girava uma placa redonda e fazia 48 fotos em 72 segundos. Almeida contou tudo num livro de 1878. É tido como o primeiro cidadão '
+                           'brasileiro a visitar o Japão.',
+                           'Em Meudon, Janssen fotografou o Sol por quase trinta anos. São umas 6 mil chapas, algumas com exposição de um milésimo de segundo ou menos. Nelas se vê a superfície granulada, como arroz '
+                           'cozido.',
+                           'Em 1889, usou até a Torre Eiffel, recém-aberta. De Meudon, a quase 8 quilômetros, examinou a luz acesa no alto dela para saber quanto o ar do caminho a mudava.'],
                     'en': ['In 1874, at Nagasaki in Japan, he photographed the passage of Venus in front of the Sun with a device of his own invention, the photographic revolver. Two years later he settled at Meudon, '
                            'near Paris, in an observatory made to study the Sun.',
-                           'He wanted to know whether the oxygen he saw in sunlight came from the Sun or from our air. The answer lay higher up. In 1888 he was carried to the Grands Mulets, at 3,050 metres, in a chair '
-                           'fixed to a ladder. In August 1890 twelve guides pulled his sledge to the top of [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Up there the signal was weaker: the oxygen belonged to the '
-                           'Earth.',
-                           'He then decided to put an observatory on the summit. Gustave Eiffel looked for rock under the snow, found none and withdrew. Janssen ordered a wooden house, which porters carried up in some '
-                           '800 loads. It was ready in 1893, resting on the ice. The ice moved, the house sank, and in 1909 it was taken down.'],
+                           'In Japan, on 9 December 1874, the photographic revolver was worked by a Brazilian of 23, Francisco Antônio de Almeida Júnior. He was studying in Paris and joined Janssen’s team. The voyage '
+                           'took 48 days. The device turned a round plate and took 48 pictures in 72 seconds. Almeida told the story in a book of 1878. He is held to be the first Brazilian citizen to visit Japan.',
+                           'At Meudon Janssen photographed the Sun for almost thirty years. There are some 6,000 plates, some exposed for a thousandth of a second or less. They show the grainy surface, like cooked '
+                           'rice.',
+                           'In 1889 he even used the Eiffel Tower, newly opened. From Meudon, almost 8 kilometres away, he examined the light burning at its top to find out how much the air in between altered it.'],
                     'es': ['En 1874, en Nagasaki, Japón, fotografió el paso de Venus por delante del Sol con un aparato inventado por él mismo, el revólver fotográfico. Dos años después se instaló en Meudon, cerca de '
                            'París, en un observatorio hecho para estudiar el Sol.',
-                           'Quería saber si el oxígeno que veía en la luz del Sol era de allí o de nuestro aire. La respuesta estaba en lo alto. En 1888 lo cargaron hasta los Grands Mulets, a 3.050 metros, en una silla '
-                           'sujeta a una escalera. En agosto de 1890, doce guías tiraron de su trineo hasta la cima del [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Allá arriba, la señal era más débil: el oxígeno '
-                           'era de la Tierra.',
-                           'Decidió entonces poner un observatorio en la cumbre. Gustave Eiffel buscó roca debajo de la nieve, no la halló y desistió. Janssen encargó una casa de madera, que los porteadores subieron en '
-                           'unos 800 viajes. Estuvo lista en 1893, apoyada en el hielo. El hielo se movió, la casa se hundió, y en 1909 la desmontaron.'],
+                           'En Japón, el 9 de diciembre de 1874, quien manejó el revólver fotográfico fue un brasileño de 23 años, Francisco Antônio de Almeida Júnior. Estudiaba en París y entró en el equipo de '
+                           'Janssen. El viaje en barco llevó 48 días. El aparato giraba una placa redonda y hacía 48 fotos en 72 segundos. Almeida lo contó todo en un libro de 1878. Se le considera el primer ciudadano '
+                           'brasileño en visitar Japón.',
+                           'En Meudon, Janssen fotografió el Sol durante casi treinta años. Son unas 6 mil placas, algunas con exposición de una milésima de segundo o menos. En ellas se ve la superficie granulada, como '
+                           'arroz cocido.',
+                           'En 1889 usó hasta la Torre Eiffel, recién abierta. Desde Meudon, a casi 8 kilómetros, examinó la luz encendida en lo alto para saber cuánto la cambiaba el aire del camino.'],
                     'fr': ['En 1874, à Nagasaki, au Japon, il photographia le passage de Vénus devant le Soleil avec un appareil de son invention, le revolver photographique. Deux ans plus tard, il s’installa à Meudon, '
                            'près de Paris, dans un observatoire fait pour étudier le Soleil.',
-                           'Il voulait savoir si l’oxygène visible dans la lumière du Soleil venait de l’astre ou de notre air. La réponse était en altitude. En 1888, on le porta jusqu’aux Grands Mulets, à 3 050 '
+                           'Au Japon, le 9 décembre 1874, c’est un Brésilien de 23 ans, Francisco Antônio de Almeida Júnior, qui se servit du revolver photographique. Il étudiait à Paris et rejoignit l’équipe de '
+                           'Janssen. Le voyage en bateau dura 48 jours. L’appareil faisait tourner une plaque ronde et prenait 48 images en 72 secondes. Almeida raconta tout dans un livre de 1878. On le tient pour le '
+                           'premier citoyen brésilien à avoir visité le Japon.',
+                           'À Meudon, Janssen photographia le Soleil pendant près de trente ans. On compte environ 6 000 plaques, certaines exposées un millième de seconde ou moins. On y voit la surface granuleuse, '
+                           'comme du riz cuit.',
+                           'En 1889, il se servit même de la tour Eiffel, tout juste ouverte. De Meudon, à près de 8 kilomètres, il examina la lumière allumée à son sommet pour savoir combien l’air du trajet la '
+                           'modifiait.']}},
+            {'id': 'montblanc',
+             'h2': {'pt': 'Um observatório em cima da neve', 'en': 'An observatory on top of the snow', 'es': 'Un observatorio encima de la nieve', 'fr': 'Un observatoire posé sur la neige'},
+             'ps': {'pt': ['Janssen queria saber se o oxigênio que via na luz do Sol era de lá ou do nosso ar. A resposta estava no alto. Em 1888 foi carregado até os Grands Mulets, a 3.050 metros, numa cadeira presa a '
+                           'uma escada. Em agosto de 1890, doze guias puxaram o trenó dele até o topo do [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Lá em cima, o sinal era mais fraco: o oxigênio, em grande '
+                           'parte, era do nosso ar. Como não sumia de todo, a dúvida não se fechou ali.',
+                           'Resolveu então pôr um observatório no cume. Gustave Eiffel procurou rocha embaixo da neve, não achou e desistiu. Janssen mandou fazer uma casa de madeira, que carregadores levaram em cerca '
+                           'de 800 viagens. Ficou pronta em 1893, apoiada no gelo. O gelo se mexeu, a casa afundou, e em 1909 foi desmontada.',
+                           'Antes de construir, Janssen fez um teste em Meudon: pôs 360 quilos de chumbo sobre um monte de neve prensada, que cedeu só 8 milímetros. Confiou demais. Em 1895 subiu pela última vez, aos 71 '
+                           'anos. O aparelho que registrava o tempo sozinho lá em cima, feito para durar meses, nunca funcionou direito. Em 1909, parte da madeira virou lenha no abrigo vizinho.'],
+                    'en': ['Janssen wanted to know whether the oxygen he saw in sunlight came from the Sun or from our air. The answer lay higher up. In 1888 he was carried to the Grands Mulets, at 3,050 metres, in a '
+                           'chair fixed to a ladder. In August 1890 twelve guides pulled his sledge to the top of [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Up there the signal was weaker: most of the oxygen '
+                           'belonged to our air. As it did not vanish altogether, the doubt was not settled there.',
+                           'He then decided to put an observatory on the summit. Gustave Eiffel looked for rock under the snow, found none and withdrew. Janssen ordered a wooden house, which porters carried up in some '
+                           '800 loads. It was ready in 1893, resting on the ice. The ice moved, the house sank, and in 1909 it was taken down.',
+                           'Before building, Janssen ran a test at Meudon: he put 360 kilos of lead on a heap of packed snow, which gave way by only 8 millimetres. He trusted it too much. In 1895 he went up for the '
+                           'last time, at 71. The device meant to record the weather up there on its own for months never worked properly. In 1909 part of the timber was burned as firewood in the hut next door.'],
+                    'es': ['Janssen quería saber si el oxígeno que veía en la luz del Sol era de allí o de nuestro aire. La respuesta estaba en lo alto. En 1888 lo cargaron hasta los Grands Mulets, a 3.050 metros, en '
+                           'una silla sujeta a una escalera. En agosto de 1890, doce guías tiraron de su trineo hasta la cima del [[Mont Blanc|/destinations/mont-blanc-chamonix]]. Allá arriba, la señal era más débil: '
+                           'el oxígeno, en gran parte, era de nuestro aire. Como no desaparecía del todo, la duda no se cerró allí.',
+                           'Decidió entonces poner un observatorio en la cumbre. Gustave Eiffel buscó roca debajo de la nieve, no la halló y desistió. Janssen encargó una casa de madera, que los porteadores subieron en '
+                           'unos 800 viajes. Estuvo lista en 1893, apoyada en el hielo. El hielo se movió, la casa se hundió, y en 1909 la desmontaron.',
+                           'Antes de construir, Janssen hizo una prueba en Meudon: puso 360 kilos de plomo sobre un montón de nieve prensada, que cedió solo 8 milímetros. Se fio demasiado. En 1895 subió por última vez, '
+                           'a los 71 años. El aparato que debía registrar solo el tiempo allá arriba durante meses nunca funcionó bien. En 1909, parte de la madera acabó como leña en el refugio vecino.'],
+                    'fr': ['Janssen voulait savoir si l’oxygène visible dans la lumière du Soleil venait de l’astre ou de notre air. La réponse était en altitude. En 1888, on le porta jusqu’aux Grands Mulets, à 3 050 '
                            'mètres, sur une chaise fixée à une échelle. En août 1890, douze guides tirèrent son traîneau jusqu’au sommet du [[mont Blanc|/destinations/mont-blanc-chamonix]]. Là-haut, le signal était '
-                           'plus faible\xa0: l’oxygène était celui de la Terre.',
+                           'plus faible\xa0: l’oxygène était, pour l’essentiel, celui de notre air. Comme il ne disparaissait pas tout à fait, le doute ne fut pas levé là.',
                            'Il décida alors d’installer un observatoire au sommet. Gustave Eiffel chercha de la roche sous la neige, n’en trouva pas et renonça. Janssen fit faire une maison de bois, que des porteurs '
-                           'montèrent en quelque 800 charges. Elle fut prête en 1893, posée sur la glace. La glace bougea, la maison s’enfonça, et en 1909 on la démonta.']}}],
+                           'montèrent en quelque 800 charges. Elle fut prête en 1893, posée sur la glace. La glace bougea, la maison s’enfonça, et en 1909 on la démonta.',
+                           'Avant de bâtir, Janssen fit un essai à Meudon\xa0: il posa 360 kilos de plomb sur un tas de neige tassée, qui ne céda que de 8 millimètres. Il s’y fia trop. En 1895, il monta pour la '
+                           'dernière fois, à 71 ans. L’appareil qui devait enregistrer seul le temps là-haut pendant des mois ne marcha jamais bien. En 1909, une partie du bois servit à chauffer le refuge voisin.']}}],
  'certezas': {'confirmado': {'pt': ['Janssen observou o eclipse de 18 de agosto de 1868 em Guntur e viu as labaredas do Sol sem eclipse no dia seguinte.',
                                     'Saiu de Paris de balão em 2 de dezembro de 1870.',
                                     'O observatório do Mont Blanc ficou pronto em 1893 e foi desmontado em 1909.'],
@@ -135,7 +189,10 @@ P = {'nome': 'Jules Janssen',
                 'Argelia y a Japón, casi siempre en busca de unos minutos de sombra. A los 66 años, tirado en un trineo, llegó a la cima del Mont Blanc para mirar el Sol a través de menos aire.',
           'fr': 'Un accident d’enfance laissa Jules Janssen boiteux pour la vie. Il n’alla pas à l’école, travailla dans une banque et ne termina ses études qu’adulte. Ensuite, il ne s’arrêta plus. Il alla au Pérou, en '
                 'Inde, en Algérie et au Japon, presque toujours pour quelques minutes d’ombre. À 66 ans, tiré sur un traîneau, il atteignit le sommet du mont Blanc pour regarder le Soleil à travers moins d’air.'},
- 'foto': {'alt': {'pt': 'Retrato antigo de Jules Janssen já idoso', 'en': 'Old portrait of Jules Janssen in old age', 'es': 'Retrato antiguo de Jules Janssen ya mayor', 'fr': 'Portrait ancien de Jules Janssen âgé'},
+ 'foto': {'alt': {'pt': 'Retrato de Jules Janssen já idoso, de barba branca e braços cruzados, olhando para o lado',
+                  'en': 'Portrait of Jules Janssen in old age, with a white beard and folded arms, looking to one side',
+                  'es': 'Retrato de Jules Janssen ya mayor, con barba blanca y brazos cruzados, mirando hacia un lado',
+                  'fr': 'Portrait de Jules Janssen âgé, barbe blanche et bras croisés, le regard de côté'},
           'cap': {'pt': 'Jules Janssen antes de 1907. Culver Pictures, autor desconhecido, domínio público, via Wikimedia Commons.',
                   'en': 'Jules Janssen before 1907. Culver Pictures, author unknown, public domain, via Wikimedia Commons.',
                   'es': 'Jules Janssen antes de 1907. Culver Pictures, autor desconocido, dominio público, vía Wikimedia Commons.',
@@ -250,16 +307,20 @@ P = {'nome': 'Jules Janssen',
             'es': 'Porque ni la pierna, ni la guerra, ni las nubes lo hicieron quedarse en casa.',
             'fr': 'Parce que ni sa jambe, ni la guerre, ni les nuages ne le firent rester chez lui.'},
  'botoes': [[{'pt': 'Veja o guia do Mont Blanc', 'en': 'See the guide to Mont Blanc', 'es': 'Mira la guía del Mont Blanc', 'fr': 'Voir le guide du mont Blanc'}, '/destinations/mont-blanc-chamonix'],
-            [{'pt': 'Auguste Piccard e a estratosfera', 'en': 'Auguste Piccard and the stratosphere', 'es': 'Auguste Piccard y la estratosfera', 'fr': 'Auguste Piccard et la stratosphère'},
-             '/explorers/auguste-piccard']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Science History Institute, sobre Janssen e o hélio; Observatório de Paris, estudo de Jean-Marie Malherbe sobre Meudon e o Mont Blanc; Encyclopedia.com, '
-                  'verbete de Janssen; Encyclopædia Universalis; Universidade do Norte do Texas, James Marshall, sobre o hélio.',
-            'en': 'Sources consulted on 28 December 2026: Science History Institute, on Janssen and helium; Paris Observatory, study by Jean-Marie Malherbe on Meudon and Mont Blanc; Encyclopedia.com, entry on Janssen; '
-                  'Encyclopædia Universalis; University of North Texas, James Marshall, on helium.',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Science History Institute, sobre Janssen y el helio; Observatorio de París, estudio de Jean-Marie Malherbe sobre Meudon y el Mont Blanc; '
-                  'Encyclopedia.com, entrada de Janssen; Encyclopædia Universalis; Universidad del Norte de Texas, James Marshall, sobre el helio.',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Science History Institute, sur Janssen et l’hélium\xa0; Observatoire de Paris, étude de Jean-Marie Malherbe sur Meudon et le mont Blanc\xa0; '
-                  'Encyclopedia.com, notice sur Janssen\xa0; Encyclopædia Universalis\xa0; université du Nord du Texas, James Marshall, sur l’hélium.'},
+            [{'pt': 'Auguste Piccard e a estratosfera', 'en': 'Auguste Piccard and the stratosphere', 'es': 'Auguste Piccard y la estratosfera', 'fr': 'Auguste Piccard et la stratosphère'}, '/explorers/auguste-piccard'],
+            [{'pt': 'Luiz Cruls, que seguiu Vênus em 1882', 'en': 'Luiz Cruls, who followed Venus in 1882', 'es': 'Luiz Cruls, que siguió a Venus en 1882', 'fr': 'Luiz Cruls, qui suivit Vénus en 1882'},
+             '/explorers/luiz-cruls']],
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Science History Institute, sobre Janssen e o hélio; Observatório de Paris, estudo de Jean-Marie Malherbe sobre Meudon e o Mont Blanc; '
+                  'Encyclopedia.com, verbete de Janssen; Encyclopædia Universalis; Universidade do Norte do Texas, James Marshall, sobre o hélio; Pesquisa Fapesp, sobre Almeida Júnior no Japão; Biman Nath, sobre Norman '
+                  'Pogson (2021).',
+            'en': 'Sources consulted on 28 and 29 December 2026: Science History Institute, on Janssen and helium; Paris Observatory, study by Jean-Marie Malherbe on Meudon and Mont Blanc; Encyclopedia.com, entry on '
+                  'Janssen; Encyclopædia Universalis; University of North Texas, James Marshall, on helium; Pesquisa Fapesp, on Almeida Júnior in Japan; Biman Nath, on Norman Pogson (2021).',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Science History Institute, sobre Janssen y el helio; Observatorio de París, estudio de Jean-Marie Malherbe sobre Meudon y el Mont Blanc; '
+                  'Encyclopedia.com, entrada de Janssen; Encyclopædia Universalis; Universidad del Norte de Texas, James Marshall, sobre el helio; Pesquisa Fapesp, sobre Almeida Júnior en Japón; Biman Nath, sobre '
+                  'Norman Pogson (2021).',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Science History Institute, sur Janssen et l’hélium\xa0; Observatoire de Paris, étude de Jean-Marie Malherbe sur Meudon et le mont Blanc\xa0; '
+                  'Encyclopedia.com, notice sur Janssen\xa0; Encyclopædia Universalis\xa0; université du Nord du Texas, James Marshall, sur l’hélium\xa0; Pesquisa Fapesp, sur Almeida Júnior au Japon\xa0; Biman Nath, '
+                  'sur Norman Pogson (2021).'},
  'creditos': [{'txt': {'pt': 'Jules Janssen antes de 1907. Culver Pictures, autor desconhecido, domínio público, via Wikimedia Commons.',
                        'en': 'Jules Janssen before 1907. Culver Pictures, author unknown, public domain, via Wikimedia Commons.',
                        'es': 'Jules Janssen antes de 1907. Culver Pictures, autor desconocido, dominio público, vía Wikimedia Commons.',

@@ -45,10 +45,10 @@ The name is Welsh, the parents were American, and he was born in Santa Maria, in
 El nombre es galés, los padres eran estadounidenses, y él nació en Santa Maria, en Rio Grande do Sul. Llewellyn Ivor Price aprendió a excavar fósiles en el desierto de los Estados Unidos, por un dólar al día. Volvió, y el interior de Brasil fue su lugar de trabajo: barrancos del sur, canteras de cal de Minas Gerais, piedras del Nordeste. Mucho de lo que hoy se ve en los museos de dinosaurios del país pasó por sus manos.
 Le nom est gallois, les parents étaient américains, et lui naquit à Santa Maria, dans le Rio Grande do Sul. Llewellyn Ivor Price apprit à dégager des fossiles dans le désert des États-Unis, pour un dollar par jour. Il revint, et l'intérieur du Brésil devint son lieu de travail : ravins du sud, carrières de chaux du Minas Gerais, roches du Nordeste. Une bonne part de ce que l'on voit aujourd'hui dans les musées de dinosaures du pays est passée entre ses mains.
 @foto
-Sítio paleontológico em Peirópolis, no município de Uberaba
-Palaeontological site at Peirópolis, in the municipality of Uberaba
-Sitio paleontológico en Peirópolis, en el municipio de Uberaba
-Site paléontologique à Peirópolis, dans la commune d'Uberaba
+Vista do alto do jardim do museu de Peirópolis, com um dinossauro de pescoço comprido em tamanho grande no gramado
+View from above of the museum garden at Peirópolis, with a large model of a long-necked dinosaur on the lawn
+Vista desde lo alto del jardín del museo de Peirópolis, con un gran dinosaurio de cuello largo en el césped
+Vue d'en haut du jardin du musée de Peirópolis, avec un grand dinosaure à long cou sur la pelouse
 Peirópolis, em Uberaba, onde Price escavou. Não achamos retrato dele com licença segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.
 Peirópolis, in Uberaba, where Price dug. We found no portrait of him with a safe licence. Photo by Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.
 Peirópolis, en Uberaba, donde Price excavó. No encontramos un retrato suyo con licencia segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, vía Wikimedia Commons.
@@ -96,6 +96,14 @@ Na Universidade de Oklahoma, conheceu Alfred Romer, um dos grandes nomes da áre
 At the University of Oklahoma he met Alfred Romer, one of the great names in the field. They spoke at ten in the morning. By noon Price was on the train with him, bound for Chicago. Later he followed Romer to Harvard.
 En la Universidad de Oklahoma conoció a Alfred Romer, uno de los grandes nombres del área. La conversación fue a las diez de la mañana. Al mediodía, Price ya estaba en el tren con él, camino de Chicago. Más tarde siguió con Romer a Harvard.
 À l'université d'Oklahoma, il rencontra Alfred Romer, l'un des grands noms du domaine. L'entretien eut lieu à dix heures du matin. À midi, Price était déjà dans le train avec lui, en route pour Chicago. Il suivit plus tard Romer à Harvard.
+Tinha estudado história antes. Ao fim de trinta dias de escavação, foi Brown quem o recomendou à universidade. Romer precisava de três ajudantes e, com o tempo, tratou Price mais como colega do que como aluno.
+He had studied history before. After thirty days of digging it was Brown who recommended him to the university. Romer needed three assistants and, in time, treated Price more as a colleague than as a student.
+Antes había estudiado historia. Al cabo de treinta días de excavación, fue Brown quien lo recomendó a la universidad. Romer necesitaba tres ayudantes y, con el tiempo, trató a Price más como colega que como alumno.
+Il avait d'abord étudié l'histoire. Au bout de trente jours de fouille, c'est Brown qui le recommanda à l'université. Romer avait besoin de trois assistants et, avec le temps, traita Price davantage en collègue qu'en élève.
+O nome de Romer reaparece em outra história de campo. O vazio de fósseis que ele notou no começo da vida em terra foi o que [[Jennifer Clack|/explorers/jennifer-clack]] passou os últimos anos tentando preencher.
+Romer's name comes back in another field story. The gap in the fossils that he noticed at the start of life on land was the one [[Jennifer Clack|/explorers/jennifer-clack]] spent her last years trying to fill.
+El nombre de Romer reaparece en otra historia de campo. El vacío de fósiles que notó al comienzo de la vida en tierra fue el que [[Jennifer Clack|/explorers/jennifer-clack]] pasó sus últimos años intentando llenar.
+Le nom de Romer revient dans une autre histoire de terrain. Le vide de fossiles qu'il remarqua au début de la vie terrestre est celui que [[Jennifer Clack|/explorers/jennifer-clack]] tenta de combler pendant ses dernières années.
 @s alemoa foto
 De volta a Santa Maria
 Back to Santa Maria
@@ -105,10 +113,31 @@ Harvard mandou uma expedição à América do Sul, com Price e Theodore White. E
 Harvard sent an expedition to South America, with Price and Theodore White. In Santa Maria, at the gully called Alemoa, they collected the bones of a small two-legged animal, about 230 million years old. The bones went to the United States and were stored.
 Harvard envió una expedición a América del Sur, con Price y Theodore White. En Santa Maria, en el barranco de la Alemoa, recogieron los huesos de un animal pequeño, de dos patas, de unos 230 millones de años. Fueron a los Estados Unidos y quedaron guardados.
 Harvard envoya une expédition en Amérique du Sud, avec Price et Theodore White. À Santa Maria, dans le ravin de l'Alemoa, ils recueillirent les os d'un petit animal à deux pattes, vieux d'environ 230 millions d'années. Les os partirent aux États-Unis et y furent rangés.
+O barranco já tinha fama. No começo do século, Jango Fischer, morador da cidade, recolheu ossos ali que foram parar em Londres, e um réptil ganhou o nome dele.
+The gully already had a name for itself. Early in the century Jango Fischer, who lived in the town, had collected bones there that ended up in London, and a reptile was named after him.
+El barranco ya tenía fama. A comienzos del siglo, Jango Fischer, vecino de la ciudad, recogió allí huesos que fueron a parar a Londres, y un reptil recibió su nombre.
+Le ravin était déjà connu. Au début du siècle, Jango Fischer, un habitant de la ville, y avait recueilli des os qui finirent à Londres, et un reptile reçut son nom.
 Só em 1970 Edwin Colbert os descreveu: Staurikosaurus pricei, "de Price". Foi o primeiro dinossauro do Brasil a receber um nome aceito sem discussão.
 Only in 1970 did Edwin Colbert describe them: Staurikosaurus pricei, "of Price". It was the first dinosaur from Brazil to receive a name accepted without dispute.
 Solo en 1970 los describió Edwin Colbert: Staurikosaurus pricei, "de Price". Fue el primer dinosaurio de Brasil en recibir un nombre aceptado sin discusión.
 Ce n'est qu'en 1970 qu'Edwin Colbert les décrivit : Staurikosaurus pricei, « de Price ». Ce fut le premier dinosaure du Brésil à recevoir un nom admis sans discussion.
+Do Staurikosaurus sobraram a mandíbula, quase toda a coluna, a bacia e as pernas. Para os cientistas é um dinossauro, embora o lugar dele na família ainda seja discutido. Quando a descrição saiu, em março de 1970, o esqueleto já esperava havia mais de trinta anos.
+Of Staurikosaurus there remained the jaw, almost the whole backbone, the pelvis and the legs. Scientists take it for a dinosaur, though its place in the family is still argued over. When the description came out, in March 1970, the skeleton had been waiting for more than thirty years.
+Del Staurikosaurus quedaron la mandíbula, casi toda la columna, la cadera y las patas. Para los científicos es un dinosaurio, aunque su lugar en la familia todavía se discute. Cuando salió la descripción, en marzo de 1970, el esqueleto llevaba más de treinta años esperando.
+Du Staurikosaurus restaient la mâchoire, presque toute la colonne, le bassin et les pattes. Les scientifiques y voient un dinosaure, même si sa place dans la famille se discute encore. Quand la description parut, en mars 1970, le squelette attendait depuis plus de trente ans.
+@s oficina
+Uma oficina de fósseis no Rio
+A fossil workshop in Rio
+Un taller de fósiles en Río
+Un atelier de fossiles à Rio
+Quem o chamou de volta foi Mathias de Oliveira Roxo, que chefiava a paleontologia do governo. Price encontrou pouco. Montou laboratório para limpar os ossos, juntou livros e artigos, aumentou a coleção e ensinou os técnicos.
+The man who called him back was Mathias de Oliveira Roxo, head of palaeontology in the government service. Price found little there. He set up a laboratory for cleaning the bones, gathered books and papers, enlarged the collection and taught the technicians.
+Quien lo llamó de vuelta fue Mathias de Oliveira Roxo, que dirigía la paleontología del gobierno. Price encontró poco. Montó un laboratorio para limpiar los huesos, reunió libros y artículos, aumentó la colección y enseñó a los técnicos.
+Celui qui le rappela fut Mathias de Oliveira Roxo, chef de la paléontologie du gouvernement. Price trouva peu de chose. Il monta un laboratoire pour nettoyer les os, réunit livres et articles, agrandit la collection et forma les techniciens.
+Dali saíram também répteis voadores. Em 1953 ele descreveu um pterossauro da Paraíba. Foi a primeira espécie do grupo descrita na América do Sul. Em 1971 veio outra, do Araripe, hoje exposta na sala do museu que tem o nome dele.
+Flying reptiles came out of there too. In 1953 he described a pterosaur from Paraíba. It was the first species of the group described in South America. In 1971 came another, from Araripe, now on show in the museum hall that bears his name.
+De allí salieron también reptiles voladores. En 1953 describió un pterosaurio de Paraíba. Fue la primera especie del grupo descrita en América del Sur. En 1971 llegó otra, de Araripe, hoy expuesta en la sala del museo que lleva su nombre.
+Des reptiles volants en sortirent aussi. En 1953, il décrivit un ptérosaure de Paraíba. Ce fut la première espèce du groupe décrite en Amérique du Sud. En 1971 vint une autre, de l'Araripe, aujourd'hui exposée dans la salle du musée qui porte son nom.
 @s peiropolis stats
 Peirópolis: ovo de dinossauro no jogo de bocha
 Peirópolis: a dinosaur egg in a game of bowls
@@ -118,10 +147,26 @@ No começo dos anos 1940, Price aceitou o convite do governo e voltou para traba
 In the early 1940s Price accepted an invitation from the government and returned to work in Rio, in the service that dealt with the country's geology. In 1945 workers on the Mogiana railway were cutting through a hill at Mangabeira, near Uberaba, when they came upon bones. They also found a stone ball, which they used to play bowls. It was an egg. Price studied it and published in 1951: it came from a long-necked dinosaur.
 A comienzos de los años 1940, Price aceptó la invitación del gobierno y volvió para trabajar en Río, en el servicio que se ocupaba de la geología del país. En 1945, obreros del ferrocarril Mogiana cortaban un cerro en Mangabeira, cerca de Uberaba, y dieron con huesos. Hallaron también una bola de piedra, que usaron para jugar a las bochas. Era un huevo. Price lo estudió y publicó en 1951: era de un dinosaurio de cuello largo.
 Au début des années 1940, Price accepta l'invitation du gouvernement et revint travailler à Rio, au service chargé de la géologie du pays. En 1945, des ouvriers du chemin de fer Mogiana entaillaient une colline à Mangabeira, près d'Uberaba, quand ils tombèrent sur des os. Ils trouvèrent aussi une boule de pierre, qui leur servit à jouer aux boules. C'était un œuf. Price l'étudia et publia en 1951 : il venait d'un dinosaure à long cou.
+O ovo da bocha, o primeiro achado no Brasil, tinha perdido a casca nas partidas. Sobrou o recheio de pedra, e bastou. Outros três apareceram na região em 1967, quando se furava um poço.
+The egg from the game of bowls, the first found in Brazil, had lost its shell in play. The stone filling was left, and it was enough. Three more turned up in the area in 1967, when a well was being drilled.
+El huevo de las bochas, el primero hallado en Brasil, había perdido la cáscara en las partidas. Quedó el relleno de piedra, y bastó. Otros tres aparecieron en la zona en 1967, cuando se perforaba un pozo.
+L'œuf du jeu de boules, le premier trouvé au Brésil, avait perdu sa coquille au fil des parties. Il restait le remplissage de pierre, et cela suffit. Trois autres apparurent dans la région en 1967, lors du forage d'un puits.
+Peirópolis fica a uns 50 quilômetros de Mangabeira. Quem lhe falou dos fósseis de lá foi Jesuíno Felicíssimo Junior, do serviço geológico de São Paulo. O povoado tem o nome de Frederico Peiró, que começou a tirar calcário em 1911. Numa pedreira que Price chamava de Ponto 1, a turma dele voltou entre 1949 e 1961.
+Peirópolis is some 50 kilometres from Mangabeira. The man who told him about its fossils was Jesuíno Felicíssimo Junior, of the geological service of São Paulo. The hamlet is named after Frederico Peiró, who began quarrying limestone in 1911. To one quarry, which Price called Point 1, his crew kept returning between 1949 and 1961.
+Peirópolis está a unos 50 kilómetros de Mangabeira. Quien le habló de sus fósiles fue Jesuíno Felicíssimo Junior, del servicio geológico de São Paulo. El caserío lleva el nombre de Frederico Peiró, que empezó a sacar caliza en 1911. A una cantera que Price llamaba Punto 1, su equipo volvió entre 1949 y 1961.
+Peirópolis se trouve à une cinquantaine de kilomètres de Mangabeira. Celui qui lui parla de ses fossiles fut Jesuíno Felicíssimo Junior, du service géologique de São Paulo. Le hameau porte le nom de Frederico Peiró, qui commença à extraire le calcaire en 1911. Dans une carrière que Price appelait Point 1, son équipe revint entre 1949 et 1961.
 Ele voltou muitas vezes. De 1947 em diante, escavou em Peirópolis, um povoado de caieiras, fornos onde se queimava calcário para fazer cal. De lá saíram centenas de ossos de titanossauros. Price deixou a região em 1974. Preparava um grande livro sobre aquele material e morreu sem terminar.
 He went back many times. From 1947 he dug at Peirópolis, a hamlet of lime kilns, where limestone was burned. Hundreds of titanosaur bones came out of there. Price left the region in 1974. He was preparing a large book on that material and died before finishing it.
 Volvió muchas veces. Desde 1947 excavó en Peirópolis, un caserío de hornos donde se quemaba caliza para hacer cal. De allí salieron cientos de huesos de titanosaurios. Price dejó la región en 1974. Preparaba un gran libro sobre aquel material y murió sin terminarlo.
 Il y revint souvent. À partir de 1947, il fouilla à Peirópolis, un hameau de fours où l'on brûlait le calcaire pour en faire de la chaux. Des centaines d'os de titanosaures en sortirent. Price quitta la région en 1974. Il préparait un grand livre sur ce matériel et mourut sans l'achever.
+Ele desenhava a posição de cada osso. Esses mapas valem até hoje. Em 2005 serviram para batizar dois titanossauros. Em 2022, outra equipe releu tudo e propôs juntar os dois num só, e dar nome novo a uma das caudas.
+He drew the position of every bone. Those maps are still in use. In 2005 they served to name two titanosaurs. In 2022 another team went over everything again and proposed merging the two into one, and giving a new name to one of the tails.
+Dibujaba la posición de cada hueso. Esos mapas sirven todavía. En 2005 ayudaron a bautizar dos titanosaurios. En 2022, otro equipo lo releyó todo y propuso unir los dos en uno solo, y dar nombre nuevo a una de las colas.
+Il dessinait la position de chaque os. Ces plans servent encore. En 2005, ils permirent de baptiser deux titanosaures. En 2022, une autre équipe reprit tout le dossier et proposa de réunir les deux en un seul, et de donner un nouveau nom à l'une des queues.
+A ferrovia fechou nos anos 1960, e a cal deixou de dar trabalho. O povoado, com menos de 300 moradores, vive hoje em boa parte dos dinossauros. O museu guarda uns 2.500 fósseis e, em 2006, recebia mais de 100 mil visitantes por ano. O centro tem equipe própria para escavar e preparar os ossos.
+The railway closed in the 1960s, and lime no longer gave work. The hamlet, with fewer than 300 residents, now lives largely off its dinosaurs. The museum keeps some 2,500 fossils and in 2006 was receiving more than 100,000 visitors a year. The centre has its own crew for digging and for preparing the bones.
+El ferrocarril cerró en los años 1960, y la cal dejó de dar trabajo. El caserío, con menos de 300 vecinos, vive hoy en buena parte de los dinosaurios. El museo guarda unos 2.500 fósiles y en 2006 recibía más de 100 mil visitantes al año. El centro tiene su propio equipo para excavar y preparar los huesos.
+Le chemin de fer ferma dans les années 1960, et la chaux ne donna plus de travail. Le hameau, de moins de 300 habitants, vit aujourd'hui en bonne partie des dinosaures. Le musée conserve environ 2 500 fossiles et recevait en 2006 plus de 100 000 visiteurs par an. Le centre a sa propre équipe pour fouiller et préparer les os.
 @stats
 1 dólar/1 dollar/1 dólar/1 dollar | por dia, o primeiro salário dele como escavador | a day, his first wage as a digger | al día, su primer salario como excavador | par jour, son premier salaire de fouilleur
 1951 | o ano em que publicou o ovo de Uberaba | the year he published the Uberaba egg | el año en que publicó el huevo de Uberaba | l'année où il publia l'œuf d'Uberaba
@@ -141,10 +186,10 @@ In 1953 he described a pterosaur, a flying reptile, from Paraíba, and in 1971 a
 En 1953 describió un pterosaurio, un reptil volador, de Paraíba, y en 1971 otro, de la meseta de Araripe.
 En 1953, il décrivit un ptérosaure, un reptile volant, de Paraíba, et en 1971 un autre, du plateau d'Araripe.
 @nao
-O ano da coleta do Staurikosaurus. As fontes dão 1936 ou 1937.
-The year Staurikosaurus was collected. The sources give 1936 or 1937.
-El año de la recolección del Staurikosaurus. Las fuentes dan 1936 o 1937.
-L'année de la collecte du Staurikosaurus. Les sources donnent 1936 ou 1937.
+O ano da coleta do Staurikosaurus. O artigo de 1970 traz 1936; duas fontes mais novas dão 1937.
+The year Staurikosaurus was collected. The 1970 paper has 1936; two more recent sources give 1937.
+El año de la recolección del Staurikosaurus. El artículo de 1970 trae 1936; dos fuentes más nuevas dan 1937.
+L'année de la collecte du Staurikosaurus. L'article de 1970 donne 1936 ; deux sources plus récentes, 1937.
 @espec
 O que diria o livro que ele deixou inacabado. Vários dos ossos que guardou só ganharam nome depois da morte dele.
 What the book he left unfinished would have said. Several of the bones he stored were only named after his death.
@@ -202,10 +247,10 @@ Il monta un laboratoire et une bibliothèque à Rio et forma des gens. On l'appe
 1974 | Deixa a região de Uberaba. | Leaves the Uberaba region. | Deja la región de Uberaba. | Quitte la région d'Uberaba.
 1980 | Morre no Rio de Janeiro. | Dies in Rio de Janeiro. | Muere en Río de Janeiro. | Meurt à Rio de Janeiro.
 @legado
-O centro de pesquisa de Peirópolis, criado em 1991, tem o nome dele. Na velha estação de trem funciona o museu, e as escavações continuam. A coleção que Price juntou está no Museu de Ciências da Terra, no Rio. Dois titanossauros de Peirópolis só foram batizados mais de vinte anos depois da sua morte, e um deles se chama Trigonosaurus pricei.
-The research centre at Peirópolis, created in 1991, bears his name. The old railway station houses the museum, and the digging goes on. The collection Price gathered is at the Museum of Earth Sciences in Rio. Two titanosaurs from Peirópolis were only named more than twenty years after his death, and one of them is called Trigonosaurus pricei.
-El centro de investigación de Peirópolis, creado en 1991, lleva su nombre. En la vieja estación de tren funciona el museo, y las excavaciones continúan. La colección que Price reunió está en el Museo de Ciencias de la Tierra, en Río. Dos titanosaurios de Peirópolis solo recibieron nombre más de veinte años después de su muerte, y uno de ellos se llama Trigonosaurus pricei.
-Le centre de recherche de Peirópolis, créé en 1991, porte son nom. L'ancienne gare abrite le musée, et les fouilles continuent. La collection réunie par Price se trouve au Musée des sciences de la Terre, à Rio. Deux titanosaures de Peirópolis n'ont été baptisés que plus de vingt ans après sa mort, et l'un d'eux s'appelle Trigonosaurus pricei.
+O centro de pesquisa de Peirópolis, criado em 1991, tem o nome dele. Na velha estação de trem funciona o museu, e as escavações continuam. A coleção que Price juntou está no Museu de Ciências da Terra, no Rio. Dois titanossauros de Peirópolis só foram batizados mais de vinte anos depois da sua morte, e um deles recebeu o nome Trigonosaurus pricei, que hoje se discute.
+The research centre at Peirópolis, created in 1991, bears his name. The old railway station houses the museum, and the digging goes on. The collection Price gathered is at the Museum of Earth Sciences in Rio. Two titanosaurs from Peirópolis were only named more than twenty years after his death, and one of them was given the name Trigonosaurus pricei, which is now under discussion.
+El centro de investigación de Peirópolis, creado en 1991, lleva su nombre. En la vieja estación de tren funciona el museo, y las excavaciones continúan. La colección que Price reunió está en el Museo de Ciencias de la Tierra, en Río. Dos titanosaurios de Peirópolis solo recibieron nombre más de veinte años después de su muerte, y uno de ellos recibió el nombre Trigonosaurus pricei, que hoy se discute.
+Le centre de recherche de Peirópolis, créé en 1991, porte son nom. L'ancienne gare abrite le musée, et les fouilles continuent. La collection réunie par Price se trouve au Musée des sciences de la Terre, à Rio. Deux titanosaures de Peirópolis n'ont été baptisés que plus de vingt ans après sa mort, et l'un d'eux reçut le nom de Trigonosaurus pricei, aujourd'hui discuté.
 @porque
 Porque voltou para casa com o que tinha aprendido longe e mostrou que a história natural do Brasil também se conta com dinossauros.
 Because he came home with what he had learned far away and showed that Brazil's natural history can also be told with dinosaurs.
@@ -214,8 +259,9 @@ Parce qu'il rentra chez lui avec ce qu'il avait appris au loin et montra que l'h
 @botoes
 /explorers/barnum-brown | Barnum Brown, o primeiro patrão | Barnum Brown, his first boss | Barnum Brown, su primer jefe | Barnum Brown, son premier patron
 /explorers/peter-wilhelm-lund | Peter Lund e as grutas de Minas | Peter Lund and the caves of Minas Gerais | Peter Lund y las grutas de Minas Gerais | Peter Lund et les grottes du Minas Gerais
+/explorers/jennifer-clack | Jennifer Clack e o vazio de Romer | Jennifer Clack and Romer's gap | Jennifer Clack y el vacío de Romer | Jennifer Clack et le vide de Romer
 @fontes
-Anais da Academia Brasileira de Ciências, artigo de Alexander Kellner sobre Price e os pterossauros; mesma revista, revisão dos dinossauros do Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre o Trigonosaurus (2005).
-Anais da Academia Brasileira de Ciências, article by Alexander Kellner on Price and pterosaurs; same journal, review of Brazil's dinosaurs; Sesc São Paulo, on Peirópolis (2006); Arquivos do Museu Nacional, on Trigonosaurus (2005).
-Anais da Academia Brasileira de Ciências, artículo de Alexander Kellner sobre Price y los pterosaurios; misma revista, revisión de los dinosaurios de Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre el Trigonosaurus (2005).
-Anais da Academia Brasileira de Ciências, article d'Alexander Kellner sur Price et les ptérosaures ; même revue, synthèse sur les dinosaures du Brésil ; Sesc São Paulo, sur Peirópolis (2006) ; Arquivos do Museu Nacional, sur le Trigonosaurus (2005).
+Anais da Academia Brasileira de Ciências, artigo de Alexander Kellner sobre Price e os pterossauros; mesma revista, revisão dos dinossauros do Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre o Trigonosaurus (2005); American Museum Novitates, descrição do Staurikosaurus (1970); PeerJ, sobre os titanossauros de Peirópolis (2022).
+Anais da Academia Brasileira de Ciências, article by Alexander Kellner on Price and pterosaurs; same journal, review of Brazil's dinosaurs; Sesc São Paulo, on Peirópolis (2006); Arquivos do Museu Nacional, on Trigonosaurus (2005); American Museum Novitates, description of Staurikosaurus (1970); PeerJ, on the titanosaurs of Peirópolis (2022).
+Anais da Academia Brasileira de Ciências, artículo de Alexander Kellner sobre Price y los pterosaurios; misma revista, revisión de los dinosaurios de Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre el Trigonosaurus (2005); American Museum Novitates, descripción del Staurikosaurus (1970); PeerJ, sobre los titanosaurios de Peirópolis (2022).
+Anais da Academia Brasileira de Ciências, article d'Alexander Kellner sur Price et les ptérosaures ; même revue, synthèse sur les dinosaures du Brésil ; Sesc São Paulo, sur Peirópolis (2006) ; Arquivos do Museu Nacional, sur le Trigonosaurus (2005) ; American Museum Novitates, description du Staurikosaurus (1970) ; PeerJ, sur les titanosaures de Peirópolis (2022).

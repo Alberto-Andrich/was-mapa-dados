@@ -56,3 +56,20 @@ Lidas em 28 e 29/12/2026. **Aberta** = página aberta com o leitor da pesquisa, 
 ## Deixado de fora de propósito
 - Kimeu, Ang Rita, Brown e Leakey: assuntos de saúde, bebida, dívidas e casamento, que não ajudam a contar o trabalho.
 - Pessoas vivas (Sullivan e Yeda): só carreira pública.
+
+# Segunda leitura (29/12/2026)
+Trecho = só o que a busca mostrou; aberta = lida pelo WebFetch, que devolve resumo.
+- **Kimeu:** Nature 1985 (trecho), Scientific American sobre Nariokotome (trecho), National Geographic, Leakey Foundation (aberta).
+- **Mary Leakey:** Academia Britânica (aberta), Linda Hall, Getty, PBS Nova (trechos).
+- **Morize:** os dois artigos da Gazeta de Física (abertos), Pesquisa Fapesp, Arquivo Público do DF, IBGE (trechos).
+- **Price:** Kellner e Sesc (abertos); Biodiversity Heritage Library, PeerJ 2022 (trechos). Jango Fischer: só Wikipédia.
+- **Walcott:** cronologia do Smithsonian e GSA Today (abertas), GSA 2002, Nature Notes 1934, ROM (trechos).
+- **Brown:** relatórios do museu de 1908 e 1910 (abertos); cartas de 1902, relatórios de 1905 e 1912, Folsom (trechos).
+- **Janssen:** Malherbe (aberto), Fapesp sobre Almeida Júnior, Nath sobre Pogson (trechos).
+- **Clack:** Nature e PBS Nova (abertas), Nature 1988, TWeed (trechos).
+- **Sullivan:** Space.com (aberta), NASA STS-31 e STS-41G, NPR, Smithsonian (trechos).
+- **Lambton:** Raman e Balakrishnan (aberto), Himalayan Journal, DNB, Friday Times (trechos).
+- **Ang Rita:** Adventure Journal (aberta), base do Himalaia, American Alpine Journal, Kathmandu Post (trechos).
+- **Yeda:** memorial e entrevista da Uneb (abertos), Revista Brasileira de História (trecho).
+
+**De conhecimento geral, sem fonte aberta nesta leitura:** Cameron em 2012 (Sullivan); Marie Tharp impedida de embarcar (Sullivan); cinco dedos nos desenhos de Jarvik (Clack); Caton-Thompson recomendando Mary Leakey (a Academia Britânica só confirma que ela gostou dos desenhos); como se media com o teodolito, com bandeiras e luzes (Lambton).

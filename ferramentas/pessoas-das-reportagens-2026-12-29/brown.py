@@ -20,37 +20,64 @@ P = {'nome': 'Barnum Brown',
              'ps': {'pt': ['Os pais lhe deram o nome de um dono de circo, P. T. Barnum. Ele juntava conchas fósseis dos terrenos em volta e montou em casa um museu. Na Universidade do Kansas, o professor Samuel '
                            'Williston o levou para o campo. Em 1896 entrou numa turma do museu americano de história natural e, no ano seguinte, foi contratado.',
                            'Em dezembro de 1898 veio o convite da Patagônia. Lá, uma onda virou o barquinho em que viajava pela costa. Ele chegou à praia agarrado a um barril. Mandou para Nova York 4,5 toneladas de '
-                           'ossos de mamíferos.'],
+                           'ossos de mamíferos.',
+                           'Os primeiros fósseis tinham aparecido em casa. Os empregados do pai raspavam a terra para tirar carvão, e o menino ia atrás, catando o que saía. Na Patagônia, conta-se, ele nem sabia nadar.'],
                     'en': ['His parents named him after a circus owner, P. T. Barnum. He gathered fossil shells from the land around and set up a museum at home. At the University of Kansas, Professor Samuel Williston '
                            'took him into the field. In 1896 he joined a crew of the American Museum of Natural History, and the next year he was hired.',
                            'In December 1898 came the call to Patagonia. There a wave capsized the small boat in which he was travelling along the coast. He reached the beach clinging to a barrel. He sent 4.5 tons of '
-                           'mammal bones to New York.'],
+                           'mammal bones to New York.',
+                           'The first fossils had turned up at home. His father’s hired hands were stripping the soil to dig coal, and the boy followed behind, picking up what came out. In Patagonia, it is said, he '
+                           'could not even swim.'],
                     'es': ['Sus padres le pusieron el nombre de un dueño de circo, P. T. Barnum. Juntaba conchas fósiles de los terrenos de alrededor y montó en casa un museo. En la Universidad de Kansas, el profesor '
                            'Samuel Williston lo llevó al campo. En 1896 entró en un equipo del museo estadounidense de historia natural y al año siguiente lo contrataron.',
                            'En diciembre de 1898 llegó la llamada de la Patagonia. Allí, una ola volcó el barquito en que viajaba por la costa. Llegó a la playa agarrado a un barril. Mandó a Nueva York 4,5 toneladas de '
-                           'huesos de mamíferos.'],
+                           'huesos de mamíferos.',
+                           'Los primeros fósiles habían aparecido en casa. Los empleados del padre raspaban la tierra para sacar carbón, y el niño iba detrás, recogiendo lo que salía. En la Patagonia, se cuenta, ni '
+                           'siquiera sabía nadar.'],
                     'fr': ['Ses parents lui donnèrent le nom d’un patron de cirque, P. T. Barnum. Il ramassait des coquillages fossiles dans les terrains alentour et monta chez lui un musée. À l’université du Kansas, '
                            'le professeur Samuel Williston l’emmena sur le terrain. En 1896, il rejoignit une équipe du Muséum américain d’histoire naturelle, qui l’engagea l’année suivante.',
                            'En décembre 1898 vint l’appel de la Patagonie. Là-bas, une vague renversa la petite embarcation dans laquelle il longeait la côte. Il gagna la plage accroché à un tonneau. Il envoya à New '
-                           'York 4,5 tonnes d’os de mammifères.']}},
+                           'York 4,5 tonnes d’os de mammifères.',
+                           'Les premiers fossiles étaient apparus chez lui. Les ouvriers de son père décapaient le sol pour en tirer du charbon, et l’enfant suivait en ramassant ce qui sortait. En Patagonie, dit-on, il '
+                           'ne savait même pas nager.']}},
             {'id': 'hellcreek',
              'h2': {'pt': 'Hell Creek, 1902', 'en': 'Hell Creek, 1902', 'es': 'Hell Creek, 1902', 'fr': 'Hell Creek, 1902'},
              'ps': {'pt': ['Montana, nos Estados Unidos, tem umas terras rasgadas e sem sombra que se chamam Hell Creek, o riacho do inferno. Brown foi até lá em 1902 e encontrou, num morro de arenito, partes de um '
                            'carnívoro enorme. Para tirar a rocha de cima, a equipe usava dinamite. Os blocos saíam em carroças puxadas por cavalos.',
+                           'Numa carta de 12 de agosto de 1902, escrita no acampamento, Brown contou ao chefe que tinha um fêmur, a bacia e vértebras de um carnívoro grande que ninguém descrevera, e que nunca vira nada '
+                           'parecido. A pedra azul em volta era dura demais. Foi preciso voltar em 1905 para acabar. O maior bloco, já desbastado, pesava quase duas toneladas, e seis cavalos o arrastaram para fora da '
+                           'pedreira.',
                            'Em 1905, o chefe dele, Henry Osborn, deu nome ao bicho: Tyrannosaurus rex, o rei dos lagartos tiranos. Em 1908, Brown achou outro, bem mais completo e com o crânio. É o que está de pé até '
-                           'hoje no museu de Nova York.'],
+                           'hoje no museu de Nova York.',
+                           'Em 1908, o sinal foram quatro vértebras da cauda numa encosta, vistas na volta para o acampamento. Peter Kaisen, o braço direito dele, cuidou da pedreira o verão inteiro. Usaram arado, pá de '
+                           'arrasto e dinamite. Em 11 de setembro estava tudo embalado. O crânio também estava lá, mas não havia pernas.'],
                     'en': ['In Montana, in the United States, there is a torn, shadeless land called Hell Creek. Brown went there in 1902 and in a hill of sandstone found parts of an enormous meat-eater. To remove the '
                            'rock above, the crew used dynamite. The blocks left in wagons drawn by horses.',
+                           'In a letter of 12 August 1902, written in camp, Brown told his boss that he had a femur, the pelvis and vertebrae of a large meat-eater no one had described, and that he had never seen '
+                           'anything like it. The blue stone around it was terribly hard. He had to go back in 1905 to finish. The largest block, already trimmed, weighed almost two tons, and six horses dragged it out '
+                           'of the quarry.',
                            'In 1905 his boss, Henry Osborn, gave the animal its name: Tyrannosaurus rex, king of the tyrant lizards. In 1908 Brown found another, far more complete and with its skull. It still stands in '
-                           'the New York museum.'],
+                           'the New York museum.',
+                           'In 1908 the sign was four tail vertebrae on a slope, seen on the way back to camp. Peter Kaisen, his right-hand man, ran the quarry all summer. They used a plough, a scraper and dynamite. By '
+                           '11 September everything was packed. The skull was there too, but there were no legs.'],
                     'es': ['En Montana, en los Estados Unidos, hay unas tierras rasgadas y sin sombra que se llaman Hell Creek, el arroyo del infierno. Brown fue hasta allí en 1902 y encontró, en un cerro de arenisca, '
                            'partes de un carnívoro enorme. Para quitar la roca de encima, el equipo usaba dinamita. Los bloques salían en carretas tiradas por caballos.',
+                           'En una carta del 12 de agosto de 1902, escrita en el campamento, Brown contó a su jefe que tenía un fémur, la cadera y vértebras de un carnívoro grande que nadie había descrito, y que nunca '
+                           'había visto nada parecido. La piedra azul de alrededor era durísima. Hubo que volver en 1905 para terminar. El bloque mayor, ya desbastado, pesaba casi dos toneladas, y seis caballos lo '
+                           'arrastraron fuera de la cantera.',
                            'En 1905, su jefe, Henry Osborn, dio nombre al animal: Tyrannosaurus rex, el rey de los lagartos tiranos. En 1908, Brown halló otro, mucho más completo y con el cráneo. Es el que sigue en pie '
-                           'en el museo de Nueva York.'],
+                           'en el museo de Nueva York.',
+                           'En 1908, la señal fueron cuatro vértebras de la cola en una ladera, vistas al volver al campamento. Peter Kaisen, su mano derecha, se ocupó de la cantera todo el verano. Usaron arado, pala '
+                           'de arrastre y dinamita. El 11 de septiembre estaba todo embalado. El cráneo también estaba, pero no había patas.'],
                     'fr': ['Dans le Montana, aux États-Unis, il existe des terres déchirées et sans ombre appelées Hell Creek, le ruisseau de l’enfer. Brown s’y rendit en 1902 et trouva, dans une colline de grès, des '
                            'parties d’un énorme carnivore. Pour enlever la roche au-dessus, l’équipe employait la dynamite. Les blocs partaient dans des chariots tirés par des chevaux.',
+                           'Dans une lettre du 12 août 1902, écrite au camp, Brown raconta à son chef qu’il tenait un fémur, le bassin et des vertèbres d’un grand carnivore que personne n’avait décrit, et qu’il n’avait '
+                           'jamais rien vu de pareil. La pierre bleue autour était terriblement dure. Il fallut revenir en 1905 pour finir. Le plus gros bloc, déjà dégrossi, pesait près de deux tonnes, et six chevaux '
+                           'le tirèrent hors de la carrière.',
                            'En 1905, son chef, Henry Osborn, donna son nom à l’animal\xa0: Tyrannosaurus rex, le roi des lézards tyrans. En 1908, Brown en trouva un autre, bien plus complet et avec son crâne. C’est '
-                           'celui qui se dresse encore au muséum de New York.']},
+                           'celui qui se dresse encore au muséum de New York.',
+                           'En 1908, l’indice fut quatre vertèbres de la queue sur une pente, aperçues au retour vers le camp. Peter Kaisen, son bras droit, s’occupa de la carrière tout l’été. Ils employèrent la '
+                           'charrue, la pelle traînée et la dynamite. Le 11 septembre, tout était emballé. Le crâne était là aussi, mais il n’y avait pas de pattes.']},
              'foto': 1,
              'stats': 1},
             {'id': 'canada',
@@ -58,23 +85,68 @@ P = {'nome': 'Barnum Brown',
              'ps': {'pt': ['A partir de 1910, Brown foi para Alberta, no Canadá. O rio Red Deer corta paredões cheios de ossos. Ele desceu a água com a equipe, parando para subir as encostas. Logo apareceu um rival, '
                            'Charles Sternberg, que trabalhava com os filhos para o Canadá. A disputa foi quase sempre amigável, e os dois encheram museus. Em 1912, Brown achou o Corythosaurus, um dinossauro com uma '
                            'crista em forma de capacete.',
+                           'O barco era uma balsa larga, feita por três carpinteiros no povoado de Red Deer. Partiram em 3 de agosto de 1910, com um barqueiro da região para passar os primeiros 100 quilômetros, cheios '
+                           'de pedras. Em agosto choveu 24 dias. Mesmo assim, a viagem rendeu 26 caixas de ossos.',
+                           'Em 1912 ele dividiu a turma e desceu mais 240 quilômetros com George Olsen, até uma região de rochas mais antigas. Foi ali que os melhores esqueletos apareceram. Naquele ano trabalhava com '
+                           'ele George Sternberg, filho do rival. No verão seguinte, George passou para o lado do pai.',
                            'Trabalhou também em Cuba, na Etiópia, na Índia e na Birmânia, muitas vezes com a segunda mulher, Lilian, que escreveu livros divertidos sobre a vida no acampamento. Num desses verões '
                            'americanos, contratou por um dólar ao dia um rapaz brasileiro, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].'],
                     'en': ['From 1910 Brown went to Alberta, in Canada. The Red Deer River cuts through cliffs full of bones. He went down the water with his crew, stopping to climb the slopes. Soon a rival appeared, '
                            'Charles Sternberg, who worked with his sons for Canada. The contest was mostly friendly, and the two filled museums. In 1912 Brown found Corythosaurus, a dinosaur with a crest shaped like a '
                            'helmet.',
+                           'The boat was a broad scow built by three carpenters in the village of Red Deer. They set off on 3 August 1910, with a local riverman for the first 100 kilometres, which were full of '
+                           'boulders. It rained on 24 days that August. Even so, the trip yielded 26 boxes of bones.',
+                           'In 1912 he split the crew and went another 240 kilometres downstream with George Olsen, to a region of older rocks. It was there that the best skeletons turned up. That year George '
+                           'Sternberg, the rival’s son, was working for him. The following summer George went over to his father’s side.',
                            'He also worked in Cuba, Ethiopia, India and Burma, often with his second wife, Lilian, who wrote amusing books about life in camp. During one American season he hired, at a dollar a day, a '
                            'young Brazilian, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].'],
                     'es': ['Desde 1910, Brown fue a Alberta, en Canadá. El río Red Deer corta paredones llenos de huesos. Bajó por el agua con el equipo, parando para subir las laderas. Pronto apareció un rival, '
                            'Charles Sternberg, que trabajaba con sus hijos para Canadá. La disputa fue casi siempre amistosa, y los dos llenaron museos. En 1912, Brown halló el Corythosaurus, un dinosaurio con una '
                            'cresta en forma de casco.',
+                           'El barco era una balsa ancha, hecha por tres carpinteros en el pueblo de Red Deer. Salieron el 3 de agosto de 1910, con un barquero de la zona para pasar los primeros 100 kilómetros, llenos '
+                           'de piedras. En agosto llovió 24 días. Aun así, el viaje dio 26 cajas de huesos.',
+                           'En 1912 dividió el equipo y bajó otros 240 kilómetros con George Olsen, hasta una región de rocas más antiguas. Fue allí donde aparecieron los mejores esqueletos. Aquel año trabajaba con él '
+                           'George Sternberg, hijo del rival. Al verano siguiente, George se pasó al lado del padre.',
                            'Trabajó también en Cuba, en Etiopía, en la India y en Birmania, muchas veces con su segunda mujer, Lilian, que escribió libros divertidos sobre la vida en el campamento. En una de esas '
                            'temporadas estadounidenses contrató, por un dólar al día, a un joven brasileño, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].'],
                     'fr': ['À partir de 1910, Brown alla en Alberta, au Canada. La rivière Red Deer entaille des falaises pleines d’os. Il la descendit avec son équipe, s’arrêtant pour gravir les pentes. Un rival '
                            'apparut bientôt, Charles Sternberg, qui travaillait avec ses fils pour le Canada. La concurrence resta le plus souvent amicale, et tous deux remplirent des musées. En 1912, Brown trouva le '
                            'Corythosaurus, un dinosaure à la crête en forme de casque.',
+                           'Le bateau était un large radeau construit par trois charpentiers au village de Red Deer. Ils partirent le 3 août 1910, avec un batelier de la région pour les 100 premiers kilomètres, pleins '
+                           'de rochers. Il plut 24 jours en août. Le voyage donna tout de même 26 caisses d’os.',
+                           'En 1912, il partagea l’équipe et descendit encore 240 kilomètres avec George Olsen, jusqu’à une région de roches plus anciennes. C’est là qu’apparurent les meilleurs squelettes. Cette '
+                           'année-là, George Sternberg, le fils du rival, travaillait avec lui. L’été suivant, George passa du côté de son père.',
                            'Il travailla aussi à Cuba, en Éthiopie, en Inde et en Birmanie, souvent avec sa seconde épouse, Lilian, qui écrivit des livres amusants sur la vie de camp. Lors d’une saison américaine, il '
-                           'embaucha, pour un dollar par jour, un jeune Brésilien, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].']}}],
+                           'embaucha, pour un dollar par jour, un jeune Brésilien, [[Llewellyn Ivor Price|/explorers/llewellyn-ivor-price]].']}},
+            {'id': 'enganos',
+             'h2': {'pt': 'Dois nomes para o mesmo bicho', 'en': 'Two names for the same animal', 'es': 'Dos nombres para el mismo animal', 'fr': 'Deux noms pour le même animal'},
+             'ps': {'pt': ['Brown já tinha achado um tiranossauro em 1900, em Wyoming, sem saber. Havia placas de osso misturadas, e Osborn o batizou de Dynamosaurus, no mesmo artigo de 1905. As placas eram de outro '
+                           'dinossauro. No ano seguinte, Osborn juntou os dois nomes, e ficou o rei.',
+                           'Em Folsom, o mérito começa com outros. George McJunkin, um vaqueiro negro, notou os ossos de bisão. Carl Schwachheim, ferreiro, achou em 1927 a ponta de pedra entre duas costelas. Brown foi '
+                           'dos primeiros a ver a prova no lugar e dirigiu a escavação de 1928. O caso mudou a conversa sobre [[quando chegaram os primeiros povos da '
+                           'América|/court-of-history/when-did-the-first-people-reach-the-americas]].',
+                           'Os três tiranossauros dele moram longe um do outro. O de 1900 foi vendido a Londres em 1960. O de 1902, que deu nome à espécie, está em Pittsburgh desde 1941. O de 1908 ficou em Nova York.'],
+                    'en': ['Brown had already found a T. rex in 1900, in Wyoming, without knowing it. Plates of bone were mixed in with it, and Osborn named it Dynamosaurus, in the same paper of 1905. The plates '
+                           'belonged to another dinosaur. The next year Osborn merged the two names, and the king stayed.',
+                           'At Folsom the credit begins with others. George McJunkin, a Black cowboy, noticed the bison bones. Carl Schwachheim, a blacksmith, found the stone point between two ribs in 1927. Brown was '
+                           'among the first to see the proof in place, and he directed the dig of 1928. The case changed the debate about [[when the first people reached the '
+                           'Americas|/court-of-history/when-did-the-first-people-reach-the-americas]].',
+                           'His three tyrannosaurs live far apart. The one from 1900 was sold to London in 1960. The one from 1902, which gave the species its name, has been in Pittsburgh since 1941. The one from 1908 '
+                           'stayed in New York.'],
+                    'es': ['Brown ya había hallado un tiranosaurio en 1900, en Wyoming, sin saberlo. Había placas de hueso mezcladas, y Osborn lo bautizó Dynamosaurus, en el mismo artículo de 1905. Las placas eran de '
+                           'otro dinosaurio. Al año siguiente, Osborn unió los dos nombres, y quedó el rey.',
+                           'En Folsom, el mérito empieza con otros. George McJunkin, un vaquero negro, se fijó en los huesos de bisonte. Carl Schwachheim, herrero, halló en 1927 la punta de piedra entre dos costillas. '
+                           'Brown fue de los primeros en ver la prueba en su sitio y dirigió la excavación de 1928. El caso cambió la conversación sobre [[cuándo llegaron los primeros pueblos a '
+                           'América|/court-of-history/when-did-the-first-people-reach-the-americas]].',
+                           'Sus tres tiranosaurios viven lejos unos de otros. El de 1900 se vendió a Londres en 1960. El de 1902, que dio nombre a la especie, está en Pittsburgh desde 1941. El de 1908 se quedó en Nueva '
+                           'York.'],
+                    'fr': ['Brown avait déjà trouvé un tyrannosaure en 1900, dans le Wyoming, sans le savoir. Des plaques osseuses s’y mêlaient, et Osborn le baptisa Dynamosaurus, dans le même article de 1905. Les '
+                           'plaques venaient d’un autre dinosaure. L’année suivante, Osborn réunit les deux noms, et le roi resta.',
+                           'À Folsom, le mérite revient d’abord à d’autres. George McJunkin, un cow-boy noir, remarqua les os de bison. Carl Schwachheim, forgeron, trouva en 1927 la pointe de pierre entre deux côtes. '
+                           'Brown fut parmi les premiers à voir la preuve en place et dirigea la fouille de 1928. L’affaire changea le débat sur [[l’arrivée des premiers peuples en '
+                           'Amérique|/court-of-history/when-did-the-first-people-reach-the-americas]].',
+                           'Ses trois tyrannosaures vivent loin les uns des autres. Celui de 1900 fut vendu à Londres en 1960. Celui de 1902, qui donna son nom à l’espèce, est à Pittsburgh depuis 1941. Celui de 1908 '
+                           'resta à New York.']}}],
  'certezas': {'confirmado': {'pt': ['Brown escavou em 1902, em Hell Creek, os ossos que serviram para dar nome ao Tyrannosaurus rex.', 'Achou em 1908 o esqueleto que está em exposição em Nova York.'],
                              'en': ['In 1902, at Hell Creek, Brown dug up the bones used to name Tyrannosaurus rex.', 'In 1908 he found the skeleton on show in New York.'],
                              'es': ['Brown excavó en 1902, en Hell Creek, los huesos que sirvieron para dar nombre al Tyrannosaurus rex.', 'Halló en 1908 el esqueleto que se expone en Nueva York.'],
@@ -117,18 +189,18 @@ P = {'nome': 'Barnum Brown',
           'fr': 'Son chef lui demanda s’il pouvait s’embarquer pour la Patagonie le jour même, à onze heures du matin. Barnum Brown répondit que c’était un peu court, mais que, s’il avait le temps de passer chez lui '
                 'prendre ses affaires, il serait à bord. Il resta absent près d’un an et demi. Il vivait ainsi. Deux ans après son retour, dans les terres sèches du Montana, il déterra les os de l’animal le plus '
                 'célèbre des musées.'},
- 'foto': {'alt': {'pt': 'Esqueleto de Tyrannosaurus rex montado num salão de museu',
-                  'en': 'Skeleton of Tyrannosaurus rex mounted in a museum hall',
-                  'es': 'Esqueleto de Tyrannosaurus rex montado en una sala de museo',
-                  'fr': 'Squelette de Tyrannosaurus rex monté dans une salle de musée'},
+ 'foto': {'alt': {'pt': 'Cabeça e pescoço do esqueleto de Tyrannosaurus rex, de boca aberta, num museu',
+                  'en': 'Head and neck of a Tyrannosaurus rex skeleton, jaws open, in a museum',
+                  'es': 'Cabeza y cuello del esqueleto de Tyrannosaurus rex, con la boca abierta, en un museo',
+                  'fr': 'Tête et cou du squelette de Tyrannosaurus rex, gueule ouverte, dans un musée'},
           'cap': {'pt': 'O Tyrannosaurus rex do museu de Nova York, achado por Brown em 1908. Foto de Ryan Schwark, 2024, CC0, via Wikimedia Commons.',
                   'en': 'The Tyrannosaurus rex of the New York museum, found by Brown in 1908. Photo by Ryan Schwark, 2024, CC0, via Wikimedia Commons.',
                   'es': 'El Tyrannosaurus rex del museo de Nueva York, hallado por Brown en 1908. Foto de Ryan Schwark, 2024, CC0, vía Wikimedia Commons.',
                   'fr': 'Le Tyrannosaurus rex du muséum de New York, trouvé par Brown en 1908. Photo de Ryan Schwark, 2024, CC0, via Wikimedia Commons.'}},
- 'foto2': {'alt': {'pt': 'Barnum Brown trabalhando no campo em Montana, em foto antiga',
-                   'en': 'Barnum Brown at work in the field in Montana, in an old photograph',
-                   'es': 'Barnum Brown trabajando en el campo en Montana, en una foto antigua',
-                   'fr': 'Barnum Brown au travail sur le terrain dans le Montana, sur une photo ancienne'},
+ 'foto2': {'alt': {'pt': 'Barnum Brown de casaco de pele comprido, em pé diante de paredões de rocha, em Montana',
+                   'en': 'Barnum Brown in a long fur coat, standing in front of rock walls, in Montana',
+                   'es': 'Barnum Brown con un abrigo largo de piel, de pie ante paredes de roca, en Montana',
+                   'fr': 'Barnum Brown en long manteau de fourrure, debout devant des parois rocheuses, dans le Montana'},
            'cap': {'pt': 'Barnum Brown em trabalho de campo em Montana, em 1914. Domínio público nos Estados Unidos, via Wikimedia Commons.',
                    'en': 'Barnum Brown doing fieldwork in Montana in 1914. Public domain in the United States, via Wikimedia Commons.',
                    'es': 'Barnum Brown en trabajo de campo en Montana, en 1914. Dominio público en los Estados Unidos, vía Wikimedia Commons.',
@@ -233,15 +305,17 @@ P = {'nome': 'Barnum Brown',
  'botoes': [[{'pt': 'Llewellyn Ivor Price, o ajudante brasileiro', 'en': 'Llewellyn Ivor Price, the Brazilian helper', 'es': 'Llewellyn Ivor Price, el ayudante brasileño', 'fr': 'Llewellyn Ivor Price, l’aide brésilien'},
              '/explorers/llewellyn-ivor-price'],
             [{'pt': 'O que acabou com os dinossauros?', 'en': 'What ended the dinosaurs?', 'es': '¿Qué acabó con los dinosaurios?', 'fr': 'Qu’est-ce qui mit fin aux dinosaures\xa0?'},
-             '/duel-of-ideas/alvarez-officer-dinosaurs']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Museu Americano de História Natural, arquivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown e sobre Hell Creek; Discover Magazine, artigo de '
-                  'Lowell Dingus e Mark Norell (2007); Linda Hall Library (2016).',
-            'en': 'Sources consulted on 28 December 2026: American Museum of Natural History, archives on Barnum Brown; Smithsonian Magazine, on Brown and on Hell Creek; Discover Magazine, article by Lowell Dingus and '
-                  'Mark Norell (2007); Linda Hall Library (2016).',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Museo Americano de Historia Natural, archivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown y sobre Hell Creek; Discover Magazine, artículo de '
-                  'Lowell Dingus y Mark Norell (2007); Linda Hall Library (2016).',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Muséum américain d’histoire naturelle, archives sur Barnum Brown\xa0; Smithsonian Magazine, sur Brown et sur Hell Creek\xa0; Discover Magazine, article de '
-                  'Lowell Dingus et Mark Norell (2007)\xa0; Linda Hall Library (2016).'},
+             '/duel-of-ideas/alvarez-officer-dinosaurs'],
+            [{'pt': 'Os ovos de dinossauro do Gobi', 'en': 'The dinosaur eggs of the Gobi', 'es': 'Los huevos de dinosaurio del Gobi', 'fr': 'Les œufs de dinosaure du Gobi'},
+             '/accidental-discoveries/dinosaur-eggs-gobi']],
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Museu Americano de História Natural, arquivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown e sobre Hell Creek; Discover Magazine, artigo de '
+                  'Lowell Dingus e Mark Norell (2007); Linda Hall Library (2016); relatórios de campo e cartas do museu, 1902, 1905, 1908 e 1910; Sapiens e Linda Hall Library, sobre Folsom.',
+            'en': 'Sources consulted on 28 and 29 December 2026: American Museum of Natural History, archives on Barnum Brown; Smithsonian Magazine, on Brown and on Hell Creek; Discover Magazine, article by Lowell '
+                  'Dingus and Mark Norell (2007); Linda Hall Library (2016); museum field reports and letters, 1902, 1905, 1908 and 1910; Sapiens and Linda Hall Library, on Folsom.',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Museo Americano de Historia Natural, archivos sobre Barnum Brown; Smithsonian Magazine, sobre Brown y sobre Hell Creek; Discover Magazine, '
+                  'artículo de Lowell Dingus y Mark Norell (2007); Linda Hall Library (2016); informes de campo y cartas del museo, 1902, 1905, 1908 y 1910; Sapiens y Linda Hall Library, sobre Folsom.',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Muséum américain d’histoire naturelle, archives sur Barnum Brown\xa0; Smithsonian Magazine, sur Brown et sur Hell Creek\xa0; Discover Magazine, '
+                  'article de Lowell Dingus et Mark Norell (2007)\xa0; Linda Hall Library (2016)\xa0; rapports de terrain et lettres du muséum, 1902, 1905, 1908 et 1910\xa0; Sapiens et Linda Hall Library, sur Folsom.'},
  'creditos': [{'txt': {'pt': 'O Tyrannosaurus rex do museu de Nova York, achado por Brown em 1908. Foto de Ryan Schwark, 2024, CC0, via Wikimedia Commons.',
                        'en': 'The Tyrannosaurus rex of the New York museum, found by Brown in 1908. Photo by Ryan Schwark, 2024, CC0, via Wikimedia Commons.',
                        'es': 'El Tyrannosaurus rex del museo de Nueva York, hallado por Brown en 1908. Foto de Ryan Schwark, 2024, CC0, vía Wikimedia Commons.',

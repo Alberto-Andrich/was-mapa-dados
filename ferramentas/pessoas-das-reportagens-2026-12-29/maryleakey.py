@@ -17,80 +17,138 @@ P = {'nome': 'Mary Leakey',
  'imgs': {'main': 'maryleakey-1', 'sec': 'maryleakey-2'},
  'secoes': [{'id': 'cavernas',
              'h2': {'pt': 'A menina das cavernas', 'en': 'The girl in the caves', 'es': 'La niña de las cuevas', 'fr': 'La fillette des grottes'},
-             'ps': {'pt': ['O pai era pintor de paisagens e levava a família a passar temporadas na França. Com ele, Mary viu as pinturas das cavernas da Dordonha. Em 1925, em Cabrerets, o padre Lemozi, arqueólogo nas '
-                           'horas vagas, a guiou por outras. Quando ela tinha 13 anos, o pai morreu. Vieram os colégios de freiras, em que não parou. No segundo, provocou uma explosão no laboratório de química.',
+             'ps': {'pt': ['O pai era pintor de paisagens e levava a família a passar temporadas na França. Com ele, Mary viu as pinturas das [[cavernas da Dordonha|/destinations/vezere-valley-lascaux]]. Em 1925, em '
+                           'Cabrerets, o padre Lemozi, arqueólogo nas horas vagas, a guiou por outras. Quando ela tinha 13 anos, o pai morreu. Vieram os colégios de freiras, em que não parou. No segundo, provocou uma '
+                           'explosão no laboratório de química.',
                            'Aos 17 anos já escavava em Hembury, no sul da Inglaterra. Assistia a aulas em Londres sem estar matriculada. Num jantar conheceu Louis Leakey, que precisava de alguém para desenhar '
-                           'ferramentas de pedra. Em 1935 foi com ele a Olduvai pela primeira vez.'],
-                    'en': ['Her father was a landscape painter who took the family to France for long stays. With him Mary saw the paintings in the caves of the Dordogne. In 1925, at Cabrerets, the priest Lemozi, an '
-                           'archaeologist in his spare time, guided her through others. When she was 13 her father died. Then came the convent schools, where she did not last. At the second she set off an explosion in '
-                           'the chemistry laboratory.',
+                           'ferramentas de pedra. Em 1935 foi com ele a Olduvai pela primeira vez.',
+                           'Em Hembury, quem a ensinou a cavar foi uma mulher, Dorothy Liddell, e Mary voltou lá por quatro temporadas. Aprendeu a ir devagar e a desenhar o que via antes de tirar.',
+                           'Foi o desenho que lhe abriu a porta. A arqueóloga [[Gertrude Caton-Thompson|/explorers/gertrude-caton-thompson]] gostou das ilustrações que ela fez para um livro sobre o Egito e passou a '
+                           'recomendá-la. Louis soube dela assim.'],
+                    'en': ['Her father was a landscape painter who took the family to France for long stays. With him Mary saw the paintings in the [[caves of the Dordogne|/destinations/vezere-valley-lascaux]]. In '
+                           '1925, at Cabrerets, the priest Lemozi, an archaeologist in his spare time, guided her through others. When she was 13 her father died. Then came the convent schools, where she did not last. '
+                           'At the second she set off an explosion in the chemistry laboratory.',
                            'At 17 she was already digging at Hembury, in the south of England. She went to lectures in London without being enrolled. At a dinner she met Louis Leakey, who needed someone to draw stone '
-                           'tools. In 1935 she went with him to Olduvai for the first time.'],
-                    'es': ['Su padre era pintor de paisajes y llevaba a la familia a pasar temporadas en Francia. Con él, Mary vio las pinturas de las cuevas de la Dordoña. En 1925, en Cabrerets, el padre Lemozi, '
-                           'arqueólogo en sus ratos libres, la guio por otras. Cuando ella tenía 13 años, su padre murió. Vinieron los colegios de monjas, en los que no duró. En el segundo provocó una explosión en el '
-                           'laboratorio de química.',
+                           'tools. In 1935 she went with him to Olduvai for the first time.',
+                           'At Hembury it was a woman, Dorothy Liddell, who taught her to dig, and Mary went back for four seasons. She learned to go slowly and to draw what she saw before lifting it.',
+                           'It was drawing that opened the door for her. The archaeologist [[Gertrude Caton-Thompson|/explorers/gertrude-caton-thompson]] liked the illustrations she made for a book on Egypt and began '
+                           'to recommend her. That is how Louis heard of her.'],
+                    'es': ['Su padre era pintor de paisajes y llevaba a la familia a pasar temporadas en Francia. Con él, Mary vio las pinturas de las [[cuevas de la Dordoña|/destinations/vezere-valley-lascaux]]. En '
+                           '1925, en Cabrerets, el padre Lemozi, arqueólogo en sus ratos libres, la guio por otras. Cuando ella tenía 13 años, su padre murió. Vinieron los colegios de monjas, en los que no duró. En el '
+                           'segundo provocó una explosión en el laboratorio de química.',
                            'A los 17 años ya excavaba en Hembury, en el sur de Inglaterra. Asistía a clases en Londres sin estar matriculada. En una cena conoció a Louis Leakey, que necesitaba a alguien que dibujara '
-                           'herramientas de piedra. En 1935 fue con él a Olduvai por primera vez.'],
-                    'fr': ['Son père était peintre de paysages et emmenait la famille faire de longs séjours en France. Avec lui, Mary vit les peintures des grottes de Dordogne. En 1925, à Cabrerets, l’abbé Lemozi, '
-                           'archéologue à ses heures, la guida dans d’autres. Elle avait 13 ans quand son père mourut. Vinrent les écoles de religieuses, où elle ne resta pas. Dans la seconde, elle provoqua une '
-                           'explosion au laboratoire de chimie.',
+                           'herramientas de piedra. En 1935 fue con él a Olduvai por primera vez.',
+                           'En Hembury le enseñó a excavar una mujer, Dorothy Liddell, y Mary volvió allí cuatro temporadas. Aprendió a ir despacio y a dibujar lo que veía antes de sacarlo.',
+                           'Fue el dibujo lo que le abrió la puerta. A la arqueóloga [[Gertrude Caton-Thompson|/explorers/gertrude-caton-thompson]] le gustaron las ilustraciones que hizo para un libro sobre Egipto y '
+                           'empezó a recomendarla. Así supo Louis de ella.'],
+                    'fr': ['Son père était peintre de paysages et emmenait la famille faire de longs séjours en France. Avec lui, Mary vit les peintures des [[grottes de Dordogne|/destinations/vezere-valley-lascaux]]. '
+                           'En 1925, à Cabrerets, l’abbé Lemozi, archéologue à ses heures, la guida dans d’autres. Elle avait 13 ans quand son père mourut. Vinrent les écoles de religieuses, où elle ne resta pas. Dans '
+                           'la seconde, elle provoqua une explosion au laboratoire de chimie.',
                            'À 17 ans, elle fouillait déjà à Hembury, dans le sud de l’Angleterre. Elle suivait des cours à Londres sans être inscrite. Lors d’un dîner, elle rencontra Louis Leakey, qui cherchait '
-                           'quelqu’un pour dessiner des outils de pierre. En 1935, elle alla avec lui à Olduvai pour la première fois.']}},
-            {'id': 'olduvai',
-             'h2': {'pt': 'Julho de 1959: dentes na encosta', 'en': 'July 1959: teeth on the slope', 'es': 'Julio de 1959: dientes en la ladera', 'fr': 'Juillet 1959\xa0: des dents sur la pente'},
+                           'quelqu’un pour dessiner des outils de pierre. En 1935, elle alla avec lui à Olduvai pour la première fois.',
+                           'À Hembury, c’est une femme, Dorothy Liddell, qui lui apprit à fouiller, et Mary y revint quatre saisons. Elle apprit à aller lentement et à dessiner ce qu’elle voyait avant de le prélever.',
+                           'C’est le dessin qui lui ouvrit la porte. L’archéologue [[Gertrude Caton-Thompson|/explorers/gertrude-caton-thompson]] aima les illustrations qu’elle fit pour un livre sur l’Égypte et se mit '
+                           'à la recommander. C’est ainsi que Louis entendit parler d’elle.']}},
+            {'id': 'pinturas',
+             'h2': {'pt': 'Um macaco em trinta pedaços', 'en': 'An ape in thirty pieces', 'es': 'Un simio en treinta trozos', 'fr': 'Un singe en trente morceaux'},
              'ps': {'pt': ['O trabalho rendeu devagar. Em 1942, o casal achou machados de pedra em Olorgesailie, no Quênia. Em 1948, na ilha Rusinga, no lago Vitória, Mary encontrou o primeiro crânio bem conservado de '
                            'Proconsul, um macaco de milhões de anos. Em 1951 passou três meses copiando pinturas em abrigos de rocha perto de Kondoa.',
-                           'Em julho de 1959, Louis estava doente, de cama. Mary saiu sozinha pela garganta de Olduvai e viu um pedaço de osso com dentes. Era o crânio de um hominídeo de cerca de 1,8 milhão de anos, '
-                           'que eles chamaram de Zinjanthropus e hoje se chama Paranthropus boisei. A notícia correu o mundo e trouxe, por fim, dinheiro para escavar.'],
+                           'O crânio de Rusinga apareceu em 2 de outubro de 1948, partido em uns trinta fragmentos, que Mary montou um a um. Faltava a parte de trás. Vinte anos depois, um colega achou os pedaços que '
+                           'faltavam no próprio museu de Nairóbi. Estavam guardados com uma etiqueta de tartaruga.',
+                           'Em Kondoa ela localizou 126 abrigos pintados e registrou umas 6 mil figuras. As cavernas da infância tinham deixado marca.'],
                     'en': ['The work paid off slowly. In 1942 the couple found stone axes at Olorgesailie, in Kenya. In 1948, on Rusinga Island in Lake Victoria, Mary found the first well-preserved skull of Proconsul, '
                            'an ape millions of years old. In 1951 she spent three months copying paintings in rock shelters near Kondoa.',
-                           'In July 1959 Louis was ill in bed. Mary went out alone into Olduvai Gorge and saw a piece of bone with teeth. It was the skull of a hominid some 1.8 million years old, which they called '
-                           'Zinjanthropus and is now Paranthropus boisei. The news went round the world and at last brought money to dig.'],
+                           'The Rusinga skull turned up on 2 October 1948, broken into some thirty fragments, which Mary pieced together one by one. The back was missing. Twenty years later a colleague found the '
+                           'missing pieces in the Nairobi museum itself. They had been stored with a label that said tortoise.',
+                           'At Kondoa she located 126 painted shelters and recorded some 6,000 figures. The caves of her childhood had left their mark.'],
                     'es': ['El trabajo rindió despacio. En 1942, la pareja halló hachas de piedra en Olorgesailie, en Kenia. En 1948, en la isla Rusinga, en el lago Victoria, Mary encontró el primer cráneo bien '
                            'conservado de Proconsul, un simio de millones de años. En 1951 pasó tres meses copiando pinturas en abrigos rocosos cerca de Kondoa.',
-                           'En julio de 1959, Louis estaba enfermo, en cama. Mary salió sola por la garganta de Olduvai y vio un trozo de hueso con dientes. Era el cráneo de un homínido de unos 1,8 millones de años, al '
-                           'que llamaron Zinjanthropus y hoy se llama Paranthropus boisei. La noticia dio la vuelta al mundo y trajo, por fin, dinero para excavar.'],
+                           'El cráneo de Rusinga apareció el 2 de octubre de 1948, roto en unos treinta fragmentos, que Mary montó uno a uno. Faltaba la parte de atrás. Veinte años después, un colega halló los trozos '
+                           'que faltaban en el propio museo de Nairobi. Estaban guardados con una etiqueta de tortuga.',
+                           'En Kondoa localizó 126 abrigos pintados y registró unas 6 mil figuras. Las cuevas de la infancia habían dejado huella.'],
                     'fr': ['Le travail paya lentement. En 1942, le couple trouva des haches de pierre à Olorgesailie, au Kenya. En 1948, sur l’île de Rusinga, dans le lac Victoria, Mary découvrit le premier crâne bien '
                            'conservé de Proconsul, un singe vieux de millions d’années. En 1951, elle passa trois mois à copier des peintures dans des abris rocheux près de Kondoa.',
-                           'En juillet 1959, Louis était malade, au lit. Mary partit seule dans la gorge d’Olduvai et vit un morceau d’os avec des dents. C’était le crâne d’un hominidé d’environ 1,8 million d’années, '
-                           'qu’ils appelèrent Zinjanthropus et qui se nomme aujourd’hui Paranthropus boisei. La nouvelle fit le tour du monde et apporta enfin de l’argent pour fouiller.']},
+                           'Le crâne de Rusinga apparut le 2 octobre 1948, brisé en une trentaine de fragments, que Mary assembla un par un. L’arrière manquait. Vingt ans plus tard, un collègue retrouva les pièces '
+                           'absentes au musée même de Nairobi. Elles étaient rangées sous une étiquette de tortue.',
+                           'À Kondoa, elle repéra 126 abris peints et releva quelque 6 000 figures. Les grottes de l’enfance avaient laissé leur marque.']}},
+            {'id': 'olduvai',
+             'h2': {'pt': 'Julho de 1959: dentes na encosta', 'en': 'July 1959: teeth on the slope', 'es': 'Julio de 1959: dientes en la ladera', 'fr': 'Juillet 1959\xa0: des dents sur la pente'},
+             'ps': {'pt': ['Em julho de 1959, Louis estava doente, de cama. Mary saiu sozinha pela garganta de Olduvai e viu um pedaço de osso com dentes. Era o crânio de um hominídeo de cerca de 1,8 milhão de anos, '
+                           'que eles chamaram de Zinjanthropus e hoje se chama Paranthropus boisei. A notícia correu o mundo e trouxe, por fim, dinheiro para escavar.',
+                           'Em 1960 Mary escavou por um ano seguido o chão em que o crânio estava. Cada osso recebia um número, até os cacos que ninguém sabia dizer de que bicho eram. Bem perto dali apareceram os '
+                           'restos do que se chamou Homo habilis. O livro dela sobre esses anos saiu em 1971.'],
+                    'en': ['In July 1959 Louis was ill in bed. Mary went out alone into Olduvai Gorge and saw a piece of bone with teeth. It was the skull of a hominid some 1.8 million years old, which they called '
+                           'Zinjanthropus and is now Paranthropus boisei. The news went round the world and at last brought money to dig.',
+                           'In 1960 Mary spent a whole year excavating the floor where the skull had lain. Every bone was given a number, even the scraps no one could assign to an animal. Very close by, the remains of '
+                           'what was named Homo habilis appeared. Her book on those years came out in 1971.'],
+                    'es': ['En julio de 1959, Louis estaba enfermo, en cama. Mary salió sola por la garganta de Olduvai y vio un trozo de hueso con dientes. Era el cráneo de un homínido de unos 1,8 millones de años, al '
+                           'que llamaron Zinjanthropus y hoy se llama Paranthropus boisei. La noticia dio la vuelta al mundo y trajo, por fin, dinero para excavar.',
+                           'En 1960, Mary excavó durante un año entero el suelo en que estaba el cráneo. Cada hueso recibía un número, hasta los trozos que nadie sabía de qué animal eran. Muy cerca aparecieron los '
+                           'restos de lo que se llamó Homo habilis. Su libro sobre esos años salió en 1971.'],
+                    'fr': ['En juillet 1959, Louis était malade, au lit. Mary partit seule dans la gorge d’Olduvai et vit un morceau d’os avec des dents. C’était le crâne d’un hominidé d’environ 1,8 million d’années, '
+                           'qu’ils appelèrent Zinjanthropus et qui se nomme aujourd’hui Paranthropus boisei. La nouvelle fit le tour du monde et apporta enfin de l’argent pour fouiller.',
+                           'En 1960, Mary fouilla une année entière le sol où reposait le crâne. Chaque os recevait un numéro, même les débris que nul ne savait attribuer à un animal. Tout près apparurent les restes de '
+                           'ce que l’on nomma Homo habilis. Son livre sur ces années parut en 1971.']},
              'stats': 1},
             {'id': 'equipe',
              'h2': {'pt': 'Quem cavava com ela', 'en': 'Those who dug with her', 'es': 'Quienes excavaban con ella', 'fr': 'Ceux qui fouillaient avec elle'},
              'ps': {'pt': ['Mary dirigia a escavação e era exigente. Queria tudo medido, desenhado e guardado, cada lasca no seu lugar. Trabalhava com uma equipe de quenianos do povo kamba, chefiada por muitos anos por '
                            'Heslon Mukiri. Um dos rapazes que ela treinou foi [[Kamoya Kimeu|/explorers/kamoya-kimeu]], que depois acharia o menino de Turkana.',
                            'De 1968 em diante, ela morou num acampamento fixo em Olduvai, perto da [[cratera de Ngorongoro|/destinations/ngorongoro-crater]]. O casamento já estava desfeito na prática. Louis morreu em '
-                           '1972, e ela seguiu.'],
+                           '1972, e ela seguiu.',
+                           'Só voltou a morar em Nairóbi nos anos 1980, por volta dos 70 anos.'],
                     'en': ['Mary ran the excavation and was demanding. She wanted everything measured, drawn and kept, every flake in its place. She worked with a team of Kenyans of the Kamba people, led for many years '
                            'by Heslon Mukiri. One of the young men she trained was [[Kamoya Kimeu|/explorers/kamoya-kimeu]], who would later find Turkana Boy.',
                            'From 1968 on she lived in a permanent camp at Olduvai, near [[Ngorongoro Crater|/destinations/ngorongoro-crater]]. The marriage was over in all but name. Louis died in 1972, and she carried '
-                           'on.'],
+                           'on.',
+                           'Only in the 1980s, at about 70, did she go back to live in Nairobi.'],
                     'es': ['Mary dirigía la excavación y era exigente. Quería todo medido, dibujado y guardado, cada lasca en su lugar. Trabajaba con un equipo de kenianos del pueblo kamba, encabezado durante muchos '
                            'años por Heslon Mukiri. Uno de los jóvenes a los que entrenó fue [[Kamoya Kimeu|/explorers/kamoya-kimeu]], que después hallaría al niño de Turkana.',
                            'Desde 1968 vivió en un campamento fijo en Olduvai, cerca del [[cráter del Ngorongoro|/destinations/ngorongoro-crater]]. El matrimonio ya estaba deshecho en la práctica. Louis murió en 1972, '
-                           'y ella siguió.'],
+                           'y ella siguió.',
+                           'Solo volvió a vivir en Nairobi en los años 1980, hacia los 70 años.'],
                     'fr': ['Mary dirigeait la fouille et se montrait exigeante. Elle voulait que tout soit mesuré, dessiné et conservé, chaque éclat à sa place. Elle travaillait avec une équipe de Kényans du peuple '
                            'kamba, menée pendant de longues années par Heslon Mukiri. L’un des jeunes gens qu’elle forma fut [[Kamoya Kimeu|/explorers/kamoya-kimeu]], qui trouverait plus tard le garçon de Turkana.',
                            'À partir de 1968, elle vécut dans un campement fixe à Olduvai, près du [[cratère du Ngorongoro|/destinations/ngorongoro-crater]]. Le mariage était rompu dans les faits. Louis mourut en 1972, '
-                           'et elle continua.']}},
+                           'et elle continua.',
+                           'Elle ne revint habiter à Nairobi que dans les années 1980, vers 70 ans.']}},
             {'id': 'laetoli',
              'h2': {'pt': 'Laetoli: alguém passou por aqui', 'en': 'Laetoli: someone walked here', 'es': 'Laetoli: alguien pasó por aquí', 'fr': 'Laetoli\xa0: quelqu’un est passé par ici'},
              'ps': {'pt': ['A partir de 1975, a equipe estudou Laetoli, ao sul de Olduvai, onde uma camada de cinza de vulcão tinha guardado rastros de bichos. Em 1978, Paul Abell viu ali uma pegada que parecia de '
                            'gente. A escavação mostrou uma fila de pés, lado a lado, com cerca de 3,6 milhões de anos.',
+                           'Os primeiros rastros tinham aparecido em 1976, numa brincadeira. Andrew Hill e um colega atiravam bolotas de esterco de elefante um no outro. Hill se jogou no chão para escapar e viu marcas '
+                           'na cinza endurecida. Um vulcão tinha soltado cinza fina, uma chuva leve a molhou, os bichos passaram, e mais cinza cobriu tudo. São dezenas de milhares de pegadas, até a trilha de um inseto.',
                            'Já se andava sobre dois pés muito antes das primeiras ferramentas de Olduvai. Mary via ali três pessoas, e Tim White, que trabalhou na escavação, via duas. Ela também não aceitou o nome '
-                           'Australopithecus afarensis, que Donald Johanson deu aos fósseis do lugar e que hoje quase todos usam.'],
+                           'Australopithecus afarensis, que Donald Johanson deu aos fósseis do lugar e que hoje quase todos usam.',
+                           'A trilha de gente tinha 27 metros. Em 1979, a equipe a cobriu de terra e pedras de lava para protegê-la. Nasceram acácias em cima, com mais de dois metros, e as raízes viraram ameaça. Em '
+                           '1995 e 1996, técnicos da Tanzânia e do Instituto Getty abriram a trilha, cuidaram dela e a cobriram de novo.'],
                     'en': ['From 1975 the team studied Laetoli, south of Olduvai, where a layer of volcanic ash had kept the tracks of animals. In 1978 Paul Abell saw a print there that looked human. The excavation '
                            'showed a line of feet, side by side, some 3.6 million years old.',
+                           'The first tracks had come to light in 1976, during a bit of fun. Andrew Hill and a colleague were throwing lumps of elephant dung at each other. Hill threw himself down to dodge and saw '
+                           'marks in the hardened ash. A volcano had let out fine ash, a light rain had wetted it, the animals had walked by, and more ash had covered it all. There are tens of thousands of prints, even '
+                           'the trail of an insect.',
                            'People already walked on two feet long before the first tools of Olduvai. Mary saw three individuals there, while Tim White, who worked on the dig, saw two. Nor did she accept the name '
-                           'Australopithecus afarensis, which Donald Johanson gave to the fossils of the place and almost everyone uses today.'],
+                           'Australopithecus afarensis, which Donald Johanson gave to the fossils of the place and almost everyone uses today.',
+                           'The human trail was 27 metres long. In 1979 the team covered it with soil and lava boulders to protect it. Acacias grew on top, more than two metres tall, and their roots became a threat. In '
+                           '1995 and 1996 specialists from Tanzania and the Getty Conservation Institute opened the trail, treated it and covered it again.'],
                     'es': ['Desde 1975, el equipo estudió Laetoli, al sur de Olduvai, donde una capa de ceniza de volcán había guardado rastros de animales. En 1978, Paul Abell vio allí una huella que parecía humana. '
                            'La excavación mostró una fila de pies, lado a lado, de unos 3,6 millones de años.',
+                           'Los primeros rastros habían aparecido en 1976, en medio de una broma. Andrew Hill y un colega se tiraban bolas de estiércol de elefante. Hill se echó al suelo para esquivar una y vio marcas '
+                           'en la ceniza endurecida. Un volcán había soltado ceniza fina, una lluvia ligera la mojó, pasaron los animales y más ceniza lo cubrió todo. Son decenas de miles de huellas, hasta el rastro de '
+                           'un insecto.',
                            'Ya se caminaba sobre dos pies mucho antes de las primeras herramientas de Olduvai. Mary veía allí a tres individuos, y Tim White, que trabajó en la excavación, veía dos. Tampoco aceptó el '
-                           'nombre Australopithecus afarensis, que Donald Johanson dio a los fósiles del lugar y que hoy casi todos usan.'],
+                           'nombre Australopithecus afarensis, que Donald Johanson dio a los fósiles del lugar y que hoy casi todos usan.',
+                           'El rastro humano medía 27 metros. En 1979, el equipo lo cubrió con tierra y piedras de lava para protegerlo. Encima crecieron acacias de más de dos metros, y las raíces se volvieron una '
+                           'amenaza. En 1995 y 1996, técnicos de Tanzania y del Instituto Getty abrieron el rastro, lo trataron y volvieron a cubrirlo.'],
                     'fr': ['À partir de 1975, l’équipe étudia Laetoli, au sud d’Olduvai, où une couche de cendre volcanique avait gardé des traces d’animaux. En 1978, Paul Abell y vit une empreinte qui semblait '
                            'humaine. La fouille montra une file de pieds, côte à côte, vieille d’environ 3,6 millions d’années.',
+                           'Les premières traces étaient apparues en 1976, au milieu d’un jeu. Andrew Hill et un collègue se lançaient des boules de bouse d’éléphant. Hill se jeta à terre pour esquiver et vit des '
+                           'marques dans la cendre durcie. Un volcan avait craché une cendre fine, une pluie légère l’avait mouillée, les bêtes étaient passées, et une autre cendre avait tout recouvert. On compte des '
+                           'dizaines de milliers d’empreintes, et même la piste d’un insecte.',
                            'On marchait déjà debout bien avant les premiers outils d’Olduvai. Mary voyait là trois individus, et Tim White, qui travailla à la fouille, en voyait deux. Elle n’accepta pas non plus le nom '
-                           'Australopithecus afarensis, que Donald Johanson donna aux fossiles du lieu et que presque tous emploient aujourd’hui.']},
+                           'Australopithecus afarensis, que Donald Johanson donna aux fossiles du lieu et que presque tous emploient aujourd’hui.',
+                           'La piste humaine mesurait 27 mètres. En 1979, l’équipe la couvrit de terre et de blocs de lave pour la protéger. Des acacias de plus de deux mètres poussèrent dessus, et leurs racines '
+                           'devinrent une menace. En 1995 et 1996, des spécialistes de Tanzanie et de l’Institut Getty rouvrirent la piste, la soignèrent et la recouvrirent.']},
              'foto': 1}],
  'certezas': {'confirmado': {'pt': ['Mary achou o crânio de Olduvai em julho de 1959, enquanto Louis estava doente.',
                                     'Encontrou em 1948 o crânio de Proconsul, na ilha Rusinga.',
@@ -104,11 +162,18 @@ P = {'nome': 'Mary Leakey',
                              'fr': ['Mary trouva le crâne d’Olduvai en juillet 1959, pendant que Louis était malade.',
                                     'Elle trouva en 1948 le crâne de Proconsul, sur l’île de Rusinga.',
                                     'Elle dirigea l’étude de Laetoli, avec des empreintes d’environ 3,6 millions d’années.']},
-              'nao': {'pt': ['O dia do achado de 1959. Algumas fontes dizem 17 de julho; a Academia Britânica diz 19.', 'Quantas pessoas deixaram as pegadas da trilha principal: duas ou três.'],
-                      'en': ['The day of the 1959 find. Some sources say 17 July; the British Academy says the 19th.', 'How many individuals left the prints of the main trail: two or three.'],
-                      'es': ['El día del hallazgo de 1959. Algunas fuentes dicen 17 de julio; la Academia Británica dice 19.', 'Cuántos individuos dejaron las huellas del rastro principal: dos o tres.'],
+              'nao': {'pt': ['O dia do achado de 1959. Algumas fontes dizem 17 de julho; a Academia Britânica diz 19.',
+                             'Quantas pessoas deixaram as pegadas da trilha principal: duas ou três.',
+                             'O dia da morte. A maioria das fontes dá 9 de dezembro de 1996; a Academia Britânica dá 11.'],
+                      'en': ['The day of the 1959 find. Some sources say 17 July; the British Academy says the 19th.',
+                             'How many individuals left the prints of the main trail: two or three.',
+                             'The day she died. Most sources give 9 December 1996; the British Academy gives the 11th.'],
+                      'es': ['El día del hallazgo de 1959. Algunas fuentes dicen 17 de julio; la Academia Británica dice 19.',
+                             'Cuántos individuos dejaron las huellas del rastro principal: dos o tres.',
+                             'El día de la muerte. La mayoría de las fuentes da el 9 de diciembre de 1996; la Academia Británica da el 11.'],
                       'fr': ['Le jour de la trouvaille de 1959. Certaines sources disent le 17 juillet\xa0; l’Académie britannique dit le 19.',
-                             'Combien d’individus laissèrent les empreintes de la piste principale\xa0: deux ou trois.']},
+                             'Combien d’individus laissèrent les empreintes de la piste principale\xa0: deux ou trois.',
+                             'Le jour de sa mort. La plupart des sources donnent le 9 décembre 1996\xa0; l’Académie britannique donne le 11.']},
               'espec': {'pt': ['Que as pegadas fossem de uma família. Não há como saber que laço havia entre eles.'],
                         'en': ['That the prints belonged to a family. There is no way to know how they were related.'],
                         'es': ['Que las huellas fueran de una familia. No hay forma de saber qué lazo había entre ellos.'],
@@ -144,22 +209,26 @@ P = {'nome': 'Mary Leakey',
           'fr': 'Mary Leakey fut renvoyée de deux écoles, n’entra pas à l’université et apprit en fouillant. Elle dessinait si bien que les archéologues faisaient appel à elle pour illustrer leurs pièces. Pendant près '
                 'de cinquante ans, elle travailla au Kenya et en Tanzanie, le plus souvent au soleil, avec un groupe de Kényans et quelques dalmatiens autour d’elle. Son mari, Louis, parlait aux journaux. Souvent, '
                 'c’était elle qui avait fait la trouvaille.'},
- 'foto': {'alt': {'pt': 'Mary Leakey e o marido, Louis, lado a lado, em foto em preto e branco de 1962',
-                  'en': 'Mary Leakey and her husband, Louis, side by side, in a black-and-white photo of 1962',
-                  'es': 'Mary Leakey y su marido, Louis, uno al lado del otro, en una foto en blanco y negro de 1962',
-                  'fr': 'Mary Leakey et son mari, Louis, côte à côte, sur une photo en noir et blanc de 1962'},
-          'cap': {'pt': 'Mary e Louis Leakey em 1962. Smithsonian Institution Archives, Science Service, sem restrições conhecidas, via Wikimedia Commons.',
-                  'en': 'Mary and Louis Leakey in 1962. Smithsonian Institution Archives, Science Service, no known restrictions, via Wikimedia Commons.',
-                  'es': 'Mary y Louis Leakey en 1962. Smithsonian Institution Archives, Science Service, sin restricciones conocidas, vía Wikimedia Commons.',
-                  'fr': 'Mary et Louis Leakey en 1962. Smithsonian Institution Archives, Science Service, sans restrictions connues, via Wikimedia Commons.'}},
- 'foto2': {'alt': {'pt': 'Molde das pegadas de Laetoli, com marcas de pés em fila',
-                   'en': 'Cast of the Laetoli footprints, with foot marks in a row',
-                   'es': 'Molde de las huellas de Laetoli, con marcas de pies en fila',
-                   'fr': 'Moulage des empreintes de Laetoli, avec des traces de pieds en file'},
-           'cap': {'pt': 'Molde das pegadas de Laetoli, no Museu de História Natural de Viena. CC BY-SA 4.0, via Wikimedia Commons.',
-                   'en': 'Cast of the Laetoli footprints, at the Natural History Museum in Vienna. CC BY-SA 4.0, via Wikimedia Commons.',
-                   'es': 'Molde de las huellas de Laetoli, en el Museo de Historia Natural de Viena. CC BY-SA 4.0, vía Wikimedia Commons.',
-                   'fr': 'Moulage des empreintes de Laetoli, au Muséum d’histoire naturelle de Vienne. CC BY-SA 4.0, via Wikimedia Commons.'}},
+ 'foto': {'alt': {'pt': 'Lago raso cercado de capim e, ao fundo, uma encosta verde com nuvens no alto, em Ngorongoro',
+                  'en': 'Shallow lake ringed with grass and, behind it, a green slope with clouds along the top, at Ngorongoro',
+                  'es': 'Lago poco profundo rodeado de hierba y, al fondo, una ladera verde con nubes en lo alto, en Ngorongoro',
+                  'fr': 'Lac peu profond bordé d’herbes et, au fond, une pente verte coiffée de nuages, au Ngorongoro'},
+          'cap': {'pt': 'A área de conservação de Ngorongoro, na Tanzânia, onde ficam Olduvai e Laetoli. Não achamos retrato de Mary Leakey com licença segura. Foto de Diego Delso, 2024, CC BY-SA 4.0, via Wikimedia '
+                        'Commons.',
+                  'en': 'The Ngorongoro Conservation Area, in Tanzania, which includes Olduvai and Laetoli. We found no portrait of Mary Leakey with a safe licence. Photo by Diego Delso, 2024, CC BY-SA 4.0, via '
+                        'Wikimedia Commons.',
+                  'es': 'El área de conservación de Ngorongoro, en Tanzania, donde están Olduvai y Laetoli. No encontramos un retrato de Mary Leakey con licencia segura. Foto de Diego Delso, 2024, CC BY-SA 4.0, vía '
+                        'Wikimedia Commons.',
+                  'fr': 'L’aire de conservation du Ngorongoro, en Tanzanie, où se trouvent Olduvai et Laetoli. Nous n’avons pas trouvé de portrait de Mary Leakey à la licence sûre. Photo de Diego Delso, 2024, CC BY-SA '
+                        '4.0, via Wikimedia Commons.'}},
+ 'foto2': {'alt': {'pt': 'Molde das pegadas de Laetoli, em exposição num museu',
+                   'en': 'Cast of the Laetoli footprints, on show in a museum',
+                   'es': 'Molde de las huellas de Laetoli, expuesto en un museo',
+                   'fr': 'Moulage des empreintes de Laetoli, exposé dans un musée'},
+           'cap': {'pt': 'Molde das pegadas de Laetoli, no museu de história natural do Smithsonian, em Washington. Foto de Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.',
+                   'en': 'Cast of the Laetoli footprints, at the Smithsonian natural history museum in Washington. Photo by Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.',
+                   'es': 'Molde de las huellas de Laetoli, en el museo de historia natural del Smithsonian, en Washington. Foto de Tim Evanson, 2012, CC BY-SA 2.0, vía Wikimedia Commons.',
+                   'fr': 'Moulage des empreintes de Laetoli, au muséum d’histoire naturelle du Smithsonian, à Washington. Photo de Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.'}},
  'fatos': [{'pt': 'Mary Douglas Leakey, nascida Nicol', 'en': 'Mary Douglas Leakey, born Nicol', 'es': 'Mary Douglas Leakey, nacida Nicol', 'fr': 'Mary Douglas Leakey, née Nicol'},
            {'pt': '6 de fevereiro de 1913, em Londres', 'en': '6 February 1913, in London', 'es': '6 de febrero de 1913, en Londres', 'fr': '6 février 1913, à Londres'},
            {'pt': '9 de dezembro de 1996, em Nairóbi', 'en': '9 December 1996, in Nairobi', 'es': '9 de diciembre de 1996, en Nairobi', 'fr': '9 décembre 1996, à Nairobi'},
@@ -269,21 +338,25 @@ P = {'nome': 'Mary Leakey',
             [{'pt': 'Veja o guia do Ngorongoro', 'en': 'See the guide to Ngorongoro', 'es': 'Mira la guía del Ngorongoro', 'fr': 'Voir le guide du Ngorongoro'}, '/destinations/ngorongoro-crater'],
             [{'pt': 'Jane Goodall, outra vida na Tanzânia', 'en': 'Jane Goodall, another life in Tanzania', 'es': 'Jane Goodall, otra vida en Tanzania', 'fr': 'Jane Goodall, une autre vie en Tanzanie'},
              '/explorers/jane-goodall']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Academia Britânica, memória de Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, verbetes de Mary Leakey; Smithsonian '
-                  'Magazine, descobertas na Tanzânia.',
-            'en': 'Sources consulted on 28 December 2026: British Academy, memoir of Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, entries on Mary Leakey; Smithsonian Magazine, '
-                  'discoveries in Tanzania.',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Academia Británica, memoria de Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, entradas de Mary Leakey; '
-                  'Smithsonian Magazine, descubrimientos en Tanzania.',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Académie britannique, mémoire sur Mary Leakey\xa0; Scientific American, Mary Leakey\xa0: Unearthing History\xa0; Encyclopedia.com, notices sur Mary '
-                  'Leakey\xa0; Smithsonian Magazine, découvertes en Tanzanie.'},
- 'creditos': [{'txt': {'pt': 'Mary e Louis Leakey em 1962. Smithsonian Institution Archives, Science Service, sem restrições conhecidas, via Wikimedia Commons.',
-                       'en': 'Mary and Louis Leakey in 1962. Smithsonian Institution Archives, Science Service, no known restrictions, via Wikimedia Commons.',
-                       'es': 'Mary y Louis Leakey en 1962. Smithsonian Institution Archives, Science Service, sin restricciones conocidas, vía Wikimedia Commons.',
-                       'fr': 'Mary et Louis Leakey en 1962. Smithsonian Institution Archives, Science Service, sans restrictions connues, via Wikimedia Commons.'},
-               'arquivo': '(left to right) Mary Douglas Nicol Leakey (1913-1996) and her husband Louis Seymour Bazett Leakey (1903-1972).jpg'},
-              {'txt': {'pt': 'Molde das pegadas de Laetoli, no Museu de História Natural de Viena. CC BY-SA 4.0, via Wikimedia Commons.',
-                       'en': 'Cast of the Laetoli footprints, at the Natural History Museum in Vienna. CC BY-SA 4.0, via Wikimedia Commons.',
-                       'es': 'Molde de las huellas de Laetoli, en el Museo de Historia Natural de Viena. CC BY-SA 4.0, vía Wikimedia Commons.',
-                       'fr': 'Moulage des empreintes de Laetoli, au Muséum d’histoire naturelle de Vienne. CC BY-SA 4.0, via Wikimedia Commons.'},
-               'arquivo': 'NHM - Laetoli Fußspuren.jpg'}]}
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Academia Britânica, memória de Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, verbetes de Mary Leakey; '
+                  'Smithsonian Magazine, descobertas na Tanzânia; Linda Hall Library, sobre o crânio de Rusinga; Instituto Getty de Conservação, projeto de Laetoli; PBS Nova.',
+            'en': 'Sources consulted on 28 and 29 December 2026: British Academy, memoir of Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, entries on Mary Leakey; Smithsonian '
+                  'Magazine, discoveries in Tanzania; Linda Hall Library, on the Rusinga skull; Getty Conservation Institute, Laetoli project; PBS Nova.',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Academia Británica, memoria de Mary Leakey; Scientific American, Mary Leakey: Unearthing History; Encyclopedia.com, entradas de Mary Leakey; '
+                  'Smithsonian Magazine, descubrimientos en Tanzania; Linda Hall Library, sobre el cráneo de Rusinga; Instituto Getty de Conservación, proyecto de Laetoli; PBS Nova.',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Académie britannique, mémoire sur Mary Leakey\xa0; Scientific American, Mary Leakey\xa0: Unearthing History\xa0; Encyclopedia.com, notices sur Mary '
+                  'Leakey\xa0; Smithsonian Magazine, découvertes en Tanzanie\xa0; Linda Hall Library, sur le crâne de Rusinga\xa0; Institut Getty de conservation, projet de Laetoli\xa0; PBS Nova.'},
+ 'creditos': [{'txt': {'pt': 'A área de conservação de Ngorongoro, na Tanzânia, onde ficam Olduvai e Laetoli. Não achamos retrato de Mary Leakey com licença segura. Foto de Diego Delso, 2024, CC BY-SA 4.0, via '
+                             'Wikimedia Commons.',
+                       'en': 'The Ngorongoro Conservation Area, in Tanzania, which includes Olduvai and Laetoli. We found no portrait of Mary Leakey with a safe licence. Photo by Diego Delso, 2024, CC BY-SA 4.0, via '
+                             'Wikimedia Commons.',
+                       'es': 'El área de conservación de Ngorongoro, en Tanzania, donde están Olduvai y Laetoli. No encontramos un retrato de Mary Leakey con licencia segura. Foto de Diego Delso, 2024, CC BY-SA 4.0, '
+                             'vía Wikimedia Commons.',
+                       'fr': 'L’aire de conservation du Ngorongoro, en Tanzanie, où se trouvent Olduvai et Laetoli. Nous n’avons pas trouvé de portrait de Mary Leakey à la licence sûre. Photo de Diego Delso, 2024, CC '
+                             'BY-SA 4.0, via Wikimedia Commons.'},
+               'arquivo': 'Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 56.jpg'},
+              {'txt': {'pt': 'Molde das pegadas de Laetoli, no museu de história natural do Smithsonian, em Washington. Foto de Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.',
+                       'en': 'Cast of the Laetoli footprints, at the Smithsonian natural history museum in Washington. Photo by Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.',
+                       'es': 'Molde de las huellas de Laetoli, en el museo de historia natural del Smithsonian, en Washington. Foto de Tim Evanson, 2012, CC BY-SA 2.0, vía Wikimedia Commons.',
+                       'fr': 'Moulage des empreintes de Laetoli, au muséum d’histoire naturelle du Smithsonian, à Washington. Photo de Tim Evanson, 2012, CC BY-SA 2.0, via Wikimedia Commons.'},
+               'arquivo': 'Earliest known human footprints - one set - australopithecus afarensis - Smithsonian Museum of Natural History - 2012-05-17.jpg'}]}

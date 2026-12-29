@@ -1,0 +1,3 @@
+- 29/12 · Destinos · Onças de Porto Jofre · /destinations/porto-jofre-jaguars · alimenta: mapa, quando ir, busca, categorias, alerta
+- 29/12 · Destinos · Chimpanzés de Gombe · /destinations/gombe-chimpanzees · alimenta: mapa, quando ir, busca, categorias, alerta
+- 29/12 · Destinos · Lêmures de Andasibe · /destinations/andasibe-indri-lemurs · alimenta: mapa, quando ir, busca, categorias, alerta

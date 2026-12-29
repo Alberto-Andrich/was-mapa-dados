@@ -1,0 +1,31 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Onças de Porto Jofre — o Pantanal visto do barco",
+     "slug": "porto-jofre-jaguars"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Chimpanzés de Gombe — a floresta de Jane Goodall",
+     "slug": "gombe-chimpanzees"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Lêmures de Andasibe — o canto do indri",
+     "slug": "andasibe-indri-lemurs"
+    }
+   }
+  ]
+ }
+}

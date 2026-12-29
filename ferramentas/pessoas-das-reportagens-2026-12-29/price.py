@@ -20,34 +20,80 @@ P = {'nome': 'Llewellyn Ivor Price',
              'ps': {'pt': ['Price cresceu em Uruguaiana e em Porto Alegre e foi estudar nos Estados Unidos. Leu no jornal que o caçador de dinossauros [[Barnum Brown|/explorers/barnum-brown]] ia escavar no Novo México. '
                            'Foi até lá e se ofereceu. Ganhou o serviço, um dólar por dia, e um conselho: estudar geologia.',
                            'Na Universidade de Oklahoma, conheceu Alfred Romer, um dos grandes nomes da área. A conversa foi às dez da manhã. Ao meio-dia, Price já estava no trem com ele, a caminho de Chicago. Mais '
-                           'tarde seguiu com Romer para Harvard.'],
+                           'tarde seguiu com Romer para Harvard.',
+                           'Tinha estudado história antes. Ao fim de trinta dias de escavação, foi Brown quem o recomendou à universidade. Romer precisava de três ajudantes e, com o tempo, tratou Price mais como colega '
+                           'do que como aluno.',
+                           'O nome de Romer reaparece em outra história de campo. O vazio de fósseis que ele notou no começo da vida em terra foi o que [[Jennifer Clack|/explorers/jennifer-clack]] passou os últimos '
+                           'anos tentando preencher.'],
                     'en': ['Price grew up in Uruguaiana and Porto Alegre and went to study in the United States. He read in the paper that the dinosaur hunter [[Barnum Brown|/explorers/barnum-brown]] was going to dig '
                            'in New Mexico. He went there and offered his help. He got the job, at a dollar a day, and a piece of advice: study geology.',
                            'At the University of Oklahoma he met Alfred Romer, one of the great names in the field. They spoke at ten in the morning. By noon Price was on the train with him, bound for Chicago. Later he '
-                           'followed Romer to Harvard.'],
+                           'followed Romer to Harvard.',
+                           'He had studied history before. After thirty days of digging it was Brown who recommended him to the university. Romer needed three assistants and, in time, treated Price more as a colleague '
+                           'than as a student.',
+                           'Romer’s name comes back in another field story. The gap in the fossils that he noticed at the start of life on land was the one [[Jennifer Clack|/explorers/jennifer-clack]] spent her last '
+                           'years trying to fill.'],
                     'es': ['Price creció en Uruguaiana y en Porto Alegre y fue a estudiar a los Estados Unidos. Leyó en el periódico que el cazador de dinosaurios [[Barnum Brown|/explorers/barnum-brown]] iba a excavar '
                            'en Nuevo México. Fue hasta allí y se ofreció. Obtuvo el trabajo, a un dólar al día, y un consejo: estudiar geología.',
                            'En la Universidad de Oklahoma conoció a Alfred Romer, uno de los grandes nombres del área. La conversación fue a las diez de la mañana. Al mediodía, Price ya estaba en el tren con él, camino '
-                           'de Chicago. Más tarde siguió con Romer a Harvard.'],
+                           'de Chicago. Más tarde siguió con Romer a Harvard.',
+                           'Antes había estudiado historia. Al cabo de treinta días de excavación, fue Brown quien lo recomendó a la universidad. Romer necesitaba tres ayudantes y, con el tiempo, trató a Price más como '
+                           'colega que como alumno.',
+                           'El nombre de Romer reaparece en otra historia de campo. El vacío de fósiles que notó al comienzo de la vida en tierra fue el que [[Jennifer Clack|/explorers/jennifer-clack]] pasó sus últimos '
+                           'años intentando llenar.'],
                     'fr': ['Price grandit à Uruguaiana et à Porto Alegre, puis partit étudier aux États-Unis. Il lut dans le journal que le chasseur de dinosaures [[Barnum Brown|/explorers/barnum-brown]] allait '
                            'fouiller au Nouveau-Mexique. Il s’y rendit et offrit ses bras. Il obtint la place, à un dollar par jour, et un conseil\xa0: étudier la géologie.',
                            'À l’université d’Oklahoma, il rencontra Alfred Romer, l’un des grands noms du domaine. L’entretien eut lieu à dix heures du matin. À midi, Price était déjà dans le train avec lui, en route '
-                           'pour Chicago. Il suivit plus tard Romer à Harvard.']}},
+                           'pour Chicago. Il suivit plus tard Romer à Harvard.',
+                           'Il avait d’abord étudié l’histoire. Au bout de trente jours de fouille, c’est Brown qui le recommanda à l’université. Romer avait besoin de trois assistants et, avec le temps, traita Price '
+                           'davantage en collègue qu’en élève.',
+                           'Le nom de Romer revient dans une autre histoire de terrain. Le vide de fossiles qu’il remarqua au début de la vie terrestre est celui que [[Jennifer Clack|/explorers/jennifer-clack]] tenta '
+                           'de combler pendant ses dernières années.']}},
             {'id': 'alemoa',
              'h2': {'pt': 'De volta a Santa Maria', 'en': 'Back to Santa Maria', 'es': 'De vuelta a Santa Maria', 'fr': 'Retour à Santa Maria'},
              'ps': {'pt': ['Harvard mandou uma expedição à América do Sul, com Price e Theodore White. Em Santa Maria, no barranco da Alemoa, eles recolheram os ossos de um bicho pequeno, de duas pernas, com cerca de '
                            '230 milhões de anos. Foram para os Estados Unidos e ficaram guardados.',
-                           'Só em 1970 Edwin Colbert os descreveu: Staurikosaurus pricei, "de Price". Foi o primeiro dinossauro do Brasil a receber um nome aceito sem discussão.'],
+                           'O barranco já tinha fama. No começo do século, Jango Fischer, morador da cidade, recolheu ossos ali que foram parar em Londres, e um réptil ganhou o nome dele.',
+                           'Só em 1970 Edwin Colbert os descreveu: Staurikosaurus pricei, "de Price". Foi o primeiro dinossauro do Brasil a receber um nome aceito sem discussão.',
+                           'Do Staurikosaurus sobraram a mandíbula, quase toda a coluna, a bacia e as pernas. Para os cientistas é um dinossauro, embora o lugar dele na família ainda seja discutido. Quando a descrição '
+                           'saiu, em março de 1970, o esqueleto já esperava havia mais de trinta anos.'],
                     'en': ['Harvard sent an expedition to South America, with Price and Theodore White. In Santa Maria, at the gully called Alemoa, they collected the bones of a small two-legged animal, about 230 '
                            'million years old. The bones went to the United States and were stored.',
-                           'Only in 1970 did Edwin Colbert describe them: Staurikosaurus pricei, "of Price". It was the first dinosaur from Brazil to receive a name accepted without dispute.'],
+                           'The gully already had a name for itself. Early in the century Jango Fischer, who lived in the town, had collected bones there that ended up in London, and a reptile was named after him.',
+                           'Only in 1970 did Edwin Colbert describe them: Staurikosaurus pricei, "of Price". It was the first dinosaur from Brazil to receive a name accepted without dispute.',
+                           'Of Staurikosaurus there remained the jaw, almost the whole backbone, the pelvis and the legs. Scientists take it for a dinosaur, though its place in the family is still argued over. When the '
+                           'description came out, in March 1970, the skeleton had been waiting for more than thirty years.'],
                     'es': ['Harvard envió una expedición a América del Sur, con Price y Theodore White. En Santa Maria, en el barranco de la Alemoa, recogieron los huesos de un animal pequeño, de dos patas, de unos 230 '
                            'millones de años. Fueron a los Estados Unidos y quedaron guardados.',
-                           'Solo en 1970 los describió Edwin Colbert: Staurikosaurus pricei, "de Price". Fue el primer dinosaurio de Brasil en recibir un nombre aceptado sin discusión.'],
+                           'El barranco ya tenía fama. A comienzos del siglo, Jango Fischer, vecino de la ciudad, recogió allí huesos que fueron a parar a Londres, y un reptil recibió su nombre.',
+                           'Solo en 1970 los describió Edwin Colbert: Staurikosaurus pricei, "de Price". Fue el primer dinosaurio de Brasil en recibir un nombre aceptado sin discusión.',
+                           'Del Staurikosaurus quedaron la mandíbula, casi toda la columna, la cadera y las patas. Para los científicos es un dinosaurio, aunque su lugar en la familia todavía se discute. Cuando salió '
+                           'la descripción, en marzo de 1970, el esqueleto llevaba más de treinta años esperando.'],
                     'fr': ['Harvard envoya une expédition en Amérique du Sud, avec Price et Theodore White. À Santa Maria, dans le ravin de l’Alemoa, ils recueillirent les os d’un petit animal à deux pattes, vieux '
                            'd’environ 230 millions d’années. Les os partirent aux États-Unis et y furent rangés.',
-                           'Ce n’est qu’en 1970 qu’Edwin Colbert les décrivit\xa0: Staurikosaurus pricei, «\xa0de Price\xa0». Ce fut le premier dinosaure du Brésil à recevoir un nom admis sans discussion.']},
+                           'Le ravin était déjà connu. Au début du siècle, Jango Fischer, un habitant de la ville, y avait recueilli des os qui finirent à Londres, et un reptile reçut son nom.',
+                           'Ce n’est qu’en 1970 qu’Edwin Colbert les décrivit\xa0: Staurikosaurus pricei, «\xa0de Price\xa0». Ce fut le premier dinosaure du Brésil à recevoir un nom admis sans discussion.',
+                           'Du Staurikosaurus restaient la mâchoire, presque toute la colonne, le bassin et les pattes. Les scientifiques y voient un dinosaure, même si sa place dans la famille se discute encore. Quand '
+                           'la description parut, en mars 1970, le squelette attendait depuis plus de trente ans.']},
              'foto': 1},
+            {'id': 'oficina',
+             'h2': {'pt': 'Uma oficina de fósseis no Rio', 'en': 'A fossil workshop in Rio', 'es': 'Un taller de fósiles en Río', 'fr': 'Un atelier de fossiles à Rio'},
+             'ps': {'pt': ['Quem o chamou de volta foi Mathias de Oliveira Roxo, que chefiava a paleontologia do governo. Price encontrou pouco. Montou laboratório para limpar os ossos, juntou livros e artigos, '
+                           'aumentou a coleção e ensinou os técnicos.',
+                           'Dali saíram também répteis voadores. Em 1953 ele descreveu um pterossauro da Paraíba. Foi a primeira espécie do grupo descrita na América do Sul. Em 1971 veio outra, do Araripe, hoje exposta '
+                           'na sala do museu que tem o nome dele.'],
+                    'en': ['The man who called him back was Mathias de Oliveira Roxo, head of palaeontology in the government service. Price found little there. He set up a laboratory for cleaning the bones, gathered '
+                           'books and papers, enlarged the collection and taught the technicians.',
+                           'Flying reptiles came out of there too. In 1953 he described a pterosaur from Paraíba. It was the first species of the group described in South America. In 1971 came another, from Araripe, '
+                           'now on show in the museum hall that bears his name.'],
+                    'es': ['Quien lo llamó de vuelta fue Mathias de Oliveira Roxo, que dirigía la paleontología del gobierno. Price encontró poco. Montó un laboratorio para limpiar los huesos, reunió libros y '
+                           'artículos, aumentó la colección y enseñó a los técnicos.',
+                           'De allí salieron también reptiles voladores. En 1953 describió un pterosaurio de Paraíba. Fue la primera especie del grupo descrita en América del Sur. En 1971 llegó otra, de Araripe, hoy '
+                           'expuesta en la sala del museo que lleva su nombre.'],
+                    'fr': ['Celui qui le rappela fut Mathias de Oliveira Roxo, chef de la paléontologie du gouvernement. Price trouva peu de chose. Il monta un laboratoire pour nettoyer les os, réunit livres et '
+                           'articles, agrandit la collection et forma les techniciens.',
+                           'Des reptiles volants en sortirent aussi. En 1953, il décrivit un ptérosaure de Paraíba. Ce fut la première espèce du groupe décrite en Amérique du Sud. En 1971 vint une autre, de l’Araripe, '
+                           'aujourd’hui exposée dans la salle du musée qui porte son nom.']}},
             {'id': 'peiropolis',
              'h2': {'pt': 'Peirópolis: ovo de dinossauro no jogo de bocha',
                     'en': 'Peirópolis: a dinosaur egg in a game of bowls',
@@ -56,23 +102,54 @@ P = {'nome': 'Llewellyn Ivor Price',
              'ps': {'pt': ['No começo dos anos 1940, Price aceitou o convite do governo e voltou para trabalhar no Rio, no serviço que cuidava da geologia do país. Em 1945, operários da ferrovia Mogiana cortavam um '
                            'morro em Mangabeira, perto de Uberaba, e deram com ossos. Acharam também uma bola de pedra, que usaram para jogar bocha. Era um ovo. Price o estudou e publicou em 1951: era de um dinossauro '
                            'de pescoço comprido.',
+                           'O ovo da bocha, o primeiro achado no Brasil, tinha perdido a casca nas partidas. Sobrou o recheio de pedra, e bastou. Outros três apareceram na região em 1967, quando se furava um poço.',
+                           'Peirópolis fica a uns 50 quilômetros de Mangabeira. Quem lhe falou dos fósseis de lá foi Jesuíno Felicíssimo Junior, do serviço geológico de São Paulo. O povoado tem o nome de Frederico '
+                           'Peiró, que começou a tirar calcário em 1911. Numa pedreira que Price chamava de Ponto 1, a turma dele voltou entre 1949 e 1961.',
                            'Ele voltou muitas vezes. De 1947 em diante, escavou em Peirópolis, um povoado de caieiras, fornos onde se queimava calcário para fazer cal. De lá saíram centenas de ossos de titanossauros. '
-                           'Price deixou a região em 1974. Preparava um grande livro sobre aquele material e morreu sem terminar.'],
+                           'Price deixou a região em 1974. Preparava um grande livro sobre aquele material e morreu sem terminar.',
+                           'Ele desenhava a posição de cada osso. Esses mapas valem até hoje. Em 2005 serviram para batizar dois titanossauros. Em 2022, outra equipe releu tudo e propôs juntar os dois num só, e dar '
+                           'nome novo a uma das caudas.',
+                           'A ferrovia fechou nos anos 1960, e a cal deixou de dar trabalho. O povoado, com menos de 300 moradores, vive hoje em boa parte dos dinossauros. O museu guarda uns 2.500 fósseis e, em 2006, '
+                           'recebia mais de 100 mil visitantes por ano. O centro tem equipe própria para escavar e preparar os ossos.'],
                     'en': ['In the early 1940s Price accepted an invitation from the government and returned to work in Rio, in the service that dealt with the country’s geology. In 1945 workers on the Mogiana railway '
                            'were cutting through a hill at Mangabeira, near Uberaba, when they came upon bones. They also found a stone ball, which they used to play bowls. It was an egg. Price studied it and published '
                            'in 1951: it came from a long-necked dinosaur.',
+                           'The egg from the game of bowls, the first found in Brazil, had lost its shell in play. The stone filling was left, and it was enough. Three more turned up in the area in 1967, when a well '
+                           'was being drilled.',
+                           'Peirópolis is some 50 kilometres from Mangabeira. The man who told him about its fossils was Jesuíno Felicíssimo Junior, of the geological service of São Paulo. The hamlet is named after '
+                           'Frederico Peiró, who began quarrying limestone in 1911. To one quarry, which Price called Point 1, his crew kept returning between 1949 and 1961.',
                            'He went back many times. From 1947 he dug at Peirópolis, a hamlet of lime kilns, where limestone was burned. Hundreds of titanosaur bones came out of there. Price left the region in 1974. He '
-                           'was preparing a large book on that material and died before finishing it.'],
+                           'was preparing a large book on that material and died before finishing it.',
+                           'He drew the position of every bone. Those maps are still in use. In 2005 they served to name two titanosaurs. In 2022 another team went over everything again and proposed merging the two '
+                           'into one, and giving a new name to one of the tails.',
+                           'The railway closed in the 1960s, and lime no longer gave work. The hamlet, with fewer than 300 residents, now lives largely off its dinosaurs. The museum keeps some 2,500 fossils and in 2006 '
+                           'was receiving more than 100,000 visitors a year. The centre has its own crew for digging and for preparing the bones.'],
                     'es': ['A comienzos de los años 1940, Price aceptó la invitación del gobierno y volvió para trabajar en Río, en el servicio que se ocupaba de la geología del país. En 1945, obreros del ferrocarril '
                            'Mogiana cortaban un cerro en Mangabeira, cerca de Uberaba, y dieron con huesos. Hallaron también una bola de piedra, que usaron para jugar a las bochas. Era un huevo. Price lo estudió y '
                            'publicó en 1951: era de un dinosaurio de cuello largo.',
+                           'El huevo de las bochas, el primero hallado en Brasil, había perdido la cáscara en las partidas. Quedó el relleno de piedra, y bastó. Otros tres aparecieron en la zona en 1967, cuando se '
+                           'perforaba un pozo.',
+                           'Peirópolis está a unos 50 kilómetros de Mangabeira. Quien le habló de sus fósiles fue Jesuíno Felicíssimo Junior, del servicio geológico de São Paulo. El caserío lleva el nombre de Frederico '
+                           'Peiró, que empezó a sacar caliza en 1911. A una cantera que Price llamaba Punto 1, su equipo volvió entre 1949 y 1961.',
                            'Volvió muchas veces. Desde 1947 excavó en Peirópolis, un caserío de hornos donde se quemaba caliza para hacer cal. De allí salieron cientos de huesos de titanosaurios. Price dejó la región '
-                           'en 1974. Preparaba un gran libro sobre aquel material y murió sin terminarlo.'],
+                           'en 1974. Preparaba un gran libro sobre aquel material y murió sin terminarlo.',
+                           'Dibujaba la posición de cada hueso. Esos mapas sirven todavía. En 2005 ayudaron a bautizar dos titanosaurios. En 2022, otro equipo lo releyó todo y propuso unir los dos en uno solo, y dar '
+                           'nombre nuevo a una de las colas.',
+                           'El ferrocarril cerró en los años 1960, y la cal dejó de dar trabajo. El caserío, con menos de 300 vecinos, vive hoy en buena parte de los dinosaurios. El museo guarda unos 2.500 fósiles y en '
+                           '2006 recibía más de 100 mil visitantes al año. El centro tiene su propio equipo para excavar y preparar los huesos.'],
                     'fr': ['Au début des années 1940, Price accepta l’invitation du gouvernement et revint travailler à Rio, au service chargé de la géologie du pays. En 1945, des ouvriers du chemin de fer Mogiana '
                            'entaillaient une colline à Mangabeira, près d’Uberaba, quand ils tombèrent sur des os. Ils trouvèrent aussi une boule de pierre, qui leur servit à jouer aux boules. C’était un œuf. Price '
                            'l’étudia et publia en 1951\xa0: il venait d’un dinosaure à long cou.',
+                           'L’œuf du jeu de boules, le premier trouvé au Brésil, avait perdu sa coquille au fil des parties. Il restait le remplissage de pierre, et cela suffit. Trois autres apparurent dans la région '
+                           'en 1967, lors du forage d’un puits.',
+                           'Peirópolis se trouve à une cinquantaine de kilomètres de Mangabeira. Celui qui lui parla de ses fossiles fut Jesuíno Felicíssimo Junior, du service géologique de São Paulo. Le hameau porte '
+                           'le nom de Frederico Peiró, qui commença à extraire le calcaire en 1911. Dans une carrière que Price appelait Point 1, son équipe revint entre 1949 et 1961.',
                            'Il y revint souvent. À partir de 1947, il fouilla à Peirópolis, un hameau de fours où l’on brûlait le calcaire pour en faire de la chaux. Des centaines d’os de titanosaures en sortirent. '
-                           'Price quitta la région en 1974. Il préparait un grand livre sur ce matériel et mourut sans l’achever.']},
+                           'Price quitta la région en 1974. Il préparait un grand livre sur ce matériel et mourut sans l’achever.',
+                           'Il dessinait la position de chaque os. Ces plans servent encore. En 2005, ils permirent de baptiser deux titanosaures. En 2022, une autre équipe reprit tout le dossier et proposa de réunir '
+                           'les deux en un seul, et de donner un nouveau nom à l’une des queues.',
+                           'Le chemin de fer ferma dans les années 1960, et la chaux ne donna plus de travail. Le hameau, de moins de 300 habitants, vit aujourd’hui en bonne partie des dinosaures. Le musée conserve '
+                           'environ 2 500 fossiles et recevait en 2006 plus de 100 000 visiteurs par an. Le centre a sa propre équipe pour fouiller et préparer les os.']},
              'stats': 1}],
  'certezas': {'confirmado': {'pt': ['Price e White recolheram em Santa Maria o esqueleto do Staurikosaurus, descrito por Colbert em 1970.',
                                     'Publicou em 1951 o estudo do ovo de dinossauro de Mangabeira.',
@@ -86,10 +163,10 @@ P = {'nome': 'Llewellyn Ivor Price',
                              'fr': ['Price et White recueillirent à Santa Maria le squelette du Staurikosaurus, décrit par Colbert en 1970.',
                                     'Il publia en 1951 l’étude de l’œuf de dinosaure de Mangabeira.',
                                     'En 1953, il décrivit un ptérosaure, un reptile volant, de Paraíba, et en 1971 un autre, du plateau d’Araripe.']},
-              'nao': {'pt': ['O ano da coleta do Staurikosaurus. As fontes dão 1936 ou 1937.'],
-                      'en': ['The year Staurikosaurus was collected. The sources give 1936 or 1937.'],
-                      'es': ['El año de la recolección del Staurikosaurus. Las fuentes dan 1936 o 1937.'],
-                      'fr': ['L’année de la collecte du Staurikosaurus. Les sources donnent 1936 ou 1937.']},
+              'nao': {'pt': ['O ano da coleta do Staurikosaurus. O artigo de 1970 traz 1936; duas fontes mais novas dão 1937.'],
+                      'en': ['The year Staurikosaurus was collected. The 1970 paper has 1936; two more recent sources give 1937.'],
+                      'es': ['El año de la recolección del Staurikosaurus. El artículo de 1970 trae 1936; dos fuentes más nuevas dan 1937.'],
+                      'fr': ['L’année de la collecte du Staurikosaurus. L’article de 1970 donne 1936\xa0; deux sources plus récentes, 1937.']},
               'espec': {'pt': ['O que diria o livro que ele deixou inacabado. Vários dos ossos que guardou só ganharam nome depois da morte dele.'],
                         'en': ['What the book he left unfinished would have said. Several of the bones he stored were only named after his death.'],
                         'es': ['Qué diría el libro que dejó sin acabar. Varios de los huesos que guardó solo recibieron nombre después de su muerte.'],
@@ -127,10 +204,10 @@ P = {'nome': 'Llewellyn Ivor Price',
           'fr': 'Le nom est gallois, les parents étaient américains, et lui naquit à Santa Maria, dans le Rio Grande do Sul. Llewellyn Ivor Price apprit à dégager des fossiles dans le désert des États-Unis, pour un '
                 'dollar par jour. Il revint, et l’intérieur du Brésil devint son lieu de travail\xa0: ravins du sud, carrières de chaux du Minas Gerais, roches du Nordeste. Une bonne part de ce que l’on voit '
                 'aujourd’hui dans les musées de dinosaures du pays est passée entre ses mains.'},
- 'foto': {'alt': {'pt': 'Sítio paleontológico em Peirópolis, no município de Uberaba',
-                  'en': 'Palaeontological site at Peirópolis, in the municipality of Uberaba',
-                  'es': 'Sitio paleontológico en Peirópolis, en el municipio de Uberaba',
-                  'fr': 'Site paléontologique à Peirópolis, dans la commune d’Uberaba'},
+ 'foto': {'alt': {'pt': 'Vista do alto do jardim do museu de Peirópolis, com um dinossauro de pescoço comprido em tamanho grande no gramado',
+                  'en': 'View from above of the museum garden at Peirópolis, with a large model of a long-necked dinosaur on the lawn',
+                  'es': 'Vista desde lo alto del jardín del museo de Peirópolis, con un gran dinosaurio de cuello largo en el césped',
+                  'fr': 'Vue d’en haut du jardin du musée de Peirópolis, avec un grand dinosaure à long cou sur la pelouse'},
           'cap': {'pt': 'Peirópolis, em Uberaba, onde Price escavou. Não achamos retrato dele com licença segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.',
                   'en': 'Peirópolis, in Uberaba, where Price dug. We found no portrait of him with a safe licence. Photo by Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.',
                   'es': 'Peirópolis, en Uberaba, donde Price excavó. No encontramos un retrato suyo con licencia segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, vía Wikimedia Commons.',
@@ -218,28 +295,33 @@ P = {'nome': 'Llewellyn Ivor Price',
         ['1974', {'pt': 'Deixa a região de Uberaba.', 'en': 'Leaves the Uberaba region.', 'es': 'Deja la región de Uberaba.', 'fr': 'Quitte la région d’Uberaba.'}],
         ['1980', {'pt': 'Morre no Rio de Janeiro.', 'en': 'Dies in Rio de Janeiro.', 'es': 'Muere en Río de Janeiro.', 'fr': 'Meurt à Rio de Janeiro.'}]],
  'legado': {'pt': ['O centro de pesquisa de Peirópolis, criado em 1991, tem o nome dele. Na velha estação de trem funciona o museu, e as escavações continuam. A coleção que Price juntou está no Museu de Ciências da '
-                   'Terra, no Rio. Dois titanossauros de Peirópolis só foram batizados mais de vinte anos depois da sua morte, e um deles se chama Trigonosaurus pricei.'],
+                   'Terra, no Rio. Dois titanossauros de Peirópolis só foram batizados mais de vinte anos depois da sua morte, e um deles recebeu o nome Trigonosaurus pricei, que hoje se discute.'],
             'en': ['The research centre at Peirópolis, created in 1991, bears his name. The old railway station houses the museum, and the digging goes on. The collection Price gathered is at the Museum of Earth '
-                   'Sciences in Rio. Two titanosaurs from Peirópolis were only named more than twenty years after his death, and one of them is called Trigonosaurus pricei.'],
+                   'Sciences in Rio. Two titanosaurs from Peirópolis were only named more than twenty years after his death, and one of them was given the name Trigonosaurus pricei, which is now under discussion.'],
             'es': ['El centro de investigación de Peirópolis, creado en 1991, lleva su nombre. En la vieja estación de tren funciona el museo, y las excavaciones continúan. La colección que Price reunió está en el '
-                   'Museo de Ciencias de la Tierra, en Río. Dos titanosaurios de Peirópolis solo recibieron nombre más de veinte años después de su muerte, y uno de ellos se llama Trigonosaurus pricei.'],
+                   'Museo de Ciencias de la Tierra, en Río. Dos titanosaurios de Peirópolis solo recibieron nombre más de veinte años después de su muerte, y uno de ellos recibió el nombre Trigonosaurus pricei, que hoy '
+                   'se discute.'],
             'fr': ['Le centre de recherche de Peirópolis, créé en 1991, porte son nom. L’ancienne gare abrite le musée, et les fouilles continuent. La collection réunie par Price se trouve au Musée des sciences de la '
-                   'Terre, à Rio. Deux titanosaures de Peirópolis n’ont été baptisés que plus de vingt ans après sa mort, et l’un d’eux s’appelle Trigonosaurus pricei.']},
+                   'Terre, à Rio. Deux titanosaures de Peirópolis n’ont été baptisés que plus de vingt ans après sa mort, et l’un d’eux reçut le nom de Trigonosaurus pricei, aujourd’hui discuté.']},
  'porque': {'pt': 'Porque voltou para casa com o que tinha aprendido longe e mostrou que a história natural do Brasil também se conta com dinossauros.',
             'en': 'Because he came home with what he had learned far away and showed that Brazil’s natural history can also be told with dinosaurs.',
             'es': 'Porque volvió a casa con lo que había aprendido lejos y mostró que la historia natural de Brasil también se cuenta con dinosaurios.',
             'fr': 'Parce qu’il rentra chez lui avec ce qu’il avait appris au loin et montra que l’histoire naturelle du Brésil se raconte aussi avec des dinosaures.'},
  'botoes': [[{'pt': 'Barnum Brown, o primeiro patrão', 'en': 'Barnum Brown, his first boss', 'es': 'Barnum Brown, su primer jefe', 'fr': 'Barnum Brown, son premier patron'}, '/explorers/barnum-brown'],
             [{'pt': 'Peter Lund e as grutas de Minas', 'en': 'Peter Lund and the caves of Minas Gerais', 'es': 'Peter Lund y las grutas de Minas Gerais', 'fr': 'Peter Lund et les grottes du Minas Gerais'},
-             '/explorers/peter-wilhelm-lund']],
- 'fontes': {'pt': 'Fontes consultadas em 28 de dezembro de 2026: Anais da Academia Brasileira de Ciências, artigo de Alexander Kellner sobre Price e os pterossauros; mesma revista, revisão dos dinossauros do Brasil; '
-                  'Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre o Trigonosaurus (2005).',
-            'en': 'Sources consulted on 28 December 2026: Anais da Academia Brasileira de Ciências, article by Alexander Kellner on Price and pterosaurs; same journal, review of Brazil’s dinosaurs; Sesc São Paulo, on '
-                  'Peirópolis (2006); Arquivos do Museu Nacional, on Trigonosaurus (2005).',
-            'es': 'Fuentes consultadas el 28 de diciembre de 2026: Anais da Academia Brasileira de Ciências, artículo de Alexander Kellner sobre Price y los pterosaurios; misma revista, revisión de los dinosaurios de '
-                  'Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre el Trigonosaurus (2005).',
-            'fr': 'Sources consultées le 28 décembre 2026\xa0: Anais da Academia Brasileira de Ciências, article d’Alexander Kellner sur Price et les ptérosaures\xa0; même revue, synthèse sur les dinosaures du '
-                  'Brésil\xa0; Sesc São Paulo, sur Peirópolis (2006)\xa0; Arquivos do Museu Nacional, sur le Trigonosaurus (2005).'},
+             '/explorers/peter-wilhelm-lund'],
+            [{'pt': 'Jennifer Clack e o vazio de Romer', 'en': 'Jennifer Clack and Romer’s gap', 'es': 'Jennifer Clack y el vacío de Romer', 'fr': 'Jennifer Clack et le vide de Romer'}, '/explorers/jennifer-clack']],
+ 'fontes': {'pt': 'Fontes consultadas em 28 e 29 de dezembro de 2026: Anais da Academia Brasileira de Ciências, artigo de Alexander Kellner sobre Price e os pterossauros; mesma revista, revisão dos dinossauros do '
+                  'Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre o Trigonosaurus (2005); American Museum Novitates, descrição do Staurikosaurus (1970); PeerJ, sobre os titanossauros '
+                  'de Peirópolis (2022).',
+            'en': 'Sources consulted on 28 and 29 December 2026: Anais da Academia Brasileira de Ciências, article by Alexander Kellner on Price and pterosaurs; same journal, review of Brazil’s dinosaurs; Sesc São '
+                  'Paulo, on Peirópolis (2006); Arquivos do Museu Nacional, on Trigonosaurus (2005); American Museum Novitates, description of Staurikosaurus (1970); PeerJ, on the titanosaurs of Peirópolis (2022).',
+            'es': 'Fuentes consultadas el 28 y el 29 de diciembre de 2026: Anais da Academia Brasileira de Ciências, artículo de Alexander Kellner sobre Price y los pterosaurios; misma revista, revisión de los '
+                  'dinosaurios de Brasil; Sesc São Paulo, sobre Peirópolis (2006); Arquivos do Museu Nacional, sobre el Trigonosaurus (2005); American Museum Novitates, descripción del Staurikosaurus (1970); PeerJ, '
+                  'sobre los titanosaurios de Peirópolis (2022).',
+            'fr': 'Sources consultées les 28 et 29 décembre 2026\xa0: Anais da Academia Brasileira de Ciências, article d’Alexander Kellner sur Price et les ptérosaures\xa0; même revue, synthèse sur les dinosaures du '
+                  'Brésil\xa0; Sesc São Paulo, sur Peirópolis (2006)\xa0; Arquivos do Museu Nacional, sur le Trigonosaurus (2005)\xa0; American Museum Novitates, description du Staurikosaurus (1970)\xa0; PeerJ, sur les '
+                  'titanosaures de Peirópolis (2022).'},
  'creditos': [{'txt': {'pt': 'Peirópolis, em Uberaba, onde Price escavou. Não achamos retrato dele com licença segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.',
                        'en': 'Peirópolis, in Uberaba, where Price dug. We found no portrait of him with a safe licence. Photo by Neto Talmeli, 2023, CC BY-SA 4.0, via Wikimedia Commons.',
                        'es': 'Peirópolis, en Uberaba, donde Price excavó. No encontramos un retrato suyo con licencia segura. Foto de Neto Talmeli, 2023, CC BY-SA 4.0, vía Wikimedia Commons.',

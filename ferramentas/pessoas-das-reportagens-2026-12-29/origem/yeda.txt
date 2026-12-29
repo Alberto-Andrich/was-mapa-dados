@@ -10,8 +10,8 @@ pais=br
 nasc=1936-10-03
 morte=
 sameAs=https://en.wikipedia.org/wiki/Yeda_Pessoa_de_Castro
-arq1=Salvador, museo afro-brasileiro, sala 02.JPG
-arq2=TerreiroJesus-Salvador1.jpg
+arq1=TerreiroJesus-Salvador1.jpg
+arq2=Ouro Preto - Casario e ladeiras.jpg
 bbox=-55,40,-28,16
 pts=-38.5,-12.97,Salvador,r;-38.71,-12.55,Santo Amaro,l;-43.5,-20.39,Ouro Preto,l;4.52,7.48,Ifé/Ife/Ifé/Ifé,r;27.48,-11.66,Lubumbashi,r;13.23,-8.83,Luanda,r
 @nacionalidade
@@ -45,23 +45,23 @@ Yeda wanted to study the African languages she heard around her in Salvador, and
 Yeda quería estudiar las lenguas africanas que oía a su alrededor, en Salvador, y la universidad no las enseñaba. Fue a buscarlas al otro lado del mar. Hizo la maestría en Nigeria y el doctorado en el antiguo Zaire. Volvió con una respuesta: el portugués de Brasil es como es también por quienes llegaron en los barcos negreros, y sobre todo por las mujeres que criaron a los hijos de otros.
 Yeda voulait étudier les langues africaines qu'elle entendait autour d'elle, à Salvador, et l'université ne les enseignait pas. Elle alla les chercher de l'autre côté de la mer. Elle fit son master au Nigeria et son doctorat dans l'ancien Zaïre. Elle revint avec une réponse : le portugais du Brésil est ce qu'il est aussi à cause de ceux qui vinrent dans les navires négriers, et surtout des femmes qui élevèrent les enfants des autres.
 @foto
-Sala do Museu Afro-Brasileiro de Salvador, com peças em vitrines
-Room of the Afro-Brazilian Museum in Salvador, with pieces in display cases
-Sala del Museo Afro-Brasileño de Salvador, con piezas en vitrinas
-Salle du Musée afro-brésilien de Salvador, avec des pièces en vitrine
-O Museu Afro-Brasileiro da Universidade Federal da Bahia, em Salvador, aberto em 1982, quando Yeda dirigia o centro de estudos ligado a ele. Foto de Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
-The Afro-Brazilian Museum of the Federal University of Bahia, in Salvador, opened in 1982, when Yeda headed the study centre linked to it. Photo by Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
-El Museo Afro-Brasileño de la Universidad Federal de Bahía, en Salvador, abierto en 1982, cuando Yeda dirigía el centro de estudios vinculado a él. Foto de Sailko, 2013, CC BY-SA 4.0, vía Wikimedia Commons.
-Le Musée afro-brésilien de l'université fédérale de Bahia, à Salvador, ouvert en 1982, quand Yeda dirigeait le centre d'études qui lui est lié. Photo de Sailko, 2013, CC BY-SA 4.0, via Wikimedia Commons.
+A praça do Terreiro de Jesus, em Salvador, com sobrados coloridos, uma fonte e uma igreja ao fundo
+Terreiro de Jesus square in Salvador, with coloured houses, a fountain and a church in the background
+La plaza del Terreiro de Jesus, en Salvador, con casas de colores, una fuente y una iglesia al fondo
+La place du Terreiro de Jesus, à Salvador, avec des maisons colorées, une fontaine et une église au fond
+O Terreiro de Jesus, no centro de Salvador, onde fica o Museu Afro-Brasileiro. Não achamos retrato de Yeda com licença livre. Foto de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+Terreiro de Jesus, in the centre of Salvador, where the Afro-Brazilian Museum stands. We found no freely licensed portrait of Yeda. Photo by lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+El Terreiro de Jesus, en el centro de Salvador, donde está el Museo Afro-Brasileño. No encontramos un retrato de Yeda con licencia libre. Foto de lilap, 2007, CC BY 2.0, vía Wikimedia Commons.
+Le Terreiro de Jesus, au centre de Salvador, où se trouve le Musée afro-brésilien. Nous n'avons pas trouvé de portrait de Yeda sous licence libre. Photo de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
 @foto2
-Praça do Terreiro de Jesus, em Salvador, com a catedral ao fundo
-Terreiro de Jesus square in Salvador, with the cathedral in the background
-Plaza del Terreiro de Jesus, en Salvador, con la catedral al fondo
-Place du Terreiro de Jesus, à Salvador, avec la cathédrale au fond
-O Terreiro de Jesus, no centro de Salvador, onde fica o museu. Foto de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
-Terreiro de Jesus, in the centre of Salvador, where the museum stands. Photo by lilap, 2007, CC BY 2.0, via Wikimedia Commons.
-El Terreiro de Jesus, en el centro de Salvador, donde está el museo. Foto de lilap, 2007, CC BY 2.0, vía Wikimedia Commons.
-Le Terreiro de Jesus, au centre de Salvador, où se trouve le musée. Photo de lilap, 2007, CC BY 2.0, via Wikimedia Commons.
+Rua de casarões coloniais de Ouro Preto ao entardecer, com lampiões acesos e morros ao fundo
+Street of colonial houses in Ouro Preto at dusk, with lit lanterns and hills behind
+Calle de casonas coloniales de Ouro Preto al atardecer, con faroles encendidos y cerros al fondo
+Rue bordée de maisons coloniales à Ouro Preto au crépuscule, lanternes allumées et collines au fond
+Ouro Preto, antiga Vila Rica, onde Peixoto anotou no século 18 as palavras dos africanos da Costa da Mina. Foto de Fbrandao.1963, 2015, CC BY-SA 4.0, via Wikimedia Commons.
+Ouro Preto, formerly Vila Rica, where Peixoto noted down in the 18th century the words of Africans from the Mina Coast. Photo by Fbrandao.1963, 2015, CC BY-SA 4.0, via Wikimedia Commons.
+Ouro Preto, antigua Vila Rica, donde Peixoto anotó en el siglo XVIII las palabras de los africanos de la Costa de Mina. Foto de Fbrandao.1963, 2015, CC BY-SA 4.0, vía Wikimedia Commons.
+Ouro Preto, l'ancienne Vila Rica, où Peixoto nota au XVIIIe siècle les mots des Africains de la côte de Mina. Photo de Fbrandao.1963, 2015, CC BY-SA 4.0, via Wikimedia Commons.
 @fatos
 Yeda Antonita Pessoa de Castro
 Yeda Antonita Pessoa de Castro
@@ -92,6 +92,10 @@ Nos anos 1950, na faculdade, Yeda saiu a campo com o professor Nelson Rossi, que
 In the 1950s, as a student, Yeda went into the field with Professor Nelson Rossi, who was making the atlas of the dialects of Bahia. There she learned to listen and take notes. In 1961 she joined the Yoruba course that the African studies centre in Salvador was starting.
 En los años 1950, en la facultad, Yeda salió al campo con el profesor Nelson Rossi, que hacía el atlas de las hablas de Bahía. Allí aprendió a escuchar y a anotar. En 1961 entró en el curso de yoruba que empezaba a dar el centro de estudios africanos de Salvador.
 Dans les années 1950, étudiante, Yeda partit sur le terrain avec le professeur Nelson Rossi, qui préparait l'atlas des parlers de Bahia. Elle y apprit à écouter et à noter. En 1961, elle suivit le cours de yoruba que lançait le centre d'études africaines de Salvador.
+Yeda cresceu na Barroquinha, no centro de Salvador, ouvindo essas palavras na rua. Quando quis estudá-las e pediu ajuda a Rossi, ele a desaconselhou: o assunto, dizia, já estava resolvido. Ela não se deu por satisfeita. O curso de 1961 foi o primeiro de iorubá no Brasil, e na mesma turma estava Stella de Oxóssi, que seria uma das mães de santo mais conhecidas da Bahia.
+Yeda grew up in Barroquinha, in the centre of Salvador, hearing those words in the street. When she wanted to study them and asked Rossi for help, he advised her against it: the subject, he said, was already settled. She was not satisfied. The course of 1961 was the first in Yoruba in Brazil, and in the same class was Stella de Oxóssi, who would become one of the best-known candomblé priestesses of Bahia.
+Yeda creció en la Barroquinha, en el centro de Salvador, oyendo esas palabras en la calle. Cuando quiso estudiarlas y pidió ayuda a Rossi, él se lo desaconsejó: el asunto, decía, ya estaba resuelto. Ella no quedó conforme. El curso de 1961 fue el primero de yoruba en Brasil, y en la misma clase estaba Stella de Oxóssi, que sería una de las sacerdotisas del candomblé más conocidas de Bahía.
+Yeda grandit à la Barroquinha, au centre de Salvador, en entendant ces mots dans la rue. Quand elle voulut les étudier et demanda de l'aide à Rossi, il l'en dissuada : la question, disait-il, était réglée. Elle ne s'en contenta pas. Le cours de 1961 fut le premier de yoruba au Brésil, et dans la même classe se trouvait Stella de Oxóssi, qui deviendrait l'une des prêtresses du candomblé les plus connues de Bahia.
 Depois escolheu um lugar em que as palavras antigas tinham ficado: as casas de candomblé. Conviveu com as lideranças de várias delas. Uma dessas casas, em Santo Amaro, no Recôncavo, virou o assunto do seu mestrado.
 Then she chose a place where the old words had stayed: the houses of candomblé, the Afro-Brazilian religion. She came to know the leaders of several. One of those houses, at Santo Amaro in the Recôncavo, became the subject of her master's thesis.
 Después eligió un lugar donde las palabras antiguas se habían quedado: las casas de candomblé, la religión afrobrasileña. Convivió con las líderes de varias. Una de esas casas, en Santo Amaro, en el Recôncavo, fue el tema de su maestría.
@@ -105,11 +109,32 @@ Em 1972 ela foi para a Universidade de Ifé, na Nigéria, terra do iorubá. De 1
 In 1972 she went to the University of Ife in Nigeria, in the land of Yoruba. From 1974 to 1976 she lived in Zaire, now the Democratic Republic of the Congo, and took her doctorate at Lubumbashi. She was both student and Brazilian lecturer, under an agreement between the countries. There she studied Bantu languages at close quarters.
 En 1972 fue a la Universidad de Ifé, en Nigeria, tierra del yoruba. De 1974 a 1976 vivió en Zaire, hoy República Democrática del Congo, e hizo el doctorado en Lubumbashi. Era a la vez alumna y lectora brasileña, en un acuerdo entre los países. Allí estudió de cerca las lenguas bantúes.
 En 1972, elle alla à l'université d'Ifé, au Nigeria, pays du yoruba. De 1974 à 1976, elle vécut au Zaïre, aujourd'hui République démocratique du Congo, et fit son doctorat à Lubumbashi. Elle était à la fois étudiante et lectrice brésilienne, dans le cadre d'un accord entre les pays. Elle y étudia de près les langues bantoues.
+Banto é o nome de uma família grande, com centenas de línguas. Yeda destaca três que vieram em peso nos navios: o quicongo, do norte de Angola e do Congo; o quimbundo, da região de Luanda; e o umbundo, de Benguela, no centro-sul de Angola. Em 2012, com mais de 70 anos, ela foi a Luanda fazer um pós-doutorado.
+Bantu is the name of a large family, with hundreds of languages. Yeda singles out three that came in numbers on the ships: Kikongo, from northern Angola and the Congo; Kimbundu, from the area of Luanda; and Umbundu, from Benguela, in south-central Angola. In 2012, past 70, she went to Luanda for postdoctoral work.
+Bantú es el nombre de una familia grande, con cientos de lenguas. Yeda destaca tres que llegaron en gran número en los barcos: el kikongo, del norte de Angola y del Congo; el kimbundu, de la región de Luanda; y el umbundu, de Benguela, en el centro-sur de Angola. En 2012, con más de 70 años, fue a Luanda a hacer un posdoctorado.
+Bantou est le nom d'une grande famille, avec des centaines de langues. Yeda en distingue trois, arrivées en nombre dans les navires : le kikongo, du nord de l'Angola et du Congo ; le kimbundu, de la région de Luanda ; et l'umbundu, de Benguela, au centre-sud de l'Angola. En 2012, à plus de 70 ans, elle partit à Luanda pour un postdoctorat.
 No Brasil daquele tempo, quem pesquisava África olhava quase só para o iorubá, a língua dos terreiros mais famosos. Yeda voltou com outro peso na balança. Para ela, o quimbundo e o quicongo, de Angola e do Congo, marcaram mais fundo a fala de todo dia, a do quintal, da cozinha e do berço.
 In the Brazil of that time, those who studied Africa looked almost only at Yoruba, the language of the best-known candomblé houses. Yeda came back with another weight for the scales. For her, Kimbundu and Kikongo, from Angola and the Congo, left a deeper mark on everyday speech, that of the yard, the kitchen and the cradle.
 En el Brasil de aquel tiempo, quien investigaba África miraba casi solo el yoruba, la lengua de las casas de candomblé más famosas. Yeda volvió con otro peso para la balanza. Para ella, el kimbundu y el kikongo, de Angola y del Congo, marcaron más hondo el habla de todos los días, la del patio, la cocina y la cuna.
 Dans le Brésil d'alors, ceux qui étudiaient l'Afrique ne regardaient guère que le yoruba, la langue des maisons de candomblé les plus célèbres. Yeda revint avec un autre poids pour la balance. Pour elle, le kimbundu et le kikongo, d'Angola et du Congo, ont marqué plus profondément la parole de tous les jours, celle de la cour, de la cuisine et du berceau.
-@s palavras foto
+Para a [[Nigéria|/destinations/nigeria]] ela foi como leitora brasileira, a serviço do Itamaraty. A tese saiu em francês, em 1976. De volta à Bahia, teve de traduzi-la e passar por nova orientação, do antropólogo Vivaldo da Costa Lima, para que valesse no Brasil. O livro que nasceu dela esperou mais 25 anos.
+She went to [[Nigeria|/destinations/nigeria]] as a Brazilian lecturer, in the service of the foreign ministry. The thesis was written in French, in 1976. Back in Bahia she had to translate it and go through a new supervision, with the anthropologist Vivaldo da Costa Lima, for it to be valid in Brazil. The book that came of it waited another 25 years.
+A [[Nigeria|/destinations/nigeria]] fue como lectora brasileña, al servicio del ministerio de Exteriores. La tesis salió en francés, en 1976. De vuelta en Bahía tuvo que traducirla y pasar por una nueva dirección, la del antropólogo Vivaldo da Costa Lima, para que valiera en Brasil. El libro que nació de ella esperó otros 25 años.
+Au [[Nigeria|/destinations/nigeria]], elle partit comme lectrice brésilienne, au service du ministère des Affaires étrangères. La thèse parut en français, en 1976. De retour à Bahia, elle dut la traduire et repasser par une direction, celle de l'anthropologue Vivaldo da Costa Lima, pour qu'elle fût reconnue au Brésil. Le livre qui en naquit attendit encore 25 ans.
+@s minas foto
+Um caderno de palavras em Ouro Preto
+A notebook of words in Ouro Preto
+Un cuaderno de palabras en Ouro Preto
+Un carnet de mots à Ouro Preto
+Outra pista estava em Minas Gerais. Em 1731 e em 1741, no tempo do ouro, o português Antônio da Costa Peixoto escreveu duas listas de palavras e frases da língua falada pelos africanos da Costa da Mina em Vila Rica, hoje Ouro Preto. Eram para que os senhores entendessem o que se dizia em volta.
+Another clue lay in Minas Gerais. In 1731 and 1741, in the gold years, the Portuguese Antônio da Costa Peixoto wrote two lists of words and phrases of the language spoken by Africans from the Mina Coast in Vila Rica, now Ouro Preto. They were meant to let the masters understand what was being said around them.
+Otra pista estaba en Minas Gerais. En 1731 y en 1741, en tiempos del oro, el portugués Antônio da Costa Peixoto escribió dos listas de palabras y frases de la lengua que hablaban los africanos de la Costa de Mina en Vila Rica, hoy Ouro Preto. Servían para que los amos entendieran lo que se decía a su alrededor.
+Une autre piste se trouvait au Minas Gerais. En 1731 et en 1741, au temps de l'or, le Portugais Antônio da Costa Peixoto écrivit deux listes de mots et de phrases de la langue parlée par les Africains de la côte de Mina à Vila Rica, aujourd'hui Ouro Preto. Elles devaient permettre aux maîtres de comprendre ce qui se disait autour d'eux.
+Yeda estudou esse material e publicou um livro em 2002. As palavras são de línguas do grupo do fon e do ewe, faladas hoje no Benim, no Togo e em Gana. Quem ensinou Peixoto não aparece na capa. Uma pesquisa mais recente aponta para as mulheres mina que tinham vendas na vila, uma delas mãe da filha dele.
+Yeda studied that material and published a book in 2002. The words belong to the group of Fon and Ewe, languages spoken today in Benin, Togo and Ghana. Those who taught Peixoto are not on the cover. More recent research points to the Mina women who kept shops in the town, one of them the mother of his daughter.
+Yeda estudió ese material y publicó un libro en 2002. Las palabras son de lenguas del grupo del fon y del ewé, habladas hoy en Benín, Togo y Ghana. Quienes enseñaron a Peixoto no aparecen en la portada. Una investigación más reciente apunta a las mujeres mina que tenían ventas en la villa, una de ellas madre de su hija.
+Yeda étudia ces textes et publia un livre en 2002. Les mots relèvent du groupe du fon et de l'éwé, langues parlées aujourd'hui au Bénin, au Togo et au Ghana. Ceux qui instruisirent Peixoto ne figurent pas sur la couverture. Une recherche plus récente désigne les femmes mina qui tenaient des échoppes dans la ville, dont l'une était la mère de sa fille.
+@s palavras
 Caçula, cafuné, dengo
 Caçula, cafuné, dengo
 Caçula, cafuné, dengo
@@ -122,6 +147,14 @@ Ela foi além. Propõe que a nossa mania de abrir as sílabas, como em "pineu" e
 She went further. She proposes that the Brazilian habit of opening syllables, as in "pineu" for pneu and "adivogado" for advogado, has to do with Bantu languages, in which syllables end in a vowel. Some linguists prefer other explanations. The conversation goes on. It is the same one that [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]] joined in the 19th century, with the grammar of his own language, Yoruba.
 Fue más allá. Propone que la costumbre brasileña de abrir las sílabas, como en "pineu" por pneu y "adivogado" por advogado, tenga que ver con las lenguas bantúes, en las que las sílabas terminan en vocal. Hay lingüistas que prefieren otras explicaciones. La conversación sigue. Es la misma en la que entró, en el siglo XIX, [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]], con la gramática de su lengua, el yoruba.
 Elle alla plus loin. Elle propose que l'habitude brésilienne d'ouvrir les syllabes, comme dans « pineu » pour pneu et « adivogado » pour advogado, tienne aux langues bantoues, où les syllabes finissent par une voyelle. Des linguistes préfèrent d'autres explications. La discussion continue. C'est celle où entra, au XIXe siècle, [[Samuel Ajayi Crowther|/explorers/samuel-ajayi-crowther]], avec la grammaire de sa langue, le yoruba.
+Ela também levou a ideia para dentro de um prédio. Ainda no Zaire, participou do projeto de um museu africano em [[Salvador|/destinations/salvador]]. De 1981 a 1991 esteve na direção do centro de estudos africanos da universidade, e foi nesse período que o museu abriu.
+She also took the idea into a building. While still in Zaire she had a part in the plan for an African museum in [[Salvador|/destinations/salvador]]. From 1981 to 1991 she was in charge of the university's African studies centre, and it was in those years that the museum opened.
+También llevó la idea a un edificio. Todavía en Zaire participó en el proyecto de un museo africano en [[Salvador|/destinations/salvador]]. De 1981 a 1991 estuvo en la dirección del centro de estudios africanos de la universidad, y fue en ese período cuando abrió el museo.
+Elle porta aussi l'idée dans un bâtiment. Encore au Zaïre, elle prit part au projet d'un musée africain à [[Salvador|/destinations/salvador]]. De 1981 à 1991, elle fut à la direction du centre d'études africaines de l'université, et c'est dans ces années que le musée ouvrit.
+Desde 2004 ela orienta o Museu da Língua Portuguesa, em São Paulo, no que toca às línguas africanas. Faz parte do comitê brasileiro da Rota do Escravo, projeto da Unesco que reúne pesquisadores das duas margens do Atlântico.
+Since 2004 she has advised the Museum of the Portuguese Language, in São Paulo, on African languages. She sits on the Brazilian committee of the Slave Route, a Unesco project that brings together researchers from both shores of the Atlantic.
+Desde 2004 asesora al Museo de la Lengua Portuguesa, en São Paulo, en lo que toca a las lenguas africanas. Forma parte del comité brasileño de la Ruta del Esclavo, proyecto de la Unesco que reúne a investigadores de las dos orillas del Atlántico.
+Depuis 2004, elle conseille le Musée de la langue portugaise, à São Paulo, pour les langues africaines. Elle siège au comité brésilien de la Route de l'esclave, un projet de l'Unesco qui réunit des chercheurs des deux rives de l'Atlantique.
 @stats
 1961 | o ano em que começou a estudar iorubá | the year she began to study Yoruba | el año en que empezó a estudiar yoruba | l'année où elle commença à étudier le yoruba
 1976 | o ano do doutorado no Zaire | the year of her doctorate in Zaire | el año del doctorado en Zaire | l'année de son doctorat au Zaïre
@@ -215,8 +248,9 @@ Parce qu'elle traversa l'Atlantique en sens inverse des navires négriers et rap
 @botoes
 /explorers/samuel-ajayi-crowther | Samuel Ajayi Crowther e a gramática do iorubá | Samuel Ajayi Crowther and Yoruba grammar | Samuel Ajayi Crowther y la gramática del yoruba | Samuel Ajayi Crowther et la grammaire du yoruba
 /destinations/salvador | Veja o guia de Salvador | See the guide to Salvador | Mira la guía de Salvador | Voir le guide de Salvador
+/destinations/nigeria | Nigéria, a terra do iorubá | Nigeria, the land of Yoruba | Nigeria, la tierra del yoruba | Le Nigeria, pays du yoruba
 @fontes
-Uneb, memorial da professora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palavras e mulheres negras; artigo Marcas de africania no português do Brasil (2016).
-Uneb, memorial of Professor Yeda Pessoa de Castro (2025); Pontos de Interrogação journal, interview; A Tarde, interview (2022); A Gazeta, on words and Black women; article Marcas de africania no português do Brasil (2016).
-Uneb, memorial de la profesora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palabras y mujeres negras; artículo Marcas de africania no português do Brasil (2016).
-Uneb, mémorial de la professeure Yeda Pessoa de Castro (2025) ; revue Pontos de Interrogação, entretien ; A Tarde, entretien (2022) ; A Gazeta, sur les mots et les femmes noires ; article Marcas de africania no português do Brasil (2016).
+Uneb, memorial da professora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palavras e mulheres negras; artigo Marcas de africania no português do Brasil (2016); Revista Brasileira de História, sobre a língua mina em Vila Rica.
+Uneb, memorial of Professor Yeda Pessoa de Castro (2025); Pontos de Interrogação journal, interview; A Tarde, interview (2022); A Gazeta, on words and Black women; article Marcas de africania no português do Brasil (2016); Revista Brasileira de História, on the Mina language in Vila Rica.
+Uneb, memorial de la profesora Yeda Pessoa de Castro (2025); revista Pontos de Interrogação, entrevista; A Tarde, entrevista (2022); A Gazeta, sobre palabras y mujeres negras; artículo Marcas de africania no português do Brasil (2016); Revista Brasileira de História, sobre la lengua mina en Vila Rica.
+Uneb, mémorial de la professeure Yeda Pessoa de Castro (2025) ; revue Pontos de Interrogação, entretien ; A Tarde, entretien (2022) ; A Gazeta, sur les mots et les femmes noires ; article Marcas de africania no português do Brasil (2016) ; Revista Brasileira de História, sur la langue mina à Vila Rica.

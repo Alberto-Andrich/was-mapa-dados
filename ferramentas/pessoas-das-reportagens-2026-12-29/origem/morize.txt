@@ -10,8 +10,8 @@ pais=br
 nasc=1860-12-31
 morte=1930-03-19
 sameAs=https://pt.wikipedia.org/wiki/Henrique_Morize https://mathshistory.st-andrews.ac.uk/Societies/Brazilian_Academy
-arq1=Morize - Comissão Cruls.jpg
-arq2=Eclipse instruments at Sobral.jpg
+arq1=Eclipse instruments at Sobral.jpg
+arq2=Morize - Comissão Cruls.jpg
 bbox=-56,-33,-26,0
 pts=-43.2,-22.9,Rio de Janeiro,r;-47.9,-15.8,Planalto Central/Central Plateau/Meseta Central/Plateau central,l;-40.35,-3.69,Sobral,l;-40.84,-2.9,Camocim,r;-44.97,-22.39,Passa Quatro,l
 rotas=-43.2,-22.9 -41.0,-23.4 -38.2,-17.5 -34.4,-8 -35,-5 -40.84,-2.9 -40.35,-3.69
@@ -59,10 +59,10 @@ Instrumentos do eclipse montados ao ar livre em Sobral, com tubos compridos deit
 Eclipse instruments set up outdoors at Sobral, with long tubes lying flat, coming out of a shed, in front of mirrors
 Instrumentos del eclipse montados al aire libre en Sobral, con tubos largos tendidos, que salen de un cobertizo, ante espejos
 Instruments de l'éclipse montés en plein air à Sobral, avec de longs tubes couchés qui sortent d'un abri, devant des miroirs
-Os instrumentos da expedição inglesa em Sobral, em 1919. Foto de C. Davidson. Domínio público, via Wikimedia Commons.
-The instruments of the British expedition at Sobral in 1919. Photo by C. Davidson. Public domain, via Wikimedia Commons.
-Los instrumentos de la expedición inglesa en Sobral, en 1919. Foto de C. Davidson. Dominio público, vía Wikimedia Commons.
-Les instruments de l'expédition anglaise à Sobral, en 1919. Photo de C. Davidson. Domaine public, via Wikimedia Commons.
+Os instrumentos da expedição inglesa em Sobral, em 1919. Foto de C. Davidson. Não achamos retrato de Morize com licença segura. Domínio público, via Wikimedia Commons.
+The instruments of the British expedition at Sobral in 1919. Photo by C. Davidson. We found no portrait of Morize with a safe licence. Public domain, via Wikimedia Commons.
+Los instrumentos de la expedición inglesa en Sobral, en 1919. Foto de C. Davidson. No encontramos un retrato de Morize con licencia segura. Dominio público, vía Wikimedia Commons.
+Les instruments de l'expédition anglaise à Sobral, en 1919. Photo de C. Davidson. Nous n'avons pas trouvé de portrait de Morize à la licence sûre. Domaine public, via Wikimedia Commons.
 @fatos
 Henrique Charles Morize
 Henrique Charles Morize
@@ -84,19 +84,36 @@ Chefiou a expedição brasileira ao eclipse de Sobral, em 1919
 Led the Brazilian expedition to the Sobral eclipse of 1919
 Encabezó la expedición brasileña al eclipse de Sobral, en 1919
 Dirigea l'expédition brésilienne à l'éclipse de Sobral, en 1919
-@s planalto
+@s orfao
+O órfão da livraria
+The orphan in the bookshop
+El huérfano de la librería
+L'orphelin de la librairie
+Henrique perdeu a mãe em 1865. A guerra de 1870 arruinou os negócios de vinho do pai, que morreu pouco depois. Os filhos ficaram com a avó e a tia, e a família veio para o Brasil. Chegou ao Rio no fim de 1874, no meio de um surto de febre amarela, e seguiu para São Paulo.
+Henrique lost his mother in 1865. The war of 1870 ruined his father's wine business, and the father died soon after. The children were left with their grandmother and aunt, and the family came to Brazil. They reached Rio at the end of 1874, in the middle of an outbreak of yellow fever, and went on to São Paulo.
+Henrique perdió a su madre en 1865. La guerra de 1870 arruinó el negocio de vinos del padre, que murió poco después. Los hijos quedaron con la abuela y la tía, y la familia vino a Brasil. Llegó a Río a finales de 1874, en medio de un brote de fiebre amarilla, y siguió hacia São Paulo.
+Henrique perdit sa mère en 1865. La guerre de 1870 ruina le commerce de vin de son père, qui mourut peu après. Les enfants restèrent avec leur grand-mère et leur tante, et la famille partit pour le Brésil. Elle atteignit Rio à la fin de 1874, en pleine flambée de fièvre jaune, et poursuivit jusqu'à São Paulo.
+O primeiro emprego dele foi de ajudante na livraria Garraux. Depois ajudou um telegrafista da estrada de ferro. Começou direito, largou, e em 1881 entrou na Escola Politécnica do Rio. A saúde o fez parar por um tempo. O diploma de engenheiro só veio em 1890.
+His first job was as an assistant at the Garraux bookshop. Then he helped a railway telegraph operator. He started law, dropped it, and in 1881 entered the Polytechnic School in Rio. Poor health made him stop for a while. The engineering degree came only in 1890.
+Su primer empleo fue de ayudante en la librería Garraux. Después ayudó a un telegrafista del ferrocarril. Empezó derecho, lo dejó, y en 1881 entró en la Escuela Politécnica de Río. La salud lo obligó a parar un tiempo. El título de ingeniero solo llegó en 1890.
+Son premier emploi fut celui d'aide à la librairie Garraux. Puis il aida un télégraphiste du chemin de fer. Il commença le droit, abandonna, et entra en 1881 à l'École polytechnique de Rio. Sa santé l'obligea à s'arrêter un temps. Le diplôme d'ingénieur ne vint qu'en 1890.
+@s planalto foto
 Do cometa ao Planalto Central
 From comets to the Central Plateau
 Del cometa a la Meseta Central
 Des comètes au Plateau central
-A família Morize chegou ao Rio em 1874. Dez anos depois, Henrique entrou no observatório imperial como aluno, para procurar cometas. No mesmo ano naturalizou-se brasileiro.
-The Morize family reached Rio in 1874. Ten years later Henrique joined the imperial observatory as a student, to look for comets. The same year he became a Brazilian citizen.
-La familia Morize llegó a Río en 1874. Diez años después, Henrique entró en el observatorio imperial como alumno, para buscar cometas. Ese mismo año se naturalizó brasileño.
-La famille Morize arriva à Rio en 1874. Dix ans plus tard, Henrique entra à l'observatoire impérial comme élève, pour chercher des comètes. La même année, il devint brésilien.
+Em 1884, Henrique entrou no observatório imperial como aluno, para procurar cometas. No mesmo ano naturalizou-se brasileiro.
+In 1884 Henrique joined the imperial observatory as a student, to look for comets. The same year he became a Brazilian citizen.
+En 1884, Henrique entró en el observatorio imperial como alumno, para buscar cometas. Ese mismo año se naturalizó brasileño.
+En 1884, Henrique entra à l'observatoire impérial comme élève, pour chercher des comètes. La même année, il devint brésilien.
 Em 1892, [[Luiz Cruls|/explorers/luiz-cruls]] o levou na comissão que foi escolher o lugar da nova capital. Morize chefiou uma das quatro turmas e foi o fotógrafo da viagem. Suas chapas mostram os acampamentos, os rios e as vilas de Goiás.
 In 1892 [[Luiz Cruls|/explorers/luiz-cruls]] took him on the commission sent to choose the site of the new capital. Morize led one of its four parties and was the photographer of the journey. His plates show the camps, the rivers and the small towns of Goiás.
 En 1892, [[Luiz Cruls|/explorers/luiz-cruls]] lo llevó en la comisión que fue a elegir el lugar de la nueva capital. Morize encabezó uno de los cuatro grupos y fue el fotógrafo del viaje. Sus placas muestran los campamentos, los ríos y las villas de Goiás.
 En 1892, [[Luiz Cruls|/explorers/luiz-cruls]] l'emmena dans la commission chargée de choisir le site de la nouvelle capitale. Morize dirigea l'une des quatre équipes et fut le photographe du voyage. Ses plaques montrent les campements, les rivières et les bourgs du Goiás.
+A comissão levava quase dez toneladas de bagagem em lombo de mula. De Pirenópolis, cada turma seguiu para um canto do quadrilátero de 14.400 quilômetros quadrados que ia ser demarcado, com a [[Chapada dos Veadeiros|/destinations/chapada-dos-veadeiros-national-park]] ao norte. Morize achava a posição pelas estrelas, anotava o tempo e montava a câmera. Há fotos dele da chegada a Catalão, da ponte sobre o rio das Almas, em Pirenópolis, e do acampamento na Lagoa Feia, em Formosa.
+The commission carried almost ten tons of baggage on the backs of mules. From Pirenópolis each party set out for one corner of the quadrilateral of 14,400 square kilometres that was to be marked out, with the [[Chapada dos Veadeiros|/destinations/chapada-dos-veadeiros-national-park]] to the north. Morize fixed positions by the stars, noted the weather and set up his camera. There are photographs by him of the arrival at Catalão, of the bridge over the Almas River at Pirenópolis and of the camp at Lagoa Feia, in Formosa.
+La comisión llevaba casi diez toneladas de equipaje a lomo de mula. Desde Pirenópolis, cada grupo salió hacia una esquina del cuadrilátero de 14.400 kilómetros cuadrados que se iba a demarcar, con la [[Chapada dos Veadeiros|/destinations/chapada-dos-veadeiros-national-park]] al norte. Morize hallaba la posición por las estrellas, anotaba el tiempo y montaba la cámara. Hay fotos suyas de la llegada a Catalão, del puente sobre el río das Almas, en Pirenópolis, y del campamento en la Lagoa Feia, en Formosa.
+La commission transportait près de dix tonnes de bagages à dos de mulet. De Pirenópolis, chaque équipe partit vers un coin du quadrilatère de 14 400 kilomètres carrés à délimiter, avec la [[Chapada dos Veadeiros|/destinations/chapada-dos-veadeiros-national-park]] au nord. Morize trouvait la position par les étoiles, notait le temps et installait son appareil. On a de lui des photos de l'arrivée à Catalão, du pont sur le rio das Almas, à Pirenópolis, et du campement de la Lagoa Feia, à Formosa.
 @s chuva
 1912: a chuva em Passa Quatro
 1912: rain at Passa Quatro
@@ -106,11 +123,19 @@ Morize ensinava física experimental na Escola Politécnica e fez a sua tese de 
 Morize taught experimental physics at the Polytechnic School, and his thesis of 1898 was on X-rays, discovered not long before. In 1908, on the death of Cruls, he became director of the observatory. He worked to set up a network of weather stations across the country.
 Morize enseñaba física experimental en la Escuela Politécnica, y su tesis de 1898 trató de los rayos X, descubiertos poco antes. En 1908, con la muerte de Cruls, pasó a dirigir el observatorio. Se ocupó de crear una red de estaciones del tiempo por el país.
 Morize enseignait la physique expérimentale à l'École polytechnique, et sa thèse de 1898 porta sur les rayons X, découverts peu avant. En 1908, à la mort de Cruls, il prit la direction de l'observatoire. Il s'employa à créer un réseau de stations météorologiques dans le pays.
+O tempo já o ocupava havia muito. Em 1888 fixou as posições das estações de meteorologia ao longo da estrada de ferro Pedro II, e em 1889 escreveu um esboço do clima do Brasil para a Exposição Universal de Paris. Um decreto de 1909 deu ao observatório a tarefa de cobrir o país inteiro.
+The weather had long been on his mind. In 1888 he fixed the positions of the weather stations along the Pedro II railway, and in 1889 he wrote an outline of the climate of Brazil for the Universal Exhibition in Paris. A decree of 1909 gave the observatory the task of covering the whole country.
+El tiempo lo ocupaba desde hacía mucho. En 1888 fijó las posiciones de las estaciones de meteorología a lo largo del ferrocarril Pedro II, y en 1889 escribió un esbozo del clima de Brasil para la Exposición Universal de París. Un decreto de 1909 encargó al observatorio cubrir todo el país.
+Le temps qu'il fait l'occupait depuis longtemps. En 1888, il fixa les positions des stations météorologiques le long du chemin de fer Pedro II, et en 1889 il écrivit une esquisse du climat du Brésil pour l'Exposition universelle de Paris. Un décret de 1909 confia à l'observatoire la tâche de couvrir tout le pays.
+O observatório ficava num morro no centro do Rio e estava em mau estado. Em 1910, uma janela despencou na rua, e o susto ajudou a decidir a mudança. Na pedra fundamental da nova sede, em São Cristóvão, em 1913, Morize defendeu a ciência feita por curiosidade, sem utilidade marcada.
+The observatory stood on a hill in the centre of Rio and was in poor repair. In 1910 a window fell into the street, and the fright helped to settle the question of moving. In 1913, when the foundation stone of the new building was laid in São Cristóvão, Morize defended science done out of curiosity, with no use fixed in advance.
+El observatorio estaba en un cerro del centro de Río y en mal estado. En 1910, una ventana se desplomó en la calle, y el susto ayudó a decidir la mudanza. En la primera piedra de la nueva sede, en São Cristóvão, en 1913, Morize defendió la ciencia hecha por curiosidad, sin utilidad fijada de antemano.
+L'observatoire se trouvait sur une colline du centre de Rio, en mauvais état. En 1910, une fenêtre tomba dans la rue, et la frayeur aida à décider le déménagement. À la pose de la première pierre du nouveau siège, à São Cristóvão, en 1913, Morize défendit la science faite par curiosité, sans utilité fixée d'avance.
 Em 1912, preparou tudo para um eclipse total em Passa Quatro, no sul de Minas. Vieram astrônomos de fora. Choveu, e ninguém viu nada.
 In 1912 he prepared everything for a total eclipse at Passa Quatro, in the south of Minas Gerais. Astronomers came from abroad. It rained, and nobody saw a thing.
 En 1912 preparó todo para un eclipse total en Passa Quatro, en el sur de Minas Gerais. Vinieron astrónomos de fuera. Llovió, y nadie vio nada.
 En 1912, il prépara tout pour une éclipse totale à Passa Quatro, dans le sud du Minas Gerais. Des astronomes vinrent de l'étranger. Il plut, et personne ne vit rien.
-@s sobral foto stats
+@s sobral stats
 29 de maio de 1919: cinco minutos em Sobral
 29 May 1919: five minutes at Sobral
 29 de mayo de 1919: cinco minutos en Sobral
@@ -123,6 +148,27 @@ Os ingleses mediriam a posição das estrelas. Os brasileiros queriam saber do q
 The British would measure the position of the stars. The Brazilians wanted to know what the Sun's corona is made of. The largest of the three spectrographs recorded nothing, probably because the plates were loaded wrongly. The two smaller ones worked, and the photographs showed a great flame on the edge of the Sun. The [[answer about Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] came from the British plates, months later. The British report thanked Morize by name.
 Los ingleses medirían la posición de las estrellas. Los brasileños querían saber de qué está hecha la corona del Sol. El mayor de los tres espectrógrafos no registró nada, probablemente porque las placas se colocaron mal. Los dos menores funcionaron, y las fotos mostraron una gran llamarada en el borde del Sol. La [[respuesta sobre Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] vino de las placas inglesas, meses después. El informe británico agradeció a Morize por su nombre.
 Les Anglais devaient mesurer la position des étoiles. Les Brésiliens voulaient savoir de quoi est faite la couronne du Soleil. Le plus grand des trois spectrographes n'enregistra rien, sans doute parce que les plaques avaient été mal placées. Les deux petits fonctionnèrent, et les photos montrèrent une grande flamme au bord du Soleil. La [[réponse sur Einstein|/duel-of-ideas/newton-einstein-sobral-eclipse]] vint des plaques anglaises, des mois plus tard. Le rapport britannique remercia Morize nommément.
+@s praca
+Contando os segundos em voz alta
+Counting the seconds aloud
+Contando los segundos en voz alta
+Compter les secondes à voix haute
+Os brasileiros montaram os aparelhos na praça da igreja do Patrocínio. Lélio Gama avisou quando o Sol sumiu e foi contando os segundos em voz alta. Morize fez seis fotos numa luneta que tinha voltado sem uso de Passa Quatro, com o obturador falhando. Allyrio de Mattos cuidou da luneta maior. Domingos Costa e Theophilo Lee ficaram nos espectrógrafos.
+The Brazilians set up their instruments in the square of the church of Patrocínio. Lélio Gama called out when the Sun vanished and went on counting the seconds aloud. Morize took six photographs with a telescope that had come back unused from Passa Quatro, its shutter playing up. Allyrio de Mattos looked after the larger telescope. Domingos Costa and Theophilo Lee were at the spectrographs.
+Los brasileños montaron los aparatos en la plaza de la iglesia del Patrocínio. Lélio Gama avisó cuando el Sol desapareció y fue contando los segundos en voz alta. Morize hizo seis fotos con un anteojo que había vuelto sin uso de Passa Quatro, con el obturador fallando. Allyrio de Mattos se ocupó del anteojo mayor. Domingos Costa y Theophilo Lee estaban en los espectrógrafos.
+Les Brésiliens installèrent leurs instruments sur la place de l'église du Patrocínio. Lélio Gama annonça la disparition du Soleil et compta les secondes à voix haute. Morize prit six photos avec une lunette revenue de Passa Quatro sans avoir servi, l'obturateur capricieux. Allyrio de Mattos s'occupait de la grande lunette. Domingos Costa et Theophilo Lee étaient aux spectrographes.
+Três dias antes, Morize e Rosa tinham feito bodas de prata, com missa e discurso. A volta levou um mês: trem até Camocim, navio, e o Rio em 11 de julho.
+Three days earlier Morize and Rosa had celebrated their silver wedding, with a mass and a speech. The journey home took a month: train to Camocim, ship, and Rio on 11 July.
+Tres días antes, Morize y Rosa habían celebrado las bodas de plata, con misa y discurso. La vuelta llevó un mes: tren hasta Camocim, barco, y Río el 11 de julio.
+Trois jours plus tôt, Morize et Rosa avaient fêté leurs noces d'argent, avec messe et discours. Le retour prit un mois : train jusqu'à Camocim, bateau, et Rio le 11 juillet.
+As imagens não renderam uma descoberta. Ficaram esquecidas em caixas na biblioteca do observatório até que, em 2015, foram restauradas e postas na internet. Em Sobral, a praça tem desde 1999 um Museu do Eclipse.
+The images did not lead to a discovery. They lay forgotten in boxes in the observatory library until, in 2015, they were restored and put on the internet. In Sobral, the square has had an Eclipse Museum since 1999.
+Las imágenes no dieron un descubrimiento. Quedaron olvidadas en cajas en la biblioteca del observatorio hasta que, en 2015, se restauraron y se pusieron en internet. En Sobral, la plaza tiene desde 1999 un Museo del Eclipse.
+Les images ne donnèrent pas de découverte. Elles restèrent oubliées dans des boîtes à la bibliothèque de l'observatoire jusqu'à leur restauration, en 2015, et leur mise en ligne. À Sobral, la place abrite depuis 1999 un musée de l'Éclipse.
+Morize mandou cópias a Charles Perrine, que dirigia o observatório de Córdoba, na Argentina. Ele as achou esplêndidas. Era isso também que o chefe da comissão queria: mostrar aos de fora que ali se fazia ciência séria.
+Morize sent copies to Charles Perrine, who ran the observatory at Córdoba, in Argentina. He found them splendid. That too was what the head of the commission wanted: to show outsiders that serious science was done there.
+Morize envió copias a Charles Perrine, que dirigía el observatorio de Córdoba, en Argentina. Le parecieron espléndidas. También eso quería el jefe de la comisión: mostrar a los de fuera que allí se hacía ciencia seria.
+Morize envoya des copies à Charles Perrine, directeur de l'observatoire de Córdoba, en Argentine. Celui-ci les trouva splendides. C'est aussi ce que voulait le chef de la commission : montrer aux étrangers que l'on faisait là une science sérieuse.
 @stats
 1892 | o ano em que partiu com Cruls para o Planalto Central | the year he left with Cruls for the Central Plateau | el año en que partió con Cruls hacia la Meseta Central | l'année où il partit avec Cruls pour le Plateau central
 14 | dias de viagem do Rio a Sobral, em 1919 | days from Rio to Sobral in 1919 | días de viaje de Río a Sobral, en 1919 | jours de voyage de Rio à Sobral, en 1919
@@ -146,6 +192,10 @@ Por que o espectrógrafo maior falhou. O próprio Morize supôs que as chapas fo
 Why the largest spectrograph failed. Morize himself supposed that the plates had been loaded wrongly.
 Por qué falló el espectrógrafo mayor. El propio Morize supuso que las placas se colocaron mal.
 Pourquoi le plus grand spectrographe échoua. Morize lui-même supposa que les plaques avaient été mal placées.
+Quando ele virou diretor do observatório. Cruls morreu em 1908; uma nota do IBGE dá a posse em dezembro de 1909.
+When he became director of the observatory. Cruls died in 1908; a note by the IBGE dates the appointment to December 1909.
+Cuándo pasó a ser director del observatorio. Cruls murió en 1908; una nota del IBGE sitúa el nombramiento en diciembre de 1909.
+Quand il devint directeur de l'observatoire. Cruls mourut en 1908 ; une note de l'IBGE date la nomination de décembre 1909.
 @espec
 Que o Brasil teria testado Einstein se tivesse mais instrumentos. A comissão foi estudar a coroa, e não se conhece um plano nesse sentido.
 That Brazil would have tested Einstein with better instruments. The commission went to study the corona, and no such plan is known.
@@ -216,8 +266,9 @@ Parce qu'il réunit le ciel et la route : il mesura l'intérieur du pays par les
 @botoes
 /explorers/luiz-cruls | Luiz Cruls e a missão do Planalto Central | Luiz Cruls and the Central Plateau mission | Luiz Cruls y la misión de la Meseta Central | Luiz Cruls et la mission du Plateau central
 /duel-of-ideas/newton-einstein-sobral-eclipse | Newton, Einstein e o eclipse de Sobral | Newton, Einstein and the Sobral eclipse | Newton, Einstein y el eclipse de Sobral | Newton, Einstein et l'éclipse de Sobral
+/destinations/chapada-dos-veadeiros-national-park | Chapada dos Veadeiros, no Planalto Central | Chapada dos Veadeiros, on the Central Plateau | Chapada dos Veadeiros, en la Meseta Central | La Chapada dos Veadeiros, sur le Plateau central
 @fontes
-Gazeta de Física, artigos sobre Morize e sobre Sobral (2019); Universidade de St Andrews, história da Academia Brasileira de Ciências; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre o Observatório Nacional e Sobral.
-Gazeta de Física, articles on Morize and on Sobral (2019); University of St Andrews, history of the Brazilian Academy of Sciences; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, on the National Observatory and Sobral.
-Gazeta de Física, artículos sobre Morize y sobre Sobral (2019); Universidad de St Andrews, historia de la Academia Brasileña de Ciencias; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre el Observatorio Nacional y Sobral.
-Gazeta de Física, articles sur Morize et sur Sobral (2019) ; université de St Andrews, histoire de l'Académie brésilienne des sciences ; Revista Brasileira de Geografia (IBGE) ; Pesquisa Fapesp, sur l'Observatoire national et Sobral.
+Gazeta de Física, artigos sobre Morize e sobre Sobral (2019); Universidade de St Andrews, história da Academia Brasileira de Ciências; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre o Observatório Nacional e Sobral; Arquivo Público do Distrito Federal, fotos da Comissão Cruls.
+Gazeta de Física, articles on Morize and on Sobral (2019); University of St Andrews, history of the Brazilian Academy of Sciences; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, on the National Observatory and Sobral; Public Archive of the Federal District, photographs of the Cruls Commission.
+Gazeta de Física, artículos sobre Morize y sobre Sobral (2019); Universidad de St Andrews, historia de la Academia Brasileña de Ciencias; Revista Brasileira de Geografia (IBGE); Pesquisa Fapesp, sobre el Observatorio Nacional y Sobral; Archivo Público del Distrito Federal, fotos de la Comisión Cruls.
+Gazeta de Física, articles sur Morize et sur Sobral (2019) ; université de St Andrews, histoire de l'Académie brésilienne des sciences ; Revista Brasileira de Geografia (IBGE) ; Pesquisa Fapesp, sur l'Observatoire national et Sobral ; Archives publiques du District fédéral, photos de la commission Cruls.
