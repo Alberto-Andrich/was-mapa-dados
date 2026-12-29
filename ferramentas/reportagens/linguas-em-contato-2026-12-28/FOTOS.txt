@@ -15,7 +15,7 @@ página: https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.jpg
 crédito: autor desconhecido / Wikimedia Commons, domínio público
 original: 2741 x 2225
 chave: Malinche_Tlaxcala-85cec1ae
-já no repositório: 1600
+já no repositório: 1600, 800
 
 [tupaia]
 arquivo: A Maori man and Joseph Banks exchanging a crayfish for a piece of cloth, c. 1769.jpg
@@ -31,7 +31,7 @@ página: https://commons.wikimedia.org/wiki/File:Lewis_and_clark-expedition.jpg
 crédito: Charles Marion Russell, 1905 / Wikimedia Commons, domínio público
 original: 3000 x 2346
 chave: Lewis_and_clark-expedition-dc66a67a
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [barcelos]
 arquivo: Vila de Barcelos, Rio Negro.jpg
@@ -47,7 +47,7 @@ página: https://commons.wikimedia.org/wiki/File:Demostraci%C3%B3n_de_silbo_gome
 crédito: Diego Delso / Wikimedia Commons, CC BY-SA 3.0
 original: 2451 x 4017
 chave: Demostraci_n_de_silbo_gomero__La_Gomera__Espa_a__2012-12-14_-100fd0e1
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [eliot]
 arquivo: Houghton AC6 Eℓ452 663m - John Eliot, 1663, title.jpg
@@ -55,7 +55,7 @@ página: https://commons.wikimedia.org/wiki/File:Houghton_AC6_E%E2%84%93452_663m
 crédito: John Eliot, 1663, Houghton Library, Harvard / Wikimedia Commons, domínio público
 original: 2397 x 3161
 chave: Houghton_AC6_E_452_663m_-_John_Eliot__1663__title-3a5d49e6
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [crowther]
 arquivo: Bishop Samuel Ajayi Crowther.png

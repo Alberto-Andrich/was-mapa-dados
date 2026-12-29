@@ -7,7 +7,7 @@ página: https://commons.wikimedia.org/wiki/File:Plato_Putorana_01.jpg
 crédito: jxandreani / Wikimedia Commons, CC BY 2.0
 original: 2791 x 1676
 chave: Plato_Putorana_01-ec4b1db3
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [dunk]
 arquivo: Dunkleosteus terrelli - Cleveland Museum of Natural History - 2014-12-26 (21137540331).jpg
@@ -15,7 +15,7 @@ página: https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_-_Clevela
 crédito: Tim Evanson / Wikimedia Commons, CC BY-SA 2.0
 original: 2500 x 1667
 chave: Dunkleosteus_terrelli_-_Cleveland_Museum_of_Natural_History_-11330d8
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [gubbio]
 arquivo: LWA with Walt.JPG
@@ -47,7 +47,7 @@ página: https://commons.wikimedia.org/wiki/File:Dinornis1387.jpg
 crédito: autor desconhecido / Wikimedia Commons, domínio público
 original: 2268 x 2820
 chave: Dinornis1387-ca79131
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [tilacino]
 arquivo: Thylacinus.jpg
@@ -55,7 +55,7 @@ página: https://commons.wikimedia.org/wiki/File:Thylacinus.jpg
 crédito: Baker; E.J. Keller / Wikimedia Commons, domínio público
 original: 728 x 486
 chave: Thylacinus-fc44627c
-já no repositório: não, gerar
+já no repositório: 1600, 800
 
 [ball]
 arquivo: Ball's Pyramid North.jpg
@@ -63,4 +63,4 @@ página: https://commons.wikimedia.org/wiki/File:Ball's_Pyramid_North.jpg
 crédito: Fanny Schertzer / Wikimedia Commons, CC BY-SA 4.0
 original: 1992 x 1992
 chave: Ball_s_Pyramid_North-bfd30854
-já no repositório: não, gerar
+já no repositório: 1600, 800
