@@ -1003,3 +1003,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 12h10 a 12h23: desenhos do relato do Silvio, com o rosto dele (duas fotos do perfil como referência): cena 2 de frente, tensa, com a frente do rádio virada para o rosto; cena 3 com ele em primeiro plano; roupa toda alaranjada em todas; um retrato com o helicóptero ao fundo. Ele gera no ChatGPT e manda.
 - 29/12, 12h25: cinco desenhos do relato do Silvio entregues (a barraca, a saída com o rádio, os três na neve, o helicóptero, dentro da barraca). Página montada fora do ar; falta a leitura dele e do Silvio.
 - 29/12, 12h26: ícone da série de relatos: caderno de expedição (A), em `v1/icones-cabecalho/relatos-1.svg`.
+- 29/12, 12h35: REGRA DE RESPOSTA, permanente: primeiro responder a ele; depois tomar as providências; depois dar uma nova resposta com o resultado. Toda resposta começa com a data e a hora. Levar para todos os prompts.
+- 29/12, 12h35: relato do Silvio: o Alberto leu e aprovou; o Silvio leu e não pediu mudança. PODE PUBLICAR; depois ele manda a página publicada ao Silvio, e o que ele pedir a gente muda.
+- 29/12, 12h35: Aconcágua: decolagem em Horcones, heliponto ao lado da base dos guarda-parques; porta aberta da decolagem ao pouso. Vai mandar fazer os 4 desenhos.
