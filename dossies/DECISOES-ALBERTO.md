@@ -1023,3 +1023,10 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 15h51: páginas "Destaques do Plantão" e "Notícias anteriores": ficam com o mesmo ícone do Plantão (antena). PODE ir ao oficial.
 - 29/12, 15h52: perfil próprio de Oleg e Sophie Bely (/explorers/oleg-and-sophie-belly): FORA por enquanto; material guardado, sem publicar. Podem ser citados no perfil do Igor. Só volta com a palavra do Alberto. Não perguntar nem apressar.
 - 29/12, 15h56: Flávio Leão está vivo e bem: vai na lista dos exploradores de hoje. O Alberto tem material para o perfil dele e vai mandar.
+
+## 29/12/2026, 16h16
+- Foto `ari_20130325_080126_IMG_9540.jpg` (Aconcágua): a fotógrafa é Amanda Richter. Pode usar, com o crédito "Amanda Richter / WAS".
+- Aconcágua: o Horacio não lê o texto antes. O Alberto tem foto dele na porta ou com a câmera e vai mandar.
+- Uyuni, versão 4: ainda não leu. Marrakech e Coworka: sem decisão.
+- Autorizou o desvio do perfil tirado do ar para o do Igor. No oficial em 29/12, com `v1/site/fora-1.0.1.js` e `mapa-aventura-v116.js`. O item continua publicado no CMS, porque 2 livros e 6 destinos apontam para ele: quem fecha a página é o porteiro.
+- Lição: publicar o espelho só depois do PRONTO. Um endereço novo aberto antes fica guardado como "não existe" no navegador; nesse caso, usar número de versão novo.
