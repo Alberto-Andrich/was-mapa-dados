@@ -1001,3 +1001,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 11h41: Aconcágua: ele respondeu às perguntas 1 e 2 e a parte da 3. O texto dele está no pacote particular, até ele aprovar o relato.
 - 29/12, 12h06: Aconcágua: ele respondeu às perguntas que faltavam. Pode citar o Celso Cavallini, com link para o perfil dele. Texto 1 escrito, à espera do ok dele (pacote particular).
 - 29/12, 12h10 a 12h23: desenhos do relato do Silvio, com o rosto dele (duas fotos do perfil como referência): cena 2 de frente, tensa, com a frente do rádio virada para o rosto; cena 3 com ele em primeiro plano; roupa toda alaranjada em todas; um retrato com o helicóptero ao fundo. Ele gera no ChatGPT e manda.
+- 29/12, 12h25: cinco desenhos do relato do Silvio entregues (a barraca, a saída com o rádio, os três na neve, o helicóptero, dentro da barraca). Página montada fora do ar; falta a leitura dele e do Silvio.
+- 29/12, 12h26: ícone da série de relatos: caderno de expedição (A), em `v1/icones-cabecalho/relatos-1.svg`.
