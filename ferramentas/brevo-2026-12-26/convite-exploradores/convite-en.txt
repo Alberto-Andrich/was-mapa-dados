@@ -106,4 +106,4 @@ Unsubscribe:
 {{ unsubscribe }}
 
 World Adventure Society
-[ENDEREÇO DA WAS]
+Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brazil

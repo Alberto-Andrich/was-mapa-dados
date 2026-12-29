@@ -6,7 +6,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://www.worldadventuresociety.org'
 IMG = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'
 MAPA, GUIAS, FOTO = '/world/adventure-map', '/guias-de-destino', '/world/one-photo-one-story'
-ENDERECO = '[ENDEREÇO DA WAS]'
+ENDERECO = 'Rua Professor Estevão Pinto, 680 / 201-C, Serra, Belo Horizonte, MG, 30220-060, Brasil'
 
 T = {
  'pt': dict(lang='pt-BR', base='', assunto='O novo portal da WAS está no ar',

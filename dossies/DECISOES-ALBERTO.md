@@ -1041,3 +1041,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 17h30: Eduardo Nery: documentos ENVIADOS por ele para a revisão jurídica (autorização de uso e Convite aos Exploradores). Até a resposta, seguem travados: envio do convite e abertura dos formulários de colaboradores.
 - 29/12, 17h40: pedido ao suporte do GitHub ENVIADO pelo Alberto (limpar as cópias guardadas depois da limpeza do histórico). A resposta chega no e-mail dele. Nunca usar a opção "Deletes" do formulário: ela apaga o repositório inteiro.
 - 29/12, 17h44: relato "Soterrados no gelo da Antártica" ENVIADO pelo Alberto ao Silvio Martins para revisão. Correções dele: aplicar nas 4 línguas antes da última publicação (31/12, 14h).
+- 29/12, 17h46: endereço oficial da WAS PODE APARECER em público (ele vai se mudar de lá). Posto nos e-mails da abertura e do convite, nas 4 línguas (`ferramentas/brevo-2026-12-26/`). No site, falta escolher as páginas.
