@@ -1021,3 +1021,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 14h34: crédito das fotos dele: "Alberto Andrich / WAS". Capa de Porto Jofre: foto dele, feita na região de Porto Jofre, novembro de 2020.
 - 29/12, 14h35: PLANTÃO, ajustes: o destaque principal é sempre o último; embaixo, o penúltimo e o antepenúltimo; troca sozinho; "Destaques anteriores" só quando houver mais de 3, com página própria, em ordem cronológica e com filtros; "Notícias anteriores" não rola, é limitada pela altura da coluna de Hoje, com "Ver todas" para uma página com todas e os filtros.
 - 29/12, 15h51: páginas "Destaques do Plantão" e "Notícias anteriores": ficam com o mesmo ícone do Plantão (antena). PODE ir ao oficial.
+- 29/12, 15h52: perfil próprio de Oleg e Sophie Bely (/explorers/oleg-and-sophie-belly): FORA por enquanto; material guardado, sem publicar. Podem ser citados no perfil do Igor. Só volta com a palavra do Alberto. Não perguntar nem apressar.
+- 29/12, 15h56: Flávio Leão está vivo e bem: vai na lista dos exploradores de hoje. O Alberto tem material para o perfil dele e vai mandar.

@@ -388,6 +388,7 @@ const PERFIS_FORA = new Map(Object.entries({
   'autores/tatiana-zanardi': '/world/one-photo-one-story',
   'explorers/igor-bely': '/aventureiros-e-exploradores/igor-bely',   // 28/12/2026, pedido do Alberto: ficam só em Exploradores WAS; os links das páginas passam a levar ao perfil da WAS
   'explorers/beto-pandiani': '/aventureiros-e-exploradores/beto-pandiani',
+  'explorers/oleg-and-sophie-belly': '/aventureiros-e-exploradores/igor-bely',   // 29/12/2026, decisão do Alberto: perfil fora por enquanto
 }));
 // 27/12/2026, 23h20, pedido do Alberto: todas as páginas de staff e de parceiros institucionais fora do ar (guardadas no CMS, em rascunho; cópia particular com ele). Algumas podem voltar: para voltar uma família, tirar o nome dela daqui; para uma página só, pôr uma exceção, ex.: /^(?:staff|parceiros-institucionais\/(?!day-off$))/i
 const FAMILIAS_FORA = /^(?:staff|parceiros-institucionais)\//i;
