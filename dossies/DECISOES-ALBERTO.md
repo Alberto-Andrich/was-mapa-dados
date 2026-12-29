@@ -1020,3 +1020,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 14h32: capa de Porto Jofre: foto dele (aa_20201127_132845), enviada no chat. Perguntado o lugar.
 - 29/12, 14h34: crédito das fotos dele: "Alberto Andrich / WAS". Capa de Porto Jofre: foto dele, feita na região de Porto Jofre, novembro de 2020.
 - 29/12, 14h35: PLANTÃO, ajustes: o destaque principal é sempre o último; embaixo, o penúltimo e o antepenúltimo; troca sozinho; "Destaques anteriores" só quando houver mais de 3, com página própria, em ordem cronológica e com filtros; "Notícias anteriores" não rola, é limitada pela altura da coluna de Hoje, com "Ver todas" para uma página com todas e os filtros.
+- 29/12, 15h51: páginas "Destaques do Plantão" e "Notícias anteriores": ficam com o mesmo ícone do Plantão (antena). PODE ir ao oficial.
