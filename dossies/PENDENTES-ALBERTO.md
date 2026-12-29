@@ -54,6 +54,11 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 163 | **Alta** (até 30/12) | 28/12 18h | Menu Exploradores em três colunas (aprovado): falta dizer em que grupo fica cada pessoa da WAS (Exploradores, Mestres, Referências, Especialistas, Documentaristas, Autores, Fotógrafos). Proposta no chat do lembrete de 28/12 14h | Confirmar ou corrigir a lista nome a nome |
 | 170 | **Alta** (até 29/12) | 28/12 18h45 | Perguntas do WAS Inicial 81: menu dos exploradores; 8 perfis fora da lista; João e Vicente leem as páginas; quem não mandar retrato até 30/12; fotos de Arthur, Cristian, Mike e Ruver (13 a 16) | Responder no chat 81, pelo número |
 | 171 | **Alta** (até 29/12) | 28/12 18h45 | Listas de embaixadores em Quem somos e Onde estamos: uma decisão explicada no chat 81 | Responder no chat 81 |
+| 174 | **Alta** (29/12, até 18h) | 29/12 02h | Limpeza do GitHub: só com a ordem escrita dele | Dar a ordem ou deixar para depois de 2/1 |
+| 175 | **Alta** (29/12) | 29/12 02h | Celso: parágrafo do Aconcágua, cargo e anos na WAS, subtítulo, Sanner Moraes ou Oliveira | Responder |
+| 176 | **Alta** (29/12) | 29/12 02h | Guias de fauna: escolher três (prontos: Porto Jofre, Gombe, Andasibe) | Escolher |
+| 177 | Média | 29/12 02h | Mestres: nome, ícone, vivos, grupo da WAS. Página no espelho: /world/masters | Olhar e responder |
+| 178 | Média | 29/12 02h | Relatos (Silvio, Uyuni, Aconcágua), leitores das reportagens, pedidos às emissoras, duelo dos Maasai, foto de Yeda Pessoa de Castro | Responder pela lista do chat 81 |
 | 172 | Média (até 30/12) | 28/12 18h45 | Links úteis: olhar a prévia, ícone (1, 2 ou 3) e o Portal Consular do Itamaraty | Olhar e responder no chat 81 |
 | 173 | **Alta** (quando o WhatsApp voltar) | 28/12 18h45 | 13 mensagens aos exploradores, prontas em arquivo no chat 81; começar por Kodja, João Allievi e Chicco | Mandar uma a uma |
 
