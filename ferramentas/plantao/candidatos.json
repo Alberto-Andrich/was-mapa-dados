@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29T17:17+00:00",
+ "gerado": "2026-12-29T21:26+00:00",
  "status": {
   "sd-sci": "ok 32 de 60",
   "sd-env": "ok 24 de 60",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "6d406494d1",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The EUDR is set to commence. Here’s what it will do.",
+   "link": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+   "data": "2026-12-29T17:55:17+00:00",
+   "desc": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection, according to Fyfe Strachan, policy lead at the investigative nonprofit Earthsight. She joins the Mongabay Newscast this week to explain the positives of the new law and […]",
+   "img": ""
+  },
+  {
+   "id": "a86f393329",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+   "link": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+   "data": "2026-12-29T17:25:59+00:00",
+   "desc": "Record deforestation drops collide with a rightward regional shift, toxic rivers and a brewing super El Niño.",
+   "img": ""
+  },
   {
    "id": "61a932a5bb",
    "feed": "mongabay",
@@ -798,30 +822,6 @@
    "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
    "data": "2026-12-25T04:37:44+00:00",
    "desc": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou […]",
-   "img": ""
-  },
-  {
-   "id": "fb2e054d8f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Giant dung beetles help chimpanzees regenerate rainforests",
-   "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-   "data": "2026-12-25T04:26:48+00:00",
-   "desc": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, […]",
-   "img": ""
-  },
-  {
-   "id": "e2e21cfde8",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-   "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
-   "data": "2026-12-24T22:55:12+00:00",
-   "desc": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For those tracking human-elephant coexistence […]",
    "img": ""
   },
   {
