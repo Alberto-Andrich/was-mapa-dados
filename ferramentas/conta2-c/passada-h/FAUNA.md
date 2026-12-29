@@ -1,5 +1,5 @@
 # Segunda leitura das línguas: Porto Jofre, Gombe e Andasibe (29/12/2026)
-Li os três guias inteiros nas quatro línguas, no HTML de `ferramentas/cms/fila/destinos-fauna-2026-12-29-1.json`, frase a frase contra o português: corpo, título, resumo, busca, textos alternativos, legendas, fontes e dados estruturados. Sem busca na web. As trocas estão em `FAUNA-TROCAS.json`; nada foi aplicado.
+Li os três guias inteiros nas quatro línguas, no HTML de `ferramentas/cms/fila/destinos-fauna-2026-12-29-1.json`, frase a frase contra o português: corpo, título, resumo, busca, textos alternativos, legendas, fontes e dados estruturados. Sem busca na web. As trocas estão em `FAUNA-TROCAS.json`; nada foi aplicado. Outro leitor conferiu as 65: **PODE**, com 2 redações acertadas (já no arquivo).
 
 ## Veredito
 | Guia | Inglês | Espanhol | Francês |

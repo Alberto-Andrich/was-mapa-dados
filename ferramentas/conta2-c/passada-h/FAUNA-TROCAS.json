@@ -42,7 +42,7 @@
   "gravidade": "lingua",
   "motivo": "\"lo estudiaron\" não concorda com \"casos raros\", e \"darles\" fica sem referente",
   "antes": "Son casos raros, y quienes lo estudiaron relacionan el riesgo con darles comida.",
-  "depois": "Son casos raros, y quienes estudiaron este caso relacionan el riesgo con dar comida a los jaguares."
+  "depois": "Son ataques raros, y quienes estudiaron el caso relacionan el riesgo con dar comida a los jaguares."
  },
  {
   "slug": "porto-jofre-jaguars",
@@ -357,7 +357,7 @@
   "gravidade": "erro",
   "motivo": "\"repris\" é \"retomado\"; os sacos são recolhidos",
   "antes": "c’est interdit et repris à l’arrivée",
-  "depois": "ils sont interdits et confisqués à l’arrivée"
+  "depois": "c’est interdit dans le pays et confisqué à l’arrivée"
  },
  {
   "slug": "gombe-chimpanzees",

@@ -1,6 +1,6 @@
 # Segurança: fontes que não tinham abrido (Conta 2 H, 29/12/2026)
 Nada foi gravado no site. "Texto de hoje" = cópia mais nova do CMS mais a fila `seguranca-29-guias.json`. **Não vi o CMS.**
-**Uma troca, em Hunza, nas 4 línguas:** `TROCAS-SEGURANCA-H.json` (cada "antes" existe uma vez no texto de hoje, conferido por script).
+**Uma troca, em Hunza, nas 4 línguas:** `TROCAS-SEGURANCA-H.json` (cada "antes" existe uma vez no texto de hoje, conferido por script). Segunda leitura por quem não escreveu: **PODE**; o ajuste que ela pediu ("a estrada pode fechar de novo") já entrou.
 
 | Página | Veredito | O que li hoje | Fonte, data da página e da cópia |
 |---|---|---|---|

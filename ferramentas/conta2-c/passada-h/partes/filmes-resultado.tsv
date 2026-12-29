@@ -1,0 +1,242 @@
+id	veredito	titulo_visto	como_leu	observacao	substituto
+fapesp-diario-de-bordo	CERTO	Diário de Bordo	WebFetch do endereço da lista	expedição Amaryllis; vídeos não aparecem embutidos, há link para o canal no YouTube; player não visto	
+serra-do-araca	CERTO	Diários de Campo: Serra do Aracá	WebFetch do endereço da lista	5 reportagens com vídeo no YouTube	
+gago-coutinho-almirante	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+gago-coutinho-homens-e-avioes	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+primeiro-voo-lisboa-rio	CERTO	Cinquentenário do 1º Voo Lisboa – Rio de Janeiro – RTP Arquivos	navegador	ficha do programa (00:18:47); player não aparece sob o aviso de cookies, não aceito	
+serpa-pinto-rtp	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+infante-de-sagres	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+a-grande-aventura	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+passagem-para-o-indico	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+mares-nunca-dantes	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+de-portugal-a-india	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+vulcao-nao-para	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+vulcoes-e-baleeiros	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+baleia-a-vista	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+missao-acores	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+ilhas-de-bruma	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+o-mar-e-a-terra	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+biologia-maritima	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+lynx-pardinus	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+viagem-philosophica	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+lagrimas-da-amazonia	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+avenida-brasil-rtp	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+tropicalia-rtp	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+acores-prodigio	NÃO ABRIU		WebSearch + WebFetch	arquivos.rtp.pt recusa a ferramenta (client_error em 5 páginas testadas; demais não tentadas); não contornado. Não prova link quebrado	
+hubble-15-years	CERTO	Hubble - 15 years of discovery	WebFetch do endereço da lista	filme de 1h21	
+newtok	CERTO	Newtok	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+artifishal	CERTO	Artifishal	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+a-salmon-nation	CERTO	Laxaþjóð | A Salmon Nation	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+corazon-salado	CERTO	Corazón Salado	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+tribal-waters	CERTO	Tribal Waters	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+undammed	CERTO	Undammed	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+takayna	CERTO	Takayna	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+sea-country	CERTO	Sea Country/Malu Lag	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+the-refuge	CERTO	The Refuge	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+the-fishermans-son	CERTO	The Fisherman’s Son	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+run-to-save-a-watershed	CERTO	Corriendo para salvar una Cuenca	WebFetch do endereço da lista	página oferece o filme (botão Watch, YouTube)	
+cinematografo-dresden	CERTO	Cinematógrafo Brasileiro em Dresden	WebFetch do endereço da lista	vídeo do YouTube na página	
+nautilus-15-years	CERTO	Celebrating 15 Years of Nautilus Live & Ocean Exploration Trust	WebFetch do endereço da lista	YouTube na página	
+noaa-exploration-finest	CERTO	Exploration At Its Finest	WebFetch	player visto	
+deep-sea-dialogues	CERTO	Deep-Sea Dialogues	WebFetch	vídeos para baixar	
+noaa-100-expeditions	CERTO	Voices of Exploration: 100 Expeditions and Counting	WebFetch	player visto	
+alvin-timelapse	CERTO	Timelapse of the Alvin Dive on an Extensive Coral Environment	WebFetch	player visto	
+our-alien-earth	CERTO	Our Alien Earth	WebFetch do endereço da lista	4 episódios	
+other-worlds	CERTO (API)	other-worlds	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+nasa-explorers	CERTO (API)	nasa-explorers	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+jpl-and-the-space-age	CERTO (API)	jpl-and-the-space-age	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+artemis-i-documentary	CERTO (API)	Artemis I: The Documentary	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+cosmic-dawn	CERTO (API)	Cosmic Dawn: The Untold Story of the James Webb Space Telescope	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+moonbound	CERTO (API)	moonbound	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+high-above-down-under	CERTO (API)	high-above-down-under	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+the-traveler	CERTO (API)	the-traveler	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+75-years-of-armstrong	CERTO (API)	75-years-of-armstrong	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+the-color-of-space	CERTO (API)	the-color-of-space	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+far-out	CERTO (API)	far-out	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+down-to-earth	CERTO (API)	down-to-earth	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+elements-of-webb	CERTO (API)	elements-of-webb	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+path-to-the-pad	CERTO	Artemis I: Path to the Pad | NASA+	navegador	4 episódios listados com duração	
+surprisingly-stem	CERTO (API)	surprisingly-stem	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+moon-101	CERTO (API)	moon-101	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+leaders-in-lidar	CERTO (API)	leaders-in-lidar	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+space-out	CERTO (API)	space-out	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+earth-minute	CERTO (API)	earth-minute	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+new-horizons	CERTO (API)	new-horizons	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+sci-girls	CERTO (API)	sci-girls	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+mars-in-a-minute	CERTO (API)	mars-in-a-minute	navegador	série existe com episódios segundo a API do NASA+; página não vista	
+planetary-defenders	CERTO (API)	Planetary Defenders	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+planetary-defenders-exercise	CERTO (API)	Planetary Defenders: This Is Not an Exercise	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+listen-to-the-universe	CERTO (API)	Listen to the Universe	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+journeys-of-apollo	CERTO (API)	The Journeys of Apollo	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+there-was-voyager	CERTO (API)	And Then There Was Voyager	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+hubble-great-telescope	CERTO (API)	Hubble: The Great Space Telescope	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+birth-of-nasa	CERTO (API)	The Birth of NASA Documentary	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+flight-of-apollo-11	CERTO (API)	The Flight of Apollo 11	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+apollo-11-for-all-mankind	CERTO (API)	Apollo 11: For all Mankind	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+apollo-13-home-safe	CERTO (API)	Apollo 13: Home Safe	navegador	publicado segundo a API do próprio NASA+; página e player não vistos	
+fapesp-imeri	NÃO ABRIU		WebFetch (várias tentativas)	limite do serviço de leitura para o site; endereço aparece na busca	
+segredos-da-floresta	NÃO ABRIU		não achei pela busca		
+attenborough-languages-1973	NÃO ABRIU		endereço da lista não apareceu na busca	node/4642 não testado; página oficial da aula 1 abre com vídeo (58:46). Recomendo trocar	https://www.rigb.org/christmas-lectures/watch/1973/the-languages-of-animals
+inner-space-explorer	CERTO	Inner Space Explorer (ft Verena Tunnicliffe)	WebFetch do endereço da lista	YouTube na página	
+amazonia-arqueologia	NÃO ABRIU		WebFetch	a categoria abre, mas a série não aparece no texto (só filtros). Recomendo a página própria, conferida (episódio 1, 56 min)	https://sesctv.org.br/programas-e-series/amazonia-arqueologia-da-floresta
+expedicoes-sesctv	NÃO ABRIU		WebFetch (2 tentativas)	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+interdependence	NÃO ABRIU		WebFetch (2 tentativas)	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+territorios-de-resistencia	NÃO ABRIU		WebFetch (2 tentativas)	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+nos-caminhos-dos-viajantes	CERTO	Nos Caminhos dos Viajantes	WebFetch do endereço da lista	lista 5 episódios; player não visto	
+jalapao-deserto-das-aguas	CERTO	Jalapão: o deserto das águas	WebFetch do endereço da lista	player do YouTube na página	
+pre-historia-brasileira	CERTO	Pré-história brasileira: um tempo a ser descoberto	WebFetch do endereço da lista	vídeo do YouTube na página	
+canion-do-poti	CERTO	Cânion do Poti: o Piauí esculpido pelo tempo	WebFetch do endereço da lista	vídeo do YouTube na página	
+expedicoes-pico-da-bandeira	CERTO	Expedições conquista o Pico da Bandeira	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+expedicoes-noronha	CERTO	Fernando de Noronha 1	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+antartica-caminhos	CERTO	Antártica: uma viagem ao continente gelado	WebFetch do endereço da lista	vídeo do YouTube na página	
+serra-da-capivara-2026	CERTO	Serra da Capivara: A Pré-História em Cena	WebFetch do endereço da lista	vídeo do YouTube na página	
+dinos-araripe	CERTO	Os dinossauros da Chapada do Araripe	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+festa-do-aruana	CERTO	Festa do Aruanã	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+grutas-de-iraquara	CERTO	Expedições apresenta as belezas das grutas de Iraquara	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+ilhas-cagarras	CERTO	A biodiversidade das Ilhas Cagarras	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+sambaquis	CERTO	A pré-história no Brasil e os Sambaquis	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+ibitipoca	CERTO	Parque Estadual de Ibitipoca	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+darwin-tiririca	CERTO	Percorra os Caminhos de Darwin no Parque Estadual Serra da Tiririca	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+rio-de-contas	CERTO	Rio de Contas	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+futuro-do-rio-doce	CERTO	O futuro do Rio doce	WebFetch do endereço da lista	arquivo MP4 na página; player não visto	
+cern-50-years	NÃO ABRIU		não achei pela busca		
+cern-1967	NÃO ABRIU		não achei pela busca	videos.cern.ch não testado; página oficial home.cern abre com o título e indica vídeo	https://home.cern/resources/video/cern/heart-cern-1967
+cern-underground	NÃO ABRIU		não achei pela busca		
+oswaldo-cruz-na-amazonia	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+baniwa-plantas-e-curas	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+saude-velho-chico	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+eu-mais-um-xingu	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+benzeiros-e-canoas	NÃO ABRIU		WebSearch (endereço confirmado no índice)	site videosaude recusa a leitura (client_error nos outros filmes); não tentado; não prova link quebrado	
+conabio-bios	NÃO ABRIU		não achei pela busca		
+origin-of-species-making-theory	CERTO	The Origin of Species: The Making of a Theory	WebFetch	recurso de vídeo, 30:51	
+beak-of-the-finch	NÃO ABRIU		WebSearch	não achei o endereço exato pela busca (páginas antigas de hhmi.org bloqueiam o redirecionamento)	
+day-the-mesozoic-died	CERTO	The Day the Mesozoic Died	WebFetch	player visto	
+guide-gorongosa	CERTO	The Guide: A Biologist in Gorongosa	WebFetch	player visto	
+origin-of-humans	NÃO ABRIU		WebSearch	não achei o endereço exato pela busca (páginas antigas de hhmi.org bloqueiam o redirecionamento)	
+serengeti-laboratory	CERTO	Serengeti: Nature's Living Laboratory	WebFetch	aberto com ?playlist=182500	
+gorongosa-restoration	CERTO	Think Like a Scientist: Gorongosa	WebFetch	aberto com ?playlist=182500	
+tuskless-elephants	NÃO ABRIU		WebSearch	não achei o endereço exato pela busca (páginas antigas de hhmi.org bloqueiam o redirecionamento)	
+gorongosa-biodiversity	NÃO ABRIU		WebSearch	não achei o endereço exato pela busca (páginas antigas de hhmi.org bloqueiam o redirecionamento)	
+birds-of-paradise	CERTO	The Birds – Birds-of-Paradise Project	WebFetch do endereço da lista	botão Watch Video Now	
+arctique-epf	NÃO ABRIU		não achei pela busca	o índice mostra /chaines/cerimes/arctique, que falhou (client_error)	
+antarctique-epf	CERTO	Antarctique	WebFetch do endereço da lista	ficha de documentário em vídeo; player não visto	
+karthala	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+maurice-volcan	NÃO ABRIU		não achei pela busca		
+antartida-isolamento-esa	CERTO	Meet the Experts: Isolation in Antarctica	WebFetch do endereço da lista	vídeo de 05:43	
+meteorites-antarctica	CERTO	An astronaut's perspective on searching meteorites in Antarctica	WebFetch da variante sem www	vídeo 19:09	
+winter-concordia	CERTO	Winter at the Concordia research station in Antarctica	WebFetch da variante esa.int/esatv	vídeo 4:45; o endereço da lista (ESA_Multimedia) não foi aberto	
+eyes-on-the-skies	CERTO	Eyes on the Skies (Full movie) | ESO	navegador	player do YouTube do ESO na página	
+europe-to-the-stars	CERTO	Europe to the Stars (Full movie)	WebFetch	aberto em eso.org sem www; vídeo disponível	
+na-sombra-do-buraco-negro	CERTO	Na sombra do buraco negro	WebFetch	player visto	
+alma-em-busca-das-origens	CERTO	O filme ALMA - Em Busca das Nossas Origens Cósmicas	WebFetch	aberto com ?lang no fim	
+muse-maquina-do-tempo	CERTO	MUSE, a Máquina do Tempo Cósmica	WebFetch	aberto em elt.eso.org/public/portugal (player não visto); a versão em inglês em eso.org tem vídeo	
+chasing-starlight	CERTO	Top 5 science results of the last 25 years | Chasing Starlight 1	WebFetch	é o episódio 1; aberto em eso.org sem www	
+vlt-tale	CERTO	ESO Movie 08: The VLT Tale	WebFetch	player visto	
+esclaves-tromelin	NÃO ABRIU		não achei pela busca		
+archeologue-bulldozer	NÃO ABRIU		WebFetch (2 tentativas)	erro da ferramenta (client_error); não prova link quebrado; endereço aparece na busca	
+do-colo-da-terra	CERTO	Do colo da Terra	WebFetch do endereço da lista	player não visto (só menus no texto); sem aviso de indisponível	
+o-jabuti-e-a-anta	CERTO	O jabuti e a anta	WebFetch do endereço da lista	player não visto (só menus no texto); sem aviso de indisponível	
+krenak	CERTO	Krenak	WebFetch do endereço da lista	player não visto (só menus no texto); sem aviso de indisponível	
+curandeiras	CERTO	Curandeiras	WebFetch do endereço da lista	player não visto (só menus no texto); sem aviso de indisponível	
+tao-longe-e-aqui	CERTO	Tão longe é aqui	WebFetch do endereço da lista	player não visto (só menus no texto); sem aviso de indisponível	
+deep-look	CERTO	Deep Look	WebFetch do endereço da lista	lista episódios	
+mapping-mammoth-cave	CERTO	Hidden Wonder: Mapping Mammoth Cave	navegador	página com player, 10:40	
+spirit-of-yosemite	CERTO	Park Film: Spirit of Yosemite	WebFetch	biblioteca de vídeos do parque; filme listado com player	
+yosemite-nature-notes	CERTO	Yosemite Nature Notes	WebFetch	episódios listados	
+land-of-stone-and-light	CERTO	Park Film: Land of Stone and Light	WebFetch	filme de Badlands, 19:47	
+acadia-always	CERTO	Acadia Always: The Story of Acadia National Park	WebFetch	player visto	
+layers-of-life	CERTO	Layers of Life: Stories of Ancient Oregon	WebFetch	player visto	
+glorious-journey-muir	CERTO	A Glorious Journey	WebFetch	player visto	
+glacier-bay-films	CERTO	Glacier Bay - Multimedia Presentations	WebFetch	player visto	
+kilauea-2018-nps	CERTO	2018 Eruption and Summit Collapse	WebFetch	aberto em nps.gov sem www	
+antarctic-crossing	CERTO	Antarctic Crossing	WebFetch	clipes listados	
+the-great-achievement	CERTO	The Great Achievement	WebFetch	player não visto no texto	
+tasman-glacier	CERTO	Tasman Glacier - Polar Exercise	WebFetch	player não visto no texto	
+sea-pillars-great-barrier	CERTO	The Sea Pillars of Great Barrier	WebFetch	filme completo listado; aberto na forma /all-series/; o endereço /title/ da lista não foi testado	
+antarctica-1980	CERTO	Antarctica	WebFetch	3 clipes; aberto em nzonscreen.com sem www	
+antarctic-adventure	CERTO	Antarctic Adventure	WebFetch	player não visto no texto	
+antarctic-prelude	CERTO	Antarctic Prelude	WebFetch	player não visto no texto	
+magic-kiwis-hillary	CERTO	Magic Kiwis - Sir Edmund Hillary	WebFetch	3 partes; aberto na forma /all-series/; o endereço /title/ da lista não foi testado	
+flight-901	CERTO	Flight 901 - The Erebus Disaster	WebFetch	player não visto no texto; aberto com ?collection=antarctica	
+off-the-beaten-track	CERTO	Off the Beaten Track	WebFetch	3 partes listadas	
+hillary-adventure-world	CERTO	The Adventure World of Sir Edmund Hillary	WebFetch	índice com 2 episódios; aberto na forma /all-series/; o endereço /title/ da lista não foi testado	
+wild-south	CERTO	Wild South	WebFetch	lista de episódios; player não visto no índice	
+black-robin	CERTO	The Black Robin - A Chatham Island Story	WebFetch	2 partes; aberto na forma /all-series/; o endereço /title/ da lista não foi testado	
+kakapo-night-parrot	CERTO	Kākāpō - Night Parrot	WebFetch	player não visto no texto	
+kiwi-natural-history	CERTO	Kiwi - A Natural History	WebFetch	player não visto no texto	
+kupe-voyaging	CERTO	Kupe - Voyaging by the Stars	WebFetch	3 partes; aberto em nzonscreen.com sem www, forma /title/ (lista usa /videos/)	
+hine-moana	CERTO	Tagata Pasifika - Hine Moana: A Journey Home (página descreve a reportagem de Adrian Stevanon)	WebFetch	player não visto no texto	
+te-hono	CERTO	Te Hono ki Aotearoa	WebFetch	3 partes; aberto na forma /title/ (lista usa /videos/)	
+waka-warriors	CERTO	Waka Warriors - Full Series	WebFetch	player visto	
+i-am-the-river	CERTO	I Am the River	WebFetch	player não visto no texto	
+the-last-ocean	CERTO	The Last Ocean	WebFetch	trailer e filme completo listados; aberto na forma /videos/ (lista usa /title/)	
+cerro-torre	NÃO ABRIU		WebFetch	só metadados, sem título nem filme. Alternativa oficial conferida (filme com botão Assista agora)	https://www.redbull.tv/pt_BR/page/rrn:content:films:4832e156-b64e-5a19-91ea-21b9f68769e7/cerro-torre
+pororoca	NÃO ABRIU		WebFetch	só metadados, sem título nem filme; não prova link quebrado	
+k2-impossible-descent	CERTO	K2: The Impossible Descent | Red Bull TV	navegador	endereço do cartão (redbull.tv, bb3a7654); botão Play film presente	
+gigante-de-pedra	CERTO	Gigante de Pedra	WebFetch do endereço da lista	botão Watch now	
+valley-uprising	CERTO	Valley Uprising	WebFetch da variante /de_AT/ (lista: /en/)	botão de reproduzir	
+dirtbag	CERTO	Dirtbag: The Legend of Fred Beckey	WebFetch da variante /en/ (lista: /en_CA/)	botão Play film	
+tribute-to-failure	CERTO	Tribute to Failure	WebFetch do endereço da lista	botão Watch now	
+lunag-ri-2	NÃO ABRIU		WebFetch	erro da ferramenta (client_error); endereço aparece na busca	
+reel-rock	CERTO	Reel Rock	WebFetch do endereço da lista	botão Play show, 8 temporadas	
+art-of-flight	CERTO	The Art of Flight	WebFetch da variante /en/ (lista: /en_US/)	botão Play film	
+sagan-the-planets-1977	CERTO	The planets – The Earth as a planet (1977)	WebFetch do endereço da lista	YouTube 59:48; é a aula 1 da série	
+ri-lectures-2025	CERTO	Watch the 2025 CHRISTMAS LECTURES	WebFetch do endereço da lista	3 vídeos do YouTube	
+mar-ultima-fronteira	CERTO	Mar, a Última Fronteira	WebFetch	Ver Agora e episódios	
+ano-de-gorongosa	CERTO	Um Ano de Gorongosa - RTP Play	navegador	1 episódio e botão Ver Agora (visto de fora do Brasil, sem tocar)	
+nossa-gorongosa	CERTO	A Nossa Gorongosa	WebFetch	Ver Agora	
+novas-viagens-philosophicas	CERTO	As Novas Viagens Philosophicas	WebFetch	Ver Agora, 13 episódios	
+nheengatu-barahona	CERTO	Nheengatu: A Língua da Amazónia	WebFetch	Ver Agora	
+furnas-vulcao	CERTO	Furnas - O Vulcão da Água	WebFetch	Ver Agora	
+ilhas-meio-do-mundo	CERTO	As Ilhas do Meio do Mundo	WebFetch	Ver Agora	
+cegonha-branca	CERTO	Cegonha Branca - Entre a Igreja e o Penhasco	WebFetch	Ver Agora, 48 min	
+meia-milha	NÃO ABRIU		WebSearch	não achei pela busca	
+ilha-dos-gigantes	CERTO	A Ilha dos Gigantes	WebFetch	Ver Agora	
+natureza-vida-selvagem-rtp	CERTO	Natureza e Vida Selvagem	WebFetch	Ver Agora	
+lisboa-outras-formas	BLOQUEIO POR PAÍS	Lisboa, Outras Formas de Vida	WebFetch	a página diz "Exclusivo para Portugal"	
+igara-parana	CERTO	En las riberas del Igara Paraná	WebFetch sem www	só trailer visto; player não visto	
+medicina-ancestral	BLOQUEIO POR PAÍS	Camino de la medicina ancestral	WebFetch sem www	aviso 'Este contenido no está disponible en tu país' visto pelo serviço de leitura (fora do Brasil, provável); conferir do Brasil	
+na-misak	CERTO	Na, misak	WebFetch sem www	só trailer visto; player não visto	
+chiribiquete	CERTO	Chiribiquete: un viaje a la memoria ancestral de América	WebFetch do endereço da lista	artigo abre e manda à RTVCPlay; a ficha rtvcplay.co/peliculas-documentales/... mostrou 'no disponible en tu país' ao leitor: conferir do Brasil	
+kilauea-lava-returns	CERTO	Kīlauea Summit Eruption — Lava Returns to Halemaʻumaʻu	WebFetch	vídeo de 24 min	
+mount-st-helens-eruption-1980	CERTO	Mount St. Helens in eruption, May 18, 1980	WebFetch	player visto	
+mount-st-helens-1980-relatos	CERTO	Mount St. Helens: May 18, 1980	WebFetch	Wessells, 2010	
+mauna-loa-1930s	CERTO	Mauna Loa Volcano Hawaii -- 1930s Eruption (Part 1 of 5)	WebFetch	player visto	
+dive-edge-of-creation	CERTO	Multimedia: Videos (história das fontes hidrotermais)	WebFetch	lista Dive to the Edge of Creation partes 1 e 2; o player fica em página separada, não aberta	
+ocean-encounters	CERTO	Ocean Encounters Virtual Event Series	WebFetch	episódios com Watch Now	
+titanic-1986	CERTO	WHOI releases rare video footage ... RMS Titanic	WebFetch	player não visto no texto	
+mbari-weird-and-wonderful	CERTO (API)	Weird and Wonderful (MBARI)	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+mbari-octopus-garden	CERTO (API)	Secrets of the Octopus Garden	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+our-planet	CERTO (API)	Our Planet | One Planet | FULL EPISODE | Netflix	navegador	oEmbed: canal Netflix; o vídeo se chama episódio "One Planet" completo (cartão fala da série)	
+human	NÃO ABRIU		não achei pela busca		
+earthrise	CERTO (API)	Earthrise (National Geographic)	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+usp-serra-do-imeri	CERTO (API)	Expedição Serra do Imeri (Canal USP)	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+usp-fascinio-do-universo	CERTO (API)	Série: Fascínio do Universo (Canal USP)	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+mosaic-of-life	CERTO (API)	A Mosaic of Life (Schmidt Ocean)	navegador	oEmbed do YouTube: título e canal oficial; página não vista	
+brasil-olhar-viajantes	NÃO ABRIU		não achei pela busca	notícia oficial do Senado liga o episódio 4 ao YouTube (não abriu: limite do serviço); conferir antes de trocar	https://www.youtube.com/watch?v=FCGit-7AtJs
+player:hawaii_1930_1.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:eyes_skies_full.m4v	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:kilauea-summit.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:europe_stars_full.m4v	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:nps-688A1D99-F099-496D-853E-99204739DA7F	CERTO	Spirit of Yosemite	navegador	player carrega, 23:14 (não tocado)	
+player:nps-7AFD73AE-1C9A-48DC-8C68-15CD5A5DAE1E	CERTO	Park Film: Land of Stone and Light	navegador	player carrega, 19:47 (não tocado)	
+player:eso1907a.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:nps-AEE5DD73-BABF-4F9C-947F-37EE77F2D784	QUEBRADO	[Duplicate element - ID:5256768 typeID:26]	navegador	o embed só mostra essa mensagem de erro, sem vídeo (visto 2 vezes em 29/12)	tirar o player e deixar o link https://www.nps.gov/media/video/view.htm?id=AEE5DD73-BABF-4F9C-947F-37EE77F2D784 (aberto, com player)
+player:eso1312a.m4v	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:ann17025a.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:msh_1980.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+player:1980_May_18_MSH_B_Roll_by_D_Swanson.mp4	NÃO ABRIU		não lido	arquivo de vídeo direto: não aberto para não baixar	
+filmoteca:en-las-ruinas-de-chan-chan	CERTO (API)	En_las_ruinas_de_Chan_Chan.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas; fora do player do portal (direitos em avaliação)	
+filmoteca:in-the-land-of-the-head-hunters	CERTO (API)	In_the_Land_of_the_Head_Hunters_(1914).webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:amazonas-o-maior-rio-do-mundo	CERTO (API)	Amazonas,_O_Maior_Rio_do_Mundo_(1918_-_1920)_-_Trechos_-_Silvino_Santos_-_Cinema_Brasileiro.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:no-paiz-das-amazonas	CERTO (API)	No_País_das_Amazonas_documentary_-_1922_-_Joaquim_Gonçalves_de_Araújo_&_Silvino_Santos.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:apollo-8-genesis-reading	CERTO (API)	Apollo_8_Genesis_Reading.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:the-eagle-has-landed	CERTO (API)	The_Eagle_Has_Landed_-_The_Flight_of_Apollo_11.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:preparativos-kon-tiki	CERTO (API)	Preparativos_de_la_expedición_Kon_Tiki.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas; fora do player do portal (direitos em avaliação)	
+filmoteca:agricultural-explorations-ceylon-sumatra-java	CERTO (API)	Agricultural_Explorations_in_Ceylon,_Sumatra,_and_Java_1925-1926.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas; fora do player do portal (direitos em avaliação)	
+filmoteca:moana	CERTO (API)	Moana_(1926).webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:chang	CERTO (API)	Chang_A_Drama_of_the_Wilderness_(1927).webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:grass	CERTO (API)	Grass_(1925).webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:with-byrd-at-the-south-pole	CERTO (API)	With_Byrd_at_the_South_Pole_(1930).webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:nanook-of-the-north	CERTO (API)	Nanook_of_the_North.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
+filmoteca:the-great-white-silence	CERTO (API)	The_Great_White_Silence_(1924)_by_Herbert_Ponting.webm	navegador	API do Commons: arquivo existe e é vídeo; página e reprodução não vistas	
