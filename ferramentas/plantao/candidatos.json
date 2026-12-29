@@ -1,16 +1,16 @@
 {
- "gerado": "2026-12-29T12:54+00:00",
+ "gerado": "2026-12-29T14:06+00:00",
  "status": {
   "sd-sci": "ok 32 de 60",
   "sd-env": "ok 22 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 21 de 32",
+  "mongabay": "ok 20 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 20 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 10 de 10",
+  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
@@ -798,18 +798,6 @@
    "link": "https://www.deeperblue.com/sea-turtle-death-toll-in-philippine-waters-reaches-263/",
    "data": "2026-12-24T15:36:15+00:00",
    "desc": "The number of dead sea turtles recorded in the Philippines province of Romblon has reached 263 as of 5:00 p.m. local time today (December 24), according to a regional government announcement.",
-   "img": ""
-  },
-  {
-   "id": "604800cb3f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-   "link": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
-   "data": "2026-12-24T15:10:09+00:00",
-   "desc": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the U.S.-based Center for Biological Diversity. wildlife officers from the Panahaduwa range office of Udawalawe National Park in […]",
    "img": ""
   },
   {
