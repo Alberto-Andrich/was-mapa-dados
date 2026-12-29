@@ -1048,3 +1048,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Endereço da WAS também no site: SIM, em Contato e Onde estamos.
 - Brevo: as 4 campanhas da abertura ainda não existem; passo a passo com ele em 30/12.
 - Aconcágua: ele ainda não leu; continua só no espelho. Uyuni, Marrakech e Flávio Leão: 30/12.
+- 29/12, 18h45: no oficial: Hunza e 65 trocas de fauna (fila conta2h-29), filmes 1.1.1, Home com o atlas 1.0.44. Espera o Alberto: "Lisboa, Outras Formas de Vida" (tirar?) e os 20 minutos de Porto Jofre ("segundo as notícias"?).
