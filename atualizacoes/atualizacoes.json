@@ -1,10 +1,10 @@
 {
- "at": "2026-12-29T17:42:59Z",
+ "at": "2026-12-29T18:14:36Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 30,
+ "hoje": 32,
  "dias": {
-  "2026-12-29": 30,
+  "2026-12-29": 32,
   "2026-12-28": 25,
   "2026-12-27": 92,
   "2026-12-26": 0,
@@ -20,6 +20,22 @@
   "2026-12-16": 39
  },
  "itens": [
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Plantão",
+   "titulo": "Destaques do Plantão",
+   "link": "https://was-mirror.webflow.io/world/news-highlights",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Plantão",
+   "titulo": "Notícias anteriores",
+   "link": "https://was-mirror.webflow.io/world/news-archive",
+   "publicado": false
+  },
   {
    "t": "2026-12-29T12:00-03:00",
    "hora": false,
@@ -322,22 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Joseph Dalton Hooker",
    "link": "https://was-mirror.webflow.io/explorers/joseph-dalton-hooker",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Gertrude Caton-Thompson",
-   "link": "https://was-mirror.webflow.io/explorers/gertrude-caton-thompson",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Louis Agassiz",
-   "link": "https://was-mirror.webflow.io/explorers/louis-agassiz",
    "publicado": false
   }
  ]
