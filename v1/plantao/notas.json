@@ -1,6 +1,76 @@
 {
- "atualizado": "2026-12-29T03:08+00:00",
+ "atualizado": "2026-12-29T14:01+00:00",
  "notas": [
+  {
+   "id": "9dbf9ecb5c",
+   "cat": "terra",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T05:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "A borda da geleira Vatnajökull, na Islândia, desenha um “3” ao lado da lava de Holuhraun",
+     "resumo": [
+      "Na contagem regressiva para 2027 do Earth Observatory, da NASA, o número 3 vem da Islândia: a borda da calota de gelo Vatnajökull faz uma curva em forma de “3” ao lado do campo de lava de Holuhraun, numa imagem do satélite Landsat 8 de 2 de abril de 2015.",
+      "A erupção de fissura começou em agosto de 2014 e foi declarada encerrada em 28 de fevereiro de 2015. A lava cobriu cerca de 85 km², com espessura média de 10 a 14 metros e quase 1,4 km³ de volume."
+     ],
+     "alt": "Borda da calota de gelo Vatnajökull e o campo de lava de Holuhraun, na Islândia"
+    },
+    "en": {
+     "titulo": "The edge of Iceland’s Vatnajökull ice cap draws a “3” beside the Holuhraun lava",
+     "resumo": [
+      "In NASA Earth Observatory’s countdown to 2027, number 3 comes from Iceland: the edge of the Vatnajökull ice cap curves like a “3” beside the Holuhraun lava field, in a Landsat 8 image from 2 April 2015.",
+      "The fissure eruption began in August 2014 and was declared over on 28 February 2015. The lava covered about 85 km², with an average thickness of 10 to 14 metres and a volume of nearly 1.4 km³."
+     ],
+     "alt": "Edge of the Vatnajökull ice cap and the Holuhraun lava field, Iceland"
+    },
+    "es": {
+     "titulo": "El borde del glaciar Vatnajökull, en Islandia, dibuja un “3” junto a la lava de Holuhraun",
+     "resumo": [
+      "En la cuenta regresiva hacia 2027 del Earth Observatory de la NASA, el número 3 viene de Islandia: el borde del casquete de hielo Vatnajökull se curva en forma de “3” junto al campo de lava de Holuhraun, en una imagen del satélite Landsat 8 del 2 de abril de 2015.",
+      "La erupción fisural empezó en agosto de 2014 y se dio por terminada el 28 de febrero de 2015. La lava cubrió unos 85 km², con un espesor medio de 10 a 14 metros y casi 1,4 km³ de volumen."
+     ],
+     "alt": "Borde del casquete de hielo Vatnajökull y el campo de lava de Holuhraun, Islandia"
+    },
+    "fr": {
+     "titulo": "Le bord du glacier Vatnajökull, en Islande, dessine un « 3 » à côté de la lave d’Holuhraun",
+     "resumo": [
+      "Dans le compte à rebours vers 2027 de l’Earth Observatory de la NASA, le chiffre 3 vient d’Islande : le bord de la calotte glaciaire du Vatnajökull forme un « 3 » à côté du champ de lave d’Holuhraun, sur une image du satellite Landsat 8 du 2 avril 2015.",
+      "L’éruption fissurale a commencé en août 2014 et a été déclarée terminée le 28 février 2015. La lave a couvert environ 85 km², avec une épaisseur moyenne de 10 à 14 mètres et un volume de près de 1,4 km³."
+     ],
+     "alt": "Bord de la calotte du Vatnajökull et champ de lave d’Holuhraun, Islande"
+    }
+   },
+   "img": "9dbf9ecb5c",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Holuhraun_Natural_Color_OLI_Landsat_8.jpg/1920px-Holuhraun_Natural_Color_OLI_Landsat_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Operational Land Imager, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "9dbf9ecb5c-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg/1920px-Artemis_II_Crew_geology_training_in_Iceland_-_jsc2024e055198.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA Johnson Space Center / ROBERT MARKOWITZ NASA-JSC, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Artemis II Crew geology training in Iceland - jsc2024e055198.jpg"
+    },
+    {
+     "img": "9dbf9ecb5c-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg/1920px-B%C3%A1r%C3%B0arbunga_Volcano%2C_September_4_2014_-_15145848192.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "peterhartree, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Bárðarbunga Volcano, September 4 2014 - 15145848192.jpg"
+    },
+    {
+     "img": "9dbf9ecb5c-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg/1920px-Dyngjuj%C3%B6kull_%40_Kverkj%C3%B6kull_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Rémih, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Dyngjujökull @ Kverkjökull 01.jpg"
+    }
+   ]
+  },
   {
    "id": "ha-2026-12-29-1836",
    "cat": "historia",
