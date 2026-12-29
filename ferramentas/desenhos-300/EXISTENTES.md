@@ -1,0 +1,329 @@
+# As 328 obras que ja estao na pagina (nao repetir)
+- chauvet | Os bichos em volta do cavalo, em Chauvet | Pintores do Paleolítico | 17_PanneauDesLions(CentreDroit)Rhinoc%C3%A9rosBisonMamouthRegardentLeChevalDansLaNiche.jpg
+- cavalos-cosquer | Os cavalos da caverna afogada | Pintores do Paleolítico | Panneau_des_chevaux_-_Cosquer_M%C3%A9diterran%C3%A9e.jpg
+- lascaux | O grande cervo de Lascaux | Pintores do Paleolítico | Lascaux,_Megaloceros.jpg
+- capivara | O veado que corre na Serra da Capivara | Pintores indígenas antigos | Pintura_rupestre_no_Parque_Nacional_Serra_da_Capivara_(0356).jpg
+- bhimbetka | Os abrigos pintados de Bhimbetka | Pintores de várias épocas | Rock_Shelter_8,_Bhimbetka_02.jpg
+- cueva-de-las-manos | A caverna das mãos | Povos antigos da Patagônia | SantaCruz-CuevaManos-P2210651b.jpg
+- tassili | As vacas amarelas do Saara verde | Pastores do Saara | Yellow_cows_with_hand_trace.jpg
+- renas-de-alta | As renas na beira do fiorde | Caçadores e pescadores do norte | Reinsdyr_helleristninger_i_alta.jpg
+- laas-geel-vaca | A vaca vestida de festa | Primeiros criadores de gado do Chifre da África | ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4584_-_Red_and_white_rock_paintings_of_a_stylized_cow_and_a_human_figure_in_the_caves_of_Laas_Geel.jpg
+- peruacu-geometricas | As cores vivas do Peruaçu | Povos antigos do vale do Peruaçu | Parque_Nacional_Cavernas_do_Perua%C3%A7u_Vania_Passos009.png
+- elandes-drakensberg | Os elandes dos san | Pintores san | ELANDS_-_Eland_figures_in_San_rock_art_at_Eland_Cave,_South_Africa,_2017.jpg
+- barcos-de-tanum | Os remadores de Tanum | Gente da Idade do Bronze | Rock_carving_Vitlycke_Tanum.JPG
+- leao-twyfelfontein | O leão com dedos de gente | Caçadores-coletores san | Twyfelfontein-Gravure_rupestre-Girafe_et_lion.jpg
+- naquane-valcamonica | A rocha que virou diário | Moradores antigos do vale | Capo_di_Ponte_-_Parco_nazionale_delle_incisioni_rupestri_di_Naquane_-_2023-09-27_14-52-04_012.JPG
+- gansos-de-meidum | Seis gansos e um mistério | Pintores do Antigo Império | Ocas_de_Meidum_(completo_en_alta_resoluci%C3%B3n).jpg
+- estandarte-de-ur | A festa dos sumérios | Artesãos sumérios de Ur | Standard_of_Ur_-_Peace.jpg
+- rei-ur-nanshe | O rei que carregava tijolos | Escultor sumério, sem nome registrado | Relief_Ur-Nanshe_Louvre_AO2344.jpg
+- akrotiri | Os barcos de Akrotiri | Pintores de Akrotiri | Ship_procession_fresco,_part_3,_Akrotiri,_Greece.jpg
+- mapa-campos-nippur | As roças de Nippur, vistas de cima | Escriba de Nippur | Babylonian_cuneiform_tablet_with_a_map_from_Nippur_1550-1450_BCE.jpg
+- polvo-de-palaikastro | O polvo que abraça o vaso | Oleiro minoico | AMI_-_Oktopusvase.jpg
+- punt | Uma casa no país de Punt | Escultores de Hatshepsut | Deir_el-Bahari_2016-03-25u.jpg
+- expedicao-punt | A volta dos que foram a Punt | Escultores egípcios, sem nome registrado | Relief_of_Hatshepsut&#x27;s_expedition_to_the_Land_of_Punt_by_%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82.jpg
+- salto-do-touro | O salto por cima do touro | Pintores de Cnossos | Bull_leaping_minoan_fresco_archmus_Heraklion.jpg
+- nebamun | Nebamun entre as aves do Nilo | Pintores de Tebas | Tomb_of_Nebamun.jpg
+- nubios-de-huy | Os príncipes da Núbia chegam a Tebas | Pintores de Tebas; cópia de Charles K. Wilkinson, 1923 a 1927 | Nubian_Tribute_Presented_to_King_Tutankhamun,_Tomb_of_Huy_MET_DT221112.jpg
+- livro-dos-mortos-hunefer | A viagem de Hunefer depois da morte | Escribas e pintores egípcios, para Hunefer | The_judgement_of_the_dead_in_the_presence_of_Osiris.jpg
+- mapa-das-minas-de-ouro | O mapa das minas de ouro | Amennakht, escriba (atribuído) | TurinPapyrus1.jpg
+- tributo-de-tiro | Os barcos dos fenícios chegam à praia | Artesãos assírios | Balawat_gate,_detail_of_one_of_the_bands,_from_Balawat.jpg
+- caca-sakcagozu | A caçada que estava no muro de um quintal | Escultor neo-hitita, sem nome registrado | Hittite_lion-hunt_scene_from_Sak%C3%A7ag%C3%B6z%C3%BC,_Turkey._C._750_BCE._Pergamon_Museum.jpg
+- navio-de-karatepe | O navio na porta da fortaleza | Escultores de Azatiwada | Karatepe_North_Gate_Nkr_galley_5286_edit.jpg
+- cedro-khorsabad | O cedro do Líbano viaja por mar | Escultores assírios | 2015-12_Transport_du_bois_de_c%C3%A8dre_du_Liban_AO_19889.jpg
+- taca-fenicia | Uma caçada no fundo da taça | Ourives fenício | Phoenician_-_Bowl_with_Hunting_Scene_-_Walters_57705.jpg
+- leoes-de-assurbanipal | A leoa que não se rende | Escultores assírios | Lion_Hunt_of_Ashurbanipal_-_dying_lions.jpg
+- jardim-ninive | O jardim que bebia de um aqueduto | Escultores assírios | Lush_orchards_and_garderns_of_Ashurbanipal&#x27;s_palace_with_irrigation_canals_fed_from_an_aqueduct,_North_Palace,_Nineveh,_645-640_BC,_Exhibition-_I_am_Ashurbanipal_king_of_the_world,_king_of_Assyria.jpg
+- leao-da-babilonia | O leão que recebia os viajantes | Oleiros da Babilônia | Striding_Lion_2_from_Processional_Way_in_Babylon,_Neo-Babylonian_Period,_c._604-562_BC,_molded_and_glazed_brick_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07258.JPG
+- mapa-babilonico | O mundo cabe na palma da mão | Escriba babilônio | The_Babylonian_map_of_the_world,_from_Sippar,_Mesopotamia..JPG
+- dioniso-de-exequias | O deus que assustou os piratas | Exéquias | Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg
+- camelo-persepolis | Um camelo sobe a escada do rei | Escultores do Império Aquemênida | Persepolis_relief_with_camel.jpg
+- ulisses-e-as-sereias | Ulisses quis ouvir as sereias | Pintor das Sereias (atribuído) | Odysseus_Sirens_BM_E440_n2.jpg
+- estandarte-de-mawangdui | A subida da senhora Dai ao céu | Pintores da dinastia Han | Mawangdui_painted_silk_funeral_banner.jpg
+- peixes-de-pompeia | O mar no chão da sala de jantar | Mosaicista romano | Fish_Catalogue_MAN_Napoli_Inv120177_n01.jpg
+- mosaico-do-nilo | Subindo o Nilo em pedrinhas | Mosaicistas da época helenística | Mosa%C3%AFque_nilotique,_Praeneste,_Italie.jpg
+- manto-paracas | O manto bordado de Paracas | Tecelãs ou tecelões de Paracas, sem nome registrado | Paracas_style_-_Ceremonial_mantle_with_representations_of_supernatural_beings_with_appendages_emerging_from_their_bo..._-_Google_Art_Project.jpg
+- zodiaco-de-dendera | O teto que guarda o céu | Escultores do templo de Hator | Zodiaque_de_Dend%C3%A9ra_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_Egyptiennes_D_38_;_E_13482.jpg
+- macaco-nasca | Um macaco no deserto dos nascas | Ceramista nasca, sem nome registrado | Bottle,_Monkey_MET_DP234684.jpg
+- corredores-moche | Quatro guerreiros correm em volta da garrafa | Ceramista moche | Bottle,_Warriors_MET_64.228.4.jpeg
+- padmapani-ajanta | O homem do lótus na montanha | Pintores do reino Vakataka | Bodhisattva_Padmapani,_cave_1,_Ajanta,_India.jpg
+- dioscorides-de-viena | A erva que passou de mão em mão | Pintores de Constantinopla, texto de Dioscórides | Wiener_Dioskurides_Staphis_agria.jpg
+- evangelhos-de-garima | Os pássaros do livro que não saiu do mosteiro | Pintores do reino de Axum | Garima-Gospels-1.jpg
+- mapa-estelar-dunhuang | O céu de Dunhuang | Astrônomos da dinastia Tang | Dunhuang_star_map.jpg
+- livro-de-kells | O livro que fugiu dos vikings | Monges de São Columba | Book_of_Kells_fol_32v_-_Faksimile_Verlag.jpg
+- santana-de-faras | Silêncio na Núbia | Pintor núbio | Faras_-_Saint_Anne_-_Google_Art_Project.jpg
+- navio-de-tangelgarda | O último navio do guerreiro | Escultor da ilha de Gotland | Vikings_T%C3%A4ngelg%C3%A5rda_image_stone_Gotland_-_25901894206_Swedish_History_Museum_(Historiska_museet)_MuseumsPartner_exhibition_%22Vikings_Beyond_the_legend%22_Australian_National_Maritime_Museum_Sydney_2013.jpg
+- navio-de-borobudur | O navio de pedra que voltou ao mar | Escultores de Java | Borobudur_Ship_-_relief.JPG
+- viajantes-de-fan-kuan | A caravana ao pé da montanha | Fan Kuan | Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg
+- prato-marajoara | O prato da ilha na boca do Amazonas | Ceramistas marajoaras | Plate_MET_2005.461_a.jpg
+- cometa-de-bayeux | Eles olham, espantados, a estrela | Bordadores anônimos, para o bispo Odo | Bayeux_Tapestry_scene32_Halley_comet.jpg
+- grous-de-huizong | Vinte grous sobre o palácio | Imperador Huizong (atribuído) | %E7%91%9E%E9%B9%A4%E5%9B%BE%EF%BC%88%E4%BA%AE%E7%89%88%EF%BC%89.jpg
+- rio-qingming | A ponte do rio cheio de gente | Zhang Zeduan (atribuído) | Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg
+- coelhos-e-macacos-de-kozanji | Banho de rio com coelhos e macacos | Autor desconhecido (já se disse Toba Sojo, sem prova) | Chouju_1st_scroll-01.jpg
+- mapa-de-al-idrisi | O mundo de cabeça para baixo | Al-Idrisi; montagem de Konrad Miller, 1928 | Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg
+- ursa-maior-de-al-sufi | A Ursa Maior, estrela por estrela | Copista anônimo, livro de al-Sufi | Al_Sufi_-_Book_of_Fixed_Stars_-_Ursa_Major_(The_Great_Bear)_-_Bodleian_Library_-_Marsh_144(illustrationonly).jpg
+- codice-dresden | O livro maia que avisava os eclipses | Escribas maias | Dresden_Codex_pp.58-62_78.jpg
+- leao-de-villard | “Este leão foi desenhado ao vivo” | Villard de Honnecourt | Villard_de_Honnecourt._Schetsboek_Leeuw_(Fol._24v.),_GD017299.jpg
+- caravana-al-wasiti | A caravana parte com música | Yahya ibn Mahmud al-Wasiti | Yahy%C3%A2_ibn_Mahm%C3%BBd_al-W%C3%A2sit%C3%AE_005.jpg
+- elefante-e-dragao | O elefante enfrenta o dragão | Iluminador inglês | Elephant-and-dragon-from-bl-harley-3244-f-39v-206e31.jpg
+- codice-de-dresden | O livro maia que sobreviveu | Escribas maias | Dresden_Codex_p09.jpg
+- navios-suenaga | O samurai que contou a própria batalha | Pintores anônimos, para Takezaki Suenaga | Takezaki_suenaga_ekotoba3.jpg
+- leoes-de-maragha | O leão que tem medo de galo | Pintores de Maragha, texto de Ibn Bakhtishu | Ibn_Bukhtishu_-_Manafi&#x27;_al-Hayawan_-_Folio_II_Recto.png
+- relogio-elefante | O relógio do elefante | Farrukh ibn Abd al-Latif (copista), projeto de al-Jazari | %22The_Elephant_Clock%22,_Folio_from_a_Book_of_the_Knowledge_of_Ingenious_Mechanical_Devices_by_al-Jazari_MET_DP234075.jpg
+- codice-nuttall | Oito Veado e a história em couro | Pintores mixtecos (ñuu savi) | Codex_Zouche-Nuttall_02.jpg
+- mansa-musa-no-atlas-catalao | O rei do ouro no meio do mapa | Abraham Cresques (atribuído) | Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg
+- livro-de-flatey | O livro que guardou a viagem à América | Jón Þórðarson e Magnús Þórhallsson, que ilustrou | GKS_1005_fol.,_0005v_-_15.jpg
+- evangelho-etiopia | Um evangelho pintado na Etiópia | Artistas etíopes, sem nome registrado | Illuminated_Gospel_MET_DP109449.jpg
+- liteira-chimu | Carregado nos ombros pelo reino de Chimor | Tecelãs ou tecelões chimús, sem nome registrado | Chim%C3%BA_style_-_Detail_of_Chim%C3%BA_mantle_-_Google_Art_Project.jpg
+- kangnido | O mundo visto da Coreia | Segundo Kwon Kun e Yi Hoe | GeneralMapOfDistancesAndHistoricCapitals.jpg
+- marco-polo-partida | Os Polo deixam Constantinopla | Mestre da Mazarine e ateliê, Paris | PolosLeavingConstantinople.JPG
+- viladestes | A carta do rei do Mali e da baleia | Mecia de Viladestes | Mecia_de_Viladestes._Carte_marine_de_l&#x27;oc%C3%A9an_Atlantique_Nord-Est,_de_la_mer_M%C3%A9diterran%C3%A9e,_de_la_mer_Noire,_de_la_mer_Rouge._1413.jpg
+- poupas-pisanello | Duas poupas em repouso | Pisanello | Pisanello,_disegni,_louvre_2467.jpg
+- volta-dai-jin | A volta para casa ao anoitecer | Dai Jin | Dai_Jin-Traveling_in_Spring_Returning_at_Night.jpg
+- fra-mauro | O mundo contado por viajantes | Fra Mauro | (Venice)_Fra&#x27;Mauro&#x27;s_World_Map_-_Biblioteca_Nazionale_Marciana.jpg
+- tunica-inca | A túnica xadrez dos soldados incas | Tecelões incas | Inca_Tunic.jpg
+- urpu-inca | O vaso que viajava nas costas | Ceramistas incas | Storage_Jar_(Aryballus)_MET_DP-13440-011.jpg
+- jerusalem-reuwich | Jerusalém pelo artista da viagem | Erhard Reuwich | Peregrinatio_in_terram_sanctam._MET_DP285179.jpg
+- helice-leonardo | A máquina para subir girando | Leonardo da Vinci | Vis_aerienne_Luc_Viatour.jpg
+- estrelas-al-sufi | A Ursa Menor no livro de al-Sufi | Desenhista persa, segundo al-Sufi | Kitab_suwar_al-kawakib_al-thabita_(Book_of_the_Images_of_the_Fixed_Stars)_of_al-Sufi_MET_DP232478_illustration_only).jpg
+- arco-durer | Dürer pinta a montanha no caminho | Albrecht Dürer | Vue_du_val_d&#x27;Arco_dans_le_Tyrol_m%C3%A9ridional_-_Mus%C3%A9e_du_Louvre_Arts_graphiques_INV_18579,_Recto.jpg
+- trento-durer | Dürer para na beira do rio Adige | Albrecht Dürer | Albrecht_D%C3%BCrer_-_Trient,_von_Norden_gesehen_(1495).jpg
+- marcos-etiopia | São Marcos com olhos da Etiópia | Pintor etíope | Saint_Mark_from_MS_105_(Getty_museum)_-_Ethiopian_Gospel_Book_FOL._82V.jpg
+- la-cosa | A América desenhada por quem foi lá | Juan de la Cosa | 1500_map_by_Juan_de_la_Cosa_rotated.jpg
+- quipu-inca | O quipu, contas dadas em nós | Quipucamayoc incas | Fragmentary_quipu_(khipu),_a_main_cord_with_top,_subsidiary,_%26_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_%26_camelid_fiber,_indigo_%26_red_dye_-_Dallas_Museum_of_Art_-_DSC04704.jpg
+- lebre-durer | A lebre com uma janela nos olhos | Albrecht Dürer | Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg
+- cantino | O mapa que saiu escondido de Lisboa | Cartógrafo português, nome desconhecido | Cantino_planisphere_(1502).jpg
+- tufo-durer | Um pedaço de mato visto do chão | Albrecht Dürer | Albrecht_D%C3%BCrer_-_The_Large_Piece_of_Turf,_1503_-_Google_Art_Project.jpg
+- amanohashidate-sesshu | O velho monge e a ponte do céu | Sesshū Tōyō | Sesshu_-_View_of_Ama-no-Hashidate.jpg
+- waldseemuller | O mapa que deu nome à América | Martin Waldseemüller | Waldseemuller_map_2.jpg
+- tempestade-leonardo | Chuva no vale, sol no pico | Leonardo da Vinci | Leonardo_da_Vinci_-_A_storm_over_a_valley,_c.1506-10.jpg
+- planta-leonardo | A planta de folhas em redemoinho | Leonardo da Vinci | Leonardo_da_Vinci_-_A_star-of-Bethlehem_and_other_plants,_c.1506-12.jpg
+- agua-leonardo | Leonardo olha a água cair | Leonardo da Vinci | Leonardo_da_Vinci_-_RCIN_912660,_v,_Studies_of_water_c.1510-12.jpg
+- piri-reis | O pedaço que sobrou do mapa de Piri Reis | Piri Reis | Piri_reis_world_map_01.jpg
+- rinoceronte-durer | O rinoceronte que Dürer nunca viu | Albrecht Dürer | The_Rhinoceros_MET_DT241450.jpg
+- ceu-durer | O céu do norte, impresso | Albrecht Dürer | Albrecht_D%C3%BCrer,_The_Northern_Celestial_Hemisphere,_1515,_NGA_43181.jpg
+- elefante-hanno | O elefante que foi da Índia a Roma | Oficina de Rafael | Raffael_-_Schule_-_Der_Elefant_Hanno,_KdZ_17949.jpg
+- brasil-atlas-miller | O Brasil de papagaios e pau vermelho | Lopo Homem, Pedro e Jorge Reinel e António de Holanda | Brazil_16thc_map.jpg
+- tenochtitlan-1524 | A cidade no lago, como a Europa a viu | Gravador de Nuremberg | Map_of_Tenochtitlan_and_Gulf_of_Mexico,_1524.jpg
+- quero-inca | Um copo para brindar com o Inca | Artesãos dos Andes | Quero_con_la_representaci%C3%B3n_del_Inca_en_majestad._1400-1533_d._C._Museo_de_Am%C3%A9rica.jpg
+- istambul-matrakci | Istambul, a primeira parada | Matrakçı Nasuh | Matrak%C3%A7%C4%B1_Nasuh_-_%C4%B0stanbul.jpg
+- bagda-matrakci | Bagdá no fim da estrada | Matrakçı Nasuh | Baghdad,_Folios_47b-48a,_Beyan-%C4%B1_Menazil_by_Matrak%C3%A7%C4%B1_Nasuh,_944_AH_1537_CE._Istanbul_University_Library,_Ms._No._5964.jpg
+- tabriz-matrakci | Tabriz, uma parada no caminho do exército | Matrakçı Nasuh | Matrak%C3%A7%C4%B1_Nasuh_Map_of_Tabriz.JPG
+- carta-marina-olaus | O mar do Norte e os seus bichos | Olaus Magnus | Carta_Marina.jpeg
+- malaios-casanatense | Malaios de Malaca | Pintor indiano, nome desconhecido | Malays_from_the_Malacca_Sultanate_Codice_Casanatense.jpg
+- naires-casanatense | Um casal naire do Malabar | Pintor indiano, nome desconhecido | Codice_Casanatense_Nayars.jpg
+- boturini | A partida de Aztlán | Pintor mexica | Tira-1.jpg
+- tenochtitlan-mendoza | A cidade que nasceu de um cacto | Pintor mexica, Cidade do México | CodexMendoza01.jpg
+- milho-fuchs | O milho com nome de outro país | Albrecht Meyer, Heinrich Füllmaurer e Veit Rudolf Speckle, para Leonhart Fuchs | Turcicum_plant_from_&#x27;De_historia...&#x27;_Wellcome_L0051255.jpg
+- tres-artistas-fuchs | Os três que puseram as plantas no papel | Albrecht Meyer, Heinrich Füllmaurer e Veit Rudolf Speckle, para Leonhart Fuchs | Portraits_of_the_three_engravers_of_Fuchs&#x27;_&#x27;De_Historia...&#x27;_Wellcome_L0035316.jpg
+- girafa-yongle | A girafa que virou bicho sagrado | Pintor desconhecido, antes atribuída a Shen Du | Tribute_Giraffe_with_Attendant.jpg
+- alpes-bruegel | O cavaleiro diante dos Alpes | Johannes e Lucas van Doetecum, segundo Pieter Bruegel, o Velho | Large_Alpine_Landscape_MET_DP826010.jpg
+- placa-benin | Os portugueses vistos do palácio do Benim | Fundidores da guilda Igun Eronmwon, do Benim | Plaque-_Two_Portuguese_with_Manillas_MET_DT6559.jpg
+- abacaxi-thevet | Nana, o abacaxi do Rio de Janeiro | Gravador francês, para André Thevet | Nana_Thevet_1557_89v.png
+- navio-bruegel | Um navio de verdade e um voo de lenda | Frans Huys, segundo Pieter Bruegel, o Velho | Armed_Three-master_with_Daedalus_and_Icarus_in_the_Sky_from_The_Sailing_Vessels_MET_DP818239.jpg
+- frota-cabral | A frota que chegou ao Brasil | Pintor português desconhecido | Pedro_Alvares_Cabral_fleet.jpg
+- monstros-munster | O cartaz dos monstros do mar | Oficina de Sebastian Münster | 1570_edition_of_Sebastian_M%C3%BCnster&#x27;s_Chart_of_Sea_Monsters.jpg
+- cairo-braun | O Cairo para quem nunca iria até lá | Frans Hogenberg e Georg Braun | Braun_Cairo_UBHD.jpg
+- roma-le-moyne | A romã do sobrevivente da Flórida | Jacques Le Moyne de Morgues | Jacques_Le_Moyne_de_Morgues._Pomegranate.jpg
+- eclipse-codice-florentino | O Sol e a Lua dos nahuas | Pintores nahuas, com Bernardino de Sahagún | Lunar_eclipse_in_Book_7_of_the_Florentine_Codex,_1577.jpg
+- plumas-florentino | Os mestres das plumas | Artistas nahuas com Bernardino de Sahagún | Chapter_on_feather_work_(amantecayotl)_in_Book_9_of_the_Florentine_Codex,_1577.jpg
+- baleia-coenen | A baleia no livro do peixeiro | Adriaen Coenen | Adriaen_Coenen&#x27;s_Visboeck_-_KB_78_E_54_-_folios_053v_(left)_and_054r_(right).jpg
+- agave-ligozzi | A planta do México no jardim dos Médici | Jacopo Ligozzi | Agave_americana00a.jpg
+- libelulas-hoefnagel | Libélulas com asas de verdade | Joris Hoefnagel | Joris_Hoefnagel,_Animalia_Rationalia_et_Insecta_(Ignis)_-_Plate_LIV,_c._1575-1580,_NGA_69719.jpg
+- observatorio-taqi | Os astrônomos de Istambul no trabalho | Pintor da corte otomana | Taqi_al_din.jpg
+- pesca-john-white | A pesca dos algonquinos da costa | John White | John_White_-_Indians_fishing,_1906,0509.1.6.jpg
+- islandia-ortelius | Islândia de fogo, gelo e monstros | Abraham Ortelius | Island_1590_Theatrum_Orbis_Terrarum_Ortelius.jpg
+- coluna-de-bry | Como a Europa redesenhou a América | Theodor de Bry, a partir de Le Moyne | The_Indians_worship_at_the_column_erected_by_the_French_by_Theodore_de_Bry_after_Jacques_Le_Moyne_de_Morgues,_1591,_engraving_on_paper,_from_the_National_Portrait_Gallery_-_NPG-A4000296B_2.jpg
+- akbar-hawai | O imperador no elefante mais bravo | Basawan e Chatr | Akbar_domptant_l&#x27;%C3%A9l%C3%A9phant_Hawai.jpg
+- morcegos-babur | Os bichos que Babur viu na Índia | Pintor da corte mogol | Zahir_al-Din_Muhammad_Babur_-_Birds_of_Hindustan_-_Bats_and_Ducks_-_Walters_W59629A_-_Full_Page.jpg
+- mapa-quetzalecatzin | A terra e a família num só mapa | Pintores nahuas | Codex_Quetzalecatzin.jpg
+- rua-de-goa | O leilão da manhã em Goa | Joannes van Doetecum, para o livro de Jan Huygen van Linschoten | Linschoten_-_1605_-_Itinerario_-_UB_Radboud_Uni_Nijmegen_-_Goa_marketplace.jpg
+- alexandre-mar | Alexandre desce ao fundo do mar | Atribuído a Mukunda | Alexander_is_Lowered_into_the_Sea.jpg
+- tres-sois-barents | O céu estranho de 4 de junho de 1596 | Gravador anônimo, no diário de Gerrit de Veer | De_twee_schepen_en_een_hemelverschijnsel,_1596,_NG-1979-564-13.jpg
+- biombo-namban | Os portugueses vistos do Japão | Kano Naizen | Nanban-Screens-by-Kano-Naizen-c1600.png
+- passaros-do-sul-bayer | Um tucano entre as estrelas | Johann Bayer | Johann_Bayer_-_Uraniometria_-_Southern_Birds.jpg
+- estrela-kepler | A estrela nova no pé do gigante | Johannes Kepler | Kepler_1606_De_Stella_nova_in_pede_serpentarii.png
+- lua-galileu | A Lua tem montanhas | Galileo Galilei | Galileo&#x27;s_sketches_of_the_moon.png
+- nova-franca-champlain | Champlain desenha a Nova França | Samuel de Champlain | Samuel_de_Champlain_Carte_geographique_de_la_Nouvelle_France.jpg
+- plantio-guaman-poma | Dezembro, mês de plantar batata | Felipe Guamán Poma de Ayala | Guam%C3%A1n_Poma_1615_1165_diciembre.png
+- grou-mansur | O grou-siberiano de Mansur | Ustad Mansur | Siberian_Crane_by_Ustad_Mansur_(2).jpg
+- mapa-selden | O mapa dos mercadores do mar da China | Autor desconhecido | SeldenMap1624.jpg
+- nilgai-mansur | O nilgai do zoológico imperial | Mansur | %22Study_of_a_Nilgai_(Blue_Bull)%22,_Folio_from_the_Shah_Jahan_Album_MET_DP240655.jpg
+- dodo-savery | O dodô, entre araras e patos | Atribuído a Roelant Savery | Edwards&#x27;_Dodo.jpg
+- matsushima-sotatsu | As ilhas de pinheiros | Tawaraya Sotatsu | Tawaraya_Sotatsu_-_Waves_at_Matsushima_-_Google_Art_Project.jpg
+- itamaraca-post | A ilha de Itamaracá em 1637 | Frans Post | Frans_Post_-_View_of_Itamarac%C3%A1_Island_in_Brazil_-_915_-_Mauritshuis.jpg
+- elefante-rembrandt | A elefanta que viajou pela Europa | Rembrandt | Rembrandt_Harmenszoon_van_Rijn_-_An_Elephant,_1637_-_Google_Art_Project.jpg
+- baleeiros-smeerenburg | A cidade da gordura de baleia | Cornelis de Man | Traankokerijen_bij_het_dorp_Smerenburg_Een_traankokerij_van_de_Noordse_of_Groenlandse_Compagnie_op,_vermoedelijk,_het_Amsterdam_Eiland_aan_de_noordzijde_van_Spitsbergen_(Smeerenburg),_SK-A-2355.jpg
+- jabutis-eckhout | Dois jabutis se encaram | Albert Eckhout (atribuído) | Albert_Eckhout_-_Jabutis.jpg
+- mandioca-eckhout | Retrato da mandioca | Albert Eckhout | Albert_Eckhout_-_Mandioca.jpg
+- mohua-gilsemans | Mohua, o encontro que deu errado | Isaack Gilsemans | Gilsemans_1642.jpg
+- frutas-do-brasil-eckhout | Abacaxi e melancia sob o céu do Nordeste | Albert Eckhout | Albert_Eckhout_1610-1666_Brazilian_fruits.jpg
+- caranguejos-marcgraf | Os caranguejos de Marcgraf | Georg Marcgraf | Historia_Naturalis_Brasiliae_(George_Marcgraf_%26_Guilherme_Piso,_1648),_segunda_parte,_cap._XIX,_p._183.jpg
+- concha-rembrandt | A concha que saiu ao contrário | Rembrandt | B159_Rembrandt.jpg
+- shah-jahan-rembrandt | Rembrandt copia a Índia | Rembrandt | Rembrandt_van_Rijn_-_Shah_Jahan_-_1978.38_-_Cleveland_Museum_of_Art.tif
+- volga-olearius | Descendo o Volga até a Pérsia | Adam Olearius | %22Nova_%26_Accurata_Wolgae_Fluminis,_olim_Rha_dicti,_delineatio_-_Auctore_Adamo_Oleario.%22_(22073331369).jpg
+- saturno-huygens | As orelhas de Saturno | Christiaan Huygens | Huygens_Saturn.jpg
+- pulga-hooke | A pulga do tamanho de um gato | Robert Hooke | Robert_Hooke,_Micrographia,_flea_Wellcome_L0043503.jpg
+- vesuvio-kircher | O padre que desceu no Vesúvio | Athanasius Kircher | %22Typus_Montis_Vesuvii_Prout_ab_Authore_A%C2%BA_1638_visus_fuit%22_(22204638506).jpg
+- torre-de-porcelana-nieuhof | A torre de porcelana de Nanquim | A partir de Johan Nieuhof | Nieuhof-Ambassade-vers-la-Chine-1665_0789.tif
+- paraiba-vingboons | A Paraíba vista do rio | Johannes Vingboons | Johannes_Vingboons_-_Paraijba_(1665).jpg
+- potala-grueber | A primeira vista do Potala na Europa | A partir de desenho de Johann Grueber, no livro de Athanasius Kircher | Athanasii_Kircheri..._China_monumentis_(1667)_%22Archis_Bietala_in_qua_habitat_magnus_Lama%22_(22033792703).jpg
+- benin-dapper | O rei de Benin sai à rua | Jacob van Meurs, para o livro de Olfert Dapper | AMH-6859-KB_View_of_the_city_of_Benin.jpg
+- tanger-hollar | O desenhista do rei em Tânger | Wenceslaus Hollar | Prospect_of_the_inner_part_of_Tangier_MET_DP823355.jpg
+- geografo-vermeer | O homem que viajava pelo mapa | Johannes Vermeer | Johannes_Vermeer_-_The_Geographer_-_Google_Art_Project.jpg
+- telescopio-hevelius | O telescópio de 46 metros | Andreas Stech e Isaac Saal, para o livro de Johannes Hevelius | Houghton_Typ_620.73.451_-_Johannes_Hevelius,_Machinae_coelestis,_1673.jpg
+- baleeiros-storck | Baleeiros no gelo de Spitsbergen | Abraham Storck | Walvisvangst_bij_de_kust_van_Spitsbergen_-_Dutch_whalers_near_Spitsbergen_(Abraham_Storck,_1690)_-_Original_colors_image.jpg
+- constantinopla-piri-reis | Istambul no livro do almirante | Copista otomano, a partir de Piri Reis | Piri_Reis_-_Map_of_the_City_of_Constantinople_-_Walters_W658370B_-_Full_Page.jpg
+- barco-shitao | O barquinho e o penhasco | Shitao | Shitao_-_Reminiscences_of_Qinhuai_River_-_1966.31.8_-_Cleveland_Museum_of_Art.tiff
+- bichinhos-leeuwenhoek | Bichinhos raspados do dente | Desenhista contratado por Antoni van Leeuwenhoek | Bacteria_from_Leeuwenhoek,_Arcana_naturae,_1695_Wellcome_M0010661.jpg
+- castor-codex-canadensis | Amic, nika: o castor e a lontra | Louis Nicolas | Codex_canadensis,_p._37.jpg
+- selenga-remezov | A Sibéria contada pelos rios | Semion Remezov | %D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%A1%D0%B5%D0%BB%D0%B5%D0%BD%D0%B3%D0%B8,_%D0%A0%D0%B5%D0%BC%D0%B5%D0%B7%D0%BE%D0%B2_%D0%A1._%D0%A3..JPG
+- terra-do-sul-vlamingh | À procura de um navio, acharam uma costa | Autor não identificado | AMH-6616-NA_Map_of_the_South_Land,_that_is_Australia.jpg
+- kangxi-monte-tai | A viagem do imperador em 14 metros | Wang Hui e ajudantes | %E6%B8%85_%E7%8E%8B%E7%BF%AC_%E7%AD%89_%E5%BA%B7%E7%86%99%E5%8D%97%E5%B7%A1%E5%9C%96_%EF%BC%88%E5%8D%B7%E4%B8%89-_%E6%BF%9F%E5%8D%97%E8%87%B3%E6%B3%B0%E5%B1%B1%EF%BC%89_%E5%8D%B7-The_Kangxi_Emperor&#x27;s_Southern_Inspection_Tour,_Scroll_Three-_Jinan_to_Mount_Tai_MET_DP105297.jpg
+- pente-kandy | Um pente que cruzou o oceano | Entalhador do Sri Lanka, sem nome registrado | Ceylon,_17th-18th_century_-_Comb_with_Devi_and_Attendants_-_1966.148_-_Cleveland_Museum_of_Art.tif
+- bussola-halley | As curvas da bússola no Atlântico | Edmond Halley | Halley_isogonic_1701.jpg
+- iris-de-korin | Os íris e a saudade do viajante | Ogata Kōrin | KORIN-Irises-R.jpg
+- persepolis-de-bruijn | Onze semanas nas ruínas de Persépolis | Cornelis de Bruijn | Cornelis_de_Bruijn_apadana.png
+- bananeira-merian | A bananeira e a mariposa de Merian | Maria Sibylla Merian | Metamorphosis_insectorum_Surinamensium_-_KW_1792_A_19_-_plaat12.jpg
+- aranhas-merian | A aranha que comeu um beija-flor | Maria Sibylla Merian | Metamorphosis_insectorum_surinamensium_(Pl._18)_BHL41398715.jpg
+- sereia-de-ambon-fallours | A sereia que guinchava como rato | Samuel Fallours | Samuel_Fallours_watercolour_of_a_mermaid.png
+- mangazeia-witsen | A cidade das peles no fim do mundo | Gravador desconhecido, para o livro de Nicolaas Witsen | Witsen_-_Nova_Mangazeia.jpg
+- santiago-frezier | O espião que voltou com morangos | Amédée-François Frézier | Plan_de_la_ville_de_Santiago_capitale_du_Royaume_de_Chili_scitu%C3%A9e_par_33d._40&#x27;de_lati.de_australe_a_28_lieues_du_port_de_Valparaisso_dans_la_Mer_du_Sud_-_Fr%C3%A9zier_-_btv1b8596605s.jpg
+- mapa-catawba | O mundo em círculos | Cópia de um original pintado em couro por um chefe indígena, talvez catawba | (Map_of_the_several_nations_of_Indians_to_the_Northwest_of_South_Carolina)._LOC_2005625337.jpg
+- cem-cavalos-castiglione | Um italiano pinta cavalos para a China | Giuseppe Castiglione (Lang Shining) | One_Hundred_Horses_(part1).jpg
+- montanhas-de-diamante-jeong-seon | As Montanhas de Diamante, inteiras | Jeong Seon (Gyeomjae) | Geumgangjeondo.jpg
+- amazonas-la-condamine | Voltar para casa pelo Amazonas | Charles-Marie de La Condamine | Mapa_la_Condamine.jpg
+- clara-oudry | Clara, a rinoceronte que percorreu a Europa | Jean-Baptiste Oudry | Jean-Baptiste_Oudry_-_Rhinozeros_Clara_(1749).jpg
+- porta-kilwa | A porta de Kilwa, virada para o oceano | Entalhador da costa suaíli, sem nome registrado | Kilwa_door_in_National_Museum_Tanzania.jpg
+- troca-tupaia | Uma lagosta por um pano | Tupaia | A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_piece_of_cloth,_c._1769.jpg
+- cabo-hodges | A última parada antes do gelo | William Hodges | Hodges_cape-good-hope.jpg
+- canguru-stubbs | O canguru de quem nunca viu um | George Stubbs | The_Kongouro_from_New_Holland_(Kangaroo)_NMM_ZBA5754_(cropped).jpg
+- arco-parkinson | A aldeia maori sobre o arco de pedra | Sydney Parkinson, gravura de James Newton | P%C4%81_de_Te_Puta_o_te_Paretauhinu_sobre_o_arco_natural_de_Mercury_Bay,_Parkinson,_Londres,_1773,_XXIV.jpg
+- ganso-forster | O ganso do Ano-Novo de 1775 | Georg Forster | Forster_Chloephaga_picta.jpg
+- marreca-forster | A marreca da ilha gelada | Georg Forster | Forster_Anas_georgica.jpg
+- cameta-freire | Cametá vista do rio Tocantins | José Joaquim Freire | Camet%C3%A1_(PA).jpg
+- lontra-webber | A lontra que valia uma viagem | John Webber, gravura de Peter Mazell | Sea_Otter.png
+- barcelos-viagem-filosofica | Barcelos, na beira do rio Negro | Joaquim José Codina ou José Joaquim Freire | Vila_de_Barcelos,_Rio_Negro.jpg
+- ilha-de-pascoa-laperouse | O mapa que voltou sem os marinheiros | Expedição de La Pérouse | Plan_de_l&#x27;Isle_de_Paque_(1797).jpg
+- franklinia-bartram | A árvore que só sobrou em jardins | William Bartram | Franklinia_alatamaha_Bartram.jpg
+- ikotoi-kakizaki | Ikotoi, chefe dos ainu de Akkeshi | Kakizaki Hakyō | Ishu_Retsuzo_by_Kakizaki_Hakyo.jpg
+- taj-mahal-daniell | O Taj Mahal atrás do grande portão | Thomas Daniell e William Daniell | Oriental_Scenery_Fig_18.jpg
+- tabua-mamari | A escrita que ninguém mais sabe ler | Escriba rapanui, sem nome registrado | Rongorongo_C-a_Mamari.jpg
+- andes-humboldt | A montanha que explica o mundo | Alexander von Humboldt, Aimé Bonpland | G%C3%A9ographie_des_plantes_%C3%A9quinoxiales_-_tableau_physique_des_Andes_et_pays_voisins_dress%C3%A9_d&#x27;apr%C3%A8s_des_observations_et_des_mesures_prises_sur_les_lieux_depuis_le_10e_degr%C3%A9_de_latitude_bor%C3%A9ale..._-_par_Alexandre..._-_btv1b525157342.jpg
+- mar-lesueur | O mar transparente de Lesueur | Charles-Alexandre Lesueur | Voyage_de_d%C3%A9couvertes_aux_terres_australes_(Pl._XXIX)_(7979793212).jpg
+- emus-lesueur | Uma família que nunca existiu | Charles-Alexandre Lesueur | Baudin_emus.jpg
+- angra-westall | A primeira parada de Flinders na Austrália | William Westall | Part_of_King_George_III_Sound,_on_the_South_Coast_of_New_Holland,_December_1801.jpg
+- chimborazo-humboldt | O Chimborazo, visto do planalto de Tapia | A partir de Alexander von Humboldt | Vues_des_Cordilleres%3B_planches_Wellcome_L0016378.jpg
+- mapa-lewis-clark | O caminho de Lewis e Clark | William Clark, copiado por Samuel Lewis, gravura de Samuel Harrison | Map_of_Lewis_and_Clark&#x27;s_Track,_Across_the_Western_Portion_of_North_America,_published_1814.jpg
+- campo-de-santana-ender | O Rio de Janeiro em 1817 | Thomas Ender | Thomas_Ender_Campo_de_Santana.jpg
+- obelisco-fayoum | O obelisco caído do Faium | Comissão francesa das Ciências e das Artes, gravura de Alexandre-Charles Dormier | Fayoum_(Fayy%C3%BBm)._Vue_et_d%C3%A9tails_de_l&#x27;ob%C3%A9lisque_de_Begyg_(Begig)_(NYPL_b14212718-1268166).jpg
+- viajante-nevoa-friedrich | No alto da pedra, olhando a névoa | Caspar David Friedrich | Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg
+- abu-simbel-belzoni | Abu Simbel ainda meio enterrado | Giovanni Battista Belzoni, gravura de Agostino Aglio | Abu_Simbel%3B_two_temples_seen_from_across_the_Nile_river._Col_Wellcome_V0014703.jpg
+- navio-holandes-nagasaki | O navio de Batávia chega a Nagasaki | Pintor japonês não identificado | Dutch_ship_in_Nagasaki_c_1820.jpg
+- ombos-belzoni | Um templo solto na beira do Nilo | Giovanni Battista Belzoni | View_of_the_ruins_of_Ombos_and_adjacent_country_illustration_from_the_kings_tombs_in_Thebes_by_Giovanni_Battista_Belzoni_(1778-1823)_from_Plates_illustrative_of_the_researches_and_operations_in_Egypt_and_Nubia_(1820).jpg
+- tuaregues-lyon | Dois tuaregues no caminho do Saara | George Francis Lyon | Tuarick_in_a_Shirt_of_Leather,_Tuarick_of_Aghades.jpg
+- nuvens-constable | O homem que anotava as nuvens | John Constable | John_Constable_-_Cloud_Study_-_Google_Art_Project.jpg
+- presidio-choris | São Francisco quando era só um quartel | Louis Choris, litografia de Victor Adam | Victor_Adam_after_Louis_Choris_-_Vue_du_Presidio_san_Francisco,_1822.jpg
+- mar-de-gelo-friedrich | O naufrágio que quase não se vê | Caspar David Friedrich | Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg
+- peixes-keiga | Os peixes que Siebold encomendou | Kawahara Keiga | Naturalis_Biodiversity_Center_-_RMNH.ART.309-Anguilla_japonica-Silurus_asotus-Plecoglossus_altivelis-Salanx-Neosalanx-Carassius_sp.-Kawahara_Keiga-1823-1829-Siebold_Collection-pencil_drawing-water_colour.jpeg
+- langsdorff-florence | O chefe, visto pelo seu desenhista | Hercule Florence | Hercule_Florence_%E2%80%93_Langsdorff._(1827).jpg
+- periquito-carolina-audubon | O papagaio que os Estados Unidos perderam | John James Audubon, gravura de Robert Havell Jr. | 26_Carolina_Parrot.jpg
+- floresta-rugendas | A Mata Atlântica antes do machado | Johann Moritz Rugendas | For%C3%A8t_Vi%C3%A9rge_Pr%C3%A8s_Manqueritipa_dans_la_province_de_Rio_de_Janeiro.png
+- grande-onda-hokusai | Os remadores debaixo da Grande Onda | Katsushika Hokusai | Tsunami_by_hokusai_19th_century.jpg
+- nagasaki-keiga | A ilhota por onde o Japão espiava o mundo | Kawahara Keiga e ateliê | Kawahara_Nagasaki.jpg
+- navio-ryukyu | O navio que voltou da China | Pintor sem nome registrado | Ryukyu_Tribute_Ship_Folding_Screen_Kyoto_University_Museum.png
+- fuji-hokusai | O Fuji vermelho | Katsushika Hokusai | &#x27;South_Wind,_Clear_Sky&#x27;_by_Hokusai,_Honolulu_Museum_of_Art.jpg
+- arara-de-lear | A arara que levou 146 anos para ser achada | Edward Lear | Anodorhynchus_leari_by_Edward_Lear.jpg
+- catlin-stumickosucks | Stu-mick-o-súcks, chefe dos kainai | George Catlin | George_Catlin_-_Buffalo_Bulls_Back_Fat_-_Smithsonian.jpg
+- arqueiro-debret | O arqueiro que atira com os pés | Jean-Baptiste Debret | Caboclo_by_Jean-Baptiste_Debret_1834.jpg
+- beagle-martens | O Beagle deitado na praia | Conrad Martens, gravura de Thomas Landseer | TheBeagleLaidAshore.png
+- santa-rosalia-rugendas | Rei e rainha na festa dos negros | Johann Moritz Rugendas, litografia | Festa_de_Santa_Ros%C3%A1lia_AN.tif
+- arau-gigante-audubon | O pinguim do Norte, oito anos antes do fim | John James Audubon, gravura de Robert Havell Jr. | 341_Great_Auk.jpg
+- kailua-kepohoni | Kepohoni grava a terra atrás de Kailua | Kepohoni, a partir de desenho da senhorita Thurston | View_of_the_countryback_of_Kailua,_ca._1836._Drawn_by_Miss_Thurston,_engraved_by_Kepohoni.jpg
+- arvore-darwin | “Eu acho”, escreveu Darwin | Charles Darwin | Darwin_Tree_1837.png
+- flamingo-audubon | O flamingo que não cabia na página | John James Audubon, gravura de Robert Havell Jr. | 431_American_Flamingo.jpg
+- banquisa-dumont-durville | Escapando da prisão de gelo | Expedição de Dumont d’Urville | Atlas_pittoresque_pl_025.jpg
+- karnak-roberts | Na sala das colunas de Karnak | David Roberts, litografia de Louis Haghe | Karnacs2.jpg
+- raposa-de-darwin | A raposa que se distraiu com os oficiais | Artista não identificado, livro de George R. Waterhouse | The_zoology_of_the_voyage_of_H.M.S._Beagle_(Pl._6)_white_background.jpg
+- petra-roberts | O Mosteiro de Petra em 1839 | David Roberts, litografia de Louis Haghe | David_Roberts_-_El_Deir_Petra_-_1927.141_-_Cleveland_Museum_of_Art.jpg
+- esfinge-roberts | A Esfinge com areia até o peito | David Roberts | The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg
+- temeraire-turner | A última viagem do Temeraire | J. M. W. Turner | The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+- tentilhao-do-cacto-gould | O tentilhão do cacto e a artista esquecida | Elizabeth Gould e John Gould | Cactornis_assimilis.jpg
+- terra-adelia-lebreton | O dia em que a Antártica virou Adélia | Louis Le Breton, litografia | Reconnaissance_de_la_Terre_Adelie,_le_20_Janvier_1840.jpg
+- mauna-loa-agate | Acampamento no alto do vulcão | Alfred Thomas Agate, gravura | Wilkes_campsite.jpg
+- bisoes-bodmer | A caça ao bisão nas planícies | Karl Bodmer, gravura de Charles Vogel | Tableau_31_Indians_hunting_the_bison_by_Karl_Bodmer.jpg
+- nevasca-turner | O vapor no meio da nevasca | J. M. W. Turner | Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour&#x27;s_Mouth_-_WGA23178.jpg
+- hana-maui | Hana, em Maui, gravada por um estudante | Estudante havaiano de Lahainaluna, sem nome registrado | Hana_Ma_Maui.jpg
+- labna-catherwood | O arco maia de Labná | Frederick Catherwood | Catherwood&#x27;s_views_of_ancient_monuments_in_Central_America_%26_Yucatan._Gateway_at_Labnah_LCCN2003680006.jpg
+- tulum-catherwood | O castelo de Tulum engolido pelo mato | Frederick Catherwood | TulumCatherwood1844.jpg
+- tentilhoes-gould | Quatro bicos, uma ideia | John Gould | Darwin&#x27;s_finches_by_Gould.jpg
+- vincennes-wilkes | Um navio na baía da Decepção | Charles Wilkes, gravura de C. A. Jewett | Vincennes.png
+- erebus-terror-carmichael | A Antártica imaginada em casa | John Wilson Carmichael | &#x27;Erebus&#x27;_and_&#x27;Terror&#x27;_in_the_Antarctic_RMG_BHC1215.tiff
+- rododendro-hooker | O jardim suspenso do Himalaia | Walter Hood Fitch, a partir de Joseph Hooker | The_rhododendrons_of_Sikkim-Himalaya_(Tab._I)_(8221577520).jpg
+- lago-ngami-ryder | O lago Ngami e o desenhista que não voltou | Alfred Ryder, gravura de Josiah Wood Whymper | Lake_Ngami;_Africans_and_European_explorers_on_its_bank._Etc_Wellcome_V0018832.jpg
+- manto-ainu | Uma roupa tirada do olmo | Tecelã ainu, sem nome registrado | Coat,_Ainu,_Hokkaido,_1800s_AD,_attus_(bast_fiber)_-_Tokyo_National_Museum_-_Ueno_Park,_Tokyo,_Japan_-_DSC09077.jpg
+- tampan-lampung | O pano do navio, para cada passagem da vida | Tecelã de Lampung, sem nome registrado | &#x27;Tampan&#x27;_(ship_cloth)_from_Lampung,_Sumatra,_Indonesia,_19th_century,_Honolulu_Museum_of_Art,_9744.1.JPG
+- kinzembe-kongo | A ráfia que os reis mandavam de presente | Artista do povo kongo ou vizinho, sem nome registrado | Kinzembe_or_Zamba_kya_Mfumu,_Kongo-related_people,_Democratic_Republic_of_Congo,_or_Angola,_possibly_19th_century_AD,_raffia_palm_fiber_-_Textile_Museum,_George_Washington_University_-_DSC09766.JPG
+- contas-borneu | Contas para proteger quem vai nas costas | Artista kenyah ou kayan, sem nome registrado | Beadwork_panel_from_a_baby_carrier,_Borneo,_Kalimantan,_Apo-Kayan_Dayak,_19th_century,_HAA.JPG
+- masi-fiji | O pano de Fiji que selava alianças | Artista de Fiji, sem nome registrado | Tapa_Cloth_(Fiji),_19th_century_(CH_18344477).jpg
+- kano-barth | Kano vista do monte Dala | Heinrich Barth, desenho final de Johann Martin Bernatz | Barth_1857_Kano_from_Mount_Dala.jpg
+- chegada-timbuktu-barth | Timbuktu aparece no horizonte | Heinrich Barth, desenho final de Johann Martin Bernatz | TIMBUKTU-EINZUG.jpg
+- navio-qalaherriaq | O navio que levou Qalaherriaq embora | Qalaherriaq (Erasmus Augustine Kallihirua) | Anchor_Ship,_Qalaherriaq.jpg
+- investigator-cresswell | O navio inclinado pelo gelo | Samuel Gurney Cresswell, litografia de William Simpson | HMS_Investigator_(Banks_Island,_1851).jpg
+- naruto-hiroshige | Os redemoinhos de Naruto | Utagawa Hiroshige | Awa_no_Naruto-%E9%9B%AA%E6%9C%88%E8%8A%B1_%E9%98%BF%E6%B3%A2%E9%B3%B4%E9%96%80%E4%B9%8B%E9%A2%A8%E6%99%AF-The_Whirlpools_of_Awa_MET_DP146864.jpg
+- chuva-edo-hiroshige | A chuva pega todo mundo na ponte | Utagawa Hiroshige | Hiroshige,_Sudden_shower_over_Shin-%C5%8Chashi_bridge_and_Atake,_1857.jpg
+- terraco-timbuktu-barth | Timbuktu do alto do terraço | Heinrich Barth, desenho final de Johann Martin Bernatz | Barth_1858_Timbuktu_from_terrace.jpg
+- gorila-wolf | O gorila que Wolf nunca viu vivo | Joseph Wolf | A_large_male_gorilla._Coloured_lithograph_by_J_Wolf._Wellcome_V0021468.jpg
+- everest-schlagintweit | O Everest que era outra montanha | Hermann Schlagintweit | Gaurisankar_or_Mount_Everest,_Himalayas,_Nepal_Wellcome_L0038491.jpg
+- livro-aron | O livro que Aron ilustrou deitado | Aron de Kangeq | Kaladlit_okalluktualliait,_kal%C3%A2dlisut_kablunatudlo,_by_Aron_of_Kangeq,_L._M%C3%B8ller,_Godthaab,_Greenland,_1859-1863_-_Peabody_Museum,_Harvard_University_-_DSC06069.jpg
+- cotopaxi-church | O Cotopaxi acorda | Frederic Edwin Church | Cotopaxi_church.jpg
+- rochosas-bierstadt | O acampamento shoshone nas Rochosas | Albert Bierstadt | Albert_Bierstadt_-_The_Rocky_Mountains,_Lander&#x27;s_Peak.jpg
+- floresta-bates | Dentro da floresta de Bates | Ilustrador não identificado, do livro de Henry Walter Bates | Naturalist_on_the_River_Amazons_figure_4.png
+- linha-wallace | A linha que separa dois mundos de bichos | Alfred Russel Wallace | Wallace-line1.jpg
+- ictiossauro-riou | A briga que nunca houve no mar jurássico | Édouard Riou, gravura de Laurent Hotelin e Alexandre Hurel | Ichthyosaur_and_Plesiosaur_1863.jpg
+- kosciuszko-von-guerard | O cientista e o pintor no teto da Austrália | Eugene von Guérard | Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg
+- cataratas-baines | O sol nasce nas Cataratas Vitória | Thomas Baines, litografia de T. Picken | Baines_Falls_by_Sunrise_col_print.jpg
+- aurora-church | Uma janela acesa sob a aurora | Frederic Edwin Church | Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg
+- pirapitinga-burkhardt | A pirapitinga pintada em Tefé | Jacques Burkhardt | Piaractus_brachypomus_(Teffe,_Brazil,_4_October_1865).jpg
+- merapi-raden-saleh | O Merapi pintado por um javanês | Raden Saleh | Raden_Sarief_Bustaman_Saleh_-_The_Eruption_of_Mt_Merapi,_by_Day_(1865).jpg
+- barqueiro-zambeze-baines | Zanjueelah, o barqueiro das corredeiras | Thomas Baines, litografia de Day & Son | Zanjueelah,_the_boatman_of_the_rapids_(The_Victoria_Falls,_Zambezi_River,_Sketched_on_the_Spot)_(1865)_%E2%80%94_Thomas_Baines.jpg
+- manta-dine | A manta que viajou mais que a tecelã | Tecelã diné (navajo), sem nome registrado | Chief&#x27;s_blanket_MET_DP-17955-001.jpg
+- canoas-estreito-torres-baines | O encontro das canoas com o Tom Tough | Thomas Baines | Thomas_Baines_c.1855_Aboriginal_Canoes.jpg
+- ave-de-ali-keulemans | A ave que Ali encontrou | John Gerrard Keulemans | The_Malay_Archipelago_(Fig._29)_(7402228922).jpg
+- pedras-whymper | Chuva de pedras no Matterhorn | James Mahoney, gravura de Edward Whymper | The_Ascent_of_the_Matterhorn_-_A_Cannonade_on_the_Matterhorn_(1862).png
+- panther-bradford | Verão no Ártico, no meio do gelo | William Bradford | An_Arctic_Summer-_Boring_Through_the_Pack_in_Melville_Bay_MET_DT2101.jpg
+- lula-nautilus-neuville | A lula gigante na janela do Nautilus | Alphonse de Neuville, gravura de Henri Hildibrand | 20000_squid_Nautilus_viewbay.jpg
+- londres-trem-dore | Londres vista do trem | Gustave Doré, gravura de Adolphe François Pannemaker | YCBA_London_a_Pilgrimage_06.jpg
+- saturno-trouvelot | Saturno na noite de 30 de novembro | Étienne Léopold Trouvelot | Trouvelot_-_The_planet_Saturn_-_1874.jpg
+- cratera-nasmyth | A Lua de gesso de Nasmyth | James Nasmyth | Normal_lunar_crater_-_J._Nasmyth._LCCN2001700463.jpg
+- cavaleiro-cheyenne | Um cheyenne conta a própria história | Artista cheyenne não identificado | Maffet_Ledger-_Drawing_MET_DP318427.jpg
+- manchas-solares-trouvelot | A pele do Sol às sete e meia da manhã | Étienne Léopold Trouvelot | Trouvelot_-_Group_of_sun_spots_-_1875.jpg
+- vale-mexico-velasco | O vale do México pintado por um naturalista | José María Velasco | Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg
+- nepenthes-north | A planta carnívora que virou espécie nova | Marianne North | MN561_A_New_Pitcher_Plant_from_the_Limestone_Mountains_of_Sarawak,_Borneo.jpg
+- eclipse-trouvelot | O eclipse de 1878, à mão | Étienne Léopold Trouvelot | Trouvelot_-_Total_eclipse_of_the_sun_-_1878.jpg
+- canoa-stanley | Diante das quedas Livingstone | Ilustrador não identificado, do livro de Henry M. Stanley | Through_the_dark_continent_-_or,_The_sources_of_the_Nile_around_the_great_lakes_of_equatorial_Africa_and_down_the_Livingstone_River_to_the_Atlantic_Ocean_(1899)_(14781910631).jpg
+- grand-canyon-holmes | O Grand Canyon camada por camada | William Henry Holmes | (Composite)_Panorama_From_Point_Sublime._%EF%BC%88Parts_I-III.%EF%BC%89_W.H._Holmes._Atlas_Sheets_XV-XVII._Julius_Bien_%26_Co._lith._U.S._(IA_dr_composite-panorama-from-point-sublime-parts-i-iii-wh-holmes-atlas-00094159).jpg
+- cavaleiro-arapaho | Cavalo e cavaleiro num livro de contas | Artista A do livro de Frank Henderson, arapaho | Horse_and_Rider_(Henderson_Ledger_Artist_A)_MET_DP258293.jpg
+- aviso-de-nevoeiro-homer | O nevoeiro vem vindo | Winslow Homer | Winslow_Homer_-_The_Fog_Warning_-_Google_Art_Project.jpg
+- radiolarios-haeckel | Os esqueletos de vidro do fundo do mar | Ernst Haeckel, litografia de Adolf Giltsch | Radiolaria_(Challenger)_Plate_063.jpg
+- marte-schiaparelli | Os canais que Marte não tinha | Giovanni Schiaparelli | Mars_Atlas_by_Giovanni_Schiaparelli_1888.jpg
+- borda-do-ceu-flammarion | O viajante que pôs a cabeça fora do céu | Artista desconhecido, livro de Camille Flammarion | Flammarion.jpg
+- siapo-samoa | Um pano feito de casca de árvore | Artista samoana, sem nome registrado | Siapo_mamanu_(tapa_cloth)_-_Google_Art_Project.jpg
+- ripon-speke | O amigo que não estava na nascente do Nilo | Robert Atkinson (assinatura na gravura) | Speke_and_Grant_at_Ripon_Falls,_from_1892_book_The_Story_of_Africa_and_its_Explorers.jpg
+- yellowstone-moran | O cânion que virou parque | Thomas Moran | Thomas_Moran_-_Grand_Canyon_of_the_Yellowstone_-_Smithsonian.jpg
+- retina-cajal | O explorador que entrou no olho | Santiago Ramón y Cajal | Line_drawing_of_the_retina_Wellcome_L0040596.jpg
+- lobo-blanca-seton | O caçador que mudou de lado | Ernest Thompson Seton | Wild_animals_I_Have_Known_-_Lobo_and_Blanca.png
+- medusas-haeckel | A medusa com o nome da mulher amada | Ernst Haeckel, litografia de Adolf Giltsch | Haeckel_Discomedusae_8.jpg
+- corrente-do-golfo-homer | Sozinho na Corrente do Golfo | Winslow Homer | Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg
+- rafia-kuba | O desenho que a bordadeira traz na memória | Tecelão e bordadeira kuba, sem nome registrado | Fabric,_raffia_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DSC05968.JPG
+- visitantes-roerich | Os varegues sobem o rio | Nicholas Roerich | Nicholas_Roerich,_Guests_from_Overseas.jpg
+- marfim-angokwazhuk | Angokwazhuk desenha no marfim | Angokwazhuk (Happy Jack) | Engraved_walrus_tusk_by_Angokwazhuk_(Happy_Jack).JPG
+- beduinos-sargent | Dois beduínos e uma viagem para um mural | John Singer Sargent | Sargent_-_Study_of_Two_Bedouins,_1905-6,_1996.447.jpg
+- mapa-tuden | A terra do príncipe Tuden, vista do alto | Cartógrafo mongol, sem nome registrado | SetsenHanAimagTudenBanner.jpg
+- renas-turi | A fila de renas de Johan Turi | Johan Turi | Johan_Turi_Rajd.jpg
+- cabo-crozier-wilson | A grande muralha de gelo | Edward Adrian Wilson | Cape_Crozier_-_Watercolor_by_Wilson.jpg
+- aurora-nansen | O arco da aurora de Nansen | Fridtjof Nansen | Nansen_-_Nord_i_T%C3%A5keheimen,_woodcut_3.png
+- mapa-mattang | Um mapa das ondas, feito de varetas | Navegador das Ilhas Marshall, sem nome registrado | (Marshall_Islands_stick_chart,_Mattang_type)._LOC_2010586180.jpg
+- mapa-rebbelib | As ilhas Marshall inteiras numa armação | Navegador das Ilhas Marshall, sem nome registrado | Marshall_Islands_stick_chart,_Rebbelib_type._LOC_2010586182.jpg
+- mapa-meddo | Kwajalein é a concha grande | Navegador das Ilhas Marshall, sem nome registrado | (Marshall_Islands_stick_chart,_Meddo_type)._LOC_2010586181.jpg
+- flor-das-rochosas-walcott | A alpinista que pintava flores | Mary Vaux Walcott | Beargrass_(Xerophyllum_tenax)_by_Mary_Vaux_Walcott-saam1970.355.639.jpg
+- komagatake-yoshida | O mar de nuvens visto do Komagatake | Hiroshi Yoshida | Yoshida_Komagatake.jpg
