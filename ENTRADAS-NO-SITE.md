@@ -7,6 +7,8 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 29/12 · Plantão · Destaques do Plantão · /world/news-highlights · alimenta: Plantão, busca
+- 29/12 · Plantão · Notícias anteriores · /world/news-archive · alimenta: Plantão, busca
 - 29/12 · Destinos · Onças de Porto Jofre · /destinations/porto-jofre-jaguars · alimenta: mapa, quando ir, busca, categorias, alerta
 - 29/12 · Destinos · Chimpanzés de Gombe · /destinations/gombe-chimpanzees · alimenta: mapa, quando ir, busca, categorias, alerta
 - 29/12 · Destinos · Lêmures de Andasibe · /destinations/andasibe-indri-lemurs · alimenta: mapa, quando ir, busca, categorias, alerta
