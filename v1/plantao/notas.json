@@ -42,7 +42,11 @@
      ],
      "alt": "Parcelle de forêt tropicale défrichée"
     }
-   }
+   },
+   "img": "77e0f30c5b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg/1920px-SOBREVVO_EM_RONDONIA_DIA_07-08-2020_%28FOTO_BRUNO_KELLY%29_%2862%29_%2850224604772%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Amazônia Real from Manaus AM, Brasil, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "3035d8a744",
@@ -85,7 +89,27 @@
      ],
      "alt": "Uranus et ses anneaux vus par le télescope James Webb"
     }
-   }
+   },
+   "img": "3035d8a744",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2853513759239%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Andrea Luck, Wikimedia Commons, CC BY 2.0",
+   "galeria": [
+    {
+     "img": "3035d8a744-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png/1920px-Uranus_%28NIRCam_Compass_Image%29_%282023-117-01GWQDSFM5JFT8D8D2GHCBEY23%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "SCIENCE: NASA, ESA, CSA, STScI IMAGE PROCESSING: Joseph DePasquale (STScI), Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Uranus (NIRCam Compass Image) (2023-117-01GWQDSFM5JFT8D8D2GHCBEY23).png"
+    },
+    {
+     "img": "3035d8a744-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg/1920px-Uranus_-_NASA-ESA_JWST_Space_Telescope_%2854879990600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Andrea Luck, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Uranus - NASA-ESA JWST Space Telescope (54879990600).jpg"
+    }
+   ]
   },
   {
    "id": "74ff34d002",
@@ -171,7 +195,11 @@
      ],
      "alt": "Tortue verte nageant au-dessus d’un herbier"
     }
-   }
+   },
+   "img": "7dc4f16a01",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Friendly_Green_Sea_Turtle_%2848940725538%29.jpg/1920px-Friendly_Green_Sea_Turtle_%2848940725538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "LASZLO ILYES from Cleveland, Ohio, USA, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "61a932a5bb",
@@ -214,7 +242,34 @@
      ],
      "alt": "Le fleuve Paraná à Rosario, Argentine"
     }
-   }
+   },
+   "img": "61a932a5bb",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/R%C3%ADo_Paran%C3%A1_desde_Parque_Espa%C3%B1a%2C_Rosario_01.jpg/1920px-R%C3%ADo_Paran%C3%A1_desde_Parque_Espa%C3%B1a%2C_Rosario_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Cesar Pérez, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "61a932a5bb-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/D%C3%ADa_nublado_en_el_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg/1920px-D%C3%ADa_nublado_en_el_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "César Pérez, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Día nublado en el Río Paraná (Rosario).jpg"
+    },
+    {
+     "img": "61a932a5bb-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Veleros_en_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg/1920px-Veleros_en_R%C3%ADo_Paran%C3%A1_%28Rosario%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "César Pérez, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Veleros en Río Paraná (Rosario).jpg"
+    },
+    {
+     "img": "61a932a5bb-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Paran%C3%A1_River%2C_Rosario_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Pablo D. Flores, Wikimedia Commons, CC BY-SA 2.5",
+     "ilustr": true,
+     "arquivo": "File:Paraná River, Rosario (1).jpg"
+    }
+   ]
   },
   {
    "id": "cc6381be69",
