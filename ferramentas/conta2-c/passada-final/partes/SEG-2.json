@@ -1,0 +1,211 @@
+[
+ {
+  "slug": "old-havana",
+  "motivo": "resumo: Reino Unido passou a desaconselhar qualquer viagem a Cuba",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "O Reino Unido aconselha só viagens essenciais a Cuba (dez. 2026).",
+   "en": "The UK advises against all but essential travel to Cuba (Dec 2026).",
+   "es": "El Reino Unido aconseja solo viajes esenciales a Cuba (dic. 2026).",
+   "fr": "Le Royaume-Uni déconseille tout voyage non essentiel à Cuba (déc. 2026)."
+  },
+  "depois": {
+   "pt": "Não viaje a Cuba agora: depois dos ataques militares dos Estados Unidos em Havana, em 28 de dezembro de 2026, o Reino Unido desaconselha qualquer viagem ao país.",
+   "en": "Do not travel to Cuba now: after the US military strikes in Havana on 28 December 2026, the UK advises against all travel to the country.",
+   "es": "No viajes a Cuba ahora: tras los ataques militares de Estados Unidos en La Habana, el 28 de diciembre de 2026, el Reino Unido desaconseja todo viaje al país.",
+   "fr": "N’allez pas à Cuba en ce moment : après les frappes militaires américaines à La Havane, le 28 décembre 2026, le Royaume-Uni déconseille tout voyage dans le pays."
+  },
+  "campo": "resumo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "descrição de busca sem aviso, parecia convite",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "Guia de Havana Velha em 2026: Plaza de Armas, Catedral, Plaza Vieja, El Morro, La Cabaña e o canhonaço, Malecón, Viñales, quando ir, como chegar, custos, segurança e história.",
+   "en": "Old Havana guide for 2026: Plaza de Armas, the Cathedral, Plaza Vieja, El Morro, La Cabaña and the cannon ceremony, the Malecón, Viñales, when to go, getting there, costs, safety and history.",
+   "es": "Guía de La Habana Vieja en 2026: Plaza de Armas, Catedral, Plaza Vieja, El Morro, La Cabaña y el cañonazo, Malecón, Viñales, cuándo ir, cómo llegar, costos, seguridad e historia.",
+   "fr": "Guide de la Vieille Havane en 2026 : Plaza de Armas, cathédrale, Plaza Vieja, El Morro, La Cabaña et le coup de canon, Malecón, Viñales, quand partir, accès, coûts, sécurité et histoire."
+  },
+  "depois": {
+   "pt": "Não viaje a Cuba agora (dez. 2026). Guia de Havana Velha em 2026: Plaza de Armas, Catedral, Plaza Vieja, El Morro, La Cabaña e o canhonaço, Malecón, Viñales, quando ir, como chegar, custos, segurança e história.",
+   "en": "Do not travel to Cuba now (Dec 2026). Old Havana guide for 2026: Plaza de Armas, the Cathedral, Plaza Vieja, El Morro, La Cabaña and the cannon ceremony, the Malecón, Viñales, when to go, getting there, costs, safety and history.",
+   "es": "No viajes a Cuba ahora (dic. 2026). Guía de La Habana Vieja en 2026: Plaza de Armas, Catedral, Plaza Vieja, El Morro, La Cabaña y el cañonazo, Malecón, Viñales, cuándo ir, cómo llegar, costos, seguridad e historia.",
+   "fr": "N’allez pas à Cuba en ce moment (déc. 2026). Guide de la Vieille Havane en 2026 : Plaza de Armas, cathédrale, Plaza Vieja, El Morro, La Cabaña et le coup de canon, Malecón, Viñales, quand partir, accès, coûts, sécurité et histoire."
+  },
+  "campo": "descricao-seo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "aviso de abertura vencido (o rótulo em negrito \"Antes de tudo:\" fica como está)",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "o Reino Unido aconselha só viagens essenciais a Cuba (25/09/2026). Faltam luz, combustível, água e remédios, os aeroportos estão sem combustível de avião e várias companhias pararam de voar. Se puder, adie. Se for, leia a parte de segurança antes de comprar.",
+   "en": "the United Kingdom advises against all but essential travel to Cuba (25 September 2026). Power, fuel, water and medicines are short, airports have no jet fuel and several airlines have stopped flying. If you can, postpone. If you go, read the safety section before you buy.",
+   "es": "el Reino Unido aconseja solo viajes esenciales a Cuba (25/09/2026). Faltan luz, combustible, agua y medicinas, los aeropuertos no tienen combustible de avión y varias aerolíneas dejaron de volar. Si puedes, aplaza el viaje. Si vas, lee la parte de seguridad antes de comprar.",
+   "fr": "le Royaume-Uni déconseille tout voyage non essentiel à Cuba (25/09/2026). L’électricité, le carburant, l’eau et les médicaments manquent, les aéroports n’ont plus de kérosène et plusieurs compagnies ne volent plus. Si vous le pouvez, reportez. Si vous partez, lisez la partie sécurité avant d’acheter."
+  },
+  "depois": {
+   "pt": "não viaje a Cuba agora. Em 28 de dezembro de 2026, os Estados Unidos anunciaram ataques militares a instalações em Havana, e o Reino Unido passou a desaconselhar qualquer viagem ao país. Faltam luz, combustível, água e remédios, os aeroportos estão sem combustível de avião e muitos voos foram cancelados. Adie a viagem. Se você já está lá, leia a parte de segurança e siga o aviso do seu governo.",
+   "en": "do not travel to Cuba now. On 28 December 2026 the United States announced military strikes on facilities in Havana, and the United Kingdom now advises against all travel to the country. Power, fuel, water and medicines are short, airports have no jet fuel and many flights have been cancelled. Postpone your trip. If you are already there, read the safety section and follow your government’s advice.",
+   "es": "no viajes a Cuba ahora. El 28 de diciembre de 2026, Estados Unidos anunció ataques militares contra instalaciones en La Habana, y el Reino Unido pasó a desaconsejar todo viaje al país. Faltan luz, combustible, agua y medicinas, los aeropuertos no tienen combustible de avión y muchos vuelos fueron cancelados. Aplaza el viaje. Si ya estás allí, lee la parte de seguridad y sigue el aviso de tu gobierno.",
+   "fr": "n’allez pas à Cuba en ce moment. Le 28 décembre 2026, les États-Unis ont annoncé des frappes militaires contre des installations à La Havane, et le Royaume-Uni déconseille désormais tout voyage dans le pays. L’électricité, le carburant, l’eau et les médicaments manquent, les aéroports n’ont plus de kérosène et de nombreux vols ont été annulés. Reportez votre voyage. Si vous êtes déjà sur place, lisez la partie sécurité et suivez les consignes de votre gouvernement."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "voos: espaço aéreo de Havana (EASA CZIB-2026-10)",
+  "fonte": "https://www.easa.europa.eu/en/print/pdf/node/144756",
+  "antes": {
+   "pt": "tenha dinheiro para ficar mais dias.",
+   "en": "have money for extra days.",
+   "es": "lleva dinero para quedarte más días.",
+   "fr": "prévoyez de l’argent pour rester quelques jours de plus."
+  },
+  "depois": {
+   "pt": "tenha dinheiro para ficar mais dias. Depois dos ataques de 28 de dezembro de 2026, a agência europeia de aviação (EASA) recomendou que as companhias evitem o espaço aéreo de Havana até 4 de janeiro de 2027, e o prazo pode mudar. Não vá ao aeroporto sem confirmar o voo.",
+   "en": "have money for extra days. After the strikes of 28 December 2026, the EU aviation agency (EASA) advised airlines to avoid Havana airspace until 4 January 2027, a date that may change. Do not go to the airport without confirming your flight.",
+   "es": "lleva dinero para quedarte más días. Tras los ataques del 28 de diciembre de 2026, la agencia europea de aviación (EASA) recomendó a las aerolíneas evitar el espacio aéreo de La Habana hasta el 4 de enero de 2027, plazo que puede cambiar. No vayas al aeropuerto sin confirmar el vuelo.",
+   "fr": "prévoyez de l’argent pour rester quelques jours de plus. Après les frappes du 28 décembre 2026, l’agence européenne de la sécurité aérienne (EASA) a recommandé aux compagnies d’éviter l’espace aérien de La Havane jusqu’au 4 janvier 2027, une date qui peut changer. N’allez pas à l’aéroport sans avoir confirmé votre vol."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "Viñales: \"só vá com a volta garantida\" parecia convite",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "Hoje falta combustível: só vá com a volta garantida.",
+   "en": "Fuel is short today: only go with your return trip secured.",
+   "es": "Hoy falta combustible: ve solo con la vuelta asegurada.",
+   "fr": "Le carburant manque aujourd’hui : n’y allez que si le retour est assuré."
+  },
+  "depois": {
+   "pt": "Não vá agora: falta combustível, e o Reino Unido desaconselha qualquer viagem a Cuba (29/12/2026).",
+   "en": "Do not go now: fuel is short, and the UK advises against all travel to Cuba (29 December 2026).",
+   "es": "No vayas ahora: falta combustible y el Reino Unido desaconseja todo viaje a Cuba (29/12/2026).",
+   "fr": "N’y allez pas en ce moment : le carburant manque et le Royaume-Uni déconseille tout voyage à Cuba (29/12/2026)."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "Viñales, como chegar: \"só vá com transporte confirmado\" parecia convite",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "Hoje o combustível é racionado e a volta pode falhar. Só vá com transporte de ida e volta confirmado, durante o dia: as estradas não têm luz e o socorro demora.",
+   "en": "Fuel is now rationed and the return may fall through. Go only with confirmed transport both ways, and by day: roads are unlit and help is slow to arrive.",
+   "es": "Hoy el combustible está racionado y la vuelta puede fallar. Ve solo con transporte confirmado de ida y vuelta, y de día: las carreteras no tienen luz y la ayuda tarda.",
+   "fr": "Le carburant est aujourd’hui rationné et le retour peut être annulé. N’y allez qu’avec un transport confirmé dans les deux sens, et de jour : les routes ne sont pas éclairées et les secours tardent."
+  },
+  "depois": {
+   "pt": "Hoje o combustível é racionado, as estradas não têm luz e o socorro demora. Não faça este trajeto a passeio enquanto o seu governo desaconselhar a viagem.",
+   "en": "Fuel is now rationed, roads are unlit and help is slow to arrive. Do not make this trip for leisure while your government advises against travel.",
+   "es": "Hoy el combustible está racionado, las carreteras no tienen luz y la ayuda tarda. No hagas este trayecto por turismo mientras tu gobierno desaconseje el viaje.",
+   "fr": "Le carburant est aujourd’hui rationné, les routes ne sont pas éclairées et les secours tardent. Ne faites pas ce trajet pour le plaisir tant que votre gouvernement déconseille le voyage."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "segurança: níveis do Reino Unido, França, Canadá e Estados Unidos vencidos; falta o que fazer quem está lá",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance ; https://travel.state.gov/en/international-travel/travel-advisories/cuba.html ; https://www.diplomatie.gouv.fr/fr/information-par-pays/cuba/dernieres-minutes-et-alertes ; Canadá só imprensa: https://www.travelmarketreport.com/canada/air/articles/canada-issues-avoid-all-travel-warning-for-cuba-airlines-reroute-caribbean-flights",
+  "antes": {
+   "pt": "O Reino Unido aconselha só viagens essenciais a Cuba (25/09/2026), porque faltam combustível, luz, água e itens básicos. O Canadá também pede para evitar viagens não essenciais. Os Estados Unidos pedem mais cautela, nível 2, por crime e falta de energia (07/05/2025).",
+   "en": "The United Kingdom advises against all but essential travel to Cuba (25 September 2026) because fuel, power, water and basic goods are short. Canada also says to avoid non-essential travel. The United States says to exercise increased caution, level 2, because of crime and unreliable power (7 May 2025).",
+   "es": "El Reino Unido aconseja solo viajes esenciales a Cuba (25/09/2026), porque faltan combustible, luz, agua y productos básicos. Canadá también pide evitar los viajes no esenciales. Estados Unidos pide más cautela, nivel 2, por el crimen y la falta de energía (07/05/2025).",
+   "fr": "Le Royaume-Uni déconseille tout voyage non essentiel à Cuba (25/09/2026), car le carburant, l’électricité, l’eau et les produits de base manquent. Le Canada demande lui aussi d’éviter les voyages non essentiels. Les États-Unis appellent à une prudence accrue, niveau 2, à cause de la criminalité et des coupures (07/05/2025)."
+  },
+  "depois": {
+   "pt": "Em 29 de dezembro de 2026, o Reino Unido desaconselha qualquer viagem a Cuba, por causa dos ataques militares do dia 28, dos protestos e da falta de combustível, luz, água e itens básicos. A França também desaconselha formalmente qualquer viagem, e o Canadá, segundo a imprensa, também, e pede a quem está lá que fique abrigado onde está. Os Estados Unidos pedem para reconsiderar a viagem, nível 3, por distúrbios, crime e falta de energia (28/12/2026). Se você está em Cuba, fique longe de instalações militares, do porto de Havana e de aglomerações, acompanhe as notícias e siga as autoridades locais e o seu governo.",
+   "en": "As of 29 December 2026, the United Kingdom advises against all travel to Cuba because of the military strikes of the 28th, protests and shortages of fuel, power, water and basic goods. France also formally advises against any travel, and Canada, according to press reports, says the same and tells people already there to shelter in place. The United States says to reconsider travel, level 3, because of unrest, crime and unreliable power (28 December 2026). If you are in Cuba, stay away from military sites, the port of Havana and crowds, follow the news and do what local authorities and your government advise.",
+   "es": "El 29 de diciembre de 2026, el Reino Unido desaconseja todo viaje a Cuba por los ataques militares del día 28, las protestas y la falta de combustible, luz, agua y productos básicos. Francia también desaconseja formalmente cualquier viaje, y Canadá, según la prensa, pide lo mismo y dice a quienes ya están allí que permanezcan a resguardo. Estados Unidos pide reconsiderar el viaje, nivel 3, por disturbios, crimen y falta de energía (28/12/2026). Si estás en Cuba, aléjate de las instalaciones militares, del puerto de La Habana y de las aglomeraciones, sigue las noticias y haz caso a las autoridades locales y a tu gobierno.",
+   "fr": "Au 29 décembre 2026, le Royaume-Uni déconseille tout voyage à Cuba en raison des frappes militaires du 28, des manifestations et du manque de carburant, d’électricité, d’eau et de produits de base. La France déconseille elle aussi formellement tout voyage, et le Canada, selon la presse, fait de même et demande à ceux qui sont déjà sur place de rester à l’abri. Les États-Unis demandent de reconsidérer le voyage, niveau 3, à cause des troubles, de la criminalité et des coupures (28/12/2026). Si vous êtes à Cuba, tenez-vous à l’écart des sites militaires, du port de La Havane et des rassemblements, suivez l’actualité et les consignes des autorités locales et de votre gouvernement."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "kilauea",
+  "motivo": "o episódio 59 aconteceu em 28/12; a frase sobre o 58 e a pausa de 23/12 venceu",
+  "fonte": "https://www.usgs.gov/volcanoes/kilauea/volcano-updates",
+  "antes": {
+   "pt": "O episódio 58 acabou em 14 de dezembro de 2026, e em 23 de dezembro o vulcão estava em pausa, no nível de atenção (advisory, amarelo). O nível sobe quando a lava volta. O USGS publica as datas prováveis do próximo episódio: confira na página dele no dia.",
+   "en": "Episode 58 ended on December 14, 2026, and on December 23 the volcano was paused, at the advisory level (yellow). The level goes up when the lava returns. The USGS publishes the likely dates of the next episode: check its page on the day.",
+   "es": "El episodio 58 terminó el 14 de diciembre de 2026, y el 23 de diciembre el volcán estaba en pausa, en el nivel de aviso (advisory, amarillo). El nivel sube cuando vuelve la lava. El USGS publica las fechas probables del próximo episodio: consulta su página ese mismo día.",
+   "fr": "L’épisode 58 s’est terminé le 14 décembre 2026, et le 23 décembre le volcan était en pause, au niveau de vigilance (advisory, jaune). Le niveau monte quand la lave revient. L’USGS publie les dates probables du prochain épisode : consultez sa page le jour même."
+  },
+  "depois": {
+   "pt": "O episódio 59 aconteceu em 28 de dezembro de 2026, durou cerca de duas horas, e depois a erupção entrou em pausa. O nível de alerta sobe quando a lava volta e desce na pausa. Confira na página do USGS, no dia, se há lava e qual é o nível.",
+   "en": "Episode 59 took place on 28 December 2026 and lasted about two hours, after which the eruption paused. The alert level rises when the lava returns and drops during the pause. Check the USGS page on the day to see whether there is lava and what the level is.",
+   "es": "El episodio 59 ocurrió el 28 de diciembre de 2026, duró unas dos horas y después la erupción entró en pausa. El nivel de alerta sube cuando vuelve la lava y baja durante la pausa. Consulta ese mismo día en la página del USGS si hay lava y cuál es el nivel.",
+   "fr": "L’épisode 59 a eu lieu le 28 décembre 2026 et a duré environ deux heures, puis l’éruption s’est mise en pause. Le niveau d’alerte monte quand la lave revient et redescend pendant la pause. Vérifiez le jour même sur la page de l’USGS s’il y a de la lave et quel est le niveau."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "falta o aviso novo de Cuba e do Caribe",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance ; https://www.easa.europa.eu/en/print/pdf/node/144756",
+  "antes": {
+   "pt": "Omã não aparece na lista do Itamaraty de julho.",
+   "en": "Oman is not on Itamaraty’s July list.",
+   "es": "Omán no aparece en la lista de Itamaraty de julio.",
+   "fr": "Oman ne figure pas dans la liste de l’Itamaraty de juillet."
+  },
+  "depois": {
+   "pt": "Omã não aparece na lista do Itamaraty de julho. Fora do Oriente Médio: em 28 de dezembro de 2026, os Estados Unidos anunciaram ataques militares em Havana. O Reino Unido passou a desaconselhar qualquer viagem a Cuba, e a EASA recomendou que as companhias evitem o espaço aéreo de Havana até 4 de janeiro de 2027. Se a sua viagem passa por Cuba ou pelo Caribe, confirme o voo com a companhia e leia o aviso do seu governo.",
+   "en": "Oman is not on Itamaraty’s July list. Outside the Middle East: on 28 December 2026 the United States announced military strikes in Havana. The United Kingdom now advises against all travel to Cuba, and EASA advised airlines to avoid Havana airspace until 4 January 2027. If your trip goes through Cuba or the Caribbean, confirm your flight with the airline and read your government’s advisory.",
+   "es": "Omán no aparece en la lista de Itamaraty de julio. Fuera de Oriente Medio: el 28 de diciembre de 2026, Estados Unidos anunció ataques militares en La Habana. El Reino Unido pasó a desaconsejar todo viaje a Cuba, y la EASA recomendó a las aerolíneas evitar el espacio aéreo de La Habana hasta el 4 de enero de 2027. Si tu viaje pasa por Cuba o el Caribe, confirma el vuelo con la aerolínea y lee el aviso de tu gobierno.",
+   "fr": "Oman ne figure pas dans la liste de l’Itamaraty de juillet. Hors du Moyen-Orient : le 28 décembre 2026, les États-Unis ont annoncé des frappes militaires à La Havane. Le Royaume-Uni déconseille désormais tout voyage à Cuba, et l’EASA a recommandé aux compagnies d’éviter l’espace aérien de La Havane jusqu’au 4 janvier 2027. Si votre voyage passe par Cuba ou les Caraïbes, confirmez votre vol auprès de la compagnie et lisez l’avis de votre gouvernement."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "travel-safely-in-tense-times",
+  "motivo": "data de atualização da página, por causa do acréscimo sobre Cuba",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba/warnings-and-insurance",
+  "antes": {
+   "pt": "Atualizado em 27 de dezembro de 2026",
+   "en": "Updated 27 December 2026",
+   "es": "Actualizado el 27 de diciembre de 2026",
+   "fr": "Mis à jour le 27 décembre 2026"
+  },
+  "depois": {
+   "pt": "Atualizado em 29 de dezembro de 2026",
+   "en": "Updated 29 December 2026",
+   "es": "Actualizado el 29 de diciembre de 2026",
+   "fr": "Mis à jour le 29 décembre 2026"
+  },
+  "campo": "corpo",
+  "parte": "2"
+ },
+ {
+  "slug": "old-havana",
+  "motivo": "data da conferência",
+  "fonte": "https://www.gov.uk/foreign-travel-advice/cuba (28/12/2026)",
+  "antes": {
+   "pt": "Avisos e regras de segurança conferidos em 24 de dezembro de 2026.",
+   "en": "Safety advice and rules checked on 24 December 2026.",
+   "es": "Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.",
+   "fr": "Avis et règles de sécurité vérifiés le 24 décembre 2026."
+  },
+  "depois": {
+   "pt": "Avisos e regras de segurança conferidos em 29 de dezembro de 2026.",
+   "en": "Safety advice and rules checked on 29 December 2026.",
+   "es": "Avisos y reglas de seguridad verificados el 29 de diciembre de 2026.",
+   "fr": "Avis et règles de sécurité vérifiés le 29 décembre 2026."
+  },
+  "campo": "corpo",
+  "parte": "2"
+ }
+]
