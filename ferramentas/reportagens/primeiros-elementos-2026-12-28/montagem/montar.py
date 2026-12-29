@@ -12,7 +12,7 @@ import info,ouro,ouro_dados; from commons import chave; from rotulos import *
 _ch=chave
 def chave(a): return {'Hessballon.jpg':'Hessballon-recorte-was'}.get(a) or _ch(a)  # recorte sem a borda branca
 from PIL import Image
-VER='1.1.0'; PASTA='v1/reportagens/primeiros-elementos'; ID='was-primeiros-elementos'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.1.1'; PASTA='v1/reportagens/primeiros-elementos'; ID='was-primeiros-elementos'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
 FL=json.load(open(F+'/fontes.json')); FO={f['id']:(f['n'],f['u']) for f in FL}

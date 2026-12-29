@@ -23,8 +23,8 @@
   "es": "El origen de la vida: de la primera célula a nosotros",
   "fr": "L’origine de la vie : de la première cellule à nous"
  },
- "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/MK-08240_Hamelin_Pool_Stromatolites-dc19a6a0-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.1.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/og-1.1.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
- "footer": "<!-- Reportagem \"A origem da vida\" (2026-12-29). Guia: ferramentas/reportagens/origem-da-vida-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.1.0.js\" defer></script>",
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/MK-08240_Hamelin_Pool_Stromatolites-dc19a6a0-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.1.1.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/og-1.1.1.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"A origem da vida\" (2026-12-29). Guia: ferramentas/reportagens/origem-da-vida-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.1.1.js\" defer></script>",
  "linguas": {
   "en": {
    "localeId": "6b084c5316d65d07bf2c66d0",

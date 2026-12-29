@@ -10,7 +10,7 @@ A=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(A); R=os.path.ab
 sys.path[:0]=[A,R+'/ferramentas/fotos-leves',R+'/ferramentas/reportagens/regra-de-ouro']
 import info,ouro,ouro_dados; from commons import chave; from rotulos import *
 from PIL import Image
-VER='1.1.0'; PASTA='v1/reportagens/fisica-da-viagem'; ID='was-fisica-da-viagem'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.1.1'; PASTA='v1/reportagens/fisica-da-viagem'; ID='was-fisica-da-viagem'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
 FL=json.load(open(F+'/fontes.json')); FO={f['id']:(f['n'],f['u']) for f in FL}

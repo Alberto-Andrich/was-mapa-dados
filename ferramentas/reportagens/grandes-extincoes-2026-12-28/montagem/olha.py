@@ -5,7 +5,7 @@ Uso: python3 -B olha.py <pasta de saída> [pecas|pagina|mede|mapa|ouro]   Precis
 import json,mimetypes,os,re,sys
 from playwright.sync_api import sync_playwright
 A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'); SAI=sys.argv[1]; MODO=sys.argv[2] if len(sys.argv)>2 else 'mede'
-sys.path[:0]=[A,R+'/ferramentas/fotos-leves']; VER='1.1.0'; SLUG='the-great-extinctions'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/ml/package/dist'); perdidos=set()
+sys.path[:0]=[A,R+'/ferramentas/fotos-leves']; VER='1.1.1'; SLUG='the-great-extinctions'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/ml/package/dist'); perdidos=set()
 def pagina(l,tema):
     return f'''<!doctype html><html lang="{l}" data-wf-page="x"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TIT[l]}</title>
 <script>try{{localStorage.setItem('was-tema','{tema}');localStorage.setItem('wasTema','{tema}')}}catch(e){{}}document.documentElement.setAttribute('data-tema','{tema}')</script>
