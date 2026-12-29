@@ -954,7 +954,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 ## 28/12/2026, 23h31 (mensagem da noite; ele foi dormir e responde de manhã)
 - CAP: a presidência do Silvio Martins foi de 1998 a 2000 (dois anos, um mandato).
 - Reportagens: pôr no espelho a do universo (primeiros elementos) para ele e o Marcos Palhares verem; Marcos vai olhar também a da origem da vida. Aspecto visual das cinco aprovado ("não estou lendo, só vendo"). Biólogo, paleontólogo e linguista: ele procura amanhã.
-- "Línguas em contato" vai também para o mapa da voz.
+- "Línguas em contato" vai também para o mapa da WAS, o Mapa da aventura (na transcrição, "mapa da voz").
 - Mestres: começar a trabalhar a figura dos mestres (Eratóstenes, Galileu, Carl Sagan, Feynman, Brian Cox, cosmologia e astrofísica). Silvio Martins também entra em Mestres.
 - Aconcágua: altitude "segundo o piloto", perfeito.
 - Duelos: chegar a 100.
