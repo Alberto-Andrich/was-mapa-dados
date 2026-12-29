@@ -994,3 +994,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 10h34: Filmoteca da home: um parágrafo de contexto em cada filme. FEITO na serie-home 1.8.0.
 - 29/12, 10h34: Alerta WAS na home: manter os três níveis (mínimo, médio, máximo), com a data de atualização de cada um; embaixo, o crédito dos mapas. FEITO na alerta-was 1.2.0.
 - 29/12, 10h34: Grandes exploradores: faltam as fotos de Elizabeth Gould e Gertrude Caton-Thompson; a de Maria Reiche mostra uma estátua: se for dela, pode ficar.
+- 29/12, 10h39: Silvio Martins já deu o sim (conversa com o Alberto em 28/12): pode usar o rosto dele e ilustrar o relato da melhor forma.
