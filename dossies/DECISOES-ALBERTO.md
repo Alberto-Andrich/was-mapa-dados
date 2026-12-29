@@ -978,3 +978,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 1h32: no iPad, Perrengues e Descobertas tinham o texto cortado. FEITO (serie-home 1.7.0).
 - 29/12, 7h49: ordem expressa dele para a limpeza do histórico do GitHub ("Está tudo parado, pode limpar o histórico."). FEITA às 8h41, conferida num clone novo às 8h59. Os números dos envios desde 8/12 mudaram; a tabela antigo/novo está fora do repositório. Toda cópia anterior tem de ser apagada e clonada de novo.
 - 29/12, 7h27: Plantão WAS pausado para a limpeza; religar depois que os robôs do GitHub voltarem.
+- 29/12, 9h21: o WAS Inicial 82 roda na Conta 1, com tarefas pontuais (uso dos tokens em 84%). O prompt da Conta 2 fica de reserva.
+- 29/12, 9h21: **REGRA DOS ÍCONES, permanente: perguntar SEMPRE a ele qual ícone usar em cada matéria, grande reportagem e guia de destino, antes de publicar.** O de "Dos primeiros elementos às estrelas" está errado; ele sugeriu um telescópio. Conferido: as seis reportagens novas herdaram o ícone de "Onde é o fim do mundo?".

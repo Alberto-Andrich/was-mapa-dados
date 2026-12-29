@@ -55,6 +55,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 170 | **Alta** (até 29/12) | 28/12 18h45 | Perguntas do WAS Inicial 81: menu dos exploradores; 8 perfis fora da lista; João e Vicente leem as páginas; quem não mandar retrato até 30/12; fotos de Arthur, Cristian, Mike e Ruver (13 a 16) | Responder no chat 81, pelo número |
 | 171 | **Alta** (até 29/12) | 28/12 18h45 | Listas de embaixadores em Quem somos e Onde estamos: uma decisão explicada no chat 81 | Responder no chat 81 |
 | 174 | **Alta** (29/12) | 29/12 09h | Limpeza do GitHub FEITA às 8h41. Falta: religar os robôs (Actions) e mandar o pedido ao suporte do GitHub | Fazer os dois passos |
+| 179 | **Alta** (29/12) | 29/12 09h | Ícones das seis reportagens novas e dos três guias de fauna | Escolher pelas opções com imagem, no chat 82 |
 | 175 | **Alta** (29/12) | 29/12 02h | Celso: parágrafo do Aconcágua, cargo e anos na WAS, subtítulo, Sanner Moraes ou Oliveira | Responder |
 | 176 | **Alta** (29/12) | 29/12 02h | Guias de fauna: escolher três (prontos: Porto Jofre, Gombe, Andasibe) | Escolher |
 | 177 | Média | 29/12 02h | Mestres: nome, ícone, vivos, grupo da WAS. Página no espelho: /world/masters | Olhar e responder |
