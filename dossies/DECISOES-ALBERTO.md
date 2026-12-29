@@ -1030,3 +1030,11 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Uyuni, versão 4: ainda não leu. Marrakech e Coworka: sem decisão.
 - Autorizou o desvio do perfil tirado do ar para o do Igor. No oficial em 29/12, com `v1/site/fora-1.0.1.js` e `mapa-aventura-v116.js`. O item continua publicado no CMS, porque 2 livros e 6 destinos apontam para ele: quem fecha a página é o porteiro.
 - Lição: publicar o espelho só depois do PRONTO. Um endereço novo aberto antes fica guardado como "não existe" no navegador; nesse caso, usar número de versão novo.
+
+## 29/12/2026, 17h16 a 17h27
+- Coworka: NÃO vai ser usada. A WAS terá endereço oficial próprio, que ele deu no chat. Não está escrito aqui; confirmar com ele onde pode aparecer.
+- Silvio Martins vê a página ANTES da abertura.
+- Uyuni, versão 4: PODE PUBLICAR sem ele ler antes ("prefiro ler publicado"). O texto está só no Mac dele: falta trazer.
+- Aconcágua: caixa de segurança aprovada. Página no ESPELHO: `/world/hanging-over-aconcagua` (página `6b34166398fa21bc6bd613ae`), 4 línguas, 8 fotos, gerador `ferramentas/relatos/aconcagua/gera.py`. Escondida no oficial por `EM_LEITURA` (porteiro) e `EXCL` (busca). Liberar: tirar dos dois.
+- Marcos Palhares: mensagem ENVIADA com as duas reportagens. Eduardo Nery: documentos entregues a ele em PDF. GitHub: abrindo o pedido ao suporte.
+- Material do Flávio Leão: 30/12. Fotos de Marrakech: depois das mensagens.
