@@ -1,0 +1,197 @@
+fim: prova
+class: povos|e2|af eu
+img: Samuel Johnson by Joshua Reynolds.jpg | Joshua Reynolds | Domínio público pela idade | a conferir | d
+uso: lado A: Samuel Johnson pintado por Joshua Reynolds | side A: Samuel Johnson painted by Joshua Reynolds | lado A: Samuel Johnson pintado por Joshua Reynolds | côté A : Samuel Johnson peint par Joshua Reynolds
+img: Pompeo Batoni - James Bruce of Kinnaird, 1730 - 1794. African explorer - PG 141 - National Galleries of Scotland.jpg | Pompeo Batoni, 1762 | Domínio público pela idade | 600 x 727 | d
+uso: lado B: James Bruce pintado por Pompeo Batoni em 1762 | side B: James Bruce painted by Pompeo Batoni in 1762 | lado B: James Bruce pintado por Pompeo Batoni en 1762 | côté B : James Bruce peint par Pompeo Batoni en 1762
+falta: Falta uma foto livre do castelo de Fasil, em Gondar, para a abertura.
+src: https://plants.jstor.org/stable/10.5555/al.ap.person.bm000001104 | A volta de Bruce e o descrédito em Londres | Bruce’s return and the disbelief in London | El regreso de Bruce y el descrédito en Londres | Le retour de Bruce et le discrédit à Londres | JSTOR Global Plants
+src: https://archive.spectator.co.uk/article/12th-february-2000/33/books | A frase de Johnson, contada por Boswell | Johnson’s remark, as told by Boswell | La frase de Johnson, contada por Boswell | Le mot de Johnson, rapporté par Boswell | The Spectator
+src: https://www.wikipedia.org/wiki/Travels_to_Discover_the_Source_of_the_Nile | O livro de 1790 e o que Henry Salt confirmou e corrigiu | The 1790 book, and what Henry Salt confirmed and corrected | El libro de 1790 y lo que Henry Salt confirmó y corrigió | Le livre de 1790, et ce que Henry Salt confirma ou corrigea | Wikipedia
+src: https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/bruce/bruce.html | A nascente já vista pelos jesuítas | The source already seen by the Jesuits | La fuente ya vista por los jesuitas | La source déjà vue par les jésuites | Princeton University Library
+src: https://gutenberg.org/files/39615/39615-h/39615-h.htm | A vida de Bruce, por Francis Head | Bruce’s life, by Francis Head | La vida de Bruce, por Francis Head | La vie de Bruce, par Francis Head | Project Gutenberg
+go: /explorers/james-bruce | A vida do viajante: [James Bruce]. | The traveller’s life: [James Bruce]. | La vida del viajero: [James Bruce]. | La vie du voyageur : [James Bruce].
+go: /duel-of-ideas/macleay-merian-bird-eating-spider | Outra viajante chamada de mentirosa: [Maria Sibylla Merian]. | Another traveller who was called a liar: [Maria Sibylla Merian]. | Otra viajera a la que llamaron mentirosa: [Maria Sibylla Merian]. | Une autre voyageuse traitée de menteuse : [Maria Sibylla Merian].
+mapv: 20,30,0.5 | De Gondar a Londres: a viagem e a descrença. | From Gondar to London: the journey and the disbelief. | De Gondar a Londres: el viaje y la incredulidad. | De Gondar à Londres : le voyage et l’incrédulité.
+map: 12.6075,37.4692,cid | Gondar, Etiópia | Gondar, Ethiopia | Gondar, Etiopía | Gondar, Éthiopie | 1770 | 1770 | 1770 | 1770 | A capital onde Bruce viveu na corte, fez de médico e aprendeu a língua. | The capital where Bruce lived at court, acted as a doctor and learned the language. | La capital donde Bruce vivió en la corte, hizo de médico y aprendió la lengua. | La capitale où Bruce vécut à la cour, fit office de médecin et apprit la langue.
+map: 10.9720,37.1960,poi | Gish Abay, nascente do Nilo Azul | Gish Abay, source of the Blue Nile | Gish Abay, fuente del Nilo Azul | Gish Abay, source du Nil Bleu | novembro de 1770 | November 1770 | noviembre de 1770 | novembre 1770 | Bruce brinda diante da fonte. O jesuíta Pedro Páez estivera aqui em 1618. O ponto é aproximado. | Bruce drinks a toast at the spring. The Jesuit Pedro Páez had been here in 1618. The point is approximate. | Bruce brinda ante la fuente. El jesuita Pedro Páez había estado aquí en 1618. El punto es aproximado. | Bruce porte un toast devant la source. Le jésuite Pedro Páez y était venu en 1618. Le point est approximatif.
+== pt
+titulo: Johnson x Bruce: o viajante da Etiópia mentiu?
+pergunta: Quando desconfiar de um viajante?
+seo: James Bruce mentiu sobre a Etiópia? Johnson x Bruce
+desc: James Bruce voltou da Etiópia em 1774 com histórias que Londres achou absurdas. Samuel Johnson duvidou de tudo. Outros viajantes foram conferir.
+area: Etiópia
+a: Samuel Johnson (1709 a 1784), escritor inglês e autor de um grande dicionário
+fa: Relato espantoso pede prova, e quem conta mal o que viu não merece crédito.
+b: James Bruce (1730 a 1794), viajante escocês que viveu na corte da Etiópia
+fb: Eu estive lá e vi; se parece estranho, é porque vocês nunca saíram de casa.
+lugar: Gondar e Londres
+anos: 1770 a 1810
+dec: Outros viajantes: anos depois, Henry Salt e outros confirmaram o principal e corrigiram o resto
+tl: 1618: o jesuíta Pedro Páez vê a nascente do Nilo Azul
+tl: 1735: Johnson publica a tradução do livro do jesuíta Jerónimo Lobo sobre a Etiópia
+tl: 1770: em novembro, Bruce chega à mesma nascente
+tl: 1774: Bruce volta a Londres, e Johnson não acredita nele
+tl: 1790: Bruce publica cinco volumes
+tl: 1810: Henry Salt visita a Etiópia pela segunda vez e confere o relato
+# cena
+Londres, 1774. Um escocês enorme, de mais de um metro e noventa, é a novidade dos salões. James Bruce passou anos na Etiópia, que os europeus chamavam de Abissínia. Curou gente da varíola, comandou cavaleiros do rei, viu a nascente do Nilo Azul.
+
+Numa ceia, alguém pergunta o que se come por lá. Bruce conta que viu soldados cortarem bifes de uma vaca viva, fecharem a ferida com barro e seguirem viagem com ela. A mesa ri.
+
+Pede-se a opinião do homem mais respeitado da cidade, Samuel Johnson. Ele conversou com Bruce. Acha que não é um narrador claro. Logo se espalha coisa pior: que ele nem esteve lá.
+# a
+Johnson tinha motivo para se achar entendido no assunto. Aos 25 anos, traduzira o livro de Jerónimo Lobo, jesuíta português que vivera na Etiópia um século antes. Depois pôs naquele país o cenário de um romance famoso, "Rasselas". A Abissínia dele era sóbria e razoável, sem maravilhas. Bruce contava outra. E contava mal: exagerava, irritava-se com perguntas e atacava quem tinha ido antes. Um leitor cuidadoso desconfia de quem só aceita aplauso. A regra de Johnson não era tola. Muito livro de viagem daquele século era feito de ouvir dizer.
+# b
+Bruce tinha trazido manuscritos, desenhos, sementes e medidas de latitude. Falava as línguas do país. Ofendido com as risadas, recolheu-se à sua casa na Escócia e só publicou o livro dezesseis anos depois, quando Johnson já tinha morrido. Nele, repetiu tudo, inclusive a vaca. Para Bruce, os londrinos mediam o mundo pela própria sala de jantar. O que não cabia nela era mentira. E ele, que tinha passado febre, guerra e deserto, não ia pedir licença para ser acreditado.
+# dec
+A prova veio aos poucos, por quem pegou a mesma estrada. O inglês Henry Salt esteve na Etiópia em 1805 e de novo em 1810 e procurou gente que tinha conhecido Bruce. Muita coisa bateu: as pessoas, as datas, os lugares, os costumes da corte. A carne crua, que ainda hoje se come em festa na Etiópia, também. O próprio Salt descreveu o corte de um pedaço de animal vivo durante uma marcha.
+
+Bruce, então, tinha estado lá e dizia a verdade no principal. Quem errou foi Johnson e, com ele, os salões.
+
+Mas Salt achou também falhas sérias. Bruce tinha inventado ou enfeitado episódios. E escondera que não viajava sozinho: um desenhista italiano, Luigi Balugani, foi com ele até a nascente e morreu na Etiópia. Bruce assinou os desenhos como se fossem seus.
+# sob
+Restou outro erro, e esse era de vaidade. Bruce anunciou-se como descobridor da nascente do Nilo. Era a do Nilo Azul, e os jesuítas Pedro Páez e Jerónimo Lobo tinham estado nela 150 anos antes. Ele sabia disso e tentou desmoralizá-los. Chamou de mentirosos os que vieram antes, exatamente como faziam com ele.
+
+Os etíopes, claro, sempre souberam onde ficava. O lugar era e é sagrado para eles. Peregrinos vão lá todos os anos.
+
+Os manuscritos que Bruce levou, entre eles cópias do Livro de Enoque, abriram à Europa uma literatura que ela mal conhecia. Hoje a Etiópia pede que parte desse tipo de acervo, levada por vários viajantes e exércitos, volte para casa.
+# err
+**Que Bruce descobriu a nascente do Nilo.** Ele visitou a do Nilo Azul, conhecida dos etíopes e já vista por jesuítas.
+
+**Que Johnson provou a mentira.** Ele não provou nada. Julgou pela maneira de contar, e a maneira era mesmo ruim. Teria bastado esperar por outro viajante.
+== en
+titulo: Johnson vs. Bruce: did the Ethiopian traveller lie?
+pergunta: When should you doubt a traveller?
+seo: Did James Bruce lie about Ethiopia? Johnson vs. Bruce
+desc: James Bruce came back from Ethiopia in 1774 with stories London found absurd. Samuel Johnson doubted him. Then other travellers went to check for themselves.
+area: Ethiopia
+a: Samuel Johnson (1709 to 1784), English writer, author of a great dictionary
+fa: An astonishing report needs proof, and a man who tells badly what he saw does not deserve belief.
+b: James Bruce (1730 to 1794), Scottish traveller who lived at the Ethiopian court
+fb: I was there and I saw it; if it sounds strange, that is because you have never left home.
+lugar: Gondar and London
+anos: 1770 to 1810
+dec: Other travellers: years later Henry Salt and others confirmed the main points and corrected the rest
+tl: 1618: the Jesuit Pedro Páez sees the source of the Blue Nile
+tl: 1735: Johnson publishes his translation of the Jesuit Jerónimo Lobo’s book on Ethiopia
+tl: 1770: in November, Bruce reaches the same spring
+tl: 1774: Bruce returns to London, and Johnson does not believe him
+tl: 1790: Bruce publishes five volumes
+tl: 1810: Henry Salt visits Ethiopia for the second time and checks the story
+# cena
+London, 1774. A huge Scotsman, well over six feet tall, is the novelty of the drawing rooms. James Bruce has spent years in Ethiopia, which Europeans called Abyssinia. He treated people for smallpox, commanded the king’s horsemen and saw the source of the Blue Nile.
+
+At a supper somebody asks what people eat there. Bruce tells how he saw soldiers cut steaks from a living cow, close the wound with clay and go on their way with her. The table laughs.
+
+They ask the opinion of the most respected man in town, Samuel Johnson. He has talked to Bruce. He does not find him a clear narrator. Soon something worse is going round: that he was never there at all.
+# a
+Johnson had reason to think he knew the subject. At 25 he had translated the book of Jerónimo Lobo, a Portuguese Jesuit who had lived in Ethiopia a century before. Later he set a famous novel, “Rasselas”, in that country. His Abyssinia was sober and reasonable, without marvels. Bruce told of another. And he told it badly: he exaggerated, lost his temper at questions and attacked those who had gone before him. A careful reader distrusts a man who accepts only applause. Johnson’s rule was not a foolish one. Many travel books of that century were made of hearsay.
+# b
+Bruce had brought back manuscripts, drawings, seeds and measurements of latitude. He spoke the languages of the country. Offended by the laughter, he withdrew to his house in Scotland and did not publish his book until sixteen years later, when Johnson was already dead. In it he repeated everything, the cow included. To Bruce, Londoners measured the world by their own dining rooms. Whatever did not fit was a lie. And he, who had been through fever, war and desert, was not going to beg to be believed.
+# dec
+The proof came slowly, from those who took the same road. The Englishman Henry Salt was in Ethiopia in 1805 and again in 1810, and sought out people who had known Bruce. Much of it matched: the people, the dates, the places, the customs of the court. So did the raw meat, which is still eaten at feasts in Ethiopia. Salt himself described a piece being cut from a live animal during a march.
+
+Bruce, then, had been there and told the truth on the main points. It was Johnson who was wrong, and the drawing rooms with him.
+
+But Salt also found serious faults. Bruce had invented or embroidered episodes. And he had hidden the fact that he did not travel alone: an Italian draughtsman, Luigi Balugani, went with him to the spring and died in Ethiopia. Bruce passed the drawings off as his own.
+# sob
+There was one more error, and this one came from vanity. Bruce announced himself as the discoverer of the source of the Nile. It was the source of the Blue Nile, and the Jesuits Pedro Páez and Jerónimo Lobo had been there 150 years earlier. He knew this and tried to discredit them. He called those who came before him liars, exactly as people were doing to him.
+
+Ethiopians, of course, had always known where it was. The place was and is sacred to them. Pilgrims go there every year.
+
+The manuscripts Bruce carried away, among them copies of the Book of Enoch, opened to Europe a literature it hardly knew. Today Ethiopia asks for some of this kind of material, taken by various travellers and armies, to come home.
+# err
+**That Bruce discovered the source of the Nile.** He visited that of the Blue Nile, known to Ethiopians and already seen by Jesuits.
+
+**That Johnson proved the lie.** He proved nothing. He judged by the manner of telling, and the manner really was poor. It would have been enough to wait for another traveller.
+== es
+titulo: Johnson contra Bruce: ¿mintió el viajero de Etiopía?
+pergunta: ¿Cuándo desconfiar de un viajero?
+seo: ¿Mintió James Bruce sobre Etiopía? Johnson y Bruce
+desc: James Bruce volvió de Etiopía en 1774 con historias que a Londres le parecieron absurdas. Samuel Johnson dudó de todo. Otros viajeros fueron a comprobar.
+area: Etiopía
+a: Samuel Johnson (1709 a 1784), escritor inglés y autor de un gran diccionario
+fa: Un relato asombroso pide pruebas, y quien cuenta mal lo que vio no merece crédito.
+b: James Bruce (1730 a 1794), viajero escocés que vivió en la corte de Etiopía
+fb: Yo estuve allí y lo vi; si parece extraño, es porque ustedes nunca han salido de casa.
+lugar: Gondar y Londres
+anos: 1770 a 1810
+dec: Otros viajeros: años después, Henry Salt y otros confirmaron lo principal y corrigieron el resto
+tl: 1618: el jesuita Pedro Páez ve la fuente del Nilo Azul
+tl: 1735: Johnson publica la traducción del libro del jesuita Jerónimo Lobo sobre Etiopía
+tl: 1770: en noviembre, Bruce llega a la misma fuente
+tl: 1774: Bruce vuelve a Londres, y Johnson no le cree
+tl: 1790: Bruce publica cinco volúmenes
+tl: 1810: Henry Salt visita Etiopía por segunda vez y comprueba el relato
+# cena
+Londres, 1774. Un escocés enorme, de más de un metro noventa, es la novedad de los salones. James Bruce ha pasado años en Etiopía, que los europeos llamaban Abisinia. Curó a gente de viruela, mandó jinetes del rey, vio la fuente del Nilo Azul.
+
+En una cena, alguien pregunta qué se come allí. Bruce cuenta que vio a soldados cortar filetes de una vaca viva, cerrar la herida con barro y seguir viaje con ella. La mesa se ríe.
+
+Se pide la opinión del hombre más respetado de la ciudad, Samuel Johnson. Ha conversado con Bruce. No le parece un narrador claro. Pronto corre algo peor: que ni siquiera estuvo allí.
+# a
+Johnson tenía motivos para creerse entendido. A los 25 años había traducido el libro de Jerónimo Lobo, jesuita portugués que vivió en Etiopía un siglo antes. Después situó en ese país una novela famosa, “Rasselas”. Su Abisinia era sobria y razonable, sin maravillas. Bruce contaba otra. Y la contaba mal: exageraba, se irritaba con las preguntas y atacaba a quienes habían ido antes. Un lector cuidadoso desconfía de quien solo acepta aplausos. La regla de Johnson no era tonta. Muchos libros de viaje de aquel siglo estaban hechos de oídas.
+# b
+Bruce había traído manuscritos, dibujos, semillas y medidas de latitud. Hablaba las lenguas del país. Ofendido por las risas, se retiró a su casa de Escocia y no publicó el libro hasta dieciséis años después, cuando Johnson ya había muerto. En él lo repitió todo, incluida la vaca. Para Bruce, los londinenses medían el mundo por su propio comedor. Lo que no cabía allí era mentira. Y él, que había pasado fiebre, guerra y desierto, no iba a pedir permiso para que lo creyeran.
+# dec
+La prueba llegó poco a poco, de quienes tomaron el mismo camino. El inglés Henry Salt estuvo en Etiopía en 1805 y de nuevo en 1810, y buscó a gente que había conocido a Bruce. Mucho coincidió: las personas, las fechas, los lugares, las costumbres de la corte. También la carne cruda, que todavía hoy se come en las fiestas de Etiopía. El propio Salt describió cómo cortaban un trozo de un animal vivo durante una marcha.
+
+Bruce, por tanto, había estado allí y decía la verdad en lo principal. Quien se equivocó fue Johnson y, con él, los salones.
+
+Pero Salt halló también fallos serios. Bruce había inventado o adornado episodios. Y ocultó que no viajaba solo: un dibujante italiano, Luigi Balugani, fue con él hasta la fuente y murió en Etiopía. Bruce presentó los dibujos como suyos.
+# sob
+Quedó otro error, y ese era de vanidad. Bruce se anunció como descubridor de la fuente del Nilo. Era la del Nilo Azul, y los jesuitas Pedro Páez y Jerónimo Lobo habían estado en ella 150 años antes. Él lo sabía e intentó desacreditarlos. Llamó mentirosos a los que llegaron antes, justo lo que hacían con él.
+
+Los etíopes, claro, siempre supieron dónde estaba. El lugar era y es sagrado para ellos. Los peregrinos van allí todos los años.
+
+Los manuscritos que Bruce se llevó, entre ellos copias del Libro de Enoc, abrieron a Europa una literatura que apenas conocía. Hoy Etiopía pide que parte de ese tipo de fondos, sacados por varios viajeros y ejércitos, vuelva a casa.
+# err
+**Que Bruce descubrió la fuente del Nilo.** Visitó la del Nilo Azul, conocida por los etíopes y ya vista por jesuitas.
+
+**Que Johnson probó la mentira.** No probó nada. Juzgó por la manera de contar, y la manera era de verdad mala. Habría bastado esperar a otro viajero.
+== fr
+titulo: Johnson contre Bruce : le voyageur d’Éthiopie a-t-il menti ?
+pergunta: Quand faut-il se méfier d’un voyageur ?
+seo: James Bruce a-t-il menti sur l’Éthiopie ? Johnson
+desc: James Bruce revient d’Éthiopie en 1774 avec des récits que Londres juge absurdes. Samuel Johnson n’y croit pas. D’autres voyageurs sont allés vérifier.
+area: Éthiopie
+a: Samuel Johnson (1709 à 1784), écrivain anglais, auteur d’un grand dictionnaire
+fa: Un récit étonnant demande des preuves, et qui raconte mal ce qu’il a vu ne mérite pas d’être cru.
+b: James Bruce (1730 à 1794), voyageur écossais qui vécut à la cour d’Éthiopie
+fb: J’y étais et je l’ai vu ; si cela semble étrange, c’est que vous n’êtes jamais sortis de chez vous.
+lugar: Gondar et Londres
+anos: 1770 à 1810
+dec: D’autres voyageurs : des années plus tard, Henry Salt et d’autres confirmèrent l’essentiel et corrigèrent le reste
+tl: 1618 : le jésuite Pedro Páez voit la source du Nil Bleu
+tl: 1735 : Johnson publie la traduction du livre du jésuite Jerónimo Lobo sur l’Éthiopie
+tl: 1770 : en novembre, Bruce atteint la même source
+tl: 1774 : Bruce rentre à Londres, et Johnson ne le croit pas
+tl: 1790 : Bruce publie cinq volumes
+tl: 1810 : Henry Salt visite l’Éthiopie pour la deuxième fois et vérifie le récit
+# cena
+Londres, 1774. Un Écossais immense, de plus d’un mètre quatre-vingt-dix, est la curiosité des salons. James Bruce a passé des années en Éthiopie, que les Européens appelaient Abyssinie. Il a soigné la variole, commandé des cavaliers du roi, vu la source du Nil Bleu.
+
+À un souper, quelqu’un demande ce qu’on y mange. Bruce raconte qu’il a vu des soldats tailler des biftecks dans une vache vivante, refermer la plaie avec de l’argile et repartir avec elle. La table rit.
+
+On demande l’avis de l’homme le plus respecté de la ville, Samuel Johnson. Il a causé avec Bruce. Il ne le trouve pas clair. Bientôt circule quelque chose de pire : il n’y serait jamais allé.
+# a
+Johnson avait des raisons de se croire compétent. À 25 ans, il avait traduit le livre de Jerónimo Lobo, jésuite portugais qui avait vécu en Éthiopie un siècle plus tôt. Il plaça ensuite dans ce pays un roman célèbre, « Rasselas ». Son Abyssinie était sobre et raisonnable, sans merveilles. Bruce en racontait une autre. Et il racontait mal : il exagérait, s’irritait des questions et attaquait ceux qui l’avaient précédé. Un lecteur prudent se méfie de celui qui n’accepte que les applaudissements. La règle de Johnson n’était pas sotte. Bien des livres de voyage de ce siècle étaient faits de ouï-dire.
+# b
+Bruce avait rapporté des manuscrits, des dessins, des graines et des mesures de latitude. Il parlait les langues du pays. Blessé par les rires, il se retira dans sa maison d’Écosse et ne publia son livre que seize ans plus tard, Johnson déjà mort. Il y répéta tout, la vache comprise. Pour Bruce, les Londoniens mesuraient le monde à leur salle à manger. Ce qui n’y entrait pas était mensonge. Et lui, qui avait connu la fièvre, la guerre et le désert, n’allait pas mendier qu’on le croie.
+# dec
+La preuve vint peu à peu, de ceux qui prirent la même route. L’Anglais Henry Salt fut en Éthiopie en 1805, puis en 1810, et chercha des gens qui avaient connu Bruce. Beaucoup de choses concordaient : les personnes, les dates, les lieux, les usages de la cour. La viande crue aussi, que l’on mange encore aux fêtes en Éthiopie. Salt lui-même décrivit un morceau taillé dans une bête vivante pendant une marche.
+
+Bruce y était donc allé et disait vrai sur l’essentiel. C’est Johnson qui s’est trompé, et les salons avec lui.
+
+Mais Salt trouva aussi de graves défauts. Bruce avait inventé ou enjolivé des épisodes. Et il avait caché qu’il ne voyageait pas seul : un dessinateur italien, Luigi Balugani, alla avec lui jusqu’à la source et mourut en Éthiopie. Bruce fit passer les dessins pour les siens.
+# sob
+Restait une autre erreur, de vanité celle-là. Bruce s’annonça comme le découvreur de la source du Nil. C’était celle du Nil Bleu, et les jésuites Pedro Páez et Jerónimo Lobo y étaient venus 150 ans plus tôt. Il le savait et tenta de les discréditer. Il traita de menteurs ceux qui l’avaient précédé, exactement comme on le faisait avec lui.
+
+Les Éthiopiens, bien sûr, avaient toujours su où elle était. Le lieu était et reste sacré pour eux. Des pèlerins s’y rendent chaque année.
+
+Les manuscrits emportés par Bruce, dont des copies du Livre d’Hénoch, ouvrirent à l’Europe une littérature qu’elle connaissait à peine. L’Éthiopie demande aujourd’hui qu’une partie de ces fonds, emportés par divers voyageurs et armées, revienne chez elle.
+# err
+**Que Bruce a découvert la source du Nil.** Il a visité celle du Nil Bleu, connue des Éthiopiens et déjà vue par des jésuites.
+
+**Que Johnson a prouvé le mensonge.** Il n’a rien prouvé. Il a jugé sur la façon de raconter, et la façon était vraiment mauvaise. Il aurait suffi d’attendre un autre voyageur.

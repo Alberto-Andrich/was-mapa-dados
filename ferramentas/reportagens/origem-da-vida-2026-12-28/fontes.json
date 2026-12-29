@@ -1,74 +1,562 @@
 [
-{"id":"usgs","cap":0,"n":"USGS, Age of the Earth","u":"https://pubs.usgs.gov/gip/geotime/age.html","lida":"trecho na busca"},
-{"id":"whoi77","cap":0,"n":"Woods Hole Oceanographic Institution, 1977: Astounding Discoveries","u":"https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html","lida":"página aberta"},
-{"id":"miller","cap":1,"n":"NASA Astrobiology, Miller-Urey Revisited (2008)","u":"https://astrobiology.nasa.gov/news/miller-urey-revisited/","lida":"trecho na busca"},
-{"id":"bada","cap":1,"n":"Scripps Institution of Oceanography, Sparks of Life","u":"https://scripps.ucsd.edu/news/sparks-life","lida":"trecho na busca"},
-{"id":"bennu","cap":1,"n":"NASA, Asteroid Bennu Sample Reveals Mix of Life’s Ingredients (2025)","u":"https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/","lida":"trecho na busca"},
-{"id":"lost","cap":1,"n":"University of Washington, Lost City (2002)","u":"https://www.washington.edu/news/2002/12/12/different-kind-of-venting-provides-alternatives-for-finding-life-elsewhere/","lida":"trecho na busca"},
-{"id":"torre","cap":1,"n":"US National Science Foundation, Secrets of “Lost City”","u":"https://www.nsf.gov/news/scientists-discover-secrets-lost-city","lida":"trecho na busca"},
-{"id":"pocas","cap":1,"n":"Damer & Deamer, The Hot Spring Hypothesis (2020)","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7133448","lida":"trecho na busca"},
-{"id":"debate","cap":1,"n":"Scientific American, Life’s Origins by Land or Sea?","u":"https://www.scientificamerican.com/article/lifes-origins-by-land-or-sea-debate-gets-hot/","lida":"trecho na busca"},
-{"id":"rna","cap":1,"n":"arXiv astro-ph/0602008, From Protoplanets to Protolife","u":"https://arxiv.org/pdf/astro-ph/0602008","lida":"trecho na busca"},
-{"id":"luca","cap":2,"n":"Moody et al., Nature Ecology & Evolution (2024)","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11383801/","lida":"trecho na busca"},
-{"id":"strelley","cap":2,"n":"Scientific American, Signs of Early Life in Australian Rocks","u":"https://www.scientificamerican.com/article/findings-strengthen-case","lida":"trecho na busca"},
-{"id":"djokic","cap":2,"n":"Djokic et al., Nature Communications (2017)","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5436104","lida":"página aberta"},
-{"id":"isua","cap":2,"n":"NASA Astrobiology, On the Ground in Greenland (2019)","u":"https://astrobiology.nasa.gov/news/on-the-ground-in-greenland/","lida":"página aberta"},
-{"id":"malgana","cap":2,"n":"Western Australia, Hamelin Pool Marine Nature Reserve","u":"https://exploreparks.dbca.wa.gov.au/park/hamelin-pool-marine-nature-reserve","lida":"trecho na busca"},
-{"id":"salgada","cap":2,"n":"Western Australia, Hamelin Pool","u":"https://exploreparks.dbca.wa.gov.au/park/Hamelin-Pool","lida":"trecho na busca"},
-{"id":"hamelin","cap":2,"n":"Western Australia, Hamelin Pool and its stromatolites","u":"https://library.dbca.wa.gov.au/static/Journals/080052/080052-07.027.pdf","lida":"trecho na busca"},
-{"id":"passarela","cap":2,"n":"Western Australia, Hamelin Pool Boardwalk Project","u":"https://www.dbca.wa.gov.au/management/park-and-infrastructure-projects/hamelin-pool-boardwalk-project","lida":"página aberta"},
-{"id":"chisholm","cap":2,"n":"MIT Biology, Sallie “Penny” Chisholm","u":"https://biology.mit.edu/navigating-new-worlds-in-biology-and-at-mit","lida":"página aberta"},
-{"id":"decimo","cap":2,"n":"MIT Technology Review, Understanding the Ocean’s Smallest Creatures","u":"https://www.technologyreview.com/2015/12/22/247257/understanding-the-oceans-smallest-creatures/","lida":"trecho na busca"},
-{"id":"ciano","cap":3,"n":"Woods Hole, Little Things Matter A Lot","u":"https://www.whoi.edu/oceanus/feature/little-things-matter-a-lot/","lida":"trecho na busca"},
-{"id":"rosiere","cap":3,"n":"Pesquisa FAPESP, The great oxygenation event","u":"https://revistapesquisa.fapesp.br/en/the-great-oxygenation-event/","lida":"página aberta"},
-{"id":"ferro","cap":3,"n":"Geochimica et Cosmochimica Acta (2023), Iron formations","u":"https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/wang.gca.2023.pdf","lida":"trecho na busca"},
-{"id":"sopros","cap":3,"n":"Pesquisa FAPESP, Witnesses to a primitive Earth","u":"https://revistapesquisa.fapesp.br/en/witnesses-to-a-primitive-earth/","lida":"trecho na busca"},
-{"id":"margulis","cap":3,"n":"Andrew Knoll, Lynn Margulis, 1938–2011 (PNAS)","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3268288/","lida":"trecho na busca"},
-{"id":"imachi","cap":3,"n":"Science News, Microbiologists took 12 years to grow a microbe (2020)","u":"https://www.sciencenews.org/article/microbiologists-grow-microbe-tied-complex-life-origins","lida":"página aberta"},
-{"id":"kyoto","cap":3,"n":"Kyoto University, Capturing our closest archaeal relatives (2026)","u":"https://www.kyoto-u.ac.jp/index%2ephp/en/research-news/2026-10-29-2","lida":"página aberta"},
-{"id":"nucleo","cap":3,"n":"Chinese Academy of Sciences, Oldest Fossils of Multicellular Eukaryotes (2024)","u":"https://english.cas.cn/newsroom/cas_media/202401/t20240126_656735.shtml","lida":"trecho na busca"},
-{"id":"qing","cap":4,"n":"EurekAlert, Eukaryotes first acquired multicellularity 1.63 billion years ago","u":"https://www.eurekalert.org/news-releases/1032239","lida":"trecho na busca"},
-{"id":"bangio","cap":4,"n":"Caltech, Precise age of Bangiomorpha pubescens (2018)","u":"https://authors.library.caltech.edu/83811","lida":"trecho na busca"},
-{"id":"sexo","cap":4,"n":"CBC, Fossils of earliest organisms that had sex","u":"https://www.cbc.ca/1.4314204","lida":"trecho na busca"},
-{"id":"sprigg","cap":4,"n":"South Australian Museum, The discovery of Ediacaran fossils","u":"https://artsandculture.google.com/story/4wWx3v3KW85QKQ","lida":"trecho na busca"},
-{"id":"negus","cap":4,"n":"TrowelBlazers, Tina Negus","u":"https://trowelblazers.com/?p=1178","lida":"página aberta"},
-{"id":"nilpena","cap":4,"n":"NASA Astrobiology, Nilpena Ediacara National Park (2023)","u":"https://astrobiology.nasa.gov/news/australias-nilpena-ediacara-national-park-a-site-for-astrobiology/","lida":"página aberta"},
-{"id":"dick","cap":4,"n":"Australian National University / EurekAlert, Dickinsonia (2018)","u":"https://www.eurekalert.org/news-releases/661518","lida":"trecho na busca"},
-{"id":"corumbella","cap":4,"n":"Pesquisa FAPESP, Uma radiografia de um organismo muito antigo","u":"https://revistapesquisa.fapesp.br/uma-radiografia-de-um-organismo-muito-antigo/","lida":"página aberta"},
-{"id":"mirian","cap":4,"n":"Agência FAPESP, Corumbella (2023)","u":"https://agencia.fapesp.br/fossil-de-animal-articulado-com-mais-de-500-milhoes-de-anos-pode-mudar-o-modo-de-entender-a-evolucao/40736","lida":"página aberta"},
-{"id":"cambriano","cap":5,"n":"University College London, Oxygen and early animal evolution (2019)","u":"https://www.ucl.ac.uk/mathematical-physical-sciences/news/2019/may/oxygen-linked-boom-and-bust-early-animal-evolution","lida":"trecho na busca"},
-{"id":"smith","cap":5,"n":"Smithsonian Magazine, The Burgess Shale: Evolution’s Big Bang","u":"https://www.smithsonianmag.com/history/the-burgess-shale-evolutions-big-bang-33813957/","lida":"trecho na busca"},
-{"id":"mudou","cap":5,"n":"Smithsonian Magazine, How the Burgess Shale Changed Our View of Evolution","u":"https://www.smithsonianmag.com/history/how-the-burgess-shale-changed-our-view-of-evolution-3678444/","lida":"trecho na busca"},
-{"id":"trem","cap":5,"n":"Parks Canada, The Burgess Shale Fossils","u":"https://artsandculture.google.com/story/_AXB0pUHLSXaEQ?hl=en","lida":"trecho na busca"},
-{"id":"hou","cap":5,"n":"Discover, Mysteries of the Orient","u":"https://discovermagazine.com/environment/mysteries-of-the-orient","lida":"trecho na busca"},
-{"id":"chengjiang","cap":5,"n":"Daley et al., PNAS (2018)","u":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6003487","lida":"trecho na busca"},
-{"id":"jahavia","cap":5,"n":"Nature, What sparked the Cambrian explosion? (2016)","u":"https://www.nature.com/articles/530268a","lida":"trecho na busca"},
-{"id":"rubin","cap":6,"n":"BBC Earth News, Fossils of earliest land plants (2010)","u":"https://orbi.uliege.be/bitstream/2268/72757/3/Rubinstein%20et%20al%202010c.pdf","lida":"trecho na busca"},
-{"id":"plantas","cap":6,"n":"University of Bristol, Plants colonised the Earth (2018)","u":"https://bristol.ac.uk/news/2018/february/plant-evolution.html","lida":"trecho na busca"},
-{"id":"folhas","cap":6,"n":"Pesquisa FAPESP, Folhas de pedra","u":"https://revistapesquisa.fapesp.br/folhas-de-pedra/","lida":"página aberta"},
-{"id":"tik","cap":6,"n":"CBC, Fish fossils found in Nunavut (2006)","u":"https://www.cbc.ca/news/science/fish-fossils-found-in-nunavut-bridge-evolution-gap-1.598624","lida":"página aberta"},
-{"id":"tiknome","cap":6,"n":"The Canadian Encyclopedia, Tiktaalik","u":"https://www.thecanadianencyclopedia.ca/fr/article/tiktaalik","lida":"trecho na busca"},
-{"id":"tikvolta","cap":6,"n":"CBC, Canadian Museum of Nature unveils limbed fish","u":"https://amp.cbc.ca/news/canada/ottawa/canadian-museum-of-nature-unveils-ancient-limbed-fish-fossil-1.3124254","lida":"trecho na busca"},
-{"id":"clack","cap":6,"n":"Nature, Jennifer Clack (2020)","u":"https://www.nature.com/articles/d41586-020-01217-8","lida":"página aberta"},
-{"id":"clack2","cap":6,"n":"Scientific American, Getting a Leg Up on Land","u":"https://www.scientificamerican.com/article/getting-a-leg-up-on-land/","lida":"trecho na busca"},
-{"id":"garras","cap":6,"n":"Natural History Museum, Earliest reptile footprints (2025)","u":"https://www.nhm.ac.uk/discover/news/2025/may/earliest-reptile-footprints-could-be-first-known-signs-true-terrestrial-life.html","lida":"página aberta"},
-{"id":"erc","cap":6,"n":"European Research Council, 355 million-year-old footprints (2025)","u":"https://erc.europa.eu/news-events/news/355-million-year-old-footprints-rewrite-history-backboned-land-animals","lida":"trecho na busca"},
-{"id":"langer","cap":7,"n":"Pesquisa FAPESP, A primeira terra dos dinossauros","u":"https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/","lida":"página aberta"},
-{"id":"price","cap":7,"n":"Biodiversity Heritage Library, A saurischian dinosaur from the Triassic of Brazil (1970)","u":"https://www.biodiversitylibrary.org/bibliography/207311","lida":"trecho na busca"},
-{"id":"geo","cap":7,"n":"UFSM, Quarta Colônia Geoparque Mundial da Unesco","u":"https://www.ufsm.br/pro-reitorias/pre/quarta-colonia-geoparque-mundial-da-unesco","lida":"trecho na busca"},
-{"id":"agri","cap":7,"n":"Jornal do Comércio, No coração do RS (2026)","u":"https://www.jornaldocomercio.com/jornal-cidades/2026/05/1246484-no-coracao-do-rs-fosseis-ajudam-a-recontar-a-origem-dos-dinossauros.html","lida":"página aberta"},
-{"id":"cheia","cap":7,"n":"O Povo, Fóssil encontrado no RS (2024)","u":"https://mais.opovo.com.br/jornal/farol/2024/07/18/fossil-encontrado-no-rs-vai-ajudar-a-entender-a-origem-dos-dinossauros.html","lida":"trecho na busca"},
-{"id":"araripe","cap":7,"n":"O Povo, Geopark Araripe faz 15 anos (2021)","u":"https://www.opovo.com.br/noticias/cariri/2021/09/24/geopark-araripe-primeiro-parque-das-americas-reconhecido-pela-unesco-faz-15-anos.html","lida":"trecho na busca"},
-{"id":"ubira","cap":7,"n":"Pesquisa FAPESP, Fóssil de dinossauro vai ser repatriado (2023)","u":"https://revistapesquisa.fapesp.br/fossil-de-dinossauro-vai-ser-repatriado-para-o-brasil/","lida":"página aberta"},
-{"id":"ubira2","cap":7,"n":"O Povo, Fóssil Ubirajara é exposto em museu no Cariri (2023)","u":"https://mais.opovo.com.br/noticias/2023/07/23/fossil-ubirajara-e-exposto-em-museu-no-cariri.html","lida":"trecho na busca"},
-{"id":"aves","cap":7,"n":"Scientific American, How Birds Evolved Their Incredible Diversity","u":"https://www.scientificamerican.com/article/how-birds-evolved-their-incredible-diversity/","lida":"trecho na busca"},
-{"id":"fim","cap":7,"n":"Natural History Museum, Dinosaur extinction","u":"https://www.nhm.ac.uk/discover/dinosaur-extinction","lida":"página aberta"},
-{"id":"brasi","cap":8,"n":"Natural History Museum, Earliest known mammal (2022)","u":"https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html","lida":"trecho na busca"},
-{"id":"ufrgs","cap":8,"n":"UFRGS, O mais antigo mamífero da Terra (2022)","u":"https://www.ufrgs.br/ufrgs/noticias/paleontologos-brasileiros-e-britanicos-identificam-o-mais-antigo-mamifero-da-terra","lida":"trecho na busca"},
-{"id":"discorda","cap":8,"n":"Live Science, Mammals lived alongside some of the earliest dinosaurs","u":"https://livescience.com/earliest-known-mammal-brasilodon-study","lida":"página aberta"},
-{"id":"mamif","cap":8,"n":"University of Oxford, Mammals During the Extinction of Dinosaurs","u":"https://www.seh.ox.ac.uk/blog/mammals-during-the-extinction-of-dinosaurs","lida":"trecho na busca"},
-{"id":"laetoli","cap":8,"n":"Scientific American, Mary Leakey: Unearthing History","u":"https://www.scientificamerican.com/article/mary-leakey-unearthing-hi/","lida":"trecho na busca"},
-{"id":"abell","cap":8,"n":"Smithsonian Magazine, Human Evolution Discoveries From Tanzania","u":"https://www.smithsonianmag.com/science-nature/the-top-seven-human-evolution-discoveries-from-tanzania-133532949/","lida":"trecho na busca"},
-{"id":"kimeu","cap":8,"n":"The Leakey Foundation, Kamoya Kimeu","u":"https://leakeyfoundation.org/fossil-finders-kamoya-kimeu/","lida":"página aberta"},
-{"id":"sapiens","cap":8,"n":"Live Science, When did Homo sapiens first appear?","u":"https://www.livescience.com/archaeology/when-did-homo-sapiens-first-appear","lida":"página aberta"}
+ {
+  "id": "usgs",
+  "cap": 0,
+  "n": "USGS, Age of the Earth",
+  "u": "https://pubs.usgs.gov/gip/geotime/age.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "whoi77",
+  "cap": 0,
+  "n": "Woods Hole Oceanographic Institution, 1977: Astounding Discoveries",
+  "u": "https://www.whoi.edu/feature/history-hydrothermal-vents/discovery/1977.html",
+  "lida": "página aberta"
+ },
+ {
+  "id": "miller",
+  "cap": 1,
+  "n": "NASA Astrobiology, Miller-Urey Revisited (2008)",
+  "u": "https://astrobiology.nasa.gov/news/miller-urey-revisited/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "bada",
+  "cap": 1,
+  "n": "Scripps Institution of Oceanography, Sparks of Life",
+  "u": "https://scripps.ucsd.edu/news/sparks-life",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "bennu",
+  "cap": 1,
+  "n": "NASA, Asteroid Bennu Sample Reveals Mix of Life’s Ingredients (2025)",
+  "u": "https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "lost",
+  "cap": 1,
+  "n": "University of Washington, Lost City (2002)",
+  "u": "https://www.washington.edu/news/2002/12/12/different-kind-of-venting-provides-alternatives-for-finding-life-elsewhere/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "torre",
+  "cap": 1,
+  "n": "US National Science Foundation, Secrets of “Lost City”",
+  "u": "https://www.nsf.gov/news/scientists-discover-secrets-lost-city",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "pocas",
+  "cap": 1,
+  "n": "Damer & Deamer, The Hot Spring Hypothesis (2020)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7133448",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "debate",
+  "cap": 1,
+  "n": "Scientific American, Life’s Origins by Land or Sea?",
+  "u": "https://www.scientificamerican.com/article/lifes-origins-by-land-or-sea-debate-gets-hot/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "rna",
+  "cap": 1,
+  "n": "arXiv astro-ph/0602008, From Protoplanets to Protolife",
+  "u": "https://arxiv.org/pdf/astro-ph/0602008",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "luca",
+  "cap": 2,
+  "n": "Moody et al., Nature Ecology & Evolution (2024)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383801/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "strelley",
+  "cap": 2,
+  "n": "Scientific American, Signs of Early Life in Australian Rocks",
+  "u": "https://www.scientificamerican.com/article/findings-strengthen-case",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "djokic",
+  "cap": 2,
+  "n": "Djokic et al., Nature Communications (2017)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5436104",
+  "lida": "página aberta"
+ },
+ {
+  "id": "isua",
+  "cap": 2,
+  "n": "NASA Astrobiology, On the Ground in Greenland (2019)",
+  "u": "https://astrobiology.nasa.gov/news/on-the-ground-in-greenland/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "malgana",
+  "cap": 2,
+  "n": "Western Australia, Hamelin Pool Marine Nature Reserve",
+  "u": "https://exploreparks.dbca.wa.gov.au/park/hamelin-pool-marine-nature-reserve",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "salgada",
+  "cap": 2,
+  "n": "Western Australia, Hamelin Pool",
+  "u": "https://exploreparks.dbca.wa.gov.au/park/Hamelin-Pool",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "hamelin",
+  "cap": 2,
+  "n": "Western Australia, Hamelin Pool and its stromatolites",
+  "u": "https://library.dbca.wa.gov.au/static/Journals/080052/080052-07.027.pdf",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "passarela",
+  "cap": 2,
+  "n": "Western Australia, Hamelin Pool Boardwalk Project",
+  "u": "https://www.dbca.wa.gov.au/management/park-and-infrastructure-projects/hamelin-pool-boardwalk-project",
+  "lida": "página aberta"
+ },
+ {
+  "id": "chisholm",
+  "cap": 2,
+  "n": "MIT Biology, Sallie “Penny” Chisholm",
+  "u": "https://biology.mit.edu/navigating-new-worlds-in-biology-and-at-mit",
+  "lida": "página aberta"
+ },
+ {
+  "id": "decimo",
+  "cap": 2,
+  "n": "MIT Technology Review, Understanding the Ocean’s Smallest Creatures",
+  "u": "https://www.technologyreview.com/2015/12/22/247257/understanding-the-oceans-smallest-creatures/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "ciano",
+  "cap": 3,
+  "n": "Woods Hole, Little Things Matter A Lot",
+  "u": "https://www.whoi.edu/oceanus/feature/little-things-matter-a-lot/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "rosiere",
+  "cap": 3,
+  "n": "Pesquisa FAPESP, The great oxygenation event",
+  "u": "https://revistapesquisa.fapesp.br/en/the-great-oxygenation-event/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "ferro",
+  "cap": 3,
+  "n": "Geochimica et Cosmochimica Acta (2023), Iron formations",
+  "u": "https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/wang.gca.2023.pdf",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "sopros",
+  "cap": 3,
+  "n": "Pesquisa FAPESP, Witnesses to a primitive Earth",
+  "u": "https://revistapesquisa.fapesp.br/en/witnesses-to-a-primitive-earth/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "margulis",
+  "cap": 3,
+  "n": "Andrew Knoll, Lynn Margulis, 1938–2011 (PNAS)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3268288/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "imachi",
+  "cap": 3,
+  "n": "Science News, Microbiologists took 12 years to grow a microbe (2020)",
+  "u": "https://www.sciencenews.org/article/microbiologists-grow-microbe-tied-complex-life-origins",
+  "lida": "página aberta"
+ },
+ {
+  "id": "kyoto",
+  "cap": 3,
+  "n": "Kyoto University, Capturing our closest archaeal relatives (2026)",
+  "u": "https://www.kyoto-u.ac.jp/index%2ephp/en/research-news/2026-10-29-2",
+  "lida": "página aberta"
+ },
+ {
+  "id": "nucleo",
+  "cap": 3,
+  "n": "Chinese Academy of Sciences, Oldest Fossils of Multicellular Eukaryotes (2024)",
+  "u": "https://english.cas.cn/newsroom/cas_media/202401/t20240126_656735.shtml",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "qing",
+  "cap": 4,
+  "n": "EurekAlert, Eukaryotes first acquired multicellularity 1.63 billion years ago",
+  "u": "https://www.eurekalert.org/news-releases/1032239",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "bangio",
+  "cap": 4,
+  "n": "Caltech, Precise age of Bangiomorpha pubescens (2018)",
+  "u": "https://authors.library.caltech.edu/83811",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "sexo",
+  "cap": 4,
+  "n": "CBC, Fossils of earliest organisms that had sex",
+  "u": "https://www.cbc.ca/1.4314204",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "sprigg",
+  "cap": 4,
+  "n": "South Australian Museum, The discovery of Ediacaran fossils",
+  "u": "https://artsandculture.google.com/story/4wWx3v3KW85QKQ",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "negus",
+  "cap": 4,
+  "n": "TrowelBlazers, Tina Negus",
+  "u": "https://trowelblazers.com/?p=1178",
+  "lida": "página aberta"
+ },
+ {
+  "id": "nilpena",
+  "cap": 4,
+  "n": "NASA Astrobiology, Nilpena Ediacara National Park (2023)",
+  "u": "https://astrobiology.nasa.gov/news/australias-nilpena-ediacara-national-park-a-site-for-astrobiology/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "dick",
+  "cap": 4,
+  "n": "Australian National University / EurekAlert, Dickinsonia (2018)",
+  "u": "https://www.eurekalert.org/news-releases/661518",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "corumbella",
+  "cap": 4,
+  "n": "Pesquisa FAPESP, Uma radiografia de um organismo muito antigo",
+  "u": "https://revistapesquisa.fapesp.br/uma-radiografia-de-um-organismo-muito-antigo/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "mirian",
+  "cap": 4,
+  "n": "Agência FAPESP, Corumbella (2023)",
+  "u": "https://agencia.fapesp.br/fossil-de-animal-articulado-com-mais-de-500-milhoes-de-anos-pode-mudar-o-modo-de-entender-a-evolucao/40736",
+  "lida": "página aberta"
+ },
+ {
+  "id": "cambriano",
+  "cap": 5,
+  "n": "University College London, Oxygen and early animal evolution (2019)",
+  "u": "https://www.ucl.ac.uk/mathematical-physical-sciences/news/2019/may/oxygen-linked-boom-and-bust-early-animal-evolution",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "smith",
+  "cap": 5,
+  "n": "Smithsonian Magazine, The Burgess Shale: Evolution’s Big Bang",
+  "u": "https://www.smithsonianmag.com/history/the-burgess-shale-evolutions-big-bang-33813957/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "mudou",
+  "cap": 5,
+  "n": "Smithsonian Magazine, How the Burgess Shale Changed Our View of Evolution",
+  "u": "https://www.smithsonianmag.com/history/how-the-burgess-shale-changed-our-view-of-evolution-3678444/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "trem",
+  "cap": 5,
+  "n": "Parks Canada, The Burgess Shale Fossils",
+  "u": "https://artsandculture.google.com/story/_AXB0pUHLSXaEQ?hl=en",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "hou",
+  "cap": 5,
+  "n": "Discover, Mysteries of the Orient",
+  "u": "https://discovermagazine.com/environment/mysteries-of-the-orient",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "chengjiang",
+  "cap": 5,
+  "n": "Daley et al., PNAS (2018)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6003487",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "jahavia",
+  "cap": 5,
+  "n": "Nature, What sparked the Cambrian explosion? (2016)",
+  "u": "https://www.nature.com/articles/530268a",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "rubin",
+  "cap": 6,
+  "n": "BBC Earth News, Fossils of earliest land plants (2010)",
+  "u": "https://orbi.uliege.be/bitstream/2268/72757/3/Rubinstein%20et%20al%202010c.pdf",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "plantas",
+  "cap": 6,
+  "n": "University of Bristol, Plants colonised the Earth (2018)",
+  "u": "https://bristol.ac.uk/news/2018/february/plant-evolution.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "folhas",
+  "cap": 6,
+  "n": "Pesquisa FAPESP, Folhas de pedra",
+  "u": "https://revistapesquisa.fapesp.br/folhas-de-pedra/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "tik",
+  "cap": 6,
+  "n": "CBC, Fish fossils found in Nunavut (2006)",
+  "u": "https://www.cbc.ca/news/science/fish-fossils-found-in-nunavut-bridge-evolution-gap-1.598624",
+  "lida": "página aberta"
+ },
+ {
+  "id": "tiknome",
+  "cap": 6,
+  "n": "The Canadian Encyclopedia, Tiktaalik",
+  "u": "https://www.thecanadianencyclopedia.ca/fr/article/tiktaalik",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "tikvolta",
+  "cap": 6,
+  "n": "CBC, Canadian Museum of Nature unveils limbed fish",
+  "u": "https://amp.cbc.ca/news/canada/ottawa/canadian-museum-of-nature-unveils-ancient-limbed-fish-fossil-1.3124254",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "clack",
+  "cap": 6,
+  "n": "Nature, Jennifer Clack (2020)",
+  "u": "https://www.nature.com/articles/d41586-020-01217-8",
+  "lida": "página aberta"
+ },
+ {
+  "id": "clack2",
+  "cap": 6,
+  "n": "Scientific American, Getting a Leg Up on Land",
+  "u": "https://www.scientificamerican.com/article/getting-a-leg-up-on-land/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "garras",
+  "cap": 6,
+  "n": "Natural History Museum, Earliest reptile footprints (2025)",
+  "u": "https://www.nhm.ac.uk/discover/news/2025/may/earliest-reptile-footprints-could-be-first-known-signs-true-terrestrial-life.html",
+  "lida": "página aberta"
+ },
+ {
+  "id": "erc",
+  "cap": 6,
+  "n": "European Research Council, 355 million-year-old footprints (2025)",
+  "u": "https://erc.europa.eu/news-events/news/355-million-year-old-footprints-rewrite-history-backboned-land-animals",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "langer",
+  "cap": 7,
+  "n": "Pesquisa FAPESP, A primeira terra dos dinossauros",
+  "u": "https://revistapesquisa.fapesp.br/a-primeira-terra-dos-dinossauros/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "price",
+  "cap": 7,
+  "n": "Biodiversity Heritage Library, A saurischian dinosaur from the Triassic of Brazil (1970)",
+  "u": "https://www.biodiversitylibrary.org/bibliography/207311",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "geo",
+  "cap": 7,
+  "n": "UFSM, Quarta Colônia Geoparque Mundial da Unesco",
+  "u": "https://www.ufsm.br/pro-reitorias/pre/quarta-colonia-geoparque-mundial-da-unesco",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "agri",
+  "cap": 7,
+  "n": "Jornal do Comércio, No coração do RS (2026)",
+  "u": "https://www.jornaldocomercio.com/jornal-cidades/2026/05/1246484-no-coracao-do-rs-fosseis-ajudam-a-recontar-a-origem-dos-dinossauros.html",
+  "lida": "página aberta"
+ },
+ {
+  "id": "cheia",
+  "cap": 7,
+  "n": "O Povo, Fóssil encontrado no RS (2024)",
+  "u": "https://mais.opovo.com.br/jornal/farol/2024/07/18/fossil-encontrado-no-rs-vai-ajudar-a-entender-a-origem-dos-dinossauros.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "araripe",
+  "cap": 7,
+  "n": "O Povo, Geopark Araripe faz 15 anos (2021)",
+  "u": "https://www.opovo.com.br/noticias/cariri/2021/09/24/geopark-araripe-primeiro-parque-das-americas-reconhecido-pela-unesco-faz-15-anos.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "ubira",
+  "cap": 7,
+  "n": "Pesquisa FAPESP, Fóssil de dinossauro vai ser repatriado (2023)",
+  "u": "https://revistapesquisa.fapesp.br/fossil-de-dinossauro-vai-ser-repatriado-para-o-brasil/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "ubira2",
+  "cap": 7,
+  "n": "O Povo, Fóssil Ubirajara é exposto em museu no Cariri (2023)",
+  "u": "https://mais.opovo.com.br/noticias/2023/07/23/fossil-ubirajara-e-exposto-em-museu-no-cariri.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "aves",
+  "cap": 7,
+  "n": "Scientific American, How Birds Evolved Their Incredible Diversity",
+  "u": "https://www.scientificamerican.com/article/how-birds-evolved-their-incredible-diversity/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "fim",
+  "cap": 7,
+  "n": "Natural History Museum, Dinosaur extinction",
+  "u": "https://www.nhm.ac.uk/discover/dinosaur-extinction",
+  "lida": "página aberta"
+ },
+ {
+  "id": "brasi",
+  "cap": 8,
+  "n": "Natural History Museum, Earliest known mammal (2022)",
+  "u": "https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "ufrgs",
+  "cap": 8,
+  "n": "UFRGS, O mais antigo mamífero da Terra (2022)",
+  "u": "https://www.ufrgs.br/ufrgs/noticias/paleontologos-brasileiros-e-britanicos-identificam-o-mais-antigo-mamifero-da-terra",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "discorda",
+  "cap": 8,
+  "n": "Live Science, Mammals lived alongside some of the earliest dinosaurs",
+  "u": "https://livescience.com/earliest-known-mammal-brasilodon-study",
+  "lida": "página aberta"
+ },
+ {
+  "id": "mamif",
+  "cap": 8,
+  "n": "University of Oxford, Mammals During the Extinction of Dinosaurs",
+  "u": "https://www.seh.ox.ac.uk/blog/mammals-during-the-extinction-of-dinosaurs",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "laetoli",
+  "cap": 8,
+  "n": "Scientific American, Mary Leakey: Unearthing History",
+  "u": "https://www.scientificamerican.com/article/mary-leakey-unearthing-hi/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "abell",
+  "cap": 8,
+  "n": "Smithsonian Magazine, Human Evolution Discoveries From Tanzania",
+  "u": "https://www.smithsonianmag.com/science-nature/the-top-seven-human-evolution-discoveries-from-tanzania-133532949/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "kimeu",
+  "cap": 8,
+  "n": "The Leakey Foundation, Kamoya Kimeu",
+  "u": "https://leakeyfoundation.org/fossil-finders-kamoya-kimeu/",
+  "lida": "página aberta"
+ },
+ {
+  "id": "sapiens",
+  "cap": 8,
+  "n": "Live Science, When did Homo sapiens first appear?",
+  "u": "https://www.livescience.com/archaeology/when-did-homo-sapiens-first-appear",
+  "lida": "página aberta"
+ },
+ {
+  "id": "poca",
+  "cap": 10,
+  "n": "Darwin Correspondence Project, letter to J. D. Hooker, 1 February 1871",
+  "u": "https://www.darwinproject.ac.uk/letter/DCP-LETT-7471.xml",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "hayden",
+  "cap": 10,
+  "n": "US National Park Service, Yellowstone: Scientific Research",
+  "u": "https://www.nps.gov/features/yell/ofvec/exhibits/science/hydro/hydro2.htm",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "mawsprigg",
+  "cap": 10,
+  "n": "Australian Dictionary of Biography, Reg Sprigg",
+  "u": "https://adb.anu.edu.au/biography/sprigg-reginald-claude-reg-19112",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "lund",
+  "cap": 10,
+  "n": "University of Rostock, Peter Wilhelm Lund",
+  "u": "https://www.iaa.uni-rostock.de/forschung/laufende-forschungsprojekte/american-antiquities-prof-mackenthun/project/agents/peter-wilhelm-lund-1",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "niede",
+  "cap": 10,
+  "n": "Agência FAPESP, Niède Guidon (2025)",
+  "u": "https://agencia.fapesp.br/arqueologa-que-revolucionou-a-historia-da-ocupacao-humana-nas-americas-morre-aos-92-anos/54950",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "niede2",
+  "cap": 10,
+  "n": "Pesquisa FAPESP, Niède Guidon",
+  "u": "https://revistapesquisa.fapesp.br/niede-guidon/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "gauss",
+  "cap": 10,
+  "n": "Blom, Clack & Ahlberg, Late Devonian tetrapods of East Greenland (2005)",
+  "u": "https://tidsskrift.dk/meddrgroenland_geosci/article/view/140286",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "ngoro",
+  "cap": 10,
+  "n": "IUGS Geoheritage, Laetoli and Olduvai Gorge",
+  "u": "https://iugs-geoheritage.org/?p=3062",
+  "lida": "trecho na busca"
+ }
 ]

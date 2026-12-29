@@ -1,0 +1,199 @@
+fim: pedacos
+class: povos|e4|br
+img: PercyFawcett.jpg | autor desconhecido, 1911 | Domínio público pela idade | 280 x 320 | d
+uso: lado A: Percy Fawcett em 1911 (imagem pequena) | side A: Percy Fawcett in 1911 (small image) | lado A: Percy Fawcett en 1911 (imagen pequeña) | côté A : Percy Fawcett en 1911 (petite image)
+img: Kuhikugu complex.png | Gargamail, 2016 | licença a conferir | a conferir | n
+uso: corpo: esquema do conjunto arqueológico de Kuhikugu, no Alto Xingu | body: plan of the Kuhikugu archaeological complex, Upper Xingu | cuerpo: esquema del conjunto arqueológico de Kuhikugu, en el Alto Xingú | corps : schéma de l’ensemble archéologique de Kuhikugu, Haut-Xingu
+falta: Para o lado B, usar o retrato de Rondon que já está no site (duelo Ihering x Horta Barbosa), com licença lida em FOTOS-LICENCAS.md da montagem.
+src: https://www.em.com.br/app/noticia/cultura/2023/06/29/interna_cultura,1513752/o-ingles-que-desapareceu-no-brasil-e-inspirou-indiana-jones.shtml | A reunião de 1920, as viagens e as buscas | The 1920 meeting, the journeys and the searches | La reunión de 1920, los viajes y las búsquedas | La rencontre de 1920, les voyages et les recherches | Estado de Minas
+src: https://revistas.pucsp.br/index.php/galaxia/article/download/68744/49282/252802 | Fawcett e Rondon comparados | Fawcett and Rondon compared | Fawcett y Rondon comparados | Fawcett et Rondon comparés | Beatriz Jaguaribe, Revista Galáxia
+src: https://www.revista.ueg.br/index.php/revistahistoria/article/download/4503/3040/14900 | O que Rondon escreveu sobre Fawcett em 1943 | What Rondon wrote about Fawcett in 1943 | Lo que Rondon escribió sobre Fawcett en 1943 | Ce que Rondon écrivit sur Fawcett en 1943 | Revista de História da UEG
+src: https://sites.utexas.edu/llilas-benson-magazine/?p=2930 | As duas ideias de Brasil por trás da briga | The two ideas of Brazil behind the quarrel | Las dos ideas de Brasil detrás de la disputa | Les deux idées du Brésil derrière la querelle | Universidade do Texas
+src: https://www.history.com/articles/explorer-percy-fawcett-disappears-in-the-amazon | A memória dos Kalapalo e as aldeias antigas | Kalapalo memory and the ancient settlements | La memoria de los Kalapalo y las aldeas antiguas | La mémoire des Kalapalo et les anciens villages | History
+go: /explorers/percy-fawcett | A vida dele: [Percy Fawcett]. | His life: [Percy Fawcett]. | Su vida: [Percy Fawcett]. | Sa vie : [Percy Fawcett].
+go: /explorers/candido-rondon | A vida do outro: [Cândido Rondon]. | The other man’s life: [Cândido Rondon]. | La vida del otro: [Cândido Rondon]. | La vie de l’autre : [Cândido Rondon].
+go: /unsolved-mysteries/percy-fawcett-disappearance | O que pode ter acontecido em 1925: [o desaparecimento de Fawcett]. | What may have happened in 1925: [the disappearance of Fawcett]. | Qué pudo pasar en 1925: [la desaparición de Fawcett]. | Ce qui a pu se passer en 1925 : [la disparition de Fawcett].
+go: /duel-of-ideas/meggers-roosevelt-marajo | Outro duelo sobre cidades na floresta: [Meggers e Roosevelt em Marajó]. | Another duel about towns in the forest: [Meggers and Roosevelt on Marajó]. | Otro duelo sobre ciudades en la selva: [Meggers y Roosevelt en Marajó]. | Un autre duel sur les villes de la forêt : [Meggers et Roosevelt à Marajó].
+mapv: -50,-16,1.35 | Da reunião no Rio ao sumiço no Alto Xingu. | From the meeting in Rio to the disappearance on the Upper Xingu. | De la reunión en Río a la desaparición en el Alto Xingú. | De la rencontre à Rio à la disparition dans le Haut-Xingu.
+map: -22.9068,-43.1729,cid | Rio de Janeiro | Rio de Janeiro | Río de Janeiro | Rio de Janeiro | 1920 | 1920 | 1920 | 1920 | O presidente Epitácio Pessoa reúne Fawcett e Rondon. Não se entendem. | President Epitácio Pessoa brings Fawcett and Rondon together. They do not agree. | El presidente Epitácio Pessoa reúne a Fawcett y Rondon. No se entienden. | Le président Epitácio Pessoa réunit Fawcett et Rondon. Ils ne s’entendent pas.
+map: -12.5583,-53.1111,poi | Kuhikugu, Alto Xingu | Kuhikugu, Upper Xingu | Kuhikugu, Alto Xingú | Kuhikugu, Haut-Xingu | há centenas de anos | centuries ago | hace siglos | il y a des siècles | Aldeias grandes, com praças, valas e estradas, na região onde Fawcett sumiu. | Large settlements with plazas, ditches and roads, in the area where Fawcett vanished. | Aldeas grandes, con plazas, zanjas y caminos, en la zona donde desapareció Fawcett. | De grands villages avec places, fossés et routes, dans la région où Fawcett disparut.
+== pt
+titulo: Fawcett x Rondon: como se entra na floresta?
+pergunta: Havia uma cidade perdida no Xingu?
+seo: Fawcett x Rondon: a cidade perdida de Z existia?
+desc: Em 1920, Percy Fawcett quis ir quase sozinho atrás de uma cidade perdida. Rondon ofereceu uma expedição brasileira e ouviu não. Veja o que veio depois.
+area: Mato Grosso
+a: Percy Fawcett (1867 a 1925), coronel e explorador britânico
+fa: Três homens leves passam onde uma tropa não passa, e lá no fundo há uma cidade que ninguém viu.
+b: Cândido Rondon (1865 a 1958), militar e sertanista nascido em Mato Grosso
+fb: Na floresta se entra com gente preparada, com mapa e com o consentimento de quem mora nela.
+lugar: Rio de Janeiro e Alto Xingu
+anos: 1920 a 1925
+dec: As viagens e a arqueologia: Fawcett sumiu em 1925; décadas depois, no Xingu, acharam aldeias antigas e grandes, feitas pelos avós dos povos que vivem ali
+tl: 1910: Rondon ajuda a criar o Serviço de Proteção aos Índios
+tl: 1920: o presidente reúne os dois no Rio; Fawcett parte em agosto e volta sem nada
+tl: 1925: em 29 de maio, Fawcett escreve a última carta conhecida
+tl: 1928: George Dyott chefia a primeira grande busca
+tl: 1951: Orlando Villas-Bôas anuncia ossos que seriam de Fawcett; os peritos dizem que não
+tl: 2003: arqueólogos e os Kuikuro publicam o mapa de aldeias antigas do Xingu
+# cena
+Rio de Janeiro, 1920. O presidente Epitácio Pessoa põe dois homens na mesma sala. Um é inglês, alto, coronel, conhecido por atravessar pântanos na Bolívia. O outro é brasileiro, baixo, bisneto de indígenas, e passou a vida esticando fio de telégrafo pelo sertão.
+
+O inglês quer autorização para procurar uma cidade antiga, que chama de Z. O brasileiro pergunta por onde pretende ir. É segredo, responde Percy Fawcett. Cândido Rondon propõe uma expedição dos dois países. Fawcett prefere ir sozinho, com um ou dois companheiros.
+
+Rondon deseja boa sorte, e a conversa acaba. O embaixador britânico, que tinha pedido o encontro, não consegue consertar. Ele sai dali achando que o homem procura ouro.
+# a
+Fawcett tinha experiência. Desde 1906 demarcava fronteiras na América do Sul e quase não adoecia. Achava que grupos grandes assustavam os indígenas e morriam de fome, e nisso havia bom senso. A cidade vinha de um manuscrito da Biblioteca Nacional e de crenças ocultistas. Ele imaginava que seus construtores tinham sido um povo branco e superior, sem parentesco com os indígenas que via. Era uma ideia racista, e ela o impediu de ouvir quem estava à sua frente.
+# b
+Rondon trabalhava ao contrário. Levava médicos, botânicos, topógrafos e soldados, e abria caminho devagar. Aos seus homens, a ordem era não atirar, mesmo atacados. Desconfiava de aventureiro estrangeiro e achava que o Brasil não precisava deles para conhecer o próprio interior. Também tinha a sua cegueira: queria que os povos indígenas virassem, aos poucos, brasileiros como os outros. Mas sabia seus nomes, suas línguas e suas divisas, e nunca procurou neles os restos de outra gente.
+# dec
+Em agosto de 1920, Fawcett partiu. Voltou poucos meses depois, sem mantimentos, com animais mortos e um companheiro a menos. Rondon não escondeu o desprezo num telegrama a um jornal.
+
+Em 1925, ele tentou de novo, com o filho Jack e um amigo do filho, Raleigh Rimell. No fim de maio, mandou os ajudantes de volta com as cartas. Nunca mais se soube dos três. Os Kalapalo contam até hoje que avisaram do perigo e viram a fumaça das fogueiras por alguns dias, até que ela sumiu.
+
+Sobre como se entra na floresta, a prova ficou com Rondon. Sobre o que havia nela, a resposta surpreendeu os dois. No Alto Xingu, arqueólogos e o povo Kuikuro mapearam aldeias antigas com praças, valas, pontes e estradas largas, para milhares de pessoas. Fawcett tinha passado por perto. Havia cidades, sim. Quem as fez foram os antepassados dos indígenas que ele julgava incapazes disso.
+# sob
+A lenda custou caro. Dezenas de pessoas foram atrás de Fawcett, e algumas não voltaram. Os Kalapalo passaram décadas sob suspeita. Em 1951, mostraram a Orlando Villas-Bôas uma cova, e exames na Inglaterra e no Brasil concluíram que os ossos não eram dele. Era um homem mais baixo.
+
+Fawcett ganhou livros e filmes. Rondon ganhou o nome de um estado, Rondônia, mas pouca gente fora do Brasil sabe quem ele foi.
+
+O que falta responder é simples e triste: como morreram os três. Fome, doença, conflito, acidente. Sem ossos, ninguém decide. E as aldeias antigas do Xingu continuam a ser estudadas com quem mora em cima delas.
+# err
+**Que Fawcett achou Z.** Não há prova nenhuma. Ele nunca disse ter visto a cidade; dizia saber onde ela estava.
+
+**Que era tudo fantasia.** A floresta teve povoados grandes. A fantasia era o povo misterioso que os teria feito.
+== en
+titulo: Fawcett vs. Rondon: how do you enter a forest?
+pergunta: Was there a lost city on the Xingu?
+seo: Fawcett vs. Rondon: did the lost city of Z exist?
+desc: In 1920 Percy Fawcett wanted to go almost alone after a lost city. Rondon offered a Brazilian expedition and was refused. See what happened next.
+area: Mato Grosso
+a: Percy Fawcett (1867 to 1925), British colonel and explorer
+fa: Three men travelling light get through where a column cannot, and deep inside there is a city nobody has seen.
+b: Cândido Rondon (1865 to 1958), army officer and explorer born in Mato Grosso, Brazil
+fb: You enter the forest with trained people, with a map and with the consent of those who live there.
+lugar: Rio de Janeiro and the Upper Xingu
+anos: 1920 to 1925
+dec: The journeys, and archaeology: Fawcett vanished in 1925; decades later large ancient settlements were found on the Xingu, built by the ancestors of the peoples living there
+tl: 1910: Rondon helps to create Brazil’s Indian Protection Service
+tl: 1920: the president brings the two together in Rio; Fawcett leaves in August and returns with nothing
+tl: 1925: on 29 May, Fawcett writes his last known letter
+tl: 1928: George Dyott leads the first big search
+tl: 1951: Orlando Villas-Bôas announces bones said to be Fawcett’s; the experts say no
+tl: 2003: archaeologists and the Kuikuro publish a map of ancient Xingu settlements
+# cena
+Rio de Janeiro, 1920. President Epitácio Pessoa puts two men in the same room. One is English, tall, a colonel, known for crossing swamps in Bolivia. The other is Brazilian, short, of Indigenous descent, and has spent his life stringing telegraph wire across the backlands.
+
+The Englishman wants permission to look for an ancient city he calls Z. The Brazilian asks which way he means to go. That is a secret, says Percy Fawcett. Cândido Rondon proposes a joint expedition. Fawcett would rather go alone, with one or two companions.
+
+Rondon wishes him luck, and the conversation is over. The British ambassador, who had asked for the meeting, cannot mend it. He leaves thinking that the man is after gold.
+# a
+Fawcett had experience. He had been marking borders in South America since 1906 and hardly ever fell ill. He believed that large parties frightened Indigenous people and starved, and there was good sense in that. The city came from a manuscript in the National Library and from occult beliefs. He imagined its builders as a white, superior people, unrelated to the Indigenous people he met. It was a racist idea, and it kept him from hearing those in front of him.
+# b
+Rondon worked the other way round. He took doctors, botanists, surveyors and soldiers, and opened the way slowly. His men were ordered not to shoot, even when attacked. He distrusted foreign adventurers and thought that Brazil did not need them to know its own interior. He had a blind spot too: he wanted Indigenous peoples to turn, little by little, into Brazilians like the rest. But he knew their names, languages and boundaries, and never looked in them for the remains of somebody else.
+# dec
+Fawcett set off in August 1920. A few months later he was back, out of supplies, with dead animals and one companion fewer. In a telegram to a newspaper Rondon did not hide his scorn.
+
+In 1925 Fawcett tried again with his son Jack and his son’s friend Raleigh Rimell. At the end of May he sent the helpers back with the letters. The three were never heard of again. The Kalapalo still tell how they warned them of the danger and saw the smoke of their fires for some days, until it stopped.
+
+On how to enter the forest, the evidence went to Rondon. On what was inside it, the answer surprised them both. On the Upper Xingu, archaeologists and the Kuikuro people have mapped ancient settlements with plazas, ditches, bridges and broad roads, for thousands of people. Fawcett had passed close by. There were towns, then. They were built by the ancestors of the very people he thought incapable of it.
+# sob
+The legend was expensive. Dozens of people went after Fawcett, and some did not return. The Kalapalo spent decades under suspicion. In 1951 they showed Orlando Villas-Bôas a grave, and examinations in England and Brazil found that the bones were not Fawcett’s. They belonged to a shorter man.
+
+Fawcett got books and films. Rondon got a Brazilian state named after him, but few people outside Brazil know who he was.
+
+What is still unanswered is simple and sad: how the three men died. Hunger, illness, conflict, accident. Without remains nobody can settle it. And the ancient settlements of the Xingu are still being studied, together with those who live on top of them.
+# err
+**That Fawcett found Z.** There is no evidence for it at all. He never claimed to have seen the city; he claimed to know where it was.
+
+**That it was all fantasy.** The forest did have large settlements. The fantasy was the mysterious people said to have built them.
+== es
+titulo: Fawcett contra Rondon: ¿cómo se entra en la selva?
+pergunta: ¿Había una ciudad perdida en el Xingú?
+seo: Fawcett contra Rondon: ¿existió la ciudad de Z?
+desc: En 1920, Percy Fawcett quiso ir casi solo tras una ciudad perdida. Rondon ofreció una expedición brasileña y oyó un no. Mira lo que vino después.
+area: Mato Grosso
+a: Percy Fawcett (1867 a 1925), coronel y explorador británico
+fa: Tres hombres ligeros pasan por donde no pasa una tropa, y al fondo hay una ciudad que nadie ha visto.
+b: Cândido Rondon (1865 a 1958), militar y explorador nacido en Mato Grosso, Brasil
+fb: En la selva se entra con gente preparada, con mapa y con el consentimiento de quien vive en ella.
+lugar: Río de Janeiro y Alto Xingú
+anos: 1920 a 1925
+dec: Los viajes y la arqueología: Fawcett desapareció en 1925; décadas después se hallaron en el Xingú grandes aldeas antiguas, hechas por los antepasados de los pueblos que viven allí
+tl: 1910: Rondon ayuda a crear el Servicio de Protección a los Indios
+tl: 1920: el presidente reúne a los dos en Río; Fawcett parte en agosto y vuelve sin nada
+tl: 1925: el 29 de mayo, Fawcett escribe su última carta conocida
+tl: 1928: George Dyott dirige la primera gran búsqueda
+tl: 1951: Orlando Villas-Bôas anuncia unos huesos que serían de Fawcett; los peritos dicen que no
+tl: 2003: arqueólogos y los Kuikuro publican el mapa de aldeas antiguas del Xingú
+# cena
+Río de Janeiro, 1920. El presidente Epitácio Pessoa pone a dos hombres en la misma sala. Uno es inglés, alto, coronel, conocido por cruzar pantanos en Bolivia. El otro es brasileño, bajo, descendiente de indígenas, y ha pasado la vida tendiendo hilo de telégrafo por el interior.
+
+El inglés quiere autorización para buscar una ciudad antigua, a la que llama Z. El brasileño pregunta por dónde piensa ir. Es secreto, responde Percy Fawcett. Cândido Rondon propone una expedición de los dos países. Fawcett prefiere ir solo, con uno o dos compañeros.
+
+Rondon le desea buena suerte y la conversación termina. El embajador británico, que había pedido el encuentro, no logra arreglarlo. Sale de allí pensando que el hombre busca oro.
+# a
+Fawcett tenía experiencia. Desde 1906 demarcaba fronteras en América del Sur y casi nunca enfermaba. Creía que los grupos grandes asustaban a los indígenas y se morían de hambre, y en eso había sentido común. La ciudad venía de un manuscrito de la Biblioteca Nacional y de creencias ocultistas. Imaginaba que sus constructores habían sido un pueblo blanco y superior, sin parentesco con los indígenas que veía. Era una idea racista, y le impidió escuchar a quien tenía delante.
+# b
+Rondon trabajaba al revés. Llevaba médicos, botánicos, topógrafos y soldados, y abría camino despacio. Sus hombres tenían orden de no disparar, aunque los atacaran. Desconfiaba del aventurero extranjero y pensaba que Brasil no lo necesitaba para conocer su propio interior. También tenía su ceguera: quería que los pueblos indígenas se volvieran, poco a poco, brasileños como los demás. Pero conocía sus nombres, sus lenguas y sus límites, y nunca buscó en ellos los restos de otra gente.
+# dec
+En agosto de 1920, Fawcett partió. Volvió pocos meses después, sin víveres, con animales muertos y un compañero menos. Rondon no ocultó su desprecio en un telegrama a un periódico.
+
+En 1925 lo intentó de nuevo, con su hijo Jack y un amigo de este, Raleigh Rimell. A finales de mayo envió de vuelta a los ayudantes con las cartas. Nunca más se supo de los tres. Los Kalapalo cuentan todavía que les avisaron del peligro y vieron el humo de sus hogueras unos días, hasta que desapareció.
+
+Sobre cómo se entra en la selva, la prueba quedó del lado de Rondon. Sobre lo que había dentro, la respuesta sorprendió a los dos. En el Alto Xingú, arqueólogos y el pueblo Kuikuro trazaron el mapa de aldeas antiguas con plazas, zanjas, puentes y caminos anchos, para miles de personas. Fawcett había pasado cerca. Había ciudades, sí. Las hicieron los antepasados de los indígenas a quienes él creía incapaces de ello.
+# sob
+La leyenda salió cara. Decenas de personas fueron tras Fawcett, y algunas no volvieron. Los Kalapalo pasaron décadas bajo sospecha. En 1951 mostraron a Orlando Villas-Bôas una fosa, y los exámenes en Inglaterra y Brasil concluyeron que los huesos no eran suyos. Eran de un hombre más bajo.
+
+Fawcett ganó libros y películas. Rondon ganó el nombre de un estado, pero poca gente fuera de Brasil sabe quién fue.
+
+Lo que falta responder es sencillo y triste: cómo murieron los tres. Hambre, enfermedad, conflicto, accidente. Sin restos, nadie lo decide. Y las aldeas antiguas del Xingú siguen estudiándose con quienes viven encima de ellas.
+# err
+**Que Fawcett encontró Z.** No hay ninguna prueba. Nunca dijo haber visto la ciudad; decía saber dónde estaba.
+
+**Que todo era fantasía.** La selva tuvo poblados grandes. La fantasía era el pueblo misterioso que los habría hecho.
+== fr
+titulo: Fawcett contre Rondon : comment entre-t-on en forêt ?
+pergunta: Y avait-il une cité perdue sur le Xingu ?
+seo: Fawcett contre Rondon : la cité de Z existait-elle ?
+desc: En 1920, Percy Fawcett veut partir presque seul vers une cité perdue. Rondon propose une expédition brésilienne et essuie un refus. Voici la suite.
+area: Mato Grosso
+a: Percy Fawcett (1867 à 1925), colonel et explorateur britannique
+fa: Trois hommes légers passent là où une troupe ne passe pas, et tout au fond il y a une cité que nul n’a vue.
+b: Cândido Rondon (1865 à 1958), officier et explorateur né au Mato Grosso, au Brésil
+fb: On entre en forêt avec des gens préparés, une carte et l’accord de ceux qui y vivent.
+lugar: Rio de Janeiro et Haut-Xingu
+anos: 1920 à 1925
+dec: Les voyages et l’archéologie : Fawcett disparut en 1925 ; des décennies plus tard, on trouva sur le Xingu de grands villages anciens, bâtis par les ancêtres des peuples qui y vivent
+tl: 1910 : Rondon participe à la création du Service de protection des Indiens
+tl: 1920 : le président réunit les deux hommes à Rio ; Fawcett part en août et revient sans rien
+tl: 1925 : le 29 mai, Fawcett écrit sa dernière lettre connue
+tl: 1928 : George Dyott mène la première grande recherche
+tl: 1951 : Orlando Villas-Bôas annonce des os qui seraient ceux de Fawcett ; les experts disent non
+tl: 2003 : des archéologues et les Kuikuro publient la carte d’anciens villages du Xingu
+# cena
+Rio de Janeiro, 1920. Le président Epitácio Pessoa réunit deux hommes dans la même pièce. L’un est anglais, grand, colonel, connu pour avoir traversé des marais en Bolivie. L’autre est brésilien, petit, descendant d’indigènes, et il a passé sa vie à tendre du fil télégraphique à travers l’intérieur du pays.
+
+L’Anglais veut l’autorisation de chercher une cité ancienne, qu’il appelle Z. Le Brésilien demande par où il compte passer. C’est un secret, répond Percy Fawcett. Cândido Rondon propose une expédition des deux pays. Fawcett préfère partir seul, avec un ou deux compagnons.
+
+Rondon lui souhaite bonne chance, et l’entretien s’arrête là. L’ambassadeur britannique, qui avait demandé la rencontre, n’arrive pas à la sauver. Il repart persuadé que l’homme cherche de l’or.
+# a
+Fawcett avait de l’expérience. Depuis 1906, il délimitait des frontières en Amérique du Sud et ne tombait presque jamais malade. Il pensait que les grands groupes effrayaient les indigènes et mouraient de faim, ce qui n’était pas sot. La cité venait d’un manuscrit de la Bibliothèque nationale et de croyances occultes. Il imaginait que ses bâtisseurs avaient été un peuple blanc et supérieur, sans parenté avec les indigènes qu’il voyait. C’était une idée raciste, et elle l’empêcha d’écouter ceux qu’il avait devant lui.
+# b
+Rondon travaillait à l’inverse. Il emmenait médecins, botanistes, topographes et soldats, et ouvrait la voie lentement. Ses hommes avaient ordre de ne pas tirer, même attaqués. Il se méfiait des aventuriers étrangers et jugeait que le Brésil n’avait pas besoin d’eux pour connaître son propre intérieur. Il avait aussi son aveuglement : il voulait que les peuples indigènes deviennent peu à peu des Brésiliens comme les autres. Mais il connaissait leurs noms, leurs langues et leurs limites, et n’a jamais cherché chez eux les restes d’un autre peuple.
+# dec
+En août 1920, Fawcett partit. Il revint quelques mois plus tard, sans vivres, avec des bêtes mortes et un compagnon de moins. Dans un télégramme à un journal, Rondon ne cacha pas son mépris.
+
+En 1925, il recommença, avec son fils Jack et un ami de celui-ci, Raleigh Rimell. Fin mai, il renvoya ses aides avec le courrier. On n’a plus jamais eu de nouvelles des trois. Les Kalapalo racontent encore qu’ils les avaient avertis du danger et qu’ils virent la fumée de leurs feux pendant quelques jours, puis plus rien.
+
+Sur la manière d’entrer en forêt, la preuve revint à Rondon. Sur ce qu’elle contenait, la réponse les aurait surpris tous les deux. Dans le Haut-Xingu, des archéologues et le peuple kuikuro ont cartographié d’anciens villages avec des places, des fossés, des ponts et de larges routes, pour des milliers de personnes. Fawcett était passé tout près. Il y avait donc des villes. Elles étaient l’œuvre des ancêtres de ceux qu’il en croyait incapables.
+# sob
+La légende a coûté cher. Des dizaines de gens sont partis à la recherche de Fawcett, et certains ne sont pas revenus. Les Kalapalo ont vécu des décennies sous le soupçon. En 1951, ils montrèrent une tombe à Orlando Villas-Bôas, et des examens en Angleterre et au Brésil conclurent que les os n’étaient pas les siens. C’étaient ceux d’un homme plus petit.
+
+Fawcett a eu des livres et des films. Rondon a donné son nom à un État, mais peu de gens hors du Brésil savent qui il était.
+
+La question qui reste est simple et triste : comment sont morts ces trois hommes ? Faim, maladie, conflit, accident. Sans restes, personne ne peut trancher. Et les anciens villages du Xingu sont toujours étudiés, avec ceux qui vivent dessus.
+# err
+**Que Fawcett a trouvé Z.** Il n’y en a aucune preuve. Il n’a jamais dit avoir vu la cité ; il disait savoir où elle était.
+
+**Que tout était imaginaire.** La forêt a bien eu de grands villages. L’imaginaire, c’était le peuple mystérieux qui les aurait bâtis.

@@ -23,8 +23,8 @@
   "es": "De los primeros elementos a las estrellas: el origen del universo",
   "fr": "Des premiers éléments aux étoiles : l’origine de l’univers"
  },
- "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/NASA_s_Webb_Reveals_Cosmic_Cliffs__Glittering_Landscape_of_S-9f886bf9-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
- "footer": "<!-- Reportagem \"Dos primeiros elementos às estrelas\" (2026-12-29). Guia: ferramentas/reportagens/primeiros-elementos-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.0.0.js\" defer></script>",
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/NASA_s_Webb_Reveals_Cosmic_Cliffs__Glittering_Landscape_of_S-9f886bf9-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.1.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/og-1.1.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"Dos primeiros elementos às estrelas\" (2026-12-29). Guia: ferramentas/reportagens/primeiros-elementos-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.1.0.js\" defer></script>",
  "linguas": {
   "en": {
    "localeId": "6b084c5316d65d07bf2c66d0",

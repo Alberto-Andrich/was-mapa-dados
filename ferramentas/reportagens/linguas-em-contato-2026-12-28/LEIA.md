@@ -35,7 +35,7 @@ Copiar a de "Onde é o fim do mundo?" (`6b315ecd7763a844f1d0e099`), em rascunho,
 ## 4. Corpo no código da página (busca)
 Em `worker/corpos.js`, dentro de `CORPOS`:
 ```
-'/world/languages-in-contact': ['was-linguas-em-contato', '/v1/reportagens/linguas-em-contato/corpo-1.0.0-']
+'/world/languages-in-contact': ['was-linguas-em-contato', '/v1/reportagens/linguas-em-contato/corpo-1.1.0-']
 ```
 
 ## 5. Depois do ar
@@ -66,3 +66,8 @@ Licença de cada arquivo lida no Commons em 28/12/2026. No Commons, a imagem da 
 ## Conferido
 4 línguas, 390 e 1280 px, claro e escuro, com o `tema-1.1.46.js`: sem rolagem lateral, sem texto sobre texto nos infográficos, contraste mínimo de 5,93 no texto em HTML, um H1. Mapa aberto e visto em português, 1280 px, escuro. Ligações internas conferidas em `v1/busca/indice.json`. As telas usam quadro cinza no lugar das três fotos.
 **Não conferido:** a página real no Webflow; o relevo de satélite do mapa (sem rede aqui); as três fotos já no tamanho leve; leitor de tela; leitura por falante nativo.
+
+## Versão 1.1.0 (29/12/2026): a regra de ouro
+Entrou o bloco "Quem esteve lá" e "Lugares desta história" antes de "Leia também", uma linha dele no índice, links nos primeiros nomes do texto e fontes novas (agora são 85, as do bloco com `cap` 10). Dados em `montagem/ouro_dados.py`; guia em `../REGRA-DE-OURO.md`; pessoas sem página em `../PESSOAS-SEM-PAGINA.md`.
+`publicar/` traz os arquivos 1.1.0 e os retratos (`retrato-*-1.1.0.webp`), ao lado dos 1.0.0. **Ao publicar:** copiar os 1.1.0 para `v1/`, trocar para `corpo-1.1.0-` em `worker/corpos.js` e usar o `head` e o `footer` novos de `montagem/criar-pagina.json`.
+As fontes novas foram lidas no trecho que a busca mostra, não na página inteira.

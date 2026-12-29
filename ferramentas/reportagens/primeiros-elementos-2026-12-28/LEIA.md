@@ -34,7 +34,7 @@ Copiar a de "Onde é o fim do mundo?" (`6b315ecd7763a844f1d0e099`), em rascunho,
 ## 4. Corpo no código da página (busca)
 Em `worker/corpos.js`, dentro de `CORPOS`:
 ```
-'/world/from-the-first-elements-to-the-stars': ['was-primeiros-elementos', '/v1/reportagens/primeiros-elementos/corpo-1.0.0-']
+'/world/from-the-first-elements-to-the-stars': ['was-primeiros-elementos', '/v1/reportagens/primeiros-elementos/corpo-1.1.0-']
 ```
 Vale no domínio oficial. No espelho, o script busca o corpo.
 
@@ -58,3 +58,8 @@ Página em rascunho e tirar a linha de `CORPOS`. Os arquivos podem ficar.
 **Não conferido:** a página real no Webflow; o relevo de satélite do mapa (sem rede aqui); as fotos já no tamanho leve; leitor de tela; leitura por falante nativo.
 Parte das fontes foi lida em resumo automático ou no trecho da busca, não no original inteiro. Quem revisar deve abrir as páginas.
 No mapa, o ponto do IceCube está a 85° sul: em 89,5° ele não aparecia.
+
+## Versão 1.1.0 (29/12/2026): a regra de ouro
+Entrou o bloco "Quem esteve lá" e "Lugares desta história" antes de "Leia também", uma linha dele no índice, links nos primeiros nomes do texto e fontes novas (agora são 59, as do bloco com `cap` 10). Dados em `montagem/ouro_dados.py`; guia em `../REGRA-DE-OURO.md`; pessoas sem página em `../PESSOAS-SEM-PAGINA.md`.
+`publicar/` traz os arquivos 1.1.0 e os retratos (`retrato-*-1.1.0.webp`), ao lado dos 1.0.0. **Ao publicar:** copiar os 1.1.0 para `v1/`, trocar para `corpo-1.1.0-` em `worker/corpos.js` e usar o `head` e o `footer` novos de `montagem/criar-pagina.json`.
+As fontes novas foram lidas no trecho que a busca mostra, não na página inteira.

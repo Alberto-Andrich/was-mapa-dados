@@ -1,0 +1,25 @@
+airy-scoresby-iron-ship-compass|mar|e3|eu oc
+arago-dumont-durville-giant-waves|mar|e3 e5|at eu
+barcroft-monge-life-at-altitude|saude povos|e4|al eu
+barrington-collinson-where-swallows-go|vida|e2 e4|eu af
+cartailhac-sautuola-altamira|povos|e3 e4|eu
+cuvier-anning-plesiosaur-neck|vida terra|e3|eu
+douglass-onesimus-boylston-smallpox|saude direitos|e2|an af
+eddington-chandrasekhar-dying-stars|ceu|e4 e5|as eu
+fertilizer-school-dobereiner-soybean|terra vida|e5|br
+geoffroy-meckel-platypus-eggs|vida|e3|oc eu
+grandidier-ferrand-origin-of-the-malagasy|povos|e4 e5|af as
+gutenberg-lehmann-earths-core|terra|e4 e5|eu oc
+keith-dart-taung-child|povos vida|e4 e5|af eu
+koettlitz-holst-frolich-scurvy|saude altos|e4|po eu
+lavoisier-chladni-stones-from-the-sky|ceu terra|e2 e3|eu
+mangelsdorf-beadle-origin-of-maize|vida povos|e4 e5|al an
+millikan-compton-cosmic-rays|ceu|e4|an al as
+omori-imamura-tokyo-earthquake|terra|e4|as
+pettenkofer-koch-cholera|saude|e3 e5|eu af as
+ptolemy-ibn-al-haytham-how-we-see|ceu|e1|af as
+redfield-espy-storms|terra mar|e3|an at
+reiche-hawkins-nazca-lines|povos ceu|e4 e5|al
+russell-payne-what-stars-are-made-of|ceu|e4|an
+simpson-callendar-warming-air|terra|e4 e5|eu oc
+von-braun-houbolt-way-to-the-moon|ceu|e5|es an

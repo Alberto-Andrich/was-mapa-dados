@@ -1,55 +1,362 @@
 [
-{"id":"asu","cap":0,"n":"Arizona State University, Atoms & Life","u":"https://askabiologist.asu.edu/content/atoms-life"},
-{"id":"nasau","cap":1,"n":"NASA, Universe Overview","u":"https://science.nasa.gov/universe/overview/"},
-{"id":"bbn","cap":1,"n":"arXiv 2204.01187, Big Bang Nucleosynthesis","u":"https://arxiv.org/pdf/2204.01187"},
-{"id":"aps","cap":1,"n":"American Physical Society, Holmdel Horn Antenna","u":"https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna"},
-{"id":"pombos","cap":1,"n":"Smithsonian Magazine, Penzias & Wilson","u":"https://www.smithsonianmag.com/science-nature/how-we-remember-180949741/"},
-{"id":"boomart","cap":1,"n":"de Bernardis et al., A Flat Universe (2000)","u":"https://ar5iv.arxiv.org/html/astro-ph/0004404"},
-{"id":"boom","cap":1,"n":"Caltech, BOOMERANG (2000)","u":"https://www.pma.caltech.edu/news/cosmologists-reveal-first-detailed-images-early-universe-389"},
-{"id":"keck","cap":1,"n":"UC Santa Cruz, Pristine Gas (2011)","u":"https://news.ucsc.edu/2011/11/pristine-gas/"},
-{"id":"sagrado","cap":1,"n":"PBS, Sacred and scientific clash on Mauna Kea","u":"https://www.pbs.org/newshour/show/sacred-scientific-clash-hawaiis-mauna-kea"},
-{"id":"osu","cap":2,"n":"Ohio State University, Jennifer Johnson (2019)","u":"https://news.osu.edu/the-stuff-of-the-universe-keeps-changing/"},
-{"id":"edges","cap":2,"n":"Scientific American, EDGES × SARAS 3 (2022)","u":"https://www.scientificamerican.com/article/new-result-casts-doubt-on-cosmic-dawn-claim/"},
-{"id":"saras","cap":2,"n":"Press Information Bureau, India, SARAS 3 (2022)","u":"https://pib.gov.in/PressReleasePage.aspx?PRID=1802645"},
-{"id":"webb","cap":2,"n":"NASA, Webb Fact Sheet","u":"https://science.nasa.gov/mission/webb/fact-sheet"},
-{"id":"momz","cap":2,"n":"NASA, MoM-z14 (2026)","u":"https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang"},
-{"id":"carb","cap":2,"n":"University of Cambridge (2024)","u":"https://www.cam.ac.uk/research/news/earliest-detection-of-metal-challenges-what-we-know-about-the-first-galaxies"},
-{"id":"hebe","cap":2,"n":"NASA, Hebe (18/12/2026)","u":"https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"},
-{"id":"esa","cap":2,"n":"ESA, Hebe (18/12/2026)","u":"https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"},
-{"id":"fraun","cap":3,"n":"Spectroscopy, Happy Sesquicentennial, Spectroscopy!","u":"https://www.spectroscopyonline.com/view/happy-sesquicentennial-spectroscopy"},
-{"id":"helio","cap":3,"n":"University of North Texas, James L. Marshall, Helium","u":"https://cos.unt.edu/chemistry/system/files/james-l-marshall-pdfs/helium.pdf"},
-{"id":"smhelio","cap":3,"n":"Smithsonian Magazine, How Scientists Discovered Helium","u":"https://www.smithsonianmag.com/history/how-scientists-discovered-helium-first-alien-element-1868-180970057/"},
-{"id":"morize","cap":3,"n":"Gazeta de Física, Sobral (2019)","u":"https://spf.pt/magazines/GFIS/477/article/1752/pdf"},
-{"id":"on","cap":3,"n":"Pesquisa Fapesp, Observatório Nacional","u":"https://revistapesquisa.fapesp.br/ceu-de-historias/"},
-{"id":"sobral","cap":3,"n":"Pesquisa Fapesp, Sobral","u":"https://revistapesquisa.fapesp.br/es/el-eclipse-que-confirmo-einstein/"},
-{"id":"payne","cap":3,"n":"Science History Institute, Cecilia Payne-Gaposchkin","u":"https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/"},
-{"id":"aip","cap":3,"n":"American Institute of Physics, Harvard","u":"https://history.aip.org/catalog/icos/31622.html"},
-{"id":"russell","cap":3,"n":"Smithsonian Magazine, Cecilia Payne-Gaposchkin (2025)","u":"https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/"},
-{"id":"merrill","cap":4,"n":"Michigan State University, Paul Merrill (2018)","u":"https://msutoday.msu.edu/news/2018/upending-astrophysics"},
-{"id":"tenis","cap":4,"n":"Caltech, Ward Whaling","u":"https://hr.caltech.edu/news/caltech-remembers-ward-whaling-19232020"},
-{"id":"b2fh","cap":4,"n":"Nobel Prize, William A. Fowler","u":"https://www.nobelprize.org/prizes/physics/1983/fowler/auto-biography/"},
-{"id":"chandra","cap":4,"n":"NASA / Chandra, Chemistry of the Universe","u":"https://chandra.cfa.harvard.edu/chemistry/"},
-{"id":"henry","cap":4,"n":"Henry, Edmunds & Köppen (2001)","u":"https://ar5iv.labs.arxiv.org/html/astro-ph/0101070"},
-{"id":"tabela","cap":4,"n":"NASA Goddard, Origins of the Elements","u":"https://svs.gsfc.nasa.gov/13873/"},
-{"id":"vida","cap":4,"n":"NASA, Stars","u":"https://science.nasa.gov/universe/stars/"},
-{"id":"tipos","cap":4,"n":"NASA, Star Types","u":"https://science.nasa.gov/universe/stars/types"},
-{"id":"infra","cap":4,"n":"Caltech / IPAC, Infrared Windows","u":"https://www.ipac.caltech.edu/Outreach/Edu/Windows/irwindows.html"},
-{"id":"paranal","cap":4,"n":"ESO, Cerro Paranal","u":"https://eso.org/public/images/potw2509a/"},
-{"id":"massa","cap":5,"n":"NASA, The Lives, Times, and Deaths of Stars","u":"https://science.nasa.gov/universe/stories/quick-reads/the-lives-times-and-deaths-of-stars/"},
-{"id":"ferro","cap":5,"n":"NASA, Imagine the Universe, Stars","u":"https://imagine.gsfc.nasa.gov/science/objects/stars1.html"},
-{"id":"sn1054","cap":5,"n":"ESA, 1054","u":"https://www.esa.int/Science_Exploration/Space_Science/22_April"},
-{"id":"pulsar","cap":5,"n":"NASA, Crab Nebula","u":"https://www.nasa.gov/image-article/into-heart-of-crab-nebula"},
-{"id":"sn87","cap":5,"n":"Science News, Supernova 1987A (2017)","u":"https://www.sciencenews.org/article/30-year-anniversary-supernova-1987a"},
-{"id":"shelton","cap":5,"n":"Ian K. Shelton, The Astronomical Journal (1993)","u":"https://articles.adsabs.harvard.edu/pdf/1993AJ....105.1886S"},
-{"id":"icecube","cap":5,"n":"IceCube, Detector","u":"https://icecube.wisc.edu/science/icecube/detector"},
-{"id":"hess","cap":5,"n":"CERN Courier, Victor Hess (2012)","u":"https://cerncourier.com/a/a-discovery-of-cosmic-proportions/"},
-{"id":"piccard","cap":5,"n":"Swissinfo, Auguste Piccard","u":"https://www.swissinfo.ch/eng/archive-science/magnificent-men-in-their-flying-machine/5217946"},
-{"id":"swope","cap":5,"n":"Carnegie Science, Swope (2017)","u":"https://carnegiescience.edu/news/new-era-astronomy-begins-first-observation-neutron-star-merger"},
-{"id":"foley","cap":5,"n":"UC Santa Cruz, GW170817 (2017)","u":"https://news.ucsc.edu/2017/10/neutron-star-merger/"},
-{"id":"estroncio","cap":5,"n":"ESO, eso1917 (2019)","u":"https://eso.org/public/news/eso1917/"},
-{"id":"magnetar","cap":5,"n":"NASA, Where Does Gold Come From? (2025)","u":"https://science.nasa.gov/?p=494958"},
-{"id":"murchison","cap":6,"n":"Field Museum, Murchison (2020)","u":"https://www.fieldmuseum.org/about/press/meteorite-contains-oldest-material-earth-7-billion-year-old-stardust"},
-{"id":"ansmet","cap":6,"n":"ANSMET, FAQ","u":"https://caslabs.case.edu/ansmet/faqs/"},
-{"id":"atomos","cap":6,"n":"Guinness World Records","u":"https://www.guinnessworldrecords.com/world-records/106268-most-common-element-in-the-human-body-%E2%80%93-by-atoms"},
-{"id":"antes","cap":7,"n":"MIT Physics","u":"https://physics.mit.edu/news/it-all-started-with-a-big-bang-the-quest-to-unravel-the-mystery-behind-the-birth-of-the-universe/"}
+ {
+  "id": "asu",
+  "cap": 0,
+  "n": "Arizona State University, Atoms & Life",
+  "u": "https://askabiologist.asu.edu/content/atoms-life"
+ },
+ {
+  "id": "nasau",
+  "cap": 1,
+  "n": "NASA, Universe Overview",
+  "u": "https://science.nasa.gov/universe/overview/"
+ },
+ {
+  "id": "bbn",
+  "cap": 1,
+  "n": "arXiv 2204.01187, Big Bang Nucleosynthesis",
+  "u": "https://arxiv.org/pdf/2204.01187"
+ },
+ {
+  "id": "aps",
+  "cap": 1,
+  "n": "American Physical Society, Holmdel Horn Antenna",
+  "u": "https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna"
+ },
+ {
+  "id": "pombos",
+  "cap": 1,
+  "n": "Smithsonian Magazine, Penzias & Wilson",
+  "u": "https://www.smithsonianmag.com/science-nature/how-we-remember-180949741/"
+ },
+ {
+  "id": "boomart",
+  "cap": 1,
+  "n": "de Bernardis et al., A Flat Universe (2000)",
+  "u": "https://ar5iv.arxiv.org/html/astro-ph/0004404"
+ },
+ {
+  "id": "boom",
+  "cap": 1,
+  "n": "Caltech, BOOMERANG (2000)",
+  "u": "https://www.pma.caltech.edu/news/cosmologists-reveal-first-detailed-images-early-universe-389"
+ },
+ {
+  "id": "keck",
+  "cap": 1,
+  "n": "UC Santa Cruz, Pristine Gas (2011)",
+  "u": "https://news.ucsc.edu/2011/11/pristine-gas/"
+ },
+ {
+  "id": "sagrado",
+  "cap": 1,
+  "n": "PBS, Sacred and scientific clash on Mauna Kea",
+  "u": "https://www.pbs.org/newshour/show/sacred-scientific-clash-hawaiis-mauna-kea"
+ },
+ {
+  "id": "osu",
+  "cap": 2,
+  "n": "Ohio State University, Jennifer Johnson (2019)",
+  "u": "https://news.osu.edu/the-stuff-of-the-universe-keeps-changing/"
+ },
+ {
+  "id": "edges",
+  "cap": 2,
+  "n": "Scientific American, EDGES × SARAS 3 (2022)",
+  "u": "https://www.scientificamerican.com/article/new-result-casts-doubt-on-cosmic-dawn-claim/"
+ },
+ {
+  "id": "saras",
+  "cap": 2,
+  "n": "Press Information Bureau, India, SARAS 3 (2022)",
+  "u": "https://pib.gov.in/PressReleasePage.aspx?PRID=1802645"
+ },
+ {
+  "id": "webb",
+  "cap": 2,
+  "n": "NASA, Webb Fact Sheet",
+  "u": "https://science.nasa.gov/mission/webb/fact-sheet"
+ },
+ {
+  "id": "momz",
+  "cap": 2,
+  "n": "NASA, MoM-z14 (2026)",
+  "u": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang"
+ },
+ {
+  "id": "carb",
+  "cap": 2,
+  "n": "University of Cambridge (2024)",
+  "u": "https://www.cam.ac.uk/research/news/earliest-detection-of-metal-challenges-what-we-know-about-the-first-galaxies"
+ },
+ {
+  "id": "hebe",
+  "cap": 2,
+  "n": "NASA, Hebe (18/12/2026)",
+  "u": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+ },
+ {
+  "id": "esa",
+  "cap": 2,
+  "n": "ESA, Hebe (18/12/2026)",
+  "u": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+ },
+ {
+  "id": "fraun",
+  "cap": 3,
+  "n": "Spectroscopy, Happy Sesquicentennial, Spectroscopy!",
+  "u": "https://www.spectroscopyonline.com/view/happy-sesquicentennial-spectroscopy"
+ },
+ {
+  "id": "helio",
+  "cap": 3,
+  "n": "University of North Texas, James L. Marshall, Helium",
+  "u": "https://cos.unt.edu/chemistry/system/files/james-l-marshall-pdfs/helium.pdf"
+ },
+ {
+  "id": "smhelio",
+  "cap": 3,
+  "n": "Smithsonian Magazine, How Scientists Discovered Helium",
+  "u": "https://www.smithsonianmag.com/history/how-scientists-discovered-helium-first-alien-element-1868-180970057/"
+ },
+ {
+  "id": "morize",
+  "cap": 3,
+  "n": "Gazeta de Física, Sobral (2019)",
+  "u": "https://spf.pt/magazines/GFIS/477/article/1752/pdf"
+ },
+ {
+  "id": "on",
+  "cap": 3,
+  "n": "Pesquisa Fapesp, Observatório Nacional",
+  "u": "https://revistapesquisa.fapesp.br/ceu-de-historias/"
+ },
+ {
+  "id": "sobral",
+  "cap": 3,
+  "n": "Pesquisa Fapesp, Sobral",
+  "u": "https://revistapesquisa.fapesp.br/es/el-eclipse-que-confirmo-einstein/"
+ },
+ {
+  "id": "payne",
+  "cap": 3,
+  "n": "Science History Institute, Cecilia Payne-Gaposchkin",
+  "u": "https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/"
+ },
+ {
+  "id": "aip",
+  "cap": 3,
+  "n": "American Institute of Physics, Harvard",
+  "u": "https://history.aip.org/catalog/icos/31622.html"
+ },
+ {
+  "id": "russell",
+  "cap": 3,
+  "n": "Smithsonian Magazine, Cecilia Payne-Gaposchkin (2025)",
+  "u": "https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/"
+ },
+ {
+  "id": "merrill",
+  "cap": 4,
+  "n": "Michigan State University, Paul Merrill (2018)",
+  "u": "https://msutoday.msu.edu/news/2018/upending-astrophysics"
+ },
+ {
+  "id": "tenis",
+  "cap": 4,
+  "n": "Caltech, Ward Whaling",
+  "u": "https://hr.caltech.edu/news/caltech-remembers-ward-whaling-19232020"
+ },
+ {
+  "id": "b2fh",
+  "cap": 4,
+  "n": "Nobel Prize, William A. Fowler",
+  "u": "https://www.nobelprize.org/prizes/physics/1983/fowler/auto-biography/"
+ },
+ {
+  "id": "chandra",
+  "cap": 4,
+  "n": "NASA / Chandra, Chemistry of the Universe",
+  "u": "https://chandra.cfa.harvard.edu/chemistry/"
+ },
+ {
+  "id": "henry",
+  "cap": 4,
+  "n": "Henry, Edmunds & Köppen (2001)",
+  "u": "https://ar5iv.labs.arxiv.org/html/astro-ph/0101070"
+ },
+ {
+  "id": "tabela",
+  "cap": 4,
+  "n": "NASA Goddard, Origins of the Elements",
+  "u": "https://svs.gsfc.nasa.gov/13873/"
+ },
+ {
+  "id": "vida",
+  "cap": 4,
+  "n": "NASA, Stars",
+  "u": "https://science.nasa.gov/universe/stars/"
+ },
+ {
+  "id": "tipos",
+  "cap": 4,
+  "n": "NASA, Star Types",
+  "u": "https://science.nasa.gov/universe/stars/types"
+ },
+ {
+  "id": "infra",
+  "cap": 4,
+  "n": "Caltech / IPAC, Infrared Windows",
+  "u": "https://www.ipac.caltech.edu/Outreach/Edu/Windows/irwindows.html"
+ },
+ {
+  "id": "paranal",
+  "cap": 4,
+  "n": "ESO, Cerro Paranal",
+  "u": "https://eso.org/public/images/potw2509a/"
+ },
+ {
+  "id": "massa",
+  "cap": 5,
+  "n": "NASA, The Lives, Times, and Deaths of Stars",
+  "u": "https://science.nasa.gov/universe/stories/quick-reads/the-lives-times-and-deaths-of-stars/"
+ },
+ {
+  "id": "ferro",
+  "cap": 5,
+  "n": "NASA, Imagine the Universe, Stars",
+  "u": "https://imagine.gsfc.nasa.gov/science/objects/stars1.html"
+ },
+ {
+  "id": "sn1054",
+  "cap": 5,
+  "n": "ESA, 1054",
+  "u": "https://www.esa.int/Science_Exploration/Space_Science/22_April"
+ },
+ {
+  "id": "pulsar",
+  "cap": 5,
+  "n": "NASA, Crab Nebula",
+  "u": "https://www.nasa.gov/image-article/into-heart-of-crab-nebula"
+ },
+ {
+  "id": "sn87",
+  "cap": 5,
+  "n": "Science News, Supernova 1987A (2017)",
+  "u": "https://www.sciencenews.org/article/30-year-anniversary-supernova-1987a"
+ },
+ {
+  "id": "shelton",
+  "cap": 5,
+  "n": "Ian K. Shelton, The Astronomical Journal (1993)",
+  "u": "https://articles.adsabs.harvard.edu/pdf/1993AJ....105.1886S"
+ },
+ {
+  "id": "icecube",
+  "cap": 5,
+  "n": "IceCube, Detector",
+  "u": "https://icecube.wisc.edu/science/icecube/detector"
+ },
+ {
+  "id": "hess",
+  "cap": 5,
+  "n": "CERN Courier, Victor Hess (2012)",
+  "u": "https://cerncourier.com/a/a-discovery-of-cosmic-proportions/"
+ },
+ {
+  "id": "piccard",
+  "cap": 5,
+  "n": "Swissinfo, Auguste Piccard",
+  "u": "https://www.swissinfo.ch/eng/archive-science/magnificent-men-in-their-flying-machine/5217946"
+ },
+ {
+  "id": "swope",
+  "cap": 5,
+  "n": "Carnegie Science, Swope (2017)",
+  "u": "https://carnegiescience.edu/news/new-era-astronomy-begins-first-observation-neutron-star-merger"
+ },
+ {
+  "id": "foley",
+  "cap": 5,
+  "n": "UC Santa Cruz, GW170817 (2017)",
+  "u": "https://news.ucsc.edu/2017/10/neutron-star-merger/"
+ },
+ {
+  "id": "estroncio",
+  "cap": 5,
+  "n": "ESO, eso1917 (2019)",
+  "u": "https://eso.org/public/news/eso1917/"
+ },
+ {
+  "id": "magnetar",
+  "cap": 5,
+  "n": "NASA, Where Does Gold Come From? (2025)",
+  "u": "https://science.nasa.gov/?p=494958"
+ },
+ {
+  "id": "murchison",
+  "cap": 6,
+  "n": "Field Museum, Murchison (2020)",
+  "u": "https://www.fieldmuseum.org/about/press/meteorite-contains-oldest-material-earth-7-billion-year-old-stardust"
+ },
+ {
+  "id": "ansmet",
+  "cap": 6,
+  "n": "ANSMET, FAQ",
+  "u": "https://caslabs.case.edu/ansmet/faqs/"
+ },
+ {
+  "id": "atomos",
+  "cap": 6,
+  "n": "Guinness World Records",
+  "u": "https://www.guinnessworldrecords.com/world-records/106268-most-common-element-in-the-human-body-%E2%80%93-by-atoms"
+ },
+ {
+  "id": "antes",
+  "cap": 7,
+  "n": "MIT Physics",
+  "u": "https://physics.mit.edu/news/it-all-started-with-a-big-bang-the-quest-to-unravel-the-mystery-behind-the-birth-of-the-universe/"
+ },
+ {
+  "id": "bendego",
+  "cap": 10,
+  "n": "Wikipedia, Bendegó meteorite",
+  "u": "https://en.wikipedia.org/wiki/Bendeg%C3%B3_meteorite",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "adelie",
+  "cap": 10,
+  "n": "Australian Museum, Adelie Land meteorite",
+  "u": "https://australian.museum/learn/minerals/mineral-factsheets/adelie-land-meteorite",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "swc",
+  "cap": 10,
+  "n": "ESA, Europeans in Apollo: First flag on the Moon? (2019)",
+  "u": "https://www.esa.int/About_Us/ESA_history/Europeans_in_Apollo_First_flag_on_the_Moon",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "polosul",
+  "cap": 10,
+  "n": "US National Science Foundation, human presence at the South Pole",
+  "u": "https://www.nsf.gov/science-matters/how-human-presence-south-pole-has-evolved-over-past-century",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "capeyork",
+  "cap": 10,
+  "n": "National Geographic, on the Cape York meteorite (2013)",
+  "u": "https://www.nationalgeographic.com/news/2013/2/130215-meteorite-earth-hit-science-space-peary-american-museum-natural-history/",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "eclipse27",
+  "cap": 10,
+  "n": "Sky & Telescope, Plan for the 2027 eclipse",
+  "u": "https://skyandtelescope.org/astronomy-news/plan-for-the-2027-eclipse-of-the-century-one-year-from-now/",
+  "lida": "trecho na busca"
+ }
 ]

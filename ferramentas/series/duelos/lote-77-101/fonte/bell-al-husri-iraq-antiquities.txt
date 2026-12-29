@@ -1,0 +1,191 @@
+fim: valores
+class: povos|e4|as
+img: BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg | autor desconhecido, Gertrude Bell Archive, 1909 | Domínio público pela idade | 2000 x 2647 | d
+uso: lado A: Gertrude Bell na Babilônia, em 1909 | side A: Gertrude Bell in Babylon, 1909 | lado A: Gertrude Bell en Babilonia, en 1909 | côté A : Gertrude Bell à Babylone, en 1909
+img: Sati al-Husri.jpg | autor desconhecido, entre 1918 e 1920 | licença a conferir | 262 x 427 | n
+uso: lado B: Sati al-Husri, por volta de 1919 (imagem pequena) | side B: Sati al-Husri, about 1919 (small image) | lado B: Sati al-Husri, hacia 1919 (imagen pequeña) | côté B : Sati al-Husri, vers 1919 (petite image)
+img: The Great Golden Lyre from Ur, Iraq Museum.jpg | autor na página do Commons | licença a conferir | 6016 x 4016 | n
+uso: abertura: a grande lira de ouro de Ur, no Museu do Iraque; a cabeça do touro é uma réplica | opening: the great golden lyre from Ur in the Iraq Museum; the bull’s head is a replica | apertura: la gran lira de oro de Ur, en el Museo de Irak; la cabeza del toro es una réplica | ouverture : la grande lyre d’or d’Ur, au musée d’Irak ; la tête de taureau est une réplique
+src: https://blog.nationalarchives.gov.uk/beginnings-iraq-museum | O começo do Museu do Iraque e a lei de 1924 | The beginnings of the Iraq Museum and the 1924 law | Los comienzos del Museo de Irak y la ley de 1924 | Les débuts du musée d’Irak et la loi de 1924 | The National Archives, Reino Unido
+src: https://blog.nationalarchives.gov.uk/decolonising-archaeology-iraq | A crise de 1933 e a lei de 1936 | The 1933 crisis and the 1936 law | La crisis de 1933 y la ley de 1936 | La crise de 1933 et la loi de 1936 | The National Archives, Reino Unido
+src: https://cambridge.org/core/journals/antiquity/article/antiquities-law-iraq/BDCE9769044D3BBE33EEE9E444D77642 | A visão irritada de um arqueólogo estrangeiro, em 1935 | An angry foreign archaeologist’s view, 1935 | La visión irritada de un arqueólogo extranjero, en 1935 | Le point de vue irrité d’un archéologue étranger, en 1935 | Antiquity
+src: https://utpress.utexas.edu/9780292725959/reclaiming-a-plundered-past/ | O livro de Magnus Bernhardsson sobre a disputa | Magnus Bernhardsson’s book on the dispute | El libro de Magnus Bernhardsson sobre la disputa | Le livre de Magnus Bernhardsson sur ce conflit | University of Texas Press
+src: https://www.meforum.org/middle-east-quarterly/book-reviews/reclaiming-a-plundered-past | Uma resenha do livro, com o papel de al-Husri | A review of the book, with al-Husri’s part | Una reseña del libro, con el papel de al-Husri | Une recension du livre, avec le rôle d’al-Husri | Middle East Quarterly
+go: /explorers/gertrude-bell | A vida dela no deserto e em Bagdá: [Gertrude Bell]. | Her life in the desert and in Baghdad: [Gertrude Bell]. | Su vida en el desierto y en Bagdad: [Gertrude Bell]. | Sa vie au désert et à Bagdad : [Gertrude Bell].
+go: /indicacoes-de-literatura/faisal-i-of-iraq | O rei que os dois serviram: [Faisal I do Iraque]. | The king both of them served: [Faisal I of Iraq]. | El rey al que sirvieron los dos: [Faisal I de Irak]. | Le roi que tous deux servirent : [Fayçal Ier d’Irak].
+go: /duel-of-ideas/elgin-byron-parthenon-marbles | Outro duelo de museu: [Elgin contra Byron]. | Another museum duel: [Elgin vs. Byron]. | Otro duelo de museo: [Elgin contra Byron]. | Un autre duel de musée : [Elgin contre Byron].
+mapv: 45,33.5,2 | Os lugares da disputa no Iraque. | The places of the dispute in Iraq. | Los lugares de la disputa en Irak. | Les lieux du conflit en Irak.
+map: 33.3283,44.3850,cid | Museu do Iraque, Bagdá | Iraq Museum, Baghdad | Museo de Irak, Bagdad | Musée d’Irak, Bagdad | desde 1923 | since 1923 | desde 1923 | depuis 1923 | Começou numa sala de repartição, com etiquetas em inglês e árabe. O ponto marca o prédio atual. | It began in a government office, with labels in English and Arabic. The point marks today’s building. | Empezó en una sala de oficina, con etiquetas en inglés y árabe. El punto marca el edificio actual. | Il commença dans un bureau, avec des étiquettes en anglais et en arabe. Le point marque le bâtiment actuel.
+map: 30.9626,46.1031,poi | Ur | Ur | Ur | Ur | anos 1920 | 1920s | años veinte | années 1920 | A cidade antiga cujos achados eram divididos ao fim de cada temporada. | The ancient city whose finds were divided at the end of each season. | La ciudad antigua cuyos hallazgos se repartían al final de cada temporada. | La ville antique dont les trouvailles étaient partagées à la fin de chaque saison.
+== pt
+titulo: Bell x al-Husri: de quem é o que sai da terra?
+pergunta: Quem escava pode levar metade do que acha?
+seo: De quem são os tesouros do Iraque? Bell x al-Husri
+desc: Gertrude Bell criou o museu do Iraque e deixou estrangeiros levarem parte dos achados. Sati al-Husri quis tudo no país. Veja o que isso custou.
+area: Iraque
+a: Gertrude Bell (1868 a 1926), viajante, arqueóloga e funcionária britânica em Bagdá
+fa: Sem uma parte justa dos achados, ninguém paga escavação, e o país fica sem museu e sem história.
+b: Sati al-Husri (cerca de 1880 a 1968), educador, primeiro diretor iraquiano de Antiguidades
+fb: O que está no chão do Iraque pertence ao Iraque, e quem escava é convidado.
+lugar: Bagdá, Ur e Arpachiyah
+anos: 1922 a 1936
+dec: A independência: em 1936 uma lei iraquiana trocou a divisão ampla por metade só das peças repetidas
+tl: 1922: o Iraque cria um Departamento de Antiguidades; Bell é a diretora honorária
+tl: 1924: em junho, passa a lei escrita por Bell
+tl: 1926: em junho, o rei Faisal inaugura a sala do museu; Bell morre em 12 de julho
+tl: 1933: Bagdá segura os achados de Arpachiyah
+tl: 1934: Sati al-Husri torna-se diretor de Antiguidades
+tl: 1936: em abril, entra em vigor a nova lei
+# cena
+Bagdá, 1923. Num prédio do governo, uma sala apertada vira museu. Gertrude Bell, 54 anos, arruma as prateleiras com as próprias mãos. São achados de Ur, a cidade antiga do sul, escavada por Leonard Woolley para museus de Londres e da Filadélfia. Cada peça leva uma etiqueta em inglês e outra em árabe.
+
+É a metade do Iraque. A outra já foi, ou vai, para fora do país. No fim de cada temporada, Bell se senta com o escavador e os dois dividem: isto fica, isto parte.
+
+Ela acha que está construindo um país. Do outro lado da cidade, um homem que cuida das escolas acha que o país está sendo repartido.
+# a
+Bell conhecia aquelas ruínas como pouca gente. Tinha atravessado o deserto, fotografado palácios e aprendido árabe. A pedido do rei Faisal, dirigiu o novo Departamento de Antiguidades. Seu raciocínio era prático. O Iraque não tinha dinheiro nem técnicos para escavar. Os museus estrangeiros tinham, mas queriam peças em troca. A lei de 1924, que ela escreveu, garantia ao país o que ele não podia perder e deixava sair uma parte generosa. Na época, muitos países faziam assim.
+# b
+Al-Husri nasceu numa família de Alepo, serviu ao Império Otomano como educador e veio para o Iraque com Faisal. Dirigiu o ensino e queria que as crianças aprendessem a se ver como um povo. Para isso, o passado não podia ser contado só por estrangeiros, com as melhores peças longe. Em 1934 tornou-se o primeiro iraquiano no comando das Antiguidades. Defendeu inspetores do país nas escavações, peça única sempre em Bagdá, e pôs dinheiro também no passado árabe e islâmico.
+# dec
+Bell não viveu para ver a virada. Morreu em julho de 1926, um mês depois de o rei abrir a primeira sala do museu novo.
+
+O Iraque ficou independente em 1932. No ano seguinte, o arqueólogo Max Mallowan terminou uma temporada em Arpachiyah, no norte. A divisão foi feita como sempre, mas o ministro da Educação mandou parar: estrangeiros só levariam peças repetidas. As caixas ficaram retidas. Museus de Londres, Paris, Berlim e dos Estados Unidos protestaram. Mallowan foi escavar na Síria.
+
+A lei nova, preparada por al-Husri, saiu em abril de 1936. Os escavadores receberiam metade das peças repetidas, o que o museu não quisesse e cópias em gesso do resto. O próprio embaixador britânico achou que ela era mais favorável que as leis de vários outros países. Com mais regras, as escavações estrangeiras continuaram, e o Iraque passou a ter os seus próprios arqueólogos.
+# sob
+Nenhuma medida diz quem tinha razão, porque a pergunta é o que vale mais. A regra de Bell trouxe escavações, dinheiro e um museu do nada. Custou peças que só se veem hoje em Londres e na Filadélfia. A regra de al-Husri guardou o patrimônio e afastou equipes por um tempo.
+
+Quase todo o mundo foi depois para o lado dele: a regra comum hoje é que o achado fica no país. Em 2003, com a guerra, o Museu do Iraque foi saqueado, e milhares de peças sumiram. Muitas voltaram, várias graças à colaboração de outros países. O episódio é usado pelos dois lados. Uns dizem que espalhar protege. Outros respondem que ninguém perde o direito à própria casa porque ela foi roubada.
+# err
+**Que Bell queria esvaziar o Iraque.** Ela brigou por peças para Bagdá e fundou o museu que as guarda.
+
+**Que a lei de 1936 fechou o país.** Ela apertou a divisão, mas manteve as escavações estrangeiras.
+== en
+titulo: Bell vs. al-Husri: who owns what comes out of the ground?
+pergunta: Should the digger keep half of what is found?
+seo: Who owns Iraq’s treasures? Bell vs. al-Husri
+desc: Gertrude Bell founded Iraq’s museum and let foreign teams take a share of the finds. Sati al-Husri wanted it all to stay. See what each choice cost.
+area: Iraq
+a: Gertrude Bell (1868 to 1926), British traveller, archaeologist and official in Baghdad
+fa: Without a fair share of the finds nobody pays for digging, and the country is left with no museum and no history.
+b: Sati al-Husri (about 1880 to 1968), educator, first Iraqi director of Antiquities
+fb: What lies in the soil of Iraq belongs to Iraq, and those who dig are guests.
+lugar: Baghdad, Ur and Arpachiyah
+anos: 1922 to 1936
+dec: Independence: in 1936 an Iraqi law replaced the broad division with half of the duplicates only
+tl: 1922: Iraq creates a Department of Antiquities; Bell is honorary director
+tl: 1924: in June, the law drafted by Bell is passed
+tl: 1926: in June, King Faisal opens the museum’s first room; Bell dies on 12 July
+tl: 1933: Baghdad holds back the finds from Arpachiyah
+tl: 1934: Sati al-Husri becomes director of Antiquities
+tl: 1936: in April, the new law comes into force
+# cena
+Baghdad, 1923. In a government building, a cramped room is turning into a museum. Gertrude Bell, 54, arranges the shelves with her own hands. The objects come from Ur, the ancient city in the south, dug by Leonard Woolley for museums in London and Philadelphia. Each has one label in English and one in Arabic.
+
+This is Iraq’s half. The other half has left the country, or soon will. At the end of each season Bell sits down with the excavator and they divide: this stays, that goes.
+
+She believes she is building a country. Across town, a man in charge of schools believes the country is being shared out.
+# a
+Bell knew those ruins as few people did. She had crossed the desert, photographed palaces and learned Arabic. At King Faisal’s request she ran the new Department of Antiquities. Her reasoning was practical. Iraq had neither the money nor the specialists to dig. Foreign museums had both, but wanted objects in return. The 1924 law, which she drafted, secured for the country what it could not afford to lose and let a generous share go out. Many countries did the same at the time.
+# b
+Al-Husri came from an Aleppo family, served the Ottoman Empire as an educator and arrived in Iraq with Faisal. He ran the schools and wanted children to learn to see themselves as one people. For that, the past could not be told only by foreigners, with the best pieces far away. In 1934 he became the first Iraqi in charge of Antiquities. He called for local inspectors on digs, for unique pieces always to stay in Baghdad, and he spent money on the Arab and Islamic past as well.
+# dec
+Bell did not live to see the change. She died in July 1926, a month after the king opened the first room of the new museum.
+
+Iraq became independent in 1932. The next year the archaeologist Max Mallowan finished a season at Arpachiyah in the north. The division was made as usual, but the minister of Education called a halt: foreigners would take only duplicates. The crates were held. Museums in London, Paris, Berlin and the United States protested. Mallowan went to dig in Syria.
+
+The new law, prepared by al-Husri, came out in April 1936. Excavators would receive half of the duplicates, whatever the museum did not want, and plaster casts of the rest. The British ambassador himself thought it more favourable than the laws of several other countries. Under tighter rules, foreign excavations went on, and Iraq came to have archaeologists of its own.
+# sob
+No measurement can say who was right, because the question is what matters more. Bell’s rule brought digs, money and a museum out of nothing. It cost pieces that can now be seen only in London and Philadelphia. Al-Husri’s rule kept the heritage at home and drove teams away for a while.
+
+Most of the world later moved to his side: the usual rule today is that finds stay in the country. In 2003, with the war, the Iraq Museum was looted and thousands of objects vanished. Many have come back, a good number thanks to other countries. Both sides use the episode. Some say that spreading things out protects them. Others answer that nobody loses the right to their own house because it was burgled.
+# err
+**That Bell wanted to empty Iraq.** She fought to keep pieces for Baghdad and founded the museum that holds them.
+
+**That the 1936 law shut the country.** It tightened the division but kept foreign excavations going.
+== es
+titulo: Bell contra al-Husri: ¿de quién es lo que sale de la tierra?
+pergunta: ¿Puede quien excava llevarse la mitad de lo hallado?
+seo: ¿De quién son los tesoros de Irak? Bell y al-Husri
+desc: Gertrude Bell fundó el museo de Irak y dejó salir parte de los hallazgos. Sati al-Husri quiso que todo se quedara en el país. Mira qué costó cada elección.
+area: Irak
+a: Gertrude Bell (1868 a 1926), viajera, arqueóloga y funcionaria británica en Bagdad
+fa: Sin una parte justa de los hallazgos nadie paga excavaciones, y el país se queda sin museo y sin historia.
+b: Sati al-Husri (hacia 1880 a 1968), educador, primer director iraquí de Antigüedades
+fb: Lo que está en el suelo de Irak pertenece a Irak, y quien excava es un invitado.
+lugar: Bagdad, Ur y Arpachiyah
+anos: 1922 a 1936
+dec: La independencia: en 1936 una ley iraquí cambió el reparto amplio por la mitad solo de las piezas repetidas
+tl: 1922: Irak crea un Departamento de Antigüedades; Bell es directora honoraria
+tl: 1924: en junio se aprueba la ley escrita por Bell
+tl: 1926: en junio, el rey Faisal inaugura la sala del museo; Bell muere el 12 de julio
+tl: 1933: Bagdad retiene los hallazgos de Arpachiyah
+tl: 1934: Sati al-Husri pasa a ser director de Antigüedades
+tl: 1936: en abril entra en vigor la nueva ley
+# cena
+Bagdad, 1923. En un edificio del gobierno, una sala estrecha se convierte en museo. Gertrude Bell, de 54 años, ordena los estantes con sus propias manos. Son hallazgos de Ur, la ciudad antigua del sur, excavada por Leonard Woolley para museos de Londres y Filadelfia. Cada pieza lleva una etiqueta en inglés y otra en árabe.
+
+Es la mitad de Irak. La otra ya se fue, o se irá, del país. Al final de cada temporada, Bell se sienta con el excavador y los dos reparten: esto se queda, esto se va.
+
+Ella cree que está construyendo un país. Al otro lado de la ciudad, un hombre que se ocupa de las escuelas cree que el país se está repartiendo.
+# a
+Bell conocía aquellas ruinas como poca gente. Había cruzado el desierto, fotografiado palacios y aprendido árabe. A petición del rey Faisal, dirigió el nuevo Departamento de Antigüedades. Su razonamiento era práctico. Irak no tenía dinero ni técnicos para excavar. Los museos extranjeros sí, pero querían piezas a cambio. La ley de 1924, que ella redactó, aseguraba al país lo que no podía perder y dejaba salir una parte generosa. En aquella época, muchos países hacían lo mismo.
+# b
+Al-Husri venía de una familia de Alepo, sirvió al Imperio otomano como educador y llegó a Irak con Faisal. Dirigió la enseñanza y quería que los niños aprendieran a verse como un pueblo. Para eso, el pasado no podían contarlo solo extranjeros, con las mejores piezas lejos. En 1934 fue el primer iraquí al mando de Antigüedades. Defendió inspectores del país en las excavaciones, la pieza única siempre en Bagdad, y puso dinero también en el pasado árabe e islámico.
+# dec
+Bell no vivió para ver el cambio. Murió en julio de 1926, un mes después de que el rey abriera la primera sala del museo nuevo.
+
+Irak se independizó en 1932. Al año siguiente, el arqueólogo Max Mallowan terminó una temporada en Arpachiyah, en el norte. El reparto se hizo como siempre, pero el ministro de Educación mandó parar: los extranjeros solo se llevarían piezas repetidas. Las cajas quedaron retenidas. Museos de Londres, París, Berlín y Estados Unidos protestaron. Mallowan se fue a excavar a Siria.
+
+La ley nueva, preparada por al-Husri, salió en abril de 1936. Los excavadores recibirían la mitad de las piezas repetidas, lo que el museo no quisiera y copias en yeso del resto. Al propio embajador británico le pareció más favorable que las leyes de varios otros países. Con más reglas, las excavaciones extranjeras siguieron, e Irak pasó a tener sus propios arqueólogos.
+# sob
+Ninguna medida dice quién tenía razón, porque la pregunta es qué vale más. La regla de Bell trajo excavaciones, dinero y un museo de la nada. Costó piezas que hoy solo se ven en Londres y Filadelfia. La de al-Husri guardó el patrimonio y alejó equipos durante un tiempo.
+
+Casi todo el mundo pasó después a su lado: la regla común hoy es que el hallazgo se queda en el país. En 2003, con la guerra, el Museo de Irak fue saqueado y desaparecieron miles de piezas. Muchas volvieron, varias gracias a la colaboración de otros países. Los dos lados usan el episodio. Unos dicen que repartir protege. Otros responden que nadie pierde el derecho a su casa porque se la hayan robado.
+# err
+**Que Bell quería vaciar Irak.** Peleó por piezas para Bagdad y fundó el museo que las guarda.
+
+**Que la ley de 1936 cerró el país.** Apretó el reparto, pero mantuvo las excavaciones extranjeras.
+== fr
+titulo: Bell contre al-Husri : à qui est ce qui sort de terre ?
+pergunta: Celui qui fouille peut-il garder la moitié ?
+seo: À qui sont les trésors d’Irak ? Bell et al-Husri
+desc: Gertrude Bell fonde le musée d’Irak et laisse sortir une part des trouvailles. Sati al-Husri veut que tout reste au pays. Ce que chaque choix a coûté.
+area: Irak
+a: Gertrude Bell (1868 à 1926), voyageuse, archéologue et fonctionnaire britannique à Bagdad
+fa: Sans une juste part des trouvailles, personne ne paie de fouilles, et le pays reste sans musée et sans histoire.
+b: Sati al-Husri (vers 1880 à 1968), éducateur, premier directeur irakien des Antiquités
+fb: Ce qui est dans le sol de l’Irak appartient à l’Irak, et celui qui fouille est un invité.
+lugar: Bagdad, Ur et Arpachiyah
+anos: 1922 à 1936
+dec: L’indépendance : en 1936, une loi irakienne remplaça le partage large par la moitié des seuls doubles
+tl: 1922 : l’Irak crée un département des Antiquités ; Bell en est la directrice honoraire
+tl: 1924 : en juin, la loi rédigée par Bell est adoptée
+tl: 1926 : en juin, le roi Fayçal ouvre la salle du musée ; Bell meurt le 12 juillet
+tl: 1933 : Bagdad retient les trouvailles d’Arpachiyah
+tl: 1934 : Sati al-Husri devient directeur des Antiquités
+tl: 1936 : en avril, la nouvelle loi entre en vigueur
+# cena
+Bagdad, 1923. Dans un bâtiment du gouvernement, une pièce étroite devient un musée. Gertrude Bell, 54 ans, range les étagères de ses mains. Ce sont des objets d’Ur, la ville antique du sud, fouillée par Leonard Woolley pour des musées de Londres et de Philadelphie. Chaque pièce porte une étiquette en anglais et une autre en arabe.
+
+C’est la moitié de l’Irak. L’autre a quitté le pays, ou le quittera. À la fin de chaque saison, Bell s’assoit avec le fouilleur et ils partagent : ceci reste, cela part.
+
+Elle pense bâtir un pays. À l’autre bout de la ville, un homme chargé des écoles pense qu’on est en train de le découper.
+# a
+Bell connaissait ces ruines comme peu de gens. Elle avait traversé le désert, photographié des palais et appris l’arabe. À la demande du roi Fayçal, elle dirigea le nouveau département des Antiquités. Son raisonnement était pratique. L’Irak n’avait ni argent ni spécialistes pour fouiller. Les musées étrangers en avaient, mais voulaient des objets en échange. La loi de 1924, qu’elle rédigea, assurait au pays ce qu’il ne pouvait pas perdre et laissait sortir une part généreuse. À l’époque, beaucoup de pays faisaient de même.
+# b
+Al-Husri venait d’une famille d’Alep, avait servi l’Empire ottoman comme éducateur et arriva en Irak avec Fayçal. Il dirigea l’enseignement et voulait que les enfants apprennent à se voir comme un peuple. Le passé ne pouvait donc pas être raconté par les seuls étrangers, avec les plus belles pièces au loin. En 1934, il fut le premier Irakien à la tête des Antiquités. Il défendit des inspecteurs du pays sur les chantiers, la pièce unique toujours à Bagdad, et finança aussi l’étude du passé arabe et islamique.
+# dec
+Bell ne vit pas le tournant. Elle mourut en juillet 1926, un mois après que le roi eut ouvert la première salle du nouveau musée.
+
+L’Irak devint indépendant en 1932. L’année suivante, l’archéologue Max Mallowan acheva une saison à Arpachiyah, dans le nord. Le partage se fit comme d’habitude, mais le ministre de l’Éducation arrêta tout : les étrangers n’emporteraient que des doubles. Les caisses furent retenues. Des musées de Londres, Paris, Berlin et des États-Unis protestèrent. Mallowan partit fouiller en Syrie.
+
+La nouvelle loi, préparée par al-Husri, parut en avril 1936. Les fouilleurs recevraient la moitié des doubles, ce dont le musée ne voulait pas et des moulages du reste. L’ambassadeur britannique lui-même la jugea plus favorable que celles de plusieurs autres pays. Avec des règles plus strictes, les fouilles étrangères continuèrent, et l’Irak eut bientôt ses propres archéologues.
+# sob
+Aucune mesure ne dit qui avait raison, car la question est de savoir ce qui compte le plus. La règle de Bell a fait venir des fouilles, de l’argent, et un musée né de rien. Elle a coûté des pièces que l’on ne voit plus qu’à Londres et à Philadelphie. Celle d’al-Husri a gardé le patrimoine et éloigné des équipes pendant un temps.
+
+Presque tout le monde s’est ensuite rangé de son côté : la règle courante aujourd’hui veut que la trouvaille reste au pays. En 2003, avec la guerre, le musée d’Irak fut pillé et des milliers d’objets disparurent. Beaucoup sont revenus, souvent grâce à d’autres pays. Les deux camps invoquent l’épisode. Les uns disent que disperser protège. Les autres répondent qu’on ne perd pas le droit à sa maison parce qu’elle a été cambriolée.
+# err
+**Que Bell voulait vider l’Irak.** Elle s’est battue pour garder des pièces à Bagdad et a fondé le musée qui les abrite.
+
+**Que la loi de 1936 a fermé le pays.** Elle a resserré le partage, mais maintenu les fouilles étrangères.

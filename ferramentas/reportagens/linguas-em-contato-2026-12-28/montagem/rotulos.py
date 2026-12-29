@@ -1,8 +1,8 @@
 """Rótulos, SEO, fotos, mapa e cartões da reportagem "Línguas em contato" (28/12/2026). O texto está em ../TEXTO-*.md."""
 L=['pt','en','es','fr']
 SLUG='languages-in-contact'
-DATA='2026-12-28'   # data de publicação: mudar no dia e rodar montar.py de novo
-DIA={'pt':'28 dez. 2026','en':'28 Dec 2026','es':'28 dic. 2026','fr':'28 déc. 2026'}
+DATA='2026-12-29'   # data de publicação: mudar no dia e rodar montar.py de novo
+DIA={'pt':'29 dez. 2026','en':'29 Dec 2026','es':'29 dic. 2026','fr':'29 déc. 2026'}
 SEO={'pt':('Línguas em contato: intérpretes, pidgins e crioulos | WAS','Como povos se entendem: a viagem da palavra chá, Malinche e Tupaia, pidgins, crioulos, o nheengatu e línguas que voltam. Com mapa e infográficos.'),
  'en':('Languages in contact: interpreters, pidgins, creoles | WAS','How peoples come to understand each other: the journey of the word tea, Malinche and Tupaia, pidgins, creoles and languages that return. With a map.'),
  'es':('Lenguas en contacto: intérpretes, pidgins y criollos | WAS','Cómo se entienden los pueblos: el viaje de la palabra té, Malinche y Tupaia, pidgins, lenguas criollas y lenguas que vuelven. Con mapa e infografías.'),

@@ -1,0 +1,198 @@
+fim: valores
+class: povos|e3|eu
+img: 7th Earl of Elgin by Anton Graff around 1788.jpg | Anton Graff, cerca de 1788 | Domínio público | a conferir | l
+uso: lado A: retrato de Thomas Bruce, 7º conde de Elgin | side A: portrait of Thomas Bruce, 7th Earl of Elgin | lado A: retrato de Thomas Bruce, séptimo conde de Elgin | côté A : portrait de Thomas Bruce, 7e comte d’Elgin
+img: Byron 1813 by Phillips.jpg | Thomas Phillips, 1813 | Domínio público | a conferir | l
+uso: lado B: retrato de Lord Byron, pintado em 1813 | side B: portrait of Lord Byron, painted in 1813 | lado B: retrato de Lord Byron, pintado en 1813 | côté B : portrait de Lord Byron, peint en 1813
+img: Duveen Gallery - Parthenon marbles from the Acropolis of Athens - British Museum.jpg | Andres Rueda, 2012 | CC BY 2.0 | a conferir | l
+uso: abertura: a sala do Museu Britânico onde estão as esculturas do Partenon | opening: the British Museum gallery that holds the Parthenon sculptures | apertura: la sala del Museo Británico con las esculturas del Partenón | ouverture : la salle du British Museum où sont les sculptures du Parthénon
+src: https://en.wikipedia.org/wiki/Elgin_Marbles | A retirada, a compra de 1816, a lei de 1963 e as conversas recentes | The removal, the 1816 purchase, the 1963 Act and the recent talks | La retirada, la compra de 1816, la ley de 1963 y las conversaciones recientes | L’enlèvement, l’achat de 1816, la loi de 1963 et les discussions récentes | Wikipedia
+src: https://www.theacropolismuseum.gr/en/exhibition-programs/parthenon-and-byron | Byron, os poemas e a dúvida sobre a autorização de Elgin | Byron, the poems and the doubt over Elgin’s permit | Byron, los poemas y la duda sobre el permiso de Elgin | Byron, les poèmes et le doute sur l’autorisation d’Elgin | Museu da Acrópole
+src: https://fedcourt.gov.au/digital-law-library/judges-speeches/justice-perram/20241028 | A história da retirada, contada por um juiz | The story of the removal, told by a judge | La historia de la retirada, contada por un juez | L’histoire de l’enlèvement, racontée par un juge | Federal Court of Australia
+src: https://daily.jstor.org/wait-why-are-the-parthenon-marbles-in-london | As críticas de Byron e as devoluções de Palermo e Heidelberg | Byron’s criticism and the returns from Palermo and Heidelberg | Las críticas de Byron y las devoluciones de Palermo y Heidelberg | Les critiques de Byron et les retours de Palerme et de Heidelberg | JSTOR Daily
+src: https://www.aljazeera.com/news/2023/3/24/greece-welcomes-back-ancient-art-amid-pressure-on-british-museum | A devolução feita pelo Vaticano em 2023 | The Vatican’s return of fragments in 2023 | La devolución del Vaticano en 2023 | Le retour des fragments du Vatican en 2023 | Al Jazeera
+go: /destinations/acropolis-of-athens | O lugar de onde saíram: a [Acrópole de Atenas]. | Where they came from: the [Acropolis of Athens]. | El lugar de donde salieron: la [Acrópolis de Atenas]. | Le lieu d’où elles viennent : l’[Acropole d’Athènes].
+go: /explorers/gertrude-bell | Outra discussão sobre quem fica com o que se encontra: [Gertrude Bell] e o Museu do Iraque. | Another argument about who keeps what is found: [Gertrude Bell] and the Iraq Museum. | Otra discusión sobre quién se queda con lo hallado: [Gertrude Bell] y el Museo de Irak. | Une autre discussion sur le sort des trouvailles : [Gertrude Bell] et le musée d’Irak.
+mapv: 12,44,0.7 | De Atenas a Londres: o caminho das esculturas. | From Athens to London: the journey of the sculptures. | De Atenas a Londres: el camino de las esculturas. | D’Athènes à Londres : le trajet des sculptures.
+map: 37.9715,23.7267,poi | Partenon, Atenas | Parthenon, Athens | Partenón, Atenas | Parthénon, Athènes | 1801 a 1812 | 1801 to 1812 | 1801 a 1812 | 1801 à 1812 | Os homens de Elgin tiram esculturas do templo. O Museu da Acrópole, ao pé da colina, abriu em 2009. | Elgin’s men take sculptures from the temple. The Acropolis Museum, at the foot of the hill, opened in 2009. | Los hombres de Elgin retiran esculturas del templo. El Museo de la Acrópolis, al pie de la colina, abrió en 2009. | Les hommes d’Elgin retirent des sculptures du temple. Le musée de l’Acropole, au pied de la colline, a ouvert en 2009.
+map: 51.5194,-0.1270,poi | Museu Britânico, Londres | British Museum, London | Museo Británico, Londres | British Museum, Londres | desde agosto de 1816 | since August 1816 | desde agosto de 1816 | depuis août 1816 | O Parlamento comprou a coleção por 35 mil libras. Ela continua aqui. | Parliament bought the collection for 35,000 pounds. It is still here. | El Parlamento compró la colección por 35.000 libras. Sigue aquí. | Le Parlement acheta la collection 35 000 livres. Elle est toujours ici.
+== pt
+titulo: Elgin x Byron: salvar ou saquear o Partenon?
+pergunta: Quem deve guardar as esculturas do Partenon?
+seo: Mármores do Partenon: salvos ou saqueados?
+desc: Lord Elgin levou esculturas do Partenon para Londres e disse que as salvava. Lord Byron chamou aquilo de saque. Veja os dois lados e o que segue em aberto.
+area: Atenas
+a: Lord Elgin (1766 a 1841), diplomata escocês, embaixador em Constantinopla
+fa: As esculturas estavam se perdendo em Atenas; levá-las foi o jeito de salvá-las.
+b: Lord Byron (1788 a 1824), poeta britânico, viajante na Grécia
+fb: Arrancar do templo o que ainda resta dele não é cuidado, é pilhagem.
+lugar: Atenas e Londres
+anos: 1801 a hoje
+dec: Nada mediu a resposta: em 1816 o Parlamento britânico deu razão a Elgin; hoje a Grécia pede a volta e a lei britânica impede
+tl: 1687: uma bomba veneziana explode a pólvora guardada no Partenon
+tl: 1801: os homens de Elgin começam a tirar esculturas da Acrópole
+tl: 1812: termina a retirada; Byron publica "Childe Harold"
+tl: 1816: o Parlamento compra a coleção por 35 mil libras
+tl: 2009: abre em Atenas o Museu da Acrópole
+tl: 2023: o Vaticano devolve três fragmentos a Atenas
+# cena
+Atenas, começo do século 19. A cidade é otomana, e a Acrópole é uma fortaleza com casas, guarnição e um templo quebrado no meio. Em 1687, uma bomba veneziana acertou a pólvora que os otomanos guardavam no Partenon. O centro voou pelos ares e cerca de 300 pessoas morreram.
+
+Agora há andaimes e cordas. Giovanni Battista Lusieri, pintor napolitano, dirige o trabalho para um patrão que está longe, em Constantinopla: Lord Elgin, embaixador britânico. Partes do friso e dos frontões descem para o chão e seguem para o porto.
+
+Um dos navios, o Mentor, afunda perto da ilha de Citera. Elgin paga dois anos de resgate para tirar as caixas do mar.
+# a
+Elgin dizia que as autoridades otomanas não cuidavam das esculturas e que elas podiam cair nas mãos do exército de Napoleão. Afirmava ter uma ordem do governo otomano, de julho de 1801, que permitia o trabalho. Gastou mais de 74 mil libras do próprio bolso. E havia um argumento de quem visita museu: em Londres, muita gente veria de perto o que em Atenas ficava no alto de uma ruína.
+# b
+Byron chegou a Atenas ainda jovem e viu o templo já sem boa parte das figuras. Atacou Elgin em dois poemas, "A Maldição de Minerva" e "A Peregrinação de Childe Harold", que vendeu muito e espalhou a acusação. Para ele, não importava se a ordem existia. Um povo sob domínio estrangeiro não tinha como dizer não, e um monumento perde o sentido quando é cortado em pedaços e levado embora.
+# dec
+Primeiro, a política. Em 1816, uma comissão do Parlamento concluiu que Elgin tinha adquirido as peças legalmente. Os deputados aprovaram a compra por 82 votos a 30. Elgin recebeu 35 mil libras, menos da metade do que gastara.
+
+Só que a prova central nunca apareceu inteira. O original da ordem de 1801 não foi encontrado. O que existe é uma tradução em italiano, hoje no próprio Museu Britânico, e os estudiosos discutem se ela permitia arrancar esculturas ou apenas recolher pedaços caídos. Em 2024, o Museu da Acrópole expôs um passaporte otomano dado a Byron em 1810 para mostrar como era uma ordem dessas de verdade.
+
+Nenhuma dessas respostas encerra o assunto. Mesmo que a papelada fosse perfeita, sobraria a pergunta de Byron: quem tinha o direito de autorizar? É uma questão de valores, e o tempo mudou o peso de cada lado.
+# sob
+Elgin tinha razão num ponto: o monumento corria risco, e o que ficou em Atenas sofreu depois com a poluição e com restauros malfeitos. Mas Londres também errou. Em 1937 e 1938, as peças foram raspadas para parecerem mais brancas, e o museu admitiu que houve erros.
+
+O argumento de que Atenas não tinha onde guardar as esculturas acabou em 2009, com o Museu da Acrópole. As partes que estão em Londres aparecem ali como cópias brancas de gesso, para a falta ser vista. Fragmentos voltaram de Heidelberg, de Palermo em 2022 e do Vaticano em 2023.
+
+A coleção maior continua em Londres. Uma lei britânica de 1963 proíbe o museu de se desfazer do acervo, com raras exceções. Os dois países conversam desde o fim de 2022. Falta decidir a palavra: devolução, empréstimo ou troca.
+# err
+**Que Elgin levou tudo.** Perto de metade do que sobreviveu está em Londres; quase todo o resto está em Atenas, com pedaços em outros museus.
+
+**Que só os gregos de hoje reclamam.** A crítica mais dura nasceu na própria Grã-Bretanha, na época, e 30 deputados votaram contra a compra.
+== en
+titulo: Elgin vs. Byron: saving the Parthenon or looting it?
+pergunta: Who should keep the Parthenon sculptures?
+seo: Parthenon marbles: saved or looted? Elgin vs. Byron
+desc: Lord Elgin shipped Parthenon sculptures to London and said he was saving them. Lord Byron called it plunder. Read both sides and what is still unresolved.
+area: Athens
+a: Lord Elgin (1766 to 1841), Scottish diplomat, ambassador in Constantinople
+fa: The sculptures were being lost in Athens; taking them away was the way to save them.
+b: Lord Byron (1788 to 1824), British poet who travelled in Greece
+fb: Tearing from the temple what little is left of it is not care, it is plunder.
+lugar: Athens and London
+anos: 1801 to today
+dec: No measurement could answer it: in 1816 the British Parliament backed Elgin; today Greece asks for the return and British law stands in the way
+tl: 1687: a Venetian shell sets off the gunpowder stored in the Parthenon
+tl: 1801: Elgin’s men begin taking sculptures from the Acropolis
+tl: 1812: the removal ends; Byron publishes “Childe Harold”
+tl: 1816: Parliament buys the collection for 35,000 pounds
+tl: 2009: the Acropolis Museum opens in Athens
+tl: 2023: the Vatican returns three fragments to Athens
+# cena
+Athens, early in the 19th century. The city is Ottoman, and the Acropolis is a fortress with houses, a garrison and a broken temple in the middle. In 1687 a Venetian shell hit the gunpowder the Ottomans kept in the Parthenon. The centre was blown out and about 300 people died.
+
+Now there is scaffolding, and ropes. Giovanni Battista Lusieri, a painter from Naples, is running the job for an employer far away in Constantinople: Lord Elgin, the British ambassador. Parts of the frieze and the pediments come down to the ground and go off to the harbour.
+
+One of the ships, the Mentor, sinks near the island of Kythera. Elgin pays for two years of salvage to get the crates out of the sea.
+# a
+Elgin said the Ottoman authorities were not looking after the sculptures, and that they might fall to Napoleon’s army. He claimed to have an order from the Ottoman government, dated July 1801, allowing the work. He spent more than 74,000 pounds of his own money. There was also an argument any museum visitor will recognise: in London, many people could see up close what in Athens sat high up on a ruin.
+# b
+Byron reached Athens as a young man and saw the temple already stripped of many of its figures. He went after Elgin in two poems, “The Curse of Minerva” and “Childe Harold’s Pilgrimage”, which sold widely and spread the charge. For him it hardly mattered whether the order existed. A people under foreign rule had no way to say no, and a monument loses its meaning when it is cut up and carried off.
+# dec
+Politics came first. In 1816 a parliamentary committee concluded that Elgin had acquired the pieces legally. Members approved the purchase by 82 votes to 30. Elgin got 35,000 pounds, less than half of what he had spent.
+
+But the key piece of evidence has never turned up whole. The original of the 1801 order has not been found. What survives is an Italian translation, now in the British Museum itself, and scholars argue over whether it allowed sculptures to be prised off or only fallen pieces to be picked up. In 2024 the Acropolis Museum displayed an Ottoman passport issued to Byron in 1810 to show what a real order of that kind looked like.
+
+None of these answers closes the matter. Even with perfect paperwork, Byron’s question would remain: who had the right to say yes? It is a question of values, and time has shifted the weight on each side.
+# sob
+Elgin was right about one thing: the monument was in danger, and what stayed in Athens later suffered from pollution and clumsy restoration. But London made mistakes too. In 1937 and 1938 the pieces were scraped to make them look whiter, and the museum has admitted that errors were made.
+
+The argument that Athens had nowhere to keep the sculptures ended in 2009 with the Acropolis Museum. The parts held in London appear there as white plaster casts, so that the gap can be seen. Fragments have come back from Heidelberg, from Palermo in 2022 and from the Vatican in 2023.
+
+The largest group is still in London. A British law of 1963 bars the museum from giving up its holdings, with rare exceptions. The two countries have been talking since late 2022. What remains is to agree on a word: return, loan or exchange.
+# err
+**That Elgin took everything.** Around half of what survives is in London; almost all the rest is in Athens, with pieces in other museums.
+
+**That only today’s Greeks object.** The harshest criticism came from Britain itself, at the time, and 30 members of Parliament voted against the purchase.
+== es
+titulo: Elgin contra Byron: ¿salvar o saquear el Partenón?
+pergunta: ¿Quién debe guardar las esculturas del Partenón?
+seo: Mármoles del Partenón: ¿salvados o saqueados?
+desc: Lord Elgin llevó esculturas del Partenón a Londres y dijo que las salvaba. Lord Byron lo llamó saqueo. Mira los dos lados y lo que sigue sin resolverse.
+area: Atenas
+a: Lord Elgin (1766 a 1841), diplomático escocés, embajador en Constantinopla
+fa: Las esculturas se estaban perdiendo en Atenas; llevárselas fue la manera de salvarlas.
+b: Lord Byron (1788 a 1824), poeta británico, viajero en Grecia
+fb: Arrancarle al templo lo poco que le queda no es cuidado, es pillaje.
+lugar: Atenas y Londres
+anos: 1801 a hoy
+dec: Ninguna medida dio la respuesta: en 1816 el Parlamento británico apoyó a Elgin; hoy Grecia pide el regreso y la ley británica lo impide
+tl: 1687: una bomba veneciana hace estallar la pólvora guardada en el Partenón
+tl: 1801: los hombres de Elgin empiezan a retirar esculturas de la Acrópolis
+tl: 1812: termina la retirada; Byron publica “Childe Harold”
+tl: 1816: el Parlamento compra la colección por 35.000 libras
+tl: 2009: abre en Atenas el Museo de la Acrópolis
+tl: 2023: el Vaticano devuelve tres fragmentos a Atenas
+# cena
+Atenas, principios del siglo XIX. La ciudad es otomana y la Acrópolis es una fortaleza con casas, guarnición y un templo roto en medio. En 1687, una bomba veneciana alcanzó la pólvora que los otomanos guardaban en el Partenón. El centro saltó por los aires y murieron unas 300 personas.
+
+Ahora hay andamios y cuerdas. Giovanni Battista Lusieri, pintor napolitano, dirige el trabajo para un patrón que está lejos, en Constantinopla: Lord Elgin, embajador británico. Partes del friso y de los frontones bajan al suelo y siguen hacia el puerto.
+
+Uno de los barcos, el Mentor, se hunde cerca de la isla de Citera. Elgin paga dos años de rescate para sacar las cajas del mar.
+# a
+Elgin decía que las autoridades otomanas no cuidaban las esculturas y que podían caer en manos del ejército de Napoleón. Afirmaba tener una orden del gobierno otomano, de julio de 1801, que permitía el trabajo. Gastó más de 74.000 libras de su bolsillo. Y había un argumento que entiende cualquier visitante de museo: en Londres, mucha gente vería de cerca lo que en Atenas quedaba en lo alto de una ruina.
+# b
+Byron llegó a Atenas siendo joven y vio el templo ya sin buena parte de sus figuras. Atacó a Elgin en dos poemas, “La maldición de Minerva” y “Las peregrinaciones de Childe Harold”, que se vendió mucho y difundió la acusación. Para él, poco importaba que la orden existiera. Un pueblo bajo dominio extranjero no podía decir que no, y un monumento pierde el sentido cuando se corta en pedazos y se lo llevan.
+# dec
+Primero llegó la política. En 1816, una comisión del Parlamento concluyó que Elgin había adquirido las piezas legalmente. Los diputados aprobaron la compra por 82 votos contra 30. Elgin recibió 35.000 libras, menos de la mitad de lo que había gastado.
+
+Pero la prueba central nunca apareció entera. El original de la orden de 1801 no se ha encontrado. Lo que existe es una traducción al italiano, hoy en el propio Museo Británico, y los estudiosos discuten si permitía arrancar esculturas o solo recoger trozos caídos. En 2024, el Museo de la Acrópolis expuso un pasaporte otomano concedido a Byron en 1810 para mostrar cómo era de verdad una orden así.
+
+Ninguna de esas respuestas cierra el asunto. Aunque los papeles fueran perfectos, quedaría la pregunta de Byron: ¿quién tenía derecho a autorizar? Es una cuestión de valores, y el tiempo ha cambiado el peso de cada lado.
+# sob
+Elgin tenía razón en un punto: el monumento corría peligro, y lo que quedó en Atenas sufrió después por la contaminación y por malas restauraciones. Pero Londres también se equivocó. En 1937 y 1938 rasparon las piezas para que parecieran más blancas, y el museo admitió que hubo errores.
+
+El argumento de que Atenas no tenía dónde guardar las esculturas terminó en 2009, con el Museo de la Acrópolis. Las partes que están en Londres aparecen allí como copias blancas de yeso, para que se vea la falta. Han vuelto fragmentos de Heidelberg, de Palermo en 2022 y del Vaticano en 2023.
+
+La colección mayor sigue en Londres. Una ley británica de 1963 prohíbe al museo desprenderse de sus fondos, con raras excepciones. Los dos países conversan desde finales de 2022. Falta acordar la palabra: devolución, préstamo o intercambio.
+# err
+**Que Elgin se lo llevó todo.** Cerca de la mitad de lo que sobrevive está en Londres; casi todo el resto está en Atenas, con piezas en otros museos.
+
+**Que solo protestan los griegos de hoy.** La crítica más dura nació en la propia Gran Bretaña, en aquella época, y 30 diputados votaron contra la compra.
+== fr
+titulo: Elgin contre Byron : sauver ou piller le Parthénon ?
+pergunta: Qui doit garder les sculptures du Parthénon ?
+seo: Marbres du Parthénon : sauvés ou pillés ?
+desc: Lord Elgin emporte des sculptures du Parthénon à Londres et dit les sauver. Lord Byron parle de pillage. Les deux camps, et ce qui n’est toujours pas réglé.
+area: Athènes
+a: Lord Elgin (1766 à 1841), diplomate écossais, ambassadeur à Constantinople
+fa: Les sculptures se perdaient à Athènes ; les emporter était le moyen de les sauver.
+b: Lord Byron (1788 à 1824), poète britannique, voyageur en Grèce
+fb: Arracher au temple le peu qui en reste, ce n’est pas du soin, c’est du pillage.
+lugar: Athènes et Londres
+anos: 1801 à aujourd’hui
+dec: Aucune mesure ne pouvait répondre : en 1816, le Parlement britannique donne raison à Elgin ; aujourd’hui la Grèce demande le retour et la loi britannique s’y oppose
+tl: 1687 : un obus vénitien fait sauter la poudre entreposée dans le Parthénon
+tl: 1801 : les hommes d’Elgin commencent à retirer des sculptures de l’Acropole
+tl: 1812 : fin de l’enlèvement ; Byron publie « Childe Harold »
+tl: 1816 : le Parlement achète la collection 35 000 livres
+tl: 2009 : ouverture à Athènes du musée de l’Acropole
+tl: 2023 : le Vatican rend trois fragments à Athènes
+# cena
+Athènes, début du XIXe siècle. La ville est ottomane et l’Acropole est une forteresse, avec des maisons, une garnison et un temple brisé au milieu. En 1687, un obus vénitien a touché la poudre que les Ottomans gardaient dans le Parthénon. Le centre a volé en éclats et environ 300 personnes sont mortes.
+
+À présent, il y a des échafaudages et des cordes. Giovanni Battista Lusieri, peintre napolitain, dirige le chantier pour un patron resté loin, à Constantinople : Lord Elgin, l’ambassadeur britannique. Des morceaux de la frise et des frontons descendent au sol, puis partent vers le port.
+
+L’un des navires, le Mentor, coule près de l’île de Cythère. Elgin paie deux ans de travaux pour tirer les caisses de la mer.
+# a
+Elgin disait que les autorités ottomanes ne prenaient pas soin des sculptures et qu’elles risquaient de tomber aux mains de l’armée de Napoléon. Il affirmait détenir un ordre du gouvernement ottoman, de juillet 1801, qui autorisait les travaux. Il y dépensa plus de 74 000 livres de sa poche. Et il y avait un argument que tout visiteur de musée comprend : à Londres, beaucoup de gens verraient de près ce qui, à Athènes, se trouvait tout en haut d’une ruine.
+# b
+Byron arriva jeune à Athènes et vit le temple déjà privé d’une bonne part de ses figures. Il attaqua Elgin dans deux poèmes, « La Malédiction de Minerve » et « Le Pèlerinage de Childe Harold », qui se vendit beaucoup et répandit l’accusation. Pour lui, peu importait que l’ordre existe. Un peuple sous domination étrangère ne pouvait pas dire non, et un monument perd son sens quand on le découpe pour l’emporter.
+# dec
+La politique parla d’abord. En 1816, une commission du Parlement conclut qu’Elgin avait acquis les pièces légalement. Les députés votèrent l’achat par 82 voix contre 30. Elgin reçut 35 000 livres, moins de la moitié de ce qu’il avait dépensé.
+
+Mais la pièce principale n’est jamais apparue en entier. On n’a pas retrouvé l’original de l’ordre de 1801. Il reste une traduction italienne, conservée au British Museum lui-même, et les spécialistes discutent : permettait-elle d’arracher des sculptures, ou seulement de ramasser des morceaux tombés ? En 2024, le musée de l’Acropole a exposé un passeport ottoman délivré à Byron en 1810, pour montrer à quoi ressemblait un véritable ordre de ce genre.
+
+Aucune de ces réponses ne clôt le débat. Même avec des papiers parfaits, il resterait la question de Byron : qui avait le droit d’autoriser ? C’est une question de valeurs, et le temps a changé le poids de chaque camp.
+# sob
+Elgin avait raison sur un point : le monument était en danger, et ce qui est resté à Athènes a souffert ensuite de la pollution et de restaurations maladroites. Mais Londres s’est trompée aussi. En 1937 et 1938, on a gratté les pièces pour les rendre plus blanches, et le musée a reconnu des erreurs.
+
+L’argument selon lequel Athènes n’avait pas où garder les sculptures a pris fin en 2009, avec le musée de l’Acropole. Les parties conservées à Londres y figurent en moulages de plâtre blanc, pour que le manque se voie. Des fragments sont revenus de Heidelberg, de Palerme en 2022 et du Vatican en 2023.
+
+Le plus grand ensemble est toujours à Londres. Une loi britannique de 1963 interdit au musée de céder ses collections, sauf rares exceptions. Les deux pays se parlent depuis la fin de 2022. Il reste à s’entendre sur un mot : retour, prêt ou échange.
+# err
+**Qu’Elgin a tout pris.** Près de la moitié de ce qui subsiste est à Londres ; presque tout le reste est à Athènes, avec des morceaux dans d’autres musées.
+
+**Que seuls les Grecs d’aujourd’hui protestent.** La critique la plus dure est née en Grande-Bretagne même, à l’époque, et 30 députés ont voté contre l’achat.

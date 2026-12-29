@@ -1,0 +1,199 @@
+fim: prova
+class: mar saude|e5|at
+img: Нептун.jpg | autor na página do Commons | licença a conferir | a conferir | n
+uso: abertura: o caiaque dobrável de Hannes Lindemann, no Deutsches Museum, em Munique | opening: Hannes Lindemann’s folding kayak in the Deutsches Museum, Munich | apertura: el kayak plegable de Hannes Lindemann, en el Deutsches Museum de Múnich | ouverture : le kayak pliant de Hannes Lindemann, au Deutsches Museum de Munich
+falta: Não achei foto livre de Bombard nem do bote L'Hérétique.
+src: https://www.amusingplanet.com/2025/12/alain-bombard-biologist-who-shipwrecked.html | A viagem de Bombard e o teste de Lindemann | Bombard’s voyage and Lindemann’s test | El viaje de Bombard y la prueba de Lindemann | Le voyage de Bombard et le test de Lindemann | Amusing Planet
+src: https://en.wikipedia.org/wiki/Alain_Bombard | Datas, bote e as marinhas que apoiaram Bombard | Dates, the boat and the navies that backed Bombard | Fechas, bote y las marinas que apoyaron a Bombard | Dates, canot et marines qui ont soutenu Bombard | Wikipedia
+src: https://en.wikipedia.org/wiki/Hannes_Lindemann | As duas travessias de Lindemann e a sua conclusão | Lindemann’s two crossings and his conclusion | Las dos travesías de Lindemann y su conclusión | Les deux traversées de Lindemann et sa conclusion | Wikipedia
+src: https://www.bbvaopenmind.com/en/how-to-survive-in-the-event-of-shipwreck/ | Por que o rim não dá conta da água do mar | Why kidneys cannot cope with seawater | Por qué el riñón no puede con el agua de mar | Pourquoi le rein ne vient pas à bout de l’eau de mer | OpenMind BBVA
+src: https://www.woot.com/blog/post/the-debunker-can-a-little-bit-of-seawater-stave-off-thirst | O conselho antigo dos manuais e por que caiu | The old advice in survival manuals and why it was dropped | El viejo consejo de los manuales y por qué se abandonó | L’ancien conseil des manuels et pourquoi il fut abandonné | The Debunker, Ken Jennings
+go: /mishaps/bombard-castaway-menu | O cardápio de Bombard no mar: [plâncton e peixe cru]. | Bombard’s menu at sea: [plankton and raw fish]. | El menú de Bombard en el mar: [plancton y pescado crudo]. | Le menu de Bombard en mer : [plancton et poisson cru].
+go: /historic-expeditions/kon-tiki | A outra experiência no mar daqueles anos: a [Kon-Tiki]. | The other experiment at sea in those years: the [Kon-Tiki]. | El otro experimento en el mar de aquellos años: la [Kon-Tiki]. | L’autre expérience en mer de ces années-là : le [Kon-Tiki].
+mapv: -38,20,0.45 | A travessia de Bombard, das Canárias a Barbados. | Bombard’s crossing, from the Canaries to Barbados. | La travesía de Bombard, de Canarias a Barbados. | La traversée de Bombard, des Canaries à la Barbade.
+map: 28.1235,-15.4363,cid | Las Palmas, Canárias | Las Palmas, Canary Islands | Las Palmas, Canarias | Las Palmas, Canaries | 19 de outubro de 1952 | 19 October 1952 | 19 de octubre de 1952 | 19 octobre 1952 | Bombard parte sozinho num bote inflável de 4,5 metros. | Bombard sets off alone in a 15-foot inflatable boat. | Bombard parte solo en un bote inflable de 4,5 metros. | Bombard part seul dans un canot pneumatique de 4,50 mètres.
+map: 13.1939,-59.5432,cid | Barbados | Barbados | Barbados | Barbade | 23 de dezembro de 1952 | 23 December 1952 | 23 de diciembre de 1952 | 23 décembre 1952 | Chega vivo, com 25 quilos a menos. O ponto marca a ilha. | He arrives alive, 25 kilos lighter. The point marks the island. | Llega vivo, con 25 kilos menos. El punto marca la isla. | Il arrive vivant, avec 25 kilos de moins. Le point marque l’île.
+== pt
+titulo: Bombard x Lindemann: náufrago pode beber água do mar?
+pergunta: Beber água do mar salva ou mata?
+seo: Náufrago pode beber água do mar? O duelo no Atlântico
+desc: Alain Bombard cruzou o Atlântico num bote e disse que bebeu água do mar. Hannes Lindemann repetiu a viagem e discordou. Veja o que a medicina diz hoje.
+area: Atlântico
+a: Alain Bombard (1924 a 2005), médico e biólogo francês
+fa: O que mata o náufrago é o desespero; com peixe, plâncton e um pouco de água do mar, dá para esperar o socorro.
+b: Hannes Lindemann (1922 a 2015), médico e navegador alemão
+fb: Sem água doce ninguém vive no mar, e ensinar o contrário vai matar gente.
+lugar: Atlântico
+anos: 1952 a 1957
+dec: A repetição da viagem e o estudo do rim: água do mar tira do corpo mais água do que dá
+tl: 1951: Bombard vê chegar ao hospital os mortos de um naufrágio em Boulogne
+tl: 1952: em 19 de outubro, ele parte das Canárias; em 23 de dezembro, chega a Barbados
+tl: 1955: Lindemann cruza o Atlântico numa canoa escavada em tronco
+tl: 1956: ele volta a cruzar, num caiaque dobrável, em 72 dias
+tl: 1957: a revista Life publica a viagem de Lindemann
+# cena
+Boulogne-sur-Mer, norte da França, 1951. Um pesqueiro bateu perto do porto, de madrugada. No hospital, um médico de 26 anos vê entrar 43 corpos. Tenta reanimar um por um. Não consegue salvar nenhum.
+
+Alain Bombard não esquece. Lê relatos de naufrágio e repara que muita gente morre em poucos dias, antes de a fome ou a sede terem tempo de matar. Parece que morrem de medo.
+
+No ano seguinte, ele está num bote de borracha de 4,5 metros, no meio do Atlântico, sozinho. Deu ao bote o nome de L'Hérétique, o herege. Leva um sextante, uma rede fina, anzóis. E mergulha a caneca no mar.
+# a
+Bombard achava que o mar tinha tudo. O peixe cru, espremido, dá um líquido menos salgado. O plâncton, colhido com a rede, tem vitamina C. E a água do mar, em goles pequenos, desde o primeiro dia, manteria o corpo funcionando até a chuva chegar. Não dizia que se podia beber à vontade: falava em pouco mais de meio litro por dia, por tempo curto. Queria sobretudo dar esperança a quem caísse na água. Um náufrago que acredita, dizia, continua a tentar.
+# b
+Lindemann também era médico e também gostava de provar no próprio corpo. Trabalhava na Libéria e cruzou o Atlântico duas vezes, sozinho, primeiro numa canoa de tronco e depois num caiaque de lona. Quando experimentou beber água do mar, as pernas e os pés incharam de modo perigoso. Precisou de água doce, da chuva, quase todos os dias. Concluiu que ninguém passaria dois meses como Bombard contava, e afirmou que o francês tinha recebido água e comida no caminho.
+# dec
+Um ponto não se discute: no 53º dia, Bombard subiu a bordo de um cargueiro britânico, o Arakaka, e fez uma refeição. Ele mesmo contou. Além disso, choveu durante boa parte da viagem. A travessia dele, portanto, não prova que se vive de água do mar.
+
+O resto foi decidido pelo rim. A urina humana chega a uns 2% de sal, no máximo. A água do mar tem 3,5%. Para jogar fora o sal de um copo de mar, o corpo gasta mais de um copo da sua própria água. Quem bebe fica com mais sede, depois confuso, depois morre.
+
+Nisso Lindemann tinha razão, e o conselho que aparecia em alguns manuais de marinha foi abandonado. A regra de hoje é curta: não beba água do mar.
+
+Vale dizer que as marinhas da França e de Taiwan testaram as ideias de Bombard e as apoiaram na época. A dúvida não era tola.
+# sob
+Bombard perdeu a briga da água e ganhou outra, talvez maior. Ele mostrou que um bote inflável aguenta o oceano e que a cabeça do náufrago conta tanto quanto o corpo. Depois dele, botes salva-vidas infláveis, com kit de pesca e coletor de chuva, viraram coisa comum a bordo.
+
+E Lindemann, que o contestou, chegou a uma ideia parecida. Preparava-se para as viagens repetindo frases para si mesmo, como "vou conseguir", até sonhar com elas. Também achava que se morre primeiro na cabeça.
+
+Os dois médicos discordaram sobre um copo d'água. Sobre o medo, disseram quase a mesma coisa.
+# err
+**Que Bombard provou que água do mar mata a sede.** Ele bebeu também chuva e suco de peixe, e recebeu uma refeição no caminho.
+
+**Que ele mandava beber à vontade.** Sempre falou em pequenas quantidades e por pouco tempo. Ainda assim, hoje não se recomenda nem isso.
+== en
+titulo: Bombard vs. Lindemann: can a castaway drink seawater?
+pergunta: Does drinking seawater save you or kill you?
+seo: Can a castaway drink seawater? A duel at sea
+desc: Alain Bombard crossed the Atlantic in a dinghy and said he drank seawater. Hannes Lindemann repeated the voyage and disagreed. What does medicine say today?
+area: Atlantic
+a: Alain Bombard (1924 to 2005), French physician and biologist
+fa: What kills castaways is despair; with fish, plankton and a little seawater you can hold out for rescue.
+b: Hannes Lindemann (1922 to 2015), German physician and sailor
+fb: Nobody lives at sea without fresh water, and teaching the opposite will kill people.
+lugar: Atlantic
+anos: 1952 to 1957
+dec: The repeated voyage and the study of the kidney: seawater takes more water out of the body than it gives
+tl: 1951: Bombard sees the dead of a shipwreck brought into hospital at Boulogne
+tl: 1952: on 19 October he leaves the Canaries; on 23 December he reaches Barbados
+tl: 1955: Lindemann crosses the Atlantic in a dugout canoe
+tl: 1956: he crosses again, in a folding kayak, in 72 days
+tl: 1957: Life magazine publishes Lindemann’s voyage
+# cena
+Boulogne-sur-Mer, northern France, 1951. A trawler has struck near the harbour in the small hours. At the hospital, a doctor of 26 watches 43 bodies come in. He tries to revive them one after another. He cannot save any.
+
+Alain Bombard does not forget. He reads accounts of shipwrecks and notices that many people die within a few days, before hunger or thirst has had time to kill them. They seem to die of fear.
+
+The next year he is in a 15-foot rubber boat in the middle of the Atlantic, alone. He has called the boat L’Hérétique, the heretic. He has a sextant, a fine net, some hooks. And he dips his mug into the sea.
+# a
+Bombard thought the sea had everything. Raw fish, when pressed, gives a liquid that is less salty. Plankton, caught in the net, has vitamin C. And seawater, in small sips from the very first day, would keep the body going until rain came. He did not say you could drink all you liked: he spoke of little more than a pint a day, for a short time. Above all he wanted to give hope to anyone who ended up in the water. A castaway who believes, he said, goes on trying.
+# b
+Lindemann was a doctor too, and he too liked to test things on his own body. He worked in Liberia and crossed the Atlantic twice, alone, first in a dugout and then in a canvas kayak. When he tried drinking seawater, his legs and feet swelled dangerously. He needed fresh water, from rain, nearly every day. He concluded that nobody could last two months in the way Bombard described, and claimed that the Frenchman had been given water and food along the way.
+# dec
+One point is not in dispute: on day 53 Bombard went aboard a British cargo ship, the Arakaka, and had a meal. He said so himself. It also rained during a good part of the voyage. His crossing, then, does not prove that people can live on seawater.
+
+The rest was settled by the kidney. Human urine reaches about 2 per cent salt at most. Seawater has 3.5 per cent. To get rid of the salt in a glass of sea, the body spends more than a glass of its own water. Those who drink it get thirstier, then confused, and then they die.
+
+On this Lindemann was right, and the advice that once appeared in some naval manuals was dropped. Today’s rule is short: do not drink seawater.
+
+It is fair to add that the French and Taiwanese navies tested Bombard’s ideas and supported them at the time. The question was not a foolish one.
+# sob
+Bombard lost the argument about water and won another, perhaps a bigger one. He showed that an inflatable boat can stand the ocean, and that a castaway’s mind counts as much as the body. After him, inflatable life rafts with a fishing kit and a rain catcher became ordinary equipment on ships.
+
+And Lindemann, who disputed him, came to a similar idea. He prepared for his voyages by repeating phrases to himself, such as “I shall make it”, until he dreamed of them. He too believed that people die first in the head.
+
+The two doctors disagreed about a glass of water. About fear they said almost the same thing.
+# err
+**That Bombard proved seawater quenches thirst.** He also drank rain and fish juice, and was given a meal on the way.
+
+**That he told people to drink as much as they liked.** He always spoke of small amounts for a short time. Even so, not even that is advised today.
+== es
+titulo: Bombard contra Lindemann: ¿puede un náufrago beber agua de mar?
+pergunta: ¿Beber agua de mar salva o mata?
+seo: ¿Puede un náufrago beber agua de mar? Un duelo
+desc: Alain Bombard cruzó el Atlántico en un bote y dijo que bebió agua de mar. Hannes Lindemann repitió el viaje y discrepó. ¿Qué dice hoy la medicina?
+area: Atlántico
+a: Alain Bombard (1924 a 2005), médico y biólogo francés
+fa: Lo que mata al náufrago es la desesperación; con pescado, plancton y un poco de agua de mar se puede esperar el rescate.
+b: Hannes Lindemann (1922 a 2015), médico y navegante alemán
+fb: Sin agua dulce nadie vive en el mar, y enseñar lo contrario matará a gente.
+lugar: Atlántico
+anos: 1952 a 1957
+dec: La repetición del viaje y el estudio del riñón: el agua de mar saca del cuerpo más agua de la que da
+tl: 1951: Bombard ve llegar al hospital los muertos de un naufragio en Boulogne
+tl: 1952: el 19 de octubre parte de Canarias; el 23 de diciembre llega a Barbados
+tl: 1955: Lindemann cruza el Atlántico en una canoa hecha de un tronco
+tl: 1956: vuelve a cruzarlo, en un kayak plegable, en 72 días
+tl: 1957: la revista Life publica el viaje de Lindemann
+# cena
+Boulogne-sur-Mer, norte de Francia, 1951. Un pesquero ha chocado cerca del puerto, de madrugada. En el hospital, un médico de 26 años ve entrar 43 cuerpos. Intenta reanimarlos uno por uno. No consigue salvar a ninguno.
+
+Alain Bombard no lo olvida. Lee relatos de naufragios y nota que mucha gente muere en pocos días, antes de que el hambre o la sed tengan tiempo de matarla. Parece que mueren de miedo.
+
+Al año siguiente está en un bote de goma de 4,5 metros, en medio del Atlántico, solo. Ha llamado al bote L’Hérétique, el hereje. Lleva un sextante, una red fina, anzuelos. Y hunde la taza en el mar.
+# a
+Bombard creía que el mar lo tenía todo. El pescado crudo, exprimido, da un líquido menos salado. El plancton, recogido con la red, tiene vitamina C. Y el agua de mar, en sorbos pequeños desde el primer día, mantendría el cuerpo en marcha hasta que lloviera. No decía que se pudiera beber sin límite: hablaba de poco más de medio litro al día, por poco tiempo. Quería sobre todo dar esperanza a quien cayera al agua. Un náufrago que cree, decía, sigue intentándolo.
+# b
+Lindemann también era médico y también le gustaba probar en su propio cuerpo. Trabajaba en Liberia y cruzó el Atlántico dos veces, solo, primero en una canoa de tronco y después en un kayak de lona. Cuando probó a beber agua de mar, las piernas y los pies se le hincharon de forma peligrosa. Necesitó agua dulce, de lluvia, casi todos los días. Concluyó que nadie aguantaría dos meses como contaba Bombard, y afirmó que el francés había recibido agua y comida en el camino.
+# dec
+Un punto no se discute: el día 53, Bombard subió a bordo de un carguero británico, el Arakaka, y comió allí. Lo contó él mismo. Además, llovió durante buena parte del viaje. Su travesía, por tanto, no prueba que se pueda vivir de agua de mar.
+
+El resto lo decidió el riñón. La orina humana llega como mucho a un 2 % de sal. El agua de mar tiene un 3,5 %. Para expulsar la sal de un vaso de mar, el cuerpo gasta más de un vaso de su propia agua. Quien la bebe tiene más sed, luego se confunde y luego muere.
+
+En eso Lindemann tenía razón, y el consejo que figuraba en algunos manuales navales se abandonó. La regla de hoy es corta: no beba agua de mar.
+
+Conviene decir que las marinas de Francia y de Taiwán probaron las ideas de Bombard y las apoyaron en su momento. La duda no era tonta.
+# sob
+Bombard perdió la disputa del agua y ganó otra, quizá mayor. Mostró que un bote inflable aguanta el océano y que la cabeza del náufrago cuenta tanto como el cuerpo. Después de él, las balsas salvavidas inflables, con equipo de pesca y colector de lluvia, se volvieron algo común a bordo.
+
+Y Lindemann, que lo discutió, llegó a una idea parecida. Se preparaba para los viajes repitiéndose frases como “lo lograré”, hasta soñar con ellas. También creía que uno muere primero en la cabeza.
+
+Los dos médicos discreparon sobre un vaso de agua. Sobre el miedo dijeron casi lo mismo.
+# err
+**Que Bombard probó que el agua de mar quita la sed.** También bebió lluvia y jugo de pescado, y recibió una comida en el camino.
+
+**Que mandaba beber sin límite.** Siempre habló de cantidades pequeñas y por poco tiempo. Aun así, hoy no se recomienda ni eso.
+== fr
+titulo: Bombard contre Lindemann : un naufragé peut-il boire l’eau de mer ?
+pergunta: Boire l’eau de mer sauve-t-il ou tue-t-il ?
+seo: Un naufragé peut-il boire l’eau de mer ? Le duel
+desc: Alain Bombard traverse l’Atlantique en canot et dit avoir bu de l’eau de mer. Hannes Lindemann refait le voyage et conteste. Que dit la médecine ?
+area: Atlantique
+a: Alain Bombard (1924 à 2005), médecin et biologiste français
+fa: Ce qui tue le naufragé, c’est le désespoir ; avec du poisson, du plancton et un peu d’eau de mer, on peut attendre les secours.
+b: Hannes Lindemann (1922 à 2015), médecin et navigateur allemand
+fb: Sans eau douce, personne ne vit en mer, et enseigner le contraire tuera des gens.
+lugar: Atlantique
+anos: 1952 à 1957
+dec: Le voyage refait et l’étude du rein : l’eau de mer prend au corps plus d’eau qu’elle n’en donne
+tl: 1951 : Bombard voit arriver à l’hôpital les morts d’un naufrage à Boulogne
+tl: 1952 : le 19 octobre, il quitte les Canaries ; le 23 décembre, il atteint la Barbade
+tl: 1955 : Lindemann traverse l’Atlantique dans une pirogue
+tl: 1956 : il recommence, en kayak pliant, en 72 jours
+tl: 1957 : le magazine Life publie le voyage de Lindemann
+# cena
+Boulogne-sur-Mer, nord de la France, 1951. Un chalutier s’est échoué près du port, avant l’aube. À l’hôpital, un médecin de 26 ans voit entrer 43 corps. Il tente de les ranimer un par un. Il n’en sauve aucun.
+
+Alain Bombard n’oublie pas. Il lit des récits de naufrage et remarque que beaucoup meurent en quelques jours, avant que la faim ou la soif aient eu le temps de les tuer. On dirait qu’ils meurent de peur.
+
+L’année suivante, il est dans un canot pneumatique de 4,50 mètres, au milieu de l’Atlantique, seul. Il a baptisé le canot L’Hérétique. Il a un sextant, un filet fin, des hameçons. Et il plonge son gobelet dans la mer.
+# a
+Bombard pensait que la mer avait tout. Le poisson cru, pressé, donne un liquide moins salé. Le plancton, pris au filet, contient de la vitamine C. Et l’eau de mer, à petites gorgées dès le premier jour, tiendrait le corps en marche jusqu’à la pluie. Il ne disait pas qu’on pouvait en boire à volonté : il parlait d’un peu plus d’un demi-litre par jour, pour peu de temps. Il voulait surtout donner de l’espoir à celui qui tombe à l’eau. Un naufragé qui y croit, disait-il, continue d’essayer.
+# b
+Lindemann était médecin aussi, et il aimait aussi essayer sur lui-même. Il travaillait au Liberia et traversa deux fois l’Atlantique, seul, d’abord en pirogue, puis dans un kayak de toile. Quand il but de l’eau de mer, ses jambes et ses pieds enflèrent dangereusement. Il lui fallut de l’eau douce, de pluie, presque chaque jour. Il en conclut que personne ne tiendrait deux mois comme Bombard le racontait, et affirma que le Français avait reçu de l’eau et des vivres en route.
+# dec
+Un point ne se discute pas : au 53e jour, Bombard monta à bord d’un cargo britannique, l’Arakaka, et y prit un repas. Il l’a raconté lui-même. Il plut aussi pendant une bonne part du voyage. Sa traversée ne prouve donc pas que l’on puisse vivre d’eau de mer.
+
+Le reste fut tranché par le rein. L’urine humaine atteint au plus 2 % de sel. L’eau de mer en a 3,5 %. Pour rejeter le sel d’un verre de mer, le corps dépense plus d’un verre de sa propre eau. Celui qui en boit a plus soif, puis devient confus, puis meurt.
+
+Là-dessus, Lindemann avait raison, et le conseil qui figurait dans certains manuels de marine fut abandonné. La règle d’aujourd’hui est courte : ne buvez pas l’eau de mer.
+
+Il faut ajouter que les marines française et taïwanaise ont testé les idées de Bombard et les ont soutenues à l’époque. La question n’était pas sotte.
+# sob
+Bombard a perdu la dispute de l’eau et en a gagné une autre, peut-être plus grande. Il a montré qu’un canot pneumatique tient l’océan, et que la tête du naufragé compte autant que son corps. Après lui, les radeaux de survie gonflables, avec matériel de pêche et collecteur de pluie, sont devenus courants à bord.
+
+Et Lindemann, qui le contestait, est arrivé à une idée voisine. Il se préparait à ses voyages en se répétant des phrases comme « j’y arriverai », jusqu’à en rêver. Lui aussi pensait que l’on meurt d’abord dans sa tête.
+
+Les deux médecins étaient en désaccord sur un verre d’eau. Sur la peur, ils ont dit presque la même chose.
+# err
+**Que Bombard a prouvé que l’eau de mer étanche la soif.** Il a bu aussi de la pluie et du jus de poisson, et reçu un repas en route.
+
+**Qu’il disait d’en boire à volonté.** Il a toujours parlé de petites quantités, pour peu de temps. Même cela n’est plus conseillé aujourd’hui.

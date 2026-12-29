@@ -1,0 +1,25 @@
+alencar-pinheiro-chagas-brazilian-portuguese|povos|e3|br eu
+bell-al-husri-iraq-antiquities|povos|e4|as
+belloc-casteret-garonne-source|terra altos|e4|eu
+bingham-valcarcel-machu-picchu-artifacts|povos|e4 e5|al an
+bombard-lindemann-drinking-seawater|mar saude|e5|at
+castro-vogt-hunger-population|conserva saude|e4 e5|br an
+caton-thompson-stark-hadhramaut|povos|e4|as
+curzon-bird-women-geographical-society|direitos|e3 e4|eu as
+dufek-jones-women-antarctica|altos direitos|e5|po
+elgin-byron-parthenon-marbles|povos|e3|eu
+fawcett-rondon-lost-city-xingu|povos|e4|br
+flaherty-grierson-staged-documentary|povos|e4|an eu
+greely-nansen-fram-drift|altos mar|e3|po
+grzimek-fosbrooke-serengeti-maasai|conserva povos|e5|af eu
+johnson-bruce-ethiopia-nile|povos|e2|af eu
+lever-cook-mass-tourism|conserva|e3|eu
+mitchell-sturt-darling-murray|terra povos|e3|oc
+mori-whitney-english-in-japan|povos|e3|as an
+peck-workman-huascaran-height|altos|e4|al as
+peters-robinson-world-map|mar direitos|e5|eu an
+pratt-zitkala-sa-boarding-schools|direitos povos|e3 e4|an
+preuss-piaz-pitons|altos|e4|eu
+thevet-lery-tupinamba|povos|e1|br eu
+waugh-hodgson-naming-everest|altos povos|e3|as
+zheng-he-xia-yuanji-treasure-fleet|mar|e1|as af

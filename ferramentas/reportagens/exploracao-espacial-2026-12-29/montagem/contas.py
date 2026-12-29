@@ -29,5 +29,5 @@ if __name__=='__main__':
     print('Sol',round(1391000/D*e/10),'cm')
     print('equação do foguete, parte da massa que é combustível:',[round((1-exp(-x))*100) for x in(1,2,3)])
     print('Orville 120 pés',120*.3048,'| 852 pés',852*.3048,'| 27 mph',27*1.609,'| 60 mph',60*1.609)
-    print('Isp: NERVA 869 s',869*9.80665/1000,'RDE 290 s',290*9.80665/1000)
+    print('Isp: NERVA 841 s',841*9.80665/1000,'RS-25 452 s',452*9.80665/1000,'NEXT-C 4220 s',4220*9.80665/1000,'RDE 290 s',290*9.80665/1000)
     print('dias entre 1783 e 2026',2026-1783,'| Tereshkova a Savitskaia',1982-1963)

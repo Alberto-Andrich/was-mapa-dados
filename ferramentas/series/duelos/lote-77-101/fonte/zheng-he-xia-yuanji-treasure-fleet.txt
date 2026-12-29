@@ -1,0 +1,195 @@
+fim: valores
+class: mar|e1|as af
+img: Tribute Giraffe with Attendant cropped.jpg | atribuída a Shen Du, 1414 (a autoria é discutida) | Domínio público | 2063 x 2528 | l
+uso: abertura: a girafa que chegou à corte de Pequim em 1414, trazida por enviados de Bengala | opening: the giraffe that reached the Beijing court in 1414, brought by envoys from Bengal | apertura: la jirafa que llegó a la corte de Pekín en 1414, traída por enviados de Bengala | ouverture : la girafe arrivée à la cour de Pékin en 1414, offerte par des envoyés du Bengale
+img: Xia Yuanji.jpg | do livro Sancai Tuhui, 1609 | Domínio público pela idade | a conferir | d
+uso: lado B: Xia Yuanji, numa gravura publicada em 1609 | side B: Xia Yuanji, in a print published in 1609 | lado B: Xia Yuanji, en un grabado publicado en 1609 | côté B : Xia Yuanji, dans une gravure publiée en 1609
+img: Zheng He statue.jpg | autor na página do Commons | licença a conferir | 2423 x 3475 | n
+uso: lado A: estátua moderna de Zheng He; não há retrato dele feito em vida que se conheça | side A: a modern statue of Zheng He; no portrait from his lifetime is known | lado A: estatua moderna de Zheng He; no se conoce retrato hecho en vida | côté A : statue moderne de Zheng He ; on ne connaît pas de portrait fait de son vivant
+src: https://www.cambridge.org/core/product/8FE45F3210A4DF174A4EC2B30868D433/core-reader | Por que as viagens pararam: a disputa entre imperadores e funcionários | Why the voyages stopped: the contest between emperors and officials | Por qué se detuvieron los viajes: la disputa entre emperadores y funcionarios | Pourquoi les voyages cessèrent : la lutte entre empereurs et fonctionnaires | Journal of Chinese History
+src: https://en.wikipedia.org/wiki/Xia_Yuanji | A prisão de Xia Yuanji e o fim das viagens em 1424 | Xia Yuanji’s imprisonment and the halt of 1424 | La prisión de Xia Yuanji y el fin de los viajes en 1424 | L’emprisonnement de Xia Yuanji et l’arrêt de 1424 | Wikipedia
+src: https://en.wikipedia.org/wiki/Timeline_of_the_Ming_treasure_voyages | As datas das sete viagens | The dates of the seven voyages | Las fechas de los siete viajes | Les dates des sept voyages | Wikipedia
+src: https://www.ebsco.com/research-starters/history/zheng-hes-naval-expeditions | A frota, os imperadores e o ministro contrário | The fleet, the emperors and the minister who objected | La flota, los emperadores y el ministro contrario | La flotte, les empereurs et le ministre opposé | EBSCO
+src: https://www.thecollector.com/zheng-he-closing-ming-china/ | O fim da frota e a opinião dos confucianos | The end of the fleet and the Confucian view | El fin de la flota y la opinión de los confucianos | La fin de la flotte et l’avis des confucéens | TheCollector
+go: /explorers/zheng-he | A vida do almirante: [Zheng He]. | The admiral’s life: [Zheng He]. | La vida del almirante: [Zheng He]. | La vie de l’amiral : [Zheng He].
+go: /historic-expeditions/zheng-he-treasure-voyages | As sete viagens, uma a uma: [a frota do tesouro]. | The seven voyages, one by one: [the treasure fleet]. | Los siete viajes, uno a uno: [la flota del tesoro]. | Les sept voyages, un par un : [la flotte des trésors].
+go: /indicacoes-de-literatura/zheng-he-dreyer | Um bom livro sobre o assunto: [Zheng He, de Edward Dreyer]. | A good book on the subject: [Zheng He, by Edward Dreyer]. | Un buen libro sobre el tema: [Zheng He, de Edward Dreyer]. | Un bon livre sur le sujet : [Zheng He, d’Edward Dreyer].
+mapv: 85,15,0.35 | De Nanquim à costa da África. | From Nanjing to the coast of Africa. | De Nankín a la costa de África. | De Nankin à la côte africaine.
+map: 32.0603,118.7969,cid | Nanquim, China | Nanjing, China | Nankín, China | Nankin, Chine | 1405 a 1433 | 1405 to 1433 | 1405 a 1433 | 1405 à 1433 | Os navios saíam dos estaleiros daqui, com até 28 mil pessoas a bordo da frota. | The ships left from the shipyards here, with up to 28,000 people in the fleet. | Los barcos salían de los astilleros de aquí, con hasta 28.000 personas en la flota. | Les navires partaient des chantiers d’ici, avec jusqu’à 28 000 personnes dans la flotte.
+map: -3.2192,40.1169,cid | Malindi, Quênia | Malindi, Kenya | Malindi, Kenia | Malindi, Kenya | cerca de 1418 | about 1418 | hacia 1418 | vers 1418 | Um dos pontos mais distantes que a frota tocou na costa africana. | One of the farthest points the fleet touched on the African coast. | Uno de los puntos más lejanos que tocó la flota en la costa africana. | L’un des points les plus lointains touchés par la flotte sur la côte africaine.
+== pt
+titulo: Zheng He x Xia Yuanji: valia a pena ir tão longe?
+pergunta: Por que a China parou de navegar?
+seo: Por que a China parou de navegar? Zheng He x Xia
+desc: Zheng He levou a maior frota do seu tempo até a África. O ministro Xia Yuanji dizia que o povo pagava a conta. A frota parou, e a discussão não.
+area: China
+a: Zheng He (1371 a cerca de 1433), almirante da corte Ming
+fa: Mostrar a frota aos reinos distantes traz respeito, comércio e paz ao império.
+b: Xia Yuanji (1366 a 1430), ministro das Finanças da China
+fb: O dinheiro do Estado vem do camponês e deve voltar para ele, não virar girafa.
+lugar: Nanquim e oceano Índico
+anos: 1405 a 1433
+dec: A morte de um imperador: em 1424 o filho dele deu razão ao ministro; a sétima viagem foi a última
+tl: 1405: sai a primeira viagem
+tl: 1414: enviados de Bengala trazem uma girafa à corte
+tl: 1421: Xia Yuanji é preso por criticar os gastos do imperador
+tl: 1424: em 7 de setembro, o novo imperador para as viagens; no dia seguinte, solta Xia
+tl: 1431: sai a sétima e última viagem, que volta em 1433
+# cena
+Setembro de 1424. Numa prisão de Pequim, um velho ministro ouve passos. Xia Yuanji está ali há três anos. Cuidou das contas do império por décadas, até dizer ao imperador Yongle o que ninguém queria dizer: não há dinheiro para tudo.
+
+Yongle queria tudo. Mudou a capital para Pequim, construiu a Cidade Proibida, fez guerra aos mongóis e mandou seis vezes ao oceano uma frota como não se via outra. No comando dela, um eunuco muçulmano nascido em Yunnan: Zheng He.
+
+Agora Yongle está morto. A porta se abre. O novo imperador quer saber o que o preso pensa. Xia fala do povo cansado, das colheitas, dos navios.
+# a
+Zheng He não deixou um livro de memórias. O que pensava aparece em inscrições de pedra que mandou gravar antes da última viagem. Nelas, ele se orgulha de ter ligado ao império terras além do horizonte. A frota levava seda e porcelana, trazia pimenta, embaixadores e bichos raros, e às vezes também usava a força. Para quem a defendia, tudo isso rendia prestígio e lucro. E não era só vaidade: um estudo recente calcula que a pimenta vendida em casa deixava um ganho enorme.
+# b
+Xia pensava como quem paga. A madeira, o arroz e os braços vinham das províncias, e era o ministério dele que tinha de arranjá-los. O lucro da pimenta ia para o tesouro particular do imperador, controlado pelos eunucos. Ou seja, um lado gastava e o outro recebia. Para os letrados confucianos, um bom governo cuidava dos campos, dos diques e da fronteira do norte. Girafa na corte não enchia celeiro. Era bonita, e só.
+# dec
+No dia em que subiu ao trono, 7 de setembro de 1424, o imperador Hongxi mandou parar as viagens. No dia seguinte, soltou Xia Yuanji.
+
+Hongxi morreu em menos de um ano. O filho dele, Xuande, quis ver a frota mais uma vez e só conseguiu depois da morte do ministro, em 1430. A sétima viagem partiu e voltou em 1433. Zheng He provavelmente morreu nessa época, não se sabe bem onde. Depois veio um imperador criança, e os funcionários fecharam o assunto.
+
+Então Xia tinha razão? Depende do que se conta. O comércio por mar era lucrativo, tanto que continuou com navios particulares, primeiro escondido e a partir de 1567 com licença. O que não se sustentava era aquele modelo: uma frota do Estado, enorme, cujo ganho não voltava para quem pagava. Nisso, a crítica dele era boa.
+# sob
+Muita gente usa essa história como moral pronta: a China fechou a porta e a Europa abriu. É simples demais. O império continuou rico, populoso e ligado ao comércio por séculos.
+
+Também não se deve pintar Zheng He como pacifista. A frota levava milhares de soldados, trocou um rei no Ceilão e interferiu em Sumatra. Mas não fundou colônias pela força, e isso a distingue dos portugueses que chegariam ao Índico setenta anos depois.
+
+Fica a pergunta que Xia fez e que cada geração refaz, hoje diante dos foguetes: quanto vale ir ver o que há do outro lado, quando falta coisa em casa? Quem vai e quem paga quase nunca são os mesmos.
+# err
+**Que a China queimou a frota.** Os navios foram parados e apodreceram. Não há prova de uma grande fogueira. Conta-se que um funcionário escondeu os registros décadas depois, mas a história é discutida.
+
+**Que Xia Yuanji foi preso só por causa dos navios.** A prisão, em 1421, veio da oposição à guerra contra os mongóis.
+== en
+titulo: Zheng He vs. Xia Yuanji: was it worth going so far?
+pergunta: Why did China stop sailing?
+seo: Why did China stop sailing? Zheng He vs. Xia Yuanji
+desc: Zheng He took the greatest fleet of his age as far as Africa. Minister Xia Yuanji said the people were paying for it. The fleet stopped. The argument did not.
+area: China
+a: Zheng He (1371 to about 1433), admiral of the Ming court
+fa: Showing the fleet to distant kingdoms brings the empire respect, trade and peace.
+b: Xia Yuanji (1366 to 1430), China’s minister of finance
+fb: The state’s money comes from the farmer and should go back to him, not be turned into a giraffe.
+lugar: Nanjing and the Indian Ocean
+anos: 1405 to 1433
+dec: An emperor’s death: in 1424 his son agreed with the minister; the seventh voyage was the last
+tl: 1405: the first voyage sets out
+tl: 1414: envoys from Bengal bring a giraffe to court
+tl: 1421: Xia Yuanji is imprisoned for criticising the emperor’s spending
+tl: 1424: on 7 September the new emperor halts the voyages; the next day he frees Xia
+tl: 1431: the seventh and last voyage leaves, returning in 1433
+# cena
+September 1424. In a Beijing prison an old minister hears footsteps. Xia Yuanji has been here for three years. He looked after the empire’s accounts for decades, until he told the Yongle emperor what nobody wanted to say: there is not enough money for everything.
+
+Yongle wanted everything. He moved the capital to Beijing, built the Forbidden City, made war on the Mongols and six times sent across the ocean a fleet without equal. In command was a Muslim eunuch born in Yunnan: Zheng He.
+
+Now Yongle is dead. The door opens. The new emperor wants to know what the prisoner thinks. Xia speaks of tired people, of harvests, of ships.
+# a
+Zheng He left no memoirs. What he thought shows in stone inscriptions he had carved before the last voyage. In them he takes pride in having joined to the empire lands beyond the horizon. The fleet carried silk and porcelain, brought back pepper, ambassadors and rare animals, and at times used force as well. To its defenders, all this earned prestige and profit. Nor was it mere vanity: a recent study reckons that pepper sold at home left an enormous margin.
+# b
+Xia thought like the one who pays. The timber, the rice and the hands came from the provinces, and it was his ministry that had to find them. The profit on pepper went to the emperor’s private treasury, controlled by the eunuchs. One side spent, in other words, and the other collected. To Confucian scholars, good government looked after fields, dykes and the northern frontier. A giraffe at court filled no granary. It was pretty, and that was all.
+# dec
+On the day he took the throne, 7 September 1424, the Hongxi emperor ordered the voyages to stop. The next day he set Xia Yuanji free.
+
+Hongxi died in less than a year. His son Xuande wanted to see the fleet once more, and managed it only after the minister’s death in 1430. The seventh voyage sailed, and returned in 1433. Zheng He probably died about then, nobody is sure where. After that came a child emperor, and the officials closed the matter.
+
+So was Xia right? It depends on what you count. Trade by sea was profitable, so much so that it went on in private ships, hidden at first and from 1567 under licence. What could not last was that model: a vast state fleet whose earnings did not return to those who paid. On this his criticism was sound.
+# sob
+Many people use the story as a ready-made moral: China shut the door and Europe opened it. That is too simple. The empire stayed rich, populous and tied to trade for centuries.
+
+Nor should Zheng He be painted as a pacifist. The fleet carried thousands of soldiers, replaced a king in Ceylon and meddled in Sumatra. But it did not found colonies by force, which sets it apart from the Portuguese who would reach the Indian Ocean seventy years later.
+
+There remains the question Xia asked and every generation asks again, today in front of rockets: how much is it worth to go and see what lies on the other side, when things are lacking at home? Those who go and those who pay are hardly ever the same.
+# err
+**That China burned the fleet.** The ships were laid up and rotted. There is no evidence of a great bonfire. It is said that an official hid the records decades later, but the story is disputed.
+
+**That Xia Yuanji was jailed only because of the ships.** His imprisonment in 1421 came from opposing the war against the Mongols.
+== es
+titulo: Zheng He contra Xia Yuanji: ¿valía la pena ir tan lejos?
+pergunta: ¿Por qué China dejó de navegar?
+seo: ¿Por qué China dejó de navegar? Zheng He y Xia
+desc: Zheng He llevó la mayor flota de su tiempo hasta África. El ministro Xia Yuanji decía que pagaba el pueblo. La flota se detuvo, y la discusión no.
+area: China
+a: Zheng He (1371 a hacia 1433), almirante de la corte Ming
+fa: Mostrar la flota a los reinos lejanos trae al imperio respeto, comercio y paz.
+b: Xia Yuanji (1366 a 1430), ministro de Finanzas de China
+fb: El dinero del Estado viene del campesino y debe volver a él, no convertirse en jirafa.
+lugar: Nankín y océano Índico
+anos: 1405 a 1433
+dec: La muerte de un emperador: en 1424 su hijo dio la razón al ministro; el séptimo viaje fue el último
+tl: 1405: sale el primer viaje
+tl: 1414: enviados de Bengala llevan una jirafa a la corte
+tl: 1421: Xia Yuanji es encarcelado por criticar los gastos del emperador
+tl: 1424: el 7 de septiembre, el nuevo emperador detiene los viajes; al día siguiente libera a Xia
+tl: 1431: sale el séptimo y último viaje, que vuelve en 1433
+# cena
+Septiembre de 1424. En una prisión de Pekín, un viejo ministro oye pasos. Xia Yuanji lleva allí tres años. Cuidó las cuentas del imperio durante décadas, hasta que dijo al emperador Yongle lo que nadie quería decir: no hay dinero para todo.
+
+Yongle lo quería todo. Trasladó la capital a Pekín, construyó la Ciudad Prohibida, hizo la guerra a los mongoles y envió seis veces al océano una flota sin igual. Al mando, un eunuco musulmán nacido en Yunnan: Zheng He.
+
+Ahora Yongle ha muerto. La puerta se abre. El nuevo emperador quiere saber qué piensa el preso. Xia habla del pueblo cansado, de las cosechas, de los barcos.
+# a
+Zheng He no dejó memorias. Lo que pensaba aparece en inscripciones de piedra que mandó grabar antes del último viaje. En ellas se enorgullece de haber unido al imperio tierras más allá del horizonte. La flota llevaba seda y porcelana, traía pimienta, embajadores y animales raros, y a veces también usaba la fuerza. Para quienes la defendían, todo eso daba prestigio y ganancia. Y no era solo vanidad: un estudio reciente calcula que la pimienta vendida en casa dejaba un margen enorme.
+# b
+Xia pensaba como quien paga. La madera, el arroz y los brazos venían de las provincias, y era su ministerio el que debía conseguirlos. La ganancia de la pimienta iba al tesoro particular del emperador, controlado por los eunucos. O sea, un lado gastaba y el otro cobraba. Para los letrados confucianos, un buen gobierno cuidaba los campos, los diques y la frontera del norte. Una jirafa en la corte no llenaba graneros. Era bonita, y nada más.
+# dec
+El día en que subió al trono, 7 de septiembre de 1424, el emperador Hongxi mandó detener los viajes. Al día siguiente liberó a Xia Yuanji.
+
+Hongxi murió en menos de un año. Su hijo Xuande quiso ver la flota una vez más y solo lo logró después de la muerte del ministro, en 1430. El séptimo viaje partió y volvió en 1433. Zheng He probablemente murió por entonces, no se sabe bien dónde. Después vino un emperador niño, y los funcionarios cerraron el asunto.
+
+¿Tenía razón Xia, entonces? Depende de qué se cuente. El comercio por mar era rentable, tanto que siguió con barcos particulares, primero a escondidas y desde 1567 con licencia. Lo que no se sostenía era aquel modelo: una flota del Estado, enorme, cuya ganancia no volvía a quien pagaba. En eso, su crítica era buena.
+# sob
+Mucha gente usa esta historia como moraleja: China cerró la puerta y Europa la abrió. Es demasiado simple. El imperio siguió siendo rico, poblado y ligado al comercio durante siglos.
+
+Tampoco hay que pintar a Zheng He como pacifista. La flota llevaba miles de soldados, cambió a un rey en Ceilán e intervino en Sumatra. Pero no fundó colonias por la fuerza, y eso la distingue de los portugueses que llegarían al Índico setenta años después.
+
+Queda la pregunta que hizo Xia y que cada generación repite, hoy delante de los cohetes: ¿cuánto vale ir a ver qué hay al otro lado, cuando faltan cosas en casa? Quien va y quien paga casi nunca son los mismos.
+# err
+**Que China quemó la flota.** Los barcos se detuvieron y se pudrieron. No hay prueba de una gran hoguera. Se cuenta que un funcionario escondió los registros décadas después, pero la historia se discute.
+
+**Que a Xia Yuanji lo encarcelaron solo por los barcos.** La prisión, en 1421, vino de su oposición a la guerra contra los mongoles.
+== fr
+titulo: Zheng He contre Xia Yuanji : fallait-il aller si loin ?
+pergunta: Pourquoi la Chine a-t-elle cessé de naviguer ?
+seo: Pourquoi la Chine cessa de naviguer : Zheng He
+desc: Zheng He mène jusqu’en Afrique la plus grande flotte de son temps. Le ministre Xia Yuanji dit que le peuple paie. La flotte s’est arrêtée, pas le débat.
+area: Chine
+a: Zheng He (1371 à vers 1433), amiral de la cour des Ming
+fa: Montrer la flotte aux royaumes lointains apporte à l’empire respect, commerce et paix.
+b: Xia Yuanji (1366 à 1430), ministre des Finances de Chine
+fb: L’argent de l’État vient du paysan et doit lui revenir, pas se changer en girafe.
+lugar: Nankin et océan Indien
+anos: 1405 à 1433
+dec: La mort d’un empereur : en 1424, son fils donna raison au ministre ; le septième voyage fut le dernier
+tl: 1405 : départ du premier voyage
+tl: 1414 : des envoyés du Bengale offrent une girafe à la cour
+tl: 1421 : Xia Yuanji est emprisonné pour avoir critiqué les dépenses de l’empereur
+tl: 1424 : le 7 septembre, le nouvel empereur arrête les voyages ; le lendemain, il libère Xia
+tl: 1431 : départ du septième et dernier voyage, de retour en 1433
+# cena
+Septembre 1424. Dans une prison de Pékin, un vieux ministre entend des pas. Xia Yuanji est là depuis trois ans. Il a tenu les comptes de l’empire pendant des décennies, jusqu’au jour où il a dit à l’empereur Yongle ce que personne ne voulait dire : il n’y a pas d’argent pour tout.
+
+Yongle voulait tout. Il déplaça la capitale à Pékin, bâtit la Cité interdite, fit la guerre aux Mongols et envoya six fois sur l’océan une flotte sans pareille. À sa tête, un eunuque musulman né au Yunnan : Zheng He.
+
+Maintenant Yongle est mort. La porte s’ouvre. Le nouvel empereur veut savoir ce que pense le prisonnier. Xia parle du peuple fatigué, des récoltes, des navires.
+# a
+Zheng He n’a pas laissé de mémoires. Ce qu’il pensait se lit dans des inscriptions de pierre qu’il fit graver avant le dernier voyage. Il y tire fierté d’avoir relié à l’empire des terres au-delà de l’horizon. La flotte emportait soie et porcelaine, rapportait du poivre, des ambassadeurs et des bêtes rares, et usait parfois de la force. Pour ses défenseurs, tout cela valait prestige et profit. Ce n’était pas que vanité : une étude récente calcule que le poivre revendu au pays laissait une marge énorme.
+# b
+Xia pensait comme celui qui paie. Le bois, le riz et les bras venaient des provinces, et c’était son ministère qui devait les trouver. Le gain du poivre allait au trésor privé de l’empereur, tenu par les eunuques. L’un dépensait, donc, et l’autre encaissait. Pour les lettrés confucéens, un bon gouvernement s’occupait des champs, des digues et de la frontière du nord. Une girafe à la cour ne remplissait pas les greniers. Elle était jolie, voilà tout.
+# dec
+Le jour où il monta sur le trône, le 7 septembre 1424, l’empereur Hongxi ordonna l’arrêt des voyages. Le lendemain, il libéra Xia Yuanji.
+
+Hongxi mourut en moins d’un an. Son fils Xuande voulut revoir la flotte et n’y parvint qu’après la mort du ministre, en 1430. Le septième voyage partit et revint en 1433. Zheng He mourut sans doute vers cette date, on ne sait pas bien où. Vint ensuite un empereur enfant, et les fonctionnaires refermèrent le dossier.
+
+Xia avait-il donc raison ? Tout dépend de ce que l’on compte. Le commerce maritime rapportait, si bien qu’il continua sur des navires privés, d’abord en cachette, puis avec licence à partir de 1567. Ce qui ne pouvait durer, c’était ce modèle : une immense flotte d’État dont le gain ne revenait pas à ceux qui payaient. Là-dessus, sa critique était juste.
+# sob
+Beaucoup se servent de cette histoire comme d’une morale toute faite : la Chine a fermé la porte, l’Europe l’a ouverte. C’est trop simple. L’empire est resté riche, peuplé et lié au commerce pendant des siècles.
+
+Il ne faut pas non plus peindre Zheng He en pacifiste. La flotte portait des milliers de soldats, remplaça un roi à Ceylan et intervint à Sumatra. Mais elle ne fonda pas de colonies par la force, ce qui la distingue des Portugais qui atteindraient l’océan Indien soixante-dix ans plus tard.
+
+Reste la question de Xia, que chaque génération repose, aujourd’hui devant les fusées : combien vaut le fait d’aller voir de l’autre côté, quand il manque des choses chez soi ? Ceux qui partent et ceux qui paient sont rarement les mêmes.
+# err
+**Que la Chine a brûlé la flotte.** Les navires furent mis à l’arrêt et pourrirent. Rien ne prouve un grand bûcher. On raconte qu’un fonctionnaire cacha les archives des décennies plus tard, mais le récit est discuté.
+
+**Que Xia Yuanji fut emprisonné à cause des seuls navires.** Sa détention, en 1421, vint de son opposition à la guerre contre les Mongols.

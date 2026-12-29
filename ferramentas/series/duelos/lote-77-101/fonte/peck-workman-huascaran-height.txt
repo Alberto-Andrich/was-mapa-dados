@@ -1,0 +1,195 @@
+fim: prova
+class: altos|e4|al as
+img: Annie Smith Peck.jpg | Gray, Lake Linden, Michigan, 1878 na ficha do Commons | Domínio público pela idade | a conferir | d
+uso: lado A: Annie Smith Peck em roupa de escalada | side A: Annie Smith Peck in climbing costume | lado A: Annie Smith Peck con ropa de escalada | côté A : Annie Smith Peck en tenue d’escalade
+img: FannyBullockWorkmanVotesWomen.jpg | William Hunter Workman, publicada em 1917 | Domínio público (antes de 1931) | a conferir | d
+uso: lado B: Fanny Bullock Workman no Caracórum, com um cartaz pelo voto das mulheres | side B: Fanny Bullock Workman in the Karakoram with a “Votes for Women” placard | lado B: Fanny Bullock Workman en el Karakórum, con un cartel por el voto de las mujeres | côté B : Fanny Bullock Workman dans le Karakoram, avec une pancarte pour le vote des femmes
+falta: Falta uma foto livre do Huascarán norte para a abertura; não achei nesta busca.
+src: https://rsaba.wescreates.wesleyan.edu/?p=2797 | Peck, nas palavras dela, sobre a conta da medição | Peck, in her own words, on the cost of the survey | Peck, en sus palabras, sobre el costo de la medición | Peck, dans ses mots, sur le coût de la mesure | Wesleyan University
+src: https://rsaba.wescreates.wesleyan.edu/?p=2904 | Workman e as cartas entre as duas | Workman and the letters between them | Workman y las cartas entre las dos | Workman et les lettres échangées | Wesleyan University
+src: https://www.ric.edu/northburialground/tours_women-peckannie.html | A escalada, o congelamento de Rudolf e o pico norte | The climb, Rudolf’s frostbite and the north peak | La escalada, la congelación de Rudolf y el pico norte | L’ascension, les gelures de Rudolf et le sommet nord | Rhode Island College
+src: https://www.harvardmagazine.com/2012/02/vita-fanny-bullock-workman | A vida de Fanny Bullock Workman | The life of Fanny Bullock Workman | La vida de Fanny Bullock Workman | La vie de Fanny Bullock Workman | Harvard Magazine
+src: https://wikiwand.com/en/articles/Annie_Smith_Peck | O erro de cerca de 600 metros e a altitude medida | The error of about 600 metres and the measured height | El error de unos 600 metros y la altitud medida | L’erreur d’environ 600 mètres et l’altitude mesurée | Wikipedia
+src: https://www.atlasobscura.com/articles/annie-smith-peck-mountaineer-suffragist | Por que ela não queria ser chamada de "mulher alpinista" | Why she did not want to be called a “woman climber” | Por qué no quería que la llamaran “mujer alpinista” | Pourquoi elle refusait d’être appelée « femme alpiniste » | Atlas Obscura
+go: /explorers/annie-smith-peck | A vida de quem subiu: [Annie Smith Peck]. | The life of the climber: [Annie Smith Peck]. | La vida de quien subió: [Annie Smith Peck]. | La vie de celle qui grimpa : [Annie Smith Peck].
+go: /explorers/fanny-bullock-workman | A vida de quem mandou medir: [Fanny Bullock Workman]. | The life of the woman who had it measured: [Fanny Bullock Workman]. | La vida de quien mandó medir: [Fanny Bullock Workman]. | La vie de celle qui fit mesurer : [Fanny Bullock Workman].
+go: /destinations/huascaran-cordillera-blanca | A montanha: [Huascarán e a Cordilheira Branca]. | The mountain: [Huascarán and the Cordillera Blanca]. | La montaña: [Huascarán y la Cordillera Blanca]. | La montagne : [le Huascarán et la Cordillère Blanche].
+mapv: -20,10,0.3 | As duas montanhas do recorde. | The two mountains of the record. | Las dos montañas del récord. | Les deux montagnes du record.
+map: -9.1030,-77.6120,poi | Huascarán, pico norte, Peru | Huascarán, north peak, Peru | Huascarán, pico norte, Perú | Huascarán, sommet nord, Pérou | 2 de setembro de 1908 | 2 September 1908 | 2 de septiembre de 1908 | 2 septembre 1908 | Peck chega ao topo e calcula mais de 7 mil metros. A medição deu perto de 6.650. | Peck reaches the top and works out more than 23,000 feet. The survey gave about 21,800. | Peck llega a la cima y calcula más de 7.000 metros. La medición dio unos 6.650. | Peck atteint le sommet et l’estime à plus de 7 000 mètres. La mesure donna environ 6 650.
+map: 34.0290,76.0600,poi | Pinnacle Peak, maciço de Nun Kun | Pinnacle Peak, Nun Kun massif | Pinnacle Peak, macizo de Nun Kun | Pinnacle Peak, massif du Nun Kun | 1906 | 1906 | 1906 | 1906 | Workman chega a 6.930 metros, pela medida de hoje, no noroeste do Himalaia. O ponto é aproximado. | Workman climbs to 6,930 metres, by today’s figure, in the north-west Himalaya. The point is approximate. | Workman llega a 6.930 metros, según la cifra de hoy, en el noroeste del Himalaya. El punto es aproximado. | Workman monte à 6 930 mètres, selon le chiffre actuel, au nord-ouest de l’Himalaya. Le point est approximatif.
+== pt
+titulo: Peck x Workman: qual a altura do Huascarán?
+pergunta: Quem tinha o recorde de altitude das mulheres?
+seo: Peck x Workman: a briga pelo recorde de altitude
+desc: Annie Peck subiu o Huascarán em 1908 e achou que batera o recorde de altitude. Fanny Bullock Workman pagou engenheiros para medir a montanha. Veja o resultado.
+area: Andes
+a: Annie Smith Peck (1850 a 1935), professora e alpinista americana
+fa: O Huascarán pode passar dos 7 mil metros, e nesse caso ninguém nas Américas subiu mais alto que eu.
+b: Fanny Bullock Workman (1859 a 1925), exploradora e alpinista americana
+fb: Altitude não se calcula no olho: mede-se, e a medida mostra quem subiu mais.
+lugar: Cordilheira Branca, Peru
+anos: 1908 a 1911
+dec: Uma triangulação feita por engenheiros franceses, paga por Workman: o pico norte ficou perto de 6.650 metros
+tl: 1906: Fanny Bullock Workman sobe o Pinnacle Peak, de 6.930 metros
+tl: 1908: em 2 de setembro, Annie Peck chega ao pico norte do Huascarán com Rudolf Taugwalder e Gabriel Zumtaugwald
+tl: 1909: Workman manda engenheiros franceses ao Peru para medir a montanha
+tl: 1911: Peck publica o livro em que responde à rival
+tl: 1932: uma expedição alemã e austríaca sobe o pico sul, o mais alto
+# cena
+Peru, 2 de setembro de 1908. O vento não deixa ninguém ficar de pé direito. Annie Smith Peck, 57 anos, professora de línguas clássicas, está quase no topo do pico norte do Huascarán. Usa uma máscara de lã no rosto, com um bigode pintado, porque a loja não tinha outra. É a sexta tentativa em poucos anos.
+
+Ela quer medir a altitude. O aparelho depende de ferver água, e com aquele vento o fogo não pega. Desistem. O guia Rudolf Taugwalder já perdeu uma luva, e as mãos vão ficando duras.
+
+Peck desce sem o número. Vai ter de fazer a conta de cabeça.
+# a
+Peck viveu de aulas e palestras e juntou dinheiro aos poucos para cada viagem. Não gostava de ser chamada de mulher alpinista: era alpinista, e bastava. Sabia a altura que tinha medido no último acampamento e estimou o resto. Achou que o topo podia ter uns 7.300 metros. Se fosse assim, passava de qualquer montanha subida por uma mulher, e talvez por qualquer pessoa nas Américas. No livro, teve o cuidado de escrever que era uma estimativa e que esperava uma medição. Os jornais não tiveram cuidado nenhum.
+# b
+Workman era rica, organizada e exigente. Pagava as próprias expedições. Tinha explorado geleiras do Himalaia e do Caracórum com o marido, sempre com topógrafos na equipe. Em 1906, subira o Pinnacle Peak, que ela punha em 7.100 metros. Não aceitou perder o recorde para uma conta de cabeça. Contratou engenheiros franceses, mandou-os ao Peru e pediu uma triangulação: ângulos medidos de vários pontos do vale, com distâncias conhecidas. Assim se mede uma montanha sem subir nela.
+# dec
+O resultado saiu em 1909. O pico norte, onde Peck esteve, tinha cerca de 6.650 metros. O sul, mais alto, perto de 6.760. Peck tinha errado por uns 600 metros. O recorde ficou com Workman.
+
+A conta era boa. Ela bate com as medidas modernas, que dão uns 6.650 metros ao pico norte e quase 6.770 ao sul. Nesse ponto não há o que discutir: Peck errou, e Workman acertou ao dizer que altitude se mede.
+
+Mas a mesma régua corta dos dois lados. O Pinnacle Peak, que Workman anunciava com 7.100 metros, tem 6.930 pelas medidas de hoje. Ela também contou metros a mais, só que menos.
+# sob
+A medição custou 13 mil dólares. Peck respondeu com ironia: parecia muito dinheiro para triangular uma única montanha, que ela tinha escalado com 3 mil. Quantas expedições daria para fazer com aquilo?
+
+O recorde apagou o que a escalada teve de grande e de triste. Peck fez a primeira ascensão de um dos picos mais altos dos Andes. E Rudolf Taugwalder perdeu quase toda uma das mãos e parte de um pé por congelamento. Ele era o homem que ganhava a vida com as mãos. Quase nenhum jornal pôs o nome dele no título.
+
+As duas queriam a mesma coisa fora da montanha. Peck levou uma bandeira pelo voto feminino a outro cume peruano, o Coropuna, em 1911. Workman posou no Caracórum, a mais de 6 mil metros, com um cartaz que pedia votos para as mulheres. Juntas teriam feito um belo retrato. Não achei sinal de que tenham tentado.
+# err
+**Que Peck subiu a montanha mais alta do Peru.** Ela subiu o pico norte. O sul, mais de cem metros mais alto, só foi alcançado em 1932.
+
+**Que ela mentiu.** Ela avisou que era uma estimativa. Errou a conta e pagou caro por isso, mas não inventou a subida.
+== en
+titulo: Peck vs. Workman: how high is Huascarán?
+pergunta: Who held the women’s altitude record?
+seo: Peck vs. Workman: the fight over an altitude record
+desc: Annie Peck climbed Huascarán in 1908 and thought she had the altitude record. Fanny Bullock Workman paid engineers to measure the mountain. See the result.
+area: Andes
+a: Annie Smith Peck (1850 to 1935), American teacher and climber
+fa: Huascarán may well top 23,000 feet, and if so nobody in the Americas has climbed higher than I have.
+b: Fanny Bullock Workman (1859 to 1925), American explorer and climber
+fb: You do not guess an altitude: you measure it, and the measurement shows who went higher.
+lugar: Cordillera Blanca, Peru
+anos: 1908 to 1911
+dec: A triangulation by French engineers, paid for by Workman: the north peak came out at about 21,800 feet
+tl: 1906: Fanny Bullock Workman climbs Pinnacle Peak, 6,930 metres
+tl: 1908: on 2 September, Annie Peck reaches the north peak of Huascarán with Rudolf Taugwalder and Gabriel Zumtaugwald
+tl: 1909: Workman sends French engineers to Peru to measure the mountain
+tl: 1911: Peck publishes the book in which she answers her rival
+tl: 1932: a German and Austrian expedition climbs the south peak, the higher one
+# cena
+Peru, 2 September 1908. The wind will not let anyone stand up straight. Annie Smith Peck, 57, a teacher of classical languages, is almost at the top of the north peak of Huascarán. She is wearing a woollen mask with a moustache painted on it, because the shop had no other. It is her sixth attempt in a few years.
+
+She wants to measure the altitude. The instrument depends on boiling water, and in this wind nothing will light. They give up. The guide Rudolf Taugwalder has already lost a mitten, and his hands are going stiff.
+
+Peck goes down without the figure. She will have to do the sum in her head.
+# a
+Peck lived by teaching and lecturing and scraped together the money for each journey. She did not like being called a woman climber: she was a climber, full stop. She knew the height she had measured at the last camp and estimated the rest. She thought the top might be around 24,000 feet. If so, it beat any mountain climbed by a woman, and perhaps by anyone in the Americas. In her book she took care to say that this was an estimate and that she was waiting for a survey. The newspapers took no care at all.
+# b
+Workman was rich, organised and demanding. She paid for her own expeditions. She had explored glaciers in the Himalaya and the Karakoram with her husband, always with surveyors in the party. In 1906 she had climbed Pinnacle Peak, which she put at 23,300 feet. She would not lose the record to a sum done in someone’s head. She hired French engineers, sent them to Peru and asked for a triangulation: angles taken from several points in the valley, with known distances between them. That is how you measure a mountain without climbing it.
+# dec
+The result came in 1909. The north peak, where Peck had stood, was about 21,800 feet high, or 6,650 metres. The south peak, the higher one, was close to 22,200. Peck had been wrong by some 2,000 feet. The record stayed with Workman.
+
+It was good work. It agrees with modern surveys, which give about 6,650 metres to the north peak and nearly 6,770 to the south. On this there is nothing to argue about: Peck was wrong, and Workman was right to say that an altitude has to be measured.
+
+But the same ruler cuts both ways. Pinnacle Peak, which Workman advertised at 23,300 feet, stands at 22,740 by today’s figures. She too had counted extra, only less of it.
+# sob
+The survey cost 13,000 dollars. Peck’s reply was dry: it seemed a great deal to spend on triangulating a single mountain that she had climbed for 3,000. How many expeditions would that have paid for?
+
+The record hid what was great about the climb, and what was sad. Peck made the first ascent of one of the highest peaks in the Andes. And Rudolf Taugwalder lost most of one hand and part of a foot to frostbite. He was a man who earned his living with his hands. Hardly a newspaper put his name in the headline.
+
+Off the mountain, the two women wanted the same thing. In 1911 Peck took a votes-for-women banner to another Peruvian summit, Coropuna. Workman posed in the Karakoram, at nearly 21,000 feet, with a placard asking for the same. They would have made a fine portrait together. There is no sign that they ever tried.
+# err
+**That Peck climbed the highest mountain in Peru.** She climbed the north peak. The south one, more than 100 metres higher, was not reached until 1932.
+
+**That she lied.** She said it was an estimate. She got the sum wrong; she did not invent the climb.
+== es
+titulo: Peck contra Workman: ¿cuánto mide el Huascarán?
+pergunta: ¿Quién tenía el récord femenino de altitud?
+seo: Peck contra Workman: la pelea por un récord
+desc: Annie Peck subió el Huascarán en 1908 y creyó tener el récord de altitud. Fanny Bullock Workman pagó a ingenieros para medir la montaña. Mira el resultado.
+area: Andes
+a: Annie Smith Peck (1850 a 1935), profesora y alpinista estadounidense
+fa: El Huascarán puede pasar de 7.000 metros, y en ese caso nadie en América ha subido más alto que yo.
+b: Fanny Bullock Workman (1859 a 1925), exploradora y alpinista estadounidense
+fb: La altitud no se calcula a ojo: se mide, y la medida muestra quién subió más.
+lugar: Cordillera Blanca, Perú
+anos: 1908 a 1911
+dec: Una triangulación hecha por ingenieros franceses y pagada por Workman: el pico norte quedó cerca de los 6.650 metros
+tl: 1906: Fanny Bullock Workman sube el Pinnacle Peak, de 6.930 metros
+tl: 1908: el 2 de septiembre, Annie Peck llega al pico norte del Huascarán con Rudolf Taugwalder y Gabriel Zumtaugwald
+tl: 1909: Workman envía ingenieros franceses al Perú para medir la montaña
+tl: 1911: Peck publica el libro en que responde a su rival
+tl: 1932: una expedición alemana y austríaca sube el pico sur, el más alto
+# cena
+Perú, 2 de septiembre de 1908. El viento no deja que nadie se mantenga derecho. Annie Smith Peck, de 57 años, profesora de lenguas clásicas, está casi en la cima del pico norte del Huascarán. Lleva una máscara de lana con un bigote pintado, porque en la tienda no había otra. Es su sexto intento en pocos años.
+
+Quiere medir la altitud. El aparato depende de hervir agua, y con ese viento el fuego no prende. Desisten. El guía Rudolf Taugwalder ya ha perdido un guante, y las manos se le van quedando rígidas.
+
+Peck baja sin la cifra. Tendrá que hacer la cuenta de cabeza.
+# a
+Peck vivía de dar clases y conferencias y juntaba poco a poco el dinero de cada viaje. No le gustaba que la llamaran mujer alpinista: era alpinista, y punto. Sabía la altura medida en el último campamento y estimó el resto. Pensó que la cima podía tener unos 7.300 metros. En ese caso superaba cualquier montaña subida por una mujer, y quizá por cualquier persona en América. En su libro tuvo el cuidado de escribir que era una estimación y que esperaba una medición. Los periódicos no tuvieron ningún cuidado.
+# b
+Workman era rica, organizada y exigente. Pagaba sus propias expediciones. Había explorado glaciares del Himalaya y del Karakórum con su marido, siempre con topógrafos en el equipo. En 1906 había subido el Pinnacle Peak, al que daba 7.100 metros. No aceptó perder el récord por una cuenta hecha de cabeza. Contrató a ingenieros franceses, los envió al Perú y pidió una triangulación: ángulos medidos desde varios puntos del valle, con distancias conocidas. Así se mide una montaña sin subirla.
+# dec
+El resultado salió en 1909. El pico norte, donde estuvo Peck, tenía unos 6.650 metros. El sur, más alto, cerca de 6.760. Peck se había equivocado en unos 600 metros. El récord siguió siendo de Workman.
+
+La cuenta era buena. Coincide con las medidas modernas, que dan unos 6.650 metros al pico norte y casi 6.770 al sur. En este punto no hay discusión: Peck se equivocó, y Workman acertó al decir que la altitud se mide.
+
+Pero la misma regla corta por los dos lados. El Pinnacle Peak, que Workman anunciaba con 7.100 metros, tiene 6.930 según las cifras de hoy. Ella también contó metros de más, solo que menos.
+# sob
+La medición costó 13.000 dólares. Peck respondió con ironía: parecía mucho dinero para triangular una sola montaña que ella había escalado con 3.000. ¿Cuántas expediciones se habrían podido hacer con eso?
+
+El récord tapó lo que la escalada tuvo de grande y de triste. Peck hizo la primera ascensión de uno de los picos más altos de los Andes. Y Rudolf Taugwalder perdió casi toda una mano y parte de un pie por congelación. Era un hombre que se ganaba la vida con las manos. Casi ningún periódico puso su nombre en el titular.
+
+Fuera de la montaña, las dos querían lo mismo. Peck llevó en 1911 una bandera por el voto femenino a otra cumbre peruana, el Coropuna. Workman posó en el Karakórum, a más de 6.000 metros, con un cartel que pedía votos para las mujeres. Juntas habrían hecho un buen retrato. No hay señal de que lo intentaran.
+# err
+**Que Peck subió la montaña más alta del Perú.** Subió el pico norte. El sur, más de cien metros más alto, no se alcanzó hasta 1932.
+
+**Que mintió.** Avisó de que era una estimación. Se equivocó en la cuenta, no inventó la subida.
+== fr
+titulo: Peck contre Workman : quelle est la hauteur du Huascarán ?
+pergunta: Qui détenait le record d’altitude féminin ?
+seo: Peck contre Workman : la bataille d’un record
+desc: Annie Peck gravit le Huascarán en 1908 et croit tenir le record d’altitude. Fanny Bullock Workman paie des ingénieurs pour mesurer la montagne. Le résultat.
+area: Andes
+a: Annie Smith Peck (1850 à 1935), professeure et alpiniste américaine
+fa: Le Huascarán dépasse peut-être 7 000 mètres, et dans ce cas personne en Amérique n’est monté plus haut que moi.
+b: Fanny Bullock Workman (1859 à 1925), exploratrice et alpiniste américaine
+fb: Une altitude ne se devine pas : elle se mesure, et la mesure dit qui est monté le plus haut.
+lugar: Cordillère Blanche, Pérou
+anos: 1908 à 1911
+dec: Une triangulation faite par des ingénieurs français et payée par Workman : le sommet nord s’est trouvé vers 6 650 mètres
+tl: 1906 : Fanny Bullock Workman gravit le Pinnacle Peak, 6 930 mètres
+tl: 1908 : le 2 septembre, Annie Peck atteint le sommet nord du Huascarán avec Rudolf Taugwalder et Gabriel Zumtaugwald
+tl: 1909 : Workman envoie des ingénieurs français au Pérou pour mesurer la montagne
+tl: 1911 : Peck publie le livre où elle répond à sa rivale
+tl: 1932 : une expédition allemande et autrichienne gravit le sommet sud, le plus haut
+# cena
+Pérou, 2 septembre 1908. Le vent ne laisse personne se tenir droit. Annie Smith Peck, 57 ans, professeure de langues anciennes, est presque au sommet nord du Huascarán. Elle porte un masque de laine avec une moustache peinte, parce que le magasin n’en avait pas d’autre. C’est sa sixième tentative en quelques années.
+
+Elle veut mesurer l’altitude. L’appareil demande de l’eau bouillante, et par ce vent rien ne s’allume. Ils renoncent. Le guide Rudolf Taugwalder a déjà perdu une moufle, et ses mains se raidissent.
+
+Peck redescend sans le chiffre. Il lui faudra faire le calcul de tête.
+# a
+Peck vivait de cours et de conférences et rassemblait peu à peu l’argent de chaque voyage. Elle n’aimait pas qu’on l’appelle femme alpiniste : elle était alpiniste, voilà tout. Elle connaissait la hauteur mesurée au dernier camp et estima le reste. Le sommet, pensait-elle, pouvait avoir 7 300 mètres. Il dépassait alors toute montagne gravie par une femme, et peut-être par quiconque en Amérique. Dans son livre, elle prit soin d’écrire qu’il s’agissait d’une estimation et qu’elle attendait une mesure. Les journaux, eux, ne prirent aucun soin.
+# b
+Workman était riche, organisée et exigeante. Elle payait ses propres expéditions. Elle avait exploré des glaciers de l’Himalaya et du Karakoram avec son mari, toujours avec des topographes dans l’équipe. En 1906, elle avait gravi le Pinnacle Peak, qu’elle situait à 7 100 mètres. Elle refusa de perdre le record pour un calcul fait de tête. Elle engagea des ingénieurs français, les envoya au Pérou et demanda une triangulation : des angles relevés de plusieurs points de la vallée, à des distances connues. C’est ainsi qu’on mesure une montagne sans y monter.
+# dec
+Le résultat tomba en 1909. Le sommet nord, où Peck s’était tenue, avait environ 6 650 mètres. Le sud, plus haut, près de 6 760. Peck s’était trompée d’environ 600 mètres. Le record resta à Workman.
+
+Le travail était bon. Il s’accorde avec les mesures modernes, qui donnent environ 6 650 mètres au sommet nord et près de 6 770 au sud. Sur ce point, rien à discuter : Peck avait tort, et Workman avait raison de dire qu’une altitude se mesure.
+
+Mais la même règle coupe des deux côtés. Le Pinnacle Peak, que Workman annonçait à 7 100 mètres, en a 6 930 selon les chiffres d’aujourd’hui. Elle aussi avait compté des mètres en trop, seulement moins.
+# sob
+La mesure coûta 13 000 dollars. Peck répondit avec ironie : c’était beaucoup pour trianguler une seule montagne qu’elle avait gravie pour 3 000. Combien d’expéditions aurait-on pu payer avec cela ?
+
+Le record a masqué ce que l’ascension avait de grand et de triste. Peck a réussi la première d’un des plus hauts sommets des Andes. Et Rudolf Taugwalder a perdu presque toute une main et une partie d’un pied à cause des gelures. C’était un homme qui gagnait sa vie avec ses mains. Presque aucun journal n’a mis son nom dans le titre.
+
+Hors de la montagne, les deux femmes voulaient la même chose. En 1911, Peck porta une bannière pour le vote des femmes sur un autre sommet péruvien, le Coropuna. Workman posa dans le Karakoram, à plus de 6 000 mètres, avec une pancarte qui réclamait la même chose. Ensemble, elles auraient fait un beau portrait. Rien n’indique qu’elles aient essayé.
+# err
+**Que Peck a gravi la plus haute montagne du Pérou.** Elle a gravi le sommet nord. Le sud, plus haut de plus de cent mètres, ne fut atteint qu’en 1932.
+
+**Qu’elle a menti.** Elle avait dit que c’était une estimation. Elle s’est trompée de calcul, elle n’a pas inventé l’ascension.

@@ -1,0 +1,197 @@
+fim: pedacos
+class: mar direitos|e5|eu an
+img: Gall–Peters projection SW.jpg | Strebe, 2011 | CC BY-SA 3.0 | 2058 x 1314 | l
+uso: lado A e abertura: o mundo na projeção de Gall e Peters, com as áreas certas e as formas esticadas | side A and opening: the world on the Gall-Peters projection, with true areas and stretched shapes | lado A y apertura: el mundo en la proyección de Gall y Peters, con áreas exactas y formas estiradas | côté A et ouverture : le monde selon la projection de Gall et Peters, aux surfaces justes et aux formes étirées
+img: Mercator projection SW.jpg | Strebe, 2011 | CC BY-SA 3.0 | 6930 x 5870 | l
+uso: corpo: o mundo na projeção de Mercator, com o norte inchado | body: the world on the Mercator projection, with the far north swollen | cuerpo: el mundo en la proyección de Mercator, con el norte hinchado | corps : le monde selon la projection de Mercator, au nord gonflé
+falta: Não procurei retrato livre de Peters nem de Robinson. Os dois mapas, lado a lado, contam melhor a história.
+src: https://en.wikipedia.org/wiki/Gall%E2%80%93Peters_projection | A projeção, Gall em 1855, a resolução contra mapas retangulares, Boston e a votação de 2026 na ONU | The projection, Gall in 1855, the resolution against rectangular maps, Boston and the 2026 UN vote | La proyección, Gall en 1855, la resolución contra los mapas rectangulares, Boston y el voto de 2026 en la ONU | La projection, Gall en 1855, la résolution contre les cartes rectangulaires, Boston et le vote de 2026 à l’ONU | Wikipedia
+src: https://go.owu.edu/~jbkrygier/krygier_html/geog_222/geog_222_lo/geog_222_lo17.html | A controvérsia e as palavras de Robinson | The controversy and Robinson’s words | La controversia y las palabras de Robinson | La controverse et les mots de Robinson | Ohio Wesleyan University
+src: https://ica-abs.copernicus.org/articles/3/75/2021/ica-abs-3-75-2021.pdf | A coletiva de Bonn e a reação dos cartógrafos alemães | The Bonn press conference and the reaction of German cartographers | La rueda de prensa de Bonn y la reacción de los cartógrafos alemanes | La conférence de presse de Bonn et la réaction des cartographes allemands | International Cartographic Association
+src: https://uni-due.de/imperia/md/content/inkur/nr_magazin_14_2012_04.pdf | Peters, o "anti-Mercator", em alemão | Peters, the “anti-Mercator”, in German | Peters, el “anti-Mercator”, en alemán | Peters, l’« anti-Mercator », en allemand | Universität Duisburg-Essen
+src: https://www.newint.org/features/1989/03/05/wars/ | Por que grupos do Terceiro Mundo adotaram o mapa, e os defeitos dele | Why Third World groups took up the map, and its flaws | Por qué los grupos del Tercer Mundo adoptaron el mapa, y sus defectos | Pourquoi des groupes du tiers-monde ont adopté la carte, et ses défauts | New Internationalist
+src: https://press.un.org/en/2026/ga12779.doc.htm | A votação de 4 de setembro de 2026 | The vote of 4 September 2026 | La votación del 4 de septiembre de 2026 | Le vote du 4 septembre 2026 | Nações Unidas
+go: /explorers/gerardus-mercator | O dono do mapa que Peters atacou: [Gerardus Mercator]. | The man behind the map Peters attacked: [Gerardus Mercator]. | El autor del mapa que Peters atacó: [Gerardus Mercator]. | L’auteur de la carte attaquée par Peters : [Gérard Mercator].
+go: /explorers/eratosthenes | Quem mediu a Terra antes de a desenharem plana: [Eratóstenes]. | The man who measured the Earth long before: [Eratosthenes]. | Quien midió la Tierra mucho antes: [Eratóstenes]. | Celui qui mesura la Terre bien avant : [Ératosthène].
+mapv: 9,40,0.6 | Onde o mapa de Peters foi apresentado à imprensa. | Where Peters presented his map to the press. | Donde Peters presentó su mapa a la prensa. | Là où Peters présenta sa carte à la presse.
+map: 50.7374,7.0982,cid | Bonn, Alemanha | Bonn, Germany | Bonn, Alemania | Bonn, Allemagne | maio de 1973 | May 1973 | mayo de 1973 | mai 1973 | Arno Peters mostra aos jornalistas um mapa em que a África aparece com o seu tamanho de verdade. | Arno Peters shows reporters a map on which Africa appears at its true size. | Arno Peters muestra a los periodistas un mapa en el que África aparece con su tamaño real. | Arno Peters montre aux journalistes une carte où l’Afrique a sa vraie taille.
+== pt
+titulo: Peters x Robinson: qual mapa-múndi é justo?
+pergunta: O mapa da escola diminui a África?
+seo: O mapa-múndi mente? Peters x Robinson
+desc: Arno Peters mostrou em 1973 um mapa com a África no tamanho certo. O cartógrafo Arthur Robinson disse que era propaganda. Os dois tinham um pedaço da razão.
+area: mapas
+a: Arno Peters (1916 a 2002), historiador alemão
+fa: Um mapa justo dá a cada país o tamanho que ele tem.
+b: Arthur Robinson (1915 a 2004), cartógrafo, professor nos Estados Unidos
+fb: Nenhum mapa plano é o certo; cada um serve para uma coisa, e vender um só como verdade engana o público.
+lugar: Bonn e Madison
+anos: 1973 a 1990
+dec: A geometria: numa folha plana dá para guardar as áreas ou as formas, nunca tudo ao mesmo tempo
+tl: 1569: Gerardus Mercator publica um mapa feito para navegar
+tl: 1855: o pastor escocês James Gall apresenta em Glasgow a projeção que Peters usaria
+tl: 1973: Peters mostra o seu mapa em Bonn
+tl: 1986: um folheto de Robinson usa o nome "Gall-Peters"
+tl: 1989: sete entidades de geografia pedem o fim de todos os mapas-múndi retangulares
+tl: 2017: escolas públicas de Boston começam a usar o mapa de Peters
+# cena
+Bonn, então capital da Alemanha Ocidental, maio de 1973. Um historiador chama a imprensa para mostrar um mapa. Os jornalistas olham e estranham. A Europa encolheu e subiu para um canto. A África desce pelo meio da folha, comprida, enorme. A América do Sul parece ter sido puxada pelos dois lados, como massa de pão.
+
+Arno Peters explica: vocês estranham porque passaram a vida olhando para o mapa errado. No mapa de sempre, o de Mercator, os países ricos do norte aparecem inchados. O dele devolve o tamanho a quem perdeu.
+
+A notícia corre. Nas universidades, os cartógrafos leem os jornais e ficam furiosos.
+# a
+Peters não era cartógrafo. Tinha estudado história e queria contar a do mundo inteiro, não só a da Europa. Notou que o mapa mais visto nas paredes aumentava as terras perto dos polos. Para ele, isso ensinava, sem palavras, que uns países valem mais que outros. A saída era um mapa em que um centímetro quadrado vale o mesmo em qualquer lugar. Igrejas e grupos de ajuda ao que se chamava Terceiro Mundo gostaram da ideia.
+# b
+Robinson passou a vida ensinando a fazer mapas e desenhou uma projeção que leva o nome dele. Dizia o que todo cartógrafo aprende cedo: a Terra é redonda, o papel é plano, e alguma coisa sempre se deforma. Em Mercator, são as áreas. Em Peters, são as formas. Ele comparou os continentes do mapa novo a ceroulas molhadas, penduradas para secar no Círculo Ártico. E não aceitava que o público fosse levado a escolher entre só dois mapas.
+# dec
+A matemática não mudou de lado durante a briga. O mapa de Peters mostra mesmo as áreas certas. Nisso ele tinha razão, e a crítica ao uso de Mercator na sala de aula também era boa. Mercator fez o seu mapa em 1569 para marinheiros: nele, um rumo fixo da bússola vira uma linha reta. Isso é ótimo num navio e ruim numa parede de escola.
+
+Mas Peters errou em pontos que qualquer um podia conferir. Disse que o mapa era invenção sua. James Gall tinha apresentado a mesma projeção em Glasgow, em 1855. Disse que era o único mapa de áreas iguais. Já havia vários. E a África, que ele queria tratar com justiça, saiu comprida e magra. As formas só ficam corretas perto dos 45 graus de latitude, que passam justamente pela Europa, e não pela África.
+
+Em 1989, sete entidades de geografia da América do Norte deram uma resposta que não agradava a nenhum dos dois mapas: nada de mapas-múndi retangulares, nem Mercator, nem Peters.
+# sob
+Robinson venceu no debate técnico e perdeu na rua. Os cartógrafos sabiam havia muito tempo que Mercator não servia para comparar países, mas quase ninguém de fora tinha ouvido. Foi preciso um historiador teimoso, com um mapa feio e uma boa frase, para o assunto chegar às escolas. Mais de 80 milhões de cópias do mapa de Peters foram distribuídas.
+
+Hoje a conversa anda por um terceiro caminho: mapas que guardam as áreas sem esticar tanto as formas, como o Equal Earth, criado em 2018. Em 2026, a Assembleia Geral da ONU aprovou uma resolução que incentiva trocar o Mercator por mapas de áreas iguais.
+
+O que segue em aberto é uma escolha, não uma conta: o que queremos que um aluno veja primeiro.
+# err
+**Que Mercator quis diminuir a África.** O mapa dele foi feito para navegar, como diz o próprio título. O inchaço do norte é efeito da conta, não de um plano.
+
+**Que o mapa de Peters é "o verdadeiro".** Ele acerta o tamanho e erra a forma. Só o globo acerta os dois.
+== en
+titulo: Peters vs. Robinson: which world map is fair?
+pergunta: Does the classroom map shrink Africa?
+seo: Does the world map lie? Peters vs. Robinson
+desc: In 1973 Arno Peters showed a map with Africa at its true size. Cartographer Arthur Robinson called it misleading. Each of them had hold of part of the truth.
+area: maps
+a: Arno Peters (1916 to 2002), German historian
+fa: A fair map gives every country the size it really has.
+b: Arthur Robinson (1915 to 2004), cartographer, professor in the United States
+fb: No flat map is the right one; each has its use, and selling a single one as the truth misleads people.
+lugar: Bonn and Madison
+anos: 1973 to 1990
+dec: Geometry: a flat sheet can keep areas or shapes, never everything at once
+tl: 1569: Gerardus Mercator publishes a map made for sailors
+tl: 1855: Scottish clergyman James Gall presents in Glasgow the projection Peters would use
+tl: 1973: Peters shows his map in Bonn
+tl: 1986: a pamphlet by Robinson uses the name “Gall-Peters”
+tl: 1989: seven geography organisations call for an end to all rectangular world maps
+tl: 2017: public schools in Boston start using the Peters map
+# cena
+Bonn, then the capital of West Germany, May 1973. A historian has called the press to show them a map. The reporters look and frown. Europe has shrunk into a corner at the top. Africa runs down the middle of the sheet, long and enormous. South America seems to have been pulled at both ends, like dough.
+
+Arno Peters explains: it looks odd because you have spent your lives looking at the wrong map. On the usual one, Mercator’s, the rich countries of the north are swollen. His gives back the size that others lost.
+
+The news travels. In the universities, cartographers read the papers and are furious.
+# a
+Peters was not a cartographer. He had studied history and wanted to tell the whole world’s, not only Europe’s. He noticed that the map seen on most walls enlarged the lands near the poles. To him, this taught without a word that some countries matter more than others. The answer was a map on which a square centimetre is worth the same everywhere. Churches and groups working with what was then called the Third World liked the idea.
+# b
+Robinson spent his life teaching people to make maps, and designed a projection that carries his name. He said what every cartographer learns early: the Earth is round, paper is flat, and something always gets bent. In Mercator it is the areas. In Peters it is the shapes. He compared the continents on the new map to wet long johns hung out to dry on the Arctic Circle. And he would not accept that the public should be made to choose between just two maps.
+# dec
+The mathematics did not change sides during the quarrel. The Peters map really does show true areas. He was right about that, and his criticism of Mercator in the classroom was sound as well. Mercator made his map in 1569 for sailors: on it, a constant compass course becomes a straight line. That is excellent on a ship and poor on a school wall.
+
+But Peters was wrong on points anyone could check. He said the map was his own invention. James Gall had presented the same projection in Glasgow in 1855. He said it was the only equal-area map. There were already several. And Africa, which he wanted to treat fairly, came out long and thin. Shapes are right only near latitude 45 degrees, which runs through Europe and nowhere near Africa.
+
+In 1989 seven geography organisations in North America gave an answer that suited neither map: no rectangular world maps at all, neither Mercator nor Peters.
+# sob
+Robinson won the technical debate and lost the street. Cartographers had long known that Mercator was no good for comparing countries, but hardly anyone outside had heard. It took a stubborn historian with an ugly map and a good line to carry the matter into schools. More than 80 million copies of the Peters map have been distributed.
+
+Today the conversation is taking a third road: maps that keep areas true without stretching shapes so much, such as Equal Earth, created in 2018. In 2026 the UN General Assembly passed a resolution encouraging a move from Mercator to equal-area maps.
+
+What is still open is a choice, not a sum: what do we want a pupil to see first?
+# err
+**That Mercator set out to shrink Africa.** His map was made for navigation, as its own title says. The swollen north comes from the arithmetic, not from a plan.
+
+**That the Peters map is “the true one”.** It gets size right and shape wrong. Only a globe gets both.
+== es
+titulo: Peters contra Robinson: ¿qué mapamundi es justo?
+pergunta: ¿El mapa de la escuela encoge África?
+seo: ¿Miente el mapamundi? Peters contra Robinson
+desc: Arno Peters mostró en 1973 un mapa con África en su tamaño real. El cartógrafo Arthur Robinson dijo que engañaba. Cada uno tenía parte de razón.
+area: mapas
+a: Arno Peters (1916 a 2002), historiador alemán
+fa: Un mapa justo da a cada país el tamaño que tiene.
+b: Arthur Robinson (1915 a 2004), cartógrafo, profesor en Estados Unidos
+fb: Ningún mapa plano es el correcto; cada uno sirve para algo, y vender uno solo como la verdad engaña al público.
+lugar: Bonn y Madison
+anos: 1973 a 1990
+dec: La geometría: en una hoja plana se pueden conservar las áreas o las formas, nunca todo a la vez
+tl: 1569: Gerardus Mercator publica un mapa hecho para navegar
+tl: 1855: el pastor escocés James Gall presenta en Glasgow la proyección que usaría Peters
+tl: 1973: Peters muestra su mapa en Bonn
+tl: 1986: un folleto de Robinson usa el nombre “Gall-Peters”
+tl: 1989: siete entidades de geografía piden el fin de todos los mapamundis rectangulares
+tl: 2017: las escuelas públicas de Boston empiezan a usar el mapa de Peters
+# cena
+Bonn, entonces capital de Alemania Occidental, mayo de 1973. Un historiador convoca a la prensa para mostrar un mapa. Los periodistas miran y se extrañan. Europa se ha encogido y ha subido a un rincón. África baja por el centro de la hoja, larga, enorme. América del Sur parece estirada por los dos extremos, como masa de pan.
+
+Arno Peters explica: les parece raro porque han pasado la vida mirando el mapa equivocado. En el de siempre, el de Mercator, los países ricos del norte salen hinchados. El suyo devuelve el tamaño a quienes lo perdieron.
+
+La noticia corre. En las universidades, los cartógrafos leen los periódicos y se enfurecen.
+# a
+Peters no era cartógrafo. Había estudiado historia y quería contar la del mundo entero, no solo la de Europa. Notó que el mapa más visto en las paredes agrandaba las tierras cercanas a los polos. Para él, eso enseñaba sin palabras que unos países valen más que otros. La salida era un mapa en el que un centímetro cuadrado valiera lo mismo en todas partes. A las iglesias y a los grupos de ayuda a lo que se llamaba Tercer Mundo les gustó la idea.
+# b
+Robinson pasó la vida enseñando a hacer mapas y diseñó una proyección que lleva su nombre. Decía lo que todo cartógrafo aprende pronto: la Tierra es redonda, el papel es plano y algo siempre se deforma. En Mercator son las áreas. En Peters, las formas. Comparó los continentes del mapa nuevo con unos calzones largos mojados, tendidos a secar en el Círculo Polar Ártico. Y no aceptaba que se llevara al público a elegir entre solo dos mapas.
+# dec
+La matemática no cambió de bando durante la pelea. El mapa de Peters muestra de verdad las áreas correctas. En eso tenía razón, y su crítica al uso de Mercator en clase también era buena. Mercator hizo su mapa en 1569 para marineros: en él, un rumbo fijo de la brújula es una línea recta. Eso es estupendo en un barco y malo en la pared de una escuela.
+
+Pero Peters se equivocó en puntos que cualquiera podía comprobar. Dijo que el mapa era invento suyo. James Gall había presentado la misma proyección en Glasgow, en 1855. Dijo que era el único mapa de áreas iguales. Ya había varios. Y África, a la que quería tratar con justicia, salió larga y flaca. Las formas solo son correctas cerca de los 45 grados de latitud, que pasan justamente por Europa y no por África.
+
+En 1989, siete entidades de geografía de América del Norte dieron una respuesta que no favorecía a ninguno de los dos mapas: nada de mapamundis rectangulares, ni Mercator ni Peters.
+# sob
+Robinson ganó el debate técnico y perdió en la calle. Los cartógrafos sabían desde hacía mucho que Mercator no servía para comparar países, pero casi nadie de fuera lo había oído. Hizo falta un historiador terco, con un mapa feo y una buena frase, para que el asunto llegara a las escuelas. Se han distribuido más de 80 millones de copias del mapa de Peters.
+
+Hoy la conversación va por un tercer camino: mapas que conservan las áreas sin estirar tanto las formas, como el Equal Earth, creado en 2018. En 2026, la Asamblea General de la ONU aprobó una resolución que anima a cambiar Mercator por mapas de áreas iguales.
+
+Lo que sigue abierto es una elección, no una cuenta: qué queremos que un alumno vea primero.
+# err
+**Que Mercator quiso encoger África.** Su mapa se hizo para navegar, como dice el propio título. La hinchazón del norte sale de la cuenta, no de un plan.
+
+**Que el mapa de Peters es “el verdadero”.** Acierta en el tamaño y falla en la forma. Solo el globo acierta en las dos cosas.
+== fr
+titulo: Peters contre Robinson : quelle carte du monde est juste ?
+pergunta: La carte de l’école rapetisse-t-elle l’Afrique ?
+seo: La carte du monde ment-elle ? Peters et Robinson
+desc: En 1973, Arno Peters montre une carte où l’Afrique a sa vraie taille. Le cartographe Arthur Robinson la juge trompeuse. Chacun avait en partie raison.
+area: cartes
+a: Arno Peters (1916 à 2002), historien allemand
+fa: Une carte juste donne à chaque pays la taille qu’il a vraiment.
+b: Arthur Robinson (1915 à 2004), cartographe, professeur aux États-Unis
+fb: Aucune carte plane n’est la bonne ; chacune a son usage, et en vendre une seule comme la vérité trompe le public.
+lugar: Bonn et Madison
+anos: 1973 à 1990
+dec: La géométrie : sur une feuille plane, on peut garder les surfaces ou les formes, jamais tout à la fois
+tl: 1569 : Gérard Mercator publie une carte faite pour naviguer
+tl: 1855 : le pasteur écossais James Gall présente à Glasgow la projection que Peters utilisera
+tl: 1973 : Peters montre sa carte à Bonn
+tl: 1986 : une brochure de Robinson emploie le nom « Gall-Peters »
+tl: 1989 : sept organisations de géographie demandent la fin de toutes les cartes du monde rectangulaires
+tl: 2017 : les écoles publiques de Boston commencent à utiliser la carte de Peters
+# cena
+Bonn, alors capitale de l’Allemagne de l’Ouest, mai 1973. Un historien convoque la presse pour montrer une carte. Les journalistes regardent, perplexes. L’Europe a rétréci et s’est réfugiée dans un coin, en haut. L’Afrique descend au milieu de la feuille, longue, immense. L’Amérique du Sud semble avoir été tirée par les deux bouts, comme une pâte à pain.
+
+Arno Peters explique : cela vous étonne parce que vous avez passé votre vie devant la mauvaise carte. Sur la carte habituelle, celle de Mercator, les pays riches du nord sont gonflés. La sienne rend leur taille à ceux qui l’ont perdue.
+
+La nouvelle circule. Dans les universités, les cartographes lisent les journaux et enragent.
+# a
+Peters n’était pas cartographe. Il avait étudié l’histoire et voulait raconter celle du monde entier, pas seulement celle de l’Europe. Il remarqua que la carte la plus accrochée aux murs agrandissait les terres proches des pôles. Pour lui, elle enseignait sans un mot que certains pays comptent plus que d’autres. La solution : une carte où un centimètre carré vaut la même chose partout. Des Églises et des groupes d’aide à ce qu’on appelait le tiers-monde aimèrent l’idée.
+# b
+Robinson passa sa vie à enseigner la fabrication des cartes et dessina une projection qui porte son nom. Il disait ce que tout cartographe apprend tôt : la Terre est ronde, le papier est plat, et quelque chose se déforme toujours. Chez Mercator, ce sont les surfaces. Chez Peters, les formes. Il compara les continents de la nouvelle carte à des caleçons longs mouillés, mis à sécher sur le cercle polaire. Et il refusait que l’on pousse le public à choisir entre deux cartes seulement.
+# dec
+Les mathématiques n’ont pas changé de camp pendant la querelle. La carte de Peters montre bel et bien les surfaces exactes. Là-dessus, il avait raison, et sa critique de Mercator en classe était bonne aussi. Mercator avait fait sa carte en 1569 pour les marins : un cap constant à la boussole y devient une ligne droite. C’est excellent sur un navire et mauvais sur le mur d’une école.
+
+Mais Peters s’est trompé sur des points que chacun pouvait vérifier. Il disait avoir inventé cette carte. James Gall avait présenté la même projection à Glasgow en 1855. Il disait que c’était la seule carte à surfaces égales. Il y en avait déjà plusieurs. Et l’Afrique, à qui il voulait rendre justice, en sortait longue et maigre. Les formes ne sont justes que vers 45 degrés de latitude, une ligne qui traverse l’Europe et non l’Afrique.
+
+En 1989, sept organisations de géographie d’Amérique du Nord donnèrent une réponse qui n’arrangeait aucune des deux cartes : plus de cartes du monde rectangulaires, ni Mercator, ni Peters.
+# sob
+Robinson a gagné le débat technique et perdu dans la rue. Les cartographes savaient depuis longtemps que Mercator ne valait rien pour comparer des pays, mais presque personne d’autre ne l’avait entendu. Il a fallu un historien têtu, avec une carte laide et une bonne formule, pour que le sujet arrive dans les écoles. Plus de 80 millions d’exemplaires de la carte de Peters ont été distribués.
+
+Aujourd’hui, la discussion suit une troisième voie : des cartes qui gardent les surfaces sans trop étirer les formes, comme Equal Earth, créée en 2018. En 2026, l’Assemblée générale de l’ONU a adopté une résolution qui encourage à remplacer Mercator par des cartes à surfaces égales.
+
+Ce qui reste ouvert, c’est un choix et non un calcul : que voulons-nous qu’un élève voie en premier ?
+# err
+**Que Mercator a voulu rapetisser l’Afrique.** Sa carte était faite pour naviguer, comme le dit son titre. Le gonflement du nord vient du calcul, pas d’un projet.
+
+**Que la carte de Peters est « la vraie ».** Elle a la bonne taille et la mauvaise forme. Seul le globe a les deux.

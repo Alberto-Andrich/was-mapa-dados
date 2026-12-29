@@ -1,0 +1,202 @@
+fim: pedacos
+class: povos|e1|br eu
+img: André Thevet.jpg | autor não indicado, gravura antiga | Domínio público pela idade | 309 x 357 na versão antiga; atual a conferir | d
+uso: lado A: retrato antigo de André Thevet | side A: an old portrait of André Thevet | lado A: retrato antiguo de André Thevet | côté A : portrait ancien d’André Thevet
+img: LA FRANCE ANTARCTIQVE autrement LE RIO IANEIRO Tirée des Voyages que Villegagnon, et Jean de Leri ont faits au BRESIL Les Années 1557. et 1558.png | autor não indicado, século 17 | Domínio público pela idade | 3904 x 2871 | d
+uso: abertura: mapa antigo da França Antártica, na baía de Guanabara, feito a partir dos relatos de Villegagnon e Léry | opening: an old map of France Antarctique in Guanabara Bay, drawn from the accounts of Villegagnon and Léry | apertura: mapa antiguo de la Francia Antártica, en la bahía de Guanabara, hecho a partir de los relatos de Villegagnon y Léry | ouverture : carte ancienne de la France antarctique, dans la baie de Guanabara, d’après les récits de Villegagnon et de Léry
+img: Nana Thevet 1557 89v.png | André Thevet, 1557 | Domínio público | 3433 x 5075 | d
+uso: corpo: o abacaxi no livro de Thevet | body: the pineapple in Thevet’s book | cuerpo: la piña en el libro de Thevet | corps : l’ananas dans le livre de Thevet
+falta: Não achei retrato confirmado de Léry. As gravuras com pessoas nuas ou com cenas de antropofagia não devem ser usadas.
+src: https://revistas.usp.br/opiniaes/article/download/114791/112525/208938 | A querela, as acusações e o plágio | The quarrel, the charges and the plagiarism | La disputa, las acusaciones y el plagio | La querelle, les accusations et le plagiat | Revista Opiniães, USP
+src: https://halshs.archives-ouvertes.fr/hal-00718713v1/file/Encyclo_2012_Carolina_Martinez.pdf | Os dois livros comparados por uma historiadora argentina | The two books compared by an Argentine historian | Los dos libros comparados por una historiadora argentina | Les deux livres comparés par une historienne argentine | Carolina Martínez, HAL
+src: https://en.wikipedia.org/wiki/The_New_Found_World,_or_Antarctike | As dez semanas de Thevet no Rio | Thevet’s ten weeks in Rio | Las diez semanas de Thevet en Río | Les dix semaines de Thevet à Rio | Wikipedia
+src: https://www.dbd.puc-rio.br/brasil500INGLES/texto_capa28.html | Por que Léry escreveu | Why Léry wrote | Por qué escribió Léry | Pourquoi Léry a écrit | PUC-Rio
+src: https://explore.lib.virginia.edu/exhibits/show/renaissance-in-print/travelnarratives/lery | A primeira edição de 1578 | The first edition of 1578 | La primera edición de 1578 | La première édition de 1578 | University of Virginia
+go: /mishaps/hans-staden-lunch | Outro europeu entre os Tupinambás na mesma época: [Hans Staden]. | Another European among the Tupinambá in the same years: [Hans Staden]. | Otro europeo entre los tupinambás en la misma época: [Hans Staden]. | Un autre Européen chez les Tupinambas à la même époque : [Hans Staden].
+go: /duel-of-ideas/sepulveda-las-casas-valladolid | A outra grande discussão do século: [Sepúlveda e Las Casas em Valladolid]. | The century’s other great argument: [Sepúlveda and Las Casas at Valladolid]. | La otra gran discusión del siglo: [Sepúlveda y Las Casas en Valladolid]. | L’autre grand débat du siècle : [Sepúlveda et Las Casas à Valladolid].
+mapv: -43.15,-22.9,5 | A baía onde os dois estiveram. | The bay both men visited. | La bahía donde estuvieron los dos. | La baie où tous deux séjournèrent.
+map: -22.9165,-43.1570,poi | Forte Coligny, baía de Guanabara | Fort Coligny, Guanabara Bay | Fuerte Coligny, bahía de Guanabara | Fort Coligny, baie de Guanabara | 1555 a 1560 | 1555 to 1560 | 1555 a 1560 | 1555 à 1560 | A colônia francesa ficava nesta ilha. Thevet passou cerca de dez semanas; Léry, uns dez meses na região. | The French colony stood on this island. Thevet stayed about ten weeks; Léry spent some ten months in the area. | La colonia francesa estaba en esta isla. Thevet pasó unas diez semanas; Léry, unos diez meses en la zona. | La colonie française se trouvait sur cette île. Thevet y resta dix semaines ; Léry passa une dizaine de mois dans la région.
+== pt
+titulo: Thevet x Léry: quem contou direito o Rio de 1555?
+pergunta: Em qual viajante dá para confiar?
+seo: Thevet x Léry: quem disse a verdade sobre o Brasil?
+desc: André Thevet passou dez semanas no Rio e escreveu sobre o mundo inteiro. Jean de Léry viveu meses ao lado dos Tupinambás e o chamou de mentiroso. E você?
+area: Rio de Janeiro
+a: André Thevet (1516 a 1590), frade franciscano e cosmógrafo do rei da França
+fa: Quem conhece o mundo todo, e consulta quem esteve lá, pode explicar qualquer terra.
+b: Jean de Léry (cerca de 1534 a 1613), sapateiro e depois pastor calvinista
+fb: Só descreve bem um povo quem viveu com ele, e quem não viu deve dizer que não viu.
+lugar: baía de Guanabara
+anos: 1555 a 1578
+dec: A comparação dos dois livros: Léry observou melhor e corrigiu erros, mas também copiou, e hoje os dois são lidos juntos
+tl: 1555: em novembro, Thevet chega à colônia francesa na Guanabara
+tl: 1557: Léry desembarca; Thevet publica "As singularidades da França Antártica"
+tl: 1560: os portugueses tomam o forte francês
+tl: 1575: Thevet publica a "Cosmografia universal" e culpa os calvinistas pelo fracasso
+tl: 1578: Léry responde com "Viagem à terra do Brasil"
+# cena
+Baía de Guanabara, 1557. Um sapateiro francês de vinte e poucos anos está numa aldeia tupinambá, sem casa e quase sem nada. O chefe da colônia, Villegagnon, brigou com os calvinistas por causa da missa e os mandou embora da ilha. São os indígenas que lhes dão comida.
+
+Jean de Léry pergunta o nome das coisas. Aprende a dizer mandioca, papagaio, rede. Repara em como as mães cuidam dos filhos, em como as pessoas choram para receber um amigo. Anota o que pode com tinta de pau-brasil.
+
+Em Paris, enquanto isso, já está à venda um livro sobre aquela terra. O autor, André Thevet, tinha ficado ali umas dez semanas, boa parte delas de cama.
+# a
+Thevet era frade, viajado, com passagem pelo Oriente, e virou cosmógrafo do rei. Sua profissão era juntar o mundo num livro. Para isso, ouvia marinheiros, intérpretes e colonos, e um ajudante letrado polia o texto. O resultado tem fatos preciosos. Foi dos primeiros a descrever e mostrar em gravura o abacaxi, o caju, a mandioca, o tabaco e vários costumes dos Tupinambás. Para ele, pouco importava não ter visto tudo. Um cosmógrafo olha de cima, como quem desenha um mapa.
+# b
+Léry escreveu porque ficou furioso. Thevet pusera nos calvinistas a culpa pelo fim da colônia. O antigo sapateiro respondeu com um método: diz onde estava, quem lhe contou, o que viu com os próprios olhos e o que só ouviu. E apontou erros. Thevet descrevera na Guanabara uma cidade chamada Ville-Henri. Não havia cidade nenhuma. Como podia ter visto tanta coisa, perguntava, quem passou quase todo o tempo doente?
+# dec
+Não houve juiz, mas houve séculos de leitores com os dois livros abertos lado a lado.
+
+Em boa parte dos pontos, Léry ganhou. A cidade não existia. Seus retratos do dia a dia, das palavras e do canto dos Tupinambás batem com outras fontes da época. O antropólogo Claude Lévi-Strauss chegou ao Rio, quatro séculos depois, com o livro dele no bolso.
+
+Mas a comparação também pegou Léry. Trechos inteiros, como a descrição da preguiça e o costume de raspar as sobrancelhas, seguem de perto o livro do rival, que ele dizia desprezar. Copiar era comum entre viajantes, e ninguém punha nota de rodapé. Só que ele acusava justamente o outro de falta de honestidade.
+
+Os estudiosos de hoje são mais gentis com Thevet. Muita coisa que ele guardou, como histórias sobre a origem do mundo contadas pelos Tupinambás, não está em nenhum outro lugar. Um viu melhor. O outro recolheu mais.
+# sob
+Os dois concordavam sem perceber numa coisa rara: aquela gente merecia ser contada em detalhe. Léry foi além e usou os Tupinambás como espelho. Tinha vivido, na França, cercos e massacres entre cristãos, e escreveu que a crueldade de lá não ficava atrás do costume de comer inimigos.
+
+Nenhum dos dois perguntou aos Tupinambás se queriam aparecer. Eles morreram em grande número de doença, guerra e escravidão nas décadas seguintes. Os que vivem hoje, sobretudo no sul da Bahia, leem esses livros em busca de sua própria história.
+
+Por isso ainda vale ler os dois, com a pergunta de Léry na mão: este homem viu ou lhe contaram?
+# err
+**Que Thevet inventou tudo.** Ele errou e exagerou, mas muito do que registrou se confirma.
+
+**Que Léry era imparcial.** Ele escreveu para defender os seus, vinte anos depois da viagem e já sabendo o que queria provar. Isso não apaga o que ele viu, mas pede cuidado.
+== en
+titulo: Thevet vs. Léry: who told the truth about Rio in 1555?
+pergunta: Which traveller can you trust?
+seo: Thevet vs. Léry: who told the truth about Brazil?
+desc: André Thevet spent ten weeks in Rio and wrote about the whole world. Jean de Léry lived beside the Tupinambá and called him a liar. Whom would you trust?
+area: Rio de Janeiro
+a: André Thevet (1516 to 1590), Franciscan friar and cosmographer to the king of France
+fa: A man who knows the whole world, and consults those who were there, can explain any land.
+b: Jean de Léry (about 1534 to 1613), shoemaker and later Calvinist minister
+fb: Only someone who has lived with a people can describe them well, and if you did not see it you should say so.
+lugar: Guanabara Bay
+anos: 1555 to 1578
+dec: Comparing the two books: Léry observed better and corrected errors, but he also copied, and today both are read together
+tl: 1555: in November, Thevet reaches the French colony in Guanabara Bay
+tl: 1557: Léry lands; Thevet publishes “Les singularitez de la France antarctique”
+tl: 1560: the Portuguese take the French fort
+tl: 1575: Thevet publishes his “Cosmographie universelle” and blames the Calvinists for the failure
+tl: 1578: Léry replies with his “History of a Voyage to the Land of Brazil”
+# cena
+Guanabara Bay, 1557. A French shoemaker in his early twenties is in a Tupinambá village, homeless and with almost nothing. The head of the colony, Villegagnon, has quarrelled with the Calvinists over the Mass and sent them off the island. It is the Indigenous people who feed them.
+
+Jean de Léry asks what things are called. He learns the words for manioc, parrot, hammock. He notices how mothers look after their children, and how people weep to welcome a friend. He writes down what he can in brazilwood ink.
+
+In Paris, meanwhile, a book about that land is already on sale. Its author, André Thevet, had been there for some ten weeks, a good part of them in bed.
+# a
+Thevet was a friar, well travelled in the East, who became the king’s cosmographer. His trade was to gather the world into a book. To do so he listened to sailors, interpreters and settlers, and a learned assistant polished the text. The result holds precious facts. He was among the first to describe and picture the pineapple, the cashew, manioc, tobacco and many Tupinambá customs. That he had not seen everything himself mattered little to him. A cosmographer looks from above, like someone drawing a map.
+# b
+Léry wrote because he was furious. Thevet had blamed the Calvinists for the end of the colony. The former shoemaker answered with a method: he says where he was, who told him, what he saw with his own eyes and what he only heard. And he pointed out errors. Thevet had described a city on the bay called Ville-Henri. There was no city. How, he asked, could a man who was ill nearly all the time have seen so much?
+# dec
+There was no judge, but there have been centuries of readers with the two books open side by side.
+
+On most points Léry won. The city did not exist. His pictures of daily life, of the words and singing of the Tupinambá agree with other sources of the time. Four centuries later the anthropologist Claude Lévi-Strauss landed in Rio with Léry’s book in his pocket.
+
+But the comparison caught Léry as well. Whole passages, such as the description of the sloth and the custom of shaving the eyebrows, follow closely the book of the rival he claimed to despise. Copying was common among travellers, and nobody wrote footnotes. But he was the one accusing the other man of dishonesty.
+
+Scholars today are kinder to Thevet. Much of what he kept, such as Tupinambá stories about the origin of the world, is found nowhere else. One saw better. The other collected more.
+# sob
+Without noticing, the two agreed on something rare: these people deserved to be described in detail. Léry went further and used the Tupinambá as a mirror. In France he had lived through sieges and massacres among Christians, and he wrote that the cruelty there was no better than the custom of eating enemies.
+
+Neither man asked the Tupinambá whether they wished to appear. In the following decades they died in great numbers from disease, war and enslavement. Those who live today, mostly in the south of Bahia, read these books in search of their own history.
+
+So it is still worth reading both, with Léry’s question in hand: did this man see it, or was he told?
+# err
+**That Thevet made everything up.** He made mistakes and exaggerated, but much of what he recorded is confirmed.
+
+**That Léry was impartial.** He wrote to defend his own side, twenty years after the voyage and already knowing what he wanted to prove. That does not erase what he saw, but it calls for care.
+== es
+titulo: Thevet contra Léry: ¿quién contó bien el Río de 1555?
+pergunta: ¿En qué viajero se puede confiar?
+seo: Thevet contra Léry: ¿quién dijo la verdad?
+desc: André Thevet pasó diez semanas en Río y escribió sobre el mundo entero. Jean de Léry vivió junto a los tupinambás y lo llamó mentiroso. ¿A quién creer?
+area: Río de Janeiro
+a: André Thevet (1516 a 1590), fraile franciscano y cosmógrafo del rey de Francia
+fa: Quien conoce el mundo entero, y consulta a quien estuvo allí, puede explicar cualquier tierra.
+b: Jean de Léry (hacia 1534 a 1613), zapatero y después pastor calvinista
+fb: Solo describe bien a un pueblo quien vivió con él, y quien no vio debe decir que no vio.
+lugar: bahía de Guanabara
+anos: 1555 a 1578
+dec: La comparación de los dos libros: Léry observó mejor y corrigió errores, pero también copió, y hoy se leen juntos
+tl: 1555: en noviembre, Thevet llega a la colonia francesa de Guanabara
+tl: 1557: Léry desembarca; Thevet publica “Las singularidades de la Francia Antártica”
+tl: 1560: los portugueses toman el fuerte francés
+tl: 1575: Thevet publica la “Cosmografía universal” y culpa a los calvinistas del fracaso
+tl: 1578: Léry responde con “Historia de un viaje a la tierra del Brasil”
+# cena
+Bahía de Guanabara, 1557. Un zapatero francés de veintipocos años está en una aldea tupinambá, sin casa y casi sin nada. El jefe de la colonia, Villegagnon, se peleó con los calvinistas por la misa y los echó de la isla. Son los indígenas quienes les dan de comer.
+
+Jean de Léry pregunta el nombre de las cosas. Aprende a decir mandioca, papagayo, hamaca. Se fija en cómo las madres cuidan a sus hijos, en cómo la gente llora para recibir a un amigo. Anota lo que puede con tinta de palo de Brasil.
+
+En París, mientras tanto, ya se vende un libro sobre aquella tierra. Su autor, André Thevet, había estado allí unas diez semanas, buena parte de ellas en cama.
+# a
+Thevet era fraile, viajado, con experiencia en Oriente, y llegó a cosmógrafo del rey. Su oficio era juntar el mundo en un libro. Para eso escuchaba a marineros, intérpretes y colonos, y un ayudante letrado pulía el texto. El resultado tiene datos preciosos. Fue de los primeros en describir y mostrar en grabados la piña, el anacardo, la mandioca, el tabaco y varias costumbres de los tupinambás. Que no lo hubiera visto todo le importaba poco. Un cosmógrafo mira desde arriba, como quien dibuja un mapa.
+# b
+Léry escribió porque estaba furioso. Thevet había culpado a los calvinistas del fin de la colonia. El antiguo zapatero respondió con un método: dice dónde estaba, quién se lo contó, qué vio con sus propios ojos y qué solo oyó. Y señaló errores. Thevet había descrito en Guanabara una ciudad llamada Ville-Henri. No había ninguna ciudad. ¿Cómo pudo ver tantas cosas, preguntaba, quien pasó enfermo casi todo el tiempo?
+# dec
+No hubo juez, pero hubo siglos de lectores con los dos libros abiertos, uno junto al otro.
+
+En buena parte de los puntos ganó Léry. La ciudad no existía. Sus retratos de la vida diaria, de las palabras y del canto de los tupinambás coinciden con otras fuentes de la época. El antropólogo Claude Lévi-Strauss llegó a Río, cuatro siglos después, con su libro en el bolsillo.
+
+Pero la comparación también atrapó a Léry. Pasajes enteros, como la descripción del perezoso y la costumbre de afeitarse las cejas, siguen de cerca el libro del rival al que decía despreciar. Copiar era común entre viajeros, y nadie ponía notas al pie. Solo que era él quien acusaba al otro de falta de honradez.
+
+Los estudiosos de hoy son más amables con Thevet. Mucho de lo que guardó, como relatos tupinambás sobre el origen del mundo, no está en ningún otro lugar. Uno vio mejor. El otro recogió más.
+# sob
+Los dos coincidían sin darse cuenta en algo raro: aquella gente merecía ser contada con detalle. Léry fue más lejos y usó a los tupinambás como espejo. En Francia había vivido asedios y matanzas entre cristianos, y escribió que la crueldad de allá no se quedaba atrás de la costumbre de comer enemigos.
+
+Ninguno preguntó a los tupinambás si querían aparecer. Murieron en gran número por enfermedad, guerra y esclavitud en las décadas siguientes. Los que viven hoy, sobre todo en el sur de Bahía, leen esos libros en busca de su propia historia.
+
+Por eso aún vale la pena leer los dos, con la pregunta de Léry en la mano: ¿este hombre lo vio o se lo contaron?
+# err
+**Que Thevet lo inventó todo.** Se equivocó y exageró, pero mucho de lo que registró se confirma.
+
+**Que Léry era imparcial.** Escribió para defender a los suyos, veinte años después del viaje y sabiendo ya lo que quería probar. Eso no borra lo que vio, pero pide cuidado.
+== fr
+titulo: Thevet contre Léry : qui a bien raconté le Rio de 1555 ?
+pergunta: À quel voyageur peut-on se fier ?
+seo: Thevet contre Léry : qui disait vrai sur le Brésil ?
+desc: André Thevet passe dix semaines à Rio et écrit sur le monde entier. Jean de Léry a vécu près des Tupinambas et le traite de menteur. Qui croire ?
+area: Rio de Janeiro
+a: André Thevet (1516 à 1590), moine franciscain et cosmographe du roi de France
+fa: Celui qui connaît le monde entier, et interroge ceux qui y sont allés, peut expliquer n’importe quelle terre.
+b: Jean de Léry (vers 1534 à 1613), cordonnier puis pasteur calviniste
+fb: Seul décrit bien un peuple celui qui a vécu avec lui, et qui n’a pas vu doit dire qu’il n’a pas vu.
+lugar: baie de Guanabara
+anos: 1555 à 1578
+dec: La comparaison des deux livres : Léry a mieux observé et corrigé des erreurs, mais il a aussi copié, et on lit aujourd’hui les deux ensemble
+tl: 1555 : en novembre, Thevet arrive à la colonie française de Guanabara
+tl: 1557 : Léry débarque ; Thevet publie « Les Singularités de la France antarctique »
+tl: 1560 : les Portugais prennent le fort français
+tl: 1575 : Thevet publie la « Cosmographie universelle » et accuse les calvinistes de l’échec
+tl: 1578 : Léry répond avec l’« Histoire d’un voyage fait en la terre du Brésil »
+# cena
+Baie de Guanabara, 1557. Un cordonnier français d’une vingtaine d’années se trouve dans un village tupinamba, sans toit et presque sans rien. Le chef de la colonie, Villegagnon, s’est brouillé avec les calvinistes à propos de la messe et les a chassés de l’île. Ce sont les indigènes qui les nourrissent.
+
+Jean de Léry demande le nom des choses. Il apprend à dire manioc, perroquet, hamac. Il remarque comment les mères s’occupent des enfants, comment on pleure pour accueillir un ami. Il note ce qu’il peut, avec de l’encre de bois-brésil.
+
+À Paris, pendant ce temps, un livre sur cette terre est déjà en vente. Son auteur, André Thevet, y était resté une dizaine de semaines, dont une bonne part au lit.
+# a
+Thevet était moine, avait voyagé en Orient et devint cosmographe du roi. Son métier était de rassembler le monde dans un livre. Il écoutait donc marins, interprètes et colons, et un aide lettré polissait le texte. Le résultat contient des faits précieux. Il fut parmi les premiers à décrire et à montrer en gravure l’ananas, l’anacarde, le manioc, le tabac et bien des coutumes tupinambas. Ne pas avoir tout vu lui importait peu. Un cosmographe regarde d’en haut, comme celui qui dessine une carte.
+# b
+Léry écrivit parce qu’il était furieux. Thevet avait rejeté sur les calvinistes la fin de la colonie. L’ancien cordonnier répondit par une méthode : il dit où il était, qui lui a raconté, ce qu’il a vu de ses yeux et ce qu’il a seulement entendu. Et il releva des erreurs. Thevet avait décrit dans la baie une ville nommée Ville-Henri. Il n’y avait pas de ville. Comment, demandait-il, un homme presque toujours malade avait-il pu voir tant de choses ?
+# dec
+Il n’y eut pas de juge, mais des siècles de lecteurs, les deux livres ouverts côte à côte.
+
+Sur la plupart des points, Léry l’a emporté. La ville n’existait pas. Ses tableaux de la vie quotidienne, des mots et du chant des Tupinambas s’accordent avec d’autres sources de l’époque. Quatre siècles plus tard, l’anthropologue Claude Lévi-Strauss débarqua à Rio avec son livre en poche.
+
+Mais la comparaison a aussi pris Léry en défaut. Des passages entiers, comme la description du paresseux et la coutume de se raser les sourcils, suivent de près le livre du rival qu’il disait mépriser. Copier était courant chez les voyageurs, et personne ne mettait de notes. Mais c’était lui qui accusait l’autre de malhonnêteté.
+
+Les spécialistes d’aujourd’hui sont plus indulgents envers Thevet. Beaucoup de ce qu’il a gardé, comme des récits tupinambas sur l’origine du monde, ne se trouve nulle part ailleurs. L’un a mieux vu. L’autre a plus recueilli.
+# sob
+Sans s’en apercevoir, les deux hommes s’accordaient sur une chose rare : ces gens méritaient d’être racontés en détail. Léry alla plus loin et fit des Tupinambas un miroir. En France, il avait vécu des sièges et des massacres entre chrétiens, et il écrivit que cette cruauté valait bien la coutume de manger ses ennemis.
+
+Aucun des deux ne demanda aux Tupinambas s’ils voulaient figurer dans un livre. Ils moururent en grand nombre de maladie, de guerre et d’esclavage dans les décennies suivantes. Ceux d’aujourd’hui, surtout dans le sud de Bahia, lisent ces ouvrages pour y chercher leur propre histoire.
+
+Il vaut donc encore la peine de lire les deux, avec la question de Léry en main : cet homme a-t-il vu, ou le lui a-t-on raconté ?
+# err
+**Que Thevet a tout inventé.** Il s’est trompé et il a exagéré, mais une grande part de ce qu’il a noté se confirme.
+
+**Que Léry était impartial.** Il écrivait pour défendre les siens, vingt ans après le voyage, en sachant déjà ce qu’il voulait prouver. Cela n’efface pas ce qu’il a vu, mais invite à la prudence.

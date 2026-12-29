@@ -1,0 +1,194 @@
+fim: pedacos
+class: altos povos|e3|as
+img: Mt. Everest from Gokyo Ri November 5, 2012.jpg | Rdevany, 2012 | CC BY-SA 3.0 | 3157 x 2104 | l
+uso: abertura: o Everest visto de Gokyo Ri, no Nepal | opening: Everest seen from Gokyo Ri, Nepal | apertura: el Everest visto desde Gokyo Ri, en Nepal | ouverture : l’Everest vu du Gokyo Ri, au Népal
+img: Radhanath Sikdar, the Mathematician who calculated the height of Mount Everest.jpg | autor desconhecido | licença a conferir | 490 x 763 | n
+uso: corpo: Radhanath Sikdar, o matemático de Bengala que fez as contas | body: Radhanath Sikdar, the Bengali mathematician who did the calculations | cuerpo: Radhanath Sikdar, el matemático bengalí que hizo los cálculos | corps : Radhanath Sikdar, le mathématicien bengali qui fit les calculs
+falta: Não achei nesta busca retrato livre de Waugh nem de Hodgson.
+src: https://en.wikipedia.org/wiki/Andrew_Scott_Waugh | A carta de 1856 e as objeções ao nome | The 1856 letter and the objections to the name | La carta de 1856 y las objeciones al nombre | La lettre de 1856 et les objections au nom | Wikipedia
+src: https://www.himalayanclub.org/hj/17/14/mount-everest-its-name-and-height/ | A história do nome e o erro de Hodgson | The history of the name and Hodgson’s mistake | La historia del nombre y el error de Hodgson | L’histoire du nom et l’erreur de Hodgson | Himalayan Journal
+src: https://www.amdigital.co.uk/insights/news/no-name-intelligible-to-civilised-men-hidden-voices-in-mount-everests-nomenclature | Os nomes ignorados, com o mapa francês de 1733 | The names that were ignored, with the French map of 1733 | Los nombres ignorados, con el mapa francés de 1733 | Les noms ignorés, avec la carte française de 1733 | AM Digital
+src: https://scroll.in/article/969937/the-story-of-how-mount-everest-was-measured-and-got-its-name | A medição e Radhanath Sikdar | The measurement and Radhanath Sikdar | La medición y Radhanath Sikdar | La mesure et Radhanath Sikdar | Scroll.in
+src: https://montana.edu/everest/facts/naming.html | Sagarmatha, Qomolangma e a decisão de 1865 | Sagarmatha, Qomolangma and the 1865 decision | Sagarmatha, Qomolangma y la decisión de 1865 | Sagarmatha, Qomolangma et la décision de 1865 | Montana State University
+go: /destinations/mount-everest | A montanha: [Everest]. | The mountain: [Everest]. | La montaña: [Everest]. | La montagne : [Everest].
+go: /explorers/nain-singh | Quem mediu o Tibete às escondidas para o mesmo serviço: [Nain Singh]. | The man who measured Tibet in secret for the same survey: [Nain Singh]. | Quien midió el Tíbet a escondidas para el mismo servicio: [Nain Singh]. | Celui qui mesura le Tibet en secret pour le même service : [Nain Singh].
+go: /court-of-history/everest-first-summit-1924-or-1953 | **No Tribunal da História:** depois do nome, o topo. [Quem subiu primeiro o Everest?] | **In the Court of History:** after the name, the summit. [Who climbed Everest first?] | **En el Tribunal de la Historia:** después del nombre, la cima. [¿Quién subió primero al Everest?] | **Au Tribunal de l’Histoire :** après le nom, le sommet. [Qui a gravi l’Everest le premier ?]
+mapv: 83,28.5,2.4 | A montanha e o escritório de onde ela ganhou o nome. | The mountain, and the office that named it. | La montaña y la oficina que le puso nombre. | La montagne et le bureau qui la nomma.
+map: 27.9881,86.9250,poi | Everest, Chomolungma, Sagarmatha | Everest, Chomolungma, Sagarmatha | Everest, Chomolungma, Sagarmatha | Everest, Chomolungma, Sagarmatha | três nomes | three names | tres nombres | trois noms | O mesmo cume, chamado de um jeito em inglês, de outro em tibetano e de outro em nepali. | The same summit, called one thing in English, another in Tibetan and another in Nepali. | La misma cumbre, llamada de un modo en inglés, de otro en tibetano y de otro en nepalí. | Le même sommet, nommé d’une façon en anglais, d’une autre en tibétain, d’une autre encore en népalais.
+map: 30.3165,78.0322,cid | Dehradun, Índia | Dehradun, India | Dehradun, India | Dehradun, Inde | 1852 a 1856 | 1852 to 1856 | 1852 a 1856 | 1852 à 1856 | Uma das bases do serviço britânico de medição da Índia. | One of the bases of the British survey of India. | Una de las bases del servicio británico de medición de la India. | L’une des bases du service britannique de mesure de l’Inde.
+== pt
+titulo: Waugh x Hodgson: por que o Everest se chama Everest?
+pergunta: Quem dá nome a uma montanha?
+seo: Por que o Everest se chama Everest? Waugh x Hodgson
+desc: Em 1856, Andrew Waugh deu ao pico mais alto do mundo o nome do seu antigo chefe. Brian Hodgson disse que a montanha já tinha nome. Os dois erraram algo.
+area: Himalaia
+a: Andrew Waugh (1810 a 1878), chefe do serviço britânico de medição da Índia
+fa: Procuramos um nome local e não achamos um que todos usem; então honro quem começou o trabalho.
+b: Brian Houghton Hodgson (1800 ou 1801 a 1894), estudioso britânico que viveu mais de vinte anos no Nepal
+fb: Quem mora ao pé da montanha já deu nome a ela, e é esse que deve ficar no mapa.
+lugar: Himalaia, Índia e Londres
+anos: 1852 a 1865
+dec: Os mapas antigos e a gente do lugar: havia nome, Chomolungma, mas não era o que Hodgson propôs
+tl: 1733: um mapa feito em Paris já traz uma forma do nome tibetano
+tl: 1852: Radhanath Sikdar conclui que o Pico XV é o mais alto
+tl: 1856: em março, Waugh anuncia a altura e propõe o nome Everest
+tl: 1858: a proposta de Hodgson, Devadhunga, é recusada
+tl: 1865: a Real Sociedade Geográfica oficializa Mount Everest
+# cena
+Índia, 1852. Numa sala de contas do serviço de medição britânico, Radhanath Sikdar, matemático de Bengala, termina uma pilha de cálculos. Homens com lunetas miraram uma ponta branca, de seis lugares diferentes, a mais de 150 quilômetros de distância. Nenhum pôde chegar perto: o Nepal está fechado aos estrangeiros.
+
+Na ficha, a montanha não tem nome. É o Pico XV.
+
+Sikdar confere e leva o resultado ao chefe, Andrew Waugh. Não há outra tão alta. Waugh não tem pressa. Manda refazer as contas por quatro anos. Só em março de 1856 escreve a Londres, com a altura, 8.840 metros, e um problema: como chamar aquilo?
+# a
+O serviço tinha uma regra boa: usar o nome do lugar. Waugh dizia ter tentado. Sem entrar no Nepal nem no Tibete, ouvia vários nomes de longe, e não sabia qual valia. Resolveu homenagear George Everest, seu antecessor, que passara anos medindo a Índia. O próprio Everest não gostou. Disse que os indianos não conseguiriam pronunciar nem escrever aquilo. Waugh insistiu: melhor um nome certo de um homem certo que um nome local duvidoso.
+# b
+Hodgson conhecia o Nepal por dentro. Fora representante britânico em Katmandu, estudara línguas, budismo, aves e bichos da montanha. Escreveu que o pico tinha, sim, nome: Devadhunga, morada dos deuses, e que aparecia também como Bhairavthan. Achava errado que um escritório a centenas de quilômetros batizasse a montanha de outros. Mandou um desenho para mostrar qual era. O serviço respondeu que aquele perfil não batia com a montanha medida.
+# dec
+No detalhe, Waugh tinha razão. Pesquisas posteriores não acharam ninguém no lugar que chamasse aquele pico de Devadhunga. Era provavelmente um nome vindo de textos e lendas, e Hodgson o colou na montanha errada.
+
+No principal, quem tinha razão era Hodgson. O pico tinha nome. Do lado tibetano, chamavam aquele maciço de Chomolungma, e uma forma desse nome já estava num mapa impresso em Paris em 1733, feito a partir de levantamentos chineses. Ninguém no serviço o procurou nos livros. Bastava uma visita sem pressa a uma boa biblioteca, e havia várias em Londres. Um jornal da Índia chegou a escrever que a montanha não tinha nome que "homens civilizados" entendessem. A frase explica a falha melhor que qualquer cálculo.
+
+Em 1865, a Real Sociedade Geográfica encerrou a conversa e ficou com Mount Everest.
+# sob
+O nome inglês pegou no mundo inteiro, menos onde importava. Os tibetanos e os sherpas seguiram com Chomolungma, e a China adotou oficialmente essa forma. No Nepal, um historiador divulgou no século 20 o nome Sagarmatha, hoje o do parque nacional. Ou seja, também o governo nepalês escolheu um nome em gabinete.
+
+Ficou de fora quem fez a conta. Sikdar quase não aparece nos relatórios britânicos, e uma edição posterior do manual do serviço tirou o nome dele. Muita gente na Índia acha que, se era para dar nome de pessoa, devia ser o dele. A conta de Sikdar errou por menos de dez metros.
+
+Desde então, vários países trocaram nomes coloniais de montanhas, ou passaram a usar dois. Com o Everest, isso já acontece na prática: o nome muda conforme a língua de quem olha.
+# err
+**Que George Everest descobriu a montanha.** Ele nunca pediu a honra e, pelo que se sabe, nunca a viu.
+
+**Que Chomolungma quer dizer só "deusa-mãe do mundo".** A tradução é popular, mas o nome é ligado a uma deusa budista local, e os estudiosos discutem o sentido.
+== en
+titulo: Waugh vs. Hodgson: why is Everest called Everest?
+pergunta: Who gets to name a mountain?
+seo: Why is Everest called Everest? Waugh vs. Hodgson
+desc: In 1856 Andrew Waugh named the world’s highest peak after his old chief. Brian Hodgson said the mountain already had a name. Each got something wrong.
+area: Himalaya
+a: Andrew Waugh (1810 to 1878), head of the British survey of India
+fa: We looked for a local name and found none that everyone uses; so I honour the man who began the work.
+b: Brian Houghton Hodgson (1800 or 1801 to 1894), British scholar who lived in Nepal for over twenty years
+fb: The people at the foot of the mountain have already named it, and that is the name to put on the map.
+lugar: Himalaya, India and London
+anos: 1852 to 1865
+dec: Old maps and local people: there was a name, Chomolungma, but it was not the one Hodgson proposed
+tl: 1733: a map made in Paris already carries a form of the Tibetan name
+tl: 1852: Radhanath Sikdar concludes that Peak XV is the highest
+tl: 1856: in March, Waugh announces the height and proposes the name Everest
+tl: 1858: Hodgson’s proposal, Devadhunga, is turned down
+tl: 1865: the Royal Geographical Society makes Mount Everest official
+# cena
+India, 1852. In a computing room of the British survey, Radhanath Sikdar, a mathematician from Bengal, finishes a stack of calculations. Men with telescopes have aimed at a white point from six different places, more than 100 miles away. None could get close: Nepal is shut to foreigners.
+
+On the record sheet the mountain has no name. It is Peak XV.
+
+Sikdar checks, and takes the result to his chief, Andrew Waugh. There is no other so high. Waugh is in no hurry. He has the sums done again for four years. Only in March 1856 does he write to London, with the height, 29,002 feet, and a problem: what should it be called?
+# a
+The survey had a good rule: use the local name. Waugh said he had tried. Unable to enter Nepal or Tibet, he heard several names from afar and could not tell which one counted. He decided to honour George Everest, his predecessor, who had spent years measuring India. Everest himself did not like it. He said that Indians would be unable to pronounce it or write it. Waugh held firm: better a sure name from a sure man than a doubtful local one.
+# b
+Hodgson knew Nepal from the inside. He had been British representative in Kathmandu and had studied languages, Buddhism, birds and mountain animals. He wrote that the peak did have a name: Devadhunga, abode of the gods, and that it also appeared as Bhairavthan. He thought it wrong for an office hundreds of miles away to christen other people’s mountain. He sent a drawing to show which one it was. The survey answered that the outline did not match the mountain it had measured.
+# dec
+On the detail, Waugh was right. Later enquiries found nobody in the area who called that peak Devadhunga. It was probably a name from texts and legends, and Hodgson had pinned it on the wrong mountain.
+
+On the main point it was Hodgson who was right. The peak had a name. On the Tibetan side the massif was called Chomolungma, and a form of that name was already on a map printed in Paris in 1733, based on Chinese surveys. Nobody at the survey looked it up. A visit to a good library would have done. An Indian newspaper went so far as to write that the mountain had no name that “civilised men” could understand. The phrase explains the failure better than any calculation.
+
+In 1865 the Royal Geographical Society closed the discussion and settled on Mount Everest.
+# sob
+The English name caught on all over the world, except where it mattered. Tibetans and Sherpas went on saying Chomolungma, and China officially adopted that form. In Nepal a historian promoted the name Sagarmatha in the 20th century, now that of the national park. So the Nepalese government, too, chose a name in an office.
+
+The man who did the sum was left out. Sikdar hardly appears in the British reports, and a later edition of the survey’s manual dropped his name. Many people in India think that if the mountain had to be named after a person, it should have been him. Sikdar’s figure was out by less than ten metres.
+
+Since then several countries have replaced colonial names of mountains, or begun to use two. With Everest this already happens in practice: the name changes with the language of the person looking.
+# err
+**That George Everest discovered the mountain.** He never asked for the honour and, as far as is known, never saw it.
+
+**That Chomolungma simply means “goddess mother of the world”.** That translation is popular, but the name is linked to a local Buddhist goddess, and scholars debate its meaning.
+== es
+titulo: Waugh contra Hodgson: ¿por qué el Everest se llama Everest?
+pergunta: ¿Quién le pone nombre a una montaña?
+seo: ¿Por qué el Everest se llama Everest? El duelo
+desc: En 1856, Andrew Waugh dio al pico más alto del mundo el nombre de su antiguo jefe. Brian Hodgson dijo que ya tenía nombre. Los dos fallaron en algo.
+area: Himalaya
+a: Andrew Waugh (1810 a 1878), jefe del servicio británico de medición de la India
+fa: Buscamos un nombre local y no hallamos uno que todos usen; así que honro a quien empezó el trabajo.
+b: Brian Houghton Hodgson (1800 o 1801 a 1894), estudioso británico que vivió más de veinte años en Nepal
+fb: Quien vive al pie de la montaña ya le puso nombre, y ese es el que debe ir en el mapa.
+lugar: Himalaya, India y Londres
+anos: 1852 a 1865
+dec: Los mapas antiguos y la gente del lugar: había nombre, Chomolungma, pero no era el que propuso Hodgson
+tl: 1733: un mapa hecho en París ya trae una forma del nombre tibetano
+tl: 1852: Radhanath Sikdar concluye que el Pico XV es el más alto
+tl: 1856: en marzo, Waugh anuncia la altura y propone el nombre Everest
+tl: 1858: se rechaza la propuesta de Hodgson, Devadhunga
+tl: 1865: la Real Sociedad Geográfica oficializa Mount Everest
+# cena
+India, 1852. En una sala de cálculo del servicio británico de medición, Radhanath Sikdar, matemático de Bengala, termina una pila de cuentas. Hombres con telescopios han apuntado a una punta blanca desde seis lugares distintos, a más de 150 kilómetros. Ninguno pudo acercarse: Nepal está cerrado a los extranjeros.
+
+En la ficha, la montaña no tiene nombre. Es el Pico XV.
+
+Sikdar comprueba y lleva el resultado a su jefe, Andrew Waugh. No hay otra tan alta. Waugh no tiene prisa. Manda repetir las cuentas durante cuatro años. Solo en marzo de 1856 escribe a Londres, con la altura, 8.840 metros, y un problema: ¿cómo llamarla?
+# a
+El servicio tenía una buena regla: usar el nombre del lugar. Waugh decía haberlo intentado. Sin poder entrar en Nepal ni en el Tíbet, oía varios nombres desde lejos y no sabía cuál valía. Decidió honrar a George Everest, su antecesor, que había pasado años midiendo la India. Al propio Everest no le gustó. Dijo que los indios no podrían pronunciarlo ni escribirlo. Waugh insistió: mejor un nombre seguro de un hombre seguro que un nombre local dudoso.
+# b
+Hodgson conocía Nepal por dentro. Había sido representante británico en Katmandú y estudiado lenguas, budismo, aves y animales de montaña. Escribió que el pico sí tenía nombre: Devadhunga, morada de los dioses, y que aparecía también como Bhairavthan. Le parecía mal que una oficina a cientos de kilómetros bautizara la montaña de otros. Envió un dibujo para mostrar cuál era. El servicio respondió que aquel perfil no coincidía con la montaña medida.
+# dec
+En el detalle, Waugh tenía razón. Averiguaciones posteriores no hallaron a nadie del lugar que llamara Devadhunga a aquel pico. Era probablemente un nombre de textos y leyendas, y Hodgson se lo puso a la montaña equivocada.
+
+En lo principal, quien tenía razón era Hodgson. El pico tenía nombre. Del lado tibetano llamaban Chomolungma a aquel macizo, y una forma de ese nombre ya estaba en un mapa impreso en París en 1733, hecho a partir de levantamientos chinos. Nadie del servicio lo buscó en los libros. Bastaba una visita a una buena biblioteca. Un periódico de la India llegó a escribir que la montaña no tenía nombre que entendieran los “hombres civilizados”. La frase explica el fallo mejor que cualquier cálculo.
+
+En 1865, la Real Sociedad Geográfica cerró la conversación y se quedó con Mount Everest.
+# sob
+El nombre inglés cuajó en todo el mundo, menos donde importaba. Los tibetanos y los sherpas siguieron con Chomolungma, y China adoptó oficialmente esa forma. En Nepal, un historiador difundió en el siglo XX el nombre Sagarmatha, hoy el del parque nacional. O sea que también el gobierno nepalí eligió un nombre en un despacho.
+
+Quedó fuera quien hizo la cuenta. Sikdar casi no aparece en los informes británicos, y una edición posterior del manual del servicio quitó su nombre. Mucha gente en la India piensa que, si había que dar nombre de persona, debía ser el suyo. La cifra de Sikdar falló por menos de diez metros.
+
+Desde entonces, varios países han cambiado nombres coloniales de montañas, o han empezado a usar dos. Con el Everest eso ya ocurre en la práctica: el nombre cambia según la lengua de quien mira.
+# err
+**Que George Everest descubrió la montaña.** Nunca pidió el honor y, por lo que se sabe, nunca la vio.
+
+**Que Chomolungma quiere decir solo “diosa madre del mundo”.** La traducción es popular, pero el nombre está ligado a una diosa budista local, y los estudiosos discuten su sentido.
+== fr
+titulo: Waugh contre Hodgson : pourquoi l’Everest s’appelle-t-il ainsi ?
+pergunta: Qui donne son nom à une montagne ?
+seo: Pourquoi l’Everest s’appelle Everest ? Le duel
+desc: En 1856, Andrew Waugh donne au plus haut sommet du monde le nom de son ancien chef. Brian Hodgson dit qu’il en avait déjà un. Chacun s’est trompé en partie.
+area: Himalaya
+a: Andrew Waugh (1810 à 1878), chef du service britannique de mesure de l’Inde
+fa: Nous avons cherché un nom local et n’en avons trouvé aucun que tous emploient ; j’honore donc celui qui a commencé le travail.
+b: Brian Houghton Hodgson (1800 ou 1801 à 1894), savant britannique qui vécut plus de vingt ans au Népal
+fb: Ceux qui vivent au pied de la montagne l’ont déjà nommée, et c’est ce nom qui doit figurer sur la carte.
+lugar: Himalaya, Inde et Londres
+anos: 1852 à 1865
+dec: Les cartes anciennes et les gens du lieu : il y avait un nom, Chomolungma, mais pas celui que proposait Hodgson
+tl: 1733 : une carte faite à Paris porte déjà une forme du nom tibétain
+tl: 1852 : Radhanath Sikdar conclut que le Pic XV est le plus haut
+tl: 1856 : en mars, Waugh annonce la hauteur et propose le nom d’Everest
+tl: 1858 : la proposition de Hodgson, Devadhunga, est rejetée
+tl: 1865 : la Royal Geographical Society officialise Mount Everest
+# cena
+Inde, 1852. Dans une salle de calcul du service britannique de mesure, Radhanath Sikdar, mathématicien du Bengale, achève une pile d’opérations. Des hommes munis de lunettes ont visé une pointe blanche depuis six endroits différents, à plus de 150 kilomètres. Aucun n’a pu s’approcher : le Népal est fermé aux étrangers.
+
+Sur la fiche, la montagne n’a pas de nom. C’est le Pic XV.
+
+Sikdar vérifie et porte le résultat à son chef, Andrew Waugh. Il n’y en a pas de plus haute. Waugh n’est pas pressé. Il fait refaire les calculs pendant quatre ans. En mars 1856 seulement, il écrit à Londres, avec la hauteur, 8 840 mètres, et un problème : comment l’appeler ?
+# a
+Le service avait une bonne règle : employer le nom du lieu. Waugh disait avoir essayé. Ne pouvant entrer ni au Népal ni au Tibet, il entendait de loin plusieurs noms sans savoir lequel comptait. Il décida d’honorer George Everest, son prédécesseur, qui avait passé des années à mesurer l’Inde. Everest lui-même n’aima pas l’idée. Il dit que les Indiens ne pourraient ni le prononcer ni l’écrire. Waugh tint bon : mieux valait un nom sûr, celui d’un homme sûr, qu’un nom local douteux.
+# b
+Hodgson connaissait le Népal de l’intérieur. Il avait été représentant britannique à Katmandou et avait étudié les langues, le bouddhisme, les oiseaux et les bêtes de montagne. Il écrivit que le pic avait bel et bien un nom : Devadhunga, demeure des dieux, et qu’on le trouvait aussi sous celui de Bhairavthan. Il jugeait mauvais qu’un bureau, à des centaines de kilomètres, baptise la montagne des autres. Il envoya un dessin pour montrer laquelle c’était. Le service répondit que ce profil ne correspondait pas à la montagne mesurée.
+# dec
+Sur le détail, Waugh avait raison. Des enquêtes ultérieures ne trouvèrent personne sur place qui appelât ce pic Devadhunga. C’était sans doute un nom de textes et de légendes, et Hodgson l’avait attaché à la mauvaise montagne.
+
+Sur l’essentiel, c’est Hodgson qui avait raison. Le pic avait un nom. Côté tibétain, on appelait ce massif Chomolungma, et une forme de ce nom figurait déjà sur une carte imprimée à Paris en 1733, d’après des relevés chinois. Personne au service ne la chercha dans les livres. Il suffisait d’aller dans une bonne bibliothèque. Un journal de l’Inde alla jusqu’à écrire que la montagne n’avait pas de nom que des « hommes civilisés » puissent comprendre. La phrase explique l’échec mieux que tout calcul.
+
+En 1865, la Royal Geographical Society mit fin à la discussion et retint Mount Everest.
+# sob
+Le nom anglais a pris dans le monde entier, sauf là où cela comptait. Tibétains et Sherpas ont continué de dire Chomolungma, et la Chine a adopté officiellement cette forme. Au Népal, un historien a répandu au XXe siècle le nom de Sagarmatha, aujourd’hui celui du parc national. Le gouvernement népalais a donc, lui aussi, choisi un nom dans un bureau.
+
+Celui qui avait fait le calcul fut oublié. Sikdar n’apparaît presque pas dans les rapports britanniques, et une édition ultérieure du manuel du service retira son nom. Beaucoup de gens en Inde pensent que, s’il fallait un nom de personne, c’était le sien. Le chiffre de Sikdar se trompait de moins de dix mètres.
+
+Depuis, plusieurs pays ont remplacé des noms coloniaux de montagnes, ou en emploient deux. Pour l’Everest, c’est déjà le cas dans la pratique : le nom change avec la langue de celui qui regarde.
+# err
+**Que George Everest a découvert la montagne.** Il n’a jamais demandé cet honneur et, autant qu’on sache, il ne l’a jamais vue.
+
+**Que Chomolungma veut simplement dire « déesse mère du monde ».** La traduction est populaire, mais le nom est lié à une déesse bouddhique locale, et les spécialistes discutent de son sens.

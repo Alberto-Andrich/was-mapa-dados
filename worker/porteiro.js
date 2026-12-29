@@ -339,7 +339,7 @@ const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + 
 // 25/12/2026, pedido do Alberto: reportagem Huni Kuin fora do ar até ser refeita; quem chega nela vai para Expedições. Desfazer: ferramentas/huni-kuin-fora/CORTAR.md
 const FORA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/huni-kuin\/?$/;
 // 29/12/2026, pedido do Alberto (28/12, 23h31): estas reportagens ficam só no espelho até o especialista ler; no site oficial, quem chega vai para as Grandes reportagens. Liberar: tirar o endereço da lista (vazia: /^\b$/).
-const EM_LEITURA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/(?:from-the-first-elements-to-the-stars|the-origin-of-life)\/?$/;
+const EM_LEITURA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/(?:from-the-first-elements-to-the-stars|the-origin-of-life|the-great-extinctions|languages-in-contact|physics-and-mathematics-of-travel|the-exploration-of-space)\/?$/;
 const semFora = p => { const e = p.match(EM_LEITURA); if (e) return vai((e[1] || '') + '/world/adventure-territories', 302, { 'cache-control': 'no-store' }); const m = p.match(FORA); return m ? vai((m[1] || '') + '/world/expeditions', 302, { 'cache-control': 'no-store' }) : null; };
 
 // 25/12/2026, pedido do Alberto: os 29 textos do blog antigo ficam fora do site por enquanto; quem chega vai para a página inicial. Desfazer: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md

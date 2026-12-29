@@ -495,5 +495,19 @@
   "n": "Universidade de Oxford, On the crest of a freak wave",
   "u": "https://ox.ac.uk/node/14428",
   "lida": "aberta"
+ },
+ {
+  "id": "portroyal",
+  "cap": 10,
+  "n": "Ocean Navigator, on the H4 trial at Port Royal",
+  "u": "https://oceannavigator.com/?p=46421",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "guam",
+  "cap": 10,
+  "n": "US Naval Institute, Fifty Years Ago: Unusual Vessel Made History (2010)",
+  "u": "https://www.usni.org/magazines/naval-history/2010/february/fifty-years-ago-unusual-vessel-made-history",
+  "lida": "trecho na busca"
  }
 ]

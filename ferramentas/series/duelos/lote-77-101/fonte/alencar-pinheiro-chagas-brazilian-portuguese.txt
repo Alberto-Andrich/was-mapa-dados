@@ -1,0 +1,192 @@
+fim: pedacos
+class: povos|e3|br eu
+img: Jose de Alencar.jpg | Alberto Henschel, cerca de 1870 | Domínio público | a conferir | d
+uso: lado A: José de Alencar por volta de 1870 | side A: José de Alencar, about 1870 | lado A: José de Alencar hacia 1870 | côté A : José de Alencar vers 1870
+img: Manuel Pinheiro Chagas.png | autor desconhecido, antes de 1895, Arquivo Municipal de Lisboa | Domínio público pela idade | a conferir | d
+uso: lado B: Manuel Pinheiro Chagas | side B: Manuel Pinheiro Chagas | lado B: Manuel Pinheiro Chagas | côté B : Manuel Pinheiro Chagas
+falta: A pintura "Iracema", de Medeiros (1884), é livre, mas mostra a personagem sem roupa: não usar. Abertura possível: praia do Ceará.
+src: https://www.e-publicacoes.uerj.br/intellectus/article/download/27686/19870/88833 | O que Chagas elogiou e criticou, e a resposta de Alencar | What Chagas praised and criticised, and Alencar’s reply | Lo que Chagas elogió y criticó, y la respuesta de Alencar | Ce que Chagas loua et critiqua, et la réponse d’Alencar | Revista Intellèctus, UERJ
+src: https://www.ufrgs.br/cdrom/alencar/index.htm | O pós-escrito de "Iracema", texto de Alencar | The afterword to “Iracema”, Alencar’s own text | El epílogo de “Iracema”, texto de Alencar | La postface d’« Iracema », texte d’Alencar | UFRGS
+src: https://repositorio.ufc.br/ri/bitstream/riufc/2898/1/1978_Art_CDAlge.pdf | A briga toda, com o maranhense Henriques Leal | The whole quarrel, with Henriques Leal of Maranhão | Toda la disputa, con Henriques Leal, de Maranhão | Toute la querelle, avec Henriques Leal, du Maranhão | Universidade Federal do Ceará
+src: https://journals.usp.br/linguaeliteratura/article/download/105441/104110/185501 | Alencar e o português do Brasil | Alencar and Brazilian Portuguese | Alencar y el portugués de Brasil | Alencar et le portugais du Brésil | Universidade de São Paulo
+go: /explorers/carl-von-martius | Quem estudou as línguas indígenas do Brasil naquele século: [Carl von Martius]. | A student of Brazil’s Indigenous languages in that century: [Carl von Martius]. | Quien estudió las lenguas indígenas de Brasil en aquel siglo: [Carl von Martius]. | Un savant qui étudia les langues indigènes du Brésil à cette époque : [Carl von Martius].
+go: /mishaps/hans-staden-lunch | Um alemão que se salvou porque sabia falar tupi: [Hans Staden]. | A German who saved his skin by speaking Tupi: [Hans Staden]. | Un alemán que se salvó porque hablaba tupí: [Hans Staden]. | Un Allemand sauvé parce qu’il parlait tupi : [Hans Staden].
+mapv: -25,18,0.4 | O oceano no meio da conversa: Rio de Janeiro e Lisboa. | An ocean in the middle of the conversation: Rio de Janeiro and Lisbon. | Un océano en medio de la conversación: Río de Janeiro y Lisboa. | Un océan au milieu de la conversation : Rio de Janeiro et Lisbonne.
+map: -22.9068,-43.1729,cid | Rio de Janeiro | Rio de Janeiro | Río de Janeiro | Rio de Janeiro | 1865 e 1870 | 1865 and 1870 | 1865 y 1870 | 1865 et 1870 | Alencar publica "Iracema" e, cinco anos depois, a resposta aos críticos. | Alencar publishes “Iracema” and, five years later, his answer to the critics. | Alencar publica “Iracema” y, cinco años después, la respuesta a los críticos. | Alencar publie « Iracema » puis, cinq ans plus tard, sa réponse aux critiques.
+map: 38.7223,-9.1393,cid | Lisboa | Lisbon | Lisboa | Lisbonne | 1867 | 1867 | 1867 | 1867 | Pinheiro Chagas elogia o romance e reclama da língua. | Pinheiro Chagas praises the novel and complains about its language. | Pinheiro Chagas elogia la novela y se queja de la lengua. | Pinheiro Chagas loue le roman et se plaint de la langue.
+== pt
+titulo: Alencar x Pinheiro Chagas: brasileiro é uma língua?
+pergunta: O português do Brasil está errado?
+seo: Existe uma língua brasileira? Alencar x Chagas
+desc: Em 1867, o crítico Pinheiro Chagas acusou os escritores brasileiros de estragar o português. José de Alencar respondeu em 1870. A pergunta dura até hoje.
+area: Brasil e Portugal
+a: José de Alencar (1829 a 1877), romancista e político cearense
+fa: Quem faz a língua é o povo que a fala, e o povo do Brasil já fala de outro jeito.
+b: Manuel Pinheiro Chagas (1842 a 1895), escritor e crítico português
+fb: Romance novo, sim; gramática inventada, não: a língua é uma só e tem regras.
+lugar: Rio de Janeiro e Lisboa
+anos: 1865 a 1874
+dec: O uso: o Brasil seguiu falando e escrevendo à sua maneira, mas continuou a se entender com Portugal
+tl: 1865: sai "Iracema", de José de Alencar
+tl: 1867: Pinheiro Chagas critica a língua do livro nos "Novos ensaios críticos"
+tl: 1870: Alencar responde no pós-escrito da segunda edição
+tl: 1872: no prefácio de "Sonhos d'ouro", ele volta ao assunto
+tl: 1874: Alencar escreve "Questão filológica", que só sairia inteira em 1919
+# cena
+Rio de Janeiro, 1870. José de Alencar prepara a segunda edição de "Iracema". O romance conta o encontro de uma indígena e um português na costa do Ceará, e fez sucesso. Falta uma coisa. Do outro lado do mar, um crítico de 25 anos tinha escrito que o livro era lindo e estava mal escrito.
+
+Alencar pega a pena. Não vai corrigir as frases. Vai defender, uma por uma, as palavras que o crítico achou erradas: onde pôs o pronome, por que usou o artigo, de onde tirou aquele adjetivo.
+
+O pós-escrito cresce. O que era uma nota no fim do livro vira uma declaração sobre como um país fala.
+# a
+Alencar era cearense, deputado e um dos romancistas mais lidos do Brasil. Ouvia o português da rua, das fazendas e das vilas, misturado com tupi, com línguas africanas e com a fala dos imigrantes. Achava natural que um povo novo, noutra terra, mudasse a língua. Aos escritores cabia limpar e dar forma a essa mudança, não proibi-la. Defendia pôr o pronome antes do verbo, como se fala no Brasil. Para ele, a regra contrária não tinha fundamento.
+# b
+Pinheiro Chagas não era um inimigo. Chamou o estilo de Alencar de mágico e disse que "Iracema" podia ser a base de uma literatura nacional. Nem as palavras indígenas o incomodaram. O que o irritava, nesse e em outros livros brasileiros, era o que chamou de mania de tornar o brasileiro uma língua diferente do velho português. Via ali palavras inventadas sem necessidade, francesismos e desobediência à gramática. O povo muda a língua, dizia, mas o escritor devia guardá-la.
+# dec
+Ninguém deu sentença. Quem decidiu, aos poucos, foi a boca de milhões de pessoas.
+
+Num ponto, Alencar viu longe. O pronome antes do verbo é hoje o normal da fala brasileira. A distância entre o que se diz em São Paulo e em Lisboa cresceu, e os linguistas estudam o português do Brasil como uma variedade com regras próprias, não como erro. O que Chagas chamava de insubordinação era, em boa parte, a gramática de outro lugar.
+
+Noutro ponto, o crítico não estava longe da verdade. A separação que ele temia não se completou. Brasileiros e portugueses leem os mesmos livros, com algum estranhamento e umas boas risadas, e assinam acordos de ortografia. Se são duas línguas ou duas formas da mesma, os próprios estudiosos discutem. Depende tanto de política e de afeto quanto de gramática.
+# sob
+Alencar brigou em duas frentes. O maranhense Henriques Leal, brasileiro como ele, também o atacou por descuido com a língua. Ou seja, a disputa não era só entre dois países. Corria dentro do Brasil, entre quem queria escrever como se falava e quem tinha medo de parecer ignorante.
+
+Esse medo continua. Muita criança brasileira ainda aprende na escola que fala errado a língua que fala em casa.
+
+Faltou gente na conversa. Alencar punha palavras do tupi no romance, mas os povos indígenas, com suas línguas vivas, não foram chamados a opinar. Dos africanos e de seus filhos, que tanto mudaram o português do Brasil, quase não se falou. E Alencar, deputado, defendeu a continuação da escravidão em discursos e cartas. O homem que ouvia tão bem o povo não ouviu todo o povo.
+# err
+**Que Portugal desprezou "Iracema".** O crítico português elogiou muito o livro. A briga foi pela gramática.
+
+**Que Alencar queria uma língua nova.** Ele falava em transformação do português, feita pelo uso, e não em outra língua criada de propósito.
+== en
+titulo: Alencar vs. Pinheiro Chagas: is Brazilian a language?
+pergunta: Is the Portuguese spoken in Brazil wrong?
+seo: Is there a Brazilian language? Alencar vs. Chagas
+desc: In 1867 critic Pinheiro Chagas accused Brazilian writers of spoiling Portuguese. José de Alencar answered in 1870. People are still asking the question.
+area: Brazil and Portugal
+a: José de Alencar (1829 to 1877), novelist and politician from Ceará, Brazil
+fa: A language is made by the people who speak it, and the people of Brazil already speak differently.
+b: Manuel Pinheiro Chagas (1842 to 1895), Portuguese writer and critic
+fb: A new novel, yes; a made-up grammar, no: there is one language, and it has rules.
+lugar: Rio de Janeiro and Lisbon
+anos: 1865 to 1874
+dec: Usage: Brazil went on speaking and writing in its own way, yet still understands Portugal
+tl: 1865: José de Alencar’s “Iracema” is published
+tl: 1867: Pinheiro Chagas criticises its language in his “Novos ensaios críticos”
+tl: 1870: Alencar replies in the afterword to the second edition
+tl: 1872: he returns to the subject in the preface to “Sonhos d’ouro”
+tl: 1874: Alencar writes “Questão filológica”, not printed in full until 1919
+# cena
+Rio de Janeiro, 1870. José de Alencar is preparing the second edition of “Iracema”. The novel tells of an Indigenous woman and a Portuguese man who meet on the coast of Ceará, and it has done well. One thing is missing. Across the ocean, a critic of 25 had written that the book was beautiful and badly written.
+
+Alencar takes up his pen. He is not going to correct the sentences. He is going to defend, one by one, the words the critic thought wrong: where he put the pronoun, why he used the article, where he found that adjective.
+
+The afterword grows. What was a note at the end of a book becomes a statement about how a country speaks.
+# a
+Alencar came from Ceará, sat in parliament and was one of the most widely read novelists in Brazil. He listened to the Portuguese of streets, farms and small towns, mixed with Tupi, African languages and the speech of immigrants. He thought it natural that a new people in another land should change the language. A writer’s job was to polish that change and give it form, not to forbid it. He defended putting the pronoun before the verb, as Brazilians do when they talk. The opposite rule, to him, had no foundation.
+# b
+Pinheiro Chagas was no enemy. He called Alencar’s style magical and said “Iracema” could be the foundation of a national literature. Even the Indigenous words did not trouble him. What annoyed him, in this and other Brazilian books, was what he called a mania for turning Brazilian into something different from old Portuguese. He saw needless inventions, French turns of phrase and disobedience to grammar. The people may change a language, he said, but a writer should guard it.
+# dec
+Nobody handed down a verdict. The matter was settled little by little, in the mouths of millions of people.
+
+On one point Alencar saw far ahead. The pronoun before the verb is now normal in Brazilian speech. The distance between what is said in São Paulo and in Lisbon has grown, and linguists study Brazilian Portuguese as a variety with rules of its own, not as a mistake. What Chagas called insubordination was, for the most part, the grammar of another place.
+
+On another point the critic was not far from the truth. The separation he feared was never complete. Brazilians and Portuguese read the same books, with some puzzlement and a few good laughs, and sign spelling agreements. Whether they have two languages or two forms of one is still argued over by scholars. It depends on politics and affection as much as on grammar.
+# sob
+Alencar was fighting on two fronts. Henriques Leal, a Brazilian from Maranhão, also attacked him for careless language. So the dispute was not simply between two countries. It ran through Brazil itself, between those who wanted to write as people spoke and those who feared looking ignorant.
+
+That fear is still about. Many Brazilian children are taught at school that the language they speak at home is wrong.
+
+Some people were missing from the conversation. Alencar put Tupi words in his novel, but Indigenous peoples, with their living languages, were not asked. Africans and their children, who changed Brazilian Portuguese so much, were hardly mentioned. And Alencar, as a member of parliament, defended the continuation of slavery in speeches and letters. The man who listened so well to the people did not listen to all of them.
+# err
+**That Portugal despised “Iracema”.** The Portuguese critic praised the book highly. The quarrel was about grammar.
+
+**That Alencar wanted a new language.** He spoke of Portuguese being transformed by use, not of another language made on purpose.
+== es
+titulo: Alencar contra Pinheiro Chagas: ¿el brasileño es una lengua?
+pergunta: ¿Está mal el portugués de Brasil?
+seo: ¿Existe una lengua brasileña? Alencar y Chagas
+desc: En 1867, el crítico Pinheiro Chagas acusó a los escritores brasileños de estropear el portugués. José de Alencar respondió en 1870. La pregunta sigue viva.
+area: Brasil y Portugal
+a: José de Alencar (1829 a 1877), novelista y político de Ceará, Brasil
+fa: La lengua la hace el pueblo que la habla, y el pueblo de Brasil ya habla de otra manera.
+b: Manuel Pinheiro Chagas (1842 a 1895), escritor y crítico portugués
+fb: Novela nueva, sí; gramática inventada, no: la lengua es una sola y tiene reglas.
+lugar: Río de Janeiro y Lisboa
+anos: 1865 a 1874
+dec: El uso: Brasil siguió hablando y escribiendo a su manera, pero siguió entendiéndose con Portugal
+tl: 1865: aparece “Iracema”, de José de Alencar
+tl: 1867: Pinheiro Chagas critica la lengua del libro en “Novos ensaios críticos”
+tl: 1870: Alencar responde en el epílogo de la segunda edición
+tl: 1872: en el prefacio de “Sonhos d’ouro” vuelve sobre el asunto
+tl: 1874: Alencar escribe “Questão filológica”, que no se publicó entera hasta 1919
+# cena
+Río de Janeiro, 1870. José de Alencar prepara la segunda edición de “Iracema”. La novela cuenta el encuentro de una indígena y un portugués en la costa de Ceará, y tuvo éxito. Falta una cosa. Al otro lado del mar, un crítico de 25 años había escrito que el libro era hermoso y estaba mal escrito.
+
+Alencar toma la pluma. No va a corregir las frases. Va a defender, una por una, las palabras que al crítico le parecieron erróneas: dónde puso el pronombre, por qué usó el artículo, de dónde sacó aquel adjetivo.
+
+El epílogo crece. Lo que era una nota al final del libro se vuelve una declaración sobre cómo habla un país.
+# a
+Alencar era de Ceará, diputado y uno de los novelistas más leídos de Brasil. Escuchaba el portugués de la calle, de las haciendas y de los pueblos, mezclado con tupí, con lenguas africanas y con el habla de los inmigrantes. Le parecía natural que un pueblo nuevo, en otra tierra, cambiara la lengua. A los escritores les tocaba pulir ese cambio y darle forma, no prohibirlo. Defendía poner el pronombre antes del verbo, como se habla en Brasil. Para él, la regla contraria no tenía fundamento.
+# b
+Pinheiro Chagas no era un enemigo. Llamó mágico el estilo de Alencar y dijo que “Iracema” podía ser la base de una literatura nacional. Ni siquiera le molestaron las palabras indígenas. Lo que lo irritaba, en ese y en otros libros brasileños, era lo que llamó la manía de volver el brasileño una lengua distinta del viejo portugués. Veía palabras inventadas sin necesidad, galicismos y desobediencia a la gramática. El pueblo cambia la lengua, decía, pero el escritor debía guardarla.
+# dec
+Nadie dictó sentencia. Lo fue decidiendo, poco a poco, la boca de millones de personas.
+
+En un punto, Alencar vio lejos. El pronombre antes del verbo es hoy lo normal en el habla brasileña. La distancia entre lo que se dice en São Paulo y en Lisboa creció, y los lingüistas estudian el portugués de Brasil como una variedad con reglas propias, no como un error. Lo que Chagas llamaba insubordinación era, en buena parte, la gramática de otro lugar.
+
+En otro punto, el crítico no andaba lejos de la verdad. La separación que temía no se completó. Brasileños y portugueses leen los mismos libros, con cierta extrañeza y unas buenas risas, y firman acuerdos de ortografía. Si son dos lenguas o dos formas de la misma, los propios estudiosos lo discuten. Depende tanto de la política y del afecto como de la gramática.
+# sob
+Alencar peleó en dos frentes. Henriques Leal, brasileño de Maranhão, también lo atacó por descuido con la lengua. O sea que la disputa no era solo entre dos países. Corría dentro de Brasil, entre quien quería escribir como se hablaba y quien temía parecer ignorante.
+
+Ese miedo sigue. A muchos niños brasileños todavía les enseñan en la escuela que está mal la lengua que hablan en casa.
+
+Faltó gente en la conversación. Alencar ponía palabras del tupí en la novela, pero a los pueblos indígenas, con sus lenguas vivas, nadie les preguntó. De los africanos y de sus hijos, que tanto cambiaron el portugués de Brasil, casi no se habló. Y Alencar, como diputado, defendió la continuación de la esclavitud en discursos y cartas. El hombre que escuchaba tan bien al pueblo no escuchó a todo el pueblo.
+# err
+**Que Portugal despreció “Iracema”.** El crítico portugués elogió mucho el libro. La pelea fue por la gramática.
+
+**Que Alencar quería una lengua nueva.** Hablaba de una transformación del portugués, hecha por el uso, y no de otra lengua creada a propósito.
+== fr
+titulo: Alencar contre Pinheiro Chagas : le brésilien, une langue ?
+pergunta: Le portugais du Brésil est-il fautif ?
+seo: Existe-t-il une langue brésilienne ? Alencar, Chagas
+desc: En 1867, le critique Pinheiro Chagas accuse les écrivains brésiliens d’abîmer le portugais. José de Alencar répond en 1870. La question court toujours.
+area: Brésil et Portugal
+a: José de Alencar (1829 à 1877), romancier et homme politique du Ceará, au Brésil
+fa: Une langue est faite par le peuple qui la parle, et le peuple du Brésil parle déjà autrement.
+b: Manuel Pinheiro Chagas (1842 à 1895), écrivain et critique portugais
+fb: Un roman nouveau, oui ; une grammaire inventée, non : la langue est une et elle a des règles.
+lugar: Rio de Janeiro et Lisbonne
+anos: 1865 à 1874
+dec: L’usage : le Brésil a continué de parler et d’écrire à sa façon, sans cesser de se comprendre avec le Portugal
+tl: 1865 : parution d’« Iracema », de José de Alencar
+tl: 1867 : Pinheiro Chagas critique la langue du livre dans « Novos ensaios críticos »
+tl: 1870 : Alencar répond dans la postface de la deuxième édition
+tl: 1872 : il y revient dans la préface de « Sonhos d’ouro »
+tl: 1874 : Alencar écrit « Questão filológica », publiée en entier seulement en 1919
+# cena
+Rio de Janeiro, 1870. José de Alencar prépare la deuxième édition d’« Iracema ». Le roman raconte la rencontre d’une femme indigène et d’un Portugais sur la côte du Ceará, et il a du succès. Il manque une chose. De l’autre côté de la mer, un critique de 25 ans avait écrit que le livre était beau et mal écrit.
+
+Alencar prend la plume. Il ne va pas corriger les phrases. Il va défendre, un par un, les mots que le critique a jugés fautifs : la place du pronom, l’emploi de l’article, l’origine de tel adjectif.
+
+La postface s’allonge. Ce qui était une note en fin de livre devient une déclaration sur la façon dont un pays parle.
+# a
+Alencar venait du Ceará, était député et l’un des romanciers les plus lus du Brésil. Il écoutait le portugais des rues, des fermes et des bourgs, mêlé de tupi, de langues africaines et du parler des immigrants. Il trouvait naturel qu’un peuple nouveau, sur une autre terre, change la langue. Aux écrivains de polir ce changement et de lui donner forme, non de l’interdire. Il défendait le pronom placé avant le verbe, comme on parle au Brésil. La règle contraire, à ses yeux, ne reposait sur rien.
+# b
+Pinheiro Chagas n’était pas un ennemi. Il qualifia de magique le style d’Alencar et dit qu’« Iracema » pouvait fonder une littérature nationale. Même les mots indigènes ne le gênaient pas. Ce qui l’irritait, dans ce livre et dans d’autres livres brésiliens, c’était ce qu’il appelait la manie de faire du brésilien une langue différente du vieux portugais. Il y voyait des inventions inutiles, des gallicismes et une désobéissance à la grammaire. Le peuple change la langue, disait-il, mais l’écrivain devrait la garder.
+# dec
+Personne n’a rendu de verdict. La bouche de millions de gens a décidé, peu à peu.
+
+Sur un point, Alencar a vu loin. Le pronom avant le verbe est aujourd’hui la norme du parler brésilien. L’écart entre ce qui se dit à São Paulo et à Lisbonne a grandi, et les linguistes étudient le portugais du Brésil comme une variété qui a ses règles, non comme une faute. Ce que Chagas nommait insubordination était, en bonne partie, la grammaire d’un autre lieu.
+
+Sur un autre point, le critique n’était pas loin de la vérité. La séparation qu’il craignait ne s’est pas achevée. Brésiliens et Portugais lisent les mêmes livres, avec un peu d’étonnement et quelques bons rires, et signent des accords d’orthographe. Deux langues, ou deux formes d’une seule ? Les spécialistes eux-mêmes en discutent. Cela tient à la politique et à l’affection autant qu’à la grammaire.
+# sob
+Alencar se battait sur deux fronts. Henriques Leal, Brésilien du Maranhão, l’attaqua lui aussi pour négligence. La dispute n’opposait donc pas seulement deux pays. Elle traversait le Brésil, entre ceux qui voulaient écrire comme on parlait et ceux qui craignaient de passer pour ignorants.
+
+Cette crainte demeure. Bien des enfants brésiliens apprennent encore à l’école que la langue de leur maison est fautive.
+
+Il manquait du monde dans la conversation. Alencar mettait des mots tupis dans son roman, mais on ne demanda rien aux peuples indigènes, dont les langues étaient vivantes. Des Africains et de leurs enfants, qui ont tant changé le portugais du Brésil, on parla à peine. Et Alencar, député, défendit le maintien de l’esclavage dans des discours et des lettres. L’homme qui écoutait si bien le peuple ne l’a pas écouté tout entier.
+# err
+**Que le Portugal a méprisé « Iracema ».** Le critique portugais a beaucoup loué le livre. La querelle portait sur la grammaire.
+
+**Qu’Alencar voulait une langue nouvelle.** Il parlait d’une transformation du portugais par l’usage, et non d’une autre langue créée exprès.

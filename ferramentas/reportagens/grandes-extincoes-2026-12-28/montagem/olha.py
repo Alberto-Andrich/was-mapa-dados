@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Abre a reportagem numa página simulada do portal (cabeçalho do Webflow, tema de verdade, Worker lido do disco) e tira fotos da tela. Não usa a rede.
 Foto que ainda não foi gerada aparece como quadro cinza; com FALTA=1 ela falta de verdade.
-Uso: python3 -B olha.py <pasta de saída> [pecas|pagina|mede|mapa]   Precisa de playwright e do Chrome. MapLibre: pasta em MLIB (npm pack maplibre-gl@5)."""
+Uso: python3 -B olha.py <pasta de saída> [pecas|pagina|mede|mapa|ouro]   Precisa de playwright e do Chrome. MapLibre: pasta em MLIB (npm pack maplibre-gl@5)."""
 import json,mimetypes,os,re,sys
 from playwright.sync_api import sync_playwright
 A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../..'); SAI=sys.argv[1]; MODO=sys.argv[2] if len(sys.argv)>2 else 'mede'
-sys.path[:0]=[A,R+'/ferramentas/fotos-leves']; VER='1.0.0'; SLUG='the-great-extinctions'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/ml/package/dist'); perdidos=set()
+sys.path[:0]=[A,R+'/ferramentas/fotos-leves']; VER='1.1.0'; SLUG='the-great-extinctions'; TIT=json.load(open(A+'/titulos.json')); MLIB=os.environ.get('MLIB','/tmp/ml/package/dist'); perdidos=set()
 def pagina(l,tema):
     return f'''<!doctype html><html lang="{l}" data-wf-page="x"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{TIT[l]}</title>
 <script>try{{localStorage.setItem('was-tema','{tema}');localStorage.setItem('wasTema','{tema}')}}catch(e){{}}document.documentElement.setAttribute('data-tema','{tema}')</script>
@@ -66,6 +66,8 @@ if __name__=='__main__':
                         for i,e in enumerate(pg.query_selector_all('.wnel-i')): e.screenshot(path=f'{n}-{i+1}.png')
                     elif MODO=='pagina':
                         pg.evaluate("document.querySelectorAll('img[loading]').forEach(i=>i.loading='eager')"); pg.wait_for_function("[...document.images].every(i=>i.complete)"); pg.evaluate("Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))"); pg.wait_for_timeout(800); pg.screenshot(path=n+'.png',full_page=True)
+                    elif MODO=='ouro':
+                        pg.evaluate("document.querySelectorAll('.wnro img').forEach(i=>i.loading='eager')"); pg.wait_for_function("[...document.querySelectorAll('.wnro img')].every(i=>i.complete)"); pg.evaluate("Promise.all([...document.querySelectorAll('.wnro img')].map(i=>i.decode()))"); pg.evaluate("document.querySelector('.wnro details').open=true"); pg.wait_for_timeout(500); pg.query_selector('.wnro').screenshot(path=n+'-ouro.png')
                     elif MODO=='mapa':
                         pg.evaluate("document.getElementById('mapa').scrollIntoView()"); pg.wait_for_timeout(int(os.environ.get('ESPERA','9000'))); pg.screenshot(path=n+'-mapa.png')
                         if os.environ.get('VISTA'):

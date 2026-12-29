@@ -1,0 +1,1002 @@
+{
+ "airy-scoresby-iron-ship-compass": {
+  "v": {
+   "globo": [
+    -6.0156,
+    53.4908
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A ilha de Lambay, perto de Dublin, onde o Tayleur se perdeu.",
+   "en": "Lambay Island, near Dublin, where the Tayleur was lost.",
+   "es": "La isla de Lambay, cerca de Dublín, donde se perdió el Tayleur.",
+   "fr": "L’île de Lambay, près de Dublin, où se perdit le Tayleur."
+  },
+  "pts": [
+   [
+    53.4908,
+    -6.0156,
+    "poi",
+    {
+     "pt": "Ilha de Lambay, Irlanda",
+     "en": "Lambay Island, Ireland",
+     "es": "Isla de Lambay, Irlanda",
+     "fr": "Île de Lambay, Irlande"
+    },
+    {
+     "pt": "21 de janeiro de 1854",
+     "en": "21 January 1854",
+     "es": "21 de enero de 1854",
+     "fr": "21 janvier 1854"
+    },
+    {
+     "pt": "O navio novo, de ferro, achava que ia para o sul. As bússolas a bordo não concordavam entre si. Morreram mais de 300 pessoas, muitas delas mulheres e crianças.",
+     "en": "The new iron ship believed she was heading south. The compasses on board did not agree. More than 300 people died, many of them women and children.",
+     "es": "El barco nuevo, de hierro, creía ir hacia el sur. Las brújulas de a bordo no coincidían. Murieron más de 300 personas, muchas de ellas mujeres y niños.",
+     "fr": "Le navire neuf, en fer, croyait aller au sud. Les boussoles du bord ne s’accordaient pas. Plus de 300 personnes moururent, dont beaucoup de femmes et d’enfants."
+    }
+   ]
+  ]
+ },
+ "arago-dumont-durville-giant-waves": {
+  "v": {
+   "globo": [
+    2.4727,
+    58.1886
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A plataforma Draupner, no mar do Norte, onde um laser mediu a onda de 1995.",
+   "en": "The Draupner platform in the North Sea, where a laser measured the 1995 wave.",
+   "es": "La plataforma Draupner, en el mar del Norte, donde un láser midió la ola de 1995.",
+   "fr": "La plateforme Draupner, en mer du Nord, où un laser mesura la vague de 1995."
+  },
+  "pts": [
+   [
+    58.1886,
+    2.4727,
+    "poi",
+    {
+     "pt": "Plataforma Draupner, Noruega",
+     "en": "Draupner platform, Norway",
+     "es": "Plataforma Draupner, Noruega",
+     "fr": "Plateforme Draupner, Norvège"
+    },
+    {
+     "pt": "1º de janeiro de 1995",
+     "en": "1 January 1995",
+     "es": "1 de enero de 1995",
+     "fr": "1er janvier 1995"
+    },
+    {
+     "pt": "Uma única onda de 25,6 metros passou por baixo da plataforma, mais que o dobro das grandes ondas daquele dia.",
+     "en": "A single wave of 25.6 metres passed under the platform, more than twice the size of the big waves that day.",
+     "es": "Una sola ola de 25,6 metros pasó bajo la plataforma, más del doble que las grandes olas de aquel día.",
+     "fr": "Une seule vague de 25,6 mètres passa sous la plateforme, plus du double des grosses vagues de ce jour-là."
+    }
+   ]
+  ]
+ },
+ "barcroft-monge-life-at-altitude": {
+  "v": {
+   "globo": [
+    -76.2567,
+    -10.6675
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "Cerro de Pasco, no Peru, a 4.330 metros.",
+   "en": "Cerro de Pasco, Peru, at 4,330 metres.",
+   "es": "Cerro de Pasco, en el Perú, a 4.330 metros.",
+   "fr": "Cerro de Pasco, au Pérou, à 4 330 mètres."
+  },
+  "pts": [
+   [
+    -10.6675,
+    -76.2567,
+    "poi",
+    {
+     "pt": "Cerro de Pasco, Peru",
+     "en": "Cerro de Pasco, Peru",
+     "es": "Cerro de Pasco, Perú",
+     "fr": "Cerro de Pasco, Pérou"
+    },
+    {
+     "pt": "verão de 1921 para 1922",
+     "en": "southern summer of 1921 to 1922",
+     "es": "verano austral de 1921 a 1922",
+     "fr": "été austral 1921-1922"
+    },
+    {
+     "pt": "Barcroft e a equipe trabalharam aqui num vagão de trem transformado em laboratório. Mediram engenheiros estrangeiros e gente nascida na serra.",
+     "en": "Barcroft and his team worked here in a railway car turned into a laboratory. They measured foreign engineers and people born in the highlands.",
+     "es": "Barcroft y su equipo trabajaron aquí en un vagón de tren convertido en laboratorio. Midieron a ingenieros extranjeros y a gente nacida en la sierra.",
+     "fr": "Barcroft et son équipe travaillèrent ici dans un wagon transformé en laboratoire. Ils mesurèrent des ingénieurs étrangers et des gens nés dans la sierra."
+    }
+   ]
+  ]
+ },
+ "barrington-collinson-where-swallows-go": {
+  "v": {
+   "globo": [
+    30.3246,
+    -27.6585
+   ],
+   "gz": 1.4
+  },
+  "cap": {
+   "pt": "Utrecht, na África do Sul, onde uma andorinha inglesa foi achada em 1912.",
+   "en": "Utrecht, South Africa, where an English swallow was found in 1912.",
+   "es": "Utrecht, en Sudáfrica, donde se halló una golondrina inglesa en 1912.",
+   "fr": "Utrecht, en Afrique du Sud, où fut trouvée une hirondelle anglaise en 1912."
+  },
+  "pts": [
+   [
+    -27.6585,
+    30.3246,
+    "poi",
+    {
+     "pt": "Utrecht, KwaZulu-Natal",
+     "en": "Utrecht, KwaZulu-Natal",
+     "es": "Utrecht, KwaZulu-Natal",
+     "fr": "Utrecht, KwaZulu-Natal"
+    },
+    {
+     "pt": "23 de dezembro de 1912",
+     "en": "23 December 1912",
+     "es": "23 de diciembre de 1912",
+     "fr": "23 décembre 1912"
+    },
+    {
+     "pt": "O anel de alumínio na perna tinha o número B830. Fora posto em 6 de maio de 1911 na varanda de uma casa em Cheadle, na Inglaterra.",
+     "en": "The aluminium ring on its leg bore the number B830. It had been fitted on 6 May 1911 in the porch of a house in Cheadle, England.",
+     "es": "El anillo de aluminio de la pata llevaba el número B830. Se lo habían puesto el 6 de mayo de 1911 en el porche de una casa de Cheadle, en Inglaterra.",
+     "fr": "La bague d’aluminium de sa patte portait le numéro B830. Elle avait été posée le 6 mai 1911 sous le porche d’une maison de Cheadle, en Angleterre."
+    }
+   ]
+  ]
+ },
+ "cartailhac-sautuola-altamira": {
+  "v": {
+   "globo": [
+    -4.1197,
+    43.3775
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "A gruta de Altamira, no norte da Espanha.",
+   "en": "Altamira cave, northern Spain.",
+   "es": "La cueva de Altamira, en el norte de España.",
+   "fr": "La grotte d’Altamira, dans le nord de l’Espagne."
+  },
+  "pts": [
+   [
+    43.3775,
+    -4.1197,
+    "poi",
+    {
+     "pt": "Altamira, Santillana del Mar",
+     "en": "Altamira, Santillana del Mar",
+     "es": "Altamira, Santillana del Mar",
+     "fr": "Altamira, Santillana del Mar"
+    },
+    {
+     "pt": "1879 e 1902",
+     "en": "1879 and 1902",
+     "es": "1879 y 1902",
+     "fr": "1879 et 1902"
+    },
+    {
+     "pt": "María olhou para cima aqui em 1879. Cartailhac só veio ver em 1902, vinte e três anos depois, e pediu desculpas a ela.",
+     "en": "María looked up here in 1879. Cartailhac came to see only in 1902, twenty-three years later, and apologised to her.",
+     "es": "María miró hacia arriba aquí en 1879. Cartailhac no vino a verlo hasta 1902, veintitrés años después, y le pidió disculpas.",
+     "fr": "María leva les yeux ici en 1879. Cartailhac ne vint voir qu’en 1902, vingt-trois ans plus tard, et lui présenta ses excuses."
+    }
+   ]
+  ]
+ },
+ "cuvier-anning-plesiosaur-neck": {
+  "v": {
+   "globo": [
+    -2.9366,
+    50.7252
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "A praia de Lyme Regis, onde o esqueleto apareceu em dezembro de 1823.",
+   "en": "The shore at Lyme Regis, where the skeleton came to light in December 1823.",
+   "es": "La playa de Lyme Regis, donde apareció el esqueleto en diciembre de 1823.",
+   "fr": "Le rivage de Lyme Regis, où le squelette apparut en décembre 1823."
+  },
+  "pts": [
+   [
+    50.7252,
+    -2.9366,
+    "poi",
+    {
+     "pt": "Lyme Regis, Inglaterra",
+     "en": "Lyme Regis, England",
+     "es": "Lyme Regis, Inglaterra",
+     "fr": "Lyme Regis, Angleterre"
+    },
+    {
+     "pt": "10 de dezembro de 1823",
+     "en": "10 December 1823",
+     "es": "10 de diciembre de 1823",
+     "fr": "10 décembre 1823"
+    },
+    {
+     "pt": "Mary Anning achou aqui o primeiro plesiossauro quase completo. O desenho que ela fez correu entre os geólogos, e três cópias chegaram a Cuvier, em Paris.",
+     "en": "Mary Anning found the first near-complete plesiosaur here. The drawing she made passed among geologists, and three copies reached Cuvier in Paris.",
+     "es": "Mary Anning halló aquí el primer plesiosaurio casi completo. El dibujo que hizo circuló entre los geólogos, y tres copias llegaron a Cuvier, en París.",
+     "fr": "Mary Anning trouva ici le premier plésiosaure presque complet. Son dessin circula parmi les géologues, et trois copies parvinrent à Cuvier, à Paris."
+    }
+   ]
+  ]
+ },
+ "douglass-onesimus-boylston-smallpox": {
+  "v": {
+   "globo": [
+    -71.0589,
+    42.3601
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "Boston, onde a varíola entrou de navio em abril de 1721.",
+   "en": "Boston, where smallpox came ashore in April 1721.",
+   "es": "Boston, donde la viruela entró en barco en abril de 1721.",
+   "fr": "Boston, où la variole débarqua en avril 1721."
+  },
+  "pts": [
+   [
+    42.3601,
+    -71.0589,
+    "poi",
+    {
+     "pt": "Boston, Massachusetts",
+     "en": "Boston, Massachusetts",
+     "es": "Boston, Massachusetts",
+     "fr": "Boston, Massachusetts"
+    },
+    {
+     "pt": "abril de 1721 a fevereiro de 1722",
+     "en": "April 1721 to February 1722",
+     "es": "abril de 1721 a febrero de 1722",
+     "fr": "avril 1721 à février 1722"
+    },
+    {
+     "pt": "Mais da metade da cidade adoeceu e 844 pessoas morreram. Boylston inoculou perto de 250 pessoas; seis morreram.",
+     "en": "More than half the town fell ill and 844 people died. Boylston inoculated about 250 people; six died.",
+     "es": "Más de la mitad de la ciudad enfermó y murieron 844 personas. Boylston inoculó a unas 250; murieron seis.",
+     "fr": "Plus de la moitié de la ville tomba malade et 844 personnes moururent. Boylston en inocula environ 250 ; six moururent."
+    }
+   ]
+  ]
+ },
+ "eddington-chandrasekhar-dying-stars": {
+  "v": {
+   "globo": [
+    -0.1394,
+    51.5091
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "Burlington House, em Londres, onde os dois falaram na mesma tarde de janeiro de 1935.",
+   "en": "Burlington House in London, where both men spoke on the same January day in 1935.",
+   "es": "Burlington House, en Londres, donde los dos hablaron el mismo día de enero de 1935.",
+   "fr": "Burlington House, à Londres, où les deux hommes parlèrent le même jour de janvier 1935."
+  },
+  "pts": [
+   [
+    51.5091,
+    -0.1394,
+    "poi",
+    {
+     "pt": "Burlington House, Londres",
+     "en": "Burlington House, London",
+     "es": "Burlington House, Londres",
+     "fr": "Burlington House, Londres"
+    },
+    {
+     "pt": "11 de janeiro de 1935",
+     "en": "11 January 1935",
+     "es": "11 de enero de 1935",
+     "fr": "11 janvier 1935"
+    },
+    {
+     "pt": "Chandrasekhar mostrou aqui a conta completa. Eddington falou logo depois, contra ele, e o jovem indiano não teve direito a resposta.",
+     "en": "Chandrasekhar presented his full calculation here. Eddington spoke straight afterwards, against him, and the young Indian was not allowed to reply.",
+     "es": "Chandrasekhar mostró aquí la cuenta completa. Eddington habló enseguida, en su contra, y el joven indio no pudo responder.",
+     "fr": "Chandrasekhar présenta ici son calcul complet. Eddington parla juste après, contre lui, et le jeune Indien n’eut pas le droit de répondre."
+    }
+   ]
+  ]
+ },
+ "fertilizer-school-dobereiner-soybean": {
+  "v": {
+   "globo": [
+    -43.6869,
+    -22.7566
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Seropédica, no Rio de Janeiro, onde Johanna Döbereiner trabalhou a vida toda.",
+   "en": "Seropédica, Rio de Janeiro, where Johanna Döbereiner worked all her life.",
+   "es": "Seropédica, en Río de Janeiro, donde Johanna Döbereiner trabajó toda la vida.",
+   "fr": "Seropédica, dans l’État de Rio de Janeiro, où Johanna Döbereiner travailla toute sa vie."
+  },
+  "pts": [
+   [
+    -22.7566,
+    -43.6869,
+    "poi",
+    {
+     "pt": "Seropédica, Brasil",
+     "en": "Seropédica, Brazil",
+     "es": "Seropédica, Brasil",
+     "fr": "Seropédica, Brésil"
+    },
+    {
+     "pt": "1951 a 2000",
+     "en": "1951 to 2000",
+     "es": "1951 a 2000",
+     "fr": "1951 à 2000"
+    },
+    {
+     "pt": "Ela reparou aqui numa grama que ficava verde sem adubo. Foi por aí que começou.",
+     "en": "Here she noticed a grass that stayed green without fertiliser. That was where it began.",
+     "es": "Aquí reparó en un pasto que seguía verde sin abono. Por ahí empezó.",
+     "fr": "Ici elle remarqua une herbe qui restait verte sans engrais. C’est par là que tout commença."
+    }
+   ]
+  ]
+ },
+ "geoffroy-meckel-platypus-eggs": {
+  "v": {
+   "globo": [
+    151.609,
+    -25.6276
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "O rio Burnett, em Queensland, onde o ovo foi achado em agosto de 1884.",
+   "en": "The Burnett River in Queensland, where the egg was found in August 1884.",
+   "es": "El río Burnett, en Queensland, donde se halló el huevo en agosto de 1884.",
+   "fr": "La rivière Burnett, dans le Queensland, où l’œuf fut trouvé en août 1884."
+  },
+  "pts": [
+   [
+    -25.6276,
+    151.609,
+    "poi",
+    {
+     "pt": "Gayndah, Austrália",
+     "en": "Gayndah, Australia",
+     "es": "Gayndah, Australia",
+     "fr": "Gayndah, Australie"
+    },
+    {
+     "pt": "24 a 29 de agosto de 1884",
+     "en": "24 to 29 August 1884",
+     "es": "24 a 29 de agosto de 1884",
+     "fr": "24 au 29 août 1884"
+    },
+    {
+     "pt": "Caldwell acampou perto do rio, fora da cidade. Ele mesmo escreveu que não teria conseguido nada sem os aborígenes que trabalharam na busca.",
+     "en": "Caldwell camped near the river, away from the town. He wrote himself that he could not have succeeded without the Aboriginal people who worked on the search.",
+     "es": "Caldwell acampó cerca del río, fuera del pueblo. Él mismo escribió que no habría logrado nada sin los aborígenes que trabajaron en la búsqueda.",
+     "fr": "Caldwell campa près de la rivière, loin de la ville. Il écrivit lui-même qu’il n’aurait pas réussi sans les Aborigènes qui participèrent à la recherche."
+    }
+   ]
+  ]
+ },
+ "grandidier-ferrand-origin-of-the-malagasy": {
+  "v": {
+   "globo": [
+    47.5079,
+    -18.8792
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "Madagascar, a 400 quilômetros da África e a mais de 6 mil da Indonésia.",
+   "en": "Madagascar, 400 kilometres from Africa and more than 6,000 from Indonesia.",
+   "es": "Madagascar, a 400 kilómetros de África y a más de 6.000 de Indonesia.",
+   "fr": "Madagascar, à 400 kilomètres de l’Afrique et à plus de 6 000 de l’Indonésie."
+  },
+  "pts": [
+   [
+    -18.8792,
+    47.5079,
+    "poi",
+    {
+     "pt": "Antananarivo, Madagascar",
+     "en": "Antananarivo, Madagascar",
+     "es": "Antananarivo, Madagascar",
+     "fr": "Antananarivo, Madagascar"
+    },
+    {
+     "pt": "há mais de mil anos",
+     "en": "more than a thousand years ago",
+     "es": "hace más de mil años",
+     "fr": "il y a plus de mille ans"
+    },
+    {
+     "pt": "Gente vinda de barco da região de Bornéu e gente vinda da África formaram aqui um só povo, com uma só língua.",
+     "en": "People who came by boat from the Borneo region and people from Africa became one people here, with one language.",
+     "es": "Gente llegada en barco de la región de Borneo y gente llegada de África formaron aquí un solo pueblo, con una sola lengua.",
+     "fr": "Des gens venus en bateau de la région de Bornéo et des gens venus d’Afrique formèrent ici un seul peuple, avec une seule langue."
+    }
+   ]
+  ]
+ },
+ "gutenberg-lehmann-earths-core": {
+  "v": {
+   "globo": [
+    12.5727,
+    55.6876
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Copenhague, onde Inge Lehmann leu um terremoto do outro lado do mundo.",
+   "en": "Copenhagen, where Inge Lehmann read an earthquake from the other side of the world.",
+   "es": "Copenhague, donde Inge Lehmann leyó un terremoto del otro lado del mundo.",
+   "fr": "Copenhague, où Inge Lehmann lut un séisme de l’autre bout du monde."
+  },
+  "pts": [
+   [
+    55.6876,
+    12.5727,
+    "poi",
+    {
+     "pt": "Copenhague, Dinamarca",
+     "en": "Copenhagen, Denmark",
+     "es": "Copenhague, Dinamarca",
+     "fr": "Copenhague, Danemark"
+    },
+    {
+     "pt": "1929 a 1936",
+     "en": "1929 to 1936",
+     "es": "1929 a 1936",
+     "fr": "1929 à 1936"
+    },
+    {
+     "pt": "O terremoto foi na Nova Zelândia, em 17 de junho de 1929. Os aparelhos da Dinamarca e da Groenlândia, quase do lado oposto da Terra, ouviram o eco do centro do planeta.",
+     "en": "The earthquake was in New Zealand, on 17 June 1929. Instruments in Denmark and Greenland, almost on the opposite side of the Earth, heard the echo from the centre of the planet.",
+     "es": "El terremoto fue en Nueva Zelanda, el 17 de junio de 1929. Los aparatos de Dinamarca y Groenlandia, casi al otro lado de la Tierra, oyeron el eco del centro del planeta.",
+     "fr": "Le séisme eut lieu en Nouvelle-Zélande, le 17 juin 1929. Les appareils du Danemark et du Groenland, presque à l’opposé, entendirent l’écho du centre de la planète."
+    }
+   ]
+  ]
+ },
+ "keith-dart-taung-child": {
+  "v": {
+   "globo": [
+    24.6331,
+    -27.6186
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "A pedreira de Taung, onde o crânio saiu da rocha em 1924.",
+   "en": "The quarry at Taung, where the skull came out of the rock in 1924.",
+   "es": "La cantera de Taung, donde el cráneo salió de la roca en 1924.",
+   "fr": "La carrière de Taung, où le crâne sortit de la roche en 1924."
+  },
+  "pts": [
+   [
+    -27.6186,
+    24.6331,
+    "poi",
+    {
+     "pt": "Taung, África do Sul",
+     "en": "Taung, South Africa",
+     "es": "Taung, Sudáfrica",
+     "fr": "Taung, Afrique du Sud"
+    },
+    {
+     "pt": "novembro de 1924",
+     "en": "November 1924",
+     "es": "noviembre de 1924",
+     "fr": "novembre 1924"
+    },
+    {
+     "pt": "Os trabalhadores da pedreira de calcário soltaram a pedra com explosivo. De Bruyn, o encarregado, notou que aquele não era mais um babuíno.",
+     "en": "Workers at the limestone quarry blasted the stone loose. De Bruyn, who was in charge of the blasting, noticed that this was not another baboon.",
+     "es": "Los trabajadores de la cantera de caliza soltaron la piedra con explosivos. De Bruyn, el encargado, notó que no era otro babuino.",
+     "fr": "Les ouvriers de la carrière de calcaire détachèrent la pierre à l’explosif. De Bruyn, le chef d’équipe, vit que ce n’était pas un babouin de plus."
+    }
+   ]
+  ]
+ },
+ "koettlitz-holst-frolich-scurvy": {
+  "v": {
+   "globo": [
+    166.6417,
+    -77.8455
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Hut Point, na Antártica, onde o escorbuto apareceu em 1902.",
+   "en": "Hut Point, Antarctica, where scurvy appeared in 1902.",
+   "es": "Hut Point, en la Antártida, donde apareció el escorbuto en 1902.",
+   "fr": "Hut Point, en Antarctique, où le scorbut apparut en 1902."
+  },
+  "pts": [
+   [
+    -77.8455,
+    166.6417,
+    "poi",
+    {
+     "pt": "Hut Point, ilha de Ross",
+     "en": "Hut Point, Ross Island",
+     "es": "Hut Point, isla de Ross",
+     "fr": "Hut Point, île de Ross"
+    },
+    {
+     "pt": "outubro de 1902",
+     "en": "October 1902",
+     "es": "octubre de 1902",
+     "fr": "octobre 1902"
+    },
+    {
+     "pt": "O navio Discovery passou aqui dois invernos preso no gelo. A carne fresca de foca acabou com o surto, mas ninguém a bordo entendeu bem por quê.",
+     "en": "The Discovery spent two winters here locked in the ice. Fresh seal meat ended the outbreak, but nobody on board quite understood why.",
+     "es": "El Discovery pasó aquí dos inviernos atrapado en el hielo. La carne fresca de foca acabó con el brote, pero nadie a bordo entendió bien por qué.",
+     "fr": "Le Discovery passa ici deux hivers pris dans la glace. La viande fraîche de phoque mit fin au mal, sans que personne à bord comprît bien pourquoi."
+    }
+   ]
+  ]
+ },
+ "lavoisier-chladni-stones-from-the-sky": {
+  "v": {
+   "globo": [
+    0.6281,
+    48.7613
+   ],
+   "gz": 2.5
+  },
+  "cap": {
+   "pt": "L’Aigle, na Normandia, onde caíram perto de 3 mil pedras em 1803.",
+   "en": "L’Aigle, in Normandy, where some 3,000 stones fell in 1803.",
+   "es": "L’Aigle, en Normandía, donde cayeron unas 3.000 piedras en 1803.",
+   "fr": "L’Aigle, en Normandie, où tombèrent près de 3 000 pierres en 1803."
+  },
+  "pts": [
+   [
+    48.7613,
+    0.6281,
+    "poi",
+    {
+     "pt": "L’Aigle, França",
+     "en": "L’Aigle, France",
+     "es": "L’Aigle, Francia",
+     "fr": "L’Aigle, France"
+    },
+    {
+     "pt": "26 de abril de 1803",
+     "en": "26 April 1803",
+     "es": "26 de abril de 1803",
+     "fr": "26 avril 1803"
+    },
+    {
+     "pt": "Jean-Baptiste Biot andou de aldeia em aldeia, ouviu os moradores e marcou no mapa onde cada pedra caiu.",
+     "en": "Jean-Baptiste Biot walked from village to village, listened to the people and marked on a map where the stones had fallen.",
+     "es": "Jean-Baptiste Biot fue de aldea en aldea, escuchó a los vecinos y marcó en el mapa dónde cayó cada piedra.",
+     "fr": "Jean-Baptiste Biot alla de village en village, écouta les habitants et porta sur une carte les points de chute."
+    }
+   ]
+  ]
+ },
+ "mangelsdorf-beadle-origin-of-maize": {
+  "v": {
+   "globo": [
+    -99.53,
+    18.352
+   ],
+   "gz": 1.8
+  },
+  "cap": {
+   "pt": "O vale do rio Balsas, no México, onde o teosinto virou milho.",
+   "en": "The Balsas River valley in Mexico, where teosinte became maize.",
+   "es": "El valle del río Balsas, en México, donde el teosinte se volvió maíz.",
+   "fr": "La vallée du Balsas, au Mexique, où la téosinte devint maïs."
+  },
+  "pts": [
+   [
+    18.352,
+    -99.53,
+    "poi",
+    {
+     "pt": "Vale do Balsas, México",
+     "en": "Balsas valley, Mexico",
+     "es": "Valle del Balsas, México",
+     "fr": "Vallée du Balsas, Mexique"
+    },
+    {
+     "pt": "há cerca de 9 mil anos",
+     "en": "about 9,000 years ago",
+     "es": "hace unos 9.000 años",
+     "fr": "il y a environ 9 000 ans"
+    },
+    {
+     "pt": "O DNA do milho de toda a América aponta para o teosinto que ainda cresce nestas encostas quentes. Restos de grão de 8.700 anos foram achados num abrigo da região.",
+     "en": "The DNA of maize from all over the Americas points to the teosinte still growing on these warm slopes. Grain remains 8,700 years old were found in a shelter in the area.",
+     "es": "El ADN del maíz de toda América apunta al teosinte que aún crece en estas laderas cálidas. Restos de grano de 8.700 años se hallaron en un abrigo de la zona.",
+     "fr": "L’ADN du maïs de toute l’Amérique désigne la téosinte qui pousse encore sur ces pentes chaudes. Des restes de grain vieux de 8 700 ans ont été trouvés dans un abri de la région."
+    }
+   ]
+  ]
+ },
+ "millikan-compton-cosmic-rays": {
+  "v": {
+   "globo": [
+    -79.5199,
+    8.9824
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "O Panamá, perto do equador, onde os raios cósmicos chegam mais fracos.",
+   "en": "Panama, near the equator, where cosmic rays arrive weaker.",
+   "es": "Panamá, cerca del ecuador, donde los rayos cósmicos llegan más débiles.",
+   "fr": "Le Panama, près de l’équateur, où les rayons cosmiques arrivent plus faibles."
+  },
+  "pts": [
+   [
+    8.9824,
+    -79.5199,
+    "poi",
+    {
+     "pt": "Panamá",
+     "en": "Panama",
+     "es": "Panamá",
+     "fr": "Panama"
+    },
+    {
+     "pt": "1932 e 1933",
+     "en": "1932 and 1933",
+     "es": "1932 y 1933",
+     "fr": "1932 et 1933"
+    },
+    {
+     "pt": "Aqui se mediu menos radiação que na Califórnia, na mesma altitude. Foi Millikan quem publicou o número, e com ele deu razão ao rival.",
+     "en": "Less radiation was measured here than in California at the same height. It was Millikan who published the figure, and with it he proved his rival right.",
+     "es": "Aquí se midió menos radiación que en California, a la misma altura. Fue Millikan quien publicó la cifra, y con ella dio la razón a su rival.",
+     "fr": "On mesura ici moins de rayonnement qu’en Californie, à la même altitude. C’est Millikan qui publia le chiffre, donnant ainsi raison à son rival."
+    }
+   ]
+  ]
+ },
+ "omori-imamura-tokyo-earthquake": {
+  "v": {
+   "globo": [
+    139.6917,
+    35.6895
+   ],
+   "gz": 1.8
+  },
+  "cap": {
+   "pt": "Tóquio, onde o terremoto de 1º de setembro de 1923 virou incêndio.",
+   "en": "Tokyo, where the earthquake of 1 September 1923 turned into a fire.",
+   "es": "Tokio, donde el terremoto del 1 de septiembre de 1923 se volvió incendio.",
+   "fr": "Tokyo, où le séisme du 1er septembre 1923 devint un incendie."
+  },
+  "pts": [
+   [
+    35.6895,
+    139.6917,
+    "poi",
+    {
+     "pt": "Tóquio, Japão",
+     "en": "Tokyo, Japan",
+     "es": "Tokio, Japón",
+     "fr": "Tokyo, Japon"
+    },
+    {
+     "pt": "1º de setembro de 1923",
+     "en": "1 September 1923",
+     "es": "1 de septiembre de 1923",
+     "fr": "1er septembre 1923"
+    },
+    {
+     "pt": "Dois minutos antes do meio-dia, com os fogões acesos para o almoço, a terra tremeu. Morreram cerca de 105 mil pessoas em Tóquio, Yokohama e arredores.",
+     "en": "Two minutes before noon, with stoves lit for lunch, the ground shook. About 105,000 people died in Tokyo, Yokohama and the surrounding area.",
+     "es": "Dos minutos antes del mediodía, con las cocinas encendidas para el almuerzo, tembló la tierra. Murieron unas 105.000 personas en Tokio, Yokohama y alrededores.",
+     "fr": "Deux minutes avant midi, fourneaux allumés pour le déjeuner, la terre trembla. Environ 105 000 personnes moururent à Tokyo, à Yokohama et alentour."
+    }
+   ]
+  ]
+ },
+ "pettenkofer-koch-cholera": {
+  "v": {
+   "globo": [
+    9.9937,
+    53.5511
+   ],
+   "gz": 2.5
+  },
+  "cap": {
+   "pt": "Hamburgo e Altona, lado a lado no rio Elba, em 1892.",
+   "en": "Hamburg and Altona, side by side on the Elbe, in 1892.",
+   "es": "Hamburgo y Altona, una junto a otra en el Elba, en 1892.",
+   "fr": "Hambourg et Altona, côte à côte sur l’Elbe, en 1892."
+  },
+  "pts": [
+   [
+    53.5511,
+    9.9937,
+    "poi",
+    {
+     "pt": "Hamburgo, Alemanha",
+     "en": "Hamburg, Germany",
+     "es": "Hamburgo, Alemania",
+     "fr": "Hambourg, Allemagne"
+    },
+    {
+     "pt": "agosto a outubro de 1892",
+     "en": "August to October 1892",
+     "es": "agosto a octubre de 1892",
+     "fr": "août à octobre 1892"
+    },
+    {
+     "pt": "Hamburgo bebia água do rio sem filtrar, e cerca de 8.600 pessoas morreram. Altona filtrava a sua com areia e quase não teve casos, em ruas que eram as mesmas.",
+     "en": "Hamburg drank unfiltered river water, and about 8,600 people died. Altona filtered its water through sand and had hardly any cases, in streets the two shared.",
+     "es": "Hamburgo bebía agua del río sin filtrar, y murieron unas 8.600 personas. Altona filtraba la suya con arena y casi no tuvo casos, en calles que eran las mismas.",
+     "fr": "Hambourg buvait l’eau du fleuve sans la filtrer, et 8 600 personnes environ moururent. Altona filtrait la sienne au sable et n’eut presque aucun cas, dans des rues communes."
+    }
+   ]
+  ]
+ },
+ "ptolemy-ibn-al-haytham-how-we-see": {
+  "v": {
+   "globo": [
+    31.2612,
+    30.0459
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "O Cairo, onde Ibn al-Haytham fez quase toda a sua pesquisa, no começo do século 11.",
+   "en": "Cairo, where Ibn al-Haytham did most of his research in the early 11th century.",
+   "es": "El Cairo, donde Ibn al-Haytham hizo casi toda su investigación, a comienzos del siglo XI.",
+   "fr": "Le Caire, où Ibn al-Haytham mena l’essentiel de ses recherches au début du XIe siècle."
+  },
+  "pts": [
+   [
+    30.0459,
+    31.2612,
+    "poi",
+    {
+     "pt": "Cairo, Egito",
+     "en": "Cairo, Egypt",
+     "es": "El Cairo, Egipto",
+     "fr": "Le Caire, Égypte"
+    },
+    {
+     "pt": "por volta de 1011 a 1040",
+     "en": "around 1011 to 1040",
+     "es": "hacia 1011 a 1040",
+     "fr": "vers 1011 à 1040"
+    },
+    {
+     "pt": "Nascido em Basra, hoje no Iraque, Ibn al-Haytham trabalhou aqui sob o califa al-Hakim. Alexandria, a cidade de Ptolomeu, fica a menos de 200 quilômetros.",
+     "en": "Born in Basra, now in Iraq, Ibn al-Haytham worked here under the caliph al-Hakim. Alexandria, Ptolemy’s city, is less than 200 kilometres away.",
+     "es": "Nacido en Basora, hoy en Irak, Ibn al-Haytham trabajó aquí bajo el califa al-Hakim. Alejandría, la ciudad de Ptolomeo, está a menos de 200 kilómetros.",
+     "fr": "Né à Bassora, aujourd’hui en Irak, Ibn al-Haytham travailla ici sous le calife al-Hakim. Alexandrie, la ville de Ptolémée, est à moins de 200 kilomètres."
+    }
+   ]
+  ]
+ },
+ "redfield-espy-storms": {
+  "v": {
+   "globo": [
+    -72.6506,
+    41.5623
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "Middletown, em Connecticut, onde as árvores caídas mostraram o giro do vento.",
+   "en": "Middletown, Connecticut, where fallen trees showed the wind turning.",
+   "es": "Middletown, en Connecticut, donde los árboles caídos mostraron el giro del viento.",
+   "fr": "Middletown, dans le Connecticut, où les arbres abattus montrèrent la rotation du vent."
+  },
+  "pts": [
+   [
+    41.5623,
+    -72.6506,
+    "poi",
+    {
+     "pt": "Middletown, Connecticut",
+     "en": "Middletown, Connecticut",
+     "es": "Middletown, Connecticut",
+     "fr": "Middletown, Connecticut"
+    },
+    {
+     "pt": "setembro de 1821",
+     "en": "September 1821",
+     "es": "septiembre de 1821",
+     "fr": "septembre 1821"
+    },
+    {
+     "pt": "Aqui as árvores tinham caído para noroeste. Pouco mais de 100 quilômetros adiante, em Massachusetts, apontavam para sudeste.",
+     "en": "Here the trees had fallen towards the north-west. Little more than 100 kilometres on, in Massachusetts, they pointed south-east.",
+     "es": "Aquí los árboles habían caído hacia el noroeste. A poco más de 100 kilómetros, en Massachusetts, apuntaban al sureste.",
+     "fr": "Ici, les arbres étaient tombés vers le nord-ouest. À un peu plus de 100 kilomètres, dans le Massachusetts, ils pointaient vers le sud-est."
+    }
+   ]
+  ]
+ },
+ "reiche-hawkins-nazca-lines": {
+  "v": {
+   "globo": [
+    -75.13,
+    -14.739
+   ],
+   "gz": 2.5
+  },
+  "cap": {
+   "pt": "O deserto de Nazca, no sul do Peru.",
+   "en": "The Nazca desert, southern Peru.",
+   "es": "El desierto de Nazca, en el sur del Perú.",
+   "fr": "Le désert de Nazca, dans le sud du Pérou."
+  },
+  "pts": [
+   [
+    -14.739,
+    -75.13,
+    "poi",
+    {
+     "pt": "Linhas de Nazca, Peru",
+     "en": "Nazca Lines, Peru",
+     "es": "Líneas de Nazca, Perú",
+     "fr": "Lignes de Nazca, Pérou"
+    },
+    {
+     "pt": "1941 a 1998",
+     "en": "1941 to 1998",
+     "es": "1941 a 1998",
+     "fr": "1941 à 1998"
+    },
+    {
+     "pt": "Maria Reiche mediu e varreu estas linhas por mais de quarenta anos. Hawkins veio em 1968 com um computador, e saiu sem achar o calendário.",
+     "en": "Maria Reiche measured and swept these lines for more than forty years. Hawkins came in 1968 with a computer, and left without finding the calendar.",
+     "es": "Maria Reiche midió y barrió estas líneas durante más de cuarenta años. Hawkins vino en 1968 con un ordenador, y se fue sin hallar el calendario.",
+     "fr": "Maria Reiche mesura et balaya ces lignes pendant plus de quarante ans. Hawkins vint en 1968 avec un ordinateur, et repartit sans trouver le calendrier."
+    }
+   ]
+  ]
+ },
+ "russell-payne-what-stars-are-made-of": {
+  "v": {
+   "globo": [
+    -71.1282,
+    42.3815
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "O observatório de Harvard, onde Cecilia Payne leu a luz das estrelas em placas de vidro.",
+   "en": "The Harvard observatory, where Cecilia Payne read starlight on glass plates.",
+   "es": "El observatorio de Harvard, donde Cecilia Payne leyó la luz de las estrellas en placas de vidrio.",
+   "fr": "L’observatoire de Harvard, où Cecilia Payne lut la lumière des étoiles sur des plaques de verre."
+  },
+  "pts": [
+   [
+    42.3815,
+    -71.1282,
+    "poi",
+    {
+     "pt": "Observatório de Harvard, Cambridge",
+     "en": "Harvard College Observatory, Cambridge",
+     "es": "Observatorio de Harvard, Cambridge",
+     "fr": "Observatoire de Harvard, Cambridge"
+    },
+    {
+     "pt": "1923 a 1925",
+     "en": "1923 to 1925",
+     "es": "1923 a 1925",
+     "fr": "1923 à 1925"
+    },
+    {
+     "pt": "Payne chegou da Inglaterra em 1923 e defendeu a tese em 1925. Virou professora titular aqui só em 1956.",
+     "en": "Payne arrived from England in 1923 and defended her thesis in 1925. She became a full professor here only in 1956.",
+     "es": "Payne llegó de Inglaterra en 1923 y defendió la tesis en 1925. No fue catedrática aquí hasta 1956.",
+     "fr": "Payne arriva d’Angleterre en 1923 et soutint sa thèse en 1925. Elle ne devint professeure titulaire ici qu’en 1956."
+    }
+   ]
+  ]
+ },
+ "simpson-callendar-warming-air": {
+  "v": {
+   "globo": [
+    -155.5763,
+    19.5362
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Mauna Loa, no Havaí, onde o ar é medido desde 1958.",
+   "en": "Mauna Loa, Hawaii, where the air has been measured since 1958.",
+   "es": "Mauna Loa, en Hawái, donde se mide el aire desde 1958.",
+   "fr": "Mauna Loa, à Hawaï, où l’air est mesuré depuis 1958."
+  },
+  "pts": [
+   [
+    19.5362,
+    -155.5763,
+    "poi",
+    {
+     "pt": "Observatório de Mauna Loa",
+     "en": "Mauna Loa Observatory",
+     "es": "Observatorio de Mauna Loa",
+     "fr": "Observatoire du Mauna Loa"
+    },
+    {
+     "pt": "desde 1958",
+     "en": "since 1958",
+     "es": "desde 1958",
+     "fr": "depuis 1958"
+    },
+    {
+     "pt": "A mais de 3 mil metros, longe de cidades e florestas, o aparelho de Charles Keeling mostrou o gás carbônico subindo ano após ano.",
+     "en": "More than 3,000 metres up, far from cities and forests, Charles Keeling’s instrument showed carbon dioxide rising year after year.",
+     "es": "A más de 3.000 metros, lejos de ciudades y bosques, el aparato de Charles Keeling mostró el dióxido de carbono subiendo año tras año.",
+     "fr": "À plus de 3 000 mètres, loin des villes et des forêts, l’appareil de Charles Keeling montra le dioxyde de carbone en hausse année après année."
+    }
+   ]
+  ]
+ },
+ "von-braun-houbolt-way-to-the-moon": {
+  "v": {
+   "globo": [
+    -86.67,
+    34.65
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "Huntsville, no Alabama, onde von Braun mudou de lado em 1962.",
+   "en": "Huntsville, Alabama, where von Braun changed sides in 1962.",
+   "es": "Huntsville, en Alabama, donde von Braun cambió de lado en 1962.",
+   "fr": "Huntsville, en Alabama, où von Braun changea de camp en 1962."
+  },
+  "pts": [
+   [
+    34.65,
+    -86.67,
+    "poi",
+    {
+     "pt": "Huntsville, Estados Unidos",
+     "en": "Huntsville, United States",
+     "es": "Huntsville, Estados Unidos",
+     "fr": "Huntsville, États-Unis"
+    },
+    {
+     "pt": "7 de junho de 1962",
+     "en": "7 June 1962",
+     "es": "7 de junio de 1962",
+     "fr": "7 juin 1962"
+    },
+    {
+     "pt": "Depois de um dia inteiro de apresentações da própria equipe, von Braun se levantou e escolheu o plano que não era o dela.",
+     "en": "After a full day of presentations by his own team, von Braun stood up and chose the plan that was not theirs.",
+     "es": "Tras un día entero de presentaciones de su propio equipo, von Braun se levantó y eligió el plan que no era el de ellos.",
+     "fr": "Après une journée entière d’exposés de sa propre équipe, von Braun se leva et choisit le plan qui n’était pas le leur."
+    }
+   ]
+  ]
+ }
+}

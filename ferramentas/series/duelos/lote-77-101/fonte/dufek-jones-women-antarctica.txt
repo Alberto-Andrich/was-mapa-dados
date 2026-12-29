@@ -1,0 +1,194 @@
+fim: prova
+class: altos direitos|e5|po
+img: First women at the South Pole Pam Young, Jean Pearson, Lois Jones, Eileen McSaveney, Kay Lindsay and Terry Tickhill.jpg | Marinha dos Estados Unidos (a conferir), 12/11/1969 | licença a conferir | 624 x 338 | n
+uso: lado B e corpo: as seis mulheres no Polo Sul, em 12 de novembro de 1969, com o almirante Welch no meio | side B and body: the six women at the South Pole on 12 November 1969, with Admiral Welch in the middle | lado B y cuerpo: las seis mujeres en el Polo Sur, el 12 de noviembre de 1969, con el almirante Welch en el centro | côté B et corps : les six femmes au pôle Sud, le 12 novembre 1969, avec l’amiral Welch au milieu
+img: George Dufek.jpg | Marinha dos Estados Unidos (a conferir) | licença a conferir | 1383 x 1645 | n
+uso: lado A: o almirante George Dufek | side A: Admiral George Dufek | lado A: el almirante George Dufek | côté A : l’amiral George Dufek
+img: Labyrinth, Wright Valley, McMurdo Dry Valleys, Antarctica.jpg | autor na página do Commons, 2013 | licença a conferir | a conferir | n
+uso: abertura: o vale Wright, nos Vales Secos, onde a equipe trabalhou | opening: the Wright Valley in the Dry Valleys, where the team worked | apertura: el valle Wright, en los Valles Secos, donde trabajó el equipo | ouverture : la vallée Wright, dans les Vallées sèches, où l’équipe travailla
+src: https://www.nsf.gov/science-matters/one-giant-leap-womankind-women-south-pole | A equipe de 1969 e a chegada ao polo | The 1969 team and the arrival at the Pole | El equipo de 1969 y la llegada al polo | L’équipe de 1969 et l’arrivée au pôle | National Science Foundation
+src: https://antarcticsun.usap.gov/features/1946 | Os dez anos de recusa da Marinha, contados por Colin Bull | The Navy’s ten years of refusal, told by Colin Bull | Los diez años de negativa de la Marina, contados por Colin Bull | Les dix ans de refus de la Marine, racontés par Colin Bull | The Antarctic Sun
+src: https://annex.exploratorium.edu/origins/antarctica/people/women2.html | A proibição e as primeiras pesquisadoras | The ban and the first women researchers | La prohibición y las primeras investigadoras | L’interdiction et les premières chercheuses | Exploratorium
+src: https://en.wikipedia.org/wiki/Women_in_Antarctica | A frase de Dufek em 1956 e as mulheres de outros países | Dufek’s 1956 remark and the women of other countries | La frase de Dufek en 1956 y las mujeres de otros países | La phrase de Dufek en 1956 et les femmes d’autres pays | Wikipedia
+src: https://eos.org/opinions/overcoming-ice-and-stereotypes-at-the-bottom-of-the-world | Cinquenta anos depois | Fifty years on | Cincuenta años después | Cinquante ans après | Eos
+go: /destinations/antarctic-peninsula | A Antártica que se visita hoje: [Península Antártica]. | The Antarctica people visit today: the [Antarctic Peninsula]. | La Antártida que se visita hoy: la [península Antártica]. | L’Antarctique que l’on visite aujourd’hui : la [péninsule Antarctique].
+go: /duel-of-ideas/curzon-bird-women-geographical-society | A mesma briga, 70 anos antes: [Curzon e Isabella Bird]. | The same quarrel, 70 years earlier: [Curzon and Isabella Bird]. | La misma disputa, 70 años antes: [Curzon e Isabella Bird]. | La même querelle, 70 ans plus tôt : [Curzon et Isabella Bird].
+mapv: 165,-80,0.7 | A base, o vale e o polo. | The base, the valley and the Pole. | La base, el valle y el polo. | La base, la vallée et le pôle.
+map: -77.8463,166.6682,cid | Base McMurdo | McMurdo Station | Base McMurdo | Base McMurdo | desde 1956 | since 1956 | desde 1956 | depuis 1956 | A base da Marinha dos Estados Unidos que não transportava mulheres. | The US Navy base that would not carry women. | La base de la Marina de Estados Unidos que no transportaba mujeres. | La base de la Marine américaine qui refusait de transporter des femmes.
+map: -77.5300,161.5700,poi | Vale Wright, Vales Secos | Wright Valley, Dry Valleys | Valle Wright, Valles Secos | Vallée Wright, Vallées sèches | fim de 1969 | late 1969 | finales de 1969 | fin 1969 | Lois Jones e três colegas recolhem rochas e água para saber de onde vem o sal dos lagos. | Lois Jones and three colleagues collect rock and water to learn where the lakes’ salt comes from. | Lois Jones y tres colegas recogen rocas y agua para saber de dónde viene la sal de los lagos. | Lois Jones et trois collègues prélèvent roches et eau pour savoir d’où vient le sel des lacs.
+== pt
+titulo: Dufek x Lois Jones: mulher pode ir à Antártica?
+pergunta: Por que as mulheres foram barradas no gelo?
+seo: Mulheres na Antártica: Dufek x Lois Jones
+desc: O almirante Dufek não queria mulheres nas bases americanas da Antártica. A geoquímica Lois Jones levou uma equipe só delas em 1969. Veja quem tinha razão.
+area: Antártica
+a: George Dufek (1903 a 1977), almirante, chefe das operações americanas na Antártica
+fa: Base polar é vida dura entre homens; mulher ali atrapalha o trabalho e o moral da tropa.
+b: Lois Jones (1934 a 2000), geoquímica americana
+fb: As rochas que estudo estão lá, e carregar pedra no frio não depende de ser homem.
+lugar: McMurdo e Vales Secos, Antártica
+anos: 1956 a 1974
+dec: Uma temporada de trabalho: em 1969 quatro pesquisadoras viveram em barraca nos Vales Secos e voltaram com os dados
+tl: 1935: Caroline Mikkelsen, norueguesa, desembarca na costa antártica
+tl: 1947: Edith Ronne e Jennie Darlington passam um ano no continente
+tl: 1956: Dufek declara que é contra mulheres nas equipes americanas
+tl: 1969: em outubro, a equipe de Lois Jones chega a McMurdo; em 12 de novembro, vai ao Polo Sul
+tl: 1974: Mary Alice McWhinnie passa o inverno em McMurdo e chefia a pesquisa da base
+# cena
+Polo Sul, 12 de novembro de 1969. Um avião da Marinha americana pousa sobre esquis. A porta de trás se abre. Seis mulheres combinaram descer de braços dados, para que nenhuma fosse chamada de a primeira. O frio passa dos 40 graus negativos. Fotógrafos correm de costas à frente delas.
+
+No meio do grupo está Lois Jones, geoquímica, 35 anos. Ela preferia estar trabalhando. O polo foi ideia da Marinha, que até poucos meses antes dizia que nenhuma mulher poria os pés ali com a ajuda dela.
+
+As botas estalam na neve. Tiram a fotografia. O avião espera com os motores ligados, porque, se parar, congela.
+# a
+Dufek era um homem do gelo. Tinha voado com o almirante Byrd e em 1956 foi o primeiro americano a pisar no próprio Polo Sul. Comandava bases onde dezenas de homens passavam meses fechados, com um banheiro e pouca paciência. Temia brigas, ciúme e queixa das esposas em casa. Disse que mulheres entrariam nas equipes americanas só por cima do cadáver dele. Muitos concordavam. Até Jennie Darlington, que passou um ano lá, escreveu que aquele não era lugar para mulheres.
+# b
+Jones não queria fazer discurso. Fazia doutorado sobre os lagos salgados dos Vales Secos, um deserto gelado perto de McMurdo, e teve de trabalhar com amostras colhidas por homens. Queria escolher as próprias pedras. O chefe do instituto, Colin Bull, pedia havia dez anos à Marinha que levasse uma mulher. A resposta era sempre não. Em 1969, Jones propôs uma equipe inteira delas. Assim, pelo menos, caía a desculpa de mistura na barraca.
+# dec
+A Marinha cedeu, com condições. As quatro tinham de ser mulheres e provar que aguentavam. Eram Jones, a geóloga Eileen McSaveney, a entomóloga Kay Lindsay e Terry Tickhill, estudante de 19 anos que sabia consertar motor.
+
+Ficaram semanas nos vales. Andaram quilômetros com mochilas cheias de rocha, abriram buracos no gelo para tirar água, cozinharam em fogareiro. Jones voltou com o que queria: dados para mostrar que boa parte do sal dos lagos vinha das próprias rochas em volta, desgastadas devagar.
+
+Ninguém brigou, ninguém precisou ser salvo. O trabalho saiu, e a tese de Dufek ficou sem base. Cinco anos depois, Mary Alice McWhinnie chefiava a ciência em McMurdo e passava ali o inverno, com 128 homens e outra mulher. O teto da base continuou no lugar.
+# sob
+A proibição era americana, e já estava velha. Em 1956, a soviética Marie Klenova fazia mapas na costa antártica. Um ano antes de Jones, quatro cientistas argentinas trabalharam numa base do seu país.
+
+Chegar não resolveu tudo. As roupas eram de tamanho de homem, os jornais perguntavam sobre batom, e muitas ouviram piadas por anos. Mais tarde vieram à luz queixas graves de assédio em bases de vários países, e um relatório americano de 2022 mostrou que o problema era comum. Dufek achava que o risco eram as mulheres. O risco era o comportamento de alguns, e a falta de regra.
+
+Hoje há mulheres no comando de estações, navios e expedições inteiras. O vale onde Jones acampou tem um lago cheio de sal e de perguntas, e continua a receber geólogas.
+# err
+**Que elas foram as primeiras mulheres na Antártica.** Foram as primeiras no Polo Sul. Na costa, outras tinham chegado mais de trinta anos antes.
+
+**Que foram lá para aparecer na foto.** A visita ao polo durou poucas horas. O trabalho nos vales durou a temporada. É dele que saíram os artigos.
+== en
+titulo: Dufek vs. Lois Jones: can women go to Antarctica?
+pergunta: Why were women kept off the ice?
+seo: Women in Antarctica: Dufek vs. Lois Jones
+desc: Admiral Dufek did not want women at American bases in Antarctica. Geochemist Lois Jones took an all-woman team there in 1969. See who turned out to be right.
+area: Antarctica
+a: George Dufek (1903 to 1977), admiral, head of US operations in Antarctica
+fa: A polar base is a hard life among men; a woman there upsets the work and the morale of the crew.
+b: Lois Jones (1934 to 2000), American geochemist
+fb: The rocks I study are down there, and carrying stones in the cold does not depend on being a man.
+lugar: McMurdo and the Dry Valleys, Antarctica
+anos: 1956 to 1974
+dec: One season’s work: in 1969 four women researchers camped in the Dry Valleys and came back with the data
+tl: 1935: Caroline Mikkelsen, from Norway, lands on the Antarctic coast
+tl: 1947: Edith Ronne and Jennie Darlington spend a year on the continent
+tl: 1956: Dufek declares himself against women on American teams
+tl: 1969: in October, Lois Jones’s team reaches McMurdo; on 12 November it goes to the South Pole
+tl: 1974: Mary Alice McWhinnie winters at McMurdo and heads the station’s research
+# cena
+The South Pole, 12 November 1969. A US Navy plane lands on skis. The rear door opens. Six women have agreed to walk down arm in arm, so that none can be called the first. It is colder than minus 40. Photographers run backwards in front of them.
+
+In the middle is Lois Jones, a geochemist, 35. She would rather be working. The Pole was the idea of the Navy, which until a few months ago was saying that no woman would set foot there with its help.
+
+Boots squeak on the snow. The picture is taken. The plane waits with its engines running, because if they stop they will freeze.
+# a
+Dufek was a man of the ice. He had flown with Admiral Byrd, and in 1956 he was the first American to stand at the South Pole itself. He commanded bases where dozens of men spent months shut in, with one bathroom and little patience. He feared fights, jealousy and complaints from wives at home. He said that women would join American teams over his dead body. Many agreed with him. Even Jennie Darlington, who had spent a year there, wrote that it was no place for women.
+# b
+Jones had no wish to make speeches. Her doctorate was about the salty lakes of the Dry Valleys, a frozen desert near McMurdo, and she had to work on samples collected by men. She wanted to choose her own stones. The head of her institute, Colin Bull, had been asking the Navy for ten years to take a woman. The answer was always no. In 1969 Jones proposed a whole team of them. That, at least, disposed of the excuse about mixed tents.
+# dec
+The Navy gave way, on conditions. All four had to be women, and had to show that they could cope. They were Jones, geologist Eileen McSaveney, entomologist Kay Lindsay and Terry Tickhill, a 19-year-old student who knew how to mend an engine.
+
+They spent weeks in the valleys. They walked for miles with packs full of rock, cut holes in the ice to draw water, cooked on a camp stove. Jones came back with what she wanted: data to show that much of the lakes’ salt came from the surrounding rocks themselves, slowly worn away.
+
+Nobody quarrelled, and nobody had to be rescued. The work got done, and Dufek’s argument was left with nothing under it. Five years later Mary Alice McWhinnie headed the science at McMurdo and spent the winter there, with 128 men and one other woman. The roof of the station stayed on.
+# sob
+The ban was American, and it was already out of date. In 1956 the Soviet scientist Marie Klenova was making maps on the Antarctic coast. A year before Jones, four Argentine women scientists worked at one of their country’s bases.
+
+Getting there did not settle everything. Clothing came in men’s sizes, newspapers asked about lipstick, and many women put up with jokes for years. Later, serious complaints of harassment came to light at bases of several countries, and an American report of 2022 showed that the problem was common. Dufek thought that women were the risk. The risk was how some people behaved, and the lack of rules.
+
+Today women command stations, ships and entire expeditions. The valley where Jones camped has a lake full of salt and questions, and still receives women geologists.
+# err
+**That they were the first women in Antarctica.** They were the first at the South Pole. Others had reached the coast more than thirty years before.
+
+**That they went there for the photograph.** The visit to the Pole took a few hours. The work in the valleys took the season. That is where the papers came from.
+== es
+titulo: Dufek contra Lois Jones: ¿puede ir una mujer a la Antártida?
+pergunta: ¿Por qué se vetó a las mujeres en el hielo?
+seo: Mujeres en la Antártida: Dufek contra Lois Jones
+desc: El almirante Dufek no quería mujeres en las bases estadounidenses de la Antártida. La geoquímica Lois Jones llevó en 1969 un equipo solo de ellas.
+area: Antártida
+a: George Dufek (1903 a 1977), almirante, jefe de las operaciones estadounidenses en la Antártida
+fa: Una base polar es vida dura entre hombres; una mujer allí estorba el trabajo y la moral del grupo.
+b: Lois Jones (1934 a 2000), geoquímica estadounidense
+fb: Las rocas que estudio están allí, y cargar piedras con frío no depende de ser hombre.
+lugar: McMurdo y Valles Secos, Antártida
+anos: 1956 a 1974
+dec: Una temporada de trabajo: en 1969 cuatro investigadoras acamparon en los Valles Secos y volvieron con los datos
+tl: 1935: Caroline Mikkelsen, noruega, desembarca en la costa antártica
+tl: 1947: Edith Ronne y Jennie Darlington pasan un año en el continente
+tl: 1956: Dufek se declara en contra de mujeres en los equipos estadounidenses
+tl: 1969: en octubre, el equipo de Lois Jones llega a McMurdo; el 12 de noviembre va al Polo Sur
+tl: 1974: Mary Alice McWhinnie pasa el invierno en McMurdo y dirige la investigación de la base
+# cena
+Polo Sur, 12 de noviembre de 1969. Un avión de la Marina de Estados Unidos aterriza sobre esquís. Se abre la puerta trasera. Seis mujeres han acordado bajar del brazo, para que a ninguna la llamen la primera. El frío pasa de los 40 grados bajo cero. Los fotógrafos corren de espaldas delante de ellas.
+
+En medio del grupo está Lois Jones, geoquímica, 35 años. Preferiría estar trabajando. El polo fue idea de la Marina, que hasta pocos meses antes decía que ninguna mujer pondría allí los pies con su ayuda.
+
+Las botas crujen en la nieve. Se toma la fotografía. El avión espera con los motores en marcha, porque si se paran se congelan.
+# a
+Dufek era un hombre del hielo. Había volado con el almirante Byrd y en 1956 fue el primer estadounidense en pisar el propio Polo Sur. Mandaba bases donde decenas de hombres pasaban meses encerrados, con un baño y poca paciencia. Temía peleas, celos y quejas de las esposas en casa. Dijo que las mujeres entrarían en los equipos estadounidenses solo por encima de su cadáver. Muchos estaban de acuerdo. Hasta Jennie Darlington, que pasó allí un año, escribió que aquel no era lugar para mujeres.
+# b
+Jones no quería dar discursos. Hacía un doctorado sobre los lagos salados de los Valles Secos, un desierto helado cerca de McMurdo, y tuvo que trabajar con muestras recogidas por hombres. Quería elegir sus propias piedras. El jefe del instituto, Colin Bull, llevaba diez años pidiendo a la Marina que llevara a una mujer. La respuesta era siempre no. En 1969, Jones propuso un equipo entero de ellas. Así, por lo menos, caía la excusa de mezclar gente en la tienda.
+# dec
+La Marina cedió, con condiciones. Las cuatro debían ser mujeres y demostrar que aguantaban. Eran Jones, la geóloga Eileen McSaveney, la entomóloga Kay Lindsay y Terry Tickhill, estudiante de 19 años que sabía arreglar un motor.
+
+Pasaron semanas en los valles. Caminaron kilómetros con mochilas llenas de rocas, abrieron agujeros en el hielo para sacar agua, cocinaron en un hornillo. Jones volvió con lo que quería: datos para mostrar que buena parte de la sal de los lagos venía de las propias rocas de alrededor, gastadas poco a poco.
+
+Nadie se peleó y nadie necesitó rescate. El trabajo se hizo, y la tesis de Dufek se quedó sin base. Cinco años después, Mary Alice McWhinnie dirigía la ciencia en McMurdo y pasaba allí el invierno, con 128 hombres y otra mujer. El techo de la base siguió en su sitio.
+# sob
+La prohibición era estadounidense, y ya estaba vieja. En 1956, la soviética Marie Klenova hacía mapas en la costa antártica. Un año antes que Jones, cuatro científicas argentinas trabajaron en una base de su país.
+
+Llegar no lo resolvió todo. La ropa era de talla de hombre, los periódicos preguntaban por el pintalabios, y muchas aguantaron bromas durante años. Más tarde salieron a la luz quejas graves de acoso en bases de varios países, y un informe estadounidense de 2022 mostró que el problema era común. Dufek creía que el riesgo eran las mujeres. El riesgo era el comportamiento de algunos, y la falta de reglas.
+
+Hoy hay mujeres al mando de estaciones, barcos y expediciones enteras. El valle donde acampó Jones tiene un lago lleno de sal y de preguntas, y sigue recibiendo geólogas.
+# err
+**Que fueron las primeras mujeres en la Antártida.** Fueron las primeras en el Polo Sur. A la costa habían llegado otras más de treinta años antes.
+
+**Que fueron allí para salir en la foto.** La visita al polo duró pocas horas. El trabajo en los valles duró la temporada. De él salieron los artículos.
+== fr
+titulo: Dufek contre Lois Jones : une femme en Antarctique ?
+pergunta: Pourquoi les femmes furent-elles bannies de la glace ?
+seo: Femmes en Antarctique : Dufek contre Lois Jones
+desc: L’amiral Dufek ne voulait pas de femmes dans les bases américaines d’Antarctique. En 1969, la géochimiste Lois Jones y mène une équipe toute féminine.
+area: Antarctique
+a: George Dufek (1903 à 1977), amiral, chef des opérations américaines en Antarctique
+fa: Une base polaire, c’est une vie rude entre hommes ; une femme y gêne le travail et le moral de l’équipe.
+b: Lois Jones (1934 à 2000), géochimiste américaine
+fb: Les roches que j’étudie sont là-bas, et porter des pierres dans le froid ne demande pas d’être un homme.
+lugar: McMurdo et Vallées sèches, Antarctique
+anos: 1956 à 1974
+dec: Une saison de travail : en 1969, quatre chercheuses campèrent dans les Vallées sèches et revinrent avec les données
+tl: 1935 : Caroline Mikkelsen, Norvégienne, débarque sur la côte antarctique
+tl: 1947 : Edith Ronne et Jennie Darlington passent un an sur le continent
+tl: 1956 : Dufek se déclare contre la présence de femmes dans les équipes américaines
+tl: 1969 : en octobre, l’équipe de Lois Jones arrive à McMurdo ; le 12 novembre, elle va au pôle Sud
+tl: 1974 : Mary Alice McWhinnie hiverne à McMurdo et dirige la recherche de la base
+# cena
+Pôle Sud, 12 novembre 1969. Un avion de la Marine américaine se pose sur ses skis. La porte arrière s’ouvre. Six femmes ont convenu de descendre bras dessus, bras dessous, pour qu’aucune ne soit appelée la première. Il fait plus de 40 degrés sous zéro. Des photographes courent à reculons devant elles.
+
+Au milieu du groupe, Lois Jones, géochimiste, 35 ans. Elle aimerait mieux travailler. Le pôle, c’était l’idée de la Marine, qui disait encore quelques mois plus tôt qu’aucune femme n’y poserait le pied avec son aide.
+
+Les bottes crissent sur la neige. On prend la photo. L’avion attend, moteurs en marche, car à l’arrêt ils gèleraient.
+# a
+Dufek était un homme de la glace. Il avait volé avec l’amiral Byrd et, en 1956, il fut le premier Américain à se tenir au pôle Sud même. Il commandait des bases où des dizaines d’hommes passaient des mois enfermés, avec une salle de bains et peu de patience. Il craignait les bagarres, la jalousie et les plaintes des épouses restées au pays. Il déclara que des femmes n’entreraient dans les équipes américaines qu’en lui passant sur le corps. Beaucoup l’approuvaient. Même Jennie Darlington, qui y avait vécu un an, écrivit que ce n’était pas un endroit pour les femmes.
+# b
+Jones ne cherchait pas à faire des discours. Elle préparait une thèse sur les lacs salés des Vallées sèches, un désert gelé près de McMurdo, et devait travailler sur des échantillons prélevés par des hommes. Elle voulait choisir ses propres pierres. Le directeur de l’institut, Colin Bull, demandait depuis dix ans à la Marine d’emmener une femme. La réponse était toujours non. En 1969, Jones proposa une équipe entière de femmes. L’excuse des tentes mixtes, au moins, tombait.
+# dec
+La Marine céda, à certaines conditions. Toutes les quatre devaient être des femmes et prouver qu’elles tiendraient. C’étaient Jones, la géologue Eileen McSaveney, l’entomologiste Kay Lindsay et Terry Tickhill, une étudiante de 19 ans qui savait réparer un moteur.
+
+Elles passèrent des semaines dans les vallées. Elles marchèrent des kilomètres avec des sacs pleins de roches, percèrent la glace pour puiser l’eau, cuisinèrent sur un réchaud. Jones rapporta ce qu’elle voulait : des données montrant qu’une bonne part du sel des lacs venait des roches alentour, lentement usées.
+
+Personne ne se disputa, personne n’eut besoin de secours. Le travail fut fait, et la thèse de Dufek n’eut plus rien sous elle. Cinq ans plus tard, Mary Alice McWhinnie dirigeait la science à McMurdo et y passait l’hiver, avec 128 hommes et une autre femme. Le toit de la base resta en place.
+# sob
+L’interdiction était américaine, et déjà vieille. En 1956, la Soviétique Marie Klenova dressait des cartes sur la côte antarctique. Un an avant Jones, quatre scientifiques argentines travaillèrent dans une base de leur pays.
+
+Arriver ne régla pas tout. Les vêtements étaient à la taille des hommes, les journaux posaient des questions sur le rouge à lèvres, et beaucoup subirent des plaisanteries pendant des années. Plus tard, de graves plaintes pour harcèlement ont été révélées dans les bases de plusieurs pays, et un rapport américain de 2022 a montré que le problème était courant. Dufek croyait que le risque, c’étaient les femmes. Le risque, c’était la conduite de certains, et l’absence de règles.
+
+Aujourd’hui, des femmes commandent des stations, des navires et des expéditions entières. La vallée où campa Jones garde un lac plein de sel et de questions, et reçoit toujours des géologues femmes.
+# err
+**Qu’elles furent les premières femmes en Antarctique.** Elles furent les premières au pôle Sud. D’autres avaient atteint la côte plus de trente ans avant.
+
+**Qu’elles y allèrent pour la photo.** La visite au pôle dura quelques heures. Le travail dans les vallées dura la saison. C’est de là que sont venus les articles.

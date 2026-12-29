@@ -1,0 +1,194 @@
+fim: pedacos
+class: povos|e4|as
+img: Dame Freya Madeline Stark (1923).jpg | Herbert Arnould Olivier, 1923 | licença a conferir (o pintor morreu em 1952) | a conferir | n
+uso: lado B: Freya Stark pintada por Herbert Olivier em 1923 | side B: Freya Stark painted by Herbert Olivier in 1923 | lado B: Freya Stark pintada por Herbert Olivier en 1923 | côté B : Freya Stark peinte par Herbert Olivier en 1923
+img: Shibam Wadi Hadhramaut Yemen.jpg | Jialiang Gao, www.peace-on-earth.org | CC BY-SA 3.0 | 2000 x 1320 | l
+uso: abertura: Shibam, a cidade de torres de barro do Hadramaute, no Iêmen, perto de onde a expedição trabalhou | opening: Shibam, the mud-tower city of the Hadhramaut, Yemen, not far from where the expedition worked | apertura: Shibam, la ciudad de torres de barro de Hadramaut, en Yemen, cerca de donde trabajó la expedición | ouverture : Shibam, la ville aux tours de terre du Hadramaout, au Yémen, non loin du lieu de l’expédition
+falta: Falta retrato livre de Caton-Thompson. Sem retratos dos dois lados, usar só a abertura.
+src: https://www.nature.com/articles/142139a0.pdf | O relatório de Caton-Thompson, com o elogio a Stark | Caton-Thompson’s report, with its credit to Stark | El informe de Caton-Thompson, con el reconocimiento a Stark | Le rapport de Caton-Thompson, avec l’hommage à Stark | Nature, 1938
+src: https://thelondonmagazine.org/article/ancient-flints-or-tinned-food/ | A briga entre as duas | The quarrel between the two | La pelea entre las dos | La dispute entre les deux | The London Magazine
+src: https://core.ac.uk/download/84118841.pdf | A vida de Stark e a viagem de 1937 | Stark’s life and the 1937 journey | La vida de Stark y el viaje de 1937 | La vie de Stark et le voyage de 1937 | John C. Hawley, Santa Clara University
+src: https://paperspast.natlib.govt.nz/newspapers/WC19390203.2.4.12 | O templo do deus da Lua, no jornal da época | The temple of the moon god, in a newspaper of the day | El templo del dios de la Luna, en un periódico de la época | Le temple du dieu Lune, dans un journal de l’époque | Papers Past, 1939
+src: https://archive.spectator.co.uk/article/20th-november-1999/60/stepping-smartly-on | A "expedição briguenta", numa resenha da biografia | The “quarrelsome expedition”, in a review of the biography | La “expedición pendenciera”, en una reseña de la biografía | L’« expédition querelleuse », dans une recension de la biographie | The Spectator, 1999
+go: /explorers/freya-stark | A vida da viajante: [Freya Stark]. | The traveller’s life: [Freya Stark]. | La vida de la viajera: [Freya Stark]. | La vie de la voyageuse : [Freya Stark].
+go: /duel-of-ideas/hall-caton-thompson-great-zimbabwe | Caton-Thompson em outro duelo, e vencedora: [Grande Zimbábue]. | Caton-Thompson in another duel, and on the winning side: [Great Zimbabwe]. | Caton-Thompson en otro duelo, y vencedora: [Gran Zimbabue]. | Caton-Thompson dans un autre duel, qu’elle gagna : [Grand Zimbabwe].
+go: /explorers/gertrude-bell | Quem abriu o caminho das duas: [Gertrude Bell]. | The woman who opened the way for both: [Gertrude Bell]. | Quien abrió el camino a las dos: [Gertrude Bell]. | Celle qui ouvrit la voie aux deux : [Gertrude Bell].
+mapv: 48.5,15.2,2.4 | O vale da escavação e o porto por onde se saía. | The valley of the dig and the port on the coast. | El valle de la excavación y el puerto de la costa. | La vallée de la fouille et le port de la côte.
+map: 15.5900,48.3300,poi | Hureidha, Hadramaute, Iêmen | Hureidha, Hadhramaut, Yemen | Hureidha, Hadramaut, Yemen | Hureidha, Hadramaout, Yémen | dezembro de 1937 a março de 1938 | December 1937 to March 1938 | diciembre de 1937 a marzo de 1938 | décembre 1937 à mars 1938 | Três mulheres, uma casa de barro, um templo do deus da Lua e duas ideias de trabalho. O ponto é aproximado. | Three women, a mud house, a temple of the moon god and two ideas of work. The point is approximate. | Tres mujeres, una casa de barro, un templo del dios de la Luna y dos ideas de trabajo. El punto es aproximado. | Trois femmes, une maison de terre, un temple du dieu Lune et deux idées du travail. Le point est approximatif.
+map: 14.5377,49.1242,cid | Al Mukalla, Iêmen | Al Mukalla, Yemen | Al Mukalla, Yemen | Al Mukalla, Yémen | 1935 e 1938 | 1935 and 1938 | 1935 y 1938 | 1935 et 1938 | O porto por onde Stark entrara sozinha no Hadramaute, na primeira viagem. | The port from which Stark had entered the Hadhramaut alone, on her first journey. | El puerto por el que Stark había entrado sola en Hadramaut, en su primer viaje. | Le port par lequel Stark était entrée seule dans le Hadramaout, lors du premier voyage.
+== pt
+titulo: Caton-Thompson x Freya Stark: escavar ou conversar?
+pergunta: Como se conhece um povo do deserto?
+seo: Freya Stark x Caton-Thompson: briga no deserto
+desc: Em 1937, uma arqueóloga e uma viajante foram juntas ao sul da Arábia e brigaram. Uma tinha pressa de escavar, a outra queria conversar. Quem conheceu mais?
+area: Arábia
+a: Gertrude Caton-Thompson (1888 a 1985), arqueóloga britânica
+fa: O tempo no campo é curto e caro; o que conta é o que se mede, camada por camada.
+b: Freya Stark (1893 a 1993), viajante e escritora britânica
+fb: Um lugar se conhece pelas pessoas, e com elas não se tem pressa.
+lugar: Hadramaute, sul da Arábia
+anos: 1937 a 1940
+dec: Os dois resultados: o relatório de uma datou um templo; o livro da outra guardou um modo de vida. Um dependeu do outro
+tl: 1935: Stark viaja sozinha pelo Hadramaute e sai de lá doente
+tl: 1937: em novembro, as duas voam de Áden para o interior com a geóloga Elinor Gardner
+tl: 1938: a equipe escava em Hureidha um templo do deus da Lua
+tl: 1938: em julho, sai na Nature o primeiro relatório
+tl: 1940: Stark publica "A Winter in Arabia"
+# cena
+Hureidha, sul da Arábia, dezembro de 1937. Numa casa alta de barro, três inglesas jantam comida de lata. Numa ponta da mesa, a arqueóloga e a geóloga conversam sobre pedras lascadas. Na outra, Freya Stark olha pela janela. No terraço vizinho, uma mulher canta para o filho.
+
+É o mês do Ramadã. De dia, os homens jejuam e não querem cavar. Gertrude Caton-Thompson conta as semanas perdidas. Quem cuidava da organização era Stark, que falava árabe, e ela não tinha pensado nisso.
+
+Batem à porta. É gente do lugar, com crianças, curiosidade e algum pedido. Para uma, é uma interrupção. Para a outra, é o motivo da viagem.
+# a
+Caton-Thompson era das melhores escavadoras do seu tempo. Tinha mostrado, contra muita gente, que o Grande Zimbábue era obra africana, e fizera isso com colher de pedreiro e caderno. Um patrocinador pagara aquela temporada, e haveria só uma. O método pedia rotina: abrir, medir, desenhar, guardar. Conversa comprida e visita a chefe custavam dias. Dava ordens aos trabalhadores e esperava que as cumprissem. A ciência, para ela, não podia depender do humor da vizinhança. Quando a casa vira festa, a caderneta fica em branco.
+# b
+Stark aprendera árabe já adulta e viajava com pouco dinheiro, sentada no chão das casas. Achava que a pressa fechava portas. Reclamava que as companheiras tratavam o povo como mão de obra, e escreveu que detestava a arqueologia quando ela tomava a alma inteira de alguém. Tratava doentes, ouvia poemas, copiava manuscritos de família. Também se atrasava, adoecia e gostava de ser o centro da sala. Ela mesma admitia ser só uma amadora na ciência.
+# dec
+O inverno terminou com as duas mal se falando e com um sucesso.
+
+Debaixo de um monte de entulho, a equipe achou um templo do deus da Lua, com inscrições, altares e canais antigos de irrigação. Era um trabalho cuidadoso numa parte da Arábia quase sem escavações. Desmontou também uma esperança da própria Caton-Thompson: a de que as ideias mais antigas tivessem ido dali para a África. Ela não achou sinal disso, e disse.
+
+No relatório, publicado na Nature, há uma frase justa. Diz que foi o conhecimento que Stark tinha do país e da língua que tornou possível o trabalho das outras duas, numa terra que desconfiava de europeus. Sem a conversa, não haveria buraco. Sem o buraco, a conversa não teria descoberto o templo.
+# sob
+Stark publicou o seu diário em 1940, com as companheiras chamadas apenas de "a Arqueóloga" e "Alinur". Não foi gentil. A outra nunca perdoou.
+
+O relatório envelheceu como envelhece a boa ciência: foi corrigido e continua a ser citado. O livro guardou o que nenhuma escavação guarda, as vozes de um vale antes da guerra e das estradas. Quem estuda o Hadramaute precisa dos dois na estante. Hoje a arqueologia tenta juntar as duas coisas, e trabalhar com quem mora no lugar deixou de ser favor e virou método.
+
+Falta ouvir o terceiro lado. O que os moradores de Hureidha acharam daquelas três mulheres só nos chegou pela mão delas. O Iêmen vive anos muito duros, e é difícil ir perguntar aos netos.
+# err
+**Que Freya Stark foi a arqueóloga da expedição.** Ela organizou, traduziu e fotografou. Quem escavou foi a equipe de Caton-Thompson. E quem cavou de verdade, com pá e cesto, foi gente do lugar.
+
+**Que foi só uma briga de gênios.** Havia duas ideias de conhecimento em jogo, e as duas tinham o que mostrar.
+== en
+titulo: Caton-Thompson vs. Freya Stark: dig or talk?
+pergunta: How do you get to know a desert people?
+seo: Freya Stark vs. Caton-Thompson: a desert quarrel
+desc: In 1937 an archaeologist and a traveller went to southern Arabia together and fell out. One was in a hurry to dig, the other wanted to talk. Who learned more?
+area: Arabia
+a: Gertrude Caton-Thompson (1888 to 1985), British archaeologist
+fa: Time in the field is short and costly; what counts is what you measure, layer by layer.
+b: Freya Stark (1893 to 1993), British traveller and writer
+fb: You know a place through its people, and with people you do not hurry.
+lugar: Hadhramaut, southern Arabia
+anos: 1937 to 1940
+dec: Both results: one woman’s report dated a temple; the other’s book kept a way of life. Each depended on the other
+tl: 1935: Stark travels alone in the Hadhramaut and leaves it ill
+tl: 1937: in November, the two fly inland from Aden with geologist Elinor Gardner
+tl: 1938: the team digs a temple of the moon god at Hureidha
+tl: 1938: in July, the first report appears in Nature
+tl: 1940: Stark publishes “A Winter in Arabia”
+# cena
+Hureidha, southern Arabia, December 1937. In a tall mud house three Englishwomen are eating a supper of tinned food. At one end of the table the archaeologist and the geologist are discussing worked flints. At the other, Freya Stark looks out of the window. On the next terrace a woman is singing to her child.
+
+It is the month of Ramadan. By day the men are fasting and do not want to dig. Gertrude Caton-Thompson counts the lost weeks. The arrangements had been left to Stark, who spoke Arabic, and she had not thought of it.
+
+There is a knock at the door. It is local people, with children, curiosity and some request. To one woman it is an interruption. To the other it is the reason for the journey.
+# a
+Caton-Thompson was among the best excavators of her day. Against a good many people she had shown that Great Zimbabwe was African work, and she had done it with a trowel and a notebook. A sponsor had paid for this season, and there would be only one. Method called for routine: open, measure, draw, store. Long talks and visits to headmen cost days. She gave the workmen orders and expected them to be carried out. Science, as she saw it, could not depend on the mood of the neighbours. When the house turns into a party, the notebook stays blank.
+# b
+Stark had learned Arabic as an adult and travelled on little money, sitting on the floors of houses. She thought that haste closed doors. She complained that her companions treated the people as labour, and wrote that she hated archaeology when it took over a person’s whole soul. She nursed the sick, listened to poems, copied family manuscripts. She was also late, often ill and fond of being the centre of the room. In science she admitted to being only an amateur.
+# dec
+The winter ended with the two hardly on speaking terms, and with a success.
+
+Under a heap of rubble the team found a temple of the moon god, with inscriptions, altars and ancient irrigation channels. It was careful work in a part of Arabia that had hardly been excavated. It also undid a hope of Caton-Thompson’s own: that very early ideas had passed from there into Africa. She found no sign of it, and said so.
+
+In the report, published in Nature, there is a fair sentence. It says that Stark’s knowledge of the country and the language made the work of the other two possible, in a land suspicious of Europeans. Without the talk there would have been no trench. Without the trench, the talk would not have found the temple.
+# sob
+Stark published her diary in 1940, with her companions called only “the Archaeologist” and “Alinur”. It was not kind. The other woman never forgave her.
+
+The report has aged as good science ages: it has been corrected and is still cited. The book kept what no excavation keeps, the voices of a valley before war and roads. Anyone who studies the Hadhramaut needs both on the shelf. Archaeology now tries to bring the two together, and working with the people who live in a place has stopped being a favour and become a method.
+
+The third side has yet to be heard. What the people of Hureidha made of those three women has reached us only through the women’s own hands. Yemen is living through very hard years, and it is difficult to go and ask the grandchildren.
+# err
+**That Freya Stark was the expedition’s archaeologist.** She organised, translated and took photographs. The digging was done by Caton-Thompson’s team. And those who did the actual digging, with spade and basket, were local people.
+
+**That it was just a clash of tempers.** Two ideas of knowledge were at stake, and both had something to show.
+== es
+titulo: Caton-Thompson contra Freya Stark: ¿excavar o conversar?
+pergunta: ¿Cómo se conoce a un pueblo del desierto?
+seo: Freya Stark y Caton-Thompson: pelea en el desierto
+desc: En 1937, una arqueóloga y una viajera fueron juntas al sur de Arabia y se pelearon. Una tenía prisa por excavar, la otra quería conversar. ¿Quién supo más?
+area: Arabia
+a: Gertrude Caton-Thompson (1888 a 1985), arqueóloga británica
+fa: El tiempo en el campo es corto y caro; lo que cuenta es lo que se mide, capa por capa.
+b: Freya Stark (1893 a 1993), viajera y escritora británica
+fb: Un lugar se conoce por su gente, y con la gente no se tiene prisa.
+lugar: Hadramaut, sur de Arabia
+anos: 1937 a 1940
+dec: Los dos resultados: el informe de una fechó un templo; el libro de la otra guardó un modo de vida. Uno dependió del otro
+tl: 1935: Stark viaja sola por Hadramaut y sale de allí enferma
+tl: 1937: en noviembre, las dos vuelan de Adén al interior con la geóloga Elinor Gardner
+tl: 1938: el equipo excava en Hureidha un templo del dios de la Luna
+tl: 1938: en julio aparece en Nature el primer informe
+tl: 1940: Stark publica “A Winter in Arabia”
+# cena
+Hureidha, sur de Arabia, diciembre de 1937. En una casa alta de barro, tres inglesas cenan comida de lata. En un extremo de la mesa, la arqueóloga y la geóloga hablan de piedras talladas. En el otro, Freya Stark mira por la ventana. En la terraza vecina, una mujer canta a su hijo.
+
+Es el mes de Ramadán. De día, los hombres ayunan y no quieren cavar. Gertrude Caton-Thompson cuenta las semanas perdidas. De la organización se ocupaba Stark, que hablaba árabe, y no había pensado en eso.
+
+Llaman a la puerta. Es gente del lugar, con niños, curiosidad y algún pedido. Para una es una interrupción. Para la otra es el motivo del viaje.
+# a
+Caton-Thompson era de las mejores excavadoras de su tiempo. Había mostrado, contra mucha gente, que el Gran Zimbabue era obra africana, y lo había hecho con paleta y cuaderno. Un patrocinador había pagado aquella temporada, y solo habría una. El método pedía rutina: abrir, medir, dibujar, guardar. Las charlas largas y las visitas a los jefes costaban días. Daba órdenes a los trabajadores y esperaba que se cumplieran. La ciencia, para ella, no podía depender del humor del vecindario. Cuando la casa se vuelve fiesta, la libreta queda en blanco.
+# b
+Stark había aprendido árabe de adulta y viajaba con poco dinero, sentada en el suelo de las casas. Creía que la prisa cerraba puertas. Se quejaba de que sus compañeras trataban a la gente como mano de obra, y escribió que detestaba la arqueología cuando se apoderaba del alma entera de alguien. Atendía enfermos, escuchaba poemas, copiaba manuscritos de familia. También llegaba tarde, enfermaba y le gustaba ser el centro de la sala. En ciencia, ella misma admitía ser solo una aficionada.
+# dec
+El invierno terminó con las dos casi sin hablarse y con un éxito.
+
+Bajo un montón de escombros, el equipo halló un templo del dios de la Luna, con inscripciones, altares y canales antiguos de riego. Era un trabajo cuidadoso en una parte de Arabia casi sin excavar. Deshizo también una esperanza de la propia Caton-Thompson: que las ideas más antiguas hubieran pasado de allí a África. No halló señal de ello, y lo dijo.
+
+En el informe, publicado en Nature, hay una frase justa. Dice que fue el conocimiento que Stark tenía del país y de la lengua lo que hizo posible el trabajo de las otras dos, en una tierra que desconfiaba de los europeos. Sin la conversación no habría habido zanja. Sin la zanja, la conversación no habría descubierto el templo.
+# sob
+Stark publicó su diario en 1940, con sus compañeras llamadas solo “la Arqueóloga” y “Alinur”. No fue amable. La otra nunca se lo perdonó.
+
+El informe envejeció como envejece la buena ciencia: se corrigió y se sigue citando. El libro guardó lo que ninguna excavación guarda, las voces de un valle antes de la guerra y las carreteras. Quien estudia Hadramaut necesita los dos en el estante. Hoy la arqueología intenta juntar las dos cosas, y trabajar con quien vive en el lugar dejó de ser un favor y se volvió método.
+
+Falta oír el tercer lado. Lo que pensaron los vecinos de Hureidha de aquellas tres mujeres solo nos ha llegado por la mano de ellas. Yemen vive años muy duros, y es difícil ir a preguntar a los nietos.
+# err
+**Que Freya Stark fue la arqueóloga de la expedición.** Organizó, tradujo y fotografió. Quien excavó fue el equipo de Caton-Thompson. Y quienes cavaron de verdad, con pala y cesto, fueron gentes del lugar.
+
+**Que fue solo un choque de genios.** Había dos ideas del conocimiento en juego, y las dos tenían algo que mostrar.
+== fr
+titulo: Caton-Thompson contre Freya Stark : fouiller ou causer ?
+pergunta: Comment connaît-on un peuple du désert ?
+seo: Freya Stark, Caton-Thompson : querelle au désert
+desc: En 1937, une archéologue et une voyageuse partent ensemble dans le sud de l’Arabie et se brouillent. L’une veut fouiller, l’autre causer. Qui en sut plus ?
+area: Arabie
+a: Gertrude Caton-Thompson (1888 à 1985), archéologue britannique
+fa: Le temps sur le terrain est court et coûteux ; ce qui compte, c’est ce que l’on mesure, couche après couche.
+b: Freya Stark (1893 à 1993), voyageuse et écrivaine britannique
+fb: On connaît un lieu par ses habitants, et avec eux on ne se presse pas.
+lugar: Hadramaout, sud de l’Arabie
+anos: 1937 à 1940
+dec: Les deux résultats : le rapport de l’une data un temple ; le livre de l’autre garda un mode de vie. L’un dépendait de l’autre
+tl: 1935 : Stark voyage seule dans le Hadramaout et en repart malade
+tl: 1937 : en novembre, elles volent d’Aden vers l’intérieur avec la géologue Elinor Gardner
+tl: 1938 : l’équipe fouille à Hureidha un temple du dieu Lune
+tl: 1938 : en juillet, le premier rapport paraît dans Nature
+tl: 1940 : Stark publie « A Winter in Arabia »
+# cena
+Hureidha, sud de l’Arabie, décembre 1937. Dans une haute maison de terre, trois Anglaises dînent de conserves. À un bout de la table, l’archéologue et la géologue parlent de pierres taillées. À l’autre, Freya Stark regarde par la fenêtre. Sur la terrasse voisine, une femme chante pour son enfant.
+
+C’est le mois de ramadan. Le jour, les hommes jeûnent et ne veulent pas creuser. Gertrude Caton-Thompson compte les semaines perdues. L’organisation revenait à Stark, qui parlait arabe, et elle n’y avait pas pensé.
+
+On frappe à la porte. Ce sont des gens du lieu, avec des enfants, de la curiosité et une demande. Pour l’une, c’est une interruption. Pour l’autre, c’est la raison du voyage.
+# a
+Caton-Thompson comptait parmi les meilleures fouilleuses de son temps. Contre bien des gens, elle avait montré que le Grand Zimbabwe était une œuvre africaine, et elle l’avait fait à la truelle et au carnet. Un mécène avait payé cette saison, et il n’y en aurait qu’une. La méthode voulait de la routine : ouvrir, mesurer, dessiner, ranger. Les longues causeries et les visites aux chefs coûtaient des jours. Elle donnait des ordres aux ouvriers et attendait qu’on les suive. La science, pour elle, ne pouvait dépendre de l’humeur du voisinage. Quand la maison devient une fête, le carnet reste blanc.
+# b
+Stark avait appris l’arabe à l’âge adulte et voyageait avec peu d’argent, assise à même le sol des maisons. Elle pensait que la hâte ferme les portes. Elle reprochait à ses compagnes de traiter les gens en main-d’œuvre, et écrivit qu’elle détestait l’archéologie quand celle-ci prenait l’âme entière de quelqu’un. Elle soignait des malades, écoutait des poèmes, copiait des manuscrits de famille. Elle était aussi en retard, souvent malade et aimait être au centre. En science, elle avouait n’être qu’une amatrice.
+# dec
+L’hiver s’acheva sur deux femmes qui ne se parlaient presque plus, et sur un succès.
+
+Sous un tas de décombres, l’équipe trouva un temple du dieu Lune, avec des inscriptions, des autels et d’anciens canaux d’irrigation. C’était un travail soigné dans une partie de l’Arabie presque jamais fouillée. Elle défit aussi un espoir de Caton-Thompson elle-même : que les idées les plus anciennes soient passées de là en Afrique. Elle n’en trouva aucun signe, et le dit.
+
+Dans le rapport, publié par Nature, il y a une phrase juste. Elle dit que c’est la connaissance que Stark avait du pays et de la langue qui rendit possible le travail des deux autres, sur une terre méfiante envers les Européens. Sans la causerie, pas de tranchée. Sans la tranchée, la causerie n’aurait pas découvert le temple.
+# sob
+Stark publia son journal en 1940, où ses compagnes ne sont que « l’Archéologue » et « Alinur ». Ce n’était pas aimable. L’autre ne lui pardonna jamais.
+
+Le rapport a vieilli comme vieillit la bonne science : on l’a corrigé et on le cite encore. Le livre a gardé ce qu’aucune fouille ne garde, les voix d’une vallée avant la guerre et les routes. Qui étudie le Hadramaout a besoin des deux sur son étagère. L’archéologie d’aujourd’hui essaie de réunir les deux, et travailler avec ceux qui vivent sur place n’est plus une faveur, c’est une méthode.
+
+Il reste à entendre le troisième côté. Ce que les gens de Hureidha pensèrent de ces trois femmes ne nous est parvenu que de leur main à elles. Le Yémen traverse des années très dures, et il est difficile d’aller interroger les petits-enfants.
+# err
+**Que Freya Stark était l’archéologue de l’expédition.** Elle a organisé, traduit et photographié. C’est l’équipe de Caton-Thompson qui a fouillé. Et ceux qui ont vraiment creusé, pelle et panier en main, étaient des gens du lieu.
+
+**Que ce ne fut qu’un choc de caractères.** Deux idées de la connaissance étaient en jeu, et toutes deux avaient de quoi montrer.

@@ -36,7 +36,7 @@ Copiar a de "Onde é o fim do mundo?" (`6b315ecd7763a844f1d0e099`), em rascunho,
 ## 4. Corpo no código da página (busca)
 Em `worker/corpos.js`, dentro de `CORPOS`:
 ```
-'/world/the-great-extinctions': ['was-grandes-extincoes', '/v1/reportagens/grandes-extincoes/corpo-1.0.0-']
+'/world/the-great-extinctions': ['was-grandes-extincoes', '/v1/reportagens/grandes-extincoes/corpo-1.1.0-']
 ```
 
 ## 5. Depois do ar
@@ -76,3 +76,8 @@ Tamanho: 3.300 palavras em português no arquivo, das quais uns 3.090 fora da li
 - 15 páginas foram abertas, e lidas em resumo automático. As outras 67 foram lidas só no trecho que a busca mostra. A lista está em `fontes.json`, campo `lida`.
 - Duas são da Wikipédia (Gogo Formation e Chicxulub crater): trocar por fonte primária se o leitor da área tiver.
 - Pontos do mapa: posição aproximada; parte sem fonte própria.
+
+## Versão 1.1.0 (29/12/2026): a regra de ouro
+Entrou o bloco "Quem esteve lá" e "Lugares desta história" antes de "Leia também", uma linha dele no índice, links nos primeiros nomes do texto e fontes novas (agora são 93, as do bloco com `cap` 10). Dados em `montagem/ouro_dados.py`; guia em `../REGRA-DE-OURO.md`; pessoas sem página em `../PESSOAS-SEM-PAGINA.md`.
+`publicar/` traz os arquivos 1.1.0 e os retratos (`retrato-*-1.1.0.webp`), ao lado dos 1.0.0. **Ao publicar:** copiar os 1.1.0 para `v1/`, trocar para `corpo-1.1.0-` em `worker/corpos.js` e usar o `head` e o `footer` novos de `montagem/criar-pagina.json`.
+As fontes novas foram lidas no trecho que a busca mostra, não na página inteira.

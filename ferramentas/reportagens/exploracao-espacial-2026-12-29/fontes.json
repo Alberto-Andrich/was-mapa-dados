@@ -2,6 +2,20 @@
  {
   "id": "pipa",
   "cap": 1,
+  "n": "Biblioteca do Congresso dos Estados Unidos, Kites Rise on the Wind (2017)",
+  "u": "https://blogs.loc.gov/folklife/2017/03/kites-rise-on-the-wind/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "pipag",
+  "cap": 1,
+  "n": "Guinness World Records, First kites",
+  "u": "https://www.guinnessworldrecords.com/world-records/760239-first-kites",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "pipat",
+  "cap": 1,
   "n": "Wikipedia, Kite",
   "u": "https://en.wikipedia.org/wiki/Kite",
   "lida": "aberta"
@@ -16,23 +30,30 @@
  {
   "id": "mont",
   "cap": 1,
-  "n": "Wikipedia, Montgolfier brothers",
-  "u": "https://en.wikipedia.org/wiki/Montgolfier_brothers",
-  "lida": "aberta"
+  "n": "American Physical Society, November 1783: Intrepid physicist is first to fly",
+  "u": "https://www.aps.org/apsnews/2006/11/this-month-in-physics-history",
+  "lida": "trecho da busca"
  },
  {
   "id": "cayley",
   "cap": 1,
-  "n": "Wikipedia, George Cayley",
-  "u": "https://en.wikipedia.org/wiki/George_Cayley",
-  "lida": "aberta"
+  "n": "Historic UK, Sir George Cayley",
+  "u": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Sir-George-Cayley/",
+  "lida": "trecho da busca"
  },
  {
   "id": "lili",
   "cap": 1,
-  "n": "Wikipedia, Otto Lilienthal",
-  "u": "https://en.wikipedia.org/wiki/Otto_Lilienthal",
-  "lida": "aberta"
+  "n": "Museu Otto Lilienthal (Anklam), From Lilienthal to the Wrights",
+  "u": "https://lilienthal-museum.de/olma/ewright.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "tunel",
+  "cap": 1,
+  "n": "NASA, 1901 Wind Tunnel Tests",
+  "u": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/",
+  "lida": "trecho da busca"
  },
  {
   "id": "nps",
@@ -42,11 +63,25 @@
   "lida": "aberta"
  },
  {
+  "id": "fai",
+  "cap": 1,
+  "n": "Fédération Aéronautique Internationale, 12 November 1906",
+  "u": "https://fai.org/news/12-november-1906-first-flight-santos-dumont",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "demoiselle",
   "cap": 1,
-  "n": "Wikipedia, Santos-Dumont Demoiselle",
-  "u": "https://en.wikipedia.org/wiki/Santos-Dumont_Demoiselle",
-  "lida": "aberta"
+  "n": "Scientific American, Santos Dumont’s Latest Aeroplane (14/12/1907)",
+  "u": "https://www.scientificamerican.com/article/santos-dumonts-latest-aeroplane-1907-12-14/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "desenhos",
+  "cap": 1,
+  "n": "Wright Brothers Aeroplane Company, Santos Dumont",
+  "u": "https://wright-brothers.org/History_Wing/History_of_the_Airplane/Who_Was_First/Santos_Dumont/Santos_Dumont.htm",
+  "lida": "trecho da busca"
  },
  {
   "id": "grcfog",
@@ -58,9 +93,9 @@
  {
   "id": "mysore",
   "cap": 2,
-  "n": "Wikipedia, Mysorean rockets",
-  "u": "https://en.wikipedia.org/wiki/Mysorean_rockets",
-  "lida": "aberta"
+  "n": "Citizen Matters, Tipu’s rockets (palestra de Roddam Narasimha)",
+  "u": "https://citizenmatters.in/4865-the-history-of-rockets-from-tipu-sultan-times/",
+  "lida": "trecho da busca"
  },
  {
   "id": "goddard",
@@ -72,16 +107,23 @@
  {
   "id": "v2",
   "cap": 2,
-  "n": "Wikipedia, V-2 rocket",
-  "u": "https://en.wikipedia.org/wiki/V-2_rocket",
-  "lida": "aberta"
+  "n": "Smithsonian National Air and Space Museum, Wonder Weapons and Slave Labor (Michael Neufeld, 2020)",
+  "u": "https://airandspace.si.edu/stories/editorial/wonder-weapons-and-slave-labor",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "v2alto",
+  "cap": 2,
+  "n": "Astronomy, Remembering MW 18014, 80 years later (2024)",
+  "u": "https://www.astronomy.com/space-exploration/devils-bargain-remembering-mw-18014-80-years-later/",
+  "lida": "trecho da busca"
  },
  {
   "id": "dora",
   "cap": 2,
-  "n": "Wikipedia, Mittelbau-Dora concentration camp",
-  "u": "https://en.wikipedia.org/wiki/Mittelbau-Dora_concentration_camp",
-  "lida": "aberta"
+  "n": "Memorial de Mittelbau-Dora, cronologia do campo",
+  "u": "https://www.dora.de/en/geschichte/chronologie/konzentrationslager",
+  "lida": "trecho da busca"
  },
  {
   "id": "ushmm",
@@ -93,9 +135,9 @@
  {
   "id": "satv",
   "cap": 2,
-  "n": "Wikipedia, Saturn V",
-  "u": "https://en.wikipedia.org/wiki/Saturn_V",
-  "lida": "aberta"
+  "n": "PBS, Who was Wernher von Braun?",
+  "u": "https://www.pbs.org/wnet/secrets/wernher-von-braun/101",
+  "lida": "trecho da busca"
  },
  {
   "id": "korolev",
@@ -117,6 +159,13 @@
   "n": "Smithsonian Magazine, The Sad, Sad Story of Laika",
   "u": "https://www.smithsonianmag.com/smithsonian-institution/sad-story-laika-space-dog-and-her-one-way-trip-orbit-1-180968728/",
   "lida": "aberta"
+ },
+ {
+  "id": "laika2",
+  "cap": 3,
+  "n": "Futura, Laika died within hours of launch (sobre o congresso de 2002)",
+  "u": "https://www.futura-sciences.com/en/in-1957-the-soviet-union-said-the-dog-laika-had-survived-for-days-in-orbit-aboard-sputnik-2-decades-later-it-emerged-that-she-had-died-within-hours-of-launch_904061/",
+  "lida": "trecho da busca"
  },
  {
   "id": "teresh",
@@ -142,9 +191,9 @@
  {
   "id": "hamilton",
   "cap": 3,
-  "n": "Wikipedia, Margaret Hamilton (software engineer)",
-  "u": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)",
-  "lida": "aberta"
+  "n": "Smithsonian Magazine, Margaret Hamilton Led the NASA Software Team",
+  "u": "https://www.smithsonianmag.com/smithsonian-institution/margaret-hamilton-led-nasa-software-team-landed-astronauts-moon-180971575/",
+  "lida": "trecho da busca"
  },
  {
   "id": "apollo",
@@ -172,6 +221,13 @@
   "cap": 4,
   "n": "GAO, relatório GAO-26-107805 sobre a substituição da Estação Espacial (17/06/2026)",
   "u": "https://www.gao.gov/assets/gao-26-107805.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "isslei",
+  "cap": 4,
+  "n": "Senado dos Estados Unidos, Congress Approves NASA Reauthorization Act (12/2026)",
+  "u": "https://www.commerce.senate.gov/press/rep/release/congress-approves-nasa-reauthorization-act-sending-legislation-to-president-trump/",
   "lida": "trecho da busca"
  },
  {
@@ -224,11 +280,11 @@
   "lida": "trecho da busca"
  },
  {
-  "id": "cz10",
+  "id": "cmsa",
   "cap": 4,
-  "n": "Wikipedia, Long March 10",
-  "u": "https://en.wikipedia.org/wiki/Long_March_10",
-  "lida": "aberta"
+  "n": "CGTN, China gears up for crewed moon landing by 2030 (28/02/2026)",
+  "u": "https://news.cgtn.com/news/2026-02-28/China-gears-up-for-crewed-moon-landing-by-2030-1L7SwMwUaVa/p.html",
+  "lida": "trecho da busca"
  },
  {
   "id": "ce7",
@@ -238,10 +294,17 @@
   "lida": "trecho da busca"
  },
  {
+  "id": "ce7b",
+  "cap": 4,
+  "n": "NASASpaceFlight, China roundup: Chang’e 7 (09/2026)",
+  "u": "https://www.nasaspaceflight.com/2026/09/china-roundup-202609/",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "gagan",
   "cap": 4,
-  "n": "NewsBytes, Gaganyaan launch pushed to at least April 2027 (23/12/2026)",
-  "u": "https://www.newsbytesapp.com/news/science/isro-s-gaganyaan-launch-pushed-to-at-least-april-2027/story",
+  "n": "Governo da Índia (PIB), resposta ao Parlamento sobre a Gaganyaan (23/12/2026)",
+  "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353829&reg=3&lang=1",
   "lida": "trecho da busca"
  },
  {
@@ -254,15 +317,15 @@
  {
   "id": "barreira",
   "cap": 5,
-  "n": "Wikipedia, Barreira do Inferno Launch Center",
-  "u": "https://en.wikipedia.org/wiki/Barreira_do_Inferno_Launch_Center",
-  "lida": "aberta"
+  "n": "Revista Pesquisa FAPESP, Barreiras rompidas",
+  "u": "https://revistapesquisa.fapesp.br/barreiras-rompidas/",
+  "lida": "trecho da busca"
  },
  {
   "id": "cnncla",
   "cap": 5,
-  "n": "CNN Brasil, histórico de acidentes em Alcântara",
-  "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/relembre-historico-de-acidentes-em-alcantara-base-existe-desde-1983/",
+  "n": "Revista Pesquisa FAPESP, Pronto para decolagem",
+  "u": "https://revistapesquisa.fapesp.br/pronto-para-decolagem/",
   "lida": "trecho da busca"
  },
  {
@@ -310,8 +373,8 @@
  {
   "id": "sebit",
   "cap": 5,
-  "n": "Latin Times, South Korean Sebit rocket test in Alcântara (29/11/2026)",
-  "u": "https://www.latintimes.com/south-korean-sebit-rocket-test-brazil-alcantara-602000",
+  "n": "Agência Brasil, Foguete sul-coreano é lançado com sucesso de Alcântara (29/11/2026)",
+  "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
   "lida": "trecho da busca"
  },
  {
@@ -324,8 +387,15 @@
  {
   "id": "scd",
   "cap": 5,
-  "n": "INPE, Satélites lançados ao espaço (11/2025)",
-  "u": "https://www.gov.br/inpe/pt-br/area-conhecimento/posgraduacao/ete/satelites-lancados-ao-espaco-no-ambito-do-programa-nacional-de-atividades-espaciais",
+  "n": "Ministério da Ciência, Tecnologia e Inovação, SCD-1 em operação (05/2026)",
+  "u": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/05/da-tv-para-o-espaco-conheca-o-scd-1-primeiro-e-mais-antigo-satelite-brasileiro-em-operacao",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "cbers",
+  "cap": 5,
+  "n": "INPE, Lançamento do CBERS-1",
+  "u": "https://www.gov.br/inpe/pt-br/programas/cbers/lancamentos/cbers-1",
   "lida": "trecho da busca"
  },
  {
@@ -343,46 +413,53 @@
   "lida": "trecho da busca"
  },
  {
+  "id": "pontes",
+  "cap": 5,
+  "n": "Agência Senado, 20 anos da Missão Centenário (30/03/2026)",
+  "u": "https://www12.senado.leg.br/noticias/materias/2026/03/30/senado-celebra-32-anos-da-agencia-espacial-brasileira-e-20-anos-da-missao-centenario",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "thumba",
   "cap": 5,
-  "n": "Wikipedia, Thumba Equatorial Rocket Launching Station",
-  "u": "https://en.wikipedia.org/wiki/Thumba_Equatorial_Rocket_Launching_Station",
-  "lida": "aberta"
+  "n": "ISRO, 60 anos do primeiro foguete de sondagem (25/11/2023)",
+  "u": "https://www.isro.gov.in/diamond_jubilee_first_sounding_rocket_launch.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "bispo",
+  "cap": 5,
+  "n": "The Better India, India’s First Rocket Launch",
+  "u": "https://www.thebetterindia.com/74283/first-rocket-india-thumba-vikram-sarabhai-abdul-kalam/",
+  "lida": "trecho da busca"
  },
  {
   "id": "uhuru",
   "cap": 5,
-  "n": "Wikipedia, Uhuru (satellite)",
-  "u": "https://en.wikipedia.org/wiki/Uhuru_(satellite)",
-  "lida": "aberta"
- },
- {
-  "id": "broglio",
-  "cap": 5,
-  "n": "Wikipedia, Broglio Space Center",
-  "u": "https://en.wikipedia.org/wiki/Broglio_Space_Center",
-  "lida": "aberta"
+  "n": "NASA/HEASARC, The Uhuru Satellite",
+  "u": "https://heasarc.gsfc.nasa.gov/docs/uhuru/uhuru.html",
+  "lida": "trecho da busca"
  },
  {
   "id": "nkoloso",
   "cap": 5,
-  "n": "Wikipedia, Edward Makuka Nkoloso",
-  "u": "https://en.wikipedia.org/wiki/Edward_Makuka_Nkoloso",
-  "lida": "aberta"
+  "n": "Smithsonian National Air and Space Museum, The Story Behind the Zambian Space Program (2025)",
+  "u": "https://www.airandspace.si.edu/stories/editorial/story-behind-zambian-space-program",
+  "lida": "trecho da busca"
  },
  {
   "id": "africa",
   "cap": 5,
-  "n": "Wikipedia, African Space Agency",
-  "u": "https://en.wikipedia.org/wiki/African_Space_Agency",
-  "lida": "aberta"
+  "n": "ONU (UN-SPIDER), Inauguration of the African Space Agency (04/2025)",
+  "u": "https://un-spider.org/fr/node/13475",
+  "lida": "trecho da busca"
  },
  {
   "id": "tamayo",
   "cap": 5,
-  "n": "Wikipedia, Arnaldo Tamayo Méndez",
-  "u": "https://en.wikipedia.org/wiki/Arnaldo_Tamayo_M%C3%A9ndez",
-  "lida": "aberta"
+  "n": "Cambridge University Press, Black in space: Arnaldo Tamayo and the Cuban cosmic revolution",
+  "u": "https://www.cambridge.org/core/product/4B1D250F90C2B85C82D8FE8C1107768E/core-reader",
+  "lida": "trecho da busca"
  },
  {
   "id": "jemison",
@@ -390,6 +467,13 @@
   "n": "National Women’s History Museum, Mae Jemison",
   "u": "https://www.womenshistory.org/education-resources/biographies/mae-jemison",
   "lida": "aberta"
+ },
+ {
+  "id": "jemisonnasa",
+  "cap": 5,
+  "n": "NASA, Mae C. Jemison (biografia)",
+  "u": "https://www.nasa.gov/wp-content/uploads/2019/09/jemison_mae.pdf",
+  "lida": "trecho da busca"
  },
  {
   "id": "f9",
@@ -406,18 +490,39 @@
   "lida": "aberta"
  },
  {
-  "id": "newglenn",
+  "id": "f9pouso",
   "cap": 6,
-  "n": "Wikipedia, New Glenn",
-  "u": "https://en.wikipedia.org/wiki/New_Glenn",
-  "lida": "aberta"
+  "n": "Space.com, SpaceX Lands Orbital Rocket Successfully in Historic First (21/12/2015)",
+  "u": "https://www.space.com/31420-spacex-rocket-landing-success.html",
+  "lida": "trecho da busca"
  },
  {
-  "id": "starship",
+  "id": "newglenn",
   "cap": 6,
-  "n": "Wikipedia, SpaceX Starship",
-  "u": "https://en.wikipedia.org/wiki/SpaceX_Starship",
-  "lida": "aberta"
+  "n": "Blue Origin, New Glenn lands fully reusable booster (13/11/2025)",
+  "u": "https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "redemar",
+  "cap": 6,
+  "n": "People’s Daily, China achieves first sea-based rocket recovery using net-capture system (22/07/2026)",
+  "u": "http://en.people.cn/n3/2026/0722/c90000-20480453.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "orbita1",
+  "cap": 6,
+  "n": "SpacePolicyOnline, Starship Achieves Orbit for the First Time (28/09/2026)",
+  "u": "https://spacepolicyonline.com/news/starship-achieves-orbit-for-the-first-time/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "hls27",
+  "cap": 6,
+  "n": "Douglas Messier, See NASA’s Aggressive Moon Landing Schedule (10/2026)",
+  "u": "https://douglasmmessier.substack.com/p/see-nasas-aggressive-moon-landing",
+  "lida": "trecho da busca"
  },
  {
   "id": "spo16",
@@ -434,10 +539,24 @@
   "lida": "trecho da busca"
  },
  {
+  "id": "duplo2",
+  "cap": 6,
+  "n": "Quartz, SpaceX caught both Starship stages (28/12/2026)",
+  "u": "https://qz.com/how-starship-went-from-sn8s-explosion-to-catching-both-stages",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "sciamv3",
   "cap": 6,
   "n": "Scientific American, SpaceX launches Starship V3 (05/2026)",
   "u": "https://scientificamerican.com/article/spacex-launches-starship-v3-the-worlds-most-powerful-and-tallest-rocket-ever",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "alturas",
+  "cap": 6,
+  "n": "Aerocorner, The Largest Rockets Ever Built (2026)",
+  "u": "https://aerocorner.com/blog/largest-rockets/",
   "lida": "trecho da busca"
  },
  {
@@ -476,11 +595,11 @@
   "lida": "trecho da busca"
  },
  {
-  "id": "starlink",
+  "id": "slpaises",
   "cap": 6,
-  "n": "Wikipedia, Starlink",
-  "u": "https://en.wikipedia.org/wiki/Starlink",
-  "lida": "aberta"
+  "n": "Mappr, Where Starlink Is Available (22/12/2026)",
+  "u": "https://www.mappr.co/starlink-availability-by-country/",
+  "lida": "trecho da busca"
  },
  {
   "id": "esaorb",
@@ -499,15 +618,22 @@
  {
   "id": "iridium",
   "cap": 6,
-  "n": "Wikipedia, 2009 satellite collision",
-  "u": "https://en.wikipedia.org/wiki/2009_satellite_collision",
-  "lida": "aberta"
+  "n": "NASA (NTRS), Analysis and Consequences of the Iridium 33-Cosmos 2251 Collision",
+  "u": "https://ntrs.nasa.gov/citations/20100008433",
+  "lida": "trecho da busca"
  },
  {
-  "id": "sciam10k",
+  "id": "iridium2",
   "cap": 6,
-  "n": "Scientific American, 10,000 Starlink satellites (2026)",
-  "u": "https://www.scientificamerican.com/article/spacex-reaches-milestone-of-10-000-starlink-satellites-in-orbit/",
+  "n": "NASA (NTRS), The Collision of Iridium 33 and Cosmos 2251 (Nicholas Johnson, 2009)",
+  "u": "https://ntrs.nasa.gov/citations/20100002023",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "desvios",
+  "cap": 6,
+  "n": "Space.com, Every Starlink satellite has to dodge a collision almost weekly (2026)",
+  "u": "https://www.space.com/space-exploration/satellites/every-spacex-starlink-satellite-has-to-dodge-a-collision-almost-weekly-and-experts-fear-the-worst",
   "lida": "trecho da busca"
  },
  {
@@ -530,6 +656,13 @@
   "n": "NASA/JPL, Voyager 1 reaches one light-day (18/11/2026)",
   "u": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
   "lida": "aberta"
+ },
+ {
+  "id": "v1volta",
+  "cap": 7,
+  "n": "NASA, Voyager 1 Returns Science Data to Earth Again (22/12/2026)",
+  "u": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+  "lida": "trecho da busca"
  },
  {
   "id": "earthsky",
@@ -588,6 +721,13 @@
   "lida": "aberta"
  },
  {
+  "id": "bepi2",
+  "cap": 7,
+  "n": "ESA, BepiColombo’s arrival at Mercury (12/2026)",
+  "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "juno",
   "cap": 7,
   "n": "NASA, Juno",
@@ -604,9 +744,9 @@
  {
   "id": "huygens",
   "cap": 7,
-  "n": "Wikipedia, Huygens (spacecraft)",
-  "u": "https://en.wikipedia.org/wiki/Huygens_(spacecraft)",
-  "lida": "aberta"
+  "n": "ESA, Celebrating the fifth anniversary of Huygens’ Titan touchdown",
+  "u": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Celebrating_the_fifth_anniversary_of_Huygens_Titan_touchdown",
+  "lida": "trecho da busca"
  },
  {
   "id": "nh",
@@ -686,6 +826,20 @@
   "lida": "trecho da busca"
  },
  {
+  "id": "titanat",
+  "cap": 8,
+  "n": "Petricca e colegas, Titan’s strong tidal dissipation precludes a subsurface ocean (Nature, 2025)",
+  "u": "https://www.nature.com/articles/s41586-025-09818-x",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "titagelo",
+  "cap": 8,
+  "n": "Physics Today, Data reanalysis throws existence of an ocean on Titan into question (02/2026)",
+  "u": "https://physicstoday.aip.org/news/data-reanalysis-throws-existence-of-an-ocean-on-titan-into-question",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "exo",
   "cap": 8,
   "n": "NASA Exoplanet Archive, notícias de 2026 (17/12/2026)",
@@ -728,6 +882,13 @@
   "lida": "trecho da busca"
  },
  {
+  "id": "t1emit",
+  "cap": 8,
+  "n": "MIT Kavli Institute, TRAPPIST-1e is unlikely to have a Venus- or Mars-like atmosphere",
+  "u": "https://www.space.mit.edu/news/study-finds-exoplanet-trappist-1e-is-unlikely-to-have-a-venus-or-mars-like-atmosphere/",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "k218",
   "cap": 8,
   "n": "Luque e colegas, Insufficient evidence for DMS and DMDS in K2-18 b (Astronomy & Astrophysics, 2025)",
@@ -737,9 +898,9 @@
  {
   "id": "isp",
   "cap": 9,
-  "n": "Wikipedia, Specific impulse",
-  "u": "https://en.wikipedia.org/wiki/Specific_impulse",
-  "lida": "aberta"
+  "n": "AIAA Aerospace America, Nuclear rocket redux (impulso específico)",
+  "u": "https://aerospaceamerica.aiaa.org/features/nuclear-rocket-redux/",
+  "lida": "trecho da busca"
  },
  {
   "id": "dawn",
@@ -749,11 +910,18 @@
   "lida": "aberta"
  },
  {
-  "id": "eletrica",
+  "id": "dawn2",
   "cap": 9,
-  "n": "Wikipedia, Spacecraft electric propulsion",
-  "u": "https://en.wikipedia.org/wiki/Spacecraft_electric_propulsion",
-  "lida": "aberta"
+  "n": "NASA, The Prius of Space (Dawn)",
+  "u": "https://science.nasa.gov/solar-system/the-prius-of-space",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nextc",
+  "cap": 9,
+  "n": "NASA, NEXT-C ion thruster (ficha técnica, 2021)",
+  "u": "https://ntrs.nasa.gov/api/citations/20210024276/downloads/NEXT-C_FactSheet_11_1_21_rev4%20(1).pdf",
+  "lida": "trecho da busca"
  },
  {
   "id": "vela",
@@ -763,18 +931,25 @@
   "lida": "aberta"
  },
  {
+  "id": "ikaros",
+  "cap": 9,
+  "n": "JAXA, IKAROS: Confirmation of Photon Acceleration (09/07/2010)",
+  "u": "https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html",
+  "lida": "trecho da busca"
+ },
+ {
   "id": "nerva",
   "cap": 9,
-  "n": "Wikipedia, NERVA",
-  "u": "https://en.wikipedia.org/wiki/NERVA",
-  "lida": "aberta"
+  "n": "Departamento de Energia dos Estados Unidos, Nuclear Rocket (Rover e NERVA)",
+  "u": "https://www.energy.gov/sites/default/files/2014/03/f8/NNSS%20Rocket%202013.pdf",
+  "lida": "trecho da busca"
  },
  {
   "id": "draco",
   "cap": 9,
-  "n": "Wikipedia, DRACO",
-  "u": "https://en.wikipedia.org/wiki/Demonstration_Rocket_for_Agile_Cislunar_Operations",
-  "lida": "aberta"
+  "n": "The Space Review, sobre o fim do DRACO (2025)",
+  "u": "https://thespacereview.com/article/5028/1",
+  "lida": "trecho da busca"
  },
  {
   "id": "sr1",
@@ -793,9 +968,9 @@
  {
   "id": "rde",
   "cap": 9,
-  "n": "Wikipedia, Rotating detonation engine",
-  "u": "https://en.wikipedia.org/wiki/Rotating_detonation_engine",
-  "lida": "aberta"
+  "n": "Universidade de Nagoya, Successful Space Flight Demonstration of Detonation Engines (2021)",
+  "u": "https://www.nagoya-u.ac.jp/researchinfo/result-en/2021/09/20210903-001.html",
+  "lida": "trecho da busca"
  },
  {
   "id": "rdre",
@@ -807,9 +982,16 @@
  {
   "id": "orion",
   "cap": 9,
-  "n": "Wikipedia, Project Orion (nuclear propulsion)",
-  "u": "https://en.wikipedia.org/wiki/Project_Orion_(nuclear_propulsion)",
-  "lida": "aberta"
+  "n": "Hackaday, Project Orion (com o relatório do voo de 1959)",
+  "u": "https://hackaday.com/2018/08/13/project-orion-detonating-nuclear-bombs-for-thrust",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "orionmus",
+  "cap": 9,
+  "n": "Smithsonian National Air and Space Museum, Propulsion Test Vehicle, Project Orion",
+  "u": "https://www.airandspace.si.edu/collection-objects/propulsion-test-vehicle-project-orion/nasm_A19721008000",
+  "lida": "trecho da busca"
  },
  {
   "id": "fusao",
@@ -831,6 +1013,13 @@
   "n": "Wikipedia, Alcubierre drive",
   "u": "https://en.wikipedia.org/wiki/Alcubierre_drive",
   "lida": "aberta"
+ },
+ {
+  "id": "fuchs",
+  "cap": 9,
+  "n": "Fuchs e colegas, Constant Velocity Physical Warp Drive Solution (2024)",
+  "u": "https://arxiv.org/abs/2405.02709",
+  "lida": "trecho da busca"
  },
  {
   "id": "mbio",

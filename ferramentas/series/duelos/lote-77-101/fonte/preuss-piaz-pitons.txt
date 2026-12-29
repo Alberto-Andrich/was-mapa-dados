@@ -1,0 +1,193 @@
+fim: valores
+class: altos|e4|eu
+img: Paul Preuss.jpg | autor desconhecido, antes de 1913 | Domínio público | a conferir | l
+uso: corpo: Paul Preuss, antes de 1913 | body: Paul Preuss, before 1913 | cuerpo: Paul Preuss, antes de 1913 | corps : Paul Preuss, avant 1913
+img: Dolomiti banner Brenta.jpg | autor indicado na página do Commons | CC0 1.0 | a conferir | l
+uso: abertura: as Dolomitas de Brenta, onde fica o Campanile Basso | opening: the Brenta Dolomites, home of the Campanile Basso | apertura: los Dolomitas de Brenta, donde está el Campanile Basso | ouverture : les Dolomites de Brenta, où se dresse le Campanile Basso
+falta: O retrato de Piaz no Commons tem só 79 x 111 pontos. Pela regra, sem retrato dos dois lados.
+src: https://en.wikipedia.org/wiki/Paul_Preuss_(climber) | O ensaio de 1911, os seis princípios e a morte de Preuss | The 1911 essay, the six principles and Preuss’s death | El ensayo de 1911, los seis principios y la muerte de Preuss | L’essai de 1911, les six principes et la mort de Preuss | Wikipedia
+src: https://americanalpineclub.org/publications/aaj/devil-of-the-dolomites/ | A vida de Tita Piaz e a amizade com Preuss | The life of Tita Piaz and his friendship with Preuss | La vida de Tita Piaz y su amistad con Preuss | La vie de Tita Piaz et son amitié avec Preuss | American Alpine Journal
+src: https://www.lacrux.com/en/klettern/paul-preuss-vordenker-der-vertikalen/ | Os argumentos dos dois lados e a memória apagada de Preuss | The arguments on both sides and how Preuss’s memory was erased | Los argumentos de los dos lados y la memoria borrada de Preuss | Les arguments des deux camps et la mémoire effacée de Preuss | LACRUX
+src: https://www.alpinejournal.org.uk/Contents/Contents_2022_files/AJ%202022%20Vol%20126%20152-175%20Middendorf%20Piton.pdf | Os primeiros pitões, de 1870 a 1920 | Early pitons, 1870 to 1920 | Los primeros pitones, de 1870 a 1920 | Les premiers pitons, de 1870 à 1920 | Alpine Journal
+go: /destinations/tre-cime-di-lavaredo-dolomites | As montanhas da briga: as [Dolomitas]. | The mountains of the dispute: the [Dolomites]. | Las montañas de la disputa: los [Dolomitas]. | Les montagnes de la querelle : les [Dolomites].
+go: /explorers/reinhold-messner | Quem trouxe Preuss de volta à conversa: [Reinhold Messner]. | The man who brought Preuss back into the conversation: [Reinhold Messner]. | Quien trajo a Preuss de vuelta a la conversación: [Reinhold Messner]. | Celui qui a ramené Preuss dans la discussion : [Reinhold Messner].
+go: /court-of-history/did-maestri-climb-cerro-torre-1959 | **No Tribunal da História:** outra briga que passou por ferro na parede. [Maestri subiu o Cerro Torre em 1959?] | **In the Court of History:** another dispute with metal in the rock. [Did Maestri climb Cerro Torre in 1959?] | **En el Tribunal de la Historia:** otra disputa con hierro en la pared. [¿Subió Maestri el Cerro Torre en 1959?] | **Au Tribunal de l’Histoire :** une autre affaire de ferraille dans la paroi. [Maestri a-t-il gravi le Cerro Torre en 1959 ?]
+mapv: 11.5,46.6,2.6 | As Dolomitas de Preuss e de Piaz. | The Dolomites of Preuss and Piaz. | Los Dolomitas de Preuss y de Piaz. | Les Dolomites de Preuss et de Piaz.
+map: 46.1569,10.8936,poi | Campanile Basso, Itália | Campanile Basso, Italy | Campanile Basso, Italia | Campanile Basso, Italie | verão de 1911 | summer 1911 | verano de 1911 | été 1911 | Preuss sobe a parede leste desta torre sozinho, sem corda, na primeira ascensão dessa face. | Preuss climbs the east face of this tower alone and without a rope, the first ascent of that wall. | Preuss sube solo y sin cuerda la cara este de esta torre, primera ascensión de esa pared. | Preuss gravit seul et sans corde la face est de cette tour, première ascension de cette paroi.
+map: 46.4258,11.6880,cid | Pozza di Fassa, Itália | Pozza di Fassa, Italy | Pozza di Fassa, Italia | Pozza di Fassa, Italie | 1879 a 1948 | 1879 to 1948 | 1879 a 1948 | 1879 à 1948 | O vale onde Tita Piaz nasceu, trabalhou como guia e morreu. | The valley where Tita Piaz was born, worked as a guide and died. | El valle donde Tita Piaz nació, trabajó de guía y murió. | La vallée où Tita Piaz est né, fut guide et mourut.
+== pt
+titulo: Preuss x Piaz: pode bater ferro na montanha?
+pergunta: Usar pitão é escalar ou trapacear?
+seo: Escalar com ou sem pitão? Preuss x Piaz
+desc: Em 1911, Paul Preuss escreveu que só vale subir o que se consegue descer sem ajuda. O guia Tita Piaz respondeu que um pitão salva vidas. A briga continua.
+area: Dolomitas
+a: Paul Preuss (1886 a 1913), alpinista austríaco
+fa: Quem precisa de ferro para subir ainda não está pronto para aquela parede.
+b: Tita Piaz (1879 a 1948), guia de montanha do vale de Fassa
+fb: Um pitão bem colocado pode salvar uma vida, e nenhum estilo vale mais que isso.
+lugar: Dolomitas e Alpes orientais
+anos: 1911 a 1913
+dec: Nenhuma medida decidiu: a montanha aceita os dois jeitos, e cada geração de escaladores volta a escolher
+tl: 1899: dois austríacos fazem a primeira ascensão do Campanile Basso com a ajuda de pitões
+tl: 1911: no verão, Preuss sobe sozinho a parede leste do Campanile Basso
+tl: 1911: em setembro sai o ensaio de Preuss contra os meios artificiais; Piaz e Nieberl respondem
+tl: 1913: em 3 de outubro, Preuss cai e morre no Mandlkogel, escalando sozinho
+tl: 1948: Piaz morre num acidente de bicicleta
+# cena
+Verão de 1911, Dolomitas de Brenta. O Campanile Basso é uma torre de pedra solta no meio do vale, quase 2.900 metros de altitude e paredes a prumo. Paul Preuss tem 24 anos e vai completar 25 em agosto. Olha para a face leste, que ninguém subiu, e começa. Não leva corda presa a nada. Não leva martelo.
+
+Dias antes, no Totenkirchl, ele fez em duas horas e meia, sozinho, uma parede que tinha tomado sete horas da primeira equipe.
+
+Preuss chega ao topo da torre e pouco depois põe as ideias no papel. O texto sai em setembro numa revista alpina alemã. É aí que a briga começa.
+# a
+Preuss era filho de Altaussee, na Áustria, e tinha sido um menino doente, que passou meses sem andar. Sua regra cabia numa frase: a habilidade é a medida do que é permitido. Um alpinista devia estar acima da dificuldade, não no limite dela. Devia conseguir descer por onde subiu. O pitão, aquele prego de ferro batido na fenda, era reserva para emergência, nunca método. Se a corda é o que torna a subida possível, dizia, a subida não é sua.
+# b
+Piaz era guia, chamado de Diabo das Dolomitas, e levava clientes. Já tinha armado uma corda no ar entre duas torres para chegar a um cume que não se deixava subir. Também criticava quem cobria a parede de ferro, prego após prego. Mas chamou a posição de Preuss de desumana. Guias e jovens iam morrer por falta de um ponto de segurança que custa pouco. Franz Nieberl, autor de manuais de escalada, estava do lado dele: usar bem não é abusar.
+# dec
+A discussão correu pelas revistas alpinas em 1911 e 1912 e ficou conhecida como a disputa dos pitões. Os dois lados cederam um pouco. Preuss escreveu seis princípios e admitiu o pitão contra perigo imediato. Piaz reconheceu que às vezes tinha exagerado.
+
+Em outubro de 1913, Preuss tentou sozinho uma aresta do Mandlkogel, na Áustria, e caiu mais de 300 metros. Tinha 27 anos. O corpo foi achado uns dez dias depois, debaixo de neve fresca. Um canivete aberto, encontrado muito mais tarde, sugere que ele parou para descansar e perdeu o equilíbrio, mas ninguém sabe.
+
+A morte dele prova que Piaz tinha razão? Prova que escalar sozinho mata, o que Preuss sabia. Não diz se vale a pena. Com os anos, quase todo mundo passou a usar proteção, e a escalada ficou mais segura. Nisso, a prática deu razão a Piaz. A pergunta de Preuss, sobre o que se perde quando o equipamento faz o trabalho, continuou de pé.
+# sob
+Os dois eram amigos. Piaz admirava Preuss e deu o nome dele a um refúgio que construiu.
+
+Por muito tempo, falou-se pouco de Preuss. Ele tinha origem judaica, e dirigentes nacionalistas e antissemitas do clube alpino preferiram esquecê-lo. Só nos anos 1960 e 1970 seus textos voltaram a circular, com a ajuda de Reinhold Messner.
+
+A divisão de hoje repete a de 1911 com outros materiais. Há paredes com parafusos fixos, onde se treina com segurança, e há lugares onde a comunidade não aceita ferro novo na pedra. A diferença é que agora se pensa também na rocha: um buraco feito com furadeira não fecha mais.
+# err
+**Que Preuss era contra qualquer segurança.** Ele aceitava o pitão em emergência e usava corda com companheiros. Era contra depender deles.
+
+**Que Piaz era o homem do ferro.** Ele criticou, com palavras duras, quem subia prego por prego. Usava pitão sobretudo para ancorar.
+== en
+titulo: Preuss vs. Piaz: may you hammer iron into a mountain?
+pergunta: Is using a piton climbing or cheating?
+seo: Climbing with or without pitons? Preuss vs. Piaz
+desc: In 1911 Paul Preuss wrote that you should climb only what you can climb down unaided. Guide Tita Piaz replied that a piton saves lives. It is still debated.
+area: Dolomites
+a: Paul Preuss (1886 to 1913), Austrian climber
+fa: If you need iron to get up a wall, you are not ready for that wall.
+b: Tita Piaz (1879 to 1948), mountain guide from the Fassa valley
+fb: A well-placed piton can save a life, and no style is worth more than that.
+lugar: Dolomites and Eastern Alps
+anos: 1911 to 1913
+dec: No measurement settled it: the mountain accepts both ways, and each generation of climbers chooses again
+tl: 1899: two Austrians make the first ascent of the Campanile Basso with the help of pitons
+tl: 1911: in summer Preuss climbs the east face of the Campanile Basso alone
+tl: 1911: in September Preuss’s essay against artificial aids appears; Piaz and Nieberl reply
+tl: 1913: on 3 October Preuss falls to his death on the Mandlkogel, climbing alone
+tl: 1948: Piaz dies in a bicycle accident
+# cena
+Summer 1911, the Brenta Dolomites. The Campanile Basso is a free-standing tower of rock, almost 2,900 metres above the sea, with sheer walls. Paul Preuss is 24 and will turn 25 in August. He looks at the east face, which nobody has climbed, and starts up. He has no rope fixed to anything. He carries no hammer.
+
+Days earlier, on the Totenkirchl, he took two and a half hours alone on a wall that had cost the first party seven.
+
+Preuss reaches the top of the tower and soon afterwards puts his ideas on paper. The piece comes out in September in a German alpine magazine. That is where the quarrel begins.
+# a
+Preuss came from Altaussee in Austria and had been a sickly boy who went months without walking. His rule fitted in a sentence: ability is the measure of what is allowed. A climber should stand above the difficulty, not at the edge of it. He should be able to climb down what he climbed up. The piton, an iron spike hammered into a crack, was a reserve for emergencies, never a method. If the rope is what makes the climb possible, he argued, the climb is not yours.
+# b
+Piaz was a guide, nicknamed the Devil of the Dolomites, and he had clients to look after. He had once rigged a rope through the air between two towers to reach a summit that would not be climbed. He too criticised people who covered a wall in iron, one spike after another. But he called Preuss’s position inhuman. Guides and young climbers would die for lack of an anchor that costs next to nothing. Franz Nieberl, who wrote climbing manuals, agreed with him: good use is not abuse.
+# dec
+The argument ran through the alpine magazines in 1911 and 1912 and became known as the piton dispute. Both sides gave a little ground. Preuss wrote down six principles and allowed the piton against immediate danger. Piaz admitted that he had sometimes overdone it.
+
+In October 1913 Preuss tried a ridge of the Mandlkogel in Austria on his own and fell more than 300 metres. He was 27. The body was found about ten days later under fresh snow. An open pocketknife, discovered long afterwards, suggests that he had stopped to rest and lost his balance, but nobody knows.
+
+Does his death prove Piaz right? It proves that climbing alone can kill, which Preuss knew. It does not say whether it is worth it. Over the years almost everyone came to use protection, and climbing became safer. In that, practice sided with Piaz. Preuss’s question, about what is lost when equipment does the work, stayed standing.
+# sob
+The two men were friends. Piaz admired Preuss and gave his name to a mountain hut he built.
+
+For a long time Preuss was little spoken of. He was of Jewish origin, and nationalist, antisemitic officials in the Alpine Club preferred to forget him. Only in the 1960s and 1970s did his writings circulate again, with help from Reinhold Messner.
+
+Today’s divide repeats that of 1911 with other materials. There are walls with fixed bolts where people train in safety, and there are places where the community accepts no new metal in the rock. The difference is that we now think about the stone as well: a hole made with a drill does not close.
+# err
+**That Preuss was against all protection.** He accepted the piton in an emergency and used a rope with companions. What he opposed was depending on them.
+
+**That Piaz was the man of iron.** He criticised in hard words those who went up spike by spike. He used pitons mainly as anchors.
+== es
+titulo: Preuss contra Piaz: ¿se puede clavar hierro en la montaña?
+pergunta: ¿Usar pitones es escalar o hacer trampa?
+seo: ¿Escalar con o sin pitones? Preuss contra Piaz
+desc: En 1911, Paul Preuss escribió que solo vale subir lo que uno puede bajar sin ayuda. El guía Tita Piaz respondió que un pitón salva vidas. El debate sigue.
+area: Dolomitas
+a: Paul Preuss (1886 a 1913), alpinista austríaco
+fa: Quien necesita hierro para subir todavía no está listo para esa pared.
+b: Tita Piaz (1879 a 1948), guía de montaña del valle de Fassa
+fb: Un pitón bien puesto puede salvar una vida, y ningún estilo vale más que eso.
+lugar: Dolomitas y Alpes orientales
+anos: 1911 a 1913
+dec: Ninguna medida lo decidió: la montaña acepta las dos maneras, y cada generación de escaladores vuelve a elegir
+tl: 1899: dos austríacos hacen la primera ascensión del Campanile Basso con ayuda de pitones
+tl: 1911: en verano, Preuss sube solo la cara este del Campanile Basso
+tl: 1911: en septiembre sale el ensayo de Preuss contra los medios artificiales; Piaz y Nieberl responden
+tl: 1913: el 3 de octubre, Preuss cae y muere en el Mandlkogel, escalando solo
+tl: 1948: Piaz muere en un accidente de bicicleta
+# cena
+Verano de 1911, Dolomitas de Brenta. El Campanile Basso es una torre de roca aislada, de casi 2.900 metros de altitud y paredes a plomo. Paul Preuss tiene 24 años y cumplirá 25 en agosto. Mira la cara este, que nadie ha subido, y empieza. No lleva la cuerda sujeta a nada. No lleva martillo.
+
+Días antes, en el Totenkirchl, hizo solo, en dos horas y media, una pared que había costado siete horas al primer equipo.
+
+Preuss llega a lo alto de la torre y poco después pone sus ideas en papel. El texto sale en septiembre en una revista alpina alemana. Ahí empieza la pelea.
+# a
+Preuss era de Altaussee, en Austria, y había sido un niño enfermo que pasó meses sin andar. Su regla cabía en una frase: la habilidad es la medida de lo permitido. Un alpinista debía estar por encima de la dificultad, no en su límite. Debía poder bajar por donde había subido. El pitón, ese clavo de hierro metido en la grieta, era una reserva para emergencias, nunca un método. Si es la cuerda la que hace posible la subida, decía, la subida no es tuya.
+# b
+Piaz era guía, lo llamaban el Diablo de los Dolomitas, y llevaba clientes. Una vez había tendido una cuerda en el aire entre dos torres para alcanzar una cima que no se dejaba subir. También criticaba a quien cubría la pared de hierro, clavo tras clavo. Pero llamó inhumana la postura de Preuss. Guías y jóvenes morirían por falta de un seguro que cuesta muy poco. Franz Nieberl, autor de manuales de escalada, estaba de su lado: usar bien no es abusar.
+# dec
+La discusión corrió por las revistas alpinas en 1911 y 1912 y se conoció como la disputa de los pitones. Los dos lados cedieron un poco. Preuss escribió seis principios y admitió el pitón contra un peligro inmediato. Piaz reconoció que a veces había exagerado.
+
+En octubre de 1913, Preuss intentó solo una arista del Mandlkogel, en Austria, y cayó más de 300 metros. Tenía 27 años. Hallaron el cuerpo unos diez días después, bajo nieve fresca. Una navaja abierta, encontrada mucho más tarde, sugiere que paró a descansar y perdió el equilibrio, pero nadie lo sabe.
+
+¿Prueba su muerte que Piaz tenía razón? Prueba que escalar solo mata, cosa que Preuss sabía. No dice si vale la pena. Con los años, casi todos pasaron a usar protección y la escalada se volvió más segura. En eso, la práctica dio la razón a Piaz. La pregunta de Preuss, qué se pierde cuando el equipo hace el trabajo, siguió en pie.
+# sob
+Los dos eran amigos. Piaz admiraba a Preuss y puso su nombre a un refugio que construyó.
+
+Durante mucho tiempo se habló poco de Preuss. Era de origen judío, y dirigentes nacionalistas y antisemitas del club alpino prefirieron olvidarlo. Solo en los años sesenta y setenta sus textos volvieron a circular, con ayuda de Reinhold Messner.
+
+La división de hoy repite la de 1911 con otros materiales. Hay paredes con anclajes fijos, donde se entrena con seguridad, y hay lugares donde la comunidad no acepta hierro nuevo en la roca. La diferencia es que ahora se piensa también en la piedra: un agujero hecho con taladro ya no se cierra.
+# err
+**Que Preuss estaba en contra de cualquier seguridad.** Aceptaba el pitón en una emergencia y usaba cuerda con compañeros. Se oponía a depender de ellos.
+
+**Que Piaz era el hombre del hierro.** Criticó con palabras duras a quien subía clavo a clavo. Usaba pitones sobre todo para anclar.
+== fr
+titulo: Preuss contre Piaz : peut-on planter du fer dans la montagne ?
+pergunta: Utiliser un piton, est-ce grimper ou tricher ?
+seo: Grimper avec ou sans pitons ? Preuss et Piaz
+desc: En 1911, Paul Preuss écrit qu’il ne faut gravir que ce qu’on sait redescendre sans aide. Le guide Tita Piaz répond qu’un piton sauve des vies.
+area: Dolomites
+a: Paul Preuss (1886 à 1913), alpiniste autrichien
+fa: Qui a besoin de fer pour monter n’est pas encore prêt pour cette paroi.
+b: Tita Piaz (1879 à 1948), guide de montagne du val di Fassa
+fb: Un piton bien placé peut sauver une vie, et aucun style ne vaut plus que cela.
+lugar: Dolomites et Alpes orientales
+anos: 1911 à 1913
+dec: Aucune mesure n’a tranché : la montagne accepte les deux manières, et chaque génération de grimpeurs choisit de nouveau
+tl: 1899 : deux Autrichiens réussissent la première ascension du Campanile Basso à l’aide de pitons
+tl: 1911 : en été, Preuss gravit seul la face est du Campanile Basso
+tl: 1911 : en septembre paraît l’essai de Preuss contre les moyens artificiels ; Piaz et Nieberl répondent
+tl: 1913 : le 3 octobre, Preuss tombe et meurt au Mandlkogel, en grimpant seul
+tl: 1948 : Piaz meurt dans un accident de vélo
+# cena
+Été 1911, Dolomites de Brenta. Le Campanile Basso est une tour de roche isolée, à près de 2 900 mètres d’altitude, aux parois verticales. Paul Preuss a 24 ans et en aura 25 en août. Il regarde la face est, que personne n’a gravie, et il commence. Pas de corde fixée où que ce soit. Pas de marteau.
+
+Quelques jours plus tôt, au Totenkirchl, il a passé seul, en deux heures et demie, une paroi qui avait demandé sept heures à la première équipe.
+
+Preuss arrive en haut de la tour et couche bientôt ses idées sur le papier. Le texte paraît en septembre dans une revue alpine allemande. C’est là que la querelle commence.
+# a
+Preuss venait d’Altaussee, en Autriche, et avait été un enfant malade, resté des mois sans marcher. Sa règle tenait en une phrase : l’aptitude est la mesure de ce qui est permis. Un alpiniste devait être au-dessus de la difficulté, pas à sa limite. Il devait savoir redescendre par où il était monté. Le piton, ce clou de fer enfoncé dans la fissure, était une réserve pour l’urgence, jamais une méthode. Si c’est la corde qui rend l’ascension possible, disait-il, l’ascension n’est pas à vous.
+# b
+Piaz était guide, on l’appelait le Diable des Dolomites, et il emmenait des clients. Un jour, il avait tendu une corde dans le vide entre deux tours pour atteindre un sommet qui se refusait. Lui aussi critiquait ceux qui couvraient la paroi de fer, clou après clou. Mais il jugea inhumaine la position de Preuss. Des guides et des jeunes mourraient faute d’un point d’assurage qui coûte si peu. Franz Nieberl, auteur de manuels d’escalade, était de son côté : bien user n’est pas abuser.
+# dec
+La discussion occupa les revues alpines en 1911 et 1912 et resta connue comme la dispute des pitons. Les deux camps cédèrent un peu. Preuss rédigea six principes et admit le piton contre un danger immédiat. Piaz reconnut qu’il avait parfois exagéré.
+
+En octobre 1913, Preuss tenta seul une arête du Mandlkogel, en Autriche, et tomba de plus de 300 mètres. Il avait 27 ans. On retrouva le corps une dizaine de jours plus tard, sous la neige fraîche. Un canif ouvert, découvert bien après, laisse penser qu’il s’était arrêté pour se reposer et qu’il perdit l’équilibre, mais personne ne le sait.
+
+Sa mort prouve-t-elle que Piaz avait raison ? Elle prouve que grimper seul tue, ce que Preuss savait. Elle ne dit pas si cela en vaut la peine. Avec les années, presque tout le monde se mit à se protéger, et l’escalade devint plus sûre. Sur ce point, la pratique donna raison à Piaz. La question de Preuss, ce que l’on perd quand le matériel fait le travail, est restée debout.
+# sob
+Les deux hommes étaient amis. Piaz admirait Preuss et donna son nom à un refuge qu’il construisit.
+
+Longtemps, on parla peu de Preuss. Il était d’origine juive, et des dirigeants nationalistes et antisémites du club alpin préférèrent l’oublier. Ses textes n’ont recommencé à circuler que dans les années 1960 et 1970, avec l’aide de Reinhold Messner.
+
+Le partage d’aujourd’hui répète celui de 1911 avec d’autres matériaux. Il y a des parois équipées de points fixes, où l’on s’entraîne en sécurité, et des lieux où la communauté refuse tout nouveau métal dans la roche. La différence, c’est qu’on pense maintenant aussi à la pierre : un trou fait à la perceuse ne se referme pas.
+# err
+**Que Preuss refusait toute sécurité.** Il acceptait le piton en cas d’urgence et s’encordait avec des compagnons. Il refusait d’en dépendre.
+
+**Que Piaz était l’homme du fer.** Il critiqua durement ceux qui montaient clou après clou. Il se servait de pitons surtout pour s’ancrer.

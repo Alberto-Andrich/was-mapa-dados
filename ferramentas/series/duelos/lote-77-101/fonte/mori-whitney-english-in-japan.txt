@@ -1,0 +1,196 @@
+fim: prova
+class: povos|e3|as an
+img: Mori Arinori, 1871.jpg | autor não identificado, Museum of Fine Arts, Boston, 1871 | Domínio público pela idade | 843 x 1124 | d
+uso: lado A: Mori Arinori em 1871 | side A: Mori Arinori in 1871 | lado A: Mori Arinori en 1871 | côté A : Mori Arinori en 1871
+img: William Dwight Whitney.jpg | de um livro publicado em 1897 | Domínio público pela idade | 933 x 1351 | d
+uso: lado B: William Dwight Whitney, em retrato publicado em 1897 | side B: William Dwight Whitney, in a portrait published in 1897 | lado B: William Dwight Whitney, en un retrato publicado en 1897 | côté B : William Dwight Whitney, portrait publié en 1897
+src: https://dialnet.unirioja.es/descarga/articulo/4469581.pdf | A carta de Mori, a resposta de Whitney e as reações | Mori’s letter, Whitney’s reply and the reactions | La carta de Mori, la respuesta de Whitney y las reacciones | La lettre de Mori, la réponse de Whitney et les réactions | Revista argentina de historiografía lingüística
+src: https://muse.jhu.edu/books/9780824837617/9780824837617-7.pdf | Mori, Baba Tatsui e o japonês antes da língua nacional | Mori, Baba Tatsui and Japanese before the national language | Mori, Baba Tatsui y el japonés antes de la lengua nacional | Mori, Baba Tatsui et le japonais avant la langue nationale | University of Hawai‘i Press
+src: https://www.jstage.jst.go.jp/article/gbkkg/14/0/14_162/_article/-char/en | A dúvida: Mori queria mesmo abolir o japonês? | The doubt: did Mori really want to abolish Japanese? | La duda: ¿quería Mori de verdad abolir el japonés? | Le doute : Mori voulait-il vraiment abolir le japonais ? | J-STAGE
+src: https://siarchives.si.edu/blog/mori-arinori-japanese-statesman | A vida de Mori em Washington | Mori’s life in Washington | La vida de Mori en Washington | La vie de Mori à Washington | Smithsonian Institution Archives
+go: /duel-of-ideas/alencar-pinheiro-chagas-brazilian-portuguese | Na mesma época, outra briga de língua: [Alencar e Pinheiro Chagas]. | In the same years, another quarrel about language: [Alencar and Pinheiro Chagas]. | En los mismos años, otra disputa de lengua: [Alencar y Pinheiro Chagas]. | À la même époque, une autre querelle de langue : [Alencar et Pinheiro Chagas].
+go: /duel-of-ideas/takaki-mori-beriberi | Outro duelo do Japão que se modernizava: [o arroz e o beribéri]. | Another duel from a Japan in a hurry: [rice and beriberi]. | Otro duelo del Japón que se modernizaba: [el arroz y el beriberi]. | Un autre duel du Japon qui se modernisait : [le riz et le béribéri].
+go: /explorers/isabella-bird | Quem viajou pelo Japão poucos anos depois: [Isabella Bird]. | A traveller in Japan a few years later: [Isabella Bird]. | Quien viajó por Japón pocos años después: [Isabella Bird]. | Une voyageuse au Japon quelques années plus tard : [Isabella Bird].
+mapv: -150,42,0.3 | Uma carta entre Washington e New Haven, sobre o futuro do Japão. | A letter from Washington to New Haven about the future of Japan. | Una carta entre Washington y New Haven sobre el futuro de Japón. | Une lettre entre Washington et New Haven sur l’avenir du Japon.
+map: 38.9072,-77.0369,cid | Washington, Estados Unidos | Washington, United States | Washington, Estados Unidos | Washington, États-Unis | 21 de maio de 1872 | 21 May 1872 | 21 de mayo de 1872 | 21 mai 1872 | Mori, representante do Japão, escreve ao linguista e pergunta se o país deve adotar o inglês. | Mori, Japan’s envoy, writes to the linguist and asks whether his country should adopt English. | Mori, representante de Japón, escribe al lingüista y pregunta si el país debe adoptar el inglés. | Mori, représentant du Japon, écrit au linguiste et demande si son pays doit adopter l’anglais.
+map: 35.6762,139.6503,cid | Tóquio, Japão | Tokyo, Japan | Tokio, Japón | Tokyo, Japon | 11 de fevereiro de 1889 | 11 February 1889 | 11 de febrero de 1889 | 11 février 1889 | Mori, já ministro da Educação, é atacado no dia em que o país ganha uma constituição. | Mori, now minister of Education, is attacked on the day the country receives a constitution. | Mori, ya ministro de Educación, es atacado el día en que el país recibe una constitución. | Mori, devenu ministre de l’Éducation, est attaqué le jour où le pays reçoit une constitution.
+== pt
+titulo: Mori x Whitney: o Japão deveria falar inglês?
+pergunta: Um país pode trocar de língua?
+seo: O Japão quase adotou o inglês? Mori x Whitney
+desc: Em 1872, o diplomata Mori Arinori perguntou se o Japão devia trocar o japonês pelo inglês. O linguista William Whitney respondeu que não. Veja por quê.
+area: Japão
+a: Mori Arinori (1847 a 1889), diplomata japonês, depois ministro da Educação
+fa: Para entrar no mundo moderno, o Japão precisa de uma língua do mundo, e a nossa não dá conta.
+b: William Dwight Whitney (1827 a 1894), linguista americano, professor em Yale
+fb: Ensinem inglês, sim, mas um povo só se educa na língua em que ele vive.
+lugar: Washington e Tóquio
+anos: 1872 a 1889
+dec: A história do Japão: em poucas décadas o japonês ganhou palavras, uma escrita mais simples e escolas para todos
+tl: 1871: Mori chega a Washington, aos 24 anos
+tl: 1872: em 21 de maio, ele escreve a Whitney; a resposta vem em 29 de junho
+tl: 1873: a troca de cartas sai no livro "Education in Japan"
+tl: 1873: Baba Tatsui publica em inglês uma gramática do japonês
+tl: 1885: Mori torna-se ministro da Educação
+tl: 1889: Mori é morto por um nacionalista
+# cena
+Washington, maio de 1872. Um rapaz de 24 anos, de terno ocidental, senta-se para escrever em inglês a carta mais ousada da sua vida. Mori Arinori é o primeiro representante diplomático do Japão nos Estados Unidos. Nasceu samurai. O seu país abriu os portos há menos de vinte anos e tem pressa.
+
+A carta vai para o maior linguista americano, William Dwight Whitney. Mori pergunta: e se o Japão adotasse o inglês?
+
+Não o inglês como ele é, cheio de armadilhas. Um inglês arrumado, em que o passado de "think" fosse "thinked" e em que se escrevesse como se fala. Se é para mudar um país inteiro, pensa Mori, por que não consertar a língua no caminho?
+# a
+Mori não odiava o Japão. Tinha medo de que ele fosse engolido. Achava o japonês falado pobre para a ciência e o comércio, e a escrita, com milhares de caracteres chineses, um muro diante das crianças. Livros, tratados e máquinas chegavam em inglês. Um povo do comércio, dizia, precisa da língua do comércio. Hoje alguns estudiosos lembram que ele criticava sobretudo a mistura com o chinês escrito, e talvez não quisesse acabar com a fala do povo.
+# b
+Whitney estudava sânscrito e a vida das línguas. Respondeu com respeito e com firmeza. Aprovou que se ensinasse inglês no Japão. Recusou o inglês remendado: ninguém no mundo o falaria, e os japoneses aprenderiam uma língua sem vizinhos. E pôs o dedo no ponto principal. Uma língua estrangeira toma anos de escola que só alguns têm. O resultado seria uma pequena classe culta e uma multidão deixada para trás. Melhor enriquecer o japonês e escrevê-lo de modo simples.
+# dec
+O Japão fez, no fundo, o que Whitney sugeriu, sem precisar dele. Tradutores criaram milhares de palavras para as coisas novas: sociedade, ciência, filosofia, telefone. A escrita foi simplificada aos poucos. Escritores aproximaram o papel da fala. No começo do século 20, quase todas as crianças iam à escola, e aprendiam em japonês.
+
+Foi essa língua, que Mori julgara incapaz, que serviu para fazer engenharia, medicina e romances. A prova é a própria história do país: não era preciso trocar de língua para mudar de vida.
+
+Um japonês respondeu mais cedo ainda. O jovem Baba Tatsui, que estudava em Londres, publicou em 1873 uma gramática do japonês, em inglês, para mostrar que a língua tinha ordem e recursos. E apontou o mesmo perigo: o inglês separaria os ricos dos pobres.
+# sob
+Mori deixou a ideia de lado. Voltou ao Japão, ajudou a fundar uma sociedade de debates e, como ministro, montou o sistema de escolas do país. Em 1889, um jovem nacionalista o apunhalou. A fama de desprezar as tradições pesou.
+
+Ele tinha razão em ver que o inglês abriria portas, e que a escrita difícil custava caro às crianças. Errou ao pensar que uma língua pudesse nascer pobre e ficar pobre.
+
+A vitória do japonês teve uma sombra. A mesma escola que uniu o país castigou crianças de Okinawa por falarem a sua língua e deixou a língua ainu à beira do silêncio. O argumento de Whitney, de que um povo se educa na sua língua, valia também para eles. Demorou mais de um século para alguém lembrar.
+# err
+**Que o Japão quase virou um país de língua inglesa.** Foi a ideia de um diplomata jovem. Nenhum governo a adotou.
+
+**Que Mori foi morto por causa do inglês.** O assassino o acusava de desrespeito num santuário. A velha fama só ajudou.
+== en
+titulo: Mori vs. Whitney: should Japan speak English?
+pergunta: Can a country change its language?
+seo: Did Japan nearly adopt English? Mori vs. Whitney
+desc: In 1872 diplomat Mori Arinori asked whether Japan should swap Japanese for English. Linguist William Whitney advised against it. Here is why.
+area: Japan
+a: Mori Arinori (1847 to 1889), Japanese diplomat, later minister of Education
+fa: To enter the modern world, Japan needs a world language, and ours is not up to it.
+b: William Dwight Whitney (1827 to 1894), American linguist, professor at Yale
+fb: Teach English, by all means, but a people can only be educated in the language it lives in.
+lugar: Washington and Tokyo
+anos: 1872 to 1889
+dec: Japan’s own history: within a few decades Japanese gained new words, simpler writing and schools for all
+tl: 1871: Mori arrives in Washington, aged 24
+tl: 1872: on 21 May he writes to Whitney; the reply comes on 29 June
+tl: 1873: the letters appear in the book “Education in Japan”
+tl: 1873: Baba Tatsui publishes a grammar of Japanese, in English
+tl: 1885: Mori becomes minister of Education
+tl: 1889: Mori is killed by a nationalist
+# cena
+Washington, May 1872. A man of 24 in a Western suit sits down to write, in English, the boldest letter of his life. Mori Arinori is Japan’s first diplomatic representative in the United States. He was born a samurai. His country opened its ports less than twenty years ago, and it is in a hurry.
+
+The letter is addressed to America’s leading linguist, William Dwight Whitney. Mori asks: what if Japan were to adopt English?
+
+Not English as it is, full of traps. A tidied English, in which the past of “think” would be “thinked” and words would be written as they are spoken. If you are going to change a whole country, Mori reasons, why not mend the language on the way?
+# a
+Mori did not hate Japan. He was afraid that it would be swallowed up. He thought spoken Japanese too poor for science and trade, and its writing, with thousands of Chinese characters, a wall in front of children. Books, treaties and machines arrived in English. A trading people, he said, needs the language of trade. Some scholars now point out that he was criticising above all the mixture with written Chinese, and may not have wanted to do away with the people’s speech.
+# b
+Whitney studied Sanskrit and the life of languages. He answered with respect and with firmness. He approved of teaching English in Japan. He rejected the patched-up English: nobody else in the world would speak it, and the Japanese would learn a language without neighbours. Then he put his finger on the main point. A foreign language takes years of schooling that only some people get. The outcome would be a small educated class and a multitude left behind. Better to enrich Japanese and write it simply.
+# dec
+Japan did, in the end, what Whitney had suggested, without needing him. Translators coined thousands of words for new things: society, science, philosophy, telephone. Writing was gradually simplified. Authors brought the page closer to speech. By the early 20th century nearly every child went to school, and learned in Japanese.
+
+It was this language, which Mori had judged incapable, that served for engineering, medicine and novels. The proof is the country’s own history: there was no need to change language in order to change one’s life.
+
+One Japanese answered even sooner. Young Baba Tatsui, who was studying in London, published a grammar of Japanese in English in 1873 to show that the language had order and resources. And he pointed to the same danger: English would separate rich from poor.
+# sob
+Mori let the idea drop. He went home, helped to found a debating society and, as minister, built the country’s school system. In 1889 a young nationalist stabbed him. His reputation for scorning tradition weighed against him.
+
+He was right to see that English would open doors, and that difficult writing cost children dearly. He was wrong to think that a language could be born poor and stay poor.
+
+The victory of Japanese cast a shadow. The same schools that united the country punished children in Okinawa for speaking their own language and left Ainu on the edge of silence. Whitney’s argument, that a people is educated in its own language, held for them too. It took more than a century for anyone to remember it.
+# err
+**That Japan almost became an English-speaking country.** It was the idea of one young diplomat. No government adopted it.
+
+**That Mori was killed over English.** His murderer accused him of disrespect at a shrine. The old reputation merely helped.
+== es
+titulo: Mori contra Whitney: ¿debía Japón hablar inglés?
+pergunta: ¿Puede un país cambiar de lengua?
+seo: ¿Casi adoptó Japón el inglés? Mori y Whitney
+desc: En 1872, el diplomático Mori Arinori preguntó si Japón debía cambiar el japonés por el inglés. El lingüista William Whitney respondió que no. Mira por qué.
+area: Japón
+a: Mori Arinori (1847 a 1889), diplomático japonés, después ministro de Educación
+fa: Para entrar en el mundo moderno, Japón necesita una lengua del mundo, y la nuestra no alcanza.
+b: William Dwight Whitney (1827 a 1894), lingüista estadounidense, profesor en Yale
+fb: Enseñen inglés, sí, pero un pueblo solo se educa en la lengua en la que vive.
+lugar: Washington y Tokio
+anos: 1872 a 1889
+dec: La historia de Japón: en pocas décadas el japonés ganó palabras, una escritura más sencilla y escuelas para todos
+tl: 1871: Mori llega a Washington, a los 24 años
+tl: 1872: el 21 de mayo escribe a Whitney; la respuesta llega el 29 de junio
+tl: 1873: las cartas aparecen en el libro “Education in Japan”
+tl: 1873: Baba Tatsui publica en inglés una gramática del japonés
+tl: 1885: Mori llega a ministro de Educación
+tl: 1889: Mori es asesinado por un nacionalista
+# cena
+Washington, mayo de 1872. Un joven de 24 años, con traje occidental, se sienta a escribir en inglés la carta más atrevida de su vida. Mori Arinori es el primer representante diplomático de Japón en Estados Unidos. Nació samurái. Su país abrió los puertos hace menos de veinte años y tiene prisa.
+
+La carta va dirigida al mayor lingüista estadounidense, William Dwight Whitney. Mori pregunta: ¿y si Japón adoptara el inglés?
+
+No el inglés tal como es, lleno de trampas. Un inglés ordenado, en el que el pasado de “think” fuera “thinked” y se escribiera como se habla. Si se va a cambiar un país entero, piensa Mori, ¿por qué no arreglar la lengua por el camino?
+# a
+Mori no odiaba Japón. Temía que se lo tragaran. Le parecía que el japonés hablado era pobre para la ciencia y el comercio, y que la escritura, con miles de caracteres chinos, era un muro delante de los niños. Libros, tratados y máquinas llegaban en inglés. Un pueblo comerciante, decía, necesita la lengua del comercio. Hoy algunos estudiosos recuerdan que criticaba sobre todo la mezcla con el chino escrito, y que quizá no quería acabar con el habla del pueblo.
+# b
+Whitney estudiaba el sánscrito y la vida de las lenguas. Respondió con respeto y con firmeza. Aprobó que se enseñara inglés en Japón. Rechazó el inglés remendado: nadie en el mundo lo hablaría, y los japoneses aprenderían una lengua sin vecinos. Y puso el dedo en el punto principal. Una lengua extranjera pide años de escuela que solo algunos tienen. El resultado sería una pequeña clase culta y una multitud dejada atrás. Mejor enriquecer el japonés y escribirlo de modo sencillo.
+# dec
+Japón hizo, en el fondo, lo que Whitney sugería, sin necesitarlo. Los traductores crearon miles de palabras para las cosas nuevas: sociedad, ciencia, filosofía, teléfono. La escritura se simplificó poco a poco. Los escritores acercaron el papel al habla. A comienzos del siglo XX, casi todos los niños iban a la escuela, y aprendían en japonés.
+
+Fue esa lengua, que Mori había juzgado incapaz, la que sirvió para hacer ingeniería, medicina y novelas. La prueba es la propia historia del país: no hacía falta cambiar de lengua para cambiar de vida.
+
+Un japonés respondió aún antes. El joven Baba Tatsui, que estudiaba en Londres, publicó en 1873 una gramática del japonés, en inglés, para mostrar que la lengua tenía orden y recursos. Y señaló el mismo peligro: el inglés separaría a ricos y pobres.
+# sob
+Mori dejó la idea de lado. Volvió a Japón, ayudó a fundar una sociedad de debates y, como ministro, montó el sistema escolar del país. En 1889, un joven nacionalista lo apuñaló. Pesó su fama de despreciar las tradiciones.
+
+Tenía razón al ver que el inglés abriría puertas y que la escritura difícil costaba cara a los niños. Se equivocó al pensar que una lengua pudiera nacer pobre y quedarse pobre.
+
+La victoria del japonés tuvo una sombra. La misma escuela que unió al país castigó a niños de Okinawa por hablar su lengua y dejó el ainu al borde del silencio. El argumento de Whitney, que un pueblo se educa en su lengua, valía también para ellos. Tardaron más de un siglo en recordarlo.
+# err
+**Que Japón casi fue un país de lengua inglesa.** Fue la idea de un diplomático joven. Ningún gobierno la adoptó.
+
+**Que a Mori lo mataron por el inglés.** El asesino lo acusaba de una falta de respeto en un santuario. La vieja fama solo ayudó.
+== fr
+titulo: Mori contre Whitney : le Japon devait-il parler anglais ?
+pergunta: Un pays peut-il changer de langue ?
+seo: Le Japon a-t-il failli adopter l’anglais ? Mori
+desc: En 1872, le diplomate Mori Arinori demande si le Japon doit troquer le japonais contre l’anglais. Le linguiste William Whitney répond non. Voici pourquoi.
+area: Japon
+a: Mori Arinori (1847 à 1889), diplomate japonais, plus tard ministre de l’Éducation
+fa: Pour entrer dans le monde moderne, il faut au Japon une langue mondiale, et la nôtre n’y suffit pas.
+b: William Dwight Whitney (1827 à 1894), linguiste américain, professeur à Yale
+fb: Enseignez l’anglais, oui, mais un peuple ne s’instruit que dans la langue où il vit.
+lugar: Washington et Tokyo
+anos: 1872 à 1889
+dec: L’histoire du Japon : en quelques décennies, le japonais gagna des mots, une écriture plus simple et des écoles pour tous
+tl: 1871 : Mori arrive à Washington, à 24 ans
+tl: 1872 : le 21 mai, il écrit à Whitney ; la réponse est datée du 29 juin
+tl: 1873 : les lettres paraissent dans le livre « Education in Japan »
+tl: 1873 : Baba Tatsui publie en anglais une grammaire du japonais
+tl: 1885 : Mori devient ministre de l’Éducation
+tl: 1889 : Mori est tué par un nationaliste
+# cena
+Washington, mai 1872. Un homme de 24 ans, en costume occidental, s’assoit pour écrire en anglais la lettre la plus hardie de sa vie. Mori Arinori est le premier représentant diplomatique du Japon aux États-Unis. Il est né samouraï. Son pays a ouvert ses ports il y a moins de vingt ans, et il est pressé.
+
+La lettre s’adresse au plus grand linguiste américain, William Dwight Whitney. Mori demande : et si le Japon adoptait l’anglais ?
+
+Pas l’anglais tel qu’il est, plein de pièges. Un anglais rangé, où le passé de « think » serait « thinked » et où l’on écrirait comme on parle. Quitte à changer tout un pays, se dit Mori, pourquoi ne pas réparer la langue en chemin ?
+# a
+Mori ne détestait pas le Japon. Il craignait de le voir avalé. Il trouvait le japonais parlé trop pauvre pour la science et le commerce, et l’écriture, avec ses milliers de caractères chinois, dressée comme un mur devant les enfants. Livres, traités et machines arrivaient en anglais. Un peuple de commerçants, disait-il, a besoin de la langue du commerce. Des chercheurs rappellent aujourd’hui qu’il critiquait surtout le mélange avec le chinois écrit, et qu’il ne voulait peut-être pas supprimer le parler du peuple.
+# b
+Whitney étudiait le sanskrit et la vie des langues. Il répondit avec respect et fermeté. Il approuva l’enseignement de l’anglais au Japon. Il refusa l’anglais rafistolé : personne d’autre au monde ne le parlerait, et les Japonais apprendraient une langue sans voisins. Puis il mit le doigt sur l’essentiel. Une langue étrangère demande des années d’école que seuls certains ont. On aurait une petite classe instruite et une multitude laissée en arrière. Mieux valait enrichir le japonais et l’écrire simplement.
+# dec
+Le Japon fit au fond ce que Whitney suggérait, sans avoir besoin de lui. Les traducteurs créèrent des milliers de mots pour les choses nouvelles : société, science, philosophie, téléphone. L’écriture fut peu à peu simplifiée. Les écrivains rapprochèrent la page de la parole. Au début du XXe siècle, presque tous les enfants allaient à l’école, et apprenaient en japonais.
+
+C’est cette langue, que Mori avait jugée incapable, qui servit à l’ingénierie, à la médecine et aux romans. La preuve est l’histoire même du pays : il n’était pas nécessaire de changer de langue pour changer de vie.
+
+Un Japonais répondit plus tôt encore. Le jeune Baba Tatsui, étudiant à Londres, publia en 1873 une grammaire du japonais, en anglais, pour montrer que la langue avait de l’ordre et des ressources. Et il signala le même danger : l’anglais séparerait les riches des pauvres.
+# sob
+Mori laissa tomber l’idée. Rentré au Japon, il aida à fonder une société de débats et, devenu ministre, bâtit le système scolaire du pays. En 1889, un jeune nationaliste le poignarda. Sa réputation de mépriser les traditions pesa.
+
+Il avait raison de voir que l’anglais ouvrirait des portes, et que l’écriture difficile coûtait cher aux enfants. Il eut tort de croire qu’une langue pouvait naître pauvre et le rester.
+
+La victoire du japonais eut son ombre. La même école qui unit le pays punit des enfants d’Okinawa parce qu’ils parlaient leur langue et laissa l’aïnou au bord du silence. L’argument de Whitney, qu’un peuple s’instruit dans sa langue, valait aussi pour eux. Il fallut plus d’un siècle pour s’en souvenir.
+# err
+**Que le Japon a failli devenir anglophone.** Ce fut l’idée d’un jeune diplomate. Aucun gouvernement ne l’adopta.
+
+**Que Mori fut tué à cause de l’anglais.** L’assassin l’accusait d’un manque de respect dans un sanctuaire. La vieille réputation n’a fait qu’aider.

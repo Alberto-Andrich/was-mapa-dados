@@ -1,0 +1,194 @@
+fim: valores
+class: conserva|e3|eu
+img: Charles Lever.jpg | William G. Jackman, publicado em 1858 | Domínio público pela idade | 954 x 1523 | d
+uso: lado A: Charles Lever, em gravura publicada em 1858 | side A: Charles Lever, in an engraving published in 1858 | lado A: Charles Lever, en un grabado publicado en 1858 | côté A : Charles Lever, gravure publiée en 1858
+img: Portrait of Thomas Cook (4674343).jpg | autor desconhecido, National Library of Wales | Domínio público pela idade | 1067 x 1566 | d
+uso: lado B: Thomas Cook, em retrato da Biblioteca Nacional do País de Gales | side B: Thomas Cook, in a portrait from the National Library of Wales | lado B: Thomas Cook, en un retrato de la Biblioteca Nacional de Gales | côté B : Thomas Cook, portrait de la Bibliothèque nationale du pays de Galles
+img: Cook's Nile and Palestine Tours poster - circa 1902.jpg | anônimo, cerca de 1902 | Domínio público pela idade | 1000 x 1608 | d
+uso: corpo: cartaz das viagens de Cook ao Nilo e à Palestina | body: poster for Cook’s tours to the Nile and Palestine | cuerpo: cartel de los viajes de Cook al Nilo y Palestina | corps : affiche des voyages Cook au Nil et en Palestine
+src: https://www.justraveling.com/explorers-voyagers/thomas-cook-impolite-visiting/ | O artigo de Lever em 1865 e a resposta de Cook | Lever’s 1865 article and Cook’s reply | El artículo de Lever de 1865 y la respuesta de Cook | L’article de Lever en 1865 et la réponse de Cook | Justraveling
+src: https://www.australianculture.org/literary-notes-charles-lever-1935/ | A história dos "condenados" e a queixa ao governo | The “convicts” story and the complaint to the government | La historia de los “convictos” y la queja al gobierno | L’histoire des « bagnards » et la plainte au gouvernement | The Australasian, 1935
+src: https://tourismshorizon938.substack.com/p/tourists-how-the-british-went-abroad | Lever, Cook e os "antituristas", num livro de 2022 | Lever, Cook and the “anti-tourists”, from a 2022 book | Lever, Cook y los “antituristas”, en un libro de 2022 | Lever, Cook et les « anti-touristes », d’après un livre de 2022 | Tourism's Horizon, sobre Lucy Lethbridge
+src: https://famoushotels.org/news/travel-history-thomas-cook | O protesto contra turistas comuns | The protest against ordinary tourists | La protesta contra los turistas corrientes | La protestation contre les touristes ordinaires | Famous Hotels
+src: https://link.springer.com/10.1057/9781137338082_2 | Cook, as excursões e a educação dos trabalhadores | Cook, excursions and the education of working people | Cook, las excursiones y la educación de los trabajadores | Cook, les excursions et l’instruction des ouvriers | Michele Strong, Palgrave
+go: /destinations/machu-picchu | Um lugar que hoje limita quem entra: [Machu Picchu]. | A place that now limits how many come in: [Machu Picchu]. | Un lugar que hoy limita quién entra: [Machu Picchu]. | Un lieu qui limite aujourd’hui les entrées : [Machu Picchu].
+go: /duel-of-ideas/muir-pinchot-hetch-hetchy | Outra briga sobre como usar o que é bonito: [Muir e Pinchot]. | Another quarrel over how to use what is beautiful: [Muir and Pinchot]. | Otra disputa sobre cómo usar lo que es bello: [Muir y Pinchot]. | Une autre querelle sur l’usage de ce qui est beau : [Muir et Pinchot].
+mapv: 5,48,1.1 | Da Inglaterra das excursões à Itália de Lever. | From the England of the excursions to Lever’s Italy. | De la Inglaterra de las excursiones a la Italia de Lever. | De l’Angleterre des excursions à l’Italie de Lever.
+map: 52.6369,-1.1398,cid | Leicester, Inglaterra | Leicester, England | Leicester, Inglaterra | Leicester, Angleterre | 1841 | 1841 | 1841 | 1841 | Cook leva cerca de 500 pessoas de trem a um encontro contra a bebida. É a sua primeira excursão. | Cook takes some 500 people by train to a temperance meeting. It is his first excursion. | Cook lleva a unas 500 personas en tren a un encuentro contra la bebida. Es su primera excursión. | Cook emmène environ 500 personnes en train à une réunion contre l’alcool. C’est sa première excursion.
+map: 44.1025,9.8241,cid | La Spezia, Itália | La Spezia, Italy | La Spezia, Italia | La Spezia, Italie | 1865 | 1865 | 1865 | 1865 | Lever, vice-cônsul britânico, vê chegarem os turistas de Cook e pega a pena. | Lever, the British vice-consul, sees Cook’s tourists arrive and reaches for his pen. | Lever, vicecónsul británico, ve llegar a los turistas de Cook y toma la pluma. | Lever, vice-consul britannique, voit arriver les touristes de Cook et prend la plume.
+== pt
+titulo: Lever x Cook: viajar é para todo mundo?
+pergunta: O turismo de massa estraga os lugares?
+seo: Turismo para todos? Charles Lever x Thomas Cook
+desc: Em 1865, o romancista Charles Lever disse que os turistas de Thomas Cook estragavam a Itália. Cook respondeu que a beleza é de todos. A briga é atual.
+area: Itália
+a: Charles Lever (1806 a 1872), romancista irlandês e vice-cônsul britânico em La Spezia
+fa: Levar multidões de uma vez destrói o que elas foram ver e irrita quem mora ali.
+b: Thomas Cook (1808 a 1892), marceneiro, pregador e criador de excursões inglês
+fb: As montanhas e as obras de arte não pertencem aos ricos, e quem trabalha também aprende viajando.
+lugar: La Spezia e Leicester
+anos: 1841 a 1872
+dec: Nenhuma medida resolve: o mundo escolheu Cook, e hoje muitos lugares fazem a pergunta de Lever
+tl: 1841: Cook organiza a primeira excursão de trem
+tl: 1855: ele leva grupos ao continente pela primeira vez
+tl: 1864: começam as viagens de Cook à Itália
+tl: 1865: Lever ataca os excursionistas na Blackwood's Magazine; Cook responde
+tl: 1872: Cook parte com um grupo para dar a volta ao mundo
+# cena
+Itália, 1865. Um trem para, e desce um grupo de ingleses. São uns quarenta, e o guia dá voltas em torno deles, para ninguém se perder. Têm o mesmo bilhete e a mesma pressa. A cena é como Lever a contou, e ele gostava de exagerar.
+
+Da mesa de um café, outro inglês, ou melhor, um irlandês, observa com horror. Charles Lever é romancista de sucesso e vice-cônsul. Gosta da Itália porque nela quase não se ouve inglês. Agora ouve por todo lado.
+
+Ele inventa uma vingança. Conta aos amigos italianos, muito sério, que aquelas pessoas são condenados. A Austrália não os quis mais, e o governo combinou com um tal Cook despejar alguns em cada cidade. Os amigos acreditam.
+# a
+Lever escreveu sob o nome de Cornelius O'Dowd, com muita graça e muito veneno. Dizia que os excursionistas eram ignorantes, barulhentos e insolentes, e que os italianos julgariam por eles toda a Grã-Bretanha. Boa parte disso era puro esnobismo: ele não suportava gente simples no seu café. Mas havia uma observação certa no meio da zombaria. Quarenta pessoas juntas não veem o mesmo que duas, e um lugar que vive de recebê-las muda.
+# b
+Cook tinha sido aprendiz de marceneiro e pregador batista. Começou levando operários a um encontro contra o álcool, porque achava que passeio era melhor que taberna. Negociava desconto com as estradas de ferro, criou vales de hotel e pôs no caminho gente que nunca tinha saído do condado, muitas mulheres entre elas. Respondeu no seu jornal, The Excursionist: com que direito Lever supunha que essas pessoas não sabiam apreciar a natureza e a arte? Não via pecado em mostrar maravilhas a todos.
+# dec
+Cook pediu ao governo britânico que castigasse o vice-cônsul. Não conseguiu nada. Ganhou de outro jeito: as viagens venderam mais do que nunca. Em 1872, ele mesmo guiou um pequeno grupo ao redor do mundo, em mais de duzentos dias.
+
+A história deu a vitória prática a Cook. No século 20, vieram as férias pagas, o avião e a ideia de que viajar é quase um direito. Antes da pandemia, em 2019, o mundo contou cerca de 1,5 bilhão de viagens internacionais por ano.
+
+Aí Lever voltou pela porta dos fundos. Veneza cobra entrada em certos dias. Machu Picchu vende hora marcada. Em Barcelona, moradores protestam porque não conseguem pagar aluguel. A queixa deles não é contra gente pobre viajando. É contra gente demais ao mesmo tempo, e contra quem fica com o dinheiro.
+# sob
+Separadas do desprezo, as duas ideias cabem juntas. Cook tinha razão em quem pode viajar. Lever tinha um pedaço de razão em quantos, quando e como.
+
+O que nenhum dos dois fez foi perguntar aos italianos. Lever falava em nome deles e lhes contava mentiras. Cook tratava com hotéis e trens. A opinião de quem mora no lugar é a parte nova da conversa, e a mais importante.
+
+Falta também alguém que os dois não podiam prever. Uma viagem de avião pesa no clima, e quem mais sofre com isso raramente viajou. A pergunta de hoje é mais dura que a de 1865: como repartir uma coisa boa que, usada por todos do mesmo jeito, se gasta?
+# err
+**Que Cook só levava operários.** As primeiras excursões, sim. Para a Itália e o Egito iam sobretudo professores, comerciantes, religiosos e muitas mulheres da classe média.
+
+**Que o turista é sempre o outro.** Lever também era um estrangeiro que foi morar num lugar bonito. Quase todo viajante é turista de alguém.
+== en
+titulo: Lever vs. Cook: is travel for everyone?
+pergunta: Does mass tourism ruin places?
+seo: Travel for everyone? Charles Lever vs. Thomas Cook
+desc: In 1865 novelist Charles Lever said Thomas Cook’s tourists were ruining Italy. Cook replied that beauty belongs to all. The quarrel could be from today.
+area: Italy
+a: Charles Lever (1806 to 1872), Irish novelist and British vice-consul in La Spezia
+fa: Bringing crowds all at once destroys what they came to see and annoys the people who live there.
+b: Thomas Cook (1808 to 1892), English cabinet-maker, preacher and organiser of excursions
+fb: Mountains and works of art do not belong to the rich, and working people learn by travelling too.
+lugar: La Spezia and Leicester
+anos: 1841 to 1872
+dec: No measurement can settle it: the world chose Cook, and today many places are asking Lever’s question
+tl: 1841: Cook organises his first railway excursion
+tl: 1855: he takes groups to the Continent for the first time
+tl: 1864: Cook’s tours to Italy begin
+tl: 1865: Lever attacks the excursionists in Blackwood’s Magazine; Cook replies
+tl: 1872: Cook sets off with a group to go round the world
+# cena
+Italy, 1865. A train stops, and a party of English people gets out. There are about forty, and the guide circles round them so that nobody gets lost. They hold the same ticket and share the same hurry. The scene is as Lever told it, and he liked to exaggerate.
+
+From a café table another Englishman, or rather an Irishman, looks on in horror. Charles Lever is a successful novelist and a vice-consul. He likes Italy because one hardly ever hears English there. Now he hears it on every side.
+
+He invents a revenge. With a straight face he tells his Italian friends that these people are convicts. Australia would take no more, and the government has arranged with a certain Cook to drop a few in every city. The friends believe him.
+# a
+Lever wrote under the name of Cornelius O’Dowd, with much wit and much venom. He said the excursionists were ignorant, noisy and insolent, and that Italians would judge all Britain by them. A good part of this was plain snobbery: he could not bear humble people in his café. But there was one sound observation in the middle of the mockery. Forty people together do not see what two people see, and a place that lives by receiving them changes.
+# b
+Cook had been a cabinet-maker’s apprentice and a Baptist preacher. He began by taking workers to a temperance meeting, because he thought an outing was better than a tavern. He bargained with the railways, invented hotel coupons and set on the road people who had never left their county, many women among them. He answered in his own paper, The Excursionist: by what right did Lever assume that such people could not appreciate the beauties of the natural world and of art? He saw no sin in showing wonders to all.
+# dec
+Cook asked the British government to punish the vice-consul. He got nowhere. He won in another way: the tours sold better than ever. In 1872 he himself led a small party round the world, in more than two hundred days.
+
+History handed Cook the practical victory. The 20th century brought paid holidays, aeroplanes and the idea that travel is almost a right. Before the pandemic, in 2019, the world counted about 1.5 billion international trips a year.
+
+Then Lever came back in by the rear door. Venice charges for entry on certain days. Machu Picchu sells timed tickets. In Barcelona residents protest because they cannot afford the rent. Their complaint is not about poor people travelling. It is about too many people at once, and about who keeps the money.
+# sob
+Once the contempt is taken away, the two ideas fit together. Cook was right about who may travel. Lever was partly right about how many, when and in what way.
+
+What neither of them did was to ask the Italians. Lever spoke in their name and told them lies. Cook dealt with hotels and trains. The opinion of those who live in the place is the new part of the conversation, and the most important.
+
+There is also someone neither could foresee. A flight weighs on the climate, and those who suffer most from that have seldom travelled. Today’s question is harder than that of 1865: how do you share a good thing which, used by everyone in the same way, wears out?
+# err
+**That Cook carried only workers.** On the first excursions, yes. Those who went to Italy and Egypt were mainly teachers, shopkeepers, clergy and many middle-class women.
+
+**That the tourist is always someone else.** Lever too was a foreigner who had gone to live in a beautiful place. Nearly every traveller is somebody’s tourist.
+== es
+titulo: Lever contra Cook: ¿viajar es para todos?
+pergunta: ¿El turismo de masas estropea los lugares?
+seo: ¿Turismo para todos? Charles Lever y Thomas Cook
+desc: En 1865, el novelista Charles Lever dijo que los turistas de Thomas Cook estropeaban Italia. Cook respondió que la belleza es de todos. La pelea es actual.
+area: Italia
+a: Charles Lever (1806 a 1872), novelista irlandés y vicecónsul británico en La Spezia
+fa: Llevar multitudes de golpe destruye lo que fueron a ver e irrita a quienes viven allí.
+b: Thomas Cook (1808 a 1892), ebanista, predicador y organizador de excursiones inglés
+fb: Las montañas y las obras de arte no son de los ricos, y quien trabaja también aprende viajando.
+lugar: La Spezia y Leicester
+anos: 1841 a 1872
+dec: Ninguna medida lo resuelve: el mundo eligió a Cook, y hoy muchos lugares hacen la pregunta de Lever
+tl: 1841: Cook organiza la primera excursión en tren
+tl: 1855: lleva grupos al continente por primera vez
+tl: 1864: empiezan los viajes de Cook a Italia
+tl: 1865: Lever ataca a los excursionistas en la Blackwood’s Magazine; Cook responde
+tl: 1872: Cook parte con un grupo para dar la vuelta al mundo
+# cena
+Italia, 1865. Un tren se detiene y baja un grupo de ingleses. Son unos cuarenta, y el guía da vueltas a su alrededor para que nadie se pierda. Llevan el mismo billete y la misma prisa. La escena es como la contó Lever, que era dado a exagerar.
+
+Desde la mesa de un café, otro inglés, o mejor dicho, un irlandés, mira con horror. Charles Lever es novelista de éxito y vicecónsul. Le gusta Italia porque allí casi no se oye inglés. Ahora lo oye por todas partes.
+
+Inventa una venganza. Cuenta muy serio a sus amigos italianos que aquella gente son convictos. Australia ya no los quería, y el gobierno acordó con un tal Cook dejar unos cuantos en cada ciudad. Los amigos le creen.
+# a
+Lever escribía con el nombre de Cornelius O’Dowd, con mucha gracia y mucho veneno. Decía que los excursionistas eran ignorantes, ruidosos e insolentes, y que los italianos juzgarían por ellos a toda Gran Bretaña. Buena parte era puro esnobismo: no soportaba a la gente sencilla en su café. Pero había una observación acertada en medio de la burla. Cuarenta personas juntas no ven lo mismo que dos, y un lugar que vive de recibirlas cambia.
+# b
+Cook había sido aprendiz de ebanista y predicador bautista. Empezó llevando obreros a un encuentro contra el alcohol, porque pensaba que un paseo era mejor que la taberna. Negociaba descuentos con los ferrocarriles, creó vales de hotel y puso en camino a gente que nunca había salido de su condado, muchas mujeres entre ella. Respondió en su periódico, The Excursionist: ¿con qué derecho suponía Lever que esas personas no sabían apreciar la naturaleza y el arte? No veía pecado en mostrar maravillas a todos.
+# dec
+Cook pidió al gobierno británico que castigara al vicecónsul. No consiguió nada. Ganó de otra manera: los viajes se vendieron más que nunca. En 1872, él mismo guió a un pequeño grupo alrededor del mundo, en más de doscientos días.
+
+La historia dio la victoria práctica a Cook. En el siglo XX llegaron las vacaciones pagadas, el avión y la idea de que viajar es casi un derecho. Antes de la pandemia, en 2019, el mundo contó unos 1.500 millones de viajes internacionales al año.
+
+Entonces Lever volvió por la puerta de atrás. Venecia cobra entrada ciertos días. Machu Picchu vende hora fija. En Barcelona, los vecinos protestan porque no pueden pagar el alquiler. Su queja no es contra los pobres que viajan. Es contra demasiada gente a la vez, y contra quien se queda con el dinero.
+# sob
+Separadas del desprecio, las dos ideas caben juntas. Cook tenía razón en quién puede viajar. Lever tenía parte de razón en cuántos, cuándo y cómo.
+
+Lo que ninguno hizo fue preguntar a los italianos. Lever hablaba en su nombre y les contaba mentiras. Cook trataba con hoteles y trenes. La opinión de quien vive en el lugar es la parte nueva de la conversación, y la más importante.
+
+Falta también alguien que ninguno podía prever. Un viaje en avión pesa en el clima, y quien más lo sufre rara vez ha viajado. La pregunta de hoy es más dura que la de 1865: ¿cómo repartir una cosa buena que, usada por todos de la misma manera, se gasta?
+# err
+**Que Cook solo llevaba obreros.** En las primeras excursiones, sí. A Italia y a Egipto iban sobre todo maestros, comerciantes, religiosos y muchas mujeres de clase media.
+
+**Que el turista es siempre el otro.** Lever también era un extranjero que se fue a vivir a un lugar bonito. Casi todo viajero es el turista de alguien.
+== fr
+titulo: Lever contre Cook : le voyage est-il pour tout le monde ?
+pergunta: Le tourisme de masse abîme-t-il les lieux ?
+seo: Le voyage pour tous ? Charles Lever, Thomas Cook
+desc: En 1865, le romancier Charles Lever accuse les touristes de Thomas Cook de gâcher l’Italie. Cook répond que la beauté est à tous. Une querelle actuelle.
+area: Italie
+a: Charles Lever (1806 à 1872), romancier irlandais et vice-consul britannique à La Spezia
+fa: Amener des foules d’un coup détruit ce qu’elles viennent voir et irrite ceux qui vivent là.
+b: Thomas Cook (1808 à 1892), ébéniste, prédicateur et organisateur d’excursions anglais
+fb: Les montagnes et les œuvres d’art n’appartiennent pas aux riches, et ceux qui travaillent s’instruisent aussi en voyageant.
+lugar: La Spezia et Leicester
+anos: 1841 à 1872
+dec: Aucune mesure ne tranche : le monde a choisi Cook, et bien des lieux posent aujourd’hui la question de Lever
+tl: 1841 : Cook organise sa première excursion en train
+tl: 1855 : il conduit pour la première fois des groupes sur le continent
+tl: 1864 : début des voyages de Cook en Italie
+tl: 1865 : Lever attaque les excursionnistes dans le Blackwood’s Magazine ; Cook répond
+tl: 1872 : Cook part avec un groupe faire le tour du monde
+# cena
+Italie, 1865. Un train s’arrête, un groupe d’Anglais descend. Ils sont une quarantaine, et le guide tourne autour d’eux pour que personne ne se perde. Ils ont le même billet et la même hâte. La scène est telle que Lever l’a racontée, et il aimait exagérer.
+
+À la table d’un café, un autre Anglais, ou plutôt un Irlandais, regarde avec horreur. Charles Lever est un romancier à succès et un vice-consul. Il aime l’Italie parce qu’on n’y entend presque pas l’anglais. Maintenant, il l’entend partout.
+
+Il invente une vengeance. Très sérieux, il raconte à ses amis italiens que ces gens sont des bagnards. L’Australie n’en voulait plus, et le gouvernement s’est entendu avec un certain Cook pour en déposer quelques-uns dans chaque ville. Les amis le croient.
+# a
+Lever écrivait sous le nom de Cornelius O’Dowd, avec beaucoup d’esprit et beaucoup de venin. Les excursionnistes, disait-il, étaient ignorants, bruyants, insolents, et les Italiens jugeraient d’après eux toute la Grande-Bretagne. C’était pour une bonne part du pur snobisme : il ne supportait pas les gens simples dans son café. Mais il y avait une remarque juste au milieu de la moquerie. Quarante personnes ensemble ne voient pas ce que voient deux personnes, et un lieu qui vit de les recevoir change.
+# b
+Cook avait été apprenti ébéniste et prédicateur baptiste. Il commença par emmener des ouvriers à une réunion contre l’alcool, car une sortie valait mieux que la taverne. Il négociait avec les chemins de fer, créa des bons d’hôtel et mit en route des gens qui n’avaient jamais quitté leur comté, dont beaucoup de femmes. Il répondit dans son journal, The Excursionist : de quel droit Lever supposait-il que ces gens ne savaient pas apprécier la nature et l’art ? Il ne voyait pas de péché à montrer des merveilles à tous.
+# dec
+Cook demanda au gouvernement britannique de punir le vice-consul. Il n’obtint rien. Il gagna autrement : les voyages se vendirent mieux que jamais. En 1872, il conduisit lui-même un petit groupe autour du monde, en plus de deux cents jours.
+
+L’histoire a donné à Cook la victoire pratique. Le XXe siècle apporta les congés payés, l’avion et l’idée que voyager est presque un droit. Avant la pandémie, en 2019, on comptait environ 1,5 milliard de voyages internationaux par an.
+
+Alors Lever est revenu par la porte de derrière. Venise fait payer l’entrée certains jours. Le Machu Picchu vend des billets à heure fixe. À Barcelone, des habitants protestent parce qu’ils ne peuvent plus payer leur loyer. Leur plainte ne vise pas les pauvres qui voyagent. Elle vise trop de monde à la fois, et ceux qui gardent l’argent.
+# sob
+Débarrassées du mépris, les deux idées tiennent ensemble. Cook avait raison sur qui peut voyager. Lever avait en partie raison sur combien, quand et comment.
+
+Ce qu’aucun des deux n’a fait, c’est demander aux Italiens. Lever parlait en leur nom et leur racontait des mensonges. Cook traitait avec les hôtels et les trains. L’avis de ceux qui habitent le lieu est la partie nouvelle de la conversation, et la plus importante.
+
+Il manque aussi quelqu’un que ni l’un ni l’autre ne pouvait prévoir. Un vol pèse sur le climat, et ceux qui en souffrent le plus ont rarement voyagé. La question d’aujourd’hui est plus dure que celle de 1865 : comment partager une bonne chose qui, utilisée par tous de la même façon, s’use ?
+# err
+**Que Cook n’emmenait que des ouvriers.** Pour les premières excursions, oui. En Italie et en Égypte allaient surtout des enseignants, des commerçants, des religieux et beaucoup de femmes de la classe moyenne.
+
+**Que le touriste, c’est toujours l’autre.** Lever aussi était un étranger parti vivre dans un bel endroit. Presque tout voyageur est le touriste de quelqu’un.

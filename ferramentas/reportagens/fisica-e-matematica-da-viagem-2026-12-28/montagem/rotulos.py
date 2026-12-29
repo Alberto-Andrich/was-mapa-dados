@@ -1,8 +1,8 @@
 """Rótulos, SEO, fotos, mapa e cartões da reportagem "Física e matemática da viagem" (28/12/2026). O texto está em ../TEXTO-*.md."""
 L=['pt','en','es','fr']
 SLUG='physics-and-mathematics-of-travel'
-DATA='2026-12-28'   # data de publicação: mudar no dia e rodar montar.py de novo
-DIA={'pt':'28 dez. 2026','en':'28 Dec 2026','es':'28 dic. 2026','fr':'28 déc. 2026'}
+DATA='2026-12-29'   # data de publicação: mudar no dia e rodar montar.py de novo
+DIA={'pt':'29 dez. 2026','en':'29 Dec 2026','es':'29 dic. 2026','fr':'29 déc. 2026'}
 SEO={'pt':('Física e matemática da viagem: medir o mundo e voltar | WAS','Eratóstenes, a longitude de Harrison, a vela contra o vento, a altura do Everest, a órbita e o GPS. Quem mediu, onde e como. Com mapa e infográficos.'),
  'en':('The physics and maths of travel: measuring the world | WAS','Eratosthenes, Harrison’s longitude, sailing upwind, the height of Everest, orbit and GPS. Who measured, where and how. With a map and infographics.'),
  'es':('Física y matemáticas del viaje: medir el mundo y volver | WAS','Eratóstenes, la longitud de Harrison, la vela contra el viento, la altura del Everest, la órbita y el GPS. Quién midió, dónde y cómo. Con mapa.'),

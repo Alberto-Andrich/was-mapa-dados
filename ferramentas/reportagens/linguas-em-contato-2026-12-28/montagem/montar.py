@@ -7,12 +7,12 @@ Já publicado? Não reescrever: mudar VER e rodar de novo."""
 import json,os,re,sys,urllib.parse
 from html import escape as E
 A=os.path.dirname(os.path.abspath(__file__)); F=os.path.dirname(A); R=os.path.abspath(F+'/../../..')
-sys.path[:0]=[A,R+'/ferramentas/fotos-leves']
-import info; from commons import chave; from rotulos import *
+sys.path[:0]=[A,R+'/ferramentas/fotos-leves',R+'/ferramentas/reportagens/regra-de-ouro']
+import info,ouro,ouro_dados; from commons import chave; from rotulos import *
 _ch=chave
 def chave(a): return {'Hessballon.jpg':'Hessballon-recorte-was'}.get(a) or _ch(a)  # recorte sem a borda branca
 from PIL import Image
-VER='1.0.0'; PASTA='v1/reportagens/linguas-em-contato'; ID='was-linguas-em-contato'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
+VER='1.1.0'; PASTA='v1/reportagens/linguas-em-contato'; ID='was-linguas-em-contato'; W='https://was-mapa-dados.albertoandrich.workers.dev/'; SITE='https://www.worldadventuresociety.org'
 N='\u00a0'; PRE={'pt':'','en':'/en','es':'/es','fr':'/fr'}; BCP={'pt':'pt-BR','en':'en-GB','es':'es','fr':'fr'}
 IDX={i['p'] for i in json.load(open(R+'/v1/busca/indice.json'))['itens']}
 FL=json.load(open(F+'/fontes.json')); FO={f['id']:(f['n'],f['u']) for f in FL}
@@ -47,7 +47,7 @@ def mapa(l):
     return f'<section class="wnel-mapa" id="mapa"><h2 class="wnel-h">{E(ROT[l]["mapa"])}</h2><figure class="ds-fig-map" data-mm="{E(json.dumps(cfg,ensure_ascii=False,separators=(",",":")))}"><figcaption>{E(ROT[l]["mapac"],quote=False)}</figcaption></figure></section>'
 def fr(h): return ''.join(x if x.startswith('<') else re.sub(r' (?=[:;?!»%])',N,re.sub('« ','«'+N,re.sub(r'(?<=\d) (?=\d{3}\b)','\u202f',x))) for x in re.split(r'(<script.*?</script>|<[^>]+>)',h,flags=re.S))
 def corpo(l):
-    Q=ROT[l]; s=open(f'{F}/TEXTO-{l.upper()}.md',encoding='utf8').read()
+    Q=ROT[l]; s=ouro.liga_texto(open(f'{F}/TEXTO-{l.upper()}.md',encoding='utf8').read(),l,ouro_dados,IDX)
     tit=re.search(r'^# (.+)$',s,re.M)[1]; cha=re.search(r'^@chapeu (.+)$',s,re.M)[1]; lin=re.search(r'^@linha (.+)$',s,re.M)[1]
     o=[]; nav=[]; bl=re.split(r'\n\n+',s.strip())[1:]; aberto=True; extra=['nao-sabemos','linha-do-tempo']
     o.append(f'<section id="inicio" class="wnel-s"><p class="wnel-k">{E(cha,quote=False)}</p><p class="wnel-lf">{inl(lin,l)}</p>'); mp=''
@@ -66,24 +66,25 @@ def corpo(l):
         elif b.startswith('[TEMPO]'): o.append('<ol class="wnel-lt">'+''.join('<li><b>{}</b><span>{}</span></li>'.format(*map(lambda z:inl(z,l),x.split(' | '))) for x in b.split('\n')[1:])+'</ol>')
         else: assert b[0]!='[' or re.match(r'\[[^\]]+\]\(',b),b[:50]; o.append(f'<p>{inl(b,l)}</p>')
     h=''.join(o)+'</section>'
-    nv=f'<nav class="wnel-nav" aria-label="{E(Q["nav"])}"><p>{E(Q["nav"])}</p><ol>'+''.join(f'<li><b>{n}</b><a href="#{i}">{E(t,quote=False)}</a></li>' for i,n,t in nav)+'</ol></nav>'
+    nv=f'<nav class="wnel-nav" aria-label="{E(Q["nav"])}"><p>{E(Q["nav"])}</p><ol>'+''.join(f'<li><b>{n}</b><a href="#{i}">{E(t,quote=False)}</a></li>' for i,n,t in nav)+ouro.item_nav(l)+'</ol></nav>'
     h=h.replace('@@NAV@@','</section>'+nv+mapa(l),1).replace('</section></section>','</section>',1)
+    h+=ouro.secao(l,ouro_dados,inl,PRE,IDX,PASTA,VER,'wnel')  # regra de ouro: pessoas e lugares
     h+=f'<section class="wnel-s" id="leia-tambem"><h2 class="wnel-h">{E(Q["leia"],quote=False)}</h2><div class="wnel-ca">'
     for u,im,pos,t in CARTOES:
         assert u in IDX,u
         with Image.open(R+'/'+im) as i: w,a=i.size
         h+=f'<a href="{PRE[l]}{u}"><img src="{W}{urllib.parse.quote(im)}" width="{w}" height="{a}" alt="" loading="lazy" decoding="async" style="object-position:{pos}"><span>{E(t[l],quote=False)}</span></a>'
-    caps=[(int(n) if n else 9,t) for i,n,t in nav if i!='linha-do-tempo']
+    caps=[(int(n) if n else 9,t) for i,n,t in nav if i!='linha-do-tempo']+[(10,ouro.ROT['h'][l]+' · '+ouro.ROT['l'][l])]
     x=''.join(f'<h4>{E(t,quote=False)}</h4><ul>'+''.join(f'<li>{ext(E(f["n"],quote=False),f["u"])}</li>' for f in FL if f['cap']==c)+'</ul>' for c,t in caps); assert x.count('<li>')==len(FL)
     h+=f'</div></section><section class="wnel-s" id="fontes"><h2 class="wnel-h">{Q["fontes"]}</h2><details class="wnel-fo"><summary>{Q["ver"].format(len(FL))}</summary>{x}</details><aside class="wnel-cx av"><p><strong>{E(Q["aviso"],quote=False)}</strong></p><p>{E(Q["achou"],quote=False)}</p></aside><p class="wnel-as">{Q["assina"].format(DIA[l])}</p></section>'
     c=FOTOS['capa']; cap=f'{W}v1/leves-h/{chave(c["arquivo"])}-1600.webp'
     h=f'<p class="wnel-cp">{E(Q["cap"]+c["leg"][l],quote=False)} <small>{ext(E(credito(c,l),quote=False),pagina(c))}</small></p>'+h
     if l=='fr': h=fr(h)
-    pd=re.split(r'(?=<section [^>]*class="wnel-(?:s|mapa)")',h); assert len(pd)==15,len(pd)
+    pd=re.split(r'(?=<section [^>]*class="wnel-(?:s|mapa)")',h); assert len(pd)==16,len(pd)
     h=pd[0]+''.join('<div>'+re.sub(r'(.*</section>)',r'\1</div>',x,count=1,flags=re.S) for x in pd[1:])
     h=re.sub(r'<a (?![^>]*class=)','<a class="wnel-a" ',h); url=f'{SITE}{PRE[l]}/world/{SLUG}'; org={'@type':'Organization','name':'World Adventure Society','url':SITE+'/'}
     ld={'@context':'https://schema.org','@graph':[{'@type':'Article','@id':url+'#article','headline':tit,'description':SEO[l][1],'image':[cap,W+f'{PASTA}/og-{VER}.jpg'],'datePublished':DATA,'dateModified':DATA,'inLanguage':BCP[l],'mainEntityOfPage':url,'isAccessibleForFree':True,'author':org,'publisher':{'@id':SITE+'/#organization','@type':'Organization','name':'World Adventure Society'},'articleSection':nav[0] and [t for _,_,t in nav],
-        'about':[{'@type':'Thing','name':n} for n in SOBRE],'citation':[f['u'] for f in FL]},
+        'about':[{'@type':'Thing','name':n} for n in SOBRE],'mentions':ouro.mencoes(l,ouro_dados,PRE,IDX,SITE),'citation':[f['u'] for f in FL]},
        {'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'World Adventure Society','item':SITE+PRE[l]+'/'},{'@type':'ListItem','position':2,'name':tit,'item':url}]}]}
     return tit,f'<article id="{ID}" class="wnel" lang="{BCP[l]}">{h}<script type="application/ld+json">{json.dumps(ld,ensure_ascii=False).replace("</","<"+chr(92)+"/")}</script></article>'
 def confere(l,h):
@@ -102,12 +103,12 @@ def confere(l,h):
     return e
 SOBRE=['Language contact','Pidgin','Creole language','Language revitalization','Interpreter']
 if __name__=='__main__':
-    P=F+'/publicar'; os.makedirs(P,exist_ok=True); tit={}
+    P=F+'/publicar'; os.makedirs(P,exist_ok=True); ouro.retratos(ouro_dados,P,VER); tit={}
     for l in L:
-        tit[l],h=corpo(l); er=confere(l,h); open(f'{P}/corpo-{VER}-{l}.html','w',encoding='utf8').write(h)
+        tit[l],h=corpo(l); er=confere(l,h)+ouro.confere(l,ouro_dados,h,IDX,'wnel'); open(f'{P}/corpo-{VER}-{l}.html','w',encoding='utf8').write(h)
         print(l,len(h.encode())//1024,'KB',h.count('<img'),'fotos','OK' if not er else er)
     c16=f"{W}v1/leves-h/{chave(FOTOS['capa']['arquivo'])}-1600.webp"; c8=c16.replace('-1600','-800')
-    open(f'{P}/linguas-em-contato-{VER}.css','w',encoding='utf8').write(open(A+'/base.css',encoding='utf8').read().replace('@@CAPA16',c16).replace('@@CAPA8',c8).replace('@@VER',VER))
+    open(f'{P}/linguas-em-contato-{VER}.css','w',encoding='utf8').write((open(A+'/base.css',encoding='utf8').read()+ouro.css('wnel')).replace('@@CAPA16',c16).replace('@@CAPA8',c8).replace('@@VER',VER))
     open(f'{P}/linguas-em-contato-{VER}.js','w',encoding='utf8').write(open(A+'/entra.js',encoding='utf8').read().replace('@@VER',VER))
     im=Image.open(f"{R}/v1/leves-h/{chave(FOTOS['capa']['arquivo'])}-1600.webp").convert('RGB'); w,a=im.size; al=round(w*630/1200); y=round((a-al)*.2); im.crop((0,y,w,y+al)).resize((1200,630),Image.LANCZOS).save(f'{P}/og-{VER}.jpg',quality=84,progressive=True)
     lin=['# Fotos da reportagem (28/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.','# Todas livres; a página de cada arquivo foi lida em 28/12/2026. Só os nomes, para a fila: montagem/lista-leves.txt','']

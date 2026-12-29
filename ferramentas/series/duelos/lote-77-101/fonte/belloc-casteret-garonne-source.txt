@@ -1,0 +1,200 @@
+fim: prova
+class: terra altos|e4|eu
+img: Benasque - Forau de Aigualluts 01.jpg | autor na página do Commons | licença a conferir | 3190 x 4248 | n
+uso: abertura: o Forau de Aigualluts, ou Trou du Toro, onde a água desaparece | opening: the Forau de Aigualluts, or Trou du Toro, where the water disappears | apertura: el Forau de Aigualluts, o Trou du Toro, donde el agua desaparece | ouverture : le Forau de Aigualluts, ou Trou du Toro, où l’eau disparaît
+img: Uelhs deth Joèu.JPG | autor na página do Commons, 2011 | licença a conferir | 3648 x 2736 | n
+uso: corpo: os Uelhs deth Joèu, no vale de Aran, onde a água volta a sair | body: the Uelhs deth Joèu in the Val d’Aran, where the water comes out again | cuerpo: los Uelhs deth Joèu, en el valle de Arán, donde el agua vuelve a salir | corps : les Uelhs deth Joèu, au val d’Aran, où l’eau ressort
+falta: Há fotos de Casteret no Commons, mas não achei Belloc. Sem retratos dos dois lados.
+src: https://www.letribunaldunet.fr/insolite/source-garonne-1931-casteret-trou-du-toro-fluoresceine.html | A história da experiência, com Belloc e a família Casteret | The story of the experiment, with Belloc and the Casteret family | La historia del experimento, con Belloc y la familia Casteret | L’histoire de l’expérience, avec Belloc et la famille Casteret | Le Tribunal du Net
+src: https://books.openedition.org/pumi/41621?lang=fr | O estudo acadêmico da controvérsia | The academic study of the controversy | El estudio académico de la controversia | L’étude universitaire de la controverse | Presses universitaires du Midi
+src: https://revistes.iec.cat/index.php/ciencia/article/view/96710/95692 | Os resultados discutidos na Catalunha, nos anos 1930 | The results discussed in Catalonia in the 1930s | Los resultados discutidos en Cataluña en los años treinta | Les résultats discutés en Catalogne dans les années 1930 | Revista Ciència, IEC
+src: https://dspace.ut.ee/bitstreams/ae439371-ea09-474b-bc00-a4f980b9063e/download | As horas e a quantidade de corante, numa revista estoniana da época | The hours and the amount of dye, in an Estonian journal of the time | Las horas y la cantidad de colorante, en una revista estonia de la época | Les heures et la quantité de colorant, dans une revue estonienne de l’époque | Universidade de Tartu
+go: /explorers/norbert-casteret | A vida de quem jogou o corante: [Norbert Casteret]. | The life of the man who poured the dye: [Norbert Casteret]. | La vida de quien echó el colorante: [Norbert Casteret]. | La vie de celui qui versa le colorant : [Norbert Casteret].
+go: /duel-of-ideas/buache-humboldt-casiquiare | Outro rio que parecia impossível: [o Casiquiare]. | Another river that seemed impossible: [the Casiquiare]. | Otro río que parecía imposible: [el Casiquiare]. | Une autre rivière qui semblait impossible : [le Casiquiare].
+mapv: 0.7,42.8,6 | O buraco e a fonte, dos dois lados da montanha. | The hole and the spring, on either side of the mountain. | El agujero y la fuente, a los dos lados de la montaña. | Le gouffre et la source, de part et d’autre de la montagne.
+map: 42.6660,0.6640,poi | Trou du Toro, Aragão, Espanha | Trou du Toro, Aragon, Spain | Trou du Toro, Aragón, España | Trou du Toro, Aragon, Espagne | 19 de julho de 1931 | 19 July 1931 | 19 de julio de 1931 | 19 juillet 1931 | Ao anoitecer, Casteret joga 60 quilos de corante verde na água que some na rocha. | At dusk Casteret pours 60 kilos of green dye into the water that vanishes into the rock. | Al anochecer, Casteret echa 60 kilos de colorante verde en el agua que se pierde en la roca. | À la tombée du jour, Casteret verse 60 kilos de colorant vert dans l’eau qui se perd dans la roche.
+map: 42.6816,0.7075,poi | Uelhs deth Joèu, vale de Aran | Uelhs deth Joèu, Val d’Aran | Uelhs deth Joèu, valle de Arán | Uelhs deth Joèu, val d’Aran | 20 de julho de 1931 | 20 July 1931 | 20 de julio de 1931 | 20 juillet 1931 | De manhã, a fonte sai verde. Daqui a água corre para o Garona e para o Atlântico. | In the morning the spring runs green. From here the water flows to the Garonne and the Atlantic. | Por la mañana, la fuente sale verde. De aquí el agua corre al Garona y al Atlántico. | Le matin, la source coule verte. De là, l’eau rejoint la Garonne et l’Atlantique.
+== pt
+titulo: Belloc x Casteret: a água passa por baixo da montanha?
+pergunta: Onde nasce o rio Garona?
+seo: Onde nasce o Garona? O corante verde de Casteret
+desc: Nos Pireneus, um torrente some num buraco. Émile Belloc jogou corante e nada apareceu. Em 1931, Norbert Casteret jogou 60 quilos, e a montanha respondeu.
+area: Pireneus
+a: Émile Belloc (1841 a 1914), pesquisador francês dos lagos e das águas dos Pireneus
+fa: Fiz a experiência e nada saiu do outro lado: a ligação não está provada.
+b: Norbert Casteret (1897 a 1987), explorador francês de cavernas
+fb: A água some de um lado e nasce do outro; falta só usar corante bastante e vigiar a fonte certa.
+lugar: Pireneus, entre Aragão e o vale de Aran
+anos: 1897 a 1931
+dec: Sessenta quilos de corante: jogados à noite de um lado da montanha, deixaram verde a fonte do outro lado na manhã seguinte
+tl: 1787: Ramond de Carbonnières supõe que a água do Trou du Toro sai no vale de Aran
+tl: 1897: Belloc começa as experiências com corante e flutuadores, que vão até 1900
+tl: 1928: Casteret retoma a questão
+tl: 1931: em 19 de julho, ele joga 60 quilos de fluoresceína; no dia 20, a fonte sai verde
+tl: 1931: em 17 de agosto, o resultado chega à Academia de Ciências de Paris
+# cena
+Pireneus espanhóis, 19 de julho de 1931, fim da tarde. Cinco pessoas estão a mais de 2 mil metros de altitude, ao pé do maciço da Maladeta, em volta de um buraco. É largo como um campo de futebol. Uma torrente que desce das geleiras do Aneto cai ali dentro e desaparece na pedra. Os franceses chamam o lugar de Trou du Toro.
+
+O grupo é quase todo de mulheres: Élisabeth Casteret, a sogra dela, Esther, e duas amigas. Norbert Casteret completa a turma. Subiram com seis barris. Dentro deles há 60 quilos de fluoresceína, um pó que tinge a água de verde.
+
+Viram os barris. A torrente fica da cor de um semáforo. Aí todos correm para vigiar as fontes.
+# a
+Belloc estudava os lagos dos Pireneus e era homem de método. Conhecia o palpite antigo: a água que some no lado espanhol de Aragão reapareceria no vale de Aran, onde nasce o Garona. Entre 1897 e 1900, jogou corante e pequenos flutuadores no buraco, mais de uma vez. Esperou. Nada saiu do outro lado. Concluiu o que os dados permitiam: a ligação não estava demonstrada. O caminho natural da torrente, afinal, seria seguir para o rio Ésera e o Mediterrâneo.
+# b
+Casteret já era conhecido por mergulhar em grutas sem saber onde ia sair. Pensava como quem anda debaixo da terra: calcário tem fendas, e uma crista de montanha, lá em cima, não diz nada sobre a água lá embaixo. Tinha também pressa. Uma companhia espanhola queria desviar aquela torrente para uma usina. Se a água fosse mesmo do Garona, o rio francês perderia parte dela. Sem prova, ninguém nos gabinetes o escutava.
+# dec
+Eram perto das oito da noite quando o corante entrou na rocha. O grupo se dividiu entre as nascentes possíveis e passou a noite acordado.
+
+Na manhã seguinte, no vale de Aran, a fonte chamada Goueil de Jouéou, o Olho de Júpiter, saía verde. A água tinha atravessado mais de três quilômetros por dentro da montanha, por baixo da linha que separa duas bacias, em menos de dez horas. O verde seguiu pelo rio, e gente que não sabia de nada viu o Garona mudar de cor.
+
+Catorze testemunhas assinaram uma ata. Em agosto, a Academia de Ciências de Paris recebeu o relato. O plano da usina foi deixado de lado.
+
+Belloc estava errado na conclusão, mas não no cuidado. Ele nunca disse que a ligação era impossível. Disse que não a tinha visto. O corante dele deve ter sido pouco para tanta água, ou ninguém olhava a fonte na hora certa.
+# sob
+Fica uma lição que vale para muita coisa: não ver não é o mesmo que não existir. Uma experiência que dá em nada só prova alguma coisa quando se sabe que ela seria capaz de achar o que procurava.
+
+A pergunta do título, porém, não acabou. Um rio tem muitas cabeceiras. Os moradores do vale de Aran apontam outra nascente, no Pla de Beret, como a verdadeira. Há quem prefira os lagos de Saboredo. Isso é escolha e tradição, e nenhum corante resolve.
+
+A água do Aneto, essa sim, tem endereço certo. Cai em Aragão, passa por baixo da montanha e vai sair no Atlântico, em Bordeaux.
+# err
+**Que Casteret descobriu a única nascente do Garona.** Ele provou de onde vem uma parte importante da água. A nascente "de verdade" depende de como se conta.
+
+**Que ele fez tudo sozinho.** Élisabeth, Esther e as amigas carregaram, vigiaram e testemunharam. Élisabeth foi companheira de muitas das descobertas dele.
+== en
+titulo: Belloc vs. Casteret: does water run under the mountain?
+pergunta: Where does the Garonne begin?
+seo: Where does the Garonne rise? Casteret’s green dye
+desc: In the Pyrenees a torrent vanishes into a hole. Émile Belloc added dye and saw nothing. In 1931 Norbert Casteret poured in 60 kilos, and the mountain answered.
+area: Pyrenees
+a: Émile Belloc (1841 to 1914), French student of the lakes and waters of the Pyrenees
+fa: I ran the test and nothing came out on the other side: the link has not been proved.
+b: Norbert Casteret (1897 to 1987), French cave explorer
+fb: Water disappears on one side and rises on the other; all it takes is enough dye and a watch on the right spring.
+lugar: Pyrenees, between Aragon and the Val d’Aran
+anos: 1897 to 1931
+dec: Sixty kilos of dye: poured in at night on one side of the mountain, it had turned the spring on the other side green by morning
+tl: 1787: Ramond de Carbonnières suggests that water from the Trou du Toro comes out in the Val d’Aran
+tl: 1897: Belloc begins his tests with dye and floats, which go on until 1900
+tl: 1928: Casteret takes up the question
+tl: 1931: on 19 July he pours in 60 kilos of fluorescein; on the 20th the spring runs green
+tl: 1931: on 17 August the result reaches the Academy of Sciences in Paris
+# cena
+The Spanish Pyrenees, 19 July 1931, late afternoon. Five people are standing more than 2,000 metres up, at the foot of the Maladeta massif, around a hole. It is as wide as a football pitch. A torrent coming down from the Aneto glaciers falls into it and vanishes into the rock. The French call the place the Trou du Toro.
+
+The party is mostly women: Élisabeth Casteret, her mother-in-law Esther and two friends. Norbert Casteret makes up the number. They have come up with six barrels. Inside are 60 kilos of fluorescein, a powder that dyes water green.
+
+They tip the barrels. The torrent turns the colour of a traffic light. Then everyone hurries off to watch the springs.
+# a
+Belloc studied the lakes of the Pyrenees and was a man of method. He knew the old guess: that water vanishing on the Aragonese side came up again in the Val d’Aran, where the Garonne rises. Between 1897 and 1900 he put dye and small floats into the hole, more than once. He waited. Nothing came out on the other side. He concluded what the data allowed: the link had not been demonstrated. After all, the natural way for the torrent was on down the river Ésera to the Mediterranean.
+# b
+Casteret was already known for diving in caves without knowing where he would come up. He thought like someone who walks underground: limestone has cracks, and a mountain crest high above says nothing about the water below. He was also in a hurry. A Spanish company wanted to divert the torrent to a power station. If the water really belonged to the Garonne, the French river would lose part of it. Without proof, nobody in the offices would listen.
+# dec
+It was close to eight in the evening when the dye went into the rock. The party split up among the possible springs and stayed awake all night.
+
+Next morning, in the Val d’Aran, the spring called the Goueil de Jouéou, the Eye of Jupiter, was running green. The water had crossed more than three kilometres inside the mountain, beneath the line that divides two river basins, in less than ten hours. The green went on down the river, and people who knew nothing about it saw the Garonne change colour.
+
+Fourteen witnesses signed a statement. In August the Academy of Sciences in Paris received the report. The power station plan was dropped.
+
+Belloc’s conclusion was wrong, but his caution was not. He never said that the link was impossible. He said he had not seen it. His dye was probably too little for so much water, or nobody was looking at the spring at the right moment.
+# sob
+There is a lesson here that serves for many things: not seeing is not the same as not existing. A test that finds nothing proves something only when you know it could have found what it was looking for.
+
+The question in the title, though, is not finished. A river has many headwaters. People in the Val d’Aran point to another spring, on the Pla de Beret, as the true one. Others prefer the Saboredo lakes. That is choice and tradition, and no dye will settle it.
+
+The water of Aneto does have a known address. It falls in Aragon, passes under the mountain and comes out in the Atlantic, at Bordeaux.
+# err
+**That Casteret discovered the one source of the Garonne.** He proved where an important part of its water comes from. The “real” source depends on how you count.
+
+**That he did it all alone.** Élisabeth, Esther and their friends carried, watched and bore witness. Élisabeth was his companion in many of his discoveries.
+== es
+titulo: Belloc contra Casteret: ¿pasa el agua bajo la montaña?
+pergunta: ¿Dónde nace el río Garona?
+seo: ¿Dónde nace el Garona? El tinte verde de Casteret
+desc: En los Pirineos, un torrente se pierde en un agujero. Belloc echó colorante y no vio nada. En 1931, Casteret echó 60 kilos y la montaña respondió.
+area: Pirineos
+a: Émile Belloc (1841 a 1914), investigador francés de los lagos y las aguas de los Pirineos
+fa: Hice el experimento y nada salió al otro lado: la conexión no está probada.
+b: Norbert Casteret (1897 a 1987), explorador francés de cuevas
+fb: El agua se pierde de un lado y nace del otro; solo falta usar bastante colorante y vigilar la fuente correcta.
+lugar: Pirineos, entre Aragón y el valle de Arán
+anos: 1897 a 1931
+dec: Sesenta kilos de colorante: echados de noche a un lado de la montaña, tiñeron de verde la fuente del otro lado a la mañana siguiente
+tl: 1787: Ramond de Carbonnières supone que el agua del Trou du Toro sale en el valle de Arán
+tl: 1897: Belloc empieza los experimentos con colorante y flotadores, que duran hasta 1900
+tl: 1928: Casteret retoma la cuestión
+tl: 1931: el 19 de julio echa 60 kilos de fluoresceína; el día 20 la fuente sale verde
+tl: 1931: el 17 de agosto el resultado llega a la Academia de Ciencias de París
+# cena
+Pirineos españoles, 19 de julio de 1931, última hora de la tarde. Cinco personas están a más de 2.000 metros de altitud, al pie del macizo de la Maladeta, alrededor de un agujero. Es ancho como un campo de fútbol. Un torrente que baja de los glaciares del Aneto cae dentro y desaparece en la roca. Los franceses llaman al lugar Trou du Toro.
+
+El grupo es casi todo de mujeres: Élisabeth Casteret, su suegra, Esther, y dos amigas. Norbert Casteret completa el equipo. Han subido con seis barriles. Dentro hay 60 kilos de fluoresceína, un polvo que tiñe el agua de verde.
+
+Vuelcan los barriles. El torrente se pone del color de un semáforo. Entonces todos corren a vigilar las fuentes.
+# a
+Belloc estudiaba los lagos de los Pirineos y era hombre de método. Conocía la vieja sospecha: el agua que se pierde en el lado aragonés reaparecería en el valle de Arán, donde nace el Garona. Entre 1897 y 1900 echó colorante y pequeños flotadores en el agujero, más de una vez. Esperó. Nada salió al otro lado. Concluyó lo que permitían los datos: la conexión no estaba demostrada. Al fin y al cabo, el camino natural del torrente era seguir hacia el río Ésera y el Mediterráneo.
+# b
+Casteret ya era conocido por bucear en grutas sin saber dónde saldría. Pensaba como quien anda bajo tierra: la caliza tiene grietas, y una cresta allá arriba no dice nada del agua de abajo. Además tenía prisa. Una compañía española quería desviar aquel torrente para una central eléctrica. Si el agua era de verdad del Garona, el río francés perdería una parte. Sin pruebas, nadie en los despachos lo escuchaba.
+# dec
+Eran cerca de las ocho de la noche cuando el colorante entró en la roca. El grupo se repartió entre las fuentes posibles y pasó la noche en vela.
+
+A la mañana siguiente, en el valle de Arán, la fuente llamada Goueil de Jouéou, el Ojo de Júpiter, salía verde. El agua había cruzado más de tres kilómetros por dentro de la montaña, por debajo de la línea que separa dos cuencas, en menos de diez horas. El verde siguió río abajo, y gente que no sabía nada vio al Garona cambiar de color.
+
+Catorce testigos firmaron un acta. En agosto, la Academia de Ciencias de París recibió el informe. El plan de la central quedó abandonado.
+
+Belloc se equivocó en la conclusión, pero no en la prudencia. Nunca dijo que la conexión fuera imposible. Dijo que no la había visto. Su colorante debió de ser poco para tanta agua, o nadie miraba la fuente en el momento justo.
+# sob
+Queda una lección que sirve para muchas cosas: no ver no es lo mismo que no existir. Un experimento que no da nada solo prueba algo cuando se sabe que era capaz de hallar lo que buscaba.
+
+La pregunta del título, sin embargo, no se ha cerrado. Un río tiene muchas cabeceras. Los vecinos del valle de Arán señalan otra fuente, en el Pla de Beret, como la verdadera. Hay quien prefiere los lagos de Saboredo. Eso es elección y tradición, y ningún colorante lo resuelve.
+
+El agua del Aneto sí tiene dirección segura. Cae en Aragón, pasa bajo la montaña y sale al Atlántico, en Burdeos.
+# err
+**Que Casteret descubrió la única fuente del Garona.** Probó de dónde viene una parte importante del agua. La fuente “de verdad” depende de cómo se cuente.
+
+**Que lo hizo todo solo.** Élisabeth, Esther y las amigas cargaron, vigilaron y dieron testimonio. Élisabeth lo acompañó en muchos de sus descubrimientos.
+== fr
+titulo: Belloc contre Casteret : l’eau passe-t-elle sous la montagne ?
+pergunta: Où naît la Garonne ?
+seo: Où naît la Garonne ? Le colorant de Casteret
+desc: Dans les Pyrénées, un torrent disparaît dans un gouffre. Belloc y verse un colorant : rien. En 1931, Casteret en verse 60 kilos, et la montagne répond.
+area: Pyrénées
+a: Émile Belloc (1841 à 1914), spécialiste français des lacs et des eaux des Pyrénées
+fa: J’ai fait l’expérience et rien n’est sorti de l’autre côté : la liaison n’est pas prouvée.
+b: Norbert Casteret (1897 à 1987), spéléologue français
+fb: L’eau se perd d’un côté et renaît de l’autre ; il suffit d’assez de colorant et d’un guet à la bonne source.
+lugar: Pyrénées, entre l’Aragon et le val d’Aran
+anos: 1897 à 1931
+dec: Soixante kilos de colorant : versés le soir d’un côté de la montagne, ils avaient verdi la source de l’autre côté au matin
+tl: 1787 : Ramond de Carbonnières suppose que l’eau du Trou du Toro ressort dans le val d’Aran
+tl: 1897 : Belloc commence ses essais au colorant et aux flotteurs, poursuivis jusqu’en 1900
+tl: 1928 : Casteret reprend la question
+tl: 1931 : le 19 juillet, il verse 60 kilos de fluorescéine ; le 20, la source coule verte
+tl: 1931 : le 17 août, le résultat parvient à l’Académie des sciences à Paris
+# cena
+Pyrénées espagnoles, 19 juillet 1931, fin d’après-midi. Cinq personnes se tiennent à plus de 2 000 mètres, au pied du massif de la Maladeta, autour d’un gouffre. Il est large comme un terrain de football. Un torrent descendu des glaciers de l’Aneto y tombe et disparaît dans la roche. Les Français appellent l’endroit le Trou du Toro.
+
+L’équipe est presque toute féminine : Élisabeth Casteret, sa belle-mère Esther et deux amies. Norbert Casteret complète le groupe. Ils sont montés avec six barils. Dedans, 60 kilos de fluorescéine, une poudre qui teint l’eau en vert.
+
+Ils renversent les barils. Le torrent prend la couleur d’un feu vert. Puis tout le monde court surveiller les sources.
+# a
+Belloc étudiait les lacs des Pyrénées et avait de la méthode. Il connaissait la vieille supposition : l’eau perdue côté aragonais reparaîtrait dans le val d’Aran, où naît la Garonne. Entre 1897 et 1900, il jeta plusieurs fois du colorant et de petits flotteurs dans le gouffre. Il attendit. Rien ne sortit de l’autre côté. Il conclut ce que les données permettaient : la liaison n’était pas démontrée. Après tout, le chemin naturel du torrent était de rejoindre l’Ésera, puis la Méditerranée.
+# b
+Casteret était déjà connu pour plonger dans des grottes sans savoir où il ressortirait. Il pensait en homme de sous terre : le calcaire a des fissures, et une crête, là-haut, ne dit rien de l’eau d’en bas. Il était pressé, aussi. Une compagnie espagnole voulait détourner ce torrent vers une usine électrique. Si l’eau était bien celle de la Garonne, le fleuve français en perdrait une part. Sans preuve, personne ne l’écoutait dans les bureaux.
+# dec
+Il était près de huit heures du soir quand le colorant entra dans la roche. Le groupe se répartit entre les sources possibles et veilla toute la nuit.
+
+Le lendemain matin, dans le val d’Aran, la source nommée Goueil de Jouéou, l’œil de Jupiter, coulait verte. L’eau avait traversé plus de trois kilomètres à l’intérieur de la montagne, sous la ligne de partage de deux bassins, en moins de dix heures. Le vert descendit la rivière, et des gens qui n’en savaient rien virent la Garonne changer de couleur.
+
+Quatorze témoins signèrent un procès-verbal. En août, l’Académie des sciences reçut le compte rendu. Le projet d’usine fut abandonné.
+
+Belloc avait tort dans sa conclusion, mais pas dans sa prudence. Il n’a jamais dit que la liaison était impossible. Il a dit qu’il ne l’avait pas vue. Son colorant était sans doute trop faible pour tant d’eau, ou personne ne regardait la source au bon moment.
+# sob
+Il en reste une leçon qui sert à bien des choses : ne pas voir n’est pas la même chose que ne pas exister. Une expérience qui ne donne rien ne prouve quelque chose que si l’on sait qu’elle pouvait trouver ce qu’elle cherchait.
+
+La question du titre, pourtant, n’est pas close. Un fleuve a bien des têtes. Les habitants du val d’Aran désignent une autre source, au Pla de Beret, comme la vraie. D’autres préfèrent les lacs de Saboredo. C’est affaire de choix et de tradition, et aucun colorant ne tranchera.
+
+L’eau de l’Aneto, elle, a une adresse sûre. Elle tombe en Aragon, passe sous la montagne et finit dans l’Atlantique, au-delà de Bordeaux.
+# err
+**Que Casteret a découvert l’unique source de la Garonne.** Il a prouvé d’où vient une part importante de l’eau. La « vraie » source dépend de la façon de compter.
+
+**Qu’il a tout fait seul.** Élisabeth, Esther et leurs amies ont porté, veillé et témoigné. Élisabeth fut sa compagne dans beaucoup de ses découvertes.

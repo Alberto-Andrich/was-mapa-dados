@@ -1,569 +1,597 @@
 [
-{
-"id": "wals",
-"cap": 1,
-"n": "WALS, capítulo 138: Tea (Östen Dahl)",
-"u": "https://wals.info/chapter/138",
-"lida": "aberta"
-},
-{
-"id": "quartz",
-"cap": 1,
-"n": "Quartz, Tea if by sea, cha if by land",
-"u": "https://qz.com/1176962/map-how-the-word-tea-spread-over-land-and-sea-to-conquer-the-world/",
-"lida": "trecho da busca"
-},
-{
-"id": "sugar",
-"cap": 1,
-"n": "Online Etymology Dictionary, sugar",
-"u": "https://www.etymonline.com/word/sugar",
-"lida": "trecho da busca"
-},
-{
-"id": "nebrija",
-"cap": 1,
-"n": "La Opinión / BBC, el taíno en el español",
-"u": "https://laopinion.com/2019/02/01/por-que-el-taino-caribeno-fue-el-idioma-que-mayor-huella-dejo-en-el-espanol",
-"lida": "trecho da busca"
-},
-{
-"id": "dash",
-"cap": 1,
-"n": "Harvard DASH, palavras taínas nos relatos da conquista",
-"u": "https://dash.harvard.edu/bitstreams/6e026e6b-3872-4cab-9290-5d2afd80a952/download",
-"lida": "trecho da busca"
-},
-{
-"id": "taino",
-"cap": 1,
-"n": "Smithsonian, Taíno: Native Heritage and Identity in the Caribbean",
-"u": "https://b.asp.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "tabaco",
-"cap": 1,
-"n": "Online Etymology Dictionary, tobacco",
-"u": "https://www.etymonline.com/es/word/tobacco",
-"lida": "trecho da busca"
-},
-{
-"id": "decat",
-"cap": 1,
-"n": "Joan Coromines, Diccionari etimològic (DECat), tabac",
-"u": "https://decat.iec.cat/documents/VIII/170.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "atlas",
-"cap": 2,
-"n": "Atlas Obscura, Enrique de Malaca",
-"u": "https://assets.atlasobscura.com/articles/first-person-circumnavigate-globe",
-"lida": "trecho da busca"
-},
-{
-"id": "inquirer",
-"cap": 2,
-"n": "Philippine Daily Inquirer, Enrique, Magellan’s elusive slave",
-"u": "https://opinion.inquirer.net/134991/enrique-magellans-elusive-slave",
-"lida": "trecho da busca"
-},
-{
-"id": "philstar",
-"cap": 2,
-"n": "The Philippine Star, Was Magellan’s slave the first circumnavigator?",
-"u": "https://philstar.com/opinion/2021/04/28/2094208/was-magellans-slave-malay-globes-first-circumnavigator",
-"lida": "trecho da busca"
-},
-{
-"id": "aha",
-"cap": 2,
-"n": "American Historical Association, Who was Malinche?",
-"u": "https://www.historians.org/resource/who-was-malinche/",
-"lida": "trecho da busca"
-},
-{
-"id": "aguilar",
-"cap": 2,
-"n": "American Historical Association, Jerónimo de Aguilar",
-"u": "https://www.historians.org/resource/jeronimo-de-aguilar/",
-"lida": "trecho da busca"
-},
-{
-"id": "whmal",
-"cap": 2,
-"n": "World History Encyclopedia, La Malinche",
-"u": "https://www.worldhistory.org/article/2796/la-malinche/",
-"lida": "trecho da busca"
-},
-{
-"id": "nzgeo",
-"cap": 2,
-"n": "New Zealand Geographic, Tupaia",
-"u": "https://www.nzgeo.com/stories/tupaia",
-"lida": "aberta"
-},
-{
-"id": "womens",
-"cap": 2,
-"n": "National Women’s History Museum, Sacagawea",
-"u": "https://www.womenshistory.org/stories/biographies/sacagawea",
-"lida": "trecho da busca"
-},
-{
-"id": "npschain",
-"cap": 2,
-"n": "National Park Service, The Chain of Communication",
-"u": "https://www.nps.gov/articles/000/the-chain-of-communication.htm",
-"lida": "aberta"
-},
-{
-"id": "lcorg",
-"cap": 2,
-"n": "Discover Lewis & Clark, The Interpreters",
-"u": "https://lewis-clark.org/?p=7527",
-"lida": "trecho da busca"
-},
-{
-"id": "npshid",
-"cap": 2,
-"n": "National Park Service, Mandan, Hidatsa and Arikara Histories of Sacagawea",
-"u": "https://www.nps.gov/articles/000/mandan-hidatsa-and-arikara-histories-of-sacagawea.htm",
-"lida": "trecho da busca"
-},
-{
-"id": "linguas",
-"cap": 2,
-"n": "Silva-Reis e Bagno, Os intérpretes e a formação do Brasil (2016)",
-"u": "https://www.scielo.br/j/ct/a/NcZVg5KKxpvkJWqZDVX6jFN/",
-"lida": "trecho da busca"
-},
-{
-"id": "meninos",
-"cap": 2,
-"n": "Revista USP, Os meninos da terra e as missões jesuíticas (2009)",
-"u": "https://revistas.usp.br/revusp/article/download/13739/15557/16715",
-"lida": "aberta"
-},
-{
-"id": "nolan",
-"cap": 3,
-"n": "Joanna Nolan, Mediterranean Lingua Franca (2020)",
-"u": "https://langsci-press.org/catalog/view/235/2544/1852-1",
-"lida": "aberta"
-},
-{
-"id": "hodgson",
-"cap": 3,
-"n": "Cadernos de Linguística, a língua franca e o dicionário de 1830",
-"u": "https://cadernos.abralin.org/index.php/cadernos/article/view/791",
-"lida": "trecho da busca"
-},
-{
-"id": "bascowiki",
-"cap": 3,
-"n": "Basque–Icelandic pidgin, frases do manuscrito",
-"u": "https://mdwiki.org/wiki/Basque-Icelandic_pidgin",
-"lida": "trecho da busca"
-},
-{
-"id": "miglio",
-"cap": 3,
-"n": "Viola Miglio, The Basque-Icelandic Glossaries Revisited (2008)",
-"u": "https://eaglehill.us/JONAonline/articles/JONA-Vol-1/06-Miglio.shtml",
-"lida": "aberta"
-},
-{
-"id": "snl",
-"cap": 3,
-"n": "Store norske leksikon, russenorsk",
-"u": "https://snl.no/russenorsk",
-"lida": "aberta"
-},
-{
-"id": "russcam",
-"cap": 3,
-"n": "Languages in Contact and Contrast, On Russenorsk (2020)",
-"u": "https://www.cambridge.org/core/books/languages-in-contact-and-contrast/on-russenorsk-om-in-particular-and-on-etymology-and-creolistics-in-general/8AE765E9444B06BD375BACE572879055",
-"lida": "trecho da busca"
-},
-{
-"id": "seattle",
-"cap": 3,
-"n": "Seattle Met, Chinook Jargon revival",
-"u": "https://www.seattlemet.com/news-and-city-life/chinook-jargon-wawa-revival/",
-"lida": "trecho da busca"
-},
-{
-"id": "zenk",
-"cap": 3,
-"n": "Oregon Encyclopedia, Chinook Jargon (Henry Zenk)",
-"u": "https://www.oregonencyclopedia.org/articles/chinook_jargon/pdf",
-"lida": "aberta"
-},
-{
-"id": "gbh",
-"cap": 3,
-"n": "GBH, How trade shaped an Amerindian creole",
-"u": "https://www.wgbh.org/news/2016-05-05/how-trade-shaped-an-amerindian-creole-in-the-pacific-northwest",
-"lida": "trecho da busca"
-},
-{
-"id": "pbs",
-"cap": 4,
-"n": "PBS / SlaveVoyages, base de dados do tráfico atlântico",
-"u": "https://www.pbs.org/newshour/rundown/digital-archive-slave-voyages-details-largest-forced-migration-history/",
-"lida": "trecho da busca"
-},
-{
-"id": "statista",
-"cap": 4,
-"n": "Statista, mortes na travessia do Atlântico",
-"u": "https://statista.com/statistics/1143458/annual-share-slaves-deaths-during-middle-passage",
-"lida": "trecho da busca"
-},
-{
-"id": "cv1462",
-"cap": 4,
-"n": "Revista Africas (UNEB), a origem do caboverdiano",
-"u": "https://revistas.uneb.br/index.php/africas/article/view/6379/6755",
-"lida": "trecho da busca"
-},
-{
-"id": "dn",
-"cap": 4,
-"n": "Diário de Notícias, Parabéns Cabo Verde",
-"u": "https://www.dn.pt/opiniao/parabens-cabo-verde-13904553.html",
-"lida": "trecho da busca"
-},
-{
-"id": "observador",
-"cap": 4,
-"n": "Observador, o que falta para o crioulo ser língua oficial (2025)",
-"u": "https://observador.pt/especiais/o-que-falta-para-o-crioulo-ser-a-lingua-oficial-de-cabo-verde/",
-"lida": "trecho da busca"
-},
-{
-"id": "papia",
-"cap": 4,
-"n": "Papiamento, origem do nome",
-"u": "https://wikiwand.com/en/Papiamento",
-"lida": "trecho da busca"
-},
-{
-"id": "jacobs",
-"cap": 4,
-"n": "Bart Jacobs, How Papiamentu got the better of Dutch (Leiden)",
-"u": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2865024/download",
-"lida": "trecho da busca"
-},
-{
-"id": "papiaof",
-"cap": 4,
-"n": "Papiamento, estatuto oficial",
-"u": "https://wikipedia.com/wiki/Papiamento",
-"lida": "trecho da busca"
-},
-{
-"id": "klein",
-"cap": 4,
-"n": "MIT, o kreyòl e o francês no Haiti",
-"u": "https://klein.mit.edu/~hrm/bios-final.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "haiti",
-"cap": 4,
-"n": "Université Laval, Constitution de la République d’Haïti (1987)",
-"u": "https://axl.cefan.ulaval.ca/amsudant/haiti-const-1987.htm",
-"lida": "trecho da busca"
-},
-{
-"id": "degraff",
-"cap": 4,
-"n": "MIT News, 3 Questions: Michel DeGraff",
-"u": "https://news.mit.edu/2015/3-questions-michel-degraff-haiti-teaching-kreyol-0720",
-"lida": "trecho da busca"
-},
-{
-"id": "mcw",
-"cap": 4,
-"n": "John McWhorter, The Creole Debate (2018)",
-"u": "https://assets.cambridge.org/97811084/28644/excerpt/9781108428644_excerpt.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "mufwene",
-"cap": 4,
-"n": "Salikoko Mufwene, The Emergence of Creoles and Language Change",
-"u": "https://mufwene.uchicago.edu/publications/23.%20EMERGENCE%20OF%20CREOLES%20AND%20LANGUAGE%20CHANGE%20-%20HDBK%20OF%20LINGUISTIC%20ANTHROPOLOGY.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "muse",
-"cap": 4,
-"n": "Resenha de Language Creation and Language Change (1999)",
-"u": "https://muse.jhu.edu/article/19063",
-"lida": "trecho da busca"
-},
-{
-"id": "core",
-"cap": 4,
-"n": "Cambridge University Press, o debate sobre os crioulos",
-"u": "https://www.cambridge.org/core/product/BE56AA2BC8500F428DD860041059FC26/core-reader",
-"lida": "trecho da busca"
-},
-{
-"id": "navarro",
-"cap": 5,
-"n": "Eduardo Navarro, O último refúgio da língua geral no Brasil (2012)",
-"u": "https://www.scielo.br/j/ea/a/jpgHfzMs3Nhksmy8ftsy9qm",
-"lida": "aberta"
-},
-{
-"id": "diretorio",
-"cap": 5,
-"n": "História: Questões & Debates (UFPR), o Diretório dos Índios",
-"u": "https://revistas.ufpr.br/historia/article/viewFile/2680/2217",
-"lida": "trecho da busca"
-},
-{
-"id": "freire",
-"cap": 5,
-"n": "LIAMES (Unicamp), o Diretório e o recuo da língua geral",
-"u": "https://periodicos.sbu.unicamp.br/ojs/index.php/liames/article/download/8670910/31562/143922",
-"lida": "trecho da busca"
-},
-{
-"id": "nheewiki",
-"cap": 5,
-"n": "Nheengatu, quem fala hoje",
-"u": "https://www.wikipedia.org/wiki/Nhengatu",
-"lida": "trecho da busca"
-},
-{
-"id": "vermelho",
-"cap": 5,
-"n": "Vermelho, Uma babel de línguas",
-"u": "https://vermelho.org.br/?p=322157",
-"lida": "trecho da busca"
-},
-{
-"id": "cnj",
-"cap": 5,
-"n": "Conselho Nacional de Justiça, a Constituição em nheengatu (2023)",
-"u": "https://www.cnj.jus.br/ao-lancar-primeira-constituicao-em-lingua-indigena-presidente-do-stf-e-do-cnj-destaca-momento-historico-para-o-brasil/",
-"lida": "trecho da busca"
-},
-{
-"id": "dada",
-"cap": 5,
-"n": "Portal Amazônia, a tradutora Dadá Baniwa",
-"u": "https://portalamazonia.com/noticias/cidadania/constituicao-federal-ganha-versao-indigena-em-nheengatu",
-"lida": "trecho da busca"
-},
-{
-"id": "gazeta",
-"cap": 5,
-"n": "A Gazeta, palavras e mulheres negras (com Yeda Pessoa de Castro)",
-"u": "https://www.agazeta.com.br/mundo/dengo-bunda-chochilo-as-palavras-que-voce-usa-no-dia-a-dia-e-que-tem-influencia-de-mulheres-negras-escravizadas-1126",
-"lida": "trecho da busca"
-},
-{
-"id": "castro",
-"cap": 5,
-"n": "Yeda Pessoa de Castro, Marcas de africania no português do Brasil (2016)",
-"u": "https://periodicos.ufs.br/interdisciplinar/article/download/5398/4423/15162",
-"lida": "aberta"
-},
-{
-"id": "npssign",
-"cap": 6,
-"n": "National Park Service, American Indian Sign Language",
-"u": "https://www.nps.gov/articles/000/american-indian-sign-language.htm",
-"lida": "trecho da busca"
-},
-{
-"id": "voa",
-"cap": 6,
-"n": "Voice of America, Native American hand talkers",
-"u": "https://www.voanews.com/arts-culture/native-american-hand-talkers-fight-keep-sign-language-alive",
-"lida": "trecho da busca"
-},
-{
-"id": "godoy",
-"cap": 6,
-"n": "Gustavo Godoy, LIAMES (Unicamp), o caso ka’apor (2022)",
-"u": "https://periodicos.sbu.unicamp.br/ojs/index.php/liames/article/download/8667939/29976/132066",
-"lida": "trecho da busca"
-},
-{
-"id": "unesco",
-"cap": 6,
-"n": "Unesco, Silbo Gomero",
-"u": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-00172",
-"lida": "trecho da busca"
-},
-{
-"id": "smith",
-"cap": 6,
-"n": "Smithsonian Magazine, línguas assobiadas",
-"u": "https://www.smithsonianmag.com/science-nature/more-80-cultures-still-speak-in-whistles-180978484/",
-"lida": "trecho da busca"
-},
-{
-"id": "smith2",
-"cap": 6,
-"n": "Smithsonian Magazine, assobios entre os Gavião",
-"u": "https://www.smithsonianmag.com/science-nature/studying-whistled-languages-180978484/",
-"lida": "trecho da busca"
-},
-{
-"id": "sciam",
-"cap": 6,
-"n": "Scientific American, Julien Meyer e os Wayãpi",
-"u": "https://www.scientificamerican.com/article/ldquo-whistled-languages-rdquo-reveal-how-the-brain-processes-information/",
-"lida": "trecho da busca"
-},
-{
-"id": "anu",
-"cap": 7,
-"n": "Australian National University, 1,500 endangered languages at high risk",
-"u": "https://reporter.anu.edu.au/all-stories/1500-endangered-languages-at-high-risk",
-"lida": "trecho da busca"
-},
-{
-"id": "npr",
-"cap": 7,
-"n": "NPR, Cristina Calderón",
-"u": "https://www.npr.org/2022/02/18/1081584395/cristina-calderon-chiles-last-known-yaghan-speaker-dies-at-93",
-"lida": "trecho da busca"
-},
-{
-"id": "calderon",
-"cap": 7,
-"n": "Endangered Languages Project, Yagan",
-"u": "https://www.endangeredlanguages.com/lang/1647?hl=en",
-"lida": "trecho da busca"
-},
-{
-"id": "spinoff",
-"cap": 7,
-"n": "The Spinoff, 50 years of Te Wiki o te Reo Māori",
-"u": "https://thespinoff.co.nz/atea/16-09-2025/looking-backwards-to-move-forward-50-years-of-te-wiki-o-te-reo-maori",
-"lida": "trecho da busca"
-},
-{
-"id": "archives",
-"cap": 7,
-"n": "Archives New Zealand, The Māori Language Petition",
-"u": "https://www.archives.govt.nz/discover-our-stories/the-maori-language-petition/the-maori-language-petition-and-how-it-happened",
-"lida": "trecho da busca"
-},
-{
-"id": "teara6",
-"cap": 7,
-"n": "Te Ara, Te mana o te reo Māori",
-"u": "https://teara.govt.nz/en/te-tai/te-mana-o-te-reo-maori-chapter6",
-"lida": "trecho da busca"
-},
-{
-"id": "slate",
-"cap": 7,
-"n": "Slate, How the immersion schools saved the Hawaiian language",
-"u": "https://www.slate.com/articles/life/tomorrows_test/2016/06/how_the_ka_papahana_kaiapuni_immersion_schools_saved_the_hawaiian_language.html",
-"lida": "trecho da busca"
-},
-{
-"id": "aildi",
-"cap": 7,
-"n": "AILDI / University of Arizona, ʻAha Pūnana Leo",
-"u": "https://aildi.arizona.edu/sites/default/files/aildi-30-year-book-10-aia-ia-kakou-na-ha%27ina-the-answers-are-within-us_1.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "civil",
-"cap": 7,
-"n": "Honolulu Civil Beat, How an 1896 ban failed (2026)",
-"u": "https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/",
-"lida": "trecho da busca"
-},
-{
-"id": "mitwop",
-"cap": 7,
-"n": "MIT, Wôpanâak Language Reclamation Project",
-"u": "https://web.mit.edu/norvin/www/wopanaak.html",
-"lida": "aberta"
-},
-{
-"id": "sep",
-"cap": 7,
-"n": "The Saturday Evening Post, Bringing a Language Back (2025)",
-"u": "https://www.saturdayeveningpost.com/2025/12/spoken-word/",
-"lida": "aberta"
-},
-{
-"id": "censo",
-"cap": 7,
-"n": "Agência Gov / IBGE, Censo 2022: 295 línguas indígenas",
-"u": "https://agenciagov.ebc.com.br/noticias/202510/censo-2022-brasil-tem-391-etnias-e-295-linguas-indigenas",
-"lida": "trecho da busca"
-},
-{
-"id": "patxoha",
-"cap": 7,
-"n": "Anari Braz Bomfim, Patxohã: a retomada da língua do povo Pataxó (2017)",
-"u": "https://revistas.ufrj.br/index.php/rl/article/download/10433/7925/21462",
-"lida": "aberta"
-},
-{
-"id": "kaingang",
-"cap": 7,
-"n": "Márcia Nascimento, Ninho de língua e cultura kaingang (2020)",
-"u": "https://cadernos.abralin.org/index.php/cadernos/article/download/247/234",
-"lida": "aberta"
-},
-{
-"id": "meakins",
-"cap": 8,
-"n": "Meakins, Green e Turpin, Understanding Linguistic Fieldwork",
-"u": "https://library.oapen.org/bitstream/20.500.12657/62527/1/9781351330114.pdf",
-"lida": "trecho da busca"
-},
-{
-"id": "dacb",
-"cap": 8,
-"n": "Dictionary of African Christian Biography, Samuel Ajayi Crowther",
-"u": "https://dacb.org/stories/nigeria/legacy-crowther/",
-"lida": "trecho da busca"
-},
-{
-"id": "deloria",
-"cap": 8,
-"n": "Indiana University, Ella Deloria Archive",
-"u": "https://aisri.indiana.edu/resources/texts.html",
-"lida": "trecho da busca"
-},
-{
-"id": "altaci",
-"cap": 8,
-"n": "IHU / Amazônia Real, entrevista com Altaci Rubim Kokama (2023)",
-"u": "https://ihu.unisinos.br/628046-as-linguas-indigenas-estao-adormecidas-nao-foram-extintas-diz-linguista-kokama",
-"lida": "aberta"
-},
-{
-"id": "gomera",
-"cap": 9,
-"n": "Turismo de La Gomera, silbo gomero",
-"u": "https://lagomera.travel/en/silbo-gomero",
-"lida": "trecho da busca"
-},
-{
-"id": "infomoney",
-"cap": 9,
-"n": "InfoMoney / Agência Brasil, Censo e mudança de metodologia",
-"u": "https://www.infomoney.com.br/?p=3075920",
-"lida": "trecho da busca"
-}
+ {
+  "id": "wals",
+  "cap": 1,
+  "n": "WALS, capítulo 138: Tea (Östen Dahl)",
+  "u": "https://wals.info/chapter/138",
+  "lida": "aberta"
+ },
+ {
+  "id": "quartz",
+  "cap": 1,
+  "n": "Quartz, Tea if by sea, cha if by land",
+  "u": "https://qz.com/1176962/map-how-the-word-tea-spread-over-land-and-sea-to-conquer-the-world/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "sugar",
+  "cap": 1,
+  "n": "Online Etymology Dictionary, sugar",
+  "u": "https://www.etymonline.com/word/sugar",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nebrija",
+  "cap": 1,
+  "n": "La Opinión / BBC, el taíno en el español",
+  "u": "https://laopinion.com/2019/02/01/por-que-el-taino-caribeno-fue-el-idioma-que-mayor-huella-dejo-en-el-espanol",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "dash",
+  "cap": 1,
+  "n": "Harvard DASH, palavras taínas nos relatos da conquista",
+  "u": "https://dash.harvard.edu/bitstreams/6e026e6b-3872-4cab-9290-5d2afd80a952/download",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "taino",
+  "cap": 1,
+  "n": "Smithsonian, Taíno: Native Heritage and Identity in the Caribbean",
+  "u": "https://b.asp.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "tabaco",
+  "cap": 1,
+  "n": "Online Etymology Dictionary, tobacco",
+  "u": "https://www.etymonline.com/es/word/tobacco",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "decat",
+  "cap": 1,
+  "n": "Joan Coromines, Diccionari etimològic (DECat), tabac",
+  "u": "https://decat.iec.cat/documents/VIII/170.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "atlas",
+  "cap": 2,
+  "n": "Atlas Obscura, Enrique de Malaca",
+  "u": "https://assets.atlasobscura.com/articles/first-person-circumnavigate-globe",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "inquirer",
+  "cap": 2,
+  "n": "Philippine Daily Inquirer, Enrique, Magellan’s elusive slave",
+  "u": "https://opinion.inquirer.net/134991/enrique-magellans-elusive-slave",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "philstar",
+  "cap": 2,
+  "n": "The Philippine Star, Was Magellan’s slave the first circumnavigator?",
+  "u": "https://philstar.com/opinion/2021/04/28/2094208/was-magellans-slave-malay-globes-first-circumnavigator",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "aha",
+  "cap": 2,
+  "n": "American Historical Association, Who was Malinche?",
+  "u": "https://www.historians.org/resource/who-was-malinche/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "aguilar",
+  "cap": 2,
+  "n": "American Historical Association, Jerónimo de Aguilar",
+  "u": "https://www.historians.org/resource/jeronimo-de-aguilar/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "whmal",
+  "cap": 2,
+  "n": "World History Encyclopedia, La Malinche",
+  "u": "https://www.worldhistory.org/article/2796/la-malinche/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nzgeo",
+  "cap": 2,
+  "n": "New Zealand Geographic, Tupaia",
+  "u": "https://www.nzgeo.com/stories/tupaia",
+  "lida": "aberta"
+ },
+ {
+  "id": "womens",
+  "cap": 2,
+  "n": "National Women’s History Museum, Sacagawea",
+  "u": "https://www.womenshistory.org/stories/biographies/sacagawea",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "npschain",
+  "cap": 2,
+  "n": "National Park Service, The Chain of Communication",
+  "u": "https://www.nps.gov/articles/000/the-chain-of-communication.htm",
+  "lida": "aberta"
+ },
+ {
+  "id": "lcorg",
+  "cap": 2,
+  "n": "Discover Lewis & Clark, The Interpreters",
+  "u": "https://lewis-clark.org/?p=7527",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "npshid",
+  "cap": 2,
+  "n": "National Park Service, Mandan, Hidatsa and Arikara Histories of Sacagawea",
+  "u": "https://www.nps.gov/articles/000/mandan-hidatsa-and-arikara-histories-of-sacagawea.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "linguas",
+  "cap": 2,
+  "n": "Silva-Reis e Bagno, Os intérpretes e a formação do Brasil (2016)",
+  "u": "https://www.scielo.br/j/ct/a/NcZVg5KKxpvkJWqZDVX6jFN/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "meninos",
+  "cap": 2,
+  "n": "Revista USP, Os meninos da terra e as missões jesuíticas (2009)",
+  "u": "https://revistas.usp.br/revusp/article/download/13739/15557/16715",
+  "lida": "aberta"
+ },
+ {
+  "id": "nolan",
+  "cap": 3,
+  "n": "Joanna Nolan, Mediterranean Lingua Franca (2020)",
+  "u": "https://langsci-press.org/catalog/view/235/2544/1852-1",
+  "lida": "aberta"
+ },
+ {
+  "id": "hodgson",
+  "cap": 3,
+  "n": "Cadernos de Linguística, a língua franca e o dicionário de 1830",
+  "u": "https://cadernos.abralin.org/index.php/cadernos/article/view/791",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "bascowiki",
+  "cap": 3,
+  "n": "Basque–Icelandic pidgin, frases do manuscrito",
+  "u": "https://mdwiki.org/wiki/Basque-Icelandic_pidgin",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "miglio",
+  "cap": 3,
+  "n": "Viola Miglio, The Basque-Icelandic Glossaries Revisited (2008)",
+  "u": "https://eaglehill.us/JONAonline/articles/JONA-Vol-1/06-Miglio.shtml",
+  "lida": "aberta"
+ },
+ {
+  "id": "snl",
+  "cap": 3,
+  "n": "Store norske leksikon, russenorsk",
+  "u": "https://snl.no/russenorsk",
+  "lida": "aberta"
+ },
+ {
+  "id": "russcam",
+  "cap": 3,
+  "n": "Languages in Contact and Contrast, On Russenorsk (2020)",
+  "u": "https://www.cambridge.org/core/books/languages-in-contact-and-contrast/on-russenorsk-om-in-particular-and-on-etymology-and-creolistics-in-general/8AE765E9444B06BD375BACE572879055",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "seattle",
+  "cap": 3,
+  "n": "Seattle Met, Chinook Jargon revival",
+  "u": "https://www.seattlemet.com/news-and-city-life/chinook-jargon-wawa-revival/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "zenk",
+  "cap": 3,
+  "n": "Oregon Encyclopedia, Chinook Jargon (Henry Zenk)",
+  "u": "https://www.oregonencyclopedia.org/articles/chinook_jargon/pdf",
+  "lida": "aberta"
+ },
+ {
+  "id": "gbh",
+  "cap": 3,
+  "n": "GBH, How trade shaped an Amerindian creole",
+  "u": "https://www.wgbh.org/news/2016-05-05/how-trade-shaped-an-amerindian-creole-in-the-pacific-northwest",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "pbs",
+  "cap": 4,
+  "n": "PBS / SlaveVoyages, base de dados do tráfico atlântico",
+  "u": "https://www.pbs.org/newshour/rundown/digital-archive-slave-voyages-details-largest-forced-migration-history/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "statista",
+  "cap": 4,
+  "n": "Statista, mortes na travessia do Atlântico",
+  "u": "https://statista.com/statistics/1143458/annual-share-slaves-deaths-during-middle-passage",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "cv1462",
+  "cap": 4,
+  "n": "Revista Africas (UNEB), a origem do caboverdiano",
+  "u": "https://revistas.uneb.br/index.php/africas/article/view/6379/6755",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "dn",
+  "cap": 4,
+  "n": "Diário de Notícias, Parabéns Cabo Verde",
+  "u": "https://www.dn.pt/opiniao/parabens-cabo-verde-13904553.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "observador",
+  "cap": 4,
+  "n": "Observador, o que falta para o crioulo ser língua oficial (2025)",
+  "u": "https://observador.pt/especiais/o-que-falta-para-o-crioulo-ser-a-lingua-oficial-de-cabo-verde/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "papia",
+  "cap": 4,
+  "n": "Papiamento, origem do nome",
+  "u": "https://wikiwand.com/en/Papiamento",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "jacobs",
+  "cap": 4,
+  "n": "Bart Jacobs, How Papiamentu got the better of Dutch (Leiden)",
+  "u": "https://scholarlypublications.universiteitleiden.nl/access/item%3A2865024/download",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "papiaof",
+  "cap": 4,
+  "n": "Papiamento, estatuto oficial",
+  "u": "https://wikipedia.com/wiki/Papiamento",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "klein",
+  "cap": 4,
+  "n": "MIT, o kreyòl e o francês no Haiti",
+  "u": "https://klein.mit.edu/~hrm/bios-final.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "haiti",
+  "cap": 4,
+  "n": "Université Laval, Constitution de la République d’Haïti (1987)",
+  "u": "https://axl.cefan.ulaval.ca/amsudant/haiti-const-1987.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "degraff",
+  "cap": 4,
+  "n": "MIT News, 3 Questions: Michel DeGraff",
+  "u": "https://news.mit.edu/2015/3-questions-michel-degraff-haiti-teaching-kreyol-0720",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "mcw",
+  "cap": 4,
+  "n": "John McWhorter, The Creole Debate (2018)",
+  "u": "https://assets.cambridge.org/97811084/28644/excerpt/9781108428644_excerpt.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "mufwene",
+  "cap": 4,
+  "n": "Salikoko Mufwene, The Emergence of Creoles and Language Change",
+  "u": "https://mufwene.uchicago.edu/publications/23.%20EMERGENCE%20OF%20CREOLES%20AND%20LANGUAGE%20CHANGE%20-%20HDBK%20OF%20LINGUISTIC%20ANTHROPOLOGY.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "muse",
+  "cap": 4,
+  "n": "Resenha de Language Creation and Language Change (1999)",
+  "u": "https://muse.jhu.edu/article/19063",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "core",
+  "cap": 4,
+  "n": "Cambridge University Press, o debate sobre os crioulos",
+  "u": "https://www.cambridge.org/core/product/BE56AA2BC8500F428DD860041059FC26/core-reader",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "navarro",
+  "cap": 5,
+  "n": "Eduardo Navarro, O último refúgio da língua geral no Brasil (2012)",
+  "u": "https://www.scielo.br/j/ea/a/jpgHfzMs3Nhksmy8ftsy9qm",
+  "lida": "aberta"
+ },
+ {
+  "id": "diretorio",
+  "cap": 5,
+  "n": "História: Questões & Debates (UFPR), o Diretório dos Índios",
+  "u": "https://revistas.ufpr.br/historia/article/viewFile/2680/2217",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "freire",
+  "cap": 5,
+  "n": "LIAMES (Unicamp), o Diretório e o recuo da língua geral",
+  "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/liames/article/download/8670910/31562/143922",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nheewiki",
+  "cap": 5,
+  "n": "Nheengatu, quem fala hoje",
+  "u": "https://www.wikipedia.org/wiki/Nhengatu",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "vermelho",
+  "cap": 5,
+  "n": "Vermelho, Uma babel de línguas",
+  "u": "https://vermelho.org.br/?p=322157",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "cnj",
+  "cap": 5,
+  "n": "Conselho Nacional de Justiça, a Constituição em nheengatu (2023)",
+  "u": "https://www.cnj.jus.br/ao-lancar-primeira-constituicao-em-lingua-indigena-presidente-do-stf-e-do-cnj-destaca-momento-historico-para-o-brasil/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "dada",
+  "cap": 5,
+  "n": "Portal Amazônia, a tradutora Dadá Baniwa",
+  "u": "https://portalamazonia.com/noticias/cidadania/constituicao-federal-ganha-versao-indigena-em-nheengatu",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "gazeta",
+  "cap": 5,
+  "n": "A Gazeta, palavras e mulheres negras (com Yeda Pessoa de Castro)",
+  "u": "https://www.agazeta.com.br/mundo/dengo-bunda-chochilo-as-palavras-que-voce-usa-no-dia-a-dia-e-que-tem-influencia-de-mulheres-negras-escravizadas-1126",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "castro",
+  "cap": 5,
+  "n": "Yeda Pessoa de Castro, Marcas de africania no português do Brasil (2016)",
+  "u": "https://periodicos.ufs.br/interdisciplinar/article/download/5398/4423/15162",
+  "lida": "aberta"
+ },
+ {
+  "id": "npssign",
+  "cap": 6,
+  "n": "National Park Service, American Indian Sign Language",
+  "u": "https://www.nps.gov/articles/000/american-indian-sign-language.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "voa",
+  "cap": 6,
+  "n": "Voice of America, Native American hand talkers",
+  "u": "https://www.voanews.com/arts-culture/native-american-hand-talkers-fight-keep-sign-language-alive",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "godoy",
+  "cap": 6,
+  "n": "Gustavo Godoy, LIAMES (Unicamp), o caso ka’apor (2022)",
+  "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/liames/article/download/8667939/29976/132066",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "unesco",
+  "cap": 6,
+  "n": "Unesco, Silbo Gomero",
+  "u": "https://ich.unesco.org/en/RL/whistled-language-of-the-island-of-la-gomera-canary-islands-00172",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "smith",
+  "cap": 6,
+  "n": "Smithsonian Magazine, línguas assobiadas",
+  "u": "https://www.smithsonianmag.com/science-nature/more-80-cultures-still-speak-in-whistles-180978484/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "smith2",
+  "cap": 6,
+  "n": "Smithsonian Magazine, assobios entre os Gavião",
+  "u": "https://www.smithsonianmag.com/science-nature/studying-whistled-languages-180978484/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "sciam",
+  "cap": 6,
+  "n": "Scientific American, Julien Meyer e os Wayãpi",
+  "u": "https://www.scientificamerican.com/article/ldquo-whistled-languages-rdquo-reveal-how-the-brain-processes-information/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "anu",
+  "cap": 7,
+  "n": "Australian National University, 1,500 endangered languages at high risk",
+  "u": "https://reporter.anu.edu.au/all-stories/1500-endangered-languages-at-high-risk",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "npr",
+  "cap": 7,
+  "n": "NPR, Cristina Calderón",
+  "u": "https://www.npr.org/2022/02/18/1081584395/cristina-calderon-chiles-last-known-yaghan-speaker-dies-at-93",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "calderon",
+  "cap": 7,
+  "n": "Endangered Languages Project, Yagan",
+  "u": "https://www.endangeredlanguages.com/lang/1647?hl=en",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "spinoff",
+  "cap": 7,
+  "n": "The Spinoff, 50 years of Te Wiki o te Reo Māori",
+  "u": "https://thespinoff.co.nz/atea/16-09-2025/looking-backwards-to-move-forward-50-years-of-te-wiki-o-te-reo-maori",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "archives",
+  "cap": 7,
+  "n": "Archives New Zealand, The Māori Language Petition",
+  "u": "https://www.archives.govt.nz/discover-our-stories/the-maori-language-petition/the-maori-language-petition-and-how-it-happened",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "teara6",
+  "cap": 7,
+  "n": "Te Ara, Te mana o te reo Māori",
+  "u": "https://teara.govt.nz/en/te-tai/te-mana-o-te-reo-maori-chapter6",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "slate",
+  "cap": 7,
+  "n": "Slate, How the immersion schools saved the Hawaiian language",
+  "u": "https://www.slate.com/articles/life/tomorrows_test/2016/06/how_the_ka_papahana_kaiapuni_immersion_schools_saved_the_hawaiian_language.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "aildi",
+  "cap": 7,
+  "n": "AILDI / University of Arizona, ʻAha Pūnana Leo",
+  "u": "https://aildi.arizona.edu/sites/default/files/aildi-30-year-book-10-aia-ia-kakou-na-ha%27ina-the-answers-are-within-us_1.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "civil",
+  "cap": 7,
+  "n": "Honolulu Civil Beat, How an 1896 ban failed (2026)",
+  "u": "https://civilbeat.org/2026/06/makana-eyre-how-an-1896-ban-failed-to-kill-the-hawaiian-language/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "mitwop",
+  "cap": 7,
+  "n": "MIT, Wôpanâak Language Reclamation Project",
+  "u": "https://web.mit.edu/norvin/www/wopanaak.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "sep",
+  "cap": 7,
+  "n": "The Saturday Evening Post, Bringing a Language Back (2025)",
+  "u": "https://www.saturdayeveningpost.com/2025/12/spoken-word/",
+  "lida": "aberta"
+ },
+ {
+  "id": "censo",
+  "cap": 7,
+  "n": "Agência Gov / IBGE, Censo 2022: 295 línguas indígenas",
+  "u": "https://agenciagov.ebc.com.br/noticias/202510/censo-2022-brasil-tem-391-etnias-e-295-linguas-indigenas",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "patxoha",
+  "cap": 7,
+  "n": "Anari Braz Bomfim, Patxohã: a retomada da língua do povo Pataxó (2017)",
+  "u": "https://revistas.ufrj.br/index.php/rl/article/download/10433/7925/21462",
+  "lida": "aberta"
+ },
+ {
+  "id": "kaingang",
+  "cap": 7,
+  "n": "Márcia Nascimento, Ninho de língua e cultura kaingang (2020)",
+  "u": "https://cadernos.abralin.org/index.php/cadernos/article/download/247/234",
+  "lida": "aberta"
+ },
+ {
+  "id": "meakins",
+  "cap": 8,
+  "n": "Meakins, Green e Turpin, Understanding Linguistic Fieldwork",
+  "u": "https://library.oapen.org/bitstream/20.500.12657/62527/1/9781351330114.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "dacb",
+  "cap": 8,
+  "n": "Dictionary of African Christian Biography, Samuel Ajayi Crowther",
+  "u": "https://dacb.org/stories/nigeria/legacy-crowther/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "deloria",
+  "cap": 8,
+  "n": "Indiana University, Ella Deloria Archive",
+  "u": "https://aisri.indiana.edu/resources/texts.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "altaci",
+  "cap": 8,
+  "n": "IHU / Amazônia Real, entrevista com Altaci Rubim Kokama (2023)",
+  "u": "https://ihu.unisinos.br/628046-as-linguas-indigenas-estao-adormecidas-nao-foram-extintas-diz-linguista-kokama",
+  "lida": "aberta"
+ },
+ {
+  "id": "gomera",
+  "cap": 9,
+  "n": "Turismo de La Gomera, silbo gomero",
+  "u": "https://lagomera.travel/en/silbo-gomero",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "infomoney",
+  "cap": 9,
+  "n": "InfoMoney / Agência Brasil, Censo e mudança de metodologia",
+  "u": "https://www.infomoney.com.br/?p=3075920",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "orund",
+  "cap": 10,
+  "n": "Darwin Correspondence Project, Orundellico (Jemmy Button)",
+  "u": "https://darwinproject.ac.uk/orundellico-jemmy-button",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "orund2",
+  "cap": 10,
+  "n": "Darwin Correspondence Project, Yokcushlu (Fuegia Basket)",
+  "u": "https://darwinproject.ac.uk/fuegia-basket-yokcushlu",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "selvagem",
+  "cap": 10,
+  "n": "Luiz Borges, O curso de nheengatu de Couto de Magalhães (Unicamp)",
+  "u": "https://periodicos.sbu.unicamp.br/ojs/index.php/lil/article/view/8660626",
+  "lida": "trecho na busca"
+ },
+ {
+  "id": "nimu",
+  "cap": 10,
+  "n": "Museu do Índio / UFPE, Reconhecimento dos rios Içana, Ayari e Uaupés, de Curt Nimuendajú (2015)",
+  "u": "https://acervo.socioambiental.org/sites/default/files/documents/0al00048.pdf",
+  "lida": "trecho na busca"
+ }
 ]

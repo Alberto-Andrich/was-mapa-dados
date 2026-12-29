@@ -1,8 +1,8 @@
 """Rótulos, SEO, fotos, mapa e cartões da reportagem "As grandes extinções" (28/12/2026). O texto está em ../TEXTO-*.md."""
 L=['pt','en','es','fr']
 SLUG='the-great-extinctions'
-DATA='2026-12-28'   # data de publicação: mudar no dia e rodar montar.py de novo
-DIA={'pt':'28 dez. 2026','en':'28 Dec 2026','es':'28 dic. 2026','fr':'28 déc. 2026'}
+DATA='2026-12-29'   # data de publicação: mudar no dia e rodar montar.py de novo
+DIA={'pt':'29 dez. 2026','en':'29 Dec 2026','es':'29 dic. 2026','fr':'29 déc. 2026'}
 SEO={'pt':('As grandes extinções, e a sexta | WAS','As cinco grandes extinções, quem foi ler essa história nas pedras e o que se sabe da perda de hoje, com as espécies que voltaram. Com mapa e infográficos.'),
  'en':('The great extinctions, and the sixth | WAS','The five great extinctions, the people who read them in the rocks, what is known about today’s losses, and the species that came back. Map and infographics.'),
  'es':('Las grandes extinciones, y la sexta | WAS','Las cinco grandes extinciones, quién las leyó en las piedras, qué se sabe de la pérdida de hoy y las especies que volvieron. Con mapa e infografías.'),

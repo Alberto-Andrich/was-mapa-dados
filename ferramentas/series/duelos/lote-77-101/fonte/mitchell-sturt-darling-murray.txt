@@ -1,0 +1,198 @@
+fim: prova
+class: terra povos|e3|oc
+img: Mitchell, Sir Thomas Livingstone, Explorer, 1792-1855, NLA.jpg | autor não identificado, National Library of Australia | Domínio público pela idade | 709 x 886 | d
+uso: lado A: retrato de Thomas Mitchell | side A: portrait of Thomas Mitchell | lado A: retrato de Thomas Mitchell | côté A : portrait de Thomas Mitchell
+img: J. M. Crossland - Captain Charles Sturt - Google Art Project.jpg | John Michael Crossland, década de 1850 | Domínio público pela idade | 1985 x 2537 | d
+uso: lado B: Charles Sturt pintado por John Michael Crossland | side B: Charles Sturt painted by John Michael Crossland | lado B: Charles Sturt pintado por John Michael Crossland | côté B : Charles Sturt peint par John Michael Crossland
+img: Confluence of Murray & Darling Rivers, Wentworth, NSW, 9.7.2007.jpg | Jjron, 2007 | licença a conferir | 3150 x 800 | n
+uso: abertura: o encontro do Darling com o Murray, em Wentworth; o Darling chega pela esquerda | opening: the meeting of the Darling and the Murray at Wentworth; the Darling comes in from the left | apertura: el encuentro del Darling con el Murray, en Wentworth; el Darling llega por la izquierda | ouverture : la rencontre du Darling et du Murray, à Wentworth ; le Darling arrive par la gauche
+src: https://adb.anu.edu.au/biography/mitchell-sir-thomas-livingstone-2463 | A vida de Mitchell e as expedições de 1835 e 1836 | Mitchell’s life and the expeditions of 1835 and 1836 | La vida de Mitchell y las expediciones de 1835 y 1836 | La vie de Mitchell et les expéditions de 1835 et 1836 | Australian Dictionary of Biography
+src: https://adb.anu.edu.au/biography/sturt-charles-2712 | A vida de Sturt e a rivalidade | Sturt’s life and the rivalry | La vida de Sturt y la rivalidad | La vie de Sturt et la rivalité | Australian Dictionary of Biography
+src: https://www.samemory.sa.gov.au/site/page.cfm?c=1334 | O desenho de Sturt no encontro dos rios, em 1830 | Sturt’s picture of the junction, 1830 | El dibujo de Sturt en el encuentro de los ríos, en 1830 | Le dessin de Sturt au confluent, en 1830 | State Library of South Australia
+src: https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=575 | O massacre de Mount Dispersion, 27 de maio de 1836 | The Mount Dispersion massacre, 27 May 1836 | La masacre de Mount Dispersion, 27 de mayo de 1836 | Le massacre de Mount Dispersion, 27 mai 1836 | University of Newcastle, Austrália
+src: https://en.wikipedia.org/wiki/Mount_Dispersion,_New_South_Wales | O reconhecimento do lugar em 2020 | The recognition of the site in 2020 | El reconocimiento del lugar en 2020 | La reconnaissance du lieu en 2020 | Wikipedia
+go: /mishaps/burke-wills-dig-tree | Outra viagem australiana que não ouviu a gente do lugar: [Burke e Wills]. | Another Australian journey that did not listen to local people: [Burke and Wills]. | Otro viaje australiano que no escuchó a la gente del lugar: [Burke y Wills]. | Un autre voyage australien qui n’écouta pas les gens du lieu : [Burke et Wills].
+go: /destinations/uluru-kata-tjuta-national-park | Um lugar que voltou às mãos dos seus donos: [Uluru]. | A place returned to its owners: [Uluru]. | Un lugar que volvió a manos de sus dueños: [Uluru]. | Un lieu rendu à ses propriétaires : [Uluru].
+mapv: 143,-33.5,1.6 | O encontro dos rios e a colina do massacre. | The junction of the rivers, and the hill of the massacre. | El encuentro de los ríos y la colina de la masacre. | Le confluent et la colline du massacre.
+map: -34.1120,141.9180,poi | Encontro do Darling com o Murray | Junction of the Darling and the Murray | Encuentro del Darling con el Murray | Confluent du Darling et du Murray | janeiro de 1830 e junho de 1836 | January 1830 and June 1836 | enero de 1830 y junio de 1836 | janvier 1830 et juin 1836 | Sturt passa de barco e reconhece o rio. Mitchell chega seis anos depois e aceita. | Sturt passes by boat and recognises the river. Mitchell arrives six years later and accepts it. | Sturt pasa en bote y reconoce el río. Mitchell llega seis años después y lo acepta. | Sturt passe en bateau et reconnaît la rivière. Mitchell arrive six ans plus tard et l’admet.
+map: -34.5860,142.4700,poi | Mount Dispersion | Mount Dispersion | Mount Dispersion | Mount Dispersion | 27 de maio de 1836 | 27 May 1836 | 27 de mayo de 1836 | 27 mai 1836 | Homens de Mitchell atiram em aborígenes que fogem pelo rio. O lugar é protegido por lei desde 2020. | Mitchell’s men shoot Aboriginal people as they flee across the river. The site has been protected by law since 2020. | Hombres de Mitchell disparan contra aborígenes que huyen por el río. El lugar está protegido por ley desde 2020. | Les hommes de Mitchell tirent sur des Aborigènes qui fuient par la rivière. Le lieu est protégé par la loi depuis 2020.
+== pt
+titulo: Mitchell x Sturt: para onde vai o rio Darling?
+pergunta: Existia um mar no meio da Austrália?
+seo: Para onde vai o rio Darling? Mitchell x Sturt
+desc: Charles Sturt viu um rio entrar no Murray e disse que era o Darling. Thomas Mitchell duvidou e foi conferir. A resposta saiu, e custou vidas aborígenes.
+area: Austrália
+a: Thomas Mitchell (1792 a 1855), chefe do serviço de terras de Nova Gales do Sul
+fa: Ninguém seguiu o Darling até o fim; dizer que ele cai no Murray é palpite de quem passou de barco.
+b: Charles Sturt (1795 a 1869), capitão do exército britânico e explorador
+fb: Vi o rio, vi a água e vi a direção: é o mesmo Darling, e tudo corre para o Murray.
+lugar: rios Darling e Murray
+anos: 1829 a 1836
+dec: A viagem do próprio Mitchell: em 1836 ele chegou ao encontro dos rios e teve de aceitar o que Sturt dizia
+tl: 1829: Sturt chega ao Darling, de água salobra, e dá a ele o nome do governador
+tl: 1830: em janeiro, descendo o Murray, ele vê um rio grande chegar do norte
+tl: 1835: Mitchell desce o Darling até perto de Menindee e volta sem chegar ao fim
+tl: 1836: em 27 de maio, seus homens matam aborígenes em Mount Dispersion
+tl: 1836: no começo de junho, Mitchell reconhece o Darling no encontro com o Murray
+tl: 2020: o estado de Nova Gales do Sul protege o lugar do massacre
+# cena
+Rio Murray, janeiro de 1830. Um bote baleeiro desce a corrente com oito homens. Charles Sturt, capitão, não sabe onde vai parar. Ninguém da colônia desceu antes por ali.
+
+Numa curva, a margem se enche de gente. São centenas de aborígenes armados, pintados, cantando. Sturt aponta a arma. Nesse instante, um homem que ele conhecera rio acima se joga na água, atravessa a nado e acalma os outros. O bote passa.
+
+Logo depois, pela direita, entra outro rio, largo e verde. Sturt sobe um pedaço, prova a água e tira o chapéu. Está convencido: é o Darling, que ele tinha descoberto no ano anterior, a centenas de quilômetros dali.
+# a
+Mitchell era o topógrafo-chefe da colônia, e muito bom no ofício. Detestava ver um capitão sem formação levar a fama das descobertas. Tinha também um argumento honesto. Entre o ponto onde Sturt deixara o Darling e aquela curva do Murray havia um vazio enorme no mapa. O rio podia virar para o norte, sumir num deserto ou desaguar em outro mar. Uma mancha branca não se preenche com certeza de bote.
+# b
+Sturt não tinha a técnica de Mitchell, mas tinha olho. Os rios que cruzara corriam todos na mesma direção, como dedos de uma mão. A cor da água, a altura das margens e o rumo batiam. Escreveu que tudo ali fazia parte de um só sistema. Era homem de sonhar alto: sonhou por muitos anos, e em vão, com um mar no centro do continente. Sobre o Darling, porém, só disse o que tinha visto.
+# dec
+O governador mandou Mitchell tirar a dúvida. Em 1835, ele desceu o Darling por quase 500 quilômetros. O rio seguia para o sul, como Sturt dizia. Perto de Menindee houve briga por causa de uma chaleira, os homens de Mitchell mataram aborígenes, entre eles uma mulher com uma criança, e o grupo voltou sem ver o fim.
+
+Em 1836, foi pelo outro lado, descendo o Murray. Em poucos dias chegou à tal curva. Subiu o afluente e reconheceu a paisagem do ano anterior. Era o Darling. Sturt estava certo, e Mitchell, a contragosto, pôs isso no mapa.
+
+Não havia mar interior. A água de um sétimo da Austrália corre para o Murray e sai no oceano, perto de Adelaide.
+# sob
+O preço foi pago por outros. Na descida, em 27 de maio, os homens de Mitchell armaram uma emboscada contra um grupo de aborígenes que os seguia. Atiraram em gente que fugia a nado. Mitchell falou em sete mortos; uma pesquisa da Universidade de Newcastle calcula perto de trinta. Ele chamou a colina de Mount Dispersion, monte da dispersão. Houve inquérito em Sydney e uma reprimenda, e nada mais.
+
+Os povos do rio, como os Barkindji, chamam o Darling de Baaka e sempre souberam aonde ele ia. Bastava perguntar, e Sturt, às vezes, perguntou. Foi um deles que salvou o bote na curva.
+
+Hoje a questão é outra: não para onde o rio vai, mas se ele chega. Em anos de seca e muita irrigação, trechos do Darling param de correr e os peixes morrem aos milhões.
+# err
+**Que Sturt "descobriu" o rio.** Ele o pôs no mapa inglês. Havia gente em suas margens fazia dezenas de milhares de anos.
+
+**Que Mitchell era só um invejoso.** A dúvida era justa, e o mapa dele era melhor. O que não se justifica é o que aconteceu no caminho.
+== en
+titulo: Mitchell vs. Sturt: where does the Darling River go?
+pergunta: Was there a sea in the middle of Australia?
+seo: Where does the Darling go? Mitchell vs. Sturt
+desc: Charles Sturt saw a river enter the Murray and said it was the Darling. Thomas Mitchell doubted it and went to check. The answer cost Aboriginal lives.
+area: Australia
+a: Thomas Mitchell (1792 to 1855), surveyor-general of New South Wales
+fa: Nobody has followed the Darling to its end; to say that it joins the Murray is a guess made from a passing boat.
+b: Charles Sturt (1795 to 1869), British army captain and explorer
+fb: I saw the river, the water and the direction: it is the same Darling, and everything runs to the Murray.
+lugar: Darling and Murray rivers
+anos: 1829 to 1836
+dec: Mitchell’s own journey: in 1836 he reached the junction and had to accept what Sturt had said
+tl: 1829: Sturt reaches the Darling, its water brackish, and names it after the governor
+tl: 1830: in January, going down the Murray, he sees a large river come in from the north
+tl: 1835: Mitchell follows the Darling to near Menindee and turns back short of the end
+tl: 1836: on 27 May, his men kill Aboriginal people at Mount Dispersion
+tl: 1836: early in June, Mitchell recognises the Darling at its junction with the Murray
+tl: 2020: the state of New South Wales protects the site of the massacre
+# cena
+The Murray River, January 1830. A whaleboat is drifting downstream with eight men. Charles Sturt, an army captain, does not know where he will end up. Nobody from the colony has come this way before.
+
+At a bend the bank fills with people. There are hundreds of Aboriginal men, armed, painted, singing. Sturt raises his gun. At that moment a man he had met upstream throws himself into the water, swims across and calms the others. The boat goes by.
+
+Soon afterwards another river comes in from the right, broad and green. Sturt goes up it a little way, tastes the water and takes off his hat. He is convinced: it is the Darling, which he had come upon the year before, hundreds of miles away.
+# a
+Mitchell was the colony’s chief surveyor, and very good at his trade. He hated to see an untrained captain carry off the fame of discovery. He also had an honest argument. Between the place where Sturt had left the Darling and that bend of the Murray lay a huge gap in the map. The river might turn north, vanish in a desert or flow into some other sea. A blank is not filled in by certainties from a boat.
+# b
+Sturt did not have Mitchell’s technique, but he had an eye. The rivers he had crossed all ran in the same direction, like the fingers of a hand. The colour of the water, the height of the banks and the bearing agreed. He wrote that everything there was part of a single system. He was a man for large dreams: for many years, and in vain, he dreamed of a sea at the centre of the continent. About the Darling, though, he said only what he had seen.
+# dec
+The governor sent Mitchell to settle the doubt. In 1835 he followed the Darling for some 300 miles. The river kept heading south, as Sturt had said. Near Menindee there was a quarrel over a kettle; Mitchell’s men killed Aboriginal people, among them a woman carrying a child, and the party went back without seeing the end.
+
+In 1836 he came from the other side, down the Murray. In a matter of days he reached that bend. He went up the tributary and recognised the country of the year before. It was the Darling. Sturt was right, and Mitchell, reluctantly, put it on the map.
+
+There was no inland sea. The water of one seventh of Australia runs to the Murray and reaches the ocean not far from Adelaide.
+# sob
+Others paid the price. On the way down, on 27 May, Mitchell’s men laid an ambush for a group of Aboriginal people who had been following them. They shot at people who were swimming away. Mitchell spoke of seven dead; a University of Newcastle study puts the number at about thirty. He named the hill Mount Dispersion. There was an inquiry in Sydney and a reprimand, and nothing more.
+
+The peoples of the river, such as the Barkindji, call the Darling the Baaka and always knew where it went. One had only to ask, and Sturt sometimes did. It was a man of the river who saved the boat at the bend.
+
+Today the question is a different one: not where the river goes, but whether it gets there. In years of drought and heavy irrigation, stretches of the Darling stop flowing and fish die in their millions.
+# err
+**That Sturt “discovered” the river.** He put it on the English map. People had lived on its banks for tens of thousands of years.
+
+**That Mitchell was merely envious.** The doubt was fair, and his map was better. What cannot be justified is what happened along the way.
+== es
+titulo: Mitchell contra Sturt: ¿adónde va el río Darling?
+pergunta: ¿Había un mar en el centro de Australia?
+seo: ¿Adónde va el río Darling? Mitchell contra Sturt
+desc: Charles Sturt vio un río entrar en el Murray y dijo que era el Darling. Thomas Mitchell dudó y fue a comprobar. La respuesta costó vidas aborígenes.
+area: Australia
+a: Thomas Mitchell (1792 a 1855), topógrafo jefe de Nueva Gales del Sur
+fa: Nadie ha seguido el Darling hasta el final; decir que cae en el Murray es una conjetura hecha desde un bote.
+b: Charles Sturt (1795 a 1869), capitán del ejército británico y explorador
+fb: Vi el río, vi el agua y vi la dirección: es el mismo Darling, y todo corre hacia el Murray.
+lugar: ríos Darling y Murray
+anos: 1829 a 1836
+dec: El viaje del propio Mitchell: en 1836 llegó al encuentro de los ríos y tuvo que aceptar lo que decía Sturt
+tl: 1829: Sturt llega al Darling, de agua salobre, y le da el nombre del gobernador
+tl: 1830: en enero, bajando el Murray, ve llegar un río grande desde el norte
+tl: 1835: Mitchell baja el Darling hasta cerca de Menindee y vuelve sin llegar al final
+tl: 1836: el 27 de mayo, sus hombres matan a aborígenes en Mount Dispersion
+tl: 1836: a comienzos de junio, Mitchell reconoce el Darling en su encuentro con el Murray
+tl: 2020: el estado de Nueva Gales del Sur protege el lugar de la masacre
+# cena
+Río Murray, enero de 1830. Una ballenera baja la corriente con ocho hombres. Charles Sturt, capitán, no sabe adónde irá a parar. Nadie de la colonia ha bajado antes por allí.
+
+En una curva, la orilla se llena de gente. Son cientos de aborígenes armados, pintados, cantando. Sturt apunta con el arma. En ese instante, un hombre al que había conocido río arriba se lanza al agua, cruza a nado y calma a los demás. El bote pasa.
+
+Poco después, por la derecha, entra otro río, ancho y verde. Sturt lo remonta un trecho, prueba el agua y se quita el sombrero. Está convencido: es el Darling, que había encontrado el año anterior, a cientos de kilómetros.
+# a
+Mitchell era el topógrafo jefe de la colonia, y muy bueno en su oficio. Detestaba que un capitán sin formación se llevara la fama de los descubrimientos. Tenía también un argumento honrado. Entre el punto donde Sturt había dejado el Darling y aquella curva del Murray había un vacío enorme en el mapa. El río podía girar al norte, perderse en un desierto o desembocar en otro mar. Una mancha en blanco no se rellena con certezas de bote.
+# b
+Sturt no tenía la técnica de Mitchell, pero tenía ojo. Los ríos que había cruzado corrían todos en la misma dirección, como dedos de una mano. El color del agua, la altura de las orillas y el rumbo coincidían. Escribió que todo aquello formaba parte de un solo sistema. Era hombre de soñar en grande: soñó muchos años, y en vano, con un mar en el centro del continente. Sobre el Darling, en cambio, solo dijo lo que había visto.
+# dec
+El gobernador mandó a Mitchell a resolver la duda. En 1835 bajó el Darling casi 500 kilómetros. El río seguía hacia el sur, como decía Sturt. Cerca de Menindee hubo una pelea por una tetera, los hombres de Mitchell mataron a aborígenes, entre ellos una mujer con un niño, y el grupo volvió sin ver el final.
+
+En 1836 fue por el otro lado, bajando el Murray. En pocos días llegó a aquella curva. Remontó el afluente y reconoció el paisaje del año anterior. Era el Darling. Sturt tenía razón, y Mitchell, de mala gana, lo puso en el mapa.
+
+No había mar interior. El agua de una séptima parte de Australia corre al Murray y sale al océano, no lejos de Adelaida.
+# sob
+El precio lo pagaron otros. En la bajada, el 27 de mayo, los hombres de Mitchell tendieron una emboscada a un grupo de aborígenes que los seguía. Dispararon contra gente que huía a nado. Mitchell habló de siete muertos; un estudio de la Universidad de Newcastle calcula unos treinta. Él llamó a la colina Mount Dispersion, monte de la dispersión. Hubo investigación en Sídney y una reprimenda, y nada más.
+
+Los pueblos del río, como los Barkindji, llaman Baaka al Darling y siempre supieron adónde iba. Bastaba preguntar, y Sturt, a veces, preguntó. Fue un hombre del río quien salvó el bote en la curva.
+
+Hoy la cuestión es otra: no adónde va el río, sino si llega. En años de sequía y mucho riego, tramos del Darling dejan de correr y los peces mueren por millones.
+# err
+**Que Sturt “descubrió” el río.** Lo puso en el mapa inglés. En sus orillas vivía gente desde hacía decenas de miles de años.
+
+**Que Mitchell era solo un envidioso.** La duda era justa, y su mapa era mejor. Lo que no se justifica es lo que pasó por el camino.
+== fr
+titulo: Mitchell contre Sturt : où va le Darling ?
+pergunta: Y avait-il une mer au centre de l’Australie ?
+seo: Où va la rivière Darling ? Mitchell contre Sturt
+desc: Charles Sturt voit une rivière entrer dans le Murray et dit que c’est le Darling. Thomas Mitchell va vérifier. La réponse a coûté des vies aborigènes.
+area: Australie
+a: Thomas Mitchell (1792 à 1855), géomètre en chef de la Nouvelle-Galles du Sud
+fa: Personne n’a suivi le Darling jusqu’au bout ; dire qu’il rejoint le Murray, c’est deviner depuis un bateau.
+b: Charles Sturt (1795 à 1869), capitaine de l’armée britannique et explorateur
+fb: J’ai vu la rivière, l’eau et la direction : c’est le même Darling, et tout coule vers le Murray.
+lugar: rivières Darling et Murray
+anos: 1829 à 1836
+dec: Le voyage de Mitchell lui-même : en 1836, il atteignit le confluent et dut admettre ce que disait Sturt
+tl: 1829 : Sturt atteint le Darling, à l’eau saumâtre, et lui donne le nom du gouverneur
+tl: 1830 : en janvier, descendant le Murray, il voit arriver une grande rivière du nord
+tl: 1835 : Mitchell descend le Darling jusque près de Menindee et repart sans en voir la fin
+tl: 1836 : le 27 mai, ses hommes tuent des Aborigènes à Mount Dispersion
+tl: 1836 : début juin, Mitchell reconnaît le Darling à son confluent avec le Murray
+tl: 2020 : l’État de Nouvelle-Galles du Sud protège le lieu du massacre
+# cena
+Rivière Murray, janvier 1830. Une baleinière descend le courant avec huit hommes. Charles Sturt, capitaine, ignore où il va aboutir. Personne de la colonie n’est passé par là.
+
+Dans une courbe, la rive se couvre de monde. Des centaines d’Aborigènes armés, peints, qui chantent. Sturt lève son fusil. À cet instant, un homme rencontré en amont se jette à l’eau, traverse à la nage et calme les autres. Le bateau passe.
+
+Peu après, sur la droite, entre une autre rivière, large et verte. Sturt la remonte un peu, goûte l’eau et ôte son chapeau. Il en est sûr : c’est le Darling, qu’il avait trouvé l’année précédente, à des centaines de kilomètres.
+# a
+Mitchell était le géomètre en chef de la colonie, et très bon dans son métier. Il détestait voir un capitaine sans formation emporter la gloire des découvertes. Il avait aussi un argument honnête. Entre le point où Sturt avait quitté le Darling et cette courbe du Murray, il y avait un vide immense sur la carte. La rivière pouvait tourner au nord, se perdre dans un désert ou se jeter dans une autre mer. On ne remplit pas un blanc avec des certitudes prises en bateau.
+# b
+Sturt n’avait pas la technique de Mitchell, mais il avait l’œil. Les rivières qu’il avait croisées coulaient toutes dans le même sens, comme les doigts d’une main. La couleur de l’eau, la hauteur des rives et le cap concordaient. Il écrivit que tout cela formait un seul système. C’était un homme de grands rêves : il rêva longtemps, et en vain, d’une mer au centre du continent. Du Darling, pourtant, il ne dit que ce qu’il avait vu.
+# dec
+Le gouverneur envoya Mitchell lever le doute. En 1835, il descendit le Darling sur près de 500 kilomètres. La rivière filait vers le sud, comme le disait Sturt. Près de Menindee, une dispute éclata pour une bouilloire ; les hommes de Mitchell tuèrent des Aborigènes, dont une femme qui portait un enfant, et le groupe repartit sans avoir vu la fin.
+
+En 1836, il vint par l’autre côté, en descendant le Murray. En quelques jours, il atteignit cette courbe. Il remonta l’affluent et reconnut le paysage de l’année précédente. C’était le Darling. Sturt avait raison, et Mitchell, à contrecœur, le porta sur la carte.
+
+Il n’y avait pas de mer intérieure. L’eau d’un septième de l’Australie coule vers le Murray et gagne l’océan, non loin d’Adélaïde.
+# sob
+Ce sont d’autres qui ont payé. Pendant la descente, le 27 mai, les hommes de Mitchell tendirent une embuscade à un groupe d’Aborigènes qui les suivait. Ils tirèrent sur des gens qui fuyaient à la nage. Mitchell parla de sept morts ; une étude de l’université de Newcastle en compte une trentaine. Il nomma la colline Mount Dispersion, le mont de la dispersion. Il y eut une enquête à Sydney et un blâme, rien de plus.
+
+Les peuples de la rivière, comme les Barkindji, appellent le Darling Baaka et ont toujours su où il allait. Il suffisait de demander, et Sturt, parfois, demanda. C’est un homme de la rivière qui sauva le bateau dans la courbe.
+
+Aujourd’hui, la question est autre : non pas où va la rivière, mais si elle arrive. Les années de sécheresse et de forte irrigation, des tronçons du Darling cessent de couler et les poissons meurent par millions.
+# err
+**Que Sturt a « découvert » la rivière.** Il l’a mise sur la carte anglaise. Des gens vivaient sur ses rives depuis des dizaines de milliers d’années.
+
+**Que Mitchell n’était qu’un envieux.** Le doute était juste, et sa carte était meilleure. Ce qui ne se justifie pas, c’est ce qui s’est passé en chemin.
