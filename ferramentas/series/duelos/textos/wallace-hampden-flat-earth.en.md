@@ -3,9 +3,9 @@ slug: wallace-hampden-flat-earth
 idioma: en
 estado: traduzido em 28/12/2026 do português corrigido na segunda leitura; nenhum falante nativo leu; não publicado
 escrito: 2026-12-28
-titulo: "Wallace v Hampden: the flat Earth wager"
+titulo: "Wallace vs. Hampden: the flat Earth wager"
 pergunta: "Is the Earth flat? Can you see the curve on a canal?"
-titulo-seo: "Is the Earth flat? Wallace v Hampden, the 1870 bet | WAS"
+titulo-seo: "Is the Earth flat? Wallace vs. Hampden, the 1870 bet | WAS"
 descricao-seo: "In 1870 John Hampden bet £500 that still water is flat. Alfred Russel Wallace went to an English canal to show the Earth’s curve, and paid dearly for it."
 chapeu: "Duel of Ideas · England"
 lado-a: "John Hampden (died 1891), English champion of the flat Earth"

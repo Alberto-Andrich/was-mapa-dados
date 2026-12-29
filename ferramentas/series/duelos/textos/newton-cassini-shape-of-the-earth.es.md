@@ -5,7 +5,7 @@ estado: "traducido del portugués el 2026-12-28, no publicado, falta lector nati
 escrito: 2026-12-28
 titulo: "Newton contra los Cassini: ¿achatada o alargada?"
 pergunta: "¿La Tierra está achatada en los polos o estirada como un limón?"
-titulo-seo: "¿Qué forma tiene la Tierra? Newton y los Cassini | WAS"
+titulo-seo: "¿Qué forma tiene la Tierra? Newton contra los Cassini | WAS"
 descricao-seo: "Newton decía que la Tierra está achatada en los polos. Los Cassini midieron Francia y hallaron lo contrario. Dos expediciones fueron a decidirlo."
 chapeu: "Duelo de ideas · Laponia y los Andes"
 lado-a: "Isaac Newton (1642 a 1727), matemático y físico inglés"

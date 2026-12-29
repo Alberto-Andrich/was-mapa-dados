@@ -882,10 +882,10 @@
     },
     null,
     {
-     "pt": "MacLeay foi diplomata aqui. Em Cuba, pôs um beija-flor machucado na toca de uma caranguejeira, e ela recuou. A fonte não diz em que lugar da ilha.",
-     "en": "MacLeay was a diplomat here. In Cuba he put an injured hummingbird into a tarantula’s burrow, and it backed away. The source does not say where on the island.",
-     "es": "MacLeay fue diplomático aquí. En Cuba puso un colibrí herido en la madriguera de una tarántula, y ella retrocedió. La fuente no dice en qué lugar de la isla.",
-     "fr": "MacLeay fut diplomate ici. À Cuba, il mit un colibri blessé dans le terrier d’une mygale, qui recula. La source ne dit pas où dans l’île."
+     "pt": "MacLeay foi diplomata aqui. Em Cuba, machucou um beija-flor e o pôs na toca de uma caranguejeira, e ela saiu, sem pegá-lo. A fonte não diz em que lugar da ilha.",
+     "en": "MacLeay was a diplomat here. In Cuba he maimed a hummingbird and put it into a tarantula’s burrow, and the spider backed out without taking it. The source does not say where on the island.",
+     "es": "MacLeay fue diplomático aquí. En Cuba hirió a un colibrí y lo puso en la madriguera de una tarántula, y ella salió sin atraparlo. La fuente no dice en qué lugar de la isla.",
+     "fr": "MacLeay fut diplomate ici. À Cuba, il estropia un colibri et le mit dans le terrier d’une mygale, qui sortit sans le prendre. La source ne dit pas où dans l’île."
     }
    ],
    [
@@ -3069,14 +3069,14 @@
     }
    ],
    [
-    -38.983,
-    -61.3,
+    -38.99,
+    -61.68,
     "poi",
     {
-     "pt": "Monte Hermoso (aprox.)",
-     "en": "Monte Hermoso (approx.)",
-     "es": "Monte Hermoso (aprox.)",
-     "fr": "Monte Hermoso (approx.)"
+     "pt": "Farola Monte Hermoso (aprox.)",
+     "en": "Farola Monte Hermoso (approx.)",
+     "es": "Farola Monte Hermoso (aprox.)",
+     "fr": "Farola Monte Hermoso (approx.)"
     },
     {
      "pt": "1907 e 1910",
@@ -3085,10 +3085,10 @@
      "fr": "1907 et 1910"
     },
     {
-     "pt": "Ameghino atribuiu ossos desta costa a um ancestral humano muito antigo. O ponto marca a cidade; o barranco estudado, Farola Monte Hermoso, fica mais a oeste.",
-     "en": "Ameghino assigned bones from this coast to a very ancient human ancestor. The point marks the town; the cliff he studied, Farola Monte Hermoso, lies further west.",
-     "es": "Ameghino atribuyó huesos de esta costa a un antepasado humano muy antiguo. El punto marca la ciudad; el barranco estudiado, Farola Monte Hermoso, queda más al oeste.",
-     "fr": "Ameghino attribua des os de cette côte à un ancêtre humain très ancien. Le point marque la ville ; la falaise étudiée, Farola Monte Hermoso, est plus à l’ouest."
+     "pt": "Ameghino atribuiu ossos deste barranco a um ancestral humano muito antigo. A cidade de Monte Hermoso fica mais a leste.",
+     "en": "Ameghino assigned bones from this cliff to a very ancient human ancestor. The town of Monte Hermoso lies further east.",
+     "es": "Ameghino atribuyó huesos de este barranco a un antepasado humano muy antiguo. La ciudad de Monte Hermoso queda más al este.",
+     "fr": "Ameghino attribua des os de cette falaise à un ancêtre humain très ancien. La ville de Monte Hermoso est plus à l’est."
     }
    ]
   ],
@@ -3100,8 +3100,8 @@
       -38.0
      ],
      [
-      -61.3,
-      -38.983
+      -61.68,
+      -38.99
      ]
     ],
     "#ff5a4a",
@@ -3899,21 +3899,21 @@
     }
    ],
    [
-    -41.0,
-    174.0,
+    -41.29,
+    174.78,
     "poi",
     {
-     "pt": "Nova Zelândia (aprox.)",
-     "en": "New Zealand (approx.)",
-     "es": "Nueva Zelanda (aprox.)",
-     "fr": "Nouvelle-Zélande (approx.)"
+     "pt": "Wellington, Nova Zelândia",
+     "en": "Wellington, New Zealand",
+     "es": "Wellington, Nueva Zelanda",
+     "fr": "Wellington, Nouvelle-Zélande"
     },
     null,
     {
-     "pt": "Escala dos dois navios. O ponto marca o país, não o porto.",
-     "en": "A stop for both ships. The point marks the country, not the port.",
-     "es": "Escala de los dos barcos. El punto marca el país, no el puerto.",
-     "fr": "Escale des deux navires. Le point marque le pays, pas le port."
+     "pt": "Escala dos dois navios. O Tsukuba parou antes em Auckland, em março de 1884, e seguiu para o Chile no fim de abril.",
+     "en": "A stop for both ships. The Tsukuba had called at Auckland first, in March 1884, and left for Chile in late April.",
+     "es": "Escala de los dos barcos. El Tsukuba paró antes en Auckland, en marzo de 1884, y siguió hacia Chile a fines de abril.",
+     "fr": "Escale des deux navires. Le Tsukuba s’était d’abord arrêté à Auckland, en mars 1884, et partit pour le Chili fin avril."
     }
    ],
    [
@@ -3984,12 +3984,24 @@
       35.68
      ],
      [
-      174.0,
-      -41.0
+      174.78,
+      -36.84
+     ],
+     [
+      178.8,
+      -37.4
+     ],
+     [
+      177.6,
+      -40.6
+     ],
+     [
+      174.78,
+      -41.29
      ],
      [
       180,
-      -40.6
+      -41.6
      ]
     ],
     "#e0a01c",
@@ -4015,7 +4027,7 @@
     [
      [
       -180,
-      -40.6
+      -41.6
      ],
      [
       -71.63,

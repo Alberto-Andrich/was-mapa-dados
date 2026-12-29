@@ -3,9 +3,9 @@ slug: haeckel-maclay-human-races
 idioma: es
 estado: traduzido em 28/12/2026 do português corrigido na segunda leitura; nenhum falante nativo leu; não publicado
 escrito: 2026-12-28
-titulo: "Haeckel x Miklouho-Maclay: el asistente fue a ver"
+titulo: "Haeckel contra Miklouho-Maclay: el asistente fue a ver"
 pergunta: "¿Eran los papúes otra especie humana?"
-titulo-seo: "¿Hay razas humanas? Haeckel x Miklouho-Maclay | WAS"
+titulo-seo: "¿Hay razas humanas? Haeckel contra Miklouho-Maclay | WAS"
 descricao-seo: "Haeckel decía que los papúes eran otra especie humana. Miklouho-Maclay, su antiguo asistente, fue a vivir cerca de ellos en Nueva Guinea y lo rebatió."
 chapeu: "Duelo de ideas · Nueva Guinea"
 lado-a: "Ernst Haeckel (1834 a 1919), zoólogo alemán, profesor en Jena"

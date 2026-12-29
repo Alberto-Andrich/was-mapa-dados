@@ -3,9 +3,9 @@ slug: agassiz-hartt-muller-amazon-glacier
 idioma: es
 estado: traduzido em 28/12/2026 do português corrigido na segunda leitura; nenhum falante nativo leu; não publicado
 escrito: 2026-12-28
-titulo: "Agassiz x Hartt y Fritz Müller: el glaciar que no existió"
+titulo: "Agassiz contra Hartt y Fritz Müller: el glaciar que no existió"
 pergunta: "¿Cubrió alguna vez un glaciar la Amazonia?"
-titulo-seo: "¿Un glaciar en la Amazonia? Agassiz x Hartt y Müller | WAS"
+titulo-seo: "¿Un glaciar en la Amazonia? Agassiz contra Hartt y Müller | WAS"
 descricao-seo: "Agassiz fue a Brasil en 1865 a buscar pruebas contra Darwin. Una larva de camarón en Santa Catarina y las piedras de Ererê, en Pará, dijeron otra cosa."
 chapeu: "Duelo de ideas · Brasil"
 lado-a: "Louis Agassiz (1807 a 1873), naturalista suizo, profesor en Harvard"

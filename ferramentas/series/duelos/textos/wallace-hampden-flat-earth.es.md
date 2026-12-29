@@ -3,9 +3,9 @@ slug: wallace-hampden-flat-earth
 idioma: es
 estado: traduzido em 28/12/2026 do português corrigido na segunda leitura; nenhum falante nativo leu; não publicado
 escrito: 2026-12-28
-titulo: "Wallace x Hampden: la apuesta de la Tierra plana"
+titulo: "Wallace contra Hampden: la apuesta de la Tierra plana"
 pergunta: "¿La Tierra es plana? ¿Se ve la curva en un canal?"
-titulo-seo: "¿La Tierra es plana? Wallace x Hampden, 1870 | WAS"
+titulo-seo: "¿La Tierra es plana? Wallace contra Hampden, 1870 | WAS"
 descricao-seo: "En 1870, John Hampden apostó 500 libras a que el agua quieta es plana. Alfred Russel Wallace fue a un canal inglés a mostrar la curva, y lo pagó caro."
 chapeu: "Duelo de ideas · Inglaterra"
 lado-a: "John Hampden (muerto en 1891), defensor inglés de la Tierra plana"

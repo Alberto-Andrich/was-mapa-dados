@@ -3,9 +3,9 @@ slug: haeckel-maclay-human-races
 idioma: en
 estado: traduzido em 28/12/2026 do português corrigido na segunda leitura; nenhum falante nativo leu; não publicado
 escrito: 2026-12-28
-titulo: "Haeckel v Miklouho-Maclay: the assistant went to see"
+titulo: "Haeckel vs. Miklouho-Maclay: the assistant went to see"
 pergunta: "Were the Papuans a separate human species?"
-titulo-seo: "Do human races exist? Haeckel v Miklouho-Maclay | WAS"
+titulo-seo: "Do human races exist? Haeckel vs. Miklouho-Maclay | WAS"
 descricao-seo: "Haeckel said the Papuans were another human species. His former assistant, Miklouho-Maclay, went to live near them in New Guinea and disputed it."
 chapeu: "Duel of Ideas · New Guinea"
 lado-a: "Ernst Haeckel (1834 to 1919), German zoologist, professor in Jena"

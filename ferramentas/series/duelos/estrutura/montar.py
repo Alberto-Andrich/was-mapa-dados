@@ -335,7 +335,9 @@ def mini(d,z,f):
     n=f'cartao-{d["slug"]}-{z}-{VER}.webp'; x=f'{SAI}/{n}'
     if '--gera' in sys.argv and n not in MINIS:
         MINIS.add(n); os.makedirs(SAI,exist_ok=True); im=Image.open(acha(f['base'],1600)).convert('RGB'); w,h=im.size; W_,H_=(768,480) if z=='abertura' else (384,480)
-        px,py=[float(v)/100 for v in re.findall(r'[\d.]+',f.get('pos') or '50% 0%' )][:2]; k=max(W_/w,H_/h); cw,ch=W_/k,H_/k; X,Y=(w-cw)*px,(h-ch)*py
+        if f.get('inteira'):   # peça que não se corta: cabe toda, sobre a cor da borda da foto
+            c=im.resize((1,1),box=(0,0,w//12,h)).getpixel((0,0)); o=Image.new('RGB',(W_,H_),c); r=im.copy(); r.thumbnail((W_,H_),Image.LANCZOS); o.paste(r,((W_-r.width)//2,(H_-r.height)//2)); o.save(x,quality=72,method=6); return f'{W}series/duelos/{n}'
+        px,py=[float(v)/100 for v in re.findall(r'[\d.]+',f.get('pos') or '50% 0%' )][:2]; k=max(W_/w,H_/h); cw,ch=W_/k,H_/k; X,Y=max(0,(w-cw)*px),max(0,(h-ch)*py); cw,ch=min(cw,w-X),min(ch,h-Y)
         im.resize((W_,H_),Image.LANCZOS,box=(X,Y,X+cw,Y+ch)).save(x,quality=72,method=6)
     return f'{W}series/duelos/{n}'
 MINIS=set()
@@ -437,13 +439,16 @@ def webflow(D):
      'entrada':{'criar':{'site_id':'5c8fb586e1e6032286bcf1ef','title':NOME['pt'],'slug':'duel-of-ideas','duplicateOf':'6b317b7d564f46cadb4c9b90','draft':True,'seo':{'title':SEO_T['pt'],'description':SEO_D['pt']},'openGraph':{'titleCopied':True,'descriptionCopied':True,'imageUrl':None}},'h1':NOME['pt'],'head':css_+f'\n<meta property="og:image" content="{p}og-entrada-{OG}.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">','footer':js_,
       'linguas':{l:{'localeId':LOCP[l],'title':NOME[l],'seo':{'title':SEO_T[l],'description':SEO_D[l]},'h1':f'<h1 class="pg-avex-head-title">{NOME[l]}</h1>'} for l in ('en','es','fr')}},
      'criar_itens':{'cmsLocaleIds':'todas','isDraft':True,'items':[{'fieldData':{'name':campos_cms(d,'pt')['name'],'slug':d['slug']}} for d in novos(D)]},
-     'cartoes':{d['slug']:{'novo':d in novos(D),'linguas':{l:campos_cms(d,l) for l in L}} for d in D}}
+     'cartoes':{d['slug']:{'novo':d in novos(D),'mudou':d in mudou(D),'linguas':{l:campos_cms(d,l) for l in L}} for d in D}}
+def mudou(D):
+    f=R+'/ferramentas/cms/fila/duelos-1.json'; j={(i['slug'],i['lingua']):i['fieldData'] for i in json.load(open(f,encoding='utf8'))['itens']} if os.path.exists(f) else {}
+    return [d for d in D if any((d['slug'],l) in j and j[d['slug'],l]!=campos_cms(d,l) for l in L)]
 def novos(D):
     ids=json.load(open(A+'/ids.json')) if os.path.exists(A+'/ids.json') else {}; f=R+'/ferramentas/cms/fila/duelos-1.json'; ja={i['slug'] for i in json.load(open(f))['itens']} if os.path.exists(f) else set()
     return [d for d in D if d['slug'] not in ja]   # os seis da primeira leva já estão no CMS e na fila 1
 def fila(D,n):
     ids=json.load(open(A+'/ids.json')); col=ids.pop('colecao'); it=[]
-    if n!='1': D=novos(D)
+    if n!='1': D=novos(D)+mudou(D)   # os novos e, dos que já estão no ar, só os que mudaram no cartão ou no SEO
     for d in D:
         if not ids.get(d['slug']): er('sem id em ids.json:',d['slug']); continue
         for l in L:
