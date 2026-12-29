@@ -42,7 +42,34 @@
      ],
      "alt": "Échantillon de sol lunaire rapporté par une mission Apollo"
     }
-   }
+   },
+   "img": "cc6381be69",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sample_10046_S69-45610.jpg/1920px-Sample_10046_S69-45610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "cc6381be69-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Apollo_11_sample_10020%2C57.jpg/1920px-Apollo_11_sample_10020%2C57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 11 sample 10020,57.jpg"
+    },
+    {
+     "img": "cc6381be69-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Apollo_11_moon_rock%2C_sample_10072%2C80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Mitch Ames, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Apollo 11 moon rock, sample 10072,80.jpg"
+    },
+    {
+     "img": "cc6381be69-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Eugene A. CernanPhotomontage by User:Grunpfnul, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg"
+    }
+   ]
   },
   {
    "id": "c4bed470bb",
@@ -85,7 +112,27 @@
      ],
      "alt": "Crâne fossile de Velociraptor"
     }
-   }
+   },
+   "img": "c4bed470bb",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Velociraptor_mongoliensis_AMNH_6515.jpg/1920px-Velociraptor_mongoliensis_AMNH_6515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Smokeybjb, Wikimedia Commons, CC BY-SA 3.0",
+   "galeria": [
+    {
+     "img": "c4bed470bb-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Velociraptor_specimen_IGM.jpg/1920px-Velociraptor_specimen_IGM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Eden, Janine and Jim, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Velociraptor specimen IGM.jpg"
+    },
+    {
+     "img": "c4bed470bb-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Velociraptor_MPC-D_100_982.jpg/1920px-Velociraptor_MPC-D_100_982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Gabriele Bindellini, Alfio Moscarella, Peter Makovicky, Fabio Manucci, Marco Rom, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Velociraptor MPC-D 100 982.jpg"
+    }
+   ]
   },
   {
    "id": "2f36694fd8",
@@ -128,7 +175,27 @@
      ],
      "alt": "Zone de la faille de Sagaing, en Birmanie"
     }
-   }
+   },
+   "img": "2f36694fd8",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Collapsed_Ava_Bridge_%282%29.jpg/1920px-Collapsed_Ava_Bridge_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Ninjastrikers, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "2f36694fd8-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg/1920px-A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Ninjastrikers, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:A damaged bridge on Yangon–Mandalay Expressway after the 2025 Myanmar earthquake.jpg"
+    },
+    {
+     "img": "2f36694fd8-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Collpased_building_in_Naypyidaw%2C_2025_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "User:Minntheking, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Collpased building in Naypyidaw, 2025 Earthquake.jpg"
+    }
+   ]
   },
   {
    "id": "7f944f5ff2",
@@ -217,7 +284,20 @@
      ],
      "alt": "Arête ouest de l’Everest"
     }
-   }
+   },
+   "img": "a56700b119",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "a56700b119-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg"
+    }
+   ]
   },
   {
    "id": "d2b4c222e4",
@@ -264,7 +344,7 @@
    "img": "d2b4c222e4",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%A5%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D1%8B%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D1%8F%D0%B6_%28%D0%BB%D0%B5%D1%82%D0%BE%29.jpg/1920px-%D0%A5%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D1%8B%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D1%8F%D0%B6_%28%D0%BB%D0%B5%D1%82%D0%BE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Алексей Чернышев, Wikimedia Commons, CC BY-SA 4.0",
+   "img_credito": "Алексей Чернышев1, Wikimedia Commons, CC BY-SA 4.0",
    "galeria": [
     {
      "img": "d2b4c222e4-2",
