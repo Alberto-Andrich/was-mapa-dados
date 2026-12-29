@@ -1,0 +1,597 @@
+{
+ "stefansson-amundsen-friendly-arctic": {
+  "v": {
+   "globo": [
+    -172,
+    68
+   ],
+   "gz": 1.0
+  },
+  "cap": {
+   "pt": "De Nome, no Alasca, à ilha Wrangel, em setembro de 1921. A linha é simplificada.",
+   "en": "From Nome, Alaska, to Wrangel Island, in September 1921. The line is simplified.",
+   "es": "De Nome, en Alaska, a la isla de Wrangel, en septiembre de 1921. La línea es simplificada.",
+   "fr": "De Nome, en Alaska, à l’île Wrangel, en septembre 1921. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    71.1,
+    -179.6,
+    "poi",
+    {
+     "pt": "Ilha Wrangel",
+     "en": "Wrangel Island",
+     "es": "Isla de Wrangel",
+     "fr": "Île Wrangel"
+    },
+    {
+     "pt": "1921 a 1923",
+     "en": "1921 to 1923",
+     "es": "1921 a 1923",
+     "fr": "1921 à 1923"
+    },
+    {
+     "pt": "Cinco pessoas chegaram com comida para seis meses. Ada Blackjack foi a única a ser resgatada, em 20 de agosto de 1923. O ponto marca a ilha, não o acampamento.",
+     "en": "Five people arrived with food for six months. Ada Blackjack was the only one rescued, on 20 August 1923. The point marks the island, not the camp.",
+     "es": "Cinco personas llegaron con comida para seis meses. Ada Blackjack fue la única rescatada, el 20 de agosto de 1923. El punto marca la isla, no el campamento.",
+     "fr": "Cinq personnes arrivèrent avec six mois de vivres. Ada Blackjack fut la seule secourue, le 20 août 1923. Le point marque l’île, pas le campement."
+    }
+   ],
+   [
+    64.5,
+    -165.4,
+    "cid",
+    {
+     "pt": "Nome, Alasca",
+     "en": "Nome, Alaska",
+     "es": "Nome, Alaska",
+     "fr": "Nome, Alaska"
+    },
+    {
+     "pt": "9 de setembro de 1921",
+     "en": "9 September 1921",
+     "es": "9 de septiembre de 1921",
+     "fr": "9 septembre 1921"
+    },
+    {
+     "pt": "De onde o grupo partiu. Ada cresceu aqui, numa escola de missão.",
+     "en": "Where the party set out. Ada grew up here, in a mission school.",
+     "es": "De donde partió el grupo. Ada creció aquí, en una escuela de misión.",
+     "fr": "D’où partit le groupe. Ada grandit ici, dans une école de mission."
+    }
+   ],
+   [
+    70.9808,
+    -178.4908,
+    "poi",
+    {
+     "pt": "Ushakovskoye",
+     "en": "Ushakovskoye",
+     "es": "Ushakovskoye",
+     "fr": "Ushakovskoye"
+    },
+    {
+     "pt": "1926",
+     "en": "1926",
+     "es": "1926",
+     "fr": "1926"
+    },
+    {
+     "pt": "A colônia soviética fundada em agosto de 1926, com umas 60 pessoas. Foi deixada nos anos 1990.",
+     "en": "The Soviet settlement founded in August 1926, with some 60 people. It was abandoned in the 1990s.",
+     "es": "La colonia soviética fundada en agosto de 1926, con unas 60 personas. Fue abandonada en los años noventa.",
+     "fr": "La colonie soviétique fondée en août 1926, avec une soixantaine de personnes. Elle fut abandonnée dans les années 1990."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -165.4,
+      64.5
+     ],
+     [
+      -179.6,
+      71.1
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem de 1921",
+     "en": "The 1921 voyage",
+     "es": "El viaje de 1921",
+     "fr": "Le voyage de 1921"
+    },
+    {
+     "pt": "Linha simplificada. O navio parou antes na costa da Sibéria.",
+     "en": "Simplified line. The ship first called on the Siberian coast.",
+     "es": "Línea simplificada. El barco paró antes en la costa de Siberia.",
+     "fr": "Ligne simplifiée. Le navire fit d’abord escale sur la côte sibérienne."
+    },
+    [
+     1,
+     0
+    ]
+   ]
+  ]
+ },
+ "takaki-mori-beriberi": {
+  "v": {
+   "globo": [
+    -160,
+    0
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "A volta pelo Pacífico feita pelo Ryujo e repetida pelo Tsukuba. As fontes dão os países, não todos os portos: as posições são aproximadas.",
+   "en": "The Pacific circuit sailed by the Ryujo and repeated by the Tsukuba. The sources give the countries, not every port: the positions are approximate.",
+   "es": "La vuelta por el Pacífico del Ryujo, repetida por el Tsukuba. Las fuentes dan los países, no todos los puertos: las posiciones son aproximadas.",
+   "fr": "Le tour du Pacifique du Ryujo, refait par le Tsukuba. Les sources donnent les pays, pas tous les ports : les positions sont approximatives."
+  },
+  "pts": [
+   [
+    35.68,
+    139.77,
+    "cid",
+    {
+     "pt": "Tóquio (Shinagawa)",
+     "en": "Tokyo (Shinagawa)",
+     "es": "Tokio (Shinagawa)",
+     "fr": "Tokyo (Shinagawa)"
+    },
+    {
+     "pt": "3 de fevereiro de 1884",
+     "en": "3 February 1884",
+     "es": "3 de febrero de 1884",
+     "fr": "3 février 1884"
+    },
+    {
+     "pt": "Partida do Tsukuba, com 333 homens e outro cardápio. Voltou em 16 de novembro sem nenhuma morte por beribéri. O ponto marca o centro de Tóquio.",
+     "en": "The Tsukuba sails with 333 men and a different menu. She returned on 16 November without a single death from beriberi. The point marks central Tokyo.",
+     "es": "Salida del Tsukuba, con 333 hombres y otro menú. Volvió el 16 de noviembre sin ninguna muerte por beriberi. El punto marca el centro de Tokio.",
+     "fr": "Départ du Tsukuba, avec 333 hommes et un autre menu. Il rentra le 16 novembre sans un seul mort du béribéri. Le point marque le centre de Tokyo."
+    }
+   ],
+   [
+    -41.0,
+    174.0,
+    "poi",
+    {
+     "pt": "Nova Zelândia (aprox.)",
+     "en": "New Zealand (approx.)",
+     "es": "Nueva Zelanda (aprox.)",
+     "fr": "Nouvelle-Zélande (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto marca o país, não o porto.",
+     "en": "A stop for both ships. The point marks the country, not the port.",
+     "es": "Escala de los dos barcos. El punto marca el país, no el puerto.",
+     "fr": "Escale des deux navires. Le point marque le pays, pas le port."
+    }
+   ],
+   [
+    -33.05,
+    -71.63,
+    "poi",
+    {
+     "pt": "Chile (aprox.)",
+     "en": "Chile (approx.)",
+     "es": "Chile (aprox.)",
+     "fr": "Chili (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto fica em Valparaíso, só como referência.",
+     "en": "A stop for both ships. The point is at Valparaíso, for reference only.",
+     "es": "Escala de los dos barcos. El punto está en Valparaíso, solo como referencia.",
+     "fr": "Escale des deux navires. Le point est à Valparaíso, à titre de repère."
+    }
+   ],
+   [
+    -12.05,
+    -77.15,
+    "poi",
+    {
+     "pt": "Peru (aprox.)",
+     "en": "Peru (approx.)",
+     "es": "Perú (aprox.)",
+     "fr": "Pérou (approx.)"
+    },
+    null,
+    {
+     "pt": "Escala dos dois navios. O ponto fica em Callao, só como referência.",
+     "en": "A stop for both ships. The point is at Callao, for reference only.",
+     "es": "Escala de los dos barcos. El punto está en El Callao, solo como referencia.",
+     "fr": "Escale des deux navires. Le point est à Callao, à titre de repère."
+    }
+   ],
+   [
+    21.31,
+    -157.86,
+    "poi",
+    {
+     "pt": "Havaí (aprox.)",
+     "en": "Hawaii (approx.)",
+     "es": "Hawái (aprox.)",
+     "fr": "Hawaï (approx.)"
+    },
+    {
+     "pt": "1883",
+     "en": "1883",
+     "es": "1883",
+     "fr": "1883"
+    },
+    {
+     "pt": "O Ryujo parou aqui com gente demais doente para seguir. Com carne e verdura nas refeições, os homens se recuperaram.",
+     "en": "The Ryujo halted here with too many men too ill to go on. With meat and vegetables in their meals, they recovered.",
+     "es": "El Ryujo se detuvo aquí con demasiados enfermos para seguir. Con carne y verduras en las comidas, los hombres se recuperaron.",
+     "fr": "Le Ryujo s’arrêta ici avec trop de malades pour continuer. Avec de la viande et des légumes aux repas, les hommes se rétablirent."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      139.77,
+      35.68
+     ],
+     [
+      174.0,
+      -41.0
+     ],
+     [
+      180,
+      -40.6
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      -180,
+      -40.6
+     ],
+     [
+      -71.63,
+      -33.05
+     ],
+     [
+      -77.15,
+      -12.05
+     ],
+     [
+      -157.86,
+      21.31
+     ],
+     [
+      -180,
+      26.4
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      180,
+      26.4
+     ],
+     [
+      139.77,
+      35.68
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A rota dos dois navios",
+     "en": "The route of both ships",
+     "es": "La ruta de los dos barcos",
+     "fr": "La route des deux navires"
+    },
+    {
+     "pt": "Do Japão ao Japão, passando por Nova Zelândia, Chile, Peru e Havaí. Linha simplificada.",
+     "en": "From Japan to Japan by way of New Zealand, Chile, Peru and Hawaii. Simplified line.",
+     "es": "De Japón a Japón, por Nueva Zelanda, Chile, Perú y Hawái. Línea simplificada.",
+     "fr": "Du Japon au Japon, par la Nouvelle-Zélande, le Chili, le Pérou et Hawaï. Ligne simplifiée."
+    },
+    [
+     0
+    ]
+   ]
+  ]
+ },
+ "darwin-murray-coral-atolls": {
+  "v": {
+   "globo": [
+    170,
+    2
+   ],
+   "gz": 0.9
+  },
+  "cap": {
+   "pt": "Os dois atóis perfurados e a ilha para onde o povo de Enewetak foi levado.",
+   "en": "The two atolls that were drilled, and the one where the people of Enewetak were taken.",
+   "es": "Los dos atolones perforados y el lugar adonde llevaron al pueblo de Enewetak.",
+   "fr": "Les deux atolls forés et celui où fut emmené le peuple d’Enewetak."
+  },
+  "pts": [
+   [
+    -8.5156,
+    179.2008,
+    "poi",
+    {
+     "pt": "Funafuti, Tuvalu",
+     "en": "Funafuti, Tuvalu",
+     "es": "Funafuti, Tuvalu",
+     "fr": "Funafuti, Tuvalu"
+    },
+    {
+     "pt": "1896 a 1898",
+     "en": "1896 to 1898",
+     "es": "1896 a 1898",
+     "fr": "1896 à 1898"
+    },
+    {
+     "pt": "Te Vili o Tavita, a broca de David. O furo parou a 340 metros, ainda no coral.",
+     "en": "Te Vili o Tavita, David’s Drill. The hole stopped at 340 metres, still in coral.",
+     "es": "Te Vili o Tavita, el taladro de David. La perforación se detuvo a 340 metros, aún en coral.",
+     "fr": "Te Vili o Tavita, la foreuse de David. Le forage s’arrêta à 340 mètres, toujours dans le corail."
+    }
+   ],
+   [
+    11.5,
+    162.3333,
+    "poi",
+    {
+     "pt": "Enewetak, ilhas Marshall",
+     "en": "Enewetak, Marshall Islands",
+     "es": "Enewetak, islas Marshall",
+     "fr": "Enewetak, îles Marshall"
+    },
+    {
+     "pt": "1952",
+     "en": "1952",
+     "es": "1952",
+     "fr": "1952"
+    },
+    {
+     "pt": "Sob a ilha de Parry, a sonda achou basalto depois de 1.267 metros de calcário. O ponto marca o atol.",
+     "en": "Beneath Parry Island, the drill found basalt under 1,267 metres of limestone. The point marks the atoll.",
+     "es": "Bajo la isla de Parry, la sonda encontró basalto tras 1267 metros de caliza. El punto marca el atolón.",
+     "fr": "Sous l’île de Parry, la sonde trouva du basalte après 1 267 mètres de calcaire. Le point marque l’atoll."
+    }
+   ],
+   [
+    9.8222,
+    160.9,
+    "poi",
+    {
+     "pt": "Ujelang",
+     "en": "Ujelang",
+     "es": "Ujelang",
+     "fr": "Ujelang"
+    },
+    {
+     "pt": "1947 a 1980",
+     "en": "1947 to 1980",
+     "es": "1947 a 1980",
+     "fr": "1947 à 1980"
+    },
+    {
+     "pt": "Para cá foram levadas cerca de 150 pessoas de Enewetak, em dezembro de 1947, antes das bombas.",
+     "en": "About 150 people from Enewetak were brought here in December 1947, before the bombs.",
+     "es": "Aquí llevaron a unas 150 personas de Enewetak, en diciembre de 1947, antes de las bombas.",
+     "fr": "Environ 150 personnes d’Enewetak furent amenées ici en décembre 1947, avant les bombes."
+    }
+   ]
+  ]
+ },
+ "vital-brazil-calmette-antivenom": {
+  "v": {
+   "globo": [
+    -47.6,
+    -23.2
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Do consultório no interior ao instituto na capital.",
+   "en": "From the country practice to the institute in the state capital.",
+   "es": "Del consultorio en el interior al instituto en la capital.",
+   "fr": "Du cabinet de campagne à l’institut de la capitale."
+  },
+  "pts": [
+   [
+    -23.5664,
+    -46.7187,
+    "poi",
+    {
+     "pt": "Instituto Butantan, São Paulo",
+     "en": "Butantan Institute, São Paulo",
+     "es": "Instituto Butantan, São Paulo",
+     "fr": "Institut Butantan, São Paulo"
+    },
+    {
+     "pt": "desde 1901",
+     "en": "since 1901",
+     "es": "desde 1901",
+     "fr": "depuis 1901"
+    },
+    {
+     "pt": "Vital Brazil foi o primeiro diretor. As cobras chegavam de trem, em caixas de madeira, e o soro voltava pelo mesmo caminho.",
+     "en": "Vital Brazil was the first director. Snakes arrived by train in wooden boxes, and serum went back in return.",
+     "es": "Vital Brazil fue el primer director. Las serpientes llegaban en tren, en cajas de madera, y a cambio salía el suero.",
+     "fr": "Vital Brazil en fut le premier directeur. Les serpents arrivaient par le train, dans des caisses en bois, et le sérum repartait en échange."
+    }
+   ],
+   [
+    -22.8858,
+    -48.445,
+    "cid",
+    {
+     "pt": "Botucatu",
+     "en": "Botucatu",
+     "es": "Botucatu",
+     "fr": "Botucatu"
+    },
+    {
+     "pt": "1895",
+     "en": "1895",
+     "es": "1895",
+     "fr": "1895"
+    },
+    {
+     "pt": "Aqui Vital Brazil atendia lavradores picados por cobra e montou um pequeno laboratório em casa.",
+     "en": "Here Vital Brazil treated farm workers bitten by snakes and set up a small laboratory at home.",
+     "es": "Aquí Vital Brazil atendía a campesinos mordidos por serpientes y montó un pequeño laboratorio en casa.",
+     "fr": "Ici, Vital Brazil soignait des cultivateurs mordus par des serpents et installa un petit laboratoire chez lui."
+    }
+   ]
+  ]
+ },
+ "goodall-oakley-tool-makers": {
+  "v": {
+   "globo": [
+    29.63,
+    -4.77
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Gombe, à beira do lago Tanganica, na Tanzânia.",
+   "en": "Gombe, on the shore of Lake Tanganyika, in Tanzania.",
+   "es": "Gombe, a orillas del lago Tanganica, en Tanzania.",
+   "fr": "Gombe, au bord du lac Tanganyika, en Tanzanie."
+  },
+  "pts": [
+   [
+    -4.67,
+    29.63,
+    "poi",
+    {
+     "pt": "Parque Nacional de Gombe",
+     "en": "Gombe National Park",
+     "es": "Parque Nacional de Gombe",
+     "fr": "Parc national de Gombe"
+    },
+    {
+     "pt": "1960",
+     "en": "1960",
+     "es": "1960",
+     "fr": "1960"
+    },
+    {
+     "pt": "Aqui Jane Goodall viu David Greybeard pescar cupins com uma haste de capim. O ponto marca o parque, não o cupinzeiro.",
+     "en": "Here Jane Goodall saw David Greybeard fish for termites with a stem of grass. The point marks the park, not the mound.",
+     "es": "Aquí Jane Goodall vio a David Greybeard sacar termitas con un tallo de hierba. El punto marca el parque, no el termitero.",
+     "fr": "Ici, Jane Goodall vit David Greybeard pêcher des termites avec une tige d’herbe. Le point marque le parc, pas la termitière."
+    }
+   ]
+  ]
+ },
+ "newton-einstein-sobral-eclipse": {
+  "v": {
+   "globo": [
+    -16,
+    -1
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Os dois lugares de onde os britânicos fotografaram o mesmo eclipse, em 29 de maio de 1919.",
+   "en": "The two places from which the British photographed the same eclipse, on 29 May 1919.",
+   "es": "Los dos lugares desde los que los británicos fotografiaron el mismo eclipse, el 29 de mayo de 1919.",
+   "fr": "Les deux lieux d’où les Britanniques photographièrent la même éclipse, le 29 mai 1919."
+  },
+  "pts": [
+   [
+    -3.6861,
+    -40.3497,
+    "cid",
+    {
+     "pt": "Sobral, Ceará",
+     "en": "Sobral, Brazil",
+     "es": "Sobral, Brasil",
+     "fr": "Sobral, Brésil"
+    },
+    {
+     "pt": "29 de maio de 1919",
+     "en": "29 May 1919",
+     "es": "29 de mayo de 1919",
+     "fr": "29 mai 1919"
+    },
+    {
+     "pt": "Crommelin e Davidson fizeram aqui as melhores placas. O desvio deu 1,98 segundo de arco.",
+     "en": "Crommelin and Davidson took the best plates here. The shift came to 1.98 arcseconds.",
+     "es": "Crommelin y Davidson hicieron aquí las mejores placas. El desvío dio 1,98 segundos de arco.",
+     "fr": "Crommelin et Davidson firent ici les meilleures plaques. L’écart fut de 1,98 seconde d’arc."
+    }
+   ],
+   [
+    1.617,
+    7.4,
+    "poi",
+    {
+     "pt": "Ilha do Príncipe",
+     "en": "Príncipe Island",
+     "es": "Isla de Príncipe",
+     "fr": "Île de Principe"
+    },
+    {
+     "pt": "29 de maio de 1919",
+     "en": "29 May 1919",
+     "es": "29 de mayo de 1919",
+     "fr": "29 mai 1919"
+    },
+    {
+     "pt": "Eddington pegou nuvens na fazenda Sundy, no norte da ilha. O desvio deu 1,61, com margem grande. O ponto marca a ilha.",
+     "en": "Eddington met with cloud on the Sundy estate, in the north of the island. The shift came to 1.61, with a wide margin. The point marks the island.",
+     "es": "Eddington encontró nubes en la finca Sundy, al norte de la isla. El desvío dio 1,61, con un margen grande. El punto marca la isla.",
+     "fr": "Eddington eut des nuages à la plantation Sundy, au nord de l’île. L’écart fut de 1,61, avec une grande marge. Le point marque l’île."
+    }
+   ]
+  ]
+ }
+}

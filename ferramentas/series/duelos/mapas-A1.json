@@ -1,0 +1,459 @@
+{
+ "macleay-merian-bird-eating-spider": {
+  "v": {
+   "globo": [
+    -60,
+    5
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "Do Suriname de Merian a Cametá, onde Bates viu a cena, com as duas paradas de MacLeay.",
+   "en": "From Merian’s Suriname to Cametá, where Bates saw the scene, with MacLeay’s two stops.",
+   "es": "Del Surinam de Merian a Cametá, donde Bates vio la escena, con las dos paradas de MacLeay.",
+   "fr": "Du Suriname de Merian à Cametá, où Bates vit la scène, avec les deux étapes de MacLeay."
+  },
+  "pts": [
+   [
+    -2.2439,
+    -49.4958,
+    "cid",
+    {
+     "pt": "Cametá, Pará",
+     "en": "Cametá, Pará",
+     "es": "Cametá, Pará",
+     "fr": "Cametá, Pará"
+    },
+    {
+     "pt": "junho de 1849",
+     "en": "June 1849",
+     "es": "junio de 1849",
+     "fr": "juin 1849"
+    },
+    {
+     "pt": "Henry Bates vê uma caranguejeira com dois passarinhos numa teia, na fenda de um tronco. O ponto marca a cidade.",
+     "en": "Henry Bates sees a tarantula with two small birds in a web across a crack in a tree trunk. The point marks the town.",
+     "es": "Henry Bates ve una tarántula con dos pajaritos en una tela, en la grieta de un tronco. El punto marca la ciudad.",
+     "fr": "Henry Bates voit une mygale et deux petits oiseaux dans une toile, sur la fente d’un tronc. Le point marque la ville."
+    }
+   ],
+   [
+    5.852,
+    -55.204,
+    "cid",
+    {
+     "pt": "Suriname (aprox.)",
+     "en": "Suriname (approx.)",
+     "es": "Surinam (aprox.)",
+     "fr": "Suriname (approx.)"
+    },
+    {
+     "pt": "1699 a 1701",
+     "en": "1699 to 1701",
+     "es": "1699 a 1701",
+     "fr": "1699 à 1701"
+    },
+    {
+     "pt": "Merian estuda insetos com a filha Dorothea, com ajuda de indígenas e de pessoas escravizadas. O ponto marca Paramaribo, não o lugar da aranha.",
+     "en": "Merian studies insects with her daughter Dorothea, helped by Indigenous and enslaved people. The point marks Paramaribo, not where the spider was.",
+     "es": "Merian estudia insectos con su hija Dorothea, con ayuda de indígenas y de personas esclavizadas. El punto marca Paramaribo, no el lugar de la araña.",
+     "fr": "Merian étudie les insectes avec sa fille Dorothea, aidée par des Autochtones et des personnes réduites en esclavage. Le point marque Paramaribo, non le lieu de l’araignée."
+    }
+   ],
+   [
+    23.137,
+    -82.351,
+    "cid",
+    {
+     "pt": "Havana, Cuba",
+     "en": "Havana, Cuba",
+     "es": "La Habana, Cuba",
+     "fr": "La Havane, Cuba"
+    },
+    null,
+    {
+     "pt": "MacLeay foi diplomata aqui. Em Cuba, pôs um beija-flor machucado na toca de uma caranguejeira, e ela recuou. A fonte não diz em que lugar da ilha.",
+     "en": "MacLeay was a diplomat here. In Cuba he put an injured hummingbird into a tarantula’s burrow, and it backed away. The source does not say where on the island.",
+     "es": "MacLeay fue diplomático aquí. En Cuba puso un colibrí herido en la madriguera de una tarántula, y ella retrocedió. La fuente no dice en qué lugar de la isla.",
+     "fr": "MacLeay fut diplomate ici. À Cuba, il mit un colibri blessé dans le terrier d’une mygale, qui recula. La source ne dit pas où dans l’île."
+    }
+   ],
+   [
+    -33.868,
+    151.207,
+    "cid",
+    {
+     "pt": "Sydney, Austrália",
+     "en": "Sydney, Australia",
+     "es": "Sídney, Australia",
+     "fr": "Sydney, Australie"
+    },
+    {
+     "pt": "1840 e 1841",
+     "en": "1840 and 1841",
+     "es": "1840 y 1841",
+     "fr": "1840 et 1841"
+    },
+    {
+     "pt": "No jardim da família, em Elizabeth Bay, MacLeay viu outra aranha, de teia, com um filhote de pássaro. O ponto marca a cidade.",
+     "en": "In the family garden at Elizabeth Bay, MacLeay saw a different spider, a web builder, with a young bird. The point marks the city.",
+     "es": "En el jardín de la familia, en Elizabeth Bay, MacLeay vio otra araña, de tela, con una cría de pájaro. El punto marca la ciudad.",
+     "fr": "Dans le jardin familial, à Elizabeth Bay, MacLeay vit une autre araignée, une tisseuse, avec un oisillon. Le point marque la ville."
+    }
+   ]
+  ]
+ },
+ "hall-caton-thompson-great-zimbabwe": {
+  "v": {
+   "globo": [
+    29.5,
+    -23
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A cidade de pedra e o lugar onde o resultado da escavação foi contado.",
+   "en": "The stone city and the place where the result of the dig was announced.",
+   "es": "La ciudad de piedra y el lugar donde se contó el resultado de la excavación.",
+   "fr": "La cité de pierre et le lieu où le résultat de la fouille fut annoncé."
+  },
+  "pts": [
+   [
+    -20.27,
+    30.93,
+    "poi",
+    {
+     "pt": "Grande Zimbábue",
+     "en": "Great Zimbabwe",
+     "es": "Gran Zimbabue",
+     "fr": "Grand Zimbabwe"
+    },
+    {
+     "pt": "1902 a 1929",
+     "en": "1902 to 1929",
+     "es": "1902 a 1929",
+     "fr": "1902 à 1929"
+    },
+    {
+     "pt": "Hall jogou fora de um a quase quatro metros de terra. Em 1929, Caton-Thompson escavou camada por camada o que restava.",
+     "en": "Hall threw away between one and nearly four metres of soil. In 1929 Caton-Thompson excavated what was left, layer by layer.",
+     "es": "Hall tiró entre uno y casi cuatro metros de tierra. En 1929, Caton-Thompson excavó capa por capa lo que quedaba.",
+     "fr": "Hall jeta entre un et presque quatre mètres de terre. En 1929, Caton-Thompson fouilla couche après couche ce qui restait."
+    }
+   ],
+   [
+    -26.2,
+    28.05,
+    "cid",
+    {
+     "pt": "Joanesburgo",
+     "en": "Johannesburg",
+     "es": "Johannesburgo",
+     "fr": "Johannesburg"
+    },
+    {
+     "pt": "agosto de 1929",
+     "en": "August 1929",
+     "es": "agosto de 1929",
+     "fr": "août 1929"
+    },
+    {
+     "pt": "Caton-Thompson conta que a cidade é africana e medieval. Raymond Dart protesta e sai da sala.",
+     "en": "Caton-Thompson announces that the city is African and medieval. Raymond Dart protests and leaves the room.",
+     "es": "Caton-Thompson cuenta que la ciudad es africana y medieval. Raymond Dart protesta y sale de la sala.",
+     "fr": "Caton-Thompson annonce que la ville est africaine et médiévale. Raymond Dart proteste et quitte la salle."
+    }
+   ]
+  ]
+ },
+ "sharp-finney-piailug-hokulea": {
+  "v": {
+   "globo": [
+    -165,
+    3
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A viagem da Hōkūleʻa em 1976, de Maui a Papeete. A rota é simplificada.",
+   "en": "Hōkūleʻa’s 1976 voyage from Maui to Papeete. The route is simplified.",
+   "es": "El viaje de la Hōkūleʻa en 1976, de Maui a Papeete. La ruta es simplificada.",
+   "fr": "Le voyage de Hōkūleʻa en 1976, de Maui à Papeete. L’itinéraire est simplifié."
+  },
+  "pts": [
+   [
+    21.01,
+    -156.64,
+    "poi",
+    {
+     "pt": "Honolua Bay, Maui",
+     "en": "Honolua Bay, Maui",
+     "es": "Honolua Bay, Maui",
+     "fr": "Honolua Bay, Maui"
+    },
+    {
+     "pt": "1º de maio de 1976",
+     "en": "1 May 1976",
+     "es": "1 de mayo de 1976",
+     "fr": "1er mai 1976"
+    },
+    {
+     "pt": "A canoa parte guiada por Mau Piailug, sem instrumentos.",
+     "en": "The canoe leaves, guided by Mau Piailug without instruments.",
+     "es": "La canoa parte guiada por Mau Piailug, sin instrumentos.",
+     "fr": "La pirogue part, guidée par Mau Piailug sans instruments."
+    }
+   ],
+   [
+    -14.88,
+    -148.7,
+    "poi",
+    {
+     "pt": "Mataiva",
+     "en": "Mataiva",
+     "es": "Mataiva",
+     "fr": "Mataiva"
+    },
+    {
+     "pt": "1º de junho de 1976",
+     "en": "1 June 1976",
+     "es": "1 de junio de 1976",
+     "fr": "1er juin 1976"
+    },
+    {
+     "pt": "A primeira terra. As andorinhas-do-mar brancas avisaram antes que ela aparecesse.",
+     "en": "The first land. White terns gave notice before it came into view.",
+     "es": "La primera tierra. Los charranes blancos avisaron antes de que apareciera.",
+     "fr": "La première terre. Les sternes blanches l’annoncèrent avant qu’on la voie."
+    }
+   ],
+   [
+    -17.53,
+    -149.57,
+    "cid",
+    {
+     "pt": "Papeete, Taiti",
+     "en": "Papeete, Tahiti",
+     "es": "Papeete, Tahití",
+     "fr": "Papeete, Tahiti"
+    },
+    {
+     "pt": "4 de junho de 1976",
+     "en": "4 June 1976",
+     "es": "4 de junio de 1976",
+     "fr": "4 juin 1976"
+    },
+    {
+     "pt": "Chegada, 34 dias depois da partida, diante de mais de 17 mil pessoas.",
+     "en": "Arrival, 34 days after leaving, before more than 17,000 people.",
+     "es": "Llegada, 34 días después de partir, ante más de 17.000 personas.",
+     "fr": "Arrivée, 34 jours après le départ, devant plus de 17 000 personnes."
+    }
+   ],
+   [
+    7.36,
+    147.04,
+    "poi",
+    {
+     "pt": "Satawal, Micronésia",
+     "en": "Satawal, Micronesia",
+     "es": "Satawal, Micronesia",
+     "fr": "Satawal, Micronésie"
+    },
+    null,
+    {
+     "pt": "A ilha de Mau Piailug, onde a navegação à moda antiga continuava viva.",
+     "en": "Mau Piailug’s island, where the old way of navigating was still alive.",
+     "es": "La isla de Mau Piailug, donde la navegación a la antigua seguía viva.",
+     "fr": "L’île de Mau Piailug, où la navigation à l’ancienne vivait encore."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -156.64,
+      21.01
+     ],
+     [
+      -148.7,
+      -14.88
+     ],
+     [
+      -149.57,
+      -17.53
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A viagem de 1976 (simplificada)",
+     "en": "The 1976 voyage (simplified)",
+     "es": "El viaje de 1976 (simplificado)",
+     "fr": "Le voyage de 1976 (simplifié)"
+    },
+    {
+     "pt": "34 dias de Maui a Papeete, com um dia e meio de parada em Mataiva.",
+     "en": "34 days from Maui to Papeete, with a day and a half at Mataiva.",
+     "es": "34 días de Maui a Papeete, con día y medio de parada en Mataiva.",
+     "fr": "34 jours de Maui à Papeete, avec un jour et demi d’escale à Mataiva."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "peixoto-chagas-lassance": {
+  "v": {
+   "globo": [
+    -44.6,
+    -20.2
+   ],
+   "gz": 2.4
+  },
+  "cap": {
+   "pt": "Lassance, onde a doença foi descoberta, o Rio, onde a discutiram, e Bambuí, onde a contaram.",
+   "en": "Lassance, where the disease was discovered, Rio, where it was argued over, and Bambuí, where it was counted.",
+   "es": "Lassance, donde se descubrió la enfermedad, Río, donde la discutieron, y Bambuí, donde la contaron.",
+   "fr": "Lassance, où la maladie fut découverte, Rio, où l’on en débattit, et Bambuí, où on la compta."
+  },
+  "pts": [
+   [
+    -17.89,
+    -44.57,
+    "cid",
+    {
+     "pt": "Lassance",
+     "en": "Lassance",
+     "es": "Lassance",
+     "fr": "Lassance"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Carlos Chagas encontra o parasita no sangue de uma criança com febre. Em 1923, a Academia não aceitou o convite para voltar.",
+     "en": "Carlos Chagas finds the parasite in the blood of a child with a fever. In 1923 the Academy did not take up the invitation to return.",
+     "es": "Carlos Chagas encuentra el parásito en la sangre de una niña con fiebre. En 1923, la Academia no aceptó la invitación a volver.",
+     "fr": "Carlos Chagas trouve le parasite dans le sang d’une enfant fiévreuse. En 1923, l’Académie n’accepta pas l’invitation à y retourner."
+    }
+   ],
+   [
+    -22.91,
+    -43.2,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1922 e 1923",
+     "en": "1922 and 1923",
+     "es": "1922 y 1923",
+     "fr": "1922 et 1923"
+    },
+    {
+     "pt": "Na Academia Nacional de Medicina, Peixoto ironiza a descoberta, e a comissão deixa em aberto o número de doentes.",
+     "en": "At the National Academy of Medicine, Peixoto mocks the discovery, and the commission leaves the number of patients open.",
+     "es": "En la Academia Nacional de Medicina, Peixoto ironiza sobre el hallazgo, y la comisión deja abierto el número de enfermos.",
+     "fr": "À l’Académie nationale de médecine, Peixoto ironise sur la découverte, et la commission laisse ouvert le nombre de malades."
+    }
+   ],
+   [
+    -20.01,
+    -45.98,
+    "cid",
+    {
+     "pt": "Bambuí",
+     "en": "Bambuí",
+     "es": "Bambuí",
+     "fr": "Bambuí"
+    },
+    {
+     "pt": "1943 a 1950",
+     "en": "1943 to 1950",
+     "es": "1943 a 1950",
+     "fr": "1943 à 1950"
+    },
+    {
+     "pt": "Emmanuel Dias abre um posto. De 1.290 pessoas examinadas, seis em cada dez dão positivo.",
+     "en": "Emmanuel Dias opens a post. Of 1,290 people tested, six in ten are positive.",
+     "es": "Emmanuel Dias abre un puesto. De 1.290 personas examinadas, seis de cada diez dan positivo.",
+     "fr": "Emmanuel Dias ouvre un poste. Sur 1 290 personnes examinées, six sur dix sont positives."
+    }
+   ]
+  ]
+ },
+ "heezen-cousteau-tharp-atlantic-rift": {
+  "v": {
+   "globo": [
+    -50,
+    37
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A mesa de Marie Tharp, perto de Nova York, e o vale que ela viu no papel.",
+   "en": "Marie Tharp’s table, near New York, and the valley she saw on paper.",
+   "es": "La mesa de Marie Tharp, cerca de Nueva York, y el valle que vio en el papel.",
+   "fr": "La table de Marie Tharp, près de New York, et la vallée qu’elle vit sur le papier."
+  },
+  "pts": [
+   [
+    37.0,
+    -32.0,
+    "poi",
+    {
+     "pt": "O vale no meio do Atlântico (aprox.)",
+     "en": "The valley in the middle of the Atlantic (approx.)",
+     "es": "El valle en medio del Atlántico (aprox.)",
+     "fr": "La vallée au milieu de l’Atlantique (approx.)"
+    },
+    {
+     "pt": "1952 e 1959",
+     "en": "1952 and 1959",
+     "es": "1952 y 1959",
+     "fr": "1952 et 1959"
+    },
+    {
+     "pt": "Tharp viu o vale em seis travessias. Cousteau o filmou. Ele corre por milhares de quilômetros: o ponto marca só um trecho.",
+     "en": "Tharp saw the valley on six crossings. Cousteau filmed it. It runs for thousands of kilometres: the point marks only one stretch.",
+     "es": "Tharp vio el valle en seis travesías. Cousteau lo filmó. Recorre miles de kilómetros: el punto marca solo un tramo.",
+     "fr": "Tharp vit la vallée sur six traversées. Cousteau la filma. Elle court sur des milliers de kilomètres : le point n’en marque qu’un tronçon."
+    }
+   ],
+   [
+    40.7128,
+    -74.0061,
+    "cid",
+    {
+     "pt": "Nova York",
+     "en": "New York",
+     "es": "Nueva York",
+     "fr": "New York"
+    },
+    {
+     "pt": "1952 a 1959",
+     "en": "1952 to 1959",
+     "es": "1952 a 1959",
+     "fr": "1952 à 1959"
+    },
+    {
+     "pt": "Tharp trabalhava no Observatório Lamont, perto da cidade. Em 1959, Cousteau mostrou aqui o filme do vale.",
+     "en": "Tharp worked at the Lamont Observatory, near the city. In 1959 Cousteau showed his film of the valley here.",
+     "es": "Tharp trabajaba en el Observatorio Lamont, cerca de la ciudad. En 1959, Cousteau mostró aquí la película del valle.",
+     "fr": "Tharp travaillait à l’Observatoire Lamont, près de la ville. En 1959, Cousteau y montra le film de la vallée."
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,516 @@
+{
+ "harrison-maskelyne-longitude": {
+  "v": {
+   "globo": [
+    -35,
+    32
+   ],
+   "gz": 0.3
+  },
+  "cap": {
+   "pt": "A travessia do relógio H4, da Inglaterra a Barbados, em 1764. O traçado é simplificado.",
+   "en": "The voyage of the H4 watch from England to Barbados in 1764. The line is simplified.",
+   "es": "La travesía del reloj H4, de Inglaterra a Barbados, en 1764. El trazado es simplificado.",
+   "fr": "La traversée de la montre H4, d’Angleterre à la Barbade, en 1764. Le tracé est simplifié."
+  },
+  "pts": [
+   [
+    13.0969,
+    -59.6131,
+    "cid",
+    {
+     "pt": "Bridgetown, Barbados",
+     "en": "Bridgetown, Barbados",
+     "es": "Bridgetown, Barbados",
+     "fr": "Bridgetown, Barbade"
+    },
+    {
+     "pt": "13 de maio de 1764",
+     "en": "13 May 1764",
+     "es": "13 de mayo de 1764",
+     "fr": "13 mai 1764"
+    },
+    {
+     "pt": "William Harrison chega com o relógio do pai. O H4 errou cerca de 10 milhas; a Lua, cerca de 30.",
+     "en": "William Harrison arrives with his father’s watch. H4 was out by about 10 miles, the Moon by about 30.",
+     "es": "William Harrison llega con el reloj de su padre. El H4 falló por unas 10 millas; la Luna, por unas 30.",
+     "fr": "William Harrison arrive avec la montre de son père. H4 se trompa d’environ 10 milles, la Lune d’environ 30."
+    }
+   ],
+   [
+    51.4769,
+    -0.0005,
+    "poi",
+    {
+     "pt": "Observatório de Greenwich",
+     "en": "Greenwich Observatory",
+     "es": "Observatorio de Greenwich",
+     "fr": "Observatoire de Greenwich"
+    },
+    {
+     "pt": "1766",
+     "en": "1766",
+     "es": "1766",
+     "fr": "1766"
+    },
+    {
+     "pt": "Maskelyne testa o H4 por mais dez meses. O relógio vai mal, e a briga recomeça.",
+     "en": "Maskelyne tests H4 for ten more months. The watch does badly and the quarrel starts again.",
+     "es": "Maskelyne prueba el H4 otros diez meses. El reloj anda mal y la pelea vuelve a empezar.",
+     "fr": "Maskelyne teste H4 dix mois de plus. La montre se comporte mal et la dispute reprend."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -1.1,
+      50.75
+     ],
+     [
+      -16.5,
+      33.0
+     ],
+     [
+      -59.6131,
+      13.0969
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem do H4 (aproximada)",
+     "en": "The voyage of H4 (approximate)",
+     "es": "El viaje del H4 (aproximado)",
+     "fr": "Le voyage de H4 (approximatif)"
+    },
+    {
+     "pt": "De março a maio de 1764. Rota desenhada por nós, só para dar o rumo.",
+     "en": "March to May 1764. Drawn by us, only to show the direction.",
+     "es": "De marzo a mayo de 1764. Trazada por nosotros, solo para dar el rumbo.",
+     "fr": "De mars à mai 1764. Tracée par nous, pour donner la direction seulement."
+    },
+    [
+     0
+    ]
+   ]
+  ]
+ },
+ "pasteur-pouchet-spontaneous-generation": {
+  "v": {
+   "globo": [
+    3.6,
+    45.2
+   ],
+   "gz": 2.2
+  },
+  "cap": {
+   "pt": "Os lugares onde se abriram frascos de caldo, e a montanha de Pouchet.",
+   "en": "The places where flasks of broth were opened, and Pouchet’s mountain.",
+   "es": "Los lugares donde se abrieron frascos de caldo, y la montaña de Pouchet.",
+   "fr": "Les lieux où furent ouverts les ballons de bouillon, et la montagne de Pouchet."
+  },
+  "pts": [
+   [
+    45.9161,
+    6.9372,
+    "poi",
+    {
+     "pt": "Mer de Glace",
+     "en": "Mer de Glace",
+     "es": "Mer de Glace",
+     "fr": "Mer de Glace"
+    },
+    {
+     "pt": "setembro de 1860",
+     "en": "September 1860",
+     "es": "septiembre de 1860",
+     "fr": "septembre 1860"
+    },
+    {
+     "pt": "Pasteur abriu 20 frascos a uns 2.000 metros. Só um estragou.",
+     "en": "Pasteur opened 20 flasks at about 2,000 metres. Only one spoiled.",
+     "es": "Pasteur abrió 20 frascos a unos 2.000 metros. Solo uno se estropeó.",
+     "fr": "Pasteur ouvrit 20 ballons à près de 2 000 mètres. Un seul s’altéra."
+    }
+   ],
+   [
+    48.8362,
+    2.3365,
+    "poi",
+    {
+     "pt": "Observatório de Paris",
+     "en": "Paris Observatory",
+     "es": "Observatorio de París",
+     "fr": "Observatoire de Paris"
+    },
+    {
+     "pt": "1860",
+     "en": "1860",
+     "es": "1860",
+     "fr": "1860"
+    },
+    {
+     "pt": "No pátio, 11 frascos em 11 estragaram. Nos porões, um em dez.",
+     "en": "In the courtyard, 11 flasks out of 11 spoiled. In the cellars, one in ten.",
+     "es": "En el patio, 11 de 11 frascos se estropearon. En los sótanos, uno de diez.",
+     "fr": "Dans la cour, 11 ballons sur 11 s’altérèrent. Dans les caves, un sur dix."
+    }
+   ],
+   [
+    42.6322,
+    0.6578,
+    "poi",
+    {
+     "pt": "Maciço da Maladeta (aprox.)",
+     "en": "Maladeta massif (approx.)",
+     "es": "Macizo de la Maladeta (aprox.)",
+     "fr": "Massif de la Maladeta (approx.)"
+    },
+    {
+     "pt": "agosto de 1863",
+     "en": "August 1863",
+     "es": "agosto de 1863",
+     "fr": "août 1863"
+    },
+    {
+     "pt": "Pouchet, Joly e Musset levaram oito frascos com caldo de feno. Todos se encheram de vida. O ponto marca o Aneto, o pico vizinho.",
+     "en": "Pouchet, Joly and Musset took eight flasks of hay broth. All filled with life. The point marks Aneto, the neighbouring peak.",
+     "es": "Pouchet, Joly y Musset llevaron ocho frascos con caldo de heno. Todos se llenaron de vida. El punto marca el Aneto, el pico vecino.",
+     "fr": "Pouchet, Joly et Musset emportèrent huit ballons d’infusion de foin. Tous se remplirent de vie. Le point marque l’Aneto, le sommet voisin."
+    }
+   ]
+  ]
+ },
+ "buache-humboldt-casiquiare": {
+  "v": {
+   "globo": [
+    -66.5,
+    2.5
+   ],
+   "gz": 3.6
+  },
+  "cap": {
+   "pt": "O Casiquiare sai do Orinoco e corre até o Rio Negro. A linha é simplificada.",
+   "en": "The Casiquiare leaves the Orinoco and runs to the Rio Negro. The line is simplified.",
+   "es": "El Casiquiare sale del Orinoco y corre hasta el Río Negro. La línea es simplificada.",
+   "fr": "Le Casiquiare quitte l’Orénoque et coule jusqu’au Rio Negro. Le tracé est simplifié."
+  },
+  "pts": [
+   [
+    3.1403,
+    -65.8802,
+    "poi",
+    {
+     "pt": "Onde o Orinoco se divide",
+     "en": "Where the Orinoco divides",
+     "es": "Donde se divide el Orinoco",
+     "fr": "Là où l’Orénoque se divise"
+    },
+    {
+     "pt": "21 de maio de 1800",
+     "en": "21 May 1800",
+     "es": "21 de mayo de 1800",
+     "fr": "21 mai 1800"
+    },
+    {
+     "pt": "A canoa de Humboldt sai do Casiquiare e entra no Orinoco. De 20% a 30% da água do alto Orinoco vai por aqui para o Amazonas.",
+     "en": "Humboldt’s canoe leaves the Casiquiare and enters the Orinoco. Between 20% and 30% of the upper Orinoco’s water goes this way to the Amazon.",
+     "es": "La canoa de Humboldt sale del Casiquiare y entra en el Orinoco. Entre el 20% y el 30% del agua del alto Orinoco va por aquí al Amazonas.",
+     "fr": "La pirogue de Humboldt quitte le Casiquiare et entre dans l’Orénoque. De 20 % à 30 % de l’eau du haut Orénoque passe par ici vers l’Amazone."
+    }
+   ],
+   [
+    2.0012,
+    -66.5319,
+    "poi",
+    {
+     "pt": "Médio Casiquiare",
+     "en": "Middle Casiquiare",
+     "es": "Casiquiare medio",
+     "fr": "Casiquiare moyen"
+    },
+    null,
+    {
+     "pt": "Trecho do canal numa imagem de satélite de 2019. O Casiquiare tem uns 356 quilômetros.",
+     "en": "A stretch of the channel in a 2019 satellite image. The Casiquiare is about 356 kilometres long.",
+     "es": "Tramo del canal en una imagen de satélite de 2019. El Casiquiare tiene unos 356 kilómetros.",
+     "fr": "Un tronçon du canal sur une image satellite de 2019. Le Casiquiare mesure environ 356 kilomètres."
+    }
+   ],
+   [
+    1.9032,
+    -67.05,
+    "poi",
+    {
+     "pt": "San Carlos de Río Negro (aprox.)",
+     "en": "San Carlos de Río Negro (approx.)",
+     "es": "San Carlos de Río Negro (aprox.)",
+     "fr": "San Carlos de Río Negro (approx.)"
+    },
+    {
+     "pt": "10 de maio de 1800",
+     "en": "10 May 1800",
+     "es": "10 de mayo de 1800",
+     "fr": "10 mai 1800"
+    },
+    {
+     "pt": "Perto daqui, Humboldt e Bonpland seguiram para a boca do Casiquiare.",
+     "en": "Near here, Humboldt and Bonpland set off for the mouth of the Casiquiare.",
+     "es": "Cerca de aquí, Humboldt y Bonpland partieron hacia la boca del Casiquiare.",
+     "fr": "Près d’ici, Humboldt et Bonpland partirent vers l’embouchure du Casiquiare."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -67.05,
+      1.9032
+     ],
+     [
+      -66.5319,
+      2.0012
+     ],
+     [
+      -65.8802,
+      3.1403
+     ]
+    ],
+    "#3d9be0",
+    "dash",
+    {
+     "pt": "O Casiquiare (simplificado)",
+     "en": "The Casiquiare (simplified)",
+     "es": "El Casiquiare (simplificado)",
+     "fr": "Le Casiquiare (simplifié)"
+    },
+    {
+     "pt": "Humboldt subiu o canal em 11 dias. O rio de verdade faz muitas curvas.",
+     "en": "Humboldt went up the channel in 11 days. The real river winds a great deal.",
+     "es": "Humboldt remontó el canal en 11 días. El río de verdad hace muchas curvas.",
+     "fr": "Humboldt remonta le canal en 11 jours. La vraie rivière fait beaucoup de méandres."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "shipton-hunt-everest-style": {
+  "v": {
+   "globo": [
+    86.925,
+    27.988
+   ],
+   "gz": 3.4
+  },
+  "cap": {
+   "pt": "A mesma montanha, pelos dois lados: o tibetano em 1935 e o nepalês em 1953.",
+   "en": "The same mountain from both sides: the Tibetan in 1935 and the Nepalese in 1953.",
+   "es": "La misma montaña por los dos lados: el tibetano en 1935 y el nepalí en 1953.",
+   "fr": "La même montagne par ses deux versants : le tibétain en 1935, le népalais en 1953."
+  },
+  "pts": [
+   [
+    27.9883,
+    86.9253,
+    "poi",
+    {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    {
+     "pt": "1935 e 1953",
+     "en": "1935 and 1953",
+     "es": "1935 y 1953",
+     "fr": "1935 et 1953"
+    },
+    {
+     "pt": "Em 1935, Shipton parou perto dos 7.000 metros, no lado norte. Em 29 de maio de 1953, Tenzing e Hillary chegaram ao topo pelo sul, na expedição de Hunt.",
+     "en": "In 1935 Shipton stopped at about 7,000 metres on the north side. On 29 May 1953 Tenzing and Hillary reached the top from the south, on Hunt’s expedition.",
+     "es": "En 1935, Shipton se detuvo cerca de los 7.000 metros, en el lado norte. El 29 de mayo de 1953, Tenzing y Hillary llegaron a la cumbre por el sur, en la expedición de Hunt.",
+     "fr": "En 1935, Shipton s’arrêta vers 7 000 mètres, versant nord. Le 29 mai 1953, Tenzing et Hillary atteignirent le sommet par le sud, dans l’expédition de Hunt."
+    }
+   ]
+  ]
+ },
+ "evans-wace-knossos-mycenae": {
+  "v": {
+   "globo": [
+    23.6,
+    36.6
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "Os três lugares da briga: Cnossos em Creta, Micenas e Pilos no continente.",
+   "en": "The three places in the argument: Knossos on Crete, Mycenae and Pylos on the mainland.",
+   "es": "Los tres lugares de la disputa: Cnosos en Creta, Micenas y Pilos en el continente.",
+   "fr": "Les trois lieux de la querelle : Cnossos en Crète, Mycènes et Pylos sur le continent."
+  },
+  "pts": [
+   [
+    37.7303,
+    22.7575,
+    "poi",
+    {
+     "pt": "Micenas",
+     "en": "Mycenae",
+     "es": "Micenas",
+     "fr": "Mycènes"
+    },
+    {
+     "pt": "1920 a 1923",
+     "en": "1920 to 1923",
+     "es": "1920 a 1923",
+     "fr": "1920 à 1923"
+    },
+    {
+     "pt": "Wace e Winifred Lamb puseram em ordem os grandes túmulos redondos. Os mais bem-feitos eram os mais novos.",
+     "en": "Wace and Winifred Lamb put the great round tombs in order. The finest were the latest.",
+     "es": "Wace y Winifred Lamb pusieron en orden las grandes tumbas redondas. Las mejor hechas eran las más nuevas.",
+     "fr": "Wace et Winifred Lamb mirent en ordre les grandes tombes rondes. Les mieux bâties étaient les plus récentes."
+    }
+   ],
+   [
+    35.2981,
+    25.1622,
+    "poi",
+    {
+     "pt": "Cnossos",
+     "en": "Knossos",
+     "es": "Cnosos",
+     "fr": "Cnossos"
+    },
+    {
+     "pt": "1900",
+     "en": "1900",
+     "es": "1900",
+     "fr": "1900"
+    },
+    {
+     "pt": "O palácio que Evans escavou, com milhares de inscrições. Em 1952 se soube que as contas em Linear B eram em grego.",
+     "en": "The palace Evans excavated, with thousands of inscriptions. In 1952 the Linear B accounts turned out to be in Greek.",
+     "es": "El palacio que excavó Evans, con miles de inscripciones. En 1952 se supo que las cuentas en Lineal B estaban en griego.",
+     "fr": "Le palais fouillé par Evans, avec des milliers d’inscriptions. En 1952, on sut que les comptes en linéaire B étaient en grec."
+    }
+   ],
+   [
+    37.0272,
+    21.695,
+    "poi",
+    {
+     "pt": "Palácio de Nestor, Pilos",
+     "en": "Palace of Nestor, Pylos",
+     "es": "Palacio de Néstor, Pilos",
+     "fr": "Palais de Nestor, Pylos"
+    },
+    {
+     "pt": "1939",
+     "en": "1939",
+     "es": "1939",
+     "fr": "1939"
+    },
+    {
+     "pt": "Na escavação de Blegen apareceram placas com a mesma escrita de Cnossos.",
+     "en": "In Blegen’s excavation, tablets turned up in the same script as at Knossos.",
+     "es": "En la excavación de Blegen aparecieron tablillas con la misma escritura de Cnosos.",
+     "fr": "Dans la fouille de Blegen apparurent des tablettes portant la même écriture qu’à Cnossos."
+    }
+   ]
+  ]
+ },
+ "thompson-knorozov-maya-writing": {
+  "v": {
+   "globo": [
+    -90.8,
+    17.4
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "As pedras que decidiram, em Piedras Negras e Palenque, e a cidade que Knorozov visitou.",
+   "en": "The stones that settled it, at Piedras Negras and Palenque, and the city Knorozov visited.",
+   "es": "Las piedras que decidieron, en Piedras Negras y Palenque, y la ciudad que visitó Knórozov.",
+   "fr": "Les pierres qui ont tranché, à Piedras Negras et Palenque, et la cité que visita Knorozov."
+  },
+  "pts": [
+   [
+    17.1667,
+    -91.2625,
+    "poi",
+    {
+     "pt": "Piedras Negras, Guatemala",
+     "en": "Piedras Negras, Guatemala",
+     "es": "Piedras Negras, Guatemala",
+     "fr": "Piedras Negras, Guatemala"
+    },
+    {
+     "pt": "1960",
+     "en": "1960",
+     "es": "1960",
+     "fr": "1960"
+    },
+    {
+     "pt": "As datas de mais de 40 pedras cabiam em vidas humanas. Tatiana Proskouriakoff viu ali nascimentos e subidas ao trono.",
+     "en": "The dates on more than 40 stones fitted human lifetimes. Tatiana Proskouriakoff saw births and accessions there.",
+     "es": "Las fechas de más de 40 piedras cabían en vidas humanas. Tatiana Proskouriakoff vio allí nacimientos y subidas al trono.",
+     "fr": "Les dates de plus de 40 pierres tenaient dans des vies humaines. Tatiana Proskouriakoff y vit des naissances et des avènements."
+    }
+   ],
+   [
+    17.4842,
+    -92.0464,
+    "poi",
+    {
+     "pt": "Palenque, México",
+     "en": "Palenque, Mexico",
+     "es": "Palenque, México",
+     "fr": "Palenque, Mexique"
+    },
+    {
+     "pt": "dezembro de 1973",
+     "en": "December 1973",
+     "es": "diciembre de 1973",
+     "fr": "décembre 1973"
+    },
+    {
+     "pt": "Linda Schele e Peter Mathews montaram em poucas horas a sequência de seis governantes.",
+     "en": "Within hours, Linda Schele and Peter Mathews put together a sequence of six rulers.",
+     "es": "Linda Schele y Peter Mathews armaron en pocas horas la secuencia de seis gobernantes.",
+     "fr": "En quelques heures, Linda Schele et Peter Mathews reconstituèrent la suite de six souverains."
+    }
+   ],
+   [
+    17.222,
+    -89.6237,
+    "poi",
+    {
+     "pt": "Tikal, Guatemala",
+     "en": "Tikal, Guatemala",
+     "es": "Tikal, Guatemala",
+     "fr": "Tikal, Guatemala"
+    },
+    {
+     "pt": "1990 e 1991",
+     "en": "1990 and 1991",
+     "es": "1990 y 1991",
+     "fr": "1990 et 1991"
+    },
+    {
+     "pt": "Knorozov conheceu a cidade na sua primeira viagem às terras maias, quase 40 anos depois do artigo.",
+     "en": "Knorozov saw the city on his first journey to Maya country, almost 40 years after his article.",
+     "es": "Knórozov conoció la ciudad en su primer viaje a tierras mayas, casi 40 años después del artículo.",
+     "fr": "Knorozov découvrit la cité lors de son premier voyage en terre maya, près de 40 ans après son article."
+    }
+   ]
+  ]
+ }
+}

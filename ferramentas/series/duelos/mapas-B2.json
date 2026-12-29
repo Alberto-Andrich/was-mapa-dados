@@ -1,0 +1,429 @@
+{
+ "yang-guangxian-verbiest-shadow-test": {
+  "v": {
+   "globo": [
+    116.4281,
+    39.9061
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "O observatório de Pequim, onde a sombra foi medida em 27 e 29 de dezembro de 1668.",
+   "en": "The Beijing observatory, where the shadow was measured on 27 and 29 December 1668.",
+   "es": "El observatorio de Pekín, donde se midió la sombra el 27 y el 29 de diciembre de 1668.",
+   "fr": "L’observatoire de Pékin, où l’ombre fut mesurée les 27 et 29 décembre 1668."
+  },
+  "pts": [
+   [
+    39.9061,
+    116.4281,
+    "poi",
+    {
+     "pt": "Antigo Observatório de Pequim",
+     "en": "Beijing Ancient Observatory",
+     "es": "Antiguo Observatorio de Pekín",
+     "fr": "Ancien observatoire de Pékin"
+    },
+    {
+     "pt": "27 e 29 de dezembro de 1668",
+     "en": "27 and 29 December 1668",
+     "es": "27 y 29 de diciembre de 1668",
+     "fr": "27 et 29 décembre 1668"
+    },
+    {
+     "pt": "Aqui foram a primeira e a terceira prova da sombra. A segunda, no dia 28, foi num pátio do palácio imperial. Os aparelhos que se veem hoje na torre são posteriores à prova.",
+     "en": "The first and third shadow tests took place here. The second, on the 28th, was in a courtyard of the imperial palace. The instruments seen on the tower today were made after the test.",
+     "es": "Aquí fueron la primera y la tercera prueba de la sombra. La segunda, el día 28, fue en un patio del palacio imperial. Los aparatos que hoy se ven en la torre son posteriores a la prueba.",
+     "fr": "Ici eurent lieu la première et la troisième épreuve de l’ombre. La deuxième, le 28, se tint dans une cour du palais impérial. Les instruments visibles aujourd’hui sur la tour sont postérieurs."
+    }
+   ]
+  ]
+ },
+ "wilberforce-huxley-oxford-1860": {
+  "v": {
+   "globo": [
+    -1.2557,
+    51.7586
+   ],
+   "gz": 3.0
+  },
+  "cap": {
+   "pt": "O museu de Oxford onde o livro de Darwin foi discutido, em 30 de junho de 1860.",
+   "en": "The Oxford museum where Darwin’s book was debated on 30 June 1860.",
+   "es": "El museo de Oxford donde se discutió el libro de Darwin, el 30 de junio de 1860.",
+   "fr": "Le musée d’Oxford où l’on débattit du livre de Darwin, le 30 juin 1860."
+  },
+  "pts": [
+   [
+    51.7586,
+    -1.2557,
+    "poi",
+    {
+     "pt": "Museu da Universidade de Oxford",
+     "en": "Oxford University Museum",
+     "es": "Museo de la Universidad de Oxford",
+     "fr": "Musée de l’université d’Oxford"
+    },
+    {
+     "pt": "30 de junho de 1860",
+     "en": "30 June 1860",
+     "es": "30 de junio de 1860",
+     "fr": "30 juin 1860"
+    },
+    {
+     "pt": "Wilberforce, Huxley, FitzRoy e Hooker falaram na biblioteca do museu, que era novo. Hooker calculou o público entre 700 e mil pessoas.",
+     "en": "Wilberforce, Huxley, FitzRoy and Hooker spoke in the library of the museum, which was new. Hooker put the audience at between 700 and 1,000.",
+     "es": "Wilberforce, Huxley, FitzRoy y Hooker hablaron en la biblioteca del museo, que era nuevo. Hooker calculó el público entre 700 y mil personas.",
+     "fr": "Wilberforce, Huxley, FitzRoy et Hooker parlèrent dans la bibliothèque du musée, alors tout neuf. Hooker estima le public entre 700 et 1 000 personnes."
+    }
+   ]
+  ]
+ },
+ "kelvin-ramsay-age-of-the-earth": {
+  "v": {
+   "globo": [
+    -57,
+    50
+   ],
+   "gz": 0.6
+  },
+  "cap": {
+   "pt": "Da conversa na Escócia ao meteorito do Arizona que deu a idade da Terra.",
+   "en": "From the conversation in Scotland to the Arizona meteorite that gave the Earth’s age.",
+   "es": "De la conversación en Escocia al meteorito de Arizona que dio la edad de la Tierra.",
+   "fr": "De la conversation en Écosse à la météorite d’Arizona qui donna l’âge de la Terre."
+  },
+  "pts": [
+   [
+    56.4606,
+    -2.97,
+    "cid",
+    {
+     "pt": "Dundee, Escócia",
+     "en": "Dundee, Scotland",
+     "es": "Dundee, Escocia",
+     "fr": "Dundee, Écosse"
+    },
+    {
+     "pt": "1867",
+     "en": "1867",
+     "es": "1867",
+     "fr": "1867"
+    },
+    {
+     "pt": "Numa noite de congresso, Thomson, o futuro Lord Kelvin, e o geólogo Andrew Ramsay discutiram quanto tempo a Terra teve. O ponto marca a cidade.",
+     "en": "One evening during a congress, Thomson, the future Lord Kelvin, and the geologist Andrew Ramsay argued over how much time the Earth has had. The point marks the city.",
+     "es": "Una noche de congreso, Thomson, futuro Lord Kelvin, y el geólogo Andrew Ramsay discutieron cuánto tiempo ha tenido la Tierra. El punto marca la ciudad.",
+     "fr": "Un soir de congrès, Thomson, futur Lord Kelvin, et le géologue Andrew Ramsay discutèrent du temps dont la Terre a disposé. Le point marque la ville."
+    }
+   ],
+   [
+    35.0281,
+    -111.0233,
+    "poi",
+    {
+     "pt": "Cratera do meteoro, Arizona",
+     "en": "Meteor Crater, Arizona",
+     "es": "Cráter del Meteoro, Arizona",
+     "fr": "Meteor Crater, Arizona"
+    },
+    {
+     "pt": "1956",
+     "en": "1956",
+     "es": "1956",
+     "fr": "1956"
+    },
+    {
+     "pt": "Perto daqui, em Canyon Diablo, foi recolhido o meteorito cujo chumbo Clair Patterson mediu. Resultado: 4,55 bilhões de anos.",
+     "en": "Near here, at Canyon Diablo, was collected the meteorite whose lead Clair Patterson measured. Result: 4.55 billion years.",
+     "es": "Cerca de aquí, en Canyon Diablo, se recogió el meteorito cuyo plomo midió Clair Patterson. Resultado: 4.550 millones de años.",
+     "fr": "Près d’ici, à Canyon Diablo, fut ramassée la météorite dont Clair Patterson mesura le plomb. Résultat : 4,55 milliards d’années."
+    }
+   ]
+  ]
+ },
+ "werner-hutton-basalt-water-or-fire": {
+  "v": {
+   "globo": [
+    4,
+    50
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "O morro de Werner, os vulcões de Desmarest e a costa de Hutton.",
+   "en": "Werner’s hill, Desmarest’s volcanoes and Hutton’s coast.",
+   "es": "El cerro de Werner, los volcanes de Desmarest y la costa de Hutton.",
+   "fr": "La colline de Werner, les volcans de Desmarest et la côte de Hutton."
+  },
+  "pts": [
+   [
+    50.5408,
+    12.9125,
+    "poi",
+    {
+     "pt": "Scheibenberg, Saxônia",
+     "en": "Scheibenberg, Saxony",
+     "es": "Scheibenberg, Sajonia",
+     "fr": "Scheibenberg, Saxe"
+    },
+    {
+     "pt": "1787",
+     "en": "1787",
+     "es": "1787",
+     "fr": "1787"
+    },
+    {
+     "pt": "Werner viu basalto por cima de areia, argila e rocha macia, e concluiu que tudo tinha se depositado na água. O ponto marca a cidade.",
+     "en": "Werner saw basalt on top of sand, clay and soft rock, and concluded that all of it had settled in water. The point marks the town.",
+     "es": "Werner vio basalto encima de arena, arcilla y roca blanda, y concluyó que todo se había depositado en el agua. El punto marca la ciudad.",
+     "fr": "Werner vit du basalte au-dessus de sable, d’argile et de roche tendre, et conclut que tout s’était déposé dans l’eau. Le point marque la ville."
+    }
+   ],
+   [
+    45.7831,
+    3.0824,
+    "cid",
+    {
+     "pt": "Clermont-Ferrand, Auvergne",
+     "en": "Clermont-Ferrand, Auvergne",
+     "es": "Clermont-Ferrand, Auvernia",
+     "fr": "Clermont-Ferrand, Auvergne"
+    },
+    {
+     "pt": "1763 a 1771",
+     "en": "1763 to 1771",
+     "es": "1763 a 1771",
+     "fr": "1763 à 1771"
+    },
+    {
+     "pt": "Nesta região, Desmarest seguiu o basalto até as crateras. D’Aubuisson e von Buch, alunos de Werner, vieram depois.",
+     "en": "In this region Desmarest followed the basalt to the craters. D’Aubuisson and von Buch, pupils of Werner, came later.",
+     "es": "En esta región, Desmarest siguió el basalto hasta los cráteres. D’Aubuisson y von Buch, alumnos de Werner, vinieron después.",
+     "fr": "Dans cette région, Desmarest suivit le basalte jusqu’aux cratères. D’Aubuisson et von Buch, élèves de Werner, vinrent ensuite."
+    }
+   ],
+   [
+    55.9316,
+    -2.3012,
+    "poi",
+    {
+     "pt": "Siccar Point, Escócia",
+     "en": "Siccar Point, Scotland",
+     "es": "Siccar Point, Escocia",
+     "fr": "Siccar Point, Écosse"
+    },
+    {
+     "pt": "1788",
+     "en": "1788",
+     "es": "1788",
+     "fr": "1788"
+    },
+    {
+     "pt": "Hutton chegou de barco, com John Playfair e James Hall, e viu camadas pouco inclinadas sobre camadas em pé.",
+     "en": "Hutton came by boat, with John Playfair and James Hall, and saw gently sloping layers on top of upright ones.",
+     "es": "Hutton llegó en barca, con John Playfair y James Hall, y vio capas poco inclinadas sobre capas verticales.",
+     "fr": "Hutton vint en barque, avec John Playfair et James Hall, et vit des couches à peine inclinées sur des couches dressées."
+    }
+   ]
+  ]
+ },
+ "ameghino-hrdlicka-cradle-of-humanity": {
+  "v": {
+   "globo": [
+    -59.4,
+    -38.5
+   ],
+   "gz": 2.0
+  },
+  "cap": {
+   "pt": "A costa percorrida em 1910 por Hrdlička, Willis e os irmãos Ameghino.",
+   "en": "The coast travelled in 1910 by Hrdlička, Willis and the Ameghino brothers.",
+   "es": "La costa recorrida en 1910 por Hrdlička, Willis y los hermanos Ameghino.",
+   "fr": "La côte parcourue en 1910 par Hrdlička, Willis et les frères Ameghino."
+  },
+  "pts": [
+   [
+    -38.0,
+    -57.55,
+    "cid",
+    {
+     "pt": "Mar del Plata",
+     "en": "Mar del Plata",
+     "es": "Mar del Plata",
+     "fr": "Mar del Plata"
+    },
+    {
+     "pt": "Maio de 1910",
+     "en": "May 1910",
+     "es": "Mayo de 1910",
+     "fr": "Mai 1910"
+    },
+    {
+     "pt": "Hrdlička e Willis encontraram aqui os irmãos Florentino e Carlos Ameghino.",
+     "en": "Here Hrdlička and Willis met the brothers Florentino and Carlos Ameghino.",
+     "es": "Aquí Hrdlička y Willis se encontraron con los hermanos Florentino y Carlos Ameghino.",
+     "fr": "Hrdlička et Willis retrouvèrent ici les frères Florentino et Carlos Ameghino."
+    }
+   ],
+   [
+    -38.983,
+    -61.3,
+    "poi",
+    {
+     "pt": "Monte Hermoso (aprox.)",
+     "en": "Monte Hermoso (approx.)",
+     "es": "Monte Hermoso (aprox.)",
+     "fr": "Monte Hermoso (approx.)"
+    },
+    {
+     "pt": "1907 e 1910",
+     "en": "1907 and 1910",
+     "es": "1907 y 1910",
+     "fr": "1907 et 1910"
+    },
+    {
+     "pt": "Ameghino atribuiu ossos desta costa a um ancestral humano muito antigo. O ponto marca a cidade; o barranco estudado, Farola Monte Hermoso, fica mais a oeste.",
+     "en": "Ameghino assigned bones from this coast to a very ancient human ancestor. The point marks the town; the cliff he studied, Farola Monte Hermoso, lies further west.",
+     "es": "Ameghino atribuyó huesos de esta costa a un antepasado humano muy antiguo. El punto marca la ciudad; el barranco estudiado, Farola Monte Hermoso, queda más al oeste.",
+     "fr": "Ameghino attribua des os de cette côte à un ancêtre humain très ancien. Le point marque la ville ; la falaise étudiée, Farola Monte Hermoso, est plus à l’ouest."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -57.55,
+      -38.0
+     ],
+     [
+      -61.3,
+      -38.983
+     ]
+    ],
+    "#ff5a4a",
+    "dash",
+    {
+     "pt": "A viagem de 1910 (simplificada)",
+     "en": "The 1910 journey (simplified)",
+     "es": "El viaje de 1910 (simplificado)",
+     "fr": "Le voyage de 1910 (simplifié)"
+    },
+    {
+     "pt": "Quase três semanas pela costa, com paradas em Miramar, Necochea e Arroyo del Moro. A linha só liga as duas pontas.",
+     "en": "Almost three weeks along the coast, stopping at Miramar, Necochea and Arroyo del Moro. The line only joins the two ends.",
+     "es": "Casi tres semanas por la costa, con paradas en Miramar, Necochea y Arroyo del Moro. La línea solo une los dos extremos.",
+     "fr": "Près de trois semaines sur la côte, avec des arrêts à Miramar, Necochea et Arroyo del Moro. La ligne relie seulement les deux bouts."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "al-biruni-ibn-sina-aristotle-letters": {
+  "v": {
+   "globo": [
+    68.8,
+    36.2
+   ],
+   "gz": 1.2
+  },
+  "cap": {
+   "pt": "Bukhara, onde talvez as cartas tenham começado, e o forte onde al-Biruni mediu a Terra.",
+   "en": "Bukhara, where the letters may have begun, and the fort where al-Biruni measured the Earth.",
+   "es": "Bujará, donde quizá empezaron las cartas, y el fuerte donde al-Biruni midió la Tierra.",
+   "fr": "Boukhara, où les lettres commencèrent peut-être, et le fort où al-Biruni mesura la Terre."
+  },
+  "pts": [
+   [
+    39.77,
+    64.42,
+    "cid",
+    {
+     "pt": "Bukhara, Uzbequistão",
+     "en": "Bukhara, Uzbekistan",
+     "es": "Bujará, Uzbekistán",
+     "fr": "Boukhara, Ouzbékistan"
+    },
+    {
+     "pt": "Cerca do ano 1000",
+     "en": "Around the year 1000",
+     "es": "Hacia el año 1000",
+     "fr": "Vers l’an 1000"
+    },
+    {
+     "pt": "A Encyclopaedia Iranica diz que al-Biruni e Ibn Sina se corresponderam aqui. Outras fontes não dizem o lugar.",
+     "en": "The Encyclopaedia Iranica says al-Biruni and Ibn Sina corresponded here. Other sources name no place.",
+     "es": "La Encyclopaedia Iranica dice que al-Biruni e Ibn Sina se escribieron aquí. Otras fuentes no dicen el lugar.",
+     "fr": "L’Encyclopaedia Iranica dit qu’al-Biruni et Ibn Sina s’écrivirent ici. D’autres sources ne nomment aucun lieu."
+    }
+   ],
+   [
+    32.73,
+    73.23,
+    "poi",
+    {
+     "pt": "Nandana, Paquistão",
+     "en": "Nandana, Pakistan",
+     "es": "Nandana, Pakistán",
+     "fr": "Nandana, Pakistan"
+    },
+    {
+     "pt": "Século 11",
+     "en": "11th century",
+     "es": "Siglo XI",
+     "fr": "XIe siècle"
+    },
+    {
+     "pt": "Al-Biruni mediu a altura de um morro e a inclinação do horizonte, e calculou o tamanho da Terra.",
+     "en": "Al-Biruni measured the height of a hill and the dip of the horizon, and worked out the size of the Earth.",
+     "es": "Al-Biruni midió la altura de un cerro y la inclinación del horizonte, y calculó el tamaño de la Tierra.",
+     "fr": "Al-Biruni mesura la hauteur d’une colline et l’abaissement de l’horizon, et calcula la taille de la Terre."
+    }
+   ]
+  ]
+ },
+ "vercoutter-diop-ancient-egypt-africa": {
+  "v": {
+   "globo": [
+    31.24,
+    26
+   ],
+   "gz": 1.0
+  },
+  "cap": {
+   "pt": "O Cairo, onde os especialistas se reuniram em 1974.",
+   "en": "Cairo, where the specialists met in 1974.",
+   "es": "El Cairo, donde se reunieron los especialistas en 1974.",
+   "fr": "Le Caire, où les spécialistes se réunirent en 1974."
+  },
+  "pts": [
+   [
+    30.04,
+    31.24,
+    "cid",
+    {
+     "pt": "Cairo, Egito",
+     "en": "Cairo, Egypt",
+     "es": "El Cairo, Egipto",
+     "fr": "Le Caire, Égypte"
+    },
+    {
+     "pt": "28 de janeiro a 3 de fevereiro de 1974",
+     "en": "28 January to 3 February 1974",
+     "es": "28 de enero al 3 de febrero de 1974",
+     "fr": "28 janvier au 3 février 1974"
+    },
+    {
+     "pt": "A Unesco reuniu aqui especialistas para discutir de onde veio o povo do Egito antigo. O ponto marca a cidade.",
+     "en": "Here Unesco gathered specialists to discuss where the people of ancient Egypt came from. The point marks the city.",
+     "es": "Aquí la Unesco reunió a especialistas para discutir de dónde vino el pueblo del antiguo Egipto. El punto marca la ciudad.",
+     "fr": "L’Unesco réunit ici des spécialistes pour discuter de l’origine du peuple de l’Égypte ancienne. Le point marque la ville."
+    }
+   ]
+  ]
+ }
+}

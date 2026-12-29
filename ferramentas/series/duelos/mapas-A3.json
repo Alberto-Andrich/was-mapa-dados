@@ -1,0 +1,647 @@
+{
+ "meggers-roosevelt-marajo": {
+  "v": {
+   "globo": [
+    -50,
+    -3
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A ilha de Marajó, na foz do Amazonas, e Belém, de onde partiam as lanchas.",
+   "en": "Marajó Island, at the mouth of the Amazon, and Belém, where the launches left from.",
+   "es": "La isla de Marajó, en la desembocadura del Amazonas, y Belém, de donde salían las lanchas.",
+   "fr": "L’île de Marajó, à l’embouchure de l’Amazone, et Belém, d’où partaient les bateaux."
+  },
+  "pts": [
+   [
+    -0.6,
+    -49.9,
+    "poi",
+    {
+     "pt": "Ilha de Marajó (aprox.)",
+     "en": "Marajó Island (approx.)",
+     "es": "Isla de Marajó (aprox.)",
+     "fr": "Île de Marajó (approx.)"
+    },
+    {
+     "pt": "1948 a 1988",
+     "en": "1948 to 1988",
+     "es": "1948 a 1988",
+     "fr": "1948 à 1988"
+    },
+    {
+     "pt": "Meggers e Evans escavaram os tesos em 1948 e 1949. Roosevelt voltou a eles de 1983 a 1988. O ponto marca a ilha, não um teso.",
+     "en": "Meggers and Evans dug the mounds in 1948 and 1949. Roosevelt went back to them from 1983 to 1988. The point marks the island, not one mound.",
+     "es": "Meggers y Evans excavaron los tesos en 1948 y 1949. Roosevelt volvió a ellos de 1983 a 1988. El punto marca la isla, no un teso.",
+     "fr": "Meggers et Evans fouillèrent les tesos en 1948 et 1949. Roosevelt y retourna de 1983 à 1988. Le point marque l’île, pas un teso."
+    }
+   ],
+   [
+    -1.4558,
+    -48.4902,
+    "cid",
+    {
+     "pt": "Belém",
+     "en": "Belém",
+     "es": "Belém",
+     "fr": "Belém"
+    },
+    {
+     "pt": "Museu Goeldi",
+     "en": "Goeldi Museum",
+     "es": "Museo Goeldi",
+     "fr": "Musée Goeldi"
+    },
+    {
+     "pt": "Peter Paul Hilbert, do Museu Goeldi, embarcou aqui em 6 de maio de 1949 para o Marajó.",
+     "en": "Peter Paul Hilbert, of the Goeldi Museum, boarded here for Marajó on 6 May 1949.",
+     "es": "Peter Paul Hilbert, del Museo Goeldi, embarcó aquí hacia Marajó el 6 de mayo de 1949.",
+     "fr": "Peter Paul Hilbert, du musée Goeldi, embarqua ici pour Marajó le 6 mai 1949."
+    }
+   ]
+  ]
+ },
+ "petermann-osborn-open-polar-sea": {
+  "v": {
+   "globo": [
+    40,
+    72
+   ],
+   "gz": 0.4
+  },
+  "cap": {
+   "pt": "A deriva do Fram, de 1893 a 1896, e os lugares do Jeannette. Traçado simplificado.",
+   "en": "The drift of the Fram, 1893 to 1896, and the places of the Jeannette. Simplified line.",
+   "es": "La deriva del Fram, de 1893 a 1896, y los lugares del Jeannette. Trazado simplificado.",
+   "fr": "La dérive du Fram, de 1893 à 1896, et les lieux de la Jeannette. Tracé simplifié."
+  },
+  "pts": [
+   [
+    78.8,
+    133.6,
+    "poi",
+    {
+     "pt": "O Fram entra no gelo",
+     "en": "The Fram enters the ice",
+     "es": "El Fram entra en el hielo",
+     "fr": "Le Fram entre dans la glace"
+    },
+    {
+     "pt": "setembro de 1893",
+     "en": "September 1893",
+     "es": "septiembre de 1893",
+     "fr": "septembre 1893"
+    },
+    {
+     "pt": "Nansen deixou o navio prender-se de propósito, para o gelo o levar.",
+     "en": "Nansen let the ship freeze in on purpose, so that the ice would carry it.",
+     "es": "Nansen dejó que el barco quedara atrapado a propósito, para que el hielo lo llevara.",
+     "fr": "Nansen laissa exprès la glace prendre le navire, pour qu’elle l’emporte."
+    }
+   ],
+   [
+    81.5,
+    12.3,
+    "poi",
+    {
+     "pt": "O Fram sai do gelo",
+     "en": "The Fram breaks free",
+     "es": "El Fram sale del hielo",
+     "fr": "Le Fram sort de la glace"
+    },
+    {
+     "pt": "agosto de 1896",
+     "en": "August 1896",
+     "es": "agosto de 1896",
+     "fr": "août 1896"
+    },
+    {
+     "pt": "Depois de quase três anos de deriva, o navio voltou à água aberta, ao norte de Svalbard.",
+     "en": "After almost three years adrift, the ship reached open water north of Svalbard.",
+     "es": "Tras casi tres años de deriva, el barco volvió a aguas abiertas, al norte de Svalbard.",
+     "fr": "Après près de trois ans de dérive, le navire retrouva l’eau libre au nord du Svalbard."
+    }
+   ],
+   [
+    77.25,
+    155.0,
+    "poi",
+    {
+     "pt": "Naufrágio do Jeannette (aprox.)",
+     "en": "Wreck of the Jeannette (approx.)",
+     "es": "Naufragio del Jeannette (aprox.)",
+     "fr": "Naufrage de la Jeannette (approx.)"
+    },
+    {
+     "pt": "13 de junho de 1881",
+     "en": "13 June 1881",
+     "es": "13 de junio de 1881",
+     "fr": "13 juin 1881"
+    },
+    {
+     "pt": "O gelo esmagou o navio que ia testar a ideia de Petermann. Dos 33 homens, 20 morreram.",
+     "en": "The ice crushed the ship sent to test Petermann’s idea. Of the 33 men, 20 died.",
+     "es": "El hielo aplastó el barco que iba a probar la idea de Petermann. De los 33 hombres, 20 murieron.",
+     "fr": "La glace écrasa le navire parti vérifier l’idée de Petermann. Sur les 33 hommes, 20 moururent."
+    }
+   ],
+   [
+    60.72,
+    -46.03,
+    "cid",
+    {
+     "pt": "Qaqortoq, antiga Julianehåb",
+     "en": "Qaqortoq, formerly Julianehåb",
+     "es": "Qaqortoq, antes Julianehåb",
+     "fr": "Qaqortoq, autrefois Julianehåb"
+    },
+    {
+     "pt": "1884",
+     "en": "1884",
+     "es": "1884",
+     "fr": "1884"
+    },
+    {
+     "pt": "Perto daqui, moradores inuit acharam no gelo objetos do Jeannette.",
+     "en": "Near here, Inuit residents found objects from the Jeannette in the ice.",
+     "es": "Cerca de aquí, habitantes inuit hallaron en el hielo objetos del Jeannette.",
+     "fr": "Près d’ici, des habitants inuit trouvèrent dans la glace des objets de la Jeannette."
+    }
+   ],
+   [
+    51.5074,
+    -0.1278,
+    "cid",
+    {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    {
+     "pt": "1865",
+     "en": "1865",
+     "es": "1865",
+     "fr": "1865"
+    },
+    {
+     "pt": "Na Sociedade Geográfica, Osborn e Petermann disputaram o caminho para o polo.",
+     "en": "At the Geographical Society, Osborn and Petermann argued over the route to the Pole.",
+     "es": "En la Sociedad Geográfica, Osborn y Petermann disputaron el camino al polo.",
+     "fr": "À la Société de géographie, Osborn et Petermann débattirent de la route du pôle."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      133.6,
+      78.8
+     ],
+     [
+      134.59,
+      79.22
+     ],
+     [
+      135.54,
+      79.88
+     ],
+     [
+      135.63,
+      80.56
+     ],
+     [
+      134.2,
+      81.2
+     ],
+     [
+      131.28,
+      81.73
+     ],
+     [
+      122.36,
+      82.83
+     ],
+     [
+      116.45,
+      83.44
+     ],
+     [
+      101.32,
+      84.84
+     ],
+     [
+      94.99,
+      85.27
+     ],
+     [
+      87.02,
+      85.53
+     ],
+     [
+      78.07,
+      85.59
+     ],
+     [
+      69.15,
+      85.51
+     ],
+     [
+      62.09,
+      85.36
+     ],
+     [
+      54.18,
+      85.12
+     ],
+     [
+      41.29,
+      84.58
+     ],
+     [
+      31.13,
+      84.0
+     ],
+     [
+      25.94,
+      83.59
+     ],
+     [
+      21.5,
+      83.12
+     ],
+     [
+      18.3,
+      82.69
+     ],
+     [
+      13.85,
+      81.92
+     ],
+     [
+      12.3,
+      81.5
+     ]
+    ],
+    "#3d9be0",
+    "line",
+    {
+     "pt": "A deriva do Fram",
+     "en": "The drift of the Fram",
+     "es": "La deriva del Fram",
+     "fr": "La dérive du Fram"
+    },
+    {
+     "pt": "De setembro de 1893 a agosto de 1896. A linha é simplificada.",
+     "en": "From September 1893 to August 1896. The line is simplified.",
+     "es": "De septiembre de 1893 a agosto de 1896. La línea es simplificada.",
+     "fr": "De septembre 1893 à août 1896. La ligne est simplifiée."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "dalrymple-cook-southern-continent": {
+  "v": {
+   "globo": [
+    -140,
+    -55
+   ],
+   "gz": 0.35
+  },
+  "cap": {
+   "pt": "Onde Cook procurou o continente do sul, e onde o gelo o parou.",
+   "en": "Where Cook looked for the southern continent, and where the ice stopped him.",
+   "es": "Donde Cook buscó el continente del sur, y donde el hielo lo detuvo.",
+   "fr": "Là où Cook chercha le continent austral, et là où la glace l’arrêta."
+  },
+  "pts": [
+   [
+    -71.17,
+    -106.9,
+    "poi",
+    {
+     "pt": "71°10′ sul",
+     "en": "71°10′ south",
+     "es": "71°10′ sur",
+     "fr": "71°10′ sud"
+    },
+    {
+     "pt": "30 de janeiro de 1774",
+     "en": "30 January 1774",
+     "es": "30 de enero de 1774",
+     "fr": "30 janvier 1774"
+    },
+    {
+     "pt": "O ponto mais ao sul de Cook. Ele contou 97 montanhas de gelo e deu meia-volta.",
+     "en": "Cook’s farthest south. He counted 97 ice mountains and turned back.",
+     "es": "El punto más al sur de Cook. Contó 97 montañas de hielo y dio la vuelta.",
+     "fr": "Le point le plus au sud atteint par Cook. Il compta 97 montagnes de glace et fit demi-tour."
+    }
+   ],
+   [
+    -41.0,
+    174.0,
+    "poi",
+    {
+     "pt": "Nova Zelândia",
+     "en": "New Zealand",
+     "es": "Nueva Zelanda",
+     "fr": "Nouvelle-Zélande"
+    },
+    {
+     "pt": "1769 e 1770",
+     "en": "1769 and 1770",
+     "es": "1769 y 1770",
+     "fr": "1769 et 1770"
+    },
+    {
+     "pt": "Dalrymple achava que podia ser a beira do continente. Cook deu a volta inteira: eram ilhas.",
+     "en": "Dalrymple thought it might be the edge of the continent. Cook sailed right around it: it was islands.",
+     "es": "Dalrymple creía que podía ser el borde del continente. Cook dio la vuelta entera: eran islas.",
+     "fr": "Dalrymple y voyait peut-être le bord du continent. Cook en fit tout le tour : c’étaient des îles."
+    }
+   ],
+   [
+    51.5074,
+    -0.1278,
+    "cid",
+    {
+     "pt": "Londres",
+     "en": "London",
+     "es": "Londres",
+     "fr": "Londres"
+    },
+    {
+     "pt": "1768",
+     "en": "1768",
+     "es": "1768",
+     "fr": "1768"
+    },
+    {
+     "pt": "Aqui o Almirantado negou o comando a Dalrymple e o deu a Cook.",
+     "en": "Here the Admiralty refused Dalrymple the command and gave it to Cook.",
+     "es": "Aquí el Almirantazgo le negó el mando a Dalrymple y se lo dio a Cook.",
+     "fr": "Ici, l’Amirauté refusa le commandement à Dalrymple et le donna à Cook."
+    }
+   ]
+  ]
+ },
+ "buffon-jefferson-moose": {
+  "v": {
+   "globo": [
+    -36,
+    45
+   ],
+   "gz": 0.35
+  },
+  "cap": {
+   "pt": "O caminho do alce, de Vermont a Paris. A linha é só um esquema.",
+   "en": "The journey of the moose, from Vermont to Paris. The line is only a sketch.",
+   "es": "El camino del alce, de Vermont a París. La línea es solo un esquema.",
+   "fr": "Le voyage de l’élan, du Vermont à Paris. La ligne n’est qu’un schéma."
+  },
+  "pts": [
+   [
+    44.0,
+    -72.7,
+    "poi",
+    {
+     "pt": "Vermont (aprox.)",
+     "en": "Vermont (approx.)",
+     "es": "Vermont (aprox.)",
+     "fr": "Vermont (approx.)"
+    },
+    {
+     "pt": "inverno de 1786 a 1787",
+     "en": "winter of 1786 to 1787",
+     "es": "invierno de 1786 a 1787",
+     "fr": "hiver 1786 à 1787"
+    },
+    {
+     "pt": "O capitão Colburn abateu aqui o alce de sete pés. As fontes que lemos não dizem o lugar: o ponto marca o estado.",
+     "en": "Here Captain Colburn shot the seven-foot moose. The sources we read do not give the spot: the point marks the state.",
+     "es": "El capitán Colburn mató aquí el alce de siete pies. Las fuentes que leímos no dicen el lugar: el punto marca el estado.",
+     "fr": "Le capitaine Colburn abattit ici l’élan de sept pieds. Nos sources ne disent pas l’endroit : le point marque l’État."
+    }
+   ],
+   [
+    48.8566,
+    2.3522,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1º de outubro de 1787",
+     "en": "1 October 1787",
+     "es": "1 de octubre de 1787",
+     "fr": "1er octobre 1787"
+    },
+    {
+     "pt": "Jefferson mandou a caixa a Buffon. O assistente Daubenton recebeu e agradeceu.",
+     "en": "Jefferson sent the box to Buffon. His assistant Daubenton received it and sent thanks.",
+     "es": "Jefferson mandó la caja a Buffon. El asistente Daubenton la recibió y dio las gracias.",
+     "fr": "Jefferson envoya la caisse à Buffon. Son assistant Daubenton la reçut et remercia."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -72.7,
+      44.0
+     ],
+     [
+      -50,
+      48
+     ],
+     [
+      -25,
+      50
+     ],
+     [
+      -5,
+      49.5
+     ],
+     [
+      2.3522,
+      48.8566
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem do alce",
+     "en": "The journey of the moose",
+     "es": "El viaje del alce",
+     "fr": "Le voyage de l’élan"
+    },
+    {
+     "pt": "Rota desconhecida nos detalhes. A linha é só um esquema.",
+     "en": "The details of the route are unknown. The line is only a sketch.",
+     "es": "No se conocen los detalles de la ruta. La línea es solo un esquema.",
+     "fr": "Les détails du trajet sont inconnus. La ligne n’est qu’un schéma."
+    },
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ "alden-bretz-ice-age-floods": {
+  "v": {
+   "globo": [
+    -117,
+    47
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "O caminho geral da água, do lago Missoula ao planalto rasgado. É um esquema: a enchente se espalhou por muitos canais.",
+   "en": "The general path of the water, from Lake Missoula to the torn plateau. It is a sketch: the flood spread through many channels.",
+   "es": "El camino general del agua, del lago Missoula a la meseta rasgada. Es un esquema: la inundación se repartió por muchos canales.",
+   "fr": "Le trajet général de l’eau, du lac Missoula au plateau déchiré. C’est un schéma : la crue passa par de nombreux chenaux."
+  },
+  "pts": [
+   [
+    47.6,
+    -119.36,
+    "poi",
+    {
+     "pt": "Dry Falls",
+     "en": "Dry Falls",
+     "es": "Dry Falls",
+     "fr": "Dry Falls"
+    },
+    {
+     "pt": "1922 a 1952",
+     "en": "1922 to 1952",
+     "es": "1922 a 1952",
+     "fr": "1922 à 1952"
+    },
+    {
+     "pt": "Um degrau de rocha sem rio, no planalto que Bretz percorreu durante anos.",
+     "en": "A rock ledge without a river, on the plateau Bretz explored for years.",
+     "es": "Un escalón de roca sin río, en la meseta que Bretz recorrió durante años.",
+     "fr": "Une marche de roche sans rivière, sur le plateau que Bretz parcourut pendant des années."
+    }
+   ],
+   [
+    47.6,
+    -114.55,
+    "poi",
+    {
+     "pt": "Camas Prairie",
+     "en": "Camas Prairie",
+     "es": "Camas Prairie",
+     "fr": "Camas Prairie"
+    },
+    {
+     "pt": "1940",
+     "en": "1940",
+     "es": "1940",
+     "fr": "1940"
+    },
+    {
+     "pt": "No fundo do antigo lago, Pardee viu ondulações de cascalho de até 15 metros de altura.",
+     "en": "On the floor of the ancient lake, Pardee saw gravel ripples up to 15 metres high.",
+     "es": "En el fondo del antiguo lago, Pardee vio ondulaciones de grava de hasta 15 metros de alto.",
+     "fr": "Au fond de l’ancien lac, Pardee vit des rides de gravier atteignant 15 mètres de haut."
+    }
+   ],
+   [
+    46.87,
+    -114.0,
+    "cid",
+    {
+     "pt": "Missoula",
+     "en": "Missoula",
+     "es": "Missoula",
+     "fr": "Missoula"
+    },
+    {
+     "pt": "era do gelo",
+     "en": "Ice Age",
+     "es": "era glacial",
+     "fr": "ère glaciaire"
+    },
+    {
+     "pt": "A cidade deu nome ao lago que o gelo represou e soltou dezenas de vezes.",
+     "en": "The city gave its name to the lake that ice dammed and released dozens of times.",
+     "es": "La ciudad dio nombre al lago que el hielo represó y soltó decenas de veces.",
+     "fr": "La ville a donné son nom au lac que la glace retint et libéra des dizaines de fois."
+    }
+   ],
+   [
+    38.9072,
+    -77.0369,
+    "cid",
+    {
+     "pt": "Washington, a capital",
+     "en": "Washington, D.C.",
+     "es": "Washington, la capital",
+     "fr": "Washington, la capitale"
+    },
+    {
+     "pt": "12 de janeiro de 1927",
+     "en": "12 January 1927",
+     "es": "12 de enero de 1927",
+     "fr": "12 janvier 1927"
+    },
+    {
+     "pt": "No Cosmos Club, seis geólogos contestaram Bretz.",
+     "en": "At the Cosmos Club, six geologists challenged Bretz.",
+     "es": "En el Cosmos Club, seis geólogos cuestionaron a Bretz.",
+     "fr": "Au Cosmos Club, six géologues contestèrent Bretz."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -114.0,
+      46.87
+     ],
+     [
+      -117.43,
+      47.66
+     ],
+     [
+      -119.36,
+      47.6
+     ]
+    ],
+    "#3d9be0",
+    "line",
+    {
+     "pt": "O caminho da água (esquema)",
+     "en": "The path of the water (sketch)",
+     "es": "El camino del agua (esquema)",
+     "fr": "Le trajet de l’eau (schéma)"
+    },
+    {
+     "pt": "De Missoula a Spokane e Dry Falls.",
+     "en": "From Missoula to Spokane and Dry Falls.",
+     "es": "De Missoula a Spokane y Dry Falls.",
+     "fr": "De Missoula à Spokane et Dry Falls."
+    },
+    [
+     2,
+     0
+    ]
+   ]
+  ]
+ }
+}

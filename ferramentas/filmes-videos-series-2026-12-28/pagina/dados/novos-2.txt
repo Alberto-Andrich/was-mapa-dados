@@ -1,0 +1,280 @@
+@mosaic-of-life;video;2024;;;en;L;mar,ciência;https://www.youtube.com/watch?v=x_kzOTsxG5U;
+=Schmidt Ocean Institute
+T A Mosaic of Life / Um mosaico de vida / ~ / Un mosaico de vida / Une mosaïque de vie
+p Expedições de 2024 pelas montanhas submarinas de Nazca e Salas y Gómez, na costa do Chile e do Peru, em busca de vida que ninguém descreveu ainda.
+e Expeditions in 2024 along the Nazca and Salas y Gómez seamounts, off Chile and Peru, looking for life no one has described yet.
+s Expediciones de 2024 por las montañas submarinas de Nazca y Salas y Gómez, frente a Chile y Perú, en busca de vida aún sin describir.
+f Des expéditions de 2024 le long des monts sous-marins de Nazca et Salas y Gómez, au large du Chili et du Pérou, à la recherche d’une vie encore inconnue.
+@inner-space-explorer;video;;;;en;L;mar,ciência;https://schmidtocean.org/cruise-log-post/inner-space-explorer-science-story/;
+=Schmidt Ocean Institute; com Verena Tunnicliffe
+T Inner Space Explorer / Exploradora do espaço de dentro / ~ / Exploradora del espacio interior / Exploratrice de l’espace intérieur
+p A bióloga Verena Tunnicliffe lembra mais de quarenta anos estudando a vida no fundo do mar e as fontes hidrotermais.
+e Biologist Verena Tunnicliffe looks back on more than forty years studying deep-sea life and hydrothermal vents.
+s La bióloga Verena Tunnicliffe recuerda más de cuarenta años estudiando la vida del fondo del mar y las fuentes hidrotermales.
+f La biologiste Verena Tunnicliffe revient sur plus de quarante ans d’étude de la vie des grands fonds et des sources hydrothermales.
+@nautilus-15-years;video;2024;;;en;L;mar;https://nautiluslive.org/video/2024/07/25/celebrating-15-years-nautilus-live-ocean-exploration-trust;
+=Ocean Exploration Trust
+T Celebrating 15 Years of Nautilus Live / Quinze anos do navio Nautilus / ~ / Quince años del barco Nautilus / Quinze ans du navire Nautilus
+p Do Mediterrâneo ao Pacífico, mais de 150 expedições e mil mergulhos de robô da equipe criada por Robert Ballard. Bom começo para quem quer seguir o navio ao vivo.
+e From the Mediterranean to the Pacific, over 150 expeditions and a thousand robot dives by the team Robert Ballard founded. A good start before following the ship live.
+s Del Mediterráneo al Pacífico, más de 150 expediciones y mil inmersiones de robot del equipo fundado por Robert Ballard. Buen comienzo para seguir el barco en vivo.
+f De la Méditerranée au Pacifique, plus de 150 expéditions et mille plongées de robot de l’équipe fondée par Robert Ballard. Un bon début avant de suivre le navire en direct.
+@chasing-starlight;serie;2023 a 2026;6-14;;en;L;espaço,ciência;https://www.eso.org/public/videos/cs0001a/;topo
+=ESO; apresentação de Suzanna Randall
+T Chasing Starlight / Atrás da luz das estrelas / ~ / Tras la luz de las estrellas / À la poursuite de la lumière des étoiles
+p A astrônoma Suzanna Randall explica descobertas e problemas de hoje, como a poluição luminosa e o excesso de satélites. O link abre o primeiro episódio.
+e Astronomer Suzanna Randall explains today’s discoveries and problems, such as light pollution and too many satellites. The link opens the first episode.
+s La astrónoma Suzanna Randall explica descubrimientos y problemas de hoy, como la contaminación lumínica y el exceso de satélites. El enlace abre el primer episodio.
+f L’astronome Suzanna Randall explique les découvertes et les problèmes d’aujourd’hui, comme la pollution lumineuse et l’excès de satellites. Le lien ouvre le premier épisode.
+@vlt-tale;filme;;29;;en;10;espaço,história;https://www.eso.org/public/videos/thevlttale/;
+=ESO
+T ESO Movie 08: The VLT Tale / A história do VLT / ~ / La historia del VLT / L’histoire du VLT
+p Feito quando o telescópio VLT ainda era projeto, mostra o que a Europa sonhava construir no Chile. Hoje dá para comparar com o que saiu.
+e Made when the VLT telescope was still a project, it shows what Europe dreamed of building in Chile. Today you can compare it with the result.
+s Hecho cuando el telescopio VLT aún era un proyecto, muestra lo que Europa soñaba construir en Chile. Hoy se puede comparar con el resultado.
+f Tourné quand le télescope VLT n’était qu’un projet, il montre ce que l’Europe rêvait de bâtir au Chili. On peut aujourd’hui comparer.
+@cern-50-years;filme;2004;24;;en;10;ciência,história;https://videos.cern.ch/record/809062;
+=CERN
+T The Story of CERN: a 50 Year Journey to the Heart of Matter / A história do CERN: 50 anos rumo ao coração da matéria / ~ / La historia del CERN: 50 años hacia el corazón de la materia / L’histoire du CERN : 50 ans vers le cœur de la matière
+p Os primeiros cinquenta anos do laboratório de Genebra onde países que tinham estado em guerra passaram a procurar juntos do que tudo é feito.
+e The first fifty years of the Geneva laboratory where countries once at war came to search together for what everything is made of.
+s Los primeros cincuenta años del laboratorio de Ginebra donde países que habían estado en guerra buscaron juntos de qué está hecho todo.
+f Les cinquante premières années du laboratoire de Genève où des pays autrefois en guerre ont cherché ensemble de quoi tout est fait.
+@cern-1967;filme;1967;26;;en;10;ciência,história;https://videos.cern.ch/record/43113;
+=CERN
+T In the Heart of CERN in 1967 / No coração do CERN em 1967 / ~ / En el corazón del CERN en 1967 / Au cœur du CERN en 1967
+p Uma visita ao laboratório como ele era em 1967, com as máquinas, os corredores e o jeito de trabalhar da época.
+e A visit to the laboratory as it was in 1967, with the machines, the corridors and the working habits of the time.
+s Una visita al laboratorio tal como era en 1967, con las máquinas, los pasillos y la manera de trabajar de la época.
+f Une visite du laboratoire tel qu’il était en 1967, avec ses machines, ses couloirs et les façons de travailler de l’époque.
+@cern-underground;video;2013;15;;en;L;ciência;https://videos.cern.ch/record/1640987;
+=CERN
+T CERN Underground 3D / Por baixo do CERN / ~ / Por debajo del CERN / Sous le CERN
+p Quinze minutos pelo túnel do grande colisor, cem metros abaixo do chão, com parada nos quatro experimentos. Foi feito em 3D.
+e Fifteen minutes through the collider tunnel, a hundred metres underground, stopping at the four big experiments. It was made in 3D.
+s Quince minutos por el túnel del gran colisionador, cien metros bajo tierra, con parada en los cuatro experimentos. Se hizo en 3D.
+f Quinze minutes dans le tunnel du collisionneur, cent mètres sous terre, avec un arrêt aux quatre grandes expériences. Le film est en 3D.
+@meteorites-antarctica;filme;2020;19;;en;L;polos,espaço,ciência;https://www.esa.int/esatv/Videos/2020/12/An_astronaut_s_perspective_on_searching_meteorites_in_Antarctica;topo
+=ESA; com Alexander Gerst
+T An Astronaut’s Perspective on Searching Meteorites in Antarctica / Um astronauta à caça de meteoritos na Antártida / ~ / Un astronauta en busca de meteoritos en la Antártida / Un astronaute à la recherche de météorites en Antarctique
+p O astronauta Alexander Gerst acampa no gelo com a equipe do ANSMET para catar pedras que caíram do espaço.
+e Astronaut Alexander Gerst camps on the ice with the ANSMET team to collect stones that fell from space.
+s El astronauta Alexander Gerst acampa en el hielo con el equipo de ANSMET para recoger piedras caídas del espacio.
+f L’astronaute Alexander Gerst campe sur la glace avec l’équipe ANSMET pour ramasser des pierres tombées de l’espace.
+@winter-concordia;video;2013;5;;en;L;polos;https://www.esa.int/ESA_Multimedia/Videos/2013/08/Winter_at_the_Concordia_research_station_in_Antarctica;
+=ESA
+T Winter at the Concordia Research Station in Antarctica / Inverno na estação Concórdia, na Antártida / ~ / Invierno en la estación Concordia, en la Antártida / L’hiver à la station Concordia, en Antarctique
+p Três meses sem Sol e até 80 graus abaixo de zero: a estação franco-italiana atravessa o inverno antártico em menos de cinco minutos.
+e Three months without the Sun and down to 80 degrees below zero: the French-Italian station goes through the Antarctic winter in under five minutes.
+s Tres meses sin Sol y hasta 80 grados bajo cero: la estación franco-italiana atraviesa el invierno antártico en menos de cinco minutos.
+f Trois mois sans Soleil et jusqu’à 80 degrés sous zéro : la station franco-italienne traverse l’hiver antarctique en moins de cinq minutes.
+@serengeti-laboratory;filme;;40;;en;L;bichos,ciência;https://www.biointeractive.org/classroom-resources/serengeti-natures-living-laboratory;topo
+=HHMI BioInteractive
+T Serengeti: Nature’s Living Laboratory / Serengeti: um laboratório vivo / ~ / Serengueti: un laboratorio vivo / Serengeti : un laboratoire vivant
+p Três ecólogos passaram cinco décadas tentando entender por que o Serengeti é como é. A resposta passa pelos gnus.
+e Three ecologists spent five decades working out why the Serengeti is the way it is. The answer runs through the wildebeest.
+s Tres ecólogos pasaron cinco décadas tratando de entender por qué el Serengueti es como es. La respuesta pasa por los ñus.
+f Trois écologues ont passé cinquante ans à comprendre pourquoi le Serengeti est ce qu’il est. La réponse passe par les gnous.
+@gorongosa-restoration;video;;7;;en;L;bichos,ciência;https://www.biointeractive.org/classroom-resources/think-scientist-gorongosa;
+=HHMI BioInteractive
+T Think Like a Scientist: Gorongosa / Pensar como cientista: Gorongosa / ~ / Pensar como científico: Gorongosa / Penser en scientifique : Gorongosa
+p Depois da guerra civil em Moçambique, quase não sobrou bicho no parque da Gorongosa. O vídeo resume o plano que trouxe a fauna de volta com a ajuda de quem mora em volta.
+e After Mozambique’s civil war Gorongosa park had lost most of its animals. The video sums up the plan that brought wildlife back together with the people who live around it.
+s Tras la guerra civil en Mozambique casi no quedaron animales en Gorongosa. El video resume el plan que trajo de vuelta la fauna junto con la gente de los alrededores.
+f Après la guerre civile au Mozambique, le parc de Gorongosa avait perdu presque toute sa faune. La vidéo résume le plan qui l’a fait revenir avec les habitants des environs.
+@tuskless-elephants;video;;7;;en;10;bichos,ciência;https://www.biointeractive.org/classroom-resources/selection-tuskless-elephants;
+=HHMI BioInteractive; com Joyce Poole
+T Selection for Tuskless Elephants / Por que há elefantas sem presas / ~ / Por qué hay elefantas sin colmillos / Pourquoi des éléphantes n’ont pas de défenses
+p A caça pelo marfim matou os elefantes de presas grandes, e as fêmeas sem presas sobreviveram mais. Joyce Poole mostra essa mudança em Gorongosa.
+e Ivory poaching killed the elephants with big tusks, and tuskless females survived more often. Joyce Poole shows this change in Gorongosa.
+s La caza por marfil mató a los elefantes de colmillos grandes, y las hembras sin colmillos sobrevivieron más. Joyce Poole muestra ese cambio en Gorongosa.
+f Le braconnage de l’ivoire a tué les éléphants aux grandes défenses, et les femelles sans défenses ont mieux survécu. Joyce Poole montre ce changement à Gorongosa.
+@gorongosa-biodiversity;video;;8;;en;L;bichos,ciência;https://www.biointeractive.org/classroom-resources/surveying-gorongosas-biodiversity;
+=HHMI BioInteractive; com Piotr Naskrecki e Jennifer Guyton
+T Surveying Gorongosa’s Biodiversity / A contagem dos bichos da Gorongosa / ~ / El recuento de los animales de Gorongosa / L’inventaire des animaux de Gorongosa
+p Todo ano, biólogos percorrem um pedaço do parque para descobrir quem mora ali, do morcego ao inseto que ninguém tinha visto.
+e Every year biologists comb a part of the park to find out who lives there, from bats to insects no one had seen.
+s Cada año, biólogos recorren una parte del parque para saber quién vive allí, del murciélago al insecto que nadie había visto.
+f Chaque année, des biologistes parcourent une partie du parc pour savoir qui y vit, de la chauve-souris à l’insecte jamais vu.
+@ri-lectures-2025;serie;2025;;3;en;L;espaço,ciência;https://www.rigb.org/watch-2025-christmas-lectures-0;topo
+=Royal Institution; com Maggie Aderin
+T Is There Life Beyond Earth? (Christmas Lectures 2025) / Há vida fora da Terra? Palestras de Natal de 2025 / ~ / ¿Hay vida fuera de la Tierra? Conferencias de Navidad de 2025 / Y a-t-il de la vie ailleurs ? Conférences de Noël 2025
+p Maggie Aderin sai da Lua, atravessa o Sistema Solar e segue adiante para perguntar se estamos sozinhos. São os 200 anos dessas palestras para jovens.
+e Maggie Aderin starts at the Moon, crosses the Solar System and goes on to ask whether we are alone. These lectures for young people turned 200 that year.
+s Maggie Aderin parte de la Luna, cruza el Sistema Solar y sigue adelante para preguntar si estamos solos. Estas charlas para jóvenes cumplían 200 años.
+f Maggie Aderin part de la Lune, traverse le Système solaire et va plus loin pour demander si nous sommes seuls. Ces conférences pour les jeunes fêtaient leurs 200 ans.
+@birds-of-paradise;serie;2012;;;en;L;bichos,ciência;https://www.birdsofparadiseproject.org/birds/;topo
+=Cornell Lab of Ornithology; Tim Laman e Ed Scholes
+T The Birds-of-Paradise Project / O projeto das aves-do-paraíso / ~ / El proyecto de las aves del paraíso / Le projet des oiseaux de paradis
+p Dezoito expedições em oito anos para filmar todas as 39 espécies de ave-do-paraíso conhecidas na época. As danças dos machos precisam ser vistas.
+e Eighteen expeditions in eight years to film all 39 birds-of-paradise species known at the time. The males’ dances have to be seen.
+s Dieciocho expediciones en ocho años para filmar las 39 especies de aves del paraíso conocidas entonces. Las danzas de los machos hay que verlas.
+f Dix-huit expéditions en huit ans pour filmer les 39 espèces de paradisiers alors connues. Les danses des mâles sont à voir.
+@art-of-flight;filme;2011;77;;en;12;montanha;https://www.redbull.tv/en_US/page/page:rrn:content:films:272b1254-a682-581e-ad96-635460715f76/the-art-of-flight;marca
+=Curt Morgan e Travis Rice
+T The Art of Flight / A arte do voo / ~ / El arte del vuelo / L’art du vol
+p Travis Rice e amigos levam a prancha de neve a montanhas pouco visitadas, entre elas os Andes, onde o vento e a pouca neve mudam os planos.
+e Travis Rice and friends take their snowboards to little-visited mountains, the Andes among them, where wind and thin snow change the plan.
+s Travis Rice y sus amigos llevan la tabla de nieve a montañas poco visitadas, entre ellas los Andes, donde el viento y la poca nieve cambian los planes.
+f Travis Rice et ses amis emmènent leurs snowboards sur des montagnes peu visitées, dont les Andes, où le vent et le manque de neige changent les plans.
+@antarctica-1980;filme;1980;;;en;L;polos,ciência;https://www.nzonscreen.com/title/antarctica-1980;topo
+=National Film Unit
+T Antarctica / Antártida / ~ / Antártida / Antarctique
+p A vida nas bases neozelandesas em 1980: pesquisa, faxina, barba crescendo e conversa pelo rádio no meio de um vazio enorme.
+e Life at New Zealand’s bases in 1980: research, cleaning duty, growing beards and radio chatter in the middle of a vast emptiness.
+s La vida en las bases neozelandesas en 1980: investigación, limpieza, barbas que crecen y charla por radio en medio de un vacío enorme.
+f La vie dans les bases néo-zélandaises en 1980 : recherche, ménage, barbes qui poussent et bavardage radio au milieu d’un vide immense.
+@antarctic-adventure;filme;1957;20;;en;L;polos,história;https://www.nzonscreen.com/videos/antarctic-adventure-1957/;topo
+=National Film Unit
+T Antarctic Adventure / Aventura antártica / ~ / Aventura antártica / Aventure antarctique
+p Hillary e a equipe atravessam tempestade e gelo para construir a Base Scott, no verão de 1956 para 1957. É o capítulo anterior ao do Polo Sul.
+e Hillary and his team cross storms and pack ice to build Scott Base in the summer of 1956 to 1957. It is the chapter before the South Pole.
+s Hillary y su equipo atraviesan tormentas y hielo para construir la Base Scott en el verano de 1956 a 1957. Es el capítulo anterior al del Polo Sur.
+f Hillary et son équipe traversent tempêtes et banquise pour construire la base Scott pendant l’été 1956-1957. C’est le chapitre d’avant le pôle Sud.
+@antarctic-prelude;video;1956;;;en;L;polos,história;https://www.nzonscreen.com/title/antarctic-prelude-1956;
+=National Film Unit; com Edmund Hillary
+T Antarctic Prelude / Prelúdio antártico / ~ / Preludio antártico / Prélude antarctique
+p Em 1956, o navio Theron abre caminho no gelo com explosivos para levar os primeiros mantimentos da travessia da Antártida. Hillary narra e filma.
+e In 1956 the ship Theron blasts its way through the ice with explosives to land the first supplies for the Antarctic crossing. Hillary narrates and films.
+s En 1956, el barco Theron se abre paso en el hielo con explosivos para llevar las primeras provisiones de la travesía de la Antártida. Hillary narra y filma.
+f En 1956, le navire Theron s’ouvre un passage dans la glace à l’explosif pour livrer les premières provisions de la traversée de l’Antarctique. Hillary raconte et filme.
+@magic-kiwis-hillary;filme;1989;22;;en;L;montanha,história;https://www.nzonscreen.com/title/magic-kiwis-sir-edmund-hillary-1989;
+=Magic Kiwis
+T Magic Kiwis: Sir Edmund Hillary / Edmund Hillary, da primeira montanha ao Everest / ~ / Edmund Hillary, de la primera montaña al Everest / Edmund Hillary, de la première montagne à l’Everest
+p Hillary sobe de novo, com o filho Peter, o primeiro pico da vida, e lembra o Everest, o Polo Sul, o Ganges e as escolas do Nepal.
+e Hillary climbs his first peak again with his son Peter and recalls Everest, the South Pole, the Ganges and the schools of Nepal.
+s Hillary vuelve a subir con su hijo Peter la primera cumbre de su vida y recuerda el Everest, el Polo Sur, el Ganges y las escuelas de Nepal.
+f Hillary remonte avec son fils Peter le premier sommet de sa vie et se souvient de l’Everest, du pôle Sud, du Gange et des écoles du Népal.
+@flight-901;filme;1981;15;;en;12;polos,voo,história;https://www.nzonscreen.com/title/flight-901-the-erebus-disaster-1981;
+=acervo NZ On Screen
+T Flight 901: The Erebus Disaster / Voo 901: o acidente do monte Erebus / ~ / Vuelo 901: el accidente del monte Erebus / Vol 901 : la catastrophe du mont Erebus
+p Em 28 de novembro de 1979, um avião de turismo bateu no monte Erebus, na Antártida, e morreram as 257 pessoas a bordo. O programa conta a busca e a discussão sobre as causas.
+e On 28 November 1979 a sightseeing plane hit Mount Erebus in Antarctica, killing all 257 people on board. The programme covers the search and the argument over the causes.
+s El 28 de noviembre de 1979, un avión turístico chocó con el monte Erebus, en la Antártida, y murieron las 257 personas a bordo. El programa cuenta la búsqueda y la discusión sobre las causas.
+f Le 28 novembre 1979, un avion de tourisme s’est écrasé sur le mont Erebus, en Antarctique, tuant les 257 personnes à bord. L’émission raconte les recherches et le débat sur les causes.
+@off-the-beaten-track;filme;1973;;;en;L;montanha,mar,povos;https://www.nzonscreen.com/title/off-the-beaten-track-1973;
+=Edmund Hillary; câmera de Mike Gill
+T Off the Beaten Track / Fora do caminho batido / ~ / Fuera del camino trillado / Hors des sentiers battus
+p Hillary, com pouco mais de 50 anos, mostra os cantos menos visitados da Nova Zelândia e atravessa o monte Cook com amigos.
+e Hillary, in his early fifties, shows the least visited corners of New Zealand and traverses Mount Cook with friends.
+s Hillary, con poco más de 50 años, muestra los rincones menos visitados de Nueva Zelanda y atraviesa el monte Cook con amigos.
+f Hillary, la cinquantaine à peine passée, montre les coins les moins visités de Nouvelle-Zélande et traverse le mont Cook avec des amis.
+@hillary-adventure-world;serie;1974;;3;en;L;montanha,rios,mar;https://www.nzonscreen.com/title/the-adventure-world-of-sir-edmund-hillary-1974/series;
+=Edmund Hillary e Mike Gill
+T The Adventure World of Sir Edmund Hillary / O mundo de aventura de Edmund Hillary / ~ / El mundo de aventura de Edmund Hillary / Le monde d’aventure d’Edmund Hillary
+p Hillary e uma turma de amigos escalam uma parede nunca subida em Fiordland, torres no mar e descem rios de barco a jato.
+e Hillary and a band of friends climb an unclimbed wall in Fiordland and sea stacks, and run rivers by jet boat.
+s Hillary y un grupo de amigos escalan una pared nunca subida en Fiordland, torres en el mar y bajan ríos en lancha a chorro.
+f Hillary et une bande d’amis gravissent une paroi vierge du Fiordland et des tours en mer, puis descendent des rivières en jet-boat.
+@wild-south;serie;1981 a 1997;22-54;23;en;L;bichos,mar,ciência;https://www.nzonscreen.com/title/wild-south-1981/series;abriu,topo
+=TVNZ Natural History Unit
+T Wild South / Sul selvagem / ~ / Sur salvaje / Le Sud sauvage
+p A série que levou a história natural da Nova Zelândia para a televisão, começando pelas aves à beira do fim: kakapo, takahe, kiwi e o tordo das ilhas Chatham.
+e The series that brought New Zealand’s natural history to television, starting with birds on the brink: kākāpō, takahē, kiwi and the Chatham Island robin.
+s La serie que llevó la historia natural de Nueva Zelanda a la televisión, empezando por las aves al borde del fin: kakapo, takahe, kiwi y el petirrojo de las islas Chatham.
+f La série qui a porté l’histoire naturelle de Nouvelle-Zélande à la télévision, en commençant par les oiseaux au bord de la disparition : kakapo, takahé, kiwi et miro des Chatham.
+@black-robin;filme;1989;46;;en;L;bichos,história;https://www.nzonscreen.com/title/the-black-robin-a-chatham-island-story-1989;topo
+=TVNZ Natural History Unit; com Don Merton
+T The Black Robin: A Chatham Island Story / O tordo-negro das ilhas Chatham / ~ / El petirrojo negro de las islas Chatham / Le miro noir des îles Chatham
+p Restavam sete pássaros no mundo, só duas fêmeas. Don Merton e a equipe desceram um penhasco com eles na mochila para tentar salvar a espécie.
+e Seven birds were left in the world, only two of them female. Don Merton’s team carried them down a cliff to try to save the species.
+s Quedaban siete pájaros en el mundo, solo dos hembras. Don Merton y su equipo los bajaron por un acantilado para intentar salvar la especie.
+f Il restait sept oiseaux au monde, dont deux femelles. Don Merton et son équipe les ont descendus d’une falaise pour tenter de sauver l’espèce.
+@kakapo-night-parrot;filme;1982;24;;en;L;bichos;https://www.nzonscreen.com/all-series/wild-south/kakapo-night-parrot-1982/;
+=Rod Morris; TVNZ Natural History Unit
+T Kākāpō: Night Parrot / Kakapo, o papagaio da noite / ~ / Kakapo, el loro de la noche / Le kakapo, perroquet de la nuit
+p O papagaio mais pesado do mundo não voa e só sai à noite. Câmeras de visão noturna filmaram pela primeira vez o seu namoro.
+e The world’s heaviest parrot cannot fly and only comes out at night. Night-vision cameras filmed its courtship for the first time.
+s El loro más pesado del mundo no vuela y solo sale de noche. Cámaras de visión nocturna filmaron por primera vez su cortejo.
+f Le perroquet le plus lourd du monde ne vole pas et ne sort que la nuit. Des caméras nocturnes ont filmé sa parade pour la première fois.
+@kiwi-natural-history;filme;1991;53;;en;L;bichos;https://www.nzonscreen.com/all-series/wild-south/kiwi-a-natural-history-1991/;
+=TVNZ Natural History Unit
+T Kiwi: A Natural History / Kiwi: uma história natural / ~ / Kiwi: una historia natural / Le kiwi : une histoire naturelle
+p Um episódio inteiro para a ave que virou apelido de um país.
+e A whole episode for the bird that became a country’s nickname.
+s Un episodio entero para el ave que se volvió apodo de un país.
+f Un épisode entier pour l’oiseau devenu le surnom d’un pays.
+@kupe-voyaging;filme;1993;;;en;L;mar,povos,história;https://www.nzonscreen.com/videos/kupe-voyaging-by-the-stars-1993/;topo
+=com Hekenukumai Busby
+T Kupe: Voyaging by the Stars / Kupe: navegar pelas estrelas / ~ / Kupe: navegar por las estrellas / Kupe : naviguer aux étoiles
+p Hek Busby derruba um kauri, constrói uma canoa dupla e refaz pelo Pacífico a rota do navegador Kupe, guiado pelo céu como os antigos polinésios.
+e Hek Busby fells a kauri, builds a double-hulled canoe and retraces the navigator Kupe’s route across the Pacific, guided by the sky like the old Polynesians.
+s Hek Busby tala un kauri, construye una canoa doble y rehace por el Pacífico la ruta del navegante Kupe, guiado por el cielo como los antiguos polinesios.
+f Hek Busby abat un kauri, construit une pirogue double et refait dans le Pacifique la route du navigateur Kupe, guidé par le ciel comme les anciens Polynésiens.
+@hine-moana;video;2010;;;en;L;mar,povos;https://www.nzonscreen.com/title/tagata-pasifika-hine-moana-journey-home-2010;
+=Tagata Pasifika; reportagem de Adrian Stevanon
+T Hine Moana: A Journey Home / Hine Moana: a viagem de volta / ~ / Hine Moana: el viaje de regreso / Hine Moana : le voyage du retour
+p Um repórter que nunca tinha velejado embarca numa canoa tradicional com tripulação de várias ilhas do Pacífico, rumo a Samoa.
+e A reporter who had never sailed joins a traditional canoe with a crew from several Pacific islands, bound for Samoa.
+s Un reportero que nunca había navegado se embarca en una canoa tradicional con tripulación de varias islas del Pacífico, rumbo a Samoa.
+f Un reporter qui n’avait jamais navigué embarque sur une pirogue traditionnelle avec un équipage de plusieurs îles du Pacifique, cap sur les Samoa.
+@te-hono;filme;2012;;;en;L;povos,mar;https://www.nzonscreen.com/videos/te-hono-ki-aotearoa-2012/;
+=Jan Bieringa
+T Te Hono ki Aotearoa / Uma canoa maori na Holanda / A Māori canoe in Holland / Una canoa maorí en Holanda / Une pirogue maorie en Hollande
+p Um museu holandês encomenda uma canoa de guerra maori. O filme segue a madeira, a construção e o treino dos remadores que vão recebê-la nos canais.
+e A Dutch museum commissions a Māori war canoe. The film follows the timber, the building and the training of the paddlers who will take it on the canals.
+s Un museo holandés encarga una canoa de guerra maorí. La película sigue la madera, la construcción y el entrenamiento de los remeros que la llevarán por los canales.
+f Un musée néerlandais commande une pirogue de guerre maorie. Le film suit le bois, la construction et l’entraînement des pagayeurs qui la mèneront sur les canaux.
+@waka-warriors;serie;2015;;;en;L;mar,povos;https://www.nzonscreen.com/title/waka-warriors-first-episode-2015;
+=Māori Television
+T Waka Warriors / Aprendizes da canoa / ~ / Aprendices de la canoa / Les apprentis de la pirogue
+p Jovens largam o celular, enfrentam enjoo e mar bravo e aprendem as regras antigas da navegação numa canoa de viagem.
+e Young people leave their phones, face seasickness and rough water and learn the old rules of voyaging aboard a canoe.
+s Jóvenes dejan el celular, enfrentan mareo y mar bravo y aprenden las reglas antiguas de la navegación en una canoa de viaje.
+f Des jeunes laissent leur téléphone, affrontent le mal de mer et la houle et apprennent les anciennes lois du voyage à bord d’une pirogue.
+@i-am-the-river;filme;2010;53;;en;L;rios,povos,história;https://www.nzonscreen.com/videos/i-am-the-river-2010/;
+=Luigi Cutore; produção de Mark McNeill
+T I Am the River / Eu sou o rio / ~ / Yo soy el río / Je suis la rivière
+p Uma família acha no armário fotografias do fim do século 19 dos maori do rio Whanganui. De quem é essa memória?
+e A family finds in a closet late 19th-century photographs of the Māori of the Whanganui River. Whose memory is it?
+s Una familia encuentra en un armario fotografías de fines del siglo XIX de los maoríes del río Whanganui. ¿De quién es esa memoria?
+f Une famille retrouve dans un placard des photographies des Maoris de la rivière Whanganui, de la fin du XIXe siècle. À qui appartient cette mémoire ?
+@the-last-ocean;filme;2012;;;en;L;polos,mar,bichos;https://www.nzonscreen.com/title/the-last-ocean-2012;topo
+=Peter Young
+T The Last Ocean / O último oceano / ~ / El último océano / Le dernier océan
+p O mar de Ross, na Antártida, é um dos lugares mais inteiros do planeta. Peter Young filma pinguins e peixes sob o gelo e pergunta se devemos pescar ali.
+e Antarctica’s Ross Sea is one of the most intact places on the planet. Peter Young films penguins and fish under the ice and asks whether we should fish there.
+s El mar de Ross, en la Antártida, es uno de los lugares más intactos del planeta. Peter Young filma pingüinos y peces bajo el hielo y pregunta si debemos pescar allí.
+f La mer de Ross, en Antarctique, est l’un des lieux les plus intacts de la planète. Peter Young y filme manchots et poissons sous la glace et demande s’il faut y pêcher.
+@arctique-epf;filme;1997;;;fr;L;polos,história,ciência;https://www.canal-u.tv/video/cerimes/arctique.9064;topo
+=Pierre-François Degeorges
+T Arctique / Ártico: as expedições de Paul-Émile Victor / The Arctic: Paul-Émile Victor’s expeditions / Ártico: las expediciones de Paul-Émile Victor / ~
+p Imagens de arquivo das campanhas francesas na Groenlândia, de 1948 a 1951. Homens passaram dois invernos no meio do gelo, a 3 mil metros de altitude.
+e Archive footage of the French campaigns in Greenland from 1948 to 1951. Men spent two winters in the middle of the ice cap, at 3,000 metres.
+s Imágenes de archivo de las campañas francesas en Groenlandia, de 1948 a 1951. Hubo hombres que pasaron dos inviernos en medio del hielo, a 3.000 metros de altura.
+f Images d’archives des campagnes françaises au Groenland, de 1948 à 1951. Des hommes ont hiverné deux fois au centre de l’inlandsis, à 3 000 mètres d’altitude.
+@antarctique-epf;filme;;;;fr;L;polos,história,ciência;https://www.canal-u.tv/chaines/cerimes/antarctique;abriu
+=Pierre-François Degeorges
+T Antarctique / Antártida: os franceses em Port-Martin / Antarctica: the French at Port-Martin / Antártida: los franceses en Port-Martin / ~
+p Em janeiro de 1950, onze homens desembarcam na Terra Adélia e montam a base onde vão passar o inverno. Imagens de arquivo das expedições polares francesas.
+e In January 1950 eleven men land in Adélie Land and set up the base where they will spend the winter. Archive footage from the French polar expeditions.
+s En enero de 1950, once hombres desembarcan en Tierra Adelia y montan la base donde pasarán el invierno. Imágenes de archivo de las expediciones polares francesas.
+f En janvier 1950, onze hommes débarquent en Terre Adélie et installent la base où ils vont hiverner. Images d’archives des Expéditions polaires françaises.
+@karthala;filme;2006;;;fr;L;ciência,montanha;https://www.canal-u.tv/chaines/universite-numerique-de-la-reunion/le-karthala-un-volcan-meconnu;
+=Emmanuel Pons; Universidade da Reunião
+T Le Karthala, un volcan méconnu ? / Karthala, um vulcão pouco conhecido / Karthala, a little-known volcano / El Karthala, un volcán poco conocido / ~
+p Documentário universitário sobre o Karthala, vulcão ativo do arquipélago das Comores, no oceano Índico.
+e A university documentary on Karthala, the active volcano of the Comoros in the Indian Ocean.
+s Documental universitario sobre el Karthala, volcán activo del archipiélago de las Comoras, en el océano Índico.
+f Un documentaire universitaire sur le Karthala, volcan actif de l’archipel des Comores, dans l’océan Indien.
+@maurice-volcan;filme;;;;fr;L;ciência,montanha;https://www.canal-u.tv/chaines/universite-numerique-de-la-reunion/l-ile-maurice-un-volcan-oublie;
+=Universidade da Reunião
+T L’île Maurice, un volcan oublié / Ilha Maurício, um vulcão esquecido / Mauritius, a forgotten volcano / Mauricio, un volcán olvidado / ~
+p Quem olha a praia de Maurício não pensa em lava. A equipe procura os restos dos vulcões que fizeram a ilha.
+e No one on a beach in Mauritius thinks of lava. The crew looks for the remains of the volcanoes that made the island.
+s Quien mira la playa de Mauricio no piensa en lava. El equipo busca los restos de los volcanes que formaron la isla.
+f Sur une plage de Maurice, personne ne pense à la lave. L’équipe cherche les traces des volcans qui ont formé l’île.
+@esclaves-tromelin;filme;;;;fr;12;história,mar;https://www.inrap.fr/les-esclaves-oublies-de-tromelin-9513;topo
+=Inrap; com Max Guérout
+T Les esclaves oubliés de Tromelin / Os escravizados esquecidos de Tromelin / The Forgotten Slaves of Tromelin / Los esclavizados olvidados de Tromelin / ~
+p Em 1761, um navio francês naufragou numa ilhota do Índico, e os marinheiros foram embora sem os malgaxes escravizados. Arqueólogos foram procurar como eles sobreviveram.
+e In 1761 a French ship was wrecked on an islet in the Indian Ocean, and the sailors left without the enslaved Malagasy people. Archaeologists went to find out how they survived.
+s En 1761, un barco francés naufragó en un islote del Índico, y los marineros se fueron sin los malgaches esclavizados. Unos arqueólogos fueron a averiguar cómo sobrevivieron.
+f En 1761, un navire français fait naufrage sur un îlot de l’océan Indien, et les marins repartent sans les esclaves malgaches. Des archéologues sont allés chercher comment ils ont survécu.
+@archeologue-bulldozer;video;2010;13;;fr;L;história,ciência;https://www.inrap.fr/l-archeologue-et-le-bulldozer-9517;
+=Alexandre Auque e Sylvie Briet; Ina e Inrap
+T L’archéologue et le bulldozer / O arqueólogo e a escavadeira / The Archaeologist and the Bulldozer / El arqueólogo y la excavadora / ~
+p Com imagens de telejornais desde 1948, conta como a França aprendeu a escavar antes de construir por cima.
+e With newsreel footage from 1948 onwards, it tells how France learned to dig before building on top.
+s Con imágenes de noticieros desde 1948, cuenta cómo Francia aprendió a excavar antes de construir encima.
+f À partir d’images de journaux télévisés depuis 1948, il raconte comment la France a appris à fouiller avant de construire.

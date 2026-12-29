@@ -1,0 +1,235 @@
+@newtok
+T ~ / ~ / ~
+e The Yup’ik village of Newtok, in Alaska, loses ground every year to thaw and sea, and its people have to move everything. A close portrait of a whole community.
+s La aldea yup’ik de Newtok, en Alaska, pierde terreno cada año por el deshielo y el mar, y sus habitantes tienen que mudarlo todo. Retrato cercano de una comunidad entera.
+f Le village yup’ik de Newtok, en Alaska, perd du terrain chaque année à cause du dégel et de la mer, et ses habitants doivent tout déplacer. Le portrait proche de toute une communauté.
+@artifishal
+T ~ / Artifishal: la lucha por el salmón salvaje / Artifishal : la lutte pour les saumons sauvages
+e Asks whether hatcheries help or harm wild salmon, and listens to fishers, scientists and Indigenous peoples. A good debate about a solution that looks right and may go wrong.
+s Pregunta si los criaderos ayudan o perjudican al salmón salvaje y escucha a pescadores, científicos y pueblos indígenas. Buena discusión sobre una solución que parece correcta y puede salir mal.
+f Se demande si les écloseries aident ou menacent les saumons sauvages, en écoutant pêcheurs, scientifiques et peuples autochtones. Un bon débat sur une solution qui semble juste et peut mal tourner.
+@a-salmon-nation
+T ~ / Una nación del salmón / Une nation du saumon
+e Icelanders argue over salmon farms at sea and the risk to the wild fish of their rivers. An economic decision divides a small country.
+s Los islandeses discuten sobre las granjas de salmón en el mar y el riesgo para los peces salvajes de los ríos. Una decisión económica divide a un país pequeño.
+f Les Islandais débattent des élevages de saumons en mer et du risque pour les poissons sauvages des rivières. Une décision économique divise un petit pays.
+@corazon-salado
+T Salted Heart / ~ / Cœur salé
+e Surfer Ramón Navarro meets the Kawésqar people, who defend their waters in Chilean Patagonia. Cold sea, navigation and the voice of those who have lived there for a very long time.
+s El surfista Ramón Navarro se encuentra con el pueblo Kawésqar, que defiende sus aguas en la Patagonia chilena. Mar frío, navegación y la voz de quienes viven allí desde hace mucho.
+f Le surfeur Ramón Navarro rencontre le peuple kawésqar, qui défend ses eaux en Patagonie chilienne. Mer froide, navigation et la voix de ceux qui vivent là depuis très longtemps.
+@tribal-waters
+T ~ / Aguas de los pueblos / Les eaux des peuples
+e How the Indigenous peoples of a US reservation struggle to look after their own river. Water, fishing and rights go together in the life of the community.
+s La lucha de los pueblos indígenas de una reserva de Estados Unidos por cuidar su propio río. Agua, pesca y derechos van juntos en la vida de la comunidad.
+f La lutte des peuples autochtones d’une réserve des États-Unis pour prendre soin de leur rivière. Eau, pêche et droits vont ensemble dans la vie de la communauté.
+@undammed
+T ~ / Sin represas / Sans barrages
+e Amy Bowers Cordalis takes part in the fight to bring down dams and free the Klamath River in the United States. In a few minutes, what a free river means to those who live from it.
+s Amy Bowers Cordalis participa en la lucha para derribar represas y liberar el río Klamath, en Estados Unidos. En pocos minutos, lo que significa un río libre para quienes viven de él.
+f Amy Bowers Cordalis participe à la lutte pour abattre des barrages et libérer le fleuve Klamath, aux États-Unis. En quelques minutes, ce que signifie un fleuve libre pour ceux qui en vivent.
+@takayna
+T ~ / ~ / ~
+e Asks whether running can help save the forest of Takayna, in Tasmania, threatened by logging. Long-distance running and the defence of a very old forest.
+s Pregunta si correr puede ayudar a salvar el bosque de Takayna, en Tasmania, amenazado por la tala. Carrera de larga distancia y defensa de un bosque muy antiguo.
+f Se demande si courir peut aider à sauver la forêt de Takayna, en Tasmanie, menacée par l’exploitation du bois. Course de fond et défense d’une forêt très ancienne.
+@sea-country
+T ~ / País del mar / Le pays de la mer
+e The struggle to save a small island and its people’s way of life in a fast-changing world. The bond between people, sea and memory.
+s La lucha por salvar una isla pequeña y el modo de vida de su gente en un mundo que cambia deprisa. El vínculo entre el pueblo, el mar y la memoria.
+f La lutte pour sauver une petite île et le mode de vie de ses habitants dans un monde qui change vite. Le lien entre un peuple, la mer et la mémoire.
+@the-refuge
+T ~ / El refugio / Le refuge
+e On the defence of the Arctic Refuge in Alaska, one of the country’s great wild areas, and of those who depend on that land. Fifteen minutes that explain what is at stake.
+s Sobre la defensa del Refugio Ártico, en Alaska, una de las grandes áreas salvajes del país, y de quienes dependen de esa tierra. En quince minutos explica lo que está en juego.
+f Sur la défense du Refuge arctique, en Alaska, l’une des grandes zones sauvages du pays, et de ceux qui en dépendent. Quinze minutes pour comprendre l’enjeu.
+@the-fishermans-son
+T ~ / El hijo del pescador / Le fils du pêcheur
+e Ramón Navarro grew up in a fishing family at Punta de Lobos, in Chile, and became a big-wave surfer. The film shows how he uses his fame to protect the coast.
+s Ramón Navarro creció en una familia de pescadores en Punta de Lobos, en Chile, y se hizo surfista de olas gigantes. La película muestra cómo usa su fama para proteger la costa.
+f Ramón Navarro a grandi dans une famille de pêcheurs à Punta de Lobos, au Chili, et est devenu surfeur de grosses vagues. Le film montre comment il use de sa notoriété pour protéger la côte.
+@run-to-save-a-watershed
+T Run to Save a Watershed / ~ / Courir pour sauver un bassin versant
+e Felipe Cancino runs 120 kilometres along Chile’s Maipo valley to show what hydroelectric plants do to it. Mountain running with a clear purpose.
+s Felipe Cancino corre 120 kilómetros por el valle del río Maipo, en Chile, para mostrar el efecto de las hidroeléctricas. Carrera de montaña con un motivo claro.
+f Felipe Cancino court 120 kilomètres dans la vallée du Maipo, au Chili, pour montrer l’effet des centrales hydroélectriques. De la course en montagne avec une raison claire.
+@cerro-torre
+T ~ / Cerro Torre: el mayor desafío / Cerro Torre : le plus grand défi
+e David Lama and Peter Ortner spend three years trying to climb Cerro Torre, in Patagonia, by a famous and much-disputed route. The film also discusses mistakes and the ethics of climbing.
+s David Lama y Peter Ortner pasan tres años intentando subir el Cerro Torre, en la Patagonia, por una ruta famosa y muy discutida. La película también habla de los errores y la ética de quien escala.
+f David Lama et Peter Ortner passent trois ans à tenter le Cerro Torre, en Patagonie, par une voie célèbre et très contestée. Le film parle aussi des erreurs et de l’éthique de l’alpinisme.
+@pororoca
+T Pororoca: Surfing the Amazon / Pororoca: surf en la Amazonia / Pororoca : surfer en Amazonie
+e Carlos Burle, Eraldo Gueiros and Ross Clark-Jones travel to a remote part of the Amazon to surf the pororoca, the tidal wave that runs up the river.
+s Carlos Burle, Eraldo Gueiros y Ross Clark-Jones viajan a una parte remota de la Amazonia para surfear la pororoca, la ola de marea que sube por el río.
+f Carlos Burle, Eraldo Gueiros et Ross Clark-Jones vont dans un coin reculé d’Amazonie surfer la pororoca, le mascaret qui remonte le fleuve.
+@gigante-de-pedra
+T Stone Giant / Gigante de piedra / Le géant de pierre
+e Felipe Camargo climbs the mouth of Casa de Pedra cave, in São Paulo state, said to be the largest cave entrance in the world. A Brazilian adventure little seen outside climbing.
+s Felipe Camargo escala la boca de la Casa de Pedra, en el estado de São Paulo, señalada como la mayor entrada de cueva del mundo. Una aventura brasileña poco vista fuera de la escalada.
+f Felipe Camargo grimpe l’entrée de la Casa de Pedra, dans l’État de São Paulo, présentée comme la plus grande entrée de grotte au monde. Une aventure brésilienne peu vue hors du monde de l’escalade.
+@valley-uprising
+T ~ / La revuelta del valle / La révolte de la vallée
+e Fifty years of climbing in Yosemite, with rivalry, life outside the rules and enormous walls. It shows where much of today’s climbing culture came from.
+s Cincuenta años de escalada en Yosemite, con rivalidad, vida fuera de las reglas y paredes enormes. Ayuda a entender de dónde viene buena parte de la cultura de la escalada de hoy.
+f Cinquante ans d’escalade à Yosemite : rivalités, vie hors des règles et parois immenses. On y voit d’où vient une bonne part de la culture de l’escalade d’aujourd’hui.
+@dirtbag
+T ~ / Dirtbag: la leyenda de Fred Beckey / Dirtbag : la légende de Fred Beckey
+e Portrait of Fred Beckey, the American mountaineer who opened many routes and lived almost only to climb. The admiration he inspired and the personal price of that choice.
+s Retrato de Fred Beckey, montañista estadounidense que abrió muchas vías y vivió casi solo para subir montañas. La admiración que despertaba y el precio personal de esa elección.
+f Portrait de Fred Beckey, alpiniste américain qui a ouvert de nombreuses voies et n’a presque vécu que pour grimper. L’admiration qu’il suscitait et le prix personnel de ce choix.
+@tribute-to-failure
+T ~ / Tributo al fracaso / Hommage à l’échec
+e Four Swiss alpinists try a new route on Shivling, a 6,543-metre mountain in India. The interest is in the decision to go on or turn back, told without hiding the fear.
+s Cuatro alpinistas suizos intentan una ruta nueva en el Shivling, montaña de 6.543 metros en la India. Lo interesante es la decisión de seguir o volver, contada sin esconder el miedo.
+f Quatre alpinistes suisses tentent une voie nouvelle au Shivling, un sommet de 6 543 mètres en Inde. Tout est dans la décision de continuer ou de renoncer, racontée sans cacher la peur.
+@lunag-ri-2
+T ~ / Lunag Ri: segundo intento / Lunag Ri : deuxième tentative
+e David Lama and Conrad Anker return to Lunag Ri, 6,907 metres, in the Himalayas, and face bad weather and a medical emergency. How an expedition changes within hours.
+s David Lama y Conrad Anker vuelven al Lunag Ri, en el Himalaya, de 6.907 metros, y enfrentan mal tiempo y un problema de salud. Cómo una expedición cambia en pocas horas.
+f David Lama et Conrad Anker retournent au Lunag Ri, 6 907 mètres, dans l’Himalaya, et affrontent le mauvais temps et un problème de santé. Comment une expédition bascule en quelques heures.
+@k2-impossible-descent
+T ~ / K2: el descenso imposible / K2 : la descente impossible
+e Andrzej Bargiel travels from Poland to Pakistan to ski down K2, the second-highest mountain in the world. The film follows the preparation and the descent from the summit.
+s Andrzej Bargiel viaja de Polonia a Pakistán para bajar esquiando el K2, la segunda montaña más alta del mundo. La película sigue la preparación y el descenso desde la cumbre.
+f Andrzej Bargiel part de Pologne pour le Pakistan afin de descendre à skis le K2, deuxième sommet du monde. Le film suit la préparation et la descente depuis la cime.
+@reel-rock
+T ~ / ~ / ~
+e Climbing stories from around the world, with well-known athletes and beginners. For anyone who wants to see the mountain from many sides, in separate episodes.
+s Historias de escalada por el mundo, con atletas conocidos y gente que empieza ahora. Para quien quiere ver la montaña desde muchos lados, en episodios separados.
+f Des histoires d’escalade du monde entier, avec des athlètes connus et des débutants. Pour voir la montagne sous plusieurs angles, en épisodes séparés.
+@earthrise
+T ~ / Earthrise: la historia de la foto de la Tierra vista desde la Luna / Earthrise : l’histoire de la photo du lever de Terre
+e The three Apollo 8 astronauts recall the day they photographed Earth rising behind the Moon in 1968. Simple, well told, and a good match for the Apollo 8 film in the Film Library.
+s Los tres astronautas del Apolo 8 recuerdan el día en que fotografiaron la Tierra asomando tras la Luna, en 1968. Sencillo, bien contado, y combina con la película del Apolo 8 de la Filmoteca.
+f Les trois astronautes d’Apollo 8 se souviennent du jour où ils ont photographié la Terre se levant derrière la Lune, en 1968. Simple, bien raconté, à voir avec le film d’Apollo 8 de la Filmothèque.
+@antarctic-crossing
+T ~ / La travesía de la Antártida / La traversée de l’Antarctique
+e The first overland crossing of Antarctica, between 1955 and 1958, filmed by those who were on it. Vivian Fuchs, Edmund Hillary, the dogs and the tractors. The film was nominated for an Oscar.
+s La primera travesía por tierra de la Antártida, entre 1955 y 1958, filmada por quienes estaban en ella. Aparecen Vivian Fuchs, Edmund Hillary, los perros y los tractores. Fue nominada al Óscar.
+f La première traversée terrestre de l’Antarctique, entre 1955 et 1958, filmée par ceux qui y étaient. Vivian Fuchs, Edmund Hillary, les chiens et les tracteurs. Le film a été nommé aux Oscars.
+@the-great-achievement
+T ~ / La gran hazaña / Le grand exploit
+e Edmund Hillary’s New Zealand team lays depots across Antarctica and reaches the South Pole with adapted farm tractors. A good companion to the film of the full crossing.
+s El equipo neozelandés de Edmund Hillary instala depósitos en la Antártida y llega al Polo Sur con tractores de granja adaptados. Buen complemento de la película de la travesía completa.
+f L’équipe néo-zélandaise d’Edmund Hillary installe des dépôts en Antarctique et atteint le pôle Sud avec des tracteurs agricoles adaptés. Un bon complément au film de la traversée complète.
+@tasman-glacier
+T ~ / Glaciar Tasman: ejercicio polar / Glacier Tasman : exercice polaire
+e Before going to Antarctica, Hillary’s team trains with dogs, a ski plane and blizzards on a New Zealand glacier. Hillary himself narrates.
+s Antes de ir a la Antártida, el equipo de Hillary entrena con perros, avión con esquís y ventisca en un glaciar de Nueva Zelanda. Narra el propio Hillary.
+f Avant de partir pour l’Antarctique, l’équipe de Hillary s’entraîne avec des chiens, un avion à skis et le blizzard sur un glacier de Nouvelle-Zélande. Hillary lui-même raconte.
+@sea-pillars-great-barrier
+T ~ / Las columnas de piedra de la isla Great Barrier / Les piliers de mer de l’île Great Barrier
+e Edmund Hillary and friends go to climb the Needles, stone towers in the sea off Great Barrier Island. A good-humoured side of the man who reached the top of Everest.
+s Edmund Hillary y sus amigos van a escalar las Needles, torres de piedra en el mar, cerca de la isla Great Barrier. Un lado de buen humor del hombre que llegó a la cima del Everest.
+f Edmund Hillary et ses amis vont grimper les Needles, des tours de pierre en mer, près de l’île Great Barrier. Le côté plein d’humour de l’homme qui a atteint le sommet de l’Everest.
+@gago-coutinho-almirante
+T Gago Coutinho: the Admiral with a Lieutenant’s Soul / Gago Coutinho: el almirante con alma de teniente / Gago Coutinho : l’amiral à l’âme de lieutenant
+e The life of Admiral Gago Coutinho, who flew with Sacadura Cabral from Lisbon to Rio de Janeiro in 1922. It explains air navigation before satellites.
+s Biografía del almirante Gago Coutinho, que con Sacadura Cabral voló de Lisboa a Río de Janeiro en 1922. Explica la navegación aérea antes de los satélites.
+f La vie de l’amiral Gago Coutinho, qui vola avec Sacadura Cabral de Lisbonne à Rio de Janeiro en 1922. On y comprend la navigation aérienne avant les satellites.
+@gago-coutinho-homens-e-avioes
+T Men and Planes: Gago Coutinho / Hombres y aviones: Gago Coutinho / Des hommes et des avions : Gago Coutinho
+e A black-and-white programme for Gago Coutinho’s centenary, on the navigator and scientist who adapted the sextant for flight. Also a document of the television of its time.
+s Programa en blanco y negro hecho en el centenario de Gago Coutinho, sobre el navegante y científico que adaptó el sextante para el vuelo. También es un documento de la televisión de la época.
+f Une émission en noir et blanc pour le centenaire de Gago Coutinho, navigateur et scientifique qui adapta le sextant au vol. Un document aussi sur la télévision de l’époque.
+@primeiro-voo-lisboa-rio
+T Fifty Years of the First Lisbon to Rio Flight / Cincuentenario del primer vuelo Lisboa a Río de Janeiro / Les cinquante ans du premier vol Lisbonne-Rio
+e Marks 50 years since the first air crossing of the South Atlantic, made in seaplanes by Sacadura Cabral and Gago Coutinho. Portraits, archive footage and what it meant for aviation.
+s Recuerda los 50 años de la primera travesía aérea del Atlántico Sur, hecha en hidroaviones por Sacadura Cabral y Gago Coutinho. Retratos, imágenes de archivo y su importancia para la aviación.
+f Rappelle les 50 ans de la première traversée aérienne de l’Atlantique Sud, en hydravion, par Sacadura Cabral et Gago Coutinho. Portraits, images d’archives et portée pour l’aviation.
+@oswaldo-cruz-na-amazonia
+T Oswaldo Cruz in the Amazon / Oswaldo Cruz en la Amazonia / Oswaldo Cruz en Amazonie
+e Almost a hundred years later, researchers retrace the physician Oswaldo Cruz’s journey to the Amazon with films, letters, photos and cartoons. Science, health and life in the northern ports.
+s Casi cien años después, investigadores rehacen el viaje del médico Oswaldo Cruz a la Amazonia, con películas, cartas, fotos y caricaturas. Ciencia, salud y la vida en los puertos del norte.
+f Près de cent ans plus tard, des chercheurs refont le voyage du médecin Oswaldo Cruz en Amazonie, avec films, lettres, photos et caricatures. Science, santé et vie des ports du Nord.
+@baniwa-plantas-e-curas
+T Baniwa: a Story of Plants and Cures / Baniwa: una historia de plantas y curas / Baniwa : une histoire de plantes et de soins
+e The healing knowledge of the Baniwa people of the Upper Rio Negro, told by plant experts, shamans and healers. The forest as a place of knowledge.
+s Los saberes de curación del pueblo Baniwa, del Alto Río Negro, contados por conocedores de plantas, chamanes y rezadores. La selva como lugar de conocimiento.
+f Les savoirs de guérison du peuple baniwa, du haut rio Negro, racontés par des connaisseurs de plantes, des chamanes et des guérisseurs. La forêt comme lieu de connaissance.
+@cinematografo-dresden
+T Brazilian Cinematograph in Dresden / Cinematógrafo brasileño en Dresde / Le cinématographe brésilien à Dresde
+e Recovers two Brazilian films shown in Germany in 1911, described as the country’s first known scientific films. History of cinema, of medicine and of the Minas Gerais backlands.
+s Rescata dos películas brasileñas exhibidas en Alemania en 1911, señaladas como las primeras películas científicas conocidas del país. Historia del cine, de la medicina y del interior de Minas Gerais.
+f Retrouve deux films brésiliens montrés en Allemagne en 1911, présentés comme les premiers films scientifiques connus du pays. Histoire du cinéma, de la médecine et de l’intérieur du Minas Gerais.
+@expedicoes-sesctv
+T Expeditions / Expediciones / Expéditions
+e Paula Saldanha and Roberto Werneck travel Brazil and show peoples, customs, rivers, islands and parks, from the Kuarup ceremony in the Xingu to Ilha Grande.
+s Paula Saldanha y Roberto Werneck recorren Brasil y muestran pueblos, costumbres, ríos, islas y parques, del Kuarup en el Xingu a Ilha Grande.
+f Paula Saldanha et Roberto Werneck parcourent le Brésil et montrent peuples, coutumes, fleuves, îles et parcs, du Kuarup du Xingu à Ilha Grande.
+@interdependence
+T ~ / Interdependencia / Interdépendance
+e Eleven short films by directors from several continents on how people relate to nature as the climate changes. The Brazilian one, by Daniela Thomas, listens to the Kalapalo of the Xingu.
+s Once cortos de cineastas de varios continentes sobre la relación entre las personas y la naturaleza en tiempos de cambio del clima. El brasileño, de Daniela Thomas, escucha a los Kalapalo del Xingu.
+f Onze courts métrages de cinéastes de plusieurs continents sur les liens entre les gens et la nature à l’heure où le climat change. Celui du Brésil, de Daniela Thomas, écoute les Kalapalo du Xingu.
+@nos-caminhos-dos-viajantes
+T On the Travellers’ Paths / En los caminos de los viajeros / Sur les chemins des voyageurs
+e Retraces journeys of 19th-century naturalists in Brazil, starting with Darwin at St Peter and St Paul, Noronha and Abrolhos. Expedition, natural history and landscapes we can still visit.
+s Rehace viajes de naturalistas del siglo XIX por Brasil, empezando con Darwin en San Pedro y San Pablo, Noronha y Abrolhos. Expedición, historia natural y paisajes que aún podemos visitar.
+f Refait les voyages de naturalistes du XIXe siècle au Brésil, en commençant par Darwin à Saint-Pierre-et-Saint-Paul, Noronha et Abrolhos. Expédition, histoire naturelle et paysages encore accessibles.
+@jalapao-deserto-das-aguas
+T Jalapão: the Desert of Waters / Jalapão: el desierto de las aguas / Jalapão : le désert des eaux
+e On Jalapão, in the east of Tocantins state, with clean rivers, dunes and one of the country’s most important protected areas. A place many people know only from photos.
+s Sobre el Jalapão, en el este de Tocantins, con ríos limpios, dunas y una de las áreas protegidas más importantes del país. Un lugar que mucha gente solo vio en fotos.
+f Sur le Jalapão, dans l’est du Tocantins, avec ses rivières claires, ses dunes et l’une des aires protégées les plus importantes du pays. Un lieu que beaucoup ne connaissent qu’en photo.
+@pre-historia-brasileira
+T Brazilian Prehistory: a Time to Be Discovered / Prehistoria brasileña: un tiempo por descubrir / La préhistoire du Brésil : un temps à découvrir
+e The work of archaeologist Niède Guidon at Serra da Capivara and the debate over when people reached the Americas. A good way into Brazilian archaeology.
+s El trabajo de la arqueóloga Niède Guidon en la Serra da Capivara y la discusión sobre cuándo llegó la gente a las Américas. Buena entrada a la arqueología brasileña.
+f Le travail de l’archéologue Niède Guidon à la Serra da Capivara et le débat sur l’arrivée des humains en Amérique. Une bonne entrée dans l’archéologie brésilienne.
+@canion-do-poti
+T The Poti Canyon: Piauí Sculpted by Time / Cañón del Poti: el Piauí esculpido por el tiempo / Le canyon du Poti : le Piauí sculpté par le temps
+e Through the Poti River canyon and Pedra do Castelo, with sandstone halls and ancient paintings, in Piauí. Very recent: it aired on 26 December 2026.
+s Recorre el cañón del río Poti y la Pedra do Castelo, con salones de arenisca y pinturas antiguas, en Piauí. Es muy reciente: se emitió el 26 de diciembre de 2026.
+f Le canyon du Poti et la Pedra do Castelo, avec leurs salles de grès et leurs peintures anciennes, dans le Piauí. Tout récent : diffusé le 26 décembre 2026.
+@expedicoes-pico-da-bandeira
+T Expeditions at Pico da Bandeira / Expediciones en el Pico da Bandeira / Expéditions au Pico da Bandeira
+e The crew climbs Pico da Bandeira, in Caparaó, through forests and waterfalls. It explains why the peak was taken for Brazil’s highest point until the 1960s.
+s El equipo sube el Pico da Bandeira, en Caparaó, entre bosques y cascadas. Explica por qué se lo tuvo por el punto más alto de Brasil hasta los años sesenta.
+f L’équipe gravit le Pico da Bandeira, dans le Caparaó, entre forêts et cascades. On apprend pourquoi il a passé pour le point culminant du Brésil jusqu’aux années 1960.
+@expedicoes-noronha
+T Fernando de Noronha, Part 1 / Fernando de Noronha, parte 1 / Fernando de Noronha, 1re partie
+e The crew learns to dive, explores Noronha’s marine park and joins the Tamar Project with the turtles. Beach, island history and conservation work.
+s El equipo aprende a bucear, recorre el parque marino de Noronha y acompaña al Proyecto Tamar con las tortugas. Playa, historia de la isla y trabajo de conservación.
+f L’équipe apprend à plonger, parcourt le parc marin de Noronha et suit le projet Tamar auprès des tortues. Plage, histoire de l’île et travail de conservation.
+@do-colo-da-terra
+T From the Lap of the Earth / Del regazo de la Tierra / Dans les bras de la Terre
+e Childhood among the Guarani Kaiowá, Guarani Nhandeva, Baniwa and Khisetje, with games, crafts and teachings. Calm and beautiful, for families, schools and anyone who wants to hear of other ways to raise children.
+s La infancia entre los Guarani Kaiowá, Guarani Nhandeva, Baniwa y Khisetje, con juegos, oficios y enseñanzas. Bonito y tranquilo, para familias, escuelas y quien quiera conocer otras maneras de criar hijos.
+f L’enfance chez les Guarani Kaiowá, Guarani Nhandeva, Baniwa et Khisetje : jeux, savoir-faire et enseignements. Beau et calme, pour les familles, les écoles et ceux qui veulent entendre d’autres façons d’élever des enfants.
+@o-jabuti-e-a-anta
+T The Tortoise and the Tapir / La tortuga y el tapir / La tortue et le tapir
+e Eliza Capai travels by boat on the Xingu, Tapajós and Ene rivers and talks with river dwellers, fishers and Indigenous people about hydroelectric dams.
+s Eliza Capai viaja en barco por los ríos Xingu, Tapajós y Ene y conversa con ribereños, pescadores e indígenas sobre las hidroeléctricas.
+f Eliza Capai voyage en bateau sur le Xingu, le Tapajós et l’Ene et parle des barrages hydroélectriques avec des riverains, des pêcheurs et des Autochtones.
+@krenak
+T ~ / ~ / ~
+e Leaders tell the story of the Krenak people of Minas Gerais, from 19th-century persecution to the mud that hit the Rio Doce in 2015. Their version, in their own words.
+s Líderes cuentan la historia del pueblo Krenak, en Minas Gerais, de la persecución del siglo XIX al lodo que alcanzó el Rio Doce en 2015. Su versión, con sus palabras.
+f Des responsables racontent l’histoire du peuple krenak, au Minas Gerais, de la persécution du XIXe siècle à la boue qui a frappé le Rio Doce en 2015. Leur version, avec leurs mots.
+@curandeiras
+T Women Healers / Curanderas / Guérisseuses
+e Wlad Lima, Mãe Rita D’Oxum and Tereza Tupinambá show forms of healing from the Amazon of Pará, with Black and Indigenous roots. Three strong women and their places in 25 minutes.
+s Wlad Lima, Mãe Rita D’Oxum y Tereza Tupinambá muestran formas de curación de la Amazonia de Pará, con raíces negras e indígenas. Tres mujeres fuertes y sus lugares en 25 minutos.
+f Wlad Lima, Mãe Rita D’Oxum et Tereza Tupinambá montrent des formes de soin de l’Amazonie du Pará, aux racines noires et autochtones. Trois femmes fortes et leurs lieux en 25 minutes.
+@usp-serra-do-imeri
+T Serra do Imeri Expedition: a Scientific Adventure in the Mountains of the Amazon / Expedición Serra do Imeri: una aventura científica en las montañas de la Amazonia / Expédition Serra do Imeri : une aventure scientifique dans les montagnes d’Amazonie
+e University of São Paulo researchers, with army support, reach Serra do Imeri for the first time, on the Venezuelan border, and find new species.
+s Investigadores de la Universidad de São Paulo, con apoyo del Ejército, llegan por primera vez a la Serra do Imeri, en la frontera con Venezuela, y encuentran especies nuevas.
+f Des chercheurs de l’université de São Paulo, avec l’appui de l’armée, atteignent pour la première fois la Serra do Imeri, à la frontière du Venezuela, et y trouvent des espèces nouvelles.
+@usp-fascinio-do-universo
+T The Wonder of the Universe / La fascinación del universo / La fascination de l’univers
+e Videos from the University of São Paulo on stars, galaxies, the origin of atoms and the giant GMT telescope, in which Brazil takes part.
+s Videos de la Universidad de São Paulo que explican estrellas, galaxias, el origen de los átomos y el telescopio gigante GMT, en el que participa Brasil.
+f Des vidéos de l’université de São Paulo sur les étoiles, les galaxies, l’origine des atomes et le télescope géant GMT, auquel le Brésil participe.
+@fapesp-imeri
+T Researchers Reach Serra do Imeri for the First Time / Investigadores llegan por primera vez a la Serra do Imeri / Des chercheurs atteignent la Serra do Imeri pour la première fois
+e Biologist Miguel Trefaut Rodrigues shows frogs, lizards and other animals from Serra do Imeri that seem new to science. It completes the university’s video.
+s El biólogo Miguel Trefaut Rodrigues muestra sapos, lagartos y otros animales de la Serra do Imeri que parecen nuevos para la ciencia. Completa el video de la universidad.
+f Le biologiste Miguel Trefaut Rodrigues montre grenouilles, lézards et autres animaux de la Serra do Imeri qui semblent nouveaux pour la science. Il complète la vidéo de l’université.
+@fapesp-diario-de-bordo
+T Ship’s Log: the Amaryllis Expedition / Cuaderno de bitácora: expedición Amaryllis / Journal de bord : l’expédition Amaryllis
+e A journalist boards the French ship Marion Dufresne and shows how mud is collected from the Atlantic floor near the Amazon. The mud holds the history of the climate.
+s Un periodista se embarca en el buque francés Marion Dufresne y muestra la recolección de lodo en el fondo del Atlántico, cerca del Amazonas. El lodo guarda la historia del clima.
+f Un journaliste embarque sur le navire français Marion Dufresne et montre le prélèvement de boue au fond de l’Atlantique, près de l’Amazone. Cette boue garde l’histoire du climat.

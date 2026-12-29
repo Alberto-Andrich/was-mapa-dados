@@ -1,0 +1,261 @@
+# @id;tipo;ano;duracao;episodios;idioma;idade;temas;endereco;marcas   | =quem fez | T original / pt / en / es / fr (~ = igual ao original) | p e s f = frases
+# duracao em minutos: 23 | 4-29 (cada episodio) | vazio. marcas: of = idade oficial, of nao = sugestao; emb=endereco do player; nota=chave; abriu = pagina aberta
+@far-out;serie;2024 a 2025;24-33;3;en;L;espaço,ciência;https://plus.nasa.gov/series/far-out/;abriu
+=NASA
+T Far Out / Lá longe / ~ / A lo lejos / Au loin
+p Visita os bastidores das missões da NASA, da comida de astronauta às velas que navegam com a luz do Sol. É para quem gosta de ver como as coisas são feitas.
+e Goes behind the scenes of NASA missions, from astronaut food to sails that travel on sunlight. For anyone who likes to see how things are made.
+s Visita la trastienda de las misiones de la NASA, de la comida de los astronautas a las velas que navegan con la luz del Sol.
+f Visite les coulisses des missions de la NASA, des repas d’astronautes aux voiles poussées par la lumière du Soleil.
+@down-to-earth;serie;2023;3-29;9;en;L;espaço;https://plus.nasa.gov/series/down-to-earth/;abriu
+=NASA
+T Down To Earth / De volta à Terra / ~ / De vuelta a la Tierra / Retour sur Terre
+p Astronautas contam como é sair de casa, viver sem peso e olhar a Terra de cima, e o que muda neles depois disso.
+e Astronauts describe leaving home, living without weight and seeing Earth from above, and what changes in them afterwards.
+s Astronautas cuentan cómo es salir de casa, vivir sin peso y mirar la Tierra desde arriba, y qué cambia en ellos después.
+f Des astronautes racontent le départ, la vie sans pesanteur, la Terre vue d’en haut, et ce que cela change en eux.
+@elements-of-webb;serie;2023;1-5;13;en;L;espaço,ciência;https://plus.nasa.gov/series/elements-of-webb/;abriu
+=NASA
+T Elements of Webb / Os elementos do Webb / ~ / Los elementos del Webb / Les éléments du Webb
+p Ouro, berílio, carbono, hélio: cada vídeo curto explica por que um material foi parar no telescópio James Webb. O ouro dos espelhos caberia em cinco alianças.
+e Gold, beryllium, carbon, helium: each short video explains why a material ended up in the James Webb telescope. The gold on its mirrors would make about five wedding rings.
+s Oro, berilio, carbono, helio: cada video corto explica por qué un material llegó al telescopio James Webb. El oro de los espejos alcanzaría para unos cinco anillos de boda.
+f Or, béryllium, carbone, hélium : chaque courte vidéo explique pourquoi une matière se trouve dans le télescope James Webb. L’or des miroirs suffirait à peu près pour cinq alliances.
+@path-to-the-pad;serie;2023;8-15;4;en;L;espaço;https://plus.nasa.gov/series/path-to-the-pad/;abriu
+=NASA
+T Artemis I: Path to the Pad / Artemis I: a caminho da plataforma / ~ / Artemis I: camino a la plataforma / Artemis I : en route vers le pas de tir
+p Acompanha o foguete e a nave da Artemis I da montagem ao lançamento e ao resgate no mar. Veja antes do documentário da mesma missão.
+e Follows the Artemis I rocket and spacecraft from assembly to launch and recovery at sea. Watch it before the documentary on the same mission.
+s Sigue el cohete y la nave de Artemis I desde el montaje hasta el lanzamiento y el rescate en el mar. Conviene verla antes del documental de la misma misión.
+f Suit la fusée et le vaisseau d’Artemis I de l’assemblage au lancement et à la récupération en mer. À voir avant le documentaire sur la même mission.
+@surprisingly-stem;serie;2023 a 2026;4-7;18;en;L;ciência,espaço;https://plus.nasa.gov/series/surprisingly-stem/;abriu
+=NASA
+T Surprisingly STEM / Profissões inesperadas da ciência / ~ / Oficios inesperados de la ciencia / Les métiers inattendus de la science
+p Quem costura a manta térmica de uma nave? Quem cuida das rochas da Lua? A série apresenta ofícios que pouca gente imagina existir na NASA.
+e Who sews a spacecraft’s thermal blanket? Who looks after the Moon rocks? The series introduces NASA jobs few people know exist.
+s ¿Quién cose la manta térmica de una nave? ¿Quién cuida las rocas de la Luna? La serie presenta oficios de la NASA que poca gente imagina.
+f Qui coud la couverture thermique d’un vaisseau ? Qui veille sur les roches lunaires ? La série présente des métiers de la NASA que peu de gens imaginent.
+@moon-101;serie;2023;23-59;12;en;10;espaço,história,ciência;https://plus.nasa.gov/series/moon-101/;abriu
+=NASA
+T Moon 101 / Lua: o curso básico / ~ / Luna: curso básico / La Lune : le cours de base
+p Cientistas e engenheiros do tempo da Apollo, entre eles o astronauta e geólogo Harrison Schmitt, explicam como fizeram e o que aprenderam. É aula, sem pressa.
+e Scientists and engineers from the Apollo years, among them astronaut and geologist Harrison Schmitt, explain what they did and what they learned. These are proper lessons, unhurried.
+s Científicos e ingenieros de la época de Apolo, entre ellos el astronauta y geólogo Harrison Schmitt, explican cómo lo hicieron y qué aprendieron. Son clases, sin prisa.
+f Des scientifiques et ingénieurs des années Apollo, dont l’astronaute et géologue Harrison Schmitt, expliquent ce qu’ils ont fait et appris. De vrais cours, sans hâte.
+@leaders-in-lidar;serie;2023;5-10;6;en;10;ciência,espaço;https://plus.nasa.gov/series/leaders-in-lidar/;abriu
+=NASA Goddard
+T Leaders in Lidar / Os pioneiros do lidar / ~ / Los pioneros del lidar / Les pionniers du lidar
+p O laser que mede o relevo da Terra, da Lua e de outros planetas tem uma história de tentativa e erro, contada por quem trabalhou nele.
+e The laser that measures the relief of Earth, the Moon and other planets has its own story of trial and error, told by those who worked on it.
+s El láser que mide el relieve de la Tierra, la Luna y otros planetas tiene una historia de ensayo y error, contada por quienes trabajaron en él.
+f Le laser qui mesure le relief de la Terre, de la Lune et d’autres planètes a son histoire d’essais et d’erreurs, racontée par ceux qui y ont travaillé.
+@space-out;serie;2023 a 2024;30-32;7;sf;L;espaço;https://plus.nasa.gov/series/space-out/;abriu
+=NASA
+T Space Out / Viagem parada pelo espaço / ~ / Viaje quieto por el espacio / Voyage immobile dans l’espace
+p Meia hora de imagens de Marte, Saturno e do Sol com música calma. Boa para deixar na tela e respirar.
+e Half an hour of images of Mars, Saturn and the Sun with calm music. Good to leave on the screen while you breathe.
+s Media hora de imágenes de Marte, Saturno y el Sol con música tranquila. Buena para dejar en la pantalla y respirar.
+f Une demi-heure d’images de Mars, de Saturne et du Soleil sur une musique calme. À laisser défiler pour souffler un peu.
+@earth-minute;serie;2023;1-2;12;en;L;ciência;https://plus.nasa.gov/series/earth-minute/;abriu
+=NASA
+T Earth Minute / Um minuto de Terra / ~ / Un minuto de Tierra / Une minute de Terre
+p Desenhos feitos em quadro branco explicam o vento, o gelo da Groenlândia e o clima em menos de dois minutos. Funciona bem em sala de aula.
+e Whiteboard drawings explain wind, Greenland’s ice and climate in under two minutes. Works well in class.
+s Dibujos en pizarra blanca explican el viento, el hielo de Groenlandia y el clima en menos de dos minutos. Funciona bien en el aula.
+f Des dessins au tableau blanc expliquent le vent, la glace du Groenland et le climat en moins de deux minutes. Parfait en classe.
+@new-horizons;serie;2023;71-83;2;en;10;espaço,ciência;https://plus.nasa.gov/series/new-horizons/;abriu
+=NASA
+T New Horizons: Summiting the Solar System / New Horizons: no alto do Sistema Solar / ~ / New Horizons: en la cima del Sistema Solar / New Horizons : au sommet du Système solaire
+p Em 1º de janeiro de 2019, a sonda New Horizons passou por um pequeno mundo gelado muito depois de Plutão. Duas partes contam como foi chegar lá.
+e On 1 January 2019 the New Horizons probe flew past a small icy world far beyond Pluto. Two parts tell how it got there.
+s El 1 de enero de 2019, la sonda New Horizons pasó junto a un pequeño mundo helado mucho más allá de Plutón. Dos partes cuentan cómo llegó.
+f Le 1er janvier 2019, la sonde New Horizons a survolé un petit monde glacé bien au-delà de Pluton. Deux parties racontent ce voyage.
+@sci-girls;serie;2023;27-27;5;en;L;ciência,voo;https://plus.nasa.gov/series/sci-girls/;abriu
+=PBS Kids
+T SciGirls / Meninas da ciência / ~ / Chicas de ciencia / Les filles et la science
+p Meninas fazem perguntas de verdade sobre voo, estrelas e sensores e vão atrás da resposta com cientistas. Boa para ver com crianças que entendem inglês.
+e Girls ask real questions about flight, stars and sensors and look for answers with scientists. A good one to watch with children.
+s Chicas hacen preguntas de verdad sobre vuelo, estrellas y sensores y buscan la respuesta con científicas y científicos.
+f Des filles posent de vraies questions sur le vol, les étoiles et les capteurs, puis cherchent la réponse avec des scientifiques.
+@mars-in-a-minute;serie;2023;1-1;12;en;L;espaço;https://plus.nasa.gov/series/mars-in-a-minute/;abriu
+=NASA
+T Mars in a Minute / Marte em um minuto / ~ / Marte en un minuto / Mars en une minute
+p Doze animações de um minuto respondem perguntas simples, como a de que jeito se pousa em Marte.
+e Twelve one-minute animations answer simple questions, such as how you land on Mars.
+s Doce animaciones de un minuto responden preguntas sencillas, como la de cómo se aterriza en Marte.
+f Douze animations d’une minute répondent à des questions simples, par exemple comment on se pose sur Mars.
+@planetary-defenders;filme;2025;75;;en;L;espaço,ciência;https://plus.nasa.gov/video/planetary-defenders/;abriu,of,topo
+=NASA
+T Planetary Defenders / Defensores do planeta / ~ / Defensores del planeta / Les défenseurs de la planète
+p O que faríamos se um asteroide viesse na nossa direção? O filme segue as pessoas que vigiam o céu todas as noites para que a resposta não seja improvisada.
+e What would we do if an asteroid were heading our way? The film follows the people who watch the sky every night so the answer is not improvised.
+s ¿Qué haríamos si un asteroide viniera hacia nosotros? La película sigue a quienes vigilan el cielo cada noche para no tener que improvisar la respuesta.
+f Que ferions-nous si un astéroïde se dirigeait vers nous ? Le film suit ceux qui surveillent le ciel chaque nuit pour ne pas avoir à improviser.
+@planetary-defenders-exercise;video;;20;;en;L;espaço,ciência;https://plus.nasa.gov/video/planetary-defenders-this-is-not-an-exercise/;
+=NASA
+T Planetary Defenders: This Is Not an Exercise / Defensores do planeta: isto não é um exercício / ~ / Defensores del planeta: esto no es un simulacro / Les défenseurs de la planète : ceci n’est pas un exercice
+p Continuação curta do filme sobre a vigilância de asteroides. Veja depois dele.
+e A short follow-up to the film on asteroid watching. See it afterwards.
+s Continuación breve de la película sobre la vigilancia de asteroides. Conviene verla después.
+f Une suite courte au film sur la surveillance des astéroïdes. À voir après lui.
+@listen-to-the-universe;filme;;27;;en;L;espaço,ciência;https://plus.nasa.gov/video/listen-to-the-universe/;abriu,of,topo
+=NASA
+T Listen to the Universe / Ouvir o universo / ~ / Escuchar el universo / Écouter l’univers
+p Uma equipe transforma dados do espaço em som, e pessoas cegas ou com baixa visão contam o que passaram a perceber do céu.
+e A team turns space data into sound, and people who are blind or have low vision say what they now perceive of the sky.
+s Un equipo convierte datos del espacio en sonido, y personas ciegas o con baja visión cuentan lo que ahora perciben del cielo.
+f Une équipe transforme des données spatiales en sons, et des personnes aveugles ou malvoyantes racontent ce qu’elles perçoivent désormais du ciel.
+@journeys-of-apollo;filme;;58;;en;L;espaço,história;https://plus.nasa.gov/video/the-journeys-of-apollo/;of,topo
+=NASA; narração de Peter Cullen
+T The Journeys of Apollo / As viagens da Apollo / ~ / Los viajes de Apolo / Les voyages d’Apollo
+p Feito para os 40 anos da Apollo, reúne astronautas e controladores de voo, como Jim Lovell, Alan Bean e Chris Kraft, para lembrar a ida à Lua.
+e Made for Apollo’s 40th anniversary, it brings together astronauts and flight controllers such as Jim Lovell, Alan Bean and Chris Kraft to recall the journey to the Moon.
+s Hecho para los 40 años de Apolo, reúne a astronautas y controladores de vuelo, como Jim Lovell, Alan Bean y Chris Kraft, para recordar el viaje a la Luna.
+f Réalisé pour les 40 ans d’Apollo, il réunit astronautes et contrôleurs de vol, dont Jim Lovell, Alan Bean et Chris Kraft, autour du voyage vers la Lune.
+@there-was-voyager;filme;;30;;en;L;espaço,história;https://plus.nasa.gov/video/and-then-there-was-voyager/;of,topo
+=NASA
+T And Then There Was Voyager / E então veio a Voyager / ~ / Y entonces llegó la Voyager / Et puis vint Voyager
+p A equipe das Voyager conta, com as próprias palavras, a grande volta pelos planetas de fora, desde a ideia no começo dos anos 1970.
+e The Voyager team tells, in its own words, the grand tour of the outer planets, from the idea in the early 1970s onwards.
+s El equipo de las Voyager cuenta, con sus propias palabras, el gran recorrido por los planetas exteriores, desde la idea a comienzos de los años setenta.
+f L’équipe des Voyager raconte avec ses propres mots le grand tour des planètes extérieures, depuis l’idée née au début des années 1970.
+@hubble-great-telescope;filme;;51;;en;L;espaço,história,ciência;https://plus.nasa.gov/video/hubble-the-great-space-telescope/;of
+=NASA
+T Hubble: The Great Space Telescope / Hubble: o grande telescópio espacial / ~ / Hubble: el gran telescopio espacial / Hubble : le grand télescope spatial
+p Fala do que o Hubble viu e das pessoas que o mantêm funcionando décadas depois do lançamento.
+e Covers what Hubble has seen and the people who have kept it working decades after launch.
+s Habla de lo que vio el Hubble y de las personas que lo mantienen en marcha décadas después del lanzamiento.
+f Raconte ce que Hubble a vu et ceux qui le font fonctionner des décennies après son lancement.
+@birth-of-nasa;filme;;25;;en;L;espaço,história;https://plus.nasa.gov/video/the-birth-of-nasa-documentary/;of
+=NASA; com Lynn Bondurant
+T The Birth of NASA / O nascimento da NASA / ~ / El nacimiento de la NASA / La naissance de la NASA
+p Lynn Bondurant conta como a NASA nasceu e o que fez nos primeiros anos. Serve de abertura para as séries sobre a Lua.
+e Lynn Bondurant tells how NASA was born and what it did in its first years. A good opening for the Moon series.
+s Lynn Bondurant cuenta cómo nació la NASA y qué hizo en sus primeros años. Sirve de apertura para las series sobre la Luna.
+f Lynn Bondurant raconte la naissance de la NASA et ses premières années. Une bonne entrée avant les séries sur la Lune.
+@flight-of-apollo-11;filme;;28;;en;L;espaço,história;https://plus.nasa.gov/video/the-flight-of-apollo-11/;of,topo
+=NASA
+T The Flight of Apollo 11 / O voo da Apollo 11 / ~ / El vuelo del Apolo 11 / Le vol d’Apollo 11
+p Do lançamento à volta para casa, o primeiro pouso na Lua, em julho de 1969, contado com as imagens da própria missão.
+e From launch to the trip home, the first Moon landing in July 1969 told with footage from the mission itself.
+s Del lanzamiento al regreso a casa, el primer alunizaje, en julio de 1969, contado con las imágenes de la propia misión.
+f Du lancement au retour, le premier alunissage de juillet 1969 raconté avec les images de la mission elle-même.
+@apollo-11-for-all-mankind;video;1969;38;;en;L;espaço,história;https://plus.nasa.gov/video/apollo-11-for-all-mankind/;of
+=NASA
+T Apollo 11: For All Mankind / Apollo 11: por toda a humanidade / ~ / Apolo 11: por toda la humanidad / Apollo 11 : pour toute l’humanité
+p O vídeo que foi ao ar em julho de 1969, com os astronautas trabalhando na superfície da Lua. É documento, quase sem retoque.
+e The video broadcast in July 1969, with the astronauts at work on the lunar surface. A document, barely touched.
+s El video que se emitió en julio de 1969, con los astronautas trabajando en la superficie lunar. Es un documento, casi sin retoques.
+f La vidéo diffusée en juillet 1969, avec les astronautes au travail sur la Lune. Un document presque brut.
+@apollo-13-home-safe;filme;;30;;en;L;espaço,história;https://plus.nasa.gov/video/apollo-13-home-safe/;of,topo
+=NASA
+T Apollo 13: Home Safe / Apollo 13: sãos e salvos / ~ / Apolo 13: a salvo en casa / Apollo 13 : sains et saufs
+p Jim Lovell, Fred Haise e os diretores de voo contam como trouxeram a nave avariada de volta. A calma deles ensina muito sobre perrengue.
+e Jim Lovell, Fred Haise and the flight directors tell how they brought the damaged ship home. Their calm is a lesson in handling trouble.
+s Jim Lovell, Fred Haise y los directores de vuelo cuentan cómo trajeron de vuelta la nave averiada. Su calma enseña mucho sobre los apuros.
+f Jim Lovell, Fred Haise et les directeurs de vol racontent le retour du vaisseau endommagé. Leur calme est une leçon.
+@spirit-of-yosemite;filme;2001;23;;en;L;montanha,história;https://www.nps.gov/yose/learn/photosmultimedia/videos.htm;abriu,emb=https://www.nps.gov/media/video/embed.htm?id=688A1D99-F099-496D-853E-99204739DA7F
+=NPS
+T Spirit of Yosemite / O espírito de Yosemite / ~ / El espíritu de Yosemite / L’esprit de Yosemite
+p Filme do próprio parque, exibido no vale desde 2001, com as paredes de granito, as cachoeiras e a história de quem viveu ali.
+e The park’s own film, shown in the valley since 2001, with the granite walls, the waterfalls and the story of those who lived there.
+s Película del propio parque, exhibida en el valle desde 2001, con las paredes de granito, las cascadas y la historia de quienes vivieron allí.
+f Le film du parc, projeté dans la vallée depuis 2001 : parois de granit, cascades et histoire de ceux qui y ont vécu.
+@yosemite-nature-notes;serie;;6-11;38;en;L;montanha,bichos,ciência;https://www.nps.gov/yose/learn/photosmultimedia/ynn.htm;abriu,topo
+=NPS
+T Yosemite Nature Notes / Cadernos de história natural de Yosemite / ~ / Cuadernos de historia natural de Yosemite / Carnets d’histoire naturelle de Yosemite
+p Guardas, cientistas e visitantes falam de um assunto por vez: sequoias gigantes, sapos de altitude, o inverno, os campos depois do fogo.
+e Rangers, scientists and visitors take one subject at a time: giant sequoias, high-country toads, winter, meadows after fire.
+s Guardaparques, científicos y visitantes tratan un tema por vez: secuoyas gigantes, sapos de altura, el invierno, los campos después del fuego.
+f Gardes, scientifiques et visiteurs abordent un sujet à la fois : séquoias géants, crapauds d’altitude, hiver, prairies après le feu.
+@land-of-stone-and-light;filme;2020;20;;en;L;história,ciência;https://www.nps.gov/media/video/view.htm?id=7AFD73AE-1C9A-48DC-8C68-15CD5A5DAE1E;emb=https://www.nps.gov/media/video/embed.htm?id=7AFD73AE-1C9A-48DC-8C68-15CD5A5DAE1E
+=NPS
+T Land of Stone and Light / Terra de pedra e luz / ~ / Tierra de piedra y luz / Terre de pierre et de lumière
+p Vinte minutos pelas Badlands, na Dakota do Sul: morros gastos pelo tempo e a história de quem passou por eles.
+e Twenty minutes in the Badlands of South Dakota: hills worn by time and the story of those who crossed them.
+s Veinte minutos por las Badlands, en Dakota del Sur: cerros gastados por el tiempo y la historia de quienes pasaron por allí.
+f Vingt minutes dans les Badlands, au Dakota du Sud : des collines usées par le temps et l’histoire de ceux qui les ont traversées.
+@acadia-always;filme;2010;12;;en;L;mar,história;https://www.nps.gov/media/video/view.htm?id=690ab3a2-21e3-4cfb-9aed-6745c9183d2c;
+=Jeff Dobbs Productions; NPS
+T Acadia Always / Acadia sempre / ~ / Acadia siempre / Acadia, toujours
+p A história do parque de Acadia, no litoral do Maine, no filme que os visitantes viram por anos no centro de visitantes.
+e The story of Acadia National Park, on the coast of Maine, in the film visitors watched for years at the visitor centre.
+s La historia del parque de Acadia, en la costa de Maine, en la película que durante años vieron sus visitantes.
+f L’histoire du parc d’Acadia, sur la côte du Maine, dans le film que les visiteurs ont vu pendant des années.
+@layers-of-life;filme;;21;;en;L;ciência,bichos,história;https://www.nps.gov/joda/learn/photosmultimedia/joda-park-film.htm;topo
+=NPS
+T Layers of Life: Stories of Ancient Oregon / Camadas de vida: histórias do Oregon antigo / ~ / Capas de vida: historias del Oregón antiguo / Couches de vie : histoires de l’Oregon ancien
+p Quase 50 milhões de anos de história natural nas rochas de John Day: crocodilos e palmeiras onde hoje é deserto alto.
+e Nearly 50 million years of natural history in the rocks of John Day: crocodiles and palms where there is now high desert.
+s Casi 50 millones de años de historia natural en las rocas de John Day: cocodrilos y palmeras donde hoy hay desierto de altura.
+f Près de 50 millions d’années d’histoire naturelle dans les roches de John Day : crocodiles et palmiers là où s’étend aujourd’hui un haut désert.
+@glorious-journey-muir;filme;;22;;en;L;história,montanha;https://www.nps.gov/jomu/learn/photosmultimedia/multimedia.htm;abriu
+=NPS
+T John Muir: A Glorious Journey / John Muir: uma jornada gloriosa / ~ / John Muir: un viaje glorioso / John Muir : un voyage glorieux
+p A vida de John Muir, da casa em Martinez, na Califórnia, à briga para proteger Yosemite e o vale de Hetch Hetchy.
+e The life of John Muir, from his home in Martinez, California, to the fight to protect Yosemite and the Hetch Hetchy valley.
+s La vida de John Muir, de su casa en Martinez, California, a la lucha por proteger Yosemite y el valle de Hetch Hetchy.
+f La vie de John Muir, de sa maison de Martinez, en Californie, au combat pour protéger Yosemite et la vallée de Hetch Hetchy.
+@glacier-bay-films;serie;;2-27;11;en;L;polos,mar,povos;https://www.nps.gov/glba/learn/photosmultimedia/multimedia.htm;abriu,topo
+=NPS
+T Glacier Bay: films and videos / Glacier Bay: filmes e vídeos / ~ / Glacier Bay: películas y videos / Glacier Bay : films et vidéos
+p A baía das geleiras, no Alasca, vista por cima e por baixo da água, e a volta do povo Huna Lingít à terra de onde o gelo o tirou.
+e Alaska’s Glacier Bay seen above and below the water, and the return of the Huna Lingít people to the homeland the ice drove them from.
+s La bahía de los Glaciares, en Alaska, por encima y por debajo del agua, y el regreso del pueblo Huna Lingít a la tierra de donde lo sacó el hielo.
+f La baie des Glaciers, en Alaska, au-dessus et au-dessous de l’eau, et le retour du peuple Huna Lingít sur la terre d’où la glace l’avait chassé.
+@kilauea-2018-nps;video;2018;7;;en;L;ciência,montanha;https://www.nps.gov/havo/learn/nature/2018-eruption.htm;
+=NPS
+T 2018 Eruption and Summit Collapse / Kilauea, 2018: a erupção e o desabamento do topo / ~ / Kilauea, 2018: la erupción y el derrumbe de la cima / Kilauea, 2018 : l’éruption et l’effondrement du sommet
+p De maio a agosto de 2018, a lava cobriu mais de 700 casas no Havaí enquanto o topo do vulcão afundava. O parque explica o que aconteceu.
+e From May to August 2018 lava covered more than 700 homes in Hawaii while the volcano’s summit sank. The park explains what happened.
+s De mayo a agosto de 2018 la lava cubrió más de 700 casas en Hawái mientras la cima del volcán se hundía. El parque explica qué pasó.
+f De mai à août 2018, la lave a recouvert plus de 700 maisons à Hawaï pendant que le sommet du volcan s’affaissait. Le parc explique ce qui s’est passé.
+@deep-sea-dialogues;serie;;;;en;L;mar,ciência;https://oceanexplorer.noaa.gov/video-series/deep-sea-dialogues/;
+=NOAA Ocean Exploration
+T Deep-Sea Dialogues / Diálogos do mar profundo / ~ / Diálogos del mar profundo / Dialogues des grands fonds
+p Imagens de expedições e conversas com cientistas sobre naufrágios, corais e os robôs que descem onde ninguém consegue ir.
+e Expedition footage and talks with scientists about shipwrecks, corals and the robots that go where no one else can.
+s Imágenes de expediciones y charlas con científicos sobre naufragios, corales y los robots que bajan adonde nadie puede ir.
+f Images d’expéditions et entretiens avec des scientifiques sur les épaves, les coraux et les robots qui descendent là où personne ne va.
+@noaa-100-expeditions;video;2019;;;en;L;mar;https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-voices-voices/;
+=NOAA Ocean Exploration
+T Voices of Exploration: 100 Expeditions and Counting / Vozes da exploração: cem expedições / ~ / Voces de la exploración: cien expediciones / Voix de l’exploration : cent expéditions
+p A tripulação do Okeanos Explorer fala do que sente ao completar a centésima missão do navio.
+e The crew of the Okeanos Explorer reflect on the ship’s hundredth mission.
+s La tripulación del Okeanos Explorer cuenta qué siente al completar la misión número cien del barco.
+f L’équipage de l’Okeanos Explorer raconte ce que représente la centième mission du navire.
+@alvin-timelapse;video;;3;;en;L;mar;https://oceanexplorer.noaa.gov/multimedia/edu-themes-deep-sea-corals-media-video-multimedia-timelapse/;
+=Dan Fornari, Woods Hole Oceanographic Institution
+T Timelapse of the Alvin Dive / Oito horas de mergulho em três minutos / ~ / Ocho horas de inmersión en tres minutos / Huit heures de plongée en trois minutes
+p Um mergulho inteiro do submarino Alvin sobre um campo de corais, acelerado para caber em pouco mais de três minutos.
+e A whole dive by the submersible Alvin over a coral field, sped up to fit just over three minutes.
+s Una inmersión completa del submarino Alvin sobre un campo de corales, acelerada para caber en poco más de tres minutos.
+f Une plongée entière du sous-marin Alvin au-dessus d’un champ de coraux, accélérée pour tenir en un peu plus de trois minutes.
+@mauna-loa-1930s;serie;cerca de 1935;13-16;5;mudo;L;montanha,história,ciência;https://www.usgs.gov/media/videos/mauna-loa-volcano-hawaii-1930s-eruption-part-1-5;abriu,topo,emb=https://usgs-ocapsv2-public-output-media.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/hawaii_1930_1/MP4/hawaii_1930_1.mp4
+=Harold T. Stearns, USGS
+T Mauna Loa Volcano Hawaii, 1930s Eruption / Mauna Loa em cores nos anos 1930 / ~ / Mauna Loa en color en los años treinta / Le Mauna Loa en couleurs dans les années 1930
+p Filme mudo em Kodachrome, feito por um geólogo provavelmente em 1935. O USGS diz que talvez seja o primeiro filme em cores de uma erupção.
+e A silent Kodachrome film shot by a geologist, probably in 1935. The USGS says it may be the first colour film ever made of an eruption.
+s Película muda en Kodachrome, rodada por un geólogo probablemente en 1935. El USGS dice que quizá sea la primera película en color de una erupción.
+f Film muet en Kodachrome tourné par un géologue, probablement en 1935. L’USGS estime que c’est peut-être le premier film en couleurs d’une éruption.
+@dive-edge-of-creation;filme;1979;27;;en;L;mar,ciência,história;https://www.whoi.edu/feature/history-hydrothermal-vents/multimedia/videos.html;topo
+=National Geographic Society; página da WHOI
+T Dive to the Edge of Creation / Mergulho à beira da criação / ~ / Inmersión al borde de la creación / Plongée au bord de la création
+p Em 1979, biólogos viram de perto pela primeira vez a vida em volta das fontes quentes do fundo do mar, perto de Galápagos. A câmera estava lá. Em duas partes.
+e In 1979 biologists got their first close look at the life around hot vents on the seafloor near the Galápagos. The camera was there. In two parts.
+s En 1979, biólogos vieron de cerca por primera vez la vida alrededor de las fuentes calientes del fondo marino, cerca de Galápagos. La cámara estaba allí. En dos partes.
+f En 1979, des biologistes ont vu de près pour la première fois la vie autour des sources chaudes sous-marines, près des Galápagos. La caméra y était. En deux parties.
+@ocean-encounters;serie;;;45;en;10;mar,ciência;https://www.whoi.edu/ocean-encounters;abriu
+=WHOI
+T Ocean Encounters / Encontros com o oceano / ~ / Encuentros con el océano / Rencontres avec l’océan
+p Conversas longas com quem trabalha no mar: naufrágios, tubarões, o submarino Alvin, a zona de penumbra, o Titanic. Escolha pelo assunto.
+e Long conversations with people who work at sea: shipwrecks, sharks, the submersible Alvin, the twilight zone, Titanic. Pick by subject.
+s Charlas largas con gente que trabaja en el mar: naufragios, tiburones, el submarino Alvin, la zona de penumbra, el Titanic. Elija por tema.
+f De longues conversations avec ceux qui travaillent en mer : épaves, requins, sous-marin Alvin, zone crépusculaire, Titanic. Choisissez par sujet.
+@titanic-1986;video;1986;80;;?;L;mar,história;https://www.whoi.edu/press-room/news-release/woods-hole-oceanographic-institution-releases-rare-video-footage-from-the-first-submersible-dives-to-rms-titanic/;topo
+=WHOI
+T Rare footage from the first submersible dives to RMS Titanic / Titanic, 1986: as primeiras imagens de perto / ~ / Titanic, 1986: las primeras imágenes de cerca / Titanic, 1986 : les premières images de près
+p Oitenta minutos gravados em julho de 1986, quando um submarino com gente a bordo chegou pela primeira vez ao navio naufragado. É material bruto.
+e Eighty minutes recorded in July 1986, when a crewed submersible reached the wreck for the first time. This is raw footage.
+s Ochenta minutos grabados en julio de 1986, cuando un submarino tripulado llegó por primera vez al barco hundido. Es material en bruto.
+f Quatre-vingts minutes tournées en juillet 1986, quand un sous-marin habité a atteint l’épave pour la première fois. Ce sont des images brutes.

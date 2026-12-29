@@ -1,0 +1,175 @@
+@our-alien-earth
+T ~ / Nuestra Tierra alienígena / Notre Terre extraterrestre
+e Scientists go to Iceland, Greenland, Greece and Hawaii to test how one looks for life in extreme places. Real expeditions into lava, ice, undersea volcanoes and tunnels.
+s Científicos van a Islandia, Groenlandia, Grecia y Hawái para probar cómo se busca vida en lugares extremos. Expediciones de verdad en lava, hielo, volcanes submarinos y túneles.
+f Des scientifiques vont en Islande, au Groenland, en Grèce et à Hawaï pour tester comment chercher la vie dans des lieux extrêmes. De vraies expéditions dans la lave, la glace, les volcans sous-marins et les tunnels.
+@other-worlds
+T ~ / Otros mundos / D’autres mondes
+e Researchers use the James Webb telescope to study the planets, the moon Europa and the moon Titan. A good way to see how you investigate a place no one has reached.
+s Investigadores usan el telescopio James Webb para estudiar los planetas, la luna Europa y la luna Titán. Sirve para entender cómo se investiga un lugar adonde nadie ha llegado.
+f Des chercheurs utilisent le télescope James Webb pour étudier les planètes et les lunes Europe et Titan. On comprend comment on explore un lieu où personne n’est encore allé.
+@nasa-explorers
+T ~ / Exploradores de la NASA / Les explorateurs de la NASA
+e Follows teams collecting asteroid samples, measuring Alaskan glaciers, studying wildfires and working in microgravity. A good way in: the episodes are short and grouped by subject.
+s Acompaña a equipos que buscan muestras de un asteroide, miden glaciares de Alaska, estudian incendios y trabajan en microgravedad. Buena puerta de entrada: los episodios son cortos y están separados por tema.
+f Suit des équipes qui rapportent des échantillons d’astéroïde, mesurent les glaciers d’Alaska, étudient les incendies et travaillent en microgravité. Une bonne porte d’entrée : épisodes courts, classés par sujet.
+@jpl-and-the-space-age
+T ~ / El JPL y la era espacial / Le JPL et l’ère spatiale
+e The story of the laboratory that sent spacecraft to Mars, Jupiter and Saturn, from the first rockets to asteroid hunting. Successes and failures told by those who worked on them.
+s La historia del laboratorio que envió naves a Marte, Júpiter y Saturno, de los primeros cohetes a la caza de asteroides. Aciertos y fracasos contados por quienes trabajaron en ellos.
+f L’histoire du laboratoire qui a envoyé des sondes vers Mars, Jupiter et Saturne, des premières fusées à la chasse aux astéroïdes. Réussites et échecs racontés par ceux qui y ont travaillé.
+@artemis-i-documentary
+T ~ / Artemis I: el documental / Artemis I : le documentaire
+e Follows the preparation of the SLS rocket and the Orion spacecraft for the uncrewed test flight around the Moon. Helps you see what came before the missions with astronauts.
+s Sigue la preparación del cohete SLS y de la nave Orion para el vuelo de prueba sin tripulación alrededor de la Luna. Ayuda a entender lo que vino antes de las misiones con astronautas.
+f Suit la préparation de la fusée SLS et du vaisseau Orion pour le vol d’essai sans équipage autour de la Lune. On comprend ce qui a précédé les missions habitées.
+@cosmic-dawn
+T ~ / Amanecer cósmico: la historia del telescopio James Webb / Aube cosmique : l’histoire du télescope James Webb
+e Behind the scenes of building the James Webb telescope, from design problems to unfolding in space over a million kilometres from Earth. A good portrait of teamwork.
+s La trastienda de la construcción del telescopio James Webb, de los problemas de diseño a la apertura en el espacio, a más de un millón de kilómetros de la Tierra. Buen retrato del trabajo en equipo.
+f Les coulisses de la construction du télescope James Webb, des problèmes de conception au déploiement dans l’espace, à plus d’un million de kilomètres de la Terre. Un beau portrait du travail d’équipe.
+@moonbound
+T ~ / Rumbo a la Luna / En route vers la Lune
+e Four astronauts train for Artemis II, a crewed flight around the Moon. The series shows how body, mind and team get ready for a long and risky trip.
+s Cuatro astronautas entrenan para Artemis II, vuelo tripulado alrededor de la Luna. La serie muestra cómo se preparan el cuerpo, la cabeza y el grupo para un viaje largo y arriesgado.
+f Quatre astronautes s’entraînent pour Artemis II, un vol habité autour de la Lune. La série montre comment le corps, la tête et le groupe se préparent à un voyage long et risqué.
+@high-above-down-under
+T ~ / Allá arriba, allá abajo / Tout en haut, tout en bas
+e Two NASA rocket teams travel to Australia to study our neighbouring stars Alpha Centauri A and B. Field science: set-up, waiting, launch and recovery.
+s Dos equipos de cohetes de la NASA viajan a Australia para estudiar las estrellas vecinas Alfa Centauri A y B. Ciencia de campo: montaje, espera, lanzamiento y rescate del equipo.
+f Deux équipes de la NASA vont en Australie étudier nos voisines, les étoiles Alpha du Centaure A et B. De la science de terrain : montage, attente, lancement, récupération.
+@the-traveler
+T ~ / El viajero / Le voyageur
+e An animated character wants to stroll around the universe and learns to be careful near black holes. For children, and for anyone who wants a quick, well-made explanation.
+s Un personaje animado quiere pasear por el universo y aprende a cuidarse cerca de los agujeros negros. Para niños y para quien quiere una explicación rápida y bien hecha.
+f Un personnage animé veut se promener dans l’univers et apprend la prudence près des trous noirs. Pour les enfants et pour qui veut une explication rapide et bien faite.
+@75-years-of-armstrong
+T ~ / 75 años del centro Armstrong / Les 75 ans du centre Armstrong
+e Seventy-five years of test flights at the NASA centre named after Neil Armstrong: speed, control, simulators and the people who made these aircraft possible.
+s Setenta y cinco años de vuelos de prueba en el centro de la NASA que lleva el nombre de Neil Armstrong: velocidad, control, simuladores y las personas que hicieron posibles esos aviones.
+f Soixante-quinze ans de vols d’essai au centre de la NASA qui porte le nom de Neil Armstrong : vitesse, pilotage, simulateurs et ceux qui ont rendu ces avions possibles.
+@the-color-of-space
+T ~ / El color del espacio / La couleur de l’espace
+e Black NASA astronauts tell how they reached space, in a 50-minute documentary and individual portraits. Worth it for the first-person accounts and for a part of the story often left out.
+s Astronautas negros de la NASA cuentan cómo llegaron al espacio, en un documental de 50 minutos y retratos individuales. Vale por los relatos en primera persona y por una parte de la historia que suele quedar fuera.
+f Des astronautes noirs de la NASA racontent leur chemin vers l’espace, dans un documentaire de 50 minutes et des portraits. Pour les récits à la première personne et une part d’histoire souvent oubliée.
+@eyes-on-the-skies
+T ~ / Los ojos en el cielo / Les yeux vers le ciel
+e The 400-year story of the telescope, from simple lenses to the great observatories, with the people, the successes and the mistakes. The licence allows us to show it.
+s La historia de 400 años del telescopio, de las lentes sencillas a los grandes observatorios, con las personas, los aciertos y los errores. La licencia permite exhibirlo.
+f Quatre cents ans d’histoire du télescope, des simples lentilles aux grands observatoires, avec les gens, les réussites et les erreurs. La licence permet de le montrer.
+@europe-to-the-stars
+T ~ / De Europa a las estrellas: 50 años explorando el cielo del sur / De l’Europe aux étoiles : 50 ans d’exploration du ciel austral
+e In eight chapters, how ESO chooses mountains in Chile’s desert, builds telescopes and studies the southern sky. A fine portrait of exploring without leaving Earth.
+s En ocho capítulos, cómo el ESO elige montañas en el desierto de Chile, construye telescopios y estudia el cielo del sur. Buen retrato de una exploración hecha sin salir de la Tierra.
+f En huit chapitres, comment l’ESO choisit des montagnes dans le désert chilien, construit des télescopes et étudie le ciel austral. Une exploration faite sans quitter la Terre.
+@na-sombra-do-buraco-negro
+T ~ / A la sombra del agujero negro / Dans l’ombre du trou noir
+e How eight radio telescopes around the Earth worked together to make the first image of a black hole. In 17 minutes it goes through Einstein, Schwarzschild and today’s teams.
+s Cómo ocho radiotelescopios repartidos por la Tierra trabajaron juntos para hacer la primera imagen de un agujero negro. En 17 minutos pasa por Einstein, Schwarzschild y los equipos de hoy.
+f Comment huit radiotélescopes répartis sur la Terre ont travaillé ensemble pour obtenir la première image d’un trou noir. En 17 minutes, on croise Einstein, Schwarzschild et les équipes d’aujourd’hui.
+@alma-em-busca-das-origens
+T ~ / ALMA: en busca de nuestros orígenes cósmicos / ALMA : à la recherche de nos origines cosmiques
+e How the ALMA antennas ended up at 5,000 metres in the Atacama desert. It has aerial views of the Chajnantor plateau and shows how hard it is to build so high.
+s Cómo las antenas de ALMA llegaron a 5.000 metros de altura en el desierto de Atacama. Tiene vistas aéreas del llano de Chajnantor y muestra lo difícil que es construir tan alto.
+f Comment les antennes d’ALMA sont arrivées à 5 000 mètres dans le désert d’Atacama. Avec des vues aériennes du plateau de Chajnantor et la difficulté de construire si haut.
+@muse-maquina-do-tempo
+T ~ / MUSE, la máquina del tiempo cósmica / MUSE, la machine à remonter le temps cosmique
+e Follows the team that designed MUSE, an instrument that splits the light of distant galaxies, until it is installed on the VLT in Chile. A scientific instrument takes years of work.
+s Acompaña al equipo que diseñó MUSE, instrumento que separa la luz de galaxias lejanas, hasta su instalación en el telescopio VLT, en Chile. Un instrumento científico lleva años de trabajo.
+f Suit l’équipe qui a conçu MUSE, un instrument qui décompose la lumière des galaxies lointaines, jusqu’à son installation sur le VLT, au Chili. Un instrument scientifique demande des années de travail.
+@hubble-15-years
+T ~ / Hubble: 15 años de descubrimientos / Hubble : 15 ans de découvertes
+e The life of the Hubble telescope, from the flaw in its mirror to the repair by astronauts and the discoveries that followed. The images explain why it changed astronomy.
+s La vida del telescopio Hubble, del defecto en el espejo a la reparación hecha por astronautas y los descubrimientos que vinieron después. Las imágenes explican por qué cambió la astronomía.
+f La vie du télescope Hubble, du défaut de son miroir à la réparation par des astronautes et aux découvertes qui ont suivi. Les images disent pourquoi il a changé l’astronomie.
+@antartida-isolamento-esa
+T ~ / Conozca a los expertos: aislamiento en la Antártida / Rencontre avec les experts : l’isolement en Antarctique
+e The doctor of Concordia station in Antarctica tells what it is like to live isolated in cold and darkness, and why it serves as a rehearsal for long space journeys.
+s El médico de la base Concordia, en la Antártida, cuenta cómo es vivir aislado, en el frío y la oscuridad, y por qué eso sirve de ensayo para viajes espaciales largos.
+f Le médecin de la station Concordia, en Antarctique, raconte la vie isolée, dans le froid et le noir, et pourquoi elle prépare aux longs voyages spatiaux.
+@kilauea-lava-returns
+T ~ / Erupción en el Kilauea: la lava vuelve al Halemaumau / Éruption du Kilauea : la lave revient au Halemaumau
+e How the lava lake at the top of Kīlauea, in Hawaii, was born and grew, in an area closed to the public. Scientists at work alongside a Hawaiian chant.
+s Cómo nació y creció el lago de lava en la cima del Kilauea, en Hawái, en una zona cerrada al público. Científicos trabajando junto a un canto hawaiano.
+f Comment est né et a grandi le lac de lave au sommet du Kilauea, à Hawaï, dans une zone fermée au public. Des scientifiques au travail, avec un chant hawaïen.
+@mount-st-helens-eruption-1980
+T ~ / El monte Santa Helena en erupción, 18 de mayo de 1980 / Le mont Saint Helens en éruption, 18 mai 1980
+e Filmed from a plane by a geologist the day Mount St. Helens exploded. A direct 16 mm record of the ash column and the hot clouds rushing down.
+s Filmado desde un avión por un geólogo el día en que explotó el monte Santa Helena. Registro directo, en 16 mm, de la columna de ceniza y las nubes calientes que bajan.
+f Filmé d’avion par un géologue le jour où le mont Saint Helens a explosé. Un document direct, en 16 mm, de la colonne de cendres et des nuées ardentes.
+@mount-st-helens-1980-relatos
+T ~ / Monte Santa Helena: 18 de mayo de 1980 / Mont Saint Helens : 18 mai 1980
+e Scientists tell what they went through before, during and after the eruption that killed 57 people, among them their colleague David Johnston. The human cost of studying a volcano up close.
+s Científicos cuentan lo que vivieron antes, durante y después de la erupción que mató a 57 personas, entre ellas su colega David Johnston. El costo humano de estudiar un volcán de cerca.
+f Des scientifiques racontent ce qu’ils ont vécu avant, pendant et après l’éruption qui a tué 57 personnes, dont leur collègue David Johnston. Le coût humain de l’étude d’un volcan de près.
+@mapping-mammoth-cave
+T ~ / Maravilla escondida: el mapa de Mammoth Cave / Merveille cachée : la carte de Mammoth Cave
+e How explorers measure and draw Mammoth Cave, the largest known cave system in the world. The slow, tight work of making maps underground.
+s Cómo los exploradores miden y dibujan Mammoth Cave, el mayor sistema de cuevas conocido del mundo. El trabajo lento y apretado de hacer mapas bajo tierra.
+f Comment des explorateurs mesurent et dessinent Mammoth Cave, le plus grand réseau de grottes connu au monde. Le travail lent et étroit de la cartographie souterraine.
+@noaa-exploration-finest
+T ~ / Exploración de principio a fin / L’exploration, du début à la fin
+e While testing equipment in the Gulf of Mexico, the NOAA team came across a 19th-century sailing ship wreck by chance. A discovery starts with a shadow on the sonar.
+s Durante una prueba de equipos en el golfo de México, el equipo de la NOAA encontró por casualidad el naufragio de un velero del siglo XIX. Un descubrimiento empieza con una sombra en el sonar.
+f Lors d’un essai de matériel dans le golfe du Mexique, l’équipe de la NOAA est tombée par hasard sur l’épave d’un voilier du XIXe siècle. Une découverte commence par une ombre au sonar.
+@mbari-weird-and-wonderful
+T ~ / Extraños y maravillosos / Étranges et merveilleux
+e Short videos of deep-sea animals filmed by the robots of the MBARI institute in California. Rare images and a simple account of how each creature lives in the dark.
+s Videos cortos de animales del mar profundo filmados por los robots del instituto MBARI, en California. Imágenes raras y una explicación sencilla de cómo vive cada bicho en la oscuridad.
+f De courtes vidéos d’animaux des grands fonds filmés par les robots de l’institut MBARI, en Californie. Des images rares et une explication simple de la vie dans le noir.
+@mbari-octopus-garden
+T ~ / Los secretos del jardín de los pulpos / Les secrets du jardin des pieuvres
+e Thousands of octopuses gather near an extinct volcano on California’s seafloor. The video shows how cameras and sensors helped find out why they choose that spot.
+s Miles de pulpos se reúnen cerca de un volcán extinto en el fondo del mar de California. El video muestra cómo cámaras y sensores ayudaron a descubrir por qué eligen ese lugar.
+f Des milliers de pieuvres se rassemblent près d’un volcan éteint au fond de la mer, en Californie. La vidéo montre comment caméras et capteurs ont permis de comprendre ce choix.
+@origin-of-species-making-theory
+T ~ / El origen de las especies: cómo nació una teoría / L’origine des espèces : naissance d’une théorie
+e Retraces the journeys of Darwin and of Wallace, who passed through the Amazon, and shows how the two reached the same idea by different paths.
+s Rehace los viajes de Darwin y de Wallace, que pasó por la Amazonia, y muestra cómo los dos llegaron a la misma idea por caminos distintos.
+f Refait les voyages de Darwin et de Wallace, passé par l’Amazonie, et montre comment tous deux sont arrivés à la même idée par des chemins différents.
+@beak-of-the-finch
+T ~ / El origen de las especies: el pico del pinzón / L’origine des espèces : le bec du pinson
+e Peter and Rosemary Grant spent four decades measuring finches in the Galápagos. The film shows evolution really happening, within a few generations, and the patience the work takes.
+s Peter y Rosemary Grant pasaron cuatro décadas midiendo pinzones en las Galápagos. La película muestra la evolución ocurriendo de verdad, en pocas generaciones, y la paciencia que ese trabajo pide.
+f Peter et Rosemary Grant ont mesuré des pinsons aux Galápagos pendant quatre décennies. Le film montre l’évolution à l’œuvre, en quelques générations, et la patience que cela demande.
+@day-the-mesozoic-died
+T ~ / El día en que se acabaron los dinosaurios / Le jour où les dinosaures ont disparu
+e How geologists, physicists and biologists put clues together until they concluded that an asteroid hit Earth 66 million years ago. It works like an investigation, with doubts, evidence and argument.
+s Cómo geólogos, físicos y biólogos juntaron pistas hasta concluir que un asteroide chocó con la Tierra hace 66 millones de años. Funciona como una investigación, con dudas, pruebas y discusión.
+f Comment géologues, physiciens et biologistes ont réuni les indices jusqu’à conclure qu’un astéroïde a frappé la Terre il y a 66 millions d’années. Une enquête, avec ses doutes, ses preuves et ses débats.
+@guide-gorongosa
+T ~ / El guía: un biólogo en Gorongosa / Le guide : un biologiste à Gorongosa
+e Tonga Torcida, a young man from the Gorongosa mountains in Mozambique, wanted to be a park guide and decides to become a scientist after meeting biologist E. O. Wilson.
+s Tonga Torcida, joven de la sierra de Gorongosa, en Mozambique, quería ser guía del parque y decide ser científico al conocer al biólogo E. O. Wilson.
+f Tonga Torcida, jeune habitant des monts Gorongosa, au Mozambique, voulait être guide du parc et décide de devenir scientifique après sa rencontre avec le biologiste E. O. Wilson.
+@origin-of-humans
+T ~ / Grandes transiciones: el origen de los humanos / Grandes transitions : l’origine des humains
+e The African fossils that help tell how our ancestors came to walk upright, use tools and have bigger brains. Fifty years of digging in twenty minutes.
+s Los fósiles africanos que ayudan a contar cómo nuestros antepasados empezaron a caminar erguidos, usar herramientas y tener un cerebro mayor. Cincuenta años de excavaciones en veinte minutos.
+f Les fossiles africains qui racontent comment nos ancêtres se sont mis debout, ont utilisé des outils et ont vu leur cerveau grandir. Cinquante ans de fouilles en vingt minutes.
+@sagan-the-planets-1977
+T ~ / Los planetas: conferencias de Navidad de Carl Sagan / Les planètes : les conférences de Noël de Carl Sagan
+e Carl Sagan explains Earth, Mars and the Solar System to an audience of young people, with models and experiments on stage. Recorded in 1977, the six lectures are still clear and good to watch.
+s Carl Sagan explica la Tierra, Marte y el Sistema Solar a un público joven, con modelos y experimentos en el escenario. Grabadas en 1977, las seis conferencias siguen siendo claras y agradables.
+f Carl Sagan explique la Terre, Mars et le Système solaire à un public de jeunes, avec maquettes et expériences sur scène. Enregistrées en 1977, ces six conférences restent claires et agréables.
+@attenborough-languages-1973
+T ~ / Los lenguajes de los animales: conferencias de Navidad de David Attenborough / Les langages des animaux : les conférences de Noël de David Attenborough
+e David Attenborough brings live animals on stage to show how they warn of danger, court and care for their young. Six lectures from 1973, free on the Royal Institution site.
+s David Attenborough lleva animales vivos al escenario para mostrar cómo avisan del peligro, buscan pareja y cuidan a sus crías. Seis conferencias de 1973, gratis en el sitio de la Royal Institution.
+f David Attenborough amène des animaux vivants sur scène pour montrer comment ils alertent, se courtisent et élèvent leurs petits. Six conférences de 1973, gratuites sur le site de la Royal Institution.
+@deep-look
+T ~ / Mirar de cerca / Regarder de près
+e Films insects, spiders, fish and plants from very close, in very high definition, and explains how they live. Each video lasts a few minutes and shows what the eye alone cannot see.
+s Filma insectos, arañas, peces y plantas muy de cerca, en altísima definición, y explica cómo viven. Cada video dura pocos minutos y muestra lo que el ojo solo no ve.
+f Filme insectes, araignées, poissons et plantes de tout près, en très haute définition, et explique leur vie. Chaque vidéo dure quelques minutes et montre ce que l’œil seul ne voit pas.
+@our-planet
+T ~ / Nuestro planeta / Notre planète
+e Narrated by David Attenborough, on forests, seas, deserts, ice and fresh water, with footage from several continents. Netflix put full episodes on YouTube in 2020, free of charge.
+s Narrada por David Attenborough, sobre bosques, mares, desiertos, hielo y agua dulce, con imágenes de varios continentes. Netflix puso episodios completos en YouTube en 2020, gratis.
+f Racontée par David Attenborough, sur les forêts, les mers, les déserts, la glace et l’eau douce, avec des images de plusieurs continents. Netflix a mis des épisodes complets sur YouTube en 2020, gratuitement.
+@human
+T ~ / Human, la película / Human, le film
+e People from 60 countries talk to the camera about love, work, war, poverty and family, between aerial views of their lands. There are official channels in several languages, with the film in three parts.
+s Personas de 60 países hablan a la cámara sobre amor, trabajo, guerra, pobreza y familia, entre imágenes aéreas de sus tierras. Hay canales oficiales en varias lenguas, con la película en tres partes.
+f Des personnes de 60 pays parlent face caméra d’amour, de travail, de guerre, de pauvreté et de famille, entre des vues aériennes de leurs terres. Il existe des chaînes officielles en plusieurs langues, avec le film en trois parties.

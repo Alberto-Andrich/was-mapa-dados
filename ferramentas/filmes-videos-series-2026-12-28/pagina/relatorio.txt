@@ -1,0 +1,9 @@
+pt: 301 KB, 54.3 KB em gzip; título 48, descrição 128
+en: 293 KB, 52.0 KB em gzip; título 45, descrição 134
+es: 313 KB, 55.8 KB em gzip; título 43, descrição 134
+fr: 318 KB, 56.6 KB em gzip; título 41, descrição 135
+215 títulos na página: {'serie': 59, 'filme': 105, 'video': 51} · com áudio em português: 79 · tocam aqui: 12 · filme de marca: 21
+por tema: {'historia': 89, 'ciencia': 104, 'mar': 53, 'bichos': 46, 'polos': 19, 'povos': 47, 'rios': 30, 'cavernas': 6, 'espaco': 44, 'montanha': 31, 'voo': 6}
+por fonte: {'NASA+': 33, 'RTP Arquivos': 22, 'NZ On Screen': 21, 'TV Brasil': 17, 'RTP Play': 12, 'Patagonia': 11, 'Red Bull TV': 10, 'National Park Service': 9, 'HHMI BioInteractive': 9, 'YouTube': 8, 'ESO': 7, 'Fiocruz': 6, 'Itaú Cultural Play': 5, 'USGS': 4, 'NOAA Ocean Exploration': 4, 'Canal-U': 4, 'SescTV': 3, 'Royal Institution': 3, 'WHOI': 3, 'ESA': 3, 'CERN': 3, 'RTVCPlay': 3, 'Agência FAPESP': 2, 'Inrap': 2, 'Pesquisa FAPESP': 2, 'KQED': 1, 'Sesc Digital': 1, 'Cornell Lab of Ornithology': 1, 'Conabio': 1, 'Señal Colombia': 1, 'ESA/Hubble': 1, 'TV Senado': 1, 'Schmidt Ocean Institute': 1, 'Nautilus Live': 1}
+catalogo-2: 135 novos, 2 por conferir, fora da página
+PROBLEMAS: 0

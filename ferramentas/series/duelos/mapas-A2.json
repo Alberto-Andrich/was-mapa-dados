@@ -1,0 +1,327 @@
+{
+ "ihering-horta-barbosa-kaingang": {
+  "v": {
+   "globo": [
+    -49,
+    -22
+   ],
+   "gz": 1.35
+  },
+  "cap": {
+   "pt": "A ferrovia Noroeste saiu de Bauru para o oeste, por dentro da terra dos Kaingang.",
+   "en": "The Noroeste railway ran west from Bauru, straight through Kaingang land.",
+   "es": "El ferrocarril Noroeste salió de Bauru hacia el oeste, por dentro de la tierra de los kaingang.",
+   "fr": "Le chemin de fer Noroeste partit de Bauru vers l’ouest, en pleine terre kaingang."
+  },
+  "pts": [
+   [
+    -22.315,
+    -49.061,
+    "cid",
+    {
+     "pt": "Bauru",
+     "en": "Bauru",
+     "es": "Bauru",
+     "fr": "Bauru"
+    },
+    {
+     "pt": "1905 a 1916",
+     "en": "1905 to 1916",
+     "es": "1905 a 1916",
+     "fr": "1905 à 1916"
+    },
+    {
+     "pt": "Daqui partiu a ferrovia, em novembro de 1905. As aldeias kaingang ficavam a oeste. O ponto marca a cidade, não uma aldeia nem o lugar do contato de 1912.",
+     "en": "The railway set out from here in November 1905. The Kaingang villages lay to the west. The point marks the town, not a village or the place of the 1912 contact.",
+     "es": "De aquí partió el ferrocarril, en noviembre de 1905. Las aldeas kaingang quedaban al oeste. El punto marca la ciudad, no una aldea ni el lugar del contacto de 1912.",
+     "fr": "Le chemin de fer partit d’ici en novembre 1905. Les villages kaingang se trouvaient à l’ouest. Le point marque la ville, pas un village ni le lieu du contact de 1912."
+    }
+   ]
+  ]
+ },
+ "sepulveda-las-casas-valladolid": {
+  "v": {
+   "globo": [
+    -45,
+    28
+   ],
+   "gz": 0.6
+  },
+  "cap": {
+   "pt": "A junta foi em Valladolid. O assunto dela estava do outro lado do Atlântico.",
+   "en": "The panel met in Valladolid. Its subject lay across the Atlantic.",
+   "es": "La junta fue en Valladolid. Su asunto estaba al otro lado del Atlántico.",
+   "fr": "L’assemblée se tint à Valladolid. Son sujet était de l’autre côté de l’Atlantique."
+  },
+  "pts": [
+   [
+    41.6523,
+    -4.7245,
+    "cid",
+    {
+     "pt": "Valladolid, Espanha",
+     "en": "Valladolid, Spain",
+     "es": "Valladolid, España",
+     "fr": "Valladolid, Espagne"
+    },
+    {
+     "pt": "1550 e 1551",
+     "en": "1550 and 1551",
+     "es": "1550 y 1551",
+     "fr": "1550 et 1551"
+    },
+    {
+     "pt": "No Colégio de San Gregorio, Sepúlveda falou três horas e Las Casas leu por cinco dias. O ponto marca a cidade.",
+     "en": "In the College of San Gregorio, Sepúlveda spoke for three hours and Las Casas read for five days. The point marks the city.",
+     "es": "En el Colegio de San Gregorio, Sepúlveda habló tres horas y Las Casas leyó durante cinco días. El punto marca la ciudad.",
+     "fr": "Au collège de San Gregorio, Sepúlveda parla trois heures et Las Casas lut pendant cinq jours. Le point marque la ville."
+    }
+   ]
+  ]
+ },
+ "gobineau-firmin-equality-of-races": {
+  "v": {
+   "globo": [
+    -35,
+    18
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Do Haiti de Firmin ao Rio de Gobineau, e a Paris, onde os livros saíram.",
+   "en": "From Firmin’s Haiti to Gobineau’s Rio, and to Paris, where the books came out.",
+   "es": "Del Haití de Firmin al Río de Gobineau, y a París, donde salieron los libros.",
+   "fr": "De l’Haïti de Firmin au Rio de Gobineau, et à Paris, où parurent les livres."
+  },
+  "pts": [
+   [
+    48.86,
+    2.35,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1853 a 1885",
+     "en": "1853 to 1885",
+     "es": "1853 a 1885",
+     "fr": "1853 à 1885"
+    },
+    {
+     "pt": "Aqui saíram o Ensaio de Gobineau e o livro de Firmin. Em 17 de julho de 1884, a Sociedade de Antropologia elegeu Firmin.",
+     "en": "Gobineau’s Essay and Firmin’s book were both published here. On 17 July 1884 the Anthropology Society elected Firmin.",
+     "es": "Aquí salieron el Ensayo de Gobineau y el libro de Firmin. El 17 de julio de 1884, la Sociedad de Antropología eligió a Firmin.",
+     "fr": "L’Essai de Gobineau et le livre de Firmin parurent ici. Le 17 juillet 1884, la Société d’anthropologie élut Firmin."
+    }
+   ],
+   [
+    -22.9,
+    -43.17,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1869 e 1870",
+     "en": "1869 and 1870",
+     "es": "1869 y 1870",
+     "fr": "1869 et 1870"
+    },
+    {
+     "pt": "Gobineau passou 14 meses aqui, como ministro da França. Em 1874, previu o fim dos brasileiros.",
+     "en": "Gobineau spent 14 months here as France’s minister. In 1874 he predicted the end of the Brazilians.",
+     "es": "Gobineau pasó aquí 14 meses, como ministro de Francia. En 1874 predijo el fin de los brasileños.",
+     "fr": "Gobineau passa ici 14 mois comme ministre de France. En 1874, il prédit la fin des Brésiliens."
+    }
+   ],
+   [
+    19.7578,
+    -72.2042,
+    "cid",
+    {
+     "pt": "Cabo Haitiano",
+     "en": "Cap-Haïtien",
+     "es": "Cabo Haitiano",
+     "fr": "Cap-Haïtien"
+    },
+    {
+     "pt": "1850",
+     "en": "1850",
+     "es": "1850",
+     "fr": "1850"
+    },
+    {
+     "pt": "Onde Firmin nasceu e foi inspetor de escolas.",
+     "en": "Where Firmin was born and worked as a school inspector.",
+     "es": "Donde Firmin nació y fue inspector de escuelas.",
+     "fr": "Où Firmin naquit et fut inspecteur des écoles."
+    }
+   ]
+  ]
+ },
+ "margaria-messner-habeler-everest-without-oxygen": {
+  "v": {
+   "globo": [
+    86.9,
+    27.99
+   ],
+   "gz": 4.0,
+   "mz": 11
+  },
+  "cap": {
+   "pt": "O Everest e o acampamento-base do lado nepalês. As posições são aproximadas.",
+   "en": "Everest and the base camp on the Nepalese side. The positions are approximate.",
+   "es": "El Everest y el campo base del lado nepalí. Las posiciones son aproximadas.",
+   "fr": "L’Everest et le camp de base côté népalais. Les positions sont approximatives."
+  },
+  "pts": [
+   [
+    27.988,
+    86.925,
+    "poi",
+    {
+     "pt": "Everest",
+     "en": "Everest",
+     "es": "Everest",
+     "fr": "Everest"
+    },
+    {
+     "pt": "1978 e 1981",
+     "en": "1978 and 1981",
+     "es": "1978 y 1981",
+     "fr": "1978 et 1981"
+    },
+    {
+     "pt": "Em 8 de maio de 1978, Messner e Habeler chegaram aqui sem usar oxigênio de garrafa. Em 1981, Chris Pizzo mediu a pressão do ar: 253 milímetros de mercúrio.",
+     "en": "On 8 May 1978 Messner and Habeler got here without using bottled oxygen. In 1981 Chris Pizzo measured the air pressure: 253 millimetres of mercury.",
+     "es": "El 8 de mayo de 1978, Messner y Habeler llegaron aquí sin usar oxígeno embotellado. En 1981, Chris Pizzo midió la presión del aire: 253 milímetros de mercurio.",
+     "fr": "Le 8 mai 1978, Messner et Habeler arrivèrent ici sans utiliser d’oxygène en bouteille. En 1981, Chris Pizzo mesura la pression de l’air : 253 millimètres de mercure."
+    }
+   ],
+   [
+    28.0,
+    86.85,
+    "poi",
+    {
+     "pt": "Acampamento-base (aprox.)",
+     "en": "Base camp (approx.)",
+     "es": "Campo base (aprox.)",
+     "fr": "Camp de base (approx.)"
+    },
+    {
+     "pt": "março de 1978",
+     "en": "March 1978",
+     "es": "marzo de 1978",
+     "fr": "mars 1978"
+    },
+    {
+     "pt": "Daqui a expedição austríaca levou oito dias e usou 70 escadas para passar o gelo do Khumbu.",
+     "en": "From here the Austrian expedition took eight days and 70 ladders to get through the Khumbu ice.",
+     "es": "Desde aquí la expedición austriaca tardó ocho días y usó 70 escaleras para pasar el hielo del Khumbu.",
+     "fr": "D’ici, l’expédition autrichienne mit huit jours et 70 échelles pour franchir la glace du Khumbu."
+    }
+   ]
+  ]
+ },
+ "cuvier-lamarck-ibis-mummies": {
+  "v": {
+   "globo": [
+    16,
+    40
+   ],
+   "gz": 0.9
+  },
+  "cap": {
+   "pt": "Do Egito a Paris: o caminho das múmias de animais. A linha é simplificada.",
+   "en": "From Egypt to Paris: the journey of the animal mummies. The line is simplified.",
+   "es": "De Egipto a París: el camino de las momias de animales. La línea es simplificada.",
+   "fr": "De l’Égypte à Paris : le trajet des momies d’animaux. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    48.86,
+    2.35,
+    "cid",
+    {
+     "pt": "Paris",
+     "en": "Paris",
+     "es": "París",
+     "fr": "Paris"
+    },
+    {
+     "pt": "1802",
+     "en": "1802",
+     "es": "1802",
+     "fr": "1802"
+    },
+    {
+     "pt": "No Museu de História Natural, Lacépède, Cuvier e Lamarck apresentaram o relatório sobre os animais mumificados.",
+     "en": "At the Natural History Museum, Lacépède, Cuvier and Lamarck presented the report on the mummified animals.",
+     "es": "En el Museo de Historia Natural, Lacépède, Cuvier y Lamarck presentaron el informe sobre los animales momificados.",
+     "fr": "Au Muséum d’histoire naturelle, Lacépède, Cuvier et Lamarck présentèrent le rapport sur les animaux momifiés."
+    }
+   ],
+   [
+    30.04,
+    31.24,
+    "cid",
+    {
+     "pt": "Cairo",
+     "en": "Cairo",
+     "es": "El Cairo",
+     "fr": "Le Caire"
+    },
+    {
+     "pt": "1798 a 1801",
+     "en": "1798 to 1801",
+     "es": "1798 a 1801",
+     "fr": "1798 à 1801"
+    },
+    {
+     "pt": "Os estudiosos de Napoleão trabalharam no Egito nesses anos. O ponto marca a capital: não sabemos de que sepultura saíram as íbis de Cuvier.",
+     "en": "Napoleon’s scholars worked in Egypt in these years. The point marks the capital: we do not know which tomb Cuvier’s ibises came from.",
+     "es": "Los estudiosos de Napoleón trabajaron en Egipto en esos años. El punto marca la capital: no sabemos de qué sepultura salieron los ibis de Cuvier.",
+     "fr": "Les savants de Napoléon travaillèrent en Égypte ces années-là. Le point marque la capitale : nous ignorons de quelle sépulture venaient les ibis de Cuvier."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      31.24,
+      30.04
+     ],
+     [
+      2.35,
+      48.86
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "Do Egito a Paris (simplificada)",
+     "en": "From Egypt to Paris (simplified)",
+     "es": "De Egipto a París (simplificada)",
+     "fr": "De l’Égypte à Paris (simplifiée)"
+    },
+    {
+     "pt": "Geoffroy Saint-Hilaire levou as múmias para Paris.",
+     "en": "Geoffroy Saint-Hilaire took the mummies to Paris.",
+     "es": "Geoffroy Saint-Hilaire llevó las momias a París.",
+     "fr": "Geoffroy Saint-Hilaire rapporta les momies à Paris."
+    },
+    [
+     1,
+     0
+    ]
+   ]
+  ]
+ }
+}

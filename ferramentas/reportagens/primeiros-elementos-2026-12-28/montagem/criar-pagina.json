@@ -1,0 +1,54 @@
+{
+ "leia": "Página fixa em /world/, como \"Onde é o fim do mundo?\". Guia: ../LEIA.md. H1: conferir o id do elemento na cópia.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "Dos primeiros elementos às estrelas: a origem do universo",
+  "slug": "from-the-first-elements-to-the-stars",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "6b315ecd7763a844f1d0e099",
+  "draft": true,
+  "seo": {
+   "title": "Dos primeiros elementos às estrelas: a origem do universo | WAS",
+   "description": "De onde vêm hidrogênio, carbono, oxigênio e ouro: do Big Bang às estrelas, e as viagens que revelaram isso, de Sobral ao Polo Sul. Com mapa e infográficos."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "h1": {
+  "pt": "Dos primeiros elementos às estrelas: a origem do universo",
+  "en": "From the first elements to the stars: the origin of the universe",
+  "es": "De los primeros elementos a las estrellas: el origen del universo",
+  "fr": "Des premiers éléments aux étoiles : l’origine de l’univers"
+ },
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/NASA_s_Webb_Reveals_Cosmic_Cliffs__Glittering_Landscape_of_S-9f886bf9-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"Dos primeiros elementos às estrelas\" (2026-12-28). Guia: ferramentas/reportagens/primeiros-elementos-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/primeiros-elementos/primeiros-elementos-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "From the first elements to the stars: the origin of the universe",
+   "seo": {
+    "title": "From the first elements to the stars: cosmic origins | WAS",
+    "description": "Where hydrogen, carbon, oxygen and gold come from: the Big Bang, the stars and the journeys that revealed it, from India to the South Pole. With a map."
+   }
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "De los primeros elementos a las estrellas: el origen del universo",
+   "seo": {
+    "title": "De los primeros elementos a las estrellas: el universo | WAS",
+    "description": "De dónde vienen el hidrógeno, el carbono, el oxígeno y el oro: del Big Bang a las estrellas, y los viajes que lo revelaron. Con mapa e infografías."
+   }
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "Des premiers éléments aux étoiles : l’origine de l’univers",
+   "seo": {
+    "title": "Des premiers éléments aux étoiles : l’origine de l’univers | WAS",
+    "description": "D’où viennent l’hydrogène, le carbone, l’oxygène et l’or : du Big Bang aux étoiles, et les voyages qui l’ont révélé. Avec carte et infographies."
+   }
+  }
+ }
+}

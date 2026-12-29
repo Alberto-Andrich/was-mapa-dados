@@ -1,0 +1,620 @@
+{
+ "leopold-leopold-wolves": {
+  "v": {
+   "globo": [
+    -109.2,
+    32.2
+   ],
+   "gz": 1.8
+  },
+  "cap": {
+   "pt": "Os lugares das duas ideias de Leopold. As posições no Arizona e na Sierra Madre são aproximadas.",
+   "en": "The places behind Leopold’s two ideas. The positions in Arizona and the Sierra Madre are approximate.",
+   "es": "Los lugares de las dos ideas de Leopold. Las posiciones en Arizona y en la Sierra Madre son aproximadas.",
+   "fr": "Les lieux des deux idées de Leopold. Les positions en Arizona et dans la Sierra Madre sont approximatives."
+  },
+  "pts": [
+   [
+    29.9,
+    -108.4,
+    "poi",
+    {
+     "pt": "Rio Gavilán, Sierra Madre (aprox.)",
+     "en": "Rio Gavilán, Sierra Madre (approx.)",
+     "es": "Río Gavilán, Sierra Madre (aprox.)",
+     "fr": "Río Gavilán, Sierra Madre (approx.)"
+    },
+    {
+     "pt": "1936",
+     "en": "1936",
+     "es": "1936",
+     "fr": "1936"
+    },
+    {
+     "pt": "Aqui Leopold caçou com arco, em setembro de 1936. Os lobos continuavam na serra. Ele escreveu que só então viu uma terra sadia.",
+     "en": "Here Leopold hunted with a bow in September 1936. The wolves were still in the hills. Only then, he wrote, did he see healthy land.",
+     "es": "Aquí Leopold cazó con arco, en septiembre de 1936. Los lobos seguían en la sierra. Escribió que solo entonces vio una tierra sana.",
+     "fr": "Ici, Leopold chassa à l’arc en septembre 1936. Les loups étaient toujours là. Il écrivit qu’il vit alors pour la première fois une terre saine."
+    }
+   ],
+   [
+    33.7,
+    -109.5,
+    "poi",
+    {
+     "pt": "Rio Black, Arizona (aprox.)",
+     "en": "Black River, Arizona (approx.)",
+     "es": "Río Black, Arizona (aprox.)",
+     "fr": "Black River, Arizona (approx.)"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Segundo a historiadora Susan Flader, foi num paredão deste rio que Leopold e o guarda Wheatley atiraram nos lobos.",
+     "en": "According to the historian Susan Flader, it was from a cliff above this river that Leopold and the ranger Wheatley shot at the wolves.",
+     "es": "Según la historiadora Susan Flader, fue desde un paredón de este río que Leopold y el guarda Wheatley dispararon a los lobos.",
+     "fr": "Selon l’historienne Susan Flader, c’est d’une falaise de cette rivière que Leopold et le garde Wheatley tirèrent sur les loups."
+    }
+   ],
+   [
+    43.0731,
+    -89.4012,
+    "cid",
+    {
+     "pt": "Madison, Wisconsin",
+     "en": "Madison, Wisconsin",
+     "es": "Madison, Wisconsin",
+     "fr": "Madison, Wisconsin"
+    },
+    {
+     "pt": "1944",
+     "en": "1944",
+     "es": "1944",
+     "fr": "1944"
+    },
+    {
+     "pt": "Leopold era professor aqui quando escreveu que estava errado.",
+     "en": "Leopold was a professor here when he wrote that he had been wrong.",
+     "es": "Leopold era profesor aquí cuando escribió que se había equivocado.",
+     "fr": "Leopold était professeur ici quand il écrivit qu’il avait eu tort."
+    }
+   ]
+  ]
+ },
+ "carson-white-stevens-ddt": {
+  "v": {
+   "globo": [
+    -65.9,
+    47.0
+   ],
+   "gz": 2.6
+  },
+  "cap": {
+   "pt": "O rio onde os biólogos contaram os salmões depois do DDT. A posição do braço noroeste é aproximada.",
+   "en": "The river where biologists counted the salmon after the DDT. The position of the northwest branch is approximate.",
+   "es": "El río donde los biólogos contaron los salmones después del DDT. La posición del brazo noroeste es aproximada.",
+   "fr": "La rivière où des biologistes comptèrent les saumons après le DDT. La position de la branche nord-ouest est approximative."
+  },
+  "pts": [
+   [
+    47.1,
+    -65.9,
+    "poi",
+    {
+     "pt": "Braço noroeste do Miramichi (aprox.)",
+     "en": "Northwest Miramichi (approx.)",
+     "es": "Brazo noroeste del Miramichi (aprox.)",
+     "fr": "Miramichi Nord-Ouest (approx.)"
+    },
+    {
+     "pt": "1954",
+     "en": "1954",
+     "es": "1954",
+     "fr": "1954"
+    },
+    {
+     "pt": "Dos salmões nascidos na primavera do DDT, nenhum sobrou. Dos mais velhos, um em cada seis.",
+     "en": "Of the salmon hatched in the spring of the DDT, none was left. Of the older ones, one in six.",
+     "es": "De los salmones nacidos en la primavera del DDT no quedó ninguno. De los mayores, uno de cada seis.",
+     "fr": "Des saumons nés le printemps du DDT, il n’en resta aucun. Des plus âgés, un sur six."
+    }
+   ]
+  ]
+ },
+ "lutz-gildersleeve-un-charter": {
+  "v": {
+   "globo": [
+    -85,
+    12
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "A cidade da conferência e os países das três latino-americanas que puxaram a palavra “mulheres”.",
+   "en": "The conference city and the countries of the three Latin American women who pushed for the word “women”.",
+   "es": "La ciudad de la conferencia y los países de las tres latinoamericanas que impulsaron la palabra “mujeres”.",
+   "fr": "La ville de la conférence et les pays des trois Latino-Américaines qui portèrent le mot « femmes »."
+  },
+  "pts": [
+   [
+    37.7793,
+    -122.4207,
+    "cid",
+    {
+     "pt": "San Francisco",
+     "en": "San Francisco",
+     "es": "San Francisco",
+     "fr": "San Francisco"
+    },
+    {
+     "pt": "1945",
+     "en": "1945",
+     "es": "1945",
+     "fr": "1945"
+    },
+    {
+     "pt": "Aqui, de abril a junho, 50 países escreveram a Carta da ONU. Ela foi assinada em 26 de junho.",
+     "en": "Here, from April to June, 50 countries wrote the UN Charter. It was signed on 26 June.",
+     "es": "Aquí, de abril a junio, 50 países escribieron la Carta de la ONU. Se firmó el 26 de junio.",
+     "fr": "Ici, d’avril à juin, 50 pays écrivirent la Charte de l’ONU. Elle fut signée le 26 juin."
+    }
+   ],
+   [
+    -22.9056,
+    -43.2261,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    null,
+    {
+     "pt": "Bertha Lutz trabalhava aqui, no Museu Nacional.",
+     "en": "Bertha Lutz worked here, at the National Museum.",
+     "es": "Bertha Lutz trabajaba aquí, en el Museo Nacional.",
+     "fr": "Bertha Lutz travaillait ici, au Musée national."
+    }
+   ],
+   [
+    18.4861,
+    -69.9312,
+    "cid",
+    {
+     "pt": "Santo Domingo",
+     "en": "Santo Domingo",
+     "es": "Santo Domingo",
+     "fr": "Saint-Domingue"
+    },
+    null,
+    {
+     "pt": "O ponto marca a capital do país de Minerva Bernardino, a República Dominicana.",
+     "en": "The point marks the capital of Minerva Bernardino’s country, the Dominican Republic.",
+     "es": "El punto marca la capital del país de Minerva Bernardino, la República Dominicana.",
+     "fr": "Le point marque la capitale du pays de Minerva Bernardino, la République dominicaine."
+    }
+   ],
+   [
+    -34.9011,
+    -56.1645,
+    "cid",
+    {
+     "pt": "Montevidéu",
+     "en": "Montevideo",
+     "es": "Montevideo",
+     "fr": "Montevideo"
+    },
+    null,
+    {
+     "pt": "O ponto marca a capital do país de Isabel Pinto de Vidal e de Paulina Luisi, o Uruguai.",
+     "en": "The point marks the capital of Uruguay, the country of Isabel Pinto de Vidal and Paulina Luisi.",
+     "es": "El punto marca la capital del país de Isabel Pinto de Vidal y de Paulina Luisi, Uruguay.",
+     "fr": "Le point marque la capitale de l’Uruguay, le pays d’Isabel Pinto de Vidal et de Paulina Luisi."
+    }
+   ]
+  ]
+ },
+ "alvarez-officer-dinosaurs": {
+  "v": {
+   "globo": [
+    -10,
+    30
+   ],
+   "gz": 0.2
+  },
+  "cap": {
+   "pt": "A argila, a cratera e a lava: as três peças da briga. O ponto da Índia é aproximado.",
+   "en": "The clay, the crater and the lava: the three pieces of the argument. The point in India is approximate.",
+   "es": "La arcilla, el cráter y la lava: las tres piezas de la disputa. El punto de la India es aproximado.",
+   "fr": "L’argile, le cratère et la lave : les trois pièces de la querelle. Le point en Inde est approximatif."
+  },
+  "pts": [
+   [
+    21.4,
+    -89.5167,
+    "poi",
+    {
+     "pt": "Cratera de Chicxulub",
+     "en": "Chicxulub crater",
+     "es": "Cráter de Chicxulub",
+     "fr": "Cratère de Chicxulub"
+    },
+    {
+     "pt": "1978, 1991 e 2016",
+     "en": "1978, 1991 and 2016",
+     "es": "1978, 1991 y 2016",
+     "fr": "1978, 1991 et 2016"
+    },
+    {
+     "pt": "Vista de avião por quem buscava petróleo, ligada à extinção em 1991 e perfurada no mar em 2016. Uma parte fica em terra, com um anel de cenotes na borda.",
+     "en": "Detected from a plane by people looking for oil, linked to the extinction in 1991 and drilled at sea in 2016. Part of it lies on land, with a ring of cenotes along the rim.",
+     "es": "Detectado desde un avión por gente que buscaba petróleo, unido a la extinción en 1991 y perforado en el mar en 2016. Una parte está en tierra, con un anillo de cenotes en el borde.",
+     "fr": "Repéré d’avion par des chercheurs de pétrole, relié à l’extinction en 1991 et foré en mer en 2016. Une partie est à terre, avec un anneau de cénotes sur le bord."
+    }
+   ],
+   [
+    43.3517,
+    12.58,
+    "cid",
+    {
+     "pt": "Gubbio, Itália",
+     "en": "Gubbio, Italy",
+     "es": "Gubbio, Italia",
+     "fr": "Gubbio, Italie"
+    },
+    {
+     "pt": "1977",
+     "en": "1977",
+     "es": "1977",
+     "fr": "1977"
+    },
+    {
+     "pt": "Aqui Walter Alvarez recolheu a argila com irídio demais.",
+     "en": "Here Walter Alvarez collected the clay with too much iridium.",
+     "es": "Aquí Walter Alvarez recogió la arcilla con demasiado iridio.",
+     "fr": "Ici, Walter Alvarez préleva l’argile trop riche en iridium."
+    }
+   ],
+   [
+    18.5,
+    74.5,
+    "poi",
+    {
+     "pt": "Lavas do Decã, Índia (aprox.)",
+     "en": "Deccan lavas, India (approx.)",
+     "es": "Lavas del Decán, India (aprox.)",
+     "fr": "Laves du Deccan, Inde (approx.)"
+    },
+    null,
+    {
+     "pt": "As erupções que Officer e Drake culpavam. O papel delas ainda se discute.",
+     "en": "The eruptions blamed by Officer and Drake. Their role is still debated.",
+     "es": "Las erupciones a las que culpaban Officer y Drake. Su papel aún se discute.",
+     "fr": "Les éruptions accusées par Officer et Drake. Leur rôle se discute encore."
+    }
+   ]
+  ]
+ },
+ "rayleigh-raman-blue-sea": {
+  "v": {
+   "globo": [
+    35,
+    30
+   ],
+   "gz": 0.45
+  },
+  "cap": {
+   "pt": "A volta de Raman, de Southampton a Bombaim, em 1921. A linha é simplificada.",
+   "en": "Raman’s voyage home, from Southampton to Bombay, in 1921. The line is simplified.",
+   "es": "El regreso de Raman, de Southampton a Bombay, en 1921. La línea es simplificada.",
+   "fr": "Le retour de Raman, de Southampton à Bombay, en 1921. La ligne est simplifiée."
+  },
+  "pts": [
+   [
+    35.2,
+    20,
+    "poi",
+    {
+     "pt": "Mar Mediterrâneo",
+     "en": "Mediterranean Sea",
+     "es": "Mar Mediterráneo",
+     "fr": "Mer Méditerranée"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Aqui Raman começou a olhar a água pelo prisma. O ponto marca a rota, não um lugar exato.",
+     "en": "Here Raman began looking at the water through the prism. The point marks the route, not an exact spot.",
+     "es": "Aquí Raman empezó a mirar el agua por el prisma. El punto marca la ruta, no un lugar exacto.",
+     "fr": "Ici, Raman commença à regarder l’eau à travers le prisme. Le point marque la route, pas un lieu exact."
+    }
+   ],
+   [
+    50.9,
+    -1.4,
+    "cid",
+    {
+     "pt": "Southampton",
+     "en": "Southampton",
+     "es": "Southampton",
+     "fr": "Southampton"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Partida do Narkunda, em setembro.",
+     "en": "Departure of the Narkunda, in September.",
+     "es": "Salida del Narkunda, en septiembre.",
+     "fr": "Départ du Narkunda, en septembre."
+    }
+   ],
+   [
+    20,
+    38.5,
+    "poi",
+    {
+     "pt": "Mar Vermelho",
+     "en": "Red Sea",
+     "es": "Mar Rojo",
+     "fr": "Mer Rouge"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Mais observações com o prisma. O ponto marca a rota.",
+     "en": "More observations with the prism. The point marks the route.",
+     "es": "Más observaciones con el prisma. El punto marca la ruta.",
+     "fr": "D’autres observations au prisme. Le point marque la route."
+    }
+   ],
+   [
+    12.75,
+    45.0,
+    "cid",
+    {
+     "pt": "Áden",
+     "en": "Aden",
+     "es": "Adén",
+     "fr": "Aden"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "Daqui seguiu a primeira das cartas de bordo de Raman à revista Nature, sobre outro assunto.",
+     "en": "From here went the first of Raman’s shipboard letters to Nature, on another subject.",
+     "es": "Desde aquí salió la primera de las cartas de a bordo de Raman a la revista Nature, sobre otro asunto.",
+     "fr": "D’ici partit la première des lettres de bord de Raman à la revue Nature, sur un autre sujet."
+    }
+   ],
+   [
+    18.95,
+    72.8,
+    "cid",
+    {
+     "pt": "Bombaim, hoje Mumbai",
+     "en": "Bombay, now Mumbai",
+     "es": "Bombay, hoy Mumbai",
+     "fr": "Bombay, aujourd’hui Mumbai"
+    },
+    {
+     "pt": "1921",
+     "en": "1921",
+     "es": "1921",
+     "fr": "1921"
+    },
+    {
+     "pt": "A carta “A cor do mar” leva como endereço o navio Narkunda no porto de Bombaim.",
+     "en": "The letter “The Colour of the Sea” gives as its address the ship Narkunda in Bombay harbour.",
+     "es": "La carta “El color del mar” lleva como dirección el barco Narkunda en el puerto de Bombay.",
+     "fr": "La lettre « La couleur de la mer » porte pour adresse le navire Narkunda, port de Bombay."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -1.4,
+      50.9
+     ],
+     [
+      -6.5,
+      48.5
+     ],
+     [
+      -10,
+      43
+     ],
+     [
+      -9.8,
+      37
+     ],
+     [
+      -5.6,
+      35.95
+     ],
+     [
+      3,
+      37.8
+     ],
+     [
+      11,
+      37.6
+     ],
+     [
+      20,
+      35.2
+     ],
+     [
+      30,
+      32.3
+     ],
+     [
+      32.4,
+      31.3
+     ],
+     [
+      32.55,
+      29.95
+     ],
+     [
+      34,
+      27.5
+     ],
+     [
+      38.5,
+      20
+     ],
+     [
+      42.8,
+      13.6
+     ],
+     [
+      43.4,
+      12.5
+     ],
+     [
+      45.0,
+      12.75
+     ],
+     [
+      55,
+      14.5
+     ],
+     [
+      72.8,
+      18.95
+     ]
+    ],
+    "#e0a01c",
+    "line",
+    {
+     "pt": "A viagem do Narkunda",
+     "en": "The voyage of the Narkunda",
+     "es": "El viaje del Narkunda",
+     "fr": "La traversée du Narkunda"
+    },
+    {
+     "pt": "Quinze dias, pelo canal de Suez. A linha é simplificada.",
+     "en": "Fifteen days, through the Suez Canal. The line is simplified.",
+     "es": "Quince días, por el canal de Suez. La línea es simplificada.",
+     "fr": "Quinze jours, par le canal de Suez. La ligne est simplifiée."
+    },
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ]
+  ]
+ },
+ "wu-mesny-plague-masks": {
+  "v": {
+   "globo": [
+    123,
+    45
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "A peste entrou pela fronteira, chegou a Harbin e terminou num congresso em Shenyang.",
+   "en": "The plague came in at the border, reached Harbin and ended in a conference at Shenyang.",
+   "es": "La peste entró por la frontera, llegó a Harbin y terminó en un congreso en Shenyang.",
+   "fr": "La peste entra par la frontière, gagna Harbin et finit par un congrès à Shenyang."
+  },
+  "pts": [
+   [
+    45.79,
+    126.65,
+    "cid",
+    {
+     "pt": "Fujiadian, Harbin (aprox.)",
+     "en": "Fujiadian, Harbin (approx.)",
+     "es": "Fujiadian, Harbin (aprox.)",
+     "fr": "Fujiadian, Harbin (approx.)"
+    },
+    {
+     "pt": "1910 e 1911",
+     "en": "1910 and 1911",
+     "es": "1910 y 1911",
+     "fr": "1910 et 1911"
+    },
+    {
+     "pt": "O bairro mais atingido, hoje distrito de Daowai. Aqui Wu achou o bacilo, e aqui a cremação começou em 31 de janeiro.",
+     "en": "The hardest-hit area, now Daowai district. Here Wu found the bacillus, and here the cremation began on 31 January.",
+     "es": "El barrio más golpeado, hoy distrito de Daowai. Aquí Wu halló el bacilo, y aquí empezó la cremación el 31 de enero.",
+     "fr": "Le quartier le plus touché, aujourd’hui district de Daowai. Ici, Wu trouva le bacille, et la crémation commença le 31 janvier."
+    }
+   ],
+   [
+    49.6,
+    117.43,
+    "cid",
+    {
+     "pt": "Manzhouli",
+     "en": "Manzhouli",
+     "es": "Manzhouli",
+     "fr": "Manzhouli"
+    },
+    {
+     "pt": "1910",
+     "en": "1910",
+     "es": "1910",
+     "fr": "1910"
+    },
+    {
+     "pt": "Dois comerciantes de peles morreram numa hospedaria daqui cerca de dois meses antes da chegada de Wu a Harbin.",
+     "en": "Two fur traders died at an inn here about two months before Wu reached Harbin.",
+     "es": "Dos comerciantes de pieles murieron en una posada de aquí unos dos meses antes de que Wu llegara a Harbin.",
+     "fr": "Deux marchands de fourrures moururent dans une auberge d’ici environ deux mois avant l’arrivée de Wu à Harbin."
+    }
+   ],
+   [
+    41.8,
+    123.43,
+    "cid",
+    {
+     "pt": "Shenyang, então Mukden",
+     "en": "Shenyang, then Mukden",
+     "es": "Shenyang, entonces Mukden",
+     "fr": "Shenyang, alors Moukden"
+    },
+    {
+     "pt": "1911",
+     "en": "1911",
+     "es": "1911",
+     "fr": "1911"
+    },
+    {
+     "pt": "Em abril, médicos de 11 países estudaram aqui o que tinha acontecido.",
+     "en": "In April, doctors from 11 countries met here to study what had happened.",
+     "es": "En abril, médicos de 11 países estudiaron aquí lo ocurrido.",
+     "fr": "En avril, des médecins de 11 pays étudièrent ici ce qui s’était passé."
+    }
+   ]
+  ]
+ }
+}

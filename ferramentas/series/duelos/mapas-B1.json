@@ -1,0 +1,567 @@
+{
+ "kehl-roquette-pinto-mixed-brazil": {
+  "v": {
+   "globo": [
+    -53,
+    -17
+   ],
+   "gz": 1.1
+  },
+  "cap": {
+   "pt": "Da linha do telégrafo, em Mato Grosso, à mesa do congresso, no Rio. A rota é simplificada.",
+   "en": "From the telegraph line in Mato Grosso to the chair of the congress in Rio. The route is simplified.",
+   "es": "De la línea del telégrafo, en Mato Grosso, a la mesa del congreso, en Río. La ruta es simplificada.",
+   "fr": "De la ligne du télégraphe, au Mato Grosso, à la tribune du congrès, à Rio. L’itinéraire est simplifié."
+  },
+  "pts": [
+   [
+    -22.9,
+    -43.17,
+    "cid",
+    {
+     "pt": "Rio de Janeiro",
+     "en": "Rio de Janeiro",
+     "es": "Río de Janeiro",
+     "fr": "Rio de Janeiro"
+    },
+    {
+     "pt": "1919 a 1929",
+     "en": "1919 to 1929",
+     "es": "1919 a 1929",
+     "fr": "1919 à 1929"
+    },
+    {
+     "pt": "No Museu Nacional, a equipe de Roquette-Pinto mediu mais de 1.700 pessoas. Em julho de 1929, a cidade recebeu o congresso de eugenia.",
+     "en": "At the National Museum, Roquette-Pinto’s team measured more than 1,700 people. In July 1929 the city hosted the eugenics congress.",
+     "es": "En el Museo Nacional, el equipo de Roquette-Pinto midió a más de 1.700 personas. En julio de 1929, la ciudad recibió el congreso de eugenesia.",
+     "fr": "Au Musée national, l’équipe de Roquette-Pinto mesura plus de 1 700 personnes. En juillet 1929, la ville accueillit le congrès d’eugénisme."
+    }
+   ],
+   [
+    -13.03,
+    -58.28,
+    "poi",
+    {
+     "pt": "Utiariti",
+     "en": "Utiariti",
+     "es": "Utiariti",
+     "fr": "Utiariti"
+    },
+    {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    {
+     "pt": "Parada na linha telegráfica de Rondon, no caminho da viagem de 1912.",
+     "en": "A stop on Rondon’s telegraph line, on the way in 1912.",
+     "es": "Parada en la línea telegráfica de Rondon, en el camino del viaje de 1912.",
+     "fr": "Étape sur la ligne télégraphique de Rondon, sur la route de 1912."
+    }
+   ],
+   [
+    -12.4,
+    -60.0,
+    "poi",
+    {
+     "pt": "Serra do Norte (aprox.)",
+     "en": "Serra do Norte (approx.)",
+     "es": "Serra do Norte (aprox.)",
+     "fr": "Serra do Norte (approx.)"
+    },
+    {
+     "pt": "1912",
+     "en": "1912",
+     "es": "1912",
+     "fr": "1912"
+    },
+    {
+     "pt": "Terra dos Nambikwara, onde Roquette-Pinto gravou cantos e fez fotografias. O ponto marca a região.",
+     "en": "Nambikwara land, where Roquette-Pinto recorded songs and took photographs. The point marks the region.",
+     "es": "Tierra de los nambikwara, donde Roquette-Pinto grabó cantos e hizo fotografías. El punto marca la región.",
+     "fr": "Terre des Nambikwara, où Roquette-Pinto enregistra des chants et fit des photographies. Le point marque la région."
+    }
+   ]
+  ],
+  "lin": [
+   [
+    [
+     [
+      -43.17,
+      -22.9
+     ],
+     [
+      -57.65,
+      -19.0
+     ],
+     [
+      -57.68,
+      -16.07
+     ],
+     [
+      -57.75,
+      -14.85
+     ],
+     [
+      -58.28,
+      -13.03
+     ],
+     [
+      -60.0,
+      -12.4
+     ]
+    ],
+    "#e0a01c",
+    "dash",
+    {
+     "pt": "A viagem de 1912",
+     "en": "The 1912 journey",
+     "es": "El viaje de 1912",
+     "fr": "Le voyage de 1912"
+    },
+    {
+     "pt": "Do Rio à Serra do Norte, por Corumbá, Cáceres e Tapirapuã. A linha é simplificada.",
+     "en": "From Rio to the Serra do Norte, by way of Corumbá, Cáceres and Tapirapuã. The line is simplified.",
+     "es": "De Río a la Serra do Norte, por Corumbá, Cáceres y Tapirapuã. La línea es simplificada.",
+     "fr": "De Rio à la Serra do Norte, par Corumbá, Cáceres et Tapirapuã. La ligne est simplifiée."
+    },
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  ]
+ },
+ "sternberg-finlay-yellow-fever": {
+  "v": {
+   "globo": [
+    -82.36,
+    23.13
+   ],
+   "gz": 1.6
+  },
+  "cap": {
+   "pt": "Havana, a cidade de Finlay. O acampamento Lazear ficava nos arredores; não achamos o ponto exato.",
+   "en": "Havana, Finlay’s city. Camp Lazear was on the outskirts; we did not find the exact spot.",
+   "es": "La Habana, la ciudad de Finlay. El campamento Lazear estaba en las afueras; no hallamos el punto exacto.",
+   "fr": "La Havane, la ville de Finlay. Le camp Lazear se trouvait aux environs ; nous n’avons pas trouvé le point exact."
+  },
+  "pts": [
+   [
+    23.13,
+    -82.36,
+    "cid",
+    {
+     "pt": "Havana",
+     "en": "Havana",
+     "es": "La Habana",
+     "fr": "La Havane"
+    },
+    {
+     "pt": "1881 e 1900",
+     "en": "1881 and 1900",
+     "es": "1881 y 1900",
+     "fr": "1881 et 1900"
+    },
+    {
+     "pt": "Em 1881, Finlay apresentou aqui a ideia do mosquito. Em 1900, perto da cidade, o acampamento Lazear deu razão a ele.",
+     "en": "In 1881 Finlay presented the mosquito idea here. In 1900, near the city, Camp Lazear proved him right.",
+     "es": "En 1881, Finlay presentó aquí la idea del mosquito. En 1900, cerca de la ciudad, el campamento Lazear le dio la razón.",
+     "fr": "En 1881, Finlay présenta ici l’idée du moustique. En 1900, près de la ville, le camp Lazear lui donna raison."
+    }
+   ]
+  ]
+ },
+ "uhle-tello-andean-origins": {
+  "v": {
+   "globo": [
+    -77.2,
+    -10.8
+   ],
+   "gz": 2.2
+  },
+  "cap": {
+   "pt": "Do templo de Tello, na serra, às ruínas perto da costa.",
+   "en": "From Tello’s temple in the highlands to the ruins near the coast.",
+   "es": "Del templo de Tello, en la sierra, a las ruinas cerca de la costa.",
+   "fr": "Du temple de Tello, dans la montagne, aux ruines proches de la côte."
+  },
+  "pts": [
+   [
+    -9.59,
+    -77.18,
+    "poi",
+    {
+     "pt": "Chavín de Huántar",
+     "en": "Chavín de Huántar",
+     "es": "Chavín de Huántar",
+     "fr": "Chavín de Huántar"
+    },
+    {
+     "pt": "1919",
+     "en": "1919",
+     "es": "1919",
+     "fr": "1919"
+    },
+    {
+     "pt": "O templo onde Tello viu a raiz das culturas dos Andes. A Unesco o situa entre 1500 e 300 antes de Cristo.",
+     "en": "The temple where Tello saw the root of the Andean cultures. Unesco dates it to between 1500 and 300 BC.",
+     "es": "El templo donde Tello vio la raíz de las culturas andinas. La Unesco lo sitúa entre 1500 y 300 antes de Cristo.",
+     "fr": "Le temple où Tello vit la racine des cultures andines. L’Unesco le situe entre 1500 et 300 avant notre ère."
+    }
+   ],
+   [
+    -12.26,
+    -76.9,
+    "poi",
+    {
+     "pt": "Pachacamac",
+     "en": "Pachacamac",
+     "es": "Pachacamac",
+     "fr": "Pachacamac"
+    },
+    {
+     "pt": "1896",
+     "en": "1896",
+     "es": "1896",
+     "fr": "1896"
+    },
+    {
+     "pt": "Santuário onde Uhle leu as camadas da terra e começou a ordenar as épocas do Peru antigo.",
+     "en": "Sanctuary where Uhle read the layers in the ground and began to order the ages of ancient Peru.",
+     "es": "Santuario donde Uhle leyó las capas de la tierra y empezó a ordenar las épocas del Perú antiguo.",
+     "fr": "Sanctuaire où Uhle lut les couches du sol et commença à ordonner les époques du Pérou ancien."
+    }
+   ],
+   [
+    -10.8917,
+    -77.5214,
+    "poi",
+    {
+     "pt": "Caral",
+     "en": "Caral",
+     "es": "Caral",
+     "fr": "Caral"
+    },
+    {
+     "pt": "3000 a 1800 antes de Cristo",
+     "en": "3000 to 1800 BC",
+     "es": "3000 a 1800 antes de Cristo",
+     "fr": "3000 à 1800 avant notre ère"
+    },
+    {
+     "pt": "Pirâmides e praças bem mais antigas que Chavín, no vale do rio Supe.",
+     "en": "Pyramids and plazas far older than Chavín, in the Supe river valley.",
+     "es": "Pirámides y plazas mucho más antiguas que Chavín, en el valle del río Supe.",
+     "fr": "Des pyramides et des places bien plus anciennes que Chavín, dans la vallée du Supe."
+    }
+   ]
+  ]
+ },
+ "forbes-sars-deep-sea-life": {
+  "v": {
+   "globo": [
+    6,
+    52
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Do mar que enganou Forbes à lama que respondeu, a oeste da França.",
+   "en": "From the sea that misled Forbes to the mud that gave the answer, west of France.",
+   "es": "Del mar que engañó a Forbes al barro que respondió, al oeste de Francia.",
+   "fr": "De la mer qui trompa Forbes à la boue qui donna la réponse, à l’ouest de la France."
+  },
+  "pts": [
+   [
+    47.6333,
+    -12.1333,
+    "poi",
+    {
+     "pt": "A draga do Porcupine",
+     "en": "The Porcupine’s haul",
+     "es": "La draga del Porcupine",
+     "fr": "La drague du Porcupine"
+    },
+    {
+     "pt": "22 e 23 de julho de 1869",
+     "en": "22 and 23 July 1869",
+     "es": "22 y 23 de julio de 1869",
+     "fr": "22 et 23 juillet 1869"
+    },
+    {
+     "pt": "Aqui a draga desceu a uns 4.450 metros e voltou com animais. Posição do livro de Wyville Thomson.",
+     "en": "Here the dredge went down about 4,450 metres and came back with animals. Position from Wyville Thomson’s book.",
+     "es": "Aquí la draga bajó a unos 4.450 metros y volvió con animales. Posición del libro de Wyville Thomson.",
+     "fr": "Ici, la drague descendit à 4 450 mètres environ et revint avec des animaux. Position tirée du livre de Wyville Thomson."
+    }
+   ],
+   [
+    68.333,
+    14.667,
+    "poi",
+    {
+     "pt": "Ilhas Lofoten",
+     "en": "Lofoten Islands",
+     "es": "Islas Lofoten",
+     "fr": "Îles Lofoten"
+    },
+    {
+     "pt": "a partir de 1864",
+     "en": "from 1864",
+     "es": "desde 1864",
+     "fr": "à partir de 1864"
+    },
+    {
+     "pt": "Georg Ossian Sars puxou daqui muitos dos animais da lista do pai. O ponto marca o arquipélago.",
+     "en": "Georg Ossian Sars brought up many of the animals on his father’s list from here. The point marks the archipelago.",
+     "es": "Georg Ossian Sars sacó de aquí muchos de los animales de la lista de su padre. El punto marca el archipiélago.",
+     "fr": "Georg Ossian Sars remonta d’ici beaucoup des animaux de la liste de son père. Le point marque l’archipel."
+    }
+   ],
+   [
+    59.91,
+    10.75,
+    "cid",
+    {
+     "pt": "Oslo",
+     "en": "Oslo",
+     "es": "Oslo",
+     "fr": "Oslo"
+    },
+    {
+     "pt": "1854 a 1869",
+     "en": "1854 to 1869",
+     "es": "1854 a 1869",
+     "fr": "1854 à 1869"
+    },
+    {
+     "pt": "Antiga Christiania, onde Michael Sars foi professor.",
+     "en": "Formerly Christiania, where Michael Sars was a professor.",
+     "es": "Antigua Christiania, donde Michael Sars fue profesor.",
+     "fr": "Autrefois Christiania, où Michael Sars fut professeur."
+    }
+   ],
+   [
+    38.5,
+    25.0,
+    "poi",
+    {
+     "pt": "Mar Egeu (aprox.)",
+     "en": "Aegean Sea (approx.)",
+     "es": "Mar Egeo (aprox.)",
+     "fr": "Mer Égée (approx.)"
+    },
+    {
+     "pt": "1841 e 1842",
+     "en": "1841 and 1842",
+     "es": "1841 y 1842",
+     "fr": "1841 et 1842"
+    },
+    {
+     "pt": "Forbes dragou estas águas a bordo do Beacon. O ponto marca o mar, não um lugar exato.",
+     "en": "Forbes dredged these waters aboard the Beacon. The point marks the sea, not an exact place.",
+     "es": "Forbes dragó estas aguas a bordo del Beacon. El punto marca el mar, no un lugar exacto.",
+     "fr": "Forbes dragua ces eaux à bord du Beacon. Le point marque la mer, pas un lieu exact."
+    }
+   ]
+  ]
+ },
+ "ptolemy-copernicus-galileo-moving-earth": {
+  "v": {
+   "globo": [
+    14,
+    45
+   ],
+   "gz": 0.5
+  },
+  "cap": {
+   "pt": "Os lugares de quem olhou o céu, de Alexandria a Königsberg.",
+   "en": "The places of those who watched the sky, from Alexandria to Königsberg.",
+   "es": "Los lugares de quienes miraron el cielo, de Alejandría a Königsberg.",
+   "fr": "Les lieux de ceux qui regardèrent le ciel, d’Alexandrie à Königsberg."
+  },
+  "pts": [
+   [
+    43.7714,
+    11.2542,
+    "cid",
+    {
+     "pt": "Florença (aprox.)",
+     "en": "Florence (approx.)",
+     "es": "Florencia (aprox.)",
+     "fr": "Florence (approx.)"
+    },
+    {
+     "pt": "1610",
+     "en": "1610",
+     "es": "1610",
+     "fr": "1610"
+    },
+    {
+     "pt": "Galileu servia então ao grão-duque da Toscana, que tinha a corte aqui. As fontes que lemos não dizem de onde ele observou Vênus.",
+     "en": "Galileo was then in the service of the Grand Duke of Tuscany, whose court was here. The sources we read do not say where he observed Venus from.",
+     "es": "Galileo servía entonces al gran duque de Toscana, que tenía aquí la corte. Las fuentes que leímos no dicen desde dónde observó Venus.",
+     "fr": "Galilée était alors au service du grand-duc de Toscane, dont la cour était ici. Les sources que nous avons lues ne disent pas d’où il observa Vénus."
+    }
+   ],
+   [
+    31.1975,
+    29.8925,
+    "cid",
+    {
+     "pt": "Alexandria",
+     "en": "Alexandria",
+     "es": "Alejandría",
+     "fr": "Alexandrie"
+    },
+    {
+     "pt": "127 a 141",
+     "en": "127 to 141",
+     "es": "127 a 141",
+     "fr": "127 à 141"
+    },
+    {
+     "pt": "As observações datadas de Ptolomeu foram feitas aqui.",
+     "en": "Ptolemy’s dated observations were made here.",
+     "es": "Las observaciones fechadas de Ptolomeo se hicieron aquí.",
+     "fr": "Les observations datées de Ptolémée furent faites ici."
+    }
+   ],
+   [
+    54.35,
+    19.683,
+    "cid",
+    {
+     "pt": "Frombork",
+     "en": "Frombork",
+     "es": "Frombork",
+     "fr": "Frombork"
+    },
+    {
+     "pt": "1510 a 1543",
+     "en": "1510 to 1543",
+     "es": "1510 a 1543",
+     "fr": "1510 à 1543"
+    },
+    {
+     "pt": "Onde Copérnico viveu como cônego até morrer.",
+     "en": "Where Copernicus lived as a canon until his death.",
+     "es": "Donde Copérnico vivió como canónigo hasta su muerte.",
+     "fr": "Où Copernic vécut comme chanoine jusqu’à sa mort."
+    }
+   ],
+   [
+    51.48,
+    -0.29,
+    "poi",
+    {
+     "pt": "Kew",
+     "en": "Kew",
+     "es": "Kew",
+     "fr": "Kew"
+    },
+    {
+     "pt": "1725",
+     "en": "1725",
+     "es": "1725",
+     "fr": "1725"
+    },
+    {
+     "pt": "James Bradley começou aqui a seguir a estrela que mostrou o movimento da Terra.",
+     "en": "Here James Bradley began following the star that showed the Earth’s motion.",
+     "es": "James Bradley empezó aquí a seguir la estrella que mostró el movimiento de la Tierra.",
+     "fr": "James Bradley commença ici à suivre l’étoile qui montra le mouvement de la Terre."
+    }
+   ],
+   [
+    54.7003,
+    20.4531,
+    "cid",
+    {
+     "pt": "Königsberg (Kaliningrado)",
+     "en": "Königsberg (Kaliningrad)",
+     "es": "Königsberg (Kaliningrado)",
+     "fr": "Königsberg (Kaliningrad)"
+    },
+    {
+     "pt": "1838",
+     "en": "1838",
+     "es": "1838",
+     "fr": "1838"
+    },
+    {
+     "pt": "Friedrich Bessel mediu aqui a mudança de lugar da estrela 61 Cygni.",
+     "en": "Here Friedrich Bessel measured the change in position of the star 61 Cygni.",
+     "es": "Friedrich Bessel midió aquí el cambio de lugar de la estrella 61 Cygni.",
+     "fr": "Friedrich Bessel mesura ici le changement de place de l’étoile 61 Cygni."
+    }
+   ]
+  ]
+ },
+ "lowell-wallace-mars-canals": {
+  "v": {
+   "globo": [
+    -55,
+    42
+   ],
+   "gz": 0.3
+  },
+  "cap": {
+   "pt": "Os dois telescópios da briga, na Terra. O terceiro lugar deste duelo é Marte.",
+   "en": "The two telescopes in the quarrel, on Earth. The third place in this duel is Mars.",
+   "es": "Los dos telescopios de la disputa, en la Tierra. El tercer lugar de este duelo es Marte.",
+   "fr": "Les deux télescopes de la querelle, sur Terre. Le troisième lieu de ce duel est Mars."
+  },
+  "pts": [
+   [
+    35.2028,
+    -111.6644,
+    "poi",
+    {
+     "pt": "Observatório Lowell, Flagstaff",
+     "en": "Lowell Observatory, Flagstaff",
+     "es": "Observatorio Lowell, Flagstaff",
+     "fr": "Observatoire Lowell, Flagstaff"
+    },
+    {
+     "pt": "desde 1894",
+     "en": "since 1894",
+     "es": "desde 1894",
+     "fr": "depuis 1894"
+    },
+    {
+     "pt": "Daqui Lowell desenhou 183 canais em Marte.",
+     "en": "From here Lowell drew 183 canals on Mars.",
+     "es": "Desde aquí Lowell dibujó 183 canales en Marte.",
+     "fr": "D’ici, Lowell dessina 183 canaux sur Mars."
+    }
+   ],
+   [
+    48.8128,
+    2.2383,
+    "poi",
+    {
+     "pt": "Meudon",
+     "en": "Meudon",
+     "es": "Meudon",
+     "fr": "Meudon"
+    },
+    {
+     "pt": "1909",
+     "en": "1909",
+     "es": "1909",
+     "fr": "1909"
+    },
+    {
+     "pt": "Com o grande telescópio, Eugène Antoniadi viu detalhes naturais, e nenhum canal.",
+     "en": "Through the great telescope, Eugène Antoniadi saw natural detail, and no canals.",
+     "es": "Con el gran telescopio, Eugène Antoniadi vio detalles naturales, y ningún canal.",
+     "fr": "Avec la grande lunette, Eugène Antoniadi vit des détails naturels, et aucun canal."
+    }
+   ]
+  ]
+ }
+}

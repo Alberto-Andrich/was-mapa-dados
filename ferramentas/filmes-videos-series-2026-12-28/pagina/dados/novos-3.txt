@@ -1,0 +1,406 @@
+@saude-velho-chico;filme;2018;51;;pt;L;rios,história,ciência;https://videosaude.icict.fiocruz.br/filmes/saude-velho-chico/;topo,nota=libras
+=Eduardo Vilela Thielen e Stella Oswaldo Cruz Penido; Fiocruz
+T Saúde! Velho Chico / ~ / Cheers, Old Chico: the São Francisco River / ¡Salud, Viejo Chico! El río São Francisco / Santé, Vieux Chico ! Le fleuve São Francisco
+p Em 1912, Adolpho Lutz e Astrogildo Machado viajaram pelo rio São Francisco. Com as fotos deles na mão, pesquisadores da Fiocruz voltam para ver o que mudou no rio e na vida de quem mora na beira.
+e In 1912 the scientists Adolpho Lutz and Astrogildo Machado travelled the São Francisco River. With their photos in hand, Fiocruz researchers return to see how the river and the lives along it have changed.
+s En 1912, los científicos Adolpho Lutz y Astrogildo Machado recorrieron el río São Francisco. Con sus fotos en la mano, investigadores de Fiocruz vuelven para ver qué cambió en el río y en la vida de sus orillas.
+f En 1912, les scientifiques Adolpho Lutz et Astrogildo Machado ont parcouru le fleuve São Francisco. Leurs photos en main, des chercheurs de Fiocruz y retournent voir ce qui a changé.
+@eu-mais-um-xingu;filme;;;;pt;12;rios,povos;https://videosaude.icict.fiocruz.br/filmes/eu-1-uma-jornada-de-saude-mental-na-amazonia/;
+=VideoSaúde, Fiocruz
+T Eu + 1: uma jornada de saúde mental na Amazônia / ~ / Me + 1: a Mental Health Journey in the Amazon / Yo + 1: un viaje de salud mental en la Amazonia / Moi + 1 : un voyage de santé mentale en Amazonie
+p João Pereira da Silva foi tirado da ilha onde vivia, no rio Xingu, por causa da hidrelétrica de Belo Monte. Uma equipe viaja para escutar pessoas como ele.
+e João Pereira da Silva was removed from his island on the Xingu River because of the Belo Monte dam. A team travels to listen to people like him.
+s João Pereira da Silva fue sacado de su isla en el río Xingu por la hidroeléctrica de Belo Monte. Un equipo viaja para escuchar a personas como él.
+f João Pereira da Silva a été chassé de son île sur le Xingu par le barrage de Belo Monte. Une équipe part écouter des gens comme lui.
+@benzeiros-e-canoas;filme;;43;;pt;L;rios,povos;https://videosaude.icict.fiocruz.br/filmes/entre-benzeiros-e-canoas-os-agentes-de-saude-da-amazonia/;topo
+=Alessandra Marimom e Rodolfo Pongelupe; Pongelupe Filmes
+T Entre benzeiros e canoas: os agentes de saúde da Amazônia / ~ / Between Swells and Canoes: the Health Workers of the Amazon / Entre oleajes y canoas: los agentes de salud de la Amazonia / Entre vagues et pirogues : les agents de santé d’Amazonie
+p Na Amazônia, a visita de saúde chega de canoa. O filme acompanha agentes comunitários nas casas de ribeirinhos e indígenas, também na pandemia.
+e In the Amazon the health visit arrives by canoe. The film follows community workers to riverside and Indigenous homes, during the pandemic too.
+s En la Amazonia, la visita de salud llega en canoa. La película acompaña a agentes comunitarios en casas de ribereños e indígenas, también durante la pandemia.
+f En Amazonie, la visite de santé arrive en pirogue. Le film suit les agents communautaires chez les riverains et les peuples autochtones, y compris pendant la pandémie.
+@amazonia-arqueologia;serie;2022 a 2024;;;pt;L;história,povos,ciência;https://sesc.digital/categorias/originais-sesctv;topo
+=Tatiana Toffoli; com Eduardo Góes Neves; SescTV
+T Amazônia, Arqueologia da Floresta / ~ / Amazon, Archaeology of the Forest / Amazonia, arqueología de la selva / Amazonie, archéologie de la forêt
+p O arqueólogo Eduardo Góes Neves escava em Rondônia e mostra que a floresta tem a mão de gente há milhares de anos. São duas temporadas; o link abre a página da coleção.
+e Archaeologist Eduardo Góes Neves digs in Rondônia and shows that people have shaped the forest for thousands of years. Two seasons; the link opens the collection page.
+s El arqueólogo Eduardo Góes Neves excava en Rondônia y muestra que la gente ha moldeado la selva durante miles de años. Son dos temporadas; el enlace abre la página de la colección.
+f L’archéologue Eduardo Góes Neves fouille dans le Rondônia et montre que la forêt porte la main de l’homme depuis des millénaires. Deux saisons ; le lien ouvre la page de la collection.
+@territorios-de-resistencia;filme;2019;102;;pt;L;povos,história;https://sesctv.org.br/programas-e-series/territorios-de-resistencia/;
+=Sesc Ipiranga, Museu do Ipiranga e USP
+T Territórios de Resistência: Florestanias, Sertanias, Ribeirias / ~ / Territories of Resistance / Territorios de resistencia / Territoires de résistance
+p Lideranças indígenas, religiosas e pesquisadores conversam no Museu do Ipiranga sobre o que o território significa para os povos do Brasil.
+e Indigenous and religious leaders and researchers talk at the Ipiranga Museum about what territory means to the peoples of Brazil.
+s Líderes indígenas y religiosos e investigadores conversan en el Museo de Ipiranga sobre lo que significa el territorio para los pueblos de Brasil.
+f Des responsables autochtones et religieux et des chercheurs discutent au musée d’Ipiranga de ce que le territoire signifie pour les peuples du Brésil.
+@antartica-caminhos;video;2020;;;pt;L;polos,ciência;https://tvbrasil.ebc.com.br/caminhos-da-reportagem/2020/03/antartica-uma-viagem-ao-continente-gelado;abriu,of,topo
+=Maurício de Almeida; Caminhos da Reportagem, TV Brasil
+T Antártica: uma viagem ao continente gelado / ~ / Antarctica: a Journey to the Frozen Continent / Antártida: un viaje al continente helado / Antarctique : un voyage sur le continent gelé
+p Um repórter vai duas vezes à Antártida, de avião Hércules e de navio, e conhece a Estação Comandante Ferraz, reaberta em 2020 depois do incêndio.
+e A reporter goes to Antarctica twice, by Hercules plane and by ship, and visits Brazil’s Comandante Ferraz Station, reopened in 2020 after the fire.
+s Un reportero va dos veces a la Antártida, en avión Hércules y en barco, y conoce la estación brasileña Comandante Ferraz, reabierta en 2020 tras el incendio.
+f Un reporter se rend deux fois en Antarctique, en avion Hercules puis en bateau, et visite la station brésilienne Comandante Ferraz, rouverte en 2020 après l’incendie.
+@serra-da-capivara-2026;video;2026;;;pt;L;história,povos;https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/10/serra-da-capivara-pre-historia-em-cena;abriu,topo
+=Caminhos da Reportagem, TV Brasil
+T Serra da Capivara: a pré-história em cena / ~ / Serra da Capivara: Prehistory on Stage / Serra da Capivara: la prehistoria en escena / Serra da Capivara : la préhistoire en scène
+p Visitantes, guias e arqueólogos no parque do Piauí onde as pinturas nas pedras contam a vida de gente muito antiga.
+e Visitors, guides and archaeologists in the Piauí park where paintings on the rock tell of the lives of very ancient people.
+s Visitantes, guías y arqueólogos en el parque de Piauí donde las pinturas en la roca cuentan la vida de gente muy antigua.
+f Visiteurs, guides et archéologues dans le parc du Piauí où les peintures rupestres racontent la vie d’hommes très anciens.
+@dinos-araripe;video;2014;;;pt;L;ciência,história;https://tvbrasil.ebc.com.br/expedicoes/conteudo/os-dinossauros-da-chapada-do-araripe;abriu,of,topo
+=Expedições, TV Brasil; com Alexander Kellner
+T Os dinossauros da Chapada do Araripe / ~ / The Dinosaurs of Chapada do Araripe / Los dinosaurios de la Chapada do Araripe / Les dinosaures de la Chapada do Araripe
+p A equipe vai ao Ceará atrás de fósseis de dinossauros e pterossauros com cerca de 110 milhões de anos.
+e The crew heads to Ceará, in Brazil’s northeast, after fossils of dinosaurs and pterosaurs about 110 million years old.
+s El equipo va a Ceará, en el nordeste de Brasil, tras fósiles de dinosaurios y pterosaurios de unos 110 millones de años.
+f L’équipe part au Ceará, dans le nord-est du Brésil, chercher des fossiles de dinosaures et de ptérosaures vieux d’environ 110 millions d’années.
+@festa-do-aruana;video;2014;;;pt;L;rios,povos;https://tvbrasil.ebc.com.br/expedicoes/conteudo/festa-do-aruana;abriu
+=Expedições, TV Brasil
+T Festa do Aruanã / ~ / The Aruanã Festival / La fiesta del Aruanã / La fête de l’Aruanã
+p Na descida do rio Araguaia, a equipe chega às aldeias Karajá da ilha do Bananal, a convite das lideranças, e ouve histórias sobre a origem do povo.
+e Travelling down the Araguaia River, the crew reaches the Karajá villages of Bananal Island at their leaders’ invitation and hears stories of the people’s origin.
+s Bajando el río Araguaia, el equipo llega a las aldeas Karajá de la isla del Bananal, invitado por sus líderes, y escucha historias sobre el origen del pueblo.
+f En descendant l’Araguaia, l’équipe arrive dans les villages karajá de l’île du Bananal, invitée par leurs chefs, et écoute les récits de l’origine du peuple.
+@grutas-de-iraquara;video;2014;;;pt;L;cavernas,rios;https://tvbrasil.ebc.com.br/expedicoes/conteudo/expedicoes-apresenta-as-belezas-das-grutas-de-iraquara;abriu,topo
+=Expedições, TV Brasil
+T As grutas de Iraquara / ~ / The Caves of Iraquara / Las grutas de Iraquara / Les grottes d’Iraquara
+p Mergulho na gruta da Pratinha e quatro horas de caminhada na Torrinha, na Bahia, atrás de flores de aragonita, um cristal raro.
+e Diving in Pratinha cave and four hours of walking in Torrinha, in Bahia, to find aragonite flowers, a rare crystal.
+s Buceo en la gruta de Pratinha y cuatro horas de caminata en Torrinha, en Bahía, en busca de flores de aragonita, un cristal raro.
+f Plongée dans la grotte de Pratinha et quatre heures de marche dans celle de Torrinha, à Bahia, à la recherche de fleurs d’aragonite, un cristal rare.
+@ilhas-cagarras;video;2016;;;pt;L;mar,bichos;https://tvbrasil.ebc.com.br/expedicoes/conteudo/a-biodiversidade-das-ilhas-cagarras;abriu
+=Aline Dale; Expedições, TV Brasil
+T A biodiversidade das Ilhas Cagarras / ~ / The Wildlife of the Cagarras Islands / La biodiversidad de las islas Cagarras / La biodiversité des îles Cagarras
+p Da praia de Ipanema dá para ver as ilhas. Pouca gente sabe da colônia de aves marinhas que vive nelas.
+e You can see the islands from Ipanema beach. Few people know about the seabird colony that lives on them.
+s Las islas se ven desde la playa de Ipanema. Poca gente sabe de la colonia de aves marinas que vive en ellas.
+f On voit ces îles depuis la plage d’Ipanema. Peu de gens connaissent la colonie d’oiseaux marins qui y vit.
+@sambaquis;video;2016;;;pt;L;história,mar;https://tvbrasil.ebc.com.br/expedicoes/conteudo/a-pre-historia-no-brasil-e-os-sambaquis;abriu
+=Expedições, TV Brasil
+T A pré-história no Brasil e os sambaquis / ~ / Prehistoric Brazil and its Shell Mounds / La prehistoria en Brasil y los concheros / La préhistoire du Brésil et les amas coquilliers
+p Montes de conchas deixados por povos antigos do litoral contam o que eles comiam e como era o lugar. A visita é na Região dos Lagos, no Rio de Janeiro.
+e Mounds of shells left by ancient coastal peoples tell what they ate and what the place was like. The visit is to the Lakes Region of Rio de Janeiro state.
+s Montículos de conchas dejados por pueblos antiguos de la costa cuentan qué comían y cómo era el lugar. La visita es a la Región de los Lagos, en Río de Janeiro.
+f Des monticules de coquillages laissés par d’anciens peuples côtiers racontent ce qu’ils mangeaient et à quoi ressemblait le lieu. La visite se passe dans l’État de Rio de Janeiro.
+@ibitipoca;video;2016;;;pt;L;montanha,cavernas;https://tvbrasil.ebc.com.br/expedicoes/conteudo/parque-estadual-de-ibitipoca;abriu
+=Expedições, TV Brasil
+T Parque Estadual de Ibitipoca / ~ / Ibitipoca State Park / Parque Estadual de Ibitipoca / Le parc d’Ibitipoca
+p Em Minas Gerais, a Janela do Céu, o Lago das Miragens e a geologia que formou a serra de Ibitipoca.
+e In Minas Gerais: the Window of Heaven waterfall, the Lake of Mirages and the geology that shaped the Ibitipoca range.
+s En Minas Gerais: la cascada Ventana del Cielo, el Lago de los Espejismos y la geología que formó la sierra de Ibitipoca.
+f Au Minas Gerais : la cascade de la Fenêtre du Ciel, le lac des Mirages et la géologie qui a formé la serra d’Ibitipoca.
+@darwin-tiririca;video;2016;;;pt;L;história,bichos;https://tvbrasil.ebc.com.br/expedicoes/conteudo/percorra-os-caminhos-de-darwin-no-parque-estadual-serra-da-tiririca;abriu,topo
+=Expedições, TV Brasil
+T Os caminhos de Darwin na Serra da Tiririca / ~ / Darwin’s Path in Serra da Tiririca / El camino de Darwin en la Serra da Tiririca / Sur les pas de Darwin dans la Serra da Tiririca
+p Darwin passou por aqui, em Niterói e Maricá, e anotou o que viu. O programa refaz o trecho e compara com a mata de hoje.
+e Darwin came through here, near Rio de Janeiro, and wrote down what he saw. The programme retraces the stretch and compares it with today’s forest.
+s Darwin pasó por aquí, cerca de Río de Janeiro, y anotó lo que vio. El programa rehace el tramo y lo compara con el bosque de hoy.
+f Darwin est passé par ici, près de Rio de Janeiro, et a noté ce qu’il voyait. L’émission refait le trajet et compare avec la forêt d’aujourd’hui.
+@rio-de-contas;video;2014;;;pt;L;rios,povos,história;https://tvbrasil.ebc.com.br/expedicoes/conteudo/rio-de-contas;abriu
+=Expedições, TV Brasil
+T Rio de Contas / ~ / Up the Rio de Contas / Subiendo el Rio de Contas / En remontant le Rio de Contas
+p De Itacaré rio acima, a equipe segue o caminho que, segundo os moradores, fizeram africanos escravizados que escaparam de um naufrágio, e conversa com os descendentes nos quilombos.
+e Upriver from Itacaré, the crew follows the path that, according to residents, enslaved Africans took after surviving a shipwreck, and talks with their descendants.
+s Río arriba desde Itacaré, el equipo sigue el camino que, según los vecinos, hicieron africanos esclavizados que sobrevivieron a un naufragio, y conversa con sus descendientes.
+f En amont d’Itacaré, l’équipe suit le chemin que, selon les habitants, ont pris des Africains réduits en esclavage rescapés d’un naufrage, et parle avec leurs descendants.
+@futuro-do-rio-doce;video;2016;;;pt;10;rios,história;https://tvbrasil.ebc.com.br/expedicoes/conteudo/o-futuro-do-rio-doce;abriu
+=Expedições, TV Brasil
+T O futuro do Rio Doce / ~ / The Future of the Rio Doce / El futuro del Rio Doce / L’avenir du Rio Doce
+p Meses depois do rompimento da barragem de Fundão, a equipe volta a Bento Rodrigues, em Mariana, para saber do socorro e dos planos de limpar o rio.
+e Months after the Fundão dam burst, the crew returns to Bento Rodrigues, in Mariana, to ask about the relief work and the plans to clean the river.
+s Meses después de la rotura de la represa de Fundão, el equipo vuelve a Bento Rodrigues, en Mariana, para saber de la ayuda y de los planes para limpiar el río.
+f Des mois après la rupture du barrage de Fundão, l’équipe revient à Bento Rodrigues, à Mariana, pour s’informer des secours et des projets de nettoyage du fleuve.
+@brasil-olhar-viajantes;video;2013;;;pt;L;história,ciência;https://www12.senado.leg.br/tv/programas/documentarios/2013/02/brasil-no-olhar-dos-viajantes-episodio-4;abriu,topo
+=TV Senado
+T Brasil no Olhar dos Viajantes, episódio 4 / ~ / Brazil Through Travellers’ Eyes, episode 4 / Brasil en la mirada de los viajeros, episodio 4 / Le Brésil dans le regard des voyageurs, épisode 4
+p As expedições científicas estrangeiras do século 19 e o que os seus relatos fizeram com a ideia que o Brasil tem de si mesmo.
+e The foreign scientific expeditions of the 19th century and what their accounts did to Brazil’s idea of itself.
+s Las expediciones científicas extranjeras del siglo XIX y lo que sus relatos hicieron con la idea que Brasil tiene de sí mismo.
+f Les expéditions scientifiques étrangères du XIXe siècle et l’effet de leurs récits sur l’idée que le Brésil se fait de lui-même.
+@serra-do-araca;serie;2026;;;pt;L;montanha,ciência,bichos;https://agencia.fapesp.br/diarios-de-campo;topo
+=Elton Alisson e equipe; Agência FAPESP
+T Diário de Campo: Serra do Aracá / ~ / Field Diary: Serra do Aracá / Diario de campo: Serra do Aracá / Carnet de terrain : Serra do Aracá
+p Dezesseis pesquisadores passam 19 dias no alto de um platô isolado do Amazonas, em agosto e setembro de 2026, atrás de bichos e plantas que ninguém descreveu. Vídeos e textos.
+e Sixteen researchers spend 19 days on an isolated plateau in Amazonas state, in August and September 2026, looking for undescribed animals and plants. Videos and articles.
+s Dieciséis investigadores pasan 19 días en una meseta aislada del Amazonas, en agosto y septiembre de 2026, en busca de animales y plantas sin describir. Videos y textos.
+f Seize chercheurs passent 19 jours sur un plateau isolé de l’État d’Amazonas, en août et septembre 2026, à la recherche d’animaux et de plantes jamais décrits. Vidéos et textes.
+@segredos-da-floresta;video;2025;11;;pt;L;história,povos,ciência;https://revistapesquisa.fapesp.br/os-segredos-da-floresta/;
+=Pesquisa FAPESP
+T Os segredos da floresta / ~ / The Secrets of the Forest / Los secretos de la selva / Les secrets de la forêt
+p Um laser disparado de avião atravessa as copas e mostra geoglifos, caminhos e vilas antigas da Amazônia. É o projeto Amazônia Revelada, em dez minutos.
+e A laser fired from a plane passes through the treetops and shows ancient geoglyphs, paths and villages in the Amazon. The Amazônia Revelada project in ten minutes.
+s Un láser disparado desde un avión atraviesa las copas y muestra geoglifos, caminos y aldeas antiguas de la Amazonia. Es el proyecto Amazônia Revelada, en diez minutos.
+f Un laser tiré d’un avion traverse la canopée et révèle géoglyphes, chemins et villages anciens d’Amazonie. Le projet Amazônia Revelada en dix minutes.
+@tao-longe-e-aqui;filme;;;;pt;12;povos;https://www.itauculturalplay.com.br/content/movies/tao-longe-e-aqui;nota=cadastro
+=Eliza Capai
+T Tão longe é aqui / ~ / So Far Is Here / Tan lejos es aquí / Si loin, c’est ici
+p Perto de fazer 30 anos, Eliza Capai atravessa países da África e escreve uma carta para o futuro a partir das mulheres que encontra.
+e About to turn 30, Eliza Capai travels through African countries and writes a letter to the future based on the women she meets.
+s A punto de cumplir 30 años, Eliza Capai recorre países de África y escribe una carta al futuro a partir de las mujeres que encuentra.
+f À l’approche de ses 30 ans, Eliza Capai traverse des pays d’Afrique et écrit une lettre à l’avenir à partir des femmes qu’elle rencontre.
+@serpa-pinto-rtp;filme;;;;pt-PT;10;história;https://arquivos.rtp.pt/conteudos/serpa-pinto-o-toque-do-clarim/;
+=José Hermano Saraiva; RTP
+T Serpa Pinto, o Toque do Clarim / ~ / Serpa Pinto, the Bugle Call / Serpa Pinto, el toque del clarín / Serpa Pinto, la sonnerie du clairon
+p A travessia da África de Angola a Pretória, no século 19, contada com mapas, desenhos e manuscritos do próprio explorador. O olhar é o de um historiador português da época do programa.
+e The 19th-century crossing of Africa from Angola to Pretoria, told with the explorer’s own maps, drawings and manuscripts. The view is that of a Portuguese historian of the programme’s time.
+s La travesía de África de Angola a Pretoria, en el siglo XIX, contada con mapas, dibujos y manuscritos del propio explorador. La mirada es la de un historiador portugués de la época del programa.
+f La traversée de l’Afrique, de l’Angola à Pretoria, au XIXe siècle, racontée avec les cartes, dessins et manuscrits de l’explorateur. Le regard est celui d’un historien portugais de l’époque de l’émission.
+@infante-de-sagres;filme;;;;pt-PT;10;história,mar;https://arquivos.rtp.pt/conteudos/o-infante-de-sagres/;
+=José Hermano Saraiva; RTP
+T O Infante de Sagres / O Infante D. Henrique / Prince Henry of Sagres / El infante de Sagres / L’infant de Sagres
+p Quem foi o infante D. Henrique, que mandou navios cada vez mais longe pela costa da África, e o que se vê hoje em Sagres e Ceuta.
+e Who was Prince Henry, who sent ships ever further down the African coast, and what can be seen today at Sagres and Ceuta.
+s Quién fue el infante don Enrique, que mandó barcos cada vez más lejos por la costa de África, y qué se ve hoy en Sagres y Ceuta.
+f Qui était l’infant Henri, qui envoya des navires toujours plus loin le long de l’Afrique, et ce que l’on voit aujourd’hui à Sagres et à Ceuta.
+@a-grande-aventura;serie;1989;;;pt-PT;10;história,mar;https://arquivos.rtp.pt/programas/a-grande-aventura/;topo
+=José Hermano Saraiva; RTP
+T A Grande Aventura / ~ / The Great Adventure / La gran aventura / La grande aventure
+p Feita para os 500 anos das navegações portuguesas, passa por Açores, Cabo Verde e o plano das Índias, contada no terreno pelo historiador José Hermano Saraiva.
+e Made for the 500th anniversary of the Portuguese voyages, it goes through the Azores, Cape Verde and the plan for the Indies, told on location by historian José Hermano Saraiva.
+s Hecha para los 500 años de las navegaciones portuguesas, pasa por Azores, Cabo Verde y el plan de las Indias, contada en el lugar por el historiador José Hermano Saraiva.
+f Réalisée pour les 500 ans des navigations portugaises, elle passe par les Açores, le Cap-Vert et le projet des Indes, racontée sur place par l’historien José Hermano Saraiva.
+@passagem-para-o-indico;serie;1988;;3;pt-PT;L;mar,história;https://arquivos.rtp.pt/programas/a-passagem-para-o-indico/;topo
+=RTP
+T A Passagem para o Índico / ~ / The Passage to the Indian Ocean / El paso al Índico / Le passage vers l’océan Indien
+p Uma caravela nova sai de Lisboa para refazer a viagem de Bartolomeu Dias até o sul da África, quinhentos anos depois.
+e A newly built caravel leaves Lisbon to retrace Bartolomeu Dias’s voyage to the south of Africa, five hundred years later.
+s Una carabela nueva sale de Lisboa para rehacer el viaje de Bartolomeu Dias hasta el sur de África, quinientos años después.
+f Une caravelle neuve quitte Lisbonne pour refaire le voyage de Bartolomeu Dias jusqu’au sud de l’Afrique, cinq cents ans plus tard.
+@mares-nunca-dantes;serie;;;;pt-PT;10;mar,história;https://arquivos.rtp.pt/conteudos/por-mares-nunca-dantes-navegados-parte-i-3/;
+=Atília Cargaleiro; RTP
+T Por Mares Nunca Dantes Navegados / ~ / On Seas Never Sailed Before / Por mares nunca antes navegados / Sur des mers jamais naviguées
+p Atores e historiadores juntos falam do encontro com a África e do começo da escravidão, no caminho do cabo Bojador. O link abre uma das partes.
+e Actors and historians together speak of the encounter with Africa and the start of the slave trade, on the way to Cape Bojador. The link opens one of the parts.
+s Actores e historiadores juntos hablan del encuentro con África y del comienzo de la esclavitud, camino del cabo Bojador. El enlace abre una de las partes.
+f Acteurs et historiens évoquent la rencontre avec l’Afrique et les débuts de l’esclavage, sur la route du cap Bojador. Le lien ouvre l’une des parties.
+@de-portugal-a-india;filme;;;;pt-PT;L;mar,história;https://arquivos.rtp.pt/conteudos/a-rota-do-cabo/;
+=Sandra Vindeirinho; RTP
+T De Portugal à Índia / ~ / From Portugal to India / De Portugal a la India / Du Portugal à l’Inde
+p Manuel Martins navega sozinho no veleiro Casvic pela rota de Vasco da Gama. Nesta parte, vai da Cidade do Cabo ao rio Zambeze.
+e Manuel Martins sails alone on the yacht Casvic along Vasco da Gama’s route. In this part he goes from Cape Town to the Zambezi.
+s Manuel Martins navega solo en el velero Casvic por la ruta de Vasco da Gama. En esta parte va de Ciudad del Cabo al río Zambeze.
+f Manuel Martins navigue seul sur le voilier Casvic, sur la route de Vasco de Gama. Dans cette partie, il va du Cap au Zambèze.
+@vulcao-nao-para;filme;;;;pt-PT;L;ciência,povos,história;https://arquivos.rtp.pt/conteudos/um-vulcao-nao-para-a-vida/;topo
+=RTP
+T Um Vulcão Não Pára a Vida / ~ / A Volcano Does Not Stop Life / Un volcán no detiene la vida / Un volcan n’arrête pas la vie
+p O vulcão dos Capelinhos cobriu de cinza a ilha do Faial, nos Açores. O documentário mostra os moradores retomando a vida.
+e The Capelinhos volcano covered the island of Faial, in the Azores, with ash. The documentary shows the residents picking up their lives.
+s El volcán de los Capelinhos cubrió de ceniza la isla de Faial, en las Azores. El documental muestra a los habitantes retomando su vida.
+f Le volcan des Capelinhos a couvert de cendres l’île de Faial, aux Açores. Le documentaire montre les habitants reprenant leur vie.
+@vulcoes-e-baleeiros;filme;;;;pt-PT;10;mar,história;https://arquivos.rtp.pt/conteudos/ilhas-de-vulcoes-e-baleeiros/;
+=José Hermano Saraiva; RTP
+T Ilhas de Vulcões e Baleeiros / ~ / Islands of Volcanoes and Whalers / Islas de volcanes y balleneros / Îles de volcans et de baleiniers
+p A história das ilhas do Faial e do Pico, com imagens antigas da caça à baleia que sustentou muita gente ali.
+e The story of the islands of Faial and Pico, with old footage of the whaling that once fed many families there.
+s La historia de las islas de Faial y Pico, con imágenes antiguas de la caza de ballenas que mantuvo a mucha gente allí.
+f L’histoire des îles de Faial et de Pico, avec des images anciennes de la chasse à la baleine qui y a fait vivre bien des familles.
+@baleia-a-vista;filme;1996;;;pt-PT;L;mar,bichos;https://arquivos.rtp.pt/conteudos/baleia-a-vista/;
+=Anabela Saint-Maurice; série Bombordo, RTP
+T Baleia à Vista / ~ / Whale Ahoy / Ballena a la vista / Baleine en vue
+p Nas mesmas ilhas onde se caçavam baleias, os barcos agora saem para olhar. O programa vai com eles.
+e In the same islands where whales were hunted, boats now go out to watch them. The programme goes along.
+s En las mismas islas donde se cazaban ballenas, los barcos salen ahora a mirarlas. El programa va con ellos.
+f Dans ces îles où l’on chassait la baleine, les bateaux sortent maintenant pour la regarder. L’émission embarque avec eux.
+@missao-acores;serie;;;;pt-PT;L;mar,ciência,bichos;https://arquivos.rtp.pt/programas/missao-acores/;
+=Luiz Saldanha; realização de Hélder Mendes; RTP
+T Missão Açores / ~ / Mission Azores / Misión Azores / Mission Açores
+p O biólogo Luiz Saldanha mergulha com a equipe para levantar a vida do mar dos Açores: algas, peixes, captura e estudo a bordo.
+e Biologist Luiz Saldanha dives with his team to survey the marine life of the Azores: seaweed, fish, collecting and study on board.
+s El biólogo Luiz Saldanha bucea con su equipo para estudiar la vida del mar de las Azores: algas, peces, captura y estudio a bordo.
+f Le biologiste Luiz Saldanha plonge avec son équipe pour inventorier la vie marine des Açores : algues, poissons, collecte et étude à bord.
+@ilhas-de-bruma;serie;1994;;;pt-PT;L;mar,ciência,história;https://arquivos.rtp.pt/programas/ilhas-de-bruma/;
+=Farias Martins; RTP Açores
+T Ilhas de Bruma / ~ / Islands of Mist / Islas de bruma / Îles de brume
+p Vulcões, bichos, plantas, festas e história dos Açores, numa série feita por gente das próprias ilhas.
+e Volcanoes, animals, plants, festivals and history of the Azores, in a series made by the islands’ own television.
+s Volcanes, animales, plantas, fiestas e historia de las Azores, en una serie hecha por la televisión de las propias islas.
+f Volcans, animaux, plantes, fêtes et histoire des Açores, dans une série faite par la télévision des îles.
+@o-mar-e-a-terra;serie;1987;;;pt-PT;L;mar,bichos,ciência;https://arquivos.rtp.pt/programas/o-mar-e-a-terra/;topo
+=António Hipólito; RTP
+T O Mar e a Terra / ~ / The Sea and the Land / El mar y la tierra / La mer et la terre
+p As Berlengas, a Madeira e as ilhas Selvagens: aves marinhas, pescadores e as missões científicas que estudaram essas ilhas.
+e The Berlengas, Madeira and the Savage Islands: seabirds, fishermen and the scientific missions that studied them.
+s Las Berlengas, Madeira y las islas Salvajes: aves marinas, pescadores y las misiones científicas que las estudiaron.
+f Les Berlengas, Madère et les îles Sauvages : oiseaux marins, pêcheurs et missions scientifiques qui les ont étudiées.
+@biologia-maritima;filme;;;;pt-PT;L;mar,bichos,ciência;https://arquivos.rtp.pt/conteudos/biologia-maritima/;
+=série Segredos do Mar, RTP
+T Biologia Marítima / ~ / Marine Biology / Biología marina / Biologie marine
+p Em preto e branco, um curso de mergulho numa piscina, os bichos das poças de maré e a pesca da lagosta no litoral do Alentejo.
+e In black and white: a diving course in a pool, the animals of the tide pools and lobster fishing on the Alentejo coast.
+s En blanco y negro: un curso de buceo en una piscina, los animales de las pozas de marea y la pesca de langosta en la costa del Alentejo.
+f En noir et blanc : un cours de plongée en piscine, les animaux des flaques de marée et la pêche à la langouste sur la côte de l’Alentejo.
+@lynx-pardinus;filme;2003;;;pt-PT;L;bichos,ciência;https://arquivos.rtp.pt/conteudos/lynx-pardinus-lynx-perdidus-parte-i/;
+=RTP
+T Lynx Pardinus, Lynx Perdidus? / O lince-ibérico está perdido? / Is the Iberian Lynx Lost? / ¿Está perdido el lince ibérico? / Le lynx ibérique est-il perdu ?
+p Em 2003, quase ninguém via mais um lince em Portugal. Biólogos contam a busca pela serra da Malcata.
+e In 2003 hardly anyone saw a lynx in Portugal any more. Biologists tell of the search in the Malcata hills.
+s En 2003 casi nadie veía ya un lince en Portugal. Unos biólogos cuentan la búsqueda en la sierra de Malcata.
+f En 2003, presque personne ne voyait plus de lynx au Portugal. Des biologistes racontent la recherche dans la serra da Malcata.
+@viagem-philosophica;serie;1993;;4;pt-PT;L;rios,ciência,história;https://arquivos.rtp.pt/conteudos/viagem-philosophica-episodio-1/;topo
+=com Luís António Silveira; RTP
+T Viagem Philosophica / ~ / Philosophical Voyage / Viaje filosófico / Voyage philosophique
+p Em 1783, o naturalista Alexandre Rodrigues Ferreira partiu para a Amazônia. Uma equipe científica refaz a viagem em quatro episódios.
+e In 1783 the naturalist Alexandre Rodrigues Ferreira set out for the Amazon. A scientific team retraces the journey in four episodes.
+s En 1783, el naturalista Alexandre Rodrigues Ferreira partió hacia la Amazonia. Un equipo científico rehace el viaje en cuatro episodios.
+f En 1783, le naturaliste Alexandre Rodrigues Ferreira partit pour l’Amazonie. Une équipe scientifique refait le voyage en quatre épisodes.
+@lagrimas-da-amazonia;filme;;;;pt-PT;10;povos,rios;https://arquivos.rtp.pt/conteudos/as-lagrimas-amargas-da-amazonia-parte-i/;
+=Alberto Serra; RTP
+T As Lágrimas Amargas da Amazónia / ~ / The Bitter Tears of the Amazon / Las lágrimas amargas de la Amazonia / Les larmes amères de l’Amazonie
+p Um repórter português vai a Xapuri, no Acre, e entra na mata com os seringueiros para ver como vivem e o que o desmatamento tira deles.
+e A Portuguese reporter goes to Xapuri, in Acre, and enters the forest with the rubber tappers to see how they live and what deforestation takes from them.
+s Un reportero portugués va a Xapuri, en Acre, y entra en la selva con los caucheros para ver cómo viven y qué les quita la deforestación.
+f Un reporter portugais se rend à Xapuri, dans l’Acre, et entre en forêt avec les récolteurs de caoutchouc pour voir comment ils vivent et ce que la déforestation leur prend.
+@avenida-brasil-rtp;serie;;;;pt-PT;L;história,povos,rios;https://arquivos.rtp.pt/conteudos/avenida-brasil-ep-02-parte-i/;
+=Francisco José Viegas e Rui Mateus Pereira; RTP
+T Avenida Brasil / ~ / Brazil Avenue / Avenida Brasil / Avenue du Brésil
+p Quinhentos anos depois de Cabral, portugueses viajam pelo Brasil para entender o país. O link abre o episódio do Pará, do Amazonas e do Amapá.
+e Five hundred years after Cabral, a Portuguese crew travels Brazil to understand the country. The link opens the episode on Pará, Amazonas and Amapá.
+s Quinientos años después de Cabral, unos portugueses viajan por Brasil para entender el país. El enlace abre el episodio de Pará, Amazonas y Amapá.
+f Cinq cents ans après Cabral, une équipe portugaise parcourt le Brésil pour le comprendre. Le lien ouvre l’épisode du Pará, de l’Amazonas et de l’Amapá.
+@tropicalia-rtp;serie;1976 a 1981;;;pt-PT;L;história,povos,rios;https://arquivos.rtp.pt/programas/tropicalia/page/2/;
+=RTP
+T Tropicália / ~ / Tropicália: Brazil in the 1970s / Tropicália: Brasil en los años setenta / Tropicália : le Brésil des années 1970
+p O Brasil dos anos 1970 visto por portugueses: de Manaus a Belém pelo rio, carros de boi, rendeiras do Nordeste.
+e Brazil in the 1970s seen by the Portuguese: from Manaus to Belém by river, ox carts, lacemakers of the Northeast.
+s El Brasil de los años setenta visto por portugueses: de Manaos a Belém por el río, carretas de bueyes, encajeras del Nordeste.
+f Le Brésil des années 1970 vu par des Portugais : de Manaus à Belém par le fleuve, chars à bœufs, dentellières du Nordeste.
+@acores-prodigio;filme;;;;pt-PT;L;história,mar;https://arquivos.rtp.pt/conteudos/acores-prodigio-da-natureza/;
+=José Hermano Saraiva; RTP
+T Açores, Prodígio da Natureza / ~ / The Azores, a Marvel of Nature / Azores, prodigio de la naturaleza / Les Açores, prodige de la nature
+p A chegada dos primeiros moradores, os mapas antigos e as lendas da ilha de São Miguel, com a Lagoa das Sete Cidades no caminho.
+e The first settlers, the old maps and the legends of São Miguel island, with the Sete Cidades lake on the way.
+s La llegada de los primeros pobladores, los mapas antiguos y las leyendas de la isla de São Miguel, con la laguna de Sete Cidades en el camino.
+f L’arrivée des premiers habitants, les cartes anciennes et les légendes de l’île de São Miguel, avec le lac de Sete Cidades en chemin.
+@mar-ultima-fronteira;serie;2019;45-45;6;pt-PT;L;mar,bichos;https://www.rtp.pt/play/p6437/mar-a-ultima-fronteira;abriu,topo
+=Nuno Sá; RTP
+T Mar, a Última Fronteira / ~ / The Sea, the Last Frontier / El mar, la última frontera / La mer, dernière frontière
+p Nuno Sá e a equipe mergulham no mar de Portugal inteiro: tubarões-azuis, jamantas, naufrágios e uma descida de submarino a mil metros.
+e Nuno Sá and his team dive all along Portugal’s seas: blue sharks, manta rays, shipwrecks and a submarine descent to a thousand metres.
+s Nuno Sá y su equipo bucean por todo el mar de Portugal: tiburones azules, mantas, naufragios y un descenso en submarino a mil metros.
+f Nuno Sá et son équipe plongent dans toutes les eaux du Portugal : requins bleus, raies manta, épaves et une descente en sous-marin à mille mètres.
+@ano-de-gorongosa;filme;2020;51;;pt-PT;L;bichos;https://www.rtp.pt/play/p8433/um-ano-de-gorongosa;abriu
+=com Gabriela Curtiz
+T Um Ano de Gorongosa / ~ / A Year in Gorongosa / Un año en Gorongosa / Une année à Gorongosa
+p A guia moçambicana Gabriela Curtiz leva a gente pelo parque da Gorongosa, com leões, elefantes e mangustos, em imagens de vários anos.
+e Mozambican guide Gabriela Curtiz takes us through Gorongosa park, with lions, elephants and mongooses, in footage gathered over several years.
+s La guía mozambiqueña Gabriela Curtiz nos lleva por el parque de Gorongosa, con leones, elefantes y mangostas, en imágenes de varios años.
+f La guide mozambicaine Gabriela Curtiz nous emmène dans le parc de Gorongosa, parmi lions, éléphants et mangoustes, avec des images de plusieurs années.
+@nossa-gorongosa;filme;2020;58;;pt-PT;L;bichos,povos,ciência;https://www.rtp.pt/play/p8431/a-nossa-gorongosa;abriu,topo
+=com Dominique Gonçalves; Gorongosa Media e HHMI Tangled Bank Studios
+T A Nossa Gorongosa / ~ / Our Gorongosa / Nuestra Gorongosa / Notre Gorongosa
+p A ecóloga Dominique Gonçalves mostra que cuidar de elefantes também é cuidar da roça, da escola das meninas e da saúde de quem mora perto do parque.
+e Ecologist Dominique Gonçalves shows that caring for elephants also means caring for crops, girls’ schooling and the health of people living near the park.
+s La ecóloga Dominique Gonçalves muestra que cuidar elefantes también es cuidar los cultivos, la escuela de las niñas y la salud de quienes viven cerca del parque.
+f L’écologue Dominique Gonçalves montre que protéger les éléphants, c’est aussi veiller aux cultures, à l’école des filles et à la santé des voisins du parc.
+@novas-viagens-philosophicas;serie;2016;;13;pt-PT;L;ciência,bichos;https://www.rtp.pt/play/p9047/as-novas-viagens-philosophicas;abriu,topo
+=Um Segundo Filmes
+T As Novas Viagens Philosophicas / ~ / The New Philosophical Voyages / Los nuevos viajes filosóficos / Les nouveaux voyages philosophiques
+p Treze episódios atrás de cientistas portugueses que estudam a vida em 14 países. O nome lembra as viagens dos naturalistas do século 18.
+e Thirteen episodes following Portuguese scientists who study life in 14 countries. The name recalls the voyages of 18th-century naturalists.
+s Trece episodios tras científicos portugueses que estudian la vida en 14 países. El nombre recuerda los viajes de los naturalistas del siglo XVIII.
+f Treize épisodes sur les pas de scientifiques portugais qui étudient le vivant dans 14 pays. Le titre rappelle les voyages des naturalistes du XVIIIe siècle.
+@nheengatu-barahona;filme;2019;109;;pt;L;povos,rios,história;https://www.rtp.pt/play/p9726/nheengatu-a-lingua-da-amazonia;abriu,topo
+=José Barahona
+T Nheengatu: a Língua da Amazónia / ~ / Nheengatu: the Language of the Amazon / Nheengatu: la lengua de la Amazonia / Nheengatu : la langue de l’Amazonie
+p Subindo o rio Negro, o filme ouve quem fala nheengatu, língua que os colonizadores impuseram e que os povos dali fizeram sua.
+e Going up the Rio Negro, the film listens to speakers of Nheengatu, a language the colonisers imposed and the local peoples made their own.
+s Remontando el río Negro, la película escucha a quienes hablan nheengatu, lengua que los colonizadores impusieron y que los pueblos de allí hicieron suya.
+f En remontant le rio Negro, le film écoute ceux qui parlent le nheengatu, langue imposée par les colonisateurs et devenue celle des peuples de la région.
+@furnas-vulcao;filme;2016;54;;pt-PT;L;ciência,povos;https://www.rtp.pt/play/p13091/furnas-o-vulcao-da-agua;abriu
+=Paulo Henrique Silva
+T Furnas, o Vulcão da Água / ~ / Furnas, the Water Volcano / Furnas, el volcán del agua / Furnas, le volcan de l’eau
+p Nos Açores, uma vila inteira mora dentro de uma cratera. O filme pergunta o que leva a gente a viver em cima de um vulcão.
+e In the Azores a whole village lives inside a crater. The film asks what makes people live on top of a volcano.
+s En las Azores, un pueblo entero vive dentro de un cráter. La película pregunta qué lleva a la gente a vivir encima de un volcán.
+f Aux Açores, un village entier vit dans un cratère. Le film se demande ce qui pousse les gens à habiter sur un volcan.
+@ilhas-meio-do-mundo;serie;2019;35-35;13;pt;L;povos,história;https://www.rtp.pt/play/p10562/as-ilhas-do-meio-do-mundo;abriu
+=Kalú Mendes; apresentação de João Carlos Silva
+T As Ilhas do Meio do Mundo / ~ / The Islands in the Middle of the World / Las islas del medio del mundo / Les îles du milieu du monde
+p São Tomé e Príncipe pela cozinha, pelas festas e pela terra, na companhia do cozinheiro João Carlos Silva.
+e São Tomé and Príncipe through its cooking, festivals and land, in the company of chef João Carlos Silva.
+s Santo Tomé y Príncipe por la cocina, las fiestas y la tierra, en compañía del cocinero João Carlos Silva.
+f São Tomé-et-Príncipe par la cuisine, les fêtes et la terre, en compagnie du cuisinier João Carlos Silva.
+@cegonha-branca;filme;2021;48;;pt-PT;L;bichos,mar;https://www.rtp.pt/play/p12446/cegonha-branca-entre-a-igreja-e-o-penhasco;abriu
+=Pedro Miguel Ferreira e Joaquim Pedro Ferreira
+T Cegonha Branca: Entre a Igreja e o Penhasco / ~ / White Stork: Between the Church and the Cliff / Cigüeña blanca: entre la iglesia y el acantilado / La cigogne blanche : entre l’église et la falaise
+p Cegonhas fazem ninho em igreja, placa de estrada e poste. Na Costa Vicentina, fazem no penhasco, em cima do mar.
+e Storks nest on churches, road signs and pylons. On Portugal’s Vicentine Coast they nest on the cliff, above the sea.
+s Las cigüeñas anidan en iglesias, carteles de carretera y postes. En la Costa Vicentina, en Portugal, lo hacen en el acantilado, sobre el mar.
+f Les cigognes nichent sur les églises, les panneaux et les pylônes. Sur la Costa Vicentina, au Portugal, elles nichent sur la falaise, au-dessus de la mer.
+@meia-milha;filme;2025;56;;pt-PT;12;mar,ciência;https://www.rtp.pt/play/p16106/meia-milha-para-baixo;abriu,of,topo
+=Pepe Brix; narração de Alexandre Borges
+T Meia Milha Para Baixo / ~ / Half a Mile Down / Media milla hacia abajo / Un demi-mille plus bas
+p Jardins de coral, fontes quentes e campos de esponjas no fundo do mar dos Açores, e o grupo de cientistas que tenta torná-lo menos distante de todos nós.
+e Coral gardens, hot vents and sponge fields on the deep floor off the Azores, and the scientists trying to bring it closer to all of us.
+s Jardines de coral, fuentes calientes y campos de esponjas en el fondo del mar de las Azores, y los científicos que intentan acercarlo a todos.
+f Jardins de coraux, sources chaudes et champs d’éponges au fond de la mer des Açores, et les scientifiques qui veulent nous en rapprocher.
+@ilha-dos-gigantes;filme;2022;52;;pt-PT;L;mar,bichos,ciência;https://www.rtp.pt/play/p10414/a-ilha-dos-gigantes;abriu,topo
+=Nuno Sá; com Jorge Fontes
+T A Ilha dos Gigantes / ~ / The Island of Giants / La isla de los gigantes / L’île des géants
+p Em Santa Maria, nos Açores, tubarões-baleia andam com milhares de atuns. Um cinegrafista e um cientista tentam entender essa parceria.
+e Off Santa Maria, in the Azores, whale sharks travel with thousands of tuna. A cameraman and a scientist try to understand the partnership.
+s En Santa Maria, en las Azores, los tiburones ballena andan con miles de atunes. Un camarógrafo y un científico intentan entender esa alianza.
+f À Santa Maria, aux Açores, des requins-baleines se déplacent avec des milliers de thons. Un cadreur et un scientifique cherchent à comprendre cette alliance.
+@natureza-vida-selvagem-rtp;serie;2015;;4;pt-PT;L;bichos,ciência;https://www.rtp.pt/play/p1776/natureza-e-vida-selvagem;
+=RTP
+T Natureza e Vida Selvagem / ~ / Nature and Wildlife / Naturaleza y vida salvaje / Nature et vie sauvage
+p Quatro episódios portugueses: borboletas, os bichos perto de casa, os pombais que voltaram a ter vida e os dinossauros do país.
+e Four Portuguese episodes: butterflies, the animals near our homes, dovecotes that came back to life and the country’s dinosaurs.
+s Cuatro episodios portugueses: mariposas, los animales cerca de casa, los palomares que volvieron a tener vida y los dinosaurios del país.
+f Quatre épisodes portugais : papillons, animaux près de chez nous, pigeonniers revenus à la vie et dinosaures du pays.
+@lisboa-outras-formas;filme;;;;pt-PT;L;bichos;https://www.rtp.pt/play/p14706/lisboa-outras-formas-de-vida;
+=RTP
+T Lisboa, Outras Formas de Vida / ~ / Lisbon, Other Forms of Life / Lisboa, otras formas de vida / Lisbonne, autres formes de vie
+p Nos telhados, no Tejo e na mata de Monsanto vive muito bicho que o lisboeta não repara.
+e On the rooftops, in the Tagus and in Monsanto forest live many animals that Lisbon’s people do not notice.
+s En los tejados, en el Tajo y en el bosque de Monsanto viven muchos animales en los que el lisboeta no repara.
+f Sur les toits, dans le Tage et dans la forêt de Monsanto vivent bien des animaux que les Lisboètes ne remarquent pas.
+@chiribiquete;filme;2025;;;es;L;povos,história;https://www.senalcolombia.tv/chiribiquete-un-viaje-a-la-memoria-ancestral-de-america-rtvcplay;abriu,topo
+=Juan José Lozano; Señal Colombia
+T Chiribiquete: un viaje a la memoria ancestral de América / Chiribiquete: uma viagem à memória ancestral da América / Chiribiquete: a Journey into the Ancestral Memory of the Americas / ~ / Chiribiquete : un voyage dans la mémoire ancestrale de l’Amérique
+p Na selva colombiana, um paredão coberto de pinturas antigas que quase ninguém pode visitar. O filme leva até lá. O link abre a página da Señal Colombia, que aponta para a RTVCPlay.
+e In the Colombian rainforest, a rock wall covered with ancient paintings that almost no one may visit. The film takes you there. The link opens Señal Colombia’s page, which leads to RTVCPlay.
+s En la selva colombiana, paredes cubiertas de pinturas antiguas que casi nadie puede visitar. La película llega hasta allí. El enlace abre la página de Señal Colombia, que lleva a RTVCPlay.
+f Dans la forêt colombienne, des parois couvertes de peintures anciennes que presque personne ne peut visiter. Le film y conduit. Le lien ouvre la page de Señal Colombia, qui mène à RTVCPlay.
+@igara-parana;video;;;;es;12;povos,história,rios;https://www.rtvcplay.co/cortometrajes-documentales/en-las-riberas-del-igara-parana;
+=RTVCPlay
+T En las riberas del Igará Paraná / Nas margens do Igará Paraná / On the Banks of the Igará Paraná / ~ / Sur les rives de l’Igará Paraná
+p A febre da borracha matou muita gente indígena na Amazônia colombiana no começo do século 20. Os descendentes contam como refizeram a vida ali.
+e The rubber boom killed many Indigenous people in the Colombian Amazon in the early 20th century. Their descendants tell how they rebuilt their lives there.
+s La fiebre del caucho mató a mucha gente indígena en la Amazonia colombiana a comienzos del siglo XX. Sus descendientes cuentan cómo rehicieron la vida allí.
+f La fièvre du caoutchouc a tué beaucoup d’Autochtones en Amazonie colombienne au début du XXe siècle. Leurs descendants racontent comment ils ont rebâti leur vie.
+@medicina-ancestral;video;;;;es;L;povos;https://www.rtvcplay.co/cortometrajes-documentales/camino-de-la-medicina-ancestral;
+=RTVCPlay
+T Camino de la medicina ancestral / Caminho da medicina ancestral / The Path of Ancestral Medicine / ~ / Le chemin de la médecine ancestrale
+p No Putumayo, na Colômbia, uma avó prepara a neta para cuidar da comunidade com o que aprendeu das mais velhas.
+e In Putumayo, Colombia, a grandmother prepares her granddaughter to care for the community with the knowledge of their elders.
+s En el Putumayo, una abuela prepara a su nieta para cuidar de la comunidad con el saber de las mayores.
+f Dans le Putumayo, en Colombie, une grand-mère prépare sa petite-fille à soigner la communauté avec le savoir des anciennes.
+@na-misak;video;;;;es;L;povos;https://www.rtvcplay.co/cortometrajes-documentales/na-misak;
+=RTVCPlay
+T Na Misak / Eu, Misak / I, Misak / ~ / Moi, Misak
+p Um cineasta indígena filma o próprio povo e pergunta por que o cinema mostrou os indígenas como mostrou.
+e An Indigenous filmmaker films his own people and asks why cinema has shown Indigenous people the way it has.
+s Un cineasta indígena filma a su propio pueblo y pregunta por qué el cine mostró a los indígenas como los mostró.
+f Un cinéaste autochtone filme son propre peuple et demande pourquoi le cinéma a montré les Autochtones ainsi.
+@conabio-bios;serie;2014;;;es;L;ciência,bichos;https://www.biodiversidad.gob.mx/bios/;
+=Conabio e Canal 22
+T Bios, Naturaleza y Sociedad / Bios, natureza e sociedade / Bios, Nature and Society / ~ / Bios, nature et société
+p Série de televisão da comissão mexicana de biodiversidade sobre a ligação entre a vida das pessoas e a das outras espécies.
+e A television series from Mexico’s biodiversity commission on how people’s lives and those of other species are linked.
+s Serie de televisión de la Conabio sobre el vínculo entre la vida de las personas y la de las demás especies.
+f Une série télévisée de la commission mexicaine de la biodiversité sur les liens entre la vie des gens et celle des autres espèces.
+@naturalistas-viajeros;serie;;27-28;;es;L;história,ciência;https://www.educ.ar/recursos/101725/darwin-en-patagonia-austral;conferir=abrir e tocar o vídeo; a página não abriu para o robô
+=Fundación Félix de Azara; Canal Encuentro
+T Naturalistas viajeros / Naturalistas viajantes / Travelling Naturalists / ~ / Naturalistes voyageurs
+p Darwin, Hudson, Moreno, Musters e os irmãos Ameghino pela Argentina dos séculos 18 e 19, um explorador por episódio.
+e Darwin, Hudson, Moreno, Musters and the Ameghino brothers across 18th and 19th-century Argentina, one explorer per episode.
+s Darwin, Hudson, Moreno, Musters y los hermanos Ameghino por la Argentina de los siglos XVIII y XIX, un explorador por episodio.
+f Darwin, Hudson, Moreno, Musters et les frères Ameghino dans l’Argentine des XVIIIe et XIXe siècles, un explorateur par épisode.
+@life-unearthed;video;2026;23;;en;L;polos,bichos,ciência;https://www.pbs.org/video/antartica-life-at-the-edge-fksztw/;conferir=se abre no Brasil (a PBS costuma ter limite por país)
+=Ariel Waldman; PBS
+T Antarctica: Life at the Edge / Antártida: a vida no limite / ~ / Antártida: la vida al límite / Antarctique : la vie à la limite
+p Ariel Waldman vai sozinha à Antártida filmar os seres microscópicos que vivem no gelo.
+e Ariel Waldman goes to Antarctica alone to film the microscopic life in the ice.
+s Ariel Waldman va sola a la Antártida a filmar los seres microscópicos que viven en el hielo.
+f Ariel Waldman part seule en Antarctique filmer la vie microscopique dans la glace.
