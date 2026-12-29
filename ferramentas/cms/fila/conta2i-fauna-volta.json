@@ -1,0 +1,161 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "alcançada de barco ou avião pequeno.",
+     "depois": "alcançada de barco ou avião pequeno. No mesmo lago, mais ao norte, fica a floresta que Jane Goodall estudou: veja o nosso <a href=\"/destinations/gombe-chimpanzees\" class=\"dw-link\">guia dos chimpanzés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "reached by boat or small plane.",
+     "depois": "reached by boat or small plane. Farther north on the same lake is the forest Jane Goodall studied: see our <a href='/en/destinations/gombe-chimpanzees' class='dw-link'>guide to the chimpanzees of Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "al que se llega en barco o en avioneta.",
+     "depois": "al que se llega en barco o en avioneta. En el mismo lago, más al norte, está el bosque que estudió Jane Goodall: consulta nuestra <a href='/es/destinations/gombe-chimpanzees' class='dw-link'>guía de los chimpancés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "accessible en bateau ou en petit avion.",
+     "depois": "accessible en bateau ou en petit avion. Plus au nord, sur le même lac, se trouve la forêt étudiée par Jane Goodall : voyez notre <a href=\"/fr/destinations/gombe-chimpanzees\" class=\"dw-link\">guide des chimpanzés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b26c3fcfdab2014a64a3e21",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tsingy-de-bemaraha-national-park",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "e muitos morcegos nas grutas.",
+     "depois": "e muitos morcegos nas grutas. O indri, um lêmure famoso pelo canto, vive do outro lado da ilha, na floresta úmida do leste: veja o nosso <a href=\"/destinations/andasibe-indri-lemurs\" class=\"dw-link\">guia dos lêmures de Andasibe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b26c3fcfdab2014a64a3e21",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tsingy-de-bemaraha-national-park",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "and many bats in the caves.",
+     "depois": "and many bats in the caves. The indri, a lemur famous for its song, lives on the other side of the island, in the eastern rainforest: see our <a href=\"/en/destinations/andasibe-indri-lemurs\" class=\"dw-link\">guide to the lemurs of Andasibe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b26c3fcfdab2014a64a3e21",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tsingy-de-bemaraha-national-park",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "y muchos murciélagos en las cuevas.",
+     "depois": "y muchos murciélagos en las cuevas. El indri, un lémur famoso por su canto, vive al otro lado de la isla, en la selva húmeda del este: consulta nuestra <a href=\"/es/destinations/andasibe-indri-lemurs\" class=\"dw-link\">guía de los lémures de Andasibe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b26c3fcfdab2014a64a3e21",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tsingy-de-bemaraha-national-park",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "et de nombreuses chauves-souris dans les grottes.",
+     "depois": "et de nombreuses chauves-souris dans les grottes. L’indri, un lémurien célèbre pour son chant, vit de l’autre côté de l’île, dans la forêt humide de l’est : voyez notre <a href=\"/fr/destinations/andasibe-indri-lemurs\" class=\"dw-link\">guide des lémuriens d’Andasibe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b085446f3f3bb23434f38e3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pantanal-matogrossense-national-park",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Reserve pelo menos dois dias.",
+     "depois": "Reserve pelo menos dois dias. As regras no barco, os preços e a melhor época estão no nosso <a href='/destinations/porto-jofre-jaguars' class='dw-link'>guia das onças de Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b085446f3f3bb23434f38e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pantanal-matogrossense-national-park",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Allow at least two days.",
+     "depois": "Allow at least two days. For the rules on the boat, prices and the best season, see our <a href='/en/destinations/porto-jofre-jaguars' class='dw-link'>guide to the jaguars of Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b085446f3f3bb23434f38e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pantanal-matogrossense-national-park",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Reserva al menos dos días.",
+     "depois": "Reserva al menos dos días. Las reglas a bordo, los precios y la mejor época están en nuestra <a href='/es/destinations/porto-jofre-jaguars' class='dw-link'>guía de los jaguares de Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b085446f3f3bb23434f38e3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pantanal-matogrossense-national-park",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Prévoyez au moins deux jours.",
+     "depois": "Prévoyez au moins deux jours. Les règles à bord, les prix et la meilleure saison sont dans notre <a href='/fr/destinations/porto-jofre-jaguars' class='dw-link'>guide des jaguars de Porto Jofre</a>."
+    }
+   ]
+  }
+ ]
+}

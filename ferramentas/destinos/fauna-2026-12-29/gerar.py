@@ -12,6 +12,7 @@ A = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(A + '/../../
 sys.path[:0] = [R + '/ferramentas/destinos/lote11', R + '/ferramentas/destinos/peruacu-lund', R + '/ferramentas/fotos-leves', G]
 from lote11 import COL, COLCAT, L, LOC, W, ORDEM, PAL, M, J, grava, frances, icones
 import comum                                   # peruacu-lund: reserva(), o desenho neutro no lugar do mapa
+comum.RESERVA_ALT = dict(comum.RESERVA_ALT, es='Dibujo de un globo terráqueo, en lugar del mapa interactivo')   # 29/12, trocas da Conta 2 H: só nestes três guias
 sys.path.insert(0, A)
 MOD = {'porto_jofre': [1, 8, 11], 'gombe': [1, 8, 9], 'andasibe': [1, 8, 9]}   # categorias: campo "ordem" (ferramentas/guias/categorias.py)
 if os.environ.get('SO'): MOD = {os.environ['SO']: MOD[os.environ['SO']]}; NOME += '-' + os.environ['SO']   # SO=kgari: um guia por vez (a West Coast Trail espera o boletim do parque)

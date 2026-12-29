@@ -1,0 +1,161 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b0855f554c1348c9060b5ca",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jane-goodall",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "um dos estudos mais longos sobre animais selvagens no mundo.",
+     "depois": "um dos estudos mais longos sobre animais selvagens no mundo. Hoje é possível visitar o parque, com guia e regras para proteger os animais: veja o nosso <a href='/destinations/gombe-chimpanzees' class='dw-link'>guia dos chimpanzés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855f554c1348c9060b5ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jane-goodall",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "The research at Gombe continues to this day and is one of the longest-running studies of wild animals in the world.",
+     "depois": "The research at Gombe continues to this day and is one of the longest-running studies of wild animals in the world. Today you can visit the park, with a guide and rules that protect the animals: see our <a href='/en/destinations/gombe-chimpanzees' class='dw-link'>guide to the chimpanzees of Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855f554c1348c9060b5ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jane-goodall",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "La investigación en Gombe continúa hasta hoy y es uno de los estudios más largos sobre animales salvajes del mundo.",
+     "depois": "La investigación en Gombe continúa hasta hoy y es uno de los estudios más largos sobre animales salvajes del mundo. Hoy se puede visitar el parque, con guía y reglas que protegen a los animales: consulta nuestra <a href='/es/destinations/gombe-chimpanzees' class='dw-link'>guía de los chimpancés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b0855f554c1348c9060b5ca",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jane-goodall",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "La recherche à Gombe se poursuit aujourd’hui encore et constitue l’une des plus longues études d’animaux sauvages au monde.",
+     "depois": "La recherche à Gombe se poursuit aujourd’hui encore et constitue l’une des plus longues études d’animaux sauvages au monde. Le parc se visite, avec un guide et des règles qui protègent les animaux : voyez notre <a href='/fr/destinations/gombe-chimpanzees' class='dw-link'>guide des chimpanzés de Gombe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b22633398c300e6ac7330b7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hercule-florence",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "um sistema que chamou de zoophonie.",
+     "depois": "um sistema que chamou de zoophonie. O último trecho até a cidade foi pelo rio Cuiabá, que passa por Porto Jofre, de onde hoje saem os barcos para ver onças: veja o nosso <a href='/destinations/porto-jofre-jaguars' class='dw-link'>guia das onças de Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b22633398c300e6ac7330b7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hercule-florence",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a system he called zoophonie.",
+     "depois": "a system he called zoophonie. The last stretch to the town was up the Cuiabá River, which runs past Porto Jofre, where boats now set out to look for jaguars: see our <a href='/en/destinations/porto-jofre-jaguars' class='dw-link'>guide to the jaguars of Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b22633398c300e6ac7330b7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hercule-florence",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "un sistema que llamó zoophonie.",
+     "depois": "un sistema que llamó zoophonie. El último tramo hasta la ciudad fue por el río Cuiabá, que pasa por Porto Jofre, de donde hoy salen las lanchas para ver jaguares: consulta nuestra <a href='/es/destinations/porto-jofre-jaguars' class='dw-link'>guía de los jaguares de Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b22633398c300e6ac7330b7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hercule-florence",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "un système qu’il appela zoophonie.",
+     "depois": "un système qu’il appela zoophonie. La dernière étape avant la ville se fit sur la rivière Cuiabá, qui passe par Porto Jofre, d’où partent aujourd’hui les bateaux pour observer les jaguars : voyez notre <a href='/fr/destinations/porto-jofre-jaguars' class='dw-link'>guide des jaguars de Porto Jofre</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ida-pfeiffer",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "com um francês, Joseph Lambert. Não sabia, ou disse",
+     "depois": "com um francês, Joseph Lambert. Em maio, os dois subiram da costa para a capital pela floresta do leste, na região do nosso <a href='/destinations/andasibe-indri-lemurs' class='dw-link'>guia dos lêmures de Andasibe</a>. Ida não sabia, ou disse"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ida-pfeiffer",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "with a Frenchman, Joseph Lambert.",
+     "depois": "with a Frenchman, Joseph Lambert. In May the two of them travelled up from the coast to the capital through the eastern forest, the area covered by our <a href='/en/destinations/andasibe-indri-lemurs' class='dw-link'>guide to the lemurs of Andasibe</a>."
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ida-pfeiffer",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "con un francés, Joseph Lambert. No sabía, o dijo",
+     "depois": "con un francés, Joseph Lambert. En mayo los dos subieron de la costa a la capital por la selva del este, en la zona de nuestra <a href='/es/destinations/andasibe-indri-lemurs' class='dw-link'>guía de los lémures de Andasibe</a>. Ida no sabía, o dijo"
+    }
+   ]
+  },
+  {
+   "id": "6b2dca44ed5e0ac4f2398aad",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ida-pfeiffer",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "avec un Français, Joseph Lambert.",
+     "depois": "avec un Français, Joseph Lambert. En mai, tous deux montèrent de la côte vers la capitale à travers la forêt de l’est, dans la région de notre <a href='/fr/destinations/andasibe-indri-lemurs' class='dw-link'>guide des lémuriens d’Andasibe</a>."
+    }
+   ]
+  }
+ ]
+}

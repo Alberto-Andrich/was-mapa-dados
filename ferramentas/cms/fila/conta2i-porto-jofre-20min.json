@@ -1,0 +1,94 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "SO DEPOIS DO SIM DO ALBERTO. O resumo entra inteiro (a trava so confere o corpo): se o resumo do CMS for outro, parar.",
+ "itens": [
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "pt",
+   "antes_esperado": {
+    "resumo": "No fim da Transpantaneira, barcos saem de Porto Jofre atrás da onça-pintada. A melhor época vai de junho a outubro. A regra do estado limita a observação a 20 minutos e proíbe dar comida. Não há garantia de ver o bicho: durma pelo menos três noites."
+   },
+   "fieldData": {
+    "resumo": "No fim da Transpantaneira, barcos saem de Porto Jofre atrás da onça-pintada. A melhor época vai de junho a outubro. Segundo as notícias, a regra do estado limita a observação a 20 minutos e proíbe dar comida. Não há garantia de ver o bicho: durma pelo menos três noites."
+   },
+   "trocas": [
+    {
+     "antes": "é o tempo máximo diante do animal<",
+     "depois": "é o tempo máximo diante do animal, segundo as notícias<"
+    },
+    {
+     "antes": "no máximo 20 minutos diante do animal. Depois, dê lugar.",
+     "depois": "no máximo 20 minutos diante do animal, segundo as notícias. Depois, dê lugar."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "en",
+   "antes_esperado": {
+    "resumo": "Where the Transpantaneira road ends, boats leave Porto Jofre to look for jaguars. June to October is the best time. State rules limit each sighting to 20 minutes and ban feeding. Nobody can guarantee a jaguar, so stay at least three nights."
+   },
+   "fieldData": {
+    "resumo": "Where the Transpantaneira road ends, boats leave Porto Jofre to look for jaguars. June to October is the best time. According to news reports, state rules limit each sighting to 20 minutes and ban feeding. Nobody can guarantee a jaguar, so stay at least three nights."
+   },
+   "trocas": [
+    {
+     "antes": "maximum time with the animal<",
+     "depois": "maximum time with the animal, according to news reports<"
+    },
+    {
+     "antes": "20 minutes at most with the animal. Then make room for others.",
+     "depois": "20 minutes at most with the animal, according to news reports. Then make room for others."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "es",
+   "antes_esperado": {
+    "resumo": "Donde acaba la Transpantaneira, las lanchas salen de Porto Jofre en busca del jaguar. La mejor época va de junio a octubre. La norma del estado limita la observación a 20 minutos y prohíbe dar comida. Nadie puede garantizar que lo veas: quédate al menos tres noches."
+   },
+   "fieldData": {
+    "resumo": "Donde acaba la Transpantaneira, las lanchas salen de Porto Jofre en busca del jaguar. La mejor época va de junio a octubre. Según la prensa, la norma del estado limita la observación a 20 minutos y prohíbe dar comida. Nadie puede garantizar que lo veas: quédate al menos tres noches."
+   },
+   "trocas": [
+    {
+     "antes": "es el tiempo máximo ante el animal<",
+     "depois": "es el tiempo máximo ante el animal, según la prensa<"
+    },
+    {
+     "antes": "20 minutos como máximo ante el animal. Después, deja sitio.",
+     "depois": "20 minutos como máximo ante el animal, según la prensa. Después, deja sitio."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "fr",
+   "antes_esperado": {
+    "resumo": "Au bout de la Transpantaneira, des bateaux partent de Porto Jofre à la recherche du jaguar. La meilleure période va de juin à octobre. La règle de l’État limite l’observation à 20 minutes et interdit de nourrir. Personne ne peut garantir la rencontre : restez au moins trois nuits."
+   },
+   "fieldData": {
+    "resumo": "Au bout de la Transpantaneira, des bateaux partent de Porto Jofre à la recherche du jaguar. La meilleure période va de juin à octobre. Selon la presse, la règle de l’État limite l’observation à 20 minutes et interdit de nourrir. Personne ne peut garantir la rencontre : restez au moins trois nuits."
+   },
+   "trocas": [
+    {
+     "antes": "au maximum devant l’animal<",
+     "depois": "au maximum devant l’animal, selon la presse<"
+    },
+    {
+     "antes": "20 minutes au plus devant l’animal. Ensuite, laissez la place.",
+     "depois": "20 minutes au plus devant l’animal, selon la presse. Ensuite, laissez la place."
+    }
+   ]
+  }
+ ]
+}
