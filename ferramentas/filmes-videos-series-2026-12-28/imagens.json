@@ -8,7 +8,7 @@
   "ajuste": "inteira = mostra a foto toda, com fundo escuro; cortada = enche o quadro 16:9 na posição dada",
   "epoca": "pedido do Alberto: a imagem segue a época do filme; nunca tirar a cor de foto nova. ano_filme vem do catálogo; ano_foto só quando o repositório o traz, senão null"
  },
- "total": 164,
+ "total": 180,
  "imagens": {
   "nos-caminhos-dos-viajantes": {
    "tipo": "B",
@@ -101,6 +101,29 @@
    },
    "ano_filme": "2024 a 2025",
    "ano_foto": 2025,
+   "epoca": "combina"
+  },
+  "fapesp-diario-de-bordo": {
+   "tipo": "A",
+   "commons": "2020-10 Marion Dufresne 25.jpg",
+   "imagem": "v1/leves-h/2020-10_Marion_Dufresne_25-c5eca08c",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Antoine Lamielle",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2020-10_Marion_Dufresne_25.jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O navio Marion Dufresne, azul e branco, atracado no porto",
+    "en": "The blue and white ship Marion Dufresne moored in port",
+    "es": "El barco Marion Dufresne, azul y blanco, atracado en el puerto",
+    "fr": "Le navire Marion Dufresne, bleu et blanc, à quai"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2020,
    "epoca": "combina"
   },
   "mbari-weird-and-wonderful": {
@@ -576,11 +599,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA/Josh Valcarcel",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_2_Crew_Portrait.jpg",
-   "posicao": "50% 20%",
+   "posicao": "50% 24%",
    "ajuste": "cortada",
    "alt": {
     "pt": "Os quatro astronautas da Artemis II, entre eles Victor Glover",
@@ -716,11 +739,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA/JPL-Caltech/Space Science Institute",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 45%",
    "ajuste": "cortada",
    "alt": {
     "pt": "A lua Titã diante dos anéis e do disco de Saturno",
@@ -786,12 +809,12 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
    "posicao": "50% 50%",
-   "ajuste": "cortada",
+   "ajuste": "inteira",
    "alt": {
     "pt": "O foguete da Artemis I a caminho da plataforma, em março de 2022",
     "en": "The Artemis I rocket on its way to the launch pad, March 2022",
@@ -971,17 +994,17 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_primary_mirror.jpg",
    "posicao": "50% 50%",
    "ajuste": "cortada",
    "alt": {
-    "pt": "O espelho principal do telescópio espacial Roman, da NASA",
-    "en": "The primary mirror of NASA’s Roman Space Telescope",
-    "es": "El espejo principal del telescopio espacial Roman, de la NASA",
-    "fr": "Le miroir principal du télescope spatial Roman de la NASA"
+    "pt": "Técnicos ao lado do espelho principal do telescópio espacial Roman, da NASA",
+    "en": "Technicians beside the primary mirror of NASA’s Roman Space Telescope",
+    "es": "Técnicos junto al espejo principal del telescopio espacial Roman, de la NASA",
+    "fr": "Des techniciens près du miroir principal du télescope spatial Roman de la NASA"
    },
    "ano_filme": "2024 a 2025",
    "ano_foto": null,
@@ -1088,11 +1111,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA/Chris Gunn",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250006).jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 18%",
    "ajuste": "cortada",
    "alt": {
     "pt": "O foguete que levou o telescópio James Webb ao espaço, na decolagem de dezembro de 2021",
@@ -1338,6 +1361,29 @@
    "ano_foto": null,
    "epoca": "falta o ano da foto"
   },
+  "newtok": {
+   "tipo": "A",
+   "commons": "Newtok - Alaska - August 2019 - 4.jpg",
+   "imagem": "v1/leves-h/Newtok_-_Alaska_-_August_2019_-_4-bf196022",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Gabinete de Lisa Murkowski, Senado dos EUA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Newtok_-_Alaska_-_August_2019_-_4.jpg",
+   "posicao": "50% 60%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Casas novas em fila entre o capim e a água, sob céu nublado, para receber moradores de Newtok, no Alasca",
+    "en": "A row of new houses between grass and water under a cloudy sky, built for people from Newtok, Alaska",
+    "es": "Casas nuevas en fila entre la hierba y el agua, bajo un cielo nublado, para habitantes de Newtok, en Alaska",
+    "fr": "Une rangée de maisons neuves entre l’herbe et l’eau, sous un ciel gris, pour des habitants de Newtok, en Alaska"
+   },
+   "ano_filme": "2022",
+   "ano_foto": 2019,
+   "epoca": "combina"
+  },
   "kilauea-lava-returns": {
    "tipo": "A",
    "commons": "Kīlauea summit eruption - September 11, 2023 (118637).jpeg",
@@ -1485,11 +1531,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA/Bill Anders",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 90%",
    "ajuste": "cortada",
    "alt": {
     "pt": "A Terra, azul e branca, surgindo acima do horizonte cinza da Lua",
@@ -1579,11 +1625,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_13_launch.jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 35%",
    "ajuste": "cortada",
    "alt": {
     "pt": "O foguete Saturno V da Apollo 13 subindo na decolagem",
@@ -1643,6 +1689,29 @@
    "ano_foto": 1953,
    "epoca": "combina"
   },
+  "layers-of-life": {
+   "tipo": "A",
+   "commons": "Painted Hills - John Day Fossil Beds NM OR - 12.jpg",
+   "imagem": "v1/leves-h/Painted_Hills_-_John_Day_Fossil_Beds_NM_OR_-_12-e470d59",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "samiamx",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Painted_Hills_-_John_Day_Fossil_Beds_NM_OR_-_12.jpg",
+   "posicao": "50% 60%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Morros listrados de vermelho e dourado nas Painted Hills, no Oregon, sob nuvens escuras",
+    "en": "Hills striped in red and gold at the Painted Hills, Oregon, under dark clouds",
+    "es": "Colinas con franjas rojas y doradas en las Painted Hills, en Oregón, bajo nubes oscuras",
+    "fr": "Collines rayées de rouge et d’or aux Painted Hills, en Oregon, sous des nuages sombres"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
   "planetary-defenders": {
    "tipo": "B",
    "commons": "Chelyabinsk meteor trace 15-02-2013.jpg",
@@ -1650,7 +1719,7 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "Nikita Plekhanov",
    "licenca": "CC BY-SA 3.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Chelyabinsk_meteor_trace_15-02-2013.jpg",
@@ -1736,6 +1805,29 @@
    "ano_foto": 1976,
    "epoca": "combina"
   },
+  "meia-milha": {
+   "tipo": "A",
+   "commons": "Cheminées hydrothermales du site Lucky Strike (Ifremer 00704-81604).jpg",
+   "imagem": "v1/leves-h/Chemin_es_hydrothermales_du_site_Lucky_Strike__Ifremer_00704-be550ca1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Ifremer",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chemin%C3%A9es_hydrothermales_du_site_Lucky_Strike_(Ifremer_00704-81604).jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Chaminés de rocha clara soltando água quente no fundo do mar, no campo Lucky Strike, perto dos Açores",
+    "en": "Pale rock chimneys venting hot water on the seabed at the Lucky Strike field, near the Azores",
+    "es": "Chimeneas de roca clara que sueltan agua caliente en el fondo del mar, en el campo Lucky Strike, cerca de las Azores",
+    "fr": "Cheminées de roche claire crachant de l’eau chaude au fond de la mer, sur le site Lucky Strike, près des Açores"
+   },
+   "ano_filme": "2025",
+   "ano_foto": 2009,
+   "epoca": "combina"
+  },
   "dive-edge-of-creation": {
    "tipo": "A",
    "commons": "ALVIN submersible.jpg",
@@ -1782,6 +1874,29 @@
    "ano_foto": 2019,
    "epoca": "combina"
   },
+  "black-robin": {
+   "tipo": "A",
+   "commons": "Nz Black Robin (108600329).jpeg",
+   "imagem": "v1/leves-h/Nz_Black_Robin__108600329_-9c4136d1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Leon Berard",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Nz_Black_Robin_(108600329).jpeg",
+   "posicao": "50% 40%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Tordo-negro das ilhas Chatham, todo preto, num galho",
+    "en": "Chatham Island black robin, all black, on a branch",
+    "es": "Petirroja negra de las islas Chatham, toda negra, en una rama",
+    "fr": "Miro noir des îles Chatham, tout noir, sur une branche"
+   },
+   "ano_filme": "1989",
+   "ano_foto": null,
+   "epoca": "a melhorar: filme de 1989, foto digital mais nova"
+  },
   "flight-of-apollo-11": {
    "tipo": "A",
    "commons": "Apollo 11 Crew in Raft before Recovery - GPN-2000-001212.jpg",
@@ -1789,11 +1904,11 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "NASA",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew_in_Raft_before_Recovery_-_GPN-2000-001212.jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 55%",
    "ajuste": "cortada",
    "alt": {
     "pt": "A cápsula da Apollo 11 no mar, com a tripulação num bote de borracha à espera do resgate",
@@ -2086,6 +2201,29 @@
    "ano_filme": "2019",
    "ano_foto": null,
    "epoca": "falta o ano da foto"
+  },
+  "sea-pillars-great-barrier": {
+   "tipo": "A",
+   "commons": "The Needles, 49098-a.jpg",
+   "imagem": "v1/leves-h/The_Needles__49098-a-34795063",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Henry Winkelmann",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_Needles,_49098-a.jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "As Needles, torres de pedra no mar da ilha Great Barrier, em foto antiga em preto e branco",
+    "en": "The Needles, rock towers in the sea off Great Barrier Island, in an old black and white photograph",
+    "es": "Las Needles, torres de roca en el mar de la isla Great Barrier, en una foto antigua en blanco y negro",
+    "fr": "Les Needles, tours de roche en mer près de l’île Great Barrier, sur une photo ancienne en noir et blanc"
+   },
+   "ano_filme": "1977",
+   "ano_foto": null,
+   "epoca": "a melhorar: filme de 1977, foto em preto e branco bem mais antiga, mas do lugar certo"
   },
   "cinematografo-dresden": {
    "tipo": "B",
@@ -2531,6 +2669,29 @@
    "ano_foto": 2023,
    "epoca": "falta o ano do filme"
   },
+  "acadia-always": {
+   "tipo": "A",
+   "commons": "Bar Island (Maine).jpg",
+   "imagem": "v1/leves-h/Bar_Island__Maine_-a019b555",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Quintin Soloviev",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bar_Island_(Maine).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Bar Island, ilha coberta de mata no Parque Nacional de Acadia, vista do alto",
+    "en": "Bar Island, a wooded island in Acadia National Park, seen from above",
+    "es": "Bar Island, isla cubierta de bosque en el Parque Nacional de Acadia, vista desde arriba",
+    "fr": "Bar Island, île boisée du parc national d’Acadia, vue d’en haut"
+   },
+   "ano_filme": "2010",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
   "lagrimas-da-amazonia": {
    "tipo": "B",
    "commons": "DeforestationBR163.jpg",
@@ -2787,6 +2948,29 @@
    "ano_foto": 1903,
    "epoca": "assunto histórico: a imagem é da época contada"
   },
+  "kakapo-night-parrot": {
+   "tipo": "A",
+   "commons": "Kākāpō at Dunedin Wildlife Hospital.jpg",
+   "imagem": "v1/leves-h/K_k_p__at_Dunedin_Wildlife_Hospital-e83ea2c3",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Kimberley Collins",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_at_Dunedin_Wildlife_Hospital.jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Kakapo, papagaio verde de bico claro, olhando para a câmera",
+    "en": "Kākāpō, a green parrot with a pale beak, looking at the camera",
+    "es": "Kakapo, loro verde de pico claro, mirando a la cámara",
+    "fr": "Kakapo, perroquet vert au bec clair, regardant l’objectif"
+   },
+   "ano_filme": "1982",
+   "ano_foto": null,
+   "epoca": "a melhorar: filme de 1982, foto digital mais nova"
+  },
   "karthala": {
    "tipo": "A",
    "commons": "Overviewing to Karthala crater.jpg",
@@ -2810,6 +2994,29 @@
    "ano_filme": "2006",
    "ano_foto": null,
    "epoca": "falta o ano da foto"
+  },
+  "kiwi-natural-history": {
+   "tipo": "A",
+   "commons": "Little-spotted kiwi (Apteryx owenii).jpg",
+   "imagem": "v1/leves-h/Little-spotted_kiwi__Apteryx_owenii_-dd9bec78",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Kimberley Collins",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Little-spotted_kiwi_(Apteryx_owenii).jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Filhote de kiwi cinzento com o bico comprido voltado para o chão da mata, à noite",
+    "en": "Young grey kiwi with its long beak pointed at the forest floor, at night",
+    "es": "Cría de kiwi gris con el largo pico hacia el suelo del bosque, de noche",
+    "fr": "Jeune kiwi gris, son long bec tourné vers le sol de la forêt, la nuit"
+   },
+   "ano_filme": "1991",
+   "ano_foto": null,
+   "epoca": "a melhorar: filme de 1991, foto digital mais nova"
   },
   "lisboa-outras-formas": {
    "tipo": "B",
@@ -2958,7 +3165,7 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "Cristian dos Santos Pereira",
    "licenca": "CC BY-SA 4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Museu_Paulista_(Museu_do_Ipiranga).jpg",
@@ -3076,7 +3283,7 @@
    "larguras": [
     800
    ],
-   "visto": false,
+   "visto": true,
    "credito": "Event Horizon Telescope",
    "licenca": "CC BY 4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
@@ -3375,6 +3582,29 @@
    "ano_foto": null,
    "epoca": "falta o ano da foto"
   },
+  "noaa-exploration-finest": {
+   "tipo": "A",
+   "commons": "Gulf of Mexico shipwreck bow 2019.png",
+   "imagem": "v1/leves-h/Gulf_of_Mexico_shipwreck_bow_2019-a7a80fd3",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NOAA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gulf_of_Mexico_shipwreck_bow_2019.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Proa de um veleiro do século 19 no fundo do golfo do México, coberta de bichos do mar",
+    "en": "Bow of a 19th-century sailing ship on the floor of the Gulf of Mexico, covered in sea life",
+    "es": "Proa de un velero del siglo XIX en el fondo del golfo de México, cubierta de animales marinos",
+    "fr": "Proue d’un voilier du XIXe siècle au fond du golfe du Mexique, couverte d’animaux marins"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2019,
+   "epoca": "combina"
+  },
   "expedicoes-noronha": {
    "tipo": "A",
    "commons": "Morro do Pico and Conceição Beach in Fernando de Noronha.jpg",
@@ -3444,6 +3674,29 @@
    "ano_filme": "2016",
    "ano_foto": null,
    "epoca": "falta o ano da foto"
+  },
+  "muse-maquina-do-tempo": {
+   "tipo": "A",
+   "commons": "The MUSE instrument makes the final ascent to the Very Large Telescope at ESO’s Paranal Observatory (eso1407i).jpg",
+   "imagem": "v1/leves-h/The_MUSE_instrument_makes_the_final_ascent_to_the_Very_Large-68f598d1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "ESO/G. Hüdepohl",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:The_MUSE_instrument_makes_the_final_ascent_to_the_Very_Large_Telescope_at_ESO%E2%80%99s_Paranal_Observatory_(eso1407i).jpg",
+   "posicao": "50% 65%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Caminhão leva o instrumento MUSE pela estrada do deserto até o observatório, no Chile",
+    "en": "A truck carries the MUSE instrument up the desert road to the observatory in Chile",
+    "es": "Un camión lleva el instrumento MUSE por la carretera del desierto hasta el observatorio, en Chile",
+    "fr": "Un camion transporte l’instrument MUSE sur la route du désert vers l’observatoire, au Chili"
+   },
+   "ano_filme": "2017",
+   "ano_foto": 2014,
+   "epoca": "combina"
   },
   "mount-st-helens-1980-relatos": {
    "tipo": "A",
@@ -3597,7 +3850,7 @@
    "credito": "NASA/Neil Armstrong",
    "licenca": "Domínio público",
    "pagina": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
-   "posicao": "50% 50%",
+   "posicao": "50% 0%",
    "ajuste": "cortada",
    "alt": {
     "pt": "Buzz Aldrin de corpo inteiro na superfície da Lua, com pegadas em volta",
@@ -3632,6 +3885,29 @@
    "ano_filme": null,
    "ano_foto": 2000,
    "epoca": "falta o ano do filme"
+  },
+  "inner-space-explorer": {
+   "tipo": "A",
+   "commons": "Expl2366 - Flickr - NOAA Photo Library.jpg",
+   "imagem": "v1/leves-h/Expl2366_-_Flickr_-_NOAA_Photo_Library-dd71223d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Universidade de Washington/NOAA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Expl2366_-_Flickr_-_NOAA_Photo_Library.jpg",
+   "posicao": "50% 35%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Chaminé no fundo do mar coberta de vermes vermelhos e pequenos crustáceos, no campo Endeavour",
+    "en": "Seafloor chimney covered in red tubeworms and small crustaceans at the Endeavour field",
+    "es": "Chimenea del fondo marino cubierta de gusanos rojos y pequeños crustáceos, en el campo Endeavour",
+    "fr": "Cheminée sous-marine couverte de vers rouges et de petits crustacés, sur le champ Endeavour"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
   },
   "festa-do-aruana": {
    "tipo": "A",
@@ -3725,6 +4001,29 @@
    "ano_foto": 2008,
    "epoca": "combina"
   },
+  "igara-parana": {
+   "tipo": "A",
+   "commons": "View of the Igara Parana River beneath La Chorrera.png",
+   "imagem": "v1/leves-h/View_of_the_Igara_Parana_River_beneath_La_Chorrera-bf312aca",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Thomas W. Whiffen",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:View_of_the_Igara_Parana_River_beneath_La_Chorrera.png",
+   "posicao": "50% 60%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O rio Igará Paraná abaixo de La Chorrera, em foto antiga em preto e branco",
+    "en": "The Igará Paraná River below La Chorrera, in an old black and white photograph",
+    "es": "El río Igará Paraná bajo La Chorrera, en una foto antigua en blanco y negro",
+    "fr": "La rivière Igará Paraná en aval de La Chorrera, sur une photo ancienne en noir et blanc"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
   "futuro-do-rio-doce": {
    "tipo": "A",
    "commons": "Rio Doce com o Pico da Ibituruna ao fundo, Governador Valadares MG.JPG",
@@ -3770,6 +4069,29 @@
     "fr": "Forêt amazonienne vue d’en haut, avec une colline et des nuages au loin"
    },
    "ano_filme": "2025",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "ibitipoca": {
+   "tipo": "A",
+   "commons": "Vista lateral da Janela do Céu.jpg",
+   "imagem": "v1/leves-h/Vista_lateral_da_Janela_do_C_u-5a0d9ecf",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Alexandre Magno Teles Zimerer",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_lateral_da_Janela_do_C%C3%A9u.jpg",
+   "posicao": "50% 60%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Água cor de chá na beira da cachoeira Janela do Céu, em Ibitipoca, entre árvores e pedra coberta de musgo",
+    "en": "Tea-coloured water at the lip of the Janela do Céu waterfall, Ibitipoca, between trees and mossy rock",
+    "es": "Agua color de té al borde de la cascada Janela do Céu, en Ibitipoca, entre árboles y roca con musgo",
+    "fr": "Une eau couleur de thé au bord de la cascade Janela do Céu, à Ibitipoca, entre les arbres et la roche moussue"
+   },
+   "ano_filme": "2016",
    "ano_foto": null,
    "epoca": "falta o ano da foto"
   },
@@ -3842,6 +4164,52 @@
    },
    "ano_filme": "2024",
    "ano_foto": 2023,
+   "epoca": "combina"
+  },
+  "rio-de-contas": {
+   "tipo": "A",
+   "commons": "Rio das Contas 19-09-2013 (de Ilhéus para Camamu) - panoramio.jpg",
+   "imagem": "v1/leves-h/Rio_das_Contas_19-09-2013__de_Ilh_us_para_Camamu__-_panorami-35273a7d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Isack Ryuji Minowa",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_das_Contas_19-09-2013_(de_Ilh%C3%A9us_para_Camamu)_-_panoramio.jpg",
+   "posicao": "50% 65%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Rio de Contas largo entre matas, com uma canoa pequena no meio da água",
+    "en": "The wide Rio de Contas between forested banks, with a small canoe in midstream",
+    "es": "El ancho Rio de Contas entre bosques, con una canoa pequeña en medio del agua",
+    "fr": "Le large Rio de Contas entre des rives boisées, avec une petite pirogue au milieu de l’eau"
+   },
+   "ano_filme": "2014",
+   "ano_foto": 2013,
+   "epoca": "combina"
+  },
+  "noaa-100-expeditions": {
+   "tipo": "A",
+   "commons": "Deep Discoverer on NOAA Ship Okeanos Explorer.jpg",
+   "imagem": "v1/leves-h/Deep_Discoverer_on_NOAA_Ship_Okeanos_Explorer-83a80e3d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NOAA Research",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Deep_Discoverer_on_NOAA_Ship_Okeanos_Explorer.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Equipe prepara o robô submarino Deep Discoverer no convés do navio Okeanos Explorer, com o sol baixo no mar",
+    "en": "Crew preparing the underwater robot Deep Discoverer on the deck of the ship Okeanos Explorer, with the sun low over the sea",
+    "es": "Un equipo prepara el robot submarino Deep Discoverer en la cubierta del barco Okeanos Explorer, con el sol bajo sobre el mar",
+    "fr": "Une équipe prépare le robot sous-marin Deep Discoverer sur le pont du navire Okeanos Explorer, le soleil bas sur la mer"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2016,
    "epoca": "combina"
   }
  },

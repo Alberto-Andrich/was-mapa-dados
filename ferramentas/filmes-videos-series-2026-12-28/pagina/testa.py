@@ -38,6 +38,7 @@ with sync_playwright() as pw:
                 onde = f'{L} {tema} {larg}'; print(onde); cel = larg < 500; cx = b.new_context(viewport={'width': larg, 'height': 844 if cel else 900}, has_touch=cel, locale=L); p = cx.new_page(); p.route('**/*', rota); er = []; p.on('pageerror', lambda x: er.append(str(x)))
                 url = 'http://portal.test/' + ('' if L == 'pt' else L + '/') + 'content/film-library' + ('?claro=1' if tema == 'claro' else ''); jun = '&' if '?' in url else '?'
                 fora.clear(); fotos.clear(); p.goto(url); p.wait_for_timeout(900); vis = lambda: p.locator('.fv-c:not([hidden])').count(); N = vis(); num = lambda: int(re.search(r'\d+', p.locator('.fv-ct span').inner_text()).group())
+                chega = lambda t: p.wait_for_function('t=>location.search.includes(t)', arg=t, timeout=5000)  # espera a busca ser aplicada, em vez de um tempo fixo
                 lado = lambda: p.evaluate('document.documentElement.scrollWidth-innerWidth')
                 ck('tema', p.evaluate('document.documentElement.dataset.tema') == tema); ck('contagem', num() == N == p.locator('.fv-c').count() > 200, N); ck('índice soma', sum(map(int, p.locator('.fv-ix b').all_inner_texts())) == N); ck('sem rolagem lateral', lado() <= 0, lado())
                 ck('Filmoteca no fim, inteira', p.locator('#was-filmoteca-lugar>#filmoteca').count() == 1 and p.locator('.fm-card').count() == 14, p.locator('.fm-card').count())
@@ -56,8 +57,8 @@ with sync_playwright() as pw:
                 p.locator('.fv-mf summary').click()
                 for k, v, at in (('d', 'curto', 'data-d'), ('a', '10', 'data-a'), ('o', 'aqui', 'data-o'), ('f', 'nasa', 'data-f')):
                     p.locator(f'.fv-sl select[data-k={k}]').select_option(v); ck(f'filtro {k}', 0 < num() == vis() == p.locator(f'.fv-c[{at}="{v}"]').count() < N, num()); p.locator('.fv-ct button').click()
-                p.fill('#fv-q', PALAVRA[L].upper()); p.wait_for_timeout(350); ck('busca', 0 < num() == vis() < N and 'q=' in p.url, num())
-                p.fill('#fv-q', 'xyzxyz'); p.wait_for_timeout(350); ck('busca vazia avisa', vis() == 0 and len(p.locator('.fv-ct span').inner_text()) > 20); p.locator('.fv-ct button').click()
+                p.fill('#fv-q', PALAVRA[L].upper()); chega('q=' + PALAVRA[L].upper()); ck('busca', 0 < num() == vis() < N and 'q=' in p.url, num())
+                p.fill('#fv-q', 'xyzxyz'); chega('q=xyzxyz'); ck('busca vazia avisa', vis() == 0 and len(p.locator('.fv-ct span').inner_text()) > 20); p.locator('.fv-ct button').click()
                 for k, v in p.evaluate(CONTRASTE, SEL).items(): cr[k] = min(v, cr.get(k, 99))
                 ck('contraste >= 4,5', min(cr.values()) >= 4.5 and len(cr) >= 35, [x for x in cr.items() if x[1] < 4.5] or len(cr))
                 p.goto(url + jun + 'm=voo#chasing-starlight'); p.wait_for_timeout(900); y = p.evaluate('document.getElementById("chasing-starlight").getBoundingClientRect().top'); ck('#título escondido pelo filtro aparece', -5 <= y <= 200, y)
