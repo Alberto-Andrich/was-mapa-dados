@@ -1039,3 +1039,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Marcos Palhares: mensagem ENVIADA com as duas reportagens. Eduardo Nery: documentos entregues a ele em PDF. GitHub: abrindo o pedido ao suporte.
 - Material do Flávio Leão: 30/12. Fotos de Marrakech: depois das mensagens.
 - 29/12, 17h30: Eduardo Nery: documentos ENVIADOS por ele para a revisão jurídica (autorização de uso e Convite aos Exploradores). Até a resposta, seguem travados: envio do convite e abertura dos formulários de colaboradores.
+- 29/12, 17h40: pedido ao suporte do GitHub ENVIADO pelo Alberto (limpar as cópias guardadas depois da limpeza do histórico). A resposta chega no e-mail dele. Nunca usar a opção "Deletes" do formulário: ela apaga o repositório inteiro.
