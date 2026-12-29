@@ -11,7 +11,7 @@ As três tarefas do PROMPT-9 estão prontas em `ferramentas/conta2-c/passada-fin
 ## O que está pronto
 | Tarefa | Arquivos | Resultado |
 |---|---|---|
-| 1. Segurança | `SEGURANCA-29-12.md`, `TROCAS-29-12.json` | 18 trocas em 4 páginas, segunda leitura PODE. As outras 15 páginas estão certas |
+| 1. Segurança | `SEGURANCA-29-12.md`, `TROCAS-29-12.json` | 18 trocas em 4 páginas, segunda leitura PODE. As outras 14 páginas não pedem troca (Saqqara e Jordânia com ressalva) |
 | 2. Os 8 possíveis erros | `ERROS.md`, `ERROS-TROCAS.json` | 9 trocas (Polaris, Zhang Qian, Xu Xiake), segunda leitura PODE. Os outros 5 assuntos já estavam corrigidos ou certos |
 | 3. Vivos e mortos | `VIVOS-E-MORTOS.json`, `VIVOS-E-MORTOS.md` | 343 cartões: 29 vivos, 311 mortos, 3 a confirmar |
 
@@ -24,5 +24,5 @@ As três tarefas do PROMPT-9 estão prontas em `ferramentas/conta2-c/passada-fin
 - As fontes novas no fim das páginas de Havana e Hunza entram à mão.
 
 ## Perguntas para o Alberto
-1. **Oleg e Sophie Bely:** achei que Oleg morreu em 2016 e que Sophie desapareceu no mar em 2019. O Igor Bely é filho deles. Você confirma, e como quer que o perfil diga isso?
+1. **Oleg e Sophie Bely:** achei que Oleg morreu em 2016 e que Sophie desapareceu no mar em 2019. Você confirma, e como quer que o perfil diga isso?
 2. **Flávio Leão:** você tem notícia recente dele? Não achei nada novo na internet.
