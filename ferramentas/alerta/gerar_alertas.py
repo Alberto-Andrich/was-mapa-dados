@@ -18,6 +18,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 P = lambda *a: os.path.join(RAIZ, *a)
 AGORA = dt.datetime.now(dt.timezone.utc)
 HOJE = AGORA.date()
+def rfc(x):
+    from email.utils import parsedate_to_datetime
+    try: return parsedate_to_datetime(x).date().isoformat()
+    except Exception: return ''
 UA = {'User-Agent': 'WAS-Alerta/1.0 (World Adventure Society; github.com/Alberto-Andrich/was-mapa-dados)', 'Accept': '*/*'}
 LOG = []
 def log(*a):
@@ -138,7 +142,7 @@ def _():
                f'{lug[2]}. Alerta {"roja" if g == 3 else "naranja"} del GDACS, el sistema de alertas de desastres de la ONU y la Comisión Europea.',
                f'{lug[3]}. Alerte {"rouge" if g == 3 else "orange"} du GDACS, le système d’alerte aux catastrophes de l’ONU et de la Commission européenne.']
         ITENS.append(dict(id=f'gdacs-{t}-{pr.get("eventid")}', src='gdacs', t=tipo, g=g, p=cods, lat=lat, lon=lon,
-                          d=(pr.get('fromdate') or '')[:10], ate=fim, tit=tit, txt=txt, f=[{'n': 'GDACS', 'u': url}]))
+                          d=(pr.get('fromdate') or '')[:10], ate=fim, u=max(fim, (pr.get('datemodified') or '')[:10]), tit=tit, txt=txt, f=[{'n': 'GDACS', 'u': url}]))
 
 # ---------- USGS ----------
 @fonte('usgs')
@@ -157,7 +161,7 @@ def _():
         g = 3 if (pr.get('alert') in ('red',)) or m >= 7.5 else 2
         ts = pr.get('tsunami') == 1
         l = [pn(c, i) if c else lugar for i in range(4)]
-        ITENS.append(dict(id='usgs-' + f['id'], src='usgs', t='terremoto', g=g, p=[c] if c else [], lat=lat, lon=lon, d=d, ate=d,
+        ITENS.append(dict(id='usgs-' + f['id'], src='usgs', t='terremoto', g=g, p=[c] if c else [], lat=lat, lon=lon, d=d, ate=d, u=d,
             tit=[f'Terremoto de magnitude {fmt(m, 0)}', f'Magnitude {fmt(m, 1)} earthquake', f'Terremoto de magnitud {fmt(m, 2)}', f'Séisme de magnitude {fmt(m, 3)}'],
             txt=[f'{l[0]}. Registrado pelo Serviço Geológico dos EUA (USGS).' + (' Houve aviso de tsunami.' if ts else ''),
                  f'{l[1]}. Recorded by the US Geological Survey (USGS).' + (' A tsunami alert was issued.' if ts else ''),
@@ -178,7 +182,7 @@ def _():
             ja[0]['f'].append({'n': 'NOAA/NHC', 'u': url}); continue
         hu = cl == 'HU'
         lat, lon = s.get('latitudeNumeric'), s.get('longitudeNumeric')
-        ITENS.append(dict(id='nhc-' + (s.get('id') or nome), src='nhc', t='ciclone', g=2 if hu else 1, p=[], lat=lat, lon=lon, d=HOJE.isoformat(), ate=HOJE.isoformat(),
+        ITENS.append(dict(id='nhc-' + (s.get('id') or nome), src='nhc', t='ciclone', g=2 if hu else 1, p=[], lat=lat, lon=lon, d=HOJE.isoformat(), ate=HOJE.isoformat(), u=(s.get('lastUpdate') or '')[:10],
             tit=[f'{"Furacão" if hu else "Tempestade tropical"} {nome}', f'{"Hurricane" if hu else "Tropical storm"} {nome}', f'{"Huracán" if hu else "Tormenta tropical"} {nome}', f'{"Ouragan" if hu else "Tempête tropicale"} {nome}'],
             txt=['Acompanhado pelo Centro Nacional de Furacões dos EUA (NOAA/NHC). Confira o trajeto previsto antes de viajar para a região.',
                  'Tracked by the US National Hurricane Center (NOAA/NHC). Check the forecast track before travelling to the region.',
@@ -206,7 +210,7 @@ def _():
             except Exception: pass
         l = [pn(c, i) if c else pais for i in range(4)]
         ITENS.append(dict(id='gvp-' + norm(vul).replace(' ', '-'), src='gvp', t='vulcao', g=1, p=[c] if c else [], lat=lat, lon=lon,
-            d=HOJE.isoformat(), ate=HOJE.isoformat(), novo=nova,
+            d=HOJE.isoformat(), ate=HOJE.isoformat(), u=rfc(it.findtext('pubDate') or raiz.findtext('channel/pubDate') or raiz.findtext('channel/lastBuildDate')), novo=nova,
             tit=[f'Vulcão {vul} em atividade', f'{vul} volcano active', f'Volcán {vul} en actividad', f'Volcan {vul} en activité'],
             txt=[f'{l[0]}. Consta do relatório semanal de atividade vulcânica do Smithsonian. Antes de visitar, confira os avisos do observatório local e das autoridades.',
                  f'{l[1]}. Listed in the Smithsonian weekly volcanic activity report. Before visiting, check the local observatory and the authorities.',
@@ -261,7 +265,7 @@ def _():
         l = [', '.join(pn(x, i) for x in c) if c else (reg[i] if reg else (lugar or '')) for i in range(4)]
         tit_ = [f'{nomes[i]}{chr(160) + ":" if i == 3 else ":"} {l[i]}' if l[i] else nomes[i] for i in range(4)]
         url = 'https://www.who.int/emergencies/disease-outbreak-news/item/' + (v.get('UrlName') or '')
-        ITENS.append(dict(id='oms-' + (v.get('UrlName') or norm(t).replace(' ', '-'))[:80], src='oms', t='epidemia', g=2, p=c, lat=None, lon=None, d=d, ate=d,
+        ITENS.append(dict(id='oms-' + (v.get('UrlName') or norm(t).replace(' ', '-'))[:80], src='oms', t='epidemia', g=2, p=c, lat=None, lon=None, d=d, ate=d, u=d,
             tit=nomes, lug=None if c else l if any(l) else None,
             txt=['Surto notificado pela Organização Mundial da Saúde. Antes de viajar, confira vacinas e cuidados com um serviço de saúde do viajante.',
                  'Outbreak reported by the World Health Organization. Before travelling, check vaccines and precautions with a travel health service.',
@@ -385,6 +389,7 @@ for c, a in sorted(AV.items()):
     else: tit_ = [f'Aviso de viagem: {p_[0]}', f'Travel advisory: {p_[1]}', f'Aviso de viaje: {p_[2]}', f'Avis aux voyageurs{chr(160)}: {p_[3]}']
     it = dict(id='aviso-' + c, src='avisos', t='aviso', g=g, p=[c], lat=None, lon=None, d=HOJE.isoformat(), ate=HOJE.isoformat(), tit=tit_, txt=txt, mot=mo, f=fr, rev=False)
     mudou = max([x[3] for x in (eua, uk) if x] or [''])
+    it['u'] = mudou  # dia em que a própria fonte atualizou o aviso (29/12/2026)
     if not cur or novos or (mudou and mudou > cur['c']):
         REVM.append({'p': c, 'nome': p_[0], 'porque': 'país novo' if not cur else ('motivo novo: ' + ', '.join(novos) if novos else 'fonte mudou em ' + mudou), 'fontes': fr})
     r = CONF.get(c)

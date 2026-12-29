@@ -989,3 +989,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 10h22: o relato de Uyuni PODE entrar agora nos Relatos dele, sem esperar a reportagem. Ideia dele: uma série de relatos, e cada autor com o seu "blog" (os relatos dele na página de autor). Nome a decidir.
 - 29/12, 10h22: leitores das reportagens: biólogo ele consegue (há vários na WAS); físico, sim, e um físico que goste de astronomia e cosmologia pode ler as de astronomia; paleontólogo e linguista, ainda não tem.
 - 29/12, 10h22: pedidos às emissoras: pode escrever "sem fim comercial". Yeda Pessoa de Castro: sem foto e sem caminho para conseguir.
+- 29/12, 10h34: a página passa a se chamar **"Mestres do conhecimento"** (substitui "Mestres", de 9h57). Cada mestre precisa dizer o que o trabalho dele mudou na exploração, na aventura, na história natural e na ciência.
+- 29/12, 10h34: Biblioteca da home: o livro em destaque tem de ser diferente a cada abertura. FEITO na livros-home 1.0.7 (antes só três livros entravam no sorteio).
+- 29/12, 10h34: Filmoteca da home: um parágrafo de contexto em cada filme. FEITO na serie-home 1.8.0.
+- 29/12, 10h34: Alerta WAS na home: manter os três níveis (mínimo, médio, máximo), com a data de atualização de cada um; embaixo, o crédito dos mapas. FEITO na alerta-was 1.2.0.
+- 29/12, 10h34: Grandes exploradores: faltam as fotos de Elizabeth Gould e Gertrude Caton-Thompson; a de Maria Reiche mostra uma estátua: se for dela, pode ficar.
