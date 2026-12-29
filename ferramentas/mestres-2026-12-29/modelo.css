@@ -82,3 +82,8 @@ CLARO #was-mestres .mt-gr button[aria-pressed="false"],CLARO #was-mestres .mt-lp
 CLARO #was-mestres .mt-gr button[aria-pressed="true"]{background:#a3180f!important;border-color:#a3180f!important;color:#fff!important}
 CLARO #was-mestres a{color:#0b4f96!important}
 CLARO #was-mestres :focus-visible{outline-color:#0b4f96}
+/* 1.0.1 (29/12, visto no espelho): o tema automático do site pintava as faixas e apagava as iniciais no claro */
+html:not(#ma):not(#mb):not(#mc):not(#md)[data-tema="claro"] #was-mestres{background:#f7f5f0!important}
+html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-ep{background:transparent!important}
+html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in{background:var(--fi)!important}
+html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in span{color:#fff!important;background:none!important}
