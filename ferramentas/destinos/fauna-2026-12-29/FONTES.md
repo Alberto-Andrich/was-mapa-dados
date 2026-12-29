@@ -70,14 +70,20 @@
 - **Pontes da Transpantaneira:** 122, 123, 125 ou 126. O guia diz "mais de cem".
 
 ## Fotos
-O Commons não abriu. Autor, licença e medidas vieram de espelhos e do buscador. **Nada é certo até o "Buscar Commons" confirmar. Nenhuma foi vista.**
-| Arquivo | O que se sabe |
-|---|---|
-| Jaguar... male Three Brothers River 5 | Charles J. Sharp, CC BY-SA 4.0, 4777 x 3185, 10/09/2015 |
-| Jaguar... female Piquiri River 3 | Charles J. Sharp, CC BY-SA 4.0, 4580 x 3053, 12/09/2015 |
-| 013 Alpha male chimpanzee... Kibale | Giles Laurent, 8640 x 5760; a versão 4.0 aparece na foto 015 da mesma série |
-| Indri (Indri indri) (7620901836) | Bernard Dupont. **Fraca:** o espelho diz 3.0, o original do Flickr costuma ser 2.0; medidas desconhecidas |
-| Parson's chameleon... Andasibe 2 | Charles J. Sharp, 4627 x 3085; licença a confirmar |
-| Domergue's leaf chameleon... Andasibe | Charles J. Sharp, 3785 x 2523; licença a confirmar |
+Prova: `fichas-commons.json` (Buscar Commons, 29/12). Todas vistas.
+| Guia | Arquivo | Autor e licença |
+|---|---|---|
+| Porto Jofre, capa | Jaguar... male Three Brothers River 5 | Charles J. Sharp, CC BY-SA 4.0 |
+| galeria | Jaguar... female Piquiri River 3 | Charles J. Sharp, CC BY-SA 4.0 |
+| galeria | One of the longest Wood Bridges | Bernard DUPONT, CC BY-SA 2.0 |
+| galeria | Giant otter... juvenile | Charles J. Sharp, CC BY-SA 4.0 |
+| Gombe, capa | Eastern chimpanzee | Roland, CC BY-SA 2.0 |
+| galeria | Eastern chimpanzee baby | Roland, CC BY-SA 2.0 |
+| galeria | Entrance to Gombe Stream National Park | fabulousfabs, CC BY 2.0 |
+| galeria | Gombe boat in Kibirizi Ward | Halidtz, CC BY-SA 4.0 |
+| Andasibe, capa | Babakoto INDRI INDRI 8 | MPMF24, CC BY 4.0 |
+| galeria | Babakoto INDRI INDRI 5 | MPMF24, CC BY 4.0 |
+| galeria | Parson's chameleon... Andasibe 2 | Charles J. Sharp, CC BY-SA 4.0 |
+| galeria | Domergue's leaf chameleon... Andasibe | Charles J. Sharp, CC BY-SA 4.0 |
 
-Recusadas: as fotos de Gombe de Ikiwaner (só licença GFDL 1.2), a canoa Guató de Florence (865 x 640, pequena) e os lêmures de cauda anelada de Andasibe (bichos levados para lá).
+Fora de uso: o chimpanzé de Kibale e o indri 7620901836 (cabeça virada para trás).

@@ -8,9 +8,9 @@ Carte de l’aventure · Observation de la faune · Kigoma, Tanzanie · Afrique
 
 D’abord vient le cri, au loin, de l’autre côté de la vallée. Le guide s’arrête, écoute et change de sentier. Une heure plus tard, un chimpanzé traverse le chemin, s’assied et se met à manger comme si nous n’étions pas là. C’est dans cette forêt qu’en 1960 une jeune femme de 26 ans apprit à attendre.
 
-(foto: Chimpanzé oriental mâle adulte dans la forêt de Kibale, en Ouganda)
+(foto: Chimpanzé oriental adulte parmi les feuilles, regardant l’objectif)
 
-Un chimpanzé oriental, de la même sous-espèce qu’à Gombe, photographié à Kibale, en Ouganda. Photo : Giles Laurent, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
+Un chimpanzé oriental dans le parc national de Gombe. Photo : Roland, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee.jpg).
 
 Gombe se trouve dans l’ouest de la Tanzanie, à 26 km au nord de Kigoma. C’est l’un des plus petits parcs du pays : 35,69 km² de terre, des collines raides et des vallées boisées qui descendent jusqu’à la plage. Depuis 2015, il protège aussi 20,72 km² de lac. Ni route ni voiture. On arrive en bateau et on marche.
 
@@ -60,7 +60,7 @@ début des recherches de Jane Goodall
 
 ## Que faire
 
-À Gombe, presque tout se fait à pied avec un guide du parc. Seule la rive du lac se parcourt sans lui.
+À Gombe, presque tout se fait à pied avec un guide du parc. Le panneau de l’entrée interdit de quitter le camp sans lui.
 
 Matinée · modérée à difficile
 
@@ -158,9 +158,9 @@ Les chimpanzés attrapent nos maladies. Parmi ceux que la maladie a tués à Gom
 - **Durée :** une heure par jour, par groupes de six visiteurs au plus.
 - **Malade, on reste.** Toux, fièvre, grippe ou diarrhée : dites-le. Cela peut coûter la vie à l’un d’eux. N’y allez pas non plus si vous étiez dans une zone d’Ebola au cours des 21 derniers jours.
 - **Masque** près des animaux. Apportez les vôtres. Ne toussez pas dans leur direction et ne crachez pas par terre.
-- **Pas de nourriture.** Ne mangez pas près des animaux et ne leur offrez jamais rien.
-- **Pas de flash,** pas d’appel, pas d’imitation. Restez immobile et baissé.
-- **Âge :** 15 ans, selon le lodge du parc et la plupart des guides. Certaines règles publiées disent 12 : vérifiez si vous voyagez avec un adolescent.
+- **Pas de nourriture.** N’apportez pas de nourriture près des animaux et ne leur offrez jamais rien.
+- **Pas de flash,** pas d’appel, pas d’imitation. Restez immobile et baissé, et ne fixez pas l’animal dans les yeux.
+- **Âge :** 15 ans pour entrer dans le parc, selon le panneau de l’entrée et le lodge. Certaines règles publiées disent 12 : vérifiez si vous voyagez avec un adolescent.
 
 ## Sécurité
 
@@ -247,7 +247,7 @@ Un peu. Collines raides, chaleur et sentiers étroits. Cela peut durer une heure
 
 ### Puis-je emmener mon enfant ?
 
-À partir de 15 ans pour la marche. Vérifiez auprès du parc.
+Seulement à partir de 15 ans. Vérifiez auprès du parc avant de réserver.
 
 ### Gombe ou Mahale ?
 
@@ -260,6 +260,22 @@ En décembre 2026, non : la Tanzanie n’a pas de cas, mais elle contrôle tout
 ### Mon assurance voyage suffit-elle ?
 
 Elle ne remplace pas celle de l’État, à 44 dollars. Ayez les deux.
+
+## Galerie
+
+(foto: Petit chimpanzé tenant une branche à deux mains)
+
+Un petit chimpanzé à Gombe. Photo : Roland, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee_baby.jpg).
+
+(foto: Portail vert en arc avec un escalier derrière et des panneaux de règles de chaque côté)
+
+L’entrée du parc, avec des panneaux de règles pour les visiteurs. Photo : fabulousfabs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entrance_to_Gombe_Stream_National_Park.jpg).
+
+(foto: Vedette à auvent sur la rive de terre rouge du lac Tanganyika)
+
+Un bateau du parc à Kibirizi, d’où l’on part pour Gombe. Photo : Halidtz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gombe_boat_in_Kibirizi_Ward.jpg).
+
+Les photos ont été réduites, et la vignette peut être recadrée. Ouvrez la photo pour la voir en entier. L’original se trouve au lien du crédit.
 
 ## Sources et crédits
 

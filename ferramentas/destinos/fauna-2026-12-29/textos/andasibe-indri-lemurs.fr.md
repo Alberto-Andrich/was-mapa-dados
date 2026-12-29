@@ -8,9 +8,9 @@ Carte de l’aventure · Observation de la faune · Alaotra-Mangoro, Madagascar 
 
 Il est à peine plus de sept heures et la forêt goutte encore. Soudain, une longue plainte sort de la canopée, monte et redescend. Une autre répond de la colline d’en face. Vous cessez de marcher sans vous en rendre compte. L’indri chante, et les gens d’Andasibe se réveillent ainsi chaque jour.
 
-(foto: Indri, lémurien noir et blanc, dans le parc national d’Andasibe-Mantadia)
+(foto: Indri, lémurien noir et blanc aux yeux clairs, accroché à une branche)
 
-Un indri dans le parc national d’Andasibe-Mantadia, en 2004. Photo : Bernard DUPONT, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg).
+Un indri dans la forêt, accroché à une branche. Photo : MPMF24, CC BY 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_8.jpg).
 
 Andasibe est un village de la forêt humide de l’est de Madagascar, à environ 140 km d’Antananarivo. Deux aires protégées le bordent. Analamazaotra est petite, 874 hectares, avec des sentiers courts et des familles d’indris habituées aux visiteurs. Mantadia est grande, 15 480 hectares, plus lointaine et plus sauvage.
 
@@ -265,13 +265,17 @@ Pas en liberté : ils vivent dans le sud du pays. Si l’on vous en montre un �
 
 ## Galerie
 
-(foto: Caméléon de Parson femelle à Andasibe)
+(foto: Indri la bouche grande ouverte, derrière un tronc)
 
-Le caméléon de Parson compte parmi les plus grands du monde. La nuit, il dort au bout des branches. Photo : Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+Un indri appelle sa famille. Photo : MPMF24, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_5.jpg).
 
-(foto: Petit caméléon-feuille du genre Brookesia à Andasibe)
+(foto: Caméléon de Parson vert sur une branche, la nuit, la queue enroulée)
 
-Un caméléon-feuille. Il vit au sol : regardez où vous marchez. Photo : Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
+Femelle de caméléon de Parson à Andasibe. L’espèce compte parmi les plus grands caméléons du monde. Photo : Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+
+(foto: Petit caméléon-feuille brun sur une feuille)
+
+Un caméléon-feuille à Andasibe, long de 6 à 7 centimètres. Le jour, il marche au sol : regardez où vous posez le pied. Photo : Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
 
 Les photos ont été réduites, et la vignette peut être recadrée. Ouvrez la photo pour la voir en entier. L’original se trouve au lien du crédit.
 

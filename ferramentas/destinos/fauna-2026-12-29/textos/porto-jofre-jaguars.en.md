@@ -8,7 +8,7 @@ Adventure Map · Wildlife watching · Mato Grosso, Brazil · South America
 
 The boatman cuts the engine and the boat slides down on the current. On the bank, a patch of sunlight moves. The jaguar lifts its head, looks at the water and lies down again. Nobody in the boat says a word.
 
-(foto: Male jaguar on the Três Irmãos River, in Encontro das Águas State Park)
+(foto: Male jaguar walking on the sand beside the Três Irmãos River)
 
 A male on the Três Irmãos River, inside Encontro das Águas State Park. Photo: Charles J. Sharp, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_5.jpg).
 
@@ -258,9 +258,17 @@ This one is about jaguars and behaviour on the boat. The other covers the nation
 
 ## Gallery
 
-(foto: Female jaguar on the Piquiri River, near Porto Jofre)
+(foto: Female jaguar lying on the bank of the Piquiri River, facing the camera)
 
-A female on the Piquiri River in September 2015, at the height of the dry season. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+A female on the Piquiri River, near Porto Jofre, in September 2015. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+
+(foto: Long plank bridge over flooded grassland on the Transpantaneira)
+
+One of the wooden bridges on the Transpantaneira, in Poconé. Photo: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:One_of_the_longest_Wood_Bridges_-_Flickr_-_berniedup.jpg).
+
+(foto: Young giant otter with its head and blotched chest out of the water)
+
+A young giant otter on the Cuiabá River, near Porto Jofre. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giant_otter_(Pteronura_brasiliensis)_juvenile.jpg).
 
 The photos were resized, and the thumbnail may be cropped. Open a photo to see all of it. The original is at the link in the credit.
 

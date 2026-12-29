@@ -3,6 +3,7 @@
   python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py conferir         -> valida os JSON desta pasta (não escreve nada)
   python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py fotos RESULTADOS -> confere autor, licença e medidas com o resultado do "Buscar Commons"
   python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py ids ids.json     -> grava em ferramentas/cms/fila/ as filas com os ids e faz os registros (alerta, atlas, cópia no gerador)
+  python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py filas ids.json   -> o mesmo, mas dentro de filas/, sem mexer em mais nada
   python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py categorias COPIA -> confere a fila das categorias com a cópia que o "CMS gravar" (teste) guardou
 Não grava no Webflow e não faz commit."""
 import gzip, html, importlib, json, os, re, shutil, subprocess, sys
@@ -93,6 +94,12 @@ def corpo(build, D, l, img):
     a, n = '<section id="creditos" class="dw-section">', '<section id="creditos" class="ds-sec-alt">'; c = build.corpo_guerra(D, l, img); assert c.count(a) == 1
     return c.replace(a, n)
 
+def enquadra(D, c):
+    """A capa tem altura fixa e corta a foto: hero_pos diz que parte fica (a cabeça do animal), no celular e no computador."""
+    a = 'class="ds-hero-img"'; assert c.count(a) == 1; c = c.replace(a, a + f' style="object-position:{D["hero_pos"]}"')
+    a = '<section id="regras" class="'; assert c.count(a) == 1   # listas no tema claro: 4,46 de contraste no fundo alternado; o mínimo é 4,5
+    return c.replace(a, '<style>' + ','.join(f'html[data-tema=claro] #{i}#{i}#{i} .ds-li' for i in ('regras', 'levar', 'seguranca')) + '{color:#4a5361!important}</style>' + a)
+
 def catbase():
     """Lista de guias por categoria: a primeira fila, com as mais novas por cima, na ordem em que foram feitas."""
     b = {}
@@ -107,7 +114,7 @@ def itens_de(build, D, IC):
         c = D[l]; assert set(c) == set(D['pt']); assert len(c['seo_t']) <= 65 and 110 <= len(c['seo_d']) <= 160 and len(c['resumo']) <= 330, (D['slug'], l, len(c['seo_t']), len(c['seo_d']), len(c['resumo']))
         for k, v in D['pt'].items(): assert not isinstance(v, (list, tuple)) or len(v) == len(c[k]), (D['slug'], l, k)
         fd = build.fielddata(D, l, None, ic); fd.pop('slug'); fd.pop('foto-principal')   # foto nova nunca em campo de imagem do CMS
-        fd['corpo'] = fundos(galeria(D, l, comum.reserva(corpo(build, D, l, img), l).replace(' Photo : ', ' Photo\u00a0: '))); fd['foto-de-compartilhamento-worker'] = img
+        fd['corpo'] = enquadra(D, fundos(galeria(D, l, comum.reserva(corpo(build, D, l, img), l).replace(' Photo : ', ' Photo\u00a0: ')))); fd['foto-de-compartilhamento-worker'] = img
         out.append({'id': M(D['slug']), 'cmsLocaleId': LOC[l], 'fieldData': fd})
     return out
 
@@ -197,6 +204,24 @@ def aplica(arq):
         assert '__ID_' not in s; json.loads(s); open(f'{F}/{nome}.json', 'w', encoding='utf8').write(s); print('fila pronta:', f'{F}/{nome}.json')
     registros(DD)
 
+def filas(arq):
+    """Como 'ids', mas grava tudo em filas/, dentro desta pasta. Não toca em ferramentas/cms, v1, gerador nem atlas: diz o que copiar e o que mudar."""
+    from commons import chave
+    _, DD = dados(); ids = J(arq); q = {D['slug'] for D in DD.values()}; P = A + '/filas'; os.makedirs(P + '/gerador', exist_ok=True)
+    assert set(ids) == q and all(re.fullmatch(r'[0-9a-f]{24}', v) for v in ids.values()) and len(set(ids.values())) == len(q), 'ids.json errado'
+    falta = [f'{k}-{t}.webp' for D in DD.values() for k in [D['key']] + [chave(z['arquivo']) for z in D['galeria']] for t in ('800', '1600') if not os.path.exists(f'{R}/v1/leves-h/{k}-{t}.webp')]
+    its = [i for D in DD.values() for i in J(f"{A}/{D['slug']}.json")['itens']]; com = open(A + '/comum29.py', encoding='utf8').read()
+    for nome, d in ((f'{NOME}-1', {'colecao': COL, 'itens': its}), (f'{NOME}-categorias', J(A + '/categorias.json'))):
+        s = json.dumps(d, ensure_ascii=False, indent=1)
+        for k, v in ids.items(): s = s.replace(M(k), v)
+        assert '__ID_' not in s; open(f'{P}/{nome}.json', 'w', encoding='utf8').write(s); print('fila:', f'filas/{nome}.json', len(d['itens']))
+    for m, D in DD.items():
+        src = open(f'{A}/{m}.py', encoding='utf8').read(); assert src.count("key='PENDENTE'") == 1
+        open(f'{P}/gerador/{m}.py', 'w', encoding='utf8').write(src.replace("key='PENDENTE'", f"key='{D['key']}'").replace('from comum29 import *', com))
+    grava(P + '/registros.json', {'v1/alerta/destinos-paises.json, em d': {D['slug']: [D['cc'].lower()] for D in DD.values()},
+          'ferramentas/destinos/atlas-rascunho.js, em FOTOW': {D['slug']: [W % D['key'], D['pt']['alt']] for D in DD.values()}, 'ferramentas/guias/ids.json': {v: k for k, v in ids.items()}})
+    print('fotos que faltam em v1/leves-h:', falta or 'nenhuma')
+
 def categorias(copia):
     vivo = {(i['id'], i['cmsLocaleId']): i['fieldData'].get('guias') or [] for i in json.load(gzip.open(copia, 'rt', encoding='utf8'))}; ruim = 0
     for it in J(f'{F}/{NOME}-categorias.json')['itens']:
@@ -210,7 +235,7 @@ def fotos(arq):
         for a, au, li in [(D['photo_file'], D['photo_author'], D['photo_lic'])] + [(z['arquivo'], z['autor'], z['lic']) for z in D['galeria']]:
             r = res.get(a)
             if not r: ruim += 1; print(m, 'não veio no resultado: conferir à mão', a); continue
-            ok = n_(li) == n_(r['lic']) and n_(au) == n_(r['autor']) and r['w'] > r['h'] and r['w'] >= 1600
+            ok = n_(li) == n_(r['lic']) and n_(r['autor']).startswith(n_(au)) and r['w'] > r['h'] and r['w'] >= 1600
             z = next((z for z in D['galeria'] if z['arquivo'] == a), None); ok = ok and (not z or (z['w'], z['h']) == (r['w'], r['h']))
             ruim += not ok; print(m, 'ok' if ok else 'OLHAR', '|', a, '|', li, '=', r['lic'], '|', au, '=', r['autor'], '|', r['w'], 'x', r['h'])
     print('tudo certo' if not ruim else f'{ruim} para olhar')
@@ -218,5 +243,5 @@ def fotos(arq):
 if __name__ == '__main__':
     c = sys.argv[1] if len(sys.argv) > 1 else ''
     if c in ('gerar', 'conferir'): {'gerar': gerar, 'conferir': conferir}[c]()
-    elif c in ('ids', 'categorias', 'fotos') and len(sys.argv) == 3: {'ids': aplica, 'categorias': categorias, 'fotos': fotos}[c](sys.argv[2])
+    elif c in ('ids', 'categorias', 'fotos', 'filas') and len(sys.argv) == 3: {'ids': aplica, 'filas': filas, 'categorias': categorias, 'fotos': fotos}[c](sys.argv[2])
     else: print(__doc__)

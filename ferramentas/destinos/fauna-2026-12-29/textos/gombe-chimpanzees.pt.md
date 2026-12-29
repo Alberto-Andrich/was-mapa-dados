@@ -8,9 +8,9 @@ Mapa da aventura · Observação de fauna · Kigoma, Tanzânia · África
 
 Primeiro vem o grito, longe, do outro lado do vale. O guia para, escuta e muda de trilha. Uma hora depois, um chimpanzé atravessa o caminho, senta e começa a comer, como se a gente não estivesse ali. Foi nesta mata, em 1960, que uma moça de 26 anos aprendeu a esperar.
 
-(foto: Chimpanzé-oriental macho adulto na floresta de Kibale, em Uganda)
+(foto: Chimpanzé-oriental adulto entre as folhas, olhando para a câmera)
 
-Chimpanzé-oriental, a mesma subespécie de Gombe, fotografado em Kibale, em Uganda. Foto: Giles Laurent, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
+Chimpanzé-oriental no Parque Nacional de Gombe. Foto: Roland, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee.jpg).
 
 Gombe fica no oeste da Tanzânia, 26 km ao norte de Kigoma. É um dos menores parques do país: 35,69 km² de terra, morros íngremes e vales de floresta que descem até a praia. Desde 2015 protege também 20,72 km² de lago. Não há estrada nem carro. Chega-se de barco e anda-se a pé.
 
@@ -60,7 +60,7 @@ começo da pesquisa de Jane Goodall
 
 ## O que fazer
 
-Quase tudo em Gombe se faz a pé, com guia do parque. Só na beira do lago dá para andar sem ele.
+Quase tudo em Gombe se faz a pé, com guia do parque. A placa da entrada proíbe sair do acampamento sem ele.
 
 Manhã · moderada a difícil
 
@@ -158,9 +158,9 @@ Chimpanzés pegam as nossas doenças. Entre os que morreram de doença em Gombe,
 - **Tempo:** uma hora por dia, em grupos de no máximo seis visitantes.
 - **Doente não vai.** Tosse, febre, gripe ou diarreia: avise e fique. Pode custar a vida de um deles. Quem passou por área com ebola nos últimos 21 dias também não deve ir.
 - **Máscara** perto dos animais. Leve as suas. Não tussa na direção deles e não cuspa no chão.
-- **Sem comida.** Não coma perto dos animais e nunca ofereça nada.
-- **Sem flash,** sem chamar, sem imitar grito. Fique quieto e abaixado.
-- **Idade:** 15 anos, segundo o alojamento do parque e a maioria dos guias. Há regras publicadas que falam em 12: confirme se levar adolescente.
+- **Sem comida.** Não leve comida para perto dos animais e nunca ofereça nada.
+- **Sem flash,** sem chamar, sem imitar grito. Fique quieto e abaixado, e não encare o animal.
+- **Idade:** 15 anos para entrar no parque, segundo a placa da entrada e o alojamento. Há regras publicadas que falam em 12: confirme se levar adolescente.
 
 ## Segurança
 
@@ -247,7 +247,7 @@ Um pouco. São morros íngremes, calor e trilha estreita. Pode ser uma hora ou u
 
 ### Posso levar meu filho?
 
-A partir de 15 anos para a caminhada. Confirme com o parque.
+Só a partir de 15 anos. Confirme com o parque antes de comprar a viagem.
 
 ### Gombe ou Mahale?
 
@@ -260,6 +260,22 @@ Em dezembro de 2026, não: a Tanzânia não tem casos, mas controla quem entra. 
 ### Meu seguro de viagem serve?
 
 Ele não substitui o do governo, de 44 dólares. Tenha os dois.
+
+## Galeria
+
+(foto: Filhote de chimpanzé segurando um galho com as duas mãos)
+
+Filhote de chimpanzé em Gombe. Foto: Roland, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee_baby.jpg).
+
+(foto: Portal verde em arco com uma escada atrás e placas com regras dos dois lados)
+
+Entrada do parque, com placas de regras para o visitante. Foto: fabulousfabs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entrance_to_Gombe_Stream_National_Park.jpg).
+
+(foto: Lancha com toldo parada na margem de terra vermelha do lago Tanganica)
+
+Lancha do parque em Kibirizi, de onde se sai para Gombe. Foto: Halidtz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gombe_boat_in_Kibirizi_Ward.jpg).
+
+As fotos foram reduzidas, e a miniatura pode estar cortada. Abra a foto para ver inteira. O original está no link do crédito.
 
 ## Fontes e créditos
 

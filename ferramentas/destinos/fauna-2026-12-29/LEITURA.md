@@ -2,11 +2,11 @@
 **Como foi feito.** Só busca na web: li o trecho que o buscador mostra, não a página inteira. "Confirmado" quer dizer que o trecho diz isso. As correções estão nos `.py`; `gerar.py gerar` terminou em "TUDO CERTO" e `ler.py` refez os 12 textos.
 
 ## Veredito
-| Guia | Texto | Falta para publicar |
+| Guia | Pode ir ao ar? | Condição |
 |---|---|---|
-| Porto Jofre | **aprovado com as correções** | olhar as 2 fotos e provar a licença |
-| Gombe | **aprovado com as correções** | olhar a foto e provar a licença; reler o ebola no dia |
-| Andasibe | **aprovado com as correções**; antes, tinha um preço errado | olhar as 3 fotos e provar a licença; conferir o visto a partir de 01/01/2027 |
+| Porto Jofre | **PODE** | ver no espelho |
+| Gombe | **PODE** | reler o ebola no dia; ver no espelho |
+| Andasibe | **PODE** | conferir o visto e a entrada no dia, sobretudo a partir de 01/01/2027; ver no espelho |
 
 ## O que estava errado ou perigoso, e mudou
 1. **Andasibe, entrada.** O guia dizia que a entrada tinha dobrado para 90 mil ariary. O aumento foi suspenso em 10/11/2026 (L'Express, Midi Madagasikara, allAfrica). Agora o texto dá os preços antigo e novo e diz que o valor de hoje precisa ser confirmado no parque. Saiu também do resumo, da descrição, dos números e da linha do tempo.
@@ -30,7 +30,7 @@ Avisos dos EUA para os três países; Kigoma no texto do Reino Unido; seguro de 
 - Texto da Resolução Consema 85/2011: pedir à Sema.
 - Entrada gratuita no Encontro das Águas: só guias de viagem.
 - Tabela da Tanapa 2026/27, e se a taxa inclui a caminhada.
-- Idade mínima em Gombe: 15 (usada) ou 12.
+- Idade mínima em Gombe: 15 (usada; é o que diz a placa da entrada) ou 12.
 - Preço de hoje em Andasibe, preço do guia e circuito noturno.
 
 ## Não conferido de novo
@@ -39,7 +39,16 @@ O número de 94%, as 412 onças, a medida da faixa de 160 km, os índices de ind
 **Cuidado:** há um site que diz que houve peste em Moramanga em 2026, com 14 casos e 10 mortes. É um surto de 2015 com a data trocada (nota da OMS de 06/09/2015). Não usar.
 
 ## Fotos
-**Não vi nenhuma.** As seis não estavam em `v1/leves-h` quando terminei. Por isso os alts de Gombe e do indri ficaram neutros (saíram "sentado" e "em uma árvore"). Olhar em cada uma se a cabeça está inteira, também no corte do celular. O indri é de um slide de 20/09/2004, segundo a Encyclopedia of Life; a licença e o tamanho seguem em dúvida.
+Vi as 12, na cópia de 1600 px. Todas com a cabeça do animal inteira, também no corte da capa e da galeria em 390 e 1280. `gerar.py fotos fichas-commons.json`: autor, licença e medidas certos nas 12.
+- **Gombe:** saiu a de Kibale; as quatro fotos são de Gombe e de Kibirizi.
+- **Indri da capa e da galeria:** a ficha dessas duas não diz o lugar, e a legenda também não. A ficha da capa diz que o bicho estava "fazendo as necessidades"; na foto não se vê nada disso.
+- **Placa da entrada de Gombe (foto sem data):** proíbe entrar com menor de 15 anos, chegar a menos de 10 m, levar comida, encarar os animais e sair do acampamento sem guia. O texto foi acertado por ela; antes dizia que dava para andar na praia sem guia.
+- **Onça da capa:** é um macho de lado, e aparece o sexo dele. Se incomodar, trocar pela fêmea da galeria.
+
+## Página local
+`teste/tela.py`: 3 guias, 4 línguas, 390 e 1280, claro e escuro (48 telas). Nenhuma foto quebrada, nada sai para o lado, nenhum erro, contraste mínimo de 4,85. O tema é o do site (1.1.46); **o CSS das classes dw- e ds- é imitado**, porque vive no Webflow e não há cópia no repositório. Tamanho da capa, espaços e mapa: conferir no espelho.
+- A capa leva `object-position` no próprio corpo, para não cortar a cabeça no celular.
+- As listas (Regras, O que levar, Segurança) levam uma cor mais escura no tema claro: na página local davam 4,46.
 
 ## Leitura das 4 línguas
 Reli as quatro. Saíram frases de efeito ("quem espera calado vê mais", "ver onça queria dizer matar onça", "se a mata acabar, ele acaba", "o lago muda de humor") e uma promessa ("outra onça aparece"). Não há travessão no corpo. Os nomes dos guias têm travessão no título, que é o padrão da coleção: decisão do Alberto.

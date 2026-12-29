@@ -1,10 +1,10 @@
-# Onças-pintadas de Porto Jofre (Pantanal, Mato Grosso), 29/12/2026. Fontes, divergências e o que falta abrir: FONTES.md. As fotos NÃO foram vistas: alt e legenda saem da descrição do Commons.
+# Onças-pintadas de Porto Jofre (Pantanal, Mato Grosso), 29/12/2026. Fontes, divergências e o que falta abrir: FONTES.md. Fotos vistas em 29/12.
 from comum29 import *
 SEMA = ('Sema de Mato Grosso', 'Mato Grosso Environment Department (Sema)', 'Sema de Mato Grosso', 'Sema du Mato Grosso')
 XL = lambda *n: [(n[0], '/explorers/hercule-florence'), (n[1], '/explorers/barao-de-langsdorff'), ('Theodore Roosevelt', '/explorers/theodore-roosevelt'), (n[2], '/explorers/candido-rondon')]
 D = dict(
  data='2026-12-29', slug='porto-jofre-jaguars', cc='BR', geo=(-17.364, -56.773), key='PENDENTE', continente='f4da0caf1f775c104b6fbc06bc609dd1',
- photo_author='Charles J. Sharp', photo_lic='CC BY-SA 4.0', photo_page='https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_5.jpg',
+ photo_author='Charles J. Sharp', photo_lic='CC BY-SA 4.0', hero_pos='15% 70%', photo_page='https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_5.jpg',
  photo_file='Jaguar (Panthera onca palustris) male Three Brothers River 5.jpg', icon='parque-nacional', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Porto_Jofre'],
  alt_names=['Porto Jofre', 'Encontro das Águas', 'Parque Estadual Encontro das Águas', 'Meeting of the Waters State Park', 'Pantanal Norte', 'Northern Pantanal', 'Transpantaneira', 'MT-060', 'Poconé', 'Terra das onças', 'Jaguar Land', 'Onça-pintada', 'Jaguar', 'Panthera onca', 'Rio Cuiabá', 'Rio São Lourenço', 'Rio Três Irmãos', 'Rio Piquiri', 'Mato Grosso', 'Brasil', 'Brazil', 'Brésil'],
@@ -42,9 +42,15 @@ SRC = [
 ]
 def _src(lg): return [(u, t[lg]) for u, t in SRC]
 D['galeria'] = [
- dict(arquivo='Jaguar (Panthera onca palustris) female Piquiri River 3.jpg', autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=4580, h=3053, foco=(50, 40),
-  alt=s4('Onça-pintada fêmea no rio Piquiri, perto de Porto Jofre', 'Female jaguar on the Piquiri River, near Porto Jofre', 'Jaguar hembra en el río Piquiri, cerca de Porto Jofre', 'Jaguar femelle sur la rivière Piquiri, près de Porto Jofre'),
-  cap=s4('Fêmea no rio Piquiri, em setembro de 2015, no auge da seca.', 'A female on the Piquiri River in September 2015, at the height of the dry season.', 'Una hembra en el río Piquiri, en septiembre de 2015, en plena estación seca.', 'Une femelle sur la rivière Piquiri en septembre 2015, au cœur de la saison sèche.')),
+ dict(arquivo='Jaguar (Panthera onca palustris) female Piquiri River 3.jpg', autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=4580, h=3053, foco=(60, 40),
+  alt=s4('Onça-pintada fêmea deitada no barranco do rio Piquiri, de frente para a câmera', 'Female jaguar lying on the bank of the Piquiri River, facing the camera', 'Jaguar hembra echada en la orilla del río Piquiri, de frente a la cámara', 'Jaguar femelle couchée sur la berge du Piquiri, face à l’objectif'),
+  cap=s4('Fêmea no rio Piquiri, perto de Porto Jofre, em setembro de 2015.', 'A female on the Piquiri River, near Porto Jofre, in September 2015.', 'Una hembra en el río Piquiri, cerca de Porto Jofre, en septiembre de 2015.', 'Une femelle sur le Piquiri, près de Porto Jofre, en septembre 2015.')),
+ dict(arquivo='One of the longest Wood Bridges - Flickr - berniedup.jpg', autor='Bernard DUPONT', lic='CC BY-SA 2.0', w=5472, h=2224, foco=(52, 50),
+  alt=s4('Ponte comprida de tábuas sobre um campo alagado, na Transpantaneira', 'Long plank bridge over flooded grassland on the Transpantaneira', 'Puente largo de tablas sobre un campo inundado, en la Transpantaneira', 'Long pont de planches au-dessus d’une plaine inondée, sur la Transpantaneira'),
+  cap=s4('Uma das pontes de madeira da Transpantaneira, em Poconé.', 'One of the wooden bridges on the Transpantaneira, in Poconé.', 'Uno de los puentes de madera de la Transpantaneira, en Poconé.', 'L’un des ponts de bois de la Transpantaneira, à Poconé.')),
+ dict(arquivo='Giant otter (Pteronura brasiliensis) juvenile.jpg', autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=5970, h=3387, foco=(75, 40),
+  alt=s4('Ariranha jovem com a cabeça e o peito manchado fora da água', 'Young giant otter with its head and blotched chest out of the water', 'Nutria gigante joven con la cabeza y el pecho manchado fuera del agua', 'Jeune loutre géante, la tête et la poitrine tachetée hors de l’eau'),
+  cap=s4('Ariranha jovem no rio Cuiabá, perto de Porto Jofre.', 'A young giant otter on the Cuiabá River, near Porto Jofre.', 'Una nutria gigante joven en el río Cuiabá, cerca de Porto Jofre.', 'Une jeune loutre géante sur le Cuiabá, près de Porto Jofre.')),
 ]
 D['pt'] = dict(
  name='Onças de Porto Jofre — o Pantanal visto do barco',
@@ -55,7 +61,7 @@ D['pt'] = dict(
  seo_d='Como ver onça-pintada em Porto Jofre, no Pantanal: melhor época, Transpantaneira, preços de 2027, regra dos 20 minutos, vacinas e avisos oficiais.',
  cats='Observação de fauna, Vida selvagem, Rios, Parques',
  lead='O piloteiro desliga o motor e o barco desce no silêncio da correnteza. Na barranca, uma mancha de sol se mexe. A onça levanta a cabeça, olha para a água e volta a deitar. Ninguém no barco fala.',
- alt='Onça-pintada macho no rio Três Irmãos, no Parque Estadual Encontro das Águas', cap='Macho no rio Três Irmãos, dentro do Parque Estadual Encontro das Águas.',
+ alt='Onça-pintada macho andando na areia, à beira do rio Três Irmãos', cap='Macho no rio Três Irmãos, dentro do Parque Estadual Encontro das Águas.',
  intro=['Porto Jofre é o fim da estrada. A Transpantaneira sai de Poconé, atravessa 147 km de planície e para na beira do rio Cuiabá. Dali só se segue de barco. Em frente fica o Parque Estadual Encontro das Águas, com 108 mil hectares cortados pelos rios Cuiabá, Piquiri, São Lourenço e Três Irmãos.',
         'Este guia é só sobre a onça e sobre como chegar perto dela sem atrapalhar. Para o parque nacional, os roteiros e o Pantanal inteiro, veja o nosso <a href="/destinations/pantanal-matogrossense-national-park" class="dw-link">guia do Pantanal</a>. Está aberto? Não achamos nenhum fechamento dos rios ou da estrada em 29 de dezembro de 2026, nem um boletim oficial do dia. É época de chuva: telefone para a pousada antes de sair. O estado também prepara novas regras de visita para o parque: pergunte se já mudou algo.'],
  facts=[('Onde', 'fim da Transpantaneira, em Poconé, Mato Grosso'), ('Animal', 'onça-pintada (Panthera onca)'), ('Temporada', 'junho a outubro'), ('Tempo', 'três noites, no mínimo'), ('Base', 'pousadas e barcos-hotel de Porto Jofre'), ('Emergência', '190 polícia, 192 ambulância, 193 bombeiros')],
@@ -108,7 +114,7 @@ D['en'] = dict(
  seo_d='How to see jaguars at Porto Jofre in the Pantanal: best season, the Transpantaneira, 2027 prices, the 20-minute rule, vaccines and official advice.',
  cats='Wildlife watching, Wildlife, Rivers, Parks',
  lead='The boatman cuts the engine and the boat slides down on the current. On the bank, a patch of sunlight moves. The jaguar lifts its head, looks at the water and lies down again. Nobody in the boat says a word.',
- alt='Male jaguar on the Três Irmãos River, in Encontro das Águas State Park', cap='A male on the Três Irmãos River, inside Encontro das Águas State Park.',
+ alt='Male jaguar walking on the sand beside the Três Irmãos River', cap='A male on the Três Irmãos River, inside Encontro das Águas State Park.',
  intro=['Porto Jofre is the end of the road. The Transpantaneira leaves Poconé, crosses 147 km of floodplain and stops at the Cuiabá River. From there you travel by boat. Across the water lies Encontro das Águas State Park, 108,000 hectares threaded by the Cuiabá, Piquiri, São Lourenço and Três Irmãos rivers.',
         'This guide is about the jaguar, and about getting near it without getting in its way. For the national park, itineraries and the wider region, see our <a href="/destinations/pantanal-matogrossense-national-park" class="dw-link">Pantanal guide</a>. Is it open? On 29 December 2026 we found no closure of the rivers or the road, and no official bulletin for the day either. It is the rainy season, so call your lodge before you set out. The state is also drafting new visitor rules for the park, so ask whether anything has changed.'],
  facts=[('Where', 'end of the Transpantaneira, Poconé, Mato Grosso'), ('Animal', 'jaguar (Panthera onca)'), ('Season', 'June to October'), ('Time needed', 'three nights at least'), ('Base', 'lodges and houseboats at Porto Jofre'), ('Emergency', '190 police, 192 ambulance, 193 fire')],
@@ -161,7 +167,7 @@ D['es'] = dict(
  seo_d='Cómo ver jaguares en Porto Jofre, en el Pantanal: mejor época, Transpantaneira, precios de 2027, regla de los 20 minutos, vacunas y avisos oficiales.',
  cats='Observación de fauna, Vida silvestre, Ríos, Parques',
  lead='El lanchero apaga el motor y la barca baja en silencio con la corriente. En la orilla se mueve una mancha de sol. El jaguar levanta la cabeza, mira el agua y vuelve a echarse. Nadie habla en la lancha.',
- alt='Jaguar macho en el río Três Irmãos, en el Parque Estatal Encontro das Águas', cap='Un macho en el río Três Irmãos, dentro del Parque Estatal Encontro das Águas.',
+ alt='Jaguar macho caminando por la arena, a orillas del río Três Irmãos', cap='Un macho en el río Três Irmãos, dentro del Parque Estatal Encontro das Águas.',
  intro=['Porto Jofre es el final de la carretera. La Transpantaneira sale de Poconé, cruza 147 km de llanura y se detiene a orillas del río Cuiabá. Desde ahí solo se sigue en barca. Enfrente está el Parque Estatal Encontro das Águas, 108.000 hectáreas recorridas por los ríos Cuiabá, Piquiri, São Lourenço y Três Irmãos.',
         'Esta guía trata del jaguar y de cómo acercarse sin molestarlo. Para el parque nacional, los itinerarios y toda la región, mira nuestra <a href="/destinations/pantanal-matogrossense-national-park" class="dw-link">guía del Pantanal</a>. ¿Está abierto? El 29 de diciembre de 2026 no encontramos ningún cierre de los ríos ni de la carretera, y tampoco un boletín oficial del día. Es época de lluvias: llama a tu alojamiento antes de salir. El estado prepara además nuevas reglas de visita para el parque: pregunta si ya cambió algo.'],
  facts=[('Dónde', 'final de la Transpantaneira, Poconé, Mato Grosso'), ('Animal', 'jaguar (Panthera onca)'), ('Temporada', 'junio a octubre'), ('Tiempo', 'tres noches como mínimo'), ('Base', 'posadas y barcos hotel de Porto Jofre'), ('Emergencias', '190 policía, 192 ambulancia, 193 bomberos')],
@@ -214,7 +220,7 @@ D['fr'] = dict(
  seo_d='Voir le jaguar à Porto Jofre, au Pantanal : meilleure saison, Transpantaneira, prix 2027, règle des 20 minutes, vaccins et avis officiels.',
  cats='Observation de la faune, Vie sauvage, Rivières, Parcs',
  lead='Le pilote coupe le moteur et la barque descend en silence au fil du courant. Sur la berge, une tache de soleil bouge. Le jaguar lève la tête, regarde l’eau et se recouche. Personne ne parle dans la barque.',
- alt='Jaguar mâle sur la rivière Três Irmãos, dans le parc d’État Encontro das Águas', cap='Un mâle sur la rivière Três Irmãos, dans le parc d’État Encontro das Águas.',
+ alt='Jaguar mâle marchant sur le sable, au bord de la rivière Três Irmãos', cap='Un mâle sur la rivière Três Irmãos, dans le parc d’État Encontro das Águas.',
  intro=['Porto Jofre, c’est le bout de la route. La Transpantaneira part de Poconé, traverse 147 km de plaine et s’arrête au bord du Cuiabá. Ensuite, on ne continue qu’en bateau. En face s’étend le parc d’État Encontro das Águas, 108 000 hectares parcourus par le Cuiabá, le Piquiri, le São Lourenço et le Três Irmãos.',
         'Ce guide parle du jaguar, et de la façon de l’approcher sans le gêner. Pour le parc national, les itinéraires et toute la région, voyez notre <a href="/destinations/pantanal-matogrossense-national-park" class="dw-link">guide du Pantanal</a>. Est-ce ouvert ? Le 29 décembre 2026, nous n’avons trouvé aucune fermeture des rivières ni de la route, et pas non plus de bulletin officiel du jour. C’est la saison des pluies : appelez votre lodge avant de partir. L’État prépare aussi de nouvelles règles de visite pour le parc : demandez si quelque chose a déjà changé.'],
  facts=[('Où', 'au bout de la Transpantaneira, Poconé, Mato Grosso'), ('Animal', 'jaguar (Panthera onca)'), ('Saison', 'juin à octobre'), ('Durée', 'trois nuits au minimum'), ('Base', 'lodges et bateaux-hôtels de Porto Jofre'), ('Urgences', '190 police, 192 ambulance, 193 pompiers')],

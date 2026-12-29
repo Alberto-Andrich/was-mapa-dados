@@ -8,9 +8,9 @@ Adventure Map · Wildlife watching · Kigoma, Tanzania · Africa
 
 The call comes first, far off, from the other side of the valley. The guide stops, listens and changes trail. An hour later a chimpanzee crosses the path, sits down and starts to eat as if nobody were there. It was in this forest, in 1960, that a woman of 26 learned to wait.
 
-(foto: Adult male eastern chimpanzee in Kibale forest, Uganda)
+(foto: Adult eastern chimpanzee among the leaves, looking at the camera)
 
-An eastern chimpanzee, the same subspecies as at Gombe, photographed in Kibale, Uganda. Photo: Giles Laurent, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
+An eastern chimpanzee in Gombe National Park. Photo: Roland, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee.jpg).
 
 Gombe lies in western Tanzania, 26 km north of Kigoma. It is one of the country’s smallest parks: 35.69 km² of land, steep hills and forested valleys running down to the beach. Since 2015 it has also protected 20.72 km² of lake. There are no roads and no cars. You arrive by boat and go on foot.
 
@@ -60,7 +60,7 @@ the year Jane Goodall’s research began
 
 ## What to do
 
-Almost everything at Gombe is done on foot with a park guide. Only the lakeshore can be walked without one.
+Almost everything at Gombe is done on foot with a park guide. The board at the entrance forbids leaving camp without one.
 
 Morning · moderate to hard
 
@@ -158,9 +158,9 @@ Chimpanzees catch our diseases. Of those that died of illness at Gombe, almost h
 - **Time:** one hour a day, in groups of no more than six visitors.
 - **If you are ill, stay behind.** Cough, fever, flu or diarrhoea: say so. It could cost one of them its life. Nor should you go if you have been in an Ebola area in the last 21 days.
 - **Wear a mask** near the animals. Bring your own. Do not cough towards them or spit on the ground.
-- **No food.** Do not eat near the animals, and never offer them anything.
-- **No flash,** no calling, no imitating. Keep still and low.
-- **Age:** 15, according to the park lodge and most guidebooks. Some published rules say 12, so check if you are travelling with a teenager.
+- **No food.** Do not carry food near the animals, and never offer them anything.
+- **No flash,** no calling, no imitating. Keep still and low, and do not stare into their eyes.
+- **Age:** 15 to enter the park, according to the board at the entrance and the lodge. Some published rules say 12, so check if you are travelling with a teenager.
 
 ## Safety
 
@@ -247,7 +247,7 @@ Reasonably. Expect steep hills, heat and narrow trails. It may take an hour or a
 
 ### Can I bring my child?
 
-From 15 for the trek. Check with the park.
+Only from the age of 15. Check with the park before you book.
 
 ### Gombe or Mahale?
 
@@ -260,6 +260,22 @@ In December 2026, no: Tanzania has no cases, but it checks everyone on arrival. 
 ### Is my own travel insurance enough?
 
 It does not replace the 44-dollar government policy. Have both.
+
+## Gallery
+
+(foto: Young chimpanzee holding a branch with both hands)
+
+A young chimpanzee at Gombe. Photo: Roland, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee_baby.jpg).
+
+(foto: Green arched gateway with steps behind it and boards with rules on both sides)
+
+The park entrance, with boards of rules for visitors. Photo: fabulousfabs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entrance_to_Gombe_Stream_National_Park.jpg).
+
+(foto: Motorboat with a canopy at the red-earth shore of Lake Tanganyika)
+
+A park boat at Kibirizi, where trips to Gombe begin. Photo: Halidtz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gombe_boat_in_Kibirizi_Ward.jpg).
+
+The photos were resized, and the thumbnail may be cropped. Open a photo to see all of it. The original is at the link in the credit.
 
 ## Sources and credits
 

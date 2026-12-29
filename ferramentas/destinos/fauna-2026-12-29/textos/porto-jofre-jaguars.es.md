@@ -8,7 +8,7 @@ Mapa de la aventura · Observación de fauna · Mato Grosso, Brasil · América 
 
 El lanchero apaga el motor y la barca baja en silencio con la corriente. En la orilla se mueve una mancha de sol. El jaguar levanta la cabeza, mira el agua y vuelve a echarse. Nadie habla en la lancha.
 
-(foto: Jaguar macho en el río Três Irmãos, en el Parque Estatal Encontro das Águas)
+(foto: Jaguar macho caminando por la arena, a orillas del río Três Irmãos)
 
 Un macho en el río Três Irmãos, dentro del Parque Estatal Encontro das Águas. Foto: Charles J. Sharp, CC BY-SA 4.0, vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_5.jpg).
 
@@ -258,9 +258,17 @@ Esta trata del jaguar y de cómo comportarse en la lancha. La otra cubre el parq
 
 ## Galería
 
-(foto: Jaguar hembra en el río Piquiri, cerca de Porto Jofre)
+(foto: Jaguar hembra echada en la orilla del río Piquiri, de frente a la cámara)
 
-Una hembra en el río Piquiri, en septiembre de 2015, en plena estación seca. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+Una hembra en el río Piquiri, cerca de Porto Jofre, en septiembre de 2015. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+
+(foto: Puente largo de tablas sobre un campo inundado, en la Transpantaneira)
+
+Uno de los puentes de madera de la Transpantaneira, en Poconé. Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:One_of_the_longest_Wood_Bridges_-_Flickr_-_berniedup.jpg).
+
+(foto: Nutria gigante joven con la cabeza y el pecho manchado fuera del agua)
+
+Una nutria gigante joven en el río Cuiabá, cerca de Porto Jofre. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giant_otter_(Pteronura_brasiliensis)_juvenile.jpg).
 
 Las fotos se redujeron, y la miniatura puede estar recortada. Abre la foto para verla entera. El original está en el enlace del crédito.
 

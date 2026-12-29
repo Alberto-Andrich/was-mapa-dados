@@ -8,9 +8,9 @@ Mapa da aventura · Observação de fauna · Alaotra-Mangoro, Madagascar · Áfr
 
 São sete e pouco, e a mata ainda pinga. De repente, um lamento comprido sai da copa, sobe e desce. Outro responde do morro em frente. Você para de andar sem perceber. O indri está cantando, e quem mora em Andasibe acorda com isso todo dia.
 
-(foto: Indri, lêmure preto e branco, no Parque Nacional de Andasibe-Mantadia)
+(foto: Indri, lêmure preto e branco de olhos claros, agarrado a um galho)
 
-Indri no Parque Nacional de Andasibe-Mantadia, em 2004. Foto: Bernard DUPONT, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg).
+Indri na mata, agarrado a um galho. Foto: MPMF24, CC BY 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_8.jpg).
 
 Andasibe é uma vila na mata úmida do leste de Madagascar, a cerca de 140 km de Antananarivo. Ao lado dela ficam duas áreas protegidas. Analamazaotra é pequena, com 874 hectares, trilhas curtas e famílias de indri acostumadas a gente. Mantadia é grande, com 15.480 hectares, mais longe e mais selvagem.
 
@@ -265,13 +265,17 @@ Não soltos aqui: eles são do sul do país. Se alguém mostrar um em Andasibe, 
 
 ## Galeria
 
-(foto: Camaleão-de-parson fêmea em Andasibe)
+(foto: Indri de boca bem aberta, atrás de um tronco)
 
-O camaleão-de-parson está entre os maiores do mundo. À noite, dorme na ponta dos galhos. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+Um indri chama a família. Foto: MPMF24, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_5.jpg).
 
-(foto: Pequeno camaleão-folha do gênero Brookesia em Andasibe)
+(foto: Camaleão-de-parson verde em um galho, à noite, com a cauda enrolada)
 
-Um camaleão-folha. Ele vive no chão da mata: olhe onde pisa. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
+Fêmea de camaleão-de-parson em Andasibe. A espécie está entre os maiores camaleões do mundo. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+
+(foto: Camaleão-folha marrom e pequeno sobre uma folha)
+
+Um camaleão-folha em Andasibe, com 6 a 7 centímetros. De dia ele anda no chão da mata: olhe onde pisa. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
 
 As fotos foram reduzidas, e a miniatura pode estar cortada. Abra a foto para ver inteira. O original está no link do crédito.
 

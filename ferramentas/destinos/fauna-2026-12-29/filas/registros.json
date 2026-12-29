@@ -1,0 +1,32 @@
+{
+ "v1/alerta/destinos-paises.json, em d": {
+  "porto-jofre-jaguars": [
+   "br"
+  ],
+  "gombe-chimpanzees": [
+   "tz"
+  ],
+  "andasibe-indri-lemurs": [
+   "mg"
+  ]
+ },
+ "ferramentas/destinos/atlas-rascunho.js, em FOTOW": {
+  "porto-jofre-jaguars": [
+   "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Jaguar__Panthera_onca_palustris__male_Three_Brothers_River_5-97e3ecaf-1600.webp",
+   "Onça-pintada macho andando na areia, à beira do rio Três Irmãos"
+  ],
+  "gombe-chimpanzees": [
+   "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Eastern_chimpanzee-9bdcaa99-1600.webp",
+   "Chimpanzé-oriental adulto entre as folhas, olhando para a câmera"
+  ],
+  "andasibe-indri-lemurs": [
+   "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Babakoto_INDRI_INDRI_8-d6313f0e-1600.webp",
+   "Indri, lêmure preto e branco de olhos claros, agarrado a um galho"
+  ]
+ },
+ "ferramentas/guias/ids.json": {
+  "6b3328a9db41d21c5e0a985b": "porto-jofre-jaguars",
+  "6b3328a9db41d21c5e0a9860": "gombe-chimpanzees",
+  "6b3328a9db41d21c5e0a9865": "andasibe-indri-lemurs"
+ }
+}

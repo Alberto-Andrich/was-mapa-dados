@@ -8,9 +8,9 @@ Adventure Map · Wildlife watching · Alaotra-Mangoro, Madagascar · Africa
 
 It is just after seven and the forest is still dripping. Suddenly a long wail comes from the canopy, rising and falling. Another answers from the hill opposite. You stop walking without noticing. The indri is singing, and people in Andasibe wake up to it every day.
 
-(foto: Indri, a black and white lemur, in Andasibe-Mantadia National Park)
+(foto: Indri, a black and white lemur with pale eyes, clinging to a branch)
 
-An indri in Andasibe-Mantadia National Park, 2004. Photo: Bernard DUPONT, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg).
+An indri in the forest, clinging to a branch. Photo: MPMF24, CC BY 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_8.jpg).
 
 Andasibe is a village in the rainforest of eastern Madagascar, about 140 km from Antananarivo. Two protected areas lie beside it. Analamazaotra is small, 874 hectares, with short trails and indri families used to people. Mantadia is large, 15,480 hectares, further away and wilder.
 
@@ -265,13 +265,17 @@ Not wild ones: they belong to the south of the country. If someone shows you one
 
 ## Gallery
 
-(foto: Female Parson’s chameleon at Andasibe)
+(foto: Indri with its mouth wide open, behind a tree trunk)
 
-Parson’s chameleon is among the largest in the world. At night it sleeps at the tips of branches. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+An indri calls to its family. Photo: MPMF24, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_5.jpg).
 
-(foto: Small leaf chameleon of the genus Brookesia at Andasibe)
+(foto: Green Parson’s chameleon on a branch at night, its tail coiled)
 
-A leaf chameleon. It lives on the forest floor, so watch your step. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
+A female Parson’s chameleon at Andasibe. The species is among the largest chameleons in the world. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parson's_chameleon_(Calumma_parsonii_cristifer)_female_Andasibe_2.jpg).
+
+(foto: Small brown leaf chameleon on a leaf)
+
+A leaf chameleon at Andasibe, 6 to 7 centimetres long. By day it walks on the forest floor, so watch your step. Photo: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domergue's_leaf_chameleon_(Brookesia_thieli)_Andasibe.jpg).
 
 The photos were resized, and the thumbnail may be cropped. Open a photo to see all of it. The original is at the link in the credit.
 

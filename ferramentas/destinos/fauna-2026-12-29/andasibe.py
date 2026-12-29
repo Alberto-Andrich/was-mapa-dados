@@ -1,11 +1,11 @@
-# Indris e outros lêmures de Andasibe (Madagascar), 29/12/2026. Fontes, divergências e o que falta abrir: FONTES.md. As fotos NÃO foram vistas: alt e legenda saem da descrição do Commons.
+# Indris e outros lêmures de Andasibe (Madagascar), 29/12/2026. Fontes, divergências e o que falta abrir: FONTES.md. Fotos vistas em 29/12.
 from comum29 import *
 MNP = 'Madagascar National Parks'
 XL = lambda h: [('Ida Pfeiffer', '/explorers/ida-pfeiffer'), ('Ernst Haeckel', '/explorers/ernst-haeckel'), ('Alfred Russel Wallace', '/explorers/alfred-russel-wallace')]
 D = dict(
  data='2026-12-29', slug='andasibe-indri-lemurs', cc='MG', geo=(-18.933, 48.417), key='PENDENTE', continente='d52c4bb953694d98fa3dccaf1a298af1',
- photo_author='Bernard DUPONT', photo_lic='CC BY-SA 2.0', photo_page='https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg',
- photo_file='Indri (Indri indri) (7620901836).jpg', icon='parque-nacional', explorers=[],
+ photo_author='MPMF24', photo_lic='CC BY 4.0', hero_pos='62% 12%', photo_page='https://commons.wikimedia.org/wiki/File:Babakoto_INDRI_INDRI_8.jpg',
+ photo_file='Babakoto INDRI INDRI 8.jpg', icon='parque-nacional', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Andasibe-Mantadia_National_Park'],
  alt_names=['Andasibe', 'Périnet', 'Perinet', 'Analamazaotra', 'Analamazaotra National Park', 'Parc national d’Analamazaotra', 'Mantadia', 'Andasibe-Mantadia National Park', 'Parque Nacional Andasibe-Mantadia', 'Parc national d’Andasibe-Mantadia', 'Mitsinjo', 'Maromizaha', 'Moramanga', 'Indri', 'Indri indri', 'Babakoto', 'Lêmure', 'Lemur', 'Lémur', 'Lémurien', 'Madagascar'],
  mm={'k': 'D', 'c': [48.417, -18.933, 'Andasibe (Analamazaotra)'], 'bb': [47.2, 49.7, -19.5, -17.9], 'pts': [[48.448, -18.827, 'Mantadia', 'poi'], [48.230, -18.950, 'Moramanga', 'poi'], [47.525, -18.910, 'Antananarivo', 'poi'], [49.402, -18.150, 'Toamasina', 'poi']]},
@@ -43,12 +43,15 @@ SRC = [
 ]
 def _src(lg): return [(u, t[lg]) for u, t in SRC]
 D['galeria'] = [
- dict(arquivo='Parson\'s chameleon (Calumma parsonii cristifer) female Andasibe 2.jpg', autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=4627, h=3085, foco=(50, 50),
-  alt=s4('Camaleão-de-parson fêmea em Andasibe', 'Female Parson’s chameleon at Andasibe', 'Camaleón de Parson hembra en Andasibe', 'Caméléon de Parson femelle à Andasibe'),
-  cap=s4('O camaleão-de-parson está entre os maiores do mundo. À noite, dorme na ponta dos galhos.', 'Parson’s chameleon is among the largest in the world. At night it sleeps at the tips of branches.', 'El camaleón de Parson está entre los más grandes del mundo. De noche duerme en la punta de las ramas.', 'Le caméléon de Parson compte parmi les plus grands du monde. La nuit, il dort au bout des branches.')),
- dict(arquivo='Domergue\'s leaf chameleon (Brookesia thieli) Andasibe.jpg', autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=3785, h=2523, foco=(50, 50),
-  alt=s4('Pequeno camaleão-folha do gênero Brookesia em Andasibe', 'Small leaf chameleon of the genus Brookesia at Andasibe', 'Pequeño camaleón hoja del género Brookesia en Andasibe', 'Petit caméléon-feuille du genre Brookesia à Andasibe'),
-  cap=s4('Um camaleão-folha. Ele vive no chão da mata: olhe onde pisa.', 'A leaf chameleon. It lives on the forest floor, so watch your step.', 'Un camaleón hoja. Vive en el suelo del bosque: mira dónde pisas.', 'Un caméléon-feuille. Il vit au sol : regardez où vous marchez.')),
+ dict(arquivo='Babakoto INDRI INDRI 5.jpg', autor='MPMF24', lic='CC BY 4.0', w=3087, h=2624, foco=(72, 25),
+  alt=s4('Indri de boca bem aberta, atrás de um tronco', 'Indri with its mouth wide open, behind a tree trunk', 'Indri con la boca muy abierta, detrás de un tronco', 'Indri la bouche grande ouverte, derrière un tronc'),
+  cap=s4('Um indri chama a família.', 'An indri calls to its family.', 'Un indri llama a su familia.', 'Un indri appelle sa famille.')),
+ dict(arquivo="Parson's chameleon (Calumma parsonii cristifer) female Andasibe 2.jpg", autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=4627, h=3085, foco=(50, 55),
+  alt=s4('Camaleão-de-parson verde em um galho, à noite, com a cauda enrolada', 'Green Parson’s chameleon on a branch at night, its tail coiled', 'Camaleón de Parson verde en una rama, de noche, con la cola enrollada', 'Caméléon de Parson vert sur une branche, la nuit, la queue enroulée'),
+  cap=s4('Fêmea de camaleão-de-parson em Andasibe. A espécie está entre os maiores camaleões do mundo.', 'A female Parson’s chameleon at Andasibe. The species is among the largest chameleons in the world.', 'Hembra de camaleón de Parson en Andasibe. La especie está entre los camaleones más grandes del mundo.', 'Femelle de caméléon de Parson à Andasibe. L’espèce compte parmi les plus grands caméléons du monde.')),
+ dict(arquivo="Domergue's leaf chameleon (Brookesia thieli) Andasibe.jpg", autor='Charles J. Sharp', lic='CC BY-SA 4.0', w=3785, h=2523, foco=(45, 50),
+  alt=s4('Camaleão-folha marrom e pequeno sobre uma folha', 'Small brown leaf chameleon on a leaf', 'Pequeño camaleón hoja marrón sobre una hoja', 'Petit caméléon-feuille brun sur une feuille'),
+  cap=s4('Um camaleão-folha em Andasibe, com 6 a 7 centímetros. De dia ele anda no chão da mata: olhe onde pisa.', 'A leaf chameleon at Andasibe, 6 to 7 centimetres long. By day it walks on the forest floor, so watch your step.', 'Un camaleón hoja en Andasibe, de 6 a 7 centímetros. De día anda por el suelo del bosque: mira dónde pisas.', 'Un caméléon-feuille à Andasibe, long de 6 à 7 centimètres. Le jour, il marche au sol : regardez où vous posez le pied.')),
 ]
 D['pt'] = dict(
  name='Lêmures de Andasibe — o canto do indri',
@@ -59,7 +62,7 @@ D['pt'] = dict(
  seo_d='Guia de Andasibe, em Madagascar: como ver e ouvir o indri, trilhas, taxas dos parques, melhor época, estrada RN2, visto, vacinas e avisos.',
  cats='Observação de fauna, Vida selvagem, Parques nacionais, Trilhas',
  lead='São sete e pouco, e a mata ainda pinga. De repente, um lamento comprido sai da copa, sobe e desce. Outro responde do morro em frente. Você para de andar sem perceber. O indri está cantando, e quem mora em Andasibe acorda com isso todo dia.',
- alt='Indri, lêmure preto e branco, no Parque Nacional de Andasibe-Mantadia', cap='Indri no Parque Nacional de Andasibe-Mantadia, em 2004.',
+ alt='Indri, lêmure preto e branco de olhos claros, agarrado a um galho', cap='Indri na mata, agarrado a um galho.',
  intro=['Andasibe é uma vila na mata úmida do leste de Madagascar, a cerca de 140 km de Antananarivo. Ao lado dela ficam duas áreas protegidas. Analamazaotra é pequena, com 874 hectares, trilhas curtas e famílias de indri acostumadas a gente. Mantadia é grande, com 15.480 hectares, mais longe e mais selvagem.',
         'Os dois parques abrem o ano todo, e não achamos aviso de fechamento em 29 de dezembro de 2026. É época de chuva e de ciclones: confira a estrada antes de sair. O guia local é obrigatório nos dois. Não há garantia de ver o indri. Ouvir é mais fácil.'],
  facts=[('Onde', 'leste de Madagascar, 140 km da capital'), ('Animal', 'indri (Indri indri), chamado de babakoto'), ('Temporada', 'maio a outubro'), ('Tempo', 'duas noites, no mínimo'), ('Guia', 'local e obrigatório'), ('Emergência', '117 polícia e ambulância, pelo celular')],
@@ -114,7 +117,7 @@ D['en'] = dict(
  seo_d='Guide to Andasibe, Madagascar: how to see and hear the indri, trails, park fees, best season, the RN2 road, visa, vaccines and advice.',
  cats='Wildlife watching, Wildlife, National parks, Hiking',
  lead='It is just after seven and the forest is still dripping. Suddenly a long wail comes from the canopy, rising and falling. Another answers from the hill opposite. You stop walking without noticing. The indri is singing, and people in Andasibe wake up to it every day.',
- alt='Indri, a black and white lemur, in Andasibe-Mantadia National Park', cap='An indri in Andasibe-Mantadia National Park, 2004.',
+ alt='Indri, a black and white lemur with pale eyes, clinging to a branch', cap='An indri in the forest, clinging to a branch.',
  intro=['Andasibe is a village in the rainforest of eastern Madagascar, about 140 km from Antananarivo. Two protected areas lie beside it. Analamazaotra is small, 874 hectares, with short trails and indri families used to people. Mantadia is large, 15,480 hectares, further away and wilder.',
         'Both parks are open all year, and we found no notice of closure on 29 December 2026. This is the season of rain and cyclones, so check the road before you leave. A local guide is compulsory in both. Seeing an indri is not guaranteed. Hearing one is easier.'],
  facts=[('Where', 'eastern Madagascar, 140 km from the capital'), ('Animal', 'indri (Indri indri), known as babakoto'), ('Season', 'May to October'), ('Time needed', 'two nights at least'), ('Guide', 'local and compulsory'), ('Emergency', '117 police and ambulance, from a mobile')],
@@ -169,7 +172,7 @@ D['es'] = dict(
  seo_d='Guía de Andasibe, en Madagascar: cómo ver y oír al indri, senderos, tasas de los parques, mejor época, carretera RN2, visado, vacunas y avisos.',
  cats='Observación de fauna, Vida silvestre, Parques nacionales, Senderos',
  lead='Son las siete y poco, y el bosque aún gotea. De pronto sale de las copas un lamento largo, que sube y baja. Otro responde desde el monte de enfrente. Dejas de andar sin darte cuenta. El indri está cantando, y la gente de Andasibe se despierta así todos los días.',
- alt='Indri, lémur blanco y negro, en el Parque Nacional Andasibe-Mantadia', cap='Indri en el Parque Nacional Andasibe-Mantadia, en 2004.',
+ alt='Indri, lémur blanco y negro de ojos claros, agarrado a una rama', cap='Un indri en el bosque, agarrado a una rama.',
  intro=['Andasibe es un pueblo en el bosque húmedo del este de Madagascar, a unos 140 km de Antananarivo. A su lado hay dos áreas protegidas. Analamazaotra es pequeña, con 874 hectáreas, senderos cortos y familias de indri acostumbradas a la gente. Mantadia es grande, con 15.480 hectáreas, está más lejos y es más salvaje.',
         'Los dos parques abren todo el año, y no encontramos avisos de cierre el 29 de diciembre de 2026. Es época de lluvias y ciclones: revisa la carretera antes de salir. El guía local es obligatorio en ambos. No hay garantía de ver al indri. Oírlo es más fácil.'],
  facts=[('Dónde', 'este de Madagascar, a 140 km de la capital'), ('Animal', 'indri (Indri indri), llamado babakoto'), ('Temporada', 'mayo a octubre'), ('Tiempo', 'dos noches como mínimo'), ('Guía', 'local y obligatorio'), ('Emergencias', '117 policía y ambulancia, desde el móvil')],
@@ -224,7 +227,7 @@ D['fr'] = dict(
  seo_d='Guide d’Andasibe, à Madagascar : voir et entendre l’indri, sentiers, tarifs des parcs, meilleure saison, route RN2, visa, vaccins et avis.',
  cats='Observation de la faune, Vie sauvage, Parcs nationaux, Randonnée',
  lead='Il est à peine plus de sept heures et la forêt goutte encore. Soudain, une longue plainte sort de la canopée, monte et redescend. Une autre répond de la colline d’en face. Vous cessez de marcher sans vous en rendre compte. L’indri chante, et les gens d’Andasibe se réveillent ainsi chaque jour.',
- alt='Indri, lémurien noir et blanc, dans le parc national d’Andasibe-Mantadia', cap='Un indri dans le parc national d’Andasibe-Mantadia, en 2004.',
+ alt='Indri, lémurien noir et blanc aux yeux clairs, accroché à une branche', cap='Un indri dans la forêt, accroché à une branche.',
  intro=['Andasibe est un village de la forêt humide de l’est de Madagascar, à environ 140 km d’Antananarivo. Deux aires protégées le bordent. Analamazaotra est petite, 874 hectares, avec des sentiers courts et des familles d’indris habituées aux visiteurs. Mantadia est grande, 15 480 hectares, plus lointaine et plus sauvage.',
         'Les deux parcs ouvrent toute l’année, et nous n’avons trouvé aucun avis de fermeture le 29 décembre 2026. C’est la saison des pluies et des cyclones : vérifiez la route avant de partir. Le guide local est obligatoire dans les deux. Voir l’indri n’est pas garanti. L’entendre est plus facile.'],
  facts=[('Où', 'est de Madagascar, à 140 km de la capitale'), ('Animal', 'indri (Indri indri), appelé babakoto'), ('Saison', 'mai à octobre'), ('Durée', 'deux nuits au minimum'), ('Guide', 'local et obligatoire'), ('Urgences', '117 police et ambulance, depuis un portable')],

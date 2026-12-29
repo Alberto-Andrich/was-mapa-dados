@@ -8,9 +8,9 @@ Mapa de la aventura · Observación de fauna · Kigoma, Tanzania · África
 
 Primero llega el grito, lejos, al otro lado del valle. El guía se para, escucha y cambia de sendero. Una hora después, un chimpancé cruza el camino, se sienta y se pone a comer como si no hubiera nadie. En este bosque, en 1960, una joven de 26 años aprendió a esperar.
 
-(foto: Chimpancé oriental macho adulto en el bosque de Kibale, Uganda)
+(foto: Chimpancé oriental adulto entre las hojas, mirando a la cámara)
 
-Chimpancé oriental, la misma subespecie de Gombe, fotografiado en Kibale, Uganda. Foto: Giles Laurent, CC BY-SA 4.0, vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
+Chimpancé oriental en el Parque Nacional de Gombe. Foto: Roland, CC BY-SA 2.0, vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee.jpg).
 
 Gombe está en el oeste de Tanzania, 26 km al norte de Kigoma. Es uno de los parques más pequeños del país: 35,69 km² de tierra, montes empinados y valles con bosque que bajan hasta la playa. Desde 2015 protege también 20,72 km² de lago. No hay carreteras ni coches. Se llega en barco y se anda a pie.
 
@@ -60,7 +60,7 @@ comienzo de la investigación de Jane Goodall
 
 ## Qué hacer
 
-En Gombe casi todo se hace a pie, con guía del parque. Solo por la orilla del lago se puede andar sin él.
+En Gombe casi todo se hace a pie, con guía del parque. El cartel de la entrada prohíbe salir del campamento sin él.
 
 Mañana · moderada a difícil
 
@@ -158,9 +158,9 @@ Los chimpancés se contagian de nuestras enfermedades. De los que murieron por e
 - **Tiempo:** una hora al día, en grupos de seis visitantes como máximo.
 - **Si estás enfermo, no vayas.** Tos, fiebre, gripe o diarrea: avisa y quédate. Le puede costar la vida a uno de ellos. Tampoco vayas si estuviste en una zona con ébola en los últimos 21 días.
 - **Mascarilla** cerca de los animales. Lleva las tuyas. No tosas hacia ellos ni escupas al suelo.
-- **Sin comida.** No comas cerca de los animales y nunca les ofrezcas nada.
-- **Sin flash,** sin llamarlos, sin imitar gritos. Quédate quieto y agachado.
-- **Edad:** 15 años, según el alojamiento del parque y la mayoría de las guías. Hay reglas publicadas que dicen 12: confírmalo si viajas con adolescentes.
+- **Sin comida.** No lleves comida cerca de los animales y nunca les ofrezcas nada.
+- **Sin flash,** sin llamarlos, sin imitar gritos. Quédate quieto y agachado, y no los mires fijamente a los ojos.
+- **Edad:** 15 años para entrar en el parque, según el cartel de la entrada y el alojamiento. Hay reglas publicadas que dicen 12: confírmalo si viajas con adolescentes.
 
 ## Seguridad
 
@@ -247,7 +247,7 @@ Un poco. Hay montes empinados, calor y senderos estrechos. Puede ser una hora o 
 
 ### ¿Puedo llevar a mi hijo?
 
-A partir de 15 años para la caminata. Confírmalo con el parque.
+Solo a partir de 15 años. Confírmalo con el parque antes de comprar el viaje.
 
 ### ¿Gombe o Mahale?
 
@@ -260,6 +260,22 @@ En diciembre de 2026, no: Tanzania no tiene casos, pero controla a quien entra. 
 ### ¿Sirve mi seguro de viaje?
 
 No sustituye al del gobierno, de 44 dólares. Lleva los dos.
+
+## Galería
+
+(foto: Cría de chimpancé agarrada a una rama con las dos manos)
+
+Una cría de chimpancé en Gombe. Foto: Roland, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_chimpanzee_baby.jpg).
+
+(foto: Portal verde en arco con una escalera detrás y carteles con reglas a los dos lados)
+
+Entrada del parque, con carteles de reglas para el visitante. Foto: fabulousfabs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Entrance_to_Gombe_Stream_National_Park.jpg).
+
+(foto: Lancha con toldo en la orilla de tierra roja del lago Tanganica)
+
+Lancha del parque en Kibirizi, de donde se sale hacia Gombe. Foto: Halidtz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gombe_boat_in_Kibirizi_Ward.jpg).
+
+Las fotos se redujeron, y la miniatura puede estar recortada. Abre la foto para verla entera. El original está en el enlace del crédito.
 
 ## Fuentes y créditos
 

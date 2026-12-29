@@ -1,0 +1,30 @@
+{
+ "pt": {
+  "endereco": "/world/masters",
+  "h1": "Mestres",
+  "titulo": "Mestres: quem mudou nosso jeito de ver o mundo | WAS",
+  "descricao": "De Eratóstenes a Carl Sagan, 47 mestres da ciência: o que cada um mudou, uma história verdadeira e um lugar para visitar. Escolha por campo e época.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Justus_Sustermans_-_Portrait_of_Galileo_Galilei__1636FXD-d9459f31-1600.webp"
+ },
+ "en": {
+  "endereco": "/en/world/masters",
+  "h1": "Masters",
+  "titulo": "Masters: who changed the way we see the world | WAS",
+  "descricao": "From Eratosthenes to Carl Sagan, 47 masters of science: what each one changed, a true story and a place to visit. Browse by field and period.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Justus_Sustermans_-_Portrait_of_Galileo_Galilei__1636FXD-d9459f31-1600.webp"
+ },
+ "es": {
+  "endereco": "/es/world/masters",
+  "h1": "Maestros",
+  "titulo": "Maestros: quién cambió nuestra forma de ver | WAS",
+  "descricao": "De Eratóstenes a Carl Sagan, 47 maestros de la ciencia: qué cambió cada uno, una historia real y un lugar que visitar. Elija por campo y época.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Justus_Sustermans_-_Portrait_of_Galileo_Galilei__1636FXD-d9459f31-1600.webp"
+ },
+ "fr": {
+  "endereco": "/fr/world/masters",
+  "h1": "Maîtres",
+  "titulo": "Maîtres : ceux qui ont changé notre regard | WAS",
+  "descricao": "D’Ératosthène à Carl Sagan, 47 maîtres de la science : ce que chacun a changé, une histoire vraie et un lieu à visiter. Par domaine et époque.",
+  "og_image": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Justus_Sustermans_-_Portrait_of_Galileo_Galilei__1636FXD-d9459f31-1600.webp"
+ }
+}

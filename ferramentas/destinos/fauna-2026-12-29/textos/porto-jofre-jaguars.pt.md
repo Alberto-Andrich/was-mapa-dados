@@ -8,7 +8,7 @@ Mapa da aventura · Observação de fauna · Mato Grosso, Brasil · América do 
 
 O piloteiro desliga o motor e o barco desce no silêncio da correnteza. Na barranca, uma mancha de sol se mexe. A onça levanta a cabeça, olha para a água e volta a deitar. Ninguém no barco fala.
 
-(foto: Onça-pintada macho no rio Três Irmãos, no Parque Estadual Encontro das Águas)
+(foto: Onça-pintada macho andando na areia, à beira do rio Três Irmãos)
 
 Macho no rio Três Irmãos, dentro do Parque Estadual Encontro das Águas. Foto: Charles J. Sharp, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_male_Three_Brothers_River_5.jpg).
 
@@ -258,9 +258,17 @@ Este trata da onça e da conduta no barco. O outro cobre o parque nacional e os 
 
 ## Galeria
 
-(foto: Onça-pintada fêmea no rio Piquiri, perto de Porto Jofre)
+(foto: Onça-pintada fêmea deitada no barranco do rio Piquiri, de frente para a câmera)
 
-Fêmea no rio Piquiri, em setembro de 2015, no auge da seca. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+Fêmea no rio Piquiri, perto de Porto Jofre, em setembro de 2015. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jaguar_(Panthera_onca_palustris)_female_Piquiri_River_3.jpg).
+
+(foto: Ponte comprida de tábuas sobre um campo alagado, na Transpantaneira)
+
+Uma das pontes de madeira da Transpantaneira, em Poconé. Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:One_of_the_longest_Wood_Bridges_-_Flickr_-_berniedup.jpg).
+
+(foto: Ariranha jovem com a cabeça e o peito manchado fora da água)
+
+Ariranha jovem no rio Cuiabá, perto de Porto Jofre. Foto: Charles J. Sharp, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giant_otter_(Pteronura_brasiliensis)_juvenile.jpg).
 
 As fotos foram reduzidas, e a miniatura pode estar cortada. Abra a foto para ver inteira. O original está no link do crédito.
 
