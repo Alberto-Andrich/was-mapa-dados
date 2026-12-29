@@ -1,8 +1,8 @@
 """Rótulos, SEO, fotos, mapa e cartões da reportagem "Dos primeiros elementos às estrelas" (28/12/2026). O texto está em ../TEXTO-*.md."""
 L=['pt','en','es','fr']
 SLUG='from-the-first-elements-to-the-stars'
-DATA='2026-12-28'   # data de publicação: mudar no dia e rodar montar.py de novo
-DIA={'pt':'28 dez. 2026','en':'28 Dec 2026','es':'28 dic. 2026','fr':'28 déc. 2026'}
+DATA='2026-12-29'   # data de publicação: mudar no dia e rodar montar.py de novo
+DIA={'pt':'29 dez. 2026','en':'29 Dec 2026','es':'29 dic. 2026','fr':'29 déc. 2026'}
 SEO={'pt':('Dos primeiros elementos às estrelas: a origem do universo | WAS','De onde vêm hidrogênio, carbono, oxigênio e ouro: do Big Bang às estrelas, e as viagens que revelaram isso, de Sobral ao Polo Sul. Com mapa e infográficos.'),
  'en':('From the first elements to the stars: cosmic origins | WAS','Where hydrogen, carbon, oxygen and gold come from: the Big Bang, the stars and the journeys that revealed it, from India to the South Pole. With a map.'),
  'es':('De los primeros elementos a las estrellas: el universo | WAS','De dónde vienen el hidrógeno, el carbono, el oxígeno y el oro: del Big Bang a las estrellas, y los viajes que lo revelaron. Con mapa e infografías.'),

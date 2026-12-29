@@ -1,8 +1,8 @@
 """Rótulos, SEO, fotos, mapa e cartões da reportagem "A origem da vida" (28/12/2026). O texto está em ../TEXTO-*.md."""
 L=['pt','en','es','fr']
 SLUG='the-origin-of-life'
-DATA='2026-12-28'   # data de publicação: mudar no dia e rodar montar.py de novo
-DIA={'pt':'28 dez. 2026','en':'28 Dec 2026','es':'28 dic. 2026','fr':'28 déc. 2026'}
+DATA='2026-12-29'   # data de publicação: mudar no dia e rodar montar.py de novo
+DIA={'pt':'29 dez. 2026','en':'29 Dec 2026','es':'29 dic. 2026','fr':'29 déc. 2026'}
 SEO={'pt':('A origem da vida: da primeira célula até nós | WAS','Da química à primeira célula, do mar à terra, dos dinossauros até nós, com quem foi atrás das provas, do Alvin ao Rio Grande do Sul. Com mapa e infográficos.'),
  'en':('The origin of life: from the first cell to us | WAS','From chemistry to the first cell, from sea to land, from dinosaurs to us, told through the people who went to look for the evidence. With map and infographics.'),
  'es':('El origen de la vida: de la primera célula a nosotros | WAS','De la química a la primera célula, del mar a la tierra, de los dinosaurios a nosotros, con quienes buscaron las pruebas. Con mapa e infografías.'),

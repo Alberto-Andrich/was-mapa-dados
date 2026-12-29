@@ -338,7 +338,9 @@ const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + 
 
 // 25/12/2026, pedido do Alberto: reportagem Huni Kuin fora do ar até ser refeita; quem chega nela vai para Expedições. Desfazer: ferramentas/huni-kuin-fora/CORTAR.md
 const FORA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/huni-kuin\/?$/;
-const semFora = p => { const m = p.match(FORA); return m ? vai((m[1] || '') + '/world/expeditions', 302, { 'cache-control': 'no-store' }) : null; };
+// 29/12/2026, pedido do Alberto (28/12, 23h31): estas reportagens ficam só no espelho até o especialista ler; no site oficial, quem chega vai para as Grandes reportagens. Liberar: tirar o endereço da lista (vazia: /^\b$/).
+const EM_LEITURA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/(?:from-the-first-elements-to-the-stars|the-origin-of-life)\/?$/;
+const semFora = p => { const e = p.match(EM_LEITURA); if (e) return vai((e[1] || '') + '/world/adventure-territories', 302, { 'cache-control': 'no-store' }); const m = p.match(FORA); return m ? vai((m[1] || '') + '/world/expeditions', 302, { 'cache-control': 'no-store' }) : null; };
 
 // 25/12/2026, pedido do Alberto: os 29 textos do blog antigo ficam fora do site por enquanto; quem chega vai para a página inicial. Desfazer: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md
 const GERAIS = /^(\/(?:en|es|fr))?\/conteudo-geral\/[^\/]+\/?$/;
@@ -403,7 +405,7 @@ const FECHADAS = [
 const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
 // o que não pode aparecer no mapa do site nem no RSS (worker/rss.js)
-export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
+export const escondida = p => !!semPerfis(p) || SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || EM_LEITURA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
 export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
 async function sitemap(req) {
   let r; try { r = await fetch(req); } catch (e) {}
