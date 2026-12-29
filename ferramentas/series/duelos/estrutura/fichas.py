@@ -18,7 +18,7 @@ def F(s,p,arq,autor,lic,leg,alt,pos=None,casa=None,inteira=False):
     if inteira: d['inteira']=True
     up=lambda x:x[:1].upper()+x[1:]
     d['leg']={l:f"{leg[i]}{T['rec'][i] if casa else ''}. {up(tr(autor,i))}, {tr('{D}' if lic=='D' else lic,i)}, {T['via'][i]}" for i,l in enumerate(L)}; d['alt']=dict(zip(L,alt)); O.setdefault(s,{})[p]=d
-for n in (1,2,3):
+for n in (1,2,3,4):
     exec(open(f'{A}/fichas-{n}.txt',encoding='utf8').read())
 if __name__=='__main__':
     j=json.load(open(A+'/imagens.json',encoding='utf8')); v=list(j)[:6]; j={k:j[k] for k in v}; assert not set(v)&set(O); j.update(O)

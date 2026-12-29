@@ -3,7 +3,10 @@ Uso, na raiz: python3 -B ferramentas/series/duelos/estrutura/porteiro/gera.py [v
 import os,re,sys
 A=os.path.dirname(os.path.abspath(__file__)); R=os.path.abspath(A+'/../../../../..'); V=sys.argv[1] if len(sys.argv)>1 else '1.0.0'
 s=open(R+'/worker/corpos.js',encoding='utf8').read()
-if 'duel-of-ideas' in s: sys.exit('worker/corpos.js já tem o Duelo de ideias: só trocar o número da versão lá (duas vezes)')
+if 'duel-of-ideas' in s:   # já está no ar: só troca o número, nas duas linhas (SERIES e VOLTA)
+    s,n=re.subn(r"('/v1/series/duelos/(?:volta-)?', ')[0-9.]+(')",lambda m:m[1]+V+m[2],s)
+    if n!=2: sys.exit(f'worker/corpos.js mudou: achei {n} números, esperava 2')
+    open(A+'/corpos.js','w',encoding='utf8').write(s); print('porteiro/corpos.js pronto, versão',V); sys.exit()
 def t(a,b,rx=False):
     global s
     n=len(re.findall(a,s)) if rx else s.count(a)

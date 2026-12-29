@@ -125,7 +125,7 @@ def dupla(x):
     """'Isaac Newton (1642 a 1727), matemático inglês' -> ('Isaac Newton','Matemático inglês, 1642 a 1727'). Aceita também | e ;. Duas pessoas no mesmo lado: 'Hartt (1840 a 1878), geólogo, e Müller (1822 a 1897), naturalista' -> uma frase para cada uma"""
     v=re.split(r',?\s+(?:e|and|y|et)\s+(?=[A-ZÀ-Ý][^,()]*\([^)]*\d)',x)
     if len(v)>1 and all(re.match(r'^[^(,]+\([^)]*\d[^)]*\)\s*,',i) for i in v):
-        g=[re.match(r'^([^(]+?)\s*\(([^)]*)\)\s*,\s*(.+)$',i).groups() for i in v]; return ' + '.join(a for a,_,_ in g),'; '.join(f"{a.split()[-1]}, {c.strip(' *.')}, {b.replace(' ',N)}" for a,b,c in g)
+        g=[re.match(r'^([^(]+?)\s*\(([^)]*)\)\s*,\s*(.+)$',i).groups() for i in v]; return ' + '.join(a for a,_,_ in g),'; '.join(f"{a.split()[-1] if len({q[0].split()[-1] for q in g})==len(g) else a}, {c.strip(' *.')}, {b.replace(' ',N)}" for a,b,c in g)
     m=re.match(r'^([^(,|;]+?)\s*\(([^)]*\d[^)]*)\)\s*[,;|]\s*(.+)$',x)
     if m: return m[1].strip(' *'),m[3][0].upper()+m[3][1:].strip(' *.')+', '+m[2].replace(' ',N)
     for s in ('|',';',' · ',', '):
@@ -472,6 +472,7 @@ if __name__=='__main__':
         for (n,l),h in P.items(): open(f'{SAI}/{n}-{VER}-{l}.html','w',encoding='utf8').write(h)
         open(f'{SAI}/duelos-{VER}.css','w',encoding='utf8').write(css()); open(f'{SAI}/duelos-{VER}.js','w',encoding='utf8').write(js())
         if not testando: json.dump(webflow(D),open(A+'/webflow.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
+        [os.remove(f'{SAI}/{x}') for x in os.listdir(SAI) if x.startswith('cartao-') and x.endswith(f'-{VER}.webp') and x not in MINIS]
         print(len(P),'páginas em',os.path.relpath(SAI,R),'; maior',max(len(h.encode()) for h in P.values())//1024,'KB')
     if opt('fila'): fila(D,opt('fila'))
     if '--rascunho-imagens' in sys.argv:

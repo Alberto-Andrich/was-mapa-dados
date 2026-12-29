@@ -20,6 +20,8 @@ RECORTES={
  'nevil-maskelyne-1804-recorte':('Nevil Maskelyne. Stipple engraving, 1804. Wellcome V0003893.jpg',(.196,.156,.838,.70)),   # o oval
  'mer-de-glace-1860-recorte':('Mer de Glace. Montanvert LCCN94513949.jpg',(.106,.064,.915,.886)),   # sem a moldura da chapa
  'funafuti-estacao-espacial-recorte':('ISS023-E-26528 - View of Tuvalu.jpg',(0,0,1,.966)),   # sem a tarja com o número
+ 'eclipse-1919-recorte':('Original image of the 1919 solar eclipse (Sonnenfinsternis-CC).jpg',(0,.01,.98,.88)),   # sem a tarja preta de baixo
+ 'mediterraneo-azul-recorte':('The beautiful blue shades of the mediterranean sea (4611049039).jpg',(0,.05,1,.865)),   # sem a data impressa
  'john-murray-oceanografo-recorte':('FMIB 36360 Sir John Murray.jpeg',(.035,.017,.955,.92)),
 }
 for nome,(arq,(a,b,c,d)) in RECORTES.items():

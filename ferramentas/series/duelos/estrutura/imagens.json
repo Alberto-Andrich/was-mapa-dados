@@ -494,6 +494,21 @@
     "es": "Foto antigua de una sala llena de hombres de traje sentados, escuchando a un hombre de pie al fondo",
     "fr": "Photo ancienne d’une salle pleine d’hommes en costume, assis, écoutant un homme debout au fond"
    }
+  },
+  "corpo": {
+   "arquivo": "Casa de pau-a-pique em São Bartolomeu - panoramio.jpg",
+   "leg": {
+    "pt": "Casa de pau a pique em São Bartolomeu. O barbeiro se esconde nas frestas de paredes de barro. Foto de Tiago Macedo, 2012, CC BY-SA 3.0, via",
+    "en": "A wattle-and-daub house in São Bartolomeu. The kissing bug hides in the cracks of mud walls. Photo by Tiago Macedo, 2012, CC BY-SA 3.0, via",
+    "es": "Casa de bahareque en São Bartolomeu. La vinchuca se esconde en las grietas de las paredes de barro. Foto de Tiago Macedo, 2012, CC BY-SA 3.0, vía",
+    "fr": "Maison en torchis à São Bartolomeu. Le réduve se cache dans les fissures des murs de terre. Photo de Tiago Macedo, 2012, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Casa baixa de barro avermelhado, com frestas nas paredes e telhado de telha velha, atrás de uma cerca e de mato",
+    "en": "Low house of reddish mud with cracks in the walls and an old tiled roof, behind a fence and undergrowth",
+    "es": "Casa baja de barro rojizo, con grietas en las paredes y techo de tejas viejas, detrás de una cerca y maleza",
+    "fr": "Maison basse en terre rougeâtre, aux murs fissurés et au vieux toit de tuiles, derrière une clôture et des broussailles"
+   }
   }
  },
  "heezen-cousteau-tharp-atlantic-rift": {
@@ -677,6 +692,22 @@
     "en": "Painting of a white-haired man in a black coat embroidered in green, with a white neckcloth",
     "es": "Pintura de un hombre de pelo blanco, con casaca negra bordada en verde y pañuelo blanco al cuello",
     "fr": "Peinture d’un homme aux cheveux blancs, habit noir brodé de vert et foulard blanc"
+   }
+  },
+  "abertura": {
+   "arquivo": "Mummia di Ibis - epoca gerco romana - provenienza sconosciuta - Museo Egizio di Milano.JPG",
+   "pos": "50% 45%",
+   "leg": {
+    "pt": "Múmia de íbis no museu egípcio de Milão. Não é uma das que Cuvier estudou. Foto de Stefano Stabile, 2012, CC BY-SA 3.0, via",
+    "en": "Ibis mummy in the Egyptian museum in Milan. It is not one of those Cuvier studied. Photo by Stefano Stabile, 2012, CC BY-SA 3.0, via",
+    "es": "Momia de ibis en el museo egipcio de Milán. No es una de las que estudió Cuvier. Foto de Stefano Stabile, 2012, CC BY-SA 3.0, vía",
+    "fr": "Momie d’ibis au musée égyptien de Milan. Ce n’est pas l’une de celles qu’étudia Cuvier. Photo de Stefano Stabile, 2012, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Ave mumificada, enrolada em faixas de linho gastas, sobre um suporte cinza de museu",
+    "en": "Mummified bird wrapped in worn linen bandages, on a grey museum stand",
+    "es": "Ave momificada, envuelta en vendas de lino gastadas, sobre un soporte gris de museo",
+    "fr": "Oiseau momifié, enveloppé de bandelettes de lin usées, sur un socle gris de musée"
    }
   }
  },
@@ -1835,22 +1866,6 @@
   }
  },
  "newton-einstein-sobral-eclipse": {
-  "abertura": {
-   "arquivo": "1919 eclipse positive.jpg",
-   "pos": "50% 48%",
-   "leg": {
-    "pt": "O eclipse de 29 de maio de 1919, fotografado em Sobral. Os tracinhos marcam as estrelas. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, domínio público, via",
-    "en": "The eclipse of 29 May 1919, photographed in Sobral. The small dashes mark the stars. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, public domain, via",
-    "es": "El eclipse del 29 de mayo de 1919, fotografiado en Sobral. Las rayitas marcan las estrellas. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, dominio público, vía",
-    "fr": "L’éclipse du 29 mai 1919, photographiée à Sobral. Les petits traits marquent les étoiles. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, domaine public, via"
-   },
-   "alt": {
-    "pt": "Foto em preto e branco do Sol coberto por um disco preto, com uma coroa de luz em volta",
-    "en": "Black-and-white photo of the Sun covered by a black disc, with a crown of light around it",
-    "es": "Foto en blanco y negro del Sol cubierto por un disco negro, con una corona de luz alrededor",
-    "fr": "Photo en noir et blanc du Soleil couvert par un disque noir, entouré d’une couronne de lumière"
-   }
-  },
   "a": {
    "arquivo": "Portrait of Sir Isaac Newton, 1689 (brightened).jpg",
    "leg": {
@@ -1880,6 +1895,38 @@
     "en": "Black-and-white photo of a man with a moustache and untidy hair, in a suit, chalk in hand, in front of a blackboard",
     "es": "Foto en blanco y negro de un hombre de bigote y pelo despeinado, de traje, con una tiza en la mano, ante una pizarra",
     "fr": "Photo en noir et blanc d’un homme à moustache, cheveux en bataille, en costume, craie à la main devant un tableau noir"
+   }
+  },
+  "corpo": {
+   "arquivo": "1919 eclipse positive.jpg",
+   "pos": "50% 48%",
+   "leg": {
+    "pt": "O eclipse de 29 de maio de 1919, fotografado em Sobral. Os tracinhos marcam as estrelas. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, domínio público, via",
+    "en": "The eclipse of 29 May 1919, photographed in Sobral. The small dashes mark the stars. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, public domain, via",
+    "es": "El eclipse del 29 de mayo de 1919, fotografiado en Sobral. Las rayitas marcan las estrellas. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, dominio público, vía",
+    "fr": "L’éclipse du 29 mai 1919, photographiée à Sobral. Les petits traits marquent les étoiles. F. W. Dyson, A. S. Eddington, C. Davidson, 1920, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto em preto e branco do Sol coberto por um disco preto, com uma coroa de luz em volta",
+    "en": "Black-and-white photo of the Sun covered by a black disc, with a crown of light around it",
+    "es": "Foto en blanco y negro del Sol cubierto por un disco negro, con una corona de luz alrededor",
+    "fr": "Photo en noir et blanc du Soleil couvert par un disque noir, entouré d’une couronne de lumière"
+   }
+  },
+  "abertura": {
+   "arquivo": "Original image of the 1919 solar eclipse (Sonnenfinsternis-CC).jpg",
+   "casa": "leves-h/eclipse-1919-recorte",
+   "leg": {
+    "pt": "O eclipse de 29 de maio de 1919, numa das chapas da expedição britânica (recorte). F. W. Dyson, A. S. Eddington, C. Davidson, ESO, CC BY 4.0, via",
+    "en": "The eclipse of 29 May 1919, on one of the plates of the British expedition (cropped). F. W. Dyson, A. S. Eddington, C. Davidson, ESO, CC BY 4.0, via",
+    "es": "El eclipse del 29 de mayo de 1919, en una de las placas de la expedición británica (recorte). F. W. Dyson, A. S. Eddington, C. Davidson, ESO, CC BY 4.0, vía",
+    "fr": "L’éclipse du 29 mai 1919, sur l’une des plaques de l’expédition britannique (recadrage). F. W. Dyson, A. S. Eddington, C. Davidson, ESO, CC BY 4.0, via"
+   },
+   "alt": {
+    "pt": "Foto em preto e branco do Sol coberto pela Lua, com raios de luz em volta e uma grande labareda no alto, à direita",
+    "en": "Black-and-white photo of the Sun covered by the Moon, with rays of light around it and a large flare at the upper right",
+    "es": "Foto en blanco y negro del Sol cubierto por la Luna, con rayos de luz alrededor y una gran llamarada arriba a la derecha",
+    "fr": "Photo en noir et blanc du Soleil couvert par la Lune, avec des rayons de lumière autour et une grande flamme en haut à droite"
    }
   }
  },
@@ -2047,6 +2094,22 @@
     "es": "Retrato en blanco y negro de un hombre de turbante claro, traje y corbata",
     "fr": "Portrait en noir et blanc d’un homme en turban clair, costume et cravate"
    }
+  },
+  "abertura": {
+   "arquivo": "The beautiful blue shades of the mediterranean sea (4611049039).jpg",
+   "casa": "leves-h/mediterraneo-azul-recorte",
+   "leg": {
+    "pt": "O Mediterrâneo, o mar em que Raman começou a duvidar da explicação de Rayleigh (recorte). Foto de Jorge Láscar, CC BY 2.0, via",
+    "en": "The Mediterranean, the sea where Raman began to doubt Rayleigh’s explanation (cropped). Photo by Jorge Láscar, CC BY 2.0, via",
+    "es": "El Mediterráneo, el mar donde Raman empezó a dudar de la explicación de Rayleigh (recorte). Foto de Jorge Láscar, CC BY 2.0, vía",
+    "fr": "La Méditerranée, la mer où Raman commença à douter de l’explication de Rayleigh (recadrage). Photo de Jorge Láscar, CC BY 2.0, via"
+   },
+   "alt": {
+    "pt": "Mar azul e verde-claro junto a uma costa de pedra, com três barcos e céu sem nuvens",
+    "en": "Blue and pale green sea by a rocky shore, with three boats and a cloudless sky",
+    "es": "Mar azul y verde claro junto a una costa de piedra, con tres barcos y cielo sin nubes",
+    "fr": "Mer bleue et vert clair au bord d’une côte rocheuse, avec trois bateaux et un ciel sans nuages"
+   }
   }
  },
  "wu-mesny-plague-masks": {
@@ -2079,6 +2142,21 @@
     "en": "Black-and-white portrait of a young man with round glasses, pale suit and tie",
     "es": "Retrato en blanco y negro de un hombre joven de gafas redondas, traje claro y corbata",
     "fr": "Portrait en noir et blanc d’un jeune homme à lunettes rondes, costume clair et cravate"
+   }
+  },
+  "b": {
+   "arquivo": "Gérald Mesny.jpg",
+   "leg": {
+    "pt": "Gérald Mesny. Autor não identificado, domínio público, via",
+    "en": "Gérald Mesny. Unknown author, public domain, via",
+    "es": "Gérald Mesny. Autor no identificado, dominio público, vía",
+    "fr": "Gérald Mesny. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato antigo de um homem jovem de barba, com boné e farda de botões da Marinha",
+    "en": "Old portrait of a young bearded man in a naval cap and buttoned uniform",
+    "es": "Retrato antiguo de un hombre joven con barba, con gorra y uniforme abotonado de la Marina",
+    "fr": "Portrait ancien d’un jeune homme barbu, en casquette et uniforme boutonné de la Marine"
    }
   }
  }
