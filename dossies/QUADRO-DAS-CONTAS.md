@@ -19,6 +19,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
+| Perfil de Celso Cavallini (RETORNO-17), pronto para gravar por cima do atual; falta o ok do Alberto no parágrafo do Aconcágua | 2 F | 1 | `ferramentas/conta2-c/celso/` |
 | Perfil de Vicente Albanez (RETORNO-16), pronto para gravar por cima do atual; antes, ouvir 3 trechos de vídeo | 2 E | 1 | `ferramentas/conta2-c/vicente/` |
 | Perfil de Cristian Dimitrius (RETORNO-15), pronto para gravar por cima do atual | 2 D | 1 | `ferramentas/conta2-c/cristian/` |
 | Perfil de Chicco Mattos (RETORNO-14), rascunho, falta o retrato | 2 | 1 | `ferramentas/conta2-c/chicco/` |
