@@ -2,9 +2,9 @@
  "destaques": [
   {
    "slug": "kamchatka-bering-strait-solo-kayak",
-   "ligado": false,
-   "noAr": false,
-   "data": "2026-12-29T14:02:00-03:00",
+   "ligado": true,
+   "noAr": true,
+   "data": "2026-12-29T14:14:54-03:00",
    "cats": [
     "aventura",
     "oceanos"
