@@ -6,3 +6,4 @@
 - 14h29: Tarefa 1 no GitHub: 18 trocas, segunda leitura PODE nas 4 páginas.
 - 14h31: Tarefa 2 escrita: 8 trocas; a maioria dos erros já estava corrigida. Segunda leitura e nomes sem confirmação com um assistente.
 - 14h38: Tarefa 2 pronta: 9 trocas (Polaris, Zhang Qian, Xu Xiake), segunda leitura PODE.
+- 14h43: Tarefa 3 pronta e RETORNO-18 escrito. Fim.

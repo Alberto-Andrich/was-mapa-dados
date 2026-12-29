@@ -1,10 +1,10 @@
 {
- "at": "2026-12-29T04:50:24Z",
+ "at": "2026-12-29T17:42:59Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 25,
+ "hoje": 30,
  "dias": {
-  "2026-12-29": 25,
+  "2026-12-29": 30,
   "2026-12-28": 25,
   "2026-12-27": 92,
   "2026-12-26": 0,
@@ -20,6 +20,46 @@
   "2026-12-16": 39
  },
  "itens": [
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Onças de Porto Jofre",
+   "link": "https://was-mirror.webflow.io/destinations/porto-jofre-jaguars",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Chimpanzés de Gombe",
+   "link": "https://was-mirror.webflow.io/destinations/gombe-chimpanzees",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Lêmures de Andasibe",
+   "link": "https://was-mirror.webflow.io/destinations/andasibe-indri-lemurs",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Relatos",
+   "titulo": "Soterrados no gelo da Antártica",
+   "link": "https://was-mirror.webflow.io/world/buried-in-antarctic-ice",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Exploradores",
+   "titulo": "Mestres do conhecimento",
+   "link": "https://was-mirror.webflow.io/world/masters",
+   "publicado": false
+  },
   {
    "t": "2026-12-29T12:00-03:00",
    "hora": false,
@@ -298,46 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Louis Agassiz",
    "link": "https://was-mirror.webflow.io/explorers/louis-agassiz",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Charles Frederick Hartt",
-   "link": "https://was-mirror.webflow.io/explorers/charles-frederick-hartt",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Fritz Müller",
-   "link": "https://was-mirror.webflow.io/explorers/fritz-muller",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Carlos Chagas",
-   "link": "https://was-mirror.webflow.io/explorers/carlos-chagas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Peter Habeler",
-   "link": "https://was-mirror.webflow.io/explorers/peter-habeler",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Alexander Kellas",
-   "link": "https://was-mirror.webflow.io/explorers/alexander-kellas",
    "publicado": false
   }
  ]
