@@ -46,7 +46,7 @@
    "img": "9dbf9ecb5c",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Holuhraun_Natural_Color_OLI_Landsat_8.jpg/1920px-Holuhraun_Natural_Color_OLI_Landsat_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Operational Land Imager, Wikimedia Commons, Public domain",
+   "img_credito": "NASA Earth Observatory, Wikimedia Commons, Public domain",
    "galeria": [
     {
      "img": "9dbf9ecb5c-2",
@@ -69,7 +69,8 @@
      "ilustr": true,
      "arquivo": "File:Dyngjujökull @ Kverkjökull 01.jpg"
     }
-   ]
+   ],
+   "foco": 35
   },
   {
    "id": "ha-2026-12-29-1836",
