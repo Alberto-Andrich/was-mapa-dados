@@ -985,3 +985,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 9h57: Celso: o parágrafo do Aconcágua PODE ir ao ar. Cargo dele na WAS: Diretor de Expedições, nos primeiros anos da WAS.
 - 29/12, 9h57: página "Mestres" fica só "Mestres" (pode haver mestres de outras áreas). Dois grupos: Mestres contemporâneos (os vivos, que ficam) e Grandes mestres da história (os que já morreram).
 - 29/12, 9h57: os 16 exploradores da Conta 2: antes da abertura se der tempo; se não, depois. Marrakech: ele manda as fotos hoje. Coworka: ele vai ligar. Eduardo Nery: ele manda a mensagem hoje. Guias de fauna: pediu a lista das 10 ideias de novo. Uso dos tokens: 84%.
+- 29/12, 10h22: Sanner Moraes e "Sanner Oliveira": ele desconfia que é a mesma pessoa e vai perguntar. Relato do Silvio: ele ainda não leu; por ele, o rosto do Silvio pode aparecer nos desenhos (falta o sim do próprio Silvio).
+- 29/12, 10h22: o relato de Uyuni PODE entrar agora nos Relatos dele, sem esperar a reportagem. Ideia dele: uma série de relatos, e cada autor com o seu "blog" (os relatos dele na página de autor). Nome a decidir.
+- 29/12, 10h22: leitores das reportagens: biólogo ele consegue (há vários na WAS); físico, sim, e um físico que goste de astronomia e cosmologia pode ler as de astronomia; paleontólogo e linguista, ainda não tem.
+- 29/12, 10h22: pedidos às emissoras: pode escrever "sem fim comercial". Yeda Pessoa de Castro: sem foto e sem caminho para conseguir.
