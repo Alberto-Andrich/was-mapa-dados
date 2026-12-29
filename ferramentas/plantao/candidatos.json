@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-28T21:21+00:00",
+ "gerado": "2026-12-29T03:07+00:00",
  "status": {
-  "sd-sci": "ok 35 de 60",
-  "sd-env": "ok 25 de 60",
+  "sd-sci": "ok 34 de 60",
+  "sd-env": "ok 24 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 25 de 32",
+  "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 21 de 30",
@@ -15,11 +15,35 @@
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 16 de 63",
-  "gripped": "ok 10 de 10",
+  "explorersweb": "ok 17 de 63",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "908e78fe7a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "link": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "data": "2026-12-29T01:41:18+00:00",
+   "desc": "From dugong-friendly fishing practices in Thailand to former poachers switching to monitoring the birds they once hunted in Indonesia, grassroots conservation efforts across Southeast Asia provided some precious glimmers of hope in 2026. The past year has seen conservation in the region contend with booming demand for natural resources and infrastructure growth to fuel emerging […]",
+   "img": ""
+  },
+  {
+   "id": "4a8aebb7fd",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Patagonia Border Dispute Puts Mountaineers in the Middle",
+   "link": "https://explorersweb.com/patagonias-unresolved-border-dispute-puts-mountaineers-in-the-middle/",
+   "data": "2026-12-28T21:37:56+00:00",
+   "desc": "The 145-year border dispute between Chile and Argentina centers on a section of the Southern Patagonia Icefield popular with climbers and skiers.",
+   "img": ""
+  },
   {
    "id": "7a31939b71",
    "feed": "nasa-news",
@@ -174,6 +198,18 @@
    "link": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
    "data": "2026-12-28T11:16:37+00:00",
    "desc": "For the sixth year in a row, an unusual survey method shows a decline in flying insects across the United Kingdom. Every year, thousands of citizen scientists drive around the U.K. and then stop and count the number of splats on their vehicle plates. Known as Bugs Matter, the survey, headed by NGOs Buglife and […]",
+   "img": ""
+  },
+  {
+   "id": "712b6d539a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Conservation storytelling: lessons from the field",
+   "link": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+   "data": "2026-12-28T10:20:19+00:00",
+   "desc": "What does it take to tell conservation stories from the field? For the past two years, reporter Izzy Sasada has been reporting for Mongabay, documenting the people, places and challenges shaping conservation across Southeast Asia. Her work has taken her across Malaysia, Singapore and Borneo. Over mangrove swamps, into deep jungle, and across rivers and […]",
    "img": ""
   },
   {
@@ -933,18 +969,6 @@
    "img": "https://media.esa.int/global/public/common/image/2026/11/402585/image-thumb__402585__fit_large/nimbus-sar-iride.9fc8d363.webp"
   },
   {
-   "id": "bb5585a6d3",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-   "link": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-   "data": "2026-12-23T15:14:20+00:00",
-   "desc": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contributes to sea level rise […]",
-   "img": ""
-  },
-  {
    "id": "9e6ce64c7d",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -954,30 +978,6 @@
    "link": "https://explorersweb.com/jost-kobusch-stops-short-of-camp-1-on-everest-west-ridge/",
    "data": "2026-12-23T14:56:27+00:00",
    "desc": "Jost Kobusch finally started up Everest today, bound for Camp 1 at 5,700m -- but his tracker locates him slightly lower than planned.",
-   "img": ""
-  },
-  {
-   "id": "21b5987578",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-   "link": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
-   "data": "2026-12-23T14:49:58+00:00",
-   "desc": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own experiences traveling with the tech mogul through some of the world’s most important forest […]",
-   "img": ""
-  },
-  {
-   "id": "dabda378e3",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "A trip through a wolf’s gut helps blueberries grow",
-   "link": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
-   "data": "2026-12-23T14:00:21+00:00",
-   "desc": "In July and August, the gray wolves of northern Minnesota have a considerable appetite for fruit. At the height of the season, berries can account for 83% of an adult wolf’s weekly diet. Blueberries seem to benefit from being eaten, reports Mongabay’s Liz Kimbrough. Researchers writing in Biology Letters found that seeds recovered from wolf […]",
    "img": ""
   },
   {
@@ -1734,18 +1734,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
    "data": "2026-12-18T04:27:59+00:00",
    "desc": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
-   "img": ""
-  },
-  {
-   "id": "07ee247a4e",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
-   "data": "2026-12-18T02:54:17+00:00",
-   "desc": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
    "img": ""
   },
   {

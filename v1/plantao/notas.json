@@ -1,208 +1,101 @@
 {
- "atualizado": "2026-12-28T21:30+00:00",
+ "atualizado": "2026-12-29T03:08+00:00",
  "notas": [
   {
-   "id": "bece170f3a",
-   "cat": "espaco",
-   "fonte": "NASA",
-   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-28T15:13:01+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Webb revela estrelas escondidas no aglomerado NGC 602",
-     "resumo": [
-      "A última “imagem do mês” de 2026 do telescópio James Webb mostra o NGC 602, um aglomerado jovem na borda da Pequena Nuvem de Magalhães, a cerca de 200 mil anos-luz.",
-      "A formação de estrelas ali deve ter começado há uns 8 milhões de anos, quando duas cascas de hidrogênio colidiram; as primeiras estrelas acenderam há 4 ou 5 milhões de anos. No infravermelho médio, o Webb mostra gás brilhante, cristas de poeira e centenas de estrelas ainda em formação."
-     ],
-     "alt": "Nuvens de gás e poeira em volta do aglomerado NGC 602, vistas pelo Webb"
-    },
-    "en": {
-     "titulo": "Webb brings hidden stars to light in the NGC 602 cluster",
-     "resumo": [
-      "The James Webb Space Telescope’s last “Picture of the Month” of 2026 shows NGC 602, a young cluster at the edge of the Small Magellanic Cloud, about 200,000 light-years away.",
-      "Star formation there probably began some 8 million years ago, when two shells of hydrogen gas collided; the first stars lit up 4 or 5 million years ago. In mid-infrared light, Webb reveals glowing gas, dust ridges and hundreds of stars still forming."
-     ],
-     "alt": "Gas and dust clouds around the NGC 602 cluster, seen by Webb"
-    },
-    "es": {
-     "titulo": "Webb saca a la luz estrellas ocultas en el cúmulo NGC 602",
-     "resumo": [
-      "La última “imagen del mes” de 2026 del telescopio James Webb muestra NGC 602, un cúmulo joven en el borde de la Pequeña Nube de Magallanes, a unos 200 000 años luz.",
-      "La formación de estrellas allí habría empezado hace unos 8 millones de años, cuando chocaron dos capas de hidrógeno; las primeras estrellas se encendieron hace 4 o 5 millones de años. En el infrarrojo medio, el Webb muestra gas brillante, crestas de polvo y cientos de estrellas aún en formación."
-     ],
-     "alt": "Nubes de gas y polvo alrededor del cúmulo NGC 602, vistas por el Webb"
-    },
-    "fr": {
-     "titulo": "Webb dévoile des étoiles cachées dans l’amas NGC 602",
-     "resumo": [
-      "La dernière « image du mois » de 2026 du télescope James Webb montre NGC 602, un amas jeune au bord du Petit Nuage de Magellan, à environ 200 000 années-lumière.",
-      "La formation d’étoiles y aurait commencé il y a quelque 8 millions d’années, quand deux coquilles d’hydrogène sont entrées en collision ; les premières étoiles se sont allumées il y a 4 ou 5 millions d’années. Dans l’infrarouge moyen, Webb révèle du gaz lumineux, des crêtes de poussière et des centaines d’étoiles encore en formation."
-     ],
-     "alt": "Nuages de gaz et de poussière autour de l’amas NGC 602, vus par Webb"
-    }
-   },
-   "img": "bece170f3a",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, Wikimedia Commons, CC BY 4.0",
-   "galeria": [
-    {
-     "img": "bece170f3a-2",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/NGC_602_NIRCam_%28crop%29_%28potm2612b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
-     "ilustr": true,
-     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg"
-    },
-    {
-     "img": "bece170f3a-3",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/NGC_602_MIRI_%28crop%29_%28potm2612c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, Wikimedia Commons, CC BY 4.0",
-     "ilustr": true,
-     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg"
-    },
-    {
-     "img": "bece170f3a-4",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NGC_602_%28Webb_image%29_%28weic2425c%29.jpg/1920px-NGC_602_%28Webb_image%29_%28weic2425c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
-     "ilustr": true,
-     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg"
-    }
-   ]
-  },
-  {
-   "id": "f228ba2f64",
-   "cat": "espaco",
-   "fonte": "ESA",
-   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
-   "lic": "cc-by-sa-igo",
-   "lang_fonte": "en",
-   "data": "2026-12-28T12:30:00+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Vega-C leva seis satélites de radar para a constelação italiana IRIDE",
-     "resumo": [
-      "Um foguete Vega-C decolou da Guiana Francesa nesta segunda-feira, 28 de dezembro, às 6h44 no horário local, com seis satélites de radar Nimbus SAR. Foi o 31º voo da família Vega.",
-      "Os satélites ficam a cerca de 550 km de altura e fazem parte do IRIDE, programa italiano de observação da Terra, com a ESA coordenando esta etapa. Quando completa, a parte de radar terá 12 satélites para acompanhar mudanças no solo da Itália em alta resolução."
-     ],
-     "alt": "Imagem ilustrativa: lançamento de um foguete Vega em Kourou, na Guiana Francesa"
-    },
-    "en": {
-     "titulo": "Vega-C carries six radar satellites into Italy’s IRIDE constellation",
-     "resumo": [
-      "A Vega-C rocket lifted off from French Guiana on Monday, 28 December, at 06:44 local time, carrying six Nimbus SAR radar satellites. It was the 31st flight of the Vega family.",
-      "The satellites orbit at about 550 km and belong to IRIDE, an Italian Earth-observation programme, with ESA coordinating this stage. Once complete, the radar segment will have 12 satellites to track changes on the ground across Italy in high resolution."
-     ],
-     "alt": "Illustrative image: a Vega rocket launch in Kourou, French Guiana"
-    },
-    "es": {
-     "titulo": "Un Vega-C lleva seis satélites de radar a la constelación italiana IRIDE",
-     "resumo": [
-      "Un cohete Vega-C despegó de la Guayana Francesa el lunes 28 de diciembre, a las 6:44 hora local, con seis satélites de radar Nimbus SAR. Fue el 31.º vuelo de la familia Vega.",
-      "Los satélites orbitan a unos 550 km de altura y forman parte de IRIDE, programa italiano de observación de la Tierra, con la ESA coordinando esta etapa. Cuando esté completa, la parte de radar tendrá 12 satélites para seguir en alta resolución los cambios del suelo en Italia."
-     ],
-     "alt": "Imagen ilustrativa: lanzamiento de un cohete Vega en Kurú, Guayana Francesa"
-    },
-    "fr": {
-     "titulo": "Vega-C emporte six satellites radar pour la constellation italienne IRIDE",
-     "resumo": [
-      "Une fusée Vega-C a décollé de Guyane le lundi 28 décembre, à 6 h 44 heure locale, avec six satellites radar Nimbus SAR. C’était le 31e vol de la famille Vega.",
-      "Les satellites orbitent à environ 550 km d’altitude et font partie d’IRIDE, programme italien d’observation de la Terre, l’ESA coordonnant cette étape. Une fois complet, le volet radar comptera 12 satellites pour suivre en haute résolution les changements du sol en Italie."
-     ],
-     "alt": "Image d’illustration : lancement d’une fusée Vega à Kourou, en Guyane"
-    }
-   },
-   "img": "f228ba2f64",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
-   "galeria": [
-    {
-     "img": "f228ba2f64-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sentinel-2_liftoff_%2818487014764%29.jpg/1920px-Sentinel-2_liftoff_%2818487014764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
-     "ilustr": true,
-     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg"
-    },
-    {
-     "img": "f228ba2f64-3",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vega_VV05_assembled_in_ELV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
-     "ilustr": true,
-     "arquivo": "File:Vega VV05 assembled in ELV.jpg"
-    }
-   ]
-  },
-  {
-   "id": "1a69f42bad",
-   "cat": "aventura",
-   "fonte": "ExplorersWeb",
-   "link": "https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/",
+   "id": "ha-2026-12-29-1836",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n731",
+   "int": "lt",
    "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-28T08:00:10+00:00",
+   "lang_fonte": "pt",
+   "data": "2026-12-29T03:06:00+00:00",
    "t": {
     "pt": {
-     "titulo": "Primeira subida do Jugal II, no Nepal, é a 3ª maior expedição de 2026",
+     "titulo": "Há 190 anos: Nasce Georg Schweinfurth, botânico e etnólogo que explorou o centro-leste da África",
      "resumo": [
-      "Os espanhóis Mikel Zabalza, Rubén Pérez e Mikel Sáez de Urabain fizeram em 29 de outubro a primeira ascensão do Jugal II (6.518 m), na fronteira do Nepal com o Tibete, a nordeste de Katmandu.",
-      "Subiram em estilo alpino a face leste-sudeste, de cerca de 2.000 m, com três bivaques e escalada mista quase vertical até 50 m do cume. O site ExplorersWeb pôs a escalada em 3º lugar na sua lista das 10 melhores expedições do ano."
+      "29 de dezembro de 1836. Nasce Georg Schweinfurth, botânico e etnólogo que explorou o centro-leste da África.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
      ],
-     "alt": "Imagem ilustrativa: montanhas do Himalaia de Jugal, no Nepal"
+     "alt": "Há 190 anos: Nasce Georg Schweinfurth, botânico e etnólogo que explorou o centro-leste da África"
     },
     "en": {
-     "titulo": "First ascent of Jugal II, in Nepal, ranks as 2026’s No. 3 expedition",
+     "titulo": "190 years ago: Georg Schweinfurth is born, the botanist and ethnologist who explored East Central Africa",
      "resumo": [
-      "Spaniards Mikel Zabalza, Rubén Pérez and Mikel Sáez de Urabain made the first ascent of Jugal II (6,518 m) on 29 October, on the Nepal–Tibet border northeast of Kathmandu.",
-      "They climbed the roughly 2,000 m east-southeast face in alpine style, with three bivouacs and near-vertical mixed climbing until 50 m below the summit. ExplorersWeb ranked the climb third on its list of the year’s 10 best expeditions."
+      "29 December 1836. Georg Schweinfurth is born, the botanist and ethnologist who explored East Central Africa.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
      ],
-     "alt": "Illustrative image: the Jugal Himal mountains, in Nepal"
+     "alt": "190 years ago: Georg Schweinfurth is born, the botanist and ethnologist who explored East Central Africa"
     },
     "es": {
-     "titulo": "La primera ascensión del Jugal II, en Nepal, es la 3.ª mejor expedición de 2026",
+     "titulo": "Hace 190 años: Nace Georg Schweinfurth, botánico y etnólogo que exploró el centro-este de África",
      "resumo": [
-      "Los españoles Mikel Zabalza, Rubén Pérez y Mikel Sáez de Urabain hicieron el 29 de octubre la primera ascensión del Jugal II (6518 m), en la frontera entre Nepal y el Tíbet, al noreste de Katmandú.",
-      "Subieron en estilo alpino la cara este-sureste, de unos 2000 m, con tres vivacs y escalada mixta casi vertical hasta 50 m de la cima. El sitio ExplorersWeb puso la escalada en el 3.er lugar de su lista de las 10 mejores expediciones del año."
+      "29 de diciembre de 1836. Nace Georg Schweinfurth, botánico y etnólogo que exploró el centro-este de África.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
      ],
-     "alt": "Imagen ilustrativa: montañas del Jugal Himal, en Nepal"
+     "alt": "Hace 190 años: Nace Georg Schweinfurth, botánico y etnólogo que exploró el centro-este de África"
     },
     "fr": {
-     "titulo": "La première ascension du Jugal II, au Népal, 3e expédition de 2026",
+     "titulo": "Il y a 190 ans : Naissance de Georg Schweinfurth, botaniste et ethnologue qui explora le centre-est de l’Afrique",
      "resumo": [
-      "Les Espagnols Mikel Zabalza, Rubén Pérez et Mikel Sáez de Urabain ont réussi le 29 octobre la première ascension du Jugal II (6 518 m), à la frontière du Népal et du Tibet, au nord-est de Katmandou.",
-      "Ils ont gravi en style alpin la face est-sud-est, haute d’environ 2 000 m, avec trois bivouacs et une escalade mixte presque verticale jusqu’à 50 m du sommet. Le site ExplorersWeb a placé l’ascension au 3e rang de sa liste des 10 meilleures expéditions de l’année."
+      "29 décembre 1836. Naissance de Georg Schweinfurth, botaniste et ethnologue qui explora le centre-est de l’Afrique.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
      ],
-     "alt": "Image d’illustration : les montagnes du Jugal Himal, au Népal"
+     "alt": "Il y a 190 ans : Naissance de Georg Schweinfurth, botaniste et ethnologue qui explora le centre-est de l’Afrique"
     }
    },
-   "img": "1a69f42bad",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Suman greenheart, Wikimedia Commons, CC BY-SA 4.0",
-   "galeria": [
-    {
-     "img": "1a69f42bad-2",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jugal_Himal_01.jpg/1920px-Jugal_Himal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Milan Paudyal, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:Jugal Himal 01.jpg"
+   "img": "ha-2026-12-29-1836",
+   "img_credito": "Public domain · Wikimedia Commons",
+   "foco": 18
+  },
+  {
+   "id": "ha-2026-12-29-1987",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n732",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-29T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 39 anos: O cosmonauta Yuri Romanenko volta à Terra depois de 326 dias na estação Mir, recorde de permanência na época",
+     "resumo": [
+      "29 de dezembro de 1987. O cosmonauta Yuri Romanenko volta à Terra depois de 326 dias na estação Mir, recorde de permanência na época.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 39 anos: O cosmonauta Yuri Romanenko volta à Terra depois de 326 dias na estação Mir, recorde de permanência na época"
     },
-    {
-     "img": "1a69f42bad-3",
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg/1920px-View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "credito": "Shadow Ayush, Wikimedia Commons, CC BY-SA 4.0",
-     "ilustr": true,
-     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg"
+    "en": {
+     "titulo": "39 years ago: Cosmonaut Yuri Romanenko returns to Earth after 326 days on the Mir station, a record for time in space at the time",
+     "resumo": [
+      "29 December 1987. Cosmonaut Yuri Romanenko returns to Earth after 326 days on the Mir station, a record for time in space at the time.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "39 years ago: Cosmonaut Yuri Romanenko returns to Earth after 326 days on the Mir station, a record for time in space at the time"
     },
-    {
-     "img": "1a69f42bad-4",
-     "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jugal_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "credito": "Ananda Raj Devkota, Wikimedia Commons, CC BY-SA 3.0",
-     "ilustr": true,
-     "arquivo": "File:Jugal Range.JPG"
+    "es": {
+     "titulo": "Hace 39 años: El cosmonauta Yuri Romanenko vuelve a la Tierra tras 326 días en la estación Mir, récord de permanencia en su época",
+     "resumo": [
+      "29 de diciembre de 1987. El cosmonauta Yuri Romanenko vuelve a la Tierra tras 326 días en la estación Mir, récord de permanencia en su época.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 39 años: El cosmonauta Yuri Romanenko vuelve a la Tierra tras 326 días en la estación Mir, récord de permanencia en su época"
+    },
+    "fr": {
+     "titulo": "Il y a 39 ans : Le cosmonaute Iouri Romanenko revient sur Terre après 326 jours à bord de la station Mir, un record de durée à l’époque",
+     "resumo": [
+      "29 décembre 1987. Le cosmonaute Iouri Romanenko revient sur Terre après 326 jours à bord de la station Mir, un record de durée à l’époque.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 39 ans : Le cosmonaute Iouri Romanenko revient sur Terre après 326 jours à bord de la station Mir, un record de durée à l’époque"
     }
-   ]
+   },
+   "img": "ha-2026-12-29-1987",
+   "img_credito": "Roscosmos · CC BY-SA 4.0 · Wikimedia Commons",
+   "foco": 6
   },
   {
    "id": "02d5d4f36d",
@@ -272,7 +165,79 @@
      "ilustr": true,
      "arquivo": "File:Broad Peak and Gasherbrum IV.jpg"
     }
-   ]
+   ],
+   "foco": 50
+  },
+  {
+   "id": "bece170f3a",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-28T15:13:01+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Webb revela estrelas escondidas no aglomerado NGC 602",
+     "resumo": [
+      "A última “imagem do mês” de 2026 do telescópio James Webb mostra o NGC 602, um aglomerado jovem na borda da Pequena Nuvem de Magalhães, a cerca de 200 mil anos-luz.",
+      "A formação de estrelas ali deve ter começado há uns 8 milhões de anos, quando duas cascas de hidrogênio colidiram; as primeiras estrelas acenderam há 4 ou 5 milhões de anos. No infravermelho médio, o Webb mostra gás brilhante, cristas de poeira e centenas de estrelas ainda em formação."
+     ],
+     "alt": "Nuvens de gás e poeira em volta do aglomerado NGC 602, vistas pelo Webb"
+    },
+    "en": {
+     "titulo": "Webb brings hidden stars to light in the NGC 602 cluster",
+     "resumo": [
+      "The James Webb Space Telescope’s last “Picture of the Month” of 2026 shows NGC 602, a young cluster at the edge of the Small Magellanic Cloud, about 200,000 light-years away.",
+      "Star formation there probably began some 8 million years ago, when two shells of hydrogen gas collided; the first stars lit up 4 or 5 million years ago. In mid-infrared light, Webb reveals glowing gas, dust ridges and hundreds of stars still forming."
+     ],
+     "alt": "Gas and dust clouds around the NGC 602 cluster, seen by Webb"
+    },
+    "es": {
+     "titulo": "Webb saca a la luz estrellas ocultas en el cúmulo NGC 602",
+     "resumo": [
+      "La última “imagen del mes” de 2026 del telescopio James Webb muestra NGC 602, un cúmulo joven en el borde de la Pequeña Nube de Magallanes, a unos 200 000 años luz.",
+      "La formación de estrellas allí habría empezado hace unos 8 millones de años, cuando chocaron dos capas de hidrógeno; las primeras estrellas se encendieron hace 4 o 5 millones de años. En el infrarrojo medio, el Webb muestra gas brillante, crestas de polvo y cientos de estrellas aún en formación."
+     ],
+     "alt": "Nubes de gas y polvo alrededor del cúmulo NGC 602, vistas por el Webb"
+    },
+    "fr": {
+     "titulo": "Webb dévoile des étoiles cachées dans l’amas NGC 602",
+     "resumo": [
+      "La dernière « image du mois » de 2026 du télescope James Webb montre NGC 602, un amas jeune au bord du Petit Nuage de Magellan, à environ 200 000 années-lumière.",
+      "La formation d’étoiles y aurait commencé il y a quelque 8 millions d’années, quand deux coquilles d’hydrogène sont entrées en collision ; les premières étoiles se sont allumées il y a 4 ou 5 millions d’années. Dans l’infrarouge moyen, Webb révèle du gaz lumineux, des crêtes de poussière et des centaines d’étoiles encore en formation."
+     ],
+     "alt": "Nuages de gaz et de poussière autour de l’amas NGC 602, vus par Webb"
+    }
+   },
+   "img": "bece170f3a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bringing_hidden_stars_to_light_%28potm2612a%29.jpg/1920px-Bringing_hidden_stars_to_light_%28potm2612a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "bece170f3a-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/NGC_602_NIRCam_%28crop%29_%28potm2612b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 NIRCam (crop) (potm2612b).jpg"
+    },
+    {
+     "img": "bece170f3a-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/NGC_602_MIRI_%28crop%29_%28potm2612c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 MIRI (crop) (potm2612c).jpg"
+    },
+    {
+     "img": "bece170f3a-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NGC_602_%28Webb_image%29_%28weic2425c%29.jpg/1920px-NGC_602_%28Webb_image%29_%28weic2425c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota, M. Zamani (ESA/Webb), Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:NGC 602 (Webb image) (weic2425c).jpg"
+    }
+   ],
+   "foco": 50
   },
   {
    "id": "dcf6298e6f",
@@ -342,7 +307,72 @@
      "ilustr": true,
      "arquivo": "File:Gidara Bugyal Trek.jpg"
     }
-   ]
+   ],
+   "foco": 35
+  },
+  {
+   "id": "f228ba2f64",
+   "cat": "espaco",
+   "fonte": "ESA",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "lic": "cc-by-sa-igo",
+   "lang_fonte": "en",
+   "data": "2026-12-28T12:30:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Vega-C leva seis satélites de radar para a constelação italiana IRIDE",
+     "resumo": [
+      "Um foguete Vega-C decolou da Guiana Francesa nesta segunda-feira, 28 de dezembro, às 6h44 no horário local, com seis satélites de radar Nimbus SAR. Foi o 31º voo da família Vega.",
+      "Os satélites ficam a cerca de 550 km de altura e fazem parte do IRIDE, programa italiano de observação da Terra, com a ESA coordenando esta etapa. Quando completa, a parte de radar terá 12 satélites para acompanhar mudanças no solo da Itália em alta resolução."
+     ],
+     "alt": "Imagem ilustrativa: lançamento de um foguete Vega em Kourou, na Guiana Francesa"
+    },
+    "en": {
+     "titulo": "Vega-C carries six radar satellites into Italy’s IRIDE constellation",
+     "resumo": [
+      "A Vega-C rocket lifted off from French Guiana on Monday, 28 December, at 06:44 local time, carrying six Nimbus SAR radar satellites. It was the 31st flight of the Vega family.",
+      "The satellites orbit at about 550 km and belong to IRIDE, an Italian Earth-observation programme, with ESA coordinating this stage. Once complete, the radar segment will have 12 satellites to track changes on the ground across Italy in high resolution."
+     ],
+     "alt": "Illustrative image: a Vega rocket launch in Kourou, French Guiana"
+    },
+    "es": {
+     "titulo": "Un Vega-C lleva seis satélites de radar a la constelación italiana IRIDE",
+     "resumo": [
+      "Un cohete Vega-C despegó de la Guayana Francesa el lunes 28 de diciembre, a las 6:44 hora local, con seis satélites de radar Nimbus SAR. Fue el 31.º vuelo de la familia Vega.",
+      "Los satélites orbitan a unos 550 km de altura y forman parte de IRIDE, programa italiano de observación de la Tierra, con la ESA coordinando esta etapa. Cuando esté completa, la parte de radar tendrá 12 satélites para seguir en alta resolución los cambios del suelo en Italia."
+     ],
+     "alt": "Imagen ilustrativa: lanzamiento de un cohete Vega en Kurú, Guayana Francesa"
+    },
+    "fr": {
+     "titulo": "Vega-C emporte six satellites radar pour la constellation italienne IRIDE",
+     "resumo": [
+      "Une fusée Vega-C a décollé de Guyane le lundi 28 décembre, à 6 h 44 heure locale, avec six satellites radar Nimbus SAR. C’était le 31e vol de la famille Vega.",
+      "Les satellites orbitent à environ 550 km d’altitude et font partie d’IRIDE, programme italien d’observation de la Terre, l’ESA coordonnant cette étape. Une fois complet, le volet radar comptera 12 satellites pour suivre en haute résolution les changements du sol en Italie."
+     ],
+     "alt": "Image d’illustration : lancement d’une fusée Vega à Kourou, en Guyane"
+    }
+   },
+   "img": "f228ba2f64",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Sentinel-2_liftoff_%2818487016324%29.jpg/1920px-Sentinel-2_liftoff_%2818487016324%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+   "galeria": [
+    {
+     "img": "f228ba2f64-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Sentinel-2_liftoff_%2818487014764%29.jpg/1920px-Sentinel-2_liftoff_%2818487014764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Sentinel-2 liftoff (18487014764).jpg"
+    },
+    {
+     "img": "f228ba2f64-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Vega_VV05_assembled_in_ELV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "ESA_events, Wikimedia Commons, CC BY-SA 2.0",
+     "ilustr": true,
+     "arquivo": "File:Vega VV05 assembled in ELV.jpg"
+    }
+   ],
+   "foco": 35
   },
   {
    "id": "h-serpapinto-1900",
@@ -502,6 +532,77 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg/1920px-%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BD%D0%B0_%D0%B2%D0%B5%D1%81%D1%8C_%D0%9C%D0%B8%D1%80_%D0%94%D0%B5%D0%BD%D0%B8%D1%81%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%89%D0%B5%D1%80%D0%B0._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Демин Алексей Барнаул, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 35
+  },
+  {
+   "id": "1a69f42bad",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-3-first-ascent-of-jugal-ii/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-28T08:00:10+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Primeira subida do Jugal II, no Nepal, é a 3ª maior expedição de 2026",
+     "resumo": [
+      "Os espanhóis Mikel Zabalza, Rubén Pérez e Mikel Sáez de Urabain fizeram em 29 de outubro a primeira ascensão do Jugal II (6.518 m), na fronteira do Nepal com o Tibete, a nordeste de Katmandu.",
+      "Subiram em estilo alpino a face leste-sudeste, de cerca de 2.000 m, com três bivaques e escalada mista quase vertical até 50 m do cume. O site ExplorersWeb pôs a escalada em 3º lugar na sua lista das 10 melhores expedições do ano."
+     ],
+     "alt": "Imagem ilustrativa: montanhas do Himalaia de Jugal, no Nepal"
+    },
+    "en": {
+     "titulo": "First ascent of Jugal II, in Nepal, ranks as 2026’s No. 3 expedition",
+     "resumo": [
+      "Spaniards Mikel Zabalza, Rubén Pérez and Mikel Sáez de Urabain made the first ascent of Jugal II (6,518 m) on 29 October, on the Nepal–Tibet border northeast of Kathmandu.",
+      "They climbed the roughly 2,000 m east-southeast face in alpine style, with three bivouacs and near-vertical mixed climbing until 50 m below the summit. ExplorersWeb ranked the climb third on its list of the year’s 10 best expeditions."
+     ],
+     "alt": "Illustrative image: the Jugal Himal mountains, in Nepal"
+    },
+    "es": {
+     "titulo": "La primera ascensión del Jugal II, en Nepal, es la 3.ª mejor expedición de 2026",
+     "resumo": [
+      "Los españoles Mikel Zabalza, Rubén Pérez y Mikel Sáez de Urabain hicieron el 29 de octubre la primera ascensión del Jugal II (6518 m), en la frontera entre Nepal y el Tíbet, al noreste de Katmandú.",
+      "Subieron en estilo alpino la cara este-sureste, de unos 2000 m, con tres vivacs y escalada mixta casi vertical hasta 50 m de la cima. El sitio ExplorersWeb puso la escalada en el 3.er lugar de su lista de las 10 mejores expediciones del año."
+     ],
+     "alt": "Imagen ilustrativa: montañas del Jugal Himal, en Nepal"
+    },
+    "fr": {
+     "titulo": "La première ascension du Jugal II, au Népal, 3e expédition de 2026",
+     "resumo": [
+      "Les Espagnols Mikel Zabalza, Rubén Pérez et Mikel Sáez de Urabain ont réussi le 29 octobre la première ascension du Jugal II (6 518 m), à la frontière du Népal et du Tibet, au nord-est de Katmandou.",
+      "Ils ont gravi en style alpin la face est-sud-est, haute d’environ 2 000 m, avec trois bivouacs et une escalade mixte presque verticale jusqu’à 50 m du sommet. Le site ExplorersWeb a placé l’ascension au 3e rang de sa liste des 10 meilleures expéditions de l’année."
+     ],
+     "alt": "Image d’illustration : les montagnes du Jugal Himal, au Népal"
+    }
+   },
+   "img": "1a69f42bad",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Jugal_Himal_Nepal.jpg/1920px-Jugal_Himal_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Suman greenheart, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "1a69f42bad-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Jugal_Himal_01.jpg/1920px-Jugal_Himal_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Milan Paudyal, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Himal 01.jpg"
+    },
+    {
+     "img": "1a69f42bad-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg/1920px-View_of_Dorje_Lhakpa_mountain_from_Suryachaur%2C_Nuwakot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Shadow Ayush, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:View of Dorje Lhakpa mountain from Suryachaur, Nuwakot.jpg"
+    },
+    {
+     "img": "1a69f42bad-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jugal_Range.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Ananda Raj Devkota, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Jugal Range.JPG"
+    }
+   ],
    "foco": 35
   },
   {
