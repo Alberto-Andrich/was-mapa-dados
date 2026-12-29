@@ -1,4 +1,4 @@
-/* WAS · Mestres 1.1.0 · 29/12/2026. Mesmas cores de Exploradores de hoje 1.0.0. Escuro por padrão; claro com html[data-tema="claro"]. Gerado por ferramentas/mestres-2026-12-29/gerar.py */
+/* WAS · Mestres 1.2.0 · 29/12/2026. Mesmas cores de Exploradores de hoje 1.0.0. Escuro por padrão; claro com html[data-tema="claro"]. Gerado por ferramentas/mestres-2026-12-29/gerar.py */
 #was-mestres{background:#0b0f14}
 #was-mestres>.mt{max-width:1280px;margin:0 auto;padding:34px 20px 80px}
 .mt{--pn:#11161d;--ln:#262d37;--bd:#6b7685;--tx:#e6e6e6;--ti:#fff;--mu:#a3acb6;--pa:#e9dfc8;--r:#b90000;--lk:#8fc0ff;color:var(--tx);font-family:Lato,Arial,sans-serif;font-size:16px;line-height:1.6}
@@ -89,3 +89,9 @@ html:not(#ma):not(#mb):not(#mc):not(#md)[data-tema="claro"] #was-mestres{backgro
 html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres :is(.mt-ep,.mt-gp){background:transparent!important}
 html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in{background:var(--fi)!important}
 html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in span{color:#fff!important;background:none!important}
+
+/* 1.2.0 (29/12, 10h34): o que o trabalho de cada um mudou na exploração */
+.mt-im{margin:14px 0 0!important;padding:10px 0 0 14px!important;border-left:3px solid #b90000;font-size:16px;line-height:1.55;color:inherit}
+.mt-im b{display:block;margin:0 0 2px;font:700 14px/1.4 Montserrat,Arial,sans-serif;color:var(--ti)}
+#was-mestres .mt-im{color:#dfe4ea!important;padding:2px 0 2px 14px!important}
+CLARO #was-mestres .mt-im{color:#333b45!important}CLARO #was-mestres .mt-im b{color:#1a1d21!important}

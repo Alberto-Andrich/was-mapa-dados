@@ -1,4 +1,4 @@
-/* WAS · Mestres 1.1.0 · 29/12/2026. Filtro por campo e por época, busca simples; endereço com #cosmologia, #antiga ou #galileu. O texto todo já vem no HTML, posto pelo porteiro; se não vier (espelho), este script busca o mesmo corpo. Sem script a lista aparece inteira. */
+/* WAS · Mestres 1.2.0 · 29/12/2026. Filtro por campo e por época, busca simples; endereço com #cosmologia, #antiga ou #galileu. O texto todo já vem no HTML, posto pelo porteiro; se não vier (espelho), este script busca o mesmo corpo. Sem script a lista aparece inteira. */
 (function(){
 'use strict';
 if(window.__wasMestres)return;window.__wasMestres=1;
@@ -7,7 +7,7 @@ function limpo(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036
 function liga(el){
 var R=el.querySelector('.mt');if(!R||R.classList.contains('mt-js'))return;R.classList.add('mt-js');
 var arr=function(q){return [].slice.call(R.querySelectorAll(q))},b=arr('.mt-gr button'),ep=arr('.mt-ep,.mt-gp'),q=R.querySelector('#mt-q'),t=R.querySelector('.mt-ct'),lp=R.querySelector('.mt-lp'),f={campo:'',epoca:''},adia=0;
-var c=arr('.mt-c').map(function(x){return{x:x,c:' '+x.getAttribute('data-c')+' ',e:x.closest('.mt-ep').getAttribute('data-e'),t:limpo([].map.call(x.querySelectorAll('h3,h4,.mt-dt,.mt-cp,.mt-tx,.mt-lk'),function(y){return y.textContent}).join(' '))}});
+var c=arr('.mt-c').map(function(x){return{x:x,c:' '+x.getAttribute('data-c')+' ',e:x.closest('.mt-ep').getAttribute('data-e'),t:limpo([].map.call(x.querySelectorAll('h3,h4,.mt-dt,.mt-cp,.mt-tx,.mt-im,.mt-lk'),function(y){return y.textContent}).join(' '))}});
 function tem(g,v){return b.some(function(x){return x.getAttribute('data-g')===g&&x.getAttribute('data-v')===v})}
 function pinta(){
 var ps=limpo(q.value).split(/\s+/).filter(Boolean),k=0;
@@ -34,7 +34,7 @@ addEventListener('hashchange',doEndereco);doEndereco();
 function vai(){
 var el=document.getElementById('was-mestres');if(el){liga(el);return}
 var h=document.querySelector('header.pg-avex-section,.pg-avex-section');if(!h)return;
-fetch(B+'/v1/mestres/corpo-1.1.0-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
+fetch(B+'/v1/mestres/corpo-1.2.0-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
 if(!document.getElementById('was-mestres'))h.insertAdjacentHTML('afterend',t);
 liga(document.getElementById('was-mestres'));
 }).catch(function(){if(!n){n=1;setTimeout(vai,1500)}});

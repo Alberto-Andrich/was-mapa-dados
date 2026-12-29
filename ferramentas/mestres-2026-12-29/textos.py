@@ -1,11 +1,11 @@
 """Textos da página Mestres que não são de uma pessoa: pt, en, es, fr."""
 T = {
- 'h1': ['Mestres', 'Masters', 'Maestros', 'Maîtres'],
- 'titulo': ['Mestres: quem mudou nosso jeito de ver o mundo | WAS', 'Masters: who changed the way we see the world | WAS', 'Maestros: quién cambió nuestra forma de ver | WAS', 'Maîtres : ceux qui ont changé notre regard | WAS'],
- 'desc': ['De Eratóstenes a Carl Sagan, {n} mestres da ciência: o que cada um mudou, uma história verdadeira e um lugar para visitar. Escolha por campo e época.',
-          'From Eratosthenes to Carl Sagan, {n} masters of science: what each one changed, a true story and a place to visit. Browse by field and period.',
-          'De Eratóstenes a Carl Sagan, {n} maestros de la ciencia: qué cambió cada uno, una historia real y un lugar que visitar. Elija por campo y época.',
-          'D’Ératosthène à Carl Sagan, {n} maîtres de la science : ce que chacun a changé, une histoire vraie et un lieu à visiter. Par domaine et époque.'],
+ 'h1': ['Mestres do conhecimento', 'Masters of knowledge', 'Maestros del conocimiento', 'Maîtres du savoir'],
+ 'titulo': ['Mestres do conhecimento: quem mudou nosso olhar | WAS', 'Masters of knowledge: who changed how we see | WAS', 'Maestros del conocimiento: quién cambió la mirada | WAS', 'Maîtres du savoir\u00a0: ceux qui ont changé le regard | WAS'],
+ 'desc': ['De Eratóstenes a Carl Sagan, {n} mestres: o que cada um mudou na ciência, na exploração e na história natural, e um lugar para visitar.',
+          'From Eratosthenes to Carl Sagan, {n} masters: what each one changed in science, exploration and natural history, and a place to visit.',
+          'De Eratóstenes a Carl Sagan, {n} maestros: qué cambió cada uno en la ciencia, la exploración y la historia natural, y un lugar que visitar.',
+          'D’Ératosthène à Carl Sagan, {n} maîtres\u00a0: ce que chacun a changé dans la science, l’exploration et l’histoire naturelle, et un lieu à visiter.'],
  'abertura': ['Antes de alguém partir, alguém ensinou a olhar. Para a WAS, mestre é quem mudou o modo de ver o mundo pela ciência, ou ensinou muita gente a olhar para ele, mesmo sem ter saído de casa. Aqui estão {n} deles, época por época, cada um com uma história verdadeira e um caminho para seguir viagem.',
               'Before anyone set out, someone taught them how to look. For WAS, a master is a person who changed the way we see the world through science, or taught many people to look at it, even without leaving home. Here are {n} of them, period by period, each with a true story and somewhere to go next.',
               'Antes de que alguien partiera, alguien enseñó a mirar. Para la WAS, maestro es quien cambió la forma de ver el mundo por medio de la ciencia, o enseñó a mucha gente a mirarlo, aun sin salir de casa. Aquí hay {n}, época por época, cada uno con una historia verdadera y un camino para seguir viaje.',

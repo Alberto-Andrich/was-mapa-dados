@@ -4,11 +4,11 @@ Link para página que não está em v1/busca/indice.json não sai: fica à esper
 import html, json, os, re, sys, unicodedata
 sys.dont_write_bytecode = True
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(D + '/../..'); sys.path[:0] = [D, D + '/partes', R + '/ferramentas/fotos-leves']
-import base, textos as X, retratos as F
+import base, impacto as IM, textos as X, retratos as F
 from commons import chave
 from urllib.parse import urlsplit, quote
 for i in range(1, 8): __import__('p0%d' % i)
-V = '1.1.0'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
+V = '1.2.0'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
 WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'; SITE = 'https://www.worldadventuresociety.org'; CAM = '/world/masters'
 S = D + '/v1-novos/mestres'; os.makedirs(S, exist_ok=True); erros = []; espera = set()
 IDX = {i['p']: i['l'] for i in json.load(open(R + '/v1/busca/indice.json', encoding='utf8'))['itens']}
@@ -97,7 +97,7 @@ for i, L in enumerate(LS):
             if re.search('—| – |PENDENTE|  ', txt): erros.append(f'travessão, espaço ou pendência: {m["slug"]} {L}')
             fs = ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(dominio(u))}</a></li>' for _, u in m['fontes'])
             cr = f'<p class="mt-cr">{e(t("retrato"))} {e(leg)}</p>' if leg else ''
-            h.append(f'<li class="mt-c" id="{m["slug"]}" data-c="{" ".join(m["campos"])}"><div class="mt-cb">{pic}<div><{hn}>{e(nome)}</{hn}><p class="mt-dt">{datas(m["datas"], i)}<br>{e(X.PAISES[m["pais"]][i])}</p></div></div><p class="mt-cp">{e(" · ".join(NC[c][i] for c in m["campos"]))}</p><p class="mt-tx">{e(txt)}</p><div class="mt-pe"><p class="mt-sg">{e(t("siga"))}</p><ul class="mt-lk">{"".join(li)}</ul><details><summary>{e(t("fontes"))}</summary><ul>{fs}</ul>{cr}</details></div></li>')
+            h.append(f'<li class="mt-c" id="{m["slug"]}" data-c="{" ".join(m["campos"])}"><div class="mt-cb">{pic}<div><{hn}>{e(nome)}</{hn}><p class="mt-dt">{datas(m["datas"], i)}<br>{e(X.PAISES[m["pais"]][i])}</p></div></div><p class="mt-cp">{e(" · ".join(NC[c][i] for c in m["campos"]))}</p><p class="mt-tx">{e(txt)}</p><p class="mt-im"><b>{e(IM.ROT[i])}</b>{e(IM.I[m["slug"]][i])}</p><div class="mt-pe"><p class="mt-sg">{e(t("siga"))}</p><ul class="mt-lk">{"".join(li)}</ul><details><summary>{e(t("fontes"))}</summary><ul>{fs}</ul>{cr}</details></div></li>')
             d = m['datas']; pes = {'@type': 'Person', '@id': f'{url}#{m["slug"]}', 'name': nome, 'description': re.split(r'(?<=[.!?]) ', txt)[0], 'knowsAbout': [NC[c][i] for c in m['campos']]}
             if not d[0] and d[1] >= 1000: pes['birthDate'] = str(d[1])
             if not d[2] and d[3] >= 1000: pes['deathDate'] = str(d[3])

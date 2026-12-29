@@ -2,7 +2,7 @@
 import asyncio, json, os, re, sys
 from playwright.async_api import async_playwright
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(D + '/../../..'); O = sys.argv[1]; P = D + '/../v1-novos/mestres/'
-WK = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/mestres/'; V = '1.1.0'
+WK = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/mestres/'; V = '1.2.0'
 tipos = {'.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.html': 'text/html'}
 IDX = {i['p'] for i in json.load(open(R + '/v1/busca/indice.json', encoding='utf8'))['itens']}
 def pagina(l, tema, corpo, js=True):
