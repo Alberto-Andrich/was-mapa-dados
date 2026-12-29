@@ -1,0 +1,587 @@
+[
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"it\" retoma \"the custom\"; o português diz que a caça quase acabou com a onça",
+  "antes": "Hunting almost wiped it out here.",
+  "depois": "Hunting almost wiped the jaguar out here."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"él\" fica longe de \"jaguar\" e parece retomar \"la costumbre de la época\"",
+  "antes": "La caza casi acabó con él en la zona.",
+  "depois": "La caza casi acabó con el jaguar en la zona."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"lo que más se nota\" quer dizer outra coisa; o português é \"o que mais faz diferença\"",
+  "antes": "Prismáticos, lo que más se nota",
+  "depois": "Prismáticos, lo que más diferencia marca"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "falta \"ir de\": \"para julio a septiembre\" não é espanhol",
+  "antes": "Reserva pronto para julio a septiembre.",
+  "depois": "Reserva pronto si vas de julio a septiembre."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"lo estudiaron\" não concorda com \"casos raros\", e \"darles\" fica sem referente",
+  "antes": "Son casos raros, y quienes lo estudiaron relacionan el riesgo con darles comida.",
+  "depois": "Son casos raros, y quienes estudiaron este caso relacionan el riesgo con dar comida a los jaguares."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "no resto do guia é \"la Sema\", com artigo",
+  "antes": "solo con permiso de Sema y Anac.",
+  "depois": "solo con permiso de la Sema y de la Anac."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"ficar sem passagem\" (HTML)",
+  "antes": "la pista puede quedar sin paso.</p>",
+  "depois": "la pista puede quedar intransitable.</p>"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"ficar sem passagem\" (JSON-LD, mesma frase)",
+  "antes": "la pista puede quedar sin paso.\"}",
+  "depois": "la pista puede quedar intransitable.\"}"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"cercar\" em espanhol é sitiar ou pôr cerca (título do artigo no JSON-LD)",
+  "antes": "cómo verlos sin cercar al animal",
+  "depois": "cómo verlos sin acorralar al animal"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"l’\" retoma \"l’usage de l’époque\", não a onça",
+  "antes": "La chasse l’a presque fait disparaître ici.",
+  "depois": "La chasse a presque fait disparaître le jaguar ici."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "conselho de vacina com frase quebrada: \"faites-le\" não tem o que retomar",
+  "antes": "contre la fièvre jaune, faites-le au moins dix jours avant.",
+  "depois": "contre la fièvre jaune, faites-vous vacciner au moins dix jours avant le départ."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"jaguar\" é masculino: \"jaguar femelle couché\" (texto alternativo)",
+  "antes": "Jaguar femelle couchée sur la berge",
+  "depois": "Jaguar femelle couché sur la berge"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "falta o objeto de \"chercher\"",
+  "antes": "viennent aussi chercher à Cuiabá.",
+  "depois": "viennent aussi vous chercher à Cuiabá."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"pour juillet à septembre\" não é francês",
+  "antes": "Réservez tôt pour juillet à septembre.",
+  "depois": "Réservez tôt si vous partez entre juillet et septembre."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "a expressão francesa é \"distance de sécurité\"",
+  "antes": "distance sûre",
+  "depois": "distance de sécurité"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"seul\" é \"sozinho\"; a pergunta é \"por conta própria\", e o guia pede para não andar só (HTML)",
+  "antes": "Puis-je y aller seul ?</h3>",
+  "depois": "Puis-je y aller par mes propres moyens ?</h3>"
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"seul\" é \"sozinho\"; a pergunta é \"por conta própria\" (JSON-LD, mesma frase)",
+  "antes": "Puis-je y aller seul ?\"",
+  "depois": "Puis-je y aller par mes propres moyens ?\""
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "grave",
+  "motivo": "regra de saúde ambígua: \"on reste\" não diz que o doente não vai",
+  "antes": "Malade, on reste.",
+  "depois": "Malade, on n’y va pas."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "conselho enfraquecido: sumiu \"sobre o remédio\" contra a malária",
+  "antes": "por debajo de 1.800 metros: consulta a un médico del viajero.",
+  "depois": "por debajo de 1.800 metros: consulta a un médico del viajero sobre la medicación preventiva."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "conselho enfraquecido: sumiu \"sobre o remédio\" contra a malária",
+  "antes": "partout sous 1 800 mètres : voyez un médecin des voyages.",
+  "depois": "partout sous 1 800 mètres : demandez à un médecin des voyages quel traitement préventif prendre."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "ebola: falta o que conferir",
+  "antes": "Revérifiez la semaine du voyage.",
+  "depois": "Revérifiez la situation la semaine du voyage."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"chaleco\" sozinho não diz que é o salva-vidas",
+  "antes": "ponte el chaleco y rechaza",
+  "depois": "ponte el chaleco salvavidas y rechaza"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"gilet\" sozinho não diz que é o salva-vidas",
+  "antes": "mettez le gilet et refusez",
+  "depois": "mettez le gilet de sauvetage et refusez"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"montou o trabalho\"",
+  "antes": "where Jane Goodall set up her work.",
+  "depois": "where Jane Goodall based her work."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"montou o trabalho\"",
+  "antes": "donde Jane Goodall montó su trabajo.",
+  "depois": "donde Jane Goodall instaló su base de trabajo."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"montou o trabalho\"",
+  "antes": "où Jane Goodall installa son travail.",
+  "depois": "où Jane Goodall installa sa base de travail."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"vira sabão\" ao pé da letra",
+  "antes": "the hillsides turn to soap.",
+  "depois": "the hillsides get as slippery as soap."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"vira sabão\" ao pé da letra",
+  "antes": "la ladera se vuelve jabón.",
+  "depois": "la ladera resbala como el jabón."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"vira sabão\" ao pé da letra",
+  "antes": "la pente devient du savon.",
+  "depois": "la pente devient une vraie patinoire."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"pedir cuatro\" não se entende",
+  "antes": "Los otros pueden pedir cuatro, monte arriba.",
+  "depois": "Para los otros pueden hacer falta cuatro, monte arriba."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"ya usadas\" é bota de segunda mão; o português é \"já amaciada\"",
+  "antes": "Botas ya usadas, con buena suela",
+  "depois": "Botas ya domadas, con buena suela"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "a mata \"guarda\" bichos é decalque",
+  "antes": "El bosque aún guarda babuinos",
+  "depois": "El bosque aún alberga babuinos"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque: a urgência começa com uma viagem de barco",
+  "antes": "cualquier urgencia empieza con un barco.",
+  "depois": "cualquier urgencia empieza con un trayecto en barco."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"andan\" parece falar dos guias, e \"pedimos\" é decalque (HTML)",
+  "antes": "pero andan libres. Por eso pedimos dos noches.</p>",
+  "depois": "pero los animales andan libres. Por eso aconsejamos dos noches.</p>"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"andan\" parece falar dos guias, e \"pedimos\" é decalque (JSON-LD, mesma frase)",
+  "antes": "pero andan libres. Por eso pedimos dos noches.\"}",
+  "depois": "pero los animales andan libres. Por eso aconsejamos dos noches.\"}"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"la semana de ir\" é decalque (HTML)",
+  "antes": "antes de comprar y la semana de ir.</p>",
+  "depois": "antes de comprar y la semana del viaje.</p>"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"la semana de ir\" é decalque (JSON-LD, mesma frase)",
+  "antes": "antes de comprar y la semana de ir.\"}",
+  "depois": "antes de comprar y la semana del viaje.\"}"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "o lago \"tem a bilharziose\" não é francês",
+  "antes": "le lac a des hippopotames, des crocodiles et la bilharziose, une maladie",
+  "depois": "dans le lac, il y a des hippopotames, des crocodiles et la bilharziose, une maladie"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque de \"Kigoma tem hotéis\"",
+  "antes": "Kigoma a des hôtels.",
+  "depois": "À Kigoma, on trouve des hôtels."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"repris\" é \"retomado\"; os sacos são recolhidos",
+  "antes": "c’est interdit et repris à l’arrivée",
+  "depois": "ils sont interdits et confisqués à l’arrivée"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"est devenue champs\" não é francês",
+  "antes": "La forêt alentour est devenue champs",
+  "depois": "La forêt alentour a cédé la place aux champs"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "decalque: a urgência começa com uma viagem de barco",
+  "antes": "toute urgence commence par un bateau.",
+  "depois": "toute urgence commence par un trajet en bateau."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"en plus de l’obligatoire\" não é francês",
+  "antes": "en plus de l’obligatoire.",
+  "depois": "en plus de celle qui est obligatoire."
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"ils\" parece falar dos guias, e \"D’où nos deux nuits\" não traz o conselho (HTML)",
+  "antes": "mais ils vont librement. D’où nos deux nuits.</p>",
+  "depois": "mais les animaux se déplacent librement. C’est pourquoi nous conseillons deux nuits.</p>"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"ils\" parece falar dos guias, e \"D’où nos deux nuits\" não traz o conselho (JSON-LD, mesma frase)",
+  "antes": "mais ils vont librement. D’où nos deux nuits.\"}",
+  "depois": "mais les animaux se déplacent librement. C’est pourquoi nous conseillons deux nuits.\"}"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "grave",
+  "motivo": "\"plutôt qu’à essayer\" perde o \"não para nadar\"",
+  "antes": "une piscine naturelle à regarder plutôt qu’à essayer.",
+  "depois": "une piscine naturelle à regarder, pas pour s’y baigner."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "saúde: \"lagoa\" virou \"poça\" ou \"piscina natural\"; os lagos ficaram fora do conselho",
+  "antes": "avoid bathing in rivers and pools.",
+  "depois": "avoid bathing in rivers and lakes."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "saúde: \"lagoa\" virou \"poça\" ou \"piscina natural\"; os lagos ficaram fora do conselho",
+  "antes": "evita bañarte en ríos y pozas.",
+  "depois": "evita bañarte en ríos y lagunas."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "saúde: \"lagoa\" virou \"poça\" ou \"piscina natural\"; os lagos ficaram fora do conselho",
+  "antes": "dans les rivières et les bassins.",
+  "depois": "dans les rivières et les lacs."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "\"la rama de arriba\" é outra coisa; é o galho acima de você",
+  "antes": "aunque esté en la rama de arriba.",
+  "depois": "aunque esté en una rama por encima de ti."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "lê-se que o lugar é mais fácil para os indris, não para vê-los (HTML)",
+  "antes": "is easier for indris. Mantadia is for tall forest and quiet. With two days, do both.</p>",
+  "depois": "is easier for seeing indris. Mantadia is for tall forest and quiet. With two days, do both.</p>"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "en",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "lê-se que o lugar é mais fácil para os indris, não para vê-los (JSON-LD, mesma frase)",
+  "antes": "is easier for indris. Mantadia is for tall forest and quiet. With two days, do both.\"}",
+  "depois": "is easier for seeing indris. Mantadia is for tall forest and quiet. With two days, do both.\"}"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "lê-se que o lugar é mais fácil para o indri, não para vê-lo (HTML)",
+  "antes": "est plus facile pour l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.</p>",
+  "depois": "est plus facile pour voir l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.</p>"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "erro",
+  "motivo": "lê-se que o lugar é mais fácil para o indri, não para vê-lo (JSON-LD, mesma frase)",
+  "antes": "est plus facile pour l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.\"}",
+  "depois": "est plus facile pour voir l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.\"}"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "resumo",
+  "gravidade": "lingua",
+  "motivo": "a mata \"guarda\" e o som \"corre\" são decalques",
+  "antes": "el bosque de Andasibe guarda al indri, el mayor lémur vivo. Canta por la mañana, y el sonido corre kilómetros.",
+  "depois": "el bosque de Andasibe alberga al indri, el mayor lémur vivo. Canta por la mañana, y se oye a kilómetros."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"deben cerrar\" soa como obrigação; é previsão",
+  "antes": "Varias calles del centro de Antananarivo deben cerrar de nuevo el 5 de enero de 2027, por obras.",
+  "depois": "Está previsto que varias calles del centro de Antananarivo cierren de nuevo el 5 de enero de 2027, por obras."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "ingresso de parque é \"entrada\"; \"billete\" é passagem ou nota",
+  "antes": "guía obligatorio, billete encima y no tocar",
+  "depois": "guía obligatorio, llevar la entrada encima y no tocar"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"coche alto\" é decalque",
+  "antes": "Hace falta un coche alto.",
+  "depois": "Hace falta un vehículo con buena altura al suelo."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"véhicule haut\" é decalque",
+  "antes": "Il faut un véhicule haut.",
+  "depois": "Il faut un véhicule à garde au sol élevée."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"refermer\" uma rua não se diz por \"fechar de novo\"",
+  "antes": "doivent refermer le 5 janvier 2027 pour travaux.",
+  "depois": "doivent être de nouveau fermées le 5 janvier 2027 pour travaux."
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"refermer\" uma rua não se diz por \"fechar de novo\" (título da fonte)",
+  "antes": "des rues d’Antananarivo referment le 5 janvier",
+  "depois": "des rues d’Antananarivo de nouveau fermées le 5 janvier"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "fr",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"à une île de là\" não é francês",
+  "antes": "Un volcan actif, à une île de là.",
+  "depois": "Un volcan actif, sur une île voisine."
+ },
+ {
+  "slug": "porto-jofre-jaguars",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"globo\" sozinho se lê como balão (texto alternativo do mapa)",
+  "antes": "Dibujo de un globo, en lugar",
+  "depois": "Dibujo de un globo terráqueo, en lugar"
+ },
+ {
+  "slug": "gombe-chimpanzees",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"globo\" sozinho se lê como balão (texto alternativo do mapa)",
+  "antes": "Dibujo de un globo, en lugar",
+  "depois": "Dibujo de un globo terráqueo, en lugar"
+ },
+ {
+  "slug": "andasibe-indri-lemurs",
+  "lingua": "es",
+  "campo": "corpo",
+  "gravidade": "lingua",
+  "motivo": "\"globo\" sozinho se lê como balão (texto alternativo do mapa)",
+  "antes": "Dibujo de un globo, en lugar",
+  "depois": "Dibujo de un globo terráqueo, en lugar"
+ }
+]
