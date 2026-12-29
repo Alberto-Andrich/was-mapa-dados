@@ -1,9 +1,10 @@
 {
- "at": "2026-12-28T18:35:43Z",
+ "at": "2026-12-29T04:50:24Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 25,
  "dias": {
+  "2026-12-29": 25,
   "2026-12-28": 25,
   "2026-12-27": 92,
   "2026-12-26": 0,
@@ -16,10 +17,209 @@
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
-  "2026-12-16": 39,
-  "2026-12-15": 30
+  "2026-12-16": 39
  },
  "itens": [
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Henrique Morize",
+   "link": "https://was-mirror.webflow.io/explorers/henrique-morize",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Llewellyn Ivor Price",
+   "link": "https://was-mirror.webflow.io/explorers/llewellyn-ivor-price",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Charles Doolittle Walcott",
+   "link": "https://was-mirror.webflow.io/explorers/charles-doolittle-walcott",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Barnum Brown",
+   "link": "https://was-mirror.webflow.io/explorers/barnum-brown",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jules Janssen",
+   "link": "https://was-mirror.webflow.io/explorers/jules-janssen",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Jennifer Clack",
+   "link": "https://was-mirror.webflow.io/explorers/jennifer-clack",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Kathryn Sullivan",
+   "link": "https://was-mirror.webflow.io/explorers/kathryn-sullivan",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "William Lambton",
+   "link": "https://was-mirror.webflow.io/explorers/william-lambton",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ang Rita Sherpa",
+   "link": "https://was-mirror.webflow.io/explorers/ang-rita-sherpa",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Yeda Pessoa de Castro",
+   "link": "https://was-mirror.webflow.io/explorers/yeda-pessoa-de-castro",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Kamoya Kimeu",
+   "link": "https://was-mirror.webflow.io/explorers/kamoya-kimeu",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Mary Leakey",
+   "link": "https://was-mirror.webflow.io/explorers/mary-leakey",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Sydney Parkinson",
+   "link": "https://was-mirror.webflow.io/explorers/sydney-parkinson",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Luigi Balugani",
+   "link": "https://was-mirror.webflow.io/explorers/luigi-balugani",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Shaikh Zain ud-Din",
+   "link": "https://was-mirror.webflow.io/explorers/shaikh-zain-ud-din",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Govindoo",
+   "link": "https://was-mirror.webflow.io/explorers/govindoo",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Kawahara Keiga",
+   "link": "https://was-mirror.webflow.io/explorers/kawahara-keiga",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "John Sakeouse",
+   "link": "https://was-mirror.webflow.io/explorers/john-sakeouse",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "José Joaquim Freire",
+   "link": "https://was-mirror.webflow.io/explorers/jose-joaquim-freire",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Elizabeth Gould",
+   "link": "https://was-mirror.webflow.io/explorers/elizabeth-gould",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Adela Breton",
+   "link": "https://was-mirror.webflow.io/explorers/adela-breton",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Heróis Invisíveis",
+   "titulo": "Frances Anne Hopkins",
+   "link": "https://was-mirror.webflow.io/explorers/frances-anne-hopkins",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Duelo de ideias",
+   "titulo": "Duelo de ideias 49 duelos novos, total de 100",
+   "link": "https://was-mirror.webflow.io/duel-of-ideas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Aventureiros WAS",
+   "titulo": "Celso Cavallini",
+   "link": "https://was-mirror.webflow.io/aventureiros-e-exploradores/celso-cavallini",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-29T12:00-03:00",
+   "hora": false,
+   "secao": "Mapa da aventura",
+   "titulo": "Camada Grandes reportagens, 17 reportagens e 117 lugares",
+   "link": "https://was-mirror.webflow.io/world/adventure-map",
+   "publicado": false
+  },
   {
    "t": "2026-12-28T12:00-03:00",
    "hora": false,
@@ -138,206 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Alexander Kellas",
    "link": "https://was-mirror.webflow.io/explorers/alexander-kellas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Anna Curtenius Roosevelt",
-   "link": "https://was-mirror.webflow.io/explorers/anna-curtenius-roosevelt",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Betty Meggers",
-   "link": "https://was-mirror.webflow.io/explorers/betty-meggers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Max Uhle",
-   "link": "https://was-mirror.webflow.io/explorers/max-uhle",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Elisha Kent Kane",
-   "link": "https://was-mirror.webflow.io/explorers/elisha-kent-kane",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Isaac Israel Hayes",
-   "link": "https://was-mirror.webflow.io/explorers/isaac-israel-hayes",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "George W",
-   "link": "https://was-mirror.webflow.io/explorers/george-w-de-long",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ben Finney",
-   "link": "https://was-mirror.webflow.io/explorers/ben-finney",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "J Harlen Bretz",
-   "link": "https://was-mirror.webflow.io/explorers/j-harlen-bretz",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Aventureiros WAS",
-   "titulo": "Silvio Martins",
-   "link": "https://was-mirror.webflow.io/aventureiros-e-exploradores/silvio-martins",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-28T12:00-03:00",
-   "hora": false,
-   "secao": "Duelo de ideias",
-   "titulo": "Entrada e 6 duelos",
-   "link": "https://was-mirror.webflow.io/duel-of-ideas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Faxian",
-   "link": "https://was-mirror.webflow.io/explorers/faxian",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ibn Fadlan",
-   "link": "https://was-mirror.webflow.io/explorers/ibn-fadlan",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Ibn Jubayr",
-   "link": "https://was-mirror.webflow.io/explorers/ibn-jubayr",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Enrique de Malaca",
-   "link": "https://was-mirror.webflow.io/explorers/enrique-of-malacca",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Isabel Barreto",
-   "link": "https://was-mirror.webflow.io/explorers/isabel-barreto",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nobu Shirase",
-   "link": "https://was-mirror.webflow.io/explorers/nobu-shirase",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Naomi Uemura",
-   "link": "https://was-mirror.webflow.io/explorers/naomi-uemura",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Teresa da Baviera",
-   "link": "https://was-mirror.webflow.io/explorers/therese-of-bavaria",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "João Ribeiro de Barros",
-   "link": "https://was-mirror.webflow.io/explorers/joao-ribeiro-de-barros",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Aida de Acosta",
-   "link": "https://was-mirror.webflow.io/explorers/aida-de-acosta",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Tom Crean",
-   "link": "https://was-mirror.webflow.io/explorers/tom-crean",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Octavie Coudreau",
-   "link": "https://was-mirror.webflow.io/explorers/octavie-coudreau",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Curt Nimuendajú",
-   "link": "https://was-mirror.webflow.io/explorers/curt-nimuendaju",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Manuel Urbano da Encarnação",
-   "link": "https://was-mirror.webflow.io/explorers/manuel-urbano-da-encarnacao",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-27T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Luiz Thomaz Reis",
-   "link": "https://was-mirror.webflow.io/explorers/luiz-thomaz-reis",
    "publicado": false
   }
  ]
