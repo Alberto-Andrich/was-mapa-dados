@@ -74,3 +74,4 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 
 - 27/12/2026, 23h27 (painel do Webflow, print do Alberto): total do ciclo 266 GB (limite 50); pico 37,72 GB em 15/12; **27/12: 341 MB**. Curva reta desde 23/12 (fotos e cópia das páginas na Cloudflare). Neste ritmo, ~10 GB por mês. Pedir novo print em 2/1.
 - 28/12, 15h30: Duelo de ideias entrou com texto servido pelo Worker, 4 línguas, título e descrição próprios, imagem de compartilhamento, busca, RSS e ligação nos dois sentidos com o Tribunal. Amostra da mesma categoria: Encontros (faltava na busca e no RSS; corrigido) e Tribunal.
+- **28/12/2026, 21h19 (tela do Webflow, no computador):** 448,28 MB no dia até 21h19, com muitas publicações; acumulado 266,44 GB (532% de 50 GB); média 10,25 GB por dia, puxada por 15/12 (37,72 GB). Novembro ficou perto de 38 GB: dezembro é o 1º mês acima. O ciclo que decide é 4/1 a 3/2.
