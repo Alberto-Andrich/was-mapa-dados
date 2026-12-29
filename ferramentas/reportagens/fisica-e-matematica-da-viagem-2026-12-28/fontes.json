@@ -1,0 +1,499 @@
+[
+ {
+  "id": "aps",
+  "cap": 1,
+  "n": "APS News, Eratosthenes Measures the Earth (2006)",
+  "u": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "walkup",
+  "cap": 1,
+  "n": "Newlyn Walkup, Eratosthenes and the Mystery of the Stades (MAA, 2005)",
+  "u": "https://old.maa.org/sites/default/files/images/upload_library/46/HOMSIGMAA/2005-Walkup.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "carman",
+  "cap": 1,
+  "n": "Christián Carman e James Evans, The Two Earths of Eratosthenes",
+  "u": "https://ri.conicet.gov.ar/bitstream/11336/38327/2/CONICET_Digital_Nro.a6db181f-57bb-4d07-a9e4-d8179e31d0c0_A.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "biruni",
+  "cap": 1,
+  "n": "That’s Maths, Al-Biruni and the Size of the Earth (2021)",
+  "u": "https://thatsmaths.com/2021/06/10/al-biruni-and-the-size-of-the-earth",
+  "lida": "aberta"
+ },
+ {
+  "id": "birgeo",
+  "cap": 1,
+  "n": "GeoGebra, Biruni’s measurement near Nandana Fort",
+  "u": "https://www.geogebra.org/material/show/id/7159",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "mestre",
+  "cap": 2,
+  "n": "Torre do Tombo, Carta de Mestre João a D. Manuel I (1500)",
+  "u": "https://antt.dglab.gov.pt/wp-content/uploads/sites/17/2014/08/Carta-Mestre-Joao.pdf",
+  "lida": "aberta"
+ },
+ {
+  "id": "faras",
+  "cap": 2,
+  "n": "Wikipedia, João Faras",
+  "u": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Faras",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "standrews",
+  "cap": 2,
+  "n": "MacTutor, English attack on the Longitude Problem",
+  "u": "https://mathshistory.st-andrews.ac.uk/HistTopics/Longitude2/",
+  "lida": "aberta"
+ },
+ {
+  "id": "rmg",
+  "cap": 2,
+  "n": "Royal Museums Greenwich, Who was John Harrison?",
+  "u": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem",
+  "lida": "aberta"
+ },
+ {
+  "id": "navyau",
+  "cap": 2,
+  "n": "Naval Historical Society of Australia, Longitude and Chronometers of the 18th Century",
+  "u": "https://navyhistory.au/longitude-and-chronometers-of-the-18th-century/4/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "edwards",
+  "cap": 2,
+  "n": "Colonial Williamsburg, The story of Mary Edwards",
+  "u": "https://colonialwilliamsburg.org/learn/deep-dives/woman-computer",
+  "lida": "aberta"
+ },
+ {
+  "id": "ludlow",
+  "cap": 2,
+  "n": "Open Plaques, Mary Edwards, Ludlow",
+  "u": "https://openplaques.org/people/24456",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "whe",
+  "cap": 2,
+  "n": "World History Encyclopedia, John Harrison e o H4",
+  "u": "https://worldhistory.org/article/2197",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "finney",
+  "cap": 3,
+  "n": "Ben Finney, 1976: Hawai‘i to Tahiti and Back (Polynesian Voyaging Society)",
+  "u": "https://archive.hokulea.com/holokai/1976/ben_finney.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "pbs",
+  "cap": 3,
+  "n": "PBS, Wayfinders: Hokule’a",
+  "u": "https://www.pbs.org/wayfinders/polynesian8.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "smith",
+  "cap": 3,
+  "n": "Smithsonian Magazine, Resurrecting the Lost Art of Wave Piloting (2016)",
+  "u": "https://www.smithsonianmag.com/arts-culture/science-and-tradition-are-resurrecting-lost-art-wave-piloting-180958005/",
+  "lida": "aberta"
+ },
+ {
+  "id": "kamalu",
+  "cap": 3,
+  "n": "National Geographic, a viagem de Lehua Kamalu (2022)",
+  "u": "https://www.nationalgeographic.com/history/article/woman-navigated-3000-mile-pacific-voyage-without-maps-technology",
+  "lida": "aberta"
+ },
+ {
+  "id": "euler",
+  "cap": 4,
+  "n": "On the Marinus-Ptolemy and Delisle-Euler conical maps (arXiv, 2025)",
+  "u": "https://arxiv.org/pdf/2503.22694",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "gauss",
+  "cap": 4,
+  "n": "Wikipedia, Theorema Egregium",
+  "u": "https://en.wikipedia.org/wiki/Theorema_Egregium",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "mercator",
+  "cap": 4,
+  "n": "Encyclopedia EBSCO, Mercator Publishes His World Map",
+  "u": "https://www.ebsco.com/research-starters/history/mercator-publishes-his-world-map",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "greenland",
+  "cap": 4,
+  "n": "União Europeia, Data visualisation guide: map projections",
+  "u": "https://data.europa.eu/apps/data-visualisation-guide/map-projections",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nunes",
+  "cap": 4,
+  "n": "W. G. L. Randles, Pedro Nunes’ Discovery of the Loxodromic Curve (1997)",
+  "u": "https://cambridge.org/core/journals/journal-of-navigation/article/pedro-nunes-discovery-of-the-loxodromic-curve-1537-how-portuguese-sailors-in-the-early-sixteenth-century-navigating-with-globes-had-failed-to-solve-the-difficulties-encountered-with-the-plane-chart/55968206D6525C680EC7B398F451CCEA",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "gpsw",
+  "cap": 4,
+  "n": "GPS World, Peak XV: The framework that measured Mount Everest",
+  "u": "https://www.gpsworld.com/peak-xv-the-framework-that-measured-mount-everest/",
+  "lida": "aberta"
+ },
+ {
+  "id": "hj",
+  "cap": 4,
+  "n": "Himalayan Journal 17, Mount Everest: its name and height",
+  "u": "https://www.himalayanclub.org/hj/17/14/mount-everest-its-name-and-height/",
+  "lida": "aberta"
+ },
+ {
+  "id": "wire",
+  "cap": 4,
+  "n": "The Wire Science, Radhanath Sikdar e o pico XV",
+  "u": "https://science.thewire.in/?p=461875",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "natgeo",
+  "cap": 4,
+  "n": "National Geographic, How do you measure Everest? (2020)",
+  "u": "https://www.nationalgeographic.com/science/article/remeasuring-mount-everest-the-worlds-tallest-mountain",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "kathmandu",
+  "cap": 4,
+  "n": "The Kathmandu Post, Mount Everest is 8,848.86 metres tall (2020)",
+  "u": "https://kathmandupost.com/national/2020/12/08/it-s-official-mount-everest-is-8-848-86-metres-tall",
+  "lida": "aberta"
+ },
+ {
+  "id": "unsw",
+  "cap": 5,
+  "n": "Universidade de Nova Gales do Sul, The physics of sailing",
+  "u": "https://www.phys.unsw.edu.au/~jw/sailing.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "aipsail",
+  "cap": 5,
+  "n": "Bryon Anderson, The physics of sailing (Physics Today, 2008)",
+  "u": "https://physicstoday.aip.org/features/the-physics-of-sailing",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "penn",
+  "cap": 5,
+  "n": "Penn Museum, Marshall Islands Cartography",
+  "u": "https://www.penn.museum/sites/expedition/marshall-islands-cartography/",
+  "lida": "aberta"
+ },
+ {
+  "id": "jangada",
+  "cap": 5,
+  "n": "Encyclopedia.com, Jangada",
+  "u": "https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/jangada",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "bolina",
+  "cap": 5,
+  "n": "Wikipedia, Jangada",
+  "u": "https://en.wikipedia.org/wiki/Jangada",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "cimi",
+  "cap": 5,
+  "n": "Cimi, indígenas brasileiros e a influência da Lua nas marés (2009)",
+  "u": "https://cimi.org.br/?p=29016",
+  "lida": "aberta"
+ },
+ {
+  "id": "tupinamba",
+  "cap": 5,
+  "n": "Flávia Lima e Ildeu Moreira, Tradições astronômicas tupinambás",
+  "u": "https://rbhciencia.emnuvens.com.br/rsbhc/article/download/566/493/1005",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "marcos",
+  "cap": 5,
+  "n": "Douglas Paschoaleti, modelagem da Baía de São Marcos (USP, 2023)",
+  "u": "https://www.teses.usp.br/teses/disponiveis/21/21135/tde-22062023-152830/publico/Dissertacao_Paschoaleti_Douglas_Corrigida.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "munk",
+  "cap": 5,
+  "n": "Time, Walter Munk (2017)",
+  "u": "https://time.com/4989453/walter-munk-surfing-birthday",
+  "lida": "aberta"
+ },
+ {
+  "id": "mcgill",
+  "cap": 6,
+  "n": "Universidade McGill, Archimedes’ principle",
+  "u": "https://mcgill.ca/oss/node/9042",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "navytec",
+  "cap": 6,
+  "n": "Museu da Marinha dos EUA, Trieste: A Balancing Act",
+  "u": "https://history.navy.mil/content/history/museums/nmusn/explore/prior-exhibits/2020/trieste/technology.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "navy",
+  "cap": 6,
+  "n": "Marinha dos EUA, Trieste and the First Dive to Deepest Part of the Oceans",
+  "u": "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "earthmag",
+  "cap": 6,
+  "n": "Earth Magazine, Humans reach the deepest point on Earth",
+  "u": "https://www.earthmagazine.org/article/benchmarks-january-23-1960-humans-reach-deepest-point-earth/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "wadeep",
+  "cap": 6,
+  "n": "WorldAtlas, The Deepest Point in the Ocean",
+  "u": "https://www.worldatlas.com/oceans/the-deepest-point-in-the-ocean.html",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "sullivan",
+  "cap": 6,
+  "n": "Guinness World Records, First woman to reach the Challenger Deep",
+  "u": "https://www.guinnessworldrecords.com/world-records/629170-first-woman-to-reach-the-challenger-deep",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "perier",
+  "cap": 6,
+  "n": "Linda Hall Library, Florin Périer",
+  "u": "https://www.lindahall.org/about/news/scientist-of-the-day/florin-perier",
+  "lida": "aberta"
+ },
+ {
+  "id": "fitz",
+  "cap": 6,
+  "n": "Martin Goodman, The high-altitude research of Mabel Purefoy FitzGerald (2014)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4321126",
+  "lida": "aberta"
+ },
+ {
+  "id": "pizzo",
+  "cap": 6,
+  "n": "John B. West, Everest Climbing without O’s (NOVA, PBS)",
+  "u": "https://dipsy.pbs.org/wgbh/nova/everest/exposure/without.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "siple",
+  "cap": 6,
+  "n": "Anchorage Daily News, Where did wind chill factors come from? (2024)",
+  "u": "https://adn.com/alaska-life/2024/01/21/where-did-wind-chill-factors-come-from",
+  "lida": "aberta"
+ },
+ {
+  "id": "weather",
+  "cap": 6,
+  "n": "The Weather Channel, Old wind chill, new wind chill",
+  "u": "https://weather.com/storms/winter/news/old-wind-chill-new-wind-chill-20140106",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "nps",
+  "cap": 6,
+  "n": "National Park Service, Caribou Skin Clothing",
+  "u": "https://www.nps.gov/gaar/learn/historyculture/caribou-skin-clothing.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "caribu",
+  "cap": 6,
+  "n": "Oakes e outros, Comparison of traditional and manufactured cold weather ensembles (1995)",
+  "u": "https://int-res.com/abstracts/cr/v05/n1/p83-90",
+  "lida": "aberta"
+ },
+ {
+  "id": "haenyeo",
+  "cap": 6,
+  "n": "Joo-Young Lee e outros, Cold adaptation, aging, and Korean women divers haenyeo (2017)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549283",
+  "lida": "aberta"
+ },
+ {
+  "id": "fapesp",
+  "cap": 7,
+  "n": "Pesquisa Fapesp, Proezas de um padre voador",
+  "u": "https://revistapesquisa.fapesp.br/proezas-de-um-padre-voador/",
+  "lida": "aberta"
+ },
+ {
+  "id": "fai",
+  "cap": 7,
+  "n": "FAI, 90 anos do voo de Auguste Piccard (2021)",
+  "u": "https://fai.org/node/189584",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "jeannette",
+  "cap": 7,
+  "n": "Guinness World Records, Jeannette Piccard (2026)",
+  "u": "https://www.guinnessworldrecords.com/news/2026/3/jeannette-piccard-the-first-woman-in-the-stratosphere",
+  "lida": "aberta"
+ },
+ {
+  "id": "universalis",
+  "cap": 7,
+  "n": "Encyclopædia Universalis, Histoire de l’aviation",
+  "u": "https://www.universalis.fr/encyclopedie/aviation-histoire-de-l-aviation/2-de-1906-a-1914/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "fai06",
+  "cap": 7,
+  "n": "FAI, 12 November 1906: The first flight by Santos-Dumont",
+  "u": "https://old.fai.org/news/31942-FAI-News-17-06",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "iss",
+  "cap": 8,
+  "n": "Space Daily, a queda contínua da Estação Espacial, com dados da NASA",
+  "u": "https://spacedaily.com/t-the-international-space-station-is-not-held-up-by-rockets-it-is-falling-constantly-in-a-precise-arc-that-matches-the-curvature-of-earth-a-controlled-fall-that-has-continued-without-interru/",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "issinfo",
+  "cap": 8,
+  "n": "ISS Info, Why Its Orbit, Altitude and Speed Constantly Change",
+  "u": "https://issinfo.net/blog/tracking-the-iss-why-its-orbit-altitude-and-speed-constantly-change",
+  "lida": "aberta"
+ },
+ {
+  "id": "reentry",
+  "cap": 8,
+  "n": "ScienceABC, How do spacecraft return to Earth without burning up?",
+  "u": "https://www.scienceabc.com/nature/universe/how-do-spacecraft-return-to-earth-without-burning-up.html",
+  "lida": "aberta"
+ },
+ {
+  "id": "allen",
+  "cap": 8,
+  "n": "H. Julian Allen, The Aerodynamic Heating of Atmosphere Entry Vehicles (NASA, 1964)",
+  "u": "https://ntrs.nasa.gov/api/citations/19640013352/downloads/19640013352.pdf",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "johnson",
+  "cap": 8,
+  "n": "IEEE Spectrum, Katherine Johnson",
+  "u": "https://spectrum.ieee.org/katherine-johnson-the-hidden-figures-mathematician-who-got-astronaut-john-glenn-into-space",
+  "lida": "aberta"
+ },
+ {
+  "id": "npsjohnson",
+  "cap": 8,
+  "n": "National Park Service, Places of Hidden Figures",
+  "u": "https://home.nps.gov/articles/000/places-of-hidden-figures.htm",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "pogge",
+  "cap": 8,
+  "n": "Richard Pogge, GPS and Relativity (Universidade Estadual de Ohio)",
+  "u": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+  "lida": "aberta"
+ },
+ {
+  "id": "ashby",
+  "cap": 8,
+  "n": "Neil Ashby, Relativity in the Global Positioning System (2003)",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "ieeewest",
+  "cap": 8,
+  "n": "IEEE Spectrum, Gladys West",
+  "u": "https://spectrum.ieee.org/gladys-west-hidden-figure-gps",
+  "lida": "aberta"
+ },
+ {
+  "id": "gwest",
+  "cap": 8,
+  "n": "The Irish Times, Gladys West obituary (2026)",
+  "u": "https://www.irishtimes.com/obituaries/2026/02/14/gladys-west-obituary-gifted-mathematician-who-helped-develop-gps",
+  "lida": "aberta"
+ },
+ {
+  "id": "nasaearth",
+  "cap": 8,
+  "n": "NASA Earth Observatory, New View of the Deepest Trench",
+  "u": "https://science.nasa.gov/earth/earth-observatory/new-view-of-the-deepest-trench-77640",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "tupaia",
+  "cap": 9,
+  "n": "Universidade de Potsdam, Tupaia’s Map (Eckstein e Schwarz)",
+  "u": "https://uni-potsdam.de/en/iaa-alc/tupaias-map",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "knowable",
+  "cap": 9,
+  "n": "Knowable Magazine, Reading a Pacific navigator’s mysterious map (2021)",
+  "u": "https://knowablemagazine.org/article/society/2021/reading-pacific-navigators-mysterious-map",
+  "lida": "trecho da busca"
+ },
+ {
+  "id": "dilep",
+  "cap": 9,
+  "n": "Parallel paths across the Pacific: the dilep in Marshallese navigation (arXiv, 2018)",
+  "u": "https://arxiv.org/pdf/1802.09151",
+  "lida": "aberta"
+ },
+ {
+  "id": "sciam",
+  "cap": 9,
+  "n": "Scientific American, No One Can Explain Why Planes Stay in the Air (2020)",
+  "u": "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/",
+  "lida": "aberta"
+ },
+ {
+  "id": "draupner",
+  "cap": 9,
+  "n": "Universidade de Oxford, On the crest of a freak wave",
+  "u": "https://ox.ac.uk/node/14428",
+  "lida": "aberta"
+ }
+]

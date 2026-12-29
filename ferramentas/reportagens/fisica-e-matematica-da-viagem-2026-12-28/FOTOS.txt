@@ -1,0 +1,74 @@
+# Fotos da reportagem (28/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Todas livres; a página de cada arquivo foi lida em 28/12/2026. Só os nomes, para a fila: montagem/lista-leves.txt
+
+[capa]
+arquivo: Hokule'a.jpg
+página: https://commons.wikimedia.org/wiki/File:Hokule'a.jpg
+crédito: Phil Uhl, 1976 / Wikimedia Commons, CC BY-SA 3.0
+original: 1728 x 1152
+chave: Hokule_a-cdf28120
+já no repositório: 1600, 800
+
+[eratostenes]
+arquivo: Eratosthenes Teaching in Alexandria (Bernardo Strozzi, Montreal).jpg
+página: https://commons.wikimedia.org/wiki/File:Eratosthenes_Teaching_in_Alexandria_(Bernardo_Strozzi,_Montreal).jpg
+crédito: Bernardo Strozzi, 1635 / Wikimedia Commons, domínio público
+original: 1070 x 856
+chave: Eratosthenes_Teaching_in_Alexandria__Bernardo_Strozzi__Montr-234a8b0b
+já no repositório: 1600
+
+[h4]
+arquivo: Harrison H4 chronometer.jpg
+página: https://commons.wikimedia.org/wiki/File:Harrison_H4_chronometer.jpg
+crédito: Colonel Warden, 2009 / Wikimedia Commons, CC BY-SA 3.0
+original: 1102 x 1390
+chave: Harrison_H4_chronometer-73f346a4
+já no repositório: 1600, 800
+
+[mattang]
+arquivo: (Marshall Islands stick chart, Mattang type). LOC 2010586180.jpg
+página: https://commons.wikimedia.org/wiki/File:(Marshall_Islands_stick_chart,_Mattang_type)._LOC_2010586180.jpg
+crédito: autor desconhecido, década de 1920, Biblioteca do Congresso / Wikimedia Commons, domínio público
+original: 14174 x 11334
+chave: _Marshall_Islands_stick_chart__Mattang_type___LOC_2010586180-269c2eb7
+já no repositório: 1600, 800
+
+[everest]
+arquivo: Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg
+página: https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg
+crédito: Luca Galuzzi, 2006 / Wikimedia Commons, CC BY-SA 2.5
+original: 2000 x 1333
+chave: Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977
+já no repositório: 1600, 800
+
+[trieste]
+arquivo: Bathyscaphe Trieste.jpg
+página: https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste.jpg
+crédito: autor desconhecido, 1958 ou 1959 / Wikimedia Commons, domínio público
+original: 5665 x 4560
+chave: Bathyscaphe_Trieste-ef2f14b
+já no repositório: 1600
+
+[14bis]
+arquivo: 14-bis de Alberto Santos Dumont.jpg
+página: https://commons.wikimedia.org/wiki/File:14-bis_de_Alberto_Santos_Dumont.jpg
+crédito: Jules Beau, 1906 / Wikimedia Commons, domínio público
+original: 2632 x 1814
+chave: 14-bis_de_Alberto_Santos_Dumont-2082cf19
+já no repositório: 1600, 800
+
+[capsula]
+arquivo: Gagarin Capsule.jpg
+página: https://commons.wikimedia.org/wiki/File:Gagarin_Capsule.jpg
+crédito: SiefkinDR, 2010 / Wikimedia Commons, CC BY-SA 3.0
+original: 800 x 600
+chave: Gagarin_Capsule-ec7bb761
+já no repositório: 1600, 800
+
+[katherine]
+arquivo: Katherine Johnson at NASA, in 1966.jpg
+página: https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg
+crédito: NASA, 1966, restauração de Adam Cuerden / Wikimedia Commons, domínio público
+original: 3173 x 4000
+chave: Katherine_Johnson_at_NASA__in_1966-3aecafd0
+já no repositório: não, gerar
