@@ -950,3 +950,21 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - PERGUNTA 28/12, 22h55: quarta coluna do menu "A WAS": sugestão "Programas" (Adventure Crossroads, WAS Lives, WAS na Escola, WAS Science, WAS History, WAS Culture, WAS Sentinel, WAS Conservation), levando às partes de "O que fazemos".
 - 28/12, 23h02: **Desenhos: chegar a MAIS DE 500 obras.** Nome novo: ele gosta de "Desenhos, pinturas e ilustrações" ("se der para colocar, vai ser bom") e pediu sugestão. Tem de ser um nome que as pessoas entendam e queiram ver.
 - 28/12, 23h03: Filmes, séries e vídeos: ele quer uma imagem (tela ou prévia) em cada cartão, já que o visitante vai assistir na fonte.
+
+## 28/12/2026, 23h31 (mensagem da noite; ele foi dormir e responde de manhã)
+- CAP: a presidência do Silvio Martins foi de 1998 a 2000 (dois anos, um mandato).
+- Reportagens: pôr no espelho a do universo (primeiros elementos) para ele e o Marcos Palhares verem; Marcos vai olhar também a da origem da vida. Aspecto visual das cinco aprovado ("não estou lendo, só vendo"). Biólogo, paleontólogo e linguista: ele procura amanhã.
+- "Línguas em contato" vai também para o mapa da voz.
+- Mestres: começar a trabalhar a figura dos mestres (Eratóstenes, Galileu, Carl Sagan, Feynman, Brian Cox, cosmologia e astrofísica). Silvio Martins também entra em Mestres.
+- Aconcágua: altitude "segundo o piloto", perfeito.
+- Duelos: chegar a 100.
+- Grande reportagem dos navios HMS: já devia ter dado lugar a uma nova; conferir e ajustar.
+- Waldemar, Danilo e Luah não viram exploradores por enquanto. Marcio Lisa e Ruver só fotógrafos por enquanto.
+- LIMPEZA DO GITHUB: só depois da ordem expressa dele. Lembrar de manhã. Os chats seguem trabalhando.
+- A WAS no menu: quarta coluna "Programas", aprovada.
+- Exploradores citados nas novas reportagens: levantar; quem não estiver no site precisa entrar.
+- Página: "Desenhos, pinturas e ilustrações" aprovado; explicar na página a diferença entre desenho, pintura, gravura e ilustração. Artistas sem grande projeção podem entrar em Heróis invisíveis.
+- Nova grande reportagem: exploração espacial, das primeiras ideias aos dias de hoje (foguetes, satélites, SpaceX, Starlink, novas propulsões, Alcubierre, sondas, luas, exoplanetas), com infográficos.
+- Filmes: imagem do próprio filme quando livre; a ilustrativa deve ter o estilo da época do filme (preto e branco se for antigo). Preparar os pedidos às emissoras.
+- Trabalhar a noite toda sem parar; o que depender dele vai para o fim da fila com pergunta anotada. Acessos a sites pré-aprovados; se o aplicativo pedir algo, anotar e seguir.
+- Celso Cavallini: publicar o perfil assim que a Conta 2 devolver.
