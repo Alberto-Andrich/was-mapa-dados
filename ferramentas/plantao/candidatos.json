@@ -1,25 +1,121 @@
 {
- "gerado": "2026-12-29T03:07+00:00",
+ "gerado": "2026-12-29T12:54+00:00",
  "status": {
-  "sd-sci": "ok 34 de 60",
-  "sd-env": "ok 24 de 60",
+  "sd-sci": "ok 32 de 60",
+  "sd-env": "ok 22 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 24 de 32",
+  "mongabay": "ok 21 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 21 de 30",
-  "divemag": "ok 8 de 10",
+  "deeperblue": "ok 20 de 30",
+  "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 2 de 15",
-  "explorersweb": "ok 17 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "explorersweb": "ok 18 de 63",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "87446d46a3",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+   "link": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+   "data": "2026-12-29T12:06:25+00:00",
+   "desc": "AREIA BRANCA, Brazil — Dozens of wind turbines nearly surround traditional fishing communities on the outskirts of Areia Branca, a coastal town in Brazil’s Rio Grande do Norte state. That encirclement could become complete if offshore wind farms move forward: Three large projects are awaiting environmental licensing to install around 400 turbines out at sea, […]",
+   "img": ""
+  },
+  {
+   "id": "7dc4f16a01",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Turtle City – why chelonians thrive on Bonaire’s wild east coast",
+   "link": "https://divemagazine.com/scuba-diving-travel/turtle-city-bonaire-east-coast",
+   "data": "2026-12-29T10:00:00+00:00",
+   "desc": "Writer and photographer Rachel Plunkett on why Bonaire is home to some of the Caribbean’s most important turtle habitats The post Turtle City – why chelonians thrive on Bonaire’s wild east coast appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "fd3ef88de4",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Mongabay’s most-read Southeast Asia stories of 2026",
+   "link": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+   "data": "2026-12-29T09:12:42+00:00",
+   "desc": "Community-led conservation dominated in Mongabay’s most-read stories from Southeast Asia in 2026, including Thai villagers turning a recovering herd of banteng, a rare wild cattle species, into an ecotourism livelihood; and volunteers in Singapore and Malaysia’s Penang state helping endangered langurs cross roads on rope and canopy bridges that reconnect fragmented forest patches. In Indonesia, […]",
+   "img": ""
+  },
+  {
+   "id": "3fefd96896",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Watch Mongabay’s top videos of 2026",
+   "link": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+   "data": "2026-12-29T08:30:31+00:00",
+   "desc": "From a West African deity protecting mangroves, to a British island rebuilding its wildlife, Mongabay’s video team traveled the world this year to tell stories of people and communities working together to protect nature. Our standout videos took viewers from Patagonia to the forests of Central Africa and the islands of Indonesia, highlighting the people, […]",
+   "img": ""
+  },
+  {
+   "id": "d2b4c222e4",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #2 - Kayaking Solo Kamchatka-Bering Strait",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-2-kayaking-solo-kamchatka-bering-strait/",
+   "data": "2026-12-29T08:00:02+00:00",
+   "desc": "Even for an experienced kayak guide, paddling for 124 days along a wilderness coastline and dealing with hundreds of brown bears was a big step up.",
+   "img": ""
+  },
+  {
+   "id": "3035d8a744",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "data": "2026-12-29T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+   "img": ""
+  },
+  {
+   "id": "9dbf9ecb5c",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Counting Down to 2027: Three",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+   "data": "2026-12-29T05:00:00+00:00",
+   "desc": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+   "img": ""
+  },
+  {
+   "id": "93d446ebe2",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Mongabay mercury contamination series wins top Brazilian journalism award",
+   "link": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
+   "data": "2026-12-29T04:59:48+00:00",
+   "desc": "A Mongabay investigation that mapped mercury contamination across three connected Amazonian river systems — the Madeira River in Brazil, Madre de Dios in Peru, and Beni in Bolivia — has won first place at a major journalism prize in Brazil. The 68th ARI/Banrisul Journalism Award ceremony, held Dec. 16, recognized the series “The threat of […]",
+   "img": ""
+  },
   {
    "id": "908e78fe7a",
    "feed": "mongabay",
@@ -717,42 +813,6 @@
    "img": ""
   },
   {
-   "id": "d71c540e49",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "New spider species in Thailand camouflages itself with a thick coat of soil",
-   "link": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
-   "data": "2026-12-24T14:59:44+00:00",
-   "desc": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at different instars [life stage between molts] that are wearing […]",
-   "img": ""
-  },
-  {
-   "id": "860c1820a7",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Botanists discover a new tree species and reclassify another in China",
-   "link": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-   "data": "2026-12-24T14:47:29+00:00",
-   "desc": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct flowers, according to the study authors. The species name wuana pays tribute to […]",
-   "img": ""
-  },
-  {
-   "id": "76bff684f7",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-   "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
-   "data": "2026-12-24T14:13:48+00:00",
-   "desc": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver […]",
-   "img": ""
-  },
-  {
    "id": "4d0750278c",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -774,18 +834,6 @@
    "link": "https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/",
    "data": "2026-12-24T12:19:14+00:00",
    "desc": "The West Ridge route on Everest is not only a significant problem in mountaineering -- it can also become a diplomatic problem that affects future climbers.",
-   "img": ""
-  },
-  {
-   "id": "2d556a593b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Human-made noise changes 80% of species studied, analysis finds",
-   "link": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
-   "data": "2026-12-24T11:41:40+00:00",
-   "desc": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in Science, researchers at Queen’s University […]",
    "img": ""
   },
   {
@@ -813,18 +861,6 @@
    "img": ""
   },
   {
-   "id": "678f81bc44",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-   "data": "2026-12-24T10:00:00+00:00",
-   "desc": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-   "img": ""
-  },
-  {
    "id": "908b32f2bf",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -834,18 +870,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-7-ragazzo-rope-solos-patagonias-riders-on-the-storm/",
    "data": "2026-12-24T08:00:13+00:00",
    "desc": "Stefano Ragazzo did the first rope-solo of 'Riders On the Storm' on Patagonia's Torres del Paine. And that was just the beginning.",
-   "img": ""
-  },
-  {
-   "id": "80bf05ecf1",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
-   "link": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
-   "data": "2026-12-24T05:44:08+00:00",
-   "desc": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial […]",
    "img": ""
   },
   {
@@ -862,14 +886,14 @@
   },
   {
    "id": "6d938dfcbf",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "titulo": "A Christmas Tree Star Cluster in X-Rays",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
    "data": "2026-12-24T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+   "desc": "Explanation: Many lights on the Christmas Tree Star Cluster shine in X-rays . The featured image shows in false color - green, in this case - interstellar gas and dust of the star forming region NGC 2264 , in the constellation of Monoceros , the Unicorn . The colorful ornaments on the tree are young stars with ages from about one to five million years that were observed with NASA 's Chandra X-ray Observatory . (For a",
    "img": ""
   },
   {
@@ -882,18 +906,6 @@
    "link": "https://gripped.com/news/canadian-chic-scott-worked-with-clint-eastwood-on-the-eiger-sanction/",
    "data": "2026-12-24T02:35:55+00:00",
    "desc": "Order of Canada recipient, Chic Scott, worked behind the scenes with the safety crew and climbing doubles The post Canadian Chic Scott Worked with Clint Eastwood on The Eiger Sanction appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
-   "id": "dd08fcb4ac",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Getting up close and personal with Tasmania’s tallest trees",
-   "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
-   "data": "2026-12-24T01:10:14+00:00",
-   "desc": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential habitat for many iconic […]",
    "img": ""
   },
   {
@@ -930,18 +942,6 @@
    "link": "https://www.deeperblue.com/autonomous-vessel-to-patrol-australian-marine-parks/",
    "data": "2026-12-23T18:00:00+00:00",
    "desc": "Parks Australia and the Reef Authority have launched a joint operation using an autonomous vessel to monitor the Coral Sea and Great Barrier Reef marine parks.",
-   "img": ""
-  },
-  {
-   "id": "0842423861",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Young people take on the challenges of protecting the natural world in 2026",
-   "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-   "data": "2026-12-23T16:00:33+00:00",
-   "desc": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild Guardians, a free multimedia educational series that connects upper elementary students with nature and to help inspire them to […]",
    "img": ""
   },
   {
@@ -1686,54 +1686,6 @@
    "link": "https://divemagazine.com/scuba-diving-travel/curacaos-dive-sites-mapped-in-new-free-field-guide",
    "data": "2026-12-18T15:05:56+00:00",
    "desc": "Dive Curaçao’s 116-page digital field guide turns the island’s famous shore-diving freedom into a simple plan: pick a site, tap […] The post Curaçao’s dive sites mapped in new free field guide appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
-   "id": "a29e16f099",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-   "data": "2026-12-18T12:40:54+00:00",
-   "desc": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
-   "img": ""
-  },
-  {
-   "id": "e65cfb9d51",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Egypt Takes 5 of The Top 6 Places In DiveGrade Ranking of 13,000 Dive Sites",
-   "link": "https://www.deeperblue.com/egypt-takes-5-of-the-top-6-places-in-divegrade-ranking-of-13000-dive-sites/",
-   "data": "2026-12-18T06:00:00+00:00",
-   "desc": "Egypt's Red Sea takes five of the top six places on DiveGrade, a free website that grades more than 13,000 dive sites around the world on a 10-point scale.",
-   "img": ""
-  },
-  {
-   "id": "3c8f20c792",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Candidate GRB Lens Pair",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-   "data": "2026-12-18T05:05:00+00:00",
-   "desc": "Explanation: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detected four GRB s -- again not unusual. What is quite unusual is that two of these GRBs came from nearly the ",
-   "img": ""
-  },
-  {
-   "id": "2e882446d9",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "This australian frog has a hidden color-shifting superpower",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
-   "data": "2026-12-18T04:27:59+00:00",
-   "desc": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
    "img": ""
   },
   {
