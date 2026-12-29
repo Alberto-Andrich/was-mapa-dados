@@ -1,18 +1,17 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 2812 erros: 0
-lista: 1154; faltam: 12
-ok ALVIN_submersible-d49ccd3a (930, 1197)
-ok Banded_iron_formation_Dales_Gorge-678a3948 (1920, 1275)
-ok Buriolestes_schultzi-b3160a54 (1920, 1440)
-ok Dickinsonia_costata_Ediacara-1d521609 (1920, 1577)
+novas: 0 prontas: 2833 erros: 0
+lista: 1163; faltam: 11
+ok Ball_s_Pyramid_North-bfd30854 (1920, 1920)
+ok Demostraci_n_de_silbo_gomero__La_Gomera__Espa_a__2012-12-14_-100fd0e1 (1920, 3147)
+ok Dinornis1387-ca79131 (1920, 2387)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Em_-_Homo_erectus__Turkana_boy_-_1-52e4a0f8 (1920, 2880)
-ok Lynn_Margulis_2005-6cd70b1e (1920, 2880)
-ok MK-08240_Hamelin_Pool_Stromatolites-dc19a6a0 (1920, 1280)
+ok Dunkleosteus_terrelli_-_Cleveland_Museum_of_Natural_History_-11330d8 (1920, 1280)
+ok Houghton_AC6_E_452_663m_-_John_Eliot__1663__title-3a5d49e6 (1920, 2532)
+ok Lewis_and_clark-expedition-dc66a67a (1920, 1501)
+ok Malinche_Tlaxcala-85cec1ae (1920, 1559)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
-ok Tiktaalik_roseae__fish_to_amphibian_transitional_fossil___Fr-ef29f740 (1920, 873)
-ok Tupandactylus_skeleton_-_Museu_Nacional__Rio_de_Janeiro-a0d3dfc5 (1920, 2227)
-ok WalcottQuarry080509-45237558 (1920, 2560)
-novas: 10 prontas: 2821 erros: 2
+ok Plato_Putorana_01-ec4b1db3 (1920, 1153)
+ok Thylacinus-fc44627c (1920, 1373)
+novas: 9 prontas: 2841 erros: 2
