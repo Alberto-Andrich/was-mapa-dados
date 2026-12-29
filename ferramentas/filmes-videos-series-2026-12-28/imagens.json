@@ -1,0 +1,3859 @@
+{
+ "gerado_em": "2026-12-28",
+ "como_ler": {
+  "tipo": "A = o próprio filme, missão, lugar, bicho ou pessoa de que ele trata; B = mesmo assunto, leva a etiqueta Imagem ilustrativa",
+  "imagem": "caminho sem a largura; o gerador procura -800, senão -480 e -960",
+  "visto": "false = ninguém olhou a foto ainda; olhar quando chegar e trocar para true, senão ela não entra na página",
+  "credito": "autor e licença vieram de fichas e páginas do próprio repositório, já lidas do Commons antes; nesta rodada o Commons não foi aberto de novo",
+  "ajuste": "inteira = mostra a foto toda, com fundo escuro; cortada = enche o quadro 16:9 na posição dada",
+  "epoca": "pedido do Alberto: a imagem segue a época do filme; nunca tirar a cor de foto nova. ano_filme vem do catálogo; ano_foto só quando o repositório o traz, senão null"
+ },
+ "total": 164,
+ "imagens": {
+  "nos-caminhos-dos-viajantes": {
+   "tipo": "B",
+   "commons": "HMS Beagle by Conrad Martens.jpg",
+   "imagem": "v1/leves-c/HMS_Beagle_by_Conrad_Martens-ca999c14",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Conrad Martens",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aquarela de um veleiro perto da costa, com montanhas nevadas e uma canoa à frente",
+    "en": "Watercolour of a sailing ship near the shore, with snowy mountains and a canoe in front",
+    "es": "Acuarela de un velero cerca de la costa, con montañas nevadas y una canoa delante",
+    "fr": "Aquarelle d’un voilier près de la côte, avec des montagnes enneigées et une pirogue au premier plan"
+   },
+   "ano_filme": "2024",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "our-planet": {
+   "tipo": "B",
+   "commons": "Polar bear (Ursus maritimus) in the drift ice region north of Svalbard.jpg",
+   "imagem": "v1/leves-h/Polar_bear__Ursus_maritimus__in_the_drift_ice_region_north_o-14ff5150",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Andreas Weith",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_in_the_drift_ice_region_north_of_Svalbard.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Urso-polar saltando entre blocos de gelo no mar, ao norte de Svalbard",
+    "en": "Polar bear leaping between ice floes in the sea north of Svalbard",
+    "es": "Oso polar saltando entre bloques de hielo en el mar, al norte de Svalbard",
+    "fr": "Ours polaire bondissant entre des plaques de glace en mer, au nord du Svalbard"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2015,
+   "epoca": "combina"
+  },
+  "expedicoes-sesctv": {
+   "tipo": "B",
+   "commons": "Praia Lopes Mendes em Ilha Grande, RJ.jpg",
+   "imagem": "v1/leves-h/Praia_Lopes_Mendes_em_Ilha_Grande__RJ-78342527",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Cibele Brugnera",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Praia_Lopes_Mendes_em_Ilha_Grande,_RJ.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Trilha entre árvores que se abre para o mar azul da Praia de Lopes Mendes",
+    "en": "Trail between trees opening onto the blue sea at Lopes Mendes beach",
+    "es": "Sendero entre árboles que se abre al mar azul de la playa de Lopes Mendes",
+    "fr": "Sentier entre les arbres s'ouvrant sur la mer bleue de la plage de Lopes Mendes"
+   },
+   "ano_filme": null,
+   "ano_foto": 2017,
+   "epoca": "falta o ano do filme"
+  },
+  "our-alien-earth": {
+   "tipo": "B",
+   "commons": "Halemaumau Crater (26 March 2025) 9.jpg",
+   "imagem": "v1/leves-h/Halemaumau_Crater__26_March_2025__9-f7fe6bb6",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Cheryl Gansecki, USGS",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Halemaumau_Crater_(26_March_2025)_9.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Fonte de lava alaranjada subindo na cratera Halemaʻumaʻu",
+    "en": "Orange lava fountain rising in Halemaʻumaʻu crater",
+    "es": "Fuente de lava anaranjada subiendo en el cráter Halemaʻumaʻu",
+    "fr": "Fontaine de lave orangée jaillissant dans le cratère Halemaʻumaʻu"
+   },
+   "ano_filme": "2024 a 2025",
+   "ano_foto": 2025,
+   "epoca": "combina"
+  },
+  "mbari-weird-and-wonderful": {
+   "tipo": "B",
+   "commons": "Haeckel Discomedusae 8.jpg",
+   "imagem": "v1/leves-h/Haeckel_Discomedusae_8-a045d91f",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Ernst Haeckel",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Haeckel_Discomedusae_8.jpg",
+   "posicao": "50% 0%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Prancha com medusas azuis, vermelhas e amarelas, de tentáculos longos e enrolados, sobre fundo branco",
+    "en": "Plate of blue, red and yellow jellyfish with long curling tentacles on a white ground",
+    "es": "Lámina con medusas azules, rojas y amarillas, de tentáculos largos y enroscados, sobre fondo blanco",
+    "fr": "Planche de méduses bleues, rouges et jaunes aux longs tentacules enroulés, sur fond blanc"
+   },
+   "ano_filme": null,
+   "ano_foto": 1904,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "nasa-explorers": {
+   "tipo": "B",
+   "commons": "Vesta in natural color.jpg",
+   "imagem": "v1/leves-c/Vesta_in_natural_color-8b98b0d7",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JPL/MPS/DLR/IDA/Björn Jónsson",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vesta_in_natural_color.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O asteroide Vesta, cinzento e cheio de crateras e sulcos, contra o fundo preto",
+    "en": "Asteroid Vesta, grey and covered in craters and grooves, against a black background",
+    "es": "El asteroide Vesta, gris y lleno de cráteres y surcos, sobre fondo negro",
+    "fr": "L’astéroïde Vesta, gris, couvert de cratères et de sillons, sur fond noir"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "jpl-and-the-space-age": {
+   "tipo": "A",
+   "commons": "Explorer1.jpg",
+   "imagem": "v1/leves-c/Explorer1-c2dceb2c",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Explorer1.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O satélite Explorer 1, um cilindro comprido com listras claras e escuras e antenas finas",
+    "en": "The Explorer 1 satellite, a long cylinder with light and dark stripes and thin antennas",
+    "es": "El satélite Explorer 1, un cilindro largo con franjas claras y oscuras y antenas finas",
+    "fr": "Le satellite Explorer 1, un long cylindre à bandes claires et sombres avec de fines antennes"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "deep-look": {
+   "tipo": "B",
+   "commons": "A Aranha-de-prata (Argiope argentata) se alimenta, antero-dorsal recorte.jpg",
+   "imagem": "v1/leves-h/A_Aranha-de-prata__Argiope_argentata__se_alimenta__antero-do-cc4a964f",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Lauro Sirgado",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_Aranha-de-prata_(Argiope_argentata)_se_alimenta,_antero-dorsal_recorte.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aranha-de-prata vista de perto, com abdome amarelo e branco, contra um céu com nuvens",
+    "en": "Close view of a silver argiope spider with a yellow and white abdomen against a cloudy sky",
+    "es": "Araña argiope plateada vista de cerca, con abdomen amarillo y blanco, contra un cielo con nubes",
+    "fr": "Argiope argentée vue de près, à l’abdomen jaune et blanc, devant un ciel nuageux"
+   },
+   "ano_filme": null,
+   "ano_foto": 2013,
+   "epoca": "falta o ano do filme"
+  },
+  "sagan-the-planets-1977": {
+   "tipo": "A",
+   "commons": "Carl Sagan Planetary Society.JPG",
+   "imagem": "v1/leves-c/Carl_Sagan_Planetary_Society-e056659",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JPL",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG",
+   "posicao": "50% 3%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Carl Sagan sorrindo, sentado à mesa, de paletó claro",
+    "en": "Carl Sagan smiling, seated at a table in a light jacket",
+    "es": "Carl Sagan sonriendo, sentado a una mesa, con chaqueta clara",
+    "fr": "Carl Sagan souriant, assis à une table, en veste claire"
+   },
+   "ano_filme": "1977",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "a-grande-aventura": {
+   "tipo": "B",
+   "commons": "Cantino planisphere (1502).jpg",
+   "imagem": "v1/leves-h/Cantino_planisphere__1502_-33bc3622",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Autor desconhecido, 1502",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Mapa-múndi manuscrito colorido, com a África no centro, bandeiras, um castelo e papagaios na costa do Brasil",
+    "en": "Coloured manuscript world map, with Africa at the centre, flags, a castle and parrots on the coast of Brazil",
+    "es": "Mapamundi manuscrito en color, con África en el centro, banderas, un castillo y papagayos en la costa de Brasil",
+    "fr": "Mappemonde manuscrite en couleurs, l’Afrique au centre, avec des drapeaux, un château et des perroquets sur la côte du Brésil"
+   },
+   "ano_filme": "1989",
+   "ano_foto": 1502,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "passagem-para-o-indico": {
+   "tipo": "B",
+   "commons": "Bartolomeu Dias, South Africa House (cut).JPG",
+   "imagem": "v1/leves-c/Bartolomeu_Dias__South_Africa_House__cut_-e29ea382",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "RedCoat; Biser Todorov",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bartolomeu_Dias,_South_Africa_House_(cut).JPG",
+   "posicao": "50% 5%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Estátua do navegador Bartolomeu Dias",
+    "en": "Statue of the navigator Bartolomeu Dias",
+    "es": "Estatua del navegante Bartolomeu Dias",
+    "fr": "Statue du navigateur Bartolomeu Dias"
+   },
+   "ano_filme": "1988",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "chasing-starlight": {
+   "tipo": "B",
+   "commons": "ESO - Milky Way.jpg",
+   "imagem": "v1/leves-h/ESO_-_Milky_Way-db692ce8",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "ESO/S. Brunier",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:ESO_-_Milky_Way.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Via Láctea inteira, uma faixa clara atravessando o céu escuro cheio de estrelas",
+    "en": "The whole Milky Way, a bright band across a dark sky full of stars",
+    "es": "La Vía Láctea entera, una franja clara que cruza el cielo oscuro lleno de estrellas",
+    "fr": "Toute la Voie lactée, une bande claire traversant un ciel sombre rempli d’étoiles"
+   },
+   "ano_filme": "2023 a 2026",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "yosemite-nature-notes": {
+   "tipo": "A",
+   "commons": "Yosemite National Park (CA, USA), Mariposa Grove of Giant Sequoias, Grizzly Giant -- 2022 -- 2755.jpg",
+   "imagem": "v1/leves-h/Yosemite_National_Park__CA__USA___Mariposa_Grove_of_Giant_Se-817cf7d0",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Dietmar Rabich",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_(CA,_USA),_Mariposa_Grove_of_Giant_Sequoias,_Grizzly_Giant_--_2022_--_2755.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A sequoia Grizzly Giant vista de baixo, com tronco avermelhado e copa verde, em Yosemite",
+    "en": "The Grizzly Giant sequoia seen from below, with its reddish trunk and green crown, in Yosemite",
+    "es": "La secuoya Grizzly Giant vista desde abajo, con tronco rojizo y copa verde, en Yosemite",
+    "fr": "Le séquoia Grizzly Giant vu d’en bas, tronc rougeâtre et cime verte, à Yosemite"
+   },
+   "ano_filme": null,
+   "ano_foto": 2022,
+   "epoca": "falta o ano do filme"
+  },
+  "serra-do-araca": {
+   "tipo": "B",
+   "commons": "PARNA Pico da Neblina Cesar Augusto Chirosa Horie (27).jpg",
+   "imagem": "v1/leves-h/PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie__27_-44273af1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Cesar Augusto Chirosa Horie",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PARNA_Pico_da_Neblina_Cesar_Augusto_Chirosa_Horie_(27).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Floresta amazônica com serras azuladas ao fundo, no Parque Nacional do Pico da Neblina",
+    "en": "Amazon forest with bluish ranges in the distance, in Pico da Neblina National Park",
+    "es": "Selva amazónica con sierras azuladas al fondo, en el Parque Nacional del Pico da Neblina",
+    "fr": "Forêt amazonienne avec des reliefs bleutés au loin, dans le parc national du Pico da Neblina"
+   },
+   "ano_filme": "2026",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "glacier-bay-films": {
+   "tipo": "B",
+   "commons": "Glacier in Prince William Sound.jpg",
+   "imagem": "v1/leves/6b09c9dbffe92a9afed0f6c1_lugar-ala-geleira",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Eric Kilby",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Glacier_in_Prince_William_Sound.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Frente de geleira azul e branca caindo no mar calmo",
+    "en": "Blue and white glacier front falling into a calm sea",
+    "es": "Frente de glaciar azul y blanco cayendo al mar en calma",
+    "fr": "Front de glacier bleu et blanc plongeant dans une mer calme"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "ri-lectures-2025": {
+   "tipo": "B",
+   "commons": "018 Human looking at the stars during Perseids with the Milky Way in the background Photo by Giles Laurent.jpg",
+   "imagem": "v1/leves-h/018_Human_looking_at_the_stars_during_Perseids_with_the_Milk-6c38cc78",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Giles Laurent",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:018_Human_looking_at_the_stars_during_Perseids_with_the_Milky_Way_in_the_background_Photo_by_Giles_Laurent.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Silhueta de uma pessoa numa crista, à noite, sob a Via Láctea",
+    "en": "Silhouette of a person on a ridge at night under the Milky Way",
+    "es": "Silueta de una persona en una cresta, de noche, bajo la Vía Láctea",
+    "fr": "Silhouette d’une personne sur une crête, la nuit, sous la Voie lactée"
+   },
+   "ano_filme": "2025",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "mar-ultima-fronteira": {
+   "tipo": "B",
+   "commons": "Tiburón azul (Prionace glauca) y submarinista, canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 08.jpg",
+   "imagem": "v1/leves/6b095f24cd81561a53acd6cb_lugar-azores-tubarao",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca)_y_submarinista,_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_08.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Tubarão-azul nadando em água azul, com um mergulhador ao fundo",
+    "en": "Blue shark swimming in blue water, with a diver in the background",
+    "es": "Tiburón azul nadando en agua azul, con un buceador al fondo",
+    "fr": "Requin bleu nageant dans une eau bleue, avec un plongeur au fond"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2020,
+   "epoca": "combina"
+  },
+  "mauna-loa-1930s": {
+   "tipo": "B",
+   "commons": "1959 eruption of Kilauea Volcano.jpg",
+   "imagem": "v1/leves/6b085f5f6e5a44a9f2b3a896_lugar-kilauea-fluxo",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Hawaii Volcano Observatory, USGS",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1959_eruption_of_Kilauea_Volcano.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Rios de lava alaranjada na erupção do Kīlauea, no Havaí, em 1959",
+    "en": "Rivers of orange lava in the 1959 eruption of Kīlauea, Hawaii",
+    "es": "Ríos de lava anaranjada en la erupción del Kīlauea, en Hawái, en 1959",
+    "fr": "Des rivières de lave orange pendant l’éruption du Kīlauea, à Hawaï, en 1959"
+   },
+   "ano_filme": "cerca de 1935",
+   "ano_foto": 1959,
+   "epoca": "a melhorar: filme em cores de cerca de 1935, foto em cores de 1959: a mais antiga que temos do assunto"
+  },
+  "o-mar-e-a-terra": {
+   "tipo": "A",
+   "commons": "Ponta de São Lourenço, Madeira, Portugal, 2019-05-28, DD 31.jpg",
+   "imagem": "v1/leves-h/Ponta_de_S_o_Louren_o__Madeira__Portugal__2019-05-28__DD_31-7dbe8e1d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ponta_de_S%C3%A3o_Louren%C3%A7o,_Madeira,_Portugal,_2019-05-28,_DD_31.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Falésias vermelhas da Ponta de São Lourenço sobre o mar azul, na Madeira",
+    "en": "Red cliffs of Ponta de São Lourenço above the blue sea in Madeira",
+    "es": "Acantilados rojos de Ponta de São Lourenço sobre el mar azul, en Madeira",
+    "fr": "Falaises rouges de la Ponta de São Lourenço au-dessus de la mer bleue, à Madère"
+   },
+   "ano_filme": "1987",
+   "ano_foto": 2019,
+   "epoca": "a melhorar: filme de 1987, foto de 2019"
+  },
+  "birds-of-paradise": {
+   "tipo": "A",
+   "commons": "Red Bird-of-Paradise 0A2A2853.jpg",
+   "imagem": "v1/leves/6b1034402c2a86b0bc33ae5b_6b1033a94997c610974b59b8_gal-raja-ampat-28",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "JJ Harrison",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Red_Bird-of-Paradise_0A2A2853.jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Macho de ave-do-paraíso-vermelha abrindo as plumas num galho",
+    "en": "Male red bird-of-paradise spreading its plumes on a branch",
+    "es": "Macho de ave del paraíso roja abriendo las plumas en una rama",
+    "fr": "Mâle de paradisier rouge déployant ses plumes sur une branche"
+   },
+   "ano_filme": "2012",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "wild-south": {
+   "tipo": "A",
+   "commons": "Porphyrio hochstetteri -New Zealand-8.jpg",
+   "imagem": "v1/leves/6b09721fda6e05547b56fc29_lugar-fiord-takahe",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Jarrod",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Porphyrio_hochstetteri_-New_Zealand-8.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Ave takahē azul e verde com bico vermelho ciscando no chão",
+    "en": "Blue and green takahē with a red beak foraging on the ground",
+    "es": "Ave takahē azul y verde con pico rojo picoteando el suelo",
+    "fr": "Takahē bleu et vert au bec rouge picorant le sol"
+   },
+   "ano_filme": "1981 a 1997",
+   "ano_foto": null,
+   "epoca": "a melhorar: série de 1981 a 1997, foto digital"
+  },
+  "viagem-philosophica": {
+   "tipo": "A",
+   "commons": "Vila de Barcelos, Rio Negro.jpg",
+   "imagem": "v1/leves-h/Vila_de_Barcelos__Rio_Negro-ea3a014b",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Joaquim José Codina ou José Joaquim Freire",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_de_Barcelos,_Rio_Negro.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Vista panorâmica de uma vila de casas brancas na margem de um rio largo, com barcos a vela parados e céu nublado",
+    "en": "Panoramic view of a town of white houses on the bank of a wide river, with sailing boats at rest and a cloudy sky",
+    "es": "Vista panorámica de una villa de casas blancas a orillas de un río ancho, con veleros en reposo y cielo nublado",
+    "fr": "Vue panoramique d’une ville aux maisons blanches au bord d’un large fleuve, avec des voiliers au repos et un ciel nuageux"
+   },
+   "ano_filme": "1993",
+   "ano_foto": 1785,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "75-years-of-armstrong": {
+   "tipo": "B",
+   "commons": "Neil Armstrong pose.jpg",
+   "imagem": "v1/leves-c/Neil_Armstrong_pose-9912bf1c",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg",
+   "posicao": "50% 8%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Neil Armstrong de traje espacial branco, com o capacete ao lado e a Lua ao fundo",
+    "en": "Neil Armstrong in a white spacesuit, helmet beside him and the Moon behind",
+    "es": "Neil Armstrong con traje espacial blanco, el casco al lado y la Luna detrás",
+    "fr": "Neil Armstrong en combinaison blanche, son casque à côté de lui et la Lune derrière"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "moonbound": {
+   "tipo": "A",
+   "commons": "Solar eclipse taken from Artemis II - April 2026.jpg",
+   "imagem": "v1/leves-h/Solar_eclipse_taken_from_Artemis_II_-_April_2026-5172a3ab",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Eclipse do Sol fotografado da nave Artemis II, em abril de 2026",
+    "en": "Solar eclipse photographed from Artemis II in April 2026",
+    "es": "Eclipse de Sol fotografiado desde Artemis II en abril de 2026",
+    "fr": "Éclipse de Soleil photographiée depuis Artemis II en avril 2026"
+   },
+   "ano_filme": "2025 a 2026",
+   "ano_foto": 2026,
+   "epoca": "combina"
+  },
+  "the-color-of-space": {
+   "tipo": "A",
+   "commons": "Artemis 2 Crew Portrait.jpg",
+   "imagem": "v1/leves-h/Artemis_2_Crew_Portrait-fdad325a",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA/Josh Valcarcel",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_2_Crew_Portrait.jpg",
+   "posicao": "50% 20%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Os quatro astronautas da Artemis II, entre eles Victor Glover",
+    "en": "The four Artemis II astronauts, among them Victor Glover",
+    "es": "Los cuatro astronautas de Artemis II, entre ellos Victor Glover",
+    "fr": "Les quatre astronautes d’Artemis II, dont Victor Glover"
+   },
+   "ano_filme": "2023 a 2024",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "attenborough-languages-1973": {
+   "tipo": "B",
+   "commons": "Humpback whales in singing position.jpg",
+   "imagem": "v1/leves/6b0733aa564a1a8a803c1ce8_mapa-baleia-jubarte",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Louis M. Herman / NOAA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Humpback_whales_in_singing_position.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Duas baleias-jubarte na água azul, na posição em que cantam",
+    "en": "Two humpback whales in blue water, in singing position",
+    "es": "Dos ballenas jorobadas en el agua azul, en la posición en que cantan",
+    "fr": "Deux baleines à bosse dans l’eau bleue, en position de chant"
+   },
+   "ano_filme": "1973",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "usp-fascinio-do-universo": {
+   "tipo": "B",
+   "commons": "Andromeda Galaxy (with h-alpha).jpg",
+   "imagem": "v1/leves-h/Andromeda_Galaxy__with_h-alpha_-e6c197ea",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Adam Evans",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A galáxia de Andrômeda, uma espiral inclinada e brilhante no céu escuro",
+    "en": "The Andromeda galaxy, a bright tilted spiral in a dark sky",
+    "es": "La galaxia de Andrómeda, una espiral inclinada y brillante en el cielo oscuro",
+    "fr": "La galaxie d’Andromède, une spirale inclinée et brillante dans le ciel sombre"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "interdependence": {
+   "tipo": "B",
+   "commons": "Parque Indígena do Xingu.jpg",
+   "imagem": "v1/leves/6b090500437e0d846c6b9143_possuelo-xingu",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Pedro Biondi/ABr",
+   "licenca": "CC BY 3.0 BR",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Ind%C3%ADgena_do_Xingu.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aldeia em círculo no Parque do Xingu, vista do avião, com a mata em volta",
+    "en": "Circular village in the Xingu park seen from a plane, with forest around it",
+    "es": "Aldea en círculo en el parque del Xingu, vista desde el avión, con la selva alrededor",
+    "fr": "Village en cercle dans le parc du Xingu, vu d’avion, entouré de forêt"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "high-above-down-under": {
+   "tipo": "B",
+   "commons": "Southern Cross and Coalsack Dark Nebula.jpg",
+   "imagem": "v1/leves-h/Southern_Cross_and_Coalsack_Dark_Nebula-7247cc66",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Fedaro",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Southern_Cross_and_Coalsack_Dark_Nebula.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Céu do sul cheio de estrelas, com o Cruzeiro do Sul e a mancha escura do Saco de Carvão",
+    "en": "Southern sky full of stars, with the Southern Cross and the dark Coalsack Nebula",
+    "es": "Cielo austral lleno de estrellas, con la Cruz del Sur y la mancha oscura del Saco de Carbón",
+    "fr": "Ciel austral rempli d’étoiles, avec la Croix du Sud et la nébuleuse sombre du Sac de charbon"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2013,
+   "epoca": "combina"
+  },
+  "the-traveler": {
+   "tipo": "B",
+   "commons": "Black Hole Outflows From Centaurus A.jpg",
+   "imagem": "v1/leves-h/Black_Hole_Outflows_From_Centaurus_A-f9f1ede4",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "ESO/WFI, MPIfR/ESO/APEX/A. Weiss et al., NASA/CXC/CfA/R. Kraft et al.",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Black_Hole_Outflows_From_Centaurus_A.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A galáxia Centaurus A, com jatos de matéria lançados pelo buraco negro do centro",
+    "en": "The galaxy Centaurus A, with jets of matter launched by the black hole at its centre",
+    "es": "La galaxia Centaurus A, con chorros de materia lanzados por el agujero negro del centro",
+    "fr": "La galaxie Centaurus A, avec des jets de matière lancés par le trou noir central"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "other-worlds": {
+   "tipo": "A",
+   "commons": "Titan in front of the ring and Saturn.jpg",
+   "imagem": "v1/leves-h/Titan_in_front_of_the_ring_and_Saturn-adfd7f0f",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA/JPL-Caltech/Space Science Institute",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Titan_in_front_of_the_ring_and_Saturn.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A lua Titã diante dos anéis e do disco de Saturno",
+    "en": "The moon Titan in front of Saturn’s rings and disc",
+    "es": "La luna Titán delante de los anillos y el disco de Saturno",
+    "fr": "La lune Titan devant les anneaux et le disque de Saturne"
+   },
+   "ano_filme": "2023 a 2024",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "reel-rock": {
+   "tipo": "B",
+   "commons": "Climbing at Kalymnos Island - 07.jpg",
+   "imagem": "v1/leves/6b0794773fd725c4f3063542_mapa-fa-q12",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "alpguide",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Climbing_at_Kalymnos_Island_-_07.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Escalador subindo uma parede de calcário em Kalymnos, na Grécia, com o parceiro embaixo",
+    "en": "Climber on a limestone wall in Kalymnos, Greece, with a partner below",
+    "es": "Escalador en una pared de caliza en Kálimnos, Grecia, con su compañero abajo",
+    "fr": "Grimpeur sur une paroi calcaire à Kalymnos, en Grèce, son partenaire en bas"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "waka-warriors": {
+   "tipo": "B",
+   "commons": "Hokule'aSailing2009.jpg",
+   "imagem": "v1/leves-h/Hokule_aSailing2009-bc163f3c",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "HongKongHuey",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hokule'aSailing2009.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Canoa de dois cascos com duas velas vermelhas, gente no convés, e os prédios de uma cidade ao fundo",
+    "en": "Double-hulled canoe with two red sails, people on deck and city buildings in the background",
+    "es": "Canoa de dos cascos con dos velas rojas, gente en cubierta y edificios de una ciudad al fondo",
+    "fr": "Pirogue à deux coques et deux voiles rouges, des gens sur le pont et les immeubles d’une ville au fond"
+   },
+   "ano_filme": "2015",
+   "ano_foto": 2009,
+   "epoca": "combina"
+  },
+  "path-to-the-pad": {
+   "tipo": "A",
+   "commons": "Artemis I First Rollout (NHQ202203170023) crop.jpg",
+   "imagem": "v1/leves-h/Artemis_I_First_Rollout__NHQ202203170023__crop-bbc96922",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O foguete da Artemis I a caminho da plataforma, em março de 2022",
+    "en": "The Artemis I rocket on its way to the launch pad, March 2022",
+    "es": "El cohete de Artemis I camino de la plataforma, en marzo de 2022",
+    "fr": "La fusée d’Artemis I en route vers le pas de tir, en mars 2022"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2022,
+   "epoca": "combina"
+  },
+  "ilhas-meio-do-mundo": {
+   "tipo": "A",
+   "commons": "Pico Cão Grande.jpg",
+   "imagem": "v1/leves/6b26d73cb1505ab3cad70721_Pico_C_o_Grande-33b86277-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Philippe Bourachot",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_C%C3%A3o_Grande.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Pico Cão Grande, uma torre de rocha acima da floresta, na ilha de São Tomé",
+    "en": "Pico Cão Grande, a rock tower above the forest on São Tomé island",
+    "es": "El Pico Cão Grande, una torre de roca sobre la selva, en la isla de Santo Tomé",
+    "fr": "Le Pico Cão Grande, une tour de roche au-dessus de la forêt, sur l’île de São Tomé"
+   },
+   "ano_filme": "2019",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "avenida-brasil-rtp": {
+   "tipo": "A",
+   "commons": "Praia-da-Ponta-Negra-Manaus-Orla.jpg",
+   "imagem": "v1/leves-h/Praia-da-Ponta-Negra-Manaus-Orla-2976ab9b",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "ME/Portal da Copa",
+   "licenca": "CC BY 3.0 br",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Praia-da-Ponta-Negra-Manaus-Orla.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Praia da Ponta Negra vista do alto, entre os prédios de Manaus e as águas escuras do rio Negro",
+    "en": "Ponta Negra beach from above, between the buildings of Manaus and the dark waters of the Negro River",
+    "es": "Playa de Ponta Negra vista desde lo alto, entre los edificios de Manaos y las aguas oscuras del río Negro",
+    "fr": "Plage de Ponta Negra vue de haut, entre les immeubles de Manaus et les eaux sombres du rio Negro"
+   },
+   "ano_filme": null,
+   "ano_foto": 2012,
+   "epoca": "falta o ano do filme"
+  },
+  "conabio-bios": {
+   "tipo": "B",
+   "commons": "Mexican Wolf 2 yfb-edit 1.jpg",
+   "imagem": "v1/leves-h/Mexican_Wolf_2_yfb-edit_1-b4e280be",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Jim Clark, U.S. Fish and Wildlife Service",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mexican_Wolf_2_yfb-edit_1.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Lobo de pelo cinza e castanho correndo num campo seco, com a boca aberta",
+    "en": "Wolf with grey and brown fur trotting across a dry field, mouth open",
+    "es": "Lobo de pelo gris y castaño corriendo por un campo seco, con la boca abierta",
+    "fr": "Loup au pelage gris et brun courant dans un champ sec, gueule ouverte"
+   },
+   "ano_filme": "2014",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "down-to-earth": {
+   "tipo": "B",
+   "commons": "Aurora Australis From ISS.JPG",
+   "imagem": "v1/leves-h/Aurora_Australis_From_ISS-1b3863ba",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA, Expedição 23",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aurora_Australis_From_ISS.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aurora austral verde vista de cima, da Estação Espacial Internacional",
+    "en": "Green southern lights seen from above, from the International Space Station",
+    "es": "Aurora austral verde vista desde arriba, desde la Estación Espacial Internacional",
+    "fr": "Aurore australe verte vue d’en haut, depuis la Station spatiale internationale"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2010,
+   "epoca": "combina"
+  },
+  "ocean-encounters": {
+   "tipo": "B",
+   "commons": "Whale Shark (15215372970).jpg",
+   "imagem": "v1/leves-h/Whale_Shark__15215372970_-87d90d99",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Laika ac",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Whale_Shark_(15215372970).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Tubarão-baleia de pele pintada nadando em água azul-clara",
+    "en": "Spotted whale shark swimming in pale blue water",
+    "es": "Tiburón ballena de piel moteada nadando en agua azul claro",
+    "fr": "Requin-baleine à la peau tachetée nageant dans une eau bleu clair"
+   },
+   "ano_filme": null,
+   "ano_foto": 2014,
+   "epoca": "falta o ano do filme"
+  },
+  "ilhas-de-bruma": {
+   "tipo": "A",
+   "commons": "Caldeirão do Corvo Azores.jpg",
+   "imagem": "v1/leves/6b095f26b10051089943384b_lugar-azores-corvo",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Angrense",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caldeir%C3%A3o_do_Corvo_Azores.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Cratera verde e larga com pequenos lagos no fundo",
+    "en": "Wide green crater with small lakes at the bottom",
+    "es": "Cráter verde y ancho con pequeños lagos en el fondo",
+    "fr": "Large cratère vert avec de petits lacs au fond"
+   },
+   "ano_filme": "1994",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "moon-101": {
+   "tipo": "A",
+   "commons": "Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+   "imagem": "v1/leves-h/Apollo_17_Harrison_H__Schmitt_and_Tracy_s_Rock_-_AS17-140-21-499ae179",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Eugene Cernan/NASA, montagem de Grunpfnul",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy's_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Harrison Schmitt ao lado de uma rocha enorme na superfície cinza da Lua",
+    "en": "Harrison Schmitt beside a huge boulder on the grey surface of the Moon",
+    "es": "Harrison Schmitt junto a una roca enorme en la superficie gris de la Luna",
+    "fr": "Harrison Schmitt à côté d’un énorme rocher à la surface grise de la Lune"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 1972,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "far-out": {
+   "tipo": "B",
+   "commons": "Roman Space Telescope primary mirror.jpg",
+   "imagem": "v1/leves-h/Roman_Space_Telescope_primary_mirror-1d61f9aa",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_primary_mirror.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O espelho principal do telescópio espacial Roman, da NASA",
+    "en": "The primary mirror of NASA’s Roman Space Telescope",
+    "es": "El espejo principal del telescopio espacial Roman, de la NASA",
+    "fr": "Le miroir principal du télescope spatial Roman de la NASA"
+   },
+   "ano_filme": "2024 a 2025",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "mars-in-a-minute": {
+   "tipo": "A",
+   "commons": "PIA23203-Mars-InSightLander-2ndSelfie-20190411.jpg",
+   "imagem": "v1/leves-c/PIA23203-Mars-InSightLander-2ndSelfie-20190411-3adf2263",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JPL-Caltech",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PIA23203-Mars-InSightLander-2ndSelfie-20190411.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A sonda InSight pousada em Marte, com dois painéis solares redondos cobertos de poeira",
+    "en": "The InSight lander on Mars, with two round solar panels covered in dust",
+    "es": "El módulo InSight posado en Marte, con dos paneles solares redondos cubiertos de polvo",
+    "fr": "L’atterrisseur InSight sur Mars, avec deux panneaux solaires ronds couverts de poussière"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2019,
+   "epoca": "combina"
+  },
+  "sci-girls": {
+   "tipo": "B",
+   "commons": "Kalpana Chawla, NASA photo portrait in orange suit.jpg",
+   "imagem": "v1/leves-h/Kalpana_Chawla__NASA_photo_portrait_in_orange_suit-b7176bc7",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Kalpana_Chawla,_NASA_photo_portrait_in_orange_suit.jpg",
+   "posicao": "50% 10%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A engenheira e astronauta Kalpana Chawla sorrindo, de traje laranja",
+    "en": "Engineer and astronaut Kalpana Chawla smiling in an orange suit",
+    "es": "La ingeniera y astronauta Kalpana Chawla sonriendo, con traje naranja",
+    "fr": "L’ingénieure et astronaute Kalpana Chawla souriante, en combinaison orange"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "missao-acores": {
+   "tipo": "B",
+   "commons": "Morena negra (Muraena augusti), Monte da Guia, isla de Fayal, Azores, Portugal, 2020-07-26, DD 40.jpg",
+   "imagem": "v1/leves/6b095f2686837e24760aedf8_lugar-azores-moreia",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Morena_negra_(Muraena_augusti),_Monte_da_Guia,_isla_de_Fayal,_Azores,_Portugal,_2020-07-26,_DD_40.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Moreia-negra numa toca de pedra, no Faial, Açores",
+    "en": "Black moray eel in a rocky hole, Faial, Azores",
+    "es": "Morena negra en un hueco de roca, en Faial, Azores",
+    "fr": "Murène noire dans un trou de rocher, à Faial, aux Açores"
+   },
+   "ano_filme": null,
+   "ano_foto": 2020,
+   "epoca": "falta o ano do filme"
+  },
+  "new-horizons": {
+   "tipo": "A",
+   "commons": "Pluto in True Color - High-Res.png",
+   "imagem": "v1/leves-c/Pluto_in_True_Color_-_High-Res-5e143699",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JHUAPL/SwRI",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Plutão visto pela sonda New Horizons, com a grande planície clara em forma de coração",
+    "en": "Pluto seen by New Horizons, with its large pale heart-shaped plain",
+    "es": "Plutón visto por la sonda New Horizons, con su gran llanura clara en forma de corazón",
+    "fr": "Pluton vu par la sonde New Horizons, avec sa grande plaine claire en forme de cœur"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2015,
+   "epoca": "combina"
+  },
+  "elements-of-webb": {
+   "tipo": "A",
+   "commons": "James Webb Space Telescope Launch (NHQ202112250006).jpg",
+   "imagem": "v1/leves-h/James_Webb_Space_Telescope_Launch__NHQ202112250006_-5ee7e335",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA/Chris Gunn",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Launch_(NHQ202112250006).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O foguete que levou o telescópio James Webb ao espaço, na decolagem de dezembro de 2021",
+    "en": "The rocket that carried the James Webb telescope into space, at launch in December 2021",
+    "es": "El cohete que llevó el telescopio James Webb al espacio, en el despegue de diciembre de 2021",
+    "fr": "La fusée qui a emporté le télescope James Webb dans l’espace, au décollage en décembre 2021"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2021,
+   "epoca": "combina"
+  },
+  "leaders-in-lidar": {
+   "tipo": "B",
+   "commons": "FullMoon2010.jpg",
+   "imagem": "v1/leves-c/FullMoon2010-850be2e5",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Gregory H. Revera",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Lua cheia, com manchas escuras e crateras claras",
+    "en": "The full Moon, with dark patches and bright craters",
+    "es": "La Luna llena, con manchas oscuras y cráteres claros",
+    "fr": "La pleine Lune, avec des taches sombres et des cratères clairs"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2010,
+   "epoca": "combina"
+  },
+  "mares-nunca-dantes": {
+   "tipo": "A",
+   "commons": "Faro en Cabo Bojador.jpg",
+   "imagem": "v1/leves/6b075e24415c263f44da7e9a_mapa-c2-e29",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Rui Ornelas",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Faro_en_Cabo_Bojador.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Farol alto e claro no cabo Bojador, sob céu azul com nuvens",
+    "en": "Tall pale lighthouse at Cape Bojador under a blue sky with clouds",
+    "es": "Faro alto y claro en el cabo Bojador, bajo un cielo azul con nubes",
+    "fr": "Grand phare clair au cap Boujdour, sous un ciel bleu nuageux"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "surprisingly-stem": {
+   "tipo": "B",
+   "commons": "PIA19664-MarsInSightLander-Assembly-20150430.jpg",
+   "imagem": "v1/leves-c/PIA19664-MarsInSightLander-Assembly-20150430-5211ccfb",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JPL-Caltech/Lockheed Martin",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PIA19664-MarsInSightLander-Assembly-20150430.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Técnicos montando a sonda InSight, com os painéis solares abertos, numa sala limpa",
+    "en": "Technicians assembling the InSight lander, solar panels open, in a clean room",
+    "es": "Técnicos montando el módulo InSight, con los paneles solares abiertos, en una sala limpia",
+    "fr": "Des techniciens assemblent l’atterrisseur InSight, panneaux solaires ouverts, en salle blanche"
+   },
+   "ano_filme": "2023 a 2026",
+   "ano_foto": 2015,
+   "epoca": "combina"
+  },
+  "earth-minute": {
+   "tipo": "B",
+   "commons": "Greenland ice sheet USGS.jpg",
+   "imagem": "v1/leves/6b075e29479eb7dd7c0f67bb_mapa-c2-p9",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "USGS",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Greenland_ice_sheet_USGS.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O gelo da Groenlândia visto do espaço, branco entre o mar azul-escuro e a curva da Terra",
+    "en": "Greenland’s ice seen from space, white between the dark blue sea and the curve of the Earth",
+    "es": "El hielo de Groenlandia visto desde el espacio, blanco entre el mar azul oscuro y la curva de la Tierra",
+    "fr": "La glace du Groenland vue de l’espace, blanche entre la mer bleu foncé et la courbure de la Terre"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "space-out": {
+   "tipo": "A",
+   "commons": "Saturn during Equinox.jpg",
+   "imagem": "v1/leves-h/Saturn_during_Equinox-bbe5408b",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA/JPL/Space Science Institute",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Saturno em tons de amarelo, com os anéis quase de perfil, contra o fundo preto",
+    "en": "Saturn in shades of yellow, its rings almost edge-on, against black",
+    "es": "Saturno en tonos amarillos, con los anillos casi de perfil, sobre fondo negro",
+    "fr": "Saturne dans des tons jaunes, ses anneaux presque de profil, sur fond noir"
+   },
+   "ano_filme": "2023 a 2024",
+   "ano_foto": 2009,
+   "epoca": "combina"
+  },
+  "eyes-on-the-skies": {
+   "tipo": "B",
+   "commons": "Houghton Typ 620.73.451 - Johannes Hevelius, Machinae coelestis, 1673.jpg",
+   "imagem": "v1/leves-h/Houghton_Typ_620_73_451_-_Johannes_Hevelius__Machinae_coeles-1ca65f3",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Andreas Stech e Isaac Saal",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Houghton_Typ_620.73.451_-_Johannes_Hevelius,_Machinae_coelestis,_1673.jpg",
+   "posicao": "50% 85%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Gravura de um telescópio muito comprido pendurado num mastro alto por cordas, com pessoas na base e a cidade ao fundo",
+    "en": "Engraving of a very long telescope hung by ropes from a tall mast, with people at its base and the city behind",
+    "es": "Grabado de un telescopio muy largo colgado de un mástil alto con cuerdas, con personas en la base y la ciudad al fondo",
+    "fr": "Gravure d’une très longue lunette suspendue à un haut mât par des cordes, avec des gens au pied et la ville au fond"
+   },
+   "ano_filme": "2009",
+   "ano_foto": 1673,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "human": {
+   "tipo": "B",
+   "commons": "Voh heart New Caledonia.jpg",
+   "imagem": "v1/leves/6b098c8a34aba7fa9e8d9ec1_lugar-ncl-coeur",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Frenchytahiti",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Voh_heart_New_Caledonia.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Clareira em forma de coração no meio de um manguezal visto do alto",
+    "en": "A heart-shaped clearing in a mangrove seen from above",
+    "es": "Claro en forma de corazón en medio de un manglar visto desde arriba",
+    "fr": "Clairière en forme de cœur au milieu d’une mangrove vue d’en haut"
+   },
+   "ano_filme": "2015",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "oswaldo-cruz-na-amazonia": {
+   "tipo": "B",
+   "commons": "Monte Alegre.JPG",
+   "imagem": "v1/leves-h/Monte_Alegre-f322180c",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Jan Ludewig",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Monte_Alegre.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Casas e barcos na beira do rio em Monte Alegre, no Pará",
+    "en": "Houses and boats on the riverside in Monte Alegre, Pará, Brazil",
+    "es": "Casas y barcos a orillas del río en Monte Alegre, Pará, Brasil",
+    "fr": "Maisons et bateaux au bord du fleuve à Monte Alegre, dans le Pará, au Brésil"
+   },
+   "ano_filme": "2002",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "cerro-torre": {
+   "tipo": "A",
+   "commons": "Cerro Torre (east face) and Laguna Torre.JPG",
+   "imagem": "v1/leves-h/Cerro_Torre__east_face__and_Laguna_Torre-cee120e7",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Gagea",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cerro_Torre_(east_face)_and_Laguna_Torre.JPG",
+   "posicao": "50% 25%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Torre de rocha com gelo no topo, uma geleira abaixo e dois blocos de gelo num lago",
+    "en": "Ice-capped rock tower with a glacier below and two blocks of ice floating in a lake",
+    "es": "Torre de roca con hielo en la cima, un glaciar debajo y dos bloques de hielo en un lago",
+    "fr": "Tour rocheuse coiffée de glace, un glacier en contrebas et deux blocs de glace sur un lac"
+   },
+   "ano_filme": null,
+   "ano_foto": 2010,
+   "epoca": "falta o ano do filme"
+  },
+  "gigante-de-pedra": {
+   "tipo": "B",
+   "commons": "Caverna Temimina por Débora Ponce (31).jpg",
+   "imagem": "v1/leves-h/Caverna_Temimina_por_D_bora_Ponce__31_-e3d14ab1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Débora Ponce",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caverna_Temimina_por_D%C3%A9bora_Ponce_(31).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Luz entrando por uma abertura na Caverna Temimina, com plantas no chão, no PETAR",
+    "en": "Light coming through an opening in the Temimina Cave, with plants on the floor, in PETAR park",
+    "es": "Luz que entra por una abertura en la cueva Temimina, con plantas en el suelo, en el parque PETAR",
+    "fr": "Lumière entrant par une ouverture dans la grotte de Temimina, avec des plantes au sol, au parc PETAR"
+   },
+   "ano_filme": "2022",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "kilauea-lava-returns": {
+   "tipo": "A",
+   "commons": "Kīlauea summit eruption - September 11, 2023 (118637).jpeg",
+   "imagem": "v1/leves/6b085f603528a99f7c5326f1_lugar-kilauea-fissura",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "USGS",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_summit_eruption_-_September_11,_2023_(118637).jpeg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Lava jorrando em vários pontos no fundo da cratera do Kīlauea, em setembro de 2023",
+    "en": "Lava fountains at several points on the floor of the Kīlauea crater, September 2023",
+    "es": "Lava brotando en varios puntos del fondo del cráter del Kīlauea, en septiembre de 2023",
+    "fr": "Fontaines de lave en plusieurs points au fond du cratère du Kīlauea, en septembre 2023"
+   },
+   "ano_filme": "2017",
+   "ano_foto": 2023,
+   "epoca": "combina"
+  },
+  "origin-of-species-making-theory": {
+   "tipo": "B",
+   "commons": "Rhacophorus nigropalmatus.jpg",
+   "imagem": "v1/leves-h/Rhacophorus_nigropalmatus-beaa2723",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Rushenb",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rhacophorus_nigropalmatus.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Rã-voadora-de-wallace, verde com membranas amarelas nos pés, no Parque Nacional Khao Sok",
+    "en": "Wallace's flying frog, green with yellow webbed feet, in Khao Sok National Park",
+    "es": "Rana voladora de Wallace, verde y con membranas amarillas en las patas, en el Parque Nacional Khao Sok",
+    "fr": "Grenouille volante de Wallace, verte aux pattes palmées jaunes, dans le parc national Khao Sok"
+   },
+   "ano_filme": "2013",
+   "ano_foto": 2016,
+   "epoca": "combina"
+  },
+  "valley-uprising": {
+   "tipo": "A",
+   "commons": "Half Dome with Eastern Yosemite Valley (50MP).jpg",
+   "imagem": "v1/leves-c/Half_Dome_with_Eastern_Yosemite_Valley__50MP_-76b2fbc9",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Thomas Wolf, www.foto-tw.de",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Half Dome, grande cúpula de granito, acima do vale de Yosemite",
+    "en": "Half Dome, a great granite dome, above Yosemite Valley",
+    "es": "El Half Dome, gran cúpula de granito, sobre el valle de Yosemite",
+    "fr": "Le Half Dome, grand dôme de granit, au-dessus de la vallée de Yosemite"
+   },
+   "ano_filme": "2014",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "antarctic-crossing": {
+   "tipo": "A",
+   "commons": "Sir Vivian Fuchs, 1958 (cropped).jpg",
+   "imagem": "v1/leves-c/Sir_Vivian_Fuchs__1958__cropped_-bfb6c5cd",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Autor não informado",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sir_Vivian_Fuchs,_1958_(cropped).jpg",
+   "posicao": "50% 15%",
+   "ajuste": "inteira",
+   "alt": {
+    "pt": "Retrato de Vivian Fuchs, chefe da travessia, de paletó e gravata, em 1958",
+    "en": "Portrait of Vivian Fuchs, leader of the crossing, in jacket and tie, 1958",
+    "es": "Retrato de Vivian Fuchs, jefe de la travesía, con chaqueta y corbata, en 1958",
+    "fr": "Portrait de Vivian Fuchs, chef de la traversée, en veste et cravate, en 1958"
+   },
+   "ano_filme": "1958",
+   "ano_foto": 1958,
+   "epoca": "combina"
+  },
+  "baniwa-plantas-e-curas": {
+   "tipo": "B",
+   "commons": "Rio Negro, Ilhas Anavilhanas.jpg",
+   "imagem": "v1/leves-h/Rio_Negro__Ilhas_Anavilhanas-52704e37",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Guillermo Vizaco",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Negro,_Ilhas_Anavilhanas.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Ilhas compridas de Anavilhanas no rio Negro, vistas do avião, entre nuvens",
+    "en": "Long islands of Anavilhanas in the Negro River, seen from a plane through clouds",
+    "es": "Islas alargadas de Anavilhanas en el río Negro, vistas desde el avión, entre nubes",
+    "fr": "Longues îles d'Anavilhanas dans le rio Negro, vues d'avion entre les nuages"
+   },
+   "ano_filme": "2005",
+   "ano_foto": 2015,
+   "epoca": "combina"
+  },
+  "europe-to-the-stars": {
+   "tipo": "A",
+   "commons": "Laser Towards Milky Ways Centre.jpg",
+   "imagem": "v1/leves-h/Laser_Towards_Milky_Ways_Centre-4d867eba",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "ESO/Yuri Beletsky",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Cúpula de telescópio do ESO à noite, com um raio laser amarelo que sobe até a Via Láctea",
+    "en": "ESO telescope dome at night, with a yellow laser beam rising to the Milky Way",
+    "es": "Cúpula de un telescopio del ESO de noche, con un láser amarillo que sube hacia la Vía Láctea",
+    "fr": "Coupole d’un télescope de l’ESO la nuit, avec un laser jaune qui monte vers la Voie lactée"
+   },
+   "ano_filme": "2015",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "earthrise": {
+   "tipo": "A",
+   "commons": "NASA-Apollo8-Dec24-Earthrise.jpg",
+   "imagem": "v1/leves-h/NASA-Apollo8-Dec24-Earthrise-46b2ba6c",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA/Bill Anders",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Terra, azul e branca, surgindo acima do horizonte cinza da Lua",
+    "en": "The Earth, blue and white, rising above the grey horizon of the Moon",
+    "es": "La Tierra, azul y blanca, saliendo sobre el horizonte gris de la Luna",
+    "fr": "La Terre, bleue et blanche, se levant au-dessus de l’horizon gris de la Lune"
+   },
+   "ano_filme": "2018",
+   "ano_foto": 1968,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "gago-coutinho-almirante": {
+   "tipo": "A",
+   "commons": "Gago Coutinho (Sociedade de Geografia de Lisboa).png",
+   "imagem": "v1/leves-c/Gago_Coutinho__Sociedade_de_Geografia_de_Lisboa_-f0afc98a",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Autor não informado",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_(Sociedade_de_Geografia_de_Lisboa).png",
+   "posicao": "50% 6%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Gago Coutinho sentado, de farda da Marinha com medalhas",
+    "en": "Gago Coutinho seated, in navy uniform with medals",
+    "es": "Gago Coutinho sentado, con uniforme de la Marina y medallas",
+    "fr": "Gago Coutinho assis, en uniforme de la Marine avec des médailles"
+   },
+   "ano_filme": "2009",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "ilha-dos-gigantes": {
+   "tipo": "B",
+   "commons": "Whale Shark AdF.jpg",
+   "imagem": "v1/leves-h/Whale_Shark_AdF-cfb99f41",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Arturo de Frias Marques",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Whale_Shark_AdF.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Tubarão-baleia de boca aberta perto da superfície, com peixes em volta",
+    "en": "Whale shark with its mouth open near the surface, with fish around it",
+    "es": "Tiburón ballena con la boca abierta cerca de la superficie, con peces alrededor",
+    "fr": "Requin-baleine la gueule ouverte près de la surface, entouré de poissons"
+   },
+   "ano_filme": "2022",
+   "ano_foto": 2013,
+   "epoca": "combina"
+  },
+  "nossa-gorongosa": {
+   "tipo": "B",
+   "commons": "African bush elephant (Loxodonta africana) Chobe River Botswana.jpg",
+   "imagem": "v1/leves/6b0794728cb8b4357ba3344b_mapa-fa-w17",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "25-south.com",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana)_Chobe_River_Botswana.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Elefantes adultos com um filhote na beira do rio Chobe, em Botsuana",
+    "en": "Adult elephants with a calf beside the Chobe River, Botswana",
+    "es": "Elefantes adultos con una cría a orillas del río Chobe, en Botsuana",
+    "fr": "Éléphants adultes avec un petit au bord de la rivière Chobe, au Botswana"
+   },
+   "ano_filme": "2020",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "apollo-13-home-safe": {
+   "tipo": "A",
+   "commons": "Apollo 13 launch.jpg",
+   "imagem": "v1/leves-h/Apollo_13_launch-b2b8cb38",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_13_launch.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O foguete Saturno V da Apollo 13 subindo na decolagem",
+    "en": "Apollo 13’s Saturn V rocket rising at launch",
+    "es": "El cohete Saturno V del Apolo 13 subiendo en el despegue",
+    "fr": "La fusée Saturn V d’Apollo 13 au décollage"
+   },
+   "ano_filme": null,
+   "ano_foto": 1970,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "journeys-of-apollo": {
+   "tipo": "A",
+   "commons": "AS15-88-11866 - Apollo 15 flag, rover, LM, Irwin - restoration1.jpg",
+   "imagem": "v1/leves-c/AS15-88-11866_-_Apollo_15_flag__rover__LM__Irwin_-_restorati-153c4925",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA, restauração de Bammesk",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg",
+   "posicao": "50% 45%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Astronauta da Apollo 15 ao lado da bandeira, do módulo lunar e do jipe, com um morro cinza atrás",
+    "en": "Apollo 15 astronaut beside the flag, the lunar module and the rover, with a grey hill behind",
+    "es": "Astronauta del Apolo 15 junto a la bandera, el módulo lunar y el vehículo, con una colina gris detrás",
+    "fr": "Astronaute d’Apollo 15 près du drapeau, du module lunaire et du rover, une colline grise derrière lui"
+   },
+   "ano_filme": null,
+   "ano_foto": 1971,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "antarctic-adventure": {
+   "tipo": "A",
+   "commons": "Edmund Hillary, c. 1953, autograph removed.jpg",
+   "imagem": "v1/leves-c/Edmund_Hillary__c__1953__autograph_removed-d6c3f193",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Autor não informado",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary,_c._1953,_autograph_removed.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "inteira",
+   "alt": {
+    "pt": "Edmund Hillary de cabelo ao vento e casaco de montanha, em foto antiga em preto e branco",
+    "en": "Edmund Hillary with windblown hair and a mountain jacket, in an old black and white photograph",
+    "es": "Edmund Hillary con el pelo al viento y chaqueta de montaña, en una foto antigua en blanco y negro",
+    "fr": "Edmund Hillary, cheveux au vent et veste de montagne, sur une photo ancienne en noir et blanc"
+   },
+   "ano_filme": "1957",
+   "ano_foto": 1953,
+   "epoca": "combina"
+  },
+  "planetary-defenders": {
+   "tipo": "B",
+   "commons": "Chelyabinsk meteor trace 15-02-2013.jpg",
+   "imagem": "v1/leves-h/Chelyabinsk_meteor_trace_15-02-2013-d000d3ed",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "Nikita Plekhanov",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Chelyabinsk_meteor_trace_15-02-2013.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O rastro deixado no céu pelo asteroide que explodiu perto de Tcheliabinsk, na Rússia, em 2013",
+    "en": "The trail left in the sky by the asteroid that exploded near Chelyabinsk, Russia, in 2013",
+    "es": "El rastro que dejó en el cielo el asteroide que explotó cerca de Cheliábinsk, Rusia, en 2013",
+    "fr": "La traînée laissée dans le ciel par l’astéroïde qui a explosé près de Tcheliabinsk, en Russie, en 2013"
+   },
+   "ano_filme": "2025",
+   "ano_foto": 2013,
+   "epoca": "combina"
+  },
+  "there-was-voyager": {
+   "tipo": "A",
+   "commons": "Neptune Voyager2 color calibrated.png",
+   "imagem": "v1/leves-c/Neptune_Voyager2_color_calibrated-41ea5d01",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA / Voyager 2 / Ardenau4",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Neptune_Voyager2_color_calibrated.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Netuno, azul-claro, com faixas suaves, fotografado pela Voyager 2",
+    "en": "Neptune, pale blue with soft bands, photographed by Voyager 2",
+    "es": "Neptuno, azul claro, con franjas suaves, fotografiado por la Voyager 2",
+    "fr": "Neptune, bleu pâle aux bandes douces, photographiée par Voyager 2"
+   },
+   "ano_filme": null,
+   "ano_foto": 1989,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "benzeiros-e-canoas": {
+   "tipo": "B",
+   "commons": "Parque Nacional de Anavilhanas LlerenaFelippe (02).jpg",
+   "imagem": "v1/leves-h/Parque_Nacional_de_Anavilhanas_LlerenaFelippe__02_-ecfbb1f6",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "LlerenaFelippe",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_de_Anavilhanas_LlerenaFelippe_(02).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Nuvens refletidas nas águas escuras do rio Negro, no Parque Nacional de Anavilhanas",
+    "en": "Clouds reflected in the dark waters of the Negro River, in Anavilhanas National Park",
+    "es": "Nubes reflejadas en las aguas oscuras del río Negro, en el Parque Nacional de Anavilhanas",
+    "fr": "Nuages reflétés dans les eaux sombres du rio Negro, dans le parc national d'Anavilhanas"
+   },
+   "ano_filme": null,
+   "ano_foto": 2023,
+   "epoca": "falta o ano do filme"
+  },
+  "kupe-voyaging": {
+   "tipo": "B",
+   "commons": "Hokule'a.jpg",
+   "imagem": "v1/leves-h/Hokule_a-cdf28120",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Phil Uhl",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hokule'a.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Canoa de dois cascos com duas velas em forma de pinça, gente no convés e barcos em volta, perto da costa",
+    "en": "Double-hulled canoe with two claw-shaped sails, people on deck and boats around it, near the coast",
+    "es": "Canoa de dos cascos con dos velas en forma de pinza, gente en cubierta y barcos alrededor, cerca de la costa",
+    "fr": "Pirogue à deux coques et deux voiles en forme de pince, des gens sur le pont et des bateaux autour, près de la côte"
+   },
+   "ano_filme": "1993",
+   "ano_foto": 1976,
+   "epoca": "combina"
+  },
+  "dive-edge-of-creation": {
+   "tipo": "A",
+   "commons": "ALVIN submersible.jpg",
+   "imagem": "v1/leves-h/ALVIN_submersible-d49ccd3a",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NOAA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O submarino Alvin debaixo da água azul, com o braço mecânico na frente",
+    "en": "The submersible Alvin in blue water, with its mechanical arm in front",
+    "es": "El submarino Alvin bajo el agua azul, con el brazo mecánico delante",
+    "fr": "Le sous-marin Alvin dans l’eau bleue, son bras mécanique à l’avant"
+   },
+   "ano_filme": "1979",
+   "ano_foto": 1978,
+   "epoca": "combina"
+  },
+  "nheengatu-barahona": {
+   "tipo": "B",
+   "commons": "Rio Amazonas e suas flores nas Anavilhanas.jpg",
+   "imagem": "v1/leves-h/Rio_Amazonas_e_suas_flores_nas_Anavilhanas-61ce76a2",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Lina Esposito",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Amazonas_e_suas_flores_nas_Anavilhanas.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Flores cor-de-rosa caídas na água da mata alagada, em Anavilhanas",
+    "en": "Fallen pink flowers on the water of the flooded forest in Anavilhanas",
+    "es": "Flores rosadas caídas en el agua del bosque inundado, en Anavilhanas",
+    "fr": "Fleurs roses tombées sur l'eau de la forêt inondée, à Anavilhanas"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2019,
+   "epoca": "combina"
+  },
+  "flight-of-apollo-11": {
+   "tipo": "A",
+   "commons": "Apollo 11 Crew in Raft before Recovery - GPN-2000-001212.jpg",
+   "imagem": "v1/leves-h/Apollo_11_Crew_in_Raft_before_Recovery_-_GPN-2000-001212-841d360e",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew_in_Raft_before_Recovery_-_GPN-2000-001212.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A cápsula da Apollo 11 no mar, com a tripulação num bote de borracha à espera do resgate",
+    "en": "The Apollo 11 capsule at sea, with the crew in a raft waiting for recovery",
+    "es": "La cápsula del Apolo 11 en el mar, con la tripulación en una balsa a la espera del rescate",
+    "fr": "La capsule d’Apollo 11 en mer, l’équipage dans un canot en attendant la récupération"
+   },
+   "ano_filme": null,
+   "ano_foto": 1969,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "the-last-ocean": {
+   "tipo": "A",
+   "commons": "Ross Sea, Summer 2016 25.jpg",
+   "imagem": "v1/leves-c/Ross_Sea__Summer_2016_25-6bd85a03",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Francisco Ardini/PNRA",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ross_Sea,_Summer_2016_25.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Placas de gelo quebradas no mar de Ross, na Antártida",
+    "en": "Broken ice floes in the Ross Sea, Antarctica",
+    "es": "Placas de hielo rotas en el mar de Ross, en la Antártida",
+    "fr": "Plaques de glace brisées en mer de Ross, en Antarctique"
+   },
+   "ano_filme": "2012",
+   "ano_foto": 2016,
+   "epoca": "combina"
+  },
+  "esclaves-tromelin": {
+   "tipo": "A",
+   "commons": "Tromelin by franek2.jpg",
+   "imagem": "v1/leves-h/Tromelin_by_franek2-50690b80",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "franek2",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tromelin_by_franek2.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A ilha Tromelin, baixa e aberta ao vento, no oceano Índico",
+    "en": "Tromelin island, low and open to the wind, in the Indian Ocean",
+    "es": "La isla Tromelin, baja y abierta al viento, en el océano Índico",
+    "fr": "L’île Tromelin, basse et ouverte au vent, dans l’océan Indien"
+   },
+   "ano_filme": null,
+   "ano_foto": 2012,
+   "epoca": "falta o ano do filme"
+  },
+  "listen-to-the-universe": {
+   "tipo": "B",
+   "commons": "Crab Nebula.jpg",
+   "imagem": "v1/leves-h/Crab_Nebula-6eb57b6a",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA, ESA, J. Hester e A. Loll (Arizona State University)",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Nebulosa do Caranguejo, com filamentos laranja e verdes em volta de um centro azulado",
+    "en": "The Crab Nebula, with orange and green filaments around a bluish centre",
+    "es": "La Nebulosa del Cangrejo, con filamentos naranjas y verdes alrededor de un centro azulado",
+    "fr": "La nébuleuse du Crabe, avec des filaments orange et verts autour d’un centre bleuté"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "saude-velho-chico": {
+   "tipo": "B",
+   "commons": "Cachoeira Casca d'Anta - Parte Baixa.jpg",
+   "imagem": "v1/leves/6b16645d10f80bcde866617a_lugar-can-hero",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Renato van Ray",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cachoeira_Casca_d'Anta_-_Parte_Baixa.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Uma cachoeira alta e fina caindo entre dois paredões de rocha cobertos de vegetação, com pedras grandes no pé",
+    "en": "A tall, thin waterfall dropping between two vegetated rock walls, with large boulders at its foot",
+    "es": "Una cascada alta y fina que cae entre dos paredones de roca con vegetación, con grandes piedras al pie",
+    "fr": "Une cascade haute et fine tombant entre deux parois rocheuses couvertes de végétation, avec de gros blocs à son pied"
+   },
+   "ano_filme": "2018",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "serengeti-laboratory": {
+   "tipo": "A",
+   "commons": "Western white-bearded wildebeest (Connochaetes taurinus mearnsi) Mara River crossing 2d.jpg",
+   "imagem": "v1/leves/6b0827b194b1cb38e199028c_serengeti-hero2",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Charles J. Sharp",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Western_white-bearded_wildebeest_(Connochaetes_taurinus_mearnsi)_Mara_River_crossing_2d.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Milhares de gnus descendo um barranco de terra para atravessar o rio Mara, com árvores verdes ao fundo",
+    "en": "Thousands of wildebeest coming down a dirt bank to cross the Mara River, with green trees in the background",
+    "es": "Miles de ñus bajando por una ladera de tierra para cruzar el río Mara, con árboles verdes al fondo",
+    "fr": "Des milliers de gnous dévalant une berge de terre pour traverser la rivière Mara, avec des arbres verts en arrière-plan"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "vulcao-nao-para": {
+   "tipo": "A",
+   "commons": "Vulcão dos Capelinhos 2023-03-04-6.jpg",
+   "imagem": "v1/leves/6b095f26d373522801620b53_lugar-azores-capelinhos",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "The Cosmonaut",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vulc%C3%A3o_dos_Capelinhos_2023-03-04-6.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Encosta de cinza vulcânica escura à beira do mar, com um farol em ruínas",
+    "en": "Slope of dark volcanic ash by the sea, with a ruined lighthouse",
+    "es": "Ladera de ceniza volcánica oscura junto al mar, con un faro en ruinas",
+    "fr": "Pente de cendre volcanique sombre au bord de la mer, avec un phare en ruine"
+   },
+   "ano_filme": null,
+   "ano_foto": 2023,
+   "epoca": "falta o ano do filme"
+  },
+  "meteorites-antarctica": {
+   "tipo": "B",
+   "commons": "Canyon Diablo meteorite 221 pounds.jpg",
+   "imagem": "v1/leves-h/Canyon_Diablo_meteorite_221_pounds-625d6a71",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Christian Wirth",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Canyon_Diablo_meteorite_221_pounds.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Bloco escuro de metal, cheio de buracos e saliências, sobre um suporte de museu com placa",
+    "en": "Dark block of metal full of hollows and ridges, on a museum stand with a label",
+    "es": "Bloque oscuro de metal, lleno de huecos y salientes, sobre un soporte de museo con cartel",
+    "fr": "Bloc de métal sombre, plein de creux et de bosses, sur un socle de musée avec une étiquette"
+   },
+   "ano_filme": "2020",
+   "ano_foto": 2004,
+   "epoca": "combina"
+  },
+  "the-great-achievement": {
+   "tipo": "A",
+   "commons": "Tractors in Antarctica (1957).JPG",
+   "imagem": "v1/leves-c/Tractors_in_Antarctica__1957_-d42461ef",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Cliff Dickey, U.S. Navy",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tractors_in_Antarctica_(1957).JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Três tratores azuis e vermelhos com esteiras puxando cabines sobre a neve, em 1957",
+    "en": "Three blue and red tractors with tracks hauling cabins over the snow, 1957",
+    "es": "Tres tractores azules y rojos con orugas tirando de cabinas sobre la nieve, en 1957",
+    "fr": "Trois tracteurs bleus et rouges à chenilles tirant des cabines sur la neige, en 1957"
+   },
+   "ano_filme": "1958",
+   "ano_foto": 1957,
+   "epoca": "combina"
+  },
+  "beak-of-the-finch": {
+   "tipo": "A",
+   "commons": "Darwin's finches by Gould.jpg",
+   "imagem": "v1/leves-h/Darwin_s_finches_by_Gould-aecd9ae8",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "John Gould",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Darwin's_finches_by_Gould.jpg",
+   "posicao": "50% 10%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Gravura em preto e branco de quatro cabeças de tentilhão, com bicos de tamanhos diferentes",
+    "en": "Black-and-white engraving of four finch heads with bills of different sizes",
+    "es": "Grabado en blanco y negro de cuatro cabezas de pinzón con picos de distinto tamaño",
+    "fr": "Gravure en noir et blanc de quatre têtes de pinsons aux becs de tailles différentes"
+   },
+   "ano_filme": null,
+   "ano_foto": 1845,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "cosmic-dawn": {
+   "tipo": "A",
+   "commons": "NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg",
+   "imagem": "v1/leves-h/NASA_s_Webb_Reveals_Cosmic_Cliffs__Glittering_Landscape_of_S-9f886bf9",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA, ESA, CSA, STScI",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Os Penhascos Cósmicos vistos pelo James Webb: nuvens cor de ferrugem sob um céu azul com estrelas",
+    "en": "The Cosmic Cliffs seen by James Webb: rust-coloured clouds under a blue sky with stars",
+    "es": "Los Acantilados Cósmicos vistos por el James Webb: nubes de color óxido bajo un cielo azul con estrellas",
+    "fr": "Les Falaises cosmiques vues par James Webb : des nuages couleur rouille sous un ciel bleu étoilé"
+   },
+   "ano_filme": "2025",
+   "ano_foto": 2022,
+   "epoca": "combina"
+  },
+  "artemis-i-documentary": {
+   "tipo": "A",
+   "commons": "Orion Approaches Moon for Outbound Powered Flyby.jpg",
+   "imagem": "v1/leves-c/Orion_Approaches_Moon_for_Outbound_Powered_Flyby-209c2571",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Orion_Approaches_Moon_for_Outbound_Powered_Flyby.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A nave Orion em primeiro plano, com a Lua inteira ao fundo",
+    "en": "The Orion spacecraft in the foreground, with the whole Moon behind",
+    "es": "La nave Orion en primer plano, con la Luna entera al fondo",
+    "fr": "Le vaisseau Orion au premier plan, avec la Lune entière derrière"
+   },
+   "ano_filme": "2023",
+   "ano_foto": 2022,
+   "epoca": "combina"
+  },
+  "artifishal": {
+   "tipo": "B",
+   "commons": "A brown bear at Brooks Falls captures a salmon in its jaws.jpg",
+   "imagem": "v1/leves/6b0794709ddccc143653dcb4_mapa-fa-w1",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Peter Pearsall",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_brown_bear_at_Brooks_Falls_captures_a_salmon_in_its_jaws.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Urso-pardo com um salmão na boca, diante de uma cachoeira, no Alasca",
+    "en": "Brown bear with a salmon in its mouth in front of a waterfall in Alaska",
+    "es": "Oso pardo con un salmón en la boca, delante de una cascada, en Alaska",
+    "fr": "Ours brun, un saumon dans la gueule, devant une cascade en Alaska"
+   },
+   "ano_filme": "2019",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "cinematografo-dresden": {
+   "tipo": "B",
+   "commons": "Carlos Chagas.png",
+   "imagem": "v1/leves-h/Carlos_Chagas-61ff7192",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "J. Pinto, Instituto Oswaldo Cruz/ZEISS Microscopy",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Carlos_Chagas.png",
+   "posicao": "50% 12%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Carlos Chagas de jaleco branco, sentado ao lado do microscópio, em foto antiga",
+    "en": "Carlos Chagas in a white coat, seated beside a microscope, in an old photograph",
+    "es": "Carlos Chagas con bata blanca, sentado junto al microscopio, en una foto antigua",
+    "fr": "Carlos Chagas en blouse blanche, assis près d’un microscope, sur une photo ancienne"
+   },
+   "ano_filme": "2011",
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "corazon-salado": {
+   "tipo": "B",
+   "commons": "ISS064-E-44399 - View of South America - Patagonia - Northern Patagonian Ice Field - Gulf of Penas - Isla Javier (cropped).jpg",
+   "imagem": "v1/leves-h/ISS064-E-44399_-_View_of_South_America_-_Patagonia_-_Norther-c9ba17d0",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:ISS064-E-44399_-_View_of_South_America_-_Patagonia_-_Northern_Patagonian_Ice_Field_-_Gulf_of_Penas_-_Isla_Javier_(cropped).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A costa recortada da Patagônia chilena vista do espaço, com o golfo de Penas e uma grande mancha branca de gelo",
+    "en": "The broken coast of Chilean Patagonia seen from space, with the Gulf of Penas and a large white patch of ice",
+    "es": "La costa recortada de la Patagonia chilena vista desde el espacio, con el golfo de Penas y una gran mancha blanca de hielo",
+    "fr": "La côte découpée de la Patagonie chilienne vue de l’espace, avec le golfe de Penas et une grande tache blanche de glace"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "run-to-save-a-watershed": {
+   "tipo": "B",
+   "commons": "Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg",
+   "imagem": "v1/leves-h/Laguna_Diamante__al_fondo_Volc_n_Maip___Mendoza__Argentina_--8fb0c7c1",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "rodoluca",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Laguna_Diamante._al_fondo_Volc%C3%A1n_Maip%C3%BA,_Mendoza,_Argentina_-_panoramio.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Laguna del Diamante com o vulcão Maipo ao fundo",
+    "en": "Laguna del Diamante with Maipo volcano behind it",
+    "es": "La Laguna del Diamante con el volcán Maipo al fondo",
+    "fr": "La Laguna del Diamante avec le volcan Maipo en arrière-plan"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "dirtbag": {
+   "tipo": "B",
+   "commons": "Mount Foraker in April 2016.jpg",
+   "imagem": "v1/leves/6b0793d25aa453847bd76c70_denali-foraker",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "John Pennell/U.S. Army",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Foraker_in_April_2016.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O monte Foraker, no Alasca, coberto de neve e gelo",
+    "en": "Mount Foraker, Alaska, covered in snow and ice",
+    "es": "El monte Foraker, en Alaska, cubierto de nieve y hielo",
+    "fr": "Le mont Foraker, en Alaska, couvert de neige et de glace"
+   },
+   "ano_filme": "2017",
+   "ano_foto": 2016,
+   "epoca": "combina"
+  },
+  "origin-of-humans": {
+   "tipo": "B",
+   "commons": "Ethiopia - Lake Assale.jpg",
+   "imagem": "v1/leves/6b085f2042ce9c09a6ce9af1_lugar-ertaale-assale",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Thomas Fuhrmann",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ethiopia_-_Lake_Assale.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Rochas refletidas no sal do lago Assale, na região de Afar, na Etiópia, ao entardecer",
+    "en": "Rocks reflected on the salt of Lake Assale, Afar region, Ethiopia, at dusk",
+    "es": "Rocas reflejadas en la sal del lago Assale, en la región de Afar, Etiopía, al atardecer",
+    "fr": "Rochers reflétés sur le sel du lac Assale, région de l’Afar, Éthiopie, au crépuscule"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "hubble-15-years": {
+   "tipo": "A",
+   "commons": "Hubble 2009 close-up 2.jpg",
+   "imagem": "v1/leves-c/Hubble_2009_close-up_2-4c99f0fa",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O telescópio Hubble no espaço, prateado, com os painéis solares abertos",
+    "en": "The Hubble telescope in space, silver, with its solar panels open",
+    "es": "El telescopio Hubble en el espacio, plateado, con los paneles solares abiertos",
+    "fr": "Le télescope Hubble dans l’espace, argenté, panneaux solaires déployés"
+   },
+   "ano_filme": "2005",
+   "ano_foto": 2009,
+   "epoca": "combina"
+  },
+  "k2-impossible-descent": {
+   "tipo": "A",
+   "commons": "K2 from Concordia - 3.jpg",
+   "imagem": "v1/leves/6b099c097bed007efa592334_6b0999e74fa0e3a5d306b47d_lugar-k2-hero",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Sallahuddin shah",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:K2_from_Concordia_-_3.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A pirâmide nevada do K2 vista de Concordia, sob céu azul, com a encosta rochosa de outra montanha à esquerda",
+    "en": "The snowy pyramid of K2 seen from Concordia, under a blue sky, with the rocky slope of another mountain on the left",
+    "es": "La pirámide nevada del K2 vista desde Concordia, bajo un cielo azul, con la ladera rocosa de otra montaña a la izquierda",
+    "fr": "La pyramide enneigée du K2 vue de Concordia, sous un ciel bleu, avec le versant rocheux d’une autre montagne à gauche"
+   },
+   "ano_filme": "2019",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "krenak": {
+   "tipo": "B",
+   "commons": "Ailton Krenak (5269420566).jpg",
+   "imagem": "v1/leves-h/Ailton_Krenak__5269420566_-90c75095",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Garapa/Produção Cultural no Brasil",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ailton_Krenak_(5269420566).jpg",
+   "posicao": "50% 20%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Ailton Krenak sentado numa cadeira, de camisa azul, olhando para a câmera",
+    "en": "Ailton Krenak seated in a chair, in a blue shirt, looking at the camera",
+    "es": "Ailton Krenak sentado en una silla, con camisa azul, mirando a la cámara",
+    "fr": "Ailton Krenak assis sur une chaise, en chemise bleue, regardant l’objectif"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "lunag-ri-2": {
+   "tipo": "B",
+   "commons": "Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas.jpg",
+   "imagem": "v1/leves/6b072ea3de020340f06d2daa_mapa-destaque-2211959",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Vyacheslav Argenberg",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Everest e o Nuptse nevados acima da geleira do Khumbu, no Nepal",
+    "en": "Snowy Everest and Nuptse above the Khumbu Glacier, Nepal",
+    "es": "El Everest y el Nuptse nevados sobre el glaciar del Khumbu, en Nepal",
+    "fr": "L’Everest et le Nuptse enneigés au-dessus du glacier du Khumbu, au Népal"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "the-fishermans-son": {
+   "tipo": "B",
+   "commons": "Escaping the jaws of a Banzai Pipeline wave.jpg",
+   "imagem": "v1/leves/6b07947bcb57fb9d43b69d01_mapa-fa-q41",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Fosterand sons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Escaping_the_jaws_of_a_Banzai_Pipeline_wave.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Surfista saindo de um tubo numa onda grande no Havaí",
+    "en": "Surfer coming out of the barrel of a big wave in Hawaii",
+    "es": "Surfista saliendo del tubo de una ola grande en Hawái",
+    "fr": "Surfeur sortant du tube d’une grosse vague à Hawaï"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "guide-gorongosa": {
+   "tipo": "B",
+   "commons": "Lion Ngorongoro 2.jpg",
+   "imagem": "v1/leves-h/Lion_Ngorongoro_2-a1e1ad60",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Naturedata",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lion_Ngorongoro_2.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Leão de juba escura caminha por uma estrada de terra em Ngorongoro",
+    "en": "Dark-maned lion walking on a dirt road in Ngorongoro",
+    "es": "León de melena oscura camina por un camino de tierra en Ngorongoro",
+    "fr": "Lion à crinière sombre marchant sur une piste de terre au Ngorongoro"
+   },
+   "ano_filme": null,
+   "ano_foto": 2008,
+   "epoca": "falta o ano do filme"
+  },
+  "o-jabuti-e-a-anta": {
+   "tipo": "A",
+   "commons": "Rio Xingú, no Mato Grosso.jpg",
+   "imagem": "v1/leves-h/Rio_Xing___no_Mato_Grosso-aba0b70f",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Coordenação-Geral de Observação da Terra/INPE",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Xing%C3%BA,_no_Mato_Grosso.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O rio Xingu visto por satélite, uma faixa azul entre a floresta verde",
+    "en": "The Xingu River seen by satellite, a blue band through green forest",
+    "es": "El río Xingu visto por satélite, una franja azul entre la selva verde",
+    "fr": "Le fleuve Xingu vu par satellite, une bande bleue dans la forêt verte"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "the-refuge": {
+   "tipo": "B",
+   "commons": "Caribou (48750430768).jpg",
+   "imagem": "v1/leves-h/Caribou__48750430768_-2842679",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "U.S. Fish and Wildlife Service",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caribou_(48750430768).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Caribu caminhando por um leito de rio com pedras e vegetação verde ao fundo",
+    "en": "Caribou walking across a stony riverbed with green vegetation behind",
+    "es": "Caribú caminando por un lecho de río pedregoso con vegetación verde al fondo",
+    "fr": "Caribou marchant dans un lit de rivière caillouteux, avec de la végétation verte en arrière-plan"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "sea-country": {
+   "tipo": "B",
+   "commons": "Thursday Island Looking Across To Hammond Island QUT-7206.jpg",
+   "imagem": "v1/leves/6b09930dd8c15c33f03e7287_6b099156138cd4cfb761425f_lugar-trs-hero",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Jack Bain",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Thursday_Island_Looking_Across_To_Hammond_Island_QUT-7206.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Casas entre árvores no alto de um morro, com o mar azul e ilhas ao fundo",
+    "en": "Houses among trees on a hilltop, with blue sea and islands behind",
+    "es": "Casas entre árboles en lo alto de una colina, con el mar azul e islas al fondo",
+    "fr": "Maisons parmi les arbres en haut d’une colline, avec la mer bleue et des îles au fond"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "pororoca": {
+   "tipo": "B",
+   "commons": "Mouths of amazon geocover 1990.png",
+   "imagem": "v1/leves/6b245236c639fe16007245c0_rec-marajo-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mouths_of_amazon_geocover_1990.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Imagem de satélite em cores falsas da foz do Amazonas, com canais azuis cortando terras verdes e rosadas e o oceano escuro à direita",
+    "en": "False-colour satellite image of the Amazon mouth, with blue channels cutting through green and pink land and the dark ocean on the right",
+    "es": "Imagen satelital en falso color de la desembocadura del Amazonas, con canales azules que cortan tierras verdes y rosadas y el océano oscuro a la derecha",
+    "fr": "Image satellite en fausses couleurs de l’embouchure de l’Amazone, avec des chenaux bleus qui traversent des terres vertes et roses et l’océan sombre à droite"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "takayna": {
+   "tipo": "B",
+   "commons": "Fauna de Tasmania10.JPG",
+   "imagem": "v1/leves-h/Fauna_de_Tasmania10-caccc707",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fauna_de_Tasmania10.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Vombate de pelo cinzento sobre a grama, no parque nacional de Cradle Mountain",
+    "en": "Grey-furred wombat on the grass, in the national park at Cradle Mountain",
+    "es": "Uómbat de pelaje gris sobre la hierba, en el parque nacional de Cradle Mountain",
+    "fr": "Wombat au pelage gris dans l'herbe, dans le parc national de Cradle Mountain"
+   },
+   "ano_filme": null,
+   "ano_foto": 2010,
+   "epoca": "falta o ano do filme"
+  },
+  "a-salmon-nation": {
+   "tipo": "B",
+   "commons": "2016-06-13 10-52-37 80.0 Iceland - Hellu Hella.jpg",
+   "imagem": "v1/leves/6b08751078c05527ab9aa53f_6b086fd94f39a731ff8b49a1_lugar-hekla-estrada",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Hansueli Krapf",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:2016-06-13_10-52-37_80.0_Iceland_-_Hellu_Hella.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Hekla nevado visto de uma estrada perto de Hella, com cavalos no pasto",
+    "en": "Snowy Hekla seen from a road near Hella, with horses in the pasture",
+    "es": "El Hekla nevado visto desde una carretera cerca de Hella, con caballos en el pasto",
+    "fr": "L’Hekla enneigé vu d’une route près de Hella, avec des chevaux au pâturage"
+   },
+   "ano_filme": null,
+   "ano_foto": 2016,
+   "epoca": "falta o ano do filme"
+  },
+  "art-of-flight": {
+   "tipo": "B",
+   "commons": "Martial Mountains 1.JPG",
+   "imagem": "v1/leves/6b097309ab2d96378cabf314_lugar-ush-martial",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Fredlyfish4",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Martial_Mountains_1.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Montanhas nevadas e escarpadas acima da floresta",
+    "en": "Jagged snowy mountains above the forest",
+    "es": "Montañas nevadas y escarpadas sobre el bosque",
+    "fr": "Montagnes enneigées et escarpées au-dessus de la forêt"
+   },
+   "ano_filme": "2011",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "vlt-tale": {
+   "tipo": "B",
+   "commons": "A magical night in the Atacama Desert (potw2348a).jpg",
+   "imagem": "v1/leves-h/A_magical_night_in_the_Atacama_Desert__potw2348a_-78a0dfbc",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "P. Horálek/ESO",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_magical_night_in_the_Atacama_Desert_(potw2348a).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Via Láctea no céu do deserto do Atacama, no Chile, acima de uma pedra pontuda",
+    "en": "The Milky Way in the sky over the Atacama Desert, Chile, above a pointed rock",
+    "es": "La Vía Láctea en el cielo del desierto de Atacama, en Chile, sobre una roca puntiaguda",
+    "fr": "La Voie lactée dans le ciel du désert d’Atacama, au Chili, au-dessus d’un rocher pointu"
+   },
+   "ano_filme": null,
+   "ano_foto": 2023,
+   "epoca": "falta o ano do filme"
+  },
+  "lagrimas-da-amazonia": {
+   "tipo": "B",
+   "commons": "DeforestationBR163.jpg",
+   "imagem": "v1/leves-h/DeforestationBR163-f0541717",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:DeforestationBR163.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Vista do espaço: fumaça de queimadas sobre a floresta amazônica, com áreas já abertas",
+    "en": "Seen from space: smoke from fires over the Amazon forest, with areas already cleared",
+    "es": "Vista desde el espacio: humo de incendios sobre la selva amazónica, con zonas ya abiertas",
+    "fr": "Vue de l’espace : la fumée des feux sur la forêt amazonienne, avec des zones déjà défrichées"
+   },
+   "ano_filme": null,
+   "ano_foto": 2014,
+   "epoca": "falta o ano do filme"
+  },
+  "acores-prodigio": {
+   "tipo": "A",
+   "commons": "Lagoa das Sete Cidades, Miradouro da vista do Rei, Sete Cidades, Ponta Delgada, ilha de São Miguel, Açores.JPG",
+   "imagem": "v1/leves/6b0960e21f4c3e84bbe7176d_6b095f241f4c3e84bbe6af9a_lugar-azores-setecidades",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "José Luís Ávila Silveira/Pedro Noronha e Costa",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lagoa_das_Sete_Cidades,_Miradouro_da_vista_do_Rei,_Sete_Cidades,_Ponta_Delgada,_ilha_de_S%C3%A3o_Miguel,_A%C3%A7ores.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Duas lagoas, uma azul e outra verde, no fundo de uma grande cratera coberta de mata, vistas do alto",
+    "en": "Two lakes, one blue and one green, at the bottom of a large forested crater, seen from above",
+    "es": "Dos lagunas, una azul y otra verde, en el fondo de un gran cráter cubierto de bosque, vistas desde lo alto",
+    "fr": "Deux lacs, l’un bleu et l’autre vert, au fond d’un grand cratère couvert de végétation, vus d’en haut"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "baleia-a-vista": {
+   "tipo": "A",
+   "commons": "Azores 7255 (7901619500).jpg",
+   "imagem": "v1/leves/6b095f241f4c3e84bbe6afbc_lugar-azores-cacha1",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Luca Nebuloni",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Azores_7255_(7901619500).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Barco inflável com passageiros de colete laranja olhando a cauda de um cachalote que mergulha",
+    "en": "Inflatable boat with passengers in orange life jackets watching the tail of a diving sperm whale",
+    "es": "Lancha neumática con pasajeros con chaleco naranja mirando la cola de un cachalote que se sumerge",
+    "fr": "Bateau pneumatique avec des passagers en gilet orange regardant la queue d’un cachalot qui plonge"
+   },
+   "ano_filme": "1996",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "de-portugal-a-india": {
+   "tipo": "A",
+   "commons": "Cape of Good Hope from Cape Point.jpg",
+   "imagem": "v1/leves/6b099bf972cd71e473d65267_lugar-cpt-boaesp",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Martinvl",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cape_of_Good_Hope_from_Cape_Point.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Costa de penhascos e uma praia clara entre o mar azul-turquesa, vista do alto",
+    "en": "A coast of cliffs and a pale beach in turquoise sea, seen from above",
+    "es": "Costa de acantilados y una playa clara entre el mar turquesa, vista desde lo alto",
+    "fr": "Côte de falaises et plage claire au bord d’une mer turquoise, vue d’en haut"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "magic-kiwis-hillary": {
+   "tipo": "A",
+   "commons": "Edmund Hillary and Tenzing Norgay.jpg",
+   "imagem": "v1/leves-h/Edmund_Hillary_and_Tenzing_Norgay-a3b04c2c",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Jamling Tenzing Norgay",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Foto em preto e branco de dois alpinistas sorrindo, com óculos de neve na testa e cilindros de oxigênio nas costas",
+    "en": "Black-and-white photo of two smiling climbers with snow goggles on their foreheads and oxygen cylinders on their backs",
+    "es": "Foto en blanco y negro de dos alpinistas sonriendo, con gafas de nieve en la frente y botellas de oxígeno a la espalda",
+    "fr": "Photo en noir et blanc de deux alpinistes souriants, lunettes de neige sur le front et bouteilles d’oxygène sur le dos"
+   },
+   "ano_filme": "1989",
+   "ano_foto": 1953,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "eu-mais-um-xingu": {
+   "tipo": "B",
+   "commons": "Xingu Indigenous Park Southern Boundary.jpg",
+   "imagem": "v1/leves-c/Xingu_Indigenous_Park_Southern_Boundary-2c4f2588",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "JialiangGao",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Xingu_Indigenous_Park_Southern_Boundary.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Placa de terra protegida na beira de uma estrada, no limite sul da Terra Indígena do Xingu",
+    "en": "Protected land sign by a dirt road on the southern boundary of the Xingu Indigenous Park",
+    "es": "Cartel de tierra protegida junto a un camino, en el límite sur del Parque Indígena del Xingu",
+    "fr": "Panneau de terre protégée au bord d’une piste, à la limite sud du parc indigène du Xingu"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "furnas-vulcao": {
+   "tipo": "A",
+   "commons": "Retirada do Cozido, Furnas, São Miguel, Açores.JPG",
+   "imagem": "v1/leves/6b095f24f78d786d7dba4c0a_lugar-azores-furnas",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Sara Araújo Marques",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Retirada_do_Cozido,_Furnas,_S%C3%A3o_Miguel,_A%C3%A7ores.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Homens tirando panelas de cozido de buracos no chão, com vapor subindo da terra",
+    "en": "Men pulling stew pots out of holes in the ground, with steam rising from the earth",
+    "es": "Hombres sacando ollas de cocido de agujeros en el suelo, con vapor saliendo de la tierra",
+    "fr": "Hommes sortant des marmites de pot-au-feu de trous dans le sol, avec de la vapeur qui monte de la terre"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "hubble-great-telescope": {
+   "tipo": "A",
+   "commons": "Star-forming region S106 (captured by the Hubble Space Telescope).jpg",
+   "imagem": "v1/leves-h/Star-forming_region_S106__captured_by_the_Hubble_Space_Teles-2eb7fc04",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA & ESA",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Star-forming_region_S106_(captured_by_the_Hubble_Space_Telescope).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Região onde nascem estrelas vista pelo Hubble, com duas nuvens azuis em forma de asas",
+    "en": "Star-forming region seen by Hubble, with two blue wing-shaped clouds",
+    "es": "Región donde nacen estrellas vista por el Hubble, con dos nubes azules en forma de alas",
+    "fr": "Région où naissent des étoiles vue par Hubble, avec deux nuages bleus en forme d’ailes"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "maurice-volcan": {
+   "tipo": "A",
+   "commons": "Mauritius Seven-Coloured-Earths-01.jpg",
+   "imagem": "v1/leves-h/Mauritius_Seven-Coloured-Earths-01-addda7a7",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "CEphoto, Uwe Aranas",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mauritius_Seven-Coloured-Earths-01.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Dunas de terra marrom e avermelhada nas Terras das Sete Cores, em Chamarel, Maurício",
+    "en": "Mounds of brown and reddish earth at the Seven Coloured Earths, in Chamarel, Mauritius",
+    "es": "Lomas de tierra marrón y rojiza en la Tierra de los Siete Colores, en Chamarel, Mauricio",
+    "fr": "Ondulations de terre brune et rougeâtre à la Terre des Sept Couleurs, à Chamarel, Maurice"
+   },
+   "ano_filme": null,
+   "ano_foto": 2013,
+   "epoca": "falta o ano do filme"
+  },
+  "vulcoes-e-baleeiros": {
+   "tipo": "A",
+   "commons": "Pico Mountain (50680601297).jpg",
+   "imagem": "v1/leves/6b08748ac0ca99727d292cf3_6b086fd64471991e841cfa76_lugar-pico-hero",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Navin75",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_Mountain_(50680601297).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Montanha do Pico vista do mar, com nuvens na base e o cume livre",
+    "en": "Mount Pico seen from the sea, with clouds at its base and the summit clear",
+    "es": "La Montaña del Pico vista desde el mar, con nubes en la base y la cumbre despejada",
+    "fr": "Le mont Pico vu de la mer, avec des nuages à sa base et le sommet dégagé"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "glorious-journey-muir": {
+   "tipo": "A",
+   "commons": "Muir and Roosevelt restored.jpg",
+   "imagem": "v1/leves-h/Muir_and_Roosevelt_restored-9004d862",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Underwood & Underwood, Biblioteca do Congresso",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Muir_and_Roosevelt_restored.jpg",
+   "posicao": "50% 42%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "John Muir, à direita, e o presidente Theodore Roosevelt em Glacier Point, em Yosemite, em 1903",
+    "en": "John Muir, right, and President Theodore Roosevelt at Glacier Point, Yosemite, 1903",
+    "es": "John Muir, a la derecha, y el presidente Theodore Roosevelt en Glacier Point, en Yosemite, en 1903",
+    "fr": "John Muir, à droite, et le président Theodore Roosevelt à Glacier Point, à Yosemite, en 1903"
+   },
+   "ano_filme": null,
+   "ano_foto": 1903,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "karthala": {
+   "tipo": "A",
+   "commons": "Overviewing to Karthala crater.jpg",
+   "imagem": "v1/leves/6b26de5cd5543979ef632a2c_Overviewing_to_Karthala_crater-2f08816a-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Rokaso",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Overviewing_to_Karthala_crater.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A cratera do Karthala vista da borda, larga e cinzenta, sob céu azul",
+    "en": "The Karthala crater seen from the rim, wide and grey, under a blue sky",
+    "es": "El cráter del Karthala visto desde el borde, ancho y gris, bajo un cielo azul",
+    "fr": "Le cratère du Karthala vu du bord, large et gris, sous un ciel bleu"
+   },
+   "ano_filme": "2006",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "lisboa-outras-formas": {
+   "tipo": "B",
+   "commons": "Torre de Belém, Lisboa, Portugal, 2012-05-12, DD 16.JPG",
+   "imagem": "v1/leves-h/Torre_de_Bel_m__Lisboa__Portugal__2012-05-12__DD_16-1c8c78c5",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Torre_de_Bel%C3%A9m,_Lisboa,_Portugal,_2012-05-12,_DD_16.JPG",
+   "posicao": "50% 30%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Torre de Belém inteira, de pedra clara, na beira do rio Tejo, sob céu nublado",
+    "en": "The whole of Belém Tower, in pale stone, on the edge of the River Tagus, under a cloudy sky",
+    "es": "La Torre de Belém entera, de piedra clara, a la orilla del río Tajo, bajo un cielo nublado",
+    "fr": "La tour de Belém entière, en pierre claire, au bord du Tage, sous un ciel nuageux"
+   },
+   "ano_filme": null,
+   "ano_foto": 2012,
+   "epoca": "falta o ano do filme"
+  },
+  "infante-de-sagres": {
+   "tipo": "A",
+   "commons": "Cliffs of Fortaleza de Sagres.jpg",
+   "imagem": "v1/leves-h/Cliffs_of_Fortaleza_de_Sagres-34cfb286",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "High Contrast",
+   "licenca": "CC BY 3.0 de",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Fortaleza_de_Sagres.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Falésia alta e reta sobre o mar azul na região de Sagres",
+    "en": "High, sheer cliff above the blue sea in the Sagres area",
+    "es": "Acantilado alto y recto sobre el mar azul en la zona de Sagres",
+    "fr": "Haute falaise abrupte au-dessus de la mer bleue dans la région de Sagres"
+   },
+   "ano_filme": null,
+   "ano_foto": 2011,
+   "epoca": "falta o ano do filme"
+  },
+  "spirit-of-yosemite": {
+   "tipo": "A",
+   "commons": "Yosemite valley tunnel view 2010.JPG",
+   "imagem": "v1/leves/6b078b3cdce0472fbde4d42c_yosemite-hero",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "chensiyuan",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yosemite_valley_tunnel_view_2010.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Vale de Yosemite visto do Tunnel View, com El Capitan à esquerda, a cachoeira Bridalveil à direita e o Half Dome ao fundo",
+    "en": "Yosemite Valley seen from Tunnel View, with El Capitan on the left, Bridalveil Fall on the right and Half Dome in the distance",
+    "es": "El valle de Yosemite visto desde el Tunnel View, con El Capitan a la izquierda, la cascada Bridalveil a la derecha y el Half Dome al fondo",
+    "fr": "La vallée de Yosemite vue de Tunnel View, avec El Capitan à gauche, la cascade Bridalveil à droite et le Half Dome au fond"
+   },
+   "ano_filme": "2001",
+   "ano_foto": 2010,
+   "epoca": "combina"
+  },
+  "lynx-pardinus": {
+   "tipo": "A",
+   "commons": "Lince ibérico (Lynx pardinus), Almuradiel, Ciudad Real, España, 2021-12-19, DD 07.jpg",
+   "imagem": "v1/leves-c/Lince_ib_rico__Lynx_pardinus___Almuradiel__Ciudad_Real__Espa-1c6e059a",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Diego Delso",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_07.jpg",
+   "posicao": "50% 12%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Lince-ibérico de pé, com pelo pintado e pontas pretas nas orelhas",
+    "en": "Iberian lynx standing, with spotted fur and black ear tufts",
+    "es": "Lince ibérico de pie, con pelaje moteado y pinceles negros en las orejas",
+    "fr": "Lynx ibérique debout, au pelage tacheté et aux pinceaux noirs aux oreilles"
+   },
+   "ano_filme": "2003",
+   "ano_foto": 2021,
+   "epoca": "combina"
+  },
+  "birth-of-nasa": {
+   "tipo": "B",
+   "commons": "Katherine Johnson at NASA, in 1966.jpg",
+   "imagem": "v1/leves-h/Katherine_Johnson_at_NASA__in_1966-3aecafd0",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA, restauração de Adam Cuerden",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg",
+   "posicao": "50% 12%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A matemática Katherine Johnson na sua mesa de trabalho, na NASA, em 1966",
+    "en": "Mathematician Katherine Johnson at her desk at NASA in 1966",
+    "es": "La matemática Katherine Johnson en su mesa de trabajo, en la NASA, en 1966",
+    "fr": "La mathématicienne Katherine Johnson à son bureau à la NASA en 1966"
+   },
+   "ano_filme": null,
+   "ano_foto": 1966,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "serpa-pinto-rtp": {
+   "tipo": "A",
+   "commons": "Le major Serpa Pinto, PA04981.jpg",
+   "imagem": "v1/leves-h/Le_major_Serpa_Pinto__PA04981-61c68754",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Mespless",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Le_major_Serpa_Pinto,_PA04981.jpg",
+   "posicao": "50% 8%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Gravura antiga de Serpa Pinto, de chapéu e barba",
+    "en": "Old engraving of Serpa Pinto, with hat and beard",
+    "es": "Grabado antiguo de Serpa Pinto, con sombrero y barba",
+    "fr": "Gravure ancienne de Serpa Pinto, avec chapeau et barbe"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "territorios-de-resistencia": {
+   "tipo": "A",
+   "commons": "Museu Paulista (Museu do Ipiranga).jpg",
+   "imagem": "v1/leves-h/Museu_Paulista__Museu_do_Ipiranga_-395267b0",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "Cristian dos Santos Pereira",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Museu_Paulista_(Museu_do_Ipiranga).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O prédio do Museu do Ipiranga, em São Paulo",
+    "en": "The Ipiranga Museum building in São Paulo",
+    "es": "El edificio del Museo de Ipiranga, en São Paulo",
+    "fr": "Le bâtiment du musée de l’Ipiranga, à São Paulo"
+   },
+   "ano_filme": "2019",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "tao-longe-e-aqui": {
+   "tipo": "B",
+   "commons": "Bandiagara escarpment 2.jpg",
+   "imagem": "v1/leves/6b2703cbbcbcb516b9427b8d_Bandiagara_escarpment_2-63568db4-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Ferdinand Reus",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bandiagara_escarpment_2.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Casas e celeiros de pedra e barro encaixados sob a parede alaranjada da falésia de Bandiagara, acima de um campo de blocos de rocha e arbustos verdes",
+    "en": "Stone and mud houses and granaries set beneath the orange wall of the Bandiagara cliff, above a field of boulders and green shrubs",
+    "es": "Casas y graneros de piedra y barro encajados bajo la pared anaranjada del acantilado de Bandiagara, sobre un campo de bloques de roca y arbustos verdes",
+    "fr": "Maisons et greniers de pierre et de terre nichés sous la paroi orangée de la falaise de Bandiagara, au-dessus d’un champ de blocs rocheux et d’arbustes verts"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "ano-de-gorongosa": {
+   "tipo": "B",
+   "commons": "Elephants du parc de Virunga.jpg",
+   "imagem": "v1/leves/6b097c3fd5e27788ba7a542f_lugar-virunga-elefantes",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Beny tsangamusa",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Elephants_du_parc_de_Virunga.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Elefantes caminhando na savana verde perto de um lago",
+    "en": "Elephants walking on the green savanna near a lake",
+    "es": "Elefantes caminando por la sabana verde cerca de un lago",
+    "fr": "Éléphants marchant dans la savane verte près d’un lac"
+   },
+   "ano_filme": "2020",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "flight-901": {
+   "tipo": "A",
+   "commons": "Mt erebus.jpg",
+   "imagem": "v1/leves/6b079021c015d0e609ad7e36_mapa-vu-z50",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Richard Waitt, U.S. Geological Survey",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mt_erebus.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O monte Erebus coberto de neve, com um fio de fumaça no topo",
+    "en": "Mount Erebus covered in snow, with a wisp of smoke at the top",
+    "es": "El monte Erebus cubierto de nieve, con un hilo de humo en la cima",
+    "fr": "Le mont Erebus couvert de neige, avec un filet de fumée au sommet"
+   },
+   "ano_filme": "1981",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "usp-serra-do-imeri": {
+   "tipo": "B",
+   "commons": "Pico da Neblina (FAB).jpg",
+   "imagem": "v1/leves/6b0740b5b3b0999ae2144512_mapa-cume-pico-da-neblina",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Força Aérea Brasileira",
+   "licenca": "CC BY 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_(FAB).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Pico da Neblina, pontudo, entre nuvens, visto do ar",
+    "en": "Pointed Pico da Neblina among clouds, seen from the air",
+    "es": "El Pico da Neblina, puntiagudo, entre nubes, visto desde el aire",
+    "fr": "Le Pico da Neblina, pointu, entre les nuages, vu du ciel"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "na-sombra-do-buraco-negro": {
+   "tipo": "A",
+   "commons": "Black hole - Messier 87 crop max res.jpg",
+   "imagem": "v1/leves-h/Black_hole_-_Messier_87_crop_max_res-9494e18a",
+   "larguras": [
+    800
+   ],
+   "visto": false,
+   "credito": "Event Horizon Telescope",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A primeira imagem de um buraco negro: um anel alaranjado em volta de um centro escuro",
+    "en": "The first image of a black hole: an orange ring around a dark centre",
+    "es": "La primera imagen de un agujero negro: un anillo anaranjado alrededor de un centro oscuro",
+    "fr": "La première image d’un trou noir : un anneau orangé autour d’un centre sombre"
+   },
+   "ano_filme": "2019",
+   "ano_foto": 2019,
+   "epoca": "combina"
+  },
+  "mapping-mammoth-cave": {
+   "tipo": "A",
+   "commons": "Stephen Bishop Map of Mammoth Cave, Kentucky.png",
+   "imagem": "v1/leves-h/Stephen_Bishop_Map_of_Mammoth_Cave__Kentucky-b9ede50b",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Stephen Bishop",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Stephen_Bishop_Map_of_Mammoth_Cave,_Kentucky.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Um mapa antigo desenhado à mão com as galerias da caverna, rios e o título Map of the Mammoth Cave of Ky",
+    "en": "An old hand-drawn map with the cave's passages, rivers and the title Map of the Mammoth Cave of Ky",
+    "es": "Un mapa antiguo dibujado a mano con las galerías de la cueva, ríos y el título Map of the Mammoth Cave of Ky",
+    "fr": "Une ancienne carte dessinée à la main avec les galeries de la grotte, des rivières et le titre Map of the Mammoth Cave of Ky"
+   },
+   "ano_filme": null,
+   "ano_foto": 1842,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "alma-em-busca-das-origens": {
+   "tipo": "B",
+   "commons": "Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg",
+   "imagem": "v1/leves/6b244c959cd647597ce1aaf7_rec-atacama-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Luca Galuzzi",
+   "licenca": "CC BY-SA 2.5",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Miscanti_Lagoon_near_San_Pedro_de_Atacama_Chile_Luca_Galuzzi_2006.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Lagoa de margens brancas de sal ao pé de montanhas avermelhadas, sob céu azul, com uma estrada de terra e capim amarelo em primeiro plano",
+    "en": "Lagoon with white salt shores at the foot of reddish mountains under a blue sky, with a dirt road and yellow grass in the foreground",
+    "es": "Laguna de orillas blancas de sal al pie de montañas rojizas, bajo un cielo azul, con un camino de tierra y pasto amarillo en primer plano",
+    "fr": "Lagune aux rives blanches de sel au pied de montagnes rougeâtres, sous un ciel bleu, avec une piste de terre et de l’herbe jaune au premier plan"
+   },
+   "ano_filme": "2013",
+   "ano_foto": 2006,
+   "epoca": "combina"
+  },
+  "antartica-caminhos": {
+   "tipo": "A",
+   "commons": "Estação Antártica Comandante Ferraz (49346570571).jpg",
+   "imagem": "v1/leves-c/Esta__o_Ant_rtica_Comandante_Ferraz__49346570571_-4bbb0ed9",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Marinha do Brasil",
+   "licenca": "CC BY-SA 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Ant%C3%A1rtica_Comandante_Ferraz_(49346570571).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Estação Comandante Ferraz vista do alto, com neve e a baía em volta",
+    "en": "The Comandante Ferraz station seen from above, with snow and the bay around it",
+    "es": "La Estación Comandante Ferraz vista desde arriba, con nieve y la bahía alrededor",
+    "fr": "La station Comandante Ferraz vue d’en haut, entourée de neige et de la baie"
+   },
+   "ano_filme": "2020",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "grutas-de-iraquara": {
+   "tipo": "B",
+   "commons": "Gruta da Lapa Doce na Chapada Diamantina.jpg",
+   "imagem": "v1/leves/6b0a144ee377098aa976ac86_mapa-cv-y42",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Heris Luiz Cordeiro Rocha",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gruta_da_Lapa_Doce_na_Chapada_Diamantina.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Grande formação alaranjada na Gruta da Lapa Doce, em Iraquara, na Bahia",
+    "en": "Large orange formation in the Lapa Doce cave, Iraquara, Bahia, Brazil",
+    "es": "Gran formación anaranjada en la gruta Lapa Doce, en Iraquara, Bahía, Brasil",
+    "fr": "Grande concrétion orangée dans la grotte de Lapa Doce, à Iraquara, Bahia, Brésil"
+   },
+   "ano_filme": "2014",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "brasil-olhar-viajantes": {
+   "tipo": "B",
+   "commons": "Forèt Viérge Près Manqueritipa dans la province de Rio de Janeiro.png",
+   "imagem": "v1/leves-h/For_t_Vi_rge_Pr_s_Manqueritipa_dans_la_province_de_Rio_de_Ja-85a54f11",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Autor não informado",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:For%C3%A8t_Vi%C3%A9rge_Pr%C3%A8s_Manqueritipa_dans_la_province_de_Rio_de_Janeiro.png",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Litografia colorida de floresta densa com troncos enormes, palmeiras, samambaias e um riacho",
+    "en": "Coloured lithograph of dense forest with huge trunks, palms, ferns and a stream",
+    "es": "Litografía en color de selva densa con troncos enormes, palmeras, helechos y un arroyo",
+    "fr": "Lithographie en couleurs d’une forêt dense aux troncs immenses, avec palmiers, fougères et ruisseau"
+   },
+   "ano_filme": "2013",
+   "ano_foto": 1828,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "darwin-tiririca": {
+   "tipo": "B",
+   "commons": "Charles Darwin by G. Richmond.jpg",
+   "imagem": "v1/leves-h/Charles_Darwin_by_G__Richmond-927214f9",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "George Richmond",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Charles_Darwin_by_G._Richmond.jpg",
+   "posicao": "50% 14%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aquarela de um homem jovem de costeletas, sentado, com casaco escuro e colete azul",
+    "en": "Watercolour of a young man with sideburns, seated, in a dark coat and blue waistcoat",
+    "es": "Acuarela de un hombre joven de patillas, sentado, con abrigo oscuro y chaleco azul",
+    "fr": "Aquarelle d’un jeune homme à favoris, assis, manteau sombre et gilet bleu"
+   },
+   "ano_filme": "2016",
+   "ano_foto": 1840,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "serra-da-capivara-2026": {
+   "tipo": "A",
+   "commons": "Parque nacional serra da capivara-THIAGO CAMPI-03.jpg",
+   "imagem": "v1/leves-h/Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03-de536006",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Thiago Campi",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Pedra Furada, arco de rocha da Serra da Capivara, sob a Via Láctea",
+    "en": "Pedra Furada, a rock arch in Serra da Capivara, under the Milky Way",
+    "es": "La Pedra Furada, arco de roca de la Serra da Capivara, bajo la Vía Láctea",
+    "fr": "La Pedra Furada, arche de roche de la Serra da Capivara, sous la Voie lactée"
+   },
+   "ano_filme": "2026",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "titanic-1986": {
+   "tipo": "A",
+   "commons": "Titanic wreck bow.jpg",
+   "imagem": "v1/leves-c/Titanic_wreck_bow-6b32d708",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NOAA / Institute for Exploration",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Titanic_wreck_bow.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A proa do Titanic no fundo do mar, coberta de ferrugem",
+    "en": "The bow of the Titanic on the seabed, covered in rust",
+    "es": "La proa del Titanic en el fondo del mar, cubierta de óxido",
+    "fr": "La proue du Titanic au fond de la mer, couverte de rouille"
+   },
+   "ano_filme": "1986",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "primeiro-voo-lisboa-rio": {
+   "tipo": "A",
+   "commons": "Gago Coutinho e Sacadura Cabral, primeira travessia aérea do Atlântico Sul. 1922.jpg",
+   "imagem": "v1/leves/6b1ee76ce6d471717303d692_Gago_Coutinho_e_Sacadura_Cabral__primeira_travessia_a_rea_do-b4a02516-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Autor não informado",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral,_primeira_travessia_a%C3%A9rea_do_Atl%C3%A2ntico_Sul._1922.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Cartão de 1922 com os retratos dos dois aviadores, uma cruz vermelha e um hidroavião no mar",
+    "en": "1922 card with portraits of the two airmen, a red cross and a seaplane on the sea",
+    "es": "Tarjeta de 1922 con los retratos de los dos aviadores, una cruz roja y un hidroavión en el mar",
+    "fr": "Carte de 1922 avec les portraits des deux aviateurs, une croix rouge et un hydravion en mer"
+   },
+   "ano_filme": "1972",
+   "ano_foto": 1922,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "antartida-isolamento-esa": {
+   "tipo": "A",
+   "commons": "Yukimarimo at Concordia Station.jpg",
+   "imagem": "v1/leves-h/Yukimarimo_at_Concordia_Station-def0ccd",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Paride Legovini",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Yukimarimo_at_Concordia_Station.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Planície de neve azulada e lisa até o horizonte, com construções minúsculas ao longe",
+    "en": "A flat, bluish plain of snow reaching the horizon, with tiny buildings in the distance",
+    "es": "Llanura de nieve azulada y lisa hasta el horizonte, con construcciones diminutas a lo lejos",
+    "fr": "Plaine de neige bleutée et lisse jusqu’à l’horizon, avec de minuscules bâtiments au loin"
+   },
+   "ano_filme": "2020",
+   "ano_foto": 2014,
+   "epoca": "combina"
+  },
+  "canion-do-poti": {
+   "tipo": "B",
+   "commons": "PARNA da Serra da Capivara - LeonardoRamos(005).jpg",
+   "imagem": "v1/leves/6b0765eae7d984d2fb36bce5_capivara-canion",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Leonardo Ramos",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PARNA_da_Serra_da_Capivara_-_LeonardoRamos(005).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Cânion da Serra da Capivara sob um céu de tempestade ao entardecer",
+    "en": "A canyon in Serra da Capivara under a stormy sky at dusk",
+    "es": "Cañón de la Serra da Capivara bajo un cielo de tormenta al atardecer",
+    "fr": "Canyon de la Serra da Capivara sous un ciel d’orage au crépuscule"
+   },
+   "ano_filme": "2026",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "expedicoes-pico-da-bandeira": {
+   "tipo": "A",
+   "commons": "Pico da Bandeira 2.jpg",
+   "imagem": "v1/leves/6b16baf45470cc4711e4c762_lugar-cap-h1",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Bernardo Guedes Pereira Araujo",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_da_Bandeira_2.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Um pico rochoso alaranjado pela luz do nascer do sol, com nuvens e céu colorido ao fundo",
+    "en": "A rocky peak glowing orange in the sunrise light, with clouds and a colourful sky behind",
+    "es": "Un pico rocoso anaranjado por la luz del amanecer, con nubes y cielo colorido al fondo",
+    "fr": "Un pic rocheux orangé par la lumière du lever du soleil, avec des nuages et un ciel coloré au fond"
+   },
+   "ano_filme": "2014",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "expedicoes-noronha": {
+   "tipo": "A",
+   "commons": "Morro do Pico and Conceição Beach in Fernando de Noronha.jpg",
+   "imagem": "v1/leves/6b072ea3c3fb48a607b92426_mapa-destaque-1946032",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Tadeu Pereira",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Morro_do_Pico_and_Concei%C3%A7%C3%A3o_Beach_in_Fernando_de_Noronha.jpg",
+   "posicao": "50% 20%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O Morro do Pico acima da praia da Conceição, em Fernando de Noronha",
+    "en": "Morro do Pico above Conceição beach, Fernando de Noronha",
+    "es": "El Morro do Pico sobre la playa de Conceição, en Fernando de Noronha",
+    "fr": "Le Morro do Pico au-dessus de la plage de Conceição, à Fernando de Noronha"
+   },
+   "ano_filme": "2014",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "gago-coutinho-homens-e-avioes": {
+   "tipo": "A",
+   "commons": "Gago Coutinho e Sacadura Cabral.jpg",
+   "imagem": "v1/leves-h/Gago_Coutinho_e_Sacadura_Cabral-606765fd",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Autor desconhecido",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gago_Coutinho_e_Sacadura_Cabral.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Gago Coutinho e Sacadura Cabral no avião, de gorro de couro, em foto antiga",
+    "en": "Gago Coutinho and Sacadura Cabral in their plane, wearing leather caps, in an old photograph",
+    "es": "Gago Coutinho y Sacadura Cabral en el avión, con gorro de cuero, en una foto antigua",
+    "fr": "Gago Coutinho et Sacadura Cabral dans l’avion, en bonnet de cuir, sur une photo ancienne"
+   },
+   "ano_filme": "1969",
+   "ano_foto": 1922,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "jalapao-deserto-das-aguas": {
+   "tipo": "A",
+   "commons": "Cachoeira da Velha ..jpg",
+   "imagem": "v1/leves/6b084cb593e28617cba0daff_lugar-jalapao-velha",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Marcel Favery",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cachoeira_da_Velha_..jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "A Cachoeira da Velha, larga, caindo entre pedras escuras, no Jalapão",
+    "en": "The wide Cachoeira da Velha falls among dark rocks, Jalapão",
+    "es": "La Cachoeira da Velha, ancha, cayendo entre piedras oscuras, en Jalapão",
+    "fr": "La large Cachoeira da Velha tombant entre des roches sombres, dans le Jalapão"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "mount-st-helens-1980-relatos": {
+   "tipo": "A",
+   "commons": "MSH82 st helens plume from harrys ridge 05-19-82.jpg",
+   "imagem": "v1/leves-c/MSH82_st_helens_plume_from_harrys_ridge_05-19-82-85164fa5",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Lyn Topinka",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O monte Santa Helena com a cratera aberta e uma coluna de vapor, em 1982",
+    "en": "Mount St. Helens with its open crater and a plume of steam, 1982",
+    "es": "El monte Santa Helena con el cráter abierto y una columna de vapor, en 1982",
+    "fr": "Le mont Saint Helens, cratère ouvert et panache de vapeur, en 1982"
+   },
+   "ano_filme": "2010",
+   "ano_foto": 1982,
+   "epoca": "assunto histórico: a imagem é da época contada"
+  },
+  "fapesp-imeri": {
+   "tipo": "B",
+   "commons": "Pico da Neblina - Amazonas - Brasil.JPG",
+   "imagem": "v1/leves-h/Pico_da_Neblina_-_Amazonas_-_Brasil-337f6186",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Michellblind",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pico_da_Neblina_-_Amazonas_-_Brasil.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Cume rochoso de topo recortado sobre uma serra escura, com nuvens brancas ao lado e céu azul",
+    "en": "Jagged rocky summit above a dark range, with white cloud beside it and blue sky",
+    "es": "Cumbre rocosa de perfil recortado sobre una sierra oscura, con nubes blancas al lado y cielo azul",
+    "fr": "Sommet rocheux découpé au-dessus d’une crête sombre, avec des nuages blancs à côté et un ciel bleu"
+   },
+   "ano_filme": "2023",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "pre-historia-brasileira": {
+   "tipo": "A",
+   "commons": "Pinturas Rupestres - Serra da Capivara IV.jpg",
+   "imagem": "v1/leves/6b0a144fed3fb283c4a4de3b_mapa-cv-y47",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Artur Warchavchik",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinturas_Rupestres_-_Serra_da_Capivara_IV.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Pinturas antigas de animais e figuras numa parede alaranjada da Serra da Capivara",
+    "en": "Ancient paintings of animals and figures on an orange wall in Serra da Capivara",
+    "es": "Pinturas antiguas de animales y figuras en una pared anaranjada de la Serra da Capivara",
+    "fr": "Peintures anciennes d’animaux et de figures sur une paroi orangée de la Serra da Capivara"
+   },
+   "ano_filme": "2025",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "ilhas-cagarras": {
+   "tipo": "B",
+   "commons": "08277 - Adult Brown booby in flight - (sula leucogaster leucogaster).jpg",
+   "imagem": "v1/leves-h/08277_-_Adult_Brown_booby_in_flight_-__sula_leucogaster_leuc-cf4ae6e",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Virtual-Pano",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:08277_-_Adult_Brown_booby_in_flight_-_(sula_leucogaster_leucogaster).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Atobá-pardo voando de asas abertas, visto de baixo contra o céu azul",
+    "en": "Brown booby in flight with wings spread, seen from below against a blue sky",
+    "es": "Piquero pardo volando con las alas abiertas, visto desde abajo contra el cielo azul",
+    "fr": "Fou brun en vol, ailes déployées, vu d’en bas sur un ciel bleu"
+   },
+   "ano_filme": "2016",
+   "ano_foto": 2018,
+   "epoca": "combina"
+  },
+  "gorongosa-biodiversity": {
+   "tipo": "B",
+   "commons": "170 Banded mongoose at sunset in Etosha National Park Photo by Giles Laurent.jpg",
+   "imagem": "v1/leves/6b082a0092a45eae6ed10d9c_etosha-mangusto",
+   "larguras": [
+    960
+   ],
+   "visto": true,
+   "credito": "Giles Laurent",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:170_Banded_mongoose_at_sunset_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Mangusto-listrado no chão claro, na luz do fim da tarde, na Namíbia",
+    "en": "Banded mongoose on pale ground in late afternoon light, Namibia",
+    "es": "Mangosta rayada sobre suelo claro, con la luz del atardecer, en Namibia",
+    "fr": "Mangouste rayée sur un sol clair, dans la lumière du soir, en Namibie"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "sambaquis": {
+   "tipo": "B",
+   "commons": "Prainha Arraial do Cabo.jpg",
+   "imagem": "v1/leves/6b0757050024fceca2fdb21a_mapa-mg-arraial-do-cabo",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Noel Portugal",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Prainha_Arraial_do_Cabo.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Praia de areia clara e mar verde em Arraial do Cabo, na Região dos Lagos",
+    "en": "Beach with pale sand and green sea in Arraial do Cabo, Rio de Janeiro state",
+    "es": "Playa de arena clara y mar verde en Arraial do Cabo, estado de Río de Janeiro",
+    "fr": "Plage de sable clair et mer verte à Arraial do Cabo, dans l’État de Rio de Janeiro"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "apollo-11-for-all-mankind": {
+   "tipo": "A",
+   "commons": "Aldrin Apollo 11 original.jpg",
+   "imagem": "v1/leves-h/Aldrin_Apollo_11_original-736c683d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NASA/Neil Armstrong",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Buzz Aldrin de corpo inteiro na superfície da Lua, com pegadas em volta",
+    "en": "Full view of Buzz Aldrin on the surface of the Moon, with footprints around him",
+    "es": "Buzz Aldrin de cuerpo entero en la superficie de la Luna, con huellas alrededor",
+    "fr": "Buzz Aldrin en pied à la surface de la Lune, entouré d’empreintes"
+   },
+   "ano_filme": "1969",
+   "ano_foto": 1969,
+   "epoca": "combina"
+  },
+  "planetary-defenders-exercise": {
+   "tipo": "B",
+   "commons": "Eros - PIA02923 (color).jpg",
+   "imagem": "v1/leves-c/Eros_-_PIA02923__color_-4c4ac551",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "NASA/JPL/JHUAPL",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Eros_-_PIA02923_(color).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O asteroide Eros, comprido e curvado, com uma grande cratera",
+    "en": "Asteroid Eros, long and curved, with a large crater",
+    "es": "El asteroide Eros, alargado y curvado, con un gran cráter",
+    "fr": "L’astéroïde Éros, allongé et courbé, avec un grand cratère"
+   },
+   "ano_filme": null,
+   "ano_foto": 2000,
+   "epoca": "falta o ano do filme"
+  },
+  "festa-do-aruana": {
+   "tipo": "A",
+   "commons": "Rio Araguaia, Aruanã, fronteira entre Goiás e Mato Grosso, agosto de 2025 (26).jpg",
+   "imagem": "v1/leves-h/Rio_Araguaia__Aruan___fronteira_entre_Goi_s_e_Mato_Grosso__a-a6b99c4f",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Fronteira",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Araguaia,_Aruan%C3%A3,_fronteira_entre_Goi%C3%A1s_e_Mato_Grosso,_agosto_de_2025_(26).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O rio Araguaia com mata na margem, sob céu azul",
+    "en": "The Araguaia River with forest on the bank under a blue sky",
+    "es": "El río Araguaia con bosque en la orilla, bajo un cielo azul",
+    "fr": "Le fleuve Araguaia bordé de forêt, sous un ciel bleu"
+   },
+   "ano_filme": "2014",
+   "ano_foto": 2025,
+   "epoca": "combina"
+  },
+  "hine-moana": {
+   "tipo": "B",
+   "commons": "Hokulea deck and sleeping area.JPG",
+   "imagem": "v1/leves-h/Hokulea_deck_and_sleeping_area-ebc8825d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Tonitt",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Hokulea_deck_and_sleeping_area.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O convés de madeira e os cabos da canoa de viagem Hōkūleʻa, no Havaí",
+    "en": "The wooden deck and rigging of the voyaging canoe Hōkūleʻa, Hawaii",
+    "es": "La cubierta de madera y los cabos de la canoa de viaje Hōkūleʻa, en Hawái",
+    "fr": "Le pont en bois et les cordages de la pirogue de voyage Hōkūleʻa, à Hawaï"
+   },
+   "ano_filme": "2010",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "winter-concordia": {
+   "tipo": "B",
+   "commons": "Aurora australis and Milky Way seen over NOAA Atmospheric Research Observatory at South Pole Station (19771223522).jpg",
+   "imagem": "v1/leves-h/Aurora_australis_and_Milky_Way_seen_over_NOAA_Atmospheric_Re-e3db1c6d",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "NOAA",
+   "licenca": "Domínio público",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aurora_australis_and_Milky_Way_seen_over_NOAA_Atmospheric_Research_Observatory_at_South_Pole_Station_(19771223522).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Aurora verde e Via Láctea sobre um observatório no Polo Sul, no escuro do inverno",
+    "en": "Green aurora and the Milky Way over an observatory at the South Pole in the winter dark",
+    "es": "Aurora verde y Vía Láctea sobre un observatorio en el Polo Sur, en la oscuridad del invierno",
+    "fr": "Aurore verte et Voie lactée au-dessus d’un observatoire au pôle Sud, dans la nuit d’hiver"
+   },
+   "ano_filme": "2013",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "kilauea-2018-nps": {
+   "tipo": "B",
+   "commons": "Sulfur dioxide emissions from the Halemaumau vent 04-08-1 1.jpg",
+   "imagem": "v1/leves-h/Sulfur_dioxide_emissions_from_the_Halemaumau_vent_04-08-1_1-aafb911f",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Brocken Inaglory",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sulfur_dioxide_emissions_from_the_Halemaumau_vent_04-08-1_1.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Coluna de vapor e gás saindo da cratera Halemaʻumaʻu",
+    "en": "Column of steam and gas rising from Halemaʻumaʻu crater",
+    "es": "Columna de vapor y gas saliendo del cráter Halemaʻumaʻu",
+    "fr": "Colonne de vapeur et de gaz s’échappant du cratère Halemaʻumaʻu"
+   },
+   "ano_filme": "2018",
+   "ano_foto": 2008,
+   "epoca": "combina"
+  },
+  "futuro-do-rio-doce": {
+   "tipo": "A",
+   "commons": "Rio Doce com o Pico da Ibituruna ao fundo, Governador Valadares MG.JPG",
+   "imagem": "v1/leves/6b0794783fd725c4f30635f7_mapa-fa-q22",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "HVL",
+   "licenca": "CC BY 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Doce_com_o_Pico_da_Ibituruna_ao_fundo,_Governador_Valadares_MG.JPG",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "O rio Doce, de água barrenta, com o Pico da Ibituruna ao fundo, em Governador Valadares",
+    "en": "The muddy Doce River with Ibituruna Peak behind, in Governador Valadares",
+    "es": "El río Doce, de agua barrosa, con el Pico da Ibituruna al fondo, en Governador Valadares",
+    "fr": "Le Rio Doce aux eaux boueuses, avec le pic de l’Ibituruna au fond, à Governador Valadares"
+   },
+   "ano_filme": "2016",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "segredos-da-floresta": {
+   "tipo": "B",
+   "commons": "Amazon jungle from above.jpg",
+   "imagem": "v1/leves/6b26a8015fe7ad29c5255553_Amazon_jungle_from_above-c919e169-1600",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "David Evers",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_jungle_from_above.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Floresta amazônica vista do alto, com um morro ao fundo e nuvens",
+    "en": "Amazon forest seen from above, with a hill and clouds in the distance",
+    "es": "Selva amazónica vista desde lo alto, con un cerro al fondo y nubes",
+    "fr": "Forêt amazonienne vue d’en haut, avec une colline et des nuages au loin"
+   },
+   "ano_filme": "2025",
+   "ano_foto": null,
+   "epoca": "falta o ano da foto"
+  },
+  "gorongosa-restoration": {
+   "tipo": "B",
+   "commons": "Masai Mara National Reserve 2021-12 - common warthog (Phacochoerus africanus).jpg",
+   "imagem": "v1/leves-h/Masai_Mara_National_Reserve_2021-12_-_common_warthog__Phacoc-d71daa97",
+   "larguras": [
+    800
+   ],
+   "visto": true,
+   "credito": "Thomas Fuhrmann",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Masai_Mara_National_Reserve_2021-12_-_common_warthog_(Phacochoerus_africanus).jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Javali-africano com três filhotes no capim seco",
+    "en": "Common warthog with three piglets in dry grass",
+    "es": "Facóquero con tres crías en la hierba seca",
+    "fr": "Phacochère avec trois petits dans l'herbe sèche"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "tuskless-elephants": {
+   "tipo": "B",
+   "commons": "Moremi elephant.jpg",
+   "imagem": "v1/leves/6b072ea408db78a80f9315a4_mapa-destaque-353112",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Ian Sewell",
+   "licenca": "CC BY-SA 2.5",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Moremi_elephant.jpg",
+   "posicao": "50% 50%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Elefante-africano com presas atravessando uma estrada de terra, em Botsuana",
+    "en": "African elephant with tusks crossing a dirt road in Botswana",
+    "es": "Elefante africano con colmillos cruzando un camino de tierra, en Botsuana",
+    "fr": "Éléphant d’Afrique avec défenses traversant une piste au Botswana"
+   },
+   "ano_filme": null,
+   "ano_foto": null,
+   "epoca": "falta o ano do filme e da foto"
+  },
+  "nautilus-15-years": {
+   "tipo": "B",
+   "commons": "Dr. Ballard visit 2023 (52976464273) (cropped).jpg",
+   "imagem": "v1/leves-c/Dr__Ballard_visit_2023__52976464273___cropped_-54035897",
+   "larguras": [
+    480,
+    960
+   ],
+   "visto": true,
+   "credito": "Titanic Belfast",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Dr._Ballard_visit_2023_(52976464273)_(cropped).jpg",
+   "posicao": "50% 9%",
+   "ajuste": "cortada",
+   "alt": {
+    "pt": "Robert Ballard sorrindo, de paletó marrom, em 2023",
+    "en": "Robert Ballard smiling, in a brown jacket, 2023",
+    "es": "Robert Ballard sonriendo, con chaqueta marrón, en 2023",
+    "fr": "Robert Ballard souriant, en veste marron, en 2023"
+   },
+   "ano_filme": "2024",
+   "ano_foto": 2023,
+   "epoca": "combina"
+  }
+ },
+ "retiradas_por_epoca": {
+  "tasman-glacier": "filme de 1956, foto de 2010",
+  "antarctic-prelude": "filme de 1956, foto recente",
+  "hillary-adventure-world": "filme de 1974, foto de 2016",
+  "off-the-beaten-track": "filme de 1973, foto de 2020",
+  "antarctica-1980": "filme de 1980, foto de 2024 com navio de turismo",
+  "tropicalia-rtp": "filme de 1976 a 1981, foto recente",
+  "arctique-epf": "imagens de arquivo de 1948 a 1951, foto recente em cores",
+  "antarctique-epf": "imagens de arquivo de 1950, foto recente em cores",
+  "alvin-timelapse": "a foto do Alvin, de 1978, foi para o filme de 1979"
+ }
+}

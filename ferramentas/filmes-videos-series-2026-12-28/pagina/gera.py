@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Página "Filmes, séries e vídeos" 1.0.0, nas 4 línguas. Um comando só: python3 -B gera.py
-Lê ../catalogo.json (sem alterar) e dados/*.txt; grava ../catalogo-2.json, corpo-1.0.0-XX.html, cabeca-XX.html e relatorio.txt."""
+"""Página "Filmes, séries e vídeos" 1.1.0, nas 4 línguas. Um comando só: python3 -B gera.py
+Lê ../catalogo.json (sem alterar), ../imagens.json, dados/*.txt e os arquivos que já existem em v1/leves*; grava ../catalogo-2.json, corpo-1.1.0-XX.html, cabeca-XX.html e relatorio.txt.
+A foto só entra se o arquivo leve já estiver no repositório e se "visto" for true. O resto fica com o cartão colorido."""
 import collections, glob, gzip, html, json, os, re, sys
 sys.dont_write_bytecode = True
 D = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [D, os.path.join(D, 'dados')]
 import ajustes as A, textos as P
-V = '1.0.0'; DATA = '2026-12-28'; LG = ['pt', 'en', 'es', 'fr']; T = P.T; e = lambda s: html.escape(str(s), quote=True)
+V = '1.1.0'; DATA = '2026-12-28'; LG = ['pt', 'en', 'es', 'fr']; T = P.T; e = lambda s: html.escape(str(s), quote=True)
 SITE = 'https://www.worldadventuresociety.org'; CAM = '/content/film-library'; WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'
 rel, erro = [], []; diz = lambda *a: (print(*a), rel.append(' '.join(map(str, a))))
 CH = {'espaço': 'espaco', 'história': 'historia', 'ciência': 'ciencia'}; TEMA = {x[0]: x for x in P.TEMAS}
@@ -81,6 +82,22 @@ def troca(s, i):
         if i == 2: s = re.sub(r' y (?=I[^aeou])', ' e ', s)
     return s
 fino = lambda s, L: re.sub(r' ([:;?!»])', '\u202f\\1', s).replace('« ', '«\u202f') if L == 'fr' else s
+# 4b. imagens: ../imagens.json + o que já existe em v1/
+R = os.path.abspath(os.path.join(D, '../../..')); IMG = json.load(open(os.path.join(D, '..', 'imagens.json'), encoding='utf8'))['imagens']; FOTO, SEMVER, SEMARQ = {}, [], []
+for i, m in IMG.items():
+    tem_w = [w for w in (480, 800, 960) if os.path.exists(f'{R}/{m["imagem"]}-{w}.webp')]
+    if i not in ids: erro.append(f'imagem de título que não existe: {i}'); continue
+    if m['tipo'] not in 'AB' or not m['credito'] or not m['licenca'] or not m['pagina'].startswith('https://commons.wikimedia.org/wiki/File:') or any(not m['alt'].get(L) for L in LG): erro.append(f'imagem incompleta: {i}')
+    if not tem_w or tem_w == [480]: SEMARQ.append(i)
+    elif not m['visto']: SEMVER.append(i)
+    else: FOTO[i] = dict(m, w=[800] if 800 in tem_w else tem_w)
+for k in ('pagina', 'imagem'):
+    for v, n in collections.Counter(m[k] for m in IMG.values()).items():
+        if n > 1: erro.append(f'imagem repetida: {v}')
+def cred(m, i):
+    s = m['credito']
+    for x in P.CRED: s = s.replace(x[0], x[i])
+    return s, (P.DOMINIO[i] if m['licenca'] == 'Domínio público' else m['licenca'])
 MARC = {'en': 'en', 'pt': 'pt-BR', 'pt-PT': 'pt-PT', 'es': 'es', 'fr': 'fr'}
 # 5. páginas
 for i, L in enumerate(LG):
@@ -110,8 +127,15 @@ for i, L in enumerate(LG):
             tm = TEMA[o['temas'][0]]; ti = fino(o['tit'][i], L); lo = MARC.get(o['idioma'][0], '')
             c = [f'<article class="fv-c" id="{o["id"]}" data-t="{tp}" data-m="{" ".join(o["temas"])}" data-i="{o["fi"]}" data-d="{o["fd"]}" data-a="{o["idade"]}" data-o="{"aqui" if o["player"] else "fora"}" data-f="{FK[o["fonte"]]}">']
             eps = '' if not o['eps'] else t('ep1') if o['eps'] == 1 else t('eps', n=o['eps'])
-            c.append(f'<div class="fv-im" style="--c:{tm[2]}"><svg aria-hidden="true"><use href="#fv-{tm[0]}"/></svg><span class="fv-tp">{e(t(tp))}</span>' + (f'<span class="fv-mc">{e(t("marca"))}</span>' if o['marca'] else '') + f'<span class="fv-tm">{" · ".join(e(TEMA[x][1][i]) for x in o["temas"])}</span></div>')
-            c.append(f'<div class="fv-tx"><h3>{e(ti)}</h3>' + (f'<p class="fv-og">{e(t("orig"))}{dp} <i{f" lang={chr(34)}{lo}{chr(34)}" if lo else ""}>{e(o["orig"])}</i></p>' if o['orig'] != o['tit'][i] else '') + f'<p class="fv-le">{e(fino(o["fr"][i], L))}</p><dl>')
+            fo = FOTO.get(o['id']); temas = " · ".join(e(TEMA[x][1][i]) for x in o["temas"])
+            im = ''
+            if fo:
+                b = WK + fo['imagem']; w = fo['w']; ss = '' if len(w) == 1 else f' srcset="{", ".join(f"{b}-{x}.webp {x}w" for x in w)}" sizes="(max-width:767px) calc(100vw - 42px),420px"'
+                im = f'<img class="fv-ft{" fv-in" if fo["ajuste"] == "inteira" else ""}" src="{b}-{w[-1]}.webp"{ss} alt="{e(fo["alt"][L])}" width="800" height="450" loading="lazy" decoding="async"' + (f' style="object-position:{fo["posicao"]}"' if fo['posicao'] != '50% 50%' else '') + '>'
+            c.append(f'<div class="fv-im{" fv-cf" if fo else ""}" style="--c:{tm[2]}"><svg aria-hidden="true"><use href="#fv-{tm[0]}"/></svg>{im}<span class="fv-tp">{e(t(tp))}</span>' + (f'<span class="fv-mc">{e(t("marca"))}</span>' if o['marca'] else '') + ('' if fo else f'<span class="fv-tm">{temas}</span>') + '</div>')
+            if fo:
+                qm, li = cred(fo, i); c.append('<p class="fv-cr">' + (f'<span class="fv-il">{e(t("ilustra"))}</span> ' if fo['tipo'] == 'B' else '') + f'{e(t("imagem"))}{dp} {e(qm)}, <a href="{e(fo["pagina"])}" target="_blank" rel="noopener">{e(li)}<span class="fv-so"> ({e(t("abaNova"))})</span></a></p>')
+            c.append('<div class="fv-tx">' + (f'<p class="fv-te">{temas}</p>' if fo else '') + f'<h3>{e(ti)}</h3>' + (f'<p class="fv-og">{e(t("orig"))}{dp} <i{f" lang={chr(34)}{lo}{chr(34)}" if lo else ""}>{e(o["orig"])}</i></p>' if o['orig'] != o['tit'][i] else '') + f'<p class="fv-le">{e(fino(o["fr"][i], L))}</p><dl>')
             nl = [t('semfala') if x in ('sf', 'mudo') else t('naoinf') if x == '?' else P.NOMES[x][i] for x in o['idioma']]
             linhas = [('quem', troca(o['quem'], i)), ('ano', troca(o['ano'], i)), ('dur', ' · '.join(x for x in (eps, troca(o['dur'], i)) if x)), ('lingua', ', '.join(nl)), ('leg', P.LEGENDAS[o['leg'][0]][i].replace('{n}', str(o['leg'][1])) if o['leg'] else ''), ('idade', ia(o['idade']) + ('' if o['of'] else f' ({t("sug")})')), ('onde', o['fonte'])]
             c.append(''.join(f'<div><dt>{e(t(k))}</dt><dd>{e(fino(v, L))}</dd></div>' for k, v in linhas if v) + '</dl>')
@@ -133,6 +157,7 @@ for i, L in enumerate(LG):
         for w in re.findall(r'<dd>([^<]*\b(?:narração|direção|' + ('zzz' if L == 'es' else 'cerca') + r'|não|cada volume|com [A-Z])[^<]*)</dd>', corpo): erro.append(f'{L}: português em {w}')
 cn = collections.Counter
 diz(f'{N} títulos na página:', dict(cn(o['tipo'] for o in OBRAS)), '· com áudio em português:', sum('pt' in o['fi'].split() for o in OBRAS), '· tocam aqui:', sum(bool(o['player']) for o in OBRAS), '· filme de marca:', sum(o['marca'] for o in OBRAS))
+diz(f'imagens: {len(FOTO)} na página (A {sum(m["tipo"] == "A" for m in FOTO.values())}, B {sum(m["tipo"] == "B" for m in FOTO.values())}); escolhidas à espera do arquivo leve: {len(SEMARQ)}; chegaram e falta olhar: {SEMVER or 0}; sem imagem livre escolhida: {N - len(IMG)}')
 diz('por tema:', dict(cn(x for o in OBRAS for x in o['temas']))); diz('por fonte:', dict(cn(o['fonte'] for o in OBRAS).most_common()))
 diz(f'catalogo-2: {len(NOVOS)} novos, {sum(x["conferir"] for x in NOVOS)} por conferir, fora da página'); diz(f'PROBLEMAS: {len(erro)}' + ''.join('\n  ' + x for x in erro))
 open(os.path.join(D, 'relatorio.txt'), 'w', encoding='utf8').write('\n'.join(rel) + '\n'); sys.exit(1 if erro else 0)
