@@ -1,0 +1,82 @@
+# Fotos da reportagem (28/12/2026). Arquivo exato no Wikimedia Commons, autor, licença, tamanho do original e a chave da versão leve em v1/leves-h/.
+# Autor, licença e tamanho lidos na página de cada arquivo, pelo trecho que a busca mostra (28/12/2026): o Commons não abriu daqui. A de Burgess já estava no site. Só os nomes, para a fila: montagem/lista-leves.txt
+
+[capa]
+arquivo: MK-08240 Hamelin Pool Stromatolites.jpg
+página: https://commons.wikimedia.org/wiki/File:MK-08240_Hamelin_Pool_Stromatolites.jpg
+crédito: Martin Kraft / Wikimedia Commons, CC BY-SA 3.0
+original: 3061 x 2041
+chave: MK-08240_Hamelin_Pool_Stromatolites-dc19a6a0
+já no repositório: não, gerar
+
+[alvin]
+arquivo: ALVIN submersible.jpg
+página: https://commons.wikimedia.org/wiki/File:ALVIN_submersible.jpg
+crédito: NOAA / Wikimedia Commons, domínio público
+original: 930 x 1197
+chave: ALVIN_submersible-d49ccd3a
+já no repositório: não, gerar
+
+[ferro]
+arquivo: Banded iron formation Dales Gorge.jpg
+página: https://commons.wikimedia.org/wiki/File:Banded_iron_formation_Dales_Gorge.jpg
+crédito: Graeme Churchard / Wikimedia Commons, CC BY 2.0
+original: 4288 x 2848
+chave: Banded_iron_formation_Dales_Gorge-678a3948
+já no repositório: não, gerar
+
+[margulis]
+arquivo: Lynn Margulis 2005.jpg
+página: https://commons.wikimedia.org/wiki/File:Lynn_Margulis_2005.jpg
+crédito: Javier Pedreira / Wikimedia Commons, CC BY 2.0
+original: 2336 x 3504
+chave: Lynn_Margulis_2005-6cd70b1e
+já no repositório: não, gerar
+
+[dickinsonia]
+arquivo: Dickinsonia costata Ediacara.JPG
+página: https://commons.wikimedia.org/wiki/File:Dickinsonia_costata_Ediacara.JPG
+crédito: Ghedoghedo / Wikimedia Commons, CC BY-SA 3.0
+original: 3455 x 2838
+chave: Dickinsonia_costata_Ediacara-1d521609
+já no repositório: não, gerar
+
+[burgess]
+arquivo: WalcottQuarry080509.jpg
+página: https://commons.wikimedia.org/wiki/File:WalcottQuarry080509.jpg
+crédito: Mark A. Wilson / Wikimedia Commons, domínio público
+original: 1600 x 2133
+chave: WalcottQuarry080509-45237558
+já no repositório: 1600
+
+[tiktaalik]
+arquivo: Tiktaalik roseae (fish to amphibian transitional fossil) (Fram Formation, Upper Devonian; Ellesmere Island, Arctic Canada) 1 (49755118288).jpg
+página: https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_(fish_to_amphibian_transitional_fossil)_(Fram_Formation,_Upper_Devonian%3B_Ellesmere_Island,_Arctic_Canada)_1_(49755118288).jpg
+crédito: James St. John / Wikimedia Commons, CC BY 2.0
+original: 2834 x 1288
+chave: Tiktaalik_roseae__fish_to_amphibian_transitional_fossil___Fr-ef29f740
+já no repositório: não, gerar
+
+[buriolestes]
+arquivo: Buriolestes schultzi.jpg
+página: https://commons.wikimedia.org/wiki/File:Buriolestes_schultzi.jpg
+crédito: Lucca Cunha / Wikimedia Commons, CC BY-SA 4.0
+original: 4160 x 3120
+chave: Buriolestes_schultzi-b3160a54
+já no repositório: não, gerar
+
+[pterossauro]
+arquivo: Tupandactylus skeleton - Museu Nacional, Rio de Janeiro.jpg
+página: https://commons.wikimedia.org/wiki/File:Tupandactylus_skeleton_-_Museu_Nacional,_Rio_de_Janeiro.jpg
+crédito: Edwardliu2013 / Wikimedia Commons, CC BY-SA 4.0
+original: 2224 x 2580
+chave: Tupandactylus_skeleton_-_Museu_Nacional__Rio_de_Janeiro-a0d3dfc5
+já no repositório: não, gerar
+
+[turkana]
+arquivo: Em - Homo erectus, Turkana boy - 1.jpg
+página: https://commons.wikimedia.org/wiki/File:Em_-_Homo_erectus,_Turkana_boy_-_1.jpg
+crédito: Emőke Dénes / Wikimedia Commons, CC BY-SA 4.0
+original: 2639 x 3958
+chave: Em_-_Homo_erectus__Turkana_boy_-_1-52e4a0f8
+já no repositório: não, gerar

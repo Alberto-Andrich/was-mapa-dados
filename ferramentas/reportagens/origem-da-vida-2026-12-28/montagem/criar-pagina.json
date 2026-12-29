@@ -1,0 +1,54 @@
+{
+ "leia": "Página fixa em /world/, como \"Onde é o fim do mundo?\". Guia: ../LEIA.md. H1: conferir o id do elemento na cópia.",
+ "criar": {
+  "site_id": "5c8fb586e1e6032286bcf1ef",
+  "title": "A origem da vida: da primeira célula até nós",
+  "slug": "the-origin-of-life",
+  "parentFolderId": "64deae254b5dc28b31804272",
+  "duplicateOf": "6b315ecd7763a844f1d0e099",
+  "draft": true,
+  "seo": {
+   "title": "A origem da vida: da primeira célula até nós | WAS",
+   "description": "Da química à primeira célula, do mar à terra, dos dinossauros até nós, com quem foi atrás das provas, do Alvin ao Rio Grande do Sul. Com mapa e infográficos."
+  },
+  "openGraph": {
+   "titleCopied": true,
+   "descriptionCopied": true,
+   "imageUrl": null
+  }
+ },
+ "h1": {
+  "pt": "A origem da vida: da primeira célula até nós",
+  "en": "The origin of life: from the first cell to us",
+  "es": "El origen de la vida: de la primera célula a nosotros",
+  "fr": "L’origine de la vie : de la première cellule à nous"
+ },
+ "head": "<link rel=\"preload\" as=\"image\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/MK-08240_Hamelin_Pool_Stromatolites-dc19a6a0-1600.webp\">\n<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/og-1.0.0.jpg\">\n<meta property=\"og:image:width\" content=\"1200\">\n<meta property=\"og:image:height\" content=\"630\">",
+ "footer": "<!-- Reportagem \"A origem da vida\" (2026-12-28). Guia: ferramentas/reportagens/origem-da-vida-2026-12-28/LEIA.md. Desfazer: página em rascunho. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/reportagens/origem-da-vida/origem-da-vida-1.0.0.js\" defer></script>",
+ "linguas": {
+  "en": {
+   "localeId": "6b084c5316d65d07bf2c66d0",
+   "title": "The origin of life: from the first cell to us",
+   "seo": {
+    "title": "The origin of life: from the first cell to us | WAS",
+    "description": "From chemistry to the first cell, from sea to land, from dinosaurs to us, told through the people who went to look for the evidence. With map and infographics."
+   }
+  },
+  "es": {
+   "localeId": "6b084c5316d65d07bf2c66d1",
+   "title": "El origen de la vida: de la primera célula a nosotros",
+   "seo": {
+    "title": "El origen de la vida: de la primera célula a nosotros | WAS",
+    "description": "De la química a la primera célula, del mar a la tierra, de los dinosaurios a nosotros, con quienes buscaron las pruebas. Con mapa e infografías."
+   }
+  },
+  "fr": {
+   "localeId": "6b0db0cbbd280a2da6c9d11a",
+   "title": "L’origine de la vie : de la première cellule à nous",
+   "seo": {
+    "title": "L’origine de la vie : de la première cellule à nous | WAS",
+    "description": "De la chimie à la première cellule, de la mer à la terre, des dinosaures à nous, avec ceux qui ont cherché les preuves. Avec carte et infographies."
+   }
+  }
+ }
+}
