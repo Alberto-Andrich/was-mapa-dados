@@ -1,7 +1,7 @@
 ---
 slug: omori-imamura-tokyo-earthquake
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Omori contra Imamura: el terremoto de Tokio"
 pergunta: "¿Se puede avisar de que viene un terremoto?"
@@ -44,7 +44,7 @@ Tokio, 1 de septiembre de 1923, dos minutos antes del mediodía. Las cocinas tie
 
 Cuenta los segundos, como aprendió a hacer. La aguja de su aparato raya el papel cada vez más lejos, hasta salirse de la escala.
 
-Después llega el humo. No hay agua, porque las tuberías se rompieron. Imamura y sus alumnos corren a apagar el fuego en su propio edificio. Dieciocho años antes había escrito que sería así. Su jefe, que lo desmintió en público, está muy lejos.
+Después llega el humo. No hay agua, porque las tuberías se rompieron. Imamura y sus alumnos corren a apagar el fuego en su propio edificio. Dieciocho años antes había escrito que sería así. Su jefe, que lo desmintió en público, está en Australia, en un congreso.
 
 ## Los dos lados
 
@@ -62,15 +62,15 @@ Imamura leyó crónicas de siglos y vio que Tokio, la antigua Edo, sufría una g
 
 El terremoto llegó dieciocho años después del artículo, dentro del plazo que Imamura había dado. El fuego hizo la mayor parte del daño. Murieron unas 105.000 personas.
 
-Omori estaba en Australia, en un congreso. Volvió deprisa y enfermó gravemente en el barco. Tenía un tumor cerebral. Llegó a Tokio en octubre y murió el 8 de noviembre, con la ciudad aún en cenizas. Imamura heredó la cátedra que esperaba desde hacía más de veinte años.
+En Sídney, Omori visitaba una estación sismológica y vio cómo la aguja registraba el terremoto de su propia ciudad. Volvió deprisa y enfermó gravemente en el barco. Tenía un tumor cerebral. Llegó a Tokio en octubre y murió el 8 de noviembre, con la ciudad aún en cenizas. Imamura heredó la cátedra que esperaba desde hacía más de veinte años.
 
 Cada uno tenía parte de razón, y el tamaño cambia según la pregunta. Sobre el peligro y lo que había que hacer, Imamura estaba en lo cierto. Sobre el método, la crítica de Omori sigue en pie: la media de unos pocos casos no permite decir cuándo.
 
 ## Qué quedó de la disputa
 
-El sismólogo Robert Geller, que trabajó en la misma universidad, revisó el caso en 2023. Su conclusión es dura con la leyenda: un solo acierto pudo ser suerte, y el plazo de Imamura llegaba hasta 1956.
+El sismólogo Robert Geller, que trabajó en la misma universidad, revisó el caso en 2023. Su conclusión es dura con la leyenda: un solo acierto pudo ser suerte, y el plazo de Imamura llegaba hasta mediados de los años cincuenta.
 
-Imamura pasó el resto de su vida pidiendo preparación. Apostó después por una zona más al sur, la fosa de Nankai, y montó puestos de medida con dinero propio. El terremoto llegó en 1944, durante la guerra, y pocos pudieron aprovechar el aviso.
+Imamura pasó el resto de su vida pidiendo preparación. Apostó después por una zona más al sur, la fosa de Nankai, y montó puestos de medida con dinero propio. Allí llegaron dos grandes terremotos, en 1944, durante la guerra, y en 1946, y pocos pudieron aprovechar el aviso.
 
 Hasta hoy nadie sabe predecir el día y la hora de un terremoto. Se puede decir dónde el riesgo es alto, hacer edificios que se balancean sin caer y cortar el gas en segundos. En Japón, el 1 de septiembre es el día nacional de los simulacros.
 
@@ -92,6 +92,7 @@ Hasta hoy nadie sabe predecir el día y la hora de un terremoto. Se puede decir 
 - La historia de la sismología en Japón: [Biblioteca Nacional de la Dieta](https://www.ndl.go.jp/en/gallery/joten/141)
 - Vida de Imamura: [Biblioteca Nacional de la Dieta, retratos](https://www.ndl.go.jp/portrait/e/datas/6506)
 - La advertencia de 1905 y el aparato fuera de escala: [Risk Frontiers](https://riskfrontiers.com/?p=12282)
+- Los terremotos de 1944 y 1946 en la fosa de Nankai: [Headquarters for Earthquake Research Promotion](https://www.hp1039.jishin.go.jp/eqchreng/7-2-1.htm)
 
 ## Enlaces internos
 

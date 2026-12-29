@@ -1,7 +1,7 @@
 ---
 slug: barcroft-monge-life-at-altitude
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barcroft vs. Monge: living at altitude"
 pergunta: "Are people born at altitude weaker?"
@@ -18,8 +18,8 @@ anos: "1921 to 1941"
 o-que-decidiu: "Measurements of effort, blood and genes, still going on"
 linha-do-tempo:
   - "1921: in November Barcroft’s expedition sets out for Peru"
-  - "1923: the report appears, with the sentence about impaired powers"
-  - "1925: in Lima Monge describes chronic mountain sickness"
+  - "1923: the expedition’s report appears"
+  - "1925: Barcroft publishes the book with the sentence about impaired powers; in Lima Monge describes chronic mountain sickness"
   - "1927: he leads a Peruvian expedition to the central Andes"
   - "1931: the institute of Andean biology is founded in Lima"
 imagens:
@@ -45,7 +45,7 @@ Outside, miners born in the highlands climb out of a shaft with ore on their bac
 ### Joseph Barcroft
 **Oxygen is short, and everyone pays for it. Those who live up there can do less.**
 
-Barcroft was not speaking from armchair prejudice. He had already spent six days shut in a glass chamber with thin air to feel it for himself. Oxygen falls with height, and without it muscles and brain do less. That was physics. If even the strongest engineers lost their breath and stumbled over sums, why should others escape? He wrote that everyone living at great heights had impaired powers of body and mind, and that the acclimatised man was simply the one least impaired.
+Barcroft was not speaking from armchair prejudice. He had already spent six days shut in a glass chamber with thin air to feel it for himself. Oxygen falls with height, and without it muscles and brain do less. That was physics. If even the strongest engineers lost their breath and stumbled over sums, why should others escape? In a book of 1925 he wrote that everyone living at great heights had impaired powers of body and mind, and that the acclimatised man was simply the one least impaired.
 
 ### Carlos Monge Medrano
 **Andean people are made for the heights. The one who does not adapt is the visitor.**

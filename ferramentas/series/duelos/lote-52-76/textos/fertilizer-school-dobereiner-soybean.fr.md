@@ -1,7 +1,7 @@
 ---
 slug: fertilizer-school-dobereiner-soybean
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "L’école de l’engrais contre Johanna Döbereiner : le soja du Brésil"
 pergunta: "Une bactérie peut-elle faire le travail de l’engrais ?"
@@ -41,7 +41,7 @@ imagem-que-falta: "Le portrait de Johanna sur Commons (« Johanna-Döbereiner.jp
 
 *La preuve a tranché · Seropédica, Rio de Janeiro, Brésil · 1950 à 2000*
 
-Seropédica, près de Rio de Janeiro, début des années 1950. Une jeune agronome vient d’être engagée au laboratoire des sols. Expulsée de Tchécoslovaquie avec sa famille à la fin de la guerre, elle a planté des pommes de terre et trait des vaches en Allemagne pour vivre, puis étudié l’agronomie à Munich.
+Seropédica, près de Rio de Janeiro, début des années 1950. Une jeune agronome vient d’être engagée au laboratoire des sols. Expulsée de Tchécoslovaquie avec ses grands-parents à la fin de la guerre, elle a planté des pommes de terre et trait des vaches en Allemagne pour vivre, puis étudié l’agronomie à Munich.
 
 Partout y pousse l’herbe de Bahia. Personne ne lui donne d’engrais azoté, et elle est toujours verte.
 

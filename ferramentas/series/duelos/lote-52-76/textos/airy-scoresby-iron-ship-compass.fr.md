@@ -1,7 +1,7 @@
 ---
 slug: airy-scoresby-iron-ship-compass
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Airy contre Scoresby : la boussole sur un navire en fer"
 pergunta: "Peut-on se fier à la boussole d’un navire en fer ?"
@@ -57,7 +57,7 @@ Plus de 300 personnes meurent. Les boussoles avaient été corrigées par des ai
 ### George Airy
 **L’erreur de la coque peut être mesurée et annulée par des aimants, dès le port.**
 
-Airy résolut un problème qui semblait sans issue. Une coque en fer est un aimant géant. Quand le navire tourne, l’aiguille s’écarte d’un côté ou de l’autre. En 1838, il étudia un vapeur en fer, mesura tout et montra que l’écart suit une règle. Avec des aimants et des pièces de fer doux placés près de la boussole, on pouvait annuler presque toute l’erreur. La méthode était simple et peu coûteuse, et la marine marchande l’adopta. Sans elle, disait-il, un navire en fer ne devrait même pas quitter le port.
+Airy résolut un problème qui semblait sans issue. Une coque en fer est un aimant géant. Quand le navire tourne, l’aiguille s’écarte d’un côté ou de l’autre. En 1838, il étudia un vapeur en fer, mesura tout et montra que l’écart suit une règle. Avec des aimants et des pièces de fer doux placés près de la boussole, on pouvait annuler presque toute l’erreur. La méthode était simple et peu coûteuse, et la marine marchande l’adopta.
 
 ### William Scoresby
 **La mer secoue la coque et change son magnétisme. L’aimant d’hier trompe demain.**
@@ -86,7 +86,7 @@ Les navires en acier portent encore une boussole magnétique, avec des aimants, 
 
 **Que la boussole indique le nord partout.** Elle obéit au champ terrestre et à tout le fer qui se trouve à côté.
 
-**Que Scoresby n’était qu’un pasteur curieux.** Il dressa des cartes du Groenland, étudia les flocons de neige et fit de meilleurs aimants que ceux de la Marine avant d’entrer dans les ordres.
+**Que Scoresby n’était qu’un pasteur curieux.** Avant d’entrer dans les ordres, il dressa des cartes du Groenland et étudia les flocons de neige. Devenu pasteur, il mit au point une meilleure aiguille de boussole, que la Marine tarda à reconnaître.
 
 ## Pour aller plus loin
 
@@ -101,6 +101,7 @@ Les navires en acier portent encore une boussole magnétique, avec des aimants, 
 - La perte du Tayleur: [University of Liverpool](https://www.liverpool.ac.uk/%7ecmi/books/emigrant/tayleur.html)
 - William Thomson applique la méthode d’Airy, 1878: [Nature, PDF](https://www.nature.com/articles/017331a0.pdf)
 - Les papiers d’Airy sur la boussole: [Cambridge University Library](https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/98880)
+- Les aiguilles de Scoresby et la Marine: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6527949/)
 
 ## Liens internes
 

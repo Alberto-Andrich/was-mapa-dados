@@ -1,7 +1,7 @@
 ---
 slug: arago-dumont-durville-giant-waves
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Arago vs. Dumont d’Urville: how big waves get"
 pergunta: "Are there 30-metre waves in the open sea?"
@@ -62,7 +62,7 @@ In Paris, not everyone is convinced. The most listened-to scientist in France, F
 ### François Arago
 **A frightened sailor makes the wave bigger. Without a measurement, we cannot accept it.**
 
-Arago ran the Paris Observatory and had spent his life measuring: light, the meridian, the stars. He knew how the eye deceives. On a ship that climbs, drops and leans, there is no steady horizon to compare with. A frightened person at the bottom of a wave sees the crest as higher than it is. To him, sailors’ imagination and their taste for exaggeration explained such reports. A figure from heavy seas, taken without an instrument, was not data. It was an impression.
+Arago became director of the Paris Observatory and spent his life measuring: light, the meridian, the stars. He knew how the eye deceives. On a ship that climbs, drops and leans, there is no steady horizon to compare with. A frightened person at the bottom of a wave sees the crest as higher than it is. To him, sailors’ imagination and their taste for exaggeration explained such reports. A figure from heavy seas, taken without an instrument, was not data. It was an impression.
 
 ### Jules Dumont d’Urville
 **I was there, and others saw it with me. The waves were over 24 metres.**

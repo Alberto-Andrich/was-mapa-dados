@@ -1,7 +1,7 @@
 ---
 slug: grandidier-ferrand-origin-of-the-malagasy
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Grandidier contra Ferrand: de dónde vino el pueblo de Madagascar"
 pergunta: "¿Los malgaches vinieron de África o de Asia?"
@@ -96,6 +96,7 @@ Lo que falta saber es hermoso de imaginar. ¿Por qué saldría alguien de Borneo
 - Certezas y misterios de la lengua malgache: [arXiv, PDF](https://www.arxiv.org/pdf/1803.02197)
 - Los viajes de Grandidier, por Alfred Lacroix, 1922: [Académie des sciences, PDF](https://academie-sciences.fr/pdf/eloges/grandidier_vol3273.pdf)
 - Jean-Pierre Domenichini, de la Academia Malgache: [Tsingy, Université de La Réunion](https://tsingy.univ-reunion.fr/1151?file=1)
+- Las marcas en los huesos de las aves gigantes, 2018: [Science Advances](https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541)
 
 ## Enlaces internos
 

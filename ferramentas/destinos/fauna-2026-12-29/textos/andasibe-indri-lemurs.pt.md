@@ -1,14 +1,14 @@
 # Lêmures de Andasibe — o canto do indri
 
 SEO: Lêmures de Andasibe, Madagascar: indri, taxas e época 2027
-Descrição: Guia de Andasibe, em Madagascar: como ver e ouvir o indri, trilhas, taxa nova dos parques, melhor época, estrada RN2, visto, vacinas e avisos.
-Resumo: A três ou quatro horas da capital, a mata de Andasibe guarda o indri, o maior lêmure vivo. Ele canta de manhã, e o som corre quilômetros. O guia local é obrigatório. A entrada dobrou em novembro de 2026. De maio a outubro chove menos.
+Descrição: Guia de Andasibe, em Madagascar: como ver e ouvir o indri, trilhas, taxas dos parques, melhor época, estrada RN2, visto, vacinas e avisos.
+Resumo: A três ou quatro horas da capital, a mata de Andasibe guarda o indri, o maior lêmure vivo. Ele canta de manhã, e o som corre quilômetros. O guia local é obrigatório. O aumento da entrada, anunciado para novembro de 2026, está suspenso. De maio a outubro chove menos.
 
 Mapa da aventura · Observação de fauna · Alaotra-Mangoro, Madagascar · África
 
 São sete e pouco, e a mata ainda pinga. De repente, um lamento comprido sai da copa, sobe e desce. Outro responde do morro em frente. Você para de andar sem perceber. O indri está cantando, e quem mora em Andasibe acorda com isso todo dia.
 
-(foto: Indri, lêmure preto e branco, em uma árvore da floresta de Andasibe)
+(foto: Indri, lêmure preto e branco, no Parque Nacional de Andasibe-Mantadia)
 
 Indri no Parque Nacional de Andasibe-Mantadia, em 2004. Foto: Bernard DUPONT, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg).
 
@@ -52,9 +52,9 @@ espécies de lêmure nos dois parques
 
 espécies de sapo e rã
 
-90 mil
+12 anos
 
-ariary por dia, a entrada nova
+de escuta mostraram que o canto tem ritmo
 
 [O que fazer](#o-que-fazer)[Mapa](#mapa)[Quando ir](#quando-ir)[Como chegar](#como-chegar)[Custos](#custos)[Regras](#regras)[Segurança](#seguranca)[O que levar](#levar)[Natureza](#natureza)[Povos](#povos)[História](#historia)[Exploradores](#exploradores)[Por perto](#por-perto)[Perguntas](#perguntas)
 
@@ -78,13 +78,13 @@ Meio dia · fácil a difícil
 
 ### Mantadia
 
-Floresta mais velha, com sifakas-de-diadema, uma cachoeira e a piscina natural do circuito Rianasoa. O Tsakoka leva 3 horas, em ladeira. Precisa de carro alto.
+Floresta mais velha, com sifakas-de-diadema, uma cachoeira e, no circuito Rianasoa, uma piscina natural para ver, não para nadar. O Tsakoka leva 3 horas, em ladeira. Precisa de carro alto.
 
 À noite · fácil
 
 ### Caminhada noturna
 
-À noite não se entra no parque nacional. A saída é nas matas da comunidade ao lado, como a da associação Mitsinjo, criada por guias da vila em 1999. Procure camaleões, sapos e lêmures pequenos.
+A saída mais comum é nas matas da comunidade ao lado, como a da associação Mitsinjo, criada por guias da vila em 1999. O parque anunciou um circuito próprio em Analamazaotra, das 18h30 às 20h, mas guias de viagem de 2026 dizem que à noite não se entra: pergunte na portaria. Procure camaleões, sapos e lêmures pequenos.
 
 ## Mapa da WAS
 
@@ -134,7 +134,7 @@ Todo mundo passa por Antananarivo e segue pela estrada RN2.
 
 ### De carro, pela RN2
 
-São cerca de 140 km e, em um dia bom, três a quatro horas. A estrada tem obras: em abril de 2026 houve espera de mais de duas horas em alguns trechos. Vá de dia. Depois de Moramanga são mais 26 km até a entrada de Andasibe.
+São cerca de 140 km e, em um dia bom, três a quatro horas. Conte com mais: há obras e muitos acidentes de caminhão. Em agosto de 2026 um motorista levou oito horas até Moramanga, e no fim de dezembro um acidente parou tudo por quatro horas. Vá de dia, com água e comida. Depois de Moramanga são mais 26 km até a entrada de Andasibe.
 
 ### De van coletiva
 
@@ -142,19 +142,19 @@ O taxi-brousse vai até Moramanga, e outro segue para Andasibe. É barato, mas o
 
 ### Na chegada ao país
 
-Várias ruas do centro de Antananarivo devem fechar de novo em 5 de janeiro de 2027, por obras. Deixe folga para o voo de volta.
+Várias ruas do centro de Antananarivo devem fechar de novo em 5 de janeiro de 2027, por obras. Volte à capital na véspera do voo.
 
 ## Custos
 
-A entrada dos parques nacionais dobrou em 1º de novembro de 2026, depois de 12 anos. Para estrangeiros, o valor informado para Andasibe é de 90 mil ariary por adulto por dia. Em outro parque da rede, a criança paga 50 mil. O guia é à parte: de 25 mil a 40 mil ariary por circuito, na referência de 2026. Leve dinheiro vivo em ariary. O preço da caminhada noturna se combina na vila.
+O preço da entrada está em discussão. Os parques anunciaram o dobro para 1º de novembro de 2026, e a direção suspendeu o aumento no dia 10, depois de protestos. Na tabela antiga, Analamazaotra e Mantadia custam 45 mil ariary por dia para o adulto estrangeiro e 25 mil para a criança. Na nova, seriam 90 mil e 50 mil. Um jornal do país fala em 55 mil ou 65 mil em vigor, sem dizer em que parques. Não achamos o valor de hoje confirmado pelo parque: pergunte antes e leve o bastante para o mais alto. O guia é à parte, de 25 mil a 60 mil ariary por circuito, conforme a fonte. Pague em ariary, em dinheiro.
 
-O visto eletrônico custa 30 euros até 15 dias, 35 até 30 dias, 40 até 60 e 50 até 90. Quem pede na embaixada na França paga bem mais a partir de 1º de janeiro de 2027. A página do Reino Unido ainda fala em 10 euros na chegada: confira no portal oficial antes de viajar.
+O visto eletrônico custa 30 euros até 15 dias, 35 até 30 dias, 40 até 60 e 50 até 90. Eram os preços do portal em dezembro de 2026. Uma lei sobe as taxas de visto em 1º de janeiro de 2027. A embaixada na França já cobra pela tabela nova a partir desse dia, 58 euros por até 15 dias. Para o visto eletrônico e o da chegada, nenhum preço novo tinha saído até 18 de dezembro. Confira no portal oficial, evisamada-mg.com, no dia do pedido. Algumas páginas ainda falam em 10 euros na chegada: não conte com isso.
 
 ## Regras e respeito ao animal
 
 O parque diz o básico: guia obrigatório, bilhete na mão e não tocar nos animais. O resto vem de especialistas em primatas e do bom senso.
 
-- **Distância:** pelo menos 7 metros de qualquer lêmure, a recomendação usada para primatas. Se ele descer perto de você, recue.
+- **Distância:** pelo menos 7 metros de qualquer lêmure, a recomendação dos especialistas da UICN, mesmo quando ele está no galho acima de você. Se ele descer perto de você, recue.
 - **Não toque e não dê comida.** Nem banana, nem folha. Lêmure que ganha comida perde o medo, briga e adoece.
 - **Recuse o contato pago.** Se um hotel ou uma “ilha dos lêmures” oferece bicho no ombro para a foto, não vá.
 - **Gravação de canto, não.** Tocar o som para o indri responder faz a família gastar energia contra um rival que não existe. Peça ao guia para não fazer.
@@ -166,8 +166,8 @@ O parque diz o básico: guia obrigatório, bilhete na mão e não tocar nos anim
 
 - Os Estados Unidos põem Madagascar no nível 2, cautela maior, por crime, distúrbios e saúde (5 de dezembro de 2025). Pedem para repensar a viagem a áreas do sul, do oeste e do centro-norte. Andasibe não está entre elas. O Reino Unido não desaconselha nenhuma região (16 de novembro de 2026).
 - Não viaje de carro à noite: há assaltos nas estradas e carros sem luz. Em Antananarivo, use táxi reservado e guarde o celular. O governo mudou em outubro de 2025, depois de protestos: fique longe de manifestações.
-- Quem vem do Brasil precisa do certificado de febre amarela. Há malária no país inteiro, embora rara na capital. O Reino Unido cita também dengue, esquistossomose e mpox. A raiva é comum: não toque em cachorro. Só beba água fervida ou engarrafada.
-- Por causa do ebola na República Democrática do Congo, Madagascar controla quem chega. Quem passou pelo Congo nos últimos 21 dias pode ter a entrada negada. Quem passou pelo Quênia ou pela Nigéria assinava um termo de saúde, segundo o texto lido em 26 de dezembro. O Quênia foi declarado livre em 23 de dezembro: confira a regra se fizer conexão em Nairóbi.
+- Quem vem do Brasil precisa do certificado de febre amarela, e também quem faz conexão de mais de 12 horas em país de risco, como Quênia ou Etiópia. Há malária no país inteiro, embora rara na capital. O Reino Unido cita também dengue, esquistossomose e mpox. A raiva é comum: não toque em cachorro. Só beba água fervida ou engarrafada e evite banho de rio e de lagoa. A peste volta todo ano, de setembro a abril: foram 44 casos confirmados no país entre julho e novembro de 2026. O risco para o viajante é considerado muito baixo, mas febre pede médico no mesmo dia.
+- Por causa do ebola na República Democrática do Congo, Madagascar controla quem chega. Segundo o governo francês, o estrangeiro que esteve no Congo nos últimos 21 dias não entra, nem se só fez conexão lá. Para quem passa pelo Quênia ou pela Nigéria a regra mudou duas vezes em novembro: primeiro proibição e quarentena, depois só um termo de saúde assinado. Há páginas oficiais que ainda mostram a versão mais dura. O Quênia foi declarado livre do ebola em 23 de dezembro. Se a conexão for em Nairóbi, confirme com a companhia aérea na semana da viagem.
 - O atendimento médico é limitado, e casos graves vão para fora do país. Contrate seguro com resgate. Na trilha há lama, sanguessugas na época úmida e raízes: bota com boa sola resolve quase tudo.
 
 ## O que levar
@@ -187,7 +187,7 @@ O indri é preto e branco, tem cara de urso de pelúcia, olhos verdes e um toco 
 
 O canto dura de 45 segundos a mais de três minutos. Começa com um rugido do grupo e termina em frases que descem, muitas vezes em dueto. Em 2021, pesquisadores que ouviram essas famílias por 12 anos mostraram que ele tem ritmo parecido com o da nossa música. Foi o primeiro mamífero, fora o ser humano, em que isso apareceu.
 
-Está criticamente em perigo. As estimativas vão de mil a 10 mil animais, e ninguém sabe ao certo. Em cativeiro só um viveu mais de um ano: se a mata acabar, ele acaba. Em Analamazaotra há uma notícia boa. O índice de indris por quilômetro de trilha subiu de 1,12, em 2020, para 1,41, em 2024.
+Está criticamente em perigo. As estimativas vão de mil a 10 mil animais, e ninguém sabe ao certo. Em cativeiro só um viveu mais de um ano. Por isso ele depende da mata em pé. Em Analamazaotra há uma notícia boa. O índice de indris por quilômetro de trilha subiu de 1,12, em 2020, para 1,41, em 2024.
 
 ## Gente e povos do lugar
 
@@ -197,7 +197,7 @@ Entre os Betsimisaraka e outros povos da região o fady ainda pesa, mas um estud
 
 ## História
 
-Em maio de 1857, a austríaca [Ida Pfeiffer](/explorers/ida-pfeiffer) subiu da costa para a capital, carregada em cadeirinha por homens da terra, debaixo de chuva. No dia 25 dormiu em Beforona. No dia 26 passou por um lugar que escreveu “Alamajootra”, muito parecido com Analamazaotra, e no 28 atravessou o rio Mangoro. Falou de morros cobertos de mata, de samambaias e de um chão liso como gelo. Do indri, no trecho que lemos, não disse nada. Meses depois foi expulsa do reino e morreu no ano seguinte.
+Em maio de 1857, a austríaca [Ida Pfeiffer](/explorers/ida-pfeiffer) subiu da costa para a capital, com carregadores da terra, debaixo de chuva. No dia 25 dormiu em Beforona. No dia 26 passou por um lugar que escreveu “Alamajootra”, muito parecido com Analamazaotra, e no 28 atravessou o rio Mangoro. Falou de morros cobertos de mata, de samambaias e de um chão liso como gelo. Do indri, no trecho que lemos, não disse nada. Meses depois foi expulsa do reino e morreu no ano seguinte.
 
 O nome “indri” chegou à Europa com o francês Pierre Sonnerat, em 1782. Conta-se que ele ouviu alguém dizer “olha ali” e achou que era o nome do bicho. Estudiosos de hoje duvidam. Em 1864, o zoólogo Philip Sclater imaginou um continente afundado para explicar os lêmures, a Lemúria. [Ernst Haeckel](/explorers/ernst-haeckel) foi além e pôs ali o berço da humanidade. [Alfred Russel Wallace](/explorers/alfred-russel-wallace) mostrou que a ideia não resolvia o problema. A explicação mais aceita hoje é que os ancestrais dos lêmures vieram da África pelo mar, em troncos e balsas de plantas.
 
@@ -223,7 +223,7 @@ Estudo mostra o ritmo no canto do indri.
 
 2026
 
-A entrada dos parques dobra em novembro.
+O aumento da entrada dos parques é anunciado e suspenso.
 
 ## Exploradores e cientistas ligados ao lugar
 
@@ -283,11 +283,13 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 
 [Madagascar National Parks: Parque Nacional Mantadia](https://parcs-madagascar.com/?p=11383)
 
-[L’Express de Madagascar: entrada em dobro a partir de 1º de novembro (05/2026)](https://www.lexpress.mg/2026/05/aires-protegees-les-tarifs-dentree-dans.html)
+[L’Express de Madagascar: aumento da entrada suspenso (10/11/2026)](https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html)
 
-[Marojejy: tarifa nova dos parques em outro parque da rede (08/2026)](https://marojejy.com/wp-content/uploads/2026/08/TarifsMarojejy2026-27En.pdf)
+[Madagascar National Parks: tabela de preços, antiga e nova, e circuito noturno (2025)](https://mayatravel-madagascar.com/wp-content/uploads/2026/01/NEW_TARIF_DEAP_MNP_2025_2026.pdf)
 
-[SafariFind: entrada e guia em Andasibe (2026)](https://safarifind.com/blog/andasibe-mantadia-park-entry-fees-2027-safari-costs)
+[SafariFind: preço do guia em Andasibe (2026)](https://safarifind.com/blog/madagascar-national-park-fees-availability-2026)
+
+[Petit Futé: preço do guia por circuito (2026)](https://www.petitfute.co.uk/v57560-andasibe/c1173-visites-points-d-interet/c974-site-naturel/369859-parc-national.html)
 
 [Génération Voyage: caminhada noturna fora do parque](https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/)
 
@@ -297,9 +299,11 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 
 [PLoS ONE: caça e tabu no leste de Madagascar (2011)](https://doi.org/10.1371/journal.pone.0027570)
 
-[PASA: conduta diante de primatas, com base na UICN](https://www.pasa.org/post/primates-and-tourism-how-to-be-a-responsible-primate-tourist)
+[UICN, especialistas em primatas: como observar lêmures em Madagascar (2023)](https://human-primate-interactions.org/wp-content/uploads/2023/08/recommendations-for-responsible-lemur-watching-in-madagascar.pdf)
 
-[L’Express de Madagascar: obras e filas na RN2 (04/2026)](https://www.lexpress.mg/2026/04/rn2-les-chantiers-interminables.html)
+[L’Express de Madagascar: filas na RN2 (18/08/2026)](https://fr.allafrica.com/stories/202608180651.html)
+
+[Midi Madagasikara: acidentes de caminhão na RN2 (12/2026)](https://midi-madagasikara.mg/rn2-les-camions-ces-dangers-publics/)
 
 [allAfrica: ruas de Antananarivo fecham de novo em 5 de janeiro (21/12/2026)](https://fr.allafrica.com/stories/202612210005.html)
 
@@ -310,6 +314,12 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 [Governo do Reino Unido: entrada em Madagascar e controle de ebola (16/11/2026)](https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements)
 
 [VisasNews: preço dos vistos em 2026 e 2027 (12/2026)](https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/)
+
+[Governo da França: entrada proibida para quem vem do Congo (11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour)
+
+[L’Express de Madagascar: fim da quarentena para quem vem do Quênia (06/11/2026)](https://fr.allafrica.com/stories/202611060145.html)
+
+[Governo do Reino Unido: casos de peste em Madagascar (22/11/2026)](https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-47-week-ending-22-november-2026)
 
 [CDC Yellow Book 2026: febre amarela e malária por país](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html)
 

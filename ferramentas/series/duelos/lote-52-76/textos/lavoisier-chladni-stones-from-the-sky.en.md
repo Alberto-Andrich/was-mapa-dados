@@ -1,7 +1,7 @@
 ---
 slug: lavoisier-chladni-stones-from-the-sky
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Lavoisier vs. Chladni: stones that fall from the sky"
 pergunta: "Can stones fall from the sky?"
@@ -62,7 +62,7 @@ Lavoisier was not laughing at country people. In 1772, with two colleagues, he e
 ### Ernst Chladni
 **So many serious people did not invent the same thing. Stones fall, and they come from space.**
 
-Chladni had studied law and knew how to weigh testimony. He spent three weeks in the library at Göttingen and gathered accounts from several centuries, from countries that had no contact. They agreed: a ball of fire, a boom, a fall. The stones and iron masses looked like one another and not like the ground they lay on. The fireball moved too fast to be a thing of the Earth. In 1794 he published his conclusion: these are pieces of matter from space, heated and slowed by the air.
+Chladni had studied law and knew how to weigh testimony. The lead came from a talk with the physicist Georg Lichtenberg, who had seen a fireball himself. Chladni then spent three weeks in the library at Göttingen and gathered accounts from several centuries, from countries that had no contact. They agreed: a ball of fire, a boom, a fall. The stones and iron masses looked like one another and not like the ground they lay on. The fireball moved too fast to be a thing of the Earth. In 1794 he published his conclusion: these are pieces of matter from space, heated and slowed by the air.
 
 ## What settled it
 

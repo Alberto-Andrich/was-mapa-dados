@@ -1,7 +1,7 @@
 ---
 slug: cartailhac-sautuola-altamira
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cartailhac contre Sautuola : qui a peint Altamira ?"
 pergunta: "Les gens de l’âge de pierre savaient-ils peindre ainsi ?"
@@ -67,7 +67,7 @@ Sautuola compara. Sur le sol de la grotte gisaient des os de bison, un animal di
 
 ## Ce qui a tranché
 
-Au congrès de Lisbonne, en 1880, Vilanova invita ses collègues à visiter la grotte. Ils n’y allèrent pas. On accusa même Sautuola d’avoir fait peindre le plafond. Il mourut en 1888.
+Au congrès de Lisbonne, en 1880, Vilanova invita ses collègues à visiter la grotte. Ils n’y allèrent pas. L’année suivante, l’ingénieur Édouard Harlé alla voir la grotte et jugea lui aussi les peintures récentes. Cartailhac publia son rapport dans la revue qu’il dirigeait. On accusa même Sautuola d’avoir fait peindre le plafond. Il mourut en 1888.
 
 Puis les grottes de France se mirent à parler. En 1895, à La Mouthe, des gravures apparurent dans un passage bouché par de la terre ancienne. Suivirent Pair-non-Pair, les Combarelles, Font-de-Gaume. Dans certaines, une croûte de pierre recouvrait la peinture. Aucun faussaire ne fait cela.
 
@@ -79,7 +79,7 @@ Il demanda pardon à María, devenue adulte. Son père ne l’entendit pas.
 
 L’erreur était née d’une idée : que l’art progresse en ligne droite, du gribouillis au tableau. Altamira montra des gens d’il y a plus de 14 000 ans peignant avec une sûreté qui nous étonne. Certaines marques de la grotte dépassent 35 000 ans.
 
-La méfiance des Français avait ses raisons. Les fraudes existaient, et demander des preuves est le métier. Ce qui se pardonne mal, c’est de nier sans aller voir.
+La méfiance des Français avait ses raisons. Les fraudes existaient, et demander des preuves est le métier. L’erreur de Cartailhac fut de nier pendant vingt ans sans aller voir.
 
 Que voulaient dire les bisons ? Nul ne le sait. On a parlé de magie de chasse, de religion, d’histoires racontées dans le noir. La vraie grotte ne reçoit plus que très peu de monde, pour que le souffle des visiteurs n’efface pas la peinture. Presque tous voient une copie, à côté.
 
@@ -102,6 +102,7 @@ Que voulaient dire les bisons ? Nul ne le sait. On a parlé de magie de chasse, 
 - Émile Cartailhac et Lisbonne, 1880: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/emile-cartailhac/)
 - Breuil, Cartailhac et la reconnaissance de l’art des grottes: [Bibnum](https://journals.openedition.org/bibnum/709)
 - Le drame des peintures d’Altamira: [Artnet](https://news.artnet.com/art-world/the-hunt-altamira-cave-paintings-drama-2674323)
+- L’âge des marques les plus anciennes, 2012: [University of Bristol](https://bristol.ac.uk/news/2012/8560.html)
 
 ## Liens internes
 

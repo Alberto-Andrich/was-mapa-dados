@@ -1,7 +1,7 @@
 ---
 slug: barcroft-monge-life-at-altitude
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barcroft contre Monge : vivre en altitude"
 pergunta: "Naître en altitude, est-ce vivre avec moins de force ?"
@@ -18,8 +18,8 @@ anos: "1921 à 1941"
 o-que-decidiu: "Des mesures d’effort, de sang et de gènes, toujours en cours"
 linha-do-tempo:
   - "1921 : en novembre, l’expédition de Barcroft part pour le Pérou"
-  - "1923 : le rapport paraît, avec la phrase sur les forces réduites"
-  - "1925 : à Lima, Monge décrit le mal chronique des montagnes"
+  - "1923 : le rapport de l’expédition paraît"
+  - "1925 : Barcroft publie le livre où figure la phrase sur les forces réduites ; à Lima, Monge décrit le mal chronique des montagnes"
   - "1927 : il mène une expédition péruvienne dans les Andes centrales"
   - "1931 : l’institut de biologie andine est fondé à Lima"
 imagens:
@@ -45,7 +45,7 @@ Dehors, des mineurs nés dans la sierra sortent d’un puits, le minerai sur le 
 ### Joseph Barcroft
 **L’oxygène manque, et chacun en paie le prix. Là-haut, on peut moins.**
 
-Barcroft ne parlait pas par préjugé de cabinet. Il avait déjà passé six jours enfermé dans une cabine de verre à l’air pauvre, pour l’éprouver lui-même. L’oxygène baisse avec l’altitude, et sans lui le muscle et le cerveau travaillent moins. C’était de la physique. Si même les ingénieurs les plus solides perdaient le souffle et trébuchaient sur les calculs, pourquoi les autres y échapperaient-ils ? Il écrivit que tous les habitants des grandes hauteurs avaient les forces du corps et de l’esprit diminuées, et que l’acclimaté était seulement le moins atteint.
+Barcroft ne parlait pas par préjugé de cabinet. Il avait déjà passé six jours enfermé dans une cabine de verre à l’air pauvre, pour l’éprouver lui-même. L’oxygène baisse avec l’altitude, et sans lui le muscle et le cerveau travaillent moins. C’était de la physique. Si même les ingénieurs les plus solides perdaient le souffle et trébuchaient sur les calculs, pourquoi les autres y échapperaient-ils ? Dans un livre de 1925, il écrivit que tous les habitants des grandes hauteurs avaient les forces du corps et de l’esprit diminuées, et que l’acclimaté était seulement le moins atteint.
 
 ### Carlos Monge Medrano
 **L’homme des Andes est fait pour les hauteurs. Celui qui ne s’adapte pas, c’est le visiteur.**

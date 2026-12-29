@@ -1,7 +1,7 @@
 ---
 slug: reiche-hawkins-nazca-lines
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Reiche x Hawkins: as linhas de Nazca são um calendário?"
 pergunta: "As linhas de Nazca marcam o céu?"
@@ -18,7 +18,7 @@ anos: "1941 a hoje"
 o-que-decidiu: "Um computador, milhares de linhas medidas e o que a gente de Nazca deixou no chão"
 linha-do-tempo:
   - "1926: o peruano Toribio Mejía Xesspe estuda as linhas a pé"
-  - "1941: em junho, Paul Kosok vê o Sol se pôr no fim de uma linha; Reiche começa a medir"
+  - "1941: em junho, Paul Kosok vê o Sol se pôr no fim de uma linha; Reiche o ajuda e, a partir de 1946, mapeia as figuras"
   - "1949: ela publica O mistério do deserto"
   - "1968: Hawkins testa as linhas com um computador"
   - "1994: a Unesco reconhece as linhas como patrimônio da humanidade"
@@ -43,9 +43,9 @@ imagem-que-falta: "Retratos de Reiche e de Hawkins: não li etiqueta de nenhum."
 
 Deserto de Nazca, 1946. Uma mulher magra varre o chão com uma vassoura. Atrás dela, uma faixa clara vai aparecendo entre as pedras escuras. Ela gasta tantas vassouras que o povo da vila acha que é bruxa.
 
-Maria Reiche mede tudo com trena e bússola. Dorme num quarto de adobe, sem luz. Sob a sua vassoura já saíram um macaco e uma aranha do tamanho de campos de futebol.
+Maria Reiche mede tudo com trena e bússola. Dorme num quarto de adobe, sem luz. Sob a sua vassoura já saíram um macaco de uns noventa metros e uma aranha de quase cinquenta.
 
-Cinco anos antes, o historiador Paul Kosok estava ali no fim da tarde de um dia de junho, o mais curto do ano. Viu o Sol se pôr bem no fim de uma linha. Os dois tiraram a mesma conclusão.
+Cinco anos antes, o historiador Paul Kosok estava ali no fim da tarde de um dia de junho, dos mais curtos do ano. Viu o Sol se pôr bem no fim de uma linha. Os dois tiraram a mesma conclusão.
 
 ## Os dois lados
 
@@ -61,7 +61,7 @@ Hawkins ficara famoso ao pôr Stonehenge num computador e encontrar ali o Sol e 
 
 ## O que decidiu
 
-Como calendário inteiro, a ideia de Reiche não passou no teste. Hawkins achou cerca de uma em cada cinco linhas alinhada com o Sol ou a Lua, perto do que a sorte faria. Os críticos disseram que ele olhou poucas linhas. Em 2021, uma equipe repetiu a prova com 2.308. Só umas 4 em cada 100 apontam para os dias importantes do Sol.
+Como calendário inteiro, a ideia de Reiche não passou no teste. Hawkins achou cerca de uma em cada cinco linhas alinhada com o Sol ou a Lua, perto do que a sorte faria. Os críticos disseram que ele olhou poucas linhas. Em 2021, uma equipe repetiu a prova com 2.308. Algumas apontam mesmo para o Sol e para estrelas brilhantes, mas são poucas demais para formar um calendário.
 
 Isso responde o que elas não são. Para que serviam ainda está em aberto.
 
@@ -95,6 +95,7 @@ O que falta para decidir? Datar melhor cada linha, porque foram feitas ao longo 
 - Maria Reiche e a vassoura: [arXiv, PDF](https://arxiv.org/pdf/1210.1170)
 - O teste de Hawkins: [Encyclopedia.com](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/nazca-lines)
 - O acaso e as direções: [EBSCO](https://ebsco.com/research-starters/anthropology/nasca-lines)
+- O tamanho das figuras: [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Nazca_lines)
 
 ## Ligações internas
 

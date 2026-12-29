@@ -1,7 +1,7 @@
 ---
 slug: fertilizer-school-dobereiner-soybean
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "A escola do adubo x Johanna Döbereiner: a soja do Brasil"
 pergunta: "Uma bactéria pode fazer o serviço do adubo?"
@@ -41,7 +41,7 @@ imagem-que-falta: "O retrato de Johanna no Commons (\"Johanna-Döbereiner.jpg\",
 
 *A prova decidiu · Seropédica, Rio de Janeiro, Brasil · 1950 a 2000*
 
-Seropédica, perto do Rio de Janeiro, começo dos anos 1950. Uma jovem agrônoma acaba de ser contratada para o laboratório de solos. Foi expulsa da Tchecoslováquia com a família no fim da guerra, plantou batata e ordenhou vacas na Alemanha para se sustentar, e estudou agronomia em Munique.
+Seropédica, perto do Rio de Janeiro, começo dos anos 1950. Uma jovem agrônoma acaba de ser contratada para o laboratório de solos. Foi expulsa da Tchecoslováquia com os avós no fim da guerra, plantou batata e ordenhou vacas na Alemanha para se sustentar, e estudou agronomia em Munique.
 
 Por toda parte ali cresce a grama batatais. Ninguém põe adubo de nitrogênio nela, e ela está sempre verde.
 

@@ -1,7 +1,7 @@
 ---
 slug: omori-imamura-tokyo-earthquake
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Omori contre Imamura : le séisme de Tokyo"
 pergunta: "Peut-on avertir qu’un séisme approche ?"
@@ -44,7 +44,7 @@ Tokyo, 1er septembre 1923, deux minutes avant midi. Dans les cuisines, le feu es
 
 Il compte les secondes, comme il a appris à le faire. L’aiguille de son appareil raye le papier de plus en plus loin, jusqu’à sortir de l’échelle.
 
-Puis vient la fumée. Il n’y a pas d’eau, car les conduites se sont rompues. Imamura et ses étudiants courent éteindre le feu dans leur propre bâtiment. Dix-huit ans plus tôt, il avait écrit que ce serait ainsi. Son chef, qui l’avait démenti en public, est très loin.
+Puis vient la fumée. Il n’y a pas d’eau, car les conduites se sont rompues. Imamura et ses étudiants courent éteindre le feu dans leur propre bâtiment. Dix-huit ans plus tôt, il avait écrit que ce serait ainsi. Son chef, qui l’avait démenti en public, est en Australie, à un congrès.
 
 ## Les deux camps
 
@@ -62,15 +62,15 @@ Imamura lut des chroniques couvrant des siècles et vit que Tokyo, l’ancienne 
 
 Le séisme survint dix-huit ans après l’article, dans le délai donné par Imamura. Le feu causa la plus grande part des dégâts. Environ 105 000 personnes moururent.
 
-Omori était en Australie, à un congrès. Il rentra en hâte et tomba gravement malade à bord. Il avait une tumeur au cerveau. Il atteignit Tokyo en octobre et mourut le 8 novembre, dans une ville encore en cendres. Imamura hérita de la chaire qu’il attendait depuis plus de vingt ans.
+À Sydney, Omori visitait une station de sismologie et vit l’aiguille enregistrer le séisme de sa propre ville. Il rentra en hâte et tomba gravement malade à bord. Il avait une tumeur au cerveau. Il atteignit Tokyo en octobre et mourut le 8 novembre, dans une ville encore en cendres. Imamura hérita de la chaire qu’il attendait depuis plus de vingt ans.
 
 Chacun avait en partie raison, et la part change selon la question. Sur le danger et ce qu’il fallait faire, Imamura voyait juste. Sur la méthode, la critique d’Omori tient toujours : la moyenne de quelques cas ne permet pas de dire quand.
 
 ## Ce qui reste de la querelle
 
-Le sismologue Robert Geller, qui travailla dans la même université, a réexaminé l’affaire en 2023. Sa conclusion est dure pour la légende : un seul succès a pu être de la chance, et le délai d’Imamura courait jusqu’en 1956.
+Le sismologue Robert Geller, qui travailla dans la même université, a réexaminé l’affaire en 2023. Sa conclusion est dure pour la légende : un seul succès a pu être de la chance, et le délai d’Imamura courait jusqu’au milieu des années 1950.
 
-Imamura passa le reste de sa vie à réclamer des préparatifs. Il misa ensuite sur une zone plus au sud, la fosse de Nankai, et installa des postes de mesure de ses propres deniers. Le séisme vint en 1944, en pleine guerre, et peu de gens purent profiter de l’avertissement.
+Imamura passa le reste de sa vie à réclamer des préparatifs. Il misa ensuite sur une zone plus au sud, la fosse de Nankai, et installa des postes de mesure de ses propres deniers. Deux grands séismes y survinrent, en 1944, en pleine guerre, et en 1946, et peu de gens purent profiter de l’avertissement.
 
 Aujourd’hui encore, personne ne sait prédire le jour et l’heure d’un séisme. On peut dire où le risque est élevé, bâtir des tours qui oscillent sans tomber et couper le gaz en quelques secondes. Au Japon, le 1er septembre est la journée nationale des exercices de secours.
 
@@ -92,6 +92,7 @@ Aujourd’hui encore, personne ne sait prédire le jour et l’heure d’un séi
 - L’histoire de la sismologie au Japon: [Bibliothèque nationale de la Diète](https://www.ndl.go.jp/en/gallery/joten/141)
 - Vie d’Imamura: [Bibliothèque nationale de la Diète, portraits](https://www.ndl.go.jp/portrait/e/datas/6506)
 - L’avertissement de 1905 et l’appareil hors échelle: [Risk Frontiers](https://riskfrontiers.com/?p=12282)
+- Les séismes de 1944 et 1946 dans la fosse de Nankai: [Headquarters for Earthquake Research Promotion](https://www.hp1039.jishin.go.jp/eqchreng/7-2-1.htm)
 
 ## Liens internes
 

@@ -1,7 +1,7 @@
 ---
 slug: douglass-onesimus-boylston-smallpox
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Douglass contra Onesimus y Boylston: la viruela en Boston"
 pergunta: "¿Enfermar un poco puede salvar de lo peor?"

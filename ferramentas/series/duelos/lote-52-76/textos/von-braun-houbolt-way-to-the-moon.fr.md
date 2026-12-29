@@ -1,7 +1,7 @@
 ---
 slug: von-braun-houbolt-way-to-the-moon
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Von Braun contre Houbolt : le chemin de la Lune"
 pergunta: "Quelle est la meilleure façon de se poser sur la Lune ?"
@@ -45,7 +45,7 @@ imagens:
 
 *La preuve a tranché · Hampton, Huntsville et la Lune · 1961 à 1969*
 
-Langley, en Virginie, 15 novembre 1961. John Houbolt poste une lettre de neuf pages. Elle est adressée à Robert Seamans, le numéro deux de la NASA. Houbolt sait qu’il saute toute une file de chefs, et que cela peut lui coûter son emploi.
+Langley, en Virginie, 15 novembre 1961. John Houbolt poste une lettre de neuf pages. Elle est adressée à Robert Seamans, l’un des trois hommes à la tête de la NASA. Houbolt sait qu’il saute toute une file de chefs, et que cela peut lui coûter son emploi.
 
 Il se présente comme une voix dans le désert. Il demande sans détour si l’on veut, oui ou non, aller sur la Lune.
 
@@ -73,7 +73,7 @@ Cela marcha. En 1969, l’Eagle descendit, remonta et retrouva le Columbia. Il e
 
 ## Ce qui reste de la querelle
 
-Dans la salle de contrôle, pendant l’atterrissage, von Braun se tourna vers Houbolt et le remercia.
+Houbolt avait déjà quitté la NASA quand von Braun l’invita à suivre l’alunissage au centre de contrôle, à Houston. Ce jour-là, von Braun se tourna vers Houbolt et le remercia.
 
 Sa crainte était fondée. Les six rendez-vous en orbite lunaire réussirent, et pour aucun un sauvetage n’aurait été possible. Et l’idée d’assembler des vaisseaux autour de la Terre l’emporta plus tard : c’est ainsi que fut bâtie la Station spatiale internationale.
 

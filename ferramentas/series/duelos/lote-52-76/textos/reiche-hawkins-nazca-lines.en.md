@@ -1,7 +1,7 @@
 ---
 slug: reiche-hawkins-nazca-lines
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Reiche vs. Hawkins: are the Nazca Lines a calendar?"
 pergunta: "Do the Nazca Lines mark the sky?"
@@ -18,7 +18,7 @@ anos: "1941 to today"
 o-que-decidiu: "A computer, thousands of measured lines and what the people of Nazca left on the ground"
 linha-do-tempo:
   - "1926: the Peruvian Toribio Mejía Xesspe studies the lines on foot"
-  - "1941: in June Paul Kosok sees the Sun set at the end of a line; Reiche begins to measure"
+  - "1941: in June Paul Kosok sees the Sun set at the end of a line; Reiche helps him and from 1946 maps the figures"
   - "1949: she publishes Mystery on the Desert"
   - "1968: Hawkins tests the lines with a computer"
   - "1994: Unesco lists the lines as World Heritage"
@@ -43,9 +43,9 @@ imagem-que-falta: "Portraits of Reiche and Hawkins: no tag read."
 
 Nazca desert, 1946. A thin woman is sweeping the ground with a broom. Behind her a pale band appears among the dark stones. She wears out so many brooms that the villagers think she is a witch.
 
-Maria Reiche measures everything with tape and compass. She sleeps in an adobe room without light. Her broom has already uncovered a monkey and a spider as large as football pitches.
+Maria Reiche measures everything with tape and compass. She sleeps in an adobe room without light. Her broom has already uncovered a monkey some ninety metres long and a spider of nearly fifty.
 
-Five years earlier the historian Paul Kosok was here late one day in June, the shortest of the year. He saw the Sun set exactly at the end of a line. The two of them drew the same conclusion.
+Five years earlier the historian Paul Kosok was here late one day in June, among the shortest of the year. He saw the Sun set exactly at the end of a line. The two of them drew the same conclusion.
 
 ## The two sides
 
@@ -61,7 +61,7 @@ Hawkins had become famous by putting Stonehenge into a computer and finding the 
 
 ## What settled it
 
-As a complete calendar, Reiche’s idea did not pass the test. Hawkins found about one line in five aligned with the Sun or Moon, close to what luck would produce. Critics said he had looked at few lines. In 2021 a team repeated the trial with 2,308. Only some 4 in every 100 point to the Sun’s important days.
+As a complete calendar, Reiche’s idea did not pass the test. Hawkins found about one line in five aligned with the Sun or Moon, close to what luck would produce. Critics said he had looked at few lines. In 2021 a team repeated the trial with 2,308. Some do point to the Sun and to bright stars, but too few to make a calendar.
 
 That answers what they are not. What they were for is still open.
 
@@ -95,6 +95,7 @@ What is needed to decide? Better dates for each line, because they were made ove
 - Maria Reiche and the broom: [arXiv, PDF](https://arxiv.org/pdf/1210.1170)
 - Hawkins’s test: [Encyclopedia.com](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/nazca-lines)
 - Chance and directions: [EBSCO](https://ebsco.com/research-starters/anthropology/nasca-lines)
+- The size of the figures: [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Nazca_lines)
 
 ## Internal links
 

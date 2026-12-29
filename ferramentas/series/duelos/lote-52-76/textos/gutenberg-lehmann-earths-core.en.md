@@ -1,7 +1,7 @@
 ---
 slug: gutenberg-lehmann-earths-core
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Gutenberg vs. Inge Lehmann: the centre of the Earth"
 pergunta: "What lies at the centre of the Earth?"
@@ -45,7 +45,7 @@ Copenhagen, a sunny Sunday in the 1930s. Inge Lehmann is in her garden, at a tab
 
 Each card bears the time at which an earthquake wave reached some corner of the world. There is no computer. There is a pencil, patience and a mind trained in mathematics.
 
-A younger cousin, who tells the story, watches her move the cards back and forth. She is looking for the cause of a signal that turned up where there should have been none.
+A younger relative, who tells the story, watches her move the cards back and forth. She is looking for the cause of a signal that turned up where there should have been none.
 
 ## The two sides
 
@@ -73,7 +73,7 @@ The Earth he measured still stands. The edge of the liquid core bears his name.
 
 Lehmann used to say that for a quarter of a century she was the only seismologist in her country. She often worked without an assistant. She told a nephew that one had to compete with a great many incompetent men. After retiring she did research in the United States, and she lived to 104.
 
-That the inner core is solid she suggested with caution. Certainty came little by little, and confirmation of the boundary only around 1970. It is a ball of hot iron, squeezed by pressure, almost the size of Pluto.
+That the inner core is solid she suggested with caution. Certainty came little by little, and confirmation of the boundary only around 1970. It is a ball of hot iron, squeezed by pressure, slightly bigger than Pluto.
 
 Whether it turns a little differently from the rest of the Earth, and when it formed, scientists still argue, with new earthquakes and the same cards, now digital.
 

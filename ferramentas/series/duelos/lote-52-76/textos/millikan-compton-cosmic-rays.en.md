@@ -1,7 +1,7 @@
 ---
 slug: millikan-compton-cosmic-rays
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Millikan vs. Compton: what cosmic rays are"
 pergunta: "Is what reaches us from space light or matter?"
@@ -48,7 +48,7 @@ imagens:
 
 Alaska, May 1932. Allen Carpé and Theodore Koven are on a glacier on Mount McKinley, today’s Denali. They have taken a heavy box there with a steel sphere inside. It counts what falls from space.
 
-Theirs is one of eight expeditions Arthur Compton has spread across the world that year. Others are measuring in Peru, India, South Africa and the Arctic.
+Theirs is one of eight expeditions Arthur Compton has spread across the world that year (he later spoke of ten). Others are measuring in Peru, India, South Africa and the Arctic.
 
 Carpé and Koven do not come back. They fell on the glacier. Their camp is found with the notes in order. Their measurements go into the sum that will settle a quarrel between two Nobel laureates.
 
@@ -66,7 +66,7 @@ Compton thought about magnetism. The Earth is an enormous magnet, and a magnet t
 
 ## What settled it
 
-Compton travelled with his wife and their son of 14, carrying the box across five continents. By the end of 1932 he had figures from dozens of stations. The pattern was clear: fewer rays at the equator, more at high latitudes, and a difference that grew with altitude.
+Compton travelled with his wife and their son of 14, and hauled the box some 80,000 kilometres, from Hawaii to New Zealand, Peru and northern Canada. By the end of 1932 he had figures from dozens of stations. The pattern was clear: fewer rays at the equator, more at high latitudes, and a difference that grew with altitude.
 
 In December, in Atlantic City, the two spoke on the same day. The room was full of journalists. They parted with barely a greeting.
 
@@ -86,7 +86,7 @@ Where do the rays come from? Many are born in the remains of exploded stars. The
 
 **That cosmic rays are rays.** The name stuck, but they are particles. The word preserves the idea of the man who lost.
 
-**That they do nothing in our lives.** A few pass through your body every second. Frequent flyers get more, and anyone going to Mars will need protection.
+**That they do nothing in our lives.** The particles they set loose in the air pass through your body all the time. Frequent flyers get more, and anyone going to Mars will need protection.
 
 ## Read on
 

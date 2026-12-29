@@ -1,7 +1,7 @@
 ---
 slug: fertilizer-school-dobereiner-soybean
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "The fertiliser school vs. Johanna Döbereiner: Brazil’s soybeans"
 pergunta: "Can bacteria do the work of fertiliser?"
@@ -41,7 +41,7 @@ imagem-que-falta: "The portrait of Johanna on Commons (\"Johanna-Döbereiner.jpg
 
 *The evidence decided · Seropédica, Rio de Janeiro, Brazil · 1950 to 2000*
 
-Seropédica, near Rio de Janeiro, early 1950s. A young agronomist has just been hired by the soil laboratory. She was expelled from Czechoslovakia with her family at the end of the war, planted potatoes and milked cows in Germany to support herself, and studied agronomy in Munich.
+Seropédica, near Rio de Janeiro, early 1950s. A young agronomist has just been hired by the soil laboratory. She was expelled from Czechoslovakia with her grandparents at the end of the war, planted potatoes and milked cows in Germany to support herself, and studied agronomy in Munich.
 
 All around grows bahia grass. No one gives it nitrogen fertiliser, and it is always green.
 

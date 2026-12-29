@@ -1,7 +1,7 @@
 ---
 slug: fertilizer-school-dobereiner-soybean
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "La escuela del abono contra Johanna Döbereiner: la soja de Brasil"
 pergunta: "¿Puede una bacteria hacer el trabajo del abono?"
@@ -41,7 +41,7 @@ imagem-que-falta: "El retrato de Johanna en Commons (\"Johanna-Döbereiner.jpg\"
 
 *La prueba decidió · Seropédica, Río de Janeiro, Brasil · 1950 a 2000*
 
-Seropédica, cerca de Río de Janeiro, comienzos de los años cincuenta. Una joven agrónoma acaba de ser contratada para el laboratorio de suelos. La expulsaron de Checoslovaquia con su familia al final de la guerra, plantó papas y ordeñó vacas en Alemania para mantenerse, y estudió agronomía en Múnich.
+Seropédica, cerca de Río de Janeiro, comienzos de los años cincuenta. Una joven agrónoma acaba de ser contratada para el laboratorio de suelos. La expulsaron de Checoslovaquia con sus abuelos al final de la guerra, plantó papas y ordeñó vacas en Alemania para mantenerse, y estudió agronomía en Múnich.
 
 Por todas partes crece allí el pasto bahía. Nadie le pone abono de nitrógeno, y siempre está verde.
 

@@ -1,7 +1,7 @@
 ---
 slug: von-braun-houbolt-way-to-the-moon
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Von Braun vs. Houbolt: the way to the Moon"
 pergunta: "What is the best way to land on the Moon?"
@@ -45,7 +45,7 @@ imagens:
 
 *The evidence decided · Hampton, Huntsville and the Moon · 1961 to 1969*
 
-Langley, Virginia, 15 November 1961. John Houbolt posts a nine-page letter. It is addressed to Robert Seamans, NASA’s second in command. Houbolt knows he is jumping a whole line of superiors, and that it may cost him his job.
+Langley, Virginia, 15 November 1961. John Houbolt posts a nine-page letter. It is addressed to Robert Seamans, one of the three men at the head of NASA. Houbolt knows he is jumping a whole line of superiors, and that it may cost him his job.
 
 He introduces himself as a voice in the wilderness. He asks bluntly whether they want to get to the Moon or not.
 
@@ -73,7 +73,7 @@ It worked. In 1969 the Eagle went down, came up and met the Columbia. The same h
 
 ## What was left of the argument
 
-In the control room, during the landing, von Braun turned to Houbolt and thanked him.
+Houbolt had already left NASA when von Braun invited him to watch the landing at Mission Control in Houston. That day von Braun turned to Houbolt and thanked him.
 
 His fear had been reasonable. All six meetings in lunar orbit succeeded, and in none of them would a rescue have been possible. And the idea of assembling craft around the Earth won out later: that is how the International Space Station was built.
 

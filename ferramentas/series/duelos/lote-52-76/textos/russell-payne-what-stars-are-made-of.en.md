@@ -1,7 +1,7 @@
 ---
 slug: russell-payne-what-stars-are-made-of
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Russell vs. Cecilia Payne: what stars are made of"
 pergunta: "Is the Sun made of the same stuff as the Earth?"

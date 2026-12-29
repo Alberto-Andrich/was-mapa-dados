@@ -6,7 +6,7 @@ Resumo: Donde acaba la Transpantaneira, las lanchas salen de Porto Jofre en busc
 
 Mapa de la aventura · Observación de fauna · Mato Grosso, Brasil · América del Sur
 
-El lanchero apaga el motor y la barca baja en silencio con la corriente. En la orilla se mueve una mancha de sol. El jaguar levanta la cabeza, mira el agua y vuelve a echarse. En Porto Jofre, quien espera callado ve más.
+El lanchero apaga el motor y la barca baja en silencio con la corriente. En la orilla se mueve una mancha de sol. El jaguar levanta la cabeza, mira el agua y vuelve a echarse. Nadie habla en la lancha.
 
 (foto: Jaguar macho en el río Três Irmãos, en el Parque Estatal Encontro das Águas)
 
@@ -14,7 +14,7 @@ Un macho en el río Três Irmãos, dentro del Parque Estatal Encontro das Águas
 
 Porto Jofre es el final de la carretera. La Transpantaneira sale de Poconé, cruza 147 km de llanura y se detiene a orillas del río Cuiabá. Desde ahí solo se sigue en barca. Enfrente está el Parque Estatal Encontro das Águas, 108.000 hectáreas recorridas por los ríos Cuiabá, Piquiri, São Lourenço y Três Irmãos.
 
-Esta guía trata del jaguar y de cómo acercarse sin molestarlo. Para el parque nacional, los itinerarios y toda la región, mira nuestra [guía del Pantanal](/destinations/pantanal-matogrossense-national-park). ¿Está abierto? El 29 de diciembre de 2026 no encontramos ningún cierre de los ríos ni de la carretera, y tampoco un boletín oficial del día. Es época de lluvias: llama a tu alojamiento antes de salir.
+Esta guía trata del jaguar y de cómo acercarse sin molestarlo. Para el parque nacional, los itinerarios y toda la región, mira nuestra [guía del Pantanal](/destinations/pantanal-matogrossense-national-park). ¿Está abierto? El 29 de diciembre de 2026 no encontramos ningún cierre de los ríos ni de la carretera, y tampoco un boletín oficial del día. Es época de lluvias: llama a tu alojamiento antes de salir. El estado prepara además nuevas reglas de visita para el parque: pregunta si ya cambió algo.
 
 Dónde
 
@@ -146,27 +146,27 @@ Solo en barca, con lanchero. El chaleco salvavidas es obligatorio. Las posadas y
 
 ## Costos
 
-No encontramos una tarifa oficial de entrada al parque estatal: lo que se paga es lancha, guía, comida y cama. Una agencia local vende seis días en grupo, en julio de 2027, por 4.390 dólares por persona. Otra cobra 3.500 euros por seis días en agosto de 2027. Son precios anunciados, leídos el 28 de diciembre de 2026.
+La entrada al parque estatal es gratuita, según guías de viaje de 2026, y no hay taquilla. No lo encontramos escrito por la Sema, el órgano ambiental del estado: confírmalo con la posada. Lo que se paga es lancha, guía, comida y cama. Una agencia local vende seis días en grupo, en julio de 2027, por 4.390 dólares por persona. Otra cobra 3.500 euros por seis días en agosto de 2027. Son precios anunciados, revisados el 29 de diciembre de 2026.
 
 Se puede gastar menos. En un relato de febrero de 2025, unos viajeros cuentan que el día de lancha costaba normalmente 1.600 reales, para hasta cuatro personas, y que durmieron en casa de un lanchero. Reserva pronto para julio a septiembre. Y desconfía de quien promete el jaguar o devuelve el dinero si no aparece: eso empuja al guía a acercarse demasiado.
 
 ## Reglas y respeto al animal
 
-Mato Grosso tiene norma propia desde 2011, la Resolución Consema 85, y los guías locales añadieron otras. Lo que falla es el control: en julio de 2026, un video con decenas de lanchas ante un solo jaguar recorrió el país.
+Mato Grosso tiene norma propia desde 2011, la Resolución Consema 85, y los guías locales añadieron otras. Lo que falla es el control: en julio de 2026, un video con decenas de lanchas ante un solo jaguar recorrió el país. En diciembre, la Sema reunió en Poconé a guías, pescadores y posadas para redactar el plan de uso del parque. Las reglas pueden cambiar.
 
 - **Tiempo:** 20 minutos como máximo ante el animal. Después, deja sitio.
-- **Distancia:** la noticia de la resolución habla de “distancia segura”, sin cifra. La guía del Jaguar ID Project pide al menos 25 metros. En el estado vecino, Mato Grosso do Sul, la norma es de 30 metros para un animal en el agua y de tres barcas a la vez.
+- **Distancia:** quédate a 30 metros o más, la medida más prudente. No encontramos el texto oficial de la resolución, y las noticias no coinciden: una habla solo de “distancia segura”; otra, de tres lanchas a la vez, con 10 metros si el jaguar está en tierra y 30 si está en el agua. La guía del Jaguar ID Project pide al menos 25. En Mato Grosso do Sul, al otro lado del río Piquiri, la norma es de 30 metros y tres lanchas.
 - **Comida, nunca.** Nada de cebo, carne o pescado en el agua. Está prohibido, y un jaguar que asocia gente con comida acaba muerto.
 - **Silencio.** Nada de silbidos, golpes en el casco, grabaciones u olores para atraerlo.
 - **Paso libre.** No cortes el camino a un jaguar que nada, caza o va con crías. Si cambia de rumbo, la lancha está demasiado cerca.
 - **Fuera de los canales estrechos y de las playas.** No desembarques donde haya huellas. Drones, solo con permiso de Sema y Anac.
-- **¿Demasiadas lanchas?** Pide irte. Aparecerá otro jaguar.
+- **¿Demasiadas lanchas?** Pide irte. Hay mucho río donde buscar.
 
 ## Seguridad
 
 - El jaguar es un animal grande y salvaje. Quédate sentado en la lancha y no camines solo por la orilla ni alrededor de la posada de noche. En abril de 2025, el cuidador de una finca murió por el ataque de un jaguar en el Pantanal de Mato Grosso do Sul. Son casos raros, y quienes lo estudiaron relacionan el riesgo con darles comida.
 - Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por delincuencia y secuestro (31 de agosto de 2026). También pide no ir a menos de 160 km de varias fronteras, entre ellas la de Bolivia. Porto Jofre está dentro de esa franja. El aviso hace una excepción con el Parque Nacional del Pantanal y no nombra Porto Jofre: los estadounidenses deben consultar a su seguro. El Reino Unido solo desaconseja algunos ríos de Amazonas (17 de noviembre de 2026).
-- Ponte la vacuna de la fiebre amarilla al menos diez días antes. Los CDC de Estados Unidos incluyen partes de Mato Grosso entre las zonas con malaria: pregunta a un médico del viajero. Usa repelente y manga larga, porque hay muchos mosquitos.
+- Si aún no tienes la vacuna de la fiebre amarilla, póntela al menos diez días antes. Algunas personas necesitan antes una valoración médica. Los CDC de Estados Unidos incluyen partes de Mato Grosso entre las zonas con malaria: pregunta a un médico del viajero. Usa repelente y manga larga, porque hay muchos mosquitos.
 - El hospital más cercano está a horas de pista de tierra. Lleva tus medicinas y un seguro que cubra el rescate. En los ríos hay caimanes, rayas y pirañas: entra en el agua solo donde diga el guía.
 - Casi no hay cobertura fuera de las posadas. Cuéntale a alguien tu plan. En el agua, la Marina atiende en el 185.
 
@@ -188,7 +188,7 @@ Se calcula que viven entre 4.000 y 6.000 jaguares en el Pantanal. En Porto Jofre
 
 ## Gente y pueblos del lugar
 
-Estos ríos son de los guató, pueblo canoero. Vivían en familias pequeñas repartidas por el agua, del río Paraguay al São Lourenço. Perdieron casi toda su tierra y durante mucho tiempo se les dio por extinguidos. No lo estaban. La Tierra Indígena Baía dos Guató, de 19.000 hectáreas, fue reconocida en 2018 y queda río arriba, donde se unen el Cuiabá y el Pirigara. El fuego de 2020 la atravesó.
+Estos ríos son de los guató, pueblo canoero. Vivían en familias pequeñas repartidas por el agua, del río Paraguay al São Lourenço. Perdieron casi toda su tierra y, en los años 50, el órgano indigenista del gobierno los dio por extinguidos. No lo estaban. La Tierra Indígena Baía dos Guató, de 19.000 hectáreas, fue reconocida en 2018 y queda río arriba, donde se unen el Cuiabá y el Pirigara. El fuego de 2020 quemó casi el 90 % de ella.
 
 La visita a la tierra indígena depende de la comunidad y de la Funai: no entres sin invitación. En Porto Jofre te lleva gente del Pantanal, muchas veces antiguos pescadores o peones. Pregunta el nombre del lanchero, escucha lo que cuenta y deja propina. Es quien conoce a los jaguares uno por uno.
 
@@ -196,7 +196,7 @@ La visita a la tierra indígena depende de la comunidad y de la Funai: no entres
 
 El 1 de enero de 1827, la expedición del barón de [Langsdorff](/explorers/barao-de-langsdorff) entró en el río São Lourenço camino de Cuiabá. Una familia guató iba delante, mostrando el canal. El dibujante [Hercule Florence](/explorers/hercule-florence) registró sus canoas: el hombre rema de pie en la proa, la mujer gobierna en la popa, y los niños y los perros van en medio. El día 4 llegaron al río Cuiabá, que pasa por Porto Jofre, y el 30, a la ciudad.
 
-En diciembre de 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) y [Cândido Rondon](/explorers/candido-rondon) subieron los mismos ríos en vapor. Se alojaron en la hacienda São João, en el Cuiabá, y pasaron el primer día de 1914 tras las huellas de un jaguar, a pie y con perros. No consiguieron ninguno. En aquel tiempo, ver un jaguar quería decir matarlo. La caza casi acabó con él en la zona. El parque estatal se creó el 22 de diciembre de 2004.
+En diciembre de 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) y [Cândido Rondon](/explorers/candido-rondon) subieron los mismos ríos en vapor. Se alojaron en la hacienda São João, en el Cuiabá, y pasaron el primer día de 1914 tras las huellas de un jaguar, a pie y con perros. Ese día no mataron ninguno; semanas antes, más al sur, en el Taquari, sí. Era la costumbre de la época. La caza casi acabó con él en la zona. El parque estatal se creó el 22 de diciembre de 2004.
 
 1827
 
@@ -275,6 +275,14 @@ Información práctica verificada el 29 de diciembre de 2026. Horarios, reglas, 
 [Jaguar ID Project: guía de identificación y conducta, 9.ª edición (2025)](https://fliphtml5.com/xzzmw/npwo/LIVRO_2)
 
 [Mato Grosso do Sul: Resolución Semade 8, la regla del estado vecino (28/04/2015)](https://www.normasbrasil.com.br/norma/resolucao-8-2015-ms_284286.html)
+
+[IHU Unisinos: las normas de 2011, con tres lanchas, 10 y 30 metros (2011)](https://www.ihu.unisinos.br/noticias/501950-no-pantanal-pesquisadores-buscam-explicar-ataques-a-seres-humanos)
+
+[Estadão Mato Grosso: el taller de la Sema sobre las nuevas reglas del parque (14/12/2026)](https://www.estadaomatogrosso.com.br/cidades/sema-discute-novas-regras-para-visitacao-ao-parque-encontro-das-aguas-no-pantanal/151961)
+
+[Gazeta de S. Paulo: entrada gratuita al parque (2026)](https://www.gazetasp.com.br/turismo/parque-estadual-encontro-das-aguas-oncas-pintadas/)
+
+[Agro é Fogo: los guató y el fuego de 2020 (15/03/2021)](https://agroefogo.org.br/blog/2021/03/15/territorio-guato-em-chamas-as-arvores-nao-tem-pra-onde-correr/)
 
 [Mongabay: estudio sobre el turismo de jaguares (04/2025)](https://news.mongabay.com/short-article/2025/04/jaguar-tourism-in-brazils-pantanal-needs-new-rules-to-avoid-collapse-study/)
 

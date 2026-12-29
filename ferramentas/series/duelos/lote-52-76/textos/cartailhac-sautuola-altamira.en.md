@@ -1,7 +1,7 @@
 ---
 slug: cartailhac-sautuola-altamira
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cartailhac vs. Sautuola: who painted Altamira?"
 pergunta: "Could Stone Age people paint like that?"
@@ -67,7 +67,7 @@ Sautuola made comparisons. On the cave floor lay bones of bison, an animal long 
 
 ## What settled it
 
-At the Lisbon congress of 1880 Vilanova invited his colleagues to visit the cave. They did not go. Sautuola was even accused of having had the ceiling painted. He died in 1888.
+At the Lisbon congress of 1880 Vilanova invited his colleagues to visit the cave. They did not go. The following year the engineer Édouard Harlé did go, and he too judged the paintings recent. Cartailhac printed his report in the journal he edited. Sautuola was even accused of having had the ceiling painted. He died in 1888.
 
 Then the caves of France began to speak. In 1895, at La Mouthe, engravings turned up in a passage that had been choked with ancient earth. Pair-non-Pair, Combarelles and Font-de-Gaume followed. In some of them a crust of stone covered the paint. No forger can do that.
 
@@ -79,7 +79,7 @@ He asked María, now a grown woman, to forgive him. Her father did not live to h
 
 The mistake grew out of an idea: that art advances in a straight line from scribble to painting. Altamira showed people more than 14,000 years ago painting with an assurance that astonishes us. Some marks in the cave are over 35,000 years old.
 
-French suspicion had its reasons. Frauds existed, and asking for proof is the job. What is hard to forgive is denying without going to look.
+French suspicion had its reasons. Frauds existed, and asking for proof is the job. Cartailhac’s mistake was to go on denying for twenty years without going to look.
 
 What the bison meant, no one knows. Hunting magic, religion and stories told in the dark have all been proposed. The real cave now admits very few people, so that visitors’ breath does not wipe out the paint. Almost everyone sees a copy next door.
 
@@ -102,6 +102,7 @@ What the bison meant, no one knows. Hunting magic, religion and stories told in 
 - Émile Cartailhac and Lisbon, 1880: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/emile-cartailhac/)
 - Breuil, Cartailhac and the acceptance of cave art: [Bibnum](https://journals.openedition.org/bibnum/709)
 - The drama of the Altamira paintings: [Artnet](https://news.artnet.com/art-world/the-hunt-altamira-cave-paintings-drama-2674323)
+- The age of the oldest marks, 2012: [University of Bristol](https://bristol.ac.uk/news/2012/8560.html)
 
 ## Internal links
 

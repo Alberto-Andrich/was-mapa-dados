@@ -1,7 +1,7 @@
 ---
 slug: arago-dumont-durville-giant-waves
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Arago contra Dumont d’Urville: el tamaño de las olas"
 pergunta: "¿Hay olas de 30 metros en alta mar?"
@@ -62,7 +62,7 @@ En París, la historia no convence a todos. El científico más escuchado de Fra
 ### François Arago
 **El marinero asustado agranda la ola. Sin medida, no se puede aceptar.**
 
-Arago dirigía el Observatorio de París y se había pasado la vida midiendo: la luz, el meridiano, las estrellas. Sabía cómo engaña el ojo. En un barco que sube, baja y se inclina no hay horizonte firme con el que comparar. Quien está en el fondo de una ola, con miedo, ve la cresta más alta de lo que es. Para él, la imaginación de los marineros y su gusto por exagerar explicaban esos relatos. Una cifra de mar gruesa, sin instrumento, no era un dato. Era una impresión.
+Arago llegó a dirigir el Observatorio de París y pasó la vida midiendo: la luz, el meridiano, las estrellas. Sabía cómo engaña el ojo. En un barco que sube, baja y se inclina no hay horizonte firme con el que comparar. Quien está en el fondo de una ola, con miedo, ve la cresta más alta de lo que es. Para él, la imaginación de los marineros y su gusto por exagerar explicaban esos relatos. Una cifra de mar gruesa, sin instrumento, no era un dato. Era una impresión.
 
 ### Jules Dumont d’Urville
 **Yo estaba allí, y otros lo vieron conmigo. Las olas pasaban de 24 metros.**

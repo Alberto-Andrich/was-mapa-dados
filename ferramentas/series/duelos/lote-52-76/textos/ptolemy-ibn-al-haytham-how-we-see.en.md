@@ -1,7 +1,7 @@
 ---
 slug: ptolemy-ibn-al-haytham-how-we-see
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Ptolemy vs. Ibn al-Haytham: how we see"
 pergunta: "Does the eye send out rays or take in light?"

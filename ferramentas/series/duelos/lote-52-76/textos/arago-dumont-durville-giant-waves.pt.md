@@ -1,7 +1,7 @@
 ---
 slug: arago-dumont-durville-giant-waves
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Arago x Dumont d’Urville: o tamanho das ondas"
 pergunta: "Existe onda de 30 metros no meio do mar?"
@@ -62,7 +62,7 @@ Em Paris, a história não convence todo mundo. O cientista mais ouvido da Fran�
 ### François Arago
 **Marinheiro assustado aumenta a onda. Sem medida, não dá para aceitar.**
 
-Arago dirigia o Observatório de Paris e tinha passado a vida medindo: a luz, o meridiano, as estrelas. Sabia como o olho engana. Num navio que sobe, desce e se inclina, não há horizonte firme para comparar. Quem está no fundo de uma onda, com medo, vê a crista mais alta do que é. Para ele, a imaginação dos marinheiros e o gosto de exagerar explicavam esses relatos. Número de mar grosso, sem instrumento, não era dado. Era impressão.
+Arago foi diretor do Observatório de Paris e passou a vida medindo: a luz, o meridiano, as estrelas. Sabia como o olho engana. Num navio que sobe, desce e se inclina, não há horizonte firme para comparar. Quem está no fundo de uma onda, com medo, vê a crista mais alta do que é. Para ele, a imaginação dos marinheiros e o gosto de exagerar explicavam esses relatos. Número de mar grosso, sem instrumento, não era dado. Era impressão.
 
 ### Jules Dumont d’Urville
 **Eu estava lá, e outros viram comigo. As ondas passavam de 24 metros.**

@@ -1,0 +1,804 @@
+{
+ "airy-scoresby-iron-ship-compass": {
+  "abertura": {
+   "arquivo": "Tayleur.jpg",
+   "casa": "leves-h/tayleur-1853-recorte",
+   "pos": "50% 40%",
+   "leg": {
+    "pt": "O Tayleur, navio de ferro perdido na primeira viagem, em 1854 (recorte). John Raphael Isaac, a partir de C. P. Williams, domínio público, via",
+    "en": "The Tayleur, an iron ship lost on her first voyage in 1854 (cropped). John Raphael Isaac, after C. P. Williams, public domain, via",
+    "es": "El Tayleur, barco de hierro perdido en su primer viaje, en 1854 (recorte). John Raphael Isaac, a partir de C. P. Williams, dominio público, vía",
+    "fr": "Le Tayleur, navire en fer perdu à son premier voyage, en 1854 (recadrage). John Raphael Isaac, d’après C. P. Williams, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de um veleiro de três mastros com todas as velas abertas, em mar agitado",
+    "en": "Print of a three-masted sailing ship under full sail on a choppy sea",
+    "es": "Grabado de un velero de tres mástiles con todas las velas desplegadas, en mar agitada",
+    "fr": "Estampe d’un trois-mâts toutes voiles dehors sur une mer agitée"
+   }
+  },
+  "corpo": {
+   "arquivo": "StateLibQld 1 186779 Royal Charter (ship).jpg",
+   "leg": {
+    "pt": "O Royal Charter, que levou Scoresby à Austrália em 1856. Autor não identificado, State Library of Queensland, domínio público, via",
+    "en": "The Royal Charter, which took Scoresby to Australia in 1856. Unknown author, State Library of Queensland, public domain, via",
+    "es": "El Royal Charter, que llevó a Scoresby a Australia en 1856. Autor no identificado, State Library of Queensland, dominio público, vía",
+    "fr": "Le Royal Charter, qui mena Scoresby en Australie en 1856. Auteur non identifié, State Library of Queensland, domaine public, via"
+   },
+   "alt": {
+    "pt": "Desenho de um navio escuro de três mastros, com chaminé baixa, cortando as ondas",
+    "en": "Drawing of a dark three-masted ship with a low funnel, cutting through the waves",
+    "es": "Dibujo de un barco oscuro de tres mástiles, con chimenea baja, cortando las olas",
+    "fr": "Dessin d’un navire sombre à trois mâts, à cheminée basse, fendant les vagues"
+   }
+  }
+ },
+ "arago-dumont-durville-giant-waves": {
+  "abertura": {
+   "arquivo": "Draupner wave(2048x1270px).png",
+   "pos": "50% 50%",
+   "leg": {
+    "pt": "A onda de Draupner, registrada em 1º de janeiro de 1995. Na vertical, a altura da água em metros; na horizontal, os segundos. Ingvald Straume, 2012, CC BY-SA 3.0, via",
+    "en": "The Draupner wave, recorded on 1 January 1995. The vertical scale is the height of the water in metres; the horizontal one, seconds. Ingvald Straume, 2012, CC BY-SA 3.0, via",
+    "es": "La ola de Draupner, registrada el 1 de enero de 1995. En vertical, la altura del agua en metros; en horizontal, los segundos. Ingvald Straume, 2012, CC BY-SA 3.0, vía",
+    "fr": "La vague de Draupner, enregistrée le 1er janvier 1995. À la verticale, la hauteur de l’eau en mètres ; à l’horizontale, les secondes. Ingvald Straume, 2012, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Gráfico com uma linha azul que sobe e desce; no meio, um pico isolado, muito mais alto que os outros",
+    "en": "Chart with a blue line going up and down; in the middle, a single peak far higher than the rest",
+    "es": "Gráfico con una línea azul que sube y baja; en el centro, un pico aislado, mucho más alto que los demás",
+    "fr": "Graphique avec une ligne bleue qui monte et descend ; au milieu, un pic isolé, bien plus haut que les autres"
+   }
+  },
+  "a": {
+   "arquivo": "Arago Francois portrait.jpg",
+   "pos": "55% 10%",
+   "leg": {
+    "pt": "François Arago. Gravura de Alexandre Vincent Sixdeniers, a partir de Hendrik Scheffer, domínio público, via",
+    "en": "François Arago. Engraving by Alexandre Vincent Sixdeniers, after Hendrik Scheffer, public domain, via",
+    "es": "François Arago. Grabado de Alexandre Vincent Sixdeniers, a partir de Hendrik Scheffer, dominio público, vía",
+    "fr": "François Arago. Gravure de Alexandre Vincent Sixdeniers, d’après Hendrik Scheffer, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de um homem de cabelo escuro, sentado numa poltrona, com casaco preto e lenço branco no pescoço",
+    "en": "Engraving of a dark-haired man seated in an armchair, in a black coat and white neckcloth",
+    "es": "Grabado de un hombre de pelo oscuro, sentado en un sillón, con abrigo negro y pañuelo blanco al cuello",
+    "fr": "Gravure d’un homme aux cheveux sombres, assis dans un fauteuil, en manteau noir et foulard blanc"
+   }
+  },
+  "b": {
+   "arquivo": "Jules dumont d urville.jpg",
+   "pos": "50% 30%",
+   "leg": {
+    "pt": "Jules Dumont d’Urville. Autor não identificado, domínio público, via",
+    "en": "Jules Dumont d’Urville. Unknown author, public domain, via",
+    "es": "Jules Dumont d’Urville. Autor no identificado, dominio público, vía",
+    "fr": "Jules Dumont d’Urville. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato colorido de um homem de cabelo claro, com farda escura e dragonas douradas, diante do mastro de um navio",
+    "en": "Colour portrait of a fair-haired man in a dark uniform with gold epaulettes, in front of a ship’s mast",
+    "es": "Retrato en color de un hombre de pelo claro, con uniforme oscuro y charreteras doradas, ante el mástil de un barco",
+    "fr": "Portrait en couleurs d’un homme aux cheveux clairs, en uniforme sombre à épaulettes dorées, devant le mât d’un navire"
+   }
+  },
+  "corpo": {
+   "arquivo": "Dumont-d'Urville.web.jpg",
+   "leg": {
+    "pt": "O Astrolabe no gelo da Antártica, em 1838, na viagem seguinte de Dumont d’Urville. Louis Le Breton, domínio público, via",
+    "en": "The Astrolabe in the Antarctic ice in 1838, on Dumont d’Urville’s next voyage. Louis Le Breton, public domain, via",
+    "es": "El Astrolabe en el hielo de la Antártida, en 1838, en el viaje siguiente de Dumont d’Urville. Louis Le Breton, dominio público, vía",
+    "fr": "L’Astrolabe dans les glaces de l’Antarctique, en 1838, lors du voyage suivant de Dumont d’Urville. Louis Le Breton, domaine public, via"
+   },
+   "alt": {
+    "pt": "Litografia de um navio de três mastros preso entre blocos de gelo, com homens em volta do casco",
+    "en": "Lithograph of a three-masted ship caught among blocks of ice, with men around the hull",
+    "es": "Litografía de un barco de tres mástiles atrapado entre bloques de hielo, con hombres alrededor del casco",
+    "fr": "Lithographie d’un trois-mâts pris entre des blocs de glace, avec des hommes autour de la coque"
+   }
+  }
+ },
+ "barcroft-monge-life-at-altitude": {
+  "abertura": {
+   "arquivo": "Cerro de Pasco, Peru. March, 1914. Copper mine. LCCN2001705529.jpg",
+   "casa": "leves-h/cerro-de-pasco-1914-recorte",
+   "pos": "50% 24%",
+   "leg": {
+    "pt": "Funcionários americanos da mina de cobre de Cerro de Pasco, em março de 1914. Gente como eles foi medida por Barcroft em 1921 (recorte). Autor não identificado, Frank and Frances Carpenter Collection, Biblioteca do Congresso dos Estados Unidos, domínio público, via",
+    "en": "American employees of the Cerro de Pasco copper mine in March 1914. Barcroft measured people like them in 1921 (cropped). Unknown author, Frank and Frances Carpenter Collection, Library of Congress, public domain, via",
+    "es": "Empleados estadounidenses de la mina de cobre de Cerro de Pasco, en marzo de 1914. Barcroft midió a gente como ellos en 1921 (recorte). Autor no identificado, Frank and Frances Carpenter Collection, Biblioteca del Congreso de Estados Unidos, dominio público, vía",
+    "fr": "Employés américains de la mine de cuivre de Cerro de Pasco, en mars 1914. Barcroft mesura des gens comme eux en 1921 (recadrage). Auteur non identifié, Frank and Frances Carpenter Collection, Bibliothèque du Congrès des États-Unis, domaine public, via"
+   },
+   "alt": {
+    "pt": "Três homens de chapéu e botas à porta de uma casa; dois sentados na soleira e um de pé, de casaco de couro",
+    "en": "Three men in hats and boots at the door of a house; two sit on the step and one stands in a leather jacket",
+    "es": "Tres hombres con sombrero y botas a la puerta de una casa; dos sentados en el umbral y uno de pie, con chaqueta de cuero",
+    "fr": "Trois hommes en chapeau et bottes à la porte d’une maison ; deux assis sur le seuil, un debout en veste de cuir"
+   }
+  }
+ },
+ "barrington-collinson-where-swallows-go": {
+  "abertura": {
+   "arquivo": "Rostocker Pfeilstorch.jpg",
+   "pos": "50% 14%",
+   "leg": {
+    "pt": "A cegonha de Klütz, de 1822, com a flecha africana no pescoço, na Universidade de Rostock. Zoologische Sammlung der Universität Rostock, CC BY-SA 3.0, via",
+    "en": "The Klütz stork of 1822, with the African arrow through its neck, at the University of Rostock. Zoologische Sammlung der Universität Rostock, CC BY-SA 3.0, via",
+    "es": "La cigüeña de Klütz, de 1822, con la flecha africana en el cuello, en la Universidad de Rostock. Zoologische Sammlung der Universität Rostock, CC BY-SA 3.0, vía",
+    "fr": "La cigogne de Klütz, de 1822, la flèche africaine dans le cou, à l’université de Rostock. Zoologische Sammlung der Universität Rostock, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Cegonha empalhada, branca e preta, de bico vermelho, com uma flecha comprida atravessada no pescoço",
+    "en": "Stuffed black-and-white stork with a red bill and a long arrow through its neck",
+    "es": "Cigüeña disecada, blanca y negra, de pico rojo, con una flecha larga atravesada en el cuello",
+    "fr": "Cigogne naturalisée, blanche et noire, au bec rouge, le cou traversé par une longue flèche"
+   }
+  },
+  "corpo": {
+   "arquivo": "Barn swallow 6909.jpg",
+   "leg": {
+    "pt": "Uma andorinha-das-chaminés em voo, nos Estados Unidos. É a mesma espécie da ave do anel de 1912. Foto de Dori, CC BY-SA 3.0 US, via",
+    "en": "A barn swallow in flight, in the United States. The bird ringed in Staffordshire was of the same species. Photo by Dori, CC BY-SA 3.0 US, via",
+    "es": "Una golondrina común en vuelo, en Estados Unidos. Es la misma especie del ave del anillo de 1912. Foto de Dori, CC BY-SA 3.0 US, vía",
+    "fr": "Une hirondelle rustique en vol, aux États-Unis. L’oiseau bagué de 1912 était de la même espèce. Photo de Dori, CC BY-SA 3.0 US, via"
+   },
+   "alt": {
+    "pt": "Andorinha de dorso azul-escuro e peito claro, de asas abertas, voando baixo sobre um gramado",
+    "en": "Swallow with a dark blue back and pale breast, wings spread, flying low over grass",
+    "es": "Golondrina de dorso azul oscuro y pecho claro, con las alas abiertas, volando bajo sobre la hierba",
+    "fr": "Hirondelle au dos bleu sombre et à la poitrine claire, ailes ouvertes, volant bas au-dessus de l’herbe"
+   }
+  }
+ },
+ "cartailhac-sautuola-altamira": {
+  "abertura": {
+   "arquivo": "Altamira-1880.jpg",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "O teto dos bisontes de Altamira, no desenho publicado por Sautuola em 1880. Do livro Marcelino Sanz de Sautuola, 1880, domínio público, via",
+    "en": "The bison ceiling at Altamira, in the drawing Sautuola published in 1880. From the book Marcelino Sanz de Sautuola, 1880, public domain, via",
+    "es": "El techo de los bisontes de Altamira, en el dibujo que publicó Sautuola en 1880. Del libro Marcelino Sanz de Sautuola, 1880, dominio público, vía",
+    "fr": "Le plafond aux bisons d’Altamira, dans le dessin publié par Sautuola en 1880. Tiré du livre Marcelino Sanz de Sautuola, 1880, domaine public, via"
+   },
+   "alt": {
+    "pt": "Desenho em preto e branco de um teto de rocha rachado, com uns vinte animais espalhados, quase todos bisontes",
+    "en": "Black-and-white drawing of a cracked rock ceiling with some twenty animals scattered over it, most of them bison",
+    "es": "Dibujo en blanco y negro de un techo de roca agrietado, con unos veinte animales dispersos, casi todos bisontes",
+    "fr": "Dessin en noir et blanc d’un plafond de roche fissuré, avec une vingtaine d’animaux épars, presque tous des bisons"
+   }
+  },
+  "corpo": {
+   "arquivo": "María Sanz de Sautuola.jpg",
+   "leg": {
+    "pt": "María Sanz de Sautuola, que viu os bisontes aos oito anos. Autor não identificado, Museo de Prehistoria de Santander, domínio público, via",
+    "en": "María Sanz de Sautuola, who saw the bison when she was eight. Unknown author, Museo de Prehistoria de Santander, public domain, via",
+    "es": "María Sanz de Sautuola, que vio los bisontes a los ocho años. Autor no identificado, Museo de Prehistoria de Santander, dominio público, vía",
+    "fr": "María Sanz de Sautuola, qui vit les bisons à huit ans. Auteur non identifié, Museo de Prehistoria de Santander, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato antigo, em oval, de uma menina de cabelo curto e vestido escuro abotoado, de pé",
+    "en": "Old oval portrait of a girl with short hair and a dark buttoned dress, standing",
+    "es": "Retrato antiguo, en óvalo, de una niña de pelo corto y vestido oscuro abotonado, de pie",
+    "fr": "Portrait ancien, en ovale, d’une fillette aux cheveux courts, en robe sombre boutonnée, debout"
+   }
+  }
+ },
+ "cuvier-anning-plesiosaur-neck": {
+  "abertura": {
+   "arquivo": "Mary Anning Plesiosaurus.jpg",
+   "pos": "50% 6%",
+   "leg": {
+    "pt": "A carta de Mary Anning com o desenho do esqueleto, de 26 de dezembro de 1823. Mary Anning, Wellcome Collection, domínio público, via",
+    "en": "Mary Anning’s letter with her drawing of the skeleton, 26 December 1823. Mary Anning, Wellcome Collection, public domain, via",
+    "es": "La carta de Mary Anning con el dibujo del esqueleto, del 26 de diciembre de 1823. Mary Anning, Wellcome Collection, dominio público, vía",
+    "fr": "La lettre de Mary Anning avec le dessin du squelette, 26 décembre 1823. Mary Anning, Wellcome Collection, domaine public, via"
+   },
+   "alt": {
+    "pt": "Folha amarelada com o desenho a tinta de um esqueleto de pescoço muito longo e quatro nadadeiras, e linhas escritas à mão embaixo",
+    "en": "Yellowed sheet with an ink drawing of a skeleton with a very long neck and four paddles, and handwritten lines below",
+    "es": "Hoja amarillenta con el dibujo a tinta de un esqueleto de cuello muy largo y cuatro aletas, y líneas escritas a mano debajo",
+    "fr": "Feuille jaunie portant le dessin à l’encre d’un squelette au très long cou et à quatre nageoires, avec des lignes manuscrites dessous"
+   }
+  },
+  "corpo": {
+   "arquivo": "Anning plesiosaur 1823.jpg",
+   "leg": {
+    "pt": "O mesmo esqueleto, na gravura que saiu com o artigo de Conybeare. Thomas Webster, Transactions of the Geological Society, 1824, domínio público, via",
+    "en": "The same skeleton, in the print published with Conybeare’s paper. Thomas Webster, Transactions of the Geological Society, 1824, public domain, via",
+    "es": "El mismo esqueleto, en la lámina publicada con el artículo de Conybeare. Thomas Webster, Transactions of the Geological Society, 1824, dominio público, vía",
+    "fr": "Le même squelette, sur la planche parue avec l’article de Conybeare. Thomas Webster, Transactions of the Geological Society, 1824, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de um esqueleto na laje de pedra, com a cabeça pequena na ponta de um pescoço comprido",
+    "en": "Print of a skeleton in its slab of rock, with a small head at the end of a long neck",
+    "es": "Lámina de un esqueleto en su losa de piedra, con la cabeza pequeña al final de un cuello largo",
+    "fr": "Planche d’un squelette dans sa dalle de pierre, une petite tête au bout d’un long cou"
+   }
+  }
+ },
+ "douglass-onesimus-boylston-smallpox": {
+  "abertura": {
+   "arquivo": "Boylston - An Historical Account of the Small-pox Inoculated in New England (title).png",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "O livro em que Boylston publicou os seus números, na edição de Boston, de 1730. Zabdiel Boylston, domínio público, via",
+    "en": "The book in which Boylston published his figures, in the Boston edition of 1730. Zabdiel Boylston, public domain, via",
+    "es": "El libro en que Boylston publicó sus cifras, en la edición de Boston, de 1730. Zabdiel Boylston, dominio público, vía",
+    "fr": "Le livre où Boylston publia ses chiffres, dans l’édition de Boston, 1730. Zabdiel Boylston, domaine public, via"
+   },
+   "alt": {
+    "pt": "Página de rosto de um livro antigo em inglês, só com letras, sobre a varíola inoculada na Nova Inglaterra",
+    "en": "Title page of an old book, all lettering, on the smallpox inoculated in New England",
+    "es": "Portada de un libro antiguo en inglés, solo con letras, sobre la viruela inoculada en Nueva Inglaterra",
+    "fr": "Page de titre d’un livre ancien en anglais, sans image, sur la variole inoculée en Nouvelle-Angleterre"
+   }
+  },
+  "corpo": {
+   "arquivo": "NewEnglandCourant 00001.jpg",
+   "leg": {
+    "pt": "O primeiro número do New-England Courant, de 7 de agosto de 1721, que já trazia ataques à inoculação. Autor não identificado, New-England Courant, domínio público, via",
+    "en": "The first issue of the New-England Courant, 7 August 1721, which already carried attacks on inoculation. Unknown author, New-England Courant, public domain, via",
+    "es": "El primer número del New-England Courant, del 7 de agosto de 1721, que ya traía ataques a la inoculación. Autor no identificado, New-England Courant, dominio público, vía",
+    "fr": "Le premier numéro du New-England Courant, 7 août 1721, qui attaquait déjà l’inoculation. Auteur non identifié, New-England Courant, domaine public, via"
+   },
+   "alt": {
+    "pt": "Primeira página de um jornal antigo, em duas colunas de letra miúda, com o título em letras góticas",
+    "en": "Front page of an old newspaper in two columns of small type, with its title in black letter",
+    "es": "Primera página de un periódico antiguo, en dos columnas de letra menuda, con el título en letra gótica",
+    "fr": "Une d’un vieux journal, en deux colonnes de petits caractères, au titre en lettres gothiques"
+   }
+  }
+ },
+ "eddington-chandrasekhar-dying-stars": {
+  "abertura": {
+   "arquivo": "The Dog Star, Sirius, and its Tiny Companion (2005-36-1820).jpg",
+   "casa": "leves-h/sirius-hubble-recorte",
+   "pos": "50% 60%",
+   "leg": {
+    "pt": "A estrela Sirius, vista pelo telescópio Hubble. O pontinho embaixo, à esquerda, é a anã branca Sirius B (recorte). NASA, ESA, H. Bond (STScI), M. Barstow (University of Leicester), domínio público, via",
+    "en": "The star Sirius, seen by the Hubble telescope. The dot at the lower left is the white dwarf Sirius B (cropped). NASA, ESA, H. Bond (STScI), M. Barstow (University of Leicester), public domain, via",
+    "es": "La estrella Sirio, vista por el telescopio Hubble. El puntito de abajo, a la izquierda, es la enana blanca Sirio B (recorte). NASA, ESA, H. Bond (STScI), M. Barstow (University of Leicester), dominio público, vía",
+    "fr": "L’étoile Sirius, vue par le télescope Hubble. Le petit point en bas à gauche est la naine blanche Sirius B (recadrage). NASA, ESA, H. Bond (STScI), M. Barstow (University of Leicester), domaine public, via"
+   },
+   "alt": {
+    "pt": "Estrela branca muito brilhante no meio de um halo azul, com quatro raios em cruz e um ponto de luz minúsculo ao lado",
+    "en": "Very bright white star in a blue halo, with four rays forming a cross and a tiny point of light beside it",
+    "es": "Estrella blanca muy brillante en medio de un halo azul, con cuatro rayos en cruz y un punto de luz diminuto al lado",
+    "fr": "Étoile blanche très brillante dans un halo bleu, avec quatre rayons en croix et un minuscule point de lumière à côté"
+   }
+  }
+ },
+ "fertilizer-school-dobereiner-soybean": {
+  "abertura": {
+   "arquivo": "PlantacaodeSoja.JPG",
+   "pos": "40% 70%",
+   "leg": {
+    "pt": "Plantação de soja no Rio Grande do Sul. Foto de Tiago Fioreze, CC BY-SA 3.0, via",
+    "en": "Soybean field in Rio Grande do Sul, Brazil. Photo by Tiago Fioreze, CC BY-SA 3.0, via",
+    "es": "Plantación de soja en Rio Grande do Sul, Brasil. Foto de Tiago Fioreze, CC BY-SA 3.0, vía",
+    "fr": "Champ de soja au Rio Grande do Sul, Brésil. Photo de Tiago Fioreze, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Campo verde de soja até o horizonte, ao lado de uma estrada de terra vermelha, sob céu azul",
+    "en": "Green soybean field reaching the horizon beside a red dirt road under a blue sky",
+    "es": "Campo verde de soja hasta el horizonte, junto a un camino de tierra roja, bajo un cielo azul",
+    "fr": "Champ de soja vert jusqu’à l’horizon, au bord d’un chemin de terre rouge, sous un ciel bleu"
+   }
+  },
+  "corpo": {
+   "arquivo": "Soybean-root-nodules.jpg",
+   "leg": {
+    "pt": "Raízes de soja. As bactérias que tiram nitrogênio do ar vivem nas bolinhas. Autor não identificado, domínio público, via",
+    "en": "Soybean roots. The bacteria that take nitrogen from the air live in the little nodules. Unknown author, public domain, via",
+    "es": "Raíces de soja. Las bacterias que toman nitrógeno del aire viven en las bolitas. Autor no identificado, dominio público, vía",
+    "fr": "Racines de soja. Les bactéries qui prennent l’azote de l’air vivent dans les petites boules. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Raízes amareladas sobre fundo escuro, com muitas bolinhas presas a elas",
+    "en": "Yellowish roots on a dark background with many small lumps attached",
+    "es": "Raíces amarillentas sobre fondo oscuro, con muchas bolitas pegadas",
+    "fr": "Racines jaunâtres sur fond sombre, portant de nombreuses petites boules"
+   }
+  }
+ },
+ "geoffroy-meckel-platypus-eggs": {
+  "abertura": {
+   "arquivo": "Platypus (Ornithorhynchus anatinus). First Description 1799.jpg",
+   "pos": "55% 50%",
+   "leg": {
+    "pt": "A primeira imagem publicada do ornitorrinco, que saiu com a descrição de George Shaw, em 1799. Frederick Polydore Nodder, 1799, CC0, via",
+    "en": "The first published picture of a platypus, printed with George Shaw’s description in 1799. Frederick Polydore Nodder, 1799, CC0, via",
+    "es": "La primera imagen publicada del ornitorrinco, que salió con la descripción de George Shaw, en 1799. Frederick Polydore Nodder, 1799, CC0, vía",
+    "fr": "La première image publiée d’un ornithorynque, parue avec la description de George Shaw, en 1799. Frederick Polydore Nodder, 1799, CC0, via"
+   },
+   "alt": {
+    "pt": "Gravura colorida de um animal de pelo castanho, visto de cima, com bico de pato e patas de dedos ligados por pele",
+    "en": "Coloured print of a brown-furred animal seen from above, with a duck’s bill and webbed feet",
+    "es": "Grabado en color de un animal de pelo castaño, visto desde arriba, con pico de pato y patas palmeadas",
+    "fr": "Gravure en couleurs d’un animal au pelage brun, vu de dessus, avec un bec de canard et des pattes palmées"
+   }
+  },
+  "a": {
+   "arquivo": "Geoffroy Saint-Hilaire Étienne 1772-1844.jpg",
+   "pos": "50% 40%",
+   "leg": {
+    "pt": "Étienne Geoffroy Saint-Hilaire. Gravura de Ambroise Tardieu, domínio público, via",
+    "en": "Étienne Geoffroy Saint-Hilaire. Engraving by Ambroise Tardieu, public domain, via",
+    "es": "Étienne Geoffroy Saint-Hilaire. Grabado de Ambroise Tardieu, dominio público, vía",
+    "fr": "Étienne Geoffroy Saint-Hilaire. Gravure de Ambroise Tardieu, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura em oval de um homem calvo no alto da cabeça, de costeletas, com casaco de gola larga",
+    "en": "Oval engraving of a balding man with sideburns, in a wide-collared coat",
+    "es": "Grabado en óvalo de un hombre con calva y patillas, con abrigo de cuello ancho",
+    "fr": "Gravure ovale d’un homme au crâne dégarni, avec des favoris et un manteau à large col"
+   }
+  },
+  "b": {
+   "arquivo": "Johann Friedrich Meckel.jpg",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "Johann Friedrich Meckel, o neto (1781 a 1833). Autor não identificado, domínio público, via",
+    "en": "Johann Friedrich Meckel, the grandson (1781 to 1833). Unknown author, public domain, via",
+    "es": "Johann Friedrich Meckel, el nieto (1781 a 1833). Autor no identificado, dominio público, vía",
+    "fr": "Johann Friedrich Meckel, le petit-fils (1781 à 1833). Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato em oval de um homem de perfil, de cabelo crespo, com casaco escuro e lenço claro",
+    "en": "Oval portrait of a man in profile with curly hair, in a dark coat and pale neckcloth",
+    "es": "Retrato en óvalo de un hombre de perfil, de pelo rizado, con abrigo oscuro y pañuelo claro",
+    "fr": "Portrait ovale d’un homme de profil, aux cheveux bouclés, en manteau sombre et foulard clair"
+   }
+  }
+ },
+ "grandidier-ferrand-origin-of-the-malagasy": {
+  "abertura": {
+   "arquivo": "Vezo people's dugout canoe.jpg",
+   "pos": "55% 80%",
+   "leg": {
+    "pt": "Canoa dos vezo, em Madagascar, com o flutuador de um lado, como nas canoas da Indonésia. Foto de Rakotovaogael, CC BY-SA 4.0, via",
+    "en": "A Vezo canoe in Madagascar with a float on one side, like the canoes of Indonesia. Photo by Rakotovaogael, CC BY-SA 4.0, via",
+    "es": "Canoa de los vezo, en Madagascar, con el flotador a un lado, como las canoas de Indonesia. Foto de Rakotovaogael, CC BY-SA 4.0, vía",
+    "fr": "Pirogue vezo à Madagascar, le flotteur d’un côté, comme les pirogues d’Indonésie. Photo de Rakotovaogael, CC BY-SA 4.0, via"
+   },
+   "alt": {
+    "pt": "Dois homens numa canoa estreita de madeira, com mastro e flutuador, em mar verde-azulado perto da praia",
+    "en": "Two men in a narrow wooden canoe with a mast and an outrigger float, on blue-green sea near a beach",
+    "es": "Dos hombres en una canoa estrecha de madera, con mástil y flotador, en un mar verde azulado cerca de la playa",
+    "fr": "Deux hommes dans une étroite pirogue de bois à mât et flotteur, sur une mer bleu-vert près de la plage"
+   }
+  }
+ },
+ "gutenberg-lehmann-earths-core": {
+  "abertura": {
+   "arquivo": "Inge Lehman.jpg",
+   "pos": "50% 3%",
+   "leg": {
+    "pt": "Inge Lehmann em 1932, quatro anos antes do artigo sobre o núcleo interno. Foto de Even Neuhaus, Det Kgl. Bibliotek, domínio público, via",
+    "en": "Inge Lehmann in 1932, four years before her paper on the inner core. Photo by Even Neuhaus, Det Kgl. Bibliotek, public domain, via",
+    "es": "Inge Lehmann en 1932, cuatro años antes del artículo sobre el núcleo interno. Foto de Even Neuhaus, Det Kgl. Bibliotek, dominio público, vía",
+    "fr": "Inge Lehmann en 1932, quatre ans avant son article sur le noyau interne. Photo de Even Neuhaus, Det Kgl. Bibliotek, domaine public, via"
+   },
+   "alt": {
+    "pt": "Retrato de uma mulher de cabelo curto ondulado, de blusa escura com laço claro, olhando para a câmera",
+    "en": "Portrait of a woman with short wavy hair, in a dark top with a pale tie, looking at the camera",
+    "es": "Retrato de una mujer de pelo corto ondulado, con blusa oscura y lazo claro, que mira a la cámara",
+    "fr": "Portrait d’une femme aux cheveux courts ondulés, en haut sombre à lien clair, regardant l’appareil"
+   }
+  }
+ },
+ "keith-dart-taung-child": {
+  "abertura": {
+   "arquivo": "Australopithecus africanus - Cast of taung child.jpg",
+   "pos": "50% 40%",
+   "leg": {
+    "pt": "Moldagem do fóssil de Taung, em três partes: rosto, mandíbula e molde do cérebro. Não é o original. Foto de Didier Descouens, 2013, CC BY-SA 4.0, via",
+    "en": "Cast of the Taung fossil in three parts: face, jaw and brain cast. This is not the original. Photo by Didier Descouens, 2013, CC BY-SA 4.0, via",
+    "es": "Molde del fósil de Taung, en tres partes: rostro, mandíbula y molde del cerebro. No es el original. Foto de Didier Descouens, 2013, CC BY-SA 4.0, vía",
+    "fr": "Moulage du fossile de Taung, en trois parties : face, mâchoire et moule du cerveau. Ce n’est pas l’original. Photo de Didier Descouens, 2013, CC BY-SA 4.0, via"
+   },
+   "alt": {
+    "pt": "Réplica de um crânio pequeno de hominídeo, bege e marrom, sobre fundo preto",
+    "en": "Replica of a small hominin skull, beige and brown, on a black background",
+    "es": "Réplica de un cráneo pequeño de homínido, beis y marrón, sobre fondo negro",
+    "fr": "Réplique d’un petit crâne d’homininé, beige et brun, sur fond noir"
+   }
+  }
+ },
+ "koettlitz-holst-frolich-scurvy": {
+  "abertura": {
+   "arquivo": "Discovery alongside Barrier.jpg",
+   "pos": "70% 60%",
+   "leg": {
+    "pt": "O Discovery ancorado ao gelo, na Antártica, na expedição de 1901 a 1904. Autor não identificado, domínio público, via",
+    "en": "The Discovery moored to the ice in Antarctica, on the expedition of 1901 to 1904. Unknown author, public domain, via",
+    "es": "El Discovery amarrado al hielo, en la Antártida, en la expedición de 1901 a 1904. Autor no identificado, dominio público, vía",
+    "fr": "Le Discovery amarré à la glace, en Antarctique, lors de l’expédition de 1901 à 1904. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Navio de três mastros e chaminé, visto de lado, encostado numa parede baixa de gelo",
+    "en": "Three-masted ship with a funnel, seen from the side, against a low wall of ice",
+    "es": "Barco de tres mástiles y chimenea, visto de lado, junto a una pared baja de hielo",
+    "fr": "Navire à trois mâts et cheminée, vu de côté, contre une muraille de glace basse"
+   }
+  },
+  "corpo": {
+   "arquivo": "ATLNZ 11715.jpeg",
+   "leg": {
+    "pt": "Oficiais do Discovery. Edward Wilson é o primeiro à esquerda, e Reginald Koettlitz, o quinto. Autor não identificado, CC BY 3.0, via",
+    "en": "Officers of the Discovery. Edward Wilson is first from the left and Reginald Koettlitz fifth. Unknown author, CC BY 3.0, via",
+    "es": "Oficiales del Discovery. Edward Wilson es el primero por la izquierda, y Reginald Koettlitz, el quinto. Autor no identificado, CC BY 3.0, vía",
+    "fr": "Officiers du Discovery. Edward Wilson est le premier à gauche, Reginald Koettlitz le cinquième. Auteur non identifié, CC BY 3.0, via"
+   },
+   "alt": {
+    "pt": "Grupo de homens de farda e boné, em fila na borda de um navio de casco preto",
+    "en": "Group of men in uniform and caps lined up at the rail of a black-hulled ship",
+    "es": "Grupo de hombres de uniforme y gorra, en fila en la borda de un barco de casco negro",
+    "fr": "Groupe d’hommes en uniforme et casquette, alignés au bastingage d’un navire à coque noire"
+   }
+  }
+ },
+ "lavoisier-chladni-stones-from-the-sky": {
+  "abertura": {
+   "arquivo": "Météorite de L'aigle, carte, Gallica.png",
+   "pos": "50% 30%",
+   "leg": {
+    "pt": "O mapa de Biot com a região de L’Aigle onde as pedras caíram. Jean-Baptiste Biot, 1803, Gallica, BnF, CC0, via",
+    "en": "Biot’s map of the area around L’Aigle where the stones fell. Jean-Baptiste Biot, 1803, Gallica, BnF, CC0, via",
+    "es": "El mapa de Biot con la zona de L’Aigle donde cayeron las piedras. Jean-Baptiste Biot, 1803, Gallica, BnF, CC0, vía",
+    "fr": "La carte de Biot, avec les environs de L’Aigle où tombèrent les pierres. Jean-Baptiste Biot, 1803, Gallica, BnF, CC0, via"
+   },
+   "alt": {
+    "pt": "Mapa antigo impresso em preto, com vales, bosques e nomes de aldeias, e uma linha oval em volta da área",
+    "en": "Old map printed in black, with valleys, woods and village names, and an oval line around the area",
+    "es": "Mapa antiguo impreso en negro, con valles, bosques y nombres de aldeas, y una línea ovalada alrededor de la zona",
+    "fr": "Carte ancienne imprimée en noir, avec vallées, bois et noms de villages, et une ligne ovale autour de la zone"
+   }
+  },
+  "corpo": {
+   "arquivo": "Portrait of Jean-Baptiste Biot MET DP874365.jpg",
+   "casa": "leves-h/biot-1820-recorte",
+   "leg": {
+    "pt": "Jean-Baptiste Biot, o físico que foi a L’Aigle perguntar (recorte). Julien-Léopold Boilly, Metropolitan Museum of Art, CC0, via",
+    "en": "Jean-Baptiste Biot, the physicist who went to L’Aigle to ask (cropped). Julien-Léopold Boilly, Metropolitan Museum of Art, CC0, via",
+    "es": "Jean-Baptiste Biot, el físico que fue a L’Aigle a preguntar (recorte). Julien-Léopold Boilly, Metropolitan Museum of Art, CC0, vía",
+    "fr": "Jean-Baptiste Biot, le physicien qui alla interroger les gens de L’Aigle (recadrage). Julien-Léopold Boilly, Metropolitan Museum of Art, CC0, via"
+   },
+   "alt": {
+    "pt": "Litografia de um homem jovem de cabelo crespo, com casaco de gola larga e lenço claro no pescoço",
+    "en": "Lithograph of a young man with curly hair, in a wide-collared coat and pale neckcloth",
+    "es": "Litografía de un hombre joven de pelo rizado, con abrigo de cuello ancho y pañuelo claro",
+    "fr": "Lithographie d’un jeune homme aux cheveux bouclés, en manteau à large col et foulard clair"
+   }
+  }
+ },
+ "mangelsdorf-beadle-origin-of-maize": {
+  "abertura": {
+   "arquivo": "Maize-teosinte.jpg",
+   "pos": "50% 50%",
+   "leg": {
+    "pt": "Em cima, o teosinto; embaixo, o milho; no meio, o filho do cruzamento dos dois. Foto de John Doebley, CC BY 3.0, via",
+    "en": "Teosinte at the top, maize at the bottom and, between them, the offspring of the two. Photo by John Doebley, CC BY 3.0, via",
+    "es": "Arriba, el teosinte; abajo, el maíz; en medio, el hijo del cruce de ambos. Foto de John Doebley, CC BY 3.0, vía",
+    "fr": "En haut, la téosinte ; en bas, le maïs ; au milieu, le fruit de leur croisement. Photo de John Doebley, CC BY 3.0, via"
+   },
+   "alt": {
+    "pt": "Três espigas deitadas sobre fundo vermelho: uma fina e verde, uma média e uma grande, de milho",
+    "en": "Three ears lying on a red background: a thin green one, a medium one and a large ear of maize",
+    "es": "Tres mazorcas sobre fondo rojo: una fina y verde, una mediana y una grande, de maíz",
+    "fr": "Trois épis couchés sur fond rouge : un mince et vert, un moyen et un gros épi de maïs"
+   }
+  },
+  "corpo": {
+   "arquivo": "Grains de téosinte.JPG",
+   "leg": {
+    "pt": "Grãos de teosinto, cada um fechado na sua casca dura. Foto de Michel Chauvet, CC BY-SA 3.0, via",
+    "en": "Teosinte grains, each sealed in its hard case. Photo by Michel Chauvet, CC BY-SA 3.0, via",
+    "es": "Granos de teosinte, cada uno encerrado en su cáscara dura. Foto de Michel Chauvet, CC BY-SA 3.0, vía",
+    "fr": "Grains de téosinte, chacun enfermé dans sa coque dure. Photo de Michel Chauvet, CC BY-SA 3.0, via"
+   },
+   "alt": {
+    "pt": "Muitos grãos triangulares, beges e marrons, espalhados sobre fundo branco",
+    "en": "Many triangular grains, beige and brown, scattered on a white background",
+    "es": "Muchos granos triangulares, beis y marrones, esparcidos sobre fondo blanco",
+    "fr": "De nombreux grains triangulaires, beiges et bruns, éparpillés sur fond blanc"
+   }
+  }
+ },
+ "millikan-compton-cosmic-rays": {
+  "abertura": {
+   "arquivo": "Alvarez and Compton.jpeg",
+   "pos": "50% 6%",
+   "leg": {
+    "pt": "Arthur Compton e o aluno Luis Alvarez com um aparelho de raios cósmicos, em Chicago, em 1933. Autor não identificado, domínio público, via",
+    "en": "Arthur Compton and his student Luis Alvarez with a cosmic ray instrument in Chicago, 1933. Unknown author, public domain, via",
+    "es": "Arthur Compton y su alumno Luis Alvarez con un aparato de rayos cósmicos, en Chicago, en 1933. Autor no identificado, dominio público, vía",
+    "fr": "Arthur Compton et son étudiant Luis Alvarez avec un appareil à rayons cosmiques, à Chicago, en 1933. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Dois homens de camisa clara atrás de uma bancada com tubos de metal, fios e frascos de vidro",
+    "en": "Two men in light shirts behind a bench with metal tubes, wires and glass flasks",
+    "es": "Dos hombres de camisa clara tras una mesa con tubos de metal, cables y frascos de vidrio",
+    "fr": "Deux hommes en chemise claire derrière une paillasse couverte de tubes de métal, de fils et de flacons"
+   }
+  },
+  "corpo": {
+   "arquivo": "Hessballon.jpg",
+   "casa": "leves-h/hess-1912-recorte",
+   "leg": {
+    "pt": "Victor Hess no cesto do balão, em agosto de 1912, de volta do voo em que mediu a radiação que vem do alto (recorte). Autor não identificado, domínio público, via",
+    "en": "Victor Hess in the balloon basket in August 1912, back from the flight on which he measured radiation from above (cropped). Unknown author, public domain, via",
+    "es": "Victor Hess en la cesta del globo, en agosto de 1912, de vuelta del vuelo en que midió la radiación que viene de lo alto (recorte). Autor no identificado, dominio público, vía",
+    "fr": "Victor Hess dans la nacelle du ballon, en août 1912, au retour du vol où il mesura le rayonnement venu d’en haut (recadrage). Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Homem de bigode e boné no cesto de um balão, cercado de gente de chapéu",
+    "en": "Man with a moustache and cap in a balloon basket, surrounded by people in hats",
+    "es": "Hombre con bigote y gorra en la cesta de un globo, rodeado de gente con sombrero",
+    "fr": "Homme à moustache et casquette dans la nacelle d’un ballon, entouré de gens en chapeau"
+   }
+  }
+ },
+ "omori-imamura-tokyo-earthquake": {
+  "abertura": {
+   "arquivo": "Desolation of Nihonbashi and Kanda after Kanto Earthquake.jpg",
+   "casa": "leves-h/toquio-1923-recorte",
+   "pos": "60% 50%",
+   "leg": {
+    "pt": "O centro de Tóquio depois do terremoto e do fogo de setembro de 1923 (recorte). Osaka Mainichi, 1923, domínio público, via",
+    "en": "Central Tokyo after the earthquake and fire of September 1923 (cropped). Osaka Mainichi, 1923, public domain, via",
+    "es": "El centro de Tokio después del terremoto y el fuego de septiembre de 1923 (recorte). Osaka Mainichi, 1923, dominio público, vía",
+    "fr": "Le centre de Tokyo après le séisme et l’incendie de septembre 1923 (recadrage). Osaka Mainichi, 1923, domaine public, via"
+   },
+   "alt": {
+    "pt": "Vista do alto de uma cidade arrasada, com poucos prédios de pé e gente numa avenida entre os escombros",
+    "en": "View from above of a flattened city, with few buildings standing and people on an avenue through the rubble",
+    "es": "Vista desde lo alto de una ciudad arrasada, con pocos edificios en pie y gente en una avenida entre los escombros",
+    "fr": "Vue d’en haut d’une ville rasée, quelques immeubles debout et des gens sur une avenue entre les décombres"
+   }
+  }
+ },
+ "pettenkofer-koch-cholera": {
+  "abertura": {
+   "arquivo": "Robert Koch (Deutsche Cholera-Expedition in Ägypten 1884).jpg",
+   "pos": "50% 45%",
+   "leg": {
+    "pt": "Robert Koch, o terceiro da direita para a esquerda, com a expedição alemã da cólera, no Egito. Autor não identificado, domínio público, via",
+    "en": "Robert Koch, third from the right, with the German cholera expedition in Egypt. Unknown author, public domain, via",
+    "es": "Robert Koch, el tercero de derecha a izquierda, con la expedición alemana del cólera, en Egipto. Autor no identificado, dominio público, vía",
+    "fr": "Robert Koch, troisième en partant de la droite, avec l’expédition allemande du choléra, en Égypte. Auteur non identifié, domaine public, via"
+   },
+   "alt": {
+    "pt": "Grupo de homens com capacetes de cortiça, sentados e de pé numa encosta de pedra",
+    "en": "Group of men in pith helmets, sitting and standing on a rocky slope",
+    "es": "Grupo de hombres con salacot, sentados y de pie en una ladera de piedra",
+    "fr": "Groupe d’hommes coiffés de casques coloniaux, assis et debout sur une pente rocheuse"
+   }
+  },
+  "a": {
+   "arquivo": "Max von Pettenkofer2.jpg",
+   "casa": "leves-h/pettenkofer-recorte",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "Max von Pettenkofer, décadas antes do copo de 1892 (recorte). Foto de Franz Hanfstaengl, domínio público, via",
+    "en": "Max von Pettenkofer, decades before the glass of 1892 (cropped). Photo by Franz Hanfstaengl, public domain, via",
+    "es": "Max von Pettenkofer, décadas antes del vaso de 1892 (recorte). Foto de Franz Hanfstaengl, dominio público, vía",
+    "fr": "Max von Pettenkofer, des décennies avant le verre de 1892 (recadrage). Photo de Franz Hanfstaengl, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto antiga de um homem de cabelo e bigode escuros, com casaco preto e colete claro",
+    "en": "Old photo of a man with dark hair and moustache, in a black coat and pale waistcoat",
+    "es": "Foto antigua de un hombre de pelo y bigote oscuros, con abrigo negro y chaleco claro",
+    "fr": "Photo ancienne d’un homme aux cheveux et à la moustache sombres, en manteau noir et gilet clair"
+   }
+  },
+  "b": {
+   "arquivo": "Robert Koch.jpg",
+   "pos": "60% 0%",
+   "leg": {
+    "pt": "Robert Koch, por volta de 1900. Foto de Wilhelm Fechner, domínio público, via",
+    "en": "Robert Koch, about 1900. Photo by Wilhelm Fechner, public domain, via",
+    "es": "Robert Koch, hacia 1900. Foto de Wilhelm Fechner, dominio público, vía",
+    "fr": "Robert Koch, vers 1900. Photo de Wilhelm Fechner, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto antiga de um homem de barba grisalha e óculos redondos, com a mão apoiada na cabeça",
+    "en": "Old photo of a man with a greying beard and round glasses, resting his head on his hand",
+    "es": "Foto antigua de un hombre de barba canosa y gafas redondas, con la cabeza apoyada en la mano",
+    "fr": "Photo ancienne d’un homme à barbe grisonnante et lunettes rondes, la tête appuyée sur la main"
+   }
+  }
+ },
+ "ptolemy-ibn-al-haytham-how-we-see": {
+  "abertura": {
+   "arquivo": "Alhazen1652.png",
+   "pos": "50% 80%",
+   "leg": {
+    "pt": "Os dois olhos e os nervos, numa cópia do Livro da Óptica de Ibn al-Haytham feita no século 11 e guardada em Istambul. Autor não identificado, Kitab al-Manazir, MS Fatih 3212, Süleymaniye, domínio público, via",
+    "en": "The two eyes and their nerves, in an 11th-century copy of Ibn al-Haytham’s Book of Optics kept in Istanbul. Unknown author, Kitab al-Manazir, MS Fatih 3212, Süleymaniye, public domain, via",
+    "es": "Los dos ojos y los nervios, en una copia del Libro de la Óptica de Ibn al-Haytham hecha en el siglo XI y guardada en Estambul. Autor no identificado, Kitab al-Manazir, MS Fatih 3212, Süleymaniye, dominio público, vía",
+    "fr": "Les deux yeux et leurs nerfs, dans une copie du Livre d’optique d’Ibn al-Haytham faite au XIe siècle et conservée à Istanbul. Auteur non identifié, Kitab al-Manazir, MS Fatih 3212, Süleymaniye, domaine public, via"
+   },
+   "alt": {
+    "pt": "Desenho a tinta em papel antigo: dois olhos em círculos, ligados por linhas, com legendas em árabe",
+    "en": "Ink drawing on old paper: two eyes made of circles, joined by lines, with labels in Arabic",
+    "es": "Dibujo a tinta en papel antiguo: dos ojos en círculos, unidos por líneas, con rótulos en árabe",
+    "fr": "Dessin à l’encre sur papier ancien : deux yeux en cercles, reliés par des lignes, avec des légendes en arabe"
+   }
+  }
+ },
+ "redfield-espy-storms": {
+  "abertura": {
+   "arquivo": "The-philosophy-of-storms-1841-James-Pollard-Espy.jpg",
+   "pos": "50% 60%",
+   "leg": {
+    "pt": "Trombas-d’água no livro de Espy, de 1841. Ele explicava também essas colunas pelo ar que sobe. Do livro James Pollard Espy, The Philosophy of Storms, 1841, domínio público, via",
+    "en": "Waterspouts in Espy’s book of 1841. He explained these columns too by rising air. From the book James Pollard Espy, The Philosophy of Storms, 1841, public domain, via",
+    "es": "Trombas marinas en el libro de Espy, de 1841. También explicaba estas columnas por el aire que sube. Del libro James Pollard Espy, The Philosophy of Storms, 1841, dominio público, vía",
+    "fr": "Trombes marines dans le livre d’Espy, de 1841. Il expliquait aussi ces colonnes par l’air qui monte. Tiré du livre James Pollard Espy, The Philosophy of Storms, 1841, domaine public, via"
+   },
+   "alt": {
+    "pt": "Gravura de três colunas de água entre o mar agitado e nuvens escuras, com um veleiro à direita",
+    "en": "Engraving of three columns of water between a rough sea and dark clouds, with a sailing ship on the right",
+    "es": "Grabado de tres columnas de agua entre el mar agitado y nubes oscuras, con un velero a la derecha",
+    "fr": "Gravure de trois colonnes d’eau entre la mer agitée et des nuages sombres, un voilier à droite"
+   }
+  }
+ },
+ "reiche-hawkins-nazca-lines": {
+  "abertura": {
+   "arquivo": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG",
+   "pos": "70% 50%",
+   "leg": {
+    "pt": "O beija-flor de Nazca, visto do avião. Foto de Diego Delso, 2015, CC BY-SA 4.0, via",
+    "en": "The Nazca hummingbird, seen from the air. Photo by Diego Delso, 2015, CC BY-SA 4.0, via",
+    "es": "El colibrí de Nazca, visto desde el avión. Foto de Diego Delso, 2015, CC BY-SA 4.0, vía",
+    "fr": "Le colibri de Nazca, vu d’avion. Photo de Diego Delso, 2015, CC BY-SA 4.0, via"
+   },
+   "alt": {
+    "pt": "Desenho de um pássaro de bico comprido e asas abertas, feito com linhas claras no chão do deserto",
+    "en": "Drawing of a bird with a long bill and spread wings, made of pale lines on the desert floor",
+    "es": "Dibujo de un pájaro de pico largo y alas abiertas, hecho con líneas claras en el suelo del desierto",
+    "fr": "Dessin d’un oiseau au long bec, ailes ouvertes, tracé en lignes claires sur le sol du désert"
+   }
+  }
+ },
+ "russell-payne-what-stars-are-made-of": {
+  "abertura": {
+   "arquivo": "Observatory Women photographic group portrait, 1925.jpg",
+   "casa": "leves-h/astronomas-harvard-1925-recorte",
+   "pos": "50% 40%",
+   "leg": {
+    "pt": "As mulheres do observatório de Harvard em 1925, o ano da tese. Cecilia Payne está na fila de trás (recorte). Harvard University Archives, CC BY-SA 4.0, via",
+    "en": "The women of the Harvard observatory in 1925, the year of the thesis. Cecilia Payne is in the back row (cropped). Harvard University Archives, CC BY-SA 4.0, via",
+    "es": "Las mujeres del observatorio de Harvard en 1925, el año de la tesis. Cecilia Payne está en la fila de atrás (recorte). Harvard University Archives, CC BY-SA 4.0, vía",
+    "fr": "Les femmes de l’observatoire de Harvard en 1925, l’année de la thèse. Cecilia Payne est au dernier rang (recadrage). Harvard University Archives, CC BY-SA 4.0, via"
+   },
+   "alt": {
+    "pt": "Grupo de umas quinze mulheres, sentadas e de pé, diante da porta de uma casa de tijolos coberta de hera",
+    "en": "Group of some fifteen women, sitting and standing, at the door of an ivy-covered brick building",
+    "es": "Grupo de unas quince mujeres, sentadas y de pie, ante la puerta de una casa de ladrillo cubierta de hiedra",
+    "fr": "Groupe d’une quinzaine de femmes, assises et debout, devant la porte d’un bâtiment de brique couvert de lierre"
+   }
+  },
+  "a": {
+   "arquivo": "Dr. Henry Norris Russell, 1924 photo.jpg",
+   "casa": "leves-h/henry-russell-1924-recorte",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "Henry Norris Russell (recorte). The New York Times, 1924, domínio público, via",
+    "en": "Henry Norris Russell (cropped). The New York Times, 1924, public domain, via",
+    "es": "Henry Norris Russell (recorte). The New York Times, 1924, dominio público, vía",
+    "fr": "Henry Norris Russell (recadrage). The New York Times, 1924, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto de jornal de um homem de cabelo curto e óculos redondos sem aro, de terno e gravata",
+    "en": "Newspaper photo of a man with short hair and round rimless glasses, in a suit and tie",
+    "es": "Foto de periódico de un hombre de pelo corto y gafas redondas sin montura, con traje y corbata",
+    "fr": "Photo de journal d’un homme aux cheveux courts, à lunettes rondes sans monture, en costume et cravate"
+   }
+  },
+  "b": {
+   "arquivo": "Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg",
+   "casa": "leves-h/cecilia-payne-recorte",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "Cecilia Payne no observatório de Harvard (recorte). Science Service, Smithsonian Institution, Adam Cuerden, domínio público, via",
+    "en": "Cecilia Payne at the Harvard observatory (cropped). Science Service, Smithsonian Institution, Adam Cuerden, public domain, via",
+    "es": "Cecilia Payne en el observatorio de Harvard (recorte). Science Service, Smithsonian Institution, Adam Cuerden, dominio público, vía",
+    "fr": "Cecilia Payne à l’observatoire de Harvard (recadrage). Science Service, Smithsonian Institution, Adam Cuerden, domaine public, via"
+   },
+   "alt": {
+    "pt": "Foto de uma mulher jovem de cabelo escuro preso, de malha clara, sentada a uma mesa com papéis",
+    "en": "Photo of a young woman with dark hair pulled back, in a light knitted top, at a desk with papers",
+    "es": "Foto de una mujer joven de pelo oscuro recogido, con jersey claro, sentada a una mesa con papeles",
+    "fr": "Photo d’une jeune femme aux cheveux sombres attachés, en tricot clair, assise à un bureau couvert de papiers"
+   }
+  }
+ },
+ "simpson-callendar-warming-air": {
+  "abertura": {
+   "arquivo": "Mauna Loa Observatory north flank of Mauna Loa.jpg",
+   "pos": "45% 40%",
+   "leg": {
+    "pt": "O observatório de Mauna Loa, no Havaí, entre rios de lava seca. Foto de Brian Vasel, NOAA, domínio público, via",
+    "en": "The Mauna Loa observatory in Hawaii, among old lava flows. Photo by Brian Vasel, NOAA, public domain, via",
+    "es": "El observatorio de Mauna Loa, en Hawái, entre coladas de lava seca. Foto de Brian Vasel, NOAA, dominio público, vía",
+    "fr": "L’observatoire du Mauna Loa, à Hawaï, au milieu d’anciennes coulées de lave. Photo de Brian Vasel, NOAA, domaine public, via"
+   },
+   "alt": {
+    "pt": "Vista aérea de prédios pequenos e uma torre na encosta escura de um vulcão, com estradas de terra",
+    "en": "Aerial view of small buildings and a tower on the dark slope of a volcano, with dirt roads",
+    "es": "Vista aérea de edificios pequeños y una torre en la ladera oscura de un volcán, con caminos de tierra",
+    "fr": "Vue aérienne de petits bâtiments et d’une tour sur la pente sombre d’un volcan, avec des pistes"
+   }
+  },
+  "corpo": {
+   "arquivo": "Mauna Loa CO2 monthly mean concentration.svg",
+   "leg": {
+    "pt": "O gás carbônico no ar de Mauna Loa desde 1958, em partes por milhão. O quadro pequeno mostra a variação ao longo do ano. Oeneis, NOAA, Scripps, CC BY-SA 4.0, via",
+    "en": "Carbon dioxide in the air at Mauna Loa since 1958, in parts per million. The small box shows the change through the year. Oeneis, NOAA, Scripps, CC BY-SA 4.0, via",
+    "es": "El dióxido de carbono en el aire de Mauna Loa desde 1958, en partes por millón. El recuadro muestra la variación a lo largo del año. Oeneis, NOAA, Scripps, CC BY-SA 4.0, vía",
+    "fr": "Le dioxyde de carbone dans l’air du Mauna Loa depuis 1958, en parties par million. L’encadré montre la variation au cours de l’année. Oeneis, NOAA, Scripps, CC BY-SA 4.0, via"
+   },
+   "alt": {
+    "pt": "Gráfico com uma linha que sobe sem parar, de cerca de 315 em 1958 a mais de 420 nos anos 2020",
+    "en": "Chart with a line rising without a break, from about 315 in 1958 to more than 420 in the 2020s",
+    "es": "Gráfico con una línea que sube sin parar, de unos 315 en 1958 a más de 420 en la década de 2020",
+    "fr": "Graphique dont la ligne monte sans cesse, d’environ 315 en 1958 à plus de 420 dans les années 2020"
+   }
+  }
+ },
+ "von-braun-houbolt-way-to-the-moon": {
+  "abertura": {
+   "arquivo": "Apollo 11 lunar module.jpg",
+   "pos": "50% 75%",
+   "leg": {
+    "pt": "O Eagle volta da Lua para se encontrar com a nave-mãe, em 21 de julho de 1969. Ao fundo, a Terra. Foto de Michael Collins, NASA, domínio público, via",
+    "en": "The Eagle comes back from the Moon to meet the mother ship on 21 July 1969, with the Earth beyond. Photo by Michael Collins, NASA, public domain, via",
+    "es": "El Eagle vuelve de la Luna para encontrarse con la nave nodriza, el 21 de julio de 1969. Al fondo, la Tierra. Foto de Michael Collins, NASA, dominio público, vía",
+    "fr": "L’Eagle revient de la Lune pour rejoindre le vaisseau mère, le 21 juillet 1969. Au fond, la Terre. Photo de Michael Collins, NASA, domaine public, via"
+   },
+   "alt": {
+    "pt": "Pequena nave de metal sobre a superfície cinza da Lua, com metade da Terra azul no céu preto",
+    "en": "Small metal craft above the grey surface of the Moon, with half of the blue Earth in a black sky",
+    "es": "Pequeña nave de metal sobre la superficie gris de la Luna, con media Tierra azul en el cielo negro",
+    "fr": "Petit engin de métal au-dessus de la surface grise de la Lune, avec la moitié de la Terre bleue dans le ciel noir"
+   }
+  },
+  "a": {
+   "arquivo": "Wernher von Braun.jpg",
+   "casa": "leves-h/von-braun-1964-recorte",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "Wernher von Braun em 1964 (recorte). NASA, domínio público, via",
+    "en": "Wernher von Braun in 1964 (cropped). NASA, public domain, via",
+    "es": "Wernher von Braun en 1964 (recorte). NASA, dominio público, vía",
+    "fr": "Wernher von Braun en 1964 (recadrage). NASA, domaine public, via"
+   },
+   "alt": {
+    "pt": "Homem grisalho de terno escuro, de pé, com modelos de foguetes atrás",
+    "en": "Grey-haired man in a dark suit, standing, with model rockets behind him",
+    "es": "Hombre canoso de traje oscuro, de pie, con maquetas de cohetes detrás",
+    "fr": "Homme grisonnant en costume sombre, debout, avec des maquettes de fusées derrière lui"
+   }
+  },
+  "b": {
+   "arquivo": "John C. Houbolt - GPN-2000-001274.jpg",
+   "casa": "leves-h/john-houbolt-1962-recorte",
+   "pos": "50% 0%",
+   "leg": {
+    "pt": "John Houbolt em julho de 1962 (recorte). Foto de Bob Nye, NASA, 1962, domínio público, via",
+    "en": "John Houbolt in July 1962 (cropped). Photo by Bob Nye, NASA, 1962, public domain, via",
+    "es": "John Houbolt en julio de 1962 (recorte). Foto de Bob Nye, NASA, 1962, dominio público, vía",
+    "fr": "John Houbolt en juillet 1962 (recadrage). Photo de Bob Nye, NASA, 1962, domaine public, via"
+   },
+   "alt": {
+    "pt": "Homem de cabelo grisalho curto, de camisa branca e gravata escura, com o braço estendido",
+    "en": "Man with short grey hair, in a white shirt and dark tie, with one arm stretched out",
+    "es": "Hombre de pelo canoso y corto, con camisa blanca y corbata oscura, con un brazo extendido",
+    "fr": "Homme aux cheveux gris et courts, en chemise blanche et cravate sombre, un bras tendu"
+   }
+  }
+ }
+}

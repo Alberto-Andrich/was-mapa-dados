@@ -1,7 +1,7 @@
 ---
 slug: gutenberg-lehmann-earths-core
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Gutenberg contre Inge Lehmann : le centre de la Terre"
 pergunta: "Qu’y a-t-il au centre de la Terre ?"
@@ -45,7 +45,7 @@ Copenhague, un dimanche de soleil dans les années 1930. Inge Lehmann est dans s
 
 Chaque fiche porte l’heure où une onde de séisme a atteint un coin du monde. Il n’y a pas d’ordinateur. Il y a un crayon, de la patience et une tête formée aux mathématiques.
 
-Un cousin plus jeune, qui raconte la scène, la voit déplacer les fiches d’un côté à l’autre. Elle cherche la cause d’un signal apparu là où il ne devait rien y avoir.
+Un parent plus jeune, qui raconte la scène, la voit déplacer les fiches d’un côté à l’autre. Elle cherche la cause d’un signal apparu là où il ne devait rien y avoir.
 
 ## Les deux camps
 
@@ -73,7 +73,7 @@ La Terre qu’il a mesurée tient toujours. Le bord du noyau liquide porte son n
 
 Lehmann disait avoir été, pendant un quart de siècle, la seule sismologue de son pays. Elle travaillait souvent sans assistant. Elle confiait à un neveu qu’il fallait rivaliser avec beaucoup d’hommes incompétents. À la retraite, elle alla faire de la recherche aux États-Unis, et vécut jusqu’à 104 ans.
 
-Que le noyau interne soit solide, elle le suggéra avec prudence. La certitude vint peu à peu, et la confirmation de la frontière vers 1970 seulement. C’est une boule de fer chaud, serrée par la pression, presque grosse comme Pluton.
+Que le noyau interne soit solide, elle le suggéra avec prudence. La certitude vint peu à peu, et la confirmation de la frontière vers 1970 seulement. C’est une boule de fer chaud, serrée par la pression, un peu plus grosse que Pluton.
 
 Tourne-t-elle un peu autrement que le reste de la Terre, et quand s’est-elle formée ? Les scientifiques en discutent encore, avec de nouveaux séismes et les mêmes fiches, devenues numériques.
 

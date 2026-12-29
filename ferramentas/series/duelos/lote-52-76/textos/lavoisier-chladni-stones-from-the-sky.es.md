@@ -1,7 +1,7 @@
 ---
 slug: lavoisier-chladni-stones-from-the-sky
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Lavoisier contra Chladni: piedras que caen del cielo"
 pergunta: "¿Pueden caer piedras del cielo?"
@@ -62,7 +62,7 @@ Lavoisier no se reía del pueblo. En 1772, con dos colegas, examinó una piedra 
 ### Ernst Chladni
 **Tanta gente seria no inventó lo mismo. Caen, y vienen del espacio.**
 
-Chladni había estudiado derecho y sabía pesar testimonios. Pasó tres semanas en la biblioteca de Gotinga y reunió relatos de siglos, de países sin contacto entre sí. Coincidían: una bola de fuego, un estruendo, la caída. Las piedras y masas de hierro se parecían entre ellas y no al suelo donde estaban. La bola de fuego corría demasiado para ser cosa de la Tierra. En 1794 publicó su conclusión: son trozos de materia del espacio que el aire calienta y frena.
+Chladni había estudiado derecho y sabía pesar testimonios. La pista le vino de una charla con el físico Georg Lichtenberg, que había visto una bola de fuego. Chladni pasó entonces tres semanas en la biblioteca de Gotinga y reunió relatos de siglos, de países sin contacto entre sí. Coincidían: una bola de fuego, un estruendo, la caída. Las piedras y masas de hierro se parecían entre ellas y no al suelo donde estaban. La bola de fuego corría demasiado para ser cosa de la Tierra. En 1794 publicó su conclusión: son trozos de materia del espacio que el aire calienta y frena.
 
 ## Qué lo decidió
 

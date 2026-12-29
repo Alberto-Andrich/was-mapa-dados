@@ -1,7 +1,7 @@
 ---
 slug: koettlitz-holst-frolich-scurvy
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Koettlitz contra Holst y Frølich: la causa del escorbuto"
 pergunta: "¿El escorbuto viene de comida mala o de comida que falta?"
@@ -21,7 +21,7 @@ linha-do-tempo:
   - "1900: Jackson y Harley publican pruebas con monos y culpan a la carne estropeada"
   - "1902: en octubre, el escorbuto aparece en el Discovery, en la Antártida"
   - "1907: Holst y Frølich provocan y curan la enfermedad en cobayas"
-  - "1932: se aísla la vitamina C"
+  - "1932: se prueba que el ácido aislado por Szent-Györgyi en 1928 es la vitamina C"
 imagens:
   - arquivo: "Discovery alongside Barrier.jpg"
     uso: "apertura y tarjeta: el Discovery amarrado al hielo de la Antártida, 1902"
@@ -72,7 +72,7 @@ Acertó en el remedio. La orden de comer carne fresca salvó gente, y era lo que
 
 La teoría del veneno salió cara de todos modos. Desvió la atención de la verdura fresca, y los trineos salían con galleta, té y carne seca. Wilson, Scott y Shackleton volvieron con señales de escorbuto de la marcha de 1902 y 1903.
 
-El trabajo noruego fue recibido con frialdad, porque la idea de enfermedad por carencia era nueva. Solo hacia 1920 la aceptaron casi todos. La vitamina C se aisló en 1932, y el Nobel fue para el húngaro Albert Szent-Györgyi.
+El trabajo noruego fue recibido con frialdad, porque la idea de enfermedad por carencia era nueva. Solo hacia 1920 la aceptaron casi todos. El húngaro Albert Szent-Györgyi aisló la sustancia en 1928. Solo en 1932 se probó que era la vitamina C, y el Nobel fue para él.
 
 Cuánto pesó el escorbuto en la muerte de Scott y sus compañeros, en 1912, todavía se discute.
 
@@ -96,6 +96,7 @@ Cuánto pesó el escorbuto en la muerte de Scott y sus compañeros, en 1912, tod
 - Holst y Frølich, el artículo de 1907: [Universidad de Helsinki, PDF](https://www.mv.helsinki.fi/home/hemila/History/NR_1974_273.pdf)
 - Dos pioneros de la medicina noruega: [Tidsskriftet, Noruega](https://tidsskriftet.no/2002/06/merkesteiner-i-norsk-medisin/axel-holst-og-theodor-frolich-pionerer-i-bekjempelsen-av)
 - El descubrimiento de la vitamina C: [ChemistryViews](https://chemistryviews.org/?p=40595)
+- Szent-Györgyi, de 1928 a 1932: [EBSCO](https://ebsco.com/research-starters/history/szent-gyorgyi-discovers-vitamin-c)
 
 ## Enlaces internos
 

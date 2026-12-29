@@ -8,13 +8,13 @@ Mapa da aventura · Observação de fauna · Kigoma, Tanzânia · África
 
 Primeiro vem o grito, longe, do outro lado do vale. O guia para, escuta e muda de trilha. Uma hora depois, um chimpanzé atravessa o caminho, senta e começa a comer, como se a gente não estivesse ali. Foi nesta mata, em 1960, que uma moça de 26 anos aprendeu a esperar.
 
-(foto: Chimpanzé-oriental macho adulto sentado na floresta)
+(foto: Chimpanzé-oriental macho adulto na floresta de Kibale, em Uganda)
 
 Chimpanzé-oriental, a mesma subespécie de Gombe, fotografado em Kibale, em Uganda. Foto: Giles Laurent, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
 
 Gombe fica no oeste da Tanzânia, 26 km ao norte de Kigoma. É um dos menores parques do país: 35,69 km² de terra, morros íngremes e vales de floresta que descem até a praia. Desde 2015 protege também 20,72 km² de lago. Não há estrada nem carro. Chega-se de barco e anda-se a pé.
 
-O parque está aberto o ano todo, e não achamos aviso de fechamento em 29 de dezembro de 2026. A hospedagem dentro dele fecha em março e abril. Duas novidades de outubro mudam a viagem: a Tanzânia passou a exigir um seguro do governo e uma declaração de saúde de todo visitante. Explicamos abaixo.
+O parque está aberto o ano todo, e não achamos aviso de fechamento em 29 de dezembro de 2026. O acampamento de luxo fecha em março e abril, e às vezes até maio. Duas novidades de outubro mudam a viagem: a Tanzânia passou a exigir um seguro do governo e uma declaração de saúde de todo visitante. Explicamos abaixo.
 
 Onde
 
@@ -84,7 +84,7 @@ Fim de tarde · fácil
 
 ### Praia e babuínos
 
-Os babuínos de Gombe andam pela praia. Não deixe comida à vista. Pergunte ao guia onde é seguro entrar no lago: há hipopótamo e crocodilo no Tanganica.
+Os babuínos de Gombe andam pela praia. Não deixe comida à vista. Melhor não nadar: o lago tem hipopótamo, crocodilo e esquistossomose, doença que se pega na água doce.
 
 ## Mapa da WAS
 
@@ -134,7 +134,7 @@ A porta de entrada é Kigoma, e o último trecho é sempre pelo lago.
 
 ### Até Kigoma
 
-A Air Tanzania voa de Dar es Salaam em 2h20. Um guia de setembro fala em quatro a cinco voos por semana; um site de horários, em voo diário. Confirme. O trem de Dar es Salaam leva quase dois dias e sai umas duas vezes por semana.
+A Air Tanzania voa de Dar es Salaam em 2h20. São de quatro a oito voos por semana, conforme a fonte: confirme com a companhia. O trem de Dar es Salaam leva quase dois dias e sai umas duas vezes por semana.
 
 ### De Kigoma ao parque
 
@@ -146,7 +146,7 @@ Dentro do parque há um acampamento de luxo e uma casa do parque com seis quarto
 
 ## Custos
 
-Guias comerciais de 2026 dão a taxa de Gombe em 100 dólares por adulto por 24 horas, ou 118 com imposto. É a mais cara entre os parques do país. A tabela oficial de 2026 e 2027 não apareceu na nossa busca: peça o valor por escrito. A caminhada, o guia, o barco e a hospedagem são à parte. Um pacote de quatro dias, para duas pessoas, foi anunciado em 2026 entre 1.760 e 2.090 dólares por pessoa.
+A tabela da Tanapa que as agências citam, de 2023 a 2026, dá 100 dólares por adulto por 24 horas, ou 118 com o imposto. É a taxa mais cara entre os parques do país. Não achamos a tabela oficial de 2026 e 2027, e um guia já publica o valor em moeda local, 255.500 xelins: peça o preço por escrito. Umas agências dizem que a taxa já inclui a caminhada, outras cobram uma licença a mais. Pergunte. Guia, barco e hospedagem são à parte. Um pacote de quatro dias, para duas pessoas, foi anunciado em 2026 entre 1.760 e 2.090 dólares por pessoa.
 
 Some o seguro do governo, obrigatório desde 1º de outubro de 2026: 44 dólares por adulto, válido por até 92 dias, mesmo para quem já tem outro. Se você entra primeiro por [Zanzibar](/destinations/zanzibar), compra o de lá. O visto eletrônico para brasileiros custa 50 dólares. Veja [Tanzânia: visto e regras de entrada](/travel-requirements-tanzania).
 
@@ -156,26 +156,26 @@ Chimpanzés pegam as nossas doenças. Entre os que morreram de doença em Gombe,
 
 - **Distância:** 10 metros, sempre. Se um chimpanzé vier na sua direção, recue devagar, como o guia mandar.
 - **Tempo:** uma hora por dia, em grupos de no máximo seis visitantes.
-- **Doente não vai.** Tosse, febre, gripe ou diarreia: avise e fique. Pode custar a vida de um deles.
+- **Doente não vai.** Tosse, febre, gripe ou diarreia: avise e fique. Pode custar a vida de um deles. Quem passou por área com ebola nos últimos 21 dias também não deve ir.
 - **Máscara** perto dos animais. Leve as suas. Não tussa na direção deles e não cuspa no chão.
 - **Sem comida.** Não coma perto dos animais e nunca ofereça nada.
 - **Sem flash,** sem chamar, sem imitar grito. Fique quieto e abaixado.
-- **Idade:** 15 anos, segundo os guias e o alojamento do parque. Uma ficha de regras mais antiga fala em 12: confirme se levar adolescente.
+- **Idade:** 15 anos, segundo o alojamento do parque e a maioria dos guias. Há regras publicadas que falam em 12: confirme se levar adolescente.
 
 ## Segurança
 
-- Os Estados Unidos baixaram a Tanzânia para o nível 2, cautela maior, em 16 de outubro de 2026. Citam crime, terrorismo, saúde e distúrbios. O Reino Unido só desaconselha a faixa de 20 km junto a Cabo Delgado, no sul, longe daqui. Mas cita Kigoma: houve assaltos à mão armada, com roubo de carros, na região e perto do Burundi. Só ande de carro de dia.
-- Há um surto grande de ebola na República Democrática do Congo, do outro lado do lago, com os casos concentrados no nordeste daquele país. O centro europeu de controle de doenças não listava casos na Tanzânia em 23 de dezembro de 2026. Todo visitante preenche a declaração de saúde no portal AfyaMsafiri e pode ter a temperatura medida. Confira a situação na semana da viagem.
-- Quem sai do Brasil precisa do certificado de febre amarela. Há malária em Kigoma e em toda a área abaixo de 1.800 metros: converse com um médico de viagem sobre o remédio. O Reino Unido também cita dengue, cólera e mpox. Beba só água tratada.
+- Os Estados Unidos baixaram a Tanzânia para o nível 2, cautela maior, em 16 de outubro de 2026. Citam crime, terrorismo, saúde, distúrbios e o risco para gays e lésbicas: a relação entre pessoas do mesmo sexo é crime no país. O Reino Unido só desaconselha a faixa de 20 km junto a Cabo Delgado, no sul, longe daqui. Mas cita Kigoma: houve assaltos à mão armada, com roubo de carros, na região e perto do Burundi. Só ande de carro de dia.
+- A República Democrática do Congo, do outro lado do lago, vive o maior surto de ebola da sua história: 13.759 casos confirmados e 6.917 mortes até 21 de dezembro de 2026. Quase todos estão no nordeste do país. Kivu do Sul, que toca o lago, teve três casos, nenhum depois de maio. A Tanzânia não registrou nenhum. Todo visitante preenche a declaração de saúde no portal AfyaMsafiri e tem a temperatura medida. Não atravesse o lago para o Congo: muitos países barram ou põem em quarentena quem esteve lá nos últimos 21 dias. Confira a situação na semana da viagem.
+- Quem sai do Brasil precisa do certificado de febre amarela. Vale também para quem faz conexão de mais de 12 horas em país de risco, como Quênia ou Etiópia. Há malária em Kigoma e em toda a área abaixo de 1.800 metros: converse com um médico de viagem sobre o remédio. O Reino Unido também cita dengue, cólera e mpox. Beba só água tratada.
 - O socorro é limitado fora de Dar es Salaam e Arusha, e o hospital costuma cobrar adiantado. De Gombe, qualquer urgência começa com um barco. Tenha seguro com resgate aéreo, além do obrigatório.
-- O lago muda de humor. Saia cedo, vista o colete e recuse barco cheio. Na trilha, use calça comprida: há subidas de verdade, calor e formigas.
+- O vento levanta onda no lago de repente. Em 2026 houve naufrágios com mortes em barcos da região de Kigoma, em março e em setembro. Saia cedo, vista o colete e recuse barco cheio. Prefira a lancha contratada com o parque ou o hotel. Na trilha, use calça comprida: há subidas de verdade, calor e formigas.
 
 ## O que levar
 
 - Bota já amaciada, com sola que segure
 - Calça e camisa compridas, leves, de cor neutra
 - Máscaras cirúrgicas, várias
-- Capa de chuva e saco estanque para o barco
+- Capa de chuva e saco estanque para o barco. Sacola plástica não: é proibida no país e recolhida na chegada
 - Repelente, remédio contra malária receitado e filtro ou pastilha para água
 - Binóculo e câmera sem flash
 - Certificado de febre amarela, comprovante do seguro e código da declaração de saúde
@@ -195,7 +195,7 @@ A pesquisa de Gombe é feita por tanzanianos. São eles que seguem os chimpanzé
 
 ## História
 
-Em 14 de fevereiro de 1858, [Richard Burton](/explorers/richard-burton) e [John Hanning Speke](/explorers/john-hanning-speke) chegaram a Ujiji, os primeiros europeus a contar por escrito o que viram ali. Quem conduzia a caravana era [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay). Em abril foram de canoa para o norte do lago. Em novembro de 1871, [Stanley](/explorers/henry-morton-stanley) encontrou [Livingstone](/explorers/david-livingstone) na mesma cidade. Os dois saíram de canoa pela margem leste, rumo ao norte, e acamparam em praias vizinhas às de hoje. Iam 16 remadores, dois guias do lugar, Bombay e [Susi](/explorers/abdullah-susi). Stanley contou os macacos da mata. De chimpanzé, no trecho que lemos, nada.
+Em 14 de fevereiro de 1858, [Richard Burton](/explorers/richard-burton) e [John Hanning Speke](/explorers/john-hanning-speke) chegaram a Ujiji, os primeiros europeus a contar por escrito o que viram ali. Quem conduzia a caravana era [Sidi Mubarak Bombay](/explorers/sidi-mubarak-bombay). Em abril foram de canoa para o norte do lago. Em novembro de 1871, [Stanley](/explorers/henry-morton-stanley) encontrou [Livingstone](/explorers/david-livingstone) na mesma cidade. Os dois saíram de canoa pela margem leste, rumo ao norte, e acamparam em praias vizinhas às de hoje. Iam 16 remadores, dois guias do lugar, Bombay e [Susi](/explorers/abdullah-susi). Stanley falou dos macacos da mata. No trecho que lemos, não diz nada de chimpanzés.
 
 A reserva foi criada em 1943. Em 14 de julho de 1960, [Jane Goodall](/explorers/jane-goodall) desembarcou com a mãe, Vanne, porque não a deixavam ficar sozinha. Meses depois viu David Greybeard, um macho de barba grisalha, enfiar um talo de capim no cupinzeiro e tirar cupins para comer. Até então se dizia que só gente fazia ferramenta. Contamos essa briga de ideias em [Goodall e Oakley](/duel-of-ideas/goodall-oakley-tool-makers). Gombe virou parque nacional em 1968. Jane morreu em 1º de outubro de 2025, aos 91 anos. A pesquisa continua.
 
@@ -231,7 +231,7 @@ Quem passou por esta costa, da caravana de 1858 à pesquisa que não parou.
 
 ## Por perto e parecidos
 
-No mesmo país, no mesmo lago ou com os mesmos parentes.
+No mesmo país, ou com outros grandes primatas.
 
 [Uganda  Gorilas de Bwindi  A outra grande caminhada até os parentes mais próximos.  Conheça ›](/destinations/bwindi-mountain-gorillas)[Ruanda  Parque Nacional dos Vulcões  Os gorilas que Dian Fossey estudou.  Conheça ›](/destinations/volcanoes-national-park)[Tanzânia  Serengeti  A migração, para juntar floresta e savana.  Conheça ›](/destinations/serengeti-national-park)[Tanzânia  Ngorongoro  A cratera cheia de bichos, no norte do país.  Conheça ›](/destinations/ngorongoro-crater)[Costa do Marfim  Taï  Chimpanzés que quebram nozes com pedras. Leia o aviso de viagem.  Conheça ›](/destinations/tai-national-park)
 
@@ -255,7 +255,7 @@ Gombe é menor, mais perto de uma cidade e tem a história de Jane Goodall. Maha
 
 ### O surto de ebola impede a viagem?
 
-Em dezembro de 2026, não, mas há controle na entrada. Releia o aviso oficial antes de comprar e na semana de ir.
+Em dezembro de 2026, não: a Tanzânia não tem casos, mas controla quem entra. Releia o aviso oficial antes de comprar e na semana de ir.
 
 ### Meu seguro de viagem serve?
 
@@ -277,9 +277,9 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 
 [Mbali Mbali Gombe: idade mínima e duração da visita](https://wetu.com/iBrochure/en/Information/24062/mbali_mbali_gombe/Activities)
 
-[SafariGo: taxas dos parques da Tanzânia em 2026 (2026)](https://www.safarigo.com/guide/452)
+[Get Safari Tours: taxas da Tanapa com imposto (11/2026)](https://www.getsafaritours.com/tanzania/guides/tanzania-park-fees)
 
-[SafariFind: taxas com imposto (2026)](https://safarifind.com/blog/tanzania-national-park-fees-availability-2026)
+[Nobu Safaris: taxa em xelins, julho de 2026 a junho de 2027 (10/2026)](https://nobusafaris.com/guides/park-fees)
 
 [SafariBookings: pacote de quatro dias, preço de 2026 (2026)](https://www.safaribookings.com/rates/t42788)
 
@@ -295,9 +295,17 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 
 [VisasNews: declaração de saúde para todos (17/10/2026)](https://visasnews.com/?p=40772)
 
-[ECDC: surto de ebola de 2026 (23/12/2026)](https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda)
+[ECDC: surto de ebola de 2026 (23/12/2026)](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026)
+
+[CDC: situação do ebola por província (12/2026)](https://www.cdc.gov/ebola/situation-summary/index.html)
 
 [CDC Yellow Book 2026: febre amarela e malária por país](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html)
+
+[CDC Yellow Book: esquistossomose no lago Tanganica](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html)
+
+[Al Jazeera: naufrágio de setembro no lago (25/09/2026)](https://www.aljazeera.com/news/2026/9/25/at-least-41-die-as-boat-capsizes-in-drcs-lake-tanganyika)
+
+[Governo do Reino Unido: leis locais e sacolas plásticas (30/10/2026)](https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security)
 
 [Jane Goodall Institute: vida de Jane Goodall, 1934 a 2025 (10/2025)](https://janegoodall.org/?p=24571)
 

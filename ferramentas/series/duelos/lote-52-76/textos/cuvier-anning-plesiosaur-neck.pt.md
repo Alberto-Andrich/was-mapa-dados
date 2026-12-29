@@ -1,7 +1,7 @@
 ---
 slug: cuvier-anning-plesiosaur-neck
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier x Mary Anning: o pescoço impossível"
 pergunta: "Um animal pode ter pescoço de cobra e corpo de tartaruga?"
@@ -60,11 +60,11 @@ Mary aprendeu o ofício com o pai, um marceneiro que vendia fósseis aos turista
 
 ## O que decidiu
 
-O duque de Buckingham comprou o fóssil, e ele seguiu para Londres por mar. O navio encalhou nos bancos de areia da boca do Tâmisa. Na chegada, foram precisos dez homens para subir a peça pela escada da Sociedade Geológica.
+O duque de Buckingham comprou o fóssil, e ele seguiu para Londres por mar. O navio encalhou nos bancos de areia da boca do Tâmisa. Na chegada, a peça era grande demais. Uma fonte conta que dez homens a subiram pela escada da Sociedade Geológica. A própria Sociedade diz que ela não passou e foi mostrada no corredor da entrada.
 
-Em 20 de fevereiro de 1824, a sala estava cheia. Os geólogos olharam o ponto que incomodava Cuvier: aquele pescoço era mesmo daquele corpo? Conybeare comparou com os ossos que já conhecia, achados em outros lugares. Tudo batia. O pescoço era verdadeiro.
+Em 20 de fevereiro de 1824, os sócios se reuniram. Os geólogos olharam o ponto que incomodava Cuvier: aquele pescoço era mesmo daquele corpo? Conybeare comparou com os ossos que já conhecia, achados em outros lugares. Tudo batia. O pescoço era verdadeiro.
 
-Cuvier recebeu novos desenhos e depois pôde estudar ossos de verdade. Admitiu que tinha julgado depressa demais. Ele estava errado sobre a fraude, e disse isso.
+Cuvier recebeu novos desenhos, em abril já estava convencido, e depois pôde estudar ossos de verdade. Admitiu que tinha julgado depressa demais. Ele estava errado sobre a fraude, e disse isso.
 
 ## O que sobrou da briga
 

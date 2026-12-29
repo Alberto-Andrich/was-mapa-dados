@@ -1,14 +1,14 @@
 # Lemurs of Andasibe — the song of the indri
 
 SEO: Andasibe lemurs, Madagascar: indri, fees and season 2027
-Descrição: Guide to Andasibe, Madagascar: how to see and hear the indri, trails, the new park fee, best season, the RN2 road, visa, vaccines and advice.
-Resumo: Three or four hours from the capital, the forest of Andasibe is home to the indri, the largest living lemur. It sings in the morning, and the sound carries for kilometres. A local guide is compulsory. Entrance fees doubled in November 2026. May to October is drier.
+Descrição: Guide to Andasibe, Madagascar: how to see and hear the indri, trails, park fees, best season, the RN2 road, visa, vaccines and advice.
+Resumo: Three or four hours from the capital, the forest of Andasibe is home to the indri, the largest living lemur. It sings in the morning, and the sound carries for kilometres. A local guide is compulsory. The entrance fee rise announced for November 2026 is on hold. May to October is drier.
 
 Adventure Map · Wildlife watching · Alaotra-Mangoro, Madagascar · Africa
 
 It is just after seven and the forest is still dripping. Suddenly a long wail comes from the canopy, rising and falling. Another answers from the hill opposite. You stop walking without noticing. The indri is singing, and people in Andasibe wake up to it every day.
 
-(foto: Indri, a black and white lemur, in a tree in the Andasibe forest)
+(foto: Indri, a black and white lemur, in Andasibe-Mantadia National Park)
 
 An indri in Andasibe-Mantadia National Park, 2004. Photo: Bernard DUPONT, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Indri_(Indri_indri)_(7620901836).jpg).
 
@@ -52,9 +52,9 @@ lemur species in the two parks
 
 species of frog
 
-90,000
+12 years
 
-ariary a day, the new entrance fee
+of listening showed that the song has rhythm
 
 [What to do](#o-que-fazer)[Map](#mapa)[When to go](#quando-ir)[Getting there](#como-chegar)[Costs](#custos)[Rules](#regras)[Safety](#seguranca)[What to bring](#levar)[Nature](#natureza)[People](#povos)[History](#historia)[Explorers](#exploradores)[Nearby](#por-perto)[FAQ](#perguntas)
 
@@ -78,13 +78,13 @@ Half a day · easy to hard
 
 ### Mantadia
 
-Older forest with diademed sifakas, a waterfall and the natural pool on the Rianasoa trail. Tsakoka takes 3 hours on steep ground. You need a high-clearance vehicle.
+Older forest with diademed sifakas, a waterfall and, on the Rianasoa trail, a natural pool to look at rather than swim in. Tsakoka takes 3 hours on steep ground. You need a high-clearance vehicle.
 
 At night · easy
 
 ### Night walk
 
-You cannot enter the national park at night. Walks take place in community forests next door, such as that of the Mitsinjo association, founded by village guides in 1999. Look for chameleons, frogs and small lemurs.
+Most walks take place in community forests next door, such as that of the Mitsinjo association, founded by village guides in 1999. The park announced its own circuit in Analamazaotra, from 6.30 to 8 pm, but 2026 guidebooks say there is no entry at night, so ask at the gate. Look for chameleons, frogs and small lemurs.
 
 ## WAS Map
 
@@ -134,7 +134,7 @@ Everyone goes through Antananarivo and takes the RN2.
 
 ### By car on the RN2
 
-About 140 km and, on a good day, three to four hours. There are roadworks: in April 2026 waits of more than two hours were reported on some stretches. Travel by day. After Moramanga it is another 26 km to the Andasibe turning.
+About 140 km and, on a good day, three to four hours. Allow more: there are roadworks and many truck accidents. In August 2026 one driver took eight hours to reach Moramanga, and in late December a crash stopped traffic for four hours. Travel by day, with water and food. After Moramanga it is another 26 km to the Andasibe turning.
 
 ### By shared van
 
@@ -142,19 +142,19 @@ A taxi-brousse runs to Moramanga, and another continues to Andasibe. It is cheap
 
 ### Arriving in the country
 
-Several streets in central Antananarivo are due to close again on 5 January 2027 for roadworks. Leave extra time for your flight home.
+Several streets in central Antananarivo are due to close again on 5 January 2027 for roadworks. Get back to the capital the day before your flight.
 
 ## Costs
 
-National park entrance fees doubled on 1 November 2026, the first rise in 12 years. For foreign visitors the figure given for Andasibe is 90,000 ariary per adult per day. At another park in the network, children pay 50,000. The guide is extra: 25,000 to 40,000 ariary per trail, going by 2026 prices. Bring cash in ariary. Night walks are priced in the village.
+The entrance fee is under discussion. The parks announced that it would double on 1 November 2026, and the board suspended the rise on the 10th, after protests. On the old scale, Analamazaotra and Mantadia cost 45,000 ariary a day for a foreign adult and 25,000 for a child. On the new one it would be 90,000 and 50,000. One national newspaper says 55,000 or 65,000 is in force, without saying at which parks. We did not find today’s figure confirmed by the park, so ask first and carry enough for the highest. The guide is extra, from 25,000 to 60,000 ariary per trail depending on the source. Pay in cash, in ariary.
 
-An e-visa costs 30 euros for up to 15 days, 35 for 30 days, 40 for 60 and 50 for 90. Applying at the embassy in France becomes much more expensive on 1 January 2027. The UK page still mentions 10 euros on arrival, so check the official portal before you travel.
+An e-visa costs 30 euros for up to 15 days, 35 for 30 days, 40 for 60 and 50 for 90. Those were the portal’s prices in December 2026. A law raises visa fees on 1 January 2027. The embassy in France applies the new scale from that day, 58 euros for up to 15 days. For the e-visa and the visa on arrival, no new price had been published by 18 December. Check the official portal, evisamada-mg.com, on the day you apply. Some pages still mention 10 euros on arrival: do not count on it.
 
 ## Rules and respect for the animal
 
 The park states the basics: compulsory guide, ticket on you, no touching animals. The rest comes from primate specialists and common sense.
 
-- **Distance:** at least 7 metres from any lemur, the figure recommended for primates. If one comes down near you, step back.
+- **Distance:** at least 7 metres from any lemur, the figure recommended by IUCN specialists, even when it is in the branches above you. If one comes down near you, step back.
 - **Do not touch or feed.** No bananas, no leaves. A lemur that is fed loses its fear, fights and falls ill.
 - **Refuse paid contact.** If a hotel or a “lemur island” offers an animal on your shoulder for a photo, do not go.
 - **No recorded songs.** Playing a recording to make the indri answer makes the family waste energy on a rival that does not exist. Ask your guide not to do it.
@@ -166,8 +166,8 @@ The park states the basics: compulsory guide, ticket on you, no touching animals
 
 - The United States puts Madagascar at level 2, increased caution, because of crime, unrest and health (5 December 2025). It says to reconsider travel to areas in the south, the west and the centre-north. Andasibe is not among them. The United Kingdom does not advise against any region (16 November 2026).
 - Do not travel by road at night: there are hold-ups and vehicles without lights. In Antananarivo use pre-booked taxis and keep your phone away. The government changed in October 2025 after protests, so stay clear of demonstrations.
-- You need a yellow fever certificate if you come from a country with a risk of transmission, Brazil included. Malaria is present throughout the country, though rare in the capital. The UK also lists dengue, schistosomiasis and mpox. Rabies is common: do not touch dogs. Drink only boiled or bottled water.
-- Because of Ebola in the Democratic Republic of the Congo, Madagascar screens arrivals. People who have been in that country in the last 21 days may be refused entry. Those who had been in Kenya or Nigeria had to sign a health undertaking, according to the text read on 26 December. Kenya was declared Ebola-free on 23 December, so check the rule if you connect in Nairobi.
+- You need a yellow fever certificate if you come from a country with a risk of transmission, Brazil included, or spend more than 12 hours in transit in one, such as Kenya or Ethiopia. Malaria is present throughout the country, though rare in the capital. The UK also lists dengue, schistosomiasis and mpox. Rabies is common: do not touch dogs. Drink only boiled or bottled water, and avoid bathing in rivers and pools. Plague returns every year from September to April: the country had 44 confirmed cases between July and November 2026. The risk to travellers is considered very low, but see a doctor the same day if you have a fever.
+- Because of Ebola in the Democratic Republic of the Congo, Madagascar screens arrivals. According to the French government, foreigners who have been in that country in the last 21 days cannot enter, even if they were only in transit. For travellers coming through Kenya or Nigeria the rule changed twice in November: first a ban and quarantine, then only a signed health undertaking. Some official pages still show the stricter version. Kenya was declared Ebola-free on 23 December. If you connect in Nairobi, check with your airline in the week you travel.
 - Medical care is limited and serious cases are taken abroad. Buy insurance with evacuation. The trails have mud, roots and, in the wet season, leeches: boots with a good sole solve most of it.
 
 ## What to bring
@@ -187,7 +187,7 @@ The indri is black and white, with a teddy-bear face, green eyes and a stump whe
 
 The song lasts from 45 seconds to more than three minutes. It opens with a group roar and ends in descending phrases, often as a duet. In 2021 researchers who had listened to these families for 12 years showed that it has rhythms like those of human music. It was the first mammal other than ourselves in which this was found.
 
-It is critically endangered. Estimates run from 1,000 to 10,000 animals, and nobody knows for sure. In captivity only one has lived for more than a year: if the forest goes, so does the indri. There is good news at Analamazaotra. The number of indris recorded per kilometre of trail rose from 1.12 in 2020 to 1.41 in 2024.
+It is critically endangered. Estimates run from 1,000 to 10,000 animals, and nobody knows for sure. In captivity only one has lived for more than a year, so the species depends on standing forest. There is good news at Analamazaotra. The number of indris recorded per kilometre of trail rose from 1.12 in 2020 to 1.41 in 2024.
 
 ## People of the place
 
@@ -197,7 +197,7 @@ Among the Betsimisaraka and other peoples of the region the fady still counts, b
 
 ## History
 
-In May 1857 the Austrian traveller [Ida Pfeiffer](/explorers/ida-pfeiffer) went up from the coast to the capital, carried in a chair by local men, through the rain. On the 25th she slept at Beforona. On the 26th she passed a place she wrote as “Alamajootra”, very close to Analamazaotra, and on the 28th she crossed the Mangoro River. She described hills covered in forest, ferns and ground as slippery as ice. In the passage we read, she says nothing about the indri. Months later she was expelled from the kingdom, and she died the following year.
+In May 1857 the Austrian traveller [Ida Pfeiffer](/explorers/ida-pfeiffer) went up from the coast to the capital with local bearers, through the rain. On the 25th she slept at Beforona. On the 26th she passed a place she wrote as “Alamajootra”, very close to Analamazaotra, and on the 28th she crossed the Mangoro River. She described hills covered in forest, ferns and ground as slippery as ice. In the passage we read, she says nothing about the indri. Months later she was expelled from the kingdom, and she died the following year.
 
 The name “indri” reached Europe with the Frenchman Pierre Sonnerat in 1782. The story goes that he heard someone say “look there” and took it for the animal’s name. Scholars now doubt it. In 1864 the zoologist Philip Sclater imagined a sunken continent, Lemuria, to explain the lemurs. [Ernst Haeckel](/explorers/ernst-haeckel) went further and placed the cradle of humankind there. [Alfred Russel Wallace](/explorers/alfred-russel-wallace) showed that the idea did not solve the problem. The most widely accepted view today is that the lemurs’ ancestors came from Africa by sea, on logs and rafts of vegetation.
 
@@ -223,7 +223,7 @@ A study reveals rhythm in the indri’s song.
 
 2026
 
-Park entrance fees double in November.
+A rise in park entrance fees is announced and suspended.
 
 ## Explorers and scientists linked to the place
 
@@ -283,11 +283,13 @@ Practical information checked on 29 December 2026. Schedules, rules, prices and 
 
 [Madagascar National Parks: Mantadia National Park](https://parcs-madagascar.com/?p=11383)
 
-[L’Express de Madagascar: entrance fees double from 1 November (05/2026)](https://www.lexpress.mg/2026/05/aires-protegees-les-tarifs-dentree-dans.html)
+[L’Express de Madagascar: entrance fee rise suspended (10/11/2026)](https://www.lexpress.mg/2026/11/parcs-nationaux-madagascar-national.html)
 
-[Marojejy: the new park fees at another park in the network (08/2026)](https://marojejy.com/wp-content/uploads/2026/08/TarifsMarojejy2026-27En.pdf)
+[Madagascar National Parks: old and new price list, and night circuit (2025)](https://mayatravel-madagascar.com/wp-content/uploads/2026/01/NEW_TARIF_DEAP_MNP_2025_2026.pdf)
 
-[SafariFind: entrance and guide fees at Andasibe (2026)](https://safarifind.com/blog/andasibe-mantadia-park-entry-fees-2027-safari-costs)
+[SafariFind: guide fees at Andasibe (2026)](https://safarifind.com/blog/madagascar-national-park-fees-availability-2026)
+
+[Petit Futé: guide fees by trail (2026)](https://www.petitfute.co.uk/v57560-andasibe/c1173-visites-points-d-interet/c974-site-naturel/369859-parc-national.html)
 
 [Génération Voyage: night walks outside the park](https://generationvoyage.fr/visiter-parc-national-andasibe-mantadia-faire-voir/)
 
@@ -297,9 +299,11 @@ Practical information checked on 29 December 2026. Schedules, rules, prices and 
 
 [PLoS ONE: hunting and taboo in eastern Madagascar (2011)](https://doi.org/10.1371/journal.pone.0027570)
 
-[PASA: behaviour around primates, based on IUCN advice](https://www.pasa.org/post/primates-and-tourism-how-to-be-a-responsible-primate-tourist)
+[IUCN Primate Specialist Group: responsible lemur watching in Madagascar (2023)](https://human-primate-interactions.org/wp-content/uploads/2023/08/recommendations-for-responsible-lemur-watching-in-madagascar.pdf)
 
-[L’Express de Madagascar: roadworks and queues on the RN2 (04/2026)](https://www.lexpress.mg/2026/04/rn2-les-chantiers-interminables.html)
+[L’Express de Madagascar: queues on the RN2 (18/08/2026)](https://fr.allafrica.com/stories/202608180651.html)
+
+[Midi Madagasikara: truck accidents on the RN2 (12/2026)](https://midi-madagasikara.mg/rn2-les-camions-ces-dangers-publics/)
 
 [allAfrica: Antananarivo streets close again on 5 January (21/12/2026)](https://fr.allafrica.com/stories/202612210005.html)
 
@@ -310,6 +314,12 @@ Practical information checked on 29 December 2026. Schedules, rules, prices and 
 [UK Government: entry to Madagascar and Ebola checks (16/11/2026)](https://www.gov.uk/foreign-travel-advice/madagascar/entry-requirements)
 
 [VisasNews: visa prices in 2026 and 2027 (12/2026)](https://visasnews.com/en/madagascar-to-sharply-increase-consular-visa-fees-starting-january-1-2027/)
+
+[French Government: entry ban for travellers from Congo (11/2026)](https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-entree-sejour)
+
+[L’Express de Madagascar: end of quarantine for travellers from Kenya (06/11/2026)](https://fr.allafrica.com/stories/202611060145.html)
+
+[UK Government: plague cases in Madagascar (22/11/2026)](https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-47-week-ending-22-november-2026)
 
 [CDC Yellow Book 2026: yellow fever and malaria by country](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html)
 

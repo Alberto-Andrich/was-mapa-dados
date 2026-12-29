@@ -1,7 +1,7 @@
 ---
 slug: eddington-chandrasekhar-dying-stars
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Eddington x Chandrasekhar: como morre uma estrela"
 pergunta: "Toda estrela morre em paz?"

@@ -1,7 +1,7 @@
 ---
 slug: von-braun-houbolt-way-to-the-moon
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Von Braun x Houbolt: o caminho para a Lua"
 pergunta: "Qual é o melhor jeito de pousar na Lua?"
@@ -45,7 +45,7 @@ imagens:
 
 *A prova decidiu · Hampton, Huntsville e a Lua · 1961 a 1969*
 
-Langley, na Virgínia, 15 de novembro de 1961. John Houbolt põe no correio uma carta de nove páginas. O destinatário é Robert Seamans, o segundo homem da NASA. Houbolt sabe que está pulando uma fila inteira de chefes, e que isso pode lhe custar o emprego.
+Langley, na Virgínia, 15 de novembro de 1961. John Houbolt põe no correio uma carta de nove páginas. O destinatário é Robert Seamans, um dos três homens no comando da NASA. Houbolt sabe que está pulando uma fila inteira de chefes, e que isso pode lhe custar o emprego.
 
 Ele se apresenta como uma voz no deserto. Pergunta sem rodeios se querem ou não chegar à Lua.
 
@@ -73,7 +73,7 @@ Funcionou. Em 1969, o Eagle desceu, subiu e encontrou o Columbia. O mesmo aconte
 
 ## O que sobrou da briga
 
-Na sala de controle, durante o pouso, von Braun virou-se para Houbolt e agradeceu.
+Houbolt já tinha saído da NASA quando von Braun o convidou para ver o pouso no centro de controle, em Houston. Naquele dia, von Braun virou-se para Houbolt e agradeceu.
 
 O medo dele tinha fundamento. Os seis encontros em órbita da Lua deram certo, e em nenhum haveria resgate. E a ideia de montar naves em volta da Terra venceu depois: foi assim que se fez a Estação Espacial Internacional.
 

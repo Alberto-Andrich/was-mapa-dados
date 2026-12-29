@@ -1,7 +1,7 @@
 ---
 slug: arago-dumont-durville-giant-waves
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Arago contre Dumont d’Urville : la taille des vagues"
 pergunta: "Y a-t-il des vagues de 30 mètres en pleine mer ?"
@@ -62,7 +62,7 @@ Trois compagnons de bord confirment son récit.
 ### François Arago
 **Le marin effrayé grandit la vague. Sans mesure, on ne peut pas l’accepter.**
 
-Arago dirigeait l’Observatoire de Paris et avait passé sa vie à mesurer : la lumière, le méridien, les étoiles. Il savait combien l’œil trompe. Sur un navire qui monte, descend et penche, aucun horizon stable ne sert de repère. Au creux d’une vague, un homme effrayé voit la crête plus haute qu’elle n’est. Pour lui, l’imagination des marins et leur goût de l’exagération expliquaient ces récits. Un chiffre pris par gros temps, sans instrument, n’était pas une donnée. C’était une impression.
+Arago finit par diriger l’Observatoire de Paris et passa sa vie à mesurer : la lumière, le méridien, les étoiles. Il savait combien l’œil trompe. Sur un navire qui monte, descend et penche, aucun horizon stable ne sert de repère. Au creux d’une vague, un homme effrayé voit la crête plus haute qu’elle n’est. Pour lui, l’imagination des marins et leur goût de l’exagération expliquaient ces récits. Un chiffre pris par gros temps, sans instrument, n’était pas une donnée. C’était une impression.
 
 ### Jules Dumont d’Urville
 **J’y étais, et d’autres l’ont vu avec moi. Les vagues dépassaient 24 mètres.**

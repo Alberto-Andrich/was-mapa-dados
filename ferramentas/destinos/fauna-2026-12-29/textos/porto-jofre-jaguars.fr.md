@@ -6,7 +6,7 @@ Resumo: Au bout de la Transpantaneira, des bateaux partent de Porto Jofre à la 
 
 Carte de l’aventure · Observation de la faune · Mato Grosso, Brésil · Amérique du Sud
 
-Le pilote coupe le moteur et la barque descend en silence au fil du courant. Sur la berge, une tache de soleil bouge. Le jaguar lève la tête, regarde l’eau et se recouche. À Porto Jofre, qui attend sans bruit voit davantage.
+Le pilote coupe le moteur et la barque descend en silence au fil du courant. Sur la berge, une tache de soleil bouge. Le jaguar lève la tête, regarde l’eau et se recouche. Personne ne parle dans la barque.
 
 (foto: Jaguar mâle sur la rivière Três Irmãos, dans le parc d’État Encontro das Águas)
 
@@ -14,7 +14,7 @@ Un mâle sur la rivière Três Irmãos, dans le parc d’État Encontro das Águ
 
 Porto Jofre, c’est le bout de la route. La Transpantaneira part de Poconé, traverse 147 km de plaine et s’arrête au bord du Cuiabá. Ensuite, on ne continue qu’en bateau. En face s’étend le parc d’État Encontro das Águas, 108 000 hectares parcourus par le Cuiabá, le Piquiri, le São Lourenço et le Três Irmãos.
 
-Ce guide parle du jaguar, et de la façon de l’approcher sans le gêner. Pour le parc national, les itinéraires et toute la région, voyez notre [guide du Pantanal](/destinations/pantanal-matogrossense-national-park). Est-ce ouvert ? Le 29 décembre 2026, nous n’avons trouvé aucune fermeture des rivières ni de la route, et pas non plus de bulletin officiel du jour. C’est la saison des pluies : appelez votre lodge avant de partir.
+Ce guide parle du jaguar, et de la façon de l’approcher sans le gêner. Pour le parc national, les itinéraires et toute la région, voyez notre [guide du Pantanal](/destinations/pantanal-matogrossense-national-park). Est-ce ouvert ? Le 29 décembre 2026, nous n’avons trouvé aucune fermeture des rivières ni de la route, et pas non plus de bulletin officiel du jour. C’est la saison des pluies : appelez votre lodge avant de partir. L’État prépare aussi de nouvelles règles de visite pour le parc : demandez si quelque chose a déjà changé.
 
 Où
 
@@ -146,27 +146,27 @@ En bateau uniquement, avec un pilote. Le gilet de sauvetage est obligatoire. Les
 
 ## Coûts
 
-Nous n’avons trouvé aucun tarif officiel d’entrée pour le parc d’État : on paie le bateau, le guide, les repas et le lit. Une agence locale vend six jours en groupe, en juillet 2027, à 4 390 dollars par personne. Une autre demande 3 500 euros pour six jours en août 2027. Ce sont des prix annoncés, lus le 28 décembre 2026.
+L’entrée du parc d’État est gratuite, selon des guides de voyage de 2026, et il n’y a pas de guichet. Nous ne l’avons pas trouvé écrit par la Sema, l’administration de l’environnement : vérifiez auprès du lodge. On paie le bateau, le guide, les repas et le lit. Une agence locale vend six jours en groupe, en juillet 2027, à 4 390 dollars par personne. Une autre demande 3 500 euros pour six jours en août 2027. Ce sont des prix annoncés, vérifiés le 29 décembre 2026.
 
 On peut dépenser moins. Dans un récit de février 2025, des voyageurs racontent que la journée de bateau coûtait en général 1 600 reais, jusqu’à quatre personnes, et qu’ils logeaient chez un pilote. Réservez tôt pour juillet à septembre. Et méfiez-vous de qui promet le jaguar ou rembourse en cas d’échec : cela pousse le guide à trop s’approcher.
 
 ## Règles et respect de l’animal
 
-Le Mato Grosso a sa propre règle depuis 2011, la résolution Consema 85, et les guides locaux en ont ajouté d’autres. C’est le contrôle qui manque : en juillet 2026, une vidéo de dizaines de bateaux devant un seul jaguar a fait le tour du pays.
+Le Mato Grosso a sa propre règle depuis 2011, la résolution Consema 85, et les guides locaux en ont ajouté d’autres. C’est le contrôle qui manque : en juillet 2026, une vidéo de dizaines de bateaux devant un seul jaguar a fait le tour du pays. En décembre, la Sema a réuni guides, pêcheurs et lodges à Poconé pour rédiger le plan de visite du parc. Les règles peuvent changer.
 
 - **Durée :** 20 minutes au plus devant l’animal. Ensuite, laissez la place.
-- **Distance :** l’article sur la résolution parle de « distance sûre », sans chiffre. Le guide du Jaguar ID Project demande au moins 25 mètres. Dans l’État voisin, le Mato Grosso do Sul, la norme est de 30 mètres pour un animal dans l’eau et de trois bateaux à la fois.
+- **Distance :** restez à 30 mètres ou plus, la mesure la plus prudente. Nous n’avons pas trouvé le texte officiel de la résolution, et les articles divergent : l’un parle seulement de « distance sûre », un autre de trois bateaux à la fois, à 10 mètres si le jaguar est à terre et à 30 s’il est dans l’eau. Le guide du Jaguar ID Project demande au moins 25 mètres. Au Mato Grosso do Sul, de l’autre côté du Piquiri, la norme est de 30 mètres et de trois bateaux.
 - **Jamais de nourriture.** Ni appât, ni viande, ni poisson dans l’eau. C’est interdit, et un jaguar qui associe l’homme à la nourriture finit tué.
 - **Silence.** Pas de sifflet, de coups sur la coque, d’enregistrement ni d’odeur pour l’attirer.
 - **Passage libre.** Ne coupez pas la route d’un jaguar qui nage, chasse ou accompagne des petits. S’il change de direction, le bateau est trop près.
 - **Hors des chenaux étroits et des plages.** Ne débarquez pas là où il y a des traces. Drone : seulement avec l’accord de la Sema et de l’Anac.
-- **Trop de bateaux ?** Demandez à partir. Il y aura un autre jaguar.
+- **Trop de bateaux ?** Demandez à partir. Il reste beaucoup de rivière à explorer.
 
 ## Sécurité
 
 - Le jaguar est un grand animal sauvage. Restez assis dans la barque et ne marchez pas seul sur la berge ni autour du lodge la nuit. En avril 2025, le gardien d’un ranch a été tué par un jaguar dans le Pantanal du Mato Grosso do Sul. Ces attaques sont rares, et ceux qui ont étudié le cas lient le risque au nourrissage.
 - Les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent aussi de ne pas aller à moins de 160 km de plusieurs frontières, dont celle de la Bolivie. Porto Jofre est dans cette bande. L’avis fait une exception pour le parc national du Pantanal et ne nomme pas Porto Jofre : les Américains doivent interroger leur assureur. Le Royaume-Uni ne déconseille que certaines rivières de l’Amazonas (17 novembre 2026).
-- Faites le vaccin contre la fièvre jaune au moins dix jours avant. Les CDC américains citent des parties du Mato Grosso parmi les zones de paludisme : consultez un médecin des voyages. Répulsif et manches longues, car les moustiques sont nombreux.
+- Si vous n’êtes pas vacciné contre la fièvre jaune, faites-le au moins dix jours avant. Certaines personnes ont besoin d’un avis médical préalable. Les CDC américains citent des parties du Mato Grosso parmi les zones de paludisme : consultez un médecin des voyages. Répulsif et manches longues, car les moustiques sont nombreux.
 - L’hôpital le plus proche est à des heures de piste. Emportez vos médicaments et une assurance qui couvre l’évacuation. Caïmans, raies et piranhas vivent dans les rivières : n’entrez dans l’eau que là où le guide le dit.
 - Le téléphone ne passe presque pas hors des lodges. Prévenez quelqu’un de votre itinéraire. Sur l’eau, la Marine répond au 185.
 
@@ -188,7 +188,7 @@ On estime que 4 000 à 6 000 jaguars vivent au Pantanal. À Porto Jofre, ceux 
 
 ## Habitants et peuples du lieu
 
-Ces rivières sont celles des Guató, peuple de pirogues. Ils vivaient en petites familles dispersées sur l’eau, du Paraguay au São Lourenço. Ils ont perdu presque toutes leurs terres et on les a longtemps dits disparus. Ils ne l’étaient pas. La terre indigène Baía dos Guató, 19 000 hectares, a été reconnue en 2018 et se trouve juste en amont, là où se rejoignent le Cuiabá et le Pirigara. Le feu de 2020 l’a traversée.
+Ces rivières sont celles des Guató, peuple de pirogues. Ils vivaient en petites familles dispersées sur l’eau, du Paraguay au São Lourenço. Ils ont perdu presque toutes leurs terres et, dans les années 1950, le service indigéniste de l’État les déclara éteints. Ils ne l’étaient pas. La terre indigène Baía dos Guató, 19 000 hectares, a été reconnue en 2018 et se trouve juste en amont, là où se rejoignent le Cuiabá et le Pirigara. Le feu de 2020 en a brûlé près de 90 %.
 
 La visite de la terre indigène dépend de la communauté et de la Funai : n’y entrez pas sans invitation. À Porto Jofre, ce sont des gens du Pantanal qui vous emmènent, souvent d’anciens pêcheurs ou vachers. Demandez son nom à votre pilote, écoutez ses récits et laissez un pourboire. C’est lui qui connaît les jaguars un par un.
 
@@ -196,7 +196,7 @@ La visite de la terre indigène dépend de la communauté et de la Funai : n’
 
 Le 1er janvier 1827, l’expédition du baron de [Langsdorff](/explorers/barao-de-langsdorff) entre dans le São Lourenço, en route vers Cuiabá. Une famille guató va devant et montre le chenal. Le dessinateur [Hercule Florence](/explorers/hercule-florence) décrit leurs pirogues : l’homme pagaie debout à la proue, la femme gouverne à la poupe, enfants et chiens sont au milieu. Le 4, ils atteignent le Cuiabá, la rivière qui passe à Porto Jofre, et le 30, la ville.
 
-En décembre 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) et [Cândido Rondon](/explorers/candido-rondon) remontent les mêmes rivières en vapeur. Ils sont reçus au ranch São João, sur le Cuiabá, et passent le premier jour de 1914 sur la piste d’un jaguar, à pied, avec des chiens. Ils n’en prennent aucun. À l’époque, voir un jaguar voulait dire le tuer. La chasse l’a presque fait disparaître ici. Le parc d’État date du 22 décembre 2004.
+En décembre 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) et [Cândido Rondon](/explorers/candido-rondon) remontent les mêmes rivières en vapeur. Ils sont reçus au ranch São João, sur le Cuiabá, et passent le premier jour de 1914 sur la piste d’un jaguar, à pied, avec des chiens. Ce jour-là, ils n’en tuent aucun ; quelques semaines plus tôt, plus au sud, sur le Taquari, ils l’avaient fait. C’était l’usage de l’époque. La chasse l’a presque fait disparaître ici. Le parc d’État date du 22 décembre 2004.
 
 1827
 
@@ -275,6 +275,14 @@ Informations pratiques vérifiées le 29 décembre 2026. Horaires, règles, prix
 [Jaguar ID Project : guide d’identification et de conduite, 9e édition (2025)](https://fliphtml5.com/xzzmw/npwo/LIVRO_2)
 
 [Mato Grosso do Sul : résolution Semade 8, la règle de l’État voisin (28/04/2015)](https://www.normasbrasil.com.br/norma/resolucao-8-2015-ms_284286.html)
+
+[IHU Unisinos : les règles de 2011, avec trois bateaux, 10 et 30 mètres (2011)](https://www.ihu.unisinos.br/noticias/501950-no-pantanal-pesquisadores-buscam-explicar-ataques-a-seres-humanos)
+
+[Estadão Mato Grosso : l’atelier de la Sema sur les nouvelles règles du parc (14/12/2026)](https://www.estadaomatogrosso.com.br/cidades/sema-discute-novas-regras-para-visitacao-ao-parque-encontro-das-aguas-no-pantanal/151961)
+
+[Gazeta de S. Paulo : entrée gratuite du parc (2026)](https://www.gazetasp.com.br/turismo/parque-estadual-encontro-das-aguas-oncas-pintadas/)
+
+[Agro é Fogo : les Guató et le feu de 2020 (15/03/2021)](https://agroefogo.org.br/blog/2021/03/15/territorio-guato-em-chamas-as-arvores-nao-tem-pra-onde-correr/)
 
 [Mongabay : étude sur le tourisme du jaguar (04/2025)](https://news.mongabay.com/short-article/2025/04/jaguar-tourism-in-brazils-pantanal-needs-new-rules-to-avoid-collapse-study/)
 

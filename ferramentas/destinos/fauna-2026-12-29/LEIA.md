@@ -14,7 +14,7 @@ Onças de Porto Jofre, chimpanzés de Gombe, lêmures de Andasibe. **Nada foi gr
 O molde é o de K'gari e dos guias de 27/12. Há seis seções a mais: Regras, O que levar, Povos, Exploradores (com links), Por perto e Perguntas. Usam só classes que o site já tem.
 
 ## Passos, na raiz do repositório
-1. **Segunda leitura** por quem não escreveu. Começar pelos itens "(b)" e "abrir a página e conferir" do `FONTES.md`, e pela segurança. Mudou algo? `python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py gerar` e depois `ler.py`. Tem de terminar em "TUDO CERTO".
+1. **Segunda leitura: feita em 29/12, ver `LEITURA.md`.** O roteiro era: por quem não escreveu, começar pelos itens "(b)" e "abrir a página e conferir" do `FONTES.md`, e pela segurança. Mudou algo? `python3 -B ferramentas/destinos/fauna-2026-12-29/gerar.py gerar` e depois `ler.py`. Tem de terminar em "TUDO CERTO".
 2. **Licença das fotos.** Pôr `consultas-commons.txt` e `consultas-extra.txt` em `ferramentas/buscar-commons/consultas.txt` (ver antes se ninguém está usando) e rodar o "Buscar Commons". Depois: `gerar.py fotos ferramentas/buscar-commons/resultados.json`. Só seguir com "ok" em todas. Olhar cada miniatura e acertar alt e legenda. Nunca cortar a cabeça do animal.
    - **Gombe:** a capa é de Kibale, em Uganda, e a legenda diz isso. Se aparecer foto livre de Gombe, trocar. O guia está sem galeria: pôr fotos em `D['galeria']`.
    - **Andasibe:** se a foto do indri falhar na licença ou tiver menos de 1600 px, escolher outra da categoria. Não usar camaleão na capa.
@@ -37,7 +37,9 @@ O molde é o de K'gari e dos guias de 27/12. Há seis seções a mais: Regras, O
 | Quando | O quê |
 |---|---|
 | No dia de publicar | ebola (ECDC, próxima atualização em 07/01/2027), entrada em Madagascar para quem passa por Nairóbi, avisos dos três países |
-| 01/01/2027 | visto de Madagascar |
+| 01/01/2027 | visto de Madagascar: ver se o visto eletrônico e o da chegada subiram |
+| janeiro de 2027 | entrada dos parques de Madagascar: o aumento está suspenso desde 10/11/2026 |
+| janeiro de 2027 | novas regras do Parque Estadual Encontro das Águas, em preparo pela Sema |
 | 05/01/2027 | ruas de Antananarivo |
 | março de 2027 | hospedagem de Gombe |
 | 01/07/2027 | tarifa da Tanapa |

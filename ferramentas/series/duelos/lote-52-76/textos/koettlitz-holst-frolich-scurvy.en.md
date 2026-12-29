@@ -1,7 +1,7 @@
 ---
 slug: koettlitz-holst-frolich-scurvy
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Koettlitz vs. Holst and Frølich: the cause of scurvy"
 pergunta: "Does scurvy come from bad food or from missing food?"
@@ -21,7 +21,7 @@ linha-do-tempo:
   - "1900: Jackson and Harley publish tests on monkeys and blame tainted meat"
   - "1902: in October scurvy appears on the Discovery, in Antarctica"
   - "1907: Holst and Frølich cause and cure the disease in guinea pigs"
-  - "1932: vitamin C is isolated"
+  - "1932: the acid Szent-Györgyi isolated in 1928 is shown to be vitamin C"
 imagens:
   - arquivo: "Discovery alongside Barrier.jpg"
     uso: "opening and card: the Discovery moored to the Antarctic ice, 1902"
@@ -72,7 +72,7 @@ He was right about the remedy. The order to eat fresh meat saved people, and it 
 
 The poison theory was costly all the same. It drew attention away from fresh vegetables, and the sledges went out with biscuit, tea and dried meat. Wilson, Scott and Shackleton came back with signs of scurvy from the march of 1902 to 1903.
 
-The Norwegian work got a cool reception, because the idea of a disease caused by lack was still new. Only around 1920 did almost everyone accept it. Vitamin C was isolated in 1932, and the Nobel Prize went to the Hungarian Albert Szent-Györgyi.
+The Norwegian work got a cool reception, because the idea of a disease caused by lack was still new. Only around 1920 did almost everyone accept it. The Hungarian Albert Szent-Györgyi isolated the substance in 1928. Only in 1932 was it shown to be vitamin C, and the Nobel Prize went to him.
 
 How much scurvy weighed in the deaths of Scott and his companions in 1912 is still debated.
 
@@ -96,6 +96,7 @@ How much scurvy weighed in the deaths of Scott and his companions in 1912 is sti
 - Holst and Frølich, the 1907 paper: [University of Helsinki, PDF](https://www.mv.helsinki.fi/home/hemila/History/NR_1974_273.pdf)
 - Two pioneers of Norwegian medicine: [Tidsskriftet, Norway](https://tidsskriftet.no/2002/06/merkesteiner-i-norsk-medisin/axel-holst-og-theodor-frolich-pionerer-i-bekjempelsen-av)
 - The discovery of vitamin C: [ChemistryViews](https://chemistryviews.org/?p=40595)
+- Szent-Györgyi, from 1928 to 1932: [EBSCO](https://ebsco.com/research-starters/history/szent-gyorgyi-discovers-vitamin-c)
 
 ## Internal links
 

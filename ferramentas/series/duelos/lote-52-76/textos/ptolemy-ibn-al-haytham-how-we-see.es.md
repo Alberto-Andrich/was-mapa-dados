@@ -1,7 +1,7 @@
 ---
 slug: ptolemy-ibn-al-haytham-how-we-see
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Ptolomeo contra Ibn al-Haytham: cómo vemos"
 pergunta: "¿El ojo lanza rayos o recibe luz?"

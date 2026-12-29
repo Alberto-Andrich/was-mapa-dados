@@ -1,7 +1,7 @@
 ---
 slug: cartailhac-sautuola-altamira
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cartailhac x Sautuola: quem pintou Altamira?"
 pergunta: "Gente da Idade da Pedra sabia pintar assim?"
@@ -67,7 +67,7 @@ Sautuola comparou. No chão da gruta havia ossos de bisonte, um bicho que sumira
 
 ## O que decidiu
 
-No congresso de Lisboa, em 1880, Vilanova convidou os colegas a conhecer a gruta. Não foram. Sautuola chegou a ser acusado de mandar pintar o teto. Morreu em 1888.
+No congresso de Lisboa, em 1880, Vilanova convidou os colegas a conhecer a gruta. Não foram. No ano seguinte, o engenheiro Édouard Harlé foi ver a gruta e também achou as pinturas recentes. Cartailhac publicou o parecer dele na sua revista. Sautuola chegou a ser acusado de mandar pintar o teto. Morreu em 1888.
 
 Depois as grutas da França começaram a falar. Em 1895, em La Mouthe, apareceram gravuras numa passagem que estava entupida de terra antiga. Vieram Pair-non-Pair, Combarelles, Font-de-Gaume. Em algumas, uma crosta de pedra cobria a tinta. Falsário nenhum faz isso.
 
@@ -79,7 +79,7 @@ Pediu perdão a María, já adulta. O pai dela não ouviu.
 
 O erro nasceu de uma ideia: que a arte progride em linha reta, do rabisco ao quadro. Altamira mostrou gente de mais de 14 mil anos atrás pintando com uma segurança que nos espanta. Algumas marcas da gruta passam de 35 mil anos.
 
-A desconfiança dos franceses tinha razão de ser. Fraudes existiam, e pedir prova é o ofício. O que não se perdoa é negar sem ir olhar.
+A desconfiança dos franceses tinha razão de ser. Fraudes existiam, e pedir prova é o ofício. O erro de Cartailhac foi negar durante vinte anos sem ir olhar.
 
 O que os bisontes queriam dizer, ninguém sabe. Já se falou em magia de caça, em religião, em histórias contadas no escuro. A gruta verdadeira hoje recebe pouquíssima gente, para que a respiração dos visitantes não apague a tinta. Quase todos veem uma cópia, ao lado.
 
@@ -102,6 +102,7 @@ O que os bisontes queriam dizer, ninguém sabe. Já se falou em magia de caça, 
 - Émile Cartailhac e Lisboa, 1880: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/emile-cartailhac/)
 - Breuil, Cartailhac e a aceitação da arte das grutas: [Bibnum](https://journals.openedition.org/bibnum/709)
 - O drama das pinturas de Altamira: [Artnet](https://news.artnet.com/art-world/the-hunt-altamira-cave-paintings-drama-2674323)
+- A idade das marcas mais antigas, 2012: [University of Bristol](https://bristol.ac.uk/news/2012/8560.html)
 
 ## Ligações internas
 

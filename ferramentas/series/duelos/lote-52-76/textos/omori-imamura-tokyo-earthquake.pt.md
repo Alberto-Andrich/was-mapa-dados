@@ -1,7 +1,7 @@
 ---
 slug: omori-imamura-tokyo-earthquake
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Omori x Imamura: o terremoto de Tóquio"
 pergunta: "Dá para avisar que um terremoto vem aí?"
@@ -44,7 +44,7 @@ Tóquio, 1º de setembro de 1923, dois minutos antes do meio-dia. As cozinhas es
 
 Ele conta os segundos, como aprendeu a fazer. A agulha do seu aparelho risca o papel cada vez mais longe, até sair da escala.
 
-Depois vem a fumaça. A água não chega, porque os canos se partiram. Imamura e os alunos correm a apagar o fogo no próprio prédio. Dezoito anos antes, ele tinha escrito que seria assim. O seu chefe, que o desmentira em público, está num navio, muito longe dali.
+Depois vem a fumaça. A água não chega, porque os canos se partiram. Imamura e os alunos correm a apagar o fogo no próprio prédio. Dezoito anos antes, ele tinha escrito que seria assim. O seu chefe, que o desmentira em público, está na Austrália, num congresso.
 
 ## Os dois lados
 
@@ -62,15 +62,15 @@ Imamura leu crônicas de séculos e viu que Tóquio, a antiga Edo, sofria um gra
 
 O terremoto veio dezoito anos depois do artigo, dentro do prazo que Imamura tinha dado. O fogo fez a maior parte do estrago. Morreram cerca de 105 mil pessoas.
 
-Omori estava na Austrália, num congresso. Voltou às pressas e adoeceu gravemente no navio. Tinha um tumor no cérebro. Chegou a Tóquio em outubro e morreu em 8 de novembro, com a cidade ainda em cinzas. Imamura herdou a cadeira que esperava havia mais de vinte anos.
+Em Sydney, Omori visitava uma estação de sismologia e viu a agulha registrar o terremoto da sua própria cidade. Voltou às pressas e adoeceu gravemente no navio. Tinha um tumor no cérebro. Chegou a Tóquio em outubro e morreu em 8 de novembro, com a cidade ainda em cinzas. Imamura herdou a cadeira que esperava havia mais de vinte anos.
 
 Cada um tinha um pedaço da razão, e o tamanho muda conforme a pergunta. Sobre o perigo e o que fazer, Imamura estava certo. Sobre o método, a crítica de Omori continua de pé: a média de poucos casos não permite dizer quando.
 
 ## O que sobrou da briga
 
-O sismólogo Robert Geller, que trabalhou na mesma universidade, reviu o caso em 2023. A sua conclusão é dura com a lenda: um acerto só pode ter sido sorte, e o prazo de Imamura ia até 1956.
+O sismólogo Robert Geller, que trabalhou na mesma universidade, reviu o caso em 2023. A sua conclusão é dura com a lenda: um acerto só pode ter sido sorte, e o prazo de Imamura ia até meados dos anos 1950.
 
-Imamura passou o resto da vida pedindo preparo. Apostou depois numa zona ao sul, a fossa de Nankai, e montou postos de medida com dinheiro do próprio bolso. O terremoto veio em 1944, durante a guerra, e pouca gente pôde se valer do aviso.
+Imamura passou o resto da vida pedindo preparo. Apostou depois numa zona ao sul, a fossa de Nankai, e montou postos de medida com dinheiro do próprio bolso. Dois grandes terremotos vieram ali, em 1944, durante a guerra, e em 1946, e pouca gente pôde se valer do aviso.
 
 Até hoje ninguém sabe prever dia e hora de um terremoto. Dá para dizer onde o risco é alto, fazer prédio que balança sem cair e cortar o gás em segundos. No Japão, 1º de setembro é o dia nacional de treinar para desastres.
 
@@ -92,6 +92,7 @@ Até hoje ninguém sabe prever dia e hora de um terremoto. Dá para dizer onde o
 - A história da sismologia no Japão: [Biblioteca Nacional da Dieta](https://www.ndl.go.jp/en/gallery/joten/141)
 - Vida de Imamura: [Biblioteca Nacional da Dieta, retratos](https://www.ndl.go.jp/portrait/e/datas/6506)
 - O alerta de 1905 e o aparelho fora da escala: [Risk Frontiers](https://riskfrontiers.com/?p=12282)
+- Os terremotos de 1944 e 1946 na fossa de Nankai: [Headquarters for Earthquake Research Promotion](https://www.hp1039.jishin.go.jp/eqchreng/7-2-1.htm)
 
 ## Ligações internas
 

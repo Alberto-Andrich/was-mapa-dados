@@ -1,7 +1,7 @@
 ---
 slug: barcroft-monge-life-at-altitude
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barcroft x Monge: viver nas alturas"
 pergunta: "Quem nasce na altitude vive com menos força?"
@@ -18,8 +18,8 @@ anos: "1921 a 1941"
 o-que-decidiu: "Medidas de esforço, sangue e genes, ainda em andamento"
 linha-do-tempo:
   - "1921: em novembro, a expedição de Barcroft parte para o Peru"
-  - "1923: sai o relatório, com a frase sobre as forças reduzidas"
-  - "1925: Monge descreve em Lima a doença crônica da altitude"
+  - "1923: sai o relatório da expedição"
+  - "1925: Barcroft publica o livro com a frase sobre as forças reduzidas; em Lima, Monge descreve a doença crônica da altitude"
   - "1927: ele leva uma expedição peruana aos Andes centrais"
   - "1931: nasce em Lima o instituto de biologia andina"
 imagens:
@@ -45,7 +45,7 @@ Lá fora, mineiros nascidos na serra saem de um poço com o minério nas costas.
 ### Joseph Barcroft
 **Falta oxigênio, e isso cobra o preço de todos. Quem mora no alto rende menos.**
 
-Barcroft não falava por preconceito de gabinete. Já tinha passado seis dias trancado numa câmara de vidro com pouco ar, para sentir na própria pele. O oxigênio cai com a altura, e sem ele o músculo e o cérebro trabalham menos. Era física. Se até os engenheiros mais fortes perdiam fôlego e se atrapalhavam nas contas, por que os outros escapariam? Escreveu que todos os moradores das grandes alturas tinham as forças do corpo e da mente reduzidas, e que o aclimatado era apenas o menos prejudicado.
+Barcroft não falava por preconceito de gabinete. Já tinha passado seis dias trancado numa câmara de vidro com pouco ar, para sentir na própria pele. O oxigênio cai com a altura, e sem ele o músculo e o cérebro trabalham menos. Era física. Se até os engenheiros mais fortes perdiam fôlego e se atrapalhavam nas contas, por que os outros escapariam? Num livro de 1925, escreveu que todos os moradores das grandes alturas tinham as forças do corpo e da mente reduzidas, e que o aclimatado era apenas o menos prejudicado.
 
 ### Carlos Monge Medrano
 **O homem dos Andes é feito para as alturas. Quem não se adapta é o visitante.**

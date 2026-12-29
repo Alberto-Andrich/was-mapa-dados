@@ -1,7 +1,7 @@
 ---
 slug: geoffroy-meckel-platypus-eggs
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Geoffroy x Meckel: o ovo do ornitorrinco"
 pergunta: "Um bicho que põe ovo pode dar leite?"
@@ -46,7 +46,7 @@ imagem-que-falta: "Cuidado: \"Johann Friedrich Meckel (1724–1774).jpg\" é o a
 
 *Cada um tinha um pedaço da razão · Paris, Halle e Queensland, Austrália · 1799 a 1884*
 
-Queensland, Austrália, 24 de agosto de 1884. William Caldwell, um inglês de 25 anos recém-saído de Cambridge, está há quatro meses à beira do rio Burnett. Com ele trabalham dezenas de aborígenes, que conhecem cada toca.
+Queensland, Austrália, 24 de agosto de 1884. William Caldwell, um escocês de 25 anos recém-saído de Cambridge, está há quatro meses à beira do rio Burnett. Com ele trabalham dezenas de aborígenes, que conhecem cada toca.
 
 Nesse dia ele atira numa fêmea de ornitorrinco. Um ovo já está no ninho. O outro ainda está dentro dela, pronto para sair.
 

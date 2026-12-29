@@ -1,7 +1,7 @@
 ---
 slug: millikan-compton-cosmic-rays
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Millikan contra Compton: qué son los rayos cósmicos"
 pergunta: "¿Lo que llega del espacio es luz o es materia?"
@@ -48,7 +48,7 @@ imagens:
 
 Alaska, mayo de 1932. Allen Carpé y Theodore Koven están en un glaciar del monte McKinley, el Denali de hoy. Han llevado una caja pesada con una esfera de acero dentro. Cuenta lo que cae del espacio.
 
-Es una de las ocho expediciones que Arthur Compton repartió por el mundo ese año. Otras miden en el Perú, la India, Sudáfrica, el Ártico.
+Es una de las ocho expediciones que Arthur Compton repartió por el mundo ese año (después habló de diez). Otras miden en el Perú, la India, Sudáfrica, el Ártico.
 
 Carpé y Koven no vuelven. Cayeron en el glaciar. Hallan el campamento con las anotaciones en orden. Sus medidas entran en la cuenta que va a resolver una pelea entre dos premios Nobel.
 
@@ -66,7 +66,7 @@ Compton pensó en el imán. La Tierra es un imán enorme, y un imán desvía lo 
 
 ## Qué lo decidió
 
-Compton viajó con su mujer y su hijo de 14 años, cargando la caja por cinco continentes. A fines de 1932 tenía cifras de decenas de estaciones. El dibujo era claro: menos rayos en el ecuador, más en las latitudes altas, y la diferencia crecía con la altura.
+Compton viajó con su mujer y su hijo de 14 años, y cargó la caja unos 80.000 kilómetros, de Hawái a Nueva Zelanda, el Perú y el norte de Canadá. A fines de 1932 tenía cifras de decenas de estaciones. El dibujo era claro: menos rayos en el ecuador, más en las latitudes altas, y la diferencia crecía con la altura.
 
 En diciembre, en Atlantic City, los dos hablaron el mismo día. La sala estaba llena de periodistas. Se despidieron sin apenas saludarse.
 
@@ -86,7 +86,7 @@ La terquedad de Millikan dio buenos aparatos, y su equipo halló en los rayos c�
 
 **Que un rayo cósmico es un rayo.** El nombre se quedó, pero son partículas. La palabra guarda la idea de quien perdió.
 
-**Que no hacen nada en nuestra vida.** Unos pocos atraviesan tu cuerpo cada segundo. Quien vuela mucho recibe más, y quien vaya a Marte tendrá que protegerse.
+**Que no hacen nada en nuestra vida.** Las partículas que sueltan en el aire atraviesan tu cuerpo todo el tiempo. Quien vuela mucho recibe más, y quien vaya a Marte tendrá que protegerse.
 
 ## Para seguir leyendo
 

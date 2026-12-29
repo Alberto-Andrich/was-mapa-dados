@@ -1,7 +1,7 @@
 ---
 slug: pettenkofer-koch-cholera
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Pettenkofer vs. Koch: what spreads cholera?"
 pergunta: "Does cholera come from water or from a city’s soil?"

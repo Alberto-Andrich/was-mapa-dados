@@ -1,7 +1,7 @@
 ---
 slug: keith-dart-taung-child
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Keith contre Dart : le berceau de l’humanité"
 pergunta: "L’humanité est-elle née en Afrique ?"
@@ -94,6 +94,7 @@ L’Afrique comme berceau a tenu bon. L’âge du crâne se discute encore, entr
 - Cent ans après, Keith et Piltdown: [University of Queensland](https://stories.uq.edu.au/contact-magazine/raymond-dart/index.html)
 - Robert Broom et le crâne de 1947: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/robert-broom)
 - L’adulte de Sterkfontein, article de 1936: [Time](https://time.com/archive/6892455/science-old-heads)
+- Les marques de l’aigle sur le crâne de Taung, 2007: [South African Journal of Science](https://www.scielo.org.za/j/sajs/a/VJnTgg74Wm6cKcw8yzRJ9dx/)
 
 ## Liens internes
 

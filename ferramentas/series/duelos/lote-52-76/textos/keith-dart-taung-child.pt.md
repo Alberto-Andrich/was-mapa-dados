@@ -1,7 +1,7 @@
 ---
 slug: keith-dart-taung-child
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Keith x Dart: o berço da humanidade"
 pergunta: "A humanidade nasceu na África?"
@@ -94,6 +94,7 @@ A África como berço ficou de pé. A idade do crânio ainda é discutida, com e
 - Cem anos do achado, Keith e Piltdown: [University of Queensland](https://stories.uq.edu.au/contact-magazine/raymond-dart/index.html)
 - Robert Broom e o crânio de 1947: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/robert-broom)
 - O adulto de Sterkfontein, notícia de 1936: [Time](https://time.com/archive/6892455/science-old-heads)
+- As marcas da águia no crânio de Taung, 2007: [South African Journal of Science](https://www.scielo.org.za/j/sajs/a/VJnTgg74Wm6cKcw8yzRJ9dx/)
 
 ## Ligações internas
 

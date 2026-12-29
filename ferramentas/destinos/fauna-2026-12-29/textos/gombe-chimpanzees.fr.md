@@ -8,13 +8,13 @@ Carte de l’aventure · Observation de la faune · Kigoma, Tanzanie · Afrique
 
 D’abord vient le cri, au loin, de l’autre côté de la vallée. Le guide s’arrête, écoute et change de sentier. Une heure plus tard, un chimpanzé traverse le chemin, s’assied et se met à manger comme si nous n’étions pas là. C’est dans cette forêt qu’en 1960 une jeune femme de 26 ans apprit à attendre.
 
-(foto: Chimpanzé oriental mâle adulte assis dans la forêt)
+(foto: Chimpanzé oriental mâle adulte dans la forêt de Kibale, en Ouganda)
 
 Un chimpanzé oriental, de la même sous-espèce qu’à Gombe, photographié à Kibale, en Ouganda. Photo : Giles Laurent, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg).
 
 Gombe se trouve dans l’ouest de la Tanzanie, à 26 km au nord de Kigoma. C’est l’un des plus petits parcs du pays : 35,69 km² de terre, des collines raides et des vallées boisées qui descendent jusqu’à la plage. Depuis 2015, il protège aussi 20,72 km² de lac. Ni route ni voiture. On arrive en bateau et on marche.
 
-Le parc est ouvert toute l’année, et nous n’avons trouvé aucun avis de fermeture le 29 décembre 2026. Le lodge du parc ferme en mars et avril. Deux nouveautés d’octobre changent le voyage : la Tanzanie exige désormais une assurance d’État et une déclaration de santé de tous les visiteurs. Voir plus bas.
+Le parc est ouvert toute l’année, et nous n’avons trouvé aucun avis de fermeture le 29 décembre 2026. Le lodge du parc ferme en mars et avril, parfois jusqu’en mai. Deux nouveautés d’octobre changent le voyage : la Tanzanie exige désormais une assurance d’État et une déclaration de santé de tous les visiteurs. Voir plus bas.
 
 Où
 
@@ -84,7 +84,7 @@ Fin d’après-midi · facile
 
 ### Plage et babouins
 
-Les babouins de Gombe se promènent sur la plage. Ne laissez pas de nourriture en vue. Demandez au guide où entrer dans le lac sans danger : le Tanganyika a des hippopotames et des crocodiles.
+Les babouins de Gombe se promènent sur la plage. Ne laissez pas de nourriture en vue. Mieux vaut ne pas se baigner : le lac a des hippopotames, des crocodiles et la bilharziose, une maladie qui s’attrape dans l’eau douce.
 
 ## Carte de la WAS
 
@@ -134,7 +134,7 @@ La porte d’entrée est Kigoma, et la fin du trajet se fait toujours par le lac
 
 ### Jusqu’à Kigoma
 
-Air Tanzania vole depuis Dar es Salaam en 2 h 20. Un guide de septembre parle de quatre à cinq vols par semaine, un site d’horaires d’un vol par jour. Vérifiez. Le train depuis Dar es Salaam met presque deux jours et part environ deux fois par semaine.
+Air Tanzania vole depuis Dar es Salaam en 2 h 20. Il y a de quatre à huit vols par semaine, selon les sources : vérifiez auprès de la compagnie. Le train depuis Dar es Salaam met presque deux jours et part environ deux fois par semaine.
 
 ### De Kigoma au parc
 
@@ -146,7 +146,7 @@ Dans le parc, il y a un camp de luxe et une maison du parc de six chambres simpl
 
 ## Coûts
 
-Les guides commerciaux de 2026 donnent le droit d’entrée de Gombe à 100 dollars par adulte pour 24 heures, ou 118 avec la taxe. C’est le plus cher des parcs du pays. Nous n’avons pas trouvé le tarif officiel 2026-2027 : demandez le montant par écrit. La marche, le guide, le bateau et le logement sont en plus. Un forfait de quatre jours pour deux personnes était annoncé en 2026 entre 1 760 et 2 090 dollars par personne.
+Le tarif de la Tanapa que citent les agences, pour 2023 à 2026, est de 100 dollars par adulte pour 24 heures, ou 118 avec la taxe. C’est le droit d’entrée le plus cher des parcs du pays. Nous n’avons pas trouvé le tarif officiel 2026-2027, et un guide publie déjà le prix en monnaie locale, 255 500 shillings : demandez le montant par écrit. Certaines agences disent que l’entrée comprend la marche, d’autres font payer un permis en plus. Demandez. Guide, bateau et logement sont en plus. Un forfait de quatre jours pour deux personnes était annoncé en 2026 entre 1 760 et 2 090 dollars par personne.
 
 Ajoutez l’assurance d’État, obligatoire depuis le 1er octobre 2026 : 44 dollars par adulte, valable 92 jours au plus, même si vous en avez déjà une. Si vous entrez d’abord par [Zanzibar](/destinations/zanzibar), vous achetez celle de l’archipel. Presque tout le monde a aussi besoin d’un visa. Voir [Tanzanie : visa et règles d’entrée](/travel-requirements-tanzania).
 
@@ -156,26 +156,26 @@ Les chimpanzés attrapent nos maladies. Parmi ceux que la maladie a tués à Gom
 
 - **Distance :** 10 mètres, toujours. Si un chimpanzé vient vers vous, reculez lentement, comme le guide l’indique.
 - **Durée :** une heure par jour, par groupes de six visiteurs au plus.
-- **Malade, on reste.** Toux, fièvre, grippe ou diarrhée : dites-le. Cela peut coûter la vie à l’un d’eux.
+- **Malade, on reste.** Toux, fièvre, grippe ou diarrhée : dites-le. Cela peut coûter la vie à l’un d’eux. N’y allez pas non plus si vous étiez dans une zone d’Ebola au cours des 21 derniers jours.
 - **Masque** près des animaux. Apportez les vôtres. Ne toussez pas dans leur direction et ne crachez pas par terre.
 - **Pas de nourriture.** Ne mangez pas près des animaux et ne leur offrez jamais rien.
 - **Pas de flash,** pas d’appel, pas d’imitation. Restez immobile et baissé.
-- **Âge :** 15 ans, selon les guides et le lodge du parc. Une fiche plus ancienne dit 12 : vérifiez si vous voyagez avec un adolescent.
+- **Âge :** 15 ans, selon le lodge du parc et la plupart des guides. Certaines règles publiées disent 12 : vérifiez si vous voyagez avec un adolescent.
 
 ## Sécurité
 
-- Les États-Unis ont ramené la Tanzanie au niveau 2, prudence accrue, le 16 octobre 2026. Ils citent la criminalité, le terrorisme, la santé et les troubles. Le Royaume-Uni ne déconseille que la bande de 20 km le long de Cabo Delgado, au sud, loin d’ici. Mais il cite Kigoma : des vols à main armée et des détournements de véhicules ont eu lieu dans la région et près du Burundi. Ne roulez que de jour.
-- Une grande épidémie d’Ebola touche la République démocratique du Congo, de l’autre côté du lac, avec des cas concentrés dans le nord-est de ce pays. Le centre européen de contrôle des maladies ne signalait aucun cas en Tanzanie le 23 décembre 2026. Chaque visiteur remplit une déclaration de santé sur le portail AfyaMsafiri et peut voir sa température contrôlée. Revérifiez la semaine du voyage.
-- Il faut un certificat de fièvre jaune si vous arrivez d’un pays à risque de transmission, comme le Brésil. Le paludisme est présent à Kigoma et partout sous 1 800 mètres : voyez un médecin des voyages. Le Royaume-Uni cite aussi la dengue, le choléra et la mpox. Ne buvez que de l’eau traitée.
+- Les États-Unis ont ramené la Tanzanie au niveau 2, prudence accrue, le 16 octobre 2026. Ils citent la criminalité, le terrorisme, la santé, les troubles et le risque pour les gays et les lesbiennes : les relations entre personnes du même sexe y sont punies par la loi. Le Royaume-Uni ne déconseille que la bande de 20 km le long de Cabo Delgado, au sud, loin d’ici. Mais il cite Kigoma : des vols à main armée et des détournements de véhicules ont eu lieu dans la région et près du Burundi. Ne roulez que de jour.
+- La République démocratique du Congo, de l’autre côté du lac, connaît la plus grande épidémie d’Ebola de son histoire : 13 759 cas confirmés et 6 917 morts au 21 décembre 2026. Presque tous se trouvent dans le nord-est du pays. Le Sud-Kivu, qui borde le lac, a eu trois cas, aucun depuis mai. La Tanzanie n’en a enregistré aucun. Chaque visiteur remplit une déclaration de santé sur le portail AfyaMsafiri et passe un contrôle de température. Ne traversez pas le lac vers le Congo : beaucoup de pays refusent ou mettent en quarantaine ceux qui y ont séjourné dans les 21 derniers jours. Revérifiez la semaine du voyage.
+- Il faut un certificat de fièvre jaune si vous arrivez d’un pays à risque de transmission, comme le Brésil, ou si vous passez plus de 12 heures en transit dans un de ces pays, comme le Kenya ou l’Éthiopie. Le paludisme est présent à Kigoma et partout sous 1 800 mètres : voyez un médecin des voyages. Le Royaume-Uni cite aussi la dengue, le choléra et la mpox. Ne buvez que de l’eau traitée.
 - Les soins sont limités hors de Dar es Salaam et d’Arusha, et l’hôpital demande souvent un paiement d’avance. Depuis Gombe, toute urgence commence par un bateau. Prenez une assurance avec évacuation aérienne, en plus de l’obligatoire.
-- Le lac change d’humeur. Partez tôt, mettez le gilet et refusez un bateau trop chargé. Sur le sentier, pantalon long : il y a de vraies montées, de la chaleur et des fourmis.
+- Le vent lève des vagues sur le lac sans prévenir. En 2026, des bateaux de la région de Kigoma ont coulé, avec des morts, en mars et en septembre. Partez tôt, mettez le gilet et refusez un bateau trop chargé. Mieux vaut une vedette réservée auprès du parc ou de l’hôtel. Sur le sentier, pantalon long : il y a de vraies montées, de la chaleur et des fourmis.
 
 ## Quoi emporter
 
 - Chaussures de marche déjà faites, avec une bonne semelle
 - Pantalon et chemise longs, légers, de couleur neutre
 - Plusieurs masques chirurgicaux
-- Veste de pluie et sac étanche pour le bateau
+- Veste de pluie et sac étanche pour le bateau. Pas de sac plastique : c’est interdit et repris à l’arrivée
 - Répulsif, antipaludique prescrit, filtre ou pastilles pour l’eau
 - Jumelles et appareil photo sans flash
 - Certificat de fièvre jaune si nécessaire, reçu de l’assurance et code de la déclaration de santé
@@ -231,7 +231,7 @@ Ceux qui ont longé cette côte, de la caravane de 1858 à une recherche qui ne 
 
 ## À proximité et lieux semblables
 
-Dans le même pays, ou avec les mêmes cousins.
+Dans le même pays, ou avec d’autres grands singes.
 
 [Ouganda  Gorilles de Bwindi  L’autre grande marche vers nos plus proches parents.  Découvrir ›](/destinations/bwindi-mountain-gorillas)[Rwanda  Parc national des Volcans  Les gorilles qu’étudia Dian Fossey.  Découvrir ›](/destinations/volcanoes-national-park)[Tanzanie  Serengeti  La migration, pour réunir forêt et savane.  Découvrir ›](/destinations/serengeti-national-park)[Tanzanie  Ngorongoro  Le cratère plein d’animaux, au nord du pays.  Découvrir ›](/destinations/ngorongoro-crater)[Côte d’Ivoire  Taï  Des chimpanzés qui cassent des noix avec des pierres. Lisez l’avis aux voyageurs.  Découvrir ›](/destinations/tai-national-park)
 
@@ -255,7 +255,7 @@ Gombe est plus petit, plus près d’une ville et porte l’histoire de Jane Goo
 
 ### L’épidémie d’Ebola empêche-t-elle le voyage ?
 
-En décembre 2026, non, mais il y a des contrôles à l’arrivée. Relisez l’avis officiel avant d’acheter et la semaine du départ.
+En décembre 2026, non : la Tanzanie n’a pas de cas, mais elle contrôle toutes les arrivées. Relisez l’avis officiel avant d’acheter et la semaine du départ.
 
 ### Mon assurance voyage suffit-elle ?
 
@@ -277,9 +277,9 @@ Informations pratiques vérifiées le 29 décembre 2026. Horaires, règles, prix
 
 [Mbali Mbali Gombe : âge minimum et durée de la visite](https://wetu.com/iBrochure/en/Information/24062/mbali_mbali_gombe/Activities)
 
-[SafariGo : droits d’entrée des parcs de Tanzanie en 2026 (2026)](https://www.safarigo.com/guide/452)
+[Get Safari Tours : tarifs de la Tanapa, taxes comprises (11/2026)](https://www.getsafaritours.com/tanzania/guides/tanzania-park-fees)
 
-[SafariFind : droits, taxes comprises (2026)](https://safarifind.com/blog/tanzania-national-park-fees-availability-2026)
+[Nobu Safaris : tarif en shillings, juillet 2026 à juin 2027 (10/2026)](https://nobusafaris.com/guides/park-fees)
 
 [SafariBookings : forfait de quatre jours, prix 2026 (2026)](https://www.safaribookings.com/rates/t42788)
 
@@ -295,9 +295,17 @@ Informations pratiques vérifiées le 29 décembre 2026. Horaires, règles, prix
 
 [VisasNews : déclaration de santé pour tous (17/10/2026)](https://visasnews.com/?p=40772)
 
-[ECDC : épidémie d’Ebola de 2026 (23/12/2026)](https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda)
+[ECDC : épidémie d’Ebola de 2026 (23/12/2026)](https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026)
+
+[CDC : situation d’Ebola par province (12/2026)](https://www.cdc.gov/ebola/situation-summary/index.html)
 
 [CDC Yellow Book 2026 : fièvre jaune et paludisme par pays](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/yellow-fever-vaccine-and-malaria-prevention-information-by-country.html)
+
+[CDC Yellow Book : bilharziose dans le lac Tanganyika](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/schistosomiasis.html)
+
+[Al Jazeera : le naufrage de septembre sur le lac (25/09/2026)](https://www.aljazeera.com/news/2026/9/25/at-least-41-die-as-boat-capsizes-in-drcs-lake-tanganyika)
+
+[Gouvernement du Royaume-Uni : lois locales et sacs plastique (30/10/2026)](https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security)
 
 [Jane Goodall Institute : vie de Jane Goodall, 1934 à 2025 (10/2025)](https://janegoodall.org/?p=24571)
 

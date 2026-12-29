@@ -1,7 +1,7 @@
 ---
 slug: airy-scoresby-iron-ship-compass
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Airy vs. Scoresby: the compass on an iron ship"
 pergunta: "Can you trust a compass on an iron ship?"
@@ -57,7 +57,7 @@ More than 300 people die. The compasses had been corrected with magnets before s
 ### George Airy
 **The hull’s error can be measured and cancelled with magnets, in port.**
 
-Airy solved a problem that seemed to have no way out. An iron hull is a giant magnet. As the ship turns, the needle strays to one side or the other. In 1838 he studied an iron steamer, measured everything and showed that the error follows a rule. With magnets and pieces of soft iron placed near the compass, almost all of it could be cancelled. The method was cheap and simple, and the merchant fleet took it up. Without it, he said, an iron ship should not even leave port.
+Airy solved a problem that seemed to have no way out. An iron hull is a giant magnet. As the ship turns, the needle strays to one side or the other. In 1838 he studied an iron steamer, measured everything and showed that the error follows a rule. With magnets and pieces of soft iron placed near the compass, almost all of it could be cancelled. The method was cheap and simple, and the merchant fleet took it up.
 
 ### William Scoresby
 **The sea shakes the hull and changes its magnetism. Yesterday’s magnet misleads tomorrow.**
@@ -86,7 +86,7 @@ Steel ships still carry a magnetic compass, with magnets, soft iron and a table 
 
 **That a compass points north anywhere.** It obeys the Earth’s field and any iron that happens to be near.
 
-**That Scoresby was just a curious clergyman.** He charted Greenland, studied snowflakes and made better magnets than the Navy’s before he took orders.
+**That Scoresby was just a curious clergyman.** Before he took orders he charted Greenland and studied snowflakes. Later, as a clergyman, he built a better compass needle, which the Navy was slow to acknowledge.
 
 ## Read on
 
@@ -101,6 +101,7 @@ Steel ships still carry a magnetic compass, with magnets, soft iron and a table 
 - The loss of the Tayleur: [University of Liverpool](https://www.liverpool.ac.uk/%7ecmi/books/emigrant/tayleur.html)
 - William Thomson applies Airy’s method, 1878: [Nature, PDF](https://www.nature.com/articles/017331a0.pdf)
 - Airy’s papers on the compass: [Cambridge University Library](https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/98880)
+- Scoresby’s needles and the Admiralty: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6527949/)
 
 ## Internal links
 

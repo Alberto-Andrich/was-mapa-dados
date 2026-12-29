@@ -1,7 +1,7 @@
 ---
 slug: gutenberg-lehmann-earths-core
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Gutenberg x Inge Lehmann: o centro da Terra"
 pergunta: "O que existe no centro da Terra?"
@@ -45,7 +45,7 @@ Copenhague, um domingo de sol nos anos 1930. Inge Lehmann está no jardim de cas
 
 Cada cartão traz a hora em que uma onda de terremoto chegou a algum canto do mundo. Não há computador. Há lápis, paciência e uma cabeça treinada em matemática.
 
-Um primo mais novo, que conta a cena, vê Inge mexer nos cartões de um lado para o outro. Ela procura a causa de um sinal que apareceu onde não devia aparecer nada.
+Um parente mais novo, que conta a cena, vê Inge mexer nos cartões de um lado para o outro. Ela procura a causa de um sinal que apareceu onde não devia aparecer nada.
 
 ## Os dois lados
 
@@ -73,7 +73,7 @@ A Terra que ele mediu continua valendo. A borda do núcleo líquido leva o seu n
 
 Lehmann dizia ter sido, por um quarto de século, a única pessoa da sismologia no seu país. Trabalhava muitas vezes sem ajudante. Contava a um sobrinho que era preciso competir com muitos homens incompetentes. Aposentada, foi pesquisar nos Estados Unidos e viveu até os 104 anos.
 
-Que o núcleo interno é sólido, ela sugeriu com cautela. A certeza veio aos poucos, e a confirmação da fronteira só por volta de 1970. É uma bola de ferro quente, espremida pela pressão, quase do tamanho de Plutão.
+Que o núcleo interno é sólido, ela sugeriu com cautela. A certeza veio aos poucos, e a confirmação da fronteira só por volta de 1970. É uma bola de ferro quente, espremida pela pressão, pouco maior que Plutão.
 
 Se ela gira um pouco diferente do resto da Terra, e quando se formou, os cientistas ainda discutem, com terremotos novos e os mesmos cartões, agora digitais.
 

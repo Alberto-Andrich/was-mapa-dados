@@ -1,7 +1,7 @@
 ---
 slug: geoffroy-meckel-platypus-eggs
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Geoffroy contra Meckel: el huevo del ornitorrinco"
 pergunta: "¿Un animal que pone huevos puede dar leche?"
@@ -46,7 +46,7 @@ imagem-que-falta: "Cuidado: \"Johann Friedrich Meckel (1724–1774).jpg\" es el 
 
 *Cada uno tenía parte de razón · París, Halle y Queensland, Australia · 1799 a 1884*
 
-Queensland, Australia, 24 de agosto de 1884. William Caldwell, un inglés de 25 años recién salido de Cambridge, lleva cuatro meses junto al río Burnett. Con él trabajan decenas de aborígenes que conocen cada madriguera.
+Queensland, Australia, 24 de agosto de 1884. William Caldwell, un escocés de 25 años recién salido de Cambridge, lleva cuatro meses junto al río Burnett. Con él trabajan decenas de aborígenes que conocen cada madriguera.
 
 Ese día dispara a una hembra de ornitorrinco. Un huevo ya está en el nido. El otro sigue dentro de ella, listo para salir.
 

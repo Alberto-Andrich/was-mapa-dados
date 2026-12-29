@@ -1,7 +1,7 @@
 ---
 slug: barcroft-monge-life-at-altitude
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barcroft contra Monge: vivir en las alturas"
 pergunta: "¿Quien nace en la altura vive con menos fuerza?"
@@ -18,8 +18,8 @@ anos: "1921 a 1941"
 o-que-decidiu: "Medidas de esfuerzo, sangre y genes, todavía en marcha"
 linha-do-tempo:
   - "1921: en noviembre, la expedición de Barcroft parte hacia el Perú"
-  - "1923: sale el informe, con la frase sobre las fuerzas reducidas"
-  - "1925: Monge describe en Lima la enfermedad crónica de la altura"
+  - "1923: sale el informe de la expedición"
+  - "1925: Barcroft publica el libro con la frase sobre las fuerzas reducidas; en Lima, Monge describe la enfermedad crónica de la altura"
   - "1927: lleva una expedición peruana a los Andes centrales"
   - "1931: nace en Lima el instituto de biología andina"
 imagens:
@@ -45,7 +45,7 @@ Fuera, mineros nacidos en la sierra salen de un pozo con el mineral a la espalda
 ### Joseph Barcroft
 **Falta oxígeno, y todos lo pagan. Quien vive en lo alto rinde menos.**
 
-Barcroft no hablaba por prejuicio de gabinete. Ya había pasado seis días encerrado en una cámara de vidrio con poco aire, para sentirlo en carne propia. El oxígeno baja con la altura, y sin él el músculo y el cerebro trabajan menos. Era física. Si hasta los ingenieros más fuertes perdían el aliento y se enredaban en las cuentas, ¿por qué escaparían los demás? Escribió que todos los habitantes de las grandes alturas tenían mermadas las fuerzas del cuerpo y de la mente, y que el aclimatado era solo el menos perjudicado.
+Barcroft no hablaba por prejuicio de gabinete. Ya había pasado seis días encerrado en una cámara de vidrio con poco aire, para sentirlo en carne propia. El oxígeno baja con la altura, y sin él el músculo y el cerebro trabajan menos. Era física. Si hasta los ingenieros más fuertes perdían el aliento y se enredaban en las cuentas, ¿por qué escaparían los demás? En un libro de 1925 escribió que todos los habitantes de las grandes alturas tenían mermadas las fuerzas del cuerpo y de la mente, y que el aclimatado era solo el menos perjudicado.
 
 ### Carlos Monge Medrano
 **El hombre de los Andes está hecho para la altura. Quien no se adapta es el visitante.**

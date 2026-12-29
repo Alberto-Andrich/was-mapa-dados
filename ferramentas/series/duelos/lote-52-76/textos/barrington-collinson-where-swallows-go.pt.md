@@ -1,7 +1,7 @@
 ---
 slug: barrington-collinson-where-swallows-go
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barrington x Collinson: para onde vão as andorinhas"
 pergunta: "As andorinhas viajam ou dormem no inverno?"
@@ -83,7 +83,7 @@ Como a ave acha o caminho ainda é estudado. Ela usa o Sol, as estrelas e o camp
 
 **Que a ideia do sono debaixo da água era coisa de ignorante.** Aristóteles falou de aves escondidas em buracos, e Lineu aceitava a história do lago.
 
-**Que o anel de 1912 foi posto num filhote.** As fontes não combinam: umas dizem filhote, outras, uma ave adulta que fazia ninho ali.
+**Que o anel de 1912 foi posto num filhote.** As fontes não combinam. Páginas de hoje falam em filhote. Uma notícia de jornal de março de 1913, poucos meses depois do achado, fala em ave adulta.
 
 ## Para ir mais longe
 
@@ -99,6 +99,7 @@ Como a ave acha o caminho ainda é estudado. Ela usa o Sol, as estrelas e o camp
 - A cegonha da flecha: [Country Life](https://countrylife.co.uk/nature/curious-questions-stork-spear-neck-solve-mystery-migration-birds-210144)
 - O anel de 1912: [British Trust for Ornithology](https://bto.org/node/55968)
 - O anel B830 e a rota das andorinhas: [Game & Wildlife Conservation Trust](https://gwct.org.uk/wildlife/species-of-the-month/2018/swallow/)
+- A notícia do anel, jornal Dominion, 29 de março de 1913: [National Library of New Zealand](https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7)
 
 ## Ligações internas
 

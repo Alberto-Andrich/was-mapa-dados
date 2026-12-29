@@ -1,7 +1,7 @@
 ---
 slug: keith-dart-taung-child
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Keith contra Dart: la cuna de la humanidad"
 pergunta: "¿La humanidad nació en África?"
@@ -94,6 +94,7 @@ Dart también exageró después. Imaginó a los australopitecos como cazadores f
 - Cien años del hallazgo, Keith y Piltdown: [University of Queensland](https://stories.uq.edu.au/contact-magazine/raymond-dart/index.html)
 - Robert Broom y el cráneo de 1947: [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/robert-broom)
 - El adulto de Sterkfontein, noticia de 1936: [Time](https://time.com/archive/6892455/science-old-heads)
+- Las marcas del águila en el cráneo de Taung, 2007: [South African Journal of Science](https://www.scielo.org.za/j/sajs/a/VJnTgg74Wm6cKcw8yzRJ9dx/)
 
 ## Enlaces internos
 

@@ -1,7 +1,7 @@
 ---
 slug: russell-payne-what-stars-are-made-of
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Russell x Cecilia Payne: do que são feitas as estrelas"
 pergunta: "O Sol é feito da mesma coisa que a Terra?"

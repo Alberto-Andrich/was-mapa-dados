@@ -1,7 +1,7 @@
 ---
 slug: simpson-callendar-warming-air
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Simpson contre Callendar : l’air se réchauffe-t-il ?"
 pergunta: "Brûler du charbon peut-il changer le climat de la Terre ?"

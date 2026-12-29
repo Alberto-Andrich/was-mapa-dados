@@ -1,7 +1,7 @@
 ---
 slug: airy-scoresby-iron-ship-compass
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Airy x Scoresby: a bússola no navio de ferro"
 pergunta: "Dá para confiar na bússola de um navio de ferro?"
@@ -57,7 +57,7 @@ Morrem mais de 300 pessoas. As bússolas tinham sido corrigidas com ímãs antes
 ### George Airy
 **O erro do casco pode ser medido e anulado com ímãs, no próprio porto.**
 
-Airy resolveu um problema que parecia sem saída. Um casco de ferro é um ímã gigante. Conforme o navio gira, a agulha se desvia para um lado ou para outro. Em 1838, ele estudou um vapor de ferro, mediu tudo e mostrou que o desvio segue uma regra. Com ímãs e pedaços de ferro mole postos perto da bússola, dava para anular quase todo o erro. O método era barato e simples, e a marinha mercante adotou. Sem ele, dizia, navio de ferro nem devia sair do porto.
+Airy resolveu um problema que parecia sem saída. Um casco de ferro é um ímã gigante. Conforme o navio gira, a agulha se desvia para um lado ou para outro. Em 1838, ele estudou um vapor de ferro, mediu tudo e mostrou que o desvio segue uma regra. Com ímãs e pedaços de ferro mole postos perto da bússola, dava para anular quase todo o erro. O método era barato e simples, e a marinha mercante adotou.
 
 ### William Scoresby
 **O mar sacode o casco e muda o seu magnetismo. O ímã de ontem engana amanhã.**
@@ -86,7 +86,7 @@ Navio de aço ainda leva bússola magnética, com ímãs, ferro mole e uma tabel
 
 **Que a bússola aponta para o norte em qualquer lugar.** Ela obedece ao campo da Terra e a todo ferro que estiver por perto.
 
-**Que Scoresby era só um pastor curioso.** Ele desenhou mapas da Groenlândia, estudou flocos de neve e fez ímãs melhores que os da Marinha antes de virar pastor.
+**Que Scoresby era só um pastor curioso.** Antes de virar pastor, ele desenhou mapas da Groenlândia e estudou flocos de neve. Depois, já pastor, criou uma agulha de bússola melhor, que a Marinha demorou a reconhecer.
 
 ## Para ir mais longe
 
@@ -101,6 +101,7 @@ Navio de aço ainda leva bússola magnética, com ímãs, ferro mole e uma tabel
 - A perda do Tayleur: [University of Liverpool](https://www.liverpool.ac.uk/%7ecmi/books/emigrant/tayleur.html)
 - William Thomson aplica o método de Airy, 1878: [Nature, PDF](https://www.nature.com/articles/017331a0.pdf)
 - Os papéis de Airy sobre a bússola: [Cambridge University Library](https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/98880)
+- As agulhas de Scoresby e a Marinha: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6527949/)
 
 ## Ligações internas
 

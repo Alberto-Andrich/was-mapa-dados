@@ -1,7 +1,7 @@
 ---
 slug: barrington-collinson-where-swallows-go
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barrington vs. Collinson: where swallows go"
 pergunta: "Do swallows travel or sleep through the winter?"
@@ -83,7 +83,7 @@ How the bird finds its way is still being studied. It uses the Sun, the stars an
 
 **That the idea of sleeping under water was for the ignorant.** Aristotle spoke of birds hidden in holes, and Linnaeus accepted the story of the lake.
 
-**That the ring of 1912 had been put on a chick.** The sources disagree: some say a chick, others an adult nesting there.
+**That the ring of 1912 had been put on a chick.** The sources disagree. Pages written today say a chick. A newspaper report of March 1913, only months after the find, says an adult bird.
 
 ## Read on
 
@@ -99,6 +99,7 @@ How the bird finds its way is still being studied. It uses the Sun, the stars an
 - The arrow stork: [Country Life](https://countrylife.co.uk/nature/curious-questions-stork-spear-neck-solve-mystery-migration-birds-210144)
 - The ring of 1912: [British Trust for Ornithology](https://bto.org/node/55968)
 - Ring B830 and the swallows’ route: [Game & Wildlife Conservation Trust](https://gwct.org.uk/wildlife/species-of-the-month/2018/swallow/)
+- The ring in the news, Dominion newspaper, 29 March 1913: [National Library of New Zealand](https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7)
 
 ## Internal links
 

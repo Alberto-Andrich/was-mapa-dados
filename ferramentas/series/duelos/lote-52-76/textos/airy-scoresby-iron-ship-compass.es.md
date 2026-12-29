@@ -1,7 +1,7 @@
 ---
 slug: airy-scoresby-iron-ship-compass
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Airy contra Scoresby: la brújula en el barco de hierro"
 pergunta: "¿Se puede confiar en la brújula de un barco de hierro?"
@@ -57,7 +57,7 @@ Mueren más de 300 personas. Las brújulas se habían corregido con imanes antes
 ### George Airy
 **El error del casco se puede medir y anular con imanes, en el mismo puerto.**
 
-Airy resolvió un problema que parecía sin salida. Un casco de hierro es un imán gigante. Según gira el barco, la aguja se desvía a un lado o a otro. En 1838 estudió un vapor de hierro, lo midió todo y mostró que el desvío sigue una regla. Con imanes y piezas de hierro dulce puestas cerca de la brújula se podía anular casi todo el error. El método era barato y sencillo, y la marina mercante lo adoptó. Sin él, decía, un barco de hierro no debía ni salir del puerto.
+Airy resolvió un problema que parecía sin salida. Un casco de hierro es un imán gigante. Según gira el barco, la aguja se desvía a un lado o a otro. En 1838 estudió un vapor de hierro, lo midió todo y mostró que el desvío sigue una regla. Con imanes y piezas de hierro dulce puestas cerca de la brújula se podía anular casi todo el error. El método era barato y sencillo, y la marina mercante lo adoptó.
 
 ### William Scoresby
 **El mar sacude el casco y cambia su magnetismo. El imán de ayer engaña mañana.**
@@ -86,7 +86,7 @@ Los barcos de acero todavía llevan brújula magnética, con imanes, hierro dulc
 
 **Que la brújula apunta al norte en cualquier lugar.** Obedece al campo de la Tierra y a todo hierro que tenga cerca.
 
-**Que Scoresby era solo un pastor curioso.** Trazó mapas de Groenlandia, estudió copos de nieve e hizo mejores imanes que los de la Marina antes de ser pastor.
+**Que Scoresby era solo un pastor curioso.** Antes de ser pastor trazó mapas de Groenlandia y estudió copos de nieve. Después, ya pastor, creó una aguja de brújula mejor, que la Marina tardó en reconocer.
 
 ## Para seguir leyendo
 
@@ -101,6 +101,7 @@ Los barcos de acero todavía llevan brújula magnética, con imanes, hierro dulc
 - La pérdida del Tayleur: [University of Liverpool](https://www.liverpool.ac.uk/%7ecmi/books/emigrant/tayleur.html)
 - William Thomson aplica el método de Airy, 1878: [Nature, PDF](https://www.nature.com/articles/017331a0.pdf)
 - Los papeles de Airy sobre la brújula: [Cambridge University Library](https://archivesearch.lib.cam.ac.uk/repositories/2/archival_objects/98880)
+- Las agujas de Scoresby y la Marina: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC6527949/)
 
 ## Enlaces internos
 

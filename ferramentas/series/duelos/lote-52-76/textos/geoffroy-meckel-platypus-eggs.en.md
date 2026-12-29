@@ -1,7 +1,7 @@
 ---
 slug: geoffroy-meckel-platypus-eggs
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Geoffroy vs. Meckel: the platypus egg"
 pergunta: "Can an animal that lays eggs give milk?"
@@ -46,7 +46,7 @@ imagem-que-falta: "Take care: \"Johann Friedrich Meckel (1724–1774).jpg\" is t
 
 *Each was partly right · Paris, Halle and Queensland, Australia · 1799 to 1884*
 
-Queensland, Australia, 24 August 1884. William Caldwell, an Englishman of 25 fresh from Cambridge, has spent four months beside the Burnett River. Dozens of Aboriginal people, who know every burrow, are working with him.
+Queensland, Australia, 24 August 1884. William Caldwell, a Scotsman of 25 fresh from Cambridge, has spent four months beside the Burnett River. Dozens of Aboriginal people, who know every burrow, are working with him.
 
 That day he shoots a female platypus. One egg is already in the nest. The other is still inside her, ready to be laid.
 

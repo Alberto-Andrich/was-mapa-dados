@@ -1,7 +1,7 @@
 ---
 slug: reiche-hawkins-nazca-lines
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Reiche contre Hawkins : les lignes de Nazca, un calendrier ?"
 pergunta: "Les lignes de Nazca marquent-elles le ciel ?"
@@ -18,7 +18,7 @@ anos: "1941 à aujourd’hui"
 o-que-decidiu: "Un ordinateur, des milliers de lignes mesurées et ce que les gens de Nazca ont laissé au sol"
 linha-do-tempo:
   - "1926 : le Péruvien Toribio Mejía Xesspe étudie les lignes à pied"
-  - "1941 : en juin, Paul Kosok voit le Soleil se coucher au bout d’une ligne ; Reiche commence à mesurer"
+  - "1941 : en juin, Paul Kosok voit le Soleil se coucher au bout d’une ligne ; Reiche l’aide et, à partir de 1946, cartographie les figures"
   - "1949 : elle publie Le Mystère du désert"
   - "1968 : Hawkins teste les lignes avec un ordinateur"
   - "1994 : l’Unesco inscrit les lignes au patrimoine mondial"
@@ -43,9 +43,9 @@ imagem-que-falta: "Portraits de Reiche et de Hawkins : aucune étiquette lue."
 
 Désert de Nazca, 1946. Une femme mince balaie le sol. Derrière elle, une bande claire apparaît entre les pierres sombres. Elle use tant de balais que les villageois la prennent pour une sorcière.
 
-Maria Reiche mesure tout au ruban et à la boussole. Elle dort dans une pièce d’adobe, sans lumière. Son balai a déjà fait surgir un singe et une araignée grands comme des terrains de football.
+Maria Reiche mesure tout au ruban et à la boussole. Elle dort dans une pièce d’adobe, sans lumière. Son balai a déjà fait surgir un singe d’environ quatre-vingt-dix mètres et une araignée de près de cinquante.
 
-Cinq ans plus tôt, l’historien Paul Kosok se trouvait là à la fin d’un jour de juin, le plus court de l’année. Il vit le Soleil se coucher juste au bout d’une ligne. Tous deux en tirèrent la même conclusion.
+Cinq ans plus tôt, l’historien Paul Kosok se trouvait là à la fin d’un jour de juin, l’un des plus courts de l’année. Il vit le Soleil se coucher juste au bout d’une ligne. Tous deux en tirèrent la même conclusion.
 
 ## Les deux camps
 
@@ -61,7 +61,7 @@ Hawkins était devenu célèbre en soumettant Stonehenge à un ordinateur et en 
 
 ## Ce qui a tranché
 
-Comme calendrier complet, l’idée de Reiche ne passa pas l’épreuve. Hawkins trouva environ une ligne sur cinq alignée sur le Soleil ou la Lune, à peu près ce que ferait la chance. Des critiques dirent qu’il avait regardé peu de lignes. En 2021, une équipe refit l’essai avec 2 308. Seules 4 sur 100 environ visent les jours importants du Soleil.
+Comme calendrier complet, l’idée de Reiche ne passa pas l’épreuve. Hawkins trouva environ une ligne sur cinq alignée sur le Soleil ou la Lune, à peu près ce que ferait la chance. Des critiques dirent qu’il avait regardé peu de lignes. En 2021, une équipe refit l’essai avec 2 308. Certaines visent bien le Soleil et des étoiles brillantes, mais trop peu pour former un calendrier.
 
 Cela dit ce qu’elles ne sont pas. À quoi elles servaient reste ouvert.
 
@@ -95,6 +95,7 @@ Que faut-il pour trancher ? Mieux dater chaque ligne, car elles furent tracées 
 - Maria Reiche et le balai: [arXiv, PDF](https://arxiv.org/pdf/1210.1170)
 - Le test de Hawkins: [Encyclopedia.com](https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/nazca-lines)
 - Le hasard et les directions: [EBSCO](https://ebsco.com/research-starters/anthropology/nasca-lines)
+- La taille des figures: [New World Encyclopedia](https://www.newworldencyclopedia.org/entry/Nazca_lines)
 
 ## Liens internes
 

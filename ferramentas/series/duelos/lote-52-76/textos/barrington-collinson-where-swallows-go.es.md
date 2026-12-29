@@ -1,7 +1,7 @@
 ---
 slug: barrington-collinson-where-swallows-go
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barrington contra Collinson: adónde van las golondrinas"
 pergunta: "¿Las golondrinas viajan o duermen en invierno?"
@@ -83,7 +83,7 @@ Cómo encuentra el ave su camino todavía se estudia. Usa el Sol, las estrellas 
 
 **Que la idea del sueño bajo el agua era cosa de ignorantes.** Aristóteles habló de aves escondidas en agujeros, y Linneo aceptaba la historia del lago.
 
-**Que el anillo de 1912 se puso a un pollo.** Las fuentes no coinciden: unas dicen un pollo, otras un ave adulta que anidaba allí.
+**Que el anillo de 1912 se puso a un pollo.** Las fuentes no coinciden. Páginas de hoy hablan de un pollo. Una noticia de prensa de marzo de 1913, pocos meses después del hallazgo, habla de un ave adulta.
 
 ## Para seguir leyendo
 
@@ -99,6 +99,7 @@ Cómo encuentra el ave su camino todavía se estudia. Usa el Sol, las estrellas 
 - La cigüeña de la flecha: [Country Life](https://countrylife.co.uk/nature/curious-questions-stork-spear-neck-solve-mystery-migration-birds-210144)
 - El anillo de 1912: [British Trust for Ornithology](https://bto.org/node/55968)
 - El anillo B830 y la ruta de las golondrinas: [Game & Wildlife Conservation Trust](https://gwct.org.uk/wildlife/species-of-the-month/2018/swallow/)
+- La noticia del anillo, diario Dominion, 29 de marzo de 1913: [National Library of New Zealand](https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7)
 
 ## Enlaces internos
 

@@ -1,7 +1,7 @@
 ---
 slug: grandidier-ferrand-origin-of-the-malagasy
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Grandidier vs. Ferrand: where the Malagasy came from"
 pergunta: "Did the Malagasy come from Africa or Asia?"
@@ -96,6 +96,7 @@ What remains to be learned is a pleasure to imagine. Why would anyone leave Born
 - Certainties and mysteries of the Malagasy language: [arXiv, PDF](https://www.arxiv.org/pdf/1803.02197)
 - Grandidier’s journeys, by Alfred Lacroix, 1922: [Académie des sciences, PDF](https://academie-sciences.fr/pdf/eloges/grandidier_vol3273.pdf)
 - Jean-Pierre Domenichini, of the Malagasy Academy: [Tsingy, Université de La Réunion](https://tsingy.univ-reunion.fr/1151?file=1)
+- The marks on the giant birds’ bones, 2018: [Science Advances](https://pmc.ncbi.nlm.nih.gov/articles/PMC6135541)
 
 ## Internal links
 

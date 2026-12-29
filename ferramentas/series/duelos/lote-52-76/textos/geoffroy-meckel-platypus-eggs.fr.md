@@ -1,7 +1,7 @@
 ---
 slug: geoffroy-meckel-platypus-eggs
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Geoffroy contre Meckel : l’œuf de l’ornithorynque"
 pergunta: "Un animal qui pond peut-il donner du lait ?"
@@ -46,7 +46,7 @@ imagem-que-falta: "Attention : « Johann Friedrich Meckel (1724–1774).jpg » e
 
 *Chacun avait en partie raison · Paris, Halle et Queensland, Australie · 1799 à 1884*
 
-Queensland, Australie, 24 août 1884. William Caldwell, un Anglais de 25 ans tout juste sorti de Cambridge, est depuis quatre mois au bord de la Burnett. Des dizaines d’Aborigènes, qui connaissent chaque terrier, travaillent avec lui.
+Queensland, Australie, 24 août 1884. William Caldwell, un Écossais de 25 ans tout juste sorti de Cambridge, est depuis quatre mois au bord de la Burnett. Des dizaines d’Aborigènes, qui connaissent chaque terrier, travaillent avec lui.
 
 Ce jour-là, il abat une femelle ornithorynque. Un œuf est déjà au nid. L’autre est encore en elle, prêt à sortir.
 

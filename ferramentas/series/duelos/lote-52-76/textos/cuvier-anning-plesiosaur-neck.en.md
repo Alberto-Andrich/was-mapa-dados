@@ -1,7 +1,7 @@
 ---
 slug: cuvier-anning-plesiosaur-neck
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier vs. Mary Anning: the impossible neck"
 pergunta: "Can an animal have a snake’s neck and a turtle’s body?"
@@ -60,11 +60,11 @@ Mary learned the trade from her father, a cabinetmaker who sold fossils to touri
 
 ## What settled it
 
-The Duke of Buckingham bought the fossil and it went to London by sea. The ship ran aground on the sandbanks at the mouth of the Thames. When it finally arrived, ten men were needed to get it up the stairs of the Geological Society.
+The Duke of Buckingham bought the fossil and it went to London by sea. The ship ran aground on the sandbanks at the mouth of the Thames. When it finally arrived, it was too big. One source says ten men got it up the stairs of the Geological Society. The Society itself says it would not go up and was shown in the hallway.
 
-On 20 February 1824 the room was packed. The geologists looked at the point that troubled Cuvier: did that neck really belong to that body? Conybeare compared it with bones he already knew from other places. Everything matched. The neck was real.
+On 20 February 1824 the members met. The geologists looked at the point that troubled Cuvier: did that neck really belong to that body? Conybeare compared it with bones he already knew from other places. Everything matched. The neck was real.
 
-Cuvier was sent new drawings and later studied actual bones. He admitted he had judged too quickly. He was wrong about the fraud, and he said so.
+Cuvier was sent new drawings, was convinced by April, and later studied actual bones. He admitted he had judged too quickly. He was wrong about the fraud, and he said so.
 
 ## What was left of the argument
 

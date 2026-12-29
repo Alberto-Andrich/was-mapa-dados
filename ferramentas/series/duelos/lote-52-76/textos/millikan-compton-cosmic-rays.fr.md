@@ -1,7 +1,7 @@
 ---
 slug: millikan-compton-cosmic-rays
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Millikan contre Compton : que sont les rayons cosmiques ?"
 pergunta: "Ce qui arrive de l’espace est-il lumière ou matière ?"
@@ -48,7 +48,7 @@ imagens:
 
 Alaska, mai 1932. Allen Carpé et Theodore Koven sont sur un glacier du mont McKinley, le Denali d’aujourd’hui. Ils y ont porté une lourde caisse contenant une sphère d’acier. Elle compte ce qui tombe de l’espace.
 
-C’est l’une des huit expéditions qu’Arthur Compton a réparties dans le monde cette année-là. D’autres mesurent au Pérou, en Inde, en Afrique du Sud, dans l’Arctique.
+C’est l’une des huit expéditions qu’Arthur Compton a réparties dans le monde cette année-là (il parla plus tard de dix). D’autres mesurent au Pérou, en Inde, en Afrique du Sud, dans l’Arctique.
 
 Carpé et Koven ne reviennent pas. Ils sont tombés sur le glacier. On retrouve le camp, les notes en ordre. Leurs mesures entrent dans le calcul qui va trancher une querelle entre deux prix Nobel.
 
@@ -66,7 +66,7 @@ Compton pensa à l’aimant. La Terre est un aimant énorme, et un aimant dévie
 
 ## Ce qui a tranché
 
-Compton voyagea avec sa femme et leur fils de 14 ans, portant la caisse sur cinq continents. Fin 1932, il avait les chiffres de dizaines de stations. Le dessin était clair : moins de rayons à l’équateur, davantage aux hautes latitudes, et un écart qui croissait avec l’altitude.
+Compton voyagea avec sa femme et leur fils de 14 ans, et transporta la caisse sur quelque 80 000 kilomètres, d’Hawaï à la Nouvelle-Zélande, au Pérou et au nord du Canada. Fin 1932, il avait les chiffres de dizaines de stations. Le dessin était clair : moins de rayons à l’équateur, davantage aux hautes latitudes, et un écart qui croissait avec l’altitude.
 
 En décembre, à Atlantic City, les deux hommes parlèrent le même jour. La salle était pleine de journalistes. Ils se quittèrent en se saluant à peine.
 
@@ -86,7 +86,7 @@ D’où viennent ces rayons ? Beaucoup naissent dans les restes d’étoiles qui
 
 **Qu’un rayon cosmique est un rayon.** Le nom est resté, mais ce sont des particules. Le mot garde l’idée de celui qui a perdu.
 
-**Qu’ils ne font rien dans notre vie.** Quelques-uns traversent votre corps chaque seconde. Qui vole beaucoup en reçoit davantage, et qui ira sur Mars devra s’en protéger.
+**Qu’ils ne font rien dans notre vie.** Les particules qu’ils libèrent dans l’air traversent votre corps en permanence. Qui vole beaucoup en reçoit davantage, et qui ira sur Mars devra s’en protéger.
 
 ## Pour aller plus loin
 

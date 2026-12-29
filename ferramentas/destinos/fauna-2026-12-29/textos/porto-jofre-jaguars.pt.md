@@ -6,7 +6,7 @@ Resumo: No fim da Transpantaneira, barcos saem de Porto Jofre atrás da onça-pi
 
 Mapa da aventura · Observação de fauna · Mato Grosso, Brasil · América do Sul
 
-O piloteiro desliga o motor e o barco desce no silêncio da correnteza. Na barranca, uma mancha de sol se mexe. A onça levanta a cabeça, olha para a água e volta a deitar. Em Porto Jofre, quem espera calado vê mais.
+O piloteiro desliga o motor e o barco desce no silêncio da correnteza. Na barranca, uma mancha de sol se mexe. A onça levanta a cabeça, olha para a água e volta a deitar. Ninguém no barco fala.
 
 (foto: Onça-pintada macho no rio Três Irmãos, no Parque Estadual Encontro das Águas)
 
@@ -14,7 +14,7 @@ Macho no rio Três Irmãos, dentro do Parque Estadual Encontro das Águas. Foto:
 
 Porto Jofre é o fim da estrada. A Transpantaneira sai de Poconé, atravessa 147 km de planície e para na beira do rio Cuiabá. Dali só se segue de barco. Em frente fica o Parque Estadual Encontro das Águas, com 108 mil hectares cortados pelos rios Cuiabá, Piquiri, São Lourenço e Três Irmãos.
 
-Este guia é só sobre a onça e sobre como chegar perto dela sem atrapalhar. Para o parque nacional, os roteiros e o Pantanal inteiro, veja o nosso [guia do Pantanal](/destinations/pantanal-matogrossense-national-park). Está aberto? Não achamos nenhum fechamento dos rios ou da estrada em 29 de dezembro de 2026, nem um boletim oficial do dia. É época de chuva: telefone para a pousada antes de sair.
+Este guia é só sobre a onça e sobre como chegar perto dela sem atrapalhar. Para o parque nacional, os roteiros e o Pantanal inteiro, veja o nosso [guia do Pantanal](/destinations/pantanal-matogrossense-national-park). Está aberto? Não achamos nenhum fechamento dos rios ou da estrada em 29 de dezembro de 2026, nem um boletim oficial do dia. É época de chuva: telefone para a pousada antes de sair. O estado também prepara novas regras de visita para o parque: pergunte se já mudou algo.
 
 Onde
 
@@ -146,27 +146,27 @@ Só de barco, com piloteiro. O colete salva-vidas é obrigatório. As pousadas e
 
 ## Custos
 
-Não achamos tabela oficial de ingresso do parque estadual: o que se paga é barco, guia, comida e cama. Uma agência local vende seis dias em grupo, em julho de 2027, por 4.390 dólares por pessoa. Outra cobra 3.500 euros por seis dias em agosto de 2027. São preços anunciados, lidos em 28 de dezembro de 2026.
+A entrada no parque estadual é gratuita, segundo guias de viagem de 2026, e não há portaria. Não achamos isso escrito pela Sema, o órgão ambiental do estado: confirme com a pousada. O que se paga é barco, guia, comida e cama. Uma agência local vende seis dias em grupo, em julho de 2027, por 4.390 dólares por pessoa. Outra cobra 3.500 euros por seis dias em agosto de 2027. São preços anunciados, conferidos em 29 de dezembro de 2026.
 
 Dá para gastar menos. Em um relato de fevereiro de 2025, viajantes contam que o dia de barco custava em geral 1.600 reais, para até quatro pessoas, com hospedagem na casa de um piloteiro. Reserve cedo para julho a setembro. E desconfie de quem promete a onça ou devolve o dinheiro se ela não aparecer: isso empurra o guia para perto demais.
 
 ## Regras e respeito ao animal
 
-Mato Grosso tem regra própria desde 2011, a Resolução Consema 85. Os guias locais acrescentaram outras. O problema é a falta de fiscalização: em julho de 2026, um vídeo com dezenas de barcos diante de uma só onça correu o país.
+Mato Grosso tem regra própria desde 2011, a Resolução Consema 85. Os guias locais acrescentaram outras. O problema é a falta de fiscalização: em julho de 2026, um vídeo com dezenas de barcos diante de uma só onça correu o país. Em dezembro, a Sema reuniu guias, pescadores e pousadas em Poconé para escrever o plano de uso do parque. As regras podem mudar.
 
 - **Tempo:** no máximo 20 minutos diante do animal. Depois, dê lugar.
-- **Distância:** a notícia da resolução fala em “distância segura”, sem número. O guia do Jaguar ID Project pede pelo menos 25 metros. No estado vizinho, Mato Grosso do Sul, a norma é de 30 metros para bicho na água e de três barcos por vez.
+- **Distância:** fique a 30 metros ou mais, a medida mais cautelosa. Não achamos o texto oficial da resolução, e as notícias não batem: uma fala só em “distância segura”, outra em três barcos por vez, com 10 metros se a onça está em terra e 30 se está na água. O guia do Jaguar ID Project pede pelo menos 25. Em Mato Grosso do Sul, do outro lado do rio Piquiri, a norma é de 30 metros e três barcos.
 - **Comida, nunca.** Nada de isca, carne ou peixe na água. É proibido, e onça que associa gente a comida acaba morta.
 - **Silêncio.** Nada de assobio, batida no casco, som gravado ou cheiro para chamar o animal.
 - **Caminho livre.** Não corte a frente de uma onça que nada, caça ou está com filhote. Se ela muda de rumo, o barco está perto demais.
 - **Fora dos canais estreitos e das praias.** Não desembarque onde há rastro. Drone só com licença da Sema e da Anac.
-- **Muitos barcos?** Peça para ir embora. Outra onça aparece.
+- **Muitos barcos?** Peça para ir embora. Há muito rio para procurar.
 
 ## Segurança
 
 - A onça é um animal grande e selvagem. Fique sentado no barco e não ande sozinho na margem, nem perto da pousada à noite. Em abril de 2025, o caseiro de um rancho foi morto por uma onça no Pantanal de Mato Grosso do Sul. Ataques assim são raros, e quem estuda o caso liga o risco à prática de dar comida.
 - Os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Eles também pedem para não ir a menos de 160 km de várias fronteiras, entre elas a da Bolívia. Porto Jofre está dentro dessa faixa. O aviso abre exceção para o Parque Nacional do Pantanal e não cita Porto Jofre pelo nome: americanos devem falar com o seguro. O Reino Unido só desaconselha alguns rios do Amazonas (17 de novembro de 2026).
-- Tome a vacina de febre amarela pelo menos dez dias antes. O CDC dos Estados Unidos inclui partes de Mato Grosso nas áreas com malária: pergunte a um médico de viagem. Use repelente e manga comprida, porque há muito mosquito.
+- Tome a vacina de febre amarela pelo menos dez dias antes, se ainda não tem a dose. Algumas pessoas precisam de avaliação médica antes de tomar. O CDC dos Estados Unidos inclui partes de Mato Grosso nas áreas com malária: pergunte a um médico de viagem. Use repelente e manga comprida, porque há muito mosquito.
 - O hospital mais próximo está longe, a horas de estrada de terra. Leve seus remédios e um seguro que cubra resgate. Jacarés, arraias e piranhas vivem nos rios: só entre na água onde o guia disser.
 - Celular quase não pega fora das pousadas. Avise alguém do seu roteiro. Na água, a Marinha atende pelo 185.
 
@@ -188,7 +188,7 @@ Calcula-se que vivam de 4 mil a 6 mil onças no Pantanal. Em Porto Jofre, as que
 
 ## Gente e povos do lugar
 
-Estes rios são dos Guató, povo canoeiro. Eles viviam em famílias pequenas, espalhadas pela água, do rio Paraguai ao São Lourenço. Perderam quase toda a terra, e por muito tempo foram dados como extintos. Não estavam. A Terra Indígena Baía dos Guató, com 19 mil hectares, foi homologada em 2018 e fica logo acima, no encontro dos rios Cuiabá e Pirigara. O fogo de 2020 passou por ela.
+Estes rios são dos Guató, povo canoeiro. Eles viviam em famílias pequenas, espalhadas pela água, do rio Paraguai ao São Lourenço. Perderam quase toda a terra e, nos anos 1950, o órgão indigenista do governo os deu como extintos. Não estavam. A Terra Indígena Baía dos Guató, com 19 mil hectares, foi homologada em 2018 e fica logo acima, no encontro dos rios Cuiabá e Pirigara. O fogo de 2020 queimou quase 90% dela.
 
 A visita à terra indígena depende da comunidade e da Funai: não entre sem convite. Em Porto Jofre, quem leva você é gente pantaneira, muitas vezes ex-pescador ou ex-peão. Pergunte o nome do piloteiro, ouça o que ele conta e dê gorjeta. É ele quem conhece as onças uma por uma.
 
@@ -196,7 +196,7 @@ A visita à terra indígena depende da comunidade e da Funai: não entre sem con
 
 Em 1º de janeiro de 1827, a expedição do barão de [Langsdorff](/explorers/barao-de-langsdorff) entrou no rio São Lourenço, a caminho de Cuiabá. Uma família guató foi na frente, mostrando o canal. O desenhista [Hercule Florence](/explorers/hercule-florence) registrou as canoas: o homem rema em pé na proa, a mulher governa na popa, crianças e cães vão no meio. No dia 4 chegaram ao rio Cuiabá, que passa por Porto Jofre, e no dia 30, à cidade.
 
-Em dezembro de 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) e [Cândido Rondon](/explorers/candido-rondon) subiram os mesmos rios de vapor. Foram hóspedes da fazenda São João, no Cuiabá, e passaram o primeiro dia de 1914 atrás de onça, a pé, com cães. Não conseguiram nenhuma. Naquele tempo, ver onça queria dizer matar onça. A caça quase acabou com ela na região. O parque estadual foi criado em 22 de dezembro de 2004.
+Em dezembro de 1913, [Theodore Roosevelt](/explorers/theodore-roosevelt) e [Cândido Rondon](/explorers/candido-rondon) subiram os mesmos rios de vapor. Foram hóspedes da fazenda São João, no Cuiabá, e passaram o primeiro dia de 1914 atrás de onça, a pé, com cães. Nesse dia não mataram nenhuma; semanas antes, mais ao sul, no Taquari, tinham matado. Era costume da época. A caça quase acabou com ela na região. O parque estadual foi criado em 22 de dezembro de 2004.
 
 1827
 
@@ -275,6 +275,14 @@ Informações práticas conferidas em 29 de dezembro de 2026. Horários, regras,
 [Jaguar ID Project: guia de identificação e de conduta, 9ª edição (2025)](https://fliphtml5.com/xzzmw/npwo/LIVRO_2)
 
 [Mato Grosso do Sul: Resolução Semade 8, a regra do estado vizinho (28/04/2015)](https://www.normasbrasil.com.br/norma/resolucao-8-2015-ms_284286.html)
+
+[IHU Unisinos: as normas de 2011, com três barcos, 10 e 30 metros (2011)](https://www.ihu.unisinos.br/noticias/501950-no-pantanal-pesquisadores-buscam-explicar-ataques-a-seres-humanos)
+
+[Estadão Mato Grosso: a oficina da Sema sobre as novas regras do parque (14/12/2026)](https://www.estadaomatogrosso.com.br/cidades/sema-discute-novas-regras-para-visitacao-ao-parque-encontro-das-aguas-no-pantanal/151961)
+
+[Gazeta de S. Paulo: entrada gratuita no parque (2026)](https://www.gazetasp.com.br/turismo/parque-estadual-encontro-das-aguas-oncas-pintadas/)
+
+[Agro é Fogo: os Guató e o fogo de 2020 (15/03/2021)](https://agroefogo.org.br/blog/2021/03/15/territorio-guato-em-chamas-as-arvores-nao-tem-pra-onde-correr/)
 
 [Mongabay: estudo sobre o turismo de onças (04/2025)](https://news.mongabay.com/short-article/2025/04/jaguar-tourism-in-brazils-pantanal-needs-new-rules-to-avoid-collapse-study/)
 

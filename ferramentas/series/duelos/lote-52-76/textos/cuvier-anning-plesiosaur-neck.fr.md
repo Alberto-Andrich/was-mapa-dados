@@ -1,7 +1,7 @@
 ---
 slug: cuvier-anning-plesiosaur-neck
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier contre Mary Anning : le cou impossible"
 pergunta: "Un animal peut-il avoir un cou de serpent sur un corps de tortue ?"
@@ -60,11 +60,11 @@ Mary avait appris le métier avec son père, un ébéniste qui vendait des fossi
 
 ## Ce qui a tranché
 
-Le duc de Buckingham acheta le fossile, qui partit pour Londres par mer. Le navire s’échoua sur les bancs de sable à l’embouchure de la Tamise. À l’arrivée, il fallut dix hommes pour monter la pièce dans l’escalier de la Société géologique.
+Le duc de Buckingham acheta le fossile, qui partit pour Londres par mer. Le navire s’échoua sur les bancs de sable à l’embouchure de la Tamise. À l’arrivée, la pièce était trop grande. Une source raconte que dix hommes la montèrent par l’escalier de la Société géologique. La Société elle-même dit qu’elle ne passa pas et fut montrée dans le couloir de l’entrée.
 
-Le 20 février 1824, la salle était pleine. Les géologues examinèrent le point qui gênait Cuvier : ce cou appartenait-il bien à ce corps ? Conybeare le compara à des os qu’il connaissait déjà, trouvés ailleurs. Tout concordait. Le cou était authentique.
+Le 20 février 1824, les membres se réunirent. Les géologues examinèrent le point qui gênait Cuvier : ce cou appartenait-il bien à ce corps ? Conybeare le compara à des os qu’il connaissait déjà, trouvés ailleurs. Tout concordait. Le cou était authentique.
 
-Cuvier reçut de nouveaux dessins, puis put étudier de vrais os. Il admit avoir jugé trop vite. Il avait tort au sujet de la fraude, et il le dit.
+Cuvier reçut de nouveaux dessins, fut convaincu dès avril, puis put étudier de vrais os. Il admit avoir jugé trop vite. Il avait tort au sujet de la fraude, et il le dit.
 
 ## Ce qui reste de la querelle
 

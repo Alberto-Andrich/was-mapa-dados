@@ -1,7 +1,7 @@
 ---
 slug: cuvier-anning-plesiosaur-neck
 idioma: es
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Cuvier contra Mary Anning: el cuello imposible"
 pergunta: "¿Puede un animal tener cuello de serpiente y cuerpo de tortuga?"
@@ -60,11 +60,11 @@ Mary aprendió el oficio con su padre, un ebanista que vendía fósiles a los tu
 
 ## Qué lo decidió
 
-El duque de Buckingham compró el fósil, que viajó a Londres por mar. El barco encalló en los bancos de arena de la boca del Támesis. Al llegar, hicieron falta diez hombres para subir la pieza por la escalera de la Sociedad Geológica.
+El duque de Buckingham compró el fósil, que viajó a Londres por mar. El barco encalló en los bancos de arena de la boca del Támesis. Al llegar, la pieza era demasiado grande. Una fuente cuenta que diez hombres la subieron por la escalera de la Sociedad Geológica. La propia Sociedad dice que no pasó y se mostró en el pasillo de entrada.
 
-El 20 de febrero de 1824 la sala estaba llena. Los geólogos miraron el punto que inquietaba a Cuvier: ¿aquel cuello era de aquel cuerpo? Conybeare lo comparó con huesos que ya conocía, hallados en otros lugares. Todo coincidía. El cuello era auténtico.
+El 20 de febrero de 1824 se reunieron los socios. Los geólogos miraron el punto que inquietaba a Cuvier: ¿aquel cuello era de aquel cuerpo? Conybeare lo comparó con huesos que ya conocía, hallados en otros lugares. Todo coincidía. El cuello era auténtico.
 
-Cuvier recibió nuevos dibujos y más tarde pudo estudiar huesos de verdad. Admitió que había juzgado demasiado deprisa. Estaba equivocado sobre el fraude, y lo dijo.
+Cuvier recibió nuevos dibujos, en abril ya estaba convencido, y más tarde pudo estudiar huesos de verdad. Admitió que había juzgado demasiado deprisa. Estaba equivocado sobre el fraude, y lo dijo.
 
 ## Qué quedó de la disputa
 

@@ -1,7 +1,7 @@
 ---
 slug: barrington-collinson-where-swallows-go
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Barrington contre Collinson : où vont les hirondelles"
 pergunta: "Les hirondelles voyagent-elles ou dorment-elles l’hiver ?"
@@ -83,7 +83,7 @@ Comment l’oiseau trouve son chemin, on l’étudie encore. Il se sert du Solei
 
 **Que l’idée du sommeil sous l’eau était affaire d’ignorants.** Aristote parlait d’oiseaux cachés dans des trous, et Linné acceptait l’histoire du lac.
 
-**Que la bague de 1912 fut posée sur un poussin.** Les sources divergent : un poussin pour les unes, un adulte nichant là pour les autres.
+**Que la bague de 1912 fut posée sur un poussin.** Les sources divergent. Des pages récentes parlent d’un poussin. Un article de presse de mars 1913, quelques mois après la découverte, parle d’un oiseau adulte.
 
 ## Pour aller plus loin
 
@@ -99,6 +99,7 @@ Comment l’oiseau trouve son chemin, on l’étudie encore. Il se sert du Solei
 - La cigogne à la flèche: [Country Life](https://countrylife.co.uk/nature/curious-questions-stork-spear-neck-solve-mystery-migration-birds-210144)
 - La bague de 1912: [British Trust for Ornithology](https://bto.org/node/55968)
 - La bague B830 et la route des hirondelles: [Game & Wildlife Conservation Trust](https://gwct.org.uk/wildlife/species-of-the-month/2018/swallow/)
+- La bague dans la presse, journal Dominion, 29 mars 1913: [National Library of New Zealand](https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19130329.2.108.7)
 
 ## Liens internes
 

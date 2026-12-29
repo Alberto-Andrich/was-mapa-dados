@@ -264,3 +264,6 @@ Dúvidas: nenhuma anotada; falta a segunda leitura.
 - John Houbolt, o homem que poucos ouviam. NPR. https://www.npr.org/2019/07/18/739934923/meet-john-houbolt-he-figured-out-how-to-go-to-the-moon-but-few-were-listening
 
 Dúvidas: O V-2 e o campo de Dora estão ditos às claras. O agradecimento de von Braun na sala de controle: conferir.
+
+---
+Segunda leitura feita em 29/12/2026. Vale o que está em LEITURA.md; várias dúvidas acima já foram resolvidas ali.

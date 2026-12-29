@@ -1,7 +1,7 @@
 ---
 slug: lavoisier-chladni-stones-from-the-sky
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Lavoisier contre Chladni : des pierres qui tombent du ciel"
 pergunta: "Des pierres peuvent-elles tomber du ciel ?"
@@ -62,7 +62,7 @@ Lavoisier ne se moquait pas du peuple. En 1772, avec deux collègues, il examina
 ### Ernst Chladni
 **Tant de gens sérieux n’ont pas inventé la même chose. Elles tombent, et viennent de l’espace.**
 
-Chladni avait étudié le droit et savait peser des témoignages. Il passa trois semaines à la bibliothèque de Göttingen et réunit des récits de plusieurs siècles, venus de pays sans contact entre eux. Ils concordaient : une boule de feu, un fracas, la chute. Pierres et masses de fer se ressemblaient entre elles, et non au sol où elles gisaient. La boule de feu allait trop vite pour être chose de la Terre. En 1794, il publia sa conclusion : ce sont des morceaux de matière venus de l’espace, que l’air chauffe et freine.
+Chladni avait étudié le droit et savait peser des témoignages. La piste lui vint d’une conversation avec le physicien Georg Lichtenberg, qui avait vu une boule de feu. Chladni passa alors trois semaines à la bibliothèque de Göttingen et réunit des récits de plusieurs siècles, venus de pays sans contact entre eux. Ils concordaient : une boule de feu, un fracas, la chute. Pierres et masses de fer se ressemblaient entre elles, et non au sol où elles gisaient. La boule de feu allait trop vite pour être chose de la Terre. En 1794, il publia sa conclusion : ce sont des morceaux de matière venus de l’espace, que l’air chauffe et freine.
 
 ## Ce qui a tranché
 

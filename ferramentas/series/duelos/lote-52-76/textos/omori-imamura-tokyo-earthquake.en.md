@@ -1,7 +1,7 @@
 ---
 slug: omori-imamura-tokyo-earthquake
 idioma: en
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Omori vs. Imamura: the Tokyo earthquake"
 pergunta: "Can anyone warn that an earthquake is coming?"
@@ -44,7 +44,7 @@ Tokyo, 1 September 1923, two minutes before noon. Kitchen fires are lit for lunc
 
 He counts the seconds, as he has trained himself to do. The needle of his instrument swings wider and wider across the paper, until it leaves the scale.
 
-Then comes the smoke. There is no water, because the pipes have broken. Imamura and his students run to put out the fire in their own building. Eighteen years earlier he had written that it would be like this. His superior, who contradicted him in public, is far away.
+Then comes the smoke. There is no water, because the pipes have broken. Imamura and his students run to put out the fire in their own building. Eighteen years earlier he had written that it would be like this. His superior, who contradicted him in public, is in Australia, at a congress.
 
 ## The two sides
 
@@ -62,15 +62,15 @@ Imamura read chronicles going back centuries and saw that Tokyo, the old Edo, su
 
 The earthquake came eighteen years after the article, within the span Imamura had given. Fire did most of the damage. About 105,000 people died.
 
-Omori was in Australia, at a conference. He hurried home and fell gravely ill on the ship. He had a brain tumour. He reached Tokyo in October and died on 8 November, with the city still in ashes. Imamura inherited the chair he had waited for for more than twenty years.
+In Sydney, Omori was visiting a seismological station and watched the needle record the earthquake of his own city. He hurried home and fell gravely ill on the ship. He had a brain tumour. He reached Tokyo in October and died on 8 November, with the city still in ashes. Imamura inherited the chair he had awaited for more than twenty years.
 
 Each was partly right, and how far depends on the question. On the danger and what to do about it, Imamura was right. On the method, Omori’s criticism still stands: an average of a few cases cannot tell you when.
 
 ## What was left of the argument
 
-The seismologist Robert Geller, who worked at the same university, reviewed the case in 2023. His conclusion is hard on the legend: a single success may have been luck, and Imamura’s span ran until 1956.
+The seismologist Robert Geller, who worked at the same university, reviewed the case in 2023. His conclusion is hard on the legend: a single success may have been luck, and Imamura’s span ran to the mid-1950s.
 
-Imamura spent the rest of his life asking people to prepare. He then turned to a zone further south, the Nankai trough, and set up measuring posts with his own money. The earthquake came in 1944, in wartime, and few could make use of the warning.
+Imamura spent the rest of his life asking people to prepare. He then turned to a zone further south, the Nankai trough, and set up measuring posts with his own money. Two great earthquakes came there, in 1944, in wartime, and in 1946, and few could make use of the warning.
 
 To this day no one can predict the day and hour of an earthquake. It is possible to say where the risk is high, to build towers that sway without falling and to cut off the gas in seconds. In Japan 1 September is the national day for disaster drills.
 
@@ -92,6 +92,7 @@ To this day no one can predict the day and hour of an earthquake. It is possible
 - The history of seismology in Japan: [National Diet Library](https://www.ndl.go.jp/en/gallery/joten/141)
 - Life of Imamura: [National Diet Library, portraits](https://www.ndl.go.jp/portrait/e/datas/6506)
 - The 1905 warning and the instrument off the scale: [Risk Frontiers](https://riskfrontiers.com/?p=12282)
+- The 1944 and 1946 earthquakes in the Nankai trough: [Headquarters for Earthquake Research Promotion](https://www.hp1039.jishin.go.jp/eqchreng/7-2-1.htm)
 
 ## Internal links
 

@@ -1,7 +1,7 @@
 ---
 slug: millikan-compton-cosmic-rays
 idioma: pt
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura por quem não escreveu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Millikan x Compton: o que são os raios cósmicos"
 pergunta: "O que chega do espaço é luz ou é matéria?"
@@ -48,7 +48,7 @@ imagens:
 
 Alasca, maio de 1932. Allen Carpé e Theodore Koven estão numa geleira do monte McKinley, o Denali de hoje. Levaram para lá uma caixa pesada, com uma esfera de aço dentro. Ela conta o que cai do espaço.
 
-É uma das oito expedições que Arthur Compton espalhou pelo mundo naquele ano. Outras medem no Peru, na Índia, na África do Sul, no Ártico.
+É uma das oito expedições que Arthur Compton espalhou pelo mundo naquele ano (depois ele falou em dez). Outras medem no Peru, na Índia, na África do Sul, no Ártico.
 
 Carpé e Koven não voltam. Caíram na geleira. O acampamento é achado com as anotações em ordem. As medidas deles entram na conta que vai resolver uma briga entre dois ganhadores do Nobel.
 
@@ -66,7 +66,7 @@ Compton olhou para o ímã. A Terra é um ímã enorme, e ímã desvia o que tem
 
 ## O que decidiu
 
-Compton viajou com a mulher e o filho de 14 anos, carregando a caixa por cinco continentes. No fim de 1932, tinha números de dezenas de estações. O desenho era claro: menos raios no equador, mais nas latitudes altas, e a diferença crescia com a altitude.
+Compton viajou com a mulher e o filho de 14 anos, e carregou a caixa por uns 80 mil quilômetros, do Havaí à Nova Zelândia, ao Peru e ao norte do Canadá. No fim de 1932, tinha números de dezenas de estações. O desenho era claro: menos raios no equador, mais nas latitudes altas, e a diferença crescia com a altitude.
 
 Em dezembro, em Atlantic City, os dois falaram no mesmo dia. A sala estava cheia de jornalistas. Saíram sem se cumprimentar direito.
 
@@ -86,7 +86,7 @@ De onde vêm os raios? Muitos nascem em restos de estrelas que explodiram. Os ma
 
 **Que raio cósmico é um raio.** O nome ficou, mas são partículas. A palavra guarda a ideia de quem perdeu.
 
-**Que eles não fazem nada na nossa vida.** Uns poucos atravessam o seu corpo a cada segundo. Quem voa muito recebe mais, e quem vai a Marte terá de se proteger.
+**Que eles não fazem nada na nossa vida.** As partículas que eles soltam no ar atravessam o seu corpo o tempo todo. Quem voa muito recebe mais, e quem vai a Marte terá de se proteger.
 
 ## Para ir mais longe
 

@@ -1,7 +1,7 @@
 ---
 slug: koettlitz-holst-frolich-scurvy
 idioma: fr
-estado: "primeira escrita em 28/12/2026; falta a segunda leitura; nenhum falante nativo leu; não publicado"
+estado: "segunda leitura feita em 29/12/2026 (ver ../LEITURA.md); não publicado"
 escrito: 2026-12-28
 titulo: "Koettlitz contre Holst et Frølich : la cause du scorbut"
 pergunta: "Le scorbut vient-il d’un aliment gâté ou d’un aliment manquant ?"
@@ -21,7 +21,7 @@ linha-do-tempo:
   - "1900 : Jackson et Harley publient des essais sur des singes et accusent la viande gâtée"
   - "1902 : en octobre, le scorbut apparaît sur le Discovery, en Antarctique"
   - "1907 : Holst et Frølich provoquent et guérissent la maladie chez le cobaye"
-  - "1932 : la vitamine C est isolée"
+  - "1932 : on prouve que l’acide isolé par Szent-Györgyi en 1928 est la vitamine C"
 imagens:
   - arquivo: "Discovery alongside Barrier.jpg"
     uso: "ouverture et carte : le Discovery amarré à la glace de l’Antarctique, 1902"
@@ -72,7 +72,7 @@ Il avait raison sur le remède. L’ordre de manger frais sauva des hommes, et c
 
 La théorie du poison coûta cher malgré tout. Elle détourna l’attention du légume frais, et les traîneaux partaient avec des biscuits, du thé et de la viande séchée. Wilson, Scott et Shackleton revinrent avec des signes de scorbut de la marche de 1902-1903.
 
-Le travail norvégien fut reçu froidement, car l’idée d’une maladie due à un manque était neuve. Il fallut attendre 1920 environ pour que presque tous l’admettent. La vitamine C fut isolée en 1932, et le Nobel alla au Hongrois Albert Szent-Györgyi.
+Le travail norvégien fut reçu froidement, car l’idée d’une maladie due à un manque était neuve. Il fallut attendre 1920 environ pour que presque tous l’admettent. Le Hongrois Albert Szent-Györgyi isola la substance en 1928. On ne prouva qu’en 1932 qu’il s’agissait de la vitamine C, et c’est lui qui reçut le Nobel.
 
 Quelle part le scorbut eut-il dans la mort de Scott et de ses compagnons, en 1912 ? On en discute encore.
 
@@ -96,6 +96,7 @@ Quelle part le scorbut eut-il dans la mort de Scott et de ses compagnons, en 191
 - Holst et Frølich, l’article de 1907: [Université d’Helsinki, PDF](https://www.mv.helsinki.fi/home/hemila/History/NR_1974_273.pdf)
 - Deux pionniers de la médecine norvégienne: [Tidsskriftet, Norvège](https://tidsskriftet.no/2002/06/merkesteiner-i-norsk-medisin/axel-holst-og-theodor-frolich-pionerer-i-bekjempelsen-av)
 - La découverte de la vitamine C: [ChemistryViews](https://chemistryviews.org/?p=40595)
+- Szent-Györgyi, de 1928 à 1932: [EBSCO](https://ebsco.com/research-starters/history/szent-gyorgyi-discovers-vitamin-c)
 
 ## Liens internes
 
