@@ -19,6 +19,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
+| **Lote 1 do PROMPT-10 (RETORNO-20):** links de volta da fauna, endereço da WAS, guia e e-mails da Brevo, campos de K'gari. Segurança de 30/12 ainda por fazer | 2 I | 1 | `ferramentas/conta2-c/passada-i/` |
 | **Hunza: 1 troca de segurança**; 65 trocas de língua nos guias de fauna; links dos filmes; janeiro preparado (RETORNO-19) | 2 H | 1 | `ferramentas/conta2-c/passada-h/` |
 | **Segurança de 29/12 (Havana e Hunza são urgentes)**, 8 possíveis erros, vivos e mortos (RETORNO-18) | 2 G | 1 | `ferramentas/conta2-c/passada-final/` |
 | Perfil de Vicente Albanez (RETORNO-16), pronto para gravar por cima do atual; antes, ouvir 3 trechos de vídeo | 2 E | 1 | `ferramentas/conta2-c/vicente/` |
