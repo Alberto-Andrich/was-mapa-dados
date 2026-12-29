@@ -3,7 +3,7 @@ Uso: python3 -B menu_t.py <pasta das fotos de tela>"""
 import asyncio, os, re, sys, json
 from playwright.async_api import async_playwright
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(D + '/../../..'); O = sys.argv[1]
-LEVES = os.listdir(R + '/v1/leves'); NOVO = '/v1/menu/menu-3.78.js'; ANT = '/v1/menu/menu-3.75.js'; tipos = {'.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.html': 'text/html'}
+LEVES = os.listdir(R + '/v1/leves'); NOVO = '/v1/menu/menu-3.79.js'; ANT = '/v1/menu/menu-3.75.js'; tipos = {'.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.json': 'application/json', '.woff2': 'font/woff2', '.html': 'text/html'}
 def pagina(menu, sug): return f'<!doctype html><html data-tema="escuro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script src="https://w.org/v1/tema/tema-1.1.46.js"></script></head><body style="background:#111;margin:0;color:#ccc"><header class="pg-avex-section" style="height:300px"></header><script src="https://w.org{menu}"></script>' + ('<script src="https://w.org/v1/sugestao/sugestao-1.0.11.js"></script>' if sug else '') + '</body></html>'
 async def main():
     falhas = []
