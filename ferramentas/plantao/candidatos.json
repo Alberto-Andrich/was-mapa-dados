@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-29T14:10+00:00",
+ "gerado": "2026-12-29T17:14+00:00",
  "status": {
   "sd-sci": "ok 32 de 60",
-  "sd-env": "ok 22 de 60",
+  "sd-env": "ok 24 de 60",
   "conv": "ok 2 de 25",
-  "mongabay": "ok 20 de 32",
+  "mongabay": "ok 21 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 20 de 30",
@@ -20,6 +20,138 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "61a932a5bb",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+   "link": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+   "data": "2026-12-29T16:44:17+00:00",
+   "desc": "ROSARIO, Argentina — Estela Córdoba is 56 years old and the matriarch of a family that has made its living from artisanal fishing for generations, catching local freshwater species like sábalo, dorado, and boga. Her family is one of 105 that have lived for decades in La Florida, also known as the Fishermen’s Neighborhood, along […]",
+   "img": ""
+  },
+  {
+   "id": "a56700b119",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Gear Failure Causes New Delay For Kobusch",
+   "link": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+   "data": "2026-12-29T16:37:48+00:00",
+   "desc": "Problems continue to plague Jost Kobusch's solo attempt on winter Everest. After retreating to fix torn backpack straps, the German started again today.",
+   "img": ""
+  },
+  {
+   "id": "294b0d3be9",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Unlicensed Pattaya dive guide left missing Indian tourist alone underwater",
+   "link": "https://divemagazine.com/scuba-diving-news/unlicensed-pattaya-dive-guide-left-missing-indian-tourist-alone-underwater",
+   "data": "2026-12-29T16:19:13+00:00",
+   "desc": "Thailand’s Department of Marine and Coastal Resources (DMCR) has filed a criminal complaint against the dive guide responsible for the […] The post Unlicensed Pattaya dive guide left missing Indian tourist alone underwater appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "cc6381be69",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "data": "2026-12-29T15:52:13+00:00",
+   "desc": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
+   "img": ""
+  },
+  {
+   "id": "46323f33e9",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-detail/chandra-orion-a/",
+   "data": "2026-12-29T15:25:00+00:00",
+   "desc": "Orion A is a star-forming region that resembles icicles.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
+  },
+  {
+   "id": "7f944f5ff2",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "data": "2026-12-29T15:23:02+00:00",
+   "desc": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+   "img": ""
+  },
+  {
+   "id": "f463e53b1b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
+   "link": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
+   "data": "2026-12-29T15:15:12+00:00",
+   "desc": "MINGOMBA, Zambia — Kasumbalesa, a town on Zambia’s border with the Democratic Republic of Congo, is one of Africa’s busiest and most economically strategic crossing points. A few hundred meters from the town’s bustling market, William Lloyd has built a life growing crops on fertile farmland spanning 8 hectares (20 acres) and naturally irrigated by […]",
+   "img": ""
+  },
+  {
+   "id": "c4bed470bb",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Velociraptor was hiding three new dinosaur species in plain sight",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "data": "2026-12-29T15:02:37+00:00",
+   "desc": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+   "img": ""
+  },
+  {
+   "id": "b707f33c0d",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Open Air, Likely the World’s First 5.15, Has Only Been Repeated Once in 30 Years",
+   "link": "https://gripped.com/news/open-air-likely-the-worlds-first-5-15-has-only-been-repeated-once-in-32-years/",
+   "data": "2026-12-29T14:54:25+00:00",
+   "desc": "30 years after its first ascent and Open Air has only been repeated once. It's considered by many to be the world's first 5.15 The post Open Air, Likely the World’s First 5.15, Has Only Been Repeated Once in 30 Years appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "77e0f30c5b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+   "link": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+   "data": "2026-12-29T14:27:34+00:00",
+   "desc": "When world leaders took the stage at the U.N. climate summit in Glasgow, Scotland, in 2021, their bold promise sounded straightforward: To halt and reverse deforestation by 2030. “Let’s end this great global chainsaw massacre,” said Boris Johnson, then British prime minister. He was enthusiastic as he celebrated the event and pledged billions in funding […]",
+   "img": ""
+  },
+  {
+   "id": "2f36694fd8",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "The Earth didn’t just crack, it curved. And it was caught on camera",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "data": "2026-12-29T12:31:37+00:00",
+   "desc": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+   "img": ""
+  },
   {
    "id": "87446d46a3",
    "feed": "mongabay",
@@ -161,7 +293,7 @@
    "titulo": "15-Year-Old Bayes Wilder Climbs 5.15a in Utah",
    "link": "https://gripped.com/news/15-year-old-bayes-wilder-climbs-5-15a-in-utah/",
    "data": "2026-12-28T19:07:08+00:00",
-   "desc": "The young American climber ticks his hardest sport climb yet The post 15-Year-Old Bayes Wilder Climbs 5.15a in Utah appeared first on Gripped Magazine .",
+   "desc": "The American climber ticks his hardest sport climb yet The post 15-Year-Old Bayes Wilder Climbs 5.15a in Utah appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -405,18 +537,6 @@
    "img": ""
   },
   {
-   "id": "113b7943aa",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "The Moon may be hiding 100 million years of exploding stars",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
-   "data": "2026-12-27T15:12:28+00:00",
-   "desc": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by distant supernovas. Successfully tested against lunar samples collected during NASA’s Apollo missions, the model accurate",
-   "img": ""
-  },
-  {
    "id": "08b77a60ad",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -609,18 +729,6 @@
    "img": ""
   },
   {
-   "id": "63fd8ac6d2",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-   "data": "2026-12-25T13:46:57+00:00",
-   "desc": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
-   "img": ""
-  },
-  {
    "id": "57cbe2cf6d",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -670,14 +778,14 @@
   },
   {
    "id": "c10c022357",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "titulo": "Star Forming Region S106: The Celestial Snow Angel",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
    "data": "2026-12-25T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+   "desc": "Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X-ray sources observed with NASA's Chandra X-ray Observatory . At the center there is a massive, hot sta",
    "img": ""
   },
   {
@@ -729,18 +837,6 @@
    "img": ""
   },
   {
-   "id": "6fe5f4d82b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-   "data": "2026-12-24T21:12:24+00:00",
-   "desc": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
-   "img": ""
-  },
-  {
    "id": "cb59972da2",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -750,18 +846,6 @@
    "link": "https://gripped.com/profiles/15-tips-for-bouldering-in-the-cold/",
    "data": "2026-12-24T20:10:37+00:00",
    "desc": "When the opportunity strikes, get outside and take advantage of that perfect cold weather friction with these tips The post 15 Tips for Bouldering in the Cold appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
-   "id": "65419aeac5",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "From shark meat to turtle eggs, stories that helped make a difference",
-   "link": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
-   "data": "2026-12-24T18:03:33+00:00",
-   "desc": "It has been a difficult year for much of the news industry. Media outlets have shed staff, cut back on original reporting, and in some cases ceased publishing altogether. The erosion of reporting capacity is particularly worrying for those of us who cover the environment, where decisions that may have repercussions for generations are often […]",
    "img": ""
   },
   {
@@ -1113,18 +1197,6 @@
    "img": ""
   },
   {
-   "id": "0d12ebf7eb",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "This Is Pepa Šindel’s Hardest First Ascent",
-   "link": "https://gripped.com/news/this-is-pepa-sindels-hardest-first-ascent/",
-   "data": "2026-12-22T18:24:05+00:00",
-   "desc": "Šindel established RataChug 5.15a, the hardest line in Krpcovo, Slovakia The post This Is Pepa Šindel’s Hardest First Ascent appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "8cb060c64d",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1194,18 +1266,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
    "data": "2026-12-22T13:59:40+00:00",
    "desc": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
-   "img": ""
-  },
-  {
-   "id": "9cbfdf17db",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-   "data": "2026-12-22T13:00:35+00:00",
-   "desc": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through its galaxy like a gi",
    "img": ""
   },
   {
@@ -1638,42 +1698,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
    "data": "2026-12-19T02:35:19+00:00",
    "desc": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-   "img": ""
-  },
-  {
-   "id": "efb79c180f",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Space Station Festivities",
-   "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
-   "data": "2026-12-18T17:10:00+00:00",
-   "desc": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
-  },
-  {
-   "id": "0fbd8fcf87",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Urubko & Shkel Head to Broad Peak, While For Others, Permit Waits Drag On",
-   "link": "https://explorersweb.com/urubko-shkel-head-to-broad-peak-while-for-others-permit-waits-drag-on/",
-   "data": "2026-12-18T15:41:48+00:00",
-   "desc": "A second team for winter Broad Peak and a lone European hoping to climb 7,788m Rakaposhi have been waiting an unusually long time for permits.",
-   "img": ""
-  },
-  {
-   "id": "d03701f8d4",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Curaçao’s dive sites mapped in new free field guide",
-   "link": "https://divemagazine.com/scuba-diving-travel/curacaos-dive-sites-mapped-in-new-free-field-guide",
-   "data": "2026-12-18T15:05:56+00:00",
-   "desc": "Dive Curaçao’s 116-page digital field guide turns the island’s famous shore-diving freedom into a simple plan: pick a site, tap […] The post Curaçao’s dive sites mapped in new free field guide appeared first on DIVE Magazine .",
    "img": ""
   },
   {
