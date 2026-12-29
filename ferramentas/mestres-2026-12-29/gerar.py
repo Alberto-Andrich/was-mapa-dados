@@ -8,7 +8,7 @@ import base, impacto as IM, textos as X, retratos as F
 from commons import chave
 from urllib.parse import urlsplit, quote
 for i in range(1, 8): __import__('p0%d' % i)
-V = '1.2.0'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
+V = '1.2.1'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
 WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'; SITE = 'https://www.worldadventuresociety.org'; CAM = '/world/masters'
 S = D + '/v1-novos/mestres'; os.makedirs(S, exist_ok=True); erros = []; espera = set()
 IDX = {i['p']: i['l'] for i in json.load(open(R + '/v1/busca/indice.json', encoding='utf8'))['itens']}

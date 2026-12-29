@@ -1,4 +1,4 @@
-/* WAS · Mestres 1.2.0 · 29/12/2026. Filtro por campo e por época, busca simples; endereço com #cosmologia, #antiga ou #galileu. O texto todo já vem no HTML, posto pelo porteiro; se não vier (espelho), este script busca o mesmo corpo. Sem script a lista aparece inteira. */
+/* WAS · Mestres 1.2.1 · 29/12/2026. Filtro por campo e por época, busca simples; endereço com #cosmologia, #antiga ou #galileu. O texto todo já vem no HTML, posto pelo porteiro; se não vier (espelho), este script busca o mesmo corpo. Sem script a lista aparece inteira. */
 (function(){
 'use strict';
 if(window.__wasMestres)return;window.__wasMestres=1;
@@ -34,7 +34,7 @@ addEventListener('hashchange',doEndereco);doEndereco();
 function vai(){
 var el=document.getElementById('was-mestres');if(el){liga(el);return}
 var h=document.querySelector('header.pg-avex-section,.pg-avex-section');if(!h)return;
-fetch(B+'/v1/mestres/corpo-1.2.0-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
+fetch(B+'/v1/mestres/corpo-1.2.1-'+l+'.html').then(function(r){if(!r.ok)throw r.status;return r.text()}).then(function(t){
 if(!document.getElementById('was-mestres'))h.insertAdjacentHTML('afterend',t);
 liga(document.getElementById('was-mestres'));
 }).catch(function(){if(!n){n=1;setTimeout(vai,1500)}});
