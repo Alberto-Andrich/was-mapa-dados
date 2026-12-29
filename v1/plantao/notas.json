@@ -1,6 +1,304 @@
 {
- "atualizado": "2026-12-29T17:10+00:00",
+ "atualizado": "2026-12-29T21:12+00:00",
  "notas": [
+  {
+   "id": "cc6381be69",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T15:52:13+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Rochas trazidas pelas Apollo indicam que os meteoritos não encheram os oceanos da Terra",
+     "resumo": [
+      "Pesquisadores da Universidade do Novo México mediram com alta precisão três isótopos de oxigênio no solo lunar trazido pelas missões Apollo para separar o material deixado por meteoritos ao longo de 4 bilhões de anos.",
+      "Pelas contas do estudo, publicado na PNAS, os impactos teriam trazido à Terra no máximo alguns por cento da água de um oceano, enquanto o planeta guarda o equivalente a vários. Os autores ressalvam que isso não quer dizer que os meteoritos não trouxeram nenhuma água."
+     ],
+     "alt": "Amostra de solo lunar trazida por uma missão Apollo"
+    },
+    "en": {
+     "titulo": "Apollo samples suggest meteorites did not fill Earth’s oceans",
+     "resumo": [
+      "University of New Mexico researchers made high-precision measurements of three oxygen isotopes in lunar soil brought back by the Apollo missions, to separate material left by meteorites over 4 billion years.",
+      "By the study’s estimate, published in PNAS, impacts delivered to Earth at most a few percent of one ocean’s worth of water, while the planet holds the equivalent of several. The authors stress this does not mean meteorites brought no water at all."
+     ],
+     "alt": "Lunar soil sample returned by an Apollo mission"
+    },
+    "es": {
+     "titulo": "Las rocas de las Apolo indican que los meteoritos no llenaron los océanos de la Tierra",
+     "resumo": [
+      "Investigadores de la Universidad de Nuevo México midieron con gran precisión tres isótopos de oxígeno en el suelo lunar traído por las misiones Apolo para separar el material dejado por meteoritos durante 4000 millones de años.",
+      "Según el estudio, publicado en PNAS, los impactos habrían traído a la Tierra como mucho un pequeño porcentaje del agua de un océano, mientras que el planeta guarda el equivalente a varios. Los autores aclaran que eso no significa que los meteoritos no aportaran nada de agua."
+     ],
+     "alt": "Muestra de suelo lunar traída por una misión Apolo"
+    },
+    "fr": {
+     "titulo": "Les échantillons Apollo suggèrent que les météorites n’ont pas rempli les océans terrestres",
+     "resumo": [
+      "Des chercheurs de l’université du Nouveau-Mexique ont mesuré avec une grande précision trois isotopes de l’oxygène dans le sol lunaire rapporté par les missions Apollo, afin d’isoler la matière laissée par les météorites en 4 milliards d’années.",
+      "Selon l’étude, parue dans PNAS, les impacts auraient apporté à la Terre au plus quelques pour cent de l’eau d’un océan, alors que la planète en contient l’équivalent de plusieurs. Les auteurs précisent que cela ne veut pas dire que les météorites n’ont apporté aucune eau."
+     ],
+     "alt": "Échantillon de sol lunaire rapporté par une mission Apollo"
+    }
+   },
+   "img": "cc6381be69",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sample_10046_S69-45610.jpg/1920px-Sample_10046_S69-45610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "cc6381be69-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Apollo_11_sample_10020%2C57.jpg/1920px-Apollo_11_sample_10020%2C57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "NASA, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 11 sample 10020,57.jpg"
+    },
+    {
+     "img": "cc6381be69-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Apollo_11_moon_rock%2C_sample_10072%2C80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Mitch Ames, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Apollo 11 moon rock, sample 10072,80.jpg"
+    },
+    {
+     "img": "cc6381be69-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Eugene A. CernanPhotomontage by User:Grunpfnul, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg"
+    }
+   ]
+  },
+  {
+   "id": "c4bed470bb",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T15:02:37+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Fósseis do Velociraptor escondiam três espécies novas de dinossauro",
+     "resumo": [
+      "Um método estatístico do Museu Americano de História Natural e da Universidade Stony Brook mostrou que os fósseis atribuídos a uma só espécie, o Velociraptor mongoliensis, são na verdade de quatro espécies.",
+      "As novas são Velociraptor galtuul, Velociraptor djadokhtari e Pterolestes fenex, de um gênero novo. A maioria dos fósseis saiu do deserto de Gobi, na Mongólia, em expedições dos anos 1990. O método usa traços do crânio que se formam cedo no embrião, como o caminho de nervos e vasos."
+     ],
+     "alt": "Crânio fóssil de Velociraptor"
+    },
+    "en": {
+     "titulo": "Velociraptor fossils were hiding three new dinosaur species",
+     "resumo": [
+      "A statistical method from the American Museum of Natural History and Stony Brook University shows that fossils assigned to a single species, Velociraptor mongoliensis, actually belong to four species.",
+      "The new ones are Velociraptor galtuul, Velociraptor djadokhtari and Pterolestes fenex, from a new genus. Most of the fossils came from Mongolia’s Gobi Desert during expeditions in the 1990s. The method relies on skull features that form early in the embryo, such as the paths of nerves and blood vessels."
+     ],
+     "alt": "Fossil skull of Velociraptor"
+    },
+    "es": {
+     "titulo": "Los fósiles de Velociraptor escondían tres especies nuevas de dinosaurio",
+     "resumo": [
+      "Un método estadístico del Museo Americano de Historia Natural y la Universidad Stony Brook mostró que los fósiles atribuidos a una sola especie, Velociraptor mongoliensis, son en realidad de cuatro especies.",
+      "Las nuevas son Velociraptor galtuul, Velociraptor djadokhtari y Pterolestes fenex, de un género nuevo. La mayoría de los fósiles salió del desierto de Gobi, en Mongolia, en expediciones de los años noventa. El método usa rasgos del cráneo que se forman temprano en el embrión, como el recorrido de nervios y vasos."
+     ],
+     "alt": "Cráneo fósil de Velociraptor"
+    },
+    "fr": {
+     "titulo": "Les fossiles de Velociraptor cachaient trois nouvelles espèces de dinosaures",
+     "resumo": [
+      "Une méthode statistique de l’American Museum of Natural History et de l’université Stony Brook montre que les fossiles attribués à une seule espèce, Velociraptor mongoliensis, appartiennent en fait à quatre espèces.",
+      "Les nouvelles sont Velociraptor galtuul, Velociraptor djadokhtari et Pterolestes fenex, d’un genre nouveau. La plupart des fossiles viennent du désert de Gobi, en Mongolie, lors d’expéditions des années 1990. La méthode s’appuie sur des traits du crâne qui se forment tôt chez l’embryon, comme le trajet des nerfs et des vaisseaux."
+     ],
+     "alt": "Crâne fossile de Velociraptor"
+    }
+   },
+   "img": "c4bed470bb",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Velociraptor_mongoliensis_AMNH_6515.jpg/1920px-Velociraptor_mongoliensis_AMNH_6515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Smokeybjb, Wikimedia Commons, CC BY-SA 3.0",
+   "galeria": [
+    {
+     "img": "c4bed470bb-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Velociraptor_specimen_IGM.jpg/1920px-Velociraptor_specimen_IGM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Eden, Janine and Jim, Wikimedia Commons, CC BY 2.0",
+     "ilustr": true,
+     "arquivo": "File:Velociraptor specimen IGM.jpg"
+    },
+    {
+     "img": "c4bed470bb-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Velociraptor_MPC-D_100_982.jpg/1920px-Velociraptor_MPC-D_100_982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Gabriele Bindellini, Alfio Moscarella, Peter Makovicky, Fabio Manucci, Marco Rom, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Velociraptor MPC-D 100 982.jpg"
+    }
+   ]
+  },
+  {
+   "id": "2f36694fd8",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T12:31:37+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Câmera de segurança filmou a falha do terremoto de Mianmar deslizando em curva",
+     "resumo": [
+      "Uma câmera instalada a uns 20 metros da falha de Sagaing filmou o chão se deslocando durante o terremoto de magnitude 7,7 que atingiu Mianmar em 28 de março de 2025.",
+      "Pesquisadores da Universidade de Kyoto calcularam que a falha andou cerca de 2,5 metros em 1,3 segundo e que o movimento começou num caminho curvo antes de ficar reto. É a primeira prova visual direta de deslizamento curvo, segundo o estudo na revista The Seismic Record."
+     ],
+     "alt": "Região da falha de Sagaing, em Mianmar"
+    },
+    "en": {
+     "titulo": "Security camera filmed Myanmar’s earthquake fault slipping along a curve",
+     "resumo": [
+      "A camera about 20 metres from the Sagaing Fault filmed the ground moving during the magnitude 7.7 earthquake that struck Myanmar on 28 March 2025.",
+      "Kyoto University researchers calculated that the fault moved about 2.5 metres in 1.3 seconds, and that the motion started on a curved path before straightening. It is the first direct visual evidence of curved fault slip, according to the study in The Seismic Record."
+     ],
+     "alt": "Area of the Sagaing Fault, Myanmar"
+    },
+    "es": {
+     "titulo": "Una cámara de seguridad filmó la falla del terremoto de Myanmar deslizándose en curva",
+     "resumo": [
+      "Una cámara situada a unos 20 metros de la falla de Sagaing filmó el suelo moviéndose durante el terremoto de magnitud 7,7 que sacudió Myanmar el 28 de marzo de 2025.",
+      "Investigadores de la Universidad de Kioto calcularon que la falla se desplazó unos 2,5 metros en 1,3 segundos y que el movimiento empezó en una trayectoria curva antes de volverse recto. Es la primera prueba visual directa de deslizamiento curvo, según el estudio en The Seismic Record."
+     ],
+     "alt": "Zona de la falla de Sagaing, en Myanmar"
+    },
+    "fr": {
+     "titulo": "Une caméra de surveillance a filmé la faille du séisme birman glisser en courbe",
+     "resumo": [
+      "Une caméra placée à environ 20 mètres de la faille de Sagaing a filmé le sol en mouvement pendant le séisme de magnitude 7,7 qui a frappé la Birmanie le 28 mars 2025.",
+      "Des chercheurs de l’université de Kyoto ont calculé que la faille s’est déplacée d’environ 2,5 mètres en 1,3 seconde, et que le mouvement a d’abord suivi une trajectoire courbe avant de devenir rectiligne. C’est la première preuve visuelle directe d’un glissement courbe, selon l’étude parue dans The Seismic Record."
+     ],
+     "alt": "Zone de la faille de Sagaing, en Birmanie"
+    }
+   },
+   "img": "2f36694fd8",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Collapsed_Ava_Bridge_%282%29.jpg/1920px-Collapsed_Ava_Bridge_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Ninjastrikers, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "2f36694fd8-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg/1920px-A_damaged_bridge_on_Yangon%E2%80%93Mandalay_Expressway_after_the_2025_Myanmar_earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Ninjastrikers, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:A damaged bridge on Yangon–Mandalay Expressway after the 2025 Myanmar earthquake.jpg"
+    },
+    {
+     "img": "2f36694fd8-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Collpased_building_in_Naypyidaw%2C_2025_Earthquake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "User:Minntheking, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Collpased building in Naypyidaw, 2025 Earthquake.jpg"
+    }
+   ]
+  },
+  {
+   "id": "7f944f5ff2",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-29T15:23:02+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Chandra, XMM-Newton e Webb juntam raios X e infravermelho numa imagem de Orion A",
+     "resumo": [
+      "Orion A é uma nuvem gigante de gás e poeira onde nascem estrelas. A nova imagem combina raios X dos observatórios Chandra, da NASA, e XMM-Newton, da ESA, com o infravermelho do telescópio James Webb.",
+      "Os raios X, em rosa e roxo, mostram estrelas jovens que lançam rajadas de radiação e ventos fortes na nuvem. O Webb revela o gás, com formas que lembram pingentes de gelo, que é a matéria-prima de estrelas futuras."
+     ],
+     "alt": "Nuvem de gás e poeira de Orion A em dourado, laranja, azul e verde, com estrelas jovens em rosa"
+    },
+    "en": {
+     "titulo": "Chandra, XMM-Newton and Webb combine X-rays and infrared in a view of Orion A",
+     "resumo": [
+      "Orion A is a giant cloud of gas and dust where stars are born. The new image combines X-rays from NASA’s Chandra and ESA’s XMM-Newton observatories with infrared light from the James Webb Space Telescope.",
+      "The X-rays, in pink and purple, reveal young stars blasting the cloud with bursts of radiation and strong winds. Webb shows the gas, with icicle-like shapes, that is the raw material for future stars."
+     ],
+     "alt": "Orion A gas and dust cloud in gold, orange, blue and green, with young stars in pink"
+    },
+    "es": {
+     "titulo": "Chandra, XMM-Newton y Webb combinan rayos X e infrarrojo en una imagen de Orión A",
+     "resumo": [
+      "Orión A es una nube gigante de gas y polvo donde nacen estrellas. La nueva imagen combina rayos X de los observatorios Chandra, de la NASA, y XMM-Newton, de la ESA, con el infrarrojo del telescopio James Webb.",
+      "Los rayos X, en rosa y morado, muestran estrellas jóvenes que lanzan ráfagas de radiación y vientos fuertes sobre la nube. El Webb revela el gas, con formas que recuerdan carámbanos, que es la materia prima de futuras estrellas."
+     ],
+     "alt": "Nube de gas y polvo de Orión A en dorado, naranja, azul y verde, con estrellas jóvenes en rosa"
+    },
+    "fr": {
+     "titulo": "Chandra, XMM-Newton et Webb réunissent rayons X et infrarouge dans une vue d’Orion A",
+     "resumo": [
+      "Orion A est un nuage géant de gaz et de poussière où naissent des étoiles. La nouvelle image combine les rayons X des observatoires Chandra, de la NASA, et XMM-Newton, de l’ESA, avec l’infrarouge du télescope James Webb.",
+      "Les rayons X, en rose et violet, montrent de jeunes étoiles qui projettent des bouffées de rayonnement et des vents puissants dans le nuage. Webb dévoile le gaz, aux formes de stalactites de glace, qui est la matière première des futures étoiles."
+     ],
+     "alt": "Nuage de gaz et de poussière d’Orion A en or, orange, bleu et vert, avec de jeunes étoiles en rose"
+    }
+   },
+   "img": "7f944f5ff2",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
+   "img_credito": "NASA/CXC/SAO; ESA/XMM-Newton; ESA/Webb/NASA/CSA/T. Megeath, M. Zamani"
+  },
+  {
+   "id": "a56700b119",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/gear-failure-causes-new-delay-for-kobusch/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-29T16:37:48+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Atualização do Everest: alças rasgadas da mochila atrasam de novo Jost Kobusch",
+     "resumo": [
+      "A tentativa do alemão Jost Kobusch de subir o Everest sozinho no inverno, pela aresta oeste, sofreu novo atraso: as alças da mochila rasgaram e ele teve de descer para consertá-las.",
+      "Depois do reparo, Kobusch voltou a subir nesta terça-feira, 29 de dezembro."
+     ],
+     "alt": "Aresta oeste do Everest"
+    },
+    "en": {
+     "titulo": "Everest update: torn backpack straps delay Jost Kobusch again",
+     "resumo": [
+      "German climber Jost Kobusch’s solo winter attempt on Everest’s West Ridge has hit another delay: his backpack straps tore and he had to retreat to fix them.",
+      "After the repair, Kobusch set off again on Tuesday, 29 December."
+     ],
+     "alt": "West Ridge of Everest"
+    },
+    "es": {
+     "titulo": "Actualización del Everest: las correas rotas de la mochila vuelven a retrasar a Jost Kobusch",
+     "resumo": [
+      "El intento del alemán Jost Kobusch de subir el Everest en solitario y en invierno por la arista oeste sufrió un nuevo retraso: se le rompieron las correas de la mochila y tuvo que bajar para arreglarlas.",
+      "Tras la reparación, Kobusch volvió a subir este martes 29 de diciembre."
+     ],
+     "alt": "Arista oeste del Everest"
+    },
+    "fr": {
+     "titulo": "Point sur l’Everest : des bretelles de sac déchirées retardent encore Jost Kobusch",
+     "resumo": [
+      "La tentative en solo et en hiver de l’Allemand Jost Kobusch sur l’arête ouest de l’Everest a subi un nouveau retard : les bretelles de son sac se sont déchirées et il a dû redescendre pour les réparer.",
+      "Après la réparation, Kobusch est reparti ce mardi 29 décembre."
+     ],
+     "alt": "Arête ouest de l’Everest"
+    }
+   },
+   "img": "a56700b119",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "a56700b119-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg"
+    }
+   ]
+  },
   {
    "id": "d2b4c222e4",
    "cat": "aventura",
@@ -46,7 +344,7 @@
    "img": "d2b4c222e4",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D0%A5%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D1%8B%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D1%8F%D0%B6_%28%D0%BB%D0%B5%D1%82%D0%BE%29.jpg/1920px-%D0%A5%D0%B0%D0%BB%D0%B0%D0%BA%D1%82%D1%8B%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BB%D1%8F%D0%B6_%28%D0%BB%D0%B5%D1%82%D0%BE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Алексей Чернышев, Wikimedia Commons, CC BY-SA 4.0",
+   "img_credito": "Алексей Чернышев1, Wikimedia Commons, CC BY-SA 4.0",
    "galeria": [
     {
      "img": "d2b4c222e4-2",
