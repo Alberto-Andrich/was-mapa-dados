@@ -7,7 +7,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 3. **Antes de perguntar algo ao Alberto:** procurar em DECISOES se ele já respondeu. Se respondeu à outra conta, a resposta vale para as duas.
 4. **Toda resposta dele** entra em DECISOES na hora, com data e hora, por quem recebeu, com push em seguida.
 5. **Ao terminar:** mudar a linha para "Entregue", com o arquivo. Quem recebe confere e escreve "Conferido por" e a hora. Sem isso, não vai para o site.
-6. Cada linha é editada só pela conta dona dela. A Conta 1 é a única que publica, mexe no Webflow e na pasta `v1/`.
+6. Cada linha é editada só pela conta dona dela. Só publica, mexe no Webflow, em `v1/` e em `worker/` a conta que está em `dossies/BASTAO.md` (decisão do Alberto, 29/12/2026, 1h09: a Conta 2 pode assumir tudo, inclusive publicar).
 7. Repositório público: nada de senha, contato, endereço, link secreto ou dado de pessoa.
 
 ## Em andamento
@@ -19,7 +19,6 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Perfil de Celso Cavallini (RETORNO-17), pronto para gravar por cima do atual; falta o ok do Alberto no parágrafo do Aconcágua | 2 F | 1 | `ferramentas/conta2-c/celso/` |
 | Perfil de Vicente Albanez (RETORNO-16), pronto para gravar por cima do atual; antes, ouvir 3 trechos de vídeo | 2 E | 1 | `ferramentas/conta2-c/vicente/` |
 | Perfil de Cristian Dimitrius (RETORNO-15), pronto para gravar por cima do atual | 2 D | 1 | `ferramentas/conta2-c/cristian/` |
 | Perfil de Chicco Mattos (RETORNO-14), rascunho, falta o retrato | 2 | 1 | `ferramentas/conta2-c/chicco/` |
@@ -27,6 +26,7 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Entregue e conferido
 | O quê | De | Conferido por |
 |---|---|---|
+| Perfil de Celso Cavallini (RETORNO-17), sem o parágrafo do Aconcágua | 2 F | 1, no espelho em 29/12, 1h45; falta ouvir os trechos |
 | Perfil de Silvio Martins (RETORNO-13) | 2 | 1, no oficial em 28/12, 15h02 |
 | 23 exploradores novos; Duelo de ideias, 6 textos | 1 | 1, segunda leitura por outro; no oficial em 28/12 |
 | Avisos de segurança (115 trocas) | 2 | 1, 27/12 17h20 (amostra em fonte oficial; o resto na trava do gravador) |
