@@ -1,33 +1,33 @@
 lista: 659; faltam: 0
 novas: 0 prontas: 659 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 3294 erros: 0
-lista: 1589; faltam: 27
-ok 013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Pho-f08c475b (1920, 1280)
+novas: 0 prontas: 3303 erros: 0
+lista: 1598; faltam: 27
 ok 2020-10_Marion_Dufresne_25-c5eca08c (1920, 1080)
+ok Babakoto_INDRI_INDRI_5-d5760603 (1920, 1632)
+ok Babakoto_INDRI_INDRI_8-d6313f0e (1920, 1371)
 ok Bar_Island__Maine_-a019b555 (1920, 1067)
 ok Chemin_es_hydrothermales_du_site_Lucky_Strike__Ifremer_00704-be550ca1 (1920, 1440)
 ok Deep_Discoverer_on_NOAA_Ship_Okeanos_Explorer-83a80e3d (1280, 854)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Domergue_s_leaf_chameleon__Brookesia_thieli__Andasibe-7986e3d9 (1920, 1280)
-ok Earliest_known_human_footprints_-_one_set_-_australopithecus-5994e5a3 (1000, 733)
+ok Eastern_chimpanzee_baby-51fd99e (1920, 1285)
+ok Eastern_chimpanzee-9bdcaa99 (1920, 1285)
+ok Entrance_to_Gombe_Stream_National_Park-397bacfe (1920, 1440)
 ok Expl2366_-_Flickr_-_NOAA_Photo_Library-dd71223d (1920, 2474)
+ok Giant_otter__Pteronura_brasiliensis__juvenile-445109a0 (1920, 1089)
+ok Giant_otters__Pteronura_brasiliensis_-f6faa3ce (1920, 1280)
+ok Gombe_boat_in_Kibirizi_Ward-26885b6a (1920, 1733)
 ok Gulf_of_Mexico_shipwreck_bow_2019-a7a80fd3 (1671, 977)
-ok Indri__Indri_indri___7620901836_-50f0a537 (1920, 1363)
-ok Jaguar__Panthera_onca_palustris__female_Piquiri_River_3-b5a8e033 (1920, 1280)
-ok Jaguar__Panthera_onca_palustris__male_Three_Brothers_River_5-97e3ecaf (1920, 1280)
 ok K_k_p__at_Dunedin_Wildlife_Hospital-e83ea2c3 (1920, 1280)
-ok LakeTurkanaSouthIsland-b5cbbe2b (1759, 925)
 ok Little-spotted_kiwi__Apteryx_owenii_-dd9bec78 (1920, 1285)
 ERRO Maria Reiche 1986.jpg 'imageinfo'
 ok Newtok_-_Alaska_-_August_2019_-_4-bf196022 (1920, 1280)
 ok Nz_Black_Robin__108600329_-9c4136d1 (1920, 1280)
+ok One_of_the_longest_Wood_Bridges_-_Flickr_-_berniedup-fa790385 (1920, 780)
 ok Painted_Hills_-_John_Day_Fossil_Beds_NM_OR_-_12-e470d59 (1920, 1275)
-ok Parson_s_chameleon__Calumma_parsonii_cristifer__female_Andas-e8fc75e8 (1920, 1280)
 ok Rio_das_Contas_19-09-2013__de_Ilh_us_para_Camamu__-_panorami-35273a7d (1920, 1280)
 ok The_MUSE_instrument_makes_the_final_ascent_to_the_Very_Large-68f598d1 (1920, 1278)
 ok The_Needles__49098-a-34795063 (1920, 1383)
-ok This_is_Oldonyo_Lengai_Mountains__found_at_Lake_Natron__Arus-e20bd826 (1920, 1440)
 ok View_of_the_Igara_Parana_River_beneath_La_Chorrera-bf312aca (1200, 892)
 ok Vista_lateral_da_Janela_do_C_u-5a0d9ecf (1920, 1280)
-novas: 25 prontas: 3319 erros: 2
+novas: 25 prontas: 3328 erros: 2
