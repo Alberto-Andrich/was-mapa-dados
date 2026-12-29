@@ -1038,3 +1038,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - Aconcágua: caixa de segurança aprovada. Página no ESPELHO: `/world/hanging-over-aconcagua` (página `6b34166398fa21bc6bd613ae`), 4 línguas, 8 fotos, gerador `ferramentas/relatos/aconcagua/gera.py`. Escondida no oficial por `EM_LEITURA` (porteiro) e `EXCL` (busca). Liberar: tirar dos dois.
 - Marcos Palhares: mensagem ENVIADA com as duas reportagens. Eduardo Nery: documentos entregues a ele em PDF. GitHub: abrindo o pedido ao suporte.
 - Material do Flávio Leão: 30/12. Fotos de Marrakech: depois das mensagens.
+- 29/12, 17h30: Eduardo Nery: documentos ENVIADOS por ele para a revisão jurídica (autorização de uso e Convite aos Exploradores). Até a resposta, seguem travados: envio do convite e abertura dos formulários de colaboradores.
