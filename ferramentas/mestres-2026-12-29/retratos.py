@@ -5,7 +5,7 @@ def L(pt, en, es, fr, autor, lic=PD):
     lic = [lic] * 4 if isinstance(lic, str) else lic
     via = ['via Wikimedia Commons', 'via Wikimedia Commons', 'vía Wikimedia Commons', 'via Wikimedia Commons']
     return [f'{t} {autor[i] if isinstance(autor, list) else autor}, {lic[i]}, {via[i]}.' for i, t in enumerate((pt, en, es, fr))]
-IMAG = ['O rosto é imaginado: não existe retrato antigo dele.', 'The face is imagined: no ancient portrait of him exists.', 'El rostro es imaginado: no existe un retrato antiguo suyo.', 'Le visage est imaginé : il n’existe aucun portrait antique de lui.']
+IMAG = ['O rosto é imaginado: não existe retrato antigo dele.', 'The face is imagined: no ancient portrait of him exists.', 'El rostro es imaginado: no existe un retrato antiguo suyo.', 'Le visage est imaginé : il n’existe aucun portrait antique de lui.']
 PRONTOS = {
  'eratostenes': ('Eratosthenes Teaching in Alexandria (Bernardo Strozzi, Montreal).jpg', (.27, .27, .50), L(*IMAG, ['Pintura de Bernardo Strozzi, por volta de 1635', 'Painting by Bernardo Strozzi, around 1635', 'Pintura de Bernardo Strozzi, hacia 1635', 'Tableau de Bernardo Strozzi, vers 1635'])),
  'ptolomeu': ('Ptolemy 1476 with armillary sphere model.jpg', (.44, .36, .66), L(*IMAG, ['Justus van Gent e Pedro Berruguete, cerca de 1476, Louvre', 'Justus van Gent and Pedro Berruguete, around 1476, Louvre', 'Justus van Gent y Pedro Berruguete, hacia 1476, Louvre', 'Juste de Gand et Pedro Berruguete, vers 1476, Louvre'])),
@@ -16,29 +16,29 @@ PRONTOS = {
  'katherine-johnson': ('Katherine Johnson at NASA, in 1966.jpg', (.43, .42, .56), L('Katherine Johnson na NASA, em 1966.', 'Katherine Johnson at NASA in 1966.', 'Katherine Johnson en la NASA, en 1966.', 'Katherine Johnson à la NASA, en 1966.', 'NASA, Adam Cuerden')),
  'lynn-margulis': ('Lynn Margulis 2005.jpg', (.50, .42, .62), L('Lynn Margulis em La Coruña, em 2005.', 'Lynn Margulis in La Coruña in 2005.', 'Lynn Margulis en La Coruña, en 2005.', 'Lynn Margulis à La Corogne, en 2005.', 'Javier Pedreira', 'CC BY 2.0')),
  'rachel-carson': ('Rachel Carson w.jpg', (.48, .46, .92), L('Rachel Carson.', 'Rachel Carson.', 'Rachel Carson.', 'Rachel Carson.', 'U.S. Fish and Wildlife Service')),
+ 'copernico': ('Nikolaus Kopernikus.jpg', (0.41, 0.42, 0.82), L('Copérnico, retrato de Toruń, cerca de 1580.', 'Copernicus, portrait in Toruń, around 1580.', 'Copérnico, retrato de Toruń, hacia 1580.', 'Copernic, portrait de Toruń, vers 1580.', ['Autor desconhecido', 'Unknown artist', 'Autor desconocido', 'Auteur inconnu'])),
+ 'kepler': ('Johannes Kepler, van der Heyden.jpg', (0.54, 0.57, 0.58), L('Kepler em gravura do século 17.', 'Kepler in a 17th-century engraving.', 'Kepler en un grabado del siglo XVII.', 'Kepler, gravure du XVIIe siècle.', 'Jacob van der Heyden')),
+ 'caroline-herschel': ('Herschel Caroline 1829.jpg', (0.47, 0.45, 0.64), L('Caroline Herschel em 1829.', 'Caroline Herschel in 1829.', 'Caroline Herschel en 1829.', 'Caroline Herschel en 1829.', 'M. F. Tielemann')),
+ 'henrietta-leavitt': ('Henrietta Swan Leavitt.jpg', (0.46, 0.48, 0.68), L('Henrietta Leavitt por volta de 1898.', 'Henrietta Leavitt around 1898.', 'Henrietta Leavitt hacia 1898.', 'Henrietta Leavitt vers 1898.', ['Autor desconhecido', 'Unknown photographer', 'Autor desconocido', 'Auteur inconnu'])),
+ 'marie-curie': ('Marie Curie c. 1920s.jpg', (0.42, 0.44, 0.74), L('Marie Curie nos anos 1920.', 'Marie Curie in the 1920s.', 'Marie Curie en los años veinte.', 'Marie Curie dans les années 1920.', 'Henri Manuel')),
+ 'chien-shiung-wu': ('Chien-Shiung Wu (1912-1997) in 1963 - Restoration.jpg', (0.53, 0.275, 0.32), L('Chien-Shiung Wu no laboratório, em 1963.', 'Chien-Shiung Wu in the laboratory in 1963.', 'Chien-Shiung Wu en el laboratorio, en 1963.', 'Chien-Shiung Wu au laboratoire, en 1963.', 'Science Service, Smithsonian Institution Archives', ['sem restrições conhecidas', 'no known restrictions', 'sin restricciones conocidas', 'sans restriction connue'])),
+ 'richard-feynman': ("Richard Feynman's badge photo from Los Alamos National Laboratory.jpg", (0.52, 0.575, 0.76), L('Feynman no crachá de Los Alamos.', 'Feynman in his Los Alamos badge photo.', 'Feynman en su credencial de Los Álamos.', 'Feynman sur son badge de Los Alamos.', 'Los Alamos National Laboratory', 'CC0')),
+ 'abdus-salam': ('Abdus Salam 1987.jpg', (0.55, 0.39, 0.76), L('Abdus Salam em Amsterdã, em 1987.', 'Abdus Salam in Amsterdam in 1987.', 'Abdus Salam en Ámsterdam, en 1987.', 'Abdus Salam à Amsterdam, en 1987.', 'Bart Molendijk / Anefo', 'CC BY-SA 3.0 NL')),
+ 'carl-sagan': ('Carl Sagan Planetary Society cropped.png', (0.53, 0.32, 0.62), L('Carl Sagan, um dos fundadores da Planetary Society.', 'Carl Sagan, a founder of the Planetary Society.', 'Carl Sagan, uno de los fundadores de la Planetary Society.', 'Carl Sagan, l’un des fondateurs de la Planetary Society.', 'NASA/JPL')),
+ 'stephen-hawking': ('Stephen hawking 2008 nasa.jpg', (0.36, 0.44, 0.38), L('Stephen Hawking numa palestra da NASA, em 2008.', 'Stephen Hawking at a NASA lecture in 2008.', 'Stephen Hawking en una charla de la NASA, en 2008.', 'Stephen Hawking lors d’une conférence de la NASA, en 2008.', 'NASA/Paul Alers')),
+ 'jocelyn-bell-burnell': ('Susan Jocelyn Bell (Burnell), 1967.jpg', (0.5, 0.44, 0.86), L('Jocelyn Bell em junho de 1967.', 'Jocelyn Bell in June 1967.', 'Jocelyn Bell en junio de 1967.', 'Jocelyn Bell en juin 1967.', 'Roger W. Haworth', 'CC BY-SA 2.0')),
+ 'vera-rubin': ('Vera Rubin measuring spectra.jpg', (0.32, 0.19, 0.36), L('Vera Rubin mede espectros, em 1974.', 'Vera Rubin measuring spectra in 1974.', 'Vera Rubin mide espectros, en 1974.', 'Vera Rubin mesure des spectres, en 1974.', 'NOIRLab/NSF/AURA', 'CC BY 4.0')),
+ 'brian-cox': ('Professor Brian Cox OBE FRS.jpg', (0.54, 0.4, 0.58), L('Brian Cox.', 'Brian Cox.', 'Brian Cox.', 'Brian Cox.', 'Duncan.Hull', 'CC BY-SA 4.0')),
+ 'gladys-west': ('181206-F-DT527-087 (cropped).jpg', (0.52, 0.43, 0.78), L('Gladys West em 2018.', 'Gladys West in 2018.', 'Gladys West en 2018.', 'Gladys West en 2018.', ['Adrian Cadiz, Força Aérea dos EUA', 'Adrian Cadiz, U.S. Air Force', 'Adrian Cadiz, Fuerza Aérea de EE. UU.', 'Adrian Cadiz, U.S. Air Force'])),
+ 'milton-santos': ('Milton Santos (TV Brasil).jpg', (0.665, 0.335, 0.66), L('Milton Santos.', 'Milton Santos.', 'Milton Santos.', 'Milton Santos.', 'TV Brasil', 'CC BY 3.0 BR')),
+ 'cesar-lattes': ('César Lattes (crop 1).jpg', (0.48, 0.375, 0.72), L('César Lattes.', 'César Lattes.', 'César Lattes.', 'César Lattes.', ['Correio da Manhã, Arquivo Nacional', 'Correio da Manhã, Arquivo Nacional', 'Correio da Manhã, Arquivo Nacional', 'Correio da Manhã, Arquivo Nacional'])),
+ 'inge-lehmann': ('Inge Lehman.jpg', (0.48, 0.5, 0.7), L('Inge Lehmann em 1932.', 'Inge Lehmann in 1932.', 'Inge Lehmann en 1932.', 'Inge Lehmann en 1932.', 'Even Neuhaus, Det Kgl. Bibliotek')),
+ 'marcelo-gleiser': ('LowResMarcelo-Gleiser.jpg', (0.55, 0.53, 0.72), L('Marcelo Gleiser.', 'Marcelo Gleiser.', 'Marcelo Gleiser.', 'Marcelo Gleiser.', 'Marcelo Gleiser', 'CC BY-SA 4.0')),
 }
 A_PEDIR = {  # slug: (arquivo no Commons, o que se leu na busca em 29/12/2026)
- 'copernico': ('Nikolaus Kopernikus.jpg', 'domínio público; retrato de Toruń, cerca de 1580, 1024 x 1001'),
- 'kepler': ('Johannes Kepler, van der Heyden.jpg', 'domínio público; gravura de Jacob van der Heyden. NÃO usar "Johannes Kepler 1610.jpg": o próprio Commons diz que é outro homem'),
- 'caroline-herschel': ('Herschel Caroline 1829.jpg', 'domínio público; M. G. Tieleman, 1829, 1500 x 1850'),
- 'henrietta-leavitt': ('Henrietta Swan Leavitt.jpg', 'domínio público nos EUA (antes de 1931); cerca de 1898, 2388 x 3171'),
  'edwin-hubble': ('Studio portrait photograph of Edwin Powell Hubble.JPG', 'domínio público nos EUA (sem aviso de direitos); Johan Hagemeyer, 1931. O autor morreu em 1962: conferir se serve fora dos EUA'),
  'georges-lemaitre': ('GLemaitre30.jpg', 'marcada domínio público, autor desconhecido, 1930; 602 x 900. O Commons já apagou outra foto dele: conferir'),
- 'marie-curie': ('Marie Curie c. 1920s.jpg', 'domínio público; Henri Manuel (morto em 1947), 1920 x 2609'),
- 'chien-shiung-wu': ('Chien-Shiung Wu (1912-1997) in 1963 - Restoration.jpg', 'sem restrições conhecidas, Smithsonian Institution Archives'),
- 'richard-feynman': ("Richard Feynman's badge photo from Los Alamos National Laboratory.jpg", 'CC0; Los Alamos National Laboratory, 2490 x 3058'),
- 'abdus-salam': ('Abdus Salam 1987.jpg', 'CC BY-SA 3.0 nl; Bart Molendijk / Anefo, 1520 x 1872'),
- 'carl-sagan': ('Carl Sagan Planetary Society cropped.png', 'domínio público, NASA JPL; pequena, 326 x 389'),
- 'stephen-hawking': ('Stephen hawking 2008 nasa.jpg', 'domínio público, NASA/Paul Alers, 2591 x 2709'),
- 'jocelyn-bell-burnell': ('Susan Jocelyn Bell (Burnell), 1967.jpg', 'CC BY-SA 2.0; Roger W Haworth'),
- 'vera-rubin': ('Vera Rubin measuring spectra.jpg', 'CC BY 4.0; NOIRLab/NSF/AURA, 1920 x 1525'),
- 'brian-cox': ('Professor Brian Cox OBE FRS.jpg', 'CC BY-SA 3.0; Royal Society, 960 x 1440'),
- 'gladys-west': ('181206-F-DT527-087 (cropped).jpg', 'domínio público, Força Aérea dos EUA, 2459 x 2965'),
- 'milton-santos': ('Milton Santos (TV Brasil).jpg', 'CC BY 3.0 br; TV Brasil, 881 x 673'),
  'meghnad-saha': ('Dr-Meghnad-Saha.jpg', 'domínio público na Índia, 444 x 640'),
- 'cesar-lattes': ('César Lattes (crop 1).jpg', 'Arquivo Nacional; a etiqueta desta versão não apareceu na busca: conferir'),
- 'inge-lehmann': ('Inge Lehman.jpg', 'Even Neuhaus, 1932, Biblioteca Real da Dinamarca; licença a conferir'),
- 'marcelo-gleiser': ('LowResMarcelo-Gleiser.jpg', 'licença NÃO vista: conferir'),
 }
 SEM = {'aristarco': 'só estátua moderna', 'hiparco': 'só imagem inventada', 'zhang-heng': 'só busto moderno e selo', 'hipatia': 'só imagem inventada', 'aryabhata': 'só estátua moderna; não há registro do rosto', 'al-khwarizmi': 'só estátua e selo', 'ibn-al-haytham': 'só imagem inventada',
  'al-biruni': 'só imagem inventada', 'shen-kuo': 'só imagem moderna', 'ulugh-beg': 'só reconstituição', 'wang-zhenyi': 'só desenho moderno', 'chandrasekhar': 'fotos com direitos em dúvida (American Institute of Physics)', 'rosalind-franklin': 'fotos com direitos reservados', 'beatrice-tinsley': 'nenhuma livre à vista',

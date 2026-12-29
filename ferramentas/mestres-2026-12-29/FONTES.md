@@ -1,11 +1,11 @@
 # Fontes da página Mestres
 Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. Uma linha por fato. Gerado por `gerar.py`; corrigir em `partes/`.
-47 pessoas, 18 mulheres, 169 fontes.
+47 pessoas, 18 mulheres, 175 fontes.
 
 ## Aristarco de Samos
 - Sol no centro, tratado que sobrou, Arquimedes: https://mathshistory.st-andrews.ac.uk/Mathematicians/Aristarchus.html
 - Cleantes e a impiedade: https://pages.uoregon.edu/jschombe/glossary/aristarchus.html
-- Por volta de 250 a.C., 1.700 anos antes de Copérnico: https://sites.utexas.edu/swilson/files/2022/11/Wilson_Aristarchus_Nov2022.pdf
+- Dezoito séculos antes de Copérnico; tratado que sobrou: https://mathshistory.st-andrews.ac.uk/DSB/Aristarchus.pdf
 
 ## Eratóstenes
 - Poço de Siena contado por viajantes, medida, apelido Beta: https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth
@@ -14,6 +14,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 ## Hiparco
 - Rodes, palimpsesto de Santa Catarina e a dúvida de Schaefer: https://skyandtelescope.org/astronomy-news/lost-star-catalog-of-ancient-times-comes-to-light/
 - Precessão achada por comparação com medidas do século 3 a.C.: https://davidson.weizmann.ac.il/en/online/sciencepanorama/ancient-star-catalogs-mapping-skies
+- Comparação com Timócaris, uns 150 anos antes: https://pages.uoregon.edu/jschombe/glossary/hipparchus.html
 - Anúncio de 2022: https://www.scientificamerican.com/article/first-known-map-of-night-sky-found-hidden-in-medieval-parchment/
 
 ## Zhang Heng
@@ -59,6 +60,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 
 ## Ulugh Beg
 - Sextante de 40 m, catálogo, Vyatkin 1908: https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm
+- Arco revestido de mármore: https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ulugh-beg-0
 - Datas e instrumento: https://mathshistory.st-andrews.ac.uk/DSB/Ulugh_Beg.pdf
 - Neto de Tamerlão; visita: https://www.atlasobscura.com/places/ulugh-beg-observatory
 - Morte ligada ao filho: https://en.wikipedia.org/wiki/Ulugh_Beg_Observatory
@@ -84,6 +86,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 
 ## Isaac Newton
 - Lanternas tomadas por cometas: https://www.worldhistory.org/wiki/I/Isaac-Newton.htm
+- O susto foi em Grantham, onde ele estudava: https://mathshistory.st-andrews.ac.uk/BEA/newton_bea.pdf
 - Pêndulo de Caiena e a forma da Terra: https://aps.org/apsnews/2022/10/newton-earth-shape
 - Lapônia e Andes confirmam: https://newsroom.ucla.edu/stories/ucla-faculty-voice-debating-the-shape-of-the-earth
 
@@ -109,6 +112,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 ## Henrietta Leavitt
 - Placas de Arequipa, estrelas variáveis: https://mathshistory.st-andrews.ac.uk/BEA/leavitt_bea.pdf
 - Perda da audição, estação do Peru: https://www.womenshistory.org/node/2425
+- Carta de 1925 para a indicação: https://aasarchives.blob.core.windows.net/archives/BAAS/v36n2/aas204/63.htm
 - Mittag-Leffler e o Nobel: https://www.aps.org/apsnews/2017/12/death-henrietta-swan-leavitt-1921
 
 ## Albert Einstein
@@ -119,6 +123,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 ## Inge Lehmann
 - Domingo no jardim, caixas de aveia: https://www.amnh.org/education/resources/rfl/web/essaybooks/earth/p_lehmann.html
 - Estações na Groenlândia; datas: https://daily.jstor.org/the-woman-who-found-the-earths-inner-core
+- Núcleo sólido: sugerido nos anos 1940, provado em 1971: https://core2.gsfc.nasa.gov/MIRROR_www_astro_oma_be/history.html
 - Artigo de 1936: https://www.aps.org/apsnews/2023/08/seismologist-lehmann-earth-inner-core
 
 ## Edwin Hubble
@@ -175,14 +180,14 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 ## Margaret Burbidge
 - Artigo de 1957; passou por assistente do marido: https://www.universityofcalifornia.edu/news/trailblazing-astronomer-margaret-burbidge-turns-100-years-old
 - Cabana sem aquecimento: https://www.nyas.org/?p=25121
-- Prêmio recusado, 1972: https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/about-department-physics-and-astronomy/history/noted-alumni/trailblazing-astronomer-professor-margaret-burbidge
+- Prêmio recusado em maio de 1971: https://physicstoday.aip.org/news/the-award-rejection-that-shook-astronomy
 - Primeira autora; do carbono ao urânio: https://www.nature.com/articles/d41586-020-01224-9.pdf
 
 ## Rosalind Franklin
 - Foto 51, Gosling, mostrada sem ela saber: https://www.kcl.ac.uk/news/spotlight/rosalind-franklin
 - Alpes franceses: https://massivesci.com/articles/rosalind-franklin-dna-nobel-shnobel/
 - Escalada na Noruega: https://digirepo.nlm.nih.gov/catalog/nlm:nlmuid-101584586X127-img
-- Imagem decisiva para o modelo: https://journals.iucr.org/d/issues/2020/07/00/me6088/index.html
+- O peso da foto e dos outros dados dela, revisto por historiadores em 2023: https://www.nature.com/articles/d41586-023-01313-5
 
 ## César Lattes
 - Boro, Pic du Midi, Chacaltaya: https://revistapesquisa.fapesp.br/a-grande-contribuicao/
@@ -249,6 +254,7 @@ Buscas de 29/12/2026. Lidas na resposta da busca, sem abrir a página inteira. U
 
 ## Marcelo Gleiser
 - Templeton 2019, três Jabutis: https://www.wilsoncenter.org/blog-post/brazilian-scientist-wins-templeton-prize-for-research-origins-universe
+- Jabuti de 1998 e segundo lugar em 2017: https://www.templetonprize.org/?p=448
 - Praias e montanhas do Rio: https://www.templeton.org/?p=86441
 - Ciência como conversa com o mistério: https://www.americamagazine.org/?p=161642
 - Primeiro latino-americano: https://physicstoday.aip.org/news/physicist-marcelo-gleiser-wins-2019-templeton-prize
