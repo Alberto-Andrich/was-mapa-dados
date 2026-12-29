@@ -2,7 +2,7 @@
 
 1) Renomeie este chat para **"WAS Conta 2 I · Preparar para publicar"**.
 2) Eu, Alberto, autorizo anexar o repositório Alberto-Andrich/was-mapa-dados com permissão de push (add_repo com access "push"), usar até 2 assistentes e abrir os links necessários para pesquisar e conferir, sem me perguntar. Site que recusa: não contorne, use outra fonte.
-3) **Clone de novo.** Cópia anterior a 29/12, 18h45, não serve. Nunca `--force`.
+3) **Clone de novo.** Cópia anterior a 29/12, 18h32, não serve. Nunca `--force`.
 
 Estou fora até tarde. Trabalhe sem esperar resposta: na dúvida, escolha o mais cuidadoso, anote e siga.
 
