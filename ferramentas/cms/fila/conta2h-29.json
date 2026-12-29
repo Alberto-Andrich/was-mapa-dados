@@ -1,0 +1,421 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Hunting almost wiped it out here.",
+     "depois": "Hunting almost wiped the jaguar out here."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La caza casi acabó con él en la zona.",
+     "depois": "La caza casi acabó con el jaguar en la zona."
+    },
+    {
+     "antes": "Prismáticos, lo que más se nota",
+     "depois": "Prismáticos, lo que más diferencia marca"
+    },
+    {
+     "antes": "Reserva pronto para julio a septiembre.",
+     "depois": "Reserva pronto si vas de julio a septiembre."
+    },
+    {
+     "antes": "Son casos raros, y quienes lo estudiaron relacionan el riesgo con darles comida.",
+     "depois": "Son ataques raros, y quienes estudiaron el caso relacionan el riesgo con dar comida a los jaguares."
+    },
+    {
+     "antes": "solo con permiso de Sema y Anac.",
+     "depois": "solo con permiso de la Sema y de la Anac."
+    },
+    {
+     "antes": "la pista puede quedar sin paso.</p>",
+     "depois": "la pista puede quedar intransitable.</p>"
+    },
+    {
+     "antes": "la pista puede quedar sin paso.\"}",
+     "depois": "la pista puede quedar intransitable.\"}"
+    },
+    {
+     "antes": "cómo verlos sin cercar al animal",
+     "depois": "cómo verlos sin acorralar al animal"
+    },
+    {
+     "antes": "Dibujo de un globo, en lugar",
+     "depois": "Dibujo de un globo terráqueo, en lugar"
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a985b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "porto-jofre-jaguars",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "La chasse l’a presque fait disparaître ici.",
+     "depois": "La chasse a presque fait disparaître le jaguar ici."
+    },
+    {
+     "antes": "contre la fièvre jaune, faites-le au moins dix jours avant.",
+     "depois": "contre la fièvre jaune, faites-vous vacciner au moins dix jours avant le départ."
+    },
+    {
+     "antes": "Jaguar femelle couchée sur la berge",
+     "depois": "Jaguar femelle couché sur la berge"
+    },
+    {
+     "antes": "viennent aussi chercher à Cuiabá.",
+     "depois": "viennent aussi vous chercher à Cuiabá."
+    },
+    {
+     "antes": "Réservez tôt pour juillet à septembre.",
+     "depois": "Réservez tôt si vous partez entre juillet et septembre."
+    },
+    {
+     "antes": "distance sûre",
+     "depois": "distance de sécurité"
+    },
+    {
+     "antes": "Puis-je y aller seul ?</h3>",
+     "depois": "Puis-je y aller par mes propres moyens ?</h3>"
+    },
+    {
+     "antes": "Puis-je y aller seul ?\"",
+     "depois": "Puis-je y aller par mes propres moyens ?\""
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9860",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gombe-chimpanzees",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Malade, on reste.",
+     "depois": "Malade, on n’y va pas."
+    },
+    {
+     "antes": "partout sous 1 800 mètres : voyez un médecin des voyages.",
+     "depois": "partout sous 1 800 mètres : demandez à un médecin des voyages quel traitement préventif prendre."
+    },
+    {
+     "antes": "Revérifiez la semaine du voyage.",
+     "depois": "Revérifiez la situation la semaine du voyage."
+    },
+    {
+     "antes": "mettez le gilet et refusez",
+     "depois": "mettez le gilet de sauvetage et refusez"
+    },
+    {
+     "antes": "où Jane Goodall installa son travail.",
+     "depois": "où Jane Goodall installa sa base de travail."
+    },
+    {
+     "antes": "la pente devient du savon.",
+     "depois": "la pente devient une vraie patinoire."
+    },
+    {
+     "antes": "le lac a des hippopotames, des crocodiles et la bilharziose, une maladie",
+     "depois": "dans le lac, il y a des hippopotames, des crocodiles et la bilharziose, une maladie"
+    },
+    {
+     "antes": "Kigoma a des hôtels.",
+     "depois": "À Kigoma, on trouve des hôtels."
+    },
+    {
+     "antes": "c’est interdit et repris à l’arrivée",
+     "depois": "c’est interdit dans le pays et confisqué à l’arrivée"
+    },
+    {
+     "antes": "La forêt alentour est devenue champs",
+     "depois": "La forêt alentour a cédé la place aux champs"
+    },
+    {
+     "antes": "toute urgence commence par un bateau.",
+     "depois": "toute urgence commence par un trajet en bateau."
+    },
+    {
+     "antes": "en plus de l’obligatoire.",
+     "depois": "en plus de celle qui est obligatoire."
+    },
+    {
+     "antes": "mais ils vont librement. D’où nos deux nuits.</p>",
+     "depois": "mais les animaux se déplacent librement. C’est pourquoi nous conseillons deux nuits.</p>"
+    },
+    {
+     "antes": "mais ils vont librement. D’où nos deux nuits.\"}",
+     "depois": "mais les animaux se déplacent librement. C’est pourquoi nous conseillons deux nuits.\"}"
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9860",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gombe-chimpanzees",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "por debajo de 1.800 metros: consulta a un médico del viajero.",
+     "depois": "por debajo de 1.800 metros: consulta a un médico del viajero sobre la medicación preventiva."
+    },
+    {
+     "antes": "ponte el chaleco y rechaza",
+     "depois": "ponte el chaleco salvavidas y rechaza"
+    },
+    {
+     "antes": "donde Jane Goodall montó su trabajo.",
+     "depois": "donde Jane Goodall instaló su base de trabajo."
+    },
+    {
+     "antes": "la ladera se vuelve jabón.",
+     "depois": "la ladera resbala como el jabón."
+    },
+    {
+     "antes": "Los otros pueden pedir cuatro, monte arriba.",
+     "depois": "Para los otros pueden hacer falta cuatro, monte arriba."
+    },
+    {
+     "antes": "Botas ya usadas, con buena suela",
+     "depois": "Botas ya domadas, con buena suela"
+    },
+    {
+     "antes": "El bosque aún guarda babuinos",
+     "depois": "El bosque aún alberga babuinos"
+    },
+    {
+     "antes": "cualquier urgencia empieza con un barco.",
+     "depois": "cualquier urgencia empieza con un trayecto en barco."
+    },
+    {
+     "antes": "pero andan libres. Por eso pedimos dos noches.</p>",
+     "depois": "pero los animales andan libres. Por eso aconsejamos dos noches.</p>"
+    },
+    {
+     "antes": "pero andan libres. Por eso pedimos dos noches.\"}",
+     "depois": "pero los animales andan libres. Por eso aconsejamos dos noches.\"}"
+    },
+    {
+     "antes": "antes de comprar y la semana de ir.</p>",
+     "depois": "antes de comprar y la semana del viaje.</p>"
+    },
+    {
+     "antes": "antes de comprar y la semana de ir.\"}",
+     "depois": "antes de comprar y la semana del viaje.\"}"
+    },
+    {
+     "antes": "Dibujo de un globo, en lugar",
+     "depois": "Dibujo de un globo terráqueo, en lugar"
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9860",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gombe-chimpanzees",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "where Jane Goodall set up her work.",
+     "depois": "where Jane Goodall based her work."
+    },
+    {
+     "antes": "the hillsides turn to soap.",
+     "depois": "the hillsides get as slippery as soap."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9865",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "andasibe-indri-lemurs",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "une piscine naturelle à regarder plutôt qu’à essayer.",
+     "depois": "une piscine naturelle à regarder, pas pour s’y baigner."
+    },
+    {
+     "antes": "dans les rivières et les bassins.",
+     "depois": "dans les rivières et les lacs."
+    },
+    {
+     "antes": "est plus facile pour l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.</p>",
+     "depois": "est plus facile pour voir l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.</p>"
+    },
+    {
+     "antes": "est plus facile pour l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.\"}",
+     "depois": "est plus facile pour voir l’indri. Mantadia convient à qui cherche la haute forêt et le silence. Avec deux jours, faites les deux.\"}"
+    },
+    {
+     "antes": "Il faut un véhicule haut.",
+     "depois": "Il faut un véhicule à garde au sol élevée."
+    },
+    {
+     "antes": "doivent refermer le 5 janvier 2027 pour travaux.",
+     "depois": "doivent être de nouveau fermées le 5 janvier 2027 pour travaux."
+    },
+    {
+     "antes": "des rues d’Antananarivo referment le 5 janvier",
+     "depois": "des rues d’Antananarivo de nouveau fermées le 5 janvier"
+    },
+    {
+     "antes": "Un volcan actif, à une île de là.",
+     "depois": "Un volcan actif, sur une île voisine."
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9865",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "andasibe-indri-lemurs",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "avoid bathing in rivers and pools.",
+     "depois": "avoid bathing in rivers and lakes."
+    },
+    {
+     "antes": "is easier for indris. Mantadia is for tall forest and quiet. With two days, do both.</p>",
+     "depois": "is easier for seeing indris. Mantadia is for tall forest and quiet. With two days, do both.</p>"
+    },
+    {
+     "antes": "is easier for indris. Mantadia is for tall forest and quiet. With two days, do both.\"}",
+     "depois": "is easier for seeing indris. Mantadia is for tall forest and quiet. With two days, do both.\"}"
+    }
+   ]
+  },
+  {
+   "id": "6b3328a9db41d21c5e0a9865",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "andasibe-indri-lemurs",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z",
+    "resumo": "A tres o cuatro horas de la capital, el bosque de Andasibe alberga al indri, el mayor lémur vivo. Canta por la mañana, y se oye a kilómetros. El guía local es obligatorio. La subida de la entrada, anunciada para noviembre de 2026, está suspendida. De mayo a octubre llueve menos."
+   },
+   "trocas": [
+    {
+     "antes": "evita bañarte en ríos y pozas.",
+     "depois": "evita bañarte en ríos y lagunas."
+    },
+    {
+     "antes": "aunque esté en la rama de arriba.",
+     "depois": "aunque esté en una rama por encima de ti."
+    },
+    {
+     "antes": "Varias calles del centro de Antananarivo deben cerrar de nuevo el 5 de enero de 2027, por obras.",
+     "depois": "Está previsto que varias calles del centro de Antananarivo cierren de nuevo el 5 de enero de 2027, por obras."
+    },
+    {
+     "antes": "guía obligatorio, billete encima y no tocar",
+     "depois": "guía obligatorio, llevar la entrada encima y no tocar"
+    },
+    {
+     "antes": "Hace falta un coche alto.",
+     "depois": "Hace falta un vehículo con buena altura al suelo."
+    },
+    {
+     "antes": "Dibujo de un globo, en lugar",
+     "depois": "Dibujo de un globo terráqueo, en lugar"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "que estradas de Hunza tinham reaberto, mas que a Karakoram Highway seguia fechada em Gilgit, por deslizamentos, e em vários pontos de Diamer.",
+     "depois": "que estradas de Hunza tinham reaberto, e a autoridade de estradas do país (NHA) informava que o trecho entre Chilas e Gilgit da Karakoram Highway estava liberado, mas em mão única em Gonar Farm e Jalipur, onde a encosta ainda soltava detritos. O PMD prevê mais neve em Gilgit-Baltistan em 2 e 3 de janeiro de 2027, e a estrada pode fechar de novo."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "that roads in Hunza had reopened but that the Karakoram Highway was still closed in Gilgit, by landslides, and at several points in Diamer.",
+     "depois": "that roads in Hunza had reopened, and the national roads authority (NHA) said that the Chilas to Gilgit stretch of the Karakoram Highway had been cleared, but with one-way traffic only at Gonar Farm and Jalipur, where debris was still coming down the slope. The PMD forecasts more snow in Gilgit-Baltistan on 2 and 3 January 2027, and the road may close again."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "que se habían reabierto carreteras en Hunza, pero que la Karakoram Highway seguía cerrada en Gilgit, por desprendimientos, y en varios puntos de Diamer.",
+     "depois": "que se habían reabierto carreteras en Hunza, y la autoridad nacional de carreteras (NHA) informaba de que el tramo de la Karakoram Highway entre Chilas y Gilgit estaba despejado, pero con circulación en un solo sentido en Gonar Farm y Jalipur, donde la ladera aún soltaba escombros. El PMD prevé más nieve en Gilgit-Baltistan el 2 y el 3 de enero de 2027, y la carretera puede volver a cerrarse."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-29T21:20:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "que des routes de Hunza avaient rouvert, mais que la Karakoram Highway restait coupée à Gilgit, par des glissements de terrain, et en plusieurs points du Diamer.",
+     "depois": "que des routes de Hunza avaient rouvert, et l’autorité nationale des routes (NHA) annonçait que le tronçon de la Karakoram Highway entre Chilas et Gilgit était dégagé, mais avec une circulation en sens unique à Gonar Farm et à Jalipur, où des débris tombaient encore de la pente. Le PMD prévoit encore de la neige au Gilgit-Baltistan les 2 et 3 janvier 2027, et la route peut de nouveau être coupée."
+    }
+   ]
+  }
+ ]
+}
