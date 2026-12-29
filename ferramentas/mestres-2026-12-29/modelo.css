@@ -1,9 +1,9 @@
-/* WAS · Mestres 1.0.0 · 29/12/2026. Mesmas cores de Exploradores de hoje 1.0.0. Escuro por padrão; claro com html[data-tema="claro"]. Gerado por ferramentas/mestres-2026-12-29/gerar.py */
+/* WAS · Mestres 1.1.0 · 29/12/2026. Mesmas cores de Exploradores de hoje 1.0.0. Escuro por padrão; claro com html[data-tema="claro"]. Gerado por ferramentas/mestres-2026-12-29/gerar.py */
 #was-mestres{background:#0b0f14}
 #was-mestres>.mt{max-width:1280px;margin:0 auto;padding:34px 20px 80px}
 .mt{--pn:#11161d;--ln:#262d37;--bd:#6b7685;--tx:#e6e6e6;--ti:#fff;--mu:#a3acb6;--pa:#e9dfc8;--r:#b90000;--lk:#8fc0ff;color:var(--tx);font-family:Lato,Arial,sans-serif;font-size:16px;line-height:1.6}
 .mt *{box-sizing:border-box}
-.mt h2,.mt h3{font-family:Montserrat,Arial,sans-serif;color:var(--ti);text-transform:none;letter-spacing:-.01em;margin:0}
+.mt h2,.mt h3,.mt h4{font-family:Montserrat,Arial,sans-serif;color:var(--ti);text-transform:none;letter-spacing:-.01em;margin:0}
 .mt p{margin:0}.mt ul{list-style:none;margin:0;padding:0}
 .mt a{color:var(--lk)}
 .mt [hidden]{display:none!important}
@@ -27,7 +27,9 @@
 .mt-re{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;min-height:44px}
 .mt .mt-ct{font-size:15px;color:var(--mu)}
 .mt-ep{padding:44px 0 0}
-.mt-ep>h2{font-size:clamp(24px,2.4vw,32px);line-height:1.2;font-weight:700;margin:0 0 20px}
+.mt-gp>h2,.mt-ep>h2{font-size:clamp(28px,3vw,40px);line-height:1.15;font-weight:800;margin:0 0 20px}
+.mt-gp{padding:52px 0 0}.mt-gp>h2{margin:0}.mt-gp>h2+.mt-ep{padding-top:24px}.mt-gp>.mt-ep:first-child{padding-top:0}
+.mt-ep>h3{font-size:clamp(24px,2.4vw,32px);line-height:1.2;font-weight:700;margin:0 0 20px}
 .mt .mt-gd{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:24px}
 .mt-c{display:flex;flex-direction:column;margin:0;padding:20px;background:var(--pn);border:1px solid var(--ln);border-radius:4px;scroll-margin-top:110px}
 .mt-c:target{border-color:#ffb400}
@@ -35,7 +37,7 @@
 .mt-cb>div:last-child{min-width:0}
 .mt-rt{position:relative;flex:none;width:108px;height:108px;overflow:hidden;border-radius:4px;background:#1a2029}
 .mt-rt img{position:absolute;display:block;max-width:none;height:auto}
-.mt-c h3{font-size:21px;line-height:1.22;font-weight:700;overflow-wrap:break-word}
+.mt-c h3,.mt-c h4{font-size:21px;line-height:1.22;font-weight:700;overflow-wrap:break-word}
 .mt .mt-dt{margin:6px 0 0;font-size:14.5px;line-height:1.45;color:var(--mu)}
 .mt .mt-cp{margin:0 0 8px;font:700 13px/1.4 Montserrat,Arial,sans-serif;color:var(--pa)}
 /* sem retrato: as iniciais num disco de instrumento, com as marcas de grau de um astrolábio */
@@ -69,7 +71,7 @@
 CLARO #was-mestres{background:#ddd7ca!important}
 CLARO #was-mestres .mt{--pn:#fff;--ln:#d9d4ca;--bd:#8b8372;--tx:#333b45;--ti:#1a1d21;--mu:#4a5361;--pa:#a3180f;--r:#a3180f;--lk:#0b4f96;background:transparent!important;color:#333b45!important}
 CLARO #was-mestres .mt-ab,CLARO #was-mestres .mt-df dd,CLARO #was-mestres .mt-tx{color:#333b45!important}
-CLARO #was-mestres h2,CLARO #was-mestres h3{color:#1a1d21!important}
+CLARO #was-mestres h2,CLARO #was-mestres h3,CLARO #was-mestres h4{color:#1a1d21!important}
 CLARO #was-mestres .mt-df p,CLARO #was-mestres .mt-ct,CLARO #was-mestres .mt-cf,CLARO #was-mestres .mt-gr legend,CLARO #was-mestres .mt-bu label{color:#3d4550!important}
 CLARO #was-mestres .mt-df dt,CLARO #was-mestres .mt-cp{color:#a3180f!important}
 CLARO #was-mestres .mt-df,CLARO #was-mestres .mt-fl,CLARO #was-mestres .mt-fm{border-color:#a89f8d!important;background:transparent!important}
@@ -84,6 +86,6 @@ CLARO #was-mestres a{color:#0b4f96!important}
 CLARO #was-mestres :focus-visible{outline-color:#0b4f96}
 /* 1.0.1 (29/12, visto no espelho): o tema automático do site pintava as faixas e apagava as iniciais no claro */
 html:not(#ma):not(#mb):not(#mc):not(#md)[data-tema="claro"] #was-mestres{background:#f7f5f0!important}
-html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-ep{background:transparent!important}
+html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres :is(.mt-ep,.mt-gp){background:transparent!important}
 html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in{background:var(--fi)!important}
 html:not(#ma):not(#mb):not(#mc):not(#md) #was-mestres .mt-in span{color:#fff!important;background:none!important}

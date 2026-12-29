@@ -48,3 +48,8 @@ PAISES = {
  'dinamarca': ['Dinamarca', 'Denmark', 'Dinamarca', 'Danemark'], 'africa-do-sul': ['África do Sul', 'South Africa', 'Sudáfrica', 'Afrique du Sud']}
 TIPOS = {'explorers': ['Perfil', 'Profile', 'Perfil', 'Portrait'], 'duel-of-ideas': ['Duelo de ideias', 'Duel of ideas', 'Duelo de ideas', 'Duel d’idées'], 'court-of-history': ['Tribunal', 'Court of history', 'Tribunal', 'Tribunal'],
  'world': ['Reportagem', 'Feature', 'Reportaje', 'Reportage'], 'destinations': ['Guia', 'Guide', 'Guía', 'Guide'], 'accidental-discoveries': ['Descoberta por acaso', 'Accidental discovery', 'Descubrimiento casual', 'Découverte par hasard'], 'indicacoes-de-literatura': ['Livro', 'Book', 'Libro', 'Livre']}
+
+# Grupos pedidos pelo Alberto em 29/12/2026, 9h57
+HISTORIA = ['Grandes mestres da história', 'Great masters of history', 'Grandes maestros de la historia', 'Grands maîtres de l’histoire']
+CONTEMP = ['Mestres contemporâneos', 'Contemporary masters', 'Maestros contemporáneos', 'Maîtres contemporains']
+CONTEMP_CURTO = ['Contemporâneos', 'Contemporary', 'Contemporáneos', 'Contemporains']

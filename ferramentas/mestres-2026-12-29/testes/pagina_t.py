@@ -2,14 +2,14 @@
 import asyncio, json, os, re, sys
 from playwright.async_api import async_playwright
 D = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(D + '/../../..'); O = sys.argv[1]; P = D + '/../v1-novos/mestres/'
-WK = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/mestres/'; V = '1.0.0'
+WK = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/mestres/'; V = '1.1.0'
 tipos = {'.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.html': 'text/html'}
 IDX = {i['p'] for i in json.load(open(R + '/v1/busca/indice.json', encoding='utf8'))['itens']}
 def pagina(l, tema, corpo, js=True):
     c = open(P + f'corpo-{V}-{l}.html', encoding='utf8').read() if corpo else ''
     return f'<!doctype html><html data-tema="{tema}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="{WK}mestres-{V}.css"></head><body style="margin:0"><header class="pg-avex-section" style="height:160px;background:#222"><h1 style="color:#fff;margin:0;padding:50px 20px">H1 do Webflow</h1></header>{c}' + (f'<script defer src="{WK}mestres-{V}.js"></script>' if js else '') + '</body></html>'
 CONTRASTE = """()=>{const L=c=>{const a=c.map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*a[0]+.7152*a[1]+.0722*a[2]},N=s=>(s.match(/[\\d.]+/g)||[]).map(Number);const ruim=[];
-document.querySelectorAll('#was-mestres :is(p,h2,h3,a,a span,button,legend,label,dt,dd,summary,input,.mt-in span)').forEach(e=>{if(!e.offsetParent)return;let b=e,f;while(b){f=N(getComputedStyle(b).backgroundColor);if(f.length===3||f[3]===1)break;b=b.parentElement}const t=N(getComputedStyle(e).color),x=L(t),y=L(f||[255,255,255]),r=(Math.max(x,y)+.05)/(Math.min(x,y)+.05);if(r<4.5)ruim.push(e.className+' '+e.textContent.slice(0,20)+' '+r.toFixed(2))});return ruim}"""
+document.querySelectorAll('#was-mestres :is(p,h2,h3,h4,a,a span,button,legend,label,dt,dd,summary,input,.mt-in span)').forEach(e=>{if(!e.offsetParent)return;let b=e,f;while(b){f=N(getComputedStyle(b).backgroundColor);if(f.length===3||f[3]===1)break;b=b.parentElement}const t=N(getComputedStyle(e).color),x=L(t),y=L(f||[255,255,255]),r=(Math.max(x,y)+.05)/(Math.min(x,y)+.05);if(r<4.5)ruim.push(e.className+' '+e.textContent.slice(0,20)+' '+r.toFixed(2))});return ruim}"""
 VIS = "()=>[...document.querySelectorAll('.mt-c')].filter(e=>e.offsetParent).length"
 async def main():
     F = []; B = {}

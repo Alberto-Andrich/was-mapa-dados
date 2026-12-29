@@ -8,11 +8,14 @@ import base, textos as X, retratos as F
 from commons import chave
 from urllib.parse import urlsplit, quote
 for i in range(1, 8): __import__('p0%d' % i)
-V = '1.0.0'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
+V = '1.1.0'; LS = ['pt', 'en', 'es', 'fr']; e = lambda s: html.escape(s, quote=True); T = X.T
 WK = 'https://was-mapa-dados.albertoandrich.workers.dev/'; SITE = 'https://www.worldadventuresociety.org'; CAM = '/world/masters'
 S = D + '/v1-novos/mestres'; os.makedirs(S, exist_ok=True); erros = []; espera = set()
 IDX = {i['p']: i['l'] for i in json.load(open(R + '/v1/busca/indice.json', encoding='utf8'))['itens']}
-ORD = [k for k, _ in X.EPOCAS]; G = sorted(base.LISTA, key=lambda m: (ORD.index(m['epoca']), m['datas'][1])); N = len(G)
+# 1.1.0 (29/12/2026, 9h57, decisão do Alberto): quem já morreu fica em "Grandes mestres da história", por época; os vivos, em "Mestres contemporâneos".
+for m in base.LISTA:
+    if m['datas'][2] in ('vivo', 'viva'): m['epoca'] = 'hoje'
+EP = X.EPOCAS + [('hoje', X.CONTEMP)]; ORD = [k for k, _ in EP]; G = sorted(base.LISTA, key=lambda m: (ORD.index(m['epoca']), m['datas'][1])); N = len(G)
 CURTO = {  # rótulo do link quando o título do índice não cabe num botão ou não mostra a ligação com o texto
  '/destinations/st-peters-dome-vatican': ['Cúpula de São Pedro, Vaticano', 'St Peter’s Dome, Vatican', 'Cúpula de San Pedro, Vaticano', 'Coupole de Saint-Pierre, Vatican'],
  '/world/great-explorers-space-and-stratosphere': ['Exploradores do espaço', 'Explorers of space', 'Exploradores del espacio', 'Explorateurs de l’espace'],
@@ -74,11 +77,14 @@ for i, L in enumerate(LS):
          f'<div class="mt-df"><h2>{e(t("dif_t"))}</h2><dl><div><dt>{e(t("mestre"))}</dt><dd>{e(t("dif_m"))}</dd></div><div><dt>{e(t("explorador"))}</dt><dd>{e(t("dif_e"))}</dd></div></dl><p>{e(t("dif_d"))}</p></div>',
          f'<div class="mt-fl" role="search"><div class="mt-bu"><label for="mt-q">{e(t("busca"))}</label><input id="mt-q" type="search" autocomplete="off" enterkeyhint="search"></div>',
          f'<fieldset class="mt-gr"><legend>{e(t("campo"))}</legend>' + bot('campo', '', t('todos'), True) + ''.join(bot('campo', k, n[i]) for k, n in X.CAMPOS) + '</fieldset>',
-         f'<fieldset class="mt-gr"><legend>{e(t("epoca"))}</legend>' + bot('epoca', '', t('todas'), True) + ''.join(bot('epoca', k, n[i]) for k, n in X.EPOCAS) + '</fieldset>',
+         f'<fieldset class="mt-gr"><legend>{e(t("epoca"))}</legend>' + bot('epoca', '', t('todas'), True) + ''.join(bot('epoca', k, n[i]) for k, n in EP[:-1] + [('hoje', X.CONTEMP_CURTO)]) + '</fieldset>',
          f'<div class="mt-re"><p class="mt-ct" aria-live="polite" data-um="{e(T["um"][i])}" data-v="{e(T["varios"][i])}" data-z="{e(T["zero"][i])}">{e(t("varios"))}</p><button type="button" class="mt-lp" hidden>{e(t("limpar"))}</button></div></div>']
     ld = []; pos = 0
-    for k, n in X.EPOCAS:
-        h.append(f'<section class="mt-ep" data-e="{k}" aria-labelledby="mt-{k}"><h2 id="mt-{k}">{e(n[i])}</h2><ul class="mt-gd">')
+    for k, n in EP:
+        viv = k == 'hoje'; he, hn = ('h2', 'h3') if viv else ('h3', 'h4')
+        if k == EP[0][0]: h.append(f'<div class="mt-gp"><h2 id="mt-historia">{e(X.HISTORIA[i])}</h2>')
+        if viv: h.append('</div><div class="mt-gp">')
+        h.append(f'<section class="mt-ep" data-e="{k}" aria-labelledby="mt-{k}"><{he} id="mt-{k}">{e(n[i])}</{he}><ul class="mt-gd">')
         for m in [m for m in G if m['epoca'] == k]:
             pos += 1; nome = m['nomes'][i]; txt = m['txt'][i]; pic, leg = retrato(m, i); li = []
             for p in m['links']:
@@ -91,14 +97,14 @@ for i, L in enumerate(LS):
             if re.search('—| – |PENDENTE|  ', txt): erros.append(f'travessão, espaço ou pendência: {m["slug"]} {L}')
             fs = ''.join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(dominio(u))}</a></li>' for _, u in m['fontes'])
             cr = f'<p class="mt-cr">{e(t("retrato"))} {e(leg)}</p>' if leg else ''
-            h.append(f'<li class="mt-c" id="{m["slug"]}" data-c="{" ".join(m["campos"])}"><div class="mt-cb">{pic}<div><h3>{e(nome)}</h3><p class="mt-dt">{datas(m["datas"], i)}<br>{e(X.PAISES[m["pais"]][i])}</p></div></div><p class="mt-cp">{e(" · ".join(NC[c][i] for c in m["campos"]))}</p><p class="mt-tx">{e(txt)}</p><div class="mt-pe"><p class="mt-sg">{e(t("siga"))}</p><ul class="mt-lk">{"".join(li)}</ul><details><summary>{e(t("fontes"))}</summary><ul>{fs}</ul>{cr}</details></div></li>')
+            h.append(f'<li class="mt-c" id="{m["slug"]}" data-c="{" ".join(m["campos"])}"><div class="mt-cb">{pic}<div><{hn}>{e(nome)}</{hn}><p class="mt-dt">{datas(m["datas"], i)}<br>{e(X.PAISES[m["pais"]][i])}</p></div></div><p class="mt-cp">{e(" · ".join(NC[c][i] for c in m["campos"]))}</p><p class="mt-tx">{e(txt)}</p><div class="mt-pe"><p class="mt-sg">{e(t("siga"))}</p><ul class="mt-lk">{"".join(li)}</ul><details><summary>{e(t("fontes"))}</summary><ul>{fs}</ul>{cr}</details></div></li>')
             d = m['datas']; pes = {'@type': 'Person', '@id': f'{url}#{m["slug"]}', 'name': nome, 'description': re.split(r'(?<=[.!?]) ', txt)[0], 'knowsAbout': [NC[c][i] for c in m['campos']]}
             if not d[0] and d[1] >= 1000: pes['birthDate'] = str(d[1])
             if not d[2] and d[3] >= 1000: pes['deathDate'] = str(d[3])
             perfil = [p for p in m['links'] if p.startswith('/explorers/') and p in IDX and p.split('/')[-1] in ('eratosthenes', 'ptolemy', 'al-biruni') and m['slug'] in ('eratostenes', 'ptolomeu', 'al-biruni')]
             if perfil: pes['url'] = SITE + pre + perfil[0]
             ld.append({'@type': 'ListItem', 'position': pos, 'item': pes})
-        h.append('</ul></section>')
+        h.append('</ul></section>' + ('</div>' if viv else ''))
     # O grupo "Mestres da WAS", se o dono quiser nesta página, entra AQUI, depois das épocas e antes do fim, em seção própria e fora do filtro. Ver LEIA.md.
     for p, _ in T['fim']:
         if p not in IDX: erros.append('fim: página fora do índice ' + p)
