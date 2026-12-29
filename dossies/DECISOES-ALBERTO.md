@@ -980,3 +980,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 7h27: Plantão WAS pausado para a limpeza; religar depois que os robôs do GitHub voltarem.
 - 29/12, 9h21: o WAS Inicial 82 roda na Conta 1, com tarefas pontuais (uso dos tokens em 84%). O prompt da Conta 2 fica de reserva.
 - 29/12, 9h21: **REGRA DOS ÍCONES, permanente: perguntar SEMPRE a ele qual ícone usar em cada matéria, grande reportagem e guia de destino, antes de publicar.** O de "Dos primeiros elementos às estrelas" está errado; ele sugeriu um telescópio. Conferido: as seis reportagens novas herdaram o ícone de "Onde é o fim do mundo?".
+- 29/12, 9h24: o Alberto religou os robôs do GitHub ("Allow all actions and reusable workflows"). Índice da busca rodou e passou; as seis reportagens seguem fora dele. Tarefa agendada do Plantão religada.
