@@ -976,3 +976,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 29/12, 1h07: perfil do Celso Cavallini entregue pela Conta 2 F (RETORNO-17). PUBLICADO sem o parágrafo do Aconcágua, que espera o ok dele, e com o subtítulo novo, a confirmar.
 - 29/12, 1h09 e 1h10: **a Conta 2 pode assumir tudo no lugar da Conta 1, inclusive publicar**, quando os tokens acabarem (a Conta 1 só renova na sexta, 1/1). Prompt completo entregue. Quem publica está sempre em `dossies/BASTAO.md`. A limpeza do GitHub continua só com a ordem expressa dele.
 - 29/12, 1h32: no iPad, Perrengues e Descobertas tinham o texto cortado. FEITO (serie-home 1.7.0).
+- 29/12, 7h49: ordem expressa dele para a limpeza do histórico do GitHub ("Está tudo parado, pode limpar o histórico."). FEITA às 8h41, conferida num clone novo às 8h59. Os números dos envios desde 8/12 mudaram; a tabela antigo/novo está fora do repositório. Toda cópia anterior tem de ser apagada e clonada de novo.
+- 29/12, 7h27: Plantão WAS pausado para a limpeza; religar depois que os robôs do GitHub voltarem.
